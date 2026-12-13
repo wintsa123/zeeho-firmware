@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、cfg80211_ready_on_channel 的调用。
 // rea decompile_all
 // name: FUN_0014b740
 // address: 0x14b740

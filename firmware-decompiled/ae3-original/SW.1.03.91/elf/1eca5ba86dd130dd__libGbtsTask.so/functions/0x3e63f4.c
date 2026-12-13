@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilBllForEachLinkedList、dm_hci_set_afh_channel_class 的调用。
 // rea decompile_all
 // name: FUN_003e63f4
 // address: 0x3e63f4

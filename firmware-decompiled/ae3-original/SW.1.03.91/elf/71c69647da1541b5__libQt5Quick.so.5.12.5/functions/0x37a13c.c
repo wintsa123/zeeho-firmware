@@ -1,3 +1,4 @@
+// 功能：发出 QQuickGridMesh 的 resolutionChanged 信号。
 // rea decompile_all
 // name: QQuickGridMesh::resolutionChanged
 // address: 0x37a13c

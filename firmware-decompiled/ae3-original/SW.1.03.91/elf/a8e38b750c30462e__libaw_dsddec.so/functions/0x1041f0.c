@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen、dsd_read_raw 的调用。
 // rea decompile_all
 // name: dsd_open
 // address: 0x1041f0

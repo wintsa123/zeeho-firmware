@@ -1,3 +1,4 @@
+// 功能：Parser：解析 NextOperator。
 // rea decompile_all
 // name: QCss::Parser::parseNextOperator
 // address: 0x1ec500

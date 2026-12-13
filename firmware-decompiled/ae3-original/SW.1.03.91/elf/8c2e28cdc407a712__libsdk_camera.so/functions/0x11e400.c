@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RecordCamera::dropQueue。
 // rea decompile_all
 // name: <EXTERNAL>::RecordCamera::dropQueue
 // address: 0x11e400

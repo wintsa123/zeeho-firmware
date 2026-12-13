@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gzoffset64，不传入参数。
 // rea decompile_all
 // name: gzoffset
 // address: 0x10ac40

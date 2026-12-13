@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _INIT_109。
 // rea decompile_all
 // name: FUN_009729ac
 // address: 0x9729ac

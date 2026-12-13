@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRangeSlider 的 stepSizeChanged 信号。
 // rea decompile_all
 // name: QQuickRangeSlider::stepSizeChanged
 // address: 0x1e198c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EC_KEY_get_conv_form。
 // rea decompile_all
 // name: <EXTERNAL>::EC_KEY_get_conv_form
 // address: 0x11d180

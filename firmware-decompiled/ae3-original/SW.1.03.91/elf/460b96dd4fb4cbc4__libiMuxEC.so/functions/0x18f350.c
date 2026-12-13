@@ -1,3 +1,4 @@
+// 功能：调用 AES_unwrap_key 并返回其结果。
 // rea decompile_all
 // name: AES_unwrap_key
 // address: 0x18f350

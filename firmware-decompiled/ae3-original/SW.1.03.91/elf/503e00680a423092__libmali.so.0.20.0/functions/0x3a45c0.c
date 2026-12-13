@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 egl_color_buffer_group_create。
 // rea decompile_all
 // name: FUN_003a45c0
 // address: 0x3a45c0

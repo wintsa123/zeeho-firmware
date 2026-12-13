@@ -1,3 +1,4 @@
+// 功能：将调用转交给 testSimpleSelector。
 // rea decompile_all
 // name: QCss::Parser::testSimpleSelector
 // address: 0x1e3ef0

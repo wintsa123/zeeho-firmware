@@ -1,3 +1,4 @@
+// 功能：调用 ProcessVideoData 并返回其结果。
 // rea decompile_all
 // name: ProcessVideoData
 // address: 0x10f0a0

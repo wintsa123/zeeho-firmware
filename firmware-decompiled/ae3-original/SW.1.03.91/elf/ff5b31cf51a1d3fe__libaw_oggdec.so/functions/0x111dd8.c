@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_1 + 0x10) >> 0x1f 的值。
 // rea decompile_all
 // name: AudioOGGpack_eop
 // address: 0x111dd8

@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<unsigned_int,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::pair<unsigned_int&,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>,true>
 // address: 0x1fed98

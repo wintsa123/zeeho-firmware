@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_memcpy、strcpy 的调用。
 // rea decompile_all
 // name: sub_read_line_time_sameLine
 // address: 0x10ee18

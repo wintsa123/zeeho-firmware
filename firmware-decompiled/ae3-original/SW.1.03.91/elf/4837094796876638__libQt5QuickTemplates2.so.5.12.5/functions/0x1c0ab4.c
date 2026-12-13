@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001bfef8。
 // rea decompile_all
 // name: QQuickScrollBar::visualSize
 // address: 0x1c0ab4

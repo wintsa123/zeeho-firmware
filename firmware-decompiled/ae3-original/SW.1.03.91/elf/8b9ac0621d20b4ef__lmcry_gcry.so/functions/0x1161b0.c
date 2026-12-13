@@ -1,3 +1,4 @@
+// 功能：将调用转交给 printParserList，不传入参数。
 // rea decompile_all
 // name: printParserList
 // address: 0x1161b0

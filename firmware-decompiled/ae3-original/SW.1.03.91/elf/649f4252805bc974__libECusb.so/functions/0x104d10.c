@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_free_bos_descriptor，不传入参数。
 // rea decompile_all
 // name: libusb_free_bos_descriptor
 // address: 0x104d10

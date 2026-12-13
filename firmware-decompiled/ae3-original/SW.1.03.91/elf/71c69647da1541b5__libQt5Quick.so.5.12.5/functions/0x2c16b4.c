@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRectangle 的 radiusChanged 信号。
 // rea decompile_all
 // name: QQuickRectangle::radiusChanged
 // address: 0x2c16b4

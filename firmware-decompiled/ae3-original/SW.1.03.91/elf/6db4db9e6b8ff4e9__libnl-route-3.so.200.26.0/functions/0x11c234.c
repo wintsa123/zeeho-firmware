@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_ematch_register。
 // rea decompile_all
 // name: _INIT_13
 // address: 0x11c234

@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::upgrade::UpgradeRpcClientListener,std::allocator<mmi::upgrade::UpgradeRpcClientListener>,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr_inplace<mmi::upgrade::UpgradeManager*>
 // address: 0x21f9f0

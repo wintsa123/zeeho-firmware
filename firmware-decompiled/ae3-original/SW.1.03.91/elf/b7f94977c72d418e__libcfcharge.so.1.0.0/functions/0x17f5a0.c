@@ -1,3 +1,4 @@
+// 功能：构造 IRpcListenHandler 对象。
 // rea decompile_all
 // name: mmi::utils::IRpcListenHandler::IRpcListenHandler
 // address: 0x17f5a0

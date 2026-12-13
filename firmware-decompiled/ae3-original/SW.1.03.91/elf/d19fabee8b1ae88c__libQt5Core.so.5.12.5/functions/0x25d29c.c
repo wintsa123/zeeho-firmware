@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d_func、QString::clear 的调用。
 // rea decompile_all
 // name: QFileInfo::refresh
 // address: 0x25d29c

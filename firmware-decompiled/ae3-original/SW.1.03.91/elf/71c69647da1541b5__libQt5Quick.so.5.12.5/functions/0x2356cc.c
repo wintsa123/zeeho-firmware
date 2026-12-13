@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPropertyChanges::restoreEntryValues、QQuickPropertyChanges::object 的调用。
 // rea decompile_all
 // name: FUN_002356cc
 // address: 0x2356cc

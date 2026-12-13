@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 io_context::get_executor、executor_work_guard 的调用。
 // rea decompile_all
 // name: asio::make_work_guard<asio::io_context>
 // address: 0x20fafc

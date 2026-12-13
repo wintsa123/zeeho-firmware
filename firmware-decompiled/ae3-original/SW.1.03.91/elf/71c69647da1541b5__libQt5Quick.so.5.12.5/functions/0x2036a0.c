@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 InputMethodHints。
 // rea decompile_all
 // name: QQuickTextInput::setInputMethodHints
 // address: 0x2036a0

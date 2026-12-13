@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 objDeserializeProperty、rsCStrDestruct 的调用。
 // rea decompile_all
 // name: FUN_004247b8
 // address: 0x4247b8

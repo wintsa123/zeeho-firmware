@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ntohl。
 // rea decompile_all
 // name: <EXTERNAL>::ntohl
 // address: 0x4013d0

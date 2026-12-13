@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qjsEngine。
 // rea decompile_all
 // name: <EXTERNAL>::qjsEngine
 // address: 0x202ed0

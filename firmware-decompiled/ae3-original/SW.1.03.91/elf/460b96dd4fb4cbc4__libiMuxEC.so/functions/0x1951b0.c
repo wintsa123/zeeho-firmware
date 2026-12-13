@@ -1,3 +1,4 @@
+// 功能：调用 ERR_reason_error_string 并返回其结果。
 // rea decompile_all
 // name: ERR_reason_error_string
 // address: 0x1951b0

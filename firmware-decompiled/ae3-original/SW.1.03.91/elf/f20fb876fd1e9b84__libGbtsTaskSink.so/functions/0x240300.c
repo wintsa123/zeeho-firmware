@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtMblkReadHead16，不传入参数。
 // rea decompile_all
 // name: CsrBtMblkReadHead16
 // address: 0x240300

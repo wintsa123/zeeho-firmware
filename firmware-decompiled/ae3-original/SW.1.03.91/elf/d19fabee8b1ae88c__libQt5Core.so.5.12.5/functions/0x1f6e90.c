@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QtSharedPointer::internalSafetyCheckRemove。
 // rea decompile_all
 // name: FUN_001f6e90
 // address: 0x1f6e90

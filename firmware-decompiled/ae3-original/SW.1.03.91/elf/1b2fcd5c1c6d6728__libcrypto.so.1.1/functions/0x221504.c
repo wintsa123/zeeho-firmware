@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、ENGINE_init 的调用。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_copy
 // address: 0x221504

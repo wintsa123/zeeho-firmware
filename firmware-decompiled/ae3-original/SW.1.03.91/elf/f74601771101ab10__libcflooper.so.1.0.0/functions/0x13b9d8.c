@@ -1,3 +1,4 @@
+// 功能：Message：查找 Float。
 // rea decompile_all
 // name: mmi::utils::Message::findFloat
 // address: 0x13b9d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gpgrt_lock_lock、gpg_strerror 的调用。
 // rea decompile_all
 // name: FUN_00161834
 // address: 0x161834

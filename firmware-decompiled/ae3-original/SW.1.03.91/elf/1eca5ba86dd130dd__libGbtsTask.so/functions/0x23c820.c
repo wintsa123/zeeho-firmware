@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrUint16 消息。
 // rea decompile_all
 // name: CsrUint16Ser
 // address: 0x23c820

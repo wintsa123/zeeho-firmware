@@ -1,3 +1,4 @@
+// 功能：处理 SppModeChangeInd。
 // rea decompile_all
 // name: handleSppModeChangeInd
 // address: 0x366e50

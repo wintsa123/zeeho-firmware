@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base。
 // rea decompile_all
 // name: std::move_iterator<std::function<void(mmi::weather::WeatherInfo_const&)>*>::base
 // address: 0x17b7b0

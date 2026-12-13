@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::_M_leak_hard 的调用。
 // rea decompile_all
 // name: FUN_008638f8
 // address: 0x8638f8

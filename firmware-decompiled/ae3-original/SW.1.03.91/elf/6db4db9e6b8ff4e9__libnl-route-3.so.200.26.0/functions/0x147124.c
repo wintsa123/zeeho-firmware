@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x3c 处的字段。
 // rea decompile_all
 // name: rtnl_tc_get_ifindex
 // address: 0x147124

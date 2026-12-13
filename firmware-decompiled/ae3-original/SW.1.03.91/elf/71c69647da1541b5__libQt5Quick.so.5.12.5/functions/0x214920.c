@@ -1,3 +1,4 @@
+// 功能：将调用转交给 marginsChanged。
 // rea decompile_all
 // name: QQuickAnchors::marginsChanged
 // address: 0x214920

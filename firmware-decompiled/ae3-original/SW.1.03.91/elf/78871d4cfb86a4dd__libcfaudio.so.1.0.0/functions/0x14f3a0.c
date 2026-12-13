@@ -1,3 +1,4 @@
+// 功能：将调用转交给 triggleCustomerKey1。
 // rea decompile_all
 // name: mmi::audio::AudioManagerService::triggleCustomerKey1
 // address: 0x14f3a0

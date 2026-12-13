@@ -1,3 +1,4 @@
+// 功能：QSGDefaultContext：创建 InternalImageNode。
 // rea decompile_all
 // name: QSGDefaultContext::createInternalImageNode
 // address: 0x28aea0

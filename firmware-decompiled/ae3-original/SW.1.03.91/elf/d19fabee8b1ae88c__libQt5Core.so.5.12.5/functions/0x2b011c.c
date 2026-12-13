@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar2 + 0x130 处的函数指针间接调用。
 // rea decompile_all
 // name: QSortFilterProxyModel::flags
 // address: 0x2b011c

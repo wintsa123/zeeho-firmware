@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemFromIndex。
 // rea decompile_all
 // name: QStandardItemModel::itemFromIndex
 // address: 0x1e4900

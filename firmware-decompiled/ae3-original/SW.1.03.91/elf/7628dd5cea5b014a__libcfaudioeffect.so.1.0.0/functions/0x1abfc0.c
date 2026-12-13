@@ -1,3 +1,4 @@
+// 功能：将调用转交给 playPCM。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::playPCM
 // address: 0x1abfc0

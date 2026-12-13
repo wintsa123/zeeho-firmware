@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：设置 ApplicationVersion。
 // rea decompile_all
 // name: QCoreApplication::setApplicationVersion
 // address: 0x2c9890

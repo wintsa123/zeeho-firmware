@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 9。
 // rea decompile_all
 // name: rtnl_tc_get_stat
 // address: 0x1472f8

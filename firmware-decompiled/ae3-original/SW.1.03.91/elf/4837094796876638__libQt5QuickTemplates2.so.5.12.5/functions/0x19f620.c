@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControlPrivate::resizeBackground。
 // rea decompile_all
 // name: QQuickControl::insetChange
 // address: 0x19f620

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 interrupt。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::interrupt
 // address: 0x1eace0

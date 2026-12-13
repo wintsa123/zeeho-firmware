@@ -1,3 +1,4 @@
+// 功能：设置 bash_input_fd。
 // rea decompile_all
 // name: set_bash_input_fd
 // address: 0x44d2b4

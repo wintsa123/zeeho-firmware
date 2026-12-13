@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delegateChanged。
 // rea decompile_all
 // name: QQuickTumbler::delegateChanged
 // address: 0x187780

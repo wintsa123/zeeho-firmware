@@ -1,3 +1,4 @@
+// 功能：将调用转交给 angleChanged。
 // rea decompile_all
 // name: QQuickShapeConicalGradient::angleChanged
 // address: 0x110b70

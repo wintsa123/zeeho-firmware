@@ -1,3 +1,4 @@
+// 功能：构造 IMUManager 对象。
 // rea decompile_all
 // name: mmi::imu::IMUManager::IMUManager
 // address: 0x131684

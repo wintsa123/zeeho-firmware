@@ -1,3 +1,4 @@
+// 功能：QTextTable：设置 格式。
 // rea decompile_all
 // name: QTextTable::setFormat
 // address: 0x2c4f80

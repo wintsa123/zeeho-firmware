@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 FtpServerOpened。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleFtpServerOpened
 // address: 0x1e4570

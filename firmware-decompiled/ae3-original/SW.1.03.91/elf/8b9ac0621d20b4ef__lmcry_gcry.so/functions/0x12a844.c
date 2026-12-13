@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_self、dbgprintf 的调用。
 // rea decompile_all
 // name: FUN_0012a844
 // address: 0x12a844

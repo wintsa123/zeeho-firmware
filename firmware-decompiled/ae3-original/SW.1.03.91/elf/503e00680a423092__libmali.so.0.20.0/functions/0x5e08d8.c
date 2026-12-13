@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar11 + 0xa8 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_005e08d8
 // address: 0x5e08d8

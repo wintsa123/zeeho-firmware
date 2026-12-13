@@ -1,3 +1,4 @@
+// 功能：将调用转交给 frameXChanged。
 // rea decompile_all
 // name: QQuickSprite::frameXChanged
 // address: 0x216650

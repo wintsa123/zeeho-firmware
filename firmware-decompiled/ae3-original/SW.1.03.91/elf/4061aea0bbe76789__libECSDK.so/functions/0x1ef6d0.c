@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::ostream::_M_insert<void_const*>
 // address: 0x1ef6d0

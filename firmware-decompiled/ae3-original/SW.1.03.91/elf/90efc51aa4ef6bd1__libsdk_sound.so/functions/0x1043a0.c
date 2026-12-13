@@ -1,3 +1,4 @@
+// 功能：调用 pcm_start 并返回其结果。
 // rea decompile_all
 // name: pcm_start
 // address: 0x1043a0

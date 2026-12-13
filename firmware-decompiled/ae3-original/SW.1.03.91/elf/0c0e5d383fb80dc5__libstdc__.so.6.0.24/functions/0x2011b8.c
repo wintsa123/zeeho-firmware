@@ -1,3 +1,4 @@
+// 功能：构造 collate 对象。
 // rea decompile_all
 // name: std::collate<char>::collate
 // address: 0x2011b8

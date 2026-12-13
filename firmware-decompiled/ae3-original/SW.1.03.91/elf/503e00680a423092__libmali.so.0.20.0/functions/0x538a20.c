@@ -1,3 +1,4 @@
+// 功能：调用 sem_destroy 并返回其结果。
 // rea decompile_all
 // name: osup_sem_term
 // address: 0x538a20

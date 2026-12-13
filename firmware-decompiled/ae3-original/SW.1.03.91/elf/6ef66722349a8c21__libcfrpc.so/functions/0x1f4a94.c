@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 service_registry 的调用。
 // rea decompile_all
 // name: std::allocator_traits<asio::execution_context::allocator<asio::detail::service_registry>>::_S_destroy<asio::execution_context::allocator<asio::detail::service_registry>,asio::detail::service_registry>
 // address: 0x1f4a94

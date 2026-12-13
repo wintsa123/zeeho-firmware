@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::childAt。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::childAt
 // address: 0x1854d0

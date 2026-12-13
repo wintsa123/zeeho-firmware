@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Vp9DecodeBool128
 // address: 0x10e4c0

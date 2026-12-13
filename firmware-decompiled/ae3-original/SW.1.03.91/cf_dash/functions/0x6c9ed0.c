@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 emergencyBrakeFlashSettingChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::emergencyBrakeFlashSettingChanged
 // address: 0x6c9ed0

@@ -1,3 +1,4 @@
+// 功能：发送 ancs_disconnected。
 // rea decompile_all
 // name: send_ancs_disconnected
 // address: 0x13e7bc

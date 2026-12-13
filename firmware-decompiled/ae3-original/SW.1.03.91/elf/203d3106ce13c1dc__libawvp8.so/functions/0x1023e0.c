@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_kfread_modes。
 // rea decompile_all
 // name: vp8_kfread_modes
 // address: 0x1023e0

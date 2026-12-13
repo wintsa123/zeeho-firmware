@@ -1,3 +1,4 @@
+// 功能：DownloadTask：设置 Sign。
 // rea decompile_all
 // name: DownloadTask::setSign
 // address: 0x14b560

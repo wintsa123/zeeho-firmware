@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x1a4 处的字段。
 // rea decompile_all
 // name: QPaintEngineState::backgroundMode
 // address: 0x3363d0

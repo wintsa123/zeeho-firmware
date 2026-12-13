@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJSValue::isUndefined。
 // rea decompile_all
 // name: <EXTERNAL>::QJSValue::isUndefined
 // address: 0x206490

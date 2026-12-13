@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compute_allocation，不传入参数。
 // rea decompile_all
 // name: compute_allocation
 // address: 0x105c20

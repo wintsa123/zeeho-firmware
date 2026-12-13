@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_bad_cast 的调用。
 // rea decompile_all
 // name: std::__check_facet<std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>>
 // address: 0x21f5c4

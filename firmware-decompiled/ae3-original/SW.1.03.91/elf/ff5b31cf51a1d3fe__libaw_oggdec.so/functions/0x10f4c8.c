@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 AudioOGG_sync_pageseek。
 // rea decompile_all
 // name: FUN_0010f4c8
 // address: 0x10f4c8

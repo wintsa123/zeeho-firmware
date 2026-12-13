@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_get_fstab_path、mnt_table_parse_file 的调用。
 // rea decompile_all
 // name: mnt_table_parse_fstab
 // address: 0x118c34

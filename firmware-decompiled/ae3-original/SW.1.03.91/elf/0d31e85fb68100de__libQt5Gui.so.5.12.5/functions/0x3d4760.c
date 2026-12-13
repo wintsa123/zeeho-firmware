@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVulkanInstance::functions、QVulkanFunctions::vkGetDeviceProcAddr 的调用。
 // rea decompile_all
 // name: FUN_003d4760
 // address: 0x3d4760

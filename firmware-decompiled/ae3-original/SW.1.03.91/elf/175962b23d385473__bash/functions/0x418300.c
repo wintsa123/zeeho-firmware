@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_redraw_prompt_last_line。
 // rea decompile_all
 // name: <EXTERNAL>::rl_redraw_prompt_last_line
 // address: 0x418300

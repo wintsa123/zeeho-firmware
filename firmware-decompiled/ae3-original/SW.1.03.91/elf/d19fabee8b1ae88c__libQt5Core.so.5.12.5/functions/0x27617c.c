@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00291c68。
 // rea decompile_all
 // name: QFSFileEngine::size
 // address: 0x27617c

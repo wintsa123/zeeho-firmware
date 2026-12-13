@@ -1,3 +1,4 @@
+// 功能：调用 DSA_do_verify 并返回其结果。
 // rea decompile_all
 // name: DSA_do_verify
 // address: 0x1979e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QStandardItemModel::indexFromItem、QAbstractItemModel::beginRemoveColumns 的调用。
 // rea decompile_all
 // name: FUN_003c1904
 // address: 0x3c1904

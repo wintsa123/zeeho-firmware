@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stateChanged。
 // rea decompile_all
 // name: QQuickItem::stateChanged
 // address: 0x20fdb0

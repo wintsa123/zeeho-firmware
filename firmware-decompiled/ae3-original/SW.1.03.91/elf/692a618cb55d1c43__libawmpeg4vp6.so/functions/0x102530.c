@@ -1,3 +1,4 @@
+// 功能：调用 huff_build_tree 并返回其结果。
 // rea decompile_all
 // name: huff_build_tree
 // address: 0x102530

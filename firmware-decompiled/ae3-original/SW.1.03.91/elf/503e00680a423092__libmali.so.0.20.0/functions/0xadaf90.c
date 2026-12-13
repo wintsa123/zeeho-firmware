@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 *puVar16 与掩码 0x81000000 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_00adaf90
 // address: 0xadaf90

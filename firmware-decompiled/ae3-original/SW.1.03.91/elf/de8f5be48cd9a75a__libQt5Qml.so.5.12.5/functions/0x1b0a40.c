@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromVariant。
 // rea decompile_all
 // name: QV4::ExecutionEngine::fromVariant
 // address: 0x1b0a40

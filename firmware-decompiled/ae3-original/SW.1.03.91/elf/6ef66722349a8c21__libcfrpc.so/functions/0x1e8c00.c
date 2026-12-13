@@ -1,3 +1,4 @@
+// 功能：析构 posix_signal_blocker 对象。
 // rea decompile_all
 // name: asio::detail::posix_signal_blocker::~posix_signal_blocker
 // address: 0x1e8c00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0030419c。
 // rea decompile_all
 // name: QCborStreamWriter::append
 // address: 0x305234

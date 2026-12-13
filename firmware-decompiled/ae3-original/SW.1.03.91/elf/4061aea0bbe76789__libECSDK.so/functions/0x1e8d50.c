@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ptsname。
 // rea decompile_all
 // name: <EXTERNAL>::ptsname
 // address: 0x1e8d50

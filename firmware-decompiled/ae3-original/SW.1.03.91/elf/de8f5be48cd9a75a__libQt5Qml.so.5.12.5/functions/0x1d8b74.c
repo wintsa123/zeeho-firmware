@@ -1,3 +1,4 @@
+// 功能：JSUnitGenerator：注册 Translation。
 // rea decompile_all
 // name: QV4::Compiler::JSUnitGenerator::registerTranslation
 // address: 0x1d8b74

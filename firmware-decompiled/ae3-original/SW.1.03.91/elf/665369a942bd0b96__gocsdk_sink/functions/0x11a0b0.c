@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Client_gattAddPrimaryService128。
 // rea decompile_all
 // name: <EXTERNAL>::Client_gattAddPrimaryService128
 // address: 0x11a0b0

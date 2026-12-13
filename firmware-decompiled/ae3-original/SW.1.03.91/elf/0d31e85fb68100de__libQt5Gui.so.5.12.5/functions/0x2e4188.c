@@ -1,3 +1,4 @@
+// 功能：QBackingStore：检查是否具有 StaticContents。
 // rea decompile_all
 // name: QBackingStore::hasStaticContents
 // address: 0x2e4188

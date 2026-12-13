@@ -1,3 +1,4 @@
+// 功能：new_allocator：返回可容纳的最大元素数。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Sp_counted_ptr_inplace<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>,std::allocator<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>,(__gnu_cxx::_Lock_policy)2>>::max_size
 // address: 0x1e12a0

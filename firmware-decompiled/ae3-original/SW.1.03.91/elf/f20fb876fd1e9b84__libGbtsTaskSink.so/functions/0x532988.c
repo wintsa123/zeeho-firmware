@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 CsrMsgConvSizeof。
 // rea decompile_all
 // name: FUN_00532988
 // address: 0x532988

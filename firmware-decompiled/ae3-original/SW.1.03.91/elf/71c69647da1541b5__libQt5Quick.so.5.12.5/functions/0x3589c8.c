@@ -1,3 +1,4 @@
+// 功能：QQuickItemViewTransitioner：添加 ToTargetLists。
 // rea decompile_all
 // name: QQuickItemViewTransitioner::addToTargetLists
 // address: 0x3589c8

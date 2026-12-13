@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureSize。
 // rea decompile_all
 // name: QQuickPaintedItem::textureSize
 // address: 0x20d640

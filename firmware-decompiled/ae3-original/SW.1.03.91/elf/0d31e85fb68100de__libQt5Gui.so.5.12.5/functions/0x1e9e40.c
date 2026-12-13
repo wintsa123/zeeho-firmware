@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectedTableCells。
 // rea decompile_all
 // name: QTextCursorPrivate::selectedTableCells
 // address: 0x1e9e40

@@ -1,3 +1,4 @@
+// 功能：调用 QAbstractItemModel::layoutAboutToBeChanged 处理状态变化。
 // rea decompile_all
 // name: QStringListModel::sort
 // address: 0x2bc2b8

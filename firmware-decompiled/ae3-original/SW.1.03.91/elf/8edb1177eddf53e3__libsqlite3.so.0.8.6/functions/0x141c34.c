@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_bind_int64。
 // rea decompile_all
 // name: sqlite3_bind_int
 // address: 0x141c34

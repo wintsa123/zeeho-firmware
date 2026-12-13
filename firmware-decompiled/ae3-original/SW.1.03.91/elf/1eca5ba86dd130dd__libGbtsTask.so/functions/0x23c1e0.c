@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decode_cod，不传入参数。
 // rea decompile_all
 // name: decode_cod
 // address: 0x23c1e0

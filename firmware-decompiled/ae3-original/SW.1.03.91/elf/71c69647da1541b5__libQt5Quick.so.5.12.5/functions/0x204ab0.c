@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rowHeightProviderChanged。
 // rea decompile_all
 // name: QQuickTableView::rowHeightProviderChanged
 // address: 0x204ab0

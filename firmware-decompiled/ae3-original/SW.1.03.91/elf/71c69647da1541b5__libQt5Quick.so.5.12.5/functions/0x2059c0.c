@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObject::cast。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObject::cast
 // address: 0x2059c0

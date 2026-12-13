@@ -1,3 +1,4 @@
+// 功能：初始化 shell_variables。
 // rea decompile_all
 // name: initialize_shell_variables
 // address: 0x43494c

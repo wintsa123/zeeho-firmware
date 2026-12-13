@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rowsInserted。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::rowsInserted
 // address: 0x1885a0

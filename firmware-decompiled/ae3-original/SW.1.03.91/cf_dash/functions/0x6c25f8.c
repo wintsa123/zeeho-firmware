@@ -1,3 +1,4 @@
+// 功能：发出 ChargeData 的 lastFloatChargeTimeChanged 信号。
 // rea decompile_all
 // name: ChargeData::lastFloatChargeTimeChanged
 // address: 0x6c25f8

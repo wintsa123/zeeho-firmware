@@ -1,3 +1,4 @@
+// 功能：查找 reserved_word。
 // rea decompile_all
 // name: find_reserved_word
 // address: 0x41e964

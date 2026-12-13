@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::ValueIteratorBase::copy 的调用。
 // rea decompile_all
 // name: FUN_00187e5c
 // address: 0x187e5c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::data、std::__cxx11::string::size 的调用。
 // rea decompile_all
 // name: CRC32::calculate
 // address: 0x1eece0

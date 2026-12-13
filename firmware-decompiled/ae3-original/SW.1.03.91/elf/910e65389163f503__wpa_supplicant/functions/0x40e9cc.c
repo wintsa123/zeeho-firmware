@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strtol 的调用。
 // rea decompile_all
 // name: FUN_0040e9cc
 // address: 0x40e9cc

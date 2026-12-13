@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtNotiUidsInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtNotiUidsIndSer
 // address: 0x41dc64

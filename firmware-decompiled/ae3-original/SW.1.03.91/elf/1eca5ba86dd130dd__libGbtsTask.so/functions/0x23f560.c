@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sbc_init_primitives，不传入参数。
 // rea decompile_all
 // name: sbc_init_primitives
 // address: 0x23f560

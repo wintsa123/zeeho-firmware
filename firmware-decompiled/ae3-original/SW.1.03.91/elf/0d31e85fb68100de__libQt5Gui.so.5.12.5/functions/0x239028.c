@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::QByteArray、QImageReader::QImageReader 的调用。
 // rea decompile_all
 // name: QImage::load
 // address: 0x239028

@@ -1,3 +1,4 @@
+// 功能：new_allocator：释放已分配的存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::__detail::_Hash_node<std::pair<int_const,std::shared_ptr<void>>,false>>::deallocate
 // address: 0x162bd0

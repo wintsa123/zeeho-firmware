@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4VldTableI2。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4VldTableI2
 // address: 0x103770

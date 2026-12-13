@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::removeEventFilter、QMetaObject::cast 的调用。
 // rea decompile_all
 // name: QQuickComboBox::contentItemChange
 // address: 0x19935c

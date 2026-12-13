@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_GENCB_get_arg、BIO_write 的调用。
 // rea decompile_all
 // name: FUN_0042c7a0
 // address: 0x42c7a0

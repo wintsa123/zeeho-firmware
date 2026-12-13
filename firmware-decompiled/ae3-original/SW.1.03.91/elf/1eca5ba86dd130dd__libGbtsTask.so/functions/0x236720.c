@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_ulp_transmitter_test_req，不传入参数。
 // rea decompile_all
 // name: dm_hci_ulp_transmitter_test_req
 // address: 0x236720

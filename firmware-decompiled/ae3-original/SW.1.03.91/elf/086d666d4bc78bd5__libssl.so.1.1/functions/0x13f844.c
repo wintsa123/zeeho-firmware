@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 SSL_CTX_has_client_custom_ext。
 // rea decompile_all
 // name: FUN_0013f844
 // address: 0x13f844

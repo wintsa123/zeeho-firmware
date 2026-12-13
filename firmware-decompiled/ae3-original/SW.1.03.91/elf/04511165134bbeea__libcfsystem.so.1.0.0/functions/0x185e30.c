@@ -1,3 +1,4 @@
+// 功能：构造 SystemClientListener 对象。
 // rea decompile_all
 // name: mmi::system::SystemClientListener::SystemClientListener
 // address: 0x185e30

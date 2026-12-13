@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：判断是否为 Checkable。
 // rea decompile_all
 // name: QQuickAbstractButton::isCheckable
 // address: 0x18b0f4

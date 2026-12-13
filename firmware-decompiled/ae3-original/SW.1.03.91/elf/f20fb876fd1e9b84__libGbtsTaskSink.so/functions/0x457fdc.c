@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 DM_AMPM_CONNECT_CHANNEL_RSP_T 消息。
 // rea decompile_all
 // name: DM_AMPM_CONNECT_CHANNEL_RSP_TDes
 // address: 0x457fdc

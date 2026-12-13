@@ -1,3 +1,4 @@
+// 功能：CpManager：设置 Property。
 // rea decompile_all
 // name: mmi::cp::CpManager::setProperty
 // address: 0x217e30

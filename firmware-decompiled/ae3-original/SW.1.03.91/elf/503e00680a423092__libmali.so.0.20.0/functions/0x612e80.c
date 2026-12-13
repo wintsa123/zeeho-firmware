@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度、逐字节比较两段内存的操作。
 // rea decompile_all
 // name: FUN_00612e80
 // address: 0x612e80

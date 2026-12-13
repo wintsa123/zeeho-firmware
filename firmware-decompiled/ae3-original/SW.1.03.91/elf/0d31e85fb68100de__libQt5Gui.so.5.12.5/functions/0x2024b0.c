@@ -1,3 +1,4 @@
+// 功能：QPlatformWindow：设置 Parent。
 // rea decompile_all
 // name: QPlatformWindow::setParent
 // address: 0x2024b0

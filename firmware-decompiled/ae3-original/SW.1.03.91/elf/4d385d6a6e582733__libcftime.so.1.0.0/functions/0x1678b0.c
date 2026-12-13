@@ -1,3 +1,4 @@
+// 功能：TimeManager：通知 TimeCalibratUpdated。
 // rea decompile_all
 // name: mmi::time::TimeManager::notifyTimeCalibratUpdated
 // address: 0x1678b0

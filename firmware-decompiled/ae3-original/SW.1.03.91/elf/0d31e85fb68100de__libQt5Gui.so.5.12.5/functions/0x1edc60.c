@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processPlatformPanelEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processPlatformPanelEvent
 // address: 0x1edc60

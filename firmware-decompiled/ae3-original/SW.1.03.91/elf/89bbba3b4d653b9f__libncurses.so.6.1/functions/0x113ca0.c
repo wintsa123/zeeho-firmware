@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_init_pair，不传入参数。
 // rea decompile_all
 // name: _nc_init_pair
 // address: 0x113ca0

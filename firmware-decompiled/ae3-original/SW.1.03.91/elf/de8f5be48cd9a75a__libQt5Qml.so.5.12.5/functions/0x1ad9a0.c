@@ -1,3 +1,4 @@
+// 功能：将调用转交给 baseMetaObject。
 // rea decompile_all
 // name: QQmlType::baseMetaObject
 // address: 0x1ad9a0

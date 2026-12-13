@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isBound。
 // rea decompile_all
 // name: QOpenGLTexture::isBound
 // address: 0x1e90c0

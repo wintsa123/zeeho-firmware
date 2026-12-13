@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlData::releaseDeferredData。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlData::releaseDeferredData
 // address: 0x1821e0

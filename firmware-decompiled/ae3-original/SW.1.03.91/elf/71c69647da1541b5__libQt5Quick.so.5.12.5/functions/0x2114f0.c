@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentEvent。
 // rea decompile_all
 // name: QQuickPointerHandler::currentEvent
 // address: 0x2114f0

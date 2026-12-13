@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、__assert_fail 的调用。
 // rea decompile_all
 // name: FUN_001d6800
 // address: 0x1d6800

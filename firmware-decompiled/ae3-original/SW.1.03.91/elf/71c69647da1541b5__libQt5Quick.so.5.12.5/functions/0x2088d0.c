@@ -1,3 +1,4 @@
+// 功能：QQuickPointerHandler：处理 PointerEventImpl。
 // rea decompile_all
 // name: QQuickPointerHandler::handlePointerEventImpl
 // address: 0x2088d0

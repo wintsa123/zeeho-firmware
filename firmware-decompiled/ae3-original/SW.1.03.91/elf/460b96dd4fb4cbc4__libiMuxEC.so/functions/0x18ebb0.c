@@ -1,3 +1,4 @@
+// 功能：调用 d2i_ECPKParameters 并返回其结果。
 // rea decompile_all
 // name: d2i_ECPKParameters
 // address: 0x18ebb0

@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：判断是否为 Opened。
 // rea decompile_all
 // name: QQuickPopup::isOpened
 // address: 0x1b99a4

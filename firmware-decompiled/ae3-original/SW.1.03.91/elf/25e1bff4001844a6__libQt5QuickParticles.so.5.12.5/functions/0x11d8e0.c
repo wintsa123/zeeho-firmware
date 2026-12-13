@@ -1,3 +1,4 @@
+// 功能：将调用转交给 searchNextFreeGroupId。
 // rea decompile_all
 // name: QQuickParticleSystem::searchNextFreeGroupId
 // address: 0x11d8e0

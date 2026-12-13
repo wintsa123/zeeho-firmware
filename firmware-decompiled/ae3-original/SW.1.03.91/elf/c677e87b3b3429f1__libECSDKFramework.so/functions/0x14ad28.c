@@ -1,3 +1,4 @@
+// 功能：析构 Content 对象。
 // rea decompile_all
 // name: ECVariant::Content<std::__cxx11::string>::~Content
 // address: 0x14ad28

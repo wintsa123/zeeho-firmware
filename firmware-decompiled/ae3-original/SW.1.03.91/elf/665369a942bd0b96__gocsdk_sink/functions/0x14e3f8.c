@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 str_to_addr、gettimeofday 的调用。
 // rea decompile_all
 // name: FUN_0014e3f8
 // address: 0x14e3f8

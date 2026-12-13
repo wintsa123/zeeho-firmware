@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 DM_HCI_READ_EXTENDED_INQUIRY_RESPONSE_DATA_CFM_TSer。
 // rea decompile_all
 // name: FUN_0046d924
 // address: 0x46d924

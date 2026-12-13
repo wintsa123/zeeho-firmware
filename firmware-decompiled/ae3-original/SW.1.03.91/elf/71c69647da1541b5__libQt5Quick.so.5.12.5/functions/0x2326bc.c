@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QQuickStateOperation::setState 的调用。
 // rea decompile_all
 // name: FUN_002326bc
 // address: 0x2326bc

@@ -1,3 +1,4 @@
+// 功能：VehicleInfoManagerService：处理 UpkeepData。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManagerService::handleUpkeepData
 // address: 0x111410

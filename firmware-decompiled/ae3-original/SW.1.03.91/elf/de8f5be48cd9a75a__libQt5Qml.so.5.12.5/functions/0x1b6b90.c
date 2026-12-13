@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generateFromQml。
 // rea decompile_all
 // name: QmlIR::IRBuilder::generateFromQml
 // address: 0x1b6b90

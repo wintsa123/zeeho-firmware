@@ -1,3 +1,4 @@
+// 功能：将调用转交给 testAndParseUri。
 // rea decompile_all
 // name: QCss::Parser::testAndParseUri
 // address: 0x1e30a0

@@ -1,3 +1,4 @@
+// 功能：NetlinkEvent：读取 Action。
 // rea decompile_all
 // name: NetlinkEvent::getAction
 // address: 0x11d6e0

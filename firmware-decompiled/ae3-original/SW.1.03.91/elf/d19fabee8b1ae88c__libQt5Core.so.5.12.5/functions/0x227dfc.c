@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QDateTimeParser::sectionSize。
 // rea decompile_all
 // name: FUN_00227dfc
 // address: 0x227dfc

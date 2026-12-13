@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_errmsg。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_errmsg
 // address: 0x11bea0

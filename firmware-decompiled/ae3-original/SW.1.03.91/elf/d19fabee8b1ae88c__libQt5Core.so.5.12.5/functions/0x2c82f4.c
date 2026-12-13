@@ -1,3 +1,4 @@
+// 功能：调用 QMetaObject::activate 分发 Qt 信号。
 // rea decompile_all
 // name: QCoreApplication::aboutToQuit
 // address: 0x2c82f4

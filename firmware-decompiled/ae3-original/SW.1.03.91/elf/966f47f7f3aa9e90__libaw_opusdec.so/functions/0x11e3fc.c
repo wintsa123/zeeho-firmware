@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_insertion_sort_increasing_all_values_int16 的调用。
 // rea decompile_all
 // name: FUN_0011e3fc
 // address: 0x11e3fc

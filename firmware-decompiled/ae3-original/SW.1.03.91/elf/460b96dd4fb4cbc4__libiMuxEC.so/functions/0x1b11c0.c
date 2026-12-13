@@ -1,3 +1,4 @@
+// 功能：将调用转交给 node_create。
 // rea decompile_all
 // name: plist_new_node
 // address: 0x1b11c0

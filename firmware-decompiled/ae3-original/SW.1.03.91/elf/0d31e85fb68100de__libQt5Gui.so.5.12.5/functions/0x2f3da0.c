@@ -1,3 +1,4 @@
+// 功能：QColor：设置 CmykF。
 // rea decompile_all
 // name: QColor::setCmykF
 // address: 0x2f3da0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*param_1 + (ulong)param_2 * 8) 的值。
 // rea decompile_all
 // name: egl_color_buffer_group_get_layer
 // address: 0x309780

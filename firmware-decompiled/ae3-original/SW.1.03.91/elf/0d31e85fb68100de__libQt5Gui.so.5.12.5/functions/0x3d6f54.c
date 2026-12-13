@@ -1,3 +1,4 @@
+// 功能：QPlatformDialogHelper：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QPlatformDialogHelper::metaObject
 // address: 0x3d6f54

@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：写入 OutputBuf。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::writeOutputBuf
 // address: 0x108a44

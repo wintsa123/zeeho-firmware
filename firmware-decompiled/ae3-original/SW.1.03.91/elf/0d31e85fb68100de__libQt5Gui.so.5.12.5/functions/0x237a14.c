@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::QTransform、trueMatrix 的调用。
 // rea decompile_all
 // name: QImage::trueMatrix
 // address: 0x237a14

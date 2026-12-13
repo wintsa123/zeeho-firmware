@@ -1,3 +1,4 @@
+// 功能：调用 gethostbyname 并返回其结果。
 // rea decompile_all
 // name: BIO_gethostbyname
 // address: 0x1914a8

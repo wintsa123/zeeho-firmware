@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x98。
 // rea decompile_all
 // name: snd_pcm_status_sizeof
 // address: 0x15db88

@@ -1,3 +1,4 @@
+// 功能：PXC：发送 RequestAppStopService。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendRequestAppStopService
 // address: 0x20c808

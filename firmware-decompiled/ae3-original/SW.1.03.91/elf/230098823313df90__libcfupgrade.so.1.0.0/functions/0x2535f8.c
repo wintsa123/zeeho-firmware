@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::UpgradeRpcRequestHandler,std::default_delete<mmi::upgrade::UpgradeRpcRequestHandler>>::unique_ptr<std::default_delete<mmi::upgrade::UpgradeRpcRequestHandler>,void>
 // address: 0x2535f8

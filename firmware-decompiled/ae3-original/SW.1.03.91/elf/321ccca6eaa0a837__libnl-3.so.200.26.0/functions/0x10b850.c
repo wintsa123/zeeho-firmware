@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010abf0。
 // rea decompile_all
 // name: nl_cache_pickup
 // address: 0x10b850

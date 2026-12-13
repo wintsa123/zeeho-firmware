@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rtnl_addr_get_preferred_lifetime
 // address: 0x11ee84

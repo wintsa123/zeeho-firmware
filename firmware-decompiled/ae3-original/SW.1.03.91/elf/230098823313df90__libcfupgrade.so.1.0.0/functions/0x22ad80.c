@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_erase，不传入参数。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_erase
 // address: 0x22ad80

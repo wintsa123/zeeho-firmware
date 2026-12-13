@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::Condition::Condition、mmi::utils::defaultFutureHolder 的调用。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManager::getPowerConsumption
 // address: 0x126c58

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_mixer_class_malloc、snd_mixer_class_set_event 的调用。
 // rea decompile_all
 // name: snd1_mixer_simple_none_register
 // address: 0x153d34

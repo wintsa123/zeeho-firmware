@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QKeySequence::QKeySequence、QKeySequence 的调用。
 // rea decompile_all
 // name: FUN_00227ff4
 // address: 0x227ff4

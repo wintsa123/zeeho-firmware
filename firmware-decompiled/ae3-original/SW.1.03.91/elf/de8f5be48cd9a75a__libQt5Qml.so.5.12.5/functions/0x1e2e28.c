@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 statement、condition 的调用。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::visit
 // address: 0x1e2e28

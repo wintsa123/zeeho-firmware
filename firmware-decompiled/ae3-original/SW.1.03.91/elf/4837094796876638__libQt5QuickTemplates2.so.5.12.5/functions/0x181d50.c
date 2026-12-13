@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vertical。
 // rea decompile_all
 // name: QQuickScrollBarAttached::vertical
 // address: 0x181d50

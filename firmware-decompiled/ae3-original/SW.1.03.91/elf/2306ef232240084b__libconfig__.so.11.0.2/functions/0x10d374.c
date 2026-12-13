@@ -1,3 +1,4 @@
+// 功能：解析 hex64。
 // rea decompile_all
 // name: parse_hex64
 // address: 0x10d374

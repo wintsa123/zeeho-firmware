@@ -1,3 +1,4 @@
+// 功能：QTextOption：设置 Tabs。
 // rea decompile_all
 // name: QTextOption::setTabs
 // address: 0x1ec9f0

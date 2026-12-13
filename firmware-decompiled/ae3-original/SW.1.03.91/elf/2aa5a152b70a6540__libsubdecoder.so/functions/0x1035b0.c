@@ -1,3 +1,4 @@
+// 功能：写入 u_long_int。
 // rea decompile_all
 // name: write_u_long_int
 // address: 0x1035b0

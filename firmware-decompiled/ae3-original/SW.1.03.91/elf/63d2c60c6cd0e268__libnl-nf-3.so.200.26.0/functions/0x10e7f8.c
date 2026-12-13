@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnlmsg_exp_parse、nfnl_exp_put 的调用。
 // rea decompile_all
 // name: FUN_0010e7f8
 // address: 0x10e7f8

@@ -1,3 +1,4 @@
+// 功能：读取 headers。
 // rea decompile_all
 // name: get_headers
 // address: 0x435330

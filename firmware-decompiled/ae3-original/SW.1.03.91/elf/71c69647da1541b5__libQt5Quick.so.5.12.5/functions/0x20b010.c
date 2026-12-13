@@ -1,3 +1,4 @@
+// 功能：将调用转交给 determinant。
 // rea decompile_all
 // name: QSGMaterialShader::RenderState::determinant
 // address: 0x20b010

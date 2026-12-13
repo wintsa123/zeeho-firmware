@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _obstack_newchunk。
 // rea decompile_all
 // name: <EXTERNAL>::_obstack_newchunk
 // address: 0x10bad0

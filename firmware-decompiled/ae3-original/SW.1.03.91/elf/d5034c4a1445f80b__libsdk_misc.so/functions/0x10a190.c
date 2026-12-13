@@ -1,3 +1,4 @@
+// 功能：调用 subtractTimevals 并返回其结果。
 // rea decompile_all
 // name: android::DurationTimer::subtractTimevals
 // address: 0x10a190

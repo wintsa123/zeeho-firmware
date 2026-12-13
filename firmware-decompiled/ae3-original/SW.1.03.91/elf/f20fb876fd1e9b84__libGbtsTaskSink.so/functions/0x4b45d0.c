@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtSppControlInd 消息。
 // rea decompile_all
 // name: CsrBtSppControlIndDes
 // address: 0x4b45d0

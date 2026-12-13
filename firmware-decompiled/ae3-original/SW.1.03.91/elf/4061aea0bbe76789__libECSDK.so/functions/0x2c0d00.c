@@ -1,3 +1,4 @@
+// 功能：发送 auth_request。
 // rea decompile_all
 // name: send_auth_request
 // address: 0x2c0d00

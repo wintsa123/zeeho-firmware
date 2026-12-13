@@ -1,3 +1,4 @@
+// 功能：QParallelAnimationGroup：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QParallelAnimationGroup::qt_metacast
 // address: 0x19b434

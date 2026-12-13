@@ -1,3 +1,4 @@
+// 功能：调用 X509V3_get_value_int 并返回其结果。
 // rea decompile_all
 // name: X509V3_get_value_int
 // address: 0x194a20

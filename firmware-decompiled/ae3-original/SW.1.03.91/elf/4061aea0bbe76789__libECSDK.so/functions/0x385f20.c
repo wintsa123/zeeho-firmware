@@ -1,3 +1,4 @@
+// 功能：ostream：执行赋值操作。
 // rea decompile_all
 // name: std::ostream::operator=
 // address: 0x385f20

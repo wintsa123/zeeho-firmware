@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ReturnAudioFrameBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::ReturnAudioFrameBuffer
 // address: 0x102490

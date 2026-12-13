@@ -1,3 +1,4 @@
+// 功能：QQuickItem：判断是否为 UnderMouse。
 // rea decompile_all
 // name: QQuickItem::isUnderMouse
 // address: 0x2b2984

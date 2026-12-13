@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_sw_params_current、snd_pcm_sw_params_set_start_threshold 的调用。
 // rea decompile_all
 // name: FUN_001642ec
 // address: 0x1642ec

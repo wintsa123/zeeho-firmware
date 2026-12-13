@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmL2caAmpMoveInd 消息。
 // rea decompile_all
 // name: CsrBtCmL2caAmpMoveIndDes
 // address: 0x43ef9c

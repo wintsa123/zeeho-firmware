@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GOCBT_AVRCP_SetPlayerAPPValue。
 // rea decompile_all
 // name: <EXTERNAL>::GOCBT_AVRCP_SetPlayerAPPValue
 // address: 0x4182e0

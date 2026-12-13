@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<asio::detail::posix_thread::func<asio::detail::scheduler::thread_function,std::allocator<void>>>>::destroy<asio::detail::posix_thread::func<asio::detail::scheduler::thread_function,std::allocator<void>>>
 // address: 0x1e4550

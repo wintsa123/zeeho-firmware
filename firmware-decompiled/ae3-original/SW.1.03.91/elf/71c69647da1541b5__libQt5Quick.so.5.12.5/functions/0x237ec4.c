@@ -1,3 +1,4 @@
+// 功能：QQuickStateGroup：查找 状态。
 // rea decompile_all
 // name: QQuickStateGroup::findState
 // address: 0x237ec4

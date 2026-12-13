@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BitStreamAddOneBitstream 的调用。
 // rea decompile_all
 // name: h264_rencode_frame
 // address: 0x12ebe0

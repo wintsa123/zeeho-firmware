@@ -1,3 +1,4 @@
+// 功能：读取 QQuickSwipe 的位置。
 // rea decompile_all
 // name: QQuickSwipe::position
 // address: 0x1ccb40

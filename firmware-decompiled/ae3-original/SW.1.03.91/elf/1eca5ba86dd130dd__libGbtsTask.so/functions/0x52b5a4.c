@@ -1,3 +1,4 @@
+// 功能：比较两个字符串 并返回调用结果。
 // rea decompile_all
 // name: CsrUtf8StrCmp
 // address: 0x52b5a4

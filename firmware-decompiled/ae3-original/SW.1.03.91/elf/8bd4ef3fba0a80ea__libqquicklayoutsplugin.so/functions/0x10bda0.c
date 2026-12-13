@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGridLayoutEngine::insertItem。
 // rea decompile_all
 // name: <EXTERNAL>::QGridLayoutEngine::insertItem
 // address: 0x10bda0

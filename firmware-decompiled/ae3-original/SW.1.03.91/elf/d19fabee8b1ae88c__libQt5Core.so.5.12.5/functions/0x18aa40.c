@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromRawData。
 // rea decompile_all
 // name: QString::fromRawData
 // address: 0x18aa40

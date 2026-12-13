@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickRangeSlider::qt_metacast。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickRangeSlider::qt_metacast
 // address: 0x132b80

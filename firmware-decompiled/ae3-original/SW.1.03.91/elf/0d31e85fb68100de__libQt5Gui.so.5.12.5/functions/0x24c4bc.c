@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::detach_grow、QPen::QPen 的调用。
 // rea decompile_all
 // name: FUN_0024c4bc
 // address: 0x24c4bc

@@ -1,3 +1,4 @@
+// 功能：构造 service_id 对象。
 // rea decompile_all
 // name: asio::detail::service_id<asio::detail::resolver_thread_pool>::service_id
 // address: 0x1e5f90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSupportedWritingSystems::QSupportedWritingSystems、QSupportedWritingSystems::setSupported 的调用。
 // rea decompile_all
 // name: QPlatformFontDatabase::writingSystemsFromTrueTypeBits
 // address: 0x2d3f88

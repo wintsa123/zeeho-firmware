@@ -1,3 +1,4 @@
+// 功能：Socket：停止 Select。
 // rea decompile_all
 // name: CarbitECSDK::Socket::stopSelect
 // address: 0x26f9c0

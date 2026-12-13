@@ -1,3 +1,4 @@
+// 功能：将调用转交给 open，不传入参数。
 // rea decompile_all
 // name: std::__basic_file<char>::open
 // address: 0x1e6a10

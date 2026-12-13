@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_length_error、allocator 的调用。
 // rea decompile_all
 // name: std::string::_Rep::_S_create
 // address: 0x1f22c4

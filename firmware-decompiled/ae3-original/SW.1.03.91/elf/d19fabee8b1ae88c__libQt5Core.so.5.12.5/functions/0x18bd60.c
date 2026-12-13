@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dataChanged。
 // rea decompile_all
 // name: QAbstractItemModel::dataChanged
 // address: 0x18bd60

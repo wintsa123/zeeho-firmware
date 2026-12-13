@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_screen_of、wsyncdown 的调用。
 // rea decompile_all
 // name: wnoutrefresh
 // address: 0x11cb54

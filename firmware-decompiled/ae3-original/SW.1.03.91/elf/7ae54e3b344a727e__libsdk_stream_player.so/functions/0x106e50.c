@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::HwDisplay::aut_hwd_layer_set_rect。
 // rea decompile_all
 // name: <EXTERNAL>::android::HwDisplay::aut_hwd_layer_set_rect
 // address: 0x106e50

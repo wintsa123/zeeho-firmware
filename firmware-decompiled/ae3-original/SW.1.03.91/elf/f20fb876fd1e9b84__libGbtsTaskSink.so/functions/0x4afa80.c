@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSdReadServicesCancelReq 消息。
 // rea decompile_all
 // name: CsrBtSdReadServicesCancelReqSer
 // address: 0x4afa80

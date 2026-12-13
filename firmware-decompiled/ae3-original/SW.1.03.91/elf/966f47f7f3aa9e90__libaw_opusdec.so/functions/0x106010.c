@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _celt_autocorr，不传入参数。
 // rea decompile_all
 // name: _celt_autocorr
 // address: 0x106010

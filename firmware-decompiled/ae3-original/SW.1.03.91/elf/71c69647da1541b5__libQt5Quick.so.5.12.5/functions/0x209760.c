@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fontKey。
 // rea decompile_all
 // name: QSGDefaultRenderContext::fontKey
 // address: 0x209760

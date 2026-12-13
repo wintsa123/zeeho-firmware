@@ -1,3 +1,4 @@
+// 功能：处理 SppControlInd。
 // rea decompile_all
 // name: handleSppControlInd
 // address: 0x361080

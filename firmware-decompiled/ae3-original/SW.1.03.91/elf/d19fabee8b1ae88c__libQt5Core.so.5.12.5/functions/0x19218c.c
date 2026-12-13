@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAnimationDriver::isRunning、stopAnimationDriver 的调用。
 // rea decompile_all
 // name: QUnifiedTimer::installAnimationDriver
 // address: 0x19218c

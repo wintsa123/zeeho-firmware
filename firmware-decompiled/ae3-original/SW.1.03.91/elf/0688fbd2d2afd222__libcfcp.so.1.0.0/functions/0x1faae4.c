@@ -1,3 +1,4 @@
+// 功能：创建对象并返回管理该对象的共享指针。
 // rea decompile_all
 // name: std::make_shared<mmi::cp::CpUartHandler,char_const(&)[11],cfcp_adv_channel_t>
 // address: 0x1faae4

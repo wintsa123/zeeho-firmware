@@ -1,3 +1,4 @@
+// 功能：构造 EventManager 对象。
 // rea decompile_all
 // name: CarbitECSDK::EventManager::EventManager
 // address: 0x24dc68

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextArea 的 focusReasonChanged 信号。
 // rea decompile_all
 // name: QQuickTextArea::focusReasonChanged
 // address: 0x1e7830

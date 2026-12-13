@@ -1,3 +1,4 @@
+// 功能：调用 pipe 并返回其结果。
 // rea decompile_all
 // name: outsig_init
 // address: 0x27c310

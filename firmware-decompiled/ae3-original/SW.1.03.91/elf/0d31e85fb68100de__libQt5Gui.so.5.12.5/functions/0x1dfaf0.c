@@ -1,3 +1,4 @@
+// 功能：QPainterPathStroker：设置 DashPattern。
 // rea decompile_all
 // name: QPainterPathStroker::setDashPattern
 // address: 0x1dfaf0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlDelegateModel::setWatchedRoles。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlDelegateModel::setWatchedRoles
 // address: 0x184fe0

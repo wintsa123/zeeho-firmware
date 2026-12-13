@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 flatChanged 信号。
 // rea decompile_all
 // name: QQuickComboBox::flatChanged
 // address: 0x1dacec

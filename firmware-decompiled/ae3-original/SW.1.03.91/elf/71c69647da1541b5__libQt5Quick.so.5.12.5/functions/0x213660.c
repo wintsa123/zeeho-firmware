@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：绘制 OrderChildItems。
 // rea decompile_all
 // name: QQuickItemPrivate::paintOrderChildItems
 // address: 0x213660

@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：启动 Airplay。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::startAirplay
 // address: 0x137ec0

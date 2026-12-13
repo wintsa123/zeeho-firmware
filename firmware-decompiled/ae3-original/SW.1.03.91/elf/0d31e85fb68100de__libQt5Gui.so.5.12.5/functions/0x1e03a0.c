@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanupCustomStage。
 // rea decompile_all
 // name: QOpenGLEngineSharedShaders::cleanupCustomStage
 // address: 0x1e03a0

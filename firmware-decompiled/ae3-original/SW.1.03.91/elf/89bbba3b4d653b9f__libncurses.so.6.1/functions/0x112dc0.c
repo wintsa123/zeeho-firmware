@@ -1,3 +1,4 @@
+// 功能：将调用转交给 winsdelln，不传入参数。
 // rea decompile_all
 // name: winsdelln
 // address: 0x112dc0

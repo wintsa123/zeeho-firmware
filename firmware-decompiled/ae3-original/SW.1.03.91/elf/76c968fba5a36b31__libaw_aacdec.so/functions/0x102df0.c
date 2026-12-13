@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Uncouple_SBRNoise，不传入参数。
 // rea decompile_all
 // name: Uncouple_SBRNoise
 // address: 0x102df0

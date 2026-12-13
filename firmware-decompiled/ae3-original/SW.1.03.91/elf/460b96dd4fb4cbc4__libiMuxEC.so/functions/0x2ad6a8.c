@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DSA_OpenSSL 的调用。
 // rea decompile_all
 // name: DSA_get_default_method
 // address: 0x2ad6a8

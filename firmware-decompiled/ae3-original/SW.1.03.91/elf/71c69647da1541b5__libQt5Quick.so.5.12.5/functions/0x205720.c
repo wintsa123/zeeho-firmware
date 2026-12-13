@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::worldTransform。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::worldTransform
 // address: 0x205720

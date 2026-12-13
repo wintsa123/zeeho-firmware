@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 4GUpgrade 日志“4G usb status is in boot mode now”。
 // rea decompile_all
 // name: mmi::upgrade::FourGUpgrade::prepare
 // address: 0x2a8380

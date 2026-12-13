@@ -1,3 +1,4 @@
+// 功能：调用 QQuickSpinBox::displayTextChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001c55e8
 // address: 0x1c55e8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_VERIFY_PARAM_new、BIO_printf 的调用。
 // rea decompile_all
 // name: FUN_00444164
 // address: 0x444164

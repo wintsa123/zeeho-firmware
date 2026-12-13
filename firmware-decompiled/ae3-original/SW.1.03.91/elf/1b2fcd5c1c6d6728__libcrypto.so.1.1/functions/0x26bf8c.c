@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509v3_get_ext。
 // rea decompile_all
 // name: TS_REQ_get_ext
 // address: 0x26bf8c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickScrollView::componentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickScrollView::componentComplete
 // address: 0x1323a0

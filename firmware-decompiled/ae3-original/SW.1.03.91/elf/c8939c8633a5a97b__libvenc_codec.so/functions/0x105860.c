@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _InitSPS，不传入参数。
 // rea decompile_all
 // name: _InitSPS
 // address: 0x105860

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_stats。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_stats
 // address: 0x402870

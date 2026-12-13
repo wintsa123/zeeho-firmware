@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (uint)(byte)(&DAT_012b4ac0)[uVar6] + param_2 分派处理分支。
 // rea decompile_all
 // name: FUN_00e5df44
 // address: 0xe5df44

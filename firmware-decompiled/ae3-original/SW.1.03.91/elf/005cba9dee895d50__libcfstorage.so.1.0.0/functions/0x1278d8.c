@@ -1,3 +1,4 @@
+// 功能：CfSqliteStorage：设置 Bytes。
 // rea decompile_all
 // name: mmi::utils::CfSqliteStorage::setBytes
 // address: 0x1278d8

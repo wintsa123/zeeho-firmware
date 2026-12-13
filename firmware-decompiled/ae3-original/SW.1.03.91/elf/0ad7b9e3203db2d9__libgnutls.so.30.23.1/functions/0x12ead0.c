@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_session_set_verify_function，不传入参数。
 // rea decompile_all
 // name: gnutls_session_set_verify_function
 // address: 0x12ead0

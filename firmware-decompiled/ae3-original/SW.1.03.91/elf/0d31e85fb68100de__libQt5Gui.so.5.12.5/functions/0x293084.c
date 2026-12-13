@@ -1,3 +1,4 @@
+// 功能：读取 QTextLine 的高度。
 // rea decompile_all
 // name: QTextLine::height
 // address: 0x293084

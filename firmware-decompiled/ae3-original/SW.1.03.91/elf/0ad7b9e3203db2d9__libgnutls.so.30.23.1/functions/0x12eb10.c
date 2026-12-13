@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_mpz_random。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_mpz_random
 // address: 0x12eb10

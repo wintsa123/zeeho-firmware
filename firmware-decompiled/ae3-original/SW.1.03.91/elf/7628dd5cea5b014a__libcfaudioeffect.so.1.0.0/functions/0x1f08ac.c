@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回起始迭代器。
 // rea decompile_all
 // name: std::initializer_list<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>>::begin
 // address: 0x1f08ac

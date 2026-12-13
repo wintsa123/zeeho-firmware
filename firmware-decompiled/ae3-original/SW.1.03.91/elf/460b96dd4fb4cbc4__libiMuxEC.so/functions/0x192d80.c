@@ -1,3 +1,4 @@
+// 功能：将调用转交给 skipSpaces。
 // rea decompile_all
 // name: Json::OurReader::skipSpaces
 // address: 0x192d80

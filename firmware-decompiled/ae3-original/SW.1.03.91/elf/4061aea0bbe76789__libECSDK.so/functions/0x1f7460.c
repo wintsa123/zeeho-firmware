@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 HardwareAuthState。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendHardwareAuthState
 // address: 0x1f7460

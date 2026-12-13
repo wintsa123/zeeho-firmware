@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见分配清零的内存、复制字符串的操作。
 // rea decompile_all
 // name: SSLv3_client_method
 // address: 0x1039c8

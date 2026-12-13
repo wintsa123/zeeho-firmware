@@ -1,3 +1,4 @@
+// 功能：将调用转交给 boundNames，不传入参数。
 // rea decompile_all
 // name: QQmlJS::AST::FormalParameterList::boundNames
 // address: 0x1b6780

@@ -1,3 +1,4 @@
+// 功能：读取 DispOp。
 // rea decompile_all
 // name: getDispOp
 // address: 0x1025b8

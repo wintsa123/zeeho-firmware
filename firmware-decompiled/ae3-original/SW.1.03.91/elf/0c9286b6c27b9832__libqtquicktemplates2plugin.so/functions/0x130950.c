@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickMenuItem::componentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickMenuItem::componentComplete
 // address: 0x130950

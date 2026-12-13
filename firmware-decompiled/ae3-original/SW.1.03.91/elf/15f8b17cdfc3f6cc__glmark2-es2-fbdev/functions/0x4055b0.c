@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 jpeg_destroy_decompress。
 // rea decompile_all
 // name: <EXTERNAL>::jpeg_destroy_decompress
 // address: 0x4055b0

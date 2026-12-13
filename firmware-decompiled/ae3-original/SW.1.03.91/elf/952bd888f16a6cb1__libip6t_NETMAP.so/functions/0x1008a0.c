@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_ip6mask_to_cidr。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_ip6mask_to_cidr
 // address: 0x1008a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QPageSize::isValid。
 // rea decompile_all
 // name: QPageLayout::isValid
 // address: 0x31eb50

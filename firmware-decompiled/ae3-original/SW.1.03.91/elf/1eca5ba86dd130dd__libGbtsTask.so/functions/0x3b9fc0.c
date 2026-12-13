@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgSendAtResponse、CsrBtHfgSendAtBindSupport 的调用。
 // rea decompile_all
 // name: CsrBtHfgAtBindTest
 // address: 0x3b9fc0

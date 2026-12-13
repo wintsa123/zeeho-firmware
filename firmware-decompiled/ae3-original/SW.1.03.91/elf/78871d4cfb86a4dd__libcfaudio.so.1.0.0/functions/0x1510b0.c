@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recoveryVolume。
 // rea decompile_all
 // name: mmi::audio::AudioManagerService::recoveryVolume
 // address: 0x1510b0

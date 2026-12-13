@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newString、QQmlListModel::data 的调用。
 // rea decompile_all
 // name: FUN_003410ec
 // address: 0x3410ec

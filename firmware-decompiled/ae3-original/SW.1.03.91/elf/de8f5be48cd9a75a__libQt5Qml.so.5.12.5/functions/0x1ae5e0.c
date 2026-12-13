@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lookupNameInExportTable。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::lookupNameInExportTable
 // address: 0x1ae5e0

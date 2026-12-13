@@ -1,3 +1,4 @@
+// 功能：析构 ECGpsSatelliteStatus 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECGpsSatelliteStatus::~ECGpsSatelliteStatus
 // address: 0x136070

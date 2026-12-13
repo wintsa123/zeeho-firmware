@@ -1,3 +1,4 @@
+// 功能：将调用转交给 draw。
 // rea decompile_all
 // name: QEglFSCursor::draw
 // address: 0x125ec0

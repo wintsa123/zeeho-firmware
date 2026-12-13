@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：设置 Action。
 // rea decompile_all
 // name: QQuickAbstractButton::setAction
 // address: 0x187ff0

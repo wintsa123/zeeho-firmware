@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QImageData::~QImageData。
 // rea decompile_all
 // name: FUN_0023f988
 // address: 0x23f988

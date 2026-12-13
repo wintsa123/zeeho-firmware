@@ -1,3 +1,4 @@
+// 功能：调用 QQuickRangeSliderNode::visualPositionChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickRangeSlider::mirrorChange
 // address: 0x1bf84c

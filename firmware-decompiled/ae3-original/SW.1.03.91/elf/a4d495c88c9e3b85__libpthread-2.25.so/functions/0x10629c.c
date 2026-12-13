@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、stack_list_del 的调用。
 // rea decompile_all
 // name: FUN_0010629c
 // address: 0x10629c

@@ -1,3 +1,4 @@
+// 功能：读取 DC_311。
 // rea decompile_all
 // name: getDC_311
 // address: 0x117220

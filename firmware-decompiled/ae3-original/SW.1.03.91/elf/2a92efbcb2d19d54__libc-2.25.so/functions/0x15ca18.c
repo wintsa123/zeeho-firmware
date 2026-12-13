@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dcgettext、asprintf 的调用。
 // rea decompile_all
 // name: psignal
 // address: 0x15ca18

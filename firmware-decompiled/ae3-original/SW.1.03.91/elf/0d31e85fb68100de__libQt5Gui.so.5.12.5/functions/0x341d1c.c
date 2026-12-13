@@ -1,3 +1,4 @@
+// 功能：析构 QPainterPath 对象。
 // rea decompile_all
 // name: QPainterPath::~QPainterPath
 // address: 0x341d1c

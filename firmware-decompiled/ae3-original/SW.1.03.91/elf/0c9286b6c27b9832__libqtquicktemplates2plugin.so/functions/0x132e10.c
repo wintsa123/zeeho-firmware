@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSlider::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSlider::metaObject
 // address: 0x132e10

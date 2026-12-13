@@ -1,3 +1,4 @@
+// 功能：调用 i2a_ASN1_OBJECT 并返回其结果。
 // rea decompile_all
 // name: i2a_ASN1_OBJECT
 // address: 0x194d50

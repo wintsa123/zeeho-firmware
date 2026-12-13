@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2PictureHeaderAction。
 // rea decompile_all
 // name: Mpeg2PictureHeaderAction
 // address: 0x102a20

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPropertyAnimation 的 targetChanged 信号。
 // rea decompile_all
 // name: QQuickPropertyAnimation::targetChanged
 // address: 0x223be4

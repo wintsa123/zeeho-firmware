@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、OPENSSL_init_ssl 的调用。
 // rea decompile_all
 // name: SSL_CTX_new
 // address: 0x13315c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x300c 写入 plVar2 偏移 3 处的操作。
 // rea decompile_all
 // name: mali_egl_image_get_buffer_ext_type
 // address: 0x31a280

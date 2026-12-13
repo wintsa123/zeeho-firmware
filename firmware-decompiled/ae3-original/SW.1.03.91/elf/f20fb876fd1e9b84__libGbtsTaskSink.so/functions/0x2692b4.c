@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 _DAT_007350b0 是否为空。
 // rea decompile_all
 // name: ap_is_uart_logcat
 // address: 0x2692b4

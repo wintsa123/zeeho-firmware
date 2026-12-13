@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLeAdvertiseCfm 消息。
 // rea decompile_all
 // name: CsrBtCmLeAdvertiseCfmSer
 // address: 0x43abf8

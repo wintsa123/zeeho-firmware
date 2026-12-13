@@ -1,3 +1,4 @@
+// 功能：QQuickGradientStop：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickGradientStop::metaObject
 // address: 0x2c1610

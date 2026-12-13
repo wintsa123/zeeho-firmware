@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 set_log_level。
 // rea decompile_all
 // name: <EXTERNAL>::set_log_level
 // address: 0x11b9a0

@@ -1,3 +1,4 @@
+// 功能：QOpenGL2PaintEngineEx：绘制 TextItem。
 // rea decompile_all
 // name: QOpenGL2PaintEngineEx::drawTextItem
 // address: 0x3afe04

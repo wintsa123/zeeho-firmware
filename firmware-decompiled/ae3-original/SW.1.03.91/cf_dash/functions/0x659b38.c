@@ -1,3 +1,4 @@
+// 功能：CallRecordPage：处理 RecordListChanged 事件。
 // rea decompile_all
 // name: CallRecordPage::onRecordListChanged
 // address: 0x659b38

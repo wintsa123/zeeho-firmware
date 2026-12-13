@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlTypeLoader::trimCache。
 // rea decompile_all
 // name: QQmlEngine::trimComponentCache
 // address: 0x2bf318

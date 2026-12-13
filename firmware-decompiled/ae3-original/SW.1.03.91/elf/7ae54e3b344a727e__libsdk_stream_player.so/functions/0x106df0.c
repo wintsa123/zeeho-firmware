@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 g2dUnit。
 // rea decompile_all
 // name: <EXTERNAL>::g2dUnit
 // address: 0x106df0

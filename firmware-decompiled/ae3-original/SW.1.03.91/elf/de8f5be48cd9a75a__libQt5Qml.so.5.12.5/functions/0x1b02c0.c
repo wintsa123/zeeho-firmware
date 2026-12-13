@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scanToken。
 // rea decompile_all
 // name: QQmlJS::Lexer::scanToken
 // address: 0x1b02c0

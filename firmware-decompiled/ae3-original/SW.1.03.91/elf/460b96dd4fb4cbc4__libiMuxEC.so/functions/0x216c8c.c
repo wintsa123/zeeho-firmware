@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_num_ciphers、ssl3_get_cipher 的调用。
 // rea decompile_all
 // name: FUN_00216c8c
 // address: 0x216c8c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlTableInstanceModel::takeFromReusableItemsPool。
 // rea decompile_all
 // name: FUN_0033cdac
 // address: 0x33cdac

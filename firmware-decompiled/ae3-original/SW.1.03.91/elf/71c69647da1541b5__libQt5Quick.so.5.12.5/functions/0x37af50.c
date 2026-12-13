@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffect 的 blendingChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffect::blendingChanged
 // address: 0x37af50

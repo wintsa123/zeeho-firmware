@@ -1,3 +1,4 @@
+// 功能：调用 X509at_add1_attr_by_NID 并返回其结果。
 // rea decompile_all
 // name: X509at_add1_attr_by_NID
 // address: 0x192ef0

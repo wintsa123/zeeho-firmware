@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_init、__gmpz_import 的调用。
 // rea decompile_all
 // name: nettle_mpz_init_set_str_256_u
 // address: 0x109a80

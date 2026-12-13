@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 umask、putchar_unlocked 的调用。
 // rea decompile_all
 // name: FUN_00465540
 // address: 0x465540

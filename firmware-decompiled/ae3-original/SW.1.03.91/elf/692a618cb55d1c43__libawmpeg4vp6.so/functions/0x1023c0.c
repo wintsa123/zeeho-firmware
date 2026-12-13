@@ -1,3 +1,4 @@
+// 功能：调用 Mp4Vp6MallocDecodeBuffer 并返回其结果。
 // rea decompile_all
 // name: Mp4Vp6MallocDecodeBuffer
 // address: 0x1023c0

@@ -1,3 +1,4 @@
+// 功能：初始化 Mov。
 // rea decompile_all
 // name: initMov
 // address: 0x101f50

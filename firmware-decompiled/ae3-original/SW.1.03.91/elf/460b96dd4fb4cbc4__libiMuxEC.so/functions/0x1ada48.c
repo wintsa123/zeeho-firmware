@@ -1,3 +1,4 @@
+// 功能：Muxer：通知 alldevices。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::notify_alldevices
 // address: 0x1ada48

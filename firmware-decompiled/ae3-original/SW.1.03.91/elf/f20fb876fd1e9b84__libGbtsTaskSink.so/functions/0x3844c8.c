@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmUnRegisterReqSend、CsrBtCml2caUnRegisterReq_struct 的调用。
 // rea decompile_all
 // name: FUN_003844c8
 // address: 0x3844c8

@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 CarBluetooth。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendCarBluetooth
 // address: 0x1f7e48

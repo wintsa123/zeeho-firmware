@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtOpcDisconnectInd 消息。
 // rea decompile_all
 // name: CsrBtOpcDisconnectIndDes
 // address: 0x49f0f0

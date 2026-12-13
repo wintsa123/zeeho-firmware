@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_mod_inverse。
 // rea decompile_all
 // name: <EXTERNAL>::BN_mod_inverse
 // address: 0x4048f0

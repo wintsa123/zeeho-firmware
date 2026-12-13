@@ -1,3 +1,4 @@
+// 功能：将调用转交给 has_other_connection，不传入参数。
 // rea decompile_all
 // name: has_other_connection
 // address: 0x23b750

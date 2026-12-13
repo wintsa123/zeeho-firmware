@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QT_DISTANCEFIELD_BASEFONTSIZE。
 // rea decompile_all
 // name: QT_DISTANCEFIELD_BASEFONTSIZE
 // address: 0x1efb80

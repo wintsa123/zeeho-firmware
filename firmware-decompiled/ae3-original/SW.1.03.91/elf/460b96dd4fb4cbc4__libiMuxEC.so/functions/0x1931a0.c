@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PBKDF2PARAM_free。
 // rea decompile_all
 // name: PBKDF2PARAM_free
 // address: 0x1931a0

@@ -1,3 +1,4 @@
+// 功能：CpManager：设置 SocWakeupState。
 // rea decompile_all
 // name: mmi::cp::CpManager::setSocWakeupState
 // address: 0x218cb8

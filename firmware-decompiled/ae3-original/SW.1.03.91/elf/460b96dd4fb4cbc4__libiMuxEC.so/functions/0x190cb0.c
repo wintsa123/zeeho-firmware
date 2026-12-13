@@ -1,3 +1,4 @@
+// 功能：调用 SSL_peek 并返回其结果。
 // rea decompile_all
 // name: SSL_peek
 // address: 0x190cb0

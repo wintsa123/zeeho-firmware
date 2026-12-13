@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_is_zero、BN_set_word 的调用。
 // rea decompile_all
 // name: BN_GF2m_mod_exp_arr
 // address: 0x1a33fc

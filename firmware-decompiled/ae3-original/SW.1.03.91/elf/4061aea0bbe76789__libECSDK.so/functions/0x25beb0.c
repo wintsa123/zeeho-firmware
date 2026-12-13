@@ -1,3 +1,4 @@
+// 功能：析构 NetworkOTA 对象。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::~NetworkOTA
 // address: 0x25beb0

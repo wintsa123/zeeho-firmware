@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getRequestBootMsg。
 // rea decompile_all
 // name: RS485Device::getRequestBootMsg
 // address: 0x21f350

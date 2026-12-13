@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qCalculateGrowingBlockSize、qBadAlloc 的调用。
 // rea decompile_all
 // name: QListData::detach_grow
 // address: 0x1df258

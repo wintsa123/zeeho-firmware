@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<UDSDevice::OneProgramData,std::allocator<UDSDevice::OneProgramData>>::vector
 // address: 0x22dfd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、localtime_r 的调用。
 // rea decompile_all
 // name: dm_acl_hci_auth_enable_cc
 // address: 0x4d0f14

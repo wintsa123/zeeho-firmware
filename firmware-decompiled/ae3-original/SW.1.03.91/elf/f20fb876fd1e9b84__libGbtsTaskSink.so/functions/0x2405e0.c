@@ -1,3 +1,4 @@
+// 功能：处理 MapcNotificationRegistrationOffInd。
 // rea decompile_all
 // name: handleMapcNotificationRegistrationOffInd
 // address: 0x2405e0

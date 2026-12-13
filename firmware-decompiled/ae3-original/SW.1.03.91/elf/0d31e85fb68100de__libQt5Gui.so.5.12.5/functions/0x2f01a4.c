@@ -1,3 +1,4 @@
+// 功能：QLinearGradient：设置 FinalStop。
 // rea decompile_all
 // name: QLinearGradient::setFinalStop
 // address: 0x2f01a4

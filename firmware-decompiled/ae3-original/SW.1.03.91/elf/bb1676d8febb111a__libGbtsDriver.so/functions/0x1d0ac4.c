@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_watch_goodocom_value、time 的调用。
 // rea decompile_all
 // name: FUN_001d0ac4
 // address: 0x1d0ac4

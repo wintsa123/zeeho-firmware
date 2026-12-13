@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tt_setcbreak、ttsetattr 的调用。
 // rea decompile_all
 // name: ttfd_cbreak
 // address: 0x47a13c

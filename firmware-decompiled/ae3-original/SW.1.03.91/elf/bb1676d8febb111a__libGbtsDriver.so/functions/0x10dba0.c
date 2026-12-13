@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_bt_vendor_download_patch_normal，不传入参数。
 // rea decompile_all
 // name: driver_bt_vendor_download_patch_normal
 // address: 0x10dba0

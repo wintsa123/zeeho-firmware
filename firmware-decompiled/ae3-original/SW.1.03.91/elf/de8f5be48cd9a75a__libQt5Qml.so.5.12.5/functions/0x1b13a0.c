@@ -1,3 +1,4 @@
+// 功能：将调用转交给 populateCache。
 // rea decompile_all
 // name: QQmlImports::populateCache
 // address: 0x1b13a0

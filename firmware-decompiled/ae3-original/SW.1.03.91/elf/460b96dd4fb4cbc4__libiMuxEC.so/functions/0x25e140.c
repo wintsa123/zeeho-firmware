@@ -1,3 +1,4 @@
+// 功能：调用 X509_cmp_time 并返回其结果。
 // rea decompile_all
 // name: X509_cmp_current_time
 // address: 0x25e140

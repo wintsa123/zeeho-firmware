@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemPrivate::dirty。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemPrivate::dirty
 // address: 0x117b30

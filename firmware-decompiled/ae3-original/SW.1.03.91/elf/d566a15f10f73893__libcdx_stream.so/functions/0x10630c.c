@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: streamDLStateIsEos
 // address: 0x10630c

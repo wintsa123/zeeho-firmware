@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_MulDiv、FT_MulFix 的调用。
 // rea decompile_all
 // name: TT_RunIns
 // address: 0x158364

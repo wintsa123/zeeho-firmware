@@ -1,3 +1,4 @@
+// 功能：读取 history_event。
 // rea decompile_all
 // name: get_history_event
 // address: 0x1359c8

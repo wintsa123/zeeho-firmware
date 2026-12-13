@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uploadReqFiles。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::uploadReqFiles
 // address: 0x1e4910

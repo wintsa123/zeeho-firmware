@@ -1,3 +1,4 @@
+// 功能：处理 HfSetVoiceRecognitionInd。
 // rea decompile_all
 // name: handleHfSetVoiceRecognitionInd
 // address: 0x30d7a0

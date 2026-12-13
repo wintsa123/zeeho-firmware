@@ -1,3 +1,4 @@
+// 功能：将调用转交给 computeRemainingSeconds。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::computeRemainingSeconds
 // address: 0x223520

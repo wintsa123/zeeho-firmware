@@ -1,3 +1,4 @@
+// 功能：QQuickDial：设置 Pressed。
 // rea decompile_all
 // name: QQuickDial::setPressed
 // address: 0x1849c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciReadScanEnableCompleteHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciReadScanEnableCompleteHandler
 // address: 0x245ad0

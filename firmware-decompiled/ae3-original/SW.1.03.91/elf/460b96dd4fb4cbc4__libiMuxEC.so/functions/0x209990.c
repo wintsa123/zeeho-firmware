@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、X509_get_pubkey 的调用。
 // rea decompile_all
 // name: ssl3_send_client_key_exchange
 // address: 0x209990

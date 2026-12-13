@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLFramebufferObject::texture。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLFramebufferObject::texture
 // address: 0x111f80

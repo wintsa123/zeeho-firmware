@@ -1,3 +1,4 @@
+// 功能：调用 EVP_CIPHER_flags 并返回其结果。
 // rea decompile_all
 // name: EVP_CIPHER_flags
 // address: 0x199810

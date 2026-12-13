@@ -1,3 +1,4 @@
+// 功能：调用 dictionary_set 并返回其结果。
 // rea decompile_all
 // name: dictionary_set
 // address: 0x101d00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pixman_glyph_get_extents
 // address: 0x137ce8

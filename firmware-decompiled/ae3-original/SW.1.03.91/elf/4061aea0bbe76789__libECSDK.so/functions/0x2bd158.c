@@ -1,3 +1,4 @@
+// 功能：构造 ECHIDConsumerDevice 对象。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDConsumerDevice::ECHIDConsumerDevice
 // address: 0x2bd158

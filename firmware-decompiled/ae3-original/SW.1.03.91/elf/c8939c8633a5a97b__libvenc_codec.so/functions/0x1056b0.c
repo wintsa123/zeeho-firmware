@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H265InitVPS，不传入参数。
 // rea decompile_all
 // name: H265InitVPS
 // address: 0x1056b0

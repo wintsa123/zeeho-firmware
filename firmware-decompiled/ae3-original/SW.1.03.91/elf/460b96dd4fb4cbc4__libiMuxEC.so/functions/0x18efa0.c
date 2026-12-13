@@ -1,3 +1,4 @@
+// 功能：调用 BIO_f_base64 并返回其结果。
 // rea decompile_all
 // name: BIO_f_base64
 // address: 0x18efa0

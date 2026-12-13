@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapcGetMessageList，不传入参数。
 // rea decompile_all
 // name: mapcGetMessageList
 // address: 0x23c630

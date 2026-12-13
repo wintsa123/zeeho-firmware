@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 dump_entries6。
 // rea decompile_all
 // name: <EXTERNAL>::dump_entries6
 // address: 0x4031b0

@@ -1,3 +1,4 @@
+// 功能：QMetaEnumBuilder：判断是否为 Scoped。
 // rea decompile_all
 // name: QMetaEnumBuilder::isScoped
 // address: 0x2db798

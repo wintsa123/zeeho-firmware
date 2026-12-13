@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见分配内存、释放内存的操作。
 // rea decompile_all
 // name: ObexUtilServActivateStartEx
 // address: 0x3866ec

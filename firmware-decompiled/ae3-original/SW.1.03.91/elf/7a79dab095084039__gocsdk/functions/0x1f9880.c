@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 fVar3 + 1.0。
 // rea decompile_all
 // name: FUN_001f9880
 // address: 0x1f9880

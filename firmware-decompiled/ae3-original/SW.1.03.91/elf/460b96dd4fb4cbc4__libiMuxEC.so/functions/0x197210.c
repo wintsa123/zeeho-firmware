@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_set_verify。
 // rea decompile_all
 // name: SSL_set_verify
 // address: 0x197210

@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::audio::AudioCPListener,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::audio::AudioCPListener,mmi::audio::AudioCPListener>
 // address: 0x1660fc

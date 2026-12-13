@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：启用 Sandbox。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::enableSandbox
 // address: 0x1ff820

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_hub_clear_tt_buffer 的调用。
 // rea decompile_all
 // name: FUN_001045f8
 // address: 0x1045f8

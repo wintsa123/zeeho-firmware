@@ -1,3 +1,4 @@
+// 功能：写入 ByteStream。
 // rea decompile_all
 // name: writeByteStream
 // address: 0x1085b0

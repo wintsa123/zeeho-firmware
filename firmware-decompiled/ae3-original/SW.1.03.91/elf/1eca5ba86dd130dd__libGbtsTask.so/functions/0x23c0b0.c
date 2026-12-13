@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtLibAppendPayload，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtLibAppendPayload
 // address: 0x23c0b0

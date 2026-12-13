@@ -1,3 +1,4 @@
+// 功能：_Identity：执行函数调用运算。
 // rea decompile_all
 // name: std::__detail::_Identity::operator()
 // address: 0x1843d0

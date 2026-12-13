@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextEngine::itemize、textLength 的调用。
 // rea decompile_all
 // name: QTextLine::xToCursor
 // address: 0x2976c0

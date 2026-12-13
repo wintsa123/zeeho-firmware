@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toLower_helper、QFactoryLoader::indexOf 的调用。
 // rea decompile_all
 // name: QGenericPluginFactory::create
 // address: 0x1f6254

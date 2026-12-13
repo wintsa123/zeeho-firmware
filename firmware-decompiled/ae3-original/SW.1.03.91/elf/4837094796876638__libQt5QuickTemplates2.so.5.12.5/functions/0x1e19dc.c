@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRangeSlider 的 touchDragThresholdChanged 信号。
 // rea decompile_all
 // name: QQuickRangeSlider::touchDragThresholdChanged
 // address: 0x1e19dc

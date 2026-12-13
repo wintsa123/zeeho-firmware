@@ -1,3 +1,4 @@
+// 功能：调用 QQuickCheckDelegate::nextCheckStateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00196d40
 // address: 0x196d40

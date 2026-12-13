@@ -1,3 +1,4 @@
+// 功能：utils：读取 SystemSettings。
 // rea decompile_all
 // name: mmi::utils::getSystemSettings
 // address: 0x11d45c

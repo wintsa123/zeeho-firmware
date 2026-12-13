@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREADID_current、CRYPTO_THREADID_hash 的调用。
 // rea decompile_all
 // name: ERR_print_errors_cb
 // address: 0x2db9e0

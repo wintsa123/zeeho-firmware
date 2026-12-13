@@ -1,3 +1,4 @@
+// 功能：AbsCpChannelHandler：设置 EnableExceptionLog。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::setEnableExceptionLog
 // address: 0x1e923c

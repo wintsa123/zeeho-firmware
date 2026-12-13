@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 epptr、pptr 的调用。
 // rea decompile_all
 // name: std::streambuf::xsputn
 // address: 0x23c8f0

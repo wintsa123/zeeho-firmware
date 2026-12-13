@@ -1,3 +1,4 @@
+// 功能：QClipboard：发出 Changed。
 // rea decompile_all
 // name: QClipboard::emitChanged
 // address: 0x1eca80

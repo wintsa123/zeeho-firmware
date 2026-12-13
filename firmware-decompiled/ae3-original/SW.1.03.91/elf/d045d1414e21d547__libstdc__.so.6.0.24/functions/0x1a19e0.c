@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __cxxabiv1::__pbase_type_info::__pointer_catch
 // address: 0x1a19e0

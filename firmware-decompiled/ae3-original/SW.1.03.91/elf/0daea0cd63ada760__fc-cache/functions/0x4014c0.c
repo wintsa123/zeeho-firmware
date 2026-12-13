@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcDirCacheClean。
 // rea decompile_all
 // name: <EXTERNAL>::FcDirCacheClean
 // address: 0x4014c0

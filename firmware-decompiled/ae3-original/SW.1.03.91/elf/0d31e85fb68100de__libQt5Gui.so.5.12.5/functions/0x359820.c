@@ -1,3 +1,4 @@
+// 功能：QPen：设置 Cosmetic。
 // rea decompile_all
 // name: QPen::setCosmetic
 // address: 0x359820

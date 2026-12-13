@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_sk_dup。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_sk_dup
 // address: 0x11c980

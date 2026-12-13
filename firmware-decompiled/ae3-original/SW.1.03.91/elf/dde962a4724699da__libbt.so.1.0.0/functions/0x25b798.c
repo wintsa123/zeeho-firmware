@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtPhoneClient 日志“get endCallState error”。
 // rea decompile_all
 // name: FUN_0025b798
 // address: 0x25b798

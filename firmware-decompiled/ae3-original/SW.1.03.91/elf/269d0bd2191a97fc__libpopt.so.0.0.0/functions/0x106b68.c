@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3[4] != 0。
 // rea decompile_all
 // name: FUN_00106b68
 // address: 0x106b68

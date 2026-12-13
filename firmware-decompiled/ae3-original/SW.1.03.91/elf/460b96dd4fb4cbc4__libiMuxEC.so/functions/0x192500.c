@@ -1,3 +1,4 @@
+// 功能：调用 i2d_ECPKParameters 并返回其结果。
 // rea decompile_all
 // name: i2d_ECPKParameters
 // address: 0x192500

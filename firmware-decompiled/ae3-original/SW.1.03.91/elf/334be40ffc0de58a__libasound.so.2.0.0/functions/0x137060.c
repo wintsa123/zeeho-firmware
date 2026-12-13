@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_shm_area_create，不传入参数。
 // rea decompile_all
 // name: snd_shm_area_create
 // address: 0x137060

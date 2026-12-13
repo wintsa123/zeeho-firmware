@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickPathView::setCurrentIndex。
 // rea decompile_all
 // name: FUN_00370644
 // address: 0x370644

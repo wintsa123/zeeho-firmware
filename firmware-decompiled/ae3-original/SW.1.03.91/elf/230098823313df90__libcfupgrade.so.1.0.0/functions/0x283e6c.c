@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 future_error::future_error、std::__exception_ptr::exception_ptr::exception_ptr 的调用。
 // rea decompile_all
 // name: std::make_exception_ptr<std::future_error>
 // address: 0x283e6c

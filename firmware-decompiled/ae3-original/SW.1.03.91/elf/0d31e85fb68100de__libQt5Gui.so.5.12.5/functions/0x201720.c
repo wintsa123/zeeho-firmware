@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPlatformTheme::removeMnemonics。
 // rea decompile_all
 // name: FUN_00201720
 // address: 0x201720

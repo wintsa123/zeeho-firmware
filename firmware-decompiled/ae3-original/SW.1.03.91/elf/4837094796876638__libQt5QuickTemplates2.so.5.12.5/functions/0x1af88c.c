@@ -1,3 +1,4 @@
+// 功能：QQuickMenuBar：设置 Delegate。
 // rea decompile_all
 // name: QQuickMenuBar::setDelegate
 // address: 0x1af88c

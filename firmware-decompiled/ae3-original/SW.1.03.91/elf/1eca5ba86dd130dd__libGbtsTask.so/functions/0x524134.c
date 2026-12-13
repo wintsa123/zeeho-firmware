@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketUdpMulticastUnsubscribeCfm 消息。
 // rea decompile_all
 // name: CsrIpSocketUdpMulticastUnsubscribeCfmSer
 // address: 0x524134

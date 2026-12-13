@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getFilePath_abi_cxx11_，不传入参数。
 // rea decompile_all
 // name: mmi::log::LogService::getFilePath[abi:cxx11]
 // address: 0x163560

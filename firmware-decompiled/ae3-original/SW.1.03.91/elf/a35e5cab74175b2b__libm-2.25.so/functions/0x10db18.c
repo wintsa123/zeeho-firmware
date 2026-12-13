@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00155a80、FUN_00156600。
 // rea decompile_all
 // name: __atanhl_finite
 // address: 0x10db18

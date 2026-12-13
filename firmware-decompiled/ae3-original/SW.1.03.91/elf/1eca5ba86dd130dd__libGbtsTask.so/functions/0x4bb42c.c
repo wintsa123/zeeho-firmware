@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sync_find_by_handle 的调用。
 // rea decompile_all
 // name: dm_sync_hci_disconnect_failure
 // address: 0x4bb42c

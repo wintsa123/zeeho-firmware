@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTimeZone::offsetFromUtc。
 // rea decompile_all
 // name: <EXTERNAL>::QTimeZone::offsetFromUtc
 // address: 0x1ae370

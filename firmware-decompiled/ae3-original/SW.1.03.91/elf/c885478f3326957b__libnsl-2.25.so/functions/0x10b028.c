@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_string、xdr_array 的调用。
 // rea decompile_all
 // name: _xdr_ib_request
 // address: 0x10b028

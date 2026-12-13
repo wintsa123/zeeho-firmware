@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControlPrivate::QQuickControlPrivate。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControlPrivate::QQuickControlPrivate
 // address: 0x10d370

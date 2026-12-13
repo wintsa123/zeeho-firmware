@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 Rects。
 // rea decompile_all
 // name: QPainter::drawRects
 // address: 0x1e9060

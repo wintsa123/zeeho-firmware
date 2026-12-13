@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSlider::mousePressEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSlider::mousePressEvent
 // address: 0x131db0

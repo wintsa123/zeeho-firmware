@@ -1,3 +1,4 @@
+// 功能：QCommandLineParser：添加 PositionalArgument。
 // rea decompile_all
 // name: QCommandLineParser::addPositionalArgument
 // address: 0x22d09c

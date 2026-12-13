@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recreateShapedPixmapWindow。
 // rea decompile_all
 // name: QBasicDrag::recreateShapedPixmapWindow
 // address: 0x1e6180

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sourceChanged。
 // rea decompile_all
 // name: QQuickImageBase::sourceChanged
 // address: 0x215fe0

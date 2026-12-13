@@ -1,3 +1,4 @@
+// 功能：QVariantPrivate：注册 Handler。
 // rea decompile_all
 // name: QVariantPrivate::registerHandler
 // address: 0x2f04f0

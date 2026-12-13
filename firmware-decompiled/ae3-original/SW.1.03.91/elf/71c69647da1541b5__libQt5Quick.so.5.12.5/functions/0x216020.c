@@ -1,3 +1,4 @@
+// 功能：将调用转交给 markGeometryDirtyAndUpdateIfSupportsAtlas。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::markGeometryDirtyAndUpdateIfSupportsAtlas
 // address: 0x216020

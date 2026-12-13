@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curses_version，不传入参数。
 // rea decompile_all
 // name: curses_version
 // address: 0x112f50

@@ -1,3 +1,4 @@
+// 功能：QSGTexture：设置 MipmapFiltering。
 // rea decompile_all
 // name: QSGTexture::setMipmapFiltering
 // address: 0x2060e0

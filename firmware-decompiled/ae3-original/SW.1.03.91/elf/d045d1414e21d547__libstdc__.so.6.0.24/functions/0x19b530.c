@@ -1,3 +1,4 @@
+// 功能：构造 complex 对象。
 // rea decompile_all
 // name: std::complex<float>::complex
 // address: 0x19b530

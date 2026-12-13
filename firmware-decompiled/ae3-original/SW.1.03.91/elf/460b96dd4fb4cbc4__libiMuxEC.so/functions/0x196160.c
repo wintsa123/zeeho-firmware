@@ -1,3 +1,4 @@
+// 功能：调用 CMS_add0_RevocationInfoChoice 并返回其结果。
 // rea decompile_all
 // name: CMS_add0_RevocationInfoChoice
 // address: 0x196160

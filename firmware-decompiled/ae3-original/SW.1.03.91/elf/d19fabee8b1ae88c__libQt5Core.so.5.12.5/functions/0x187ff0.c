@@ -1,3 +1,4 @@
+// 功能：析构 QFactoryInterface 对象。
 // rea decompile_all
 // name: QFactoryInterface::~QFactoryInterface
 // address: 0x187ff0

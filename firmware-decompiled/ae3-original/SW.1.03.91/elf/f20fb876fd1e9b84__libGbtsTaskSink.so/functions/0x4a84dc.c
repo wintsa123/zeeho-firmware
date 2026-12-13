@@ -1,3 +1,4 @@
+// 功能：按字段序列化 RFC_MODEM_STATUS_REQ_T 消息。
 // rea decompile_all
 // name: RFC_MODEM_STATUS_REQ_TSer
 // address: 0x4a84dc

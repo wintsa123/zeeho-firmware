@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioWAVput_bits_count、put_bits 的调用。
 // rea decompile_all
 // name: AudioWAVaw_copy_bits
 // address: 0x109db0

@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0023da90 并返回其结果。
 // rea decompile_all
 // name: PEM_write_bio_PKCS8PrivateKey
 // address: 0x23dc5c

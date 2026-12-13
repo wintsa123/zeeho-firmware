@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_attr_init。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_attr_init
 // address: 0x101860

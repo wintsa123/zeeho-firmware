@@ -1,3 +1,4 @@
+// 功能：QQuickScrollIndicator：判断是否为 Horizontal。
 // rea decompile_all
 // name: QQuickScrollIndicator::isHorizontal
 // address: 0x1c2364

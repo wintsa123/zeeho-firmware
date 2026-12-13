@@ -1,3 +1,4 @@
+// 功能：判断是否为 CacheParamsKnown。
 // rea decompile_all
 // name: isCacheParamsKnown
 // address: 0x3ed140

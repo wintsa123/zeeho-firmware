@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0xd8 处的字段。
 // rea decompile_all
 // name: X509_CRL_set_meth_data
 // address: 0x27f560

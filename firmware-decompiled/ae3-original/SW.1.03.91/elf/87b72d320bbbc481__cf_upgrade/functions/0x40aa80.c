@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __libc_start_main，用于启动 C 运行时并调用主函数。
 // rea decompile_all
 // name: <EXTERNAL>::__libc_start_main
 // address: 0x40aa80

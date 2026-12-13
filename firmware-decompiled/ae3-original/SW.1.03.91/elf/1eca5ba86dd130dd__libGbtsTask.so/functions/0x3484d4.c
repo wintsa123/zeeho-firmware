@@ -1,3 +1,4 @@
+// 功能：处理 PacPullVcardEntryCfm。
 // rea decompile_all
 // name: handlePacPullVcardEntryCfm
 // address: 0x3484d4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_7 != 0。
 // rea decompile_all
 // name: Enc_lag3
 // address: 0x107b98

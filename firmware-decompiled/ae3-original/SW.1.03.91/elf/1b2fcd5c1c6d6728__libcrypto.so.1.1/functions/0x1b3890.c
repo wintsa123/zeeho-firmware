@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CMS_ReceiptRequest_get0_values
 // address: 0x1b3890

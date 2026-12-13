@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRawFont::lineThickness。
 // rea decompile_all
 // name: <EXTERNAL>::QRawFont::lineThickness
 // address: 0x20f9a0

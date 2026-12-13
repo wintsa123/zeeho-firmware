@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_build_delete_request、nl_send_sync 的调用。
 // rea decompile_all
 // name: rtnl_link_delete
 // address: 0x127a28

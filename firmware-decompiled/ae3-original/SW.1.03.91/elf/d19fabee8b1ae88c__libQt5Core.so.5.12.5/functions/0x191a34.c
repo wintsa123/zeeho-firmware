@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractAnimation 的 currentLoopChanged 信号。
 // rea decompile_all
 // name: QAbstractAnimation::currentLoopChanged
 // address: 0x191a34

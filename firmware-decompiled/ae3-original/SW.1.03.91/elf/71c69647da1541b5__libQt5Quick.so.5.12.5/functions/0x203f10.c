@@ -1,3 +1,4 @@
+// 功能：QQuickSinglePointHandler：设置 IgnoreAdditionalPoints。
 // rea decompile_all
 // name: QQuickSinglePointHandler::setIgnoreAdditionalPoints
 // address: 0x203f10

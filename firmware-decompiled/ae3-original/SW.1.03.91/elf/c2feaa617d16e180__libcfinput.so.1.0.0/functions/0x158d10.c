@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: std::unique_ptr<std::thread,std::default_delete<std::thread>>::release
 // address: 0x158d10

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::allocate
 // address: 0x25d98c

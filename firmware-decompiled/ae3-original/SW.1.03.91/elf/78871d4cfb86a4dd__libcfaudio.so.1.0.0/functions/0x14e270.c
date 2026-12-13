@@ -1,3 +1,4 @@
+// 功能：_Vector_base：分配内部存储。
 // rea decompile_all
 // name: std::_Vector_base<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>::_M_allocate
 // address: 0x14e270

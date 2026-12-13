@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _readByteArray_helper、ConverterState 的调用。
 // rea decompile_all
 // name: QCborStreamReader::_readString_helper
 // address: 0x305b8c

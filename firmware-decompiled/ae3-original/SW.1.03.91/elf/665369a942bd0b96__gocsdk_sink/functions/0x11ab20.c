@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 avrcp_get_current_pas_key_cb。
 // rea decompile_all
 // name: <EXTERNAL>::avrcp_get_current_pas_key_cb
 // address: 0x11ab20

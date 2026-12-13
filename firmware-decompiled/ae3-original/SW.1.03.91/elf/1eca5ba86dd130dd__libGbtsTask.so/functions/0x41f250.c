@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtUnitInfoCmdReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtUnitInfoCmdReqSer
 // address: 0x41f250

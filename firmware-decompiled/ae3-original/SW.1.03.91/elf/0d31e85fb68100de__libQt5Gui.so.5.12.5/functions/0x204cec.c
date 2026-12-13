@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 RenderableType。
 // rea decompile_all
 // name: QSurfaceFormat::setRenderableType
 // address: 0x204cec

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isKeyNavigationEnabled。
 // rea decompile_all
 // name: QQuickItemView::isKeyNavigationEnabled
 // address: 0x212670

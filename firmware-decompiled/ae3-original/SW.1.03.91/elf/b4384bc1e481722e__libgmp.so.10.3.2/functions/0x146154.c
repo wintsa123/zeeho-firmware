@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB164、__gmpf_get_str 的调用。
 // rea decompile_all
 // name: __gmp_doprnt_mpf2
 // address: 0x146154

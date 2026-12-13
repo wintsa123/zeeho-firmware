@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(param_1 + 0x28) + 0x20) 的值。
 // rea decompile_all
 // name: _UCD_get_pid
 // address: 0x101424

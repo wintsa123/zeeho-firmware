@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CallSupervisor 的调用。
 // rea decompile_all
 // name: timer_delete
 // address: 0x103ad0

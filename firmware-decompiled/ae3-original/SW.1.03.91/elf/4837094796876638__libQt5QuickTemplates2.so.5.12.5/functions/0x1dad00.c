@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 accepted 信号。
 // rea decompile_all
 // name: QQuickComboBox::accepted
 // address: 0x1dad00

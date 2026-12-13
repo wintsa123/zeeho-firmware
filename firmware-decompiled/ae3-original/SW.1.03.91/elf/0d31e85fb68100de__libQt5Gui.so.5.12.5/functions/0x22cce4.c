@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::event、QWindow::handle 的调用。
 // rea decompile_all
 // name: QPaintDeviceWindow::event
 // address: 0x22cce4

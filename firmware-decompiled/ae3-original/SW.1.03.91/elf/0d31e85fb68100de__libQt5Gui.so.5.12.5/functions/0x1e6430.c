@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rawScreenPositions，不传入参数。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::rawScreenPositions
 // address: 0x1e6430

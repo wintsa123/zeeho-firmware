@@ -1,3 +1,4 @@
+// 功能：BtPhoneData：重置 CallTimer。
 // rea decompile_all
 // name: BtPhoneData::resetCallTimer
 // address: 0x619570

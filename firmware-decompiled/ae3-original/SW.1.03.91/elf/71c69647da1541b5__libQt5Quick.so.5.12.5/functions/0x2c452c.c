@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：判断是否为 PersistentOpenGLContext。
 // rea decompile_all
 // name: QQuickWindow::isPersistentOpenGLContext
 // address: 0x2c452c

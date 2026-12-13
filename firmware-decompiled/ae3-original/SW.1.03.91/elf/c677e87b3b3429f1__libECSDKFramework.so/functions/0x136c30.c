@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dupPayload。
 // rea decompile_all
 // name: Json::Value::dupPayload
 // address: 0x136c30

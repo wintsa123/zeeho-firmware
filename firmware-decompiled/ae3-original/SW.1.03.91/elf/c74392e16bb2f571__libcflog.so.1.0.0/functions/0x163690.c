@@ -1,3 +1,4 @@
+// 功能：将调用转交给 packageLogFiles。
 // rea decompile_all
 // name: mmi::log::LogUpload::packageLogFiles
 // address: 0x163690

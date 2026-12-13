@@ -1,3 +1,4 @@
+// 功能：将调用转交给 free_helper。
 // rea decompile_all
 // name: QHashData::free_helper
 // address: 0x18c340

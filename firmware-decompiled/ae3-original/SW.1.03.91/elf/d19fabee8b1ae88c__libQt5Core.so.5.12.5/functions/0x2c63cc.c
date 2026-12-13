@@ -1,3 +1,4 @@
+// 功能：析构 QAbstractEventDispatcher 对象。
 // rea decompile_all
 // name: QAbstractEventDispatcher::~QAbstractEventDispatcher
 // address: 0x2c63cc

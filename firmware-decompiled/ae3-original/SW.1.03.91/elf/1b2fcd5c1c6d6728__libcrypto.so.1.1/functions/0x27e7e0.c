@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_get0_pubkey_bitstr、EVP_Digest 的调用。
 // rea decompile_all
 // name: X509_pubkey_digest
 // address: 0x27e7e0

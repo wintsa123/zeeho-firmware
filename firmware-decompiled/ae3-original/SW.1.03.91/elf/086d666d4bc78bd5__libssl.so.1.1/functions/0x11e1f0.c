@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_DIR_end。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_DIR_end
 // address: 0x11e1f0

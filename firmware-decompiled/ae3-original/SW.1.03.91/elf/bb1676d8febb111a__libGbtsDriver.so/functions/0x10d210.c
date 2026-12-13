@@ -1,3 +1,4 @@
+// 功能：发送 hci_cmd。
 // rea decompile_all
 // name: send_hci_cmd
 // address: 0x10d210

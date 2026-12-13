@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、add_uevent_var 的调用。
 // rea decompile_all
 // name: FUN_00100558
 // address: 0x100558

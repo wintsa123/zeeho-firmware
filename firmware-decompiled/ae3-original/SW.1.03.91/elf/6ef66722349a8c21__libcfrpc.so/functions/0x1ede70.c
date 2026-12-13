@@ -1,3 +1,4 @@
+// 功能：构造 initiate_async_receive 对象。
 // rea decompile_all
 // name: asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>::initiate_async_receive::initiate_async_receive
 // address: 0x1ede70

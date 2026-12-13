@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 move_iterator 的调用。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<std::weak_ptr<mmi::notification::INotificationListener2>,std::move_iterator<std::weak_ptr<mmi::notification::INotificationListener2>*>>
 // address: 0x1a9a60

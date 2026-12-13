@@ -1,3 +1,4 @@
+// 功能：通过函数指针 PTR_calloc_00161b38 转发调用。
 // rea decompile_all
 // name: curl_url
 // address: 0x13ee30

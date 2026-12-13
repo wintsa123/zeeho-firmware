@@ -1,3 +1,4 @@
+// 功能：构造 QTime 对象。
 // rea decompile_all
 // name: QTime::QTime
 // address: 0x187040

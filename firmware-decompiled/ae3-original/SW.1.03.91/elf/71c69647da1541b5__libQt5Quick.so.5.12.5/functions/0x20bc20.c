@@ -1,3 +1,4 @@
+// 功能：QSGGeometry：设置 DrawingMode。
 // rea decompile_all
 // name: QSGGeometry::setDrawingMode
 // address: 0x20bc20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 JpegEncThumbFrame，不传入参数。
 // rea decompile_all
 // name: JpegEncThumbFrame
 // address: 0x105d60

@@ -1,3 +1,4 @@
+// 功能：读取 pair_list_count。
 // rea decompile_all
 // name: read_pair_list_count
 // address: 0x241bc0

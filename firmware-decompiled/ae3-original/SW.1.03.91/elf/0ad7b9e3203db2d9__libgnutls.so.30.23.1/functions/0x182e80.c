@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_gost_paramset_get_name
 // address: 0x182e80

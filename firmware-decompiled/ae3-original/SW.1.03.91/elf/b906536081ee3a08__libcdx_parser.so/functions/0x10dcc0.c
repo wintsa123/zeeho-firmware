@@ -1,3 +1,4 @@
+// 功能：调用 AviGetIndexByNumReadMode1 并返回其结果。
 // rea decompile_all
 // name: AviGetIndexByNumReadMode1
 // address: 0x10dcc0

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 DrivingRecordRecoverFactorySettings。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setDrivingRecordRecoverFactorySettings
 // address: 0x1e64e8

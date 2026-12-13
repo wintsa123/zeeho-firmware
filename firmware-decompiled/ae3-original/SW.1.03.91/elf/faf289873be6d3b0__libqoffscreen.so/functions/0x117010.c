@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformDrag::ownsDragObject。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformDrag::ownsDragObject
 // address: 0x117010

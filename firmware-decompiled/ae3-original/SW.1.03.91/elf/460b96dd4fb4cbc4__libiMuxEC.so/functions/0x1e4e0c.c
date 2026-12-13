@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::Value::hasComment、std::__throw_length_error 的调用。
 // rea decompile_all
 // name: FUN_001e4e0c
 // address: 0x1e4e0c

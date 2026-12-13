@@ -1,3 +1,4 @@
+// 功能：QXmlUtils：判断是否为 NCName。
 // rea decompile_all
 // name: QXmlUtils::isNCName
 // address: 0x32a244

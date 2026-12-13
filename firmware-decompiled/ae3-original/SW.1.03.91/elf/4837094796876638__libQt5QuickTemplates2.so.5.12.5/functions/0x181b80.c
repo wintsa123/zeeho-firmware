@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAccessibleAttached::descriptionChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAccessibleAttached::descriptionChanged
 // address: 0x181b80

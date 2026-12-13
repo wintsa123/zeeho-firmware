@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sh_get_env_value、setlocale 的调用。
 // rea decompile_all
 // name: _rl_init_locale
 // address: 0x133908

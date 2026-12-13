@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001ea424、FUN_001b3780。
 // rea decompile_all
 // name: QLocaleData::bytearrayToLongLong
 // address: 0x1e0aa4

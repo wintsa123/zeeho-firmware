@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dispatchInputEvent，不传入参数。
 // rea decompile_all
 // name: mmi::input::InputManagerService::dispatchInputEvent
 // address: 0x15e9f0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(*(long *)(this + 8) + 0x38) + 0x38) 的值。
 // rea decompile_all
 // name: QObject::thread
 // address: 0x2e20c0

@@ -1,3 +1,4 @@
+// 功能：QQmlAnimationTimer：停止 Timer。
 // rea decompile_all
 // name: QQmlAnimationTimer::stopTimer
 // address: 0x1b3f40

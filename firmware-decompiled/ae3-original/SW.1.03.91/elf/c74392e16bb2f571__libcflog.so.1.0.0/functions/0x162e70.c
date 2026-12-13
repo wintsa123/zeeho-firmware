@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // address: 0x162e70

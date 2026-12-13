@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_malloc、H265InitVPS 的调用。
 // rea decompile_all
 // name: h265InitHeaderInfo
 // address: 0x14f4c8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_arg_overflow、_rl_arg_getchar 的调用。
 // rea decompile_all
 // name: FUN_00133e60
 // address: 0x133e60

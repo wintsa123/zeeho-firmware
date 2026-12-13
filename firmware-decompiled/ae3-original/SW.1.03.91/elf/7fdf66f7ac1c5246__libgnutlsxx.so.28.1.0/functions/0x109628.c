@@ -1,3 +1,4 @@
+// 功能：server_session：设置 db_cache_expiration。
 // rea decompile_all
 // name: gnutls::server_session::set_db_cache_expiration
 // address: 0x109628

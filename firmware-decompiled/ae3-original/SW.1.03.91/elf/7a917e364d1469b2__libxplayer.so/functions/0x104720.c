@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerGetPts。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerGetPts
 // address: 0x104720

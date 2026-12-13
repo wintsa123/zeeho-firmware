@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _IO_marker_delta
 // address: 0x16eb78

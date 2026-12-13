@@ -1,3 +1,4 @@
+// 功能：将调用转交给 key_defined_sp。
 // rea decompile_all
 // name: key_defined
 // address: 0x12cf40

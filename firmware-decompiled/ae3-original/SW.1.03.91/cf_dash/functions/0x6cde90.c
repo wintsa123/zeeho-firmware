@@ -1,3 +1,4 @@
+// 功能：发出 SystemInfoPage 的 systemInfoUpdated 信号。
 // rea decompile_all
 // name: SystemInfoPage::systemInfoUpdated
 // address: 0x6cde90

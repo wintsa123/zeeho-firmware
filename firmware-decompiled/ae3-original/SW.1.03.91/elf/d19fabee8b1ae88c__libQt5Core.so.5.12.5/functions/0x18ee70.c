@@ -1,3 +1,4 @@
+// 功能：将调用转交给 typeInfo。
 // rea decompile_all
 // name: QMetaType::typeInfo
 // address: 0x18ee70

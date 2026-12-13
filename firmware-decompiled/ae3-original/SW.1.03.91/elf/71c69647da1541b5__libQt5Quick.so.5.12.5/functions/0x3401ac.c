@@ -1,3 +1,4 @@
+// 功能：发出 QQuickWindowQmlImpl 的 visibilityChanged 信号。
 // rea decompile_all
 // name: QQuickWindowQmlImpl::visibilityChanged
 // address: 0x3401ac

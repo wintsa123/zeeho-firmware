@@ -1,3 +1,4 @@
+// 功能：处理 OtaData 的 OnKeyEventHandle 槽调用。
 // rea decompile_all
 // name: OtaData::slotOnKeyEventHandle
 // address: 0x5bc0b0

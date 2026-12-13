@@ -1,3 +1,4 @@
+// 功能：调用 __EncAdapterMemGetPhysicAddressCpu 并返回其结果。
 // rea decompile_all
 // name: __EncAdapterMemGetPhysicAddressCpu
 // address: 0x1013f0

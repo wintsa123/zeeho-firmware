@@ -1,3 +1,4 @@
+// 功能：PowerManager：初始化 Listeners。
 // rea decompile_all
 // name: mmi::power::PowerManager::initListeners
 // address: 0x1545b8

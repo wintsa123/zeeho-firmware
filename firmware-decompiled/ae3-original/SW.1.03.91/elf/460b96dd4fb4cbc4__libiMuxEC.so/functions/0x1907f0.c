@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OBJ_bsearch_ssl_cipher_id，不传入参数。
 // rea decompile_all
 // name: OBJ_bsearch_ssl_cipher_id
 // address: 0x1907f0

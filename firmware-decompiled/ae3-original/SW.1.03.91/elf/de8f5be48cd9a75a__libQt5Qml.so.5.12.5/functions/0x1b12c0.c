@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reparseAsQualifiedId。
 // rea decompile_all
 // name: QQmlJS::Parser::reparseAsQualifiedId
 // address: 0x1b12c0

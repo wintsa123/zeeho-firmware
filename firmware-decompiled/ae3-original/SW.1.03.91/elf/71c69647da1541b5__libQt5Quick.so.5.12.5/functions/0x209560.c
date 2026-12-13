@@ -1,3 +1,4 @@
+// 功能：QQuickText：重置 Padding。
 // rea decompile_all
 // name: QQuickText::resetPadding
 // address: 0x209560

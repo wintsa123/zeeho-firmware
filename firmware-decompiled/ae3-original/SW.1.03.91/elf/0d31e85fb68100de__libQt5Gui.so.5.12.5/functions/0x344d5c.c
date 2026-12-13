@@ -1,3 +1,4 @@
+// 功能：QPainterPath：添加 Polygon。
 // rea decompile_all
 // name: QPainterPath::addPolygon
 // address: 0x344d5c

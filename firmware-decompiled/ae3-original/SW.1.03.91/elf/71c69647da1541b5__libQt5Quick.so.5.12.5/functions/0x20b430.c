@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ticked。
 // rea decompile_all
 // name: QQuickPathView::ticked
 // address: 0x20b430

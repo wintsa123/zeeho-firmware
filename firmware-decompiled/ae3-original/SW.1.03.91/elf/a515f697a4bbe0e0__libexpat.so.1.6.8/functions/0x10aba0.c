@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010a948，不传入参数。
 // rea decompile_all
 // name: XML_ParserCreate_MM
 // address: 0x10aba0

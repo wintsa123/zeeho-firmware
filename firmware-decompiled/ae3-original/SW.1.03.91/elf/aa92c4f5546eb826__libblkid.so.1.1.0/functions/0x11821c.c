@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、strsep 的调用。
 // rea decompile_all
 // name: blkid_partlist_devno_to_partition
 // address: 0x11821c

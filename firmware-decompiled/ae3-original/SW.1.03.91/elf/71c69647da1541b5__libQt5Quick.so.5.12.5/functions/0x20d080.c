@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isNamed。
 // rea decompile_all
 // name: QQuickState::isNamed
 // address: 0x20d080

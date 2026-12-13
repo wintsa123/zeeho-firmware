@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmCreateNewStreamElement，不传入参数。
 // rea decompile_all
 // name: CsrAmCreateNewStreamElement
 // address: 0x2401e0

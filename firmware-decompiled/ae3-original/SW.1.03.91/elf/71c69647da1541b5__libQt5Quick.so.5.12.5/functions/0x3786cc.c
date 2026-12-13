@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffectSource 的 wrapModeChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffectSource::wrapModeChanged
 // address: 0x3786cc

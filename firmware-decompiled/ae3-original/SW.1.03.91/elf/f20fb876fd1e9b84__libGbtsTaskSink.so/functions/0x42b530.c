@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvDiscoverRes 消息。
 // rea decompile_all
 // name: CsrBtAvDiscoverResSer
 // address: 0x42b530

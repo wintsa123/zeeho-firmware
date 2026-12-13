@@ -1,3 +1,4 @@
+// 功能：QObject：移除 EventFilter。
 // rea decompile_all
 // name: QObject::removeEventFilter
 // address: 0x2e7e24

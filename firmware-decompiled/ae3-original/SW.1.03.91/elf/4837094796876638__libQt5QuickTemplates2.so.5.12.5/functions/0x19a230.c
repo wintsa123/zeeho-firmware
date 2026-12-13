@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControlPrivate::handleUngrab、QQuickComboBox::setPressed 的调用。
 // rea decompile_all
 // name: FUN_0019a230
 // address: 0x19a230

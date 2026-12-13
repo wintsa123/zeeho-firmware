@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0023d334 并返回其结果。
 // rea decompile_all
 // name: PEM_bytes_read_bio
 // address: 0x23d6fc

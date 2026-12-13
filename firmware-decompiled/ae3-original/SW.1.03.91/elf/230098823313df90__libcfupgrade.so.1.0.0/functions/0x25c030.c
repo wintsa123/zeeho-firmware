@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 unique_lock、wait 的调用。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<int>::wait
 // address: 0x25c030

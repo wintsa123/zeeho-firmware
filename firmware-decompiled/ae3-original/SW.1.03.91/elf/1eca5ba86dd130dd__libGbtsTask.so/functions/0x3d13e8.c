@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScLeReadRemoteNameCancel 的调用。
 // rea decompile_all
 // name: CsrBtScCancelUiS
 // address: 0x3d13e8

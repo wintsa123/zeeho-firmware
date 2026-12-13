@@ -1,3 +1,4 @@
+// 功能：将调用转交给 InitExif，不传入参数。
 // rea decompile_all
 // name: InitExif
 // address: 0x105de0

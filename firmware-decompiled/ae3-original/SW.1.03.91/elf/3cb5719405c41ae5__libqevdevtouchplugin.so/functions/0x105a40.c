@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMapDataBase::freeData。
 // rea decompile_all
 // name: <EXTERNAL>::QMapDataBase::freeData
 // address: 0x105a40

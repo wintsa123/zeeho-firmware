@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_copyi、__gmpn_sub_n 的调用。
 // rea decompile_all
 // name: __gmpn_preinv_mu_divappr_q
 // address: 0x13fdd4

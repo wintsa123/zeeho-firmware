@@ -1,3 +1,4 @@
+// 功能：调用 ReadChunkedSize 并返回其结果。
 // rea decompile_all
 // name: ReadChunkedSize
 // address: 0x103c20

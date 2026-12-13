@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Uaarch64_get_accessors、SBORROW8 的调用。
 // rea decompile_all
 // name: FUN_00106328
 // address: 0x106328

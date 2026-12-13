@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scanString。
 // rea decompile_all
 // name: QDateTimeParser::scanString
 // address: 0x18ddf0

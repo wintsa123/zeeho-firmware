@@ -1,3 +1,4 @@
+// 功能：调用 engine_free_util 并返回其结果。
 // rea decompile_all
 // name: ENGINE_free
 // address: 0x2b3818

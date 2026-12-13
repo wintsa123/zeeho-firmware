@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlDelegateModel::count。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlDelegateModel::count
 // address: 0x183bd0

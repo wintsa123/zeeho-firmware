@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见释放内存的操作。
 // rea decompile_all
 // name: DM_AMPM_NUMBER_COMPLETED_DATA_BLOCKS_REQ_TSerFree
 // address: 0x46fec4

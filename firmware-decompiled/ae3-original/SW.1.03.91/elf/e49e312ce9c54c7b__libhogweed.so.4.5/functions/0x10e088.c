@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpz_init，不传入参数。
 // rea decompile_all
 // name: nettle_dsa_private_key_init
 // address: 0x10e088

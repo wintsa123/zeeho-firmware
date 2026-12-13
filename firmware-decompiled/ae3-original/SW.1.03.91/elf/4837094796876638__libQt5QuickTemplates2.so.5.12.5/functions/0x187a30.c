@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButtonPrivate：启动 RepeatDelay。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::startRepeatDelay
 // address: 0x187a30

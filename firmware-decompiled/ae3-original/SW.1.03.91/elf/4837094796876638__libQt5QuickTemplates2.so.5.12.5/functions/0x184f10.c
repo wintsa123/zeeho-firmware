@@ -1,3 +1,4 @@
+// 功能：QQuickDelayButton：设置 Transition。
 // rea decompile_all
 // name: QQuickDelayButton::setTransition
 // address: 0x184f10

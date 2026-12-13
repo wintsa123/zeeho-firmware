@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alignLine。
 // rea decompile_all
 // name: QTextEngine::alignLine
 // address: 0x1e02b0

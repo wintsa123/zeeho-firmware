@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureGeometries。
 // rea decompile_all
 // name: QGridLayoutEngine::ensureGeometries
 // address: 0x1ed8f0

@@ -1,3 +1,4 @@
+// 功能：读取 QOpenGLBuffer 的尺寸。
 // rea decompile_all
 // name: QOpenGLBuffer::size
 // address: 0x3a0d18

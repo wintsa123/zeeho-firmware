@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: tbdaddr_is_static
 // address: 0x4b9b1c

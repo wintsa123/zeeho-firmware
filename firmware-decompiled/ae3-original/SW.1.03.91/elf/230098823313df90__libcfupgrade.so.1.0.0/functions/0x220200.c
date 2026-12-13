@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_deleter。
 // rea decompile_all
 // name: std::unique_ptr<std::__future_base::_Result<void>,std::__future_base::_Result_base::_Deleter>::get_deleter
 // address: 0x220200

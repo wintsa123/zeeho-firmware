@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00115328、FUN_001698c8。
 // rea decompile_all
 // name: gcry_mpi_ec_dup
 // address: 0x10c4f8

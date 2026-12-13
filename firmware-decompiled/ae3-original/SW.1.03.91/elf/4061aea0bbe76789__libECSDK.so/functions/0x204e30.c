@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECContext::getWorkspace、fopen 的调用。
 // rea decompile_all
 // name: CarbitECSDK::RVMirror::installRV
 // address: 0x204e30

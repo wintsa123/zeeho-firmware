@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sds_cid_match
 // address: 0x4b80fc

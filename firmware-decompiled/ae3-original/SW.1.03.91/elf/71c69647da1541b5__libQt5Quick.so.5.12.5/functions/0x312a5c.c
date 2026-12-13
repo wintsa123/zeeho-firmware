@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：重置 BaseUrl。
 // rea decompile_all
 // name: QQuickTextEdit::resetBaseUrl
 // address: 0x312a5c

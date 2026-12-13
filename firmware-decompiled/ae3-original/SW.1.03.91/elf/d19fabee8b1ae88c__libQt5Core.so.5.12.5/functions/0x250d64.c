@@ -1,3 +1,4 @@
+// 功能：QDir：判断是否为 RelativePath。
 // rea decompile_all
 // name: QDir::isRelativePath
 // address: 0x250d64

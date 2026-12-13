@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EC_KEY_get_enc_flags
 // address: 0x231b58

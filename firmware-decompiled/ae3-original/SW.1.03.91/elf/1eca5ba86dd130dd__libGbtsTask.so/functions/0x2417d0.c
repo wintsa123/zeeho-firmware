@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getNumActivations，不传入参数。
 // rea decompile_all
 // name: getNumActivations
 // address: 0x2417d0

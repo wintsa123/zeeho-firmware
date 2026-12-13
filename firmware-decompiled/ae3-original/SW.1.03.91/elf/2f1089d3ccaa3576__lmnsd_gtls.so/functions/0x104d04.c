@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_global_init、gnutls_certificate_allocate_credentials 的调用。
 // rea decompile_all
 // name: nsd_gtlsClassInit
 // address: 0x104d04

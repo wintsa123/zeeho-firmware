@@ -1,3 +1,4 @@
+// 功能：PreviewWindow：处理 NextFrameAvailable 事件。
 // rea decompile_all
 // name: android::PreviewWindow::onNextFrameAvailable
 // address: 0x132798

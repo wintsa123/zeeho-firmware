@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_001541f0。
 // rea decompile_all
 // name: history_list
 // address: 0x13492c

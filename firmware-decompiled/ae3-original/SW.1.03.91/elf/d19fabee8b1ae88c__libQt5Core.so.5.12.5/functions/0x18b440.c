@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stateChanged，不传入参数。
 // rea decompile_all
 // name: QTimeLine::stateChanged
 // address: 0x18b440

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfAtVtsSend、CsrBtHfSendHfGeneralCfmMsg 的调用。
 // rea decompile_all
 // name: CsrBtHfXStateDTMFReqHandler
 // address: 0x3b19b0

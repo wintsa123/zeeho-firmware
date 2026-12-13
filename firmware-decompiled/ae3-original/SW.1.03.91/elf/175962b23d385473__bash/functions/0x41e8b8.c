@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 parser_error、reset_parser 的调用。
 // rea decompile_all
 // name: FUN_0041e8b8
 // address: 0x41e8b8

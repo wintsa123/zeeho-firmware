@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002c9cdc。
 // rea decompile_all
 // name: QQmlPropertyPrivate::flushSignal
 // address: 0x2ca4d0

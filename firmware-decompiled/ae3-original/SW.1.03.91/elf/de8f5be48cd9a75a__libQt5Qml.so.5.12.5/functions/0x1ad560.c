@@ -1,3 +1,4 @@
+// 功能：将调用转交给 roleChanged。
 // rea decompile_all
 // name: QQmlDelegateChooser::roleChanged
 // address: 0x1ad560

@@ -1,3 +1,4 @@
+// 功能：LogUpload：判断是否为 Uploading。
 // rea decompile_all
 // name: mmi::log::LogUpload::isUploading
 // address: 0x16da38

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: path_dot_or_dotdot
 // address: 0x42730c

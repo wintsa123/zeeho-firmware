@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(this + 8) + 0x1e0) 的值。
 // rea decompile_all
 // name: QQuickAbstractButton::autoRepeat
 // address: 0x18b12c

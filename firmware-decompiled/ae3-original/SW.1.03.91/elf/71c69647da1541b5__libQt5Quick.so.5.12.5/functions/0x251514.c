@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEasingCurve::valueForProgress 的调用。
 // rea decompile_all
 // name: QQuickAnimatorJob::progress
 // address: 0x251514

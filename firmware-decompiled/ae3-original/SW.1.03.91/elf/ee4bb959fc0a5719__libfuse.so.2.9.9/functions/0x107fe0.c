@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_fs_listxattr，不传入参数。
 // rea decompile_all
 // name: fuse_fs_listxattr
 // address: 0x107fe0

@@ -1,3 +1,4 @@
+// 功能：QTextDocument：加载 Resource。
 // rea decompile_all
 // name: QTextDocument::loadResource
 // address: 0x2a6dcc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glColorMask。
 // rea decompile_all
 // name: QOpenGLFunctions::glColorMask
 // address: 0x1eabb0

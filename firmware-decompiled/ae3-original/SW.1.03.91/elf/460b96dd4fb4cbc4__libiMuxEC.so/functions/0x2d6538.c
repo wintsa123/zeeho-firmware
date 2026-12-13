@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: BN_GF2m_poly2arr
 // address: 0x2d6538

@@ -1,3 +1,4 @@
+// 功能：Value：读取 String。
 // rea decompile_all
 // name: Json::Value::getString
 // address: 0x188f68

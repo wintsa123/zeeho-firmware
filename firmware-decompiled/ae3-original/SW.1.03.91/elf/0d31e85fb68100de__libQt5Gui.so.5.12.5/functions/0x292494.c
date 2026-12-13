@@ -1,3 +1,4 @@
+// 功能：QTextLayout：设置 CacheEnabled。
 // rea decompile_all
 // name: QTextLayout::setCacheEnabled
 // address: 0x292494

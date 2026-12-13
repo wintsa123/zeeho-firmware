@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reorder_isf，不传入参数。
 // rea decompile_all
 // name: reorder_isf
 // address: 0x1044d0

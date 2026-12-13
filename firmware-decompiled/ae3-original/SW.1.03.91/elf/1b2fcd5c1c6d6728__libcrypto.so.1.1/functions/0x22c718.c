@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_zalloc、CRYPTO_free 的调用。
 // rea decompile_all
 // name: OPENSSL_LH_new
 // address: 0x22c718

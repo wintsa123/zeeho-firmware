@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapeGradient 的 spreadChanged 信号。
 // rea decompile_all
 // name: QQuickShapeGradient::spreadChanged
 // address: 0x1125fc

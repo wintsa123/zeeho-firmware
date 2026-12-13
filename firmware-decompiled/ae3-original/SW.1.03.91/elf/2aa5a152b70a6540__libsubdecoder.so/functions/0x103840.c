@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sub_internal_malloc_memory。
 // rea decompile_all
 // name: sub_internal_malloc_memory
 // address: 0x103840

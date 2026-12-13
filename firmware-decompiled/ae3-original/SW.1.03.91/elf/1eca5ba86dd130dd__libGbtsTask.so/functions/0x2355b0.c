@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvGetCapabilitiesCfmSendReject，不传入参数。
 // rea decompile_all
 // name: CsrBtAvGetCapabilitiesCfmSendReject
 // address: 0x2355b0

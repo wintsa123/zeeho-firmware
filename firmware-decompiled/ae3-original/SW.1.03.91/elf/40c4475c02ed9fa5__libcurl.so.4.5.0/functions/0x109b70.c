@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DES_set_odd_parity。
 // rea decompile_all
 // name: <EXTERNAL>::DES_set_odd_parity
 // address: 0x109b70

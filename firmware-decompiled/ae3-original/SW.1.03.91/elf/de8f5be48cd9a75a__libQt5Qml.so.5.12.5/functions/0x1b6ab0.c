@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVariant::toTime。
 // rea decompile_all
 // name: <EXTERNAL>::QVariant::toTime
 // address: 0x1b6ab0

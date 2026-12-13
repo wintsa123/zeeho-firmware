@@ -1,3 +1,4 @@
+// 功能：将调用转交给 UpdateNmv。
 // rea decompile_all
 // name: UpdateNmv
 // address: 0x104a10

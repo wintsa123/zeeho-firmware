@@ -1,3 +1,4 @@
+// 功能：将调用转交给 minimumPointSizeChanged。
 // rea decompile_all
 // name: QQuickText::minimumPointSizeChanged
 // address: 0x203390

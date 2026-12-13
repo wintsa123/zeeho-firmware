@@ -1,3 +1,4 @@
+// 功能：wifstream：交换对象内容。
 // rea decompile_all
 // name: std::wifstream::swap
 // address: 0x35bb60

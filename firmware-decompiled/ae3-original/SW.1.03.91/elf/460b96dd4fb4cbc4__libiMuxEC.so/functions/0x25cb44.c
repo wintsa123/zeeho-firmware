@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_STRING_cmp、X509_NAME_cmp 的调用。
 // rea decompile_all
 // name: FUN_0025cb44
 // address: 0x25cb44

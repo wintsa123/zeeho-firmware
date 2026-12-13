@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<SocketClient,std::default_delete<SocketClient>>::unique_ptr<std::default_delete<SocketClient>,void>
 // address: 0x10ca00

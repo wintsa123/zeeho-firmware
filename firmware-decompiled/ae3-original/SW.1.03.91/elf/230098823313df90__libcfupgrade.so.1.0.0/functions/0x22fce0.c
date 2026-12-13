@@ -1,3 +1,4 @@
+// 功能：__basic_future：交换内部状态。
 // rea decompile_all
 // name: std::__basic_future<void>::_M_swap
 // address: 0x22fce0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 L2CA_DisconnectInd，不传入参数。
 // rea decompile_all
 // name: L2CA_DisconnectInd
 // address: 0x23ae90

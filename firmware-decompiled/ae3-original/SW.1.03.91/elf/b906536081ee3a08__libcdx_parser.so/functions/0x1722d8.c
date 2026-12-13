@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clock_gettime、pthread_rwlock_timedrdlock 的调用。
 // rea decompile_all
 // name: RefreshPlaylistWaitTime
 // address: 0x1722d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Reference::loadInAccumulator、referenceForPropertyName 的调用。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::destructurePropertyList
 // address: 0x1e8f14

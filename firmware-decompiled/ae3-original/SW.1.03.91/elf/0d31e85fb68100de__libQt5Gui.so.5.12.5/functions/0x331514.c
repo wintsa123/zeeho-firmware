@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPaintEngineEx::stroke、QPen::dashOffset 的调用。
 // rea decompile_all
 // name: QRasterPaintEngine::stroke
 // address: 0x331514

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDataStoreRecordWriteReq 消息。
 // rea decompile_all
 // name: CsrDataStoreRecordWriteReqSer
 // address: 0x51c28c

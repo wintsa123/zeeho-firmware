@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reparentChildNodesTo。
 // rea decompile_all
 // name: QSGNode::reparentChildNodesTo
 // address: 0x209b20

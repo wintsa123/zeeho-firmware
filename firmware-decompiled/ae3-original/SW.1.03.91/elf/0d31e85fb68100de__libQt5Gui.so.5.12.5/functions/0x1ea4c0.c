@@ -1,3 +1,4 @@
+// 功能：QStandardItem：清除 数据。
 // rea decompile_all
 // name: QStandardItem::clearData
 // address: 0x1ea4c0

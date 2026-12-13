@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pthread_mutex_getprioceiling
 // address: 0x112938

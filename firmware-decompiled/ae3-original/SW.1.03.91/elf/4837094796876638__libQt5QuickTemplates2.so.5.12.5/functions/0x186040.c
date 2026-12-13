@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickFlickable::contentWidth。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickFlickable::contentWidth
 // address: 0x186040

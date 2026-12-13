@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 Button。
 // rea decompile_all
 // name: QQuickPalette::resetButton
 // address: 0x1b5578

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdcGetUint8Direct、CsrBtSdcGetAttribute 的调用。
 // rea decompile_all
 // name: PutSdsVariables
 // address: 0x4149b4

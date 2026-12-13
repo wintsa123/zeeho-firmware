@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[8] 的值。
 // rea decompile_all
 // name: std::ostreambuf_iterator<char,std::char_traits<char>>::failed
 // address: 0x17df70

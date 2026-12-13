@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_001aa6f0 的操作。
 // rea decompile_all
 // name: gcry_set_outofcore_handler
 // address: 0x10d9c8

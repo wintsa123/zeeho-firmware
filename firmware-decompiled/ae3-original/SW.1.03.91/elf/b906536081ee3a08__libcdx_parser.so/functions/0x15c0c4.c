@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DestroyProgram 的调用。
 // rea decompile_all
 // name: DestroyPrograms
 // address: 0x15c0c4

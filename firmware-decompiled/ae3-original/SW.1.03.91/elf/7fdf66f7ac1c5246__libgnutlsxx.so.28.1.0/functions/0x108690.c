@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_handshake_get_last_in。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_handshake_get_last_in
 // address: 0x108690

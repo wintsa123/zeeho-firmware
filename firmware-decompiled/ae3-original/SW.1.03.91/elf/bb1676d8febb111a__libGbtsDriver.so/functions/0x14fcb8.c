@@ -1,3 +1,4 @@
+// 功能：将 0xfbcdaedd 写入 *param_1。
 // rea decompile_all
 // name: get_relation_inter_serial
 // address: 0x14fcb8

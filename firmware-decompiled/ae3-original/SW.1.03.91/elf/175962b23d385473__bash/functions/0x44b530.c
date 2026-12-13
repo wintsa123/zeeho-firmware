@@ -1,3 +1,4 @@
+// 功能：初始化 mail_dates。
 // rea decompile_all
 // name: init_mail_dates
 // address: 0x44b530

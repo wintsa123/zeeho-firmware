@@ -1,3 +1,4 @@
+// 功能：QQmlValueTypeFactory：注册 ValueTypes。
 // rea decompile_all
 // name: QQmlValueTypeFactory::registerValueTypes
 // address: 0x1b3890

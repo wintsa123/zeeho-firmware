@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QIdentityProxyModel::columnCount
 // address: 0x2ad9b4

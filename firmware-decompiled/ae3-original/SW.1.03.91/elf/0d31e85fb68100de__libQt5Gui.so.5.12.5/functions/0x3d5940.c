@@ -1,3 +1,4 @@
+// 功能：发出 QScreen 的 primaryOrientationChanged 信号。
 // rea decompile_all
 // name: QScreen::primaryOrientationChanged
 // address: 0x3d5940

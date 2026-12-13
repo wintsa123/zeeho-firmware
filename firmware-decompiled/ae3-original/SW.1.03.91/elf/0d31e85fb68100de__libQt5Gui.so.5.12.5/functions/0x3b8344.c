@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：判断是否为 AutoMipMapGenerationEnabled。
 // rea decompile_all
 // name: QOpenGLTexture::isAutoMipMapGenerationEnabled
 // address: 0x3b8344

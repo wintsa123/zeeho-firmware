@@ -1,3 +1,4 @@
+// 功能：将调用转交给 movingChanged。
 // rea decompile_all
 // name: QQuickPathView::movingChanged
 // address: 0x215550

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy_pack128、CsrPmemFree 的调用。
 // rea decompile_all
 // name: sm_aes_handle_encrypt_result
 // address: 0x4dd7f0

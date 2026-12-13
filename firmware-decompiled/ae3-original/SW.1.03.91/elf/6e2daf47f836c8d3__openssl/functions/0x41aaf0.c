@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_s_null。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_s_null
 // address: 0x41aaf0

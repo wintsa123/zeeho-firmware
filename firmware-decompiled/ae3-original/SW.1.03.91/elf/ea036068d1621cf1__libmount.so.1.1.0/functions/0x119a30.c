@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、mnt_copy_fs 的调用。
 // rea decompile_all
 // name: FUN_00119a30
 // address: 0x119a30

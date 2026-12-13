@@ -1,3 +1,4 @@
+// 功能：构造 QSGCompressedTextureFactory 对象。
 // rea decompile_all
 // name: QSGCompressedTextureFactory::QSGCompressedTextureFactory
 // address: 0x20f4a0

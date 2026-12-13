@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 h264FindVPoint、memcpy 的调用。
 // rea decompile_all
 // name: h264RegionClusterMb
 // address: 0x13d240

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 param_1 - param_2。
 // rea decompile_all
 // name: AudioG729L_sub
 // address: 0x104a38

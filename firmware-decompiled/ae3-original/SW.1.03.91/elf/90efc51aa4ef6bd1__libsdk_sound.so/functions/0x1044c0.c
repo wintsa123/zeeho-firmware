@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanWarnTypeFlag。
 // rea decompile_all
 // name: WarnHandle::cleanWarnTypeFlag
 // address: 0x1044c0

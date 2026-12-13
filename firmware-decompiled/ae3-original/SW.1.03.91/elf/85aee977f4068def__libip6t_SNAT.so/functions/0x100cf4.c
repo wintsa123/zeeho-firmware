@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xt_xlate_add、xtables_ip6addr_to_numeric 的调用。
 // rea decompile_all
 // name: FUN_00100cf4
 // address: 0x100cf4

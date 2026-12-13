@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLContext 对象。
 // rea decompile_all
 // name: QOpenGLContext::QOpenGLContext
 // address: 0x231b30

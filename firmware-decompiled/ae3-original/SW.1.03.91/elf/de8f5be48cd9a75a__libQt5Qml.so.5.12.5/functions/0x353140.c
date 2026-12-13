@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModelItemMetaType：初始化 MetaObject。
 // rea decompile_all
 // name: QQmlDelegateModelItemMetaType::initializeMetaObject
 // address: 0x353140

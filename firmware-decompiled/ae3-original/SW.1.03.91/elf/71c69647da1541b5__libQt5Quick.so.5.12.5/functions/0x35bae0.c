@@ -1,3 +1,4 @@
+// 功能：QQuickViewSection：设置 Delegate。
 // rea decompile_all
 // name: QQuickViewSection::setDelegate
 // address: 0x35bae0

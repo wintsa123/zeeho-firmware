@@ -1,3 +1,4 @@
+// 功能：析构 guard 对象。
 // rea decompile_all
 // name: guard::~guard
 // address: 0x190690

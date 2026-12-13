@@ -1,3 +1,4 @@
+// 功能：发出 OtaData 的 otaCheckStateChanged 信号。
 // rea decompile_all
 // name: OtaData::otaCheckStateChanged
 // address: 0x6b77c0

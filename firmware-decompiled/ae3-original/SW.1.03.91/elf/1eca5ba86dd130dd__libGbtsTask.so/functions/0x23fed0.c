@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_host_handler，不传入参数。
 // rea decompile_all
 // name: rfc_host_handler
 // address: 0x23fed0

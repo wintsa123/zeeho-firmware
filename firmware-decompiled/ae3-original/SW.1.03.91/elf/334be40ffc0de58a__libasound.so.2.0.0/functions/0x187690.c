@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_output_printf、snd_pcm_dump_setup 的调用。
 // rea decompile_all
 // name: FUN_00187690
 // address: 0x187690

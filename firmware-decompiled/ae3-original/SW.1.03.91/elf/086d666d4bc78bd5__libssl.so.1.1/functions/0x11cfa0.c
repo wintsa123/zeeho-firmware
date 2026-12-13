@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EC_KEY_get0_group。
 // rea decompile_all
 // name: <EXTERNAL>::EC_KEY_get0_group
 // address: 0x11cfa0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 POPCOUNT 的调用。
 // rea decompile_all
 // name: FcCharSetSubtractCount
 // address: 0x10e6d8

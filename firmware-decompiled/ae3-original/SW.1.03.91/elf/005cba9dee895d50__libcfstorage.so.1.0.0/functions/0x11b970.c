@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getBool。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::getBool
 // address: 0x11b970

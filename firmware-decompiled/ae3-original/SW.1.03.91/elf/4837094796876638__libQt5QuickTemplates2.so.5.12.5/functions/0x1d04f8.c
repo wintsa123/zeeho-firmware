@@ -1,3 +1,4 @@
+// 功能：读取 QQuickTabBarAttached 的位置。
 // rea decompile_all
 // name: QQuickTabBarAttached::position
 // address: 0x1d04f8

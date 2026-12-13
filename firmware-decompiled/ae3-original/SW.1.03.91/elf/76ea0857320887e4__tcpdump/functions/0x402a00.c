@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_set_tstamp_type。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_set_tstamp_type
 // address: 0x402a00

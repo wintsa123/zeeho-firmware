@@ -1,3 +1,4 @@
+// 功能：构造 __allocated_ptr 对象。
 // rea decompile_all
 // name: std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>,std::allocator<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>,(__gnu_cxx::_Lock_policy)2>>>::__allocated_ptr
 // address: 0x2122ec

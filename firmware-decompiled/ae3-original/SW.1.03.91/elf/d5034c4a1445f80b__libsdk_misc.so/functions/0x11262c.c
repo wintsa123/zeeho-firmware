@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mutex::Autolock::Autolock、getThreadId 的调用。
 // rea decompile_all
 // name: android::Thread::requestExitAndWait
 // address: 0x11262c

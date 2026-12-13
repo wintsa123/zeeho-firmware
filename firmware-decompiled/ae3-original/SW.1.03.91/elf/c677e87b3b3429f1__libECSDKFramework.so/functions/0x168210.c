@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：启用 Sandbox。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::enableSandbox
 // address: 0x168210

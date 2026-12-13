@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_erase，不传入参数。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::vehicle::IVehichleInfoObserver>,std::allocator<std::weak_ptr<mmi::vehicle::IVehichleInfoObserver>>>::_M_erase
 // address: 0x110fb0

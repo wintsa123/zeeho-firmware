@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(ushort *)(param_1 + 6) - 3 < 3 的值。
 // rea decompile_all
 // name: FUN_0020f89c
 // address: 0x20f89c

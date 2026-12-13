@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、PEM_read_bio_DSAparams 的调用。
 // rea decompile_all
 // name: FUN_0042bddc
 // address: 0x42bddc

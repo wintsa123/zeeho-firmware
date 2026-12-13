@@ -1,3 +1,4 @@
+// 功能：设置 field_term。
 // rea decompile_all
 // name: set_field_term
 // address: 0x108968

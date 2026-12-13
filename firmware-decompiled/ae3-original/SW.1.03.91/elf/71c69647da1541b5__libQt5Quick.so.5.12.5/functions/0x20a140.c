@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：发出 Error。
 // rea decompile_all
 // name: QQuickWindowPrivate::emitError
 // address: 0x20a140

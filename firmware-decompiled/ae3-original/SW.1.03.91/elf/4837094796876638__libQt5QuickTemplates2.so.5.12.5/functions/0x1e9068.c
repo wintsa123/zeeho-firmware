@@ -1,3 +1,4 @@
+// 功能：发出 QQuickToolSeparator 的 orientationChanged 信号。
 // rea decompile_all
 // name: QQuickToolSeparator::orientationChanged
 // address: 0x1e9068

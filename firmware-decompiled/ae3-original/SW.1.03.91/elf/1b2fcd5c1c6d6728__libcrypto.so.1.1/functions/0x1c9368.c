@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_get_word、BN_cmp 的调用。
 // rea decompile_all
 // name: DH_get_nid
 // address: 0x1c9368

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fprintf，用于向文件流写入格式化内容。
 // rea decompile_all
 // name: <EXTERNAL>::fprintf
 // address: 0x131740

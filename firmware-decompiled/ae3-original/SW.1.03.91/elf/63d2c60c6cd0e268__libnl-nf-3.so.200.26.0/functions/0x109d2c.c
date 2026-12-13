@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_ct_build_query_request、nl_send_auto_complete 的调用。
 // rea decompile_all
 // name: nfnl_ct_query
 // address: 0x109d2c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nsecsElapsed。
 // rea decompile_all
 // name: QElapsedTimer::nsecsElapsed
 // address: 0x1888e0

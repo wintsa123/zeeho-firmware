@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shouldAnimationStart。
 // rea decompile_all
 // name: QParallelAnimationGroupJob::shouldAnimationStart
 // address: 0x1b5190

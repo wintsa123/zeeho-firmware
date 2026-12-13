@@ -1,3 +1,4 @@
+// 功能：发出 QQuickText 的 lineHeightModeChanged 信号。
 // rea decompile_all
 // name: QQuickText::lineHeightModeChanged
 // address: 0x2f4dc8

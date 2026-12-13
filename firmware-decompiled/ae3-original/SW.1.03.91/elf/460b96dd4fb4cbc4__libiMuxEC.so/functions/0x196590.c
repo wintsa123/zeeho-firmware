@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CMS_RecipientInfo_kari_get0_alg，不传入参数。
 // rea decompile_all
 // name: CMS_RecipientInfo_kari_get0_alg
 // address: 0x196590

@@ -1,3 +1,4 @@
+// 功能：_ReuseOrAllocNode：执行函数调用运算。
 // rea decompile_all
 // name: std::__detail::_ReuseOrAllocNode<std::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,mmi::utils::Message::Data>,true>>>::operator()
 // address: 0x13e644

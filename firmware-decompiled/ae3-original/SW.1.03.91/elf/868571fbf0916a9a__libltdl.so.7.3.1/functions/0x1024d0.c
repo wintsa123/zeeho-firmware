@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lt_dlpreload，不传入参数。
 // rea decompile_all
 // name: lt_dlpreload
 // address: 0x1024d0

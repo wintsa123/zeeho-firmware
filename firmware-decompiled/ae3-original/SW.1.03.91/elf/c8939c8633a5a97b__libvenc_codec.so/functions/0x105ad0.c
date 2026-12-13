@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H265UpdateRcFrame，不传入参数。
 // rea decompile_all
 // name: H265UpdateRcFrame
 // address: 0x105ad0

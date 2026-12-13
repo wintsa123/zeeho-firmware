@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SubtitleRenderGetShowTimeAdjustment 的调用。
 // rea decompile_all
 // name: PlayerGetSubtitleShowTimeAdjustment
 // address: 0x11da00

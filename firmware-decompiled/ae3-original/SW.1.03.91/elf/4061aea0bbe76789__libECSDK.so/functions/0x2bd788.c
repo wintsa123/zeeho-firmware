@@ -1,3 +1,4 @@
+// 功能：ECHIDDevice：发送 HIDDescriptor。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDDevice::sendHIDDescriptor
 // address: 0x2bd788

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lockInternal。
 // rea decompile_all
 // name: QBasicMutex::lockInternal
 // address: 0x18e430

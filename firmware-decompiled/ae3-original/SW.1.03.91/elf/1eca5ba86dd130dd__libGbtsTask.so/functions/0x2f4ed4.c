@@ -1,3 +1,4 @@
+// 功能：处理 A2dpSuspendCfm。
 // rea decompile_all
 // name: handleA2dpSuspendCfm
 // address: 0x2f4ed4

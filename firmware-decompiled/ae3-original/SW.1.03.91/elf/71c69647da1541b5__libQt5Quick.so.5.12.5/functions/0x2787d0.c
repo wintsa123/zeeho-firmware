@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: QSGRenderContext::compressedTextureForFactory
 // address: 0x2787d0

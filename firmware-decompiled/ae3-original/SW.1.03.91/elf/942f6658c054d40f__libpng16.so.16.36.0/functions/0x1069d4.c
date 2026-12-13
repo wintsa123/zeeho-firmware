@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_free_data 的调用。
 // rea decompile_all
 // name: FUN_001069d4
 // address: 0x1069d4

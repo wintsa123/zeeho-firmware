@@ -1,3 +1,4 @@
+// 功能：QColor：设置 Rgb。
 // rea decompile_all
 // name: QColor::setRgb
 // address: 0x1e0c30

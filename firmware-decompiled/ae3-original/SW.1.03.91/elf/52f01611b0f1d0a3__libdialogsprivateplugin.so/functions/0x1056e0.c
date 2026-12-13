@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractListModel::QAbstractListModel。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractListModel::QAbstractListModel
 // address: 0x1056e0

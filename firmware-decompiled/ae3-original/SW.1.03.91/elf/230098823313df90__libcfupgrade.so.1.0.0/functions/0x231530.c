@@ -1,3 +1,4 @@
+// 功能：将调用转交给 downloadUpgradeDataAsync。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::downloadUpgradeDataAsync
 // address: 0x231530

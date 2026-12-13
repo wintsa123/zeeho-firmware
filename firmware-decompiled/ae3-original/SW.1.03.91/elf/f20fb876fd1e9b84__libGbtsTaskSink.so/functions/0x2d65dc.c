@@ -1,3 +1,4 @@
+// 功能：启动 ActivateRole。
 // rea decompile_all
 // name: startActivateRole
 // address: 0x2d65dc

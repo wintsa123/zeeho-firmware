@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Gecko2InitDecoder 的调用。
 // rea decompile_all
 // name: ra8lbr_decode_init
 // address: 0x108120

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sprite。
 // rea decompile_all
 // name: QQuickSpriteEngine::sprite
 // address: 0x214a70

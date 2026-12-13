@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glUniform2fv。
 // rea decompile_all
 // name: QOpenGLFunctions::glUniform2fv
 // address: 0x1e1a00

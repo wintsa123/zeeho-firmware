@@ -1,3 +1,4 @@
+// 功能：将调用转交给 a2dp_update_disconnectind_except，不传入参数。
 // rea decompile_all
 // name: a2dp_update_disconnectind_except
 // address: 0x23a150

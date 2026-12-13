@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：重置 HoverEnabled。
 // rea decompile_all
 // name: QQuickTextArea::resetHoverEnabled
 // address: 0x18a4d0

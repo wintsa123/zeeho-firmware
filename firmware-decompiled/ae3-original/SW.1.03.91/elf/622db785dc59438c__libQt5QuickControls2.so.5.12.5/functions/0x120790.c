@@ -1,3 +1,4 @@
+// 功能：QQuickStyle：设置 Style。
 // rea decompile_all
 // name: QQuickStyle::setStyle
 // address: 0x120790

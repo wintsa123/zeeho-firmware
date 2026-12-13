@@ -1,3 +1,4 @@
+// 功能：将调用转交给 objectForIndex。
 // rea decompile_all
 // name: QTextDocumentPrivate::objectForIndex
 // address: 0x1e06a0

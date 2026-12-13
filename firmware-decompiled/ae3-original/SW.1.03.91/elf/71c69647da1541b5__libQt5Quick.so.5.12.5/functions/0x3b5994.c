@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportProperties：注册 NodeInstanceMetaObject。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::registerNodeInstanceMetaObject
 // address: 0x3b5994

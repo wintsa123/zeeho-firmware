@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp9_update_segment_id。
 // rea decompile_all
 // name: vp9_update_segment_id
 // address: 0x104f30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fflush、signal_is_trapped 的调用。
 // rea decompile_all
 // name: subshell_exit
 // address: 0x41cfe0

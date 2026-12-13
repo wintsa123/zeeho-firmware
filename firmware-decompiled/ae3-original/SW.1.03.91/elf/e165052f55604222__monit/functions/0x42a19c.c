@@ -1,3 +1,4 @@
+// 功能：检查 system。
 // rea decompile_all
 // name: check_system
 // address: 0x42a19c

@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：取得内部存储指针。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::utils::Looper,std::allocator<mmi::utils::Looper>,(__gnu_cxx::_Lock_policy)2>::_M_ptr
 // address: 0x17b964

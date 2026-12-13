@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlBoundSignal、QObject 的调用。
 // rea decompile_all
 // name: FUN_00333cf0
 // address: 0x333cf0

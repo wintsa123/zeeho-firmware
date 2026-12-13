@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将字符数据转换为 Qt 字符串数据的操作。
 // rea decompile_all
 // name: FUN_006027fc
 // address: 0x6027fc

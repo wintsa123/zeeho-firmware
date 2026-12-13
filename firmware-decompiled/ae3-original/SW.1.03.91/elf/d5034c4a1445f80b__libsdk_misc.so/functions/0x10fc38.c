@@ -1,3 +1,4 @@
+// 功能：android：读取 EmptyString。
 // rea decompile_all
 // name: android::getEmptyString
 // address: 0x10fc38

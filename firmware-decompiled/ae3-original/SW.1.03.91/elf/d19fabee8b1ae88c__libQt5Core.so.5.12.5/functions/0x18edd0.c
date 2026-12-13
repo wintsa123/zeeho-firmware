@@ -1,3 +1,4 @@
+// 功能：将调用转交给 remove。
 // rea decompile_all
 // name: QJsonObject::remove
 // address: 0x18edd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QPainterState::QPainterState 的调用。
 // rea decompile_all
 // name: QPainter::save
 // address: 0x33879c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QElapsedTimer::elapsed、QQuickSpriteEngine::spriteWidth 的调用。
 // rea decompile_all
 // name: FUN_0038c49c
 // address: 0x38c49c

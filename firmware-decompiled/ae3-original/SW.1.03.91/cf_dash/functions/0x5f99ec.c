@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerController 日志“no actiong poweroff”。
 // rea decompile_all
 // name: FUN_005f99ec
 // address: 0x5f99ec

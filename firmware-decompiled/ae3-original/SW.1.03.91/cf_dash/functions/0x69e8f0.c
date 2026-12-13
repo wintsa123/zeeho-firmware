@@ -1,3 +1,4 @@
+// 功能：处理 StateBarPage 的 TcStateChange 槽调用。
 // rea decompile_all
 // name: StateBarPage::slotTcStateChange
 // address: 0x69e8f0

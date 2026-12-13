@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_hw_params_get_rate_min，不传入参数。
 // rea decompile_all
 // name: snd_pcm_hw_params_get_rate_min
 // address: 0x1375c0

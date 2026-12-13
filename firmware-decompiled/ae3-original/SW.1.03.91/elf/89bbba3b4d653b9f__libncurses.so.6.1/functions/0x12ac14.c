@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tcgetattr、__errno_location 的调用。
 // rea decompile_all
 // name: _nc_get_tty_mode_sp
 // address: 0x12ac14

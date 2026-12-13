@@ -1,3 +1,4 @@
+// 功能：Renderer：检查 Overlap。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::checkOverlap
 // address: 0x263400

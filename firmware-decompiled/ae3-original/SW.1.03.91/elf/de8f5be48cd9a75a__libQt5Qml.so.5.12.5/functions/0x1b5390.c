@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 acos。
 // rea decompile_all
 // name: <EXTERNAL>::acos
 // address: 0x1b5390

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar7 + 0x10 处的函数指针间接调用。
 // rea decompile_all
 // name: std::deque<std::shared_ptr<CarbitECSDK::AEvent>,std::allocator<std::shared_ptr<CarbitECSDK::AEvent>>>::_M_pop_front_aux
 // address: 0x243ee8

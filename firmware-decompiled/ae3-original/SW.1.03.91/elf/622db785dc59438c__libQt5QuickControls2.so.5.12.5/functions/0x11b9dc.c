@@ -1,3 +1,4 @@
+// 功能：QQuickColorImage：重置 DefaultColor。
 // rea decompile_all
 // name: QQuickColorImage::resetDefaultColor
 // address: 0x11b9dc

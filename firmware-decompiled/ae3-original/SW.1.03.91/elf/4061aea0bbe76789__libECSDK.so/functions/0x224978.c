@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 CallOutByBuleTooth。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleCallOutByBuleTooth
 // address: 0x224978

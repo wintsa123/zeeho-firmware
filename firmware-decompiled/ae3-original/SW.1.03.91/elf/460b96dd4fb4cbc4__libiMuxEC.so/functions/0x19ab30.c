@@ -1,3 +1,4 @@
+// 功能：tihmstar：启动 Timer。
 // rea decompile_all
 // name: tihmstar::startTimer
 // address: 0x19ab30

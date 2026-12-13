@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 conditionally_enabled_mutex::scoped_lock::scoped_lock、conditionally_enabled_mutex::scoped_lock::unlock 的调用。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::shutdown
 // address: 0x20800c

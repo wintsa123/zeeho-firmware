@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compareTime，不传入参数。
 // rea decompile_all
 // name: compareTime
 // address: 0x10c6b0

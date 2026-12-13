@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_kx_get、_gnutls_log 的调用。
 // rea decompile_all
 // name: entry
 // address: 0x131900

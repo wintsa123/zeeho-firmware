@@ -1,3 +1,4 @@
+// 功能：调用 pqueue_peek 并返回其结果。
 // rea decompile_all
 // name: pqueue_iterator
 // address: 0x27fdf0

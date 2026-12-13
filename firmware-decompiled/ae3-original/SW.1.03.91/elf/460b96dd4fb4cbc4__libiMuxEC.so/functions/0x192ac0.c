@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_check_srvr_ecc_cert_and_alg，不传入参数。
 // rea decompile_all
 // name: ssl_check_srvr_ecc_cert_and_alg
 // address: 0x192ac0

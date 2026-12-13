@@ -1,3 +1,4 @@
+// 功能：QVulkanInstance：设置 ApiVersion。
 // rea decompile_all
 // name: QVulkanInstance::setApiVersion
 // address: 0x3ca1f4

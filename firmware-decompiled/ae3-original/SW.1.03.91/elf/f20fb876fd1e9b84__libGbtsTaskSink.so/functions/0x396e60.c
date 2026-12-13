@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtAvClearStreamQ 的调用。
 // rea decompile_all
 // name: CsrBtAvCloseResHandler
 // address: 0x396e60

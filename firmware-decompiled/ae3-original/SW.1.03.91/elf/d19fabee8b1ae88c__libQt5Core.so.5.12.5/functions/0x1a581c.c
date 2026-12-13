@@ -1,3 +1,4 @@
+// 功能：构造 QMutex 对象。
 // rea decompile_all
 // name: QMutex::QMutex
 // address: 0x1a581c

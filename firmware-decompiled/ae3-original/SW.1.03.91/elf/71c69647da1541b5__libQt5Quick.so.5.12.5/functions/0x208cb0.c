@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pausedChanged。
 // rea decompile_all
 // name: QQuickAbstractAnimation::pausedChanged
 // address: 0x208cb0

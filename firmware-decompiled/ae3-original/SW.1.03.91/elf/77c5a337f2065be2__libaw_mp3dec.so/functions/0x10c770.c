@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mad_layer_I、mad_layer_II 的调用。
 // rea decompile_all
 // name: layerI_IIDec
 // address: 0x10c770

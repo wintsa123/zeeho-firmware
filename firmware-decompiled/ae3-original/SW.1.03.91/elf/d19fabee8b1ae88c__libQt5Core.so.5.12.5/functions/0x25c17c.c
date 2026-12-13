@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)this + 0xdb) >> 7 的值。
 // rea decompile_all
 // name: QFileInfo::caching
 // address: 0x25c17c

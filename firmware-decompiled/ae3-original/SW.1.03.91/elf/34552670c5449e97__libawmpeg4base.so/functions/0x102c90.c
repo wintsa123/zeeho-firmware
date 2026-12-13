@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4NextStartCode。
 // rea decompile_all
 // name: Mp4NextStartCode
 // address: 0x102c90

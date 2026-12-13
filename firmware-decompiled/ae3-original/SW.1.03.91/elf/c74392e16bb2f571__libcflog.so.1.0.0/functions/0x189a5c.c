@@ -1,3 +1,4 @@
+// 功能：构造 LogManagerClient 对象。
 // rea decompile_all
 // name: mmi::log::LogManagerClient::LogManagerClient
 // address: 0x189a5c

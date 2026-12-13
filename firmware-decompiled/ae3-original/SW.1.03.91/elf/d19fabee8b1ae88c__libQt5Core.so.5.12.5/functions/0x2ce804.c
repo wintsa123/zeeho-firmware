@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QMetaObject::indexOfMethod。
 // rea decompile_all
 // name: FUN_002ce804
 // address: 0x2ce804

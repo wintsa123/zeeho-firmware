@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transformOrigin。
 // rea decompile_all
 // name: QQuickItem::transformOrigin
 // address: 0x209770

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glEGLImageTargetTexture2DOES。
 // rea decompile_all
 // name: <EXTERNAL>::glEGLImageTargetTexture2DOES
 // address: 0x101f10

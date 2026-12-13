@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Heap::InternalClass::changeVTableImpl、QV4::Heap::InternalClass::changePrototypeImpl 的调用。
 // rea decompile_all
 // name: FUN_0032ecb4
 // address: 0x32ecb4

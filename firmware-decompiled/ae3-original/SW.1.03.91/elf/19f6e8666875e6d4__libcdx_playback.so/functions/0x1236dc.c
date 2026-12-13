@@ -1,3 +1,4 @@
+// 功能：显示 ProgressivePicture。
 // rea decompile_all
 // name: showProgressivePicture
 // address: 0x1236dc

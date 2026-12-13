@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEq、CsrBtCmScDmPinRequestNegRes 的调用。
 // rea decompile_all
 // name: CsrBtScDmSmPinRequestIndBondingS
 // address: 0x3ce3ac

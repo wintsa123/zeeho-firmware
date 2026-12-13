@@ -1,3 +1,4 @@
+// 功能：将调用转交给 LYM_ULP_Interrogate_Controller，不传入参数。
 // rea decompile_all
 // name: LYM_ULP_Interrogate_Controller
 // address: 0x23e720

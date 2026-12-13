@@ -1,3 +1,4 @@
+// 功能：析构 _Sp_ebo_helper 对象。
 // rea decompile_all
 // name: std::_Sp_ebo_helper<0,std::allocator<std::array<unsigned_char,4096ul>>,true>::~_Sp_ebo_helper
 // address: 0x1e26b0

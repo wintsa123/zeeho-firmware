@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_bind_text。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_bind_text
 // address: 0x4045d0

@@ -1,3 +1,4 @@
+// 功能：QTextCursor：检查是否具有 Selection。
 // rea decompile_all
 // name: QTextCursor::hasSelection
 // address: 0x2bdb38

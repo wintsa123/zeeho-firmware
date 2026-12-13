@@ -1,3 +1,4 @@
+// 功能：发出 StackController 的 signalRemoveDailogReminder 信号。
 // rea decompile_all
 // name: StackController::signalRemoveDailogReminder
 // address: 0x6bf058

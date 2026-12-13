@@ -1,3 +1,4 @@
+// 功能：AteCPListener：处理 PropertyUpdate 事件。
 // rea decompile_all
 // name: mmi::ate::AteCPListener::onPropertyUpdate
 // address: 0x16bf38

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 le_browser_get_unused_connection。
 // rea decompile_all
 // name: <EXTERNAL>::le_browser_get_unused_connection
 // address: 0x11a540

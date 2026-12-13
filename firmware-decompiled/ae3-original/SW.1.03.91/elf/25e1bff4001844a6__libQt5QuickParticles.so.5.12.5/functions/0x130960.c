@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleEmitter 的 systemChanged 信号。
 // rea decompile_all
 // name: QQuickParticleEmitter::systemChanged
 // address: 0x130960

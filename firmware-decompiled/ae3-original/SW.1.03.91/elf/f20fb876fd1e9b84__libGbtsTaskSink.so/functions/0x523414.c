@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalPermissionsSetReq 消息。
 // rea decompile_all
 // name: CsrFsalPermissionsSetReqSer
 // address: 0x523414

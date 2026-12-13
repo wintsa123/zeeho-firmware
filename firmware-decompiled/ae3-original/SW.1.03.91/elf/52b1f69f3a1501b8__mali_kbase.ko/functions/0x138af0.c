@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_pm_disable_interrupts 的调用。
 // rea decompile_all
 // name: kbase_pm_init_hw
 // address: 0x138af0

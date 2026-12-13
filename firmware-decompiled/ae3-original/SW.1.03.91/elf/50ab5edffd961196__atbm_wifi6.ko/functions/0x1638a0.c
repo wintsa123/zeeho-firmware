@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、strstr 的调用。
 // rea decompile_all
 // name: atbm_CmdLine_strtok_V2
 // address: 0x1638a0

@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::net::NetRpcRequestHandler>::allocator
 // address: 0x16a4ec

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_coalesce。
 // rea decompile_all
 // name: std::locale::_M_coalesce
 // address: 0x19b3b0

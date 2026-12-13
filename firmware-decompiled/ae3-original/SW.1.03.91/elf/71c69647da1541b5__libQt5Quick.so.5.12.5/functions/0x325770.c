@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00324688、FUN_00324720。
 // rea decompile_all
 // name: QQuickFlickable::returnToBounds
 // address: 0x325770

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtConnectData 日志“no connected device”。
 // rea decompile_all
 // name: FUN_00606478
 // address: 0x606478

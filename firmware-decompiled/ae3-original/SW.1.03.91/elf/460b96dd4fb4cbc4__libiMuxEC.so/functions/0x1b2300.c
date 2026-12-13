@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_get_node_type、plist_dict_new_iter 的调用。
 // rea decompile_all
 // name: plist_dict_merge
 // address: 0x1b2300

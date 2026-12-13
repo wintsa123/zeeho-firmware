@@ -1,3 +1,4 @@
+// 功能：QQuickDial：判断是否为 Pressed。
 // rea decompile_all
 // name: QQuickDial::isPressed
 // address: 0x1a3ef4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlData::NotifyList::layout、emitNotify 的调用。
 // rea decompile_all
 // name: QQmlNotifier::notify
 // address: 0x2fdcb0

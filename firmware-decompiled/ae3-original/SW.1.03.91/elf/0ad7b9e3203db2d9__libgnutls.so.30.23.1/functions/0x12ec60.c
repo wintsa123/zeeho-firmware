@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_crt_deinit，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_crt_deinit
 // address: 0x12ec60

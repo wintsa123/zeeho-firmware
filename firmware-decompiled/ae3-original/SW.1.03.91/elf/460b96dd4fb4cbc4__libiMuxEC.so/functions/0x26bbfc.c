@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、X509_NAME_print_ex 的调用。
 // rea decompile_all
 // name: FUN_0026bbfc
 // address: 0x26bbfc

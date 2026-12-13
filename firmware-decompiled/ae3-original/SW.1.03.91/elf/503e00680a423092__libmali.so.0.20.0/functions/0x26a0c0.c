@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0xb2 写入 lVar3 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glFenceSync
 // address: 0x26a0c0

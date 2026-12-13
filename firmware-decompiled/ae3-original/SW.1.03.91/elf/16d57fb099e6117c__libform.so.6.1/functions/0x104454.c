@@ -1,3 +1,4 @@
+// 功能：设置 max_field。
 // rea decompile_all
 // name: set_max_field
 // address: 0x104454

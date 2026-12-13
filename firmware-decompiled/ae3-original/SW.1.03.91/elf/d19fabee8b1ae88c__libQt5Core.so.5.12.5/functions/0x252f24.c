@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00255008。
 // rea decompile_all
 // name: QDir::nameFiltersFromString
 // address: 0x252f24

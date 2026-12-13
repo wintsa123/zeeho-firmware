@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ioctl、mmap 的调用。
 // rea decompile_all
 // name: ion_alloc_alloc_drm
 // address: 0x103488

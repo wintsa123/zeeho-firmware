@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ap_is_a2dp_over_socket、ap_has_spp 的调用。
 // rea decompile_all
 // name: goc_data_socket_start
 // address: 0x53a8ec

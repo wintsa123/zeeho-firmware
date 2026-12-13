@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)*param_1 == *(long *)*param_2 的值。
 // rea decompile_all
 // name: QtMetaTypePrivate::IteratorOwnerCommon<QList<long_long>::const_iterator>::equal
 // address: 0x6bc9d0

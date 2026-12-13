@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001ce64c。
 // rea decompile_all
 // name: std::__distance<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>
 // address: 0x243154

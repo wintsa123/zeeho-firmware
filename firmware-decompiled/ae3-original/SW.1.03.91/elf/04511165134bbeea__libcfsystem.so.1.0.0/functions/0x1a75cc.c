@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：保存 SystemSetting。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::saveSystemSetting
 // address: 0x1a75cc

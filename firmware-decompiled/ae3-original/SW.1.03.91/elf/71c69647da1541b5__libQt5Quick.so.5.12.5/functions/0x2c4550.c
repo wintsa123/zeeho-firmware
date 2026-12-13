@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：判断是否为 PersistentSceneGraph。
 // rea decompile_all
 // name: QQuickWindow::isPersistentSceneGraph
 // address: 0x2c4550

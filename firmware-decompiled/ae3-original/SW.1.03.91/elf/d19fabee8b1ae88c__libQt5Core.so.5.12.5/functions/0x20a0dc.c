@@ -1,3 +1,4 @@
+// 功能：QUnicodeTools：初始化 Scripts。
 // rea decompile_all
 // name: QUnicodeTools::initScripts
 // address: 0x20a0dc

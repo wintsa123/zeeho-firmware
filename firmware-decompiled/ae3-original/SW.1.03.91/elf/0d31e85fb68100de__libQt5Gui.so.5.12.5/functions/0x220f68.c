@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QKeyEvent::modifiers、instance 的调用。
 // rea decompile_all
 // name: QKeyMapper::possibleKeys
 // address: 0x220f68

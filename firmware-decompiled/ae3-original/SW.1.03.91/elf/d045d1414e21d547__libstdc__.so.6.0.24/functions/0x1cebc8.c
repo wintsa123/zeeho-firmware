@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001ceb8c、FUN_001ceaf0。
 // rea decompile_all
 // name: std::chrono::operator+
 // address: 0x1cebc8

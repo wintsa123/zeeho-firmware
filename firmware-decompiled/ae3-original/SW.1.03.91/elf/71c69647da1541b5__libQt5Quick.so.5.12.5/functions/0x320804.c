@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：处理鼠标释放事件。
 // rea decompile_all
 // name: QQuickMouseArea::mouseReleaseEvent
 // address: 0x320804

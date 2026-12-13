@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NAN、__y1_finite 的调用。
 // rea decompile_all
 // name: y1
 // address: 0x10ae48

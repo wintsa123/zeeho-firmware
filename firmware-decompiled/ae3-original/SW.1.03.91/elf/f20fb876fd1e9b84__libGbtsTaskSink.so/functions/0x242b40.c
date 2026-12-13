@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdrGetUintAttributeDataValueFromAttributeUuid，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdrGetUintAttributeDataValueFromAttributeUuid
 // address: 0x242b40

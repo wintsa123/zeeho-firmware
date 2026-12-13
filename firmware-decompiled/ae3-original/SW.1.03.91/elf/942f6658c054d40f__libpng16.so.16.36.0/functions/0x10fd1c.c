@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen64、fclose 的调用。
 // rea decompile_all
 // name: png_image_begin_read_from_file
 // address: 0x10fd1c

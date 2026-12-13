@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9AsicInit。
 // rea decompile_all
 // name: Vp9AsicInit
 // address: 0x104600

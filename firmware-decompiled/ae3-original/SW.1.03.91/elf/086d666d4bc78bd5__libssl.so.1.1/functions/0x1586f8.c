@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SSL_get_srp_userinfo
 // address: 0x1586f8

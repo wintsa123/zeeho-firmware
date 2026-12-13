@@ -1,3 +1,4 @@
+// 功能：发出 FindNewDevicePage 的 scanDeviceIndexChanged 信号。
 // rea decompile_all
 // name: FindNewDevicePage::scanDeviceIndexChanged
 // address: 0x6cd838

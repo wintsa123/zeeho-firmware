@@ -1,3 +1,4 @@
+// 功能：调用 MpgExit 并返回其结果。
 // rea decompile_all
 // name: MpgExit
 // address: 0x10dd80

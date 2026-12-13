@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：检查 IsValid。
 // rea decompile_all
 // name: QQuickTextInputPrivate::checkIsValid
 // address: 0x2123e0

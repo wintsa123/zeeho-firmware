@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 glGetString、strstr 的调用。
 // rea decompile_all
 // name: QEglFSContext::runGLChecks
 // address: 0x130da8

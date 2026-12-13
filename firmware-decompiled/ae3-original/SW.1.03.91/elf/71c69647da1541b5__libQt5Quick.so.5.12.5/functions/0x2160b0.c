@@ -1,3 +1,4 @@
+// 功能：QQuickPen：设置 PixelAligned。
 // rea decompile_all
 // name: QQuickPen::setPixelAligned
 // address: 0x2160b0

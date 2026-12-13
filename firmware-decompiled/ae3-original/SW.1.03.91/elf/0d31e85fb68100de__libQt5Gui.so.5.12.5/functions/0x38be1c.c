@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QShaderGraphLoader::load。
 // rea decompile_all
 // name: FUN_0038be1c
 // address: 0x38be1c

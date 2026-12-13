@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__const_get<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>
 // address: 0x184290

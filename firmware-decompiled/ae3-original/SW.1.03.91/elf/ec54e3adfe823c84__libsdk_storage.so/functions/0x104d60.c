@@ -1,3 +1,4 @@
+// 功能：_Node：设置 Prev。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::_Node::setPrev
 // address: 0x104d60

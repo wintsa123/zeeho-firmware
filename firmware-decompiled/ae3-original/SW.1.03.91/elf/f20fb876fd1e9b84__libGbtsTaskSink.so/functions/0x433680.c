@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSdsExtRegisterCfm 消息。
 // rea decompile_all
 // name: CsrBtCmSdsExtRegisterCfmSer
 // address: 0x433680

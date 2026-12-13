@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_tlv_parse_dB_info 的调用。
 // rea decompile_all
 // name: snd_tlv_parse_dB_info
 // address: 0x1425b4

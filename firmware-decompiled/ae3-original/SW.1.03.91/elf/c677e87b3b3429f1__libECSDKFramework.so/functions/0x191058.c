@@ -1,3 +1,4 @@
+// 功能：FastWriter：启用 YAMLCompatibility。
 // rea decompile_all
 // name: Json::FastWriter::enableYAMLCompatibility
 // address: 0x191058

@@ -1,3 +1,4 @@
+// 功能：QMetaType：创建 Extended。
 // rea decompile_all
 // name: QMetaType::createExtended
 // address: 0x2d3bf8

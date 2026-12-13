@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _authenticate 的调用。
 // rea decompile_all
 // name: svc_getreq_common
 // address: 0x1f5370

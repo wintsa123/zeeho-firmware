@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail 的调用。
 // rea decompile_all
 // name: _snd_pcm_poll_descriptor
 // address: 0x15e684

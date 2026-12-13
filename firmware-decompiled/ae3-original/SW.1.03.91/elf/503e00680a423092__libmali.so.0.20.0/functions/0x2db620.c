@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 param_5 偏移 0x7b28 处的操作。
 // rea decompile_all
 // name: thunk_FUN_002e1860
 // address: 0x2db620

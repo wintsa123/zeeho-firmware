@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ptrace 的调用。
 // rea decompile_all
 // name: FUN_0044f3c4
 // address: 0x44f3c4

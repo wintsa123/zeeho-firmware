@@ -1,3 +1,4 @@
+// 功能：析构 iostream 对象。
 // rea decompile_all
 // name: std::iostream::~iostream
 // address: 0x1f73f8

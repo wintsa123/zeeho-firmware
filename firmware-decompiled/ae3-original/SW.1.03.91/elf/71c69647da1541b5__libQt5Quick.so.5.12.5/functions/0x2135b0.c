@@ -1,3 +1,4 @@
+// 功能：QSGGeometryNode：设置 OpaqueMaterial。
 // rea decompile_all
 // name: QSGGeometryNode::setOpaqueMaterial
 // address: 0x2135b0

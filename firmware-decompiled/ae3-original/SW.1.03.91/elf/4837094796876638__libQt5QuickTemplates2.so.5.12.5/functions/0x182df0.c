@@ -1,3 +1,4 @@
+// 功能：QQuickSpinButton：设置 Pressed。
 // rea decompile_all
 // name: QQuickSpinButton::setPressed
 // address: 0x182df0

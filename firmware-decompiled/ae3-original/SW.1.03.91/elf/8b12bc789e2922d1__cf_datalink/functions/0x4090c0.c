@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::streambuf::pbackfail。
 // rea decompile_all
 // name: <EXTERNAL>::std::streambuf::pbackfail
 // address: 0x4090c0

@@ -1,3 +1,4 @@
+// 功能：QOpenGLEngineShaderManager：设置 MaskType。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::setMaskType
 // address: 0x1ed140

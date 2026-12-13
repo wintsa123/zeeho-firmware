@@ -1,3 +1,4 @@
+// 功能：QStaticText：比较两个值是否不同。
 // rea decompile_all
 // name: QStaticText::operator!=
 // address: 0x2ca048

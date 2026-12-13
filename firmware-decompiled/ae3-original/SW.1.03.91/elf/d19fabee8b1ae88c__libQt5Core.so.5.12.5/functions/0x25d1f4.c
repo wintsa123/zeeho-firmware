@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 absoluteFilePath、setFile 的调用。
 // rea decompile_all
 // name: QFileInfo::makeAbsolute
 // address: 0x25d1f4

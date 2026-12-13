@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x93 写入 DAT_0015f5b4 的操作。
 // rea decompile_all
 // name: sf_open_fd
 // address: 0x109294

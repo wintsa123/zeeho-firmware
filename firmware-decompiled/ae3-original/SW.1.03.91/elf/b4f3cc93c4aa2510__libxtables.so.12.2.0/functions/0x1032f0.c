@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_ipaddr_to_numeric，不传入参数。
 // rea decompile_all
 // name: xtables_ipaddr_to_numeric
 // address: 0x1032f0

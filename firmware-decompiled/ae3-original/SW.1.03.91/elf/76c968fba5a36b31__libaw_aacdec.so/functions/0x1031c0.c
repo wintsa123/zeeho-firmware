@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aw_reeBuffers，不传入参数。
 // rea decompile_all
 // name: aw_reeBuffers
 // address: 0x1031c0

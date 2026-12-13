@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syncState。
 // rea decompile_all
 // name: QPaintEngine::syncState
 // address: 0x1df540

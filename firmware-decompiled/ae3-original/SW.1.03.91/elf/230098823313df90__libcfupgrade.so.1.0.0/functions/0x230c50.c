@@ -1,3 +1,4 @@
+// 功能：析构 UpgradeExecutor 对象。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::~UpgradeExecutor
 // address: 0x230c50

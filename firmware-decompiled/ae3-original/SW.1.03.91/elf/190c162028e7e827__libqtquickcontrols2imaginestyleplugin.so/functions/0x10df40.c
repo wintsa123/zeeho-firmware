@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBrush::QBrush、QPalette::setBrush 的调用。
 // rea decompile_all
 // name: FUN_0010df40
 // address: 0x10df40

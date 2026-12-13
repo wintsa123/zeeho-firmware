@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLWindow 对象。
 // rea decompile_all
 // name: QOpenGLWindow::QOpenGLWindow
 // address: 0x235238

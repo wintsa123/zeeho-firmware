@@ -1,3 +1,4 @@
+// 功能：QQuickPixmap：设置 Pixmap。
 // rea decompile_all
 // name: QQuickPixmap::setPixmap
 // address: 0x213ad0

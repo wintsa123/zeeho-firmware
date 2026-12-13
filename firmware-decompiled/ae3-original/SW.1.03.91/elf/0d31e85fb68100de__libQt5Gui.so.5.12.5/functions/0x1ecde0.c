@@ -1,3 +1,4 @@
+// 功能：将调用转交给 useCorrectShaderProg。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::useCorrectShaderProg
 // address: 0x1ecde0

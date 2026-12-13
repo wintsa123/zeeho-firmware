@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::QColor、QColor::fromRgba 的调用。
 // rea decompile_all
 // name: FUN_0010bdd0
 // address: 0x10bdd0

@@ -1,3 +1,4 @@
+// 功能：QSGOpacityNode：设置 不透明度。
 // rea decompile_all
 // name: QSGOpacityNode::setOpacity
 // address: 0x20adf0

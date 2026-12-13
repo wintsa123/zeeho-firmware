@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isCacheParamsKnown、dm_sm_bonding_req 的调用。
 // rea decompile_all
 // name: CsrBtCmSmBondingReqHandler
 // address: 0x3f439c

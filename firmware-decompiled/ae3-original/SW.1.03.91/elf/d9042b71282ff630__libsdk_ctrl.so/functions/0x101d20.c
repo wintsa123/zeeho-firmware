@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mixer_ctl_set_value。
 // rea decompile_all
 // name: <EXTERNAL>::mixer_ctl_set_value
 // address: 0x101d20

@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 0xfffffdfd。
 // rea decompile_all
 // name: FUN_ffffff800855b1d0
 // address: 0xffffff800855b1d0

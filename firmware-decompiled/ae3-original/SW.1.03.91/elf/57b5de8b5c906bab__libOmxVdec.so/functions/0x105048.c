@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OmxVdecoderPrepare、postMessage 的调用。
 // rea decompile_all
 // name: doStateLoaded2Idle
 // address: 0x105048

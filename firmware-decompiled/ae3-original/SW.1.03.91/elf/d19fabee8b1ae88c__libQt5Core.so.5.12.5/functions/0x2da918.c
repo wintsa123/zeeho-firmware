@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::normalizedSignature 的调用。
 // rea decompile_all
 // name: QMetaObjectBuilder::indexOfConstructor
 // address: 0x2da918

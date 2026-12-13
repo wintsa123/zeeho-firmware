@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Runtime::method_typeofValue。
 // rea decompile_all
 // name: FUN_002ad4c4
 // address: 0x2ad4c4

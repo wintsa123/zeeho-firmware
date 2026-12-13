@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x30 处的字段。
 // rea decompile_all
 // name: QEglFSScreen::cursor
 // address: 0x12b360

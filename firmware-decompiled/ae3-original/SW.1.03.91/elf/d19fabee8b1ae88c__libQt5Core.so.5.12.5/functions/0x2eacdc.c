@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::remove、QObject::disconnect 的调用。
 // rea decompile_all
 // name: QObjectCleanupHandler::remove
 // address: 0x2eacdc

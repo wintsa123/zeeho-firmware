@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::thread::_State::_State 的调用。
 // rea decompile_all
 // name: FUN_0040c5ac
 // address: 0x40c5ac

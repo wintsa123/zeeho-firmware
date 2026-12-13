@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlPropertyMap::valueChanged。
 // rea decompile_all
 // name: FUN_001bdf20
 // address: 0x1bdf20

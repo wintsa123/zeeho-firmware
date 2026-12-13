@@ -1,3 +1,4 @@
+// 功能：QQuickSpinBox：设置 Editable。
 // rea decompile_all
 // name: QQuickSpinBox::setEditable
 // address: 0x183290

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::make_exception_ptr<std::future_error>
 // address: 0x168ca0

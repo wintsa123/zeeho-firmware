@@ -1,3 +1,4 @@
+// 功能：读取 QQuickContainer 的当前索引。
 // rea decompile_all
 // name: QQuickContainer::currentIndex
 // address: 0x19c044

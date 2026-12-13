@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioFLAC_format_get_max_rice_partition_order_from_blocksize_limited_max_and_predictor_order
 // address: 0x103eb0

@@ -1,3 +1,4 @@
+// 功能：__basic_file：判断是否为 open。
 // rea decompile_all
 // name: std::__basic_file<char>::is_open
 // address: 0x3539a0

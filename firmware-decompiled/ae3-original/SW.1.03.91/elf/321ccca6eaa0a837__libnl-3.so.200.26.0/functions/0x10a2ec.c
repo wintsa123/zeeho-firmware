@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_get_len、nl_addr_get_binary_addr 的调用。
 // rea decompile_all
 // name: nla_put_addr
 // address: 0x10a2ec

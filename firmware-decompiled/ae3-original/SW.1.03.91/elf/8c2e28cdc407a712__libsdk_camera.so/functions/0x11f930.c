@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPreviewSize。
 // rea decompile_all
 // name: android::CameraParameters::getPreviewSize
 // address: 0x11f930

@@ -1,3 +1,4 @@
+// 功能：QDesktopServices：打开 Url。
 // rea decompile_all
 // name: QDesktopServices::openUrl
 // address: 0x37f124

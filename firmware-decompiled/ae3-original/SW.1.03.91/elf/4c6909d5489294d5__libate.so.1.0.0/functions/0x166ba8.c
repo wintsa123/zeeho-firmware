@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Bit_iterator::_Bit_iterator、_M_allocate 的调用。
 // rea decompile_all
 // name: std::vector<bool,std::allocator<bool>>::_M_initialize
 // address: 0x166ba8

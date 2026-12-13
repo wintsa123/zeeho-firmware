@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioCOOKrm_unpack32、AudioCOOKrm_unpack_rule_map 的调用。
 // rea decompile_all
 // name: AudioCOOKrm_unpack_multistream_hdr
 // address: 0x103970

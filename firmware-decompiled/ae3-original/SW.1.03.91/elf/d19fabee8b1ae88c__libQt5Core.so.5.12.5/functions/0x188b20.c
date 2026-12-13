@@ -1,3 +1,4 @@
+// 功能：QString：插入元素。
 // rea decompile_all
 // name: QString::insert
 // address: 0x188b20

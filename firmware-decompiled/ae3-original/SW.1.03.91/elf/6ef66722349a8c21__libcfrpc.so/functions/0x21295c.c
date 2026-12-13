@@ -1,3 +1,4 @@
+// 功能：调用 pthread_getspecific 并返回其结果。
 // rea decompile_all
 // name: asio::detail::posix_tss_ptr::operator.cast.to.context*
 // address: 0x21295c

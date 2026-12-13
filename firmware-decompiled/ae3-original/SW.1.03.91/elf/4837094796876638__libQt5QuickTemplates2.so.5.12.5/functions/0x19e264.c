@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：调整大小 Background。
 // rea decompile_all
 // name: QQuickControlPrivate::resizeBackground
 // address: 0x19e264

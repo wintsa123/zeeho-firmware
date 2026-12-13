@@ -1,3 +1,4 @@
+// 功能：读取 a2dp_stream_mode。
 // rea decompile_all
 // name: read_a2dp_stream_mode
 // address: 0x23ea80

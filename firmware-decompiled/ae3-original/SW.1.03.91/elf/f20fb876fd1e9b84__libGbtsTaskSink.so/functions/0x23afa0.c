@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Send_DM_HCI_Remote_Name_Cfm，不传入参数。
 // rea decompile_all
 // name: Send_DM_HCI_Remote_Name_Cfm
 // address: 0x23afa0

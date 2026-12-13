@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcre_copy_substring，不传入参数。
 // rea decompile_all
 // name: pcre_copy_substring
 // address: 0x101470

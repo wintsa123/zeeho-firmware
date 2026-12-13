@@ -1,3 +1,4 @@
+// 功能：将调用转交给 userControlDisabled。
 // rea decompile_all
 // name: QQuickAbstractAnimation::userControlDisabled
 // address: 0x214930

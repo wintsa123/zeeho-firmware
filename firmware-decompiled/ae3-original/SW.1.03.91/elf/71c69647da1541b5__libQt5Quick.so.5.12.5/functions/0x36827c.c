@@ -1,3 +1,4 @@
+// 功能：QQuickTableView：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickTableView::qt_metacall
 // address: 0x36827c

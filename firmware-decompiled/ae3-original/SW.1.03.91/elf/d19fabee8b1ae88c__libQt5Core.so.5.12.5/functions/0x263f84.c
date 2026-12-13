@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QStorageInfo::setPath。
 // rea decompile_all
 // name: FUN_00263f84
 // address: 0x263f84

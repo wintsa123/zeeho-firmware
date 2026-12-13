@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,mmi::cp::AbsCpChannelHandler*,std::_Placeholder<1>,std::_Placeholder<2>,std::_Placeholder<3>>::_Tuple_impl<mmi::cp::AbsCpChannelHandler*,std::_Placeholder<1>const&,std::_Placeholder<2>const&,std::_Placeholder<3>const&,void>
 // address: 0x1ed330

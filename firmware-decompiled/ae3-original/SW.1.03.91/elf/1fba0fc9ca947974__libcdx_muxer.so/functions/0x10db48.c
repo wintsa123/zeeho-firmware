@@ -1,3 +1,4 @@
+// 功能：打开 MovTmpFile。
 // rea decompile_all
 // name: openMovTmpFile
 // address: 0x10db48

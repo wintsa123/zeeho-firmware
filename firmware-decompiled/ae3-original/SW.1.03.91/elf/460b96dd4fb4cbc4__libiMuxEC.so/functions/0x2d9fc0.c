@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_init、ERR_put_error 的调用。
 // rea decompile_all
 // name: dsa_builtin_paramgen2
 // address: 0x2d9fc0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_message_output，不传入参数。
 // rea decompile_all
 // name: qt_message_output
 // address: 0x18a3f0

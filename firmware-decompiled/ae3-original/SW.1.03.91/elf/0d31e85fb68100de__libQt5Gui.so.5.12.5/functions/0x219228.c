@@ -1,3 +1,4 @@
+// 功能：TouchPoint：启动 ScenePos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::startScenePos
 // address: 0x219228

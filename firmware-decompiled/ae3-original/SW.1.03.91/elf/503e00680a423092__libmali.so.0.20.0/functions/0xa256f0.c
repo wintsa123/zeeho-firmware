@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::_Rep::_M_destroy 的调用。
 // rea decompile_all
 // name: FUN_00a256f0
 // address: 0xa256f0

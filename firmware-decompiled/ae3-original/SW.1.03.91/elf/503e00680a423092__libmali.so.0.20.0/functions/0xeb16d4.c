@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*param_1 + (ulong)*(uint *)(*param_1 + 8) * -8) 的值。
 // rea decompile_all
 // name: FUN_00eb16d4
 // address: 0xeb16d4

@@ -1,3 +1,4 @@
+// 功能：QFile：设置 FileName。
 // rea decompile_all
 // name: QFile::setFileName
 // address: 0x258570

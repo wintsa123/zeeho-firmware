@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB84、__log_finite 的调用。
 // rea decompile_all
 // name: __y0_finite
 // address: 0x12ee08

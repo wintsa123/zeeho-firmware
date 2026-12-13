@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QFSFileEngine::open。
 // rea decompile_all
 // name: FUN_00265f04
 // address: 0x265f04

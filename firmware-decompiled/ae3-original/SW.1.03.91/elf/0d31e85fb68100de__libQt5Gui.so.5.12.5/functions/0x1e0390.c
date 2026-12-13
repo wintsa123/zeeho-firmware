@@ -1,3 +1,4 @@
+// 功能：QAbstractTextDocumentLayout：绘制 Device。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::paintDevice
 // address: 0x1e0390

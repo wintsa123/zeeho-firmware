@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_snprintf、memcpy 的调用。
 // rea decompile_all
 // name: UI_set_result_ex
 // address: 0x270f24

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrFileRemove 的调用。
 // rea decompile_all
 // name: CsrBtRemove
 // address: 0x3541fc

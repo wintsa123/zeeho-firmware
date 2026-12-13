@@ -1,3 +1,4 @@
+// 功能：调用 BN_sqr 并返回其结果。
 // rea decompile_all
 // name: BN_sqr
 // address: 0x194ec0

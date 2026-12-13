@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 uVar2 与掩码 0x3fffff 按位与的结果是否为零。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_Adjust
 // address: 0x3108d0

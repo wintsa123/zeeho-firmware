@@ -1,3 +1,4 @@
+// 功能：构造 QQuickButton 对象。
 // rea decompile_all
 // name: QQuickButton::QQuickButton
 // address: 0x194bcc

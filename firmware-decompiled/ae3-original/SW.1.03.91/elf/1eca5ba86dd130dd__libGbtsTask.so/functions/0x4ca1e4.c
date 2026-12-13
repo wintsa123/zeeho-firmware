@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、send_to_hci 的调用。
 // rea decompile_all
 // name: LYM_Store_Local_Extended_Features
 // address: 0x4ca1e4

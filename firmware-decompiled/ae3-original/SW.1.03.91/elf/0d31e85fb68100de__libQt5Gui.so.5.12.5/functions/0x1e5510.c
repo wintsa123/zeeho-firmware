@@ -1,3 +1,4 @@
+// 功能：QTextFrameFormat：设置 Margin。
 // rea decompile_all
 // name: QTextFrameFormat::setMargin
 // address: 0x1e5510

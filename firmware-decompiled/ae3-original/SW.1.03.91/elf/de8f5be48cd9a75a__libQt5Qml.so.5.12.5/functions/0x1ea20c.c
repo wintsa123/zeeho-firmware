@@ -1,3 +1,4 @@
+// 功能：Codegen：处理 TryFinally。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::handleTryFinally
 // address: 0x1ea20c

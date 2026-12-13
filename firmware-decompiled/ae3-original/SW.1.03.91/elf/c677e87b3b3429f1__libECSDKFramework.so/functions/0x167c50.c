@@ -1,3 +1,4 @@
+// 功能：析构 IECSDKListener 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::IECSDKListener::~IECSDKListener
 // address: 0x167c50

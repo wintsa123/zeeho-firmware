@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wctomb。
 // rea decompile_all
 // name: <EXTERNAL>::wctomb
 // address: 0x417fe0

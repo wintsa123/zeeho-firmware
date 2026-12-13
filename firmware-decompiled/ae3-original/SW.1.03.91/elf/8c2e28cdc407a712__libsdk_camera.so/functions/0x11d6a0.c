@@ -1,3 +1,4 @@
+// 功能：调用 compare_type 并返回其结果。
 // rea decompile_all
 // name: android::compare_type
 // address: 0x11d6a0

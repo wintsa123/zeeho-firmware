@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 NotifyOTAFtpFile。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendNotifyOTAFtpFile
 // address: 0x1e7460

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_mutex 的调用。
 // rea decompile_all
 // name: __gnu_debug::_Safe_sequence_base::_M_revalidate_singular
 // address: 0x1b7968

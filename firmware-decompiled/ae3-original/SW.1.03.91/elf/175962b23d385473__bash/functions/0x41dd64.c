@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 initialize_readline、give_terminal_to 的调用。
 // rea decompile_all
 // name: FUN_0041dd64
 // address: 0x41dd64

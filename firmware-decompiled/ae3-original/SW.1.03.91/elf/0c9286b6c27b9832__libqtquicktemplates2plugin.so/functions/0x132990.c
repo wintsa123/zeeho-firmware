@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextEdit::QQuickTextEdit。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextEdit::QQuickTextEdit
 // address: 0x132990

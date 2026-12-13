@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QDashStroker::processCurrentSubpath。
 // rea decompile_all
 // name: FUN_00364e88
 // address: 0x364e88

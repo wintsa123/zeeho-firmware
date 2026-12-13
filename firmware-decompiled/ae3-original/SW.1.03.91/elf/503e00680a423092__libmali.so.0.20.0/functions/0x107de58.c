@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见比较两个字符串的操作。
 // rea decompile_all
 // name: __cxxabiv1::__class_type_info::__do_catch
 // address: 0x107de58

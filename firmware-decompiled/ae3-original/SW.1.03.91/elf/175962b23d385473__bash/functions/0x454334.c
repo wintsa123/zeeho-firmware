@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 array_variable_name、find_variable 的调用。
 // rea decompile_all
 // name: array_variable_part
 // address: 0x454334

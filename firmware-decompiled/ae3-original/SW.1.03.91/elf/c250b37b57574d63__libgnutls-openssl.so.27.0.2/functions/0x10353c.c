@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: SSL_CTX_sess_connect_good
 // address: 0x10353c

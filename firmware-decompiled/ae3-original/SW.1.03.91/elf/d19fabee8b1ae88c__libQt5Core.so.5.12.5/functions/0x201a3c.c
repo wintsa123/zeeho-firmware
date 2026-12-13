@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QString::indexOf。
 // rea decompile_all
 // name: FUN_00201a3c
 // address: 0x201a3c

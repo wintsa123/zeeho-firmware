@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CONF_modules_load_file。
 // rea decompile_all
 // name: <EXTERNAL>::CONF_modules_load_file
 // address: 0x109c30

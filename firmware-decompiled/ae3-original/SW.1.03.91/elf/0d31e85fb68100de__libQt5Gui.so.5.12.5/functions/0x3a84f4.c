@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLEngineSharedShaders 对象。
 // rea decompile_all
 // name: QOpenGLEngineSharedShaders::QOpenGLEngineSharedShaders
 // address: 0x3a84f4

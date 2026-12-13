@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_get_user_hz、nl_rtntype2str 的调用。
 // rea decompile_all
 // name: FUN_0013b1f4
 // address: 0x13b1f4

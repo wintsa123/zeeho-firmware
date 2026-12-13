@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_bool、xdr_reference 的调用。
 // rea decompile_all
 // name: xdr_pointer
 // address: 0x1f8070

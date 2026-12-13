@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 Midlight。
 // rea decompile_all
 // name: QQuickPalette::setMidlight
 // address: 0x182500

@@ -1,3 +1,4 @@
+// 功能：调用 defaultExposureCompensationValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::defaultExposureCompensationValue
 // address: 0x11de50

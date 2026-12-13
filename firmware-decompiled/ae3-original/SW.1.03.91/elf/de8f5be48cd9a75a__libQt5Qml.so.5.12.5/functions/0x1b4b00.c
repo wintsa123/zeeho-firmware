@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getLargeItemsMem。
 // rea decompile_all
 // name: QV4::MemoryManager::getLargeItemsMem
 // address: 0x1b4b00

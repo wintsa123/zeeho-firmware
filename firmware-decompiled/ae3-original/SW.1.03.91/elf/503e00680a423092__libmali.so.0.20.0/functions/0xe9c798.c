@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 switchD_00efa60c::caseD_0 的调用。
 // rea decompile_all
 // name: FUN_00e9c798
 // address: 0xe9c798

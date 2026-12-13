@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 log、ABS 的调用。
 // rea decompile_all
 // name: FUN_001b75c4
 // address: 0x1b75c4

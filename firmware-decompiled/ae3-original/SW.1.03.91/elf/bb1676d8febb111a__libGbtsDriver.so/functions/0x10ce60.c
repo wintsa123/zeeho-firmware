@@ -1,3 +1,4 @@
+// 功能：将调用转交给 print_time，不传入参数。
 // rea decompile_all
 // name: print_time
 // address: 0x10ce60

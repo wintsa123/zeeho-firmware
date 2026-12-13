@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cJSON_CreateArray、cJSON_CreateString 的调用。
 // rea decompile_all
 // name: cJSON_CreateStringArray
 // address: 0x53e700

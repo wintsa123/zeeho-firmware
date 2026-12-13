@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompReleasePcmData 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompReleasePcmData
 // address: 0x107a30

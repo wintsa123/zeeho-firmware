@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _Uaarch64_get_proc_name。
 // rea decompile_all
 // name: <EXTERNAL>::_Uaarch64_get_proc_name
 // address: 0x106bb0

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 8 处的字段。
 // rea decompile_all
 // name: xfrmnl_sel_get_daddr
 // address: 0x10b758

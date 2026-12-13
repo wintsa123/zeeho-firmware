@@ -1,3 +1,4 @@
+// 功能：写入 Header。
 // rea decompile_all
 // name: writeHeader
 // address: 0x140cdc

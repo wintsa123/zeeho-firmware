@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_uni2asc、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: OPENSSL_uni2utf8
 // address: 0x243198

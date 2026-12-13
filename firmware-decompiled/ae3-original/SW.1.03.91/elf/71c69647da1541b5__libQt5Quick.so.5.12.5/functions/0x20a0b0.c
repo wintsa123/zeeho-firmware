@@ -1,3 +1,4 @@
+// 功能：将调用转交给 acceptedButtonsChanged。
 // rea decompile_all
 // name: QQuickMouseArea::acceptedButtonsChanged
 // address: 0x20a0b0

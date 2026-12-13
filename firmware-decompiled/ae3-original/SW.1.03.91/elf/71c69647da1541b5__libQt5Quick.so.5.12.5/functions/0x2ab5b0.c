@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnchors 的 fillChanged 信号。
 // rea decompile_all
 // name: QQuickAnchors::fillChanged
 // address: 0x2ab5b0

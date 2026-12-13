@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 StartScenePos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setStartScenePos
 // address: 0x21a550

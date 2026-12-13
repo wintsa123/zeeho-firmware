@@ -1,3 +1,4 @@
+// 功能：调用 DlOpenPlugin 并返回其结果。
 // rea decompile_all
 // name: DlOpenPlugin
 // address: 0x101c70

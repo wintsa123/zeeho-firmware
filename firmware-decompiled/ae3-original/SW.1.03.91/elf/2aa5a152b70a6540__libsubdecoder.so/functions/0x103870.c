@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SubIdxsubExit。
 // rea decompile_all
 // name: SubIdxsubExit
 // address: 0x103870

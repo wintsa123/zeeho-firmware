@@ -1,3 +1,4 @@
+// 功能：UpgradeService：检查 BootModeWhenStartup。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::checkBootModeWhenStartup
 // address: 0x23e944

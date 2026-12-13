@@ -1,3 +1,4 @@
+// 功能：析构 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<0ul,std::function<void()>,false>::~_Head_base
 // address: 0x169a20

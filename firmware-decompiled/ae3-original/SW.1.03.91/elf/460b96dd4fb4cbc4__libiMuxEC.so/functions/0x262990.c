@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_new_null、CRYPTO_lock 的调用。
 // rea decompile_all
 // name: X509_STORE_get1_certs
 // address: 0x262990

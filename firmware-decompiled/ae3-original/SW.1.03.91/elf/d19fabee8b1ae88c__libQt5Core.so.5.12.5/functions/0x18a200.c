@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resumed。
 // rea decompile_all
 // name: QFutureWatcherBase::resumed
 // address: 0x18a200

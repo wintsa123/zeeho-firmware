@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerConfigDropDelayFrame。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerConfigDropDelayFrame
 // address: 0x104ba0

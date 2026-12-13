@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mmi::utils::BaseService::unregisterProperty。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::stop
 // address: 0x158984

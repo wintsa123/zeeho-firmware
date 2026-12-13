@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<std::__cxx11::string,std::__cxx11::string_const&>
 // address: 0x1618e0

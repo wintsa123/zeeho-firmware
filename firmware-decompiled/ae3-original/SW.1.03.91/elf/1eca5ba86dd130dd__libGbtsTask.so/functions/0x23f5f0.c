@@ -1,3 +1,4 @@
+// 功能：将调用转交给 L2CAUTO_Free，不传入参数。
 // rea decompile_all
 // name: L2CAUTO_Free
 // address: 0x23f5f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __register_frame_info_bases。
 // rea decompile_all
 // name: __register_frame_info
 // address: 0x10f9a0

@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<mmi::cfmonitor::MonitorManagerImpl*,std::default_delete<mmi::cfmonitor::MonitorManagerImpl>>::tuple<mmi::cfmonitor::MonitorManagerImpl*,std::default_delete<mmi::cfmonitor::MonitorManagerImpl>,true>
 // address: 0x10c270

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aligned_alloc、std::bad_alloc::bad_alloc 的调用。
 // rea decompile_all
 // name: asio::aligned_new
 // address: 0x205190

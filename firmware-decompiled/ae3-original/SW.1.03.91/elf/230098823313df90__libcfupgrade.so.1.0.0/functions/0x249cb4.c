@@ -1,3 +1,4 @@
+// 功能：OtaNotifyInfo：执行赋值操作。
 // rea decompile_all
 // name: mmi::upgrade::OtaNotifyInfo::operator=
 // address: 0x249cb4

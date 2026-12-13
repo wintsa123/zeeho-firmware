@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextureFileData::data。
 // rea decompile_all
 // name: <EXTERNAL>::QTextureFileData::data
 // address: 0x216760

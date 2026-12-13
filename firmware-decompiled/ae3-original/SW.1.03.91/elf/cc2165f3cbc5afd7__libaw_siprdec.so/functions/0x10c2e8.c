@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 div_s、Mpy_32_16 的调用。
 // rea decompile_all
 // name: Div_32
 // address: 0x10c2e8

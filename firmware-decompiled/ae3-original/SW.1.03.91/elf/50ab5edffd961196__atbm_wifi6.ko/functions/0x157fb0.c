@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wsm_send_result_param_set 的调用。
 // rea decompile_all
 // name: wsm_send_result
 // address: 0x157fb0

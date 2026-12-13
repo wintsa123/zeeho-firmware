@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度、分配清零的内存的操作。
 // rea decompile_all
 // name: FUN_01025f18
 // address: 0x1025f18

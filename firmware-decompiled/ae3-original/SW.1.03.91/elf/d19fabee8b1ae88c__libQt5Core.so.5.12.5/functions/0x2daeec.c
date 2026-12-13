@@ -1,3 +1,4 @@
+// 功能：QMetaMethodBuilder：设置 Attributes。
 // rea decompile_all
 // name: QMetaMethodBuilder::setAttributes
 // address: 0x2daeec

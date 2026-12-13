@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdcGetTypeDescriptorInsideList、CsrBtSdcGetUint16Value 的调用。
 // rea decompile_all
 // name: CsrBtSdcIndexOfUuid
 // address: 0x507928

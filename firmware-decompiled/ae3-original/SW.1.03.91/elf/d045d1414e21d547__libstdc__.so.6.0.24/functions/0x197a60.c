@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_is_shared。
 // rea decompile_all
 // name: std::string::_Rep::_M_is_shared
 // address: 0x197a60

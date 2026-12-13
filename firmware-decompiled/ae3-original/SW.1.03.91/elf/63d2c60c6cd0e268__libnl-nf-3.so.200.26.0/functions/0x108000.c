@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_ct_set_family，不传入参数。
 // rea decompile_all
 // name: nfnl_ct_set_family
 // address: 0x108000

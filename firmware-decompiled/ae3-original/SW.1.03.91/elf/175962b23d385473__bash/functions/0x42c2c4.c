@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_original_signal、set_signal_handler 的调用。
 // rea decompile_all
 // name: setup_async_signals
 // address: 0x42c2c4

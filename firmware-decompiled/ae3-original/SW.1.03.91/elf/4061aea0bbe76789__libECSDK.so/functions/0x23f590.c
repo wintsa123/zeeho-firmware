@@ -1,3 +1,4 @@
+// 功能：ECContext：重置 ECConfig。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::resetECConfig
 // address: 0x23f590

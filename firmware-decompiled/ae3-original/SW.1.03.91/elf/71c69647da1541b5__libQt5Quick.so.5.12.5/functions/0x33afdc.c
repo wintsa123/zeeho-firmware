@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QMimeData::hasColor，不传入参数。
 // rea decompile_all
 // name: FUN_0033afdc
 // address: 0x33afdc

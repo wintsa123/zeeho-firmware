@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new、OPENSSL_sk_find 的调用。
 // rea decompile_all
 // name: EVP_PKEY_asn1_add0
 // address: 0x18129c

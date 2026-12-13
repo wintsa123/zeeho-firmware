@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderRequested。
 // rea decompile_all
 // name: QQuickRenderControl::renderRequested
 // address: 0x213a20

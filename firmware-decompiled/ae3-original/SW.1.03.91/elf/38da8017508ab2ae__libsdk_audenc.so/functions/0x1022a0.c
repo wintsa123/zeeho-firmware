@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::RefBase::RefBase。
 // rea decompile_all
 // name: <EXTERNAL>::android::RefBase::RefBase
 // address: 0x1022a0

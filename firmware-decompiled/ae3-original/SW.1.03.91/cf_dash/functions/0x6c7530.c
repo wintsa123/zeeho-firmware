@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 engineMilLampChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::engineMilLampChanged
 // address: 0x6c7530

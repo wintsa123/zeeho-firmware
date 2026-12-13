@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpImagingServerMpHandleUpdateReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpImagingServerMpHandleUpdateReqSer
 // address: 0x41c734

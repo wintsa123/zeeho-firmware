@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_cget 的调用。
 // rea decompile_all
 // name: std::__detail::_Hashtable_base<mmi::audio::AudioStreamType,std::pair<mmi::audio::AudioStreamType_const,std::__cxx11::string>,std::__detail::_Select1st,std::equal_to<mmi::audio::AudioStreamType>,std::hash<mmi::audio::AudioStreamType>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Hashtable_traits<false,false,true>>::_M_eq
 // address: 0x167a10

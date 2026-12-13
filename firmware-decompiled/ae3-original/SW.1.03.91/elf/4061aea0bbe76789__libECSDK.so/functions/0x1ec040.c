@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getCarDescription。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getCarDescription
 // address: 0x1ec040

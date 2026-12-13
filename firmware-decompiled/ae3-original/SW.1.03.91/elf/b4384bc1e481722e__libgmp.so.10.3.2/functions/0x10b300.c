@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_modexact_1c_odd，不传入参数。
 // rea decompile_all
 // name: __gmpn_modexact_1c_odd
 // address: 0x10b300

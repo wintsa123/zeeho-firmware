@@ -1,3 +1,4 @@
+// 功能：string：构造内部数据。
 // rea decompile_all
 // name: std::__cxx11::string::_M_construct<char*>
 // address: 0x222540

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 releaseCamera。
 // rea decompile_all
 // name: android::CameraHardware::releaseCamera
 // address: 0x11f530

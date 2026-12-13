@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QLibrary::~QLibrary。
 // rea decompile_all
 // name: <EXTERNAL>::QLibrary::~QLibrary
 // address: 0x1def20

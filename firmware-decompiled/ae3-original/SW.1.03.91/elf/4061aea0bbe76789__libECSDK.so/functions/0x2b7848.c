@@ -1,3 +1,4 @@
+// 功能：设置 TimeoutCnt。
 // rea decompile_all
 // name: setTimeoutCnt
 // address: 0x2b7848

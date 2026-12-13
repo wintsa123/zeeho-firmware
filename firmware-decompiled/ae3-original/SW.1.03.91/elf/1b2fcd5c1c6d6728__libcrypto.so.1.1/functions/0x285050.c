@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 8 处的字段。
 // rea decompile_all
 // name: PROFESSION_INFO_get0_professionItems
 // address: 0x285050

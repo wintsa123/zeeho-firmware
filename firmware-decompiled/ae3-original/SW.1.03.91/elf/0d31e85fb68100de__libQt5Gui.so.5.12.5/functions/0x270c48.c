@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage::width、QImage::height 的调用。
 // rea decompile_all
 // name: QFontEngine::alphaRGBMapForGlyph
 // address: 0x270c48

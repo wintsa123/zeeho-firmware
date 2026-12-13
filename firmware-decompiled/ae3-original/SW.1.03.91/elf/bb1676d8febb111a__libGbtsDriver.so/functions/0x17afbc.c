@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0x9600。
 // rea decompile_all
 // name: FUN_0017afbc
 // address: 0x17afbc

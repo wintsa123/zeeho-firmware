@@ -1,3 +1,4 @@
+// 功能：QQuickPen：设置 宽度。
 // rea decompile_all
 // name: QQuickPen::setWidth
 // address: 0x212e70

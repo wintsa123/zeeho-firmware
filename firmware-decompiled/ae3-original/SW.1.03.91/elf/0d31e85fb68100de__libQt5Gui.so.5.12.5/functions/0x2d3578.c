@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformFontDatabase 对象。
 // rea decompile_all
 // name: QPlatformFontDatabase::~QPlatformFontDatabase
 // address: 0x2d3578

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QHighDpiScaling::scaleAndOrigin、qt_window_private 的调用。
 // rea decompile_all
 // name: QPlatformWindow::closestAcceptableGeometry
 // address: 0x202ecc

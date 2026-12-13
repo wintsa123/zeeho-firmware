@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Optional_base<mmi::mmi_error_t>::_M_destruct
 // address: 0x18fd64

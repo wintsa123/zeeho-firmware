@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<std::__future_base::_State_baseV2,std::allocator<std::__future_base::_State_baseV2>>
 // address: 0x28521c

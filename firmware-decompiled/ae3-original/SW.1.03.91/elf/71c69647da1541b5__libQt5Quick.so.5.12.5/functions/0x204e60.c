@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sourceItemDestroyed。
 // rea decompile_all
 // name: QQuickShaderEffectSource::sourceItemDestroyed
 // address: 0x204e60

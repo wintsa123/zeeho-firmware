@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unpack_init，不传入参数。
 // rea decompile_all
 // name: unpack_init
 // address: 0x101530

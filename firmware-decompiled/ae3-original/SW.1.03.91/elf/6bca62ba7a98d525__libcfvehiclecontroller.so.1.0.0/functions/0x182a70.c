@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 CustomDrvModeNameData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendCustomDrvModeNameData
 // address: 0x182a70

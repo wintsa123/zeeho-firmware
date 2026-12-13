@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new 的调用。
 // rea decompile_all
 // name: ECVariant::Content<ECSDKFrameWork::ECTouchEventData>::clone
 // address: 0x17ae98

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crt_get_pk_algorithm、gnutls_x509_crt_get_version 的调用。
 // rea decompile_all
 // name: FUN_001adbb8
 // address: 0x1adbb8

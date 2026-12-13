@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close、CallSupervisor 的调用。
 // rea decompile_all
 // name: ulckpwdf
 // address: 0x1cec58

@@ -1,3 +1,4 @@
+// 功能：返回表达式 DAT_004a2ba0 != 0 的值。
 // rea decompile_all
 // name: Engine_hasAllow
 // address: 0x434040

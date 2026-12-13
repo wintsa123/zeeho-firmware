@@ -1,3 +1,4 @@
+// 功能：new_allocator：释放已分配的存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::weak_ptr<mmi::upgrade::IOtaObserver>>::deallocate
 // address: 0x2d03dc

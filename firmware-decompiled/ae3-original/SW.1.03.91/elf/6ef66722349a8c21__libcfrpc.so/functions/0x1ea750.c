@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::Message::setString。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::Message::setString
 // address: 0x1ea750

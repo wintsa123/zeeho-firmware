@@ -1,3 +1,4 @@
+// 功能：析构 QTextDocumentPrivate 对象。
 // rea decompile_all
 // name: QTextDocumentPrivate::~QTextDocumentPrivate
 // address: 0x2ab940

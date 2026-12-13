@@ -1,3 +1,4 @@
+// 功能：DataLinkManager：注销 Handler。
 // rea decompile_all
 // name: mmi::datalink::DataLinkManager::unregisterHandler
 // address: 0x109680

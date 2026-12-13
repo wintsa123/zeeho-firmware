@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickFlickable::xflick、QQuickFlickable::yflick 的调用。
 // rea decompile_all
 // name: FUN_003259a8
 // address: 0x3259a8

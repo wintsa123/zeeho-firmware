@@ -1,3 +1,4 @@
+// 功能：构造 _Optional_base 对象。
 // rea decompile_all
 // name: std::_Optional_base<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>::_Optional_base
 // address: 0x273610

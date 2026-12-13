@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CMAC_CTX_new 的调用。
 // rea decompile_all
 // name: FUN_001b109c
 // address: 0x1b109c

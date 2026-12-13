@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strtoul、strcasecmp 的调用。
 // rea decompile_all
 // name: __list_str2type
 // address: 0x115278

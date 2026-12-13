@@ -1,3 +1,4 @@
+// 功能：QSGTexture：更新 BindOptions。
 // rea decompile_all
 // name: QSGTexture::updateBindOptions
 // address: 0x2710cc

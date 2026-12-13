@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c6ea0。
 // rea decompile_all
 // name: twalk
 // address: 0x1c78b8

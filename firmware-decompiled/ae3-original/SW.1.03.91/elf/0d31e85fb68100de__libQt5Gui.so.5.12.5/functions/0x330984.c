@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：绘制 Pixmap。
 // rea decompile_all
 // name: QRasterPaintEngine::drawPixmap
 // address: 0x330984

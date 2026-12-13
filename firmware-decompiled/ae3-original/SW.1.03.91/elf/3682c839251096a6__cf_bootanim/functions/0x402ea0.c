@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::boot_animation::BootAnimationService::getInstance。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::boot_animation::BootAnimationService::getInstance
 // address: 0x402ea0

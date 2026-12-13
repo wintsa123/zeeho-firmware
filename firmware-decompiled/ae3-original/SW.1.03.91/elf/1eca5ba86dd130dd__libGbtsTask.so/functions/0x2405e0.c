@@ -1,3 +1,4 @@
+// 功能：将调用转交给 a2dp_get_playing_addr，不传入参数。
 // rea decompile_all
 // name: a2dp_get_playing_addr
 // address: 0x2405e0

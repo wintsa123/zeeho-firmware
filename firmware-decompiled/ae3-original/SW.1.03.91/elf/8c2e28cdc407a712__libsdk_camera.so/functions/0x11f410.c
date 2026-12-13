@@ -1,3 +1,4 @@
+// 功能：设置 BufAddr。
 // rea decompile_all
 // name: setBufAddr
 // address: 0x11f410

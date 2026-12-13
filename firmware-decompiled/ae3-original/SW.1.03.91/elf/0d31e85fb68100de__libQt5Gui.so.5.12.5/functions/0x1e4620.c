@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clipRect。
 // rea decompile_all
 // name: QPlatformTextureList::clipRect
 // address: 0x1e4620

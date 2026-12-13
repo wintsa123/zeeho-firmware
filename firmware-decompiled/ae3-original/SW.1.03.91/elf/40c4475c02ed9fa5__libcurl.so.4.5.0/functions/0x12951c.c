@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 param_2 分派处理分支。
 // rea decompile_all
 // name: curl_share_setopt
 // address: 0x12951c

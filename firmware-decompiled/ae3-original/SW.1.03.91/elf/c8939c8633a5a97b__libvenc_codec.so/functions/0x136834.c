@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 put_last_chunk_plus_outstanding_final、put_buffer 的调用。
 // rea decompile_all
 // name: arienco_done_encoding
 // address: 0x136834

@@ -1,3 +1,4 @@
+// 功能：调用 faceDetectionMsg 并返回其结果。
 // rea decompile_all
 // name: android::CallbackNotifier::faceDetectionMsg
 // address: 0x11e8b0

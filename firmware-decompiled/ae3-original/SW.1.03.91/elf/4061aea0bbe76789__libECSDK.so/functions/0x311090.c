@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 x_DocChange、x_Adjust 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_RemoveElem
 // address: 0x311090

@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_1 + -1 >> (param_2 & 0x3f)) + 1 << (param_2 & 0x3f) 的值。
 // rea decompile_all
 // name: __gmpn_fft_next_size
 // address: 0x1252fc

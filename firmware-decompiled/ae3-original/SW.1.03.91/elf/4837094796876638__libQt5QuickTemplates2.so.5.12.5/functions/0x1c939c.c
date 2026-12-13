@@ -1,3 +1,4 @@
+// 功能：QQuickStackView：设置 PopExit。
 // rea decompile_all
 // name: QQuickStackView::setPopExit
 // address: 0x1c939c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、mbrlen 的调用。
 // rea decompile_all
 // name: unclosed_pair
 // address: 0x440e40

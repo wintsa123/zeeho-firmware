@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_once。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_once
 // address: 0x4091a0

@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 HIDSupportStatus。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setHIDSupportStatus
 // address: 0x1e70e0

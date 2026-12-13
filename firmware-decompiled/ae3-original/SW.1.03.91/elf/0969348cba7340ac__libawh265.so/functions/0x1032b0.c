@@ -1,3 +1,4 @@
+// 功能：调用 HevcDecInitContext 并返回其结果。
 // rea decompile_all
 // name: HevcDecInitContext
 // address: 0x1032b0

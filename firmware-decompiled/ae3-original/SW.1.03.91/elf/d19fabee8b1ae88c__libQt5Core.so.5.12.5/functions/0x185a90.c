@@ -1,3 +1,4 @@
+// 功能：构造 QTranslator 对象。
 // rea decompile_all
 // name: QTranslator::QTranslator
 // address: 0x185a90

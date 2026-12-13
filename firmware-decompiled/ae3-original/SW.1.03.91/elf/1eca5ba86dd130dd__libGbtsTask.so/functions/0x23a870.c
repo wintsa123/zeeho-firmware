@@ -1,3 +1,4 @@
+// 功能：处理 MapcGetMessageListingCfm。
 // rea decompile_all
 // name: handleMapcGetMessageListingCfm
 // address: 0x23a870

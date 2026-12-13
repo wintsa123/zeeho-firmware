@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 2 写入 ppuVar20 偏移 7 处的操作。
 // rea decompile_all
 // name: FUN_0070c040
 // address: 0x70c040

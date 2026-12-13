@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtPacResetLocalAppHeaderPar、CsrBtPacResetRemoteAppHeaderPar 的调用。
 // rea decompile_all
 // name: FUN_00374374
 // address: 0x374374

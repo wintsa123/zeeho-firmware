@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sweep。
 // rea decompile_all
 // name: QV4::MemoryManager::sweep
 // address: 0x1b54f0

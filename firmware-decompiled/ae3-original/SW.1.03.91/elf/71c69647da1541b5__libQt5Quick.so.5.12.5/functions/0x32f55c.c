@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariantAnimationPrivate::getInterpolator、QEasingCurve::QEasingCurve 的调用。
 // rea decompile_all
 // name: FUN_0032f55c
 // address: 0x32f55c

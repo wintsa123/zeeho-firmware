@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sd_listen_fds。
 // rea decompile_all
 // name: <EXTERNAL>::sd_listen_fds
 // address: 0x102380

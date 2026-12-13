@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_aes_128_ccm。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_aes_128_ccm
 // address: 0x11ce20

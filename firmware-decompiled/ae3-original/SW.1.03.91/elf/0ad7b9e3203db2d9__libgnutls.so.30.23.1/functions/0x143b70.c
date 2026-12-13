@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_create_element、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_dh_params_import_pkcs3
 // address: 0x143b70

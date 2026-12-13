@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrGeneralExceptionWithInfo 的调用。
 // rea decompile_all
 // name: CsrBtPacHandler
 // address: 0x373ff4

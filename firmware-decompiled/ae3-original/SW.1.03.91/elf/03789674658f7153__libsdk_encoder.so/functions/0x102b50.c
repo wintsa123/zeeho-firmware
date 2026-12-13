@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 SuperFrameCfg。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initSuperFrameCfg
 // address: 0x102b50

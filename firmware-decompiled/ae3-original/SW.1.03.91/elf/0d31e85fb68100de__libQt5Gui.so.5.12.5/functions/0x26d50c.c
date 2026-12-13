@@ -1,3 +1,4 @@
+// 功能：QFont：设置 FixedPitch。
 // rea decompile_all
 // name: QFont::setFixedPitch
 // address: 0x26d50c

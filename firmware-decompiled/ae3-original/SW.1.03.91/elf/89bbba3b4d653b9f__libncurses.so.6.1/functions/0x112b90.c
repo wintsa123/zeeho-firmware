@@ -1,3 +1,4 @@
+// 功能：将调用转交给 winnstr，不传入参数。
 // rea decompile_all
 // name: winnstr
 // address: 0x112b90

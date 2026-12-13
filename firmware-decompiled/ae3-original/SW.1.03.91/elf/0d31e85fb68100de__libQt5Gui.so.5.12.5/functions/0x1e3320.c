@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderHintsChanged。
 // rea decompile_all
 // name: QRasterPaintEngine::renderHintsChanged
 // address: 0x1e3320

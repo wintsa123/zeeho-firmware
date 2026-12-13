@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_str_copy、tparm 的调用。
 // rea decompile_all
 // name: FUN_0011a114
 // address: 0x11a114

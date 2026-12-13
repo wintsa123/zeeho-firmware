@@ -1,3 +1,4 @@
+// 功能：通过函数指针 PTR_memset_00359e70 转发调用。
 // rea decompile_all
 // name: OPENSSL_cleanse
 // address: 0x220918

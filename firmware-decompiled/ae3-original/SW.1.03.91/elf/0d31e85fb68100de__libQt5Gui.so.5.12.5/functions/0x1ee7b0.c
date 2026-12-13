@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromString，不传入参数。
 // rea decompile_all
 // name: QKeySequence::fromString
 // address: 0x1ee7b0

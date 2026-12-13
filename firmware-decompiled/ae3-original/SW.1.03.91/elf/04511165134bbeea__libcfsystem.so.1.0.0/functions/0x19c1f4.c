@@ -1,3 +1,4 @@
+// 功能：_Hashtable：计算哈希桶索引。
 // rea decompile_all
 // name: std::_Hashtable<mmi::system::SystemIdTypeEnum,std::pair<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>,std::allocator<std::pair<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>>,std::__detail::_Select1st,std::equal_to<mmi::system::SystemIdTypeEnum>,std::hash<mmi::system::SystemIdTypeEnum>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>>::_M_bucket_index
 // address: 0x19c1f4

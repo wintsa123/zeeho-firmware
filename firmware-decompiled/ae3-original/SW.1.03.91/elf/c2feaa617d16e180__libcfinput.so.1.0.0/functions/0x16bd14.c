@@ -1,3 +1,4 @@
+// 功能：析构 _Rb_tree 对象。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,mmi::input::KeyCode,std::_Identity<mmi::input::KeyCode>,std::less<mmi::input::KeyCode>,std::allocator<mmi::input::KeyCode>>::~_Rb_tree
 // address: 0x16bd14

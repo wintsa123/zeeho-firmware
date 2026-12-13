@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickComboBox::itemChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickComboBox::itemChange
 // address: 0x1318a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_extract、__detail::_Identity::operator 的调用。
 // rea decompile_all
 // name: std::_Hashtable<mmi::notification::NotificationID2,mmi::notification::NotificationID2,std::allocator<mmi::notification::NotificationID2>,std::__detail::_Identity,std::equal_to<mmi::notification::NotificationID2>,std::hash<mmi::notification::NotificationID2>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::_M_insert<mmi::notification::NotificationID2_const&,std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<mmi::notification::NotificationID2,false>>>>
 // address: 0x1a38f8

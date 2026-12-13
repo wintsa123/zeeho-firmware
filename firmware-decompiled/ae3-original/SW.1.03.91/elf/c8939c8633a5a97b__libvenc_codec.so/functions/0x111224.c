@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 write_exif_byte 的调用。
 // rea decompile_all
 // name: writer_exif_marker
 // address: 0x111224

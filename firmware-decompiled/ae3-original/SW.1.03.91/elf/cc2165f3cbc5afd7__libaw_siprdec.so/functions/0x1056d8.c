@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioSIPRrm_unpack16_nse
 // address: 0x1056d8

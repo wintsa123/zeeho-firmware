@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_log_test_group，不传入参数。
 // rea decompile_all
 // name: nfnl_log_test_group
 // address: 0x108360

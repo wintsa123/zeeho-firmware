@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、send_tcp 的调用。
 // rea decompile_all
 // name: CarbitECSDK::imuxTcp::afterLoop
 // address: 0x1a4bf8

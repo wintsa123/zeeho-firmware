@@ -1,3 +1,4 @@
+// 功能：调用 mq_setattr 并返回其结果。
 // rea decompile_all
 // name: mq_getattr
 // address: 0x104068

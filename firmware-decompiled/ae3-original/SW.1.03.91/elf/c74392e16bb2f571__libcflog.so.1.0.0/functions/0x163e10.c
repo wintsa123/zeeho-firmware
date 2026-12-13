@@ -1,3 +1,4 @@
+// 功能：将调用转交给 logUploadAsync。
 // rea decompile_all
 // name: mmi::log::LogUpload::logUploadAsync
 // address: 0x163e10

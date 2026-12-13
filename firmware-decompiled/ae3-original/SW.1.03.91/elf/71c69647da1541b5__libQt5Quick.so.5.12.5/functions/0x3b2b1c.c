@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：重置 Dirty。
 // rea decompile_all
 // name: QQuickDesignerSupport::resetDirty
 // address: 0x3b2b1c

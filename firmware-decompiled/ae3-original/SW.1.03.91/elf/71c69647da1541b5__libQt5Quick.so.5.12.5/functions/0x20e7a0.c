@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::size。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::size
 // address: 0x20e7a0

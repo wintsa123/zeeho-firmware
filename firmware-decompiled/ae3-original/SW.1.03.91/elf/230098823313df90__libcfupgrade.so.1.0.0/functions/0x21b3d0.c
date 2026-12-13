@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__get_helper<0ul,std::__future_base::_Result<bool>*,std::__future_base::_Result_base::_Deleter>
 // address: 0x21b3d0

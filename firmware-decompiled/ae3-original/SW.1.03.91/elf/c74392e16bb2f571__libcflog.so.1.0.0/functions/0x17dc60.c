@@ -1,3 +1,4 @@
+// 功能：返回 unique_ptr 持有的指针。
 // rea decompile_all
 // name: std::unique_ptr<mmi::log::HttpClient,std::default_delete<mmi::log::HttpClient>>::get
 // address: 0x17dc60

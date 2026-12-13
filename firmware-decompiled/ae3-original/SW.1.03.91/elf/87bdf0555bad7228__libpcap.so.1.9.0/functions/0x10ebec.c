@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0xc0 处的字段。
 // rea decompile_all
 // name: pcap_get_selectable_fd
 // address: 0x10ebec

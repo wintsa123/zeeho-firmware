@@ -1,3 +1,4 @@
+// 功能：写入 last_addr。
 // rea decompile_all
 // name: write_last_addr
 // address: 0x24fd40

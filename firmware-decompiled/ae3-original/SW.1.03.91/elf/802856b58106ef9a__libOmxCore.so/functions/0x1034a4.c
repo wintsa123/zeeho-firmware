@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、strlcpy_local 的调用。
 // rea decompile_all
 // name: OMX_GetComponentsOfRole
 // address: 0x1034a4

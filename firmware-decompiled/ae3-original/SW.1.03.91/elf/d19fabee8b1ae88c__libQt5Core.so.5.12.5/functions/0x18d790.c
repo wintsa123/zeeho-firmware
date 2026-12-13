@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 Designable。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setDesignable
 // address: 0x18d790

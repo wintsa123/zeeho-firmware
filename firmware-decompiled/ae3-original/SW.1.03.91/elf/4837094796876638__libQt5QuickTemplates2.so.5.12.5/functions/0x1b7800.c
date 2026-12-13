@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 mirroredChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::mirroredChanged
 // address: 0x1b7800

@@ -1,3 +1,4 @@
+// 功能：发送 CindStatus。
 // rea decompile_all
 // name: sendCindStatus
 // address: 0x23d2d0

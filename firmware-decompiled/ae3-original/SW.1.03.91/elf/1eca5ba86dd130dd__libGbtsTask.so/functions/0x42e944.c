@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmReadFailedContactCounterCfm 消息。
 // rea decompile_all
 // name: CsrBtCmReadFailedContactCounterCfmSer
 // address: 0x42e944

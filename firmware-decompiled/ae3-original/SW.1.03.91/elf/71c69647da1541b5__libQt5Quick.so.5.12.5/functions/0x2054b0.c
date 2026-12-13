@@ -1,3 +1,4 @@
+// 功能：将调用转交给 topPadding。
 // rea decompile_all
 // name: QQuickTextEdit::topPadding
 // address: 0x2054b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlJS::Parser::reallocateStack。
 // rea decompile_all
 // name: FUN_00380734
 // address: 0x380734

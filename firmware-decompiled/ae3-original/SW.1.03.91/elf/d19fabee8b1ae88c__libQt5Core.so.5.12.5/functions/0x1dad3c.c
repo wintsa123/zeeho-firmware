@@ -1,3 +1,4 @@
+// 功能：QEasingCurve：比较两个值是否相等。
 // rea decompile_all
 // name: QEasingCurve::operator==
 // address: 0x1dad3c

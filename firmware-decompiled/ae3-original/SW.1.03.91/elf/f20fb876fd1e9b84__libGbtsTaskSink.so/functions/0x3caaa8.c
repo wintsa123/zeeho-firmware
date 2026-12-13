@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtUtilSdrGetServiceUuid32AndResult 的调用。
 // rea decompile_all
 // name: CsrBtSppSdcSelectServiceHandler
 // address: 0x3caaa8

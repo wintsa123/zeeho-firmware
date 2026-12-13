@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AACGetFrameLength，不传入参数。
 // rea decompile_all
 // name: AACGetFrameLength
 // address: 0x238710

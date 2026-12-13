@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 accTarVehSpdChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::accTarVehSpdChanged
 // address: 0x6c76e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_certificate_type_get2。
 // rea decompile_all
 // name: gnutls_certificate_type_get
 // address: 0x15f67c

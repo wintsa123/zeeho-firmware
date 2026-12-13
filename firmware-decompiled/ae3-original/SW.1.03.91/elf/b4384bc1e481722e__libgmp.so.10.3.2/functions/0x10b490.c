@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpz_inp_str_nowhite，不传入参数。
 // rea decompile_all
 // name: __gmpz_inp_str_nowhite
 // address: 0x10b490

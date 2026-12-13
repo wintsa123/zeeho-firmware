@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 blkid_free_probe。
 // rea decompile_all
 // name: <EXTERNAL>::blkid_free_probe
 // address: 0x10c7d0

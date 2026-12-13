@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MD5::MD5、fopen 的调用。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::computeFileMd5
 // address: 0x260080

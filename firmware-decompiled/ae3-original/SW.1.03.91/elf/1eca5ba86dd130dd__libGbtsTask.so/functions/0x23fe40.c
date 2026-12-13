@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrUint32 消息。
 // rea decompile_all
 // name: CsrUint32Des
 // address: 0x23fe40

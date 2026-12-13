@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asCString。
 // rea decompile_all
 // name: Json::Value::asCString
 // address: 0x192c70

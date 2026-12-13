@@ -1,3 +1,4 @@
+// 功能：调用 strtod 并返回其结果。
 // rea decompile_all
 // name: atof
 // address: 0x132408

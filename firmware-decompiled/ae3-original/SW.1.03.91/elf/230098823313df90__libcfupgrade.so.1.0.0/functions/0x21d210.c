@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doRequestUpgradeInfo。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::doRequestUpgradeInfo
 // address: 0x21d210

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lower_bound。
 // rea decompile_all
 // name: std::map<mmi::input::KeyCode,unsigned_int,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,unsigned_int>>>::lower_bound
 // address: 0x15dd30

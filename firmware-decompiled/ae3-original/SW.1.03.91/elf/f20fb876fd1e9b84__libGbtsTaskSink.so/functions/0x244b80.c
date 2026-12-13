@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_update_msc_fc_status，不传入参数。
 // rea decompile_all
 // name: rfc_update_msc_fc_status
 // address: 0x244b80

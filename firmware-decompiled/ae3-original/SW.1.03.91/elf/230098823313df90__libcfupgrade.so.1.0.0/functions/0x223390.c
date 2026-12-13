@@ -1,3 +1,4 @@
+// 功能：_Base_manager：销毁受管理的对象或存储。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<std::__future_base::_State_baseV2::_Setter<bool,bool&&>>::_M_destroy
 // address: 0x223390

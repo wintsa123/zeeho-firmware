@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_pair_list_count、ap_get_max_pair_list 的调用。
 // rea decompile_all
 // name: FUN_00338a50
 // address: 0x338a50

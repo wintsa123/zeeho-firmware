@@ -1,3 +1,4 @@
+// 功能：返回表达式 (long)param_1 的值。
 // rea decompile_all
 // name: L_deposit_l
 // address: 0x10a9b8

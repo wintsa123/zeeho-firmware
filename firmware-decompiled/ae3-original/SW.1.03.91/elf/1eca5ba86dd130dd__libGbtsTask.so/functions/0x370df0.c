@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHiddModeChangeIndSend 的调用。
 // rea decompile_all
 // name: CsrBtHiddChangeModeNotConnectedHandler
 // address: 0x370df0

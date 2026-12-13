@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：添加 Command。
 // rea decompile_all
 // name: QQuickTextInputPrivate::addCommand
 // address: 0x307184

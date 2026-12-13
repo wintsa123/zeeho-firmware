@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrStateEventExceptionWithInfo、CsrBtCmSmLockQueue 的调用。
 // rea decompile_all
 // name: FUN_00409e7c
 // address: 0x409e7c

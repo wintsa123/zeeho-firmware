@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 BtnEvent。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendBtnEvent
 // address: 0x1f3450

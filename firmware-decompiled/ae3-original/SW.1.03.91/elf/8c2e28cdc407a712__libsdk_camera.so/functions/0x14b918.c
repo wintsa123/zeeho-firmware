@@ -1,3 +1,4 @@
+// 功能：dvr_factory：设置 Callbacks。
 // rea decompile_all
 // name: dvr_factory::setCallbacks
 // address: 0x14b918

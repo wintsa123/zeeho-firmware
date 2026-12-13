@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLFramebufferObject::blitFramebuffer、QMutex::lock 的调用。
 // rea decompile_all
 // name: FUN_003a63b4
 // address: 0x3a63b4

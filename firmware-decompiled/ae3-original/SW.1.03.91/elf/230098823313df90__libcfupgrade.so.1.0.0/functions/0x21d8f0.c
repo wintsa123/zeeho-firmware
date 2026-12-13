@@ -1,3 +1,4 @@
+// 功能：将调用转交给 serializeOtaNotifyInfo。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::serializeOtaNotifyInfo
 // address: 0x21d8f0

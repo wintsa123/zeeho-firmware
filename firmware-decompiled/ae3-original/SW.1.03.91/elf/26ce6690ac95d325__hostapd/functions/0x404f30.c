@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nlmsg_hdr。
 // rea decompile_all
 // name: <EXTERNAL>::nlmsg_hdr
 // address: 0x404f30

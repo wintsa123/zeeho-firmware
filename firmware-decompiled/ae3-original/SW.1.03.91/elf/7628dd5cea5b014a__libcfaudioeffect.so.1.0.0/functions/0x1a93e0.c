@@ -1,3 +1,4 @@
+// 功能：在源区间和目标区间之间复制或移动元素。
 // rea decompile_all
 // name: std::__copy_move_a<false,unsigned_char_const*,unsigned_char*>
 // address: 0x1a93e0

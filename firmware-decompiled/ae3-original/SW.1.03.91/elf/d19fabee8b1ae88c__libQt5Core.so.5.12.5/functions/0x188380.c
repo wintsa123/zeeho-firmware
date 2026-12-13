@@ -1,3 +1,4 @@
+// 功能：析构 QFile 对象。
 // rea decompile_all
 // name: QFile::~QFile
 // address: 0x188380

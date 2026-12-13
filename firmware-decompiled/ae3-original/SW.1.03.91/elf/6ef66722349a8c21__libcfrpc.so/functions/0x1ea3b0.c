@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_event::clear
 // address: 0x1ea3b0

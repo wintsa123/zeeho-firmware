@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0023f1d4、FUN_001fdc70。
 // rea decompile_all
 // name: QImage::textKeys
 // address: 0x238cbc

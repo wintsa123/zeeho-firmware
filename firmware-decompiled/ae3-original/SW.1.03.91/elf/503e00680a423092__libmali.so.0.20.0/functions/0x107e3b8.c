@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __uselocale、wmemchr 的调用。
 // rea decompile_all
 // name: std::codecvt<wchar_t,char,__mbstate_t>::do_out
 // address: 0x107e3b8

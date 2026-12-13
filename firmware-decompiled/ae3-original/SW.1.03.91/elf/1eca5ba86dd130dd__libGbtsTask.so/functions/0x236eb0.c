@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSdcCloseIndMsgSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSdcCloseIndMsgSend
 // address: 0x236eb0

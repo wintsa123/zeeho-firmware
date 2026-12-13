@@ -1,3 +1,4 @@
+// 功能：将调用转交给 netstrmClassExit，不传入参数。
 // rea decompile_all
 // name: netstrmClassExit
 // address: 0x100fc0

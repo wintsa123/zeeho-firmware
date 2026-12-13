@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crl_get_version、_gnutls_buffer_append_str 的调用。
 // rea decompile_all
 // name: FUN_001950c8
 // address: 0x1950c8

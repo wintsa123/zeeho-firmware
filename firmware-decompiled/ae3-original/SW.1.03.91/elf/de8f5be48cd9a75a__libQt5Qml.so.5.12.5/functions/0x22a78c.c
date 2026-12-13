@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Heap::InternalClass::changePrototypeImpl 的调用。
 // rea decompile_all
 // name: FUN_0022a78c
 // address: 0x22a78c

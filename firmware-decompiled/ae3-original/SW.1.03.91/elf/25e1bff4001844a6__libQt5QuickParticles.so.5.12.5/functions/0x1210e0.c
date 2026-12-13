@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickParticleEmitter::QQuickParticleEmitter、QObject::connect 的调用。
 // rea decompile_all
 // name: FUN_001210e0
 // address: 0x1210e0

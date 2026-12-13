@@ -1,3 +1,4 @@
+// 功能：QSyntaxHighlighter：设置 CurrentBlockState。
 // rea decompile_all
 // name: QSyntaxHighlighter::setCurrentBlockState
 // address: 0x2c8b0c

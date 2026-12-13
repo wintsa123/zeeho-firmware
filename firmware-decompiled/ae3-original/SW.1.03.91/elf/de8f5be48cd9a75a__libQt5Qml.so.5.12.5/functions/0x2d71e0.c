@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaProperty::QMetaProperty、defaultProperty 的调用。
 // rea decompile_all
 // name: QQmlMetaType::defaultProperty
 // address: 0x2d71e0

@@ -1,3 +1,4 @@
+// 功能：设置 autoDownSMSEnable。
 // rea decompile_all
 // name: set_autoDownSMSEnable
 // address: 0x54b074

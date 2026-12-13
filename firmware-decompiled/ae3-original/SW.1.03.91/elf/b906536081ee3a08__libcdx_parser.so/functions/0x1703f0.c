@@ -1,3 +1,4 @@
+// 功能：读取 GroupItemUriFromGroup。
 // rea decompile_all
 // name: getGroupItemUriFromGroup
 // address: 0x1703f0

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xd。
 // rea decompile_all
 // name: QQuickToolTip::accessibleRole
 // address: 0x1d6e00

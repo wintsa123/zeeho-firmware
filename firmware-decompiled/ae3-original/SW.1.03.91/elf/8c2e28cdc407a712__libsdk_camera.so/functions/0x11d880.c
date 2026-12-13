@@ -1,3 +1,4 @@
+// 功能：构造 DoCommandThread 对象。
 // rea decompile_all
 // name: android::CameraHardware::DoCommandThread::DoCommandThread
 // address: 0x11d880

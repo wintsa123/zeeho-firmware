@@ -1,3 +1,4 @@
+// 功能：QGlyphRun：设置 GlyphIndexes。
 // rea decompile_all
 // name: QGlyphRun::setGlyphIndexes
 // address: 0x1e9820

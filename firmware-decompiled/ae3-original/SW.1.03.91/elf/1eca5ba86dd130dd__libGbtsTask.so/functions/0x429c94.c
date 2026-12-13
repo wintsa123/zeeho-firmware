@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtBslRegisterReq 消息。
 // rea decompile_all
 // name: CsrBtBslRegisterReqSer
 // address: 0x429c94

@@ -1,3 +1,4 @@
+// 功能：QQuickMenuPrivate：设置 当前索引。
 // rea decompile_all
 // name: QQuickMenuPrivate::setCurrentIndex
 // address: 0x184ec0

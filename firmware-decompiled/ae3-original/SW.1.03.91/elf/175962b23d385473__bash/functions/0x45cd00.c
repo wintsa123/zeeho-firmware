@@ -1,3 +1,4 @@
+// 功能：查找 index_in_alist。
 // rea decompile_all
 // name: find_index_in_alist
 // address: 0x45cd00

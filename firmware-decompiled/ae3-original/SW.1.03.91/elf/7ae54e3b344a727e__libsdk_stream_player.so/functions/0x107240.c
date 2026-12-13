@@ -1,3 +1,4 @@
+// 功能：将调用转交给 freeDecodeBuf。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::freeDecodeBuf
 // address: 0x107240

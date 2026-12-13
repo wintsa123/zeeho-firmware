@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、gpio_to_desc 的调用。
 // rea decompile_all
 // name: usb_otg_id_status
 // address: 0x100b00

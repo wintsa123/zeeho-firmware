@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWaitCondition::QWaitCondition。
 // rea decompile_all
 // name: <EXTERNAL>::QWaitCondition::QWaitCondition
 // address: 0x20ff40

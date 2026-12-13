@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_edge_init，不传入参数。
 // rea decompile_all
 // name: pixman_line_fixed_edge_init
 // address: 0x142c1c

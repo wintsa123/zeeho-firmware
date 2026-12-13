@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L_mult、L_mac 的调用。
 // rea decompile_all
 // name: residu
 // address: 0x107b80

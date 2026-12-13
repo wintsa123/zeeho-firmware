@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs、pre_process_line 的调用。
 // rea decompile_all
 // name: FUN_004591bc
 // address: 0x4591bc

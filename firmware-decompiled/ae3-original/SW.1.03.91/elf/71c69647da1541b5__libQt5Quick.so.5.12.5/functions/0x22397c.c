@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAbstractAnimation 的 started 信号。
 // rea decompile_all
 // name: QQuickAbstractAnimation::started
 // address: 0x22397c

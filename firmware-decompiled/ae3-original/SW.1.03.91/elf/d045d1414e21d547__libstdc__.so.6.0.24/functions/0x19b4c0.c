@@ -1,3 +1,4 @@
+// 功能：wstring：返回可容纳的最大元素数。
 // rea decompile_all
 // name: std::wstring::max_size
 // address: 0x19b4c0

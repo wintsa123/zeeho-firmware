@@ -1,3 +1,4 @@
+// 功能：设置 isp_info。
 // rea decompile_all
 // name: set_isp_info
 // address: 0x123410

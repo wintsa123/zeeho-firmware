@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: es_strbufcmp
 // address: 0x10109c

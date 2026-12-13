@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0023e08c。
 // rea decompile_all
 // name: QQuickPixmap::url
 // address: 0x23e138

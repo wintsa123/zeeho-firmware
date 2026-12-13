@@ -1,3 +1,4 @@
+// 功能：构造 QJsonArray 对象。
 // rea decompile_all
 // name: QJsonArray::QJsonArray
 // address: 0x18d150

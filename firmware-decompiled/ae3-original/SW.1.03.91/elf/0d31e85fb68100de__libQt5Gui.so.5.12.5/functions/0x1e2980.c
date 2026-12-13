@@ -1,3 +1,4 @@
+// 功能：将调用转交给 applyWindowGeometrySpecificationTo。
 // rea decompile_all
 // name: QGuiApplicationPrivate::applyWindowGeometrySpecificationTo
 // address: 0x1e2980

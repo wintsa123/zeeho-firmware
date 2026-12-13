@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、curl_msnprintf 的调用。
 // rea decompile_all
 // name: curl_easy_escape
 // address: 0x11cd28

@@ -1,3 +1,4 @@
+// 功能：读取 ble_hid_name。
 // rea decompile_all
 // name: get_ble_hid_name
 // address: 0x594864

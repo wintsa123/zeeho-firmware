@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::contentItem 的调用。
 // rea decompile_all
 // name: QQuickPanePrivate::contentChildren
 // address: 0x1b6308

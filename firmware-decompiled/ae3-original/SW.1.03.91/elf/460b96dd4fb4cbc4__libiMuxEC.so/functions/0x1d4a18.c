@@ -1,3 +1,4 @@
+// 功能：CharReaderBuilder：按下标访问元素。
 // rea decompile_all
 // name: Json::CharReaderBuilder::operator[]
 // address: 0x1d4a18

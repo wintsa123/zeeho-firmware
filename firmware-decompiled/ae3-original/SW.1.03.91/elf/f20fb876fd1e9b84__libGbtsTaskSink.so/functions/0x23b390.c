@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgUtilContinuingRspReset，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgUtilContinuingRspReset
 // address: 0x23b390

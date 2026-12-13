@@ -1,3 +1,4 @@
+// 功能：构造 QAbstractOpenGLFunctions 对象。
 // rea decompile_all
 // name: QAbstractOpenGLFunctions::QAbstractOpenGLFunctions
 // address: 0x1ea180

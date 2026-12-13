@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_ripemd160_compress、_nettle_write_le32 的调用。
 // rea decompile_all
 // name: nettle_ripemd160_digest
 // address: 0x117c5c

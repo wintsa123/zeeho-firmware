@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<Json::StreamWriter,std::default_delete<Json::StreamWriter>>::unique_ptr<std::default_delete<Json::StreamWriter>,void>
 // address: 0x14c450

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 error。
 // rea decompile_all
 // name: QAbstractFileEngine::error
 // address: 0x188ad0

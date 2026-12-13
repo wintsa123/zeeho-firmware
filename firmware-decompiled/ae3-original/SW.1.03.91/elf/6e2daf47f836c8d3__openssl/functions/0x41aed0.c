@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 UI_destroy_method。
 // rea decompile_all
 // name: <EXTERNAL>::UI_destroy_method
 // address: 0x41aed0

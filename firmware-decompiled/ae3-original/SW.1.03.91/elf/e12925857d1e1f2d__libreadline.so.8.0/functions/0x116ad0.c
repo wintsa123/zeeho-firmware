@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_reset_completion_state，不传入参数。
 // rea decompile_all
 // name: _rl_reset_completion_state
 // address: 0x116ad0

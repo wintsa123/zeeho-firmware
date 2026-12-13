@@ -1,3 +1,4 @@
+// 功能：处理 A2dpStreamMtuSizeInd。
 // rea decompile_all
 // name: handleA2dpStreamMtuSizeInd
 // address: 0x2fae80

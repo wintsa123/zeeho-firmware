@@ -1,3 +1,4 @@
+// 功能：调用 ChargeData::chargeStateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006217f8
 // address: 0x6217f8

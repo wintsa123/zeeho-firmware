@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wfilebuf::close、wios::clear 的调用。
 // rea decompile_all
 // name: std::wofstream::close
 // address: 0x360b10

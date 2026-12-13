@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509at_add1_attr_by_txt 的调用。
 // rea decompile_all
 // name: X509_REQ_add1_attr_by_txt
 // address: 0x2c8270

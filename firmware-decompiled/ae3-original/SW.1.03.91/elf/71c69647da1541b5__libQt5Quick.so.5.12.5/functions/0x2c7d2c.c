@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：创建 RectangleNode。
 // rea decompile_all
 // name: QQuickWindow::createRectangleNode
 // address: 0x2c7d2c

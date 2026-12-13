@@ -1,3 +1,4 @@
+// 功能：构造 QQuickGradient 对象。
 // rea decompile_all
 // name: QQuickGradient::QQuickGradient
 // address: 0x2c1a84

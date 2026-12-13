@@ -1,3 +1,4 @@
+// 功能：读取 QPauseAnimation 的时长。
 // rea decompile_all
 // name: QPauseAnimation::duration
 // address: 0x19b700

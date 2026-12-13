@@ -1,3 +1,4 @@
+// 功能：调用 InitJpegHwPlus 并返回其结果。
 // rea decompile_all
 // name: InitJpegHwPlus
 // address: 0x1011e0

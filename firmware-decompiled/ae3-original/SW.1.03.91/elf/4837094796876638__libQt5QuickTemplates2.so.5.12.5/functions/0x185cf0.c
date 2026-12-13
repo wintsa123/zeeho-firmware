@@ -1,3 +1,4 @@
+// 功能：将调用转交给 orientation。
 // rea decompile_all
 // name: QQuickRangeSlider::orientation
 // address: 0x185cf0

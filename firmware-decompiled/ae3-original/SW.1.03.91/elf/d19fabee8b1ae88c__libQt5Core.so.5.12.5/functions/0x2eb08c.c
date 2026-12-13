@@ -1,3 +1,4 @@
+// 功能：发出 QSignalMapper 的 mapped 信号。
 // rea decompile_all
 // name: QSignalMapper::mapped
 // address: 0x2eb08c

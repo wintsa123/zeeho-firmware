@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mtop_read、mtop_nsi_update 的调用。
 // rea decompile_all
 // name: signal_handler
 // address: 0x401018

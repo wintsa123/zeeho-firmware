@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_RSAPrivateKey、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_002aa43c
 // address: 0x2aa43c

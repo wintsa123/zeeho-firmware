@@ -1,3 +1,4 @@
+// 功能：QImageReader：设置 DecideFormatFromContent。
 // rea decompile_all
 // name: QImageReader::setDecideFormatFromContent
 // address: 0x2452c4

@@ -1,3 +1,4 @@
+// 功能：LogService：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::log::LogService::onMessageReceived
 // address: 0x16aaa0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SbmBufferWritePointer、Mpeg2SetHwStartCodeInfo 的调用。
 // rea decompile_all
 // name: Mpeg2JudgeNextStartCode
 // address: 0x10349c

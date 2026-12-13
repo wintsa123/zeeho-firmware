@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CallSupervisor、write 的调用。
 // rea decompile_all
 // name: _IO_file_write
 // address: 0x16b748

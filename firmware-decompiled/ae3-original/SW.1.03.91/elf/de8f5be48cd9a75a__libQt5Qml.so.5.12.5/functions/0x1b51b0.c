@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaEnum::scope。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaEnum::scope
 // address: 0x1b51b0

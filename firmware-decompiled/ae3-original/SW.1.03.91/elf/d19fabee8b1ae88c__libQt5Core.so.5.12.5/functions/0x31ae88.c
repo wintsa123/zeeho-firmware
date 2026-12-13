@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x20) 的值。
 // rea decompile_all
 // name: QTextStream::string
 // address: 0x31ae88

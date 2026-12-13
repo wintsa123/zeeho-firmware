@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CMS_get0_type
 // address: 0x1b4a2c

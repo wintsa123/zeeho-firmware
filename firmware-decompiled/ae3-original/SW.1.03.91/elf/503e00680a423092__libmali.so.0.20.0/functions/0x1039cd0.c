@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string::string 的调用。
 // rea decompile_all
 // name: std::moneypunct<char,true>::do_curr_symbol
 // address: 0x1039cd0

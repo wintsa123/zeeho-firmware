@@ -1,3 +1,4 @@
+// 功能：析构 AppMirror 对象。
 // rea decompile_all
 // name: CarbitECSDK::AppMirror::~AppMirror
 // address: 0x206b20

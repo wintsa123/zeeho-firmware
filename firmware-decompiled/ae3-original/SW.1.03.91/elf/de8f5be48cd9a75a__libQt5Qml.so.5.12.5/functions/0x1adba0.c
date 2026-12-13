@@ -1,3 +1,4 @@
+// 功能：QQmlListModel：移除 Elements。
 // rea decompile_all
 // name: QQmlListModel::removeElements
 // address: 0x1adba0

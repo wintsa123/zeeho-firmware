@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QByteArray::count。
 // rea decompile_all
 // name: <EXTERNAL>::QByteArray::count
 // address: 0x1df220

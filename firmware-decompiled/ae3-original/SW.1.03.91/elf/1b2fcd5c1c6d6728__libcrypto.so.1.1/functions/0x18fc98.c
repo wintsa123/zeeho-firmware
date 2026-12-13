@@ -1,3 +1,4 @@
+// 功能：调用 BIO_dump_indent_cb 并返回其结果。
 // rea decompile_all
 // name: BIO_dump_indent_fp
 // address: 0x18fc98

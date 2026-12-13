@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::normalized。
 // rea decompile_all
 // name: <EXTERNAL>::QString::normalized
 // address: 0x1b5110

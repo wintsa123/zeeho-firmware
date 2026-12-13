@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::utf16、QString::startsWith 的调用。
 // rea decompile_all
 // name: FUN_00250eb8
 // address: 0x250eb8

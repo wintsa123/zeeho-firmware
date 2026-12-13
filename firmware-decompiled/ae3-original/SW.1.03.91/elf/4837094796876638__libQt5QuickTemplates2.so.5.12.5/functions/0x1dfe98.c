@@ -1,3 +1,4 @@
+// 功能：发出 QQuickOverlayAttached 的 overlayChanged 信号。
 // rea decompile_all
 // name: QQuickOverlayAttached::overlayChanged
 // address: 0x1dfe98

@@ -1,3 +1,4 @@
+// 功能：重置 conn_param_cache。
 // rea decompile_all
 // name: reset_conn_param_cache
 // address: 0x4d3720

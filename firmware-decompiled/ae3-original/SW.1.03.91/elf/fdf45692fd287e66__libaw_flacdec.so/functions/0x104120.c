@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_format_get_max_rice_partition_order_from_blocksize，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_format_get_max_rice_partition_order_from_blocksize
 // address: 0x104120

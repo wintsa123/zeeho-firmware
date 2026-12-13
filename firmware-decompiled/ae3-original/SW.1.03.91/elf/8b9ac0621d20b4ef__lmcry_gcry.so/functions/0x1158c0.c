@@ -1,3 +1,4 @@
+// 功能：将调用转交给 objClassExit，不传入参数。
 // rea decompile_all
 // name: objClassExit
 // address: 0x1158c0

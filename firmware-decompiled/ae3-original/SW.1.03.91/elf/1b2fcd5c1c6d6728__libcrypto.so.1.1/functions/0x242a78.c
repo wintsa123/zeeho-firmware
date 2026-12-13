@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS8_pkey_get0_attrs、PKCS12_get_attr_gen 的调用。
 // rea decompile_all
 // name: PKCS8_get_attr
 // address: 0x242a78

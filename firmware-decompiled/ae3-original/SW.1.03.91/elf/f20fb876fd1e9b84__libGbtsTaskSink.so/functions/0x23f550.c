@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilGetContinueRequest，不传入参数。
 // rea decompile_all
 // name: ObexUtilGetContinueRequest
 // address: 0x23f550

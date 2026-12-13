@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompRequestStreamBuffer 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompRequestStreamBuffer
 // address: 0x107460

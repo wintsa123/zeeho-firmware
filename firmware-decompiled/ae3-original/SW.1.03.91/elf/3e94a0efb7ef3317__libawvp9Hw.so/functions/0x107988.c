@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FbmCreate 的调用。
 // rea decompile_all
 // name: Vp9CreateFbmBuffer
 // address: 0x107988

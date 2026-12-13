@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_regexp_toCanonical，不传入参数。
 // rea decompile_all
 // name: qt_regexp_toCanonical
 // address: 0x18f440

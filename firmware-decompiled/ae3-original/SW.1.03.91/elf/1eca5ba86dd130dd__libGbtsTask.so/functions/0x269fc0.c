@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 _DAT_0071f848 是否为空。
 // rea decompile_all
 // name: ap_has_hf
 // address: 0x269fc0

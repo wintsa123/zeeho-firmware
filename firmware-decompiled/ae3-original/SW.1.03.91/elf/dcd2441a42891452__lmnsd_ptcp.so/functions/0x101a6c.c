@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setsockopt、dbgprintf 的调用。
 // rea decompile_all
 // name: FUN_00101a6c
 // address: 0x101a6c

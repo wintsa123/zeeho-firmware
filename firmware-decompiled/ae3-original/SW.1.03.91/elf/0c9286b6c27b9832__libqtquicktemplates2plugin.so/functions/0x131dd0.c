@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextField::hoverLeaveEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextField::hoverLeaveEvent
 // address: 0x131dd0

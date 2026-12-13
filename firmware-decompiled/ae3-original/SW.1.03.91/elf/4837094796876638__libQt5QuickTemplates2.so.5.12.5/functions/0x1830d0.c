@@ -1,3 +1,4 @@
+// 功能：QQuickDial：设置 Live。
 // rea decompile_all
 // name: QQuickDial::setLive
 // address: 0x1830d0

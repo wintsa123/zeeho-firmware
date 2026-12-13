@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 TalkTeamUpStatus。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleTalkTeamUpStatus
 // address: 0x1ef030

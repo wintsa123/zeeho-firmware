@@ -1,3 +1,4 @@
+// 功能：ADDMHttp：创建 UploadUrl。
 // rea decompile_all
 // name: mmi::upgrade::ADDMHttp::createUploadUrl
 // address: 0x11f268

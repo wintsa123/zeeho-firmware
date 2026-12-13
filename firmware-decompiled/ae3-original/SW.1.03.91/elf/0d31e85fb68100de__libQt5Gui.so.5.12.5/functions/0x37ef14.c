@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qDrawBorder。
 // rea decompile_all
 // name: FUN_0037ef14
 // address: 0x37ef14

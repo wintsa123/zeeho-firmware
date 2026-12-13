@@ -1,3 +1,4 @@
+// 功能：QGlyphRun：设置 Flag。
 // rea decompile_all
 // name: QGlyphRun::setFlag
 // address: 0x2cd3f8

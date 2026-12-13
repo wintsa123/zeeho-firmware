@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControl::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControl::metaObject
 // address: 0x130130

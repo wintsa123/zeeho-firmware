@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tls1_check_ec_tmp_key，不传入参数。
 // rea decompile_all
 // name: tls1_check_ec_tmp_key
 // address: 0x18f850

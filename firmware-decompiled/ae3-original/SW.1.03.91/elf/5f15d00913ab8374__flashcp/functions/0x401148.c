@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read、exit 的调用。
 // rea decompile_all
 // name: FUN_00401148
 // address: 0x401148

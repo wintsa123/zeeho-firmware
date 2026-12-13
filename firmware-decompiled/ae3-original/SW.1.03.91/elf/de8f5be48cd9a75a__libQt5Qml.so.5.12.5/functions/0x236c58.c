@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Object::setProperty。
 // rea decompile_all
 // name: FUN_00236c58
 // address: 0x236c58

@@ -1,3 +1,4 @@
+// 功能：OurReader：读取 Number。
 // rea decompile_all
 // name: Json::OurReader::readNumber
 // address: 0x1e9140

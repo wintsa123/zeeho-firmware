@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OCSP_SIGNATURE_new、OPENSSL_sk_new_null 的调用。
 // rea decompile_all
 // name: OCSP_request_add1_cert
 // address: 0x236fac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpDisconnectIndSend、CsrBtAvrcpUtilGo2Idle 的调用。
 // rea decompile_all
 // name: FUN_0039a668
 // address: 0x39a668

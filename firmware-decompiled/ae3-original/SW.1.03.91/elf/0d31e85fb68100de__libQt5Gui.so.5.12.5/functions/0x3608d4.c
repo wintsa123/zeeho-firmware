@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 detach 的调用。
 // rea decompile_all
 // name: QRegion::translate
 // address: 0x3608d4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __enable_shared_from_this_base。
 // rea decompile_all
 // name: std::__enable_shared_from_this_base
 // address: 0x1e53a0

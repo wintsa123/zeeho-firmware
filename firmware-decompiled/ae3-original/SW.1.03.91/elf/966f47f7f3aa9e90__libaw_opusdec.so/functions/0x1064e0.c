@@ -1,3 +1,4 @@
+// 功能：将调用转交给 celt_rsqrt_norm，不传入参数。
 // rea decompile_all
 // name: celt_rsqrt_norm
 // address: 0x1064e0

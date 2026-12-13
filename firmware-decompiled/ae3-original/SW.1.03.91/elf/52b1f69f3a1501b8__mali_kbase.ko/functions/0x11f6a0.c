@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_event_dequeue 的调用。
 // rea decompile_all
 // name: FUN_0011f6a0
 // address: 0x11f6a0

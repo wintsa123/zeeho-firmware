@@ -1,3 +1,4 @@
+// 功能：将调用转交给 touchPointStates。
 // rea decompile_all
 // name: QQuickPointerTouchEvent::touchPointStates
 // address: 0x204390

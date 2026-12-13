@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLibraryInfo::location、QMutex::lock 的调用。
 // rea decompile_all
 // name: FUN_00289450
 // address: 0x289450

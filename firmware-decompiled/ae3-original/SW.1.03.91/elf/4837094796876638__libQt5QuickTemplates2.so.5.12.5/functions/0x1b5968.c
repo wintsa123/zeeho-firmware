@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 Midlight。
 // rea decompile_all
 // name: QQuickPalette::resetMidlight
 // address: 0x1b5968

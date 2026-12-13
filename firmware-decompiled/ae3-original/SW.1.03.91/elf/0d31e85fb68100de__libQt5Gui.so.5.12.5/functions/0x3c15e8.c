@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：设置 ItemPrototype。
 // rea decompile_all
 // name: QStandardItemModel::setItemPrototype
 // address: 0x3c15e8

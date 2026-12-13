@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setDown。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::setDown
 // address: 0x20d4e0

@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: CsrTmBlueCoreDeactivateTransportReq_struct
 // address: 0x50da38

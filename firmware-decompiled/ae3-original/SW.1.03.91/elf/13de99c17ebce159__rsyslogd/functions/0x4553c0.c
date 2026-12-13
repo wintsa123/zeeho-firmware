@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 parser_errmsg、cnfexprOptimize 的调用。
 // rea decompile_all
 // name: cnfstmtOptimize
 // address: 0x4553c0

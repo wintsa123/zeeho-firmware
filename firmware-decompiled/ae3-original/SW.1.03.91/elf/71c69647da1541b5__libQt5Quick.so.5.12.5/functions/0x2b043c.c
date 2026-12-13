@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0xc0) 的值。
 // rea decompile_all
 // name: QQuickItem::window
 // address: 0x2b043c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qt_convert_rgb888_to_rgb32 的调用。
 // rea decompile_all
 // name: FUN_0024249c
 // address: 0x24249c

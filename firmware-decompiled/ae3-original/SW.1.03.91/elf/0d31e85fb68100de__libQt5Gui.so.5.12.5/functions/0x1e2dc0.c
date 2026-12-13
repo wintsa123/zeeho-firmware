@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDateTime::operator<。
 // rea decompile_all
 // name: <EXTERNAL>::QDateTime::operator<
 // address: 0x1e2dc0

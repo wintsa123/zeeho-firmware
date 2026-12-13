@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_avail_delay、time 的调用。
 // rea decompile_all
 // name: FUN_004047ac
 // address: 0x4047ac

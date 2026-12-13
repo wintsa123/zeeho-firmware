@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00041df8。
 // rea decompile_all
 // name: FUN_00041df4
 // address: 0x41df4

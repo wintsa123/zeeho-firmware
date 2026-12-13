@@ -1,3 +1,4 @@
+// 功能：由两个实参构造 pair 对象。
 // rea decompile_all
 // name: std::make_pair<std::__detail::_Node_iterator<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>,false,false>,bool>
 // address: 0x220fb0

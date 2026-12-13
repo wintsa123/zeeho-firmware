@@ -1,3 +1,4 @@
+// 功能：QPageSize：判断是否为 EquivalentTo。
 // rea decompile_all
 // name: QPageSize::isEquivalentTo
 // address: 0x320260

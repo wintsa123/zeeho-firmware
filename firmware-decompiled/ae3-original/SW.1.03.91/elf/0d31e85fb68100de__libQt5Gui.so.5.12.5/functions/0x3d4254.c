@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x2a8 处的函数指针转发调用。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkCmdSetStencilReference
 // address: 0x3d4254

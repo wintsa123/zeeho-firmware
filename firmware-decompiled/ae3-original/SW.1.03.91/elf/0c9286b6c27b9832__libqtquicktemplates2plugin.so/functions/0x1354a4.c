@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickGroupBox::QQuickGroupBox 的调用。
 // rea decompile_all
 // name: FUN_001354a4
 // address: 0x1354a4

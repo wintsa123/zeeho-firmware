@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focalYChanged。
 // rea decompile_all
 // name: QQuickShapeRadialGradient::focalYChanged
 // address: 0x110e10

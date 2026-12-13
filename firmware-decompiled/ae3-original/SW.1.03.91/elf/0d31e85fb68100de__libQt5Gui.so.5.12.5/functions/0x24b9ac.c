@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBuffer::pos 的调用。
 // rea decompile_all
 // name: FUN_0024b9ac
 // address: 0x24b9ac

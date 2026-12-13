@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::mapRect、QRectF::toAlignedRect 的调用。
 // rea decompile_all
 // name: QImage::trueMatrix
 // address: 0x237978

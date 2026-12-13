@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdSearchStopAllSearches。
 // rea decompile_all
 // name: CsrBtSdCmInquiryCfmHandler
 // address: 0x3d5eec

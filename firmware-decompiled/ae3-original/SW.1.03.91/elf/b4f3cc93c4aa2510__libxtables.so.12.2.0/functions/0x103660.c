@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_numeric_to_ip6addr，不传入参数。
 // rea decompile_all
 // name: xtables_numeric_to_ip6addr
 // address: 0x103660

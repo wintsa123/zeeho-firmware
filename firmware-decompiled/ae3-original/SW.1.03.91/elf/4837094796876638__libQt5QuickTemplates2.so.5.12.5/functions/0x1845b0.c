@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 TransformOrigin。
 // rea decompile_all
 // name: QQuickPopup::setTransformOrigin
 // address: 0x1845b0

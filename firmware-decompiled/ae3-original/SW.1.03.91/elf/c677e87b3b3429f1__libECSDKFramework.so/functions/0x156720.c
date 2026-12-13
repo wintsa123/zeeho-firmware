@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：处理 AudioSetVolume 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::onAudioSetVolume
 // address: 0x156720

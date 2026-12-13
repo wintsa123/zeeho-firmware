@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：添加 ClassInfo。
 // rea decompile_all
 // name: QMetaObjectBuilder::addClassInfo
 // address: 0x2dbbe0

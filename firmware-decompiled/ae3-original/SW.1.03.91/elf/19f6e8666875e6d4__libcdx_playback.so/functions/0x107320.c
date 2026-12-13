@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompGetVideoStreamInfo 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompGetVideoStreamInfo
 // address: 0x107320

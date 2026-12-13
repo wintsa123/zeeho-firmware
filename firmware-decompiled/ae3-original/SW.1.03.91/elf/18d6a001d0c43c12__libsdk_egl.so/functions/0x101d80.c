@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glGetProgramiv。
 // rea decompile_all
 // name: <EXTERNAL>::glGetProgramiv
 // address: 0x101d80

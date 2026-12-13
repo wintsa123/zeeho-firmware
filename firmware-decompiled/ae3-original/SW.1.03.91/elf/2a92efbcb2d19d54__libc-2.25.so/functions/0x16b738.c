@@ -1,3 +1,4 @@
+// 功能：调用 __fxstat 并返回其结果。
 // rea decompile_all
 // name: _IO_file_stat
 // address: 0x16b738

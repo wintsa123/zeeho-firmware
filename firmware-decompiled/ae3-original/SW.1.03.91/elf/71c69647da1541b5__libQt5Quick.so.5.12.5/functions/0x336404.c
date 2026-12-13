@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 scrollUpAction 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::scrollUpAction
 // address: 0x336404

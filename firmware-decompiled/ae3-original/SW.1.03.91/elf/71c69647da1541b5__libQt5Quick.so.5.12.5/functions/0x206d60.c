@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：调整大小 Content。
 // rea decompile_all
 // name: QQuickFlickable::resizeContent
 // address: 0x206d60

@@ -1,3 +1,4 @@
+// 功能：调用 NAME_CONSTRAINTS_check 并返回其结果。
 // rea decompile_all
 // name: NAME_CONSTRAINTS_check
 // address: 0x192020

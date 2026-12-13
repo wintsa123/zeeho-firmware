@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmReadCodCfm 消息。
 // rea decompile_all
 // name: CsrBtCmReadCodCfmDes
 // address: 0x43d4e4

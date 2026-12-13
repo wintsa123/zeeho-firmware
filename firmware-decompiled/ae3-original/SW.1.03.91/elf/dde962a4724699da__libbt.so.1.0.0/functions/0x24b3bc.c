@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__do_alloc_on_swap<std::allocator<std::function<void(mmi::bt::SoundChannel_const&)>>>
 // address: 0x24b3bc

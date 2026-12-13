@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanup。
 // rea decompile_all
 // name: QOpenGLContextGroupPrivate::cleanup
 // address: 0x1ea940

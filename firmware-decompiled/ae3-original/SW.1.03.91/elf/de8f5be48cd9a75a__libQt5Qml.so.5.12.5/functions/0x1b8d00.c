@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlChangeSet::change。
 // rea decompile_all
 // name: FUN_001b8d00
 // address: 0x1b8d00

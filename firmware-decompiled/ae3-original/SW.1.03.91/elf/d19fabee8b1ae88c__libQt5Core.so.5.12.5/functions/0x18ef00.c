@@ -1,3 +1,4 @@
+// 功能：将调用转交给 current，不传入参数。
 // rea decompile_all
 // name: QDeadlineTimer::current
 // address: 0x18ef00

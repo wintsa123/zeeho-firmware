@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 PasswordCharacter。
 // rea decompile_all
 // name: QQuickTextInput::setPasswordCharacter
 // address: 0x20e990

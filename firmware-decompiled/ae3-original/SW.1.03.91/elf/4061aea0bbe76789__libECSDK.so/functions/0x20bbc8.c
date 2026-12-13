@@ -1,3 +1,4 @@
+// 功能：PXC：发送 GetOTAUpdateData。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendGetOTAUpdateData
 // address: 0x20bbc8

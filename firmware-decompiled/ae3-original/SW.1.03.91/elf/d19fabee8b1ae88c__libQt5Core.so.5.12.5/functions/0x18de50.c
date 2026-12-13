@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mkdir。
 // rea decompile_all
 // name: QDir::mkdir
 // address: 0x18de50

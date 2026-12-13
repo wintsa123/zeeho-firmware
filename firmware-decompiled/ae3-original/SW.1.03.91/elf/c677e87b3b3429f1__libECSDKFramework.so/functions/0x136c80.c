@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getBuffer。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioDataArray::getBuffer
 // address: 0x136c80

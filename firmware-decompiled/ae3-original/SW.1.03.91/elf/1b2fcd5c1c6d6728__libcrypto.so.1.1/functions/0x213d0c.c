@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once、CRYPTO_THREAD_write_lock 的调用。
 // rea decompile_all
 // name: ERR_get_next_error_library
 // address: 0x213d0c

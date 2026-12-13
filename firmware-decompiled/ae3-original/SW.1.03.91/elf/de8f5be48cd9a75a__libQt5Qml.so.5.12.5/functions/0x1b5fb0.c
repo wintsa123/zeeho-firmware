@@ -1,3 +1,4 @@
+// 功能：将调用转交给 url，不传入参数。
 // rea decompile_all
 // name: QQmlError::url
 // address: 0x1b5fb0

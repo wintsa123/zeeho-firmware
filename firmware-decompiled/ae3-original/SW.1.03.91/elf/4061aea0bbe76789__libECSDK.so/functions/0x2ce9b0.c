@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 acquire_one_transport。
 // rea decompile_all
 // name: FUN_002ce9b0
 // address: 0x2ce9b0

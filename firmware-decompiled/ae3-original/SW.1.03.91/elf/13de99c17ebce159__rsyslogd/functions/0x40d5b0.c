@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 es_strncmp。
 // rea decompile_all
 // name: <EXTERNAL>::es_strncmp
 // address: 0x40d5b0

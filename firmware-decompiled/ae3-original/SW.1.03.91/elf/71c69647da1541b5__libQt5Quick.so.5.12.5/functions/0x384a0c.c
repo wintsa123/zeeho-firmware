@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::currentContext、qt_qFindChild_helper 的调用。
 // rea decompile_all
 // name: FUN_00384a0c
 // address: 0x384a0c

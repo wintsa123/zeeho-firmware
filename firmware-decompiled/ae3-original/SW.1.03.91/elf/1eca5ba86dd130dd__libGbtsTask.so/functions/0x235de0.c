@@ -1,3 +1,4 @@
+// 功能：将调用转交给 returnNextAvailableAclConnectionElement，不传入参数。
 // rea decompile_all
 // name: returnNextAvailableAclConnectionElement
 // address: 0x235de0

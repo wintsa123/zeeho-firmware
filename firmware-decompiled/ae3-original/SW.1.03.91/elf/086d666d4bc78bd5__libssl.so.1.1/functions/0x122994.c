@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_md、EVP_CIPHER_CTX_cipher 的调用。
 // rea decompile_all
 // name: FUN_00122994
 // address: 0x122994

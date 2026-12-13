@@ -1,3 +1,4 @@
+// 功能：发送 gocsdk_auth_client。
 // rea decompile_all
 // name: send_gocsdk_auth_client
 // address: 0x1790f0

@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 RealNumberNotation。
 // rea decompile_all
 // name: QTextStream::setRealNumberNotation
 // address: 0x188fb0

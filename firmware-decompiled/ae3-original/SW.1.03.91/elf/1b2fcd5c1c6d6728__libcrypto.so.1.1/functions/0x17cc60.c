@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0017c6f0。
 // rea decompile_all
 // name: ASN1_ENUMERATED_set
 // address: 0x17cc60

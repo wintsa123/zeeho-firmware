@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aw_llocateBuffers、latm_init 的调用。
 // rea decompile_all
 // name: FUN_001058d4
 // address: 0x1058d4

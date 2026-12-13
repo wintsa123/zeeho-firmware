@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __gnu_cxx::free_list::_M_get。
 // rea decompile_all
 // name: FUN_001ad434
 // address: 0x1ad434

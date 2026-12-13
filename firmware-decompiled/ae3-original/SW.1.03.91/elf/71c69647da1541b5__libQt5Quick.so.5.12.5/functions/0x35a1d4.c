@@ -1,3 +1,4 @@
+// 功能：发出 QQuickListView 的 orientationChanged 信号。
 // rea decompile_all
 // name: QQuickListView::orientationChanged
 // address: 0x35a1d4

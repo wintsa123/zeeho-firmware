@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_check_len、_M_allocate 的调用。
 // rea decompile_all
 // name: FUN_0041e570
 // address: 0x41e570

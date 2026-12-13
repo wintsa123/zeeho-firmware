@@ -1,3 +1,4 @@
+// 功能：析构 conditionally_enabled_mutex 对象。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_mutex::~conditionally_enabled_mutex
 // address: 0x1e5a00

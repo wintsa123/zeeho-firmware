@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0012c0d0，不传入参数。
 // rea decompile_all
 // name: dcngettext
 // address: 0x12c8f8

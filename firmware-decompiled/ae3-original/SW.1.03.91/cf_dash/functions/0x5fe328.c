@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlEngine::clearComponentCache，不传入参数。
 // rea decompile_all
 // name: FUN_005fe328
 // address: 0x5fe328

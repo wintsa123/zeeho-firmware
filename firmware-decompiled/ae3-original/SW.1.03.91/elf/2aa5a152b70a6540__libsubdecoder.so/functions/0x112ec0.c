@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NEON_shl、read 的调用。
 // rea decompile_all
 // name: IdxsubReadData
 // address: 0x112ec0

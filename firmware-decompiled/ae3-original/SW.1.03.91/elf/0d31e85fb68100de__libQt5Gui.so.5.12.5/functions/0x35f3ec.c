@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qt_regionToPath。
 // rea decompile_all
 // name: FUN_0035f3ec
 // address: 0x35f3ec

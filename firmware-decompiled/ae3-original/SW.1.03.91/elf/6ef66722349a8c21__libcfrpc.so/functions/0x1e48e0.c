@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<asio::detail::posix_thread::func<asio::detail::scheduler::thread_function,std::allocator<void>>>::allocator<void>
 // address: 0x1e48e0

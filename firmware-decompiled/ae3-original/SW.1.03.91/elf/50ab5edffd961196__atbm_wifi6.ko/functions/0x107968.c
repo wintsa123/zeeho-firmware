@@ -1,3 +1,4 @@
+// 功能：读取 ap_encryption_algorithm。
 // rea decompile_all
 // name: get_ap_encryption_algorithm
 // address: 0x107968

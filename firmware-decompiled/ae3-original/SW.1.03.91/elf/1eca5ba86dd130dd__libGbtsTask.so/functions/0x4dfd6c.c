@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CID_SendConnectCfm、CID_ConfigTimerStart 的调用。
 // rea decompile_all
 // name: CID_FsmConnectCfmOk
 // address: 0x4dfd6c

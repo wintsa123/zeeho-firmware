@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 ShortcutEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleShortcutEvent
 // address: 0x1e0060

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_pcm_make_single_query_chmaps 的调用。
 // rea decompile_all
 // name: FUN_0016c8cc
 // address: 0x16c8cc

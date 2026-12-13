@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9AsicProbUpdate。
 // rea decompile_all
 // name: Vp9AsicProbUpdate
 // address: 0x104530

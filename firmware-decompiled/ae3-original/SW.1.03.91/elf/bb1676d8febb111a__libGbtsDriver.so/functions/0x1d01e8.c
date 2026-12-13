@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrH4MsgSend。
 // rea decompile_all
 // name: FUN_001d01e8
 // address: 0x1d01e8

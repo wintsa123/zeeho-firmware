@@ -1,3 +1,4 @@
+// 功能：WifiManager：创建 WifiSocket。
 // rea decompile_all
 // name: CarbitECSDK::WifiManager::createWifiSocket
 // address: 0x279b50

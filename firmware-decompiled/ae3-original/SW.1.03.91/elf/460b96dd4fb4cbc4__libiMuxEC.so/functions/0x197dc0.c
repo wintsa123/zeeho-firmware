@@ -1,3 +1,4 @@
+// 功能：调用 EVP_EncryptUpdate 并返回其结果。
 // rea decompile_all
 // name: EVP_EncryptUpdate
 // address: 0x197dc0

@@ -1,3 +1,4 @@
+// 功能：调用 BIO_asn1_set_prefix 并返回其结果。
 // rea decompile_all
 // name: BIO_asn1_set_prefix
 // address: 0x194410

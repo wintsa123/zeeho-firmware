@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toFillPolygons。
 // rea decompile_all
 // name: QPainterPath::toFillPolygons
 // address: 0x1efc20

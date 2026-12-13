@@ -1,3 +1,4 @@
+// 功能：发出 QScreen 的 geometryChanged 信号。
 // rea decompile_all
 // name: QScreen::geometryChanged
 // address: 0x3d5840

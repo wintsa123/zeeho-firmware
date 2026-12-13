@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRD_UTIL_random、SBORROW4 的调用。
 // rea decompile_all
 // name: AudioAMRD_GAIN_lag_concealment
 // address: 0x10c3c0

@@ -1,3 +1,4 @@
+// 功能：wstring：复制指定数量的元素。
 // rea decompile_all
 // name: std::__cxx11::wstring::_S_copy
 // address: 0x3cea50

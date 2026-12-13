@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 HoverEnabled。
 // rea decompile_all
 // name: QQuickControl::setHoverEnabled
 // address: 0x19ff2c

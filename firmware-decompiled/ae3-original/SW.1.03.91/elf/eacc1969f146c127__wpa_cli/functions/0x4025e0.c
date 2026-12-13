@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 history_set_pos。
 // rea decompile_all
 // name: <EXTERNAL>::history_set_pos
 // address: 0x4025e0

@@ -1,3 +1,4 @@
+// 功能：构造 ThemeManager 对象。
 // rea decompile_all
 // name: mmi::theme::ThemeManager::ThemeManager
 // address: 0x15042c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_read_key。
 // rea decompile_all
 // name: <EXTERNAL>::rl_read_key
 // address: 0x417e00

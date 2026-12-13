@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_is_ble、Send_HCI_Disconnect 的调用。
 // rea decompile_all
 // name: acl_af_check_acl_required
 // address: 0x4cc554

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lcong48_r。
 // rea decompile_all
 // name: lcong48
 // address: 0x134b70

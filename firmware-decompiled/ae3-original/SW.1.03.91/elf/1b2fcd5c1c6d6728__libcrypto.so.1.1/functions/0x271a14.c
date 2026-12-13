@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UI_UTIL_read_pw、OPENSSL_cleanse 的调用。
 // rea decompile_all
 // name: UI_UTIL_read_pw_string
 // address: 0x271a14

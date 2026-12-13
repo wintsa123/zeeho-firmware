@@ -1,3 +1,4 @@
+// 功能：将 0 写入 *param_1。
 // rea decompile_all
 // name: FUN_0041f8e0
 // address: 0x41f8e0

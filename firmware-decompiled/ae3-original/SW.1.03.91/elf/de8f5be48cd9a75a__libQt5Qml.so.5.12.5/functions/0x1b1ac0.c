@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isProperty。
 // rea decompile_all
 // name: QQmlProperty::isProperty
 // address: 0x1b1ac0

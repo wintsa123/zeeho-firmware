@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QPainterPath::isEmpty 的调用。
 // rea decompile_all
 // name: QPainter::fillPath
 // address: 0x33b72c

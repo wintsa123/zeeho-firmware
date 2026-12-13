@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见比较两个字符串、复制字符串并分配存储空间的操作。
 // rea decompile_all
 // name: textdomain
 // address: 0x12e530

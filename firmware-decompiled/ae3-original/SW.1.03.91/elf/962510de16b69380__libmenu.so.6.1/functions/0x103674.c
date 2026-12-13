@@ -1,3 +1,4 @@
+// 功能：设置 current_item。
 // rea decompile_all
 // name: set_current_item
 // address: 0x103674

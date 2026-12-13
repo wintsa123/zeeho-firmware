@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toString。
 // rea decompile_all
 // name: QCborValue::toString
 // address: 0x18fcf0

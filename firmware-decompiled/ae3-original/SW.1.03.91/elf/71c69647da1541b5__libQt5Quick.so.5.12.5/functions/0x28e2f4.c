@@ -1,3 +1,4 @@
+// 功能：QSGDefaultLayer：设置 Live。
 // rea decompile_all
 // name: QSGDefaultLayer::setLive
 // address: 0x28e2f4

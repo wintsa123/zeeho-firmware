@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 == 0xc。
 // rea decompile_all
 // name: nettle_gcm_set_iv
 // address: 0x1130dc

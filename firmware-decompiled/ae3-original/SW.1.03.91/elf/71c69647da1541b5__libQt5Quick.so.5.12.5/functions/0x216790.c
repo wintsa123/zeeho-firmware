@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontMetricsF::tightBoundingRect。
 // rea decompile_all
 // name: <EXTERNAL>::QFontMetricsF::tightBoundingRect
 // address: 0x216790

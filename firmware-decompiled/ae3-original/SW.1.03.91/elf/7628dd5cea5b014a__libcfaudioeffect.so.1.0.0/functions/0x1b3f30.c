@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_alloc。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::audio::AudioEffectHandler,std::allocator<mmi::audio::AudioEffectHandler>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc
 // address: 0x1b3f30

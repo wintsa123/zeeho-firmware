@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、snd_pcm_free_chmaps 的调用。
 // rea decompile_all
 // name: _snd_pcm_copy_chmap_query
 // address: 0x16032c

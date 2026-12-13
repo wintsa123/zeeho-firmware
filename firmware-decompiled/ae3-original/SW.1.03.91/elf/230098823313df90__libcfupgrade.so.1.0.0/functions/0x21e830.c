@@ -1,3 +1,4 @@
+// 功能：promise：设置 value。
 // rea decompile_all
 // name: std::promise<bool>::set_value
 // address: 0x21e830

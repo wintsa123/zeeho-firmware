@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfp_audio_is_msbc，不传入参数。
 // rea decompile_all
 // name: hfp_audio_is_msbc
 // address: 0x23dc60

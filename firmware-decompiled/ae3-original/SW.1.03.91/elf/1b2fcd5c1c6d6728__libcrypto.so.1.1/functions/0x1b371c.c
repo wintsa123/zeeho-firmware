@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CMS_ReceiptRequest_new、ASN1_STRING_set0 的调用。
 // rea decompile_all
 // name: CMS_ReceiptRequest_create0
 // address: 0x1b371c

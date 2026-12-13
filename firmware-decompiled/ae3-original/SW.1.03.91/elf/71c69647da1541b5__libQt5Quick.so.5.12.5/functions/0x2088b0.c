@@ -1,3 +1,4 @@
+// 功能：将调用转交给 logAndStatusChanged。
 // rea decompile_all
 // name: QSGGuiThreadShaderEffectManager::logAndStatusChanged
 // address: 0x2088b0

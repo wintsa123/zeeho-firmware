@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: COMP_CTX_get_method
 // address: 0x1b9924

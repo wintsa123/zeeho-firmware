@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentValue。
 // rea decompile_all
 // name: Json::Reader::currentValue
 // address: 0x10fe50

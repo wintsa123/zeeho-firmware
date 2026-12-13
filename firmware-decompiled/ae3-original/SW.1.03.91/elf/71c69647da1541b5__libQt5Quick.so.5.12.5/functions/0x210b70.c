@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spriteDuration。
 // rea decompile_all
 // name: QQuickSpriteEngine::spriteDuration
 // address: 0x210b70

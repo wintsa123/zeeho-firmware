@@ -1,3 +1,4 @@
+// 功能：WeatherInfo：执行赋值操作。
 // rea decompile_all
 // name: mmi::weather::WeatherInfo::operator=
 // address: 0x1870e4

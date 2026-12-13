@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 VolatileCtrl。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setVolatileCtrl
 // address: 0x12cda0

@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::utils::CFSharedState<mmi::bt::SoundChannel>>::weak_ptr<mmi::utils::CFSharedState<mmi::bt::SoundChannel>,void>
 // address: 0x225e80

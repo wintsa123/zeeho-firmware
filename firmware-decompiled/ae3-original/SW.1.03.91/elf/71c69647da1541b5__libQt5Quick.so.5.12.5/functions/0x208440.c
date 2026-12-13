@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::idealWidth。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::idealWidth
 // address: 0x208440

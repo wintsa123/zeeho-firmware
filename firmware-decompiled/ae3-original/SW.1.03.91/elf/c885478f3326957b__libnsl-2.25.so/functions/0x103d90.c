@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xdrstdio_create。
 // rea decompile_all
 // name: <EXTERNAL>::xdrstdio_create
 // address: 0x103d90

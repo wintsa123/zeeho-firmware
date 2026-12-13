@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dcgettext。
 // rea decompile_all
 // name: FUN_00107e68
 // address: 0x107e68

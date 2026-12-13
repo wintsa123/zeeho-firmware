@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x1032547698badcfe 写入 this 偏移 8 处的操作。
 // rea decompile_all
 // name: MD5::reset
 // address: 0x31d820

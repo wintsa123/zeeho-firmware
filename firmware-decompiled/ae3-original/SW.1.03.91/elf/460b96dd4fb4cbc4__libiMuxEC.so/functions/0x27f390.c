@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_CTX_free、EVP_PKEY_CTX_new 的调用。
 // rea decompile_all
 // name: CMS_RecipientInfo_kari_set0_pkey
 // address: 0x27f390

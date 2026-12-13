@@ -1,3 +1,4 @@
+// 功能：清除 hostname_list。
 // rea decompile_all
 // name: clear_hostname_list
 // address: 0x45ab2c

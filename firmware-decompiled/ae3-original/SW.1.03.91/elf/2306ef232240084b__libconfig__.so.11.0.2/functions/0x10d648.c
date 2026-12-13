@@ -1,3 +1,4 @@
+// 功能：构造 ParseException 对象。
 // rea decompile_all
 // name: libconfig::ParseException::ParseException
 // address: 0x10d648

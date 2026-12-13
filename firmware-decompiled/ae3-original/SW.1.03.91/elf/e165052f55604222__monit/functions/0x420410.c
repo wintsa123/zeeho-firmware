@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Socket_create，不传入参数。
 // rea decompile_all
 // name: Socket_new
 // address: 0x420410

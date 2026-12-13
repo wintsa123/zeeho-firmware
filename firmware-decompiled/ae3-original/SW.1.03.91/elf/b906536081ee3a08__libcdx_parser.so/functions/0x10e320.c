@@ -1,3 +1,4 @@
+// 功能：调用 MetaDataInProgram 并返回其结果。
 // rea decompile_all
 // name: MetaDataInProgram
 // address: 0x10e320

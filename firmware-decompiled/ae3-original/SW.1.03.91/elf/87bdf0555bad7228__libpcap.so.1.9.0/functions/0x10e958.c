@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcap_datalink_val_to_name、snprintf 的调用。
 // rea decompile_all
 // name: pcap_set_datalink
 // address: 0x10e958

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、__ctype_toupper_loc 的调用。
 // rea decompile_all
 // name: _nc_Match_Next_Character_In_Item_Name
 // address: 0x1024a4

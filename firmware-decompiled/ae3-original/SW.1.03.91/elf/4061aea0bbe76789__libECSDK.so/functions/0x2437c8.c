@@ -1,3 +1,4 @@
+// 功能：ICustomDataResponse：处理 Error 事件。
 // rea decompile_all
 // name: CarbitECSDK::ECCustomProtocol::ICustomDataResponse::onError
 // address: 0x2437c8

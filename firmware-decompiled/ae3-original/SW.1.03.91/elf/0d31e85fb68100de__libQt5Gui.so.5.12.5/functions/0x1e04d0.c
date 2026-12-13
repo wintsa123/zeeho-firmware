@@ -1,3 +1,4 @@
+// 功能：QPlatformWindow：设置 Geometry。
 // rea decompile_all
 // name: QPlatformWindow::setGeometry
 // address: 0x1e04d0

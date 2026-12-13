@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathAngleArc 的 centerXChanged 信号。
 // rea decompile_all
 // name: QQuickPathAngleArc::centerXChanged
 // address: 0x257b5c

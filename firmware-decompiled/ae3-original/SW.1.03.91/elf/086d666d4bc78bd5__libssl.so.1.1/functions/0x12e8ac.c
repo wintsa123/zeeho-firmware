@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0012c98c。
 // rea decompile_all
 // name: SSL_COMP_get_compression_methods
 // address: 0x12e8ac

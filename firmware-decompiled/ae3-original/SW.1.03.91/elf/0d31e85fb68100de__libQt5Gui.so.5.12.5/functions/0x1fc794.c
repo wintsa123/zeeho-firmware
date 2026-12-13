@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 ApplicationStateChanged。
 // rea decompile_all
 // name: QWindowSystemInterface::handleApplicationStateChanged<QWindowSystemInterface::DefaultDelivery>
 // address: 0x1fc794

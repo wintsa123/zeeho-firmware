@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_array_get_size、plist_new_uint 的调用。
 // rea decompile_all
 // name: FUN_0019b634
 // address: 0x19b634

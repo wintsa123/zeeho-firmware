@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdc_cid_match，不传入参数。
 // rea decompile_all
 // name: sdc_cid_match
 // address: 0x23d240

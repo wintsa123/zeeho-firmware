@@ -1,3 +1,4 @@
+// 功能：QSupportedWritingSystems：设置 Supported。
 // rea decompile_all
 // name: QSupportedWritingSystems::setSupported
 // address: 0x1e92a0

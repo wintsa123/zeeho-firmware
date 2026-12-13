@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x401) & 1 的值。
 // rea decompile_all
 // name: QQuickFlickable::synchronousDrag
 // address: 0x324c7c

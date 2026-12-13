@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: DM_SM_ADD_DEVICE_REQ_TDes
 // address: 0x475d78

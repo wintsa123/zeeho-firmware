@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isDescendantOf。
 // rea decompile_all
 // name: QQmlDelegateModel::isDescendantOf
 // address: 0x1aca10

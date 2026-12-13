@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStochasticState::nameChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStochasticState::nameChanged
 // address: 0x11dc60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strtoul、umask 的调用。
 // rea decompile_all
 // name: FUN_00481960
 // address: 0x481960

@@ -1,3 +1,4 @@
+// 功能：析构 QSGOpacityNode 对象。
 // rea decompile_all
 // name: QSGOpacityNode::~QSGOpacityNode
 // address: 0x204650

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xfrmnl_sel_cmp、nl_addr_cmp 的调用。
 // rea decompile_all
 // name: FUN_00108374
 // address: 0x108374

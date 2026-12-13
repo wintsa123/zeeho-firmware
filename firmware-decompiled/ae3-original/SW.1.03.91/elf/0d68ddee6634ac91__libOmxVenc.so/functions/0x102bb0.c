@@ -1,3 +1,4 @@
+// 功能：将调用转交给 determineVencBufStrideIfNecessary。
 // rea decompile_all
 // name: determineVencBufStrideIfNecessary
 // address: 0x102bb0

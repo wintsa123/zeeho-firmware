@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitHeaderHeightChanged。
 // rea decompile_all
 // name: QQuickPage::implicitHeaderHeightChanged
 // address: 0x181ba0

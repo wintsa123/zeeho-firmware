@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_send_raw_uih_frame，不传入参数。
 // rea decompile_all
 // name: rfc_send_raw_uih_frame
 // address: 0x23bef0

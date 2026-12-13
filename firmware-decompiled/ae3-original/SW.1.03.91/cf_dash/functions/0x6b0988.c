@@ -1,3 +1,4 @@
+// 功能：PowerOffChargePage：处理 Key1TriggerChanged 事件。
 // rea decompile_all
 // name: PowerOffChargePage::onKey1TriggerChanged
 // address: 0x6b0988

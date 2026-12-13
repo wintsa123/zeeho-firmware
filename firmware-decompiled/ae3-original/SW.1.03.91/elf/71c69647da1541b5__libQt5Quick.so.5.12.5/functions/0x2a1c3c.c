@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGuiApplication::primaryScreen、QScreen::refreshRate 的调用。
 // rea decompile_all
 // name: FUN_002a1c3c
 // address: 0x2a1c3c

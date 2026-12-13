@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtOpsPutInd 消息。
 // rea decompile_all
 // name: CsrBtOpsPutIndDes
 // address: 0x49c5f4

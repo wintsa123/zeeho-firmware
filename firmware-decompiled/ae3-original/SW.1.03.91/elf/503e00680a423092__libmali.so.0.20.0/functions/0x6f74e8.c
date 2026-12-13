@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string::_M_replace_aux、string::_M_leak_hard 的调用。
 // rea decompile_all
 // name: std::bitset<32ul>::_M_copy_to_string<char,std::char_traits<char>,std::allocator<char>>
 // address: 0x6f74e8

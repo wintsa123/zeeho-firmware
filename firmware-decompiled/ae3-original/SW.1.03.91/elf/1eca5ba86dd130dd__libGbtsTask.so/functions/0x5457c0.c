@@ -1,3 +1,4 @@
+// 功能：设置 autoAnswerEnable。
 // rea decompile_all
 // name: set_autoAnswerEnable
 // address: 0x5457c0

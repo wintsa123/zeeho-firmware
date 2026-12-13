@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 SpeedInfoWorkData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendSpeedInfoWorkData
 // address: 0x1adb30

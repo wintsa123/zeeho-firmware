@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHidhSecurityInReq 消息。
 // rea decompile_all
 // name: CsrBtHidhSecurityInReqSer
 // address: 0x486cac

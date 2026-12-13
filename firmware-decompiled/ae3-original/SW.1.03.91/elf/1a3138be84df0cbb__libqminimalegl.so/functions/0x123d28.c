@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Get_Module 的调用。
 // rea decompile_all
 // name: FT_Get_TrueType_Engine_Type
 // address: 0x123d28

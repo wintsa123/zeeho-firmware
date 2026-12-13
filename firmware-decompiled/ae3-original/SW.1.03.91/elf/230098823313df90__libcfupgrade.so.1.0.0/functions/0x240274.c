@@ -1,3 +1,4 @@
+// 功能：UpgradeService：读取 McuWorkMode。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getMcuWorkMode
 // address: 0x240274

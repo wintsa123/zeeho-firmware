@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libusb_control_transfer 的调用。
 // rea decompile_all
 // name: libusb_get_string_descriptor_ascii
 // address: 0x109dc0

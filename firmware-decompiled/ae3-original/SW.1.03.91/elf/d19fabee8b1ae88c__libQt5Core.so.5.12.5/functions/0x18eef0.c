@@ -1,3 +1,4 @@
+// 功能：QCommandLineParser：显示 Help。
 // rea decompile_all
 // name: QCommandLineParser::showHelp
 // address: 0x18eef0

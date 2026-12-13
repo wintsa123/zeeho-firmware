@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、QV4::Value::toInteger 的调用。
 // rea decompile_all
 // name: FUN_00225328
 // address: 0x225328

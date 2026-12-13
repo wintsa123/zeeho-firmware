@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nvlstGetParams、cnfparamvalsIsSet 的调用。
 // rea decompile_all
 // name: queueCnfParamsSet
 // address: 0x430484

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sceneGraphBackend，不传入参数。
 // rea decompile_all
 // name: QQuickWindow::sceneGraphBackend
 // address: 0x20f160

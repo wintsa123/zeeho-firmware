@@ -1,3 +1,4 @@
+// 功能：调用 RSA_padding_add_PKCS1_PSS_mgf1 并返回其结果。
 // rea decompile_all
 // name: RSA_padding_add_PKCS1_PSS
 // address: 0x2d95b0

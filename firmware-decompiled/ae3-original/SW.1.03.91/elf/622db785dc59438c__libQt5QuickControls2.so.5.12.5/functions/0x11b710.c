@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::invalidate、QColor::redF 的调用。
 // rea decompile_all
 // name: QQuickColor::blend
 // address: 0x11b710

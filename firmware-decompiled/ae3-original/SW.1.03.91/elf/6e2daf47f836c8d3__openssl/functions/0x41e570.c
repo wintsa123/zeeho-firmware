@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SEED_cbc_encrypt。
 // rea decompile_all
 // name: <EXTERNAL>::SEED_cbc_encrypt
 // address: 0x41e570

@@ -1,3 +1,4 @@
+// 功能：调用 CdxParserOpen 并返回其结果。
 // rea decompile_all
 // name: CdxParserOpen
 // address: 0x10db20

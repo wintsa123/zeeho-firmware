@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pressedButtons。
 // rea decompile_all
 // name: QQuickMouseArea::pressedButtons
 // address: 0x20ccd0

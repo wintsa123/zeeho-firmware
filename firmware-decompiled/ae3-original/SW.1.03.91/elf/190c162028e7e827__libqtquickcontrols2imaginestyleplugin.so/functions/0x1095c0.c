@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlProperty::isValid。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlProperty::isValid
 // address: 0x1095c0

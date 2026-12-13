@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrHciRegisterScoHandlerCfm 消息。
 // rea decompile_all
 // name: CsrHciRegisterScoHandlerCfmSer
 // address: 0x520140

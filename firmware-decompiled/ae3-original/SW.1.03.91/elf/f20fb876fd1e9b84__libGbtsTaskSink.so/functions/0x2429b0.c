@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_set_bt_version，不传入参数。
 // rea decompile_all
 // name: dm_set_bt_version
 // address: 0x2429b0

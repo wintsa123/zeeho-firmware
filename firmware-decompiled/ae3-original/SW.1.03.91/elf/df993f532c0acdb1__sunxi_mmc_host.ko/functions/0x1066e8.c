@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、printk 的调用。
 // rea decompile_all
 // name: sunxi_mmc_reg_ex_res_inter
 // address: 0x1066e8

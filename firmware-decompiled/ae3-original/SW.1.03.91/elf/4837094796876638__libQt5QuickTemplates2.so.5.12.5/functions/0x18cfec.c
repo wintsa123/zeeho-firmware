@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAction 的 enabledChanged 信号。
 // rea decompile_all
 // name: QQuickAction::enabledChanged
 // address: 0x18cfec

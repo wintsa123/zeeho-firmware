@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QChar::script。
 // rea decompile_all
 // name: FUN_0027e34c
 // address: 0x27e34c

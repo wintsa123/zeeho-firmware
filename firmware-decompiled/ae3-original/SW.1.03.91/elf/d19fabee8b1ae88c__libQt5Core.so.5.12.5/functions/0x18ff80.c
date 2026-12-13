@@ -1,3 +1,4 @@
+// 功能：将调用转交给 className。
 // rea decompile_all
 // name: QMetaObject::className
 // address: 0x18ff80

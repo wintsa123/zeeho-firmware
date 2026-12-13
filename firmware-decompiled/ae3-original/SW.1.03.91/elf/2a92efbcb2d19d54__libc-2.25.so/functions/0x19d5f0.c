@@ -1,3 +1,4 @@
+// 功能：调用 wait4 并返回其结果。
 // rea decompile_all
 // name: wait3
 // address: 0x19d5f0

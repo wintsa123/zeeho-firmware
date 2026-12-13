@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_mixer_poll_descriptors、__assert_fail 的调用。
 // rea decompile_all
 // name: snd_mixer_wait
 // address: 0x14ed98

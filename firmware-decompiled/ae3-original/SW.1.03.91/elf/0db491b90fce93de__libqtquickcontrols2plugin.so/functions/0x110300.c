@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickIconImage::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickIconImage::metaObject
 // address: 0x110300

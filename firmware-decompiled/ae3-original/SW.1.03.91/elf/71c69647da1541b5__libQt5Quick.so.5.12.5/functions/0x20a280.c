@@ -1,3 +1,4 @@
+// 功能：将调用转交给 relativeY。
 // rea decompile_all
 // name: QQuickCurve::relativeY
 // address: 0x20a280

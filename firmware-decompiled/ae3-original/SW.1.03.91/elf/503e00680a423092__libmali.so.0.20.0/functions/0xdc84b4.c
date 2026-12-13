@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SoftwareBreakpoint、free 的调用。
 // rea decompile_all
 // name: FUN_00dc84b4
 // address: 0xdc84b4

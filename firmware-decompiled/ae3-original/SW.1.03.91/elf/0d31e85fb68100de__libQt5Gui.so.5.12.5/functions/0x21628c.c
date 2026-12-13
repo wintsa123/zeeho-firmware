@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar1 + 0x28 处的函数指针间接调用。
 // rea decompile_all
 // name: QClipboard::ownsMode
 // address: 0x21628c

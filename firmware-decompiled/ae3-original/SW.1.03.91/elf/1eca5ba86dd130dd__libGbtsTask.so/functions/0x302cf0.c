@@ -1,3 +1,4 @@
+// 功能：判断是否为 hfp_other_call_by_connection。
 // rea decompile_all
 // name: is_hfp_other_call_by_connection
 // address: 0x302cf0

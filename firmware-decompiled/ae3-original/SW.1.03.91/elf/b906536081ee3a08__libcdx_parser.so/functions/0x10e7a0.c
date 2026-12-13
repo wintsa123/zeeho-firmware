@@ -1,3 +1,4 @@
+// 功能：调用 CdxAllocFromUTF16 并返回其结果。
 // rea decompile_all
 // name: CdxAllocFromUTF16
 // address: 0x10e7a0

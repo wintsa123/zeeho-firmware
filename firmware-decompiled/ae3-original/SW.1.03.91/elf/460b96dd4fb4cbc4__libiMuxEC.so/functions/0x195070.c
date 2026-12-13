@@ -1,3 +1,4 @@
+// 功能：调用 PROXY_CERT_INFO_EXTENSION_new 并返回其结果。
 // rea decompile_all
 // name: PROXY_CERT_INFO_EXTENSION_new
 // address: 0x195070

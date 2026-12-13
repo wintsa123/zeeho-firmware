@@ -1,3 +1,4 @@
+// 功能：QSGAbstractRenderer：设置 ViewportRect。
 // rea decompile_all
 // name: QSGAbstractRenderer::setViewportRect
 // address: 0x25e660

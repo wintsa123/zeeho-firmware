@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapsUpdateInboxRes 消息。
 // rea decompile_all
 // name: CsrBtMapsUpdateInboxResSer
 // address: 0x49e6a0

@@ -1,3 +1,4 @@
+// 功能：QTextureFileData：设置 尺寸。
 // rea decompile_all
 // name: QTextureFileData::setSize
 // address: 0x392f74

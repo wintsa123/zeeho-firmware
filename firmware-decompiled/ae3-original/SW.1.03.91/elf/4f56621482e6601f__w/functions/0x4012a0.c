@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 escape_command。
 // rea decompile_all
 // name: <EXTERNAL>::escape_command
 // address: 0x4012a0

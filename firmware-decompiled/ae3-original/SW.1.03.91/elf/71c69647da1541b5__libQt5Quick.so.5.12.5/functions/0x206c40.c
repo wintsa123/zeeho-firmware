@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::setFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::setFormat
 // address: 0x206c40

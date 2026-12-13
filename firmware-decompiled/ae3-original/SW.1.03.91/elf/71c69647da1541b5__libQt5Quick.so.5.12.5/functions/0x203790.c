@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessibleInterface::virtual_hook。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleInterface::virtual_hook
 // address: 0x203790

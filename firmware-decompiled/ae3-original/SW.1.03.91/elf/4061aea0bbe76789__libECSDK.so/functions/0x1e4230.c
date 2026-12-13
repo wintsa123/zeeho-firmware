@@ -1,3 +1,4 @@
+// 功能：析构 ECSDKImp 对象。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::~ECSDKImp
 // address: 0x1e4230

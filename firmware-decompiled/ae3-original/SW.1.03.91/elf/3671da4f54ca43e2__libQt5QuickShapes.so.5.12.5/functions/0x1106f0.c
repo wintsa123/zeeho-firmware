@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGGeometry::allocate。
 // rea decompile_all
 // name: <EXTERNAL>::QSGGeometry::allocate
 // address: 0x1106f0

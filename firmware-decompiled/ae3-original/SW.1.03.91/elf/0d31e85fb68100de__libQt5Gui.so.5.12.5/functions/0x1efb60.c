@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkDeviceWaitIdle。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkDeviceWaitIdle
 // address: 0x1efb60

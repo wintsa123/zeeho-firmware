@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sem_init。
 // rea decompile_all
 // name: <EXTERNAL>::sem_init
 // address: 0x1024a0

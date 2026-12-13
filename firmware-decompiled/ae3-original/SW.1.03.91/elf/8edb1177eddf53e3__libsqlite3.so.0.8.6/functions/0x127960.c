@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001275c4。
 // rea decompile_all
 // name: sqlite3_result_null
 // address: 0x127960

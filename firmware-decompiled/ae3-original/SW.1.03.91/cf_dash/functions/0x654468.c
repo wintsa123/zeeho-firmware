@@ -1,3 +1,4 @@
+// 功能：调用 BtConnectPage::indexChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00654468
 // address: 0x654468

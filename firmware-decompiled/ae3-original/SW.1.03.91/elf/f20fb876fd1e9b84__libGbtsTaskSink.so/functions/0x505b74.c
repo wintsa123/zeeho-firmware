@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilSdrGetIndexForServiceUuid32、CsrPmemFree 的调用。
 // rea decompile_all
 // name: FUN_00505b74
 // address: 0x505b74

@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：判断是否为 StorageAllocated。
 // rea decompile_all
 // name: QOpenGLTexture::isStorageAllocated
 // address: 0x3b82c4

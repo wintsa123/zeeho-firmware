@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNSv4AddrIsRFC1918、LogMsgWithLevel 的调用。
 // rea decompile_all
 // name: natTraversalHandleAddressReply
 // address: 0x2819a8

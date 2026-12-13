@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9RefFramSize、log 的调用。
 // rea decompile_all
 // name: VP9SetBasicReg
 // address: 0x116544

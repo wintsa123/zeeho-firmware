@@ -1,3 +1,4 @@
+// 功能：移除 mem_info。
 // rea decompile_all
 // name: remove_mem_info
 // address: 0x103e44

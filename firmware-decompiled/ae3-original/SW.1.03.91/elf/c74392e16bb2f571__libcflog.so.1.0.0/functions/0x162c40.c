@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shouldRetry。
 // rea decompile_all
 // name: mmi::log::LogUpload::shouldRetry
 // address: 0x162c40

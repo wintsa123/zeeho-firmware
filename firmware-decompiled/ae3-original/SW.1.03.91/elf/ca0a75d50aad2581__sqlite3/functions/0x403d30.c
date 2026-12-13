@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_vfs_register。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_vfs_register
 // address: 0x403d30

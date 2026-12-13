@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompStreamDataSize 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompStreamDataSize
 // address: 0x107b10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getDeviceAddress_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::getDeviceAddress[abi:cxx11]
 // address: 0x1eea80

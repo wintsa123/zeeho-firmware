@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gethostbyaddr_r、realloc 的调用。
 // rea decompile_all
 // name: gethostbyaddr
 // address: 0x1d9d20

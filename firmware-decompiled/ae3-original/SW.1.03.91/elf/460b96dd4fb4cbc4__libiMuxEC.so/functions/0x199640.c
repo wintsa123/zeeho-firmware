@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_obj2nid 并返回其结果。
 // rea decompile_all
 // name: OBJ_obj2nid
 // address: 0x199640

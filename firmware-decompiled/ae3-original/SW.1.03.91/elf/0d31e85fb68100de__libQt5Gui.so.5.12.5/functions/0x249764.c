@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00248b08。
 // rea decompile_all
 // name: QImageWriter::supportedImageFormats
 // address: 0x249764

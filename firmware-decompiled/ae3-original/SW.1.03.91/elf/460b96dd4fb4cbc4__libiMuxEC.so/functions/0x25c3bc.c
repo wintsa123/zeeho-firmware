@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PEM_bytes_read_bio、pem_check_suffix 的调用。
 // rea decompile_all
 // name: FUN_0025c3bc
 // address: 0x25c3bc

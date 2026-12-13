@@ -1,3 +1,4 @@
+// 功能：析构 QPaintDevice 对象。
 // rea decompile_all
 // name: QPaintDevice::~QPaintDevice
 // address: 0x3226f8

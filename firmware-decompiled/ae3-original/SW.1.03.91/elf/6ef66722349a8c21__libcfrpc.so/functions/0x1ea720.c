@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::array<unsigned_char,4096ul>>::allocator
 // address: 0x1ea720

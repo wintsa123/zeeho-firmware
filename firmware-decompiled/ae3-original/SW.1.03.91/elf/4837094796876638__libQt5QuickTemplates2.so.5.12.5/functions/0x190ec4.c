@@ -1,3 +1,4 @@
+// 功能：发出 QQuickApplicationWindow 的 localeChanged 信号。
 // rea decompile_all
 // name: QQuickApplicationWindow::localeChanged
 // address: 0x190ec4

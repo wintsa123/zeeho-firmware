@@ -1,3 +1,4 @@
+// 功能：SystemManager：读取 VcdmInternalVersions。
 // rea decompile_all
 // name: mmi::system::SystemManager::getVcdmInternalVersions
 // address: 0x18a790

@@ -1,3 +1,4 @@
+// 功能：QQuickProgressBar：设置 To。
 // rea decompile_all
 // name: QQuickProgressBar::setTo
 // address: 0x189d50

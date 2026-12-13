@@ -1,3 +1,4 @@
+// 功能：构造 QAnimationDriver 对象。
 // rea decompile_all
 // name: QAnimationDriver::QAnimationDriver
 // address: 0x18dec0

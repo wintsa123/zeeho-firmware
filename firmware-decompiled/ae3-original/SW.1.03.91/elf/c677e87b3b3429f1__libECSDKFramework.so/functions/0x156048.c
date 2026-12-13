@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：处理 AudioStop 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::onAudioStop
 // address: 0x156048

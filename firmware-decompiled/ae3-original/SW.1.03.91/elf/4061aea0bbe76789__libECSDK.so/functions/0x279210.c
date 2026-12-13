@@ -1,3 +1,4 @@
+// 功能：WifiManager：检查 CmdHeader。
 // rea decompile_all
 // name: CarbitECSDK::WifiManager::checkCmdHeader
 // address: 0x279210

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 helpRequested。
 // rea decompile_all
 // name: QQuickDialog::helpRequested
 // address: 0x189d20

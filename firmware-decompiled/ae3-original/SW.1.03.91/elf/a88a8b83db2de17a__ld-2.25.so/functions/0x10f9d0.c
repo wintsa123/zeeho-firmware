@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_debug_printf、__assert_fail 的调用。
 // rea decompile_all
 // name: _dl_resolve_conflicts
 // address: 0x10f9d0

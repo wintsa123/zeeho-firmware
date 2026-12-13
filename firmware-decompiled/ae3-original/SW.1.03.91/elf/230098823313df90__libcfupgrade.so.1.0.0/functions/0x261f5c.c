@@ -1,3 +1,4 @@
+// 功能：构造 _Node_iterator_base 对象。
 // rea decompile_all
 // name: std::__detail::_Node_iterator_base<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>,false>::_Node_iterator_base
 // address: 0x261f5c

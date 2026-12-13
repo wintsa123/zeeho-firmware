@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::itemChange、setPressed 的调用。
 // rea decompile_all
 // name: QQuickComboBox::itemChange
 // address: 0x19a814

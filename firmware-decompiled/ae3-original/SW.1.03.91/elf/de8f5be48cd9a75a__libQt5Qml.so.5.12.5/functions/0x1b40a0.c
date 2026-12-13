@@ -1,3 +1,4 @@
+// 功能：构造 QQmlApplication 对象。
 // rea decompile_all
 // name: QQmlApplication::QQmlApplication
 // address: 0x1b40a0

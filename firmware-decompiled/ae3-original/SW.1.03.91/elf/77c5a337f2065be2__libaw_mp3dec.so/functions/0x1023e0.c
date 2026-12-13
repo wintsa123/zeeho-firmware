@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xmp3_AWFDCT32，不传入参数。
 // rea decompile_all
 // name: xmp3_AWFDCT32
 // address: 0x1023e0

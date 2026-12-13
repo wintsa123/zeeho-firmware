@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScNotifyUpperBondInd 的调用。
 // rea decompile_all
 // name: CsrBtScNotifyUpperBondIndSimple
 // address: 0x3d2448

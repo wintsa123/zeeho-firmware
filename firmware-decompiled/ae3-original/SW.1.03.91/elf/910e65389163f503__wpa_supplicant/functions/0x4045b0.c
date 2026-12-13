@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_mod_mul。
 // rea decompile_all
 // name: <EXTERNAL>::BN_mod_mul
 // address: 0x4045b0

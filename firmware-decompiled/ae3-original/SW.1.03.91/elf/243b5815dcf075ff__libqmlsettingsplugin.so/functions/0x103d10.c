@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSettings::status。
 // rea decompile_all
 // name: <EXTERNAL>::QSettings::status
 // address: 0x103d10

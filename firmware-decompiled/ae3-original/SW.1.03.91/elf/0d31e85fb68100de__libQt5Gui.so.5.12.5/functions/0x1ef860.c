@@ -1,3 +1,4 @@
+// 功能：QRegion：执行赋值操作。
 // rea decompile_all
 // name: QRegion::operator=
 // address: 0x1ef860

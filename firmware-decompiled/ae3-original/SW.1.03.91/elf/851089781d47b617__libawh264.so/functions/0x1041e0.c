@@ -1,3 +1,4 @@
+// 功能：调用 H264SearchNaluSize 并返回其结果。
 // rea decompile_all
 // name: H264SearchNaluSize
 // address: 0x1041e0

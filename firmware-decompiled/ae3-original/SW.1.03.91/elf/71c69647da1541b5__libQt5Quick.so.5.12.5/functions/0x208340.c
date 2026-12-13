@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verticalLayoutDirection。
 // rea decompile_all
 // name: QQuickItemView::verticalLayoutDirection
 // address: 0x208340

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::realloc、QByteArray::toLower_helper 的调用。
 // rea decompile_all
 // name: FUN_0021d894
 // address: 0x21d894

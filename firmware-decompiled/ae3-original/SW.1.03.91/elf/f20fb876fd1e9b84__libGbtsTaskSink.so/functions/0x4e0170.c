@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fsm_16bit_run。
 // rea decompile_all
 // name: CID_FsmRun
 // address: 0x4e0170

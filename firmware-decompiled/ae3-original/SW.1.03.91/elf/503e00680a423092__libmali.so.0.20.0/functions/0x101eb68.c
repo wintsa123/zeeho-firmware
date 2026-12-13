@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::append、operator_delete__ 的调用。
 // rea decompile_all
 // name: FUN_0101eb68
 // address: 0x101eb68

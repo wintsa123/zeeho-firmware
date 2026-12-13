@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001c02bc。
 // rea decompile_all
 // name: QQmlObjectModel::count
 // address: 0x336338

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 scrollDownAction 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::scrollDownAction
 // address: 0x336418

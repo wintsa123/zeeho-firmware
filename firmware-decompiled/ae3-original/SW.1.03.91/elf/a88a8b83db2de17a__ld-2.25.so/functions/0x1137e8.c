@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、_dl_higher_prime_number 的调用。
 // rea decompile_all
 // name: _dl_make_tlsdesc_dynamic
 // address: 0x1137e8

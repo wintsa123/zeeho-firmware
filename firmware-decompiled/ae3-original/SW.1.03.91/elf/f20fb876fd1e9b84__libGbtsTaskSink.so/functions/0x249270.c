@@ -1,3 +1,4 @@
+// 功能：写入 bt_enable。
 // rea decompile_all
 // name: write_bt_enable
 // address: 0x249270

@@ -1,3 +1,4 @@
+// 功能：UpgradeService：处理 SystemPowerStatusChanged。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::handleSystemPowerStatusChanged
 // address: 0x23fd88

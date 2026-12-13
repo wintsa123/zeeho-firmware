@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv、newterm 的调用。
 // rea decompile_all
 // name: initscr
 // address: 0x118d30

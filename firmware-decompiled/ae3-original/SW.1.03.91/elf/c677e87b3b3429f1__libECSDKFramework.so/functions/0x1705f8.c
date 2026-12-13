@@ -1,3 +1,4 @@
+// 功能：ECSDKMirrorManagerImpl：启动 Mirror。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKMirrorManagerImpl::startMirror
 // address: 0x1705f8

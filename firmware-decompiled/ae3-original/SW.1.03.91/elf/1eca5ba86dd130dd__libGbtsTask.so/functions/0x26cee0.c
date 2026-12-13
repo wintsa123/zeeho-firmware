@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_0071f938 是否为空。
 // rea decompile_all
 // name: ap_set_pcm_type
 // address: 0x26cee0

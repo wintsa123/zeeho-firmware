@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、QRegion::begin 的调用。
 // rea decompile_all
 // name: FUN_0032bd00
 // address: 0x32bd00

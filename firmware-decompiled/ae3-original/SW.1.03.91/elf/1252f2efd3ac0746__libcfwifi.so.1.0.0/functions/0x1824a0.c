@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::wifi::P2pGoProfile>::setValue
 // address: 0x1824a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ape_calloc，不传入参数。
 // rea decompile_all
 // name: ape_calloc
 // address: 0x100cb0

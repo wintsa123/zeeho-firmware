@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 history_delimiting_chars、strlen 的调用。
 // rea decompile_all
 // name: bash_add_history
 // address: 0x456da0

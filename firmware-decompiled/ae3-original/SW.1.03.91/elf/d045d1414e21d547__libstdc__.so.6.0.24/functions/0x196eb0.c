@@ -1,3 +1,4 @@
+// 功能：将调用转交给 copy。
 // rea decompile_all
 // name: std::wstring::copy
 // address: 0x196eb0

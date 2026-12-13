@@ -1,3 +1,4 @@
+// 功能：QQmlVMEMetaObject：设置 VmeMethod。
 // rea decompile_all
 // name: QQmlVMEMetaObject::setVmeMethod
 // address: 0x1acb70

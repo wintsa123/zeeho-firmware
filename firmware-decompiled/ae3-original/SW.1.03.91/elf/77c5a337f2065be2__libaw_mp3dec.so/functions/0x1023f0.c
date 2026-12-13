@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xmp3_AwMidSideProc，不传入参数。
 // rea decompile_all
 // name: xmp3_AwMidSideProc
 // address: 0x1023f0

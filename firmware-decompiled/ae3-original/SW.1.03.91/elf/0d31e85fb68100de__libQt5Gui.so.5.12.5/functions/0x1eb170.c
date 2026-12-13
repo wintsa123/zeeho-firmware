@@ -1,3 +1,4 @@
+// 功能：将调用转交给 errorString，不传入参数。
 // rea decompile_all
 // name: QImageReader::errorString
 // address: 0x1eb170

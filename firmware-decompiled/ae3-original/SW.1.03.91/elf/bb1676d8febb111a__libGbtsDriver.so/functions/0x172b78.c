@@ -1,3 +1,4 @@
+// 功能：判断是否为 insmod_bybt。
 // rea decompile_all
 // name: is_insmod_bybt
 // address: 0x172b78

@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::IRpcRequestHandler>::shared_ptr<mmi::upgrade::UpgradeRpcRequestHandler,std::default_delete<mmi::upgrade::UpgradeRpcRequestHandler>,void>
 // address: 0x24d0dc

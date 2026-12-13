@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_certificate_get_ours、exception::exception 的调用。
 // rea decompile_all
 // name: gnutls::session::get_our_certificate
 // address: 0x109f14

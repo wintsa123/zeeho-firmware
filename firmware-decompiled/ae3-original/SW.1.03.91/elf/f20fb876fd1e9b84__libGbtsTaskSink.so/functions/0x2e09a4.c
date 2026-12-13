@@ -1,3 +1,4 @@
+// 功能：处理 AvPrim。
 // rea decompile_all
 // name: handleAvPrim
 // address: 0x2e09a4

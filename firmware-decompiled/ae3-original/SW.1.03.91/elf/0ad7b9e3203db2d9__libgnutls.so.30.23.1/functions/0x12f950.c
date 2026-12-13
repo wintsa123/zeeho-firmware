@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_arctwo_decrypt。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_arctwo_decrypt
 // address: 0x12f950

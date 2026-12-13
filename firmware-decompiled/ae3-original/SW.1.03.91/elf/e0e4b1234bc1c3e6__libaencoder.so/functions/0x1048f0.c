@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioPCMEncInit，不传入参数。
 // rea decompile_all
 // name: AudioPCMEncInit
 // address: 0x1048f0

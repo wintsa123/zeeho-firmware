@@ -1,3 +1,4 @@
+// 功能：调用 _CONF_get_section_values 并返回其结果。
 // rea decompile_all
 // name: _CONF_get_section_values
 // address: 0x191750

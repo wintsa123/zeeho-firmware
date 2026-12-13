@@ -1,3 +1,4 @@
+// 功能：CameraHardware：启动 Preview_h。
 // rea decompile_all
 // name: android::CameraHardware::startPreview_h
 // address: 0x13d604

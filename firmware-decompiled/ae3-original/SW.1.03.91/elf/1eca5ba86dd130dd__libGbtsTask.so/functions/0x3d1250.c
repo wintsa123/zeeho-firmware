@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScDbRead、CsrBtSdDecodeFriendlyName 的调用。
 // rea decompile_all
 // name: CsrBtScSdReadDeviceInfoCfmRnrUiS
 // address: 0x3d1250

@@ -1,3 +1,4 @@
+// 功能：处理 MessageReceived 事件。
 // rea decompile_all
 // name: onMessageReceived
 // address: 0x105318

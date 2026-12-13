@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButtonPrivate：设置 MovePoint。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::setMovePoint
 // address: 0x182b60

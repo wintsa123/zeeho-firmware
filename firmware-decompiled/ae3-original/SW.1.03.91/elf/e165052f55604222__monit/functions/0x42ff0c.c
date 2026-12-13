@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_parameter、Str_startsWith 的调用。
 // rea decompile_all
 // name: FUN_0042ff0c
 // address: 0x42ff0c

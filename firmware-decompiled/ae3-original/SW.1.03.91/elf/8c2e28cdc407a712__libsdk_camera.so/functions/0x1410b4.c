@@ -1,3 +1,4 @@
+// 功能：CameraHardware：读取 CurrentFaceFrame。
 // rea decompile_all
 // name: android::CameraHardware::getCurrentFaceFrame
 // address: 0x1410b4

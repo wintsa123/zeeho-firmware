@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderableNode。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::renderableNode
 // address: 0x213370

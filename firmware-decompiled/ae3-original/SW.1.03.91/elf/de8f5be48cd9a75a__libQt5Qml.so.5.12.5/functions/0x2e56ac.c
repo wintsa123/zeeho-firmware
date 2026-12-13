@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0020f97c 并返回其结果。
 // rea decompile_all
 // name: QQmlDataBlob::status
 // address: 0x2e56ac

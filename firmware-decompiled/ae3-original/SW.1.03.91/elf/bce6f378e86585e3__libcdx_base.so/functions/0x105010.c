@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、CdxAtomicSet 的调用。
 // rea decompile_all
 // name: PallocBlock
 // address: 0x105010

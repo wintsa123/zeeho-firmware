@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：设置 HorizontalCenterOffset。
 // rea decompile_all
 // name: QQuickAnchors::setHorizontalCenterOffset
 // address: 0x2139c0

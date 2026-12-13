@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idiagnl_msg_alloc，不传入参数。
 // rea decompile_all
 // name: idiagnl_msg_alloc
 // address: 0x1035d0

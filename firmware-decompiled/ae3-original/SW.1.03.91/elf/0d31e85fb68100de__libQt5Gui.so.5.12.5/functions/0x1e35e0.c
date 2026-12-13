@@ -1,3 +1,4 @@
+// 功能：构造 QWindow 对象。
 // rea decompile_all
 // name: QWindow::QWindow
 // address: 0x1e35e0

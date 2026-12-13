@@ -1,3 +1,4 @@
+// 功能：调用 EstimateDuration 并返回其结果。
 // rea decompile_all
 // name: EstimateDuration
 // address: 0x10eb20

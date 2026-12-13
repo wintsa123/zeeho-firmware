@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_alert_desc_string_long。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_alert_desc_string_long
 // address: 0x41c180

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x24) 的值。
 // rea decompile_all
 // name: QDir::filter
 // address: 0x250bf0

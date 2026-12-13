@@ -1,3 +1,4 @@
+// 功能：构造 QTextureFileReader 对象。
 // rea decompile_all
 // name: QTextureFileReader::QTextureFileReader
 // address: 0x393348

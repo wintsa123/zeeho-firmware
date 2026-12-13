@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：停止 ContinuousPicture。
 // rea decompile_all
 // name: android::CallbackNotifier::stopContinuousPicture
 // address: 0x14a4c4

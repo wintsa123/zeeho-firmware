@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_open，不传入参数。
 // rea decompile_all
 // name: libusb_open
 // address: 0x104590

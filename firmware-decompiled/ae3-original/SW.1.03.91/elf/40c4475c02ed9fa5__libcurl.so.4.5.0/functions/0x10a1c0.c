@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RAND_status。
 // rea decompile_all
 // name: <EXTERNAL>::RAND_status
 // address: 0x10a1c0

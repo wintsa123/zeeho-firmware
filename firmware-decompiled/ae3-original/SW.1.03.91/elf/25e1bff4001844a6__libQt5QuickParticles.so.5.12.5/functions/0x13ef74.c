@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickParticleGroupData::~QQuickParticleGroupData。
 // rea decompile_all
 // name: FUN_0013ef74
 // address: 0x13ef74

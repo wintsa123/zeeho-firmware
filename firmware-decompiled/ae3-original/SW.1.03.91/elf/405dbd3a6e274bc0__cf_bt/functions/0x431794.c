@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerService 日志“btManagerService::setPlayMode”。
 // rea decompile_all
 // name: FUN_00431794
 // address: 0x431794

@@ -1,3 +1,4 @@
+// 功能：析构 list 对象。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::Looper::Event,std::allocator<mmi::utils::Looper::Event>>::~list
 // address: 0x138390

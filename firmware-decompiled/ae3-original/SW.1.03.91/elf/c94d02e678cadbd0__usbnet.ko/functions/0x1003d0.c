@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、skb_queue_tail 的调用。
 // rea decompile_all
 // name: usbnet_skb_return
 // address: 0x1003d0

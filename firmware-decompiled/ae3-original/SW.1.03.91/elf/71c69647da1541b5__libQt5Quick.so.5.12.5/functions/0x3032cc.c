@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x2ac) >> 3 & 1 的值。
 // rea decompile_all
 // name: QQuickTextInput::autoScroll
 // address: 0x3032cc

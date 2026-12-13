@@ -1,3 +1,4 @@
+// 功能：发出 QQmlListModel 的 countChanged 信号。
 // rea decompile_all
 // name: QQmlListModel::countChanged
 // address: 0x33ed8c

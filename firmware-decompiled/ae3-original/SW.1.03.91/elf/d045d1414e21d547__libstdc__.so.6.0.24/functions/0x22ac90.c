@@ -1,3 +1,4 @@
+// 功能：构造 time_put_byname 对象。
 // rea decompile_all
 // name: std::time_put_byname<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::time_put_byname
 // address: 0x22ac90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 set_directory_hook 的调用。
 // rea decompile_all
 // name: FUN_00470ea0
 // address: 0x470ea0

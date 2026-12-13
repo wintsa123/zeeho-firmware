@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *in_x0 + 0x38 处的函数指针间接调用。
 // rea decompile_all
 // name: std::__cxx11::moneypunct<char,true>::negative_sign
 // address: 0x1f926c

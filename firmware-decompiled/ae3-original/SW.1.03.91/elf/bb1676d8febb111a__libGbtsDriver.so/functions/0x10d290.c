@@ -1,3 +1,4 @@
+// 功能：启动 auth_from_server。
 // rea decompile_all
 // name: start_auth_from_server
 // address: 0x10d290

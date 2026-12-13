@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 sVar1 == 7。
 // rea decompile_all
 // name: FUN_007c3878
 // address: 0x7c3878

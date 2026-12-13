@@ -1,3 +1,4 @@
+// 功能：Config：读取 File。
 // rea decompile_all
 // name: libconfig::Config::readFile
 // address: 0x10d9c4

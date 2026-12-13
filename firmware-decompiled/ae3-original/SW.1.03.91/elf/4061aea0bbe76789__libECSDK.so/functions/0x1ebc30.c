@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 StopPhoneNavigation。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendStopPhoneNavigation
 // address: 0x1ebc30

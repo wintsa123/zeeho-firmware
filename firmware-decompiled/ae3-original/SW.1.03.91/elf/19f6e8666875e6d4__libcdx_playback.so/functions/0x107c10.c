@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompSetCallback 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompSetCallback
 // address: 0x107c10

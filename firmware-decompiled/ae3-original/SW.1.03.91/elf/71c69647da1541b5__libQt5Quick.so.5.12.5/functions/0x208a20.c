@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportItems：创建 Component。
 // rea decompile_all
 // name: QQuickDesignerSupportItems::createComponent
 // address: 0x208a20

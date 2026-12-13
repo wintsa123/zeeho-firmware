@@ -1,3 +1,4 @@
+// 功能：QQuickTableView：设置 ReuseItems。
 // rea decompile_all
 // name: QQuickTableView::setReuseItems
 // address: 0x20d980

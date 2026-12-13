@@ -1,3 +1,4 @@
+// 功能：将调用转交给 all_empty。
 // rea decompile_all
 // name: asio::detail::buffer_sequence_adapter<asio::mutable_buffer,asio::mutable_buffer>::all_empty
 // address: 0x1e8870

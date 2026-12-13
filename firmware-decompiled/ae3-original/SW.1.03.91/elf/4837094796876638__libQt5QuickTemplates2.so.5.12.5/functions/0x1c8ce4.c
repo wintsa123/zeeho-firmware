@@ -1,3 +1,4 @@
+// 功能：QQuickStackView：设置 InitialItem。
 // rea decompile_all
 // name: QQuickStackView::setInitialItem
 // address: 0x1c8ce4

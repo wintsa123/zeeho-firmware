@@ -1,3 +1,4 @@
+// 功能：发出 QClipboard 的 dataChanged 信号。
 // rea decompile_all
 // name: QClipboard::dataChanged
 // address: 0x3d54b0

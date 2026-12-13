@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 probeStartCode、getNextChunkSize 的调用。
 // rea decompile_all
 // name: probeMpeg4SpecificData
 // address: 0x11446c

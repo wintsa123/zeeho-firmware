@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrUtf16StrLen，不传入参数。
 // rea decompile_all
 // name: CsrUtf16StrLen
 // address: 0x23b140

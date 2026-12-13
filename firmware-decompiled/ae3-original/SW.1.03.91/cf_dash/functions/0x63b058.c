@@ -1,3 +1,4 @@
+// 功能：调用 VehichleData::signalTotalDrivingTimeChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063b058
 // address: 0x63b058

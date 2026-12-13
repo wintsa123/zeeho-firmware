@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asn1_parser2array。
 // rea decompile_all
 // name: <EXTERNAL>::asn1_parser2array
 // address: 0x400e00

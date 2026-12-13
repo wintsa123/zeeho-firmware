@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 puVar4 + 1。
 // rea decompile_all
 // name: FUN_0044a734
 // address: 0x44a734

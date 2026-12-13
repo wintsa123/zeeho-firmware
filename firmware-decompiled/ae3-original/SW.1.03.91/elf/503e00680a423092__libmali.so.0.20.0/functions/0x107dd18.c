@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: __cxxabiv1::__foreign_exception::~__foreign_exception
 // address: 0x107dd18

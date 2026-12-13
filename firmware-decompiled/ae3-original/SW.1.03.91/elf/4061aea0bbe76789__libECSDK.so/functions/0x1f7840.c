@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：查询 GPS。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::queryGPS
 // address: 0x1f7840

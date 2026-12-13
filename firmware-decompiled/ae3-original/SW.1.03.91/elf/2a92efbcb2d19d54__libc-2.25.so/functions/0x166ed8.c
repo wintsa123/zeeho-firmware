@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wmempcpy、_IO_wdefault_xsputn 的调用。
 // rea decompile_all
 // name: _IO_wfile_xsputn
 // address: 0x166ed8

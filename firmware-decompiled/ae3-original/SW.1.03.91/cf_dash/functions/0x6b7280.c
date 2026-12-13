@@ -1,3 +1,4 @@
+// 功能：发出 EasyConnectData 的 isStartMirrorChanged 信号。
 // rea decompile_all
 // name: EasyConnectData::isStartMirrorChanged
 // address: 0x6b7280

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00267524。
 // rea decompile_all
 // name: QResource::data
 // address: 0x267b78

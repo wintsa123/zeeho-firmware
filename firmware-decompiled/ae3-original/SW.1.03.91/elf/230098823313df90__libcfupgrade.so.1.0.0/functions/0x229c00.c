@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::Value::clear。
 // rea decompile_all
 // name: <EXTERNAL>::Json::Value::clear
 // address: 0x229c00

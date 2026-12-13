@@ -1,3 +1,4 @@
+// 功能：将调用转交给 samplesChanged。
 // rea decompile_all
 // name: QQuickShaderEffectSource::samplesChanged
 // address: 0x2074c0

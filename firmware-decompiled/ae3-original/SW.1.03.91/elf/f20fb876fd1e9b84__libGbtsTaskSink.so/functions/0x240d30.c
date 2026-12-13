@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGetLanguageBaseAttributeIdElement，不传入参数。
 // rea decompile_all
 // name: CsrBtGetLanguageBaseAttributeIdElement
 // address: 0x240d30

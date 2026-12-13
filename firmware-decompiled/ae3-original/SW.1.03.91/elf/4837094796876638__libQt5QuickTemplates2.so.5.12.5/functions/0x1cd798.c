@@ -1,3 +1,4 @@
+// 功能：QQuickSwipe：设置 位置。
 // rea decompile_all
 // name: QQuickSwipe::setPosition
 // address: 0x1cd798

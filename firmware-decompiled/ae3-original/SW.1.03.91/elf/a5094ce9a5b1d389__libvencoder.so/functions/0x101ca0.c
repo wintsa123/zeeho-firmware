@@ -1,3 +1,4 @@
+// 功能：将调用转交给 VideoEncDestroy。
 // rea decompile_all
 // name: VideoEncDestroy
 // address: 0x101ca0

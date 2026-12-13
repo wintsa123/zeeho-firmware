@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::isEmpty、QImage::isNull 的调用。
 // rea decompile_all
 // name: FUN_00347738
 // address: 0x347738

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deviceRect。
 // rea decompile_all
 // name: QSGAbstractRenderer::deviceRect
 // address: 0x215ab0

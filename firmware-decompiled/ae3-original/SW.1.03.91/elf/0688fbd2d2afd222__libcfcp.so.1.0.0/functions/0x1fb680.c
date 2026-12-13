@@ -1,3 +1,4 @@
+// 功能：查找区间内第一个匹配指定值的元素。
 // rea decompile_all
 // name: std::find<__gnu_cxx::__normal_iterator<unsigned_int*,std::vector<unsigned_int,std::allocator<unsigned_int>>>,unsigned_int>
 // address: 0x1fb680

@@ -1,3 +1,4 @@
+// 功能：QOpenGLContext：设置 Screen。
 // rea decompile_all
 // name: QOpenGLContext::setScreen
 // address: 0x231aa0

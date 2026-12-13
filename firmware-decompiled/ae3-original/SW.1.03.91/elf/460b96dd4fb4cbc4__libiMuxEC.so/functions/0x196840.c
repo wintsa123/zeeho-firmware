@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKEY_get1_RSA 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_get1_RSA
 // address: 0x196840

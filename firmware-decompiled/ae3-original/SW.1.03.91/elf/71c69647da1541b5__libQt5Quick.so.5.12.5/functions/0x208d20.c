@@ -1,3 +1,4 @@
+// 功能：QQuickPathQuad：设置 RelativeControlX。
 // rea decompile_all
 // name: QQuickPathQuad::setRelativeControlX
 // address: 0x208d20

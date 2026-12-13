@@ -1,3 +1,4 @@
+// 功能：new_allocator：返回可容纳的最大元素数。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>>::max_size
 // address: 0x12c2c0

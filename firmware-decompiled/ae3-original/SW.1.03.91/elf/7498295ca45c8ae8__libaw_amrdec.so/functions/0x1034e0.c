@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRFfread，不传入参数。
 // rea decompile_all
 // name: AudioAMRFfread
 // address: 0x1034e0

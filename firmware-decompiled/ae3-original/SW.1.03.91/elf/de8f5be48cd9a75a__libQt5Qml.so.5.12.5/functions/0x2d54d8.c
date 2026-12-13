@@ -1,3 +1,4 @@
+// 功能：QQmlVME：启用 ComponentComplete。
 // rea decompile_all
 // name: QQmlVME::enableComponentComplete
 // address: 0x2d54d8

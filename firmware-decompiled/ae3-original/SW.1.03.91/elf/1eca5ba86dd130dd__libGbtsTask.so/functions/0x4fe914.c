@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilBllGetEntryPtrFromIndexEx、CsrBtUtilSdrGetAttributePointer 的调用。
 // rea decompile_all
 // name: CsrBtUtilSdrInsertAttributeDataAtAttributeUuid
 // address: 0x4fe914

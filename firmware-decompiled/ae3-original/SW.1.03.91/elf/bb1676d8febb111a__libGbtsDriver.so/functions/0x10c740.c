@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_mmc_device，不传入参数。
 // rea decompile_all
 // name: is_mmc_device
 // address: 0x10c740

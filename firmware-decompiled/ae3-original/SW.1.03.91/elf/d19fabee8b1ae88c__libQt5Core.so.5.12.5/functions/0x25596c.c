@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QDir::setSearchPaths。
 // rea decompile_all
 // name: FUN_0025596c
 // address: 0x25596c

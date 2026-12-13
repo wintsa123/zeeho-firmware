@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00106570，不传入参数。
 // rea decompile_all
 // name: __res_nquerydomain
 // address: 0x1066b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_config_check_hop、snd_config_get_string 的调用。
 // rea decompile_all
 // name: snd1_pcm_open_named_slave
 // address: 0x15a598

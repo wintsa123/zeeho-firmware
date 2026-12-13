@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_dl_setup_hash 的调用。
 // rea decompile_all
 // name: _dl_start_final
 // address: 0x101358

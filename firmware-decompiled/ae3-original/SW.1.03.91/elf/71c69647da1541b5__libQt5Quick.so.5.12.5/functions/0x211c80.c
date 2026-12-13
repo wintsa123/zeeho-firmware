@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLayout::previousCursorPosition。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLayout::previousCursorPosition
 // address: 0x211c80

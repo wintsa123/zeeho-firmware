@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ns_parserr。
 // rea decompile_all
 // name: <EXTERNAL>::ns_parserr
 // address: 0x406a20

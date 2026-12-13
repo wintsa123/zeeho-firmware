@@ -1,3 +1,4 @@
+// 功能：构造 QDashStroker 对象。
 // rea decompile_all
 // name: QDashStroker::QDashStroker
 // address: 0x1e1d60

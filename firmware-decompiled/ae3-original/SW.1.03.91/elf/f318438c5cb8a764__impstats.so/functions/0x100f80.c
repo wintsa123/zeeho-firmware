@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 submitMsg2。
 // rea decompile_all
 // name: <EXTERNAL>::submitMsg2
 // address: 0x100f80

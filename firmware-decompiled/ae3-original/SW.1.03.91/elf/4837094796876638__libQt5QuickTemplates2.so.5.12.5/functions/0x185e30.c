@@ -1,3 +1,4 @@
+// 功能：QQuickStackView：设置 PushEnter。
 // rea decompile_all
 // name: QQuickStackView::setPushEnter
 // address: 0x185e30

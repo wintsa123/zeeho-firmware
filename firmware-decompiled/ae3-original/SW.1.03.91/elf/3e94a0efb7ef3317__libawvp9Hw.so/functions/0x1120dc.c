@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MergeIndex、Vp9InvRecenterNonneg 的调用。
 // rea decompile_all
 // name: InvRemapProb
 // address: 0x1120dc

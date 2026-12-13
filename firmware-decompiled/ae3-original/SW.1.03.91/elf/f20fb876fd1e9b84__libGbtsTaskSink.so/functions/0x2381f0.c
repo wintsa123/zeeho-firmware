@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_map_set_notification_filter_success，不传入参数。
 // rea decompile_all
 // name: ap_send_map_set_notification_filter_success
 // address: 0x2381f0

@@ -1,3 +1,4 @@
+// 功能：调用 FbmFreePictureBuffer 并返回其结果。
 // rea decompile_all
 // name: FbmFreePictureBuffer
 // address: 0x1039d0

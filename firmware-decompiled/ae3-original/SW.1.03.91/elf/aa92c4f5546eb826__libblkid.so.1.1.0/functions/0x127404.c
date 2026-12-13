@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fflush、close 的调用。
 // rea decompile_all
 // name: FUN_00127404
 // address: 0x127404

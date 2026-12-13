@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::disconnect、QQmlComponent::isError 的调用。
 // rea decompile_all
 // name: QQuickView::continueExecute
 // address: 0x32df34

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Send_Set_AFH_Host_Channel_Classification，不传入参数。
 // rea decompile_all
 // name: Send_Set_AFH_Host_Channel_Classification
 // address: 0x244760

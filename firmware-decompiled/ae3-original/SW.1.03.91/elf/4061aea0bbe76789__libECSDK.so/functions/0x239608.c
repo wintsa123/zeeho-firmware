@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 LightningBindApp。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isLightningBindApp
 // address: 0x239608

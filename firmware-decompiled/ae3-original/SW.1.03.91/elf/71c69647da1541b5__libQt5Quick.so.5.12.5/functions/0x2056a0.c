@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchEvent::TouchPoint::setState。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchEvent::TouchPoint::setState
 // address: 0x2056a0

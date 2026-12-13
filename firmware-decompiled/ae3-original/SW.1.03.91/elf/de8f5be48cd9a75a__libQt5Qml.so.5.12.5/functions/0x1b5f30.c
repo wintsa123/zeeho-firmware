@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keyAt。
 // rea decompile_all
 // name: QV4::Heap::InternalClass::keyAt
 // address: 0x1b5f30

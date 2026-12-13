@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_num_bits、memmove 的调用。
 // rea decompile_all
 // name: DH_compute_key_padded
 // address: 0x233da8

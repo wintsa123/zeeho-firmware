@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DeconstructServiceName，不传入参数。
 // rea decompile_all
 // name: DeconstructServiceName
 // address: 0x1e66f0

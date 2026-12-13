@@ -1,3 +1,4 @@
+// 功能：检查是否具有 prefix。
 // rea decompile_all
 // name: has_prefix
 // address: 0x108de8

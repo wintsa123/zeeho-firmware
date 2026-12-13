@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_mgd_deauth 的调用。
 // rea decompile_all
 // name: FUN_00117f40
 // address: 0x117f40

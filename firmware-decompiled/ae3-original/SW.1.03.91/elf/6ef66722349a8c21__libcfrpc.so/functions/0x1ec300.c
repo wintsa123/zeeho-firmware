@@ -1,3 +1,4 @@
+// 功能：构造 executor_op 对象。
 // rea decompile_all
 // name: asio::detail::executor_op<asio::detail::executor_function,std::allocator<void>,asio::detail::scheduler_operation>::executor_op<asio::detail::executor_function>
 // address: 0x1ec300

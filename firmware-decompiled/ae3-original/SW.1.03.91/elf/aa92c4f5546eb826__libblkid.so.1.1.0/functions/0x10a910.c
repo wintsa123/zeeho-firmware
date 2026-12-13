@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 errx。
 // rea decompile_all
 // name: <EXTERNAL>::errx
 // address: 0x10a910

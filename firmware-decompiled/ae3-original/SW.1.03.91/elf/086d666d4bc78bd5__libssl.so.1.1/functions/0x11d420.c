@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SRP_create_verifier_BN。
 // rea decompile_all
 // name: <EXTERNAL>::SRP_create_verifier_BN
 // address: 0x11d420

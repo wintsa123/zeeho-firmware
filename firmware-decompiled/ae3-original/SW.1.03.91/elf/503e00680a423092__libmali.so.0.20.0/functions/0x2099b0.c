@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strtol_l。
 // rea decompile_all
 // name: <EXTERNAL>::strtol_l
 // address: 0x2099b0

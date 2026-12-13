@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyPrivate：读取 ValueProperty。
 // rea decompile_all
 // name: QQmlPropertyPrivate::readValueProperty
 // address: 0x1b6d80

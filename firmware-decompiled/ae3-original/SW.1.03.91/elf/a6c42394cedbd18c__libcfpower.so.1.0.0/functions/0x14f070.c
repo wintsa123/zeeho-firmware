@@ -1,3 +1,4 @@
+// 功能：析构 CFPromise 对象。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::power::sys_power_state_t>::~CFPromise
 // address: 0x14f070

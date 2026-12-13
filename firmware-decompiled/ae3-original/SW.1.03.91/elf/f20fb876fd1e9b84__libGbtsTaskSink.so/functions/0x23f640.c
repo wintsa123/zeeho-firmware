@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmIssueBccmdCloseSource，不传入参数。
 // rea decompile_all
 // name: CsrAmIssueBccmdCloseSource
 // address: 0x23f640

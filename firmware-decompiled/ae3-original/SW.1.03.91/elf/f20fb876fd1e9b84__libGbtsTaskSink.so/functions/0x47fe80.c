@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfStatusLowPowerInd 消息。
 // rea decompile_all
 // name: CsrBtHfStatusLowPowerIndSer
 // address: 0x47fe80

@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::imu::IMURpcListener,std::allocator<mmi::imu::IMURpcListener>,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr_inplace<std::weak_ptr<mmi::imu::IMUManager>&>
 // address: 0x12b2f0

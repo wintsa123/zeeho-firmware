@@ -1,3 +1,4 @@
+// 功能：初始化 Info。
 // rea decompile_all
 // name: initInfo
 // address: 0x102de4

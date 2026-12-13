@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 programming_error 的调用。
 // rea decompile_all
 // name: command_error
 // address: 0x4369f8

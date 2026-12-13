@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newString、QV4::ExecutionEngine::newErrorObject 的调用。
 // rea decompile_all
 // name: FUN_00397ebc
 // address: 0x397ebc

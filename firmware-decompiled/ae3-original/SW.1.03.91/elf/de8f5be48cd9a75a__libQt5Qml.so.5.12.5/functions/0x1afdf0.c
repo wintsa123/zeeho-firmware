@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEvent::registerEventType。
 // rea decompile_all
 // name: <EXTERNAL>::QEvent::registerEventType
 // address: 0x1afdf0

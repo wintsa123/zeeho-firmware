@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close、klogctl 的调用。
 // rea decompile_all
 // name: klogAfterRun
 // address: 0x102af0

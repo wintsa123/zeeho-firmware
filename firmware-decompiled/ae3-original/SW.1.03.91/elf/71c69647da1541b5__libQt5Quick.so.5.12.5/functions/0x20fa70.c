@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchEvent::TouchPoint::setScreenPos。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchEvent::TouchPoint::setScreenPos
 // address: 0x20fa70

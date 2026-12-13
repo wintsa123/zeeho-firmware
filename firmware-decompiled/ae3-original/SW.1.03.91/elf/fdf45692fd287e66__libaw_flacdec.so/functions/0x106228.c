@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioFLAC_bitreader_clear 的调用。
 // rea decompile_all
 // name: AudioFLAC_stream_decoder_flush
 // address: 0x106228

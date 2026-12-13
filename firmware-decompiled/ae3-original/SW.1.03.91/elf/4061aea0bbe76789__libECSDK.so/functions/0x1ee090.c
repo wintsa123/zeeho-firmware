@@ -1,3 +1,4 @@
+// 功能：将调用转交给 socket_local_client_connect，不传入参数。
 // rea decompile_all
 // name: socket_local_client_connect
 // address: 0x1ee090

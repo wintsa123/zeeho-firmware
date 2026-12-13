@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 accept、BIO_sock_should_retry 的调用。
 // rea decompile_all
 // name: BIO_accept_ex
 // address: 0x192048

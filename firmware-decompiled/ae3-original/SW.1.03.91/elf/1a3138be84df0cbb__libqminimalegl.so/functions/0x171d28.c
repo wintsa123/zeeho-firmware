@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _setjmp 的调用。
 // rea decompile_all
 // name: FUN_00171d28
 // address: 0x171d28

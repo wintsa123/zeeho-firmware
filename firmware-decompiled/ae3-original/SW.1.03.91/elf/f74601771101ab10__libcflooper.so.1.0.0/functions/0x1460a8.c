@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocate 的调用。
 // rea decompile_all
 // name: std::__cxx11::_List_base<mmi::utils::Looper::Event,std::allocator<mmi::utils::Looper::Event>>::_M_get_node
 // address: 0x1460a8

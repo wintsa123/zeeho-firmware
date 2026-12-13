@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanupCBNotifier。
 // rea decompile_all
 // name: android::CallbackNotifier::cleanupCBNotifier
 // address: 0x11e5f0

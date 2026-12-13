@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_route_guess_scope，不传入参数。
 // rea decompile_all
 // name: rtnl_route_guess_scope
 // address: 0x11ba60

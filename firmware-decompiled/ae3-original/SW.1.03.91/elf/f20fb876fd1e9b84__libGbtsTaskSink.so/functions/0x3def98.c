@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdGetServiceRecordHandleIndex、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtSdInsertServiceRecordHandle
 // address: 0x3def98

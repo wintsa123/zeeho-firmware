@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_on_swap。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<std::function<void(mmi::settings::DepartureShutdownSetting_const&)>>>::_S_on_swap
 // address: 0x192c60

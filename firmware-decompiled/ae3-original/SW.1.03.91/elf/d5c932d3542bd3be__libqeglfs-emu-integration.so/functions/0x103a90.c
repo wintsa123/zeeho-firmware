@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonValueRef::toObject。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonValueRef::toObject
 // address: 0x103a90

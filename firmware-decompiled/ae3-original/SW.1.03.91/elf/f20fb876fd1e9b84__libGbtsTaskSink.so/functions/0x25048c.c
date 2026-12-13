@@ -1,3 +1,4 @@
+// 功能：读取 baudrate。
 // rea decompile_all
 // name: read_baudrate
 // address: 0x25048c

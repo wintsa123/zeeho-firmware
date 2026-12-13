@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：设置 Header。
 // rea decompile_all
 // name: QQuickApplicationWindow::setHeader
 // address: 0x185440

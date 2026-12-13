@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_meth_set_create。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_meth_set_create
 // address: 0x419680

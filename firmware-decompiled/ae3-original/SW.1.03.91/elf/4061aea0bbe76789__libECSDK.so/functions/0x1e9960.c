@@ -1,3 +1,4 @@
+// 功能：将调用转交给 readx。
 // rea decompile_all
 // name: readx
 // address: 0x1e9960

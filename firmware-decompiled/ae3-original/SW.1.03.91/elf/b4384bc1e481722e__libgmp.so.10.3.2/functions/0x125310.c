@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_fft_next_size、__gmp_assert_fail 的调用。
 // rea decompile_all
 // name: __gmpn_mul_fft
 // address: 0x125310

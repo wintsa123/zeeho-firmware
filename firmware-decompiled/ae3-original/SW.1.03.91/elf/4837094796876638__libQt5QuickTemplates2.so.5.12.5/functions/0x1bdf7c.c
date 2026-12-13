@@ -1,3 +1,4 @@
+// 功能：构造 QQuickRangeSlider 对象。
 // rea decompile_all
 // name: QQuickRangeSlider::QQuickRangeSlider
 // address: 0x1bdf7c

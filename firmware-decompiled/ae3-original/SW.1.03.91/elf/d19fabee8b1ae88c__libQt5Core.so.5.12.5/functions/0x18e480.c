@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prepend。
 // rea decompile_all
 // name: QListData::prepend
 // address: 0x18e480

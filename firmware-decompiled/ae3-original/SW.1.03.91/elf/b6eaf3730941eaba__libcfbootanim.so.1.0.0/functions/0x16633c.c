@@ -1,3 +1,4 @@
+// 功能：访问元组或类似对象中的指定元素。
 // rea decompile_all
 // name: std::get<0ul,std::thread::_State*,std::default_delete<std::thread::_State>>
 // address: 0x16633c

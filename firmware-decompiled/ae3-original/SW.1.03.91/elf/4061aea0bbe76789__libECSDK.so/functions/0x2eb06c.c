@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_initialize_map 的调用。
 // rea decompile_all
 // name: FUN_002eb06c
 // address: 0x2eb06c

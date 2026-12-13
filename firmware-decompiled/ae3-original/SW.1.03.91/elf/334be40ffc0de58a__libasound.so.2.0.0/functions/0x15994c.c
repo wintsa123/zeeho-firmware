@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 != 0。
 // rea decompile_all
 // name: snd_pcm_subformat_name
 // address: 0x15994c

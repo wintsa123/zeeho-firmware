@@ -1,3 +1,4 @@
+// 功能：调用 av_mallocz 并返回其结果。
 // rea decompile_all
 // name: av_mallocz
 // address: 0x10edd0

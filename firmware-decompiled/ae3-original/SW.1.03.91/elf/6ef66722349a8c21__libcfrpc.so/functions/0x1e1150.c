@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::execution::detail::any_executor_base::query_fn_impl<void,asio::execution::context_as_t<asio::execution_context&>>
 // address: 0x1e1150

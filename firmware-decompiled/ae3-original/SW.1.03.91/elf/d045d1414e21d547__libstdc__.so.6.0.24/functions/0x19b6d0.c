@@ -1,3 +1,4 @@
+// 功能：string：在末尾追加内容。
 // rea decompile_all
 // name: std::__cxx11::string::append
 // address: 0x19b6d0

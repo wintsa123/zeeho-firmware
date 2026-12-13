@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_new_fd。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_new_fd
 // address: 0x41e280

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_value_one。
 // rea decompile_all
 // name: <EXTERNAL>::BN_value_one
 // address: 0x404cd0

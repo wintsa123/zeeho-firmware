@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_resize_terminal 的调用。
 // rea decompile_all
 // name: _rl_signal_handler
 // address: 0x12c4d8

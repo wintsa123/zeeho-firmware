@@ -1,3 +1,4 @@
+// 功能：调用 OtaData::updatePercentageChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_005bbe68
 // address: 0x5bbe68

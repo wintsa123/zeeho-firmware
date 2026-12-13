@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfSetCurrentConnIndexFromConnId，不传入参数。
 // rea decompile_all
 // name: CsrBtHfSetCurrentConnIndexFromConnId
 // address: 0x245220

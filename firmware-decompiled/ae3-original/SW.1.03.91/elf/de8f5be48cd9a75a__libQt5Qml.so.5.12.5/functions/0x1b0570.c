@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newSymbolObject。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newSymbolObject
 // address: 0x1b0570

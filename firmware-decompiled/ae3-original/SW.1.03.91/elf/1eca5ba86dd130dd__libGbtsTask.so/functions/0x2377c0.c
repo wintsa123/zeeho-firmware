@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattDbDeallocCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtGattDbDeallocCfmSend
 // address: 0x2377c0

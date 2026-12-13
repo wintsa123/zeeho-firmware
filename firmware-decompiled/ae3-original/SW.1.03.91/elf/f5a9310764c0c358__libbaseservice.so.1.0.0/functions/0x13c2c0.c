@@ -1,3 +1,4 @@
+// 功能：BaseService：发送 BootDoneMessage。
 // rea decompile_all
 // name: mmi::utils::BaseService::sendBootDoneMessage
 // address: 0x13c2c0

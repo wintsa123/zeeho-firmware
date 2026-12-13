@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 _DAT_0071f8e0 是否为空。
 // rea decompile_all
 // name: ap_on_bcsp_le_done
 // address: 0x26bd00

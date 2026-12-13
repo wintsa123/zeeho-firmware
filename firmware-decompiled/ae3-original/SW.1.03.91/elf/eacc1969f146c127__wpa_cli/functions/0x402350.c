@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 current_history。
 // rea decompile_all
 // name: <EXTERNAL>::current_history
 // address: 0x402350

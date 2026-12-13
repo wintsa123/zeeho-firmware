@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCget_bits1，不传入参数。
 // rea decompile_all
 // name: AudioATRCcheck_marker
 // address: 0x105e30

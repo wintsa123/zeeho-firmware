@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isInt64。
 // rea decompile_all
 // name: Json::Value::isInt64
 // address: 0x10fb50

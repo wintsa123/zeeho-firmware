@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Time2Frame，不传入参数。
 // rea decompile_all
 // name: Time2Frame
 // address: 0x1024d0

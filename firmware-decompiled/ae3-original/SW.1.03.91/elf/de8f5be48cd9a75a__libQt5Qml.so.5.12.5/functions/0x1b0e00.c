@@ -1,3 +1,4 @@
+// 功能：JSUnitGenerator：注册 Constant。
 // rea decompile_all
 // name: QV4::Compiler::JSUnitGenerator::registerConstant
 // address: 0x1b0e00

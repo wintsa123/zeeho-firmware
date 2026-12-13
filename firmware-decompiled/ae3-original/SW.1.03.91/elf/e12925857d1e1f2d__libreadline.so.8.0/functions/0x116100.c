@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_restart_output，不传入参数。
 // rea decompile_all
 // name: rl_restart_output
 // address: 0x116100

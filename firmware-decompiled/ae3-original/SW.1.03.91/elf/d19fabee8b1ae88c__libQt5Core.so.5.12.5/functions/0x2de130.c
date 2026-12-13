@@ -1,3 +1,4 @@
+// 功能：QMetaEnumBuilder：移除 Key。
 // rea decompile_all
 // name: QMetaEnumBuilder::removeKey
 // address: 0x2de130

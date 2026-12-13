@@ -1,3 +1,4 @@
+// 功能：将调用转交给 licenseSiteHttpPost。
 // rea decompile_all
 // name: CarbitECSDK::xHttp::licenseSiteHttpPost
 // address: 0x1e5290

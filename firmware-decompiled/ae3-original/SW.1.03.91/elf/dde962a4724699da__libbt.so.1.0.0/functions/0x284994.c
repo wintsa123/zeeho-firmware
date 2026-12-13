@@ -1,3 +1,4 @@
+// 功能：析构 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::bt::IClassicBtManager>::~weak_ptr
 // address: 0x284994

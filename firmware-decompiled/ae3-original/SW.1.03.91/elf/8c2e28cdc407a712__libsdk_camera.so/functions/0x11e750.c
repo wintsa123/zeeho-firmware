@@ -1,3 +1,4 @@
+// 功能：调用 strictly_order_type 并返回其结果。
 // rea decompile_all
 // name: android::strictly_order_type
 // address: 0x11e750

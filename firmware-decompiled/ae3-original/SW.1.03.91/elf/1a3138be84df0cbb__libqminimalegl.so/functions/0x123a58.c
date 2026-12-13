@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00123a0c。
 // rea decompile_all
 // name: FT_Get_Renderer
 // address: 0x123a58

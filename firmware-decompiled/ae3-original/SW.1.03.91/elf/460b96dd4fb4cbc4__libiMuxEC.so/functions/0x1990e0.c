@@ -1,3 +1,4 @@
+// 功能：调用 PKCS12_item_i2d_encrypt 并返回其结果。
 // rea decompile_all
 // name: PKCS12_item_i2d_encrypt
 // address: 0x1990e0

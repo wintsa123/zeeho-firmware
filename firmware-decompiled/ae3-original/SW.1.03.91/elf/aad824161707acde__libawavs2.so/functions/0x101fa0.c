@@ -1,3 +1,4 @@
+// 功能：调用 Avs2ParseInterPicHeader 并返回其结果。
 // rea decompile_all
 // name: Avs2ParseInterPicHeader
 // address: 0x101fa0

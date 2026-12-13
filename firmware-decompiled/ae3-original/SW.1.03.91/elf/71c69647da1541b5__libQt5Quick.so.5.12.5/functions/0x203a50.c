@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：设置 RightMargin。
 // rea decompile_all
 // name: QQuickAnchors::setRightMargin
 // address: 0x203a50

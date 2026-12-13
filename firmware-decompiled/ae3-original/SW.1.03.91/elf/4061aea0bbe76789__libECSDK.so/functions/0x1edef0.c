@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSPlatformMemCopy，不传入参数。
 // rea decompile_all
 // name: mDNSPlatformMemCopy
 // address: 0x1edef0

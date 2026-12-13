@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickImplicitSizeItem::QQuickImplicitSizeItem。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickImplicitSizeItem::QQuickImplicitSizeItem
 // address: 0x1181e0

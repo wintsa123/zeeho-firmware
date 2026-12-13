@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmScDmEncryptionReq，不传入参数。
 // rea decompile_all
 // name: CsrBtCmScDmEncryptionReq
 // address: 0x23f0f0

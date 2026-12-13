@@ -1,3 +1,4 @@
+// 功能：读取 job_by_pid。
 // rea decompile_all
 // name: get_job_by_pid
 // address: 0x43a654

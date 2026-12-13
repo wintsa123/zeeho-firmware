@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enterChanged。
 // rea decompile_all
 // name: QQuickPopup::enterChanged
 // address: 0x183530

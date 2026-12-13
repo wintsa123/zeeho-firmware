@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 libusb_submit_transfer。
 // rea decompile_all
 // name: FUN_00108088
 // address: 0x108088

@@ -1,3 +1,4 @@
+// 功能：发出 BtConnectPage 的 indexChanged 信号。
 // rea decompile_all
 // name: BtConnectPage::indexChanged
 // address: 0x6ccfb0

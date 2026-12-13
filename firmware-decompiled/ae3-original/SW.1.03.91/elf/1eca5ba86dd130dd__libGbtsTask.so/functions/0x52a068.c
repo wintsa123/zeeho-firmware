@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTmBluecoreActivateTransportInd 消息。
 // rea decompile_all
 // name: CsrTmBluecoreActivateTransportIndSer
 // address: 0x52a068

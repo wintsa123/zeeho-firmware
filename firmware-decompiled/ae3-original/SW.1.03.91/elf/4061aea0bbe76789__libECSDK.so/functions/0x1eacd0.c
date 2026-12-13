@@ -1,3 +1,4 @@
+// 功能：ECTimerManager：添加 Timer。
 // rea decompile_all
 // name: CarbitECSDK::ECTimerManager::addTimer
 // address: 0x1eacd0

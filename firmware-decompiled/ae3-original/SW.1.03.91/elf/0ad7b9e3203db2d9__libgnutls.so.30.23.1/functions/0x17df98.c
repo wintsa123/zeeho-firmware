@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_compression_get_id。
 // rea decompile_all
 // name: FUN_0017df98
 // address: 0x17df98

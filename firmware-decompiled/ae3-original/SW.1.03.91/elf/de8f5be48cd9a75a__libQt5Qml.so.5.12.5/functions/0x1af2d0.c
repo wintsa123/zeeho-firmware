@@ -1,3 +1,4 @@
+// 功能：将调用转交给 countChanged。
 // rea decompile_all
 // name: QQmlListModel::countChanged
 // address: 0x1af2d0

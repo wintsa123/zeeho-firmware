@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MjpegTransformPlanner422To420。
 // rea decompile_all
 // name: MjpegTransformPlanner422To420
 // address: 0x101350

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdcMessageQueuePostMessage。
 // rea decompile_all
 // name: <EXTERNAL>::CdcMessageQueuePostMessage
 // address: 0x1039c0

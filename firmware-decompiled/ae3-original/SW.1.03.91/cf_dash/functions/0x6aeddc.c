@@ -1,3 +1,4 @@
+// 功能：调用 PasswordPage::passPowerOffTimeChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006aeddc
 // address: 0x6aeddc

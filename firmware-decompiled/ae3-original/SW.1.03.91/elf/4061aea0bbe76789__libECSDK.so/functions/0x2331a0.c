@@ -1,3 +1,4 @@
+// 功能：PXCService：检查 CMD。
 // rea decompile_all
 // name: CarbitECSDK::PXCService::checkCMD
 // address: 0x2331a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 localRestart。
 // rea decompile_all
 // name: QUnifiedTimer::localRestart
 // address: 0x186f10

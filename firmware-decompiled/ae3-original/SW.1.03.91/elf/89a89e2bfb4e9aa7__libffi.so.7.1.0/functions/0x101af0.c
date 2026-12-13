@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ffi_java_ptrarray_to_raw，不传入参数。
 // rea decompile_all
 // name: ffi_java_ptrarray_to_raw
 // address: 0x101af0

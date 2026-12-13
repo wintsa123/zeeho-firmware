@@ -1,3 +1,4 @@
+// 功能：返回表达式 (byte)*param_1 < (byte)*param_2 的值。
 // rea decompile_all
 // name: __gnu_cxx::char_traits<char>::lt
 // address: 0x1f3268

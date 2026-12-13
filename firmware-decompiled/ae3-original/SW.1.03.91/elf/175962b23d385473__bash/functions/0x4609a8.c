@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcreplace、strlist_create 的调用。
 // rea decompile_all
 // name: filter_stringlist
 // address: 0x4609a8

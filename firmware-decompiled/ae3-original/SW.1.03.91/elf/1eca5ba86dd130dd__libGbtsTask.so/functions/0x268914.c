@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 _DAT_0071f7e0 是否为空。
 // rea decompile_all
 // name: ap_is_dut_mode
 // address: 0x268914

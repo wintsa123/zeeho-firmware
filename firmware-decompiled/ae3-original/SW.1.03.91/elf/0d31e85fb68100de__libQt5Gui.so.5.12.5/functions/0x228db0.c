@@ -1,3 +1,4 @@
+// 功能：QStyleHints：设置 FocusOnTouchRelease。
 // rea decompile_all
 // name: QStyleHints::setFocusOnTouchRelease
 // address: 0x228db0

@@ -1,3 +1,4 @@
+// 功能：QBackingStore：设置 StaticContents。
 // rea decompile_all
 // name: QBackingStore::setStaticContents
 // address: 0x2e414c

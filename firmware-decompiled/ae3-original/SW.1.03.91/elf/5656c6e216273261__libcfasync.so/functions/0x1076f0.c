@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::FutureHolder>::construct<mmi::utils::FutureHolder>
 // address: 0x1076f0

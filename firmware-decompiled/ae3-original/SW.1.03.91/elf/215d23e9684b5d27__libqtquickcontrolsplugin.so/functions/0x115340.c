@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLibrary::isLibrary。
 // rea decompile_all
 // name: <EXTERNAL>::QLibrary::isLibrary
 // address: 0x115340

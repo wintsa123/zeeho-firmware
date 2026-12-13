@@ -1,3 +1,4 @@
+// 功能：QStaticText：设置 文本。
 // rea decompile_all
 // name: QStaticText::setText
 // address: 0x2ca57c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_ecc_curve_get_size、_gnutls_mac_to_entry 的调用。
 // rea decompile_all
 // name: FUN_00169ab8
 // address: 0x169ab8

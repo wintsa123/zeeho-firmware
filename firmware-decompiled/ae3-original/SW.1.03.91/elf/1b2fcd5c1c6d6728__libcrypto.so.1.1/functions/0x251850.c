@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RSA_get_multi_prime_extra_count、OPENSSL_sk_value 的调用。
 // rea decompile_all
 // name: RSA_get0_multi_prime_factors
 // address: 0x251850

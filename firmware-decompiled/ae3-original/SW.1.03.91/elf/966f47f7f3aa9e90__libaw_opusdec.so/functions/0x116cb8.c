@@ -1,3 +1,4 @@
+// 功能：读取 right_channel。
 // rea decompile_all
 // name: get_right_channel
 // address: 0x116cb8

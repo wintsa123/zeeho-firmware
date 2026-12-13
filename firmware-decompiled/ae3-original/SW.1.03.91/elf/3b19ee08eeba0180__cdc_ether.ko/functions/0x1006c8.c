@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、test_and_clear_bit 的调用。
 // rea decompile_all
 // name: FUN_001006c8
 // address: 0x1006c8

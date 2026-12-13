@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 freopen64。
 // rea decompile_all
 // name: <EXTERNAL>::freopen64
 // address: 0x402760

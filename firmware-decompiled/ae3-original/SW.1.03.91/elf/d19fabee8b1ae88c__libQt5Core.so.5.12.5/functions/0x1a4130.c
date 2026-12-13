@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QObjectPrivate::setThreadData_helper。
 // rea decompile_all
 // name: FUN_001a4130
 // address: 0x1a4130

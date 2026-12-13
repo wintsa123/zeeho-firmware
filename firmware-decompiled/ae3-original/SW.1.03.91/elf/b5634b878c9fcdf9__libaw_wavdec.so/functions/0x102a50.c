@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVshow_bits，不传入参数。
 // rea decompile_all
 // name: AudioWAVshow_bits
 // address: 0x102a50

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::_Rb_tree_insert_and_rebalance。
 // rea decompile_all
 // name: <EXTERNAL>::std::_Rb_tree_insert_and_rebalance
 // address: 0x22f390

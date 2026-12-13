@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppConnectInd 消息。
 // rea decompile_all
 // name: CsrBtSppConnectIndSer
 // address: 0x4adf58

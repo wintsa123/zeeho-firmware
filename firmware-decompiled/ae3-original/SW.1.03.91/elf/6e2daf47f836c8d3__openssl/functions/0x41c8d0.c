@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 UI_construct_prompt。
 // rea decompile_all
 // name: <EXTERNAL>::UI_construct_prompt
 // address: 0x41c8d0

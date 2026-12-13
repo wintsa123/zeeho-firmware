@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_f_nbio_test。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_f_nbio_test
 // address: 0x41aa30

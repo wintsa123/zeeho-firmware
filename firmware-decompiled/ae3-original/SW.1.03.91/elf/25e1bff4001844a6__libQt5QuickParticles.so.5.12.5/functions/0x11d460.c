@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finishRegisteringParticleEmitter。
 // rea decompile_all
 // name: QQuickParticleSystem::finishRegisteringParticleEmitter
 // address: 0x11d460

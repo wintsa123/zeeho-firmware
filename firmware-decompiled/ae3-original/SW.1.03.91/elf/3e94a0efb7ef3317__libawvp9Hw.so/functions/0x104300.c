@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9HwInitDecode。
 // rea decompile_all
 // name: Vp9HwInitDecode
 // address: 0x104300

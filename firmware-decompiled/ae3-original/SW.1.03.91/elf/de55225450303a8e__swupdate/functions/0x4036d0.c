@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 readdir64。
 // rea decompile_all
 // name: <EXTERNAL>::readdir64
 // address: 0x4036d0

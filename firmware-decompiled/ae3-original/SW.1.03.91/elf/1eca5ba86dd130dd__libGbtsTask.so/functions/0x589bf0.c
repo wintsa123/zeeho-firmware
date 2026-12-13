@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtGattAppInstFindAttrHandle
 // address: 0x589bf0

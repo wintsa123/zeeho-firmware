@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 werase、_nc_Set_Current_Field 的调用。
 // rea decompile_all
 // name: _nc_Set_Form_Page
 // address: 0x1081bc

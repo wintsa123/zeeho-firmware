@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、strncmp 的调用。
 // rea decompile_all
 // name: rl_yank_pop
 // address: 0x12cf4c

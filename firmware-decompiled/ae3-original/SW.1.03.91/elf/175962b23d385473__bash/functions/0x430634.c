@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hash_flush 的调用。
 // rea decompile_all
 // name: sv_path
 // address: 0x430634

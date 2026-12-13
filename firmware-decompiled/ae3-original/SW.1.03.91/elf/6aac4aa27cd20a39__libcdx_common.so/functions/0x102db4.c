@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IniParserInit、iniparser_getboolean 的调用。
 // rea decompile_all
 // name: IniParserGetBoolean
 // address: 0x102db4

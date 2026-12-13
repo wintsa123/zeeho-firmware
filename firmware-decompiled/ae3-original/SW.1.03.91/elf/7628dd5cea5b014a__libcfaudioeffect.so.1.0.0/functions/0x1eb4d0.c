@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mpg123_new、mpg123_format_none 的调用。
 // rea decompile_all
 // name: mmi::audio::Mp3Decoder::decode
 // address: 0x1eb4d0

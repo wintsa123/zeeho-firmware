@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_New_Face，不传入参数。
 // rea decompile_all
 // name: FT_New_Face
 // address: 0x126910

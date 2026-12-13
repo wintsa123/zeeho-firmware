@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformPixmap 对象。
 // rea decompile_all
 // name: QPlatformPixmap::~QPlatformPixmap
 // address: 0x1e11d0

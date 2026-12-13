@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<mmi::four_g::BasicSimDateInfo>::_M_construct<mmi::four_g::BasicSimDateInfo>
 // address: 0x18fbe0

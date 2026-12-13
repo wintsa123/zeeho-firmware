@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtPasSetValCmdSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtPasSetValCmdSend
 // address: 0x239f60

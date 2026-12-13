@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBasicTimer::stop。
 // rea decompile_all
 // name: <EXTERNAL>::QBasicTimer::stop
 // address: 0x1e3330

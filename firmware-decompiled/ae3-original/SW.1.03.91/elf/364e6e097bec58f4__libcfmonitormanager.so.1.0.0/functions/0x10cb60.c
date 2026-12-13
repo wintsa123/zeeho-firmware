@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: std::unique_ptr<SocketClient,std::default_delete<SocketClient>>::release
 // address: 0x10cb60

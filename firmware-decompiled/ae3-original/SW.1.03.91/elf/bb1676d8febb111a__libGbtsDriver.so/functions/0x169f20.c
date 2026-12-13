@@ -1,3 +1,4 @@
+// 功能：更新 goodocom_auth_by_param。
 // rea decompile_all
 // name: update_goodocom_auth_by_param
 // address: 0x169f20

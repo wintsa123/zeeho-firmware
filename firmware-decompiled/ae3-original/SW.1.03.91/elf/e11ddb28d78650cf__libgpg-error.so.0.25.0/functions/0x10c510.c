@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001077ac。
 // rea decompile_all
 // name: gpgrt_fdopen_nc
 // address: 0x10c510

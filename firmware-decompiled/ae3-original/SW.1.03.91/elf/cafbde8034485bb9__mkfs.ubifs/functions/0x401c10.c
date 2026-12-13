@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 dirfd。
 // rea decompile_all
 // name: <EXTERNAL>::dirfd
 // address: 0x401c10

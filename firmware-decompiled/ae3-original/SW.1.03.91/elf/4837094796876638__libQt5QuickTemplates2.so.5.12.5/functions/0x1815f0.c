@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pushEnter。
 // rea decompile_all
 // name: QQuickStackView::pushEnter
 // address: 0x1815f0

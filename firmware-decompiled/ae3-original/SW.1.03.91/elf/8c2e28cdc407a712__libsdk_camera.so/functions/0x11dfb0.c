@@ -1,3 +1,4 @@
+// 功能：调用 connectDevice 并返回其结果。
 // rea decompile_all
 // name: android::V4L2CameraDevice::connectDevice
 // address: 0x11dfb0

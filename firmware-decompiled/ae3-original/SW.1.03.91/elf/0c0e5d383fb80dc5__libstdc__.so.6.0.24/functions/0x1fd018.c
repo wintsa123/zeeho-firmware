@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sentry::sentry、wios::clear 的调用。
 // rea decompile_all
 // name: std::wistream::sync
 // address: 0x1fd018

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 biari_init_context，不传入参数。
 // rea decompile_all
 // name: biari_init_context
 // address: 0x1057b0

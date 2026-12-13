@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pqueue_pop、dtls1_hm_fragment_free 的调用。
 // rea decompile_all
 // name: FUN_00218bac
 // address: 0x218bac

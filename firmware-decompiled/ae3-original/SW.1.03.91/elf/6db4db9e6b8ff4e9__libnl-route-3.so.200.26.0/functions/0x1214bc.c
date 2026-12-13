@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_ematch_lookup_ops、rtnl_ematch_set_ops 的调用。
 // rea decompile_all
 // name: rtnl_ematch_set_kind
 // address: 0x1214bc

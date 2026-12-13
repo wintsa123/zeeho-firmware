@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda、pthread_once 的调用。
 // rea decompile_all
 // name: FUN_005f3470
 // address: 0x5f3470

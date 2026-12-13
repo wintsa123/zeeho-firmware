@@ -1,3 +1,4 @@
+// 功能：atomic：执行赋值操作。
 // rea decompile_all
 // name: std::atomic<mmi::cp::PowerState>::operator=
 // address: 0x1de6c0

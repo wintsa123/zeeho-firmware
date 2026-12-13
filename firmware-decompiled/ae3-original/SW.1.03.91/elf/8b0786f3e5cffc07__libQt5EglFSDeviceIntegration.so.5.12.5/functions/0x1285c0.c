@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSurfaceFormat::setRenderableType。
 // rea decompile_all
 // name: <EXTERNAL>::QSurfaceFormat::setRenderableType
 // address: 0x1285c0

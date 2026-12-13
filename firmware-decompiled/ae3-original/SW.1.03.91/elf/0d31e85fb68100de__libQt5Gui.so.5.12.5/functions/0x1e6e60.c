@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixelSize。
 // rea decompile_all
 // name: QFont::pixelSize
 // address: 0x1e6e60

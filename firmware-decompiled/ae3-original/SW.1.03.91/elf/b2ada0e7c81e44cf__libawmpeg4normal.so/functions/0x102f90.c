@@ -1,3 +1,4 @@
+// 功能：调用 Mp4GetGopHdr 并返回其结果。
 // rea decompile_all
 // name: Mp4GetGopHdr
 // address: 0x102f90

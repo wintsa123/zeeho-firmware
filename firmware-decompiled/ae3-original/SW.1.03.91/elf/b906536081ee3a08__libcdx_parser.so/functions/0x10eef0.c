@@ -1,3 +1,4 @@
+// 功能：调用 SetFileParserAudioInfo 并返回其结果。
 // rea decompile_all
 // name: SetFileParserAudioInfo
 // address: 0x10eef0

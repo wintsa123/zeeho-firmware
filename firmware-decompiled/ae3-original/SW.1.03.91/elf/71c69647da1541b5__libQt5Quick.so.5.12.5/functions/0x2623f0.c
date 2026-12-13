@@ -1,3 +1,4 @@
+// 功能：调用 QSGAbstractRenderer::sceneGraphChanged 处理状态变化。
 // rea decompile_all
 // name: QSGRenderer::nodeChanged
 // address: 0x2623f0

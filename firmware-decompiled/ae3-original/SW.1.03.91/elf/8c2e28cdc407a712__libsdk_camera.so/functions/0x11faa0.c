@@ -1,3 +1,4 @@
+// 功能：CameraParameters：设置 PreviewFrameRate。
 // rea decompile_all
 // name: android::CameraParameters::setPreviewFrameRate
 // address: 0x11faa0

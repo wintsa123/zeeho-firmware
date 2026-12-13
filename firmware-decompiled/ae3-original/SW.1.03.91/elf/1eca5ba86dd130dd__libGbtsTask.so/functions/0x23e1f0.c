@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_inquiry_cancel，不传入参数。
 // rea decompile_all
 // name: dm_hci_inquiry_cancel
 // address: 0x23e1f0

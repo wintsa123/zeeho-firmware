@@ -1,3 +1,4 @@
+// 功能：析构 exception 对象。
 // rea decompile_all
 // name: nlohmann::detail::exception::~exception
 // address: 0x1c8728

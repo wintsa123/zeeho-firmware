@@ -1,3 +1,4 @@
+// 功能：析构 Config 对象。
 // rea decompile_all
 // name: libconfig::Config::~Config
 // address: 0x108d30

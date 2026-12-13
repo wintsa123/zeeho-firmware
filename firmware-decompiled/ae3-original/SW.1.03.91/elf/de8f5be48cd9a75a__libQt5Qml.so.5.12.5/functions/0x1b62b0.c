@@ -1,3 +1,4 @@
+// 功能：将调用转交给 absoluteFilePath。
 // rea decompile_all
 // name: QQmlTypeLoader::absoluteFilePath
 // address: 0x1b62b0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapePath 的 miterLimitChanged 信号。
 // rea decompile_all
 // name: QQuickShapePath::miterLimitChanged
 // address: 0x11278c

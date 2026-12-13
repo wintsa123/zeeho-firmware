@@ -1,3 +1,4 @@
+// 功能：保存 MmiVersiontoStorage。
 // rea decompile_all
 // name: saveMmiVersiontoStorage
 // address: 0x108b0c

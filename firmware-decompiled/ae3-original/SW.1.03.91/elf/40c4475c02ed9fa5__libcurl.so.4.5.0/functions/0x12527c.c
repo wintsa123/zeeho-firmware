@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 curl_multi_add_handle。
 // rea decompile_all
 // name: FUN_0012527c
 // address: 0x12527c

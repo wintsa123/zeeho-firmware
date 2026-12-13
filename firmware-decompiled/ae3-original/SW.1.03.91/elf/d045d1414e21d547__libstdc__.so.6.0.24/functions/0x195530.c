@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::istream::_M_extract<unsigned_int>
 // address: 0x195530

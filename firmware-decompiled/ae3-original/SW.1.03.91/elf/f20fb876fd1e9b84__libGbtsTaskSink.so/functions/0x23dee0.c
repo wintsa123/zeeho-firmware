@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_portneg_rsp，不传入参数。
 // rea decompile_all
 // name: rfc_portneg_rsp
 // address: 0x23dee0

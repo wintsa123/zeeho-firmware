@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：判断是否为 Interactive。
 // rea decompile_all
 // name: QQuickPathView::isInteractive
 // address: 0x36ab88

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rsCStrSzStrMatchRegex，不传入参数。
 // rea decompile_all
 // name: rsCStrSzStrMatchRegex
 // address: 0x114c40

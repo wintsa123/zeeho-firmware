@@ -1,3 +1,4 @@
+// 功能：发出 QSGRenderContext 的 invalidated 信号。
 // rea decompile_all
 // name: QSGRenderContext::invalidated
 // address: 0x278880

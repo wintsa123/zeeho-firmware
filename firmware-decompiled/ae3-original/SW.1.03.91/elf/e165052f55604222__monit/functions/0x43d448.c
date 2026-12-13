@@ -1,3 +1,4 @@
+// 功能：检查 postfix_policy。
 // rea decompile_all
 // name: check_postfix_policy
 // address: 0x43d448

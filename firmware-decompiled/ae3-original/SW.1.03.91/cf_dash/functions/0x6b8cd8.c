@@ -1,3 +1,4 @@
+// 功能：发出 Ate 的 screenColorChanged 信号。
 // rea decompile_all
 // name: Ate::screenColorChanged
 // address: 0x6b8cd8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::setOpacity。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::setOpacity
 // address: 0x213e40

@@ -1,3 +1,4 @@
+// 功能：调用 X509_policy_tree_get0_user_policies 并返回其结果。
 // rea decompile_all
 // name: X509_policy_tree_get0_user_policies
 // address: 0x190420

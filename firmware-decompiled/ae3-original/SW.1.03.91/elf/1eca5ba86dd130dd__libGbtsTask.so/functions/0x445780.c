@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmExtSyncConnectInd 消息。
 // rea decompile_all
 // name: CsrBtCmExtSyncConnectIndSer
 // address: 0x445780

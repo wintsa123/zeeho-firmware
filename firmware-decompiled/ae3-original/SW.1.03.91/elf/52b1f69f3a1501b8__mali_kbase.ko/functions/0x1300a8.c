@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、free_irq 的调用。
 // rea decompile_all
 // name: kbase_release_interrupts
 // address: 0x1300a8

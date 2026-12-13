@@ -1,3 +1,4 @@
+// 功能：将调用转交给 skipWhiteSpace。
 // rea decompile_all
 // name: QTextStream::skipWhiteSpace
 // address: 0x1890f0

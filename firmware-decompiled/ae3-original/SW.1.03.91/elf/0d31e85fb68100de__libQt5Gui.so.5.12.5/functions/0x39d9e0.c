@@ -1,3 +1,4 @@
+// 功能：QOpenGLFramebufferObject：判断是否为 Valid。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::isValid
 // address: 0x39d9e0

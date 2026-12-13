@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFFuture<mmi::bt::PlaybackState>,std::allocator<mmi::utils::CFFuture<mmi::bt::PlaybackState>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::bt::PlaybackState>>&>
 // address: 0x245ebc

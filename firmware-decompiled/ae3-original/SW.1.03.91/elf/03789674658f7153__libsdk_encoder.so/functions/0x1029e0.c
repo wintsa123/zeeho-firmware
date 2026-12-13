@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 H265Gop。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initH265Gop
 // address: 0x1029e0

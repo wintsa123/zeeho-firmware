@@ -1,3 +1,4 @@
+// 功能：构造 ChannelReadHandler 对象。
 // rea decompile_all
 // name: mmi::cp::ChannelReadHandler::ChannelReadHandler
 // address: 0x1e9e10

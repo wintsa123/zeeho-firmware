@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mvcur_sp。
 // rea decompile_all
 // name: mvcur
 // address: 0x11b55c

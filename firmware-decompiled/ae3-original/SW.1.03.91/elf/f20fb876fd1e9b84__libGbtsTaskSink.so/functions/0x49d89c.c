@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapsGetInstanceIdsCfm 消息。
 // rea decompile_all
 // name: CsrBtMapsGetInstanceIdsCfmSer
 // address: 0x49d89c

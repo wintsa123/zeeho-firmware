@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocumentFragment::QTextDocumentFragment。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocumentFragment::QTextDocumentFragment
 // address: 0x208b30

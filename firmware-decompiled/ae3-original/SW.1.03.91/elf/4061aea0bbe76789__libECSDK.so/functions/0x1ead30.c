@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 RequestAppStopService。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendRequestAppStopService
 // address: 0x1ead30

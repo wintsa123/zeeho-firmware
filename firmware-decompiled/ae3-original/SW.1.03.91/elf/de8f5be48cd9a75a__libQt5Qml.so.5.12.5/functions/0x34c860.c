@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtQml::qmlContext 的调用。
 // rea decompile_all
 // name: QQmlDelegateModel::classBegin
 // address: 0x34c860

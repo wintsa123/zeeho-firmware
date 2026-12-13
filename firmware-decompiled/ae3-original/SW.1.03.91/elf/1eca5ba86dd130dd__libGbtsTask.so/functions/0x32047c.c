@@ -1,3 +1,4 @@
+// 功能：处理 HfgPrim。
 // rea decompile_all
 // name: handleHfgPrim
 // address: 0x32047c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BitrateIndex，不传入参数。
 // rea decompile_all
 // name: BitrateIndex
 // address: 0x104aa0

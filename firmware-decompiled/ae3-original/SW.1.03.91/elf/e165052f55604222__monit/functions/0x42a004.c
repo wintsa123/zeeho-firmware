@@ -1,3 +1,4 @@
+// 功能：检查 remote_host。
 // rea decompile_all
 // name: check_remote_host
 // address: 0x42a004

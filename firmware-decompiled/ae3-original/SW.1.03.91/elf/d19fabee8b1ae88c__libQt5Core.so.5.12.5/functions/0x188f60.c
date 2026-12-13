@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propertyCount。
 // rea decompile_all
 // name: QMetaObject::propertyCount
 // address: 0x188f60

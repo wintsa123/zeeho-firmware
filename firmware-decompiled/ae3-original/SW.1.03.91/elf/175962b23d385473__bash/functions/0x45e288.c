@@ -1,3 +1,4 @@
+// 功能：查找 user_command。
 // rea decompile_all
 // name: find_user_command
 // address: 0x45e288

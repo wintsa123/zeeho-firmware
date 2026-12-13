@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_find、sk_value 的调用。
 // rea decompile_all
 // name: EVP_PKEY_meth_find
 // address: 0x248d78

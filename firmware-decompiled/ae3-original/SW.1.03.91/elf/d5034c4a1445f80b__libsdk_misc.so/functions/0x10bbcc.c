@@ -1,3 +1,4 @@
+// 功能：VectorImpl：移除 ItemsAt。
 // rea decompile_all
 // name: android::VectorImpl::removeItemsAt
 // address: 0x10bbcc

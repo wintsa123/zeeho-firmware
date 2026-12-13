@@ -1,3 +1,4 @@
+// 功能：构造 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<0ul,std::function<void()>,false>::_Head_base<std::function<void()>>
 // address: 0x212804

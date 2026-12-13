@@ -1,3 +1,4 @@
+// 功能：std：通知 all_at_thread_exit。
 // rea decompile_all
 // name: std::notify_all_at_thread_exit
 // address: 0x1d3554

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::QByteArray、QByteArray::truncate 的调用。
 // rea decompile_all
 // name: FUN_002ffb44
 // address: 0x2ffb44

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 connect_timeout，不传入参数。
 // rea decompile_all
 // name: connect_timeout
 // address: 0x10d770

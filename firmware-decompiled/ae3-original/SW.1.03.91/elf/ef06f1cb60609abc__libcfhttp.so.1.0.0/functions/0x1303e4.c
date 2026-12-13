@@ -1,3 +1,4 @@
+// 功能：HttpResponseBinary：执行赋值操作。
 // rea decompile_all
 // name: mmi::utils::HttpResponseBinary::operator=
 // address: 0x1303e4

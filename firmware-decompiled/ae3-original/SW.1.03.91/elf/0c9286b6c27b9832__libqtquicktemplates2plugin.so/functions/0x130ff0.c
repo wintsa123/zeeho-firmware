@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickCheckBox::nextCheckState。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickCheckBox::nextCheckState
 // address: 0x130ff0

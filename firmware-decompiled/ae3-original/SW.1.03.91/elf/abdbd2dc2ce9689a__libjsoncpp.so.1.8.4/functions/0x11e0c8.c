@@ -1,3 +1,4 @@
+// 功能：析构 Writer 对象。
 // rea decompile_all
 // name: Json::Writer::~Writer
 // address: 0x11e0c8

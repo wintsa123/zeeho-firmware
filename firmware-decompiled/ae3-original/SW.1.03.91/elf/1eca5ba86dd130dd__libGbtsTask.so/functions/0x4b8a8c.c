@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 store_service_record_handle、sdp_uint16_r 的调用。
 // rea decompile_all
 // name: FUN_004b8a8c
 // address: 0x4b8a8c

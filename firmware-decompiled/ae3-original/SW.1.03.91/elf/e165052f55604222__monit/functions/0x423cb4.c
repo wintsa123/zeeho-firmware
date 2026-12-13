@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 System_getDescriptorsGuarded、close 的调用。
 // rea decompile_all
 // name: Util_closeFds
 // address: 0x423cb4

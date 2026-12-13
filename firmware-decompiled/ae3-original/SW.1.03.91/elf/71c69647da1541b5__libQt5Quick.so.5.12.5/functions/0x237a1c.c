@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::erase 的调用。
 // rea decompile_all
 // name: FUN_00237a1c
 // address: 0x237a1c

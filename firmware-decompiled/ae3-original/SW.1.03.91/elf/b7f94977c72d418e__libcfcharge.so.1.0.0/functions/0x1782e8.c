@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFPromise<int>>>::construct<mmi::utils::CFPromise<int>>
 // address: 0x1782e8

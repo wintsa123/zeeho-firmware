@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_mpz_limbs_cmp、__gmpz_init 的调用。
 // rea decompile_all
 // name: nettle_ecc_point_set
 // address: 0x114494

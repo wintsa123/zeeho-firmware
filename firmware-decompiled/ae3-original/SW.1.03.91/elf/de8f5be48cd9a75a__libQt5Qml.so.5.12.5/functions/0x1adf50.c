@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generateCompilationUnit。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::generateCompilationUnit
 // address: 0x1adf50

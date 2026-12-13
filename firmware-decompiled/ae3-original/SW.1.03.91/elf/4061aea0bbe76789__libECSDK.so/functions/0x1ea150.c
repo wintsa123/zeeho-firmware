@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_download_buffer。
 // rea decompile_all
 // name: adb_download_buffer
 // address: 0x1ea150

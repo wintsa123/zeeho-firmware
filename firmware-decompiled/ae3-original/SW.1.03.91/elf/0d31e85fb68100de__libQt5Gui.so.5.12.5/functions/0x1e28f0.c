@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textKeys，不传入参数。
 // rea decompile_all
 // name: QImage::textKeys
 // address: 0x1e28f0

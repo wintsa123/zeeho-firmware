@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_ccm_encrypt_message 的调用。
 // rea decompile_all
 // name: nettle_ccm_aes256_encrypt_message
 // address: 0x10f728

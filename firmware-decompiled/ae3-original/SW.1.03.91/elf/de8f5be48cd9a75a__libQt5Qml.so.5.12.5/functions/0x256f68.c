@@ -1,3 +1,4 @@
+// 功能：QObjectWrapper：设置 QmlProperty。
 // rea decompile_all
 // name: QV4::QObjectWrapper::setQmlProperty
 // address: 0x256f68

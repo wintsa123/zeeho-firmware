@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 backgroundChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::backgroundChanged
 // address: 0x1b75a8

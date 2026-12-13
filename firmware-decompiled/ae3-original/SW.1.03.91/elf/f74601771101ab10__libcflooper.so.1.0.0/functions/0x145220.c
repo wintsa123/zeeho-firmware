@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)this 的值。
 // rea decompile_all
 // name: std::reverse_iterator<std::_List_iterator<mmi::utils::Looper::Event>>::base
 // address: 0x145220

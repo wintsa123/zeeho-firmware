@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rsgcryAlgoname2Algo 的调用。
 // rea decompile_all
 // name: rsgcrySetAlgo
 // address: 0x117b58

@@ -1,3 +1,4 @@
+// 功能：处理 HfNetwork_operator_Ind。
 // rea decompile_all
 // name: handleHfNetwork_operator_Ind
 // address: 0x2372b0

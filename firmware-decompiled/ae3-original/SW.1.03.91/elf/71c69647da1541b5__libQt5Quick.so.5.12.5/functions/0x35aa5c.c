@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x770) 的值。
 // rea decompile_all
 // name: QQuickListView::highlightResizeDuration
 // address: 0x35aa5c

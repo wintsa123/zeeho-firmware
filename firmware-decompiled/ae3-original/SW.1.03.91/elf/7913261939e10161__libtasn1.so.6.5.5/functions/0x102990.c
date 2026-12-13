@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_create_element，不传入参数。
 // rea decompile_all
 // name: asn1_create_element
 // address: 0x102990

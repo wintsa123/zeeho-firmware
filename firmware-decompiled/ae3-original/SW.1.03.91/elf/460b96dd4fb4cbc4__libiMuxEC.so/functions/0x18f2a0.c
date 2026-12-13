@@ -1,3 +1,4 @@
+// 功能：调用 TLSv1_client_method 并返回其结果。
 // rea decompile_all
 // name: TLSv1_client_method
 // address: 0x18f2a0

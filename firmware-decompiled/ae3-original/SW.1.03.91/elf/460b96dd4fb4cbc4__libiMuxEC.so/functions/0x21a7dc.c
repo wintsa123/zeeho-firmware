@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dtls1_clear_received_buffer 的调用。
 // rea decompile_all
 // name: FUN_0021a7dc
 // address: 0x21a7dc

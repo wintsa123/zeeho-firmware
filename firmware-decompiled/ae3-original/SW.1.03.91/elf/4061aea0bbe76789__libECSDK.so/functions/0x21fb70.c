@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 EventDone 事件。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::onEventDone
 // address: 0x21fb70

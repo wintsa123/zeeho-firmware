@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLibraryInfo::platformPluginArguments。
 // rea decompile_all
 // name: <EXTERNAL>::QLibraryInfo::platformPluginArguments
 // address: 0x1e5450

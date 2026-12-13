@@ -1,3 +1,4 @@
+// 功能：构造 QFontDialogOptions 对象。
 // rea decompile_all
 // name: QFontDialogOptions::QFontDialogOptions
 // address: 0x229c80

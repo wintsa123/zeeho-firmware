@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resizeterm_sp。
 // rea decompile_all
 // name: resizeterm
 // address: 0x1244dc

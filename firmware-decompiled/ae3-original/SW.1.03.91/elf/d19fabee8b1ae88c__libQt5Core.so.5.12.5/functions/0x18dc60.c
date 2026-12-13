@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromRfc4122。
 // rea decompile_all
 // name: QUuid::fromRfc4122
 // address: 0x18dc60

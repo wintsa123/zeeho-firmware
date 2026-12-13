@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dispose_words 的调用。
 // rea decompile_all
 // name: dispose_saved_dollar_vars
 // address: 0x4341ec

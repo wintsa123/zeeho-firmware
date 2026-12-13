@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DomainNameHashValue、AuthGroupForRecord 的调用。
 // rea decompile_all
 // name: InsertAuthRecord
 // address: 0x298648

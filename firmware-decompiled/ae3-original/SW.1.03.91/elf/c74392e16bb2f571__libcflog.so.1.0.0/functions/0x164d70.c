@@ -1,3 +1,4 @@
+// 功能：将调用转交给 collectMeminfo。
 // rea decompile_all
 // name: mmi::log::StatCollector::collectMeminfo
 // address: 0x164d70

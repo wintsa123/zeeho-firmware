@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_ctrl、SSL_get_wbio 的调用。
 // rea decompile_all
 // name: dtls1_check_timeout_num
 // address: 0x2190a8

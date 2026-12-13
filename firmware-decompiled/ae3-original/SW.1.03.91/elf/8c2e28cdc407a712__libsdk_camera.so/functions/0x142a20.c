@@ -1,3 +1,4 @@
+// 功能：析构 CameraList 对象。
 // rea decompile_all
 // name: CameraList::~CameraList
 // address: 0x142a20

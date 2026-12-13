@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_ALGOR_free。
 // rea decompile_all
 // name: <EXTERNAL>::X509_ALGOR_free
 // address: 0x41ba90

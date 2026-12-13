@@ -1,3 +1,4 @@
+// 功能：处理 A2dpDisconnectInd。
 // rea decompile_all
 // name: handleA2dpDisconnectInd
 // address: 0x23c260

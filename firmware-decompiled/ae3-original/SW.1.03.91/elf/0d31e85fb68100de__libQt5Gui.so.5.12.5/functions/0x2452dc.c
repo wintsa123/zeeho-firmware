@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)this + 0x10) 的值。
 // rea decompile_all
 // name: QImageReader::device
 // address: 0x2452dc

@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 AppReported。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isAppReported
 // address: 0x239530

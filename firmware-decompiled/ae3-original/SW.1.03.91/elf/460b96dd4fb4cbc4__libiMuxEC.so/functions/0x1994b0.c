@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_by_id 并返回其结果。
 // rea decompile_all
 // name: ENGINE_by_id
 // address: 0x1994b0

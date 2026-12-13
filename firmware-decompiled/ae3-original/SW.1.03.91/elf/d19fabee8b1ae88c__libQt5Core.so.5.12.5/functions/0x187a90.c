@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ownerId。
 // rea decompile_all
 // name: QFileInfo::ownerId
 // address: 0x187a90

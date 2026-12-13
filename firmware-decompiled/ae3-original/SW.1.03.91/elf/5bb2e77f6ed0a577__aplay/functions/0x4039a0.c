@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_device_name_hint。
 // rea decompile_all
 // name: <EXTERNAL>::snd_device_name_hint
 // address: 0x4039a0

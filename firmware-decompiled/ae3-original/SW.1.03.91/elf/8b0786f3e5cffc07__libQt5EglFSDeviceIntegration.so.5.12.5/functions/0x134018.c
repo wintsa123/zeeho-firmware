@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::append、QFileInfo::QFileInfo 的调用。
 // rea decompile_all
 // name: FUN_00134018
 // address: 0x134018

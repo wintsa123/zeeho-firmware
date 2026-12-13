@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_ctl_event_elem_get_interface。
 // rea decompile_all
 // name: <EXTERNAL>::snd_ctl_event_elem_get_interface
 // address: 0x405fb0

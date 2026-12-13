@@ -1,3 +1,4 @@
+// 功能：Value：判断是否为 Int64。
 // rea decompile_all
 // name: Json::Value::isInt64
 // address: 0x189e48

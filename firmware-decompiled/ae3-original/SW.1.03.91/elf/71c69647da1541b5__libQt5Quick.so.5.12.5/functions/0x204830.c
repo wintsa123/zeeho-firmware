@@ -1,3 +1,4 @@
+// 功能：QQuickImagePrivate：设置 Image。
 // rea decompile_all
 // name: QQuickImagePrivate::setImage
 // address: 0x204830

@@ -1,3 +1,4 @@
+// 功能：启用 Ve。
 // rea decompile_all
 // name: enableVe
 // address: 0x101c70

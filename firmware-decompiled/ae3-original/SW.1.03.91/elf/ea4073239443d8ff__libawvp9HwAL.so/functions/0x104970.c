@@ -1,3 +1,4 @@
+// 功能：读取 segdata。
 // rea decompile_all
 // name: get_segdata
 // address: 0x104970

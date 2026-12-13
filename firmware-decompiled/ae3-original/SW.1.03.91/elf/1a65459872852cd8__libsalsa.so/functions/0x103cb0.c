@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 vfprintf。
 // rea decompile_all
 // name: <EXTERNAL>::vfprintf
 // address: 0x103cb0

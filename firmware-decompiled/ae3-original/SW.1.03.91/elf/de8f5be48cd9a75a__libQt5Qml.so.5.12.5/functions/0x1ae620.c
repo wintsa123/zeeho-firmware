@@ -1,3 +1,4 @@
+// 功能：构造 QQmlApplicationEngine 对象。
 // rea decompile_all
 // name: QQmlApplicationEngine::QQmlApplicationEngine
 // address: 0x1ae620

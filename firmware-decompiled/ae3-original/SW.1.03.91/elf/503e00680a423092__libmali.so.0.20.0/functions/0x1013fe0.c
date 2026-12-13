@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::append、std::string::_Rep::_S_create 的调用。
 // rea decompile_all
 // name: FUN_01013fe0
 // address: 0x1013fe0

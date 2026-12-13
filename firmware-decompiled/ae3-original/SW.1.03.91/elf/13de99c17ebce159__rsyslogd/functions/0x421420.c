@@ -1,3 +1,4 @@
+// 功能：调用 random 并返回其结果。
 // rea decompile_all
 // name: randomNumber
 // address: 0x421420

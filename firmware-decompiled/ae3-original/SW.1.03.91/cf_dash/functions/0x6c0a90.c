@@ -1,3 +1,4 @@
+// 功能：发出 BTMusicData 的 progressTextChanged 信号。
 // rea decompile_all
 // name: BTMusicData::progressTextChanged
 // address: 0x6c0a90

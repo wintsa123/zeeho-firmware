@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 State_restore。
 // rea decompile_all
 // name: FUN_00421510
 // address: 0x421510

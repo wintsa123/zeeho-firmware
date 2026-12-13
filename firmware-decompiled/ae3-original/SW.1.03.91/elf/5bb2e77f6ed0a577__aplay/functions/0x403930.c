@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_pcm_status_get_trigger_htstamp。
 // rea decompile_all
 // name: <EXTERNAL>::snd_pcm_status_get_trigger_htstamp
 // address: 0x403930

@@ -1,3 +1,4 @@
+// 功能：String8：读取 PathDir。
 // rea decompile_all
 // name: android::String8::getPathDir
 // address: 0x110e64

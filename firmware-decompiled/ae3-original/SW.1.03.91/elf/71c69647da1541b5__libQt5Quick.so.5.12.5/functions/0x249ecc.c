@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QVector3D::crossProduct。
 // rea decompile_all
 // name: FUN_00249ecc
 // address: 0x249ecc

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 UI_create_method。
 // rea decompile_all
 // name: <EXTERNAL>::UI_create_method
 // address: 0x419f40

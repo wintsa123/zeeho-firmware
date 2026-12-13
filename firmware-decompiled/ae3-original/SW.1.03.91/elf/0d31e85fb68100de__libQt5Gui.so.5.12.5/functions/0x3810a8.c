@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(this + (ulong)(param_2 == 2) * 4 + 8) 的值。
 // rea decompile_all
 // name: QGridLayoutItem::firstRow
 // address: 0x3810a8

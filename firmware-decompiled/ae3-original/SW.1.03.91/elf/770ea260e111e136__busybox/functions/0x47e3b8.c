@@ -1,3 +1,4 @@
+// 功能：调用 putchar_unlocked 并返回其结果。
 // rea decompile_all
 // name: FUN_0047e3b8
 // address: 0x47e3b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__pm_runtime_resume 的调用。
 // rea decompile_all
 // name: usb_autopm_get_interface_async
 // address: 0x1103f0

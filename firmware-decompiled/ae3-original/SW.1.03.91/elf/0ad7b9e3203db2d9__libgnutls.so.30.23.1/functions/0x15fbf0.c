@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_buffer_init、gnutls_handshake_set_max_packet_length 的调用。
 // rea decompile_all
 // name: gnutls_init
 // address: 0x15fbf0

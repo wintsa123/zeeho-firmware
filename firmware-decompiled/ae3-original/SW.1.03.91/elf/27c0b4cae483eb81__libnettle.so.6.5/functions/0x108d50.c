@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_sha256_init，不传入参数。
 // rea decompile_all
 // name: nettle_sha256_init
 // address: 0x108d50

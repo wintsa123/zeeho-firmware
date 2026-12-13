@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp6_init_coeff_order_table 的调用。
 // rea decompile_all
 // name: vp6_default_models_init
 // address: 0x105c14

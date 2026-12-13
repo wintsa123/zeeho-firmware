@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sectionMaxSize，不传入参数。
 // rea decompile_all
 // name: QDateTimeParser::sectionMaxSize
 // address: 0x18b3e0

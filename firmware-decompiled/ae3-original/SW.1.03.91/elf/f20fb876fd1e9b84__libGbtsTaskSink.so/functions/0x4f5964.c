@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_timer_start、crank_channel_fsm 的调用。
 // rea decompile_all
 // name: rfc_af_client_connected
 // address: 0x4f5964

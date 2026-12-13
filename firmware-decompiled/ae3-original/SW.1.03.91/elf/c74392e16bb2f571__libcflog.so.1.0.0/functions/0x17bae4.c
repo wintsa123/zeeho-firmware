@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda、operator_cast_to_function_pointer 的调用。
 // rea decompile_all
 // name: std::call_once(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function*,bool*),std::__future_base::_State_baseV2*&&,std::function*&&,bool*&&)::{lambda()#2}::operator.cast.to.function.pointer
 // address: 0x17bae4

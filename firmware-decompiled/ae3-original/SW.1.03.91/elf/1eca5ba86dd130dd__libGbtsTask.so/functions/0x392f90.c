@@ -1,3 +1,4 @@
+// 功能：读取 NumIncomingCon。
 // rea decompile_all
 // name: getNumIncomingCon
 // address: 0x392f90

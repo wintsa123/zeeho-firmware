@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_clear_free。
 // rea decompile_all
 // name: BN_clear_free
 // address: 0x194e10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pluginName。
 // rea decompile_all
 // name: QQmlPlatform::pluginName
 // address: 0x1b1750

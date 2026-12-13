@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __str2flags。
 // rea decompile_all
 // name: xfrmnl_ae_str2flag
 // address: 0x107678

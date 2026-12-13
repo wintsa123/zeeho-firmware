@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputc 的调用。
 // rea decompile_all
 // name: FUN_003de5d4
 // address: 0x3de5d4

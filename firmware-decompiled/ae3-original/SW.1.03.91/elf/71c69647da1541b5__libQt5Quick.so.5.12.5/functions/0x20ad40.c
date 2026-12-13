@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bottomPaddingChanged。
 // rea decompile_all
 // name: QQuickText::bottomPaddingChanged
 // address: 0x20ad40

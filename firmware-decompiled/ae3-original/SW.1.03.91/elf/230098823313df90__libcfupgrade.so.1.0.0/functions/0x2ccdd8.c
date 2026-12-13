@@ -1,3 +1,4 @@
+// 功能：UpgradeManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeManager::onRpcNotify
 // address: 0x2ccdd8

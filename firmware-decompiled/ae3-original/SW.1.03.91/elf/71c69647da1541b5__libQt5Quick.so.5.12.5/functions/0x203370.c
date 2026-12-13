@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultAttributes_TexturedPoint2D，不传入参数。
 // rea decompile_all
 // name: QSGGeometry::defaultAttributes_TexturedPoint2D
 // address: 0x203370

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy<std::function<void(std::__cxx11::string_const&)>*,std::function<void(std::__cxx11::string_const&)>>
 // address: 0x235490

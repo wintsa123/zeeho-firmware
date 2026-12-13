@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_int_ctrl、BIO_clear_flags 的调用。
 // rea decompile_all
 // name: FUN_00239d88
 // address: 0x239d88

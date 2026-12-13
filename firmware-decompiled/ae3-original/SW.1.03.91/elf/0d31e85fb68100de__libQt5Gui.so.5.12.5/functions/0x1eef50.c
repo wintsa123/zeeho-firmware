@@ -1,3 +1,4 @@
+// 功能：将调用转交给 quitOnLastWindowClosed，不传入参数。
 // rea decompile_all
 // name: QGuiApplication::quitOnLastWindowClosed
 // address: 0x1eef50

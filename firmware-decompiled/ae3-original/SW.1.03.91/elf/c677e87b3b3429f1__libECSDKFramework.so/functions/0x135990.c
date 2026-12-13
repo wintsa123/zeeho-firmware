@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameContext：读取 值。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameContext::getValue<std::__cxx11::string>
 // address: 0x135990

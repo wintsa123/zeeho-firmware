@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_004508b8 的值。
 // rea decompile_all
 // name: QSGDistanceFieldTextMaterial::type
 // address: 0x2873d0

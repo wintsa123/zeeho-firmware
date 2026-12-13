@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 CarbitECSDK::NetworkLicense::sendCheckCarUuid。
 // rea decompile_all
 // name: FUN_00321ad8
 // address: 0x321ad8

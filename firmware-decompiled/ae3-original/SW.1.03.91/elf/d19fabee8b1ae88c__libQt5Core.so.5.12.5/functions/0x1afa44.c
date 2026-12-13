@@ -1,3 +1,4 @@
+// 功能：QByteArray：判断是否为 Null。
 // rea decompile_all
 // name: QByteArray::isNull
 // address: 0x1afa44

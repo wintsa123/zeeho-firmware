@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Palette。
 // rea decompile_all
 // name: QQuickPopup::setPalette
 // address: 0x184990

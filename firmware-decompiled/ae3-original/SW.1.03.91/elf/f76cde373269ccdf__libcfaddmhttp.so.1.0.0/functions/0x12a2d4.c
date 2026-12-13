@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_code_base 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::__detail::_Select1st,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_Hash_code_base
 // address: 0x12a2d4

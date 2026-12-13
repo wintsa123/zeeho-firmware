@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uart_set_speed，不传入参数。
 // rea decompile_all
 // name: uart_set_speed
 // address: 0x10da40

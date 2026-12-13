@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insert。
 // rea decompile_all
 // name: QOpenGLMultiGroupSharedResource::insert
 // address: 0x1e4ac0

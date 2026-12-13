@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDialogButtonBox::QQuickDialogButtonBox。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDialogButtonBox::QQuickDialogButtonBox
 // address: 0x1331a0

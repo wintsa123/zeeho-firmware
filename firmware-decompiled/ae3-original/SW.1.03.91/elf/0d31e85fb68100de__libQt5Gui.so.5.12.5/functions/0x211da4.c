@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 X。
 // rea decompile_all
 // name: QWindow::setX
 // address: 0x211da4

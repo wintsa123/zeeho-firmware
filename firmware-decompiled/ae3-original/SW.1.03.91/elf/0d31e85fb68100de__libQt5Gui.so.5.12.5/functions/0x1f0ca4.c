@@ -1,3 +1,4 @@
+// 功能：QAccessible：判断是否为 Active。
 // rea decompile_all
 // name: QAccessible::isActive
 // address: 0x1f0ca4

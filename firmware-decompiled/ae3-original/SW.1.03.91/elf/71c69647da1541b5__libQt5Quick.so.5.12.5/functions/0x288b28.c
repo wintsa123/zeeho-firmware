@@ -1,3 +1,4 @@
+// 功能：QSGDefaultInternalImageNode：更新 MaterialBlending。
 // rea decompile_all
 // name: QSGDefaultInternalImageNode::updateMaterialBlending
 // address: 0x288b28

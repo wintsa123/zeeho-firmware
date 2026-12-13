@@ -1,3 +1,4 @@
+// 功能：IMUManagerService：处理 ImuPayload。
 // rea decompile_all
 // name: mmi::imu::IMUManagerService::handleImuPayload
 // address: 0x12a0b0

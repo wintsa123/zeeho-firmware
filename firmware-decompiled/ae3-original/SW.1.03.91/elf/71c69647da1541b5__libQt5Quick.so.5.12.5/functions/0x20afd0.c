@@ -1,3 +1,4 @@
+// 功能：将调用转交给 effectiveHorizontalAlignmentChanged。
 // rea decompile_all
 // name: QQuickTextEdit::effectiveHorizontalAlignmentChanged
 // address: 0x20afd0

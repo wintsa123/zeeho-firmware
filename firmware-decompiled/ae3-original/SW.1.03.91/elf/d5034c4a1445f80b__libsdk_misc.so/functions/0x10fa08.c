@@ -1,3 +1,4 @@
+// 功能：RefBase：处理 LastStrongRef 事件。
 // rea decompile_all
 // name: android::RefBase::onLastStrongRef
 // address: 0x10fa08

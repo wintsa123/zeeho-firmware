@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmNeedToSyncEndpoints，不传入参数。
 // rea decompile_all
 // name: CsrAmNeedToSyncEndpoints
 // address: 0x242410

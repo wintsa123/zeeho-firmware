@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmScRejectedForSecurityReasonMsgSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmScRejectedForSecurityReasonMsgSend
 // address: 0x243260

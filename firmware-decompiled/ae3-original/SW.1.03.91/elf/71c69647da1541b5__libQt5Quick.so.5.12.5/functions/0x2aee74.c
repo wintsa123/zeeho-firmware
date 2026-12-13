@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 widthChanged 信号。
 // rea decompile_all
 // name: QQuickItem::widthChanged
 // address: 0x2aee74

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qt_int_sqrt。
 // rea decompile_all
 // name: <EXTERNAL>::qt_int_sqrt
 // address: 0x1e3400

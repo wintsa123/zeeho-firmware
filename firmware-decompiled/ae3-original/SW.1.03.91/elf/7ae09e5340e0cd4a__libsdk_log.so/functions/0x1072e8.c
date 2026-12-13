@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 android_log_formatLogLine、write 的调用。
 // rea decompile_all
 // name: android_log_printLogLine
 // address: 0x1072e8

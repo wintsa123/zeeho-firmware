@@ -1,3 +1,4 @@
+// 功能：Mirror：读取 TransportType。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::getTransportType
 // address: 0x202f80

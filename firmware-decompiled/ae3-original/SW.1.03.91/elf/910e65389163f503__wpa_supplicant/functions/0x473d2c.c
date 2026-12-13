@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、__isoc99_sscanf 的调用。
 // rea decompile_all
 // name: FUN_00473d2c
 // address: 0x473d2c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_copy_from_public_bd_addr、dm_sm_update_device_link_key 的调用。
 // rea decompile_all
 // name: dm_sm_hci_link_key_notification
 // address: 0x4d7c8c

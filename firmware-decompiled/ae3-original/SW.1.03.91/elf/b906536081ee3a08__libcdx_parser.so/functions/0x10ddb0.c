@@ -1,3 +1,4 @@
+// 功能：调用 AACFindSyncWord 并返回其结果。
 // rea decompile_all
 // name: AACFindSyncWord
 // address: 0x10ddb0

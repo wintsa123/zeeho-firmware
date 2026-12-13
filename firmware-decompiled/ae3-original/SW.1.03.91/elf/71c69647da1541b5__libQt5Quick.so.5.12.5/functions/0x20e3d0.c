@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractAnimationJob::resume。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractAnimationJob::resume
 // address: 0x20e3d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_d2i_bio、PEM_read_bio_DSAparams 的调用。
 // rea decompile_all
 // name: FUN_00428840
 // address: 0x428840

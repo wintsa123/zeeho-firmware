@@ -1,3 +1,4 @@
+// 功能：处理 SppRegisterDataPathHandleCfm。
 // rea decompile_all
 // name: handleSppRegisterDataPathHandleCfm
 // address: 0x366b80

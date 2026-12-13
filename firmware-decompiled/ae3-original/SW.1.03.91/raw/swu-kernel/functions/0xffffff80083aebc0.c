@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB168 的调用。
 // rea decompile_all
 // name: FUN_ffffff80083aebc0
 // address: 0xffffff80083aebc0

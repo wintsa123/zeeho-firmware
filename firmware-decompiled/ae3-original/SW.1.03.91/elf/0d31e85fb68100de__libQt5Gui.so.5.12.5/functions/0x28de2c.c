@@ -1,3 +1,4 @@
+// 功能：QTextEngine：判断是否为 RightToLeft。
 // rea decompile_all
 // name: QTextEngine::isRightToLeft
 // address: 0x28de2c

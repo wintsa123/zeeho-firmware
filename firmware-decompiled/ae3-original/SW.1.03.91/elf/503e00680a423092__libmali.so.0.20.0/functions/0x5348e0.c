@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS 的调用。
 // rea decompile_all
 // name: FUN_005348e0
 // address: 0x5348e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aw_prefetch 的调用。
 // rea decompile_all
 // name: sunxi_ion_alloc_vir2phy_cpu
 // address: 0x101f90

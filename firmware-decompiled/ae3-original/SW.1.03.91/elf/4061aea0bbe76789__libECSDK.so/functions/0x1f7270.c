@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：启用 DownloadPhoneAppHud。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::enableDownloadPhoneAppHud
 // address: 0x1f7270

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_cond_wait、__errno_location 的调用。
 // rea decompile_all
 // name: libusb_wait_for_event
 // address: 0x10b7b8

@@ -1,3 +1,4 @@
+// 功能：构造 atomic 对象。
 // rea decompile_all
 // name: std::atomic<unsigned_char>::atomic
 // address: 0x160cf0

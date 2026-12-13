@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Send_DM_Mode_Change_Event，不传入参数。
 // rea decompile_all
 // name: Send_DM_Mode_Change_Event
 // address: 0x236110

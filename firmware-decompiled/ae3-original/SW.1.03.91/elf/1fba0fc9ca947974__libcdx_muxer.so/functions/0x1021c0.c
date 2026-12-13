@@ -1,3 +1,4 @@
+// 功能：调用 DeinitFsCacheThreadContext 并返回其结果。
 // rea decompile_all
 // name: DeinitFsCacheThreadContext
 // address: 0x1021c0

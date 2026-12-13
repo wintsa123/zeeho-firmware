@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 EchoMode。
 // rea decompile_all
 // name: QQuickTextInput::setEchoMode
 // address: 0x216090

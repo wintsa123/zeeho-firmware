@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：添加 XrefEntry。
 // rea decompile_all
 // name: QPdfEnginePrivate::addXrefEntry
 // address: 0x34fbc0

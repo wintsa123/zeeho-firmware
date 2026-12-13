@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightJustified，不传入参数。
 // rea decompile_all
 // name: QString::rightJustified
 // address: 0x185350

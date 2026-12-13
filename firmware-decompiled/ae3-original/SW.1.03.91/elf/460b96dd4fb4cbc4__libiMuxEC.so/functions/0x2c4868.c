@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509V3_set_nconf、ASN1_generate_v3 的调用。
 // rea decompile_all
 // name: ASN1_generate_nconf
 // address: 0x2c4868

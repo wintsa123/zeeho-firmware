@@ -1,3 +1,4 @@
+// 功能：default_delete：执行函数调用运算。
 // rea decompile_all
 // name: std::default_delete<mmi::cp::CpRpcRequestHandler>::operator()
 // address: 0x1da360

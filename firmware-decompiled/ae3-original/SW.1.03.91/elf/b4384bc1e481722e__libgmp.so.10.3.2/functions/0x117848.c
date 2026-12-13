@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_getc、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: __gmpz_inp_str
 // address: 0x117848

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nodeChanged，不传入参数。
 // rea decompile_all
 // name: QSGRenderer::nodeChanged
 // address: 0x205020

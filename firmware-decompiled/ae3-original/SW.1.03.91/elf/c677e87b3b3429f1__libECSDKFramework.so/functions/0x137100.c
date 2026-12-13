@@ -1,3 +1,4 @@
+// 功能：构造 ECCallback 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::ECCallback
 // address: 0x137100

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemRemoved。
 // rea decompile_all
 // name: QQuickContainer::itemRemoved
 // address: 0x181810

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libconfig_yy_create_buffer 的调用。
 // rea decompile_all
 // name: libconfig_yyrestart
 // address: 0x10bc24

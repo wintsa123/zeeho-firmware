@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_equals。
 // rea decompile_all
 // name: std::__detail::_Equal_helper<unsigned_char,std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>,std::__detail::_Select1st,std::equal_to<unsigned_char>,unsigned_long,false>::_S_equals
 // address: 0x135720

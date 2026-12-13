@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x20 处的字段。
 // rea decompile_all
 // name: BN_BLINDING_set_thread_id
 // address: 0x29a840

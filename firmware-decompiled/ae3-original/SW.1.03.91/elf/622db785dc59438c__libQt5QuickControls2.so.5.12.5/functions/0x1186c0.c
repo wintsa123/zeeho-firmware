@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemView::setDelegate。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemView::setDelegate
 // address: 0x1186c0

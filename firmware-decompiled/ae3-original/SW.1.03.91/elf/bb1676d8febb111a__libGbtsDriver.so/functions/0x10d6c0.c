@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FACTORY_Soldier_MD5，不传入参数。
 // rea decompile_all
 // name: FACTORY_Soldier_MD5
 // address: 0x10d6c0

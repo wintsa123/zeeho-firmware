@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、__errno_location 的调用。
 // rea decompile_all
 // name: setenv
 // address: 0x4798a8

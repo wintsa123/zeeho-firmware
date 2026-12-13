@@ -1,3 +1,4 @@
+// 功能：创建对象并返回管理该对象的独占指针。
 // rea decompile_all
 // name: std::make_unique<mmi::cp::CpRpcRequestHandler,mmi::cp::CpManagerService*>
 // address: 0x1db140

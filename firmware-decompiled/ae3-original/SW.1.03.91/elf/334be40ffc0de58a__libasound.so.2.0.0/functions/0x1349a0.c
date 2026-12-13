@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_format_mask_reset，不传入参数。
 // rea decompile_all
 // name: snd_pcm_format_mask_reset
 // address: 0x1349a0

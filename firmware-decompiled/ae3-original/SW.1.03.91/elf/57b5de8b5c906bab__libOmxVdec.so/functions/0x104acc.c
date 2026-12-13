@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OmxState2String、getPortDef 的调用。
 // rea decompile_all
 // name: controlRestartPort
 // address: 0x104acc

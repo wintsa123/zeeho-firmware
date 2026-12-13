@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<unsigned_int_const,bool>>::allocator<std::__detail::_Hash_node<std::pair<unsigned_int_const,bool>,false>>
 // address: 0x21e010

@@ -1,3 +1,4 @@
+// 功能：service_registry：销毁 allocated。
 // rea decompile_all
 // name: asio::detail::service_registry::destroy_allocated<asio::detail::scheduler>
 // address: 0x21ac34

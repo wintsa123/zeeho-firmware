@@ -1,3 +1,4 @@
+// 功能：将调用转交给 entryList，不传入参数。
 // rea decompile_all
 // name: QAbstractFileEngine::entryList
 // address: 0x185dc0

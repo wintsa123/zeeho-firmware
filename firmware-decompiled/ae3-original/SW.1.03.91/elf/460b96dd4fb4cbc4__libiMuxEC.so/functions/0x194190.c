@@ -1,3 +1,4 @@
+// 功能：调用 i2d_ASN1_SEQUENCE_ANY 并返回其结果。
 // rea decompile_all
 // name: i2d_ASN1_SEQUENCE_ANY
 // address: 0x194190

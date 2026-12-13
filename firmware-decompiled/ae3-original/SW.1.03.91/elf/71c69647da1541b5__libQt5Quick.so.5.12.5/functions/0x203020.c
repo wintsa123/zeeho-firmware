@@ -1,3 +1,4 @@
+// 功能：将调用转交给 width。
 // rea decompile_all
 // name: QQuickWindowAttached::width
 // address: 0x203020

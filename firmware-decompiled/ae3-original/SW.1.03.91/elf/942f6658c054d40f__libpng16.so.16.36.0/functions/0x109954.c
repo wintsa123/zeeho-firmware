@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_error、png_chunk_error 的调用。
 // rea decompile_all
 // name: png_benign_error
 // address: 0x109954

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、std::string::_Rep::_M_destroy 的调用。
 // rea decompile_all
 // name: FUN_0095b3d4
 // address: 0x95b3d4

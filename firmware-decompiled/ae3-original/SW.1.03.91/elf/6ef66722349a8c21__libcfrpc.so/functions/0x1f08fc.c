@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00299da0。
 // rea decompile_all
 // name: mmi::utils::rpcShareClientListeners
 // address: 0x1f08fc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 realloc、qsort 的调用。
 // rea decompile_all
 // name: FUN_001bf6e0
 // address: 0x1bf6e0

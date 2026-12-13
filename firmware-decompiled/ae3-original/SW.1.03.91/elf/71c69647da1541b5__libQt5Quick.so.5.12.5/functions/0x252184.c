@@ -1,3 +1,4 @@
+// 功能：QQuickXAnimatorJob：写入 Back。
 // rea decompile_all
 // name: QQuickXAnimatorJob::writeBack
 // address: 0x252184

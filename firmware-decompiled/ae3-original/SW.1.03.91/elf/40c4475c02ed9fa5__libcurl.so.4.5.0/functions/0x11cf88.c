@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0011ce40、FUN_00133264。
 // rea decompile_all
 // name: curl_easy_unescape
 // address: 0x11cf88

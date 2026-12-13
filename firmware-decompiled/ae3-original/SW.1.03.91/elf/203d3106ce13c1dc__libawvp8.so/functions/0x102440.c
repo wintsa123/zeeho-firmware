@@ -1,3 +1,4 @@
+// 功能：调用 vp8_read_bits 并返回其结果。
 // rea decompile_all
 // name: vp8_read_bits
 // address: 0x102440

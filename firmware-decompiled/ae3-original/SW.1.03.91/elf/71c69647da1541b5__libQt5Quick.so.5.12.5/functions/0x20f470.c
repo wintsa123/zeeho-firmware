@@ -1,3 +1,4 @@
+// 功能：将调用转交给 to，不传入参数。
 // rea decompile_all
 // name: QQuickColorAnimation::to
 // address: 0x20f470

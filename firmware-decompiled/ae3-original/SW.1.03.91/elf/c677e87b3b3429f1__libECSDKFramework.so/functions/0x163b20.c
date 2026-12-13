@@ -1,3 +1,4 @@
+// 功能：ECSDKConfigPrivate：设置 KeyValue。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKConfigPrivate::setKeyValue
 // address: 0x163b20

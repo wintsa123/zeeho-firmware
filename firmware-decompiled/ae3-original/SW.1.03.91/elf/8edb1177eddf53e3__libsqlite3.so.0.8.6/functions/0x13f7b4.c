@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0013db64。
 // rea decompile_all
 // name: sqlite3_value_text16be
 // address: 0x13f7b4

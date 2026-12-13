@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QImage::fill。
 // rea decompile_all
 // name: FUN_00236650
 // address: 0x236650

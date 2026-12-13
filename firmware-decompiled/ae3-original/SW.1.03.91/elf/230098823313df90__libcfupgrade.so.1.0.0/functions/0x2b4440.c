@@ -1,3 +1,4 @@
+// 功能：析构 multimap 对象。
 // rea decompile_all
 // name: std::multimap<int,mmi::upgrade::PackageFileInfo,std::less<int>,std::allocator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>::~multimap
 // address: 0x2b4440

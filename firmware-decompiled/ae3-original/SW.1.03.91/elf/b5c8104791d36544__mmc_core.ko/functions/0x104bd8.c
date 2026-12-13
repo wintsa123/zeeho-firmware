@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、LZCOUNT 的调用。
 // rea decompile_all
 // name: mmc_init_erase
 // address: 0x104bd8

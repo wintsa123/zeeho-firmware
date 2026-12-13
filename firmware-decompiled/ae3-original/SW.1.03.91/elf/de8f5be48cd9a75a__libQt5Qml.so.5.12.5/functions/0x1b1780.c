@@ -1,3 +1,4 @@
+// 功能：将调用转交给 put。
 // rea decompile_all
 // name: QV4::SparseArrayData::put
 // address: 0x1b1780

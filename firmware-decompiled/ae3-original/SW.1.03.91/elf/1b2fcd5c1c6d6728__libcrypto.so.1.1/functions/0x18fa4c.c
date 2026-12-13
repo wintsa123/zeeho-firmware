@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_snprintf、strcpy 的调用。
 // rea decompile_all
 // name: BIO_dump_indent_cb
 // address: 0x18fa4c

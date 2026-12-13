@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 rtnl_ematch_fill_attr。
 // rea decompile_all
 // name: FUN_00120c28
 // address: 0x120c28

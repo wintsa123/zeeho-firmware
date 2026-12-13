@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickTextInput::font，不传入参数。
 // rea decompile_all
 // name: QQuickTextField::font
 // address: 0x1d4a6c

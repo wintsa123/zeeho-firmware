@@ -1,3 +1,4 @@
+// 功能：调用 QQuickButtonGroupAttached::groupChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001958f4
 // address: 0x1958f4

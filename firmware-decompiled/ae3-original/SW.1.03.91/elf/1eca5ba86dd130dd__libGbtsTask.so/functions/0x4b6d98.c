@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrPmemFree 的调用。
 // rea decompile_all
 // name: sdp_l2cap_handler
 // address: 0x4b6d98

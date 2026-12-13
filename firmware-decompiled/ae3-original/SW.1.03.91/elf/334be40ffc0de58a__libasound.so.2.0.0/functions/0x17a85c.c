@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 write、snd_receive_fd 的调用。
 // rea decompile_all
 // name: FUN_0017a85c
 // address: 0x17a85c

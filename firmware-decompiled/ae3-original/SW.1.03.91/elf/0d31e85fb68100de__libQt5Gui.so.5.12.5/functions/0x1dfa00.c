@@ -1,3 +1,4 @@
+// 功能：将调用转交给 markContentsDirty。
 // rea decompile_all
 // name: QTextDocument::markContentsDirty
 // address: 0x1dfa00

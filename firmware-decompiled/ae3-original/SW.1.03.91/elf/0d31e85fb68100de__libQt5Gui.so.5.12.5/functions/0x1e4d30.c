@@ -1,3 +1,4 @@
+// 功能：将调用转交给 commit。
 // rea decompile_all
 // name: QInputMethod::commit
 // address: 0x1e4d30

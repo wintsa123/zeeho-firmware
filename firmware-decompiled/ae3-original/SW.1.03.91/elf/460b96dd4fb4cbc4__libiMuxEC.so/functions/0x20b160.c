@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_init、ssl_sess_cert_new 的调用。
 // rea decompile_all
 // name: ssl3_get_key_exchange
 // address: 0x20b160

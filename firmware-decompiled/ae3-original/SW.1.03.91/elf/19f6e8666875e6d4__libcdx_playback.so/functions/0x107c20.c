@@ -1,3 +1,4 @@
+// 功能：调用 AudioRenderCompCreate 并返回其结果。
 // rea decompile_all
 // name: AudioRenderCompCreate
 // address: 0x107c20

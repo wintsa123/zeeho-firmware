@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_SM_READ_LOCAL_OOB_EXTENDED_DATA_REQ_T 消息。
 // rea decompile_all
 // name: DM_SM_READ_LOCAL_OOB_EXTENDED_DATA_REQ_TSer
 // address: 0x4582d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EC_KEY_clear_flags。
 // rea decompile_all
 // name: EC_KEY_clear_flags
 // address: 0x18e890

@@ -1,3 +1,4 @@
+// 功能：调用 MpgOpenFindNextStartCode 并返回其结果。
 // rea decompile_all
 // name: MpgOpenFindNextStartCode
 // address: 0x10e890

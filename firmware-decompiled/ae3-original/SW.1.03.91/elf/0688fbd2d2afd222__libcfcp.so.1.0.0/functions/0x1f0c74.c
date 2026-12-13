@@ -1,3 +1,4 @@
+// 功能：__weak_ptr：读取共享引用计数。
 // rea decompile_all
 // name: std::__weak_ptr<mmi::utils::Looper,(__gnu_cxx::_Lock_policy)2>::use_count
 // address: 0x1f0c74

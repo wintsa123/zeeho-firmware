@@ -1,3 +1,4 @@
+// 功能：PXC：发送 DisableDownloadPhoneAudio。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendDisableDownloadPhoneAudio
 // address: 0x1e8210

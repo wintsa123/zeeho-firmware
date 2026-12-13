@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Stroker_LineTo、FT_Angle_Diff 的调用。
 // rea decompile_all
 // name: FT_Stroker_EndSubPath
 // address: 0x11ab70

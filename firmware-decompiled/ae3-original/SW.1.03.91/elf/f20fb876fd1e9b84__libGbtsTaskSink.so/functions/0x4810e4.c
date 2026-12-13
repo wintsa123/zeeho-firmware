@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfBtInputCfm 消息。
 // rea decompile_all
 // name: CsrBtHfBtInputCfmSer
 // address: 0x4810e4

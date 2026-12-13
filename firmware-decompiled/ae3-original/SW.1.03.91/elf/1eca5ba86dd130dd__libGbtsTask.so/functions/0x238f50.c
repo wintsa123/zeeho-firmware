@@ -1,3 +1,4 @@
+// 功能：删除 last_addr。
 // rea decompile_all
 // name: delete_last_addr
 // address: 0x238f50

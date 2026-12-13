@@ -1,3 +1,4 @@
+// 功能：RecordCamera：保存 Picture。
 // rea decompile_all
 // name: RecordCamera::savePicture
 // address: 0x11f590

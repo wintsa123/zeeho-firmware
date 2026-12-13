@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 8 的值。
 // rea decompile_all
 // name: std::ostringstream::rdbuf
 // address: 0x1cdd18

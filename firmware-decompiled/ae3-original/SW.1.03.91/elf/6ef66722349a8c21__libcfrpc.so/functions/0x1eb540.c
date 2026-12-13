@@ -1,3 +1,4 @@
+// 功能：将调用转交给 signal_all。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_event::signal_all
 // address: 0x1eb540

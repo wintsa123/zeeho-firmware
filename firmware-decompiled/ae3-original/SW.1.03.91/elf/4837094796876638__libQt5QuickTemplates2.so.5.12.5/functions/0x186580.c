@@ -1,3 +1,4 @@
+// 功能：QQuickMenu：设置 Cascade。
 // rea decompile_all
 // name: QQuickMenu::setCascade
 // address: 0x186580

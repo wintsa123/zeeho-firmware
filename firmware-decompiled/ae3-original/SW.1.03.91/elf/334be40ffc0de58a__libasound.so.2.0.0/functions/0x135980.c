@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_plugin_init，不传入参数。
 // rea decompile_all
 // name: snd1_pcm_plugin_init
 // address: 0x135980

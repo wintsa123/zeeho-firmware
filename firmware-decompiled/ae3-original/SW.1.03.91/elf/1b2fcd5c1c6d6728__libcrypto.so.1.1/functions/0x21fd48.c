@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_002ef130 的值。
 // rea decompile_all
 // name: EVP_sm4_ofb
 // address: 0x21fd48

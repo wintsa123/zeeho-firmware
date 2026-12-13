@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStackViewAttached 的 removed 信号。
 // rea decompile_all
 // name: QQuickStackViewAttached::removed
 // address: 0x1e4ec0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 has_connected_by_addr，不传入参数。
 // rea decompile_all
 // name: has_connected_by_addr
 // address: 0x238a30

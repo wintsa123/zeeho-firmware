@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlTableInstanceModel::release。
 // rea decompile_all
 // name: FUN_0033c4b8
 // address: 0x33c4b8

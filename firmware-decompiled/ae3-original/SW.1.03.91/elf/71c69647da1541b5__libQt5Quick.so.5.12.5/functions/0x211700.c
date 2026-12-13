@@ -1,3 +1,4 @@
+// 功能：将调用转交给 displayMarginBeginningChanged。
 // rea decompile_all
 // name: QQuickItemView::displayMarginBeginningChanged
 // address: 0x211700

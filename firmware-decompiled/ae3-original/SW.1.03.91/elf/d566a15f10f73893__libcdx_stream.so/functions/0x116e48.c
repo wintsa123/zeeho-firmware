@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxAtomicDec、CdxAtomicRead 的调用。
 // rea decompile_all
 // name: CdxTcpStreamDecRef
 // address: 0x116e48

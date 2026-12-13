@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Value::toQString、QMimeData::data 的调用。
 // rea decompile_all
 // name: FUN_0033b0f0
 // address: 0x33b0f0

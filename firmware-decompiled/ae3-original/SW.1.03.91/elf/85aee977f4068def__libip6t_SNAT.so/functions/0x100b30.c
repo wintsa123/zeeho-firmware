@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strdup，用于复制字符串并分配存储空间。
 // rea decompile_all
 // name: <EXTERNAL>::strdup
 // address: 0x100b30

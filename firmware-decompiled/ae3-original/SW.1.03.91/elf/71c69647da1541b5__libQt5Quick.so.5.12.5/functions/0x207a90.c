@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pressAndHoldIntervalChanged。
 // rea decompile_all
 // name: QQuickMouseArea::pressAndHoldIntervalChanged
 // address: 0x207a90

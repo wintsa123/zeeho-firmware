@@ -1,3 +1,4 @@
+// 功能：析构 QQuickGroupBox 对象。
 // rea decompile_all
 // name: QQuickGroupBox::~QQuickGroupBox
 // address: 0x1a9568

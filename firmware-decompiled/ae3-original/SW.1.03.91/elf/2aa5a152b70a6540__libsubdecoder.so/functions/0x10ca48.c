@@ -1,3 +1,4 @@
+// 功能：移除 control_data。
 // rea decompile_all
 // name: remove_control_data
 // address: 0x10ca48

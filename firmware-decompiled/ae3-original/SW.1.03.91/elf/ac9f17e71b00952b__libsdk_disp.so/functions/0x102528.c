@@ -1,3 +1,4 @@
+// 功能：判断是否为 Disp2。
 // rea decompile_all
 // name: isDisp2
 // address: 0x102528

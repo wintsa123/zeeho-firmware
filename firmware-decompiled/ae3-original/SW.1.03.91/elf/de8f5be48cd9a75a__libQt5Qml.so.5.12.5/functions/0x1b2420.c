@@ -1,3 +1,4 @@
+// 功能：QQmlDataBlob：启动 Loading。
 // rea decompile_all
 // name: QQmlDataBlob::startLoading
 // address: 0x1b2420

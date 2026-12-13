@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 uVar9 & 0xffffffff。
 // rea decompile_all
 // name: FUN_ffffff800822065c
 // address: 0xffffff800822065c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_is_timer_running，不传入参数。
 // rea decompile_all
 // name: rfc_is_timer_running
 // address: 0x244b50

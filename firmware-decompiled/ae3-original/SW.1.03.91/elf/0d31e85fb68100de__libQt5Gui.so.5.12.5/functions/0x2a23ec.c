@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 DefaultFont。
 // rea decompile_all
 // name: QTextDocument::setDefaultFont
 // address: 0x2a23ec

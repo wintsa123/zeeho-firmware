@@ -1,3 +1,4 @@
+// 功能：调用 QAbstractItemModel::layoutAboutToBeChanged 处理状态变化。
 // rea decompile_all
 // name: QStandardItem::sortChildren
 // address: 0x3c5ae0

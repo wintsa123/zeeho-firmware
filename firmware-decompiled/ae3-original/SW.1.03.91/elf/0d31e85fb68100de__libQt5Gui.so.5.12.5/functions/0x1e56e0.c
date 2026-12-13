@@ -1,3 +1,4 @@
+// 功能：QImageData：检查 ForAlphaPixels。
 // rea decompile_all
 // name: QImageData::checkForAlphaPixels
 // address: 0x1e56e0

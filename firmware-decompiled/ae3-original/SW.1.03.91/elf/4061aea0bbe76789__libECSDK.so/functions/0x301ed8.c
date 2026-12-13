@@ -1,3 +1,4 @@
+// 功能：ECHandler：处理 DelayTimer。
 // rea decompile_all
 // name: CarbitECSDK::ECHandler::handleDelayTimer
 // address: 0x301ed8

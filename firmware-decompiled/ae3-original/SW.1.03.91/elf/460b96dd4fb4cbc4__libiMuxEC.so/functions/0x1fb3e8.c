@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SSL_CTX_sess_get_get_cb
 // address: 0x1fb3e8

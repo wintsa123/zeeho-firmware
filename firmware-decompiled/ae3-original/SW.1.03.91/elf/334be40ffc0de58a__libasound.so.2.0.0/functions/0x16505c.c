@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_card_get_name、snd_output_printf 的调用。
 // rea decompile_all
 // name: FUN_0016505c
 // address: 0x16505c

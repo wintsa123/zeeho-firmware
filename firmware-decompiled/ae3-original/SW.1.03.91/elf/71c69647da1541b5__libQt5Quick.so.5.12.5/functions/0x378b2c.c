@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffectSource：设置 TextureSize。
 // rea decompile_all
 // name: QQuickShaderEffectSource::setTextureSize
 // address: 0x378b2c

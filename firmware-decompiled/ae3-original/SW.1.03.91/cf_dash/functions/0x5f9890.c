@@ -1,3 +1,4 @@
+// 功能：记录熄屏事件并调用 FUN_005f97a8 将黑屏标志置为 1。
 // rea decompile_all
 // name: FUN_005f9890
 // address: 0x5f9890

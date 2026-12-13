@@ -1,3 +1,4 @@
+// 功能：调用 sub_internal_check_valid_buf 并返回其结果。
 // rea decompile_all
 // name: sub_internal_check_valid_buf
 // address: 0x103630

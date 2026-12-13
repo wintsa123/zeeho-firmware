@@ -1,3 +1,4 @@
+// 功能：写入 baudrate。
 // rea decompile_all
 // name: write_baudrate
 // address: 0x249e08

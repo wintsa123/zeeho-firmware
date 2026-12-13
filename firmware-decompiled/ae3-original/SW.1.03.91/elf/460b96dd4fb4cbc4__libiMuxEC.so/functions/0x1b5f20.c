@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、sysconf_get_config_dir_abi_cxx11_ 的调用。
 // rea decompile_all
 // name: FUN_001b5f20
 // address: 0x1b5f20

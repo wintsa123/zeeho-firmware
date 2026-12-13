@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 authdes_create。
 // rea decompile_all
 // name: <EXTERNAL>::authdes_create
 // address: 0x103f40

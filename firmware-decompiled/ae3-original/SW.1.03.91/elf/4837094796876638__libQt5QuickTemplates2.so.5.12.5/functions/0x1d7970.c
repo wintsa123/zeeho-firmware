@@ -1,3 +1,4 @@
+// 功能：QQuickTumblerAttached：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickTumblerAttached::metaObject
 // address: 0x1d7970

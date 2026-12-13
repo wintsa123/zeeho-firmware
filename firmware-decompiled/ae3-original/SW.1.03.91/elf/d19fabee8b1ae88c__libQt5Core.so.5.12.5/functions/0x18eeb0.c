@@ -1,3 +1,4 @@
+// 功能：ExceptionStore：设置 Exception。
 // rea decompile_all
 // name: QtPrivate::ExceptionStore::setException
 // address: 0x18eeb0

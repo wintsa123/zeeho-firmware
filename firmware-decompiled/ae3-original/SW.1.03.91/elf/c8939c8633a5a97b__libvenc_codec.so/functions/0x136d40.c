@@ -1,3 +1,4 @@
+// 功能：写入 MB_Pskip_flagInfo_CABAC。
 // rea decompile_all
 // name: writeMB_Pskip_flagInfo_CABAC
 // address: 0x136d40

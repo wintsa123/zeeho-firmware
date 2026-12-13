@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、BN_set_word 的调用。
 // rea decompile_all
 // name: FUN_002e1da4
 // address: 0x2e1da4

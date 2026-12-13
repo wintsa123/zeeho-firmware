@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 BsdLedSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setBsdLedSetting
 // address: 0x1e31e0

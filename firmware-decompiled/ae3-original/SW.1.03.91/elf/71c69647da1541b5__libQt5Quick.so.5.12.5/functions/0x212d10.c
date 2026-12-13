@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasY。
 // rea decompile_all
 // name: QQuickCurve::hasY
 // address: 0x212d10

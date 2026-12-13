@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_adb_interface。
 // rea decompile_all
 // name: is_adb_interface
 // address: 0x1e5ff0

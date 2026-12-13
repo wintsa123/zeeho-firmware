@@ -1,3 +1,4 @@
+// 功能：返回表达式 ((int)param_1 >> 0x1f ^ param_1) - ((int)param_1 >> 0x1f) 的值。
 // rea decompile_all
 // name: AW_FASTABS
 // address: 0x10dd14

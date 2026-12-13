@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlTypeLoader::isScriptLoaded。
 // rea decompile_all
 // name: QQmlEnginePrivate::isScriptLoaded
 // address: 0x2bffa8

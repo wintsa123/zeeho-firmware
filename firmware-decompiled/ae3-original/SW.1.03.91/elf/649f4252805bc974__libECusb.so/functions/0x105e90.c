@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libusb_get_device_list、libusb_get_device_descriptor 的调用。
 // rea decompile_all
 // name: libusb_open_device_with_vid_pid
 // address: 0x105e90

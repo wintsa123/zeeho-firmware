@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaMethod::parameterNames。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaMethod::parameterNames
 // address: 0x1b2d20

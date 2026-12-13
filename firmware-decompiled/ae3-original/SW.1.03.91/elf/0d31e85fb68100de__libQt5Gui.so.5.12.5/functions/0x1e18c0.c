@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkCreateSemaphore。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkCreateSemaphore
 // address: 0x1e18c0

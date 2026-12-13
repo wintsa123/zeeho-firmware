@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_string、xdr_bytes 的调用。
 // rea decompile_all
 // name: xdr_ypreq_key
 // address: 0x104238

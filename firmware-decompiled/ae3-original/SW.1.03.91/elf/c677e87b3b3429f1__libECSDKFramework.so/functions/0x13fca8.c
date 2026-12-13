@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PhoneAudioStart 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPhoneAudioStart
 // address: 0x13fca8

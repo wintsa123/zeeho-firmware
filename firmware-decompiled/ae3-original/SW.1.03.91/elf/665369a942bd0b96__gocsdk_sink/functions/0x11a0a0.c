@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 avrcp_get_folder_items_offset_via_callback。
 // rea decompile_all
 // name: <EXTERNAL>::avrcp_get_folder_items_offset_via_callback
 // address: 0x11a0a0

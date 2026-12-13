@@ -1,3 +1,4 @@
+// 功能：unordered_map：查找指定内容。
 // rea decompile_all
 // name: std::unordered_map<mmi::notification::NotificationID2,mmi::notification::NotificationInfoConfig,std::hash<mmi::notification::NotificationID2>,std::equal_to<mmi::notification::NotificationID2>,std::allocator<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>>>::find
 // address: 0x17d830

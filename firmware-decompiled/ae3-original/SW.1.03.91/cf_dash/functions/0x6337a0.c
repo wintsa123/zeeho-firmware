@@ -1,3 +1,4 @@
+// 功能：调用 SettingData::bottomBarConfigChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006337a0
 // address: 0x6337a0

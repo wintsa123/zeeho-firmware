@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
 // rea decompile_all
 // name: dm_sm_read_local_oob_extended_data_req
 // address: 0x4fa09c

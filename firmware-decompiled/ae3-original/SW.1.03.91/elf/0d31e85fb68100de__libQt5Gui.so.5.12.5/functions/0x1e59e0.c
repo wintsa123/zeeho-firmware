@@ -1,3 +1,4 @@
+// 功能：QAccessible：更新 Accessibility。
 // rea decompile_all
 // name: QAccessible::updateAccessibility
 // address: 0x1e59e0

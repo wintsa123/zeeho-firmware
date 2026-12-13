@@ -1,3 +1,4 @@
+// 功能：将调用转交给 serialize。
 // rea decompile_all
 // name: QV4::Compiler::StringTableGenerator::serialize
 // address: 0x1b6280

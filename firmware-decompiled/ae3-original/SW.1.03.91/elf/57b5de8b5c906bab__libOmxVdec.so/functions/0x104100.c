@@ -1,3 +1,4 @@
+// 功能：读取 Port。
 // rea decompile_all
 // name: getPort
 // address: 0x104100

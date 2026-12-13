@@ -1,3 +1,4 @@
+// 功能：调用 IonPhy2vir 并返回其结果。
 // rea decompile_all
 // name: IonPhy2vir
 // address: 0x101060

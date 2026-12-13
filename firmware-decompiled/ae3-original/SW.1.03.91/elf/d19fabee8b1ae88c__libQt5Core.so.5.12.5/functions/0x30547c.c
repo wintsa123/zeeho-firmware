@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QCborStreamReader::_enterContainer_helper。
 // rea decompile_all
 // name: FUN_0030547c
 // address: 0x30547c

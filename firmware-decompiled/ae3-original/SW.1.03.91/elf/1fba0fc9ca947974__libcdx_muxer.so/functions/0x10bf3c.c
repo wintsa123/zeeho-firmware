@@ -1,3 +1,4 @@
+// 功能：设置 PlayTimeLength。
 // rea decompile_all
 // name: setPlayTimeLength
 // address: 0x10bf3c

@@ -1,3 +1,4 @@
+// 功能：HwDisplay：读取 ScreenOutputType。
 // rea decompile_all
 // name: android::HwDisplay::getScreenOutputType
 // address: 0x105414

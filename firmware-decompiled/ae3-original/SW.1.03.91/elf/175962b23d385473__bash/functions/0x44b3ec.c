@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_current_user_info、strlen 的调用。
 // rea decompile_all
 // name: make_default_mailpath
 // address: 0x44b3ec

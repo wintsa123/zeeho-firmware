@@ -1,3 +1,4 @@
+// 功能：wofstream：判断是否为 open。
 // rea decompile_all
 // name: std::wofstream::is_open
 // address: 0x19d240

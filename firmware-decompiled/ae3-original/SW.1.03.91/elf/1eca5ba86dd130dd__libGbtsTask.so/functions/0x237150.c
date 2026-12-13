@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_timer_cancel，不传入参数。
 // rea decompile_all
 // name: rfc_timer_cancel
 // address: 0x237150

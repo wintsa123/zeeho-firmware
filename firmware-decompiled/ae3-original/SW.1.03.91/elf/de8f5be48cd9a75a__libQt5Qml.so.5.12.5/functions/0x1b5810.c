@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_callGlobalLookup。
 // rea decompile_all
 // name: QV4::Runtime::method_callGlobalLookup
 // address: 0x1b5810

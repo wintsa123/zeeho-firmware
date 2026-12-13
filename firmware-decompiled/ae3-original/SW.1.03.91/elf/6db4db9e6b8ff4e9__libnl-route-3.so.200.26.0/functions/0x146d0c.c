@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001466d8。
 // rea decompile_all
 // name: rtnl_rule_build_delete_request
 // address: 0x146d0c

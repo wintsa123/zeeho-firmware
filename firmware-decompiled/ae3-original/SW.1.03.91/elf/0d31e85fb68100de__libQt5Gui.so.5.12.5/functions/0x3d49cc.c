@@ -1,3 +1,4 @@
+// 功能：QAccessiblePlugin：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QAccessiblePlugin::metaObject
 // address: 0x3d49cc

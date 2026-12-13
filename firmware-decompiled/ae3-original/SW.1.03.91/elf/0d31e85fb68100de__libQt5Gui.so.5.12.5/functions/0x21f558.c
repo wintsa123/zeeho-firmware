@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0021f350。
 // rea decompile_all
 // name: QKeySequence::encodeString
 // address: 0x21f558

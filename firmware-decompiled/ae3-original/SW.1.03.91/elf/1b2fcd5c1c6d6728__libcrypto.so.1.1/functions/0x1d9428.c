@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、ECPKPARAMETERS_free 的调用。
 // rea decompile_all
 // name: d2i_ECPKParameters
 // address: 0x1d9428

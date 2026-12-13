@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_ibegin。
 // rea decompile_all
 // name: std::string::_M_ibegin
 // address: 0x197190

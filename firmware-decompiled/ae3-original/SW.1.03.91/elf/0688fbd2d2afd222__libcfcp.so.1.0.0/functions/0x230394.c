@@ -1,3 +1,4 @@
+// 功能：CpUartHandler：写入 数据。
 // rea decompile_all
 // name: mmi::cp::CpUartHandler::writeData
 // address: 0x230394

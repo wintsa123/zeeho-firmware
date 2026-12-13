@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QOpenGL2PaintEngineEx::opacityChanged。
 // rea decompile_all
 // name: FUN_003b0e98
 // address: 0x3b0e98

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_register_targets。
 // rea decompile_all
 // name: libxt_NFQUEUE_init
 // address: 0x100bd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::type、QVariant::toList 的调用。
 // rea decompile_all
 // name: QJSValue::toString
 // address: 0x212e9c

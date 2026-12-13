@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sem_wait、clock_gettime 的调用。
 // rea decompile_all
 // name: SemTimedWait
 // address: 0x1033e4

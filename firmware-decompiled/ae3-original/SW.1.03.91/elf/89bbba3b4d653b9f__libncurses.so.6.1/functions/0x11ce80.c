@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wgetnstr、vsscanf 的调用。
 // rea decompile_all
 // name: vwscanw
 // address: 0x11ce80

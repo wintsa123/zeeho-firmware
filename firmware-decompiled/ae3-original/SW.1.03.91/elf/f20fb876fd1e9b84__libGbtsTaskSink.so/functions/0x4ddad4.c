@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、sm_data_sign_stage1 的调用。
 // rea decompile_all
 // name: sm_handle_data_sign_req
 // address: 0x4ddad4

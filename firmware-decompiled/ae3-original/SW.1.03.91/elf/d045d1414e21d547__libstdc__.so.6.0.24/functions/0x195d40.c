@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __throw_length_error。
 // rea decompile_all
 // name: std::__throw_length_error
 // address: 0x195d40

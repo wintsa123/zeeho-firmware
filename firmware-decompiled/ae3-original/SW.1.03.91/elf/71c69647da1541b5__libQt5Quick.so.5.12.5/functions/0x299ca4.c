@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGGeometryNode::QSGGeometryNode、QSGNode::setFlag 的调用。
 // rea decompile_all
 // name: FUN_00299ca4
 // address: 0x299ca4

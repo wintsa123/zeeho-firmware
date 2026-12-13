@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __wcsftime_l 的调用。
 // rea decompile_all
 // name: std::__timepunct<wchar_t>::_M_put
 // address: 0x1c9fb8

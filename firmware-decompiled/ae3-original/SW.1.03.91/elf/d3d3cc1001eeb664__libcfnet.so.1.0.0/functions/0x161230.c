@@ -1,3 +1,4 @@
+// 功能：构造 NetManager 对象。
 // rea decompile_all
 // name: mmi::net::NetManager::NetManager
 // address: 0x161230

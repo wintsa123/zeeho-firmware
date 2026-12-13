@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 scoped_lock、keys_match 的调用。
 // rea decompile_all
 // name: asio::detail::service_registry::do_use_service
 // address: 0x205d74

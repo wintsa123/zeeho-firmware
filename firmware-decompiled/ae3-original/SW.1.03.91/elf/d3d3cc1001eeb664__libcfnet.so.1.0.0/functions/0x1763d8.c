@@ -1,3 +1,4 @@
+// 功能：CFFuture：处理 Success 事件。
 // rea decompile_all
 // name: mmi::utils::CFFuture<std::vector<unsigned_char,std::allocator<unsigned_char>>>::onSuccess
 // address: 0x1763d8

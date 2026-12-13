@@ -1,3 +1,4 @@
+// 功能：设置 DefaultParameter。
 // rea decompile_all
 // name: setDefaultParameter
 // address: 0x102980

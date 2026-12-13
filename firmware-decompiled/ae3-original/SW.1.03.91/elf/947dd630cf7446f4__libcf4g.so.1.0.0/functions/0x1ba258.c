@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::four_g::BasicSimDateInfo>::shared_ptr<std::allocator<mmi::four_g::BasicSimDateInfo>,mmi::four_g::BasicSimDateInfo_const&>
 // address: 0x1ba258

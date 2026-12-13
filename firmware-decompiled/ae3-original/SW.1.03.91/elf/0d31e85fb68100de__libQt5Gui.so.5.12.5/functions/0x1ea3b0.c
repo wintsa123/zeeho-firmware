@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getNonUserInputWindowSystemEvent，不传入参数。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::getNonUserInputWindowSystemEvent
 // address: 0x1ea3b0

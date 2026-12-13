@@ -1,3 +1,4 @@
+// 功能：构造 move_iterator 对象。
 // rea decompile_all
 // name: std::move_iterator<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>*>::move_iterator
 // address: 0x231960

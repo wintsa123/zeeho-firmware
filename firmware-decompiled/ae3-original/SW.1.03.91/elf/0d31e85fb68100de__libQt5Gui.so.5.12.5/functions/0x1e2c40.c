@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：添加 BrushPattern。
 // rea decompile_all
 // name: QPdfEnginePrivate::addBrushPattern
 // address: 0x1e2c40

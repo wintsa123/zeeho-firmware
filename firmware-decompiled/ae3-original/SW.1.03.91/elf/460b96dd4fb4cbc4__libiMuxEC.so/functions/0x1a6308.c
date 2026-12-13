@@ -1,3 +1,4 @@
+// 功能：imuxUsbDevice：读取 usb_speed。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::get_usb_speed
 // address: 0x1a6308

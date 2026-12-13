@@ -1,3 +1,4 @@
+// 功能：QQuickStylePrivate：判断是否为 CustomStyle。
 // rea decompile_all
 // name: QQuickStylePrivate::isCustomStyle
 // address: 0x11f1f0

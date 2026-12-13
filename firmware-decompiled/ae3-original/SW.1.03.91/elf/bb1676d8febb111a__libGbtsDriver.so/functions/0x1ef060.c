@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 select、syscall 的调用。
 // rea decompile_all
 // name: fw_upload_ComReadChar_Linux
 // address: 0x1ef060

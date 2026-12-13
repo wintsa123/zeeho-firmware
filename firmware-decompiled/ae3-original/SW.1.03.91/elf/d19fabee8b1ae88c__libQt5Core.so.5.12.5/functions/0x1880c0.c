@@ -1,3 +1,4 @@
+// 功能：将调用转交给 arguments。
 // rea decompile_all
 // name: QCoreApplication::arguments
 // address: 0x1880c0

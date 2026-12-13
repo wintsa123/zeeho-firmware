@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Compiler::Codegen::statement。
 // rea decompile_all
 // name: FUN_001ebff8
 // address: 0x1ebff8

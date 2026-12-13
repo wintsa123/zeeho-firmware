@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：写入 PageRoot。
 // rea decompile_all
 // name: QPdfEnginePrivate::writePageRoot
 // address: 0x3503c8

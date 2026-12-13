@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS12_get0_mac。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS12_get0_mac
 // address: 0x41d7d0

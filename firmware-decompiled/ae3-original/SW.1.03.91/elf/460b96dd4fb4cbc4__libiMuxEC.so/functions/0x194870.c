@@ -1,3 +1,4 @@
+// 功能：调用 DSO_METHOD_dlfcn 并返回其结果。
 // rea decompile_all
 // name: DSO_METHOD_dlfcn
 // address: 0x194870

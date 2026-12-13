@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 remove、QChar::toCaseFolded 的调用。
 // rea decompile_all
 // name: QString::replace
 // address: 0x2037dc

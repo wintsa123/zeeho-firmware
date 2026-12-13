@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、platform_device_register 的调用。
 // rea decompile_all
 // name: ieee80211_ble_dev_register
 // address: 0x14a198

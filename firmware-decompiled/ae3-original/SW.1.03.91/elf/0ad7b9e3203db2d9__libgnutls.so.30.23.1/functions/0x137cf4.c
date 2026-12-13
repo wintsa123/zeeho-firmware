@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、gnutls_error_is_fatal 的调用。
 // rea decompile_all
 // name: FUN_00137cf4
 // address: 0x137cf4

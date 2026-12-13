@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CipherInit_ex 的调用。
 // rea decompile_all
 // name: FUN_00248da0
 // address: 0x248da0

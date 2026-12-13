@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_chain_check_suiteb。
 // rea decompile_all
 // name: <EXTERNAL>::X509_chain_check_suiteb
 // address: 0x11ce10

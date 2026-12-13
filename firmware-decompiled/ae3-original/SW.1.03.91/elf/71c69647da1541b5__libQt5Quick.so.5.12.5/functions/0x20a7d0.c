@@ -1,3 +1,4 @@
+// 功能：将调用转交给 internalDelete。
 // rea decompile_all
 // name: QQuickTextInputPrivate::internalDelete
 // address: 0x20a7d0

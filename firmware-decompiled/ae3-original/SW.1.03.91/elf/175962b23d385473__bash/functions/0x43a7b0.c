@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 signal_is_trapped、signal_is_hard_ignored 的调用。
 // rea decompile_all
 // name: default_tty_job_signals
 // address: 0x43a7b0

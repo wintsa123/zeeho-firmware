@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QFontEngineMulti::shouldLoadFontEngineForCharacter
 // address: 0x270b30

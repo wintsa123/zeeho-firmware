@@ -1,3 +1,4 @@
+// 功能：析构 Content 对象。
 // rea decompile_all
 // name: ECVariant::Content<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::~Content
 // address: 0x173018

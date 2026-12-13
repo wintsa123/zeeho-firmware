@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::__detail::_Node_iterator<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>,false,false>>
 // address: 0x21c4c0

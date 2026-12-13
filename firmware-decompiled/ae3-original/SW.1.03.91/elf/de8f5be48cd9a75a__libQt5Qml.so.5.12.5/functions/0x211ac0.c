@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newObject、QJSValue::QJSValue 的调用。
 // rea decompile_all
 // name: QJSEngine::newObject
 // address: 0x211ac0

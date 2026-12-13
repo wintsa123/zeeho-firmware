@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_xForm_helper。
 // rea decompile_all
 // name: qt_xForm_helper
 // address: 0x1ece60

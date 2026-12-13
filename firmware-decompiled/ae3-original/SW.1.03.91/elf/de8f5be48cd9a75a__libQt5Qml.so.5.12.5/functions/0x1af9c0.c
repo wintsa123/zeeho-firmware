@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parentChanged。
 // rea decompile_all
 // name: QQmlData::parentChanged
 // address: 0x1af9c0

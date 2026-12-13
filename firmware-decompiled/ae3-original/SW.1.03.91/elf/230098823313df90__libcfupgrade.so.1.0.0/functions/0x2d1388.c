@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::upgrade::UpgradeRpcClientListener>::construct<mmi::upgrade::UpgradeRpcClientListener,mmi::upgrade::UpgradeManager*>
 // address: 0x2d1388

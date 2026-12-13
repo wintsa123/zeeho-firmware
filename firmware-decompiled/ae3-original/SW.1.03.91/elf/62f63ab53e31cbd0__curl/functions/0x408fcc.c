@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_version_info、curl_strequal 的调用。
 // rea decompile_all
 // name: FUN_00408fcc
 // address: 0x408fcc

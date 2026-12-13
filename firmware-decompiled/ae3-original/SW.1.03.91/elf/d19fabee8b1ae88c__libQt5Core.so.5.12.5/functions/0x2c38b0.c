@@ -1,3 +1,4 @@
+// 功能：QLibrary：设置 FileNameAndVersion。
 // rea decompile_all
 // name: QLibrary::setFileNameAndVersion
 // address: 0x2c38b0

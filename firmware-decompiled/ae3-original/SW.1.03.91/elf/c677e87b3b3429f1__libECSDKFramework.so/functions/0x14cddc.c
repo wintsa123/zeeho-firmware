@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、ECSDKFrameWork::ICustomDataReceiverImpl::initialize 的调用。
 // rea decompile_all
 // name: FUN_0014cddc
 // address: 0x14cddc

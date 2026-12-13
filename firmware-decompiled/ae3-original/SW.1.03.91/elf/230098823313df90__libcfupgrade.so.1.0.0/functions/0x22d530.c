@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<UDSDevice::OneProgramData,std::move_iterator<UDSDevice::OneProgramData*>>
 // address: 0x22d530

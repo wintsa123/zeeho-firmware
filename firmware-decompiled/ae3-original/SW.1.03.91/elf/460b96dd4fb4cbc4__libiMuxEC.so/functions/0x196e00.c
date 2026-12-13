@@ -1,3 +1,4 @@
+// 功能：调用 X509_check_private_key 并返回其结果。
 // rea decompile_all
 // name: X509_check_private_key
 // address: 0x196e00

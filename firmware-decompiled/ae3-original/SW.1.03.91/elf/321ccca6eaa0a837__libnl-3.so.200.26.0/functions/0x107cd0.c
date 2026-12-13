@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nlmsg_inherit，不传入参数。
 // rea decompile_all
 // name: nlmsg_inherit
 // address: 0x107cd0

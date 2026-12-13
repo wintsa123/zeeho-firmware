@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x400。
 // rea decompile_all
 // name: FUN_00251f50
 // address: 0x251f50

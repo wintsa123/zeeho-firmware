@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：调整大小 Content。
 // rea decompile_all
 // name: QQuickControlPrivate::resizeContent
 // address: 0x189260

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ip6tc_get_target。
 // rea decompile_all
 // name: <EXTERNAL>::ip6tc_get_target
 // address: 0x402f80

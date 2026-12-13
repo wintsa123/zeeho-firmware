@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nfnl_exp_test_l4protonum
 // address: 0x10fbd8

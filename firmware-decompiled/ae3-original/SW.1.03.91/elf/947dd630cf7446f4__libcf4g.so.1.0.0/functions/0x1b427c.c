@@ -1,3 +1,4 @@
+// 功能：解引用 __shared_ptr_access 以访问所指对象。
 // rea decompile_all
 // name: std::__shared_ptr_access<std::vector<unsigned_char,std::allocator<unsigned_char>>,(__gnu_cxx::_Lock_policy)2,false,false>::operator*
 // address: 0x1b427c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: bashline_set_event_hook
 // address: 0x45aa64

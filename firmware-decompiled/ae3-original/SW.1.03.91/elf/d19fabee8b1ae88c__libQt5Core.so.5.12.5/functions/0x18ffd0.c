@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endGroup。
 // rea decompile_all
 // name: QSettings::endGroup
 // address: 0x18ffd0

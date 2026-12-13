@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 MouseEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleMouseEvent<QWindowSystemInterface::AsynchronousDelivery>
 // address: 0x1e4840

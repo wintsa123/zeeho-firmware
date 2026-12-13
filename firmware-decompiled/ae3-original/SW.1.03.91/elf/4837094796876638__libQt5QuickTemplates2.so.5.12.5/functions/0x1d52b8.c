@@ -1,3 +1,4 @@
+// 功能：QQuickTextField：设置 Palette。
 // rea decompile_all
 // name: QQuickTextField::setPalette
 // address: 0x1d52b8

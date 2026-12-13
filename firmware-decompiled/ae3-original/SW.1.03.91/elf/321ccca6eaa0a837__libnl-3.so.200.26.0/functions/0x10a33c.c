@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nla_put。
 // rea decompile_all
 // name: nla_put_s8
 // address: 0x10a33c

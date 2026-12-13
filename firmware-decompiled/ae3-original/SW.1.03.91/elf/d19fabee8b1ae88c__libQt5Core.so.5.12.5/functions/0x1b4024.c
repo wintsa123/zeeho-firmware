@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QByteArrayMatcher::QByteArrayMatcher。
 // rea decompile_all
 // name: FUN_001b4024
 // address: 0x1b4024

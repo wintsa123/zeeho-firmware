@@ -1,3 +1,4 @@
+// 功能：构造 QQuickHandlerPoint 对象。
 // rea decompile_all
 // name: QQuickHandlerPoint::QQuickHandlerPoint
 // address: 0x3ab8a0

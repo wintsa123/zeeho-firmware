@@ -1,3 +1,4 @@
+// 功能：构建 huff_tree。
 // rea decompile_all
 // name: build_huff_tree
 // address: 0x106b5c

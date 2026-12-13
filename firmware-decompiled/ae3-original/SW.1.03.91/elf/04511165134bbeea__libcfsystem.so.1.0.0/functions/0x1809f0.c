@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::system::SystemRpcRequestHandler>::construct<mmi::system::SystemRpcRequestHandler,mmi::system::SystemManagerService*>
 // address: 0x1809f0

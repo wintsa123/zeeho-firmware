@@ -1,3 +1,4 @@
+// 功能：复制指定字节数的内存 并返回调用结果。
 // rea decompile_all
 // name: wmemcpy
 // address: 0x180b18

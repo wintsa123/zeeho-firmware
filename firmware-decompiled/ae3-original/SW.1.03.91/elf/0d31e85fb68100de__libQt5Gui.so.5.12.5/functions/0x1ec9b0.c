@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_memrotate270。
 // rea decompile_all
 // name: qt_memrotate270
 // address: 0x1ec9b0

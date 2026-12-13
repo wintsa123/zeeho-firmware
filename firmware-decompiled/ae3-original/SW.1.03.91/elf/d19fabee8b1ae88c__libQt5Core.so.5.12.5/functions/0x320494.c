@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::count 的调用。
 // rea decompile_all
 // name: QXmlStreamWriter::autoFormattingIndent
 // address: 0x320494

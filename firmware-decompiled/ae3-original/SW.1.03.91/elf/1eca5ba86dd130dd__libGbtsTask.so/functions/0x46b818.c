@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtGattReadMultiReq 消息。
 // rea decompile_all
 // name: CsrBtGattReadMultiReqDes
 // address: 0x46b818

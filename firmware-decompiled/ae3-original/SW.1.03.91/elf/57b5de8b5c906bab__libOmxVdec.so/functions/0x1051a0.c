@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 doStateIdle2Pause 的调用。
 // rea decompile_all
 // name: doStateExecuting2Pause
 // address: 0x1051a0

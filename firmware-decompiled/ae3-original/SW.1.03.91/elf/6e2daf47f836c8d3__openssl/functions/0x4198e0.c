@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS5_pbe2_set_iv。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS5_pbe2_set_iv
 // address: 0x4198e0

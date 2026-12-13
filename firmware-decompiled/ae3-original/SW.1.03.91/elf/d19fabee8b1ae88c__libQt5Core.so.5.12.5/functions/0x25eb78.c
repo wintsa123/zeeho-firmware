@@ -1,3 +1,4 @@
+// 功能：QIODevice：写入 ChannelCount。
 // rea decompile_all
 // name: QIODevice::writeChannelCount
 // address: 0x25eb78

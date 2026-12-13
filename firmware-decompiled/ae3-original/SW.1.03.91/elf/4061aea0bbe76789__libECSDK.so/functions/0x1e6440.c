@@ -1,3 +1,4 @@
+// 功能：将调用转交给 select。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::select
 // address: 0x1e6440

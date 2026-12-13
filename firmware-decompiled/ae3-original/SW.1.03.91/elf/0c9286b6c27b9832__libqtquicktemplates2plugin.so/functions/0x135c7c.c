@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickSwipeDelegate::QQuickSwipeDelegate 的调用。
 // rea decompile_all
 // name: FUN_00135c7c
 // address: 0x135c7c

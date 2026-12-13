@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：读取 ScreenBrightnessFromHardware。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::getScreenBrightnessFromHardware
 // address: 0x1c4530

@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ParallelWorldCache 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onParallelWorldCache
 // address: 0x140bf0

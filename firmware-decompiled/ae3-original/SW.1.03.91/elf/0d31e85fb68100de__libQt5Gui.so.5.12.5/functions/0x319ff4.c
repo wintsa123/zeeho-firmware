@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QMatrix::mapRect
 // address: 0x319ff4

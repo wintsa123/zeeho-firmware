@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlAdaptorModel::useImportVersion。
 // rea decompile_all
 // name: QQmlTableInstanceModel::useImportVersion
 // address: 0x33afbc

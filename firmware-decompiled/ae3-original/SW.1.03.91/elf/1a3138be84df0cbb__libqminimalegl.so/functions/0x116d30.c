@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformOpenGLContext::parseOpenGLVersion。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformOpenGLContext::parseOpenGLVersion
 // address: 0x116d30

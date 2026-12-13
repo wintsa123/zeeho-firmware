@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchDevice::capabilities。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchDevice::capabilities
 // address: 0x11c8f0

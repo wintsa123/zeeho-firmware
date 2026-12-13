@@ -1,3 +1,4 @@
+// 功能：Muxer：创建 Instance。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::createInstance
 // address: 0x1abec0

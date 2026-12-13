@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickShape::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickShape::metaObject
 // address: 0x104660

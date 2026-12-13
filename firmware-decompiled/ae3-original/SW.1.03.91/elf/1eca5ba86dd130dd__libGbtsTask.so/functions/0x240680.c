@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pdestroy_array，不传入参数。
 // rea decompile_all
 // name: pdestroy_array
 // address: 0x240680

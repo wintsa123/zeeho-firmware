@@ -1,3 +1,4 @@
+// 功能：将调用转交给 elideFormats。
 // rea decompile_all
 // name: QQuickTextPrivate::elideFormats
 // address: 0x20a270

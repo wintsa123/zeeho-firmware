@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlEngine::contextForObject。
 // rea decompile_all
 // name: QtQml::qmlContext
 // address: 0x2bfa48

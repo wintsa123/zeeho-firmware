@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x58 处的字段。
 // rea decompile_all
 // name: BIO_meth_get_callback_ctrl
 // address: 0x194ae4

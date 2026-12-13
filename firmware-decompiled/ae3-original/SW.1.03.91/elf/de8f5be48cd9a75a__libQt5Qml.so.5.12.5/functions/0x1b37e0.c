@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDateTime::QDateTime。
 // rea decompile_all
 // name: <EXTERNAL>::QDateTime::QDateTime
 // address: 0x1b37e0

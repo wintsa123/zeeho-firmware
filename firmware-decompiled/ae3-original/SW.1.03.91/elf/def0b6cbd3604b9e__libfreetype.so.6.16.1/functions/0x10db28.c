@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv 的调用。
 // rea decompile_all
 // name: FT_Set_Default_Properties
 // address: 0x10db28

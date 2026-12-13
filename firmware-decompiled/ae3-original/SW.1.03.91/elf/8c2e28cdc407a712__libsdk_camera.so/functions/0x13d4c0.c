@@ -1,3 +1,4 @@
+// 功能：CameraHardware：判断是否为 RecordingEnabled。
 // rea decompile_all
 // name: android::CameraHardware::isRecordingEnabled
 // address: 0x13d4c0

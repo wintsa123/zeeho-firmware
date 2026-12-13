@@ -1,3 +1,4 @@
+// 功能：QQuickPathCubic：设置 Control1Y。
 // rea decompile_all
 // name: QQuickPathCubic::setControl1Y
 // address: 0x20c6c0

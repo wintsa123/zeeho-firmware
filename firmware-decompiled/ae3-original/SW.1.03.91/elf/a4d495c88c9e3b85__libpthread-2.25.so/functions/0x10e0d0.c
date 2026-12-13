@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pthread_barrierattr_getpshared
 // address: 0x10e0d0

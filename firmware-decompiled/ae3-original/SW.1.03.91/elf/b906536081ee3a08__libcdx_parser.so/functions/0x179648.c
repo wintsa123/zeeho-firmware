@@ -1,3 +1,4 @@
+// 功能：设置 String。
 // rea decompile_all
 // name: setString
 // address: 0x179648

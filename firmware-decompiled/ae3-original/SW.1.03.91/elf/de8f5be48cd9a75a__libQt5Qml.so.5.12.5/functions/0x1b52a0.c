@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compileModule。
 // rea decompile_all
 // name: QV4::ExecutionEngine::compileModule
 // address: 0x1b52a0

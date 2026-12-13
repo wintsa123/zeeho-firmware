@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_benign_error 的调用。
 // rea decompile_all
 // name: png_read_end
 // address: 0x10f448

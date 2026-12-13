@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scan_frames。
 // rea decompile_all
 // name: QTextDocumentPrivate::scan_frames
 // address: 0x1e35a0

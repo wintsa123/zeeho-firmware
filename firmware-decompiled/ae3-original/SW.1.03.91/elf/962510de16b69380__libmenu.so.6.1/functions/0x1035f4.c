@@ -1,3 +1,4 @@
+// 功能：设置 item_init。
 // rea decompile_all
 // name: set_item_init
 // address: 0x1035f4

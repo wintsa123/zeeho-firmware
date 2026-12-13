@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::amText。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::amText
 // address: 0x1aebf0

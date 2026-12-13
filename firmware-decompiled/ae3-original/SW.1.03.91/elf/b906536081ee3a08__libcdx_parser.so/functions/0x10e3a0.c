@@ -1,3 +1,4 @@
+// 功能：调用 EndianConvert 并返回其结果。
 // rea decompile_all
 // name: EndianConvert
 // address: 0x10e3a0

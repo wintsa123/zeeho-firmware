@@ -1,3 +1,4 @@
+// 功能：调用 QQuickDelayButton::delayChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001dc850
 // address: 0x1dc850

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::__cxx11::money_put::_M_insert。
 // rea decompile_all
 // name: FUN_00252de0
 // address: 0x252de0

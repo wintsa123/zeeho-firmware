@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_MEM_grow_clean、ERR_put_error 的调用。
 // rea decompile_all
 // name: ssl_add_cert_chain
 // address: 0x1f9848

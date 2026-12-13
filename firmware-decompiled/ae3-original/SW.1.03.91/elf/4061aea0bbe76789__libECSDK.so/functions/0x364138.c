@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new__、std::string::copy 的调用。
 // rea decompile_all
 // name: std::__facet_shims::__moneypunct_fill_cache<char,true>
 // address: 0x364138

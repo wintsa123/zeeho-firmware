@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_socket_set_buffer_size。
 // rea decompile_all
 // name: <EXTERNAL>::nl_socket_set_buffer_size
 // address: 0x405080

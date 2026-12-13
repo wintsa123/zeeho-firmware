@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pipe2、fork 的调用。
 // rea decompile_all
 // name: FUN_00285350
 // address: 0x285350

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_bad_cast、xsputn 的调用。
 // rea decompile_all
 // name: std::filebuf::_M_convert_to_external
 // address: 0x10763e0

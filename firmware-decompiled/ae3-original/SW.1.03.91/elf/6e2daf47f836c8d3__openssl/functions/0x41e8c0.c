@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CTX_set_tlsext_max_fragment_length。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CTX_set_tlsext_max_fragment_length
 // address: 0x41e8c0

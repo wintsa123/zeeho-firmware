@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_node_value_base 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<std::__cxx11::string_const,std::shared_ptr<void>>>::_Hash_node_value_base
 // address: 0x21c398

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getActiveConnection、builtin_strncpy 的调用。
 // rea decompile_all
 // name: hfg_cancelconnect
 // address: 0x325fa4

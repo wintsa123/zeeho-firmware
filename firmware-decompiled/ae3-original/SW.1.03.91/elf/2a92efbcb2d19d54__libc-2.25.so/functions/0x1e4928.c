@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: inet6_rth_segments
 // address: 0x1e4928

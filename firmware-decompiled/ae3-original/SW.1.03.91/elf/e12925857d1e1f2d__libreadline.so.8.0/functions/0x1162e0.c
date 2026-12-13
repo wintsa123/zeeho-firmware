@@ -1,3 +1,4 @@
+// 功能：将调用转交给 readline_internal_setup，不传入参数。
 // rea decompile_all
 // name: readline_internal_setup
 // address: 0x1162e0

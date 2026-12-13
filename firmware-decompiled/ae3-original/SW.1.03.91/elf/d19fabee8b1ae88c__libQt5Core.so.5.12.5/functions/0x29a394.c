@@ -1,3 +1,4 @@
+// 功能：将调用转交给 modelAboutToBeReset。
 // rea decompile_all
 // name: QAbstractItemModel::beginResetModel
 // address: 0x29a394

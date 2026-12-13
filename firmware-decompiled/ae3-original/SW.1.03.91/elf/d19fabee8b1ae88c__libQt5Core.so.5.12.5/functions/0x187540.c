@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 StdCppSet。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setStdCppSet
 // address: 0x187540

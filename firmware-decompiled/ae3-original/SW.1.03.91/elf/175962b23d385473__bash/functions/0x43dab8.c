@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close、initialize_job_control 的调用。
 // rea decompile_all
 // name: restart_job_control
 // address: 0x43dab8

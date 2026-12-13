@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(ushort *)(*(long *)(this + 8) + 0x70) >> 7 & 3 的值。
 // rea decompile_all
 // name: QSGTexture::mipmapFiltering
 // address: 0x270fdc

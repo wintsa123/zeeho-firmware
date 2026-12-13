@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHoghSdPrimHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHoghSdPrimHandler
 // address: 0x23bff0

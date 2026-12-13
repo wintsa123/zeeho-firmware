@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isRelative。
 // rea decompile_all
 // name: QFileInfo::isRelative
 // address: 0x187650

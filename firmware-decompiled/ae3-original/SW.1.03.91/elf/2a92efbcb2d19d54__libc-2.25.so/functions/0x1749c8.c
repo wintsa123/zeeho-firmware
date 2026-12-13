@@ -1,3 +1,4 @@
+// 功能：分配清零的内存。
 // rea decompile_all
 // name: calloc
 // address: 0x1749c8

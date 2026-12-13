@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QElapsedTimer::isValid、QElapsedTimer::elapsed 的调用。
 // rea decompile_all
 // name: FUN_003be75c
 // address: 0x3be75c

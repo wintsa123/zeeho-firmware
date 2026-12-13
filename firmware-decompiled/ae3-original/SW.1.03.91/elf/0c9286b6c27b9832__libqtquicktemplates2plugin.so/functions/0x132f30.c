@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickComboBox::keyPressEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickComboBox::keyPressEvent
 // address: 0x132f30

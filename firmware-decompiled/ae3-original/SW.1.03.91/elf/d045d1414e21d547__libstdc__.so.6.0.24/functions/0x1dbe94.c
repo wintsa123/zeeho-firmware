@@ -1,3 +1,4 @@
+// 功能：等待线程结束 并返回调用结果。
 // rea decompile_all
 // name: FUN_001dbe94
 // address: 0x1dbe94

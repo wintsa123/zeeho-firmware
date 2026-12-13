@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_version_to_entry、gnutls_sign_get_name 的调用。
 // rea decompile_all
 // name: FUN_001cdedc
 // address: 0x1cdedc

@@ -1,3 +1,4 @@
+// 功能：AudioCapThread：停止 Audio。
 // rea decompile_all
 // name: AudioCapThread::stopAudio
 // address: 0x10a478

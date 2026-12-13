@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 可见性。
 // rea decompile_all
 // name: QQuickItem::setVisible
 // address: 0x2b1194

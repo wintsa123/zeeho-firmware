@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_remote_ssp_controller_support，不传入参数。
 // rea decompile_all
 // name: dm_sm_remote_ssp_controller_support
 // address: 0x241640

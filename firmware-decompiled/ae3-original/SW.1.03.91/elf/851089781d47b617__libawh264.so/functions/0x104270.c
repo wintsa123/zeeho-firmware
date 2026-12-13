@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ConfigureSliceRegister。
 // rea decompile_all
 // name: H264ConfigureSliceRegister
 // address: 0x104270

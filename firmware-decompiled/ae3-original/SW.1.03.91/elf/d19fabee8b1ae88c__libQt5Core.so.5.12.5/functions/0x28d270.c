@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::event 的调用。
 // rea decompile_all
 // name: QSettings::event
 // address: 0x28d270

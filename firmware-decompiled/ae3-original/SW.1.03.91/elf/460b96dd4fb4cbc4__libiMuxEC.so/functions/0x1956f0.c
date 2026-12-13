@@ -1,3 +1,4 @@
+// 功能：调用 NCONF_default 并返回其结果。
 // rea decompile_all
 // name: NCONF_default
 // address: 0x1956f0

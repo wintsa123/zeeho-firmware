@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY2PKCS8、PKCS8_add_keyusage 的调用。
 // rea decompile_all
 // name: PKCS12_add_key
 // address: 0x240a48

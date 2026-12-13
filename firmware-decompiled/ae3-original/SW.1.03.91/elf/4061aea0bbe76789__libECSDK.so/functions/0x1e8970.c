@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reportLicenseAuthFail。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::reportLicenseAuthFail
 // address: 0x1e8970

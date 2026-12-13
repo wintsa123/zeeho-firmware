@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtQml::qmlEngine、QtQml::qmlWarning 的调用。
 // rea decompile_all
 // name: QQuickItem::grabToImage
 // address: 0x346e44

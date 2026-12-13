@@ -1,3 +1,4 @@
+// 功能：构造 csb_tx_timeout_rsp 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_csb_tx_timeout_rsp
 // address: 0x500b2c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_string_value、atoi 的调用。
 // rea decompile_all
 // name: sv_opterr
 // address: 0x431a80

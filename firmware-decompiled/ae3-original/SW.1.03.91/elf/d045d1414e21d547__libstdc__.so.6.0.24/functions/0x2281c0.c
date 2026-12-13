@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0022f168、FUN_0019c044。
 // rea decompile_all
 // name: std::num_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::_M_group_float
 // address: 0x2281c0

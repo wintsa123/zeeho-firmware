@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cursorVisibleChanged。
 // rea decompile_all
 // name: QQuickTextInput::cursorVisibleChanged
 // address: 0x216170

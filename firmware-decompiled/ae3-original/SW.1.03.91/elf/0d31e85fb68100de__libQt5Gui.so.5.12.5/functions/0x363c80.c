@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDataStream::QDataStream、QDataStream::setByteOrder 的调用。
 // rea decompile_all
 // name: QRegion::exec
 // address: 0x363c80

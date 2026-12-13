@@ -1,3 +1,4 @@
+// 功能：析构 DebugMessageController 对象。
 // rea decompile_all
 // name: DebugMessageController::~DebugMessageController
 // address: 0x5fcda0

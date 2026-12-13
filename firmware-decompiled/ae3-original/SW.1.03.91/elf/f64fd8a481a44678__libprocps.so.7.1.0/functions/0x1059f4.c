@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
 // rea decompile_all
 // name: tty_to_dev
 // address: 0x1059f4

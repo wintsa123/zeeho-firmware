@@ -1,3 +1,4 @@
+// 功能：发出 QQuickImageResponse 的 finished 信号。
 // rea decompile_all
 // name: QQuickImageResponse::finished
 // address: 0x247c5c

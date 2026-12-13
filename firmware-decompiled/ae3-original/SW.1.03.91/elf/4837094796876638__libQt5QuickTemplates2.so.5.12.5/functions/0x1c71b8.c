@@ -1,3 +1,4 @@
+// 功能：QQuickSpinBox：处理按键按下事件。
 // rea decompile_all
 // name: QQuickSpinBox::keyPressEvent
 // address: 0x1c71b8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endInsertColumns。
 // rea decompile_all
 // name: QAbstractItemModel::endInsertColumns
 // address: 0x18c950

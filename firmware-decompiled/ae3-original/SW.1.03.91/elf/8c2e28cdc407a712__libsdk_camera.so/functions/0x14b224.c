@@ -1,3 +1,4 @@
+// 功能：构造 DoSavePictureThread 对象。
 // rea decompile_all
 // name: android::CallbackNotifier::DoSavePictureThread::DoSavePictureThread
 // address: 0x14b224

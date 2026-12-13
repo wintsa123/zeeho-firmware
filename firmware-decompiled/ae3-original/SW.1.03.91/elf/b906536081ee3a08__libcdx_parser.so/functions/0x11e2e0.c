@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamTell、CdxStreamRead 的调用。
 // rea decompile_all
 // name: AsfGetPacket
 // address: 0x11e2e0

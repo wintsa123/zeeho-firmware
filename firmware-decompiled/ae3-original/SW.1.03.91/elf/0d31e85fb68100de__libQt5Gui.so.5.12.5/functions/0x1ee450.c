@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pageLayout，不传入参数。
 // rea decompile_all
 // name: QPagedPaintDevice::pageLayout
 // address: 0x1ee450

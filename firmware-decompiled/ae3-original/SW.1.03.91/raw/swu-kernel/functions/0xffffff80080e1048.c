@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 == &DAT_ffffff80089d9658 的值。
 // rea decompile_all
 // name: FUN_ffffff80080e1048
 // address: 0xffffff80080e1048

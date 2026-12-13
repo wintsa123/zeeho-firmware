@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::makeCurrent、QOpenGLContext::doneCurrent 的调用。
 // rea decompile_all
 // name: FUN_003a1d60
 // address: 0x3a1d60

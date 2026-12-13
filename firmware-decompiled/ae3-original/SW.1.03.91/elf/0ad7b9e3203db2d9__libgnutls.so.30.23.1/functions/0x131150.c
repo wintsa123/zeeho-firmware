@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _dsa_validate_dss_pq，不传入参数。
 // rea decompile_all
 // name: _dsa_validate_dss_pq
 // address: 0x131150

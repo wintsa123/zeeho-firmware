@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、if_nametoindex 的调用。
 // rea decompile_all
 // name: FUN_00432d48
 // address: 0x432d48

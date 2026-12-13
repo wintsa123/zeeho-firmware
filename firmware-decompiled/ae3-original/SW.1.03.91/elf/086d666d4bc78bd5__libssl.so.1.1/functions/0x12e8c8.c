@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_0017d4e8 的操作。
 // rea decompile_all
 // name: SSL_COMP_set0_compression_methods
 // address: 0x12e8c8

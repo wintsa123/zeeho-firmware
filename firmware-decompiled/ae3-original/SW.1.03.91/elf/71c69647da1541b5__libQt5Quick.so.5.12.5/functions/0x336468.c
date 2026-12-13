@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 nextPageAction 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::nextPageAction
 // address: 0x336468

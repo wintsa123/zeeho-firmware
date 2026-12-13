@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wstring::reserve、wstring::assign 的调用。
 // rea decompile_all
 // name: std::wstringbuf::overflow
 // address: 0x1036388

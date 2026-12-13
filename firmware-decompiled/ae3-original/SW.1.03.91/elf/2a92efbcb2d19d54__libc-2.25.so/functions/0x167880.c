@@ -1,3 +1,4 @@
+// 功能：打开 wmemstream。
 // rea decompile_all
 // name: open_wmemstream
 // address: 0x167880

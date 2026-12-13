@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 宽度。
 // rea decompile_all
 // name: QQuickItem::setWidth
 // address: 0x2b1dac

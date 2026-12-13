@@ -1,3 +1,4 @@
+// 功能：将调用转交给 platformName。
 // rea decompile_all
 // name: QGuiApplication::platformName
 // address: 0x1e3550

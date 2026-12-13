@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::chrono::_V2::system_clock::now、std::chrono::_V2::system_clock::to_time_t 的调用。
 // rea decompile_all
 // name: mmi::log::LogService::getTimestamp[abi:cxx11]
 // address: 0x16a05c

@@ -1,3 +1,4 @@
+// 功能：调用 capacity 并返回其结果。
 // rea decompile_all
 // name: android::VectorImpl::capacity
 // address: 0x109800

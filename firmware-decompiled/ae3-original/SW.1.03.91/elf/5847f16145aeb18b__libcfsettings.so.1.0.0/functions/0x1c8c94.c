@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：解析 NoOperationFeedback。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::parseNoOperationFeedback
 // address: 0x1c8c94

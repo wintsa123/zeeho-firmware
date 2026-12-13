@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focalXChanged。
 // rea decompile_all
 // name: QQuickShapeRadialGradient::focalXChanged
 // address: 0x110c50

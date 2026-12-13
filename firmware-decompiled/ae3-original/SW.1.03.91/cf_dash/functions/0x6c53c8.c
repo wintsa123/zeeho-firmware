@@ -1,3 +1,4 @@
+// 功能：析构 ConverterFunctor 对象。
 // rea decompile_all
 // name: QtPrivate::ConverterFunctor<QList<int>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<QList<int>>>::~ConverterFunctor
 // address: 0x6c53c8

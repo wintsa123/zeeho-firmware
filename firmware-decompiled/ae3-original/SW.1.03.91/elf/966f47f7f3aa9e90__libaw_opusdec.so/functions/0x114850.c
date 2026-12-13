@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 celt_rsqrt_norm、LZCOUNT 的调用。
 // rea decompile_all
 // name: renormalise_vector
 // address: 0x114850

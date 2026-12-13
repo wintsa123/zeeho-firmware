@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制指定字节数的内存、向有长度限制的缓冲区写入格式化文本的操作。
 // rea decompile_all
 // name: FUN_00512bfc
 // address: 0x512bfc

@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalRectangleNode：更新 Geometry。
 // rea decompile_all
 // name: QSGBasicInternalRectangleNode::updateGeometry
 // address: 0x204370

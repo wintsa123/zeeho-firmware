@@ -1,3 +1,4 @@
+// 功能：OurReader：读取 StringSingleQuote。
 // rea decompile_all
 // name: Json::OurReader::readStringSingleQuote
 // address: 0x1e44c0

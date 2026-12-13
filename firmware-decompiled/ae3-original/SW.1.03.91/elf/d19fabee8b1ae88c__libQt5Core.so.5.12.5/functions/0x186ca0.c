@@ -1,3 +1,4 @@
+// 功能：将调用转交给 absoluteSignalCount。
 // rea decompile_all
 // name: QMetaObjectPrivate::absoluteSignalCount
 // address: 0x186ca0

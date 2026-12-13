@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invalidatePersistentIndexes。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::invalidatePersistentIndexes
 // address: 0x185380

@@ -1,3 +1,4 @@
+// 功能：构造 __shared_count 对象。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>,unsigned_long&,mmi::notification::NotificationID2&,mmi::notification::NotificationType2&,bool&,bool&>
 // address: 0x1dd7bc

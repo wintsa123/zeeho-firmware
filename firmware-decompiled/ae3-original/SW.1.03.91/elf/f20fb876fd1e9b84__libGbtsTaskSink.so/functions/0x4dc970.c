@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_privacy_generate_nonresolvable_private_address 的调用。
 // rea decompile_all
 // name: sm_generate_static_address
 // address: 0x4dc970

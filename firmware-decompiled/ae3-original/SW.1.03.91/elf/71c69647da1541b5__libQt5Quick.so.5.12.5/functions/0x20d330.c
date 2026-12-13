@@ -1,3 +1,4 @@
+// 功能：将调用转交给 increaseAction。
 // rea decompile_all
 // name: QQuickAccessibleAttached::increaseAction
 // address: 0x20d330

@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(undefined8 **)(this + 8) 的值。
 // rea decompile_all
 // name: QPlatformBackingStore::window
 // address: 0x3782c8

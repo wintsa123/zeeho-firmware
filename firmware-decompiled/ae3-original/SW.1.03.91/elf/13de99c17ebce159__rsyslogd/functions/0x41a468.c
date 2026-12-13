@@ -1,3 +1,4 @@
+// 功能：读取 HOSTNAMELen。
 // rea decompile_all
 // name: getHOSTNAMELen
 // address: 0x41a468

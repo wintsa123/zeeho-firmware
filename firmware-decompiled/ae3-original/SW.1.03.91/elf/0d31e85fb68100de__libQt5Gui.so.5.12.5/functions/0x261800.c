@@ -1,3 +1,4 @@
+// 功能：QMovie：设置 Device。
 // rea decompile_all
 // name: QMovie::setDevice
 // address: 0x261800

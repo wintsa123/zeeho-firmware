@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_CRL_get0_by_cert 的调用。
 // rea decompile_all
 // name: FUN_002799b4
 // address: 0x2799b4

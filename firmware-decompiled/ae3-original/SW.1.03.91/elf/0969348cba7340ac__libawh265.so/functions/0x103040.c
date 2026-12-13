@@ -1,3 +1,4 @@
+// 功能：调用 HevcGetSEHardware 并返回其结果。
 // rea decompile_all
 // name: HevcGetSEHardware
 // address: 0x103040

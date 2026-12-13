@@ -1,3 +1,4 @@
+// 功能：QTextFormat：设置 Property。
 // rea decompile_all
 // name: QTextFormat::setProperty
 // address: 0x29ad98

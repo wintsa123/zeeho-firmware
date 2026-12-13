@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RC2_set_key。
 // rea decompile_all
 // name: <EXTERNAL>::RC2_set_key
 // address: 0x41c2a0

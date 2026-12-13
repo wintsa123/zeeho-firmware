@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 ConnectedBTAddress。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendConnectedBTAddress
 // address: 0x212f70

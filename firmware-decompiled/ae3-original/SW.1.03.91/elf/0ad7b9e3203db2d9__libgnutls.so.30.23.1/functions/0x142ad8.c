@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x5c8 处的字段。
 // rea decompile_all
 // name: gnutls_handshake_set_max_packet_length
 // address: 0x142ad8

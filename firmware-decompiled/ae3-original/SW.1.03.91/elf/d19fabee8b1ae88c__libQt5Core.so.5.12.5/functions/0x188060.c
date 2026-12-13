@@ -1,3 +1,4 @@
+// 功能：将调用转交给 errorText，不传入参数。
 // rea decompile_all
 // name: QCommandLineParser::errorText
 // address: 0x188060

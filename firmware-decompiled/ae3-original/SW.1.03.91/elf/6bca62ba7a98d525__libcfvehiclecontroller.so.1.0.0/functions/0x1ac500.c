@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 ForntCarStartReminder。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleForntCarStartReminder
 // address: 0x1ac500

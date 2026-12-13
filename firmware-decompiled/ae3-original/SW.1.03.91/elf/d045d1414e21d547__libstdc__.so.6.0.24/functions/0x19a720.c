@@ -1,3 +1,4 @@
+// 功能：构造 id 对象。
 // rea decompile_all
 // name: std::locale::id::id
 // address: 0x19a720

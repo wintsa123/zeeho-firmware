@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCborMap、detach 的调用。
 // rea decompile_all
 // name: QCborMap::fromVariantMap
 // address: 0x311ff8

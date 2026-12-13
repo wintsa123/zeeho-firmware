@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButtonPrivate：启动 PressRepeat。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::startPressRepeat
 // address: 0x181170

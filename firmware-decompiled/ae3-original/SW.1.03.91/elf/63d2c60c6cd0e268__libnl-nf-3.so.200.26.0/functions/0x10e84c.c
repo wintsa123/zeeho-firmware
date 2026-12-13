@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_send_simple。
 // rea decompile_all
 // name: nfnl_exp_dump_request
 // address: 0x10e84c

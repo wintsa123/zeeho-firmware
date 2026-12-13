@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPathView::flickingChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0036c82c
 // address: 0x36c82c

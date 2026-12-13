@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObjectPrivate::signalIndex。
 // rea decompile_all
 // name: <EXTERNAL>::QObjectPrivate::signalIndex
 // address: 0x211230

@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::upgrade::PackageFileInfo>::~allocator
 // address: 0x257b60

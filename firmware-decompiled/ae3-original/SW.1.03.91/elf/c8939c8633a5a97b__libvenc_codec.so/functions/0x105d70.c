@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PutVlcUE_sw，不传入参数。
 // rea decompile_all
 // name: PutVlcUE_sw
 // address: 0x105d70

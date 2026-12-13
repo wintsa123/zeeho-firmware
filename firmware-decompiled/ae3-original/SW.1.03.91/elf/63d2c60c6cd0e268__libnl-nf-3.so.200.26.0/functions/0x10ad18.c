@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_ct_test_icmp_type、nfnl_ct_get_icmp_type 的调用。
 // rea decompile_all
 // name: FUN_0010ad18
 // address: 0x10ad18

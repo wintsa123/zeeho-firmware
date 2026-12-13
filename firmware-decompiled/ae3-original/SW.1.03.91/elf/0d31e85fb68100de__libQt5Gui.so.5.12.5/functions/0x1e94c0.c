@@ -1,3 +1,4 @@
+// 功能：将调用转交给 physicalDotsPerInchY，不传入参数。
 // rea decompile_all
 // name: QScreen::physicalDotsPerInchY
 // address: 0x1e94c0

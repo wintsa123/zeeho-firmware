@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_new_null、X509_get_subject_name 的调用。
 // rea decompile_all
 // name: SSL_add_client_CA
 // address: 0x1f92a8

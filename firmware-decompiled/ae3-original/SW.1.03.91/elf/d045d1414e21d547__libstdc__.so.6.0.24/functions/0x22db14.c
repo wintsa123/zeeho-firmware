@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocator、std::string::c_str 的调用。
 // rea decompile_all
 // name: std::collate<char>::do_compare
 // address: 0x22db14

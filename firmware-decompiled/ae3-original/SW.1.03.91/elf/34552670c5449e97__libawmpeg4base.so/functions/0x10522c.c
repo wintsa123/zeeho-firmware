@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Mp4InitGlobalVariable
 // address: 0x10522c

@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmSdcCloseIndMsgSend 发送指示消息。
 // rea decompile_all
 // name: FUN_00408348
 // address: 0x408348

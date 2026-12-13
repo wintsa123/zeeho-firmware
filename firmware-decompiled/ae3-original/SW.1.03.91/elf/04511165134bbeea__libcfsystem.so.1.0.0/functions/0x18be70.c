@@ -1,3 +1,4 @@
+// 功能：SystemManager：读取 CloudEnv。
 // rea decompile_all
 // name: mmi::system::SystemManager::getCloudEnv
 // address: 0x18be70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_switch 的调用。
 // rea decompile_all
 // name: mmc_flush_cache
 // address: 0x1035b0

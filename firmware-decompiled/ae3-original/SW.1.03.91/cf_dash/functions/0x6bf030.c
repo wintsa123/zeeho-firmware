@@ -1,3 +1,4 @@
+// 功能：发出 StackController 的 signalAddDailogReminder 信号。
 // rea decompile_all
 // name: StackController::signalAddDailogReminder
 // address: 0x6bf030

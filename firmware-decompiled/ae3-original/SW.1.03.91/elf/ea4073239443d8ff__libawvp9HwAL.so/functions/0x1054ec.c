@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、Vp9HwInitDecode 的调用。
 // rea decompile_all
 // name: Vp9HwDecoderInit
 // address: 0x1054ec

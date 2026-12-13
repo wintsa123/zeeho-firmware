@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sync_hci_conn_request，不传入参数。
 // rea decompile_all
 // name: dm_sync_hci_conn_request
 // address: 0x2433b0

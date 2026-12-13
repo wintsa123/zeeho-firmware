@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdcMallocCheckFlag。
 // rea decompile_all
 // name: <EXTERNAL>::CdcMallocCheckFlag
 // address: 0x101b20

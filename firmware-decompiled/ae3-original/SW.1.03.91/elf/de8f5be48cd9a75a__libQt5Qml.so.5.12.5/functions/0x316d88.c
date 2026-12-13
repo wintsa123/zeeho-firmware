@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Object::virtualPut、QMetaObject::property 的调用。
 // rea decompile_all
 // name: QV4::QQmlValueTypeWrapper::virtualPut
 // address: 0x316d88

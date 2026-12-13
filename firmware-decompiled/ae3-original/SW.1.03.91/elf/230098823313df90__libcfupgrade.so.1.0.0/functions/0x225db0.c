@@ -1,3 +1,4 @@
+// 功能：构造 IUpgradeObserver 对象。
 // rea decompile_all
 // name: mmi::upgrade::IUpgradeObserver::IUpgradeObserver
 // address: 0x225db0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 winnstr。
 // rea decompile_all
 // name: <EXTERNAL>::winnstr
 // address: 0x1031d0

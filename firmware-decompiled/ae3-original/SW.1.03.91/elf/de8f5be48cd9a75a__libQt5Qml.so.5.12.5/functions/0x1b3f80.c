@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dereferenceScarceResources。
 // rea decompile_all
 // name: QQmlEnginePrivate::dereferenceScarceResources
 // address: 0x1b3f80

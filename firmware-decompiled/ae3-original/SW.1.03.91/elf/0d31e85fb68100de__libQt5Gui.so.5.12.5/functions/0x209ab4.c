@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEvent::QEvent、QCoreApplication::sendSpontaneousEvent 的调用。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processPlatformPanelEvent
 // address: 0x209ab4

@@ -1,3 +1,4 @@
+// 功能：QClipboard：设置 Image。
 // rea decompile_all
 // name: QClipboard::setImage
 // address: 0x21612c

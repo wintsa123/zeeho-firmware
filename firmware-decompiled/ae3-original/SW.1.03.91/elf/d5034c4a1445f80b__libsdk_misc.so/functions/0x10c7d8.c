@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VectorImpl::isEmpty、VectorImpl::arrayImpl 的调用。
 // rea decompile_all
 // name: android::SortedVectorImpl::merge
 // address: 0x10c7d8

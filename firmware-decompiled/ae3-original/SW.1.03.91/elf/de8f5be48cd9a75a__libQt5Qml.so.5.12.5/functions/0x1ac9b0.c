@@ -1,3 +1,4 @@
+// 功能：构造 QQmlFileSelectorInterceptor 对象。
 // rea decompile_all
 // name: QQmlFileSelectorInterceptor::QQmlFileSelectorInterceptor
 // address: 0x1ac9b0

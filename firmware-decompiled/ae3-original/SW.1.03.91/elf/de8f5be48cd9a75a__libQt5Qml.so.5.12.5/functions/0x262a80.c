@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::TypedArray::virtualHasProperty。
 // rea decompile_all
 // name: FUN_00262a80
 // address: 0x262a80

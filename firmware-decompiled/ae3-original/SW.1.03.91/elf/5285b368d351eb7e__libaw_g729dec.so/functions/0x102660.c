@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Syn_filt，不传入参数。
 // rea decompile_all
 // name: Syn_filt
 // address: 0x102660

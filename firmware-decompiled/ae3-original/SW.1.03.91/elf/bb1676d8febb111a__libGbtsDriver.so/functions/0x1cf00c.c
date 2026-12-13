@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 g_profile_func + 0xe8 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_001cf00c
 // address: 0x1cf00c

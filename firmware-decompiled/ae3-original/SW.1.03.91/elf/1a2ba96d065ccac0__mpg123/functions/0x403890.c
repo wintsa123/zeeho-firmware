@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 out123_stop。
 // rea decompile_all
 // name: <EXTERNAL>::out123_stop
 // address: 0x403890

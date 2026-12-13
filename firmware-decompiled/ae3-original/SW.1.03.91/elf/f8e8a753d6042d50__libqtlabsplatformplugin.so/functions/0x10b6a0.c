@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileDialogOptions::setInitiallySelectedFiles。
 // rea decompile_all
 // name: <EXTERNAL>::QFileDialogOptions::setInitiallySelectedFiles
 // address: 0x10b6a0

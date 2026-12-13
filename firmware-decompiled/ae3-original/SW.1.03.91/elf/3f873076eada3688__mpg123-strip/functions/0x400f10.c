@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_framedata。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_framedata
 // address: 0x400f10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::string::string、__cxx11::string::c_str 的调用。
 // rea decompile_all
 // name: std::__cxx11::money_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::do_get
 // address: 0x2017f0

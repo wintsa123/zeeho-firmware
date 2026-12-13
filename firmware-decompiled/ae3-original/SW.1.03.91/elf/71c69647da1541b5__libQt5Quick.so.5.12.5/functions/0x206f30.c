@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessibleActionInterface::localizedActionDescription。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleActionInterface::localizedActionDescription
 // address: 0x206f30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NCONF_get_string、X509V3_parse_list 的调用。
 // rea decompile_all
 // name: TS_CONF_set_policies
 // address: 0x26b45c

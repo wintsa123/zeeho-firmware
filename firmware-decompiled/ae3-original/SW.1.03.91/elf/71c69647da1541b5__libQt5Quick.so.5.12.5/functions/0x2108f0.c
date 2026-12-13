@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rendererInterface。
 // rea decompile_all
 // name: QQuickWindow::rendererInterface
 // address: 0x2108f0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileSelector::QFileSelector。
 // rea decompile_all
 // name: <EXTERNAL>::QFileSelector::QFileSelector
 // address: 0x1af920

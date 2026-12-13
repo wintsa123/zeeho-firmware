@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x198 处的字段。
 // rea decompile_all
 // name: gnutls_handshake_get_last_in
 // address: 0x142ae0

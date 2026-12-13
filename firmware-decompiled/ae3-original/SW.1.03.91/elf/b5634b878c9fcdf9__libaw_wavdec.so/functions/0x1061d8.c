@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioWAValaw2ulaw
 // address: 0x1061d8

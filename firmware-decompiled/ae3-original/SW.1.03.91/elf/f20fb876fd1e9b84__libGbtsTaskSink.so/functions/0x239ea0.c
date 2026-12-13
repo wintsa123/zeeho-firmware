@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_music_pos，不传入参数。
 // rea decompile_all
 // name: ap_send_music_pos
 // address: 0x239ea0

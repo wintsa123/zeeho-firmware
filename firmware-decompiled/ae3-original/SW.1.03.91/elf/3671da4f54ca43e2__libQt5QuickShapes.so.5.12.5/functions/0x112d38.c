@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x188) 的值。
 // rea decompile_all
 // name: QQuickShapePath::fillGradient
 // address: 0x112d38

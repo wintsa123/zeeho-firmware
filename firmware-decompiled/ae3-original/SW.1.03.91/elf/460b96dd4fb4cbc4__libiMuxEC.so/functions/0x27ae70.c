@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_STRING_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: PKCS7_add_attrib_smimecap
 // address: 0x27ae70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_gatt_by_connId、gettimeofday 的调用。
 // rea decompile_all
 // name: gattClientWriteDescriptor
 // address: 0x562cf0

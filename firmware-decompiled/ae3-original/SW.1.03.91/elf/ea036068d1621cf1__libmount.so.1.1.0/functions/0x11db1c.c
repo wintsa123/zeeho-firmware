@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(param_1 + 0xc4) >> 1 & 1 的值。
 // rea decompile_all
 // name: mnt_context_is_nomtab
 // address: 0x11db1c

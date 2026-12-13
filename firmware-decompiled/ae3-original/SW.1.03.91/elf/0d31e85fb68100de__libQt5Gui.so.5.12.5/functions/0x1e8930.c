@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opacityChanged。
 // rea decompile_all
 // name: QWindow::opacityChanged
 // address: 0x1e8930

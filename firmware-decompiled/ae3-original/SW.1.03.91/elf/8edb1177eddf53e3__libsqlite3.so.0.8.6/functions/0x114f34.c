@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*param_1 + 0x28) 的值。
 // rea decompile_all
 // name: sqlite3_context_db_handle
 // address: 0x114f34

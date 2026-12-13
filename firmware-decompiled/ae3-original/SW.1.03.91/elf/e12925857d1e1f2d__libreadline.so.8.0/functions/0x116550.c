@@ -1,3 +1,4 @@
+// 功能：将调用转交给 history_set_pos，不传入参数。
 // rea decompile_all
 // name: history_set_pos
 // address: 0x116550

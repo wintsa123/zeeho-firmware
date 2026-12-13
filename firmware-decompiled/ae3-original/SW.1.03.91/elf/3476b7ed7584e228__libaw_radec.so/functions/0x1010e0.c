@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioRAfree_288，不传入参数。
 // rea decompile_all
 // name: AudioRAfree_288
 // address: 0x1010e0

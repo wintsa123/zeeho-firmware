@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Value::toQStringNoThrow、QString::arg 的调用。
 // rea decompile_all
 // name: FUN_002a91dc
 // address: 0x2a91dc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_zero、_nettle_gmp_alloc 的调用。
 // rea decompile_all
 // name: _nettle_rsa_sec_compute_root_tr
 // address: 0x10b6b8

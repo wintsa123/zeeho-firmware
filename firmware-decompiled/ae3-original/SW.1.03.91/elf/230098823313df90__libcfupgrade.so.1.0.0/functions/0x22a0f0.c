@@ -1,3 +1,4 @@
+// 功能：将调用转交给 key_comp，不传入参数。
 // rea decompile_all
 // name: std::map<UpgradeFailedCode,std::__cxx11::string,std::less<UpgradeFailedCode>,std::allocator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>::key_comp
 // address: 0x22a0f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xored。
 // rea decompile_all
 // name: QRegion::operator^
 // address: 0x3625e0

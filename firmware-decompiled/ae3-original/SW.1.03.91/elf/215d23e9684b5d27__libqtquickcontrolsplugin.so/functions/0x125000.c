@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::QObject、QDateTime::currentDateTime 的调用。
 // rea decompile_all
 // name: FUN_00125000
 // address: 0x125000

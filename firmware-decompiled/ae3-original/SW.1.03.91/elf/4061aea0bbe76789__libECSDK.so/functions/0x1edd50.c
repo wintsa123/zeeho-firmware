@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AppHudRoadJunctionPicture。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAppHudRoadJunctionPicture
 // address: 0x1edd50

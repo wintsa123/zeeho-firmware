@@ -1,3 +1,4 @@
+// 功能：QQuickPointerTouchEvent：判断是否为 PressEvent。
 // rea decompile_all
 // name: QQuickPointerTouchEvent::isPressEvent
 // address: 0x2a62f8

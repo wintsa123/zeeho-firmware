@@ -1,3 +1,4 @@
+// 功能：imuxClient：发送 pkt。
 // rea decompile_all
 // name: CarbitECSDK::imuxClient::send_pkt
 // address: 0x1a1938

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_output_stdio_open。
 // rea decompile_all
 // name: <EXTERNAL>::snd_output_stdio_open
 // address: 0x4056f0

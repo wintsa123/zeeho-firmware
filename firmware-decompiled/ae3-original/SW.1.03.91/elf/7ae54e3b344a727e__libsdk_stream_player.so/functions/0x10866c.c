@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 freeDecodeBuf 的调用。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::reMallocDecodeBuf
 // address: 0x10866c

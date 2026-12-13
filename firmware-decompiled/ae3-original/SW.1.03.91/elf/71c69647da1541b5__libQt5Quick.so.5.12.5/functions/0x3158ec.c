@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 CursorVisible。
 // rea decompile_all
 // name: QQuickTextEdit::setCursorVisible
 // address: 0x3158ec

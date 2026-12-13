@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rgbaFromString。
 // rea decompile_all
 // name: QQmlStringConverters::rgbaFromString
 // address: 0x1b00f0

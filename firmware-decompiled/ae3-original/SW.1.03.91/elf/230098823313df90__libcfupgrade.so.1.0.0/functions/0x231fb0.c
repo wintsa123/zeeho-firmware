@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UpgradeStatus 的调用。
 // rea decompile_all
 // name: std::__miter_base<UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()>
 // address: 0x231fb0

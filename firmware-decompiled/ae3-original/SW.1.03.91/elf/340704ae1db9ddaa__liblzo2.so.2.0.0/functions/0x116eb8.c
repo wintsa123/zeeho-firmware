@@ -1,3 +1,4 @@
+// 功能：按字节填充内存 并返回调用结果。
 // rea decompile_all
 // name: lzo_memset
 // address: 0x116eb8

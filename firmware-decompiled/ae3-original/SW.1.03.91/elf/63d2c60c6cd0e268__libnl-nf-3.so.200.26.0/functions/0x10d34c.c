@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_queue_msg_build_verdict、nlmsg_hdr 的调用。
 // rea decompile_all
 // name: nfnl_queue_msg_send_verdict_payload
 // address: 0x10d34c

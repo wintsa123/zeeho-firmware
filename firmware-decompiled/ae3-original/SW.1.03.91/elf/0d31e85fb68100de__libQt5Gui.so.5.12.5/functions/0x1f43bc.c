@@ -1,3 +1,4 @@
+// 功能：QAccessibleCache：删除 Interface。
 // rea decompile_all
 // name: QAccessibleCache::deleteInterface
 // address: 0x1f43bc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_strlike 的调用。
 // rea decompile_all
 // name: FUN_00147f5c
 // address: 0x147f5c

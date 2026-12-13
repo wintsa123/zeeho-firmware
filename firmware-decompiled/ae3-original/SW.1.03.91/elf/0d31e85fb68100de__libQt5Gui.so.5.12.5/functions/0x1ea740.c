@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：更新 ClipPath。
 // rea decompile_all
 // name: QPdfEngine::updateClipPath
 // address: 0x1ea740

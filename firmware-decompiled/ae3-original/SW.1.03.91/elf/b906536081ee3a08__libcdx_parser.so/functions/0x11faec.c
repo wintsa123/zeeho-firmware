@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AsfResetHeader 的调用。
 // rea decompile_all
 // name: AsfReadClose
 // address: 0x11faec

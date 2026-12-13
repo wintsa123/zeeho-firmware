@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 es_newStr、es_newStrFromBuf 的调用。
 // rea decompile_all
 // name: FUN_00120604
 // address: 0x120604

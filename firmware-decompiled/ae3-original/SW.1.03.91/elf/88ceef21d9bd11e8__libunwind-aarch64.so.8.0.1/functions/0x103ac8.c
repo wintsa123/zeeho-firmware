@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Uaarch64_get_accessors、_Uaarch64_get_reg 的调用。
 // rea decompile_all
 // name: _Uaarch64_apply_reg_state
 // address: 0x103ac8

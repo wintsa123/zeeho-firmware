@@ -1,3 +1,4 @@
+// 功能：ECAudioPlayManage：处理 Start 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayManage::onStart
 // address: 0x13ee80

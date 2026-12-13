@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011d740。
 // rea decompile_all
 // name: mnt_context_disable_canonicalize
 // address: 0x11d9dc

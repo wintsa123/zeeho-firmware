@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformCursor 对象。
 // rea decompile_all
 // name: QPlatformCursor::QPlatformCursor
 // address: 0x203794

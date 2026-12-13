@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::four_g::IFourGListener>>>::construct<std::weak_ptr<mmi::four_g::IFourGListener>,std::weak_ptr<mmi::four_g::IFourGListener>>
 // address: 0x18e690

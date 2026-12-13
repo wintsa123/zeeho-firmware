@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_fill，不传入参数。
 // rea decompile_all
 // name: pixman_fill
 // address: 0x107fd0

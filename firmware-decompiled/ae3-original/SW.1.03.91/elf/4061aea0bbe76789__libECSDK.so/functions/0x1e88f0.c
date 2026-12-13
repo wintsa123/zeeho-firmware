@@ -1,3 +1,4 @@
+// 功能：将调用转交给 downloadFtpFile。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::downloadFtpFile
 // address: 0x1e88f0

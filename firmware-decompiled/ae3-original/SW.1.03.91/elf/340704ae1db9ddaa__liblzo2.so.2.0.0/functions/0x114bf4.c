@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_1 < 0x12。
 // rea decompile_all
 // name: lzo1z_decompress
 // address: 0x114bf4

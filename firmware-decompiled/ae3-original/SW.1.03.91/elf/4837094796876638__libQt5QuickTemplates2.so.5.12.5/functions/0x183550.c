@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QKeySequence::isEmpty。
 // rea decompile_all
 // name: <EXTERNAL>::QKeySequence::isEmpty
 // address: 0x183550

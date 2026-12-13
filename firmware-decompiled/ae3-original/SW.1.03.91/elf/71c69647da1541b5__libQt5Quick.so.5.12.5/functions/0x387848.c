@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 goalSeek、QRandomGenerator64::global 的调用。
 // rea decompile_all
 // name: QQuickStochasticEngine::goalSeek
 // address: 0x387848

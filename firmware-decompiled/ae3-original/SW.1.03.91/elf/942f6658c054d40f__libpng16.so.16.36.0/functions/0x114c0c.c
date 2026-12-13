@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_error 的调用。
 // rea decompile_all
 // name: png_get_uint_31
 // address: 0x114c0c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、strlen 的调用。
 // rea decompile_all
 // name: sh_modcase
 // address: 0x47def4

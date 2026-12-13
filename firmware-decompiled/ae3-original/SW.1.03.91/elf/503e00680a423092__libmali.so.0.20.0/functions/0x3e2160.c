@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 uVar19 & 3。
 // rea decompile_all
 // name: FUN_003e2160
 // address: 0x3e2160

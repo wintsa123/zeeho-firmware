@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QString::append。
 // rea decompile_all
 // name: FUN_00205444
 // address: 0x205444

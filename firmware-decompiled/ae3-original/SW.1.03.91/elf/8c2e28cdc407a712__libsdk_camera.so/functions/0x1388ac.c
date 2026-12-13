@@ -1,3 +1,4 @@
+// 功能：CameraParameters：设置 Float。
 // rea decompile_all
 // name: android::CameraParameters::setFloat
 // address: 0x1388ac

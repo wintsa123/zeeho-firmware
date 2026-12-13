@@ -1,3 +1,4 @@
+// 功能：比较两个字符串 并返回调用结果。
 // rea decompile_all
 // name: FUN_00fe3bf4
 // address: 0xfe3bf4

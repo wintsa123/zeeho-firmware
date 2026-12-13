@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_module、CsrAbcspBcspLeMsgPut 的调用。
 // rea decompile_all
 // name: FUN_001a9a34
 // address: 0x1a9a34

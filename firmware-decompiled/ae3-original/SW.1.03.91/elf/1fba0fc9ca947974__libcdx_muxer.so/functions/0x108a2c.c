@@ -1,3 +1,4 @@
+// 功能：解析 AvcNalus。
 // rea decompile_all
 // name: parseAvcNalus
 // address: 0x108a2c

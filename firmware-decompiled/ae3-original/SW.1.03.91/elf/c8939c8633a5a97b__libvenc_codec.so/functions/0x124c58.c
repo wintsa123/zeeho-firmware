@@ -1,3 +1,4 @@
+// 功能：初始化 classify_engine_ver2。
 // rea decompile_all
 // name: init_classify_engine_ver2
 // address: 0x124c58

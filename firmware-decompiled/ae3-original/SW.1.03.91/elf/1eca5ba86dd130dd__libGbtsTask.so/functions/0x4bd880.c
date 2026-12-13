@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: dm_ev_vendor_specific_event
 // address: 0x4bd880

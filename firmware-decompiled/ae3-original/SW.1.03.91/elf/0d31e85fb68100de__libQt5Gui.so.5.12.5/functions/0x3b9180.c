@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 SwizzleMask。
 // rea decompile_all
 // name: QOpenGLTexture::setSwizzleMask
 // address: 0x3b9180

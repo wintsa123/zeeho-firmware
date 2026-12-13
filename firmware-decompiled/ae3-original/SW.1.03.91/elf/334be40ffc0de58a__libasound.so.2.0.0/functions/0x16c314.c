@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_linear_convert、snd1_pcm_linear_getput 的调用。
 // rea decompile_all
 // name: FUN_0016c314
 // address: 0x16c314

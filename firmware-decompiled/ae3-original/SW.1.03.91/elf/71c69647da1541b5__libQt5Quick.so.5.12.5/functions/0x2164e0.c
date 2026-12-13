@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMatrix4x4::lookAt。
 // rea decompile_all
 // name: <EXTERNAL>::QMatrix4x4::lookAt
 // address: 0x2164e0

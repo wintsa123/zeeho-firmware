@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processData。
 // rea decompile_all
 // name: CarbitECSDK::imuxClient::processData
 // address: 0x18ec70

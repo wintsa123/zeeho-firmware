@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _ITM_RU8，不传入参数。
 // rea decompile_all
 // name: _txnal_cow_string_c_str
 // address: 0x3d2120

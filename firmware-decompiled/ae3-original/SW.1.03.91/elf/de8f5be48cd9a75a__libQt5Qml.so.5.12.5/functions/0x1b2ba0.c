@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contextProperty。
 // rea decompile_all
 // name: QQmlContext::contextProperty
 // address: 0x1b2ba0

@@ -1,3 +1,4 @@
+// 功能：SocketClient：发送 Msg。
 // rea decompile_all
 // name: SocketClient::sendMsg
 // address: 0x104c60

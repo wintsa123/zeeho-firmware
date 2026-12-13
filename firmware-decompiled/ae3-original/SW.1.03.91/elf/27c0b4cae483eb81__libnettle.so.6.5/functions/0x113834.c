@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_gcm_decrypt。
 // rea decompile_all
 // name: nettle_gcm_camellia128_decrypt
 // address: 0x113834

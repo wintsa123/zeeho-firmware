@@ -1,3 +1,4 @@
+// 功能：发出 VehichleData 的 todayTimeChanged 信号。
 // rea decompile_all
 // name: VehichleData::todayTimeChanged
 // address: 0x6c60b8

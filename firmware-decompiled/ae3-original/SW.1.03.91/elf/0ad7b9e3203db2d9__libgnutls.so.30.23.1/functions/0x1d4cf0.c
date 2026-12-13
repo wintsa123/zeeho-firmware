@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls13_psk_ext_parser_init、_gnutls13_psk_ext_iter_next_identity 的调用。
 // rea decompile_all
 // name: FUN_001d4cf0
 // address: 0x1d4cf0

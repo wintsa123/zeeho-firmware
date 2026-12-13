@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_num、X509v3_asid_inherits 的调用。
 // rea decompile_all
 // name: X509v3_asid_validate_resource_set
 // address: 0x287724

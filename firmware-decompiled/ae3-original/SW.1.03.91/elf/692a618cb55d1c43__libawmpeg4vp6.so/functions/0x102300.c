@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4Vp6SetRotatedInfo。
 // rea decompile_all
 // name: Mp4Vp6SetRotatedInfo
 // address: 0x102300

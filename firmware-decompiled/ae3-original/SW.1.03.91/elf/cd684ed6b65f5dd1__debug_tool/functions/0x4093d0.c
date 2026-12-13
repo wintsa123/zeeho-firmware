@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<unsigned_long>::allocator<bool>
 // address: 0x4093d0

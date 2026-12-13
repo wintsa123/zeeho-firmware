@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformWindow::window、QPlatformWindow::setGeometry 的调用。
 // rea decompile_all
 // name: FUN_00119be4
 // address: 0x119be4

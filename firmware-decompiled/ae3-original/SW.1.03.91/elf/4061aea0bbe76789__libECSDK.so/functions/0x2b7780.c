@@ -1,3 +1,4 @@
+// 功能：创建 ECFuncHandle。
 // rea decompile_all
 // name: createECFuncHandle
 // address: 0x2b7780

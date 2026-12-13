@@ -1,3 +1,4 @@
+// 功能：构造 _Deque_iterator 对象。
 // rea decompile_all
 // name: std::_Deque_iterator<mmi::upgrade::DownloadProgressAggregator::Sample,mmi::upgrade::DownloadProgressAggregator::Sample_const&,mmi::upgrade::DownloadProgressAggregator::Sample_const*>::_Deque_iterator
 // address: 0x2d980c

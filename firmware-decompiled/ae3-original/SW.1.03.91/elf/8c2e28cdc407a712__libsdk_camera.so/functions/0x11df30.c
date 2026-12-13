@@ -1,3 +1,4 @@
+// 功能：CameraParameters：设置 PictureSize。
 // rea decompile_all
 // name: android::CameraParameters::setPictureSize
 // address: 0x11df30

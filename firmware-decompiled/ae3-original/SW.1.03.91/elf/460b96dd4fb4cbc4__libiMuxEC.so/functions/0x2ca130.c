@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lh_retrieve 的调用。
 // rea decompile_all
 // name: TXT_DB_get_by_index
 // address: 0x2ca130

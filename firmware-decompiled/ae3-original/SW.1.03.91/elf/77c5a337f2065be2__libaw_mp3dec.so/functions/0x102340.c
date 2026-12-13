@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AwMP3FreeDecoder，不传入参数。
 // rea decompile_all
 // name: AwMP3FreeDecoder
 // address: 0x102340

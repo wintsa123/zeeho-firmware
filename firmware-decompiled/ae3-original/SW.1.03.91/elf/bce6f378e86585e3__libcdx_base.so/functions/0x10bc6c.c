@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxAtomicInc 的调用。
 // rea decompile_all
 // name: QueueNodeEntityIncRef
 // address: 0x10bc6c

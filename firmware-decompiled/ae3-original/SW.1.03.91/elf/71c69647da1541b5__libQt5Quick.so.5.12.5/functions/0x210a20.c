@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hoveredLink，不传入参数。
 // rea decompile_all
 // name: QQuickText::hoveredLink
 // address: 0x210a20

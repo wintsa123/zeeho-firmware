@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_tc_unregister。
 // rea decompile_all
 // name: _FINI_52
 // address: 0x11c050

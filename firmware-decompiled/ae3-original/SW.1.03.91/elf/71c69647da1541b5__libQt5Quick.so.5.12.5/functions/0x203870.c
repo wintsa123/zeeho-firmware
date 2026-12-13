@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMimeData::qt_metacast。
 // rea decompile_all
 // name: <EXTERNAL>::QMimeData::qt_metacast
 // address: 0x203870

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::drawPixmapFragments。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::drawPixmapFragments
 // address: 0x204870

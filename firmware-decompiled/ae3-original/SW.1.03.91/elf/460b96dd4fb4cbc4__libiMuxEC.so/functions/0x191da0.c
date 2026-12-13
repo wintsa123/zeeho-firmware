@@ -1,3 +1,4 @@
+// 功能：调用 HMAC_Final 并返回其结果。
 // rea decompile_all
 // name: HMAC_Final
 // address: 0x191da0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: atbm_wifiax_ntp_comp_setting
 // address: 0x16aab0

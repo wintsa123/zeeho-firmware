@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 InputAction。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleInputAction
 // address: 0x14daf8

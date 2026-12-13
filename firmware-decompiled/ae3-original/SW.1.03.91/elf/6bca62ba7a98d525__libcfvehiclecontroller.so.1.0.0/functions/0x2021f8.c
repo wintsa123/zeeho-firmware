@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingHandler::onMessageReceived
 // address: 0x2021f8

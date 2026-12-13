@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：更新 状态。
 // rea decompile_all
 // name: QPdfEngine::updateState
 // address: 0x35602c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamRead、pthread_cond_signal 的调用。
 // rea decompile_all
 // name: WavInit
 // address: 0x1c4b88

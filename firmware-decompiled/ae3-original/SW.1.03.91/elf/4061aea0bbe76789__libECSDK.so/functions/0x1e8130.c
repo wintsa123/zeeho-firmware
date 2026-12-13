@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ecMap_next，不传入参数。
 // rea decompile_all
 // name: ecMap_next
 // address: 0x1e8130

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 key_defined_sp，不传入参数。
 // rea decompile_all
 // name: key_defined_sp
 // address: 0x1131e0

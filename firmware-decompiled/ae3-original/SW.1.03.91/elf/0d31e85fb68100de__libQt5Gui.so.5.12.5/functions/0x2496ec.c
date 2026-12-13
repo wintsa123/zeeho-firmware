@@ -1,3 +1,4 @@
+// 功能：QImageWriter：设置 Description。
 // rea decompile_all
 // name: QImageWriter::setDescription
 // address: 0x2496ec

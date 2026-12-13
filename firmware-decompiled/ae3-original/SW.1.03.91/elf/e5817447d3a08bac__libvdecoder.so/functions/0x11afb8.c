@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcMessageQueuePostMessage、pthread_join 的调用。
 // rea decompile_all
 // name: SbmFrameDestroy
 // address: 0x11afb8

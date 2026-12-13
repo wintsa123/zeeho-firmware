@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00122664、FUN_001226cc。
 // rea decompile_all
 // name: rl_variable_value
 // address: 0x1251d0

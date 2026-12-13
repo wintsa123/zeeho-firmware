@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QQuickControl::isHoverEnabled 的调用。
 // rea decompile_all
 // name: QQuickControlPrivate::calcHoverEnabled
 // address: 0x19efe8

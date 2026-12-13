@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_destruct。
 // rea decompile_all
 // name: std::_Optional_base<mmi::power::vehicle_power_state_t>::_M_destruct
 // address: 0x14cae0

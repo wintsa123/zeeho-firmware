@@ -1,3 +1,4 @@
+// 功能：LogManagerClient：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::log::LogManagerClient::onRpcNotify
 // address: 0x167e90

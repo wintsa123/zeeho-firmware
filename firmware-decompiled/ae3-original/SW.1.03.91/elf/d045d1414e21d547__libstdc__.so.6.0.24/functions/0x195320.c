@@ -1,3 +1,4 @@
+// 功能：istream：执行赋值操作。
 // rea decompile_all
 // name: std::istream::operator=
 // address: 0x195320

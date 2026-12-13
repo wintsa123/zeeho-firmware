@@ -1,3 +1,4 @@
+// 功能：调用 EVP_idea_cbc 并返回其结果。
 // rea decompile_all
 // name: EVP_idea_cbc
 // address: 0x192c30

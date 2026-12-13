@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wrapChanged。
 // rea decompile_all
 // name: QQuickDial::wrapChanged
 // address: 0x1853a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Hint_Prefetch、__0_ 的调用。
 // rea decompile_all
 // name: FUN_ffffff8008286bd8
 // address: 0xffffff8008286bd8

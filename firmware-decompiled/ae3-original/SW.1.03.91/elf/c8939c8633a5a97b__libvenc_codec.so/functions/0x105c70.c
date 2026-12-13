@@ -1,3 +1,4 @@
+// 功能：发出 sof。
 // rea decompile_all
 // name: emit_sof
 // address: 0x105c70

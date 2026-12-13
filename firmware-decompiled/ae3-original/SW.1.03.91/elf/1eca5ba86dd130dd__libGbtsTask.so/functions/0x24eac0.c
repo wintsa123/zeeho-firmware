@@ -1,3 +1,4 @@
+// 功能：读取 last_addr。
 // rea decompile_all
 // name: read_last_addr
 // address: 0x24eac0

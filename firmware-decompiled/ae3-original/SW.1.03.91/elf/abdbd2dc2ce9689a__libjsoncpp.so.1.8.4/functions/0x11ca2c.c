@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00118ab0。
 // rea decompile_all
 // name: std::_Rb_tree<Json::Value::CZString,std::pair<Json::Value::CZString_const,Json::Value>,std::_Select1st<std::pair<Json::Value::CZString_const,Json::Value>>,std::less<Json::Value::CZString>,std::allocator<std::pair<Json::Value::CZString_const,Json::Value>>>::equal_range
 // address: 0x11ca2c

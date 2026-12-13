@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4InitDecodeParams。
 // rea decompile_all
 // name: Mp4InitDecodeParams
 // address: 0x1031f0

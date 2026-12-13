@@ -1,3 +1,4 @@
+// 功能：QImageReader：设置 ScaledClipRect。
 // rea decompile_all
 // name: QImageReader::setScaledClipRect
 // address: 0x245390

@@ -1,3 +1,4 @@
+// 功能：_Base_manager：取得内部指针。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<std::__future_base::_State_baseV2::_Setter<bool,bool&&>>::_M_get_pointer
 // address: 0x221520

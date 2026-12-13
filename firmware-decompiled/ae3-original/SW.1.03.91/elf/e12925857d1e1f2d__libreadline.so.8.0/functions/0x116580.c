@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_find_completion_word，不传入参数。
 // rea decompile_all
 // name: _rl_find_completion_word
 // address: 0x116580

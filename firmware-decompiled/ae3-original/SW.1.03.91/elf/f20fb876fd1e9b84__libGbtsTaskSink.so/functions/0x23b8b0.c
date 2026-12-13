@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdGattDbRemoveSubscriber，不传入参数。
 // rea decompile_all
 // name: CsrBtSdGattDbRemoveSubscriber
 // address: 0x23b8b0

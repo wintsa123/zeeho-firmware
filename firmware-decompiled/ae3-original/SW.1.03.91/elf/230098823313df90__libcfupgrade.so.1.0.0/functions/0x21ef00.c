@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 aboot_tiny_download_data。
 // rea decompile_all
 // name: <EXTERNAL>::aboot_tiny_download_data
 // address: 0x21ef00

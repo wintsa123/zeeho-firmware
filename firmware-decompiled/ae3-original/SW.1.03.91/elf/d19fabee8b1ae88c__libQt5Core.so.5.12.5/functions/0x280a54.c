@@ -1,3 +1,4 @@
+// 功能：QProcess：读取 AllStandardError。
 // rea decompile_all
 // name: QProcess::readAllStandardError
 // address: 0x280a54

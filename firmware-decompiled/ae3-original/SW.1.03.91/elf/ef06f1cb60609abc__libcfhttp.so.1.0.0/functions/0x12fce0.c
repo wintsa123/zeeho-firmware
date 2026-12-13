@@ -1,3 +1,4 @@
+// 功能：string：返回当前容量。
 // rea decompile_all
 // name: std::__cxx11::string::capacity
 // address: 0x12fce0

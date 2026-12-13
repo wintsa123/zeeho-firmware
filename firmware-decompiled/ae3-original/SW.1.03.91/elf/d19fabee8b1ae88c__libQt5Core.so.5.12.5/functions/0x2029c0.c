@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegularExpression::isValid、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QString::split
 // address: 0x2029c0

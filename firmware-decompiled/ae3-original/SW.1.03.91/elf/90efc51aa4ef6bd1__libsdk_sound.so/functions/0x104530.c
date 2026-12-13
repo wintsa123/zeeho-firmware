@@ -1,3 +1,4 @@
+// 功能：调用 mixer_ctl_is_access_tlv_rw 并返回其结果。
 // rea decompile_all
 // name: mixer_ctl_is_access_tlv_rw
 // address: 0x104530

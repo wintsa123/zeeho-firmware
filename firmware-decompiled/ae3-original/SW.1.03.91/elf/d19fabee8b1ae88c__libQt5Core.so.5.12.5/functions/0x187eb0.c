@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAscii，不传入参数。
 // rea decompile_all
 // name: QtPrivate::isAscii
 // address: 0x187eb0

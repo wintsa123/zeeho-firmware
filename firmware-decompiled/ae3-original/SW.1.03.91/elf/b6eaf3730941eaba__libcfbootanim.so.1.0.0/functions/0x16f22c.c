@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<mmi::boot_animation::BootAnimationClient*>
 // address: 0x16f22c

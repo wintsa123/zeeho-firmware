@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9LoopFilterFrameInit。
 // rea decompile_all
 // name: Vp9LoopFilterFrameInit
 // address: 0x104fe0

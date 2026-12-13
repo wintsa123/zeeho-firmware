@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 name_abi_cxx11_、__cxx11::string::c_str 的调用。
 // rea decompile_all
 // name: std::locale::global
 // address: 0x1b6ac0

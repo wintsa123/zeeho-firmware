@@ -1,3 +1,4 @@
+// 功能：QQuickParticleSystem：注册 ParticleGroupData。
 // rea decompile_all
 // name: QQuickParticleSystem::registerParticleGroupData
 // address: 0x11e770

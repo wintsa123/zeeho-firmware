@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 < 2。
 // rea decompile_all
 // name: FcUtf16ToUcs4
 // address: 0x11e7f4

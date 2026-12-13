@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、do_lookup_x 的调用。
 // rea decompile_all
 // name: FUN_00108f3c
 // address: 0x108f3c

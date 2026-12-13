@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：判断是否为 FlagType。
 // rea decompile_all
 // name: QMetaProperty::isFlagType
 // address: 0x2d072c

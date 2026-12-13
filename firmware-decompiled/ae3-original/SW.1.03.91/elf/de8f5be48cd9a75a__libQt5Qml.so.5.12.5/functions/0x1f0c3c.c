@@ -1,3 +1,4 @@
+// 功能：IRBuilder：设置 BindingValue。
 // rea decompile_all
 // name: QmlIR::IRBuilder::setBindingValue
 // address: 0x1f0c3c

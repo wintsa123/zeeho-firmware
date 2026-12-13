@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getStorageVolumeKey_abi_cxx11_、std::__cxx11::string::empty 的调用。
 // rea decompile_all
 // name: mmi::audio::AudioManagerService::recoveryVolume
 // address: 0x15f058

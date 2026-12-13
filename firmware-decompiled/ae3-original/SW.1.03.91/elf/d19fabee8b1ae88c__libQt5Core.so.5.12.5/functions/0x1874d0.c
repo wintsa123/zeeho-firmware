@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qIsFinite。
 // rea decompile_all
 // name: qIsFinite
 // address: 0x1874d0

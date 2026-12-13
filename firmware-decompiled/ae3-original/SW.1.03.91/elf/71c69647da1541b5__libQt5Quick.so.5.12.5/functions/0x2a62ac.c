@@ -1,3 +1,4 @@
+// 功能：QQuickPointerMouseEvent：判断是否为 UpdateEvent。
 // rea decompile_all
 // name: QQuickPointerMouseEvent::isUpdateEvent
 // address: 0x2a62ac

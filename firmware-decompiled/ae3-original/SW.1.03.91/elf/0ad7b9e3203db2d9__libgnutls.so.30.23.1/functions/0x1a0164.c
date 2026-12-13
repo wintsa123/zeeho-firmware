@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_pkcs7_set_crl_raw、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_pkcs7_set_crl
 // address: 0x1a0164

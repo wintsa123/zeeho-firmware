@@ -1,3 +1,4 @@
+// 功能：读取 int32_info。
 // rea decompile_all
 // name: read_int32_info
 // address: 0x101500

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QElapsedTimer::start、QListData::realloc 的调用。
 // rea decompile_all
 // name: QSGDistanceFieldGlyphCache::update
 // address: 0x277308

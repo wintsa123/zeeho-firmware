@@ -1,3 +1,4 @@
+// 功能：处理 MapcPushMessageInd。
 // rea decompile_all
 // name: handleMapcPushMessageInd
 // address: 0x245ca0

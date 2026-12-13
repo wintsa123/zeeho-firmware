@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RSA_free。
 // rea decompile_all
 // name: RSA_free
 // address: 0x1944d0

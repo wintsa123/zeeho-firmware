@@ -1,3 +1,4 @@
+// 功能：QQuickParticleSystem：设置 Running。
 // rea decompile_all
 // name: QQuickParticleSystem::setRunning
 // address: 0x13e228

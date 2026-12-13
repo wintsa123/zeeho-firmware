@@ -1,3 +1,4 @@
+// 功能：QFontDatabase：查找 字体。
 // rea decompile_all
 // name: QFontDatabase::findFont
 // address: 0x1e8460

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 availSize、totalSize 的调用。
 // rea decompile_all
 // name: needDeleteFiles
 // address: 0x105ef0

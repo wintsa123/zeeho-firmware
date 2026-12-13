@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_find_type。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_find_type
 // address: 0x11dc60

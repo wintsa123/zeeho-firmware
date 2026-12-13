@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Message::target、Handler::id 的调用。
 // rea decompile_all
 // name: mmi::utils::LooperRoster::postMessage_l
 // address: 0x147878

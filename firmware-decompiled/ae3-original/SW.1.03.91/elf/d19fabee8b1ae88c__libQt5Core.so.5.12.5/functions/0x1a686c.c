@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tryLockForWrite。
 // rea decompile_all
 // name: QReadWriteLock::tryLockForWrite
 // address: 0x1a686c

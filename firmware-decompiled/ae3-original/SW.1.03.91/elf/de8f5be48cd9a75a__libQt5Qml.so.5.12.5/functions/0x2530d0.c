@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c05cc、FUN_002427c4。
 // rea decompile_all
 // name: QV4::QObjectMethod::extractQtMethod
 // address: 0x2530d0

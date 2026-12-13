@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TokenPos::FindAttrib、UnescapeText_abi_cxx11_ 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::GetNthAttrib
 // address: 0x30efa0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfSendHfStatusInd，不传入参数。
 // rea decompile_all
 // name: CsrBtHfSendHfStatusInd
 // address: 0x242240

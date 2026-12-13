@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x10 处的字段。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,std::pair<mmi::input::KeyCode_const,unsigned_int>,std::_Select1st<std::pair<mmi::input::KeyCode_const,unsigned_int>>,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,unsigned_int>>>::_M_begin
 // address: 0x16d9f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 imbue。
 // rea decompile_all
 // name: std::wios::imbue
 // address: 0x18b130

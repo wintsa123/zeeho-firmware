@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 EasyConnect 日志“Unregistered WiFi event observer”。
 // rea decompile_all
 // name: FUN_0040f214
 // address: 0x40f214

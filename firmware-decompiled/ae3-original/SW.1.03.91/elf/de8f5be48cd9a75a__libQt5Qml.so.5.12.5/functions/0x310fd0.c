@@ -1,3 +1,4 @@
+// 功能：析构 QQmlPlatform 对象。
 // rea decompile_all
 // name: QQmlPlatform::~QQmlPlatform
 // address: 0x310fd0

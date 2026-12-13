@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_config_update。
 // rea decompile_all
 // name: <EXTERNAL>::snd_config_update
 // address: 0x4027c0

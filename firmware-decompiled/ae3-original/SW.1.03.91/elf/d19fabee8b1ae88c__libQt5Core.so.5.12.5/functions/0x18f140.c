@@ -1,3 +1,4 @@
+// 功能：将调用转交给 date。
 // rea decompile_all
 // name: QDateTime::date
 // address: 0x18f140

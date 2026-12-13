@@ -1,3 +1,4 @@
+// 功能：调用 SHA256_Update 并返回其结果。
 // rea decompile_all
 // name: SHA224_Update
 // address: 0x225a80

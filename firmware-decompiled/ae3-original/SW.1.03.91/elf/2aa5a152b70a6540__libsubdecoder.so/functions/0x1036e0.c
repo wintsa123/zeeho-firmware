@@ -1,3 +1,4 @@
+// 功能：调用 run_length_decode 并返回其结果。
 // rea decompile_all
 // name: run_length_decode
 // address: 0x1036e0

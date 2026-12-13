@@ -1,3 +1,4 @@
+// 功能：构造 QRegion 对象。
 // rea decompile_all
 // name: QRegion::QRegion
 // address: 0x364240

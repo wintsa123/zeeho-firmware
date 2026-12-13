@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asUInt。
 // rea decompile_all
 // name: Json::Value::asUInt
 // address: 0x1eb6e0

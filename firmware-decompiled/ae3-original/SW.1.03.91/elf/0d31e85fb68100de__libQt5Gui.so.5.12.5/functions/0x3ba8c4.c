@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 Layers。
 // rea decompile_all
 // name: QOpenGLTexture::setLayers
 // address: 0x3ba8c4

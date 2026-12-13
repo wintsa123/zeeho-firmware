@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSwitchDelegate::defaultPalette。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSwitchDelegate::defaultPalette
 // address: 0x131120

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 z_inflateReset、memcpy 的调用。
 // rea decompile_all
 // name: FUN_001978e4
 // address: 0x1978e4

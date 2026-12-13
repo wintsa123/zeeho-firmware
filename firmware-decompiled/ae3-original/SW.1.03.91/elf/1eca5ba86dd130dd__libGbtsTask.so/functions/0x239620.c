@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gap_debond_req，不传入参数。
 // rea decompile_all
 // name: gap_debond_req
 // address: 0x239620

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_cipher_algo_name。
 // rea decompile_all
 // name: FUN_00115870
 // address: 0x115870

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 png_get_IHDR。
 // rea decompile_all
 // name: <EXTERNAL>::png_get_IHDR
 // address: 0x10c5e0

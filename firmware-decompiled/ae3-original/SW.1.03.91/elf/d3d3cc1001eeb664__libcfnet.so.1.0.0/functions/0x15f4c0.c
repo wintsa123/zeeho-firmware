@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_state。
 // rea decompile_all
 // name: std::__detail::_Prime_rehash_policy::_M_state
 // address: 0x15f4c0

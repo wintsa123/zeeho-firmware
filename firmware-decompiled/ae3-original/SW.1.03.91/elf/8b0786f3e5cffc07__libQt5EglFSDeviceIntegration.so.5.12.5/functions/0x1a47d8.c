@@ -1,3 +1,4 @@
+// 功能：将调用转交给 eglDestroySurface。
 // rea decompile_all
 // name: FUN_001a47d8
 // address: 0x1a47d8

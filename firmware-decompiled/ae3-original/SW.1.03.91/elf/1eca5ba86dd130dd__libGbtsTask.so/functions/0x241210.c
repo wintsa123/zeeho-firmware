@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AmplitudeMatch，不传入参数。
 // rea decompile_all
 // name: AmplitudeMatch
 // address: 0x241210

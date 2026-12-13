@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_join。
 // rea decompile_all
 // name: std::__future_base::_Async_state_commonV2::_M_join
 // address: 0x22e5f0

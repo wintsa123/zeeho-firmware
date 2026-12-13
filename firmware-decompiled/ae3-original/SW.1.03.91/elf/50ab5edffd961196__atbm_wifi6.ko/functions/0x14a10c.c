@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__mutex_init 的调用。
 // rea decompile_all
 // name: FUN_0014a10c
 // address: 0x14a10c

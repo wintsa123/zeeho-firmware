@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPointerDevice::genericMouseDevice、QQuickEventPoint::reset 的调用。
 // rea decompile_all
 // name: QQuickPointerMouseEvent::reset
 // address: 0x2a941c

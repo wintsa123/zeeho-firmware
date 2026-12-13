@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time_since_epoch、count 的调用。
 // rea decompile_all
 // name: std::condition_variable::__wait_until_impl<std::chrono::duration<long,std::ratio<1l,1000000000l>>>
 // address: 0x2cb9d0

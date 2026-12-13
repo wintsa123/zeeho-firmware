@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 cursorVisibleChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::cursorVisibleChanged
 // address: 0x311d58

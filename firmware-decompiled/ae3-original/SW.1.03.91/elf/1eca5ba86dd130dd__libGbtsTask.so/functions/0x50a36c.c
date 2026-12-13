@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrHciSaveMessage、CsrMblkGetLength 的调用。
 // rea decompile_all
 // name: CsrHciVendorSpecificCommandReqHandler
 // address: 0x50a36c

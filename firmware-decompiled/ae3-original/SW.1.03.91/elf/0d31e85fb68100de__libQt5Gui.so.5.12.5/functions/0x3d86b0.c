@@ -1,3 +1,4 @@
+// 功能：发出 QOpenGLWindow 的 frameSwapped 信号。
 // rea decompile_all
 // name: QOpenGLWindow::frameSwapped
 // address: 0x3d86b0

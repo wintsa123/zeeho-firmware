@@ -1,3 +1,4 @@
+// 功能：构造 QScrollEvent 对象。
 // rea decompile_all
 // name: QScrollEvent::QScrollEvent
 // address: 0x2194c4

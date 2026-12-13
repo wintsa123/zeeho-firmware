@@ -1,3 +1,4 @@
+// 功能：按比较函数排序数组。
 // rea decompile_all
 // name: qsort
 // address: 0x133148

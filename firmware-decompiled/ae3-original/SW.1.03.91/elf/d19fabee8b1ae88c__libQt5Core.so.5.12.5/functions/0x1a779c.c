@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0xb0) 的值。
 // rea decompile_all
 // name: QThreadPool::stackSize
 // address: 0x1a779c

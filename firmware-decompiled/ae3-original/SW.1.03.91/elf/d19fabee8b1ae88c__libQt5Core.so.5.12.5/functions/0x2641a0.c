@@ -1,3 +1,4 @@
+// 功能：QTemporaryDir：判断是否为 Valid。
 // rea decompile_all
 // name: QTemporaryDir::isValid
 // address: 0x2641a0

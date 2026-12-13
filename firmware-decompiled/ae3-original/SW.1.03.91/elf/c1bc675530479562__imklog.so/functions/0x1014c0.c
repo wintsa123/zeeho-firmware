@@ -1,3 +1,4 @@
+// 功能：将调用转交给 imklogLogIntMsg，不传入参数。
 // rea decompile_all
 // name: imklogLogIntMsg
 // address: 0x1014c0

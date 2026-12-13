@@ -1,3 +1,4 @@
+// 功能：QString：判断是否为 Upper。
 // rea decompile_all
 // name: QString::isUpper
 // address: 0x1fa7e0

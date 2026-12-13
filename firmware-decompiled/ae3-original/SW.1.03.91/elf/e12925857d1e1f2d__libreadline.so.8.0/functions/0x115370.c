@@ -1,3 +1,4 @@
+// 功能：调用 sh_get_env_value 并返回其结果。
 // rea decompile_all
 // name: sh_get_env_value
 // address: 0x115370

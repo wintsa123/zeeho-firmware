@@ -1,3 +1,4 @@
+// 功能：QBlitterPaintEngine：绘制 Points。
 // rea decompile_all
 // name: QBlitterPaintEngine::drawPoints
 // address: 0x328630

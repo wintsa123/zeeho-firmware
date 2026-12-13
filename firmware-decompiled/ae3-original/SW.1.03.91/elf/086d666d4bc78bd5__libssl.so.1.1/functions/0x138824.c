@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_read_lock、CRYPTO_THREAD_unlock 的调用。
 // rea decompile_all
 // name: FUN_00138824
 // address: 0x138824

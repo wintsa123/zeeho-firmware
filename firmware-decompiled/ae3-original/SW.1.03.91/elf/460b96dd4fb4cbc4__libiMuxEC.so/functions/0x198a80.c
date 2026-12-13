@@ -1,3 +1,4 @@
+// 功能：调用 PEM_read_bio_X509_AUX 并返回其结果。
 // rea decompile_all
 // name: PEM_read_bio_X509_AUX
 // address: 0x198a80

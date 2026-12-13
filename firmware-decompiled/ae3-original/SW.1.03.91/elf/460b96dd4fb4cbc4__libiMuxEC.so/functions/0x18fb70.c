@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_realloc 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_realloc
 // address: 0x18fb70

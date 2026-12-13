@@ -1,3 +1,4 @@
+// 功能：Config：读取 IncludeDir。
 // rea decompile_all
 // name: libconfig::Config::getIncludeDir
 // address: 0x10d864

@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::utils::CFPromise<mmi::four_g::BasicSimDateInfo>>::allocator
 // address: 0x195a10

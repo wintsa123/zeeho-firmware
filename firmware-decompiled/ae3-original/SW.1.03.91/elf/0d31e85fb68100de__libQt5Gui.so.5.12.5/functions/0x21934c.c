@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0021c240。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::screenRect
 // address: 0x21934c

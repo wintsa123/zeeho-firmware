@@ -1,3 +1,4 @@
+// 功能：调用 OtaData::showOtaWaitPageChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006a4d14
 // address: 0x6a4d14

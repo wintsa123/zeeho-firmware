@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS8_PRIV_KEY_INFO_free。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS8_PRIV_KEY_INFO_free
 // address: 0x41e910

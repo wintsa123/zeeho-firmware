@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memchr、bcmp 的调用。
 // rea decompile_all
 // name: memmem
 // address: 0x17b738

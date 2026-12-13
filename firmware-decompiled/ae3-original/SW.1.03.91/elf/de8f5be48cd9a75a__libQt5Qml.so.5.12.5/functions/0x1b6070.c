@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newStringRef。
 // rea decompile_all
 // name: QQmlJS::Engine::newStringRef
 // address: 0x1b6070

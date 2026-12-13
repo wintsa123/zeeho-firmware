@@ -1,3 +1,4 @@
+// 功能：读取 QQuickDrawer 的位置。
 // rea decompile_all
 // name: QQuickDrawer::position
 // address: 0x1a8168

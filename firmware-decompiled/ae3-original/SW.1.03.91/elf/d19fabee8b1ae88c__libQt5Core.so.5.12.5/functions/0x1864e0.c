@@ -1,3 +1,4 @@
+// 功能：将调用转交给 namespaceDeclarations，不传入参数。
 // rea decompile_all
 // name: QXmlStreamReader::namespaceDeclarations
 // address: 0x1864e0

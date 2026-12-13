@@ -1,3 +1,4 @@
+// 功能：析构 service_already_exists 对象。
 // rea decompile_all
 // name: asio::service_already_exists::~service_already_exists
 // address: 0x1e2900

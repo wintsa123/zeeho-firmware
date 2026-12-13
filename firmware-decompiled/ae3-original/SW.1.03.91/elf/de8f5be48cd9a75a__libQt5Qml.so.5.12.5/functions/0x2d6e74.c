@@ -1,3 +1,4 @@
+// 功能：QQmlType：判断是否为 Singleton。
 // rea decompile_all
 // name: QQmlType::isSingleton
 // address: 0x2d6e74

@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_001771d8 的值。
 // rea decompile_all
 // name: TLS_client_method
 // address: 0x1203dc

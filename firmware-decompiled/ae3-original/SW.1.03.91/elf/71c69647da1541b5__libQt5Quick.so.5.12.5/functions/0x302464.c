@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 cursorRectangleChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::cursorRectangleChanged
 // address: 0x302464

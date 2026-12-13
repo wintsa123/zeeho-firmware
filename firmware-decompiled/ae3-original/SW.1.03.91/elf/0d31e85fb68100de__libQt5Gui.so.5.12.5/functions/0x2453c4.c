@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 100) 的值。
 // rea decompile_all
 // name: QImageReader::error
 // address: 0x2453c4

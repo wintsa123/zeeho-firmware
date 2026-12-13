@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderCompReset 并返回其结果。
 // rea decompile_all
 // name: VideoRenderCompReset
 // address: 0x107d90

@@ -1,3 +1,4 @@
+// 功能：SparseArray：创建 Node。
 // rea decompile_all
 // name: QV4::SparseArray::createNode
 // address: 0x1adda0

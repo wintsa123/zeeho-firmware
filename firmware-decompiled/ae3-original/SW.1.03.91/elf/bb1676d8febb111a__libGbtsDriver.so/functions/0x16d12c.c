@@ -1,3 +1,4 @@
+// 功能：启动 usb_check。
 // rea decompile_all
 // name: start_usb_check
 // address: 0x16d12c

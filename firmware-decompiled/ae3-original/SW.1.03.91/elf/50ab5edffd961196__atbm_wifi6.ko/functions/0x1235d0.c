@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、_raw_spin_lock_irqsave 的调用。
 // rea decompile_all
 // name: ieee80211_stop_queue_by_reason
 // address: 0x1235d0

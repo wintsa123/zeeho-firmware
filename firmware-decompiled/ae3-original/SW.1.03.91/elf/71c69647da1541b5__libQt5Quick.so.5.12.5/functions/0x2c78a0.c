@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：通知 FocusChangesRecur。
 // rea decompile_all
 // name: QQuickWindowPrivate::notifyFocusChangesRecur
 // address: 0x2c78a0

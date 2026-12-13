@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __cxa_begin_catch。
 // rea decompile_all
 // name: <EXTERNAL>::__cxa_begin_catch
 // address: 0x1087c0

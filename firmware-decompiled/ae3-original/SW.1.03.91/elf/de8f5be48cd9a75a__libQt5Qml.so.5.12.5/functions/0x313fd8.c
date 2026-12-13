@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rootObjects，不传入参数。
 // rea decompile_all
 // name: QQmlApplicationEngine::rootObjects
 // address: 0x313fd8

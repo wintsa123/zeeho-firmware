@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 srandom。
 // rea decompile_all
 // name: <EXTERNAL>::srandom
 // address: 0x4040a0

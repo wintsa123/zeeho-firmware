@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_sec_param_to_symmetric_bits
 // address: 0x1e6088

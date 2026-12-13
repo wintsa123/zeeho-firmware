@@ -1,3 +1,4 @@
+// 功能：QQmlVMEMetaObject：读取 PropertyAsDateTime。
 // rea decompile_all
 // name: QQmlVMEMetaObject::readPropertyAsDateTime
 // address: 0x2bd054

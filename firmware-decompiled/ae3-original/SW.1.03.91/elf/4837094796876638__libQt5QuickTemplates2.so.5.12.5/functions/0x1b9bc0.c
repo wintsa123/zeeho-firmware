@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::implicitBackgroundWidth。
 // rea decompile_all
 // name: QQuickPopup::implicitBackgroundWidth
 // address: 0x1b9bc0

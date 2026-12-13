@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_pcm_sync_ptr 的调用。
 // rea decompile_all
 // name: snd_pcm_mmap_commit
 // address: 0x106ee0

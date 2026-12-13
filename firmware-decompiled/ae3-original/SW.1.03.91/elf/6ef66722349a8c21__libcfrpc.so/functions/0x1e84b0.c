@@ -1,3 +1,4 @@
+// 功能：析构 object_pool 对象。
 // rea decompile_all
 // name: asio::detail::object_pool<asio::detail::epoll_reactor::descriptor_state,asio::execution_context::allocator<void>>::~object_pool
 // address: 0x1e84b0

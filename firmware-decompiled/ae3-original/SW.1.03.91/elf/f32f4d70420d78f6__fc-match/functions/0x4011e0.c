@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcFontSort。
 // rea decompile_all
 // name: <EXTERNAL>::FcFontSort
 // address: 0x4011e0

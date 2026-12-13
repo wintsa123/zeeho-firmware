@@ -1,3 +1,4 @@
+// 功能：将调用转交给 event。
 // rea decompile_all
 // name: QWindow::event
 // address: 0x1efd70

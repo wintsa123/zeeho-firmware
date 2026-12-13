@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x16c 写入 lVar3 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glIsVertexArray
 // address: 0x274a20

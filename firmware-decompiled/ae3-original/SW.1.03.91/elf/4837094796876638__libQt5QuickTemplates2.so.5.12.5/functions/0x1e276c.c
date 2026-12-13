@@ -1,3 +1,4 @@
+// 功能：发出 QQuickScrollBar 的 sizeChanged 信号。
 // rea decompile_all
 // name: QQuickScrollBar::sizeChanged
 // address: 0x1e276c

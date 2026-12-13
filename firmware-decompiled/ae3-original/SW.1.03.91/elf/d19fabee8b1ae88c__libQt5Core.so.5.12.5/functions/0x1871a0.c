@@ -1,3 +1,4 @@
+// 功能：将调用转交给 constructExtended。
 // rea decompile_all
 // name: QMetaType::constructExtended
 // address: 0x1871a0

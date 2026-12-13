@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HFP_DeviceNotification_Cb，不传入参数。
 // rea decompile_all
 // name: HFP_DeviceNotification_Cb
 // address: 0x1028c0

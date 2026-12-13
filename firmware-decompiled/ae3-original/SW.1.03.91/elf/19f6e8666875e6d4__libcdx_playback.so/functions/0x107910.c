@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompStart 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompStart
 // address: 0x107910

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_module、syscall 的调用。
 // rea decompile_all
 // name: patch_reset_rtl
 // address: 0x1bcfec

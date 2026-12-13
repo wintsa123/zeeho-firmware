@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、strncmp 的调用。
 // rea decompile_all
 // name: md5_crypt
 // address: 0x41d3b4

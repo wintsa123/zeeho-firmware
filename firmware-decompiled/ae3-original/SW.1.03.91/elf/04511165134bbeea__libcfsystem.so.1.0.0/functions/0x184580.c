@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_cget。
 // rea decompile_all
 // name: std::__detail::_Hashtable_ebo_helper<1,std::hash<mmi::system::SystemIdTypeEnum>,true>::_S_cget
 // address: 0x184580

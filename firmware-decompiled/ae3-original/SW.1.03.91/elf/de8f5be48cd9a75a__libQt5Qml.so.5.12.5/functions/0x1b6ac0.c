@@ -1,3 +1,4 @@
+// 功能：析构 QQmlGuiProvider 对象。
 // rea decompile_all
 // name: QQmlGuiProvider::~QQmlGuiProvider
 // address: 0x1b6ac0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerManager 日志“refreshData: success”。
 // rea decompile_all
 // name: FUN_001546a4
 // address: 0x1546a4

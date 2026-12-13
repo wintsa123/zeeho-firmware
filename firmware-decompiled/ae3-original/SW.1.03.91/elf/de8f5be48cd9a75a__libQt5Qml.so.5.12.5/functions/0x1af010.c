@@ -1,3 +1,4 @@
+// 功能：将调用转交给 errorMessage，不传入参数。
 // rea decompile_all
 // name: QQmlJS::Lexer::errorMessage
 // address: 0x1af010

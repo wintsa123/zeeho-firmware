@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 TT_RunIns。
 // rea decompile_all
 // name: FUN_0011f600
 // address: 0x11f600

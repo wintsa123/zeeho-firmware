@@ -1,3 +1,4 @@
+// 功能：_Vector_base：创建内部存储。
 // rea decompile_all
 // name: std::_Vector_base<std::pair<std::__cxx11::string,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string,std::__cxx11::string>>>::_M_create_storage
 // address: 0x163980

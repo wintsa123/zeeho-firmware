@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS7_get0_signers。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS7_get0_signers
 // address: 0x41a6a0

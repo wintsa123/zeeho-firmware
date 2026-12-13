@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 0x48) + 0x28) 的值。
 // rea decompile_all
 // name: QSGSimpleTextureNode::textureCoordinatesTransform
 // address: 0x270bcc

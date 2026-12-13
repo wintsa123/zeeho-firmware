@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::BaseService::postMsg 的调用。
 // rea decompile_all
 // name: mmi::log::LogService::postLogUploadRetry
 // address: 0x16bea8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_M_erase 的调用。
 // rea decompile_all
 // name: FUN_00e7c1f8
 // address: 0xe7c1f8

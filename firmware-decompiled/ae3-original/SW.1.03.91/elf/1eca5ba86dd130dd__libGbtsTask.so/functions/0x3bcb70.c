@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgFindIndexWithHfgPrim、CsrBtHfgMainCancelPendingConnectHandler 的调用。
 // rea decompile_all
 // name: CsrBtHfgMainXSecondHfg
 // address: 0x3bcb70

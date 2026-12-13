@@ -1,3 +1,4 @@
+// 功能：AteInputEventListener：处理 InputEvent 事件。
 // rea decompile_all
 // name: mmi::ate::AteInputEventListener::onInputEvent
 // address: 0x16cfc0

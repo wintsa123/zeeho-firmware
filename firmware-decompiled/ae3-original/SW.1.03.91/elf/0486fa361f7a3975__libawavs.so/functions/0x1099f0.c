@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FbmReturnBuffer、AvsReleaseBitstreamData 的调用。
 // rea decompile_all
 // name: AvsProcessErrorFrame
 // address: 0x1099f0

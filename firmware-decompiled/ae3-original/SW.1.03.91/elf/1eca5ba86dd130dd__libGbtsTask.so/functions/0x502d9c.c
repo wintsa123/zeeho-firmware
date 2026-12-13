@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: fsm_32bit_run
 // address: 0x502d9c

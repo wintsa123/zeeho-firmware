@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_NAME_ENTRY_free。
 // rea decompile_all
 // name: X509_NAME_ENTRY_free
 // address: 0x193740

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickText::setText。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickText::setText
 // address: 0x117b10

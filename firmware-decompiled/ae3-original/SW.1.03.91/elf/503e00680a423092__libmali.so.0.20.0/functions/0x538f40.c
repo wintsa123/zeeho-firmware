@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_cond_destroy、pthread_mutex_destroy 的调用。
 // rea decompile_all
 // name: osup_sync_object_term
 // address: 0x538f40

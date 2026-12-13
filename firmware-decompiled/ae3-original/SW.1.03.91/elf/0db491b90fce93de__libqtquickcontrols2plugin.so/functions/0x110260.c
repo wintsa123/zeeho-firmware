@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::setFlag。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::setFlag
 // address: 0x110260

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_GROUP_order_bits、BN_bn2binpad 的调用。
 // rea decompile_all
 // name: FUN_001db218
 // address: 0x1db218

@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QSortFilterProxyModel::metaObject
 // address: 0x2afb68

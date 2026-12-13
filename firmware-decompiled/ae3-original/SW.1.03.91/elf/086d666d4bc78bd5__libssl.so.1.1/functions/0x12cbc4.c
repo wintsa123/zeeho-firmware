@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_dup、OPENSSL_sk_free 的调用。
 // rea decompile_all
 // name: FUN_0012cbc4
 // address: 0x12cbc4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base64_encode_http。
 // rea decompile_all
 // name: CarbitECSDK::Base64::base64_encode_http
 // address: 0x1e5950

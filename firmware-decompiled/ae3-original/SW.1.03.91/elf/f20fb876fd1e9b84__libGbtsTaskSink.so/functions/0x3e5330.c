@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrUtf8StringLengthInBytes、CsrBtSdUtilDLAdd 的调用。
 // rea decompile_all
 // name: CsrBtSdUtilDLAddDevicePropertiesType
 // address: 0x3e5330

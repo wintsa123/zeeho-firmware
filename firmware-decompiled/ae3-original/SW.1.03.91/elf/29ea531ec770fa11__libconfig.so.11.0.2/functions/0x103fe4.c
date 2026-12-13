@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strdup、strlen 的调用。
 // rea decompile_all
 // name: config_default_include_func
 // address: 0x103fe4

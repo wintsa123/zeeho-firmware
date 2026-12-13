@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_handle_user_confirmation_request_rsp，不传入参数。
 // rea decompile_all
 // name: sm_handle_user_confirmation_request_rsp
 // address: 0x241b30

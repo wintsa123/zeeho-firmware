@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hevc_clip_c 的调用。
 // rea decompile_all
 // name: skip_bits_long
 // address: 0x11440c

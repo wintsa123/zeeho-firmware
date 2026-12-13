@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAbcspMsgSend，不传入参数。
 // rea decompile_all
 // name: CsrAbcspMsgSend
 // address: 0x10d100

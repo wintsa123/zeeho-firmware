@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy_a<__gnu_cxx::__normal_iterator<mmi::upgrade::UpgradeSubFileInfo_const*,std::vector<mmi::upgrade::UpgradeSubFileInfo,std::allocator<mmi::upgrade::UpgradeSubFileInfo>>>,mmi::upgrade::UpgradeSubFileInfo*,mmi::upgrade::UpgradeSubFileInfo>
 // address: 0x2b88d0

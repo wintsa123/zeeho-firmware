@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zlibwClassInit，不传入参数。
 // rea decompile_all
 // name: zlibwClassInit
 // address: 0x1008d0

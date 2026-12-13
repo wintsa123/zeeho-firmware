@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_init、_nettle_rsa_verify_recover 的调用。
 // rea decompile_all
 // name: nettle_rsa_pss_sha256_verify_digest
 // address: 0x10d214

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 context。
 // rea decompile_all
 // name: QSGMaterialShader::RenderState::context
 // address: 0x20b470

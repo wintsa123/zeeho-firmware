@@ -1,3 +1,4 @@
+// 功能：QQmlJavaScriptExpression：设置 CompilationUnit。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::setCompilationUnit
 // address: 0x30d5f0

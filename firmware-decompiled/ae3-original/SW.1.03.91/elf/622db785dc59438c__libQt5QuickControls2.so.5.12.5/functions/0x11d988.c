@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：重置 BottomPadding。
 // rea decompile_all
 // name: QQuickIconLabel::resetBottomPadding
 // address: 0x11d988

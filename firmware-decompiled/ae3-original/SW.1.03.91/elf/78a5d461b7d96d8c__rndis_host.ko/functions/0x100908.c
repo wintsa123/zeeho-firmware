@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、memmove 的调用。
 // rea decompile_all
 // name: rndis_tx_fixup
 // address: 0x100908

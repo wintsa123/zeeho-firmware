@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketUdpMulticastSubscribeReq 消息。
 // rea decompile_all
 // name: CsrIpSocketUdpMulticastSubscribeReqSer
 // address: 0x523b14

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 d2i_EC_PRIVATEKEY，不传入参数。
 // rea decompile_all
 // name: d2i_EC_PRIVATEKEY
 // address: 0x197b60

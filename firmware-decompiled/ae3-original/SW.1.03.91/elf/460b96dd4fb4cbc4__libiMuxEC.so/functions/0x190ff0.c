@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_malloc 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_malloc
 // address: 0x190ff0

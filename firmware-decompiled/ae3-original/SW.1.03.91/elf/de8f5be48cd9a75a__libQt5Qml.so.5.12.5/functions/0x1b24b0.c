@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newString。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newString
 // address: 0x1b24b0

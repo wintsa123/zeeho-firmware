@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 QueryPageIcon。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryPageIcon
 // address: 0x137740

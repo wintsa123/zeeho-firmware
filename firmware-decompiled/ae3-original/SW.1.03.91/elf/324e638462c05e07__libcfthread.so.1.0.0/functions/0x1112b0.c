@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy_a<std::move_iterator<std::thread*>,std::thread*,std::thread>
 // address: 0x1112b0

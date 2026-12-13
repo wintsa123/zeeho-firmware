@@ -1,3 +1,4 @@
+// 功能：将调用转交给 writeString_abi_cxx11_。
 // rea decompile_all
 // name: Json::writeString[abi:cxx11]
 // address: 0x10fe30

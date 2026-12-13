@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaMethod::parameterCount。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaMethod::parameterCount
 // address: 0x1b1360

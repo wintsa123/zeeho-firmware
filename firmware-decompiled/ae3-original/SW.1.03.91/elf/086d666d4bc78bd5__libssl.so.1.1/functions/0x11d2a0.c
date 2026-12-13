@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CRYPTO_secure_zalloc。
 // rea decompile_all
 // name: <EXTERNAL>::CRYPTO_secure_zalloc
 // address: 0x11d2a0

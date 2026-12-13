@@ -1,3 +1,4 @@
+// 功能：将调用转交给 list_iterator_destroy。
 // rea decompile_all
 // name: list_iterator_destroy
 // address: 0x1ee4a0

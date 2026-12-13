@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getprotobyname。
 // rea decompile_all
 // name: <EXTERNAL>::getprotobyname
 // address: 0x100c00

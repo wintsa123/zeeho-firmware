@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_build_links，不传入参数。
 // rea decompile_all
 // name: tplg_build_links
 // address: 0x136fd0

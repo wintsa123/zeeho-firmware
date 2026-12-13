@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainterPath::lineTo。
 // rea decompile_all
 // name: <EXTERNAL>::QPainterPath::lineTo
 // address: 0x11da70

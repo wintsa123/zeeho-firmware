@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_cnd_memcpy 的调用。
 // rea decompile_all
 // name: _nettle_pkcs1_sec_decrypt_variable
 // address: 0x10a7b0

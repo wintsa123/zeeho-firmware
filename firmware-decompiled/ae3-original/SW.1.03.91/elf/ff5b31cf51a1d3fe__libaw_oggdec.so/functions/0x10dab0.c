@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGGaw_v_lsp_to_curve 的调用。
 // rea decompile_all
 // name: FUN_0010dab0
 // address: 0x10dab0

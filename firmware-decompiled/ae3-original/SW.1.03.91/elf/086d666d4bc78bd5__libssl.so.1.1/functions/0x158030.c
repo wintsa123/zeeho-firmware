@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SRP_get_default_gN、BN_dup 的调用。
 // rea decompile_all
 // name: SSL_set_srp_server_param_pw
 // address: 0x158030

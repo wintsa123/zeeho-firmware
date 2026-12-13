@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dequote_list、string_list 的调用。
 // rea decompile_all
 // name: cond_expand_word
 // address: 0x449350

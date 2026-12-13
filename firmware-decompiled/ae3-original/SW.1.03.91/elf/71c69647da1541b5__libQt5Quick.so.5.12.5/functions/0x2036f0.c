@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spacing。
 // rea decompile_all
 // name: QQuickBasePositioner::spacing
 // address: 0x2036f0

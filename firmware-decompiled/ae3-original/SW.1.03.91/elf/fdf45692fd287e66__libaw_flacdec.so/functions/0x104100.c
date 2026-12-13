@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_bitreader_bits_left_for_byte_alignment，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_bitreader_bits_left_for_byte_alignment
 // address: 0x104100

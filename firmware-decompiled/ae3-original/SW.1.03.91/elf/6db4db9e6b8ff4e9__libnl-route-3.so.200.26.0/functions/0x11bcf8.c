@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tdestroy。
 // rea decompile_all
 // name: _FINI_8
 // address: 0x11bcf8

@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<UDSDevice::OneProgramData,std::allocator<UDSDevice::OneProgramData>>::size
 // address: 0x22b6a0

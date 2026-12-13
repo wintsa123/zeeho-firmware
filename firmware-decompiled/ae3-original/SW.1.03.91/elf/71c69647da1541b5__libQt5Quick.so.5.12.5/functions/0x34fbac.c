@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 PreferredHighlightBegin。
 // rea decompile_all
 // name: QQuickItemView::setPreferredHighlightBegin
 // address: 0x34fbac

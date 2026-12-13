@@ -1,3 +1,4 @@
+// 功能：读取 BtDefaultSetLocalCod。
 // rea decompile_all
 // name: getBtDefaultSetLocalCod
 // address: 0x54c1f8

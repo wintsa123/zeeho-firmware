@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(**(long **)param_1 + 0x20) 的值。
 // rea decompile_all
 // name: QV4::Object::virtualGetPrototypeOf
 // address: 0x236c18

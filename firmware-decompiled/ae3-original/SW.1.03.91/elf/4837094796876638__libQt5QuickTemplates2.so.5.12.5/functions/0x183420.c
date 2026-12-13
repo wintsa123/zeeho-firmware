@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindow::activeFocusItem。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::activeFocusItem
 // address: 0x183420

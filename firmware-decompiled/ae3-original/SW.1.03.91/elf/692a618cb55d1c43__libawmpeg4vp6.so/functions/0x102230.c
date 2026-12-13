@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_tree_codes。
 // rea decompile_all
 // name: get_tree_codes
 // address: 0x102230

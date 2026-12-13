@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmGenerateAppConnId，不传入参数。
 // rea decompile_all
 // name: CsrAmGenerateAppConnId
 // address: 0x23bd20

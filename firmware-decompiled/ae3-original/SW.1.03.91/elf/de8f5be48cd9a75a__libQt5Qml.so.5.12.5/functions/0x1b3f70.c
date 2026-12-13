@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doStoreOnStack。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::Reference::doStoreOnStack
 // address: 0x1b3f70

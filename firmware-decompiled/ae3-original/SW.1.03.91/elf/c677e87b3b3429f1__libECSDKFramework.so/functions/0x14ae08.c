@@ -1,3 +1,4 @@
+// 功能：析构 CallBackEventManager 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::~CallBackEventManager
 // address: 0x14ae08

@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0017ebdc 并返回其结果。
 // rea decompile_all
 // name: ASN1_STRING_print_ex_fp
 // address: 0x17f2c8

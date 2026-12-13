@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 createTransitionActions、QEasingCurve::QEasingCurve 的调用。
 // rea decompile_all
 // name: QQuickPropertyAnimation::transition
 // address: 0x228970

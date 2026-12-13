@@ -1,3 +1,4 @@
+// 功能：将调用转交给 boundary_nearer，不传入参数。
 // rea decompile_all
 // name: boundary_nearer
 // address: 0x1360d0

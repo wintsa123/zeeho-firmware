@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_region32_fini、pixman_image_unref 的调用。
 // rea decompile_all
 // name: FUN_00138da8
 // address: 0x138da8

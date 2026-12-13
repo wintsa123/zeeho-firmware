@@ -1,3 +1,4 @@
+// 功能：P2CService：清除 MUSICAudioQueue。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::clearMUSICAudioQueue
 // address: 0x1eaa60

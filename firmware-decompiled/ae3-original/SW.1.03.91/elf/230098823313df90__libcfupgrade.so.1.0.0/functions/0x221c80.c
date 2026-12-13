@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<mmi::upgrade::UpgradeManager,std::allocator<mmi::upgrade::UpgradeManager>,(__gnu_cxx::_Lock_policy)2>>>
 // address: 0x221c80

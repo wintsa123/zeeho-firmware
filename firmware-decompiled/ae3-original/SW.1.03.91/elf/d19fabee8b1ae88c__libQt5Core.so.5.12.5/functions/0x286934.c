@@ -1,3 +1,4 @@
+// 功能：QSettings：设置 FallbacksEnabled。
 // rea decompile_all
 // name: QSettings::setFallbacksEnabled
 // address: 0x286934

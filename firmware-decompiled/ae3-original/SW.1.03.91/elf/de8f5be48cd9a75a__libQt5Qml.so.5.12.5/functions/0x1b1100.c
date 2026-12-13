@@ -1,3 +1,4 @@
+// 功能：QQmlTableInstanceModel：删除 AllFinishedIncubationTasks。
 // rea decompile_all
 // name: QQmlTableInstanceModel::deleteAllFinishedIncubationTasks
 // address: 0x1b1100

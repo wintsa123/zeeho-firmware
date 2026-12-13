@@ -1,3 +1,4 @@
+// 功能：QStyleHints：设置 CursorFlashTime。
 // rea decompile_all
 // name: QStyleHints::setCursorFlashTime
 // address: 0x228b6c

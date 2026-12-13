@@ -1,3 +1,4 @@
+// 功能：__aligned_buffer：取得内部存储指针。
 // rea decompile_all
 // name: __gnu_cxx::__aligned_buffer<std::pair<int_const,std::pair<bool,int>>>::_M_ptr
 // address: 0x1526c0

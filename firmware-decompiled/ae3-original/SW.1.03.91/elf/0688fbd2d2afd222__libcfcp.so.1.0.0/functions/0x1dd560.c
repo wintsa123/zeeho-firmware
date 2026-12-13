@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_extract。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<unsigned_int,std::pair<unsigned_int_const,std::pair<cfcp_adv_channel_t,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>>>,std::__detail::_Select1st,std::hash<unsigned_int>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,false>::_M_extract
 // address: 0x1dd560

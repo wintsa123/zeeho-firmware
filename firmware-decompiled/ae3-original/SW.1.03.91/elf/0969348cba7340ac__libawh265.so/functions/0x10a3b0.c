@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SbmRequestStream、SbmFlushStream 的调用。
 // rea decompile_all
 // name: HevcCheckBitStreamType
 // address: 0x10a3b0

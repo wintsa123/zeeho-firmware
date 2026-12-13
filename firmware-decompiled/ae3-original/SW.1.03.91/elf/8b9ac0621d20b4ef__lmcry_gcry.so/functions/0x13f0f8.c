@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vasprintf、sd_notify 的调用。
 // rea decompile_all
 // name: sd_notifyf
 // address: 0x13f0f8

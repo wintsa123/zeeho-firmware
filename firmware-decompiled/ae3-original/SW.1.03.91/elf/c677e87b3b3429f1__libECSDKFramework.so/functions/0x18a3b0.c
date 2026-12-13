@@ -1,3 +1,4 @@
+// 功能：Value：判断是否为 ConvertibleTo。
 // rea decompile_all
 // name: Json::Value::isConvertibleTo
 // address: 0x18a3b0

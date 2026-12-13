@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_GROUP_new、BN_CTX_new 的调用。
 // rea decompile_all
 // name: EC_GROUP_new_by_curve_name
 // address: 0x1d9fb4

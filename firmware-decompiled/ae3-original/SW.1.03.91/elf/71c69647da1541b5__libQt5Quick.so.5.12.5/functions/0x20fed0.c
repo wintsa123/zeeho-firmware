@@ -1,3 +1,4 @@
+// 功能：将调用转交给 target。
 // rea decompile_all
 // name: QQuickPropertyAnimation::target
 // address: 0x20fed0

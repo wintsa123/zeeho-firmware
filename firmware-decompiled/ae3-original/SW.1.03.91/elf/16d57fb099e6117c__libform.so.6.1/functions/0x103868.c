@@ -1,3 +1,4 @@
+// 功能：设置 current_field。
 // rea decompile_all
 // name: set_current_field
 // address: 0x103868

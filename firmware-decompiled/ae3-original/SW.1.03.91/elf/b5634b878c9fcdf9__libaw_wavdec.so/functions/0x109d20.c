@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioWAVset_put_bits_buffer_size
 // address: 0x109d20

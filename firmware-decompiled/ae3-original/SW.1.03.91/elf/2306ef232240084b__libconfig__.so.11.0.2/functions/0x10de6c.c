@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 config_get_option、SettingTypeException::SettingTypeException 的调用。
 // rea decompile_all
 // name: libconfig::Setting::assertType
 // address: 0x10de6c

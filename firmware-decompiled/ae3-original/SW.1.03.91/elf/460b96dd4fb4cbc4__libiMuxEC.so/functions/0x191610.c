@@ -1,3 +1,4 @@
+// 功能：调用 DH_up_ref 并返回其结果。
 // rea decompile_all
 // name: DH_up_ref
 // address: 0x191610

@@ -1,3 +1,4 @@
+// 功能：Value：比较两个值的先后次序。
 // rea decompile_all
 // name: Json::Value::operator<
 // address: 0x1888d0

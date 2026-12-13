@@ -1,3 +1,4 @@
+// 功能：分配清零的内存（calloc）。
 // rea decompile_all
 // name: AudioFLAC_bitreader_new
 // address: 0x1081e8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L_msu、L_add 的调用。
 // rea decompile_all
 // name: msu_r
 // address: 0x10a990

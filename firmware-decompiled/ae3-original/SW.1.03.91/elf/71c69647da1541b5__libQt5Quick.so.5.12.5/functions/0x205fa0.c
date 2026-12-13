@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextureGlyphCache::populate。
 // rea decompile_all
 // name: <EXTERNAL>::QTextureGlyphCache::populate
 // address: 0x205fa0

@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：读取 DataByIdentifier。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::readDataByIdentifier
 // address: 0x230410

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__alloc_on_move<std::allocator<std::__cxx11::string>>
 // address: 0x1efd30

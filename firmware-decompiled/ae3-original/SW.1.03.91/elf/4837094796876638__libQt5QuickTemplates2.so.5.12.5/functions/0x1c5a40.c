@@ -1,3 +1,4 @@
+// 功能：QQuickSpinBox：设置 ValueFromText。
 // rea decompile_all
 // name: QQuickSpinBox::setValueFromText
 // address: 0x1c5a40

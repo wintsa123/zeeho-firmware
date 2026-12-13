@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __dynamic_cast，不传入参数。
 // rea decompile_all
 // name: __dynamic_cast
 // address: 0x1ec730

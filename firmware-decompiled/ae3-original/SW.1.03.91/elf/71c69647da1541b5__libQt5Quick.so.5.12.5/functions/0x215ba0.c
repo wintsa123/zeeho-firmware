@@ -1,3 +1,4 @@
+// 功能：将调用转交给 computeTransformOrigin。
 // rea decompile_all
 // name: QQuickItemPrivate::computeTransformOrigin
 // address: 0x215ba0

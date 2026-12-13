@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00152788。
 // rea decompile_all
 // name: std::mutex::unlock
 // address: 0x152b90

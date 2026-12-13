@@ -1,3 +1,4 @@
+// 功能：析构 _Optional_base 对象。
 // rea decompile_all
 // name: std::_Optional_base<mmi::weather::WeatherInfo>::~_Optional_base
 // address: 0x1892f4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_cast_to_char_ 的调用。
 // rea decompile_all
 // name: libconfig::Setting::lookupValue
 // address: 0x10eea4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 valueAsString。
 // rea decompile_all
 // name: QV4::CompiledData::Binding::valueAsString
 // address: 0x1b22e0

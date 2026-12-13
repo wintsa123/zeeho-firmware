@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bd_addr_to_str，不传入参数。
 // rea decompile_all
 // name: bd_addr_to_str
 // address: 0x2415c0

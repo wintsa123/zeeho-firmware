@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 EnvironmentStatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendEnvironmentStatus
 // address: 0x20fde0

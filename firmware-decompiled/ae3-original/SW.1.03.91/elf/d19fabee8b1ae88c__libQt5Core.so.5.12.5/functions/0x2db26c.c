@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：检查是否具有 StdCppSet。
 // rea decompile_all
 // name: QMetaPropertyBuilder::hasStdCppSet
 // address: 0x2db26c

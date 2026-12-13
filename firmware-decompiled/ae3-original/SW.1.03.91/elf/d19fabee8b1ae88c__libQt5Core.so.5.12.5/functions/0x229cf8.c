@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00229b94。
 // rea decompile_all
 // name: QRegularExpression::patternErrorOffset
 // address: 0x229cf8

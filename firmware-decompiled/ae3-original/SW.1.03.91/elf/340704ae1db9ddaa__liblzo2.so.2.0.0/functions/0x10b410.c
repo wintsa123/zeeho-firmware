@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_lzo1c_store_run 的调用。
 // rea decompile_all
 // name: lzo1c_999_compress_callback
 // address: 0x10b410

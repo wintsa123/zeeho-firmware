@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_create。
 // rea decompile_all
 // name: std::__cxx11::string::_M_create
 // address: 0x14e670

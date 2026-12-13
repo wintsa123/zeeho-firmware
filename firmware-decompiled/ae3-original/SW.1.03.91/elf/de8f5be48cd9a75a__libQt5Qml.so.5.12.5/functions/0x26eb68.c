@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::RuntimeHelpers::numberToString 的调用。
 // rea decompile_all
 // name: FUN_0026eb68
 // address: 0x26eb68

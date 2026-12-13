@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 mouseSelectionModeChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::mouseSelectionModeChanged
 // address: 0x311ebc

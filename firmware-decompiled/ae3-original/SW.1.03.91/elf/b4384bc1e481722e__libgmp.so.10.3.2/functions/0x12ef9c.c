@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_mulmod_bnm1_next_size、__gmp_tmp_reentrant_alloc 的调用。
 // rea decompile_all
 // name: FUN_0012ef9c
 // address: 0x12ef9c

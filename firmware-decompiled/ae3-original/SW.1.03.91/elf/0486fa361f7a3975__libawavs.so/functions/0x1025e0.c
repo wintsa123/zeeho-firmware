@@ -1,3 +1,4 @@
+// 功能：调用 AvsSearchStuffbits 并返回其结果。
 // rea decompile_all
 // name: AvsSearchStuffbits
 // address: 0x1025e0

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvSecurityOutReq 消息。
 // rea decompile_all
 // name: CsrBtAvSecurityOutReqSer
 // address: 0x42af80

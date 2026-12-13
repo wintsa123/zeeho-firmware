@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(param_1 + -0x6c) 的值。
 // rea decompile_all
 // name: libusb_transfer_get_stream_id
 // address: 0x10b288

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 windowChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::windowChanged
 // address: 0x1b76c0

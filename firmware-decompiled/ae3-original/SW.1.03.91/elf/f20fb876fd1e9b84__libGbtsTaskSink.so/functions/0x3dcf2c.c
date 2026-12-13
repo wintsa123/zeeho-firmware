@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 CsrBtSdIsServicePresent。
 // rea decompile_all
 // name: FUN_003dcf2c
 // address: 0x3dcf2c

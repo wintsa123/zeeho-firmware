@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getgroups。
 // rea decompile_all
 // name: <EXTERNAL>::getgroups
 // address: 0x417d10

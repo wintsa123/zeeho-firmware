@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 curl_strnequal。
 // rea decompile_all
 // name: <EXTERNAL>::curl_strnequal
 // address: 0x402b80

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::ExecutionEngine::newErrorObject。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::ExecutionEngine::newErrorObject
 // address: 0x2162a0

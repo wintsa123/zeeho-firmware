@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fontEngine。
 // rea decompile_all
 // name: QTextEngine::fontEngine
 // address: 0x1ed370

@@ -1,3 +1,4 @@
+// 功能：检查 mysql。
 // rea decompile_all
 // name: check_mysql
 // address: 0x43c8f0

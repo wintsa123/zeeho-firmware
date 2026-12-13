@@ -1,3 +1,4 @@
+// 功能：将调用转交给 majorVersion。
 // rea decompile_all
 // name: QSurfaceFormat::majorVersion
 // address: 0x1e03c0

@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：判断是否为 Final。
 // rea decompile_all
 // name: QMetaPropertyBuilder::isFinal
 // address: 0x2db2e4

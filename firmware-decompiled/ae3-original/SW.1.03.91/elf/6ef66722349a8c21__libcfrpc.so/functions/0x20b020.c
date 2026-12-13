@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 poll、getsockopt 的调用。
 // rea decompile_all
 // name: asio::detail::socket_ops::non_blocking_connect
 // address: 0x20b020

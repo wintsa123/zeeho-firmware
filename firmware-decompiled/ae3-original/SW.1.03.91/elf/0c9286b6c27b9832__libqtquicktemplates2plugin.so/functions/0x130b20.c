@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickToolTip::setVisible。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickToolTip::setVisible
 // address: 0x130b20

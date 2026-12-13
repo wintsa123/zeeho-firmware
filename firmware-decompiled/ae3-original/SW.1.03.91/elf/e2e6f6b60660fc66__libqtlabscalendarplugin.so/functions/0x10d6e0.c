@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControlPrivate::getContentItem。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControlPrivate::getContentItem
 // address: 0x10d6e0

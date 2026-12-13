@@ -1,3 +1,4 @@
+// 功能：直接返回常量 3。
 // rea decompile_all
 // name: QQuickScrollBar::accessibleRole
 // address: 0x1c0af0

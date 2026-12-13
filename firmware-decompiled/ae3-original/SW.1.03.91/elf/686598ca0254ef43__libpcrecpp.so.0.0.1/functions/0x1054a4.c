@@ -1,3 +1,4 @@
+// 功能：Arg：解析 ulonglong。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_ulonglong
 // address: 0x1054a4

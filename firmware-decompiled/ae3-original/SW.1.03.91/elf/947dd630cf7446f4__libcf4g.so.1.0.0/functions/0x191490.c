@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::static_pointer_cast<mmi::four_g::BasicSimDateInfo,void>
 // address: 0x191490

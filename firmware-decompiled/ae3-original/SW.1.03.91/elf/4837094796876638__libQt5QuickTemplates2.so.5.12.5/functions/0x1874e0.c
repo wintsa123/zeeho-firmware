@@ -1,3 +1,4 @@
+// 功能：将调用转交给 edge。
 // rea decompile_all
 // name: QQuickDrawer::edge
 // address: 0x1874e0

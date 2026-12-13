@@ -1,3 +1,4 @@
+// 功能：QQmlApplication：设置 名称。
 // rea decompile_all
 // name: QQmlApplication::setName
 // address: 0x1b62c0

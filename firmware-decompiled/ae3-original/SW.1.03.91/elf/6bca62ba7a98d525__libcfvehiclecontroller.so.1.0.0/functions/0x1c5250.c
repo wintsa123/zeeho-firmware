@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda、_M_manager 的调用。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<mmi::vehicle_controller::VehicleControllerSettingManager::getSetting<mmi::vehicle_controller::GapSetting>(unsigned_int,unsigned_int)::{lambda(mmi::mmi_error_t)#2}>::_M_manager
 // address: 0x1c5250

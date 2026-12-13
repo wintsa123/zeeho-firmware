@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isInputMethodComposing，不传入参数。
 // rea decompile_all
 // name: QQuickTextInput::isInputMethodComposing
 // address: 0x206c30

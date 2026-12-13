@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_strncpy、fopen 的调用。
 // rea decompile_all
 // name: h265Test
 // address: 0x4020dc

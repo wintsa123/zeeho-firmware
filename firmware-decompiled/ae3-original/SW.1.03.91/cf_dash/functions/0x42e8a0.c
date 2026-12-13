@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPixmapCache::clear。
 // rea decompile_all
 // name: <EXTERNAL>::QPixmapCache::clear
 // address: 0x42e8a0

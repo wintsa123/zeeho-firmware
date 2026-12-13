@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CTX_use_psk_identity_hint。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CTX_use_psk_identity_hint
 // address: 0x41e1e0

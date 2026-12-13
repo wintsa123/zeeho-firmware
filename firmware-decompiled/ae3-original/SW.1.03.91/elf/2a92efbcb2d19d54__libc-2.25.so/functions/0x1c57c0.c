@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __vsyslog_chk 的调用。
 // rea decompile_all
 // name: syslog
 // address: 0x1c57c0

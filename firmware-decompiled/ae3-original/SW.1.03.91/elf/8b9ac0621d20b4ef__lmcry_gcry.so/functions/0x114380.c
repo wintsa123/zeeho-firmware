@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parsSkipAfterChar，不传入参数。
 // rea decompile_all
 // name: parsSkipAfterChar
 // address: 0x114380

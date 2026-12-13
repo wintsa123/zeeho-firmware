@@ -1,3 +1,4 @@
+// 功能：将调用转交给 buttonRoleChanged。
 // rea decompile_all
 // name: QQuickDialogButtonBoxAttached::buttonRoleChanged
 // address: 0x1843c0

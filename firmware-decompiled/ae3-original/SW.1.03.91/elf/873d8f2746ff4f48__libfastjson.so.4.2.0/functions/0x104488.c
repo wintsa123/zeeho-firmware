@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setlocale、strdup 的调用。
 // rea decompile_all
 // name: fjson_tokener_parse_ex
 // address: 0x104488

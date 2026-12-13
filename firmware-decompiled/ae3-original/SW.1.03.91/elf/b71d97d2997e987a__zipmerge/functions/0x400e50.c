@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_get_name。
 // rea decompile_all
 // name: <EXTERNAL>::zip_get_name
 // address: 0x400e50

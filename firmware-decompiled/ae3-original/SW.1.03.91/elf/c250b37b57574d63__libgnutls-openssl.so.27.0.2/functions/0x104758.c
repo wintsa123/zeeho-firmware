@@ -1,3 +1,4 @@
+// 功能：读取 stat_atime。
 // rea decompile_all
 // name: get_stat_atime
 // address: 0x104758

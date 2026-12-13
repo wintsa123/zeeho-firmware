@@ -1,3 +1,4 @@
+// 功能：__gnu_cxx：比较两个值是否不同。
 // rea decompile_all
 // name: __gnu_cxx::operator!=
 // address: 0x28900c

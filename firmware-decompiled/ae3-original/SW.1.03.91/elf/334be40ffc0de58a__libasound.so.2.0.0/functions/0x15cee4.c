@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_hw_param_set_max 的调用。
 // rea decompile_all
 // name: snd_pcm_hw_params_set_buffer_size_max
 // address: 0x15cee4

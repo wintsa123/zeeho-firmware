@@ -1,3 +1,4 @@
+// 功能：BasePage：检查 QmlPath。
 // rea decompile_all
 // name: BasePage::checkQmlPath
 // address: 0x5ef7b0

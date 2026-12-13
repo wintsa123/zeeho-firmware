@@ -1,3 +1,4 @@
+// 功能：QFontDialogOptions：设置 Option。
 // rea decompile_all
 // name: QFontDialogOptions::setOption
 // address: 0x229cc4

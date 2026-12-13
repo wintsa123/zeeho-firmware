@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positioningComplete。
 // rea decompile_all
 // name: QQuickBasePositioner::positioningComplete
 // address: 0x20de30

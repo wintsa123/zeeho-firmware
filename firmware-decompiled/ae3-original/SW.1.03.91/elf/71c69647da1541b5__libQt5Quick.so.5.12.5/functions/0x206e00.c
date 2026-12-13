@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCached。
 // rea decompile_all
 // name: QQuickPixmap::isCached
 // address: 0x206e00

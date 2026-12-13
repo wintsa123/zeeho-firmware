@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::cp::CpLoopHandler>>::construct<mmi::cp::CpLoopHandler,mmi::cp::CpManagerService*>
 // address: 0x1e2540

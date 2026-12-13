@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_bytes_to_cipher_list，不传入参数。
 // rea decompile_all
 // name: ssl_bytes_to_cipher_list
 // address: 0x1904f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: std::auto_ptr<std::Catalog_info>::release
 // address: 0x197120

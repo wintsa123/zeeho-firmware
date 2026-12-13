@@ -1,3 +1,4 @@
+// 功能：构造 BaseServiceListenHandler 对象。
 // rea decompile_all
 // name: mmi::utils::BaseServiceListenHandler::BaseServiceListenHandler
 // address: 0x13ed18

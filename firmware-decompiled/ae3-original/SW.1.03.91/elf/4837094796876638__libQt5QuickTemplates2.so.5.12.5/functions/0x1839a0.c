@@ -1,3 +1,4 @@
+// 功能：将调用转交给 background。
 // rea decompile_all
 // name: QQuickApplicationWindow::background
 // address: 0x1839a0

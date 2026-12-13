@@ -1,3 +1,4 @@
+// 功能：访问元组或类似对象中的指定元素。
 // rea decompile_all
 // name: std::get<0ul,int_const,mmi::utils::LooperRoster::HandlerInfo>
 // address: 0x14b1b0

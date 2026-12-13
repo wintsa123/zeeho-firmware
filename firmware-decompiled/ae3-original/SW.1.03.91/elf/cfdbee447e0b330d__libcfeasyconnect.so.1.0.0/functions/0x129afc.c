@@ -1,3 +1,4 @@
+// 功能：构造 _Optional_base 对象。
 // rea decompile_all
 // name: std::_Optional_base<std::vector<unsigned_char,std::allocator<unsigned_char>>>::_Optional_base
 // address: 0x129afc

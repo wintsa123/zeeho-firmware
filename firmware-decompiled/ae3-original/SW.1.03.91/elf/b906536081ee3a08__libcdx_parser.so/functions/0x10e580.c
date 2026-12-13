@@ -1,3 +1,4 @@
+// 功能：调用 ParseTime 并返回其结果。
 // rea decompile_all
 // name: ParseTime
 // address: 0x10e580

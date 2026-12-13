@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 internal_getopt。
 // rea decompile_all
 // name: <EXTERNAL>::internal_getopt
 // address: 0x100ac0

@@ -1,3 +1,4 @@
+// 功能：构造 weakref_impl 对象。
 // rea decompile_all
 // name: android::RefBase::weakref_impl::weakref_impl
 // address: 0x10fb68

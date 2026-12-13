@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickApplicationWindow::qt_metacast
 // address: 0x190e08

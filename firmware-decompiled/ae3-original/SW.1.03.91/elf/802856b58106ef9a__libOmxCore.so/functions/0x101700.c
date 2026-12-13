@@ -1,3 +1,4 @@
+// 功能：调用 AwOmxComponentSetCallbacks 并返回其结果。
 // rea decompile_all
 // name: AwOmxComponentSetCallbacks
 // address: 0x101700

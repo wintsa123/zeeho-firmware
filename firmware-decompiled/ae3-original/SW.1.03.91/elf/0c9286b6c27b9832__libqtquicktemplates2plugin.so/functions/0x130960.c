@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPopup::itemChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPopup::itemChange
 // address: 0x130960

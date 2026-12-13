@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpz_ui_pow_ui，不传入参数。
 // rea decompile_all
 // name: __gmpz_ui_pow_ui
 // address: 0x10b4d0

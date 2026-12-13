@@ -1,3 +1,4 @@
+// 功能：android：销毁 type。
 // rea decompile_all
 // name: android::destroy_type<android::key_value_pair_t<android::String8,_android::String8>_>
 // address: 0x139ecc

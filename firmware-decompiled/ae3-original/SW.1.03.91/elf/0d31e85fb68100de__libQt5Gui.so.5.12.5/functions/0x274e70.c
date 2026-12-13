@@ -1,3 +1,4 @@
+// 功能：GlyphCacheEntry：执行赋值操作。
 // rea decompile_all
 // name: QFontEngine::GlyphCacheEntry::operator=
 // address: 0x274e70

@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<std::vector<short,std::allocator<short>>>::shared_ptr<std::allocator<std::vector<short,std::allocator<short>>>>
 // address: 0x1e79e0

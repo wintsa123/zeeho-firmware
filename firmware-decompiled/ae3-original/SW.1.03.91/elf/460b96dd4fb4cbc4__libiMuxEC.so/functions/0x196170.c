@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ptr_array_index，不传入参数。
 // rea decompile_all
 // name: ptr_array_index
 // address: 0x196170

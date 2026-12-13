@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgUtilPendingMsgUpdate，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgUtilPendingMsgUpdate
 // address: 0x237370

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 loop。
 // rea decompile_all
 // name: mmi::utils::Looper::loop
 // address: 0x1375c0

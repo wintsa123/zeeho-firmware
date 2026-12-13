@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixelFormat。
 // rea decompile_all
 // name: QImage::pixelFormat
 // address: 0x1e44a0

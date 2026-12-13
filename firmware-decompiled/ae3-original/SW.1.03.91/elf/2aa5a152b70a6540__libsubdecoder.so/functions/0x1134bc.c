@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ittxt_get_dispPos
 // address: 0x1134bc

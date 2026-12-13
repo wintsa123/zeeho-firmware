@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_nest_start、strlen 的调用。
 // rea decompile_all
 // name: rtnl_act_fill
 // address: 0x11ced4

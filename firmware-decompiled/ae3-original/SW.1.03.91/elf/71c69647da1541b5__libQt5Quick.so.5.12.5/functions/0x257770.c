@@ -1,3 +1,4 @@
+// 功能：QQuickPathAngleArc：添加 ToPath。
 // rea decompile_all
 // name: QQuickPathAngleArc::addToPath
 // address: 0x257770

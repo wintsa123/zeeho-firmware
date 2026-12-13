@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextTable::cellAt。
 // rea decompile_all
 // name: <EXTERNAL>::QTextTable::cellAt
 // address: 0x206420

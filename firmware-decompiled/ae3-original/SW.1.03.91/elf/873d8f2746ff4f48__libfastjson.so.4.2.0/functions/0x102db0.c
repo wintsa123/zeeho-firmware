@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fjson_object_object_add_ex，不传入参数。
 // rea decompile_all
 // name: fjson_object_object_add
 // address: 0x102db0

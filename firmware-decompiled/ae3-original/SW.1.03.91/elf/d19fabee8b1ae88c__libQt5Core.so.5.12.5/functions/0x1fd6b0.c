@@ -1,3 +1,4 @@
+// 功能：QStringRef：追加 To。
 // rea decompile_all
 // name: QStringRef::appendTo
 // address: 0x1fd6b0

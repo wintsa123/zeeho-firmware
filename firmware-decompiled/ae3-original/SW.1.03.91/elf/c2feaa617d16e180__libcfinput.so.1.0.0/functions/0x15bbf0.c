@@ -1,3 +1,4 @@
+// 功能：_Rb_tree：返回元素数量。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,std::pair<mmi::input::KeyCode_const,unsigned_char>,std::_Select1st<std::pair<mmi::input::KeyCode_const,unsigned_char>>,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,unsigned_char>>>::size
 // address: 0x15bbf0

@@ -1,3 +1,4 @@
+// 功能：析构 QHelpEvent 对象。
 // rea decompile_all
 // name: QHelpEvent::~QHelpEvent
 // address: 0x1eb8d0

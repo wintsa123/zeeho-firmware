@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAbstractButton 的 pressYChanged 信号。
 // rea decompile_all
 // name: QQuickAbstractButton::pressYChanged
 // address: 0x1d9e0c

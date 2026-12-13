@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattDiscoverCharacIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtGattDiscoverCharacIndSend
 // address: 0x245bf0

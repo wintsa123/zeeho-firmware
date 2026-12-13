@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 run_len_decode_process 的调用。
 // rea decompile_all
 // name: run_len_decode_process
 // address: 0x1035e0

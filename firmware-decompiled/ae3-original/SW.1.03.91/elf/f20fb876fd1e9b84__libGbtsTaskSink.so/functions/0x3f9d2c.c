@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmDmSmAccessReqMsgSend 发送请求消息。
 // rea decompile_all
 // name: CsrBtCmSmRepairResHandler
 // address: 0x3f9d2c

@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x48 处的函数指针转发调用。
 // rea decompile_all
 // name: FUN_004061d4
 // address: 0x4061d4

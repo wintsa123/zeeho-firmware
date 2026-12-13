@@ -1,3 +1,4 @@
+// 功能：将调用转交给 open。
 // rea decompile_all
 // name: std::messages<char>::open
 // address: 0x194ee0

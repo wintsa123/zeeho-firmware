@@ -1,3 +1,4 @@
+// 功能：OurReader：添加 ErrorAndRecover。
 // rea decompile_all
 // name: Json::OurReader::addErrorAndRecover
 // address: 0x1844b8

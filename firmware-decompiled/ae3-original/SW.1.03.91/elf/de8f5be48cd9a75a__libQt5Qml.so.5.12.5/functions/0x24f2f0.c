@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDateTime::QDateTime、QString::startsWith 的调用。
 // rea decompile_all
 // name: QV4::Script::parse
 // address: 0x24f2f0

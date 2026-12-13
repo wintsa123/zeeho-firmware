@@ -1,3 +1,4 @@
+// 功能：调用 EC_METHOD_get_field_type 并返回其结果。
 // rea decompile_all
 // name: EC_METHOD_get_field_type
 // address: 0x18fe60

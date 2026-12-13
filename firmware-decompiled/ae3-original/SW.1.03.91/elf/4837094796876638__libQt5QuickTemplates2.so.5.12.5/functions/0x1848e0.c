@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlObjectCreator::QQmlObjectCreator。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlObjectCreator::QQmlObjectCreator
 // address: 0x1848e0

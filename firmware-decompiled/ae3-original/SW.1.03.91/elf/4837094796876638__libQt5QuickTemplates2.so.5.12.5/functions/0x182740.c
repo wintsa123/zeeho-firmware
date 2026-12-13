@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opened。
 // rea decompile_all
 // name: QQuickSwipe::opened
 // address: 0x182740

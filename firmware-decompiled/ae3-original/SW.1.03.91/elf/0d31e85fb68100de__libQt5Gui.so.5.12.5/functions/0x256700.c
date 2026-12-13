@@ -1,3 +1,4 @@
+// 功能：QRasterPlatformPixmap：创建 PixmapForImage。
 // rea decompile_all
 // name: QRasterPlatformPixmap::createPixmapForImage
 // address: 0x256700

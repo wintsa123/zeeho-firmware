@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::wstring::reserve、__cxx11::wstring::_M_replace_aux 的调用。
 // rea decompile_all
 // name: std::operator+
 // address: 0x3d1488

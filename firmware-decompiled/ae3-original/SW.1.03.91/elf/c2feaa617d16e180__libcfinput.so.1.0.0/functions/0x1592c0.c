@@ -1,3 +1,4 @@
+// 功能：InputManagerClient：发送 KeyEnvent。
 // rea decompile_all
 // name: mmi::input::InputManagerClient::sendKeyEnvent
 // address: 0x1592c0

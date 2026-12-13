@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRawFont::ascent。
 // rea decompile_all
 // name: <EXTERNAL>::QRawFont::ascent
 // address: 0x20ba70

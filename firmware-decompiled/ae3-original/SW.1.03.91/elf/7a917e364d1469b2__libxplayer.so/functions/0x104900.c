@@ -1,3 +1,4 @@
+// 功能：调用 StreamCacheGetSize 并返回其结果。
 // rea decompile_all
 // name: StreamCacheGetSize
 // address: 0x104900

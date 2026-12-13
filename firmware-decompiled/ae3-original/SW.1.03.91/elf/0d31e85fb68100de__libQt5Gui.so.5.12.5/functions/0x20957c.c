@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：创建 EventDispatcher。
 // rea decompile_all
 // name: QGuiApplicationPrivate::createEventDispatcher
 // address: 0x20957c

@@ -1,3 +1,4 @@
+// 功能：imuxTcp：发送 RST。
 // rea decompile_all
 // name: CarbitECSDK::imuxTcp::send_RST
 // address: 0x1a44d8

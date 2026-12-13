@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaType::registerNormalizedTypedef。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaType::registerNormalizedTypedef
 // address: 0x1047c0

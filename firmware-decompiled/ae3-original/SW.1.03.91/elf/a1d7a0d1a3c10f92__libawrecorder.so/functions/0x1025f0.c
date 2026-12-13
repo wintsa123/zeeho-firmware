@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RequestAudioFrameBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::RequestAudioFrameBuffer
 // address: 0x1025f0

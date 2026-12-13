@@ -1,3 +1,4 @@
+// 功能：将调用转交给 instance。
 // rea decompile_all
 // name: QUnifiedTimer::instance
 // address: 0x19283c

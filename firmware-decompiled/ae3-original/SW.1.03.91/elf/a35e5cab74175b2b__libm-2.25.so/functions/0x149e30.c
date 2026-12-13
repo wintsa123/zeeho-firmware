@@ -1,3 +1,4 @@
+// 功能：返回表达式 0x7fc00000 < ((param_1 ^ 0x400000) & 0x7fffffff) 的值。
 // rea decompile_all
 // name: __issignalingf
 // address: 0x149e30

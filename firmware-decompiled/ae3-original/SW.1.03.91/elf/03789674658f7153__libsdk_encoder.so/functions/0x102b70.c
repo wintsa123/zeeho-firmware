@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 AspectRatio。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initAspectRatio
 // address: 0x102b70

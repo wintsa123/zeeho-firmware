@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_0011ee10。
 // rea decompile_all
 // name: put_slabinfo
 // address: 0x10967c

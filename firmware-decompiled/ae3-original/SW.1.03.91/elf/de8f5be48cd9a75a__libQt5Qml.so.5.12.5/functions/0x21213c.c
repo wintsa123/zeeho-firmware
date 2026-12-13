@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QV4::ExecutionEngine::throwError。
 // rea decompile_all
 // name: QJSEngine::throwError
 // address: 0x21213c

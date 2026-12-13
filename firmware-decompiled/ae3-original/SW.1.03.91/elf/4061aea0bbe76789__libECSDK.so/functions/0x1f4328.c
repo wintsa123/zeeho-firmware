@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 StatisticsTool::StatisticsTool、std::__throw_system_error 的调用。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::uploadSensorError
 // address: 0x1f4328

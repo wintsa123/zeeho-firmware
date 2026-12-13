@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010e2d0。
 // rea decompile_all
 // name: nfnl_exp_build_query_request
 // address: 0x10e94c

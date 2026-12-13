@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ReadPcmDataForEnc，不传入参数。
 // rea decompile_all
 // name: ReadPcmDataForEnc
 // address: 0x104870

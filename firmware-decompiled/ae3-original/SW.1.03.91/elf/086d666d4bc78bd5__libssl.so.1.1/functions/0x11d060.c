@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_sk_shift。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_sk_shift
 // address: 0x11d060

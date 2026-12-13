@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQuickStylePlugin::~QQuickStylePlugin。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStylePlugin::~QQuickStylePlugin
 // address: 0x1098e0

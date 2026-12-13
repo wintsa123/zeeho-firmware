@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_check_cert_and_algorithm，不传入参数。
 // rea decompile_all
 // name: ssl3_check_cert_and_algorithm
 // address: 0x190740

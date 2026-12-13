@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aligned_delete。
 // rea decompile_all
 // name: asio::aligned_delete
 // address: 0x1eea60

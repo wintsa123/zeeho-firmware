@@ -1,3 +1,4 @@
+// 功能：QPlatformMenuBar：创建 Menu。
 // rea decompile_all
 // name: QPlatformMenuBar::createMenu
 // address: 0x22c89c

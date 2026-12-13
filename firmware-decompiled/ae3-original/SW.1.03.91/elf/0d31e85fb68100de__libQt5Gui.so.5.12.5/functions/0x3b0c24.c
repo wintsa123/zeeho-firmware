@@ -1,3 +1,4 @@
+// 功能：QOpenGL2PaintEngineEx：绘制 PixmapFragments。
 // rea decompile_all
 // name: QOpenGL2PaintEngineEx::drawPixmapFragments
 // address: 0x3b0c24

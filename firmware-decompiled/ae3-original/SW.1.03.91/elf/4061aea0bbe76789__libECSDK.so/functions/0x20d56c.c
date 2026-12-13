@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::PXCService::PXCService、std::condition_variable::condition_variable 的调用。
 // rea decompile_all
 // name: FUN_0020d56c
 // address: 0x20d56c

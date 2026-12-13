@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrUtf16StrLen、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrUtf16StringDuplicate
 // address: 0x53051c

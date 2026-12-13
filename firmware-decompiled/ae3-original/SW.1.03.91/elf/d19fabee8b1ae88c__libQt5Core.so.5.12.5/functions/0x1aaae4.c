@@ -1,3 +1,4 @@
+// 功能：QFutureInterfaceBase：设置 ThreadPool。
 // rea decompile_all
 // name: QFutureInterfaceBase::setThreadPool
 // address: 0x1aaae4

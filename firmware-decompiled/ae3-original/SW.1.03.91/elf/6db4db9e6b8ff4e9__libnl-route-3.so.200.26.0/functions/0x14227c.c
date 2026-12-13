@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_data、__assert_fail 的调用。
 // rea decompile_all
 // name: rtnl_qdisc_prio_set_priomap
 // address: 0x14227c

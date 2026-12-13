@@ -1,3 +1,4 @@
+// 功能：调用 AvsRequestFrameMemory 并返回其结果。
 // rea decompile_all
 // name: AvsRequestFrameMemory
 // address: 0x102390

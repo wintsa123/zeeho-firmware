@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 AccOtaSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setAccOtaSetting
 // address: 0x1e2320

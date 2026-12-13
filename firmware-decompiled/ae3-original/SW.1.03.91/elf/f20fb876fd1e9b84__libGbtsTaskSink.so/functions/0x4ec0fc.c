@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、write_uint8 的调用。
 // rea decompile_all
 // name: att_pkt_create
 // address: 0x4ec0fc

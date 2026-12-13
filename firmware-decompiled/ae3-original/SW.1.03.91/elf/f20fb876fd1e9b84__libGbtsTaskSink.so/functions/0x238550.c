@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrUtf8StrDup，不传入参数。
 // rea decompile_all
 // name: CsrUtf8StrDup
 // address: 0x238550

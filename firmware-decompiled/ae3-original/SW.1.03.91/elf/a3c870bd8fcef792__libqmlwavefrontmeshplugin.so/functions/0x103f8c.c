@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qtPositionAttributeName、qtTexCoordAttributeName 的调用。
 // rea decompile_all
 // name: FUN_00103f8c
 // address: 0x103f8c

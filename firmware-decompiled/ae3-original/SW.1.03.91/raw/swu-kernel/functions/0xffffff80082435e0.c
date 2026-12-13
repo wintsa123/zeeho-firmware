@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 (&DAT_ffffff80089bea88)[(ulong)(ushort)(param_1 - 1) * 6]。
 // rea decompile_all
 // name: FUN_ffffff80082435e0
 // address: 0xffffff80082435e0

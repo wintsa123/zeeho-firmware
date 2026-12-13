@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>>::construct<std::pair<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>,std::piecewise_construct_t_const&,std::tuple<mmi::system::SystemIdTypeEnum&&>,std::tuple<>>
 // address: 0x1b5db0

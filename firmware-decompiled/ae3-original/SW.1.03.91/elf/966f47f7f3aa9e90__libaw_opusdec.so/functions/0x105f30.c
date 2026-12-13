@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_LPC_inverse_pred_gain，不传入参数。
 // rea decompile_all
 // name: silk_LPC_inverse_pred_gain
 // address: 0x105f30

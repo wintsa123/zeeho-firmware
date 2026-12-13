@@ -1,3 +1,4 @@
+// 功能：ECAudioPlayManage：处理 Play 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayManage::onPlay
 // address: 0x13e7a0

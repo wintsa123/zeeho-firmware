@@ -1,3 +1,4 @@
+// 功能：istringstream：执行赋值操作。
 // rea decompile_all
 // name: std::istringstream::operator=
 // address: 0x1ccba8

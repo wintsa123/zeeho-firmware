@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_expand_prompt，不传入参数。
 // rea decompile_all
 // name: rl_expand_prompt
 // address: 0x115ec0

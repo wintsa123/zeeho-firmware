@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gcryfileDestruct，不传入参数。
 // rea decompile_all
 // name: gcryfileDestruct
 // address: 0x114af0

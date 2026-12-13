@@ -1,3 +1,4 @@
+// 功能：析构 QObjectPrivate 对象。
 // rea decompile_all
 // name: QObjectPrivate::~QObjectPrivate
 // address: 0x2e47a8

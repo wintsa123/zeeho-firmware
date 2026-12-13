@@ -1,3 +1,4 @@
+// 功能：将 dyn_lock_function 写入 DAT_0035e8c8。
 // rea decompile_all
 // name: CRYPTO_set_dynlock_lock_callback
 // address: 0x21d878

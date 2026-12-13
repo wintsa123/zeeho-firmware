@@ -1,3 +1,4 @@
+// 功能：QCborArray：移除 At。
 // rea decompile_all
 // name: QCborArray::removeAt
 // address: 0x30ab08

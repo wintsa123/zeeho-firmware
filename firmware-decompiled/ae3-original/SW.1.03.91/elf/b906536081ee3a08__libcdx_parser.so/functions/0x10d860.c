@@ -1,3 +1,4 @@
+// 功能：调用 GetTotalTimeFromHead 并返回其结果。
 // rea decompile_all
 // name: GetTotalTimeFromHead
 // address: 0x10d860

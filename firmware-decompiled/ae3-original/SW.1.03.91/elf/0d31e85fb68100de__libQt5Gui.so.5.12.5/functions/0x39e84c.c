@@ -1,3 +1,4 @@
+// 功能：QOpenGLFramebufferObject：设置 Attachment。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::setAttachment
 // address: 0x39e84c

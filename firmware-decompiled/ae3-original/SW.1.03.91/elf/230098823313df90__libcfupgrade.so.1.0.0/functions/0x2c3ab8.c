@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：检查 ProgPrecond。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::checkProgPrecond
 // address: 0x2c3ab8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGGeometryNode::setMaterial。
 // rea decompile_all
 // name: <EXTERNAL>::QSGGeometryNode::setMaterial
 // address: 0x11d0c0

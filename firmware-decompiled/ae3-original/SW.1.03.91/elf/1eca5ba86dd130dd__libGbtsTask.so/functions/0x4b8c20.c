@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 free_attribute_list、free_handle_list 的调用。
 // rea decompile_all
 // name: SDS_add_continuation
 // address: 0x4b8c20

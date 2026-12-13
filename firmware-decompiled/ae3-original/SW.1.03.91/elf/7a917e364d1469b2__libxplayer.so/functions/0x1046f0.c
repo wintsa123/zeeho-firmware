@@ -1,3 +1,4 @@
+// 功能：将调用转交给 StreamCacheDestroy。
 // rea decompile_all
 // name: StreamCacheDestroy
 // address: 0x1046f0

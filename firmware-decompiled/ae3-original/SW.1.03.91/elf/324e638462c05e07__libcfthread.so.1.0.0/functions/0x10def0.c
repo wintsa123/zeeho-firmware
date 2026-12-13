@@ -1,3 +1,4 @@
+// 功能：将调用转交给 workerLoop。
 // rea decompile_all
 // name: mmi::utils::CFThreadPool::workerLoop
 // address: 0x10def0

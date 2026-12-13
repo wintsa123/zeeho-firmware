@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_terminate_output。
 // rea decompile_all
 // name: std::filebuf::_M_terminate_output
 // address: 0x189d60

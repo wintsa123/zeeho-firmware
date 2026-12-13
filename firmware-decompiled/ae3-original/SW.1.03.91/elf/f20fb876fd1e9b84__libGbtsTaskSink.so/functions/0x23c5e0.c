@@ -1,3 +1,4 @@
+// 功能：将调用转交给 md5_init，不传入参数。
 // rea decompile_all
 // name: md5_init
 // address: 0x23c5e0

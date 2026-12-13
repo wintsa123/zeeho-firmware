@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(param_1 + 0x28) >> 6 & 1 的值。
 // rea decompile_all
 // name: SSL_CIPHER_is_aead
 // address: 0x12ebfc

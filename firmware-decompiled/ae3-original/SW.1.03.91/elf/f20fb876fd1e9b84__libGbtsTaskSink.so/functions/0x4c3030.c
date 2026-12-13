@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_get_bd_addr_by_handle、CsrBtBdAddrEq 的调用。
 // rea decompile_all
 // name: FUN_004c3030
 // address: 0x4c3030

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 u32、memcpy 的调用。
 // rea decompile_all
 // name: vp9_update_counts
 // address: 0x10c174

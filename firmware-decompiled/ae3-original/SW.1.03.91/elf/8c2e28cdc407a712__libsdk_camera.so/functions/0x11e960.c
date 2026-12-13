@@ -1,3 +1,4 @@
+// 功能：调用 tryFmt 并返回其结果。
 // rea decompile_all
 // name: android::V4L2CameraDevice::tryFmt
 // address: 0x11e960

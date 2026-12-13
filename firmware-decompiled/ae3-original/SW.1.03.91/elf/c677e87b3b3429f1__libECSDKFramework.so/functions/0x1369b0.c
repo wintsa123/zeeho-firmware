@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getOffsetStart。
 // rea decompile_all
 // name: Json::Value::getOffsetStart
 // address: 0x1369b0

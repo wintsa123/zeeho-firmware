@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 FieldAlignment。
 // rea decompile_all
 // name: QTextStream::setFieldAlignment
 // address: 0x31ae94

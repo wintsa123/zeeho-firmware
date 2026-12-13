@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HintPreloadData、LZCOUNT 的调用。
 // rea decompile_all
 // name: FUN_00019580
 // address: 0x19580

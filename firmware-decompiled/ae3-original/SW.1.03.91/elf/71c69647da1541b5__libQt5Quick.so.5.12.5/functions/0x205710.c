@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentWidthChanged。
 // rea decompile_all
 // name: QQuickFlickable::contentWidthChanged
 // address: 0x205710

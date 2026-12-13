@@ -1,3 +1,4 @@
+// 功能：将调用转交给 first。
 // rea decompile_all
 // name: asio::detail::object_pool<asio::detail::epoll_reactor::descriptor_state,asio::execution_context::allocator<void>>::first
 // address: 0x1e4be0

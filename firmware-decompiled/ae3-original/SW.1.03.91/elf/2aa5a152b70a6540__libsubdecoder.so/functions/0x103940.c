@@ -1,3 +1,4 @@
+// 功能：调用 conver_data_format 并返回其结果。
 // rea decompile_all
 // name: conver_data_format
 // address: 0x103940

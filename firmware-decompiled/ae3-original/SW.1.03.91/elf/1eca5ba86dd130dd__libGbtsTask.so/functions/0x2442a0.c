@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CID_ConfigRsp，不传入参数。
 // rea decompile_all
 // name: CID_ConfigRsp
 // address: 0x2442a0

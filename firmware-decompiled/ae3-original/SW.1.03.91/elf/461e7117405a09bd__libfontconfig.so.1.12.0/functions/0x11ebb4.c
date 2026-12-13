@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strrchr。
 // rea decompile_all
 // name: FUN_0011ebb4
 // address: 0x11ebb4

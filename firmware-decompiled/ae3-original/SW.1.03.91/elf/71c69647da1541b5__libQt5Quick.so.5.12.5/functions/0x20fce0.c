@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlIncubationController::incubateFor。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlIncubationController::incubateFor
 // address: 0x20fce0

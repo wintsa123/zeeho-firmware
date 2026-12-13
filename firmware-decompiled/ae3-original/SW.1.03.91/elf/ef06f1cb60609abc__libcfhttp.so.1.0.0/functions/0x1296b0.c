@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::make_move_iterator<unsigned_char*>
 // address: 0x1296b0

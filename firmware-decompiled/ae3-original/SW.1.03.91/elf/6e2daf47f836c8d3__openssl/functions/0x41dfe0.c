@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DSA_dup_DH。
 // rea decompile_all
 // name: <EXTERNAL>::DSA_dup_DH
 // address: 0x41dfe0

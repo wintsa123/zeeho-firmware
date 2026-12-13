@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Node::_Node、getNode 的调用。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::insert
 // address: 0x108538

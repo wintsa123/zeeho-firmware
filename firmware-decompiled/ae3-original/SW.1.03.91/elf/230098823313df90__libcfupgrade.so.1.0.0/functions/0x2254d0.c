@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy<FirmInfo*,FirmInfo>
 // address: 0x2254d0

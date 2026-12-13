@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00106168。
 // rea decompile_all
 // name: history_search_prefix
 // address: 0x1064c8

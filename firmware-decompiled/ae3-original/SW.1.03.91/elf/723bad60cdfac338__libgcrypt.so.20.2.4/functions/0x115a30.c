@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_cipher_get_algo_keylen。
 // rea decompile_all
 // name: FUN_00115a30
 // address: 0x115a30

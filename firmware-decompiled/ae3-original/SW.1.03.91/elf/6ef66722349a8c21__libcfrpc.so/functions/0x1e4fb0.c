@@ -1,3 +1,4 @@
+// 功能：FrameParser：追加 数据。
 // rea decompile_all
 // name: mmi::utils::FrameParser::appendData
 // address: 0x1e4fb0

@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::tirePressure_BackChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063dc68
 // address: 0x63dc68

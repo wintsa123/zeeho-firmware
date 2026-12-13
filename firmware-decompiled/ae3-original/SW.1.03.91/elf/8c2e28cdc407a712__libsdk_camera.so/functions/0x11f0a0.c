@@ -1,3 +1,4 @@
+// 功能：调用 sizeFromData 并返回其结果。
 // rea decompile_all
 // name: android::SharedBuffer::sizeFromData
 // address: 0x11f0a0

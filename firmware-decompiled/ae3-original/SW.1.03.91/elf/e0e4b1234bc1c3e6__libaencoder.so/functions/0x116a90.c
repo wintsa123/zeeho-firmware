@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: map2MP3FrequencyIndex
 // address: 0x116a90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、sk_num 的调用。
 // rea decompile_all
 // name: X509_CERT_AUX_print
 // address: 0x2c0d00

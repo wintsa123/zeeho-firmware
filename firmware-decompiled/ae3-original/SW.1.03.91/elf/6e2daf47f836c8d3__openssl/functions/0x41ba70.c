@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DSAparams_print。
 // rea decompile_all
 // name: <EXTERNAL>::DSAparams_print
 // address: 0x41ba70

@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 Chord。
 // rea decompile_all
 // name: QPainter::drawChord
 // address: 0x1e27e0

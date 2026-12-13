@@ -1,3 +1,4 @@
+// 功能：将调用转交给 availableGeometryChanged。
 // rea decompile_all
 // name: QScreen::availableGeometryChanged
 // address: 0x1e9470

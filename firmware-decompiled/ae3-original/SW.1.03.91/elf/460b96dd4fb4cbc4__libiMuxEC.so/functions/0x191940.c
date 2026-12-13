@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base64decode，不传入参数。
 // rea decompile_all
 // name: base64decode
 // address: 0x191940

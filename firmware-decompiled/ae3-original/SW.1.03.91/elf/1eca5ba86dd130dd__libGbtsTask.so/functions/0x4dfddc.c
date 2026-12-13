@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CID_SendConnectCfm 的调用。
 // rea decompile_all
 // name: CID_FsmConnectCfmPnd
 // address: 0x4dfddc

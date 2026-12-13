@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：发送 CanTpMultiFrame。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::sendCanTpMultiFrame
 // address: 0x22a9a0

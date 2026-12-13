@@ -1,3 +1,4 @@
+// 功能：将调用转交给 font。
 // rea decompile_all
 // name: QQuickLabel::font
 // address: 0x186a40

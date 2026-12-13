@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0xf0 处的字段。
 // rea decompile_all
 // name: gnutls_supplemental_send
 // address: 0x1632fc

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrAmAudioPathRemoveSinkReq 消息。
 // rea decompile_all
 // name: CsrAmAudioPathRemoveSinkReqSer
 // address: 0x519488

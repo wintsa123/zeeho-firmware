@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ClockOperation，不传入参数。
 // rea decompile_all
 // name: ClockOperation
 // address: 0x10cf10

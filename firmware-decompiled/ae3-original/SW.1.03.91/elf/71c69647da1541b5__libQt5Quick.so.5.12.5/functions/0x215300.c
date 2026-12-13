@@ -1,3 +1,4 @@
+// 功能：将调用转交给 minXExtent。
 // rea decompile_all
 // name: QQuickFlickable::minXExtent
 // address: 0x215300

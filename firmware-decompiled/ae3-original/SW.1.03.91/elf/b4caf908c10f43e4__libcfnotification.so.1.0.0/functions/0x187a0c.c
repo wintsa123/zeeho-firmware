@@ -1,3 +1,4 @@
+// 功能：NotificationManager2：移除 Listener。
 // rea decompile_all
 // name: mmi::notification::NotificationManager2::removeListener
 // address: 0x187a0c

@@ -1,3 +1,4 @@
+// 功能：queue：判断是否为空。
 // rea decompile_all
 // name: std::queue<awstreamplayer::AWStreamPlayerImpl::videoData_,std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>>::empty
 // address: 0x10add8

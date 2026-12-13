@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_is_connected、dm_sm_acl_timeout_security 的调用。
 // rea decompile_all
 // name: FUN_004d57a0
 // address: 0x4d57a0

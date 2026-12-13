@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MemoryManager::allocObjectWithMemberData 的调用。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newURIErrorObject
 // address: 0x29c79c

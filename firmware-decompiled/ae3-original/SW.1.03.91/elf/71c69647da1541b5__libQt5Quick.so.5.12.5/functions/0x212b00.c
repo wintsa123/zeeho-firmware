@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 ContentHeight。
 // rea decompile_all
 // name: QQuickFlickable::setContentHeight
 // address: 0x212b00

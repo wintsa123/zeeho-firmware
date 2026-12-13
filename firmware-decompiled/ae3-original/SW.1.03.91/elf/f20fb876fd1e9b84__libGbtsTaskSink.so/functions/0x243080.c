@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattModifyAdvertiseProcedure，不传入参数。
 // rea decompile_all
 // name: CsrBtGattModifyAdvertiseProcedure
 // address: 0x243080

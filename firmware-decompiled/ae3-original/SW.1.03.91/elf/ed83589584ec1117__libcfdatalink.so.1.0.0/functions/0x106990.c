@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::Condition::notify_all。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::Condition::notify_all
 // address: 0x106990

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlComponentPrivate::completeDeferred。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlComponentPrivate::completeDeferred
 // address: 0x1813b0

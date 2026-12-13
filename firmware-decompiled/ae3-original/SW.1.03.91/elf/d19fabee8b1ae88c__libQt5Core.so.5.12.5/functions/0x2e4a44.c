@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QMetaObject::activate。
 // rea decompile_all
 // name: FUN_002e4a44
 // address: 0x2e4a44

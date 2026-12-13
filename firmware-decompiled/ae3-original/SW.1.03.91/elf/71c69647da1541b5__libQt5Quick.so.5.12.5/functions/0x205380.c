@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultAttributes_ColoredPoint2D，不传入参数。
 // rea decompile_all
 // name: QSGGeometry::defaultAttributes_ColoredPoint2D
 // address: 0x205380

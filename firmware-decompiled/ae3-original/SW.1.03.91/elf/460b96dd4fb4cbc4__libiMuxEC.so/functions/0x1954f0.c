@@ -1,3 +1,4 @@
+// 功能：将调用转交给 custom_exts_copy，不传入参数。
 // rea decompile_all
 // name: custom_exts_copy
 // address: 0x1954f0

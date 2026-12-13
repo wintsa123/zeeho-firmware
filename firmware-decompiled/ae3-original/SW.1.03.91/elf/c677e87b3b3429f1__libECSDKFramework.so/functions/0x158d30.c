@@ -1,3 +1,4 @@
+// 功能：析构 Content 对象。
 // rea decompile_all
 // name: ECVariant::Content<ECSDKFrameWork::ECEnabledAppAudio>::~Content
 // address: 0x158d30

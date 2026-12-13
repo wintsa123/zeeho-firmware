@@ -1,3 +1,4 @@
+// 功能：析构 ECLoop 对象。
 // rea decompile_all
 // name: CarbitECSDK::ECLoop::~ECLoop
 // address: 0x306808

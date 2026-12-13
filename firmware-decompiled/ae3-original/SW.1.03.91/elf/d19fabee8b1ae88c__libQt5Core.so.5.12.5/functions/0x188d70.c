@@ -1,3 +1,4 @@
+// 功能：将调用转交给 freeNodeAndRebalance。
 // rea decompile_all
 // name: QMapDataBase::freeNodeAndRebalance
 // address: 0x188d70

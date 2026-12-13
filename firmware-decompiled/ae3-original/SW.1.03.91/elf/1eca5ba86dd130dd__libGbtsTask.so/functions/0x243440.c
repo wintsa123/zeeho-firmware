@@ -1,3 +1,4 @@
+// 功能：将调用转交给 store_service_record_handle，不传入参数。
 // rea decompile_all
 // name: store_service_record_handle
 // address: 0x243440

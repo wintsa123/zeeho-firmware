@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_open_auto_cfo 的调用。
 // rea decompile_all
 // name: FUN_00174ff8
 // address: 0x174ff8

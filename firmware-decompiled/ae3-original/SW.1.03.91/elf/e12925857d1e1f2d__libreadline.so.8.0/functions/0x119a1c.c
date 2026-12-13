@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_vi_prev_word、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: rl_vi_next_word
 // address: 0x119a1c

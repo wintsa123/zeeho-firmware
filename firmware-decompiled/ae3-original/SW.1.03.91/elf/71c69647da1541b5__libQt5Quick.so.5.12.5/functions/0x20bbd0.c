@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffect：设置 CullMode。
 // rea decompile_all
 // name: QQuickShaderEffect::setCullMode
 // address: 0x20bbd0

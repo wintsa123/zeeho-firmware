@@ -1,3 +1,4 @@
+// 功能：调用 fileno 并返回其结果。
 // rea decompile_all
 // name: FUN_00453b50
 // address: 0x453b50

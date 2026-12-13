@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlError::line。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlError::line
 // address: 0x211d60

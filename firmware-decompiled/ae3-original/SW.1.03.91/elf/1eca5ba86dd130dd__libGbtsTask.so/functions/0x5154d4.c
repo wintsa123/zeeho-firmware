@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBccmdBootstrapCfm 消息。
 // rea decompile_all
 // name: CsrBccmdBootstrapCfmSer
 // address: 0x5154d4

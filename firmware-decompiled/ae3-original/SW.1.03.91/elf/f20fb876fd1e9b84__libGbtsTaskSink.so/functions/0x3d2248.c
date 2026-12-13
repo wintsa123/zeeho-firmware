@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmSmLeSecurityReq_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: CsrBtScDmLeRemoveDeviceCfmRebondS
 // address: 0x3d2248

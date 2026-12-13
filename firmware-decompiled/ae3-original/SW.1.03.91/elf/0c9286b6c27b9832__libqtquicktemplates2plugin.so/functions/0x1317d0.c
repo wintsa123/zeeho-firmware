@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAbstractButton::keyReleaseEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAbstractButton::keyReleaseEvent
 // address: 0x1317d0

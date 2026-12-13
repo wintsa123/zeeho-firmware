@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __issignaling 的调用。
 // rea decompile_all
 // name: canonicalize
 // address: 0x1429b0

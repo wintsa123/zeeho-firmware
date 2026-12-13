@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fwprintf、putwc_unlocked 的调用。
 // rea decompile_all
 // name: vwarnx
 // address: 0x1c7b78

@@ -1,3 +1,4 @@
+// 功能：调用 QString::fromAscii_helper 将字符数据转换为 Qt 字符串数据。
 // rea decompile_all
 // name: FUN_00660c60
 // address: 0x660c60

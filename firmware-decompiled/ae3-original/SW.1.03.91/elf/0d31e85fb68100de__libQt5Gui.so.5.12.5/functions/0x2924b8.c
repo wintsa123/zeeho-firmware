@@ -1,3 +1,4 @@
+// 功能：QTextLayout：设置 CursorMoveStyle。
 // rea decompile_all
 // name: QTextLayout::setCursorMoveStyle
 // address: 0x2924b8

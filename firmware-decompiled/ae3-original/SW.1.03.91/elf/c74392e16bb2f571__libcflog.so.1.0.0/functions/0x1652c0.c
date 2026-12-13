@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_default_n_a<unsigned_char*,unsigned_long,unsigned_char>
 // address: 0x1652c0

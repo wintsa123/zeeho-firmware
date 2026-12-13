@@ -1,3 +1,4 @@
+// 功能：QEventDispatcherUNIX：注册 SocketNotifier。
 // rea decompile_all
 // name: QEventDispatcherUNIX::registerSocketNotifier
 // address: 0x2fc680

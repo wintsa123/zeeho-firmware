@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcIonGetMemType、CdcVeGetIommuAddr 的调用。
 // rea decompile_all
 // name: ReturnRelasePicture
 // address: 0x1110f4

@@ -1,3 +1,4 @@
+// 功能：构造 LayoutData 对象。
 // rea decompile_all
 // name: QTextEngine::LayoutData::LayoutData
 // address: 0x1ee220

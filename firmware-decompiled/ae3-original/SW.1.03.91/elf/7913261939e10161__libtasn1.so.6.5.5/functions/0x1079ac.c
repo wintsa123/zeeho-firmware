@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00105d54，不传入参数。
 // rea decompile_all
 // name: asn1_decode_simple_der
 // address: 0x1079ac

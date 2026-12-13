@@ -1,3 +1,4 @@
+// 功能：读取 file。
 // rea decompile_all
 // name: get_file
 // address: 0x103498

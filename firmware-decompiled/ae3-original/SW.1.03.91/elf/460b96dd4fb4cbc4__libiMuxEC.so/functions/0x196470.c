@@ -1,3 +1,4 @@
+// 功能：将调用转交给 all，不传入参数。
 // rea decompile_all
 // name: Json::OurFeatures::all
 // address: 0x196470

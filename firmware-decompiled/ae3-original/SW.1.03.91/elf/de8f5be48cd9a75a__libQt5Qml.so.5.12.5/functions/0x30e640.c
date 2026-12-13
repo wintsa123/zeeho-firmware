@@ -1,3 +1,4 @@
+// 功能：构造 QQmlAbstractBinding 对象。
 // rea decompile_all
 // name: QQmlAbstractBinding::QQmlAbstractBinding
 // address: 0x30e640

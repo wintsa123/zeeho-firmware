@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wchgat。
 // rea decompile_all
 // name: chgat
 // address: 0x116d8c

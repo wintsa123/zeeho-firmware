@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHidhSecurityInCfm 消息。
 // rea decompile_all
 // name: CsrBtHidhSecurityInCfmSer
 // address: 0x482814

@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[1] 的值。
 // rea decompile_all
 // name: std::_Optional_base<bool>::_M_is_engaged
 // address: 0x174c40

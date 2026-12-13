@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getStorageVolumeKey_abi_cxx11_，不传入参数。
 // rea decompile_all
 // name: mmi::audio::AudioManagerService::getStorageVolumeKey[abi:cxx11]
 // address: 0x150f20

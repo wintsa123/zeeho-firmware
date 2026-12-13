@@ -1,3 +1,4 @@
+// 功能：调用 fcntl 并返回其结果。
 // rea decompile_all
 // name: FUN_003b02e0
 // address: 0x3b02e0

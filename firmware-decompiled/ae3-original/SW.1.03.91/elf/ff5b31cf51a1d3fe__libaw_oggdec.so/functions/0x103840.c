@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGG_stream_packetpeek，不传入参数。
 // rea decompile_all
 // name: AudioOGG_stream_packetpeek
 // address: 0x103840

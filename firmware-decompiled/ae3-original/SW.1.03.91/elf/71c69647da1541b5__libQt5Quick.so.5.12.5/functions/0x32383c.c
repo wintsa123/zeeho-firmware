@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 movingChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::movingChanged
 // address: 0x32383c

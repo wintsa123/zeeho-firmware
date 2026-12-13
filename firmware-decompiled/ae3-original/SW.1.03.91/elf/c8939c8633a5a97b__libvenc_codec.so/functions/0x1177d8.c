@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SetH264RegVer2
 // address: 0x1177d8

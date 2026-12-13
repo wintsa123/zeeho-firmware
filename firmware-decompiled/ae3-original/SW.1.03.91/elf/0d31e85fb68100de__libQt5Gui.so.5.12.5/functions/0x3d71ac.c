@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformDialogHelper::accept、QPlatformDialogHelper::reject 的调用。
 // rea decompile_all
 // name: FUN_003d71ac
 // address: 0x3d71ac

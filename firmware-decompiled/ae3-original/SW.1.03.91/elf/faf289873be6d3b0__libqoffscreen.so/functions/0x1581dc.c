@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、strtol 的调用。
 // rea decompile_all
 // name: FUN_001581dc
 // address: 0x1581dc

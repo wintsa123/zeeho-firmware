@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_mac_to_entry、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_hmac_init
 // address: 0x163c3c

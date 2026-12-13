@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(&DAT_00431d50 + (long)param_1 * 4) 的值。
 // rea decompile_all
 // name: hb_qt_script_to_script
 // address: 0x2d4a08

@@ -1,3 +1,4 @@
+// 功能：构造 QEglFSWindow 对象。
 // rea decompile_all
 // name: QEglFSWindow::QEglFSWindow
 // address: 0x127360

@@ -1,3 +1,4 @@
+// 功能：QQuickPaintedItem：设置 ContentsSize。
 // rea decompile_all
 // name: QQuickPaintedItem::setContentsSize
 // address: 0x2f423c

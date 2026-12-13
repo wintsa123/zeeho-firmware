@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：设置 LogInfo。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::setLogInfo
 // address: 0x169118

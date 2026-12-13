@@ -1,3 +1,4 @@
+// 功能：读取 pcm_subdev。
 // rea decompile_all
 // name: get_pcm_subdev
 // address: 0x105054

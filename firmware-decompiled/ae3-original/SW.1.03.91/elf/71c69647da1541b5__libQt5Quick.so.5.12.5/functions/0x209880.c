@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rowsChanged。
 // rea decompile_all
 // name: QQuickTableView::rowsChanged
 // address: 0x209880

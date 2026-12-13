@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdcGetBoolDirect 的调用。
 // rea decompile_all
 // name: CsrBtHidhSdpBootDevice
 // address: 0x372b7c

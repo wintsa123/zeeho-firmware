@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::QTransform、QBrush::QBrush 的调用。
 // rea decompile_all
 // name: FUN_00340760
 // address: 0x340760

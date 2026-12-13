@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 Transform。
 // rea decompile_all
 // name: QPainter::setTransform
 // address: 0x1e7970

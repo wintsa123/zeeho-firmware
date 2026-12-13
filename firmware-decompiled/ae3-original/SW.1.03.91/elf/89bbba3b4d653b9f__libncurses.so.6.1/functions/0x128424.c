@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_get_screensize 的调用。
 // rea decompile_all
 // name: _nc_update_screensize
 // address: 0x128424

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmp_divide_by_zero、__gmpn_mod_1 的调用。
 // rea decompile_all
 // name: __gmpz_tdiv_ui
 // address: 0x11d2f8

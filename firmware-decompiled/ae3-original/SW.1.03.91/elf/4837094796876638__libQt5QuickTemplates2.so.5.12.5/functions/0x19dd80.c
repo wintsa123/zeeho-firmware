@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：读取 ContentHeight。
 // rea decompile_all
 // name: QQuickControlPrivate::getContentHeight
 // address: 0x19dd80

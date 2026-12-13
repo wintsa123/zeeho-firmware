@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_gets、OBJ_create 的调用。
 // rea decompile_all
 // name: OBJ_create_objects
 // address: 0x2365ec

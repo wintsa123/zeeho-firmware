@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_hw_param_set_mask，不传入参数。
 // rea decompile_all
 // name: snd1_pcm_hw_param_set_mask
 // address: 0x133f60

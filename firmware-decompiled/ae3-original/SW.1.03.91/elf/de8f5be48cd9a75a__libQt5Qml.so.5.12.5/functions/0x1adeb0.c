@@ -1,3 +1,4 @@
+// 功能：构造 QJSValue 对象。
 // rea decompile_all
 // name: QJSValue::QJSValue
 // address: 0x1adeb0

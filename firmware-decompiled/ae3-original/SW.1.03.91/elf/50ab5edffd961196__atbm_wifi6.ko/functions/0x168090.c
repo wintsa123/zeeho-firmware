@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、memcpy 的调用。
 // rea decompile_all
 // name: country_chan_found
 // address: 0x168090

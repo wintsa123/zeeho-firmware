@@ -1,3 +1,4 @@
+// 功能：构造 Service 对象。
 // rea decompile_all
 // name: CarbitECSDK::Service::Service
 // address: 0x1ebd50

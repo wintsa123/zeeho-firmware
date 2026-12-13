@@ -1,3 +1,4 @@
+// 功能：CFPromise：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::time::TimeCalibrationStatus>::setValue
 // address: 0x16ab58

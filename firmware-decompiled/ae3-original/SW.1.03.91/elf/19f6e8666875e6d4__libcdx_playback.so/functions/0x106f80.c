@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BaseCompDestroy。
 // rea decompile_all
 // name: BaseCompDestroy
 // address: 0x106f80

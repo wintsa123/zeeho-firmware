@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfSendHfStatusInd 的调用。
 // rea decompile_all
 // name: CsrBtHfServiceSearchStateCmModeChangeIndHandler
 // address: 0x3ad960

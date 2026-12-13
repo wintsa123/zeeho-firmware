@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_X509、i2d_X509_CERT_AUX 的调用。
 // rea decompile_all
 // name: FUN_0024f034
 // address: 0x24f034

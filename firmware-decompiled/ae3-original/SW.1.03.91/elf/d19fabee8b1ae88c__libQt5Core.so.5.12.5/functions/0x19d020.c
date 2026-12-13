@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0019c9b4、FUN_001945ac。
 // rea decompile_all
 // name: QSysInfo::productVersion
 // address: 0x19d020

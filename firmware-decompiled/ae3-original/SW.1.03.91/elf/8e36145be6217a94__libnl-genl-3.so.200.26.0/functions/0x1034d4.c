@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_1 + -0x10) + -0x14 的值。
 // rea decompile_all
 // name: genlmsg_len
 // address: 0x1034d4

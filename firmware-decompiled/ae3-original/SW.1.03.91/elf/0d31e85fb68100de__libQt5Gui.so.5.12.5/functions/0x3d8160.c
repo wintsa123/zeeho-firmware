@@ -1,3 +1,4 @@
+// 功能：QInputDeviceManager：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QInputDeviceManager::metaObject
 // address: 0x3d8160

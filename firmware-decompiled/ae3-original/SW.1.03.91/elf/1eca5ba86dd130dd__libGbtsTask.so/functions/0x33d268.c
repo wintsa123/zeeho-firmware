@@ -1,3 +1,4 @@
+// 功能：处理 GapReadRemoteNamecfm。
 // rea decompile_all
 // name: handleGapReadRemoteNamecfm
 // address: 0x33d268

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pattern，不传入参数。
 // rea decompile_all
 // name: QRegExp::pattern
 // address: 0x1856c0

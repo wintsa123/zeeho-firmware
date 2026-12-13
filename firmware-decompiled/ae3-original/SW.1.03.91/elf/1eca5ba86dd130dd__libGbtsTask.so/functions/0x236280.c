@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilBllGetNofEntriesEx，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilBllGetNofEntriesEx
 // address: 0x236280

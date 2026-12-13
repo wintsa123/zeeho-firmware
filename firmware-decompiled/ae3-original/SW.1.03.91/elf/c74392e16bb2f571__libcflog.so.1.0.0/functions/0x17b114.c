@@ -1,3 +1,4 @@
+// 功能：析构 future 对象。
 // rea decompile_all
 // name: std::future<bool>::~future
 // address: 0x17b114

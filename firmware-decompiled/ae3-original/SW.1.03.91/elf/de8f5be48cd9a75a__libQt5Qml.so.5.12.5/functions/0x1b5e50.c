@@ -1,3 +1,4 @@
+// 功能：vector：预留存储容量。
 // rea decompile_all
 // name: std::vector<QString,std::allocator<QString>>::reserve
 // address: 0x1b5e50

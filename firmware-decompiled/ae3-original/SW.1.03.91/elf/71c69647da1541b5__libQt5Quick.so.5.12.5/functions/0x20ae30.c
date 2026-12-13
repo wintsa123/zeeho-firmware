@@ -1,3 +1,4 @@
+// 功能：QQuickImageProviderWithOptions：加载 尺寸。
 // rea decompile_all
 // name: QQuickImageProviderWithOptions::loadSize
 // address: 0x20ae30

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFramebufferObject 的 mirrorVerticallyChanged 信号。
 // rea decompile_all
 // name: QQuickFramebufferObject::mirrorVerticallyChanged
 // address: 0x38e364

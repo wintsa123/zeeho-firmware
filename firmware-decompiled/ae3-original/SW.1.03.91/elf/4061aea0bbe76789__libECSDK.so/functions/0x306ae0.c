@@ -1,3 +1,4 @@
+// 功能：ECLoop：启动 Loop。
 // rea decompile_all
 // name: CarbitECSDK::ECLoop::startLoop
 // address: 0x306ae0

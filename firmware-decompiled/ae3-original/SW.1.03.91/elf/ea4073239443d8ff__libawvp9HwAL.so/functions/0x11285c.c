@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp9_tile_set_row、vp9_tile_set_col 的调用。
 // rea decompile_all
 // name: vp9_tile_init
 // address: 0x11285c

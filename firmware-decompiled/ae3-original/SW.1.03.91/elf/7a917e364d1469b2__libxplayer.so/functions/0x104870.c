@@ -1,3 +1,4 @@
+// 功能：调用 StreamCacheGetLoadingProgress 并返回其结果。
 // rea decompile_all
 // name: StreamCacheGetLoadingProgress
 // address: 0x104870

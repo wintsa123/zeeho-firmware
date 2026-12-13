@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maybeUpdateShaders。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::maybeUpdateShaders
 // address: 0x208cf0

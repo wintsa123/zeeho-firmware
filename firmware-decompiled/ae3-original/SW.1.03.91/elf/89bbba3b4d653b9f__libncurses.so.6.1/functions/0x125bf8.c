@@ -1,3 +1,4 @@
+// 功能：调用 strncmp 在给定长度内比较字符串。
 // rea decompile_all
 // name: FUN_00125bf8
 // address: 0x125bf8

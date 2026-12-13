@@ -1,3 +1,4 @@
+// 功能：将调用转交给 init_yy_io。
 // rea decompile_all
 // name: with_input_from_stream
 // address: 0x41e3e8

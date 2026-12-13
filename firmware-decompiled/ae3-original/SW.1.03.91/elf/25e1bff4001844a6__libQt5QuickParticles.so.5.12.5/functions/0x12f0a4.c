@@ -1,3 +1,4 @@
+// 功能：QQuickParticleAffector：判断是否为 AffectedConnected。
 // rea decompile_all
 // name: QQuickParticleAffector::isAffectedConnected
 // address: 0x12f0a4

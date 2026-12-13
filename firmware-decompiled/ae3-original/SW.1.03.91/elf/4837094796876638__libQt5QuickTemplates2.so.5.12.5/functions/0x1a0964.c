@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 字体。
 // rea decompile_all
 // name: QQuickControl::resetFont
 // address: 0x1a0964

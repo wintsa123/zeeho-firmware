@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fgetc 的调用。
 // rea decompile_all
 // name: FUN_00402d8c
 // address: 0x402d8c

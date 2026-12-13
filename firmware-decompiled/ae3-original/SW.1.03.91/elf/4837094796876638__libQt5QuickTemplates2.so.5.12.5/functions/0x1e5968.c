@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSwipe 的 behindChanged 信号。
 // rea decompile_all
 // name: QQuickSwipe::behindChanged
 // address: 0x1e5968

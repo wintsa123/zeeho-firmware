@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_update_device_link_key、Send_HCI_Delete_Stored_Link_Key 的调用。
 // rea decompile_all
 // name: dm_sm_handle_bonding_req
 // address: 0x4d1ab8

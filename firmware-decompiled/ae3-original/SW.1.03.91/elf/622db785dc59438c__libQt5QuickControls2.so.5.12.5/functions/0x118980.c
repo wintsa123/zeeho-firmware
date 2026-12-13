@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::rect。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::rect
 // address: 0x118980

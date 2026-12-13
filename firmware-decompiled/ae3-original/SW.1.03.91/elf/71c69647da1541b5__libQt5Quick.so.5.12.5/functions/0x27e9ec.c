@@ -1,3 +1,4 @@
+// 功能：发出 QSGRenderLoop 的 timeToIncubate 信号。
 // rea decompile_all
 // name: QSGRenderLoop::timeToIncubate
 // address: 0x27e9ec

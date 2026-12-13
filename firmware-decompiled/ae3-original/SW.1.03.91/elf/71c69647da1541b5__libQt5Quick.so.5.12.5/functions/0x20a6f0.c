@@ -1,3 +1,4 @@
+// 功能：将调用转交给 assembledImage。
 // rea decompile_all
 // name: QQuickSpriteEngine::assembledImage
 // address: 0x20a6f0

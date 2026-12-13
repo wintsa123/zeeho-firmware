@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmBondingReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmBondingReqSer
 // address: 0x43d84c

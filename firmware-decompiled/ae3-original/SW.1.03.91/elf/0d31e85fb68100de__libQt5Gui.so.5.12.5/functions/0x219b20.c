@@ -1,3 +1,4 @@
+// 功能：析构 QFileOpenEvent 对象。
 // rea decompile_all
 // name: QFileOpenEvent::~QFileOpenEvent
 // address: 0x219b20

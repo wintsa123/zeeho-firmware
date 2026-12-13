@@ -1,3 +1,4 @@
+// 功能：QQuickPaintedItem：判断是否为 TextureProvider。
 // rea decompile_all
 // name: QQuickPaintedItem::isTextureProvider
 // address: 0x2f39a4

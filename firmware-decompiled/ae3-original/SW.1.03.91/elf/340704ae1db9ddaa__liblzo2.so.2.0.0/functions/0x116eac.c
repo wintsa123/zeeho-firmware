@@ -1,3 +1,4 @@
+// 功能：逐字节比较两段内存 并返回调用结果。
 // rea decompile_all
 // name: lzo_memcmp
 // address: 0x116eac

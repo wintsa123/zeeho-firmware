@@ -1,3 +1,4 @@
+// 功能：构造 srp_server_credentials 对象。
 // rea decompile_all
 // name: gnutls::srp_server_credentials::srp_server_credentials
 // address: 0x109d94

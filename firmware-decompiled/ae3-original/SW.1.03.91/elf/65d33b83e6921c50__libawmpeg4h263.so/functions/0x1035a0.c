@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4VldTableB20。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4VldTableB20
 // address: 0x1035a0

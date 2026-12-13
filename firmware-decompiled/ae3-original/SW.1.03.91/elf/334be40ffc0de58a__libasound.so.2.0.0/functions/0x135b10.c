@@ -1,3 +1,4 @@
+// 功能：解析 get_safe_id。
 // rea decompile_all
 // name: parse_get_safe_id
 // address: 0x135b10

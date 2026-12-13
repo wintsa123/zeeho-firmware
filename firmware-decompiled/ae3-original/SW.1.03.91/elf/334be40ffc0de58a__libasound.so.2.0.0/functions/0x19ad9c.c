@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_seq_drop_output、snd_midi_event_reset_encode 的调用。
 // rea decompile_all
 // name: FUN_0019ad9c
 // address: 0x19ad9c

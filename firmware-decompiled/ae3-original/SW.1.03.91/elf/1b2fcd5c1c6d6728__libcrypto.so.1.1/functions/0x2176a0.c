@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_die、EVP_MD_CTX_set_flags 的调用。
 // rea decompile_all
 // name: EVP_DigestFinal_ex
 // address: 0x2176a0

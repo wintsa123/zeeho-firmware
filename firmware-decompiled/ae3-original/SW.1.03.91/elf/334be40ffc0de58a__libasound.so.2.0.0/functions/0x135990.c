@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcm_state，不传入参数。
 // rea decompile_all
 // name: pcm_state
 // address: 0x135990

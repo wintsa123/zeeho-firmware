@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 mmi::utils::Looper::~Looper。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::Looper::~Looper
 // address: 0x409e80

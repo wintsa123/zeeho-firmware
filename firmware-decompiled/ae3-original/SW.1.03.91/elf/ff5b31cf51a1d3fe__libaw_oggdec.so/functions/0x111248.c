@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 alib_calloc 的调用。
 // rea decompile_all
 // name: AudioOGGalloca_Init
 // address: 0x111248

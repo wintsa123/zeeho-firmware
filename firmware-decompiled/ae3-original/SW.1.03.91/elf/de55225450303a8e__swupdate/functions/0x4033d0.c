@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 flock。
 // rea decompile_all
 // name: <EXTERNAL>::flock
 // address: 0x4033d0

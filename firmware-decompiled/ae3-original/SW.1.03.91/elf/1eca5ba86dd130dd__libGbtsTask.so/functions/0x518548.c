@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDspmStreamCpOpenReq 消息。
 // rea decompile_all
 // name: CsrDspmStreamCpOpenReqSer
 // address: 0x518548

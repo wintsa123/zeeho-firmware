@@ -1,3 +1,4 @@
+// 功能：QSettings：设置 AtomicSyncRequired。
 // rea decompile_all
 // name: QSettings::setAtomicSyncRequired
 // address: 0x286838

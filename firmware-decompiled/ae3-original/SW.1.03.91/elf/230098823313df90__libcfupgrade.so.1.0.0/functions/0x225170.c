@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 DownloadEventToCloud。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyDownloadEventToCloud
 // address: 0x225170

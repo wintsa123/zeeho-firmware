@@ -1,3 +1,4 @@
+// 功能：Parser：解析 SimpleSelector。
 // rea decompile_all
 // name: QCss::Parser::parseSimpleSelector
 // address: 0x2daf14

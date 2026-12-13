@@ -1,3 +1,4 @@
+// 功能：直接返回常量 -1。
 // rea decompile_all
 // name: sunxi_ion_alloc_shutdown
 // address: 0x102a04

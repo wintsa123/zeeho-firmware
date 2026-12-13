@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 fontChanged 信号。
 // rea decompile_all
 // name: QQuickControl::fontChanged
 // address: 0x1dba58

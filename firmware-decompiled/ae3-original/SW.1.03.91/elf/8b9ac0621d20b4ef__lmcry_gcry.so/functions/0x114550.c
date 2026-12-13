@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 es_newStr。
 // rea decompile_all
 // name: <EXTERNAL>::es_newStr
 // address: 0x114550

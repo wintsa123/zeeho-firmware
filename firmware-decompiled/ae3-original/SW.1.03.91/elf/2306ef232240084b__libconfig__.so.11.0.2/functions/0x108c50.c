@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lookup。
 // rea decompile_all
 // name: libconfig::Config::lookup
 // address: 0x108c50

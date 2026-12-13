@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2DecoderReset。
 // rea decompile_all
 // name: Mpeg2DecoderReset
 // address: 0x102a90

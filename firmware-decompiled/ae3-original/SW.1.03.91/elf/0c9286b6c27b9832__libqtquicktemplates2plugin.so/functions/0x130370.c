@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTabBar::itemRemoved。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTabBar::itemRemoved
 // address: 0x130370

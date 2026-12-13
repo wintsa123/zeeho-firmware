@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00195880。
 // rea decompile_all
 // name: QVariantAnimation::keyValueAt
 // address: 0x1959c8

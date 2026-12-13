@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QElapsedTimer::start、syscall 的调用。
 // rea decompile_all
 // name: QBasicMutex::lockInternal
 // address: 0x1a59f4

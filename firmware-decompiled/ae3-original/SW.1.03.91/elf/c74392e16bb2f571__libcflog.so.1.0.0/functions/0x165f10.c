@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ___ 的调用。
 // rea decompile_all
 // name: (mmi::log::FourGMonitor::*&std::__get_helper<0ul,void(mmi::log::FourGMonitor::*)(),mmi::log::FourGMonitor*>(std::_Tuple_impl<0ul,void(mmi::log::FourGMonitor::*)(),mmi::log::FourGMonitor*>&))
 // address: 0x165f10

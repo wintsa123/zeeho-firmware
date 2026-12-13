@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wrapModeChanged。
 // rea decompile_all
 // name: QQuickTextInput::wrapModeChanged
 // address: 0x215c80

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 atanf。
 // rea decompile_all
 // name: <EXTERNAL>::atanf
 // address: 0x406280

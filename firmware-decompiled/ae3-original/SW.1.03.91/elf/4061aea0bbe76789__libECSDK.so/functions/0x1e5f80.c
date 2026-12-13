@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qrcodegen_getSize，不传入参数。
 // rea decompile_all
 // name: qrcodegen_getSize
 // address: 0x1e5f80

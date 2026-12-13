@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、mnt_context_is_nocanonicalize 的调用。
 // rea decompile_all
 // name: mnt_context_find_umount_fs
 // address: 0x125be4

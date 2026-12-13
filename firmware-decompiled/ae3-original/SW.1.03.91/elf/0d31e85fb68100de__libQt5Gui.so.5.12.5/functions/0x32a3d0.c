@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003289a0、FUN_001fa1e0。
 // rea decompile_all
 // name: QRasterPaintEngine::toNormalizedFillRect
 // address: 0x32a3d0

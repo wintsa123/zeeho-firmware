@@ -1,3 +1,4 @@
+// 功能：设置文件流位置。
 // rea decompile_all
 // name: fseek
 // address: 0x168048

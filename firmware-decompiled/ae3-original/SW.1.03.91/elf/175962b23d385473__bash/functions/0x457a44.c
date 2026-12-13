@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_newline、using_history 的调用。
 // rea decompile_all
 // name: FUN_00457a44
 // address: 0x457a44

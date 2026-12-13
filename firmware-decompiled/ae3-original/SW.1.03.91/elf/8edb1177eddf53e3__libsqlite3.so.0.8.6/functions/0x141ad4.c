@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 < 0x80000000。
 // rea decompile_all
 // name: sqlite3_bind_blob64
 // address: 0x141ad4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextFrame::begin。
 // rea decompile_all
 // name: <EXTERNAL>::QTextFrame::begin
 // address: 0x20d2c0

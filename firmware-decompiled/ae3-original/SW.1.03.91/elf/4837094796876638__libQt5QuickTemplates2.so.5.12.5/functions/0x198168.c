@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：检查是否具有 AcceptableInput。
 // rea decompile_all
 // name: QQuickComboBox::hasAcceptableInput
 // address: 0x198168

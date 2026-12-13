@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、plist_dict_get_item 的调用。
 // rea decompile_all
 // name: FUN_001a80d4
 // address: 0x1a80d4

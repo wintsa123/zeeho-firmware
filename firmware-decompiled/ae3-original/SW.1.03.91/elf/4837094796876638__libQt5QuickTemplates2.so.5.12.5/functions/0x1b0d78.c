@@ -1,3 +1,4 @@
+// 功能：QQuickMenuBarItem：判断是否为 Highlighted。
 // rea decompile_all
 // name: QQuickMenuBarItem::isHighlighted
 // address: 0x1b0d78

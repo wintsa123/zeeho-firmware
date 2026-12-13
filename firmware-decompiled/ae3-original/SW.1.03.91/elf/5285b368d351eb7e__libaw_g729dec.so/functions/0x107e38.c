@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioG729norm_l、AudioG729g_round 的调用。
 // rea decompile_all
 // name: pit_pst_filt
 // address: 0x107e38

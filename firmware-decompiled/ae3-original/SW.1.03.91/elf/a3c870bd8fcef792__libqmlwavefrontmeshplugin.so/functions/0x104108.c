@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGGeometry::defaultAttributes_Point2D、QSGGeometry::defaultAttributes_TexturedPoint2D 的调用。
 // rea decompile_all
 // name: FUN_00104108
 // address: 0x104108

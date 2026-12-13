@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tt_setonechar 的调用。
 // rea decompile_all
 // name: tt_setcbreak
 // address: 0x47a104

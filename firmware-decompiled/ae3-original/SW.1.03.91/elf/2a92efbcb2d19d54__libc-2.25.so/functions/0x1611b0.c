@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 0x20。
 // rea decompile_all
 // name: _IO_padn
 // address: 0x1611b0

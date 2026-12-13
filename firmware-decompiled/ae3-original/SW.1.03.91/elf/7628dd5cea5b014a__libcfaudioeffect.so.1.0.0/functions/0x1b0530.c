@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::vector<short,std::allocator<short>>>::construct<std::vector<short,std::allocator<short>>>
 // address: 0x1b0530

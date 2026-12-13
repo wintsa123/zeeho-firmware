@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adler32_z，不传入参数。
 // rea decompile_all
 // name: adler32_z
 // address: 0x1022f0

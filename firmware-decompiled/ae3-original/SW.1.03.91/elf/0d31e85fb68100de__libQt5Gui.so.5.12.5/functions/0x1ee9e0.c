@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：更新 Matrix。
 // rea decompile_all
 // name: QRasterPaintEngine::updateMatrix
 // address: 0x1ee9e0

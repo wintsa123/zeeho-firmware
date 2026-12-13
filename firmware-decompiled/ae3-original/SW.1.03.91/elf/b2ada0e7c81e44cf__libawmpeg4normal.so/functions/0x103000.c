@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4SetPicSize。
 // rea decompile_all
 // name: Mp4SetPicSize
 // address: 0x103000

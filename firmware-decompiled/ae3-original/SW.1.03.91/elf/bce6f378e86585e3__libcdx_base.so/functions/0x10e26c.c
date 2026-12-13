@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clock_gettime、abort 的调用。
 // rea decompile_all
 // name: CdxMonoTimeUs
 // address: 0x10e26c

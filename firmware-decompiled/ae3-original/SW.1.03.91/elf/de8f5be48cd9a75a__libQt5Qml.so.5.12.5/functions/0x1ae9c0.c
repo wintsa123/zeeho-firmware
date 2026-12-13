@@ -1,3 +1,4 @@
+// 功能：QQmlValueTypeProvider：写入 ValueType。
 // rea decompile_all
 // name: QQmlValueTypeProvider::writeValueType
 // address: 0x1ae9c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_new_fs、mnt_free_fs 的调用。
 // rea decompile_all
 // name: mnt_copy_fs
 // address: 0x10e6e4

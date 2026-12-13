@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattDiscoverServicesCfm 消息。
 // rea decompile_all
 // name: CsrBtGattDiscoverServicesCfmSer
 // address: 0x46e3b4

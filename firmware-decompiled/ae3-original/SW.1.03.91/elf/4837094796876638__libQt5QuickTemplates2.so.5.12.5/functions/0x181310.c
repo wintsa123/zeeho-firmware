@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isBusy。
 // rea decompile_all
 // name: QQuickStackView::isBusy
 // address: 0x181310

@@ -1,3 +1,4 @@
+// 功能：QDeadlineTimer：设置 PreciseDeadline。
 // rea decompile_all
 // name: QDeadlineTimer::setPreciseDeadline
 // address: 0x2c75b4

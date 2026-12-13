@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFont::overline。
 // rea decompile_all
 // name: <EXTERNAL>::QFont::overline
 // address: 0x2133f0

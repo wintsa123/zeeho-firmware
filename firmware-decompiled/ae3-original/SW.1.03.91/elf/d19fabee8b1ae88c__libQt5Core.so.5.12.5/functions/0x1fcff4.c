@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、QTextCodec::codecForLocale 的调用。
 // rea decompile_all
 // name: QString::fromLocal8Bit_helper
 // address: 0x1fcff4

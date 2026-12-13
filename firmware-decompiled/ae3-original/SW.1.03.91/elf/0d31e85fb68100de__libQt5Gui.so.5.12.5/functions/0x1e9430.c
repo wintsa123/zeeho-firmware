@@ -1,3 +1,4 @@
+// 功能：将调用转交给 kerning。
 // rea decompile_all
 // name: QFont::kerning
 // address: 0x1e9430

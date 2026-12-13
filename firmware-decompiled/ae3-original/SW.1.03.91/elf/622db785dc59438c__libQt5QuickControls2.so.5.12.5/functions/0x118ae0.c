@@ -1,3 +1,4 @@
+// 功能：QQuickClippedText：设置 ClipWidth。
 // rea decompile_all
 // name: QQuickClippedText::setClipWidth
 // address: 0x118ae0

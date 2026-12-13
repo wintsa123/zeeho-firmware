@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_snprintf、PEM_ASN1_write_bio 的调用。
 // rea decompile_all
 // name: PEM_write_bio_Parameters
 // address: 0x23e338

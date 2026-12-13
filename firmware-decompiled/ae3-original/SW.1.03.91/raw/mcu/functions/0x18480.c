@@ -1,3 +1,4 @@
+// 功能：启动时关闭中断，初始化若干地址并清零一段内存，调用初始化例程后恢复中断并转入 FUN_00082bb0。
 // rea decompile_all
 // name: entry
 // address: 0x18480

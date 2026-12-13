@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_hwcnt_gpu_enable_map_to_physical 的调用。
 // rea decompile_all
 // name: FUN_00112680
 // address: 0x112680

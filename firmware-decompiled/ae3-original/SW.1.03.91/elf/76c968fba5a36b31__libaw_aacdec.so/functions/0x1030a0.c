@@ -1,3 +1,4 @@
+// 功能：设置 AtBitstream。
 // rea decompile_all
 // name: setAtBitstream
 // address: 0x1030a0

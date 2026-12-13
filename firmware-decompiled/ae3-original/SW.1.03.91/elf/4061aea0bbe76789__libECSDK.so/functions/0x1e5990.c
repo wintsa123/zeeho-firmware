@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sax_parse_internal。
 // rea decompile_all
 // name: nlohmann::detail::parser<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::sax_parse_internal
 // address: 0x1e5990

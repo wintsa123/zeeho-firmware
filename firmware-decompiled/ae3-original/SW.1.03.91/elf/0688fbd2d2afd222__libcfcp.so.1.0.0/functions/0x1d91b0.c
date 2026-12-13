@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::utils::CFPromise<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::~allocator
 // address: 0x1d91b0

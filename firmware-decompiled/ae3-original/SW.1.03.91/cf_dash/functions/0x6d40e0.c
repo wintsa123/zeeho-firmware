@@ -1,3 +1,4 @@
+// 功能：发出 DashboardPage 的 initQrCodesignal 信号。
 // rea decompile_all
 // name: DashboardPage::initQrCodesignal
 // address: 0x6d40e0

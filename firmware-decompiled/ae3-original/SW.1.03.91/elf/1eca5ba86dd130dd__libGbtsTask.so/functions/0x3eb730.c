@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_get_link_quality 的调用。
 // rea decompile_all
 // name: CsrBtCmGetLinkQualityReqHandler
 // address: 0x3eb730

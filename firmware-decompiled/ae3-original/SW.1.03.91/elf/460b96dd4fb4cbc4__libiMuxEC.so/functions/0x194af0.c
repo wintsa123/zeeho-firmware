@@ -1,3 +1,4 @@
+// 功能：调用 EVP_MD_type 并返回其结果。
 // rea decompile_all
 // name: EVP_MD_type
 // address: 0x194af0

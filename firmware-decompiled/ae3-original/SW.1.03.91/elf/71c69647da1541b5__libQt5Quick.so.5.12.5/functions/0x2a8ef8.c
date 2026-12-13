@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPointerDevice::touchDevice、QQuickEventTouchPoint::QQuickEventTouchPoint 的调用。
 // rea decompile_all
 // name: QQuickPointerTouchEvent::reset
 // address: 0x2a8ef8

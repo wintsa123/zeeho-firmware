@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdxDumpThreadStack。
 // rea decompile_all
 // name: <EXTERNAL>::CdxDumpThreadStack
 // address: 0x1038a0

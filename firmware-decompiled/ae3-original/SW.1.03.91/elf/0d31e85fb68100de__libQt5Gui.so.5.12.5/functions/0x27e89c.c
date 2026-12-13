@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::compare、QtPrivate::QStringList_contains 的调用。
 // rea decompile_all
 // name: FUN_0027e89c
 // address: 0x27e89c

@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：创建 Cursor。
 // rea decompile_all
 // name: QQuickTextEdit::createCursor
 // address: 0x315b48

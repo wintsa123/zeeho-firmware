@@ -1,3 +1,4 @@
+// 功能：将调用转交给 drives。
 // rea decompile_all
 // name: QFSFileEngine::drives
 // address: 0x18a830

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextField::itemChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextField::itemChange
 // address: 0x1313a0

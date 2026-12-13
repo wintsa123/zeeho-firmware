@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleTextCursorEvent 对象。
 // rea decompile_all
 // name: QAccessibleTextCursorEvent::~QAccessibleTextCursorEvent
 // address: 0x1f087c

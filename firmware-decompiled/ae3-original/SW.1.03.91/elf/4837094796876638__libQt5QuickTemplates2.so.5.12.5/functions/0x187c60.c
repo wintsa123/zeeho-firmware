@@ -1,3 +1,4 @@
+// 功能：QQuickIcon：重置 宽度。
 // rea decompile_all
 // name: QQuickIcon::resetWidth
 // address: 0x187c60

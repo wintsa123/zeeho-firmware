@@ -1,3 +1,4 @@
+// 功能：构造 QQuickRotationAnimation 对象。
 // rea decompile_all
 // name: QQuickRotationAnimation::QQuickRotationAnimation
 // address: 0x203ee0

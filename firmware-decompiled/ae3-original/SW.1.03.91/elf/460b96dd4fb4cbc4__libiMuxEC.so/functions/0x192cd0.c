@@ -1,3 +1,4 @@
+// 功能：调用 SXNET_new 并返回其结果。
 // rea decompile_all
 // name: SXNET_new
 // address: 0x192cd0

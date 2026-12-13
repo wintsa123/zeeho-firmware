@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_CsrPanic。
 // rea decompile_all
 // name: CsrH4Panic
 // address: 0x1ce7c8

@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：启用 UndoRedo。
 // rea decompile_all
 // name: QTextDocumentPrivate::enableUndoRedo
 // address: 0x1e2770

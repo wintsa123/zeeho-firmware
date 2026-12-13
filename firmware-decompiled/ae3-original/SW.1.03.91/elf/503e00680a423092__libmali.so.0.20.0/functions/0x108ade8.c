@@ -1,3 +1,4 @@
+// 功能：exception_ptr：访问内部保存的值。
 // rea decompile_all
 // name: std::__exception_ptr::exception_ptr::_M_get
 // address: 0x108ade8

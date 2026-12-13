@@ -1,3 +1,4 @@
+// 功能：读取 time_ms。
 // rea decompile_all
 // name: get_time_ms
 // address: 0x507b4c

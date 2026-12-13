@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextEncoder::fromUnicode 的调用。
 // rea decompile_all
 // name: FUN_0031fdb0
 // address: 0x31fdb0

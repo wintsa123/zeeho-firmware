@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_handshake_set_max_packet_length，不传入参数。
 // rea decompile_all
 // name: gnutls_handshake_set_max_packet_length
 // address: 0x12fec0

@@ -1,3 +1,4 @@
+// 功能：构造 StorageValue 对象。
 // rea decompile_all
 // name: mmi::utils::MmiStorageImpl::StorageValue::StorageValue
 // address: 0x1208f0

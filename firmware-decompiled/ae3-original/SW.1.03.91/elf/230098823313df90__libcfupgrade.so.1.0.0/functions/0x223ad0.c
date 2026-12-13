@@ -1,3 +1,4 @@
+// 功能：__normal_iterator：提供指针式成员访问。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<mmi::upgrade::UpgradeFileInfo*,std::vector<mmi::upgrade::UpgradeFileInfo,std::allocator<mmi::upgrade::UpgradeFileInfo>>>::operator->
 // address: 0x223ad0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCml2caRegisterReq_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: CsrBtHiddCmRegisterInitHandler
 // address: 0x375dd4

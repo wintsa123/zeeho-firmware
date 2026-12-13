@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Pwd_mcu_inter、get_server_addr6 的调用。
 // rea decompile_all
 // name: bt_vendor_open_mct
 // address: 0x1a1c60

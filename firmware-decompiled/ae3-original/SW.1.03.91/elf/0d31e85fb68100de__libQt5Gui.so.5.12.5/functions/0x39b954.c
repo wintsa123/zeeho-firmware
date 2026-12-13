@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QOpenGLConfig::Gpu::fromContext。
 // rea decompile_all
 // name: FUN_0039b954
 // address: 0x39b954

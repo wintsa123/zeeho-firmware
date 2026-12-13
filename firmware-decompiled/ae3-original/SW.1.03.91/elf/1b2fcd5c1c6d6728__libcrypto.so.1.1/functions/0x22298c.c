@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_md_data、MD5_Update 的调用。
 // rea decompile_all
 // name: FUN_0022298c
 // address: 0x22298c

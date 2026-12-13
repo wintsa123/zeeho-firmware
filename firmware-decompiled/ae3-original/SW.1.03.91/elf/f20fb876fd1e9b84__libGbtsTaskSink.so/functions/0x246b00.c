@@ -1,3 +1,4 @@
+// 功能：设置 smsSaveLocal。
 // rea decompile_all
 // name: set_smsSaveLocal
 // address: 0x246b00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、_dl_sort_fini 的调用。
 // rea decompile_all
 // name: _dl_close_worker
 // address: 0x1120c0

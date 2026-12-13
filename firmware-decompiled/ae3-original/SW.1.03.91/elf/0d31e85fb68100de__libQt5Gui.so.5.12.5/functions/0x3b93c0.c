@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 MinimumLevelOfDetail。
 // rea decompile_all
 // name: QOpenGLTexture::setMinimumLevelOfDetail
 // address: 0x3b93c0

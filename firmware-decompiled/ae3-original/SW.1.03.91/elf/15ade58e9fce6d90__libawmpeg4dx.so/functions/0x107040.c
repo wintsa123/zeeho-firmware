@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SbmFlushStream、mp4Divx311FlushPictures 的调用。
 // rea decompile_all
 // name: Mp4Divx311DecoderReset
 // address: 0x107040

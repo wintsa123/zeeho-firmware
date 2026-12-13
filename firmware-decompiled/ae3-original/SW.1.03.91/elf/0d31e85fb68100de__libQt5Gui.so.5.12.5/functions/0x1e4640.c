@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromGamma。
 // rea decompile_all
 // name: QColorProfile::fromGamma
 // address: 0x1e4640

@@ -1,3 +1,4 @@
+// 功能：ECHIDTouchDevice：发送 MultiTouchEvent。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTouchDevice::sendMultiTouchEvent
 // address: 0x2be528

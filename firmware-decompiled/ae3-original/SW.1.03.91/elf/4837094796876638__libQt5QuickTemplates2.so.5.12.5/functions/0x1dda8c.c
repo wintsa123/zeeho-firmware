@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialogButtonBox 的 positionChanged 信号。
 // rea decompile_all
 // name: QQuickDialogButtonBox::positionChanged
 // address: 0x1dda8c

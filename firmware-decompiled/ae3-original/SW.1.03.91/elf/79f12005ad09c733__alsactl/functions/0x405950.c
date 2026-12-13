@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_ctl_card_info_malloc。
 // rea decompile_all
 // name: <EXTERNAL>::snd_ctl_card_info_malloc
 // address: 0x405950

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getDeviceIdFromBdAddr、CsrBtCml2caDisconnectReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtHidhCmL2caConnectAcceptCfm
 // address: 0x36c04c

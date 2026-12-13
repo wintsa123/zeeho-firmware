@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpRemoteFeaturesInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpRemoteFeaturesIndSer
 // address: 0x41e8d4

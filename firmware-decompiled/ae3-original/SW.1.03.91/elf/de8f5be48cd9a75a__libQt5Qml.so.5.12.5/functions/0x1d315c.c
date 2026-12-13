@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCryptographicHash::QCryptographicHash、std::__throw_bad_function_call 的调用。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::verifyChecksum
 // address: 0x1d315c

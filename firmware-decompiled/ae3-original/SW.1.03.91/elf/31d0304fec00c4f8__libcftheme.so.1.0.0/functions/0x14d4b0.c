@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uploadThemeDownloadState，不传入参数。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::uploadThemeDownloadState
 // address: 0x14d4b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLine::descent。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLine::descent
 // address: 0x20c790

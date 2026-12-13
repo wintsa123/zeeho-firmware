@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bits。
 // rea decompile_all
 // name: QImage::bits
 // address: 0x1ede70

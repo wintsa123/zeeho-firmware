@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmGetSecurityConfRes 消息。
 // rea decompile_all
 // name: CsrBtCmGetSecurityConfResSer
 // address: 0x446764

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 result，不传入参数。
 // rea decompile_all
 // name: QMessageAuthenticationCode::result
 // address: 0x18c2a0

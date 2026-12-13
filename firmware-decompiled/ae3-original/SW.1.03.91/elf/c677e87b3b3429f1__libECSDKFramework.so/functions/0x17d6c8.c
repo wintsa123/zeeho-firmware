@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getLocationLineAndColumn_abi_cxx11_、std::__cxx11::string::_M_replace 的调用。
 // rea decompile_all
 // name: Json::Reader::getFormattedErrorMessages[abi:cxx11]
 // address: 0x17d6c8

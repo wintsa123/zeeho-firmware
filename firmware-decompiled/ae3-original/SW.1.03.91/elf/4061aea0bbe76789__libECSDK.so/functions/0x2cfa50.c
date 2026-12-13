@@ -1,3 +1,4 @@
+// 功能：添加 transport_disconnect。
 // rea decompile_all
 // name: add_transport_disconnect
 // address: 0x2cfa50

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::mapRectFromItem。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::mapRectFromItem
 // address: 0x188cd0

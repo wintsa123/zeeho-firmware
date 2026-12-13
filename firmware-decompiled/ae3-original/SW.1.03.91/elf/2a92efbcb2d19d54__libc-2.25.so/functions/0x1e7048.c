@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __res_iclose。
 // rea decompile_all
 // name: __res_nclose
 // address: 0x1e7048

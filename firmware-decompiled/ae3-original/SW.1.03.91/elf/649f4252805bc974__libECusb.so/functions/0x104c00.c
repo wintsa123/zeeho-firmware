@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_submit_transfer，不传入参数。
 // rea decompile_all
 // name: libusb_submit_transfer
 // address: 0x104c00

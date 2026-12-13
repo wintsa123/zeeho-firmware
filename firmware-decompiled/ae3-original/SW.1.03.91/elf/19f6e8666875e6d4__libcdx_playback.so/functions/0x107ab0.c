@@ -1,3 +1,4 @@
+// 功能：调用 StreamManagerFlushStreamWithHoldFrames 并返回其结果。
 // rea decompile_all
 // name: StreamManagerFlushStreamWithHoldFrames
 // address: 0x107ab0

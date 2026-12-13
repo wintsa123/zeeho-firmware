@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 TopInset。
 // rea decompile_all
 // name: QQuickPopup::resetTopInset
 // address: 0x1831d0

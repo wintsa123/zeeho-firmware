@@ -1,3 +1,4 @@
+// 功能：将调用转交给 completeDeferred。
 // rea decompile_all
 // name: QQmlComponentPrivate::completeDeferred
 // address: 0x1b4d80

@@ -1,3 +1,4 @@
+// 功能：QQuickPage：设置 标题。
 // rea decompile_all
 // name: QQuickPage::setTitle
 // address: 0x183430

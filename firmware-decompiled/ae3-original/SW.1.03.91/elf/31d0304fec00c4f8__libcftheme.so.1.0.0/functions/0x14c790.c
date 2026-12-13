@@ -1,3 +1,4 @@
+// 功能：析构 IOtaObserver 对象。
 // rea decompile_all
 // name: mmi::upgrade::IOtaObserver::~IOtaObserver
 // address: 0x14c790

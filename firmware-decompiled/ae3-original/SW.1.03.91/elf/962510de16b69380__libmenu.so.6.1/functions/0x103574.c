@@ -1,3 +1,4 @@
+// 功能：设置 menu_init。
 // rea decompile_all
 // name: set_menu_init
 // address: 0x103574

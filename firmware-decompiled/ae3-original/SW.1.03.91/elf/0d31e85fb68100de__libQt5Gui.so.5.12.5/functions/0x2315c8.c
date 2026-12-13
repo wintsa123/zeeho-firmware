@@ -1,3 +1,4 @@
+// 功能：发出 QOpenGLContext 的 aboutToBeDestroyed 信号。
 // rea decompile_all
 // name: QOpenGLContext::aboutToBeDestroyed
 // address: 0x2315c8

@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::ate::AteListenHandler>::~allocator
 // address: 0x162450

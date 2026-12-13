@@ -1,3 +1,4 @@
+// 功能：构造 _Rb_tree_iterator 对象。
 // rea decompile_all
 // name: std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>::_Rb_tree_iterator
 // address: 0x222a10

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GetVideoFbmBufInfo。
 // rea decompile_all
 // name: <EXTERNAL>::GetVideoFbmBufInfo
 // address: 0x107e60

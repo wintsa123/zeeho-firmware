@@ -1,3 +1,4 @@
+// 功能：将调用转交给 devicePixelRatio。
 // rea decompile_all
 // name: QWindow::devicePixelRatio
 // address: 0x1e34d0

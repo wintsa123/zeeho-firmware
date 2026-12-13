@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sscanf、dprintf 的调用。
 // rea decompile_all
 // name: FUN_0044ba90
 // address: 0x44ba90

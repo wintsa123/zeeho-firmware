@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、longjmp 的调用。
 // rea decompile_all
 // name: FUN_001056e0
 // address: 0x1056e0

@@ -1,3 +1,4 @@
+// 功能：DataService：初始化 Queue。
 // rea decompile_all
 // name: CarbitECSDK::DataService::initializeQueue
 // address: 0x20a350

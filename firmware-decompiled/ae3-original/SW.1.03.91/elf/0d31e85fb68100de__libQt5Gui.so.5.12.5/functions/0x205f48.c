@@ -1,3 +1,4 @@
+// 功能：构造 QGuiApplicationPrivate 对象。
 // rea decompile_all
 // name: QGuiApplicationPrivate::QGuiApplicationPrivate
 // address: 0x205f48

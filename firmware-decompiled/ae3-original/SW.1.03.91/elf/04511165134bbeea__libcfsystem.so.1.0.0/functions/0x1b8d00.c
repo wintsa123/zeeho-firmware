@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：释放受管理的资源。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::system::SystemRpcRequestHandler,std::allocator<mmi::system::SystemRpcRequestHandler>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
 // address: 0x1b8d00

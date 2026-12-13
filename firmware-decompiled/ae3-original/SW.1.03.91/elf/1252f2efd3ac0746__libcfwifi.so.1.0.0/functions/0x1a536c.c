@@ -1,3 +1,4 @@
+// 功能：P2pGoProfile：执行赋值操作。
 // rea decompile_all
 // name: mmi::wifi::P2pGoProfile::operator=
 // address: 0x1a536c

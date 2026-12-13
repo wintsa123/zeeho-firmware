@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_new、CMS_signed_get_attr_count 的调用。
 // rea decompile_all
 // name: CMS_SignerInfo_verify_content
 // address: 0x1b6cc8

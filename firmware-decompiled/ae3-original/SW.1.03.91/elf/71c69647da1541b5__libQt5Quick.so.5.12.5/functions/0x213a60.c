@@ -1,3 +1,4 @@
+// 功能：构造 QQuickAccessibleAttached 对象。
 // rea decompile_all
 // name: QQuickAccessibleAttached::QQuickAccessibleAttached
 // address: 0x213a60

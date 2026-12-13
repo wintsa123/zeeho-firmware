@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_fs_lock 的调用。
 // rea decompile_all
 // name: FUN_0010dd84
 // address: 0x10dd84

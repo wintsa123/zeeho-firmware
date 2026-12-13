@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegularExpression::isValid。
 // rea decompile_all
 // name: <EXTERNAL>::QRegularExpression::isValid
 // address: 0x1eadc0

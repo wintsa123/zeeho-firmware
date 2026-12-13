@@ -1,3 +1,4 @@
+// 功能：将调用转交给 avrcp_get_image，不传入参数。
 // rea decompile_all
 // name: avrcp_get_image
 // address: 0x246020

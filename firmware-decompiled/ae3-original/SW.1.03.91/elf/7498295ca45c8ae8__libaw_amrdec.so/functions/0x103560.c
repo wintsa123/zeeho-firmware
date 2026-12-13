@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_ACELP_decode_2t，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_ACELP_decode_2t
 // address: 0x103560

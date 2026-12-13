@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AEvent::AEvent、ABuffer::ABuffer 的调用。
 // rea decompile_all
 // name: CarbitECSDK::NetworkLicense::postLicenseResult
 // address: 0x25a428

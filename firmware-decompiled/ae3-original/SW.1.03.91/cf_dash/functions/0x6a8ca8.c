@@ -1,3 +1,4 @@
+// 功能：调用 DashboardPage::isCatMiaoChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006a8ca8
 // address: 0x6a8ca8

@@ -1,3 +1,4 @@
+// 功能：unordered_map：移除指定元素。
 // rea decompile_all
 // name: std::unordered_map<int,mmi::utils::LooperRoster::HandlerInfo,std::hash<int>,std::equal_to<int>,std::allocator<std::pair<int_const,mmi::utils::LooperRoster::HandlerInfo>>>::erase
 // address: 0x137670

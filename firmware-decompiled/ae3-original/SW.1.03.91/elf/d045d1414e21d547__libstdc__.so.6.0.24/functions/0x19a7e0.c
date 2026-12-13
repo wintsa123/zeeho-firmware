@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generic_category，不传入参数。
 // rea decompile_all
 // name: std::_V2::generic_category
 // address: 0x19a7e0

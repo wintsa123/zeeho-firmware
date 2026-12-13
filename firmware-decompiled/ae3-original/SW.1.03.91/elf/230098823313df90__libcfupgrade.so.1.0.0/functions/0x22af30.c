@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<std::_Tuple_impl<1ul,mmi::upgrade::UDSDeviceCanUpgrade*>&>
 // address: 0x22af30

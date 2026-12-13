@@ -1,3 +1,4 @@
+// 功能：调用 aw_list_add 并返回其结果。
 // rea decompile_all
 // name: aw_list_add
 // address: 0x10d8d0

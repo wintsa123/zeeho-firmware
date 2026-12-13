@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 PersistentSelection。
 // rea decompile_all
 // name: QQuickTextEdit::setPersistentSelection
 // address: 0x313104

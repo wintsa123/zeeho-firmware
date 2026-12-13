@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gap_get_passkey、strcpy 的调用。
 // rea decompile_all
 // name: FUN_001360e8
 // address: 0x1360e8

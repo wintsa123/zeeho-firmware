@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 profile_ckfifo_reset、gettimeofday 的调用。
 // rea decompile_all
 // name: a2dp_source_stop
 // address: 0x2fbe84

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FbmEmptyBufferNum、SbmRequestStream 的调用。
 // rea decompile_all
 // name: Mp4DecodeFrameH263
 // address: 0x107370

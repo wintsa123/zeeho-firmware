@@ -1,3 +1,4 @@
+// 功能：构造 LogRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::log::LogRpcClientListener::LogRpcClientListener
 // address: 0x18bae8

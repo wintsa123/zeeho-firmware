@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 AudioOGGaw_v_book_init_decode。
 // rea decompile_all
 // name: FUN_00108578
 // address: 0x108578

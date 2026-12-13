@@ -1,3 +1,4 @@
+// 功能：将输入区间的元素复制到目标区间。
 // rea decompile_all
 // name: std::copy<unsigned_char_const*,unsigned_char*>
 // address: 0x21e860

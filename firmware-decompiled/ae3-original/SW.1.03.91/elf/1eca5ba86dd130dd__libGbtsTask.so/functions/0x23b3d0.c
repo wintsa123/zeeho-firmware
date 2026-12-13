@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_encryption_changed，不传入参数。
 // rea decompile_all
 // name: sm_encryption_changed
 // address: 0x23b3d0

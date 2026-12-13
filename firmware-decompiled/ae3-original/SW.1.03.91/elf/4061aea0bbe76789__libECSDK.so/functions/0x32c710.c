@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度、移动可重叠的内存区间的操作。
 // rea decompile_all
 // name: FUN_0032c710
 // address: 0x32c710

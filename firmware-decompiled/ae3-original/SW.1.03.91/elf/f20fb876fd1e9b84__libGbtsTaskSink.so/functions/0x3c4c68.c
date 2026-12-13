@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgOccupiedServerChannel 的调用。
 // rea decompile_all
 // name: CsrBtHfgFindFreeServerChannel
 // address: 0x3c4c68

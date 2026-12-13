@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getdate_r 的调用。
 // rea decompile_all
 // name: getdate
 // address: 0x190fc8

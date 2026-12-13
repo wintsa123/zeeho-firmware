@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、File_delete 的调用。
 // rea decompile_all
 // name: Dir_delete
 // address: 0x43fa98

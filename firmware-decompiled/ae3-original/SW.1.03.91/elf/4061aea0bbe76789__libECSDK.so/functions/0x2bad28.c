@@ -1,3 +1,4 @@
+// 功能：析构 SdkCoreParam 对象。
 // rea decompile_all
 // name: SdkCoreParam::~SdkCoreParam
 // address: 0x2bad28

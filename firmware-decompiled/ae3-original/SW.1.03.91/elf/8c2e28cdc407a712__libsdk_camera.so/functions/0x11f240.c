@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 CallingProcess。
 // rea decompile_all
 // name: android::CallbackNotifier::setCallingProcess
 // address: 0x11f240

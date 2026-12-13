@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_get_default_cert_area。
 // rea decompile_all
 // name: <EXTERNAL>::X509_get_default_cert_area
 // address: 0x41c5e0

@@ -1,3 +1,4 @@
+// 功能：EasyConnectManagerClient：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::easy::EasyConnectManagerClient::onRpcNotify
 // address: 0x123d78

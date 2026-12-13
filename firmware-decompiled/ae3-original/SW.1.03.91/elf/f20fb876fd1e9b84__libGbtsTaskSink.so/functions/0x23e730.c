@@ -1,3 +1,4 @@
+// 功能：设置 virtual_serial_port。
 // rea decompile_all
 // name: set_virtual_serial_port
 // address: 0x23e730

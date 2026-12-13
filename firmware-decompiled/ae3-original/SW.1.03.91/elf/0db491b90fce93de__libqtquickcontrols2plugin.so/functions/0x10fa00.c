@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickClippedText::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickClippedText::metaObject
 // address: 0x10fa00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MsgGetSeverity，不传入参数。
 // rea decompile_all
 // name: MsgGetSeverity
 // address: 0x115dd0

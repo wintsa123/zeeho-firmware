@@ -1,3 +1,4 @@
+// 功能：调用 SSL_add_file_cert_subjects_to_stack 并返回其结果。
 // rea decompile_all
 // name: SSL_add_file_cert_subjects_to_stack
 // address: 0x193df0

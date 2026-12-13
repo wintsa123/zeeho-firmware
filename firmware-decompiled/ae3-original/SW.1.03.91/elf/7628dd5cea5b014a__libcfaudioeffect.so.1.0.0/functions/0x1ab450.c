@@ -1,3 +1,4 @@
+// 功能：将调用转交给 playSync。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::playSync
 // address: 0x1ab450

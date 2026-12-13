@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：设置 OutputWarningsToStandardError。
 // rea decompile_all
 // name: QQmlEngine::setOutputWarningsToStandardError
 // address: 0x2bf360

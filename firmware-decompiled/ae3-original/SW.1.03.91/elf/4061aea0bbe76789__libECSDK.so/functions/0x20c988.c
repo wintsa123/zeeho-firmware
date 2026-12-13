@@ -1,3 +1,4 @@
+// 功能：PXC：发送 ClipboardPlanText。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendClipboardPlanText
 // address: 0x20c988

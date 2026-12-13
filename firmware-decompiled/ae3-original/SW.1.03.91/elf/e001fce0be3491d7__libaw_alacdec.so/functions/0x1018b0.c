@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioALACset_ag_params，不传入参数。
 // rea decompile_all
 // name: AudioALACset_ag_params
 // address: 0x1018b0

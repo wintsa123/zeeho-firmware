@@ -1,3 +1,4 @@
+// 功能：QTemporaryFile：设置 FileTemplate。
 // rea decompile_all
 // name: QTemporaryFile::setFileTemplate
 // address: 0x265088

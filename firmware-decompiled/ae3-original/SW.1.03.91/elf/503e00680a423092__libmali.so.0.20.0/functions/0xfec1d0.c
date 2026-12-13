@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 write、exit 的调用。
 // rea decompile_all
 // name: FUN_00fec1d0
 // address: 0xfec1d0

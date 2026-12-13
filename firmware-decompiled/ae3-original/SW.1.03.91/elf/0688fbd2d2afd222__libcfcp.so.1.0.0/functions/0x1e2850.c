@@ -1,3 +1,4 @@
+// 功能：AbsCpChannelHandler：通知 ChannelWriteError。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::notifyChannelWriteError
 // address: 0x1e2850

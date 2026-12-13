@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CallSupervisor、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: __pthread_initialize_minimal
 // address: 0x105808

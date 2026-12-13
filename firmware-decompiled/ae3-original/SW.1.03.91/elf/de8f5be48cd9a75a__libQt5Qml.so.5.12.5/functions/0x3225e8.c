@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLocale::dateTimeFormat、QV4::ExecutionEngine::newString 的调用。
 // rea decompile_all
 // name: FUN_003225e8
 // address: 0x3225e8

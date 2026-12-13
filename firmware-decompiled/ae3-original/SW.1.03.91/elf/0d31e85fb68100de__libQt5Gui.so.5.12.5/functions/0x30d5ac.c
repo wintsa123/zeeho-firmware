@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 a64_TBL 的调用。
 // rea decompile_all
 // name: FUN_0030d5ac
 // address: 0x30d5ac

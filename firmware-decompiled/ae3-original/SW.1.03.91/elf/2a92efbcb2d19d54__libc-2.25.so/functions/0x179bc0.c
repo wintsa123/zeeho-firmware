@@ -1,3 +1,4 @@
+// 功能：移动可重叠的内存区间（memmove）。
 // rea decompile_all
 // name: bcopy
 // address: 0x179bc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 lVar3 偏移 0x1d8 处的操作。
 // rea decompile_all
 // name: raw_parse
 // address: 0x106580

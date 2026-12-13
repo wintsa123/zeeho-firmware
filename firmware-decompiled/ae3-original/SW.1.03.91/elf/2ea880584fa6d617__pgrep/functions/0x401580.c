@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 signal_name_to_number。
 // rea decompile_all
 // name: <EXTERNAL>::signal_name_to_number
 // address: 0x401580

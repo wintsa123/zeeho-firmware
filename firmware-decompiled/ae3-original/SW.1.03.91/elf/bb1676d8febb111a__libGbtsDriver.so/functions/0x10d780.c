@@ -1,3 +1,4 @@
+// 功能：将调用转交给 patch_config_read_int，不传入参数。
 // rea decompile_all
 // name: patch_config_read_int
 // address: 0x10d780

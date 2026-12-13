@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00388bfc、FUN_00229cc4。
 // rea decompile_all
 // name: QQuickStochasticEngine::start
 // address: 0x386800

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Lsp_lsf2
 // address: 0x1068b0

@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<asio::detail::thread_group<std::allocator<void>>::item>::allocator<void>
 // address: 0x1e93f0

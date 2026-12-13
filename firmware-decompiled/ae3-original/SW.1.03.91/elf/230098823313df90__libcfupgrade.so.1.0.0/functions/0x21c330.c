@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unInit。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::unInit
 // address: 0x21c330

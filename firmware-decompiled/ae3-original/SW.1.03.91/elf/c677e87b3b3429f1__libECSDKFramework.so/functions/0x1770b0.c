@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：查询 时间。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::queryTime
 // address: 0x1770b0

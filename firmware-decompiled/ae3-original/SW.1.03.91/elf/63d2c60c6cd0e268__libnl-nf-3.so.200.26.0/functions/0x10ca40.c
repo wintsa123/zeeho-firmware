@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 5 处的字段。
 // rea decompile_all
 // name: nfnlmsg_subsys
 // address: 0x10ca40

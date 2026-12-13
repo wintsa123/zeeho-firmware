@@ -1,3 +1,4 @@
+// 功能：构造 ulp_set_event_mask_req 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_ulp_set_event_mask_req
 // address: 0x4febc4

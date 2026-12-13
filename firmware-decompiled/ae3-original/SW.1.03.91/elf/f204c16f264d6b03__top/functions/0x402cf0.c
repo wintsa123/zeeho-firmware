@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sprint_uptime。
 // rea decompile_all
 // name: <EXTERNAL>::sprint_uptime
 // address: 0x402cf0

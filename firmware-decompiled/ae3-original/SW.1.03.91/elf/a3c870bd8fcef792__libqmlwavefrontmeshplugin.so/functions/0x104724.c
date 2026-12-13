@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObjectPrivate::QObjectPrivate、QUrl::QUrl 的调用。
 // rea decompile_all
 // name: FUN_00104724
 // address: 0x104724

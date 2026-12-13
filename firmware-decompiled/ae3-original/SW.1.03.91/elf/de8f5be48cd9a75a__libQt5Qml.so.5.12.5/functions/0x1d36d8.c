@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlType::typeId、QQmlType::qListTypeId 的调用。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::finalizeCompositeType
 // address: 0x1d36d8

@@ -1,3 +1,4 @@
+// 功能：RecordCamera：设置 CurRecordFileNormal。
 // rea decompile_all
 // name: RecordCamera::setCurRecordFileNormal
 // address: 0x1435ec

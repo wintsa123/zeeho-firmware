@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattQueueRestoreHandler、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: FUN_00580d3c
 // address: 0x580d3c

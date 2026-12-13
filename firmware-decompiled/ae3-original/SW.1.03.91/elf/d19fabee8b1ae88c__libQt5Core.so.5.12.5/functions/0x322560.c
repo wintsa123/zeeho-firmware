@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 EndDocument。
 // rea decompile_all
 // name: QXmlStreamWriter::writeEndDocument
 // address: 0x322560

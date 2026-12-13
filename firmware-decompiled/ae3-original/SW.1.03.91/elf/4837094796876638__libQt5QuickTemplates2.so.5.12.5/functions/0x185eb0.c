@@ -1,3 +1,4 @@
+// 功能：QQuickScrollIndicatorAttached：设置 Horizontal。
 // rea decompile_all
 // name: QQuickScrollIndicatorAttached::setHorizontal
 // address: 0x185eb0

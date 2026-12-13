@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffectCommon：更新 ParseLog。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectCommon::updateParseLog
 // address: 0x380964

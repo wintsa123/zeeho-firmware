@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrUtf16String 消息。
 // rea decompile_all
 // name: CsrUtf16StringSer
 // address: 0x52dcb8

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 DrivingPatternSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setDrivingPatternSetting
 // address: 0x1e5a70

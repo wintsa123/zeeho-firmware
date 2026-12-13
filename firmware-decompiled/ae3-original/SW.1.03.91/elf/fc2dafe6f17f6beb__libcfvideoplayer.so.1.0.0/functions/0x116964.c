@@ -1,3 +1,4 @@
+// 功能：析构 IVideoPlayer 对象。
 // rea decompile_all
 // name: mmi::player::IVideoPlayer::~IVideoPlayer
 // address: 0x116964

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beforeRendering。
 // rea decompile_all
 // name: QQuickWindow::beforeRendering
 // address: 0x205b60

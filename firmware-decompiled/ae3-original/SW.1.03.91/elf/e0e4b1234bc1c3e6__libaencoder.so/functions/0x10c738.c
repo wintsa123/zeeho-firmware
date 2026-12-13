@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAACENCFreeMemory 的调用。
 // rea decompile_all
 // name: AudioAACENCHuffmanEnd
 // address: 0x10c738

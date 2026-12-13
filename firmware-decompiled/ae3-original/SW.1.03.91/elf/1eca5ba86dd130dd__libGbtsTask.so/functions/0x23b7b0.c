@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FLOW_AbortTX，不传入参数。
 // rea decompile_all
 // name: FLOW_AbortTX
 // address: 0x23b7b0

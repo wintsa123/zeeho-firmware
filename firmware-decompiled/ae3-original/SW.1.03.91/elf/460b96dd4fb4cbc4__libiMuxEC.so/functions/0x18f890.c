@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sysconf_get_value。
 // rea decompile_all
 // name: sysconf_get_value
 // address: 0x18f890

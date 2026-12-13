@@ -1,3 +1,4 @@
+// 功能：返回表达式 (ushort)(*(short *)(param_1 + 0x12) - 0x34U) < 2 的值。
 // rea decompile_all
 // name: FUN_00e8f100
 // address: 0xe8f100

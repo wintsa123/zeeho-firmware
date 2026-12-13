@@ -1,3 +1,4 @@
+// 功能：将调用转交给 movingVerticallyChanged。
 // rea decompile_all
 // name: QQuickFlickable::movingVerticallyChanged
 // address: 0x207410

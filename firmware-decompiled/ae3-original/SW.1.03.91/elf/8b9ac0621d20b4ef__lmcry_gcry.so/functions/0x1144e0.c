@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qqueueConstruct，不传入参数。
 // rea decompile_all
 // name: qqueueConstruct
 // address: 0x1144e0

@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 JpegQuality。
 // rea decompile_all
 // name: android::CallbackNotifier::setJpegQuality
 // address: 0x11da40

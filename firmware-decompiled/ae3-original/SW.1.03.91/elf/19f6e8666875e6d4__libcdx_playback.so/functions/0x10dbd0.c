@@ -1,3 +1,4 @@
+// 功能：检查 SampleRate。
 // rea decompile_all
 // name: checkSampleRate
 // address: 0x10dbd0

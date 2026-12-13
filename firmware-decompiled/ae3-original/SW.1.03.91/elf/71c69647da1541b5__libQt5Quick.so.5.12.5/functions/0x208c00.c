@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prevSectionChanged。
 // rea decompile_all
 // name: QQuickItemViewAttached::prevSectionChanged
 // address: 0x208c00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wsm_release_buffer_to_fw 的调用。
 // rea decompile_all
 // name: atbm_bh_suspend
 // address: 0x17d038

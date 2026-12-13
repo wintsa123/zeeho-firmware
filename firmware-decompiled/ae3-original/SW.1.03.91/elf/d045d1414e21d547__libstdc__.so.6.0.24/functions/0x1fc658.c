@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001f87c0、FUN_00200160。
 // rea decompile_all
 // name: std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get
 // address: 0x1fc658

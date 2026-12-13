@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::deallocate_object<std::allocator<void>,asio::detail::posix_thread::func<asio::detail::scheduler::thread_function,std::allocator<void>>>
 // address: 0x1e1e60

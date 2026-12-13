@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemViewTransitionableItem::finishedTransition 的调用。
 // rea decompile_all
 // name: QQuickItemViewTransitioner::finishedTransition
 // address: 0x359180

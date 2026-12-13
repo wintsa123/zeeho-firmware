@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、ObexUtilDeinit 的调用。
 // rea decompile_all
 // name: csrBtAvrcpImagingServerDeactivateCfmHandler
 // address: 0x3a1178

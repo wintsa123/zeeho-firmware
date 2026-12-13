@@ -1,3 +1,4 @@
+// 功能：调用 autoFocusContinuousMsg 并返回其结果。
 // rea decompile_all
 // name: android::CallbackNotifier::autoFocusContinuousMsg
 // address: 0x11f160

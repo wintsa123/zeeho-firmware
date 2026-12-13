@@ -1,3 +1,4 @@
+// 功能：将调用转交给 acl_af_disconnect，不传入参数。
 // rea decompile_all
 // name: acl_af_disconnect
 // address: 0x235c90

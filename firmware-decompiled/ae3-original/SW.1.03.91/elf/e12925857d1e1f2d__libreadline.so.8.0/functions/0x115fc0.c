@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_unix_word_rubout，不传入参数。
 // rea decompile_all
 // name: rl_unix_word_rubout
 // address: 0x115fc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::classBegin 的调用。
 // rea decompile_all
 // name: QQuickControl::classBegin
 // address: 0x1a1304

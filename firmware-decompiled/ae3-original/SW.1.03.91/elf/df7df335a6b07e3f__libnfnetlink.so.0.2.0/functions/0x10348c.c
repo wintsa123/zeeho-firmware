@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_check_attributes 的调用。
 // rea decompile_all
 // name: nfnl_handle_packet
 // address: 0x10348c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recursive。
 // rea decompile_all
 // name: QQuickShaderEffectSource::recursive
 // address: 0x212340

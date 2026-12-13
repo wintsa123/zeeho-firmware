@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 sf_close。
 // rea decompile_all
 // name: FUN_0012e8ac
 // address: 0x12e8ac

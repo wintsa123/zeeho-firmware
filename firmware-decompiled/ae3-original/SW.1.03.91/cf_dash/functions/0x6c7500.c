@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 engWtrTempLighFaultChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::engWtrTempLighFaultChanged
 // address: 0x6c7500

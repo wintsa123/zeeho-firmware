@@ -1,3 +1,4 @@
+// 功能：调用 Mp4Bitpos 并返回其结果。
 // rea decompile_all
 // name: Mp4Bitpos
 // address: 0x102cb0

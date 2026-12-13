@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x318 处的字段。
 // rea decompile_all
 // name: _Unwind_SetIP
 // address: 0x10be48

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_pcm_type、syscall 的调用。
 // rea decompile_all
 // name: get_pcm_conf
 // address: 0x1d4b48

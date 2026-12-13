@@ -1,3 +1,4 @@
+// 功能：发出 QStyleHints 的 mousePressAndHoldIntervalChanged 信号。
 // rea decompile_all
 // name: QStyleHints::mousePressAndHoldIntervalChanged
 // address: 0x3d5eec

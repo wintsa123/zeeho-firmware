@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size、editItemLocation 的调用。
 // rea decompile_all
 // name: android::VectorImpl::replaceAt
 // address: 0x10baf8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DWLFreeLinear。
 // rea decompile_all
 // name: DWLFreeLinear
 // address: 0x103f10

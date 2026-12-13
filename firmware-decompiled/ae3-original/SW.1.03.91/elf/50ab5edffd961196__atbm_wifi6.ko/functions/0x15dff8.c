@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wsm_req_rx_ba_session 的调用。
 // rea decompile_all
 // name: atbm_ampdu_action
 // address: 0x15dff8

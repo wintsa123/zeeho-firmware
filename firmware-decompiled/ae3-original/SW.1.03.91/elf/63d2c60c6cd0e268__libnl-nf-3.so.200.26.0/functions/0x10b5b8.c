@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_ct_test_bytes、nfnl_ct_test_packets 的调用。
 // rea decompile_all
 // name: FUN_0010b5b8
 // address: 0x10b5b8

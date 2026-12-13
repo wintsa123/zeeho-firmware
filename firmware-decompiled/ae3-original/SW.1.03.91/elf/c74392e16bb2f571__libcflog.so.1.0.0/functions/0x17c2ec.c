@@ -1,3 +1,4 @@
+// 功能：将调用转交给 append。
 // rea decompile_all
 // name: std::__cxx11::string::operator+=
 // address: 0x17c2ec

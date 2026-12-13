@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: Send_DM_Switch_Role_Complete
 // address: 0x4cc26c

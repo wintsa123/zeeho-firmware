@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __type___ 的调用。
 // rea decompile_all
 // name: (std::thread::*&&std::forward<void(std::thread::*)()>(std::remove_reference<void(std::thread::*)()>::type&))
 // address: 0x226a90

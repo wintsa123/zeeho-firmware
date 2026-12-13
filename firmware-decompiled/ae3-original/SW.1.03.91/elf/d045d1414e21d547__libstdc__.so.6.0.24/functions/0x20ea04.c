@@ -1,3 +1,4 @@
+// 功能：fstream：判断是否为 open。
 // rea decompile_all
 // name: std::fstream::is_open
 // address: 0x20ea04

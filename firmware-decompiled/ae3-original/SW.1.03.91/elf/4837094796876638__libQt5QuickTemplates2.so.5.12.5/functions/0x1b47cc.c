@@ -1,3 +1,4 @@
+// 功能：QQuickPage：设置 Header。
 // rea decompile_all
 // name: QQuickPage::setHeader
 // address: 0x1b47cc

@@ -1,3 +1,4 @@
+// 功能：QStyleHints：启动 DragDistance。
 // rea decompile_all
 // name: QStyleHints::startDragDistance
 // address: 0x2289a8

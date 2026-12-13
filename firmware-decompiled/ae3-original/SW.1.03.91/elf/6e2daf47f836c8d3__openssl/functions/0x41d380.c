@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CMS_encrypt。
 // rea decompile_all
 // name: <EXTERNAL>::CMS_encrypt
 // address: 0x41d380

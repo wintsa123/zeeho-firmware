@@ -1,3 +1,4 @@
+// 功能：QQuickMenuBar：处理按键按下事件。
 // rea decompile_all
 // name: QQuickMenuBar::keyPressEvent
 // address: 0x1b02b4

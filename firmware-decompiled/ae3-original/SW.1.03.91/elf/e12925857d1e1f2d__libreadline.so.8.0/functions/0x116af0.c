@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_copy_text，不传入参数。
 // rea decompile_all
 // name: rl_copy_text
 // address: 0x116af0

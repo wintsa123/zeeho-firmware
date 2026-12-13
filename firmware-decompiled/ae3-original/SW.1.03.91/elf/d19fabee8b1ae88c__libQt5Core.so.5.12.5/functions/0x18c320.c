@@ -1,3 +1,4 @@
+// 功能：构造 QBitArray 对象。
 // rea decompile_all
 // name: QBitArray::QBitArray
 // address: 0x18c320

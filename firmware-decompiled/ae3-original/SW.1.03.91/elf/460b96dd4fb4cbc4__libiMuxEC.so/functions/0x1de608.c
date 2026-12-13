@@ -1,3 +1,4 @@
+// 功能：CZString：比较两个值是否相等。
 // rea decompile_all
 // name: Json::Value::CZString::operator==
 // address: 0x1de608

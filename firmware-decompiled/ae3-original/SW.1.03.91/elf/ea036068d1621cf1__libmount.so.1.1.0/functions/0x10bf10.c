@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 blkid_evaluate_tag。
 // rea decompile_all
 // name: <EXTERNAL>::blkid_evaluate_tag
 // address: 0x10bf10

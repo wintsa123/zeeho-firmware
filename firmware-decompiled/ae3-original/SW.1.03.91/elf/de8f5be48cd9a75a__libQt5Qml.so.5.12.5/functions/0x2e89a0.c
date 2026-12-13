@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFileInfo::QFileInfo、QFileInfo::isFile 的调用。
 // rea decompile_all
 // name: QQmlTypeLoader::absoluteFilePath
 // address: 0x2e89a0

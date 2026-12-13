@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 Attributes。
 // rea decompile_all
 // name: QXmlStreamWriter::writeAttributes
 // address: 0x185490

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlScriptString、QObjectPrivate 的调用。
 // rea decompile_all
 // name: FUN_00335b70
 // address: 0x335b70

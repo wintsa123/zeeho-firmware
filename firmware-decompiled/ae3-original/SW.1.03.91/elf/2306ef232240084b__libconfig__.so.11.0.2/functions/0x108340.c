@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scanctx_pop_include，不传入参数。
 // rea decompile_all
 // name: scanctx_pop_include
 // address: 0x108340

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_write_info、png_set_invert_mono 的调用。
 // rea decompile_all
 // name: png_write_png
 // address: 0x11ccc0

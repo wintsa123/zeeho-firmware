@@ -1,3 +1,4 @@
+// 功能：调用 SSL_read 并返回其结果。
 // rea decompile_all
 // name: SSL_read
 // address: 0x193540

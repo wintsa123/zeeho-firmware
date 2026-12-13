@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 access、__xstat 的调用。
 // rea decompile_all
 // name: profile_get_file_size
 // address: 0x530584

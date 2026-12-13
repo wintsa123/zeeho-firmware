@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformScreen::cursor。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformScreen::cursor
 // address: 0x1054a0

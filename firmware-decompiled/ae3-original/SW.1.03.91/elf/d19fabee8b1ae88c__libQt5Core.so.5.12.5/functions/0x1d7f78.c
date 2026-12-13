@@ -1,3 +1,4 @@
+// 功能：QDateTime：添加 Months。
 // rea decompile_all
 // name: QDateTime::addMonths
 // address: 0x1d7f78

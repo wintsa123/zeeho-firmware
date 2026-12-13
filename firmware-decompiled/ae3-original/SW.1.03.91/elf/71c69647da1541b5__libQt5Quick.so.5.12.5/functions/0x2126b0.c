@@ -1,3 +1,4 @@
+// 功能：QQuickPauseAnimation：设置 时长。
 // rea decompile_all
 // name: QQuickPauseAnimation::setDuration
 // address: 0x2126b0

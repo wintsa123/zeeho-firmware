@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_qdisc_alloc、rtnl_tc_msg_parse 的调用。
 // rea decompile_all
 // name: FUN_0013e330
 // address: 0x13e330

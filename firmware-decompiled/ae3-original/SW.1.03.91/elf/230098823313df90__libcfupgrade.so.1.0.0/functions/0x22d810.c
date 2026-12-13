@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unique。
 // rea decompile_all
 // name: std::__shared_ptr<std::__future_base::_State_baseV2,(__gnu_cxx::_Lock_policy)2>::unique
 // address: 0x22d810

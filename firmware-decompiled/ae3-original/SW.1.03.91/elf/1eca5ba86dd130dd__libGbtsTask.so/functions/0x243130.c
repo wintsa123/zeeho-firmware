@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgMainIdleActiveEnvCleanupHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgMainIdleActiveEnvCleanupHandler
 // address: 0x243130

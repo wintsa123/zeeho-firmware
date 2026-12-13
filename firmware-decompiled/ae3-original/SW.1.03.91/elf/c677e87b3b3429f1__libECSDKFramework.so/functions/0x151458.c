@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：停止 PhoneVR。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::stopPhoneVR
 // address: 0x151458

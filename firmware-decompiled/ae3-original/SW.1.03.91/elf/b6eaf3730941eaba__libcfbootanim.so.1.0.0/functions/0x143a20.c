@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rgbToFb。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::rgbToFb
 // address: 0x143a20

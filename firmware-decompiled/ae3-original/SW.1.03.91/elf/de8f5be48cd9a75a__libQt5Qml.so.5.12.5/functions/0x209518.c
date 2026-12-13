@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMapNodeBase::nextNode 的调用。
 // rea decompile_all
 // name: FUN_00209518
 // address: 0x209518

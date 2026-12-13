@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickImageBase::componentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickImageBase::componentComplete
 // address: 0x119b50

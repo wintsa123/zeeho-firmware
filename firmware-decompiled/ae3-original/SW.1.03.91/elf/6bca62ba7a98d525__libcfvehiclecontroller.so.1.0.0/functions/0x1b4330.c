@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 HeadlockInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleHeadlockInfo
 // address: 0x1b4330

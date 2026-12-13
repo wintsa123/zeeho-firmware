@@ -1,3 +1,4 @@
+// 功能：QDeadlineTimer：添加 NSecs。
 // rea decompile_all
 // name: QDeadlineTimer::addNSecs
 // address: 0x2c7618

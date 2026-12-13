@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 new_prescr、_nc_ripoffline_sp 的调用。
 // rea decompile_all
 // name: _nc_ripoffline
 // address: 0x11ec9c

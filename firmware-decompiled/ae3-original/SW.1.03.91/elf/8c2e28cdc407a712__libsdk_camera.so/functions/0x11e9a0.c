@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 TakePictureCtrl。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setTakePictureCtrl
 // address: 0x11e9a0

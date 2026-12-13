@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、memcmp 的调用。
 // rea decompile_all
 // name: etf_v2_scan_rx
 // address: 0x13fa50

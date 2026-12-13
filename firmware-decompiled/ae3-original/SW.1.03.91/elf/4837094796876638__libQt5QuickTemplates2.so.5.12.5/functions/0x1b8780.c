@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 高度。
 // rea decompile_all
 // name: QQuickPopup::setHeight
 // address: 0x1b8780

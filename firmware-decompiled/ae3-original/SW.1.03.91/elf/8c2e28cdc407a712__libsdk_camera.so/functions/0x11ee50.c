@@ -1,3 +1,4 @@
+// 功能：调用 add360Hardware 并返回其结果。
 // rea decompile_all
 // name: dvr_factory::add360Hardware
 // address: 0x11ee50

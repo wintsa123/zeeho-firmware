@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_TIME_diff，不传入参数。
 // rea decompile_all
 // name: ASN1_TIME_diff
 // address: 0x197260

@@ -1,3 +1,4 @@
+// 功能：QTextureFileData：设置 数据。
 // rea decompile_all
 // name: QTextureFileData::setData
 // address: 0x1e4f60

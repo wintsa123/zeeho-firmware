@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ECVariant::Content<std::__cxx11::string>::type
 // address: 0x14ad18

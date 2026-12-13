@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 expand_word_leave_quoted。
 // rea decompile_all
 // name: FUN_00449064
 // address: 0x449064

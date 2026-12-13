@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DoMatchImpl、SUB84 的调用。
 // rea decompile_all
 // name: pcrecpp::RE::Consume
 // address: 0x104a48

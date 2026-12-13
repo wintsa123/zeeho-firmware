@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queueFrameBuf。
 // rea decompile_all
 // name: CarbitECSDK::DataService::queueFrameBuf
 // address: 0x1ec200

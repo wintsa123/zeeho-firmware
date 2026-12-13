@@ -1,3 +1,4 @@
+// 功能：CameraHardware：设置 AutoFocus。
 // rea decompile_all
 // name: android::CameraHardware::setAutoFocus
 // address: 0x13d680

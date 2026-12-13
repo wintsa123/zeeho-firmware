@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tbdaddr_copy，不传入参数。
 // rea decompile_all
 // name: tbdaddr_copy
 // address: 0x236320

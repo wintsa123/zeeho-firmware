@@ -1,3 +1,4 @@
+// 功能：将调用转交给 connectAlias。
 // rea decompile_all
 // name: QQmlVMEMetaObject::connectAlias
 // address: 0x1b0e70

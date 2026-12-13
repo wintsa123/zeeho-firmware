@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_UTIL_log2，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_UTIL_log2
 // address: 0x1035d0

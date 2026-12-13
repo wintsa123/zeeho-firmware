@@ -1,3 +1,4 @@
+// 功能：QPlatformTheme：创建 IconEngine。
 // rea decompile_all
 // name: QPlatformTheme::createIconEngine
 // address: 0x200970

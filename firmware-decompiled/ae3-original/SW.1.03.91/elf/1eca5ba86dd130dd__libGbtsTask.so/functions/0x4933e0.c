@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcSetNotificationFilterCfm 消息。
 // rea decompile_all
 // name: CsrBtMapcSetNotificationFilterCfmSer
 // address: 0x4933e0

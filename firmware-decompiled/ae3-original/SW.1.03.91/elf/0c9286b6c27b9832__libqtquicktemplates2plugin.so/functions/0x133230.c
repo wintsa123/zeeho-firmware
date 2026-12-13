@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickComboBox::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickComboBox::accessibleRole
 // address: 0x133230

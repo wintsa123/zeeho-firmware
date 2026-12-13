@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：解析 RcwFeedback。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::parseRcwFeedback
 // address: 0x1c86d4

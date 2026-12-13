@@ -1,3 +1,4 @@
+// 功能：SocketListener：启动 Listener。
 // rea decompile_all
 // name: SocketListener::startListener
 // address: 0x106fe8

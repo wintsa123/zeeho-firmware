@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcre_jit_stack_alloc。
 // rea decompile_all
 // name: <EXTERNAL>::pcre_jit_stack_alloc
 // address: 0x401ad0

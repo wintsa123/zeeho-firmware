@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x5c。
 // rea decompile_all
 // name: snd_seq_queue_status_sizeof
 // address: 0x1a04bc

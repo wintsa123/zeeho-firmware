@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focusedChanged。
 // rea decompile_all
 // name: QQuickAccessibleAttached::focusedChanged
 // address: 0x20b780

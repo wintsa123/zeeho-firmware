@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001fa1e0。
 // rea decompile_all
 // name: QFont::pointSize
 // address: 0x26b16c

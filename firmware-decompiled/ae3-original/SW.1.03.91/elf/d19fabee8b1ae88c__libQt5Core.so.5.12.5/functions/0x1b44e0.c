@@ -1,3 +1,4 @@
+// 功能：构造 QCollator 对象。
 // rea decompile_all
 // name: QCollator::QCollator
 // address: 0x1b44e0

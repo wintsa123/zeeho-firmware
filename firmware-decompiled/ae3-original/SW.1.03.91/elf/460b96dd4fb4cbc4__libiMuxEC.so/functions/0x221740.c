@@ -1,3 +1,4 @@
+// 功能：检查 defer。
 // rea decompile_all
 // name: check_defer
 // address: 0x221740

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::wait_for<long,std::ratio<1l,1000l>>
 // address: 0x167550

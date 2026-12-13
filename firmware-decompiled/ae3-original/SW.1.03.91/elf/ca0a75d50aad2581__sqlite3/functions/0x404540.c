@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_result_error_code。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_result_error_code
 // address: 0x404540

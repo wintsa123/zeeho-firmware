@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usleep、putp 的调用。
 // rea decompile_all
 // name: FUN_0040b924
 // address: 0x40b924

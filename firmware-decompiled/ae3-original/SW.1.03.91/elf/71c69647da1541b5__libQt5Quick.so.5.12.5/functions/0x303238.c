@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：判断是否为 CursorVisible。
 // rea decompile_all
 // name: QQuickTextInput::isCursorVisible
 // address: 0x303238

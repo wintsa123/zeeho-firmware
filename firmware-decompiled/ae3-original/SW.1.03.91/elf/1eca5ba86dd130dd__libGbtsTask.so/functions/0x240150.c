@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_get_link_quality，不传入参数。
 // rea decompile_all
 // name: dm_hci_get_link_quality
 // address: 0x240150

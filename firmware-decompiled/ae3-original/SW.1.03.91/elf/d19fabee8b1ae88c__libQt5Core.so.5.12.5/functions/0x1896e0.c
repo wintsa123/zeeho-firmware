@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toVariantMap，不传入参数。
 // rea decompile_all
 // name: QJsonObject::toVariantMap
 // address: 0x1896e0

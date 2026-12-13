@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toDouble。
 // rea decompile_all
 // name: QLocale::toDouble
 // address: 0x18cd00

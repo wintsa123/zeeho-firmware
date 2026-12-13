@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _gcry_mpi_get_const。
 // rea decompile_all
 // name: FUN_00168a2c
 // address: 0x168a2c

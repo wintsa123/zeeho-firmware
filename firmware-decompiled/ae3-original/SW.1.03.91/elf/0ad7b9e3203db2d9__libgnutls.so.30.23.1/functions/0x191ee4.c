@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crq_get_attribute_by_oid、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_00191ee4
 // address: 0x191ee4

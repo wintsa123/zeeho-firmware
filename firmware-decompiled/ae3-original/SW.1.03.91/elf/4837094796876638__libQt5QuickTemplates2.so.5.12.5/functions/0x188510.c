@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButtonPrivate：处理 Move。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::handleMove
 // address: 0x188510

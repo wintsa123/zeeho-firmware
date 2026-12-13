@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_asn1_der_get_bignum、__gmpz_sizeinbase 的调用。
 // rea decompile_all
 // name: nettle_dsa_params_from_der_iterator
 // address: 0x1101f4

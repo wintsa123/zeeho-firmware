@@ -1,3 +1,4 @@
+// 功能：OTAManager：判断是否为 OTADownloading。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::isOTADownloading
 // address: 0x25ff90

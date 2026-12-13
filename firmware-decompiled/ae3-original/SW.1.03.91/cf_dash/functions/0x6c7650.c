@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 crsTakeOverReqChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::crsTakeOverReqChanged
 // address: 0x6c7650

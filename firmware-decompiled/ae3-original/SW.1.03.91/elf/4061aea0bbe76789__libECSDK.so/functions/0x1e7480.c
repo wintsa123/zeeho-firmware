@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSPlatformInit，不传入参数。
 // rea decompile_all
 // name: mDNSPlatformInit
 // address: 0x1e7480

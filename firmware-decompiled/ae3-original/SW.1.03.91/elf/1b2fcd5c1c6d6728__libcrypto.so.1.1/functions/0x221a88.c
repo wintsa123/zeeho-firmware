@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_cipher
 // address: 0x221a88

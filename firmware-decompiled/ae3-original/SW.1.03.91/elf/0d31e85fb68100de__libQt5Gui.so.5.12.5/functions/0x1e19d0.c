@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontalAdvance，不传入参数。
 // rea decompile_all
 // name: QFontMetrics::horizontalAdvance
 // address: 0x1e19d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::cp::CpRpcClientListener,std::allocator<mmi::cp::CpRpcClientListener>,std::weak_ptr<mmi::cp::CpManager>&>
 // address: 0x1e2270

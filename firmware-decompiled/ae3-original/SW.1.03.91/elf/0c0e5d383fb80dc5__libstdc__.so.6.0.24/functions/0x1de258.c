@@ -1,3 +1,4 @@
+// 功能：构造 collate_byname 对象。
 // rea decompile_all
 // name: std::__cxx11::collate_byname<char>::collate_byname
 // address: 0x1de258

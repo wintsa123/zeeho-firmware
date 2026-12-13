@@ -1,3 +1,4 @@
+// 功能：VehicleListenHandler：处理 ClientListening。
 // rea decompile_all
 // name: mmi::vehicle::VehicleListenHandler::handleClientListening
 // address: 0x12deb0

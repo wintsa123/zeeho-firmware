@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 GenerateByteOrderMark。
 // rea decompile_all
 // name: QTextStream::setGenerateByteOrderMark
 // address: 0x18bfb0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 set_signal_handler 的调用。
 // rea decompile_all
 // name: ignore_tty_job_signals
 // address: 0x43a780

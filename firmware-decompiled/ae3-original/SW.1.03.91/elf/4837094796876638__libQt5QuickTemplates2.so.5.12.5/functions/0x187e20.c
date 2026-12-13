@@ -1,3 +1,4 @@
+// 功能：将调用转交给 behindChanged。
 // rea decompile_all
 // name: QQuickSwipe::behindChanged
 // address: 0x187e20

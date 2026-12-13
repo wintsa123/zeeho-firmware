@@ -1,3 +1,4 @@
+// 功能：LogService：读取 SourceFromPid。
 // rea decompile_all
 // name: mmi::log::LogService::getSourceFromPid
 // address: 0x169ce8

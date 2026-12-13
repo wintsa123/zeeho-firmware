@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertItem。
 // rea decompile_all
 // name: QQuickContainer::insertItem
 // address: 0x1847d0

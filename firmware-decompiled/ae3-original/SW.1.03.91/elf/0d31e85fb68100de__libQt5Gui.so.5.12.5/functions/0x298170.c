@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextLine::glyphRuns。
 // rea decompile_all
 // name: FUN_00298170
 // address: 0x298170

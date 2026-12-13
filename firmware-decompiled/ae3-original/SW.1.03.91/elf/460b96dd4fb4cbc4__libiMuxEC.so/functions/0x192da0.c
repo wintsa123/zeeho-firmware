@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PROXY_CERT_INFO_EXTENSION_free。
 // rea decompile_all
 // name: PROXY_CERT_INFO_EXTENSION_free
 // address: 0x192da0

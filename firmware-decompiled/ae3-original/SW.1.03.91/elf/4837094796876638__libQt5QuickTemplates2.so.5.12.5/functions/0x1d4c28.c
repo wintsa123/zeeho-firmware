@@ -1,3 +1,4 @@
+// 功能：QQuickTextField：判断是否为 Hovered。
 // rea decompile_all
 // name: QQuickTextField::isHovered
 // address: 0x1d4c28

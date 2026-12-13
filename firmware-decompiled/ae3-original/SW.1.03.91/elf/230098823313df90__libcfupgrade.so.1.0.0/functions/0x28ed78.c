@@ -1,3 +1,4 @@
+// 功能：UpgradeService：清除 AllMsg。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::clearAllMsg
 // address: 0x28ed78

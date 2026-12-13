@@ -1,3 +1,4 @@
+// 功能：析构 money_put 对象。
 // rea decompile_all
 // name: std::money_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::~money_put
 // address: 0x222620

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __pthread_mutex_lock、__rpc_thread_svc_max_pollfd 的调用。
 // rea decompile_all
 // name: FUN_0010e360
 // address: 0x10e360

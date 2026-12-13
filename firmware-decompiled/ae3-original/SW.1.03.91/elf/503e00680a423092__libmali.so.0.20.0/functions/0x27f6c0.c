@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 lVar4 偏移 0x264 处的操作。
 // rea decompile_all
 // name: FUN_0027f6c0
 // address: 0x27f6c0

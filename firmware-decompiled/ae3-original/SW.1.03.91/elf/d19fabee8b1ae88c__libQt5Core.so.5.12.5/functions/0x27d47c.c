@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QFileSystemWatcher::addPath。
 // rea decompile_all
 // name: FUN_0027d47c
 // address: 0x27d47c

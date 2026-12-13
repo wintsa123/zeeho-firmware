@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glDeleteRenderbuffers。
 // rea decompile_all
 // name: <EXTERNAL>::glDeleteRenderbuffers
 // address: 0x405fb0

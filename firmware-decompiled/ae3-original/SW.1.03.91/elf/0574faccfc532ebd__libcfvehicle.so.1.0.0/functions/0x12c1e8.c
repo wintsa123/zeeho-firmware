@@ -1,3 +1,4 @@
+// 功能：VehicleInfoManagerService：处理 RefreshData。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManagerService::handleRefreshData
 // address: 0x12c1e8

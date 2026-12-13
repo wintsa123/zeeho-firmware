@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::CFFuture<mmi::power::sys_power_state_t>>::construct<mmi::utils::CFFuture<mmi::power::sys_power_state_t>,std::shared_ptr<mmi::utils::CFSharedState<mmi::power::sys_power_state_t>>&>
 // address: 0x1666a4

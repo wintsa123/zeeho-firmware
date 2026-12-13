@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glInternalFormat。
 // rea decompile_all
 // name: QTextureFileData::glInternalFormat
 // address: 0x1e91e0

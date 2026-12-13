@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wsm_set_chantype_func 的调用。
 // rea decompile_all
 // name: wsm_start_tx_param_set_v2
 // address: 0x157c88

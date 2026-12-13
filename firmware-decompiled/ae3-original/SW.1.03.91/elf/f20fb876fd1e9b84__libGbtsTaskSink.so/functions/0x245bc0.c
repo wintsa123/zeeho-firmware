@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_handle_accept_connection_par_update_signal，不传入参数。
 // rea decompile_all
 // name: dm_handle_accept_connection_par_update_signal
 // address: 0x245bc0

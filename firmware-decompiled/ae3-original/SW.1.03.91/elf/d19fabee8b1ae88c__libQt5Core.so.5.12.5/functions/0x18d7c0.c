@@ -1,3 +1,4 @@
+// 功能：将调用转交给 angle。
 // rea decompile_all
 // name: QLineF::angle
 // address: 0x18d7c0

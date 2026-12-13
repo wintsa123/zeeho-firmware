@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 InputSelection。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleInputSelection
 // address: 0x1e5300

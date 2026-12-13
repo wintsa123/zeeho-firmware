@@ -1,3 +1,4 @@
+// 功能：构造 thread 对象。
 // rea decompile_all
 // name: std::thread::thread<void(mmi::upgrade::UDSDeviceCanUpgrade::*)(),mmi::upgrade::UDSDeviceCanUpgrade*>
 // address: 0x2c9b4c

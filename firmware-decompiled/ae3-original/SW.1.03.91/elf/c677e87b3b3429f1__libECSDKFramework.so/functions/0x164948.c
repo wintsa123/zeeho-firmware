@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameContext：设置 TransportIp。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameContext::setTransportIp
 // address: 0x164948

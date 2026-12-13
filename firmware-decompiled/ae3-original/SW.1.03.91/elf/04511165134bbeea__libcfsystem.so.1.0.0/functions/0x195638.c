@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::system::SystemManager,std::allocator<mmi::system::SystemManager>>
 // address: 0x195638

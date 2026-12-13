@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 osup_sync_object_clear、osup_sync_object_set_and_broadcast 的调用。
 // rea decompile_all
 // name: FUN_003b3b40
 // address: 0x3b3b40

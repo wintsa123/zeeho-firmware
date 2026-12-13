@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_custom_mode_create，不传入参数。
 // rea decompile_all
 // name: opus_custom_mode_create
 // address: 0x105e80

@@ -1,3 +1,4 @@
+// 功能：处理 AvConnectInd。
 // rea decompile_all
 // name: handleAvConnectInd
 // address: 0x2372e0

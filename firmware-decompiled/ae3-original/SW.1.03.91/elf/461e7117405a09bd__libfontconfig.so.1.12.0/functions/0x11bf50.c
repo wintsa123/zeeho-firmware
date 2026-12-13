@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FcPatternAdd。
 // rea decompile_all
 // name: FcPatternAddLangSet
 // address: 0x11bf50

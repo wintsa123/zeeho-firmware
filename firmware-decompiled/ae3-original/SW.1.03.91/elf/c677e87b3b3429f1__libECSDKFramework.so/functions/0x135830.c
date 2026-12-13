@@ -1,3 +1,4 @@
+// 功能：将调用转交给 containsNewLine。
 // rea decompile_all
 // name: Json::Reader::containsNewLine
 // address: 0x135830

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRD_DTX_rx_handler、AudioAMRD_DTX_exe 的调用。
 // rea decompile_all
 // name: AudioAMRD_MAIN_decode
 // address: 0x10e3c8

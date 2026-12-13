@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLFramebufferObject::release、QOpenGLContext::currentContext 的调用。
 // rea decompile_all
 // name: FUN_003a78d8
 // address: 0x3a78d8

@@ -1,3 +1,4 @@
+// 功能：关闭文件流 并返回调用结果。
 // rea decompile_all
 // name: FUN_00540aa0
 // address: 0x540aa0

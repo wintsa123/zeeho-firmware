@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterfacePrivate：处理 WindowSystemEvent。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::handleWindowSystemEvent<QWindowSystemInterface::AsynchronousDelivery>
 // address: 0x1df340

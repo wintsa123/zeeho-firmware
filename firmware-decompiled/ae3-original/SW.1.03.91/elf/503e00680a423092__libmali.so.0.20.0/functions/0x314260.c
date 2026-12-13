@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_color_buffer_is_protected、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: eglQuerySurface
 // address: 0x314260

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _gnutls_global_init_skip，不传入参数。
 // rea decompile_all
 // name: _gnutls_global_init_skip
 // address: 0x1311a0

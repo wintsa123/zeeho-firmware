@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ProcessDecodeFrameBuffer。
 // rea decompile_all
 // name: H264ProcessDecodeFrameBuffer
 // address: 0x103db0

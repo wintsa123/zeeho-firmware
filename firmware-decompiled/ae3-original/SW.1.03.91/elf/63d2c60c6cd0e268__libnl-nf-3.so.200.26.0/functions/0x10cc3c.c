@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_queue_test_group、nfnl_queue_get_group 的调用。
 // rea decompile_all
 // name: FUN_0010cc3c
 // address: 0x10cc3c

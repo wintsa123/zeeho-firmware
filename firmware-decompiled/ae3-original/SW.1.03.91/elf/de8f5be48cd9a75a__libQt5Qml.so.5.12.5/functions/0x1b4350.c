@@ -1,3 +1,4 @@
+// 功能：将调用转交给 virtualOwnPropertyKeys。
 // rea decompile_all
 // name: QV4::Object::virtualOwnPropertyKeys
 // address: 0x1b4350

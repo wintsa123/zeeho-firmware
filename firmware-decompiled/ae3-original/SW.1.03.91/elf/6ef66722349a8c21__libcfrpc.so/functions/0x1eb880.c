@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_set_size。
 // rea decompile_all
 // name: std::__cxx11::_List_base<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::_M_set_size
 // address: 0x1eb880

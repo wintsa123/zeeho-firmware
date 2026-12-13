@@ -1,3 +1,4 @@
+// 功能：调用 stringSearch 并返回其结果。
 // rea decompile_all
 // name: stringSearch
 // address: 0x10e160

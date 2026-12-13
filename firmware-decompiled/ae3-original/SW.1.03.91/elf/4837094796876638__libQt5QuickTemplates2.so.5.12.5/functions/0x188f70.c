@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitBackgroundWidthChanged。
 // rea decompile_all
 // name: QQuickPopup::implicitBackgroundWidthChanged
 // address: 0x188f70

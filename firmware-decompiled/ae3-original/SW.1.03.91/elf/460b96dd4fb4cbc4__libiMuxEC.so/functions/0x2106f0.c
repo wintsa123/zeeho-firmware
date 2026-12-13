@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_init、EVP_DigestInit_ex 的调用。
 // rea decompile_all
 // name: ssl3_generate_master_secret
 // address: 0x2106f0

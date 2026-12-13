@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_new、X509_get0_pubkey 的调用。
 // rea decompile_all
 // name: FUN_0014a994
 // address: 0x14a994

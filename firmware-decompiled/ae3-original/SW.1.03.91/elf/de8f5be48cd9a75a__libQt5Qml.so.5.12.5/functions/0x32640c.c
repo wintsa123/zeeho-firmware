@@ -1,3 +1,4 @@
+// 功能：QV8Engine：设置 ExtensionData。
 // rea decompile_all
 // name: QV8Engine::setExtensionData
 // address: 0x32640c

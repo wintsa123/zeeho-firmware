@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_get_chiptype 的调用。
 // rea decompile_all
 // name: atbm_load_firmware
 // address: 0x14ce00

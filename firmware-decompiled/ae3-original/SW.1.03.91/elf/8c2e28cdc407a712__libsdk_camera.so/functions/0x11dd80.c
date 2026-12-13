@@ -1,3 +1,4 @@
+// 功能：调用 xxCreateMyFile 并返回其结果。
 // rea decompile_all
 // name: xxCreateMyFile
 // address: 0x11dd80

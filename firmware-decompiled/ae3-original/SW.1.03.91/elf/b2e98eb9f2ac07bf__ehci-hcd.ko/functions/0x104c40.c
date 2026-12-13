@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、dma_pool_free 的调用。
 // rea decompile_all
 // name: FUN_00104c40
 // address: 0x104c40

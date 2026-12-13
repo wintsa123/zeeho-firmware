@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDrag::QDrag。
 // rea decompile_all
 // name: <EXTERNAL>::QDrag::QDrag
 // address: 0x209b90

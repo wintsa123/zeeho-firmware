@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_gmp_alloc_limbs，不传入参数。
 // rea decompile_all
 // name: _nettle_gmp_alloc_limbs
 // address: 0x1077b0

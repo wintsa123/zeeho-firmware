@@ -1,3 +1,4 @@
+// 功能：返回表达式 (uint *)param_1 的值。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__const_get<unsigned_int_const,std::vector<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>>
 // address: 0x229634

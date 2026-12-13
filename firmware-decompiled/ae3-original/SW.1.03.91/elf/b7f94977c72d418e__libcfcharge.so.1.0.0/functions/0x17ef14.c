@@ -1,3 +1,4 @@
+// 功能：ChargeHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::charge::ChargeHandler::onMessageReceived
 // address: 0x17ef14

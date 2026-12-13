@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdCmInquiryResultIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtSdCmInquiryResultIndHandler
 // address: 0x23f040

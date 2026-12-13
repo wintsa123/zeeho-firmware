@@ -1,3 +1,4 @@
+// 功能：返回表达式 (long)param_1 + ((ulong)(*param_1 + 3) & 0xfffffffc) 的值。
 // rea decompile_all
 // name: mnl_nlmsg_get_payload_tail
 // address: 0x1021b4

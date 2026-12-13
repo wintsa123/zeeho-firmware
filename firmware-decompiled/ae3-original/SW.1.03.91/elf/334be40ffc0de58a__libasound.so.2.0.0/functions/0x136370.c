@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_ext_parm_set_list，不传入参数。
 // rea decompile_all
 // name: snd1_ext_parm_set_list
 // address: 0x136370

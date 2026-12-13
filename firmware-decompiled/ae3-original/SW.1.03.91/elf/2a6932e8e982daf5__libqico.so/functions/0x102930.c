@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::setColorCount。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::setColorCount
 // address: 0x102930

@@ -1,3 +1,4 @@
+// 功能：_Base_manager：取得内部指针。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(mmi::mmi_error_t)#2}>::_M_get_pointer
 // address: 0x171af4

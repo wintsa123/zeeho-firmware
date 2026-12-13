@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_pickup_keep_syserr，不传入参数。
 // rea decompile_all
 // name: nl_pickup_keep_syserr
 // address: 0x107de0

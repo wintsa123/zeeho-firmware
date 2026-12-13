@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bottomMargin。
 // rea decompile_all
 // name: QTextFrameFormat::bottomMargin
 // address: 0x1ea410

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getPortDef、usleep 的调用。
 // rea decompile_all
 // name: doStateWaitforResources2Idle
 // address: 0x104d64

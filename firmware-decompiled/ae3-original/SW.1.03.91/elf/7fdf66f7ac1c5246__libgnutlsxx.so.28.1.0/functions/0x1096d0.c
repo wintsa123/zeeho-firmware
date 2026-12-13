@@ -1,3 +1,4 @@
+// 功能：session：设置 dh_prime_bits。
 // rea decompile_all
 // name: gnutls::session::set_dh_prime_bits
 // address: 0x1096d0

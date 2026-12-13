@@ -1,3 +1,4 @@
+// 功能：调用 X509_STORE_add_cert 并返回其结果。
 // rea decompile_all
 // name: X509_STORE_add_cert
 // address: 0x199850

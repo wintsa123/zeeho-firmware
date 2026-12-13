@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9FreeRefFrm、Vp9MallocRefFrm 的调用。
 // rea decompile_all
 // name: Vp9ReallocateFrame
 // address: 0x10d2d4

@@ -1,3 +1,4 @@
+// 功能：读取 QDistanceField 的宽度。
 // rea decompile_all
 // name: QDistanceField::width
 // address: 0x2ce0ac

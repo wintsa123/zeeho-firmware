@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _ITM_RU1、new__ 的调用。
 // rea decompile_all
 // name: _txnal_cow_string_C1_for_exceptions
 // address: 0x3d2088

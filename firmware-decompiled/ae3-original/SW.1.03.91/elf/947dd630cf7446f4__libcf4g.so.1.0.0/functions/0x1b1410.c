@@ -1,3 +1,4 @@
+// 功能：FourGRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::four_g::FourGRpcRequestHandler::handleRequest
 // address: 0x1b1410

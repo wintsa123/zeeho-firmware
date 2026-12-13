@@ -1,3 +1,4 @@
+// 功能：调用 memset 按字节填充内存。
 // rea decompile_all
 // name: BIO_ADDR_clear
 // address: 0x18ef5c

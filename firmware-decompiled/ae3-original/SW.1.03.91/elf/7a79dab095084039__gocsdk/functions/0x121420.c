@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 default_setting_get_bt_pcm_enable、gettimeofday 的调用。
 // rea decompile_all
 // name: FUN_00121420
 // address: 0x121420

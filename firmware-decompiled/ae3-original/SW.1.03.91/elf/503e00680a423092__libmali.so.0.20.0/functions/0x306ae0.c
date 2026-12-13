@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x230 处的字段。
 // rea decompile_all
 // name: egl_color_buffer_set_non_thread_safe
 // address: 0x306ae0

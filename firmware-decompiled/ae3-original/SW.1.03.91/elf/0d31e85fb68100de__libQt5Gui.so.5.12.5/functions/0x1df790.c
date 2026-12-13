@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glCreateShader。
 // rea decompile_all
 // name: QOpenGLFunctions::glCreateShader
 // address: 0x1df790

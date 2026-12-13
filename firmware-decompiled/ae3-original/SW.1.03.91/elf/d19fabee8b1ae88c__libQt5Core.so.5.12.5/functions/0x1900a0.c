@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sizeExtended，不传入参数。
 // rea decompile_all
 // name: QMetaType::sizeExtended
 // address: 0x1900a0

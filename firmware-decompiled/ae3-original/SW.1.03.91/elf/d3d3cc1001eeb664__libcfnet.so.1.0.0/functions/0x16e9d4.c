@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::net::NetRpcRequestHandler,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::net::NetRpcRequestHandler,mmi::net::NetRpcRequestHandler>
 // address: 0x16e9d4

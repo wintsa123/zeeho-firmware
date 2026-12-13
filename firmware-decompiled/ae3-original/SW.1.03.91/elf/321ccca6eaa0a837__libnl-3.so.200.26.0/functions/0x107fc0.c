@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_new_line，不传入参数。
 // rea decompile_all
 // name: nl_new_line
 // address: 0x107fc0

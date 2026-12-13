@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_GROUP_method_of、EC_METHOD_get_field_type 的调用。
 // rea decompile_all
 // name: EC_GROUP_get_pentanomial_basis
 // address: 0x1d8534

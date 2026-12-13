@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 default_setting_get_bt_pcm_enable。
 // rea decompile_all
 // name: <EXTERNAL>::default_setting_get_bt_pcm_enable
 // address: 0x119670

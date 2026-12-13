@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、clearerr 的调用。
 // rea decompile_all
 // name: echo_builtin
 // address: 0x465c28

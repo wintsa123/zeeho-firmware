@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::vector::emplace_back。
 // rea decompile_all
 // name: FUN_001181ac
 // address: 0x1181ac

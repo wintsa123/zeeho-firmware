@@ -1,3 +1,4 @@
+// 功能：设置 ScaleRatio。
 // rea decompile_all
 // name: setScaleRatio
 // address: 0x103354

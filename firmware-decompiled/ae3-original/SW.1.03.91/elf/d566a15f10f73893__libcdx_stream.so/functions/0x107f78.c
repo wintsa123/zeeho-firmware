@@ -1,3 +1,4 @@
+// 功能：清除 HttpHeader。
 // rea decompile_all
 // name: clearHttpHeader
 // address: 0x107f78

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_ptr、std::__cxx11::string::string 的调用。
 // rea decompile_all
 // name: FUN_001ff944
 // address: 0x1ff944

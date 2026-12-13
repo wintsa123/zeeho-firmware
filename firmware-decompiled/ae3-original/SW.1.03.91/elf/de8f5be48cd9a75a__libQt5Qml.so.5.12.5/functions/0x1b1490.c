@@ -1,3 +1,4 @@
+// 功能：将调用转交给 items。
 // rea decompile_all
 // name: QQmlDelegateModel::items
 // address: 0x1b1490

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flickableData，不传入参数。
 // rea decompile_all
 // name: QQuickFlickable::flickableData
 // address: 0x20e3a0

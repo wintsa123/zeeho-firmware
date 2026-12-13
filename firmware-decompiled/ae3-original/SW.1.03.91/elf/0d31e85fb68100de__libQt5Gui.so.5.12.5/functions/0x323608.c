@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 (*) [16])(*(long *)(this + 0x18) + 0x28) 的值。
 // rea decompile_all
 // name: QPaintEngine::systemRect
 // address: 0x323608

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scale，不传入参数。
 // rea decompile_all
 // name: QQuickPopup::scale
 // address: 0x18a330

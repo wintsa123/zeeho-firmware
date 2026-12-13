@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 List_new、Str_startsWith 的调用。
 // rea decompile_all
 // name: FUN_0040cc98
 // address: 0x40cc98

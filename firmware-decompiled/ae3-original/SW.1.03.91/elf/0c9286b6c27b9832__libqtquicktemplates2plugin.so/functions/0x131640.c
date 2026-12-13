@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSwitch::nextCheckState。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSwitch::nextCheckState
 // address: 0x131640

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QString::fromLatin1_helper 的调用。
 // rea decompile_all
 // name: QFSFileEngine::open
 // address: 0x276888

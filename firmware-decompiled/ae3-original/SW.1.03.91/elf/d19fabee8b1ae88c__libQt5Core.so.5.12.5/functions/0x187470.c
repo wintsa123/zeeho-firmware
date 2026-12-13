@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMark。
 // rea decompile_all
 // name: QChar::isMark
 // address: 0x187470

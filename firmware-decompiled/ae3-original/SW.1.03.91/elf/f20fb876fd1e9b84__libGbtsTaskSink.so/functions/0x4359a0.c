@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSetLocalNameReq 消息。
 // rea decompile_all
 // name: CsrBtCmSetLocalNameReqSer
 // address: 0x4359a0

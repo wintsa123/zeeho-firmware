@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmCancelPageOrDetach，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmCancelPageOrDetach
 // address: 0x2446d0

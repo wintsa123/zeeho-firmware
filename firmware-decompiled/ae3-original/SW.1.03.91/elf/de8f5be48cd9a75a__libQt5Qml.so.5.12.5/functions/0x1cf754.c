@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[0xa0] 的值。
 // rea decompile_all
 // name: QQmlJS::Lexer::followsClosingBrace
 // address: 0x1cf754

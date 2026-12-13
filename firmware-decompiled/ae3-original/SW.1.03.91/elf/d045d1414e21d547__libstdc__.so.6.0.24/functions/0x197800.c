@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_install_facet。
 // rea decompile_all
 // name: std::locale::_Impl::_M_install_facet
 // address: 0x197800

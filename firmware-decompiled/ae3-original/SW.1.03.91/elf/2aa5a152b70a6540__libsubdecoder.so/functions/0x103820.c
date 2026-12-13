@@ -1,3 +1,4 @@
+// 功能：调用 RGBA 并返回其结果。
 // rea decompile_all
 // name: RGBA
 // address: 0x103820

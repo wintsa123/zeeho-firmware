@@ -1,3 +1,4 @@
+// 功能：QQmlPlatform：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQmlPlatform::metaObject
 // address: 0x311008

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrBtScIgnoreMessage 的调用。
 // rea decompile_all
 // name: CsrBtScHandler
 // address: 0x3d3758

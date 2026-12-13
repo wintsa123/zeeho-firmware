@@ -1,3 +1,4 @@
+// 功能：QQmlComponentPrivate：加载 Url。
 // rea decompile_all
 // name: QQmlComponentPrivate::loadUrl
 // address: 0x2d0b58

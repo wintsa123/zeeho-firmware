@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlPropertyCache::determineMetaObjectSizes。
 // rea decompile_all
 // name: FUN_002f6f20
 // address: 0x2f6f20

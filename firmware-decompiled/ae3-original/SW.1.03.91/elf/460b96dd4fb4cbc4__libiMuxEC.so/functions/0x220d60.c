@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_NAME_init、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: OBJ_NAME_add
 // address: 0x220d60

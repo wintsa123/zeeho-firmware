@@ -1,3 +1,4 @@
+// 功能：析构 optional 对象。
 // rea decompile_all
 // name: std::optional<mmi::utils::HttpResponseBinary>::~optional
 // address: 0x18f7b0

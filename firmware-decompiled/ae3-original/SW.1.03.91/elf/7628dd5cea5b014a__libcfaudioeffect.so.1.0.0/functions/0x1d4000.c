@@ -1,3 +1,4 @@
+// 功能：vector：返回只读起始迭代器。
 // rea decompile_all
 // name: std::vector<unsigned_int,std::allocator<unsigned_int>>::cbegin
 // address: 0x1d4000

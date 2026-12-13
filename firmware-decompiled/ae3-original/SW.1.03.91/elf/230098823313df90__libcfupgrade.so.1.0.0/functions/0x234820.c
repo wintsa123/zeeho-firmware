@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::GetSystemUtcTimeMs 的调用。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::verifyTaskTimeRange
 // address: 0x234820

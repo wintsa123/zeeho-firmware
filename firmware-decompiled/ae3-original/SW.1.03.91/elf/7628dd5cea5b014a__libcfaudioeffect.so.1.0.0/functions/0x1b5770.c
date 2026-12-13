@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decodeAndPlay。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::decodeAndPlay
 // address: 0x1b5770

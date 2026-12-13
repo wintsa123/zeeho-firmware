@@ -1,3 +1,4 @@
+// 功能：CameraParameters：读取 Float。
 // rea decompile_all
 // name: android::CameraParameters::getFloat
 // address: 0x1389f4

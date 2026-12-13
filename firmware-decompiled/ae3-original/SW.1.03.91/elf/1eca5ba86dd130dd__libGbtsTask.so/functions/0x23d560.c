@@ -1,3 +1,4 @@
+// 功能：设置 answerType。
 // rea decompile_all
 // name: set_answerType
 // address: 0x23d560

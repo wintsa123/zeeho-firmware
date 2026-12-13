@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrAppTakeControlInd 消息。
 // rea decompile_all
 // name: CsrAppTakeControlIndSer
 // address: 0x51a5a4

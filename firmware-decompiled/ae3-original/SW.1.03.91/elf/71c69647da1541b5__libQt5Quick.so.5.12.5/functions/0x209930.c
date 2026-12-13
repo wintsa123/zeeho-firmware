@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transformChanged。
 // rea decompile_all
 // name: QQuickItemPrivate::transformChanged
 // address: 0x209930

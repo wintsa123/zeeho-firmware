@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 curl_version_info。
 // rea decompile_all
 // name: <EXTERNAL>::curl_version_info
 // address: 0x4029a0

@@ -1,3 +1,4 @@
+// 功能：构造 QThread 对象。
 // rea decompile_all
 // name: QThread::QThread
 // address: 0x189370

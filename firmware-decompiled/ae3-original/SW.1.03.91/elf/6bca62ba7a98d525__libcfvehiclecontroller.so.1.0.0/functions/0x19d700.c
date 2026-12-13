@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 SuspInfoNotification。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleSuspInfoNotification
 // address: 0x19d700

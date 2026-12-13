@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preserveAspectRatioCrop。
 // rea decompile_all
 // name: QQuickImageProviderOptions::preserveAspectRatioCrop
 // address: 0x211350

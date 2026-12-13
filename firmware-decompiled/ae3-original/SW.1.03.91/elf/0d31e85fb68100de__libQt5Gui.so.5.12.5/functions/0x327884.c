@@ -1,3 +1,4 @@
+// 功能：调用 QRasterPaintEngine::penChanged 处理状态变化。
 // rea decompile_all
 // name: QBlitterPaintEngine::penChanged
 // address: 0x327884

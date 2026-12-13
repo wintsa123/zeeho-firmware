@@ -1,3 +1,4 @@
+// 功能：QFileSelectorPrivate：更新 Selectors。
 // rea decompile_all
 // name: QFileSelectorPrivate::updateSelectors
 // address: 0x279410

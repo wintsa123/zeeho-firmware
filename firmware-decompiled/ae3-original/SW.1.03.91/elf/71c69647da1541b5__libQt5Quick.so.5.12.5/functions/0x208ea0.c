@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 remainder。
 // rea decompile_all
 // name: <EXTERNAL>::remainder
 // address: 0x208ea0

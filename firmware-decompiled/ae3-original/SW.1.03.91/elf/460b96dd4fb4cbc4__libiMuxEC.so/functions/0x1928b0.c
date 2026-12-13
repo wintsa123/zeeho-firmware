@@ -1,3 +1,4 @@
+// 功能：调用 BN_rand 并返回其结果。
 // rea decompile_all
 // name: BN_rand
 // address: 0x1928b0

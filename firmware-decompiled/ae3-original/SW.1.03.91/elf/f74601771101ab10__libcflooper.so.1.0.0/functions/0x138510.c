@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rbegin，不传入参数。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::Looper::Event,std::allocator<mmi::utils::Looper::Event>>::rbegin
 // address: 0x138510

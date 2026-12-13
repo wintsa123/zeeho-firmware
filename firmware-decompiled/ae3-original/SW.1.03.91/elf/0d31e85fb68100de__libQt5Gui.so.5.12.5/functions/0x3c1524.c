@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：设置 ItemRoleNames。
 // rea decompile_all
 // name: QStandardItemModel::setItemRoleNames
 // address: 0x3c1524

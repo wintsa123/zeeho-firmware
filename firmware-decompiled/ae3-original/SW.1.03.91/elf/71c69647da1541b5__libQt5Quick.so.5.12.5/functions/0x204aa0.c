@@ -1,3 +1,4 @@
+// 功能：将调用转交给 disconnectSignals，不传入参数。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::disconnectSignals
 // address: 0x204aa0

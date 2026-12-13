@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKAccessDevice 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAccessDevice::ECSDKAccessDevice
 // address: 0x136b10

@@ -1,3 +1,4 @@
+// 功能：OTAManager：读取 File。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::readFile
 // address: 0x1e5cb0

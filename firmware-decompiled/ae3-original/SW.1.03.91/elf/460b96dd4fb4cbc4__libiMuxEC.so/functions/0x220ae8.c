@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_mem_ctrl、sk_new_null 的调用。
 // rea decompile_all
 // name: OBJ_NAME_new_index
 // address: 0x220ae8

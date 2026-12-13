@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformSystemTrayIcon 对象。
 // rea decompile_all
 // name: QPlatformSystemTrayIcon::~QPlatformSystemTrayIcon
 // address: 0x22c484

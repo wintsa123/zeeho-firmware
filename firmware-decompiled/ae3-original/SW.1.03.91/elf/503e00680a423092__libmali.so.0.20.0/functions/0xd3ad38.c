@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NEON_shl 的调用。
 // rea decompile_all
 // name: FUN_00d3ad38
 // address: 0xd3ad38

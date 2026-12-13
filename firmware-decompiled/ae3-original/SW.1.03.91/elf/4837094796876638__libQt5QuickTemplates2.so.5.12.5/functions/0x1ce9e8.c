@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeView：设置 Interactive。
 // rea decompile_all
 // name: QQuickSwipeView::setInteractive
 // address: 0x1ce9e8

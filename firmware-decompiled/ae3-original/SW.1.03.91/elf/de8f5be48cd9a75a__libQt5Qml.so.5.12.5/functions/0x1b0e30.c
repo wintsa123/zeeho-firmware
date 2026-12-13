@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QtPrivate::QStringList_join。
 // rea decompile_all
 // name: <EXTERNAL>::QtPrivate::QStringList_join
 // address: 0x1b0e30

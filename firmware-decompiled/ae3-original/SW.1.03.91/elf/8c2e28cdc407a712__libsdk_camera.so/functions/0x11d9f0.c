@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AudioCapThread::stopCapture。
 // rea decompile_all
 // name: <EXTERNAL>::AudioCapThread::stopCapture
 // address: 0x11d9f0

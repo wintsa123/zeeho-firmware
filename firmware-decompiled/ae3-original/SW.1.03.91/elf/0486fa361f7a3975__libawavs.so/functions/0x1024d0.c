@@ -1,3 +1,4 @@
+// 功能：调用 AvsJudgeFieldValid 并返回其结果。
 // rea decompile_all
 // name: AvsJudgeFieldValid
 // address: 0x1024d0

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::__cxx11::string>>::destroy<std::__cxx11::string>
 // address: 0x23cba8

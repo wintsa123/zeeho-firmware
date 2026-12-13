@@ -1,3 +1,4 @@
+// 功能：析构 IAudioEffectManager 对象。
 // rea decompile_all
 // name: mmi::audio::IAudioEffectManager::~IAudioEffectManager
 // address: 0x1b9b60

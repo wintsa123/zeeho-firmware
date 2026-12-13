@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cJSON_Duplicate，不传入参数。
 // rea decompile_all
 // name: cJSON_Duplicate
 // address: 0x23f0a0

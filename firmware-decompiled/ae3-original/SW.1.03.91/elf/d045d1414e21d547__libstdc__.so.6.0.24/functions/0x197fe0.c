@@ -1,3 +1,4 @@
+// 功能：析构 bad_cast 对象。
 // rea decompile_all
 // name: std::bad_cast::~bad_cast
 // address: 0x197fe0

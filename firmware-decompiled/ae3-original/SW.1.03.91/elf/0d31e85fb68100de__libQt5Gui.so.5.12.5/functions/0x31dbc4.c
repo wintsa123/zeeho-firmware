@@ -1,3 +1,4 @@
+// 功能：析构 QPagedPaintDevicePrivate 对象。
 // rea decompile_all
 // name: QPagedPaintDevicePrivate::~QPagedPaintDevicePrivate
 // address: 0x31dbc4

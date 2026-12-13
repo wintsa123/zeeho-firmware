@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SDC_Dataread_Indication，不传入参数。
 // rea decompile_all
 // name: SDC_Dataread_Indication
 // address: 0x2350d0

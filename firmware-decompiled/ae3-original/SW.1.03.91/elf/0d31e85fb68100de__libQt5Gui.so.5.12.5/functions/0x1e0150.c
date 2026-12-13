@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleInterface 对象。
 // rea decompile_all
 // name: QAccessibleInterface::~QAccessibleInterface
 // address: 0x1e0150

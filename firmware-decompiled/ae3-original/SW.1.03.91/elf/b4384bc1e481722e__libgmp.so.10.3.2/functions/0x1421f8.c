@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_copyi、__gmpn_sbpi1_bdiv_qr 的调用。
 // rea decompile_all
 // name: __gmpn_bdiv_qr
 // address: 0x1421f8

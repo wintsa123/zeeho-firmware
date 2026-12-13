@@ -1,3 +1,4 @@
+// 功能：将 1 写入 DAT_004a2ba8。
 // rea decompile_all
 // name: Engine_stop
 // address: 0x433ab8

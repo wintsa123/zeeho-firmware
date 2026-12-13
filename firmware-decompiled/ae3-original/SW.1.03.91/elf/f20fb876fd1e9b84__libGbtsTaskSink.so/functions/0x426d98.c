@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtNotiTrackEndInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtNotiTrackEndIndSer
 // address: 0x426d98

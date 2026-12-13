@@ -1,3 +1,4 @@
+// 功能：UDSDevice：判断是否为 NegativeResponse。
 // rea decompile_all
 // name: UDSDevice::isNegativeResponse
 // address: 0x2bf338

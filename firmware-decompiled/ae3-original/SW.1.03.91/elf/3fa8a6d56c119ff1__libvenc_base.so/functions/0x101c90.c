@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_calloc、__EncAdapterMemPalloc 的调用。
 // rea decompile_all
 // name: AllocateInputBuffer
 // address: 0x101c90

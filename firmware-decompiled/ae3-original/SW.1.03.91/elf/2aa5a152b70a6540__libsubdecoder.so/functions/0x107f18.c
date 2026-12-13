@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_next_bits、run_len_decode_process 的调用。
 // rea decompile_all
 // name: run_length_decode
 // address: 0x107f18

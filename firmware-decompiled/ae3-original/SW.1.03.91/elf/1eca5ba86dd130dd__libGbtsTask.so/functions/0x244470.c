@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDataReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDataReq_struct
 // address: 0x244470

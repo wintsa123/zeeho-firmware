@@ -1,3 +1,4 @@
+// 功能：析构 parser 对象。
 // rea decompile_all
 // name: nlohmann::detail::parser<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::~parser
 // address: 0x2d6420

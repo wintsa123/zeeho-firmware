@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_pkcs12_generate_mac2。
 // rea decompile_all
 // name: gnutls_pkcs12_generate_mac
 // address: 0x1993e4

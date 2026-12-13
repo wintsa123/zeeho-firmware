@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QImage::hasAlphaChannel。
 // rea decompile_all
 // name: QRasterPlatformPixmap::hasAlphaChannel
 // address: 0x25605c

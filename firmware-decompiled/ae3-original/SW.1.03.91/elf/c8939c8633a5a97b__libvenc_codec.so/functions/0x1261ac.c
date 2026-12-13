@@ -1,3 +1,4 @@
+// 功能：初始化 mb_all_info。
 // rea decompile_all
 // name: init_mb_all_info
 // address: 0x1261ac

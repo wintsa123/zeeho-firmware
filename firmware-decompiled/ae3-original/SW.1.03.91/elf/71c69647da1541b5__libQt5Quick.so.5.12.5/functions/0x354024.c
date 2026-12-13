@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 Highlight。
 // rea decompile_all
 // name: QQuickItemView::setHighlight
 // address: 0x354024

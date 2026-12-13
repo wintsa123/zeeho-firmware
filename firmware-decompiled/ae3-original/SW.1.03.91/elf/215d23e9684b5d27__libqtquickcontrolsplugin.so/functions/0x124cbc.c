@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(param_1 + 0x20) + 0x40) & 1 的值。
 // rea decompile_all
 // name: FUN_00124cbc
 // address: 0x124cbc

@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 JpegThumbnailSize。
 // rea decompile_all
 // name: android::CallbackNotifier::setJpegThumbnailSize
 // address: 0x11f9a0

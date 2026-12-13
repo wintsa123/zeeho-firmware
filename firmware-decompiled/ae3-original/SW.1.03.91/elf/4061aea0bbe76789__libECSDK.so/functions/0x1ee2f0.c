@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scan。
 // rea decompile_all
 // name: nlohmann::detail::lexer<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::scan
 // address: 0x1ee2f0

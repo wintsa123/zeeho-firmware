@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fopen64。
 // rea decompile_all
 // name: FUN_004860d0
 // address: 0x4860d0

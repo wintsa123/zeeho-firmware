@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvOpenRes 消息。
 // rea decompile_all
 // name: CsrBtAvOpenResSer
 // address: 0x42e398

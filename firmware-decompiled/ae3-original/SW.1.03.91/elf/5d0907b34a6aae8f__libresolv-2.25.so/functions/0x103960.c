@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ns_put32。
 // rea decompile_all
 // name: __putlong
 // address: 0x103960

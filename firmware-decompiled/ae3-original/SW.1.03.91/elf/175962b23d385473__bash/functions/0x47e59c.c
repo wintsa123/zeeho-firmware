@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x100。
 // rea decompile_all
 // name: u32tochar
 // address: 0x47e59c

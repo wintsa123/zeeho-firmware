@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQuickOpenGLShaderEffectCommon::~QQuickOpenGLShaderEffectCommon。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickOpenGLShaderEffectCommon::~QQuickOpenGLShaderEffectCommon
 // address: 0x11d900

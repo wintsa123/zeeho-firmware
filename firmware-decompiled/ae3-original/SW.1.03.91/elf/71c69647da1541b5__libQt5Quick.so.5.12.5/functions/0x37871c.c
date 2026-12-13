@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffectSource 的 formatChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffectSource::formatChanged
 // address: 0x37871c

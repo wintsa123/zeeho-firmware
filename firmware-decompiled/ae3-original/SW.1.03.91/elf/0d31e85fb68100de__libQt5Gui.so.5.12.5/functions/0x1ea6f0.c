@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shaderType。
 // rea decompile_all
 // name: QShaderFormat::shaderType
 // address: 0x1ea6f0

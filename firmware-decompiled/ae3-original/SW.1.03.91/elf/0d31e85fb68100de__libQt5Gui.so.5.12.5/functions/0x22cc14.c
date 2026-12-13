@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metric。
 // rea decompile_all
 // name: QPaintDeviceWindow::metric
 // address: 0x22cc14

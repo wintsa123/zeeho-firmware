@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nextNode。
 // rea decompile_all
 // name: QMapNodeBase::nextNode
 // address: 0x18e6a0

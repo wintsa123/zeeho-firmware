@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPathView::currentIndexChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0036f48c
 // address: 0x36f48c

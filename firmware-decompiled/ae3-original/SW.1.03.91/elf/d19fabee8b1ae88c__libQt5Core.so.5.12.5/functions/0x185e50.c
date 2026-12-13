@@ -1,3 +1,4 @@
+// 功能：将调用转交给 close。
 // rea decompile_all
 // name: QFSFileEngine::close
 // address: 0x185e50

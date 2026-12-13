@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 RightPadding。
 // rea decompile_all
 // name: QQuickPopup::resetRightPadding
 // address: 0x1b8e2c

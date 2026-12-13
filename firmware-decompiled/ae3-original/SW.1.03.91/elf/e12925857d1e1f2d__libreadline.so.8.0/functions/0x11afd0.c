@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_get_mb_cur_max、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: rl_vi_change_case
 // address: 0x11afd0

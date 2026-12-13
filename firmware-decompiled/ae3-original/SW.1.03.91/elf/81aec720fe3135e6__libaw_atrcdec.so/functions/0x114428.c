@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioATRCff_fft_permute
 // address: 0x114428

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_attr_isgroup，不传入参数。
 // rea decompile_all
 // name: att_attr_isgroup
 // address: 0x245fb0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“waitDownloadStopped: cancel in-flight download”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::waitDownloadStopped
 // address: 0x27e054

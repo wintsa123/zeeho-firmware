@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、CarbitECSDK::PXCService::getSendBuf 的调用。
 // rea decompile_all
 // name: FUN_0023386c
 // address: 0x23386c

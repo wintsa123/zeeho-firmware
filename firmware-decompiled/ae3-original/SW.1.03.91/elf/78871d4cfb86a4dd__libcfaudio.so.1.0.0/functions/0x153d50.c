@@ -1,3 +1,4 @@
+// 功能：AudioManager：设置 音量。
 // rea decompile_all
 // name: mmi::audio::AudioManager::setVolume
 // address: 0x153d50

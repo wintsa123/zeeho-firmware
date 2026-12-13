@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_cache_mngt_require_safe、nl_new_line 的调用。
 // rea decompile_all
 // name: FUN_0010bda0
 // address: 0x10bda0

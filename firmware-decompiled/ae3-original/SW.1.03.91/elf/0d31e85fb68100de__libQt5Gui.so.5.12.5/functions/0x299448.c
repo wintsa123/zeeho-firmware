@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextTableCellFormat::QTextTableCellFormat 的调用。
 // rea decompile_all
 // name: QTextFormat::toTableCellFormat
 // address: 0x299448

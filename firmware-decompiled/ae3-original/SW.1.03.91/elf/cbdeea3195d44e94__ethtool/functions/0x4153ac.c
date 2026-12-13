@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs、fputc 的调用。
 // rea decompile_all
 // name: FUN_004153ac
 // address: 0x4153ac

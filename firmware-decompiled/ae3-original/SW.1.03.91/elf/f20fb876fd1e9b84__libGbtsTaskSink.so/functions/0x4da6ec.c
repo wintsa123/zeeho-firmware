@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、sm_aes_recreate_ltk_from_div 的调用。
 // rea decompile_all
 // name: sm_key_request_rsp
 // address: 0x4da6ec

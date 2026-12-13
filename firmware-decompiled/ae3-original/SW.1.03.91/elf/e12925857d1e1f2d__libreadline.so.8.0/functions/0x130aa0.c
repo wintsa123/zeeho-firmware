@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_backward_char，不传入参数。
 // rea decompile_all
 // name: rl_backward
 // address: 0x130aa0

@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00718f60。
 // rea decompile_all
 // name: CsrMsgConvGet
 // address: 0x52d89c

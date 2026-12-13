@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 svcerr_systemerr。
 // rea decompile_all
 // name: <EXTERNAL>::svcerr_systemerr
 // address: 0x104040

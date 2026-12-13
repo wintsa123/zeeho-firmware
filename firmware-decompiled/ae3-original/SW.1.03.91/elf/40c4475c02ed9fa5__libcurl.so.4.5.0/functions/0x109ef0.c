@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_get_subject_name。
 // rea decompile_all
 // name: <EXTERNAL>::X509_get_subject_name
 // address: 0x109ef0

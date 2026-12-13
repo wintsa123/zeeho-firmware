@@ -1,3 +1,4 @@
+// 功能：发出 BTMusicPage 的 progressChanged 信号。
 // rea decompile_all
 // name: BTMusicPage::progressChanged
 // address: 0x6d0cb8

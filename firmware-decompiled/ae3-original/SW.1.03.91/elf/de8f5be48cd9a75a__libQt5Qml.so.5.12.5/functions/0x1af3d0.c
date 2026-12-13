@@ -1,3 +1,4 @@
+// 功能：QQmlTimer：设置 Interval。
 // rea decompile_all
 // name: QQmlTimer::setInterval
 // address: 0x1af3d0

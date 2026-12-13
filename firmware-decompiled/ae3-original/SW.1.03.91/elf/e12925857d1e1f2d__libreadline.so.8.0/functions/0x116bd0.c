@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_resize_terminal，不传入参数。
 // rea decompile_all
 // name: rl_resize_terminal
 // address: 0x116bd0

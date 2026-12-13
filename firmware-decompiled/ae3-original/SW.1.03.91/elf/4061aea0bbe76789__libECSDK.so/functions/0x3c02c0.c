@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new__、_M_transform 的调用。
 // rea decompile_all
 // name: std::collate<wchar_t>::do_transform
 // address: 0x3c02c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_fillGradientChanged。
 // rea decompile_all
 // name: QQuickShapePathPrivate::_q_fillGradientChanged
 // address: 0x111690

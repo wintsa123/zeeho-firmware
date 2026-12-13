@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、skb_copy 的调用。
 // rea decompile_all
 // name: ieee80211_special_check_package
 // address: 0x14aa80

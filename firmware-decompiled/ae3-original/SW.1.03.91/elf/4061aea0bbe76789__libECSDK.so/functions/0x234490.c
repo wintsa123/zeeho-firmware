@@ -1,3 +1,4 @@
+// 功能：DeviceManager：添加 IosDevice。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::addIosDevice
 // address: 0x234490

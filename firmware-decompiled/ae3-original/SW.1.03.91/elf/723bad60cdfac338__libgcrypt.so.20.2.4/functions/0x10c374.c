@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00167f3c、FUN_0016837c。
 // rea decompile_all
 // name: gcry_mpi_neg
 // address: 0x10c374

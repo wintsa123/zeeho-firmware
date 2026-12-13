@@ -1,3 +1,4 @@
+// 功能：QOpenGLVersionProfile：判断是否为 LegacyVersion。
 // rea decompile_all
 // name: QOpenGLVersionProfile::isLegacyVersion
 // address: 0x231908

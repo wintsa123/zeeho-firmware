@@ -1,3 +1,4 @@
+// 功能：QQuickPointerHandler：设置 Active。
 // rea decompile_all
 // name: QQuickPointerHandler::setActive
 // address: 0x3aef44

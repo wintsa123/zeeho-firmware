@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_msec_cost_sp，不传入参数。
 // rea decompile_all
 // name: _nc_msec_cost_sp
 // address: 0x113e80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getDevicePlist，不传入参数。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::getDevicePlist
 // address: 0x195b60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 utf8nvalid。
 // rea decompile_all
 // name: utf8valid
 // address: 0x276878

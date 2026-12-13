@@ -1,3 +1,4 @@
+// 功能：读取 apacket。
 // rea decompile_all
 // name: get_apacket
 // address: 0x2c08a0

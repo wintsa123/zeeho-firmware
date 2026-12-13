@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_gatt_register_unused，不传入参数。
 // rea decompile_all
 // name: get_gatt_register_unused
 // address: 0x23e430

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QGridLayoutEngine::rowSizeHint。
 // rea decompile_all
 // name: FUN_003853d0
 // address: 0x3853d0

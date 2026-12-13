@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioSIPRrm_unpack32、AudioSIPRrm_unpack16 的调用。
 // rea decompile_all
 // name: AudioSIPRrm_unpack_array
 // address: 0x105910

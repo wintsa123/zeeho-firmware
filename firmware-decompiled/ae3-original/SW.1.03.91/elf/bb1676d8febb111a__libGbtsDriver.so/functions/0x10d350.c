@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strncmp，用于在给定长度内比较字符串。
 // rea decompile_all
 // name: <EXTERNAL>::strncmp
 // address: 0x10d350

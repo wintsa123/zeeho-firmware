@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_sha1、ASN1_item_digest 的调用。
 // rea decompile_all
 // name: X509_digest
 // address: 0x27e840

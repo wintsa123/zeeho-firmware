@@ -1,3 +1,4 @@
+// 功能：QImageWriter：设置 格式。
 // rea decompile_all
 // name: QImageWriter::setFormat
 // address: 0x2494c8

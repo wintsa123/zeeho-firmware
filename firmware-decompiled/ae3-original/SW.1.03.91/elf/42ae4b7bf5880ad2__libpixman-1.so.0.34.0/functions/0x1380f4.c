@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_image_create_bits、pixman_image_set_component_alpha 的调用。
 // rea decompile_all
 // name: pixman_composite_glyphs
 // address: 0x1380f4

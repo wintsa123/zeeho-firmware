@@ -1,3 +1,4 @@
+// 功能：QRawFont：加载 FromFile。
 // rea decompile_all
 // name: QRawFont::loadFromFile
 // address: 0x1ec9c0

@@ -1,3 +1,4 @@
+// 功能：析构 QString 对象。
 // rea decompile_all
 // name: QString::~QString
 // address: 0x5b7488

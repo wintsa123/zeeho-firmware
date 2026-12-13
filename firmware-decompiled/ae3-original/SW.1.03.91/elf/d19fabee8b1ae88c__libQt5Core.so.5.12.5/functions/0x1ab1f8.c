@@ -1,3 +1,4 @@
+// 功能：QFutureInterfaceBase：设置 ProgressRange。
 // rea decompile_all
 // name: QFutureInterfaceBase::setProgressRange
 // address: 0x1ab1f8

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPointerHandler 的 targetChanged 信号。
 // rea decompile_all
 // name: QQuickPointerHandler::targetChanged
 // address: 0x3bdb80

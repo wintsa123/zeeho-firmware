@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_card_next、snd_determine_driver 的调用。
 // rea decompile_all
 // name: snd_config_hook_load_for_all_cards
 // address: 0x13ce2c

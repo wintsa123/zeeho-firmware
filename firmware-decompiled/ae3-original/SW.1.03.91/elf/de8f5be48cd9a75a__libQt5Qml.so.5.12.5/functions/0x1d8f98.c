@@ -1,3 +1,4 @@
+// 功能：JSUnitGenerator：注册 GlobalGetterLookup。
 // rea decompile_all
 // name: QV4::Compiler::JSUnitGenerator::registerGlobalGetterLookup
 // address: 0x1d8f98

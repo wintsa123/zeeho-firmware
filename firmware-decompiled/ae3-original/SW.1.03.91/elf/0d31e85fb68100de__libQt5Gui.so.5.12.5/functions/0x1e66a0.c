@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alphaF。
 // rea decompile_all
 // name: QColor::alphaF
 // address: 0x1e66a0

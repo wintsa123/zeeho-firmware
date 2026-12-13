@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnchors 的 bottomMarginChanged 信号。
 // rea decompile_all
 // name: QQuickAnchors::bottomMarginChanged
 // address: 0x2ab614

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lookupClassInit，不传入参数。
 // rea decompile_all
 // name: lookupClassInit
 // address: 0x115d90

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 malloc，用于分配堆内存。
 // rea decompile_all
 // name: <EXTERNAL>::malloc
 // address: 0x1039c0

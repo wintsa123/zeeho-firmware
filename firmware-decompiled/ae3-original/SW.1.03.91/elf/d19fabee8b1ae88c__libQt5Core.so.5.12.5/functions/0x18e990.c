@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_testcancel。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_testcancel
 // address: 0x18e990

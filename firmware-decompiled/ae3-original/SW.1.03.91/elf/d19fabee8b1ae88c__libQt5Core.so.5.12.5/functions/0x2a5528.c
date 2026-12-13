@@ -1,3 +1,4 @@
+// 功能：QItemSelectionModel：判断是否为 ColumnSelected。
 // rea decompile_all
 // name: QItemSelectionModel::isColumnSelected
 // address: 0x2a5528

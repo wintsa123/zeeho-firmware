@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCml2caModeChangeReq_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: CsrBtAvStreamDataReqHandler
 // address: 0x396028

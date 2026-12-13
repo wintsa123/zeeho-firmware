@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 png_write_end。
 // rea decompile_all
 // name: FUN_0011e644
 // address: 0x11e644

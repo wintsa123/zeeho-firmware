@@ -1,3 +1,4 @@
+// 功能：CameraHardware：设置 Parameters。
 // rea decompile_all
 // name: android::CameraHardware::setParameters
 // address: 0x13e7a4

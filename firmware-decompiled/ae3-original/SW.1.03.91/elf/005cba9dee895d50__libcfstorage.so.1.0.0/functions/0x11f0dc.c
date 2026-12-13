@@ -1,3 +1,4 @@
+// 功能：MmiStorage：读取 Bytes。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::getBytes
 // address: 0x11f0dc

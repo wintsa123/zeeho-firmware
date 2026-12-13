@@ -1,3 +1,4 @@
+// 功能：析构 QQmlBoundSignalExpressionPointer 对象。
 // rea decompile_all
 // name: QQmlBoundSignalExpressionPointer::~QQmlBoundSignalExpressionPointer
 // address: 0x1ade90

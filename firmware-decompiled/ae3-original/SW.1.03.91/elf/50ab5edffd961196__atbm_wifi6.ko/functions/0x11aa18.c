@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、printk 的调用。
 // rea decompile_all
 // name: ieee80211_start_ap_changechannel_work
 // address: 0x11aa18

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 DAT_00417918 分派处理分支。
 // rea decompile_all
 // name: FUN_00402aac
 // address: 0x402aac

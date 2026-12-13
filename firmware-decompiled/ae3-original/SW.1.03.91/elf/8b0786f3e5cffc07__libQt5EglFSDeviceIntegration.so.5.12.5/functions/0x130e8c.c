@@ -1,3 +1,4 @@
+// 功能：QEglFSContext：创建 TemporaryOffscreenSurface。
 // rea decompile_all
 // name: QEglFSContext::createTemporaryOffscreenSurface
 // address: 0x130e8c

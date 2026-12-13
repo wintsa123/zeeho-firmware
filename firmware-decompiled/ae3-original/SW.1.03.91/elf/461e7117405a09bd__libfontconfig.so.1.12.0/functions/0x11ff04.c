@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcStrFree 的调用。
 // rea decompile_all
 // name: FUN_0011ff04
 // address: 0x11ff04

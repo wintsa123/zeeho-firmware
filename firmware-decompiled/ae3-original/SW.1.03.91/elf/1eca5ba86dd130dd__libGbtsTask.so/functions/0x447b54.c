@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_HCI_READ_INQUIRYSCAN_ACTIVITY_CFM_T 消息。
 // rea decompile_all
 // name: DM_HCI_READ_INQUIRYSCAN_ACTIVITY_CFM_TSer
 // address: 0x447b54

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SwitchBandwidth、SetMediaInfo 的调用。
 // rea decompile_all
 // name: CallbackProcess
 // address: 0x174954

@@ -1,3 +1,4 @@
+// 功能：析构 moneypunct_byname 对象。
 // rea decompile_all
 // name: std::__cxx11::moneypunct_byname<char,true>::~moneypunct_byname
 // address: 0x1f97b4

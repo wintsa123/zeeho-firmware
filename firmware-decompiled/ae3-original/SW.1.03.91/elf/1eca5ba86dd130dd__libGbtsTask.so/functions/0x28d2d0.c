@@ -1,3 +1,4 @@
+// 功能：处理 HidhDataInd。
 // rea decompile_all
 // name: handleHidhDataInd
 // address: 0x28d2d0

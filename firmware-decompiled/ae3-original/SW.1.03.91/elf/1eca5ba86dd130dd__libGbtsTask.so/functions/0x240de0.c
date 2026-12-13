@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SDS_create_de_header，不传入参数。
 // rea decompile_all
 // name: SDS_create_de_header
 // address: 0x240de0

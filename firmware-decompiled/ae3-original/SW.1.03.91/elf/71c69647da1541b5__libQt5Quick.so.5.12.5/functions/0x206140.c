@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：更新 FocusItemTransform。
 // rea decompile_all
 // name: QQuickWindowPrivate::updateFocusItemTransform
 // address: 0x206140

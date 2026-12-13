@@ -1,3 +1,4 @@
+// 功能：将调用转交给 status。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::status
 // address: 0x212cb0

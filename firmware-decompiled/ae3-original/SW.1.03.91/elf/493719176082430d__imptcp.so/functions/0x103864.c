@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、pthread_cond_broadcast 的调用。
 // rea decompile_all
 // name: FUN_00103864
 // address: 0x103864

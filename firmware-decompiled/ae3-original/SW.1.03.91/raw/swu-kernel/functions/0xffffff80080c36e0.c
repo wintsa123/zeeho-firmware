@@ -1,3 +1,4 @@
+// 功能：功能未能确认；间接跳转在伪代码中表示为通过 DAT_ffffff80089d8b00 的调用。
 // rea decompile_all
 // name: FUN_ffffff80080c36e0
 // address: 0xffffff80080c36e0

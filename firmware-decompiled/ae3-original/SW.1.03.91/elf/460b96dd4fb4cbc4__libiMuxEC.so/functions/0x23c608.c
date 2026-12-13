@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_vprintf 的调用。
 // rea decompile_all
 // name: BIO_printf
 // address: 0x23c608

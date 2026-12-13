@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getresgid。
 // rea decompile_all
 // name: <EXTERNAL>::getresgid
 // address: 0x4070a0

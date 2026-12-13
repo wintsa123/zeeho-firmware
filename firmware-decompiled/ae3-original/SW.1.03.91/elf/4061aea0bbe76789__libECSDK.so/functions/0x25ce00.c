@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::Value::Value、Base64::Base64 的调用。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::getXDevice[abi:cxx11]
 // address: 0x25ce00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::error_code::category、std::error_code::assign 的调用。
 // rea decompile_all
 // name: asio::error::clear
 // address: 0x2052f8

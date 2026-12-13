@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 EnableOrDisableUploadGPSInfo。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleEnableOrDisableUploadGPSInfo
 // address: 0x222638

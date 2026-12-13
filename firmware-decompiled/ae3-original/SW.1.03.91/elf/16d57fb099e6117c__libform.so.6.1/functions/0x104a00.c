@@ -1,3 +1,4 @@
+// 功能：设置 field_userptr。
 // rea decompile_all
 // name: set_field_userptr
 // address: 0x104a00

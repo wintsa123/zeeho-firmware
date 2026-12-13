@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_data、rtnl_ematch_tree_free 的调用。
 // rea decompile_all
 // name: rtnl_basic_set_ematch
 // address: 0x120328

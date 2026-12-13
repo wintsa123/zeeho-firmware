@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmPrivateSwitchRoleReq 消息。
 // rea decompile_all
 // name: CsrBtCmPrivateSwitchRoleReqSer
 // address: 0x433c84

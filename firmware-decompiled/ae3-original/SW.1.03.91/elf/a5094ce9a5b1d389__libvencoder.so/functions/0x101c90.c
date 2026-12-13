@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EncIspFunction。
 // rea decompile_all
 // name: <EXTERNAL>::EncIspFunction
 // address: 0x101c90

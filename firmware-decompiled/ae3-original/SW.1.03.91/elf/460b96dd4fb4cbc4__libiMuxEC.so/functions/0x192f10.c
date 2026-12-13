@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_add1_attrib_digest 并返回其结果。
 // rea decompile_all
 // name: PKCS7_add1_attrib_digest
 // address: 0x192f10

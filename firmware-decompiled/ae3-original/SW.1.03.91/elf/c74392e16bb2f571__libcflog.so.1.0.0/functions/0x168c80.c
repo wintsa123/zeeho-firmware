@@ -1,3 +1,4 @@
+// 功能：构造 thread 对象。
 // rea decompile_all
 // name: std::thread::thread<void(mmi::log::FourGMonitor::*)(),mmi::log::FourGMonitor*>
 // address: 0x168c80

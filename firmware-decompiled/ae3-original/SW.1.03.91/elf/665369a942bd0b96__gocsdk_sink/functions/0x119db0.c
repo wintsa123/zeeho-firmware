@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 addr_to_str。
 // rea decompile_all
 // name: <EXTERNAL>::addr_to_str
 // address: 0x119db0

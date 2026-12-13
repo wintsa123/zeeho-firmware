@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isConnected_helper。
 // rea decompile_all
 // name: QMetaObject::Connection::isConnected_helper
 // address: 0x18e450

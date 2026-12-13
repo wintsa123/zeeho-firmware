@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mirroredChar。
 // rea decompile_all
 // name: QChar::mirroredChar
 // address: 0x18cf30

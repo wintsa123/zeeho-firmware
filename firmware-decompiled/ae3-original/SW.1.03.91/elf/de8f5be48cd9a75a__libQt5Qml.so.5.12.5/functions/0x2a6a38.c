@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::MemoryManager::allocObjectWithMemberData 的调用。
 // rea decompile_all
 // name: FUN_002a6a38
 // address: 0x2a6a38

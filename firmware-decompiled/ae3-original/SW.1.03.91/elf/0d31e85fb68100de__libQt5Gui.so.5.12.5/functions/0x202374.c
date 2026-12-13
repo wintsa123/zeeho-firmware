@@ -1,3 +1,4 @@
+// 功能：QPlatformWindow：判断是否为 AlertState。
 // rea decompile_all
 // name: QPlatformWindow::isAlertState
 // address: 0x202374

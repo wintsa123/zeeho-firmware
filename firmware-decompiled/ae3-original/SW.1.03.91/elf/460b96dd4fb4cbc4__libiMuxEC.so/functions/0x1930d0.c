@@ -1,3 +1,4 @@
+// 功能：imuxUsbDevice：发送 packet。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::send_packet
 // address: 0x1930d0

@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 StartDocument。
 // rea decompile_all
 // name: QXmlStreamWriter::writeStartDocument
 // address: 0x32211c

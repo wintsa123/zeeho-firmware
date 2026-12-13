@@ -1,3 +1,4 @@
+// 功能：调用 fileno 并返回其结果。
 // rea decompile_all
 // name: std::__basic_file<char>::fd
 // address: 0x353ba8

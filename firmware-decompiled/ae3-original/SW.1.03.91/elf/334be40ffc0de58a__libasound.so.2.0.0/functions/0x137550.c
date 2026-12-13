@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_mixer_attach_hctl，不传入参数。
 // rea decompile_all
 // name: snd_mixer_attach_hctl
 // address: 0x137550

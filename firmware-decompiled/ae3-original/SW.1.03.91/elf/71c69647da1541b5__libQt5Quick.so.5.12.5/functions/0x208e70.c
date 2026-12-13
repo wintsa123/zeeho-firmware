@@ -1,3 +1,4 @@
+// 功能：将调用转交给 smoothChanged。
 // rea decompile_all
 // name: QQuickItem::smoothChanged
 // address: 0x208e70

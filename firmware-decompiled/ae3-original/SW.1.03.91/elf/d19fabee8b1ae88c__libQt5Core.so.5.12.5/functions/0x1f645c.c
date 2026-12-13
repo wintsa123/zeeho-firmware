@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 lVar2 + iVar6。
 // rea decompile_all
 // name: QRingBuffer::reserve
 // address: 0x1f645c

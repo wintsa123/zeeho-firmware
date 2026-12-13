@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vector、appendString 的调用。
 // rea decompile_all
 // name: mmi::weather::WeatherInfoSerializer::serialize
 // address: 0x1b129c

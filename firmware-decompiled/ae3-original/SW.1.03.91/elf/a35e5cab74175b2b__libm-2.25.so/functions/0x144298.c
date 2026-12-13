@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、__logf_finite 的调用。
 // rea decompile_all
 // name: __y0f_finite
 // address: 0x144298

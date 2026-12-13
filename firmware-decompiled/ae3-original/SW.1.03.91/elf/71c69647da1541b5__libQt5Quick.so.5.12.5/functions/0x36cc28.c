@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0036cb14。
 // rea decompile_all
 // name: QQuickPathView::ticked
 // address: 0x36cc28

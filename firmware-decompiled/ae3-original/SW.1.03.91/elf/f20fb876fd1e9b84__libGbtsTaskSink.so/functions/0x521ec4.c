@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrFsalDirMakeReq 消息。
 // rea decompile_all
 // name: CsrFsalDirMakeReqDes
 // address: 0x521ec4

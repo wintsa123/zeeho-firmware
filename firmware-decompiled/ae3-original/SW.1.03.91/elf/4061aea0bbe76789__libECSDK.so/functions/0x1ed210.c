@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_aoa_interface。
 // rea decompile_all
 // name: is_aoa_interface
 // address: 0x1ed210

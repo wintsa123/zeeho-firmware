@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_lib_error_set_local，不传入参数。
 // rea decompile_all
 // name: snd_lib_error_set_local
 // address: 0x134f80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_x509_crq_set_subject_alt_othername。
 // rea decompile_all
 // name: FUN_001b8e60
 // address: 0x1b8e60

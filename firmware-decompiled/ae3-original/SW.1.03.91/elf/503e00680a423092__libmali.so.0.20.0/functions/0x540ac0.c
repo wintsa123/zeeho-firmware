@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs、fflush 的调用。
 // rea decompile_all
 // name: FUN_00540ac0
 // address: 0x540ac0

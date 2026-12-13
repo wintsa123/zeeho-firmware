@@ -1,3 +1,4 @@
+// 功能：QQuickTumblerPrivate：设置 PendingCurrentIndex。
 // rea decompile_all
 // name: QQuickTumblerPrivate::setPendingCurrentIndex
 // address: 0x186920

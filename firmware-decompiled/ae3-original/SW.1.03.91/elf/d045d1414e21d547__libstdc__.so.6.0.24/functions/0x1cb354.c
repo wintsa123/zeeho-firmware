@@ -1,3 +1,4 @@
+// 功能：刷新流缓冲区 并返回调用结果。
 // rea decompile_all
 // name: std::__basic_file<char>::sync
 // address: 0x1cb354

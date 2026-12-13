@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAppleDevice。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::isAppleDevice
 // address: 0x1ea320

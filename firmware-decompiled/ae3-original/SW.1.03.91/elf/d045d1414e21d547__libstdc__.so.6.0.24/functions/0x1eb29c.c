@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wstring::wstring、wstreambuf::pptr 的调用。
 // rea decompile_all
 // name: std::wstringbuf::str
 // address: 0x1eb29c

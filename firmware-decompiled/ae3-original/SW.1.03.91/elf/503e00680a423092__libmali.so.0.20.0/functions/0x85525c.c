@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strtol。
 // rea decompile_all
 // name: FUN_0085525c
 // address: 0x85525c

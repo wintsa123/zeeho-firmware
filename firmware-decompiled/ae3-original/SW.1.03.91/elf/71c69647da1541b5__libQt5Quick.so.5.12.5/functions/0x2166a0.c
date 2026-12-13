@@ -1,3 +1,4 @@
+// 功能：构造 QQuickPropertyAnimation 对象。
 // rea decompile_all
 // name: QQuickPropertyAnimation::QQuickPropertyAnimation
 // address: 0x2166a0

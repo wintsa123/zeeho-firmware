@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nlmsg_hdr，不传入参数。
 // rea decompile_all
 // name: nlmsg_hdr
 // address: 0x107ce0

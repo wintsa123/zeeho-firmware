@@ -1,3 +1,4 @@
+// 功能：构造 UpgradeRpcRequestHandler 对象。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeRpcRequestHandler::UpgradeRpcRequestHandler
 // address: 0x2288c0

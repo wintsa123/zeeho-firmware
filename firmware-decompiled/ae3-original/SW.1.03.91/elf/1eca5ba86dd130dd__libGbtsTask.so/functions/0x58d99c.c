@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtUtilBllGetNofEntriesEx 的调用。
 // rea decompile_all
 // name: FUN_0058d99c
 // address: 0x58d99c

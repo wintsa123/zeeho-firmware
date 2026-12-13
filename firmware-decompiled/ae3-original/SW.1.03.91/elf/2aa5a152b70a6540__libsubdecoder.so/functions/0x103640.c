@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sub_ssa_ass_parse_style_info 的调用。
 // rea decompile_all
 // name: sub_ssa_ass_parse_style_info
 // address: 0x103640

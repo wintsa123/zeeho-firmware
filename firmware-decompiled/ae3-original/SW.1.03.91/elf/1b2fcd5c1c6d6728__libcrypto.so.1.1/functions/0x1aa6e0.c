@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001aa4e8 并返回其结果。
 // rea decompile_all
 // name: BN_rand_range
 // address: 0x1aa6e0

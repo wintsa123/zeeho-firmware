@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 svcudp_bufcreate。
 // rea decompile_all
 // name: <EXTERNAL>::svcudp_bufcreate
 // address: 0x103d50

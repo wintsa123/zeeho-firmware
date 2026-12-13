@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_erase_aux 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<Json::Value::CZString,std::pair<Json::Value::CZString_const,Json::Value>,std::_Select1st<std::pair<Json::Value::CZString_const,Json::Value>>,std::less<Json::Value::CZString>,std::allocator<std::pair<Json::Value::CZString_const,Json::Value>>>::erase[abi:cxx11]
 // address: 0x11cc4c

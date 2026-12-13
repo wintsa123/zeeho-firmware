@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ECPARAMETERS_new，不传入参数。
 // rea decompile_all
 // name: ECPARAMETERS_new
 // address: 0x198ae0

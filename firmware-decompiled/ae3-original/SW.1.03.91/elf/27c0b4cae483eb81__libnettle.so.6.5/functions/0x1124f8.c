@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_openssl_des_ncbc_encrypt，不传入参数。
 // rea decompile_all
 // name: nettle_openssl_des_cbc_encrypt
 // address: 0x1124f8

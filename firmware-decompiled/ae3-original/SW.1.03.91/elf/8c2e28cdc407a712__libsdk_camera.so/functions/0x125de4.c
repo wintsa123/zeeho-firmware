@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：启动 DeliveringFrames。
 // rea decompile_all
 // name: android::V4L2CameraDevice::startDeliveringFrames
 // address: 0x125de4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unhex。
 // rea decompile_all
 // name: unhex
 // address: 0x1e75f0

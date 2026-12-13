@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::parentItem。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::parentItem
 // address: 0x118f10

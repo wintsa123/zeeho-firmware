@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 bpf_dump。
 // rea decompile_all
 // name: <EXTERNAL>::bpf_dump
 // address: 0x402ba0

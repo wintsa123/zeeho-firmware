@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_variable_noref、find_variable 的调用。
 // rea decompile_all
 // name: make_local_variable
 // address: 0x432ff0

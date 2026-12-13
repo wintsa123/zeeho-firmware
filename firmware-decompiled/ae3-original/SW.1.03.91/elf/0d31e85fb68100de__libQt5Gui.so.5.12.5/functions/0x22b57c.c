@@ -1,3 +1,4 @@
+// 功能：QColorDialogOptions：设置 StandardColor。
 // rea decompile_all
 // name: QColorDialogOptions::setStandardColor
 // address: 0x22b57c

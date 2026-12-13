@@ -1,3 +1,4 @@
+// 功能：调用 pthread_mutex_destroy 并返回其结果。
 // rea decompile_all
 // name: mutex_destroy
 // address: 0x1d0e68

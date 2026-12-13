@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00514a1c。
 // rea decompile_all
 // name: CsrAmIssueAmGetChipVer
 // address: 0x514a60

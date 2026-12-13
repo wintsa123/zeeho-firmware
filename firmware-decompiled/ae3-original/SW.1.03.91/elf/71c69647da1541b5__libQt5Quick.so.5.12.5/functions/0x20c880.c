@@ -1,3 +1,4 @@
+// 功能：QQuickTransform：追加 ToItem。
 // rea decompile_all
 // name: QQuickTransform::appendToItem
 // address: 0x20c880

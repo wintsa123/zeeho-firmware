@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0019d4a4、FUN_001ab090。
 // rea decompile_all
 // name: QFutureInterfaceBase::waitForNextResult
 // address: 0x1ab140

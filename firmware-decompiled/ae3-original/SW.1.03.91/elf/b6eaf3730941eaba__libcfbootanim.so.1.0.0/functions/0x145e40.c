@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::boot_animation::BootAnimationClient>::destroy<mmi::boot_animation::BootAnimationClient>
 // address: 0x145e40

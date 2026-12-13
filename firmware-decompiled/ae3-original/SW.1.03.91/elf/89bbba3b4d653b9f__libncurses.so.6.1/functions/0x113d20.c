@@ -1,3 +1,4 @@
+// 功能：将调用转交给 can_change_color_sp，不传入参数。
 // rea decompile_all
 // name: can_change_color_sp
 // address: 0x113d20

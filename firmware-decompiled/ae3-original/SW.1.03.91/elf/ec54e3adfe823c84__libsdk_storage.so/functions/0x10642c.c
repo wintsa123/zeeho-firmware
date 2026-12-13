@@ -1,3 +1,4 @@
+// 功能：构造 NetlinkHandler 对象。
 // rea decompile_all
 // name: NetlinkHandler::NetlinkHandler
 // address: 0x10642c

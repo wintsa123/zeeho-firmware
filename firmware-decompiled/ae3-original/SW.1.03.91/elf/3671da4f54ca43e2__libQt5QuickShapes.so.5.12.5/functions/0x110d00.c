@@ -1,3 +1,4 @@
+// 功能：QQuickShapePath：设置 StrokeWidth。
 // rea decompile_all
 // name: QQuickShapePath::setStrokeWidth
 // address: 0x110d00

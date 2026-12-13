@@ -1,3 +1,4 @@
+// 功能：将调用转交给 started，不传入参数。
 // rea decompile_all
 // name: QThread::started
 // address: 0x18c760

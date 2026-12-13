@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)*param_1 + (long)*(int *)(param_1 + 1)) 的值。
 // rea decompile_all
 // name: parsPeekAtCharAtParsPtr
 // address: 0x43ac98

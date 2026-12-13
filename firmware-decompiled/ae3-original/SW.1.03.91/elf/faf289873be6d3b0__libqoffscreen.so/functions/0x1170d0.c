@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplication::sendPostedEvents。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::sendPostedEvents
 // address: 0x1170d0

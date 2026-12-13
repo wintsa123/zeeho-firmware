@@ -1,3 +1,4 @@
+// 功能：读取 DCsizeLum。
 // rea decompile_all
 // name: getDCsizeLum
 // address: 0x103400

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isError。
 // rea decompile_all
 // name: QQmlDataBlob::isError
 // address: 0x1b6e20

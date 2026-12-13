@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB84、ABS 的调用。
 // rea decompile_all
 // name: __remainder_finite
 // address: 0x1322a0

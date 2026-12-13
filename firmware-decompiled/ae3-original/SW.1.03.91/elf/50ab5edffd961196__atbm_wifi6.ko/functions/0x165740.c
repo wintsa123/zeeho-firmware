@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_if_change_type 的调用。
 // rea decompile_all
 // name: atbm_internal_cmd_stop_monitor
 // address: 0x165740

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wtouchln。
 // rea decompile_all
 // name: <EXTERNAL>::wtouchln
 // address: 0x100bd0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickOpenGLShaderEffectNode 的 dirtyTexture 信号。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectNode::dirtyTexture
 // address: 0x3830d8

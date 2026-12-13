@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioWAVskip_bits_long
 // address: 0x109bc8

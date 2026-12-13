@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qqueueSettoQShutdown，不传入参数。
 // rea decompile_all
 // name: qqueueSettoQShutdown
 // address: 0x1162e0

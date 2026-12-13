@@ -1,3 +1,4 @@
+// 功能：将调用转交给 capturedEnd，不传入参数。
 // rea decompile_all
 // name: QRegularExpressionMatch::capturedEnd
 // address: 0x18bf50

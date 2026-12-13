@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sethostname。
 // rea decompile_all
 // name: <EXTERNAL>::sethostname
 // address: 0x406e20

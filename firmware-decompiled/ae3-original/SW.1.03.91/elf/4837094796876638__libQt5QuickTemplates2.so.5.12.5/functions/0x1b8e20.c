@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 RightPadding。
 // rea decompile_all
 // name: QQuickPopup::setRightPadding
 // address: 0x1b8e20

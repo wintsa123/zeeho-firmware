@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::charge::IChargeObserver>,std::weak_ptr<mmi::charge::IChargeObserver>>
 // address: 0x168c10

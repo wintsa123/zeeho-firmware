@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00167ed8、FUN_0010f0e4。
 // rea decompile_all
 // name: gcry_prime_release_factors
 // address: 0x10d8d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dvbsub_parse_pixel_data_block、delete_regions 的调用。
 // rea decompile_all
 // name: sub_internal_dvbsub_dec
 // address: 0x10927c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_default_include_func，不传入参数。
 // rea decompile_all
 // name: config_default_include_func
 // address: 0x1089e0

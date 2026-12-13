@@ -1,3 +1,4 @@
+// 功能：将调用转交给 skipCommentTokens。
 // rea decompile_all
 // name: Json::Reader::skipCommentTokens
 // address: 0x1106e0

@@ -1,3 +1,4 @@
+// 功能：QQuickGenericShaderEffect：处理 ItemChange。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::handleItemChange
 // address: 0x207560

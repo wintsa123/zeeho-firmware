@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractAnimationJob::setCurrentTime。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractAnimationJob::setCurrentTime
 // address: 0x2163b0

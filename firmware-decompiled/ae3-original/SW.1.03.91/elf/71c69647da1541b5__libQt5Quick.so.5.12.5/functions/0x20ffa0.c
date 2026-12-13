@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRawFont::underlinePosition。
 // rea decompile_all
 // name: <EXTERNAL>::QRawFont::underlinePosition
 // address: 0x20ffa0

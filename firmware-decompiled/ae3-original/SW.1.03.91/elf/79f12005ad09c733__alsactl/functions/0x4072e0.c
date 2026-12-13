@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_imake_string、snd_config_add 的调用。
 // rea decompile_all
 // name: FUN_004072e0
 // address: 0x4072e0

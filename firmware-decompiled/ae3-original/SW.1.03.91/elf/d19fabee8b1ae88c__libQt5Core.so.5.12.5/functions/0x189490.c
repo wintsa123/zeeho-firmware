@@ -1,3 +1,4 @@
+// 功能：将调用转交给 seekBuffer。
 // rea decompile_all
 // name: QIODevicePrivate::seekBuffer
 // address: 0x189490

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Engine_cleanup、unlink 的调用。
 // rea decompile_all
 // name: file_finalize
 // address: 0x4193b8

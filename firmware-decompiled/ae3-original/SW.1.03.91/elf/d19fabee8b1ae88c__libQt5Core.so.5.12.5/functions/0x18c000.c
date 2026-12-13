@@ -1,3 +1,4 @@
+// 功能：QRegExp：设置 CaseSensitivity。
 // rea decompile_all
 // name: QRegExp::setCaseSensitivity
 // address: 0x18c000

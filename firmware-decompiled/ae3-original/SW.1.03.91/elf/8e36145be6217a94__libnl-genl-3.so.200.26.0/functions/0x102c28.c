@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_cache_alloc_and_fill。
 // rea decompile_all
 // name: genl_ctrl_alloc_cache
 // address: 0x102c28

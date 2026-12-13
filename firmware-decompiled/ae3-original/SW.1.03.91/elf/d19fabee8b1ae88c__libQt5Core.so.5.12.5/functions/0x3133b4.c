@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size 的调用。
 // rea decompile_all
 // name: QJsonObject::constFind
 // address: 0x3133b4

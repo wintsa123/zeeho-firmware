@@ -1,3 +1,4 @@
+// 功能：构造 _Vector_base 对象。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(mmi::bt::PlaybackState_const&)>,std::allocator<std::function<void(mmi::bt::PlaybackState_const&)>>>::_Vector_base
 // address: 0x245ac0

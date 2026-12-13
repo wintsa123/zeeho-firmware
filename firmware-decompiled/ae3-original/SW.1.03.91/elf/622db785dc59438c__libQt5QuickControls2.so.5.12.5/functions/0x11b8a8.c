@@ -1,3 +1,4 @@
+// 功能：QQuickColorImage：设置 颜色。
 // rea decompile_all
 // name: QQuickColorImage::setColor
 // address: 0x11b8a8

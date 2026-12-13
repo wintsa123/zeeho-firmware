@@ -1,3 +1,4 @@
+// 功能：移除 backslashes。
 // rea decompile_all
 // name: remove_backslashes
 // address: 0x441cf4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9AdaptModeContext。
 // rea decompile_all
 // name: Vp9AdaptModeContext
 // address: 0x103e50

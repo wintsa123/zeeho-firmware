@@ -1,3 +1,4 @@
+// 功能：QOpenGLTextureBlitter：判断是否为 Created。
 // rea decompile_all
 // name: QOpenGLTextureBlitter::isCreated
 // address: 0x3b5d24

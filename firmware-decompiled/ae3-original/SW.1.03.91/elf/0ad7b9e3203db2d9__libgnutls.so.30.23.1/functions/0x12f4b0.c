@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _nettle_mpn_set_base256_le。
 // rea decompile_all
 // name: <EXTERNAL>::_nettle_mpn_set_base256_le
 // address: 0x12f4b0

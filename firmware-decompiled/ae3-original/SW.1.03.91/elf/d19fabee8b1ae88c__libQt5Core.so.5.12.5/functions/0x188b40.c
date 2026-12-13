@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sender。
 // rea decompile_all
 // name: QObject::sender
 // address: 0x188b40

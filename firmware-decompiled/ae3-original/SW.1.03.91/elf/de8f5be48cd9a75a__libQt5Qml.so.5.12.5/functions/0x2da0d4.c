@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlType::QQmlType、QQmlType::isInterface 的调用。
 // rea decompile_all
 // name: QQmlMetaType::interfaceIId
 // address: 0x2da0d4

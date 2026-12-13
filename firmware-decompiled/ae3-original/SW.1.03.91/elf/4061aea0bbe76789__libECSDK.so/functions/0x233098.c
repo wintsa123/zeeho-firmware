@@ -1,3 +1,4 @@
+// 功能：PXCService：处理 Send 事件。
 // rea decompile_all
 // name: CarbitECSDK::PXCService::onSend
 // address: 0x233098

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getservbyname。
 // rea decompile_all
 // name: <EXTERNAL>::getservbyname
 // address: 0x1037b0

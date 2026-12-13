@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::paletteChange、QQuickControlPrivate::removeImplicitSizeListener 的调用。
 // rea decompile_all
 // name: QQuickPane::contentItemChange
 // address: 0x1b6da0

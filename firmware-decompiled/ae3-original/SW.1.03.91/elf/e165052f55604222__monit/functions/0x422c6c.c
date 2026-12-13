@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 md5_init、md5_append 的调用。
 // rea decompile_all
 // name: Util_hmacMD5
 // address: 0x422c6c

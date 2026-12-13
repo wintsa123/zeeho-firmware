@@ -1,3 +1,4 @@
+// 功能：将调用转交给 q_updateAlignment。
 // rea decompile_all
 // name: QQuickTextInput::q_updateAlignment
 // address: 0x210830

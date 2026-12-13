@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcm_dvd_decode_uninit，不传入参数。
 // rea decompile_all
 // name: pcm_dvd_decode_uninit
 // address: 0x102990

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtSppMessagePut 的调用。
 // rea decompile_all
 // name: FUN_003c2274
 // address: 0x3c2274

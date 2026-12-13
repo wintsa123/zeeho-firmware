@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_mpz_set_n，不传入参数。
 // rea decompile_all
 // name: _nettle_mpz_set_n
 // address: 0x107ff0

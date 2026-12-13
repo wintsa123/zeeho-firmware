@@ -1,3 +1,4 @@
+// 功能：QTimeLine：设置 EasingCurve。
 // rea decompile_all
 // name: QTimeLine::setEasingCurve
 // address: 0x20961c

@@ -1,3 +1,4 @@
+// 功能：QPainter：重置 Matrix。
 // rea decompile_all
 // name: QPainter::resetMatrix
 // address: 0x33669c

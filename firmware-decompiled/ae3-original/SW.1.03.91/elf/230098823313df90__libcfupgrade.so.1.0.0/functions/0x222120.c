@@ -1,3 +1,4 @@
+// 功能：map：返回尾后迭代器。
 // rea decompile_all
 // name: std::map<std::__cxx11::string,UpgradeStatus,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,UpgradeStatus>>>::end
 // address: 0x222120

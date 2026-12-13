@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextCodec::codecForUtfText。
 // rea decompile_all
 // name: <EXTERNAL>::QTextCodec::codecForUtfText
 // address: 0x1e6520

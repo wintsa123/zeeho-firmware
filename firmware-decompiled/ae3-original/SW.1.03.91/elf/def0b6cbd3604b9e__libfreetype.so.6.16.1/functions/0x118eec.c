@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 FT_Stroker_EndSubPath。
 // rea decompile_all
 // name: FUN_00118eec
 // address: 0x118eec

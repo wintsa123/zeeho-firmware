@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_event_output_buffer，不传入参数。
 // rea decompile_all
 // name: snd_seq_event_output_buffer
 // address: 0x134690

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScLeKeyDistributionReq 消息。
 // rea decompile_all
 // name: CsrBtScLeKeyDistributionReqSer
 // address: 0x4a6398

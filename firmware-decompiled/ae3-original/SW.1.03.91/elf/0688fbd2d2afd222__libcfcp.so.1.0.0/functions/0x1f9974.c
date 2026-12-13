@@ -1,3 +1,4 @@
+// 功能：构造 atomic 对象。
 // rea decompile_all
 // name: std::atomic<mmi::cp::EmergencyMode>::atomic
 // address: 0x1f9974

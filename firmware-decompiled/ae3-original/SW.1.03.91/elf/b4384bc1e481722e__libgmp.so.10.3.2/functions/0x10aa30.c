@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_tdiv_qr，不传入参数。
 // rea decompile_all
 // name: __gmpn_tdiv_qr
 // address: 0x10aa30

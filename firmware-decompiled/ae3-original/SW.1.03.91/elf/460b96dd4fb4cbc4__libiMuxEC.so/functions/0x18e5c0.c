@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_get_default_DH 并返回其结果。
 // rea decompile_all
 // name: ENGINE_get_default_DH
 // address: 0x18e5c0

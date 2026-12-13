@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 TransportInfo。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getTransportInfo
 // address: 0x23ba08

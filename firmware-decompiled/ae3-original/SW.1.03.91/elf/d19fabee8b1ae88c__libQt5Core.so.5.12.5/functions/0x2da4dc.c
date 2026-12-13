@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：设置 SuperClass。
 // rea decompile_all
 // name: QMetaObjectBuilder::setSuperClass
 // address: 0x2da4dc

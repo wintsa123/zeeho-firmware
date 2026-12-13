@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transparent。
 // rea decompile_all
 // name: QQuickColor::transparent
 // address: 0x118c40

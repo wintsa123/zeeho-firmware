@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrPmemFree 的调用。
 // rea decompile_all
 // name: CsrBtCmL2caRestoreRxQueue
 // address: 0x403548

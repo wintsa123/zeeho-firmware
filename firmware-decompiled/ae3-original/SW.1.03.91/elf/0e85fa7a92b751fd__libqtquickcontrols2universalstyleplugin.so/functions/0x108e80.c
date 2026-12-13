@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPixmapCache::find。
 // rea decompile_all
 // name: <EXTERNAL>::QPixmapCache::find
 // address: 0x108e80

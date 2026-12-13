@@ -1,3 +1,4 @@
+// 功能：调用 erand48_r 并返回其结果。
 // rea decompile_all
 // name: drand48_r
 // address: 0x134b80

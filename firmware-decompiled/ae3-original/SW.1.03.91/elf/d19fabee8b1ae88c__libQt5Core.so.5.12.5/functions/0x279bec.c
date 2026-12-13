@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::scheme、QUrl::isLocalFile 的调用。
 // rea decompile_all
 // name: QFileSelector::select
 // address: 0x279bec

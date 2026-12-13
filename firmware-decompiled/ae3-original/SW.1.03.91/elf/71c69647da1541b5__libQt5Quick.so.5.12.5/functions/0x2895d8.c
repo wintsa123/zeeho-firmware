@@ -1,3 +1,4 @@
+// 功能：QSGDefaultRenderContext：设置 AttachToGraphicsContext。
 // rea decompile_all
 // name: QSGDefaultRenderContext::setAttachToGraphicsContext
 // address: 0x2895d8

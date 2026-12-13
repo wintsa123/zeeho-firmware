@@ -1,3 +1,4 @@
+// 功能：将调用转交给 physicalDotsPerInchX。
 // rea decompile_all
 // name: QScreen::physicalDotsPerInchX
 // address: 0x1e8550

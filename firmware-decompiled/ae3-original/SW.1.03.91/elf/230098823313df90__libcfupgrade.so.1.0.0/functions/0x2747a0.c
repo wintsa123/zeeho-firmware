@@ -1,3 +1,4 @@
+// 功能：UpgradeService：查询 VcdmUpgradeInfo。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::queryVcdmUpgradeInfo
 // address: 0x2747a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPlatformIntegrationFactory::keys。
 // rea decompile_all
 // name: FUN_00200770
 // address: 0x200770

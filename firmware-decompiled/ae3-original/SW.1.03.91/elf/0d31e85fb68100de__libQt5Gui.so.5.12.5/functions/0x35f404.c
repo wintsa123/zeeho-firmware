@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qt_region_strictContains。
 // rea decompile_all
 // name: FUN_0035f404
 // address: 0x35f404

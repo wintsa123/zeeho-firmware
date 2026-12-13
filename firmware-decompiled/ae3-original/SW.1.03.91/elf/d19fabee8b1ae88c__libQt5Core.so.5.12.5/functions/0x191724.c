@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 trimmed_helper 的调用。
 // rea decompile_all
 // name: QString::trimmed
 // address: 0x191724

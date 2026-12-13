@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCEncInit，不传入参数。
 // rea decompile_all
 // name: AudioAACENCEncInit
 // address: 0x1049e0

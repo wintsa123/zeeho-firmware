@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 PasswordMaskDelay。
 // rea decompile_all
 // name: QQuickTextInput::setPasswordMaskDelay
 // address: 0x212a80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcMemPalloc、FbmCreate 的调用。
 // rea decompile_all
 // name: vp8_request_frame_memory
 // address: 0x10865c

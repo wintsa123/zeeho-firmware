@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memchr、memcpy 的调用。
 // rea decompile_all
 // name: _IO_getline_info
 // address: 0x160e10

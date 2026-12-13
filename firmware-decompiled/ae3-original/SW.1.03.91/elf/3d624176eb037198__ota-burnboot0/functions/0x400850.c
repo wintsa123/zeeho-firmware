@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OTA_burnboot0。
 // rea decompile_all
 // name: <EXTERNAL>::OTA_burnboot0
 // address: 0x400850

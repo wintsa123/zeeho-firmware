@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchEvent::TouchPoint::id。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchEvent::TouchPoint::id
 // address: 0x20c3e0

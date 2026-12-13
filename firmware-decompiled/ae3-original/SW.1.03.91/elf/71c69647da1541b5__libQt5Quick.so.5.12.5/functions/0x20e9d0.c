@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlEnginePrivate::warning。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlEnginePrivate::warning
 // address: 0x20e9d0

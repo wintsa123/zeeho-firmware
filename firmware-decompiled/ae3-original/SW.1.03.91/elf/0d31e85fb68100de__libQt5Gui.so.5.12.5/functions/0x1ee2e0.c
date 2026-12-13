@@ -1,3 +1,4 @@
+// 功能：将调用转交给 map。
 // rea decompile_all
 // name: QTransform::map
 // address: 0x1ee2e0

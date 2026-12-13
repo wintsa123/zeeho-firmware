@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_mpn_get_base256_le，不传入参数。
 // rea decompile_all
 // name: _nettle_mpn_get_base256_le
 // address: 0x107d70

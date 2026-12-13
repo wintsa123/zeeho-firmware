@@ -1,3 +1,4 @@
+// 功能：std：设置 new_handler。
 // rea decompile_all
 // name: std::set_new_handler
 // address: 0x1a17b0

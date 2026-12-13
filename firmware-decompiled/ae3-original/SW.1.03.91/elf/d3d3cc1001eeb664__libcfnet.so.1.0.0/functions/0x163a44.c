@@ -1,3 +1,4 @@
+// 功能：析构 NetManagerService 对象。
 // rea decompile_all
 // name: mmi::net::NetManagerService::~NetManagerService
 // address: 0x163a44

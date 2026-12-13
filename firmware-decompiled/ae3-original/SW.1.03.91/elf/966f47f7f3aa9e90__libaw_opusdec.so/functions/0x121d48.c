@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_sum_sqr_shift、LZCOUNT 的调用。
 // rea decompile_all
 // name: silk_PLC_glue_frames
 // address: 0x121d48

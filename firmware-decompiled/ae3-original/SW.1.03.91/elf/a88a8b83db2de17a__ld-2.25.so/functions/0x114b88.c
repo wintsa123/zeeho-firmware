@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_dprintf、_exit 的调用。
 // rea decompile_all
 // name: __libc_fatal
 // address: 0x114b88

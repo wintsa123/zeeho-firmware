@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 flm_flag_advanced_ref 的调用。
 // rea decompile_all
 // name: flm_flag_normal_p
 // address: 0x1285d8

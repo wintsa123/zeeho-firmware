@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameContext：更新 Flavor。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameContext::updateFlavor
 // address: 0x165908

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex 的调用。
 // rea decompile_all
 // name: FUN_002bf3a0
 // address: 0x2bf3a0

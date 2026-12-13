@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_004390b4。
 // rea decompile_all
 // name: list_one_job
 // address: 0x43a770

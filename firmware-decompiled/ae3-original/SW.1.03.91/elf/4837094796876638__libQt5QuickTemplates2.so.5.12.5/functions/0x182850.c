@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visualSize，不传入参数。
 // rea decompile_all
 // name: QQuickScrollBar::visualSize
 // address: 0x182850

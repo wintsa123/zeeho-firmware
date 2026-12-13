@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
 // rea decompile_all
 // name: M3u8Parse
 // address: 0x17c768

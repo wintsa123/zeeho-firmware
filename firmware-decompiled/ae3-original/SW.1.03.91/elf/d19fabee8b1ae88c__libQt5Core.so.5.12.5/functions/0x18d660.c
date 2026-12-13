@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSet。
 // rea decompile_all
 // name: QCommandLineParser::isSet
 // address: 0x18d660

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB41、CdcVeGetIcVeVersion 的调用。
 // rea decompile_all
 // name: Mp4SetVopInfo
 // address: 0x10e9d4

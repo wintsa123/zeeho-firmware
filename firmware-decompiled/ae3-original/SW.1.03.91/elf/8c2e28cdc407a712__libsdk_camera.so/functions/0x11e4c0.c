@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AutAudioEnc::AutAudioEncDeinit。
 // rea decompile_all
 // name: <EXTERNAL>::AutAudioEnc::AutAudioEncDeinit
 // address: 0x11e4c0

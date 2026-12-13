@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hash_flush、hash_dispose 的调用。
 // rea decompile_all
 // name: flush_temporary_env
 // address: 0x432708

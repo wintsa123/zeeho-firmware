@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rebuildGeometry，不传入参数。
 // rea decompile_all
 // name: QSGImageNode::rebuildGeometry
 // address: 0x20c740

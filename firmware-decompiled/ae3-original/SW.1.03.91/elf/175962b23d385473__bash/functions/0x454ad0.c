@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dequote_string 的调用。
 // rea decompile_all
 // name: assoc_dequote
 // address: 0x454ad0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MsgSetInputName，不传入参数。
 // rea decompile_all
 // name: MsgSetInputName
 // address: 0x1152d0

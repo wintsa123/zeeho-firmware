@@ -1,3 +1,4 @@
+// 功能：DownloadTask：读取 DownloadState。
 // rea decompile_all
 // name: DownloadTask::getDownloadState
 // address: 0x16d998

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 set_logcat_to_file_enable。
 // rea decompile_all
 // name: <EXTERNAL>::set_logcat_to_file_enable
 // address: 0x11a420

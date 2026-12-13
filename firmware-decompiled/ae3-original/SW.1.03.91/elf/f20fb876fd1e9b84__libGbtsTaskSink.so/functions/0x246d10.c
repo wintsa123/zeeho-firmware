@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_client_locks，不传入参数。
 // rea decompile_all
 // name: dm_acl_client_locks
 // address: 0x246d10

@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001aa29c 并返回其结果。
 // rea decompile_all
 // name: BN_bntest_rand
 // address: 0x1aa6b0

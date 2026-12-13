@@ -1,3 +1,4 @@
+// 功能：返回表达式 (ulong)(uint)((param_1 + -8) * 8) << 0x20 | 0x1f 的值。
 // rea decompile_all
 // name: FUN_002b7b18
 // address: 0x2b7b18

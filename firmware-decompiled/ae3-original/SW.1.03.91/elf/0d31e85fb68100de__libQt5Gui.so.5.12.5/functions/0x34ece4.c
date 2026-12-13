@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::QTransform、QStroker::QStroker 的调用。
 // rea decompile_all
 // name: FUN_0034ece4
 // address: 0x34ece4

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDataStoreRecordDeleteReq 消息。
 // rea decompile_all
 // name: CsrDataStoreRecordDeleteReqSer
 // address: 0x51bb08

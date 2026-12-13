@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：禁用 DownloadSystemAudio。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::disableDownloadSystemAudio
 // address: 0x1fed78

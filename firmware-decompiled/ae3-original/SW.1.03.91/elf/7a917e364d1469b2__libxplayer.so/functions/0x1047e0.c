@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompSetUrlSource 并返回其结果。
 // rea decompile_all
 // name: DemuxCompSetUrlSource
 // address: 0x1047e0

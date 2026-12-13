@@ -1,3 +1,4 @@
+// 功能：将调用转交给 local_connect_arbitrary_ports。
 // rea decompile_all
 // name: local_connect_arbitrary_ports
 // address: 0x1eeb30

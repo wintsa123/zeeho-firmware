@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 DAT_00153c14 的操作。
 // rea decompile_all
 // name: _rl_block_sigint
 // address: 0x12c1d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxSemWait。
 // rea decompile_all
 // name: CdxSemWait
 // address: 0x1020e0

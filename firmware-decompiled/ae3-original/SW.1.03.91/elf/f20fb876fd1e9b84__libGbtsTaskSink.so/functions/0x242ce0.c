@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmL2caCancelConnectAcceptCfmMsgSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmL2caCancelConnectAcceptCfmMsgSend
 // address: 0x242ce0

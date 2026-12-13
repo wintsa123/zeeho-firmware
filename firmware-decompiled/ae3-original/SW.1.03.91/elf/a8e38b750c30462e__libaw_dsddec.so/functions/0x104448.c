@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dsf_set_stop、dsdiff_set_stop 的调用。
 // rea decompile_all
 // name: dsd_set_stop
 // address: 0x104448

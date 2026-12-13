@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__check_facet<std::num_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>>
 // address: 0x194180

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_is_ble，不传入参数。
 // rea decompile_all
 // name: dm_acl_is_ble
 // address: 0x2462c0

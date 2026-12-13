@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cacheKey、QImagePixmapCleanupHooks::executeImageHooks 的调用。
 // rea decompile_all
 // name: QImage::detach
 // address: 0x239968

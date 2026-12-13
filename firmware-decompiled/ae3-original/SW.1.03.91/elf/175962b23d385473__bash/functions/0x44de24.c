@@ -1,3 +1,4 @@
+// 功能：将调用转交给 add_unwind_protect。
 // rea decompile_all
 // name: begin_unwind_frame
 // address: 0x44de24

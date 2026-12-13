@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_resolve_path，不传入参数。
 // rea decompile_all
 // name: mnt_resolve_path
 // address: 0x10cdc0

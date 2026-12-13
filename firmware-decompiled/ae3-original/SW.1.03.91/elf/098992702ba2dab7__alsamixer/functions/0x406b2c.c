@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_card_info_sizeof、snd_mixer_get_hctl 的调用。
 // rea decompile_all
 // name: FUN_00406b2c
 // address: 0x406b2c

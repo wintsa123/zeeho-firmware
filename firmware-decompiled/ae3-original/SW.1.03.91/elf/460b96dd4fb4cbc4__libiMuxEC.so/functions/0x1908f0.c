@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_bsearch_ex_ 并返回其结果。
 // rea decompile_all
 // name: OBJ_bsearch_ex_
 // address: 0x1908f0

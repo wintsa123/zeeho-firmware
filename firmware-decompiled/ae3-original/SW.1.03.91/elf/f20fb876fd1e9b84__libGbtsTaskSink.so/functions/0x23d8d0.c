@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilPfreeDigestChallengePointer，不传入参数。
 // rea decompile_all
 // name: ObexUtilPfreeDigestChallengePointer
 // address: 0x23d8d0

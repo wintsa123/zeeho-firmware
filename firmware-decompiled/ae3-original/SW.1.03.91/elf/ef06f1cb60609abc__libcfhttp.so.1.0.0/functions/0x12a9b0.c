@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::utils::CFFuture<mmi::utils::HttpResponseBinary>>::allocator
 // address: 0x12a9b0

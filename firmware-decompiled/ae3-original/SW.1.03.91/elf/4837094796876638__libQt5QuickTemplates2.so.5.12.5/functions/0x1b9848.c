@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPopup::visibleChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001b9848
 // address: 0x1b9848

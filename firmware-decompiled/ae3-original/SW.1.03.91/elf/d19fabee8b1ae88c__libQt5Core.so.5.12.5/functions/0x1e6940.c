@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001e688c。
 // rea decompile_all
 // name: QLocale::toShort
 // address: 0x1e6940

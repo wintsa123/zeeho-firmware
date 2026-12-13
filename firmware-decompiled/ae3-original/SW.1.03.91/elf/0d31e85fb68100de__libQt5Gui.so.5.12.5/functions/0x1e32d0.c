@@ -1,3 +1,4 @@
+// 功能：将调用转交给 combinedTransform，不传入参数。
 // rea decompile_all
 // name: QPainter::combinedTransform
 // address: 0x1e32d0

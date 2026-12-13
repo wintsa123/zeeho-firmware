@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_replace_line。
 // rea decompile_all
 // name: <EXTERNAL>::rl_replace_line
 // address: 0x402680

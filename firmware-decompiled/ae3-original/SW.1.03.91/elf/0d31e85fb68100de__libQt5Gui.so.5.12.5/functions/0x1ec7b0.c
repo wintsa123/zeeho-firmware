@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glStencilMask。
 // rea decompile_all
 // name: QOpenGLFunctions::glStencilMask
 // address: 0x1ec7b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 script。
 // rea decompile_all
 // name: QLocale::script
 // address: 0x18faf0

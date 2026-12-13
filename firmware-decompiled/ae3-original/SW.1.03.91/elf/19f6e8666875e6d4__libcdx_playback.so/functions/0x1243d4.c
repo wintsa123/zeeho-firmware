@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LayerSetDisplayRegion 的调用。
 // rea decompile_all
 // name: NotifyVideoSizeAndSetDisplayRegion
 // address: 0x1243d4

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 hoverEnabledChanged 信号。
 // rea decompile_all
 // name: QQuickControl::hoverEnabledChanged
 // address: 0x1dbb84

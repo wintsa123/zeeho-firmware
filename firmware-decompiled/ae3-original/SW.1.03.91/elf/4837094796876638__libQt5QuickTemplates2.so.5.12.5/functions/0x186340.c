@@ -1,3 +1,4 @@
+// 功能：QQuickDialogButtonBox：设置 Alignment。
 // rea decompile_all
 // name: QQuickDialogButtonBox::setAlignment
 // address: 0x186340

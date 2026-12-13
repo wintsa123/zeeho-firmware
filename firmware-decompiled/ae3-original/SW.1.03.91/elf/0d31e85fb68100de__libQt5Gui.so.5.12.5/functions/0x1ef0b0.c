@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：绘制 CachedGlyphs。
 // rea decompile_all
 // name: QRasterPaintEngine::drawCachedGlyphs
 // address: 0x1ef0b0

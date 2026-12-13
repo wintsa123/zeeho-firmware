@@ -1,3 +1,4 @@
+// 功能：QCollator：设置 NumericMode。
 // rea decompile_all
 // name: QCollator::setNumericMode
 // address: 0x1b484c

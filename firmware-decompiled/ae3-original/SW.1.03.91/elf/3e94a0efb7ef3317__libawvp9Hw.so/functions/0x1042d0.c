@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9StoreAdaptProbs。
 // rea decompile_all
 // name: Vp9StoreAdaptProbs
 // address: 0x1042d0

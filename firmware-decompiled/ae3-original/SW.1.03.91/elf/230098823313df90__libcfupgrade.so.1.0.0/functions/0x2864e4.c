@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_pointer、_M_clone 的调用。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<std::__future_base::_State_baseV2::_Setter<bool,bool&&>>::_M_manager
 // address: 0x2864e4

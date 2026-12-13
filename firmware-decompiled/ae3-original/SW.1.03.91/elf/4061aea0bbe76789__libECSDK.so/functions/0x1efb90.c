@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSInterface_addtxt_item，不传入参数。
 // rea decompile_all
 // name: mDNSInterface_addtxt_item
 // address: 0x1efb90

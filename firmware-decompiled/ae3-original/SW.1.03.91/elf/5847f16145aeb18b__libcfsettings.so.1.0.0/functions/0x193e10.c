@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::weak_ptr<mmi::settings::ISettingsObserver>*,std::weak_ptr<mmi::settings::ISettingsObserver>*,std::allocator<std::weak_ptr<mmi::settings::ISettingsObserver>>>
 // address: 0x193e10

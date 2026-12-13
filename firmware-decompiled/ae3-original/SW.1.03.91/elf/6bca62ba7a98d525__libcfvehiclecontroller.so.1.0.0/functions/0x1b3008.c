@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 StartByNoneCard。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendStartByNoneCard
 // address: 0x1b3008

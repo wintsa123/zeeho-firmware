@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reverse_128，不传入参数。
 // rea decompile_all
 // name: reverse_128
 // address: 0x237b70

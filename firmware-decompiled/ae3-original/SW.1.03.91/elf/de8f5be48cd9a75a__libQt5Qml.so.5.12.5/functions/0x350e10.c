@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlDelegateModelItemMetaType::parseGroups 的调用。
 // rea decompile_all
 // name: FUN_00350e10
 // address: 0x350e10

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xdrmem_create。
 // rea decompile_all
 // name: <EXTERNAL>::xdrmem_create
 // address: 0x103eb0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_init。
 // rea decompile_all
 // name: std::atomic_flag::_S_init
 // address: 0x21bca0

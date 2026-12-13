@@ -1,3 +1,4 @@
+// 功能：将 1 写入 DAT_00531c70。
 // rea decompile_all
 // name: mDNSInterface_RePublishService
 // address: 0x27c818

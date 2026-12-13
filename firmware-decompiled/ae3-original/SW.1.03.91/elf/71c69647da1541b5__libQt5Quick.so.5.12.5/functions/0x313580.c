@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：更新 Polish。
 // rea decompile_all
 // name: QQuickTextEdit::updatePolish
 // address: 0x313580

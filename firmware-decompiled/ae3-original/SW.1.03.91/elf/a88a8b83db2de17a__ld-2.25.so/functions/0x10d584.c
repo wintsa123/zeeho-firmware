@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 call_init_part_0、_dl_debug_printf 的调用。
 // rea decompile_all
 // name: FUN_0010d584
 // address: 0x10d584

@@ -1,3 +1,4 @@
+// 功能：构造 __normal_iterator 对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::weak_ptr<mmi::theme::IThemeObserver>const*,std::vector<std::weak_ptr<mmi::theme::IThemeObserver>,std::allocator<std::weak_ptr<mmi::theme::IThemeObserver>>>>::__normal_iterator<std::weak_ptr<mmi::theme::IThemeObserver>*>
 // address: 0x14bb70

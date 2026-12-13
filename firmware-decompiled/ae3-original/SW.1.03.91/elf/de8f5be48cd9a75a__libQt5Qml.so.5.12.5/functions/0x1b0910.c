@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allocVal。
 // rea decompile_all
 // name: QV4::WeakValue::allocVal
 // address: 0x1b0910

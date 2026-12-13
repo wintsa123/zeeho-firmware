@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickRenderControl::renderWindowFor、QGuiApplication::primaryScreen 的调用。
 // rea decompile_all
 // name: FUN_0011eab4
 // address: 0x11eab4

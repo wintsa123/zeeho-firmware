@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0049de10。
 // rea decompile_all
 // name: qt_gl_global_share_context
 // address: 0x231974

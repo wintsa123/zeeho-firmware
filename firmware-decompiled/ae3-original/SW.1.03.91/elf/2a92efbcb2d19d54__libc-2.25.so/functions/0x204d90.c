@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 DAT_002495e8 的操作。
 // rea decompile_all
 // name: __libc_freeres
 // address: 0x204d90

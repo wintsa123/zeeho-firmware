@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<mmi::bt::CallRecord*,mmi::bt::CallRecord*,std::allocator<mmi::bt::CallRecord>>
 // address: 0x2675b0

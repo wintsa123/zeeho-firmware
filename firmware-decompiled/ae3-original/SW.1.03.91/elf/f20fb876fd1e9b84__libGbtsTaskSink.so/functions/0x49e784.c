@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapsEventNotificationRes 消息。
 // rea decompile_all
 // name: CsrBtMapsEventNotificationResSer
 // address: 0x49e784

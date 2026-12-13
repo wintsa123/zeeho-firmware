@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_get_card 的调用。
 // rea decompile_all
 // name: FUN_001096e4
 // address: 0x1096e4

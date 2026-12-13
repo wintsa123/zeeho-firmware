@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef 的调用。
 // rea decompile_all
 // name: FUN_002a9dd8
 // address: 0x2a9dd8

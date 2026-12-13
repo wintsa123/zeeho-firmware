@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::mapToGlobal。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::mapToGlobal
 // address: 0x126be0

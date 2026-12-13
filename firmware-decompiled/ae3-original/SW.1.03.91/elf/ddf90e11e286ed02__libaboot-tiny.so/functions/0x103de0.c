@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asprintf。
 // rea decompile_all
 // name: <EXTERNAL>::asprintf
 // address: 0x103de0

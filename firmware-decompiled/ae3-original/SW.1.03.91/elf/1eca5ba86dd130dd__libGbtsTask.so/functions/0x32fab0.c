@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrUtf8StrNCpyZero 的调用。
 // rea decompile_all
 // name: CsrBtGapReturnDeviceAddrFromKeyList
 // address: 0x32fab0

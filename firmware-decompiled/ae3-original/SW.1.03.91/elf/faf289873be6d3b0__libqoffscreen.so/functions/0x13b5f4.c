@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_MulFix、FT_DivFix 的调用。
 // rea decompile_all
 // name: FUN_0013b5f4
 // address: 0x13b5f4

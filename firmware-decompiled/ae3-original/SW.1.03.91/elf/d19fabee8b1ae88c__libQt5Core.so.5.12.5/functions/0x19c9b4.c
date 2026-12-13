@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toLatin1_helper、QByteArray::toLower_helper 的调用。
 // rea decompile_all
 // name: FUN_0019c9b4
 // address: 0x19c9b4

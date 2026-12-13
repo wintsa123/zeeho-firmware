@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getstat。
 // rea decompile_all
 // name: <EXTERNAL>::getstat
 // address: 0x401540

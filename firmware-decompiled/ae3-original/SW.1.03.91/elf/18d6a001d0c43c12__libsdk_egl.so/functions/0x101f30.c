@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eglSwapBuffers。
 // rea decompile_all
 // name: <EXTERNAL>::eglSwapBuffers
 // address: 0x101f30

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0026ad44。
 // rea decompile_all
 // name: TS_CONF_set_ess_cert_id_chain
 // address: 0x26b864

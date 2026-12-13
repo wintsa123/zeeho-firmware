@@ -1,3 +1,4 @@
+// 功能：调用 strlen 计算字符串长度。
 // rea decompile_all
 // name: mnl_attr_put_str_check
 // address: 0x102cd4

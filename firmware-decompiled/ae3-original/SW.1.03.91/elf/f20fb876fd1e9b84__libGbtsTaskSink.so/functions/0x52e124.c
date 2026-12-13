@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTlsConnectionDisconnectInd 消息。
 // rea decompile_all
 // name: CsrTlsConnectionDisconnectIndSer
 // address: 0x52e124

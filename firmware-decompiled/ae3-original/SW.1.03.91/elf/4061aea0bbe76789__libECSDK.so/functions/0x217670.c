@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 OTAFile。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendOTAFile
 // address: 0x217670

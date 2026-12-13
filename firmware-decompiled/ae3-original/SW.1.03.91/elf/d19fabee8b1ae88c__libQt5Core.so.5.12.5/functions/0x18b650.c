@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wakeUp。
 // rea decompile_all
 // name: QEventDispatcherUNIX::wakeUp
 // address: 0x18b650

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 highlightRangeModeChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::highlightRangeModeChanged
 // address: 0x34f488

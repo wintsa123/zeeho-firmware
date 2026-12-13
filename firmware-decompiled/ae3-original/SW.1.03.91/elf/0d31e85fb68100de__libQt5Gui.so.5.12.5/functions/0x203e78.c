@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 createSystemCursor 的调用。
 // rea decompile_all
 // name: QPlatformCursorImage::set
 // address: 0x203e78

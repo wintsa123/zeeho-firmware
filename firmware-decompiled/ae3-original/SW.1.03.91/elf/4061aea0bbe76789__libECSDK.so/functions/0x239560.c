@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 Launched。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isLaunched
 // address: 0x239560

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_2 != 0x14。
 // rea decompile_all
 // name: nfnl_parse_hdr
 // address: 0x102064

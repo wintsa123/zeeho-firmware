@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::uninitialized_copy<std::move_iterator<mmi::upgrade::UpgradeFileInfo*>,mmi::upgrade::UpgradeFileInfo*>
 // address: 0x2b89b8

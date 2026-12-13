@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmWriteClassOfDevice，不传入参数。
 // rea decompile_all
 // name: CsrBtCmWriteClassOfDevice
 // address: 0x242ff0

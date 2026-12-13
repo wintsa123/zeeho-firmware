@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkQueueSubmit。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkQueueSubmit
 // address: 0x1e3820

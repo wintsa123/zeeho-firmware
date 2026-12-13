@@ -1,3 +1,4 @@
+// 功能：QQuickAnimatedNode：更新 CurrentTime。
 // rea decompile_all
 // name: QQuickAnimatedNode::updateCurrentTime
 // address: 0x119e5c

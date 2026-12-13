@@ -1,3 +1,4 @@
+// 功能：UsbManager：判断是否为 FilterUsb。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::isFilterUsb
 // address: 0x272930

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00157200、FUN_00155b90。
 // rea decompile_all
 // name: log1pl
 // address: 0x1299f0

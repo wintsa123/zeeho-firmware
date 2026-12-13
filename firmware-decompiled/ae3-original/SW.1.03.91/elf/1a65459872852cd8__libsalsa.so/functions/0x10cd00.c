@@ -1,3 +1,4 @@
+// 功能：更新 selem_vol_item。
 // rea decompile_all
 // name: update_selem_vol_item
 // address: 0x10cd00

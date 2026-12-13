@@ -1,3 +1,4 @@
+// 功能：ControlSocketWiFiHAL：处理 WpaEvent。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::handleWpaEvent
 // address: 0x185070

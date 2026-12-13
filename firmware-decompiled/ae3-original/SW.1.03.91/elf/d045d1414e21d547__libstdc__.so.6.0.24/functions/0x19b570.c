@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_extract_wday_or_month，不传入参数。
 // rea decompile_all
 // name: std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::_M_extract_wday_or_month
 // address: 0x19b570

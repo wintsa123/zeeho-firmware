@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UpgradeStatus、__type___ 的调用。
 // rea decompile_all
 // name: (mmi::upgrade::IUpgradeComponent::*&&std::forward<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>(std::remove_reference<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>::type&))
 // address: 0x227ed0

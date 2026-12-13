@@ -1,3 +1,4 @@
+// 功能：设置 bashopts。
 // rea decompile_all
 // name: set_bashopts
 // address: 0x47139c

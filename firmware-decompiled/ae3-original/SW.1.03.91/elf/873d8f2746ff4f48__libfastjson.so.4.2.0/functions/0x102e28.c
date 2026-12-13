@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fjson_object_object_get_ex 的调用。
 // rea decompile_all
 // name: fjson_object_object_get
 // address: 0x102e28

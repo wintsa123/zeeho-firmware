@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 columnCount、hasDynamicConstraint 的调用。
 // rea decompile_all
 // name: QGridLayoutEngine::ensureColumnAndRowData
 // address: 0x3845ec

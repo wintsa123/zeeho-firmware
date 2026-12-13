@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 modelChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::modelChanged
 // address: 0x34f200

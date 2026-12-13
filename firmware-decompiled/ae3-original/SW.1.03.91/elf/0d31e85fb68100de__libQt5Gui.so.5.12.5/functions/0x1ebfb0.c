@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parentFrame。
 // rea decompile_all
 // name: QTextFrame::parentFrame
 // address: 0x1ebfb0

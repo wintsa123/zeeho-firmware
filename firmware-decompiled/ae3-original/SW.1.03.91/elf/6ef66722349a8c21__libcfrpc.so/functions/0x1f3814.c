@@ -1,3 +1,4 @@
+// 功能：析构 thread_group 对象。
 // rea decompile_all
 // name: asio::detail::thread_group<std::allocator<void>>::~thread_group
 // address: 0x1f3814

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvGetConfigurationInd 消息。
 // rea decompile_all
 // name: CsrBtAvGetConfigurationIndDes
 // address: 0x42745c

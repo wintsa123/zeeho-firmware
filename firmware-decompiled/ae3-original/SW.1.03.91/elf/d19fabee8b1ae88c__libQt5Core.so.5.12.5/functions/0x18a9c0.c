@@ -1,3 +1,4 @@
+// 功能：将调用转交给 overshoot。
 // rea decompile_all
 // name: QEasingCurve::overshoot
 // address: 0x18a9c0

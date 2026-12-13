@@ -1,3 +1,4 @@
+// 功能：发出 QQuickContainer 的 countChanged 信号。
 // rea decompile_all
 // name: QQuickContainer::countChanged
 // address: 0x19b834

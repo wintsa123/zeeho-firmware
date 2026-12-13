@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 movementEnding 的调用。
 // rea decompile_all
 // name: QQuickFlickable::velocityTimelineCompleted
 // address: 0x3271e8

@@ -1,3 +1,4 @@
+// 功能：析构 recursive_init_error 对象。
 // rea decompile_all
 // name: __gnu_cxx::recursive_init_error::~recursive_init_error
 // address: 0x34f478

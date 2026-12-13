@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Gecko2Decode，不传入参数。
 // rea decompile_all
 // name: Gecko2Decode
 // address: 0x102bc0

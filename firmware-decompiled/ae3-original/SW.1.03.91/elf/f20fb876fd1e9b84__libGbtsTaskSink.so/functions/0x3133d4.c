@@ -1,3 +1,4 @@
+// 功能：处理 delay_start_apm_audio。
 // rea decompile_all
 // name: handle_delay_start_apm_audio
 // address: 0x3133d4

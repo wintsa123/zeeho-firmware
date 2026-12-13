@@ -1,3 +1,4 @@
+// 功能：QWindow：显示 Maximized。
 // rea decompile_all
 // name: QWindow::showMaximized
 // address: 0x1e72a0

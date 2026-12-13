@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJSValue::property。
 // rea decompile_all
 // name: <EXTERNAL>::QJSValue::property
 // address: 0x10abd0

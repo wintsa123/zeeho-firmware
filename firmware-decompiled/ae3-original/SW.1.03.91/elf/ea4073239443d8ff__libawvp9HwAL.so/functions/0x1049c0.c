@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9AdaptNmvProbs。
 // rea decompile_all
 // name: Vp9AdaptNmvProbs
 // address: 0x1049c0

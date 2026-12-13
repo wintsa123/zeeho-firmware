@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x27。
 // rea decompile_all
 // name: QQuickBusyIndicator::accessibleRole
 // address: 0x194a28

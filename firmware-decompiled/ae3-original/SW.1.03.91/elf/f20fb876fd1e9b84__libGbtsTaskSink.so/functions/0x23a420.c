@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrMemCpy 消息。
 // rea decompile_all
 // name: CsrMemCpyDes
 // address: 0x23a420

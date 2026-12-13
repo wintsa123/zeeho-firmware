@@ -1,3 +1,4 @@
+// 功能：PXC：发送 CheckPhoneNetwork。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendCheckPhoneNetwork
 // address: 0x1e4980

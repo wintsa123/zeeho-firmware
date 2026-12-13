@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、exit 的调用。
 // rea decompile_all
 // name: tinymix_set_byte_ctl
 // address: 0x4015f0

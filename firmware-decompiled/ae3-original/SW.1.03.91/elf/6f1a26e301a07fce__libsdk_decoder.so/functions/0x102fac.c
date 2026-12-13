@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoStreamBufferSize、VideoStreamDataSize 的调用。
 // rea decompile_all
 // name: awvideodecoder::AWVideoDecoderImpl::decode
 // address: 0x102fac

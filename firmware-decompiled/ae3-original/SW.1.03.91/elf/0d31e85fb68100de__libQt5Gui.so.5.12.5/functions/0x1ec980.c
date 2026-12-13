@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_getImageTextFromDescription。
 // rea decompile_all
 // name: qt_getImageTextFromDescription
 // address: 0x1ec980

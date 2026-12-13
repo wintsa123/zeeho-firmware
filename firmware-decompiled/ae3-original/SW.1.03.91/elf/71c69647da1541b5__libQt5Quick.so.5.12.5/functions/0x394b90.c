@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFontMetrics::QFontMetrics、QGuiApplication::layoutDirection 的调用。
 // rea decompile_all
 // name: FUN_00394b90
 // address: 0x394b90

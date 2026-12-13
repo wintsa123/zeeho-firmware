@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfMicGainStatusCfm 消息。
 // rea decompile_all
 // name: CsrBtHfMicGainStatusCfmSer
 // address: 0x47a1bc

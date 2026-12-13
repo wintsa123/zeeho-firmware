@@ -1,3 +1,4 @@
+// 功能：析构 _Rb_tree_impl 对象。
 // rea decompile_all
 // name: std::_Rb_tree<int,std::pair<int_const,mmi::upgrade::PackageFileInfo>,std::_Select1st<std::pair<int_const,mmi::upgrade::PackageFileInfo>>,std::less<int>,std::allocator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>::_Rb_tree_impl<std::less<int>,true>::~_Rb_tree_impl
 // address: 0x2b43e0

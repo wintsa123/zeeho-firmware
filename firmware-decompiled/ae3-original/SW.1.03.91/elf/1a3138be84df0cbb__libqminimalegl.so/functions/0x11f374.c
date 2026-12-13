@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::QTransform 的调用。
 // rea decompile_all
 // name: FUN_0011f374
 // address: 0x11f374

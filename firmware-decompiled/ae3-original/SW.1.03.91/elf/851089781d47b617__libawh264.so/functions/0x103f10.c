@@ -1,3 +1,4 @@
+// 功能：调用 H264JudgeMoreRbspData 并返回其结果。
 // rea decompile_all
 // name: H264JudgeMoreRbspData
 // address: 0x103f10

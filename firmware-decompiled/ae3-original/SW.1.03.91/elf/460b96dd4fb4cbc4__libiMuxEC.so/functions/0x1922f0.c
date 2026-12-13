@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CMS_SharedInfo_encode，不传入参数。
 // rea decompile_all
 // name: CMS_SharedInfo_encode
 // address: 0x1922f0

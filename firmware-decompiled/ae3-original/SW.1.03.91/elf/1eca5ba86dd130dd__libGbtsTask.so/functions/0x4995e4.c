@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapsGetMasInstanceInformationRes 消息。
 // rea decompile_all
 // name: CsrBtMapsGetMasInstanceInformationResSer
 // address: 0x4995e4

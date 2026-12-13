@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 symbol2uvlc、writeUVLC2buffer 的调用。
 // rea decompile_all
 // name: PutVlcSE_sw
 // address: 0x137634

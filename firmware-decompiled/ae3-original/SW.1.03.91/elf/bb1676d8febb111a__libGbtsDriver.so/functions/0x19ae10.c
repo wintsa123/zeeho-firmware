@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vendor_deinit 的调用。
 // rea decompile_all
 // name: driver_CsrUartDrvDeinitialise
 // address: 0x19ae10

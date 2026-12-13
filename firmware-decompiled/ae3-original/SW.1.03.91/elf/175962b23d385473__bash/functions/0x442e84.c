@@ -1,3 +1,4 @@
+// 功能：关闭 new_fifos。
 // rea decompile_all
 // name: close_new_fifos
 // address: 0x442e84

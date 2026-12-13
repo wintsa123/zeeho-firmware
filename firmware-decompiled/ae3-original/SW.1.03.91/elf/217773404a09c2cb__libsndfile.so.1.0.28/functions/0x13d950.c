@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 sf_set_string。
 // rea decompile_all
 // name: FUN_0013d950
 // address: 0x13d950

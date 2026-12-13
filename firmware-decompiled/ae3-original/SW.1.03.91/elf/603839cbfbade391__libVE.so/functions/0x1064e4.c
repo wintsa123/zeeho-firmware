@@ -1,3 +1,4 @@
+// 功能：读取 VeAwOpsS。
 // rea decompile_all
 // name: getVeAwOpsS
 // address: 0x1064e4

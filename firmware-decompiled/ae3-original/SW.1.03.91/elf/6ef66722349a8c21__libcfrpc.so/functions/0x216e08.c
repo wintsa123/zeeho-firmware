@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocator 的调用。
 // rea decompile_all
 // name: asio::detail::service_registry::create<asio::detail::config_from_concurrency_hint_service,asio::execution_context,int>
 // address: 0x216e08

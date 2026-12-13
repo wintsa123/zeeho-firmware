@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtMapSendingControlSignal、CsrBtCmControlReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtSppConnectedStateSppControlReqHandler
 // address: 0x3c8bf4

@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_PRINTABLE_type 并返回其结果。
 // rea decompile_all
 // name: ASN1_PRINTABLE_type
 // address: 0x195000

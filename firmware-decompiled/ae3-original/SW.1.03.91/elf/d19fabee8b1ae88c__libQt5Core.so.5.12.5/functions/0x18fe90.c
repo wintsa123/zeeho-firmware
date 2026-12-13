@@ -1,3 +1,4 @@
+// 功能：QObject：设置 ObjectName。
 // rea decompile_all
 // name: QObject::setObjectName
 // address: 0x18fe90

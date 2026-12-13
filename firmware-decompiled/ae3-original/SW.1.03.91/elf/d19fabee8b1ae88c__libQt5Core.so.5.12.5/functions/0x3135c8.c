@@ -1,3 +1,4 @@
+// 功能：QJsonObject：执行赋值操作。
 // rea decompile_all
 // name: QJsonObject::operator=
 // address: 0x3135c8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 exp2s 的调用。
 // rea decompile_all
 // name: FUN_00104444
 // address: 0x104444

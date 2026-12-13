@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdSdpQueueHandler、CsrBtSdSendReadServiceRecordCfm 的调用。
 // rea decompile_all
 // name: CsrBtSdReadServiceRecordReqInqSave
 // address: 0x3d37b8

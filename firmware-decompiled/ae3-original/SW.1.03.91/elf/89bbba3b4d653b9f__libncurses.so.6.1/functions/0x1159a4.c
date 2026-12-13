@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_reset_colors_sp。
 // rea decompile_all
 // name: _nc_reset_colors
 // address: 0x1159a4

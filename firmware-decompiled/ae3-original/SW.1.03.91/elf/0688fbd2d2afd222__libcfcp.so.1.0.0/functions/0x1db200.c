@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::cp::ChannelReadHandler,std::allocator<mmi::cp::ChannelReadHandler>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::cp::ChannelReadHandler>
 // address: 0x1db200

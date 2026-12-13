@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00123d44、FUN_0010c06c。
 // rea decompile_all
 // name: gcry_prime_group_generator
 // address: 0x10d8bc

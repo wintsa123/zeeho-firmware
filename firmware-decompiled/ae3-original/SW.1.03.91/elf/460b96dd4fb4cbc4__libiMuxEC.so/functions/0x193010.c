@@ -1,3 +1,4 @@
+// 功能：调用 SSL_CTX_new 并返回其结果。
 // rea decompile_all
 // name: SSL_CTX_new
 // address: 0x193010

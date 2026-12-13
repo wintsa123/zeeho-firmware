@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getFuelInfo error, rpcClient request error”。
 // rea decompile_all
 // name: FUN_001a1f18
 // address: 0x1a1f18

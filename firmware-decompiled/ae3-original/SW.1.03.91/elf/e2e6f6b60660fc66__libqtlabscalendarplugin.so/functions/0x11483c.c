@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、QAbstractListModel::qt_metacast 的调用。
 // rea decompile_all
 // name: FUN_0011483c
 // address: 0x11483c

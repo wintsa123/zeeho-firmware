@@ -1,3 +1,4 @@
+// 功能：构造 WiFiRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::wifi::WiFiRpcClientListener::WiFiRpcClientListener
 // address: 0x18c770

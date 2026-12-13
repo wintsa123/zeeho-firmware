@@ -1,3 +1,4 @@
+// 功能：处理 AvAbortCfm。
 // rea decompile_all
 // name: handleAvAbortCfm
 // address: 0x242d50

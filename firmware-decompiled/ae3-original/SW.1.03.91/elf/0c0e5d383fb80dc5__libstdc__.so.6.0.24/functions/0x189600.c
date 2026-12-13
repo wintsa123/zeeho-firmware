@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfind。
 // rea decompile_all
 // name: std::wstring::rfind
 // address: 0x189600

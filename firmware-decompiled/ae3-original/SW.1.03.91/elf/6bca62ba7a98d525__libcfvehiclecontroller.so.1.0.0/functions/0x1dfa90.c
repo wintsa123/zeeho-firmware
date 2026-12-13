@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 EasyRideSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setEasyRideSetting
 // address: 0x1dfa90

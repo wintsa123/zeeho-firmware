@@ -1,3 +1,4 @@
+// 功能：CFFuture：处理 Error 事件。
 // rea decompile_all
 // name: mmi::utils::CFFuture<mmi::four_g::BasicSimDateInfo>::onError
 // address: 0x192ee0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxHttpSetUri。
 // rea decompile_all
 // name: CdxHttpSetUri
 // address: 0x103ab0

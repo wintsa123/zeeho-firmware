@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_strncpy、FT_Get_Advance 的调用。
 // rea decompile_all
 // name: FUN_00172604
 // address: 0x172604

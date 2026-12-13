@@ -1,3 +1,4 @@
+// 功能：imuxTcp：检查 AckTimeout。
 // rea decompile_all
 // name: CarbitECSDK::imuxTcp::checkAckTimeout
 // address: 0x1a5378

@@ -1,3 +1,4 @@
+// 功能：构造 QVector2D 对象。
 // rea decompile_all
 // name: QVector2D::QVector2D
 // address: 0x3987b0

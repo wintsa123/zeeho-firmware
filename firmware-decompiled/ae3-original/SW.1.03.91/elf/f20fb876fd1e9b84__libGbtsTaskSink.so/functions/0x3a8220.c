@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_3 + 5 + (uint)*(byte *)(param_2 + (ulong)param_3 + 4) 的值。
 // rea decompile_all
 // name: CsrBtAvrcpTgLibPasValueFirstGet
 // address: 0x3a8220

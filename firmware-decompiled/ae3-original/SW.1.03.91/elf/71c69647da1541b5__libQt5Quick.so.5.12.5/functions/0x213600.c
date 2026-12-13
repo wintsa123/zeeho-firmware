@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cache。
 // rea decompile_all
 // name: QQuickImageBase::cache
 // address: 0x213600

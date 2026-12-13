@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：处理 ApplicationStateChanged。
 // rea decompile_all
 // name: QQuickWindow::handleApplicationStateChanged
 // address: 0x206570

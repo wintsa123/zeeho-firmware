@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHoghFindConnByGattId，不传入参数。
 // rea decompile_all
 // name: CsrBtHoghFindConnByGattId
 // address: 0x23ae90

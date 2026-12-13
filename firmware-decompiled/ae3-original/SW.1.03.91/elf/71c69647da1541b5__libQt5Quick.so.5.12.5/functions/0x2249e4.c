@@ -1,3 +1,4 @@
+// 功能：读取 QQuickAbstractAnimation 的时长。
 // rea decompile_all
 // name: QQuickAbstractAnimation::duration
 // address: 0x2249e4

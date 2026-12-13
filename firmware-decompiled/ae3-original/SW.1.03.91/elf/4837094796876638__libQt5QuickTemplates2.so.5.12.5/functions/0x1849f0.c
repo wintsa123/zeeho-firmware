@@ -1,3 +1,4 @@
+// 功能：QQuickToolTip：设置 Delay。
 // rea decompile_all
 // name: QQuickToolTip::setDelay
 // address: 0x1849f0

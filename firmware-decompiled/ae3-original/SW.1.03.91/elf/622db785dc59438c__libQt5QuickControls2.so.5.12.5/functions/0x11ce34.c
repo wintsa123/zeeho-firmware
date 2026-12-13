@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickItemPrivate::addItemChangeListener。
 // rea decompile_all
 // name: FUN_0011ce34
 // address: 0x11ce34

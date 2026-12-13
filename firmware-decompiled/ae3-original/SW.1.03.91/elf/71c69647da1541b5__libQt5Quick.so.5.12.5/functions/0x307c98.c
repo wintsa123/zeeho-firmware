@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：创建 Cursor。
 // rea decompile_all
 // name: QQuickTextInput::createCursor
 // address: 0x307c98

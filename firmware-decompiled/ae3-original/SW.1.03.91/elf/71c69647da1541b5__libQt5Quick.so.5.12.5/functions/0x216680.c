@@ -1,3 +1,4 @@
+// 功能：将调用转交给 widthValid。
 // rea decompile_all
 // name: QQuickItem::widthValid
 // address: 0x216680

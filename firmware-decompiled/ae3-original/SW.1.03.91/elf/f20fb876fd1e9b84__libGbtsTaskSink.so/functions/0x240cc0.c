@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_audio_video_support，不传入参数。
 // rea decompile_all
 // name: is_audio_video_support
 // address: 0x240cc0

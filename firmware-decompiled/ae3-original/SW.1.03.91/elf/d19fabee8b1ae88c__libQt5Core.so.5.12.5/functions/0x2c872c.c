@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：判断是否为 QuitLockEnabled。
 // rea decompile_all
 // name: QCoreApplication::isQuitLockEnabled
 // address: 0x2c872c

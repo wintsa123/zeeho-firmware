@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SCT_get_signature_nid
 // address: 0x1be708

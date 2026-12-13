@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finalUrl，不传入参数。
 // rea decompile_all
 // name: QQmlDataBlob::finalUrl
 // address: 0x1b2370

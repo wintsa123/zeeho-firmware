@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AudioCapThread::reqAudioSource。
 // rea decompile_all
 // name: <EXTERNAL>::AudioCapThread::reqAudioSource
 // address: 0x11de60

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_psk_set_server_dh_params。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_psk_set_server_dh_params
 // address: 0x108ba0

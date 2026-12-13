@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: DAVS2_CLIP3
 // address: 0x109c28

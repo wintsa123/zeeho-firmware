@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDspmStreamSyncCfm 消息。
 // rea decompile_all
 // name: CsrDspmStreamSyncCfmSer
 // address: 0x51a408

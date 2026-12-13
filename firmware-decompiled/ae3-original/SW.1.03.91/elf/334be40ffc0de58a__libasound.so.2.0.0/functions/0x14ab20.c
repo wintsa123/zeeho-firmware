@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、snd_ctl_elem_lock 的调用。
 // rea decompile_all
 // name: snd_sctl_install
 // address: 0x14ab20

@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_OCTET_STRING_set 并返回其结果。
 // rea decompile_all
 // name: TS_MSG_IMPRINT_set_msg
 // address: 0x26be0c

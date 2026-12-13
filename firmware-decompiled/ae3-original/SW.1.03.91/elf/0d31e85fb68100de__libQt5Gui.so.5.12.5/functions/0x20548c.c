@@ -1,3 +1,4 @@
+// 功能：发出 QGuiApplication 的 fontDatabaseChanged 信号。
 // rea decompile_all
 // name: QGuiApplication::fontDatabaseChanged
 // address: 0x20548c

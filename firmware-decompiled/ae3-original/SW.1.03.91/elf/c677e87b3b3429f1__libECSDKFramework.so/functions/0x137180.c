@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calculateFrameTimeSpan。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayBuffer::calculateFrameTimeSpan
 // address: 0x137180

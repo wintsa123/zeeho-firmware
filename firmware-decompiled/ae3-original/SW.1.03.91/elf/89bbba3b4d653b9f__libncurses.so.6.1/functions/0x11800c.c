@@ -1,3 +1,4 @@
+// 功能：判断是否为 keypad。
 // rea decompile_all
 // name: is_keypad
 // address: 0x11800c

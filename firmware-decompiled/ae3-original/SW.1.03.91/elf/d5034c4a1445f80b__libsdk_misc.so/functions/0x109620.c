@@ -1,3 +1,4 @@
+// 功能：将调用转交给 trackMe。
 // rea decompile_all
 // name: android::RefBase::weakref_impl::trackMe
 // address: 0x109620

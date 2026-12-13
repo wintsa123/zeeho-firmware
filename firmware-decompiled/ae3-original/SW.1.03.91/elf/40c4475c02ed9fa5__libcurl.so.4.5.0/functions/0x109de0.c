@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 inflateInit_。
 // rea decompile_all
 // name: <EXTERNAL>::inflateInit_
 // address: 0x109de0

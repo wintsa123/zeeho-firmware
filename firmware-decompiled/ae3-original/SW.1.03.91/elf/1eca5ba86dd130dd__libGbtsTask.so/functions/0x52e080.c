@@ -1,3 +1,4 @@
+// 功能：直接返回常量 5。
 // rea decompile_all
 // name: CsrMessageCsrUint16CsrUint8Sizeof
 // address: 0x52e080

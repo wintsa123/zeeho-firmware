@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：处理按键按下事件。
 // rea decompile_all
 // name: QQuickWindow::keyPressEvent
 // address: 0x2c46d0

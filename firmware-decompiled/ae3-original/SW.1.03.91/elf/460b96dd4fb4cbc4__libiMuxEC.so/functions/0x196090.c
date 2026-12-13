@@ -1,3 +1,4 @@
+// 功能：调用 BN_dec2bn 并返回其结果。
 // rea decompile_all
 // name: BN_dec2bn
 // address: 0x196090

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x33。
 // rea decompile_all
 // name: QQuickRangeSlider::accessibleRole
 // address: 0x1bebd0

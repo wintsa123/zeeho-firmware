@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gpgrt_freopen。
 // rea decompile_all
 // name: FUN_00106c9c
 // address: 0x106c9c

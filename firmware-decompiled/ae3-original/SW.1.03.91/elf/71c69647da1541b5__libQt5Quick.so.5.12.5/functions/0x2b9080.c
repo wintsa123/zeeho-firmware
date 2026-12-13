@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::scale、QQuickItem::setScale 的调用。
 // rea decompile_all
 // name: FUN_002b9080
 // address: 0x2b9080

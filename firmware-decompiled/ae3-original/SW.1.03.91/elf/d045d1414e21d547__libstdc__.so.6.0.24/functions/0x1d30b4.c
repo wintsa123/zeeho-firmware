@@ -1,3 +1,4 @@
+// 功能：调用 pthread_setspecific 并返回其结果。
 // rea decompile_all
 // name: FUN_001d30b4
 // address: 0x1d30b4

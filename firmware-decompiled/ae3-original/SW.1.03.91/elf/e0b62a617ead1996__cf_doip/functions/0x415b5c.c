@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close、std::thread::joinable 的调用。
 // rea decompile_all
 // name: FUN_00415b5c
 // address: 0x415b5c

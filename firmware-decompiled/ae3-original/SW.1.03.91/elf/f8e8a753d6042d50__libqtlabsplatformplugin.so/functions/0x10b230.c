@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileDialogOptions::setLabelText。
 // rea decompile_all
 // name: <EXTERNAL>::QFileDialogOptions::setLabelText
 // address: 0x10b230

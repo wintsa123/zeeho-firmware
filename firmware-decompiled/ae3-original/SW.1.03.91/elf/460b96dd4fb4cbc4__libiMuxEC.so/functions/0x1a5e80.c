@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 imux_log、send_packet 的调用。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::device_version_input
 // address: 0x1a5e80

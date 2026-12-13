@@ -1,3 +1,4 @@
+// 功能：将调用转交给 WavpackGetBytesPerSample，不传入参数。
 // rea decompile_all
 // name: WavpackGetBytesPerSample
 // address: 0x101580

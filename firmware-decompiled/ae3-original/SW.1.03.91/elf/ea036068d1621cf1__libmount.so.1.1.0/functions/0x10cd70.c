@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_lock_block_signals，不传入参数。
 // rea decompile_all
 // name: mnt_lock_block_signals
 // address: 0x10cd70

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_chacha_poly1305_set_nonce。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_chacha_poly1305_set_nonce
 // address: 0x12fad0

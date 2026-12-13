@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uploadLogFilesByNetwork。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::uploadLogFilesByNetwork
 // address: 0x1ef1a0

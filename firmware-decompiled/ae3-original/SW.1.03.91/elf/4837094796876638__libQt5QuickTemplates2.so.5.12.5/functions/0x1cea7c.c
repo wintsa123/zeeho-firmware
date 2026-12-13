@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeView：判断是否为 Vertical。
 // rea decompile_all
 // name: QQuickSwipeView::isVertical
 // address: 0x1cea7c

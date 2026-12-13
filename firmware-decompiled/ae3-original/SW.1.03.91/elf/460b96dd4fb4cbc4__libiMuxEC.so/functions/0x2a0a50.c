@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、BN_CTX_new 的调用。
 // rea decompile_all
 // name: ec_GF2m_simple_is_on_curve
 // address: 0x2a0a50

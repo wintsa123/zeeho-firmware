@@ -1,3 +1,4 @@
+// 功能：处理 A2dpSuspendInd。
 // rea decompile_all
 // name: handleA2dpSuspendInd
 // address: 0x2f5350

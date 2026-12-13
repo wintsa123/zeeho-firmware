@@ -1,3 +1,4 @@
+// 功能：返回表达式 ((uint)((ulong)param_1 >> 8) & 0x7e) == 0x7c 的值。
 // rea decompile_all
 // name: qIsInf
 // address: 0x19ed08

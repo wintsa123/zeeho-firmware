@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_pop_free 的调用。
 // rea decompile_all
 // name: ADMISSION_SYNTAX_set0_contentsOfAdmissions
 // address: 0x284f10

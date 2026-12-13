@@ -1,3 +1,4 @@
+// 功能：析构 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::utils::CFSharedState<mmi::vehicle_controller::BsdLedSetting>,std::allocator<mmi::utils::CFSharedState<mmi::vehicle_controller::BsdLedSetting>>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
 // address: 0x1bb058

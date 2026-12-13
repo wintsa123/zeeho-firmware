@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJSValue::isNull。
 // rea decompile_all
 // name: <EXTERNAL>::QJSValue::isNull
 // address: 0x209730

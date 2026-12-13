@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nla_total_size，不传入参数。
 // rea decompile_all
 // name: nla_total_size
 // address: 0x108840

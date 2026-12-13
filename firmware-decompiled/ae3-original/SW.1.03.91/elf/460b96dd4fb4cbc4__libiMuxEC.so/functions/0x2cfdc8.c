@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_ALGOR_new、OBJ_nid2obj 的调用。
 // rea decompile_all
 // name: CMS_add_simple_smimecap
 // address: 0x2cfdc8

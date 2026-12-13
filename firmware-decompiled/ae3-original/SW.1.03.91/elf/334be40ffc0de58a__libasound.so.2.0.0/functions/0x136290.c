@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_hook_remove，不传入参数。
 // rea decompile_all
 // name: snd_pcm_hook_remove
 // address: 0x136290

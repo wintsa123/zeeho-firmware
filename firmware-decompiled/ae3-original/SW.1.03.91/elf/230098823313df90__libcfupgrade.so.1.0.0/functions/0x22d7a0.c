@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spaceRwCheck。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::spaceRwCheck
 // address: 0x22d7a0

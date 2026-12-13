@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::append 的调用。
 // rea decompile_all
 // name: QmlIR::IRBuilder::recordError
 // address: 0x1f1194

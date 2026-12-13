@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：关闭 Transport。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::closeTransport
 // address: 0x1fe480

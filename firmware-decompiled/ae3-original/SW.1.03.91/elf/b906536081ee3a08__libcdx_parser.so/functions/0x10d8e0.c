@@ -1,3 +1,4 @@
+// 功能：调用 mpeg4getvolhdr 并返回其结果。
 // rea decompile_all
 // name: mpeg4getvolhdr
 // address: 0x10d8e0

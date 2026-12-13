@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QImage::setPixelColor。
 // rea decompile_all
 // name: FUN_0023e420
 // address: 0x23e420

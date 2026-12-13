@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwTypeError、QV4::ExecutionEngine::newString 的调用。
 // rea decompile_all
 // name: FUN_002509f0
 // address: 0x2509f0

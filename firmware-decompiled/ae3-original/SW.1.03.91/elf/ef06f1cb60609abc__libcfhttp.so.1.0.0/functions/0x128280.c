@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 curl_slist_append。
 // rea decompile_all
 // name: <EXTERNAL>::curl_slist_append
 // address: 0x128280

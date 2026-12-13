@@ -1,3 +1,4 @@
+// 功能：DataService：读取 FrameBuf。
 // rea decompile_all
 // name: CarbitECSDK::DataService::getFrameBuf
 // address: 0x209fb0

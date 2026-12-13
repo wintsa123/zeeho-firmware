@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkGetLength、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrHciScoDataReqHandler
 // address: 0x50f7e8

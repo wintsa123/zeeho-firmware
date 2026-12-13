@@ -1,3 +1,4 @@
+// 功能：QTransform：判断是否为 Identity。
 // rea decompile_all
 // name: QTransform::isIdentity
 // address: 0x356e48

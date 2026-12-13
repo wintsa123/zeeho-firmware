@@ -1,3 +1,4 @@
+// 功能：调用 memcmp 逐字节比较两段内存。
 // rea decompile_all
 // name: AudioAMRD_IF_homing_frame_test_first
 // address: 0x10c930

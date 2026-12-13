@@ -1,3 +1,4 @@
+// 功能：将调用转交给 celt_decoder_get_size，不传入参数。
 // rea decompile_all
 // name: celt_decoder_get_size
 // address: 0x1064d0

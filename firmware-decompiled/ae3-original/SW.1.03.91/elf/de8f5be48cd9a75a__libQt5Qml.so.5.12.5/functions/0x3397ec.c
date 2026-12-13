@@ -1,3 +1,4 @@
+// 功能：调用 QQmlInstantiator::countChanged 处理状态变化。
 // rea decompile_all
 // name: QQmlInstantiatorPrivate::_q_modelUpdated
 // address: 0x3397ec

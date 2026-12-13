@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_cache_free。
 // rea decompile_all
 // name: <EXTERNAL>::nl_cache_free
 // address: 0x1025e0

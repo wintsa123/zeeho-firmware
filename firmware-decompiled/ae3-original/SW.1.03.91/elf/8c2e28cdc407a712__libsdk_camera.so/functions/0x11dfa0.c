@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::RefBase::incStrong。
 // rea decompile_all
 // name: <EXTERNAL>::android::RefBase::incStrong
 // address: 0x11dfa0

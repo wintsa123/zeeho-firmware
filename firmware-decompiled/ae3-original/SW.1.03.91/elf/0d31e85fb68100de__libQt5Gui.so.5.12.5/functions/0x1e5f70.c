@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alphaPenBlt。
 // rea decompile_all
 // name: QRasterPaintEngine::alphaPenBlt
 // address: 0x1e5f70

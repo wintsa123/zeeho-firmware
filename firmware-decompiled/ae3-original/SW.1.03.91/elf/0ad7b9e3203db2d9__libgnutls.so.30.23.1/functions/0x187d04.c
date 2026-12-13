@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、asn1_length_der 的调用。
 // rea decompile_all
 // name: FUN_00187d04
 // address: 0x187d04

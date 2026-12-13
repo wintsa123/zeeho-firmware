@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_noninc_forward_search_again、rl_noninc_reverse_search_again 的调用。
 // rea decompile_all
 // name: rl_vi_search_again
 // address: 0x119264

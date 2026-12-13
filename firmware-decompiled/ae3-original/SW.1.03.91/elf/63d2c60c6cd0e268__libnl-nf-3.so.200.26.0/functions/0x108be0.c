@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_ct_get_status，不传入参数。
 // rea decompile_all
 // name: nfnl_ct_get_status
 // address: 0x108be0

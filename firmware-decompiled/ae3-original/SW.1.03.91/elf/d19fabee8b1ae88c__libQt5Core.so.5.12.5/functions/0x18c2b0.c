@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertResultItem。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::insertResultItem
 // address: 0x18c2b0

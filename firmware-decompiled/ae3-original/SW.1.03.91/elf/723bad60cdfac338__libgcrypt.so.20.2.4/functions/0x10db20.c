@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 <= DAT_001aa6a0 的值。
 // rea decompile_all
 // name: FUN_0010db20
 // address: 0x10db20

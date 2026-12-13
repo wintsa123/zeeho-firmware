@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_format_little_endian 的调用。
 // rea decompile_all
 // name: snd_pcm_format_big_endian
 // address: 0x167f44

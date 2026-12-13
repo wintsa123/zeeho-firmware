@@ -1,3 +1,4 @@
+// 功能：检查 ntp3。
 // rea decompile_all
 // name: check_ntp3
 // address: 0x43cea0

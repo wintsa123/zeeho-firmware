@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *param_2 + 0x10 处的函数指针间接调用。
 // rea decompile_all
 // name: std::__facet_shims::__collate_compare<wchar_t>
 // address: 0x363f28

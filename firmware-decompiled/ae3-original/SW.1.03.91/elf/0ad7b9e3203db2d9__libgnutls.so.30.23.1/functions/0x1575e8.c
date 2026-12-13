@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: _gnutls_global_init_skip
 // address: 0x1575e8

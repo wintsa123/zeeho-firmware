@@ -1,3 +1,4 @@
+// 功能：发出 QQuickBasePositioner 的 positioningComplete 信号。
 // rea decompile_all
 // name: QQuickBasePositioner::positioningComplete
 // address: 0x370c38

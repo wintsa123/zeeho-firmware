@@ -1,3 +1,4 @@
+// 功能：QQuickFramebufferObject：设置 MirrorVertically。
 // rea decompile_all
 // name: QQuickFramebufferObject::setMirrorVertically
 // address: 0x38e4bc

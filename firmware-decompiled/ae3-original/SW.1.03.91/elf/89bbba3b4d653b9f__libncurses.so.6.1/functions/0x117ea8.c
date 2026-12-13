@@ -1,3 +1,4 @@
+// 功能：将调用转交给 winsnstr。
 // rea decompile_all
 // name: winsstr
 // address: 0x117ea8

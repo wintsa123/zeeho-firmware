@@ -1,3 +1,4 @@
+// 功能：析构 deque 对象。
 // rea decompile_all
 // name: std::deque<Json::Value*,std::allocator<Json::Value*>>::~deque
 // address: 0x1103b0

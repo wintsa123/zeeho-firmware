@@ -1,3 +1,4 @@
+// 功能：将调用转交给 simpleMute。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::simpleMute
 // address: 0x14f350

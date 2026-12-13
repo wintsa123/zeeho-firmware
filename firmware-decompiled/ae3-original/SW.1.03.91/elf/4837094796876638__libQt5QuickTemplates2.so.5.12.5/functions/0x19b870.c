@@ -1,3 +1,4 @@
+// 功能：发出 QQuickContainer 的 currentItemChanged 信号。
 // rea decompile_all
 // name: QQuickContainer::currentItemChanged
 // address: 0x19b870

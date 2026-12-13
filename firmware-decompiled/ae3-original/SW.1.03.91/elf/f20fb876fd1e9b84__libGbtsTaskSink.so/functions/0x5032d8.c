@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilBllGetNofEntriesEx、CsrBtUtilSdrGetServiceUuid128 的调用。
 // rea decompile_all
 // name: CsrBtUtilSdrGetIndexForServiceUuid128
 // address: 0x5032d8

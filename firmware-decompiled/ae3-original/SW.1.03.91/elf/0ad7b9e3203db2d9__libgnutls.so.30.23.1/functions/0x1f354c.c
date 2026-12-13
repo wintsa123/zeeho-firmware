@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_ed25519_sha512_public_key、nettle_mpz_sizeinbase_256_u 的调用。
 // rea decompile_all
 // name: FUN_001f354c
 // address: 0x1f354c

@@ -1,3 +1,4 @@
+// 功能：AudioEffectManager：设置 AudioEffectEnabled。
 // rea decompile_all
 // name: mmi::audio::AudioEffectManager::setAudioEffectEnabled
 // address: 0x1b8b34

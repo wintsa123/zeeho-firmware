@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapsSecurityLevelReq 消息。
 // rea decompile_all
 // name: CsrBtMapsSecurityLevelReqSer
 // address: 0x4976c8

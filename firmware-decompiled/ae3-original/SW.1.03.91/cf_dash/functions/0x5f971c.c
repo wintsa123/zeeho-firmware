@@ -1,3 +1,4 @@
+// 功能：调用 QTimer::stop 停止 Qt 定时器。
 // rea decompile_all
 // name: FUN_005f971c
 // address: 0x5f971c

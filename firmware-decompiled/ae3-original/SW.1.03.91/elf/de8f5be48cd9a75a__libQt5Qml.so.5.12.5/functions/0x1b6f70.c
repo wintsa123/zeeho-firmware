@@ -1,3 +1,4 @@
+// 功能：QQmlStringConverters：创建 FromString。
 // rea decompile_all
 // name: QQmlStringConverters::createFromString
 // address: 0x1b6f70

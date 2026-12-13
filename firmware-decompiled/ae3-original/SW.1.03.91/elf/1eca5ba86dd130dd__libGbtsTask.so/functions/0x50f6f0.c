@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0050f51c。
 // rea decompile_all
 // name: CsrAmIssueBccmdStreamTransStart
 // address: 0x50f6f0

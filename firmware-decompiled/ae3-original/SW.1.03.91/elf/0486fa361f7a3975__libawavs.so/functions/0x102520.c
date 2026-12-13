@@ -1,3 +1,4 @@
+// 功能：调用 AvsHwGetUeVal 并返回其结果。
 // rea decompile_all
 // name: AvsHwGetUeVal
 // address: 0x102520

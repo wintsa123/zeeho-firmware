@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB168、__gmpz_get_str 的调用。
 // rea decompile_all
 // name: __gmpq_get_str
 // address: 0x11f618

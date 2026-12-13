@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfXStateHfSubscriberReqHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHfXStateHfSubscriberReqHandler
 // address: 0x23d580

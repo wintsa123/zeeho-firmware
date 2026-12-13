@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::compare_helper。
 // rea decompile_all
 // name: <EXTERNAL>::QString::compare_helper
 // address: 0x42f460

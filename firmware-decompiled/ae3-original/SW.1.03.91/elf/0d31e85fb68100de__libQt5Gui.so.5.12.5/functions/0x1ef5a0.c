@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calculateSubPixelPositionCount。
 // rea decompile_all
 // name: QTextureGlyphCache::calculateSubPixelPositionCount
 // address: 0x1ef5a0

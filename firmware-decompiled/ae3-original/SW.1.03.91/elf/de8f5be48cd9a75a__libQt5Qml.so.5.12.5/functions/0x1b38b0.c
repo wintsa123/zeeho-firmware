@@ -1,3 +1,4 @@
+// 功能：构造 PersistentValue 对象。
 // rea decompile_all
 // name: QV4::PersistentValue::PersistentValue
 // address: 0x1b38b0

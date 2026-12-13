@@ -1,3 +1,4 @@
+// 功能：解析 Media。
 // rea decompile_all
 // name: parseMedia
 // address: 0x17b188

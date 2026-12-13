@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syncBackCurrentValues。
 // rea decompile_all
 // name: QQuickAnimatorProxyJob::syncBackCurrentValues
 // address: 0x207300

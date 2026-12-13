@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtInformDispCharsetCmdSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtInformDispCharsetCmdSend
 // address: 0x239e60

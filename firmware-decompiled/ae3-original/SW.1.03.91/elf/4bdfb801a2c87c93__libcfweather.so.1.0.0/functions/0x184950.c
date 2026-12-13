@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<mmi::weather::LocationInfo>::_M_construct<mmi::weather::LocationInfo>
 // address: 0x184950

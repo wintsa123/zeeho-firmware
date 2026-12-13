@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、crc32_be 的调用。
 // rea decompile_all
 // name: _ieee802_11_parse_elems_crc
 // address: 0x123c28

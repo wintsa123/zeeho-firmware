@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex::lock、QVariant::cmp 的调用。
 // rea decompile_all
 // name: FUN_005d7b90
 // address: 0x5d7b90

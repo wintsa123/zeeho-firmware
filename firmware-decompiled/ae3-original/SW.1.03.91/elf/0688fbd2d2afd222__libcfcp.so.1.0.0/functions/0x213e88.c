@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::vector<unsigned_int,std::allocator<unsigned_int>>>::construct<std::vector<unsigned_int,std::allocator<unsigned_int>>>
 // address: 0x213e88

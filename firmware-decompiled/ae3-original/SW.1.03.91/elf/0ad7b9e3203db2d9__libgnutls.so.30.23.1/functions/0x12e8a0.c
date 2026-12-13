@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_hex_encode，不传入参数。
 // rea decompile_all
 // name: gnutls_hex_encode
 // address: 0x12e8a0

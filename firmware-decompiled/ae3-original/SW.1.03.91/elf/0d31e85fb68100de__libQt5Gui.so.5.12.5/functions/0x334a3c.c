@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPainter::begin。
 // rea decompile_all
 // name: FUN_00334a3c
 // address: 0x334a3c

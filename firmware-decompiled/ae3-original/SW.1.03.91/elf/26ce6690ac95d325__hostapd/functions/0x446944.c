@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_free、strerror 的调用。
 // rea decompile_all
 // name: FUN_00446944
 // address: 0x446944

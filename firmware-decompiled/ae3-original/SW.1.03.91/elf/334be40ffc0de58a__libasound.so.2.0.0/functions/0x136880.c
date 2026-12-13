@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_dlobj_cache_put，不传入参数。
 // rea decompile_all
 // name: snd1_dlobj_cache_put
 // address: 0x136880

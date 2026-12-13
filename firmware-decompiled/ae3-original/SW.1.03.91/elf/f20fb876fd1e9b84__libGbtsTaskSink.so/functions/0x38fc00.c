@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvCloseCfmSend、CsrBtAvAbortCfmSend 的调用。
 // rea decompile_all
 // name: CsrBtAvCmL2caDisconnectIndHandler
 // address: 0x38fc00

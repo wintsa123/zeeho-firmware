@@ -1,3 +1,4 @@
+// 功能：将调用转交给 destroyingItem。
 // rea decompile_all
 // name: QQuickItemView::destroyingItem
 // address: 0x2104d0

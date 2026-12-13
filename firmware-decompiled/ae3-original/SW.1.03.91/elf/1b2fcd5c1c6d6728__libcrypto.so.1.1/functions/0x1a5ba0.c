@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001a5a80 并返回其结果。
 // rea decompile_all
 // name: BN_bn2bin
 // address: 0x1a5ba0

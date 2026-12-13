@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toRegularExpression。
 // rea decompile_all
 // name: QCborValue::toRegularExpression
 // address: 0x1875d0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 create_textture。
 // rea decompile_all
 // name: <EXTERNAL>::create_textture
 // address: 0x11f4e0

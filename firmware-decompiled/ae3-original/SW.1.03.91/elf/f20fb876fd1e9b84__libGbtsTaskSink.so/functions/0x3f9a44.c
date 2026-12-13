@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEq、dm_sm_bonding_cancel_req 的调用。
 // rea decompile_all
 // name: CsrBtCmSmBondingCancelReqHandler
 // address: 0x3f9a44

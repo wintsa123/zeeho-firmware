@@ -1,3 +1,4 @@
+// 功能：构造 _Node_iterator_base 对象。
 // rea decompile_all
 // name: std::__detail::_Node_iterator_base<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>,false>::_Node_iterator_base
 // address: 0x1b1110

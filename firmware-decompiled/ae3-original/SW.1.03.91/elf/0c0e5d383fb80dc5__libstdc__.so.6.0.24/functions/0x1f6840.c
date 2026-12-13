@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 locale::locale、ios_base::imbue 的调用。
 // rea decompile_all
 // name: std::ios::imbue
 // address: 0x1f6840

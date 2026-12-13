@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStackView 的 emptyChanged 信号。
 // rea decompile_all
 // name: QQuickStackView::emptyChanged
 // address: 0x1e4e20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bn_bn2binpad，不传入参数。
 // rea decompile_all
 // name: bn_bn2binpad
 // address: 0x191970

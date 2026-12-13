@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 < 2。
 // rea decompile_all
 // name: QV4::GlobalExtensions::method_qsTranslateNoOp
 // address: 0x328a78

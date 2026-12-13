@@ -1,3 +1,4 @@
+// 功能：设置 MediaInfo。
 // rea decompile_all
 // name: setMediaInfo
 // address: 0x11bbbc

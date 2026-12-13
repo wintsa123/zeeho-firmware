@@ -1,3 +1,4 @@
+// 功能：调用 PEM_do_header 并返回其结果。
 // rea decompile_all
 // name: PEM_do_header
 // address: 0x191700

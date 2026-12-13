@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_00117234 的操作。
 // rea decompile_all
 // name: ERR_get_error
 // address: 0x103e14

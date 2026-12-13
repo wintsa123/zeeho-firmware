@@ -1,3 +1,4 @@
+// 功能：将调用转交给 font。
 // rea decompile_all
 // name: QTextEngine::font
 // address: 0x1e8c20

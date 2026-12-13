@@ -1,3 +1,4 @@
+// 功能：QQuickToolTipAttached：设置 可见性。
 // rea decompile_all
 // name: QQuickToolTipAttached::setVisible
 // address: 0x1d7608

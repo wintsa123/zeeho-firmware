@@ -1,3 +1,4 @@
+// 功能：析构 QSGSimpleTextureNode 对象。
 // rea decompile_all
 // name: QSGSimpleTextureNode::~QSGSimpleTextureNode
 // address: 0x270bfc

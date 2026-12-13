@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0011bfa4。
 // rea decompile_all
 // name: FcPatternGetWithBinding
 // address: 0x11c03c

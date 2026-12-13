@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 local_10 == local_20。
 // rea decompile_all
 // name: FcCharSetEqual
 // address: 0x10e428

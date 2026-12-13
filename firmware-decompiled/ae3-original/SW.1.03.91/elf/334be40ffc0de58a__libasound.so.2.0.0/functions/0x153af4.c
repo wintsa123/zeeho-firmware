@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_mixer_elem_get_private、snd_tlv_convert_from_dB 的调用。
 // rea decompile_all
 // name: FUN_00153af4
 // address: 0x153af4

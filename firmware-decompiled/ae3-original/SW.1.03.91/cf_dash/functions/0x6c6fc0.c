@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 StryWrkgStatusChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::StryWrkgStatusChanged
 // address: 0x6c6fc0

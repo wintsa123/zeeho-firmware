@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_get_keymap、rl_set_keymap 的调用。
 // rea decompile_all
 // name: print_unix_command_map
 // address: 0x45c9b0

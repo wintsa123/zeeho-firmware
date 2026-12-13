@@ -1,3 +1,4 @@
+// 功能：判断是否为 Mounted。
 // rea decompile_all
 // name: isMounted
 // address: 0x105fdc

@@ -1,3 +1,4 @@
+// 功能：析构 SettingsManagerService 对象。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::~SettingsManagerService
 // address: 0x1deebc

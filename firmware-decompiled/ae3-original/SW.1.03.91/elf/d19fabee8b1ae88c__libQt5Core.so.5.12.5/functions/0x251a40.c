@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00254b1c、FUN_00278024。
 // rea decompile_all
 // name: QDir::absolutePath
 // address: 0x251a40

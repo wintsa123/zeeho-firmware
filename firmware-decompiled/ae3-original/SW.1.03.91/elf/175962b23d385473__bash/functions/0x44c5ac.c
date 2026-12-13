@@ -1,3 +1,4 @@
+// 功能：设置 impossible_sigchld_trap。
 // rea decompile_all
 // name: set_impossible_sigchld_trap
 // address: 0x44c5ac

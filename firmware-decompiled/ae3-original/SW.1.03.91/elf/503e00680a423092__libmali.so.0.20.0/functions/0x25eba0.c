@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见执行内存屏障、分配清零的内存的操作。
 // rea decompile_all
 // name: FUN_0025eba0
 // address: 0x25eba0

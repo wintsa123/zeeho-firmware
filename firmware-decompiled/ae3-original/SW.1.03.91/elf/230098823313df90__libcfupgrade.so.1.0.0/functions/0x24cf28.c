@@ -1,3 +1,4 @@
+// 功能：调用 std::__shared_ptr::operator_cast_to_bool 并返回其结果。
 // rea decompile_all
 // name: std::__basic_future<void>::valid
 // address: 0x24cf28

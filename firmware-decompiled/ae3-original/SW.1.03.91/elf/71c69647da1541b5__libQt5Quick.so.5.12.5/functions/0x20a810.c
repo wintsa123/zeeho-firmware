@@ -1,3 +1,4 @@
+// 功能：QSGRootNode：通知 NodeChange。
 // rea decompile_all
 // name: QSGRootNode::notifyNodeChange
 // address: 0x20a810

@@ -1,3 +1,4 @@
+// 功能：读取 shopt_options。
 // rea decompile_all
 // name: get_shopt_options
 // address: 0x471298

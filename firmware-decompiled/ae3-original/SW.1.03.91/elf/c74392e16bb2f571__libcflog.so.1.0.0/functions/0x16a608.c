@@ -1,3 +1,4 @@
+// 功能：LogService：读取 BrandInfo。
 // rea decompile_all
 // name: mmi::log::LogService::getBrandInfo
 // address: 0x16a608

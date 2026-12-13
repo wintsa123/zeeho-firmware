@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QtMetaTypePrivate::IteratorOwnerCommon<QList<int>::const_iterator>::advance
 // address: 0x6c4f38

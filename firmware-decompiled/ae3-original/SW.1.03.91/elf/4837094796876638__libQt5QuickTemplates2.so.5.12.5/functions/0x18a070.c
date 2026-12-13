@@ -1,3 +1,4 @@
+// 功能：构造 QQuickToolTipAttached 对象。
 // rea decompile_all
 // name: QQuickToolTipAttached::QQuickToolTipAttached
 // address: 0x18a070

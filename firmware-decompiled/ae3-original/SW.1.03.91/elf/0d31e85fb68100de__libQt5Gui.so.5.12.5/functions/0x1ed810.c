@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transformBetween，不传入参数。
 // rea decompile_all
 // name: QPlatformScreen::transformBetween
 // address: 0x1ed810

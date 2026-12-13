@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Send_SDS_UnRegister_Cfm、fsm_16bit_run 的调用。
 // rea decompile_all
 // name: SDS_UnRegister_Request
 // address: 0x4b7dfc

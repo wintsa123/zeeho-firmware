@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickComboBox::defaultPalette。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickComboBox::defaultPalette
 // address: 0x130180

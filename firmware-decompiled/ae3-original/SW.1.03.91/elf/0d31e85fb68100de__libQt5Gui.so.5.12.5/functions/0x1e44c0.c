@@ -1,3 +1,4 @@
+// 功能：QOpenGLShaderProgram：设置 UniformValueArray。
 // rea decompile_all
 // name: QOpenGLShaderProgram::setUniformValueArray
 // address: 0x1e44c0

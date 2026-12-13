@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>>>::construct<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>,std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>const&>
 // address: 0x26f3a0

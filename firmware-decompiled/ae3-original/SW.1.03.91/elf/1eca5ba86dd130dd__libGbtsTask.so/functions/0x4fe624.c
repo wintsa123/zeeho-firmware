@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilSdpUuidData 的调用。
 // rea decompile_all
 // name: CsrBtUtilSdrGetUuidDataAttributeFromAttributeUuid
 // address: 0x4fe624

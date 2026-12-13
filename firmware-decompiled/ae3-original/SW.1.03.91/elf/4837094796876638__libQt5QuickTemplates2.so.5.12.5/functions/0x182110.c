@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::PersistentValueStorage::free。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::PersistentValueStorage::free
 // address: 0x182110

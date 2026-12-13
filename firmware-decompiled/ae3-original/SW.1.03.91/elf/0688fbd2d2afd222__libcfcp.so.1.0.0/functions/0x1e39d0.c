@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_allocate_buckets。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<unsigned_int_const,std::pair<cfcp_adv_channel_t,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>>>,false>>>::_M_allocate_buckets
 // address: 0x1e39d0

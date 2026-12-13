@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_string_value、file_exists 的调用。
 // rea decompile_all
 // name: maybe_save_shell_history
 // address: 0x456cb8

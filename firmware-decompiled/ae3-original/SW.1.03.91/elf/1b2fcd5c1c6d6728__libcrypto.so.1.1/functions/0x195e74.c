@@ -1,3 +1,4 @@
+// 功能：调用 BIO_ctrl 并返回其结果。
 // rea decompile_all
 // name: BIO_ctrl_get_read_request
 // address: 0x195e74

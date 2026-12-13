@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetEnergyRecuperationSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetEnergyRecuperationSetting
 // address: 0x1827d0

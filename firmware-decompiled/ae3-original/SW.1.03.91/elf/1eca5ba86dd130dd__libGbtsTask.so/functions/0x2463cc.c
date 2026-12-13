@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_validate_server_connect_req、rfc_send_dm_frame 的调用。
 // rea decompile_all
 // name: FUN_002463cc
 // address: 0x2463cc

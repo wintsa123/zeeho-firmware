@@ -1,3 +1,4 @@
+// 功能：QShaderNode：设置 Uuid。
 // rea decompile_all
 // name: QShaderNode::setUuid
 // address: 0x1e6270

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtAddToNowPlayingReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtAddToNowPlayingReqSer
 // address: 0x427744

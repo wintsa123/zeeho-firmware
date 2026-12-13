@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattExchangeMtuReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtGattExchangeMtuReq_struct
 // address: 0x242b60

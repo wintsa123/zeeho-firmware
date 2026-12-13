@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sendmsg、sendto 的调用。
 // rea decompile_all
 // name: FUN_00485424
 // address: 0x485424

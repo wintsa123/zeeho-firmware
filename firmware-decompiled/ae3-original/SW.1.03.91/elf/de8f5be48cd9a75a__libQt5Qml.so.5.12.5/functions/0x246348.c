@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Value::sameValue、QV4::Value::toQString 的调用。
 // rea decompile_all
 // name: FUN_00246348
 // address: 0x246348

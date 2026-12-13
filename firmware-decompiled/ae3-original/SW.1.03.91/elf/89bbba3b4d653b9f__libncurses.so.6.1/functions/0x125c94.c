@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00125ab8。
 // rea decompile_all
 // name: _nc_get_alias_table
 // address: 0x125c94

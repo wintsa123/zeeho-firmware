@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_set_insert_mode，不传入参数。
 // rea decompile_all
 // name: _rl_set_insert_mode
 // address: 0x1158b0

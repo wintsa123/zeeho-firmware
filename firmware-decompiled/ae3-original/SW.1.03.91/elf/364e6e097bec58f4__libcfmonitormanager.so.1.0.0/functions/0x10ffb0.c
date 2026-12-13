@@ -1,3 +1,4 @@
+// 功能：构造 __uniq_ptr_impl 对象。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<SocketClient,std::default_delete<SocketClient>>::__uniq_ptr_impl
 // address: 0x10ffb0

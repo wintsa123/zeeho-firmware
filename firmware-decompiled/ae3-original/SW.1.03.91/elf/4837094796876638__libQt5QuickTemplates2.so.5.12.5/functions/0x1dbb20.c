@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 mirroredChanged 信号。
 // rea decompile_all
 // name: QQuickControl::mirroredChanged
 // address: 0x1dbb20

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAction::eventFilter。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAction::eventFilter
 // address: 0x131f50

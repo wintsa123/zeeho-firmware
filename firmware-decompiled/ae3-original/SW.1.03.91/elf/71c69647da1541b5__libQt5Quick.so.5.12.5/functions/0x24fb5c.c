@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnimator 的 easingChanged 信号。
 // rea decompile_all
 // name: QQuickAnimator::easingChanged
 // address: 0x24fb5c

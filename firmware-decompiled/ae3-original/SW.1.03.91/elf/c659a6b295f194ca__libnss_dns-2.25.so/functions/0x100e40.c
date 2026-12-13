@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __libc_res_nquery。
 // rea decompile_all
 // name: <EXTERNAL>::__libc_res_nquery
 // address: 0x100e40

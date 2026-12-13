@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_resolve_path、strdup 的调用。
 // rea decompile_all
 // name: mnt_pretty_path
 // address: 0x10e154

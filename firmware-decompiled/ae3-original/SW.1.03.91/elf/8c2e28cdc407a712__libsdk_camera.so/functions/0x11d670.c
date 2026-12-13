@@ -1,3 +1,4 @@
+// 功能：调用 continuousPictureThread 并返回其结果。
 // rea decompile_all
 // name: android::V4L2CameraDevice::continuousPictureThread
 // address: 0x11d670

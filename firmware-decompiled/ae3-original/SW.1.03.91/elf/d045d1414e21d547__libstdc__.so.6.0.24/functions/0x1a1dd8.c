@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: __cxxabiv1::__pointer_type_info::__is_pointer_p
 // address: 0x1a1dd8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 instance、startAnimationTimer 的调用。
 // rea decompile_all
 // name: QUnifiedTimer::pauseAnimationTimer
 // address: 0x193350

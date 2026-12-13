@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 PhoneFtpBandwidth。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getPhoneFtpBandwidth
 // address: 0x23c298

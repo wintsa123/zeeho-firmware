@@ -1,3 +1,4 @@
+// 功能：设置 sigint_handler。
 // rea decompile_all
 // name: set_sigint_handler
 // address: 0x44c020

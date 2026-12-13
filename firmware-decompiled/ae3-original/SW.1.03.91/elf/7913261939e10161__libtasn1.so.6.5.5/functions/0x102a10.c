@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_strerror，不传入参数。
 // rea decompile_all
 // name: asn1_strerror
 // address: 0x102a10

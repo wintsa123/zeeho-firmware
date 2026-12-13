@@ -1,3 +1,4 @@
+// 功能：将调用转交给 animationFinished。
 // rea decompile_all
 // name: QQuickAbstractAnimationPrivate::animationFinished
 // address: 0x226908

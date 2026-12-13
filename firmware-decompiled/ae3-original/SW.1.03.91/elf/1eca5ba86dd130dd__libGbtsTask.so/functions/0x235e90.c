@@ -1,3 +1,4 @@
+// 功能：将调用转交给 at_sender_on_ok，不传入参数。
 // rea decompile_all
 // name: at_sender_on_ok
 // address: 0x235e90

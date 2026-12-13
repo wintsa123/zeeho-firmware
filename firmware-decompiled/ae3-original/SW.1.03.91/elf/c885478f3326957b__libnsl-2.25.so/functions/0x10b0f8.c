@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_string、xdr_uint32_t 的调用。
 // rea decompile_all
 // name: FUN_0010b0f8
 // address: 0x10b0f8

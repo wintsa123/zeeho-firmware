@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hashtable_iterator_advance 的调用。
 // rea decompile_all
 // name: hashtable_iterator_remove
 // address: 0x43b2f4

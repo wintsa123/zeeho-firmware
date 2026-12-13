@@ -1,3 +1,4 @@
+// 功能：UpgradeService：判断是否为 DownloadRunning。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::isDownloadRunning
 // address: 0x27e49c

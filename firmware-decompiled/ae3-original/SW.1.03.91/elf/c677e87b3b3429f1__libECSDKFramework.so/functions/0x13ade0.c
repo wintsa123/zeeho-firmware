@@ -1,3 +1,4 @@
+// 功能：ECAsyncEventBase：启动 Thread。
 // rea decompile_all
 // name: ECAsyncEventBase::startThread
 // address: 0x13ade0

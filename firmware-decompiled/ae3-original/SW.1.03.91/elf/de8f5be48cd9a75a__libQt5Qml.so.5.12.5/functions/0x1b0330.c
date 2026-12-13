@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 cosh。
 // rea decompile_all
 // name: <EXTERNAL>::cosh
 // address: 0x1b0330

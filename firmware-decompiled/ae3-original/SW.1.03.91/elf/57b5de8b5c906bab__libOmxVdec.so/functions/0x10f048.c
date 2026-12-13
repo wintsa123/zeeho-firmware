@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 printf、pthread_mutex_unlock 的调用。
 // rea decompile_all
 // name: OmxReleaseMutex
 // address: 0x10f048

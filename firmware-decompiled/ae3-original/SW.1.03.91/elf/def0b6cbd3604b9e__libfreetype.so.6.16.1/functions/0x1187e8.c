@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 == 0。
 // rea decompile_all
 // name: FT_Get_Var_Design_Coordinates
 // address: 0x1187e8

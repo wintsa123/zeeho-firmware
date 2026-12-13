@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 end 的调用。
 // rea decompile_all
 // name: mmi::weather::WeatherInfoSerializer::append<unsigned_int>
 // address: 0x1b2624

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)this + ((long)*(int *)(this + 8) + 7) * 8 的值。
 // rea decompile_all
 // name: QV4::PersistentValueStorage::Iterator::operator*
 // address: 0x216684

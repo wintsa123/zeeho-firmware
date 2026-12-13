@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x74) 的值。
 // rea decompile_all
 // name: QOpenGLTexture::maximumAnisotropy
 // address: 0x3b9294

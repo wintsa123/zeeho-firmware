@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformGraphicsBuffer 对象。
 // rea decompile_all
 // name: QPlatformGraphicsBuffer::~QPlatformGraphicsBuffer
 // address: 0x1eae80

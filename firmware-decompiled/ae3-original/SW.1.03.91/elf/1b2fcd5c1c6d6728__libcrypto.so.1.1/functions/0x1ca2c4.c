@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_dup 并返回其结果。
 // rea decompile_all
 // name: DSAparams_dup
 // address: 0x1ca2c4

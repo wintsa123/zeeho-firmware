@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 BlueBufferSize。
 // rea decompile_all
 // name: QSurfaceFormat::setBlueBufferSize
 // address: 0x204c6c

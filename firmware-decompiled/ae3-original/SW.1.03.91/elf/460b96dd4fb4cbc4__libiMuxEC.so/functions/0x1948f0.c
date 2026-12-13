@@ -1,3 +1,4 @@
+// 功能：调用 X509_NAME_add_entry_by_txt 并返回其结果。
 // rea decompile_all
 // name: X509_NAME_add_entry_by_txt
 // address: 0x1948f0

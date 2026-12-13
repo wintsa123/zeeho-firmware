@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemsAvailable。
 // rea decompile_all
 // name: QPlatformSharedGraphicsCache::itemsAvailable
 // address: 0x1e7160

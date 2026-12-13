@@ -1,3 +1,4 @@
+// 功能：调用 entry 并返回其结果。
 // rea decompile_all
 // name: _init
 // address: 0x100b90

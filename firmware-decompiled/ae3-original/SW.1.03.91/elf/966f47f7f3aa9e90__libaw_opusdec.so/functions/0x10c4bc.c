@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 0x2717。
 // rea decompile_all
 // name: FUN_0010c4bc
 // address: 0x10c4bc

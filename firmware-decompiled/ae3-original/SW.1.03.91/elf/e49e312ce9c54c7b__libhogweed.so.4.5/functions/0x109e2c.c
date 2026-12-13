@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_sizeinbase、__gmpz_init 的调用。
 // rea decompile_all
 // name: _nettle_generate_pocklington_prime
 // address: 0x109e2c

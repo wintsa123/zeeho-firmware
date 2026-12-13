@@ -1,3 +1,4 @@
+// 功能：调用 InputKeyConfig::hasLeftRightKeyChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006be030
 // address: 0x6be030

@@ -1,3 +1,4 @@
+// 功能：调用 d2i_OCSP_RESPID 并返回其结果。
 // rea decompile_all
 // name: d2i_OCSP_RESPID
 // address: 0x197980

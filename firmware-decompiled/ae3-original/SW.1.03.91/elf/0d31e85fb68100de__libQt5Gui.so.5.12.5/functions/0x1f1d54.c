@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 lVar1 + 0x28。
 // rea decompile_all
 // name: QAccessibleActionInterface::toggleAction
 // address: 0x1f1d54

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 animationActualTotalDuration。
 // rea decompile_all
 // name: QSequentialAnimationGroupJob::animationActualTotalDuration
 // address: 0x1ad950

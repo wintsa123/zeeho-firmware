@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x3a 处的操作。
 // rea decompile_all
 // name: rtnl_addr_set_scope
 // address: 0x11ec4c

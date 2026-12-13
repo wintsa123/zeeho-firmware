@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScCmGetSecurityConfIndNullS，不传入参数。
 // rea decompile_all
 // name: CsrBtScCmGetSecurityConfIndNullS
 // address: 0x2362d0

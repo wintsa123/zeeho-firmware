@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_004d7da0。
 // rea decompile_all
 // name: sm_aes_generate_hash
 // address: 0x4d8480

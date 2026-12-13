@@ -1,3 +1,4 @@
+// 功能：QQuickSwipe：设置 Transition。
 // rea decompile_all
 // name: QQuickSwipe::setTransition
 // address: 0x188e80

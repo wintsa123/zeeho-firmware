@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ip6tc_builtin，不传入参数。
 // rea decompile_all
 // name: ip6tc_builtin
 // address: 0x101a10

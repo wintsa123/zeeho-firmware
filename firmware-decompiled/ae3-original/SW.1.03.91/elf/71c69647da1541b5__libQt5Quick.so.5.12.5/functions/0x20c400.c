@@ -1,3 +1,4 @@
+// 功能：QSGMaterialShaderPrivate：加载 ShaderSource。
 // rea decompile_all
 // name: QSGMaterialShaderPrivate::loadShaderSource
 // address: 0x20c400

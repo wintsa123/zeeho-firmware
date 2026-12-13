@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: fjson_object_iter_peek_value
 // address: 0x104288

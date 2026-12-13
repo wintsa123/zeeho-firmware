@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_pop_front_aux。
 // rea decompile_all
 // name: std::deque<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_pop_front_aux
 // address: 0x1eb150

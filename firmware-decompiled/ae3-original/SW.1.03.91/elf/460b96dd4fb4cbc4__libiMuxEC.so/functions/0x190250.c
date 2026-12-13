@@ -1,3 +1,4 @@
+// 功能：调用 d2i_RSA_PSS_PARAMS 并返回其结果。
 // rea decompile_all
 // name: d2i_RSA_PSS_PARAMS
 // address: 0x190250

@@ -1,3 +1,4 @@
+// 功能：处理 HciEvt 事件。
 // rea decompile_all
 // name: onHciEvt
 // address: 0x244aa0

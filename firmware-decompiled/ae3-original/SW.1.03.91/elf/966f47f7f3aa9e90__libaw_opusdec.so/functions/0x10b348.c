@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opus_custom_mode_create 的调用。
 // rea decompile_all
 // name: celt_decoder_get_size
 // address: 0x10b348

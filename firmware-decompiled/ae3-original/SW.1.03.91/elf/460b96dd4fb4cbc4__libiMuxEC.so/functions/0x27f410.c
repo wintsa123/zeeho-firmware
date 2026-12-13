@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_1 == 1。
 // rea decompile_all
 // name: CMS_RecipientInfo_kari_get0_ctx
 // address: 0x27f410

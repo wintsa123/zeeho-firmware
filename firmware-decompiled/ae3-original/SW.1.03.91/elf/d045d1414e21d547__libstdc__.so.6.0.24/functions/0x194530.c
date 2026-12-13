@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_time_formats。
 // rea decompile_all
 // name: std::__timepunct<wchar_t>::_M_time_formats
 // address: 0x194530

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __j0l_finite 的调用。
 // rea decompile_all
 // name: j0l
 // address: 0x1096b8

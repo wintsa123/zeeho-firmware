@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::audio::AudioEffectCPListener>::construct<mmi::audio::AudioEffectCPListener,mmi::audio::AudioEffectService*>
 // address: 0x1b37a0

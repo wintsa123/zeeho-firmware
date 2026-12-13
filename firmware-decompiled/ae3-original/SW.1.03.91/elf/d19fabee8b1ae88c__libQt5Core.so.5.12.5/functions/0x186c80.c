@@ -1,3 +1,4 @@
+// 功能：QDateTimeParser：设置 Digit。
 // rea decompile_all
 // name: QDateTimeParser::setDigit
 // address: 0x186c80

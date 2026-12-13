@@ -1,3 +1,4 @@
+// 功能：调用 QQuickRangeSlider::fromChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e1dd8
 // address: 0x1e1dd8

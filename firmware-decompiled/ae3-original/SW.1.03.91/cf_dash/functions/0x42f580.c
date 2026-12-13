@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::player::defaultVideoPlayer。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::player::defaultVideoPlayer
 // address: 0x42f580

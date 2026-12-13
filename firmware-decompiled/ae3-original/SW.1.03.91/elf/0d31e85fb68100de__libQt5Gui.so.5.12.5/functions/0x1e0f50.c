@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isBound。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::isBound
 // address: 0x1e0f50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0013a948。
 // rea decompile_all
 // name: rtnl_neigh_build_delete_request
 // address: 0x13af84

@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 OTAUpdateRequestDownload 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onOTAUpdateRequestDownload
 // address: 0x149690

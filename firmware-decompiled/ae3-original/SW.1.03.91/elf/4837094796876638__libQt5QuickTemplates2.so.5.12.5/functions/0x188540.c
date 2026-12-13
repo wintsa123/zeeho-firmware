@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::clip。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::clip
 // address: 0x188540

@@ -1,3 +1,4 @@
+// 功能：析构 QWindowSystemEventHandler 对象。
 // rea decompile_all
 // name: QWindowSystemEventHandler::~QWindowSystemEventHandler
 // address: 0x1f677c

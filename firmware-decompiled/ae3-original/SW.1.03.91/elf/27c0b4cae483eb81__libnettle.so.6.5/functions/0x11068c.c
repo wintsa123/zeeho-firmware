@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 bVar5 ^ 1。
 // rea decompile_all
 // name: nettle_des_set_key
 // address: 0x11068c

@@ -1,3 +1,4 @@
+// 功能：PXC：发送 NightMode。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendNightMode
 // address: 0x20b7c0

@@ -1,3 +1,4 @@
+// 功能：Config：处理 Error。
 // rea decompile_all
 // name: libconfig::Config::handleError
 // address: 0x1082c0

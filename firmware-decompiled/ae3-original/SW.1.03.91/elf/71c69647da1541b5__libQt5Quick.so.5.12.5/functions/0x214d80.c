@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObject::thread。
 // rea decompile_all
 // name: <EXTERNAL>::QObject::thread
 // address: 0x214d80

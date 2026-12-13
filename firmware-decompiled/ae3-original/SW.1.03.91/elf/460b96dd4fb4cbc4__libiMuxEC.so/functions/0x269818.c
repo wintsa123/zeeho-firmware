@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_get_ext_d2i、X509_get_subject_name 的调用。
 // rea decompile_all
 // name: X509_get1_email
 // address: 0x269818

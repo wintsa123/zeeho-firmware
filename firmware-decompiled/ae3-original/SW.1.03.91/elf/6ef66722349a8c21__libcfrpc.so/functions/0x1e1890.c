@@ -1,3 +1,4 @@
+// 功能：构造 context 对象。
 // rea decompile_all
 // name: asio::detail::call_stack<asio::detail::thread_context,asio::detail::thread_info_base>::context::context
 // address: 0x1e1890

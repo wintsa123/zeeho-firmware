@@ -1,3 +1,4 @@
+// 功能：NetLinkManager：关闭 NetLinkService。
 // rea decompile_all
 // name: CarbitECSDK::NetLinkManager::closeNetLinkService
 // address: 0x1e48f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::splitRef、QString::startsWith 的调用。
 // rea decompile_all
 // name: QCss::StyleSelector::basicSelectorMatches
 // address: 0x2dc500

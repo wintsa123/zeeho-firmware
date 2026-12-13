@@ -1,3 +1,4 @@
+// 功能：DeviceManager：查询 Devices。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::queryDevices
 // address: 0x237598

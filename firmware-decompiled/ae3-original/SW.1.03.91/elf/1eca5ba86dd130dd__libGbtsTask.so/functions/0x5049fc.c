@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 param_2 偏移 4 处的操作。
 // rea decompile_all
 // name: CsrUInt16ToHex
 // address: 0x5049fc

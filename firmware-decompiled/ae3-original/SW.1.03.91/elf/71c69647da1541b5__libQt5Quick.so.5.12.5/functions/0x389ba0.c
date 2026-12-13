@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSprite 的 frameRateVariationChanged 信号。
 // rea decompile_all
 // name: QQuickSprite::frameRateVariationChanged
 // address: 0x389ba0

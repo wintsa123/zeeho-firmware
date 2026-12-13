@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __platform_driver_register。
 // rea decompile_all
 // name: FUN_00102324
 // address: 0x102324

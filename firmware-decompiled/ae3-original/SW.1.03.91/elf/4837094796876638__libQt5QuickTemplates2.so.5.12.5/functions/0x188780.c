@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snapModeChanged。
 // rea decompile_all
 // name: QQuickSlider::snapModeChanged
 // address: 0x188780

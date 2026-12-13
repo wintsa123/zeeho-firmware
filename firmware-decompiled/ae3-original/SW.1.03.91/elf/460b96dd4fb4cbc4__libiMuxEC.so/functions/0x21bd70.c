@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_1 & 0xffff) * 2 - param_2 的值。
 // rea decompile_all
 // name: dtls1_get_queue_priority
 // address: 0x21bd70

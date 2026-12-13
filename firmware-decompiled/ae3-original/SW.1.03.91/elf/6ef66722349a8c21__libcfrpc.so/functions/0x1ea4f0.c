@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::thread_info_base::allocate<asio::detail::thread_info_base::cancellation_signal_tag>
 // address: 0x1ea4f0

@@ -1,3 +1,4 @@
+// 功能：析构 runtime_error 对象。
 // rea decompile_all
 // name: std::runtime_error::~runtime_error
 // address: 0x1a59b0

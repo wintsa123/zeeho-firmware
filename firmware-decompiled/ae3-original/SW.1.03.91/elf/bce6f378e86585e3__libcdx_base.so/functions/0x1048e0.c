@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 bzero。
 // rea decompile_all
 // name: <EXTERNAL>::bzero
 // address: 0x1048e0

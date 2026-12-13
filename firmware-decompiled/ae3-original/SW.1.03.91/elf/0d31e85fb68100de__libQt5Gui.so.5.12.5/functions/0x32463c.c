@@ -1,3 +1,4 @@
+// 功能：析构 QVectorPath 对象。
 // rea decompile_all
 // name: QVectorPath::~QVectorPath
 // address: 0x32463c

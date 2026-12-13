@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _RCInitPic，不传入参数。
 // rea decompile_all
 // name: _RCInitPic
 // address: 0x1055c0

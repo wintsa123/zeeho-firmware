@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHciReassembleVendorSpecificEvents，不传入参数。
 // rea decompile_all
 // name: CsrHciReassembleVendorSpecificEvents
 // address: 0x23cc10

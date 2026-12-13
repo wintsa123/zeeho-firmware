@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 parentItem、QQuickItem::window 的调用。
 // rea decompile_all
 // name: QQuickPointerHandler::parentContains
 // address: 0x3ae964

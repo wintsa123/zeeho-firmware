@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindowPrivate::shareContext。
 // rea decompile_all
 // name: <EXTERNAL>::QWindowPrivate::shareContext
 // address: 0x20c480

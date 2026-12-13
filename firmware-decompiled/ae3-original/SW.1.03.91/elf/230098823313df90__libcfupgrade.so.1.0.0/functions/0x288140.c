@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_access 的调用。
 // rea decompile_all
 // name: std::_Any_data::_M_access<std::__future_base::_State_baseV2::_Setter<bool,bool&&>>
 // address: 0x288140

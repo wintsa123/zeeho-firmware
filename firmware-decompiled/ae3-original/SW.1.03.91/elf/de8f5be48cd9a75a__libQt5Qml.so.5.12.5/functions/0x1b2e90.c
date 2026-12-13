@@ -1,3 +1,4 @@
+// 功能：CompilationUnit：加载 FromDisk。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::loadFromDisk
 // address: 0x1b2e90

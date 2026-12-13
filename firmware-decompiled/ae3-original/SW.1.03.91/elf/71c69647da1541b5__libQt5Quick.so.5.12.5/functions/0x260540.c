@@ -1,3 +1,4 @@
+// 功能：QSGNode：移除 AllChildNodes。
 // rea decompile_all
 // name: QSGNode::removeAllChildNodes
 // address: 0x260540

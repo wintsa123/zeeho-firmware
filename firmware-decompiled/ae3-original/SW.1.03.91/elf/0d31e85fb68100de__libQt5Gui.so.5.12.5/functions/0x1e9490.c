@@ -1,3 +1,4 @@
+// 功能：QTextCursorPrivate：设置 CharFormat。
 // rea decompile_all
 // name: QTextCursorPrivate::setCharFormat
 // address: 0x1e9490

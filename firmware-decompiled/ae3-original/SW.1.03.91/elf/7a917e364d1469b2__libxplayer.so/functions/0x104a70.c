@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompSetMediaDataSource 并返回其结果。
 // rea decompile_all
 // name: DemuxCompSetMediaDataSource
 // address: 0x104a70

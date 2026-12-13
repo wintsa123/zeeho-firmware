@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemViewAttached::prevSectionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0035e5ac
 // address: 0x35e5ac

@@ -1,3 +1,4 @@
+// 功能：QDateTime：设置 TimeSpec。
 // rea decompile_all
 // name: QDateTime::setTimeSpec
 // address: 0x189440

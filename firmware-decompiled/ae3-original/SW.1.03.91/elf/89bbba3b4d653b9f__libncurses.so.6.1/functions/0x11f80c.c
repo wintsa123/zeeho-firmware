@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、strdup 的调用。
 // rea decompile_all
 // name: slk_set_sp
 // address: 0x11f80c

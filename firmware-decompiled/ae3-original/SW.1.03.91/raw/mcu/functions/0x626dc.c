@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *DAT_0006275c 分派处理分支。
 // rea decompile_all
 // name: FUN_000626dc
 // address: 0x626dc

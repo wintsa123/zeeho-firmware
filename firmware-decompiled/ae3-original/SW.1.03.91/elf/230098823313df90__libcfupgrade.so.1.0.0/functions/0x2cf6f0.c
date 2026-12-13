@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::upgrade::UpgradeRpcClientListener>::shared_ptr<std::allocator<mmi::upgrade::UpgradeRpcClientListener>,mmi::upgrade::UpgradeManager*>
 // address: 0x2cf6f0

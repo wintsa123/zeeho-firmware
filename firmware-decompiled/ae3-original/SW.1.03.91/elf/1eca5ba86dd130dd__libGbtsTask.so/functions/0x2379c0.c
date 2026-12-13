@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScSmIoCapabilityRequestIndRebondingS，不传入参数。
 // rea decompile_all
 // name: CsrBtScSmIoCapabilityRequestIndRebondingS
 // address: 0x2379c0

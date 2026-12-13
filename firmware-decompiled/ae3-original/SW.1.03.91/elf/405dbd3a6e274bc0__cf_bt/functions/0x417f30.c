@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::openOrCreateStorage。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::openOrCreateStorage
 // address: 0x417f30

@@ -1,3 +1,4 @@
+// 功能：vector：清除内容。
 // rea decompile_all
 // name: std::vector<S19Segment,std::allocator<S19Segment>>::clear
 // address: 0x2a5558

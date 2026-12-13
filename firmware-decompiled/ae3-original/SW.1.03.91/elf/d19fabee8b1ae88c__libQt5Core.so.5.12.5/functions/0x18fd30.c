@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromVariantMap。
 // rea decompile_all
 // name: QCborMap::fromVariantMap
 // address: 0x18fd30

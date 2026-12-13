@@ -1,3 +1,4 @@
+// 功能：构造 QQuickToolSeparator 对象。
 // rea decompile_all
 // name: QQuickToolSeparator::QQuickToolSeparator
 // address: 0x1d6998

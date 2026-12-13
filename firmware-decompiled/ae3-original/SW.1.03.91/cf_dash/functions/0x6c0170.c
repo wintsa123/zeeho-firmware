@@ -1,3 +1,4 @@
+// 功能：发出 BtConnectData 的 signalBluetoothConnected 信号。
 // rea decompile_all
 // name: BtConnectData::signalBluetoothConnected
 // address: 0x6c0170

@@ -1,3 +1,4 @@
+// 功能：将 0 写入 this 偏移 0x10 处的字段。
 // rea decompile_all
 // name: std::string::_Rep::_M_set_sharable
 // address: 0x1072228

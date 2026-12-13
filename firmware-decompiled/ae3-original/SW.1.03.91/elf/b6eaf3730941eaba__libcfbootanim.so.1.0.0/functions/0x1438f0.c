@@ -1,3 +1,4 @@
+// 功能：BootAnimationService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::onRpcRequest
 // address: 0x1438f0

@@ -1,3 +1,4 @@
+// 功能：CallBackEventManager：处理 PhoneAppExited。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::handlePhoneAppExited
 // address: 0x1358a0

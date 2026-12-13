@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：重置 Down。
 // rea decompile_all
 // name: QQuickAbstractButton::resetDown
 // address: 0x18b014

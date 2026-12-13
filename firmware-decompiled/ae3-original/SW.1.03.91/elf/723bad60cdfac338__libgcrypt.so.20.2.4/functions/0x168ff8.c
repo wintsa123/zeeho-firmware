@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_mpi_point_new。
 // rea decompile_all
 // name: FUN_00168ff8
 // address: 0x168ff8

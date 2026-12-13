@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasMatch。
 // rea decompile_all
 // name: QRegularExpressionMatch::hasMatch
 // address: 0x18f400

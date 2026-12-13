@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QMetaObject::constructor
 // address: 0x2cf4e8

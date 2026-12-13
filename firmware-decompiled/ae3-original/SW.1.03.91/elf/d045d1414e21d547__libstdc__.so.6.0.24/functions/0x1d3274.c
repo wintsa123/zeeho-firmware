@@ -1,3 +1,4 @@
+// 功能：condition_variable：通知 all。
 // rea decompile_all
 // name: std::condition_variable::notify_all
 // address: 0x1d3274

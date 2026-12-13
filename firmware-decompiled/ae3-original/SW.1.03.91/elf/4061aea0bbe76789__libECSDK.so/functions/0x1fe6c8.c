@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：打开 MirrorConnection。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::openMirrorConnection
 // address: 0x1fe6c8

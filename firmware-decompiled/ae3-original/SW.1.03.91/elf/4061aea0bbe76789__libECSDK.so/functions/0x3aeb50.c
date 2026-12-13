@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __is_ios_failure_handler、__cxxabiv1::__class_type_info::__do_upcast 的调用。
 // rea decompile_all
 // name: std::__iosfail_type_info::__do_upcast
 // address: 0x3aeb50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reduceCacheFrameCount。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayBuffer::reduceCacheFrameCount
 // address: 0x1369a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nettle_chacha_crypt 的调用。
 // rea decompile_all
 // name: nettle_chacha_poly1305_decrypt
 // address: 0x11010c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getpartitions_num。
 // rea decompile_all
 // name: <EXTERNAL>::getpartitions_num
 // address: 0x4013b0

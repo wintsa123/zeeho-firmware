@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObjectPrivate::absoluteSignalCount。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObjectPrivate::absoluteSignalCount
 // address: 0x1b66c0

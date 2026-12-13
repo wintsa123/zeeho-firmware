@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 reset_internal_getopt、internal_getopt 的调用。
 // rea decompile_all
 // name: FUN_00464b84
 // address: 0x464b84

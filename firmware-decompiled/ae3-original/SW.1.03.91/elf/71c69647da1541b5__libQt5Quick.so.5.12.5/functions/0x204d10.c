@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：设置 ImplicitLayoutMirror。
 // rea decompile_all
 // name: QQuickItemPrivate::setImplicitLayoutMirror
 // address: 0x204d10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_baudrate 的调用。
 // rea decompile_all
 // name: FUN_0017e8a0
 // address: 0x17e8a0

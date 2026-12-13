@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ttyname_r。
 // rea decompile_all
 // name: <EXTERNAL>::ttyname_r
 // address: 0x406320

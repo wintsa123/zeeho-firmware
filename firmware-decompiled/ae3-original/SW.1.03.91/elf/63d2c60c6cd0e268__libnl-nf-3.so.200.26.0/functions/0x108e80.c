@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_log_msg_set_seq，不传入参数。
 // rea decompile_all
 // name: nfnl_log_msg_set_seq
 // address: 0x108e80

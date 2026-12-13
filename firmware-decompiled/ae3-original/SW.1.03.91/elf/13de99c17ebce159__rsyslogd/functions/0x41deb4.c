@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fjson_object_new_int64、es_str2cstr 的调用。
 // rea decompile_all
 // name: msgSetJSONFromVar
 // address: 0x41deb4

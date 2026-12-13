@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::cp::CpUartHandler>::shared_ptr<std::allocator<mmi::cp::CpUartHandler>,char_const(&)[11],cfcp_adv_channel_t>
 // address: 0x2021dc

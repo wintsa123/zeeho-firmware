@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffect：设置 Mesh。
 // rea decompile_all
 // name: QQuickShaderEffect::setMesh
 // address: 0x209520

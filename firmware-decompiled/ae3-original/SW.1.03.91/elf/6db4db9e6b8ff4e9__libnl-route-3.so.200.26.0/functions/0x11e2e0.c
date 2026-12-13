@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_get_binary_addr、nlmsg_alloc_simple 的调用。
 // rea decompile_all
 // name: FUN_0011e2e0
 // address: 0x11e2e0

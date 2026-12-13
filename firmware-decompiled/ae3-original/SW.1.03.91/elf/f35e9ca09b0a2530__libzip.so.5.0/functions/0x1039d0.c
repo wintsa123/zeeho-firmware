@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_error_set，不传入参数。
 // rea decompile_all
 // name: zip_error_set
 // address: 0x1039d0

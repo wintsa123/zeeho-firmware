@@ -1,3 +1,4 @@
+// 功能：map：按下标访问元素。
 // rea decompile_all
 // name: std::map<mmi::input::KeyCode,mmi::input::KeyState,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>>::operator[]
 // address: 0x16c5a0

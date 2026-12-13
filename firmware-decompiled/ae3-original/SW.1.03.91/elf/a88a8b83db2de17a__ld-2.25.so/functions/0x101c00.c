@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_next_ld_env_entry、memcmp 的调用。
 // rea decompile_all
 // name: dl_main
 // address: 0x101c00

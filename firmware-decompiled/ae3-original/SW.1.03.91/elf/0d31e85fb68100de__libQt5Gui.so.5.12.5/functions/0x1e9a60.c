@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toSubpathPolygons。
 // rea decompile_all
 // name: QPainterPath::toSubpathPolygons
 // address: 0x1e9a60

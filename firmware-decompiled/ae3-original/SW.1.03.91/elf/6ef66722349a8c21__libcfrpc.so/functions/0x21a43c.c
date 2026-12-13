@@ -1,3 +1,4 @@
+// 功能：将调用转交给 query_fn_void。
 // rea decompile_all
 // name: asio::execution::detail::any_executor_base::query_fn_impl<void,asio::execution::prefer_only<asio::execution::detail::outstanding_work::tracked_t<0>>>
 // address: 0x21a43c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_CTX_remove_session 的调用。
 // rea decompile_all
 // name: ssl3_send_alert
 // address: 0x211a20

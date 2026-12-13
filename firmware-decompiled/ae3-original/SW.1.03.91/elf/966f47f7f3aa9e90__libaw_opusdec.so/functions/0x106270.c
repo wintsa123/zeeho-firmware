@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_NLSF2A，不传入参数。
 // rea decompile_all
 // name: silk_NLSF2A
 // address: 0x106270

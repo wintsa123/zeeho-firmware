@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 dVar1 != 365.0。
 // rea decompile_all
 // name: FUN_00224fd0
 // address: 0x224fd0

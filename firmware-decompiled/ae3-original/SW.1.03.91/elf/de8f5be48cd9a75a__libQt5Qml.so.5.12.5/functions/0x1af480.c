@@ -1,3 +1,4 @@
+// 功能：构造 QQmlComponentAttached 对象。
 // rea decompile_all
 // name: QQmlComponentAttached::QQmlComponentAttached
 // address: 0x1af480

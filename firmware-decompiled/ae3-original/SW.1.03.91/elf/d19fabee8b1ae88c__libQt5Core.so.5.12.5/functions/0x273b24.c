@@ -1,3 +1,4 @@
+// 功能：析构 QUrlQuery 对象。
 // rea decompile_all
 // name: QUrlQuery::~QUrlQuery
 // address: 0x273b24

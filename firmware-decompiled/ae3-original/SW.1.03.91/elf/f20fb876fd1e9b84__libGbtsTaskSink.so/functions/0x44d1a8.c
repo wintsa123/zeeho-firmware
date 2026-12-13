@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_HCI_READ_LOCAL_SUPP_FEATURES_REQ_T 消息。
 // rea decompile_all
 // name: DM_HCI_READ_LOCAL_SUPP_FEATURES_REQ_TSer
 // address: 0x44d1a8

@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 MirrorRequestReconnect 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onMirrorRequestReconnect
 // address: 0x146c48

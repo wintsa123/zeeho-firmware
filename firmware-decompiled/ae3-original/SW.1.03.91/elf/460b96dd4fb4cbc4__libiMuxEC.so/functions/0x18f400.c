@@ -1,3 +1,4 @@
+// 功能：调用 DH_compute_key_padded 并返回其结果。
 // rea decompile_all
 // name: DH_compute_key_padded
 // address: 0x18f400

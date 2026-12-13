@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: BIO_get_retry_reason
 // address: 0x194594

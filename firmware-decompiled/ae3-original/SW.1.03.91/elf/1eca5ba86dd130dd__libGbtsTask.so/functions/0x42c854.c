@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWritePageToCfm 消息。
 // rea decompile_all
 // name: CsrBtCmWritePageToCfmSer
 // address: 0x42c854

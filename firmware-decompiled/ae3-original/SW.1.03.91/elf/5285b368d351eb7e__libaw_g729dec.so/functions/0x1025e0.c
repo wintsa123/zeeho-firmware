@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pit_pst_filt，不传入参数。
 // rea decompile_all
 // name: pit_pst_filt
 // address: 0x1025e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpf_neg、__gmpf_set 的调用。
 // rea decompile_all
 // name: __gmpf_sub
 // address: 0x10ea08

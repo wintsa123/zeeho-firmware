@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_get_mtu、rtnl_tc_get_linktype 的调用。
 // rea decompile_all
 // name: rtnl_tc_build_rate_table
 // address: 0x1473a8

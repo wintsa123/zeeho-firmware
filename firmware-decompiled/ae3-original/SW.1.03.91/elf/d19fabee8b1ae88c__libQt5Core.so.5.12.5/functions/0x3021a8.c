@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::resize、QString::reallocData 的调用。
 // rea decompile_all
 // name: QTextDecoder::toUnicode
 // address: 0x3021a8

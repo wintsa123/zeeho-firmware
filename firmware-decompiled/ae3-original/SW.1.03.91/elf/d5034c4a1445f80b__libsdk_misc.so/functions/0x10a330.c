@@ -1,3 +1,4 @@
+// 功能：调用 alignment 并返回其结果。
 // rea decompile_all
 // name: android::HexDump::alignment
 // address: 0x10a330

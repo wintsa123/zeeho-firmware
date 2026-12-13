@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_type、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_00254884
 // address: 0x254884

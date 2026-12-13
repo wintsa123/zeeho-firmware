@@ -1,3 +1,4 @@
+// 功能：NotificationInfo：初始化 NotifivationInfo。
 // rea decompile_all
 // name: mmi::notification::NotificationInfo::initNotifivationInfo
 // address: 0x180fb0

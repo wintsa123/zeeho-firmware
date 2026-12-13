@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: PROFESSION_INFO_get0_namingAuthority
 // address: 0x28501c

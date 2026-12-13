@@ -1,3 +1,4 @@
+// 功能：QThread：判断是否为 Finished。
 // rea decompile_all
 // name: QThread::isFinished
 // address: 0x1a3964

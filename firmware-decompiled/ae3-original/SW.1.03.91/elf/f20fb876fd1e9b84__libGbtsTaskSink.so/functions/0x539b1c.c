@@ -1,3 +1,4 @@
+// 功能：关闭 serial_socket。
 // rea decompile_all
 // name: close_serial_socket
 // address: 0x539b1c

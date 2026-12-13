@@ -1,3 +1,4 @@
+// 功能：QByteArray：插入元素。
 // rea decompile_all
 // name: QByteArray::insert
 // address: 0x189e60

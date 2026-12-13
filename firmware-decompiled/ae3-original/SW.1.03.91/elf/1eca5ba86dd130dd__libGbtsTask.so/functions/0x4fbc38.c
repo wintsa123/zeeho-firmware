@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemFree、pdestroy_array 的调用。
 // rea decompile_all
 // name: dm_free_upstream_primitive
 // address: 0x4fbc38

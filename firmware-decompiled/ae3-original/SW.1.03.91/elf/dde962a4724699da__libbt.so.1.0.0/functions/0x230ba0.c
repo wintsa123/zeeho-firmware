@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFFuture<mmi::bt::PlayMode>>>::construct<mmi::utils::CFFuture<mmi::bt::PlayMode>,std::shared_ptr<mmi::utils::CFSharedState<mmi::bt::PlayMode>>&>
 // address: 0x230ba0

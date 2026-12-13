@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usb_read。
 // rea decompile_all
 // name: usb_read
 // address: 0x18e870

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0044c294。
 // rea decompile_all
 // name: maybe_set_debug_trap
 // address: 0x44c2ac

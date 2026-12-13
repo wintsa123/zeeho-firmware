@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPropertyData。
 // rea decompile_all
 // name: QQmlBinding::getPropertyData
 // address: 0x1b6090

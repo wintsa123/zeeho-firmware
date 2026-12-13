@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontEngine::canRender。
 // rea decompile_all
 // name: <EXTERNAL>::QFontEngine::canRender
 // address: 0x117c30

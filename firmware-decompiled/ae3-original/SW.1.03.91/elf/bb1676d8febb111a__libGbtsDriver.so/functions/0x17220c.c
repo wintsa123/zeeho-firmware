@@ -1,3 +1,4 @@
+// 功能：检查 wifi_delay。
 // rea decompile_all
 // name: check_wifi_delay
 // address: 0x17220c

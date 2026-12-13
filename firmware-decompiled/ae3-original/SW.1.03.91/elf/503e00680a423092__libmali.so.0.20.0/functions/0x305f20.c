@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003a3900、FUN_003a52c0。
 // rea decompile_all
 // name: egl_color_buffer_map
 // address: 0x305f20

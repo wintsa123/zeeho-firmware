@@ -1,3 +1,4 @@
+// 功能：将调用转交给 valueChanged。
 // rea decompile_all
 // name: QQuickProgressBar::valueChanged
 // address: 0x182d60

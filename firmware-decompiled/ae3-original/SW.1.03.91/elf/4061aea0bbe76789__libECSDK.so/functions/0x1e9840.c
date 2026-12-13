@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asUInt64。
 // rea decompile_all
 // name: Json::Value::asUInt64
 // address: 0x1e9840

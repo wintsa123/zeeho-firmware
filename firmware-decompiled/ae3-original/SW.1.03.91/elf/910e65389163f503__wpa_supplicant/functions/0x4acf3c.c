@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_hdr、nlmsg_data 的调用。
 // rea decompile_all
 // name: FUN_004acf3c
 // address: 0x4acf3c

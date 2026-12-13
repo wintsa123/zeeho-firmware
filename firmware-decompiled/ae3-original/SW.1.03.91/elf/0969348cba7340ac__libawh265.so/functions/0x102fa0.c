@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HevcShowScalingListData。
 // rea decompile_all
 // name: HevcShowScalingListData
 // address: 0x102fa0

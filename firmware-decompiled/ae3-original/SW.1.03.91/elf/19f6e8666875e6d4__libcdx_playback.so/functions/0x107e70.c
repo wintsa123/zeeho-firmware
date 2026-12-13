@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompReturnPicture 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompReturnPicture
 // address: 0x107e70

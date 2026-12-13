@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::data、std::string::size 的调用。
 // rea decompile_all
 // name: std::money_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::_M_insert<true>
 // address: 0x222670

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_new_fp、X509V3_EXT_print 的调用。
 // rea decompile_all
 // name: X509V3_EXT_print_fp
 // address: 0x2c9960

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__once_call_impl<std::_Bind_simple<void(*())()>>
 // address: 0xb2fd18

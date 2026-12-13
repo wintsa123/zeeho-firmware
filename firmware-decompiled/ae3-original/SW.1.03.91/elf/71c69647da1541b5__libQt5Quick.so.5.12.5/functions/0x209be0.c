@@ -1,3 +1,4 @@
+// 功能：将调用转交给 derefFromEffectItem。
 // rea decompile_all
 // name: QQuickItemPrivate::derefFromEffectItem
 // address: 0x209be0

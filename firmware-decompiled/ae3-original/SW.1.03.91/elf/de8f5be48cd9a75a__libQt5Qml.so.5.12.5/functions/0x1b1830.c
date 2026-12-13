@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sinh。
 // rea decompile_all
 // name: <EXTERNAL>::sinh
 // address: 0x1b1830

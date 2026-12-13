@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_parse_colors，不传入参数。
 // rea decompile_all
 // name: _rl_parse_colors
 // address: 0x1157e0

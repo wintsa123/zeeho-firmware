@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：更新 FBOSize。
 // rea decompile_all
 // name: QSGDefaultPainterNode::updateFBOSize
 // address: 0x215eb0

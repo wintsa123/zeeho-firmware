@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_is_mem_check_on 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_is_mem_check_on
 // address: 0x192bf0

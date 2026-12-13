@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、fork 的调用。
 // rea decompile_all
 // name: FUN_004097e4
 // address: 0x4097e4

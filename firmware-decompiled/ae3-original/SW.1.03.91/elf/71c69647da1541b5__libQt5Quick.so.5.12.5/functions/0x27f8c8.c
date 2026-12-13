@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickWindowPrivate::isRenderable、QWindow::requestUpdate 的调用。
 // rea decompile_all
 // name: FUN_0027f8c8
 // address: 0x27f8c8

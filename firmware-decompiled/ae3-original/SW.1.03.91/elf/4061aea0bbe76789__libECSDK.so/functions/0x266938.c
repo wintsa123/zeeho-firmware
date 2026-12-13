@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sort、memcmp 的调用。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::compressList
 // address: 0x266938

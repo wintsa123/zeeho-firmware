@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 streambuf::pbase、streambuf::eback 的调用。
 // rea decompile_all
 // name: std::stringbuf::seekoff
 // address: 0x1e8c54

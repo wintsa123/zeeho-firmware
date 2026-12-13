@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L_deposit_h、L_shl 的调用。
 // rea decompile_all
 // name: Scale_sig
 // address: 0x109428

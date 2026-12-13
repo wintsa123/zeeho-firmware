@@ -1,3 +1,4 @@
+// 功能：将调用转交给 requestTexture。
 // rea decompile_all
 // name: QQuickImageProvider::requestTexture
 // address: 0x20fb70

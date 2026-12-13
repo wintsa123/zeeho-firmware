@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_sock_init、socket 的调用。
 // rea decompile_all
 // name: BIO_socket
 // address: 0x191aa8

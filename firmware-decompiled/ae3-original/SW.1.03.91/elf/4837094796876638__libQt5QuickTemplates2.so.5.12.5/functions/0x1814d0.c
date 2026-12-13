@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isVertical。
 // rea decompile_all
 // name: QQuickRangeSlider::isVertical
 // address: 0x1814d0

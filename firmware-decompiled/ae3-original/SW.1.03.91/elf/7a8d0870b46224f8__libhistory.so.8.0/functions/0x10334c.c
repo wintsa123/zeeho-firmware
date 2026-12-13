@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0011823c。
 // rea decompile_all
 // name: history_is_stifled
 // address: 0x10334c

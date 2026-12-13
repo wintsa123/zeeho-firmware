@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 lVar7 偏移 0x2c8 处的操作。
 // rea decompile_all
 // name: FUN_ffffff800849fb98
 // address: 0xffffff800849fb98

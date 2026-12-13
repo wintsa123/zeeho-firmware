@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_new 的调用。
 // rea decompile_all
 // name: PKCS8_PRIV_KEY_INFO_new
 // address: 0x2590f0

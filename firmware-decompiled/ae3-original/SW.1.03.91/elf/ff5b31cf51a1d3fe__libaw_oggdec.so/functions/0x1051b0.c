@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGGaw_v_block_clear、AudioOGGaw_v_dsp_clear 的调用。
 // rea decompile_all
 // name: AudioOGGov_clear
 // address: 0x1051b0

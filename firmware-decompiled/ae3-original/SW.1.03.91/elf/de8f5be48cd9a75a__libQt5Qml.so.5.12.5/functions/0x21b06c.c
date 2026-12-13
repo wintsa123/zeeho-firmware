@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newClass 的调用。
 // rea decompile_all
 // name: FUN_0021b06c
 // address: 0x21b06c

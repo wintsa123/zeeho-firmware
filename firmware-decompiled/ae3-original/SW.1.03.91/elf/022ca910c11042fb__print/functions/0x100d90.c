@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 dispose_words。
 // rea decompile_all
 // name: <EXTERNAL>::dispose_words
 // address: 0x100d90

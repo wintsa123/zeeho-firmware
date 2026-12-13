@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_check_len、_M_allocate 的调用。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_range_insert<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>
 // address: 0x1b5dac

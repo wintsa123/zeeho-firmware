@@ -1,3 +1,4 @@
+// 功能：Muxer：添加 device。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::add_device
 // address: 0x1af038

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_value_nochange。
 // rea decompile_all
 // name: sqlite3_vtab_nochange
 // address: 0x114f40

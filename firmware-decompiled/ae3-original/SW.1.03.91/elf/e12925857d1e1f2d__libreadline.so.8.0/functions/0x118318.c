@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_clear_pending_input、rl_set_prompt 的调用。
 // rea decompile_all
 // name: readline
 // address: 0x118318

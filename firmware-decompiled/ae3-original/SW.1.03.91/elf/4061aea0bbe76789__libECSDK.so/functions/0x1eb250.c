@@ -1,3 +1,4 @@
+// 功能：添加 AndroidDevice。
 // rea decompile_all
 // name: addAndroidDevice
 // address: 0x1eb250

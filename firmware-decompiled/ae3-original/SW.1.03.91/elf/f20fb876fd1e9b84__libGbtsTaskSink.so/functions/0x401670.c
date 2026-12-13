@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 returnAclConnectionElement、BKV_Scan32Single 的调用。
 // rea decompile_all
 // name: FUN_00401670
 // address: 0x401670

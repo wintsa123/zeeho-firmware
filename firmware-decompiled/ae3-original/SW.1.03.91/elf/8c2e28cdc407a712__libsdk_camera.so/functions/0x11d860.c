@@ -1,3 +1,4 @@
+// 功能：调用 initialwaterMark 并返回其结果。
 // rea decompile_all
 // name: initialwaterMark
 // address: 0x11d860

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QFileInfo::filePath，不传入参数。
 // rea decompile_all
 // name: QDirIterator::filePath
 // address: 0x2567a8

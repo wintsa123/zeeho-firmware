@@ -1,3 +1,4 @@
+// 功能：QOpenGLPixelTransferOptions：判断是否为 LeastSignificantBitFirst。
 // rea decompile_all
 // name: QOpenGLPixelTransferOptions::isLeastSignificantBitFirst
 // address: 0x3be9e8

@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 字体。
 // rea decompile_all
 // name: QQuickPopup::resetFont
 // address: 0x1b8ee4

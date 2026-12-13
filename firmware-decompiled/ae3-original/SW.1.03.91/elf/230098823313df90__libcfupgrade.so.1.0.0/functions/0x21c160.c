@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::vector<S19Segment,std::allocator<S19Segment>>>
 // address: 0x21c160

@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateChoice：设置 Delegate。
 // rea decompile_all
 // name: QQmlDelegateChoice::setDelegate
 // address: 0x1b1eb0

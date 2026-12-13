@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_CTX_new、BN_bin2bn 的调用。
 // rea decompile_all
 // name: FUN_0048673c
 // address: 0x48673c

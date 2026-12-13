@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 NumberFlags。
 // rea decompile_all
 // name: QTextStream::setNumberFlags
 // address: 0x31aedc

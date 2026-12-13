@@ -1,3 +1,4 @@
+// 功能：LogService：读取 SourceName。
 // rea decompile_all
 // name: mmi::log::LogService::getSourceName
 // address: 0x169fe8

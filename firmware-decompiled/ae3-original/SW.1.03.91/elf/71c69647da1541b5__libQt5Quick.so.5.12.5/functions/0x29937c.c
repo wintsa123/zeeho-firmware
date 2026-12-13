@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QPainter::fillRect。
 // rea decompile_all
 // name: FUN_0029937c
 // address: 0x29937c

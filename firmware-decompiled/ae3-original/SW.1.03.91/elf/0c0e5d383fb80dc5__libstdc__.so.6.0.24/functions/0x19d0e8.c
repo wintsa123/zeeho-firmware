@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_00290f48 的操作。
 // rea decompile_all
 // name: __gnu_cxx::__pool_alloc_base::_M_get_mutex
 // address: 0x19d0e8

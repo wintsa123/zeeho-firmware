@@ -1,3 +1,4 @@
+// 功能：QUnifiedTimer：停止 AnimationDriver。
 // rea decompile_all
 // name: QUnifiedTimer::stopAnimationDriver
 // address: 0x192068

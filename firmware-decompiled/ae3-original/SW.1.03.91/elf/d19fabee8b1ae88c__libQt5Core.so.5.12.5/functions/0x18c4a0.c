@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::locale::classic。
 // rea decompile_all
 // name: <EXTERNAL>::std::locale::classic
 // address: 0x18c4a0

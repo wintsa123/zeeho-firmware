@@ -1,3 +1,4 @@
+// 功能：将调用转交给 savetty_sp，不传入参数。
 // rea decompile_all
 // name: savetty_sp
 // address: 0x113860

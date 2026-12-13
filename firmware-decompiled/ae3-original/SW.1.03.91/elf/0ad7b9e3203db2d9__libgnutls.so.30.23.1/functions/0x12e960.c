@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_record_overhead_size，不传入参数。
 // rea decompile_all
 // name: gnutls_record_overhead_size
 // address: 0x12e960

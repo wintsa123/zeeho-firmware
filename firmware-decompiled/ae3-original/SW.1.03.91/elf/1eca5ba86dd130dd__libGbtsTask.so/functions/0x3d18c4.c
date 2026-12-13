@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtScFriendlyNameValid
 // address: 0x3d18c4

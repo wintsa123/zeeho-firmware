@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontMetricsF::minLeftBearing。
 // rea decompile_all
 // name: <EXTERNAL>::QFontMetricsF::minLeftBearing
 // address: 0x203420

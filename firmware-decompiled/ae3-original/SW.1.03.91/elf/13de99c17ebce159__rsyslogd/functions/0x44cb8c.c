@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 yy_flush_buffer。
 // rea decompile_all
 // name: FUN_0044cb8c
 // address: 0x44cb8c

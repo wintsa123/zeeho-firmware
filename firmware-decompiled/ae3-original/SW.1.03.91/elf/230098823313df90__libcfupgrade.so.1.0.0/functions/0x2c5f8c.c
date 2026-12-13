@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：接收 CanFrame。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::receiveCanFrame
 // address: 0x2c5f8c

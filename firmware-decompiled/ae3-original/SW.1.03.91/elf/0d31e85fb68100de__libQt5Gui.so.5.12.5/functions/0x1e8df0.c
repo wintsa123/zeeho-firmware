@@ -1,3 +1,4 @@
+// 功能：QTextEngine：设置 Boundary。
 // rea decompile_all
 // name: QTextEngine::setBoundary
 // address: 0x1e8df0

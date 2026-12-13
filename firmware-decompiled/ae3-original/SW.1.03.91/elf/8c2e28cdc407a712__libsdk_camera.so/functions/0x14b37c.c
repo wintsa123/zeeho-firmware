@@ -1,3 +1,4 @@
+// 功能：构造 sp 对象。
 // rea decompile_all
 // name: android::sp<android::CallbackNotifier::DoSavePictureThread>::sp
 // address: 0x14b37c

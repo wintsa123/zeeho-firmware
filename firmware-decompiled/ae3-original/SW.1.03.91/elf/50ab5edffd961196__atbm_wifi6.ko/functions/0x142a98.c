@@ -1,3 +1,4 @@
+// 功能：读取 ideal_rate。
 // rea decompile_all
 // name: get_ideal_rate
 // address: 0x142a98

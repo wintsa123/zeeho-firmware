@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 iniparser_getnsec、iniparser_getsecname 的调用。
 // rea decompile_all
 // name: iniparser_dump_ini
 // address: 0x10348c

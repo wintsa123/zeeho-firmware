@@ -1,3 +1,4 @@
+// 功能：HeartService：启动 Heart。
 // rea decompile_all
 // name: HeartService::startHeart
 // address: 0x5f8250

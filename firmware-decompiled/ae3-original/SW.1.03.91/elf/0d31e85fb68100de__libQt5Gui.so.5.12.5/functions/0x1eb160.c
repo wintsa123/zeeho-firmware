@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QUnicodeTools::initScripts。
 // rea decompile_all
 // name: <EXTERNAL>::QUnicodeTools::initScripts
 // address: 0x1eb160

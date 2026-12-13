@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::utils::CFPromise<mmi::mmi_error_t>>::~allocator
 // address: 0x1965a0

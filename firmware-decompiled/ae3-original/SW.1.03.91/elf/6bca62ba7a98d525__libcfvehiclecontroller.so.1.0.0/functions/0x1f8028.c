@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 AutoHoldSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyAutoHoldSettingChanged
 // address: 0x1f8028

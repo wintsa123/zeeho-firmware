@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLConfig::Gpu::fromContext、QOpenGLConfig::gpuFeatures 的调用。
 // rea decompile_all
 // name: qgpu_features
 // address: 0x39b758

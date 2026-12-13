@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x1b8 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glPopDebugGroup
 // address: 0x274ec0

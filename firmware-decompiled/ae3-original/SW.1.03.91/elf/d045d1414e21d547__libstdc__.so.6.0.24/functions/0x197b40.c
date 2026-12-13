@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::wistream::_M_extract<long>
 // address: 0x197b40

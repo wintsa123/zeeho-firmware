@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_forward、snd1_pcm_mmap_appl_forward 的调用。
 // rea decompile_all
 // name: snd1_pcm_plugin_forward
 // address: 0x16a27c

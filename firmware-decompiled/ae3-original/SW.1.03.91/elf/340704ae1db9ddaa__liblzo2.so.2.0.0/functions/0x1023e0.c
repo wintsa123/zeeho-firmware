@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _lzo1c_store_run，不传入参数。
 // rea decompile_all
 // name: _lzo1c_store_run
 // address: 0x1023e0

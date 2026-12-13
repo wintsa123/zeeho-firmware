@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getCheckDependMsg。
 // rea decompile_all
 // name: UDSDevice::getCheckDependMsg
 // address: 0x228940

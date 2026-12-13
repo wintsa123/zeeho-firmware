@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isActive、QTimer::singleShot 的调用。
 // rea decompile_all
 // name: QWindow::alert
 // address: 0x212100

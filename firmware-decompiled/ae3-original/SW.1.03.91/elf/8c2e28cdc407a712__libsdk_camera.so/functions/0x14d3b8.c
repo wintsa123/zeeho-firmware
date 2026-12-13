@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RecordCamera::dataCallback 的调用。
 // rea decompile_all
 // name: dvr_factory::__data_cb
 // address: 0x14d3b8

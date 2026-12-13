@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mdct_sub48、iteration_loop 的调用。
 // rea decompile_all
 // name: lame_encode_mp3_frame
 // address: 0x115168

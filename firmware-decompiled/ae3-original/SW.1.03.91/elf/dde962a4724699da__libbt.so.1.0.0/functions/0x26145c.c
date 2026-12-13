@@ -1,3 +1,4 @@
+// 功能：析构 CallRecord 对象。
 // rea decompile_all
 // name: mmi::bt::CallRecord::~CallRecord
 // address: 0x26145c

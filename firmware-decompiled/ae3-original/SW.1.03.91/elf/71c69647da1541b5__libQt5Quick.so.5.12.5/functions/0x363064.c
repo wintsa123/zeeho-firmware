@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::isComponentComplete、QQuickItem::polish 的调用。
 // rea decompile_all
 // name: FUN_00363064
 // address: 0x363064

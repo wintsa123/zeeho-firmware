@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_malloc、strdup 的调用。
 // rea decompile_all
 // name: CdcMessageQueueCreate
 // address: 0x102b8c

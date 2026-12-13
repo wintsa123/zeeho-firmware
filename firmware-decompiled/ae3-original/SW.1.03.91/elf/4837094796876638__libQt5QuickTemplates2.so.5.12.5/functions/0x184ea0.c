@@ -1,3 +1,4 @@
+// 功能：将调用转交给 takeMenu。
 // rea decompile_all
 // name: QQuickMenu::takeMenu
 // address: 0x184ea0

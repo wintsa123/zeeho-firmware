@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtQml::qmlInfo 的调用。
 // rea decompile_all
 // name: FUN_002f48c4
 // address: 0x2f48c4

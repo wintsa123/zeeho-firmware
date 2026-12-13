@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DWLReleaseHw。
 // rea decompile_all
 // name: DWLReleaseHw
 // address: 0x104020

@@ -1,3 +1,4 @@
+// 功能：QOpenGLShader：判断是否为 Compiled。
 // rea decompile_all
 // name: QOpenGLShader::isCompiled
 // address: 0x3a17e0

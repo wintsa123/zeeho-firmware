@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ra8lbr_decode_init 的调用。
 // rea decompile_all
 // name: AudioCOOKra_decode_init
 // address: 0x104980

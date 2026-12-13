@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：读取 PXCIp。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::getPXCIp
 // address: 0x1fbd10

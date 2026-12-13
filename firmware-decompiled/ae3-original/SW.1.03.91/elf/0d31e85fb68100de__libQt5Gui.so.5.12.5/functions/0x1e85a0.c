@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDir::refresh。
 // rea decompile_all
 // name: <EXTERNAL>::QDir::refresh
 // address: 0x1e85a0

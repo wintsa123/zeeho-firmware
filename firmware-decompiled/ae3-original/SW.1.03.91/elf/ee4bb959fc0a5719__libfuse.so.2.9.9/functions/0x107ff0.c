@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_reply_err，不传入参数。
 // rea decompile_all
 // name: fuse_reply_err
 // address: 0x107ff0

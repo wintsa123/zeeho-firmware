@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 daemon。
 // rea decompile_all
 // name: <EXTERNAL>::daemon
 // address: 0x4021d0

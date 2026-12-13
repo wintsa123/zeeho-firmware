@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_up_ref、CRYPTO_free 的调用。
 // rea decompile_all
 // name: FUN_00129b6c
 // address: 0x129b6c

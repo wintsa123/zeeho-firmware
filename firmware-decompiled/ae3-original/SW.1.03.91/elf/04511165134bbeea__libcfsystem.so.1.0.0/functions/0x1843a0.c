@@ -1,3 +1,4 @@
+// 功能：析构 pair 对象。
 // rea decompile_all
 // name: std::pair<mmi::system::VcdmInternalModuleEnum_const,mmi::system::VcdmInternalVersion>::~pair
 // address: 0x1843a0

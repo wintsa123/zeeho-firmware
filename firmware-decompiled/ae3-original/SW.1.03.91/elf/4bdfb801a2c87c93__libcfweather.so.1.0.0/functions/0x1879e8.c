@@ -1,3 +1,4 @@
+// 功能：构造 IWeatherManager 对象。
 // rea decompile_all
 // name: mmi::weather::IWeatherManager::IWeatherManager
 // address: 0x1879e8

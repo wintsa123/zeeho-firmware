@@ -1,3 +1,4 @@
+// 功能：将调用转交给 afterAnimating。
 // rea decompile_all
 // name: QQuickWindow::afterAnimating
 // address: 0x20bbc0

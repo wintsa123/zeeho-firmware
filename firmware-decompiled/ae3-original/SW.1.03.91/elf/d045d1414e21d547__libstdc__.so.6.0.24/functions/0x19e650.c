@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __atomic_flag_for_address
 // address: 0x19e650

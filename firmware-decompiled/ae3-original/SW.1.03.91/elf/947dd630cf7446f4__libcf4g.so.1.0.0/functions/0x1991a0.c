@@ -1,3 +1,4 @@
+// 功能：FourGManager：添加 Listener。
 // rea decompile_all
 // name: mmi::four_g::FourGManager::addListener
 // address: 0x1991a0

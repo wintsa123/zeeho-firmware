@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdUtilIsUpdatedNameRequired、CsrBtSdUtilConnectCheck 的调用。
 // rea decompile_all
 // name: CsrBtSdSearchValidateNormalResult
 // address: 0x3de17c

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgConfigAudioReq 消息。
 // rea decompile_all
 // name: CsrBtHfgConfigAudioReqSer
 // address: 0x47cfc4

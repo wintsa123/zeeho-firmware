@@ -1,3 +1,4 @@
+// 功能：析构 any_io_executor 对象。
 // rea decompile_all
 // name: asio::any_io_executor::~any_io_executor
 // address: 0x20639c

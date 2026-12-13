@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clrDownloadInfo。
 // rea decompile_all
 // name: clrDownloadInfo
 // address: 0x103e10

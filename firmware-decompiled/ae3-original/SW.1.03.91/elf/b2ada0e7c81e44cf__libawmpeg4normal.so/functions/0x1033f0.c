@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 STR_STR。
 // rea decompile_all
 // name: <EXTERNAL>::STR_STR
 // address: 0x1033f0

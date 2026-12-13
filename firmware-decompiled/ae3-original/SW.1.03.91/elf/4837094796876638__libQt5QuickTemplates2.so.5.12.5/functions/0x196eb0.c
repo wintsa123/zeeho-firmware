@@ -1,3 +1,4 @@
+// 功能：QQuickCheckDelegate：判断是否为 Tristate。
 // rea decompile_all
 // name: QQuickCheckDelegate::isTristate
 // address: 0x196eb0

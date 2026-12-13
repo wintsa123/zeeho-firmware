@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：发出 LastWindowClosed。
 // rea decompile_all
 // name: QGuiApplicationPrivate::emitLastWindowClosed
 // address: 0x1e0ec0

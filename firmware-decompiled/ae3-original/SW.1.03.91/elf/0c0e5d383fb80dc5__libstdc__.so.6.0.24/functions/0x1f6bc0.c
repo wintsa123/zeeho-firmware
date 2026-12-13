@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(this + 0x20) & 1 的值。
 // rea decompile_all
 // name: std::wios::bad
 // address: 0x1f6bc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::random_device::_M_init_pretr1。
 // rea decompile_all
 // name: FUN_001ba640
 // address: 0x1ba640

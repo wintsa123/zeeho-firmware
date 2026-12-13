@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00132818。
 // rea decompile_all
 // name: QQuickParticleEmitter::burst
 // address: 0x1311e0

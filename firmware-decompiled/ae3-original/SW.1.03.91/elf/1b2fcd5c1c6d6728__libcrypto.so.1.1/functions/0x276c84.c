@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_write_lock、X509_OBJECT_new 的调用。
 // rea decompile_all
 // name: X509_STORE_CTX_get1_certs
 // address: 0x276c84

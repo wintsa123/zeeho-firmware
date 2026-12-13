@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplication::addLibraryPath。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::addLibraryPath
 // address: 0x129080

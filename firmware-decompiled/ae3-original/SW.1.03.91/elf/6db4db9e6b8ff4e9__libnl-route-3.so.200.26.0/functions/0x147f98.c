@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_dump_line、nl_dump_line 的调用。
 // rea decompile_all
 // name: rtnl_tc_dump_details
 // address: 0x147f98

@@ -1,3 +1,4 @@
+// 功能：判断是否为 pad。
 // rea decompile_all
 // name: is_pad
 // address: 0x118064

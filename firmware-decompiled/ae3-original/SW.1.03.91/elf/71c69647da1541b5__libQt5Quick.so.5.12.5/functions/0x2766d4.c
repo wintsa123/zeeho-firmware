@@ -1,3 +1,4 @@
+// 功能：QSGGuiThreadShaderEffectManager：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QSGGuiThreadShaderEffectManager::metaObject
 // address: 0x2766d4

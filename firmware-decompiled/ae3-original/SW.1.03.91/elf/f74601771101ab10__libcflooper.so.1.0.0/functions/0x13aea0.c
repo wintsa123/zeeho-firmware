@@ -1,3 +1,4 @@
+// 功能：将调用转交给 postAndAwaitResponse，不传入参数。
 // rea decompile_all
 // name: mmi::utils::LooperRoster::postAndAwaitResponse
 // address: 0x13aea0

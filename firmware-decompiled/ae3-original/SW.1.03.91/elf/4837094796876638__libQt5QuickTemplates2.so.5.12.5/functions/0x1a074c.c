@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：设置 RightInset。
 // rea decompile_all
 // name: QQuickControlPrivate::setRightInset
 // address: 0x1a074c

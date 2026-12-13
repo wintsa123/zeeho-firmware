@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPlatformTextureList::appendTexture。
 // rea decompile_all
 // name: FUN_003798bc
 // address: 0x3798bc

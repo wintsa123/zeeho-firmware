@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_invert_limb、__gmpn_com 的调用。
 // rea decompile_all
 // name: __gmpn_invert
 // address: 0x13bc5c

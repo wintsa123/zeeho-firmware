@@ -1,3 +1,4 @@
+// 功能：QSGBasicGeometryNode：设置 Geometry。
 // rea decompile_all
 // name: QSGBasicGeometryNode::setGeometry
 // address: 0x2605f0

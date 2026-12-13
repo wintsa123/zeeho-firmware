@@ -1,3 +1,4 @@
+// 功能：将调用转交给 add。
 // rea decompile_all
 // name: QQuickItemViewAttached::add
 // address: 0x204fe0

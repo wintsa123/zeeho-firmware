@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickToolButton::QQuickToolButton。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickToolButton::QQuickToolButton
 // address: 0x130460

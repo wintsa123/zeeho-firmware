@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHcishimHciCommandReq，不传入参数。
 // rea decompile_all
 // name: CsrBtHcishimHciCommandReq
 // address: 0x237b10

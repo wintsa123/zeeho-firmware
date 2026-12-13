@@ -1,3 +1,4 @@
+// 功能：析构 QTimer 对象。
 // rea decompile_all
 // name: QTimer::~QTimer
 // address: 0x2ecafc

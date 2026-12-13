@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<mmi::input::KeyCode_const,unsigned_char>::pair<mmi::input::KeyCode_const&>
 // address: 0x15ac20

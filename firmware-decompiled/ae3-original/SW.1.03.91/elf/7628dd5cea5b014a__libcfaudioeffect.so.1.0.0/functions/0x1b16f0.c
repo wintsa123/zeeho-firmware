@@ -1,3 +1,4 @@
+// 功能：将调用转交给 popQueue。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::popQueue
 // address: 0x1b16f0

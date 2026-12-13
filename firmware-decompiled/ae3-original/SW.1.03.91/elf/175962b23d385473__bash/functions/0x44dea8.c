@@ -1,3 +1,4 @@
+// 功能：返回表达式 DAT_004b2388 != 0 的值。
 // rea decompile_all
 // name: have_unwind_protects
 // address: 0x44dea8

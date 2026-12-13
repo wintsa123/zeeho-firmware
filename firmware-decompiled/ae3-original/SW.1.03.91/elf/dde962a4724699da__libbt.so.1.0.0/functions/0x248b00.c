@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__alloc_on_swap<std::allocator<std::function<void(mmi::bt::SoundChannel_const&)>>>
 // address: 0x248b00

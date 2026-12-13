@@ -1,3 +1,4 @@
+// 功能：将调用转交给 throwTypeError。
 // rea decompile_all
 // name: QV4::ExecutionEngine::throwTypeError
 // address: 0x1aee10

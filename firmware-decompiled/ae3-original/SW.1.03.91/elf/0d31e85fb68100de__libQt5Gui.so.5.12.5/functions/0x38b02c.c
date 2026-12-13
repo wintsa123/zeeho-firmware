@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0038c250，不传入参数。
 // rea decompile_all
 // name: QShaderGraph::edges
 // address: 0x38b02c

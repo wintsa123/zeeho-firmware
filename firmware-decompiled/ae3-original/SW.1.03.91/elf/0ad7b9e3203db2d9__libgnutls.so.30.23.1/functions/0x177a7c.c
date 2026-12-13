@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_hash_fast、gnutls_hmac_fast 的调用。
 // rea decompile_all
 // name: FUN_00177a7c
 // address: 0x177a7c

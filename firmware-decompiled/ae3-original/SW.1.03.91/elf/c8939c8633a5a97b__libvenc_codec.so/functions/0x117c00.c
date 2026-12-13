@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _H264GetSkipPoc
 // address: 0x117c00

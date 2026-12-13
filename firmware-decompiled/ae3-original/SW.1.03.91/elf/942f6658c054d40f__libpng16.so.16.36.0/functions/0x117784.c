@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_chunk_benign_error、png_set_unknown_chunks 的调用。
 // rea decompile_all
 // name: FUN_00117784
 // address: 0x117784

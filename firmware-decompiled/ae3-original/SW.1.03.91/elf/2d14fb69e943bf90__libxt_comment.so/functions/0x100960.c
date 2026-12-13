@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xt_xlate_add_comment。
 // rea decompile_all
 // name: <EXTERNAL>::xt_xlate_add_comment
 // address: 0x100960

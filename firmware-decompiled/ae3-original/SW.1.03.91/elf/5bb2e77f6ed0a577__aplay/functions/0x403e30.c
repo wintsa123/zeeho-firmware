@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_pcm_info_get_subdevices_count。
 // rea decompile_all
 // name: <EXTERNAL>::snd_pcm_info_get_subdevices_count
 // address: 0x403e30

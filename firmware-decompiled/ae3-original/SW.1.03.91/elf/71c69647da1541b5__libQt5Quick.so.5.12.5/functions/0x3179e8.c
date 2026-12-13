@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：更新 PaintNode。
 // rea decompile_all
 // name: QQuickTextEdit::updatePaintNode
 // address: 0x3179e8

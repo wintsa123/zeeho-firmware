@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strtold。
 // rea decompile_all
 // name: <EXTERNAL>::strtold
 // address: 0x418020

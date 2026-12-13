@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_htimestamp。
 // rea decompile_all
 // name: snd_pcm_generic_htimestamp
 // address: 0x169fc0

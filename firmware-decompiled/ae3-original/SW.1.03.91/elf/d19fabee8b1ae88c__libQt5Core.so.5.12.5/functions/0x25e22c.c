@@ -1,3 +1,4 @@
+// 功能：发出 QIODevice 的 readyRead 信号。
 // rea decompile_all
 // name: QIODevice::readyRead
 // address: 0x25e22c

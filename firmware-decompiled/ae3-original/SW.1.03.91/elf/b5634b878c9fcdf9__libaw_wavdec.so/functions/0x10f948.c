@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gsm610Reset 的调用。
 // rea decompile_all
 // name: gsm610Decode
 // address: 0x10f948

@@ -1,3 +1,4 @@
+// 功能：OTAManager：检查 OTAUpdate。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::checkOTAUpdate
 // address: 0x1ec030

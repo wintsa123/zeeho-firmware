@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RAND_seed。
 // rea decompile_all
 // name: RAND_seed
 // address: 0x193000

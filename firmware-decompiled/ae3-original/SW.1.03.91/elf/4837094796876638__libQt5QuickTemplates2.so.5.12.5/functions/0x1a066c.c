@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 TopInset。
 // rea decompile_all
 // name: QQuickControl::setTopInset
 // address: 0x1a066c

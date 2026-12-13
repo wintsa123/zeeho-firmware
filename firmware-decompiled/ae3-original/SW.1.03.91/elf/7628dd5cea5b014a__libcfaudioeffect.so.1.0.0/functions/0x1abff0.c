@@ -1,3 +1,4 @@
+// 功能：析构 AudioEffectService 对象。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::~AudioEffectService
 // address: 0x1abff0

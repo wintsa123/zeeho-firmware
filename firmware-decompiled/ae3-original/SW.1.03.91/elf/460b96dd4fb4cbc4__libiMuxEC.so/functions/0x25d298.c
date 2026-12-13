@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、EC_KEY_get0_group 的调用。
 // rea decompile_all
 // name: X509_CRL_check_suiteb
 // address: 0x25d298

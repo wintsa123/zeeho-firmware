@@ -1,3 +1,4 @@
+// 功能：读取 QSequentialAnimationGroupJob 的时长。
 // rea decompile_all
 // name: QSequentialAnimationGroupJob::duration
 // address: 0x330fac

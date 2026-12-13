@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 blkid_probe_set_partitions_flags。
 // rea decompile_all
 // name: <EXTERNAL>::blkid_probe_set_partitions_flags
 // address: 0x10c460

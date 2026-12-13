@@ -1,3 +1,4 @@
+// 功能：QPen：设置 CapStyle。
 // rea decompile_all
 // name: QPen::setCapStyle
 // address: 0x1e93a0

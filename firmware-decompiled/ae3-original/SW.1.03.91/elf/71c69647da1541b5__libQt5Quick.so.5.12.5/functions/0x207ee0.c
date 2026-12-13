@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scheduledUpdateCompleted。
 // rea decompile_all
 // name: QQuickShaderEffectSource::scheduledUpdateCompleted
 // address: 0x207ee0

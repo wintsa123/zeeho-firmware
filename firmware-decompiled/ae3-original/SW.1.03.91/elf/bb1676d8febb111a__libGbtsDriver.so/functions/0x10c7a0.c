@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GOC_MD5_USBcheck，不传入参数。
 // rea decompile_all
 // name: GOC_MD5_USBcheck
 // address: 0x10c7a0

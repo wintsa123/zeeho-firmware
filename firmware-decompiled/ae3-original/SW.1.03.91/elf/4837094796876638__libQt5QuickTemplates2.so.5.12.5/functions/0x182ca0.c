@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightPadding。
 // rea decompile_all
 // name: QQuickControl::rightPadding
 // address: 0x182ca0

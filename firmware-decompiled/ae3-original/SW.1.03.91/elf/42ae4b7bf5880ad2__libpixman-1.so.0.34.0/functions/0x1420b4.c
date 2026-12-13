@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_region32_init_rect、pixman_region32_init 的调用。
 // rea decompile_all
 // name: pixman_region32_init_rects
 // address: 0x1420b4

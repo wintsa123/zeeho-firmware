@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QTextEngine::positionAfterVisualMovement。
 // rea decompile_all
 // name: QTextLayout::leftCursorPosition
 // address: 0x2927cc

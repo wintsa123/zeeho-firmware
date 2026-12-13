@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTabBarAttached 的 indexChanged 信号。
 // rea decompile_all
 // name: QQuickTabBarAttached::indexChanged
 // address: 0x1e70dc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glBindRenderbuffer。
 // rea decompile_all
 // name: QOpenGLFunctions::glBindRenderbuffer
 // address: 0x2091f0

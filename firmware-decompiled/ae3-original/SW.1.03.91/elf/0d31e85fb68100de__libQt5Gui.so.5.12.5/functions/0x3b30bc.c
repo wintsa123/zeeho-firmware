@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLVertexArrayObject 对象。
 // rea decompile_all
 // name: QOpenGLVertexArrayObject::QOpenGLVertexArrayObject
 // address: 0x3b30bc

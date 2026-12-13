@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 locale::id::_M_id、__throw_runtime_error 的调用。
 // rea decompile_all
 // name: std::locale::_Impl::_M_replace_facet
 // address: 0x1b60d0

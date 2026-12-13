@@ -1,3 +1,4 @@
+// 功能：删除 regions。
 // rea decompile_all
 // name: delete_regions
 // address: 0x108704

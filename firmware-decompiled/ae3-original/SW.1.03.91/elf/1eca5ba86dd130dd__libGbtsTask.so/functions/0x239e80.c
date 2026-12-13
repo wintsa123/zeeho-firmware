@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_find_by_type_value_req，不传入参数。
 // rea decompile_all
 // name: att_find_by_type_value_req
 // address: 0x239e80

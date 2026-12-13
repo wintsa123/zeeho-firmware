@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDspmCapabilityDownloadCfm 消息。
 // rea decompile_all
 // name: CsrDspmCapabilityDownloadCfmSer
 // address: 0x520cd4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromVariant。
 // rea decompile_all
 // name: QCborValue::fromVariant
 // address: 0x18a630

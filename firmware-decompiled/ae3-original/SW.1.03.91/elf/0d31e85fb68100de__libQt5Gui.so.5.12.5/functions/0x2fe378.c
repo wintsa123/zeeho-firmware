@@ -1,3 +1,4 @@
+// 功能：使用掩码 0xffff 提取并返回指定位。
 // rea decompile_all
 // name: FUN_002fe378
 // address: 0x2fe378

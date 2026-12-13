@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 4。
 // rea decompile_all
 // name: std::__cmpexch_failure_order2
 // address: 0x1b7efc

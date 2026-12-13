@@ -1,3 +1,4 @@
+// 功能：QMetaMethodBuilder：设置 ReturnType。
 // rea decompile_all
 // name: QMetaMethodBuilder::setReturnType
 // address: 0x1852d0

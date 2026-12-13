@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFSharedState<mmi::bt::PlayMode>>>::destroy<mmi::utils::CFSharedState<mmi::bt::PlayMode>>
 // address: 0x230080

@@ -1,3 +1,4 @@
+// 功能：调用 EVP_CIPHER_get_asn1_iv 并返回其结果。
 // rea decompile_all
 // name: EVP_CIPHER_get_asn1_iv
 // address: 0x1961f0

@@ -1,3 +1,4 @@
+// 功能：QSGGeometry：设置 VertexDataPattern。
 // rea decompile_all
 // name: QSGGeometry::setVertexDataPattern
 // address: 0x20b510

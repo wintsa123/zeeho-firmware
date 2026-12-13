@@ -1,3 +1,4 @@
+// 功能：QQuickStochasticEngine：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickStochasticEngine::metaObject
 // address: 0x3852cc

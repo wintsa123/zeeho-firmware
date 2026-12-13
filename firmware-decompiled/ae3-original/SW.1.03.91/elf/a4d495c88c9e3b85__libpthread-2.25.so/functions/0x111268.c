@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CallSupervisor、__pthread_enable_asynccancel 的调用。
 // rea decompile_all
 // name: tcdrain
 // address: 0x111268

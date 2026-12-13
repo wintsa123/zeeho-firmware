@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickItem::acceptHoverEvents。
 // rea decompile_all
 // name: QQuickMouseArea::hoverEnabled
 // address: 0x31f734

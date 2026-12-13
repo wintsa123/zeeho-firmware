@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、DIST_POINT_NAME_new 的调用。
 // rea decompile_all
 // name: FUN_00289b54
 // address: 0x289b54

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 loopEvent。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::loopEvent
 // address: 0x1a6968

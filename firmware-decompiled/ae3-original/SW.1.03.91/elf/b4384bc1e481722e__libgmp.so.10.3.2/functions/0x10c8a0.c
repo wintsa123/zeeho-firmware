@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 plVar1 + 2。
 // rea decompile_all
 // name: __gmp_tmp_reentrant_alloc
 // address: 0x10c8a0

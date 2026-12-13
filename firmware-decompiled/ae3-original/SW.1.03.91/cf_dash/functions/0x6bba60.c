@@ -1,3 +1,4 @@
+// 功能：调用 Dialogmessagemanager::dialogmessageChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006bba60
 // address: 0x6bba60

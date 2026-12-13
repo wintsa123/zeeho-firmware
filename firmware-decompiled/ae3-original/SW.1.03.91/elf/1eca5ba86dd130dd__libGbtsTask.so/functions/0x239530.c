@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgResetProfile，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgResetProfile
 // address: 0x239530

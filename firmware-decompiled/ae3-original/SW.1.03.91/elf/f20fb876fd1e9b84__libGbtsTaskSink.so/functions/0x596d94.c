@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrCmnListSearch。
 // rea decompile_all
 // name: CsrBtHoghFindConnByAddr
 // address: 0x596d94

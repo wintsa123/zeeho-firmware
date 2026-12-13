@@ -1,3 +1,4 @@
+// 功能：将调用转交给 encode。
 // rea decompile_all
 // name: MD5::encode
 // address: 0x1e6980

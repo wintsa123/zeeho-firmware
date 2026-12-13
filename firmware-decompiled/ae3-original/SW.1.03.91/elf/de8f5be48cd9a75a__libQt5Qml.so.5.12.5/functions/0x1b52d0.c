@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegExp::patternSyntax。
 // rea decompile_all
 // name: <EXTERNAL>::QRegExp::patternSyntax
 // address: 0x1b52d0

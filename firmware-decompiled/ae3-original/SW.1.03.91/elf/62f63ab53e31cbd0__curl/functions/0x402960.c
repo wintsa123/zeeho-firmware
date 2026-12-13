@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 curl_getenv。
 // rea decompile_all
 // name: <EXTERNAL>::curl_getenv
 // address: 0x402960

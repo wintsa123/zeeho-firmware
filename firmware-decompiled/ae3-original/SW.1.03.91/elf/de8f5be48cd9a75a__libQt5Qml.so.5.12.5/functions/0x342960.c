@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ObjectIterator::nextPropertyNameAsString、QDateTime 的调用。
 // rea decompile_all
 // name: FUN_00342960
 // address: 0x342960

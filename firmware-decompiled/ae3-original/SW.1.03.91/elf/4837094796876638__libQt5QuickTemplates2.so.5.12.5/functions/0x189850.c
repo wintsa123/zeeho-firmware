@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：更新 ImplicitContentHeight。
 // rea decompile_all
 // name: QQuickControlPrivate::updateImplicitContentHeight
 // address: 0x189850

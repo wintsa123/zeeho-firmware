@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_PKEY_CTX_set_cb。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_PKEY_CTX_set_cb
 // address: 0x41dd90

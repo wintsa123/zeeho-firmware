@@ -1,3 +1,4 @@
+// 功能：BaseService：注销 WakeUpLock。
 // rea decompile_all
 // name: mmi::utils::BaseService::unregisterWakeUpLock
 // address: 0x13d014

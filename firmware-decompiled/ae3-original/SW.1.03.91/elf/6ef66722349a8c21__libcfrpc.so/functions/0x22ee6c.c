@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reactive_socket_service_base::base_shutdown，不传入参数。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service<asio::local::stream_protocol>::shutdown
 // address: 0x22ee6c

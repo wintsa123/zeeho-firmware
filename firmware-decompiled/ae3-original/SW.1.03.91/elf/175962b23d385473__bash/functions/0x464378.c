@@ -1,3 +1,4 @@
+// 功能：读取 octal。
 // rea decompile_all
 // name: read_octal
 // address: 0x464378

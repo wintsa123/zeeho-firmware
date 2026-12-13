@@ -1,3 +1,4 @@
+// 功能：启动 AdbService。
 // rea decompile_all
 // name: startAdbService
 // address: 0x1ebcc0

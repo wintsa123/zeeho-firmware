@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolve。
 // rea decompile_all
 // name: QQmlDelegateModelGroup::resolve
 // address: 0x1b1bd0

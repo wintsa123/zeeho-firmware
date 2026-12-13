@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x1b8) 的值。
 // rea decompile_all
 // name: QVulkanWindow::device
 // address: 0x3cb8b4

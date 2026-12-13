@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：解析 AccFeedback。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::parseAccFeedback
 // address: 0x1c8298

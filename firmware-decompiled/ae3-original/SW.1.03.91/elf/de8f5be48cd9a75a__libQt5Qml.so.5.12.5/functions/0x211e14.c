@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::metaTypeToJS、QJSValue::QJSValue 的调用。
 // rea decompile_all
 // name: QJSEngine::create
 // address: 0x211e14

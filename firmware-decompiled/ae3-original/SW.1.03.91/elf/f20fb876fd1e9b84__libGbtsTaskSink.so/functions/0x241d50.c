@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgUtilSBPFolderNamesAdd，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgUtilSBPFolderNamesAdd
 // address: 0x241d50

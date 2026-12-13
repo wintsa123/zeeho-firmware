@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、strlen 的调用。
 // rea decompile_all
 // name: generate_MD5_license
 // address: 0x13c328

@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 CompassBearing。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendCompassBearing
 // address: 0x20ea18

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: hfp_register_at_cmd_state
 // address: 0x3078d8

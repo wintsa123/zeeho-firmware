@@ -1,3 +1,4 @@
+// 功能：析构 QHideEvent 对象。
 // rea decompile_all
 // name: QHideEvent::~QHideEvent
 // address: 0x1deff0

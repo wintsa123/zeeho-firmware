@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resetty_sp。
 // rea decompile_all
 // name: resetty
 // address: 0x12af98

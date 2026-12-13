@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tplg_elem_new、snd_config_get_id 的调用。
 // rea decompile_all
 // name: tplg_elem_new_common
 // address: 0x1b04fc

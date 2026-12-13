@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMemDup、CsrBtCmSdsRegisterReqExtSend 的调用。
 // rea decompile_all
 // name: CsrBtPacCmSdsRegisterReqHandler
 // address: 0x37a830

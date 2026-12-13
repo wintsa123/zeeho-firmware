@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001ad6d8。
 // rea decompile_all
 // name: Camellia_decrypt
 // address: 0x1adc60

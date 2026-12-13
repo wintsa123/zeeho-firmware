@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderWindowFor。
 // rea decompile_all
 // name: QQuickRenderControl::renderWindowFor
 // address: 0x205280

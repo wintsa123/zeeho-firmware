@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcpy、_setjmp 的调用。
 // rea decompile_all
 // name: pcap_compile
 // address: 0x10f8c8

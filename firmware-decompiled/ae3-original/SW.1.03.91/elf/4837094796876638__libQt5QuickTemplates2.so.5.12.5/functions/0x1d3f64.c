@@ -1,3 +1,4 @@
+// 功能：调用 QQuickAccessibleAttached::readOnlyChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001d3f64
 // address: 0x1d3f64

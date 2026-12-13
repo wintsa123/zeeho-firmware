@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::fromData。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::fromData
 // address: 0x102a60

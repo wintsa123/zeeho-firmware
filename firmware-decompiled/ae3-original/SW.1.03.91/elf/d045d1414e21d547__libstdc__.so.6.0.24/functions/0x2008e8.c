@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00200710。
 // rea decompile_all
 // name: _INIT_10
 // address: 0x2008e8

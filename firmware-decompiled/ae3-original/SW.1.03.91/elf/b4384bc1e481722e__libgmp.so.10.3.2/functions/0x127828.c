@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_sub_n、__gmpn_tdiv_qr 的调用。
 // rea decompile_all
 // name: FUN_00127828
 // address: 0x127828

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGGaw_v_synthesis_pcmout、AudioOGGov_info 的调用。
 // rea decompile_all
 // name: FUN_00106b54
 // address: 0x106b54

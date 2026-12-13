@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmL2caConftabInit、memcpy 的调用。
 // rea decompile_all
 // name: CsrBtCmL2caConftabEnlarge
 // address: 0x400cb8

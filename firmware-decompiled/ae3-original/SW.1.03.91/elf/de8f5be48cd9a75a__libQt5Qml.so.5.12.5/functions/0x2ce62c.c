@@ -1,3 +1,4 @@
+// 功能：发出 QQmlComponent 的 progressChanged 信号。
 // rea decompile_all
 // name: QQmlComponent::progressChanged
 // address: 0x2ce62c

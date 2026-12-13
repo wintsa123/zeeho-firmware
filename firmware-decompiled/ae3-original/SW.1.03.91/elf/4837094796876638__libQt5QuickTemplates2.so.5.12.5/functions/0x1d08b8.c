@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QArrayData::allocate、QQuickContainer::itemAt 的调用。
 // rea decompile_all
 // name: FUN_001d08b8
 // address: 0x1d08b8

@@ -1,3 +1,4 @@
+// 功能：查找 auth_database。
 // rea decompile_all
 // name: find_auth_database
 // address: 0x10d0f0

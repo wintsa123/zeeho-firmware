@@ -1,3 +1,4 @@
+// 功能：将调用转交给 validate_layout，不传入参数。
 // rea decompile_all
 // name: validate_layout
 // address: 0x1060d0

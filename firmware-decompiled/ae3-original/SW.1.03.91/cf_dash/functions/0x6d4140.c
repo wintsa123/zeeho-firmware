@@ -1,3 +1,4 @@
+// 功能：发出 DashboardPage 的 isFourGConnectedChanged 信号。
 // rea decompile_all
 // name: DashboardPage::isFourGConnectedChanged
 // address: 0x6d4140

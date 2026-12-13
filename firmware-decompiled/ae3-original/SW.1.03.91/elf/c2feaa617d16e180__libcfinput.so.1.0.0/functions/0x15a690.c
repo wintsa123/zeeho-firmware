@@ -1,3 +1,4 @@
+// 功能：析构 map 对象。
 // rea decompile_all
 // name: std::map<mmi::input::KeyCode,unsigned_int,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,unsigned_int>>>::~map
 // address: 0x15a690

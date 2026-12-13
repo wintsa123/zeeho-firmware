@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtReadUint16Val，不传入参数。
 // rea decompile_all
 // name: CsrBtReadUint16Val
 // address: 0x240770

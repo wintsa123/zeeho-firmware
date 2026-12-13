@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、strchr 的调用。
 // rea decompile_all
 // name: FUN_0048da2c
 // address: 0x48da2c

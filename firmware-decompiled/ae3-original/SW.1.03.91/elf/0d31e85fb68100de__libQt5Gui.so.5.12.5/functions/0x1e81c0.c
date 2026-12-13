@@ -1,3 +1,4 @@
+// 功能：将调用转交给 executeImageHooks。
 // rea decompile_all
 // name: QImagePixmapCleanupHooks::executeImageHooks
 // address: 0x1e81c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pbap_get_current_index。
 // rea decompile_all
 // name: <EXTERNAL>::pbap_get_current_index
 // address: 0x119be0

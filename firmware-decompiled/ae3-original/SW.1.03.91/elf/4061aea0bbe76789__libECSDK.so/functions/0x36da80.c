@@ -1,3 +1,4 @@
+// 功能：构造 money_put 对象。
 // rea decompile_all
 // name: std::__cxx11::money_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::money_put
 // address: 0x36da80

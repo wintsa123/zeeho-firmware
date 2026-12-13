@@ -1,3 +1,4 @@
+// 功能：调用 pthread_mutex_destroy 并返回其结果。
 // rea decompile_all
 // name: osup_d_mutex_term
 // address: 0x538bc0

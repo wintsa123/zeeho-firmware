@@ -1,3 +1,4 @@
+// 功能：读取 QTimeLine 的时长。
 // rea decompile_all
 // name: QTimeLine::duration
 // address: 0x2093e4

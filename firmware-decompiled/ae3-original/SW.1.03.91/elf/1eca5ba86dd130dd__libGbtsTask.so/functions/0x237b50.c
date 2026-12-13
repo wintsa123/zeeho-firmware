@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aosp_sokcet_on_spp_connected，不传入参数。
 // rea decompile_all
 // name: aosp_sokcet_on_spp_connected
 // address: 0x237b50

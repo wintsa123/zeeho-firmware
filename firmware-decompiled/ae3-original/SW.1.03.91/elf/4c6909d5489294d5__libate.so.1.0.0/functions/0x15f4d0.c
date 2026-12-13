@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__fill_a<unsigned_long*,int>
 // address: 0x15f4d0

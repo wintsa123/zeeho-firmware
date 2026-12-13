@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 CursorPosition。
 // rea decompile_all
 // name: QQuickTextInput::setCursorPosition
 // address: 0x305ba0

@@ -1,3 +1,4 @@
+// 功能：处理 PacAbortCfm。
 // rea decompile_all
 // name: handlePacAbortCfm
 // address: 0x23b120

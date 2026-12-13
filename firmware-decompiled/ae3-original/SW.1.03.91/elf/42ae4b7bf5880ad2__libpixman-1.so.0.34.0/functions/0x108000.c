@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_transform_point_31_16_3d，不传入参数。
 // rea decompile_all
 // name: pixman_transform_point_31_16_3d
 // address: 0x108000

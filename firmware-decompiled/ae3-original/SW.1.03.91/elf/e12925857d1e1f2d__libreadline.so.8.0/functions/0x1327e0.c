@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_callback_data_alloc 的调用。
 // rea decompile_all
 // name: rl_backward_char_search
 // address: 0x1327e0

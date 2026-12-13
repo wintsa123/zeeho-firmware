@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 AuthReqClientInfo。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendAuthReqClientInfo
 // address: 0x21ecb0

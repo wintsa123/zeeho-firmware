@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgActivateReq 消息。
 // rea decompile_all
 // name: CsrBtHfgActivateReqSer
 // address: 0x47d6d0

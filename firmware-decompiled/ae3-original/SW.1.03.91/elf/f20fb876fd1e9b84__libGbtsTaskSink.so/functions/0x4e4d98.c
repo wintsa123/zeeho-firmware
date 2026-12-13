@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CH_AbortTX、FLOW_AbortTX 的调用。
 // rea decompile_all
 // name: CID_AbortTX
 // address: 0x4e4d98

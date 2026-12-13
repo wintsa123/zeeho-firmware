@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::__basic_file::is_open。
 // rea decompile_all
 // name: <EXTERNAL>::std::__basic_file<char>::is_open
 // address: 0x42eed0

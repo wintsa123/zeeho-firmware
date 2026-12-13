@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_set_callback_arg。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_set_callback_arg
 // address: 0x41d160

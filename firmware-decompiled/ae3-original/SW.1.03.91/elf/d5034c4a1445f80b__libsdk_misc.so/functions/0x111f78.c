@@ -1,3 +1,4 @@
+// 功能：调用 getpid 并返回其结果。
 // rea decompile_all
 // name: androidGetTid
 // address: 0x111f78

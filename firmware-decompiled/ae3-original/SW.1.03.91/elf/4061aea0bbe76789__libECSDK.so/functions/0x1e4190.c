@@ -1,3 +1,4 @@
+// 功能：启动 LLQHandshake。
 // rea decompile_all
 // name: startLLQHandshake
 // address: 0x1e4190

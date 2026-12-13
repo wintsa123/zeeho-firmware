@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSdcServiceSearchCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSdcServiceSearchCfmHandler
 // address: 0x23b2a0

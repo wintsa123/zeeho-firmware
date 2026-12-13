@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(code **)(param_1 + 0x300) == FUN_002814b8 的值。
 // rea decompile_all
 // name: IsGetZoneDataQuestion
 // address: 0x285978

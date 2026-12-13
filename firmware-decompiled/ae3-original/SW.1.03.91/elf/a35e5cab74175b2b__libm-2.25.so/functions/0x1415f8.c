@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、sincos 的调用。
 // rea decompile_all
 // name: ctan
 // address: 0x1415f8

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 boundsMovementChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::boundsMovementChanged
 // address: 0x323968

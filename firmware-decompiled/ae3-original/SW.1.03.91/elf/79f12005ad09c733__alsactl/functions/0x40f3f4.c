@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_card_next、snd_card_get_index 的调用。
 // rea decompile_all
 // name: FUN_0040f3f4
 // address: 0x40f3f4

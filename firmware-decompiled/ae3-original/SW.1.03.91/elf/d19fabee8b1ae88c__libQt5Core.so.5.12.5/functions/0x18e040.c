@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enter。
 // rea decompile_all
 // name: QMetaStringTable::enter
 // address: 0x18e040

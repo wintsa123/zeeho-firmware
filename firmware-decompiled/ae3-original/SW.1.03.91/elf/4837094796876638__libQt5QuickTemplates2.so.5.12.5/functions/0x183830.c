@@ -1,3 +1,4 @@
+// 功能：QQuickLabel：设置 Palette。
 // rea decompile_all
 // name: QQuickLabel::setPalette
 // address: 0x183830

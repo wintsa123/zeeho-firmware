@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：处理 StartUploadFile。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::handleStartUploadFile
 // address: 0x137f30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_ifi_info、__assert_fail 的调用。
 // rea decompile_all
 // name: FUN_0027d428
 // address: 0x27d428

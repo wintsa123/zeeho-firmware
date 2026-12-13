@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bn_mul_mont_fixed_top。
 // rea decompile_all
 // name: bn_to_mont_fixed_top
 // address: 0x29d410

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_REVOKED_dup，不传入参数。
 // rea decompile_all
 // name: X509_REVOKED_dup
 // address: 0x1992b0

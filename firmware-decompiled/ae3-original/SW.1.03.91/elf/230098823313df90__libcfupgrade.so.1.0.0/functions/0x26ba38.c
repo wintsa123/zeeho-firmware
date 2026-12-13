@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<unsigned_int_const,bool>::pair<unsigned_int&&,0ul>
 // address: 0x26ba38

@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Background。
 // rea decompile_all
 // name: QQuickPopup::setBackground
 // address: 0x1b9280

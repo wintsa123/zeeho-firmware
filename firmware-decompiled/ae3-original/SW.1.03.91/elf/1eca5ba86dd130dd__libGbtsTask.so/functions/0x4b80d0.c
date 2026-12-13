@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Send_SDS_UnRegister_Cfm 的调用。
 // rea decompile_all
 // name: sds_fn_unregister_cfm_err
 // address: 0x4b80d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nsselClassInit，不传入参数。
 // rea decompile_all
 // name: nsselClassInit
 // address: 0x100fb0

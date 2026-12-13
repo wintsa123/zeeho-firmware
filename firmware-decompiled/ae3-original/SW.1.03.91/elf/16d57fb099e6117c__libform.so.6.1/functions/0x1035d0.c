@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_Free_Argument，不传入参数。
 // rea decompile_all
 // name: _nc_Free_Argument
 // address: 0x1035d0

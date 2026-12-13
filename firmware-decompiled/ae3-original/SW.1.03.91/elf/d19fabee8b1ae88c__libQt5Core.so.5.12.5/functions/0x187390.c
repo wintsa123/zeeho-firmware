@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isVariantLessThan，不传入参数。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::isVariantLessThan
 // address: 0x187390

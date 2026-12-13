@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpUtilGo2Busy，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpUtilGo2Busy
 // address: 0x2358d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Add_Default_Modules，不传入参数。
 // rea decompile_all
 // name: FT_Add_Default_Modules
 // address: 0x1285d0

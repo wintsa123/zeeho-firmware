@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfStatusIndicatorUpdateInd 消息。
 // rea decompile_all
 // name: CsrBtHfStatusIndicatorUpdateIndSer
 // address: 0x47ef08

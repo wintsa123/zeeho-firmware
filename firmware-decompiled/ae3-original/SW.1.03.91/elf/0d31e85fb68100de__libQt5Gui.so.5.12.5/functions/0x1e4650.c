@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isInitialized。
 // rea decompile_all
 // name: QAbstractOpenGLFunctions::isInitialized
 // address: 0x1e4650

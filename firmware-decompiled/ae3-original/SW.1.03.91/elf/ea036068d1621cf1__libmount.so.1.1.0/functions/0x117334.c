@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_table_get_nents、mnt_table_get_intro_comment 的调用。
 // rea decompile_all
 // name: FUN_00117334
 // address: 0x117334

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: FT_Get_CMap_Language_ID
 // address: 0x10fb80

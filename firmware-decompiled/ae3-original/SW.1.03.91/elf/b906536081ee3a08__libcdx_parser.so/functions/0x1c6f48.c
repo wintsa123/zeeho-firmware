@@ -1,3 +1,4 @@
+// 功能：调用 malloc 分配堆内存；调用 memset 按字节填充内存。
 // rea decompile_all
 // name: __WavParserOpen
 // address: 0x1c6f48

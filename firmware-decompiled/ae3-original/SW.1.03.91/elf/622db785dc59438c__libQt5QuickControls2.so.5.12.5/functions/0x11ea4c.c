@@ -1,3 +1,4 @@
+// 功能：QQuickPaddedRectangle：设置 BottomPadding。
 // rea decompile_all
 // name: QQuickPaddedRectangle::setBottomPadding
 // address: 0x11ea4c

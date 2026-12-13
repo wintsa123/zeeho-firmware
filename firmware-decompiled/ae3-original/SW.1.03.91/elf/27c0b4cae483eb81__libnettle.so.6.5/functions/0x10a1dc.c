@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_aes192_set_encrypt_key、nettle_aes192_invert_key 的调用。
 // rea decompile_all
 // name: nettle_aes192_set_decrypt_key
 // address: 0x10a1dc

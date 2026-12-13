@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 WindowTitle。
 // rea decompile_all
 // name: QFileDialogOptions::setWindowTitle
 // address: 0x229d9c

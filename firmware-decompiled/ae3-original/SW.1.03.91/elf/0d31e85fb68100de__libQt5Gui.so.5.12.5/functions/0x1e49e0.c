@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAccepted。
 // rea decompile_all
 // name: QPlatformDropQtResponse::isAccepted
 // address: 0x1e49e0

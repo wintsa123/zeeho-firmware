@@ -1,3 +1,4 @@
+// 功能：QQmlEnginePrivate：删除 InEngineThread。
 // rea decompile_all
 // name: QQmlEnginePrivate::deleteInEngineThread<QV4::CompiledData::CompilationUnit>
 // address: 0x1b1890

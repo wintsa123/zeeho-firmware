@@ -1,3 +1,4 @@
+// 功能：调用 BN_sub 并返回其结果。
 // rea decompile_all
 // name: BN_sub
 // address: 0x1972e0

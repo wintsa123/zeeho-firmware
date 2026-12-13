@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmp3_AwSetBitstreamPointer、xmp3_AwGetBits 的调用。
 // rea decompile_all
 // name: ExtractScaleFactors
 // address: 0x10a5a0

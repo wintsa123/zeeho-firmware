@@ -1,3 +1,4 @@
+// 功能：Message：设置 Int32。
 // rea decompile_all
 // name: mmi::utils::Message::setInt32
 // address: 0x13b6b8

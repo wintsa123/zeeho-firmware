@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmMapScoPcmInd 消息。
 // rea decompile_all
 // name: CsrBtCmMapScoPcmIndSer
 // address: 0x43c20c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9DecodeHeaders、Vp9AsicAllocatePictures 的调用。
 // rea decompile_all
 // name: Vp9ProcessHeaders
 // address: 0x107ba4

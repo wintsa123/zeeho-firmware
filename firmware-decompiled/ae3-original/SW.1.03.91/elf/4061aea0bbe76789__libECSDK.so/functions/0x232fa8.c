@@ -1,3 +1,4 @@
+// 功能：P2CSocket：读取 名称。
 // rea decompile_all
 // name: CarbitECSDK::P2CSocket::getName
 // address: 0x232fa8

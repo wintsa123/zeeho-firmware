@@ -1,3 +1,4 @@
+// 功能：处理 PacPullPbCfm。
 // rea decompile_all
 // name: handlePacPullPbCfm
 // address: 0x23f770

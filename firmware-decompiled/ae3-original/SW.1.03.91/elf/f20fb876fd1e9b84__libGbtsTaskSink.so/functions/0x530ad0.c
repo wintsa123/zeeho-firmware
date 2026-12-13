@@ -1,3 +1,4 @@
+// 功能：复制字符串 并返回调用结果。
 // rea decompile_all
 // name: CsrUtf8StrCpy
 // address: 0x530ad0

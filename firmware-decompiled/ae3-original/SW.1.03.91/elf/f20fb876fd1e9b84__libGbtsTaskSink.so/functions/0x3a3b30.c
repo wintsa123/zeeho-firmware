@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpCtUtilMsgGetTLabel 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCtUtilGetAvailableTLabel
 // address: 0x3a3b30

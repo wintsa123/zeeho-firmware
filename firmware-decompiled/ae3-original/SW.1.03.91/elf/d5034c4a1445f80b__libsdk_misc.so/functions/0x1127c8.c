@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mutex::Autolock::Autolock、Autolock 的调用。
 // rea decompile_all
 // name: android::Thread::exitPending
 // address: 0x1127c8

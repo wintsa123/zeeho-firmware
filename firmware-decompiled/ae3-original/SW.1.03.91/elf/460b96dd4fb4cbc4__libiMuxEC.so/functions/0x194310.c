@@ -1,3 +1,4 @@
+// 功能：构造 imuxTcp 对象。
 // rea decompile_all
 // name: CarbitECSDK::imuxTcp::imuxTcp
 // address: 0x194310

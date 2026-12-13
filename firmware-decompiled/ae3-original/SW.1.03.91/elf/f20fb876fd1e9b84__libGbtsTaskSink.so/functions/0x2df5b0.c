@@ -1,3 +1,4 @@
+// 功能：处理 AvAbortInd。
 // rea decompile_all
 // name: handleAvAbortInd
 // address: 0x2df5b0

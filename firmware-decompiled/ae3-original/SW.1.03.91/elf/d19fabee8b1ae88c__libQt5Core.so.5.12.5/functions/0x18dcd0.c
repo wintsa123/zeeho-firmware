@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasShrunk。
 // rea decompile_all
 // name: QHashData::hasShrunk
 // address: 0x18dcd0

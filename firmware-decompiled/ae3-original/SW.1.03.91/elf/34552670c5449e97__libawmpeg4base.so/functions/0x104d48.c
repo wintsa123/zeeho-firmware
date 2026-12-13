@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 dwVal 与掩码 0x2000 按位与的结果是否为零。
 // rea decompile_all
 // name: Mp4CheckVEFree
 // address: 0x104d48

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontMetricsF::ascent。
 // rea decompile_all
 // name: <EXTERNAL>::QFontMetricsF::ascent
 // address: 0x214280

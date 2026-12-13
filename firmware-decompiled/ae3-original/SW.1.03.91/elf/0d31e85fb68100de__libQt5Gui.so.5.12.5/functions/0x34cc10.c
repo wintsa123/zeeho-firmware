@@ -1,3 +1,4 @@
+// 功能：QPathClipper：处理 CrossingEdges。
 // rea decompile_all
 // name: QPathClipper::handleCrossingEdges
 // address: 0x34cc10

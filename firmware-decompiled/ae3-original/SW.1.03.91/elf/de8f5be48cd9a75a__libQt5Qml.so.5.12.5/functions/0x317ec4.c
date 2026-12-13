@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlType::isSingleton、QQmlType::singletonInstanceInfo 的调用。
 // rea decompile_all
 // name: QV4::QQmlTypeWrapper::lookupSingletonProperty
 // address: 0x317ec4

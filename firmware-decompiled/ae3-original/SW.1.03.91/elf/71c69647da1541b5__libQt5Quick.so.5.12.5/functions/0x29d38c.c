@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegion、RenderState 的调用。
 // rea decompile_all
 // name: FUN_0029d38c
 // address: 0x29d38c

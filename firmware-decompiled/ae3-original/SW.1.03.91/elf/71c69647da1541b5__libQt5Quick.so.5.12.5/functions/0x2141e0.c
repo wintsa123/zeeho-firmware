@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pseudospriteProgress。
 // rea decompile_all
 // name: QQuickSpriteEngine::pseudospriteProgress
 // address: 0x2141e0

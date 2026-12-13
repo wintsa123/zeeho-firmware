@@ -1,3 +1,4 @@
+// 功能：UpgradeService：读取 UpgradeInfoFromHttp。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getUpgradeInfoFromHttp
 // address: 0x27471c

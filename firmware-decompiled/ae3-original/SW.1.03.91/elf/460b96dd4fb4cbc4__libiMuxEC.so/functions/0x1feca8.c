@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_PrivateKey、ERR_put_error 的调用。
 // rea decompile_all
 // name: SSL_use_PrivateKey_ASN1
 // address: 0x1feca8

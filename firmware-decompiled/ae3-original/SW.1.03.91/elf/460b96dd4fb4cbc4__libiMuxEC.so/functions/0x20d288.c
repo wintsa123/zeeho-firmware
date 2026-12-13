@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_do_write。
 // rea decompile_all
 // name: ssl3_handshake_write
 // address: 0x20d288

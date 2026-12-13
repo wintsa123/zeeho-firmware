@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_file_get_comment，不传入参数。
 // rea decompile_all
 // name: zip_file_get_comment
 // address: 0x1037d0

@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 followMeHomeSettingChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::followMeHomeSettingChanged
 // address: 0x6c9ee8

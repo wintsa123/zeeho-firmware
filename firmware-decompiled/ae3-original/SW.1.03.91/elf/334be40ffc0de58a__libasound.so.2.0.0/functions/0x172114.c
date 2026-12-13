@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_avail_update、snd_pcm_htimestamp 的调用。
 // rea decompile_all
 // name: FUN_00172114
 // address: 0x172114

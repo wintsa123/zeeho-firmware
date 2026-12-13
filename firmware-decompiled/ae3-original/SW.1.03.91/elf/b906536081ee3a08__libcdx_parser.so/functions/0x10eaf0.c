@@ -1,3 +1,4 @@
+// 功能：调用 FlvRead 并返回其结果。
 // rea decompile_all
 // name: FlvRead
 // address: 0x10eaf0

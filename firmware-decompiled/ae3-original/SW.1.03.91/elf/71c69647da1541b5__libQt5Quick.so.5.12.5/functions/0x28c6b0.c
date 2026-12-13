@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：更新 Texture。
 // rea decompile_all
 // name: QSGDefaultPainterNode::updateTexture
 // address: 0x28c6b0

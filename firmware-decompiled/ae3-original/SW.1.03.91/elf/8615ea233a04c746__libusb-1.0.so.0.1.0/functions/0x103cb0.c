@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_cond_wait，用于等待条件变量。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_cond_wait
 // address: 0x103cb0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mnl_nlmsg_portid_ok
 // address: 0x1021e8

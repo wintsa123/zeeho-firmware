@@ -1,3 +1,4 @@
+// 功能：解析 PSISection。
 // rea decompile_all
 // name: parsePSISection
 // address: 0x10ea20

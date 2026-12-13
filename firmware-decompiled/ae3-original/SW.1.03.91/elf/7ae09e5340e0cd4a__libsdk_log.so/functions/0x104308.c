@@ -1,3 +1,4 @@
+// 功能：显示 Log。
 // rea decompile_all
 // name: showLog
 // address: 0x104308

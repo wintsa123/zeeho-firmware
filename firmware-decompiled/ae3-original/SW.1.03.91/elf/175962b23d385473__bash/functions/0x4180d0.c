@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_username_completion_function。
 // rea decompile_all
 // name: <EXTERNAL>::rl_username_completion_function
 // address: 0x4180d0

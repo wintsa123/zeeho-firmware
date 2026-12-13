@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_session_get_id。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_session_get_id
 // address: 0x108ac0

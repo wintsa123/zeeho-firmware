@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginFile。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::beginFile
 // address: 0x223a60

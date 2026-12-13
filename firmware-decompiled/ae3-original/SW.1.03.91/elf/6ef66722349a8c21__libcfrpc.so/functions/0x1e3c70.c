@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::service_registry::use_service<asio::config_service>
 // address: 0x1e3c70

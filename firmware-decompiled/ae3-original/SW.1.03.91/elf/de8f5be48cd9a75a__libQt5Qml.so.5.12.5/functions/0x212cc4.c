@@ -1,3 +1,4 @@
+// 功能：QJSValue：判断是否为 Null。
 // rea decompile_all
 // name: QJSValue::isNull
 // address: 0x212cc4

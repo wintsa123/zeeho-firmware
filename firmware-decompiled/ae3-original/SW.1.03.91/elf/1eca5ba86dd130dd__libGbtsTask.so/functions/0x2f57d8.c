@@ -1,3 +1,4 @@
+// 功能：处理 A2dpAbortCfm。
 // rea decompile_all
 // name: handleA2dpAbortCfm
 // address: 0x2f57d8

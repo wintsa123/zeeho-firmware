@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModel::removeRows。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModel::removeRows
 // address: 0x1153b0

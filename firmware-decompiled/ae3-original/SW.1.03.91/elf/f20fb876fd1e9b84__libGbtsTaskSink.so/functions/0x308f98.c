@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedTimerCancel 的调用。
 // rea decompile_all
 // name: hfp_cancle_tid
 // address: 0x308f98

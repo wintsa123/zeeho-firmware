@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_new_plist_data、memcpy 的调用。
 // rea decompile_all
 // name: FUN_001b16a4
 // address: 0x1b16a4

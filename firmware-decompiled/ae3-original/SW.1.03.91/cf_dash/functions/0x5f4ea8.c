@@ -1,3 +1,4 @@
+// 功能：_Result：销毁受管理的对象或存储。
 // rea decompile_all
 // name: std::__future_base::_Result<void>::_M_destroy
 // address: 0x5f4ea8

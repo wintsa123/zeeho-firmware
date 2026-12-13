@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 4 写入 DAT_00726478 的操作。
 // rea decompile_all
 // name: sdc_fn_attrib_req
 // address: 0x4baa88

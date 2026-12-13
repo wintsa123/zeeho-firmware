@@ -1,3 +1,4 @@
+// 功能：将调用转交给 erasechar_sp。
 // rea decompile_all
 // name: erasechar
 // address: 0x127320

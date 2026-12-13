@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DM_SendBDADDRCommandComplete，不传入参数。
 // rea decompile_all
 // name: DM_SendBDADDRCommandComplete
 // address: 0x239b30

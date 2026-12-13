@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、pthread_once 的调用。
 // rea decompile_all
 // name: FUN_0050d4c0
 // address: 0x50d4c0

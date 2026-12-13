@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见分配清零的内存、复制字符串并分配存储空间的操作。
 // rea decompile_all
 // name: __trans_list_add
 // address: 0x114ec0

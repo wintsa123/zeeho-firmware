@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shmctl、getpwuid 的调用。
 // rea decompile_all
 // name: FUN_004463fc
 // address: 0x4463fc

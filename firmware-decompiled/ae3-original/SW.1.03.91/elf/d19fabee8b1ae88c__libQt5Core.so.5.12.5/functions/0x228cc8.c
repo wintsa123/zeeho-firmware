@@ -1,3 +1,4 @@
+// 功能：QRegularExpressionMatch：检查是否具有 Match。
 // rea decompile_all
 // name: QRegularExpressionMatch::hasMatch
 // address: 0x228cc8

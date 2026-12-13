@@ -1,3 +1,4 @@
+// 功能：构造 QQuickYAnimator 对象。
 // rea decompile_all
 // name: QQuickYAnimator::QQuickYAnimator
 // address: 0x211110

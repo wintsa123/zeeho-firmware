@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 this + 0x38。
 // rea decompile_all
 // name: QQmlContextData::propertyNames
 // address: 0x2d3f74

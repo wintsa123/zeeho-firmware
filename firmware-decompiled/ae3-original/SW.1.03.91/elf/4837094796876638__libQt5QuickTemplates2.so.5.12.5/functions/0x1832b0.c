@@ -1,3 +1,4 @@
+// 功能：将调用转交给 depth。
 // rea decompile_all
 // name: QQuickStackView::depth
 // address: 0x1832b0

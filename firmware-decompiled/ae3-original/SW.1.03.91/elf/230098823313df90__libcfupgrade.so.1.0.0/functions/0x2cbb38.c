@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vector 的调用。
 // rea decompile_all
 // name: std::_Destroy<std::vector<S19Segment,std::allocator<S19Segment>>>
 // address: 0x2cbb38

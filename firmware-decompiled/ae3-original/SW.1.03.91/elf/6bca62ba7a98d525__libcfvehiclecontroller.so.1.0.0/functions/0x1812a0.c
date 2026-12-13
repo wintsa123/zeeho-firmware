@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 SuspInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleSuspInfo
 // address: 0x1812a0

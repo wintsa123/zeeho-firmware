@@ -1,3 +1,4 @@
+// 功能：CpManager：清除 CachedProperty。
 // rea decompile_all
 // name: mmi::cp::CpManager::clearCachedProperty
 // address: 0x21907c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pointChanged。
 // rea decompile_all
 // name: QQuickSinglePointHandler::pointChanged
 // address: 0x211c00

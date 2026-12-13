@@ -1,3 +1,4 @@
+// 功能：析构 pair 对象。
 // rea decompile_all
 // name: std::pair<int_const,std::shared_ptr<void>>::~pair
 // address: 0x18ba90

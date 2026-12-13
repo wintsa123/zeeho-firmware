@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvrcpTgSetAddressedPlayerRes 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgSetAddressedPlayerResDes
 // address: 0x41f788

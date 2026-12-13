@@ -1,3 +1,4 @@
+// 功能：ECCustomProtocolImp：发送 CustomData。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCustomProtocolImp::sendCustomData
 // address: 0x14ce30

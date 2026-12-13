@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_music_info，不传入参数。
 // rea decompile_all
 // name: ap_send_music_info
 // address: 0x23d5d0

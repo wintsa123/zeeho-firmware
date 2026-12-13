@@ -1,3 +1,4 @@
+// 功能：初始化 system_info。
 // rea decompile_all
 // name: init_system_info
 // address: 0x438790

@@ -1,3 +1,4 @@
+// 功能：解引用 move_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::move_iterator<mmi::bt::BluetoothDevice*>::operator*
 // address: 0x2908a8

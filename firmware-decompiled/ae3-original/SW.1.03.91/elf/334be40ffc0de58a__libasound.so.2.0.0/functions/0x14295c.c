@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 log10、pow 的调用。
 // rea decompile_all
 // name: snd_tlv_convert_to_dB
 // address: 0x14295c

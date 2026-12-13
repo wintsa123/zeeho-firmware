@@ -1,3 +1,4 @@
+// 功能：PXCService：处理 Error 事件。
 // rea decompile_all
 // name: CarbitECSDK::PXCService::onError
 // address: 0x2330a8

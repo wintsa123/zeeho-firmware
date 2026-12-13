@@ -1,3 +1,4 @@
+// 功能：析构 QQuickWindow 对象。
 // rea decompile_all
 // name: QQuickWindow::~QQuickWindow
 // address: 0x215230

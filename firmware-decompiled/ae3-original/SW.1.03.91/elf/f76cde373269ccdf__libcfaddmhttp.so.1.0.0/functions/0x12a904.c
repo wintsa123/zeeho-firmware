@@ -1,3 +1,4 @@
+// 功能：_Tuple_impl：访问内部首部成员。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,Json::CharReader*,std::default_delete<Json::CharReader>>::_M_head
 // address: 0x12a904

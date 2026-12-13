@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、asn1_read_value 的调用。
 // rea decompile_all
 // name: asn1_find_structure_from_oid
 // address: 0x10ad94

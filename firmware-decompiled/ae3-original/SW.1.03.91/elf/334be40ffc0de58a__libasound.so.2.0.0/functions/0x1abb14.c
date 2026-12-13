@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tplg_elem_new_route 的调用。
 // rea decompile_all
 // name: tplg_add_route
 // address: 0x1abb14

@@ -1,3 +1,4 @@
+// 功能：调用 mp4_rv_depacki_read_14_or_30 并返回其结果。
 // rea decompile_all
 // name: mp4_rv_depacki_read_14_or_30
 // address: 0x103820

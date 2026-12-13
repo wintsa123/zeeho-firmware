@@ -1,3 +1,4 @@
+// 功能：调用 SSL_accept 并返回其结果。
 // rea decompile_all
 // name: SSL_accept
 // address: 0x197670

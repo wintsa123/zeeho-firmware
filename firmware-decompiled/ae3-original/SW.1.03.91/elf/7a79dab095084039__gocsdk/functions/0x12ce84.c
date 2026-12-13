@@ -1,3 +1,4 @@
+// 功能：发送 phone_book_cancel。
 // rea decompile_all
 // name: send_phone_book_cancel
 // address: 0x12ce84

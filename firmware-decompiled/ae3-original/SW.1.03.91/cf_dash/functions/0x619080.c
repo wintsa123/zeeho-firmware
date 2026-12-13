@@ -1,3 +1,4 @@
+// 功能：调用 BtPhoneData::callStateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00619080
 // address: 0x619080

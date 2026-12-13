@@ -1,3 +1,4 @@
+// 功能：将调用转交给 waterMarkDestroy。
 // rea decompile_all
 // name: android::V4L2CameraDevice::waterMarkDestroy
 // address: 0x11dfe0

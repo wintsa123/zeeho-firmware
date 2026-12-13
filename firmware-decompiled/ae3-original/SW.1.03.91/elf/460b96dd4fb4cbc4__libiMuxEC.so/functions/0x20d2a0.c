@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x7d。
 // rea decompile_all
 // name: ssl3_num_ciphers
 // address: 0x20d2a0

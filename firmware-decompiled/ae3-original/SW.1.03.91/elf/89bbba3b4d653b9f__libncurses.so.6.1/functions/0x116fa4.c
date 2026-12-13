@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wmove、waddch 的调用。
 // rea decompile_all
 // name: mvaddch
 // address: 0x116fa4

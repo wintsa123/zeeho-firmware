@@ -1,3 +1,4 @@
+// 功能：将调用转交给 skip_host_serial。
 // rea decompile_all
 // name: skip_host_serial
 // address: 0x1e8880

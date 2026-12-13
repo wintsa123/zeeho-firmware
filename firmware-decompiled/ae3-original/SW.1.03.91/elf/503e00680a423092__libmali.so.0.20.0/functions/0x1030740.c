@@ -1,3 +1,4 @@
+// 功能：析构 __concurrence_lock_error 对象。
 // rea decompile_all
 // name: __gnu_cxx::__concurrence_lock_error::~__concurrence_lock_error
 // address: 0x1030740

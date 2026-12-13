@@ -1,3 +1,4 @@
+// 功能：QQmlApplication：设置 Version。
 // rea decompile_all
 // name: QQmlApplication::setVersion
 // address: 0x1b6fd0

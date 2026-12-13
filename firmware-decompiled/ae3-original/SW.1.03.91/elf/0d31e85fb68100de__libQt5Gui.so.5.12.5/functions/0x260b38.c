@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_2 指向的值。
 // rea decompile_all
 // name: QIconEngine::actualSize
 // address: 0x260b38

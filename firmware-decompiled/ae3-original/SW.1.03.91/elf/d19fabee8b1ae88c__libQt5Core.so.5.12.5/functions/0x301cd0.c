@@ -1,3 +1,4 @@
+// 功能：QTextCodec：设置 CodecForLocale。
 // rea decompile_all
 // name: QTextCodec::setCodecForLocale
 // address: 0x301cd0

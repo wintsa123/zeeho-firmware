@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasNotifySignal。
 // rea decompile_all
 // name: QMetaProperty::hasNotifySignal
 // address: 0x187d60

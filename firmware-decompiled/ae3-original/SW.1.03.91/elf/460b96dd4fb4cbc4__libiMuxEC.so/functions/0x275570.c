@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lh_retrieve 的调用。
 // rea decompile_all
 // name: _CONF_get_section
 // address: 0x275570

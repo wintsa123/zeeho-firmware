@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRangeSliderNode 的 moved 信号。
 // rea decompile_all
 // name: QQuickRangeSliderNode::moved
 // address: 0x1e1a68

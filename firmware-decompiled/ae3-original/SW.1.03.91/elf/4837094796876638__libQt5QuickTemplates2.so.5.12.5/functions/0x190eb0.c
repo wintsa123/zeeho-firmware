@@ -1,3 +1,4 @@
+// 功能：发出 QQuickApplicationWindow 的 fontChanged 信号。
 // rea decompile_all
 // name: QQuickApplicationWindow::fontChanged
 // address: 0x190eb0

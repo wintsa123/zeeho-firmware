@@ -1,3 +1,4 @@
+// 功能：将调用转交给 time_since_epoch。
 // rea decompile_all
 // name: std::chrono::time_point<std::chrono::_V2::system_clock,std::chrono::duration<long,std::ratio<1l,1000000000l>>>::time_since_epoch
 // address: 0x165de0

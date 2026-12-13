@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __duplocale。
 // rea decompile_all
 // name: std::locale::facet::_S_clone_c_locale
 // address: 0x1cb9c8

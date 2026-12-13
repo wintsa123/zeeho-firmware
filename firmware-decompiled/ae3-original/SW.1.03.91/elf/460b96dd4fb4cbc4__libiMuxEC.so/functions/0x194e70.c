@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_register_ciphers 并返回其结果。
 // rea decompile_all
 // name: ENGINE_register_ciphers
 // address: 0x194e70

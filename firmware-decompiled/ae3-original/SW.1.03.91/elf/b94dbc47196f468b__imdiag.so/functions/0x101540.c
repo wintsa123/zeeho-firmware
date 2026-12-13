@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 currentTimeMills。
 // rea decompile_all
 // name: <EXTERNAL>::currentTimeMills
 // address: 0x101540

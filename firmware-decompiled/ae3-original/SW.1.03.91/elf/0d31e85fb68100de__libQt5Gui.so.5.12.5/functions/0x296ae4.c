@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextLine::setNumColumns、QTextEngine::freeMemory 的调用。
 // rea decompile_all
 // name: QTextLayout::endLayout
 // address: 0x296ae4

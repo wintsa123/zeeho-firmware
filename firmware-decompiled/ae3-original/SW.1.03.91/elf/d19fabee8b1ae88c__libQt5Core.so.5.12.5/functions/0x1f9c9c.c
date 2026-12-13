@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QAbstractConcatenable::appendLatin1To。
 // rea decompile_all
 // name: FUN_001f9c9c
 // address: 0x1f9c9c

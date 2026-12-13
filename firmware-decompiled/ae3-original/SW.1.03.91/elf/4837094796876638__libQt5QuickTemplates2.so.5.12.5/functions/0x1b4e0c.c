@@ -1,3 +1,4 @@
+// 功能：QQuickPageIndicator：判断是否为 Interactive。
 // rea decompile_all
 // name: QQuickPageIndicator::isInteractive
 // address: 0x1b4e0c

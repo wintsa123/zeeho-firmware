@@ -1,3 +1,4 @@
+// 功能：将调用转交给 completed。
 // rea decompile_all
 // name: QQuickSwipe::completed
 // address: 0x1823a0

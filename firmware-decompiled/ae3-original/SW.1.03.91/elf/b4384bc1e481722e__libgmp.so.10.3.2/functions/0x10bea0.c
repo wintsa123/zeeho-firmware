@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmp_mt_recalc_buffer，不传入参数。
 // rea decompile_all
 // name: __gmp_mt_recalc_buffer
 // address: 0x10bea0

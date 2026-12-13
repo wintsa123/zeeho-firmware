@@ -1,3 +1,4 @@
+// 功能：QPdfWriter：设置 Resolution。
 // rea decompile_all
 // name: QPdfWriter::setResolution
 // address: 0x35845c

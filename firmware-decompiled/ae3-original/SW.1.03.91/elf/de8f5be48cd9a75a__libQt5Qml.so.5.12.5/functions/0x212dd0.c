@@ -1,3 +1,4 @@
+// 功能：QJSValue：判断是否为 Array。
 // rea decompile_all
 // name: QJSValue::isArray
 // address: 0x212dd0

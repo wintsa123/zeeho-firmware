@@ -1,3 +1,4 @@
+// 功能：QSGOpaqueTextureMaterial：创建 Shader。
 // rea decompile_all
 // name: QSGOpaqueTextureMaterial::createShader
 // address: 0x272460

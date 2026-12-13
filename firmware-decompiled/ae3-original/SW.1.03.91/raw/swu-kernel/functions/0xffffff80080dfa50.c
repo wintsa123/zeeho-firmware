@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 ppuVar6 偏移 4 处的操作。
 // rea decompile_all
 // name: FUN_ffffff80080dfa50
 // address: 0xffffff80080dfa50

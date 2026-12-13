@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wattr_on。
 // rea decompile_all
 // name: attron
 // address: 0x116c0c

@@ -1,3 +1,4 @@
+// 功能：发送 CodecSupport。
 // rea decompile_all
 // name: sendCodecSupport
 // address: 0x3b4240

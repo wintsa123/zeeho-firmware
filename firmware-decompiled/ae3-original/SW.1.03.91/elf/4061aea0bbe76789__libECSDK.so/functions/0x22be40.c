@@ -1,3 +1,4 @@
+// 功能：P2CService：清除 TalkieAudioQueue。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::clearTalkieAudioQueue
 // address: 0x22be40

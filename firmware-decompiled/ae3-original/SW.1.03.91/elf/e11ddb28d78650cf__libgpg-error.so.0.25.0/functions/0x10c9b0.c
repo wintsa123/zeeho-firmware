@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010be78。
 // rea decompile_all
 // name: gpgrt_asprintf
 // address: 0x10c9b0

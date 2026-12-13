@@ -1,3 +1,4 @@
+// 功能：构造 QSGPainterTexture 对象。
 // rea decompile_all
 // name: QSGPainterTexture::QSGPainterTexture
 // address: 0x28c238

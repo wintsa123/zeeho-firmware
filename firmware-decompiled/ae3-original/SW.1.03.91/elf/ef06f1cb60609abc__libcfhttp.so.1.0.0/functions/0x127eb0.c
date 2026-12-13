@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_node_allocator。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>>::_M_node_allocator
 // address: 0x127eb0

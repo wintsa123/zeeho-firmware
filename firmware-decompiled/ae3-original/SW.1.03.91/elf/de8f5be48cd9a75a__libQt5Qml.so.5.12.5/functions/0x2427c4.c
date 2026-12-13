@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::QQmlContextWrapper::virtualPut。
 // rea decompile_all
 // name: FUN_002427c4
 // address: 0x2427c4

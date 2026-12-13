@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_mmu_insert_pages_no_flush 的调用。
 // rea decompile_all
 // name: kbase_mmu_insert_pages
 // address: 0x106c48

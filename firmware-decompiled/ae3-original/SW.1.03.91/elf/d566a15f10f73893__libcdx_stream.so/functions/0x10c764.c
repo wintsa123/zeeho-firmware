@@ -1,3 +1,4 @@
+// 功能：读取 ContentSize。
 // rea decompile_all
 // name: getContentSize
 // address: 0x10c764

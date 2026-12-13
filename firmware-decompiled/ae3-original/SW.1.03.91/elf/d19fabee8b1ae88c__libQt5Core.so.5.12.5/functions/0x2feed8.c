@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002fee14。
 // rea decompile_all
 // name: QElapsedTimer::start
 // address: 0x2feed8

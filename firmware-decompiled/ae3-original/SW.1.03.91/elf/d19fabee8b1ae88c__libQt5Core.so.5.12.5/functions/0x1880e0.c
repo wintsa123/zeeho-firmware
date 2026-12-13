@@ -1,3 +1,4 @@
+// 功能：将调用转交给 daysInMonth。
 // rea decompile_all
 // name: QDate::daysInMonth
 // address: 0x1880e0

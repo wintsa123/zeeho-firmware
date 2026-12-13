@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTimer::stop，用于停止 Qt 定时器。
 // rea decompile_all
 // name: <EXTERNAL>::QTimer::stop
 // address: 0x42f300

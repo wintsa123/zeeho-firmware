@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tree_merge_probs_impl、mode_mv_merge_probs 的调用。
 // rea decompile_all
 // name: tree_merge_probs_impl
 // address: 0x10ad84

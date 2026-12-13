@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 putchar。
 // rea decompile_all
 // name: <EXTERNAL>::putchar
 // address: 0x100970

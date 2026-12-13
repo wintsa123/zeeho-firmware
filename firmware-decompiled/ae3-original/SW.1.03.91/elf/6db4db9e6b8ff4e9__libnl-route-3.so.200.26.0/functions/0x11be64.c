@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_unregister_info。
 // rea decompile_all
 // name: _FINI_30
 // address: 0x11be64

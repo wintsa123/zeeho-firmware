@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QPdfEngine::resolution。
 // rea decompile_all
 // name: QPdfWriter::resolution
 // address: 0x358474

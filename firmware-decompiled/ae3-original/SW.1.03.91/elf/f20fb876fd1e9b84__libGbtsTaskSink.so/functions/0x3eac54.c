@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmFreeDownstreamMessageContents、CsrPmemFree 的调用。
 // rea decompile_all
 // name: CsrBtCmCallbackDelete
 // address: 0x3eac54

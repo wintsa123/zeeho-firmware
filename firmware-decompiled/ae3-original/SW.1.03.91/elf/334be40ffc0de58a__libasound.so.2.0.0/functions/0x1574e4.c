@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 snd_pcm_sw_params。
 // rea decompile_all
 // name: FUN_001574e4
 // address: 0x1574e4

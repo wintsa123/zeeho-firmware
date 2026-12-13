@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 back_insert_iterator 的调用。
 // rea decompile_all
 // name: std::back_inserter<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // address: 0x2c9990

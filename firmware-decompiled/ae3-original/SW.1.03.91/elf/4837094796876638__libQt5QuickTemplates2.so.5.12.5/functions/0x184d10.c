@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 VerticalPadding。
 // rea decompile_all
 // name: QQuickControl::setVerticalPadding
 // address: 0x184d10

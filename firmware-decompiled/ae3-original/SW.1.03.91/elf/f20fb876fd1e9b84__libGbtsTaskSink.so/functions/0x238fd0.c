@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmEirSendUpdateManufacturerCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtCmEirSendUpdateManufacturerCfm
 // address: 0x238fd0

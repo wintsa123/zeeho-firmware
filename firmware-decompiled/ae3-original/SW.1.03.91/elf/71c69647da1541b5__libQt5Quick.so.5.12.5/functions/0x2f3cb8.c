@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002f4988。
 // rea decompile_all
 // name: QQuickPaintedItem::contentsBoundingRect
 // address: 0x2f3cb8

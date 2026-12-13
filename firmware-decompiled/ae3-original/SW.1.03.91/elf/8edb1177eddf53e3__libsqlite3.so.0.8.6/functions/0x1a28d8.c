@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_blob_reopen、sqlite3_mprintf 的调用。
 // rea decompile_all
 // name: FUN_001a28d8
 // address: 0x1a28d8

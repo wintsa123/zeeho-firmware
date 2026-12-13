@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_color_buffer_group_get_num_layers、egl_color_buffer_group_get_layer 的调用。
 // rea decompile_all
 // name: FUN_0030f240
 // address: 0x30f240

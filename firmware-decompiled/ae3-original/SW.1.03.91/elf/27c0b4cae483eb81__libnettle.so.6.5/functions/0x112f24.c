@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 nettle_gcm_set_iv。
 // rea decompile_all
 // name: FUN_00112f24
 // address: 0x112f24

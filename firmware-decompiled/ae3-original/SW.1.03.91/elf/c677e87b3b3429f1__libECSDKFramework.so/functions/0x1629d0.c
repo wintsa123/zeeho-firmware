@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ECVariant::Content<ECSDKFrameWork::ECFuelStatus>::type
 // address: 0x1629d0

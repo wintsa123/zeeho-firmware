@@ -1,3 +1,4 @@
+// 功能：析构 anon_client_credentials 对象。
 // rea decompile_all
 // name: gnutls::anon_client_credentials::~anon_client_credentials
 // address: 0x109374

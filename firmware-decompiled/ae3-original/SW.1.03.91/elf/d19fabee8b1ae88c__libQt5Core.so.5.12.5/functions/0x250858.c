@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::endsWith、QString::chop 的调用。
 // rea decompile_all
 // name: FUN_00250858
 // address: 0x250858

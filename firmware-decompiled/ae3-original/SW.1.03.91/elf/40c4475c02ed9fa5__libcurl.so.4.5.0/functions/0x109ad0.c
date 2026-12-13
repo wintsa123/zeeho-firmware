@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_f_ssl。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_f_ssl
 // address: 0x109ad0

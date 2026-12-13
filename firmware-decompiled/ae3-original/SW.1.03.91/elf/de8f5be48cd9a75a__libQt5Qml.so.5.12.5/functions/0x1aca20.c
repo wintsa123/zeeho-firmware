@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newVariantObject。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newVariantObject
 // address: 0x1aca20

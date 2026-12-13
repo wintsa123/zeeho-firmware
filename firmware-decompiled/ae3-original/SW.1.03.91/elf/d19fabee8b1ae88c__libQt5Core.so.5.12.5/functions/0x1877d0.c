@@ -1,3 +1,4 @@
+// 功能：将调用转交给 groupId。
 // rea decompile_all
 // name: QFileInfo::groupId
 // address: 0x1877d0

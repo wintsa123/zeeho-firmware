@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlBinding::update。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlBinding::update
 // address: 0x211320

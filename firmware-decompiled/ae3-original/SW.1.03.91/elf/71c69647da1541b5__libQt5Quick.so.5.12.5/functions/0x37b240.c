@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffect：设置 SupportsAtlasTextures。
 // rea decompile_all
 // name: QQuickShaderEffect::setSupportsAtlasTextures
 // address: 0x37b240

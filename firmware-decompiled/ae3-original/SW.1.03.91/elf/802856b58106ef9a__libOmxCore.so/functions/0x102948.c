@@ -1,3 +1,4 @@
+// 功能：设置 ComponentHandle。
 // rea decompile_all
 // name: setComponentHandle
 // address: 0x102948

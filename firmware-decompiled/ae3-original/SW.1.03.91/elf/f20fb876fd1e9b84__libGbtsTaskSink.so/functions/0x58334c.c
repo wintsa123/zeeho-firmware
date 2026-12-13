@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 attlib_disconnect_req 的调用。
 // rea decompile_all
 // name: CsrBtGattConnFsmPrivatePeripheralCancelReq
 // address: 0x58334c

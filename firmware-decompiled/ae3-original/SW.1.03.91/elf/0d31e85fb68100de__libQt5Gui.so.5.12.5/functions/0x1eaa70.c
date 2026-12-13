@@ -1,3 +1,4 @@
+// 功能：将调用转交给 minimumWidthChanged。
 // rea decompile_all
 // name: QWindow::minimumWidthChanged
 // address: 0x1eaa70

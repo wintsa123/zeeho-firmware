@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OPENSSL_LH_strhash。
 // rea decompile_all
 // name: FUN_004517ac
 // address: 0x4517ac

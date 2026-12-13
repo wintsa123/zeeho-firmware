@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_state 的调用。
 // rea decompile_all
 // name: correct_pcm_error
 // address: 0x1053e8

@@ -1,3 +1,4 @@
+// 功能：调用 setsockopt 并返回其结果。
 // rea decompile_all
 // name: mnl_socket_setsockopt
 // address: 0x101ee0

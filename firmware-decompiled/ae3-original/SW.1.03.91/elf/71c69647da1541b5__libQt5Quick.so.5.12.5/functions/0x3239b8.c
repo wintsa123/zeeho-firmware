@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 pressDelayChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::pressDelayChanged
 // address: 0x3239b8

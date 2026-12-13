@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_overload_function，不传入参数。
 // rea decompile_all
 // name: sqlite3_overload_function
 // address: 0x10e4c0

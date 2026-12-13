@@ -1,3 +1,4 @@
+// 功能：QSGTextureMaterial：创建 Shader。
 // rea decompile_all
 // name: QSGTextureMaterial::createShader
 // address: 0x272584

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endpointCount。
 // rea decompile_all
 // name: QQmlData::endpointCount
 // address: 0x1ae540

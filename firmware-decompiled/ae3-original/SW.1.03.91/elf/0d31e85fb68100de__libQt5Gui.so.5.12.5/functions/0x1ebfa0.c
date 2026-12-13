@@ -1,3 +1,4 @@
+// 功能：将调用转交给 valueF。
 // rea decompile_all
 // name: QColor::valueF
 // address: 0x1ebfa0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 profile_set_driver_log_level，不传入参数。
 // rea decompile_all
 // name: profile_set_driver_log_level
 // address: 0x23fe30

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 create，不传入参数。
 // rea decompile_all
 // name: QPlatformPixmap::create
 // address: 0x1ef720

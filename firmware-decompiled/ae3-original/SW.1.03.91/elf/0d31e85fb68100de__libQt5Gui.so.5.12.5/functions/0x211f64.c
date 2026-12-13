@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 transientParent 的调用。
 // rea decompile_all
 // name: QWindow::parent
 // address: 0x211f64

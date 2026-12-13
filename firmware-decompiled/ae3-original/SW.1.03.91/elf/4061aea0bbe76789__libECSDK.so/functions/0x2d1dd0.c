@@ -1,3 +1,4 @@
+// 功能：析构 queue 对象。
 // rea decompile_all
 // name: std::queue<apacket*,std::deque<apacket*,std::allocator<apacket*>>>::~queue
 // address: 0x2d1dd0

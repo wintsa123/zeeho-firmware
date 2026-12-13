@@ -1,3 +1,4 @@
+// 功能：QOpenGLExtensions：打开 GLExtensions。
 // rea decompile_all
 // name: QOpenGLExtensions::openGLExtensions
 // address: 0x39d158

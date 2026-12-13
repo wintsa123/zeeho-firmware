@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、snd_pcm_set_chmap 的调用。
 // rea decompile_all
 // name: FUN_001784c8
 // address: 0x1784c8

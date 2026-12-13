@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CONF_set_nconf。
 // rea decompile_all
 // name: CONF_set_nconf
 // address: 0x1934a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 register_av_play_status_ex。
 // rea decompile_all
 // name: <EXTERNAL>::register_av_play_status_ex
 // address: 0x119780

@@ -1,3 +1,4 @@
+// 功能：QColor：设置 Hsl。
 // rea decompile_all
 // name: QColor::setHsl
 // address: 0x1edc30

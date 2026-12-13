@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_assign 的调用。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::cp::CpManager>::_M_weak_assign<mmi::cp::CpManager>
 // address: 0x2277d0

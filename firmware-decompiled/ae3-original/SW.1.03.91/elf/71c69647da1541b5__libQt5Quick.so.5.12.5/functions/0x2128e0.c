@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessibleActionInterface::nextPageAction。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleActionInterface::nextPageAction
 // address: 0x2128e0

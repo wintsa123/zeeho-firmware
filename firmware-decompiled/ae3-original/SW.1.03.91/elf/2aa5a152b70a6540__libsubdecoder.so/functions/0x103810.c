@@ -1,3 +1,4 @@
+// 功能：调用 sub_format_autodetect 并返回其结果。
 // rea decompile_all
 // name: sub_format_autodetect
 // address: 0x103810

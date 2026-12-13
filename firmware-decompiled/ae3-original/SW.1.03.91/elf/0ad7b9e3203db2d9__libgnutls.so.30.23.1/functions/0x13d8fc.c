@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_session_key_update、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_rehandshake
 // address: 0x13d8fc

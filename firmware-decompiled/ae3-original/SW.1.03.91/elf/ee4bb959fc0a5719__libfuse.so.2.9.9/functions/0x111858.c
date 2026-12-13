@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 fuse_reply_attr。
 // rea decompile_all
 // name: FUN_00111858
 // address: 0x111858

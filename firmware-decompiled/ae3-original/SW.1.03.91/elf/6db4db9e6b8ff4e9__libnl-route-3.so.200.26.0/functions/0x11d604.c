@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_data 的调用。
 // rea decompile_all
 // name: rtnl_gact_set_action
 // address: 0x11d604

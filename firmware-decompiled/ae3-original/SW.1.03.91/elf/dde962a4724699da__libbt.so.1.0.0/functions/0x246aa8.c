@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 length、capacity 的调用。
 // rea decompile_all
 // name: std::__cxx11::string::_M_assign
 // address: 0x246aa8

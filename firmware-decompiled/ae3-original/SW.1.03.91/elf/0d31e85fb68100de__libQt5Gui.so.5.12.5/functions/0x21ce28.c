@@ -1,3 +1,4 @@
+// 功能：QInputMethod：设置 可见性。
 // rea decompile_all
 // name: QInputMethod::setVisible
 // address: 0x21ce28

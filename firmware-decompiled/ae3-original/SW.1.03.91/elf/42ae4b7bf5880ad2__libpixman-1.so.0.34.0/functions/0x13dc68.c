@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 pixman_region_init_from_image。
 // rea decompile_all
 // name: FUN_0013dc68
 // address: 0x13dc68

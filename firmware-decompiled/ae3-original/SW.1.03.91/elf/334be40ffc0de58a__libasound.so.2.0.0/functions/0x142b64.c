@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pow、snd_tlv_get_dB_range 的调用。
 // rea decompile_all
 // name: snd_tlv_convert_from_dB
 // address: 0x142b64

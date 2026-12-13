@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDelayButton 的 transitionChanged 信号。
 // rea decompile_all
 // name: QQuickDelayButton::transitionChanged
 // address: 0x1dc83c

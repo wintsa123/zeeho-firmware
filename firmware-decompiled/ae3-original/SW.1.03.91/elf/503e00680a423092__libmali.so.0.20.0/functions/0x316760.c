@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sem_wait、__errno_location 的调用。
 // rea decompile_all
 // name: eglp_wait_buffer_displayed
 // address: 0x316760

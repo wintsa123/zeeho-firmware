@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mouseEventFlags。
 // rea decompile_all
 // name: QGuiApplicationPrivate::mouseEventFlags
 // address: 0x1edd30

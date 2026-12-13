@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmReadRemoteVersionReq 消息。
 // rea decompile_all
 // name: CsrBtCmReadRemoteVersionReqSer
 // address: 0x44197c

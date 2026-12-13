@@ -1,3 +1,4 @@
+// 功能：返回表达式 -1 < param_2 && param_1 <= 0x7fffffff - param_2 的值。
 // rea decompile_all
 // name: FUN_0044e4c0
 // address: 0x44e4c0

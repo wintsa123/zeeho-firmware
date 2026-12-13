@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location 的调用。
 // rea decompile_all
 // name: ip6tc_read_counter
 // address: 0x10313c

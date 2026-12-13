@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindow::resizeEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::resizeEvent
 // address: 0x184200

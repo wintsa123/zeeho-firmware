@@ -1,3 +1,4 @@
+// 功能：QQuickIconImagePrivate：更新 Icon。
 // rea decompile_all
 // name: QQuickIconImagePrivate::updateIcon
 // address: 0x11bbb0

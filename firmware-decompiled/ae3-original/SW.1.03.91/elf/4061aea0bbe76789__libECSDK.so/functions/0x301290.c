@@ -1,3 +1,4 @@
+// 功能：ECHandler：停止 Action。
 // rea decompile_all
 // name: CarbitECSDK::ECHandler::stopAction
 // address: 0x301290

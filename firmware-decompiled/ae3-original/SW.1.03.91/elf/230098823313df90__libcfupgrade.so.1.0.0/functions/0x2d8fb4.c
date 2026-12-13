@@ -1,3 +1,4 @@
+// 功能：function：执行函数调用运算。
 // rea decompile_all
 // name: std::function<void(int,int,unsigned_int,std::__cxx11::string_const&)>::operator()
 // address: 0x2d8fb4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLTextureBlitter::targetTransform。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLTextureBlitter::targetTransform
 // address: 0x127710

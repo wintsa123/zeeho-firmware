@@ -1,3 +1,4 @@
+// 功能：构造 PowerRpcListener 对象。
 // rea decompile_all
 // name: mmi::power::PowerRpcListener::PowerRpcListener
 // address: 0x14f8d0

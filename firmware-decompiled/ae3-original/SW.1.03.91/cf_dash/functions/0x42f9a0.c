@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegExp::indexIn。
 // rea decompile_all
 // name: <EXTERNAL>::QRegExp::indexIn
 // address: 0x42f9a0

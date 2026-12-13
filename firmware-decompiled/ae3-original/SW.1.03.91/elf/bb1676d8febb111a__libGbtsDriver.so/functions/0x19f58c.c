@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: vendor_init_normal
 // address: 0x19f58c

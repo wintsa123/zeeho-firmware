@@ -1,3 +1,4 @@
+// 功能：QGridLayoutItem：设置 StretchFactor。
 // rea decompile_all
 // name: QGridLayoutItem::setStretchFactor
 // address: 0x3811f4

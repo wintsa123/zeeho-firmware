@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QMetaObjectBuilder::removeEnumerator。
 // rea decompile_all
 // name: FUN_002df1bc
 // address: 0x2df1bc

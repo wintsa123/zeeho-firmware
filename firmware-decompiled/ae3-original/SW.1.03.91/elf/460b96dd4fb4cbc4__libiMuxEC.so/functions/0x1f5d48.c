@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、SSL_get_ex_data_X509_STORE_CTX_idx 的调用。
 // rea decompile_all
 // name: SSL_CTX_new
 // address: 0x1f5d48

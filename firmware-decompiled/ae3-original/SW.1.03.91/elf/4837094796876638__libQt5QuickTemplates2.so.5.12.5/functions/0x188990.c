@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isPressed。
 // rea decompile_all
 // name: QQuickAbstractButton::isPressed
 // address: 0x188990

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_LH_strhash。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_LH_strhash
 // address: 0x419940

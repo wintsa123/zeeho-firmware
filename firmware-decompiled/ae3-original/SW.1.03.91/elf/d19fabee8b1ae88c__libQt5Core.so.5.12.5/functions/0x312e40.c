@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJsonDocument、QVariant::type 的调用。
 // rea decompile_all
 // name: QJsonDocument::fromVariant
 // address: 0x312e40

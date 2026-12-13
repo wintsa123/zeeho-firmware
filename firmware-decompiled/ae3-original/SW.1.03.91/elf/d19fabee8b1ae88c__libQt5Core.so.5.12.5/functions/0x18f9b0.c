@@ -1,3 +1,4 @@
+// 功能：将调用转交给 state。
 // rea decompile_all
 // name: QAbstractAnimation::state
 // address: 0x18f9b0

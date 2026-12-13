@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJSEngine::newQObject。
 // rea decompile_all
 // name: <EXTERNAL>::QJSEngine::newQObject
 // address: 0x203c40

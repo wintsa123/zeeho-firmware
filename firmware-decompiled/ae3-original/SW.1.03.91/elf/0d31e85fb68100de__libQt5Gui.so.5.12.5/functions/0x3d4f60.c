@@ -1,3 +1,4 @@
+// 功能：发出 QPlatformMenu 的 aboutToHide 信号。
 // rea decompile_all
 // name: QPlatformMenu::aboutToHide
 // address: 0x3d4f60

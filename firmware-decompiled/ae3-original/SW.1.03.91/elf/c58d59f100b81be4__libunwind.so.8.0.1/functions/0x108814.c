@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、_ULaarch64_dwarf_find_debug_frame 的调用。
 // rea decompile_all
 // name: _ULaarch64_dwarf_find_unwind_table
 // address: 0x108814

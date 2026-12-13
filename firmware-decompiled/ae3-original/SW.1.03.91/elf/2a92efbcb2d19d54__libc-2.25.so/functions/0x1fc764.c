@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001fc528、FUN_001fc320。
 // rea decompile_all
 // name: FUN_001fc764
 // address: 0x1fc764

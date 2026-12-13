@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkGetImageMemoryRequirements。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkGetImageMemoryRequirements
 // address: 0x1ee550

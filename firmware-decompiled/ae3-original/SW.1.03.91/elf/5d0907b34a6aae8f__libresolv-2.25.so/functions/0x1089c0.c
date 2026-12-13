@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00107a18，不传入参数。
 // rea decompile_all
 // name: __res_nsend
 // address: 0x1089c0

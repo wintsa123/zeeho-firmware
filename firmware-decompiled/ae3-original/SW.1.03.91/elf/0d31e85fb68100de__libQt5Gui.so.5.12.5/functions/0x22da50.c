@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QInputDeviceManagerPrivate::deviceCount。
 // rea decompile_all
 // name: QInputDeviceManager::deviceCount
 // address: 0x22da50

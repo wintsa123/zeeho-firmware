@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、silk_resampler_private_IIR_FIR 的调用。
 // rea decompile_all
 // name: silk_resampler
 // address: 0x1227b0

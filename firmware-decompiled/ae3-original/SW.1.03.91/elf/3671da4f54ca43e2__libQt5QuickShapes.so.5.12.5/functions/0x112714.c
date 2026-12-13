@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapePath 的 shapePathChanged 信号。
 // rea decompile_all
 // name: QQuickShapePath::shapePathChanged
 // address: 0x112714

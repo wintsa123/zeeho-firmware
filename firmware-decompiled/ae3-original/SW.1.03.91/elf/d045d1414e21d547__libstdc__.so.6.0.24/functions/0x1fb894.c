@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::string::data、__cxx11::string::size 的调用。
 // rea decompile_all
 // name: std::__cxx11::money_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::_M_insert<false>
 // address: 0x1fb894

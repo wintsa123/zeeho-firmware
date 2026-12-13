@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_deleter。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<mmi::upgrade::UpgradeRpcRequestHandler,std::default_delete<mmi::upgrade::UpgradeRpcRequestHandler>>::_M_deleter
 // address: 0x221310

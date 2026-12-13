@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIODevice::isTransactionStarted、QIODevice::skip 的调用。
 // rea decompile_all
 // name: QDataStream::skipRawData
 // address: 0x30e7c4

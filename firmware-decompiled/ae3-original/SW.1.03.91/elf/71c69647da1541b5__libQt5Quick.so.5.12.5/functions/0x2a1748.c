@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGContextPlugin::QSGContextPlugin 的调用。
 // rea decompile_all
 // name: FUN_002a1748
 // address: 0x2a1748

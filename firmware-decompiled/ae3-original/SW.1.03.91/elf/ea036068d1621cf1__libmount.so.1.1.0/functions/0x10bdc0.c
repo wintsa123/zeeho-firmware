@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __libc_current_sigrtmin。
 // rea decompile_all
 // name: <EXTERNAL>::__libc_current_sigrtmin
 // address: 0x10bdc0

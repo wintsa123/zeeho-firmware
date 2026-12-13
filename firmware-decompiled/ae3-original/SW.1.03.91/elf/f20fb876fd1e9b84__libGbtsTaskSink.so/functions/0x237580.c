@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bslDisconnectHandler，不传入参数。
 // rea decompile_all
 // name: bslDisconnectHandler
 // address: 0x237580

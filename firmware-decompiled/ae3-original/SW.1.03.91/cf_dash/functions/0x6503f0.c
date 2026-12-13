@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BackdDoorPage 日志“Failed to execute read command”。
 // rea decompile_all
 // name: FUN_006503f0
 // address: 0x6503f0

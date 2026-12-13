@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x78) 的值。
 // rea decompile_all
 // name: QOpenGLShader::shaderType
 // address: 0x3a16f4

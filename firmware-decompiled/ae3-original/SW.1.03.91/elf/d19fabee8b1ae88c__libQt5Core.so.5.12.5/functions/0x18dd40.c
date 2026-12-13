@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isTranslatorInstalled。
 // rea decompile_all
 // name: QCoreApplicationPrivate::isTranslatorInstalled
 // address: 0x18dd40

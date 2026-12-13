@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _INTERNAL_trim_to_complete_utf8_characters、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00115a94
 // address: 0x115a94

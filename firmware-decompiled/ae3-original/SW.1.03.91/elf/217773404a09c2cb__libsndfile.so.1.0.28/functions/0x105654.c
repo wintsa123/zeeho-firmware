@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __printf_chk 的调用。
 // rea decompile_all
 // name: sf_error_number
 // address: 0x105654

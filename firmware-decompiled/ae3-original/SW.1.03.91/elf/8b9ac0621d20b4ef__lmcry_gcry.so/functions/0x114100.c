@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getRcvFrom，不传入参数。
 // rea decompile_all
 // name: getRcvFrom
 // address: 0x114100

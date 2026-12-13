@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::BaseService::unregisterProperty 的调用。
 // rea decompile_all
 // name: mmi::password::PasswordManagerService::stop
 // address: 0x145410

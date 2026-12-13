@@ -1,3 +1,4 @@
+// 功能：转换 to_user。
 // rea decompile_all
 // name: convert_to_user
 // address: 0x10c098

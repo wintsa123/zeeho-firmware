@@ -1,3 +1,4 @@
+// 功能：dvr_factory：启动 Record。
 // rea decompile_all
 // name: dvr_factory::startRecord
 // address: 0x14bdd4

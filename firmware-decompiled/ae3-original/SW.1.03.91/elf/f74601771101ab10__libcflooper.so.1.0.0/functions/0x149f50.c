@@ -1,3 +1,4 @@
+// 功能：构造 _Node_iterator_base 对象。
 // rea decompile_all
 // name: std::__detail::_Node_iterator_base<std::pair<unsigned_int_const,std::shared_ptr<mmi::utils::Message>>,false>::_Node_iterator_base
 // address: 0x149f50

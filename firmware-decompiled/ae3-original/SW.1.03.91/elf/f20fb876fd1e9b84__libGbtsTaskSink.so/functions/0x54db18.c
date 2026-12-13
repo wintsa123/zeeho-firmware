@@ -1,3 +1,4 @@
+// 功能：设置 avstart_trigger。
 // rea decompile_all
 // name: set_avstart_trigger
 // address: 0x54db18

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x20。
 // rea decompile_all
 // name: snd_pcm_access_mask_sizeof
 // address: 0x15bdd0

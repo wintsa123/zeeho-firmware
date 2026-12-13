@@ -1,3 +1,4 @@
+// 功能：将调用转交给 runningChanged。
 // rea decompile_all
 // name: QQuickBusyIndicator::runningChanged
 // address: 0x183a10

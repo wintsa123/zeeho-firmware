@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_ptr、get_deleter 的调用。
 // rea decompile_all
 // name: std::unique_ptr<mmi::utils::CFThreadPool,std::default_delete<mmi::utils::CFThreadPool>>::reset
 // address: 0x16e55c

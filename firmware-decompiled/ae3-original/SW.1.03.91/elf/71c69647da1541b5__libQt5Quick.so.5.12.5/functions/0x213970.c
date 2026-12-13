@@ -1,3 +1,4 @@
+// 功能：构造 QSGOpaqueTextureMaterial 对象。
 // rea decompile_all
 // name: QSGOpaqueTextureMaterial::QSGOpaqueTextureMaterial
 // address: 0x213970

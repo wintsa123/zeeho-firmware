@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、ECContext::setAppReported 的调用。
 // rea decompile_all
 // name: CarbitECSDK::PXC::stop
 // address: 0x20c9e0

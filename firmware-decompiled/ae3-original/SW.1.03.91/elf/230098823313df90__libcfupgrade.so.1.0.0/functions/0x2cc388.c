@@ -1,3 +1,4 @@
+// 功能：析构 _State_impl 对象。
 // rea decompile_all
 // name: std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(mmi::upgrade::UDSDeviceCanUpgrade::*)(),mmi::upgrade::UDSDeviceCanUpgrade*>>>::~_State_impl
 // address: 0x2cc388

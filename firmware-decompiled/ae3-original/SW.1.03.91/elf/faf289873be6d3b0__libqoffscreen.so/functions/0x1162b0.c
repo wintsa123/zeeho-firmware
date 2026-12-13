@@ -1,3 +1,4 @@
+// 功能：将调用转交给 TT_New_Context，不传入参数。
 // rea decompile_all
 // name: TT_New_Context
 // address: 0x1162b0

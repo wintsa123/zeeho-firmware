@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、std::condition_variable::notify_one 的调用。
 // rea decompile_all
 // name: FUN_0020a6ac
 // address: 0x20a6ac

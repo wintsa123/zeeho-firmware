@@ -1,3 +1,4 @@
+// 功能：Qt：转换 FromPlainText。
 // rea decompile_all
 // name: Qt::convertFromPlainText
 // address: 0x2a1654

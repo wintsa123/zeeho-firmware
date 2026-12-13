@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Getbits1、get_short_311 的调用。
 // rea decompile_all
 // name: Mp4GetCBP311I
 // address: 0x117588

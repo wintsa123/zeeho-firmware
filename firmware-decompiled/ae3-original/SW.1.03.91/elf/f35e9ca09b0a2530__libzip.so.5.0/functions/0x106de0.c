@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、strerror 的调用。
 // rea decompile_all
 // name: zip_error_to_str
 // address: 0x106de0

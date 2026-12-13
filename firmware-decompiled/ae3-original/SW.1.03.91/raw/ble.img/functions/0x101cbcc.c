@@ -1,3 +1,4 @@
+// 功能：返回表达式 (ulonglong)DAT_0101cbd4 << 0x20 的值。
 // rea decompile_all
 // name: FUN_0101cbcc
 // address: 0x101cbcc

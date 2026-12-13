@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 FrameStrutMouseEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleFrameStrutMouseEvent
 // address: 0x1eeaf0

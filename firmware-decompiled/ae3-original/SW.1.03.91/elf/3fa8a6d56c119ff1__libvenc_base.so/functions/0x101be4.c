@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dequeue、memcpy 的调用。
 // rea decompile_all
 // name: GetUsedInputBuffer
 // address: 0x101be4

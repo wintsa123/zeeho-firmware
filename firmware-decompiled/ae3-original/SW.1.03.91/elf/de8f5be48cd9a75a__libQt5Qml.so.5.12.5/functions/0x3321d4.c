@@ -1,3 +1,4 @@
+// 功能：析构 QContinuingAnimationGroupJob 对象。
 // rea decompile_all
 // name: QContinuingAnimationGroupJob::~QContinuingAnimationGroupJob
 // address: 0x3321d4

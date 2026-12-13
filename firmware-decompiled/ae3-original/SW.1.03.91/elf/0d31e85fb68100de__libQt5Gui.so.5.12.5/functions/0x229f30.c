@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 LabelText。
 // rea decompile_all
 // name: QFileDialogOptions::setLabelText
 // address: 0x229f30

@@ -1,3 +1,4 @@
+// 功能：QQuickState：移除 EntryFromRevertList。
 // rea decompile_all
 // name: QQuickState::removeEntryFromRevertList
 // address: 0x2310c4

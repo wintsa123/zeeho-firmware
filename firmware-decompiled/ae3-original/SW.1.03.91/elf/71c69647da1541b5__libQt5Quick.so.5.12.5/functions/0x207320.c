@@ -1,3 +1,4 @@
+// 功能：将调用转交给 boundsBehavior。
 // rea decompile_all
 // name: QQuickFlickable::boundsBehavior
 // address: 0x207320

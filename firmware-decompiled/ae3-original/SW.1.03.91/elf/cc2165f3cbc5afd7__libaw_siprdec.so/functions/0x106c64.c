@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shr、L_mac 的调用。
 // rea decompile_all
 // name: FUN_00106c64
 // address: 0x106c64

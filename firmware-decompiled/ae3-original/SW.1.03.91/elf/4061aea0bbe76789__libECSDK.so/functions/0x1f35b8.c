@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：设置 RequestBuildNetRly。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::setRequestBuildNetRly
 // address: 0x1f35b8

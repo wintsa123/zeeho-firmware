@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x118 处的字段。
 // rea decompile_all
 // name: SSL_CTX_get0_CA_list
 // address: 0x12bf78

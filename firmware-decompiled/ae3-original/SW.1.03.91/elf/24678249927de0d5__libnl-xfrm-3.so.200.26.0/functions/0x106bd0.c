@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_cache_include。
 // rea decompile_all
 // name: <EXTERNAL>::nl_cache_include
 // address: 0x106bd0

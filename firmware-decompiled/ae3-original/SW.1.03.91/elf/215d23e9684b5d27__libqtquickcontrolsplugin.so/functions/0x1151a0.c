@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDate::dayOfWeek。
 // rea decompile_all
 // name: <EXTERNAL>::QDate::dayOfWeek
 // address: 0x1151a0

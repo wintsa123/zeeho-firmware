@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::isComponentComplete、setHAlign 的调用。
 // rea decompile_all
 // name: QQuickTextEditPrivate::determineHorizontalAlignment
 // address: 0x31287c

@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：启动 MUService。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::startMUService
 // address: 0x136df0

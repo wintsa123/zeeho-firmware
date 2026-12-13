@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_strdup、CRYPTO_free 的调用。
 // rea decompile_all
 // name: DSO_set_filename
 // address: 0x1cda9c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::string::_S_construct。
 // rea decompile_all
 // name: FUN_001f31a4
 // address: 0x1f31a4

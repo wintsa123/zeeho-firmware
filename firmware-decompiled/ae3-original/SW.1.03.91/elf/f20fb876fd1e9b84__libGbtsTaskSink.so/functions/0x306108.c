@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmFreeUpstreamMessageContents。
 // rea decompile_all
 // name: hfHandleCmPrim
 // address: 0x306108

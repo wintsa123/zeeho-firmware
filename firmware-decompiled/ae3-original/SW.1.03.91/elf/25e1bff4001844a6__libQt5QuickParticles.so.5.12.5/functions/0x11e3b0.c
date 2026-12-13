@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGMaterialShader::RenderState::opacity。
 // rea decompile_all
 // name: <EXTERNAL>::QSGMaterialShader::RenderState::opacity
 // address: 0x11e3b0

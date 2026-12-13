@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDragEnterEvent::QDragEnterEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QDragEnterEvent::QDragEnterEvent
 // address: 0x208090

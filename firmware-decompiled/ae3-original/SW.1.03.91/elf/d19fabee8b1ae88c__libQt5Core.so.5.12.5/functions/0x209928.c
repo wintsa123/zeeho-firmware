@@ -1,3 +1,4 @@
+// 功能：调用 QTimeLine::valueChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00209928
 // address: 0x209928

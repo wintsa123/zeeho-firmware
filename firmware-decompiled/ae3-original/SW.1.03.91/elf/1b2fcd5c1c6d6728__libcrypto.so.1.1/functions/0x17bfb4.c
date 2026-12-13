@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_TIME_print 的调用。
 // rea decompile_all
 // name: ASN1_GENERALIZEDTIME_print
 // address: 0x17bfb4

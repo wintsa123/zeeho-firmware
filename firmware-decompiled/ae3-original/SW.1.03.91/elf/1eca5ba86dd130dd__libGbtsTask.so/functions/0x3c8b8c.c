@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEq、CsrBtScUpdateAssocModel 的调用。
 // rea decompile_all
 // name: CsrBtScSmIoCapabilityResponseIndBondingS
 // address: 0x3c8b8c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickPaintedItem::update。
 // rea decompile_all
 // name: FUN_0010b1e8
 // address: 0x10b1e8

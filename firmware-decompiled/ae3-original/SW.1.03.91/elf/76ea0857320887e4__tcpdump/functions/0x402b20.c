@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_setdirection。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_setdirection
 // address: 0x402b20

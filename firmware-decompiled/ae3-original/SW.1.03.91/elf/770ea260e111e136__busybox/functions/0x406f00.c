@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 tcsendbreak。
 // rea decompile_all
 // name: <EXTERNAL>::tcsendbreak
 // address: 0x406f00

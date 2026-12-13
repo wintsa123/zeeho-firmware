@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_x509_privkey_import。
 // rea decompile_all
 // name: FUN_001a55c0
 // address: 0x1a55c0

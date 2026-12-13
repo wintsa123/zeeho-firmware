@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scheduler::post_immediate_completion。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::post_immediate_completion
 // address: 0x207b28

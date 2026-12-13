@@ -1,3 +1,4 @@
+// 功能：QMimeData：设置 ColorData。
 // rea decompile_all
 // name: QMimeData::setColorData
 // address: 0x2e0f58

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_opp_received_file，不传入参数。
 // rea decompile_all
 // name: ap_send_opp_received_file
 // address: 0x23bda0

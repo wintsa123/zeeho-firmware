@@ -1,3 +1,4 @@
+// 功能：IMUManagerService：发送 ImuUdp。
 // rea decompile_all
 // name: mmi::imu::IMUManagerService::sendImuUdp
 // address: 0x12d930

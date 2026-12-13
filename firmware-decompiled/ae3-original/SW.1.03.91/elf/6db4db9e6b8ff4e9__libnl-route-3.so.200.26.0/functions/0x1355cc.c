@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、strtoul 的调用。
 // rea decompile_all
 // name: rtnl_link_vf_str2guid
 // address: 0x1355cc

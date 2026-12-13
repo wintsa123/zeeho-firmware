@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、mnt_fs_get_source 的调用。
 // rea decompile_all
 // name: mnt_fs_to_mntent
 // address: 0x10fc7c

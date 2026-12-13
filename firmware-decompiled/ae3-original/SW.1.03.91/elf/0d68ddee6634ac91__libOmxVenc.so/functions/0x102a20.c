@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FlushCacheAllocInputBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::FlushCacheAllocInputBuffer
 // address: 0x102a20

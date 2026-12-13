@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_rep、_Rep::_M_is_leaked 的调用。
 // rea decompile_all
 // name: std::wstring::_M_leak
 // address: 0x1f35c8

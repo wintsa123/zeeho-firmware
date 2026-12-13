@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DES_set_key_unchecked。
 // rea decompile_all
 // name: DES_set_key_unchecked
 // address: 0x197030

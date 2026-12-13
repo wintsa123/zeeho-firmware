@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextCodec::codecForName、QByteArray::indexOf 的调用。
 // rea decompile_all
 // name: FUN_003027f0
 // address: 0x3027f0

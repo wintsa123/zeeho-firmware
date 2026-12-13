@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<std::__cxx11::string>::_M_construct<std::__cxx11::string>
 // address: 0x22f5c0

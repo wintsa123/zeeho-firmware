@@ -1,3 +1,4 @@
+// 功能：检查 crc_error。
 // rea decompile_all
 // name: check_crc_error
 // address: 0x101510

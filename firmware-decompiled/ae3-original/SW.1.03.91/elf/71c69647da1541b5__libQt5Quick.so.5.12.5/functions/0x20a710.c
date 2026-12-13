@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffectSource：隐藏 SourceChanged。
 // rea decompile_all
 // name: QQuickShaderEffectSource::hideSourceChanged
 // address: 0x20a710

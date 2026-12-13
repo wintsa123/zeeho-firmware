@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_grab。
 // rea decompile_all
 // name: std::string::_Rep::_M_grab
 // address: 0x19b4a0

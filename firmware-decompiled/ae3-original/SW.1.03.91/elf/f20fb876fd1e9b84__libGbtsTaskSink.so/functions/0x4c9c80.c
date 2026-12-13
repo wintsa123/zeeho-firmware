@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_bd_addr、dm_acl_clear_active_mode 的调用。
 // rea decompile_all
 // name: dm_acl_hci_role_change
 // address: 0x4c9c80

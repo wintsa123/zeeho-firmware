@@ -1,3 +1,4 @@
+// 功能：读取 decorr_samples。
 // rea decompile_all
 // name: read_decorr_samples
 // address: 0x1014d0

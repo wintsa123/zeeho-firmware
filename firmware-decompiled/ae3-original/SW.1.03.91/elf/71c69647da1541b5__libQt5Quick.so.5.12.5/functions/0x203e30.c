@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 AcceptTouchEvents。
 // rea decompile_all
 // name: QQuickItem::setAcceptTouchEvents
 // address: 0x203e30

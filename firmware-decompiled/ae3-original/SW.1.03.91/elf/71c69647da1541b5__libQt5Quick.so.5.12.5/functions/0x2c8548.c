@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：查询 PointerEventInstance。
 // rea decompile_all
 // name: QQuickWindowPrivate::queryPointerEventInstance
 // address: 0x2c8548

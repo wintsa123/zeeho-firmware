@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::Value::operator[]。
 // rea decompile_all
 // name: <EXTERNAL>::Json::Value::operator[]
 // address: 0x231300

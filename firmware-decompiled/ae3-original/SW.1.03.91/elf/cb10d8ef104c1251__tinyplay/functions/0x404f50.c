@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcm_format_to_alsa、pcm_params_get_mask 的调用。
 // rea decompile_all
 // name: pcm_params_format_test
 // address: 0x404f50

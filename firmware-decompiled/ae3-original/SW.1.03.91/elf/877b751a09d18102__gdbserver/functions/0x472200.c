@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ptrace。
 // rea decompile_all
 // name: FUN_00472200
 // address: 0x472200

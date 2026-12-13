@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 availablePhysicalDevices、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QVulkanWindow::supportedDeviceExtensions
 // address: 0x3cd6b0

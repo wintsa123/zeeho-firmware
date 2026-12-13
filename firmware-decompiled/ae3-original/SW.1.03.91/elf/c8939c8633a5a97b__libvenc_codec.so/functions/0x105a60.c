@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __EncAdapterMemGetPhysicAddress。
 // rea decompile_all
 // name: <EXTERNAL>::__EncAdapterMemGetPhysicAddress
 // address: 0x105a60

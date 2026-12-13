@@ -1,3 +1,4 @@
+// 功能：将调用转交给 es_addBuf。
 // rea decompile_all
 // name: FUN_004502f8
 // address: 0x4502f8

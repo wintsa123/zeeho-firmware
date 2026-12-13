@@ -1,3 +1,4 @@
+// 功能：调用 pqueue_next 并返回其结果。
 // rea decompile_all
 // name: pqueue_next
 // address: 0x1906c0

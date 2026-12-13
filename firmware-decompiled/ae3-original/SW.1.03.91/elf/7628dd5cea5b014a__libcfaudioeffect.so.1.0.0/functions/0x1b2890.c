@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::__detail::_Hash_node<std::pair<int_const,std::shared_ptr<void>>,false>>>::allocate
 // address: 0x1b2890

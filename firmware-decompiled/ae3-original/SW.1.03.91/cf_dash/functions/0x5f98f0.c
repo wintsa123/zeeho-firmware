@@ -1,3 +1,4 @@
+// 功能：处理熄屏请求，在偏移 0x7c 的标志为零时调用熄屏例程。
 // rea decompile_all
 // name: FUN_005f98f0
 // address: 0x5f98f0

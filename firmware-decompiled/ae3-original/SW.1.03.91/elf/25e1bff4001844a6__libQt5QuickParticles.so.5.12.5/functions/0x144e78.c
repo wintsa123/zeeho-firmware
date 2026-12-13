@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickParticleData::v4Value。
 // rea decompile_all
 // name: FUN_00144e78
 // address: 0x144e78

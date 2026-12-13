@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activeFocusItem。
 // rea decompile_all
 // name: QQuickWindowAttached::activeFocusItem
 // address: 0x210750

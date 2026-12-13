@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: std::unique_ptr<std::__future_base::_Result<bool>,std::__future_base::_Result_base::_Deleter>::release
 // address: 0x2280b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 mmi::system::SystemManagerService::updateSystemInfo。
 // rea decompile_all
 // name: FUN_001a5f90
 // address: 0x1a5f90

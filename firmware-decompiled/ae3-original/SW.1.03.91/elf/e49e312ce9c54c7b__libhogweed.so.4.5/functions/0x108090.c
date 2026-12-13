@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_mpz_sizeinbase_256_s，不传入参数。
 // rea decompile_all
 // name: nettle_mpz_sizeinbase_256_s
 // address: 0x108090

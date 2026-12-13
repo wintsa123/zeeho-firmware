@@ -1,3 +1,4 @@
+// 功能：CfSqliteStorage：读取 Bytes。
 // rea decompile_all
 // name: mmi::utils::CfSqliteStorage::getBytes
 // address: 0x127e88

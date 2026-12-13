@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 iVar1 + iVar2。
 // rea decompile_all
 // name: ssl3_final_finish_mac
 // address: 0x2102a0

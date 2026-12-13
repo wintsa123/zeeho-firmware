@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSinglePackageModule。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::isSinglePackageModule
 // address: 0x231b60

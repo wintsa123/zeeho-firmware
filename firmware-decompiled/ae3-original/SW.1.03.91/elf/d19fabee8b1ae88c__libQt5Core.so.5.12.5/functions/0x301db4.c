@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ConverterState 的调用。
 // rea decompile_all
 // name: QTextCodec::canEncode
 // address: 0x301db4

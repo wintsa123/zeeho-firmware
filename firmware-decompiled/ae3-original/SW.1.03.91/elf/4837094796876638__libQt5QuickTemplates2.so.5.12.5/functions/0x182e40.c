@@ -1,3 +1,4 @@
+// 功能：将调用转交给 triggered。
 // rea decompile_all
 // name: QQuickAction::triggered
 // address: 0x182e40

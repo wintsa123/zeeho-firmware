@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_cond_timedwait。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_cond_timedwait
 // address: 0x185dc0

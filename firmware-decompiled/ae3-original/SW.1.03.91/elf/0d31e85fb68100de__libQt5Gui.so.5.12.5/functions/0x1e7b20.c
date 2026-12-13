@@ -1,3 +1,4 @@
+// 功能：QFont：设置 PointSizeF。
 // rea decompile_all
 // name: QFont::setPointSizeF
 // address: 0x1e7b20

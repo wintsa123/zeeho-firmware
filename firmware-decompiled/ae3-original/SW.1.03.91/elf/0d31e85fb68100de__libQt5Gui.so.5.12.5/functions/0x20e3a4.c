@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QGuiApplicationPrivate::processGeometryChangeEvent。
 // rea decompile_all
 // name: FUN_0020e3a4
 // address: 0x20e3a4

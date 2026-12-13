@@ -1,3 +1,4 @@
+// 功能：析构 DataLinkManager 对象。
 // rea decompile_all
 // name: mmi::datalink::DataLinkManager::~DataLinkManager
 // address: 0x1067d0

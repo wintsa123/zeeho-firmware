@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControl::QQuickControl。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControl::QQuickControl
 // address: 0x10ce80

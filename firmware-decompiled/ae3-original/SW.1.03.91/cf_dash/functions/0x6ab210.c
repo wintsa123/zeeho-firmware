@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 DashboardPage 日志“getIMEI success but value is empty”。
 // rea decompile_all
 // name: FUN_006ab210
 // address: 0x6ab210

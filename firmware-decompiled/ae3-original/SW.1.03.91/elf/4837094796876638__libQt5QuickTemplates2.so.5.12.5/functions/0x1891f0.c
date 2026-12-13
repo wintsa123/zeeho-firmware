@@ -1,3 +1,4 @@
+// 功能：将调用转交给 touchDragThreshold。
 // rea decompile_all
 // name: QQuickRangeSlider::touchDragThreshold
 // address: 0x1891f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wscrl，不传入参数。
 // rea decompile_all
 // name: wscrl
 // address: 0x113f60

@@ -1,3 +1,4 @@
+// 功能：PXC：发送 AccelerometerStatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendAccelerometerStatus
 // address: 0x1ed060

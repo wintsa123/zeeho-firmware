@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x2d。
 // rea decompile_all
 // name: QQuickRadioButton::accessibleRole
 // address: 0x1bd9e4

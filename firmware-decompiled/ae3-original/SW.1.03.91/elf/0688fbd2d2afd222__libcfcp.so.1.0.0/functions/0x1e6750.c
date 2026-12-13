@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canPidCached。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::canPidCached
 // address: 0x1e6750

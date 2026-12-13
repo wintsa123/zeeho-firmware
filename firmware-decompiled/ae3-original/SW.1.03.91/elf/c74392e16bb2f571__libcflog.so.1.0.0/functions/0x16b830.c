@@ -1,3 +1,4 @@
+// 功能：构造 LogService 对象。
 // rea decompile_all
 // name: mmi::log::LogService::LogService
 // address: 0x16b830

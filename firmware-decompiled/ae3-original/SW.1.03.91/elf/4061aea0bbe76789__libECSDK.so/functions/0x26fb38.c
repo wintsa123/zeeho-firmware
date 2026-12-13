@@ -1,3 +1,4 @@
+// 功能：Socket：启动 Select。
 // rea decompile_all
 // name: CarbitECSDK::Socket::startSelect
 // address: 0x26fb38

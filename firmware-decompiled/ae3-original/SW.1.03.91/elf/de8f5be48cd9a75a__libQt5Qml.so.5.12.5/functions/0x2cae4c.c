@@ -1,3 +1,4 @@
+// 功能：QQmlProperty：判断是否为 Designable。
 // rea decompile_all
 // name: QQmlProperty::isDesignable
 // address: 0x2cae4c

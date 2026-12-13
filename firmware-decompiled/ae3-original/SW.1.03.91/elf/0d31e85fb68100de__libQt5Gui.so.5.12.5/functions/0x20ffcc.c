@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 标题。
 // rea decompile_all
 // name: QWindow::setTitle
 // address: 0x20ffcc

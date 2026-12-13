@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 dragStarted 信号。
 // rea decompile_all
 // name: QQuickPathView::dragStarted
 // address: 0x36a144

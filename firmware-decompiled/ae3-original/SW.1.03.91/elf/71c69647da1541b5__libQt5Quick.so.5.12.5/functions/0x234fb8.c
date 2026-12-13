@@ -1,3 +1,4 @@
+// 功能：QQuickPropertyChanges：设置 RestoreEntryValues。
 // rea decompile_all
 // name: QQuickPropertyChanges::setRestoreEntryValues
 // address: 0x234fb8

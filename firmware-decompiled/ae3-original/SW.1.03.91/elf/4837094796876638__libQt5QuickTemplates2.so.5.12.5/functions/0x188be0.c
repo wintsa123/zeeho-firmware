@@ -1,3 +1,4 @@
+// 功能：将调用转交给 orientationChanged。
 // rea decompile_all
 // name: QQuickSlider::orientationChanged
 // address: 0x188be0

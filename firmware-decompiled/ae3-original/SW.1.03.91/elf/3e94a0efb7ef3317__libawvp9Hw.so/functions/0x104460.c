@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DWLEnableHw。
 // rea decompile_all
 // name: DWLEnableHw
 // address: 0x104460

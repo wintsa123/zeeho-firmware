@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nl_addr_get_family 的调用。
 // rea decompile_all
 // name: rtnl_link_macvlan_add_macaddr
 // address: 0x131c38

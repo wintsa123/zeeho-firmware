@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cms_SignerIdentifier_cert_cmp，不传入参数。
 // rea decompile_all
 // name: cms_SignerIdentifier_cert_cmp
 // address: 0x1943e0

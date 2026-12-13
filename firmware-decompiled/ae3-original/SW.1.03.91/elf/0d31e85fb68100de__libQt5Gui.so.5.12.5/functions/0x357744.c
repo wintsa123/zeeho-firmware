@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPdfEnginePrivate::createShadingFunction。
 // rea decompile_all
 // name: FUN_00357744
 // address: 0x357744

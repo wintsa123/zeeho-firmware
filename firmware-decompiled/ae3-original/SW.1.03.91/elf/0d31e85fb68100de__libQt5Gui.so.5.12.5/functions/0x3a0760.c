@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLPaintDevicePrivate 对象。
 // rea decompile_all
 // name: QOpenGLPaintDevicePrivate::QOpenGLPaintDevicePrivate
 // address: 0x3a0760

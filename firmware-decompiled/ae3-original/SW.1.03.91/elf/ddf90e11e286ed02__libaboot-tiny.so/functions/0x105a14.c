@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00114954。
 // rea decompile_all
 // name: aboot_tiny_start
 // address: 0x105a14

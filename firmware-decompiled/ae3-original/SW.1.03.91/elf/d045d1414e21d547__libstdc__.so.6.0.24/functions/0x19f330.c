@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __cxa_thread_atexit_impl，不传入参数。
 // rea decompile_all
 // name: __cxa_thread_atexit
 // address: 0x19f330

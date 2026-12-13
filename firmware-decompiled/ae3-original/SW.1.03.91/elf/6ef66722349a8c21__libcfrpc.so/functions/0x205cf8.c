@@ -1,3 +1,4 @@
+// 功能：service_registry：销毁 added。
 // rea decompile_all
 // name: asio::detail::service_registry::destroy_added
 // address: 0x205cf8

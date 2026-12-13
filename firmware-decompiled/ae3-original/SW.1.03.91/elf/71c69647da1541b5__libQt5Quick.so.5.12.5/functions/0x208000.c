@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::setClipPath。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::setClipPath
 // address: 0x208000

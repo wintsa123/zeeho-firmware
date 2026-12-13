@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 putc。
 // rea decompile_all
 // name: <EXTERNAL>::putc
 // address: 0x18a530

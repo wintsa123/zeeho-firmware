@@ -1,3 +1,4 @@
+// 功能：QObject：过滤 Qt 事件。
 // rea decompile_all
 // name: QObject::eventFilter
 // address: 0x2e17d8

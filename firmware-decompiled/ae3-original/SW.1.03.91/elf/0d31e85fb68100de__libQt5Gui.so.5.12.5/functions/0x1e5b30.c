@@ -1,3 +1,4 @@
+// 功能：构造 QInputDeviceManager 对象。
 // rea decompile_all
 // name: QInputDeviceManager::QInputDeviceManager
 // address: 0x1e5b30

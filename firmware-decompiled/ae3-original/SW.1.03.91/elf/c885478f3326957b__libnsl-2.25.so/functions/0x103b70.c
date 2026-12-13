@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __strdup。
 // rea decompile_all
 // name: <EXTERNAL>::__strdup
 // address: 0x103b70

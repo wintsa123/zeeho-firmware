@@ -1,3 +1,4 @@
+// 功能：构造 _List_impl 对象。
 // rea decompile_all
 // name: std::__cxx11::_List_base<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::_List_impl::_List_impl
 // address: 0x217b04

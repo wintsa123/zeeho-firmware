@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattDbAddReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtGattDbAddReq_struct
 // address: 0x236f70

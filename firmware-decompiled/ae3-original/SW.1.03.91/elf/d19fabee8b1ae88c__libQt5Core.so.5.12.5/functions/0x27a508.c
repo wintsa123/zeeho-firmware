@@ -1,3 +1,4 @@
+// 功能：QLoggingCategory：判断是否为 启用状态。
 // rea decompile_all
 // name: QLoggingCategory::isEnabled
 // address: 0x27a508

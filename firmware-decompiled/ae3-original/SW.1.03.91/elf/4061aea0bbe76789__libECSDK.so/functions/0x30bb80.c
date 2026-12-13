@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 != 0。
 // rea decompile_all
 // name: ECSDK_MARKUP::x_EndianSwapUTF16
 // address: 0x30bb80

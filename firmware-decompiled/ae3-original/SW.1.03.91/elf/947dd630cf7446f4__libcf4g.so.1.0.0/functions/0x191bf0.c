@@ -1,3 +1,4 @@
+// 功能：FourGManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerService::onRpcRequest
 // address: 0x191bf0

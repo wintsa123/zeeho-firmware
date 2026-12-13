@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<S19Segment,std::allocator<S19Segment>>::~vector
 // address: 0x21dee0

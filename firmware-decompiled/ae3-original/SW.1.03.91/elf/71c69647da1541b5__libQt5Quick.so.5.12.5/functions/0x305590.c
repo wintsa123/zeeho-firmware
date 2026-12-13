@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTextInput::effectiveHorizontalAlignmentChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickTextInputPrivate::mirrorChange
 // address: 0x305590

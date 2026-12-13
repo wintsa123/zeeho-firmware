@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CopySbmFrameData。
 // rea decompile_all
 // name: CopySbmFrameData
 // address: 0x103840

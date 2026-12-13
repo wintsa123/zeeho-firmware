@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verticalCenterChanged。
 // rea decompile_all
 // name: QQuickAnchors::verticalCenterChanged
 // address: 0x204b90

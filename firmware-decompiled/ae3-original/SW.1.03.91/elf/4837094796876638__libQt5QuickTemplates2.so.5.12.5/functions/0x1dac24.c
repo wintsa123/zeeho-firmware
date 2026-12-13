@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 delegateModelChanged 信号。
 // rea decompile_all
 // name: QQuickComboBox::delegateModelChanged
 // address: 0x1dac24

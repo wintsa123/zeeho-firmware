@@ -1,3 +1,4 @@
+// 功能：SockUtil：设置 SendTimeOut。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::setSendTimeOut
 // address: 0x31b708

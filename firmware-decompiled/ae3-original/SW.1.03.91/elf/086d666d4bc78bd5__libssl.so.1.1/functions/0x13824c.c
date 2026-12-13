@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_CTX_use_serverinfo_ex。
 // rea decompile_all
 // name: SSL_CTX_use_serverinfo
 // address: 0x13824c

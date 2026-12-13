@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 indicatorChanged 信号。
 // rea decompile_all
 // name: QQuickComboBox::indicatorChanged
 // address: 0x1dacc4

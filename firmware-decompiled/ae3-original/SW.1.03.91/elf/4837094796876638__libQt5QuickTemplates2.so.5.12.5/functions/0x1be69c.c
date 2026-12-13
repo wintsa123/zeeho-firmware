@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSliderNode：设置 Pressed。
 // rea decompile_all
 // name: QQuickRangeSliderNode::setPressed
 // address: 0x1be69c

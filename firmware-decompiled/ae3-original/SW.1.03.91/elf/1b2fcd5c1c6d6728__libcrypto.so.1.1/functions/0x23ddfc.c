@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0023dd04 并返回其结果。
 // rea decompile_all
 // name: i2d_PKCS8PrivateKey_nid_fp
 // address: 0x23ddfc

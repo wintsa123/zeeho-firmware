@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、BIO_ADDRINFO_free 的调用。
 // rea decompile_all
 // name: FUN_00194b44
 // address: 0x194b44

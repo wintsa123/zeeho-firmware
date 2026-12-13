@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 4 处的操作。
 // rea decompile_all
 // name: rtnl_route_nh_set_ifindex
 // address: 0x13d2c4

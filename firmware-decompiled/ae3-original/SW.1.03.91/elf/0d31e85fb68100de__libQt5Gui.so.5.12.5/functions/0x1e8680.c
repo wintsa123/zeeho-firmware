@@ -1,3 +1,4 @@
+// 功能：将调用转交给 translated。
 // rea decompile_all
 // name: QPolygon::translated
 // address: 0x1e8680

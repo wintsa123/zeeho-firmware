@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_X509_bio、PEM_read_bio_X509_AUX 的调用。
 // rea decompile_all
 // name: FUN_004543d8
 // address: 0x4543d8

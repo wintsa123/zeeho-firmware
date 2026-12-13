@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_parttable_get_type，不传入参数。
 // rea decompile_all
 // name: blkid_parttable_get_type
 // address: 0x10a9e0

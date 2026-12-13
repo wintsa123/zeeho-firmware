@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isMessageEnabled 的调用。
 // rea decompile_all
 // name: android::CallbackNotifier::faceDetectionMsg
 // address: 0x14a2a8

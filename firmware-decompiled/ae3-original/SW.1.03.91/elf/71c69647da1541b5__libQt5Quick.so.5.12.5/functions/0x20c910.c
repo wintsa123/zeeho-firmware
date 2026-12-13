@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visualizeChanges。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::visualizeChanges
 // address: 0x20c910

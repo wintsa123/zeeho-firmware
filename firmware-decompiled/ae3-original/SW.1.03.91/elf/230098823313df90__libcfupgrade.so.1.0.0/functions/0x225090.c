@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::getStorage。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::getStorage
 // address: 0x225090

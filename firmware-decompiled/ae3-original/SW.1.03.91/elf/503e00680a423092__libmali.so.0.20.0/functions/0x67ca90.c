@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new、operator_delete 的调用。
 // rea decompile_all
 // name: std::vector<std::pair<unsigned_int,unsigned_int>,std::allocator<std::pair<unsigned_int,unsigned_int>>>::_M_emplace_back_aux<std::pair<unsigned_int,unsigned_int>const&>
 // address: 0x67ca90

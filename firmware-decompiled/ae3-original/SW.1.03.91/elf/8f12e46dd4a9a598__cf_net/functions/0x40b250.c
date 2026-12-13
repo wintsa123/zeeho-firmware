@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回元素数量。
 // rea decompile_all
 // name: std::initializer_list<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>::size
 // address: 0x40b250

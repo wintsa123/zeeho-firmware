@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 remove_quoted_nulls 的调用。
 // rea decompile_all
 // name: assoc_remove_quoted_nulls
 // address: 0x454bd8

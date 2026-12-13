@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtGattValidateBtConnIdByMtu 的调用。
 // rea decompile_all
 // name: CsrBtGattAttPrepareWriteCfmHandler
 // address: 0x5777f4

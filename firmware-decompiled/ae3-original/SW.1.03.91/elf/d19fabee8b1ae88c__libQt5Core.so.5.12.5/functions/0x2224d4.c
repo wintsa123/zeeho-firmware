@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 iVar4 - param_2。
 // rea decompile_all
 // name: FUN_002224d4
 // address: 0x2224d4

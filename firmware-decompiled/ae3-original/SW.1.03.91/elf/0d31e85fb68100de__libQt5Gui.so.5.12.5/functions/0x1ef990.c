@@ -1,3 +1,4 @@
+// 功能：QRawFont：执行赋值操作。
 // rea decompile_all
 // name: QRawFont::operator=
 // address: 0x1ef990

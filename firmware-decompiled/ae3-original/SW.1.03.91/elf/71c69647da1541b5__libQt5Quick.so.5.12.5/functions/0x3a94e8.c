@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPen::widthF、QPainterPath::boundingRect 的调用。
 // rea decompile_all
 // name: FUN_003a94e8
 // address: 0x3a94e8

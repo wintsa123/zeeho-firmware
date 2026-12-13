@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextField 的 topInsetChanged 信号。
 // rea decompile_all
 // name: QQuickTextField::topInsetChanged
 // address: 0x1e85a0

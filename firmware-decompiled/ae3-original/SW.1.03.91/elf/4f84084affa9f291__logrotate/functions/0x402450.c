@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 poptSetOtherOptionHelp。
 // rea decompile_all
 // name: <EXTERNAL>::poptSetOtherOptionHelp
 // address: 0x402450

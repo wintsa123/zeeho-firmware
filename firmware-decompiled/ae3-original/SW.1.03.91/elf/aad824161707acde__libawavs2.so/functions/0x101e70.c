@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2SetDramReg。
 // rea decompile_all
 // name: Avs2SetDramReg
 // address: 0x101e70

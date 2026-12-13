@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::get_unexpected、std::get_terminate 的调用。
 // rea decompile_all
 // name: __cxa_throw
 // address: 0x102fc18

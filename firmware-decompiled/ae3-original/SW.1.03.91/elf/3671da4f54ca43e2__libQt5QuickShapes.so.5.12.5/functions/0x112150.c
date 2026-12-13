@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strokeColor，不传入参数。
 // rea decompile_all
 // name: QQuickShapePath::strokeColor
 // address: 0x112150

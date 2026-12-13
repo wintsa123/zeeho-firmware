@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 (*) [16])(*(long *)(this + 8) + 0x9c) 的值。
 // rea decompile_all
 // name: QSGAbstractRenderer::viewportRect
 // address: 0x25e674

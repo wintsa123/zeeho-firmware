@@ -1,3 +1,4 @@
+// 功能：将调用转交给 socketPair。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::socketPair
 // address: 0x1ece80

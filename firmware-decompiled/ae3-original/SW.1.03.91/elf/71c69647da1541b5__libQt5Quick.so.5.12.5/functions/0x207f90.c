@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inputMaskChanged。
 // rea decompile_all
 // name: QQuickTextInput::inputMaskChanged
 // address: 0x207f90

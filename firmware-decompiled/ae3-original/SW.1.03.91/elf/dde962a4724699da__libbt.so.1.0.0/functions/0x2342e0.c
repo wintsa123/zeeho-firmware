@@ -1,3 +1,4 @@
+// 功能：vector：返回起始迭代器。
 // rea decompile_all
 // name: std::vector<std::function<void(unsigned_int_const&)>,std::allocator<std::function<void(unsigned_int_const&)>>>::begin
 // address: 0x2342e0

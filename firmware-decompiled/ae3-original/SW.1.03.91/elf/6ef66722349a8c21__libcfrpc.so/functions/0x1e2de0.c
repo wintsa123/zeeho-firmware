@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spin_count。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_mutex::spin_count
 // address: 0x1e2de0

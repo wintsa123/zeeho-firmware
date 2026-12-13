@@ -1,3 +1,4 @@
+// 功能：AEvent：查找 Int32。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::findInt32
 // address: 0x1eb200

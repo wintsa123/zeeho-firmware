@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pack。
 // rea decompile_all
 // name: pack
 // address: 0x1ec3d0

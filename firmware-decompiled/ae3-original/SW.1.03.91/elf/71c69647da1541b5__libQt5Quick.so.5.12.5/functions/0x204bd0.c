@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear。
 // rea decompile_all
 // name: QQuickTextInputPrivate::clear
 // address: 0x204bd0

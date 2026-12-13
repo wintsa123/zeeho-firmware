@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLFramebufferObject::size。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLFramebufferObject::size
 // address: 0x20a2c0

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmAuthenticateReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmAuthenticateReqSer
 // address: 0x434d64

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 freopen。
 // rea decompile_all
 // name: FUN_0015fd50
 // address: 0x15fd50

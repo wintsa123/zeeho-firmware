@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 < 4。
 // rea decompile_all
 // name: rtnl_parse_rtattr
 // address: 0x104090

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_init_crypto 的调用。
 // rea decompile_all
 // name: ASYNC_block_pause
 // address: 0x18da30

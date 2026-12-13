@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __cxa_rethrow，不传入参数。
 // rea decompile_all
 // name: __cxa_rethrow
 // address: 0x19b340

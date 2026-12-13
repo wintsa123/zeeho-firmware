@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resources_append。
 // rea decompile_all
 // name: QQuickItemPrivate::resources_append
 // address: 0x210980

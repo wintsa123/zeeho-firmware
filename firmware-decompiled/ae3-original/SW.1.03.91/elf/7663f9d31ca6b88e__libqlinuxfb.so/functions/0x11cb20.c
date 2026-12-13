@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Matrix_Multiply，不传入参数。
 // rea decompile_all
 // name: FT_Matrix_Multiply
 // address: 0x11cb20

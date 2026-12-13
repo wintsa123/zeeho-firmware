@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blkid_parse_tag_string、mnt_resolve_tag 的调用。
 // rea decompile_all
 // name: mnt_resolve_spec
 // address: 0x10e2d0

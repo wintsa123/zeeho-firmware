@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtPrivate::QContainerImplHelper::mid、QListData::realloc 的调用。
 // rea decompile_all
 // name: FUN_003561cc
 // address: 0x3561cc

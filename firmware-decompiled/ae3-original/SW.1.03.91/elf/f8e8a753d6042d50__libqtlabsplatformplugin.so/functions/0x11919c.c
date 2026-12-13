@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageDialogOptions::text、QMessageDialogOptions::setText 的调用。
 // rea decompile_all
 // name: FUN_0011919c
 // address: 0x11919c

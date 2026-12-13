@@ -1,3 +1,4 @@
+// 功能：设置 default_setting。
 // rea decompile_all
 // name: set_default_setting
 // address: 0x54b8a0

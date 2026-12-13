@@ -1,3 +1,4 @@
+// 功能：TimeManager：注销 Observer。
 // rea decompile_all
 // name: mmi::time::TimeManager::unregisterObserver
 // address: 0x167748

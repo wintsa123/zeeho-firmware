@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: menu_driver
 // address: 0x10269c

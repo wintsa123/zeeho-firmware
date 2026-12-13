@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、writex 的调用。
 // rea decompile_all
 // name: sync_recv
 // address: 0x2ca360

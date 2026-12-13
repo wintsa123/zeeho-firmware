@@ -1,3 +1,4 @@
+// 功能：将调用转交给 internalUndo。
 // rea decompile_all
 // name: QQuickTextInputPrivate::internalUndo
 // address: 0x20e770

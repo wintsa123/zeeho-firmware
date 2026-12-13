@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 x 与掩码 0x80 按位与的结果是否为零。
 // rea decompile_all
 // name: Flac__bitreader_read_utf8_uint64
 // address: 0x1b5e6c

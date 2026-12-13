@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickTextEdit::setCursorPosition。
 // rea decompile_all
 // name: FUN_0030d310
 // address: 0x30d310

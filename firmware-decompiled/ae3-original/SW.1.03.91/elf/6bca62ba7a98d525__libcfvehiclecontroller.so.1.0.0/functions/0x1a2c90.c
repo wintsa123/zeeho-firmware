@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：注销 Observer。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::unregisterObserver
 // address: 0x1a2c90

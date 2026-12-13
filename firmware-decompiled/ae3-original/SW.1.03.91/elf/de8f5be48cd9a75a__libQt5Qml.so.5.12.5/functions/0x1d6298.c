@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlEnginePrivate::rawMetaObjectForType。
 // rea decompile_all
 // name: FUN_001d6298
 // address: 0x1d6298

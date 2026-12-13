@@ -1,3 +1,4 @@
+// 功能：调用 BIO_find_type 并返回其结果。
 // rea decompile_all
 // name: BIO_find_type
 // address: 0x196c30

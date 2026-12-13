@@ -1,3 +1,4 @@
+// 功能：构造 codecvt_byname 对象。
 // rea decompile_all
 // name: std::codecvt_byname<char,char,__mbstate_t>::codecvt_byname
 // address: 0x201068

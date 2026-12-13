@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gocsdk_main。
 // rea decompile_all
 // name: <EXTERNAL>::gocsdk_main
 // address: 0x11b370

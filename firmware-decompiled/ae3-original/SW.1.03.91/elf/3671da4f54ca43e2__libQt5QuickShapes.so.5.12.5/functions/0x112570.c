@@ -1,3 +1,4 @@
+// 功能：QQuickShapeLinearGradient：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickShapeLinearGradient::metaObject
 // address: 0x112570

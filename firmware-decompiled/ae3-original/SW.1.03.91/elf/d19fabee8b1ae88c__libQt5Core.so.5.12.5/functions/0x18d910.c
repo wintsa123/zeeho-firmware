@@ -1,3 +1,4 @@
+// 功能：将调用转交给 typeName。
 // rea decompile_all
 // name: QMetaProperty::typeName
 // address: 0x18d910

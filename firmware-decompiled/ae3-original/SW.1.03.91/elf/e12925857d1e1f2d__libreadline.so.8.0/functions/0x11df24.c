@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 != 0x2f。
 // rea decompile_all
 // name: rl_noninc_reverse_search
 // address: 0x11df24

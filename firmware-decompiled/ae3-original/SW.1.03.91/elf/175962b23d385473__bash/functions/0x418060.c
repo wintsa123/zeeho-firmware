@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_delete_text。
 // rea decompile_all
 // name: <EXTERNAL>::rl_delete_text
 // address: 0x418060

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerClient 日志“getConnectionState”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::getConnectionState
 // address: 0x278968

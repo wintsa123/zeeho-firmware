@@ -1,3 +1,4 @@
+// 功能：将调用转交给 arcMoveTo。
 // rea decompile_all
 // name: QPainterPath::arcMoveTo
 // address: 0x1e3640

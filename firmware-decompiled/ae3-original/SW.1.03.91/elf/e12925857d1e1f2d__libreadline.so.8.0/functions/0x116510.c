@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_compare_chars，不传入参数。
 // rea decompile_all
 // name: _rl_compare_chars
 // address: 0x116510

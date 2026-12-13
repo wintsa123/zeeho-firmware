@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：写入 Fingerprint。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::writeFingerprint
 // address: 0x2c3cd4

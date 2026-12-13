@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::function<void(mmi::utils::HttpResponseBinary_const&)>>
 // address: 0x1d93ec

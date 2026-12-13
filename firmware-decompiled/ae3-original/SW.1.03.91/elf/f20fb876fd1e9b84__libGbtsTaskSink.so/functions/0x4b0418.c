@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtSdCleanupReq 消息。
 // rea decompile_all
 // name: CsrBtSdCleanupReqDes
 // address: 0x4b0418

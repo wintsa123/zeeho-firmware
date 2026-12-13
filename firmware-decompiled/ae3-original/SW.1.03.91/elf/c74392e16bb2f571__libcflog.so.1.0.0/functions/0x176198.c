@@ -1,3 +1,4 @@
+// 功能：LogUpload：通知 UploadComplete。
 // rea decompile_all
 // name: mmi::log::LogUpload::notifyUploadComplete
 // address: 0x176198

@@ -1,3 +1,4 @@
+// 功能：析构 QFontCache 对象。
 // rea decompile_all
 // name: QFontCache::~QFontCache
 // address: 0x26e984

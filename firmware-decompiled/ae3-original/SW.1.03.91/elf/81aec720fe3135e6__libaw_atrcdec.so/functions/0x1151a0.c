@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCff_fft_init 的调用。
 // rea decompile_all
 // name: AudioATRCff_mdct_init
 // address: 0x1151a0

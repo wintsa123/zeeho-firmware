@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 PixelAligned。
 // rea decompile_all
 // name: QQuickFlickable::setPixelAligned
 // address: 0x20e8b0

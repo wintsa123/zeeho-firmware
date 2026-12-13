@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 cursorRectangleChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::cursorRectangleChanged
 // address: 0x311b74

@@ -1,3 +1,4 @@
+// 功能：判断是否为 change_bandrate。
 // rea decompile_all
 // name: is_change_bandrate
 // address: 0x18afc0

@@ -1,3 +1,4 @@
+// 功能：QQuickAction：设置 文本。
 // rea decompile_all
 // name: QQuickAction::setText
 // address: 0x18d488

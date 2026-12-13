@@ -1,3 +1,4 @@
+// 功能：构造 RpcWifiLinkContent 对象。
 // rea decompile_all
 // name: mmi::easy::RpcWifiLinkContent::RpcWifiLinkContent
 // address: 0x1267cc

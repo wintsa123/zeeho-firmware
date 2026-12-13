@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTftpConnectRes 消息。
 // rea decompile_all
 // name: CsrTftpConnectResSer
 // address: 0x5264ec

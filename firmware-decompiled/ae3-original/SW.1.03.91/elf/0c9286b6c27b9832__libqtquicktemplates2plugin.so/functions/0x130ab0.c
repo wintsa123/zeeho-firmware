@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTumbler::updatePolish。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTumbler::updatePolish
 // address: 0x130ab0

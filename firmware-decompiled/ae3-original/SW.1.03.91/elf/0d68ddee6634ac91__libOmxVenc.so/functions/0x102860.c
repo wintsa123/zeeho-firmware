@@ -1,3 +1,4 @@
+// 功能：将调用转交给 omx_sem_reset。
 // rea decompile_all
 // name: omx_sem_reset
 // address: 0x102860

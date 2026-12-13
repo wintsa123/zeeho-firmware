@@ -1,3 +1,4 @@
+// 功能：调用 CMS_get0_SignerInfos 并返回其结果。
 // rea decompile_all
 // name: CMS_get0_SignerInfos
 // address: 0x192890

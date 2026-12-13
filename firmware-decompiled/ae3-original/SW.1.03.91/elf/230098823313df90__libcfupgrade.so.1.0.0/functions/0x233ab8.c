@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“UpgradeService::start”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::start
 // address: 0x233ab8

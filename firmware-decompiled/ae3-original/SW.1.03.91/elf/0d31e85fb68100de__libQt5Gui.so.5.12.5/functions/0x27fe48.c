@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFontInfo::styleName、QFontInfo::weight 的调用。
 // rea decompile_all
 // name: QFontDatabase::styleString
 // address: 0x27fe48

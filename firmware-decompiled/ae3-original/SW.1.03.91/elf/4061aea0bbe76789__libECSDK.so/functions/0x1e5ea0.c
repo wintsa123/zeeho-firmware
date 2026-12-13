@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSPlatformDynDNSHostNameStatusChanged，不传入参数。
 // rea decompile_all
 // name: mDNSPlatformDynDNSHostNameStatusChanged
 // address: 0x1e5ea0

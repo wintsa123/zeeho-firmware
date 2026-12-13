@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_f_cipher、BIO_new 的调用。
 // rea decompile_all
 // name: FUN_001b1f50
 // address: 0x1b1f50

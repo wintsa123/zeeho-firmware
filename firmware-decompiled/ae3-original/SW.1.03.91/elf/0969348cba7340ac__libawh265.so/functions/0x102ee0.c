@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HevcAdapterFreeNormal。
 // rea decompile_all
 // name: HevcAdapterFreeNormal
 // address: 0x102ee0

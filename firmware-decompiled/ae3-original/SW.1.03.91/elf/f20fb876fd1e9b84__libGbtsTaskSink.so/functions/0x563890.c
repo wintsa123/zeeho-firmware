@@ -1,3 +1,4 @@
+// 功能：读取 gatt_register_unused。
 // rea decompile_all
 // name: get_gatt_register_unused
 // address: 0x563890

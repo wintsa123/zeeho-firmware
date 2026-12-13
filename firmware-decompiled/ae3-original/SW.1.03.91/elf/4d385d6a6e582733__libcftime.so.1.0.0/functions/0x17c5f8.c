@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::time::TimeRpcRequestHandler,std::allocator<mmi::time::TimeRpcRequestHandler>,mmi::time::TimeManagerService*>
 // address: 0x17c5f8

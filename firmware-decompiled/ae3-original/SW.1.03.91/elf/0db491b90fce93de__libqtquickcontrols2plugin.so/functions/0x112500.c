@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickStylePrivate::reset、QQuickStylePlugin 的调用。
 // rea decompile_all
 // name: FUN_00112500
 // address: 0x112500

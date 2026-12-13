@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00551270。
 // rea decompile_all
 // name: ec_set_logPrintCallback
 // address: 0x304630

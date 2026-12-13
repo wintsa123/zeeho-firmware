@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_cleanup_key_block，不传入参数。
 // rea decompile_all
 // name: ssl3_cleanup_key_block
 // address: 0x191c00

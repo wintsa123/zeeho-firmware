@@ -1,3 +1,4 @@
+// 功能：构造 Thread 对象。
 // rea decompile_all
 // name: android::Thread::Thread
 // address: 0x111f8c

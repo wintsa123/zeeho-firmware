@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ungrabMouse。
 // rea decompile_all
 // name: QQuickItem::ungrabMouse
 // address: 0x210820

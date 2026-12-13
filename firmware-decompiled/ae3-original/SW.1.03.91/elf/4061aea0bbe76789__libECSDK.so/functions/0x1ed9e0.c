@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPhoneInfo。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getPhoneInfo
 // address: 0x1ed9e0

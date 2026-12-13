@@ -1,3 +1,4 @@
+// 功能：将 FUN_001c4b80() 写入 DAT_00249d88。
 // rea decompile_all
 // name: setusershell
 // address: 0x1c4e30

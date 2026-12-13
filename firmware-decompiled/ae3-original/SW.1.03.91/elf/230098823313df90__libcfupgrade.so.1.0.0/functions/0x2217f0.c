@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::StreamWriterBuilder::StreamWriterBuilder。
 // rea decompile_all
 // name: <EXTERNAL>::Json::StreamWriterBuilder::StreamWriterBuilder
 // address: 0x2217f0

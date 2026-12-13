@@ -1,3 +1,4 @@
+// 功能：_Optional_base：访问内部保存的值。
 // rea decompile_all
 // name: std::_Optional_base<mmi::vehicle::VehicleInfoBms>::_M_get
 // address: 0x261b6c

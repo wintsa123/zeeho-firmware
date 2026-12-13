@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_output_printf、snd_pcm_hw_param_dump 的调用。
 // rea decompile_all
 // name: dump_one_param
 // address: 0x10a428

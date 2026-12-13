@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextCursor::isNull。
 // rea decompile_all
 // name: <EXTERNAL>::QTextCursor::isNull
 // address: 0x204fb0

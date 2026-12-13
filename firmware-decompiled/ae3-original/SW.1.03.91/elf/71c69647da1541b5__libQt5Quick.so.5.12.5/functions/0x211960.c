@@ -1,3 +1,4 @@
+// 功能：将调用转交给 easingChanged。
 // rea decompile_all
 // name: QQuickAnimator::easingChanged
 // address: 0x211960

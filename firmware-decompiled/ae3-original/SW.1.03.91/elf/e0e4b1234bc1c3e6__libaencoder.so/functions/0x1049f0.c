@@ -1,3 +1,4 @@
+// 功能：处理 pe 事件。
 // rea decompile_all
 // name: on_pe
 // address: 0x1049f0

@@ -1,3 +1,4 @@
+// 功能：CtrlSocket：处理 Disconnect 事件。
 // rea decompile_all
 // name: CarbitECSDK::CtrlSocket::onDisconnect
 // address: 0x2091e8

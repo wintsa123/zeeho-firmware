@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pen，不传入参数。
 // rea decompile_all
 // name: QPaintEngineState::pen
 // address: 0x1dee60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrSchedMessagePut。
 // rea decompile_all
 // name: CsrBtMapcMessagePut
 // address: 0x376a5c

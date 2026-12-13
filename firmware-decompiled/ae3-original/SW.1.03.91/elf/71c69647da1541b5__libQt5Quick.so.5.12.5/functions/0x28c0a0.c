@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：设置 FillColor。
 // rea decompile_all
 // name: QSGDefaultPainterNode::setFillColor
 // address: 0x28c0a0

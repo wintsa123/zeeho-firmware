@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、memcpy 的调用。
 // rea decompile_all
 // name: nfnl_nfa_addattr_l
 // address: 0x1028bc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LZCOUNT、__gmpn_mod_1 的调用。
 // rea decompile_all
 // name: __gmpn_gcd_1
 // address: 0x129fe0

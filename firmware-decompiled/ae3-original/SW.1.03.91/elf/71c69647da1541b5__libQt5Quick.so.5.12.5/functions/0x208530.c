@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visualizeOverdraw_helper。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::visualizeOverdraw_helper
 // address: 0x208530

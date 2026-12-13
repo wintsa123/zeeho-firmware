@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleAffector 的 shapeChanged 信号。
 // rea decompile_all
 // name: QQuickParticleAffector::shapeChanged
 // address: 0x12ef14

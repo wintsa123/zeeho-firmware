@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPictureSize。
 // rea decompile_all
 // name: android::CameraParameters::getPictureSize
 // address: 0x11ed30

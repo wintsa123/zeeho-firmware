@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mad_synth_mute，不传入参数。
 // rea decompile_all
 // name: mad_synth_mute
 // address: 0x1025c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_source_make_command_bitmap、zip_stat_init 的调用。
 // rea decompile_all
 // name: zip_open_from_source
 // address: 0x10a9a4

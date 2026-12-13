@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toArray。
 // rea decompile_all
 // name: QJsonValue::toArray
 // address: 0x189420

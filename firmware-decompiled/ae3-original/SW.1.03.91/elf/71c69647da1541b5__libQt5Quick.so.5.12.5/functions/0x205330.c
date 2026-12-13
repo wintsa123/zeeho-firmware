@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opacity。
 // rea decompile_all
 // name: QQuickItem::opacity
 // address: 0x205330

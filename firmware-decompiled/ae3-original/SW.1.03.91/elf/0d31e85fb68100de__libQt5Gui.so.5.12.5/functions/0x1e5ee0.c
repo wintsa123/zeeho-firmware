@@ -1,3 +1,4 @@
+// 功能：QFont：设置 Kerning。
 // rea decompile_all
 // name: QFont::setKerning
 // address: 0x1e5ee0

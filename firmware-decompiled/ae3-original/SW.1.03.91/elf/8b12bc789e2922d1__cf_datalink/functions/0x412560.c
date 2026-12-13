@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_append、std::__cxx11::string::push_back 的调用。
 // rea decompile_all
 // name: FUN_00412560
 // address: 0x412560

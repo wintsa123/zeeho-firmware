@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLocale::QLocale、QLocale::toTime 的调用。
 // rea decompile_all
 // name: FUN_00324044
 // address: 0x324044

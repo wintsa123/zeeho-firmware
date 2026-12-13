@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newpad_sp。
 // rea decompile_all
 // name: newpad
 // address: 0x11c3c0

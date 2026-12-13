@@ -1,3 +1,4 @@
+// 功能：将调用转交给 configFilePath。
 // rea decompile_all
 // name: QQuickStylePrivate::configFilePath
 // address: 0x117db0

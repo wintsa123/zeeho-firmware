@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalRectangleNode：设置 PenColor。
 // rea decompile_all
 // name: QSGBasicInternalRectangleNode::setPenColor
 // address: 0x27aa30

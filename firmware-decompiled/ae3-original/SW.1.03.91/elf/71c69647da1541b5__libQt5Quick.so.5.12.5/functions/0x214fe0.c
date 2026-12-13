@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLSharedResource::QOpenGLSharedResource。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLSharedResource::QOpenGLSharedResource
 // address: 0x214fe0

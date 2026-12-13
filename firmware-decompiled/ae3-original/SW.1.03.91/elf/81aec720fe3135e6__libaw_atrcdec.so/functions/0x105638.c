@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 param_1 与掩码 0xffffff00 按位与的结果是否为零。
 // rea decompile_all
 // name: AudioATRCav_clip_uint8
 // address: 0x105638

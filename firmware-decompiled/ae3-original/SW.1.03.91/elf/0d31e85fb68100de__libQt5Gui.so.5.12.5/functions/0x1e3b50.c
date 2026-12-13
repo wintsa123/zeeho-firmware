@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fillTexture，不传入参数。
 // rea decompile_all
 // name: QImageTextureGlyphCache::fillTexture
 // address: 0x1e3b50

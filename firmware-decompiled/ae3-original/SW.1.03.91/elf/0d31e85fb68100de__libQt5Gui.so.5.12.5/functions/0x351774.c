@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：写入 Page。
 // rea decompile_all
 // name: QPdfEnginePrivate::writePage
 // address: 0x351774

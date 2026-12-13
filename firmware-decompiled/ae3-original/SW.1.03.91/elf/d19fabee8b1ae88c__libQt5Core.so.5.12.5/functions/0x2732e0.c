@@ -1,3 +1,4 @@
+// 功能：QUrl：设置 IdnWhitelist。
 // rea decompile_all
 // name: QUrl::setIdnWhitelist
 // address: 0x2732e0

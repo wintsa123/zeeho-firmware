@@ -1,3 +1,4 @@
+// 功能：QProcessEnvironment：判断是否为 Empty。
 // rea decompile_all
 // name: QProcessEnvironment::isEmpty
 // address: 0x2801c8

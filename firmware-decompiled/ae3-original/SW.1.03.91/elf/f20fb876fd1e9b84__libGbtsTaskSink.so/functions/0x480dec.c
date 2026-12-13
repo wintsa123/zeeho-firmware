@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfAudioConnectCfm 消息。
 // rea decompile_all
 // name: CsrBtHfAudioConnectCfmSer
 // address: 0x480dec

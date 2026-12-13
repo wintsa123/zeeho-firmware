@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002a6ff4、FUN_002aa300。
 // rea decompile_all
 // name: QQuickPointerDevice::tabletDevice
 // address: 0x2a7820

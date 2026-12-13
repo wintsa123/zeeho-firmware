@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUnifiedTimer::instance、QUnifiedTimer::installAnimationDriver 的调用。
 // rea decompile_all
 // name: QAnimationDriver::install
 // address: 0x19287c

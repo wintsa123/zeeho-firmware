@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_release_host 的调用。
 // rea decompile_all
 // name: mmc_put_card
 // address: 0x1023e0

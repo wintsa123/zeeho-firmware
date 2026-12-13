@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 memcmp，用于逐字节比较两段内存。
 // rea decompile_all
 // name: <EXTERNAL>::memcmp
 // address: 0x41c9a0

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScEncryptionKeySizeCfm 消息。
 // rea decompile_all
 // name: CsrBtScEncryptionKeySizeCfmSer
 // address: 0x4acc24

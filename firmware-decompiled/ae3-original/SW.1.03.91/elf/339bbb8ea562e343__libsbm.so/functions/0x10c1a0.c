@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcMessageQueueTryGetMessage、CopySbmFrameData 的调用。
 // rea decompile_all
 // name: ProcessThread
 // address: 0x10c1a0

@@ -1,3 +1,4 @@
+// 功能：std：设置 terminate。
 // rea decompile_all
 // name: std::set_terminate
 // address: 0x1a1030

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 write。
 // rea decompile_all
 // name: <EXTERNAL>::write
 // address: 0x101520

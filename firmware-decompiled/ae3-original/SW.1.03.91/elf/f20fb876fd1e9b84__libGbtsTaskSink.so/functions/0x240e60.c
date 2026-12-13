@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdUtilDLTrim，不传入参数。
 // rea decompile_all
 // name: CsrBtSdUtilDLTrim
 // address: 0x240e60

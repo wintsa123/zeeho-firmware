@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_memcmp 的调用。
 // rea decompile_all
 // name: FUN_001d1f68
 // address: 0x1d1f68

@@ -1,3 +1,4 @@
+// 功能：读取 PriorityString。
 // rea decompile_all
 // name: getPriorityString
 // address: 0x404b94

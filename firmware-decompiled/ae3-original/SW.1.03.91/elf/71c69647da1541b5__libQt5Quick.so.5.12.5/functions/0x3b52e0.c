@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportMetaInfo：注册 NotifyPropertyChangeCallBack。
 // rea decompile_all
 // name: QQuickDesignerSupportMetaInfo::registerNotifyPropertyChangeCallBack
 // address: 0x3b52e0

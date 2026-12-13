@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 type、_M_erase 的调用。
 // rea decompile_all
 // name: Json::Value::releasePayload
 // address: 0x18c2a0

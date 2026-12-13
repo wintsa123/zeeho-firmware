@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RequestPicture、getFrameBitSize 的调用。
 // rea decompile_all
 // name: awvideodecoder::AWVideoDecoderImpl::requestPicture
 // address: 0x102e9c

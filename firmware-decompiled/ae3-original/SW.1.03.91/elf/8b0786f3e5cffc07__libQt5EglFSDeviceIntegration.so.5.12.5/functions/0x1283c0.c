@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glDisable。
 // rea decompile_all
 // name: <EXTERNAL>::glDisable
 // address: 0x1283c0

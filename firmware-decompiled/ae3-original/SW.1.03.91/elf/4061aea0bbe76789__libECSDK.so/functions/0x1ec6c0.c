@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetLargeResourceRecord，不传入参数。
 // rea decompile_all
 // name: GetLargeResourceRecord
 // address: 0x1ec6c0

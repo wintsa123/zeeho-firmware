@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DES_set_key_unchecked。
 // rea decompile_all
 // name: <EXTERNAL>::DES_set_key_unchecked
 // address: 0x41bc80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indexes，不传入参数。
 // rea decompile_all
 // name: QItemSelection::indexes
 // address: 0x189810

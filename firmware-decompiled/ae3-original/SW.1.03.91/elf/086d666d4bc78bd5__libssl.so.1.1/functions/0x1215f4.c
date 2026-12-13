@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_in_init、SSL_is_init_finished 的调用。
 // rea decompile_all
 // name: FUN_001215f4
 // address: 0x1215f4

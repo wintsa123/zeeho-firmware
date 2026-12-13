@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002466c8、FUN_001f36c8。
 // rea decompile_all
 // name: QImageReader::text
 // address: 0x24680c

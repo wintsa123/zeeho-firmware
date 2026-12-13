@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 genlmsg_len 的调用。
 // rea decompile_all
 // name: genlmsg_user_datalen
 // address: 0x103528

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_srp_set_server_credentials_file。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_srp_set_server_credentials_file
 // address: 0x108750

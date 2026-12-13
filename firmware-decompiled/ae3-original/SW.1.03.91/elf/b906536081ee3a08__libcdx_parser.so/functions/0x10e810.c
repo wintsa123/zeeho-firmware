@@ -1,3 +1,4 @@
+// 功能：调用 Crc8 并返回其结果。
 // rea decompile_all
 // name: Crc8
 // address: 0x10e810

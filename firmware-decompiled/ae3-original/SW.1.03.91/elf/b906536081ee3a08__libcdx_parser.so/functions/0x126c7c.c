@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mp4ParseDescr
 // address: 0x126c7c

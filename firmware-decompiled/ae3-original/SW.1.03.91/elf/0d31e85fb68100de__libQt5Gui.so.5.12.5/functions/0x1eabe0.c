@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transpose。
 // rea decompile_all
 // name: QGridLayoutItem::transpose
 // address: 0x1eabe0

@@ -1,3 +1,4 @@
+// 功能：处理 SppPortnegInd。
 // rea decompile_all
 // name: handleSppPortnegInd
 // address: 0x245160

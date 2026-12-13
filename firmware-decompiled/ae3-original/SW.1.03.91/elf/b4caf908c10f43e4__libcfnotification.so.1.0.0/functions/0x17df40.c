@@ -1,3 +1,4 @@
+// 功能：析构 _Vector_impl 对象。
 // rea decompile_all
 // name: std::_Vector_base<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>::_Vector_impl::~_Vector_impl
 // address: 0x17df40

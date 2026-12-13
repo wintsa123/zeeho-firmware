@@ -1,3 +1,4 @@
+// 功能：QTextDocument：添加 Resource。
 // rea decompile_all
 // name: QTextDocument::addResource
 // address: 0x2a6514

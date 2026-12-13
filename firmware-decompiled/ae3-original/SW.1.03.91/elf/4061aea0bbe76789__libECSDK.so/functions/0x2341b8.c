@@ -1,3 +1,4 @@
+// 功能：DeviceManager：设置 AndroidAppMaxProcesses。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::setAndroidAppMaxProcesses
 // address: 0x2341b8

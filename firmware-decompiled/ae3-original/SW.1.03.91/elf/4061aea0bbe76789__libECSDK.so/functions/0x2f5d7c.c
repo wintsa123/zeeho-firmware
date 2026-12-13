@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、_M_erase 的调用。
 // rea decompile_all
 // name: FUN_002f5d7c
 // address: 0x2f5d7c

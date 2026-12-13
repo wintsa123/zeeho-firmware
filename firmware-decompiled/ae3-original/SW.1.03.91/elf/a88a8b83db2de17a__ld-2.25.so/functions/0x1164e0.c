@@ -1,3 +1,4 @@
+// 功能：调用 __GI___sigsetjmp 并返回其结果。
 // rea decompile_all
 // name: setjmp
 // address: 0x1164e0

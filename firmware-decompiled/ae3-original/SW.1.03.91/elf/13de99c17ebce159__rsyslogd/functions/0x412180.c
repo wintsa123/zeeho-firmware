@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、addAction 的调用。
 // rea decompile_all
 // name: cflineDoAction
 // address: 0x412180

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgSetAddressedPlayerCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgSetAddressedPlayerCfmSend
 // address: 0x237a60

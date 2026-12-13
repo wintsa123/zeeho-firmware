@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memset 的调用。
 // rea decompile_all
 // name: AudioAMRD_ACELP_phase_dispersion
 // address: 0x10b0b0

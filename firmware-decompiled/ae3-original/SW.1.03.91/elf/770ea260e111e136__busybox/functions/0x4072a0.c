@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getmntent。
 // rea decompile_all
 // name: <EXTERNAL>::getmntent
 // address: 0x4072a0

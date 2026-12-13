@@ -1,3 +1,4 @@
+// 功能：dvr_factory：通知 Callback。
 // rea decompile_all
 // name: dvr_factory::notifyCallback
 // address: 0x14d268

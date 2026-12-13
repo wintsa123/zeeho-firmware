@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fjson_tokener_new。
 // rea decompile_all
 // name: <EXTERNAL>::fjson_tokener_new
 // address: 0x114270

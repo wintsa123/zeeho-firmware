@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、SUB84 的调用。
 // rea decompile_all
 // name: __asin_finite
 // address: 0x129fa0

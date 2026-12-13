@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L2CA_FreeConfigPtrs 的调用。
 // rea decompile_all
 // name: CsrBtCmL2caAutoConnectCfmHandler
 // address: 0x3fd694

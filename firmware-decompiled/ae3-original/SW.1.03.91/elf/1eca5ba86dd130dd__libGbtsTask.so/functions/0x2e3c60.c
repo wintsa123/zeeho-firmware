@@ -1,3 +1,4 @@
+// 功能：设置 MediaPayloadType。
 // rea decompile_all
 // name: setMediaPayloadType
 // address: 0x2e3c60

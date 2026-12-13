@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __normal_iterator 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<short*,std::vector<short,std::allocator<short>>>::operator+
 // address: 0x1e6304

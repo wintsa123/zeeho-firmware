@@ -1,3 +1,4 @@
+// 功能：QQuickGradientStop：设置 颜色。
 // rea decompile_all
 // name: QQuickGradientStop::setColor
 // address: 0x20a490

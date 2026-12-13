@@ -1,3 +1,4 @@
+// 功能：pair：执行赋值操作。
 // rea decompile_all
 // name: std::pair<void*,unsigned_long>::operator=
 // address: 0x1e91e0

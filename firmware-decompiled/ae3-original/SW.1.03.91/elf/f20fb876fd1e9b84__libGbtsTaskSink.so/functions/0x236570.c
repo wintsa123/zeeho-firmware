@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_find_physical_transport_by_flags，不传入参数。
 // rea decompile_all
 // name: dm_acl_find_physical_transport_by_flags
 // address: 0x236570

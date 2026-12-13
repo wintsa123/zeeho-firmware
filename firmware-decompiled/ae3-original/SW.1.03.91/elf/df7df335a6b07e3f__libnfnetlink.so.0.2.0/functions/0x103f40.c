@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、rtnl_receive 的调用。
 // rea decompile_all
 // name: nlif_catch
 // address: 0x103f40

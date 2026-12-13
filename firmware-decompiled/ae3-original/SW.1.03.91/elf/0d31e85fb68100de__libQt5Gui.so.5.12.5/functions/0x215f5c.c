@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mimeData、QImage::QImage 的调用。
 // rea decompile_all
 // name: QClipboard::image
 // address: 0x215f5c

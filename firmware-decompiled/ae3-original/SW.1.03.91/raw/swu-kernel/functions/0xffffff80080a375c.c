@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 DAT_ffffff80089d6898 != 0x7fffffffffffffff。
 // rea decompile_all
 // name: FUN_ffffff80080a375c
 // address: 0xffffff80080a375c

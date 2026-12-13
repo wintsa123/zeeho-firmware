@@ -1,3 +1,4 @@
+// 功能：QQuickCheckLabel：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickCheckLabel::metaObject
 // address: 0x122fdc

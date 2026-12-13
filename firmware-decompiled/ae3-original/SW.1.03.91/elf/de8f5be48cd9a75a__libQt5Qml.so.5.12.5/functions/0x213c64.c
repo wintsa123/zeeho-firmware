@@ -1,3 +1,4 @@
+// 功能：QJSValue：检查是否具有 Property。
 // rea decompile_all
 // name: QJSValue::hasProperty
 // address: 0x213c64

@@ -1,3 +1,4 @@
+// 功能：构造 _Bvector_base 对象。
 // rea decompile_all
 // name: std::_Bvector_base<std::allocator<bool>>::_Bvector_base
 // address: 0x408e58

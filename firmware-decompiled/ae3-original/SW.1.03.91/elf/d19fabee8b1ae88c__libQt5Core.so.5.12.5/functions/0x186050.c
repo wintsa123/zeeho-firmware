@@ -1,3 +1,4 @@
+// 功能：将调用转交给 methodSignature，不传入参数。
 // rea decompile_all
 // name: QMetaMethod::methodSignature
 // address: 0x186050

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 a->type 分派处理分支。
 // rea decompile_all
 // name: GENERAL_NAME_get0_value
 // address: 0x28a694

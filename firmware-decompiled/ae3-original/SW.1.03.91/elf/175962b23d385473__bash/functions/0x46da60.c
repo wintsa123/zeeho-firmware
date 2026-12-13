@@ -1,3 +1,4 @@
+// 功能：设置 builtin。
 // rea decompile_all
 // name: set_builtin
 // address: 0x46da60

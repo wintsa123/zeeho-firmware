@@ -1,3 +1,4 @@
+// 功能：将调用转交给 countChanged。
 // rea decompile_all
 // name: QQuickTumbler::countChanged
 // address: 0x1855d0

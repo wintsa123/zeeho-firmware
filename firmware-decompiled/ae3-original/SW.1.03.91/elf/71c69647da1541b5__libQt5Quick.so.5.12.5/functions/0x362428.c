@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTableView 的 columnsChanged 信号。
 // rea decompile_all
 // name: QQuickTableView::columnsChanged
 // address: 0x362428

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_output_printf 的调用。
 // rea decompile_all
 // name: FUN_0018470c
 // address: 0x18470c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 VP9SetSramReg。
 // rea decompile_all
 // name: VP9SetSramReg
 // address: 0x104af0

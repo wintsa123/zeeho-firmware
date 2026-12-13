@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformScreen::currentMode。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformScreen::currentMode
 // address: 0x105710

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_hash_init，不传入参数。
 // rea decompile_all
 // name: gnutls_hash_init
 // address: 0x130140

@@ -1,3 +1,4 @@
+// 功能：读取 QTextCursor 的位置。
 // rea decompile_all
 // name: QTextCursor::position
 // address: 0x2bdaa4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 numberToString。
 // rea decompile_all
 // name: QV4::RuntimeHelpers::numberToString
 // address: 0x1ad390

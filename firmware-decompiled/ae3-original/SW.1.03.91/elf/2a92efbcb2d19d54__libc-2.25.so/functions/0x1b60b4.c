@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 inet_aton、strchr 的调用。
 // rea decompile_all
 // name: FUN_001b60b4
 // address: 0x1b60b4

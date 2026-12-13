@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlEnginePrivate::defineQtQuick2Module、QMetaObject::tr 的调用。
 // rea decompile_all
 // name: QQmlQtQuick2Module::defineModule
 // address: 0x3ba498

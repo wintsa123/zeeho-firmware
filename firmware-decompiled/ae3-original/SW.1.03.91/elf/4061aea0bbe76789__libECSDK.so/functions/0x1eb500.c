@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetTailPtr，不传入参数。
 // rea decompile_all
 // name: GetTailPtr
 // address: 0x1eb500

@@ -1,3 +1,4 @@
+// 功能：设置 PcmLocked。
 // rea decompile_all
 // name: setPcmLocked
 // address: 0x239b60

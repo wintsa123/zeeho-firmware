@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moveCursorSelection，不传入参数。
 // rea decompile_all
 // name: QQuickTextEdit::moveCursorSelection
 // address: 0x20e840

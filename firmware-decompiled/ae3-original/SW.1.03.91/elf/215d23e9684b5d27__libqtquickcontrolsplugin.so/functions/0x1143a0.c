@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::setMouseGrabEnabled。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::setMouseGrabEnabled
 // address: 0x1143a0

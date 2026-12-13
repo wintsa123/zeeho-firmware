@@ -1,3 +1,4 @@
+// 功能：构造 NotificationHandler2 对象。
 // rea decompile_all
 // name: mmi::notification::NotificationHandler2::NotificationHandler2
 // address: 0x1c6974

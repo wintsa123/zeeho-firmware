@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 2。
 // rea decompile_all
 // name: FUN_00443b58
 // address: 0x443b58

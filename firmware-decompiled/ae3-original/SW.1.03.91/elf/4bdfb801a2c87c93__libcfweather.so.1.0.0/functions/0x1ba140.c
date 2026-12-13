@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__advance<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,long>
 // address: 0x1ba140

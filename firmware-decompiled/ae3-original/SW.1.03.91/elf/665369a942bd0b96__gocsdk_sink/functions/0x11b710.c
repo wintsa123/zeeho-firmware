@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 avrcp_stop。
 // rea decompile_all
 // name: <EXTERNAL>::avrcp_stop
 // address: 0x11b710

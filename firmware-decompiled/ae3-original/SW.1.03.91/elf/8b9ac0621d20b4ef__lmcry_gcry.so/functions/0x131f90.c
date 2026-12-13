@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgoprint 的调用。
 // rea decompile_all
 // name: FUN_00131f90
 // address: 0x131f90

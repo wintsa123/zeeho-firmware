@@ -1,3 +1,4 @@
+// 功能：NetworkLicense：发送 CheckSN。
 // rea decompile_all
 // name: CarbitECSDK::NetworkLicense::sendCheckSN
 // address: 0x2599e8

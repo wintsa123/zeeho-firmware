@@ -1,3 +1,4 @@
+// 功能：计算宽字符串长度。
 // rea decompile_all
 // name: wcslen
 // address: 0x1803c0

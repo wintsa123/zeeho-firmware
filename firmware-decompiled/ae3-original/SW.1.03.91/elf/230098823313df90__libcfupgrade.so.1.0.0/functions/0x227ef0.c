@@ -1,3 +1,4 @@
+// 功能：将调用转交给 requestSecuritySeed。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::requestSecuritySeed
 // address: 0x227ef0

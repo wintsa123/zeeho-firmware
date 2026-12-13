@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_004506ac 的值。
 // rea decompile_all
 // name: QSGVertexColorMaterial::type
 // address: 0x2726a0

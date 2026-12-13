@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::BaseService::start、mmi::utils::BaseService::registerProperty 的调用。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::start
 // address: 0x1c408c

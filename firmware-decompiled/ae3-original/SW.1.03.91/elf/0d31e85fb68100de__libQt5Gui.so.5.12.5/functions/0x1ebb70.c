@@ -1,3 +1,4 @@
+// 功能：将调用转交给 applicationState。
 // rea decompile_all
 // name: QApplicationStateChangeEvent::applicationState
 // address: 0x1ebb70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_serial_port_softint 的调用。
 // rea decompile_all
 // name: FUN_00100e48
 // address: 0x100e48

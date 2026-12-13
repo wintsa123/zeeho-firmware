@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbmuxd_delete_pair_record，不传入参数。
 // rea decompile_all
 // name: usbmuxd_delete_pair_record
 // address: 0x191c50

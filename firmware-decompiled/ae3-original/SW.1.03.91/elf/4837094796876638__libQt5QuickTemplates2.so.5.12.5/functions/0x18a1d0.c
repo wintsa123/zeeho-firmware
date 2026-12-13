@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitContentWidth。
 // rea decompile_all
 // name: QQuickControl::implicitContentWidth
 // address: 0x18a1d0

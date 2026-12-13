@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_004f0cb4 的操作。
 // rea decompile_all
 // name: adb_set_transport
 // address: 0x2c3730

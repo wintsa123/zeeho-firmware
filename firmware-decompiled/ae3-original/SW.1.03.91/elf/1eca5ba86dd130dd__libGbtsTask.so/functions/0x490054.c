@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcNotificationRegistrationOffInd 消息。
 // rea decompile_all
 // name: CsrBtMapcNotificationRegistrationOffIndSer
 // address: 0x490054

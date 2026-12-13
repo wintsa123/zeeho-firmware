@@ -1,3 +1,4 @@
+// 功能：QGridLayoutEngine：检查是否具有 DynamicConstraint。
 // rea decompile_all
 // name: QGridLayoutEngine::hasDynamicConstraint
 // address: 0x381d48

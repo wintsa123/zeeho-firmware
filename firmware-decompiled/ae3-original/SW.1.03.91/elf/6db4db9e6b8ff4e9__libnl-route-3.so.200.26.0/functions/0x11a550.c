@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flnl_request_set_table，不传入参数。
 // rea decompile_all
 // name: flnl_request_set_table
 // address: 0x11a550

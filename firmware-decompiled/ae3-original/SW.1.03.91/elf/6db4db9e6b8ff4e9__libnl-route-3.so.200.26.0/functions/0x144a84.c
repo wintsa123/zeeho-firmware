@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x60 处的字段。
 // rea decompile_all
 // name: rtnl_route_get_priority
 // address: 0x144a84

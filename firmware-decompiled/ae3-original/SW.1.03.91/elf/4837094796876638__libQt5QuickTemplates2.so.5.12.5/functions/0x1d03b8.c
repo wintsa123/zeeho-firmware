@@ -1,3 +1,4 @@
+// 功能：QQuickTabBar：判断是否为 Content。
 // rea decompile_all
 // name: QQuickTabBar::isContent
 // address: 0x1d03b8

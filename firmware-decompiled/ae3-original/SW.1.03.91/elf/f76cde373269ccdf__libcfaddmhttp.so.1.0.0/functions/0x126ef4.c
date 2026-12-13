@@ -1,3 +1,4 @@
+// 功能：mersenne_twister_engine：执行函数调用运算。
 // rea decompile_all
 // name: std::mersenne_twister_engine<unsigned_long,32ul,624ul,397ul,31ul,2567483615ul,11ul,4294967295ul,7ul,2636928640ul,15ul,4022730752ul,18ul,1812433253ul>::operator()
 // address: 0x126ef4

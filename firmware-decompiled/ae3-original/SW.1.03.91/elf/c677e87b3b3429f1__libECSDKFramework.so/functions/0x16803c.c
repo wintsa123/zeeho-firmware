@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECSDKFrameWork::ECSDKConfigPrivate::ECSDKConfigPrivate、ECSDKFrameWork::ECSDKConfig::setUUID 的调用。
 // rea decompile_all
 // name: FUN_0016803c
 // address: 0x16803c

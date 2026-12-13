@@ -1,3 +1,4 @@
+// 功能：将调用转交给 update，不传入参数。
 // rea decompile_all
 // name: QQmlBinding::update
 // address: 0x1ade60

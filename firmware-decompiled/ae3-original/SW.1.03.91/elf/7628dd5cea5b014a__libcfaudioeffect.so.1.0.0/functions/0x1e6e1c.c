@@ -1,3 +1,4 @@
+// 功能：vector：返回只读起始迭代器。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::cbegin
 // address: 0x1e6e1c

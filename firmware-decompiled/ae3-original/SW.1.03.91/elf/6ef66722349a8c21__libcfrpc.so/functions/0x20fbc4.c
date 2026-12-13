@@ -1,3 +1,4 @@
+// 功能：构造 basic_stream_socket 对象。
 // rea decompile_all
 // name: asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>::basic_stream_socket<asio::io_context>
 // address: 0x20fbc4

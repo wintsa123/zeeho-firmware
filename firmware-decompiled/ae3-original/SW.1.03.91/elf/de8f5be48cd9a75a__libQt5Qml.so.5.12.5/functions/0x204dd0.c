@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV8Engine::illegalNames 的调用。
 // rea decompile_all
 // name: FUN_00204dd0
 // address: 0x204dd0

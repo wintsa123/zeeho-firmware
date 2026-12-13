@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompPause 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompPause
 // address: 0x107db0

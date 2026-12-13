@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QArrayData::deallocate、QPainterPath 的调用。
 // rea decompile_all
 // name: FUN_00120d5c
 // address: 0x120d5c

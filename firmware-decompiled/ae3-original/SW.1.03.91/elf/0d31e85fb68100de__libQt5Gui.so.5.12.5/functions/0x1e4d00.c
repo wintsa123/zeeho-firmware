@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opacityChanged，不传入参数。
 // rea decompile_all
 // name: QRasterPaintEngine::opacityChanged
 // address: 0x1e4d00

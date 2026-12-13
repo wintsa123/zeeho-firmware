@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sem_destroy。
 // rea decompile_all
 // name: <EXTERNAL>::sem_destroy
 // address: 0x107420

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 styleValue。
 // rea decompile_all
 // name: QCss::Declaration::styleValue
 // address: 0x1e3920

@@ -1,3 +1,4 @@
+// 功能：QJSEnginePrivate：移除 FromDebugServer。
 // rea decompile_all
 // name: QJSEnginePrivate::removeFromDebugServer
 // address: 0x1aec70

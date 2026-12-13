@@ -1,3 +1,4 @@
+// 功能：QQuickItem：重置 高度。
 // rea decompile_all
 // name: QQuickItem::resetHeight
 // address: 0x2b212c

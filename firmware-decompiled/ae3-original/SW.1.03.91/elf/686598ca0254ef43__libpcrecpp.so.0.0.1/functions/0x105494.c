@@ -1,3 +1,4 @@
+// 功能：Arg：解析 longlong_octal。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_longlong_octal
 // address: 0x105494

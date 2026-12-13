@@ -1,6 +1,6 @@
 # AE3 原厂 SW.1.03.91 固件代码导出
 
-本目录收录 AE3 原厂升级包中可识别的 ELF、BLE 与 MCU 固件代码，以及从文件系统直接提取的文本源码。Ghidra 生成的是 C 风格伪代码，不是原始 C/C++ 源码，也不保证能够重新编译。完整目标映射、文件摘要、函数状态与未解析项见 [decompile-manifest.json](decompile-manifest.json)。
+本目录收录 AE3 原厂升级包中可识别的 ELF、BLE、MCU 和恢复内核代码，以及从文件系统直接提取的文本源码。反编译结果是 C 风格伪代码，不是原始 C/C++ 源码，也不保证能够重新编译。完整目标映射、文件摘要、函数状态与未解析项见 [decompile-manifest.json](decompile-manifest.json)。
 
 ## 输入与校验
 
@@ -11,27 +11,35 @@
 
 ## 已导出内容
 
-- 工具为 REA 7.0.0 和 Ghidra 12.2。
-- 共处理 594 个去重 ELF 目标，包含 `cf_dash` 和其余 593 个应用、系统库、可执行文件与内核模块。ELF 索引共记录 489,217 个已写入伪代码函数、43,637 个外部符号和 6 个反编译失败函数。
+- 工具为 REA 7.0.0、Ghidra 12.2 和 angr 9.2.213。
+- 共处理 594 个去重 ELF 目标，包含 `cf_dash` 和其余 593 个应用、系统库、可执行文件与内核模块。ELF 索引共记录 489,223 个已写入伪代码函数、43,637 个外部符号，失败 0 项。
 - `cf_dash` 函数清单包含 5,002 项，导出 4,551 个函数伪代码文件，451 项为外部符号。`0x53ac28` 首次因 Java 堆耗尽失败，使用 3 GiB JVM 堆及 512 MiB 反编译响应上限后重试成功。
 - BLE 固件 `ble.img` 导出 946 个函数，`ble2.img` 导出 1,976 个函数。MCU S-record 解码并校验向量表后导出 2,460 个函数。SWU 恢复内核按虚拟基址 `0xffffff8008000000` 导出 33,206 个函数。
-- 全部 ELF 与 raw 固件目标共写入 527,805 个函数伪代码文件，索引记录 43,682 个外部符号和 6 个失败函数。所有已写入函数文件均已与索引中的 SHA-256 逐项核对。
+- 全部 598 个目标共写入 527,811 个函数伪代码文件，另有 43,682 个外部符号，当前索引失败 0 项。文件 SHA-256 包含中文注释，已与各目标索引及日志末次记录逐项核对。
 - 从文件系统原样提取 512 个可读 QML、JavaScript、Shell、Python 和 shebang 脚本，位于 `source-files/firmware.bin_extract/`。这些是固件中直接提供的文本文件，不是 Ghidra 生成的伪代码。
 - 各 ELF 目标位于 `elf/`，BLE、MCU 和恢复内核结果位于 `raw/`，主仪表应用结果位于 `cf_dash/`。
 - `raw/swu-kernel/decompile-index.json` 和 `decompile-journal.jsonl` 经 gzip 无损压缩为 `.json.gz` 和 `.jsonl.gz`，解压后的摘要记录在 `decompile-manifest.json`。
 
-## 未解析函数
+## 中文功能注释
 
-以下 6 个函数在 1,024 MiB 反编译负载上限下重试后仍未生成伪代码。其他函数和每个失败状态均保留在目标索引中。
+每个 `functions/*.c` 文件首行都有一条 `// 功能：…`。说明依据函数体、符号及同一目标内可辨认的调用关系批量生成并抽样复核。注释不属于原厂源码，也不是运行时验证结果。
 
-| 目标 | 函数与地址 | Ghidra 报告 |
+- 262,920 条描述可辨认的功能或直接行为，例如字段读写、信号发送和转发调用。
+- 264,891 条标为“功能未能确认”。其中 236,675 条附有局部操作、调用关系或反编译限制等线索，28,216 条仅保留未确认标记。
+- 仅记录为 `external` 的条目没有函数文件，不计入上述统计。有伪代码的本地转发入口仍计入覆盖范围。
+
+## 六项重试结果
+
+以下六项原先在 1,024 MiB 反编译负载上限下失败，现均已生成伪代码。`decompile-index.json` 记录当前状态，`decompile-journal.jsonl` 保留历次失败原因，同一地址以末次记录为准。索引顶层的工具和分析配置对应原始 REA 清单；重试使用的工具及参数见总清单 `recovered_functions` 和各文件头。
+
+| 目标 | 伪代码 | 原因和恢复方式 |
 | --- | --- | --- |
-| `libmpg123.so.0.44.8` | `FUN_00109af4`，`0x109af4` | 在 `r0x0012023c` 超出指令处理能力，无法生成 P-code |
-| `libcftime.so.1.0.0` | `mmi::time::TimeManagerService::queryTimeFromCP`，`0x178964` | `$$undef0000000c` 符号超出地址空间 |
-| `busybox` | `FUN_004451c0`，`0x4451c0` | 构造的内存范围超出 `ram` 地址空间 |
-| `libc-2.25.so` | `vfprintf`，`0x1448f8` | Ghidra 不支持该函数的 backward normalization |
-| `libc-2.25.so` | `vfwprintf`，`0x14e140` | Ghidra 不支持该函数的 backward normalization |
-| `libc-2.25.so` | `times`，`0x19d3f8` | 构造的内存范围超出地址空间 |
+| `libmpg123.so.0.44.8` | [FUN_00109af4 · 0x109af4](elf/e442eebf33647b01__libmpg123.so.0.44.8/functions/0x109af4.c) | 坏指令计数超限。限制 Ghidra 跳转表分析，末尾的间接跳转表示为函数指针调用，未枚举目标。 |
+| `libcftime.so.1.0.0` | [TimeManagerService::queryTimeFromCP · 0x178964](elf/4d385d6a6e582733__libcftime.so.1.0.0/functions/0x178964.c) | 符号超出地址空间。关闭 Ghidra `typerecovery`，栈引用和类型有不确定性。 |
+| `busybox`（恢复内核） | [FUN_004451c0 · 0x4451c0](elf/77cda93ece6ccb0f__busybox/functions/0x4451c0.c) | Ghidra 内存范围越界。改用 angr，输出名为 `sub_4451c0`，保留 AArch64 条件码辅助调用。 |
+| `libc-2.25.so` | [vfprintf · 0x1448f8](elf/2a92efbcb2d19d54__libc-2.25.so/functions/0x1448f8.c) | 反向归一化失败。关闭 Ghidra `localrecovery`，部分格式分派跳转表未恢复。 |
+| `libc-2.25.so` | [vfwprintf · 0x14e140](elf/2a92efbcb2d19d54__libc-2.25.so/functions/0x14e140.c) | 反向归一化失败。关闭 Ghidra `localrecovery`，部分宽字符格式分派跳转表未恢复。 |
+| `libc-2.25.so` | [times · 0x19d3f8](elf/2a92efbcb2d19d54__libc-2.25.so/functions/0x19d3f8.c) | Ghidra 内存范围越界。改用 angr，保留系统调用和 AArch64 条件码辅助调用。 |
 
 ## 尚未反编译的固件成员
 
@@ -39,6 +47,6 @@ ZIP 成员 `firmware.bin` 大小为 1,984,353 字节，SHA-256 为 `62cf4d1efee9
 
 ## 限制
 
-- 伪代码取决于 Ghidra 对函数边界、类型、符号和控制流的静态分析。无函数体的外部符号只记在索引中，未生成文件。
+- `written` 表示已生成文件，不保证检测到固件中的所有函数或恢复了所有分支。索引中的函数范围来自原始 Ghidra 分析，可能与重试恢复的控制流不同。
 - Ghidra 12.2 对部分 AArch64 间接跳转可能无法恢复跳转表。静态分析不会模拟设备启动、MMIO 或硬件外设。
 - 升级包清单校验用于核对本地文件间的一致性。该归档没有可用于独立验证供应方身份的密码学签名记录。

@@ -1,3 +1,4 @@
+// 功能：QQuickImageProviderOptions：设置 AutoTransform。
 // rea decompile_all
 // name: QQuickImageProviderOptions::setAutoTransform
 // address: 0x248544

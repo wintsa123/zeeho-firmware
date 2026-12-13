@@ -1,3 +1,4 @@
+// 功能：发出 VehichleData 的 signalAveEnergyConUpdated 信号。
 // rea decompile_all
 // name: VehichleData::signalAveEnergyConUpdated
 // address: 0x6c5f80

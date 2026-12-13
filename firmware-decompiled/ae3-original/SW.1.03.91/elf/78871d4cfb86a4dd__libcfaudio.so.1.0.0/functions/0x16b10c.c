@@ -1,3 +1,4 @@
+// 功能：AlsaVolumeController：设置 VolumePrivate。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::setVolumePrivate
 // address: 0x16b10c

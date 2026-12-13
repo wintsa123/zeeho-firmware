@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getNowUs、h265MorphologyFilter 的调用。
 // rea decompile_all
 // name: H265UpdateSmartFuntion
 // address: 0x160080

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_rsa_sha1_sign，不传入参数。
 // rea decompile_all
 // name: nettle_rsa_sha1_sign
 // address: 0x1080c0

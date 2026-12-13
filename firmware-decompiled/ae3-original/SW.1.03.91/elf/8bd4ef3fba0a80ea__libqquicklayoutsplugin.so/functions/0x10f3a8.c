@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::removeItemChangeListener、QMetaObject::cast 的调用。
 // rea decompile_all
 // name: FUN_0010f3a8
 // address: 0x10f3a8

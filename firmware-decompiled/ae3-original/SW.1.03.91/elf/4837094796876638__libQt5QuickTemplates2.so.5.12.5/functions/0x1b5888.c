@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 LinkVisited。
 // rea decompile_all
 // name: QQuickPalette::resetLinkVisited
 // address: 0x1b5888

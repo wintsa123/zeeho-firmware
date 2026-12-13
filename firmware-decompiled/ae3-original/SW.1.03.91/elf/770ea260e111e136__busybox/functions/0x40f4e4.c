@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fsync、sleep 的调用。
 // rea decompile_all
 // name: FUN_0040f4e4
 // address: 0x40f4e4

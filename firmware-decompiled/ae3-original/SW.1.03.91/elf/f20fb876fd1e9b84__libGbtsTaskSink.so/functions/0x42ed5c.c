@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvGetStreamChannelInfoReq 消息。
 // rea decompile_all
 // name: CsrBtAvGetStreamChannelInfoReqDes
 // address: 0x42ed5c

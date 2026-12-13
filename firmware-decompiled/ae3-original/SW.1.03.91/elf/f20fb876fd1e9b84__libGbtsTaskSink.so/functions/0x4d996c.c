@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_pairing_complete 的调用。
 // rea decompile_all
 // name: sm_fixed_cid_unmapped
 // address: 0x4d996c

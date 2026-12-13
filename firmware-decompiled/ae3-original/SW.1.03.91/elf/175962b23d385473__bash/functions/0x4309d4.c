@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_current_user_info 的调用。
 // rea decompile_all
 // name: sh_get_home_dir
 // address: 0x4309d4

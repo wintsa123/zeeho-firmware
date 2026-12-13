@@ -1,3 +1,4 @@
+// 功能：析构 QCommandLineOption 对象。
 // rea decompile_all
 // name: QCommandLineOption::~QCommandLineOption
 // address: 0x22baa0

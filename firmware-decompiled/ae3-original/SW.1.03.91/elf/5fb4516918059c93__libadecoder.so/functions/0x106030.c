@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clip 的调用。
 // rea decompile_all
 // name: PreAMP
 // address: 0x106030

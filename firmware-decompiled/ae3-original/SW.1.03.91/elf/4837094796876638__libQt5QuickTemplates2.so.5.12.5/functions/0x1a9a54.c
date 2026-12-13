@@ -1,3 +1,4 @@
+// 功能：读取 QQuickIcon 的高度。
 // rea decompile_all
 // name: QQuickIcon::height
 // address: 0x1a9a54

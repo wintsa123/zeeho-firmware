@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、asn1_write_value 的调用。
 // rea decompile_all
 // name: gnutls_pkcs7_delete_crl
 // address: 0x1a023c

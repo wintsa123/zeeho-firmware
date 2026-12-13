@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(this + 8) + 0x78 的值。
 // rea decompile_all
 // name: QOpenGLContext::functionsBackendStorage
 // address: 0x23213c

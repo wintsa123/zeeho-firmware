@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cook_R4FFT，不传入参数。
 // rea decompile_all
 // name: cook_R4FFT
 // address: 0x102cd0

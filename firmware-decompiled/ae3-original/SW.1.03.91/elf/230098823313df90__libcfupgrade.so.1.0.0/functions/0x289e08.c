@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 UpgradeStatusToClient。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyUpgradeStatusToClient
 // address: 0x289e08

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDir::isRelativePath、QString::toUtf8_helper 的调用。
 // rea decompile_all
 // name: QTemporaryDir::filePath
 // address: 0x26423c

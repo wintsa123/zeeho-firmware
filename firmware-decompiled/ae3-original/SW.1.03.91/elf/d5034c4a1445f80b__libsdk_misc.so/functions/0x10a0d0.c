@@ -1,3 +1,4 @@
+// 功能：调用 insertVectorAt 并返回其结果。
 // rea decompile_all
 // name: android::VectorImpl::insertVectorAt
 // address: 0x10a0d0

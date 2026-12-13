@@ -1,3 +1,4 @@
+// 功能：将调用转交给 put，不传入参数。
 // rea decompile_all
 // name: std::__cxx11::money_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::put
 // address: 0x195a00

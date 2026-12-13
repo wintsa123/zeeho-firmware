@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::handle、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: FUN_0023547c
 // address: 0x23547c

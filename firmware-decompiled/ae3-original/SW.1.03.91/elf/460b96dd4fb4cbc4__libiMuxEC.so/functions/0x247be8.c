@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_clear_flags
 // address: 0x247be8

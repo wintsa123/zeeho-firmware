@@ -1,3 +1,4 @@
+// 功能：NetlinkEvent：读取 Subsystem。
 // rea decompile_all
 // name: NetlinkEvent::getSubsystem
 // address: 0x106674

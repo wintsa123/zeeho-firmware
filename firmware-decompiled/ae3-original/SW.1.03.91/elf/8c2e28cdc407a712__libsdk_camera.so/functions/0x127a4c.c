@@ -1,3 +1,4 @@
+// 功能：在互斥锁保护下等待条件变量通知。
 // rea decompile_all
 // name: android::V4L2CameraDevice::previewThread
 // address: 0x127a4c

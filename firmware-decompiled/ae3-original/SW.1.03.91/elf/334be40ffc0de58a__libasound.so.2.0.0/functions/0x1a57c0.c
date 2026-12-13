@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcpy、strncpy 的调用。
 // rea decompile_all
 // name: uc_mgr_import_master_config
 // address: 0x1a57c0

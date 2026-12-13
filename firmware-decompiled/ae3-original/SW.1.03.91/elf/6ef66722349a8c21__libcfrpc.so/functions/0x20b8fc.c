@@ -1,3 +1,4 @@
+// 功能：reactive_socket_service_base：判断是否为 open。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::is_open
 // address: 0x20b8fc

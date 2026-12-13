@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _Unwind_RaiseException。
 // rea decompile_all
 // name: <EXTERNAL>::_Unwind_RaiseException
 // address: 0x2090f0

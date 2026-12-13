@@ -1,3 +1,4 @@
+// 功能：析构 pair 对象。
 // rea decompile_all
 // name: std::pair<mmi::system::SystemIdTypeEnum,std::__cxx11::string>::~pair
 // address: 0x184de0

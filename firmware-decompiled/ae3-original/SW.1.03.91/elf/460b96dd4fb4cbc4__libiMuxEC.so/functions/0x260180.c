@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_STORE_CTX_trusted_stack
 // address: 0x260180

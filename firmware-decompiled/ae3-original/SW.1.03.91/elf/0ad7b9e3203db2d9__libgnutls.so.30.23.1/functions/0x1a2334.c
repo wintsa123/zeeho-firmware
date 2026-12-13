@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_pkcs7_attrs_deinit 的调用。
 // rea decompile_all
 // name: gnutls_pkcs7_add_attr
 // address: 0x1a2334

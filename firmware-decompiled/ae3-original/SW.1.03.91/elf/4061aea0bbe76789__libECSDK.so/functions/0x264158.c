@@ -1,3 +1,4 @@
+// 功能：OTAManager：创建 UpdateLogRequest。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::createUpdateLogRequest
 // address: 0x264158

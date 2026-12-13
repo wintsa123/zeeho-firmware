@@ -1,3 +1,4 @@
+// 功能：按字段序列化 ATT_ACCESS_RSP_T 消息。
 // rea decompile_all
 // name: ATT_ACCESS_RSP_TSer
 // address: 0x4191c0

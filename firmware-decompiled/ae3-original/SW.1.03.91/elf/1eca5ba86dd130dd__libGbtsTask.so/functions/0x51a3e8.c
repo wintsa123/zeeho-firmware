@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrDspmStreamSyncCfmSizeof
 // address: 0x51a3e8

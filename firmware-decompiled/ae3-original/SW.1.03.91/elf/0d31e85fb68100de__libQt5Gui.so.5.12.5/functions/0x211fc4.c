@@ -1,3 +1,4 @@
+// 功能：QWindow：判断是否为 AncestorOf。
 // rea decompile_all
 // name: QWindow::isAncestorOf
 // address: 0x211fc4

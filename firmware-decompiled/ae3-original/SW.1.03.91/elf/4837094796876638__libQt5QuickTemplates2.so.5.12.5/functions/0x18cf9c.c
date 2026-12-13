@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAction 的 textChanged 信号。
 // rea decompile_all
 // name: QQuickAction::textChanged
 // address: 0x18cf9c

@@ -1,3 +1,4 @@
+// 功能：QPictureFormatPlugin：保存 Picture。
 // rea decompile_all
 // name: QPictureFormatPlugin::savePicture
 // address: 0x2510f4

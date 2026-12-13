@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shmdt 的调用。
 // rea decompile_all
 // name: snd_shm_area_destroy
 // address: 0x141fe0

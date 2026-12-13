@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 FlickDeceleration。
 // rea decompile_all
 // name: QQuickFlickable::setFlickDeceleration
 // address: 0x325bcc

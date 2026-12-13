@@ -1,3 +1,4 @@
+// 功能：QQmlAnimationTimer：启动 Animations。
 // rea decompile_all
 // name: QQmlAnimationTimer::startAnimations
 // address: 0x1ad470

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DSAparams_dup。
 // rea decompile_all
 // name: <EXTERNAL>::DSAparams_dup
 // address: 0x41cc80

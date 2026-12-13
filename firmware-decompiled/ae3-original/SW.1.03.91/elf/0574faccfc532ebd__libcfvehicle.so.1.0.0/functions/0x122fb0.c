@@ -1,3 +1,4 @@
+// 功能：VehicleInfoManager：注册 Observer。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManager::registerObserver
 // address: 0x122fb0

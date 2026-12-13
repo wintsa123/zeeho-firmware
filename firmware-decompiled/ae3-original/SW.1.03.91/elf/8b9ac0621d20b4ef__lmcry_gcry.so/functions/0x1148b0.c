@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strgenClassExit，不传入参数。
 // rea decompile_all
 // name: strgenClassExit
 // address: 0x1148b0

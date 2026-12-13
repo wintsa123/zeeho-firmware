@@ -1,3 +1,4 @@
+// 功能：shared_ptr：执行赋值操作。
 // rea decompile_all
 // name: std::shared_ptr<mmi::four_g::MaintainInfo>::operator=
 // address: 0x1b3a00

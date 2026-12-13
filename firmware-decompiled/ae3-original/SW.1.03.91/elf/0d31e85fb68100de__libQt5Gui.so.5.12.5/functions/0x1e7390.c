@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSequentialIterable::begin。
 // rea decompile_all
 // name: <EXTERNAL>::QSequentialIterable::begin
 // address: 0x1e7390

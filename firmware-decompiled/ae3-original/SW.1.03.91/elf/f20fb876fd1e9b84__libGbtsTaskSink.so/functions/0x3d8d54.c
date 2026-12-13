@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdSendReadServiceRecordCfm、gettimeofday 的调用。
 // rea decompile_all
 // name: CsrBtSdCancelReadServiceRecordReqAllState
 // address: 0x3d8d54

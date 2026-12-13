@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rootFrame、QTextFrame::childFrames 的调用。
 // rea decompile_all
 // name: QTextDocumentPrivate::frameAt
 // address: 0x2abc80

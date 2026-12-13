@@ -1,3 +1,4 @@
+// 功能：__shared_ptr：执行赋值操作。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::imu::IIMUManager,(__gnu_cxx::_Lock_policy)2>::operator=
 // address: 0x13b4b8

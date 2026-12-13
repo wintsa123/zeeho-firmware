@@ -1,3 +1,4 @@
+// 功能：清除 DataSourceFields。
 // rea decompile_all
 // name: clearDataSourceFields
 // address: 0x11b3c0

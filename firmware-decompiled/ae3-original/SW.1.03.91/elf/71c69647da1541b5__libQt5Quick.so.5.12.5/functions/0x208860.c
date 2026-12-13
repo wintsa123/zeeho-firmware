@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextureFileReader::supportedFileFormats。
 // rea decompile_all
 // name: <EXTERNAL>::QTextureFileReader::supportedFileFormats
 // address: 0x208860

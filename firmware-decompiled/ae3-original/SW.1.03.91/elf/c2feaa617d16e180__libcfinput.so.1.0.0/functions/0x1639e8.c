@@ -1,3 +1,4 @@
+// 功能：构造 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<1ul,mmi::input::InputManagerService*,false>::_Head_base<mmi::input::InputManagerService*>
 // address: 0x1639e8

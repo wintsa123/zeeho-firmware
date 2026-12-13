@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CreateFsWriter、Mp4WriteHeader 的调用。
 // rea decompile_all
 // name: __Mp4MuxerWriteHeader
 // address: 0x107d60

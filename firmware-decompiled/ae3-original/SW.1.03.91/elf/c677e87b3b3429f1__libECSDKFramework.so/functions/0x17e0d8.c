@@ -1,3 +1,4 @@
+// 功能：OurReader：读取 CppStyleComment。
 // rea decompile_all
 // name: Json::OurReader::readCppStyleComment
 // address: 0x17e0d8

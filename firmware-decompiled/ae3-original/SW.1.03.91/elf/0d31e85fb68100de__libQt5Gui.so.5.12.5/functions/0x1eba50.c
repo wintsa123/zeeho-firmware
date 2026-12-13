@@ -1,3 +1,4 @@
+// 功能：将调用转交给 executePlatformPixmapDestructionHooks。
 // rea decompile_all
 // name: QImagePixmapCleanupHooks::executePlatformPixmapDestructionHooks
 // address: 0x1eba50

@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: snd_pcm_subformat_mask_free
 // address: 0x15c030

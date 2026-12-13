@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isComplete。
 // rea decompile_all
 // name: QQmlDataBlob::isComplete
 // address: 0x1b0240

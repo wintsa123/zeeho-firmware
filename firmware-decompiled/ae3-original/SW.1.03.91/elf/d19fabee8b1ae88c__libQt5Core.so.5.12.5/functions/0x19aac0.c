@@ -1,3 +1,4 @@
+// 功能：读取 QParallelAnimationGroup 的时长。
 // rea decompile_all
 // name: QParallelAnimationGroup::duration
 // address: 0x19aac0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bootJumpRequest。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::bootJumpRequest
 // address: 0x221470

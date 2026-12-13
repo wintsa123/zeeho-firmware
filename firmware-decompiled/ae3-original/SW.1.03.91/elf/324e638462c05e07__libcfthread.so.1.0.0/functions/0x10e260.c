@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<std::thread,std::move_iterator<std::thread*>>
 // address: 0x10e260

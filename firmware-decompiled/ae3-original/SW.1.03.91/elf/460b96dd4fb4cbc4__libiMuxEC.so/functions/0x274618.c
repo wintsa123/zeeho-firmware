@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_policy_node_get0_policy
 // address: 0x274618

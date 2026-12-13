@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mpeg2GetErrorCaseValue 的调用。
 // rea decompile_all
 // name: Mpeg2CheckFrameErrorCase
 // address: 0x1038a4

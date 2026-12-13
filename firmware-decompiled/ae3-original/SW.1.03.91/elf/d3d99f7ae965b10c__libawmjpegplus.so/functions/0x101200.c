@@ -1,3 +1,4 @@
+// 功能：调用 JpegDecoderMainPlus 并返回其结果。
 // rea decompile_all
 // name: JpegDecoderMainPlus
 // address: 0x101200

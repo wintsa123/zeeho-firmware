@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_hmac_get_len，不传入参数。
 // rea decompile_all
 // name: gnutls_hmac_get_len
 // address: 0x12f060

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSPlatformTimeInit，不传入参数。
 // rea decompile_all
 // name: mDNSPlatformTimeInit
 // address: 0x1e9160

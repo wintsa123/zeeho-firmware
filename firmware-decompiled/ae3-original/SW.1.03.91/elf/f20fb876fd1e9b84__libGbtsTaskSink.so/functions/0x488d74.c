@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHoghSetProtocolCfm 消息。
 // rea decompile_all
 // name: CsrBtHoghSetProtocolCfmSer
 // address: 0x488d74

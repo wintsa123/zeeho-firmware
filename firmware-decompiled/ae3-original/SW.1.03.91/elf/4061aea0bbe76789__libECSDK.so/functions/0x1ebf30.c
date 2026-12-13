@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getAudioType。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::getAudioType
 // address: 0x1ebf30

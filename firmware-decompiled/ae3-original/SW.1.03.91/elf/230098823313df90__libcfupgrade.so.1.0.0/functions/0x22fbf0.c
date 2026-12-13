@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<bool(*)(std::_Any_data_const&)>
 // address: 0x22fbf0

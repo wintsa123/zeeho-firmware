@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toRgb、toHsl 的调用。
 // rea decompile_all
 // name: QColor::toHsl
 // address: 0x2f4ec4

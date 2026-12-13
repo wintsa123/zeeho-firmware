@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_ecc_size。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_ecc_size
 // address: 0x12f610

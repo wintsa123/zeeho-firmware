@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::chrono::duration_cast。
 // rea decompile_all
 // name: FUN_0019f0e0
 // address: 0x19f0e0

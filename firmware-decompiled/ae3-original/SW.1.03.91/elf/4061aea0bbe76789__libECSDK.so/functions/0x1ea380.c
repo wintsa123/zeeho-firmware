@@ -1,3 +1,4 @@
+// 功能：UsbManager：添加 IosDevice。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::addIosDevice
 // address: 0x1ea380

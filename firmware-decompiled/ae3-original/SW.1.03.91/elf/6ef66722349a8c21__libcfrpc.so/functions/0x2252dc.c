@@ -1,3 +1,4 @@
+// 功能：构造 cancellation_handler 对象。
 // rea decompile_all
 // name: asio::detail::cancellation_handler<asio::detail::reactive_socket_service_base::reactor_op_cancellation>::cancellation_handler<asio::detail::epoll_reactor*,asio::detail::epoll_reactor::descriptor_state**,int&,asio::detail::epoll_reactor::op_types>
 // address: 0x2252dc

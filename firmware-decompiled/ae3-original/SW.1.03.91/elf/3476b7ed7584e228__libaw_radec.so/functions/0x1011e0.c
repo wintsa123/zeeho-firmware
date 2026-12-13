@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioRAReadHeader，不传入参数。
 // rea decompile_all
 // name: AudioRAReadHeader
 // address: 0x1011e0

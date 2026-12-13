@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDateTime::currentDateTime、QDateTime::date 的调用。
 // rea decompile_all
 // name: QDate::currentDate
 // address: 0x1d9500

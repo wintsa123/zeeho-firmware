@@ -1,3 +1,4 @@
+// 功能：将调用转交给 childrenChanged。
 // rea decompile_all
 // name: QQmlObjectModel::childrenChanged
 // address: 0x1b0510

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdpUuidData，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdpUuidData
 // address: 0x2393d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsForceReturnDelyedFbm。
 // rea decompile_all
 // name: AvsForceReturnDelyedFbm
 // address: 0x1024b0

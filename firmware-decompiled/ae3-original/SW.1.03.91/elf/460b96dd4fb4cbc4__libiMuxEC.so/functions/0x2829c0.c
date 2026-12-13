@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SCARRY4、ASN1_OCTET_STRING_set 的调用。
 // rea decompile_all
 // name: FUN_002829c0
 // address: 0x2829c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::stringbuf::str 的调用。
 // rea decompile_all
 // name: libconfig::Setting::getPath[abi:cxx11]
 // address: 0x10e8dc

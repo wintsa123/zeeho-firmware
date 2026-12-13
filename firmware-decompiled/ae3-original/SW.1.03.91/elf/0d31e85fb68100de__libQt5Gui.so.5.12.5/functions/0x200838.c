@@ -1,3 +1,4 @@
+// 功能：QPlatformTheme：创建 PlatformDialogHelper。
 // rea decompile_all
 // name: QPlatformTheme::createPlatformDialogHelper
 // address: 0x200838

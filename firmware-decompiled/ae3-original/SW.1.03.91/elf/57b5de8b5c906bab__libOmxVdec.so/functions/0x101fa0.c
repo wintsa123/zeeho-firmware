@@ -1,3 +1,4 @@
+// 功能：调用 OmxAcquireMutex 并返回其结果。
 // rea decompile_all
 // name: OmxAcquireMutex
 // address: 0x101fa0

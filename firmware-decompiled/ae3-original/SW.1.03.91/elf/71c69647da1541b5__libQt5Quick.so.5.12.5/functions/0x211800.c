@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlInterceptorMetaObject::toDynamicMetaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlInterceptorMetaObject::toDynamicMetaObject
 // address: 0x211800

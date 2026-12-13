@@ -1,3 +1,4 @@
+// 功能：weakref_impl：移除 StrongRef。
 // rea decompile_all
 // name: android::RefBase::weakref_impl::removeStrongRef
 // address: 0x1098d0

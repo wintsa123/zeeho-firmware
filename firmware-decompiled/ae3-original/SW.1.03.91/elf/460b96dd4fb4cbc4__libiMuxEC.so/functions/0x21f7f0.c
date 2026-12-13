@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock、lh_new 的调用。
 // rea decompile_all
 // name: FUN_0021f7f0
 // address: 0x21f7f0

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickGenericShaderEffect::handleGeometryChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickShaderEffect::geometryChanged
 // address: 0x37b678

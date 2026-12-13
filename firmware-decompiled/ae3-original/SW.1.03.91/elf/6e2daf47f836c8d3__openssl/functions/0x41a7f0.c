@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_REQ_free。
 // rea decompile_all
 // name: <EXTERNAL>::TS_REQ_free
 // address: 0x41a7f0

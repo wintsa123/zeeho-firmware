@@ -1,3 +1,4 @@
+// 功能：将调用转交给 thunk_FUN_00276f24。
 // rea decompile_all
 // name: QFSFileEngine::seek
 // address: 0x27618c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ctime、strchr 的调用。
 // rea decompile_all
 // name: FUN_0045d7ac
 // address: 0x45d7ac

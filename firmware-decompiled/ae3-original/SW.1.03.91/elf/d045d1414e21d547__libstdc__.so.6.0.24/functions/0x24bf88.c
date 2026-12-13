@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ios_base::width 的调用。
 // rea decompile_all
 // name: std::num_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::do_put
 // address: 0x24bf88

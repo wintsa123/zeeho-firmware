@@ -1,3 +1,4 @@
+// 功能：QTextLine：设置 NumColumns。
 // rea decompile_all
 // name: QTextLine::setNumColumns
 // address: 0x296cbc

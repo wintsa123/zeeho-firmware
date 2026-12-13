@@ -1,3 +1,4 @@
+// 功能：将调用转交给 thrdCreate，不传入参数。
 // rea decompile_all
 // name: thrdCreate
 // address: 0x1143c0

@@ -1,3 +1,4 @@
+// 功能：QImagePixmapCleanupHooks：移除 PlatformPixmapDestructionHook。
 // rea decompile_all
 // name: QImagePixmapCleanupHooks::removePlatformPixmapDestructionHook
 // address: 0x1ef800

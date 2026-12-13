@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 feraiseexcept、__y0l_finite 的调用。
 // rea decompile_all
 // name: y0l
 // address: 0x109778

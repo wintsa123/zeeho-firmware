@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 状态。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setState
 // address: 0x1e7950

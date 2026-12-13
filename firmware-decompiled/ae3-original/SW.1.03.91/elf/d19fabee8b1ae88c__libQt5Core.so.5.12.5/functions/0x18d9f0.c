@@ -1,3 +1,4 @@
+// 功能：将调用转交给 error。
 // rea decompile_all
 // name: QProcess::error
 // address: 0x18d9f0

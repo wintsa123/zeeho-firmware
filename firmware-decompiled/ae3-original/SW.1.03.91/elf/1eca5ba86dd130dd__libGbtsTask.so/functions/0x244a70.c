@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpConverterInit
 // address: 0x244a70

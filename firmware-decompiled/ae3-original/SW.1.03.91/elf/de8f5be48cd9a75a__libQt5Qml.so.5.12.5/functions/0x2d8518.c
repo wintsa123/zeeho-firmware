@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJSValue::QJSValue 的调用。
 // rea decompile_all
 // name: QQmlType::SingletonInstanceInfo::scriptApi
 // address: 0x2d8518

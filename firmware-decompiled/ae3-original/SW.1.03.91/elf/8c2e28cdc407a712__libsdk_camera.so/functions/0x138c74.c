@@ -1,3 +1,4 @@
+// 功能：CameraParameters：设置 PreviewSize。
 // rea decompile_all
 // name: android::CameraParameters::setPreviewSize
 // address: 0x138c74

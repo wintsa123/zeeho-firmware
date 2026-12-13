@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toInteger。
 // rea decompile_all
 // name: QV4::Value::toInteger
 // address: 0x1ae130

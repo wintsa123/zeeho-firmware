@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 param_4 与掩码 0x4000 按位与的结果是否为零。
 // rea decompile_all
 // name: std::__int_to_char<char,unsigned_long>
 // address: 0x104020c

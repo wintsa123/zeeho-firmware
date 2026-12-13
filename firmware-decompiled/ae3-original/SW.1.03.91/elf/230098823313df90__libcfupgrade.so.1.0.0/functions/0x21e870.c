@@ -1,3 +1,4 @@
+// 功能：构造 _Rb_tree_key_compare 对象。
 // rea decompile_all
 // name: std::_Rb_tree_key_compare<std::less<int>>::_Rb_tree_key_compare
 // address: 0x21e870

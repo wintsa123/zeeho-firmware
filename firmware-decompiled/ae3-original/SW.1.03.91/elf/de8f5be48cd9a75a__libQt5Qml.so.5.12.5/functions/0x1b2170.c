@@ -1,3 +1,4 @@
+// 功能：QV8Engine：停止 Timer。
 // rea decompile_all
 // name: QV8Engine::stopTimer
 // address: 0x1b2170

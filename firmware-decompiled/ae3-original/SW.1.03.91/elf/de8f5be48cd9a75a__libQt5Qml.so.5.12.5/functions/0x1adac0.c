@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sameValueZero，不传入参数。
 // rea decompile_all
 // name: QV4::Value::sameValueZero
 // address: 0x1adac0

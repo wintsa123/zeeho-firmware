@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_base 对象。
 // rea decompile_all
 // name: std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_Sp_counted_base
 // address: 0x142174

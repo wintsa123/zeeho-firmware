@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 recvmmsg。
 // rea decompile_all
 // name: <EXTERNAL>::recvmmsg
 // address: 0x1018c0

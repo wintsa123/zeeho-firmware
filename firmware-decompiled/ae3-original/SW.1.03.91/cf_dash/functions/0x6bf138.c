@@ -1,3 +1,4 @@
+// 功能：发出 StackController 的 signalClearCallFloatPage 信号。
 // rea decompile_all
 // name: StackController::signalClearCallFloatPage
 // address: 0x6bf138

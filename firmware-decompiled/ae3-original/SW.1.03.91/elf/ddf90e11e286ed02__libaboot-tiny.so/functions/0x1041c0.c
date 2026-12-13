@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 srand。
 // rea decompile_all
 // name: <EXTERNAL>::srand
 // address: 0x1041c0

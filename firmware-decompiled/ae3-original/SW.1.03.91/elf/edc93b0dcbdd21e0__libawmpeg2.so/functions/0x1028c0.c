@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2InitDecode。
 // rea decompile_all
 // name: Mpeg2InitDecode
 // address: 0x1028c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_vf_alloc、rtnl_link_set_vf_list 的调用。
 // rea decompile_all
 // name: rtnl_link_vf_add
 // address: 0x134440

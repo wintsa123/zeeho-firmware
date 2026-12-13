@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aesEncryptedBase64String。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::aesEncryptedBase64String
 // address: 0x1e9350

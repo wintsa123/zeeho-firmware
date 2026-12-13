@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegration::createImagePaintEngine。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegration::createImagePaintEngine
 // address: 0x11d0f0

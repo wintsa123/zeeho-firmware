@@ -1,3 +1,4 @@
+// 功能：将调用转交给 windowToGlobalTransform，不传入参数。
 // rea decompile_all
 // name: QQuickItemPrivate::windowToGlobalTransform
 // address: 0x20d420

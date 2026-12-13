@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFont::resolve。
 // rea decompile_all
 // name: <EXTERNAL>::QFont::resolve
 // address: 0x184090

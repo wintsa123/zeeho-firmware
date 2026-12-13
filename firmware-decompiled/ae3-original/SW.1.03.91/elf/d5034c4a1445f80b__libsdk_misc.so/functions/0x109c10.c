@@ -1,3 +1,4 @@
+// 功能：调用 lockBuffer 并返回其结果。
 // rea decompile_all
 // name: android::String8::lockBuffer
 // address: 0x109c10

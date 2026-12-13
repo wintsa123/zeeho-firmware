@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tForY。
 // rea decompile_all
 // name: QBezier::tForY
 // address: 0x1e6a60

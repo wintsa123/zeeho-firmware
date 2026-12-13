@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00481ef0 的值。
 // rea decompile_all
 // name: GetMcuLocalBtAddr_0304
 // address: 0x175f00

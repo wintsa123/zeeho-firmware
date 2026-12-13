@@ -1,3 +1,4 @@
+// 功能：调用 PlsParserForceStop 并返回其结果。
 // rea decompile_all
 // name: PlsParserForceStop
 // address: 0x10e710

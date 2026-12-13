@@ -1,3 +1,4 @@
+// 功能：调用 iniparser_getint 并返回其结果。
 // rea decompile_all
 // name: iniparser_getint
 // address: 0x101cf0

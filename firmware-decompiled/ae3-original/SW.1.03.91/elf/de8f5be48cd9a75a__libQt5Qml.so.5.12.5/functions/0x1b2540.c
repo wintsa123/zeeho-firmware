@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaType::unregisterType。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaType::unregisterType
 // address: 0x1b2540

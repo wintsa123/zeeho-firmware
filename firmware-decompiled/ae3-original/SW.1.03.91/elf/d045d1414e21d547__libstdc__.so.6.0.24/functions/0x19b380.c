@@ -1,3 +1,4 @@
+// 功能：将调用转交给 move。
 // rea decompile_all
 // name: std::wios::move
 // address: 0x19b380

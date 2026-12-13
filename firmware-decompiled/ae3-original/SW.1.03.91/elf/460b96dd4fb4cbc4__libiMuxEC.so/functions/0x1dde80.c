@@ -1,3 +1,4 @@
+// 功能：ValueConstIterator：执行赋值操作。
 // rea decompile_all
 // name: Json::ValueConstIterator::operator=
 // address: 0x1dde80

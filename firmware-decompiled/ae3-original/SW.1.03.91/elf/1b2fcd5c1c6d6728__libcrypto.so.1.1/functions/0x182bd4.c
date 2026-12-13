@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_STRING_new、ASN1_STRING_copy 的调用。
 // rea decompile_all
 // name: ASN1_STRING_dup
 // address: 0x182bd4

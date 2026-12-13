@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aw_list_count、aw_list_get 的调用。
 // rea decompile_all
 // name: CdxMovClose
 // address: 0x135a50

@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalRectangleNode：设置 Antialiasing。
 // rea decompile_all
 // name: QSGBasicInternalRectangleNode::setAntialiasing
 // address: 0x27aaf8

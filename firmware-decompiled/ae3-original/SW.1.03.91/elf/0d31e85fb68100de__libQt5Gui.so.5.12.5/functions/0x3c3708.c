@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 invisibleRootItem、QStandardItem::insertColumn 的调用。
 // rea decompile_all
 // name: QStandardItemModel::insertColumn
 // address: 0x3c3708

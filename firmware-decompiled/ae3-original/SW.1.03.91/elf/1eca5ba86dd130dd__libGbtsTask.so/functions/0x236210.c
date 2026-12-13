@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gap_send_uuid，不传入参数。
 // rea decompile_all
 // name: gap_send_uuid
 // address: 0x236210

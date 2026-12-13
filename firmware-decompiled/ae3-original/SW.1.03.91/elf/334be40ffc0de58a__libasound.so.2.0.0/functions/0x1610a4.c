@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_interval_mul、snd1_interval_refine 的调用。
 // rea decompile_all
 // name: FUN_001610a4
 // address: 0x1610a4

@@ -1,3 +1,4 @@
+// 功能：ControlSocketWiFiHAL：创建 P2pConfig。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::createP2pConfig
 // address: 0x1b7298

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_srtp_profiles、OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: FUN_00140f3c
 // address: 0x140f3c

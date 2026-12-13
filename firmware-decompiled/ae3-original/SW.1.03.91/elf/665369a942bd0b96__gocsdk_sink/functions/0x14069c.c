@@ -1,3 +1,4 @@
+// 功能：发送 folder_info_callback。
 // rea decompile_all
 // name: send_folder_info_callback
 // address: 0x14069c

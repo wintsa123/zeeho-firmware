@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_drain。
 // rea decompile_all
 // name: snd1_pcm_generic_drain
 // address: 0x169e7c

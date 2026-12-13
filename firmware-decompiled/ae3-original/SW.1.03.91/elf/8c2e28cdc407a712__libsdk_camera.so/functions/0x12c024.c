@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：读取 SnrValue。
 // rea decompile_all
 // name: android::V4L2CameraDevice::getSnrValue
 // address: 0x12c024

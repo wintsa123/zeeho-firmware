@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmEirExtractServicesFromRecord，不传入参数。
 // rea decompile_all
 // name: CsrBtCmEirExtractServicesFromRecord
 // address: 0x23fcf0

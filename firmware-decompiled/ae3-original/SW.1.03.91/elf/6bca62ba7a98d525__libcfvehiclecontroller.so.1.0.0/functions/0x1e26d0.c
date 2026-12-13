@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 RdwSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setRdwSetting
 // address: 0x1e26d0

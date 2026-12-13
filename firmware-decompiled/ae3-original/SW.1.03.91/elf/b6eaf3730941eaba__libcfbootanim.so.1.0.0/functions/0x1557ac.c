@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00198ab4。
 // rea decompile_all
 // name: stbi_convert_iphone_png_to_rgb
 // address: 0x1557ac

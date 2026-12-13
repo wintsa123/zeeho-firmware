@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: CsrBtCmSdcUuid128SearchReq_struct
 // address: 0x3ffb64

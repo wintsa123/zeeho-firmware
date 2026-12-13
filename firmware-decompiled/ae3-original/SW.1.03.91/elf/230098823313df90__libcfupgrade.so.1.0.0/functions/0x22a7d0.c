@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMultiPackageModule。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::isMultiPackageModule
 // address: 0x22a7d0

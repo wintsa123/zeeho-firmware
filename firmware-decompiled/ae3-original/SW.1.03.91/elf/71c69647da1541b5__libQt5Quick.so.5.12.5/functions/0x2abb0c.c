@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::updateOrRemoveGeometryChangeListener 的调用。
 // rea decompile_all
 // name: FUN_002abb0c
 // address: 0x2abb0c

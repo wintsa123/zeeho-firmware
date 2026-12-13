@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AES_encrypt、AES_decrypt 的调用。
 // rea decompile_all
 // name: AES_ecb_encrypt
 // address: 0x1781dc

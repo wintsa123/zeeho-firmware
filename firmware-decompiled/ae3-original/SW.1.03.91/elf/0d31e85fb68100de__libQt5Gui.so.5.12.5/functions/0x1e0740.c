@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCosmetic。
 // rea decompile_all
 // name: QPen::isCosmetic
 // address: 0x1e0740

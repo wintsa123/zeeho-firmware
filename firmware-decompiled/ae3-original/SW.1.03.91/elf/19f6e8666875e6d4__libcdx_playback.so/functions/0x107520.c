@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 InitializeVideoDecoder。
 // rea decompile_all
 // name: <EXTERNAL>::InitializeVideoDecoder
 // address: 0x107520

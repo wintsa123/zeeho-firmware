@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 kick_policy_manager 的调用。
 // rea decompile_all
 // name: dm_acl_policy_manager_reset
 // address: 0x4c9c50

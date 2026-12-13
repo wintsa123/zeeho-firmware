@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qstrdup。
 // rea decompile_all
 // name: <EXTERNAL>::qstrdup
 // address: 0x1b0d80

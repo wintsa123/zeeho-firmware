@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ffi_prep_java_raw_closure_loc，不传入参数。
 // rea decompile_all
 // name: ffi_prep_java_raw_closure
 // address: 0x1023c0

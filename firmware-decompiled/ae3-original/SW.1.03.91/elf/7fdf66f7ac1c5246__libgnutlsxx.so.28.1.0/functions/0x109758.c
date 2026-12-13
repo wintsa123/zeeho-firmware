@@ -1,3 +1,4 @@
+// 功能：psk_server_credentials：设置 params_function。
 // rea decompile_all
 // name: gnutls::psk_server_credentials::set_params_function
 // address: 0x109758

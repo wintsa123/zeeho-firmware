@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (uint)uVar15 & 7 分派处理分支。
 // rea decompile_all
 // name: FUN_002ebf58
 // address: 0x2ebf58

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activeFocusControl。
 // rea decompile_all
 // name: QQuickApplicationWindow::activeFocusControl
 // address: 0x1864b0

@@ -1,3 +1,4 @@
+// 功能：调用 EVP_CIPHER_CTX_iv_length 并返回其结果。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_iv_length
 // address: 0x18f9b0

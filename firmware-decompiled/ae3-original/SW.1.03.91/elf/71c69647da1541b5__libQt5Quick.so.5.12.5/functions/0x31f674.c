@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x144) 的值。
 // rea decompile_all
 // name: QQuickMouseArea::pressedButtons
 // address: 0x31f674

@@ -1,3 +1,4 @@
+// 功能：析构 posix_event 对象。
 // rea decompile_all
 // name: asio::detail::posix_event::~posix_event
 // address: 0x20599c

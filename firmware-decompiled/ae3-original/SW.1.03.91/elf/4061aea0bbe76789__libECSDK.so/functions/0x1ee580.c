@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAppReported。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isAppReported
 // address: 0x1ee580

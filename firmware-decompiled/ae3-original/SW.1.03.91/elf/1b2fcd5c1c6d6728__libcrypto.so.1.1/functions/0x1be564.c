@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、CRYPTO_memdup 的调用。
 // rea decompile_all
 // name: SCT_set1_extensions
 // address: 0x1be564

@@ -1,3 +1,4 @@
+// 功能：TimeHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::time::TimeHandler::onMessageReceived
 // address: 0x179cd8

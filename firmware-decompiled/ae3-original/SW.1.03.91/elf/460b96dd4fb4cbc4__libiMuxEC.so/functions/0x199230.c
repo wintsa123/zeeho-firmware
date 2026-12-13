@@ -1,3 +1,4 @@
+// 功能：调用 X509_signature_dump 并返回其结果。
 // rea decompile_all
 // name: X509_signature_dump
 // address: 0x199230

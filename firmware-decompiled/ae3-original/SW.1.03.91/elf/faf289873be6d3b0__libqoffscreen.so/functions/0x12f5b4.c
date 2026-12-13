@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_MulDiv 的调用。
 // rea decompile_all
 // name: FUN_0012f5b4
 // address: 0x12f5b4

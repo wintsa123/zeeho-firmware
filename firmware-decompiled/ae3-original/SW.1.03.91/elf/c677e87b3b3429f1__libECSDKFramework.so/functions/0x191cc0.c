@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::__cxx11::string::_M_append。
 // rea decompile_all
 // name: Json::BuiltStyledStreamWriter::indent
 // address: 0x191cc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ap_send_map_message_list_done、ap_send_map_subfolder_list_done 的调用。
 // rea decompile_all
 // name: playBrowser
 // address: 0x27b508

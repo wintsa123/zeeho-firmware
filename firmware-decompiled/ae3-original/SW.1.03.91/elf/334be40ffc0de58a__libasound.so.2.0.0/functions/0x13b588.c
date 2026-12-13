@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_delete、snd_config_update_free 的调用。
 // rea decompile_all
 // name: snd_config_update_free_global
 // address: 0x13b588

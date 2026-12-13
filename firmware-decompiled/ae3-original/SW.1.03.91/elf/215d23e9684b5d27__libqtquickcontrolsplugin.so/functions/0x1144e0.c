@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModel::endInsertRows。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModel::endInsertRows
 // address: 0x1144e0

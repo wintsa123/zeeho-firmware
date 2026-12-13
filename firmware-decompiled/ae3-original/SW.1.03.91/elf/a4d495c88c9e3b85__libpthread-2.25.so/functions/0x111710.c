@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 do_sigwait、__pthread_enable_asynccancel 的调用。
 // rea decompile_all
 // name: sigwait
 // address: 0x111710

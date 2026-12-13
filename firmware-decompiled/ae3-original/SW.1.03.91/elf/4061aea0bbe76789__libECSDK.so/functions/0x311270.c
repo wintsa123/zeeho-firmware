@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 x_RemoveElem、x_SetPos 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::RemoveChildElem
 // address: 0x311270

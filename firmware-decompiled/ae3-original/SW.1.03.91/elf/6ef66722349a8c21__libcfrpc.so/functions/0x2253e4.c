@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 buffer 的调用。
 // rea decompile_all
 // name: asio::detail::consuming_single_buffer<asio::const_buffer>::prepare
 // address: 0x2253e4

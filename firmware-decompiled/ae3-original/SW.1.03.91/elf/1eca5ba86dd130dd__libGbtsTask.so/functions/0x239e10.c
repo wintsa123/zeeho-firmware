@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_detach。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_detach
 // address: 0x239e10

@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffect：判断是否为 OpenGLShaderEffect。
 // rea decompile_all
 // name: QQuickShaderEffect::isOpenGLShaderEffect
 // address: 0x37b628

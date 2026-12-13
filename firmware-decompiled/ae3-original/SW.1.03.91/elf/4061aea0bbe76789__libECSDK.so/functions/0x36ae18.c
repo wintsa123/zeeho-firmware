@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Rep::_S_create、memcpy 的调用。
 // rea decompile_all
 // name: std::string::_S_construct<__gnu_cxx::__normal_iterator<char*,std::string>>
 // address: 0x36ae18

@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_001182c0。
 // rea decompile_all
 // name: fjson_global_set_printbuf_initial_size
 // address: 0x106680

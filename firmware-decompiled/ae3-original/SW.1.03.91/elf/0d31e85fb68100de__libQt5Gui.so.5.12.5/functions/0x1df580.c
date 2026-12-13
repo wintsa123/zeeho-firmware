@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nextLogicalPosition。
 // rea decompile_all
 // name: QTextEngine::nextLogicalPosition
 // address: 0x1df580

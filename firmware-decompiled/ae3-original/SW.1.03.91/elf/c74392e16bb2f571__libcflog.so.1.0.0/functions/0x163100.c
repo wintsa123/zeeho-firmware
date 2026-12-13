@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::current_exception。
 // rea decompile_all
 // name: <EXTERNAL>::std::current_exception
 // address: 0x163100

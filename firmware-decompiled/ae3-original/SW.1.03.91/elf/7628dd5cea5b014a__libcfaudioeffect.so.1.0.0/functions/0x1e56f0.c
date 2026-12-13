@@ -1,3 +1,4 @@
+// 功能：SimpleMixer：打开 Mixer。
 // rea decompile_all
 // name: mmi::audio::SimpleMixer::openMixer
 // address: 0x1e56f0

@@ -1,3 +1,4 @@
+// 功能：SystemConfig：检查是否具有 Feature。
 // rea decompile_all
 // name: mmi::system::SystemConfig::hasFeature
 // address: 0x1b9e14

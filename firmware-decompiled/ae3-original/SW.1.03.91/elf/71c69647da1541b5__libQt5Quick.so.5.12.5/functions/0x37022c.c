@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：更新 Polish。
 // rea decompile_all
 // name: QQuickPathView::updatePolish
 // address: 0x37022c

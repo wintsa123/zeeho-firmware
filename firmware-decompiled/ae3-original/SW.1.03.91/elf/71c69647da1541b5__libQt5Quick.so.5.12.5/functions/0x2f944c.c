@@ -1,3 +1,4 @@
+// 功能：QQuickTextPrivate：读取 ImplicitWidth。
 // rea decompile_all
 // name: QQuickTextPrivate::getImplicitWidth
 // address: 0x2f944c

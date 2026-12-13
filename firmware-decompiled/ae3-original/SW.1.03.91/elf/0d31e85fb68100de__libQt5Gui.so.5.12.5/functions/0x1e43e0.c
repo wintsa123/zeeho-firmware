@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：发出 UndoAvailable。
 // rea decompile_all
 // name: QTextDocumentPrivate::emitUndoAvailable
 // address: 0x1e43e0

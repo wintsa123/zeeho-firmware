@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rotation。
 // rea decompile_all
 // name: QQuickItem::rotation
 // address: 0x203fe0

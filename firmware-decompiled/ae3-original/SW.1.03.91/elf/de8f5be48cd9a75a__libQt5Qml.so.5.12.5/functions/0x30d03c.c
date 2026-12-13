@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 canAppend、QQmlMetaObject::canConvert 的调用。
 // rea decompile_all
 // name: QQmlListReference::append
 // address: 0x30d03c

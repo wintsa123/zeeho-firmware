@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHfConfigAudioReq 消息。
 // rea decompile_all
 // name: CsrBtHfConfigAudioReqDes
 // address: 0x47c4b0

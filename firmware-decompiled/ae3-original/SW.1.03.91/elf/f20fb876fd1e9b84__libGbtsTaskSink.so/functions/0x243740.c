@@ -1,3 +1,4 @@
+// 功能：设置 callLogDownOpt。
 // rea decompile_all
 // name: set_callLogDownOpt
 // address: 0x243740

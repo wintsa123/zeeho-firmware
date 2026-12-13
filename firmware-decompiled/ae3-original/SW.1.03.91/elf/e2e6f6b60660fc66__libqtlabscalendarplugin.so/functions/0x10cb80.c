@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControlPrivate::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControlPrivate::accessibleRole
 // address: 0x10cb80

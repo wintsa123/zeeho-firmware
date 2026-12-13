@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QGuiApplicationPrivate::commitData。
 // rea decompile_all
 // name: QPlatformSessionManager::appCommitData
 // address: 0x22c664

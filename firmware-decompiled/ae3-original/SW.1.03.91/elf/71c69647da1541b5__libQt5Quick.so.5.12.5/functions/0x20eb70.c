@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QColor::setAlpha。
 // rea decompile_all
 // name: <EXTERNAL>::QColor::setAlpha
 // address: 0x20eb70

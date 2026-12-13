@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pos。
 // rea decompile_all
 // name: QRegExp::pos
 // address: 0x1ed5ac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_vi_check、rl_newline 的调用。
 // rea decompile_all
 // name: _rl_internal_char_cleanup
 // address: 0x117250

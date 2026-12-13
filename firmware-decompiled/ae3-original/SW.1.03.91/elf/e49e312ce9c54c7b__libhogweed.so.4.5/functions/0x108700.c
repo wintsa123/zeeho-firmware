@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_sexp_iterator_enter_list、nettle_sexp_iterator_exit_list 的调用。
 // rea decompile_all
 // name: nettle_sexp_iterator_next
 // address: 0x108700

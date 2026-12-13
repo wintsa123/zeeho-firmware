@@ -1,3 +1,4 @@
+// 功能：读取 JSONPropVal。
 // rea decompile_all
 // name: getJSONPropVal
 // address: 0x123dc4

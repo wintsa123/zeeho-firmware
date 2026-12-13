@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_error 的调用。
 // rea decompile_all
 // name: png_set_text
 // address: 0x119da0

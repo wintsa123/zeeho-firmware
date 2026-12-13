@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkGetLength、CsrMblkIterateRegion 的调用。
 // rea decompile_all
 // name: CRC_FLOW_AddFcs
 // address: 0x4e67b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 delete_all_jobs。
 // rea decompile_all
 // name: <EXTERNAL>::delete_all_jobs
 // address: 0x100eb0

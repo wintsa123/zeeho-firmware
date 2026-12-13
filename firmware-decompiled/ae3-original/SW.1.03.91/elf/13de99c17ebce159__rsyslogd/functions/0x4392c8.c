@@ -1,3 +1,4 @@
+// 功能：添加 Action。
 // rea decompile_all
 // name: addAction
 // address: 0x4392c8

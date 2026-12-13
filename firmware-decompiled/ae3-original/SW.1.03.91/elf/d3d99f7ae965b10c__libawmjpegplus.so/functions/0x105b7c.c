@@ -1,3 +1,4 @@
+// 功能：读取 JpegInfoSize。
 // rea decompile_all
 // name: getJpegInfoSize
 // address: 0x105b7c

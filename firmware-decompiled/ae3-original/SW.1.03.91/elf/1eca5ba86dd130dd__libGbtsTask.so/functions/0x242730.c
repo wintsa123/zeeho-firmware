@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Msbc_PLC_bad_frame，不传入参数。
 // rea decompile_all
 // name: Msbc_PLC_bad_frame
 // address: 0x242730

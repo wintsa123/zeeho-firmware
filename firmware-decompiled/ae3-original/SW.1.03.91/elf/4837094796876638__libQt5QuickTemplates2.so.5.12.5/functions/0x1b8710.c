@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 宽度。
 // rea decompile_all
 // name: QQuickPopup::setWidth
 // address: 0x1b8710

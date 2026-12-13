@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathArc 的 useLargeArcChanged 信号。
 // rea decompile_all
 // name: QQuickPathArc::useLargeArcChanged
 // address: 0x257b20

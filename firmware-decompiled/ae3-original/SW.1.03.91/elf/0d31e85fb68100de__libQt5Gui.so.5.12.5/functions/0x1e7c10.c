@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentsChange。
 // rea decompile_all
 // name: QTextDocument::contentsChange
 // address: 0x1e7c10

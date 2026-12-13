@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_lock_free 的调用。
 // rea decompile_all
 // name: CRYPTO_secure_malloc_done
 // address: 0x22f5c4

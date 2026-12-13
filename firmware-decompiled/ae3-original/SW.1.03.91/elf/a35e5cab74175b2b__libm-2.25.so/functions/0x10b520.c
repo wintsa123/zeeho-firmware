@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gamma_r_finite、ABS 的调用。
 // rea decompile_all
 // name: tgamma
 // address: 0x10b520

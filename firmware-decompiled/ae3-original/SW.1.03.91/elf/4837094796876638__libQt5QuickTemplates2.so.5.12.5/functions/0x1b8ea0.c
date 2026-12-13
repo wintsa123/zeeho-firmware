@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::isMirrored。
 // rea decompile_all
 // name: QQuickPopup::isMirrored
 // address: 0x1b8ea0

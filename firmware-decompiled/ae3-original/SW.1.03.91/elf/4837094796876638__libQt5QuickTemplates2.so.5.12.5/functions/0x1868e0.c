@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindow::mouseGrabberItem。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::mouseGrabberItem
 // address: 0x1868e0

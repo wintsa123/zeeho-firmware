@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queryState。
 // rea decompile_all
 // name: QFutureInterfaceBase::isThrottled
 // address: 0x1ab088

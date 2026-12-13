@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vc1RequestBitStreamData、Vc1GetEmptyFrameBuffer 的调用。
 // rea decompile_all
 // name: vc1_decode_file_format
 // address: 0x10375c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001084d4、FUN_001069d4。
 // rea decompile_all
 // name: png_set_gAMA_fixed
 // address: 0x118f7c

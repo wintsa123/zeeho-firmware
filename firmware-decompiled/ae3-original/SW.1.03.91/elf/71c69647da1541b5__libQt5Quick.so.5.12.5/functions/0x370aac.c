@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickBasePositioner::metaObject
 // address: 0x370aac

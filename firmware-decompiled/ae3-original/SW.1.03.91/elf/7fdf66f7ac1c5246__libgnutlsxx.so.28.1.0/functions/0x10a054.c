@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_dh_params_export_raw 的调用。
 // rea decompile_all
 // name: gnutls::dh_params::export_raw
 // address: 0x10a054

@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::easy::IEasyConnectObserver>,std::weak_ptr<mmi::easy::IEasyConnectObserver>>
 // address: 0x12ea04

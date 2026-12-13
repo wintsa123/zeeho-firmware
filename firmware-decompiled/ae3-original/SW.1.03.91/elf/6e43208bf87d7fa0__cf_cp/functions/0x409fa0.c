@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::cp::CpManagerService::CpManagerService。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::cp::CpManagerService::CpManagerService
 // address: 0x409fa0

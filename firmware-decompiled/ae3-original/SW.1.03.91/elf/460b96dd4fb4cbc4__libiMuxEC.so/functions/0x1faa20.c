@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock、lh_retrieve 的调用。
 // rea decompile_all
 // name: SSL_CTX_remove_session
 // address: 0x1faa20

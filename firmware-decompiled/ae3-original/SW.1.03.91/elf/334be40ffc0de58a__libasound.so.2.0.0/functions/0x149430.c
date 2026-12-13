@@ -1,3 +1,4 @@
+// 功能：按字节填充内存（memset）。
 // rea decompile_all
 // name: snd_ctl_elem_value_clear
 // address: 0x149430

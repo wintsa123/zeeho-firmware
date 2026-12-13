@@ -1,3 +1,4 @@
+// 功能：写入 pairlist_index。
 // rea decompile_all
 // name: write_pairlist_index
 // address: 0x255548

@@ -1,3 +1,4 @@
+// 功能：构造 QSGContextPlugin 对象。
 // rea decompile_all
 // name: QSGContextPlugin::QSGContextPlugin
 // address: 0x204d80

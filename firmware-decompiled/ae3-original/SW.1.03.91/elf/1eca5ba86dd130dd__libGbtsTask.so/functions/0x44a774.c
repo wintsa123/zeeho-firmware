@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_BLUESTACK_STATE_TRANSITION_EXIT_IND_T 消息。
 // rea decompile_all
 // name: DM_BLUESTACK_STATE_TRANSITION_EXIT_IND_TSer
 // address: 0x44a774

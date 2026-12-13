@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASYNC_get_current_job。
 // rea decompile_all
 // name: <EXTERNAL>::ASYNC_get_current_job
 // address: 0x11cb00

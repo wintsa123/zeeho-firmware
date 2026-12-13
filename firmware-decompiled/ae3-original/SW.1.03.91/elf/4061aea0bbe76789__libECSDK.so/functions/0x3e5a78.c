@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__destroy_ios_failure
 // address: 0x3e5a78

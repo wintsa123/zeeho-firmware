@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QItemSelectionRange::intersected。
 // rea decompile_all
 // name: <EXTERNAL>::QItemSelectionRange::intersected
 // address: 0x1ae480

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getSfntTable。
 // rea decompile_all
 // name: QFontEngine::getSfntTable
 // address: 0x1e3a10

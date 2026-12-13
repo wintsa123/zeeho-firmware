@@ -1,3 +1,4 @@
+// 功能：析构 Muxer 对象。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::~Muxer
 // address: 0x198430

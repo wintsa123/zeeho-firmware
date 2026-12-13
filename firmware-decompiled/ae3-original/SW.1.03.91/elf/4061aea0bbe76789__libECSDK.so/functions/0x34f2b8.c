@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(param_1 + -8) 的值。
 // rea decompile_all
 // name: __cxa_get_exception_ptr
 // address: 0x34f2b8

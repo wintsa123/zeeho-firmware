@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket_shutdown、pthread_kill 的调用。
 // rea decompile_all
 // name: usbmuxd_unsubscribe
 // address: 0x1a90c8

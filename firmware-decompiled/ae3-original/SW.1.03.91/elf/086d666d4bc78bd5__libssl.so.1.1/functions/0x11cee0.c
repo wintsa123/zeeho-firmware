@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 conf_ssl_name_find。
 // rea decompile_all
 // name: <EXTERNAL>::conf_ssl_name_find
 // address: 0x11cee0

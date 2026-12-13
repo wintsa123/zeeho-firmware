@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::wfilebuf::_M_get_ext_pos
 // address: 0x1ef978

@@ -1,3 +1,4 @@
+// 功能：QQuickPathCubic：检查是否具有 RelativeControl2X。
 // rea decompile_all
 // name: QQuickPathCubic::hasRelativeControl2X
 // address: 0x258e28

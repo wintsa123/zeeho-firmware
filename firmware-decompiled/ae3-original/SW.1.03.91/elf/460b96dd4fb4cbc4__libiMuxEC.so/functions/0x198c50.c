@@ -1,3 +1,4 @@
+// 功能：调用 ECParameters_print 并返回其结果。
 // rea decompile_all
 // name: ECParameters_print
 // address: 0x198c50

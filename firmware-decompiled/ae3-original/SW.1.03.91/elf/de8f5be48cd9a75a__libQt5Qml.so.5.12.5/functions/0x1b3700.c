@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dateTimeFromString。
 // rea decompile_all
 // name: QQmlStringConverters::dateTimeFromString
 // address: 0x1b3700

@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 WorldMatrixEnabled。
 // rea decompile_all
 // name: QPainter::setWorldMatrixEnabled
 // address: 0x3355e4

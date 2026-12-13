@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_init_decoder、silk_decoder_set_fs 的调用。
 // rea decompile_all
 // name: silk_Decode
 // address: 0x11a3e0

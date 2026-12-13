@@ -1,3 +1,4 @@
+// 功能：调用 EVP_CIPHER_asn1_to_param 并返回其结果。
 // rea decompile_all
 // name: EVP_CIPHER_asn1_to_param
 // address: 0x18ff90

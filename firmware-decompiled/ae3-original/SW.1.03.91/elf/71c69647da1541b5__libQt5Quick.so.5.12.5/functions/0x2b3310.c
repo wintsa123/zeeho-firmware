@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 TransformOrigin。
 // rea decompile_all
 // name: QQuickItem::setTransformOrigin
 // address: 0x2b3310

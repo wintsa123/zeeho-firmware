@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pem_check_suffix，不传入参数。
 // rea decompile_all
 // name: pem_check_suffix
 // address: 0x197f70

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMouseArea 的 cursorShapeChanged 信号。
 // rea decompile_all
 // name: QQuickMouseArea::cursorShapeChanged
 // address: 0x31e740

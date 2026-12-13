@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __libc_alloca_cutoff
 // address: 0x1d5268

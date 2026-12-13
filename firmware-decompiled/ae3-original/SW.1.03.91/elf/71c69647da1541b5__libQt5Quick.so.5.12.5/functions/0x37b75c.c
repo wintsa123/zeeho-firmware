@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffect：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickShaderEffect::qt_metacast
 // address: 0x37b75c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spp_get_connection_by_channel，不传入参数。
 // rea decompile_all
 // name: spp_get_connection_by_channel
 // address: 0x244320

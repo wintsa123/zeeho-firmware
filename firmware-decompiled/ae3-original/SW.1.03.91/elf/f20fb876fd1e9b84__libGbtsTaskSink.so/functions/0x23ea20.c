@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtMapSendingControlSignal，不传入参数。
 // rea decompile_all
 // name: CsrBtMapSendingControlSignal
 // address: 0x23ea20

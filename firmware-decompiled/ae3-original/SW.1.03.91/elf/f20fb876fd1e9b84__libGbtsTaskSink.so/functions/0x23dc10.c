@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattReadRemoteLeNameCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtGattReadRemoteLeNameCfmSend
 // address: 0x23dc10

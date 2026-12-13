@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSv4AddrIsRFC1918，不传入参数。
 // rea decompile_all
 // name: mDNSv4AddrIsRFC1918
 // address: 0x1ebd00

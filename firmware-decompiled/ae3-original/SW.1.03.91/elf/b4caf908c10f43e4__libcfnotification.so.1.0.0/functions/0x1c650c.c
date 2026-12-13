@@ -1,3 +1,4 @@
+// 功能：NotificationPowerObserver：处理 VehiclePowerStatus 事件。
 // rea decompile_all
 // name: mmi::notification::NotificationPowerObserver::onVehiclePowerStatus
 // address: 0x1c650c

@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 ExtraClientInfo。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendExtraClientInfo
 // address: 0x21bc00

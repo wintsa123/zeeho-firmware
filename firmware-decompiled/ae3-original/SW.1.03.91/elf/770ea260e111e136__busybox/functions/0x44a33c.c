@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setmntent、getmntent_r 的调用。
 // rea decompile_all
 // name: FUN_0044a33c
 // address: 0x44a33c

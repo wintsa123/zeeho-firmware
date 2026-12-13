@@ -1,3 +1,4 @@
+// 功能：将调用转交给 out123_open，不传入参数。
 // rea decompile_all
 // name: out123_open
 // address: 0x102060

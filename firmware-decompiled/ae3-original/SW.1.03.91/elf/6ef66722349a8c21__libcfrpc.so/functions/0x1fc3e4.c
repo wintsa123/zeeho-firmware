@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_ptr、string 的调用。
 // rea decompile_all
 // name: FUN_001fc3e4
 // address: 0x1fc3e4

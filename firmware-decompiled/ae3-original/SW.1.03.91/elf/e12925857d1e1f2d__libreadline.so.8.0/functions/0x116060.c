@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_menu_complete，不传入参数。
 // rea decompile_all
 // name: rl_menu_complete
 // address: 0x116060

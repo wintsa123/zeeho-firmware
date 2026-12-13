@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_internat_cmd_get_cfg_txpower 的调用。
 // rea decompile_all
 // name: FUN_00134620
 // address: 0x134620

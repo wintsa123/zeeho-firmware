@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompSetLiveMode 并返回其结果。
 // rea decompile_all
 // name: DemuxCompSetLiveMode
 // address: 0x1043b0

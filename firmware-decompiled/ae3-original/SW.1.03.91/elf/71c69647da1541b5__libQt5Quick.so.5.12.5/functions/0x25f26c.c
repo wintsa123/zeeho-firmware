@@ -1,3 +1,4 @@
+// 功能：QSGMaterial：设置 Flag。
 // rea decompile_all
 // name: QSGMaterial::setFlag
 // address: 0x25f26c

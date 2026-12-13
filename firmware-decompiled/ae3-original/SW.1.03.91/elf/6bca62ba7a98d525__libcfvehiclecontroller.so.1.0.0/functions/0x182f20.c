@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetAccOtaSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetAccOtaSetting
 // address: 0x182f20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::isEnabled、QQuickItem::mouseMoveEvent 的调用。
 // rea decompile_all
 // name: FUN_0033efac
 // address: 0x33efac

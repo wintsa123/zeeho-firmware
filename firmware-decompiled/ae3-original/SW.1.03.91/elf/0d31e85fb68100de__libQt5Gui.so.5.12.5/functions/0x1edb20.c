@@ -1,3 +1,4 @@
+// 功能：将调用转交给 layoutDirectionChanged，不传入参数。
 // rea decompile_all
 // name: QGuiApplication::layoutDirectionChanged
 // address: 0x1edb20

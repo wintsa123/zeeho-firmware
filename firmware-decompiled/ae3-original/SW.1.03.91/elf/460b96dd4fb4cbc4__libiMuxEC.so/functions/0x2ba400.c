@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_STRING_dup 并返回其结果。
 // rea decompile_all
 // name: ASN1_OCTET_STRING_dup
 // address: 0x2ba400

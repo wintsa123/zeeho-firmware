@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ftell、fseek 的调用。
 // rea decompile_all
 // name: stbi_info_from_file
 // address: 0x15e53c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FcRuleDestroy，不传入参数。
 // rea decompile_all
 // name: FcRuleDestroy
 // address: 0x107230

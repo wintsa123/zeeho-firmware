@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnl_attr_put。
 // rea decompile_all
 // name: mnl_attr_put_u16
 // address: 0x102ae8

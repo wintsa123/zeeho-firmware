@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlPropertyPrivate::resolvedUrlSequence。
 // rea decompile_all
 // name: FUN_00275178
 // address: 0x275178

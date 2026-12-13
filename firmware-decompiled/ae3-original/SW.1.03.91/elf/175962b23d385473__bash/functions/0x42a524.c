@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 print_for_command_head、print_case_command_head 的调用。
 // rea decompile_all
 // name: FUN_0042a524
 // address: 0x42a524

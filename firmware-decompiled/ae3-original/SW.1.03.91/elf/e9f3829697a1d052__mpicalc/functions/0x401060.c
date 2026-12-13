@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gcry_mpi_powm。
 // rea decompile_all
 // name: <EXTERNAL>::gcry_mpi_powm
 // address: 0x401060

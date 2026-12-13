@@ -1,3 +1,4 @@
+// 功能：调用 pthread_mutex_destroy 并返回其结果。
 // rea decompile_all
 // name: FUN_00354a60
 // address: 0x354a60

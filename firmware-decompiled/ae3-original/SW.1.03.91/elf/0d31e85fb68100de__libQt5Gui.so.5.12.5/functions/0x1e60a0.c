@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fontSmoothingGamma，不传入参数。
 // rea decompile_all
 // name: QStyleHints::fontSmoothingGamma
 // address: 0x1e60a0

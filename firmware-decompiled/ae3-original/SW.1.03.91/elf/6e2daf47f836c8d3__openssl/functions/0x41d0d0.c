@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CMS_add1_ReceiptRequest。
 // rea decompile_all
 // name: <EXTERNAL>::CMS_add1_ReceiptRequest
 // address: 0x41d0d0

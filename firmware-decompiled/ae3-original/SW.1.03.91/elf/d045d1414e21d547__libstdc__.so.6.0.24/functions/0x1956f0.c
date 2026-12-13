@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_refcopy。
 // rea decompile_all
 // name: std::string::_Rep::_M_refcopy
 // address: 0x1956f0

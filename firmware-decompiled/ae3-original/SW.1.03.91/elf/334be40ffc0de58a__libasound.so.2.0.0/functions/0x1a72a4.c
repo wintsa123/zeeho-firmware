@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 uc_mgr_free 的调用。
 // rea decompile_all
 // name: snd_use_case_mgr_close
 // address: 0x1a72a4

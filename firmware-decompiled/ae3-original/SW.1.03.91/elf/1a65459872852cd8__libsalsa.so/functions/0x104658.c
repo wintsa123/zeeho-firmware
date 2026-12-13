@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、access 的调用。
 // rea decompile_all
 // name: snd_card_load
 // address: 0x104658

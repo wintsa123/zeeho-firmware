@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxBitReaderCreate、parseTS 的调用。
 // rea decompile_all
 // name: feedTSPacket
 // address: 0x15c148

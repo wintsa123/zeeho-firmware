@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_set_word、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: BN_rand
 // address: 0x299cb8

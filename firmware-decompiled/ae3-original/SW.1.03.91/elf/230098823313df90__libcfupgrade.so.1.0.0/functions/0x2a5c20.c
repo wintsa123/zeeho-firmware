@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<S19Segment,std::allocator<S19Segment>>::end
 // address: 0x2a5c20

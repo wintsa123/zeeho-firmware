@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_bkt_for_elements。
 // rea decompile_all
 // name: std::__detail::_Prime_rehash_policy::_M_bkt_for_elements
 // address: 0x11ed10

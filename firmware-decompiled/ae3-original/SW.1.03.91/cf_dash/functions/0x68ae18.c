@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromAscii_helper、QMapDataBase::createNode 的调用。
 // rea decompile_all
 // name: FUN_0068ae18
 // address: 0x68ae18

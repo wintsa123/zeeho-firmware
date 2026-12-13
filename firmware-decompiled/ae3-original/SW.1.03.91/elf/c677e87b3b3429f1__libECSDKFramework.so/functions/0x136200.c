@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKMirrorManagerImpl::release
 // address: 0x136200

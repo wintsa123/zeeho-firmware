@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlDataBlob::type、QQmlImports::baseUrl 的调用。
 // rea decompile_all
 // name: QQmlTypeLoader::Blob::dependencyComplete
 // address: 0x2e7974

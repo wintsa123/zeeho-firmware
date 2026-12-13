@@ -1,3 +1,4 @@
+// 功能：构造 duration 对象。
 // rea decompile_all
 // name: std::chrono::duration<double,std::ratio<1l,1l>>::duration<long,std::ratio<1l,1000000000l>,void>
 // address: 0x17b210

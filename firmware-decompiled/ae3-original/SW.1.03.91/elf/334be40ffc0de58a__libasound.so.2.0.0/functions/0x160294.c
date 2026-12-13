@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见分配清零的内存的操作。
 // rea decompile_all
 // name: _snd_pcm_make_single_query_chmaps
 // address: 0x160294

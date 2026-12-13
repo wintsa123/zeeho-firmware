@@ -1,3 +1,4 @@
+// 功能：判断是否为 term_resized_sp。
 // rea decompile_all
 // name: is_term_resized_sp
 // address: 0x12411c

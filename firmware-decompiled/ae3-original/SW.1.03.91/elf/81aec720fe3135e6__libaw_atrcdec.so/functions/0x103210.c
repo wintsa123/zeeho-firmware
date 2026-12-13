@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCj_rev_dct4，不传入参数。
 // rea decompile_all
 // name: AudioATRCj_rev_dct4
 // address: 0x103210

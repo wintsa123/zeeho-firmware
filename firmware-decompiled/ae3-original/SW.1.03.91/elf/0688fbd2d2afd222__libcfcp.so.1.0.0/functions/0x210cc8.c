@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_v、_Select1st::operator 的调用。
 // rea decompile_all
 // name: std::__detail::_Equal_helper<unsigned_int,std::pair<unsigned_int_const,std::pair<cfcp_adv_channel_t,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>>>,std::__detail::_Select1st,std::equal_to<unsigned_int>,unsigned_long,false>::_S_equals
 // address: 0x210cc8

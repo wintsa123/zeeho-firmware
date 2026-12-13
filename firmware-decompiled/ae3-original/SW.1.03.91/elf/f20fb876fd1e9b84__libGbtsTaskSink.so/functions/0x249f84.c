@@ -1,3 +1,4 @@
+// 功能：写入 dualmode。
 // rea decompile_all
 // name: write_dualmode
 // address: 0x249f84

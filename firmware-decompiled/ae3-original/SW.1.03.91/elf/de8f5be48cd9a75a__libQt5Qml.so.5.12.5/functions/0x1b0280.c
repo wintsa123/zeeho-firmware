@@ -1,3 +1,4 @@
+// 功能：QQmlType：执行赋值操作。
 // rea decompile_all
 // name: QQmlType::operator=
 // address: 0x1b0280

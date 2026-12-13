@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGG_make_words，不传入参数。
 // rea decompile_all
 // name: AudioOGG_make_words
 // address: 0x103940

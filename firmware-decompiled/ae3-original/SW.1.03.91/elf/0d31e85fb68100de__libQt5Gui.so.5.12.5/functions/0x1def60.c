@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getInstanceProcAddr。
 // rea decompile_all
 // name: QVulkanInstance::getInstanceProcAddr
 // address: 0x1def60

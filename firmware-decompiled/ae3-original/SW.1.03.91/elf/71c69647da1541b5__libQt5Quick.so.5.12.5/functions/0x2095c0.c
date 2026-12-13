@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLFramebufferObjectFormat::setInternalTextureFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLFramebufferObjectFormat::setInternalTextureFormat
 // address: 0x2095c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 countChanged。
 // rea decompile_all
 // name: QQmlInstantiator::countChanged
 // address: 0x1ad4e0

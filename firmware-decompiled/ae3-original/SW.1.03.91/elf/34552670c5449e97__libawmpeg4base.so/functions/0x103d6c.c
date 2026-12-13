@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Showbits、Mp4Flushbits 的调用。
 // rea decompile_all
 // name: Mp4Getbits
 // address: 0x103d6c

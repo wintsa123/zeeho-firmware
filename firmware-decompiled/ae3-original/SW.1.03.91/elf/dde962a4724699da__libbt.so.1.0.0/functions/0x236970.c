@@ -1,3 +1,4 @@
+// 功能：构造 ClassicBtMusicManagerClient 对象。
 // rea decompile_all
 // name: mmi::bt::ClassicBtMusicManagerClient::ClassicBtMusicManagerClient
 // address: 0x236970

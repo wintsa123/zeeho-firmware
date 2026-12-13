@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_PKEY_get0_DSA。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_PKEY_get0_DSA
 // address: 0x109800

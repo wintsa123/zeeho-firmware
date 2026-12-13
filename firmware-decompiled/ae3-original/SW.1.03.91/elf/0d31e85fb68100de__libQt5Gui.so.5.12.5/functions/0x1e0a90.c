@@ -1,3 +1,4 @@
+// 功能：将调用转交给 notationChanged，不传入参数。
 // rea decompile_all
 // name: QDoubleValidator::notationChanged
 // address: 0x1e0a90

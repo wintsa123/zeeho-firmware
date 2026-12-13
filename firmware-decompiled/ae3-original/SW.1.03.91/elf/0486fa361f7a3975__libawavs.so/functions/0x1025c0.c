@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsDecoderReset。
 // rea decompile_all
 // name: AvsDecoderReset
 // address: 0x1025c0

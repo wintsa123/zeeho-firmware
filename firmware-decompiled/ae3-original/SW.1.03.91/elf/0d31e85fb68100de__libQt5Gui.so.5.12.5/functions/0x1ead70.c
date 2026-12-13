@@ -1,3 +1,4 @@
+// 功能：将调用转交给 testPrio。
 // rea decompile_all
 // name: QCss::Parser::testPrio
 // address: 0x1ead70

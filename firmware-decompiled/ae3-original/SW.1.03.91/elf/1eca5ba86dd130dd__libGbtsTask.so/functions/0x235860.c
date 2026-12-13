@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pbap_set_filter，不传入参数。
 // rea decompile_all
 // name: pbap_set_filter
 // address: 0x235860

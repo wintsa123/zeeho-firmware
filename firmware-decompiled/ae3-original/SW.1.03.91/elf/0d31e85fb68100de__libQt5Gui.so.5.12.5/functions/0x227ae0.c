@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QShortcutEvent::QShortcutEvent、QCoreApplication::sendEvent 的调用。
 // rea decompile_all
 // name: QShortcutMap::dispatchEvent
 // address: 0x227ae0

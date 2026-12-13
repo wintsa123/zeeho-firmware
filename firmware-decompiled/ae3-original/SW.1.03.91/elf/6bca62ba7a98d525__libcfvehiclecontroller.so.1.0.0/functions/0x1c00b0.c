@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::Condition::Condition 的调用。
 // rea decompile_all
 // name: FUN_001c00b0
 // address: 0x1c00b0

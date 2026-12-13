@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlObjectModel::move。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlObjectModel::move
 // address: 0x184720

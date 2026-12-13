@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABuffer::release、calloc 的调用。
 // rea decompile_all
 // name: FUN_001385cc
 // address: 0x1385cc

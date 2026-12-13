@@ -1,3 +1,4 @@
+// 功能：将调用转交给 logicalDpi，不传入参数。
 // rea decompile_all
 // name: QHighDpiScaling::logicalDpi
 // address: 0x1edad0

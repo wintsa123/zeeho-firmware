@@ -1,3 +1,4 @@
+// 功能：析构 QMimeData 对象。
 // rea decompile_all
 // name: QMimeData::~QMimeData
 // address: 0x2df6f4

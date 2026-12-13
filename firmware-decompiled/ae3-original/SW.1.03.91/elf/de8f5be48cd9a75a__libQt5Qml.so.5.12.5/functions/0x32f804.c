@@ -1,3 +1,4 @@
+// 功能：QQmlAnimationTimer：注销 Animation。
 // rea decompile_all
 // name: QQmlAnimationTimer::unregisterAnimation
 // address: 0x32f804

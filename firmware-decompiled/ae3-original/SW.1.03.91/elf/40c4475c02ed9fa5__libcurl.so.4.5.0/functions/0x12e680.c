@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_url_get、curl_mime_headers 的调用。
 // rea decompile_all
 // name: FUN_0012e680
 // address: 0x12e680

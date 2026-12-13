@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 recv 的调用。
 // rea decompile_all
 // name: FUN_00404684
 // address: 0x404684

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见检测 64 位加法进位的操作。
 // rea decompile_all
 // name: FUN_0016ad50
 // address: 0x16ad50

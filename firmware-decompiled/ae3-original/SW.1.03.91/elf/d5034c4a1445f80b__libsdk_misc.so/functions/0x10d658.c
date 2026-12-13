@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 utf32_at_internal 的调用。
 // rea decompile_all
 // name: utf32_from_utf8_at
 // address: 0x10d658

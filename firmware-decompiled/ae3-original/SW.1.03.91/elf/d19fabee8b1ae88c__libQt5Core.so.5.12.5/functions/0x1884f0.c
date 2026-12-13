@@ -1,3 +1,4 @@
+// 功能：QMetaType：注销 ConverterFunction。
 // rea decompile_all
 // name: QMetaType::unregisterConverterFunction
 // address: 0x1884f0

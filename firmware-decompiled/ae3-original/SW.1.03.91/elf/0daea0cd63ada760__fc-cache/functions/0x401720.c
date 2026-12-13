@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcStrListDone。
 // rea decompile_all
 // name: <EXTERNAL>::FcStrListDone
 // address: 0x401720

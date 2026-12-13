@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 mouseSelectionModeChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::mouseSelectionModeChanged
 // address: 0x30282c

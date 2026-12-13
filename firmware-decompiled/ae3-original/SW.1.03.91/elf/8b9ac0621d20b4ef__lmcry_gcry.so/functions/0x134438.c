@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、wtiConstruct 的调用。
 // rea decompile_all
 // name: wtpConstructFinalize
 // address: 0x134438

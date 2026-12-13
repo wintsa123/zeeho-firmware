@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 Padding。
 // rea decompile_all
 // name: QQuickTextEdit::setPadding
 // address: 0x3157e8

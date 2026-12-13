@@ -1,3 +1,4 @@
+// 功能：将调用转交给 slerp。
 // rea decompile_all
 // name: QQuaternion::slerp
 // address: 0x1e78d0

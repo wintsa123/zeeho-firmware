@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：设置 PlaceholderTextColor。
 // rea decompile_all
 // name: QQuickTextArea::setPlaceholderTextColor
 // address: 0x1d2534

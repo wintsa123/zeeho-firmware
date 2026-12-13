@@ -1,3 +1,4 @@
+// 功能：QSGSimpleTextureNode：设置 Filtering。
 // rea decompile_all
 // name: QSGSimpleTextureNode::setFiltering
 // address: 0x2708fc

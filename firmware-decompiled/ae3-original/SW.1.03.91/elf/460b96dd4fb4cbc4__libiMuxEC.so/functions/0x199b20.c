@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CMS_ContentInfo_free。
 // rea decompile_all
 // name: CMS_ContentInfo_free
 // address: 0x199b20

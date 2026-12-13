@@ -1,3 +1,4 @@
+// 功能：imuxUsbDevice：读取 muxd_head_size。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::get_muxd_head_size
 // address: 0x1a6338

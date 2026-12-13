@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmLeTransmitterTestCfm 消息。
 // rea decompile_all
 // name: CsrBtCmLeTransmitterTestCfmDes
 // address: 0x449ce8

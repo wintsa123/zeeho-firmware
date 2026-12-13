@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x70 处的字段。
 // rea decompile_all
 // name: X509_STORE_get_lookup_crls
 // address: 0x2773fc

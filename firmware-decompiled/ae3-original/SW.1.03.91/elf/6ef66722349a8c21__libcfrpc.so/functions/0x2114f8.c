@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>::_S_propagate_on_copy_assign
 // address: 0x2114f8

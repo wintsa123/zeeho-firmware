@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ownsMode。
 // rea decompile_all
 // name: QClipboard::ownsSelection
 // address: 0x2162e8

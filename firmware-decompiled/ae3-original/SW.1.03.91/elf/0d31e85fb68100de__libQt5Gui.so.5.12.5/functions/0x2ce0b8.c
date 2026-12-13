@@ -1,3 +1,4 @@
+// 功能：读取 QDistanceField 的高度。
 // rea decompile_all
 // name: QDistanceField::height
 // address: 0x2ce0b8

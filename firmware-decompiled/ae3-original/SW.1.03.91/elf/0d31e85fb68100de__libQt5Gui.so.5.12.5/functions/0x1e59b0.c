@@ -1,3 +1,4 @@
+// 功能：QTextFormat：清除 Property。
 // rea decompile_all
 // name: QTextFormat::clearProperty
 // address: 0x1e59b0

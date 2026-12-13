@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toPixelFormat，不传入参数。
 // rea decompile_all
 // name: QImage::toPixelFormat
 // address: 0x1e86c0

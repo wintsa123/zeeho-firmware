@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(undefined4 **)(this + 0x30) 的值。
 // rea decompile_all
 // name: QQmlOpenMetaObjectType::propertyOffset
 // address: 0x2b9ecc

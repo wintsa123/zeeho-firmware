@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d_func 的调用。
 // rea decompile_all
 // name: QMetaMethodBuilder::attributes
 // address: 0x2daec4

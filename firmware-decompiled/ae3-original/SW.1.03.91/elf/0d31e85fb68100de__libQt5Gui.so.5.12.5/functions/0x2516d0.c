@@ -1,3 +1,4 @@
+// 功能：QPixmap：判断是否为 Detached。
 // rea decompile_all
 // name: QPixmap::isDetached
 // address: 0x2516d0

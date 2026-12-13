@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gnu_cxx::__pool<false>::_M_reclaim_block
 // address: 0x19d6b0

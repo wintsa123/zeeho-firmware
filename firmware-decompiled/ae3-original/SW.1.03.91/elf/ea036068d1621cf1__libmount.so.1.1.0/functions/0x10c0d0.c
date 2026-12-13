@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_unref_cache，不传入参数。
 // rea decompile_all
 // name: mnt_unref_cache
 // address: 0x10c0d0

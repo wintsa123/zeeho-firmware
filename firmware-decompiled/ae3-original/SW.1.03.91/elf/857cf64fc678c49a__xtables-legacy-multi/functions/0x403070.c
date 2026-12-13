@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fileno。
 // rea decompile_all
 // name: <EXTERNAL>::fileno
 // address: 0x403070

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_log2lin 的调用。
 // rea decompile_all
 // name: silk_gains_dequant
 // address: 0x11c850

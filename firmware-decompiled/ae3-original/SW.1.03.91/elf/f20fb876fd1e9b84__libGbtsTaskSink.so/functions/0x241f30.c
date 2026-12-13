@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getHfHsString，不传入参数。
 // rea decompile_all
 // name: getHfHsString
 // address: 0x241f30

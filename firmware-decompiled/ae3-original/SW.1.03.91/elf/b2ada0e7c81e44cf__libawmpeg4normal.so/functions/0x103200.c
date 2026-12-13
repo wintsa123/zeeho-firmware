@@ -1,3 +1,4 @@
+// 功能：调用 Mp4GetResyncMarker 并返回其结果。
 // rea decompile_all
 // name: Mp4GetResyncMarker
 // address: 0x103200

@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 s_fence_array_ffffff80087be7c8。
 // rea decompile_all
 // name: FUN_ffffff80083aae10
 // address: 0xffffff80083aae10

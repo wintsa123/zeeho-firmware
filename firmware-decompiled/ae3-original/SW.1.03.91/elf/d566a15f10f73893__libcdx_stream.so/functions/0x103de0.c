@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BandwidthEst。
 // rea decompile_all
 // name: BandwidthEst
 // address: 0x103de0

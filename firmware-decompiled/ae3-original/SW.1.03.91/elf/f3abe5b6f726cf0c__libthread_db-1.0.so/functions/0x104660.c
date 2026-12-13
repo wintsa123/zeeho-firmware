@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ps_getpid、ps_pdread 的调用。
 // rea decompile_all
 // name: td_thr_tlsbase
 // address: 0x104660

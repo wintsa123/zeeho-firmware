@@ -1,3 +1,4 @@
+// 功能：QOpenGLEngineShaderManager：移除 CustomStage。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::removeCustomStage
 // address: 0x1e9f10

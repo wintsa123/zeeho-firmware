@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgPasCurrentInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgPasCurrentIndSer
 // address: 0x4219d8

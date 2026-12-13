@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmInquiryReq 消息。
 // rea decompile_all
 // name: CsrBtCmInquiryReqSer
 // address: 0x432af0

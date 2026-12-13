@@ -1,3 +1,4 @@
+// 功能：BaseService：启用 Channel。
 // rea decompile_all
 // name: mmi::utils::BaseService::enableChannel
 // address: 0x13c740

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_cert_clear_certs，不传入参数。
 // rea decompile_all
 // name: ssl_cert_clear_certs
 // address: 0x199790

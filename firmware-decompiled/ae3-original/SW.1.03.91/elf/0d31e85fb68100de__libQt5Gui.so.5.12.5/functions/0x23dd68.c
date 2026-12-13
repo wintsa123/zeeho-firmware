@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qt_getImageTextFromDescription、QImage::textKeys 的调用。
 // rea decompile_all
 // name: qt_getImageText
 // address: 0x23dd68

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_futex_notify_all。
 // rea decompile_all
 // name: std::__atomic_futex_unsigned_base::_M_futex_notify_all
 // address: 0x18b740

@@ -1,3 +1,4 @@
+// 功能：QRawFont：判断是否为 Valid。
 // rea decompile_all
 // name: QRawFont::isValid
 // address: 0x2cbd44

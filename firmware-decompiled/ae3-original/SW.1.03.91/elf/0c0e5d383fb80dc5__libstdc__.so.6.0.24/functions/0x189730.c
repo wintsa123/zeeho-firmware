@@ -1,3 +1,4 @@
+// 功能：istreambuf_iterator：执行递增操作。
 // rea decompile_all
 // name: std::istreambuf_iterator<char,std::char_traits<char>>::operator++
 // address: 0x189730

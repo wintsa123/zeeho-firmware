@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：更新 CursorRectangle。
 // rea decompile_all
 // name: QQuickTextInput::updateCursorRectangle
 // address: 0x3054f0

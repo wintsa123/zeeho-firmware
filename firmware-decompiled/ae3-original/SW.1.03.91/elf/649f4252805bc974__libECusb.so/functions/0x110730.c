@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 linux_enumerate_device 的调用。
 // rea decompile_all
 // name: linux_hotplug_enumerate
 // address: 0x110730

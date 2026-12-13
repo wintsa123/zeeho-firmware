@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderCompSetDeinterlace 并返回其结果。
 // rea decompile_all
 // name: VideoRenderCompSetDeinterlace
 // address: 0x107b50

@@ -1,3 +1,4 @@
+// 功能：更新 panels。
 // rea decompile_all
 // name: update_panels
 // address: 0x101e74

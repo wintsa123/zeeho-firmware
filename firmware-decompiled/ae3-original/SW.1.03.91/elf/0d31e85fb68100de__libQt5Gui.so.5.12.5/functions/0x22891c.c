@@ -1,3 +1,4 @@
+// 功能：QStyleHints：设置 MousePressAndHoldInterval。
 // rea decompile_all
 // name: QStyleHints::setMousePressAndHoldInterval
 // address: 0x22891c

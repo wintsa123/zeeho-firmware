@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sanityCheckFunctionNames。
 // rea decompile_all
 // name: QmlIR::IRBuilder::sanityCheckFunctionNames
 // address: 0x1ad700

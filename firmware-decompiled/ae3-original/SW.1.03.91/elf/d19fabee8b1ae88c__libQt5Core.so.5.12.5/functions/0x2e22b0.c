@@ -1,3 +1,4 @@
+// 功能：QObject：判断是否为 SignalConnected。
 // rea decompile_all
 // name: QObject::isSignalConnected
 // address: 0x2e22b0

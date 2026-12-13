@@ -1,3 +1,4 @@
+// 功能：写入 autoconnect。
 // rea decompile_all
 // name: write_autoconnect
 // address: 0x24906c

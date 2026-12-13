@@ -1,3 +1,4 @@
+// 功能：调用 MpgStatusSelectSuitPts 并返回其结果。
 // rea decompile_all
 // name: MpgStatusSelectSuitPts
 // address: 0x10e510

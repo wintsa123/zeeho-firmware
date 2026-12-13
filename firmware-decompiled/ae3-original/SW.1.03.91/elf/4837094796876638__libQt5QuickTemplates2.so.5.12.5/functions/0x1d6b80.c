@@ -1,3 +1,4 @@
+// 功能：构造 QQuickToolTip 对象。
 // rea decompile_all
 // name: QQuickToolTip::QQuickToolTip
 // address: 0x1d6b80

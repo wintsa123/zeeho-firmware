@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plist_get_data_val，不传入参数。
 // rea decompile_all
 // name: plist_get_data_val
 // address: 0x197a40

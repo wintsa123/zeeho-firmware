@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_reset_context、mnt_context_get_fstab 的调用。
 // rea decompile_all
 // name: mnt_context_next_mount
 // address: 0x124d78

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EncAdapterPrintTopVEReg。
 // rea decompile_all
 // name: <EXTERNAL>::EncAdapterPrintTopVEReg
 // address: 0x1055e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、bus_find_device 的调用。
 // rea decompile_all
 // name: usb_find_interface
 // address: 0x100238

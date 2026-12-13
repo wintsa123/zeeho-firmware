@@ -1,3 +1,4 @@
+// 功能：读取 entropy_vars。
 // rea decompile_all
 // name: read_entropy_vars
 // address: 0x104360

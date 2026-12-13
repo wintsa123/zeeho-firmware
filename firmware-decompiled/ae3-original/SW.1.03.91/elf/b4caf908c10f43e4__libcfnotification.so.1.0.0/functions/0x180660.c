@@ -1,3 +1,4 @@
+// 功能：NotificationManagerService2：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::notification::NotificationManagerService2::onRpcRequest
 // address: 0x180660

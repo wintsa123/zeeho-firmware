@@ -1,3 +1,4 @@
+// 功能：output_string_adapter：写入 character。
 // rea decompile_all
 // name: nlohmann::detail::output_string_adapter<char,std::__cxx11::string>::write_character
 // address: 0x1bc6d0

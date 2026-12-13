@@ -1,3 +1,4 @@
+// 功能：QValidator：设置 Locale。
 // rea decompile_all
 // name: QValidator::setLocale
 // address: 0x37fd1c

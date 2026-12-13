@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPane::QQuickPane。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPane::QQuickPane
 // address: 0x1334a0

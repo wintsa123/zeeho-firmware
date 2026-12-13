@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 LastScenePos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setLastScenePos
 // address: 0x21a670

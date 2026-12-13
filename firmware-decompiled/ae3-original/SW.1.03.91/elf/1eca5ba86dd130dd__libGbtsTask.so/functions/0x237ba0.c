@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGenericSrvAppClearHandles，不传入参数。
 // rea decompile_all
 // name: CsrBtGenericSrvAppClearHandles
 // address: 0x237ba0

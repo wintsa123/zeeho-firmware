@@ -1,3 +1,4 @@
+// 功能：QQuickShape：设置 VendorExtensionsEnabled。
 // rea decompile_all
 // name: QQuickShape::setVendorExtensionsEnabled
 // address: 0x1130e4

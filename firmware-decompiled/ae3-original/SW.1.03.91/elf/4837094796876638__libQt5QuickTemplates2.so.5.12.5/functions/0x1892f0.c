@@ -1,3 +1,4 @@
+// 功能：将调用转交给 popEnterChanged。
 // rea decompile_all
 // name: QQuickStackView::popEnterChanged
 // address: 0x1892f0

@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：复制 AndAppend。
 // rea decompile_all
 // name: QQmlPropertyCache::copyAndAppend
 // address: 0x1acba0

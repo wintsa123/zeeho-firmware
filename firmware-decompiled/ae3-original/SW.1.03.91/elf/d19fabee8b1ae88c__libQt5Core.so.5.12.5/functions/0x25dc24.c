@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0025d8d4、FUN_0025e054。
 // rea decompile_all
 // name: QIPAddressUtils::toString
 // address: 0x25dc24

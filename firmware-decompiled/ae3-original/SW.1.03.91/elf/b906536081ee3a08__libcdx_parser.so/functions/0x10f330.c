@@ -1,3 +1,4 @@
+// 功能：调用 TSForceStop 并返回其结果。
 // rea decompile_all
 // name: TSForceStop
 // address: 0x10f330

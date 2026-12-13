@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rtnl_link_vlan_set_id。
 // rea decompile_all
 // name: <EXTERNAL>::rtnl_link_vlan_set_id
 // address: 0x405010

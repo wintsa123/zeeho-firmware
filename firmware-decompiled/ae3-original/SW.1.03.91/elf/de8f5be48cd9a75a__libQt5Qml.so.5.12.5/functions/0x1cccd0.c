@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 0x10 的值。
 // rea decompile_all
 // name: QQmlJS::Engine::pool
 // address: 0x1cccd0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getS0Data，不传入参数。
 // rea decompile_all
 // name: S19Format::getS0Data
 // address: 0x22aa10

@@ -1,3 +1,4 @@
+// 功能：QQuickRectangle：设置 Radius。
 // rea decompile_all
 // name: QQuickRectangle::setRadius
 // address: 0x2c1f1c

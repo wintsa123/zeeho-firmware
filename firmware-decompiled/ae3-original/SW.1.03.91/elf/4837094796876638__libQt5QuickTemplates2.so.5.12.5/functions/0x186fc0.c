@@ -1,3 +1,4 @@
+// 功能：QQuickIcon：重置 颜色。
 // rea decompile_all
 // name: QQuickIcon::resetColor
 // address: 0x186fc0

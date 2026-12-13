@@ -1,3 +1,4 @@
+// 功能：构造 C2PSocket 对象。
 // rea decompile_all
 // name: CarbitECSDK::C2PSocket::C2PSocket
 // address: 0x21f420

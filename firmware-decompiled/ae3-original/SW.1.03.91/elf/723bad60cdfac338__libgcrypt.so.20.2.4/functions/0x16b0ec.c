@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_mpi_powm。
 // rea decompile_all
 // name: FUN_0016b0ec
 // address: 0x16b0ec

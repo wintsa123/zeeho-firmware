@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::thread::_M_start_thread、ecLog 的调用。
 // rea decompile_all
 // name: FUN_0020d61c
 // address: 0x20d61c

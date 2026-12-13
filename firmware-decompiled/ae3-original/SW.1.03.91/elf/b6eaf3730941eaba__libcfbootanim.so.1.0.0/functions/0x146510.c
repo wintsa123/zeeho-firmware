@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<1ul,mmi::boot_animation::BootAnimationService*>::_Tuple_impl<mmi::boot_animation::BootAnimationService*>
 // address: 0x146510

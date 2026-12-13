@@ -1,3 +1,4 @@
+// 功能：构造 ChargeRpcRequestHandler 对象。
 // rea decompile_all
 // name: mmi::charge::ChargeRpcRequestHandler::ChargeRpcRequestHandler
 // address: 0x1660d0

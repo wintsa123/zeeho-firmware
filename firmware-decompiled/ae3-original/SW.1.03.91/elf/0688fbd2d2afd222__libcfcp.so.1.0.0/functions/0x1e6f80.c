@@ -1,3 +1,4 @@
+// 功能：pair：执行赋值操作。
 // rea decompile_all
 // name: std::pair<std::shared_ptr<mmi::cp::AbsCpChannelHandler>,std::shared_ptr<mmi::cp::ICpChannelMessageHandler>>::operator=
 // address: 0x1e6f80

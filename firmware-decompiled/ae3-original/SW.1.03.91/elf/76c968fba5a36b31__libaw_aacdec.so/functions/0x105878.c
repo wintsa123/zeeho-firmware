@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 latm_exit、aw_reeBuffers 的调用。
 // rea decompile_all
 // name: AACFreeDecoder
 // address: 0x105878

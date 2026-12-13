@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 log_fourG_monitor 日志“4G monitor is already running, ignore start”。
 // rea decompile_all
 // name: mmi::log::FourGMonitor::start
 // address: 0x188504

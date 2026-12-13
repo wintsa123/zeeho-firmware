@@ -1,3 +1,4 @@
+// 功能：构造 QFocusEvent 对象。
 // rea decompile_all
 // name: QFocusEvent::QFocusEvent
 // address: 0x1eeb00

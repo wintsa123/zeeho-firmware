@@ -1,3 +1,4 @@
+// 功能：将调用转交给 swapBehavior。
 // rea decompile_all
 // name: QSurfaceFormat::swapBehavior
 // address: 0x1e9910

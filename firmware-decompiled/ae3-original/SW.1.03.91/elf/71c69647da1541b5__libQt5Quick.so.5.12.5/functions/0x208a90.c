@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJSValue::toString。
 // rea decompile_all
 // name: <EXTERNAL>::QJSValue::toString
 // address: 0x208a90

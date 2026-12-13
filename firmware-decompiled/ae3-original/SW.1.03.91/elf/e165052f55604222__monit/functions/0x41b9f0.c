@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LogDebug、pthread_create 的调用。
 // rea decompile_all
 // name: monit_http
 // address: 0x41b9f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001a7364、FUN_001a7d50。
 // rea decompile_all
 // name: CsrAbcspBcspLeMsgPut
 // address: 0x1a938c

@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：启动 ContinuousPicture。
 // rea decompile_all
 // name: android::V4L2CameraDevice::startContinuousPicture
 // address: 0x1288b8

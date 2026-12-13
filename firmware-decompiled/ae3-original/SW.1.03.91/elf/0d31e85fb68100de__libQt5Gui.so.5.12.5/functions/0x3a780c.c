@@ -1,3 +1,4 @@
+// 功能：析构 QOpenGLTextureCache 对象。
 // rea decompile_all
 // name: QOpenGLTextureCache::~QOpenGLTextureCache
 // address: 0x3a780c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 advanceAnimation。
 // rea decompile_all
 // name: QAnimationDriver::advance
 // address: 0x192874

@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：启动 ContinuousPicture。
 // rea decompile_all
 // name: android::CallbackNotifier::startContinuousPicture
 // address: 0x11f010

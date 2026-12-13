@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Optional_base<mmi::bt::CallState>::_M_destruct
 // address: 0x26850c

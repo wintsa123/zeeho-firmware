@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 probeStartCode、VerifyAvcSpecificDataForPacketOriented 的调用。
 // rea decompile_all
 // name: probeH264SpecificData
 // address: 0x111c38

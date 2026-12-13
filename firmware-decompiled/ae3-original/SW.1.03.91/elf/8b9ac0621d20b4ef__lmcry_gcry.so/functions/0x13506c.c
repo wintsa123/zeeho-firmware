@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、calloc 的调用。
 // rea decompile_all
 // name: wtiConstructFinalize
 // address: 0x13506c

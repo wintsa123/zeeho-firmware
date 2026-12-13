@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toObject。
 // rea decompile_all
 // name: QJsonValue::toObject
 // address: 0x18cf70

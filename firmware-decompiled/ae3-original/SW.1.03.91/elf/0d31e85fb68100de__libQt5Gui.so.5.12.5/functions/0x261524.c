@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QImageReader::backgroundColor，不传入参数。
 // rea decompile_all
 // name: QMovie::backgroundColor
 // address: 0x261524

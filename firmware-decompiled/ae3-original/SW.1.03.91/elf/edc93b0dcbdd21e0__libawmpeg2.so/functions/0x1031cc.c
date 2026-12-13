@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mpeg2FlushPictures、Mpeg2DecodeSetSbmBuf 的调用。
 // rea decompile_all
 // name: Mpeg2DecoderReset
 // address: 0x1031cc

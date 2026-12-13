@@ -1,3 +1,4 @@
+// 功能：更新黑屏标志，仅在值变化时发出 showBlackScreenChanged 信号。
 // rea decompile_all
 // name: FUN_005f97a8
 // address: 0x5f97a8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdSendCancelReadAvailableServicesCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtSdSendCancelReadAvailableServicesCfm
 // address: 0x23b430

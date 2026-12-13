@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tplg_build_data、tplg_build_manifest_data 的调用。
 // rea decompile_all
 // name: FUN_001a8124
 // address: 0x1a8124

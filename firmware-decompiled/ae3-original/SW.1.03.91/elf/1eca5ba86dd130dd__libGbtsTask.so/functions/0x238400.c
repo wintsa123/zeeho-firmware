@@ -1,3 +1,4 @@
+// 功能：发送 Ckpd。
 // rea decompile_all
 // name: sendCkpd
 // address: 0x238400

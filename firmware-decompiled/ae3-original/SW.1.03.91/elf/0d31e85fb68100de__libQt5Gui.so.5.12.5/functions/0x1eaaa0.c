@@ -1,3 +1,4 @@
+// 功能：QRegion：比较两个值是否相等。
 // rea decompile_all
 // name: QRegion::operator==
 // address: 0x1eaaa0

@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameContext：初始化 ExtraConfig。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameContext::initExtraConfig
 // address: 0x1367d0

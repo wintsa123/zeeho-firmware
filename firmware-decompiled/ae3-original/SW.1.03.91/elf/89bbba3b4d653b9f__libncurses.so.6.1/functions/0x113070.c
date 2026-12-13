@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_doalloc，不传入参数。
 // rea decompile_all
 // name: _nc_doalloc
 // address: 0x113070

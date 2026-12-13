@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、memcpy 的调用。
 // rea decompile_all
 // name: new_menu_sp
 // address: 0x103ed0

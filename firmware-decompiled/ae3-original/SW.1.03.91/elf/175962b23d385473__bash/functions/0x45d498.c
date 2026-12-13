@@ -1,3 +1,4 @@
+// 功能：读取 locale_var。
 // rea decompile_all
 // name: get_locale_var
 // address: 0x45d498

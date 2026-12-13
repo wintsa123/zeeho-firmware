@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 convert_from_user、snd_ctl_elem_value_sizeof 的调用。
 // rea decompile_all
 // name: _snd_selem_update_volume
 // address: 0x10d2bc

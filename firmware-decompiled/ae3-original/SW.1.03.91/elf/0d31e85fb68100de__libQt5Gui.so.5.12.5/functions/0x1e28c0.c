@@ -1,3 +1,4 @@
+// 功能：构造 QTextObject 对象。
 // rea decompile_all
 // name: QTextObject::QTextObject
 // address: 0x1e28c0

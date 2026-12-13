@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSdMemoryConfigCfm 消息。
 // rea decompile_all
 // name: CsrBtSdMemoryConfigCfmSer
 // address: 0x4b1eec

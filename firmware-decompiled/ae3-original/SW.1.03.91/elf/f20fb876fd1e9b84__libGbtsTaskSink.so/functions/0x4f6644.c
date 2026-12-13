@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_send_dm_frame、rfc_send_server_connect_cfm 的调用。
 // rea decompile_all
 // name: rfc_af_server_disconnect
 // address: 0x4f6644

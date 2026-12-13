@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getExitTransDataMsg。
 // rea decompile_all
 // name: SIFDevice::getExitTransDataMsg
 // address: 0x228360

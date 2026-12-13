@@ -1,3 +1,4 @@
+// 功能：AudioEffectService：检查 Reply。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::checkReply
 // address: 0x1ca500

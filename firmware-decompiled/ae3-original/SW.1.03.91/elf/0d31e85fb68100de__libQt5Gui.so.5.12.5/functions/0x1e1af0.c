@@ -1,3 +1,4 @@
+// 功能：将调用转交给 columns。
 // rea decompile_all
 // name: QTextTable::columns
 // address: 0x1e1af0

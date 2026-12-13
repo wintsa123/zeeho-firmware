@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SettingTypeException::SettingTypeException、getLength 的调用。
 // rea decompile_all
 // name: libconfig::Setting::add
 // address: 0x10ea08

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::map 的调用。
 // rea decompile_all
 // name: FUN_00371708
 // address: 0x371708

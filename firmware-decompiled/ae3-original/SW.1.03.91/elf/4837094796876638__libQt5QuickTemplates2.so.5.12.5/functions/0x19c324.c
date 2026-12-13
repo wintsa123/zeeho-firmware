@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::property、QVariant::toInt 的调用。
 // rea decompile_all
 // name: QQuickContainerPrivate::_q_currentIndexChanged
 // address: 0x19c324

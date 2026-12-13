@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、capturedRef 的调用。
 // rea decompile_all
 // name: QRegularExpressionMatch::capturedRef
 // address: 0x228afc

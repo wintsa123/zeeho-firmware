@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：判断是否为 WindowBlocked。
 // rea decompile_all
 // name: QGuiApplicationPrivate::isWindowBlocked
 // address: 0x205994

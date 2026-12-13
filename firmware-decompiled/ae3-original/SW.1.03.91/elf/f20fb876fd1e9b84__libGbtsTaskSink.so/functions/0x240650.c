@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilSetPathRequestEx，不传入参数。
 // rea decompile_all
 // name: ObexUtilSetPathRequestEx
 // address: 0x240650

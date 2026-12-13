@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcm_fmode_open，不传入参数。
 // rea decompile_all
 // name: pcm_fmode_open
 // address: 0x136570

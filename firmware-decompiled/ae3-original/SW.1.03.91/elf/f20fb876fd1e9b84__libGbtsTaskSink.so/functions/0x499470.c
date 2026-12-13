@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcSetBackFolderCfm 消息。
 // rea decompile_all
 // name: CsrBtMapcSetBackFolderCfmSer
 // address: 0x499470

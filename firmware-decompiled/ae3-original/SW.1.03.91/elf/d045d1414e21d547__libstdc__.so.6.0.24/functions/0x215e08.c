@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002162b8、FUN_00208484。
 // rea decompile_all
 // name: std::wios::widen
 // address: 0x215e08

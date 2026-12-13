@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x5f8 处的字段。
 // rea decompile_all
 // name: gnutls_transport_get_int
 // address: 0x1326cc

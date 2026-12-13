@@ -1,3 +1,4 @@
+// 功能：将调用转交给 chooseConfig。
 // rea decompile_all
 // name: QEglFSDeviceIntegration::chooseConfig
 // address: 0x1258e0

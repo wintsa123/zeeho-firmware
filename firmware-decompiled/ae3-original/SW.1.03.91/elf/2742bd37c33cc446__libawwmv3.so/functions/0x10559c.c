@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vc1HwGetBits、Vc1DecPicLayerGetQuantizer 的调用。
 // rea decompile_all
 // name: Vc1DecPicLayerQuantizationParams
 // address: 0x10559c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_baudrate、_nc_flush_sp 的调用。
 // rea decompile_all
 // name: delay_output_sp
 // address: 0x12a61c

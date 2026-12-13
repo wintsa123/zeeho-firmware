@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_instr_backend_term 的调用。
 // rea decompile_all
 // name: kbase_device_term
 // address: 0x100548

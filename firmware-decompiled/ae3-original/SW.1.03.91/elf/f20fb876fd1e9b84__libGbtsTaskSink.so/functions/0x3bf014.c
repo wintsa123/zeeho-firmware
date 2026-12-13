@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendHfgCallListInd，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgAtClccExec
 // address: 0x3bf014

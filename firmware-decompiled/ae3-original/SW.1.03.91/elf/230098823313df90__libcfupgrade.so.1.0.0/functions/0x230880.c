@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wait。
 // rea decompile_all
 // name: std::__basic_future<void>::wait
 // address: 0x230880

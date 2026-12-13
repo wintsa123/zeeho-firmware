@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QInputDeviceManagerPrivate::setDeviceCount。
 // rea decompile_all
 // name: <EXTERNAL>::QInputDeviceManagerPrivate::setDeviceCount
 // address: 0x126180

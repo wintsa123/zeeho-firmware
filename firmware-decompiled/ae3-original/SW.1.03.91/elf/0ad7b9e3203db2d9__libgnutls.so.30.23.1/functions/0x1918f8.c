@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0019131c。
 // rea decompile_all
 // name: gnutls_x509_crt_get_extension_data2
 // address: 0x1918f8

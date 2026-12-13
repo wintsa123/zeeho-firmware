@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickShaderEffectSource::QQuickShaderEffectSource。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickShaderEffectSource::QQuickShaderEffectSource
 // address: 0x1058f0

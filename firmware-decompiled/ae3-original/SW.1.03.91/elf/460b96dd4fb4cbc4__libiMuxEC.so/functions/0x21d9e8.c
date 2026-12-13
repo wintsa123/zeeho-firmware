@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
 // rea decompile_all
 // name: CRYPTO_get_lock_name
 // address: 0x21d9e8

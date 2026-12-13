@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemViewAttached 的 remove 信号。
 // rea decompile_all
 // name: QQuickItemViewAttached::remove
 // address: 0x34f544

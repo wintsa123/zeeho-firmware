@@ -1,3 +1,4 @@
+// 功能：发送 a2dp_remote_sink_read_data。
 // rea decompile_all
 // name: send_a2dp_remote_sink_read_data
 // address: 0x12bf84

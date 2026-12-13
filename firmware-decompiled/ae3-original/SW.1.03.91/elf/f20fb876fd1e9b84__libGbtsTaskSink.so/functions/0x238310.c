@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FLOW_DataWrite，不传入参数。
 // rea decompile_all
 // name: FLOW_DataWrite
 // address: 0x238310

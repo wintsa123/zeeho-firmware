@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QWindow::exposeEvent
 // address: 0x20f74c

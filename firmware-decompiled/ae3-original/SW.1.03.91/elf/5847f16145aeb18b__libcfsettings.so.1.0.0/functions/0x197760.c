@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFSharedState<unsigned_int>>>::destroy<mmi::utils::CFSharedState<unsigned_int>>
 // address: 0x197760

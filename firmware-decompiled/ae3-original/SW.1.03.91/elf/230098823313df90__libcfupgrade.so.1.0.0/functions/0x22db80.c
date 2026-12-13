@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::default_delete<mmi::upgrade::UpgradeRpcRequestHandler>>
 // address: 0x22db80

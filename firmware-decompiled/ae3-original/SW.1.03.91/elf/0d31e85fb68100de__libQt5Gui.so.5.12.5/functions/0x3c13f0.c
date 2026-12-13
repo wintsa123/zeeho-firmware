@@ -1,3 +1,4 @@
+// 功能：QStandardItem：设置 AutoTristate。
 // rea decompile_all
 // name: QStandardItem::setAutoTristate
 // address: 0x3c13f0

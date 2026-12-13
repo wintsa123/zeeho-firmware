@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaType::typeName、QByteArray::fromRawData 的调用。
 // rea decompile_all
 // name: FUN_002cde14
 // address: 0x2cde14

@@ -1,3 +1,4 @@
+// 功能：调用 DashboardPage::tabNumChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006d4154
 // address: 0x6d4154

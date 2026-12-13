@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPaintedItem::updatePaintNode。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPaintedItem::updatePaintNode
 // address: 0x104650

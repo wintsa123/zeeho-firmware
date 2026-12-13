@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy<true>::__uninit_copy<__gnu_cxx::__normal_iterator<short_const*,std::vector<short,std::allocator<short>>>,short*>
 // address: 0x1e9860

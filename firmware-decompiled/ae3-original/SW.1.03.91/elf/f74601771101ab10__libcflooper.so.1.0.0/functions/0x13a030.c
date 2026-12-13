@@ -1,3 +1,4 @@
+// 功能：_Map_base：按下标访问元素。
 // rea decompile_all
 // name: std::__detail::_Map_base<unsigned_int,std::pair<unsigned_int_const,std::shared_ptr<mmi::utils::Message>>,std::allocator<std::pair<unsigned_int_const,std::shared_ptr<mmi::utils::Message>>>,std::__detail::_Select1st,std::equal_to<unsigned_int>,std::hash<unsigned_int>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>,true>::operator[]
 // address: 0x13a030

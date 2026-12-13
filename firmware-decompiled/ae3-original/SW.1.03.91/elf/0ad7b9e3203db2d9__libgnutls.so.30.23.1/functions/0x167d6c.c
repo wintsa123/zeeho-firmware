@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_pubkey_get_pk_algorithm
 // address: 0x167d6c

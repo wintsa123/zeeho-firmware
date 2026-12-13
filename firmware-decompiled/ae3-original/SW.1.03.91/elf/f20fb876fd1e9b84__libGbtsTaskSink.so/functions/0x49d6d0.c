@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtMapsConnectInd 消息。
 // rea decompile_all
 // name: CsrBtMapsConnectIndDes
 // address: 0x49d6d0

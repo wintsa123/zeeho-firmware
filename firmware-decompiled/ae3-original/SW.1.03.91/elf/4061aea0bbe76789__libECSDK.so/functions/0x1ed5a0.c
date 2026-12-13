@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 creat。
 // rea decompile_all
 // name: <EXTERNAL>::creat
 // address: 0x1ed5a0

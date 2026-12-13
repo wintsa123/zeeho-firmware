@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractItemModel::beginRemoveRows、QAbstractItemModel::endRemoveRows 的调用。
 // rea decompile_all
 // name: FUN_00107bc4
 // address: 0x107bc4

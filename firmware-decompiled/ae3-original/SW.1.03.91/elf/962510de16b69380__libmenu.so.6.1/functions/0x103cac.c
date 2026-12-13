@@ -1,3 +1,4 @@
+// 功能：设置 item_userptr。
 // rea decompile_all
 // name: set_item_userptr
 // address: 0x103cac

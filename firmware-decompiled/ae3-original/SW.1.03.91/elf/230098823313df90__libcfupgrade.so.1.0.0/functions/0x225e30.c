@@ -1,3 +1,4 @@
+// 功能：析构 BleUpgrade 对象。
 // rea decompile_all
 // name: mmi::upgrade::BleUpgrade::~BleUpgrade
 // address: 0x225e30

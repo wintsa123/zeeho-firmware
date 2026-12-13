@@ -1,3 +1,4 @@
+// 功能：设置 form_sub。
 // rea decompile_all
 // name: set_form_sub
 // address: 0x109010

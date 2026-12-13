@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtGattCheckSecurity 的调用。
 // rea decompile_all
 // name: CsrBtGattAttWriteCfmHandler
 // address: 0x57bb50

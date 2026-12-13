@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 ExifMake。
 // rea decompile_all
 // name: android::CallbackNotifier::setExifMake
 // address: 0x141ce4

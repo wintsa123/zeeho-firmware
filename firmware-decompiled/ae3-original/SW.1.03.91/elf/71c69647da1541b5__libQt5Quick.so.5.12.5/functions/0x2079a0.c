@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVector3D::normalized。
 // rea decompile_all
 // name: <EXTERNAL>::QVector3D::normalized
 // address: 0x2079a0

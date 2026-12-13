@@ -1,3 +1,4 @@
+// 功能：调用 SSL_write 并返回其结果。
 // rea decompile_all
 // name: SSL_write
 // address: 0x196540

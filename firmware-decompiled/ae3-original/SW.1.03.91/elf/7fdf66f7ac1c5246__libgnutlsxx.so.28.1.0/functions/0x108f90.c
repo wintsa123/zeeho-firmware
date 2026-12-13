@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_anon_set_server_params_function。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_anon_set_server_params_function
 // address: 0x108f90

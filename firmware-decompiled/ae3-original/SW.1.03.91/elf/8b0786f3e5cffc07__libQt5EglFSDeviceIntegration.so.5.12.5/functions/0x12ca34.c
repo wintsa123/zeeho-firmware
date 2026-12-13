@@ -1,3 +1,4 @@
+// 功能：QEglFSDeviceIntegration：创建 Window。
 // rea decompile_all
 // name: QEglFSDeviceIntegration::createWindow
 // address: 0x12ca34

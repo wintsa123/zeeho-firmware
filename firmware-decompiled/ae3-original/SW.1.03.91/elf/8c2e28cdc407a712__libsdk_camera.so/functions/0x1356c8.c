@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdk_log_tag_print 的调用。
 // rea decompile_all
 // name: CCameraConfig::dumpParameters
 // address: 0x1356c8

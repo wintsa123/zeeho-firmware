@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、rb_first 的调用。
 // rea decompile_all
 // name: kbase_js_pull
 // address: 0x10d1b0

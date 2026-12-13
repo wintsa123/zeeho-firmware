@@ -1,3 +1,4 @@
+// 功能：filebuf：执行赋值操作。
 // rea decompile_all
 // name: std::filebuf::operator=
 // address: 0x189bd0

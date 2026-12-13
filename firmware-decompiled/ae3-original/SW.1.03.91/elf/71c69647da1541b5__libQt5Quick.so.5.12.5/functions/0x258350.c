@@ -1,3 +1,4 @@
+// 功能：QQuickCurve：设置 Y。
 // rea decompile_all
 // name: QQuickCurve::setY
 // address: 0x258350

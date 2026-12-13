@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mirrorVertically。
 // rea decompile_all
 // name: QQuickFramebufferObject::mirrorVertically
 // address: 0x216130

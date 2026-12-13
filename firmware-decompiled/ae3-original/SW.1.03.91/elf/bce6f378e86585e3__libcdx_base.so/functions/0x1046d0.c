@@ -1,3 +1,4 @@
+// 功能：调用 __AwPoolCreate 并返回其结果。
 // rea decompile_all
 // name: __AwPoolCreate
 // address: 0x1046d0

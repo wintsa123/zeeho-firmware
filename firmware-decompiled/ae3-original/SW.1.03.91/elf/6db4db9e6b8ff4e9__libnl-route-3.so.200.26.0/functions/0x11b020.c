@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_cls_get_prio，不传入参数。
 // rea decompile_all
 // name: rtnl_cls_get_prio
 // address: 0x11b020

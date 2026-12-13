@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<int_const,mmi::utils::LooperRoster::HandlerInfo>::pair<int_const&,0ul>
 // address: 0x138ea0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 readline_internal_char，不传入参数。
 // rea decompile_all
 // name: readline_internal_char
 // address: 0x116230

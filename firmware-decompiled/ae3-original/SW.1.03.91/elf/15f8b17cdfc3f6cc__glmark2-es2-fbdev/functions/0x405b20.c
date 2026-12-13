@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glDrawElements。
 // rea decompile_all
 // name: <EXTERNAL>::glDrawElements
 // address: 0x405b20

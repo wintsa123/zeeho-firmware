@@ -1,3 +1,4 @@
+// 功能：读取 PortFormatType。
 // rea decompile_all
 // name: getPortFormatType
 // address: 0x10bcdc

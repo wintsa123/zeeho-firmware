@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QHashData::freeNode、bubbleDown 的调用。
 // rea decompile_all
 // name: QQuickParticleDataHeap::pop
 // address: 0x13b730

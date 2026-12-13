@@ -1,3 +1,4 @@
+// 功能：析构 QQmlValueType 对象。
 // rea decompile_all
 // name: QQmlValueType::~QQmlValueType
 // address: 0x2f5988

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 joinPreviousEditBlock。
 // rea decompile_all
 // name: QTextDocumentPrivate::joinPreviousEditBlock
 // address: 0x1e8540

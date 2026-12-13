@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SCT_LIST_free。
 // rea decompile_all
 // name: <EXTERNAL>::SCT_LIST_free
 // address: 0x11df20

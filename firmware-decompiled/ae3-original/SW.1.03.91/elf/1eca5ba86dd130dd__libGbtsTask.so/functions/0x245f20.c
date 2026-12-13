@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtAddToNowPlayingCfmBuild，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtAddToNowPlayingCfmBuild
 // address: 0x245f20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_check_caller、mprotect 的调用。
 // rea decompile_all
 // name: _dl_make_stack_executable
 // address: 0x110c48

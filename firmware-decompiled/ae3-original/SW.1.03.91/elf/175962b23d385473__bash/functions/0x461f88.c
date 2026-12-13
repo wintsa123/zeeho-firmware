@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hash_create 的调用。
 // rea decompile_all
 // name: progcomp_create
 // address: 0x461f88

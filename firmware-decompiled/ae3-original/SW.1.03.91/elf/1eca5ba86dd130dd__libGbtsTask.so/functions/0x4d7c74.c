@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_copy、tbdaddr_eq 的调用。
 // rea decompile_all
 // name: FUN_004d7c74
 // address: 0x4d7c74

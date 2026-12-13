@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gtlsChkPeerAuth，不传入参数。
 // rea decompile_all
 // name: gtlsChkPeerAuth
 // address: 0x1024a0

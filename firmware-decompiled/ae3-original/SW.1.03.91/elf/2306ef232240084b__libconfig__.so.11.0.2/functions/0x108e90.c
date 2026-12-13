@@ -1,3 +1,4 @@
+// 功能：调用 operator_cast_to_float 并返回其结果。
 // rea decompile_all
 // name: libconfig::Setting::operator.cast.to.float
 // address: 0x108e90

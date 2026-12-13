@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、asn1_der_decoding2 的调用。
 // rea decompile_all
 // name: gnutls_x509_crq_import
 // address: 0x18a930

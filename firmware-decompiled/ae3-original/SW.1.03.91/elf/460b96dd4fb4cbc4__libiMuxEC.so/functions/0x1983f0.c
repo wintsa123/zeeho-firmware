@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_cert_add1_chain_cert，不传入参数。
 // rea decompile_all
 // name: ssl_cert_add1_chain_cert
 // address: 0x1983f0

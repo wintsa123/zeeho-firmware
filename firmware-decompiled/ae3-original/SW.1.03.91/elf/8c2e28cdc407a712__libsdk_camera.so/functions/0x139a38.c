@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 android::VectorImpl::push 的调用。
 // rea decompile_all
 // name: android::Vector<android::Size>::push
 // address: 0x139a38

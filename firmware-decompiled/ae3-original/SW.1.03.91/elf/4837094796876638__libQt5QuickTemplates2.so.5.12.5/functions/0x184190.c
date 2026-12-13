@@ -1,3 +1,4 @@
+// 功能：QQuickCheckBox：设置 CheckState。
 // rea decompile_all
 // name: QQuickCheckBox::setCheckState
 // address: 0x184190

@@ -1,3 +1,4 @@
+// 功能：调用 CdcIniParserGetBoolean 并返回其结果。
 // rea decompile_all
 // name: CdcIniParserGetBoolean
 // address: 0x102350

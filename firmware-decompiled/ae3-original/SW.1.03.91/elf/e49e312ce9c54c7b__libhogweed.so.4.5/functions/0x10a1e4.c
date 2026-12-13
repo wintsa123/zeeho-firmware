@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_set_ui、__gmpz_init 的调用。
 // rea decompile_all
 // name: nettle_random_prime
 // address: 0x10a1e4

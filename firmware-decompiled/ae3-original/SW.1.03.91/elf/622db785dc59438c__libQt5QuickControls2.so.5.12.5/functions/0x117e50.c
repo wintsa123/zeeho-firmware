@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindow::contentItem。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::contentItem
 // address: 0x117e50

@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：通知 Internal。
 // rea decompile_all
 // name: QCoreApplication::notifyInternal
 // address: 0x2cbce4

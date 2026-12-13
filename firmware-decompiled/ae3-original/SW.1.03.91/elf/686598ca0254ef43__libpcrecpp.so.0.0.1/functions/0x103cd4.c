@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcre_compile、std::__cxx11::string::_M_dispose 的调用。
 // rea decompile_all
 // name: pcrecpp::RE::Compile
 // address: 0x103cd4

@@ -1,3 +1,4 @@
+// 功能：构造 QObjectPrivate 对象。
 // rea decompile_all
 // name: QObjectPrivate::QObjectPrivate
 // address: 0x18e220

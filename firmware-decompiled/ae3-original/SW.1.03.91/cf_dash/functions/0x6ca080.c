@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 rcwRearCollisionWarningChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::rcwRearCollisionWarningChanged
 // address: 0x6ca080

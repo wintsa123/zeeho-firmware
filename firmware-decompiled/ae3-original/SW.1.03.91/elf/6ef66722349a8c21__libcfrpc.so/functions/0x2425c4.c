@@ -1,3 +1,4 @@
+// 功能：将调用转交给 detail::endpoint::capacity，不传入参数。
 // rea decompile_all
 // name: asio::local::basic_endpoint<asio::local::stream_protocol>::capacity
 // address: 0x2425c4

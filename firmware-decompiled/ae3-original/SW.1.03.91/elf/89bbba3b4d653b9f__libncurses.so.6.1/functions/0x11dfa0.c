@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 scr_init_sp、delwin 的调用。
 // rea decompile_all
 // name: scr_set_sp
 // address: 0x11dfa0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractConcatenable::appendLatin1To、QString::resize 的调用。
 // rea decompile_all
 // name: FUN_0022f904
 // address: 0x22f904

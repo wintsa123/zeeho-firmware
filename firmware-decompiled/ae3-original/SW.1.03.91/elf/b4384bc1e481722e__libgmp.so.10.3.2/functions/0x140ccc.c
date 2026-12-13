@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: __gmpn_dcpi1_bdiv_q_n_itch
 // address: 0x140ccc

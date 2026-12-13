@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrCmnListGetFromIndex，不传入参数。
 // rea decompile_all
 // name: CsrCmnListGetFromIndex
 // address: 0x23ab70

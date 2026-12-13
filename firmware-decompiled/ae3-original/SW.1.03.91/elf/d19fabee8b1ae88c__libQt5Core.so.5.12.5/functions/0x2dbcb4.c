@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：移除 Enumerator。
 // rea decompile_all
 // name: QMetaObjectBuilder::removeEnumerator
 // address: 0x2dbcb4

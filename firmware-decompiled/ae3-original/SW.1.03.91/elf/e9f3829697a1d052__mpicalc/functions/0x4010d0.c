@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gcry_check_version。
 // rea decompile_all
 // name: <EXTERNAL>::gcry_check_version
 // address: 0x4010d0

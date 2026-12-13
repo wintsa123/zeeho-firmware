@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 BrushOrigin。
 // rea decompile_all
 // name: QPainter::setBrushOrigin
 // address: 0x335040

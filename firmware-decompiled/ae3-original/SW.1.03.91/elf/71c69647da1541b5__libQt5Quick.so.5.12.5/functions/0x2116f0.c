@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureVisible。
 // rea decompile_all
 // name: QQuickTextInput::ensureVisible
 // address: 0x2116f0

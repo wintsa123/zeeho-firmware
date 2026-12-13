@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NAN、QString::fromLatin1_helper 的调用。
 // rea decompile_all
 // name: FUN_00236948
 // address: 0x236948

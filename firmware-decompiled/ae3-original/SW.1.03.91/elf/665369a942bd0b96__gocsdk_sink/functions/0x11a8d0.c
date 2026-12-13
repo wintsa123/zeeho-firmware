@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfp_get_battchg。
 // rea decompile_all
 // name: <EXTERNAL>::hfp_get_battchg
 // address: 0x11a8d0

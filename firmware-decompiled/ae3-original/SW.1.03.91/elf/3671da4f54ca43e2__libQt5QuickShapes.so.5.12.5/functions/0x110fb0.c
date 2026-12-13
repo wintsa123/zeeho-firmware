@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLinearGradient::QLinearGradient。
 // rea decompile_all
 // name: <EXTERNAL>::QLinearGradient::QLinearGradient
 // address: 0x110fb0

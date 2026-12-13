@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_abort_internal，不传入参数。
 // rea decompile_all
 // name: rl_abort
 // address: 0x12c6c4

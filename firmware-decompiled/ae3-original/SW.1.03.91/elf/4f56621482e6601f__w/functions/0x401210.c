@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 tty_to_dev。
 // rea decompile_all
 // name: <EXTERNAL>::tty_to_dev
 // address: 0x401210

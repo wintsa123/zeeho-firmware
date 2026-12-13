@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_le_client_connect，不传入参数。
 // rea decompile_all
 // name: ap_send_le_client_connect
 // address: 0x243430

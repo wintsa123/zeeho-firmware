@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00435628。
 // rea decompile_all
 // name: merge_temporary_env
 // address: 0x43571c

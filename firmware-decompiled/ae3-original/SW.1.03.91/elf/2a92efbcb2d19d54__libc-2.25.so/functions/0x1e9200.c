@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __res_maybe_init、_dl_mcount_wrapper_check 的调用。
 // rea decompile_all
 // name: FUN_001e9200
 // address: 0x1e9200

@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 RenderHint。
 // rea decompile_all
 // name: QPainter::setRenderHint
 // address: 0x335e8c

@@ -1,3 +1,4 @@
+// 功能：设置 PeriodTimer。
 // rea decompile_all
 // name: setPeriodTimer
 // address: 0x10e710

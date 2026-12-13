@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractEventDispatcher::instance、QObject::thread 的调用。
 // rea decompile_all
 // name: QBasicTimer::start
 // address: 0x2c6de4

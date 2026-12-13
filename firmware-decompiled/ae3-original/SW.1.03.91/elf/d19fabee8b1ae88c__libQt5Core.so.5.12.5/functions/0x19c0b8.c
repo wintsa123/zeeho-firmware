@@ -1,3 +1,4 @@
+// 功能：QSysInfo：构建 CpuArchitecture。
 // rea decompile_all
 // name: QSysInfo::buildCpuArchitecture
 // address: 0x19c0b8

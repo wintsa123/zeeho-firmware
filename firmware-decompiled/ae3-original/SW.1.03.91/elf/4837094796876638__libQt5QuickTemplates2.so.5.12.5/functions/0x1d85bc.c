@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemChildAdded。
 // rea decompile_all
 // name: QQuickTumblerPrivate::itemChildAdded
 // address: 0x1d85bc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmon_start__，不传入参数。
 // rea decompile_all
 // name: FUN_004012c0
 // address: 0x4012c0

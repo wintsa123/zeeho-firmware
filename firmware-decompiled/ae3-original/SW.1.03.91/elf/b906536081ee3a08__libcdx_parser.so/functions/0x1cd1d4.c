@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 printf 的调用。
 // rea decompile_all
 // name: e843419@004a_0000031a_4c8
 // address: 0x1cd1d4

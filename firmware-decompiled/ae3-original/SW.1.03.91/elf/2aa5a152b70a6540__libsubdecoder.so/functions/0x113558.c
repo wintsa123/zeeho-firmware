@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getNext32Bits、ittxt_get_dispPos 的调用。
 // rea decompile_all
 // name: ittxt_get_disp_control_inf
 // address: 0x113558

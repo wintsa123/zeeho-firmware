@@ -1,3 +1,4 @@
+// 功能：构造 QQmlAbstractDelegateComponent 对象。
 // rea decompile_all
 // name: QQmlAbstractDelegateComponent::QQmlAbstractDelegateComponent
 // address: 0x35634c

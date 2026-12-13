@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 stbi_is_16_bit_from_file。
 // rea decompile_all
 // name: FUN_0015e440
 // address: 0x15e440

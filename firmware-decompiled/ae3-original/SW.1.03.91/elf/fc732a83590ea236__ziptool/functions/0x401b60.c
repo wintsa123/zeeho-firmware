@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_source_file_create。
 // rea decompile_all
 // name: <EXTERNAL>::zip_source_file_create
 // address: 0x401b60

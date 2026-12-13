@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_key_length、RC2_set_key 的调用。
 // rea decompile_all
 // name: FUN_002463d4
 // address: 0x2463d4

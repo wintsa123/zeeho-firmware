@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_val。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::_Temporary_value::_M_val
 // address: 0x1b2800

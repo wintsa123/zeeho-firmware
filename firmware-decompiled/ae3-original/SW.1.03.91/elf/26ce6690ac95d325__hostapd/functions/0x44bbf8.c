@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0044ae28。
 // rea decompile_all
 // name: FUN_0044bbf8
 // address: 0x44bbf8

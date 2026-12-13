@@ -1,3 +1,4 @@
+// 功能：析构 parse_error 对象。
 // rea decompile_all
 // name: nlohmann::detail::parse_error::~parse_error
 // address: 0x2e15f0

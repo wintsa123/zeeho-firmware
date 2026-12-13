@@ -1,3 +1,4 @@
+// 功能：QQmlDataBlob：判断是否为 CompleteOrError。
 // rea decompile_all
 // name: QQmlDataBlob::isCompleteOrError
 // address: 0x2e5778

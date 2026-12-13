@@ -1,3 +1,4 @@
+// 功能：调用 FindNextPTS 并返回其结果。
 // rea decompile_all
 // name: FindNextPTS
 // address: 0x10ef00

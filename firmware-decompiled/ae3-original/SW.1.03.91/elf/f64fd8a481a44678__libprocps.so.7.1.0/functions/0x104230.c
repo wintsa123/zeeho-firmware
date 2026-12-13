@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cpuinfo，不传入参数。
 // rea decompile_all
 // name: cpuinfo
 // address: 0x104230

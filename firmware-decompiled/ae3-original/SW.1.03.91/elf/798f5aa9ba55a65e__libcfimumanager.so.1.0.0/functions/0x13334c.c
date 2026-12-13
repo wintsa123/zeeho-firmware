@@ -1,3 +1,4 @@
+// 功能：IMURpcListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::imu::IMURpcListener::onNotify
 // address: 0x13334c

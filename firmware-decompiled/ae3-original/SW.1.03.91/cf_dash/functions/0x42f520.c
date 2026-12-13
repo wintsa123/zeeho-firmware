@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::__future_base::_Result_base::~_Result_base。
 // rea decompile_all
 // name: <EXTERNAL>::std::__future_base::_Result_base::~_Result_base
 // address: 0x42f520

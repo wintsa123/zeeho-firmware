@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FT_Get_PS_Font_Info。
 // rea decompile_all
 // name: <EXTERNAL>::FT_Get_PS_Font_Info
 // address: 0x107250

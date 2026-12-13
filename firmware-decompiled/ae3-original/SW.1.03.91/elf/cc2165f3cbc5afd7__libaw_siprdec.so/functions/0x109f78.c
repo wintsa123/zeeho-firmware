@@ -1,3 +1,4 @@
+// 功能：初始化 d_gain2。
 // rea decompile_all
 // name: init_d_gain2
 // address: 0x109f78

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvTimerDestroy。
 // rea decompile_all
 // name: AvTimerDestroy
 // address: 0x107da0

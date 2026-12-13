@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPaintedItem::itemChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPaintedItem::itemChange
 // address: 0x10f930

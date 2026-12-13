@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpAppCtGetAttributesReqSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpAppCtGetAttributesReqSend
 // address: 0x245eb0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getGlobalLoop。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getGlobalLoop
 // address: 0x1edb00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、EVP_CIPHER_CTX_free 的调用。
 // rea decompile_all
 // name: FUN_00146428
 // address: 0x146428

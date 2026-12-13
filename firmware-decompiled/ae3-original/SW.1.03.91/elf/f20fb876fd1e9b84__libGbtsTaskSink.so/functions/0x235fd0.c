@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScCancelUiS，不传入参数。
 // rea decompile_all
 // name: CsrBtScCancelUiS
 // address: 0x235fd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_send_register、driver_get_customer_id 的调用。
 // rea decompile_all
 // name: hardware_data
 // address: 0x1509c0

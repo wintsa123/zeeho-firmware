@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：关闭 Policy。
 // rea decompile_all
 // name: QQuickPopup::closePolicy
 // address: 0x187c00

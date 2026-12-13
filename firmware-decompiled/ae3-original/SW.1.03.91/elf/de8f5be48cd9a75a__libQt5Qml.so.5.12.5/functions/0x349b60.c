@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModel：判断是否为 DescendantOf。
 // rea decompile_all
 // name: QQmlDelegateModel::isDescendantOf
 // address: 0x349b60

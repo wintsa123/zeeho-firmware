@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：判断是否为 Resettable。
 // rea decompile_all
 // name: QMetaProperty::isResettable
 // address: 0x2d07e8

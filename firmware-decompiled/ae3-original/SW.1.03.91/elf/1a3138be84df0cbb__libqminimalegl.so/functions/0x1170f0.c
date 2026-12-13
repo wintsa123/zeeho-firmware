@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformBackingStore::toImage。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformBackingStore::toImage
 // address: 0x1170f0

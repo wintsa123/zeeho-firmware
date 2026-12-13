@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNS_Deregister_internal 的调用。
 // rea decompile_all
 // name: FUN_0029f8b0
 // address: 0x29f8b0

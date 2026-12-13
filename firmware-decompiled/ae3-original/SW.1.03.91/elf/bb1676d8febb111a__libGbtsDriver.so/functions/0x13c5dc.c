@@ -1,3 +1,4 @@
+// 功能：复制 file。
 // rea decompile_all
 // name: copy_file
 // address: 0x13c5dc

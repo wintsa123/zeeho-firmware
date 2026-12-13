@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::upgrade::ADDMHttp::sendHttpData。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::upgrade::ADDMHttp::sendHttpData
 // address: 0x22a190

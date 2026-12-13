@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uploadCarTheme。
 // rea decompile_all
 // name: CarbitECSDK::PXC::uploadCarTheme
 // address: 0x1eea60

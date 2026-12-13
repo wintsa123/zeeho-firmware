@@ -1,3 +1,4 @@
+// 功能：将调用转交给 topLevelWindows。
 // rea decompile_all
 // name: QGuiApplication::topLevelWindows
 // address: 0x1e2bc0

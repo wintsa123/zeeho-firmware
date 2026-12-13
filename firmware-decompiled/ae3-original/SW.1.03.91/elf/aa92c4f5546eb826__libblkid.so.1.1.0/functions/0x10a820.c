@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_probe_all，不传入参数。
 // rea decompile_all
 // name: blkid_probe_all
 // address: 0x10a820

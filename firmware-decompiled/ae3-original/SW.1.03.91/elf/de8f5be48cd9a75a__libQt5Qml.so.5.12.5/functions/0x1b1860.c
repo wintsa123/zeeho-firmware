@@ -1,3 +1,4 @@
+// 功能：将调用转交给 expression，不传入参数。
 // rea decompile_all
 // name: QQmlBoundSignalExpression::expression
 // address: 0x1b1860

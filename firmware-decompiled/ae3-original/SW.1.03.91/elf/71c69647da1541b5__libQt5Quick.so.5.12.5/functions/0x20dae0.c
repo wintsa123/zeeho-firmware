@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：更新 Cursor。
 // rea decompile_all
 // name: QQuickTextEdit::updateCursor
 // address: 0x20dae0

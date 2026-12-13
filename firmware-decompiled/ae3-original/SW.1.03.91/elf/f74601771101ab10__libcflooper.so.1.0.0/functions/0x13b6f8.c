@@ -1,3 +1,4 @@
+// 功能：Message：设置 Int64。
 // rea decompile_all
 // name: mmi::utils::Message::setInt64
 // address: 0x13b6f8

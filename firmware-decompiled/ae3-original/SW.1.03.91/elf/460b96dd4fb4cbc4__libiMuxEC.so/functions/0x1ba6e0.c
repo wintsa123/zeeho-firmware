@@ -1,3 +1,4 @@
+// 功能：析构 list 对象。
 // rea decompile_all
 // name: std::__cxx11::list<usb_device*,std::allocator<usb_device*>>::~list
 // address: 0x1ba6e0

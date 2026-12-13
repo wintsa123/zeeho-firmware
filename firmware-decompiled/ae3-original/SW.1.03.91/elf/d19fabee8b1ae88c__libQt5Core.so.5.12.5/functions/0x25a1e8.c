@@ -1,3 +1,4 @@
+// 功能：QFileDevice：判断是否为 Sequential。
 // rea decompile_all
 // name: QFileDevice::isSequential
 // address: 0x25a1e8

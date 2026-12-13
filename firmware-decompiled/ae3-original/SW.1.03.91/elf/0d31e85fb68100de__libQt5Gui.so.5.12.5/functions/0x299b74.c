@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDebugStateSaver::QDebugStateSaver、QTextFormat::type 的调用。
 // rea decompile_all
 // name: operator<<
 // address: 0x299b74

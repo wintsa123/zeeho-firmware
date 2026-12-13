@@ -1,3 +1,4 @@
+// 功能：UpgradeService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::onRpcRequest
 // address: 0x23aa7c

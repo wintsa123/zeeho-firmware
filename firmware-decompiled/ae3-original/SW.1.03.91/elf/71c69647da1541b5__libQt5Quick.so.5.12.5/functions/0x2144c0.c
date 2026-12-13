@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::setBaseUrl。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::setBaseUrl
 // address: 0x2144c0

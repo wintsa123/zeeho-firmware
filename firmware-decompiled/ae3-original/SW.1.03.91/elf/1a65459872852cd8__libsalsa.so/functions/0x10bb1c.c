@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _snd_mixer_elem_throw_event
 // address: 0x10bb1c

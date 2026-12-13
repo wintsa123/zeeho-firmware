@@ -1,3 +1,4 @@
+// 功能：Arg：解析 int_hex。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_int_hex
 // address: 0x10540c

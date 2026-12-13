@@ -1,3 +1,4 @@
+// 功能：调用 Avs2RequestOneFrameStream 并返回其结果。
 // rea decompile_all
 // name: Avs2RequestOneFrameStream
 // address: 0x1021e0

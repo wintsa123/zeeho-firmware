@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_stor_bulk_transfer_buf 的调用。
 // rea decompile_all
 // name: usb_stor_bulk_transfer_sg
 // address: 0x101d48

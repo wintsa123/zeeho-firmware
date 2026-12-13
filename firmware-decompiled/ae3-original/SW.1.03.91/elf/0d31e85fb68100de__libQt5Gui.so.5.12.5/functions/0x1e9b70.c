@@ -1,3 +1,4 @@
+// 功能：构造 QCloseEvent 对象。
 // rea decompile_all
 // name: QCloseEvent::QCloseEvent
 // address: 0x1e9b70

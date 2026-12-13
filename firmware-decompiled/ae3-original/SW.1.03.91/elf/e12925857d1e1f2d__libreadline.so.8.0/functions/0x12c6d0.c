@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_ding 的调用。
 // rea decompile_all
 // name: rl_tty_status
 // address: 0x12c6d0

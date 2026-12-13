@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BUF_strnlen，不传入参数。
 // rea decompile_all
 // name: BUF_strnlen
 // address: 0x18fa00

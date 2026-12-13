@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _dl_mcount_wrapper_check
 // address: 0x1feff8

@@ -1,3 +1,4 @@
+// 功能：QQuickMenuBarItem：设置 Highlighted。
 // rea decompile_all
 // name: QQuickMenuBarItem::setHighlighted
 // address: 0x186060

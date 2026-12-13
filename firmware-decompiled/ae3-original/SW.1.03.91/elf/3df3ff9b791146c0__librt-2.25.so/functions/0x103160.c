@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001028f8。
 // rea decompile_all
 // name: aio_write
 // address: 0x103160

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gattGetGattDb。
 // rea decompile_all
 // name: <EXTERNAL>::gattGetGattDb
 // address: 0x11b080

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、X509_time_adj 的调用。
 // rea decompile_all
 // name: X509_cmp_time
 // address: 0x25dd38

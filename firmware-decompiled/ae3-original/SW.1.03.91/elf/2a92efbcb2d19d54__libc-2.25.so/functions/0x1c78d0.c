@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c6f70。
 // rea decompile_all
 // name: tdestroy
 // address: 0x1c78d0

@@ -1,3 +1,4 @@
+// 功能：调用 VobCheckUseInfo 并返回其结果。
 // rea decompile_all
 // name: VobCheckUseInfo
 // address: 0x10efe0

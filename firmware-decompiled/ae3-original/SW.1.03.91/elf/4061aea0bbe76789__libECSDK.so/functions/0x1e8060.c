@@ -1,3 +1,4 @@
+// 功能：构造 DataSocket 对象。
 // rea decompile_all
 // name: CarbitECSDK::DataSocket::DataSocket
 // address: 0x1e8060

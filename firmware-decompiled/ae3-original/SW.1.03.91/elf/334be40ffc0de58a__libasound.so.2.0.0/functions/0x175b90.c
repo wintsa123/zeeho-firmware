@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_format_linear、snd_pcm_format_float 的调用。
 // rea decompile_all
 // name: FUN_00175b90
 // address: 0x175b90

@@ -1,3 +1,4 @@
+// 功能：QQuickSwipe：判断是否为 启用状态。
 // rea decompile_all
 // name: QQuickSwipe::isEnabled
 // address: 0x1ccc14

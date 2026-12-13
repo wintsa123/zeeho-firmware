@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：停止 Airplay。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::stopAirplay
 // address: 0x136980

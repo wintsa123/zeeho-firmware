@@ -1,3 +1,4 @@
+// 功能：发出 QQuickApplicationWindow 的 menuBarChanged 信号。
 // rea decompile_all
 // name: QQuickApplicationWindow::menuBarChanged
 // address: 0x190eec

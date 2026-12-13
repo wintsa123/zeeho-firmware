@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HevcCallocNormal、CdcMemRead 的调用。
 // rea decompile_all
 // name: HevcDecInitProcessSpecificData
 // address: 0x109f20

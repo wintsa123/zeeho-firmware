@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathElement 的 changed 信号。
 // rea decompile_all
 // name: QQuickPathElement::changed
 // address: 0x25797c

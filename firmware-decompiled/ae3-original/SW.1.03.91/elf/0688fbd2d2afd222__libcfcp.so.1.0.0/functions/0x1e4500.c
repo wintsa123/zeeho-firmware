@@ -1,3 +1,4 @@
+// 功能：析构 ICFRpcClientEventListener 对象。
 // rea decompile_all
 // name: mmi::utils::ICFRpcClientEventListener::~ICFRpcClientEventListener
 // address: 0x1e4500

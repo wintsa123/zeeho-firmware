@@ -1,3 +1,4 @@
+// 功能：将调用转交给 d_func。
 // rea decompile_all
 // name: QMetaMethodBuilder::d_func
 // address: 0x18cdb0

@@ -1,3 +1,4 @@
+// 功能：将 (_Optional_base<unsigned_int>)0x0 写入 this[4]。
 // rea decompile_all
 // name: std::_Optional_base<unsigned_int>::_M_destruct
 // address: 0x1b1498

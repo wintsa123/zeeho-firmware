@@ -1,3 +1,4 @@
+// 功能：QPaintEngine：绘制 Device。
 // rea decompile_all
 // name: QPaintEngine::paintDevice
 // address: 0x32352c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGuiApplication::topLevelWindows。
 // rea decompile_all
 // name: <EXTERNAL>::QGuiApplication::topLevelWindows
 // address: 0x116fc0

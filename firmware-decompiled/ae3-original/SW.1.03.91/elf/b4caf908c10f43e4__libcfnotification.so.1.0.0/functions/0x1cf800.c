@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::notification::NotificationPowerObserver>::destroy<mmi::notification::NotificationPowerObserver>
 // address: 0x1cf800

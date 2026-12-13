@@ -1,3 +1,4 @@
+// 功能：析构 QCborStreamWriter 对象。
 // rea decompile_all
 // name: QCborStreamWriter::~QCborStreamWriter
 // address: 0x305d6c

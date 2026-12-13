@@ -1,3 +1,4 @@
+// 功能：SystemConfig：读取 SalesArea。
 // rea decompile_all
 // name: mmi::system::SystemConfig::getSalesArea
 // address: 0x1b9a1c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PEM_read_bio_PrivateKey 的调用。
 // rea decompile_all
 // name: PEM_read_bio_RSAPrivateKey
 // address: 0x23ab58

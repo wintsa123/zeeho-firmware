@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sincos、QTransform 的调用。
 // rea decompile_all
 // name: QTransform::rotateRadians
 // address: 0x369dc8

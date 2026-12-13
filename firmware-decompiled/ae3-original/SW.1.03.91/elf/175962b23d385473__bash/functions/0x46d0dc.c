@@ -1,3 +1,4 @@
+// 功能：读取 tty_cleanup。
 // rea decompile_all
 // name: read_tty_cleanup
 // address: 0x46d0dc

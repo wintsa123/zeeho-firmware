@@ -1,3 +1,4 @@
+// 功能：将调用转交给 derefHandle。
 // rea decompile_all
 // name: QQmlType::derefHandle
 // address: 0x1b0b20

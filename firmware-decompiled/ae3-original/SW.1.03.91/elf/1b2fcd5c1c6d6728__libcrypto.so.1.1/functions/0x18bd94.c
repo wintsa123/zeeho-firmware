@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00182b5c。
 // rea decompile_all
 // name: ASN1_OCTET_STRING_free
 // address: 0x18bd94

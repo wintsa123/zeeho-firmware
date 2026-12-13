@@ -1,3 +1,4 @@
+// 功能：析构 QQuickAbstractAnimation 对象。
 // rea decompile_all
 // name: QQuickAbstractAnimation::~QQuickAbstractAnimation
 // address: 0x227690

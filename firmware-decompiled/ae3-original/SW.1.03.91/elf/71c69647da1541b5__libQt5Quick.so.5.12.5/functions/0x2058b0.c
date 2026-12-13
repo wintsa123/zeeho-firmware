@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QInputControl::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QInputControl::qt_metacall
 // address: 0x2058b0

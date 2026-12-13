@@ -1,3 +1,4 @@
+// 功能：调用 FUN_002247f0 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_set_type
 // address: 0x224c70

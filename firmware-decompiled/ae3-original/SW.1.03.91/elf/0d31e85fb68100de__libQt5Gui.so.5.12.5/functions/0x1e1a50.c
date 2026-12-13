@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear。
 // rea decompile_all
 // name: QOpenGLTextureGlyphCache::clear
 // address: 0x1e1a50

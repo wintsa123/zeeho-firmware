@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cstrAppendCStr、rsCStrDestruct 的调用。
 // rea decompile_all
 // name: rsCStrAppendStrf
 // address: 0x127160

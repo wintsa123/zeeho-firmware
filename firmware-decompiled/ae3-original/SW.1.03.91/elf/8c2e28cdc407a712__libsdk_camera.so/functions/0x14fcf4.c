@@ -1,3 +1,4 @@
+// 功能：AutEvent：设置 EventCb。
 // rea decompile_all
 // name: AutEvent::setEventCb
 // address: 0x14fcf4

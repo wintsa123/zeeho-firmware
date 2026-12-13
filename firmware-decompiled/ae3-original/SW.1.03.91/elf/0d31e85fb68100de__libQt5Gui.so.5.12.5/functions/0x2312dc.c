@@ -1,3 +1,4 @@
+// 功能：QPlatformOpenGLContext：解析 OpenGLVersion。
 // rea decompile_all
 // name: QPlatformOpenGLContext::parseOpenGLVersion
 // address: 0x2312dc

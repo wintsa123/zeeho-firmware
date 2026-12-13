@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ConfigureReconMvcolBufRegister。
 // rea decompile_all
 // name: H264ConfigureReconMvcolBufRegister
 // address: 0x1041a0

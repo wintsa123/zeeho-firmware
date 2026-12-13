@@ -1,3 +1,4 @@
+// 功能：QQuickWindowAttached：判断是否为 Active。
 // rea decompile_all
 // name: QQuickWindowAttached::isActive
 // address: 0x344eb4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SRP_check_known_gN_param，不传入参数。
 // rea decompile_all
 // name: SRP_check_known_gN_param
 // address: 0x195630

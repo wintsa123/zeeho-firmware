@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UI_new_method、UI_construct_prompt 的调用。
 // rea decompile_all
 // name: password_callback
 // address: 0x451fdc

@@ -1,3 +1,4 @@
+// 功能：处理 AvOpenCfm。
 // rea decompile_all
 // name: handleAvOpenCfm
 // address: 0x2db6dc

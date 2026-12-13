@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_new_line、nfnl_ct_test_proto 的调用。
 // rea decompile_all
 // name: FUN_0010aed0
 // address: 0x10aed0

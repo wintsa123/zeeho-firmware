@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_remove_interface 的调用。
 // rea decompile_all
 // name: atbm_change_interface
 // address: 0x15b138

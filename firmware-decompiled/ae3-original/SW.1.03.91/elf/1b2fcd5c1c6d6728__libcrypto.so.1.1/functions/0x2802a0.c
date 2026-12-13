@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_free。
 // rea decompile_all
 // name: X509_PUBKEY_free
 // address: 0x2802a0

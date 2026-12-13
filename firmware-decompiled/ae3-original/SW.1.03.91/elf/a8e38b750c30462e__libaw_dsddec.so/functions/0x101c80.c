@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 cos。
 // rea decompile_all
 // name: <EXTERNAL>::cos
 // address: 0x101c80

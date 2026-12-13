@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGGalloca_Init、mdct_backward 的调用。
 // rea decompile_all
 // name: FUN_00111324
 // address: 0x111324

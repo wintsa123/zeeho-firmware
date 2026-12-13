@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::string 的调用。
 // rea decompile_all
 // name: std::moneypunct<wchar_t,true>::grouping
 // address: 0x223880

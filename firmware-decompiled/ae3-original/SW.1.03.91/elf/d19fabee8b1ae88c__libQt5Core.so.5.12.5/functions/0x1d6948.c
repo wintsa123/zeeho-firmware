@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLocale::system、QLocale::toTime 的调用。
 // rea decompile_all
 // name: QTime::fromString
 // address: 0x1d6948

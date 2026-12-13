@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QTextureFileData::~QTextureFileData。
 // rea decompile_all
 // name: <EXTERNAL>::QTextureFileData::~QTextureFileData
 // address: 0x2079c0

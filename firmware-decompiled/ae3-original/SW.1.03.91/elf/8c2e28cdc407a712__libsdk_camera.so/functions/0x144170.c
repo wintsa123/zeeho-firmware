@@ -1,3 +1,4 @@
+// 功能：RecordCamera：读取 时长。
 // rea decompile_all
 // name: RecordCamera::getDuration
 // address: 0x144170

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureVisible。
 // rea decompile_all
 // name: QQuickTextInputPrivate::ensureVisible
 // address: 0x20c900

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Compiler::Codegen::generateFromModule。
 // rea decompile_all
 // name: FUN_001ee4b4
 // address: 0x1ee4b4

@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(undefined4 **)this 的值。
 // rea decompile_all
 // name: QEasingCurve::type
 // address: 0x1dae38

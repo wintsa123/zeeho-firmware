@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlist_create、strvec_len 的调用。
 // rea decompile_all
 // name: FUN_0045ff34
 // address: 0x45ff34

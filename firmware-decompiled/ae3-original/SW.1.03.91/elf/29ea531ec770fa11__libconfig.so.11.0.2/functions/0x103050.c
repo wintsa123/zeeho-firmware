@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strvec_release，不传入参数。
 // rea decompile_all
 // name: strvec_release
 // address: 0x103050

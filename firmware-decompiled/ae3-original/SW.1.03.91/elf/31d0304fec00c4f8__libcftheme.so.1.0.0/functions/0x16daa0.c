@@ -1,3 +1,4 @@
+// 功能：DownloadTask：判断是否为 StopRequested。
 // rea decompile_all
 // name: DownloadTask::isStopRequested
 // address: 0x16daa0

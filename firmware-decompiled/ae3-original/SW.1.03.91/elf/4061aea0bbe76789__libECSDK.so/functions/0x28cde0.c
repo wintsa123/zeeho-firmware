@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LogMsgWithLevel、SameDomainName 的调用。
 // rea decompile_all
 // name: LocalOnlyRecordAnswersQuestion
 // address: 0x28cde0

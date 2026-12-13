@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: ECVariant::Content<ECSDKFrameWork::ECDrivingStatus>::~Content
 // address: 0x1628e8

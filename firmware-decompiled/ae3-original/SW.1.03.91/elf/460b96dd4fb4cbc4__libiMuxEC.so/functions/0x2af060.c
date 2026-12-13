@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_DSAparams、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_002af060
 // address: 0x2af060

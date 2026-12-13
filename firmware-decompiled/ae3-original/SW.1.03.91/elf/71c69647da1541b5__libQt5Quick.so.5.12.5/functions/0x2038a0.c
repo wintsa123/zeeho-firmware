@@ -1,3 +1,4 @@
+// 功能：将调用转交给 timeToIncubate。
 // rea decompile_all
 // name: QSGRenderLoop::timeToIncubate
 // address: 0x2038a0

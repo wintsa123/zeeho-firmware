@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_vfscanf 的调用。
 // rea decompile_all
 // name: vsscanf
 // address: 0x162608

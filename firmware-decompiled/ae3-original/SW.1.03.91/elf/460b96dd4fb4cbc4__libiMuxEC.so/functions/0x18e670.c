@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_SIGNER_INFO_set 并返回其结果。
 // rea decompile_all
 // name: PKCS7_SIGNER_INFO_set
 // address: 0x18e670

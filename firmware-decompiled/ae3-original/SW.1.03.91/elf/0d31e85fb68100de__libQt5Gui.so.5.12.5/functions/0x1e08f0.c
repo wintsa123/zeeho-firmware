@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultStandardButtonText。
 // rea decompile_all
 // name: QPlatformTheme::defaultStandardButtonText
 // address: 0x1e08f0

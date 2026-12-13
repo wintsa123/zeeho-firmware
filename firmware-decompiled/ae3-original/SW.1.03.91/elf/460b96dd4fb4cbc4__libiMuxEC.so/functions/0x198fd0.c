@@ -1,3 +1,4 @@
+// 功能：调用 ECDH_OpenSSL 并返回其结果。
 // rea decompile_all
 // name: ECDH_OpenSSL
 // address: 0x198fd0

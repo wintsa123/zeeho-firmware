@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::CompiledData::CompilationUnit::exportedNames。
 // rea decompile_all
 // name: FUN_001d70b4
 // address: 0x1d70b4

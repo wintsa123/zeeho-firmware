@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGGeometry、QSGClipNode 的调用。
 // rea decompile_all
 // name: FUN_0032d1ac
 // address: 0x32d1ac

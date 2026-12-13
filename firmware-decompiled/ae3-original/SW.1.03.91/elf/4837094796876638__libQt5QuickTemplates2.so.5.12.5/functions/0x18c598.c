@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：处理按键按下事件。
 // rea decompile_all
 // name: QQuickAbstractButton::keyPressEvent
 // address: 0x18c598

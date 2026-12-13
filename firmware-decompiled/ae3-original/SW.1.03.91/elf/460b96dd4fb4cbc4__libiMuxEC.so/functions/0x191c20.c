@@ -1,3 +1,4 @@
+// 功能：调用 CMAC_CTX_copy 并返回其结果。
 // rea decompile_all
 // name: CMAC_CTX_copy
 // address: 0x191c20

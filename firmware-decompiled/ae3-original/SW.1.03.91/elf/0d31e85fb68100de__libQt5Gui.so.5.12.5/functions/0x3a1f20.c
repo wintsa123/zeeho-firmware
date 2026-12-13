@@ -1,3 +1,4 @@
+// 功能：QOpenGLShaderProgram：设置 AttributeValue。
 // rea decompile_all
 // name: QOpenGLShaderProgram::setAttributeValue
 // address: 0x3a1f20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QBuffer::~QBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::QBuffer::~QBuffer
 // address: 0x102b00

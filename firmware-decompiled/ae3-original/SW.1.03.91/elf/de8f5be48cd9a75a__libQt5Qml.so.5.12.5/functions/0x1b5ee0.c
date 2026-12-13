@@ -1,3 +1,4 @@
+// 功能：构造 QQmlData 对象。
 // rea decompile_all
 // name: QQmlData::QQmlData
 // address: 0x1b5ee0

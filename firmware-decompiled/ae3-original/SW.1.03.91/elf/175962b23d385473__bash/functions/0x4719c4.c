@@ -1,3 +1,4 @@
+// 功能：初始化 bashopts。
 // rea decompile_all
 // name: initialize_bashopts
 // address: 0x4719c4

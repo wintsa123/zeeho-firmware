@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtSdUtilUuid32Check
 // address: 0x3e6414

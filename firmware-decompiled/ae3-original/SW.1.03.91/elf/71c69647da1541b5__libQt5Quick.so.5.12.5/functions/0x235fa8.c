@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickStateAction::QQuickStateAction、QQmlProperty::isValid 的调用。
 // rea decompile_all
 // name: QQuickPropertyChanges::actions
 // address: 0x235fa8

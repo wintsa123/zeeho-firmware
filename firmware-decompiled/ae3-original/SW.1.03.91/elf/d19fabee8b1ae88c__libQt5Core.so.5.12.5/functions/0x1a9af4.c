@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QThreadStorageData::get。
 // rea decompile_all
 // name: FUN_001a9af4
 // address: 0x1a9af4

@@ -1,3 +1,4 @@
+// 功能：QIcon：设置 IsMask。
 // rea decompile_all
 // name: QIcon::setIsMask
 // address: 0x258cc4

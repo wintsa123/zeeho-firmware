@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ground_panel 的调用。
 // rea decompile_all
 // name: panel_above
 // address: 0x100dc4
