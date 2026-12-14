@@ -1,4 +1,4 @@
-// 功能：功能未能确认；位于过程链接表，负责转发调用。
+// 功能：经 GOT 槽 0x34a070 转发到 Aws::S3::Model::GetBucketNotificationConfigurationResult::GetBucketNotificationConfigurationResult，本件的实现位于 0x1e560e，实际绑定由动态链接器决定。
 // 名称：GetBucketNotificationConfigurationResult
 // 地址：0x1bb438
 // 组件：libaws-cpp-sdk-s3.so

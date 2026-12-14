@@ -9,7 +9,7 @@
     "external": 101,
     "entries": 435,
     "functions": 334,
-    "unconfirmed": 62,
+    "unconfirmed": 61,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -41,9 +41,10 @@
       "mode": "ARM",
       "qualified_name": "__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::~_Save_errno",
       "relative_path": "functions/0x15e5c.c",
-      "sha256": "38bd68d1a4ef7c14771eae555c285fda5af28539b9e6b6b2f87c16b84a853304",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54835487495dcfc216de2d58a92157f736d487f724bdcc640002281b060458ee",
+      "status": "written",
+      "analysis_evidence": "0x15e5c 起的两条 ADD 和 LDR PC 计算出 0x32010，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1685e，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x32010 _ZZN9__gnu_cxx6__stoaIlicJiEEET0_PFT_PKT1_PPS3_DpT2_EPKcS5_PjS9_EN11_Save_errnoD1Ev"
     },
     {
       "address": "0x15e68",

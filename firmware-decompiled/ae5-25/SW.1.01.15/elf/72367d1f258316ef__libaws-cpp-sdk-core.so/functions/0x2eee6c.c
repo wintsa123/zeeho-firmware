@@ -1,4 +1,4 @@
-// 功能：功能未能确认；位于过程链接表，负责转发调用。
+// 功能：经 GOT 槽 0x664b88 转发到 动态符号表指定的目标，本件的实现位于 0x3cab4e，实际绑定由动态链接器决定。
 // 名称：(*const*std::__addressof<bool(*const)(std::__cxx11::string_const&,std::__cxx11::string_const&,std::__cxx11::string)>(bool(*const&)(std::__cxx11::string_const&,std::__cxx11::string_const&,std::__cxx11::string)))
 // 地址：0x2eee6c
 // 组件：libaws-cpp-sdk-core.so

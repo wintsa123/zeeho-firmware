@@ -9,7 +9,7 @@
     "external": 248,
     "entries": 21338,
     "functions": 21090,
-    "unconfirmed": 4080,
+    "unconfirmed": 3989,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -161,9 +161,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketNotificationConfigurationResult::GetBucketNotificationConfigurationResult",
       "relative_path": "functions/0x1af3a8.c",
-      "sha256": "1037b3afc85b492344ee317691e2f0651f3cbfb3a7e05820917151e12c138abe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee182dce702916848abba975e89bf8f03aada74af043902ae8cde6dc086c7b7a",
+      "status": "written",
+      "analysis_evidence": "0x1af3a8 起的两条 ADD 和 LDR PC 计算出 0x346040，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e55cc，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x346040 _ZN3Aws2S35Model40GetBucketNotificationConfigurationResultC1Ev"
     },
     {
       "address": "0x1af3b4",
@@ -2250,9 +2251,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::PutBucketIntelligentTieringConfigurationRequest::~PutBucketIntelligentTieringConfigurationRequest",
       "relative_path": "functions/0x1afd74.c",
-      "sha256": "8d5d6d952cfc4aab104c323571402c26c9bef6390e80069e38688fc40385af68",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "479ef993cb15633cf0832d6083aa3ea578865637581611fb166cac8fbb58c744",
+      "status": "written",
+      "analysis_evidence": "0x1afd74 起的两条 ADD 和 LDR PC 计算出 0x346384，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x309eb4，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x346384 _ZN3Aws2S35Model47PutBucketIntelligentTieringConfigurationRequestD1Ev"
     },
     {
       "address": "0x1afd80",
@@ -2889,9 +2891,10 @@
       "mode": "ARM",
       "qualified_name": "std::call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*&&,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*&&,bool*&&)::{lambda()#2}::operator()",
       "relative_path": "functions/0x1b0074.c",
-      "sha256": "5212d2f26ec5447e5c8cb00c6df5c187070431accd7c9c175c1d172f31352434",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13dc9e03caf801bdd266a59993d853f122fb6b0a4e65441b9734f43ebed0fd90",
+      "status": "written",
+      "analysis_evidence": "0x1b0074 起的两条 ADD 和 LDR PC 计算出 0x346484，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2bb9c8，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x346484 _ZZSt9call_onceIMNSt13__future_base13_State_baseV2EFvPSt8functionIFSt10unique_ptrINS0_12_Result_baseENS4_8_DeleterEEvEEPbEJPS1_S9_SA_EEvRSt9once_flagOT_DpOT0_ENKUlvE0_clEv"
     },
     {
       "address": "0x1b0080",
@@ -3160,9 +3163,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::AnalyticsS3ExportFileFormatMapper::GetNameForAnalyticsS3ExportFileFormat[abi:cxx11]",
       "relative_path": "functions/0x1b01b8.c",
-      "sha256": "9c1ce4415bea6a98e3c96898c065df193667f3a302c891e50283e6fe6651906f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "967564456f37b7afead1283da38ea102e304d37df951a12940fcbafbd497b681",
+      "status": "written",
+      "analysis_evidence": "0x1b01b8 起的两条 ADD 和 LDR PC 计算出 0x3464f0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1cca10，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3464f0 _ZN3Aws2S35Model33AnalyticsS3ExportFileFormatMapper37GetNameForAnalyticsS3ExportFileFormatB5cxx11ENS1_27AnalyticsS3ExportFileFormatE"
     },
     {
       "address": "0x1b01c4",
@@ -3841,9 +3845,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult",
       "relative_path": "functions/0x1b04e8.c",
-      "sha256": "2d332d43043c3ef60452b751e411fe4396b683b20ecaaf2057a242199ee5cd9b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84ed999d601e947a4c83d7f8fac64dab00313d6743f6bce23581b64e4036cad4",
+      "status": "written",
+      "analysis_evidence": "0x1b04e8 起的两条 ADD 和 LDR PC 计算出 0x346600，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1f9abc，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x346600 _ZN3Aws2S35Model39ListBucketInventoryConfigurationsResultC1ERKNS_22AmazonWebServiceResultINS_5Utils3Xml11XmlDocumentEEE"
     },
     {
       "address": "0x1b04f4",
@@ -4002,9 +4007,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketNotificationConfigurationRequest::~GetBucketNotificationConfigurationRequest",
       "relative_path": "functions/0x1b05a8.c",
-      "sha256": "56a79b5a341275ff70defd627cddbd4f3b557fab30d73c53ad4f228f54c7160f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5f8561160d1df47ab43d0dceaf62f139b471af55cfb885e2c6bd45ad5bb30324",
+      "status": "written",
+      "analysis_evidence": "0x1b05a8 起的两条 ADD 和 LDR PC 计算出 0x346640，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30b174，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x346640 _ZN3Aws2S35Model41GetBucketNotificationConfigurationRequestD1Ev"
     },
     {
       "address": "0x1b05b4",
@@ -4282,9 +4288,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketAnalyticsConfigurationResult::~GetBucketAnalyticsConfigurationResult",
       "relative_path": "functions/0x1b06f8.c",
-      "sha256": "439d7c76225ff7c0f94d911f40a3f064f985a44016e7db4cc8269a251a8a5d55",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f615d8a8011659d246a9ee8479b6d545b262efa64c324c401fec0963624a415b",
+      "status": "written",
+      "analysis_evidence": "0x1b06f8 起的两条 ADD 和 LDR PC 计算出 0x3466b0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2b850e，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3466b0 _ZN3Aws2S35Model37GetBucketAnalyticsConfigurationResultD1Ev"
     },
     {
       "address": "0x1b0704",
@@ -5682,9 +5689,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::GetBucketIntelligentTieringConfigurationResult",
       "relative_path": "functions/0x1b0d88.c",
-      "sha256": "4d11f511a0d6f5cd29c121150812a04a2b1515bad42f1a1b0c2fb787af0c7b52",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "794e1dcb8b993100478aeb0abfe5b61f2b90674f5f8b084783e2b0bd895cc2ff",
+      "status": "written",
+      "analysis_evidence": "0x1b0d88 起的两条 ADD 和 LDR PC 计算出 0x3468e0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2c6660，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3468e0 _ZN3Aws2S35Model46GetBucketIntelligentTieringConfigurationResultC1EOS2_"
     },
     {
       "address": "0x1b0d94",
@@ -5713,9 +5721,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketAccelerateConfigurationResult::GetBucketAccelerateConfigurationResult",
       "relative_path": "functions/0x1b0dac.c",
-      "sha256": "027e8b2ed65bad20d563669abb1674cd7cc722694234ba2a060cefbccfb079a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8cfa4c454246ca7f33eb26f9f2db582fb83ef96966f0d3e9e5959dbd93a538eb",
+      "status": "written",
+      "analysis_evidence": "0x1b0dac 起的两条 ADD 和 LDR PC 计算出 0x3468ec，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e1d28，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3468ec _ZN3Aws2S35Model38GetBucketAccelerateConfigurationResultC1Ev"
     },
     {
       "address": "0x1b0db8",
@@ -9830,9 +9839,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::~ListBucketAnalyticsConfigurationsResult",
       "relative_path": "functions/0x1b20fc.c",
-      "sha256": "5eede9a3250d67b3e0d0c0324f9432fb26e9ea84b417af42e3460327ab34a0bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7039bc6481555b6c510beb7da8bb2dc749ff0f0107f7b5c61f9bb479cdf9dc84",
+      "status": "written",
+      "analysis_evidence": "0x1b20fc 起的两条 ADD 和 LDR PC 计算出 0x346f5c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2b95ce，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x346f5c _ZN3Aws2S35Model39ListBucketAnalyticsConfigurationsResultD1Ev"
     },
     {
       "address": "0x1b2108",
@@ -10751,9 +10761,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::GetBucketIntelligentTieringConfigurationResult",
       "relative_path": "functions/0x1b254c.c",
-      "sha256": "b47b39401212aeca4888502eb0bbc318a5d0a574d08f4ec815e37d572e2f07ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "72b46f7256e75726f3241c260a475f25871353fb177031f31c511df76c069125",
+      "status": "written",
+      "analysis_evidence": "0x1b254c 起的两条 ADD 和 LDR PC 计算出 0x3470cc，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e37cc，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3470cc _ZN3Aws2S35Model46GetBucketIntelligentTieringConfigurationResultC1Ev"
     },
     {
       "address": "0x1b2558",
@@ -11682,9 +11693,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::PutBucketLifecycleConfigurationRequest::~PutBucketLifecycleConfigurationRequest",
       "relative_path": "functions/0x1b29a8.c",
-      "sha256": "e8ef514bc97b0df8313c1ae3e20872f5190b3ac066ab9b5b1a313f85b2bbd0a2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5612b15e647729675353caff79b0bff22170af680a2bb4fdb62872d48483639f",
+      "status": "written",
+      "analysis_evidence": "0x1b29a8 起的两条 ADD 和 LDR PC 计算出 0x347240，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x309db0，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x347240 _ZN3Aws2S35Model38PutBucketLifecycleConfigurationRequestD1Ev"
     },
     {
       "address": "0x1b29b4",
@@ -12582,9 +12594,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketAccelerateConfigurationRequest::~GetBucketAccelerateConfigurationRequest",
       "relative_path": "functions/0x1b2de0.c",
-      "sha256": "5634d2ef29d3099c35f68055c1cbaacaedf3d32cee834f365b2113820e3e1efe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c54d28806be263d848313a9f031973ff069ae80fb9e505fcbbf07703f87455d",
+      "status": "written",
+      "analysis_evidence": "0x1b2de0 起的两条 ADD 和 LDR PC 计算出 0x3473a8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30b668，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3473a8 _ZN3Aws2S35Model39GetBucketAccelerateConfigurationRequestD1Ev"
     },
     {
       "address": "0x1b2dec",
@@ -12783,9 +12796,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketMetricsConfigurationsRequest::~ListBucketMetricsConfigurationsRequest",
       "relative_path": "functions/0x1b2ed0.c",
-      "sha256": "5c35a0906910c702236fa41b9b6960eb5290df486e62ea7f9041583232e75adf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e187212b4ce74a949371cbe76c099f2a0518e377e733810e6d7097affd27a40",
+      "status": "written",
+      "analysis_evidence": "0x1b2ed0 起的两条 ADD 和 LDR PC 计算出 0x3473f8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30a5a0，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3473f8 _ZN3Aws2S35Model38ListBucketMetricsConfigurationsRequestD1Ev"
     },
     {
       "address": "0x1b2edc",
@@ -13813,9 +13827,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ExistingObjectReplicationStatusMapper::GetNameForExistingObjectReplicationStatus[abi:cxx11]",
       "relative_path": "functions/0x1b33a4.c",
-      "sha256": "dd1a4823ad9ee0124e1e2902fb4bd4a749c573c79dd5644c8992bde7337625bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b82aebc132f19de9c3e74a6ad10c2003f2ca37bb8a21aeca9fab56283d511b7f",
+      "status": "written",
+      "analysis_evidence": "0x1b33a4 起的两条 ADD 和 LDR PC 计算出 0x347594，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e113c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x347594 _ZN3Aws2S35Model37ExistingObjectReplicationStatusMapper41GetNameForExistingObjectReplicationStatusB5cxx11ENS1_31ExistingObjectReplicationStatusE"
     },
     {
       "address": "0x1b33b0",
@@ -16533,9 +16548,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::ListBucketAnalyticsConfigurationsResult",
       "relative_path": "functions/0x1b4064.c",
-      "sha256": "f079208b1c783bfa5c084a743c7455780511d3e4caf243c5ce5decd5bee676e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca1097ee8f962021d65ccf66a5abb4cda42bd428bc35ac7af1d24b9ccf9e27ae",
+      "status": "written",
+      "analysis_evidence": "0x1b4064 起的两条 ADD 和 LDR PC 计算出 0x3479d4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1f8c14，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3479d4 _ZN3Aws2S35Model39ListBucketAnalyticsConfigurationsResultC1ERKNS_22AmazonWebServiceResultINS_5Utils3Xml11XmlDocumentEEE"
     },
     {
       "address": "0x1b4070",
@@ -16644,9 +16660,10 @@
       "mode": "ARM",
       "qualified_name": "std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::_Hashtable(std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>const&)::{lambda(std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>const*)#1}::operator()",
       "relative_path": "functions/0x1b40e8.c",
-      "sha256": "231b9546de342687ee56ec61bb3ca0f819d944cc5125a1558c05c5cdd058d371",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ebdf2e8f091159796868db3f8d7e24f7a185d8cb0a2aa6b229cac0467905147",
+      "status": "written",
+      "analysis_evidence": "0x1b40e8 起的两条 ADD 和 LDR PC 计算出 0x347a00，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2dccb8，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x347a00 _ZZNSt10_HashtableINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_S5_ESaIS8_ENSt8__detail10_Select1stESt8equal_toIS5_ESt4hashIS5_ENSA_18_Mod_range_hashingENSA_20_Default_ranged_hashENSA_20_Prime_rehash_policyENSA_17_Hashtable_traitsILb1ELb0ELb1EEEEC4ERKSL_ENKUlPKNSA_10_Hash_nodeIS8_Lb1EEEE_clESR_"
     },
     {
       "address": "0x1b40f4",
@@ -18635,9 +18652,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketMetricsConfigurationsResult::ListBucketMetricsConfigurationsResult",
       "relative_path": "functions/0x1b4a3c.c",
-      "sha256": "13fd0c5ded4a0778568af45ca4b608a84cbddf42faa07e5079ffcf437cd70d5d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f3b45ecbcfb2ecf488a9f78ff767e59515f10f6d2a982f016dc771a4adcb84a6",
+      "status": "written",
+      "analysis_evidence": "0x1b4a3c 起的两条 ADD 和 LDR PC 计算出 0x347d1c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1fa238，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x347d1c _ZN3Aws2S35Model37ListBucketMetricsConfigurationsResultC1ERKNS_22AmazonWebServiceResultINS_5Utils3Xml11XmlDocumentEEE"
     },
     {
       "address": "0x1b4a48",
@@ -18896,9 +18914,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::DeleteMarkerReplicationStatusMapper::GetDeleteMarkerReplicationStatusForName",
       "relative_path": "functions/0x1b4b74.c",
-      "sha256": "9565d4d9f4d728fc5cc88adcf9ad82c9c0889894bb020c3c9222c30496ce6f26",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f9657d839f1f0f9e75a60247fda8de89fe7eab031dffdf6f7563edc744a48dca",
+      "status": "written",
+      "analysis_evidence": "0x1b4b74 起的两条 ADD 和 LDR PC 计算出 0x347d84，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1dd0cc，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x347d84 _ZN3Aws2S35Model35DeleteMarkerReplicationStatusMapper39GetDeleteMarkerReplicationStatusForNameERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE"
     },
     {
       "address": "0x1b4b80",
@@ -23094,9 +23113,10 @@
       "mode": "ARM",
       "qualified_name": "std::call_once(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function*,bool*),std::__future_base::_State_baseV2*&&,std::function*&&,bool*&&)::{lambda()#2}::operator.cast.to.function.pointer",
       "relative_path": "functions/0x1b5f24.c",
-      "sha256": "095f34c4f66da2b161a5c0aa10cf2eb2f2d7708922fcb7164959088a8a51cafb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5bf8a4cc67d48a3f6c0621c89cd724e153f27321e6212a3c8c0ee4b3b00014c3",
+      "status": "written",
+      "analysis_evidence": "0x1b5f24 起的两条 ADD 和 LDR PC 计算出 0x348414，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2bb9fc，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x348414 _ZZSt9call_onceIMNSt13__future_base13_State_baseV2EFvPSt8functionIFSt10unique_ptrINS0_12_Result_baseENS4_8_DeleterEEvEEPbEJPS1_S9_SA_EEvRSt9once_flagOT_DpOT0_ENKUlvE0_cvPFvvEEv"
     },
     {
       "address": "0x1b5f30",
@@ -23764,9 +23784,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::PutBucketMetricsConfigurationRequest::~PutBucketMetricsConfigurationRequest",
       "relative_path": "functions/0x1b6254.c",
-      "sha256": "d0984f3fbc3c91af15436a4d34a19fc34c81184f171317c05c988020059bcd73",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47f6a29c2becb3ba421a1d21fa6b08110c36e2cf220c6f37950884423231d54e",
+      "status": "written",
+      "analysis_evidence": "0x1b6254 起的两条 ADD 和 LDR PC 计算出 0x348524，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x309c9c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x348524 _ZN3Aws2S35Model36PutBucketMetricsConfigurationRequestD1Ev"
     },
     {
       "address": "0x1b6260",
@@ -24075,9 +24096,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketAccelerateConfigurationResult::GetBucketAccelerateConfigurationResult",
       "relative_path": "functions/0x1b63c8.c",
-      "sha256": "b9e0a6665eb4986499113c0bd125fd7e72671266509a343194e32cab737d51f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "35ed3d941aa31a55d48a81e8efe35b574a46990bb00cb1f73b3295633c82c451",
+      "status": "written",
+      "analysis_evidence": "0x1b63c8 起的两条 ADD 和 LDR PC 计算出 0x3485a0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2c4fc2，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3485a0 _ZN3Aws2S35Model38GetBucketAccelerateConfigurationResultC1EOS2_"
     },
     {
       "address": "0x1b63d4",
@@ -24166,9 +24188,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketMetricsConfigurationsResult::ListBucketMetricsConfigurationsResult",
       "relative_path": "functions/0x1b6434.c",
-      "sha256": "68b7cf3b806c89820f36c845ef0eefbddfd14a0cedef46c3b4f193447409bb22",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9da3bda334553ec3e58acef53e9307052d9879d47006031cbcd61580e8012b02",
+      "status": "written",
+      "analysis_evidence": "0x1b6434 起的两条 ADD 和 LDR PC 计算出 0x3485c4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2cd86e，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3485c4 _ZN3Aws2S35Model37ListBucketMetricsConfigurationsResultC1EOS2_"
     },
     {
       "address": "0x1b6440",
@@ -28190,9 +28213,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::PutBucketNotificationConfigurationRequest::~PutBucketNotificationConfigurationRequest",
       "relative_path": "functions/0x1b7718.c",
-      "sha256": "585205b3a2b23e00f0340cb1f9b72141e2a405c650e4098d9ff66441c0a48ec9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8685ad8eb1d097b34e11b886e578e4fa1538bf131dbc666d74541365703dd4dc",
+      "status": "written",
+      "analysis_evidence": "0x1b7718 起的两条 ADD 和 LDR PC 计算出 0x348c10，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x309c20，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x348c10 _ZN3Aws2S35Model41PutBucketNotificationConfigurationRequestD1Ev"
     },
     {
       "address": "0x1b7724",
@@ -28341,9 +28365,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::StorageClassAnalysisSchemaVersionMapper::GetNameForStorageClassAnalysisSchemaVersion[abi:cxx11]",
       "relative_path": "functions/0x1b77cc.c",
-      "sha256": "a5e86122ea99144c615b8602954dc626f02d471d84126837b5f0a9eb8b323d5f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9828b45c79da0c32836e5edcd8ebac084c47462bdd8e8e54bc3d8aec2a71671",
+      "status": "written",
+      "analysis_evidence": "0x1b77cc 起的两条 ADD 和 LDR PC 计算出 0x348c4c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2219d0，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x348c4c _ZN3Aws2S35Model39StorageClassAnalysisSchemaVersionMapper43GetNameForStorageClassAnalysisSchemaVersionB5cxx11ENS1_33StorageClassAnalysisSchemaVersionE"
     },
     {
       "address": "0x1b77d8",
@@ -29301,9 +29326,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketIntelligentTieringConfigurationRequest::~GetBucketIntelligentTieringConfigurationRequest",
       "relative_path": "functions/0x1b7c4c.c",
-      "sha256": "4c698476ffc3cb97bb95ba1900b75c5fd137b7eaf2c13bc0a884d4442905f2af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "85fd1f7e57609074d5d2cbf82da23221fbfa9c2a9be4f4c4f8d93f1b587900f3",
+      "status": "written",
+      "analysis_evidence": "0x1b7c4c 起的两条 ADD 和 LDR PC 计算出 0x348dcc，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30b42c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x348dcc _ZN3Aws2S35Model47GetBucketIntelligentTieringConfigurationRequestD1Ev"
     },
     {
       "address": "0x1b7c58",
@@ -29891,9 +29917,10 @@
       "block": ".plt",
       "mode": "ARM",
       "relative_path": "functions/0x1b7f10.c",
-      "sha256": "468a31fd7799601332a184d901696d2732dff1bfc1c527f7c81b8152db1c02b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33234e2557ef1833a58e5eb65ee3d12dd376d3c9d13ab8174de2de87aa138967",
+      "status": "written",
+      "analysis_evidence": "0x1b7f10 起的两条 ADD 和 LDR PC 计算出 0x348eb8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2d6d86，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x348eb8 _ZSt7forwardIMN3Aws2S337DefaultAsyncS3ExpressIdentityProviderEFvNSt6chrono8durationIxSt5ratioILx60ELx1EEEEEEOT_RNSt16remove_referenceISA_E4typeE"
     },
     {
       "address": "0x1b7f1c",
@@ -30252,9 +30279,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult",
       "relative_path": "functions/0x1b80c0.c",
-      "sha256": "662907209ab81a774fd74559ab9b53fc717b6fcfd83a2130caa8c6bc8e033357",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d0cfecd8709ed070b15051862920c44f7e63e959f1f068d98fc353f8f9db6698",
+      "status": "written",
+      "analysis_evidence": "0x1b80c0 起的两条 ADD 和 LDR PC 计算出 0x348f48，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e3d3c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x348f48 _ZN3Aws2S35Model37GetBucketInventoryConfigurationResultC1ERKNS_22AmazonWebServiceResultINS_5Utils3Xml11XmlDocumentEEE"
     },
     {
       "address": "0x1b80cc",
@@ -31143,9 +31171,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::S3ClientConfiguration::identityProviderSupplier::{lambda(Aws::S3::S3Client_const&)#1}::operator()",
       "relative_path": "functions/0x1b84ec.c",
-      "sha256": "8bbcce68c42a39c0dabbc40650d9bdc4a14a4e89bdda24655243599babd6e479",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8a4fbc07ddf34613e8cfb7cef7721922228d3524503239591f582f92b6adc58c",
+      "status": "written",
+      "analysis_evidence": "0x1b84ec 起的两条 ADD 和 LDR PC 计算出 0x3490ac，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2b0060，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3490ac _ZNK3Aws2S321S3ClientConfiguration24identityProviderSupplierMUlRKNS0_8S3ClientEE_clES4_"
     },
     {
       "address": "0x1b84f8",
@@ -32084,9 +32113,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::DeleteBucketAnalyticsConfigurationRequest::~DeleteBucketAnalyticsConfigurationRequest",
       "relative_path": "functions/0x1b8954.c",
-      "sha256": "a5ab78fb99921945156a439d5dbafe44a895f6c68e876e50f4755304e44ea00f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "852457dc979ba0e92e870ea9b3fdbc8f5362e20fb35342db5c37c36e3a1c6dba",
+      "status": "written",
+      "analysis_evidence": "0x1b8954 起的两条 ADD 和 LDR PC 计算出 0x349224，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30be38，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x349224 _ZN3Aws2S35Model41DeleteBucketAnalyticsConfigurationRequestD1Ev"
     },
     {
       "address": "0x1b8960",
@@ -33805,9 +33835,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ExistingObjectReplicationStatusMapper::GetExistingObjectReplicationStatusForName",
       "relative_path": "functions/0x1b9164.c",
-      "sha256": "6abe37af13767d4e7c93dd206abc7afdebb609d373626f5e96a0d918c817183e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b67d3a153dcfcfb45afef0db364777d6c3b7e165fd162a0fd3dc6f9a8f0df39a",
+      "status": "written",
+      "analysis_evidence": "0x1b9164 起的两条 ADD 和 LDR PC 计算出 0x3494d4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e10d8，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3494d4 _ZN3Aws2S35Model37ExistingObjectReplicationStatusMapper41GetExistingObjectReplicationStatusForNameERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE"
     },
     {
       "address": "0x1b9170",
@@ -33966,9 +33997,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult",
       "relative_path": "functions/0x1b9224.c",
-      "sha256": "e3242eb112c323aefc6b305730564df41b8aed79b32176ec4641ed6ca9bd5faa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15ae0a98b463eef7b4729b9aa6efa6448f2f90465691cd6f6896dfb82b46ed11",
+      "status": "written",
+      "analysis_evidence": "0x1b9224 起的两条 ADD 和 LDR PC 计算出 0x349514，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2c6c32，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x349514 _ZN3Aws2S35Model37GetBucketInventoryConfigurationResultC1EOS2_"
     },
     {
       "address": "0x1b9230",
@@ -34717,9 +34749,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketAnalyticsConfigurationResult::GetBucketAnalyticsConfigurationResult",
       "relative_path": "functions/0x1b95a8.c",
-      "sha256": "b99fc98b2182708aec14ce996eb77eb321100fe5021fba4ee7f97c25030276c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "505451d3dc073beaf1e9e15bf68e293647ce26da62a33d59acc1c87c2538e282",
+      "status": "written",
+      "analysis_evidence": "0x1b95a8 起的两条 ADD 和 LDR PC 计算出 0x349640，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2c59f2，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x349640 _ZN3Aws2S35Model37GetBucketAnalyticsConfigurationResultC1EOS2_"
     },
     {
       "address": "0x1b95b4",
@@ -36146,9 +36179,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::DeleteBucketInventoryConfigurationRequest::~DeleteBucketInventoryConfigurationRequest",
       "relative_path": "functions/0x1b9c5c.c",
-      "sha256": "4cc4be686bd4dfd3b0c3e51145b92e04108dbc5d67f1124cd51fca3baf3ff6cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a1f0d2f1d95409634eef290e847adff1b4e0e1d2ec3684d35abbf6837214934",
+      "status": "written",
+      "analysis_evidence": "0x1b9c5c 起的两条 ADD 和 LDR PC 计算出 0x34987c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30bc6c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34987c _ZN3Aws2S35Model41DeleteBucketInventoryConfigurationRequestD1Ev"
     },
     {
       "address": "0x1b9c68",
@@ -36446,9 +36480,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketIntelligentTieringConfigurationsResult::ListBucketIntelligentTieringConfigurationsResult",
       "relative_path": "functions/0x1b9dc4.c",
-      "sha256": "0b2162bdb4245fc4c1545c5148f37c47b6a0db8cf56900a77de805d9ed1d29f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "24374c10970d8e8dd07076e9f977cc4665a45b021344ec7d74a2cb0bdd425570",
+      "status": "written",
+      "analysis_evidence": "0x1b9dc4 起的两条 ADD 和 LDR PC 计算出 0x3498f4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1f92b4，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3498f4 _ZN3Aws2S35Model48ListBucketIntelligentTieringConfigurationsResultC1Ev"
     },
     {
       "address": "0x1b9dd0",
@@ -37427,9 +37462,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketInventoryConfigurationResult::~GetBucketInventoryConfigurationResult",
       "relative_path": "functions/0x1ba25c.c",
-      "sha256": "213e6f2a20e72f0137ff84340d767a50cb68876877867555f64316cfcd39cdc7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "029c762b6256784670266dbf54ef52b6b18615f48ad3c2ba39d6d18d26708663",
+      "status": "written",
+      "analysis_evidence": "0x1ba25c 起的两条 ADD 和 LDR PC 计算出 0x349a7c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2b869a，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x349a7c _ZN3Aws2S35Model37GetBucketInventoryConfigurationResultD1Ev"
     },
     {
       "address": "0x1ba268",
@@ -37468,9 +37504,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::IntelligentTieringAccessTierMapper::GetNameForIntelligentTieringAccessTier[abi:cxx11]",
       "relative_path": "functions/0x1ba28c.c",
-      "sha256": "92524c5977a0e2885c62b7d0bf38d37123dd1c89e50670bf0f4493cb1f9ba9d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "421dc20238f2d45788833c1e41067bd4fdfd9ccdc4b80ecac2250f98ccafecd2",
+      "status": "written",
+      "analysis_evidence": "0x1ba28c 起的两条 ADD 和 LDR PC 计算出 0x349a8c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1f31f4，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x349a8c _ZN3Aws2S35Model34IntelligentTieringAccessTierMapper38GetNameForIntelligentTieringAccessTierB5cxx11ENS1_28IntelligentTieringAccessTierE"
     },
     {
       "address": "0x1ba298",
@@ -38279,9 +38316,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketLifecycleConfigurationResult::GetBucketLifecycleConfigurationResult",
       "relative_path": "functions/0x1ba658.c",
-      "sha256": "ac3c5fe9b6e10ddbdb8bf61c8fd0d8cc0cbbbf85f96943f18ddea8747344d59c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47a84d87a999bf1800e3b4b04d70040d6a45d03297ffd1023b259b99bc4a2df4",
+      "status": "written",
+      "analysis_evidence": "0x1ba658 起的两条 ADD 和 LDR PC 计算出 0x349bd0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2c6fea，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x349bd0 _ZN3Aws2S35Model37GetBucketLifecycleConfigurationResultC1EOS2_"
     },
     {
       "address": "0x1ba664",
@@ -38430,9 +38468,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ObjectVersionStorageClassMapper::GetNameForObjectVersionStorageClass[abi:cxx11]",
       "relative_path": "functions/0x1ba70c.c",
-      "sha256": "e5c3d36ca29777ed16d98c3386c53bb7204e2503a2e7cdaf7668d38047c18349",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b25678c20827d4355f2970cb10f7f89600dd3ad3170100f00c8c50942a599cb",
+      "status": "written",
+      "analysis_evidence": "0x1ba70c 起的两条 ADD 和 LDR PC 计算出 0x349c0c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x207a50，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x349c0c _ZN3Aws2S35Model31ObjectVersionStorageClassMapper35GetNameForObjectVersionStorageClassB5cxx11ENS1_25ObjectVersionStorageClassE"
     },
     {
       "address": "0x1ba718",
@@ -39410,9 +39449,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::~GetBucketIntelligentTieringConfigurationResult",
       "relative_path": "functions/0x1baba4.c",
-      "sha256": "4c4ae9c199347fe5246b038a18ab28aab05224f1a18673c8c2e7611a76398978",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b24c2859f18d8cb842b6d281193dd0b18a1eb10dc150bcb31a8410e3eec34ddb",
+      "status": "written",
+      "analysis_evidence": "0x1baba4 起的两条 ADD 和 LDR PC 计算出 0x349d94，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2b8638，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x349d94 _ZN3Aws2S35Model46GetBucketIntelligentTieringConfigurationResultD1Ev"
     },
     {
       "address": "0x1babb0",
@@ -39421,9 +39461,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketInventoryConfigurationsResult::~ListBucketInventoryConfigurationsResult",
       "relative_path": "functions/0x1babb0.c",
-      "sha256": "639593b2a3f2adb30148a74d8ebc9fcf240aba22cbc98ad963ca7bff76e698c0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e353d6e217d15b51a4c031c4cb05c81667854b1a18d32d0f440b532a34771b8a",
+      "status": "written",
+      "analysis_evidence": "0x1babb0 起的两条 ADD 和 LDR PC 计算出 0x349d98，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2b96be，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x349d98 _ZN3Aws2S35Model39ListBucketInventoryConfigurationsResultD1Ev"
     },
     {
       "address": "0x1babbc",
@@ -40052,9 +40093,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::PutBucketAnalyticsConfigurationRequest::~PutBucketAnalyticsConfigurationRequest",
       "relative_path": "functions/0x1baea4.c",
-      "sha256": "23fbbd6138fb6b99c048d9010f867449b07c2a78b7232d9be1f2f6609a283995",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53fa9c1dc00aec417922a6ff6f12095b9aaeed3090cdbcd2a4781a530f685fc2",
+      "status": "written",
+      "analysis_evidence": "0x1baea4 起的两条 ADD 和 LDR PC 计算出 0x349e94，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30a038，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x349e94 _ZN3Aws2S35Model38PutBucketAnalyticsConfigurationRequestD1Ev"
     },
     {
       "address": "0x1baeb0",
@@ -40563,9 +40605,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::IntelligentTieringAccessTierMapper::GetIntelligentTieringAccessTierForName",
       "relative_path": "functions/0x1bb108.c",
-      "sha256": "cd65076a0b1862cd4fccfaae1b584f67647d3156afdec01c7dc9a94f32f9b649",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "477a5945a1b3b73a87c387a80f3e59efc3f8eff8c6e5ddb6261ac15079e95fff",
+      "status": "written",
+      "analysis_evidence": "0x1bb108 起的两条 ADD 和 LDR PC 计算出 0x349f60，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1f3190，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x349f60 _ZN3Aws2S35Model34IntelligentTieringAccessTierMapper38GetIntelligentTieringAccessTierForNameERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE"
     },
     {
       "address": "0x1bb114",
@@ -41244,9 +41287,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketNotificationConfigurationResult::GetBucketNotificationConfigurationResult",
       "relative_path": "functions/0x1bb438.c",
-      "sha256": "595b450587330153da5b43c0ed3b9e10556ca52ef29adc6281a871f3f40a5420",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b033f7d9865f91af98b551b04d06a34e3e334039a2d5c6d5890507d8b163f3cc",
+      "status": "written",
+      "analysis_evidence": "0x1bb438 起的两条 ADD 和 LDR PC 计算出 0x34a070，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e560e，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34a070 _ZN3Aws2S35Model40GetBucketNotificationConfigurationResultC1ERKNS_22AmazonWebServiceResultINS_5Utils3Xml11XmlDocumentEEE"
     },
     {
       "address": "0x1bb444",
@@ -43004,9 +43048,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketLifecycleConfigurationResult::~GetBucketLifecycleConfigurationResult",
       "relative_path": "functions/0x1bbc78.c",
-      "sha256": "6a9f4627533b335848df068b78c67307649a3df399b7b4a4a74e7a43c29e99c8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "59f0639bc74ccfb5d54375afcd622aa0ff89e077d12da9a42324adf9532f97d1",
+      "status": "written",
+      "analysis_evidence": "0x1bbc78 起的两条 ADD 和 LDR PC 计算出 0x34a330，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2b86fe，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34a330 _ZN3Aws2S35Model37GetBucketLifecycleConfigurationResultD1Ev"
     },
     {
       "address": "0x1bbc84",
@@ -43734,9 +43779,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::PutBucketInventoryConfigurationRequest::~PutBucketInventoryConfigurationRequest",
       "relative_path": "functions/0x1bbfe4.c",
-      "sha256": "e7df928ccbb152edb461116f9753cf4e2d715bfdf683da5463377c13d0d497f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "20e0b4822ac044f1139e682e38f3a42ac392963f11cac30cfad6166d8417fb3a",
+      "status": "written",
+      "analysis_evidence": "0x1bbfe4 起的两条 ADD 和 LDR PC 计算出 0x34a454，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x309e2c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34a454 _ZN3Aws2S35Model38PutBucketInventoryConfigurationRequestD1Ev"
     },
     {
       "address": "0x1bbff0",
@@ -44544,9 +44590,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::ListBucketAnalyticsConfigurationsResult",
       "relative_path": "functions/0x1bc3b0.c",
-      "sha256": "fb923e7bc0912ee0e4b8d923e3f63c5e5aa42a77043cb98021c8f4017c9d0f18",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a56926e1fda4a283aa1a74da9402c0ad3241fb1ad88746b7b13ce325c5dcedd2",
+      "status": "written",
+      "analysis_evidence": "0x1bc3b0 起的两条 ADD 和 LDR PC 计算出 0x34a598，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1f8bd4，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34a598 _ZN3Aws2S35Model39ListBucketAnalyticsConfigurationsResultC1Ev"
     },
     {
       "address": "0x1bc3bc",
@@ -44875,9 +44922,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketAnalyticsConfigurationResult::GetBucketAnalyticsConfigurationResult",
       "relative_path": "functions/0x1bc53c.c",
-      "sha256": "640b8934d68165636c2f3b2e0cba1e9a5b6ea1f00c2a25e242fb2848a96fd4f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fdfef7d22550bfc56eee4e8abdc24fce60c817437d7ddce11146d23c6f42fd8a",
+      "status": "written",
+      "analysis_evidence": "0x1bc53c 起的两条 ADD 和 LDR PC 计算出 0x34a61c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e299e，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34a61c _ZN3Aws2S35Model37GetBucketAnalyticsConfigurationResultC1ERKNS_22AmazonWebServiceResultINS_5Utils3Xml11XmlDocumentEEE"
     },
     {
       "address": "0x1bc548",
@@ -45116,9 +45164,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketAnalyticsConfigurationsRequest::~ListBucketAnalyticsConfigurationsRequest",
       "relative_path": "functions/0x1bc65c.c",
-      "sha256": "e44834fb30e4d70f64b12806e435d62afa3821ba877588afe8d5f1a477eb3358",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7493cd38fd93f3c802d1f50ee98766da359f41f416d0f56fe7e50df9025ec562",
+      "status": "written",
+      "analysis_evidence": "0x1bc65c 起的两条 ADD 和 LDR PC 计算出 0x34a67c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30a708，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34a67c _ZN3Aws2S35Model40ListBucketAnalyticsConfigurationsRequestD1Ev"
     },
     {
       "address": "0x1bc668",
@@ -45516,9 +45565,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketIntelligentTieringConfigurationsResult::ListBucketIntelligentTieringConfigurationsResult",
       "relative_path": "functions/0x1bc83c.c",
-      "sha256": "26ec270562d7fac14563b8373363819db4a4d56a477f867d037eb68be04fd335",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99b9cc74e372e3b8fbbb35edcdb8b4435551668e67067af7dfe7ecfd3045a93d",
+      "status": "written",
+      "analysis_evidence": "0x1bc83c 起的两条 ADD 和 LDR PC 计算出 0x34a71c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1f92f4，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34a71c _ZN3Aws2S35Model48ListBucketIntelligentTieringConfigurationsResultC1ERKNS_22AmazonWebServiceResultINS_5Utils3Xml11XmlDocumentEEE"
     },
     {
       "address": "0x1bc848",
@@ -46207,9 +46257,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::ListBucketAnalyticsConfigurationsResult",
       "relative_path": "functions/0x1bcb78.c",
-      "sha256": "0345d0e07e3615b46156d1accad04eedc73fdb77aa7e6c5c39bc26da28ffaddb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "998f9231b41c822146f89fdae7d2d302ee762faddf54b0fd2bb6135da4abb275",
+      "status": "written",
+      "analysis_evidence": "0x1bcb78 起的两条 ADD 和 LDR PC 计算出 0x34a830，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2cccc2，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34a830 _ZN3Aws2S35Model39ListBucketAnalyticsConfigurationsResultC1EOS2_"
     },
     {
       "address": "0x1bcb84",
@@ -47268,9 +47319,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketNotificationConfigurationResult::GetBucketNotificationConfigurationResult",
       "relative_path": "functions/0x1bd070.c",
-      "sha256": "92c6b543e1989d64bba014bc01ec9c2489c35ff550a171d12f0e067f4c4f3d94",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e27b82bb50a240a7fdba2a063522b97caea8433e17417d52f71f30482e8256da",
+      "status": "written",
+      "analysis_evidence": "0x1bd070 起的两条 ADD 和 LDR PC 计算出 0x34a9d8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2c805e，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34a9d8 _ZN3Aws2S35Model40GetBucketNotificationConfigurationResultC1EOS2_"
     },
     {
       "address": "0x1bd07c",
@@ -47889,9 +47941,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketNotificationConfigurationResult::~GetBucketNotificationConfigurationResult",
       "relative_path": "functions/0x1bd358.c",
-      "sha256": "c6eaf8c314385b8f6103deb3c76e34294aa6880625d99ca5d93925eedcc166ec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ffbe1d6a3a08119311ab4109d303efcdcd56cd521bc80bb655aa0d651e79aeb2",
+      "status": "written",
+      "analysis_evidence": "0x1bd358 起的两条 ADD 和 LDR PC 计算出 0x34aad0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2b887e，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34aad0 _ZN3Aws2S35Model40GetBucketNotificationConfigurationResultD1Ev"
     },
     {
       "address": "0x1bd364",
@@ -48290,9 +48343,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketAccelerateConfigurationResult::~GetBucketAccelerateConfigurationResult",
       "relative_path": "functions/0x1bd538.c",
-      "sha256": "e7e6892111694a9c550620d672fe6db9ffb7362031eb3f44b33555f6c8eafab0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1fe4653983bab73ac4ad83d3ee9d8733fa9d82e79c44c28c28f820e5b6457b93",
+      "status": "written",
+      "analysis_evidence": "0x1bd538 起的两条 ADD 和 LDR PC 计算出 0x34ab70，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2b8448，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34ab70 _ZN3Aws2S35Model38GetBucketAccelerateConfigurationResultD1Ev"
     },
     {
       "address": "0x1bd544",
@@ -49671,9 +49725,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ReplicaModificationsStatusMapper::GetNameForReplicaModificationsStatus[abi:cxx11]",
       "relative_path": "functions/0x1bdbb0.c",
-      "sha256": "3ce563d407db9d032cd1b3ef4dc5dbf34a1ac5383734a4194d665a67ab9b726f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f48a44ae2eaee0d24118336208de3f1e3d2facb29d6844d6b1fa7dd61597bdac",
+      "status": "written",
+      "analysis_evidence": "0x1bdbb0 起的两条 ADD 和 LDR PC 计算出 0x34ad98，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x217e48，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34ad98 _ZN3Aws2S35Model32ReplicaModificationsStatusMapper36GetNameForReplicaModificationsStatusB5cxx11ENS1_26ReplicaModificationsStatusE"
     },
     {
       "address": "0x1bdbbc",
@@ -50372,9 +50427,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::PutBucketAccelerateConfigurationRequest::~PutBucketAccelerateConfigurationRequest",
       "relative_path": "functions/0x1bdef8.c",
-      "sha256": "dfb4ace7030d1c0018b866b278b2b339b8db3793194c637a05aff57028726fa1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5344a36b7abb1eb8ff7fad682a25aba01583765f9aca33c5c18c1689cb88dc92",
+      "status": "written",
+      "analysis_evidence": "0x1bdef8 起的两条 ADD 和 LDR PC 计算出 0x34aeb0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30a184，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34aeb0 _ZN3Aws2S35Model39PutBucketAccelerateConfigurationRequestD1Ev"
     },
     {
       "address": "0x1bdf04",
@@ -50963,9 +51019,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketLifecycleConfigurationResult::GetBucketLifecycleConfigurationResult",
       "relative_path": "functions/0x1be1bc.c",
-      "sha256": "596fa7d32ff18dd8679117f2938ebe702d5b1b17a42d4aa5cb7e8d79745d71b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1ae9f1272ec6bfddefb641a3e0f86334c3e272b1b1109d2fcf3cf9cc0f25fe3",
+      "status": "written",
+      "analysis_evidence": "0x1be1bc 起的两条 ADD 和 LDR PC 计算出 0x34af9c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e41e0，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34af9c _ZN3Aws2S35Model37GetBucketLifecycleConfigurationResultC1ERKNS_22AmazonWebServiceResultINS_5Utils3Xml11XmlDocumentEEE"
     },
     {
       "address": "0x1be1c8",
@@ -53514,9 +53571,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketAnalyticsConfigurationRequest::~GetBucketAnalyticsConfigurationRequest",
       "relative_path": "functions/0x1bedb0.c",
-      "sha256": "129b6586417631321ecb97308238ff47ca88a7a818409f0fd226026b3e537442",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e5e93700934459c8d97bcdc69122b3b7aceb36c57ee2e11a6b10951145fa97b2",
+      "status": "written",
+      "analysis_evidence": "0x1bedb0 起的两条 ADD 和 LDR PC 计算出 0x34b398，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30b57c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34b398 _ZN3Aws2S35Model38GetBucketAnalyticsConfigurationRequestD1Ev"
     },
     {
       "address": "0x1bedbc",
@@ -54575,9 +54633,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::DeleteBucketOwnershipControlsRequest::~DeleteBucketOwnershipControlsRequest",
       "relative_path": "functions/0x1bf2a8.c",
-      "sha256": "e988d602e4a76f223297b5d4fad174060e9f3243f892692bc41930ed03847069",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "043b261ec623e500c3f5e282554e820bb9cdfb7cb3b45fd8774ba96826c7cbe3",
+      "status": "written",
+      "analysis_evidence": "0x1bf2a8 起的两条 ADD 和 LDR PC 计算出 0x34b540，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30bb10，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34b540 _ZN3Aws2S35Model36DeleteBucketOwnershipControlsRequestD1Ev"
     },
     {
       "address": "0x1bf2b4",
@@ -55145,9 +55204,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketInventoryConfigurationsRequest::~ListBucketInventoryConfigurationsRequest",
       "relative_path": "functions/0x1bf554.c",
-      "sha256": "b589a709dd1b5f052f39c5686f00e96d48d34f631ddd9d7d03e224b1812a8139",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "065083210f9f1b5f9a2d05be88a95c2f3a88f57d9016d47ca61cfb07343fe16c",
+      "status": "written",
+      "analysis_evidence": "0x1bf554 起的两条 ADD 和 LDR PC 计算出 0x34b624，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30a61c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34b624 _ZN3Aws2S35Model40ListBucketInventoryConfigurationsRequestD1Ev"
     },
     {
       "address": "0x1bf560",
@@ -55556,9 +55616,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketLifecycleConfigurationResult::GetBucketLifecycleConfigurationResult",
       "relative_path": "functions/0x1bf740.c",
-      "sha256": "d356a84b83ba16a9c0928df1d91fbdb7066ecbc58bbdbe08a454b4c0d1e391e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6107a5c7204c0bf9feaebc30bb5de9b04dca12bc684e6796ea2b749fb7b1585",
+      "status": "written",
+      "analysis_evidence": "0x1bf740 起的两条 ADD 和 LDR PC 计算出 0x34b6c8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e41bc，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34b6c8 _ZN3Aws2S35Model37GetBucketLifecycleConfigurationResultC1Ev"
     },
     {
       "address": "0x1bf74c",
@@ -57766,9 +57827,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::IntelligentTieringStatusMapper::GetNameForIntelligentTieringStatus[abi:cxx11]",
       "relative_path": "functions/0x1c019c.c",
-      "sha256": "aea77650ba63ed76497fc65f6565d2d79d516772cfff5f2a10ba3dac1c655a78",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "812d8aa20fa413a817dd6fbd9a6e8d91abef940150de3fcbaf2968e431c1c098",
+      "status": "written",
+      "analysis_evidence": "0x1c019c 起的两条 ADD 和 LDR PC 计算出 0x34ba3c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1f3e6c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34ba3c _ZN3Aws2S35Model30IntelligentTieringStatusMapper34GetNameForIntelligentTieringStatusB5cxx11ENS1_24IntelligentTieringStatusE"
     },
     {
       "address": "0x1c01a8",
@@ -59546,9 +59608,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Client::ClientWithAsyncTemplateMethods<Aws::S3::S3Client>::ShutdownSdkClient(void*,long_long)::{lambda()#1}::operator()",
       "relative_path": "functions/0x1c09f4.c",
-      "sha256": "ffc0cbaac1eacc119acfc2de3c0d380155d200f8d9c063aaf96e16d0b5ac13de",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9ff55b7a4653bf241c5151642c21eb5d8204b02306ada7bcaa1243c71344ada",
+      "status": "written",
+      "analysis_evidence": "0x1c09f4 起的两条 ADD 和 LDR PC 计算出 0x34bd04，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2c1ee8，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34bd04 _ZZN3Aws6Client30ClientWithAsyncTemplateMethodsINS_2S38S3ClientEE17ShutdownSdkClientEPvxENKUlvE_clEv"
     },
     {
       "address": "0x1c0a00",
@@ -60345,9 +60408,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketMetricsConfigurationsResult::~ListBucketMetricsConfigurationsResult",
       "relative_path": "functions/0x1c0db4.c",
-      "sha256": "2ced6f734f485098845edfd4a819cfb71f9e10d56aef4caaae3c8b533afd2d0e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64241116fbae67899475220e3a110a682b806299ac2ba0c135bc65017eaae7d2",
+      "status": "written",
+      "analysis_evidence": "0x1c0db4 起的两条 ADD 和 LDR PC 计算出 0x34be44，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2b9734，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34be44 _ZN3Aws2S35Model37ListBucketMetricsConfigurationsResultD1Ev"
     },
     {
       "address": "0x1c0dc0",
@@ -61515,9 +61579,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::SseKmsEncryptedObjectsStatusMapper::GetSseKmsEncryptedObjectsStatusForName",
       "relative_path": "functions/0x1c1330.c",
-      "sha256": "77dff9ea2233ccddd232af3d9d39075ad0df15a3699e54ba218f8bbe52a06057",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b97af5e5aed50c281d90239705e1445a51030e0a8dd9fb9817419db4722d3ad3",
+      "status": "written",
+      "analysis_evidence": "0x1c1330 起的两条 ADD 和 LDR PC 计算出 0x34c018，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x220a2c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34c018 _ZN3Aws2S35Model34SseKmsEncryptedObjectsStatusMapper38GetSseKmsEncryptedObjectsStatusForNameERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE"
     },
     {
       "address": "0x1c133c",
@@ -61636,9 +61701,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::GetBucketIntelligentTieringConfigurationResult",
       "relative_path": "functions/0x1c13c0.c",
-      "sha256": "8cb9e9bc7b87d408b2ae00d641fcdf5c2221d55687809bc8ed428eea4607a644",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "510f34a0883ac9bbe4a69f1d4802a80e4749e557c676707e2af70000748346ea",
+      "status": "written",
+      "analysis_evidence": "0x1c13c0 起的两条 ADD 和 LDR PC 计算出 0x34c048，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e37f0，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34c048 _ZN3Aws2S35Model46GetBucketIntelligentTieringConfigurationResultC1ERKNS_22AmazonWebServiceResultINS_5Utils3Xml11XmlDocumentEEE"
     },
     {
       "address": "0x1c13cc",
@@ -62107,9 +62173,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::DeleteMarkerReplicationStatusMapper::GetNameForDeleteMarkerReplicationStatus[abi:cxx11]",
       "relative_path": "functions/0x1c15f4.c",
-      "sha256": "fb43ebc83f7dffef5400746ce1f0ce626cdc22eb2b2bf99e2a710c0b30a49da5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ff7f44669b616e79ef8fd74d4d25e8aad7959ca85b67f12c0689a78e388d899",
+      "status": "written",
+      "analysis_evidence": "0x1c15f4 起的两条 ADD 和 LDR PC 计算出 0x34c104，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1dd130，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34c104 _ZN3Aws2S35Model35DeleteMarkerReplicationStatusMapper39GetNameForDeleteMarkerReplicationStatusB5cxx11ENS1_29DeleteMarkerReplicationStatusE"
     },
     {
       "address": "0x1c1600",
@@ -62667,9 +62734,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ObjectLockRetentionModeMapper::GetNameForObjectLockRetentionMode[abi:cxx11]",
       "relative_path": "functions/0x1c1894.c",
-      "sha256": "7e49c686c975e1414ae55fc6fe6ef3e0cf9296596a1d8747327cc18b741faeaf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "351b3e794d22d165e8f5121c60cf552c39863d8daf715a09c82323bcbcf6d9f9",
+      "status": "written",
+      "analysis_evidence": "0x1c1894 起的两条 ADD 和 LDR PC 计算出 0x34c1e4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x205db0，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34c1e4 _ZN3Aws2S35Model29ObjectLockRetentionModeMapper33GetNameForObjectLockRetentionModeB5cxx11ENS1_23ObjectLockRetentionModeE"
     },
     {
       "address": "0x1c18a0",
@@ -62708,9 +62776,10 @@
       "mode": "ARM",
       "qualified_name": "std::call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*&&,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*&&,bool*&&)::{lambda()#1}::operator()",
       "relative_path": "functions/0x1c18c4.c",
-      "sha256": "7ca3923e5a8547859ed83400000be2a47e946c30a9b5f3b07c66d70677c6e7a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e1c2a94fa81ec3ebee1f46c258eb6b7f325a419272edb3ab7f8d2e343e01dde8",
+      "status": "written",
+      "analysis_evidence": "0x1c18c4 起的两条 ADD 和 LDR PC 计算出 0x34c1f4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2bb97c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34c1f4 _ZZSt9call_onceIMNSt13__future_base13_State_baseV2EFvPSt8functionIFSt10unique_ptrINS0_12_Result_baseENS4_8_DeleterEEvEEPbEJPS1_S9_SA_EEvRSt9once_flagOT_DpOT0_ENKUlvE_clEv"
     },
     {
       "address": "0x1c18d0",
@@ -64109,9 +64178,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::DeleteBucketIntelligentTieringConfigurationRequest::~DeleteBucketIntelligentTieringConfigurationRequest",
       "relative_path": "functions/0x1c1f54.c",
-      "sha256": "d49d3b04d625eb381c0ee5dad3077583b1c76ac09ca863d5b89022f4c2bc2006",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "38620f19b56c34267744bf33101ff8212aa10e0826f02355d759dcae4fcef746",
+      "status": "written",
+      "analysis_evidence": "0x1c1f54 起的两条 ADD 和 LDR PC 计算出 0x34c424，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30bce8，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34c424 _ZN3Aws2S35Model50DeleteBucketIntelligentTieringConfigurationRequestD1Ev"
     },
     {
       "address": "0x1c1f60",
@@ -64970,9 +65040,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult",
       "relative_path": "functions/0x1c235c.c",
-      "sha256": "caf616ae185e56f6037700b384b70b2be5458d102a5ba435cfa81d11c3469bd9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "036e656e8ee0eed0e61d20bfc1ad5cd9f2a9969515a1c500033a0beca4d33a2a",
+      "status": "written",
+      "analysis_evidence": "0x1c235c 起的两条 ADD 和 LDR PC 计算出 0x34c57c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1f9a7c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34c57c _ZN3Aws2S35Model39ListBucketInventoryConfigurationsResultC1Ev"
     },
     {
       "address": "0x1c2368",
@@ -65220,9 +65291,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::InventoryIncludedObjectVersionsMapper::GetInventoryIncludedObjectVersionsForName",
       "relative_path": "functions/0x1c2488.c",
-      "sha256": "dcf48c8d23bd8b286be48d8f63eb07e34ae3957d996a72c3b5a936e8a27db421",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a8515da398051738239e02c739159557ab885360e66be3f2c09268ab7b96ecc",
+      "status": "written",
+      "analysis_evidence": "0x1c2488 起的两条 ADD 和 LDR PC 计算出 0x34c5e0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1f533c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34c5e0 _ZN3Aws2S35Model37InventoryIncludedObjectVersionsMapper41GetInventoryIncludedObjectVersionsForNameERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE"
     },
     {
       "address": "0x1c2494",
@@ -66741,9 +66813,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketIntelligentTieringConfigurationsResult::~ListBucketIntelligentTieringConfigurationsResult",
       "relative_path": "functions/0x1c2ba8.c",
-      "sha256": "c5963b732bd2705035c9a42bcadf12f4f5761d6f1ad75502064eb10c11dd755e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "177c59e4ed9d4d1fa4f14a4e53c096325d285314ba23bfcc13531407f008e42a",
+      "status": "written",
+      "analysis_evidence": "0x1c2ba8 起的两条 ADD 和 LDR PC 计算出 0x34c840，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2b9646，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34c840 _ZN3Aws2S35Model48ListBucketIntelligentTieringConfigurationsResultD1Ev"
     },
     {
       "address": "0x1c2bb4",
@@ -67202,9 +67275,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketMetricsConfigurationsResult::ListBucketMetricsConfigurationsResult",
       "relative_path": "functions/0x1c2dd0.c",
-      "sha256": "b705c46f0bf89449f4c1963d042770a60a3964cb72a42189adbe18474337ee94",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e4d1c3ddc1defb11d22dce81b18db3ebec0a7fbb683f33dd25b8aec46c54255f",
+      "status": "written",
+      "analysis_evidence": "0x1c2dd0 起的两条 ADD 和 LDR PC 计算出 0x34c8f8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1fa1f8，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34c8f8 _ZN3Aws2S35Model37ListBucketMetricsConfigurationsResultC1Ev"
     },
     {
       "address": "0x1c2ddc",
@@ -67843,9 +67917,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketInventoryConfigurationRequest::~GetBucketInventoryConfigurationRequest",
       "relative_path": "functions/0x1c30d0.c",
-      "sha256": "d79bc5e8ca709c3b357bf27c554fbc57e483f0796af05d387d1f9c5fcee56d6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "378cc63f87b6a7f3ee7362fbb65d442b52e7593e55e645021e3401df389dcc45",
+      "status": "written",
+      "analysis_evidence": "0x1c30d0 起的两条 ADD 和 LDR PC 计算出 0x34c9f8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30b3b0，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34c9f8 _ZN3Aws2S35Model38GetBucketInventoryConfigurationRequestD1Ev"
     },
     {
       "address": "0x1c30dc",
@@ -69354,9 +69429,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketAccelerateConfigurationResult::GetBucketAccelerateConfigurationResult",
       "relative_path": "functions/0x1c37e4.c",
-      "sha256": "b22373a35d2b24f2c62452df7bbcb934f019193b56eb95cc06fdf99560978ab8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "570cf914d580f46e91272722efb8a8c0fa51b444a85944abea5ddc47edf20582",
+      "status": "written",
+      "analysis_evidence": "0x1c37e4 起的两条 ADD 和 LDR PC 计算出 0x34cc54，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e1d50，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34cc54 _ZN3Aws2S35Model38GetBucketAccelerateConfigurationResultC1ERKNS_22AmazonWebServiceResultINS_5Utils3Xml11XmlDocumentEEE"
     },
     {
       "address": "0x1c37f0",
@@ -69675,9 +69751,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketIntelligentTieringConfigurationsResult::ListBucketIntelligentTieringConfigurationsResult",
       "relative_path": "functions/0x1c3964.c",
-      "sha256": "30fbace7d748bf572c9991f6adba7bc82d242fbaeacb8313d87342cab75a7540",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b2873505d856a60fcaa88e6e7cf5d6382b26b68e080e887568a65f9276565373",
+      "status": "written",
+      "analysis_evidence": "0x1c3964 起的两条 ADD 和 LDR PC 计算出 0x34ccd4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2cd0a6，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34ccd4 _ZN3Aws2S35Model48ListBucketIntelligentTieringConfigurationsResultC1EOS2_"
     },
     {
       "address": "0x1c3970",
@@ -70684,9 +70761,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketLifecycleConfigurationRequest::~GetBucketLifecycleConfigurationRequest",
       "relative_path": "functions/0x1c3e20.c",
-      "sha256": "3ae388c81cb7ec7a0688c027dfe08b11afd392d9ef46281d49d50f55c16b4c90",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5064f514c53dee1fd25cc8d51a811366ae788d12c0cb90159bb9593252e9c054",
+      "status": "written",
+      "analysis_evidence": "0x1c3e20 起的两条 ADD 和 LDR PC 计算出 0x34ce68，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30b340，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34ce68 _ZN3Aws2S35Model38GetBucketLifecycleConfigurationRequestD1Ev"
     },
     {
       "address": "0x1c3e2c",
@@ -71395,9 +71473,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::DeleteBucketMetricsConfigurationRequest::~DeleteBucketMetricsConfigurationRequest",
       "relative_path": "functions/0x1c4174.c",
-      "sha256": "608a1f854c4680974449d8a4cf75d1db8febe64fb9e3ff506515307895fbd08a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ce3a44a1d762d59d902d75863733a1cc853151db1403c7798fb9005b81d1edf",
+      "status": "written",
+      "analysis_evidence": "0x1c4174 起的两条 ADD 和 LDR PC 计算出 0x34cf84，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30bb80，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34cf84 _ZN3Aws2S35Model39DeleteBucketMetricsConfigurationRequestD1Ev"
     },
     {
       "address": "0x1c4180",
@@ -71706,9 +71785,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketAnalyticsConfigurationResult::GetBucketAnalyticsConfigurationResult",
       "relative_path": "functions/0x1c42e8.c",
-      "sha256": "e5cef3da39cdaeacacfbd80b50a16f9626047f715cd5cd11723353f3ad88bdac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83b7ab11559f4fd3062ad61e0279551174a716f1a6f921e57037be410568f563",
+      "status": "written",
+      "analysis_evidence": "0x1c42e8 起的两条 ADD 和 LDR PC 计算出 0x34d000，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e2978，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34d000 _ZN3Aws2S35Model37GetBucketAnalyticsConfigurationResultC1Ev"
     },
     {
       "address": "0x1c42f4",
@@ -72416,9 +72496,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::StorageClassAnalysisSchemaVersionMapper::GetStorageClassAnalysisSchemaVersionForName",
       "relative_path": "functions/0x1c463c.c",
-      "sha256": "0225aa4f76f590be8140b0f8533d727915e85c09a791a5953b133a19f360d22f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49d8ffd2549eef90b7e73688d93cb1ae13957ea9ee59269de094fb47123e915a",
+      "status": "written",
+      "analysis_evidence": "0x1c463c 起的两条 ADD 和 LDR PC 计算出 0x34d11c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x221980，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34d11c _ZN3Aws2S35Model39StorageClassAnalysisSchemaVersionMapper43GetStorageClassAnalysisSchemaVersionForNameERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE"
     },
     {
       "address": "0x1c4648",
@@ -74516,9 +74597,10 @@
       "block": ".plt",
       "mode": "ARM",
       "relative_path": "functions/0x1c5014.c",
-      "sha256": "007cc60738159380186c7afa4815ffbbb4fed5878bf0bdcae4ee09a172fdc1cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c185f06e00b2f22ef5cf68185d234eadb342e8db5a77aebd4c38339a2c564af",
+      "status": "written",
+      "analysis_evidence": "0x1c5014 起的两条 ADD 和 LDR PC 计算出 0x34d464，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30e15a，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34d464 _ZSt7forwardIOMN3Aws2S337DefaultAsyncS3ExpressIdentityProviderEFvNSt6chrono8durationIxSt5ratioILx60ELx1EEEEEEOT_RNSt16remove_referenceISB_E4typeE"
     },
     {
       "address": "0x1c5020",
@@ -74707,9 +74789,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::OptionalObjectAttributesMapper::GetNameForOptionalObjectAttributes[abi:cxx11]",
       "relative_path": "functions/0x1c50f8.c",
-      "sha256": "e5cefec816719d056e82d21964473fba73fbeb5c2d4f62224afc18db8eb4c852",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82e622f3e3f69658eb1880f6f98937940f506e398facff1f3eda46ff89a083e1",
+      "status": "written",
+      "analysis_evidence": "0x1c50f8 起的两条 ADD 和 LDR PC 计算出 0x34d4b0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x207b1c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34d4b0 _ZN3Aws2S35Model30OptionalObjectAttributesMapper34GetNameForOptionalObjectAttributesB5cxx11ENS1_24OptionalObjectAttributesE"
     },
     {
       "address": "0x1c5104",
@@ -76327,9 +76410,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::BucketLocationConstraintMapper::GetNameForBucketLocationConstraint[abi:cxx11]",
       "relative_path": "functions/0x1c5890.c",
-      "sha256": "3cc0555383108f8d2798777b729d000f08fc762d7052a65042e906f0cc79d894",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cffce30d8dd2cfbb96fe76bb1bc36d58806452c1f3ce43cfc9ff1621dfa4ce0f",
+      "status": "written",
+      "analysis_evidence": "0x1c5890 起的两条 ADD 和 LDR PC 计算出 0x34d738，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1cd93c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34d738 _ZN3Aws2S35Model30BucketLocationConstraintMapper34GetNameForBucketLocationConstraintB5cxx11ENS1_24BucketLocationConstraintE"
     },
     {
       "address": "0x1c589c",
@@ -76468,9 +76552,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketMetricsConfigurationRequest::~GetBucketMetricsConfigurationRequest",
       "relative_path": "functions/0x1c5938.c",
-      "sha256": "bdea61ba1e2f61279c67c74fb747c28753ecbfde02c7f97644a577bb0726132e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c42963e9bc14bf8f9d3ca30b946c19b8ad7df986821f8c026ab822285ceaefdd",
+      "status": "written",
+      "analysis_evidence": "0x1c5938 起的两条 ADD 和 LDR PC 计算出 0x34d770，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30b1e4，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34d770 _ZN3Aws2S35Model36GetBucketMetricsConfigurationRequestD1Ev"
     },
     {
       "address": "0x1c5944",
@@ -76629,9 +76714,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ObjectLockLegalHoldStatusMapper::GetNameForObjectLockLegalHoldStatus[abi:cxx11]",
       "relative_path": "functions/0x1c59f8.c",
-      "sha256": "0663fe7952f276f428545ff665ddba938a3d77426bd1f47403e98163dc61cca0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "672dac13401e314e213999c46cb5e4a6c1c0ed9bdb540b0408b346ea49012c00",
+      "status": "written",
+      "analysis_evidence": "0x1c59f8 起的两条 ADD 和 LDR PC 计算出 0x34d7b0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x205838，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34d7b0 _ZN3Aws2S35Model31ObjectLockLegalHoldStatusMapper35GetNameForObjectLockLegalHoldStatusB5cxx11ENS1_25ObjectLockLegalHoldStatusE"
     },
     {
       "address": "0x1c5a04",
@@ -77359,9 +77445,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::InventoryIncludedObjectVersionsMapper::GetNameForInventoryIncludedObjectVersions[abi:cxx11]",
       "relative_path": "functions/0x1c5d64.c",
-      "sha256": "5fc7414be79af9be38104d5220c17fc134e3f3fe359f1db38dc0aad2e7495c95",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "449e48d7bb13514add01eded4bd0f5303a5562d8a43f58707d49d65216a23ae2",
+      "status": "written",
+      "analysis_evidence": "0x1c5d64 起的两条 ADD 和 LDR PC 计算出 0x34d8d4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1f53a0，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34d8d4 _ZN3Aws2S35Model37InventoryIncludedObjectVersionsMapper41GetNameForInventoryIncludedObjectVersionsB5cxx11ENS1_31InventoryIncludedObjectVersionsE"
     },
     {
       "address": "0x1c5d70",
@@ -78000,9 +78087,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::SseKmsEncryptedObjectsStatusMapper::GetNameForSseKmsEncryptedObjectsStatus[abi:cxx11]",
       "relative_path": "functions/0x1c6064.c",
-      "sha256": "c9aba65a3fc36000ac12cee86c35efb34e1e88a891e2724f5a4e7c02b34ad084",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b9d0b5b5fdf69b8a707f6ca5505a72def6a616e59dab6bb0b75d51c09815bb2",
+      "status": "written",
+      "analysis_evidence": "0x1c6064 起的两条 ADD 和 LDR PC 计算出 0x34d9d4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x220a90，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34d9d4 _ZN3Aws2S35Model34SseKmsEncryptedObjectsStatusMapper38GetNameForSseKmsEncryptedObjectsStatusB5cxx11ENS1_28SseKmsEncryptedObjectsStatusE"
     },
     {
       "address": "0x1c6070",
@@ -81570,9 +81658,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult",
       "relative_path": "functions/0x1c7120.c",
-      "sha256": "b12018a75684d441237a9f68e9b766e02496f0dc44135bc734ec9b3a7e362fcc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9d4bc8b4f05be857a922a1ecb86800d034186f6fae1264a5893498b2f3ec92b",
+      "status": "written",
+      "analysis_evidence": "0x1c7120 起的两条 ADD 和 LDR PC 计算出 0x34df68，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x1e3d18，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34df68 _ZN3Aws2S35Model37GetBucketInventoryConfigurationResultC1Ev"
     },
     {
       "address": "0x1c712c",
@@ -81881,9 +81970,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult",
       "relative_path": "functions/0x1c7294.c",
-      "sha256": "70608891bddd8c44b0feb57dffd381dd7fa880f9c0e68e600f8f7ce4021e9180",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da5f668f1aba04a74cb5977798d33f9589b5d27bfe521a1bcdd7f164c8bde8dc",
+      "status": "written",
+      "analysis_evidence": "0x1c7294 起的两条 ADD 和 LDR PC 计算出 0x34dfe4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x2cd48a，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34dfe4 _ZN3Aws2S35Model39ListBucketInventoryConfigurationsResultC1EOS2_"
     },
     {
       "address": "0x1c72a0",
@@ -82482,9 +82572,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::S3::Model::ListBucketIntelligentTieringConfigurationsRequest::~ListBucketIntelligentTieringConfigurationsRequest",
       "relative_path": "functions/0x1c7564.c",
-      "sha256": "8a99a2f23b2bf3e8d90d2a153296604f0a7afa2475aad4793c36b34240774ee5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d40b330dbb5727c773d926b10dba74c5a975a9c0ab762b57a3e4abb999ea142e",
+      "status": "written",
+      "analysis_evidence": "0x1c7564 起的两条 ADD 和 LDR PC 计算出 0x34e0d4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x30a698，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x34e0d4 _ZN3Aws2S35Model49ListBucketIntelligentTieringConfigurationsRequestD1Ev"
     },
     {
       "address": "0x1c7570",

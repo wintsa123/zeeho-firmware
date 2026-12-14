@@ -1,15 +1,11 @@
-// 功能：功能未能确认；可见对 SHA256hash 的调用。
+// 功能：通过单条SHA-256 向量更新指令检查处理器支持情况，正常返回后由调用方合入标志 0x10。
 // 名称：FUN_00066018
 // 地址：0x66018
 // 组件：libcrypto.so.1.1
-// 反编译器：Ghidra 12.2
+// 反编译器：Thumb 指令、引用与原始字节复核
 
-undefined4 FUN_00066018(void)
-
+void FUN_00066018(void)
 {
-  undefined1 in_q0 [16];
-  undefined1 auVar1 [16];
-
-  auVar1 = SHA256hash(in_q0,in_q0,in_q0,1);
-  return auVar1._0_4_;
+  // 调用方按能否正常返回记录相应能力，向量寄存器按原指令保留为隐式操作数。
+  __asm__ volatile("sha256h.32 q0, q0, q0");
 }

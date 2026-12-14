@@ -9,7 +9,7 @@
     "external": 136,
     "entries": 5521,
     "functions": 5385,
-    "unconfirmed": 3833,
+    "unconfirmed": 3826,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1320,9 +1320,28 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x60000.c",
-      "sha256": "abd16e810b5fce491e437425dc8a5b43699ac512b4af1ff94cae62f21823bec3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ac692b20d5f1558665a965b314959dabe622a421c445d0b3592c64edabec7b0",
+      "status": "written",
+      "analysis_evidence": "0x600b0 检查 0x1db2a4 的 getauxval 槽，空时到 0x600e0。0x600ec 至 0x601c6 的六个 Thumb BL 目标分别为 0x66000 至 0x6601e。0x600ca 起恢复信号处理状态",
+      "entry_bytes": "2de9f041e8b0754c754b7c447b440193",
+      "original_warnings": [
+        "/* WARNING: Removing unreachable block (ram,0x000600e0) */",
+        "/* WARNING: Removing unreachable block (ram,0x000600ec) */",
+        "/* WARNING: Removing unreachable block (ram,0x0006019e) */",
+        "/* WARNING: Removing unreachable block (ram,0x0006010a) */",
+        "/* WARNING: Removing unreachable block (ram,0x000601c6) */",
+        "/* WARNING: Removing unreachable block (ram,0x00060118) */",
+        "/* WARNING: Removing unreachable block (ram,0x000601b2) */",
+        "/* WARNING: Removing unreachable block (ram,0x00060126) */",
+        "/* WARNING: Removing unreachable block (ram,0x00060134) */",
+        "/* WARNING: Heritage AFTER dead removal. Example location: r0x001dc920 : 0x0006013e */",
+        "/* WARNING: Restarted to delay deadcode elimination for space: ram */"
+      ],
+      "prior_sha256": "abd16e810b5fce491e437425dc8a5b43699ac512b4af1ff94cae62f21823bec3",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "reason": "0x600b0 检查 0x1db2a4 的 getauxval 槽，空时到 0x600e0。0x600ec 至 0x601c6 的六个 Thumb BL 目标分别为 0x66000 至 0x6601e。0x600ca 起恢复信号处理状态",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x60208",
@@ -1631,9 +1650,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x65f4c.c",
-      "sha256": "458296e5e89bfdeba4701599ac176ae1dc67ba1f4547f744680d0a68fc682617",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5752d42fa67daa6e420993a21e65a579c03c8b776abe9f95a670aa4c8ceb69a6",
+      "status": "written",
+      "analysis_evidence": "0x65f56 以 2 取掩码，0x65f5c 直接返回，0x65f5e 转到 MRRC 指令",
+      "reviewed": true
     },
     {
       "address": "0x65f94",
@@ -1661,8 +1681,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x66000.c",
-      "sha256": "898a54862ce6b7d15cdd6aee4054a95fa6bad7f01053f016c9775aaeaba935d0",
-      "status": "written"
+      "sha256": "7358ae706ee2a80c93bad23a11610aeba4c1647da49d7a651042efc2576438eb",
+      "status": "written",
+      "analysis_evidence": "0x600ec 直接 BL 到此处，v8 Thumb 解码为 vorr q0, q0, q0 和 BX LR，与原件字节 20ef50017047 一致",
+      "entry_bytes": "20ef5001704751ec1e0f7047b0ff0003",
+      "prior_sha256": "898a54862ce6b7d15cdd6aee4054a95fa6bad7f01053f016c9775aaeaba935d0",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "reason": "0x600ec 直接 BL 到此处，v8 Thumb 解码为 vorr q0, q0, q0 和 BX LR，与原件字节 20ef50017047 一致",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x66006",
@@ -1670,9 +1697,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x66006.c",
-      "sha256": "c433f9890243d807f996c149d788cbed812659f5a72502af70689f28bb3df7ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64a050ee01373be806a4e11b5e134921585fe788d36ca45d8b0776e3832bae8a",
+      "status": "written",
+      "analysis_evidence": "0x6018a 直接 BL 到此处，v8 Thumb 解码为 mrrc p15, #1, r0, r1, c14 和 BX LR，与原件字节 51ec1e0f7047 一致",
+      "entry_bytes": "51ec1e0f7047b0ff0003704700ef400c",
+      "prior_sha256": "c433f9890243d807f996c149d788cbed812659f5a72502af70689f28bb3df7ca",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "reason": "0x6018a 直接 BL 到此处，v8 Thumb 解码为 mrrc p15, #1, r0, r1, c14 和 BX LR，与原件字节 51ec1e0f7047 一致",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x6600c",
@@ -1680,9 +1713,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x6600c.c",
-      "sha256": "4c06c6b2e98525ba29887e5b5ce4c5e5fb87aa571a275297f101b4a1a512925a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e01c1eccc16af176b7ea64ff48b93eb6319dfd9fcfaa15efff8a8602c767e516",
+      "status": "written",
+      "analysis_evidence": "0x601c6 直接 BL 到此处，v8 Thumb 解码为 aese.8 q0, q0 和 BX LR，与原件字节 b0ff00037047 一致",
+      "entry_bytes": "b0ff0003704700ef400c704700ff400c",
+      "prior_sha256": "4c06c6b2e98525ba29887e5b5ce4c5e5fb87aa571a275297f101b4a1a512925a",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "reason": "0x601c6 直接 BL 到此处，v8 Thumb 解码为 aese.8 q0, q0 和 BX LR，与原件字节 b0ff00037047 一致",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x66012",
@@ -1690,9 +1729,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x66012.c",
-      "sha256": "9865d1e35141d146dc19ea1f5159fb6ac80143552d608cbf82ca665096c72f03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8afb7857bfb3b0ed83d8784faab5a638683cabb0e67824082f6fad743cf97f9e",
+      "status": "written",
+      "analysis_evidence": "0x601b2 直接 BL 到此处，v8 Thumb 解码为 sha1c.32 q0, q0, q0 和 BX LR，与原件字节 00ef400c7047 一致",
+      "entry_bytes": "00ef400c704700ff400c7047a0ef000e",
+      "prior_sha256": "9865d1e35141d146dc19ea1f5159fb6ac80143552d608cbf82ca665096c72f03",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "reason": "0x601b2 直接 BL 到此处，v8 Thumb 解码为 sha1c.32 q0, q0, q0 和 BX LR，与原件字节 00ef400c7047 一致",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x66018",
@@ -1700,9 +1745,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x66018.c",
-      "sha256": "453547f55b1f4e23abd74800dd80d9494d5ce0d70a6a3829e583392380daf631",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5dc95f45a247d6180857d48924a7e7f958b6c3c131ab04851c6c4e3b881640eb",
+      "status": "written",
+      "analysis_evidence": "0x60134 直接 BL 到此处，v8 Thumb 解码为 sha256h.32 q0, q0, q0 和 BX LR，与原件字节 00ff400c7047 一致",
+      "entry_bytes": "00ff400c7047a0ef000e7047164816a1",
+      "prior_sha256": "453547f55b1f4e23abd74800dd80d9494d5ce0d70a6a3829e583392380daf631",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "reason": "0x60134 直接 BL 到此处，v8 Thumb 解码为 sha256h.32 q0, q0, q0 和 BX LR，与原件字节 00ff400c7047 一致",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x6601e",
@@ -1710,9 +1761,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x6601e.c",
-      "sha256": "2c95861ffdfb621ffff0e4ffb3ce2875e638ef817eec1933371163b1b0d152e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c014e32689053f9efaaa58f77a51d2796955dbe94862cc772e0a88332d11205",
+      "status": "written",
+      "analysis_evidence": "0x6019e 直接 BL 到此处，v8 Thumb 解码为 vmull.p64 q0, d0, d0 和 BX LR，与原件字节 a0ef000e7047 一致",
+      "entry_bytes": "a0ef000e7047164816a1085882ea0202",
+      "prior_sha256": "2c95861ffdfb621ffff0e4ffb3ce2875e638ef817eec1933371163b1b0d152e6",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "reason": "0x6019e 直接 BL 到此处，v8 Thumb 解码为 vmull.p64 q0, d0, d0 和 BX LR，与原件字节 a0ef000e7047 一致",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x660a0",

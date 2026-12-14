@@ -4,7 +4,7 @@
 
 [上级目录](../README.md)
 
-正文 324,807 · 未确认 130,860 · 截断正文 0 · 无正文 0 · 候选 3,197 · 原始警告 4,078 · 已解释 65 · 剩余疑点 4,013
+正文 324,805 · 未确认 130,633 · 截断正文 0 · 无正文 0 · 候选 3,197 · 原始警告 4,078 · 已解释 66 · 剩余疑点 4,012
 
 AE5i · SW.1.01.15 · ARM:LE:32:v8
 
@@ -20,7 +20,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libmount.so.1.1.0 · 03e80e1a00f7](03e80e1a00f7ee79__libmount.so.1.1.0/README.md) | 共享库 · mnt\_fs\_match\_fstype、mnt\_free\_iter、mnt\_iter\_get\_direction | 1057 | 596 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libqlinuxfb.so · 046f2a62b042](046f2a62b042972d__libqlinuxfb.so/README.md) | 共享库 · qt\_plugin\_query\_metadata、setDefaultHintStyle、ascent | 541 | 196 | 0 | 0 | 0 | 4 | 0 | 4 |
 | [libz.so.1.2.11 · 04e9e57f714a](04e9e57f714a87ae__libz.so.1.2.11/README.md) | 共享库 · entry、adler32、get\_crc\_table | 168 | 102 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [libprotobuf.so.8.0.0 · 0540a84069ac](0540a84069acf176__libprotobuf.so.8.0.0/README.md) | Protobuf 消息编解码 | 2696 | 1250 | 0 | 0 | 0 | 50 | 0 | 50 |
+| [libprotobuf.so.8.0.0 · 0540a84069ac](0540a84069acf176__libprotobuf.so.8.0.0/README.md) | Protobuf 消息编解码 | 2695 | 1239 | 0 | 0 | 0 | 50 | 0 | 50 |
 | [gsettings · 057616f69c26](057616f69c26628c__gsettings/README.md) | 用户态程序 · entry | 105 | 31 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libservo\_atapi.so · 0665533e3921](0665533e39217d1a__libservo_atapi.so/README.md) | 共享库 · getODDdrv\_fd、closeODDdrv\_fd、ioctl\_InvalidateAgid | 59 | 31 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libimobiledevice-1.0.so.6.0.1 · 076c621c349f](076c621c349f3026__libimobiledevice-1.0.so.6.0.1/README.md) | 共享库 · idevice\_set\_debug\_level、idevice\_connection\_disable\_ssl、service\_receive | 643 | 346 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -86,14 +86,14 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libplist.so · 261af8639643](261af8639643712c__libplist.so/README.md) | 共享库 · plist\_bin\_init、plist\_bin\_deinit、byte\_array\_new | 250 | 129 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libplist++-2.0.so.3.3.0 · 26efb4a3cdbd](26efb4a3cdbdbe25__libplist++-2.0.so.3.3.0/README.md) | 共享库 · Node | 282 | 39 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libfunnyutil.so.1.0.0 · 2741114bd02c](2741114bd02c548a__libfunnyutil.so.1.0.0/README.md) | 共享库 · duration、position、Destruct | 452 | 105 | 0 | 0 | 0 | 2 | 0 | 2 |
-| [libaws-cpp-sdk-s3.so · 27a01a9b3b87](27a01a9b3b87e21c__libaws-cpp-sdk-s3.so/README.md) | AWS SDK | 21090 | 4080 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [libaws-cpp-sdk-s3.so · 27a01a9b3b87](27a01a9b3b87e21c__libaws-cpp-sdk-s3.so/README.md) | AWS SDK | 21090 | 3989 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [as\_record · 27c3fc678758](27c3fc6787582d22__as_record/README.md) | 用户态程序 · entry | 51 | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libspchardet.so · 288ab0bb45c1](288ab0bb45c120eb__libspchardet.so/README.md) | 共享库 · findPossibleEncodings、cs\_malloc、cs\_free | 63 | 34 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libspwifi\_manager.so.1.12.4 · 2bbe4b92b2fe](2bbe4b92b2fe39d4__libspwifi_manager.so.1.12.4/README.md) | 共享库 · do\_construct、do\_destroy | 193 | 40 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libcomviews.so.1.0.0 · 2bc5775b3b26](2bc5775b3b262d49__libcomviews.so.1.0.0/README.md) | 共享库 · entry、keyReleaseEvent、nativeEvent | 1582 | 313 | 0 | 0 | 0 | 4 | 0 | 4 |
 | [hfsc.so · 2bdc6060fa21](2bdc6060fa21732a__hfsc.so/README.md) | 共享库 | 29 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libGbtsDriver.so · 2c433aec941a](2c433aec941ae058__libGbtsDriver.so/README.md) | 共享库 · get\_check\_suc、set\_check\_type、is\_goodocom\_dev | 2210 | 335 | 0 | 0 | 1423 | 22 | 10 | 12 |
-| [libprotoc.so.8.0.0 · 2c74800f19b2](2c74800f19b286b4__libprotoc.so.8.0.0/README.md) | 共享库 · \~CodeGenerator、\~GeneratorContext | 1367 | 468 | 0 | 0 | 0 | 8 | 0 | 8 |
+| [libGbtsDriver.so · 2c433aec941a](2c433aec941ae058__libGbtsDriver.so/README.md) | 共享库 · get\_check\_suc、set\_check\_type、is\_goodocom\_dev | 2209 | 334 | 0 | 0 | 1423 | 22 | 11 | 11 |
+| [libprotoc.so.8.0.0 · 2c74800f19b2](2c74800f19b286b4__libprotoc.so.8.0.0/README.md) | 共享库 · \~CodeGenerator、\~GeneratorContext | 1367 | 446 | 0 | 0 | 0 | 8 | 0 | 8 |
 | [libidirectfbvideoprovider\_v4l.so · 2c888fac7db7](2c888fac7db72d45__libidirectfbvideoprovider_v4l.so/README.md) | DirectFB 图像与媒体 | 56 | 10 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [dbus-daemon · 2d54e1636b53](2d54e1636b535840__dbus-daemon/README.md) | 用户态程序 · entry、thunk\_FUN\_0002fb48、getpid | 1432 | 1116 | 0 | 0 | 0 | 22 | 0 | 22 |
 | [libc-2.30.so · 2d6f32ad9e0a](2d6f32ad9e0a1e64__libc-2.30.so/README.md) | 共享库 · entry、bsearch、strtol | 2698 | 2403 | 0 | 0 | 0 | 75 | 1 | 74 |
@@ -153,7 +153,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libdns\_sd.so.1 · 4c2b951076cf](4c2b951076cfd473__libdns_sd.so.1/README.md) | 共享库 · TXTRecordGetLength、TXTRecordGetBytesPtr、get\_uint32 | 96 | 48 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [pfc\_server · 4c9ac4a2d44b](4c9ac4a2d44b1ed5__pfc_server/README.md) | 用户态程序 · entry、\~sp | 38 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [sp\_wd\_config · 4d71f3282bea](4d71f3282beabd01__sp_wd_config/README.md) | 用户态程序 · entry | 16 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libtesting-resources.so · 4de3632c33ba](4de3632c33ba2506__libtesting-resources.so/README.md) | 共享库 · \~\_Function\_base、\~function | 6718 | 1278 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [libtesting-resources.so · 4de3632c33ba](4de3632c33ba2506__libtesting-resources.so/README.md) | 共享库 · \~\_Function\_base、\~function | 6718 | 1262 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libbluetooth\_service.so · 4e382c837a13](4e382c837a1305c4__libbluetooth_service.so/README.md) | 共享库 · sendData、getInterfaceDescriptor、onAsBinder | 1326 | 595 | 0 | 0 | 0 | 16 | 0 | 16 |
 | [as\_inputsrc\_switch · 4fc8502d800d](4fc8502d800dc485__as_inputsrc_switch/README.md) | 用户态程序 · entry | 38 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [djpeg · 5003583ba806](5003583ba806d3df__djpeg/README.md) | 用户态程序 · entry | 72 | 28 | 0 | 0 | 0 | 3 | 0 | 3 |
@@ -193,7 +193,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libdatrie.so.1.0.2 · 615d1f67e781](615d1f67e78189ce__libdatrie.so.1.0.2/README.md) | 共享库 · trie\_is\_dirty、trie\_state\_free、trie\_state\_is\_single | 99 | 63 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libnl-3.so.200.26.0 · 62e9ee5e99c2](62e9ee5e99c2b768__libnl-3.so.200.26.0/README.md) | Netlink 通信 | 569 | 279 | 0 | 0 | 0 | 7 | 0 | 7 |
 | [libnuron.so · 63a7547f5eb4](63a7547f5eb4c58e__libnuron.so/README.md) | 共享库 | 51 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libalibabacloud-oss-cpp-sdk.so · 63d85f285658](63d85f2856580c60__libalibabacloud-oss-cpp-sdk.so/README.md) | 共享库 · IsSdkInitialized、SetLogLevel、SetLogCallback | 19674 | 5300 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [libalibabacloud-oss-cpp-sdk.so · 63d85f285658](63d85f2856580c60__libalibabacloud-oss-cpp-sdk.so/README.md) | 共享库 · IsSdkInitialized、SetLogLevel、SetLogCallback | 19674 | 5270 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [gst-typefind-1.0 · 642787a9e160](642787a9e160e6f0__gst-typefind-1.0/README.md) | 用户态程序 · entry | 61 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libqdirectfb.so · 656930b3d75b](656930b3d75bfbea__libqdirectfb.so/README.md) | 共享库 · qt\_plugin\_query\_metadata、thunk\_FUN\_0001cde4、setDefaultHintStyle | 512 | 188 | 0 | 0 | 0 | 12 | 0 | 12 |
 | [bt\_init\_client · 66f3d5d6eec2](66f3d5d6eec2475b__bt_init_client/README.md) | 用户态程序 · entry | 59 | 22 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -216,7 +216,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libQt5Xml.so.5.3.2 · 6ff639559cc9](6ff639559cc98809__libQt5Xml.so.5.3.2/README.md) | Qt 框架 | 945 | 446 | 0 | 0 | 0 | 16 | 0 | 16 |
 | [liblzo2.so · 71c031e8d29f](71c031e8d29f5087__liblzo2.so/README.md) | 共享库 · lzo1b\_1\_compress、lzo1b\_2\_compress、lzo1b\_3\_compress | 176 | 104 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [as\_rt · 720e8ec16f4c](720e8ec16f4cc335__as_rt/README.md) | 用户态程序 · entry | 23 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libaws-cpp-sdk-core.so · 72367d1f2583](72367d1f258316ef__libaws-cpp-sdk-core.so/README.md) | AWS SDK | 35558 | 8654 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [libaws-cpp-sdk-core.so · 72367d1f2583](72367d1f258316ef__libaws-cpp-sdk-core.so/README.md) | AWS SDK | 35558 | 8621 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [gio-querymodules · 724e0460cd15](724e0460cd152b1c__gio-querymodules/README.md) | 用户态程序 · entry | 37 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Launcher · 742cb7fe2dd7](742cb7fe2dd7f94e__Launcher/README.md) | 应用启动与服务初始化 | 200 | 21 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libQt5Concurrent.so.5.3.2 · 74a0d9d9514d](74a0d9d9514dca48__libQt5Concurrent.so.5.3.2/README.md) | Qt 框架 | 82 | 25 | 0 | 0 | 0 | 2 | 0 | 2 |
@@ -270,7 +270,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libusb\_client.so.2.9.0 · 8de8b326862f](8de8b326862f9905__libusb_client.so.2.9.0/README.md) | USB 服务 | 163 | 5 | 0 | 0 | 0 | 31 | 0 | 31 |
 | [libsppfc.so · 8f07c527f2e7](8f07c527f2e7d8f7__libsppfc.so/README.md) | 共享库 · PFC\_Get\_SDK\_Version、PFC\_Get\_CUST\_Version、PFC\_Get\_SDK\_Branch | 181 | 40 | 0 | 0 | 0 | 48 | 0 | 48 |
 | [flashcp · 8f68be288fe2](8f68be288fe2a672__flashcp/README.md) | 用户态程序 · entry | 35 | 11 | 0 | 0 | 0 | 2 | 0 | 2 |
-| [libsqlite3.so.0.8.6 · 8fee5b8d6914](8fee5b8d6914b398__libsqlite3.so.0.8.6/README.md) | 共享库 · sqlite3\_release\_memory、sqlite3\_backup\_remaining、sqlite3\_backup\_pagecount | 1463 | 1221 | 0 | 0 | 0 | 33 | 0 | 33 |
+| [libsqlite3.so.0.8.6 · 8fee5b8d6914](8fee5b8d6914b398__libsqlite3.so.0.8.6/README.md) | 共享库 | 1463 | 1208 | 0 | 0 | 0 | 33 | 0 | 33 |
 | [nw\_control · 915df47a4cec](915df47a4ceccc3b__nw_control/README.md) | 用户态程序 · entry | 70 | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libplaybackservice.so · 916698f4f53f](916698f4f53fd7cb__libplaybackservice.so/README.md) | 共享库 · destroyCallee、\~MetaDataService | 126 | 29 | 0 | 0 | 0 | 27 | 0 | 27 |
 | [setprop · 925a84f062c3](925a84f062c398cc__setprop/README.md) | 用户态程序 · entry | 14 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -300,9 +300,9 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [ehci-hcd.ko · a3983565e131](a3983565e13126e5__ehci-hcd.ko/README.md) | 内核模块 · ehci\_port\_handed\_over、show\_usb\_role、ehci\_relinquish\_port | 111 | 98 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libbinder.so · a4e36ed1d5a8](a4e36ed1d5a8fb76__libbinder.so/README.md) | 共享库 · IInterface、\~IInterface | 1064 | 175 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libvehiclesignalmodule.so · a61f742ae43a](a61f742ae43a2b13__libvehiclesignalmodule.so/README.md) | 车辆属性映射与持久化 | 1159 | 226 | 0 | 0 | 0 | 17 | 0 | 17 |
-| [libapis.so.1.0.0 · a6b11597dfca](a6b11597dfca3778__libapis.so.1.0.0/README.md) | 共享库 · aspectRatioMode、softWareReset、getDimmerLevel | 1725 | 222 | 0 | 0 | 0 | 25 | 0 | 25 |
+| [libapis.so.1.0.0 · a6b11597dfca](a6b11597dfca3778__libapis.so.1.0.0/README.md) | 共享库 · aspectRatioMode、softWareReset、getDimmerLevel | 1725 | 221 | 0 | 0 | 0 | 25 | 0 | 25 |
 | [libbt\_controller\_module.so · a7c2b972152c](a7c2b972152c09cf__libbt_controller_module.so/README.md) | 蓝牙服务 | 15 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libbt936module.so · a7d8397efe98](a7d8397efe98f739__libbt936module.so/README.md) | 蓝牙服务 | 334 | 62 | 0 | 0 | 0 | 1 | 0 | 1 |
+| [libbt936module.so · a7d8397efe98](a7d8397efe98f739__libbt936module.so/README.md) | 蓝牙服务 | 334 | 61 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libutil-2.30.so · a8bdf95076e9](a8bdf95076e9d407__libutil-2.30.so/README.md) | 共享库 | 47 | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [bluetooth\_server · a972fbc6907a](a972fbc6907a069c__bluetooth_server/README.md) | 用户态程序 · entry、\~sp | 52 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libspeasyconnect.so.2.3.16 · a97ec21d73c3](a97ec21d73c363a6__libspeasyconnect.so.2.3.16/README.md) | 共享库 · operator==、\~IPCString | 380 | 261 | 0 | 0 | 0 | 2 | 0 | 2 |
@@ -409,7 +409,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [8733bs.ko · e55393bc0794](e55393bc0794a894__8733bs.ko/README.md) | 内核模块 · rtw\_mesh\_set\_plink\_state\_cmd\_hdl、rtw\_init\_cmd\_priv、rtw\_init\_evt\_priv | 4666 | 3674 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [init · e6daafef12f8](e6daafef12f83c56__init/README.md) | 用户态程序 · entry、mkdir | 241 | 100 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libnetwork\_utils.so.1.0.1 · e84b87904dc1](e84b87904dc1767a__libnetwork_utils.so.1.0.1/README.md) | 共享库 | 32 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libresourcemanager\_client.so · e91125b7fb7f](e91125b7fb7f477c__libresourcemanager_client.so/README.md) | 共享库 · setHolderName、taked | 511 | 66 | 0 | 0 | 0 | 10 | 0 | 10 |
+| [libresourcemanager\_client.so · e91125b7fb7f](e91125b7fb7f477c__libresourcemanager_client.so/README.md) | 共享库 · setHolderName、taked | 511 | 65 | 0 | 0 | 0 | 10 | 0 | 10 |
 | [libspbluetooth.so · e924c936f5af](e924c936f5afb939__libspbluetooth.so/README.md) | 共享库 · readyToRun、onAsBinder | 914 | 609 | 0 | 0 | 0 | 19 | 0 | 19 |
 | [dfblayer · e9c4c1f99f88](e9c4c1f99f88c51e__dfblayer/README.md) | 用户态程序 · entry | 33 | 8 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libHStateMachine.so.2.0.3 · e9c896da69be](e9c896da69be1314__libHStateMachine.so.2.0.3/README.md) | 共享库 · shutdown、\~base、enter | 392 | 84 | 0 | 0 | 0 | 1 | 0 | 1 |
@@ -432,7 +432,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libvolume\_common.so.2.4.1 · efafeff9cf11](efafeff9cf118705__libvolume_common.so.2.4.1/README.md) | 共享库 · getInterfaceDescriptor、getVolume、setConfigFile | 400 | 51 | 0 | 0 | 0 | 10 | 0 | 10 |
 | [libiwater\_default.so · f066123991d2](f066123991d2cd6d__libiwater_default.so/README.md) | 共享库 | 80 | 42 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [as\_ctrl · f0ea2528ed2e](f0ea2528ed2ec97d__as_ctrl/README.md) | 用户态程序 · entry | 37 | 7 | 0 | 0 | 0 | 2 | 0 | 2 |
-| [libcrypto.so.1.1 · f17270f4d02e](f17270f4d02e4ca6__libcrypto.so.1.1/README.md) | 共享库 · AES\_cfb128\_encrypt、AES\_cfb1\_encrypt、AES\_cfb8\_encrypt | 5385 | 3833 | 0 | 0 | 0 | 146 | 0 | 146 |
+| [libcrypto.so.1.1 · f17270f4d02e](f17270f4d02e4ca6__libcrypto.so.1.1/README.md) | 共享库 | 5385 | 3826 | 0 | 0 | 0 | 146 | 0 | 146 |
 | [libdevice\_manager.so.2.0.6 · f1b5c7880663](f1b5c78806633bc6__libdevice_manager.so.2.0.6/README.md) | 共享库 · startup、shutdown | 154 | 23 | 0 | 0 | 0 | 3 | 0 | 3 |
 | [capi.so · f212aa779813](f212aa779813dd9c__capi.so/README.md) | 共享库 · bind\_engine | 10 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libdirectfb\_tslib.so · f26488b30620](f26488b306200f41__libdirectfb_tslib.so/README.md) | 共享库 | 56 | 9 | 0 | 0 | 0 | 1 | 0 | 1 |

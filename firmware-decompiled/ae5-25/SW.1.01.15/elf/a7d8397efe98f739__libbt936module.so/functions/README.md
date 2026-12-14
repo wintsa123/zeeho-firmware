@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 334 · 未确认 62 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 334 · 未确认 61 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 建议从 0x1675c → 0x16760 → 0x1678c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -18,7 +18,7 @@
 | --- | --- | --- | --- | --- |
 | [0x15e30](0x15e30.c) | `_DT_INIT` | 将调用转交给 entry。 | 已注释 | — |
 | [0x15e50](0x15e50.c) | `BT936Plugin::getBT936Module` | 通过过程链接表转发对 BT936Plugin::getBT936Module 的调用。 | 已注释 | — |
-| [0x15e5c](0x15e5c.c) | `__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::~_Save_errno` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x15e5c](0x15e5c.c) | `__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::~_Save_errno` | 经 GOT 槽 0x32010 转发到 字符串转数值的内部包装，本件的实现位于 0x1685e，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x15e68](0x15e68.c) | `<EXTERNAL>::BT936Control::getThreadRun` | 通过过程链接表转发对 BT936Control::getThreadRun 的调用。 | 已注释 | — |
 | [0x15e74](0x15e74.c) | `<EXTERNAL>::std::__cxx11::string::_M_dispose` | 通过过程链接表转发对 std::\_\_cxx11::string::\_M\_dispose 的调用。 | 已注释 | — |
 | [0x15e80](0x15e80.c) | `<EXTERNAL>::QString::indexOf` | 通过过程链接表转发对 QString::indexOf 的调用。 | 已注释 | — |

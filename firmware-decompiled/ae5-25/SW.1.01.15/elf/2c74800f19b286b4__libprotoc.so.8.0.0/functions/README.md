@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,367 · 未确认 468 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
+正文 1,367 · 未确认 446 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
 
 建议从 0x3647c → 0x36480 → 0x36494 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -91,7 +91,7 @@
 | [0x345d4](0x345d4.c) | `google::protobuf::compiler::java::MessageFieldGenerator::PrintNestedBuilderFunction` | 通过过程链接表转发对 google::protobuf::compiler::java::MessageFieldGenerator::PrintNestedBuilderFunction 的调用。 | 已注释 | — |
 | [0x345e0](0x345e0.c) | `google::protobuf::compiler::java::ExtensionGenerator::~ExtensionGenerator` | 通过过程链接表转发对 google::protobuf::compiler::java::ExtensionGenerator::\~ExtensionGenerator 的调用。 | 已注释 | — |
 | [0x345ec](0x345ec.c) | `google::protobuf::compiler::CommandLineInterface::MakeInputsBeProtoPathRelative` | 通过过程链接表转发对 google::protobuf::compiler::CommandLineInterface::MakeInputsBeProtoPathRelative 的调用。 | 已注释 | — |
-| [0x345f8](0x345f8.c) | `google::protobuf::compiler::python::Generator::ModuleLevelServiceDescriptorName[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x345f8](0x345f8.c) | `google::protobuf::compiler::python::Generator::ModuleLevelServiceDescriptorName[abi:cxx11]` | 经 GOT 槽 0xa1138 转发到 google::protobuf::compiler::python::Generator::ModuleLevelServiceDescriptorName，本件的实现位于 0x69904，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x34610](0x34610.c) | `<EXTERNAL>::google::protobuf::compiler::DiskSourceTree::DiskSourceTree` | 通过过程链接表转发对 google::protobuf::compiler::DiskSourceTree::DiskSourceTree 的调用。 | 已注释 | — |
 | [0x3461c](0x3461c.c) | `google::protobuf::compiler::python::Generator::PrintTopLevelExtensions` | 通过过程链接表转发对 google::protobuf::compiler::python::Generator::PrintTopLevelExtensions 的调用。 | 已注释 | — |
 | [0x34628](0x34628.c) | `google::protobuf::compiler::cpp::FileGenerator::~FileGenerator` | 通过过程链接表转发对 google::protobuf::compiler::cpp::FileGenerator::\~FileGenerator 的调用。 | 已注释 | — |
@@ -121,8 +121,8 @@
 | [0x3474c](0x3474c.c) | `<EXTERNAL>::google::protobuf::EnumDescriptorProto::~EnumDescriptorProto` | 通过过程链接表转发对 google::protobuf::EnumDescriptorProto::\~EnumDescriptorProto 的调用。 | 已注释 | — |
 | [0x34758](0x34758.c) | `google::protobuf::compiler::CommandLineInterface::InterpretArgument` | 通过过程链接表转发对 google::protobuf::compiler::CommandLineInterface::InterpretArgument 的调用。 | 已注释 | — |
 | [0x34764](0x34764.c) | `google::protobuf::compiler::python::Generator::FixOptionsForField` | 通过过程链接表转发对 google::protobuf::compiler::python::Generator::FixOptionsForField 的调用。 | 已注释 | — |
-| [0x34770](0x34770.c) | `google::protobuf::compiler::protobuf_AddDesc_google_2fprotobuf_2fcompiler_2fplugin_2eproto` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
-| [0x34774](0x34774.c) | `google::protobuf::compiler::protobuf_AddDesc_google_2fprotobuf_2fcompiler_2fplugin_2eproto` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x34770](0x34770.c) | `google::protobuf::compiler::protobuf_AddDesc_google_2fprotobuf_2fcompiler_2fplugin_2eproto` | 先以 BX PC 切至 ARM，经 GOT 槽 0xa11b4 转发到 google::protobuf::compiler::protobuf\_AddDesc\_google\_2fprotobuf\_2fcompiler\_2fplugin\_2eproto，本件的实现位于 0x3ee28，实际绑定由动态链接器决定。 | 已确认（静态） | — |
+| [0x34774](0x34774.c) | `google::protobuf::compiler::protobuf_AddDesc_google_2fprotobuf_2fcompiler_2fplugin_2eproto` | 经 GOT 槽 0xa11b4 转发到 google::protobuf::compiler::protobuf\_AddDesc\_google\_2fprotobuf\_2fcompiler\_2fplugin\_2eproto，本件的实现位于 0x3ee28，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x34780](0x34780.c) | `<EXTERNAL>::google::protobuf::io::FileInputStream::FileInputStream` | 通过过程链接表转发对 google::protobuf::io::FileInputStream::FileInputStream 的调用。 | 已注释 | — |
 | [0x3478c](0x3478c.c) | `<EXTERNAL>::google::protobuf::FileDescriptorProto::MergeFrom` | 通过过程链接表转发对 google::protobuf::FileDescriptorProto::MergeFrom 的调用。 | 已注释 | — |
 | [0x34798](0x34798.c) | `std::vector<google::protobuf::FieldDescriptor_const*,std::allocator<google::protobuf::FieldDescriptor_const*>>::_M_range_insert<__gnu_cxx::__normal_iterator<google::protobuf::FieldDescriptor_const*const*,std::vector<google::protobuf::FieldDescriptor_const*,std::allocator<google::protobuf::FieldDescriptor_const*>>>>` | 通过过程链接表转发对 std::vector::\_M\_range\_insert 的调用。 | 已注释 | — |
@@ -131,7 +131,7 @@
 | [0x347bc](0x347bc.c) | `<EXTERNAL>::google::protobuf::ServiceDescriptor::GetSourceLocation` | 通过过程链接表转发对 google::protobuf::ServiceDescriptor::GetSourceLocation 的调用。 | 已注释 | — |
 | [0x347c8](0x347c8.c) | `google::protobuf::compiler::java::ServiceGenerator::GenerateNewReflectiveServiceMethod` | 通过过程链接表转发对 google::protobuf::compiler::java::ServiceGenerator::GenerateNewReflectiveServiceMethod 的调用。 | 已注释 | — |
 | [0x347d4](0x347d4.c) | `google::protobuf::compiler::cpp::EnumFieldGenerator::~EnumFieldGenerator` | 通过过程链接表转发对 google::protobuf::compiler::cpp::EnumFieldGenerator::\~EnumFieldGenerator 的调用。 | 已注释 | — |
-| [0x347e0](0x347e0.c) | `google::protobuf::compiler::cpp::RepeatedPrimitiveFieldGenerator::~RepeatedPrimitiveFieldGenerator` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x347e0](0x347e0.c) | `google::protobuf::compiler::cpp::RepeatedPrimitiveFieldGenerator::~RepeatedPrimitiveFieldGenerator` | 经 GOT 槽 0xa11d8 转发到 google::protobuf::compiler::cpp::RepeatedPrimitiveFieldGenerator::\~RepeatedPrimitiveFieldGenerator，本件的实现位于 0x4f34c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x347ec](0x347ec.c) | `<EXTERNAL>::google::protobuf::io::Printer::Print` | 通过过程链接表转发对 google::protobuf::io::Printer::Print 的调用。 | 已注释 | — |
 | [0x347f8](0x347f8.c) | `google::protobuf::SourceLocation::~SourceLocation` | 通过过程链接表转发对 google::protobuf::SourceLocation::\~SourceLocation 的调用。 | 已注释 | — |
 | [0x34814](0x34814.c) | `<EXTERNAL>::google::protobuf::strings::Substitute[abi:cxx11]` | 通过过程链接表转发对 google::protobuf::strings::Substitute\[abi:cxx11\] 的调用。 | 已注释 | — |
@@ -197,9 +197,9 @@
 | [0x34b0c](0x34b0c.c) | `google::protobuf::compiler::java::GenerateSetBitToLocal[abi:cxx11]` | 通过过程链接表转发对 google::protobuf::compiler::java::GenerateSetBitToLocal\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x34b18](0x34b18.c) | `google::protobuf::compiler::java::ServiceGenerator::GenerateCallBlockingMethod` | 通过过程链接表转发对 google::protobuf::compiler::java::ServiceGenerator::GenerateCallBlockingMethod 的调用。 | 已注释 | — |
 | [0x34b24](0x34b24.c) | `google::protobuf::compiler::CommandLineInterface::PrintHelpText` | 通过过程链接表转发对 google::protobuf::compiler::CommandLineInterface::PrintHelpText 的调用。 | 已注释 | — |
-| [0x34b30](0x34b30.c) | `google::protobuf::compiler::cpp::MessageGenerator::GenerateSerializeWithCachedSizesToArray` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x34b30](0x34b30.c) | `google::protobuf::compiler::cpp::MessageGenerator::GenerateSerializeWithCachedSizesToArray` | 经 GOT 槽 0xa12ec 转发到 google::protobuf::compiler::cpp::MessageGenerator::GenerateSerializeWithCachedSizesToArray，本件的实现位于 0x4c5c4，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x34b3c](0x34b3c.c) | `<EXTERNAL>::google::protobuf::MessageLite::ParseFromString` | 通过过程链接表转发对 google::protobuf::MessageLite::ParseFromString 的调用。 | 已注释 | — |
-| [0x34b48](0x34b48.c) | `google::protobuf::compiler::java::RepeatedStringFieldGenerator::RepeatedStringFieldGenerator` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x34b48](0x34b48.c) | `google::protobuf::compiler::java::RepeatedStringFieldGenerator::RepeatedStringFieldGenerator` | 经 GOT 槽 0xa12f4 转发到 google::protobuf::compiler::java::RepeatedStringFieldGenerator::RepeatedStringFieldGenerator，本件的实现位于 0x67e84，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x34b54](0x34b54.c) | `google::protobuf::compiler::cpp::ExtensionGenerator::GenerateDefinition` | 通过过程链接表转发对 google::protobuf::compiler::cpp::ExtensionGenerator::GenerateDefinition 的调用。 | 已注释 | — |
 | [0x34b60](0x34b60.c) | `<EXTERNAL>::google::protobuf::io::Printer::Outdent` | 通过过程链接表转发对 google::protobuf::io::Printer::Outdent 的调用。 | 已注释 | — |
 | [0x34b6c](0x34b6c.c) | `<EXTERNAL>::google::protobuf::internal::WireFormat::ComputeUnknownFieldsSize` | 通过过程链接表转发对 google::protobuf::internal::WireFormat::ComputeUnknownFieldsSize 的调用。 | 已注释 | — |
@@ -282,14 +282,14 @@
 | [0x34f2c](0x34f2c.c) | `<EXTERNAL>::execv` | 通过过程链接表转发对 execv 的调用。 | 已注释 | — |
 | [0x34f38](0x34f38.c) | `google::protobuf::compiler::python::Generator::ModuleLevelDescriptorName<google::protobuf::Descriptor>` | 通过过程链接表转发对 google::protobuf::compiler::python::Generator::ModuleLevelDescriptorName 的调用。 | 已注释 | — |
 | [0x34f44](0x34f44.c) | `google::protobuf::compiler::cpp::MessageGenerator::GenerateMergeFromCodedStream` | 通过过程链接表转发对 google::protobuf::compiler::cpp::MessageGenerator::GenerateMergeFromCodedStream 的调用。 | 已注释 | — |
-| [0x34f50](0x34f50.c) | `google::protobuf::compiler::java::RepeatedMessageFieldGenerator::~RepeatedMessageFieldGenerator` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x34f50](0x34f50.c) | `google::protobuf::compiler::java::RepeatedMessageFieldGenerator::~RepeatedMessageFieldGenerator` | 经 GOT 槽 0xa1448 转发到 google::protobuf::compiler::java::RepeatedMessageFieldGenerator::\~RepeatedMessageFieldGenerator，本件的实现位于 0x5f614，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x34f5c](0x34f5c.c) | `<EXTERNAL>::memcpy` | 通过过程链接表转发对 memcpy 的调用。 | 已注释 | — |
 | [0x34f68](0x34f68.c) | `google::protobuf::compiler::python::Generator::PrintFieldDescriptor` | 通过过程链接表转发对 google::protobuf::compiler::python::Generator::PrintFieldDescriptor 的调用。 | 已注释 | — |
 | [0x34f74](0x34f74.c) | `<EXTERNAL>::google::protobuf::Descriptor::CopyTo` | 通过过程链接表转发对 google::protobuf::Descriptor::CopyTo 的调用。 | 已注释 | — |
 | [0x34f80](0x34f80.c) | `google::protobuf::compiler::java::FieldGenerator::~FieldGenerator` | 通过过程链接表转发对 google::protobuf::compiler::java::FieldGenerator::\~FieldGenerator 的调用。 | 已注释 | — |
 | [0x34f8c](0x34f8c.c) | `google::protobuf::compiler::GeneratorContext::~GeneratorContext` | 通过过程链接表转发对 google::protobuf::compiler::GeneratorContext::\~GeneratorContext 的调用。 | 已注释 | — |
 | [0x34f98](0x34f98.c) | `google::protobuf::compiler::ZipWriter::ZipWriter` | 通过过程链接表转发对 google::protobuf::compiler::ZipWriter::ZipWriter 的调用。 | 已注释 | — |
-| [0x34fa4](0x34fa4.c) | `google::protobuf::compiler::java::RepeatedPrimitiveFieldGenerator::RepeatedPrimitiveFieldGenerator` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x34fa4](0x34fa4.c) | `google::protobuf::compiler::java::RepeatedPrimitiveFieldGenerator::RepeatedPrimitiveFieldGenerator` | 经 GOT 槽 0xa1464 转发到 google::protobuf::compiler::java::RepeatedPrimitiveFieldGenerator::RepeatedPrimitiveFieldGenerator，本件的实现位于 0x63a0c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x34fb0](0x34fb0.c) | `std::_Rb_tree<google::protobuf::FileDescriptor_const*,google::protobuf::FileDescriptor_const*,std::_Identity<google::protobuf::FileDescriptor_const*>,std::less<google::protobuf::FileDescriptor_const*>,std::allocator<google::protobuf::FileDescriptor_const*>>::_M_insert_unique<google::protobuf::FileDescriptor_const*const&>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_insert\_unique 的调用。 | 已注释 | — |
 | [0x34fbc](0x34fbc.c) | `google::protobuf::compiler::CodeGeneratorResponse_File::CodeGeneratorResponse_File` | 通过过程链接表转发对 google::protobuf::compiler::CodeGeneratorResponse\_File::CodeGeneratorResponse\_File 的调用。 | 已注释 | — |
 | [0x34fc8](0x34fc8.c) | `google::protobuf::compiler::java::AllAscii` | 通过过程链接表转发对 google::protobuf::compiler::java::AllAscii 的调用。 | 已注释 | — |
@@ -322,7 +322,7 @@
 | [0x3510c](0x3510c.c) | `google::protobuf::compiler::java::FieldGenerator::~FieldGenerator` | 通过过程链接表转发对 google::protobuf::compiler::java::FieldGenerator::\~FieldGenerator 的调用。 | 已注释 | — |
 | [0x35118](0x35118.c) | `<EXTERNAL>::google::protobuf::UnknownFieldSet::~UnknownFieldSet` | 通过过程链接表转发对 google::protobuf::UnknownFieldSet::\~UnknownFieldSet 的调用。 | 已注释 | — |
 | [0x35124](0x35124.c) | `google::protobuf::compiler::cpp::MessageGenerator::GenerateSerializeWithCachedSizes` | 通过过程链接表转发对 google::protobuf::compiler::cpp::MessageGenerator::GenerateSerializeWithCachedSizes 的调用。 | 已注释 | — |
-| [0x35134](0x35134.c) | `google::protobuf::compiler::java::RepeatedMessageFieldGenerator::PrintNestedBuilderCondition` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x35134](0x35134.c) | `google::protobuf::compiler::java::RepeatedMessageFieldGenerator::PrintNestedBuilderCondition` | 经 GOT 槽 0xa14e8 转发到 google::protobuf::compiler::java::RepeatedMessageFieldGenerator::PrintNestedBuilderCondition，本件的实现位于 0x5f19c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x35140](0x35140.c) | `google::protobuf::compiler::cpp::PrimitiveTypeName` | 通过过程链接表转发对 google::protobuf::compiler::cpp::PrimitiveTypeName 的调用。 | 已注释 | — |
 | [0x3514c](0x3514c.c) | `google::protobuf::compiler::cpp::MessageGenerator::GenerateClear` | 通过过程链接表转发对 google::protobuf::compiler::cpp::MessageGenerator::GenerateClear 的调用。 | 已注释 | — |
 | [0x35158](0x35158.c) | `<EXTERNAL>::google::protobuf::internal::ReflectionOps::Merge` | 通过过程链接表转发对 google::protobuf::internal::ReflectionOps::Merge 的调用。 | 已注释 | — |
@@ -384,7 +384,7 @@
 | [0x35414](0x35414.c) | `<EXTERNAL>::std::__cxx11::string::_M_replace_aux` | 通过过程链接表转发对 std::\_\_cxx11::string::\_M\_replace\_aux 的调用。 | 已注释 | — |
 | [0x35420](0x35420.c) | `std::vector<google::protobuf::FieldDescriptor_const*,std::allocator<google::protobuf::FieldDescriptor_const*>>::_M_realloc_insert<google::protobuf::FieldDescriptor_const*const&>` | 通过过程链接表转发对 std::vector::\_M\_realloc\_insert 的调用。 | 已注释 | — |
 | [0x3542c](0x3542c.c) | `google::protobuf::compiler::cpp::ServiceGenerator::GenerateInterface` | 通过过程链接表转发对 google::protobuf::compiler::cpp::ServiceGenerator::GenerateInterface 的调用。 | 已注释 | — |
-| [0x35438](0x35438.c) | `google::protobuf::compiler::java::ServiceGenerator::GenerateNewReflectiveBlockingServiceMethod` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x35438](0x35438.c) | `google::protobuf::compiler::java::ServiceGenerator::GenerateNewReflectiveBlockingServiceMethod` | 经 GOT 槽 0xa15e4 转发到 google::protobuf::compiler::java::ServiceGenerator::GenerateNewReflectiveBlockingServiceMethod，本件的实现位于 0x64884，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x35444](0x35444.c) | `<EXTERNAL>::google::protobuf::EnumValueDescriptor::DebugString[abi:cxx11]` | 通过过程链接表转发对 google::protobuf::EnumValueDescriptor::DebugString\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x35450](0x35450.c) | `google::protobuf::compiler::cpp::RepeatedEnumFieldGenerator::RepeatedEnumFieldGenerator` | 通过过程链接表转发对 google::protobuf::compiler::cpp::RepeatedEnumFieldGenerator::RepeatedEnumFieldGenerator 的调用。 | 已注释 | — |
 | [0x3545c](0x3545c.c) | `google::protobuf::compiler::python::Generator::PrintMessageDescriptors` | 通过过程链接表转发对 google::protobuf::compiler::python::Generator::PrintMessageDescriptors 的调用。 | 已注释 | — |
@@ -413,10 +413,10 @@
 | [0x35570](0x35570.c) | `google::protobuf::compiler::CodeGeneratorResponse_File::default_instance` | 通过过程链接表转发对 google::protobuf::compiler::CodeGeneratorResponse\_File::default\_instance 的调用。 | 已注释 | — |
 | [0x3557c](0x3557c.c) | `google::protobuf::compiler::java::GetBitFieldNameForBit[abi:cxx11]` | 通过过程链接表转发对 google::protobuf::compiler::java::GetBitFieldNameForBit\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x35588](0x35588.c) | `<EXTERNAL>::google::protobuf::DynamicMessageFactory::~DynamicMessageFactory` | 通过过程链接表转发对 google::protobuf::DynamicMessageFactory::\~DynamicMessageFactory 的调用。 | 已注释 | — |
-| [0x35594](0x35594.c) | `google::protobuf::compiler::java::RepeatedMessageFieldGenerator::RepeatedMessageFieldGenerator` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x35594](0x35594.c) | `google::protobuf::compiler::java::RepeatedMessageFieldGenerator::RepeatedMessageFieldGenerator` | 经 GOT 槽 0xa1658 转发到 google::protobuf::compiler::java::RepeatedMessageFieldGenerator::RepeatedMessageFieldGenerator，本件的实现位于 0x61460，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x355a0](0x355a0.c) | `<EXTERNAL>::google::protobuf::internal::WireFormatLite::WriteMessageMaybeToArray` | 通过过程链接表转发对 google::protobuf::internal::WireFormatLite::WriteMessageMaybeToArray 的调用。 | 已注释 | — |
-| [0x355ac](0x355ac.c) | `google::protobuf::compiler::cpp::RepeatedMessageFieldGenerator::RepeatedMessageFieldGenerator` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
-| [0x355b8](0x355b8.c) | `google::protobuf::compiler::cpp::RepeatedPrimitiveFieldGenerator::RepeatedPrimitiveFieldGenerator` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x355ac](0x355ac.c) | `google::protobuf::compiler::cpp::RepeatedMessageFieldGenerator::RepeatedMessageFieldGenerator` | 经 GOT 槽 0xa1660 转发到 google::protobuf::compiler::cpp::RepeatedMessageFieldGenerator::RepeatedMessageFieldGenerator，本件的实现位于 0x4eefc，实际绑定由动态链接器决定。 | 已确认（静态） | — |
+| [0x355b8](0x355b8.c) | `google::protobuf::compiler::cpp::RepeatedPrimitiveFieldGenerator::RepeatedPrimitiveFieldGenerator` | 经 GOT 槽 0xa1664 转发到 google::protobuf::compiler::cpp::RepeatedPrimitiveFieldGenerator::RepeatedPrimitiveFieldGenerator，本件的实现位于 0x4fb14，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x355c4](0x355c4.c) | `google::protobuf::compiler::java::FileGenerator::Validate` | 通过过程链接表转发对 google::protobuf::compiler::java::FileGenerator::Validate 的调用。 | 已注释 | — |
 | [0x355d0](0x355d0.c) | `google::protobuf::compiler::java::MessageGenerator::MessageGenerator` | 通过过程链接表转发对 google::protobuf::compiler::java::MessageGenerator::MessageGenerator 的调用。 | 已注释 | — |
 | [0x355dc](0x355dc.c) | `google::protobuf::compiler::java::MessageGenerator::~MessageGenerator` | 通过过程链接表转发对 google::protobuf::compiler::java::MessageGenerator::\~MessageGenerator 的调用。 | 已注释 | — |
@@ -449,7 +449,7 @@
 | [0x35720](0x35720.c) | `google::protobuf::compiler::cpp::StaticInitializersForced` | 通过过程链接表转发对 google::protobuf::compiler::cpp::StaticInitializersForced 的调用。 | 已注释 | — |
 | [0x3572c](0x3572c.c) | `<EXTERNAL>::google::protobuf::FileDescriptorProto::GetMetadata` | 通过过程链接表转发对 google::protobuf::FileDescriptorProto::GetMetadata 的调用。 | 已注释 | — |
 | [0x35738](0x35738.c) | `google::protobuf::compiler::cpp::ServiceGenerator::GenerateDeclarations` | 通过过程链接表转发对 google::protobuf::compiler::cpp::ServiceGenerator::GenerateDeclarations 的调用。 | 已注释 | — |
-| [0x35744](0x35744.c) | `google::protobuf::compiler::CommandLineInterface::GeneratorContextImpl::GeneratorContextImpl` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x35744](0x35744.c) | `google::protobuf::compiler::CommandLineInterface::GeneratorContextImpl::GeneratorContextImpl` | 经 GOT 槽 0xa16e8 转发到 google::protobuf::compiler::CommandLineInterface::GeneratorContextImpl::GeneratorContextImpl，本件的实现位于 0x36b08，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x35754](0x35754.c) | `<EXTERNAL>::memmove` | 通过过程链接表转发对 memmove 的调用。 | 已注释 | — |
 | [0x35760](0x35760.c) | `google::protobuf::compiler::java::MessageGenerator::GenerateDescriptorMethods` | 通过过程链接表转发对 google::protobuf::compiler::java::MessageGenerator::GenerateDescriptorMethods 的调用。 | 已注释 | — |
 | [0x3576c](0x3576c.c) | `<EXTERNAL>::google::protobuf::compiler::Importer::~Importer` | 通过过程链接表转发对 google::protobuf::compiler::Importer::\~Importer 的调用。 | 已注释 | — |
@@ -516,7 +516,7 @@
 | [0x35a58](0x35a58.c) | `google::protobuf::compiler::cpp::MessageGenerator::GenerateDescriptorInitializer` | 通过过程链接表转发对 google::protobuf::compiler::cpp::MessageGenerator::GenerateDescriptorInitializer 的调用。 | 已注释 | — |
 | [0x35a64](0x35a64.c) | `google::protobuf::compiler::python::Generator::FixOptionsForEnum` | 通过过程链接表转发对 google::protobuf::compiler::python::Generator::FixOptionsForEnum 的调用。 | 已注释 | — |
 | [0x35a70](0x35a70.c) | `google::protobuf::compiler::python::Generator::PrintSerializedPbInterval<google::protobuf::EnumDescriptor,google::protobuf::EnumDescriptorProto>` | 通过过程链接表转发对 google::protobuf::compiler::python::Generator::PrintSerializedPbInterval 的调用。 | 已注释 | — |
-| [0x35a7c](0x35a7c.c) | `google::protobuf::compiler::java::RepeatedStringFieldGenerator::~RepeatedStringFieldGenerator` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x35a7c](0x35a7c.c) | `google::protobuf::compiler::java::RepeatedStringFieldGenerator::~RepeatedStringFieldGenerator` | 经 GOT 槽 0xa17f8 转发到 google::protobuf::compiler::java::RepeatedStringFieldGenerator::\~RepeatedStringFieldGenerator，本件的实现位于 0x661ac，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x35a88](0x35a88.c) | `<EXTERNAL>::google::protobuf::internal::VerifyVersion` | 通过过程链接表转发对 google::protobuf::internal::VerifyVersion 的调用。 | 已注释 | — |
 | [0x35a94](0x35a94.c) | `<EXTERNAL>::google::protobuf::DescriptorPool::FindFileByName` | 通过过程链接表转发对 google::protobuf::DescriptorPool::FindFileByName 的调用。 | 已注释 | — |
 | [0x35aa0](0x35aa0.c) | `google::protobuf::compiler::python::Generator::PrintExtensionsInDescriptor` | 通过过程链接表转发对 google::protobuf::compiler::python::Generator::PrintExtensionsInDescriptor 的调用。 | 已注释 | — |
@@ -535,7 +535,7 @@
 | [0x35b3c](0x35b3c.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string*>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string*>>>::_M_get_insert_hint_unique_pos` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_get\_insert\_hint\_unique\_pos 的调用。 | 已注释 | — |
 | [0x35b48](0x35b48.c) | `<EXTERNAL>::std::ios::clear` | 通过过程链接表转发对 std::ios::clear 的调用。 | 已注释 | — |
 | [0x35b54](0x35b54.c) | `<EXTERNAL>::google::protobuf::TextFormat::Parser::~Parser` | 通过过程链接表转发对 google::protobuf::TextFormat::Parser::\~Parser 的调用。 | 已注释 | — |
-| [0x35b60](0x35b60.c) | `google::protobuf::compiler::cpp::RepeatedMessageFieldGenerator::~RepeatedMessageFieldGenerator` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x35b60](0x35b60.c) | `google::protobuf::compiler::cpp::RepeatedMessageFieldGenerator::~RepeatedMessageFieldGenerator` | 经 GOT 槽 0xa1844 转发到 google::protobuf::compiler::cpp::RepeatedMessageFieldGenerator::\~RepeatedMessageFieldGenerator，本件的实现位于 0x4ea4c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x35b6c](0x35b6c.c) | `google::protobuf::compiler::cpp::MessageGenerator::GenerateStructors` | 通过过程链接表转发对 google::protobuf::compiler::cpp::MessageGenerator::GenerateStructors 的调用。 | 已注释 | — |
 | [0x35b78](0x35b78.c) | `google::protobuf::compiler::cpp::MessageGenerator::GenerateClassMethods` | 通过过程链接表转发对 google::protobuf::compiler::cpp::MessageGenerator::GenerateClassMethods 的调用。 | 已注释 | — |
 | [0x35b84](0x35b84.c) | `google::protobuf::compiler::ZipWriter::~ZipWriter` | 通过过程链接表转发对 google::protobuf::compiler::ZipWriter::\~ZipWriter 的调用。 | 已注释 | — |
@@ -547,7 +547,7 @@
 | [0x35bcc](0x35bcc.c) | `google::protobuf::compiler::cpp::EnumGenerator::GenerateDefinition` | 通过过程链接表转发对 google::protobuf::compiler::cpp::EnumGenerator::GenerateDefinition 的调用。 | 已注释 | — |
 | [0x35bd8](0x35bd8.c) | `<EXTERNAL>::std::__cxx11::string::_M_create` | 通过过程链接表转发对 std::\_\_cxx11::string::\_M\_create 的调用。 | 已注释 | — |
 | [0x35be4](0x35be4.c) | `<EXTERNAL>::google::protobuf::Descriptor::FindFieldByCamelcaseName` | 通过过程链接表转发对 google::protobuf::Descriptor::FindFieldByCamelcaseName 的调用。 | 已注释 | — |
-| [0x35bf0](0x35bf0.c) | `google::protobuf::compiler::CommandLineInterface::GeneratorContextImpl::~GeneratorContextImpl` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x35bf0](0x35bf0.c) | `google::protobuf::compiler::CommandLineInterface::GeneratorContextImpl::~GeneratorContextImpl` | 经 GOT 槽 0xa1874 转发到 google::protobuf::compiler::CommandLineInterface::GeneratorContextImpl::\~GeneratorContextImpl，本件的实现位于 0x37118，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x35bfc](0x35bfc.c) | `<EXTERNAL>::google::protobuf::io::CodedInputStream::PushLimit` | 通过过程链接表转发对 google::protobuf::io::CodedInputStream::PushLimit 的调用。 | 已注释 | — |
 | [0x35c08](0x35c08.c) | `google::protobuf::compiler::python::Generator::OptionsValue` | 通过过程链接表转发对 google::protobuf::compiler::python::Generator::OptionsValue 的调用。 | 已注释 | — |
 | [0x35c14](0x35c14.c) | `google::protobuf::compiler::cpp::PrimitiveFieldGenerator::~PrimitiveFieldGenerator` | 通过过程链接表转发对 google::protobuf::compiler::cpp::PrimitiveFieldGenerator::\~PrimitiveFieldGenerator 的调用。 | 已注释 | — |
@@ -565,18 +565,18 @@
 | [0x35cac](0x35cac.c) | `<EXTERNAL>::google::protobuf::CEscape` | 通过过程链接表转发对 google::protobuf::CEscape 的调用。 | 已注释 | — |
 | [0x35cb8](0x35cb8.c) | `<EXTERNAL>::google::protobuf::TextFormat::Parser::Parser` | 通过过程链接表转发对 google::protobuf::TextFormat::Parser::Parser 的调用。 | 已注释 | — |
 | [0x35cc4](0x35cc4.c) | `google::protobuf::compiler::java::ServiceGenerator::~ServiceGenerator` | 通过过程链接表转发对 google::protobuf::compiler::java::ServiceGenerator::\~ServiceGenerator 的调用。 | 已注释 | — |
-| [0x35cd0](0x35cd0.c) | `google::protobuf::compiler::java::RepeatedPrimitiveFieldGenerator::~RepeatedPrimitiveFieldGenerator` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x35cd0](0x35cd0.c) | `google::protobuf::compiler::java::RepeatedPrimitiveFieldGenerator::~RepeatedPrimitiveFieldGenerator` | 经 GOT 槽 0xa18bc 转发到 google::protobuf::compiler::java::RepeatedPrimitiveFieldGenerator::\~RepeatedPrimitiveFieldGenerator，本件的实现位于 0x61d80，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x35cdc](0x35cdc.c) | `google::protobuf::compiler::cpp::EnumGenerator::GenerateSymbolImports` | 通过过程链接表转发对 google::protobuf::compiler::cpp::EnumGenerator::GenerateSymbolImports 的调用。 | 已注释 | — |
 | [0x35ce8](0x35ce8.c) | `<EXTERNAL>::operator.delete[]` | 通过过程链接表转发对 operator.delete\[\] 的调用。 | 已注释 | — |
 | [0x35cf8](0x35cf8.c) | `<EXTERNAL>::std::__cxx11::string::_M_assign` | 通过过程链接表转发对 std::\_\_cxx11::string::\_M\_assign 的调用。 | 已注释 | — |
-| [0x35d04](0x35d04.c) | `google::protobuf::compiler::java::RepeatedMessageFieldGenerator::PrintNestedBuilderFunction` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x35d04](0x35d04.c) | `google::protobuf::compiler::java::RepeatedMessageFieldGenerator::PrintNestedBuilderFunction` | 经 GOT 槽 0xa18cc 转发到 google::protobuf::compiler::java::RepeatedMessageFieldGenerator::PrintNestedBuilderFunction，本件的实现位于 0x5f25c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x35d10](0x35d10.c) | `std::_Hashtable<google::protobuf::Descriptor_const*,google::protobuf::Descriptor_const*,std::allocator<google::protobuf::Descriptor_const*>,std::__detail::_Identity,std::equal_to<google::protobuf::Descriptor_const*>,google::protobuf::hash<google::protobuf::Descriptor_const*>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_rehash` | 通过过程链接表转发对 std::\_Hashtable::\_M\_rehash 的调用。 | 已注释 | — |
 | [0x35d1c](0x35d1c.c) | `google::protobuf::compiler::cpp::MessageGenerator::GenerateByteSize` | 通过过程链接表转发对 google::protobuf::compiler::cpp::MessageGenerator::GenerateByteSize 的调用。 | 已注释 | — |
 | [0x35d28](0x35d28.c) | `std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,google::protobuf::compiler::CommandLineInterface::GeneratorContextImpl*>,std::allocator<std::pair<std::__cxx11::string_const,google::protobuf::compiler::CommandLineInterface::GeneratorContextImpl*>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,google::protobuf::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::~_Hashtable` | 通过过程链接表转发对 std::\_Hashtable::\~\_Hashtable 的调用。 | 已注释 | — |
-| [0x35d34](0x35d34.c) | `google::protobuf::compiler::cpp::RepeatedStringFieldGenerator::~RepeatedStringFieldGenerator` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x35d34](0x35d34.c) | `google::protobuf::compiler::cpp::RepeatedStringFieldGenerator::~RepeatedStringFieldGenerator` | 经 GOT 槽 0xa18dc 转发到 google::protobuf::compiler::cpp::RepeatedStringFieldGenerator::\~RepeatedStringFieldGenerator，本件的实现位于 0x52300，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x35d40](0x35d40.c) | `<EXTERNAL>::google::protobuf::DescriptorPool::BuildFile` | 通过过程链接表转发对 google::protobuf::DescriptorPool::BuildFile 的调用。 | 已注释 | — |
 | [0x35d4c](0x35d4c.c) | `google::protobuf::compiler::java::StringFieldGenerator::StringFieldGenerator` | 通过过程链接表转发对 google::protobuf::compiler::java::StringFieldGenerator::StringFieldGenerator 的调用。 | 已注释 | — |
-| [0x35d58](0x35d58.c) | `google::protobuf::compiler::cpp::MessageGenerator::GenerateGetEnumDescriptorSpecializations` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x35d58](0x35d58.c) | `google::protobuf::compiler::cpp::MessageGenerator::GenerateGetEnumDescriptorSpecializations` | 经 GOT 槽 0xa18e8 转发到 google::protobuf::compiler::cpp::MessageGenerator::GenerateGetEnumDescriptorSpecializations，本件的实现位于 0x49b28，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x35d64](0x35d64.c) | `google::protobuf::compiler::cpp::SuperClassName[abi:cxx11]` | 通过过程链接表转发对 google::protobuf::compiler::cpp::SuperClassName\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x35d70](0x35d70.c) | `<EXTERNAL>::std::__cxx11::string::append` | 通过过程链接表转发对 std::\_\_cxx11::string::append 的调用。 | 已注释 | — |
 | [0x35d7c](0x35d7c.c) | `<EXTERNAL>::google::protobuf::Message::SerializeToFileDescriptor` | 通过过程链接表转发对 google::protobuf::Message::SerializeToFileDescriptor 的调用。 | 已注释 | — |
@@ -601,7 +601,7 @@
 | [0x35e88](0x35e88.c) | `google::protobuf::compiler::CommandLineInterface::GenerateOutput` | 通过过程链接表转发对 google::protobuf::compiler::CommandLineInterface::GenerateOutput 的调用。 | 已注释 | — |
 | [0x35e94](0x35e94.c) | `google::protobuf::compiler::python::Generator::PrintSerializedPbInterval<google::protobuf::Descriptor,google::protobuf::DescriptorProto>` | 通过过程链接表转发对 google::protobuf::compiler::python::Generator::PrintSerializedPbInterval 的调用。 | 已注释 | — |
 | [0x35ea0](0x35ea0.c) | `google::protobuf::compiler::java::MessageGenerator::GenerateInterface` | 通过过程链接表转发对 google::protobuf::compiler::java::MessageGenerator::GenerateInterface 的调用。 | 已注释 | — |
-| [0x35eac](0x35eac.c) | `google::protobuf::compiler::cpp::RepeatedStringFieldGenerator::RepeatedStringFieldGenerator` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x35eac](0x35eac.c) | `google::protobuf::compiler::cpp::RepeatedStringFieldGenerator::RepeatedStringFieldGenerator` | 经 GOT 槽 0xa1954 转发到 google::protobuf::compiler::cpp::RepeatedStringFieldGenerator::RepeatedStringFieldGenerator，本件的实现位于 0x52a5c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x35eb8](0x35eb8.c) | `google::protobuf::compiler::java::EscapeJavadoc` | 通过过程链接表转发对 google::protobuf::compiler::java::EscapeJavadoc 的调用。 | 已注释 | — |
 | [0x35ec4](0x35ec4.c) | `google::protobuf::compiler::java::FileGenerator::GenerateSiblings` | 通过过程链接表转发对 google::protobuf::compiler::java::FileGenerator::GenerateSiblings 的调用。 | 已注释 | — |
 | [0x35ed0](0x35ed0.c) | `google::protobuf::compiler::cpp::MessageFieldGenerator::MessageFieldGenerator` | 通过过程链接表转发对 google::protobuf::compiler::cpp::MessageFieldGenerator::MessageFieldGenerator 的调用。 | 已注释 | — |

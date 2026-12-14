@@ -9,7 +9,7 @@
     "external": 236,
     "entries": 1603,
     "functions": 1367,
-    "unconfirmed": 468,
+    "unconfirmed": 446,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -771,9 +771,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::python::Generator::ModuleLevelServiceDescriptorName[abi:cxx11]",
       "relative_path": "functions/0x345f8.c",
-      "sha256": "4b8b35112e8fc87efbe85e38b3baa8bcb6ef2c2108f0c75c5aaec90e90a517d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "11c114bf71758a5bffdca7f7b7b6d6ab5ff5a1c3a9f110cc6ee5ad716f2b06b8",
+      "status": "written",
+      "analysis_evidence": "0x345f8 起的两条 ADD 和 LDR PC 计算出 0xa1138，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x69904，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa1138 _ZNK6google8protobuf8compiler6python9Generator32ModuleLevelServiceDescriptorNameB5cxx11ERKNS0_17ServiceDescriptorE"
     },
     {
       "address": "0x34610",
@@ -1072,9 +1073,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::compiler::protobuf_AddDesc_google_2fprotobuf_2fcompiler_2fplugin_2eproto",
       "relative_path": "functions/0x34770.c",
-      "sha256": "179764d31c095854a8274aa1520c56db0e661ce31cfd742138602831dfd0b362",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a954c0f92335cf55b667be2ebae88219314f96cfa2d6ceeaa5efec0bfb707a4",
+      "status": "written",
+      "analysis_evidence": "0x34774 起的两条 ADD 和 LDR PC 计算出 0xa11b4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3ee28，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa11b4 _ZN6google8protobuf8compiler62protobuf_AddDesc_google_2fprotobuf_2fcompiler_2fplugin_2eprotoEv"
     },
     {
       "address": "0x34774",
@@ -1083,9 +1085,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::protobuf_AddDesc_google_2fprotobuf_2fcompiler_2fplugin_2eproto",
       "relative_path": "functions/0x34774.c",
-      "sha256": "5f8b59dd5cb159939753ae5f48e36c7a0a6a668f4e523e010a148e97a30c0b78",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a1e781a743c49972bfefa0d640efa9b234b9fd934bbbbb81c680c4c5be9b5e02",
+      "status": "written",
+      "analysis_evidence": "0x34774 起的两条 ADD 和 LDR PC 计算出 0xa11b4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3ee28，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa11b4 _ZN6google8protobuf8compiler62protobuf_AddDesc_google_2fprotobuf_2fcompiler_2fplugin_2eprotoEv"
     },
     {
       "address": "0x34780",
@@ -1174,9 +1177,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::cpp::RepeatedPrimitiveFieldGenerator::~RepeatedPrimitiveFieldGenerator",
       "relative_path": "functions/0x347e0.c",
-      "sha256": "3c0f82bd87b7909ef41e8bc5d2da65a0bb360f219341591da72b35e0da65ba63",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e140037a1dc758bdb9a6db4e37a0cda969dfcf1b695c47e84acfc03a7ca3029a",
+      "status": "written",
+      "analysis_evidence": "0x347e0 起的两条 ADD 和 LDR PC 计算出 0xa11d8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x4f34c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa11d8 _ZN6google8protobuf8compiler3cpp31RepeatedPrimitiveFieldGeneratorD1Ev"
     },
     {
       "address": "0x347ec",
@@ -1835,9 +1839,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::cpp::MessageGenerator::GenerateSerializeWithCachedSizesToArray",
       "relative_path": "functions/0x34b30.c",
-      "sha256": "1cceaf810e9b3aa355f7f61861817d2ca84e65c4a53222aa956f57c7afd1e016",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b224334c7c7efbf22b2d473bdfc9623e03be8324ccda5dc8a0f6332f7de8c8ce",
+      "status": "written",
+      "analysis_evidence": "0x34b30 起的两条 ADD 和 LDR PC 计算出 0xa12ec，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x4c5c4，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa12ec _ZN6google8protobuf8compiler3cpp16MessageGenerator39GenerateSerializeWithCachedSizesToArrayEPNS0_2io7PrinterE"
     },
     {
       "address": "0x34b3c",
@@ -1856,9 +1861,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::java::RepeatedStringFieldGenerator::RepeatedStringFieldGenerator",
       "relative_path": "functions/0x34b48.c",
-      "sha256": "23909aff07a4fd50f09d119db4bec3a84b1eabd56291ebdceaad3c12fb8e4af5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "41da173f7d5fe0d044b8b762cfd4d38065070e90418afb3608580c0a775c49f3",
+      "status": "written",
+      "analysis_evidence": "0x34b48 起的两条 ADD 和 LDR PC 计算出 0xa12f4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x67e84，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa12f4 _ZN6google8protobuf8compiler4java28RepeatedStringFieldGeneratorC1EPKNS0_15FieldDescriptorEii"
     },
     {
       "address": "0x34b54",
@@ -2687,9 +2693,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::java::RepeatedMessageFieldGenerator::~RepeatedMessageFieldGenerator",
       "relative_path": "functions/0x34f50.c",
-      "sha256": "82cfc85710836ea829ef5bbf5aedb432a1ebf1692b311392934644e322f87cbe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "287003636ff7386b2db0e9a57a589bb50911a38b5ca37826be276c5c05ab5f99",
+      "status": "written",
+      "analysis_evidence": "0x34f50 起的两条 ADD 和 LDR PC 计算出 0xa1448，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x5f614，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa1448 _ZN6google8protobuf8compiler4java29RepeatedMessageFieldGeneratorD1Ev"
     },
     {
       "address": "0x34f5c",
@@ -2758,9 +2765,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::java::RepeatedPrimitiveFieldGenerator::RepeatedPrimitiveFieldGenerator",
       "relative_path": "functions/0x34fa4.c",
-      "sha256": "d935e1b0a4435dd9e2469479e58875e2a6f44b616f9cb5fac4170071fb87b8e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e60691ade18dc61c710dbe8702642a3cb57d479a078bf3143864bc424922c4d",
+      "status": "written",
+      "analysis_evidence": "0x34fa4 起的两条 ADD 和 LDR PC 计算出 0xa1464，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x63a0c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa1464 _ZN6google8protobuf8compiler4java31RepeatedPrimitiveFieldGeneratorC1EPKNS0_15FieldDescriptorEii"
     },
     {
       "address": "0x34fb0",
@@ -3089,9 +3097,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::java::RepeatedMessageFieldGenerator::PrintNestedBuilderCondition",
       "relative_path": "functions/0x35134.c",
-      "sha256": "5c34649712a23d508b4d6a805be681de177639962be9b09d8ad66f18416d8bae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ddc57500ab23066d34389e3ea10637033a0138c2f82230a548274349e05cff6",
+      "status": "written",
+      "analysis_evidence": "0x35134 起的两条 ADD 和 LDR PC 计算出 0xa14e8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x5f19c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa14e8 _ZNK6google8protobuf8compiler4java29RepeatedMessageFieldGenerator27PrintNestedBuilderConditionEPNS0_2io7PrinterEPKcS8_"
     },
     {
       "address": "0x35140",
@@ -3710,9 +3719,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::java::ServiceGenerator::GenerateNewReflectiveBlockingServiceMethod",
       "relative_path": "functions/0x35438.c",
-      "sha256": "95e5433e0437bcd7edcbb72b905daa4b63dac7b1f3bccb537a485c36d38af1e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "efcff81698a11d467b7265ead6cfcac1ddc59e95150b2a0c26de785a8e05daeb",
+      "status": "written",
+      "analysis_evidence": "0x35438 起的两条 ADD 和 LDR PC 计算出 0xa15e4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x64884，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa15e4 _ZN6google8protobuf8compiler4java16ServiceGenerator42GenerateNewReflectiveBlockingServiceMethodEPNS0_2io7PrinterE"
     },
     {
       "address": "0x35444",
@@ -4001,9 +4011,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::java::RepeatedMessageFieldGenerator::RepeatedMessageFieldGenerator",
       "relative_path": "functions/0x35594.c",
-      "sha256": "1bb31ea3b4678c461c4c3ab843e7e51c3fc152fb75f32b2ce805c96830b9bf1b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18e68c4bc6926dec62f95c518c83dced7caab3475fb129423d7bf436c2e31501",
+      "status": "written",
+      "analysis_evidence": "0x35594 起的两条 ADD 和 LDR PC 计算出 0xa1658，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x61460，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa1658 _ZN6google8protobuf8compiler4java29RepeatedMessageFieldGeneratorC1EPKNS0_15FieldDescriptorEii"
     },
     {
       "address": "0x355a0",
@@ -4022,9 +4033,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::cpp::RepeatedMessageFieldGenerator::RepeatedMessageFieldGenerator",
       "relative_path": "functions/0x355ac.c",
-      "sha256": "e6e6ca2abc1a4f6f661b9eecb017c39709ad0f9edec6e7e51159c889286b6770",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04e39a7bb043c95a48e963fb0ab100b6765f66111bbff634cdd94e91b1572cde",
+      "status": "written",
+      "analysis_evidence": "0x355ac 起的两条 ADD 和 LDR PC 计算出 0xa1660，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x4eefc，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa1660 _ZN6google8protobuf8compiler3cpp29RepeatedMessageFieldGeneratorC1EPKNS0_15FieldDescriptorERKNS2_7OptionsE"
     },
     {
       "address": "0x355b8",
@@ -4033,9 +4045,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::cpp::RepeatedPrimitiveFieldGenerator::RepeatedPrimitiveFieldGenerator",
       "relative_path": "functions/0x355b8.c",
-      "sha256": "efd3f1ed3b5ccb6e27922607b9f1f234b6f9c0bdbcadf60838124f838aca5934",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "afdbf09605d62a424dc5796f5539afb8c3335b686c7aee7d13210a5f9a0b4012",
+      "status": "written",
+      "analysis_evidence": "0x355b8 起的两条 ADD 和 LDR PC 计算出 0xa1664，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x4fb14，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa1664 _ZN6google8protobuf8compiler3cpp31RepeatedPrimitiveFieldGeneratorC1EPKNS0_15FieldDescriptorERKNS2_7OptionsE"
     },
     {
       "address": "0x355c4",
@@ -4364,9 +4377,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::CommandLineInterface::GeneratorContextImpl::GeneratorContextImpl",
       "relative_path": "functions/0x35744.c",
-      "sha256": "bbb836a8851f35646b66197a07a7c18e7efad083c38c7ab5cf01607e64b3026b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e3defd1eb45c4c9845eba874067b41c423b5f41feca1c9c9c914d0555a64699",
+      "status": "written",
+      "analysis_evidence": "0x35744 起的两条 ADD 和 LDR PC 计算出 0xa16e8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x36b08，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa16e8 _ZN6google8protobuf8compiler20CommandLineInterface20GeneratorContextImplC1ERKSt6vectorIPKNS0_14FileDescriptorESaIS7_EE"
     },
     {
       "address": "0x35754",
@@ -5035,9 +5049,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::java::RepeatedStringFieldGenerator::~RepeatedStringFieldGenerator",
       "relative_path": "functions/0x35a7c.c",
-      "sha256": "c71d33c5b233f0b3179361ef48d3b3b862e2ffb6750169bc5f083b43141d8d85",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd480f2e70232a3a6893143e1f05efa1f6fa68bd461347d3e328fc0f1f1460e2",
+      "status": "written",
+      "analysis_evidence": "0x35a7c 起的两条 ADD 和 LDR PC 计算出 0xa17f8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x661ac，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa17f8 _ZN6google8protobuf8compiler4java28RepeatedStringFieldGeneratorD1Ev"
     },
     {
       "address": "0x35a88",
@@ -5226,9 +5241,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::cpp::RepeatedMessageFieldGenerator::~RepeatedMessageFieldGenerator",
       "relative_path": "functions/0x35b60.c",
-      "sha256": "60c1b1ed74fe1b014bde6d49c679b110b1e44629b09e519c2b94d9aeae1e4cc8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d38c170586c1c51e242c65752a0b6e137268f60ae0a370cd18c3d4accf723de",
+      "status": "written",
+      "analysis_evidence": "0x35b60 起的两条 ADD 和 LDR PC 计算出 0xa1844，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x4ea4c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa1844 _ZN6google8protobuf8compiler3cpp29RepeatedMessageFieldGeneratorD1Ev"
     },
     {
       "address": "0x35b6c",
@@ -5347,9 +5363,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::CommandLineInterface::GeneratorContextImpl::~GeneratorContextImpl",
       "relative_path": "functions/0x35bf0.c",
-      "sha256": "b2b3cb412a121bcaf70e6dce5549814c584cdd0e10c88ae2e1f8263b25a8724d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84dc1f7d43da9c905a2d252521bf27271082cc588703ff6513d3ccaf68a00ee4",
+      "status": "written",
+      "analysis_evidence": "0x35bf0 起的两条 ADD 和 LDR PC 计算出 0xa1874，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x37118，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa1874 _ZN6google8protobuf8compiler20CommandLineInterface20GeneratorContextImplD1Ev"
     },
     {
       "address": "0x35bfc",
@@ -5528,9 +5545,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::java::RepeatedPrimitiveFieldGenerator::~RepeatedPrimitiveFieldGenerator",
       "relative_path": "functions/0x35cd0.c",
-      "sha256": "97791f88c1f3506508e625d943f68b54e4439726e6775753a1e68efd507f3c0a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1d62c72d68b3f922a6a7f820f6de474aa2ac63d32beab6780aa46a7790ef70ee",
+      "status": "written",
+      "analysis_evidence": "0x35cd0 起的两条 ADD 和 LDR PC 计算出 0xa18bc，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x61d80，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa18bc _ZN6google8protobuf8compiler4java31RepeatedPrimitiveFieldGeneratorD1Ev"
     },
     {
       "address": "0x35cdc",
@@ -5569,9 +5587,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::java::RepeatedMessageFieldGenerator::PrintNestedBuilderFunction",
       "relative_path": "functions/0x35d04.c",
-      "sha256": "a7c8df7ee9b14084dd545d6fca5b36270f4965a63c2e91d46564789b57c27eb7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4a77c5da19b7fd324dbe3fce82f18a33ef94d4fa272ec5ee631e23dd7d2dffc8",
+      "status": "written",
+      "analysis_evidence": "0x35d04 起的两条 ADD 和 LDR PC 计算出 0xa18cc，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x5f25c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa18cc _ZNK6google8protobuf8compiler4java29RepeatedMessageFieldGenerator26PrintNestedBuilderFunctionEPNS0_2io7PrinterEPKcS8_S8_S8_"
     },
     {
       "address": "0x35d10",
@@ -5610,9 +5629,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::cpp::RepeatedStringFieldGenerator::~RepeatedStringFieldGenerator",
       "relative_path": "functions/0x35d34.c",
-      "sha256": "5c0d34dce993eb34f03e7850c465a0427400ba8a19ee92b5514826413cced313",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7bbbe52f5a55aa79758656d1c465b96330c8ab77e5b1e645421ed75d68c403ed",
+      "status": "written",
+      "analysis_evidence": "0x35d34 起的两条 ADD 和 LDR PC 计算出 0xa18dc，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x52300，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa18dc _ZN6google8protobuf8compiler3cpp28RepeatedStringFieldGeneratorD1Ev"
     },
     {
       "address": "0x35d40",
@@ -5641,9 +5661,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::cpp::MessageGenerator::GenerateGetEnumDescriptorSpecializations",
       "relative_path": "functions/0x35d58.c",
-      "sha256": "60424131160111535351fbaba94e61784e983289489cc251e4e2d5f708ec2af3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "24d2e5ea9ab55c211a30f94144ff282d0ffc5786bb439db2a28feb5da4a775e7",
+      "status": "written",
+      "analysis_evidence": "0x35d58 起的两条 ADD 和 LDR PC 计算出 0xa18e8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x49b28，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa18e8 _ZN6google8protobuf8compiler3cpp16MessageGenerator40GenerateGetEnumDescriptorSpecializationsEPNS0_2io7PrinterE"
     },
     {
       "address": "0x35d64",
@@ -5892,9 +5913,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::cpp::RepeatedStringFieldGenerator::RepeatedStringFieldGenerator",
       "relative_path": "functions/0x35eac.c",
-      "sha256": "3d81dfbad7aa4464a1d63c105950bae18065eaad44c2b14cc3a756d7a40ea8ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44e2e0ca0b54412d4ed73caae10b00b88e6e103924b3c412f95a142fa138116a",
+      "status": "written",
+      "analysis_evidence": "0x35eac 起的两条 ADD 和 LDR PC 计算出 0xa1954，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x52a5c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xa1954 _ZN6google8protobuf8compiler3cpp28RepeatedStringFieldGeneratorC1EPKNS0_15FieldDescriptorERKNS2_7OptionsE"
     },
     {
       "address": "0x35eb8",

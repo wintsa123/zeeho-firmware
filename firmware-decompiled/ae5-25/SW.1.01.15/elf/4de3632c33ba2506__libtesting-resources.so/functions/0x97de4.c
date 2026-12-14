@@ -1,4 +1,4 @@
-// 功能：功能未能确认；位于过程链接表，负责转发调用。
+// 功能：经 GOT 槽 0xed7c4 转发到 testing::internal::TypeParameterizedTestSuiteRegistry::~TypeParameterizedTestSuiteRegistry，本件的实现位于 0xbe0c8，实际绑定由动态链接器决定。
 // 名称：~TypeParameterizedTestSuiteRegistry
 // 地址：0x97de4
 // 组件：libtesting-resources.so

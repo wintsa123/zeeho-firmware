@@ -1292,17 +1292,7 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 04e9e57f714a87ae	0x4215d5b0	功能、警告	.text	Thumb	subs r2, r1, #1	82	632	-	-	核对间接跳转目标及返回寄存器	0x4215c68c,0x4215cfe8	-	-
 04e9e57f714a87ae	0x4215d828	功能	.text	Thumb	cbnz r3, #0x4215d84a	172	172	-	-	核对调用约定和返回值	0x421520f8,0x42152180	0x4215d8d4	-
 04e9e57f714a87ae	0x4215d8d4	功能	.text	Thumb	cmp r1, r3	274	276	-	-	核对调用约定和返回值	0x4215d828	-	-
-0540a84069acf176	0x5190c	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-0540a84069acf176	0x52088	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-0540a84069acf176	0x520dc	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-0540a84069acf176	0x52490	功能	.plt	ARM	add ip, pc, #0, #12	12	28	-	-	对照动态重定位及实际提供方	-	-	-
-0540a84069acf176	0x52a3c	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-0540a84069acf176	0x53188	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-0540a84069acf176	0x536f8	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-0540a84069acf176	0x541f0	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-0540a84069acf176	0x54614	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-0540a84069acf176	0x54770	功能	.text	ARM	首指令独立解码未通过	4	4	-	-	核对调用约定和返回值	-	-	-
-0540a84069acf176	0x54774	功能	.text	Thumb	push {r4, lr}	32	32	-	-	核对调用约定和返回值	-	-	-
+0540a84069acf176	0x54774	误识别	.text	Thumb	push {r4, lr}	32	32	-	-	核对原始引用和误识别依据	-	-	-
 0540a84069acf176	0x54794	功能	.text	Thumb	ldr r3, [pc, #0x20]	36	52	-	-	核对调用约定和返回值	-	-	-
 0540a84069acf176	0x547d8	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	70	96	-	-	核对调用约定和返回值	-	-	-
 0540a84069acf176	0x5483c	功能	.text	Thumb	push {r3, r4, r5, lr}	36	52	-	-	核对调用约定和返回值	-	-	-
@@ -22376,97 +22366,6 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 2741114bd02c548a	0x1fe20	功能	.text	Thumb	push {r4, r5, r6, r7, lr}	100	140	140	-	核对调用约定和返回值	-	0x1fe18	-
 2741114bd02c548a	0x1feac	功能	.text	Thumb	push {r4, r5, r6, r7, lr}	100	140	140	-	核对调用约定和返回值	-	0x1fe18	-
 2741114bd02c548a	0x1ff38	功能	.text	Thumb	push {r4, r5, r6, r7, lr}	100	140	140	-	核对调用约定和返回值	-	0x1fe18	-
-27a01a9b3b87e21c	0x1af3a8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1afd74	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x20c8a4	-
-27a01a9b3b87e21c	0x1b0074	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b01b8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b04e8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b05a8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1e524c	-
-27a01a9b3b87e21c	0x1b06f8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b0d88	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b0dac	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b20fc	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b254c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b29a8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x20d248	-
-27a01a9b3b87e21c	0x1b2de0	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1e1948	-
-27a01a9b3b87e21c	0x1b2ed0	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1f9e20	-
-27a01a9b3b87e21c	0x1b33a4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b4064	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b40e8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b4a3c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b4b74	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b5f24	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b6254	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x20dda4	-
-27a01a9b3b87e21c	0x1b63c8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b6434	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b7718	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x20e2ec	-
-27a01a9b3b87e21c	0x1b77cc	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b7c4c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1e3490	-
-27a01a9b3b87e21c	0x1b7f10	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b80c0	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b84ec	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b8954	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1d9914	-
-27a01a9b3b87e21c	0x1b9164	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b9224	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b95a8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1b9c5c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1da778	-
-27a01a9b3b87e21c	0x1b9dc4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1ba25c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1ba28c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1ba658	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1ba70c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1baba4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1babb0	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1baea4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x20b764	-
-27a01a9b3b87e21c	0x1bb108	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1bb438	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1bbc78	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1bbfe4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x20cd00	-
-27a01a9b3b87e21c	0x1bc3b0	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1bc53c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1bc65c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1f87ac	-
-27a01a9b3b87e21c	0x1bc83c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1bcb78	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1bd070	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1bd358	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1bd538	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1bdbb0	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1bdef8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x20a84c	-
-27a01a9b3b87e21c	0x1be1bc	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1bedb0	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1e2550	-
-27a01a9b3b87e21c	0x1bf2a8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1db348	-
-27a01a9b3b87e21c	0x1bf554	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1f9654	-
-27a01a9b3b87e21c	0x1bf740	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c019c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c09f4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c0db4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c1330	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c13c0	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c15f4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c1894	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c18c4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c1f54	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1da43c	-
-27a01a9b3b87e21c	0x1c235c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c2488	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c2ba8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c2dd0	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c30d0	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1e38f0	-
-27a01a9b3b87e21c	0x1c37e4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c3964	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c3e20	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1e3e3c	-
-27a01a9b3b87e21c	0x1c4174	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1daf20	-
-27a01a9b3b87e21c	0x1c42e8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c463c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c5014	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c50f8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c5890	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c5938	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1e4d00	-
-27a01a9b3b87e21c	0x1c59f8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c5d64	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c6064	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c7120	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c7294	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-27a01a9b3b87e21c	0x1c7564	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1f8f78	-
 27a01a9b3b87e21c	0x1c7ac4	功能	.text	Thumb	push {r7}	54	54	-	-	核对调用约定和返回值	0x1c7b24	-	-
 27a01a9b3b87e21c	0x1c7afa	功能	.text	Thumb	push {r7}	42	42	-	-	核对调用约定和返回值	0x1c7b24	-	-
 27a01a9b3b87e21c	0x1c7b24	功能	.text	Thumb	push {r7, lr}	62	62	-	-	核对调用约定和返回值	0x2d1fa0,0x2d2ff8	0x1c7a98,0x1c7ac4,0x1c7afa	-
@@ -26854,7 +26753,7 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 2bc5775b3b262d49	0x41ead2e0	功能	.text	Thumb	push {r4}	118	128	-	-	核对调用约定和返回值	0x41ead38c	-	-
 2bc5775b3b262d49	0x41ead61c	功能	.text	Thumb	push {r0, r1, r2, r3, r4, lr}	230	272	-	-	核对调用约定和返回值	0x41ead7ea	-	-
 2bc5775b3b262d49	0x41ead9d0	功能	.text	Thumb	push {r4, r5, lr}	112	136	-	-	核对调用约定和返回值	0x41eada84	-	-
-2c433aec941ae058	0x151fc	功能、警告	.gnu.version_r	Thumb	movs r0, #0x50	28	28	-	-	核对间接跳转目标及返回寄存器	-	-	-
+2c433aec941ae058	0x151fc	警告、误识别	.gnu.version_r	Thumb	movs r0, #0x50	28	28	-	-	核对原始引用和误识别依据	-	-	-
 2c433aec941ae058	0x16474	误识别	.plt	ARM	-	-	4	-	-	核对原始引用和误识别依据	-	-	-
 2c433aec941ae058	0x16ffc	功能、警告	.text	Thumb	add.w r1, r1, r1, lsr #31	18	36	-	-	核对间接跳转目标及返回寄存器	-	-	-
 2c433aec941ae058	0x17060	功能、警告	.text	Thumb	ldr r0, [pc, #0x1c]	48	44	-	-	核对非连续块和共享尾段	-	-	-
@@ -28646,28 +28545,6 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 2c433aec941ae058	0x11be10	只读	.rodata	Thumb	push {r0, r1}	8	12	-	-	核对载荷实际选择、ROM 目标及参数约定	-	-	0b91e9d5c91d2773@0x42d32e
 2c433aec941ae058	0x11be1c	只读	.rodata	Thumb	push {r0, r1}	8	12	-	-	核对载荷实际选择、ROM 目标及参数约定	-	-	0b91e9d5c91d2773@0x42d33a
 2c433aec941ae058	0x11be28	只读	.rodata	Thumb	push {r0, r1}	8	15020	-	-	核对载荷实际选择、ROM 目标及参数约定	-	-	0b91e9d5c91d2773@0x42d346
-2c74800f19b286b4	0x345f8	功能	.plt	ARM	add ip, pc, #0, #12	12	24	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x34770	功能	.plt	Thumb	bx pc	2	4	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x34774	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x347e0	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x34b30	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x34b48	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x34f50	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x34fa4	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x35134	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x35438	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x35594	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x355ac	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x355b8	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x35744	功能	.plt	ARM	add ip, pc, #0, #12	12	16	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x35a7c	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x35b60	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x35bf0	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x35cd0	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x35d04	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x35d34	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x35d58	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-2c74800f19b286b4	0x35eac	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
 2c74800f19b286b4	0x35f00	功能	.text	Thumb	push {r3, r4, r5, lr}	36	52	-	-	核对调用约定和返回值	-	-	-
 2c74800f19b286b4	0x35f34	功能	.text	Thumb	push {r3, r4, r5, lr}	34	52	-	-	核对调用约定和返回值	-	-	-
 2c74800f19b286b4	0x35f6c	功能	.text	Thumb	push {r3, r4, r5, lr}	34	52	-	-	核对调用约定和返回值	-	-	-
@@ -43650,22 +43527,6 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 4c9ac4a2d44b1ed5	0x10d90	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, lr}	554	764	-	-	核对调用约定和返回值	-	-	-
 4c9ac4a2d44b1ed5	0x111a4	功能	.text	Thumb	push.w {r3, r4, r5, r6, r7, r8, sb, lr}	54	68	-	-	核对调用约定和返回值	-	0x10c38	-
 4d71f3282beabd01	0x106c0	功能	.text	Thumb	push.w {r3, r4, r5, r6, r7, r8, sb, lr}	54	68	-	-	核对调用约定和返回值	-	0x104f4	-
-4de3632c33ba2506	0x93dc0	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x940b4	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x95578	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x97808	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x97dc0	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x97de4	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x9803c	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x98d80	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x99728	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x99a1c	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x9a1e4	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x9aa84	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x9ae20	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x9b0fc	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x9bb40	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-4de3632c33ba2506	0x9cc80	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
 4de3632c33ba2506	0x9cf68	功能	.text	Thumb	push {r4, r7, lr}	124	168	-	-	核对调用约定和返回值	0x9d010	-	-
 4de3632c33ba2506	0x9d70a	功能	.text	Thumb	push {r7, lr}	28	28	28	-	核对调用约定和返回值	-	-	-
 4de3632c33ba2506	0x9d740	功能	.text	Thumb	push {r7, lr}	26	26	26	-	核对调用约定和返回值	-	-	-
@@ -51736,36 +51597,6 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 63a7547f5eb4c58e	0x11624	功能	.text	ARM	push {r4, lr}	108	248	-	-	核对调用约定和返回值	-	-	-
 63a7547f5eb4c58e	0x1171c	功能	.text	ARM	cmp r0, #0x20000	16	16	16	-	核对调用约定和返回值	-	-	-
 63a7547f5eb4c58e	0x1172c	功能	.text	ARM	push {r4, r5, r6, lr}	604	660	660	-	核对调用约定和返回值	-	-	-
-63d85f2856580c60	0x15af54	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x15b158	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x15b500	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x15b518	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x15e5b4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x15e5e4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x15fc7c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x16087c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	0x1f8ef0	-
-63d85f2856580c60	0x160bf4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x160de0	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x160ee8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x16183c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x162da8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x1639fc	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x163fd8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x164734	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x1668d0	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x166ba0	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x1670c8	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x1672e4	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x168244	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x16915c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x16a158	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x16c148	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x16cb80	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x16db4c	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x16dd80	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x16e0bc	功能	.plt	ARM	add ip, pc, #0x100000	12	24	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x16eb18	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-63d85f2856580c60	0x16ed58	功能	.plt	ARM	add ip, pc, #0x100000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
 63d85f2856580c60	0x16f0cc	功能	.text	Thumb	push {r7}	54	54	-	-	核对调用约定和返回值	0x16f12c	-	-
 63d85f2856580c60	0x16f102	功能	.text	Thumb	push {r7}	42	42	-	-	核对调用约定和返回值	0x16f12c	-	-
 63d85f2856580c60	0x16f12c	功能	.text	Thumb	push {r7, lr}	62	62	-	-	核对调用约定和返回值	0x17de3c,0x17e39c	0x16f0a0,0x16f0cc,0x16f102	-
@@ -59970,39 +59801,6 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 720e8ec16f4cc335	0x10ac0	功能	.text	Thumb	push {r4, r5, lr}	20	20	20	-	查找回调注册或虚表槽位	-	-	-
 720e8ec16f4cc335	0x10ad4	功能	.text	Thumb	push {r4, r5, lr}	20	20	20	-	查找回调注册或虚表槽位	-	-	-
 720e8ec16f4cc335	0x10ae8	功能	.text	Thumb	push.w {r3, r4, r5, r6, r7, r8, sb, lr}	54	68	-	-	核对调用约定和返回值	-	0x10624	-
-72367d1f258316ef	0x2e8318	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2e87ec	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2e90d4	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2e9a1c	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2eb91c	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2eeae8	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2eee6c	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2efaac	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2f1570	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2f1ee8	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2f2e54	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2f334c	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2f5a1c	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2f76cc	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2f78c4	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2f9658	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2f9e14	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2fc760	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2fc8b0	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2fcb98	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2fce44	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2fd54c	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x2ff9ac	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x301cd0	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x30473c	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x304a84	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x30764c	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x3079f4	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x308120	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x308984	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x30dcd4	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x310be4	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
-72367d1f258316ef	0x312798	功能	.plt	ARM	add ip, pc, #0x300000	12	12	-	-	对照动态重定位及实际提供方	-	-	-
 72367d1f258316ef	0x3129bc	功能	.text	Thumb	push {r7, lr}	142	148	148	-	查找回调注册或虚表槽位	-	-	-
 72367d1f258316ef	0x312a50	功能	.text	Thumb	push {r4, r7, lr}	70	92	-	-	核对调用约定和返回值	0x312aac	-	-
 72367d1f258316ef	0x312ad4	功能	.text	Thumb	push {r7}	54	54	-	-	核对调用约定和返回值	0x312b86	-	-
@@ -75651,18 +75449,14 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 8fee5b8d6914b398	0x1d348	功能、警告	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	346	380	-	-	核对间接跳转目标及返回寄存器	0x1d4c4,0x24458,0x29b14,0x2b898,0x463e0,0x57f7c	0x1c408,0x1c430	-
 8fee5b8d6914b398	0x1d4c4	功能	.text	Thumb	push.w {r3, r4, r5, r6, r7, r8, sb, lr}	176	176	-	-	核对调用约定和返回值	0x438b4,0x57f7c	0x1c53c,0x1d348	-
 8fee5b8d6914b398	0x1d574	功能	.text	Thumb	ldr.w r2, [r0, #0xa8]	30	76	-	-	核对调用约定和返回值	0x1d5c0,0x1dcb4,0x1e600,0x1e6b4,0x23354,0x27aac,0x2b920,0x2ce20,0x2d0f4,0x320b0,0x321c4,0x375c0,0x37b30,0x3c410,0x3ce70,0x3e4a4,0x49d58,0x57b10,0x57f7c,0x5f0ec,0x5fcc4,0x5ff98,0x60074,0x68094,0x6a768,0x6e69c,0x6eb8c,0x6f880,0x706fc,0x7142c,0x7caec,0x7d1dc	-	-
-8fee5b8d6914b398	0x1d5c0	功能	.text	Thumb	ldr.w r1, [r0, #0x100]	168	124	-	-	核对非连续块和共享尾段	0x1d63c,0x1d90c,0x1d978,0x1d9e4,0x1da24,0x1daa4,0x1dae8,0x1fb80,0x20bcc,0x23c84,0x24188,0x241c8,0x24388,0x25f2c,0x26fa0,0x27680,0x27b68,0x27d90,0x27e74,0x27fc4,0x2b920,0x2de48,0x2e128,0x2e494,0x2e5c4,0x316ac,0x320b0,0x321c4,0x384e0,0x390c8,0x3b7bc,0x4fc48,0x5121c,0x54208,0x57f7c,0x61a5c,0x63e94,0x6514c,0x68094	0x1c430,0x1d574	-
 8fee5b8d6914b398	0x1d63c	功能	.text	Thumb	cbz r0, #0x1d640	18	20	-	-	核对调用约定和返回值	0x1d650,0x1d698,0x1d784,0x1d7d8,0x2b980,0x2c77c,0x52780,0x66268,0x6a768	0x1c430,0x1d5c0	-
 8fee5b8d6914b398	0x1d650	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	72	72	-	-	核对调用约定和返回值	0x1ff64,0x46fa0,0x57f7c	0x1d63c	-
 8fee5b8d6914b398	0x1d698	功能	.text	Thumb	push {r3, r4, r5, lr}	24	24	-	-	核对调用约定和返回值	0x1d6b0,0x1d700,0x1d808,0x1e600,0x1e6b4,0x1f670,0x232bc,0x23368,0x24128,0x24420,0x27e74,0x2bf50,0x2c344,0x2e430,0x2e5c4,0x34e6c,0x350c8,0x375c0,0x37e98,0x38868,0x3bfd4,0x3c234,0x3c410,0x3ce70,0x3ecf4,0x4d2c0,0x4dc6c,0x4fc48,0x52780,0x57b10,0x57d50,0x57f7c,0x5fcc4,0x60474,0x6085c,0x631b0,0x63654,0x66268,0x6a768,0x7158c,0x7ca98,0x7d1e0	0x1d63c	-
 8fee5b8d6914b398	0x1d6b0	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	80	80	-	-	核对调用约定和返回值	0x5121c,0x6f880	0x1d698	-
 8fee5b8d6914b398	0x1d700	功能、警告	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, fp, lr}	132	132	132	-	核对间接跳转目标及返回寄存器	-	0x1d698	-
-8fee5b8d6914b398	0x1d784	功能	.text	Thumb	ldr r3, [r0, #8]	82	84	-	-	核对调用约定和返回值	0x2f980,0x31f44,0x34e24,0x3d368,0x3d648,0x3d6b8,0x3d78c,0x3e764,0x57f7c,0x5f0ec	0x1d63c	-
 8fee5b8d6914b398	0x1d7d8	功能	.text	Thumb	push {r4, r5, r6, lr}	48	48	-	-	核对调用约定和返回值	0x1d808,0x1da24,0x23e0c,0x27d90,0x27e74,0x27fc4,0x282f4,0x2e1ac,0x38868,0x3b590,0x3c6cc,0x493f0,0x49fe0,0x52780,0x55410,0x57f7c,0x5f0ec,0x60074,0x60474,0x6085c,0x6a768,0x72284	0x1d63c	-
 8fee5b8d6914b398	0x1d808	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, lr}	254	260	-	-	查找回调注册或虚表槽位	-	0x1cfe0,0x1d698,0x1d7d8	-
 8fee5b8d6914b398	0x1d90c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, lr}	108	108	-	-	核对调用约定和返回值	0x3ce70	0x1d5c0	-
-8fee5b8d6914b398	0x1d978	功能	.text	ARM	ldrlt r8, [r0, #-0xb03]	-	52	-	-	核对调用约定和返回值	0x1d9ac	0x1d5c0	-
-8fee5b8d6914b398	0x1d9ac	功能	.text	ARM	首指令独立解码未通过	-	56	-	-	核对调用约定和返回值	-	0x1d978	-
 8fee5b8d6914b398	0x1d9e4	功能	.text	Thumb	push {r4, r5, r6, lr}	62	64	-	-	核对调用约定和返回值	0x2cfcc,0x66268	0x1d5c0	-
 8fee5b8d6914b398	0x1da24	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, lr}	128	128	-	-	核对调用约定和返回值	0x27fc4,0x631b0,0x6a768	0x1cfe0,0x1d5c0,0x1d7d8	-
 8fee5b8d6914b398	0x1daa4	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	40	40	-	-	核对调用约定和返回值	0x1dacc,0x23f40,0x274a4,0x2e008,0x37500,0x3c9a0,0x6a768,0x6e69c	0x1d5c0	-
@@ -75940,7 +75734,6 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 8fee5b8d6914b398	0x26c14	功能	.text	Thumb	ldr r3, [r0, #0x30]	36	40	-	-	核对调用约定和返回值	0x26c3c,0x57f7c	0x1c5ac,0x26b3c	-
 8fee5b8d6914b398	0x26c3c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	242	264	-	-	查找回调注册或虚表槽位	0x26b3c,0x57f7c	0x26800,0x26c14	-
 8fee5b8d6914b398	0x26d44	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	330	340	-	-	查找回调注册或虚表槽位	0x4051c,0x40854,0x446e4,0x47e20	0x17af0,0x23cd8	-
-8fee5b8d6914b398	0x26e98	功能	.text	Thumb	ldrh r3, [r0, #8]	106	108	-	-	核对调用约定和返回值	0x26f04,0x277f0,0x27984,0x279dc,0x27a94,0x27aac,0x27aec,0x27b10,0x2b980,0x2bab4,0x2bce4,0x2cd5c,0x57f7c	0x1cfe0,0x1d2c4	-
 8fee5b8d6914b398	0x26f04	功能	.text	Thumb	ldrh r3, [r0, #8]	52	52	-	-	核对调用约定和返回值	0x26f38,0x27000,0x2757c,0x275a8,0x27624,0x27680,0x2770c,0x2bce4,0x2c77c,0x2cbc0,0x311a8,0x34994,0x3d368,0x47b10,0x47ba0,0x57f7c	0x1cfe0,0x26e98	-
 8fee5b8d6914b398	0x26f38	功能	.text	Thumb	push.w {r3, r4, r5, r6, r7, r8, sb, lr}	104	104	-	-	核对调用约定和返回值	0x26fa0,0x270ec,0x55f74,0x5f0ec	0x1cfe0,0x26f04	-
 8fee5b8d6914b398	0x26fa0	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	94	96	-	-	核对调用约定和返回值	0x2c744,0x3c6cc,0x61a5c,0x63e94,0x6514c,0x68094,0x6e69c	0x1cfe0,0x1d5c0,0x26f38	-
@@ -75979,7 +75772,6 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 8fee5b8d6914b398	0x27a78	功能	.text	Thumb	push {r4, lr}	28	28	-	-	核对调用约定和返回值	-	-	-
 8fee5b8d6914b398	0x27a94	功能	.text	Thumb	ldr r0, [r0]	22	24	22	-	核对调用约定和返回值	0x30e84	0x26e98	-
 8fee5b8d6914b398	0x27aac	功能	.text	Thumb	push {r4, lr}	62	64	62	-	核对调用约定和返回值	-	0x1d574,0x26e98	-
-8fee5b8d6914b398	0x27aec	功能	.text	ARM	vmla.i8 d24, d2, d3	-	36	-	-	核对调用约定和返回值	-	0x26e98	-
 8fee5b8d6914b398	0x27b10	功能	.text	Thumb	push {r4, r5, r6, lr}	24	24	-	-	核对调用约定和返回值	0x27b28	0x26e98,0x27b28	-
 8fee5b8d6914b398	0x27b28	功能	.text	Thumb	push {r4, r5, r6, r7}	62	64	-	-	核对调用约定和返回值	0x27b10,0x311a8,0x57f7c	0x27b10	-
 8fee5b8d6914b398	0x27b68	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	552	552	-	-	核对调用约定和返回值	0x27d90,0x27e74,0x27fc4,0x280d4,0x28264,0x282f4,0x2e528,0x36dd8,0x36e50,0x37500,0x49fe0,0x4d2c0,0x4d874,0x4e6f8,0x4fc48,0x5121c,0x52780,0x55410,0x631b0,0x63654,0x6a768	0x1d5c0,0x25aa4,0x25aec,0x27d90,0x27e74	-
@@ -76031,7 +75823,6 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 8fee5b8d6914b398	0x2ab08	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	2302	2904	-	-	核对调用约定和返回值	-	0x1a5b0,0x1a600,0x21ef0,0x21f74,0x21fcc,0x2203c	-
 8fee5b8d6914b398	0x2b660	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	568	568	-	-	核对调用约定和返回值	0x7a820	-	-
 8fee5b8d6914b398	0x2b898	功能	.text	Thumb	push {r4, r5, r6, lr}	32	136	32	-	核对调用约定和返回值	-	0x1d348	-
-8fee5b8d6914b398	0x2b920	功能	.text	Thumb	push {r4, r6, r7}	166	64	-	-	核对非连续块和共享尾段	0x2b960,0x2cee4,0x2dfc4,0x2e03c,0x2e218,0x2e494,0x2e67c,0x2e6dc,0x3c234,0x6a768	0x1cfe0,0x1d574,0x1d5c0	-
 8fee5b8d6914b398	0x2b960	功能	.text	Thumb	push {r4, r5, r6, lr}	30	32	-	-	核对调用约定和返回值	0x2b980,0x2ce20,0x2ceb4,0x3b590,0x4d2c0	0x1cfe0,0x2b920	-
 8fee5b8d6914b398	0x2b980	功能	.text	Thumb	ldr r3, [r0, #0x18]	212	216	-	-	查找回调注册或虚表槽位	0x2ba58,0x2bc4c,0x2bc8c,0x2cdf4,0x57f7c,0x5f0ec	0x1cfe0,0x1d63c,0x26e98,0x2b960	-
 8fee5b8d6914b398	0x2bab4	功能	.text	Thumb	mov r2, r1	106	408	18	-	核对调用约定和返回值	-	0x26e98,0x2ba58	-
@@ -76100,7 +75891,6 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 8fee5b8d6914b398	0x2e528	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	64	64	-	-	核对调用约定和返回值	0x4d728,0x4dadc,0x4ed8c	0x27b68,0x2e494	-
 8fee5b8d6914b398	0x2e568	功能	.text	Thumb	push {r4, r5, lr}	92	92	-	-	核对调用约定和返回值	0x6a768	0x23f40,0x25c58,0x2e494	-
 8fee5b8d6914b398	0x2e5c4	功能	.text	Thumb	push.w {r4, r5, r6, r7, sb, sl, lr}	182	184	-	-	核对调用约定和返回值	0x55410,0x63654,0x6a768	0x1d5c0,0x1d698,0x1dae8,0x25be8,0x2e494	-
-8fee5b8d6914b398	0x2e67c	功能	.text	ARM	ldrsbhs pc, [ip, -r0]!	-	96	-	-	核对调用约定和返回值	-	0x2b920	-
 8fee5b8d6914b398	0x2e6dc	功能	.text	Thumb	push.w {r3, r4, r5, r6, r7, r8, sb, lr}	234	288	-	-	核对调用约定和返回值	0x2e7fc,0x2e964	0x1d034,0x2b920	-
 8fee5b8d6914b398	0x2e7fc	功能	.text	Thumb	push {r4, r5, r6}	76	32	-	-	核对非连续块和共享尾段	0x2e81c,0x2e83c,0x2e9c0,0x3d368,0x3d6b8,0x3d78c,0x3dab8,0x5f0ec	0x2e6dc	-
 8fee5b8d6914b398	0x2e81c	功能	.text	Thumb	push {r3, r4, r5, lr}	30	32	-	-	核对调用约定和返回值	0x2e83c,0x2e9c0,0x3d78c	0x2e7fc	-
@@ -76206,7 +75996,6 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 8fee5b8d6914b398	0x34ce8	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	50	52	50	-	核对调用约定和返回值	-	0x27624,0x34994	-
 8fee5b8d6914b398	0x34d1c	功能	.text	Thumb	push {r4, r5, r6, lr}	152	152	150	-	核对调用约定和返回值	-	0x27984,0x34994,0x34a90	-
 8fee5b8d6914b398	0x34db4	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	112	112	112	-	核对调用约定和返回值	-	0x27830	-
-8fee5b8d6914b398	0x34e24	功能	.text	Thumb	push {r4, r5, r6, r7, lr}	70	72	-	-	核对调用约定和返回值	0x34e6c,0x355e4,0x3c350,0x3c380,0x6f064,0x722fc	0x1d784,0x23354,0x2e9c0	-
 8fee5b8d6914b398	0x34e6c	功能	.text	Thumb	push {r2, r3}	162	168	-	-	核对调用约定和返回值	0x34f14,0x352c0,0x35504,0x49dcc,0x49e54,0x559b0,0x55e58,0x567f4,0x5fc28,0x66268,0x6e69c,0x7158c,0x71ce4,0x7caec,0x7d1dc	0x1d698,0x1dd58,0x277f0,0x2bce4,0x34e24	-
 8fee5b8d6914b398	0x34f14	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	436	-	-	核对调用约定和返回值	0x350c8,0x351b8,0x3523c,0x68094	0x1e6b4,0x219c0,0x31f9c,0x34e6c	-
 8fee5b8d6914b398	0x350c8	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, lr}	206	208	206	-	核对调用约定和返回值	-	0x1cfe0,0x1d698,0x27830,0x34f14	-
@@ -76354,7 +76143,7 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 8fee5b8d6914b398	0x42238	功能	.text	Thumb	push {r4, lr}	72	80	-	-	核对调用约定和返回值	0x42288,0x4264c,0x49324	0x234b4,0x23904,0x4217c	-
 8fee5b8d6914b398	0x42288	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	888	908	-	-	查找回调注册或虚表槽位	0x40854,0x408b0,0x4117c,0x42614,0x42724,0x4284c,0x42b98,0x4449c,0x446e4,0x463e0,0x47fa0,0x4855c	0x17c4c,0x1aac8,0x1af88,0x1c53c,0x1ce78,0x233c8,0x23cd8,0x32260,0x3dc74,0x42238,0x7d5b0	-
 8fee5b8d6914b398	0x42614	功能	.text	Thumb	push {r4, r5, r6, r7, lr}	56	56	-	-	核对调用约定和返回值	0x429e0,0x42b5c,0x42d14,0x438b4,0x446e4,0x449d4,0x44ba8,0x467e0,0x46abc,0x57f7c	0x42288	-
-8fee5b8d6914b398	0x4264c	功能	.text	Thumb	ldrh r3, [r0, #0x18]	112	112	-	-	核对调用约定和返回值	0x40854,0x408b0,0x426bc,0x42724,0x4284c,0x429e0,0x42b28,0x42b5c,0x42b98,0x42d14,0x431e4,0x43378,0x4341c,0x438b4,0x43edc,0x4449c,0x446e4,0x449d4,0x44ba8,0x44d80,0x45058,0x462b0,0x463e0,0x467e0,0x469e4,0x46abc,0x4708c,0x47190,0x471d4,0x47474,0x47570,0x47640,0x47fa0,0x4855c,0x57f7c	0x17c08,0x42238	-
+8fee5b8d6914b398	0x4264c	功能	.text	Thumb	ldrh r3, [r0, #0x18]	112	112	-	-	核对调用约定和返回值	0x40854,0x408b0,0x426bc,0x42724,0x4284c,0x429e0,0x42b28,0x42b5c,0x42b98,0x42d14,0x431e4,0x43378,0x4341c,0x438b4,0x43edc,0x4449c,0x446e4,0x449d4,0x44ba8,0x44d80,0x45058,0x462b0,0x463e0,0x467e0,0x469e4,0x46abc,0x4708c,0x47190,0x471d4,0x47474,0x47640,0x47fa0,0x4855c,0x57f7c	0x17c08,0x42238	-
 8fee5b8d6914b398	0x426bc	功能	.text	Thumb	push {r4, r5, r6, lr}	104	104	-	-	查找回调注册或虚表槽位	0x41d6c	0x17c4c,0x1af88,0x233c8,0x3dc74,0x4264c	-
 8fee5b8d6914b398	0x42724	功能	.text	Thumb	cmp r1, #1	188	192	-	-	核对调用约定和返回值	0x427e4,0x429e0,0x43edc,0x449d4,0x467e0	0x32260,0x42288,0x4264c,0x7d338	-
 8fee5b8d6914b398	0x427e4	功能	.text	Thumb	push {r4, r5, r6, r7, lr}	96	104	-	-	核对调用约定和返回值	0x4284c,0x42d14,0x57f7c	0x3dab8,0x42724	-
@@ -76363,7 +76152,7 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 8fee5b8d6914b398	0x42b28	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	52	52	-	-	核对调用约定和返回值	0x466b4,0x46750	0x4264c	-
 8fee5b8d6914b398	0x42b5c	功能	.text	Thumb	push {r3, r4, r5, lr}	58	60	-	-	核对调用约定和返回值	0x43edc	0x32260,0x42614,0x4264c	-
 8fee5b8d6914b398	0x42b98	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, lr}	180	180	-	-	核对调用约定和返回值	0x42c4c,0x4341c,0x45058,0x462b0	0x32260,0x323ac,0x42288,0x4264c	-
-8fee5b8d6914b398	0x42c4c	功能	.text	Thumb	ldrsb.w r2, [r0, #0x44]	76	76	-	-	核对调用约定和返回值	0x42c98,0x42cd8,0x4341c,0x46c68,0x4708c,0x47190,0x47474,0x47570,0x57f7c	0x32260,0x42b98	-
+8fee5b8d6914b398	0x42c4c	功能	.text	Thumb	ldrsb.w r2, [r0, #0x44]	76	76	-	-	核对调用约定和返回值	0x42c98,0x42cd8,0x4341c,0x46c68,0x4708c,0x47190,0x47474,0x57f7c	0x32260,0x42b98	-
 8fee5b8d6914b398	0x42c98	功能	.text	Thumb	push {r4, r5, r6, lr}	64	64	-	-	核对调用约定和返回值	0x43514,0x4708c,0x47190	0x42c4c	-
 8fee5b8d6914b398	0x42cd8	功能	.text	Thumb	push {r4, r5, r6, lr}	60	60	-	-	核对调用约定和返回值	0x47474,0x47570,0x57f7c	0x42c4c	-
 8fee5b8d6914b398	0x42d14	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	1186	1232	-	-	查找回调注册或虚表槽位	0x57f7c	0x18370,0x323ac,0x3dab8,0x3db24,0x42614,0x4264c,0x427e4,0x4284c,0x7d338	-
@@ -76404,12 +76193,10 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 8fee5b8d6914b398	0x46b80	功能、警告	.text	Thumb	ldr r3, [pc, #0xdc]	224	232	-	-	核对间接跳转目标及返回寄存器	0x555b0,0x55f74,0x57f7c	0x1d264,0x1f49c,0x1f4d0,0x26424,0x46abc	-
 8fee5b8d6914b398	0x46c68	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	812	824	-	-	查找回调注册或虚表槽位	0x46fa0,0x47608,0x47640,0x57f7c	0x1779c,0x1c430,0x32260,0x42c4c,0x4341c,0x463e0	-
 8fee5b8d6914b398	0x46fa0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, lr}	154	156	-	-	核对调用约定和返回值	0x4703c,0x47640	0x1cfe0,0x1d650,0x24064,0x32260,0x46c68	-
-8fee5b8d6914b398	0x4703c	功能	.text	Thumb	push {r4, r5, lr}	78	80	-	-	核对调用约定和返回值	0x4708c,0x47190,0x47474,0x47570,0x475c8,0x47acc,0x47be8	0x46fa0	-
+8fee5b8d6914b398	0x4703c	功能	.text	Thumb	push {r4, r5, lr}	78	80	-	-	核对调用约定和返回值	0x4708c,0x47190,0x47474,0x475c8,0x47acc,0x47be8	0x46fa0	-
 8fee5b8d6914b398	0x4708c	功能	.text	Thumb	push {r4, r5, r6, lr}	260	260	-	-	核对调用约定和返回值	-	0x4264c,0x42c4c,0x42c98,0x4703c,0x47190	-
 8fee5b8d6914b398	0x47190	功能	.text	Thumb	push {r4, r5}	68	68	-	-	核对调用约定和返回值	0x4708c,0x471d4,0x57f7c	0x4264c,0x42c4c,0x42c98,0x4703c	-
 8fee5b8d6914b398	0x471d4	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	672	672	-	-	查找回调注册或虚表槽位	0x57f7c	0x181dc,0x1be34,0x32260,0x3290c,0x40854,0x4264c,0x4341c,0x44d80,0x44ea0,0x45058,0x46668,0x46750,0x47190	-
-8fee5b8d6914b398	0x47474	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	336	252	-	-	核对非连续块和共享尾段	-	0x4264c,0x42c4c,0x42cd8,0x4703c	-
-8fee5b8d6914b398	0x47570	功能	.text	ARM	strhs fp, [r0, #-0x4f0]	-	88	-	-	核对调用约定和返回值	-	0x4264c,0x42c4c,0x42cd8,0x4703c	-
 8fee5b8d6914b398	0x475c8	功能	.text	Thumb	push {r3, r4, r5, lr}	62	64	-	-	核对调用约定和返回值	0x57f7c	0x4703c	-
 8fee5b8d6914b398	0x47608	功能	.text	Thumb	push {r4, r5, lr}	54	56	-	-	核对调用约定和返回值	0x57f7c	0x32260,0x46c68	-
 8fee5b8d6914b398	0x47640	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	1158	1164	-	-	核对调用约定和返回值	0x57f7c	0x1e2b4,0x3290c,0x40854,0x4264c,0x43edc,0x4449c,0x44d80,0x44ea0,0x45058,0x46750,0x46c68,0x46fa0,0x7d338,0x7d594	-
@@ -76579,8 +76366,6 @@ efd5b0f2bb05e90b	0x10728	警告	.text.exit	Thumb	ldr r0, [pc, #4]	6	12	-	-	核�
 8fee5b8d6914b398	0x720b8	功能	.text	Thumb	push {r2, r3}	86	88	-	-	核对调用约定和返回值	0x72110,0x7213c,0x75294,0x7b258	-	-
 8fee5b8d6914b398	0x72110	功能	.text	Thumb	ldrd r3, r2, [r1, #0x10]	38	44	-	-	核对调用约定和返回值	0x75294,0x7b7c4	0x720b8	-
 8fee5b8d6914b398	0x7213c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, lr}	142	328	-	-	核对调用约定和返回值	-	0x56d94,0x720b8	-
-8fee5b8d6914b398	0x72284	功能	.text	ARM	strdlt fp, ip, [r5], r0	-	120	-	-	核对调用约定和返回值	0x722fc	0x1cfe0,0x1d7d8	-
-8fee5b8d6914b398	0x722fc	功能	.text	ARM	ldrblt fp, [r0, #-0x40c]!	-	64	-	-	核对调用约定和返回值	-	0x1cfe0,0x34e24,0x72284	-
 8fee5b8d6914b398	0x7233c	功能	.text	Thumb	push {r4, r5, r6, r7, lr}	96	120	-	-	核对调用约定和返回值	0x7b258	-	-
 8fee5b8d6914b398	0x723b4	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	884	1316	-	-	核对调用约定和返回值	0x728d8,0x7a820,0x7b7c4	0x21ea8,0x28d94,0x5699c,0x66820,0x6ecf4	-
 8fee5b8d6914b398	0x728d8	功能	.text	Thumb	cmp r1, #0	488	488	-	-	核对调用约定和返回值	0x74808	0x723b4	-
@@ -84437,7 +84222,6 @@ a61f742ae43a2b13	0x3f8d0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, 
 a61f742ae43a2b13	0x40422	功能	.text	Thumb	push {r0, r1, r4, r5, r6, lr}	84	86	84	-	核对调用约定和返回值	-	-	-
 a61f742ae43a2b13	0x40478	功能	.text	Thumb	push {r0, r1, r2, r4, r5, r6, r7, lr}	118	160	160	-	核对调用约定和返回值	-	-	-
 a61f742ae43a2b13	0x40c78	功能	.text	Thumb	push {r0, r1, r2, r4, r5, lr}	116	136	-	-	核对调用约定和返回值	0x40d2c	-	-
-a6b11597dfca3778	0x2dbbc	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
 a6b11597dfca3778	0x2dd38	警告	.plt	Thumb	bx pc	-	32	-	-	对照动态重定位及实际提供方	-	-	-
 a6b11597dfca3778	0x2deac	警告	.plt	Thumb	bx pc	-	16	-	-	对照动态重定位及实际提供方	-	-	-
 a6b11597dfca3778	0x2e55c	警告	.plt	Thumb	bx pc	-	16	-	-	对照动态重定位及实际提供方	-	-	-
@@ -84680,7 +84464,6 @@ a6b11597dfca3778	0x574ac	功能	.text	Thumb	push {r4, r5, r6, r7, lr}	126	168	16
 a6b11597dfca3778	0x58020	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	1120	1396	1396	-	核对调用约定和返回值	-	-	-
 a6b11597dfca3778	0x5a5b0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, lr}	406	456	-	-	核对调用约定和返回值	0x5a7a8	-	-
 a7c2b972152c09cf	0x10538	功能	.text	Thumb	push {r3, r4, r5, lr}	60	64	64	-	核对调用约定和返回值	-	-	-
-a7d8397efe98f739	0x15e5c	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
 a7d8397efe98f739	0x16760	警告	.text	Thumb	ldr r0, [r0, #0xc]	12	12	12	-	核对间接跳转目标及返回寄存器	-	-	-
 a7d8397efe98f739	0x1676c	功能	.text	Thumb	push {r3, r4, r5, lr}	32	32	32	-	核对调用约定和返回值	-	-	-
 a7d8397efe98f739	0x167c2	功能	.text	Thumb	push {r4, lr}	20	20	20	-	核对调用约定和返回值	-	-	-
@@ -118612,7 +118395,6 @@ e84b87904dc1767a	0x109b0	功能	.text	Thumb	ldrb r3, [r0, #0xc]	106	116	-	-	核�
 e84b87904dc1767a	0x10a24	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, lr}	204	240	240	-	核对调用约定和返回值	-	0x108b4,0x109b0	-
 e84b87904dc1767a	0x10b14	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	302	372	372	-	核对调用约定和返回值	-	0x108b4,0x109b0	-
 e84b87904dc1767a	0x10c88	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	328	400	400	-	核对调用约定和返回值	-	0x108b4,0x109b0	-
-e91125b7fb7f477c	0x2087c	功能	.plt	ARM	add ip, pc, #0, #12	12	12	-	-	对照动态重定位及实际提供方	-	-	-
 e91125b7fb7f477c	0x20c24	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	68	96	-	-	核对调用约定和返回值	-	-	-
 e91125b7fb7f477c	0x20d4c	功能	.text	Thumb	mov r3, r1	12	10	10	-	核对非连续块和共享尾段	-	-	-
 e91125b7fb7f477c	0x20d74	功能、警告	.text	Thumb	ldrb r2, [r0, #0xc]	28	16	16	-	核对非连续块和共享尾段	-	-	-
@@ -127224,7 +127006,6 @@ f0ea2528ed2ec97d	0x11a08	功能、警告	.text	Thumb	push {r4, r5, r6, lr}	114	1
 f0ea2528ed2ec97d	0x11a8c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, lr}	1116	12916	-	-	查找回调注册或虚表槽位	-	-	-
 f0ea2528ed2ec97d	0x14d00	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	72	192	-	-	核对调用约定和返回值	-	-	-
 f0ea2528ed2ec97d	0x14dc0	功能	.text	Thumb	push.w {r3, r4, r5, r6, r7, r8, sb, lr}	54	68	-	-	核对调用约定和返回值	-	0x1091c	-
-f17270f4d02e4ca6	0x60000	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, lr}	474	520	-	-	核对调用约定和返回值	0xf9388,0x1132f4	0x66006	-
 f17270f4d02e4ca6	0x60820	功能	.text	Thumb	subw r3, pc, #4	76	76	76	-	核对调用约定和返回值	0x61664,0x61670,0x61a58	0x6086c	-
 f17270f4d02e4ca6	0x6086c	功能	.text	Thumb	str lr, [sp, #-0x4]!	470	500	-	-	核对调用约定和返回值	0x60820	-	-
 f17270f4d02e4ca6	0x60a60	功能	.text	Thumb	subw r3, pc, #4	640	672	642	-	核对调用约定和返回值	0x60d00,0x9c27c,0xfc0d8,0x103fd0,0x104470,0x104b58,0x10517c,0x105788	-	-
@@ -127245,14 +127026,8 @@ f17270f4d02e4ca6	0x63c10	功能	.text	Thumb	subw r6, pc, #4	148	4184	-	-	核对�
 f17270f4d02e4ca6	0x64c68	功能	.text	Thumb	clz r3, r2	1574	1584	-	-	核对调用约定和返回值	0x105b24,0x106c18,0x106c60	-	-
 f17270f4d02e4ca6	0x65298	功能	.text	Thumb	addw r3, r1, #0x11f	2586	2600	-	-	核对调用约定和返回值	0x65cc0,0x105b6c,0x106a70	-	-
 f17270f4d02e4ca6	0x65cc0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	634	652	-	-	核对调用约定和返回值	0x105b6c	0x65298	-
-f17270f4d02e4ca6	0x65f4c	功能	.text	Thumb	ldr r3, [pc, #0x14]	22	72	-	-	核对调用约定和返回值	0x133e7c	0x66006	-
 f17270f4d02e4ca6	0x65f94	功能	.text	Thumb	eor.w ip, ip, ip	56	60	56	-	核对调用约定和返回值	0x6d644,0x7166c,0x71804,0x89404,0x89480,0x8cb24,0x903f4,0x90914,0x90a94,0x90b70,0x90e6c,0x953e8,0x9ab28,0x9abf8,0x9ae4c,0x9bf90,0x9c27c,0x9cfec,0xaa330,0xaa3f4,0xac720,0xb5f00,0xb6a28,0xb6cc0,0xbc378,0xbc424,0xbe61c,0xbea2c,0xbecb4,0xc00c4,0xc00cc,0xc0354,0xc1180,0xc124c,0xc154c,0xc39f8,0xcc578,0x103a28,0x103c5c,0x103cc0,0x104944,0x104e74,0x106768,0x107f00,0x107f18,0x109958,0x109eb4,0x10b198,0x10bdf4,0x10beb0,0x10d874,0x10df64,0x10eea8,0x10f184,0x1119d0,0x111d40,0x112060,0x1120b0,0x11218c,0x113acc,0x113bec,0x114598,0x114644,0x115a4c,0x115b18,0x116458,0x116524,0x116564,0x116914,0x116944,0x1177cc,0x117820,0x11f494,0x11f968,0x11fa58,0x126044,0x126430,0x1269c4,0x1279dc,0x127c44,0x127fc0,0x129128,0x1294bc,0x12a040,0x12a6e0,0x12a774,0x12b048,0x12c90c,0x130234,0x1305fc,0x133ee4,0x134024,0x136634,0x136710,0x1399dc,0x139aa8,0x139fcc,0x142f30,0x143044,0x144c38,0x144efc,0x144f3c,0x144f7c,0x1470a8,0x1470e8,0x149998,0x156fec,0x158a44	-	-
 f17270f4d02e4ca6	0x65fd0	功能	.text	Thumb	eor.w ip, ip, ip	44	48	44	-	核对调用约定和返回值	0xac720,0xbb0dc,0xbc400,0xfaf60,0x104944,0x104e74,0x106768,0x107f18,0x10a048,0x11d314,0x11f3b4,0x11f968,0x11fa58,0x12b2a8,0x139fcc,0x1484cc	-	-
-f17270f4d02e4ca6	0x66006	功能	.text	Thumb	mrrc p15, #1, r0, r1, c14	6	6	-	-	核对调用约定和返回值	0x60000,0x65f4c	-	-
-f17270f4d02e4ca6	0x6600c	功能	.text	Thumb	首指令独立解码未通过	6	6	-	-	核对调用约定和返回值	-	-	-
-f17270f4d02e4ca6	0x66012	功能	.text	Thumb	首指令独立解码未通过	6	6	-	-	核对调用约定和返回值	-	-	-
-f17270f4d02e4ca6	0x66018	功能	.text	Thumb	首指令独立解码未通过	6	6	-	-	核对调用约定和返回值	-	-	-
-f17270f4d02e4ca6	0x6601e	功能	.text	Thumb	首指令独立解码未通过	6	130	-	-	核对调用约定和返回值	-	-	-
 f17270f4d02e4ca6	0x660a0	功能	.text	Thumb	b.w #0x6d4a8	4	4	4	-	核对调用约定和返回值	0xc6b80,0x165850,0x1658dc	0x100390,0x116820	-
 f17270f4d02e4ca6	0x660a4	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	232	232	-	-	核对调用约定和返回值	0x73944	-	-
 f17270f4d02e4ca6	0x6618c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	262	280	-	-	核对调用约定和返回值	0x7201c	0x75c20,0x75c28,0x100390,0x1167a0,0x1167d0	-

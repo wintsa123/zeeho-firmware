@@ -1,4 +1,4 @@
-// 功能：功能未能确认；位于过程链接表，负责转发调用。
+// 功能：经 GOT 槽 0xa12f4 转发到 google::protobuf::compiler::java::RepeatedStringFieldGenerator::RepeatedStringFieldGenerator，本件的实现位于 0x67e84，实际绑定由动态链接器决定。
 // 名称：RepeatedStringFieldGenerator
 // 地址：0x34b48
 // 组件：libprotoc.so.8.0.0

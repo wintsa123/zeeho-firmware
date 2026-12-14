@@ -9,7 +9,7 @@
     "external": 111,
     "entries": 622,
     "functions": 511,
-    "unconfirmed": 66,
+    "unconfirmed": 65,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1091,9 +1091,10 @@
       "mode": "ARM",
       "qualified_name": "resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::~ClientChannelDeathRecipient",
       "relative_path": "functions/0x2087c.c",
-      "sha256": "682fb6b11c71fbe520f862d522facf95356015876032990d5d8861bb87ec8fa7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "72bbe035841521d1811e575c7f2518267b361660931efe5768a1b5b8dffe9352",
+      "status": "written",
+      "analysis_evidence": "0x2087c 起的两条 ADD 和 LDR PC 计算出 0x3a1b4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x24040，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x3a1b4 _ZN15resourcemanager14ClientPortImpl27ClientChannelDeathRecipientD1Ev"
     },
     {
       "address": "0x20888",

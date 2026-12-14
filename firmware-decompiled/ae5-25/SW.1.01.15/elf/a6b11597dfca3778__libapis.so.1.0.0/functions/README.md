@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,725 · 未确认 222 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 25 · 已解释 0 · 剩余疑点 25
+正文 1,725 · 未确认 221 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 25 · 已解释 0 · 剩余疑点 25
 
 建议从 0x3b19c → 0x3fbbc → 0x3fc70 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -20,7 +20,7 @@
 | [0x2db98](0x2db98.c) | `<EXTERNAL>::QListData::realloc` | 通过过程链接表转发对 QListData::realloc 的调用。 | 已注释 | — |
 | [0x2dba4](0x2dba4.c) | `apis::socket_l::CmdSocketClient::removeAllDir` | 通过过程链接表转发对 apis::socket\_l::CmdSocketClient::removeAllDir 的调用。 | 已注释 | — |
 | [0x2dbb0](0x2dbb0.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::operator=` | 通过过程链接表转发对 std::vector::operator= 的调用。 | 已注释 | — |
-| [0x2dbbc](0x2dbbc.c) | `__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::~_Save_errno` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x2dbbc](0x2dbbc.c) | `__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::~_Save_errno` | 经 GOT 槽 0x7e018 转发到 字符串转数值的内部包装，本件的实现位于 0x4a8c8，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x2dbc8](0x2dbc8.c) | `<EXTERNAL>::QVariant::QVariant` | 通过过程链接表转发对 QVariant::QVariant 的调用。 | 已注释 | — |
 | [0x2dbd4](0x2dbd4.c) | `OTAControl::stopOTA` | 通过过程链接表转发对 OTAControl::stopOTA 的调用。 | 已注释 | — |
 | [0x2dbe0](0x2dbe0.c) | `<EXTERNAL>::MCUCOMModule::sendCustomWallpaperUsedStatusResp` | 通过过程链接表转发对 MCUCOMModule::sendCustomWallpaperUsedStatusResp 的调用。 | 已注释 | — |

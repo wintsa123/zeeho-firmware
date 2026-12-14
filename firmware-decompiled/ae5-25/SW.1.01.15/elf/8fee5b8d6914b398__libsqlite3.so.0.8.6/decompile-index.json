@@ -9,7 +9,7 @@
     "external": 64,
     "entries": 1527,
     "functions": 1463,
-    "unconfirmed": 1221,
+    "unconfirmed": 1208,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -3967,9 +3967,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d5c0.c",
-      "sha256": "b7465076aca22e26de4dae9f8ad756375400bf20ad053cb8fe4e6cc688884596",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b239d74ed6c974449ed3615df7607864c7051c73ed321bd198e0297e4c214a90",
+      "status": "written",
+      "analysis_evidence": "空闲链表位于 +0x11c，+0x108 增加，超过 +0x10c 时更新其值。0x1d998 以 1016 字节请求节点块",
+      "reviewed": true
     },
     {
       "address": "0x1d63c",
@@ -4031,9 +4032,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d784.c",
-      "sha256": "8674bd8d1435d8085627972b596b1f0380a2e9494897607cf566ba47e9892695",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb39ffcbf72d9bde538e35eec5a4625d99e02a82e7785f8d999b962425d146b5",
+      "status": "written",
+      "analysis_evidence": "0x34e50 在写完格式化文本后调用。+8 和 +0xc 定位终止字节，必要时按长度加一调 0x1d63c",
+      "reviewed": true
     },
     {
       "address": "0x1d7d8",
@@ -4070,22 +4072,34 @@
       "name": "FUN_0001d978",
       "block": ".text",
       "relative_path": "functions/0x1d978.c",
-      "sha256": "f7c09ed05b73ae2b39bf5e7c92627c53cc60a1768d3509e0986c9762153105e4",
-      "unconfirmed": true,
-      "source": "legacy",
+      "sha256": "8830ad05b22c7d160dc6afd588f4783964a241b6e4109b2e2efbf3419214fcd2",
+      "source": "independent",
       "status": "written",
-      "reason": "原件摘要与入口匹配；新分析未识别该入口"
+      "reason": "0x1d9b4 的调用方检查 r0。0x1d998 以 r2:r3 传入 0x3f8，首部 8 字节后可放 63 个节点。0x1d9a2 写入剩余 62 项，0x1d988 计算下一位置",
+      "analysis_evidence": "0x1d9b4 的调用方检查 r0。0x1d998 以 r2:r3 传入 0x3f8，首部 8 字节后可放 63 个节点。0x1d9a2 写入剩余 62 项，0x1d988 计算下一位置",
+      "mode": "Thumb",
+      "entry_bytes": "038b10b504463bb1013b00699bb22383",
+      "prior_sha256": "f7c09ed05b73ae2b39bf5e7c92627c53cc60a1768d3509e0986c9762153105e4",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "prior_reason": "原件摘要与入口匹配；新分析未识别该入口",
+      "reviewed": true
     },
     {
       "address": "0x1d9ac",
       "name": "FUN_0001d9ac",
       "block": ".text",
       "relative_path": "functions/0x1d9ac.c",
-      "sha256": "e8e6313cca8db78bb710b06322b83e45b809bb9e21f3b02a7848d313b019c436",
-      "unconfirmed": true,
-      "source": "legacy",
+      "sha256": "993eda7768934578789ff19bde731b6f5278d1b234d98f022304bba7c88949c7",
+      "source": "independent",
       "status": "written",
-      "reason": "原件摘要与入口匹配；新分析未识别该入口"
+      "reason": "0x1d9be 保存 r2、r3，0x1d9c6 取原尾值，CMP 与 SBC 完成双字比较。0x1d9d2 条件清除位 0，0x1d9da 更新尾指针",
+      "analysis_evidence": "0x1d9be 保存 r2、r3，0x1d9c6 取原尾值，CMP 与 SBC 完成双字比较。0x1d9d2 条件清除位 0，0x1d9da 更新尾指针",
+      "mode": "Thumb",
+      "entry_bytes": "d0b516461f460446fff7e0ff80b1e168",
+      "prior_sha256": "e8e6313cca8db78bb710b06322b83e45b809bb9e21f3b02a7848d313b019c436",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "prior_reason": "原件摘要与入口匹配；新分析未识别该入口",
+      "reviewed": true
     },
     {
       "address": "0x1d9e4",
@@ -6934,9 +6948,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x26e98.c",
-      "sha256": "cac17ea8ecf5eece286fc79c650433190d5d49ba353d03a974fb8bf19bfb7c02",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5e9714c8fc56b31cb7804ee0d8c4fbb7323ad6123c7e8773a299ad3077d0f76",
+      "status": "written",
+      "analysis_evidence": "0x27b02 经 0x2460 掩码进入，读取 +8 半字，部分路径读取 +0x24 函数指针或操作 +0xbc 链表",
+      "reviewed": true
     },
     {
       "address": "0x26f04",
@@ -7341,11 +7356,17 @@
       "name": "FUN_00027aec",
       "block": ".text",
       "relative_path": "functions/0x27aec.c",
-      "sha256": "d75c8bb4d885eab9aee61b8ba314f849155207393d69561b149219fe6bea26a0",
-      "unconfirmed": true,
-      "source": "legacy",
+      "sha256": "9d712cfe5c38e3c05ac5c4e1a29e297150baba6f22c101fafa9fd596cbc303f1",
+      "source": "independent",
       "status": "written",
-      "reason": "原件摘要与入口匹配；新分析未识别该入口"
+      "reason": "0x27aee 装入 0x2460，0x27b02 调用 0x26e98，两个返回路径均保留 r4 对应的首参数",
+      "analysis_evidence": "0x27aee 装入 0x2460，0x27b02 调用 0x26e98，两个返回路径均保留 r4 对应的首参数",
+      "mode": "Thumb",
+      "entry_bytes": "038942f2604210b51a42044603d10423",
+      "prior_sha256": "d75c8bb4d885eab9aee61b8ba314f849155207393d69561b149219fe6bea26a0",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "prior_reason": "原件摘要与入口匹配；新分析未识别该入口",
+      "reviewed": true
     },
     {
       "address": "0x27b10",
@@ -7890,9 +7911,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b920.c",
-      "sha256": "ffeab768d5c2bc1804553d6bc06775a1a4dcd05932cb0d614d2171f45cd819bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ff755f7afa4307bc8255322a21b144b667899e52347090c76c915d0af55282d",
+      "status": "written",
+      "analysis_evidence": "按 +0x120、+0x124 比较地址范围，命中时调用 0x1d5c0、memcpy 和 0x1cfe0，复制长度取 +0x104",
+      "reviewed": true
     },
     {
       "address": "0x2b960",
@@ -8669,11 +8691,17 @@
       "name": "FUN_0002e67c",
       "block": ".text",
       "relative_path": "functions/0x2e67c.c",
-      "sha256": "b72594fdf557b591753c2c1bb22ac3d0fee30fe34e262e2386c3bb2d69d399d3",
-      "unconfirmed": true,
-      "source": "legacy",
+      "sha256": "c8f1b4f9ab9928b9c062d397e058736e9f3606c15a309bc9f24ac529d0c974a1",
+      "source": "independent",
       "status": "written",
-      "reason": "原件摘要与入口匹配；新分析未识别该入口"
+      "reason": "0x2e680 至 0x2e698 按有符号余数判断。0x2e6b0 调用 0x2b920，0x2e6c6 与 0x2e6ca 分别清零偏移 0 至 15 和 12 至 19，0x2e6ce 保存结果",
+      "analysis_evidence": "0x2e680 至 0x2e698 按有符号余数判断。0x2e6b0 调用 0x2b920，0x2e6c6 与 0x2e6ca 分别清零偏移 0 至 15 和 12 至 19，0x2e6ce 保存结果",
+      "mode": "Thumb",
+      "entry_bytes": "d0f83c2138b546f26764c6f2666484fb",
+      "prior_sha256": "b72594fdf557b591753c2c1bb22ac3d0fee30fe34e262e2386c3bb2d69d399d3",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "prior_reason": "原件摘要与入口匹配；新分析未识别该入口",
+      "reviewed": true
     },
     {
       "address": "0x2e6dc",
@@ -9830,9 +9858,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34e24.c",
-      "sha256": "783b4aa9795fa5cce7524818a17eac81de7df2ce2c329228e8a09ec074620c7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "098dbeb5e5c7ff387287a4199f60ae39f5744d47bdb5f06091ba2ae1c3487718",
+      "status": "written",
+      "analysis_evidence": "0x34e24 至 0x34e4a 未改写 r1、r2，0x72312 调用前已放入格式串和可变参数位置。0x34e4a 传给 0x2e9c0，0x34e50 调 0x1d784",
+      "entry_bytes": "f0b59bb0066e01ad044608ab28460293",
+      "prior_sha256": "783b4aa9795fa5cce7524818a17eac81de7df2ce2c329228e8a09ec074620c7b",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "reason": "0x34e24 至 0x34e4a 未改写 r1、r2，0x72312 调用前已放入格式串和可变参数位置。0x34e4a 传给 0x2e9c0，0x34e50 调 0x1d784",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x34e6c",
@@ -11894,20 +11928,27 @@
       "mode": "Thumb",
       "old_status": "new",
       "relative_path": "functions/0x47474.c",
-      "sha256": "164c06f211d6b34af54a77ab38e7b0566d6351802b3f87bcec8f740096f35d8e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a823a44912ad5ae54468381a330527ba52994df487a3d7318d5055fdb7815639",
+      "status": "written",
+      "analysis_evidence": "0x475be 从当前页快速路径尾跳进入。读取 +0x42 状态、+0x44 层号以及 +0x50 起的索引，回溯时释放对应页",
+      "reviewed": true
     },
     {
       "address": "0x47570",
       "name": "FUN_00047570",
       "block": ".text",
       "relative_path": "functions/0x47570.c",
-      "sha256": "2f2fbfd86160761e284063288c3632a05b5be89ac18b6617a74d69446c5e21f8",
-      "unconfirmed": true,
-      "source": "legacy",
+      "sha256": "8498a4088e3812a7f2133d2571060c5875db6f32618a58e10295cce36ac50649",
+      "source": "independent",
       "status": "written",
-      "reason": "原件摘要与入口匹配；新分析未识别该入口"
+      "reason": "0x4758c 取游标层数。0x475a6 写入新索引，0x475b8 必要时还原。0x475be 和 0x475c2 的 B、B.W 均在恢复寄存器后转到已有函数",
+      "analysis_evidence": "0x4758c 取游标层数。0x475a6 写入新索引，0x475b8 必要时还原。0x475be 和 0x475c2 的 B、B.W 均在恢复寄存器后转到已有函数",
+      "mode": "Thumb",
+      "entry_bytes": "f0b4002590f84040458424f0060480f8",
+      "prior_sha256": "2f2fbfd86160761e284063288c3632a05b5be89ac18b6617a74d69446c5e21f8",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "prior_reason": "原件摘要与入口匹配；新分析未识别该入口",
+      "reviewed": true
     },
     {
       "address": "0x475c8",
@@ -13674,22 +13715,34 @@
       "name": "FUN_00072284",
       "block": ".text",
       "relative_path": "functions/0x72284.c",
-      "sha256": "296b5f9c4667234c78c03790202869e93cfe4fa5ba6532475a81eccae5c1d546",
-      "unconfirmed": true,
-      "source": "legacy",
+      "sha256": "bf6965e3fad179b87a0cf7432828f1c8fdcaffd1b5747aa50651e8233c4d7b43",
+      "source": "independent",
       "status": "written",
-      "reason": "原件摘要与入口匹配；新分析未识别该入口"
+      "reason": "0x72298 经 PLT 调用 prepare_v2。0x722b2 检查行状态 100，0x722d0 为递归 BL，0x722f8 写回错误文本，0x722c0 结束语句",
+      "analysis_evidence": "0x72298 经 PLT 调用 prepare_v2。0x722b2 检查行状态 100，0x722d0 为递归 BL，0x722f8 写回错误文本，0x722c0 结束语句",
+      "mode": "Thumb",
+      "entry_bytes": "f0b585b003ab0e461146002200924ff0",
+      "prior_sha256": "296b5f9c4667234c78c03790202869e93cfe4fa5ba6532475a81eccae5c1d546",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "prior_reason": "原件摘要与入口匹配；新分析未识别该入口",
+      "reviewed": true
     },
     {
       "address": "0x722fc",
       "name": "FUN_000722fc",
       "block": ".text",
       "relative_path": "functions/0x722fc.c",
-      "sha256": "6cd6be1ce01ecfd513ce2cffeb40b4eede0da084cf33cac950448e272984ae06",
-      "unconfirmed": true,
-      "source": "legacy",
+      "sha256": "6c6e08a11356c2c6573982f4ce6024b72a7f03eda01cdaebfcc0f4f0bf22a5c4",
+      "source": "independent",
       "status": "written",
-      "reason": "原件摘要与入口匹配；新分析未识别该入口"
+      "reason": "0x722fc 保存 r2、r3，0x72310 将余下参数地址存栈，0x72312、0x72320 和 0x7232c 分别处理构造、执行与释放",
+      "analysis_evidence": "0x722fc 保存 r2、r3，0x72310 将余下参数地址存栈，0x72312、0x72320 和 0x7232c 分别处理构造、执行与释放",
+      "mode": "Thumb",
+      "entry_bytes": "0cb470b582b006aa0e460546072452f8",
+      "prior_sha256": "6cd6be1ce01ecfd513ce2cffeb40b4eede0da084cf33cac950448e272984ae06",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "prior_reason": "原件摘要与入口匹配；新分析未识别该入口",
+      "reviewed": true
     },
     {
       "address": "0x7233c",

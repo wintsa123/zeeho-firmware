@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [内嵌载荷与地址映射](../embedded-review.md)
 
-正文 2,210 · 未确认 335 · 截断正文 0 · 无正文 0 · 候选 1,423 · 原始警告 22 · 已解释 10 · 剩余疑点 12
+正文 2,209 · 未确认 334 · 截断正文 0 · 无正文 0 · 候选 1,423 · 原始警告 22 · 已解释 11 · 剩余疑点 11
 
 原件路径 `filesystems/spsdk/lib/libGbtsDriver.so`
 
@@ -34,6 +34,7 @@
 
 | 误识别地址 | 原名称 | 排除依据 |
 | --- | --- | --- |
+| 0x151fc | FUN\_000151fc | ELF .gnu.version\_r 从 0x15198 开始。0x151f8 为第 4 个 Elf32\_Verneed，版本和依赖数均为 1，+4 的 0x2050 指向 .dynstr 的 libpthread.so.0，+8 的 16 指向 GLIBC\_2.4 辅助记录，+12 为零 |
 | 0x16474 | driver\_set\_module | 逐项匹配 307 个 R\_ARM\_JUMP\_SLOT。0x16474 只含 0x1646c 的第三条 LDR PC，地址依赖前两条 ADD 算出的 IP，绑定 driver\_set\_module 的槽为 0x130c84 |
 | 0x37908 | thunk\_FUN\_00037ae4 | RTL8723B ePatch 编号 1。片内偏移 0xf3f，MIPS16 基址按首个 LW 的常量 0x8010f5f0 减去（片长 − 4）推得 0x8010a000。按片起点还原为奇字节地址 0x8010af3f，不在 MIPS16 半字取指边界。函数指针低位的模式位不改变字节位置 |
 | 0x37ae4 | FUN\_00037ae4 | RTL8723B ePatch 编号 1。片内偏移 0x111b，MIPS16 基址按首个 LW 的常量 0x8010f5f0 减去（片长 − 4）推得 0x8010a000。按片起点还原为奇字节地址 0x8010b11b，不在 MIPS16 半字取指边界。函数指针低位的模式位不改变字节位置 |

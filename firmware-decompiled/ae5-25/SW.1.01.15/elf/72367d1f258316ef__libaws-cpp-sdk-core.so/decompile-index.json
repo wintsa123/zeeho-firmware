@@ -9,7 +9,7 @@
     "external": 700,
     "entries": 36258,
     "functions": 35558,
-    "unconfirmed": 8654,
+    "unconfirmed": 8621,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -4911,9 +4911,10 @@
       "mode": "ARM",
       "qualified_name": "std::call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*&&,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*&&,bool*&&)::{lambda()#2}::operator()",
       "relative_path": "functions/0x2e8318.c",
-      "sha256": "38fc8c4586eee9e19a6b0334492cef5bcb1c75eabd12947dabf4c7c965061073",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2c8f7f9980403203879916d6afedd1fb3fe98e7b2978efc01fe483613834e0a",
+      "status": "written",
+      "analysis_evidence": "0x2e8318 起的两条 ADD 和 LDR PC 计算出 0x6627c4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3fbbe8，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x6627c4 _ZZSt9call_onceIMNSt13__future_base13_State_baseV2EFvPSt8functionIFSt10unique_ptrINS0_12_Result_baseENS4_8_DeleterEEvEEPbEJPS1_S9_SA_EEvRSt9once_flagOT_DpOT0_ENKUlvE0_clEv"
     },
     {
       "address": "0x2e8324",
@@ -5936,9 +5937,10 @@
       "mode": "ARM",
       "qualified_name": "smithy::components::tracing::NoopTelemetryProvider::CreateProvider()::{lambda()#2}::operator()",
       "relative_path": "functions/0x2e87ec.c",
-      "sha256": "e4cbd98806da3dc29e3ce17af475f3bff874e698aae562e150ed9a446d87260c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "23b26f79a6c30143ec1167abad0e0a7350caaf65f9f2c818a07147633c2dabc6",
+      "status": "written",
+      "analysis_evidence": "0x2e87ec 起的两条 ADD 和 LDR PC 计算出 0x662960，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3a3f20，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x662960 _ZZN6smithy10components7tracing21NoopTelemetryProvider14CreateProviderEvENKUlvE0_clEv"
     },
     {
       "address": "0x2e87f8",
@@ -7819,9 +7821,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Crt::Auth::DelegateCredentialsProviderCallbackArgs::~DelegateCredentialsProviderCallbackArgs",
       "relative_path": "functions/0x2e90d4.c",
-      "sha256": "99d4c6b44448d85827a9efaa50ec98ad03421014b248c0e5dfd047e03fd2dbb3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "793c4d96512a20cd9093cec053cd3bd13debc9b76191bc5eae31e1bd4d882e9e",
+      "status": "written",
+      "analysis_evidence": "0x2e90d4 起的两条 ADD 和 LDR PC 计算出 0x662c58，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3ee9c8，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x662c58 _ZN3Aws3Crt4Auth39DelegateCredentialsProviderCallbackArgsD1Ev"
     },
     {
       "address": "0x2e90e0",
@@ -9778,9 +9781,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Utils::ExclusiveOwnershipResourceManager<void*>::TryAcquire(void*)::{lambda()#1}::operator()",
       "relative_path": "functions/0x2e9a1c.c",
-      "sha256": "43e9c0437b72acb03f39e4d33fcee6b8f3f072db3af88ec8013465ce05448862",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be9e5a7fc3e16362baff283d7269d145cdfc61fab7005b885c6363321d2fc94c",
+      "status": "written",
+      "analysis_evidence": "0x2e9a1c 起的两条 ADD 和 LDR PC 计算出 0x662f70，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x32786c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x662f70 _ZZN3Aws5Utils33ExclusiveOwnershipResourceManagerIPvE10TryAcquireES2_ENKUlvE_clEv"
     },
     {
       "address": "0x2e9a28",
@@ -16313,9 +16317,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Crt::MakeShared<Aws::Crt::Auth::CredentialsProvider,aws_credentials_provider*&,aws_allocator*&>(aws_allocator*,aws_credentials_provider*&,aws_allocator*&)::{lambda(Aws::Crt::Auth::CredentialsProvider*)#1}::operator()",
       "relative_path": "functions/0x2eb91c.c",
-      "sha256": "92c183a72bcf34bdf1656e794a65087542c24b6203d7be7392e2bb170a43fe47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca258c4c07630a02b67c5d497930a86d25e8f0d75e833c7ba00c77ad5e26e8a9",
+      "status": "written",
+      "analysis_evidence": "0x2eb91c 起的两条 ADD 和 LDR PC 计算出 0x6639c4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3ee5da，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x6639c4 _ZZN3Aws3Crt10MakeSharedINS0_4Auth19CredentialsProviderEJRP24aws_credentials_providerRP13aws_allocatorEEESt10shared_ptrIT_ES8_DpOT0_ENKUlPS3_E_clESG_"
     },
     {
       "address": "0x2eb928",
@@ -26834,9 +26839,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Internal::STSCredentialsClient::STSAssumeRoleWithWebIdentityResult::STSAssumeRoleWithWebIdentityResult",
       "relative_path": "functions/0x2eeae8.c",
-      "sha256": "d23df31c6b0d2f9937948686b140a9f87009a1504eb875e86b64718b69f4afda",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f7e075ac45eb99182aed68424bdcf83fbbca289067a1c04982a1b5ea89cb5605",
+      "status": "written",
+      "analysis_evidence": "0x2eeae8 起的两条 ADD 和 LDR PC 计算出 0x664a5c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3322f6，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x664a5c _ZN3Aws8Internal20STSCredentialsClient34STSAssumeRoleWithWebIdentityResultC1Ev"
     },
     {
       "address": "0x2eeaf4",
@@ -27576,9 +27582,10 @@
       "block": ".plt",
       "mode": "ARM",
       "relative_path": "functions/0x2eee6c.c",
-      "sha256": "749503ca79f5888f19bc8d985a5554e0077a72868a9dc7ea51eee91c3a6ad3ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df8c5e09b8c5d9b090f7fffcd55b3801ed89dc0cfb89180d642120d2a1ff5017",
+      "status": "written",
+      "analysis_evidence": "0x2eee6c 起的两条 ADD 和 LDR PC 计算出 0x664b88，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3cab4e，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x664b88 _ZSt11__addressofIKPFbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S5_EEPT_RSB_"
     },
     {
       "address": "0x2eee78",
@@ -30158,9 +30165,10 @@
       "mode": "ARM",
       "qualified_name": "std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::_Hashtable(std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>const&)::{lambda(std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>const*)#1}::operator()",
       "relative_path": "functions/0x2efaac.c",
-      "sha256": "7fa46e04f0aab9a1acbf19244123f1749ab1f47b0a2586bacd7afae0a57f7001",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ecfb735c5c5a9edafd21b2e7cc583320512a9b0de533c813cff06ac3fca082ca",
+      "status": "written",
+      "analysis_evidence": "0x2efaac 起的两条 ADD 和 LDR PC 计算出 0x664f9c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3bedc8，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x664f9c _ZZNSt10_HashtableINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_S5_ESaIS8_ENSt8__detail10_Select1stESt8equal_toIS5_ESt4hashIS5_ENSA_18_Mod_range_hashingENSA_20_Default_ranged_hashENSA_20_Prime_rehash_policyENSA_17_Hashtable_traitsILb1ELb0ELb1EEEEC4ERKSL_ENKUlPKNSA_10_Hash_nodeIS8_Lb1EEEE_clESR_"
     },
     {
       "address": "0x2efab8",
@@ -35834,9 +35842,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Crt::Auth::DelegateCredentialsProviderCallbackArgs::DelegateCredentialsProviderCallbackArgs",
       "relative_path": "functions/0x2f1570.c",
-      "sha256": "8f0d2ff441faf2e17f1073c350d13f2f671426d9d09c8563372dfe6ad4e7e05e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "03771753f6d8412e8595272b57fafb32a7e61547badb14ca017119882eded283",
+      "status": "written",
+      "analysis_evidence": "0x2f1570 起的两条 ADD 和 LDR PC 计算出 0x665888，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3eea04，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x665888 _ZN3Aws3Crt4Auth39DelegateCredentialsProviderCallbackArgsC1Ev"
     },
     {
       "address": "0x2f157c",
@@ -37834,9 +37843,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Config::FindInStaticArray<Aws::Config::SsoSessionPropertyAccessFunctions,2u>(Aws::Config::SsoSessionPropertyAccessFunctions_const(&)[2u],std::__cxx11::string_const&)::{lambda(Aws::Config::SsoSessionPropertyAccessFunctions_const&)#1}::operator()",
       "relative_path": "functions/0x2f1ee8.c",
-      "sha256": "a90949800a3ba5ba86324c48938bc1ea17b06952f4fa1c4c76bbd8bdeaf703ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3670f6edca0b5cff2393ae01384a3637692af1093e14df6db551830061c57097",
+      "status": "written",
+      "analysis_evidence": "0x2f1ee8 起的两条 ADD 和 LDR PC 计算出 0x665bb0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3b2410，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x665bb0 _ZZN3Aws6Config17FindInStaticArrayINS0_33SsoSessionPropertyAccessFunctionsELj2EEEPKT_RAT0__S4_RKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEENKUlRKS2_E_clESH_"
     },
     {
       "address": "0x2f1ef4",
@@ -41092,9 +41102,10 @@
       "mode": "ARM",
       "qualified_name": "std::call_once(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function*,bool*),std::__future_base::_State_baseV2*&&,std::function*&&,bool*&&)::{lambda()#2}::operator.cast.to.function.pointer",
       "relative_path": "functions/0x2f2e54.c",
-      "sha256": "5f153b3eeb5dbfb4e452f878684b02c5fed4331b6385a35d81c0f8b0a8acf37a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "58e3ebb6afe00a21c46143f62f7422cc5ee9627cc83b99882c9defa7cae81552",
+      "status": "written",
+      "analysis_evidence": "0x2f2e54 起的两条 ADD 和 LDR PC 计算出 0x6660d4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3fbc1c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x6660d4 _ZZSt9call_onceIMNSt13__future_base13_State_baseV2EFvPSt8functionIFSt10unique_ptrINS0_12_Result_baseENS4_8_DeleterEEvEEPbEJPS1_S9_SA_EEvRSt9once_flagOT_DpOT0_ENKUlvE0_cvPFvvEEv"
     },
     {
       "address": "0x2f2e60",
@@ -42133,9 +42144,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Internal::STSCredentialsClient::STSAssumeRoleWithWebIdentityResult::~STSAssumeRoleWithWebIdentityResult",
       "relative_path": "functions/0x2f334c.c",
-      "sha256": "8a58be803efb178570b9be6bd65a78cc328d1ccdeba48f1e80da5155a46b7f9d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e04e582eb931328db68e7b4f2b7c46cbd54afac83d1d83470f6522ad08bad95b",
+      "status": "written",
+      "analysis_evidence": "0x2f334c 起的两条 ADD 和 LDR PC 计算出 0x66627c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3a59aa，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x66627c _ZN3Aws8Internal20STSCredentialsClient34STSAssumeRoleWithWebIdentityResultD1Ev"
     },
     {
       "address": "0x2f3358",
@@ -50349,9 +50361,10 @@
       "mode": "ARM",
       "qualified_name": "std::_Hashtable<Aws::Crt::basic_string_view<char,std::char_traits<char>>,std::pair<Aws::Crt::basic_string_view<char,std::char_traits<char>>const,std::vector<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>>,Aws::Crt::StlAllocator<std::pair<Aws::Crt::basic_string_view<char,std::char_traits<char>>const,std::vector<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>>>,std::__detail::_Select1st,std::equal_to<Aws::Crt::basic_string_view<char,std::char_traits<char>>>,std::hash<Aws::Crt::basic_string_view<char,std::char_traits<char>>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>>::_Hashtable(std::_Hashtable<Aws::Crt::basic_string_view<char,std::char_traits<char>>,std::pair<Aws::Crt::basic_string_view<char,std::char_traits<char>>const,std::vector<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>>,Aws::Crt::StlAllocator<std::pair<Aws::Crt::basic_string_view<char,std::char_traits<char>>const,std::vector<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>>>,std::__detail::_Select1st,std::equal_to<Aws::Crt::basic_string_view<char,std::char_traits<char>>>,std::hash<Aws::Crt::basic_string_view<char,std::char_traits<char>>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>>const&)::{lambda(std::__detail::_Hash_node<std::pair<Aws::Crt::basic_string_view<char,std::char_traits<char>>const,std::vector<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>>,false>const*)#1}::operator()",
       "relative_path": "functions/0x2f5a1c.c",
-      "sha256": "75f71809f6444cdb1d27297080b6879fc836b9dc7c55b282dd2f04c3c285fb33",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c198ed389844a0f52f19fb6d5a8ab1ef1c3ddb926aab458027db4ddfe4b0125f",
+      "status": "written",
+      "analysis_evidence": "0x2f5a1c 起的两条 ADD 和 LDR PC 计算出 0x666f6c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3f410e，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x666f6c _ZZNSt10_HashtableIN3Aws3Crt17basic_string_viewIcSt11char_traitsIcEEESt4pairIKS5_St6vectorIS5_NS1_12StlAllocatorIS5_EEEENS9_ISC_EENSt8__detail10_Select1stESt8equal_toIS5_ESt4hashIS5_ENSE_18_Mod_range_hashingENSE_20_Default_ranged_hashENSE_20_Prime_rehash_policyENSE_17_Hashtable_traitsILb0ELb0ELb1EEEEC4ERKSP_ENKUlPKNSE_10_Hash_nodeISC_Lb0EEEE_clESV_"
     },
     {
       "address": "0x2f5a28",
@@ -56408,9 +56421,10 @@
       "mode": "ARM",
       "qualified_name": "std::call_once(std::once_flag&,std::function_const&)::{lambda()#2}::operator.cast.to.function.pointer",
       "relative_path": "functions/0x2f76cc.c",
-      "sha256": "5b7428c16b5b07db1957e68bb31386cd76295bd82631458817b2b2df79b7ae9f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "894e52055f49c358f3ec64217c2aafc42193aac166faef49a52604561e333d75",
+      "status": "written",
+      "analysis_evidence": "0x2f76cc 起的两条 ADD 和 LDR PC 计算出 0x6678fc，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3ae18c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x6678fc _ZZSt9call_onceIRKSt8functionIFvvEEJEEvRSt9once_flagOT_DpOT0_ENKUlvE0_cvPS1_Ev"
     },
     {
       "address": "0x2f76d8",
@@ -56827,9 +56841,10 @@
       "mode": "ARM",
       "qualified_name": "smithy::components::tracing::NoopTelemetryProvider::CreateProvider()::{lambda()#1}::operator()",
       "relative_path": "functions/0x2f78c4.c",
-      "sha256": "a4a7aa4e596266e43e72a44405a19e61d423bf036216e5655501782c4068d783",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc15d0a28e1f36c8e7cfe3d8be4da52dadec1c72336194e60b018adc7bb802dd",
+      "status": "written",
+      "analysis_evidence": "0x2f78c4 起的两条 ADD 和 LDR PC 计算出 0x6679a4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3a3f0c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x6679a4 _ZZN6smithy10components7tracing21NoopTelemetryProvider14CreateProviderEvENKUlvE_clEv"
     },
     {
       "address": "0x2f78d0",
@@ -63082,9 +63097,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Auth::STSAssumeRoleWebIdentityCredentialsProvider::STSAssumeRoleWebIdentityCredentialsProvider",
       "relative_path": "functions/0x2f9658.c",
-      "sha256": "82991afca4b457550982abd0a2f62c90acb33d165b38e19e32e8b9e917b9c450",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d09c6f68f4a998be3943f13615b5635ed75096be0f3af700d4d582c1ec007660",
+      "status": "written",
+      "analysis_evidence": "0x2f9658 起的两条 ADD 和 LDR PC 计算出 0x668380，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x36ffb0，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x668380 _ZN3Aws4Auth43STSAssumeRoleWebIdentityCredentialsProviderC1Ev"
     },
     {
       "address": "0x2f9664",
@@ -64720,9 +64736,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Crt::MakeShared<Aws::Crt::Io::StdIOStreamInputStream,std::shared_ptr<std::istream>const&,aws_allocator*&>(aws_allocator*,std::shared_ptr<std::istream>const&,aws_allocator*&)::{lambda(Aws::Crt::Io::StdIOStreamInputStream*)#1}::operator()",
       "relative_path": "functions/0x2f9e14.c",
-      "sha256": "d7972956da0851fea76adbe0301a3e21d6d8211951da2500a7f42e79968a6e7f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "125846d10f581b830c7c963c62b867b11edbca23ba76cf426647de38cce72e46",
+      "status": "written",
+      "analysis_evidence": "0x2f9e14 起的两条 ADD 和 LDR PC 计算出 0x668614，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3fa310，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x668614 _ZZN3Aws3Crt10MakeSharedINS0_2Io22StdIOStreamInputStreamEJRKSt10shared_ptrISiERP13aws_allocatorEEES4_IT_ES9_DpOT0_ENKUlPS3_E_clESG_"
     },
     {
       "address": "0x2f9e20",
@@ -73463,9 +73480,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Internal::SSOCredentialsClient::SSOGetRoleCredentialsResult::SSOGetRoleCredentialsResult",
       "relative_path": "functions/0x2fc760.c",
-      "sha256": "2cfbbaea85be8586d6fc47135ac539efd8268c53d0019d808eb5a2574a11deb5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "447b52f6ba364207f90c0f7433c7506ffeb228af74295fc01debec420c2b3ad7",
+      "status": "written",
+      "analysis_evidence": "0x2fc760 起的两条 ADD 和 LDR PC 计算出 0x6693d8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3323f2，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x6693d8 _ZN3Aws8Internal20SSOCredentialsClient27SSOGetRoleCredentialsResultC1Ev"
     },
     {
       "address": "0x2fc76c",
@@ -73743,9 +73761,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Internal::SSOCredentialsClient::SSOGetRoleCredentialsResult::~SSOGetRoleCredentialsResult",
       "relative_path": "functions/0x2fc8b0.c",
-      "sha256": "75463a04d44d8db0806aa4091f77999d70282b74ef35224a5454b28964e97ae7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc1845def797ce43601a84c220c2a76ff952add70a71e5b2854011c1803449f2",
+      "status": "written",
+      "analysis_evidence": "0x2fc8b0 起的两条 ADD 和 LDR PC 计算出 0x669448，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3323b8，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x669448 _ZN3Aws8Internal20SSOCredentialsClient27SSOGetRoleCredentialsResultD1Ev"
     },
     {
       "address": "0x2fc8bc",
@@ -74356,9 +74375,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Internal::SSOCredentialsClient::SSOGetRoleCredentialsRequest::SSOGetRoleCredentialsRequest",
       "relative_path": "functions/0x2fcb98.c",
-      "sha256": "589bb5120d4e47397510c83b1ac3cd951657c720149763db89c47142571facd9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "614718d73d30bbbeaf71609e7a95b69f0113cb66fec3d9712b36322999214f1a",
+      "status": "written",
+      "analysis_evidence": "0x2fcb98 起的两条 ADD 和 LDR PC 计算出 0x669540，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3a58ea，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x669540 _ZN3Aws8Internal20SSOCredentialsClient28SSOGetRoleCredentialsRequestC1Ev"
     },
     {
       "address": "0x2fcba4",
@@ -74922,9 +74942,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Auth::ProfileConfigFileAWSCredentialsProvider::GetCredentialsProfileFilename[abi:cxx11]",
       "relative_path": "functions/0x2fce44.c",
-      "sha256": "906247ff6841ca8d5b489188b2f69edf677fb00ad69fa5fbddcb912be64f0dae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "11f4f482f6e7357a9645ae21ed26ad02c86840fcc2e264baf1fc7dfd3861b188",
+      "status": "written",
+      "analysis_evidence": "0x2fce44 起的两条 ADD 和 LDR PC 计算出 0x669624，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x36b800，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x669624 _ZN3Aws4Auth39ProfileConfigFileAWSCredentialsProvider29GetCredentialsProfileFilenameB5cxx11Ev"
     },
     {
       "address": "0x2fce50",
@@ -76411,9 +76432,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Client::SpecifiedRetryableErrorsRetryStrategy::~SpecifiedRetryableErrorsRetryStrategy",
       "relative_path": "functions/0x2fd54c.c",
-      "sha256": "14021b7b26a42c5a7415392fb7dd545a6c9bffd02b8b24f46ac148a487d17eb0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab15101fbe43c97c3ca104c74add91ce96ad14abcf193feee3c21364aa01006c",
+      "status": "written",
+      "analysis_evidence": "0x2fd54c 起的两条 ADD 和 LDR PC 计算出 0x66987c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3e2e38，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x66987c _ZN3Aws6Client37SpecifiedRetryableErrorsRetryStrategyD1Ev"
     },
     {
       "address": "0x2fd558",
@@ -84107,9 +84129,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)#1}::operator()",
       "relative_path": "functions/0x2ff9ac.c",
-      "sha256": "36e9c89d118fe348082e91f41a910e3d27b9152058e71b32de30bd0612cb2680",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3d69a89133e715058a742cdf423be8623dc487dc33836e638bb22af08c2fa305",
+      "status": "written",
+      "analysis_evidence": "0x2ff9ac 起的两条 ADD 和 LDR PC 计算出 0x66a49c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3b2268，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x66a49c _ZZN3Aws6Config17FindInStaticArrayINS0_30ProfilePropertyAccessFunctionsELj10EEEPKT_RAT0__S4_RKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEENKUlRKS2_E_clESH_"
     },
     {
       "address": "0x2ff9b8",
@@ -91498,9 +91521,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Utils::ExclusiveOwnershipResourceManager<void*>::ShutdownAndWait(unsigned_int)::{lambda()#1}::operator()",
       "relative_path": "functions/0x301cd0.c",
-      "sha256": "cb0cd8864551e7981fd2294e486aa76bc735287814078b7fba6f186f35df8814",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66bd434f6587c25320acdcd9eb85915b96858ab2fcdda388c3e4580ab3d15087",
+      "status": "written",
+      "analysis_evidence": "0x301cd0 起的两条 ADD 和 LDR PC 计算出 0x66b050，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x327668，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x66b050 _ZZN3Aws5Utils33ExclusiveOwnershipResourceManagerIPvE15ShutdownAndWaitEjENKUlvE_clEv"
     },
     {
       "address": "0x301cdc",
@@ -100475,9 +100499,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Internal::SSOCredentialsClient::SSOGetRoleCredentialsResult::SSOGetRoleCredentialsResult",
       "relative_path": "functions/0x30473c.c",
-      "sha256": "3c12943cf5620a72a03ccbc7cac153eb8f9eedcd28f32d7f82b1430a62b6e859",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b606ddc0fcbdc9a79c9ccdd5764cb17b80eaaefe0701e024514dafdf00970df",
+      "status": "written",
+      "analysis_evidence": "0x30473c 起的两条 ADD 和 LDR PC 计算出 0x66be74，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3323d2，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x66be74 _ZN3Aws8Internal20SSOCredentialsClient27SSOGetRoleCredentialsResultC1EOS2_"
     },
     {
       "address": "0x304748",
@@ -101169,9 +101194,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Internal::SSOCredentialsClient::SSOGetRoleCredentialsRequest::~SSOGetRoleCredentialsRequest",
       "relative_path": "functions/0x304a84.c",
-      "sha256": "24661caeb10ba0874d00ff53b49b7dfb845b724dcce34aa40aecf0ccfb785e97",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82f850ecabce1c96499e28c2e5436008985568d97b255918dab176b244f2139e",
+      "status": "written",
+      "analysis_evidence": "0x304a84 起的两条 ADD 和 LDR PC 计算出 0x66bf8c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3a5918，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x66bf8c _ZN3Aws8Internal20SSOCredentialsClient28SSOGetRoleCredentialsRequestD1Ev"
     },
     {
       "address": "0x304a90",
@@ -110423,9 +110449,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Internal::STSCredentialsClient::STSAssumeRoleWithWebIdentityRequest::~STSAssumeRoleWithWebIdentityRequest",
       "relative_path": "functions/0x30764c.c",
-      "sha256": "c2eaf329050ed8f7826e89ace7ca31061544784d293667894a8419eab426a245",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "360ee788f4bcb2d1dc6d91d47429be4ad8421a42477937503dcdbaa0730371a8",
+      "status": "written",
+      "analysis_evidence": "0x30764c 起的两条 ADD 和 LDR PC 计算出 0x66ce24，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3a597c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x66ce24 _ZN3Aws8Internal20STSCredentialsClient35STSAssumeRoleWithWebIdentityRequestD1Ev"
     },
     {
       "address": "0x307658",
@@ -111191,9 +111218,10 @@
       "mode": "ARM",
       "qualified_name": "std::call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*&&,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*&&,bool*&&)::{lambda()#1}::operator()",
       "relative_path": "functions/0x3079f4.c",
-      "sha256": "39c561207d427a02e7c1a663ee0cafc4ec60343c525a517984ef8101e3542ae8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0482b891507022083c9ee2f3926e5d19a217a8378221d091d65ac41554cca0c3",
+      "status": "written",
+      "analysis_evidence": "0x3079f4 起的两条 ADD 和 LDR PC 计算出 0x66cf5c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3fbb9e，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x66cf5c _ZZSt9call_onceIMNSt13__future_base13_State_baseV2EFvPSt8functionIFSt10unique_ptrINS0_12_Result_baseENS4_8_DeleterEEvEEPbEJPS1_S9_SA_EEvRSt9once_flagOT_DpOT0_ENKUlvE_clEv"
     },
     {
       "address": "0x307a00",
@@ -112707,9 +112735,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Auth::ProfileConfigFileAWSCredentialsProvider::ProfileConfigFileAWSCredentialsProvider",
       "relative_path": "functions/0x308120.c",
-      "sha256": "7bad92434aa00461ce21144084369af4e77a823b672b0c0978010ff2db1b9e94",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ab5887bd5f4b711b2f2014f265b368e3afe2f7f1ff9a2b49ce7a1f2c7069fad",
+      "status": "written",
+      "analysis_evidence": "0x308120 起的两条 ADD 和 LDR PC 计算出 0x66d1c0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x36b90c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x66d1c0 _ZN3Aws4Auth39ProfileConfigFileAWSCredentialsProviderC1El"
     },
     {
       "address": "0x30812c",
@@ -114481,9 +114510,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Config::ConfigFileProfileFSM::FlushSection(Aws::Config::ConfigFileProfileFSM::State,std::__cxx11::string_const&,std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>&)::{lambda(char_const*)#1}::operator()",
       "relative_path": "functions/0x308984.c",
-      "sha256": "714e30961e57897fafff3fdb2f25e5b09f9938e268962fb7f0067688e4023eaf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b9b177b85e25cb65f318664c9033d0f385889911c31feea05b08fc5dfb78d0a",
+      "status": "written",
+      "analysis_evidence": "0x308984 起的两条 ADD 和 LDR PC 计算出 0x66d48c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3a9520，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x66d48c _ZZN3Aws6Config20ConfigFileProfileFSM12FlushSectionENS1_5StateERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERSt3mapIS8_S8_St4lessIS8_ESaISt4pairIS9_S8_EEEENKUlPKcE_clESK_"
     },
     {
       "address": "0x308990",
@@ -132095,9 +132125,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Auth::STSAssumeRoleWebIdentityCredentialsProvider::~STSAssumeRoleWebIdentityCredentialsProvider",
       "relative_path": "functions/0x30dcd4.c",
-      "sha256": "feab4eb2ab5bb900c8a13c449964788e944210ddaacbb905645fb79b63825e04",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4fa292df6c4e2a93410775ecd5ad2bdaf3a430b78263af597f8e6826dc402375",
+      "status": "written",
+      "analysis_evidence": "0x30dcd4 起的两条 ADD 和 LDR PC 计算出 0x66f050，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3e2fa8，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x66f050 _ZN3Aws4Auth43STSAssumeRoleWebIdentityCredentialsProviderD1Ev"
     },
     {
       "address": "0x30dce0",
@@ -142041,9 +142072,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Crt::MakeShared<Aws::Crt::Auth::Credentials,aws_credentials*&>(aws_allocator*,aws_credentials*&)::{lambda(Aws::Crt::Auth::Credentials*)#1}::operator()",
       "relative_path": "functions/0x310be4.c",
-      "sha256": "34d8a6a78e48ab0eb11916372ec31c8f4e504e94962eaf0887cd82dc2df69cb6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f5d57a85ae156531d192c6179e8d71a63ba3f0630b562f2f93a34669871deec",
+      "status": "written",
+      "analysis_evidence": "0x310be4 起的两条 ADD 和 LDR PC 计算出 0x670000，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3ee398，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x670000 _ZZN3Aws3Crt10MakeSharedINS0_4Auth11CredentialsEJRP15aws_credentialsEEESt10shared_ptrIT_EP13aws_allocatorDpOT0_ENKUlPS3_E_clESF_"
     },
     {
       "address": "0x310bf0",
@@ -147902,9 +147934,10 @@
       "mode": "ARM",
       "qualified_name": "Aws::Auth::ProfileConfigFileAWSCredentialsProvider::~ProfileConfigFileAWSCredentialsProvider",
       "relative_path": "functions/0x312798.c",
-      "sha256": "086c7aedba4beb195565317c240f1e91dfa813d53e27a21e16a181dee871e2b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d16a06486ee79f4d3a5920d7491a2ee3ad98ccfa71170cb1e87c13cf2a4446d8",
+      "status": "written",
+      "analysis_evidence": "0x312798 起的两条 ADD 和 LDR PC 计算出 0x67093c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x3e31cc，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0x67093c _ZN3Aws4Auth39ProfileConfigFileAWSCredentialsProviderD1Ev"
     },
     {
       "address": "0x3127a4",

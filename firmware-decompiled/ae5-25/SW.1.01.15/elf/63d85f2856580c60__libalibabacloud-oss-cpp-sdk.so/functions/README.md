@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 19,674 · 未确认 5,300 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 19,674 · 未确认 5,270 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 建议从 0x16f16a → 0x16f1dc → 0x16f1f2 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -39,7 +39,7 @@
 | [0x15af30](0x15af30.c) | `std::_Destroy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::InventoryOptionalField*,std::vector<AlibabaCloud::OSS::InventoryOptionalField,std::allocator<AlibabaCloud::OSS::InventoryOptionalField>>>>` | 通过过程链接表转发对 std::\_Destroy 的调用。 | 已注释 | — |
 | [0x15af3c](0x15af3c.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::operator=` | 通过过程链接表转发对 std::\_Rb\_tree::operator= 的调用。 | 已注释 | — |
 | [0x15af48](0x15af48.c) | `std::allocator_traits<std::allocator<std::_List_node<AlibabaCloud::OSS::CORSRule>>>::allocate` | 通过过程链接表转发对 std::allocator\_traits::allocate 的调用。 | 已注释 | — |
-| [0x15af54](0x15af54.c) | `__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::~_Save_errno` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x15af54](0x15af54.c) | `__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::~_Save_errno` | 经 GOT 槽 0x275064 转发到 字符串转数值的内部包装，本件的实现位于 0x1eb53e，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x15af60](0x15af60.c) | `AlibabaCloud::OSS::DownloadObjectRequest::ModifiedSinceConstraint[abi:cxx11]` | 通过过程链接表转发对 AlibabaCloud::OSS::DownloadObjectRequest::ModifiedSinceConstraint\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x15af6c](0x15af6c.c) | `std::unique_lock<std::mutex>::unlock` | 通过过程链接表转发对 std::unique\_lock::unlock 的调用。 | 已注释 | — |
 | [0x15af78](0x15af78.c) | `AlibabaCloud::OSS::GetBucketQosInfoResult::GetBucketQosInfoResult` | 通过过程链接表转发对 AlibabaCloud::OSS::GetBucketQosInfoResult::GetBucketQosInfoResult 的调用。 | 已注释 | — |
@@ -82,7 +82,7 @@
 | [0x15b134](0x15b134.c) | `std::forward<AlibabaCloud::OSS::GetBucketStorageCapacityResult>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
 | [0x15b140](0x15b140.c) | `std::swap<std::streambuf*>` | 通过过程链接表转发对 std::swap 的调用。 | 已注释 | — |
 | [0x15b14c](0x15b14c.c) | `std::__relocate_a<AlibabaCloud::OSS::Part*,AlibabaCloud::OSS::Part*,std::allocator<AlibabaCloud::OSS::Part>>` | 通过过程链接表转发对 std::\_\_relocate\_a 的调用。 | 已注释 | — |
-| [0x15b158](0x15b158.c) | `AlibabaCloud::OSS::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x15b158](0x15b158.c) | `AlibabaCloud::OSS::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult` | 经 GOT 槽 0x275110 转发到 AlibabaCloud::OSS::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult，本件的实现位于 0x1f9132，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x15b164](0x15b164.c) | `std::_Destroy<AlibabaCloud::OSS::ObjectVersionSummary*,AlibabaCloud::OSS::ObjectVersionSummary>` | 通过过程链接表转发对 std::\_Destroy 的调用。 | 已注释 | — |
 | [0x15b170](0x15b170.c) | `std::__to_address<std::_Sp_counted_ptr_inplace<AlibabaCloud::OSS::HttpRequest,std::allocator<AlibabaCloud::OSS::HttpRequest>,(__gnu_cxx::_Lock_policy)2>>` | 通过过程链接表转发对 std::\_\_to\_address 的调用。 | 已注释 | — |
 | [0x15b17c](0x15b17c.c) | `AlibabaCloud::OSS::LiveChannelRequest::ChannelName[abi:cxx11]` | 通过过程链接表转发对 AlibabaCloud::OSS::LiveChannelRequest::ChannelName\[abi:cxx11\] 的调用。 | 已注释 | — |
@@ -160,9 +160,9 @@
 | [0x15b4dc](0x15b4dc.c) | `std::__uninitialized_move_if_noexcept_a<std::__cxx11::regex_traits<char>::_RegexMask*,std::__cxx11::regex_traits<char>::_RegexMask*,std::allocator<std::__cxx11::regex_traits<char>::_RegexMask>>` | 通过过程链接表转发对 std::\_\_uninitialized\_move\_if\_noexcept\_a 的调用。 | 已注释 | — |
 | [0x15b4e8](0x15b4e8.c) | `std::_Vector_base<std::__cxx11::regex_traits<char>::_RegexMask,std::allocator<std::__cxx11::regex_traits<char>::_RegexMask>>::_M_get_Tp_allocator` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_get\_Tp\_allocator 的调用。 | 已注释 | — |
 | [0x15b4f4](0x15b4f4.c) | `AlibabaCloud::OSS::OssRequest::OssRequest` | 通过过程链接表转发对 AlibabaCloud::OSS::OssRequest::OssRequest 的调用。 | 已注释 | — |
-| [0x15b500](0x15b500.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<false,true>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,false,true>&)::{lambda(char)#1}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x15b500](0x15b500.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<false,true>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,false,true>&)::{lambda(char)#1}::operator()` | 经 GOT 槽 0x275248 转发到 函数对象的调用运算符，本件的实现位于 0x23e254，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x15b50c](0x15b50c.c) | `std::move<std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,false,true>&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
-| [0x15b518](0x15b518.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<true,true>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,true>&)::{lambda(char)#1}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x15b518](0x15b518.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<true,true>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,true>&)::{lambda(char)#1}::operator()` | 经 GOT 槽 0x275250 转发到 函数对象的调用运算符，本件的实现位于 0x23e8ac，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x15b524](0x15b524.c) | `__gnu_cxx::new_allocator<AlibabaCloud::OSS::InventoryConfiguration>::new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::new\_allocator 的调用。 | 已注释 | — |
 | [0x15b530](0x15b530.c) | `__gnu_cxx::new_allocator<AlibabaCloud::OSS::Bucket>::construct<AlibabaCloud::OSS::Bucket,AlibabaCloud::OSS::Bucket_const&>` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::construct 的调用。 | 已注释 | — |
 | [0x15b53c](0x15b53c.c) | `AlibabaCloud::OSS::CreateSelectObjectMetaResult::CreateSelectObjectMetaResult` | 通过过程链接表转发对 AlibabaCloud::OSS::CreateSelectObjectMetaResult::CreateSelectObjectMetaResult 的调用。 | 已注释 | — |
@@ -1204,11 +1204,11 @@
 | [0x15e590](0x15e590.c) | `AlibabaCloud::OSS::GetBucketStatResult::~GetBucketStatResult` | 通过过程链接表转发对 AlibabaCloud::OSS::GetBucketStatResult::\~GetBucketStatResult 的调用。 | 已注释 | — |
 | [0x15e59c](0x15e59c.c) | `__gnu_cxx::new_allocator<std::__detail::_Hash_node_base*>::new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::new\_allocator 的调用。 | 已注释 | — |
 | [0x15e5a8](0x15e5a8.c) | `std::forward<std::_Rb_tree_node<std::pair<long_const,long>>*&>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
-| [0x15e5b4](0x15e5b4.c) | `__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::_Save_errno` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x15e5b4](0x15e5b4.c) | `__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::_Save_errno` | 经 GOT 槽 0x276284 转发到 字符串转数值的内部包装，本件的实现位于 0x1eb516，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x15e5c0](0x15e5c0.c) | `std::forward<std::shared_ptr<AlibabaCloud::OSS::AsyncCallerContext_const>const&>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
 | [0x15e5cc](0x15e5cc.c) | `std::shared_ptr<std::iostream>::shared_ptr<std::fstream,void>` | 通过过程链接表转发对 std::shared\_ptr::shared\_ptr 的调用。 | 已注释 | — |
 | [0x15e5d8](0x15e5d8.c) | `AlibabaCloud::OSS::Tag::Tag` | 通过过程链接表转发对 AlibabaCloud::OSS::Tag::Tag 的调用。 | 已注释 | — |
-| [0x15e5e4](0x15e5e4.c) | `AlibabaCloud::OSS::SetBucketInventoryConfigurationRequest::~SetBucketInventoryConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x15e5e4](0x15e5e4.c) | `AlibabaCloud::OSS::SetBucketInventoryConfigurationRequest::~SetBucketInventoryConfigurationRequest` | 经 GOT 槽 0x276294 转发到 AlibabaCloud::OSS::SetBucketInventoryConfigurationRequest::\~SetBucketInventoryConfigurationRequest，本件的实现位于 0x20d8ac，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x15e5f0](0x15e5f0.c) | `std::chrono::_V2::system_clock::to_time_t` | 通过过程链接表转发对 std::chrono::\_V2::system\_clock::to\_time\_t 的调用。 | 已注释 | — |
 | [0x15e5fc](0x15e5fc.c) | `std::move_iterator<AlibabaCloud::OSS::Tag*>::operator++` | 通过过程链接表转发对 std::move\_iterator::operator++ 的调用。 | 已注释 | — |
 | [0x15e608](0x15e608.c) | `__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::ObjectIdentifier_const*,std::vector<AlibabaCloud::OSS::ObjectIdentifier,std::allocator<AlibabaCloud::OSS::ObjectIdentifier>>>::base` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::base 的调用。 | 已注释 | — |
@@ -1690,7 +1690,7 @@
 | [0x15fc58](0x15fc58.c) | `std::move<AlibabaCloud::OSS::InventoryOptionalField&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x15fc64](0x15fc64.c) | `std::__copy_move<true,true,std::random_access_iterator_tag>::__copy_m<char>` | 通过过程链接表转发对 std::\_\_copy\_move::\_\_copy\_m 的调用。 | 已注释 | — |
 | [0x15fc70](0x15fc70.c) | `std::allocator<std::_List_node<AlibabaCloud::OSS::CORSRule>>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
-| [0x15fc7c](0x15fc7c.c) | `AlibabaCloud::OSS::GetBucketInventoryConfigurationRequest::~GetBucketInventoryConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x15fc7c](0x15fc7c.c) | `AlibabaCloud::OSS::GetBucketInventoryConfigurationRequest::~GetBucketInventoryConfigurationRequest` | 经 GOT 槽 0x276a1c 转发到 AlibabaCloud::OSS::GetBucketInventoryConfigurationRequest::\~GetBucketInventoryConfigurationRequest，本件的实现位于 0x1e8848，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x15fc88](0x15fc88.c) | `std::__future_base::_State_baseV2::_State_baseV2` | 通过过程链接表转发对 std::\_\_future\_base::\_State\_baseV2::\_State\_baseV2 的调用。 | 已注释 | — |
 | [0x15fc94](0x15fc94.c) | `std::function<std::shared_ptr<std::iostream>()>::swap` | 通过过程链接表转发对 std::function::swap 的调用。 | 已注释 | — |
 | [0x15fca0](0x15fca0.c) | `std::pair<std::thread::id_const,std::thread>::~pair` | 通过过程链接表转发对 std::pair::\~pair 的调用。 | 已注释 | — |
@@ -1946,7 +1946,7 @@
 | [0x160858](0x160858.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Rb_tree_impl<std::less<std::__cxx11::string>,true>::_Rb_tree_impl` | 通过过程链接表转发对 std::\_Rb\_tree::\_Rb\_tree\_impl::\_Rb\_tree\_impl 的调用。 | 已注释 | — |
 | [0x160864](0x160864.c) | `AlibabaCloud::OSS::ObjectMetaData::toHeaderCollection[abi:cxx11]` | 通过过程链接表转发对 AlibabaCloud::OSS::ObjectMetaData::toHeaderCollection\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x160870](0x160870.c) | `std::swap<std::locale>` | 通过过程链接表转发对 std::swap 的调用。 | 已注释 | — |
-| [0x16087c](0x16087c.c) | `AlibabaCloud::OSS::ListBucketInventoryConfigurationsRequest::~ListBucketInventoryConfigurationsRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x16087c](0x16087c.c) | `AlibabaCloud::OSS::ListBucketInventoryConfigurationsRequest::~ListBucketInventoryConfigurationsRequest` | 经 GOT 槽 0x276e1c 转发到 AlibabaCloud::OSS::ListBucketInventoryConfigurationsRequest::\~ListBucketInventoryConfigurationsRequest，本件的实现位于 0x1f906c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x160888](0x160888.c) | `<EXTERNAL>::std::getline<char,std::char_traits<char>,std::allocator<char>>` | 通过过程链接表转发对 std::getline 的调用。 | 已注释 | — |
 | [0x160894](0x160894.c) | `std::allocator<std::fstream>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
 | [0x1608a0](0x1608a0.c) | `std::vector<AlibabaCloud::OSS::InventoryOptionalField,std::allocator<AlibabaCloud::OSS::InventoryOptionalField>>::clear` | 通过过程链接表转发对 std::vector::clear 的调用。 | 已注释 | — |
@@ -2020,7 +2020,7 @@
 | [0x160bd0](0x160bd0.c) | `std::_Sp_counted_ptr_inplace<std::__detail::_NFA<std::__cxx11::regex_traits<char>>,std::allocator<std::__detail::_NFA<std::__cxx11::regex_traits<char>>>,(__gnu_cxx::_Lock_policy)2>::_M_ptr` | 通过过程链接表转发对 std::\_Sp\_counted\_ptr\_inplace::\_M\_ptr 的调用。 | 已注释 | — |
 | [0x160bdc](0x160bdc.c) | `std::__uninitialized_move_if_noexcept_a<AlibabaCloud::OSS::LifecycleRule*,AlibabaCloud::OSS::LifecycleRule*,std::allocator<AlibabaCloud::OSS::LifecycleRule>>` | 通过过程链接表转发对 std::\_\_uninitialized\_move\_if\_noexcept\_a 的调用。 | 已注释 | — |
 | [0x160be8](0x160be8.c) | `std::__cxx11::regex_traits<char>::transform<char*>` | 通过过程链接表转发对 std::\_\_cxx11::regex\_traits::transform 的调用。 | 已注释 | — |
-| [0x160bf4](0x160bf4.c) | `AlibabaCloud::OSS::ListBucketInventoryConfigurationsResult::~ListBucketInventoryConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x160bf4](0x160bf4.c) | `AlibabaCloud::OSS::ListBucketInventoryConfigurationsResult::~ListBucketInventoryConfigurationsResult` | 经 GOT 槽 0x276f44 转发到 AlibabaCloud::OSS::ListBucketInventoryConfigurationsResult::\~ListBucketInventoryConfigurationsResult，本件的实现位于 0x19cad4，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 
 <a id="range-2000"></a>
 
@@ -2066,7 +2066,7 @@
 | [0x160dbc](0x160dbc.c) | `std::allocator<std::_List_node<std::__cxx11::string>>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
 | [0x160dc8](0x160dc8.c) | `std::__shared_ptr<std::__detail::_NFA<std::__cxx11::regex_traits<char>>,(__gnu_cxx::_Lock_policy)2>::~__shared_ptr` | 通过过程链接表转发对 std::\_\_shared\_ptr::\~\_\_shared\_ptr 的调用。 | 已注释 | — |
 | [0x160dd4](0x160dd4.c) | `std::vector<AlibabaCloud::OSS::ObjectSummary,std::allocator<AlibabaCloud::OSS::ObjectSummary>>::_S_do_relocate` | 通过过程链接表转发对 std::vector::\_S\_do\_relocate 的调用。 | 已注释 | — |
-| [0x160de0](0x160de0.c) | `AlibabaCloud::OSS::GetBucketInventoryConfigurationRequest::GetBucketInventoryConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x160de0](0x160de0.c) | `AlibabaCloud::OSS::GetBucketInventoryConfigurationRequest::GetBucketInventoryConfigurationRequest` | 经 GOT 槽 0x276fe8 转发到 AlibabaCloud::OSS::GetBucketInventoryConfigurationRequest::GetBucketInventoryConfigurationRequest，本件的实现位于 0x1e86b8，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x160dec](0x160dec.c) | `AlibabaCloud::OSS::OssError::setRequestId` | 通过过程链接表转发对 AlibabaCloud::OSS::OssError::setRequestId 的调用。 | 已注释 | — |
 | [0x160df8](0x160df8.c) | `AlibabaCloud::OSS::InventoryEncryption::hasSSEKMS` | 通过过程链接表转发对 AlibabaCloud::OSS::InventoryEncryption::hasSSEKMS 的调用。 | 已注释 | — |
 | [0x160e04](0x160e04.c) | `std::forward<std::__cxx11::regex_traits<char>::_RegexMask>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
@@ -2088,7 +2088,7 @@
 | [0x160ec4](0x160ec4.c) | `std::vector<AlibabaCloud::OSS::Part,std::allocator<AlibabaCloud::OSS::Part>>::_M_realloc_insert<AlibabaCloud::OSS::Part_const&>` | 通过过程链接表转发对 std::vector::\_M\_realloc\_insert 的调用。 | 已注释 | — |
 | [0x160ed0](0x160ed0.c) | `AlibabaCloud::OSS::CopyObjectRequest::~CopyObjectRequest` | 通过过程链接表转发对 AlibabaCloud::OSS::CopyObjectRequest::\~CopyObjectRequest 的调用。 | 已注释 | — |
 | [0x160edc](0x160edc.c) | `std::function::operator.cast.to.bool` | 通过过程链接表转发对 std::function::operator.cast.to.bool 的调用。 | 已注释 | — |
-| [0x160ee8](0x160ee8.c) | `__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Range_chk::_S_chk(long,std::integral_constant<bool,true>)` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x160ee8](0x160ee8.c) | `__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Range_chk::_S_chk(long,std::integral_constant<bool,true>)` | 经 GOT 槽 0x277040 转发到 字符串转数值的内部包装，本件的实现位于 0x1eb568，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x160ef4](0x160ef4.c) | `__gnu_cxx::new_allocator<AlibabaCloud::OSS::Bucket>::allocate` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::allocate 的调用。 | 已注释 | — |
 | [0x160f00](0x160f00.c) | `std::_Vector_base<AlibabaCloud::OSS::LifecycleRule,std::allocator<AlibabaCloud::OSS::LifecycleRule>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
 | [0x160f0c](0x160f0c.c) | `__gnu_cxx::new_allocator<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>>::allocate` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::allocate 的调用。 | 已注释 | — |
@@ -2287,7 +2287,7 @@
 | [0x161818](0x161818.c) | `std::_Vector_base<AlibabaCloud::OSS::Part,std::allocator<AlibabaCloud::OSS::Part>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
 | [0x161824](0x161824.c) | `std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,std::ratio<1000000000ll,1ll>,long_long,false,true>::__cast<long_long,std::ratio<1ll,1ll>>` | 通过过程链接表转发对 std::chrono::\_\_duration\_cast\_impl::\_\_cast 的调用。 | 已注释 | — |
 | [0x161830](0x161830.c) | `AlibabaCloud::OSS::Url::setAuthority` | 通过过程链接表转发对 AlibabaCloud::OSS::Url::setAuthority 的调用。 | 已注释 | — |
-| [0x16183c](0x16183c.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<true,true>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,true>&)::{lambda()#2}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x16183c](0x16183c.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<true,true>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,true>&)::{lambda()#2}::operator()` | 经 GOT 槽 0x27735c 转发到 函数对象的调用运算符，本件的实现位于 0x23e8ee，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x161848](0x161848.c) | `std::__equal<false>::equal<std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>` | 通过过程链接表转发对 std::\_\_equal::equal 的调用。 | 已注释 | — |
 | [0x161854](0x161854.c) | `std::__cxx11::list<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_create_node<std::__cxx11::string_const&>` | 通过过程链接表转发对 std::\_\_cxx11::list::\_M\_create\_node 的调用。 | 已注释 | — |
 | [0x161860](0x161860.c) | `<EXTERNAL>::std::istream::read` | 通过过程链接表转发对 std::istream::read 的调用。 | 已注释 | — |
@@ -2744,7 +2744,7 @@
 | [0x162d84](0x162d84.c) | `std::_Vector_base<std::__cxx11::regex_traits<char>::_RegexMask,std::allocator<std::__cxx11::regex_traits<char>::_RegexMask>>::_Vector_base` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_base 的调用。 | 已注释 | — |
 | [0x162d90](0x162d90.c) | `AlibabaCloud::OSS::DeleteBucketLoggingRequest::DeleteBucketLoggingRequest` | 通过过程链接表转发对 AlibabaCloud::OSS::DeleteBucketLoggingRequest::DeleteBucketLoggingRequest 的调用。 | 已注释 | — |
 | [0x162d9c](0x162d9c.c) | `__gnu_cxx::operator==` | 通过过程链接表转发对 \_\_gnu\_cxx::operator== 的调用。 | 已注释 | — |
-| [0x162da8](0x162da8.c) | `std::call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*&&,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*&&,bool*&&)::{lambda()#2}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x162da8](0x162da8.c) | `std::call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*&&,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*&&,bool*&&)::{lambda()#2}::operator()` | 经 GOT 槽 0x277a80 转发到 一次性初始化所使用的回调，本件的实现位于 0x17cab4，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x162db4](0x162db4.c) | `std::__cxx11::_List_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_get_size` | 通过过程链接表转发对 std::\_\_cxx11::\_List\_base::\_M\_get\_size 的调用。 | 已注释 | — |
 | [0x162dc0](0x162dc0.c) | `std::__copy_move_a<false,void*const*,void**>` | 通过过程链接表转发对 std::\_\_copy\_move\_a 的调用。 | 已注释 | — |
 | [0x162dcc](0x162dcc.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_S_use_relocate` | 通过过程链接表转发对 std::vector::\_S\_use\_relocate 的调用。 | 已注释 | — |
@@ -3007,7 +3007,7 @@
 | [0x1639d8](0x1639d8.c) | `std::move<std::__future_base::_Result<AlibabaCloud::OSS::Outcome<AlibabaCloud::OSS::OssError,AlibabaCloud::OSS::ListObjectsResult>>*&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1639e4](0x1639e4.c) | `std::_Vector_base<std::thread,std::allocator<std::thread>>::_Vector_impl_data::_Vector_impl_data` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl\_data::\_Vector\_impl\_data 的调用。 | 已注释 | — |
 | [0x1639f0](0x1639f0.c) | `std::__detail::_Hash_node_base::_Hash_node_base` | 通过过程链接表转发对 std::\_\_detail::\_Hash\_node\_base::\_Hash\_node\_base 的调用。 | 已注释 | — |
-| [0x1639fc](0x1639fc.c) | `AlibabaCloud::OSS::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1639fc](0x1639fc.c) | `AlibabaCloud::OSS::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult` | 经 GOT 槽 0x277e9c 转发到 AlibabaCloud::OSS::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult，本件的实现位于 0x1f90c8，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x163a08](0x163a08.c) | `std::operator+` | 通过过程链接表转发对 std::operator+ 的调用。 | 已注释 | — |
 | [0x163a14](0x163a14.c) | `std::_Vector_base<AlibabaCloud::OSS::DeleteMarkerSummary,std::allocator<AlibabaCloud::OSS::DeleteMarkerSummary>>::_M_get_Tp_allocator` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_get\_Tp\_allocator 的调用。 | 已注释 | — |
 | [0x163a20](0x163a20.c) | `std::vector<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>,std::allocator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>>::_S_do_relocate` | 通过过程链接表转发对 std::vector::\_S\_do\_relocate 的调用。 | 已注释 | — |
@@ -3137,7 +3137,7 @@
 | [0x163fb4](0x163fb4.c) | `__gnu_cxx::new_allocator<AlibabaCloud::OSS::HttpResponse>::~new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::\~new\_allocator 的调用。 | 已注释 | — |
 | [0x163fc0](0x163fc0.c) | `std::__detail::_NFA<std::__cxx11::regex_traits<char>>::_M_insert_subexpr_end` | 通过过程链接表转发对 std::\_\_detail::\_NFA::\_M\_insert\_subexpr\_end 的调用。 | 已注释 | — |
 | [0x163fcc](0x163fcc.c) | `std::_Rb_tree_node<unsigned_long_long>::_M_valptr` | 通过过程链接表转发对 std::\_Rb\_tree\_node::\_M\_valptr 的调用。 | 已注释 | — |
-| [0x163fd8](0x163fd8.c) | `std::__detail::_Backref_matcher<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,std::__cxx11::regex_traits<char>>::_M_apply(__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>)::{lambda(char,char)#1}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x163fd8](0x163fd8.c) | `std::__detail::_Backref_matcher<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,std::__cxx11::regex_traits<char>>::_M_apply(__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>)::{lambda(char,char)#1}::operator()` | 经 GOT 槽 0x278090 转发到 函数对象的调用运算符，本件的实现位于 0x239014，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x163fe4](0x163fe4.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_Compiler` | 通过过程链接表转发对 std::\_\_detail::\_Compiler::\_Compiler 的调用。 | 已注释 | — |
 | [0x163ff0](0x163ff0.c) | `AlibabaCloud::OSS::CreateBucketRequest::CreateBucketRequest` | 通过过程链接表转发对 AlibabaCloud::OSS::CreateBucketRequest::CreateBucketRequest 的调用。 | 已注释 | — |
 | [0x163ffc](0x163ffc.c) | `std::allocator_traits<std::allocator<std::__cxx11::string>>::construct<std::__cxx11::string,std::__cxx11::string_const&>` | 通过过程链接表转发对 std::allocator\_traits::construct 的调用。 | 已注释 | — |
@@ -3294,7 +3294,7 @@
 | [0x164710](0x164710.c) | `std::__shared_ptr<std::__future_base::_State_baseV2,(__gnu_cxx::_Lock_policy)2>::get` | 通过过程链接表转发对 std::\_\_shared\_ptr::get 的调用。 | 已注释 | — |
 | [0x16471c](0x16471c.c) | `std::operator!=` | 通过过程链接表转发对 std::operator!= 的调用。 | 已注释 | — |
 | [0x164728](0x164728.c) | `std::__detail::_Node_iterator<std::pair<std::thread::id_const,std::thread>,false,false>::operator->` | 通过过程链接表转发对 std::\_\_detail::\_Node\_iterator::operator-&gt; 的调用。 | 已注释 | — |
-| [0x164734](0x164734.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<false,true>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,false,true>&)::{lambda()#2}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x164734](0x164734.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<false,true>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,false,true>&)::{lambda()#2}::operator()` | 经 GOT 槽 0x278304 转发到 函数对象的调用运算符，本件的实现位于 0x23e296，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x164740](0x164740.c) | `std::move<std::__cxx11::string&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x16474c](0x16474c.c) | `std::allocator_traits<std::allocator<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>>>::construct<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>,std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>const&>` | 通过过程链接表转发对 std::allocator\_traits::construct 的调用。 | 已注释 | — |
 | [0x164758](0x164758.c) | `std::binary_search<__gnu_cxx::__normal_iterator<char_const*,std::vector<char,std::allocator<char>>>,char>` | 通过过程链接表转发对 std::binary\_search 的调用。 | 已注释 | — |
@@ -4011,7 +4011,7 @@
 | [0x1668ac](0x1668ac.c) | `std::__copy_move_a2<false,__gnu_cxx::__normal_iterator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>const*,std::vector<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>,std::allocator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>>>,__gnu_cxx::__normal_iterator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>*,std::vector<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>,std::allocator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>>>>` | 通过过程链接表转发对 std::\_\_copy\_move\_a2 的调用。 | 已注释 | — |
 | [0x1668b8](0x1668b8.c) | `<EXTERNAL>::PEM_read_bio_RSAPrivateKey` | 通过过程链接表转发对 PEM\_read\_bio\_RSAPrivateKey 的调用。 | 已注释 | — |
 | [0x1668c4](0x1668c4.c) | `std::forward<std::pair<std::__cxx11::string_const,std::__cxx11::string>const&>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
-| [0x1668d0](0x1668d0.c) | `AlibabaCloud::OSS::GetBucketInventoryConfigurationResult::~GetBucketInventoryConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1668d0](0x1668d0.c) | `AlibabaCloud::OSS::GetBucketInventoryConfigurationResult::~GetBucketInventoryConfigurationResult` | 经 GOT 槽 0x278e38 转发到 AlibabaCloud::OSS::GetBucketInventoryConfigurationResult::\~GetBucketInventoryConfigurationResult，本件的实现位于 0x19cb3c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1668dc](0x1668dc.c) | `AlibabaCloud::OSS::DeleteBucketLifecycleRequest::DeleteBucketLifecycleRequest` | 通过过程链接表转发对 AlibabaCloud::OSS::DeleteBucketLifecycleRequest::DeleteBucketLifecycleRequest 的调用。 | 已注释 | — |
 | [0x1668e8](0x1668e8.c) | `std::allocator_traits<std::allocator<void*>>::max_size` | 通过过程链接表转发对 std::allocator\_traits::max\_size 的调用。 | 已注释 | — |
 | [0x1668f4](0x1668f4.c) | `__gnu_cxx::operator-` | 通过过程链接表转发对 \_\_gnu\_cxx::operator- 的调用。 | 已注释 | — |
@@ -4076,7 +4076,7 @@
 | [0x166b7c](0x166b7c.c) | `std::__detail::_AnyMatcher<std::__cxx11::regex_traits<char>,true,true,false>::_M_apply` | 通过过程链接表转发对 std::\_\_detail::\_AnyMatcher::\_M\_apply 的调用。 | 已注释 | — |
 | [0x166b88](0x166b88.c) | `<EXTERNAL>::__cxa_guard_acquire` | 通过过程链接表转发对 \_\_cxa\_guard\_acquire 的调用。 | 已注释 | — |
 | [0x166b94](0x166b94.c) | `std::forward<AlibabaCloud::OSS::ListObjectsV2Result>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
-| [0x166ba0](0x166ba0.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<false,false>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,false,false>&)::{lambda(char)#1}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x166ba0](0x166ba0.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<false,false>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,false,false>&)::{lambda(char)#1}::operator()` | 经 GOT 槽 0x278f28 转发到 函数对象的调用运算符，本件的实现位于 0x23df28，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x166bac](0x166bac.c) | `std::__shared_ptr_access<std::fstream,(__gnu_cxx::_Lock_policy)2,false,false>::operator->` | 通过过程链接表转发对 std::\_\_shared\_ptr\_access::operator-&gt; 的调用。 | 已注释 | — |
 | [0x166bb8](0x166bb8.c) | `std::vector<void*,std::allocator<void*>>::operator=` | 通过过程链接表转发对 std::vector::operator= 的调用。 | 已注释 | — |
 | [0x166bc4](0x166bc4.c) | `std::_Rb_tree<unsigned_long_long,unsigned_long_long,std::_Identity<unsigned_long_long>,std::less<unsigned_long_long>,std::allocator<unsigned_long_long>>::_S_right` | 通过过程链接表转发对 std::\_Rb\_tree::\_S\_right 的调用。 | 已注释 | — |
@@ -4186,7 +4186,7 @@
 | [0x1670a4](0x1670a4.c) | `std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::map` | 通过过程链接表转发对 std::map::map 的调用。 | 已注释 | — |
 | [0x1670b0](0x1670b0.c) | `std::__make_move_if_noexcept_iterator<std::__cxx11::string,std::move_iterator<std::__cxx11::string*>>` | 通过过程链接表转发对 std::\_\_make\_move\_if\_noexcept\_iterator 的调用。 | 已注释 | — |
 | [0x1670bc](0x1670bc.c) | `AlibabaCloud::OSS::OssBucketRequest::Bucket[abi:cxx11]` | 通过过程链接表转发对 AlibabaCloud::OSS::OssBucketRequest::Bucket\[abi:cxx11\] 的调用。 | 已注释 | — |
-| [0x1670c8](0x1670c8.c) | `AlibabaCloud::OSS::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1670c8](0x1670c8.c) | `AlibabaCloud::OSS::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult` | 经 GOT 槽 0x2790e0 转发到 AlibabaCloud::OSS::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult，本件的实现位于 0x1e8902，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1670d4](0x1670d4.c) | `AlibabaCloud::OSS::OssError::operator=` | 通过过程链接表转发对 AlibabaCloud::OSS::OssError::operator= 的调用。 | 已注释 | — |
 | [0x1670e0](0x1670e0.c) | `__gnu_cxx::new_allocator<AlibabaCloud::OSS::ObjectIdentifier>::~new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::\~new\_allocator 的调用。 | 已注释 | — |
 | [0x1670ec](0x1670ec.c) | `AlibabaCloud::OSS::OssResumableBaseRequest::validate` | 通过过程链接表转发对 AlibabaCloud::OSS::OssResumableBaseRequest::validate 的调用。 | 已注释 | — |
@@ -4231,7 +4231,7 @@
 | [0x1672c0](0x1672c0.c) | `__gnu_cxx::operator!=` | 通过过程链接表转发对 \_\_gnu\_cxx::operator!= 的调用。 | 已注释 | — |
 | [0x1672cc](0x1672cc.c) | `std::function<std::shared_ptr<std::iostream>()>::operator()` | 通过过程链接表转发对 std::function::operator() 的调用。 | 已注释 | — |
 | [0x1672d8](0x1672d8.c) | `std::_Tuple_impl<1u,std::default_delete<std::thread::_State>>::_Tuple_impl` | 通过过程链接表转发对 std::\_Tuple\_impl::\_Tuple\_impl 的调用。 | 已注释 | — |
-| [0x1672e4](0x1672e4.c) | `AlibabaCloud::OSS::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1672e4](0x1672e4.c) | `AlibabaCloud::OSS::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult` | 经 GOT 槽 0x279194 转发到 AlibabaCloud::OSS::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult，本件的实现位于 0x194c24，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1672f0](0x1672f0.c) | `std::forward<AlibabaCloud::OSS::ObjectMetaData>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
 | [0x1672fc](0x1672fc.c) | `std::unique_ptr<bool[],std::default_delete<bool[]>>::operator[]` | 通过过程链接表转发对 std::unique\_ptr::operator\[\] 的调用。 | 已注释 | — |
 | [0x167308](0x167308.c) | `std::_Function_base::_Base_manager<std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,false,false>>::_M_destroy` | 通过过程链接表转发对 std::\_Function\_base::\_Base\_manager::\_M\_destroy 的调用。 | 已注释 | — |
@@ -4559,7 +4559,7 @@
 | [0x168220](0x168220.c) | `AlibabaCloud::OSS::DownloadObjectRequest::RangeEnd` | 通过过程链接表转发对 AlibabaCloud::OSS::DownloadObjectRequest::RangeEnd 的调用。 | 已注释 | — |
 | [0x16822c](0x16822c.c) | `std::_Deque_base<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>,std::allocator<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>>>::_M_get_map_allocator` | 通过过程链接表转发对 std::\_Deque\_base::\_M\_get\_map\_allocator 的调用。 | 已注释 | — |
 | [0x168238](0x168238.c) | `AlibabaCloud::OSS::GetObjectRequest::setUserAgent` | 通过过程链接表转发对 AlibabaCloud::OSS::GetObjectRequest::setUserAgent 的调用。 | 已注释 | — |
-| [0x168244](0x168244.c) | `AlibabaCloud::OSS::SetBucketInventoryConfigurationRequest::SetBucketInventoryConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x168244](0x168244.c) | `AlibabaCloud::OSS::SetBucketInventoryConfigurationRequest::SetBucketInventoryConfigurationRequest` | 经 GOT 槽 0x2796b4 转发到 AlibabaCloud::OSS::SetBucketInventoryConfigurationRequest::SetBucketInventoryConfigurationRequest，本件的实现位于 0x20cae6，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x168250](0x168250.c) | `AlibabaCloud::OSS::CopyObjectResult::operator=` | 通过过程链接表转发对 AlibabaCloud::OSS::CopyObjectResult::operator= 的调用。 | 已注释 | — |
 | [0x16825c](0x16825c.c) | `std::shared_ptr<std::__future_base::_State_baseV2>::shared_ptr` | 通过过程链接表转发对 std::shared\_ptr::shared\_ptr 的调用。 | 已注释 | — |
 | [0x168268](0x168268.c) | `std::map<std::__cxx11::string,std::__cxx11::string,AlibabaCloud::OSS::caseSensitiveLess,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::map` | 通过过程链接表转发对 std::map::map 的调用。 | 已注释 | — |
@@ -4881,7 +4881,7 @@
 | [0x169138](0x169138.c) | `AlibabaCloud::OSS::Part::Part` | 通过过程链接表转发对 AlibabaCloud::OSS::Part::Part 的调用。 | 已注释 | — |
 | [0x169144](0x169144.c) | `std::__future_base::_State_baseV2::_S_check<std::__future_base::_State_baseV2>` | 通过过程链接表转发对 std::\_\_future\_base::\_State\_baseV2::\_S\_check 的调用。 | 已注释 | — |
 | [0x169150](0x169150.c) | `std::__iterator_category<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>` | 通过过程链接表转发对 std::\_\_iterator\_category 的调用。 | 已注释 | — |
-| [0x16915c](0x16915c.c) | `std::call_once(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function*,bool*),std::__future_base::_State_baseV2*&&,std::function*&&,bool*&&)::{lambda()#2}::operator.cast.to.function.pointer` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x16915c](0x16915c.c) | `std::call_once(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function*,bool*),std::__future_base::_State_baseV2*&&,std::function*&&,bool*&&)::{lambda()#2}::operator.cast.to.function.pointer` | 经 GOT 槽 0x279bbc 转发到 一次性初始化所使用的回调，本件的实现位于 0x17cae8，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x169168](0x169168.c) | `std::_Vector_base<AlibabaCloud::OSS::Part,std::allocator<AlibabaCloud::OSS::Part>>::_M_deallocate` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_deallocate 的调用。 | 已注释 | — |
 | [0x169174](0x169174.c) | `std::_Destroy_aux<false>::__destroy<AlibabaCloud::OSS::Json::Reader::ErrorInfo*>` | 通过过程链接表转发对 std::\_Destroy\_aux::\_\_destroy 的调用。 | 已注释 | — |
 | [0x169180](0x169180.c) | `std::allocator_traits<std::allocator<AlibabaCloud::OSS::ObjectSummary>>::deallocate` | 通过过程链接表转发对 std::allocator\_traits::deallocate 的调用。 | 已注释 | — |
@@ -5227,7 +5227,7 @@
 | [0x16a134](0x16a134.c) | `__gnu_cxx::__alloc_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>,std::_Rb_tree_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_S_propagate_on_copy_assign` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_alloc\_traits::\_S\_propagate\_on\_copy\_assign 的调用。 | 已注释 | — |
 | [0x16a140](0x16a140.c) | `std::__miter_base<__gnu_cxx::__normal_iterator<char*,std::vector<char,std::allocator<char>>>>` | 通过过程链接表转发对 std::\_\_miter\_base 的调用。 | 已注释 | — |
 | [0x16a14c](0x16a14c.c) | `__gnu_cxx::__normal_iterator<std::pair<std::__cxx11::string,std::__cxx11::string>const*,std::vector<std::pair<std::__cxx11::string,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string,std::__cxx11::string>>>>::operator*` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::operator\* 的调用。 | 已注释 | — |
-| [0x16a158](0x16a158.c) | `AlibabaCloud::OSS::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x16a158](0x16a158.c) | `AlibabaCloud::OSS::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult` | 经 GOT 槽 0x27a110 转发到 AlibabaCloud::OSS::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult，本件的实现位于 0x1e88a4，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x16a164](0x16a164.c) | `std::_Destroy_aux<true>::__destroy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::PartRecord*,std::vector<AlibabaCloud::OSS::PartRecord,std::allocator<AlibabaCloud::OSS::PartRecord>>>>` | 通过过程链接表转发对 std::\_Destroy\_aux::\_\_destroy 的调用。 | 已注释 | — |
 | [0x16a170](0x16a170.c) | `AlibabaCloud::OSS::GetBucketEncryptionResult::~GetBucketEncryptionResult` | 通过过程链接表转发对 AlibabaCloud::OSS::GetBucketEncryptionResult::\~GetBucketEncryptionResult 的调用。 | 已注释 | — |
 | [0x16a17c](0x16a17c.c) | `std::vector<AlibabaCloud::OSS::Tag,std::allocator<AlibabaCloud::OSS::Tag>>::vector` | 通过过程链接表转发对 std::vector::vector 的调用。 | 已注释 | — |
@@ -5907,7 +5907,7 @@
 | [0x16c124](0x16c124.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_try_char` | 通过过程链接表转发对 std::\_\_detail::\_Compiler::\_M\_try\_char 的调用。 | 已注释 | — |
 | [0x16c130](0x16c130.c) | `std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::_Vector_impl_data::_Vector_impl_data` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl\_data::\_Vector\_impl\_data 的调用。 | 已注释 | — |
 | [0x16c13c](0x16c13c.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_assertion` | 通过过程链接表转发对 std::\_\_detail::\_Compiler::\_M\_assertion 的调用。 | 已注释 | — |
-| [0x16c148](0x16c148.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<false,false>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,false,false>&)::{lambda()#2}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x16c148](0x16c148.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<false,false>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,false,false>&)::{lambda()#2}::operator()` | 经 GOT 槽 0x27abb4 转发到 函数对象的调用运算符，本件的实现位于 0x23df6a，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x16c154](0x16c154.c) | `std::get<0u,std::__future_base::_Result_base*,std::__future_base::_Result_base::_Deleter>` | 通过过程链接表转发对 std::get 的调用。 | 已注释 | — |
 | [0x16c160](0x16c160.c) | `std::__niter_base<char_const*>` | 通过过程链接表转发对 std::\_\_niter\_base 的调用。 | 已注释 | — |
 | [0x16c16c](0x16c16c.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::begin` | 通过过程链接表转发对 std::vector::begin 的调用。 | 已注释 | — |
@@ -6130,7 +6130,7 @@
 | [0x16cb5c](0x16cb5c.c) | `AlibabaCloud::OSS::Part::~Part` | 通过过程链接表转发对 AlibabaCloud::OSS::Part::\~Part 的调用。 | 已注释 | — |
 | [0x16cb68](0x16cb68.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_get_Node_allocator` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_get\_Node\_allocator 的调用。 | 已注释 | — |
 | [0x16cb74](0x16cb74.c) | `AlibabaCloud::OSS::DownloadObjectRequest::DownloadObjectRequest` | 通过过程链接表转发对 AlibabaCloud::OSS::DownloadObjectRequest::DownloadObjectRequest 的调用。 | 已注释 | — |
-| [0x16cb80](0x16cb80.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<true,false>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,false>&)::{lambda()#2}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x16cb80](0x16cb80.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<true,false>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,false>&)::{lambda()#2}::operator()` | 经 GOT 槽 0x27af1c 转发到 函数对象的调用运算符，本件的实现位于 0x23e5c2，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x16cb8c](0x16cb8c.c) | `std::vector<AlibabaCloud::OSS::ObjectSummary,std::allocator<AlibabaCloud::OSS::ObjectSummary>>::_S_relocate` | 通过过程链接表转发对 std::vector::\_S\_relocate 的调用。 | 已注释 | — |
 | [0x16cb98](0x16cb98.c) | `std::operator\|` | 通过过程链接表转发对 std::operator\| 的调用。 | 已注释 | — |
 | [0x16cba4](0x16cba4.c) | `std::swap<std::__uniq_ptr_impl<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>>` | 通过过程链接表转发对 std::swap 的调用。 | 已注释 | — |
@@ -6467,7 +6467,7 @@
 | [0x16db28](0x16db28.c) | `std::deque<long,std::allocator<long>>::_M_push_back_aux<long_const&>` | 通过过程链接表转发对 std::deque::\_M\_push\_back\_aux 的调用。 | 已注释 | — |
 | [0x16db34](0x16db34.c) | `AlibabaCloud::OSS::InitiateMultipartUploadRequest::InitiateMultipartUploadRequest` | 通过过程链接表转发对 AlibabaCloud::OSS::InitiateMultipartUploadRequest::InitiateMultipartUploadRequest 的调用。 | 已注释 | — |
 | [0x16db40](0x16db40.c) | `std::shared_ptr<std::__detail::_NFA<std::__cxx11::regex_traits<char>>>::~shared_ptr` | 通过过程链接表转发对 std::shared\_ptr::\~shared\_ptr 的调用。 | 已注释 | — |
-| [0x16db4c](0x16db4c.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<true,false>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,false>&)::{lambda(char)#1}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x16db4c](0x16db4c.c) | `std::__detail::_Compiler<std::__cxx11::regex_traits<char>>::_M_expression_term<true,false>(std::pair<bool,char>&,std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,false>&)::{lambda(char)#1}::operator()` | 经 GOT 槽 0x27b460 转发到 函数对象的调用运算符，本件的实现位于 0x23e580，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x16db58](0x16db58.c) | `std::_Rb_tree_const_iterator<std::pair<long_const,long>>::_Rb_tree_const_iterator` | 通过过程链接表转发对 std::\_Rb\_tree\_const\_iterator::\_Rb\_tree\_const\_iterator 的调用。 | 已注释 | — |
 | [0x16db64](0x16db64.c) | `AlibabaCloud::OSS::UploadPartRequest::setTrafficLimit` | 通过过程链接表转发对 AlibabaCloud::OSS::UploadPartRequest::setTrafficLimit 的调用。 | 已注释 | — |
 | [0x16db70](0x16db70.c) | `std::vector<std::pair<long,std::vector<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>,std::allocator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>>>,std::allocator<std::pair<long,std::vector<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>,std::allocator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>>>>>::begin` | 通过过程链接表转发对 std::vector::begin 的调用。 | 已注释 | — |
@@ -6514,7 +6514,7 @@
 | [0x16dd5c](0x16dd5c.c) | `std::__copy_move_a2<false,__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::InventoryOptionalField_const*,std::vector<AlibabaCloud::OSS::InventoryOptionalField,std::allocator<AlibabaCloud::OSS::InventoryOptionalField>>>,__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::InventoryOptionalField*,std::vector<AlibabaCloud::OSS::InventoryOptionalField,std::allocator<AlibabaCloud::OSS::InventoryOptionalField>>>>` | 通过过程链接表转发对 std::\_\_copy\_move\_a2 的调用。 | 已注释 | — |
 | [0x16dd68](0x16dd68.c) | `<EXTERNAL>::getenv` | 通过过程链接表转发对 getenv 的调用。 | 已注释 | — |
 | [0x16dd74](0x16dd74.c) | `std::__relocate_object_a<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>>` | 通过过程链接表转发对 std::\_\_relocate\_object\_a 的调用。 | 已注释 | — |
-| [0x16dd80](0x16dd80.c) | `AlibabaCloud::OSS::DeleteBucketInventoryConfigurationRequest::~DeleteBucketInventoryConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x16dd80](0x16dd80.c) | `AlibabaCloud::OSS::DeleteBucketInventoryConfigurationRequest::~DeleteBucketInventoryConfigurationRequest` | 经 GOT 槽 0x27b51c 转发到 AlibabaCloud::OSS::DeleteBucketInventoryConfigurationRequest::\~DeleteBucketInventoryConfigurationRequest，本件的实现位于 0x1e0504，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x16dd8c](0x16dd8c.c) | `AlibabaCloud::OSS::LifeCycleTransition::Expiration` | 通过过程链接表转发对 AlibabaCloud::OSS::LifeCycleTransition::Expiration 的调用。 | 已注释 | — |
 | [0x16dd98](0x16dd98.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::emplace_back<std::__cxx11::string>` | 通过过程链接表转发对 std::vector::emplace\_back 的调用。 | 已注释 | — |
 | [0x16dda4](0x16dda4.c) | `(**&std::_Any_data::_M_access<void(**)(unsigned_int,long_long,long_long,void*)>())` | 通过过程链接表转发对 (\*\*&amp;std::\_Any\_data::\_M\_access()) 的调用。 | 已注释 | — |
@@ -6583,7 +6583,7 @@
 | [0x16e098](0x16e098.c) | `std::_Vector_base<AlibabaCloud::OSS::ObjectSummary,std::allocator<AlibabaCloud::OSS::ObjectSummary>>::_M_get_Tp_allocator` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_get\_Tp\_allocator 的调用。 | 已注释 | — |
 | [0x16e0a4](0x16e0a4.c) | `std::__detail::_State<char>::_M_opcode` | 通过过程链接表转发对 std::\_\_detail::\_State::\_M\_opcode 的调用。 | 已注释 | — |
 | [0x16e0b0](0x16e0b0.c) | `<EXTERNAL>::std::__cxx11::string::clear` | 通过过程链接表转发对 std::\_\_cxx11::string::clear 的调用。 | 已注释 | — |
-| [0x16e0bc](0x16e0bc.c) | `std::call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*&&,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*&&,bool*&&)::{lambda()#1}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x16e0bc](0x16e0bc.c) | `std::call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*&&,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*&&,bool*&&)::{lambda()#1}::operator()` | 经 GOT 槽 0x27b630 转发到 一次性初始化所使用的回调，本件的实现位于 0x17ca68，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x16e0d4](0x16e0d4.c) | `std::vector<AlibabaCloud::OSS::LifecycleRule,std::allocator<AlibabaCloud::OSS::LifecycleRule>>::empty` | 通过过程链接表转发对 std::vector::empty 的调用。 | 已注释 | — |
 | [0x16e0e0](0x16e0e0.c) | `std::operator==` | 通过过程链接表转发对 std::operator== 的调用。 | 已注释 | — |
 | [0x16e0ec](0x16e0ec.c) | `AlibabaCloud::OSS::GeneratePresignedUrlRequest::GeneratePresignedUrlRequest` | 通过过程链接表转发对 AlibabaCloud::OSS::GeneratePresignedUrlRequest::GeneratePresignedUrlRequest 的调用。 | 已注释 | — |
@@ -6803,7 +6803,7 @@
 | [0x16eaf4](0x16eaf4.c) | `std::vector<std::pair<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,int>,std::allocator<std::pair<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,int>>>::vector` | 通过过程链接表转发对 std::vector::vector 的调用。 | 已注释 | — |
 | [0x16eb00](0x16eb00.c) | `std::allocator<AlibabaCloud::OSS::ObjectSummary>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
 | [0x16eb0c](0x16eb0c.c) | `__gnu_cxx::__normal_iterator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>const*,std::vector<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>,std::allocator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>>>::base` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::base 的调用。 | 已注释 | — |
-| [0x16eb18](0x16eb18.c) | `AlibabaCloud::OSS::DeleteBucketInventoryConfigurationRequest::DeleteBucketInventoryConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x16eb18](0x16eb18.c) | `AlibabaCloud::OSS::DeleteBucketInventoryConfigurationRequest::DeleteBucketInventoryConfigurationRequest` | 经 GOT 槽 0x27b9a4 转发到 AlibabaCloud::OSS::DeleteBucketInventoryConfigurationRequest::DeleteBucketInventoryConfigurationRequest，本件的实现位于 0x1e0374，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x16eb24](0x16eb24.c) | `std::forward<AlibabaCloud::OSS::LifeCycleTransition>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
 | [0x16eb30](0x16eb30.c) | `std::_Vector_base<std::__cxx11::regex_traits<char>::_RegexMask,std::allocator<std::__cxx11::regex_traits<char>::_RegexMask>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
 | [0x16eb3c](0x16eb3c.c) | `std::forward<int>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
@@ -6851,7 +6851,7 @@
 | [0x16ed34](0x16ed34.c) | `std::_Hashtable<std::thread::id,std::pair<std::thread::id_const,std::thread>,std::allocator<std::pair<std::thread::id_const,std::thread>>,std::__detail::_Select1st,std::equal_to<std::thread::id>,std::hash<std::thread::id>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>>::erase` | 通过过程链接表转发对 std::\_Hashtable::erase 的调用。 | 已注释 | — |
 | [0x16ed40](0x16ed40.c) | `std::operator==` | 通过过程链接表转发对 std::operator== 的调用。 | 已注释 | — |
 | [0x16ed4c](0x16ed4c.c) | `std::_Vector_base<AlibabaCloud::OSS::Part,std::allocator<AlibabaCloud::OSS::Part>>::_Vector_impl_data::_Vector_impl_data` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl\_data::\_Vector\_impl\_data 的调用。 | 已注释 | — |
-| [0x16ed58](0x16ed58.c) | `AlibabaCloud::OSS::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x16ed58](0x16ed58.c) | `AlibabaCloud::OSS::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult` | 经 GOT 槽 0x27ba64 转发到 AlibabaCloud::OSS::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult，本件的实现位于 0x194d80，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x16ed64](0x16ed64.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<AlibabaCloud::OSS::SymmetricCipherOpenssl,std::allocator<AlibabaCloud::OSS::SymmetricCipherOpenssl>,evp_cipher_st_const*,AlibabaCloud::OSS::CipherAlgorithm,AlibabaCloud::OSS::CipherMode,AlibabaCloud::OSS::CipherPadding>` | 通过过程链接表转发对 std::\_\_shared\_count::\_\_shared\_count 的调用。 | 已注释 | — |
 | [0x16ed70](0x16ed70.c) | `AlibabaCloud::OSS::GetBucketWebsiteRequest::~GetBucketWebsiteRequest` | 通过过程链接表转发对 AlibabaCloud::OSS::GetBucketWebsiteRequest::\~GetBucketWebsiteRequest 的调用。 | 已注释 | — |
 | [0x16ed7c](0x16ed7c.c) | `AlibabaCloud::OSS::AsymmetricCipher::setPublicKey` | 通过过程链接表转发对 AlibabaCloud::OSS::AsymmetricCipher::setPublicKey 的调用。 | 已注释 | — |

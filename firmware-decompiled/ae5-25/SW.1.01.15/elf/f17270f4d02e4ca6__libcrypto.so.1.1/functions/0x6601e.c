@@ -1,15 +1,11 @@
-// 功能：功能未能确认；可见对 PolynomialMultiply 的调用。
+// 功能：通过单条64 位多项式乘法指令检查处理器支持情况，正常返回后由调用方合入标志 0x24。
 // 名称：FUN_0006601e
 // 地址：0x6601e
 // 组件：libcrypto.so.1.1
-// 反编译器：Ghidra 12.2
+// 反编译器：Thumb 指令、引用与原始字节复核
 
-undefined4 FUN_0006601e(void)
-
+void FUN_0006601e(void)
 {
-  undefined8 in_d0;
-  undefined1 auVar1 [16];
-
-  auVar1 = PolynomialMultiply(in_d0,in_d0,8);
-  return auVar1._0_4_;
+  // 调用方按能否正常返回记录相应能力，向量寄存器按原指令保留为隐式操作数。
+  __asm__ volatile("vmull.p64 q0, d0, d0");
 }

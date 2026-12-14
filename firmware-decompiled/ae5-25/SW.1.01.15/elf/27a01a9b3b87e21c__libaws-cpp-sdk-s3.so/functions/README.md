@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 21,090 · 未确认 4,080 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 21,090 · 未确认 3,989 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 建议从 0x1b79d0 → 0x1c8220 → 0x1c82a4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -30,7 +30,7 @@
 | [0x1af384](0x1af384.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::shared_ptr<std::mutex>>,std::_Select1st<std::pair<std::__cxx11::string_const,std::shared_ptr<std::mutex>>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::shared_ptr<std::mutex>>>>::_M_get_node` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_get\_node 的调用。 | 已注释 | — |
 | [0x1af390](0x1af390.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<std::shared_ptr<Aws::Client::AWSAuthSigner>*>,std::shared_ptr<Aws::Client::AWSAuthSigner>*>` | 通过过程链接表转发对 std::\_\_uninitialized\_copy::\_\_uninit\_copy 的调用。 | 已注释 | — |
 | [0x1af39c](0x1af39c.c) | `std::__relocate_a<Aws::S3::Model::Tiering*,Aws::S3::Model::Tiering*,std::allocator<Aws::S3::Model::Tiering>>` | 通过过程链接表转发对 std::\_\_relocate\_a 的调用。 | 已注释 | — |
-| [0x1af3a8](0x1af3a8.c) | `Aws::S3::Model::GetBucketNotificationConfigurationResult::GetBucketNotificationConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1af3a8](0x1af3a8.c) | `Aws::S3::Model::GetBucketNotificationConfigurationResult::GetBucketNotificationConfigurationResult` | 经 GOT 槽 0x346040 转发到 Aws::S3::Model::GetBucketNotificationConfigurationResult::GetBucketNotificationConfigurationResult，本件的实现位于 0x1e55cc，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1af3b4](0x1af3b4.c) | `std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::clear` | 通过过程链接表转发对 std::\_Hashtable::clear 的调用。 | 已注释 | — |
 | [0x1af3c0](0x1af3c0.c) | `Aws::S3::Model::ListBucketMetricsConfigurationsRequest::GetBucket[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::ListBucketMetricsConfigurationsRequest::GetBucket\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x1af3cc](0x1af3cc.c) | `std::shared_ptr<Aws::Endpoint::EndpointProviderBase<Aws::S3::S3ClientConfiguration,Aws::S3::Endpoint::S3BuiltInParameters,Aws::S3::Endpoint::S3ClientContextParameters>>::operator=` | 通过过程链接表转发对 std::shared\_ptr::operator= 的调用。 | 已注释 | — |
@@ -239,7 +239,7 @@
 | [0x1afd50](0x1afd50.c) | `std::allocator<Aws::Endpoint::EndpointParameter>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
 | [0x1afd5c](0x1afd5c.c) | `Aws::Utils::Event::EventStreamHandler::EventStreamHandler` | 通过过程链接表转发对 Aws::Utils::Event::EventStreamHandler::EventStreamHandler 的调用。 | 已注释 | — |
 | [0x1afd68](0x1afd68.c) | `Aws::S3::Model::DeleteMarkerEntry::operator=` | 通过过程链接表转发对 Aws::S3::Model::DeleteMarkerEntry::operator= 的调用。 | 已注释 | — |
-| [0x1afd74](0x1afd74.c) | `Aws::S3::Model::PutBucketIntelligentTieringConfigurationRequest::~PutBucketIntelligentTieringConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1afd74](0x1afd74.c) | `Aws::S3::Model::PutBucketIntelligentTieringConfigurationRequest::~PutBucketIntelligentTieringConfigurationRequest` | 经 GOT 槽 0x346384 转发到 \~PutBucketIntelligentTieringConfigurationRequest，本件的实现位于 0x309eb4，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1afd80](0x1afd80.c) | `Aws::S3::Model::GetBucketLoggingResult::~GetBucketLoggingResult` | 通过过程链接表转发对 Aws::S3::Model::GetBucketLoggingResult::\~GetBucketLoggingResult 的调用。 | 已注释 | — |
 | [0x1afd8c](0x1afd8c.c) | `std::__get_helper<0u,smithy::components::tracing::Histogram*,Aws::Deleter<smithy::components::tracing::Histogram>>` | 通过过程链接表转发对 std::\_\_get\_helper 的调用。 | 已注释 | — |
 | [0x1afd98](0x1afd98.c) | `Aws::S3::Model::GetBucketPolicyStatusRequest::~GetBucketPolicyStatusRequest` | 通过过程链接表转发对 Aws::S3::Model::GetBucketPolicyStatusRequest::\~GetBucketPolicyStatusRequest 的调用。 | 已注释 | — |
@@ -303,7 +303,7 @@
 | [0x1b0050](0x1b0050.c) | `Aws::S3::Model::InventoryEncryption::~InventoryEncryption` | 通过过程链接表转发对 Aws::S3::Model::InventoryEncryption::\~InventoryEncryption 的调用。 | 已注释 | — |
 | [0x1b005c](0x1b005c.c) | `<EXTERNAL>::std::ostream::operator<<` | 通过过程链接表转发对 std::ostream::operator&lt;&lt; 的调用。 | 已注释 | — |
 | [0x1b0068](0x1b0068.c) | `std::allocator<Aws::S3::Model::AnalyticsConfiguration>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
-| [0x1b0074](0x1b0074.c) | `std::call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*&&,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*&&,bool*&&)::{lambda()#2}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b0074](0x1b0074.c) | `std::call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*&&,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*&&,bool*&&)::{lambda()#2}::operator()` | 经 GOT 槽 0x346484 转发到 一次性初始化所使用的回调，本件的实现位于 0x2bb9c8，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b0080](0x1b0080.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_create_node<char_const(&)[42],std::__cxx11::string>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_create\_node 的调用。 | 已注释 | — |
 | [0x1b008c](0x1b008c.c) | `std::function<Aws::Utils::Outcome<Aws::S3::Model::HeadBucketResult,Aws::S3::S3Error>()>::operator()` | 通过过程链接表转发对 std::function::operator() 的调用。 | 已注释 | — |
 | [0x1b0098](0x1b0098.c) | `std::__shared_ptr<std::__future_base::_State_baseV2,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::__future_base::_Task_state_base<Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>()>,void>` | 通过过程链接表转发对 std::\_\_shared\_ptr::\_\_shared\_ptr 的调用。 | 已注释 | — |
@@ -330,7 +330,7 @@
 | [0x1b0194](0x1b0194.c) | `std::_Vector_base<Aws::S3::Model::DeleteMarkerEntry,std::allocator<Aws::S3::Model::DeleteMarkerEntry>>::_Vector_impl_data::_Vector_impl_data` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl\_data::\_Vector\_impl\_data 的调用。 | 已注释 | — |
 | [0x1b01a0](0x1b01a0.c) | `__gnu_cxx::__aligned_membuf<std::pair<std::__cxx11::string_const,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>>::_M_ptr` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_aligned\_membuf::\_M\_ptr 的调用。 | 已注释 | — |
 | [0x1b01ac](0x1b01ac.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_S_minimum` | 通过过程链接表转发对 std::\_Rb\_tree::\_S\_minimum 的调用。 | 已注释 | — |
-| [0x1b01b8](0x1b01b8.c) | `Aws::S3::Model::AnalyticsS3ExportFileFormatMapper::GetNameForAnalyticsS3ExportFileFormat[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b01b8](0x1b01b8.c) | `Aws::S3::Model::AnalyticsS3ExportFileFormatMapper::GetNameForAnalyticsS3ExportFileFormat[abi:cxx11]` | 经 GOT 槽 0x3464f0 转发到 Aws::S3::Model::AnalyticsS3ExportFileFormatMapper::GetNameForAnalyticsS3ExportFileFormat，本件的实现位于 0x1cca10，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b01c4](0x1b01c4.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::InventoryConfiguration>::destroy<Aws::S3::Model::InventoryConfiguration>` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::destroy 的调用。 | 已注释 | — |
 | [0x1b01d0](0x1b01d0.c) | `std::move<std::__shared_ptr<Aws::Utils::Threading::Executor,(__gnu_cxx::_Lock_policy)2>&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1b01dc](0x1b01dc.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::InventoryConfiguration>>::destroy<Aws::S3::Model::InventoryConfiguration>` | 通过过程链接表转发对 std::allocator\_traits::destroy 的调用。 | 已注释 | — |
@@ -398,7 +398,7 @@
 | [0x1b04c4](0x1b04c4.c) | `std::__relocate_object_a<Aws::S3::Model::ObjectVersion,Aws::S3::Model::ObjectVersion,std::allocator<Aws::S3::Model::ObjectVersion>>` | 通过过程链接表转发对 std::\_\_relocate\_object\_a 的调用。 | 已注释 | — |
 | [0x1b04d0](0x1b04d0.c) | `std::__detail::_Hash_node_base::_Hash_node_base` | 通过过程链接表转发对 std::\_\_detail::\_Hash\_node\_base::\_Hash\_node\_base 的调用。 | 已注释 | — |
 | [0x1b04dc](0x1b04dc.c) | `std::operator==` | 通过过程链接表转发对 std::operator== 的调用。 | 已注释 | — |
-| [0x1b04e8](0x1b04e8.c) | `Aws::S3::Model::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b04e8](0x1b04e8.c) | `Aws::S3::Model::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult` | 经 GOT 槽 0x346600 转发到 Aws::S3::Model::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult，本件的实现位于 0x1f9abc，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b04f4](0x1b04f4.c) | `Aws::S3::Model::GetObjectLegalHoldRequest::GetKey[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::GetObjectLegalHoldRequest::GetKey\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x1b0500](0x1b0500.c) | `__gnu_cxx::new_allocator<std::_Sp_counted_ptr_inplace<std::packaged_task<Aws::Utils::Outcome<Aws::S3::Model::GetObjectResult,Aws::S3::S3Error>()>,std::allocator<std::packaged_task<Aws::Utils::Outcome<Aws::S3::Model::GetObjectResult,Aws::S3::S3Error>()>>,(__gnu_cxx::_Lock_policy)2>>::max_size` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::max\_size 的调用。 | 已注释 | — |
 | [0x1b050c](0x1b050c.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::Part>::new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::new\_allocator 的调用。 | 已注释 | — |
@@ -414,7 +414,7 @@
 | [0x1b0584](0x1b0584.c) | `std::operator==` | 通过过程链接表转发对 std::operator== 的调用。 | 已注释 | — |
 | [0x1b0590](0x1b0590.c) | `std::vector<Aws::S3::Model::ObjectAttributes,std::allocator<Aws::S3::Model::ObjectAttributes>>::~vector` | 通过过程链接表转发对 std::vector::\~vector 的调用。 | 已注释 | — |
 | [0x1b059c](0x1b059c.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::QueueConfiguration>::allocate` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::allocate 的调用。 | 已注释 | — |
-| [0x1b05a8](0x1b05a8.c) | `Aws::S3::Model::GetBucketNotificationConfigurationRequest::~GetBucketNotificationConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b05a8](0x1b05a8.c) | `Aws::S3::Model::GetBucketNotificationConfigurationRequest::~GetBucketNotificationConfigurationRequest` | 经 GOT 槽 0x346640 转发到 Aws::S3::Model::GetBucketNotificationConfigurationRequest::\~GetBucketNotificationConfigurationRequest，本件的实现位于 0x30b174，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b05b4](0x1b05b4.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>,std::_Select1st<std::pair<std::__cxx11::string_const,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>>>::erase[abi:cxx11]` | 通过过程链接表转发对 std::\_Rb\_tree::erase\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x1b05c0](0x1b05c0.c) | `<EXTERNAL>::Aws::Crt::ByteCursorFromArray` | 通过过程链接表转发对 Aws::Crt::ByteCursorFromArray 的调用。 | 已注释 | — |
 | [0x1b05cc](0x1b05cc.c) | `std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::CopyObjectRequest_const&,Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>::operator()` | 通过过程链接表转发对 std::function::operator() 的调用。 | 已注释 | — |
@@ -442,7 +442,7 @@
 | [0x1b06d4](0x1b06d4.c) | `std::_Vector_base<Aws::S3::Model::LambdaFunctionConfiguration,std::allocator<Aws::S3::Model::LambdaFunctionConfiguration>>::_Vector_base` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_base 的调用。 | 已注释 | — |
 | [0x1b06e0](0x1b06e0.c) | `std::allocator<Aws::S3::Model::MultipartUpload>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
 | [0x1b06ec](0x1b06ec.c) | `std::move_iterator<Aws::S3::Model::Bucket*>::operator++` | 通过过程链接表转发对 std::move\_iterator::operator++ 的调用。 | 已注释 | — |
-| [0x1b06f8](0x1b06f8.c) | `Aws::S3::Model::GetBucketAnalyticsConfigurationResult::~GetBucketAnalyticsConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b06f8](0x1b06f8.c) | `Aws::S3::Model::GetBucketAnalyticsConfigurationResult::~GetBucketAnalyticsConfigurationResult` | 经 GOT 槽 0x3466b0 转发到 Aws::S3::Model::GetBucketAnalyticsConfigurationResult::\~GetBucketAnalyticsConfigurationResult，本件的实现位于 0x2b850e，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b0704](0x1b0704.c) | `Aws::Utils::Outcome<Aws::S3::Model::UploadPartResult,Aws::S3::S3Error>::Outcome<Aws::Client::AWSError<Aws::Client::CoreErrors>,0>` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
 | [0x1b0710](0x1b0710.c) | `std::allocator_traits<std::allocator<std::__cxx11::string>>::select_on_container_copy_construction` | 通过过程链接表转发对 std::allocator\_traits::select\_on\_container\_copy\_construction 的调用。 | 已注释 | — |
 | [0x1b071c](0x1b071c.c) | `std::__shared_ptr<Aws::Auth::SimpleAWSCredentialsProvider,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<Aws::Auth::SimpleAWSCredentialsProvider,Aws::Auth::SimpleAWSCredentialsProvider>` | 通过过程链接表转发对 std::\_\_shared\_ptr::\_M\_enable\_shared\_from\_this\_with 的调用。 | 已注释 | — |
@@ -582,10 +582,10 @@
 | [0x1b0d64](0x1b0d64.c) | `__gnu_cxx::new_allocator<std::__detail::_Hash_node_base*>::max_size` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::max\_size 的调用。 | 已注释 | — |
 | [0x1b0d70](0x1b0d70.c) | `Aws::Utils::Outcome<Aws::S3::Model::GetBucketNotificationConfigurationResult,Aws::S3::S3Error>::Outcome` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
 | [0x1b0d7c](0x1b0d7c.c) | `std::allocator<Aws::S3::Model::ObjectVersion>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
-| [0x1b0d88](0x1b0d88.c) | `Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::GetBucketIntelligentTieringConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b0d88](0x1b0d88.c) | `Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::GetBucketIntelligentTieringConfigurationResult` | 经 GOT 槽 0x3468e0 转发到 Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::GetBucketIntelligentTieringConfigurationResult，本件的实现位于 0x2c6660，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b0d94](0x1b0d94.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_create_node<char_const(&)[13],std::__cxx11::string>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_create\_node 的调用。 | 已注释 | — |
 | [0x1b0da0](0x1b0da0.c) | `std::vector<Aws::S3::Model::CORSRule,std::allocator<Aws::S3::Model::CORSRule>>::_M_realloc_insert<Aws::S3::Model::CORSRule>` | 通过过程链接表转发对 std::vector::\_M\_realloc\_insert 的调用。 | 已注释 | — |
-| [0x1b0dac](0x1b0dac.c) | `Aws::S3::Model::GetBucketAccelerateConfigurationResult::GetBucketAccelerateConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b0dac](0x1b0dac.c) | `Aws::S3::Model::GetBucketAccelerateConfigurationResult::GetBucketAccelerateConfigurationResult` | 经 GOT 槽 0x3468ec 转发到 Aws::S3::Model::GetBucketAccelerateConfigurationResult::GetBucketAccelerateConfigurationResult，本件的实现位于 0x1e1d28，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b0db8](0x1b0db8.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::OwnershipControlsRule>>::destroy<Aws::S3::Model::OwnershipControlsRule>` | 通过过程链接表转发对 std::allocator\_traits::destroy 的调用。 | 已注释 | — |
 | [0x1b0dc4](0x1b0dc4.c) | `Aws::Crt::Optional<bool>::~Optional` | 通过过程链接表转发对 Aws::Crt::Optional::\~Optional 的调用。 | 已注释 | — |
 | [0x1b0dd0](0x1b0dd0.c) | `std::vector<Aws::S3::Model::DeletedObject,std::allocator<Aws::S3::Model::DeletedObject>>::max_size` | 通过过程链接表转发对 std::vector::max\_size 的调用。 | 已注释 | — |
@@ -997,7 +997,7 @@
 | [0x1b20d8](0x1b20d8.c) | `__gnu_cxx::__normal_iterator<Aws::S3::Model::DeletedObject*,std::vector<Aws::S3::Model::DeletedObject,std::allocator<Aws::S3::Model::DeletedObject>>>::__normal_iterator` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::\_\_normal\_iterator 的调用。 | 已注释 | — |
 | [0x1b20e4](0x1b20e4.c) | `__gnu_cxx::new_allocator<unsigned_char>::~new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::\~new\_allocator 的调用。 | 已注释 | — |
 | [0x1b20f0](0x1b20f0.c) | `Aws::S3::Model::StorageClassMapper::GetNameForStorageClass[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::StorageClassMapper::GetNameForStorageClass\[abi:cxx11\] 的调用。 | 已注释 | — |
-| [0x1b20fc](0x1b20fc.c) | `Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::~ListBucketAnalyticsConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b20fc](0x1b20fc.c) | `Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::~ListBucketAnalyticsConfigurationsResult` | 经 GOT 槽 0x346f5c 转发到 Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::\~ListBucketAnalyticsConfigurationsResult，本件的实现位于 0x2b95ce，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b2108](0x1b2108.c) | `std::__make_move_if_noexcept_iterator<Aws::S3::Model::DeleteMarkerEntry,std::move_iterator<Aws::S3::Model::DeleteMarkerEntry*>>` | 通过过程链接表转发对 std::\_\_make\_move\_if\_noexcept\_iterator 的调用。 | 已注释 | — |
 | [0x1b2114](0x1b2114.c) | `std::shared_ptr<Aws::Auth::S3ExpressSignerProvider>::shared_ptr<std::allocator<Aws::Auth::S3ExpressSignerProvider>,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>const&,std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>,char_const(&)[3],std::__cxx11::string,Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy_const&,bool>` | 通过过程链接表转发对 std::shared\_ptr::shared\_ptr 的调用。 | 已注释 | — |
 | [0x1b2120](0x1b2120.c) | `Aws::S3::Model::ChecksumAlgorithmMapper::GetNameForChecksumAlgorithm[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::ChecksumAlgorithmMapper::GetNameForChecksumAlgorithm\[abi:cxx11\] 的调用。 | 已注释 | — |
@@ -1094,7 +1094,7 @@
 | [0x1b2528](0x1b2528.c) | `std::__miter_base<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 通过过程链接表转发对 std::\_\_miter\_base 的调用。 | 已注释 | — |
 | [0x1b2534](0x1b2534.c) | `Aws::Utils::Outcome<Aws::S3::Model::CreateSessionResult,Aws::S3::S3Error>::Outcome<Aws::Client::AWSError<Aws::S3::S3Errors>,0>` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
 | [0x1b2540](0x1b2540.c) | `std::move<std::_Vector_base<Aws::S3::Model::Part,std::allocator<Aws::S3::Model::Part>>::_Vector_impl&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
-| [0x1b254c](0x1b254c.c) | `Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::GetBucketIntelligentTieringConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b254c](0x1b254c.c) | `Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::GetBucketIntelligentTieringConfigurationResult` | 经 GOT 槽 0x3470cc 转发到 Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::GetBucketIntelligentTieringConfigurationResult，本件的实现位于 0x1e37cc，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b2558](0x1b2558.c) | `std::_Vector_base<Aws::S3::Model::MetadataEntry,std::allocator<Aws::S3::Model::MetadataEntry>>::_Vector_impl_data::_Vector_impl_data` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl\_data::\_Vector\_impl\_data 的调用。 | 已注释 | — |
 | [0x1b2564](0x1b2564.c) | `Aws::S3::Model::MultipartUpload::operator=` | 通过过程链接表转发对 Aws::S3::Model::MultipartUpload::operator= 的调用。 | 已注释 | — |
 | [0x1b2570](0x1b2570.c) | `Aws::Utils::Outcome<Aws::S3::Model::GetObjectLegalHoldResult,Aws::S3::S3Error>::Outcome` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
@@ -1187,7 +1187,7 @@
 | [0x1b2984](0x1b2984.c) | `std::__relocate_a<Aws::S3::Model::OwnershipControlsRule*,Aws::S3::Model::OwnershipControlsRule*,std::allocator<Aws::S3::Model::OwnershipControlsRule>>` | 通过过程链接表转发对 std::\_\_relocate\_a 的调用。 | 已注释 | — |
 | [0x1b2990](0x1b2990.c) | `std::_Rb_tree_header::_M_move_data` | 通过过程链接表转发对 std::\_Rb\_tree\_header::\_M\_move\_data 的调用。 | 已注释 | — |
 | [0x1b299c](0x1b299c.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::LifecycleRule>>::deallocate` | 通过过程链接表转发对 std::allocator\_traits::deallocate 的调用。 | 已注释 | — |
-| [0x1b29a8](0x1b29a8.c) | `Aws::S3::Model::PutBucketLifecycleConfigurationRequest::~PutBucketLifecycleConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b29a8](0x1b29a8.c) | `Aws::S3::Model::PutBucketLifecycleConfigurationRequest::~PutBucketLifecycleConfigurationRequest` | 经 GOT 槽 0x347240 转发到 Aws::S3::Model::PutBucketLifecycleConfigurationRequest::\~PutBucketLifecycleConfigurationRequest，本件的实现位于 0x309db0，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b29b4](0x1b29b4.c) | `const` | 通过过程链接表转发对 const 的调用。 | 已注释 | — |
 | [0x1b29c0](0x1b29c0.c) | `__gnu_cxx::__normal_iterator<Aws::S3::Model::Tiering*,std::vector<Aws::S3::Model::Tiering,std::allocator<Aws::S3::Model::Tiering>>>::base` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::base 的调用。 | 已注释 | — |
 | [0x1b29cc](0x1b29cc.c) | `std::_Destroy<Aws::S3::Model::LambdaFunctionConfiguration>` | 通过过程链接表转发对 std::\_Destroy 的调用。 | 已注释 | — |
@@ -1277,7 +1277,7 @@
 | [0x1b2dbc](0x1b2dbc.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::FilterRule>::max_size` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::max\_size 的调用。 | 已注释 | — |
 | [0x1b2dc8](0x1b2dc8.c) | `std::unique_ptr<smithy::components::tracing::Histogram,Aws::Deleter<smithy::components::tracing::Histogram>>::get_deleter` | 通过过程链接表转发对 std::unique\_ptr::get\_deleter 的调用。 | 已注释 | — |
 | [0x1b2dd4](0x1b2dd4.c) | `std::_Sp_ebo_helper<0,std::allocator<Aws::S3::DefaultS3ExpressIdentityProvider>,true>::~_Sp_ebo_helper` | 通过过程链接表转发对 std::\_Sp\_ebo\_helper::\~\_Sp\_ebo\_helper 的调用。 | 已注释 | — |
-| [0x1b2de0](0x1b2de0.c) | `Aws::S3::Model::GetBucketAccelerateConfigurationRequest::~GetBucketAccelerateConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b2de0](0x1b2de0.c) | `Aws::S3::Model::GetBucketAccelerateConfigurationRequest::~GetBucketAccelerateConfigurationRequest` | 经 GOT 槽 0x3473a8 转发到 Aws::S3::Model::GetBucketAccelerateConfigurationRequest::\~GetBucketAccelerateConfigurationRequest，本件的实现位于 0x30b668，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b2dec](0x1b2dec.c) | `std::_Vector_base<Aws::S3::Model::CompletedPart,std::allocator<Aws::S3::Model::CompletedPart>>::~_Vector_base` | 通过过程链接表转发对 std::\_Vector\_base::\~\_Vector\_base 的调用。 | 已注释 | — |
 | [0x1b2df8](0x1b2df8.c) | `Aws::S3::Model::HeadObjectResult::HeadObjectResult` | 通过过程链接表转发对 Aws::S3::Model::HeadObjectResult::HeadObjectResult 的调用。 | 已注释 | — |
 | [0x1b2e04](0x1b2e04.c) | `std::copy<std::move_iterator<unsigned_char*>,unsigned_char*>` | 通过过程链接表转发对 std::copy 的调用。 | 已注释 | — |
@@ -1297,7 +1297,7 @@
 | [0x1b2eac](0x1b2eac.c) | `std::swap<void(*)(std::_Any_data_const&,Aws::Http::HttpRequest_const*&&,long_long&&)>` | 通过过程链接表转发对 std::swap 的调用。 | 已注释 | — |
 | [0x1b2eb8](0x1b2eb8.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::Rule>::construct<Aws::S3::Model::Rule,Aws::S3::Model::Rule>` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::construct 的调用。 | 已注释 | — |
 | [0x1b2ec4](0x1b2ec4.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
-| [0x1b2ed0](0x1b2ed0.c) | `Aws::S3::Model::ListBucketMetricsConfigurationsRequest::~ListBucketMetricsConfigurationsRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b2ed0](0x1b2ed0.c) | `Aws::S3::Model::ListBucketMetricsConfigurationsRequest::~ListBucketMetricsConfigurationsRequest` | 经 GOT 槽 0x3473f8 转发到 Aws::S3::Model::ListBucketMetricsConfigurationsRequest::\~ListBucketMetricsConfigurationsRequest，本件的实现位于 0x30a5a0，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b2edc](0x1b2edc.c) | `std::shared_ptr<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>>::~shared_ptr` | 通过过程链接表转发对 std::shared\_ptr::\~shared\_ptr 的调用。 | 已注释 | — |
 | [0x1b2ee8](0x1b2ee8.c) | `std::forward<Aws::S3::Model::TargetGrant>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
 | [0x1b2ef4](0x1b2ef4.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::ObjectVersion>>::allocate` | 通过过程链接表转发对 std::allocator\_traits::allocate 的调用。 | 已注释 | — |
@@ -1400,7 +1400,7 @@
 | [0x1b3380](0x1b3380.c) | `std::__shared_ptr<Aws::S3::S3ExpressSigner,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<Aws::S3::S3ExpressSigner,Aws::S3::S3ExpressSigner>` | 通过过程链接表转发对 std::\_\_shared\_ptr::\_M\_enable\_shared\_from\_this\_with 的调用。 | 已注释 | — |
 | [0x1b338c](0x1b338c.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::end` | 通过过程链接表转发对 std::\_Rb\_tree::end 的调用。 | 已注释 | — |
 | [0x1b3398](0x1b3398.c) | `std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::_M_deallocate_buckets` | 通过过程链接表转发对 std::\_Hashtable::\_M\_deallocate\_buckets 的调用。 | 已注释 | — |
-| [0x1b33a4](0x1b33a4.c) | `Aws::S3::Model::ExistingObjectReplicationStatusMapper::GetNameForExistingObjectReplicationStatus[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b33a4](0x1b33a4.c) | `Aws::S3::Model::ExistingObjectReplicationStatusMapper::GetNameForExistingObjectReplicationStatus[abi:cxx11]` | 经 GOT 槽 0x347594 转发到 Aws::S3::Model::ExistingObjectReplicationStatusMapper::GetNameForExistingObjectReplicationStatus，本件的实现位于 0x1e113c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b33b0](0x1b33b0.c) | `__gnu_cxx::operator-` | 通过过程链接表转发对 \_\_gnu\_cxx::operator- 的调用。 | 已注释 | — |
 | [0x1b33bc](0x1b33bc.c) | `Aws::S3::Model::IntelligentTieringFilter::IntelligentTieringFilter` | 通过过程链接表转发对 Aws::S3::Model::IntelligentTieringFilter::IntelligentTieringFilter 的调用。 | 已注释 | — |
 | [0x1b33c8](0x1b33c8.c) | `std::__uninitialized_move_if_noexcept_a<Aws::S3::Model::Tiering*,Aws::S3::Model::Tiering*,std::allocator<Aws::S3::Model::Tiering>>` | 通过过程链接表转发对 std::\_\_uninitialized\_move\_if\_noexcept\_a 的调用。 | 已注释 | — |
@@ -1672,7 +1672,7 @@
 | [0x1b4040](0x1b4040.c) | `std::__detail::_Hash_node_base::_Hash_node_base` | 通过过程链接表转发对 std::\_\_detail::\_Hash\_node\_base::\_Hash\_node\_base 的调用。 | 已注释 | — |
 | [0x1b404c](0x1b404c.c) | `std::_Head_base<1u,Aws::Deleter<smithy::components::tracing::Histogram>,true>::_M_head` | 通过过程链接表转发对 std::\_Head\_base::\_M\_head 的调用。 | 已注释 | — |
 | [0x1b4058](0x1b4058.c) | `std::__uninitialized_copy_a<std::move_iterator<Aws::S3::Model::Transition*>,Aws::S3::Model::Transition*,Aws::S3::Model::Transition>` | 通过过程链接表转发对 std::\_\_uninitialized\_copy\_a 的调用。 | 已注释 | — |
-| [0x1b4064](0x1b4064.c) | `Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::ListBucketAnalyticsConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b4064](0x1b4064.c) | `Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::ListBucketAnalyticsConfigurationsResult` | 经 GOT 槽 0x3479d4 转发到 Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::ListBucketAnalyticsConfigurationsResult，本件的实现位于 0x1f8c14，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b4070](0x1b4070.c) | `Aws::S3::Model::PutBucketCorsRequest::ChecksumAlgorithmHasBeenSet` | 通过过程链接表转发对 Aws::S3::Model::PutBucketCorsRequest::ChecksumAlgorithmHasBeenSet 的调用。 | 已注释 | — |
 | [0x1b407c](0x1b407c.c) | `std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
 | [0x1b4088](0x1b4088.c) | `std::__relocate_a<Aws::S3::Model::Tag*,Aws::S3::Model::Tag*,std::allocator<Aws::S3::Model::Tag>>` | 通过过程链接表转发对 std::\_\_relocate\_a 的调用。 | 已注释 | — |
@@ -1683,7 +1683,7 @@
 | [0x1b40c4](0x1b40c4.c) | `Aws::S3::Model::GetBucketRequestPaymentResult::GetBucketRequestPaymentResult` | 通过过程链接表转发对 Aws::S3::Model::GetBucketRequestPaymentResult::GetBucketRequestPaymentResult 的调用。 | 已注释 | — |
 | [0x1b40d0](0x1b40d0.c) | `std::move<Aws::S3::Model::PutObjectTaggingResult&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1b40dc](0x1b40dc.c) | `std::__make_move_if_noexcept_iterator<Aws::S3::Model::ObjectVersion,std::move_iterator<Aws::S3::Model::ObjectVersion*>>` | 通过过程链接表转发对 std::\_\_make\_move\_if\_noexcept\_iterator 的调用。 | 已注释 | — |
-| [0x1b40e8](0x1b40e8.c) | `std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::_Hashtable(std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>const&)::{lambda(std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>const*)#1}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b40e8](0x1b40e8.c) | `std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::_Hashtable(std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>const&)::{lambda(std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>const*)#1}::operator()` | 经 GOT 槽 0x347a00 转发到 std::\_Hashtable::\_Hashtable(std::\_Hashtableconst&amp;)::{lambda(std::\_\_detail::\_Hash\_nodeconst\*)#1}::operator()，本件的实现位于 0x2dccb8，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b40f4](0x1b40f4.c) | `std::shared_ptr<Aws::Client::S3ErrorMarshaller>::~shared_ptr` | 通过过程链接表转发对 std::shared\_ptr::\~shared\_ptr 的调用。 | 已注释 | — |
 | [0x1b4100](0x1b4100.c) | `Aws::S3::Model::MFADeleteMapper::GetMFADeleteForName` | 通过过程链接表转发对 Aws::S3::Model::MFADeleteMapper::GetMFADeleteForName 的调用。 | 已注释 | — |
 | [0x1b410c](0x1b410c.c) | `Aws::S3::S3ErrorMapper::GetErrorForName` | 通过过程链接表转发对 Aws::S3::S3ErrorMapper::GetErrorForName 的调用。 | 已注释 | — |
@@ -1882,7 +1882,7 @@
 | [0x1b4a18](0x1b4a18.c) | `Aws::Utils::Outcome<Aws::S3::Model::PutObjectResult,Aws::S3::S3Error>::Outcome` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
 | [0x1b4a24](0x1b4a24.c) | `Aws::S3::Model::SelectObjectContentRequest::GetEventStreamDecoder` | 通过过程链接表转发对 Aws::S3::Model::SelectObjectContentRequest::GetEventStreamDecoder 的调用。 | 已注释 | — |
 | [0x1b4a30](0x1b4a30.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<Aws::Auth::S3ExpressSignerProvider,std::allocator<Aws::Auth::S3ExpressSignerProvider>,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>const&,std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>,char_const(&)[3],std::__cxx11::string,Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy_const&,bool>` | 通过过程链接表转发对 std::\_\_shared\_count::\_\_shared\_count 的调用。 | 已注释 | — |
-| [0x1b4a3c](0x1b4a3c.c) | `Aws::S3::Model::ListBucketMetricsConfigurationsResult::ListBucketMetricsConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b4a3c](0x1b4a3c.c) | `Aws::S3::Model::ListBucketMetricsConfigurationsResult::ListBucketMetricsConfigurationsResult` | 经 GOT 槽 0x347d1c 转发到 Aws::S3::Model::ListBucketMetricsConfigurationsResult::ListBucketMetricsConfigurationsResult，本件的实现位于 0x1fa238，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b4a48](0x1b4a48.c) | `std::move<Aws::S3::S3ClientConfiguration::identityProviderSupplier::{lambda(Aws::S3::S3Client_const&)#1}&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1b4a54](0x1b4a54.c) | `std::tuple<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>),Aws::S3::DefaultAsyncS3ExpressIdentityProvider*,std::chrono::duration<long_long,std::ratio<60ll,1ll>>>::tuple` | 通过过程链接表转发对 std::tuple::tuple 的调用。 | 已注释 | — |
 | [0x1b4a60](0x1b4a60.c) | `std::pair<std::__cxx11::string_const,std::__cxx11::string>::pair<char_const(&)[23],std::__cxx11::string,true>` | 通过过程链接表转发对 std::pair::pair 的调用。 | 已注释 | — |
@@ -1908,7 +1908,7 @@
 | [0x1b4b50](0x1b4b50.c) | `__gnu_cxx::__normal_iterator<Aws::S3::Model::ServerSideEncryptionRule_const*,std::vector<Aws::S3::Model::ServerSideEncryptionRule,std::allocator<Aws::S3::Model::ServerSideEncryptionRule>>>::operator++` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::operator++ 的调用。 | 已注释 | — |
 | [0x1b4b5c](0x1b4b5c.c) | `std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::emplace<char_const(&)[48],std::__cxx11::string>` | 通过过程链接表转发对 std::map::emplace 的调用。 | 已注释 | — |
 | [0x1b4b68](0x1b4b68.c) | `std::_Destroy_aux<false>::__destroy<Aws::S3::Model::Object*>` | 通过过程链接表转发对 std::\_Destroy\_aux::\_\_destroy 的调用。 | 已注释 | — |
-| [0x1b4b74](0x1b4b74.c) | `Aws::S3::Model::DeleteMarkerReplicationStatusMapper::GetDeleteMarkerReplicationStatusForName` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b4b74](0x1b4b74.c) | `Aws::S3::Model::DeleteMarkerReplicationStatusMapper::GetDeleteMarkerReplicationStatusForName` | 经 GOT 槽 0x347d84 转发到 Aws::S3::Model::DeleteMarkerReplicationStatusMapper::GetDeleteMarkerReplicationStatusForName，本件的实现位于 0x1dd0cc，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b4b80](0x1b4b80.c) | `__gnu_cxx::__aligned_buffer<Aws::Auth::DefaultAWSCredentialsProviderChain>::_M_ptr` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_aligned\_buffer::\_M\_ptr 的调用。 | 已注释 | — |
 | [0x1b4b8c](0x1b4b8c.c) | `Aws::S3::Model::Bucket::~Bucket` | 通过过程链接表转发对 Aws::S3::Model::Bucket::\~Bucket 的调用。 | 已注释 | — |
 | [0x1b4b98](0x1b4b98.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_realloc_insert<std::__cxx11::string_const&>` | 通过过程链接表转发对 std::vector::\_M\_realloc\_insert 的调用。 | 已注释 | — |
@@ -2333,7 +2333,7 @@
 | [0x1b5f00](0x1b5f00.c) | `smithy::components::tracing::TracingUtils::MakeCallWithTiming<Aws::Utils::Outcome<Aws::S3::Model::HeadBucketResult,Aws::S3::S3Error>>` | 通过过程链接表转发对 smithy::components::tracing::TracingUtils::MakeCallWithTiming 的调用。 | 已注释 | — |
 | [0x1b5f0c](0x1b5f0c.c) | `std::allocator<Aws::S3::Model::Tiering>::~allocator` | 通过过程链接表转发对 std::allocator::\~allocator 的调用。 | 已注释 | — |
 | [0x1b5f18](0x1b5f18.c) | `Aws::Utils::Outcome<Aws::S3::Model::GetBucketWebsiteResult,Aws::S3::S3Error>::Outcome<Aws::AmazonWebServiceResult<Aws::Utils::Xml::XmlDocument>,Aws::Client::AWSError<Aws::Client::CoreErrors>,0>` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
-| [0x1b5f24](0x1b5f24.c) | `std::call_once(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function*,bool*),std::__future_base::_State_baseV2*&&,std::function*&&,bool*&&)::{lambda()#2}::operator.cast.to.function.pointer` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b5f24](0x1b5f24.c) | `std::call_once(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function*,bool*),std::__future_base::_State_baseV2*&&,std::function*&&,bool*&&)::{lambda()#2}::operator.cast.to.function.pointer` | 经 GOT 槽 0x348414 转发到 一次性初始化所使用的回调，本件的实现位于 0x2bb9fc，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b5f30](0x1b5f30.c) | `std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::emplace<char_const(&)[37],std::__cxx11::string>` | 通过过程链接表转发对 std::map::emplace 的调用。 | 已注释 | — |
 | [0x1b5f3c](0x1b5f3c.c) | `<EXTERNAL>::Aws::Free` | 通过过程链接表转发对 Aws::Free 的调用。 | 已注释 | — |
 | [0x1b5f48](0x1b5f48.c) | `__gnu_cxx::__normal_iterator<Aws::S3::Model::OwnershipControlsRule_const*,std::vector<Aws::S3::Model::OwnershipControlsRule,std::allocator<Aws::S3::Model::OwnershipControlsRule>>>::base` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::base 的调用。 | 已注释 | — |
@@ -2400,7 +2400,7 @@
 | [0x1b6230](0x1b6230.c) | `std::allocator<std::_Sp_counted_ptr_inplace<Aws::Auth::S3ExpressSignerProvider,std::allocator<Aws::Auth::S3ExpressSignerProvider>,(__gnu_cxx::_Lock_policy)2>>::~allocator` | 通过过程链接表转发对 std::allocator::\~allocator 的调用。 | 已注释 | — |
 | [0x1b623c](0x1b623c.c) | `<EXTERNAL>::Aws::Utils::Xml::XmlNode::XmlNode` | 通过过程链接表转发对 Aws::Utils::Xml::XmlNode::XmlNode 的调用。 | 已注释 | — |
 | [0x1b6248](0x1b6248.c) | `Aws::S3::Model::NotificationConfigurationFilter::NotificationConfigurationFilter` | 通过过程链接表转发对 Aws::S3::Model::NotificationConfigurationFilter::NotificationConfigurationFilter 的调用。 | 已注释 | — |
-| [0x1b6254](0x1b6254.c) | `Aws::S3::Model::PutBucketMetricsConfigurationRequest::~PutBucketMetricsConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b6254](0x1b6254.c) | `Aws::S3::Model::PutBucketMetricsConfigurationRequest::~PutBucketMetricsConfigurationRequest` | 经 GOT 槽 0x348524 转发到 Aws::S3::Model::PutBucketMetricsConfigurationRequest::\~PutBucketMetricsConfigurationRequest，本件的实现位于 0x309c9c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b6260](0x1b6260.c) | `std::_Vector_base<Aws::S3::Model::RoutingRule,std::allocator<Aws::S3::Model::RoutingRule>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
 | [0x1b626c](0x1b626c.c) | `std::_Sp_counted_ptr_inplace<std::packaged_task<Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>()>,std::allocator<std::packaged_task<Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>()>>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 通过过程链接表转发对 std::\_Sp\_counted\_ptr\_inplace::\~\_Sp\_counted\_ptr\_inplace 的调用。 | 已注释 | — |
 | [0x1b6278](0x1b6278.c) | `Aws::S3::Model::ErrorDocument::AddToNode` | 通过过程链接表转发对 Aws::S3::Model::ErrorDocument::AddToNode 的调用。 | 已注释 | — |
@@ -2431,7 +2431,7 @@
 | [0x1b63a4](0x1b63a4.c) | `std::uninitialized_copy<std::move_iterator<Aws::S3::Model::MetadataEntry*>,Aws::S3::Model::MetadataEntry*>` | 通过过程链接表转发对 std::uninitialized\_copy 的调用。 | 已注释 | — |
 | [0x1b63b0](0x1b63b0.c) | `Aws::S3::Model::DeleteObjectsResult::operator=` | 通过过程链接表转发对 Aws::S3::Model::DeleteObjectsResult::operator= 的调用。 | 已注释 | — |
 | [0x1b63bc](0x1b63bc.c) | `std::move_iterator<Aws::S3::Model::DeleteMarkerEntry*>::operator++` | 通过过程链接表转发对 std::move\_iterator::operator++ 的调用。 | 已注释 | — |
-| [0x1b63c8](0x1b63c8.c) | `Aws::S3::Model::GetBucketAccelerateConfigurationResult::GetBucketAccelerateConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b63c8](0x1b63c8.c) | `Aws::S3::Model::GetBucketAccelerateConfigurationResult::GetBucketAccelerateConfigurationResult` | 经 GOT 槽 0x3485a0 转发到 Aws::S3::Model::GetBucketAccelerateConfigurationResult::GetBucketAccelerateConfigurationResult，本件的实现位于 0x2c4fc2，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b63d4](0x1b63d4.c) | `std::__shared_ptr_access<std::packaged_task<Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>()>,(__gnu_cxx::_Lock_policy)2,false,false>::operator->` | 通过过程链接表转发对 std::\_\_shared\_ptr\_access::operator-&gt; 的调用。 | 已注释 | — |
 | [0x1b63e0](0x1b63e0.c) | `std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::emplace<char_const(&)[14],std::__cxx11::string>` | 通过过程链接表转发对 std::map::emplace 的调用。 | 已注释 | — |
 | [0x1b63ec](0x1b63ec.c) | `std::_Sp_ebo_helper<0,std::allocator<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>>,true>::_S_get` | 通过过程链接表转发对 std::\_Sp\_ebo\_helper::\_S\_get 的调用。 | 已注释 | — |
@@ -2440,7 +2440,7 @@
 | [0x1b6410](0x1b6410.c) | `__gnu_cxx::__normal_iterator<Aws::S3::Model::Tag_const*,std::vector<Aws::S3::Model::Tag,std::allocator<Aws::S3::Model::Tag>>>::__normal_iterator` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::\_\_normal\_iterator 的调用。 | 已注释 | — |
 | [0x1b641c](0x1b641c.c) | `std::function::operator.cast.to.bool` | 通过过程链接表转发对 std::function::operator.cast.to.bool 的调用。 | 已注释 | — |
 | [0x1b6428](0x1b6428.c) | `std::vector<Aws::S3::Model::CommonPrefix,std::allocator<Aws::S3::Model::CommonPrefix>>::vector` | 通过过程链接表转发对 std::vector::vector 的调用。 | 已注释 | — |
-| [0x1b6434](0x1b6434.c) | `Aws::S3::Model::ListBucketMetricsConfigurationsResult::ListBucketMetricsConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b6434](0x1b6434.c) | `Aws::S3::Model::ListBucketMetricsConfigurationsResult::ListBucketMetricsConfigurationsResult` | 经 GOT 槽 0x3485c4 转发到 Aws::S3::Model::ListBucketMetricsConfigurationsResult::ListBucketMetricsConfigurationsResult，本件的实现位于 0x2cd86e，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b6440](0x1b6440.c) | `__gnu_cxx::new_allocator<std::shared_ptr<Aws::Client::AWSAuthSigner>>::allocate` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::allocate 的调用。 | 已注释 | — |
 | [0x1b644c](0x1b644c.c) | `Aws::S3::Model::Rule::AddToNode` | 通过过程链接表转发对 Aws::S3::Model::Rule::AddToNode 的调用。 | 已注释 | — |
 | [0x1b6458](0x1b6458.c) | `Aws::S3::Model::EncryptionConfiguration::~EncryptionConfiguration` | 通过过程链接表转发对 Aws::S3::Model::EncryptionConfiguration::\~EncryptionConfiguration 的调用。 | 已注释 | — |
@@ -2843,7 +2843,7 @@
 | [0x1b76f4](0x1b76f4.c) | `std::_Vector_base<Aws::S3::Model::CommonPrefix,std::allocator<Aws::S3::Model::CommonPrefix>>::_M_get_Tp_allocator` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_get\_Tp\_allocator 的调用。 | 已注释 | — |
 | [0x1b7700](0x1b7700.c) | `std::_Vector_base<Aws::S3::Model::TargetGrant,std::allocator<Aws::S3::Model::TargetGrant>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
 | [0x1b770c](0x1b770c.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_emplace_unique<char_const(&)[53],std::__cxx11::string>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_emplace\_unique 的调用。 | 已注释 | — |
-| [0x1b7718](0x1b7718.c) | `Aws::S3::Model::PutBucketNotificationConfigurationRequest::~PutBucketNotificationConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b7718](0x1b7718.c) | `Aws::S3::Model::PutBucketNotificationConfigurationRequest::~PutBucketNotificationConfigurationRequest` | 经 GOT 槽 0x348c10 转发到 Aws::S3::Model::PutBucketNotificationConfigurationRequest::\~PutBucketNotificationConfigurationRequest，本件的实现位于 0x309c20，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b7724](0x1b7724.c) | `Aws::S3::Model::Tagging::AddToNode` | 通过过程链接表转发对 Aws::S3::Model::Tagging::AddToNode 的调用。 | 已注释 | — |
 | [0x1b7730](0x1b7730.c) | `Aws::S3::Model::GetBucketCorsRequest::~GetBucketCorsRequest` | 通过过程链接表转发对 Aws::S3::Model::GetBucketCorsRequest::\~GetBucketCorsRequest 的调用。 | 已注释 | — |
 | [0x1b773c](0x1b773c.c) | `std::__shared_ptr<std::__future_base::_Task_state_base<Aws::Utils::Outcome<Aws::S3::Model::PutObjectResult,Aws::S3::S3Error>()>,(__gnu_cxx::_Lock_policy)2>::~__shared_ptr` | 通过过程链接表转发对 std::\_\_shared\_ptr::\~\_\_shared\_ptr 的调用。 | 已注释 | — |
@@ -2858,7 +2858,7 @@
 | [0x1b77a8](0x1b77a8.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::CompletedPart>::new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::new\_allocator 的调用。 | 已注释 | — |
 | [0x1b77b4](0x1b77b4.c) | `smithy::components::tracing::TracingUtils::MakeCallWithTiming<Aws::Utils::Outcome<Aws::S3::Model::ListPartsResult,Aws::S3::S3Error>>` | 通过过程链接表转发对 smithy::components::tracing::TracingUtils::MakeCallWithTiming 的调用。 | 已注释 | — |
 | [0x1b77c0](0x1b77c0.c) | `Aws::S3::Model::GetBucketAnalyticsConfigurationRequest::IdHasBeenSet` | 通过过程链接表转发对 Aws::S3::Model::GetBucketAnalyticsConfigurationRequest::IdHasBeenSet 的调用。 | 已注释 | — |
-| [0x1b77cc](0x1b77cc.c) | `Aws::S3::Model::StorageClassAnalysisSchemaVersionMapper::GetNameForStorageClassAnalysisSchemaVersion[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b77cc](0x1b77cc.c) | `Aws::S3::Model::StorageClassAnalysisSchemaVersionMapper::GetNameForStorageClassAnalysisSchemaVersion[abi:cxx11]` | 经 GOT 槽 0x348c4c 转发到 Aws::S3::Model::StorageClassAnalysisSchemaVersionMapper::GetNameForStorageClassAnalysisSchemaVersion，本件的实现位于 0x2219d0，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b77d8](0x1b77d8.c) | `std::chrono::time_point<std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1ll>>>::time_since_epoch` | 通过过程链接表转发对 std::chrono::time\_point::time\_since\_epoch 的调用。 | 已注释 | — |
 | [0x1b77e4](0x1b77e4.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::ReplicationRule>::max_size` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::max\_size 的调用。 | 已注释 | — |
 | [0x1b77f0](0x1b77f0.c) | `std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>>::construct<std::pair<std::__cxx11::string_const,std::__cxx11::string>,char_const(&)[13],std::__cxx11::string>` | 通过过程链接表转发对 std::allocator\_traits::construct 的调用。 | 已注释 | — |
@@ -2954,7 +2954,7 @@
 | [0x1b7c28](0x1b7c28.c) | `std::vector<Aws::S3::Model::Grant,std::allocator<Aws::S3::Model::Grant>>::_S_nothrow_relocate` | 通过过程链接表转发对 std::vector::\_S\_nothrow\_relocate 的调用。 | 已注释 | — |
 | [0x1b7c34](0x1b7c34.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::CompletedPart>>::construct<Aws::S3::Model::CompletedPart,Aws::S3::Model::CompletedPart>` | 通过过程链接表转发对 std::allocator\_traits::construct 的调用。 | 已注释 | — |
 | [0x1b7c40](0x1b7c40.c) | `const` | 通过过程链接表转发对 const 的调用。 | 已注释 | — |
-| [0x1b7c4c](0x1b7c4c.c) | `Aws::S3::Model::GetBucketIntelligentTieringConfigurationRequest::~GetBucketIntelligentTieringConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b7c4c](0x1b7c4c.c) | `Aws::S3::Model::GetBucketIntelligentTieringConfigurationRequest::~GetBucketIntelligentTieringConfigurationRequest` | 经 GOT 槽 0x348dcc 转发到 \~GetBucketIntelligentTieringConfigurationRequest，本件的实现位于 0x30b42c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b7c58](0x1b7c58.c) | `std::_Rb_tree_key_compare<std::less<std::__cxx11::string>>::_Rb_tree_key_compare` | 通过过程链接表转发对 std::\_Rb\_tree\_key\_compare::\_Rb\_tree\_key\_compare 的调用。 | 已注释 | — |
 | [0x1b7c64](0x1b7c64.c) | `Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Filter` | 通过过程链接表转发对 Aws::Utils::ConcurrentCache::Filter 的调用。 | 已注释 | — |
 | [0x1b7c70](0x1b7c70.c) | `std::_Head_base<0u,std::thread::_State*,false>::_M_head` | 通过过程链接表转发对 std::\_Head\_base::\_M\_head 的调用。 | 已注释 | — |
@@ -3013,7 +3013,7 @@
 | [0x1b7eec](0x1b7eec.c) | `std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>>::construct<std::pair<std::__cxx11::string_const,std::__cxx11::string>,char_const(&)[36],std::__cxx11::string>` | 通过过程链接表转发对 std::allocator\_traits::construct 的调用。 | 已注释 | — |
 | [0x1b7ef8](0x1b7ef8.c) | `__gnu_cxx::__normal_iterator<unsigned_char*,std::vector<unsigned_char,std::allocator<unsigned_char>>>::__normal_iterator` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::\_\_normal\_iterator 的调用。 | 已注释 | — |
 | [0x1b7f04](0x1b7f04.c) | `std::vector<Aws::S3::Model::ObjectVersion,std::allocator<Aws::S3::Model::ObjectVersion>>::max_size` | 通过过程链接表转发对 std::vector::max\_size 的调用。 | 已注释 | — |
-| [0x1b7f10](0x1b7f10.c) | `(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*&&std::forward<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>)>(std::remove_reference<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>)>::type&))` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b7f10](0x1b7f10.c) | `(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*&&std::forward<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>)>(std::remove_reference<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>)>::type&))` | 经 GOT 槽 0x348eb8 转发到 动态符号表指定的目标，本件的实现位于 0x2d6d86，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b7f1c](0x1b7f1c.c) | `std::move_iterator<Aws::S3::Model::CompletedPart*>::operator*` | 通过过程链接表转发对 std::move\_iterator::operator\* 的调用。 | 已注释 | — |
 | [0x1b7f28](0x1b7f28.c) | `<EXTERNAL>::Aws::Utils::StringUtils::Split` | 通过过程链接表转发对 Aws::Utils::StringUtils::Split 的调用。 | 已注释 | — |
 | [0x1b7f34](0x1b7f34.c) | `std::_Tuple_impl<0u,std::__future_base::_Result_base*,std::__future_base::_Result_base::_Deleter>::_Tuple_impl` | 通过过程链接表转发对 std::\_Tuple\_impl::\_Tuple\_impl 的调用。 | 已注释 | — |
@@ -3054,7 +3054,7 @@
 | [0x1b809c](0x1b809c.c) | `std::_Vector_base<Aws::S3::Model::CORSRule,std::allocator<Aws::S3::Model::CORSRule>>::_Vector_impl_data::_Vector_impl_data` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl\_data::\_Vector\_impl\_data 的调用。 | 已注释 | — |
 | [0x1b80a8](0x1b80a8.c) | `std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::emplace<char_const(&)[13],std::__cxx11::string>` | 通过过程链接表转发对 std::map::emplace 的调用。 | 已注释 | — |
 | [0x1b80b4](0x1b80b4.c) | `Aws::S3::Model::DeleteObjectResult::operator=` | 通过过程链接表转发对 Aws::S3::Model::DeleteObjectResult::operator= 的调用。 | 已注释 | — |
-| [0x1b80c0](0x1b80c0.c) | `Aws::S3::Model::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b80c0](0x1b80c0.c) | `Aws::S3::Model::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult` | 经 GOT 槽 0x348f48 转发到 Aws::S3::Model::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult，本件的实现位于 0x1e3d3c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b80cc](0x1b80cc.c) | `std::_Vector_base<Aws::S3::Model::Event,std::allocator<Aws::S3::Model::Event>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
 | [0x1b80d8](0x1b80d8.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_create_node<char_const(&)[27],std::__cxx11::string>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_create\_node 的调用。 | 已注释 | — |
 | [0x1b80e4](0x1b80e4.c) | `std::_Destroy<Aws::S3::Model::Object*>` | 通过过程链接表转发对 std::\_Destroy 的调用。 | 已注释 | — |
@@ -3143,7 +3143,7 @@
 | [0x1b84c8](0x1b84c8.c) | `Aws::S3::Model::ListObjectsRequest::GetPrefix[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::ListObjectsRequest::GetPrefix\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x1b84d4](0x1b84d4.c) | `std::move<std::shared_ptr<std::packaged_task<Aws::Utils::Outcome<Aws::S3::Model::PutObjectResult,Aws::S3::S3Error>()>>&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1b84e0](0x1b84e0.c) | `std::uninitialized_copy<std::move_iterator<std::shared_ptr<Aws::Client::AWSAuthSigner>*>,std::shared_ptr<Aws::Client::AWSAuthSigner>*>` | 通过过程链接表转发对 std::uninitialized\_copy 的调用。 | 已注释 | — |
-| [0x1b84ec](0x1b84ec.c) | `Aws::S3::S3ClientConfiguration::identityProviderSupplier::{lambda(Aws::S3::S3Client_const&)#1}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b84ec](0x1b84ec.c) | `Aws::S3::S3ClientConfiguration::identityProviderSupplier::{lambda(Aws::S3::S3Client_const&)#1}::operator()` | 经 GOT 槽 0x3490ac 转发到 Aws::S3::S3ClientConfiguration::identityProviderSupplier::{lambda(Aws::S3::S3Client\_const&amp;)#1}::operator()，本件的实现位于 0x2b0060，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b84f8](0x1b84f8.c) | `std::uninitialized_copy<std::move_iterator<Aws::S3::Model::CompletedPart*>,Aws::S3::Model::CompletedPart*>` | 通过过程链接表转发对 std::uninitialized\_copy 的调用。 | 已注释 | — |
 | [0x1b8504](0x1b8504.c) | `std::_Rb_tree_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>>::_M_valptr` | 通过过程链接表转发对 std::\_Rb\_tree\_node::\_M\_valptr 的调用。 | 已注释 | — |
 | [0x1b8510](0x1b8510.c) | `std::move_iterator<Aws::S3::Model::CommonPrefix*>::operator*` | 通过过程链接表转发对 std::move\_iterator::operator\* 的调用。 | 已注释 | — |
@@ -3237,7 +3237,7 @@
 | [0x1b8930](0x1b8930.c) | `Aws::S3::Model::GetBucketWebsiteResult::operator=` | 通过过程链接表转发对 Aws::S3::Model::GetBucketWebsiteResult::operator= 的调用。 | 已注释 | — |
 | [0x1b893c](0x1b893c.c) | `std::__relocate_object_a<Aws::S3::Model::MetadataEntry,Aws::S3::Model::MetadataEntry,std::allocator<Aws::S3::Model::MetadataEntry>>` | 通过过程链接表转发对 std::\_\_relocate\_object\_a 的调用。 | 已注释 | — |
 | [0x1b8948](0x1b8948.c) | `std::allocator<Aws::S3::S3ExpressSigner>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
-| [0x1b8954](0x1b8954.c) | `Aws::S3::Model::DeleteBucketAnalyticsConfigurationRequest::~DeleteBucketAnalyticsConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b8954](0x1b8954.c) | `Aws::S3::Model::DeleteBucketAnalyticsConfigurationRequest::~DeleteBucketAnalyticsConfigurationRequest` | 经 GOT 槽 0x349224 转发到 Aws::S3::Model::DeleteBucketAnalyticsConfigurationRequest::\~DeleteBucketAnalyticsConfigurationRequest，本件的实现位于 0x30be38，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b8960](0x1b8960.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::IntelligentTieringConfiguration>>::max_size` | 通过过程链接表转发对 std::allocator\_traits::max\_size 的调用。 | 已注释 | — |
 | [0x1b896c](0x1b896c.c) | `std::pair<std::__cxx11::string_const,std::__cxx11::string>::pair<char_const(&)[10],std::__cxx11::string,true>` | 通过过程链接表转发对 std::pair::pair 的调用。 | 已注释 | — |
 | [0x1b8978](0x1b8978.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::MultipartUpload>>::destroy<Aws::S3::Model::MultipartUpload>` | 通过过程链接表转发对 std::allocator\_traits::destroy 的调用。 | 已注释 | — |
@@ -3409,7 +3409,7 @@
 | [0x1b9140](0x1b9140.c) | `std::__relocate_a<Aws::S3::Model::InventoryConfiguration*,Aws::S3::Model::InventoryConfiguration*,std::allocator<Aws::S3::Model::InventoryConfiguration>>` | 通过过程链接表转发对 std::\_\_relocate\_a 的调用。 | 已注释 | — |
 | [0x1b914c](0x1b914c.c) | `Aws::Utils::Outcome<Aws::S3::Model::DeleteObjectTaggingResult,Aws::S3::S3Error>::Outcome<Aws::AmazonWebServiceResult<Aws::Utils::Xml::XmlDocument>,Aws::Client::AWSError<Aws::Client::CoreErrors>,0>` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
 | [0x1b9158](0x1b9158.c) | `Aws::S3::Model::AccessControlTranslation::operator=` | 通过过程链接表转发对 Aws::S3::Model::AccessControlTranslation::operator= 的调用。 | 已注释 | — |
-| [0x1b9164](0x1b9164.c) | `Aws::S3::Model::ExistingObjectReplicationStatusMapper::GetExistingObjectReplicationStatusForName` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b9164](0x1b9164.c) | `Aws::S3::Model::ExistingObjectReplicationStatusMapper::GetExistingObjectReplicationStatusForName` | 经 GOT 槽 0x3494d4 转发到 Aws::S3::Model::ExistingObjectReplicationStatusMapper::GetExistingObjectReplicationStatusForName，本件的实现位于 0x1e10d8，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b9170](0x1b9170.c) | `Aws::S3::Model::LifecycleRuleAndOperator::~LifecycleRuleAndOperator` | 通过过程链接表转发对 Aws::S3::Model::LifecycleRuleAndOperator::\~LifecycleRuleAndOperator 的调用。 | 已注释 | — |
 | [0x1b917c](0x1b917c.c) | `std::__shared_ptr_access<Aws::S3::S3ExpressIdentityProvider,(__gnu_cxx::_Lock_policy)2,false,false>::_M_get` | 通过过程链接表转发对 std::\_\_shared\_ptr\_access::\_M\_get 的调用。 | 已注释 | — |
 | [0x1b9188](0x1b9188.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::TargetGrant>>::max_size` | 通过过程链接表转发对 std::allocator\_traits::max\_size 的调用。 | 已注释 | — |
@@ -3425,7 +3425,7 @@
 | [0x1b9200](0x1b9200.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,Aws::Utils::Event::EventHeaderValue>,std::_Select1st<std::pair<std::__cxx11::string_const,Aws::Utils::Event::EventHeaderValue>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::Utils::Event::EventHeaderValue>>>::_M_get_insert_unique_pos` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_get\_insert\_unique\_pos 的调用。 | 已注释 | — |
 | [0x1b920c](0x1b920c.c) | `std::vector<Aws::S3::Model::NoncurrentVersionTransition,std::allocator<Aws::S3::Model::NoncurrentVersionTransition>>::_S_nothrow_relocate` | 通过过程链接表转发对 std::vector::\_S\_nothrow\_relocate 的调用。 | 已注释 | — |
 | [0x1b9218](0x1b9218.c) | `Aws::S3::Model::TaggingDirectiveMapper::GetNameForTaggingDirective[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::TaggingDirectiveMapper::GetNameForTaggingDirective\[abi:cxx11\] 的调用。 | 已注释 | — |
-| [0x1b9224](0x1b9224.c) | `Aws::S3::Model::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b9224](0x1b9224.c) | `Aws::S3::Model::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult` | 经 GOT 槽 0x349514 转发到 Aws::S3::Model::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult，本件的实现位于 0x2c6c32，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b9230](0x1b9230.c) | `__gnu_cxx::__normal_iterator<Aws::S3::Model::QueueConfiguration*,std::vector<Aws::S3::Model::QueueConfiguration,std::allocator<Aws::S3::Model::QueueConfiguration>>>::base` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::base 的调用。 | 已注释 | — |
 | [0x1b923c](0x1b923c.c) | `std::function<Aws::Utils::Outcome<Aws::S3::Model::CreateMultipartUploadResult,Aws::S3::S3Error>()>::~function` | 通过过程链接表转发对 std::function::\~function 的调用。 | 已注释 | — |
 | [0x1b9248](0x1b9248.c) | `std::__shared_ptr_access<Aws::Endpoint::EndpointProviderBase<Aws::S3::S3ClientConfiguration,Aws::S3::Endpoint::S3BuiltInParameters,Aws::S3::Endpoint::S3ClientContextParameters>,(__gnu_cxx::_Lock_policy)2,false,false>::operator->` | 通过过程链接表转发对 std::\_\_shared\_ptr\_access::operator-&gt; 的调用。 | 已注释 | — |
@@ -3500,7 +3500,7 @@
 | [0x1b9584](0x1b9584.c) | `std::allocator<unsigned_char>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
 | [0x1b9590](0x1b9590.c) | `Aws::S3::Model::ErrorDocument::ErrorDocument` | 通过过程链接表转发对 Aws::S3::Model::ErrorDocument::ErrorDocument 的调用。 | 已注释 | — |
 | [0x1b959c](0x1b959c.c) | `std::vector<Aws::S3::Model::LifecycleRule,std::allocator<Aws::S3::Model::LifecycleRule>>::push_back` | 通过过程链接表转发对 std::vector::push\_back 的调用。 | 已注释 | — |
-| [0x1b95a8](0x1b95a8.c) | `Aws::S3::Model::GetBucketAnalyticsConfigurationResult::GetBucketAnalyticsConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b95a8](0x1b95a8.c) | `Aws::S3::Model::GetBucketAnalyticsConfigurationResult::GetBucketAnalyticsConfigurationResult` | 经 GOT 槽 0x349640 转发到 Aws::S3::Model::GetBucketAnalyticsConfigurationResult::GetBucketAnalyticsConfigurationResult，本件的实现位于 0x2c59f2，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b95b4](0x1b95b4.c) | `Aws::S3::Model::GetObjectAttributesRequest::BucketHasBeenSet` | 通过过程链接表转发对 Aws::S3::Model::GetObjectAttributesRequest::BucketHasBeenSet 的调用。 | 已注释 | — |
 | [0x1b95c0](0x1b95c0.c) | `Aws::S3::Model::ParquetInput::operator=` | 通过过程链接表转发对 Aws::S3::Model::ParquetInput::operator= 的调用。 | 已注释 | — |
 | [0x1b95cc](0x1b95cc.c) | `std::vector<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>::~vector` | 通过过程链接表转发对 std::vector::\~vector 的调用。 | 已注释 | — |
@@ -3643,7 +3643,7 @@
 | [0x1b9c38](0x1b9c38.c) | `std::_Vector_base<Aws::S3::Model::InventoryConfiguration,std::allocator<Aws::S3::Model::InventoryConfiguration>>::_Vector_impl::~_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\~\_Vector\_impl 的调用。 | 已注释 | — |
 | [0x1b9c44](0x1b9c44.c) | `std::move<Aws::S3::Model::DeleteObjectsResult&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1b9c50](0x1b9c50.c) | `std::vector<Aws::S3::Model::AnalyticsConfiguration,std::allocator<Aws::S3::Model::AnalyticsConfiguration>>::vector` | 通过过程链接表转发对 std::vector::vector 的调用。 | 已注释 | — |
-| [0x1b9c5c](0x1b9c5c.c) | `Aws::S3::Model::DeleteBucketInventoryConfigurationRequest::~DeleteBucketInventoryConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b9c5c](0x1b9c5c.c) | `Aws::S3::Model::DeleteBucketInventoryConfigurationRequest::~DeleteBucketInventoryConfigurationRequest` | 经 GOT 槽 0x34987c 转发到 Aws::S3::Model::DeleteBucketInventoryConfigurationRequest::\~DeleteBucketInventoryConfigurationRequest，本件的实现位于 0x30bc6c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b9c68](0x1b9c68.c) | `std::move<std::thread*&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1b9c74](0x1b9c74.c) | `std::allocator<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>>::~allocator` | 通过过程链接表转发对 std::allocator::\~allocator 的调用。 | 已注释 | — |
 | [0x1b9c80](0x1b9c80.c) | `std::move_iterator<Aws::S3::Model::Error*>::base` | 通过过程链接表转发对 std::move\_iterator::base 的调用。 | 已注释 | — |
@@ -3673,7 +3673,7 @@
 | [0x1b9da0](0x1b9da0.c) | `std::_Sp_ebo_helper<0,std::allocator<Aws::S3::Endpoint::S3EndpointProvider>,true>::_S_get` | 通过过程链接表转发对 std::\_Sp\_ebo\_helper::\_S\_get 的调用。 | 已注释 | — |
 | [0x1b9dac](0x1b9dac.c) | `std::function::operator.cast.to.bool` | 通过过程链接表转发对 std::function::operator.cast.to.bool 的调用。 | 已注释 | — |
 | [0x1b9db8](0x1b9db8.c) | `Aws::S3::Model::GetBucketPolicyStatusRequest::BucketHasBeenSet` | 通过过程链接表转发对 Aws::S3::Model::GetBucketPolicyStatusRequest::BucketHasBeenSet 的调用。 | 已注释 | — |
-| [0x1b9dc4](0x1b9dc4.c) | `Aws::S3::Model::ListBucketIntelligentTieringConfigurationsResult::ListBucketIntelligentTieringConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1b9dc4](0x1b9dc4.c) | `Aws::S3::Model::ListBucketIntelligentTieringConfigurationsResult::ListBucketIntelligentTieringConfigurationsResult` | 经 GOT 槽 0x3498f4 转发到 ListBucketIntelligentTieringConfigurationsResult，本件的实现位于 0x1f92b4，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1b9dd0](0x1b9dd0.c) | `std::_Vector_base<Aws::S3::Model::TopicConfiguration,std::allocator<Aws::S3::Model::TopicConfiguration>>::_Vector_base` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_base 的调用。 | 已注释 | — |
 | [0x1b9ddc](0x1b9ddc.c) | `std::operator!=` | 通过过程链接表转发对 std::operator!= 的调用。 | 已注释 | — |
 | [0x1b9de8](0x1b9de8.c) | `Aws::Utils::Array<unsigned_char>::Array` | 通过过程链接表转发对 Aws::Utils::Array::Array 的调用。 | 已注释 | — |
@@ -3771,11 +3771,11 @@
 | [0x1ba238](0x1ba238.c) | `__gnu_cxx::__normal_iterator<Aws::S3::Model::OwnershipControlsRule_const*,std::vector<Aws::S3::Model::OwnershipControlsRule,std::allocator<Aws::S3::Model::OwnershipControlsRule>>>::operator*` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::operator\* 的调用。 | 已注释 | — |
 | [0x1ba244](0x1ba244.c) | `Aws::S3::Model::CreateBucketResult::operator=` | 通过过程链接表转发对 Aws::S3::Model::CreateBucketResult::operator= 的调用。 | 已注释 | — |
 | [0x1ba250](0x1ba250.c) | `std::_Tuple_impl<1u,std::__future_base::_Result_base::_Deleter>::_M_head` | 通过过程链接表转发对 std::\_Tuple\_impl::\_M\_head 的调用。 | 已注释 | — |
-| [0x1ba25c](0x1ba25c.c) | `Aws::S3::Model::GetBucketInventoryConfigurationResult::~GetBucketInventoryConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1ba25c](0x1ba25c.c) | `Aws::S3::Model::GetBucketInventoryConfigurationResult::~GetBucketInventoryConfigurationResult` | 经 GOT 槽 0x349a7c 转发到 Aws::S3::Model::GetBucketInventoryConfigurationResult::\~GetBucketInventoryConfigurationResult，本件的实现位于 0x2b869a，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1ba268](0x1ba268.c) | `std::vector<Aws::S3::Model::ServerSideEncryptionRule,std::allocator<Aws::S3::Model::ServerSideEncryptionRule>>::_S_relocate` | 通过过程链接表转发对 std::vector::\_S\_relocate 的调用。 | 已注释 | — |
 | [0x1ba274](0x1ba274.c) | `Aws::S3::Model::DeleteBucketReplicationRequest::BucketHasBeenSet` | 通过过程链接表转发对 Aws::S3::Model::DeleteBucketReplicationRequest::BucketHasBeenSet 的调用。 | 已注释 | — |
 | [0x1ba280](0x1ba280.c) | `std::vector<Aws::S3::Model::FilterRule,std::allocator<Aws::S3::Model::FilterRule>>::end` | 通过过程链接表转发对 std::vector::end 的调用。 | 已注释 | — |
-| [0x1ba28c](0x1ba28c.c) | `Aws::S3::Model::IntelligentTieringAccessTierMapper::GetNameForIntelligentTieringAccessTier[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1ba28c](0x1ba28c.c) | `Aws::S3::Model::IntelligentTieringAccessTierMapper::GetNameForIntelligentTieringAccessTier[abi:cxx11]` | 经 GOT 槽 0x349a8c 转发到 Aws::S3::Model::IntelligentTieringAccessTierMapper::GetNameForIntelligentTieringAccessTier，本件的实现位于 0x1f31f4，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1ba298](0x1ba298.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count` | 通过过程链接表转发对 std::\_\_shared\_count::\_\_shared\_count 的调用。 | 已注释 | — |
 | [0x1ba2a4](0x1ba2a4.c) | `Aws::S3::Model::DeleteObjectTaggingResult::operator=` | 通过过程链接表转发对 Aws::S3::Model::DeleteObjectTaggingResult::operator= 的调用。 | 已注释 | — |
 | [0x1ba2b0](0x1ba2b0.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_emplace_unique<char_const(&)[10],std::__cxx11::string>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_emplace\_unique 的调用。 | 已注释 | — |
@@ -3856,7 +3856,7 @@
 | [0x1ba634](0x1ba634.c) | `<EXTERNAL>::Aws::Utils::RAIICounter::~RAIICounter` | 通过过程链接表转发对 Aws::Utils::RAIICounter::\~RAIICounter 的调用。 | 已注释 | — |
 | [0x1ba640](0x1ba640.c) | `std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Auth::DefaultAWSCredentialsProviderChain,std::allocator<Aws::Auth::DefaultAWSCredentialsProviderChain>,(__gnu_cxx::_Lock_policy)2>>>::__allocated_ptr` | 通过过程链接表转发对 std::\_\_allocated\_ptr::\_\_allocated\_ptr 的调用。 | 已注释 | — |
 | [0x1ba64c](0x1ba64c.c) | `Aws::S3::Model::ReplicationRuleAndOperator::operator=` | 通过过程链接表转发对 Aws::S3::Model::ReplicationRuleAndOperator::operator= 的调用。 | 已注释 | — |
-| [0x1ba658](0x1ba658.c) | `Aws::S3::Model::GetBucketLifecycleConfigurationResult::GetBucketLifecycleConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1ba658](0x1ba658.c) | `Aws::S3::Model::GetBucketLifecycleConfigurationResult::GetBucketLifecycleConfigurationResult` | 经 GOT 槽 0x349bd0 转发到 Aws::S3::Model::GetBucketLifecycleConfigurationResult::GetBucketLifecycleConfigurationResult，本件的实现位于 0x2c6fea，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1ba664](0x1ba664.c) | `std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>::_M_const_cast` | 通过过程链接表转发对 std::\_Rb\_tree\_const\_iterator::\_M\_const\_cast 的调用。 | 已注释 | — |
 | [0x1ba670](0x1ba670.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<std::mutex,std::allocator<std::mutex>>` | 通过过程链接表转发对 std::\_\_shared\_count::\_\_shared\_count 的调用。 | 已注释 | — |
 | [0x1ba67c](0x1ba67c.c) | `Aws::MakeShared<Aws::Auth::S3ExpressSignerProvider,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>const&,std::shared_ptr<Aws::S3::DefaultS3ExpressIdentityProvider>,char_const(&)[3],std::__cxx11::string,Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy&,bool>` | 通过过程链接表转发对 Aws::MakeShared 的调用。 | 已注释 | — |
@@ -3871,7 +3871,7 @@
 | [0x1ba6e8](0x1ba6e8.c) | `std::move<std::iostream*(*&)(std::_Any_data_const&)>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1ba6f4](0x1ba6f4.c) | `std::__relocate_a<Aws::S3::Model::Event*,Aws::S3::Model::Event*,std::allocator<Aws::S3::Model::Event>>` | 通过过程链接表转发对 std::\_\_relocate\_a 的调用。 | 已注释 | — |
 | [0x1ba700](0x1ba700.c) | `std::forward<std::__future_base::_Result<Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>>*&>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
-| [0x1ba70c](0x1ba70c.c) | `Aws::S3::Model::ObjectVersionStorageClassMapper::GetNameForObjectVersionStorageClass[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1ba70c](0x1ba70c.c) | `Aws::S3::Model::ObjectVersionStorageClassMapper::GetNameForObjectVersionStorageClass[abi:cxx11]` | 经 GOT 槽 0x349c0c 转发到 Aws::S3::Model::ObjectVersionStorageClassMapper::GetNameForObjectVersionStorageClass，本件的实现位于 0x207a50，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1ba718](0x1ba718.c) | `std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::PutObjectRequest_const&,Aws::Utils::Outcome<Aws::S3::Model::PutObjectResult,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>::operator()` | 通过过程链接表转发对 std::function::operator() 的调用。 | 已注释 | — |
 | [0x1ba724](0x1ba724.c) | `std::uninitialized_copy<std::move_iterator<Aws::S3::Model::TargetGrant*>,Aws::S3::Model::TargetGrant*>` | 通过过程链接表转发对 std::uninitialized\_copy 的调用。 | 已注释 | — |
 | [0x1ba730](0x1ba730.c) | `std::vector<Aws::S3::Model::CompletedPart,std::allocator<Aws::S3::Model::CompletedPart>>::begin` | 通过过程链接表转发对 std::vector::begin 的调用。 | 已注释 | — |
@@ -3969,8 +3969,8 @@
 | [0x1bab80](0x1bab80.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::Part>::construct<Aws::S3::Model::Part,Aws::S3::Model::Part>` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::construct 的调用。 | 已注释 | — |
 | [0x1bab8c](0x1bab8c.c) | `__gnu_cxx::new_allocator<Aws::Endpoint::EndpointParameter>::destroy<Aws::Endpoint::EndpointParameter>` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::destroy 的调用。 | 已注释 | — |
 | [0x1bab98](0x1bab98.c) | `std::function<Aws::Utils::Outcome<Aws::S3::Model::GetObjectTaggingResult,Aws::S3::S3Error>()>::operator()` | 通过过程链接表转发对 std::function::operator() 的调用。 | 已注释 | — |
-| [0x1baba4](0x1baba4.c) | `Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::~GetBucketIntelligentTieringConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
-| [0x1babb0](0x1babb0.c) | `Aws::S3::Model::ListBucketInventoryConfigurationsResult::~ListBucketInventoryConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1baba4](0x1baba4.c) | `Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::~GetBucketIntelligentTieringConfigurationResult` | 经 GOT 槽 0x349d94 转发到 Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::\~GetBucketIntelligentTieringConfigurationResult，本件的实现位于 0x2b8638，实际绑定由动态链接器决定。 | 已确认（静态） | — |
+| [0x1babb0](0x1babb0.c) | `Aws::S3::Model::ListBucketInventoryConfigurationsResult::~ListBucketInventoryConfigurationsResult` | 经 GOT 槽 0x349d98 转发到 Aws::S3::Model::ListBucketInventoryConfigurationsResult::\~ListBucketInventoryConfigurationsResult，本件的实现位于 0x2b96be，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1babbc](0x1babbc.c) | `std::initializer_list<std::pair<std::__cxx11::string_const,std::__cxx11::string>>::end` | 通过过程链接表转发对 std::initializer\_list::end 的调用。 | 已注释 | — |
 | [0x1babc8](0x1babc8.c) | `std::vector<Aws::S3::Model::InventoryOptionalField,std::allocator<Aws::S3::Model::InventoryOptionalField>>::_S_max_size` | 通过过程链接表转发对 std::vector::\_S\_max\_size 的调用。 | 已注释 | — |
 | [0x1babd4](0x1babd4.c) | `std::allocator<Aws::S3::Model::CORSRule>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
@@ -4038,7 +4038,7 @@
 | --- | --- | --- | --- | --- |
 | [0x1bae8c](0x1bae8c.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<Aws::S3::Model::Tag*>,Aws::S3::Model::Tag*>` | 通过过程链接表转发对 std::\_\_uninitialized\_copy::\_\_uninit\_copy 的调用。 | 已注释 | — |
 | [0x1bae98](0x1bae98.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_create_node<char_const(&)[25],std::__cxx11::string>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_create\_node 的调用。 | 已注释 | — |
-| [0x1baea4](0x1baea4.c) | `Aws::S3::Model::PutBucketAnalyticsConfigurationRequest::~PutBucketAnalyticsConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1baea4](0x1baea4.c) | `Aws::S3::Model::PutBucketAnalyticsConfigurationRequest::~PutBucketAnalyticsConfigurationRequest` | 经 GOT 槽 0x349e94 转发到 Aws::S3::Model::PutBucketAnalyticsConfigurationRequest::\~PutBucketAnalyticsConfigurationRequest，本件的实现位于 0x30a038，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1baeb0](0x1baeb0.c) | `__gnu_cxx::__normal_iterator<Aws::S3::Model::LifecycleRule*,std::vector<Aws::S3::Model::LifecycleRule,std::allocator<Aws::S3::Model::LifecycleRule>>>::__normal_iterator` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::\_\_normal\_iterator 的调用。 | 已注释 | — |
 | [0x1baebc](0x1baebc.c) | `std::swap<Aws::Client::RetryStrategy*>` | 通过过程链接表转发对 std::swap 的调用。 | 已注释 | — |
 | [0x1baec8](0x1baec8.c) | `Aws::Utils::Outcome<Aws::S3::Model::GetBucketAclResult,Aws::S3::S3Error>::Outcome<Aws::AmazonWebServiceResult<Aws::Utils::Xml::XmlDocument>,Aws::Client::AWSError<Aws::Client::CoreErrors>,0>` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
@@ -4089,7 +4089,7 @@
 | [0x1bb0e4](0x1bb0e4.c) | `std::allocator_traits<std::allocator<std::_Sp_counted_ptr_inplace<Aws::S3::S3ExpressSigner,std::allocator<Aws::S3::S3ExpressSigner>,(__gnu_cxx::_Lock_policy)2>>>::deallocate` | 通过过程链接表转发对 std::allocator\_traits::deallocate 的调用。 | 已注释 | — |
 | [0x1bb0f0](0x1bb0f0.c) | `Aws::S3::Model::HeadBucketRequest::BucketHasBeenSet` | 通过过程链接表转发对 Aws::S3::Model::HeadBucketRequest::BucketHasBeenSet 的调用。 | 已注释 | — |
 | [0x1bb0fc](0x1bb0fc.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::Tiering>::~new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::\~new\_allocator 的调用。 | 已注释 | — |
-| [0x1bb108](0x1bb108.c) | `Aws::S3::Model::IntelligentTieringAccessTierMapper::GetIntelligentTieringAccessTierForName` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bb108](0x1bb108.c) | `Aws::S3::Model::IntelligentTieringAccessTierMapper::GetIntelligentTieringAccessTierForName` | 经 GOT 槽 0x349f60 转发到 Aws::S3::Model::IntelligentTieringAccessTierMapper::GetIntelligentTieringAccessTierForName，本件的实现位于 0x1f3190，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bb114](0x1bb114.c) | `Aws::Utils::Outcome<Aws::S3::Model::GetObjectAttributesResult,Aws::S3::S3Error>::Outcome` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
 | [0x1bb120](0x1bb120.c) | `std::shared_ptr<std::packaged_task<Aws::Utils::Outcome<Aws::S3::Model::GetObjectResult,Aws::S3::S3Error>()>>::~shared_ptr` | 通过过程链接表转发对 std::shared\_ptr::\~shared\_ptr 的调用。 | 已注释 | — |
 | [0x1bb12c](0x1bb12c.c) | `Aws::S3::Model::BucketVersioningStatusMapper::GetNameForBucketVersioningStatus[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::BucketVersioningStatusMapper::GetNameForBucketVersioningStatus\[abi:cxx11\] 的调用。 | 已注释 | — |
@@ -4157,7 +4157,7 @@
 | [0x1bb414](0x1bb414.c) | `Aws::Utils::Outcome<Aws::S3::Model::GetBucketLoggingResult,Aws::S3::S3Error>::Outcome` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
 | [0x1bb420](0x1bb420.c) | `Aws::S3::Model::GetObjectLegalHoldResult::operator=` | 通过过程链接表转发对 Aws::S3::Model::GetObjectLegalHoldResult::operator= 的调用。 | 已注释 | — |
 | [0x1bb42c](0x1bb42c.c) | `std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue,true>` | 通过过程链接表转发对 std::pair::pair 的调用。 | 已注释 | — |
-| [0x1bb438](0x1bb438.c) | `Aws::S3::Model::GetBucketNotificationConfigurationResult::GetBucketNotificationConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bb438](0x1bb438.c) | `Aws::S3::Model::GetBucketNotificationConfigurationResult::GetBucketNotificationConfigurationResult` | 经 GOT 槽 0x34a070 转发到 Aws::S3::Model::GetBucketNotificationConfigurationResult::GetBucketNotificationConfigurationResult，本件的实现位于 0x1e560e，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bb444](0x1bb444.c) | `std::vector<Aws::S3::Model::ObjectPart,std::allocator<Aws::S3::Model::ObjectPart>>::end` | 通过过程链接表转发对 std::vector::end 的调用。 | 已注释 | — |
 | [0x1bb450](0x1bb450.c) | `Aws::S3::Model::DeleteObjectRequest::~DeleteObjectRequest` | 通过过程链接表转发对 Aws::S3::Model::DeleteObjectRequest::\~DeleteObjectRequest 的调用。 | 已注释 | — |
 | [0x1bb45c](0x1bb45c.c) | `std::allocator<Aws::S3::Endpoint::S3EndpointProvider>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
@@ -4333,7 +4333,7 @@
 | [0x1bbc54](0x1bbc54.c) | `std::_Vector_base<Aws::S3::Model::TopicConfiguration,std::allocator<Aws::S3::Model::TopicConfiguration>>::_M_get_Tp_allocator` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_get\_Tp\_allocator 的调用。 | 已注释 | — |
 | [0x1bbc60](0x1bbc60.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_create_node<char_const(&)[17],std::__cxx11::string>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_create\_node 的调用。 | 已注释 | — |
 | [0x1bbc6c](0x1bbc6c.c) | `std::unique_ptr<unsigned_char,Aws::ArrayDeleter<unsigned_char>>::get` | 通过过程链接表转发对 std::unique\_ptr::get 的调用。 | 已注释 | — |
-| [0x1bbc78](0x1bbc78.c) | `Aws::S3::Model::GetBucketLifecycleConfigurationResult::~GetBucketLifecycleConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bbc78](0x1bbc78.c) | `Aws::S3::Model::GetBucketLifecycleConfigurationResult::~GetBucketLifecycleConfigurationResult` | 经 GOT 槽 0x34a330 转发到 Aws::S3::Model::GetBucketLifecycleConfigurationResult::\~GetBucketLifecycleConfigurationResult，本件的实现位于 0x2b86fe，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bbc84](0x1bbc84.c) | `Aws::S3::Model::IndexDocument::~IndexDocument` | 通过过程链接表转发对 Aws::S3::Model::IndexDocument::\~IndexDocument 的调用。 | 已注释 | — |
 | [0x1bbc90](0x1bbc90.c) | `<EXTERNAL>::Aws::Region::ComputeSignerRegion` | 通过过程链接表转发对 Aws::Region::ComputeSignerRegion 的调用。 | 已注释 | — |
 | [0x1bbc9c](0x1bbc9c.c) | `std::operator==` | 通过过程链接表转发对 std::operator== 的调用。 | 已注释 | — |
@@ -4406,7 +4406,7 @@
 | [0x1bbfc0](0x1bbfc0.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::CompletedPart>::deallocate` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::deallocate 的调用。 | 已注释 | — |
 | [0x1bbfcc](0x1bbfcc.c) | `std::allocator<std::_Sp_counted_ptr_inplace<std::packaged_task<Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>()>,std::allocator<std::packaged_task<Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>()>>,(__gnu_cxx::_Lock_policy)2>>::~allocator` | 通过过程链接表转发对 std::allocator::\~allocator 的调用。 | 已注释 | — |
 | [0x1bbfd8](0x1bbfd8.c) | `std::__niter_base<Aws::S3::Model::Object*>` | 通过过程链接表转发对 std::\_\_niter\_base 的调用。 | 已注释 | — |
-| [0x1bbfe4](0x1bbfe4.c) | `Aws::S3::Model::PutBucketInventoryConfigurationRequest::~PutBucketInventoryConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bbfe4](0x1bbfe4.c) | `Aws::S3::Model::PutBucketInventoryConfigurationRequest::~PutBucketInventoryConfigurationRequest` | 经 GOT 槽 0x34a454 转发到 Aws::S3::Model::PutBucketInventoryConfigurationRequest::\~PutBucketInventoryConfigurationRequest，本件的实现位于 0x309e2c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bbff0](0x1bbff0.c) | `std::vector<Aws::S3::Model::InventoryOptionalField,std::allocator<Aws::S3::Model::InventoryOptionalField>>::emplace_back<Aws::S3::Model::InventoryOptionalField>` | 通过过程链接表转发对 std::vector::emplace\_back 的调用。 | 已注释 | — |
 | [0x1bbffc](0x1bbffc.c) | `std::__shared_ptr_access<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>,(__gnu_cxx::_Lock_policy)2,false,false>::_M_get` | 通过过程链接表转发对 std::\_\_shared\_ptr\_access::\_M\_get 的调用。 | 已注释 | — |
 | [0x1bc008](0x1bc008.c) | `const` | 通过过程链接表转发对 const 的调用。 | 已注释 | — |
@@ -4487,7 +4487,7 @@
 | [0x1bc38c](0x1bc38c.c) | `std::__uninitialized_move_if_noexcept_a<Aws::S3::Model::MetadataEntry*,Aws::S3::Model::MetadataEntry*,std::allocator<Aws::S3::Model::MetadataEntry>>` | 通过过程链接表转发对 std::\_\_uninitialized\_move\_if\_noexcept\_a 的调用。 | 已注释 | — |
 | [0x1bc398](0x1bc398.c) | `std::__shared_ptr<Aws::Client::RetryStrategy,(__gnu_cxx::_Lock_policy)2>::~__shared_ptr` | 通过过程链接表转发对 std::\_\_shared\_ptr::\~\_\_shared\_ptr 的调用。 | 已注释 | — |
 | [0x1bc3a4](0x1bc3a4.c) | `__gnu_cxx::operator!=` | 通过过程链接表转发对 \_\_gnu\_cxx::operator!= 的调用。 | 已注释 | — |
-| [0x1bc3b0](0x1bc3b0.c) | `Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::ListBucketAnalyticsConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bc3b0](0x1bc3b0.c) | `Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::ListBucketAnalyticsConfigurationsResult` | 经 GOT 槽 0x34a598 转发到 Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::ListBucketAnalyticsConfigurationsResult，本件的实现位于 0x1f8bd4，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bc3bc](0x1bc3bc.c) | `std::operator!=` | 通过过程链接表转发对 std::operator!= 的调用。 | 已注释 | — |
 | [0x1bc3c8](0x1bc3c8.c) | `std::_Construct<Aws::S3::Model::ReplicationRule,Aws::S3::Model::ReplicationRule>` | 通过过程链接表转发对 std::\_Construct 的调用。 | 已注释 | — |
 | [0x1bc3d4](0x1bc3d4.c) | `std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>::get_deleter` | 通过过程链接表转发对 std::unique\_ptr::get\_deleter 的调用。 | 已注释 | — |
@@ -4520,7 +4520,7 @@
 | [0x1bc518](0x1bc518.c) | `<EXTERNAL>::std::__cxx11::ostringstream::~ostringstream` | 通过过程链接表转发对 std::\_\_cxx11::ostringstream::\~ostringstream 的调用。 | 已注释 | — |
 | [0x1bc524](0x1bc524.c) | `__gnu_cxx::new_allocator<Aws::S3::Endpoint::S3EndpointProvider>::destroy<Aws::S3::Endpoint::S3EndpointProvider>` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::destroy 的调用。 | 已注释 | — |
 | [0x1bc530](0x1bc530.c) | `Aws::S3::Model::GetBucketVersioningResult::~GetBucketVersioningResult` | 通过过程链接表转发对 Aws::S3::Model::GetBucketVersioningResult::\~GetBucketVersioningResult 的调用。 | 已注释 | — |
-| [0x1bc53c](0x1bc53c.c) | `Aws::S3::Model::GetBucketAnalyticsConfigurationResult::GetBucketAnalyticsConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bc53c](0x1bc53c.c) | `Aws::S3::Model::GetBucketAnalyticsConfigurationResult::GetBucketAnalyticsConfigurationResult` | 经 GOT 槽 0x34a61c 转发到 Aws::S3::Model::GetBucketAnalyticsConfigurationResult::GetBucketAnalyticsConfigurationResult，本件的实现位于 0x1e299e，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bc548](0x1bc548.c) | `Aws::S3::Model::AnalyticsConfiguration::operator=` | 通过过程链接表转发对 Aws::S3::Model::AnalyticsConfiguration::operator= 的调用。 | 已注释 | — |
 | [0x1bc554](0x1bc554.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::LifecycleRule>::allocate` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::allocate 的调用。 | 已注释 | — |
 | [0x1bc560](0x1bc560.c) | `Aws::S3::Model::ObjectVersionStorageClassMapper::GetObjectVersionStorageClassForName` | 通过过程链接表转发对 Aws::S3::Model::ObjectVersionStorageClassMapper::GetObjectVersionStorageClassForName 的调用。 | 已注释 | — |
@@ -4544,7 +4544,7 @@
 | [0x1bc638](0x1bc638.c) | `std::__shared_ptr<Aws::Client::S3ErrorMarshaller,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<Aws::Client::S3ErrorMarshaller,Aws::Client::S3ErrorMarshaller>` | 通过过程链接表转发对 std::\_\_shared\_ptr::\_M\_enable\_shared\_from\_this\_with 的调用。 | 已注释 | — |
 | [0x1bc644](0x1bc644.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::InventoryConfiguration>>::max_size` | 通过过程链接表转发对 std::allocator\_traits::max\_size 的调用。 | 已注释 | — |
 | [0x1bc650](0x1bc650.c) | `std::atomic_flag::atomic_flag` | 通过过程链接表转发对 std::atomic\_flag::atomic\_flag 的调用。 | 已注释 | — |
-| [0x1bc65c](0x1bc65c.c) | `Aws::S3::Model::ListBucketAnalyticsConfigurationsRequest::~ListBucketAnalyticsConfigurationsRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bc65c](0x1bc65c.c) | `Aws::S3::Model::ListBucketAnalyticsConfigurationsRequest::~ListBucketAnalyticsConfigurationsRequest` | 经 GOT 槽 0x34a67c 转发到 Aws::S3::Model::ListBucketAnalyticsConfigurationsRequest::\~ListBucketAnalyticsConfigurationsRequest，本件的实现位于 0x30a708，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bc668](0x1bc668.c) | `std::_Vector_base<std::shared_ptr<Aws::Client::AWSAuthSigner>,std::allocator<std::shared_ptr<Aws::Client::AWSAuthSigner>>>::_M_get_Tp_allocator` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_get\_Tp\_allocator 的调用。 | 已注释 | — |
 | [0x1bc674](0x1bc674.c) | `std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*>` | 通过过程链接表转发对 std::\_\_uninitialized\_copy::\_\_uninit\_copy 的调用。 | 已注释 | — |
 | [0x1bc680](0x1bc680.c) | `std::_Vector_base<Aws::S3::Model::Transition,std::allocator<Aws::S3::Model::Transition>>::_M_get_Tp_allocator` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_get\_Tp\_allocator 的调用。 | 已注释 | — |
@@ -4584,7 +4584,7 @@
 | [0x1bc818](0x1bc818.c) | `std::vector<Aws::S3::Model::FilterRule,std::allocator<Aws::S3::Model::FilterRule>>::vector` | 通过过程链接表转发对 std::vector::vector 的调用。 | 已注释 | — |
 | [0x1bc824](0x1bc824.c) | `Aws::Utils::Outcome<Aws::S3::Model::HeadObjectResult,Aws::S3::S3Error>::Outcome` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
 | [0x1bc830](0x1bc830.c) | `std::_Tuple_impl<0u,std::__future_base::_Result<Aws::Utils::Outcome<Aws::S3::Model::GetObjectResult,Aws::S3::S3Error>>*,std::__future_base::_Result_base::_Deleter>::_Tuple_impl<std::__future_base::_Result<Aws::Utils::Outcome<Aws::S3::Model::GetObjectResult,Aws::S3::S3Error>>*&,std::__future_base::_Result_base::_Deleter,void>` | 通过过程链接表转发对 std::\_Tuple\_impl::\_Tuple\_impl 的调用。 | 已注释 | — |
-| [0x1bc83c](0x1bc83c.c) | `Aws::S3::Model::ListBucketIntelligentTieringConfigurationsResult::ListBucketIntelligentTieringConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bc83c](0x1bc83c.c) | `Aws::S3::Model::ListBucketIntelligentTieringConfigurationsResult::ListBucketIntelligentTieringConfigurationsResult` | 经 GOT 槽 0x34a71c 转发到 ListBucketIntelligentTieringConfigurationsResult，本件的实现位于 0x1f92f4，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bc848](0x1bc848.c) | `Aws::S3::Model::CreateSessionRequest::SetBucket` | 通过过程链接表转发对 Aws::S3::Model::CreateSessionRequest::SetBucket 的调用。 | 已注释 | — |
 | [0x1bc854](0x1bc854.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::CompletedPart>>::deallocate` | 通过过程链接表转发对 std::allocator\_traits::deallocate 的调用。 | 已注释 | — |
 | [0x1bc860](0x1bc860.c) | `std::vector<Aws::S3::Model::OptionalObjectAttributes,std::allocator<Aws::S3::Model::OptionalObjectAttributes>>::vector` | 通过过程链接表转发对 std::vector::vector 的调用。 | 已注释 | — |
@@ -4653,7 +4653,7 @@
 | [0x1bcb54](0x1bcb54.c) | `std::vector<Aws::S3::Model::Transition,std::allocator<Aws::S3::Model::Transition>>::begin` | 通过过程链接表转发对 std::vector::begin 的调用。 | 已注释 | — |
 | [0x1bcb60](0x1bcb60.c) | `Aws::Utils::Outcome<Aws::S3::Model::GetObjectRetentionResult,Aws::S3::S3Error>::~Outcome` | 通过过程链接表转发对 Aws::Utils::Outcome::\~Outcome 的调用。 | 已注释 | — |
 | [0x1bcb6c](0x1bcb6c.c) | `__gnu_cxx::operator==` | 通过过程链接表转发对 \_\_gnu\_cxx::operator== 的调用。 | 已注释 | — |
-| [0x1bcb78](0x1bcb78.c) | `Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::ListBucketAnalyticsConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bcb78](0x1bcb78.c) | `Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::ListBucketAnalyticsConfigurationsResult` | 经 GOT 槽 0x34a830 转发到 Aws::S3::Model::ListBucketAnalyticsConfigurationsResult::ListBucketAnalyticsConfigurationsResult，本件的实现位于 0x2cccc2，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bcb84](0x1bcb84.c) | `std::vector<Aws::S3::Model::TargetGrant,std::allocator<Aws::S3::Model::TargetGrant>>::size` | 通过过程链接表转发对 std::vector::size 的调用。 | 已注释 | — |
 | [0x1bcb90](0x1bcb90.c) | `std::move_iterator<Aws::S3::Model::TargetGrant*>::move_iterator` | 通过过程链接表转发对 std::move\_iterator::move\_iterator 的调用。 | 已注释 | — |
 | [0x1bcb9c](0x1bcb9c.c) | `std::move<void(*&)(std::_Any_data_const&,Aws::S3::Model::RecordsEvent_const&)>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
@@ -4759,7 +4759,7 @@
 | [0x1bd04c](0x1bd04c.c) | `std::allocator<Aws::S3::Model::Object>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
 | [0x1bd058](0x1bd058.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<Aws::S3::Model::OwnershipControlsRule*>,Aws::S3::Model::OwnershipControlsRule*>` | 通过过程链接表转发对 std::\_\_uninitialized\_copy::\_\_uninit\_copy 的调用。 | 已注释 | — |
 | [0x1bd064](0x1bd064.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,Aws::Utils::Event::EventHeaderValue>,std::_Select1st<std::pair<std::__cxx11::string_const,Aws::Utils::Event::EventHeaderValue>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::Utils::Event::EventHeaderValue>>>::~_Rb_tree` | 通过过程链接表转发对 std::\_Rb\_tree::\~\_Rb\_tree 的调用。 | 已注释 | — |
-| [0x1bd070](0x1bd070.c) | `Aws::S3::Model::GetBucketNotificationConfigurationResult::GetBucketNotificationConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bd070](0x1bd070.c) | `Aws::S3::Model::GetBucketNotificationConfigurationResult::GetBucketNotificationConfigurationResult` | 经 GOT 槽 0x34a9d8 转发到 Aws::S3::Model::GetBucketNotificationConfigurationResult::GetBucketNotificationConfigurationResult，本件的实现位于 0x2c805e，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bd07c](0x1bd07c.c) | `std::_Vector_base<Aws::S3::Model::MetricsConfiguration,std::allocator<Aws::S3::Model::MetricsConfiguration>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
 | [0x1bd088](0x1bd088.c) | `std::_Vector_base<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>::_Vector_base` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_base 的调用。 | 已注释 | — |
 | [0x1bd094](0x1bd094.c) | `std::__shared_ptr<Aws::Client::AsyncCallerContext_const,(__gnu_cxx::_Lock_policy)2>::__shared_ptr` | 通过过程链接表转发对 std::\_\_shared\_ptr::\_\_shared\_ptr 的调用。 | 已注释 | — |
@@ -4821,7 +4821,7 @@
 | [0x1bd334](0x1bd334.c) | `std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::empty` | 通过过程链接表转发对 std::map::empty 的调用。 | 已注释 | — |
 | [0x1bd340](0x1bd340.c) | `Aws::S3::Model::InventoryEncryption::InventoryEncryption` | 通过过程链接表转发对 Aws::S3::Model::InventoryEncryption::InventoryEncryption 的调用。 | 已注释 | — |
 | [0x1bd34c](0x1bd34c.c) | `std::vector<Aws::S3::Model::Bucket,std::allocator<Aws::S3::Model::Bucket>>::begin` | 通过过程链接表转发对 std::vector::begin 的调用。 | 已注释 | — |
-| [0x1bd358](0x1bd358.c) | `Aws::S3::Model::GetBucketNotificationConfigurationResult::~GetBucketNotificationConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bd358](0x1bd358.c) | `Aws::S3::Model::GetBucketNotificationConfigurationResult::~GetBucketNotificationConfigurationResult` | 经 GOT 槽 0x34aad0 转发到 Aws::S3::Model::GetBucketNotificationConfigurationResult::\~GetBucketNotificationConfigurationResult，本件的实现位于 0x2b887e，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bd364](0x1bd364.c) | `std::function<void(Aws::S3::Model::SelectObjectContentInitialResponse_const&)>::~function` | 通过过程链接表转发对 std::function::\~function 的调用。 | 已注释 | — |
 | [0x1bd370](0x1bd370.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::CORSRule>>::max_size` | 通过过程链接表转发对 std::allocator\_traits::max\_size 的调用。 | 已注释 | — |
 | [0x1bd37c](0x1bd37c.c) | `Aws::S3::S3ExpressIdentity::getAccessKeyId[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::S3ExpressIdentity::getAccessKeyId\[abi:cxx11\] 的调用。 | 已注释 | — |
@@ -4861,7 +4861,7 @@
 | [0x1bd514](0x1bd514.c) | `Aws::S3::Model::InventoryConfiguration::InventoryConfiguration` | 通过过程链接表转发对 Aws::S3::Model::InventoryConfiguration::InventoryConfiguration 的调用。 | 已注释 | — |
 | [0x1bd520](0x1bd520.c) | `Aws::S3::Model::IntelligentTieringConfiguration::IntelligentTieringConfiguration` | 通过过程链接表转发对 Aws::S3::Model::IntelligentTieringConfiguration::IntelligentTieringConfiguration 的调用。 | 已注释 | — |
 | [0x1bd52c](0x1bd52c.c) | `std::allocator_traits<std::allocator<Aws::Endpoint::EndpointParameter>>::allocate` | 通过过程链接表转发对 std::allocator\_traits::allocate 的调用。 | 已注释 | — |
-| [0x1bd538](0x1bd538.c) | `Aws::S3::Model::GetBucketAccelerateConfigurationResult::~GetBucketAccelerateConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bd538](0x1bd538.c) | `Aws::S3::Model::GetBucketAccelerateConfigurationResult::~GetBucketAccelerateConfigurationResult` | 经 GOT 槽 0x34ab70 转发到 Aws::S3::Model::GetBucketAccelerateConfigurationResult::\~GetBucketAccelerateConfigurationResult，本件的实现位于 0x2b8448，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bd544](0x1bd544.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,Aws::Utils::Event::EventHeaderValue>,std::_Select1st<std::pair<std::__cxx11::string_const,Aws::Utils::Event::EventHeaderValue>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::Utils::Event::EventHeaderValue>>>::_M_drop_node` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_drop\_node 的调用。 | 已注释 | — |
 | [0x1bd550](0x1bd550.c) | `Aws::New<std::thread,std::thread>` | 通过过程链接表转发对 Aws::New 的调用。 | 已注释 | — |
 | [0x1bd55c](0x1bd55c.c) | `std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::lower_bound` | 通过过程链接表转发对 std::map::lower\_bound 的调用。 | 已注释 | — |
@@ -4999,7 +4999,7 @@
 | [0x1bdb8c](0x1bdb8c.c) | `std::move<Aws::S3::Model::HeadObjectResult&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1bdb98](0x1bdb98.c) | `std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>>>>::construct<std::pair<std::__cxx11::string_const,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>,std::__cxx11::string_const&,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>` | 通过过程链接表转发对 std::allocator\_traits::construct 的调用。 | 已注释 | — |
 | [0x1bdba4](0x1bdba4.c) | `std::allocator_traits<std::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>>::allocate` | 通过过程链接表转发对 std::allocator\_traits::allocate 的调用。 | 已注释 | — |
-| [0x1bdbb0](0x1bdbb0.c) | `Aws::S3::Model::ReplicaModificationsStatusMapper::GetNameForReplicaModificationsStatus[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bdbb0](0x1bdbb0.c) | `Aws::S3::Model::ReplicaModificationsStatusMapper::GetNameForReplicaModificationsStatus[abi:cxx11]` | 经 GOT 槽 0x34ad98 转发到 Aws::S3::Model::ReplicaModificationsStatusMapper::GetNameForReplicaModificationsStatus，本件的实现位于 0x217e48，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bdbbc](0x1bdbbc.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_create_node<char_const(&)[32],std::__cxx11::string>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_create\_node 的调用。 | 已注释 | — |
 | [0x1bdbc8](0x1bdbc8.c) | `Aws::Utils::Outcome<Aws::S3::Model::GetBucketPolicyResult,Aws::S3::S3Error>::Outcome<Aws::AmazonWebServiceResult<Aws::Utils::Stream::ResponseStream>,Aws::Client::AWSError<Aws::Client::CoreErrors>,0>` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
 | [0x1bdbd4](0x1bdbd4.c) | `Aws::S3::Model::GetBucketReplicationRequest::BucketHasBeenSet` | 通过过程链接表转发对 Aws::S3::Model::GetBucketReplicationRequest::BucketHasBeenSet 的调用。 | 已注释 | — |
@@ -5074,7 +5074,7 @@
 | [0x1bded4](0x1bded4.c) | `std::__shared_ptr<std::packaged_task<Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>()>,(__gnu_cxx::_Lock_policy)2>::__shared_ptr` | 通过过程链接表转发对 std::\_\_shared\_ptr::\_\_shared\_ptr 的调用。 | 已注释 | — |
 | [0x1bdee0](0x1bdee0.c) | `Aws::S3::S3Error::S3Error` | 通过过程链接表转发对 Aws::S3::S3Error::S3Error 的调用。 | 已注释 | — |
 | [0x1bdeec](0x1bdeec.c) | `std::_Function_base::_Base_manager<std::function<Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value(std::__cxx11::string_const&,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value_const&)>>::_M_init_functor` | 通过过程链接表转发对 std::\_Function\_base::\_Base\_manager::\_M\_init\_functor 的调用。 | 已注释 | — |
-| [0x1bdef8](0x1bdef8.c) | `Aws::S3::Model::PutBucketAccelerateConfigurationRequest::~PutBucketAccelerateConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bdef8](0x1bdef8.c) | `Aws::S3::Model::PutBucketAccelerateConfigurationRequest::~PutBucketAccelerateConfigurationRequest` | 经 GOT 槽 0x34aeb0 转发到 Aws::S3::Model::PutBucketAccelerateConfigurationRequest::\~PutBucketAccelerateConfigurationRequest，本件的实现位于 0x30a184，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bdf04](0x1bdf04.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::RoutingRule>::~new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::\~new\_allocator 的调用。 | 已注释 | — |
 | [0x1bdf10](0x1bdf10.c) | `std::move<Aws::S3::Model::ListBucketsResult&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1bdf1c](0x1bdf1c.c) | `Aws::S3::Model::PutBucketWebsiteRequest::~PutBucketWebsiteRequest` | 通过过程链接表转发对 Aws::S3::Model::PutBucketWebsiteRequest::\~PutBucketWebsiteRequest 的调用。 | 已注释 | — |
@@ -5133,7 +5133,7 @@
 | [0x1be198](0x1be198.c) | `std::move<void(*&)(std::_Any_data_const&,Aws::S3::Model::SelectObjectContentInitialResponse_const&)>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1be1a4](0x1be1a4.c) | `Aws::S3::Model::ReplicationRuleAndOperator::ReplicationRuleAndOperator` | 通过过程链接表转发对 Aws::S3::Model::ReplicationRuleAndOperator::ReplicationRuleAndOperator 的调用。 | 已注释 | — |
 | [0x1be1b0](0x1be1b0.c) | `std::uninitialized_copy<std::move_iterator<Aws::S3::Model::CommonPrefix*>,Aws::S3::Model::CommonPrefix*>` | 通过过程链接表转发对 std::uninitialized\_copy 的调用。 | 已注释 | — |
-| [0x1be1bc](0x1be1bc.c) | `Aws::S3::Model::GetBucketLifecycleConfigurationResult::GetBucketLifecycleConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1be1bc](0x1be1bc.c) | `Aws::S3::Model::GetBucketLifecycleConfigurationResult::GetBucketLifecycleConfigurationResult` | 经 GOT 槽 0x34af9c 转发到 Aws::S3::Model::GetBucketLifecycleConfigurationResult::GetBucketLifecycleConfigurationResult，本件的实现位于 0x1e41e0，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1be1c8](0x1be1c8.c) | `Aws::S3::Model::MetricsStatusMapper::GetNameForMetricsStatus[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::MetricsStatusMapper::GetNameForMetricsStatus\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x1be1d4](0x1be1d4.c) | `std::__make_move_if_noexcept_iterator<Aws::S3::Model::IntelligentTieringConfiguration,std::move_iterator<Aws::S3::Model::IntelligentTieringConfiguration*>>` | 通过过程链接表转发对 std::\_\_make\_move\_if\_noexcept\_iterator 的调用。 | 已注释 | — |
 | [0x1be1e0](0x1be1e0.c) | `__gnu_cxx::__normal_iterator<Aws::S3::Model::MetadataEntry_const*,std::vector<Aws::S3::Model::MetadataEntry,std::allocator<Aws::S3::Model::MetadataEntry>>>::base` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::base 的调用。 | 已注释 | — |
@@ -5388,7 +5388,7 @@
 | [0x1bed8c](0x1bed8c.c) | `std::__future_base::_Task_state_base<Aws::Utils::Outcome<Aws::S3::Model::GetObjectResult,Aws::S3::S3Error>()>::_Task_state_base<std::allocator<int>>` | 通过过程链接表转发对 std::\_\_future\_base::\_Task\_state\_base::\_Task\_state\_base 的调用。 | 已注释 | — |
 | [0x1bed98](0x1bed98.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::__cxx11::string>>::new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::new\_allocator 的调用。 | 已注释 | — |
 | [0x1beda4](0x1beda4.c) | `std::allocator<Aws::S3::Model::Grant>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
-| [0x1bedb0](0x1bedb0.c) | `Aws::S3::Model::GetBucketAnalyticsConfigurationRequest::~GetBucketAnalyticsConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bedb0](0x1bedb0.c) | `Aws::S3::Model::GetBucketAnalyticsConfigurationRequest::~GetBucketAnalyticsConfigurationRequest` | 经 GOT 槽 0x34b398 转发到 Aws::S3::Model::GetBucketAnalyticsConfigurationRequest::\~GetBucketAnalyticsConfigurationRequest，本件的实现位于 0x30b57c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bedbc](0x1bedbc.c) | `__gnu_cxx::__normal_iterator<Aws::S3::Model::QueueConfiguration*,std::vector<Aws::S3::Model::QueueConfiguration,std::allocator<Aws::S3::Model::QueueConfiguration>>>::__normal_iterator` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::\_\_normal\_iterator 的调用。 | 已注释 | — |
 | [0x1bedc8](0x1bedc8.c) | `std::_Sp_counted_ptr_inplace<Aws::Client::S3ErrorMarshaller,std::allocator<Aws::Client::S3ErrorMarshaller>,(__gnu_cxx::_Lock_policy)2>::_M_ptr` | 通过过程链接表转发对 std::\_Sp\_counted\_ptr\_inplace::\_M\_ptr 的调用。 | 已注释 | — |
 | [0x1bedd4](0x1bedd4.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Alloc_node>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_copy 的调用。 | 已注释 | — |
@@ -5494,7 +5494,7 @@
 | [0x1bf284](0x1bf284.c) | `std::move<Aws::S3::Model::GetBucketRequestPaymentResult&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1bf290](0x1bf290.c) | `std::_Destroy<unsigned_char*,unsigned_char>` | 通过过程链接表转发对 std::\_Destroy 的调用。 | 已注释 | — |
 | [0x1bf29c](0x1bf29c.c) | `Aws::Auth::SimpleAWSCredentialsProvider::SimpleAWSCredentialsProvider` | 通过过程链接表转发对 Aws::Auth::SimpleAWSCredentialsProvider::SimpleAWSCredentialsProvider 的调用。 | 已注释 | — |
-| [0x1bf2a8](0x1bf2a8.c) | `Aws::S3::Model::DeleteBucketOwnershipControlsRequest::~DeleteBucketOwnershipControlsRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bf2a8](0x1bf2a8.c) | `Aws::S3::Model::DeleteBucketOwnershipControlsRequest::~DeleteBucketOwnershipControlsRequest` | 经 GOT 槽 0x34b540 转发到 Aws::S3::Model::DeleteBucketOwnershipControlsRequest::\~DeleteBucketOwnershipControlsRequest，本件的实现位于 0x30bb10，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bf2b4](0x1bf2b4.c) | `std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>>::operator++` | 通过过程链接表转发对 std::\_Rb\_tree\_iterator::operator++ 的调用。 | 已注释 | — |
 | [0x1bf2c0](0x1bf2c0.c) | `std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::_M_begin` | 通过过程链接表转发对 std::\_Hashtable::\_M\_begin 的调用。 | 已注释 | — |
 | [0x1bf2cc](0x1bf2cc.c) | `Aws::Utils::Outcome<Aws::S3::Model::GetObjectLockConfigurationResult,Aws::S3::S3Error>::~Outcome` | 通过过程链接表转发对 Aws::Utils::Outcome::\~Outcome 的调用。 | 已注释 | — |
@@ -5551,7 +5551,7 @@
 | [0x1bf530](0x1bf530.c) | `std::shared_ptr<Aws::Utils::Crypto::Hash>::~shared_ptr` | 通过过程链接表转发对 std::shared\_ptr::\~shared\_ptr 的调用。 | 已注释 | — |
 | [0x1bf53c](0x1bf53c.c) | `std::_Vector_base<Aws::S3::Model::ReplicationRule,std::allocator<Aws::S3::Model::ReplicationRule>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
 | [0x1bf548](0x1bf548.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_Alloc_node::_Alloc_node` | 通过过程链接表转发对 std::\_Rb\_tree::\_Alloc\_node::\_Alloc\_node 的调用。 | 已注释 | — |
-| [0x1bf554](0x1bf554.c) | `Aws::S3::Model::ListBucketInventoryConfigurationsRequest::~ListBucketInventoryConfigurationsRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bf554](0x1bf554.c) | `Aws::S3::Model::ListBucketInventoryConfigurationsRequest::~ListBucketInventoryConfigurationsRequest` | 经 GOT 槽 0x34b624 转发到 Aws::S3::Model::ListBucketInventoryConfigurationsRequest::\~ListBucketInventoryConfigurationsRequest，本件的实现位于 0x30a61c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bf560](0x1bf560.c) | `std::operator!=` | 通过过程链接表转发对 std::operator!= 的调用。 | 已注释 | — |
 | [0x1bf56c](0x1bf56c.c) | `Aws::S3::Model::ObjectOwnershipMapper::GetNameForObjectOwnership[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::ObjectOwnershipMapper::GetNameForObjectOwnership\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x1bf578](0x1bf578.c) | `__gnu_cxx::new_allocator<Aws::Http::ServiceSpecificParameters>::construct<Aws::Http::ServiceSpecificParameters,Aws::Http::ServiceSpecificParameters&>` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::construct 的调用。 | 已注释 | — |
@@ -5592,7 +5592,7 @@
 | [0x1bf71c](0x1bf71c.c) | `Aws::Crt::Optional<bool>::Optional` | 通过过程链接表转发对 Aws::Crt::Optional::Optional 的调用。 | 已注释 | — |
 | [0x1bf728](0x1bf728.c) | `std::unique_ptr<std::thread,Aws::Deleter<std::thread>>::operator=` | 通过过程链接表转发对 std::unique\_ptr::operator= 的调用。 | 已注释 | — |
 | [0x1bf734](0x1bf734.c) | `Aws::S3::Model::QueueConfigurationDeprecated::operator=` | 通过过程链接表转发对 Aws::S3::Model::QueueConfigurationDeprecated::operator= 的调用。 | 已注释 | — |
-| [0x1bf740](0x1bf740.c) | `Aws::S3::Model::GetBucketLifecycleConfigurationResult::GetBucketLifecycleConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1bf740](0x1bf740.c) | `Aws::S3::Model::GetBucketLifecycleConfigurationResult::GetBucketLifecycleConfigurationResult` | 经 GOT 槽 0x34b6c8 转发到 Aws::S3::Model::GetBucketLifecycleConfigurationResult::GetBucketLifecycleConfigurationResult，本件的实现位于 0x1e41bc，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1bf74c](0x1bf74c.c) | `std::vector<Aws::S3::Model::ObjectIdentifier,std::allocator<Aws::S3::Model::ObjectIdentifier>>::_S_use_relocate` | 通过过程链接表转发对 std::vector::\_S\_use\_relocate 的调用。 | 已注释 | — |
 | [0x1bf758](0x1bf758.c) | `<EXTERNAL>::Aws::Utils::Xml::XmlDocument::~XmlDocument` | 通过过程链接表转发对 Aws::Utils::Xml::XmlDocument::\~XmlDocument 的调用。 | 已注释 | — |
 | [0x1bf764](0x1bf764.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_emplace_unique<char_const(&)[15],std::__cxx11::string>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_emplace\_unique 的调用。 | 已注释 | — |
@@ -5813,7 +5813,7 @@
 | [0x1c0178](0x1c0178.c) | `std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::emplace<char_const(&)[9],std::__cxx11::string>` | 通过过程链接表转发对 std::map::emplace 的调用。 | 已注释 | — |
 | [0x1c0184](0x1c0184.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>,std::_Select1st<std::pair<std::__cxx11::string_const,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>>>::_M_end` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_end 的调用。 | 已注释 | — |
 | [0x1c0190](0x1c0190.c) | `Aws::S3::S3ExpressIdentity::getExpiration` | 通过过程链接表转发对 Aws::S3::S3ExpressIdentity::getExpiration 的调用。 | 已注释 | — |
-| [0x1c019c](0x1c019c.c) | `Aws::S3::Model::IntelligentTieringStatusMapper::GetNameForIntelligentTieringStatus[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c019c](0x1c019c.c) | `Aws::S3::Model::IntelligentTieringStatusMapper::GetNameForIntelligentTieringStatus[abi:cxx11]` | 经 GOT 槽 0x34ba3c 转发到 Aws::S3::Model::IntelligentTieringStatusMapper::GetNameForIntelligentTieringStatus，本件的实现位于 0x1f3e6c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c01a8](0x1c01a8.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Alloc_node::operator()` | 通过过程链接表转发对 std::\_Rb\_tree::\_Alloc\_node::operator() 的调用。 | 已注释 | — |
 | [0x1c01b4](0x1c01b4.c) | `std::__addressof<Aws::S3::Model::LifecycleRule>` | 通过过程链接表转发对 std::\_\_addressof 的调用。 | 已注释 | — |
 | [0x1c01c0](0x1c01c0.c) | `std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Client::S3ErrorMarshaller,std::allocator<Aws::Client::S3ErrorMarshaller>,(__gnu_cxx::_Lock_policy)2>>>::get` | 通过过程链接表转发对 std::\_\_allocated\_ptr::get 的调用。 | 已注释 | — |
@@ -5991,7 +5991,7 @@
 | [0x1c09d0](0x1c09d0.c) | `std::atomic<unsigned_int>::atomic` | 通过过程链接表转发对 std::atomic::atomic 的调用。 | 已注释 | — |
 | [0x1c09dc](0x1c09dc.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::FilterRule>::allocate` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::allocate 的调用。 | 已注释 | — |
 | [0x1c09e8](0x1c09e8.c) | `std::move_iterator<Aws::S3::Model::MultipartUpload*>::operator*` | 通过过程链接表转发对 std::move\_iterator::operator\* 的调用。 | 已注释 | — |
-| [0x1c09f4](0x1c09f4.c) | `Aws::Client::ClientWithAsyncTemplateMethods<Aws::S3::S3Client>::ShutdownSdkClient(void*,long_long)::{lambda()#1}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c09f4](0x1c09f4.c) | `Aws::Client::ClientWithAsyncTemplateMethods<Aws::S3::S3Client>::ShutdownSdkClient(void*,long_long)::{lambda()#1}::operator()` | 经 GOT 槽 0x34bd04 转发到 Aws::Client::ClientWithAsyncTemplateMethods::ShutdownSdkClient(void\*,long\_long)::{lambda()#1}::operator()，本件的实现位于 0x2c1ee8，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c0a00](0x1c0a00.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::Rule>::max_size` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::max\_size 的调用。 | 已注释 | — |
 | [0x1c0a0c](0x1c0a0c.c) | `Aws::Utils::Outcome<Aws::S3::Model::PutObjectLegalHoldResult,Aws::S3::S3Error>::Outcome` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
 | [0x1c0a18](0x1c0a18.c) | `std::_Sp_counted_ptr_inplace<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>,std::allocator<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>>,(__gnu_cxx::_Lock_policy)2>::_Impl::_Impl` | 通过过程链接表转发对 std::\_Sp\_counted\_ptr\_inplace::\_Impl::\_Impl 的调用。 | 已注释 | — |
@@ -6076,7 +6076,7 @@
 | [0x1c0d90](0x1c0d90.c) | `std::vector<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>::end` | 通过过程链接表转发对 std::vector::end 的调用。 | 已注释 | — |
 | [0x1c0d9c](0x1c0d9c.c) | `std::_Tuple_impl<1u,Aws::ArrayDeleter<std::__cxx11::string>>::_M_head` | 通过过程链接表转发对 std::\_Tuple\_impl::\_M\_head 的调用。 | 已注释 | — |
 | [0x1c0da8](0x1c0da8.c) | `std::_Vector_base<Aws::S3::Model::TargetGrant,std::allocator<Aws::S3::Model::TargetGrant>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
-| [0x1c0db4](0x1c0db4.c) | `Aws::S3::Model::ListBucketMetricsConfigurationsResult::~ListBucketMetricsConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c0db4](0x1c0db4.c) | `Aws::S3::Model::ListBucketMetricsConfigurationsResult::~ListBucketMetricsConfigurationsResult` | 经 GOT 槽 0x34be44 转发到 Aws::S3::Model::ListBucketMetricsConfigurationsResult::\~ListBucketMetricsConfigurationsResult，本件的实现位于 0x2b9734，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c0dc0](0x1c0dc0.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::construct<std::pair<std::__cxx11::string_const,std::__cxx11::string>,char_const(&)[36],std::__cxx11::string>` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::construct 的调用。 | 已注释 | — |
 | [0x1c0dcc](0x1c0dcc.c) | `std::weak_ptr<std::__future_base::_State_baseV2>::~weak_ptr` | 通过过程链接表转发对 std::weak\_ptr::\~weak\_ptr 的调用。 | 已注释 | — |
 | [0x1c0dd8](0x1c0dd8.c) | `Aws::S3::Model::EventBridgeConfiguration::operator=` | 通过过程链接表转发对 Aws::S3::Model::EventBridgeConfiguration::operator= 的调用。 | 已注释 | — |
@@ -6193,7 +6193,7 @@
 | [0x1c130c](0x1c130c.c) | `const` | 通过过程链接表转发对 const 的调用。 | 已注释 | — |
 | [0x1c1318](0x1c1318.c) | `std::forward<char_const*>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
 | [0x1c1324](0x1c1324.c) | `Aws::S3::Model::GetObjectTorrentRequest::GetBucket[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::GetObjectTorrentRequest::GetBucket\[abi:cxx11\] 的调用。 | 已注释 | — |
-| [0x1c1330](0x1c1330.c) | `Aws::S3::Model::SseKmsEncryptedObjectsStatusMapper::GetSseKmsEncryptedObjectsStatusForName` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c1330](0x1c1330.c) | `Aws::S3::Model::SseKmsEncryptedObjectsStatusMapper::GetSseKmsEncryptedObjectsStatusForName` | 经 GOT 槽 0x34c018 转发到 Aws::S3::Model::SseKmsEncryptedObjectsStatusMapper::GetSseKmsEncryptedObjectsStatusForName，本件的实现位于 0x220a2c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c133c](0x1c133c.c) | `std::__shared_ptr<std::packaged_task<Aws::Utils::Outcome<Aws::S3::Model::GetObjectResult,Aws::S3::S3Error>()>,(__gnu_cxx::_Lock_policy)2>::__shared_ptr` | 通过过程链接表转发对 std::\_\_shared\_ptr::\_\_shared\_ptr 的调用。 | 已注释 | — |
 | [0x1c1348](0x1c1348.c) | `std::__shared_ptr<Aws::S3::S3ExpressIdentityProvider,(__gnu_cxx::_Lock_policy)2>::get` | 通过过程链接表转发对 std::\_\_shared\_ptr::get 的调用。 | 已注释 | — |
 | [0x1c1354](0x1c1354.c) | `Aws::S3::Model::Encryption::AddToNode` | 通过过程链接表转发对 Aws::S3::Model::Encryption::AddToNode 的调用。 | 已注释 | — |
@@ -6205,7 +6205,7 @@
 | [0x1c139c](0x1c139c.c) | `<EXTERNAL>::memcmp` | 通过过程链接表转发对 memcmp 的调用。 | 已注释 | — |
 | [0x1c13a8](0x1c13a8.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_deallocate` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_deallocate 的调用。 | 已注释 | — |
 | [0x1c13b4](0x1c13b4.c) | `std::move_iterator<Aws::Endpoint::EndpointParameter*>::operator++` | 通过过程链接表转发对 std::move\_iterator::operator++ 的调用。 | 已注释 | — |
-| [0x1c13c0](0x1c13c0.c) | `Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::GetBucketIntelligentTieringConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c13c0](0x1c13c0.c) | `Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::GetBucketIntelligentTieringConfigurationResult` | 经 GOT 槽 0x34c048 转发到 Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::GetBucketIntelligentTieringConfigurationResult，本件的实现位于 0x1e37f0，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c13cc](0x1c13cc.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_emplace_unique<char_const(&)[29],std::__cxx11::string>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_emplace\_unique 的调用。 | 已注释 | — |
 | [0x1c13d8](0x1c13d8.c) | `__gnu_cxx::__normal_iterator<Aws::S3::Model::TargetGrant_const*,std::vector<Aws::S3::Model::TargetGrant,std::allocator<Aws::S3::Model::TargetGrant>>>::__normal_iterator` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::\_\_normal\_iterator 的调用。 | 已注释 | — |
 | [0x1c13e4](0x1c13e4.c) | `Aws::S3::Model::GetBucketTaggingResult::GetBucketTaggingResult` | 通过过程链接表转发对 Aws::S3::Model::GetBucketTaggingResult::GetBucketTaggingResult 的调用。 | 已注释 | — |
@@ -6252,7 +6252,7 @@
 | [0x1c15d0](0x1c15d0.c) | `std::allocator_traits<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Auth::S3ExpressSignerProvider,std::allocator<Aws::Auth::S3ExpressSignerProvider>,(__gnu_cxx::_Lock_policy)2>>>::deallocate` | 通过过程链接表转发对 std::allocator\_traits::deallocate 的调用。 | 已注释 | — |
 | [0x1c15dc](0x1c15dc.c) | `std::allocator<Aws::S3::Model::ObjectIdentifier>::~allocator` | 通过过程链接表转发对 std::allocator::\~allocator 的调用。 | 已注释 | — |
 | [0x1c15e8](0x1c15e8.c) | `std::_Function_base::_Base_manager<Aws::S3::S3ClientConfiguration::identityProviderSupplier::{lambda(Aws::S3::S3Client_const&)#1}>::_M_init_functor` | 通过过程链接表转发对 std::\_Function\_base::\_Base\_manager::\_M\_init\_functor 的调用。 | 已注释 | — |
-| [0x1c15f4](0x1c15f4.c) | `Aws::S3::Model::DeleteMarkerReplicationStatusMapper::GetNameForDeleteMarkerReplicationStatus[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c15f4](0x1c15f4.c) | `Aws::S3::Model::DeleteMarkerReplicationStatusMapper::GetNameForDeleteMarkerReplicationStatus[abi:cxx11]` | 经 GOT 槽 0x34c104 转发到 Aws::S3::Model::DeleteMarkerReplicationStatusMapper::GetNameForDeleteMarkerReplicationStatus，本件的实现位于 0x1dd130，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c1600](0x1c1600.c) | `std::_Tuple_impl<1u,Aws::ArrayDeleter<unsigned_char>>::_M_head` | 通过过程链接表转发对 std::\_Tuple\_impl::\_M\_head 的调用。 | 已注释 | — |
 | [0x1c160c](0x1c160c.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::TopicConfiguration>>::deallocate` | 通过过程链接表转发对 std::allocator\_traits::deallocate 的调用。 | 已注释 | — |
 | [0x1c1618](0x1c1618.c) | `std::vector<Aws::S3::Model::ChecksumAlgorithm,std::allocator<Aws::S3::Model::ChecksumAlgorithm>>::_M_check_len` | 通过过程链接表转发对 std::vector::\_M\_check\_len 的调用。 | 已注释 | — |
@@ -6308,11 +6308,11 @@
 | [0x1c1870](0x1c1870.c) | `Aws::S3::Model::VersioningConfiguration::VersioningConfiguration` | 通过过程链接表转发对 Aws::S3::Model::VersioningConfiguration::VersioningConfiguration 的调用。 | 已注释 | — |
 | [0x1c187c](0x1c187c.c) | `smithy::components::tracing::TracingUtils::MakeCallWithTiming<Aws::Utils::Outcome<Aws::S3::Model::PutObjectAclResult,Aws::S3::S3Error>>` | 通过过程链接表转发对 smithy::components::tracing::TracingUtils::MakeCallWithTiming 的调用。 | 已注释 | — |
 | [0x1c1888](0x1c1888.c) | `std::unique_ptr<std::thread,Aws::Deleter<std::thread>>::unique_ptr<Aws::Deleter<std::thread>,void>` | 通过过程链接表转发对 std::unique\_ptr::unique\_ptr 的调用。 | 已注释 | — |
-| [0x1c1894](0x1c1894.c) | `Aws::S3::Model::ObjectLockRetentionModeMapper::GetNameForObjectLockRetentionMode[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c1894](0x1c1894.c) | `Aws::S3::Model::ObjectLockRetentionModeMapper::GetNameForObjectLockRetentionMode[abi:cxx11]` | 经 GOT 槽 0x34c1e4 转发到 Aws::S3::Model::ObjectLockRetentionModeMapper::GetNameForObjectLockRetentionMode，本件的实现位于 0x205db0，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c18a0](0x1c18a0.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::end` | 通过过程链接表转发对 std::vector::end 的调用。 | 已注释 | — |
 | [0x1c18ac](0x1c18ac.c) | `std::__shared_ptr::operator.cast.to.bool` | 通过过程链接表转发对 std::\_\_shared\_ptr::operator.cast.to.bool 的调用。 | 已注释 | — |
 | [0x1c18b8](0x1c18b8.c) | `std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::emplace<char_const(&)[61],std::__cxx11::string>` | 通过过程链接表转发对 std::map::emplace 的调用。 | 已注释 | — |
-| [0x1c18c4](0x1c18c4.c) | `std::call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*&&,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*&&,bool*&&)::{lambda()#1}::operator()` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c18c4](0x1c18c4.c) | `std::call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>(std::once_flag&,void(std::__future_base::_State_baseV2::*&&)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*&&,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*&&,bool*&&)::{lambda()#1}::operator()` | 经 GOT 槽 0x34c1f4 转发到 一次性初始化所使用的回调，本件的实现位于 0x2bb97c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c18d0](0x1c18d0.c) | `Aws::S3::Model::PutObjectTaggingRequest::ChecksumAlgorithmHasBeenSet` | 通过过程链接表转发对 Aws::S3::Model::PutObjectTaggingRequest::ChecksumAlgorithmHasBeenSet 的调用。 | 已注释 | — |
 | [0x1c18dc](0x1c18dc.c) | `std::shared_ptr<std::packaged_task<Aws::Utils::Outcome<Aws::S3::Model::GetObjectResult,Aws::S3::S3Error>()>>::shared_ptr` | 通过过程链接表转发对 std::shared\_ptr::shared\_ptr 的调用。 | 已注释 | — |
 | [0x1c18e8](0x1c18e8.c) | `std::allocator<std::packaged_task<Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>()>>::~allocator` | 通过过程链接表转发对 std::allocator::\~allocator 的调用。 | 已注释 | — |
@@ -6452,7 +6452,7 @@
 | [0x1c1f30](0x1c1f30.c) | `std::allocator_traits<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>,std::allocator<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>>,(__gnu_cxx::_Lock_policy)2>>>::allocate` | 通过过程链接表转发对 std::allocator\_traits::allocate 的调用。 | 已注释 | — |
 | [0x1c1f3c](0x1c1f3c.c) | `Aws::Utils::Outcome<Aws::S3::Model::CreateSessionResult,Aws::S3::S3Error>::Outcome` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
 | [0x1c1f48](0x1c1f48.c) | `std::__addressof<Aws::S3::Model::Part>` | 通过过程链接表转发对 std::\_\_addressof 的调用。 | 已注释 | — |
-| [0x1c1f54](0x1c1f54.c) | `Aws::S3::Model::DeleteBucketIntelligentTieringConfigurationRequest::~DeleteBucketIntelligentTieringConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c1f54](0x1c1f54.c) | `Aws::S3::Model::DeleteBucketIntelligentTieringConfigurationRequest::~DeleteBucketIntelligentTieringConfigurationRequest` | 经 GOT 槽 0x34c424 转发到 \~DeleteBucketIntelligentTieringConfigurationRequest，本件的实现位于 0x30bce8，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c1f60](0x1c1f60.c) | `std::_Vector_base<Aws::S3::Model::MetricsConfiguration,std::allocator<Aws::S3::Model::MetricsConfiguration>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
 | [0x1c1f6c](0x1c1f6c.c) | `Aws::Utils::Outcome<Aws::S3::Model::AbortMultipartUploadResult,Aws::S3::S3Error>::Outcome<Aws::Client::AWSError<Aws::S3::S3Errors>,0>` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
 | [0x1c1f78](0x1c1f78.c) | `std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::begin` | 通过过程链接表转发对 std::map::begin 的调用。 | 已注释 | — |
@@ -6538,7 +6538,7 @@
 | [0x1c2338](0x1c2338.c) | `std::vector<Aws::S3::Model::TargetGrant,std::allocator<Aws::S3::Model::TargetGrant>>::_S_use_relocate` | 通过过程链接表转发对 std::vector::\_S\_use\_relocate 的调用。 | 已注释 | — |
 | [0x1c2344](0x1c2344.c) | `std::move<Aws::Client::AWSError<Aws::Client::CoreErrors>&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1c2350](0x1c2350.c) | `std::_Function_base::_Base_manager<Aws::S3::S3ClientConfiguration::identityProviderSupplier::{lambda(Aws::S3::S3Client_const&)#1}>::_M_not_empty_function<Aws::S3::S3Client_const&>` | 通过过程链接表转发对 std::\_Function\_base::\_Base\_manager::\_M\_not\_empty\_function 的调用。 | 已注释 | — |
-| [0x1c235c](0x1c235c.c) | `Aws::S3::Model::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c235c](0x1c235c.c) | `Aws::S3::Model::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult` | 经 GOT 槽 0x34c57c 转发到 Aws::S3::Model::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult，本件的实现位于 0x1f9a7c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c2368](0x1c2368.c) | `std::__get_helper<0u,smithy::components::tracing::MeterProvider*,Aws::Deleter<smithy::components::tracing::MeterProvider>>` | 通过过程链接表转发对 std::\_\_get\_helper 的调用。 | 已注释 | — |
 | [0x1c2374](0x1c2374.c) | `std::_Vector_base<Aws::S3::Model::LambdaFunctionConfiguration,std::allocator<Aws::S3::Model::LambdaFunctionConfiguration>>::_M_get_Tp_allocator` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_get\_Tp\_allocator 的调用。 | 已注释 | — |
 | [0x1c2380](0x1c2380.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::ObjectIdentifier>>::deallocate` | 通过过程链接表转发对 std::allocator\_traits::deallocate 的调用。 | 已注释 | — |
@@ -6563,7 +6563,7 @@
 | [0x1c2464](0x1c2464.c) | `Aws::Utils::Outcome<Aws::S3::Model::ListBucketMetricsConfigurationsResult,Aws::S3::S3Error>::~Outcome` | 通过过程链接表转发对 Aws::Utils::Outcome::\~Outcome 的调用。 | 已注释 | — |
 | [0x1c2470](0x1c2470.c) | `__gnu_cxx::new_allocator<Aws::Auth::SimpleAWSCredentialsProvider>::destroy<Aws::Auth::SimpleAWSCredentialsProvider>` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::destroy 的调用。 | 已注释 | — |
 | [0x1c247c](0x1c247c.c) | `std::operator==` | 通过过程链接表转发对 std::operator== 的调用。 | 已注释 | — |
-| [0x1c2488](0x1c2488.c) | `Aws::S3::Model::InventoryIncludedObjectVersionsMapper::GetInventoryIncludedObjectVersionsForName` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c2488](0x1c2488.c) | `Aws::S3::Model::InventoryIncludedObjectVersionsMapper::GetInventoryIncludedObjectVersionsForName` | 经 GOT 槽 0x34c5e0 转发到 Aws::S3::Model::InventoryIncludedObjectVersionsMapper::GetInventoryIncludedObjectVersionsForName，本件的实现位于 0x1f533c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c2494](0x1c2494.c) | `std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,std::shared_ptr<std::mutex>>>::_Rb_tree_iterator` | 通过过程链接表转发对 std::\_Rb\_tree\_iterator::\_Rb\_tree\_iterator 的调用。 | 已注释 | — |
 | [0x1c24a0](0x1c24a0.c) | `std::vector<Aws::S3::Model::Error,std::allocator<Aws::S3::Model::Error>>::vector` | 通过过程链接表转发对 std::vector::vector 的调用。 | 已注释 | — |
 | [0x1c24ac](0x1c24ac.c) | `std::_Vector_base<Aws::S3::Model::LifecycleRule,std::allocator<Aws::S3::Model::LifecycleRule>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
@@ -6715,7 +6715,7 @@
 | [0x1c2b84](0x1c2b84.c) | `std::vector<Aws::S3::Model::Event,std::allocator<Aws::S3::Model::Event>>::_S_use_relocate` | 通过过程链接表转发对 std::vector::\_S\_use\_relocate 的调用。 | 已注释 | — |
 | [0x1c2b90](0x1c2b90.c) | `Aws::S3::Model::CreateSessionResult::GetCredentials` | 通过过程链接表转发对 Aws::S3::Model::CreateSessionResult::GetCredentials 的调用。 | 已注释 | — |
 | [0x1c2b9c](0x1c2b9c.c) | `std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
-| [0x1c2ba8](0x1c2ba8.c) | `Aws::S3::Model::ListBucketIntelligentTieringConfigurationsResult::~ListBucketIntelligentTieringConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c2ba8](0x1c2ba8.c) | `Aws::S3::Model::ListBucketIntelligentTieringConfigurationsResult::~ListBucketIntelligentTieringConfigurationsResult` | 经 GOT 槽 0x34c840 转发到 \~ListBucketIntelligentTieringConfigurationsResult，本件的实现位于 0x2b9646，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c2bb4](0x1c2bb4.c) | `std::distance<Aws::Endpoint::EndpointParameter_const*>` | 通过过程链接表转发对 std::distance 的调用。 | 已注释 | — |
 | [0x1c2bc0](0x1c2bc0.c) | `std::_Vector_base<Aws::S3::Model::Rule,std::allocator<Aws::S3::Model::Rule>>::_M_get_Tp_allocator` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_get\_Tp\_allocator 的调用。 | 已注释 | — |
 | [0x1c2bcc](0x1c2bcc.c) | `std::move_iterator<Aws::S3::Model::NoncurrentVersionTransition*>::base` | 通过过程链接表转发对 std::move\_iterator::base 的调用。 | 已注释 | — |
@@ -6761,7 +6761,7 @@
 | [0x1c2dac](0x1c2dac.c) | `__gnu_cxx::__aligned_buffer<Aws::Client::S3ErrorMarshaller>::_M_addr` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_aligned\_buffer::\_M\_addr 的调用。 | 已注释 | — |
 | [0x1c2db8](0x1c2db8.c) | `std::vector<Aws::S3::Model::AnalyticsConfiguration,std::allocator<Aws::S3::Model::AnalyticsConfiguration>>::end` | 通过过程链接表转发对 std::vector::end 的调用。 | 已注释 | — |
 | [0x1c2dc4](0x1c2dc4.c) | `std::__get_helper<0u,smithy::components::tracing::TracerProvider*,Aws::Deleter<smithy::components::tracing::TracerProvider>>` | 通过过程链接表转发对 std::\_\_get\_helper 的调用。 | 已注释 | — |
-| [0x1c2dd0](0x1c2dd0.c) | `Aws::S3::Model::ListBucketMetricsConfigurationsResult::ListBucketMetricsConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c2dd0](0x1c2dd0.c) | `Aws::S3::Model::ListBucketMetricsConfigurationsResult::ListBucketMetricsConfigurationsResult` | 经 GOT 槽 0x34c8f8 转发到 Aws::S3::Model::ListBucketMetricsConfigurationsResult::ListBucketMetricsConfigurationsResult，本件的实现位于 0x1fa1f8，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c2ddc](0x1c2ddc.c) | `std::pair<std::__cxx11::string_const,std::__cxx11::string>::pair<char_const(&)[65],std::__cxx11::string,true>` | 通过过程链接表转发对 std::pair::pair 的调用。 | 已注释 | — |
 | [0x1c2de8](0x1c2de8.c) | `__gnu_cxx::new_allocator<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>>::destroy<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>>` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::destroy 的调用。 | 已注释 | — |
 | [0x1c2df4](0x1c2df4.c) | `__gnu_cxx::new_allocator<std::mutex>::~new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::\~new\_allocator 的调用。 | 已注释 | — |
@@ -6825,7 +6825,7 @@
 | [0x1c30ac](0x1c30ac.c) | `std::allocator_traits<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Auth::SimpleAWSCredentialsProvider,std::allocator<Aws::Auth::SimpleAWSCredentialsProvider>,(__gnu_cxx::_Lock_policy)2>>>::deallocate` | 通过过程链接表转发对 std::allocator\_traits::deallocate 的调用。 | 已注释 | — |
 | [0x1c30b8](0x1c30b8.c) | `std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>::allocator` | 通过过程链接表转发对 std::allocator::allocator 的调用。 | 已注释 | — |
 | [0x1c30c4](0x1c30c4.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::DeletedObject>::new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::new\_allocator 的调用。 | 已注释 | — |
-| [0x1c30d0](0x1c30d0.c) | `Aws::S3::Model::GetBucketInventoryConfigurationRequest::~GetBucketInventoryConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c30d0](0x1c30d0.c) | `Aws::S3::Model::GetBucketInventoryConfigurationRequest::~GetBucketInventoryConfigurationRequest` | 经 GOT 槽 0x34c9f8 转发到 Aws::S3::Model::GetBucketInventoryConfigurationRequest::\~GetBucketInventoryConfigurationRequest，本件的实现位于 0x30b3b0，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c30dc](0x1c30dc.c) | `Aws::S3::Model::CreateBucketResult::~CreateBucketResult` | 通过过程链接表转发对 Aws::S3::Model::CreateBucketResult::\~CreateBucketResult 的调用。 | 已注释 | — |
 | [0x1c30e8](0x1c30e8.c) | `std::__shared_ptr<Aws::Auth::DefaultAWSCredentialsProviderChain,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<Aws::Auth::DefaultAWSCredentialsProviderChain>>` | 通过过程链接表转发对 std::\_\_shared\_ptr::\_\_shared\_ptr 的调用。 | 已注释 | — |
 | [0x1c30f4](0x1c30f4.c) | `Aws::Utils::Outcome<Aws::S3::Model::PutObjectLegalHoldResult,Aws::S3::S3Error>::Outcome<Aws::AmazonWebServiceResult<Aws::Utils::Xml::XmlDocument>,Aws::Client::AWSError<Aws::Client::CoreErrors>,0>` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
@@ -6976,7 +6976,7 @@
 | [0x1c37c0](0x1c37c0.c) | `std::allocator<Aws::Auth::S3ExpressSignerProvider>::~allocator` | 通过过程链接表转发对 std::allocator::\~allocator 的调用。 | 已注释 | — |
 | [0x1c37cc](0x1c37cc.c) | `Aws::S3::Model::PutBucketReplicationRequest::~PutBucketReplicationRequest` | 通过过程链接表转发对 Aws::S3::Model::PutBucketReplicationRequest::\~PutBucketReplicationRequest 的调用。 | 已注释 | — |
 | [0x1c37d8](0x1c37d8.c) | `__gnu_cxx::operator!=` | 通过过程链接表转发对 \_\_gnu\_cxx::operator!= 的调用。 | 已注释 | — |
-| [0x1c37e4](0x1c37e4.c) | `Aws::S3::Model::GetBucketAccelerateConfigurationResult::GetBucketAccelerateConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c37e4](0x1c37e4.c) | `Aws::S3::Model::GetBucketAccelerateConfigurationResult::GetBucketAccelerateConfigurationResult` | 经 GOT 槽 0x34cc54 转发到 Aws::S3::Model::GetBucketAccelerateConfigurationResult::GetBucketAccelerateConfigurationResult，本件的实现位于 0x1e1d50，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c37f0](0x1c37f0.c) | `std::_Vector_base<Aws::S3::Model::Grant,std::allocator<Aws::S3::Model::Grant>>::_Vector_base` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_base 的调用。 | 已注释 | — |
 | [0x1c37fc](0x1c37fc.c) | `std::_Vector_base<Aws::S3::Model::FilterRule,std::allocator<Aws::S3::Model::FilterRule>>::_M_deallocate` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_deallocate 的调用。 | 已注释 | — |
 | [0x1c3808](0x1c3808.c) | `std::vector<Aws::S3::Model::ChecksumAlgorithm,std::allocator<Aws::S3::Model::ChecksumAlgorithm>>::push_back` | 通过过程链接表转发对 std::vector::push\_back 的调用。 | 已注释 | — |
@@ -7008,7 +7008,7 @@
 | [0x1c3940](0x1c3940.c) | `std::move<Aws::S3::Model::GetBucketEncryptionResult&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x1c394c](0x1c394c.c) | `std::move_iterator<Aws::S3::Model::ObjectVersion*>::move_iterator` | 通过过程链接表转发对 std::move\_iterator::move\_iterator 的调用。 | 已注释 | — |
 | [0x1c3958](0x1c3958.c) | `std::vector<Aws::S3::Model::CompletedPart,std::allocator<Aws::S3::Model::CompletedPart>>::end` | 通过过程链接表转发对 std::vector::end 的调用。 | 已注释 | — |
-| [0x1c3964](0x1c3964.c) | `Aws::S3::Model::ListBucketIntelligentTieringConfigurationsResult::ListBucketIntelligentTieringConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c3964](0x1c3964.c) | `Aws::S3::Model::ListBucketIntelligentTieringConfigurationsResult::ListBucketIntelligentTieringConfigurationsResult` | 经 GOT 槽 0x34ccd4 转发到 ListBucketIntelligentTieringConfigurationsResult，本件的实现位于 0x2cd0a6，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c3970](0x1c3970.c) | `std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>>::construct<std::pair<std::__cxx11::string_const,std::__cxx11::string>,char_const(&)[31],std::__cxx11::string>` | 通过过程链接表转发对 std::allocator\_traits::construct 的调用。 | 已注释 | — |
 | [0x1c397c](0x1c397c.c) | `std::vector<Aws::S3::Model::TargetGrant,std::allocator<Aws::S3::Model::TargetGrant>>::_S_max_size` | 通过过程链接表转发对 std::vector::\_S\_max\_size 的调用。 | 已注释 | — |
 | [0x1c3988](0x1c3988.c) | `std::__shared_ptr_access<Aws::Auth::AWSAuthSignerProvider,(__gnu_cxx::_Lock_policy)2,false,false>::_M_get` | 通过过程链接表转发对 std::\_\_shared\_ptr\_access::\_M\_get 的调用。 | 已注释 | — |
@@ -7114,7 +7114,7 @@
 | [0x1c3dfc](0x1c3dfc.c) | `Aws::S3::Model::GetBucketLocationRequest::GetBucket[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::GetBucketLocationRequest::GetBucket\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x1c3e08](0x1c3e08.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_emplace_unique<char_const(&)[23],std::__cxx11::string>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_emplace\_unique 的调用。 | 已注释 | — |
 | [0x1c3e14](0x1c3e14.c) | `std::_Vector_base<Aws::S3::Model::Error,std::allocator<Aws::S3::Model::Error>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
-| [0x1c3e20](0x1c3e20.c) | `Aws::S3::Model::GetBucketLifecycleConfigurationRequest::~GetBucketLifecycleConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c3e20](0x1c3e20.c) | `Aws::S3::Model::GetBucketLifecycleConfigurationRequest::~GetBucketLifecycleConfigurationRequest` | 经 GOT 槽 0x34ce68 转发到 Aws::S3::Model::GetBucketLifecycleConfigurationRequest::\~GetBucketLifecycleConfigurationRequest，本件的实现位于 0x30b340，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c3e2c](0x1c3e2c.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::construct<std::pair<std::__cxx11::string_const,std::__cxx11::string>,char_const(&)[17],std::__cxx11::string>` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::construct 的调用。 | 已注释 | — |
 | [0x1c3e38](0x1c3e38.c) | `std::_Destroy<Aws::S3::Model::Object>` | 通过过程链接表转发对 std::\_Destroy 的调用。 | 已注释 | — |
 | [0x1c3e44](0x1c3e44.c) | `std::_Vector_base<Aws::S3::Model::AnalyticsConfiguration,std::allocator<Aws::S3::Model::AnalyticsConfiguration>>::_M_get_Tp_allocator` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_get\_Tp\_allocator 的调用。 | 已注释 | — |
@@ -7185,7 +7185,7 @@
 | [0x1c4150](0x1c4150.c) | `std::shared_ptr<Aws::Auth::S3ExpressSignerProvider>::shared_ptr<std::allocator<Aws::Auth::S3ExpressSignerProvider>,std::shared_ptr<Aws::Auth::SimpleAWSCredentialsProvider>,std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>,char_const(&)[3],std::__cxx11::string,Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy_const&,bool>` | 通过过程链接表转发对 std::shared\_ptr::shared\_ptr 的调用。 | 已注释 | — |
 | [0x1c415c](0x1c415c.c) | `__gnu_cxx::__normal_iterator<Aws::S3::Model::TopicConfiguration_const*,std::vector<Aws::S3::Model::TopicConfiguration,std::allocator<Aws::S3::Model::TopicConfiguration>>>::operator*` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::operator\* 的调用。 | 已注释 | — |
 | [0x1c4168](0x1c4168.c) | `std::_Destroy_aux<true>::__destroy<Aws::S3::Model::NoncurrentVersionTransition*>` | 通过过程链接表转发对 std::\_Destroy\_aux::\_\_destroy 的调用。 | 已注释 | — |
-| [0x1c4174](0x1c4174.c) | `Aws::S3::Model::DeleteBucketMetricsConfigurationRequest::~DeleteBucketMetricsConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c4174](0x1c4174.c) | `Aws::S3::Model::DeleteBucketMetricsConfigurationRequest::~DeleteBucketMetricsConfigurationRequest` | 经 GOT 槽 0x34cf84 转发到 Aws::S3::Model::DeleteBucketMetricsConfigurationRequest::\~DeleteBucketMetricsConfigurationRequest，本件的实现位于 0x30bb80，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c4180](0x1c4180.c) | `Aws::S3::Model::GetBucketWebsiteResult::GetBucketWebsiteResult` | 通过过程链接表转发对 Aws::S3::Model::GetBucketWebsiteResult::GetBucketWebsiteResult 的调用。 | 已注释 | — |
 | [0x1c418c](0x1c418c.c) | `std::_Destroy<Aws::S3::Model::MetricsConfiguration>` | 通过过程链接表转发对 std::\_Destroy 的调用。 | 已注释 | — |
 | [0x1c4198](0x1c4198.c) | `std::_Vector_base<Aws::S3::Model::LambdaFunctionConfiguration,std::allocator<Aws::S3::Model::LambdaFunctionConfiguration>>::_Vector_impl::_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\_Vector\_impl 的调用。 | 已注释 | — |
@@ -7216,7 +7216,7 @@
 | [0x1c42c4](0x1c42c4.c) | `std::unique_ptr<std::thread,Aws::Deleter<std::thread>>::~unique_ptr` | 通过过程链接表转发对 std::unique\_ptr::\~unique\_ptr 的调用。 | 已注释 | — |
 | [0x1c42d0](0x1c42d0.c) | `Aws::S3::Model::ListBucketIntelligentTieringConfigurationsRequest::GetBucket[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::ListBucketIntelligentTieringConfigurationsRequest::GetBucket\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x1c42dc](0x1c42dc.c) | `std::move<Aws::S3::Model::GetBucketAnalyticsConfigurationResult&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
-| [0x1c42e8](0x1c42e8.c) | `Aws::S3::Model::GetBucketAnalyticsConfigurationResult::GetBucketAnalyticsConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c42e8](0x1c42e8.c) | `Aws::S3::Model::GetBucketAnalyticsConfigurationResult::GetBucketAnalyticsConfigurationResult` | 经 GOT 槽 0x34d000 转发到 Aws::S3::Model::GetBucketAnalyticsConfigurationResult::GetBucketAnalyticsConfigurationResult，本件的实现位于 0x1e2978，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c42f4](0x1c42f4.c) | `<EXTERNAL>::Aws::Utils::Xml::XmlNode::GetName[abi:cxx11]` | 通过过程链接表转发对 Aws::Utils::Xml::XmlNode::GetName\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x1c4300](0x1c4300.c) | `std::vector<Aws::S3::Model::FilterRule,std::allocator<Aws::S3::Model::FilterRule>>::size` | 通过过程链接表转发对 std::vector::size 的调用。 | 已注释 | — |
 | [0x1c430c](0x1c430c.c) | `std::forward<Aws::S3::Model::SelectObjectContentInitialResponse_const&>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
@@ -7287,7 +7287,7 @@
 | [0x1c4618](0x1c4618.c) | `<EXTERNAL>::std::__cxx11::string::string` | 通过过程链接表转发对 std::\_\_cxx11::string::string 的调用。 | 已注释 | — |
 | [0x1c4624](0x1c4624.c) | `std::_Rb_tree_node<std::pair<std::__cxx11::string_const,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>>::_M_valptr` | 通过过程链接表转发对 std::\_Rb\_tree\_node::\_M\_valptr 的调用。 | 已注释 | — |
 | [0x1c4630](0x1c4630.c) | `std::function<Aws::Utils::Outcome<Aws::S3::Model::PutObjectTaggingResult,Aws::S3::S3Error>()>::~function` | 通过过程链接表转发对 std::function::\~function 的调用。 | 已注释 | — |
-| [0x1c463c](0x1c463c.c) | `Aws::S3::Model::StorageClassAnalysisSchemaVersionMapper::GetStorageClassAnalysisSchemaVersionForName` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c463c](0x1c463c.c) | `Aws::S3::Model::StorageClassAnalysisSchemaVersionMapper::GetStorageClassAnalysisSchemaVersionForName` | 经 GOT 槽 0x34d11c 转发到 Aws::S3::Model::StorageClassAnalysisSchemaVersionMapper::GetStorageClassAnalysisSchemaVersionForName，本件的实现位于 0x221980，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c4648](0x1c4648.c) | `std::__future_base::_State_baseV2::_Make_ready::~_Make_ready` | 通过过程链接表转发对 std::\_\_future\_base::\_State\_baseV2::\_Make\_ready::\~\_Make\_ready 的调用。 | 已注释 | — |
 | [0x1c4654](0x1c4654.c) | `std::vector<Aws::S3::Model::Grant,std::allocator<Aws::S3::Model::Grant>>::push_back` | 通过过程链接表转发对 std::vector::push\_back 的调用。 | 已注释 | — |
 | [0x1c4660](0x1c4660.c) | `std::allocator_traits<std::allocator<Aws::S3::Model::ChecksumAlgorithm>>::deallocate` | 通过过程链接表转发对 std::allocator\_traits::deallocate 的调用。 | 已注释 | — |
@@ -7497,7 +7497,7 @@
 | [0x1c4ff0](0x1c4ff0.c) | `__gnu_cxx::new_allocator<Aws::Auth::S3ExpressSignerProvider>::construct<Aws::Auth::S3ExpressSignerProvider,std::shared_ptr<Aws::Auth::DefaultAWSCredentialsProviderChain>,std::shared_ptr<Aws::S3::DefaultS3ExpressIdentityProvider>,char_const(&)[3],std::__cxx11::string,Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy&,bool>` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::construct 的调用。 | 已注释 | — |
 | [0x1c4ffc](0x1c4ffc.c) | `Aws::S3::Model::PutPublicAccessBlockRequest::~PutPublicAccessBlockRequest` | 通过过程链接表转发对 Aws::S3::Model::PutPublicAccessBlockRequest::\~PutPublicAccessBlockRequest 的调用。 | 已注释 | — |
 | [0x1c5008](0x1c5008.c) | `std::__copy_move_a<true,Aws::S3::Model::Event*,Aws::S3::Model::Event*>` | 通过过程链接表转发对 std::\_\_copy\_move\_a 的调用。 | 已注释 | — |
-| [0x1c5014](0x1c5014.c) | `(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*&&std::forward<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*&&)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>)>(std::remove_reference<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*&&)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>)>::type&))` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c5014](0x1c5014.c) | `(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*&&std::forward<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*&&)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>)>(std::remove_reference<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*&&)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>)>::type&))` | 经 GOT 槽 0x34d464 转发到 动态符号表指定的目标，本件的实现位于 0x30e15a，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c5020](0x1c5020.c) | `std::_Destroy<Aws::S3::Model::CommonPrefix*>` | 通过过程链接表转发对 std::\_Destroy 的调用。 | 已注释 | — |
 | [0x1c502c](0x1c502c.c) | `std::__shared_ptr<Aws::Client::RetryStrategy,(__gnu_cxx::_Lock_policy)2>::swap` | 通过过程链接表转发对 std::\_\_shared\_ptr::swap 的调用。 | 已注释 | — |
 | [0x1c5038](0x1c5038.c) | `Aws::S3::Model::DeleteBucketReplicationRequest::~DeleteBucketReplicationRequest` | 通过过程链接表转发对 Aws::S3::Model::DeleteBucketReplicationRequest::\~DeleteBucketReplicationRequest 的调用。 | 已注释 | — |
@@ -7516,7 +7516,7 @@
 | [0x1c50d4](0x1c50d4.c) | `Aws::S3::Model::ScanRange::AddToNode` | 通过过程链接表转发对 Aws::S3::Model::ScanRange::AddToNode 的调用。 | 已注释 | — |
 | [0x1c50e0](0x1c50e0.c) | `__gnu_cxx::__normal_iterator<Aws::S3::Model::CORSRule_const*,std::vector<Aws::S3::Model::CORSRule,std::allocator<Aws::S3::Model::CORSRule>>>::operator*` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::operator\* 的调用。 | 已注释 | — |
 | [0x1c50ec](0x1c50ec.c) | `std::_Vector_base<Aws::S3::Model::RoutingRule,std::allocator<Aws::S3::Model::RoutingRule>>::~_Vector_base` | 通过过程链接表转发对 std::\_Vector\_base::\~\_Vector\_base 的调用。 | 已注释 | — |
-| [0x1c50f8](0x1c50f8.c) | `Aws::S3::Model::OptionalObjectAttributesMapper::GetNameForOptionalObjectAttributes[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c50f8](0x1c50f8.c) | `Aws::S3::Model::OptionalObjectAttributesMapper::GetNameForOptionalObjectAttributes[abi:cxx11]` | 经 GOT 槽 0x34d4b0 转发到 Aws::S3::Model::OptionalObjectAttributesMapper::GetNameForOptionalObjectAttributes，本件的实现位于 0x207b1c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c5104](0x1c5104.c) | `std::pair<std::__cxx11::string_const,std::__cxx11::string>::pair<char_const(&)[13],std::__cxx11::string,true>` | 通过过程链接表转发对 std::pair::pair 的调用。 | 已注释 | — |
 | [0x1c5110](0x1c5110.c) | `__gnu_cxx::new_allocator<Aws::Endpoint::EndpointParameter>::~new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::\~new\_allocator 的调用。 | 已注释 | — |
 | [0x1c511c](0x1c511c.c) | `std::__addressof<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>,std::allocator<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>>,(__gnu_cxx::_Lock_policy)2>>>` | 通过过程链接表转发对 std::\_\_addressof 的调用。 | 已注释 | — |
@@ -7678,7 +7678,7 @@
 | [0x1c586c](0x1c586c.c) | `Aws::S3::Model::MetricsConfiguration::MetricsConfiguration` | 通过过程链接表转发对 Aws::S3::Model::MetricsConfiguration::MetricsConfiguration 的调用。 | 已注释 | — |
 | [0x1c5878](0x1c5878.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::Tiering>::allocate` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::allocate 的调用。 | 已注释 | — |
 | [0x1c5884](0x1c5884.c) | `Aws::Utils::Outcome<Aws::S3::Model::GetObjectAttributesResult,Aws::S3::S3Error>::Outcome<Aws::Client::AWSError<Aws::Client::CoreErrors>,0>` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
-| [0x1c5890](0x1c5890.c) | `Aws::S3::Model::BucketLocationConstraintMapper::GetNameForBucketLocationConstraint[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c5890](0x1c5890.c) | `Aws::S3::Model::BucketLocationConstraintMapper::GetNameForBucketLocationConstraint[abi:cxx11]` | 经 GOT 槽 0x34d738 转发到 Aws::S3::Model::BucketLocationConstraintMapper::GetNameForBucketLocationConstraint，本件的实现位于 0x1cd93c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c589c](0x1c589c.c) | `Aws::S3::Model::PutBucketLifecycleConfigurationRequest::BucketHasBeenSet` | 通过过程链接表转发对 Aws::S3::Model::PutBucketLifecycleConfigurationRequest::BucketHasBeenSet 的调用。 | 已注释 | — |
 | [0x1c58a8](0x1c58a8.c) | `Aws::S3::Model::Tagging::operator=` | 通过过程链接表转发对 Aws::S3::Model::Tagging::operator= 的调用。 | 已注释 | — |
 | [0x1c58b4](0x1c58b4.c) | `smithy::components::tracing::TracingUtils::MakeCallWithTiming<Aws::Utils::Outcome<Aws::S3::Model::GetBucketPolicyResult,Aws::S3::S3Error>>` | 通过过程链接表转发对 smithy::components::tracing::TracingUtils::MakeCallWithTiming 的调用。 | 已注释 | — |
@@ -7692,7 +7692,7 @@
 | [0x1c5914](0x1c5914.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::InventoryOptionalField>::~new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::\~new\_allocator 的调用。 | 已注释 | — |
 | [0x1c5920](0x1c5920.c) | `std::move_iterator<Aws::S3::Model::ServerSideEncryptionRule*>::base` | 通过过程链接表转发对 std::move\_iterator::base 的调用。 | 已注释 | — |
 | [0x1c592c](0x1c592c.c) | `<EXTERNAL>::Aws::Utils::DateTime::Millis` | 通过过程链接表转发对 Aws::Utils::DateTime::Millis 的调用。 | 已注释 | — |
-| [0x1c5938](0x1c5938.c) | `Aws::S3::Model::GetBucketMetricsConfigurationRequest::~GetBucketMetricsConfigurationRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c5938](0x1c5938.c) | `Aws::S3::Model::GetBucketMetricsConfigurationRequest::~GetBucketMetricsConfigurationRequest` | 经 GOT 槽 0x34d770 转发到 Aws::S3::Model::GetBucketMetricsConfigurationRequest::\~GetBucketMetricsConfigurationRequest，本件的实现位于 0x30b1e4，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c5944](0x1c5944.c) | `std::vector<Aws::S3::Model::InventoryConfiguration,std::allocator<Aws::S3::Model::InventoryConfiguration>>::_S_use_relocate` | 通过过程链接表转发对 std::vector::\_S\_use\_relocate 的调用。 | 已注释 | — |
 | [0x1c5950](0x1c5950.c) | `std::operator==` | 通过过程链接表转发对 std::operator== 的调用。 | 已注释 | — |
 | [0x1c595c](0x1c595c.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::begin` | 通过过程链接表转发对 std::\_Rb\_tree::begin 的调用。 | 已注释 | — |
@@ -7708,7 +7708,7 @@
 | [0x1c59d4](0x1c59d4.c) | `std::tuple<std::__future_base::_State_baseV2::_Make_ready*,std::default_delete<std::__future_base::_State_baseV2::_Make_ready>>::tuple<std::__future_base::_State_baseV2::_Make_ready*,std::default_delete<std::__future_base::_State_baseV2::_Make_ready>,true>` | 通过过程链接表转发对 std::tuple::tuple 的调用。 | 已注释 | — |
 | [0x1c59e0](0x1c59e0.c) | `std::move_iterator<Aws::S3::Model::Grant*>::operator*` | 通过过程链接表转发对 std::move\_iterator::operator\* 的调用。 | 已注释 | — |
 | [0x1c59ec](0x1c59ec.c) | `Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value::~Value` | 通过过程链接表转发对 Aws::Utils::Cache::Value::\~Value 的调用。 | 已注释 | — |
-| [0x1c59f8](0x1c59f8.c) | `Aws::S3::Model::ObjectLockLegalHoldStatusMapper::GetNameForObjectLockLegalHoldStatus[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c59f8](0x1c59f8.c) | `Aws::S3::Model::ObjectLockLegalHoldStatusMapper::GetNameForObjectLockLegalHoldStatus[abi:cxx11]` | 经 GOT 槽 0x34d7b0 转发到 Aws::S3::Model::ObjectLockLegalHoldStatusMapper::GetNameForObjectLockLegalHoldStatus，本件的实现位于 0x205838，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c5a04](0x1c5a04.c) | `Aws::Utils::Outcome<Aws::S3::Model::PutObjectAclResult,Aws::S3::S3Error>::Outcome` | 通过过程链接表转发对 Aws::Utils::Outcome::Outcome 的调用。 | 已注释 | — |
 | [0x1c5a10](0x1c5a10.c) | `Aws::S3::Model::PutPublicAccessBlockRequest::GetBucket[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::PutPublicAccessBlockRequest::GetBucket\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x1c5a1c](0x1c5a1c.c) | `std::move<std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>(*&)(std::_Any_data_const&,Aws::S3::S3Client_const&)>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
@@ -7781,7 +7781,7 @@
 | [0x1c5d40](0x1c5d40.c) | `std::vector<Aws::S3::Model::LifecycleRule,std::allocator<Aws::S3::Model::LifecycleRule>>::_S_do_relocate` | 通过过程链接表转发对 std::vector::\_S\_do\_relocate 的调用。 | 已注释 | — |
 | [0x1c5d4c](0x1c5d4c.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::ChecksumAlgorithm>::max_size` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::max\_size 的调用。 | 已注释 | — |
 | [0x1c5d58](0x1c5d58.c) | `std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Auth::DefaultAWSCredentialsProviderChain,std::allocator<Aws::Auth::DefaultAWSCredentialsProviderChain>,(__gnu_cxx::_Lock_policy)2>>>` | 通过过程链接表转发对 std::\_\_allocate\_guarded 的调用。 | 已注释 | — |
-| [0x1c5d64](0x1c5d64.c) | `Aws::S3::Model::InventoryIncludedObjectVersionsMapper::GetNameForInventoryIncludedObjectVersions[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c5d64](0x1c5d64.c) | `Aws::S3::Model::InventoryIncludedObjectVersionsMapper::GetNameForInventoryIncludedObjectVersions[abi:cxx11]` | 经 GOT 槽 0x34d8d4 转发到 Aws::S3::Model::InventoryIncludedObjectVersionsMapper::GetNameForInventoryIncludedObjectVersions，本件的实现位于 0x1f53a0，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c5d70](0x1c5d70.c) | `std::_Rb_tree_node<std::pair<std::__cxx11::string_const,Aws::Utils::Event::EventHeaderValue>>::_M_valptr` | 通过过程链接表转发对 std::\_Rb\_tree\_node::\_M\_valptr 的调用。 | 已注释 | — |
 | [0x1c5d7c](0x1c5d7c.c) | `std::operator==` | 通过过程链接表转发对 std::operator== 的调用。 | 已注释 | — |
 | [0x1c5d88](0x1c5d88.c) | `std::get<1u,void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>),Aws::S3::DefaultAsyncS3ExpressIdentityProvider*,std::chrono::duration<long_long,std::ratio<60ll,1ll>>>` | 通过过程链接表转发对 std::get 的调用。 | 已注释 | — |
@@ -7845,7 +7845,7 @@
 | [0x1c6040](0x1c6040.c) | `Aws::S3::Model::Grantee::AddToNode` | 通过过程链接表转发对 Aws::S3::Model::Grantee::AddToNode 的调用。 | 已注释 | — |
 | [0x1c604c](0x1c604c.c) | `Aws::S3::Model::IntelligentTieringAndOperator::~IntelligentTieringAndOperator` | 通过过程链接表转发对 Aws::S3::Model::IntelligentTieringAndOperator::\~IntelligentTieringAndOperator 的调用。 | 已注释 | — |
 | [0x1c6058](0x1c6058.c) | `std::pair<std::__cxx11::string_const,std::__cxx11::string>::pair<char_const(&)[20],std::__cxx11::string,true>` | 通过过程链接表转发对 std::pair::pair 的调用。 | 已注释 | — |
-| [0x1c6064](0x1c6064.c) | `Aws::S3::Model::SseKmsEncryptedObjectsStatusMapper::GetNameForSseKmsEncryptedObjectsStatus[abi:cxx11]` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c6064](0x1c6064.c) | `Aws::S3::Model::SseKmsEncryptedObjectsStatusMapper::GetNameForSseKmsEncryptedObjectsStatus[abi:cxx11]` | 经 GOT 槽 0x34d9d4 转发到 Aws::S3::Model::SseKmsEncryptedObjectsStatusMapper::GetNameForSseKmsEncryptedObjectsStatus，本件的实现位于 0x220a90，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c6070](0x1c6070.c) | `std::unique_ptr<std::thread,Aws::Deleter<std::thread>>::release` | 通过过程链接表转发对 std::unique\_ptr::release 的调用。 | 已注释 | — |
 | [0x1c607c](0x1c607c.c) | `std::forward<Aws::S3::Model::InventoryConfiguration>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
 | [0x1c6088](0x1c6088.c) | `Aws::S3::Model::GetObjectRequest::GetKey[abi:cxx11]` | 通过过程链接表转发对 Aws::S3::Model::GetObjectRequest::GetKey\[abi:cxx11\] 的调用。 | 已注释 | — |
@@ -8207,7 +8207,7 @@
 | [0x1c70fc](0x1c70fc.c) | `<EXTERNAL>::Aws::Utils::Event::EventStreamErrorsMapper::GetAwsErrorForEventStreamError` | 通过过程链接表转发对 Aws::Utils::Event::EventStreamErrorsMapper::GetAwsErrorForEventStreamError 的调用。 | 已注释 | — |
 | [0x1c7108](0x1c7108.c) | `std::_Vector_base<Aws::S3::Model::ChecksumAlgorithm,std::allocator<Aws::S3::Model::ChecksumAlgorithm>>::_Vector_impl_data::_Vector_impl_data` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl\_data::\_Vector\_impl\_data 的调用。 | 已注释 | — |
 | [0x1c7114](0x1c7114.c) | `std::vector<Aws::S3::Model::Event,std::allocator<Aws::S3::Model::Event>>::vector` | 通过过程链接表转发对 std::vector::vector 的调用。 | 已注释 | — |
-| [0x1c7120](0x1c7120.c) | `Aws::S3::Model::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c7120](0x1c7120.c) | `Aws::S3::Model::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult` | 经 GOT 槽 0x34df68 转发到 Aws::S3::Model::GetBucketInventoryConfigurationResult::GetBucketInventoryConfigurationResult，本件的实现位于 0x1e3d18，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c712c](0x1c712c.c) | `std::function<Aws::Utils::Outcome<Aws::S3::Model::GetBucketTaggingResult,Aws::S3::S3Error>()>::~function` | 通过过程链接表转发对 std::function::\~function 的调用。 | 已注释 | — |
 | [0x1c7138](0x1c7138.c) | `std::__niter_base<Aws::S3::Model::QueueConfiguration*>` | 通过过程链接表转发对 std::\_\_niter\_base 的调用。 | 已注释 | — |
 | [0x1c7144](0x1c7144.c) | `std::_Construct<Aws::S3::Model::Grant,Aws::S3::Model::Grant>` | 通过过程链接表转发对 std::\_Construct 的调用。 | 已注释 | — |
@@ -8238,7 +8238,7 @@
 | [0x1c7270](0x1c7270.c) | `Aws::S3::Model::MetricsFilter::MetricsFilter` | 通过过程链接表转发对 Aws::S3::Model::MetricsFilter::MetricsFilter 的调用。 | 已注释 | — |
 | [0x1c727c](0x1c727c.c) | `__gnu_cxx::new_allocator<Aws::S3::Model::QueueConfiguration>::~new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::\~new\_allocator 的调用。 | 已注释 | — |
 | [0x1c7288](0x1c7288.c) | `std::_Vector_base<Aws::S3::Model::CORSRule,std::allocator<Aws::S3::Model::CORSRule>>::_M_get_Tp_allocator` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_get\_Tp\_allocator 的调用。 | 已注释 | — |
-| [0x1c7294](0x1c7294.c) | `Aws::S3::Model::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c7294](0x1c7294.c) | `Aws::S3::Model::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult` | 经 GOT 槽 0x34dfe4 转发到 Aws::S3::Model::ListBucketInventoryConfigurationsResult::ListBucketInventoryConfigurationsResult，本件的实现位于 0x2cd48a，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c72a0](0x1c72a0.c) | `std::forward<Aws::S3::Model::ChecksumAlgorithm>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
 | [0x1c72ac](0x1c72ac.c) | `std::allocator<unsigned_char>::~allocator` | 通过过程链接表转发对 std::allocator::\~allocator 的调用。 | 已注释 | — |
 | [0x1c72b8](0x1c72b8.c) | `Aws::S3::Model::SessionCredentials::SessionCredentials` | 通过过程链接表转发对 Aws::S3::Model::SessionCredentials::SessionCredentials 的调用。 | 已注释 | — |
@@ -8298,7 +8298,7 @@
 | [0x1c7540](0x1c7540.c) | `Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::operator=` | 通过过程链接表转发对 Aws::S3::Model::GetBucketIntelligentTieringConfigurationResult::operator= 的调用。 | 已注释 | — |
 | [0x1c754c](0x1c754c.c) | `Aws::S3::Model::InventoryOptionalFieldMapper::GetInventoryOptionalFieldForName` | 通过过程链接表转发对 Aws::S3::Model::InventoryOptionalFieldMapper::GetInventoryOptionalFieldForName 的调用。 | 已注释 | — |
 | [0x1c7558](0x1c7558.c) | `Aws::Http::URI::AddPathSegments<char_const*>` | 通过过程链接表转发对 Aws::Http::URI::AddPathSegments 的调用。 | 已注释 | — |
-| [0x1c7564](0x1c7564.c) | `Aws::S3::Model::ListBucketIntelligentTieringConfigurationsRequest::~ListBucketIntelligentTieringConfigurationsRequest` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x1c7564](0x1c7564.c) | `Aws::S3::Model::ListBucketIntelligentTieringConfigurationsRequest::~ListBucketIntelligentTieringConfigurationsRequest` | 经 GOT 槽 0x34e0d4 转发到 \~ListBucketIntelligentTieringConfigurationsRequest，本件的实现位于 0x30a698，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x1c7570](0x1c7570.c) | `std::vector<Aws::S3::Model::Error,std::allocator<Aws::S3::Model::Error>>::_S_relocate` | 通过过程链接表转发对 std::vector::\_S\_relocate 的调用。 | 已注释 | — |
 | [0x1c757c](0x1c757c.c) | `std::_Tuple_impl<0u,std::__future_base::_Result<Aws::Utils::Outcome<Aws::S3::Model::PutObjectResult,Aws::S3::S3Error>>*,std::__future_base::_Result_base::_Deleter>::_M_head` | 通过过程链接表转发对 std::\_Tuple\_impl::\_M\_head 的调用。 | 已注释 | — |
 | [0x1c7588](0x1c7588.c) | `std::__addressof<Aws::S3::Model::Tiering>` | 通过过程链接表转发对 std::\_\_addressof 的调用。 | 已注释 | — |

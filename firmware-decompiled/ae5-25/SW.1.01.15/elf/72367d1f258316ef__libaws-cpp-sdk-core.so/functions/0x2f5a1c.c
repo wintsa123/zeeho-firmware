@@ -1,4 +1,4 @@
-// 功能：功能未能确认；位于过程链接表，负责转发调用。
+// 功能：经 GOT 槽 0x666f6c 转发到 std::_Hashtable::_Hashtable(std::_Hashtableconst&)::{lambda(std::__detail::_Hash_nodeconst*)#1}::operator()，本件的实现位于 0x3f410e，实际绑定由动态链接器决定。
 // 名称：operator()
 // 地址：0x2f5a1c
 // 组件：libaws-cpp-sdk-core.so

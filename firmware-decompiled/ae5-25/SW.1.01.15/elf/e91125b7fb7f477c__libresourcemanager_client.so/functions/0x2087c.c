@@ -1,4 +1,4 @@
-// 功能：功能未能确认；位于过程链接表，负责转发调用。
+// 功能：经 GOT 槽 0x3a1b4 转发到 resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::~ClientChannelDeathRecipient，本件的实现位于 0x24040，实际绑定由动态链接器决定。
 // 名称：~ClientChannelDeathRecipient
 // 地址：0x2087c
 // 组件：libresourcemanager_client.so

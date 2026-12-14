@@ -5,12 +5,13 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 2696,
+    "written": 2695,
     "external": 107,
     "entries": 2803,
-    "functions": 2696,
-    "unconfirmed": 1250,
-    "truncated": 0
+    "functions": 2695,
+    "unconfirmed": 1239,
+    "truncated": 0,
+    "misidentified": 1
   },
   "external_index": "external-symbols.json",
   "external_sha256": "6163520fd950dfe5350fc311917521809b3f0a7df37752746556777fe73fdadf",
@@ -1131,9 +1132,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::internal::ExtensionSet::Extension::SerializeMessageSetItemWithCachedSizes",
       "relative_path": "functions/0x5190c.c",
-      "sha256": "148c633f41ddaace14c8aa6ce9ef6550fb5ba52fb94fc146b7b50dcc9b1c661e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99f273209430352c221111d1c9fb7ef84b20d0941938b27751122b9eef5a48d7",
+      "status": "written",
+      "analysis_evidence": "0x5190c 起的两条 ADD 和 LDR PC 计算出 0xc01d0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x83780，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xc01d0 _ZNK6google8protobuf8internal12ExtensionSet9Extension38SerializeMessageSetItemWithCachedSizesEiPNS0_2io17CodedOutputStreamE"
     },
     {
       "address": "0x51918",
@@ -2542,9 +2544,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::SourceTreeDescriptorDatabase::SingleFileErrorCollector::~SingleFileErrorCollector",
       "relative_path": "functions/0x52088.c",
-      "sha256": "2eea9b1013adc7cef16c47c49395e547610c5f7c053da72cca82a0004cef90ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ebd3e4a9a7a12233c0c2e2e483830fc3c15cda06d916a082fd0d31fde6929798",
+      "status": "written",
+      "analysis_evidence": "0x52088 起的两条 ADD 和 LDR PC 计算出 0xc0434，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x98d44，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xc0434 _ZN6google8protobuf8compiler28SourceTreeDescriptorDatabase24SingleFileErrorCollectorD1Ev"
     },
     {
       "address": "0x52094",
@@ -2613,9 +2616,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::SourceTreeDescriptorDatabase::ValidationErrorCollector::~ValidationErrorCollector",
       "relative_path": "functions/0x520dc.c",
-      "sha256": "e2ddb67bbe1d9655b9b2b84557ba006f73e7eb43869fd737335f9258dd6bac53",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "015b13904f2c3f13a5ed8305d1da9ff22d99508e48029ae22228040e6a4ac705",
+      "status": "written",
+      "analysis_evidence": "0x520dc 起的两条 ADD 和 LDR PC 计算出 0xc0450，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x97ecc，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xc0450 _ZN6google8protobuf8compiler28SourceTreeDescriptorDatabase24ValidationErrorCollectorD1Ev"
     },
     {
       "address": "0x520e8",
@@ -3314,9 +3318,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::internal::ExtensionSet::Extension::SerializeMessageSetItemWithCachedSizesToArray",
       "relative_path": "functions/0x52490.c",
-      "sha256": "2aa92f5e6cb4f25863d677dc544d79f10a497f0008d0b5d485bf86064f568b9d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af0f377ae1022add62177ebb6da851bf3a768b2630b6545bc1f2c2fae01122cc",
+      "status": "written",
+      "analysis_evidence": "0x52490 起的两条 ADD 和 LDR PC 计算出 0xc057c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x83680，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xc057c _ZNK6google8protobuf8internal12ExtensionSet9Extension45SerializeMessageSetItemWithCachedSizesToArrayEiPh"
     },
     {
       "address": "0x524ac",
@@ -4385,9 +4390,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::io::IstreamInputStream::CopyingIstreamInputStream::~CopyingIstreamInputStream",
       "relative_path": "functions/0x52a3c.c",
-      "sha256": "8211398c97784f0e3dfacdfe4f6596886f6fcf26753a04cd1be797a388bf7c2d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a11c7f6393529b437a1bd216735ada6b2c5db2ab5e95a6bb61c85bee22b08b1d",
+      "status": "written",
+      "analysis_evidence": "0x52a3c 起的两条 ADD 和 LDR PC 计算出 0xc0740，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x97608，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xc0740 _ZN6google8protobuf2io18IstreamInputStream25CopyingIstreamInputStreamD1Ev"
     },
     {
       "address": "0x52a48",
@@ -5796,9 +5802,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::io::OstreamOutputStream::CopyingOstreamOutputStream::CopyingOstreamOutputStream",
       "relative_path": "functions/0x53188.c",
-      "sha256": "6e582b48669cb685218446306043b2e2ae442fd73d80a1b761e4eb01b84723fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18bece431041c4b16897752b1eaaccb8170e0d261ebd342ebcdc5ca970478196",
+      "status": "written",
+      "analysis_evidence": "0x53188 起的两条 ADD 和 LDR PC 计算出 0xc0994，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x97c74，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xc0994 _ZN6google8protobuf2io19OstreamOutputStream26CopyingOstreamOutputStreamC1EPSo"
     },
     {
       "address": "0x53194",
@@ -6837,9 +6844,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::io::OstreamOutputStream::CopyingOstreamOutputStream::~CopyingOstreamOutputStream",
       "relative_path": "functions/0x536f8.c",
-      "sha256": "df55abbdb5595332f060cc6898ca437b27a867fc9d1f0ce0de871fe66c38562e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c44326d01f9d5950b4fa308228fa5c4abdd3593529669fdc71b1120c58f171f6",
+      "status": "written",
+      "analysis_evidence": "0x536f8 起的两条 ADD 和 LDR PC 计算出 0xc0b50，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x97740，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xc0b50 _ZN6google8protobuf2io19OstreamOutputStream26CopyingOstreamOutputStreamD1Ev"
     },
     {
       "address": "0x53704",
@@ -8938,9 +8946,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::io::IstreamInputStream::CopyingIstreamInputStream::CopyingIstreamInputStream",
       "relative_path": "functions/0x541f0.c",
-      "sha256": "4737c91602d614faa70c49df0d6d0c18e1cf366027dfdfe045e71d1d54a20e65",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "587632dbaf3bf9a2d84cde8151d272eb077668bfdc50af2e2b464b73aaf9cda4",
+      "status": "written",
+      "analysis_evidence": "0x541f0 起的两条 ADD 和 LDR PC 计算出 0xc0ecc，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x97c0c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xc0ecc _ZN6google8protobuf2io18IstreamInputStream25CopyingIstreamInputStreamC1EPSi"
     },
     {
       "address": "0x541fc",
@@ -9749,9 +9758,10 @@
       "mode": "ARM",
       "qualified_name": "google::protobuf::compiler::SourceTreeDescriptorDatabase::ValidationErrorCollector::ValidationErrorCollector",
       "relative_path": "functions/0x54614.c",
-      "sha256": "9aea5cb6f75de66e5e3a5e866f72325ae33dc2369810f11154c4d0e4670c6401",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71d9f1ef07de4c8f6c8366af2c9dfe6f27fe9c15df1658f71931a187765c4b9b",
+      "status": "written",
+      "analysis_evidence": "0x54614 起的两条 ADD 和 LDR PC 计算出 0xc1020，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x97f94，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xc1020 _ZN6google8protobuf8compiler28SourceTreeDescriptorDatabase24ValidationErrorCollectorC1EPS2_"
     },
     {
       "address": "0x54620",
@@ -10007,21 +10017,29 @@
       "address": "0x54770",
       "name": "entry",
       "block": ".text",
-      "mode": "ARM",
+      "mode": "Thumb",
       "relative_path": "functions/0x54770.c",
-      "sha256": "7c18852354b2f4ce6559a456ac3a168bf0c2e5db849a86632a5d5f1594c8c4ec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "053542f60de96d7d223ff0f9ba54076ff5af13cb50fa1bc46377e5213ccd5822",
+      "status": "written",
+      "analysis_evidence": "七个 Thumb BL 均进入 0x54770。0x54770 计算对象 +0x20，0x54784 取首字段后形成 +8。0x5477e 和 0x5478c 的 BLX 目标通过 0x5201c 调用 operator delete",
+      "entry_bytes": "00f1200310b504468069984201d0fdf7",
+      "original_mode": "ARM",
+      "prior_sha256": "7c18852354b2f4ce6559a456ac3a168bf0c2e5db849a86632a5d5f1594c8c4ec",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "reason": "七个 Thumb BL 均进入 0x54770。0x54770 计算对象 +0x20，0x54784 取首字段后形成 +8。0x5477e 和 0x5478c 的 BLX 目标通过 0x5201c 调用 operator delete",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x54774",
       "name": "FUN_00054774",
       "block": ".text",
       "mode": "Thumb",
-      "relative_path": "functions/0x54774.c",
-      "sha256": "7fb48d624038f0ee6b9244dc1f1178f53c4ed89319025f5a3e86b2181e4f0885",
-      "unconfirmed": true,
-      "status": "written"
+      "status": "misidentified",
+      "analysis_evidence": "前条 0x54770 向 r3 写首参数加 0x20，0x5477a 正好比较该指针。七处调用均从 0x54770 进入，0x54774 只是保存寄存器的 PUSH",
+      "prior_sha256": "7fb48d624038f0ee6b9244dc1f1178f53c4ed89319025f5a3e86b2181e4f0885",
+      "prior_commit": "29198fd871cd838af6bed487861bcb26e5eee216",
+      "reason": "前条 0x54770 向 r3 写首参数加 0x20，0x5477a 正好比较该指针。七处调用均从 0x54770 进入，0x54774 只是保存寄存器的 PUSH"
     },
     {
       "address": "0x54794",

@@ -7,36 +7,36 @@
   "legacy_entries": 400270,
   "component_count": 464,
   "counts": {
-    "written": 359734,
+    "written": 359732,
     "external": 38034,
     "entries": 398584,
-    "functions": 359734,
-    "unconfirmed": 155187,
+    "functions": 359732,
+    "unconfirmed": 154960,
     "truncated": 0,
     "candidates": 3197,
     "truncated_bodies": 0,
     "truncated_candidates": 0,
     "flow_warnings": 6399,
-    "misidentified": 816,
-    "valid_non_candidate": 356537,
-    "annotated": 359734,
+    "misidentified": 818,
+    "valid_non_candidate": 356535,
+    "annotated": 359732,
     "annotation_coverage_percent": 100,
     "failed": 0,
     "stops_only": 0
   },
   "by_group": {
     "elf": {
-      "written": 324807,
+      "written": 324805,
       "external": 38034,
       "entries": 363189,
-      "functions": 324807,
-      "unconfirmed": 130860,
+      "functions": 324805,
+      "unconfirmed": 130633,
       "truncated": 0,
       "candidates": 3197,
       "truncated_bodies": 0,
       "truncated_candidates": 0,
       "flow_warnings": 4078,
-      "misidentified": 348
+      "misidentified": 350
     },
     "wireless/aicbt": {
       "written": 556,
@@ -87,25 +87,25 @@
     }
   },
   "comparison": {
-    "identical": 340887,
+    "identical": 340877,
     "external": 38034,
-    "changed": 15923,
-    "misidentified": 812,
-    "legacy": 33,
+    "changed": 15938,
+    "misidentified": 814,
+    "legacy": 26,
     "added": 2895
   },
   "body_sources": {
-    "fresh": 352483,
+    "fresh": 352472,
     "thumb": 22,
-    "legacy": 33,
-    "independent": 7188,
+    "legacy": 26,
+    "independent": 7204,
     "angr": 1,
     "raw": 7
   },
   "diagnostics": {
     "output": "function-diagnostics.tsv",
-    "sha256": "f01e34e7aa60cfc25e3ae866609403afe691e076ab0978ee06e9e0c52228ae14",
-    "rows": 43061,
+    "sha256": "191a52521021fe0a492afa0995a3dd88f70e99f8e263a154598e7b90ed4fdef8",
+    "rows": 43063,
     "legacy_results": {
       "truncated": {
         "external": 38947,
@@ -1021,7 +1021,7 @@
         "elf_entry": "0x44770"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0540a84069acf176__libprotobuf.so.8.0.0/decompile-index.json",
-      "index_sha256": "811712eeabaafba14532a20cf5b516821064a152b9e04eb1f122c8c659d1460a",
+      "index_sha256": "4d758c777669629cf22dddd9020ae8f2c16c68ec1def562a1ed77be13fbfb9a5",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libprotobuf.so.8.0.0.c"
       ],
@@ -1029,19 +1029,23 @@
       "old_entries": 2803,
       "fresh_entries": 2803,
       "comparison": {
-        "identical": 2696,
-        "external": 107
+        "identical": 2694,
+        "external": 107,
+        "changed": 1,
+        "misidentified": 1
       },
       "function_counts": {
-        "written": 2696,
+        "written": 2695,
         "external": 107,
         "entries": 2803,
-        "functions": 2696,
-        "unconfirmed": 1250,
-        "truncated": 0
+        "functions": 2695,
+        "unconfirmed": 1239,
+        "truncated": 0,
+        "misidentified": 1
       },
       "body_sources": {
-        "fresh": 2696
+        "fresh": 2694,
+        "independent": 1
       },
       "body_details": {
         "candidates": 0,
@@ -3755,7 +3759,7 @@
         "elf_entry": "0x1b79d0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/27a01a9b3b87e21c__libaws-cpp-sdk-s3.so/decompile-index.json",
-      "index_sha256": "fc660633459d464da00dcce4935b135a9a599cff48d68499f60ad83a16938611",
+      "index_sha256": "b4a3a3b8c007777458611c6f735cb8b2eda77b6502c279523113ce27d8c8ff14",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libaws-cpp-sdk-s3.so.c"
       ],
@@ -3772,7 +3776,7 @@
         "external": 248,
         "entries": 21338,
         "functions": 21090,
-        "unconfirmed": 4080,
+        "unconfirmed": 3989,
         "truncated": 0
       },
       "body_sources": {
@@ -4007,7 +4011,7 @@
         "elf_entry": "0x6f98"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2c433aec941ae058__libGbtsDriver.so/decompile-index.json",
-      "index_sha256": "1993bbc4ec66e88b30a87135e4bf1edd65a4166e9ec430010835f048636cdef8",
+      "index_sha256": "6f70e0a0be20ec5f220a122c89268162eae058069521120b9b0962fc68c3ddbc",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libGbtsDriver.so.c"
       ],
@@ -4015,23 +4019,23 @@
       "old_entries": 2334,
       "fresh_entries": 2334,
       "comparison": {
-        "identical": 1598,
+        "identical": 1597,
         "changed": 603,
-        "misidentified": 35,
+        "misidentified": 36,
         "external": 98,
         "added": 9
       },
       "function_counts": {
-        "written": 2210,
-        "misidentified": 35,
+        "written": 2209,
+        "misidentified": 36,
         "external": 98,
         "entries": 2343,
-        "functions": 2210,
-        "unconfirmed": 335,
+        "functions": 2209,
+        "unconfirmed": 334,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 1596,
+        "fresh": 1595,
         "independent": 614
       },
       "body_details": {
@@ -4053,7 +4057,7 @@
         "elf_entry": "0x25f00"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2c74800f19b286b4__libprotoc.so.8.0.0/decompile-index.json",
-      "index_sha256": "bbdd529a7b347f39f722fc888cba9f68bebf3ab4b5afc8f6ab625b754e322e02",
+      "index_sha256": "fb518e61b23dff53d585eb7d4ac5b1b4cb85adbc56b6b5c3b95081e923e7a9ff",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libprotoc.so.8.0.0.c"
       ],
@@ -4069,7 +4073,7 @@
         "external": 236,
         "entries": 1603,
         "functions": 1367,
-        "unconfirmed": 468,
+        "unconfirmed": 446,
         "truncated": 0
       },
       "body_sources": {
@@ -6530,7 +6534,7 @@
         "elf_entry": "0x8cea0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/4de3632c33ba2506__libtesting-resources.so/decompile-index.json",
-      "index_sha256": "7cd9e2d5ea7b0d1d1702ea48eb84ea97eea753bd05a7c5157e7a9350282420d7",
+      "index_sha256": "ea77953ff84664040e7f663795474c7a50af15e629088c8f3ffa8e6b51fe3210",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libtesting-resources.so.c"
       ],
@@ -6546,7 +6550,7 @@
         "external": 218,
         "entries": 6936,
         "functions": 6718,
-        "unconfirmed": 1278,
+        "unconfirmed": 1262,
         "truncated": 0
       },
       "body_sources": {
@@ -8174,7 +8178,7 @@
         "elf_entry": "0x15efd8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/63d85f2856580c60__libalibabacloud-oss-cpp-sdk.so/decompile-index.json",
-      "index_sha256": "c22b40c4e9806e571e038a9e3712a0fee85b93e8ba5d9831e89db2b15f3300c5",
+      "index_sha256": "ab3c8f66ee661873e23e279ed8472af13d6b16402f9ae94dd470b47f4b491603",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libalibabacloud-oss-cpp-sdk.so.c"
       ],
@@ -8190,7 +8194,7 @@
         "external": 352,
         "entries": 20026,
         "functions": 19674,
-        "unconfirmed": 5300,
+        "unconfirmed": 5270,
         "truncated": 0
       },
       "body_sources": {
@@ -9126,7 +9130,7 @@
         "elf_entry": "0x3028c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/72367d1f258316ef__libaws-cpp-sdk-core.so/decompile-index.json",
-      "index_sha256": "cd29cc376c903fcf63d35bc97aa44779656ad844c4c7063669121dca0c7df135",
+      "index_sha256": "18ccfef0363226a208ae7b6cfb5a30f7cb99a04c371b54aed27a7f0795a439db",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libaws-cpp-sdk-core.so.c"
       ],
@@ -9142,7 +9146,7 @@
         "external": 700,
         "entries": 36258,
         "functions": 35558,
-        "unconfirmed": 8654,
+        "unconfirmed": 8621,
         "truncated": 0
       },
       "body_sources": {
@@ -11362,7 +11366,7 @@
         "elf_entry": "0x6bb0"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8fee5b8d6914b398__libsqlite3.so.0.8.6/decompile-index.json",
-      "index_sha256": "92121855c6e64f3c990ed8b6170b2114f7ad81f2e66517239cb26ca66718656e",
+      "index_sha256": "2b5a8228c6af785b1305a64a07edf00f977cc30982017659a03166a1a50f2cc1",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libsqlite3.so.0.8.6.c"
       ],
@@ -11371,9 +11375,9 @@
       "fresh_entries": 1520,
       "comparison": {
         "identical": 1446,
-        "legacy": 9,
+        "legacy": 2,
         "added": 4,
-        "changed": 4,
+        "changed": 11,
         "external": 64
       },
       "function_counts": {
@@ -11381,12 +11385,13 @@
         "external": 64,
         "entries": 1527,
         "functions": 1463,
-        "unconfirmed": 1221,
+        "unconfirmed": 1208,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 1454,
-        "legacy": 9
+        "fresh": 1453,
+        "legacy": 2,
+        "independent": 8
       },
       "body_details": {
         "candidates": 0,
@@ -12605,7 +12610,7 @@
         "elf_entry": "0x20638"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/decompile-index.json",
-      "index_sha256": "668dce2b4bb50dd5392aef622da2949302a7e22e39f255f46ad84ebc90415241",
+      "index_sha256": "7b4f1a7ee139e3f2b2c4ae4ce84d10dc08bb15d08ed3b9df2f67befcdb6621f4",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/libapis.so.1.0.0.c"
       ],
@@ -12622,7 +12627,7 @@
         "external": 393,
         "entries": 2118,
         "functions": 1725,
-        "unconfirmed": 222,
+        "unconfirmed": 221,
         "truncated": 0
       },
       "body_sources": {
@@ -12689,7 +12694,7 @@
         "elf_entry": "0x6694"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/decompile-index.json",
-      "index_sha256": "66057cee0330690ddfa96421964ef9522f180f11bf13428f551988fef23d31ae",
+      "index_sha256": "a43ad97794a1ab46b5a2767d6d7bb6759ccd3d725f068f6203a365944b93a9d8",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/libbt936module.so.c"
       ],
@@ -12705,7 +12710,7 @@
         "external": 101,
         "entries": 435,
         "functions": 334,
-        "unconfirmed": 62,
+        "unconfirmed": 61,
         "truncated": 0
       },
       "body_sources": {
@@ -17116,7 +17121,7 @@
         "elf_entry": "0x10bf4"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/e91125b7fb7f477c__libresourcemanager_client.so/decompile-index.json",
-      "index_sha256": "9f2705928df99592833a712e66e61248f147c868246e0802d090cfa29d1793e0",
+      "index_sha256": "65406ab2724b5f4a8fd62715b717d81a50c30f44e228e14013455fcce8b683f1",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libresourcemanager_client.so.c"
       ],
@@ -17132,7 +17137,7 @@
         "external": 111,
         "entries": 622,
         "functions": 511,
-        "unconfirmed": 66,
+        "unconfirmed": 65,
         "truncated": 0
       },
       "body_sources": {
@@ -18066,7 +18071,7 @@
         "elf_entry": "0x50000"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/f17270f4d02e4ca6__libcrypto.so.1.1/decompile-index.json",
-      "index_sha256": "f0e312b79698b0558ecf877cba7dc1595dca952c278e9bac48394f0b73060446",
+      "index_sha256": "cb798caeb1c7a6eb45bb280ad1e2291b996d9fdb59f256c052961c861a2a5d2e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libcrypto.so.1.1.c"
       ],
@@ -18074,19 +18079,21 @@
       "old_entries": 5521,
       "fresh_entries": 5521,
       "comparison": {
-        "identical": 5385,
-        "external": 136
+        "identical": 5378,
+        "external": 136,
+        "changed": 7
       },
       "function_counts": {
         "written": 5385,
         "external": 136,
         "entries": 5521,
         "functions": 5385,
-        "unconfirmed": 3833,
+        "unconfirmed": 3826,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 5385
+        "fresh": 5378,
+        "independent": 7
       },
       "body_details": {
         "candidates": 0,
@@ -19978,8 +19985,8 @@
   ],
   "entry_review": {
     "output": "entry-review.tsv",
-    "sha256": "939fe6531f6189219bfb76c478e7c0e879736e125f10deea24748da0fab35666",
-    "rows": 161007,
+    "sha256": "98c044e010b7101b05ba264957fb64f920d01ff23cbb98f35067314aa4b9d88d",
+    "rows": 160782,
     "baseline": "04a09b08142dfd478f6b8beeece816d7a11ea18f",
     "retries": 565
   }

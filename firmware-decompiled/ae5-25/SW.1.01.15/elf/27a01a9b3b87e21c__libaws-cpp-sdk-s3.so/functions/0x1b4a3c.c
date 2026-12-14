@@ -1,4 +1,4 @@
-// 功能：功能未能确认；位于过程链接表，负责转发调用。
+// 功能：经 GOT 槽 0x347d1c 转发到 Aws::S3::Model::ListBucketMetricsConfigurationsResult::ListBucketMetricsConfigurationsResult，本件的实现位于 0x1fa238，实际绑定由动态链接器决定。
 // 名称：ListBucketMetricsConfigurationsResult
 // 地址：0x1b4a3c
 // 组件：libaws-cpp-sdk-s3.so

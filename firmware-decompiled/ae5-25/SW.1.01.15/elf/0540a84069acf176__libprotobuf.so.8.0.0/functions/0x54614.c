@@ -1,4 +1,4 @@
-// 功能：功能未能确认；位于过程链接表，负责转发调用。
+// 功能：经 GOT 槽 0xc1020 转发到 google::protobuf::compiler::SourceTreeDescriptorDatabase::ValidationErrorCollector::ValidationErrorCollector，本件的实现位于 0x97f94，实际绑定由动态链接器决定。
 // 名称：ValidationErrorCollector
 // 地址：0x54614
 // 组件：libprotobuf.so.8.0.0

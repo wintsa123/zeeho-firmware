@@ -9,7 +9,7 @@
     "external": 218,
     "entries": 6936,
     "functions": 6718,
-    "unconfirmed": 1278,
+    "unconfirmed": 1262,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1531,9 +1531,10 @@
       "mode": "ARM",
       "qualified_name": "testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo::TypeParameterizedTestSuiteInfo",
       "relative_path": "functions/0x93dc0.c",
-      "sha256": "8e05c92ba734b94e4cd4cff38dc6abd3143fd9c2b24be2b48fac8142348088f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1f7b509a0964f4ea8166e230ff0405218b7b12cac662b98a4b083ba8b615a31",
+      "status": "written",
+      "analysis_evidence": "0x93dc0 起的两条 ADD 和 LDR PC 计算出 0xec264，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xbac2e，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xec264 _ZN7testing8internal34TypeParameterizedTestSuiteRegistry30TypeParameterizedTestSuiteInfoC1ENS0_12CodeLocationE"
     },
     {
       "address": "0x93dcc",
@@ -2161,9 +2162,10 @@
       "mode": "ARM",
       "qualified_name": "testing::internal::internal_stream_operator_without_lexical_name_lookup::StreamPrinter::PrintValue<unsigned_int,void,std::ostream&>",
       "relative_path": "functions/0x940b4.c",
-      "sha256": "c99f979c2eb868620c93f283de4a0b8d66b7138f7a547fd42df6722178bedfac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "923821ef1317bf6676a81233bb759cbefe30bd82cd9f252e425090118587319c",
+      "status": "written",
+      "analysis_evidence": "0x940b4 起的两条 ADD 和 LDR PC 计算出 0xec360，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x9f330，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xec360 _ZN7testing8internal52internal_stream_operator_without_lexical_name_lookup13StreamPrinter10PrintValueIjvRSoEEvRKT_PSo"
     },
     {
       "address": "0x940c0",
@@ -6591,9 +6593,10 @@
       "block": ".plt",
       "mode": "ARM",
       "relative_path": "functions/0x95578.c",
-      "sha256": "83e61698b70b1aa106a5454fa552237e93fc4c59dc2926466237487a320d2a37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18f6207217ac796bb0d19eeeaf4de79db77418bf0a7a2699543e4ed8fbb89d11",
+      "status": "written",
+      "analysis_evidence": "0x95578 起的两条 ADD 和 LDR PC 计算出 0xeca4c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xc70fa，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xeca4c _ZSt8for_eachIN9__gnu_cxx17__normal_iteratorIPKPN7testing8TestInfoESt6vectorIS4_SaIS4_EEEEPFvS4_EET0_T_SE_SD_"
     },
     {
       "address": "0x95584",
@@ -13942,9 +13945,10 @@
       "mode": "ARM",
       "qualified_name": "testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo::TypeParameterizedTestSuiteInfo",
       "relative_path": "functions/0x97808.c",
-      "sha256": "4a88f80c7d748a790e4cbb4893041dff57b125dedd3d682922adcf051a722f61",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "567b4d9492ecf27624f15bc987dc3ed3bd0fe93b29e3218f29909cf9af4dbe9d",
+      "status": "written",
+      "analysis_evidence": "0x97808 起的两条 ADD 和 LDR PC 计算出 0xed5d0，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xbd548，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xed5d0 _ZN7testing8internal34TypeParameterizedTestSuiteRegistry30TypeParameterizedTestSuiteInfoC1ERKS2_"
     },
     {
       "address": "0x97814",
@@ -15162,9 +15166,10 @@
       "block": ".plt",
       "mode": "ARM",
       "relative_path": "functions/0x97dc0.c",
-      "sha256": "1ff4cf279e17cdeba425e8ed2094fd3a5abea48c3fc6f702d5a0517fbbcadacf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a20065af2bec577487cbcee8623df2d79c501af1d3e0d4d2ae50a2e6a4f6a6dd",
+      "status": "written",
+      "analysis_evidence": "0x97dc0 起的两条 ADD 和 LDR PC 计算出 0xed7b8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xc81e6，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xed7b8 _ZSt8for_eachIN9__gnu_cxx17__normal_iteratorIPKPN7testing11EnvironmentESt6vectorIS4_SaIS4_EEEEPFvS4_EET0_T_SE_SD_"
     },
     {
       "address": "0x97dcc",
@@ -15193,9 +15198,10 @@
       "mode": "ARM",
       "qualified_name": "testing::internal::TypeParameterizedTestSuiteRegistry::~TypeParameterizedTestSuiteRegistry",
       "relative_path": "functions/0x97de4.c",
-      "sha256": "e4e67ba10d85a1700bf423b4f67d7ad33862901c0842c4d05dbf8883cd25e8e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "615ba3958e1011525a1e9beb43f411aa114889dc32e289a615e8a6bc515854e5",
+      "status": "written",
+      "analysis_evidence": "0x97de4 起的两条 ADD 和 LDR PC 计算出 0xed7c4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xbe0c8，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xed7c4 _ZN7testing8internal34TypeParameterizedTestSuiteRegistryD1Ev"
     },
     {
       "address": "0x97df0",
@@ -15693,9 +15699,10 @@
       "block": ".plt",
       "mode": "ARM",
       "relative_path": "functions/0x9803c.c",
-      "sha256": "0682f79810296d15ce69154585f074222f9a4a716230c0a2d9f9deb81d1093b0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cacd8034cf2f9a97ee9e3bfcf662d8b3c06c250ad3e21a85a457d5aa40683a8",
+      "status": "written",
+      "analysis_evidence": "0x9803c 起的两条 ADD 和 LDR PC 计算出 0xed88c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xc74ee，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xed88c _ZSt8for_eachIN9__gnu_cxx17__normal_iteratorIPKPN7testing17TestEventListenerESt6vectorIS4_SaIS4_EEEEPFvS4_EET0_T_SE_SD_"
     },
     {
       "address": "0x98048",
@@ -18524,9 +18531,10 @@
       "mode": "ARM",
       "qualified_name": "testing::internal::DefaultPerThreadTestPartResultReporter::~DefaultPerThreadTestPartResultReporter",
       "relative_path": "functions/0x98d80.c",
-      "sha256": "4578d502c4477f543845e10533c69521059254311f9a8adbc4126528b064605b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9603d6c98de75f847a3b686e194c4491f0567afc765928f7214c24c2c74de9f",
+      "status": "written",
+      "analysis_evidence": "0x98d80 起的两条 ADD 和 LDR PC 计算出 0xedcf8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xd58b4，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xedcf8 _ZN7testing8internal38DefaultPerThreadTestPartResultReporterD1Ev"
     },
     {
       "address": "0x98d8c",
@@ -20585,9 +20593,10 @@
       "mode": "ARM",
       "qualified_name": "testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo::TypeParameterizedTestSuiteInfo",
       "relative_path": "functions/0x99728.c",
-      "sha256": "dda506c5c5cdeb156acdd0ad74723c59a1d611c945e9689eaeedf48be0049a05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ecf6a7db8c49e55de30f05265a93d0d3fbac0839a3ec4d2ff7ae4892a05cc1f4",
+      "status": "written",
+      "analysis_evidence": "0x99728 起的两条 ADD 和 LDR PC 计算出 0xee030，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xd303c，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xee030 _ZN7testing8internal34TypeParameterizedTestSuiteRegistry30TypeParameterizedTestSuiteInfoC1EOS2_"
     },
     {
       "address": "0x99734",
@@ -21216,9 +21225,10 @@
       "mode": "ARM",
       "qualified_name": "testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo::~TypeParameterizedTestSuiteInfo",
       "relative_path": "functions/0x99a1c.c",
-      "sha256": "e670c9ef9c4e3982f1bf18834ffc8311eb1b3c69bae1347cda35ce80bf7a041b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a4478b7eea7540d2e85aa045c2a78d52fbf5ad433f1180582185427cf22db40f",
+      "status": "written",
+      "analysis_evidence": "0x99a1c 起的两条 ADD 和 LDR PC 计算出 0xee12c，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xbd52e，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xee12c _ZN7testing8internal34TypeParameterizedTestSuiteRegistry30TypeParameterizedTestSuiteInfoD1Ev"
     },
     {
       "address": "0x99a28",
@@ -22876,9 +22886,10 @@
       "block": ".plt",
       "mode": "ARM",
       "relative_path": "functions/0x9a1e4.c",
-      "sha256": "21dfd2edf10510c096792f6ea230417fb773ccbdfc1d152b1d27fbadb1187d3b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aca901d83516a7ec4f67bbf69c42f5f77dcbb881f4aa2e8c4e1c846d7eb0c596",
+      "status": "written",
+      "analysis_evidence": "0x9a1e4 起的两条 ADD 和 LDR PC 计算出 0xee3c4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xc3f06，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xee3c4 _ZSt8for_eachIN9__gnu_cxx17__normal_iteratorIPKPN7testing9TestSuiteESt6vectorIS4_SaIS4_EEEEPFvS4_EET0_T_SE_SD_"
     },
     {
       "address": "0x9a1f0",
@@ -24717,9 +24728,10 @@
       "mode": "ARM",
       "qualified_name": "testing::internal::DefaultGlobalTestPartResultReporter::~DefaultGlobalTestPartResultReporter",
       "relative_path": "functions/0x9aa84.c",
-      "sha256": "ae1b91f9c2081d0f987a89f4cce2ff0f217ee4fadd535df425cbef660615379f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5c1291f906819f12192576342b7aef4f14985f2ef77c136260f280473576f1a",
+      "status": "written",
+      "analysis_evidence": "0x9aa84 起的两条 ADD 和 LDR PC 计算出 0xee6a4，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xd5908，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xee6a4 _ZN7testing8internal35DefaultGlobalTestPartResultReporterD1Ev"
     },
     {
       "address": "0x9aa90",
@@ -25488,9 +25500,10 @@
       "mode": "ARM",
       "qualified_name": "testing::internal::DefaultPerThreadTestPartResultReporter::DefaultPerThreadTestPartResultReporter",
       "relative_path": "functions/0x9ae20.c",
-      "sha256": "1eb1132bdf3a5541e3a5dc73c2d0e1981653bd52520825129f6dad3420e622f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c04859d4c8189eae93779779513f644d7d8c590bc6b1ae5695fd6bc0ab840434",
+      "status": "written",
+      "analysis_evidence": "0x9ae20 起的两条 ADD 和 LDR PC 计算出 0xee7d8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xa7c4a，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xee7d8 _ZN7testing8internal38DefaultPerThreadTestPartResultReporterC1EPNS0_12UnitTestImplE"
     },
     {
       "address": "0x9ae2c",
@@ -26099,9 +26112,10 @@
       "mode": "ARM",
       "qualified_name": "testing::internal::DefaultGlobalTestPartResultReporter::DefaultGlobalTestPartResultReporter",
       "relative_path": "functions/0x9b0fc.c",
-      "sha256": "8929192a0ad58280dbb64a0b450d5662b25d6faa3cfd39a398e68fc50af1954b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1350ede4970afadc53cb588a4995c2e44e5cd5595d50189d22558c12186fb77",
+      "status": "written",
+      "analysis_evidence": "0x9b0fc 起的两条 ADD 和 LDR PC 计算出 0xee8cc，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xa7bc8，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xee8cc _ZN7testing8internal35DefaultGlobalTestPartResultReporterC1EPNS0_12UnitTestImplE"
     },
     {
       "address": "0x9b108",
@@ -28289,9 +28303,10 @@
       "block": ".plt",
       "mode": "ARM",
       "relative_path": "functions/0x9bb40.c",
-      "sha256": "f76ca6fdf52c347fd52d047a44b700a01622bfa52ce89cc7a75ca2c5aa4b7df1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b95aa7792a6c366225527813b78345bf24783f8e294e545bb281fa8cbdd71f77",
+      "status": "written",
+      "analysis_evidence": "0x9bb40 起的两条 ADD 和 LDR PC 计算出 0xeec38，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0xc32b2，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xeec38 _ZSt8for_eachISt16reverse_iteratorIN9__gnu_cxx17__normal_iteratorIPPN7testing11EnvironmentESt6vectorIS5_SaIS5_EEEEEPFvS5_EET0_T_SF_SE_"
     },
     {
       "address": "0x9bb4c",
@@ -31969,9 +31984,10 @@
       "mode": "ARM",
       "qualified_name": "testing::internal::internal_stream_operator_without_lexical_name_lookup::StreamPrinter::PrintValue<unsigned_long_long,void,std::ostream&>",
       "relative_path": "functions/0x9cc80.c",
-      "sha256": "6064f206df1550f4d016dc682bc8ad1d7a20b656a3151eb1c5908aa8a9db9c31",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "65d119dd3130aeddc6bcc4d274420fed9bf1ccaa50b17603ff81c62f04932bb7",
+      "status": "written",
+      "analysis_evidence": "0x9cc80 起的两条 ADD 和 LDR PC 计算出 0xef1f8，对应 R_ARM_JUMP_SLOT 的符号在本件定义为 0x9f312，Thumb",
+      "relocation": "R_ARM_JUMP_SLOT 0xef1f8 _ZN7testing8internal52internal_stream_operator_without_lexical_name_lookup13StreamPrinter10PrintValueIyvRSoEEvRKT_PSo"
     },
     {
       "address": "0x9cc8c",

@@ -1,15 +1,11 @@
-// 功能：功能未能确认；可见对 AESInvShiftRows、AESSubBytes 的调用。
+// 功能：通过单条AES 单轮指令检查处理器支持情况，正常返回后由调用方合入标志 0x4。
 // 名称：FUN_0006600c
 // 地址：0x6600c
 // 组件：libcrypto.so.1.1
-// 反编译器：Ghidra 12.2
+// 反编译器：Thumb 指令、引用与原始字节复核
 
-undefined4 FUN_0006600c(void)
-
+void FUN_0006600c(void)
 {
-  undefined1 auVar1 [16];
-
-  auVar1 = AESInvShiftRows((undefined1  [16])0x0);
-  auVar1 = AESSubBytes(auVar1);
-  return auVar1._0_4_;
+  // 调用方按能否正常返回记录相应能力，向量寄存器按原指令保留为隐式操作数。
+  __asm__ volatile("aese.8 q0, q0");
 }

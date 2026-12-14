@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 511 · 未确认 66 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
+正文 511 · 未确认 65 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
 建议从 0x20d56 → 0x20d5c → 0x20d84 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -123,7 +123,7 @@
 | [0x20848](0x20848.c) | `<EXTERNAL>::__cxa_end_cleanup` | 通过过程链接表转发对 \_\_cxa\_end\_cleanup 的调用。 | 已注释 | — |
 | [0x20854](0x20854.c) | `resourcemanager::RMTLogWarning` | 通过过程链接表转发对 resourcemanager::RMTLogWarning 的调用。 | 已注释 | — |
 | [0x20860](0x20860.c) | `<EXTERNAL>::pthread_mutex_destroy` | 通过过程链接表转发对 pthread\_mutex\_destroy 的调用。 | 已注释 | — |
-| [0x2087c](0x2087c.c) | `resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::~ClientChannelDeathRecipient` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x2087c](0x2087c.c) | `resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::~ClientChannelDeathRecipient` | 经 GOT 槽 0x3a1b4 转发到 resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::\~ClientChannelDeathRecipient，本件的实现位于 0x24040，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x20888](0x20888.c) | `<EXTERNAL>::android::BpRefBase::BpRefBase` | 通过过程链接表转发对 android::BpRefBase::BpRefBase 的调用。 | 已注释 | — |
 | [0x20898](0x20898.c) | `resourcemanager::RMTLogError` | 通过过程链接表转发对 resourcemanager::RMTLogError 的调用。 | 已注释 | — |
 | [0x208a4](0x208a4.c) | `resourcemanager::CResourceArbiter::~CResourceArbiter` | 通过过程链接表转发对 resourcemanager::CResourceArbiter::\~CResourceArbiter 的调用。 | 已注释 | — |

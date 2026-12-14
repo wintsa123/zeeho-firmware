@@ -4,13 +4,13 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 2,696 · 未确认 1,250 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 50 · 已解释 0 · 剩余疑点 50
+正文 2,695 · 未确认 1,239 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 50 · 已解释 0 · 剩余疑点 50
 
 建议从 0x54c9c → 0x54ca0 → 0x54ca4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
-[0x51374–0x54774](#range-0) · [0x54794–0x7bbe8](#range-1000) · [0x7bc08–0x9de8c](#range-2000)
+[0x51374–0x54794](#range-0) · [0x547c8–0x7bc08](#range-1000) · [0x7bc28–0x9de8c](#range-2000)
 
 <a id="range-0"></a>
 
@@ -127,7 +127,7 @@
 | [0x518e8](0x518e8.c) | `google::protobuf::TextFormat::Printer::TextGenerator::~TextGenerator` | 通过过程链接表转发对 google::protobuf::TextFormat::Printer::TextGenerator::\~TextGenerator 的调用。 | 已注释 | — |
 | [0x518f4](0x518f4.c) | `google::protobuf::compiler::Parser::TryConsume` | 通过过程链接表转发对 google::protobuf::compiler::Parser::TryConsume 的调用。 | 已注释 | — |
 | [0x51900](0x51900.c) | `google::protobuf::compiler::SourceTreeDescriptorDatabase::SourceTreeDescriptorDatabase` | 通过过程链接表转发对 google::protobuf::compiler::SourceTreeDescriptorDatabase::SourceTreeDescriptorDatabase 的调用。 | 已注释 | — |
-| [0x5190c](0x5190c.c) | `google::protobuf::internal::ExtensionSet::Extension::SerializeMessageSetItemWithCachedSizes` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x5190c](0x5190c.c) | `google::protobuf::internal::ExtensionSet::Extension::SerializeMessageSetItemWithCachedSizes` | 经 GOT 槽 0xc01d0 转发到 google::protobuf::internal::ExtensionSet::Extension::SerializeMessageSetItemWithCachedSizes，本件的实现位于 0x83780，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x51918](0x51918.c) | `google::protobuf::Closure::~Closure` | 通过过程链接表转发对 google::protobuf::Closure::\~Closure 的调用。 | 已注释 | — |
 | [0x51924](0x51924.c) | `google::protobuf::Message::DebugString[abi:cxx11]` | 通过过程链接表转发对 google::protobuf::Message::DebugString\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x51930](0x51930.c) | `google::protobuf::compiler::Parser::ParseEnumStatement` | 通过过程链接表转发对 google::protobuf::compiler::Parser::ParseEnumStatement 的调用。 | 已注释 | — |
@@ -268,14 +268,14 @@
 | [0x52064](0x52064.c) | `google::protobuf::MessageOptions::default_instance` | 通过过程链接表转发对 google::protobuf::MessageOptions::default\_instance 的调用。 | 已注释 | — |
 | [0x52070](0x52070.c) | `google::protobuf::io::ZeroCopyInputStream::~ZeroCopyInputStream` | 通过过程链接表转发对 google::protobuf::io::ZeroCopyInputStream::\~ZeroCopyInputStream 的调用。 | 已注释 | — |
 | [0x5207c](0x5207c.c) | `google::protobuf::io::OstreamOutputStream::~OstreamOutputStream` | 通过过程链接表转发对 google::protobuf::io::OstreamOutputStream::\~OstreamOutputStream 的调用。 | 已注释 | — |
-| [0x52088](0x52088.c) | `google::protobuf::compiler::SourceTreeDescriptorDatabase::SingleFileErrorCollector::~SingleFileErrorCollector` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x52088](0x52088.c) | `google::protobuf::compiler::SourceTreeDescriptorDatabase::SingleFileErrorCollector::~SingleFileErrorCollector` | 经 GOT 槽 0xc0434 转发到 google::protobuf::compiler::SourceTreeDescriptorDatabase::SingleFileErrorCollector::\~SingleFileErrorCollector，本件的实现位于 0x98d44，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x52094](0x52094.c) | `google::protobuf::io::ArrayInputStream::ArrayInputStream` | 通过过程链接表转发对 google::protobuf::io::ArrayInputStream::ArrayInputStream 的调用。 | 已注释 | — |
 | [0x520a0](0x520a0.c) | `google::protobuf::internal::WireFormatLite::WriteEnum` | 通过过程链接表转发对 google::protobuf::internal::WireFormatLite::WriteEnum 的调用。 | 已注释 | — |
 | [0x520ac](0x520ac.c) | `google::protobuf::TextFormat::Parser::ParserImpl::ConsumeField` | 通过过程链接表转发对 google::protobuf::TextFormat::Parser::ParserImpl::ConsumeField 的调用。 | 已注释 | — |
 | [0x520b8](0x520b8.c) | `google::protobuf::internal::WireFormat::SerializeUnknownMessageSetItems` | 通过过程链接表转发对 google::protobuf::internal::WireFormat::SerializeUnknownMessageSetItems 的调用。 | 已注释 | — |
 | [0x520c4](0x520c4.c) | `google::protobuf::SourceCodeInfo::SharedDtor` | 通过过程链接表转发对 google::protobuf::SourceCodeInfo::SharedDtor 的调用。 | 已注释 | — |
 | [0x520d0](0x520d0.c) | `google::protobuf::internal::ExtensionSet::MutableMessage` | 通过过程链接表转发对 google::protobuf::internal::ExtensionSet::MutableMessage 的调用。 | 已注释 | — |
-| [0x520dc](0x520dc.c) | `google::protobuf::compiler::SourceTreeDescriptorDatabase::ValidationErrorCollector::~ValidationErrorCollector` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x520dc](0x520dc.c) | `google::protobuf::compiler::SourceTreeDescriptorDatabase::ValidationErrorCollector::~ValidationErrorCollector` | 经 GOT 槽 0xc0450 转发到 google::protobuf::compiler::SourceTreeDescriptorDatabase::ValidationErrorCollector::\~ValidationErrorCollector，本件的实现位于 0x97ecc，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x520e8](0x520e8.c) | `google::protobuf::StringAppendF` | 通过过程链接表转发对 google::protobuf::StringAppendF 的调用。 | 已注释 | — |
 | [0x520f4](0x520f4.c) | `google::protobuf::FastInt32ToBuffer` | 通过过程链接表转发对 google::protobuf::FastInt32ToBuffer 的调用。 | 已注释 | — |
 | [0x52100](0x52100.c) | `google::protobuf::TextFormat::ParseInfoTree::ParseInfoTree` | 通过过程链接表转发对 google::protobuf::TextFormat::ParseInfoTree::ParseInfoTree 的调用。 | 已注释 | — |
@@ -345,7 +345,7 @@
 | [0x5246c](0x5246c.c) | `google::protobuf::MethodDescriptor::GetLocationPath` | 通过过程链接表转发对 google::protobuf::MethodDescriptor::GetLocationPath 的调用。 | 已注释 | — |
 | [0x52478](0x52478.c) | `std::_Rb_tree<google::protobuf::FileDescriptor_const*,google::protobuf::FileDescriptor_const*,std::_Identity<google::protobuf::FileDescriptor_const*>,std::less<google::protobuf::FileDescriptor_const*>,std::allocator<google::protobuf::FileDescriptor_const*>>::_M_erase` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_erase 的调用。 | 已注释 | — |
 | [0x52484](0x52484.c) | `<EXTERNAL>::inflateInit2_` | 通过过程链接表转发对 inflateInit2\_ 的调用。 | 已注释 | — |
-| [0x52490](0x52490.c) | `google::protobuf::internal::ExtensionSet::Extension::SerializeMessageSetItemWithCachedSizesToArray` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x52490](0x52490.c) | `google::protobuf::internal::ExtensionSet::Extension::SerializeMessageSetItemWithCachedSizesToArray` | 经 GOT 槽 0xc057c 转发到 google::protobuf::internal::ExtensionSet::Extension::SerializeMessageSetItemWithCachedSizesToArray，本件的实现位于 0x83680，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x524ac](0x524ac.c) | `google::protobuf::io::CopyingOutputStream::~CopyingOutputStream` | 通过过程链接表转发对 google::protobuf::io::CopyingOutputStream::\~CopyingOutputStream 的调用。 | 已注释 | — |
 | [0x524b8](0x524b8.c) | `google::protobuf::MethodDescriptorProto::ByteSize` | 通过过程链接表转发对 google::protobuf::MethodDescriptorProto::ByteSize 的调用。 | 已注释 | — |
 | [0x524c4](0x524c4.c) | `google::protobuf::MessageOptions::SerializeWithCachedSizesToArray` | 通过过程链接表转发对 google::protobuf::MessageOptions::SerializeWithCachedSizesToArray 的调用。 | 已注释 | — |
@@ -452,7 +452,7 @@
 | [0x52a14](0x52a14.c) | `google::protobuf::MessageFactory::InternalRegisterGeneratedFile` | 通过过程链接表转发对 google::protobuf::MessageFactory::InternalRegisterGeneratedFile 的调用。 | 已注释 | — |
 | [0x52a20](0x52a20.c) | `google::protobuf::internal::WireFormatLite::WriteUInt32` | 通过过程链接表转发对 google::protobuf::internal::WireFormatLite::WriteUInt32 的调用。 | 已注释 | — |
 | [0x52a30](0x52a30.c) | `google::protobuf::EnumValueDescriptorProto::MergeFrom` | 通过过程链接表转发对 google::protobuf::EnumValueDescriptorProto::MergeFrom 的调用。 | 已注释 | — |
-| [0x52a3c](0x52a3c.c) | `google::protobuf::io::IstreamInputStream::CopyingIstreamInputStream::~CopyingIstreamInputStream` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x52a3c](0x52a3c.c) | `google::protobuf::io::IstreamInputStream::CopyingIstreamInputStream::~CopyingIstreamInputStream` | 经 GOT 槽 0xc0740 转发到 google::protobuf::io::IstreamInputStream::CopyingIstreamInputStream::\~CopyingIstreamInputStream，本件的实现位于 0x97608，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x52a48](0x52a48.c) | `google::protobuf::internal::LogFinisher::operator=` | 通过过程链接表转发对 google::protobuf::internal::LogFinisher::operator= 的调用。 | 已注释 | — |
 | [0x52a54](0x52a54.c) | `google::protobuf::compiler::Parser::ParseEnumBlock` | 通过过程链接表转发对 google::protobuf::compiler::Parser::ParseEnumBlock 的调用。 | 已注释 | — |
 | [0x52a60](0x52a60.c) | `google::protobuf::SimpleDescriptorDatabase::DescriptorIndex<std::pair<void_const*,int>>::AddNestedExtensions` | 通过过程链接表转发对 google::protobuf::SimpleDescriptorDatabase::DescriptorIndex::AddNestedExtensions 的调用。 | 已注释 | — |
@@ -593,7 +593,7 @@
 | [0x53164](0x53164.c) | `google::protobuf::internal::WireFormat::ByteSize` | 通过过程链接表转发对 google::protobuf::internal::WireFormat::ByteSize 的调用。 | 已注释 | — |
 | [0x53170](0x53170.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::pair<void_const*,int>>,std::_Select1st<std::pair<std::__cxx11::string_const,std::pair<void_const*,int>>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::pair<void_const*,int>>>>::_M_get_insert_unique_pos` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_get\_insert\_unique\_pos 的调用。 | 已注释 | — |
 | [0x5317c](0x5317c.c) | `google::protobuf::UnknownFieldSet::~UnknownFieldSet` | 通过过程链接表转发对 google::protobuf::UnknownFieldSet::\~UnknownFieldSet 的调用。 | 已注释 | — |
-| [0x53188](0x53188.c) | `google::protobuf::io::OstreamOutputStream::CopyingOstreamOutputStream::CopyingOstreamOutputStream` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x53188](0x53188.c) | `google::protobuf::io::OstreamOutputStream::CopyingOstreamOutputStream::CopyingOstreamOutputStream` | 经 GOT 槽 0xc0994 转发到 google::protobuf::io::OstreamOutputStream::CopyingOstreamOutputStream::CopyingOstreamOutputStream，本件的实现位于 0x97c74，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x53194](0x53194.c) | `google::protobuf::internal::Mutex::AssertHeld` | 通过过程链接表转发对 google::protobuf::internal::Mutex::AssertHeld 的调用。 | 已注释 | — |
 | [0x531a0](0x531a0.c) | `google::protobuf::compiler::Parser::ConsumeSignedInteger` | 通过过程链接表转发对 google::protobuf::compiler::Parser::ConsumeSignedInteger 的调用。 | 已注释 | — |
 | [0x531bc](0x531bc.c) | `google::protobuf::DescriptorBuilder::BuildEnum` | 通过过程链接表转发对 google::protobuf::DescriptorBuilder::BuildEnum 的调用。 | 已注释 | — |
@@ -697,7 +697,7 @@
 | [0x536d4](0x536d4.c) | `std::_Hashtable<google::protobuf::Descriptor_const*,std::pair<google::protobuf::Descriptor_const*const,google::protobuf::Message_const*>,std::allocator<std::pair<google::protobuf::Descriptor_const*const,google::protobuf::Message_const*>>,std::__detail::_Select1st,std::equal_to<google::protobuf::Descriptor_const*>,google::protobuf::hash<google::protobuf::Descriptor_const*>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::find` | 通过过程链接表转发对 std::\_Hashtable::find 的调用。 | 已注释 | — |
 | [0x536e0](0x536e0.c) | `google::protobuf::EnumValueDescriptor::DebugString` | 通过过程链接表转发对 google::protobuf::EnumValueDescriptor::DebugString 的调用。 | 已注释 | — |
 | [0x536ec](0x536ec.c) | `google::protobuf::FileDescriptorSet::~FileDescriptorSet` | 通过过程链接表转发对 google::protobuf::FileDescriptorSet::\~FileDescriptorSet 的调用。 | 已注释 | — |
-| [0x536f8](0x536f8.c) | `google::protobuf::io::OstreamOutputStream::CopyingOstreamOutputStream::~CopyingOstreamOutputStream` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x536f8](0x536f8.c) | `google::protobuf::io::OstreamOutputStream::CopyingOstreamOutputStream::~CopyingOstreamOutputStream` | 经 GOT 槽 0xc0b50 转发到 google::protobuf::io::OstreamOutputStream::CopyingOstreamOutputStream::\~CopyingOstreamOutputStream，本件的实现位于 0x97740，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x53704](0x53704.c) | `google::protobuf::compiler::DiskSourceTree::~DiskSourceTree` | 通过过程链接表转发对 google::protobuf::compiler::DiskSourceTree::\~DiskSourceTree 的调用。 | 已注释 | — |
 | [0x53710](0x53710.c) | `google::protobuf::compiler::Parser::Consume` | 通过过程链接表转发对 google::protobuf::compiler::Parser::Consume 的调用。 | 已注释 | — |
 | [0x53720](0x53720.c) | `google::protobuf::MethodDescriptorProto::MergeFrom` | 通过过程链接表转发对 google::protobuf::MethodDescriptorProto::MergeFrom 的调用。 | 已注释 | — |
@@ -907,7 +907,7 @@
 | [0x541bc](0x541bc.c) | `<EXTERNAL>::snprintf` | 通过过程链接表转发对 snprintf 的调用。 | 已注释 | — |
 | [0x541d8](0x541d8.c) | `google::protobuf::DescriptorBuilder::AllocateOptionsImpl<google::protobuf::Descriptor>` | 通过过程链接表转发对 google::protobuf::DescriptorBuilder::AllocateOptionsImpl 的调用。 | 已注释 | — |
 | [0x541e4](0x541e4.c) | `google::protobuf::Descriptor::FindFieldByNumber` | 通过过程链接表转发对 google::protobuf::Descriptor::FindFieldByNumber 的调用。 | 已注释 | — |
-| [0x541f0](0x541f0.c) | `google::protobuf::io::IstreamInputStream::CopyingIstreamInputStream::CopyingIstreamInputStream` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x541f0](0x541f0.c) | `google::protobuf::io::IstreamInputStream::CopyingIstreamInputStream::CopyingIstreamInputStream` | 经 GOT 槽 0xc0ecc 转发到 google::protobuf::io::IstreamInputStream::CopyingIstreamInputStream::CopyingIstreamInputStream，本件的实现位于 0x97c0c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x541fc](0x541fc.c) | `google::protobuf::TextFormat::Parser::~Parser` | 通过过程链接表转发对 google::protobuf::TextFormat::Parser::\~Parser 的调用。 | 已注释 | — |
 | [0x54208](0x54208.c) | `google::protobuf::compiler::Parser::LocationRecorder::LocationRecorder` | 通过过程链接表转发对 google::protobuf::compiler::Parser::LocationRecorder::LocationRecorder 的调用。 | 已注释 | — |
 | [0x54214](0x54214.c) | `google::protobuf::internal::ExtensionSet::MergeFrom` | 通过过程链接表转发对 google::protobuf::internal::ExtensionSet::MergeFrom 的调用。 | 已注释 | — |
@@ -988,7 +988,7 @@
 | [0x545f0](0x545f0.c) | `google::protobuf::DescriptorProto::MergePartialFromCodedStream` | 通过过程链接表转发对 google::protobuf::DescriptorProto::MergePartialFromCodedStream 的调用。 | 已注释 | — |
 | [0x545fc](0x545fc.c) | `google::protobuf::io::OstreamOutputStream::OstreamOutputStream` | 通过过程链接表转发对 google::protobuf::io::OstreamOutputStream::OstreamOutputStream 的调用。 | 已注释 | — |
 | [0x54608](0x54608.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_insert_unique<std::__cxx11::string_const&>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_insert\_unique 的调用。 | 已注释 | — |
-| [0x54614](0x54614.c) | `google::protobuf::compiler::SourceTreeDescriptorDatabase::ValidationErrorCollector::ValidationErrorCollector` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x54614](0x54614.c) | `google::protobuf::compiler::SourceTreeDescriptorDatabase::ValidationErrorCollector::ValidationErrorCollector` | 经 GOT 槽 0xc1020 转发到 google::protobuf::compiler::SourceTreeDescriptorDatabase::ValidationErrorCollector::ValidationErrorCollector，本件的实现位于 0x97f94，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x54620](0x54620.c) | `google::protobuf::FieldDescriptor::CopyTo` | 通过过程链接表转发对 google::protobuf::FieldDescriptor::CopyTo 的调用。 | 已注释 | — |
 | [0x5462c](0x5462c.c) | `google::protobuf::FieldDescriptorProto::MergePartialFromCodedStream` | 通过过程链接表转发对 google::protobuf::FieldDescriptorProto::MergePartialFromCodedStream 的调用。 | 已注释 | — |
 | [0x54638](0x54638.c) | `google::protobuf::internal::ExtensionSet::AddFloat` | 通过过程链接表转发对 google::protobuf::internal::ExtensionSet::AddFloat 的调用。 | 已注释 | — |
@@ -1014,14 +1014,13 @@
 | [0x54738](0x54738.c) | `google::protobuf::DoubleToBuffer` | 通过过程链接表转发对 google::protobuf::DoubleToBuffer 的调用。 | 已注释 | — |
 | [0x54744](0x54744.c) | `std::operator+` | 通过过程链接表转发对 std::operator+ 的调用。 | 已注释 | — |
 | [0x54750](0x54750.c) | `google::protobuf::FieldDescriptorProto::SharedDtor` | 通过过程链接表转发对 google::protobuf::FieldDescriptorProto::SharedDtor 的调用。 | 已注释 | — |
-| [0x54770](0x54770.c) | `entry` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x54774](0x54774.c) | `FUN_00054774` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
+| [0x54770](0x54770.c) | `entry` | 释放两个字符串字段的外部分配，跳过对象内联缓冲并返回原对象指针。 | 已确认（静态）、重点复核 | — |
+| [0x54794](0x54794.c) | `_INIT_1` | 功能未能确认；可见对 \_\_aeabi\_atexit 的调用。 | 待确认 | — |
 
 <a id="range-1000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x54794](0x54794.c) | `_INIT_1` | 功能未能确认；可见对 \_\_aeabi\_atexit 的调用。 | 待确认 | — |
 | [0x547c8](0x547c8.c) | `_INIT_2` | 将 1 写入 DAT\_000c1350。 | 已注释 | — |
 | [0x547d8](0x547d8.c) | `_INIT_3` | 功能未能确认；可见对 \_\_aeabi\_atexit 的调用。 | 待确认 | — |
 | [0x54838](0x54838.c) | `_INIT_4` | 将调用转交给 protobuf\_AddDesc\_google\_2fprotobuf\_2fdescriptor\_2eproto。 | 已注释 | — |
@@ -2021,12 +2020,12 @@
 | [0x7baf4](0x7baf4.c) | `google::protobuf::FieldOptions::FieldOptions` | 构造 FieldOptions 对象。 | 已注释 | — |
 | [0x7bb64](0x7bb64.c) | `google::protobuf::FieldOptions::MergeFrom` | 功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。 | 待确认 | — |
 | [0x7bbe8](0x7bbe8.c) | `google::protobuf::FieldOptions::CopyFrom` | 功能未能确认；可见对 MergeFrom 的调用。 | 待确认 | — |
+| [0x7bc08](0x7bc08.c) | `google::protobuf::UninterpretedOption::CopyFrom` | 功能未能确认；可见对 MergeFrom 的调用。 | 待确认 | — |
 
 <a id="range-2000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x7bc08](0x7bc08.c) | `google::protobuf::UninterpretedOption::CopyFrom` | 功能未能确认；可见对 MergeFrom 的调用。 | 待确认 | — |
 | [0x7bc28](0x7bc28.c) | `google::protobuf::UninterpretedOption::Swap` | 功能未能确认；可见对 internal::RepeatedPtrFieldBase::Swap 的调用。 | 待确认 | — |
 | [0x7bca4](0x7bca4.c) | `google::protobuf::SourceCodeInfo_Location::InitAsDefaultInstance` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x7bca8](0x7bca8.c) | `google::protobuf::SourceCodeInfo_Location::SharedCtor` | 功能未能确认；可见将 0 写入 this 偏移 0x30 处的操作。 | 待确认 | — |

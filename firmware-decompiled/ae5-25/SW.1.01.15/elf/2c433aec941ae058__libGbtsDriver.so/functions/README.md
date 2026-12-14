@@ -4,19 +4,18 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 2,210 · 未确认 335 · 截断正文 0 · 无正文 0 · 候选 1,423 · 原始警告 22 · 已解释 10 · 剩余疑点 12
+正文 2,209 · 未确认 334 · 截断正文 0 · 无正文 0 · 候选 1,423 · 原始警告 22 · 已解释 11 · 剩余疑点 11
 
 建议从 0x1708c → 0x17098 → 0x17e40 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
-[0x151fc–0xd904c](#range-0) · [0xd9058–0x11b450](#range-1000) · [0x11b45c–0x11be28](#range-2000)
+[0x16110–0xd9058](#range-0) · [0xd9064–0x11b45c](#range-1000) · [0x11b468–0x11be28](#range-2000)
 
 <a id="range-0"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x151fc](0x151fc.c) | `FUN_000151fc` | 功能未能确认；入口落在非执行节 .gnu.version\_r，可能是元数据。 | 待确认 | unresolved 入口落在非执行节 .gnu.version\_r，可能是元数据 .gnu.version\_r Thumb，入口 movs r0, #0x50。核对间接跳转目标及返回寄存器 |
 | [0x16110](0x16110.c) | `_init` | 调用 entry 并返回其结果。 | 已注释 | — |
 | [0x16130](0x16130.c) | `wifi_genrate_addr_by_serial` | 通过过程链接表转发对 wifi\_genrate\_addr\_by\_serial 的调用。 | 已注释 | — |
 | [0x1613c](0x1613c.c) | `driver_CsrTmBluecoreResetIndSend` | 通过过程链接表转发对 driver\_CsrTmBluecoreResetIndSend 的调用。 | 已注释 | — |
@@ -1016,12 +1015,12 @@
 | [0xd9034](0xd9034.c) | `<EXTERNAL>::thunk_EXT_FUN_1007e312` | QCA1023 补丁 0x25c98 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x1007e312，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
 | [0xd9040](0xd9040.c) | `<EXTERNAL>::thunk_EXT_FUN_1007db46` | QCA1023 补丁 0x25ca4 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x1007db46，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
 | [0xd904c](0xd904c.c) | `<EXTERNAL>::thunk_EXT_FUN_1007ad06` | QCA1023 补丁 0x25cb0 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x1007ad06，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
+| [0xd9058](0xd9058.c) | `<EXTERNAL>::thunk_EXT_FUN_1007e0fa` | QCA1023 补丁 0x25cbc 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x1007e0fa，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
 
 <a id="range-1000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0xd9058](0xd9058.c) | `<EXTERNAL>::thunk_EXT_FUN_1007e0fa` | QCA1023 补丁 0x25cbc 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x1007e0fa，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
 | [0xd9064](0xd9064.c) | `<EXTERNAL>::thunk_EXT_FUN_1007b06c` | QCA1023 补丁 0x25cc8 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x1007b06c，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
 | [0xd9070](0xd9070.c) | `<EXTERNAL>::thunk_EXT_FUN_1005e9f6` | QCA1023 补丁 0x25cd4 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x1005e9f6，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
 | [0xd907c](0xd907c.c) | `<EXTERNAL>::thunk_EXT_FUN_10035f1a` | QCA1023 补丁 0x25ce0 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x10035f1a，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
@@ -2021,12 +2020,12 @@
 | [0x11b438](0x11b438.c) | `<EXTERNAL>::thunk_EXT_FUN_1006939a` | QCA6125 补丁 0x55db8 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x1006939a，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
 | [0x11b444](0x11b444.c) | `<EXTERNAL>::thunk_EXT_FUN_1006a04c` | QCA6125 补丁 0x55dc4 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x1006a04c，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
 | [0x11b450](0x11b450.c) | `<EXTERNAL>::thunk_EXT_FUN_1006a90a` | QCA6125 补丁 0x55dd0 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x1006a90a，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
+| [0x11b45c](0x11b45c.c) | `<EXTERNAL>::thunk_EXT_FUN_10069664` | QCA6125 补丁 0x55ddc 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x10069664，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
 
 <a id="range-2000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x11b45c](0x11b45c.c) | `<EXTERNAL>::thunk_EXT_FUN_10069664` | QCA6125 补丁 0x55ddc 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x10069664，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
 | [0x11b468](0x11b468.c) | `<EXTERNAL>::thunk_EXT_FUN_1006f398` | QCA6125 补丁 0x55de8 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x1006f398，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
 | [0x11b474](0x11b474.c) | `<EXTERNAL>::thunk_EXT_FUN_10070cf6` | QCA6125 补丁 0x55df4 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x10070cf6，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |
 | [0x11b480](0x11b480.c) | `<EXTERNAL>::thunk_EXT_FUN_100baa1e` | QCA6125 补丁 0x55e00 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x100baa1e，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |

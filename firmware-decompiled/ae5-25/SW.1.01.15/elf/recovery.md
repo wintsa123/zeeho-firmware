@@ -18,3 +18,12 @@
 - libpng 16.2 的 [0x15a2c](b6dfd55f819111ef__libpng16.so.16.2.0/functions/0x15a2c.c) 由两张 TBB 表决定字符类别和状态转移。16.37 的 [0x4205643c](8a59b35734790d4f__libpng16.so.16.37.0/functions/0x4205643c.c)、[0x4205d788](8a59b35734790d4f__libpng16.so.16.37.0/functions/0x4205d788.c) 共用溢出处理，负阈值分别为 −2147483648 和 −2147483647。主机独立测试对照表字节遍历 512 种低位状态与 256 种输入，并检查定点范围、JSON 精度和消息前缀。未执行 ARM 固件。
 - cfg80211 的 [0x1e890](e0ed2ceca31a88c9__cfg80211.ko/functions/0x1e890.c) 与 [0x242a4](e0ed2ceca31a88c9__cfg80211.ko/functions/0x242a4.c) 在 CSDB 的 `af f3 14 80` 处停止。仅在独立分析副本用等宽占位重建后续控制流。原指令解码、寄存器掩码和索引访问均已核对，伪代码显式保留 CSDB 和原有 UDF 路径。
 - BusyBox 入口 [0x18f90](1d6ce8bd7601fb1b__busybox/functions/0x18f90.c)、find 参数处理 [0x25258](1d6ce8bd7601fb1b__busybox/functions/0x25258.c) 和 shell 命令分派 [0x4cde4](1d6ce8bd7601fb1b__busybox/functions/0x4cde4.c) 依调用链在退出处终止。按独立栈帧和只读函数指针拆出 [0x100f8](1d6ce8bd7601fb1b__busybox/functions/0x100f8.c)。另复核运行库的 [0xe2710](e50ebf498a5bfaac__libasan.so.5.0.0/functions/0xe2710.c)、[0x19440](54fef6a5cb3484fc__libCJsonObject.so.1.0.0/functions/0x19440.c) 以及 [0xe54c](15e4b5fa57299def__rtwpriv/functions/0xe54c.c)，分别在解析失败、抛出异常和线程退出时结束相应路径。
+
+## 旧版入口与链接槽复核
+
+本批从 `29198fd871c` 继续检查 ELF 索引。12 个从首条指令仍难判断的地址中，7 个是旧版 SQLite 导出未带模式，4 个需要启用 ARMv8 Thumb 扩展，1 个是错误使用 ARM 模式的 Protobuf 入口。逐一核对如下。
+
+- SQLite 的 [0x1d978](8fee5b8d6914b398__libsqlite3.so.0.8.6/functions/0x1d978.c) 返回节点地址。[调用方](8fee5b8d6914b398__libsqlite3.so.0.8.6/functions/0x1d9ac.c) 立即检查 r0，随后写入一对整数并把节点接到尾部。按原始字节复核的 1016 字节块留 8 字节给头部，能够容纳 63 个 16 字节节点。[0x2e67c](8fee5b8d6914b398__libsqlite3.so.0.8.6/functions/0x2e67c.c) 的两次向量写入重叠四字节，合计清零五个新项。[0x47570](8fee5b8d6914b398__libsqlite3.so.0.8.6/functions/0x47570.c) 在两条尾跳前分别弹出保存的寄存器。另见[值对象清理](8fee5b8d6914b398__libsqlite3.so.0.8.6/functions/0x27aec.c)、[递归语句处理](8fee5b8d6914b398__libsqlite3.so.0.8.6/functions/0x72284.c)和[参数包装](8fee5b8d6914b398__libsqlite3.so.0.8.6/functions/0x722fc.c)。
+- [Protobuf 双字段清理](0540a84069acf176__libprotobuf.so.8.0.0/functions/0x54770.c) 有七处直接调用。开头 `ADD.W` 先计算对象 +0x20，原来单列的 0x54774 依赖这条指令的 r3。第二个独立误识别项位于 libGbtsDriver.so 的 `.gnu.version_r`，0x151fc 为 libpthread.so.0 的名称索引。
+- [运算能力初始化](f17270f4d02e4ca6__libcrypto.so.1.1/functions/0x60000.c) 在辅助向量接口不可用时调用多组短指令。按原字节对照 ARMv8 Thumb 和 GNU objdump，六组各含一条计算或读计数器指令及一条返回。旧伪代码把四个向量运算的暂存值当成了整数返回值。
+- 对 9 个组件的 204 个旧待确认过程链接表入口，重新计算两条 ADD 与 LDR PC 的有效地址，匹配类型 22 的 `R_ARM_JUMP_SLOT`，核对动态符号在本件的实现地址。203 个为 ARM 入口，另 1 个从 Thumb BX PC 进入 ARM。注释记录静态实现位置，实际绑定以运行环境为准。

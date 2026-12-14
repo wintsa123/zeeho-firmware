@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 6,718 · 未确认 1,278 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 6,718 · 未确认 1,262 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 建议从 0x9d03c → 0x9d062 → 0x9d07c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -167,7 +167,7 @@
 | [0x93d9c](0x93d9c.c) | `testing::internal::GetFileSize` | 通过过程链接表转发对 testing::internal::GetFileSize 的调用。 | 已注释 | — |
 | [0x93da8](0x93da8.c) | `std::__detail::_Hash_node_base::_Hash_node_base` | 通过过程链接表转发对 std::\_\_detail::\_Hash\_node\_base::\_Hash\_node\_base 的调用。 | 已注释 | — |
 | [0x93db4](0x93db4.c) | `std::allocator_traits<std::allocator<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>>::deallocate` | 通过过程链接表转发对 std::allocator\_traits::deallocate 的调用。 | 已注释 | — |
-| [0x93dc0](0x93dc0.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo::TypeParameterizedTestSuiteInfo` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x93dc0](0x93dc0.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo::TypeParameterizedTestSuiteInfo` | 经 GOT 槽 0xec264 转发到 TypeParameterizedTestSuiteInfo，本件的实现位于 0xbac2e，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x93dcc](0x93dcc.c) | `std::allocator_traits<std::allocator<testing::TestSuite*>>::destroy<testing::TestSuite*>` | 通过过程链接表转发对 std::allocator\_traits::destroy 的调用。 | 已注释 | — |
 | [0x93dd8](0x93dd8.c) | `std::find_if<__gnu_cxx::__normal_iterator<testing::TestProperty*,std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>>,testing::internal::TestPropertyKeyIs>` | 通过过程链接表转发对 std::find\_if 的调用。 | 已注释 | — |
 | [0x93de4](0x93de4.c) | `std::__distance<char_const*>` | 通过过程链接表转发对 std::\_\_distance 的调用。 | 已注释 | — |
@@ -230,7 +230,7 @@
 | [0x94090](0x94090.c) | `std::forward<bool&>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
 | [0x9409c](0x9409c.c) | `std::unique_ptr<std::__cxx11::string,std::default_delete<std::__cxx11::string>>::unique_ptr<std::default_delete<std::__cxx11::string>,void>` | 通过过程链接表转发对 std::unique\_ptr::unique\_ptr 的调用。 | 已注释 | — |
 | [0x940a8](0x940a8.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_S_nothrow_relocate` | 通过过程链接表转发对 std::vector::\_S\_nothrow\_relocate 的调用。 | 已注释 | — |
-| [0x940b4](0x940b4.c) | `testing::internal::internal_stream_operator_without_lexical_name_lookup::StreamPrinter::PrintValue<unsigned_int,void,std::ostream&>` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x940b4](0x940b4.c) | `testing::internal::internal_stream_operator_without_lexical_name_lookup::StreamPrinter::PrintValue<unsigned_int,void,std::ostream&>` | 经 GOT 槽 0xec360 转发到 testing::internal::internal\_stream\_operator\_without\_lexical\_name\_lookup::StreamPrinter::PrintValue，本件的实现位于 0x9f330，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x940c0](0x940c0.c) | `std::move_iterator<testing::Environment**>::base` | 通过过程链接表转发对 std::move\_iterator::base 的调用。 | 已注释 | — |
 | [0x940cc](0x940cc.c) | `std::pair<std::__cxx11::string_const,unsigned_int>::~pair` | 通过过程链接表转发对 std::pair::\~pair 的调用。 | 已注释 | — |
 | [0x940d8](0x940d8.c) | `testing::internal::DeathTest::set_last_death_test_message` | 通过过程链接表转发对 testing::internal::DeathTest::set\_last\_death\_test\_message 的调用。 | 已注释 | — |
@@ -673,7 +673,7 @@
 | [0x95554](0x95554.c) | `testing::internal::BoolFromGTestEnv` | 通过过程链接表转发对 testing::internal::BoolFromGTestEnv 的调用。 | 已注释 | — |
 | [0x95560](0x95560.c) | `std::_Head_base<0u,std::__cxx11::string_const*,false>::_M_head` | 通过过程链接表转发对 std::\_Head\_base::\_M\_head 的调用。 | 已注释 | — |
 | [0x9556c](0x9556c.c) | `Aws::HttpOptions::~HttpOptions` | 通过过程链接表转发对 Aws::HttpOptions::\~HttpOptions 的调用。 | 已注释 | — |
-| [0x95578](0x95578.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>,void(*)(testing::TestInfo*)>(__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>,__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>,void(*)(testing::TestInfo*)))` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x95578](0x95578.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>,void(*)(testing::TestInfo*)>(__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>,__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>,void(*)(testing::TestInfo*)))` | 经 GOT 槽 0xeca4c 转发到 动态符号表指定的目标，本件的实现位于 0xc70fa，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x95584](0x95584.c) | `__gnu_cxx::__ops::_Iter_pred<testing::internal::TestSuiteNameIs>::~_Iter_pred` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_ops::\_Iter\_pred::\~\_Iter\_pred 的调用。 | 已注释 | — |
 | [0x95590](0x95590.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_S_relocate` | 通过过程链接表转发对 std::vector::\_S\_relocate 的调用。 | 已注释 | — |
 | [0x9559c](0x9559c.c) | `std::_Vector_base<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::_M_deallocate` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_deallocate 的调用。 | 已注释 | — |
@@ -1413,7 +1413,7 @@
 | [0x977e4](0x977e4.c) | `__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>::operator+` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::operator+ 的调用。 | 已注释 | — |
 | [0x977f0](0x977f0.c) | `std::forward<std::default_delete<std::__cxx11::string>>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
 | [0x977fc](0x977fc.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::push_back` | 通过过程链接表转发对 std::vector::push\_back 的调用。 | 已注释 | — |
-| [0x97808](0x97808.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo::TypeParameterizedTestSuiteInfo` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x97808](0x97808.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo::TypeParameterizedTestSuiteInfo` | 经 GOT 槽 0xed5d0 转发到 TypeParameterizedTestSuiteInfo，本件的实现位于 0xbd548，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x97814](0x97814.c) | `testing::internal::OsStackTraceGetter::OsStackTraceGetter` | 通过过程链接表转发对 testing::internal::OsStackTraceGetter::OsStackTraceGetter 的调用。 | 已注释 | — |
 | [0x97820](0x97820.c) | `__gnu_cxx::new_allocator<testing::TestProperty>::allocate` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::allocate 的调用。 | 已注释 | — |
 | [0x9782c](0x9782c.c) | `__gnu_cxx::__normal_iterator<testing::TestPartResult_const*,std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>>::__normal_iterator` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::\_\_normal\_iterator 的调用。 | 已注释 | — |
@@ -1535,10 +1535,10 @@
 | [0x97d9c](0x97d9c.c) | `std::__do_alloc_on_move<std::allocator<std::__cxx11::string>>` | 通过过程链接表转发对 std::\_\_do\_alloc\_on\_move 的调用。 | 已注释 | — |
 | [0x97da8](0x97da8.c) | `testing::internal::FilePath::MakeFileName` | 通过过程链接表转发对 testing::internal::FilePath::MakeFileName 的调用。 | 已注释 | — |
 | [0x97db4](0x97db4.c) | `testing::internal::ChopLowBits` | 通过过程链接表转发对 testing::internal::ChopLowBits 的调用。 | 已注释 | — |
-| [0x97dc0](0x97dc0.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::Environment*const*,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>,void(*)(testing::Environment*)>(__gnu_cxx::__normal_iterator<testing::Environment*const*,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>,__gnu_cxx::__normal_iterator<testing::Environment*const*,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>,void(*)(testing::Environment*)))` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x97dc0](0x97dc0.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::Environment*const*,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>,void(*)(testing::Environment*)>(__gnu_cxx::__normal_iterator<testing::Environment*const*,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>,__gnu_cxx::__normal_iterator<testing::Environment*const*,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>,void(*)(testing::Environment*)))` | 经 GOT 槽 0xed7b8 转发到 动态符号表指定的目标，本件的实现位于 0xc81e6，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x97dcc](0x97dcc.c) | `testing::internal::UnitTestImpl::random` | 通过过程链接表转发对 testing::internal::UnitTestImpl::random 的调用。 | 已注释 | — |
 | [0x97dd8](0x97dd8.c) | `std::__detail::_Insert_base<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_conjure_hashtable` | 通过过程链接表转发对 std::\_\_detail::\_Insert\_base::\_M\_conjure\_hashtable 的调用。 | 已注释 | — |
-| [0x97de4](0x97de4.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::~TypeParameterizedTestSuiteRegistry` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x97de4](0x97de4.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::~TypeParameterizedTestSuiteRegistry` | 经 GOT 槽 0xed7c4 转发到 testing::internal::TypeParameterizedTestSuiteRegistry::\~TypeParameterizedTestSuiteRegistry，本件的实现位于 0xbe0c8，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x97df0](0x97df0.c) | `<EXTERNAL>::std::__cxx11::string::append` | 通过过程链接表转发对 std::\_\_cxx11::string::append 的调用。 | 已注释 | — |
 | [0x97dfc](0x97dfc.c) | `std::move<std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>&>` | 通过过程链接表转发对 std::move 的调用。 | 已注释 | — |
 | [0x97e08](0x97e08.c) | `std::__get_helper<1u,std::default_delete<std::__cxx11::stringstream>>` | 通过过程链接表转发对 std::\_\_get\_helper 的调用。 | 已注释 | — |
@@ -1588,7 +1588,7 @@
 | [0x98018](0x98018.c) | `std::allocator<std::__detail::_Hash_node_base*>::~allocator` | 通过过程链接表转发对 std::allocator::\~allocator 的调用。 | 已注释 | — |
 | [0x98024](0x98024.c) | `testing::TestResult::increment_death_test_count` | 通过过程链接表转发对 testing::TestResult::increment\_death\_test\_count 的调用。 | 已注释 | — |
 | [0x98030](0x98030.c) | `testing::internal::GetCurrentExecutableName` | 通过过程链接表转发对 testing::internal::GetCurrentExecutableName 的调用。 | 已注释 | — |
-| [0x9803c](0x9803c.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,void(*)(testing::TestEventListener*)>(__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,void(*)(testing::TestEventListener*)))` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x9803c](0x9803c.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,void(*)(testing::TestEventListener*)>(__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,void(*)(testing::TestEventListener*)))` | 经 GOT 槽 0xed88c 转发到 动态符号表指定的目标，本件的实现位于 0xc74ee，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x98048](0x98048.c) | `std::_Head_base<1u,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>,true>::_M_head` | 通过过程链接表转发对 std::\_Head\_base::\_M\_head 的调用。 | 已注释 | — |
 | [0x98054](0x98054.c) | `<EXTERNAL>::operator.new[]` | 通过过程链接表转发对 operator.new\[\] 的调用。 | 已注释 | — |
 | [0x98060](0x98060.c) | `testing::Message::operator<<` | 通过过程链接表转发对 testing::Message::operator&lt;&lt; 的调用。 | 已注释 | — |
@@ -1871,7 +1871,7 @@
 | [0x98d5c](0x98d5c.c) | `std::__niter_base<std::pair<char_const*,std::__cxx11::string>*>` | 通过过程链接表转发对 std::\_\_niter\_base 的调用。 | 已注释 | — |
 | [0x98d68](0x98d68.c) | `testing::internal::MatcherBase<std::__cxx11::string>::~MatcherBase` | 通过过程链接表转发对 testing::internal::MatcherBase::\~MatcherBase 的调用。 | 已注释 | — |
 | [0x98d74](0x98d74.c) | `testing::internal::ForkingDeathTest::ForkingDeathTest` | 通过过程链接表转发对 testing::internal::ForkingDeathTest::ForkingDeathTest 的调用。 | 已注释 | — |
-| [0x98d80](0x98d80.c) | `testing::internal::DefaultPerThreadTestPartResultReporter::~DefaultPerThreadTestPartResultReporter` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x98d80](0x98d80.c) | `testing::internal::DefaultPerThreadTestPartResultReporter::~DefaultPerThreadTestPartResultReporter` | 经 GOT 槽 0xedcf8 转发到 testing::internal::DefaultPerThreadTestPartResultReporter::\~DefaultPerThreadTestPartResultReporter，本件的实现位于 0xd58b4，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x98d8c](0x98d8c.c) | `std::__copy_move_backward_a2<true,std::__cxx11::string*,std::__cxx11::string*>` | 通过过程链接表转发对 std::\_\_copy\_move\_backward\_a2 的调用。 | 已注释 | — |
 | [0x98d98](0x98d98.c) | `testing::internal::TestEventRepeater::TestEventRepeater` | 通过过程链接表转发对 testing::internal::TestEventRepeater::TestEventRepeater 的调用。 | 已注释 | — |
 | [0x98da4](0x98da4.c) | `testing::internal::DeathTestImpl::status` | 通过过程链接表转发对 testing::internal::DeathTestImpl::status 的调用。 | 已注释 | — |
@@ -2082,7 +2082,7 @@
 | [0x99704](0x99704.c) | `std::allocator_traits<std::allocator<double>>::max_size` | 通过过程链接表转发对 std::allocator\_traits::max\_size 的调用。 | 已注释 | — |
 | [0x99710](0x99710.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::push_back` | 通过过程链接表转发对 std::vector::push\_back 的调用。 | 已注释 | — |
 | [0x9971c](0x9971c.c) | `testing::internal::JsonUnitTestResultPrinter::PrintJsonTestSuite` | 通过过程链接表转发对 testing::internal::JsonUnitTestResultPrinter::PrintJsonTestSuite 的调用。 | 已注释 | — |
-| [0x99728](0x99728.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo::TypeParameterizedTestSuiteInfo` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x99728](0x99728.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo::TypeParameterizedTestSuiteInfo` | 经 GOT 槽 0xee030 转发到 TypeParameterizedTestSuiteInfo，本件的实现位于 0xd303c，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x99734](0x99734.c) | `__gnu_cxx::__normal_iterator<int*,std::vector<int,std::allocator<int>>>::base` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::base 的调用。 | 已注释 | — |
 | [0x99740](0x99740.c) | `std::lock_guard<std::mutex>::~lock_guard` | 通过过程链接表转发对 std::lock\_guard::\~lock\_guard 的调用。 | 已注释 | — |
 | [0x9974c](0x9974c.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::begin` | 通过过程链接表转发对 std::vector::begin 的调用。 | 已注释 | — |
@@ -2145,7 +2145,7 @@
 | [0x999f8](0x999f8.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::end` | 通过过程链接表转发对 std::vector::end 的调用。 | 已注释 | — |
 | [0x99a04](0x99a04.c) | `testing::internal::ComparisonBase<testing::internal::EqMatcher<std::__cxx11::string>,std::__cxx11::string,testing::internal::AnyEq>::ComparisonBase` | 通过过程链接表转发对 testing::internal::ComparisonBase::ComparisonBase 的调用。 | 已注释 | — |
 | [0x99a10](0x99a10.c) | `std::__copy_move_a2<true,testing::TestSuite**,testing::TestSuite**>` | 通过过程链接表转发对 std::\_\_copy\_move\_a2 的调用。 | 已注释 | — |
-| [0x99a1c](0x99a1c.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo::~TypeParameterizedTestSuiteInfo` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x99a1c](0x99a1c.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo::~TypeParameterizedTestSuiteInfo` | 经 GOT 槽 0xee12c 转发到 \~TypeParameterizedTestSuiteInfo，本件的实现位于 0xbd52e，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x99a28](0x99a28.c) | `std::_Vector_base<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>,std::allocator<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>>::_M_deallocate` | 通过过程链接表转发对 std::\_Vector\_base::\_M\_deallocate 的调用。 | 已注释 | — |
 | [0x99a34](0x99a34.c) | `std::distance<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 通过过程链接表转发对 std::distance 的调用。 | 已注释 | — |
 | [0x99a40](0x99a40.c) | `std::_Tuple_impl<1u,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::_Tuple_impl` | 通过过程链接表转发对 std::\_Tuple\_impl::\_Tuple\_impl 的调用。 | 已注释 | — |
@@ -2311,7 +2311,7 @@
 | [0x9a1c0](0x9a1c0.c) | `std::uninitialized_copy<std::move_iterator<char**>,char**>` | 通过过程链接表转发对 std::uninitialized\_copy 的调用。 | 已注释 | — |
 | [0x9a1cc](0x9a1cc.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_M_erase_at_end` | 通过过程链接表转发对 std::vector::\_M\_erase\_at\_end 的调用。 | 已注释 | — |
 | [0x9a1d8](0x9a1d8.c) | `__gnu_cxx::operator-` | 通过过程链接表转发对 \_\_gnu\_cxx::operator- 的调用。 | 已注释 | — |
-| [0x9a1e4](0x9a1e4.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,void(*)(testing::TestSuite*)>(__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,void(*)(testing::TestSuite*)))` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x9a1e4](0x9a1e4.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,void(*)(testing::TestSuite*)>(__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,void(*)(testing::TestSuite*)))` | 经 GOT 槽 0xee3c4 转发到 动态符号表指定的目标，本件的实现位于 0xc3f06，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x9a1f0](0x9a1f0.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::_M_realloc_insert<testing::Environment*const&>` | 通过过程链接表转发对 std::vector::\_M\_realloc\_insert 的调用。 | 已注释 | — |
 | [0x9a1fc](0x9a1fc.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_S_left` | 通过过程链接表转发对 std::\_Rb\_tree::\_S\_left 的调用。 | 已注释 | — |
 | [0x9a208](0x9a208.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_h2` | 通过过程链接表转发对 std::\_\_detail::\_Hash\_code\_base::\_M\_h2 的调用。 | 已注释 | — |
@@ -2495,7 +2495,7 @@
 | [0x9aa60](0x9aa60.c) | `std::map<std::__cxx11::string,unsigned_int,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::~map` | 通过过程链接表转发对 std::map::\~map 的调用。 | 已注释 | — |
 | [0x9aa6c](0x9aa6c.c) | `__gnu_cxx::new_allocator<unsigned_int>::~new_allocator` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::\~new\_allocator 的调用。 | 已注释 | — |
 | [0x9aa78](0x9aa78.c) | `__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>::operator--` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::operator-- 的调用。 | 已注释 | — |
-| [0x9aa84](0x9aa84.c) | `testing::internal::DefaultGlobalTestPartResultReporter::~DefaultGlobalTestPartResultReporter` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x9aa84](0x9aa84.c) | `testing::internal::DefaultGlobalTestPartResultReporter::~DefaultGlobalTestPartResultReporter` | 经 GOT 槽 0xee6a4 转发到 testing::internal::DefaultGlobalTestPartResultReporter::\~DefaultGlobalTestPartResultReporter，本件的实现位于 0xd5908，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x9aa90](0x9aa90.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::~vector` | 通过过程链接表转发对 std::vector::\~vector 的调用。 | 已注释 | — |
 | [0x9aa9c](0x9aa9c.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::clear` | 通过过程链接表转发对 std::vector::clear 的调用。 | 已注释 | — |
 | [0x9aaa8](0x9aaa8.c) | `testing::TestSuite::failed_test_count` | 通过过程链接表转发对 testing::TestSuite::failed\_test\_count 的调用。 | 已注释 | — |
@@ -2572,7 +2572,7 @@
 | [0x9adfc](0x9adfc.c) | `std::allocator_traits<std::allocator<std::__cxx11::string>>::destroy<std::__cxx11::string>` | 通过过程链接表转发对 std::allocator\_traits::destroy 的调用。 | 已注释 | — |
 | [0x9ae08](0x9ae08.c) | `std::_Tuple_impl<0u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>::_M_tail` | 通过过程链接表转发对 std::\_Tuple\_impl::\_M\_tail 的调用。 | 已注释 | — |
 | [0x9ae14](0x9ae14.c) | `std::allocator<int>::~allocator` | 通过过程链接表转发对 std::allocator::\~allocator 的调用。 | 已注释 | — |
-| [0x9ae20](0x9ae20.c) | `testing::internal::DefaultPerThreadTestPartResultReporter::DefaultPerThreadTestPartResultReporter` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x9ae20](0x9ae20.c) | `testing::internal::DefaultPerThreadTestPartResultReporter::DefaultPerThreadTestPartResultReporter` | 经 GOT 槽 0xee7d8 转发到 testing::internal::DefaultPerThreadTestPartResultReporter::DefaultPerThreadTestPartResultReporter，本件的实现位于 0xa7c4a，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x9ae2c](0x9ae2c.c) | `std::unique_ptr<testing::internal::StreamingListener::AbstractSocketWriter,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::~unique_ptr` | 通过过程链接表转发对 std::unique\_ptr::\~unique\_ptr 的调用。 | 已注释 | — |
 | [0x9ae38](0x9ae38.c) | `std::vector<double,std::allocator<double>>::_S_check_init_len` | 通过过程链接表转发对 std::vector::\_S\_check\_init\_len 的调用。 | 已注释 | — |
 | [0x9ae44](0x9ae44.c) | `std::get<0u,testing::internal::MatcherBase<std::__cxx11::string>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>` | 通过过程链接表转发对 std::get 的调用。 | 已注释 | — |
@@ -2633,7 +2633,7 @@
 | [0x9b0d8](0x9b0d8.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::vector` | 通过过程链接表转发对 std::vector::vector 的调用。 | 已注释 | — |
 | [0x9b0e4](0x9b0e4.c) | `std::_Vector_base<double,std::allocator<double>>::_Vector_impl::~_Vector_impl` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_impl::\~\_Vector\_impl 的调用。 | 已注释 | — |
 | [0x9b0f0](0x9b0f0.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_S_left` | 通过过程链接表转发对 std::\_Rb\_tree::\_S\_left 的调用。 | 已注释 | — |
-| [0x9b0fc](0x9b0fc.c) | `testing::internal::DefaultGlobalTestPartResultReporter::DefaultGlobalTestPartResultReporter` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x9b0fc](0x9b0fc.c) | `testing::internal::DefaultGlobalTestPartResultReporter::DefaultGlobalTestPartResultReporter` | 经 GOT 槽 0xee8cc 转发到 testing::internal::DefaultGlobalTestPartResultReporter::DefaultGlobalTestPartResultReporter，本件的实现位于 0xa7bc8，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x9b108](0x9b108.c) | `testing::internal::TestPropertyKeyIs::~TestPropertyKeyIs` | 通过过程链接表转发对 testing::internal::TestPropertyKeyIs::\~TestPropertyKeyIs 的调用。 | 已注释 | — |
 | [0x9b114](0x9b114.c) | `std::forward<testing::TestProperty>` | 通过过程链接表转发对 std::forward 的调用。 | 已注释 | — |
 | [0x9b120](0x9b120.c) | `std::_Vector_base<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_Vector_base` | 通过过程链接表转发对 std::\_Vector\_base::\_Vector\_base 的调用。 | 已注释 | — |
@@ -2852,7 +2852,7 @@
 | [0x9bb1c](0x9bb1c.c) | `__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::operator*` | 通过过程链接表转发对 \_\_gnu\_cxx::\_\_normal\_iterator::operator\* 的调用。 | 已注释 | — |
 | [0x9bb28](0x9bb28.c) | `std::_Destroy_aux<true>::__destroy<testing::TestInfo**>` | 通过过程链接表转发对 std::\_Destroy\_aux::\_\_destroy 的调用。 | 已注释 | — |
 | [0x9bb34](0x9bb34.c) | `std::_Head_base<1u,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>,true>::_M_head` | 通过过程链接表转发对 std::\_Head\_base::\_M\_head 的调用。 | 已注释 | — |
-| [0x9bb40](0x9bb40.c) | `(*std::for_each<std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>,void(*)(testing::Environment*)>(std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>,std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>,void(*)(testing::Environment*)))` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x9bb40](0x9bb40.c) | `(*std::for_each<std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>,void(*)(testing::Environment*)>(std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>,std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>,void(*)(testing::Environment*)))` | 经 GOT 槽 0xeec38 转发到 动态符号表指定的目标，本件的实现位于 0xc32b2，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x9bb4c](0x9bb4c.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_erase` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_erase 的调用。 | 已注释 | — |
 | [0x9bb58](0x9bb58.c) | `__gnu_cxx::new_allocator<testing::TestProperty>::construct<testing::TestProperty,testing::TestProperty>` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::construct 的调用。 | 已注释 | — |
 | [0x9bb64](0x9bb64.c) | `std::iter_swap<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>` | 通过过程链接表转发对 std::iter\_swap 的调用。 | 已注释 | — |
@@ -3225,7 +3225,7 @@
 | [0x9cc5c](0x9cc5c.c) | `__gnu_cxx::new_allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>::deallocate` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::deallocate 的调用。 | 已注释 | — |
 | [0x9cc68](0x9cc68.c) | `std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>>::~allocator` | 通过过程链接表转发对 std::allocator::\~allocator 的调用。 | 已注释 | — |
 | [0x9cc74](0x9cc74.c) | `testing::internal::Arguments::~Arguments` | 通过过程链接表转发对 testing::internal::Arguments::\~Arguments 的调用。 | 已注释 | — |
-| [0x9cc80](0x9cc80.c) | `testing::internal::internal_stream_operator_without_lexical_name_lookup::StreamPrinter::PrintValue<unsigned_long_long,void,std::ostream&>` | 功能未能确认；位于过程链接表，负责转发调用。 | 待确认 | — |
+| [0x9cc80](0x9cc80.c) | `testing::internal::internal_stream_operator_without_lexical_name_lookup::StreamPrinter::PrintValue<unsigned_long_long,void,std::ostream&>` | 经 GOT 槽 0xef1f8 转发到 testing::internal::internal\_stream\_operator\_without\_lexical\_name\_lookup::StreamPrinter::PrintValue，本件的实现位于 0x9f312，实际绑定由动态链接器决定。 | 已确认（静态） | — |
 | [0x9cc8c](0x9cc8c.c) | `std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<double,std::allocator<double>>*,unsigned_int,std::vector<double,std::allocator<double>>>` | 通过过程链接表转发对 std::\_\_uninitialized\_fill\_n::\_\_uninit\_fill\_n 的调用。 | 已注释 | — |
 | [0x9cc98](0x9cc98.c) | `std::_Head_base<0u,testing::internal::DeathTestFactory*,false>::_M_head` | 通过过程链接表转发对 std::\_Head\_base::\_M\_head 的调用。 | 已注释 | — |
 | [0x9cca4](0x9cca4.c) | `__gnu_cxx::new_allocator<testing::TestProperty>::deallocate` | 通过过程链接表转发对 \_\_gnu\_cxx::new\_allocator::deallocate 的调用。 | 已注释 | — |

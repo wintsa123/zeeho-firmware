@@ -1,4 +1,4 @@
-// 功能：功能未能确认；位于过程链接表，负责转发调用。
+// 功能：经 GOT 槽 0x348eb8 转发到 动态符号表指定的目标，本件的实现位于 0x2d6d86，实际绑定由动态链接器决定。
 // 名称：(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*&&std::forward<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>)>(std::remove_reference<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>)>::type&))
 // 地址：0x1b7f10
 // 组件：libaws-cpp-sdk-s3.so
