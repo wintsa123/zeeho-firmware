@@ -230,6 +230,8 @@ def component(c, diag, pages, review):
     edges.sort(key=lambda pair: pair[0] not in picks)
     calls = ' · '.join(link(a,'functions/') + ' → ' + link(b,'functions/') for a,b in edges[:5])
     refs = '[全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)'
+    if (base / 'dialog-review.md').is_file():
+        refs += ' · [弹窗与按键反馈](dialog-review.md)'
     if (base / 'callbacks.md').is_file():
         refs += ' · [回调表](callbacks.md)'
     pages[base] = [f'# {title}', '[上级分类](../README.md) · ' + refs, summary(stats),

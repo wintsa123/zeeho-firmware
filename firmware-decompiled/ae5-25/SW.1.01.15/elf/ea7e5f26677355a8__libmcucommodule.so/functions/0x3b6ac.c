@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x66「前后胎压传感器低电量报警」。本槽不主动隐藏。
 // 名称：slots_front_and_rear_tire_pressure_sensor_low_battery_fault
 // 地址：0x3b6ac
 // 组件：libmcucommodule.so
@@ -51,6 +51,7 @@ DialogControl::slots_front_and_rear_tire_pressure_sensor_low_battery_fault
   QDebug::~QDebug(aQStack_54);
   if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_0006ad94);
+    // 0x3b7a6 传入提示编号和子项 0，0x6ad94 对应「前后胎压传感器低电量报警」。
     showFlault(this,0x66,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

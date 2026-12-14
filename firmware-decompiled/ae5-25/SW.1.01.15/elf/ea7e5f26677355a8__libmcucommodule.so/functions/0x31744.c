@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：把五个 32 位字组成的配置复制到对象 +0x3d 至 +0x50。车型字节 +0x3f 对应配置内偏移 2。
 // 名称：slots_setConfigWord
 // 地址：0x31744
 // 组件：libmcucommodule.so
@@ -24,6 +24,7 @@ void DialogControl::slots_setConfigWord
   local_c = param_2;
   uStack_8 = param_3;
   local_4 = param_4;
+  // 前 12 字节来自寄存器，剩余 8 字节来自调用栈。
   puVar3 = (undefined4 *)(param_1 + 0x3d);
   do {
     puVar4 = puVar3 + 2;

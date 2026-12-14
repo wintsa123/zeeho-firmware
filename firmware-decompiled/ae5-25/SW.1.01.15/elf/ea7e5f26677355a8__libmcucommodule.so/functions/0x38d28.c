@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：把锁车与充电相关的两个布尔输入依次保存到 +0x5f、+0x60，供 0x33144 过滤弹窗请求。
 // 名称：getLockAndCharge
 // 地址：0x38d28
 // 组件：libmcucommodule.so

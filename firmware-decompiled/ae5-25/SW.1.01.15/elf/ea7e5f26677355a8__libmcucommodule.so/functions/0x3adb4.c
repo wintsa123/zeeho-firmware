@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x61「BMS故障」。在允许的配置下输入零则请求隐藏。
 // 名称：slots_bms_fault
 // 地址：0x3adb4
 // 组件：libmcucommodule.so
@@ -51,6 +51,7 @@ void __thiscall DialogControl::slots_bms_fault(DialogControl *this,int param_1)
     }
     else {
       QString::QString((QString *)&local_3c,&DAT_0006aa92);
+      // 0x3af54 传入提示编号和子项 0，0x6aa92 对应「BMS故障」。
       showFlault(this,0x61,0,(QString *)&local_3c);
       QString::~QString((QString *)&local_3c);
     }

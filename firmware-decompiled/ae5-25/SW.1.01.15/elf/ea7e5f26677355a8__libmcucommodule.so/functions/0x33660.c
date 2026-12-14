@@ -1,4 +1,4 @@
-// 功能：DialogControl：隐藏 Fault。
+// 功能：按编号隐藏弹窗。若匹配当前编号，调用 +0x28 对象虚表 +0x30，否则从待处理列表中删除首个匹配项。
 // 名称：hideFault
 // 地址：0x33660
 // 组件：libmcucommodule.so

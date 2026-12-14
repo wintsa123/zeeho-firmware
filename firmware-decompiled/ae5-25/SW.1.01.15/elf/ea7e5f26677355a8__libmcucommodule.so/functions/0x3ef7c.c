@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：记录仪表主题布尔状态并以单字节保存到对象 +0x58，没有在本槽中切换主题。
 // 名称：getBaseWidgetTheme
 // 地址：0x3ef7c
 // 组件：libmcucommodule.so

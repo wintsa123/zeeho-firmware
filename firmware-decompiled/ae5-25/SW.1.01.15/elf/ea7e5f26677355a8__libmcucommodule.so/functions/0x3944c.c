@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入等于 1 时请求弹窗 0x52「智能服务续费」。本槽不主动隐藏。
 // 名称：slots_smart_service_renew
 // 地址：0x3944c
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_smart_service_renew(DialogControl *this,int
   QDebug::~QDebug(aQStack_54);
   if (param_1 == 1) {
     QString::QString((QString *)&local_3c,&DAT_0006a016);
+    // 0x39546 传入提示编号和子项 0，0x6a016 对应「智能服务续费」。
     showFlault(this,0x52,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

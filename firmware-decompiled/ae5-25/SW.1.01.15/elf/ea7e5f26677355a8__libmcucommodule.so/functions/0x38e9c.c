@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入等于 1 时请求弹窗 0x4e「OTA失败提醒」。本槽不主动隐藏。
 // 名称：slots_ota_failed
 // 地址：0x38e9c
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_ota_failed(DialogControl *this,int param_1)
   QDebug::~QDebug(aQStack_54);
   if (param_1 == 1) {
     QString::QString((QString *)&local_3c,&DAT_00069e3c);
+    // 0x38f96 传入提示编号和子项 0，0x69e3c 对应「OTA失败提醒」。
     showFlault(this,0x4e,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

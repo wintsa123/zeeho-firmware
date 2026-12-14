@@ -1,4 +1,4 @@
-// 功能：MCUCOMModule：解析 byte_vector_value。
+// 功能：按属性编号选择字节向量处理函数。0x21709600 转入动力电池接收，0x21709602 转入故障列表接收。
 // 名称：parse_byte_vector_value
 // 地址：0x5e138
 // 组件：libmcucommodule.so
@@ -278,6 +278,7 @@ MCUCOMModule::parse_byte_vector_value
     }
     else {
       switch(param_1) {
+      // 复制收到的向量，0x5e3c2 经 0x2d7a0 转入 0x4796c 校验 16 字节长度。
       case 0x21709600:
         std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
                   ((vector<unsigned_char,std::allocator<unsigned_char>> *)&local_a0,param_5);
@@ -290,6 +291,7 @@ MCUCOMModule::parse_byte_vector_value
         mcucom_rx_weather_festival_handle
                   (this,(vector<unsigned_char,std::allocator<unsigned_char>> *)&local_a0);
         break;
+      // 0x5e3d6 经 0x2de38 调用 0x48080 更新故障缓存。
       case 0x21709602:
         std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
                   ((vector<unsigned_char,std::allocator<unsigned_char>> *)&local_a0,param_5);

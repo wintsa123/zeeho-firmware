@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型字节 +0x3f 等于 0x1b 且输入等于 1 时请求弹窗 0x40「座垫开启」。本槽不主动隐藏。
 // 名称：slots_seat_open
 // 地址：0x376f0
 // 组件：libmcucommodule.so
@@ -48,6 +48,7 @@ void __thiscall DialogControl::slots_seat_open(DialogControl *this,int param_1)
   if (this[0x3f] == (DialogControl)0x1b) {
     if (param_1 == 1) {
       QString::QString((QString *)&local_3c,&DAT_00069603);
+      // 0x37892 传入提示编号和子项 0，0x69603 对应「座垫开启」。
       showFlault(this,0x40,0,(QString *)&local_3c);
       QString::~QString((QString *)&local_3c);
     }

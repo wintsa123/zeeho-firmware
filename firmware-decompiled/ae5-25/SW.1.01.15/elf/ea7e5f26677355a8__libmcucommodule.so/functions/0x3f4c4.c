@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：配置 +0x4e 的位 3 置位且输入非零时请求弹窗 0x84「检测到车辆异动，已推送通知车主」。未满足显示条件则请求隐藏。
 // 名称：slots_vehicleAbnormalAlarm
 // 地址：0x3f4c4
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_vehicleAbnormalAlarm(DialogControl *this,in
   QDebug::~QDebug(aQStack_54);
   if (((int)((uint)(byte)this[0x4e] << 0x1c) < 0) && (param_1 != 0)) {
     QString::QString((QString *)&local_3c,&DAT_0006c1b9);
+    // 0x3f5c6 传入提示编号和子项 0，0x6c1b9 对应「检测到车辆异动，已推送通知车主」。
     showFlault(this,0x84,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

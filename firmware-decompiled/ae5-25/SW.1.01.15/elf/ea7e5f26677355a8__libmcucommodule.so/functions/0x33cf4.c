@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x29「充电中请勿操作车辆」。本槽不主动隐藏。
 // 名称：slots_pull_the_charger_and_power
 // 地址：0x33cf4
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_pull_the_charger_and_power(DialogControl *t
   QDebug::~QDebug(aQStack_54);
   if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_00068631);
+    // 0x33dee 传入提示编号和子项 0，0x68631 对应「充电中请勿操作车辆」。
     showFlault(this,0x29,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x6d「右转向灯故障」。本槽不主动隐藏。
 // 名称：slots_turn_right_signal_fault
 // 地址：0x3c99c
 // 组件：libmcucommodule.so
@@ -48,6 +48,7 @@ void __thiscall DialogControl::slots_turn_right_signal_fault(DialogControl *this
   if (this[0x3f] == (DialogControl)0x1b) {
     if (param_1 != 0) {
       QString::QString((QString *)&local_3c,&DAT_0006b3f7);
+      // 0x3cb3e 传入提示编号和子项 0，0x6b3f7 对应「右转向灯故障」。
       showFlault(this,0x6d,0,(QString *)&local_3c);
       QString::~QString((QString *)&local_3c);
     }

@@ -1,4 +1,4 @@
-// 功能：DialogControl：显示 Flault。
+// 功能：创建弹窗记录。+0x5f 为零、+0x60 非零或记录类型为 2 时才继续。当前编号为负时保存记录并显示，否则转交 +0x28 对象的虚表方法。
 // 名称：showFlault
 // 地址：0x33144
 // 组件：libmcucommodule.so

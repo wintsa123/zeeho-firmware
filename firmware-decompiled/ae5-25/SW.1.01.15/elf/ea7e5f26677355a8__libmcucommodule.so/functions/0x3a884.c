@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x5e「后轮胎压传感器失效」。本槽不主动隐藏。
 // 名称：slots_rear_tire_pressure_sensor_invalid
 // 地址：0x3a884
 // 组件：libmcucommodule.so
@@ -48,6 +48,7 @@ DialogControl::slots_rear_tire_pressure_sensor_invalid(DialogControl *this,int p
   QDebug::~QDebug(aQStack_54);
   if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_0006a88b);
+    // 0x3a97e 传入提示编号和子项 0，0x6a88b 对应「后轮胎压传感器失效」。
     showFlault(this,0x5e,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

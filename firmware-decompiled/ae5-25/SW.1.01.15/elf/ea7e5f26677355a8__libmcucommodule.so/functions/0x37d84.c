@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入等于 1 时请求弹窗 0x44「请停车下电」。本槽不主动隐藏。
 // 名称：slots_park_and_power_off
 // 地址：0x37d84
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_park_and_power_off(DialogControl *this,int 
   QDebug::~QDebug(aQStack_54);
   if (param_1 == 1) {
     QString::QString((QString *)&local_3c,&DAT_0006981d);
+    // 0x37e7e 传入提示编号和子项 0，0x6981d 对应「请停车下电」。
     showFlault(this,0x44,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

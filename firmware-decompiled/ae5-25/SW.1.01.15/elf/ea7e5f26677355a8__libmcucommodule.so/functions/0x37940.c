@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入等于 1 时请求弹窗 0x41「密码钥匙设置成功」。本槽不主动隐藏。
 // 名称：slots_password_set_success
 // 地址：0x37940
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_password_set_success(DialogControl *this,in
   QDebug::~QDebug(aQStack_54);
   if (param_1 == 1) {
     QString::QString((QString *)&local_3c,&DAT_00069681);
+    // 0x37a3a 传入提示编号和子项 0，0x69681 对应「密码钥匙设置成功」。
     showFlault(this,0x41,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

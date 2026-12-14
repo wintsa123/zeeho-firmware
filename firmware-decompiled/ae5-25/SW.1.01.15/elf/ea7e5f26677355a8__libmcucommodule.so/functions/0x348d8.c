@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：配置 +0x4e 的位 5 置位且输入非零时请求弹窗 0x21「ABS系统故障」。未满足显示条件且车型为 0x1b 时请求隐藏。
 // 名称：slots_abs_fault
 // 地址：0x348d8
 // 组件：libmcucommodule.so
@@ -50,6 +50,7 @@ void __thiscall DialogControl::slots_abs_fault(DialogControl *this,int param_1)
   QDebug::~QDebug(aQStack_58);
   if (((int)((uint)(byte)this[0x4e] << 0x1a) < 0) && (param_1 != 0)) {
     QString::QString((QString *)&local_3c,&DAT_000687a8);
+    // 0x34a02 传入提示编号和子项 0，0x687a8 对应「ABS系统故障」。
     showFlault(this,0x21,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

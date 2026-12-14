@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：比较前后轮胎压传感器学习状态，只有从已学习变为未学习时才请求对应提示。前轮 0x80、后轮 0x81、两轮均未学习 0x82，随后保存两项状态。
 // 名称：slots_getDeviceIdLearn
 // 地址：0x3ea44
 // 组件：libmcucommodule.so
@@ -73,6 +73,7 @@ void __thiscall DialogControl::slots_getDeviceIdLearn(DialogControl *this,bool p
   }
   QString::~QString((QString *)&local_3c);
 LAB_0003ebfc:
+  // 保存新状态，同样的未学习通知不会重复触发。
   this[0x5d] = (DialogControl)param_1;
   this[0x5e] = (DialogControl)param_2;
   return;

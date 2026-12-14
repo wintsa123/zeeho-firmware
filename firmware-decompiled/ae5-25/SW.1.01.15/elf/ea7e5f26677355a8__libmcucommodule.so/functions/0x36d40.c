@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x3a「电机过温警告」。本槽不主动隐藏。
 // 名称：slots_motor_over_temperature_warn
 // 地址：0x36d40
 // 组件：libmcucommodule.so
@@ -70,6 +70,7 @@ void __thiscall DialogControl::slots_motor_over_temperature_warn(DialogControl *
   }
   else if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_00069336);
+    // 0x36ee2 传入提示编号和子项 0，0x69336 对应「电机过温警告」。
     showFlault(this,0x3a,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

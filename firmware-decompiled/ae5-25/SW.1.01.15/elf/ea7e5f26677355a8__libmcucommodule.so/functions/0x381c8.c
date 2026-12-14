@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入等于 1 时请求弹窗 0x47「功能关闭失败」。本槽不主动隐藏，符号含 successfully，原件引用的文本却表示失败。
 // 名称：slots_function_closed_successfully
 // 地址：0x381c8
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_function_closed_successfully(DialogControl 
   QDebug::~QDebug(aQStack_54);
   if (param_1 == 1) {
     QString::QString((QString *)&local_3c,&DAT_000699c7);
+    // 0x382c2 传入提示编号和子项 0，0x699c7 对应「功能关闭失败」。
     showFlault(this,0x47,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

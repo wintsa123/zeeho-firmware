@@ -4,7 +4,7 @@
 
 [上级目录](../README.md)
 
-正文 324,980 · 未确认 134,601 · 截断正文 229 · 无正文 117 · 候选 3,398 · 原始警告 4,067 · 已解释 1 · 剩余疑点 4,066
+正文 324,981 · 未确认 134,492 · 截断正文 229 · 无正文 117 · 候选 3,398 · 原始警告 4,067 · 已解释 1 · 剩余疑点 4,066
 
 AE5i · SW.1.01.15 · ARM:LE:32:v8
 
@@ -415,7 +415,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libHStateMachine.so.2.0.3 · e9c896da69be](e9c896da69be1314__libHStateMachine.so.2.0.3/README.md) | 共享库 · shutdown、\~base、enter | 392 | 84 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [mdnsd · ea2963047f03](ea2963047f03c1b8__mdnsd/README.md) | 用户态程序 · entry、recv、strlen | 632 | 497 | 0 | 0 | 0 | 10 | 0 | 10 |
 | [libqgenericbearer.so · ea2c52f86fab](ea2c52f86fab7715__libqgenericbearer.so/README.md) | 共享库 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libmcucommodule.so · ea7e5f266773](ea7e5f26677355a8__libmcucommodule.so/README.md) | MCU 通信及报文分派 | 1985 | 252 | 0 | 0 | 0 | 7 | 0 | 7 |
+| [libmcucommodule.so · ea7e5f266773](ea7e5f26677355a8__libmcucommodule.so/README.md) | MCU 通信及报文分派 | 1986 | 143 | 0 | 0 | 0 | 7 | 0 | 7 |
 | [libeasyconnectmodule.so · ea9a04b782ea](ea9a04b782eae5c3__libeasyconnectmodule.so/README.md) | 投屏连接与显示 | 751 | 84 | 0 | 0 | 0 | 29 | 0 | 29 |
 | [libturbojpeg.so.0.1.0 · ead73ac29f35](ead73ac29f3515b8__libturbojpeg.so.0.1.0/README.md) | 共享库 · tjAlloc、TJBUFSIZEYUV、tjEncodeYUV2 | 352 | 283 | 0 | 0 | 0 | 17 | 0 | 17 |
 | [libspfileplayer.so · ebd278781ca7](ebd278781ca7e1b1__libspfileplayer.so/README.md) | 共享库 · readyToRun、PE\_Open、PE\_Play | 286 | 21 | 0 | 0 | 0 | 125 | 0 | 125 |

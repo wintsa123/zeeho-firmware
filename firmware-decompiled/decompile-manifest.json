@@ -7,11 +7,11 @@
   "legacy_entries": 400270,
   "component_count": 464,
   "counts": {
-    "written": 358781,
+    "written": 358782,
     "external": 38034,
-    "entries": 397093,
-    "functions": 358781,
-    "unconfirmed": 160919,
+    "entries": 397094,
+    "functions": 358782,
+    "unconfirmed": 160808,
     "truncated": 561,
     "candidates": 3398,
     "truncated_bodies": 397,
@@ -20,17 +20,17 @@
     "failed": 165,
     "misidentified": 113,
     "stops_only": 164,
-    "valid_non_candidate": 355383,
-    "annotated": 358781,
+    "valid_non_candidate": 355384,
+    "annotated": 358782,
     "annotation_coverage_percent": 100
   },
   "by_group": {
     "elf": {
-      "written": 324980,
+      "written": 324981,
       "external": 38034,
-      "entries": 363137,
-      "functions": 324980,
-      "unconfirmed": 134601,
+      "entries": 363138,
+      "functions": 324981,
+      "unconfirmed": 134492,
       "truncated": 346,
       "candidates": 3398,
       "truncated_bodies": 229,
@@ -68,7 +68,7 @@
       "failed": 24,
       "entries": 31224,
       "functions": 31192,
-      "unconfirmed": 23861,
+      "unconfirmed": 23859,
       "truncated": 85,
       "candidates": 0,
       "truncated_bodies": 62,
@@ -98,7 +98,7 @@
     "failed": 165,
     "misidentified": 109,
     "legacy": 35,
-    "added": 1404
+    "added": 1405
   },
   "body_sources": {
     "fresh": 357237,
@@ -106,14 +106,14 @@
     "thumb": 22,
     "legacy": 35,
     "section": 31,
-    "independent": 1375,
+    "independent": 1376,
     "angr": 2,
     "raw": 7
   },
   "diagnostics": {
     "output": "function-diagnostics.tsv",
-    "sha256": "5d7da278e1e2353752000922811a927b6cbd2066495ec5714cfa64ea708c6ee2",
-    "rows": 41209,
+    "sha256": "1b3b0461c1fed6bb22bcb6fdb61b435417000eeed5e75debac2757c0036faf30",
+    "rows": 41210,
     "legacy_results": {
       "truncated": {
         "external": 38947,
@@ -17324,7 +17324,7 @@
         "elf_entry": "0x1fda8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/ea7e5f26677355a8__libmcucommodule.so/decompile-index.json",
-      "index_sha256": "90d4547b87581ff69b772b7974b099dea2a70f530473abc584203086d5a48605",
+      "index_sha256": "1b606d9a5c21cae5490994c680ca1fca5dc57f12c64315514b680735c80a0e0c",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spapp/lib/module/default/libmcucommodule.so.c"
       ],
@@ -17333,18 +17333,20 @@
       "fresh_entries": 2255,
       "comparison": {
         "identical": 1985,
-        "external": 270
+        "external": 270,
+        "added": 1
       },
       "function_counts": {
-        "written": 1985,
+        "written": 1986,
         "external": 270,
-        "entries": 2255,
-        "functions": 1985,
-        "unconfirmed": 252,
+        "entries": 2256,
+        "functions": 1986,
+        "unconfirmed": 143,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 1985
+        "fresh": 1985,
+        "independent": 1
       },
       "body_details": {
         "candidates": 0,
@@ -18977,7 +18979,7 @@
         "input_sha256": "6bf63fbd7485ea1023d34ed7090304278c5ec716a3db674ace2d7fd466f481f7"
       },
       "index_file": "ae5-25/SW.1.01.15/firmware/gd32/decompile-index.json",
-      "index_sha256": "e83b108fb840c426e0867768eec4e0151ff9875c1131d1a35ec66546cebe2af3",
+      "index_sha256": "b8e1e0bea2efc9a814d843eda7ae6074ba22911718e6dd01d809acd0a2309897",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/firmware/GD32_APP.c"
       ],
@@ -18993,7 +18995,7 @@
         "written": 2677,
         "entries": 2677,
         "functions": 2677,
-        "unconfirmed": 94,
+        "unconfirmed": 92,
         "truncated": 0
       },
       "body_sources": {
@@ -19933,8 +19935,8 @@
   ],
   "entry_review": {
     "output": "entry-review.tsv",
-    "sha256": "57c6024a30dffff255684f70b38d39d3af8989b2233decab5d52076792a58edc",
-    "rows": 162463,
+    "sha256": "e60306441b07a7dd5288693ba547997e3be722ef459edbb9f75af5ce2322a55d",
+    "rows": 162352,
     "baseline": "04a09b08142dfd478f6b8beeece816d7a11ea18f",
     "retries": 565
   }

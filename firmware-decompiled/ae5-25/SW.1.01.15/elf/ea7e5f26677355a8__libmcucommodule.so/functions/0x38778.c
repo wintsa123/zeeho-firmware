@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入等于 1 时请求弹窗 0x4b「蓝牙连接失败」。本槽不主动隐藏。
 // 名称：slots_bluetooth_connect_failed
 // 地址：0x38778
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_bluetooth_connect_failed(DialogControl *thi
   QDebug::~QDebug(aQStack_54);
   if (param_1 == 1) {
     QString::QString((QString *)&local_3c,&DAT_00069be1);
+    // 0x38872 传入提示编号和子项 0，0x69be1 对应「蓝牙连接失败」。
     showFlault(this,0x4b,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

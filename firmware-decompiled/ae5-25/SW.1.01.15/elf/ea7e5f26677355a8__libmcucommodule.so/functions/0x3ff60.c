@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：按键反馈超时后清除对象 +0x7c 的掩码，使后来的状态通知跳过 0x88 弹窗请求。
 // 名称：slots_customizeKeyFeedbackTimeout
 // 地址：0x3ff60
 // 组件：libmcucommodule.so

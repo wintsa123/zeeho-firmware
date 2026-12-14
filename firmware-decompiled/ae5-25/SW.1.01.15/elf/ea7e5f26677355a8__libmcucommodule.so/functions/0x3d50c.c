@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型为 0x80、0x81、0x19 或 0x1b 且输入非零时请求弹窗 0x73「动力系统故障」。在允许的配置下输入零则请求隐藏。
 // 名称：slots_mcu_fault
 // 地址：0x3d50c
 // 组件：libmcucommodule.so
@@ -51,6 +51,7 @@ void __thiscall DialogControl::slots_mcu_fault(DialogControl *this,int param_1)
     }
     else {
       QString::QString((QString *)&local_3c,&DAT_0006b765);
+      // 0x3d6b8 传入提示编号和子项 0，0x6b765 对应「动力系统故障」。
       showFlault(this,0x73,0,(QString *)&local_3c);
       QString::~QString((QString *)&local_3c);
     }

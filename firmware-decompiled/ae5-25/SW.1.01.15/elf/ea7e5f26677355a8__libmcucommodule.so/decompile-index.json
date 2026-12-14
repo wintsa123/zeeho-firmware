@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 1985,
+    "written": 1986,
     "external": 270,
-    "entries": 2255,
-    "functions": 1985,
-    "unconfirmed": 252,
+    "entries": 2256,
+    "functions": 1986,
+    "unconfirmed": 143,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -10716,9 +10716,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_setConfigWord",
       "relative_path": "functions/0x31744.c",
-      "sha256": "8708035ff2b5fd08ca93f59bcf527ebbf22509a4328827375bcbd09523f356c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e7864a6974c513ddeb9769c2dd833740c3208315d705ea32aa612b00bc8728e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3174c 暂存 r1 至 r3，0x31756 至 0x31766 两轮各写 8 字节，0x31770 补写 4 字节"
     },
     {
       "address": "0x31774",
@@ -11000,9 +11001,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::bindMcuModule",
       "relative_path": "functions/0x31fe4.c",
-      "sha256": "2f644b4553e047eb27a890b47fae7d12811c45ef83774c421e0f3bb21c0377e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "60ab887ab36fa825888ecdae297b78a45fb4d8800a01feda3d9662f9467fdc37",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x32e72 至 0x32e7a 写入 Thumb 指针 0x3f8a1 与对象，0x32ea2 设置 1000 毫秒，0x32eb2 读取当前编号"
     },
     {
       "address": "0x32ef4",
@@ -11071,8 +11073,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::showFlault",
       "relative_path": "functions/0x33144.c",
-      "sha256": "b057f2528aacf4ecbacc6e41b6c56f6cb3cd69eb8e1c37fc42212c7d9111fb05",
-      "status": "written"
+      "sha256": "70628dfdd08a9fb8a32b9dd3fadb767005645c3dac8da9d6eb3e6cc69db22b79",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x33176 和 0x3317c 取两项标志，0x33284 读 +0x18，0x332be 取虚表 +0x38。间接目标仍待核"
     },
     {
       "address": "0x33330",
@@ -11081,9 +11085,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_customizeKeyFeedbackTC",
       "relative_path": "functions/0x33330.c",
-      "sha256": "6be7f94e4a3aa9d76d426a525488430570e4b9d730f831f118cd168d77f3e1a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3b592aa9700d2734860159f276d53df77b845c05ec27c40ad8af208c08ba342",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3336e 取 0x682f0，0x33352 取 0x682e6。0x3fc40 设置掩码，0x3ff60 清除"
     },
     {
       "address": "0x33390",
@@ -11092,9 +11097,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_customizeKeyFeedbackENERGY",
       "relative_path": "functions/0x33390.c",
-      "sha256": "221f442fdafee3ac10796ca77a275da84c5e4689cd5d2cdc78cade416190496d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d6c14774abb1795504e49fd282f2a49f134e710a77a7371de481bfd397f53c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x333ec 取 0x68322，0x333d0 取 0x6830e，0x333b2 取 0x682fa。0x3fc40 设置掩码，0x3ff60 清除"
     },
     {
       "address": "0x33414",
@@ -11103,9 +11109,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_customizeKeyFeedbackBSD",
       "relative_path": "functions/0x33414.c",
-      "sha256": "80d30a89df2579a1a6dbdad2e91a90953d66eb405292ced267a80ac8b9224e49",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b55e6d0f525051ba1e87e79ff16dc75040af2f12e011984a53e1de09bc237da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x33470 取 0x6834c，0x33454 取 0x68341，0x33436 取 0x68336。0x3fc40 设置掩码，0x3ff60 清除"
     },
     {
       "address": "0x33498",
@@ -11114,9 +11121,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_customizeKeyFeedbackRCW",
       "relative_path": "functions/0x33498.c",
-      "sha256": "e06611c6be7189f9787ab8e8e59fe9b032a9c7d6ef84459d67a17d40a1c0691d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e440ef974240a9cd70606587c13fe3ff572032c93c60c99ce9fd428079e352e4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x334f4 取 0x6836d，0x334d8 取 0x68362，0x334ba 取 0x68357。0x3fc40 设置掩码，0x3ff60 清除"
     },
     {
       "address": "0x3351c",
@@ -11125,9 +11133,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_customizeKeyFeedbackFCW",
       "relative_path": "functions/0x3351c.c",
-      "sha256": "320d4b74cb5952daf36786d4fd8abf5416b4932e6c7e6ed3a7a5ebef8335b180",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "96dc2f039516d6a44dbb0e2d8d52932bde6272c057ebf8dec263e27394b8d4b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x33578 取 0x6838e，0x3355c 取 0x68383，0x3353e 取 0x68378。0x3fc40 设置掩码，0x3ff60 清除"
     },
     {
       "address": "0x335a0",
@@ -11136,9 +11145,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_customizeKeyFeedbackHDC",
       "relative_path": "functions/0x335a0.c",
-      "sha256": "6689fe9bc2db548a37d6cce288483c1ad2f28e492cb8b343b2204f0efce471f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f02a842e44d85e5c67b6c02bf389a744b08a9d3f53092c4ec321051bffceada",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x335de 取 0x683ad，0x335c2 取 0x68399。0x3fc40 设置掩码，0x3ff60 清除"
     },
     {
       "address": "0x33600",
@@ -11147,9 +11157,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_customizeKeyFeedbackSOUND",
       "relative_path": "functions/0x33600.c",
-      "sha256": "7b1ca1f1fda2d4ae4b6b25f08c7b44695c0d4095c1be116d575faecbc048dc18",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ad673dc85cd52d3c0dcdd472391799a0c9073c105d42a17fae5797ea3f4f1e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3363e 取 0x683d5，0x33622 取 0x683c1。0x3fc40 设置掩码，0x3ff60 清除"
     },
     {
       "address": "0x33660",
@@ -11158,8 +11169,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::hideFault",
       "relative_path": "functions/0x33660.c",
-      "sha256": "b16f3ad181b33ed1ed879f815ece2cf3b69b1caac00a54eb13073beb611e939b",
-      "status": "written"
+      "sha256": "abbea8c0611a52269c4998d5e374cf2594c1c58d845e31f96a81c8ca2e8ef4ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "比较当前对象 +0x18 与输入，列表路径逐项读记录 +0xc 并调用 removeAt 后返回"
     },
     {
       "address": "0x33804",
@@ -11168,9 +11181,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::clickHideFault",
       "relative_path": "functions/0x33804.c",
-      "sha256": "92235f6c8a9ad94dbe339e66956c3c5ef6d2f50bad0d8a2493453ca77ba1325d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77114386e391e35134f37abe6b81d59093e2bdd93053b452a8aef77141ce0787",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x338e0 判断当前编号，0x338e4 读取字节，0x338ec 转到 hideFault"
     },
     {
       "address": "0x33954",
@@ -11179,9 +11193,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_seat_cushion_sensor",
       "relative_path": "functions/0x33954.c",
-      "sha256": "dba14075a86bd51671b87a59f0b6971be6ed213ba9554ccc816e4c4093953f93",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5eea985f937dd2d20fae7231e7cb74f772a6b9e087cc701fccdff5ae38c3a029",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x33a4e 经 0x2d3cc 调用 showFlault，r1 为 0x26，字符串位于 0x684e6"
     },
     {
       "address": "0x33ac0",
@@ -11190,9 +11205,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_nfc_pop_up",
       "relative_path": "functions/0x33ac0.c",
-      "sha256": "8388ff6d4b0236eb987bd079574a944b033328f2062f605690b01cecf9f17dfd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "755946e51c253786f4b899d20f6b3ab042d8d7de43b408c47e56ee4ce4de666f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x33bd4 隐藏旧提示，0x33c14、0x33c34、0x33c54 显示不同子项，0x998fc 只跟踪放卡提示"
     },
     {
       "address": "0x33cf4",
@@ -11201,9 +11217,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_pull_the_charger_and_power",
       "relative_path": "functions/0x33cf4.c",
-      "sha256": "9326a4e24b7bbbd06320d8bc0cd94dfef9c2be5a225025a54cba1583990b6ba1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6b3b88aab81044a54fa7663290a86040dfac5f3ad978c4c7a53108541dfd777",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x33dee 经 0x2d3cc 调用 showFlault，r1 为 0x29，字符串位于 0x68631"
     },
     {
       "address": "0x33e60",
@@ -11212,9 +11229,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_weather_warning",
       "relative_path": "functions/0x33e60.c",
-      "sha256": "074d255e0ae2cbd9a06f330321252763fc157c6dd6cdf76bd9ef0839fa202e81",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6cf4a89b5849b87468ebc2471bb2f51e3904390b8b9005a949bfd7567f30d7f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x33f80 起的 49 项跳转表逐项核对，r1 为 0x2a，r2 从 1 递增，均调用 0x2d3cc"
     },
     {
       "address": "0x345c4",
@@ -11223,9 +11241,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_weather_warning_info",
       "relative_path": "functions/0x345c4.c",
-      "sha256": "fb7ae870affce9c7c9d5d4ee98bc6f861587d42f4282d70820c42c48ae4b3a76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ccd9e5a331cf32a60b8fe0a734231a7fcab9d8ed35ad88909b92ac8503b109fc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3468c 比较输入，0x346c0 转换字符串，0x346de 经 0x2ec94 进入 0x33e60"
     },
     {
       "address": "0x348d8",
@@ -11234,9 +11253,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_abs_fault",
       "relative_path": "functions/0x348d8.c",
-      "sha256": "0f58e6386a4e24b1e1842df7415d1eb3e752ce67d20da5ed6203e7d1ec320a3a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4c96ab8932f390cce0555802562fa7d7be5dbfa8d1c10ab117fb613a1c5122ae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x34a1e 调用 hideFault，0x34a02 经 0x2d3cc 调用 showFlault，r1 为 0x21，字符串位于 0x687a8"
     },
     {
       "address": "0x34a90",
@@ -11245,9 +11265,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_mos_fault",
       "relative_path": "functions/0x34a90.c",
-      "sha256": "0a0fcbab7ef05692dbb938ca660e7dc7c70dd8fca97fcc7ab118a7ed93e7d7d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ad898662cd3cb8b737a7200f1bd2c9e003bd4103e44be4c9b30b61b6a440864",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x34b76 比较车型，0x34c32 经 0x2d3cc 调用 showFlault，r1 为 0x2b，字符串位于 0x6882c"
     },
     {
       "address": "0x34ce0",
@@ -11256,9 +11277,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_mcu_driver_fault",
       "relative_path": "functions/0x34ce0.c",
-      "sha256": "83951fd84becd645aecbb93d79e713eec1856d6b092fcb9cd466837154b35b36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8450dea4865dd1bb6858adfb1937f6e8e340fe50c20df560be2885b37356672d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x34dc6 比较车型，0x34e82 经 0x2d3cc 调用 showFlault，r1 为 0x2c，字符串位于 0x688c6"
     },
     {
       "address": "0x34f30",
@@ -11267,9 +11289,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_mcu_over_temperature_fault",
       "relative_path": "functions/0x34f30.c",
-      "sha256": "ebbc7b9cffc64ef14efaf1656cca51e310e97430242b6c9206ccb1ca41f56df5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "88b2907e0749653a3e9d7f9ead30def525c938eba8dcaf7ad146e2991c7f4e5a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x35016 比较车型，0x350d2 经 0x2d3cc 调用 showFlault，r1 为 0x2d，字符串位于 0x6898e"
     },
     {
       "address": "0x35180",
@@ -11278,9 +11301,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_mcu_over_voltage_fault",
       "relative_path": "functions/0x35180.c",
-      "sha256": "80e9612c40f3771ebe56101e85b4cac05bfad4a1cddb0988c49ae85b6af49c0b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6996d90ee4c4a04e97ffe150cad99dc09a119f1c49437063371396be3c3e245",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x35266 比较车型，0x35322 经 0x2d3cc 调用 showFlault，r1 为 0x2e，字符串位于 0x68a46"
     },
     {
       "address": "0x353d0",
@@ -11289,9 +11313,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_mcu_under_voltage_fault",
       "relative_path": "functions/0x353d0.c",
-      "sha256": "9d1c1dd5047a63a9a6a27e14a543f680ccd5aa9ee938f61fccfaf978c1cb6bd5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "846b2704eb627e0e248d8e812aaf4674407518805413c154ca24a27274c605cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x354b6 比较车型，0x35572 经 0x2d3cc 调用 showFlault，r1 为 0x2f，字符串位于 0x68b02"
     },
     {
       "address": "0x35620",
@@ -11300,9 +11325,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_motor_phase_loss_fault",
       "relative_path": "functions/0x35620.c",
-      "sha256": "2c6875b9e30e0e9adfc80b689c9602938974e357592f44713a89b620b95a5cfa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7961dadfdd603dad9573098f72bb7523ea0e2afccf2c7feec16247aebfd7deb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x35706 比较车型，0x357c2 经 0x2d3cc 调用 showFlault，r1 为 0x30，字符串位于 0x68bba"
     },
     {
       "address": "0x35870",
@@ -11311,9 +11337,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_motor_position_sensor_fault",
       "relative_path": "functions/0x35870.c",
-      "sha256": "48f420870a1cb74a72299219ee9f665159bbc4bbcaa01fd419e69858f2545efe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8fd5d8f0ed9d8ae7c6e4db841db187f78b1b112f6f3963e553f98beff2b69ecd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x35956 比较车型，0x35a12 经 0x2d3cc 调用 showFlault，r1 为 0x31，字符串位于 0x68c89"
     },
     {
       "address": "0x35ac0",
@@ -11322,9 +11349,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_motor_stalling_fault",
       "relative_path": "functions/0x35ac0.c",
-      "sha256": "fcc995e006ae83a7486215849db7c10f34c80f9c189376defc0e4334a08d44e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d58f39dc14d6cd4ffb7f95627bf943d11a4a703b056b4f73bab8a3821d4e81bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x35ba6 比较车型，0x35c62 经 0x2d3cc 调用 showFlault，r1 为 0x32，字符串位于 0x68d45"
     },
     {
       "address": "0x35d10",
@@ -11333,9 +11361,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_motor_over_temperature",
       "relative_path": "functions/0x35d10.c",
-      "sha256": "557ee2bff09be134fb6a39aa26251522ac6314b891f4f59682e0663235eb3364",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63ed792a4aa4ef7925b60dab4091ed5189a70b4cb2d61978e2c8f39e9eccafdc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x35df6 比较车型，0x35eb2 经 0x2d3cc 调用 showFlault，r1 为 0x33，字符串位于 0x68e00"
     },
     {
       "address": "0x35f60",
@@ -11344,9 +11373,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_turn_around_fault",
       "relative_path": "functions/0x35f60.c",
-      "sha256": "5b403933d0f0578204b9fe15c1e487f1032021663a2b6d863a4a61dd7c397216",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd9799b0696445c6699a9ade3e7953fe5875684e9e60ef5dc04496d5ad2c6efc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x36046 比较车型，0x36102 经 0x2d3cc 调用 showFlault，r1 为 0x34，字符串位于 0x68ea7"
     },
     {
       "address": "0x361b0",
@@ -11355,9 +11385,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_mcu_motor_self_study",
       "relative_path": "functions/0x361b0.c",
-      "sha256": "ed8723fdfb6a71ce0a19d89c56f84f4dc0fd812e5609a31a0b739cf6834942a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e81b062fe1b1532b75d03d4cbc6c6e6d61b669e9dd8fa3dcb02d263ee061d156",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x36296 比较车型，0x36352 经 0x2d3cc 调用 showFlault，r1 为 0x35，字符串位于 0x68f54"
     },
     {
       "address": "0x36400",
@@ -11366,9 +11397,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_controller_overcurrent_fault",
       "relative_path": "functions/0x36400.c",
-      "sha256": "20f3fe96ac6b7a12b797f4bef5396e700d420d2929e2f35e62194d340867761d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53ff72b717b057218465ba5af3efd11eac58c9a6f8912bd75158de3f60570f38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x364e6 比较车型，0x365a2 经 0x2d3cc 调用 showFlault，r1 为 0x36，字符串位于 0x6902a"
     },
     {
       "address": "0x36650",
@@ -11377,9 +11409,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_motor_over_speed_fault",
       "relative_path": "functions/0x36650.c",
-      "sha256": "400de2e27b19da743b8d5e4385b1b33d70fd9de14d0519fa1ef33242105a2f48",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3c2d881d32e549004daafceb73173edda31357ca6c2d256b6f7db9e17925408",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x36736 比较车型，0x367f2 经 0x2d3cc 调用 showFlault，r1 为 0x37，字符串位于 0x690e8"
     },
     {
       "address": "0x368a0",
@@ -11388,9 +11421,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_poweron_selftest_fault",
       "relative_path": "functions/0x368a0.c",
-      "sha256": "cff074661bb6150170e16d79be47d214061403a336e452b30160d0bfce77e092",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8445f2853f3c1ce813bd113fcc24d21e6fb38a17792b3f988e04fdc0a2082578",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x36986 比较车型，0x36a42 经 0x2d3cc 调用 showFlault，r1 为 0x38，字符串位于 0x691a3"
     },
     {
       "address": "0x36af0",
@@ -11399,9 +11433,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_mcu_over_temperature_warn",
       "relative_path": "functions/0x36af0.c",
-      "sha256": "c89ef705f4db490e91e92323945b1b609eba80d6242993250495a14378a89448",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fbd58b23bc55fef1ba5253dfb42256043f28fbf8d1353547f7162e0c7e918a96",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x36bd6 比较车型，0x36c92 经 0x2d3cc 调用 showFlault，r1 为 0x39，字符串位于 0x6926a"
     },
     {
       "address": "0x36d40",
@@ -11410,9 +11445,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_motor_over_temperature_warn",
       "relative_path": "functions/0x36d40.c",
-      "sha256": "2f25b3a4472b79f32432d95b57798f6decb5693ce4234e783527916dacf493c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "060c14be939f02b9ee2eacc4dbed3db658709fc5dee68a6c22f7b8dce6ab1e37",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x36e26 比较车型，0x36ee2 经 0x2d3cc 调用 showFlault，r1 为 0x3a，字符串位于 0x69336"
     },
     {
       "address": "0x36f90",
@@ -11421,9 +11457,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_mcu_under_voltage_warn",
       "relative_path": "functions/0x36f90.c",
-      "sha256": "0f59ffe15ab172a238c9f4929751a7a06c80f5f7bae27673b0122db4d7bf1fc0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "20b3aefec2f5c51e92eb50fa6bbb3eaddd3e6ca79d2c3070449ea10fde9010cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x37076 比较车型，0x37132 经 0x2d3cc 调用 showFlault，r1 为 0x3b，字符串位于 0x693f1"
     },
     {
       "address": "0x371e0",
@@ -11432,9 +11469,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_call_out_failed",
       "relative_path": "functions/0x371e0.c",
-      "sha256": "427e74f4d69df2f6607b101b77ca75677dd35590d64617cb0da3e9a79d8fa649",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb781b0e64d3060456418481f279c81cdd1a30f66dc9101c5e3682b3df5ea1a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x372da 经 0x2d3cc 调用 showFlault，r1 为 0x3c，字符串位于 0x69464"
     },
     {
       "address": "0x3734c",
@@ -11443,9 +11481,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_power_limit",
       "relative_path": "functions/0x3734c.c",
-      "sha256": "3c49666347f0505219abdccbe75c69663662f71c3b7bf0cfea25ded46ea36ab7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c025ae79bf6d118e52c82f77b93f030dfb57f82b9ab588eb3de783aaa2f6c7f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x37458 调用 hideFault，0x37444 经 0x2d3cc 调用 showFlault，r1 为 0x3d，字符串位于 0x694ce"
     },
     {
       "address": "0x374c0",
@@ -11454,9 +11493,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_position_eggs",
       "relative_path": "functions/0x374c0.c",
-      "sha256": "a95170bea9cb3babbbbe2275b7b4678f38151273fc9d00b72c737adf0978d374",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14cd007552f7e3cfd95e7110bef83a1146fe3370b23ace90e0b49a0d58aa3217",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x375ae 起的 7 项跳转表逐项核对，r1 为 0x3f，r2 从 0 递增，均调用 0x2d3cc"
     },
     {
       "address": "0x376f0",
@@ -11465,9 +11505,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_seat_open",
       "relative_path": "functions/0x376f0.c",
-      "sha256": "fcbeec50d2f819dba1ed3acfaf4f7a34104d4d0571f03924aeba61392f3b5934",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0fb978bf13fd89b6418d2ea421e1bc729e76851fa9193a6d82b3dc47a4c46b35",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x377d6 比较车型，0x37892 经 0x2d3cc 调用 showFlault，r1 为 0x40，字符串位于 0x69603"
     },
     {
       "address": "0x37940",
@@ -11476,9 +11517,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_password_set_success",
       "relative_path": "functions/0x37940.c",
-      "sha256": "7919724091d96b9bfd175c6e12274b19b5f1d8bcc382b40183fce8e076790b69",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a044c037de21fd4928945f78ed1e397773d9b9b788081f536cc9f2c9b0c7420",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x37a3a 经 0x2d3cc 调用 showFlault，r1 为 0x41，字符串位于 0x69681"
     },
     {
       "address": "0x37aac",
@@ -11487,9 +11529,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_calling_state",
       "relative_path": "functions/0x37aac.c",
-      "sha256": "37b88acb015bb812ee9987f19f3d3255fe9b4847c37d677bab3afe23305f4b50",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "685281de482b90ee5e760e910eeff9be63ffec1d6569a4f57d1f1983d4970f44",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x37ba6 经 0x2d3cc 调用 showFlault，r1 为 0x42，字符串位于 0x696f6"
     },
     {
       "address": "0x37c18",
@@ -11498,9 +11541,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_bluetooth_connect_success",
       "relative_path": "functions/0x37c18.c",
-      "sha256": "ef452049838ab267cc6516a205dee3877b386e63474cf0b55be7f8944dc17546",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a0660e6376694d2ba0c659f06f7c8cdabfa27b76a706bf62af39d8e6826ba2a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x37d12 经 0x2d3cc 调用 showFlault，r1 为 0x43，字符串位于 0x6978f"
     },
     {
       "address": "0x37d84",
@@ -11509,9 +11553,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_park_and_power_off",
       "relative_path": "functions/0x37d84.c",
-      "sha256": "475903c888fbfa3fcd48b8c086b526713977a8f4a52f4ba9aa32decb37f9f578",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a9c01a8a4e8cdea1ea8cd8b7c5452a130c1a6a9246a52a9d0006d4b23591a27",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x37e7e 经 0x2d3cc 调用 showFlault，r1 为 0x44，字符串位于 0x6981d"
     },
     {
       "address": "0x37ef0",
@@ -11520,9 +11565,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_unlock_failed",
       "relative_path": "functions/0x37ef0.c",
-      "sha256": "0f7021f13b1cfa5c433584e59b889a8ae77713078b5cbd59e090a55803786570",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "515b497ae5e70b0a33000e569eeeb8e3f657642155b92f9d00883f26f31c3462",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x37fea 经 0x2d3cc 调用 showFlault，r1 为 0x45，字符串位于 0x69889"
     },
     {
       "address": "0x3805c",
@@ -11531,9 +11577,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_function_enabled_successfully",
       "relative_path": "functions/0x3805c.c",
-      "sha256": "3c54ab124bea5a980abd28e2f1f752994337d10b69a8c517a644f7dc859a576d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d018a15f07b97bca61b72653654bda2ffae110c184d26cf2cd7fa67892bc0b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x38156 经 0x2d3cc 调用 showFlault，r1 为 0x46，字符串位于 0x6992b"
     },
     {
       "address": "0x381c8",
@@ -11542,9 +11589,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_function_closed_successfully",
       "relative_path": "functions/0x381c8.c",
-      "sha256": "615f69730ecdc340eebaab04458df99620d09d78306f6613bce3d437ddeb613a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "969e97271c28d2fd3708d2ca2a524ca791a2bf9758680f768080ba726832446a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x382c2 经 0x2d3cc 调用 showFlault，r1 为 0x47，字符串位于 0x699c7"
     },
     {
       "address": "0x38334",
@@ -11553,9 +11601,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_sidestand_ready_failed",
       "relative_path": "functions/0x38334.c",
-      "sha256": "c20e7ba5f58ba6f9fb9dde4d5949f83fcab64e1fb1304cf5cae9a98e5a2c4bd0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b074ed44f1d7fcb02baa4a18eb2f7e747112ba2848ebf706c2118b8a9cd33d82",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3842e 经 0x2d3cc 调用 showFlault，r1 为 0x48，字符串位于 0x69a51"
     },
     {
       "address": "0x384a0",
@@ -11564,9 +11613,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_sit_seat_while_riding",
       "relative_path": "functions/0x384a0.c",
-      "sha256": "12e69b7161d75ab890c7870e12e08284342834e47ce1d0ffdecf0c852448b391",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2594bbb7bc70fab348bd93f997af19a755aa23b92f5a036ac05cdd0aa0b8135c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3859a 经 0x2d3cc 调用 showFlault，r1 为 0x49，字符串位于 0x69adb"
     },
     {
       "address": "0x3860c",
@@ -11575,9 +11625,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_p_gear_power",
       "relative_path": "functions/0x3860c.c",
-      "sha256": "c687dbd67058f99d9e36246954e5389a2275f34fd6271e2aa7128ff3cda8b28b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fdde216d95c59eebb167378ae48952c821cc693638b11c21e156f024fc144e3a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x38706 经 0x2d3cc 调用 showFlault，r1 为 0x27，字符串位于 0x69b44"
     },
     {
       "address": "0x38778",
@@ -11586,9 +11637,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_bluetooth_connect_failed",
       "relative_path": "functions/0x38778.c",
-      "sha256": "aa85d93887e3c1f81b1d98983afa831ff5957605b9825e29e9fc0b7b495f38d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25cff4a41eb4e9e41f0be214b3e970cdb54f35823737e2945d78799f16601882",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x38872 经 0x2d3cc 调用 showFlault，r1 为 0x4b，字符串位于 0x69be1"
     },
     {
       "address": "0x388e4",
@@ -11597,9 +11649,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_seat_lock_not_close",
       "relative_path": "functions/0x388e4.c",
-      "sha256": "867cbab6ff2e1309a5c7ae66882c149f624cc319d143e5150b1583d64a8be40a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec9fc43c28b5125107681fa3fed3dea0eb9b84dbeca1c78e28d644795cb0ac88",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x389de 经 0x2d3cc 调用 showFlault，r1 为 0x4a，字符串位于 0x69c63"
     },
     {
       "address": "0x38a50",
@@ -11608,9 +11661,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_password_error_bike_lock",
       "relative_path": "functions/0x38a50.c",
-      "sha256": "e88ee806e54f08019384d3623b64b3b141b87fad55422dee45bb411697e5b8fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2e6f68a4f627b248f2a279bf692ccb665162bd1568f3e2c98729c94b4521b8c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x38b4a 经 0x2d3cc 调用 showFlault，r1 为 0x4c，字符串位于 0x69cf4"
     },
     {
       "address": "0x38bbc",
@@ -11619,9 +11673,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_double_confirmation",
       "relative_path": "functions/0x38bbc.c",
-      "sha256": "d8717dae93c04bbc897b518f83c25a496156e7d2d9e2a2737fb7b7fc09c20080",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d104db9cd3d6f464be35eb9b2a2bac76debed035df122354560220465658b874",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x38cb6 经 0x2d3cc 调用 showFlault，r1 为 0x4d，字符串位于 0x69d7c"
     },
     {
       "address": "0x38d28",
@@ -11630,9 +11685,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::getLockAndCharge",
       "relative_path": "functions/0x38d28.c",
-      "sha256": "10f435e2223ddc0e7701753b2f08bc94690bd22f1a1037626b406b020f40bd37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "016c08cc8f7f53a53994bba0c143f8656adc3085b73eb02cca611444f8828036",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x38e2c 与 0x38e32 各写一个字节，0x33176 与 0x3317c 对应读取。两项具体顺序待核"
     },
     {
       "address": "0x38e9c",
@@ -11641,9 +11697,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_ota_failed",
       "relative_path": "functions/0x38e9c.c",
-      "sha256": "4c00a79c2b78db8c32a62f6baf8a9caebd79bfb45c403ab5a377356ae246a898",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b87f1d9b4889bc6eb9a922542385774bed7860d26ba8e1e4b81eac8f6973034",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x38f96 经 0x2d3cc 调用 showFlault，r1 为 0x4e，字符串位于 0x69e3c"
     },
     {
       "address": "0x39008",
@@ -11652,9 +11709,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_self_check_error",
       "relative_path": "functions/0x39008.c",
-      "sha256": "33a4f56c02901cdc4642ee161c92dfd8049ee25403288deb82bb7918c4f8c08b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99c9e5fdd3ae3b2014a84384b20ab9e91023734463853694b715dd7f81dff0c7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x39102 经 0x2d3cc 调用 showFlault，r1 为 0x4f，字符串位于 0x69eb2"
     },
     {
       "address": "0x39174",
@@ -11663,9 +11721,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_low_battery",
       "relative_path": "functions/0x39174.c",
-      "sha256": "22c41af56eacf27b7065209497af69f5a9d5cd00aecfadf635753eb03399987f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "12edb935c4675b21470149ff66aa063199b52fcd5b0ab73ce47c114b039358b1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3926e 经 0x2d3cc 调用 showFlault，r1 为 0x50，字符串位于 0x6ae50"
     },
     {
       "address": "0x392e0",
@@ -11674,9 +11733,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_bike_shutdown_countdown",
       "relative_path": "functions/0x392e0.c",
-      "sha256": "4bbaf76b19f07c137661edecd3eb9bacbad60acdcd494564952c847b78ca8124",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "29dd224c684fa1cc7a715e8bd4466cd5aeef4dada7ea3f1b8fa3e9b2030fffcd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x393da 经 0x2d3cc 调用 showFlault，r1 为 0x51，字符串位于 0x69f91"
     },
     {
       "address": "0x3944c",
@@ -11685,9 +11745,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_smart_service_renew",
       "relative_path": "functions/0x3944c.c",
-      "sha256": "c4d9ff3fe58d3527a98241e2397913a61a2afc6af4a552b2e0938ffad649054d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1e22071f85e2949a13f5156dcce6eb5d8dc89d8bb76f1ade822dba66d02707d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x39546 经 0x2d3cc 调用 showFlault，r1 为 0x52，字符串位于 0x6a016"
     },
     {
       "address": "0x395b8",
@@ -11696,9 +11757,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_low_battery_temperature",
       "relative_path": "functions/0x395b8.c",
-      "sha256": "c8f6fbe3bc6d0c4297afd993279e30b179d7d695ada039ca0014f23888a87ee1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4b079e28cf557e6cb81b86c0f99bd1f576214bcbb05fd46fc72d5f7255653000",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x39770 经 0x2d3cc 调用 showFlault，r1 为 0x53，字符串位于 0x6a0d5"
     },
     {
       "address": "0x39820",
@@ -11707,9 +11769,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_oper_rmn_warn",
       "relative_path": "functions/0x39820.c",
-      "sha256": "b189bc01f582b4ea9c384267087aa410fb5f643c221ad6d0a68fe82b44135202",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd68fdcc7a804a6b16ace64d081fb1d72b684fb9c23c3a7e25ec232198006250",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3991a 经 0x2d3cc 调用 showFlault，r1 为 0x54，字符串位于 0x6a145"
     },
     {
       "address": "0x3998c",
@@ -11718,9 +11781,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_close_seat_cushion",
       "relative_path": "functions/0x3998c.c",
-      "sha256": "894c475612a1a9296a13d9c47485cbaf640abb972a216fbac4e43e48e8c201f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac09f01ab1b99ae36c24c6388a23fc0341ee468b4d1f4408b350273ea43e6bbc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x39a86 经 0x2d3cc 调用 showFlault，r1 为 0x55，字符串位于 0x6a1c7"
     },
     {
       "address": "0x39af8",
@@ -11729,9 +11793,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_lamp_driving_takeover_remind",
       "relative_path": "functions/0x39af8.c",
-      "sha256": "086435da1b8ef7aabff161935aefa33c6b362bd2806893c1da97b9b5b69f7742",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a9cc0867ea92a4676f6cf8a81b26747839da3a4599d89efe3362cb20978b921c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x39bde 比较车型，0x39ca8 调用 hideFault，0x39c98 经 0x2d3cc 调用 showFlault，r1 为 0x57，字符串位于 0x6a2c1"
     },
     {
       "address": "0x39d50",
@@ -11740,9 +11805,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_lamp_fcw_set_failure_popup",
       "relative_path": "functions/0x39d50.c",
-      "sha256": "1b4ea2b2bbdd24c01c6f204be88572b7ff1ea4dbe8f739f982e31e405b77154b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8cf523e54ec54a8df34c833314a083a7daff9e2059b93706f80ba3fcde4752a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x39e36 比较车型，0x39ef2 经 0x2d3cc 调用 showFlault，r1 为 0x58，字符串位于 0x6a38c"
     },
     {
       "address": "0x39fa0",
@@ -11751,9 +11817,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_lamp_acc_function_set_failure_popup",
       "relative_path": "functions/0x39fa0.c",
-      "sha256": "dcb833160069db9746769927fe4a1487bbfd4b27b266d57831c276be01b8a33f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "24cdc619919499aac5f5c3c84ec7f88cd01c7b133f5801d82768723b75810f89",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3a086 比较车型，0x3a142 经 0x2d3cc 调用 showFlault，r1 为 0x59，字符串位于 0x6a478"
     },
     {
       "address": "0x3a1f0",
@@ -11762,9 +11829,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_lamp_acc_follow_car_distance_set_failure_popup",
       "relative_path": "functions/0x3a1f0.c",
-      "sha256": "6678cfc74ef9b28095766caae6ad717eb399fcb2aed144f188992cb54e4f601c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "115d3ee62ed97aba7ebfe8bf77698f16f34b724bfe65f9b3bdb7c994be0239bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3a2d6 比较车型，0x3a392 经 0x2d3cc 调用 showFlault，r1 为 0x5a，字符串位于 0x6a596"
     },
     {
       "address": "0x3a440",
@@ -11773,9 +11841,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_front_and_rear_tire_low_pressure_fault",
       "relative_path": "functions/0x3a440.c",
-      "sha256": "54a0382a89929fdcce95805aaaa755050bdd9d7af731d0fbd5a2d4c1c8c530c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1d92a1a80981b32c1b1a260eeace0862774b70e8d251609dbffad6875b51b6d9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3a53a 经 0x2d3cc 调用 showFlault，r1 为 0x5b，字符串位于 0x6a65a"
     },
     {
       "address": "0x3a5ac",
@@ -11784,9 +11853,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_front_and_rear_rapid_air_leakage_fault",
       "relative_path": "functions/0x3a5ac.c",
-      "sha256": "5f2875281042734c8e8115f1d5212fe1b518cfe6e6a06b3674cd4dccf94b7a49",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc1c4d10258477d02e8cb6f35ae21e2c72bb1182f41a69377a2524bdba68a2dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3a6a6 经 0x2d3cc 调用 showFlault，r1 为 0x5c，字符串位于 0x6a71b"
     },
     {
       "address": "0x3a718",
@@ -11795,9 +11865,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_front_tire_pressure_sensor_invalid",
       "relative_path": "functions/0x3a718.c",
-      "sha256": "db78226cda61725ef03643a0f90db1ea2e3fcf23f2c4c1ed01cf6e9124165126",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f85fb5ec1be0243a727f56787b43a9351b0019351d6713f425e09f85226a1ead",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3a812 经 0x2d3cc 调用 showFlault，r1 为 0x5d，字符串位于 0x6a7d6"
     },
     {
       "address": "0x3a884",
@@ -11806,9 +11877,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_rear_tire_pressure_sensor_invalid",
       "relative_path": "functions/0x3a884.c",
-      "sha256": "54c9a38cf7a7d3532acb6bf43e0de17b0555cba8562d04fe13c603652928ebd4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c0f995ea510193458f78617ce82456ce5dc0f3d21347361956d4474aceb4321a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3a97e 经 0x2d3cc 调用 showFlault，r1 为 0x5e，字符串位于 0x6a88b"
     },
     {
       "address": "0x3a9f0",
@@ -11817,9 +11889,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_front_and_rear_tire_pressure_sensor_not_study",
       "relative_path": "functions/0x3a9f0.c",
-      "sha256": "45920d3fbe1956be9d9379edc692b5ba57e45b2c84abaa0a5d08719db5391b2d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e797e713e2ba9b1413aa78ce929cb17d113858139d3db78a4cc062684a74d1bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3aaea 经 0x2d3cc 调用 showFlault，r1 为 0x5f，字符串位于 0x6a964"
     },
     {
       "address": "0x3ab5c",
@@ -11828,9 +11901,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_tc_system_fault",
       "relative_path": "functions/0x3ab5c.c",
-      "sha256": "d164a27364369843ceadcebf10adc75a6f00205193fc1e6487cf197f5c7f6156",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "927e09a2a0df292fa84f82622dea598a7dd06261b7a8ce98d790e524efe1cdca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3ac42 比较车型，0x3ad0c 调用 hideFault，0x3acfc 经 0x2d3cc 调用 showFlault，r1 为 0x60，字符串位于 0x6aa0f"
     },
     {
       "address": "0x3adb4",
@@ -11839,9 +11913,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_bms_fault",
       "relative_path": "functions/0x3adb4.c",
-      "sha256": "6adb2395d3f51ffb5eae83b28509fbf67f972aa75c8bae2579d332b2f13a61f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cda4996f61fe736235d578844a4c4d703ade320b2897829d32e88b83a9482b03",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3ae9a 比较车型，0x3af64 调用 hideFault，0x3af54 经 0x2d3cc 调用 showFlault，r1 为 0x61，字符串位于 0x6aa92"
     },
     {
       "address": "0x3b00c",
@@ -11850,9 +11925,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_custom_button_set_success",
       "relative_path": "functions/0x3b00c.c",
-      "sha256": "322b60fb4329b0c56316081c86bc8a3569216296e9bf328712527a0ce4f05162",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b7bd86452abf457d92e8ab5abe06204ab5d0a4fac032c96045a636f94d504ff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3b106 经 0x2d3cc 调用 showFlault，r1 为 0x62，字符串位于 0x6ab1d"
     },
     {
       "address": "0x3b178",
@@ -11861,9 +11937,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_save_screenshot_success",
       "relative_path": "functions/0x3b178.c",
-      "sha256": "397ed78b16822113cdc4bc31140c8dee95d6ddfbf97f8c3c738849ecd95b4504",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8819e38b0a03885c011e7b83d788ad4216f6cc86fed09fe8097b5556ed8a081e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3b272 经 0x2d3cc 调用 showFlault，r1 为 0x63，字符串位于 0x6abb4"
     },
     {
       "address": "0x3b2e4",
@@ -11872,9 +11949,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_tcs_invalid",
       "relative_path": "functions/0x3b2e4.c",
-      "sha256": "39c7f5919e8d54cd52e384743e86c19cdb6030353cdd19797f70337de7df1c62",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f303da8bfe85ee38ff5f8f2329b333ff2549656a912f5bec4d603c9b2bd0f9d3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3b3de 经 0x2d3cc 调用 showFlault，r1 为 0x64，字符串位于 0x6ac1e"
     },
     {
       "address": "0x3b450",
@@ -11883,9 +11961,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_abs_invalid",
       "relative_path": "functions/0x3b450.c",
-      "sha256": "b39a3a6ec01532e17e554b5a31b9d457ef40be2932f93284f4da68060841d106",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a9178de7bf89f1cbd6beade053e4cd430fcc8ebb3a84f40776585266743ef23",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3b536 比较车型，0x3b5fc 经 0x2d3cc 调用 showFlault，r1 为 0x65，字符串位于 0x6acb5"
     },
     {
       "address": "0x3b6ac",
@@ -11894,9 +11973,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_front_and_rear_tire_pressure_sensor_low_battery_fault",
       "relative_path": "functions/0x3b6ac.c",
-      "sha256": "21cca18c2954e519ee6aeb2d39beccebc7b158815cc0baa7d138ee2df3e3cad1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "17498f5278cd3513aad4ed2fa82ce9fcb565cd2f83272c9bcd23dd42f058d7e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3b7a6 经 0x2d3cc 调用 showFlault，r1 为 0x66，字符串位于 0x6ad94"
     },
     {
       "address": "0x3b818",
@@ -11905,9 +11985,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_low_battery_level",
       "relative_path": "functions/0x3b818.c",
-      "sha256": "9eff39d7989a8402cc7584a4d5d8c3f6c39f907dc25c3957f7d43a57abce7b78",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "048a352fc216aa0380b6339af7aed9425a4a314397c5e71e9536b7b737938995",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3b8fe 比较车型，0x3b9c8 调用 hideFault，0x3b9b8 经 0x2d3cc 调用 showFlault，r1 为 0x67，字符串位于 0x6ae4d"
     },
     {
       "address": "0x3ba70",
@@ -11916,9 +11997,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_first_use_acc",
       "relative_path": "functions/0x3ba70.c",
-      "sha256": "d05ae7c3b022d8507a1c6a2e333149cadc7941c840605ba5e513a0cb5ae14fc5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "422fd3ee7d82b62e7febb22fa819ca844534c09598ea0a35d12815feeca7fa42",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3bb56 比较车型，0x3bc12 经 0x2d3cc 调用 showFlault，r1 为 0x68，字符串位于 0x6aee4"
     },
     {
       "address": "0x3bcc0",
@@ -11927,9 +12009,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_low_power_battery_level",
       "relative_path": "functions/0x3bcc0.c",
-      "sha256": "51c768703d818a246fdf5ee4c80f5c93fd8d6f94f757f6486db85bca109d488c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "098654d8c38a96df10c30ca7567afb49ecc4321fd481c55219698e69f7707306",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3bdba 经 0x2d3cc 调用 showFlault，r1 为 0x69，字符串位于 0x6af75"
     },
     {
       "address": "0x3be2c",
@@ -11938,9 +12021,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_slope_descent_vaild",
       "relative_path": "functions/0x3be2c.c",
-      "sha256": "bb138af95d79fa170906f5ab6a94f160c632cf7923a5f9ba2b310724903790d2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3f98045ded9d95af5b7eaa07b0a6e16b98fd604ff19305facefa43d7fc1c84b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3bf42 调用 hideFault，0x3bf2e 经 0x2d3cc 调用 showFlault，r1 为 0x76，字符串位于 0x6affa"
     },
     {
       "address": "0x3bfac",
@@ -11949,9 +12033,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_slope_descent_disabled",
       "relative_path": "functions/0x3bfac.c",
-      "sha256": "9f8c2289665c6dba4cea2e1852f227f9d730095a92083bf9593de618534e2ca9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "378dca88ce7062974bfef29ee1cee0cebb2fd4918054a3d4763be30e3df8e426",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3c0c2 调用 hideFault，0x3c0ae 经 0x2d3cc 调用 showFlault，r1 为 0x77，字符串位于 0x6b088"
     },
     {
       "address": "0x3c12c",
@@ -11960,9 +12045,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_slope_descent_lost_effectiveness",
       "relative_path": "functions/0x3c12c.c",
-      "sha256": "83e0c3f872f39711b33866a89022220e10dc8c92218a074eb8092bbbd605bd71",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "46b6b555fbae744062cc58d27a0109e1504e217182ef76c28a2f57de16209418",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3c242 调用 hideFault，0x3c22e 经 0x2d3cc 调用 showFlault，r1 为 0x78，字符串位于 0x6b134"
     },
     {
       "address": "0x3c2ac",
@@ -11971,9 +12057,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_low_beam_fault",
       "relative_path": "functions/0x3c2ac.c",
-      "sha256": "c489971a66969ee807e70972095fefcd97b23ac548906091a6a8936ead76264a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "073c3b4fcc58a4fa0ca72cb12042548cf9b1ac3865b7b55e3d9428fe88713e92",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3c392 比较车型，0x3c44e 经 0x2d3cc 调用 showFlault，r1 为 0x6a，字符串位于 0x6b1e4"
     },
     {
       "address": "0x3c4fc",
@@ -11982,9 +12069,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_high_beam_fault",
       "relative_path": "functions/0x3c4fc.c",
-      "sha256": "adeb460bb93d2ff7704a54b2fa69d13209139d7452480c6ed4e4307e0c45f369",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8337fb76fa7eb2b14852c77b4a2dfca79c5cb9e209f35eabf08632bdffc67b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3c5e2 比较车型，0x3c69e 经 0x2d3cc 调用 showFlault，r1 为 0x6b，字符串位于 0x6b280"
     },
     {
       "address": "0x3c74c",
@@ -11993,9 +12081,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_turn_left_signal_fault",
       "relative_path": "functions/0x3c74c.c",
-      "sha256": "ba4d1c0fd890fa47accff27ccd0e3bd3af15be622e1c16236a341d1b7bbdc803",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "86a3a78c76839c78eacf6a9cfb93ec698da5a9d5a1b2b3797ec98bc964fe6b73",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3c832 比较车型，0x3c8ee 经 0x2d3cc 调用 showFlault，r1 为 0x6c，字符串位于 0x6b338"
     },
     {
       "address": "0x3c99c",
@@ -12004,9 +12093,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_turn_right_signal_fault",
       "relative_path": "functions/0x3c99c.c",
-      "sha256": "b960878fa1e272eb61ca8a55570161d3a814c5b51b2688ba48b1d40de934a9d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b28772fd6863b9bc78718ec6cbbc7fe8070385642bfcb411d69aaa6e516c858a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3ca82 比较车型，0x3cb3e 经 0x2d3cc 调用 showFlault，r1 为 0x6d，字符串位于 0x6b3f7"
     },
     {
       "address": "0x3cbec",
@@ -12015,9 +12105,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_brake_light_fault",
       "relative_path": "functions/0x3cbec.c",
-      "sha256": "7420db94d944451fedba8ec889190258c2d226d31a6c73b0100a9afe680cea15",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55bccb1da84271b49ddedc509c927aa7bcd428c100813146d83115f0d7bdb98b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3ccd2 比较车型，0x3cd8e 经 0x2d3cc 调用 showFlault，r1 为 0x6e，字符串位于 0x6b49e"
     },
     {
       "address": "0x3ce3c",
@@ -12026,9 +12117,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_position_light_fault",
       "relative_path": "functions/0x3ce3c.c",
-      "sha256": "34fe7bcde1612b778866096a3ab8d6f2b448f20220a11972306e27d3b813ca9b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1189f72cd70fd8b095a6d0ea30003a74e61e69d91efc1eaafa1f7c73ac3304a6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3cf22 比较车型，0x3cfde 经 0x2d3cc 调用 showFlault，r1 为 0x6f，字符串位于 0x6b54e"
     },
     {
       "address": "0x3d08c",
@@ -12037,9 +12129,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_easter_egg_remind",
       "relative_path": "functions/0x3d08c.c",
-      "sha256": "d3cea59c9de10a3685b5d1a4cf83b2e728673905582a76332aa3522713f893c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c35cd20b829368f2e166589e58d7ca630c05d3df576c69953156764952171146",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3d186 经 0x2d3cc 调用 showFlault，r1 为 0x70，字符串位于 0x6b5c7"
     },
     {
       "address": "0x3d1f8",
@@ -12048,9 +12141,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_acc_restrain",
       "relative_path": "functions/0x3d1f8.c",
-      "sha256": "8fff3c367b5b890aab9fb0f49c3a4f9a9b40afcaf6a0dc1657880775a6371f36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d157c85f5cc853bd1583beb5dc76cdb7df699c89306a815da0b741083e76ac0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3d390 起的 7 项跳转表逐项核对，r1 为 0x72，r2 从 1 递增，均调用 0x2d3cc"
     },
     {
       "address": "0x3d50c",
@@ -12059,9 +12153,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_mcu_fault",
       "relative_path": "functions/0x3d50c.c",
-      "sha256": "999933ad3230a2e36617cf87a41c2bf8bb5cc7045df98220e4b431f067a35577",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64215228ac417a902b5ae41ab050c4e8b6312230e5cbdbbc477064e1328610da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3d6c8 调用 hideFault，0x3d6b8 经 0x2d3cc 调用 showFlault，r1 为 0x73，字符串位于 0x6b765"
     },
     {
       "address": "0x3d770",
@@ -12070,9 +12165,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_maintenanceExpire",
       "relative_path": "functions/0x3d770.c",
-      "sha256": "93635cf1bce1bb2b77cc7ffc04ff641460c5ffa36056016a743bbec0534da93c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27afdb1d437ff845af1b8fd1d23bcdf105e84d73c0578c1c51870a24842e5d19",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3d77e 传栈 +0x34，0x3d788 读栈 +0x43，0x3d860 检查零值，0x3d874 调用提示函数"
     },
     {
       "address": "0x3d8e8",
@@ -12091,9 +12187,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_tirePressureFault",
       "relative_path": "functions/0x3dbcc.c",
-      "sha256": "6bb810a979d15c452fc1594f20e09cbb0bddbdde5658d1b3e14a1cb239c59e28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5f2e2cd479b1125816502e0d6fde50dd5b9fa0c9d07b95fd638d649e8c8fb049",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3dbe8 比较 0x80，0x3de2a 和 0x3de44 跳过两组位 1。核对 0x6b921 至 0x6baed 的 18 条组合文本"
     },
     {
       "address": "0x3e2d4",
@@ -12102,9 +12199,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_getFrontWheelInfo",
       "relative_path": "functions/0x3e2d4.c",
-      "sha256": "d6d9073cda5a150ae9cf1b17cb9256722112b52e9c089818a6e4b2d85dd53ecc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4c9bd0e6904a2ca6b28b2d6890efac16575b3199766f5f495d5a5fa9c47fc0e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3e4d8 比较 139，随后有符号大于时走隐藏分支。数值单位待核"
     },
     {
       "address": "0x3e68c",
@@ -12113,9 +12211,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_getRearWheelInfo",
       "relative_path": "functions/0x3e68c.c",
-      "sha256": "408814c5a1c18e887c01a12fcd4bfbfa68a2834c526a4f9f7a700c74a743f6d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2069adc1160d7a10a84d36ceab28ea1487f6c939d1446151eaef1d583a6e221c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3e890 比较 159，随后有符号大于时走隐藏分支。数值单位待核"
     },
     {
       "address": "0x3ea44",
@@ -12124,9 +12223,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_getDeviceIdLearn",
       "relative_path": "functions/0x3ea44.c",
-      "sha256": "8731d3b14b380330756deda067a76f1dd165fd64fcd62e8e8927cb032484e11f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "987d156d46cc615e2788365ee7c4e10b0fb6804588c27fbf571e2cdfedb6bdd9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3ebb6、0x3ebd0、0x3ebf2 三处提示分支，缓存 +0x5d 和 +0x5e。两轮都未学习时任一旧状态非零即可触发"
     },
     {
       "address": "0x3ec94",
@@ -12135,9 +12235,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_getFrontTirePressureFastLoss",
       "relative_path": "functions/0x3ec94.c",
-      "sha256": "4afb94ed981bdaaf8e4732950816e3edba2e77e23431d311fc2ded66bcee82c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "075096ca64a1801d6d314ecc56a0ea478e70a10dc86c493b089a745af5422694",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3eda0 调用 hideFault，0x3ed8c 经 0x2d3cc 调用 showFlault，r1 为 0x7a，字符串位于 0x6bea3"
     },
     {
       "address": "0x3ee08",
@@ -12146,9 +12247,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_getRearTirePressureFastLoss",
       "relative_path": "functions/0x3ee08.c",
-      "sha256": "4475231ed0dffef5426e111f1a596b1a2bb42d90fed704cbeaf6dda1f25adcae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "177dce3fd90ad0b187a0faaaa0597e8adb40f77abd6e8b6e3df4435bfb6bc72e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3ef14 调用 hideFault，0x3ef00 经 0x2d3cc 调用 showFlault，r1 为 0x7b，字符串位于 0x6bf43"
     },
     {
       "address": "0x3ef7c",
@@ -12157,9 +12259,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::getBaseWidgetTheme",
       "relative_path": "functions/0x3ef7c.c",
-      "sha256": "e15fb241f0ed999e61e1bbf2b35f5b136df1f8236c78cc37ce373fc1267dfeda",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30ec77ea8f34797d63482698fc4b1b1324b347a9030f91119c44ae5eb9977709",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3f05c 的 STRB 和 getBaseWidgetTheme(bool) 日志"
     },
     {
       "address": "0x3f0bc",
@@ -12168,9 +12271,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_operatorFailed",
       "relative_path": "functions/0x3f0bc.c",
-      "sha256": "c2541214203d58df096cc864f069be6e8dc298bcead76043c7be1dfdd3e51824",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b75d9c5487a6b4afd6d245fadbeaf20e221eb155f3d33556832ff98fc4f67ef1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x6bffb 为操作失败文本，0x3f178 调用 showFlault"
     },
     {
       "address": "0x3f1dc",
@@ -12179,9 +12283,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_reverse_in_ready",
       "relative_path": "functions/0x3f1dc.c",
-      "sha256": "daaf948b675d603d04eccf3c05109823d343a97e832e37852f5933c1e784ead0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f9bc918ddfadacb76b4d3e76c73659732186b45c5f67d9dd996a2c5f2515af8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3f2e8 调用 hideFault，0x3f2d4 经 0x2d3cc 调用 showFlault，r1 为 0x85，字符串位于 0x6c06e"
     },
     {
       "address": "0x3f350",
@@ -12190,9 +12295,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_side_brace_fall_down_be_careful",
       "relative_path": "functions/0x3f350.c",
-      "sha256": "19bf0872c011fc4baaf32af444b0a4587e77a653d26c5f461bf6cbfb64d9284c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e7c5bf6c8c68b5de1712231c65ab37ddd7319e603322fde2f44833fef9a1d690",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3f45c 调用 hideFault，0x3f448 经 0x2d3cc 调用 showFlault，r1 为 0x86，字符串位于 0x6c128"
     },
     {
       "address": "0x3f4c4",
@@ -12201,9 +12307,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_vehicleAbnormalAlarm",
       "relative_path": "functions/0x3f4c4.c",
-      "sha256": "862ea810ba28f4c019a1f2a9769fd366c416d67d4be8bd8f54d71581f79cc500",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bef27e98f4157dbe7290a7fda0bb1a7a0b82c82c92a92433240c07da15832867",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3f5da 调用 hideFault，0x3f5c6 经 0x2d3cc 调用 showFlault，r1 为 0x84，字符串位于 0x6c1b9"
     },
     {
       "address": "0x3f644",
@@ -12212,9 +12319,24 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_ProactivelyAcquire",
       "relative_path": "functions/0x3f644.c",
-      "sha256": "7ce6488208c705598377a7ab8e4fb4e1972db3aff389d1f5f7b839f5d10a302b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47aa1dccfd25b0eea6c36b109f8a0cb8c8bca985080dcdebe7715ed3ee428188",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3f650 接收故障列表到栈 +0x10，0x3f658 接收指示灯到 +0x40，0x3f668 接收弹窗到 +8。0x3fa0a 经 0x2dca0 进入本函数"
+    },
+    {
+      "address": "0x3f8a0",
+      "name": "FUN_0003f8a0",
+      "mode": "Thumb",
+      "block": ".text",
+      "relative_path": "functions/0x3f8a0.c",
+      "status": "written",
+      "reviewed": true,
+      "source": "independent",
+      "old_status": "new",
+      "reason": "0x31fe4 内 0x32e7a 写入 0x3f8a1。独立 Ghidra 导出 146 条指令，地址与 Thumb 解码一致，末条在 0x3fa40。+0x10 虚方法目标待核",
+      "analysis_evidence": "0x31fe4 内 0x32e7a 写入 0x3f8a1。独立 Ghidra 导出 146 条指令，地址与 Thumb 解码一致，末条在 0x3fa40。+0x10 虚方法目标待核",
+      "sha256": "5675a8ab722d967ee77c8e187a542fb1977c74319cff9eceb39d5e21ecaf5221"
     },
     {
       "address": "0x3fa84",
@@ -12223,9 +12345,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_rideDataGetFailed",
       "relative_path": "functions/0x3fa84.c",
-      "sha256": "7289a90a5a0d52d06de959b6347eb468aac62836cb0a33236aa86d06f4556fdf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e4986cb12b16ab080ee6cf19a96b54520c84a07336ce41bb8c8291129fe65c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3fb8c、0x3fbaa 比较状态，0x6c2b5 和 0x6c2c2 两段文字都传给提示 0x87"
     },
     {
       "address": "0x3fc40",
@@ -12234,9 +12357,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_customizeKeyFeedback",
       "relative_path": "functions/0x3fc40.c",
-      "sha256": "d519fbc2eff076713a229d93304aea1ec8b139c58a819ef044c1b32da0e9caaf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a61064055e626f7bc56d666af61cc37c91d21f81458ddef74fd83cfdbcdcc51",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x3feac 减一后做无符号比较，0x3fec0 设置 r1 为 2000，0x3fec4 调用 QTimer::start"
     },
     {
       "address": "0x3ff60",
@@ -12245,9 +12369,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_customizeKeyFeedbackTimeout",
       "relative_path": "functions/0x3ff60.c",
-      "sha256": "29cda186c73c1ff3d0d72a0c0e8685a9e6454849ba0a49ea2d846d8fe3a38c2d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a0af69e25593b7903af1578540c3ddcfd7e36815679e683e7d6afe47f5f03b38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4001c 置零，0x4001e 写入 +0x7c，对应 0x3fc40 的写入位置"
     },
     {
       "address": "0x40078",
@@ -12256,9 +12381,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_sound_update",
       "relative_path": "functions/0x40078.c",
-      "sha256": "4b42a66d83ff05c02f2984e7083bcc84aab92b76190b2f721ee4134205046943",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5779fd319bb591cac7372805aa0e3c12d3ec7c589883f8cd406039823f73fca1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x4015c 分流，0x40170 请求显示，0x40184 请求隐藏"
     },
     {
       "address": "0x401ec",
@@ -12267,9 +12393,10 @@
       "mode": "Thumb",
       "qualified_name": "DialogControl::slots_CustomDialog",
       "relative_path": "functions/0x401ec.c",
-      "sha256": "bf0f3a56fe9aa2724bb9412fdfd3202ea9a8f4e16b6fe1880ba7f71f3a8ece32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "94624e95ac1e02e2da1bbabd91ef800642e043da0a146e02f3fd34ff4111ac36",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x402be 经 0x2d3cc 进入 0x33144"
     },
     {
       "address": "0x40328",
@@ -16214,8 +16341,10 @@
       "mode": "Thumb",
       "qualified_name": "MCUCOMModule::parse_byte_vector_value",
       "relative_path": "functions/0x5e138.c",
-      "sha256": "fe5a83af1d233471f0c76100fc24eacfc2544cca65ac568d1edb169c37052edf",
-      "status": "written"
+      "sha256": "495f14f66e9ed0c591057ddb94cfabfcf318e310e987b57e258cdc3625f02561",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x5e18e 至 0x5e19e 用 0x21709600 作基数，0x5e1a0 起的相对地址表第 0、2 项分别落到 0x5e3b4 和 0x5e3c8"
     },
     {
       "address": "0x5e850",

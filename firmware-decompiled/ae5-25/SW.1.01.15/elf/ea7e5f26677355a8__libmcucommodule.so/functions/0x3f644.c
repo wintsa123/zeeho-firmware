@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::mcucom_get_fault_list、MCUCOMModule::mcucom_get_indicator_lamp 的调用。
+// 功能：读取故障、指示灯、天气、弹窗、胎压及保养缓存，按位拆分后调用 36 个本地槽，补发当前状态。
 // 名称：slots_ProactivelyAcquire
 // 地址：0x3f644
 // 组件：libmcucommodule.so
@@ -27,6 +27,7 @@ void __thiscall DialogControl::slots_ProactivelyAcquire(DialogControl *this)
   vector<unsigned_char,std::allocator<unsigned_char>> avStack_2c [22];
   byte local_16;
 
+  // 结构体返回缓冲区通过 r0 传入，下方局部字节来自各次缓存读取。
   MCUCOMModule::mcucom_get_fault_list();
   MCUCOMModule::mcucom_get_indicator_lamp();
   MCUCOMModule::mcucom_get_weather_festival();
@@ -37,6 +38,7 @@ void __thiscall DialogControl::slots_ProactivelyAcquire(DialogControl *this)
   slots_mcu_fault(this,(local_4c & 0x1f) >> 4);
   slots_bms_fault(this,local_56 & 1);
   slots_tc_system_fault(this,(local_55 & 0x1f) >> 4);
+  // 故障列表首字节位 6 至 0 依次送入下方七个槽。
   slots_mos_fault(this,(local_50 & 0x7f) >> 6);
   slots_mcu_driver_fault(this,(local_50 & 0x3f) >> 5);
   slots_mcu_over_temperature_fault(this,(local_50 & 0x1f) >> 4);
@@ -56,6 +58,7 @@ void __thiscall DialogControl::slots_ProactivelyAcquire(DialogControl *this)
   slots_mcu_under_voltage_warn(this,(local_4e & 0x7f) >> 6);
   slots_abs_fault(this,(local_57 & 7) >> 2);
   slots_power_limit(this,(local_54 & 3) >> 1);
+  // 0x3f7be 取指示灯缓存偏移 10 的低两位，0x39174 只接受值 1。
   slots_low_battery(this,local_16 & 3);
   slots_weather_warning(this,(uint)(local_43 >> 2));
   slots_nfc_pop_up(this,(local_58 & 0x3f) >> 2);

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x2d「MCU过温故障」。本槽不主动隐藏。
 // 名称：slots_mcu_over_temperature_fault
 // 地址：0x34f30
 // 组件：libmcucommodule.so
@@ -70,6 +70,7 @@ void __thiscall DialogControl::slots_mcu_over_temperature_fault(DialogControl *t
   }
   else if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_0006898e);
+    // 0x350d2 传入提示编号和子项 0，0x6898e 对应「MCU过温故障」。
     showFlault(this,0x2d,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

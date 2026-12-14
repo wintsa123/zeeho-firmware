@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x31「电机位置传感器故障」。本槽不主动隐藏。
 // 名称：slots_motor_position_sensor_fault
 // 地址：0x35870
 // 组件：libmcucommodule.so
@@ -70,6 +70,7 @@ void __thiscall DialogControl::slots_motor_position_sensor_fault(DialogControl *
   }
   else if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_00068c89);
+    // 0x35a12 传入提示编号和子项 0，0x68c89 对应「电机位置传感器故障」。
     showFlault(this,0x31,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

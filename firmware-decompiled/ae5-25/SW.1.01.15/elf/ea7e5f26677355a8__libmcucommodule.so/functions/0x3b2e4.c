@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x64「TC关闭后请谨慎骑行」。本槽不主动隐藏。
 // 名称：slots_tcs_invalid
 // 地址：0x3b2e4
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_tcs_invalid(DialogControl *this,int param_1
   QDebug::~QDebug(aQStack_54);
   if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_0006ac1e);
+    // 0x3b3de 传入提示编号和子项 0，0x6ac1e 对应「TC关闭后请谨慎骑行」。
     showFlault(this,100,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

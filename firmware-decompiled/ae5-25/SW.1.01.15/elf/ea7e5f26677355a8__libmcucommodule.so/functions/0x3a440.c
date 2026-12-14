@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x5b「前后胎压低压报警」。本槽不主动隐藏。
 // 名称：slots_front_and_rear_tire_low_pressure_fault
 // 地址：0x3a440
 // 组件：libmcucommodule.so
@@ -48,6 +48,7 @@ DialogControl::slots_front_and_rear_tire_low_pressure_fault(DialogControl *this,
   QDebug::~QDebug(aQStack_54);
   if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_0006a65a);
+    // 0x3a53a 传入提示编号和子项 0，0x6a65a 对应「前后胎压低压报警」。
     showFlault(this,0x5b,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

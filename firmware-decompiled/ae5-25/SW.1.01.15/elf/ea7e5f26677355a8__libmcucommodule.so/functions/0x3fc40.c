@@ -1,4 +1,4 @@
-// 功能：功能未能确认；弹窗控制 slots_customizeKeyFeedback 中可见启动定时器，间接调用目标待核。
+// 功能：先隐藏旧的 0x88 提示，按 1 至 31 的按键编号在 +0x7c 写单比特掩码。其他编号清零掩码。随后启动 +0x64 的 2000 毫秒反馈定时器。
 // 名称：slots_customizeKeyFeedback
 // 地址：0x3fc40
 // 组件：libmcucommodule.so
@@ -155,6 +155,7 @@ void __thiscall DialogControl::slots_customizeKeyFeedback(DialogControl *this,in
     *local_8c = 0;
   }
   hideFault(this,0x88);
+  // 输入 0 在无符号减法后越界，走清零分支。
   if (local_9c - 1 < 0x1f) {
     *(int *)(this + 0x7c) = 1 << (local_9c & 0xff);
   }

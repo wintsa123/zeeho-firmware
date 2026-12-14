@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入等于 1 时请求弹窗 0x4d「二次确认」。本槽不主动隐藏。
 // 名称：slots_double_confirmation
 // 地址：0x38bbc
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_double_confirmation(DialogControl *this,int
   QDebug::~QDebug(aQStack_54);
   if (param_1 == 1) {
     QString::QString((QString *)&local_3c,&DAT_00069d7c);
+    // 0x38cb6 传入提示编号和子项 0，0x69d7c 对应「二次确认」。
     showFlault(this,0x4d,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入等于 1 时请求弹窗 0x26「座垫未检测到用户下进ready失败!」。本槽不主动隐藏。
 // 名称：slots_seat_cushion_sensor
 // 地址：0x33954
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_seat_cushion_sensor(DialogControl *this,int
   QDebug::~QDebug(aQStack_54);
   if (param_1 == 1) {
     QString::QString((QString *)&local_3c,&DAT_000684e6);
+    // 0x33a4e 传入提示编号和子项 0，0x684e6 对应「座垫未检测到用户下进ready失败!」。
     showFlault(this,0x26,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

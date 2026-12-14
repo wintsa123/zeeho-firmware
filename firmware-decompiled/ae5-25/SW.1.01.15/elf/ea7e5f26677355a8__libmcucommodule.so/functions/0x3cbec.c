@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x6e「刹车灯故障」。本槽不主动隐藏。
 // 名称：slots_brake_light_fault
 // 地址：0x3cbec
 // 组件：libmcucommodule.so
@@ -48,6 +48,7 @@ void __thiscall DialogControl::slots_brake_light_fault(DialogControl *this,int p
   if (this[0x3f] == (DialogControl)0x1b) {
     if (param_1 != 0) {
       QString::QString((QString *)&local_3c,&DAT_0006b49e);
+      // 0x3cd8e 传入提示编号和子项 0，0x6b49e 对应「刹车灯故障」。
       showFlault(this,0x6e,0,(QString *)&local_3c);
       QString::~QString((QString *)&local_3c);
     }

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::mcucom_get_fault_popup、QMessageLogger::debug 的调用。
+// 功能：读取 MCU 弹窗缓存，偏移 15 的字节非零才请求保养提醒 0x75，子项 1。
 // 名称：slots_maintenanceExpire
 // 地址：0x3d770
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型字节 +0x3f 等于 0x1b 且配置 +0x4e 的位 5 置位且输入非零时请求弹窗 0x65「ABS失效」。本槽不主动隐藏。
 // 名称：slots_abs_invalid
 // 地址：0x3b450
 // 组件：libmcucommodule.so
@@ -48,6 +48,7 @@ void __thiscall DialogControl::slots_abs_invalid(DialogControl *this,int param_1
   if (this[0x3f] == (DialogControl)0x1b) {
     if (((int)((uint)(byte)this[0x4e] << 0x1a) < 0) && (param_1 != 0)) {
       QString::QString((QString *)&local_3c,&DAT_0006acb5);
+      // 0x3b5fc 传入提示编号和子项 0，0x6acb5 对应「ABS失效」。
       showFlault(this,0x65,0,(QString *)&local_3c);
       QString::~QString((QString *)&local_3c);
     }

@@ -4,7 +4,7 @@
 
 [WS.2.11 归档 · 477 份文件](firmware-decompiled/ae5-25/WS.2.11/README.md)。下表仅统计原厂 SW.1.01.15。
 
-正文 358,781 · 未确认 160,919 · 截断正文 397 · 无正文 165 · 候选 3,398 · 原始警告 6,386 · 已解释 1 · 剩余疑点 6,385
+正文 358,782 · 未确认 160,808 · 截断正文 397 · 无正文 165 · 候选 3,398 · 原始警告 6,386 · 已解释 1 · 剩余疑点 6,385
 
 AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:32:16e、NDS32:LE:32:default
 
@@ -14,7 +14,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:3
 
 | 目录 | 职责或入口线索 | 正文 | 未确认 | 截断正文 | 无正文 | 候选 | 原始警告 | 已解释 | 剩余疑点 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [firmware-decompiled](firmware-decompiled/README.md) | 原厂反编译 | 358781 | 160919 | 397 | 165 | 3398 | 6386 | 1 | 6385 |
+| [firmware-decompiled](firmware-decompiled/README.md) | 原厂反编译 | 358782 | 160808 | 397 | 165 | 3398 | 6386 | 1 | 6385 |
 
 用 `rg -n "待确认|截断|unresolved" -g README.md .` 找到待复核项。
 

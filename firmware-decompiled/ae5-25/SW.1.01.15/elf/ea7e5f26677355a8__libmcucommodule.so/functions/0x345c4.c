@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：首参数为 1 且数据非空时按首个零字节或向量末尾截取 UTF-8 文本，写入 +0x34 并重放缓存的天气预警编号。首参数为 1 的路径结束时清空文字。
 // 名称：slots_weather_warning_info
 // 地址：0x345c4
 // 组件：libmcucommodule.so

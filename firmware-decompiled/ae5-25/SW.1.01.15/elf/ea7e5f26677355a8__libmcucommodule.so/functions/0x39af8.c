@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x57「驾驶接管提醒」。在允许的配置下输入零则请求隐藏。
 // 名称：slots_lamp_driving_takeover_remind
 // 地址：0x39af8
 // 组件：libmcucommodule.so
@@ -51,6 +51,7 @@ void __thiscall DialogControl::slots_lamp_driving_takeover_remind(DialogControl 
     }
     else {
       QString::QString((QString *)&local_3c,&DAT_0006a2c1);
+      // 0x39c98 传入提示编号和子项 0，0x6a2c1 对应「驾驶接管提醒」。
       showFlault(this,0x57,0,(QString *)&local_3c);
       QString::~QString((QString *)&local_3c);
     }

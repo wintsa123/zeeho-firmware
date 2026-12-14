@@ -8,7 +8,7 @@
     "written": 2677,
     "entries": 2677,
     "functions": 2677,
-    "unconfirmed": 94,
+    "unconfirmed": 92,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -13656,9 +13656,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x8028650.c",
-      "sha256": "9b4817f60e4e75924901248a13530a28e635bf14d900a2d85690f272043c4c5c",
+      "sha256": "53e67c3fdb0351d3ac535310056ca2fd9d68544cf756557d125e9d47dcf86391",
       "status": "written",
-      "reviewed": true
+      "reviewed": true,
+      "analysis_evidence": "0x80286d4 调 +0xc 取数，0x80286ee 从总长减 2，0x8028724 复制载荷"
     },
     {
       "address": "0x8028764",
@@ -14919,9 +14920,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x802a404.c",
-      "sha256": "37242a41c0693aae200e064fdbbe4660f25130cb83e2393e3747623f1f559a08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e233beaf930d36e32fc91f9192bb8b655f95f71827faae668069ac8e608ce54b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x802a434 取 0x8053fa0 的表指针，0x802a478 清高四位，0x802a4b4 经 +0x18 调用。第 5 表首记录的该槽为 0x802aeed"
     },
     {
       "address": "0x802a4dc",
@@ -14929,9 +14931,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x802a4dc.c",
-      "sha256": "8d64cd70182d5e2e76fa17b7377357e49e35c590a8478c43a6f32999c4adf292",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a451de1ce7d5dce40625d86f388f6c3c39192a82ce477a31a34245fa9ea38d52",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x802a502 取表，0x802a548 屏蔽高四位。第五表首记录的 +0x10 和 +0x20 均指向 0x802aef4"
     },
     {
       "address": "0x802a59c",
@@ -15206,7 +15209,9 @@
       "status": "written",
       "source": "independent",
       "reason": "0x8053f28 处存放 Thumb 指针 0x802aeed，独立导出范围 0x802aeec–0x802aef3",
-      "sha256": "f1ecabf53dcf32622d80884d060e06733ae0c364e170eda130ddbb16ce258b67"
+      "sha256": "bed4a69fc6a3062cdc9a98725e2fcef0857bfac5b8edd92293b80121595c38df",
+      "reviewed": true,
+      "analysis_evidence": "0x802aeec 至 0x802aef2 仅保存返回地址、BL、恢复 PC，0x8028650 写回首参数并返回字节数"
     },
     {
       "address": "0x802aef4",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：收到自定义弹窗通知后以空字符串请求编号 0x74、子项 0，实际展示由公共弹窗逻辑决定。
 // 名称：slots_CustomDialog
 // 地址：0x401ec
 // 组件：libmcucommodule.so

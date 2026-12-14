@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：记录操作失败事件后请求 0x83 提示，子项 0，本槽没有额外的车型判断。
 // 名称：slots_operatorFailed
 // 地址：0x3f0bc
 // 组件：libmcucommodule.so

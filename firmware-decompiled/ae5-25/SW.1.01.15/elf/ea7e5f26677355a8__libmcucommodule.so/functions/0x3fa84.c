@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：根据第二个参数选择骑行数据失败提示。1 显示「获取失败」，2 显示「骑行中，生成失败」，其余值不请求弹窗。
 // 名称：slots_rideDataGetFailed
 // 地址：0x3fa84
 // 组件：libmcucommodule.so

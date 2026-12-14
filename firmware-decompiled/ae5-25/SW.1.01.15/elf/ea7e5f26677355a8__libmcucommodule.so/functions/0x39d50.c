@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x58「FCW设置失败」。本槽不主动隐藏。
 // 名称：slots_lamp_fcw_set_failure_popup
 // 地址：0x39d50
 // 组件：libmcucommodule.so
@@ -48,6 +48,7 @@ void __thiscall DialogControl::slots_lamp_fcw_set_failure_popup(DialogControl *t
   if (this[0x3f] == (DialogControl)0x1b) {
     if (param_1 != 0) {
       QString::QString((QString *)&local_3c,&DAT_0006a38c);
+      // 0x39ef2 传入提示编号和子项 0，0x6a38c 对应「FCW设置失败」。
       showFlault(this,0x58,0,(QString *)&local_3c);
       QString::~QString((QString *)&local_3c);
     }

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：管理 0x28 学卡提示。先关闭上次标记的读卡提示，输入 4 请求放卡提示。车型不为 0x1b 时，1 至 3 报成功，9 至 15 报失败。
 // 名称：slots_nfc_pop_up
 // 地址：0x33ac0
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x3c「电话呼叫失败」。本槽不主动隐藏。
 // 名称：slots_call_out_failed
 // 地址：0x371e0
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_call_out_failed(DialogControl *this,int par
   QDebug::~QDebug(aQStack_54);
   if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&LAB_00069464);
+    // 0x372da 传入提示编号和子项 0，0x69464 对应「电话呼叫失败」。
     showFlault(this,0x3c,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

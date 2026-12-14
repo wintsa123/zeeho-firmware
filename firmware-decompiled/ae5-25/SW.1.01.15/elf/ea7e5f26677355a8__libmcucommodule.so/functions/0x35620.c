@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x30「电机缺相故障」。本槽不主动隐藏。
 // 名称：slots_motor_phase_loss_fault
 // 地址：0x35620
 // 组件：libmcucommodule.so
@@ -70,6 +70,7 @@ void __thiscall DialogControl::slots_motor_phase_loss_fault(DialogControl *this,
   }
   else if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_00068bba);
+    // 0x357c2 传入提示编号和子项 0，0x68bba 对应「电机缺相故障」。
     showFlault(this,0x30,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

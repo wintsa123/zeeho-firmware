@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入等于 1 时请求弹窗 0x50「电池电量低」。本槽不主动隐藏。
 // 名称：slots_low_battery
 // 地址：0x39174
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_low_battery(DialogControl *this,int param_1
   QDebug::~QDebug(aQStack_54);
   if (param_1 == 1) {
     QString::QString((QString *)&local_3c,&DAT_0006ae50);
+    // 0x3926e 传入提示编号和子项 0，0x6ae50 对应「电池电量低」。
     showFlault(this,0x50,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

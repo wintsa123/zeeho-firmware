@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x55「请开启座垫感应再使用离车关机」。本槽不主动隐藏。
 // 名称：slots_close_seat_cushion
 // 地址：0x3998c
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_close_seat_cushion(DialogControl *this,int 
   QDebug::~QDebug(aQStack_54);
   if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_0006a1c7);
+    // 0x39a86 传入提示编号和子项 0，0x6a1c7 对应「请开启座垫感应再使用离车关机」。
     showFlault(this,0x55,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

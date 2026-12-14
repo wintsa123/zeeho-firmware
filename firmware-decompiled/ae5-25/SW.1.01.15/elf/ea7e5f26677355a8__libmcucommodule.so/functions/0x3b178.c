@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x63「截图保存成功」。本槽不主动隐藏。
 // 名称：slots_save_screenshot_success
 // 地址：0x3b178
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_save_screenshot_success(DialogControl *this
   QDebug::~QDebug(aQStack_54);
   if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_0006abb4);
+    // 0x3b272 传入提示编号和子项 0，0x6abb4 对应「截图保存成功」。
     showFlault(this,99,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

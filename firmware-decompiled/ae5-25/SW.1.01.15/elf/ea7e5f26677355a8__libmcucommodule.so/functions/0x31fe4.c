@@ -1,4 +1,4 @@
-// 功能：功能未能确认；弹窗控制 bindMcuModule 中可见启动定时器。
+// 功能：首次取得 MCU 实例并连接通知，建立 1000 毫秒定时器。已绑定且当前弹窗编号非负时复制记录并重新发出显示通知。
 // 名称：bindMcuModule
 // 地址：0x31fe4
 // 组件：libmcucommodule.so
@@ -793,6 +793,7 @@ void __thiscall DialogControl::bindMcuModule(DialogControl *this)
     local_40 = 0;
     local_44 = QTimer::timeout;
     puVar3 = operator_new(0xc);
+    // 槽对象 +4 保存 0x3f8a0 的 Thumb 指针，+8 保存本对象。
     puVar3[1] = &LAB_0003f8a0_1;
     puVar3[2] = this;
     *puVar3 = 1;
@@ -800,6 +801,7 @@ void __thiscall DialogControl::bindMcuModule(DialogControl *this)
               ((Connection *)&local_4c,this_00,(Connection *)&local_44,this,0,puVar3,0,0,
                &QTimer::staticMetaObject);
     QMetaObject::Connection::~Connection((Connection *)&local_4c);
+    // 0x32ea2 把 1000 放入 r1，原导出只显示了定时器指针。
     QTimer::start(*(int *)(this + 0x54));
   }
   else if (-1 < *(int *)(this + 0x18)) {

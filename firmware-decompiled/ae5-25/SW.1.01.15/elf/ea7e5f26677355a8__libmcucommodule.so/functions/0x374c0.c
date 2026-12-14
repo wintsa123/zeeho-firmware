@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：将位置彩蛋编号 0 至 6 分别映射到北京、上海、杭州、南京、武汉、广州、长沙，按原编号选择弹窗 0x3f 的子项。
 // 名称：slots_position_eggs
 // 地址：0x374c0
 // 组件：libmcucommodule.so
@@ -46,30 +46,37 @@ void __thiscall DialogControl::slots_position_eggs(DialogControl *this,int param
   QDateTime::~QDateTime(aQStack_50);
   QDebug::~QDebug(aQStack_54);
   switch(param_1) {
+  // 0x375b6 对应「北京」。
   case 0:
     QString::QString((QString *)&local_3c,&DAT_0006955f);
     showFlault(this,0x3f,0,(QString *)&local_3c);
     break;
+  // 0x375ce 对应「上海」。
   case 1:
     QString::QString((QString *)&local_3c,&DAT_00069566);
     showFlault(this,0x3f,1,(QString *)&local_3c);
     break;
+  // 0x375e6 对应「杭州」。
   case 2:
     QString::QString((QString *)&local_3c,&DAT_0006956d);
     showFlault(this,0x3f,2,(QString *)&local_3c);
     break;
+  // 0x375fe 对应「南京」。
   case 3:
     QString::QString((QString *)&local_3c,&DAT_00069574);
     showFlault(this,0x3f,3,(QString *)&local_3c);
     break;
+  // 0x37616 对应「武汉」。
   case 4:
     QString::QString((QString *)&local_3c,&DAT_0006957b);
     showFlault(this,0x3f,4,(QString *)&local_3c);
     break;
+  // 0x3762e 对应「广州」。
   case 5:
     QString::QString((QString *)&local_3c,&DAT_00069582);
     showFlault(this,0x3f,5,(QString *)&local_3c);
     break;
+  // 0x37646 对应「长沙」。
   case 6:
     QString::QString((QString *)&local_3c,&DAT_00069589);
     showFlault(this,0x3f,6,(QString *)&local_3c);

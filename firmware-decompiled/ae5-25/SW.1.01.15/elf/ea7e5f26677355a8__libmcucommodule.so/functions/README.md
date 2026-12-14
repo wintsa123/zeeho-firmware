@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,985 · 未确认 252 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+正文 1,986 · 未确认 143 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
 建议从 0x4796c → 0x470e8 → 0x63d44 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -1089,7 +1089,7 @@
 | [0x3042c](0x3042c.c) | `QDebug::operator<<` | 将底层文本流交给传入的操作函数，随后返回当前调试流。 | 已注释 | — |
 | [0x30438](0x30438.c) | `DIALOG_INFO::DIALOG_INFO` | 构造 DIALOG\_INFO 对象。 | 已注释 | — |
 | [0x30464](0x30464.c) | `DialogControl::createDialog` | DialogControl：创建 Dialog。 | 已注释 | — |
-| [0x31744](0x31744.c) | `DialogControl::slots_setConfigWord` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x31744](0x31744.c) | `DialogControl::slots_setConfigWord` | 把五个 32 位字组成的配置复制到对象 +0x3d 至 +0x50。车型字节 +0x3f 对应配置内偏移 2。 | 已确认（静态）、重点复核 | — |
 | [0x31774](0x31774.c) | `BaseRule::BaseRule` | 构造 BaseRule 对象。 | 已注释 | — |
 | [0x3181c](0x3181c.c) | `BaseRule::startTimer` | BaseRule：启动 Timer。 | 已注释 | — |
 | [0x3183c](0x3183c.c) | `DialogControl::showDialog` | DialogControl：显示 Dialog。 | 已注释 | — |
@@ -1117,123 +1117,124 @@
 | [0x31df8](0x31df8.c) | `FUN_00031df8` | 功能未能确认；可见对 QArrayData::allocate、reallocData 的调用。 | 待确认 | — |
 | [0x31e34](0x31e34.c) | `QtPrivate::ValueTypeIsMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::registerConverter` | ValueTypeIsMetaType：注册 Converter。 | 已注释 | — |
 | [0x31ebc](0x31ebc.c) | `QMetaTypeId<std::vector<unsigned_char,std::allocator<unsigned_char>>>::qt_metatype_id` | 按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。 | 已注释 | — |
-| [0x31fe4](0x31fe4.c) | `DialogControl::bindMcuModule` | 功能未能确认；弹窗控制 bindMcuModule 中可见启动定时器。 | 待确认 | — |
+| [0x31fe4](0x31fe4.c) | `DialogControl::bindMcuModule` | 首次取得 MCU 实例并连接通知，建立 1000 毫秒定时器。已绑定且当前弹窗编号非负时复制记录并重新发出显示通知。 | 已确认（静态）、重点复核 | — |
 | [0x32ef4](0x32ef4.c) | `QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::~ConverterFunctor` | 析构 ConverterFunctor 对象。 | 已注释 | — |
 | [0x32f10](0x32f10.c) | `DialogControl::DialogControl` | 构造 DialogControl 对象。 | 已注释 | — |
 | [0x33008](0x33008.c) | `DialogControl::getInstance` | DialogControl：读取 Instance。 | 已注释 | — |
 | [0x33084](0x33084.c) | `DialogControl::~DialogControl` | 析构 DialogControl 对象。 | 已注释 | — |
 | [0x330c4](0x330c4.c) | `DialogControl::~DialogControl` | 析构 DialogControl 对象。 | 已注释 | — |
 | [0x330d6](0x330d6.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
-| [0x33144](0x33144.c) | `DialogControl::showFlault` | DialogControl：显示 Flault。 | 已注释 | — |
-| [0x33330](0x33330.c) | `DialogControl::slots_customizeKeyFeedbackTC` | 功能未能确认；可见对 QString::QString、showFlault 的调用。 | 待确认 | — |
-| [0x33390](0x33390.c) | `DialogControl::slots_customizeKeyFeedbackENERGY` | 功能未能确认；可见对 QString::QString、showFlault 的调用。 | 待确认 | — |
-| [0x33414](0x33414.c) | `DialogControl::slots_customizeKeyFeedbackBSD` | 功能未能确认；可见对 QString::QString、showFlault 的调用。 | 待确认 | — |
-| [0x33498](0x33498.c) | `DialogControl::slots_customizeKeyFeedbackRCW` | 功能未能确认；可见对 QString::QString、showFlault 的调用。 | 待确认 | — |
-| [0x3351c](0x3351c.c) | `DialogControl::slots_customizeKeyFeedbackFCW` | 功能未能确认；可见对 QString::QString、showFlault 的调用。 | 待确认 | — |
-| [0x335a0](0x335a0.c) | `DialogControl::slots_customizeKeyFeedbackHDC` | 功能未能确认；可见对 QString::QString、showFlault 的调用。 | 待确认 | — |
-| [0x33600](0x33600.c) | `DialogControl::slots_customizeKeyFeedbackSOUND` | 功能未能确认；可见对 QString::QString、showFlault 的调用。 | 待确认 | — |
-| [0x33660](0x33660.c) | `DialogControl::hideFault` | DialogControl：隐藏 Fault。 | 已注释 | — |
-| [0x33804](0x33804.c) | `DialogControl::clickHideFault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x33954](0x33954.c) | `DialogControl::slots_seat_cushion_sensor` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x33ac0](0x33ac0.c) | `DialogControl::slots_nfc_pop_up` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x33cf4](0x33cf4.c) | `DialogControl::slots_pull_the_charger_and_power` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x33e60](0x33e60.c) | `DialogControl::slots_weather_warning` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x345c4](0x345c4.c) | `DialogControl::slots_weather_warning_info` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x348d8](0x348d8.c) | `DialogControl::slots_abs_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x34a90](0x34a90.c) | `DialogControl::slots_mos_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x34ce0](0x34ce0.c) | `DialogControl::slots_mcu_driver_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x34f30](0x34f30.c) | `DialogControl::slots_mcu_over_temperature_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x35180](0x35180.c) | `DialogControl::slots_mcu_over_voltage_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x353d0](0x353d0.c) | `DialogControl::slots_mcu_under_voltage_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x35620](0x35620.c) | `DialogControl::slots_motor_phase_loss_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x35870](0x35870.c) | `DialogControl::slots_motor_position_sensor_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x35ac0](0x35ac0.c) | `DialogControl::slots_motor_stalling_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x35d10](0x35d10.c) | `DialogControl::slots_motor_over_temperature` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x35f60](0x35f60.c) | `DialogControl::slots_turn_around_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x361b0](0x361b0.c) | `DialogControl::slots_mcu_motor_self_study` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x36400](0x36400.c) | `DialogControl::slots_controller_overcurrent_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x36650](0x36650.c) | `DialogControl::slots_motor_over_speed_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x368a0](0x368a0.c) | `DialogControl::slots_poweron_selftest_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x36af0](0x36af0.c) | `DialogControl::slots_mcu_over_temperature_warn` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x36d40](0x36d40.c) | `DialogControl::slots_motor_over_temperature_warn` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x36f90](0x36f90.c) | `DialogControl::slots_mcu_under_voltage_warn` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x371e0](0x371e0.c) | `DialogControl::slots_call_out_failed` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3734c](0x3734c.c) | `DialogControl::slots_power_limit` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x374c0](0x374c0.c) | `DialogControl::slots_position_eggs` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x376f0](0x376f0.c) | `DialogControl::slots_seat_open` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x37940](0x37940.c) | `DialogControl::slots_password_set_success` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x37aac](0x37aac.c) | `DialogControl::slots_calling_state` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x37c18](0x37c18.c) | `DialogControl::slots_bluetooth_connect_success` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x37d84](0x37d84.c) | `DialogControl::slots_park_and_power_off` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x37ef0](0x37ef0.c) | `DialogControl::slots_unlock_failed` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3805c](0x3805c.c) | `DialogControl::slots_function_enabled_successfully` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x381c8](0x381c8.c) | `DialogControl::slots_function_closed_successfully` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x38334](0x38334.c) | `DialogControl::slots_sidestand_ready_failed` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x384a0](0x384a0.c) | `DialogControl::slots_sit_seat_while_riding` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3860c](0x3860c.c) | `DialogControl::slots_p_gear_power` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x38778](0x38778.c) | `DialogControl::slots_bluetooth_connect_failed` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x388e4](0x388e4.c) | `DialogControl::slots_seat_lock_not_close` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x38a50](0x38a50.c) | `DialogControl::slots_password_error_bike_lock` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x38bbc](0x38bbc.c) | `DialogControl::slots_double_confirmation` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x38d28](0x38d28.c) | `DialogControl::getLockAndCharge` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x38e9c](0x38e9c.c) | `DialogControl::slots_ota_failed` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x39008](0x39008.c) | `DialogControl::slots_self_check_error` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x39174](0x39174.c) | `DialogControl::slots_low_battery` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x392e0](0x392e0.c) | `DialogControl::slots_bike_shutdown_countdown` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3944c](0x3944c.c) | `DialogControl::slots_smart_service_renew` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x395b8](0x395b8.c) | `DialogControl::slots_low_battery_temperature` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x39820](0x39820.c) | `DialogControl::slots_oper_rmn_warn` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3998c](0x3998c.c) | `DialogControl::slots_close_seat_cushion` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x39af8](0x39af8.c) | `DialogControl::slots_lamp_driving_takeover_remind` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x39d50](0x39d50.c) | `DialogControl::slots_lamp_fcw_set_failure_popup` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x39fa0](0x39fa0.c) | `DialogControl::slots_lamp_acc_function_set_failure_popup` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3a1f0](0x3a1f0.c) | `DialogControl::slots_lamp_acc_follow_car_distance_set_failure_popup` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3a440](0x3a440.c) | `DialogControl::slots_front_and_rear_tire_low_pressure_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3a5ac](0x3a5ac.c) | `DialogControl::slots_front_and_rear_rapid_air_leakage_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3a718](0x3a718.c) | `DialogControl::slots_front_tire_pressure_sensor_invalid` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3a884](0x3a884.c) | `DialogControl::slots_rear_tire_pressure_sensor_invalid` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3a9f0](0x3a9f0.c) | `DialogControl::slots_front_and_rear_tire_pressure_sensor_not_study` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3ab5c](0x3ab5c.c) | `DialogControl::slots_tc_system_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3adb4](0x3adb4.c) | `DialogControl::slots_bms_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3b00c](0x3b00c.c) | `DialogControl::slots_custom_button_set_success` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3b178](0x3b178.c) | `DialogControl::slots_save_screenshot_success` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3b2e4](0x3b2e4.c) | `DialogControl::slots_tcs_invalid` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3b450](0x3b450.c) | `DialogControl::slots_abs_invalid` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3b6ac](0x3b6ac.c) | `DialogControl::slots_front_and_rear_tire_pressure_sensor_low_battery_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3b818](0x3b818.c) | `DialogControl::slots_low_battery_level` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3ba70](0x3ba70.c) | `DialogControl::slots_first_use_acc` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3bcc0](0x3bcc0.c) | `DialogControl::slots_low_power_battery_level` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3be2c](0x3be2c.c) | `DialogControl::slots_slope_descent_vaild` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3bfac](0x3bfac.c) | `DialogControl::slots_slope_descent_disabled` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3c12c](0x3c12c.c) | `DialogControl::slots_slope_descent_lost_effectiveness` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3c2ac](0x3c2ac.c) | `DialogControl::slots_low_beam_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3c4fc](0x3c4fc.c) | `DialogControl::slots_high_beam_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3c74c](0x3c74c.c) | `DialogControl::slots_turn_left_signal_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3c99c](0x3c99c.c) | `DialogControl::slots_turn_right_signal_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3cbec](0x3cbec.c) | `DialogControl::slots_brake_light_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3ce3c](0x3ce3c.c) | `DialogControl::slots_position_light_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3d08c](0x3d08c.c) | `DialogControl::slots_easter_egg_remind` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3d1f8](0x3d1f8.c) | `DialogControl::slots_acc_restrain` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3d50c](0x3d50c.c) | `DialogControl::slots_mcu_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3d770](0x3d770.c) | `DialogControl::slots_maintenanceExpire` | 功能未能确认；可见对 MCUCOMModule::mcucom\_get\_fault\_popup、QMessageLogger::debug 的调用。 | 待确认 | — |
+| [0x33144](0x33144.c) | `DialogControl::showFlault` | 创建弹窗记录。+0x5f 为零、+0x60 非零或记录类型为 2 时才继续。当前编号为负时保存记录并显示，否则转交 +0x28 对象的虚表方法。 | 已确认（静态）、重点复核 | — |
+| [0x33330](0x33330.c) | `DialogControl::slots_customizeKeyFeedbackTC` | 自定义按键反馈，仅在对象 +0x7c 的位 5 置位时处理弹窗 0x88，0 → TC:关闭（子项 1）、1 → TC:开启（子项 2），其余值忽略。 | 已确认（静态）、重点复核 | — |
+| [0x33390](0x33390.c) | `DialogControl::slots_customizeKeyFeedbackENERGY` | 自定义按键反馈，仅在对象 +0x7c 的位 11 置位时处理弹窗 0x88，0 → 动能回收:关闭（子项 3）、1 → 动能回收:标准（子项 4）、2 → 动能回收:增强（子项 5），其余值忽略。 | 已确认（静态）、重点复核 | — |
+| [0x33414](0x33414.c) | `DialogControl::slots_customizeKeyFeedbackBSD` | 自定义按键反馈，仅在对象 +0x7c 的位 12 置位时处理弹窗 0x88，0 → BSD:关闭（子项 6）、1 → BSD:标准（子项 7）、2 → BSD:灵敏（子项 8），其余值忽略。 | 已确认（静态）、重点复核 | — |
+| [0x33498](0x33498.c) | `DialogControl::slots_customizeKeyFeedbackRCW` | 自定义按键反馈，仅在对象 +0x7c 的位 14 置位时处理弹窗 0x88，0 → RCW:关闭（子项 12）、1 → RCW:标准（子项 13）、2 → RCW:灵敏（子项 14），其余值忽略。 | 已确认（静态）、重点复核 | — |
+| [0x3351c](0x3351c.c) | `DialogControl::slots_customizeKeyFeedbackFCW` | 自定义按键反馈，仅在对象 +0x7c 的位 13 置位时处理弹窗 0x88，0 → FCW:关闭（子项 9）、1 → FCW:标准（子项 10）、2 → FCW:灵敏（子项 11），其余值忽略。 | 已确认（静态）、重点复核 | — |
+| [0x335a0](0x335a0.c) | `DialogControl::slots_customizeKeyFeedbackHDC` | 自定义按键反馈，仅在对象 +0x7c 的位 19 置位时处理弹窗 0x88，0 → 陡坡缓降:关闭（子项 15）、1 → 陡坡缓降:开启（子项 16），其余值忽略。 | 已确认（静态）、重点复核 | — |
+| [0x33600](0x33600.c) | `DialogControl::slots_customizeKeyFeedbackSOUND` | 自定义按键反馈，仅在对象 +0x7c 的位 9 置位时处理弹窗 0x88，0 → 车辆音效:关闭（子项 18）、1 → 车辆音效:开启（子项 17），其余值忽略。 | 已确认（静态）、重点复核 | — |
+| [0x33660](0x33660.c) | `DialogControl::hideFault` | 按编号隐藏弹窗。若匹配当前编号，调用 +0x28 对象虚表 +0x30，否则从待处理列表中删除首个匹配项。 | 已确认（静态）、重点复核 | — |
+| [0x33804](0x33804.c) | `DialogControl::clickHideFault` | 无当前弹窗时返回零，否则读取 +0x25 的可关闭标志，仅在非零时按当前编号请求隐藏，并返回标志。 | 已确认（静态）、重点复核 | — |
+| [0x33954](0x33954.c) | `DialogControl::slots_seat_cushion_sensor` | 输入等于 1 时请求弹窗 0x26「座垫未检测到用户下进ready失败!」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x33ac0](0x33ac0.c) | `DialogControl::slots_nfc_pop_up` | 管理 0x28 学卡提示。先关闭上次标记的读卡提示，输入 4 请求放卡提示。车型不为 0x1b 时，1 至 3 报成功，9 至 15 报失败。 | 已确认（静态）、重点复核 | — |
+| [0x33cf4](0x33cf4.c) | `DialogControl::slots_pull_the_charger_and_power` | 输入非零时请求弹窗 0x29「充电中请勿操作车辆」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x33e60](0x33e60.c) | `DialogControl::slots_weather_warning` | 车型不为 0x1b 且配置 +0x41 位 2 为零时缓存天气预警编号。1 至 49 以该编号为子项、+0x34 为文本请求 0x2a，其他编号只记录日志。 | 已确认（静态）、重点复核 | — |
+| [0x345c4](0x345c4.c) | `DialogControl::slots_weather_warning_info` | 首参数为 1 且数据非空时按首个零字节或向量末尾截取 UTF-8 文本，写入 +0x34 并重放缓存的天气预警编号。首参数为 1 的路径结束时清空文字。 | 已确认（静态）、重点复核 | — |
+| [0x348d8](0x348d8.c) | `DialogControl::slots_abs_fault` | 配置 +0x4e 的位 5 置位且输入非零时请求弹窗 0x21「ABS系统故障」。未满足显示条件且车型为 0x1b 时请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x34a90](0x34a90.c) | `DialogControl::slots_mos_fault` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x2b「MOS故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x34ce0](0x34ce0.c) | `DialogControl::slots_mcu_driver_fault` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x2c「MCU驱动故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x34f30](0x34f30.c) | `DialogControl::slots_mcu_over_temperature_fault` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x2d「MCU过温故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x35180](0x35180.c) | `DialogControl::slots_mcu_over_voltage_fault` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x2e「MCU过压故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x353d0](0x353d0.c) | `DialogControl::slots_mcu_under_voltage_fault` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x2f「MCU欠压故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x35620](0x35620.c) | `DialogControl::slots_motor_phase_loss_fault` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x30「电机缺相故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x35870](0x35870.c) | `DialogControl::slots_motor_position_sensor_fault` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x31「电机位置传感器故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x35ac0](0x35ac0.c) | `DialogControl::slots_motor_stalling_fault` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x32「电机堵转故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x35d10](0x35d10.c) | `DialogControl::slots_motor_over_temperature` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x33「电机过温故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x35f60](0x35f60.c) | `DialogControl::slots_turn_around_fault` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x34「转把故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x361b0](0x361b0.c) | `DialogControl::slots_mcu_motor_self_study` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x35「电机自学习故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x36400](0x36400.c) | `DialogControl::slots_controller_overcurrent_fault` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x36「控制器过流故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x36650](0x36650.c) | `DialogControl::slots_motor_over_speed_fault` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x37「电机超速故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x368a0](0x368a0.c) | `DialogControl::slots_poweron_selftest_fault` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x38「上电自检故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x36af0](0x36af0.c) | `DialogControl::slots_mcu_over_temperature_warn` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x39「MCU过温警告」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x36d40](0x36d40.c) | `DialogControl::slots_motor_over_temperature_warn` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x3a「电机过温警告」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x36f90](0x36f90.c) | `DialogControl::slots_mcu_under_voltage_warn` | 车型字节 +0x3f 不等于 0x1b 且输入非零时请求弹窗 0x3b「MCU欠压警告」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x371e0](0x371e0.c) | `DialogControl::slots_call_out_failed` | 输入非零时请求弹窗 0x3c「电话呼叫失败」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3734c](0x3734c.c) | `DialogControl::slots_power_limit` | 输入非零时请求弹窗 0x3d「应急骑行中，关机可退出应急骑行模式」。在允许的配置下输入零则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x374c0](0x374c0.c) | `DialogControl::slots_position_eggs` | 将位置彩蛋编号 0 至 6 分别映射到北京、上海、杭州、南京、武汉、广州、长沙，按原编号选择弹窗 0x3f 的子项。 | 已确认（静态）、重点复核 | — |
+| [0x376f0](0x376f0.c) | `DialogControl::slots_seat_open` | 车型字节 +0x3f 等于 0x1b 且输入等于 1 时请求弹窗 0x40「座垫开启」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x37940](0x37940.c) | `DialogControl::slots_password_set_success` | 输入等于 1 时请求弹窗 0x41「密码钥匙设置成功」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x37aac](0x37aac.c) | `DialogControl::slots_calling_state` | 输入等于 1 时请求弹窗 0x42「通话状态设置成功」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x37c18](0x37c18.c) | `DialogControl::slots_bluetooth_connect_success` | 输入等于 1 时请求弹窗 0x43「蓝牙配对成功/蓝牙已连接」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x37d84](0x37d84.c) | `DialogControl::slots_park_and_power_off` | 输入等于 1 时请求弹窗 0x44「请停车下电」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x37ef0](0x37ef0.c) | `DialogControl::slots_unlock_failed` | 输入等于 1 时请求弹窗 0x45「龙头锁开锁失败」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3805c](0x3805c.c) | `DialogControl::slots_function_enabled_successfully` | 输入等于 1 时请求弹窗 0x46「功能开启失败」。本槽不主动隐藏，符号含 successfully，原件引用的文本却表示失败。 | 已确认（静态）、重点复核 | — |
+| [0x381c8](0x381c8.c) | `DialogControl::slots_function_closed_successfully` | 输入等于 1 时请求弹窗 0x47「功能关闭失败」。本槽不主动隐藏，符号含 successfully，原件引用的文本却表示失败。 | 已确认（静态）、重点复核 | — |
+| [0x38334](0x38334.c) | `DialogControl::slots_sidestand_ready_failed` | 输入等于 1 时请求弹窗 0x48「请踢起边撑骑行」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x384a0](0x384a0.c) | `DialogControl::slots_sit_seat_while_riding` | 输入等于 1 时请求弹窗 0x49「请坐稳骑行」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3860c](0x3860c.c) | `DialogControl::slots_p_gear_power` | 输入等于 1 时请求弹窗 0x27「请捏刹车按启动键骑行」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x38778](0x38778.c) | `DialogControl::slots_bluetooth_connect_failed` | 输入等于 1 时请求弹窗 0x4b「蓝牙连接失败」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x388e4](0x388e4.c) | `DialogControl::slots_seat_lock_not_close` | 输入等于 1 时请求弹窗 0x4a「座垫锁未关闭」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x38a50](0x38a50.c) | `DialogControl::slots_password_error_bike_lock` | 输入等于 1 时请求弹窗 0x4c「密码错误车辆锁定」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x38bbc](0x38bbc.c) | `DialogControl::slots_double_confirmation` | 输入等于 1 时请求弹窗 0x4d「二次确认」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x38d28](0x38d28.c) | `DialogControl::getLockAndCharge` | 把锁车与充电相关的两个布尔输入依次保存到 +0x5f、+0x60，供 0x33144 过滤弹窗请求。 | 已确认（静态）、重点复核 | — |
+| [0x38e9c](0x38e9c.c) | `DialogControl::slots_ota_failed` | 输入等于 1 时请求弹窗 0x4e「OTA失败提醒」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x39008](0x39008.c) | `DialogControl::slots_self_check_error` | 输入等于 1 时请求弹窗 0x4f「自检异常」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x39174](0x39174.c) | `DialogControl::slots_low_battery` | 输入等于 1 时请求弹窗 0x50「电池电量低」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x392e0](0x392e0.c) | `DialogControl::slots_bike_shutdown_countdown` | 输入等于 1 时请求弹窗 0x51「离车关机倒计时」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3944c](0x3944c.c) | `DialogControl::slots_smart_service_renew` | 输入等于 1 时请求弹窗 0x52「智能服务续费」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x395b8](0x395b8.c) | `DialogControl::slots_low_battery_temperature` | 输入为 1 且满足车型条件时请求弹窗 0x53「电池温度过低」。允许车型 0x1b，或 +0x45 高两位均置位的 0x81、0x1c。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x39820](0x39820.c) | `DialogControl::slots_oper_rmn_warn` | 输入非零时请求弹窗 0x54「请按启动键骑行」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3998c](0x3998c.c) | `DialogControl::slots_close_seat_cushion` | 输入非零时请求弹窗 0x55「请开启座垫感应再使用离车关机」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x39af8](0x39af8.c) | `DialogControl::slots_lamp_driving_takeover_remind` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x57「驾驶接管提醒」。在允许的配置下输入零则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x39d50](0x39d50.c) | `DialogControl::slots_lamp_fcw_set_failure_popup` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x58「FCW设置失败」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x39fa0](0x39fa0.c) | `DialogControl::slots_lamp_acc_function_set_failure_popup` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x59「ACC功能设置失败」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3a1f0](0x3a1f0.c) | `DialogControl::slots_lamp_acc_follow_car_distance_set_failure_popup` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x5a「ACC跟车距离设置失败」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3a440](0x3a440.c) | `DialogControl::slots_front_and_rear_tire_low_pressure_fault` | 输入非零时请求弹窗 0x5b「前后胎压低压报警」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3a5ac](0x3a5ac.c) | `DialogControl::slots_front_and_rear_rapid_air_leakage_fault` | 输入非零时请求弹窗 0x5c「前后胎压快速漏气报警」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3a718](0x3a718.c) | `DialogControl::slots_front_tire_pressure_sensor_invalid` | 输入非零时请求弹窗 0x5d「前轮胎压传感器失效」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3a884](0x3a884.c) | `DialogControl::slots_rear_tire_pressure_sensor_invalid` | 输入非零时请求弹窗 0x5e「后轮胎压传感器失效」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3a9f0](0x3a9f0.c) | `DialogControl::slots_front_and_rear_tire_pressure_sensor_not_study` | 输入非零时请求弹窗 0x5f「前后胎压传感器未学习」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3ab5c](0x3ab5c.c) | `DialogControl::slots_tc_system_fault` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x60「TC系统故障」。在允许的配置下输入零则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3adb4](0x3adb4.c) | `DialogControl::slots_bms_fault` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x61「BMS故障」。在允许的配置下输入零则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3b00c](0x3b00c.c) | `DialogControl::slots_custom_button_set_success` | 输入非零时请求弹窗 0x62「自定义按键设置成功」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3b178](0x3b178.c) | `DialogControl::slots_save_screenshot_success` | 输入非零时请求弹窗 0x63「截图保存成功」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3b2e4](0x3b2e4.c) | `DialogControl::slots_tcs_invalid` | 输入非零时请求弹窗 0x64「TC关闭后请谨慎骑行」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3b450](0x3b450.c) | `DialogControl::slots_abs_invalid` | 车型字节 +0x3f 等于 0x1b 且配置 +0x4e 的位 5 置位且输入非零时请求弹窗 0x65「ABS失效」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3b6ac](0x3b6ac.c) | `DialogControl::slots_front_and_rear_tire_pressure_sensor_low_battery_fault` | 输入非零时请求弹窗 0x66「前后胎压传感器低电量报警」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3b818](0x3b818.c) | `DialogControl::slots_low_battery_level` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x67「蓄电池电量低」。在允许的配置下输入零则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3ba70](0x3ba70.c) | `DialogControl::slots_first_use_acc` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x68「首次使用acc功能」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3bcc0](0x3bcc0.c) | `DialogControl::slots_low_power_battery_level` | 输入非零时请求弹窗 0x69「动力电池电量低」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3be2c](0x3be2c.c) | `DialogControl::slots_slope_descent_vaild` | 配置 +0x46 的位 1 置位且输入非零时请求弹窗 0x76「陡坡缓降生效中」。在允许的配置下输入零则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3bfac](0x3bfac.c) | `DialogControl::slots_slope_descent_disabled` | 配置 +0x46 的位 1 置位且输入非零时请求弹窗 0x77「陡坡缓降不可用」。在允许的配置下输入零则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3c12c](0x3c12c.c) | `DialogControl::slots_slope_descent_lost_effectiveness` | 配置 +0x46 的位 1 置位且输入非零时请求弹窗 0x78「陡坡缓降效果减弱，小心驾驶」。在允许的配置下输入零则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3c2ac](0x3c2ac.c) | `DialogControl::slots_low_beam_fault` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x6a「近光灯故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3c4fc](0x3c4fc.c) | `DialogControl::slots_high_beam_fault` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x6b「远光灯故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3c74c](0x3c74c.c) | `DialogControl::slots_turn_left_signal_fault` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x6c「左转向灯故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3c99c](0x3c99c.c) | `DialogControl::slots_turn_right_signal_fault` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x6d「右转向灯故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3cbec](0x3cbec.c) | `DialogControl::slots_brake_light_fault` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x6e「刹车灯故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3ce3c](0x3ce3c.c) | `DialogControl::slots_position_light_fault` | 车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x6f「位置灯故障」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3d08c](0x3d08c.c) | `DialogControl::slots_easter_egg_remind` | 输入非零时请求弹窗 0x70「彩蛋提醒」。本槽不主动隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3d1f8](0x3d1f8.c) | `DialogControl::slots_acc_restrain` | 车型 0x1b 的 ACC 不可用提示。1 至 4 分别表示电量高、温度高、温度低、后轮打滑，5 至 7 共用车辆故障文字。 | 已确认（静态）、重点复核 | — |
+| [0x3d50c](0x3d50c.c) | `DialogControl::slots_mcu_fault` | 车型为 0x80、0x81、0x19 或 0x1b 且输入非零时请求弹窗 0x73「动力系统故障」。在允许的配置下输入零则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3d770](0x3d770.c) | `DialogControl::slots_maintenanceExpire` | 读取 MCU 弹窗缓存，偏移 15 的字节非零才请求保养提醒 0x75，子项 1。 | 已确认（静态）、重点复核 | — |
 | [0x3d8e8](0x3d8e8.c) | `DialogControl::slots_maintenanceSoonExpire` | 弹窗控制 slots\_maintenanceSoonExpire 中可见读取持久化设置。 | 已注释 | — |
-| [0x3dbcc](0x3dbcc.c) | `DialogControl::slots_tirePressureFault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3e2d4](0x3e2d4.c) | `DialogControl::slots_getFrontWheelInfo` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3e68c](0x3e68c.c) | `DialogControl::slots_getRearWheelInfo` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3ea44](0x3ea44.c) | `DialogControl::slots_getDeviceIdLearn` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3ec94](0x3ec94.c) | `DialogControl::slots_getFrontTirePressureFastLoss` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3ee08](0x3ee08.c) | `DialogControl::slots_getRearTirePressureFastLoss` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3ef7c](0x3ef7c.c) | `DialogControl::getBaseWidgetTheme` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3f0bc](0x3f0bc.c) | `DialogControl::slots_operatorFailed` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3f1dc](0x3f1dc.c) | `DialogControl::slots_reverse_in_ready` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3f350](0x3f350.c) | `DialogControl::slots_side_brace_fall_down_be_careful` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3f4c4](0x3f4c4.c) | `DialogControl::slots_vehicleAbnormalAlarm` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3f644](0x3f644.c) | `DialogControl::slots_ProactivelyAcquire` | 功能未能确认；可见对 MCUCOMModule::mcucom\_get\_fault\_list、MCUCOMModule::mcucom\_get\_indicator\_lamp 的调用。 | 待确认 | — |
-| [0x3fa84](0x3fa84.c) | `DialogControl::slots_rideDataGetFailed` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x3fc40](0x3fc40.c) | `DialogControl::slots_customizeKeyFeedback` | 功能未能确认；弹窗控制 slots\_customizeKeyFeedback 中可见启动定时器，间接调用目标待核。 | 待确认 | — |
-| [0x3ff60](0x3ff60.c) | `DialogControl::slots_customizeKeyFeedbackTimeout` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x40078](0x40078.c) | `DialogControl::slots_sound_update` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x401ec](0x401ec.c) | `DialogControl::slots_CustomDialog` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
+| [0x3dbcc](0x3dbcc.c) | `DialogControl::slots_tirePressureFault` | 仅在配置 +0x41 的高两位为 2 时组合前后轮胎压告警。先合并低压和高温，仅当这两类均未触发时才选择传感器低电量文字，非空时请求 0x79。 | 已确认（静态）、重点复核 | — |
+| [0x3e2d4](0x3e2d4.c) | `DialogControl::slots_getFrontWheelInfo` | 前轮传感器电量标志等于 1 时请求 0x7c，压力原始值低于 140 时请求 0x7e。分别缓存两种状态，避免重复弹出，条件解除时隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3e68c](0x3e68c.c) | `DialogControl::slots_getRearWheelInfo` | 后轮传感器电量标志等于 1 时请求 0x7d，压力原始值低于 160 时请求 0x7f。分别缓存两种状态，避免重复弹出，条件解除时隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3ea44](0x3ea44.c) | `DialogControl::slots_getDeviceIdLearn` | 比较前后轮胎压传感器学习状态，只有从已学习变为未学习时才请求对应提示。前轮 0x80、后轮 0x81、两轮均未学习 0x82，随后保存两项状态。 | 已确认（静态）、重点复核 | — |
+| [0x3ec94](0x3ec94.c) | `DialogControl::slots_getFrontTirePressureFastLoss` | 输入非零时请求弹窗 0x7a「前轮胎压快速漏气」。在允许的配置下输入零则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3ee08](0x3ee08.c) | `DialogControl::slots_getRearTirePressureFastLoss` | 输入非零时请求弹窗 0x7b「后轮胎压快速漏气」。在允许的配置下输入零则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3ef7c](0x3ef7c.c) | `DialogControl::getBaseWidgetTheme` | 记录仪表主题布尔状态并以单字节保存到对象 +0x58，没有在本槽中切换主题。 | 已确认（静态）、重点复核 | — |
+| [0x3f0bc](0x3f0bc.c) | `DialogControl::slots_operatorFailed` | 记录操作失败事件后请求 0x83 提示，子项 0，本槽没有额外的车型判断。 | 已确认（静态）、重点复核 | — |
+| [0x3f1dc](0x3f1dc.c) | `DialogControl::slots_reverse_in_ready` | 输入非零时请求弹窗 0x85「请在ready状态下使用倒车功能」。在允许的配置下输入零则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3f350](0x3f350.c) | `DialogControl::slots_side_brace_fall_down_be_careful` | 输入非零时请求弹窗 0x86「边撑落下，请小心骑行」。在允许的配置下输入零则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3f4c4](0x3f4c4.c) | `DialogControl::slots_vehicleAbnormalAlarm` | 配置 +0x4e 的位 3 置位且输入非零时请求弹窗 0x84「检测到车辆异动，已推送通知车主」。未满足显示条件则请求隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x3f644](0x3f644.c) | `DialogControl::slots_ProactivelyAcquire` | 读取故障、指示灯、天气、弹窗、胎压及保养缓存，按位拆分后调用 36 个本地槽，补发当前状态。 | 已确认（静态）、重点复核 | — |
+| [0x3f8a0](0x3f8a0.c) | `FUN_0003f8a0` | 绑定 MCU 的定时槽。操作 1 清理 +0x54 的定时器并调用 0x3f644 主动读取缓存，操作 2 写回假，操作 0 释放非空槽对象。 | 已确认（静态）、重点复核 | — |
+| [0x3fa84](0x3fa84.c) | `DialogControl::slots_rideDataGetFailed` | 根据第二个参数选择骑行数据失败提示。1 显示「获取失败」，2 显示「骑行中，生成失败」，其余值不请求弹窗。 | 已确认（静态）、重点复核 | — |
+| [0x3fc40](0x3fc40.c) | `DialogControl::slots_customizeKeyFeedback` | 先隐藏旧的 0x88 提示，按 1 至 31 的按键编号在 +0x7c 写单比特掩码。其他编号清零掩码。随后启动 +0x64 的 2000 毫秒反馈定时器。 | 已确认（静态）、重点复核 | — |
+| [0x3ff60](0x3ff60.c) | `DialogControl::slots_customizeKeyFeedbackTimeout` | 按键反馈超时后清除对象 +0x7c 的掩码，使后来的状态通知跳过 0x88 弹窗请求。 | 已确认（静态）、重点复核 | — |
+| [0x40078](0x40078.c) | `DialogControl::slots_sound_update` | 声音更新状态为零时隐藏 0x56，否则传空字符串请求显示同一编号。 | 已确认（静态）、重点复核 | — |
+| [0x401ec](0x401ec.c) | `DialogControl::slots_CustomDialog` | 收到自定义弹窗通知后以空字符串请求编号 0x74、子项 0，实际展示由公共弹窗逻辑决定。 | 已确认（静态）、重点复核 | — |
 | [0x40328](0x40328.c) | `Rule1::closeCurrentDialog` | Rule1：关闭 CurrentDialog。 | 已注释 | unresolved 跳转目标未完全恢复（0x00040330） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x40332](0x40332.c) | `Rule1::dialogTime` | 直接返回常量 1000。 | 已注释 | — |
 | [0x40338](0x40338.c) | `Rule1::changePriority` | 功能未能确认；可见将 2 写入 param\_1 偏移 4 处的操作。 | 待确认 | — |
@@ -1615,7 +1616,7 @@
 | [0x5daf0](0x5daf0.c) | `MCUCOMPlugin::startup` | MCUCOMPlugin startup 中可见建立信号连接、启动定时器，间接调用目标待核。 | 已注释 | — |
 | [0x5db00](0x5db00.c) | `MCUCOMModule::peridic_task` | MCU 通信 peridic\_task 中可见提交整型车辆属性。 | 已注释 | — |
 | [0x5dd6c](0x5dd6c.c) | `MCUCOMModule::mcucom_ATE_Requ_WifiVersion` | MCU 通信 mcucom\_ATE\_Requ\_WifiVersion（版本） 中可见提交字节型车辆属性。 | 已注释 | — |
-| [0x5e138](0x5e138.c) | `MCUCOMModule::parse_byte_vector_value` | MCUCOMModule：解析 byte\_vector\_value。 | 已注释 | — |
+| [0x5e138](0x5e138.c) | `MCUCOMModule::parse_byte_vector_value` | 按属性编号选择字节向量处理函数。0x21709600 转入动力电池接收，0x21709602 转入故障列表接收。 | 已确认（静态）、重点复核 | — |
 | [0x5e850](0x5e850.c) | `MCUCOMModule::mcucom_get_data_byte` | 功能未能确认；可见对 vector、parse\_byte\_vector\_value 的调用。 | 待确认 | — |
 | [0x5e88c](0x5e88c.c) | `FUN_0005e88c` | 功能未能确认；可见对 strlen、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
 | [0x5e8d2](0x5e8d2.c) | `WifiControl::WifiStaInfo::~WifiStaInfo` | 析构 WifiStaInfo 对象。 | 已注释 | — |

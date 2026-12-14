@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：配置 +0x46 的位 1 置位且输入非零时请求弹窗 0x76「陡坡缓降生效中」。在允许的配置下输入零则请求隐藏。
 // 名称：slots_slope_descent_vaild
 // 地址：0x3be2c
 // 组件：libmcucommodule.so
@@ -51,6 +51,7 @@ void __thiscall DialogControl::slots_slope_descent_vaild(DialogControl *this,int
     }
     else {
       QString::QString((QString *)&local_3c,&DAT_0006affa);
+      // 0x3bf2e 传入提示编号和子项 0，0x6affa 对应「陡坡缓降生效中」。
       showFlault(this,0x76,0,(QString *)&local_3c);
       QString::~QString((QString *)&local_3c);
     }

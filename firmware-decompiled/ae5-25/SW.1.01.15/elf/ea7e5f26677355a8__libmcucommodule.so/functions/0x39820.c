@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x54「请按启动键骑行」。本槽不主动隐藏。
 // 名称：slots_oper_rmn_warn
 // 地址：0x39820
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_oper_rmn_warn(DialogControl *this,int param
   QDebug::~QDebug(aQStack_54);
   if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_0006a145);
+    // 0x3991a 传入提示编号和子项 0，0x6a145 对应「请按启动键骑行」。
     showFlault(this,0x54,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

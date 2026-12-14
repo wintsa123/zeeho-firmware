@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：配置 +0x46 的位 1 置位且输入非零时请求弹窗 0x78「陡坡缓降效果减弱，小心驾驶」。在允许的配置下输入零则请求隐藏。
 // 名称：slots_slope_descent_lost_effectiveness
 // 地址：0x3c12c
 // 组件：libmcucommodule.so
@@ -52,6 +52,7 @@ DialogControl::slots_slope_descent_lost_effectiveness(DialogControl *this,int pa
     }
     else {
       QString::QString((QString *)&local_3c,&DAT_0006b134);
+      // 0x3c22e 传入提示编号和子项 0，0x6b134 对应「陡坡缓降效果减弱，小心驾驶」。
       showFlault(this,0x78,0,(QString *)&local_3c);
       QString::~QString((QString *)&local_3c);
     }

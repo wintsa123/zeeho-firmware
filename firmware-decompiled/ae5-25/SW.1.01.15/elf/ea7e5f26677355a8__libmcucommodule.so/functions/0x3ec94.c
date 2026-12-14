@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x7a「前轮胎压快速漏气」。在允许的配置下输入零则请求隐藏。
 // 名称：slots_getFrontTirePressureFastLoss
 // 地址：0x3ec94
 // 组件：libmcucommodule.so
@@ -50,6 +50,7 @@ void __thiscall DialogControl::slots_getFrontTirePressureFastLoss(DialogControl 
   }
   else {
     QString::QString((QString *)&local_3c,&DAT_0006bea3);
+    // 0x3ed8c 传入提示编号和子项 0，0x6bea3 对应「前轮胎压快速漏气」。
     showFlault(this,0x7a,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

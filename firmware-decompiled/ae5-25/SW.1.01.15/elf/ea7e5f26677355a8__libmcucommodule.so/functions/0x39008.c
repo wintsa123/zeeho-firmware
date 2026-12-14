@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入等于 1 时请求弹窗 0x4f「自检异常」。本槽不主动隐藏。
 // 名称：slots_self_check_error
 // 地址：0x39008
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_self_check_error(DialogControl *this,int pa
   QDebug::~QDebug(aQStack_54);
   if (param_1 == 1) {
     QString::QString((QString *)&local_3c,&DAT_00069eb2);
+    // 0x39102 传入提示编号和子项 0，0x69eb2 对应「自检异常」。
     showFlault(this,0x4f,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

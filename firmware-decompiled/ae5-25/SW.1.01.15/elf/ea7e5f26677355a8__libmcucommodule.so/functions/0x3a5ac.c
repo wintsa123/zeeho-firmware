@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x5c「前后胎压快速漏气报警」。本槽不主动隐藏。
 // 名称：slots_front_and_rear_rapid_air_leakage_fault
 // 地址：0x3a5ac
 // 组件：libmcucommodule.so
@@ -48,6 +48,7 @@ DialogControl::slots_front_and_rear_rapid_air_leakage_fault(DialogControl *this,
   QDebug::~QDebug(aQStack_54);
   if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_0006a71b);
+    // 0x3a6a6 传入提示编号和子项 0，0x6a71b 对应「前后胎压快速漏气报警」。
     showFlault(this,0x5c,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

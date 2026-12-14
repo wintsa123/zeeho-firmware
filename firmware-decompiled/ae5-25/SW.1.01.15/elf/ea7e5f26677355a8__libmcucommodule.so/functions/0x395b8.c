@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入为 1 且满足车型条件时请求弹窗 0x53「电池温度过低」。允许车型 0x1b，或 +0x45 高两位均置位的 0x81、0x1c。本槽不主动隐藏。
 // 名称：slots_low_battery_temperature
 // 地址：0x395b8
 // 组件：libmcucommodule.so
@@ -51,6 +51,7 @@ void __thiscall DialogControl::slots_low_battery_temperature(DialogControl *this
       (((byte)this[0x45] & 0xc0) == 0xc0)) || (DVar1 == (DialogControl)0x1b)) {
     if (param_1 == 1) {
       QString::QString((QString *)&local_3c,&DAT_0006a0d5);
+      // 0x39770 传入提示编号和子项 0，0x6a0d5 对应「电池温度过低」。
       showFlault(this,0x53,0,(QString *)&local_3c);
       QString::~QString((QString *)&local_3c);
     }

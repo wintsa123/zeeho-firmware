@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型不为 0x1b 且配置 +0x41 位 2 为零时缓存天气预警编号。1 至 49 以该编号为子项、+0x34 为文本请求 0x2a，其他编号只记录日志。
 // 名称：slots_weather_warning
 // 地址：0x33e60
 // 组件：libmcucommodule.so

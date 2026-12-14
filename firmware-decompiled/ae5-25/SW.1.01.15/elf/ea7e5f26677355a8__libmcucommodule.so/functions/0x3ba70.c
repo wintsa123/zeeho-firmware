@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型字节 +0x3f 等于 0x1b 且输入非零时请求弹窗 0x68「首次使用acc功能」。本槽不主动隐藏。
 // 名称：slots_first_use_acc
 // 地址：0x3ba70
 // 组件：libmcucommodule.so
@@ -48,6 +48,7 @@ void __thiscall DialogControl::slots_first_use_acc(DialogControl *this,int param
   if (this[0x3f] == (DialogControl)0x1b) {
     if (param_1 != 0) {
       QString::QString((QString *)&local_3c,&DAT_0006aee4);
+      // 0x3bc12 传入提示编号和子项 0，0x6aee4 对应「首次使用acc功能」。
       showFlault(this,0x68,0,(QString *)&local_3c);
       QString::~QString((QString *)&local_3c);
     }

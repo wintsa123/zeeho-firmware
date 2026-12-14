@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x86「边撑落下，请小心骑行」。在允许的配置下输入零则请求隐藏。
 // 名称：slots_side_brace_fall_down_be_careful
 // 地址：0x3f350
 // 组件：libmcucommodule.so
@@ -51,6 +51,7 @@ DialogControl::slots_side_brace_fall_down_be_careful(DialogControl *this,int par
   }
   else {
     QString::QString((QString *)&local_3c,&DAT_0006c128);
+    // 0x3f448 传入提示编号和子项 0，0x6c128 对应「边撑落下，请小心骑行」。
     showFlault(this,0x86,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

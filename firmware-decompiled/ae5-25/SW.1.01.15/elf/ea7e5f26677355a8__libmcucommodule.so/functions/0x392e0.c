@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入等于 1 时请求弹窗 0x51「离车关机倒计时」。本槽不主动隐藏。
 // 名称：slots_bike_shutdown_countdown
 // 地址：0x392e0
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_bike_shutdown_countdown(DialogControl *this
   QDebug::~QDebug(aQStack_54);
   if (param_1 == 1) {
     QString::QString((QString *)&local_3c,&DAT_00069f91);
+    // 0x393da 传入提示编号和子项 0，0x69f91 对应「离车关机倒计时」。
     showFlault(this,0x51,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

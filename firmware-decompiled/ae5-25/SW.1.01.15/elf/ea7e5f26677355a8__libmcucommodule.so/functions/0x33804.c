@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：无当前弹窗时返回零，否则读取 +0x25 的可关闭标志，仅在非零时按当前编号请求隐藏，并返回标志。
 // 名称：clickHideFault
 // 地址：0x33804
 // 组件：libmcucommodule.so

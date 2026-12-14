@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x5f「前后胎压传感器未学习」。本槽不主动隐藏。
 // 名称：slots_front_and_rear_tire_pressure_sensor_not_study
 // 地址：0x3a9f0
 // 组件：libmcucommodule.so
@@ -49,6 +49,7 @@ DialogControl::slots_front_and_rear_tire_pressure_sensor_not_study(DialogControl
   QDebug::~QDebug(aQStack_54);
   if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&LAB_0006a964);
+    // 0x3aaea 传入提示编号和子项 0，0x6a964 对应「前后胎压传感器未学习」。
     showFlault(this,0x5f,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

@@ -119934,119 +119934,10 @@ ea7e5f26677355a8	0x302c6	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	56	56	
 ea7e5f26677355a8	0x303c0	功能	.text	Thumb	push {r4, lr}	20	20	20	-	核对调用约定和返回值	-	-	-
 ea7e5f26677355a8	0x303d4	功能	.text	Thumb	push {r0, r1, r4, r5, r6, lr}	42	52	52	-	核对调用约定和返回值	-	-	-
 ea7e5f26677355a8	0x30408	功能	.text	Thumb	push {r3, r4, r5, lr}	36	36	36	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x31744	功能	.text	Thumb	sub sp, #0x10	48	48	48	-	核对调用约定和返回值	-	-	-
 ea7e5f26677355a8	0x31ba2	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, lr}	90	158	158	-	核对调用约定和返回值	-	0x302c6	-
 ea7e5f26677355a8	0x31c40	功能	.text	Thumb	ldr r3, [r0]	18	16	16	-	核对非连续块和共享尾段	-	0x302c6	-
 ea7e5f26677355a8	0x31d24	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	176	212	212	-	核对调用约定和返回值	-	-	-
 ea7e5f26677355a8	0x31df8	功能	.text	Thumb	push {r3, r4, r5, r6, r7, lr}	60	60	-	-	核对调用约定和返回值	0x3dbcc	-	-
-ea7e5f26677355a8	0x31fe4	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	3324	3856	3856	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x33330	功能	.text	Thumb	ldr r3, [r0, #0x7c]	76	96	96	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x33390	功能	.text	Thumb	ldr r3, [r0, #0x7c]	106	132	132	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x33414	功能	.text	Thumb	ldr r3, [r0, #0x7c]	106	132	132	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x33498	功能	.text	Thumb	ldr r3, [r0, #0x7c]	106	132	132	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3351c	功能	.text	Thumb	ldr r3, [r0, #0x7c]	106	132	132	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x335a0	功能	.text	Thumb	ldr r3, [r0, #0x7c]	76	96	96	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x33600	功能	.text	Thumb	ldr r3, [r0, #0x7c]	76	96	96	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x33804	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	248	336	336	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x33954	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x33ac0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	432	564	564	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x33cf4	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x33e60	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	1560	1892	1892	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x345c4	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	598	788	788	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x348d8	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	332	440	440	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x34a90	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x34ce0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x34f30	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x35180	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x353d0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x35620	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x35870	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x35ac0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x35d10	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x35f60	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x361b0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x36400	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x36650	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x368a0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x36af0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x36d40	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x36f90	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x371e0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3734c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	274	372	372	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x374c0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	416	560	560	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x376f0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x37940	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x37aac	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x37c18	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x37d84	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x37ef0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3805c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x381c8	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x38334	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x384a0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3860c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x38778	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x388e4	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x38a50	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x38bbc	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x38d28	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	276	372	372	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x38e9c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x39008	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x39174	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x392e0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3944c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x395b8	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	452	616	616	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x39820	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3998c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x39af8	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	438	600	600	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x39d50	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x39fa0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3a1f0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3a440	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3a5ac	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3a718	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3a884	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3a9f0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3ab5c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	438	600	600	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3adb4	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	438	600	600	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3b00c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3b178	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3b2e4	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3b450	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	440	604	604	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3b6ac	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3b818	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	438	600	600	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3ba70	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3bcc0	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3be2c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	284	384	384	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3bfac	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	284	384	384	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3c12c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	284	384	384	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3c2ac	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3c4fc	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3c74c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3c99c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3cbec	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3ce3c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	430	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3d08c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	266	364	364	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3d1f8	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	582	788	788	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3d50c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	450	612	612	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3d770	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	276	376	376	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3dbcc	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	1296	1800	1800	-	核对调用约定和返回值	-	0x31df8	-
-ea7e5f26677355a8	0x3e2d4	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	730	952	952	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3e68c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	730	952	952	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3ea44	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	458	592	592	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3ec94	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	274	372	372	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3ee08	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	274	372	372	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3ef7c	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	234	320	320	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3f0bc	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	204	288	288	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3f1dc	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	274	372	372	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3f350	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	274	372	372	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3f4c4	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	284	384	384	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3f644	功能	.text	Thumb	push {r4, r5, r6, lr}	582	1088	602	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3fa84	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	332	444	444	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3fc40	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	654	800	800	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x3ff60	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	200	280	280	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x40078	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	274	372	372	-	核对调用约定和返回值	-	-	-
-ea7e5f26677355a8	0x401ec	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}	226	316	316	-	核对调用约定和返回值	-	-	-
 ea7e5f26677355a8	0x40328	警告	.text	Thumb	ldr r3, [r0]	10	10	10	-	核对间接跳转目标及返回寄存器	-	-	-
 ea7e5f26677355a8	0x40338	功能	.text	Thumb	ldr r3, [r1, #0xc]	28	28	28	-	核对调用约定和返回值	-	-	-
 ea7e5f26677355a8	0x40386	功能	.text	Thumb	push {r4, r5, r6, lr}	34	34	-	-	核对调用约定和返回值	0x403a8	-	-
@@ -143115,8 +143006,6 @@ bc931dc3491e045f	0x2fb7584	功能、截断	.text	NDS32	push25 s4,0x40	148	35228	
 328078aa7bb317c7	0x8020fe0	功能	.text	Thumb	push {r3, lr}	128	140	-	-	核对调用约定和返回值	0x8021614	0x8020e20,0x8022d50,0x803c2ec,0x8046a10	-
 328078aa7bb317c7	0x8023fcc	功能	.text	Thumb	push {r4, r5, r6, lr}	82	88	-	-	核对调用约定和返回值	0x80465e0	-	-
 328078aa7bb317c7	0x8028c94	功能	.text	Thumb	push {r4, lr}	164	184	-	-	核对调用约定和返回值	-	0x80206f0,0x80207e4,0x8020e20,0x802339c,0x8045850,0x80458bc	-
-328078aa7bb317c7	0x802a404	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, sb, sl, lr}	212	216	-	-	核对调用约定和返回值	0x802a734	-	-
-328078aa7bb317c7	0x802a4dc	功能	.text	Thumb	cmp r0, #0	186	192	-	-	核对调用约定和返回值	0x802a8c8	-	-
 328078aa7bb317c7	0x802e334	功能	.text	Thumb	push.w {r4, r5, r6, r7, r8, lr}	176	176	-	-	核对调用约定和返回值	0x802e284	0x802ea56,0x802edf0,0x802edfc,0x802ee4c	-
 328078aa7bb317c7	0x802e568	功能	.text	Thumb	ldr r3, [pc, #0x148]	332	340	-	-	查找回调注册或虚表槽位	0x80480e0	0x802eab4,0x802ebd6,0x802ee4c	-
 328078aa7bb317c7	0x802e6bc	功能	.text	Thumb	ldr r3, [pc, #0x34]	54	64	-	-	核对调用约定和返回值	0x802e6fc	-	-

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；按消息标识的类别选择分派表，匹配后调用关联的处理回调。调用方含 0x802a8c8。
+// 功能：按消息标识分派接收载荷。高字节的 0x20 位必须置位，按低 28 位匹配记录，再按类别选择接收回调。
 // 名称：FUN_0802a4dc
 // 地址：0x802a4dc
 // 组件：GD32_APP
@@ -22,6 +22,7 @@ void FUN_0802a4dc(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 
     puVar6 = (uint *)(&PTR_DAT_08053fa0)[(uVar1 & 0xf) - 1];
     uVar3 = *puVar6;
     if (uVar3 != 0xff) {
+      // 接收槽偏移为 0xc、0x10、0x1c、0x20，四处 BLX 均把入口 r2、r1 依次交给回调。
       uVar5 = 0;
       puVar2 = puVar6;
       do {

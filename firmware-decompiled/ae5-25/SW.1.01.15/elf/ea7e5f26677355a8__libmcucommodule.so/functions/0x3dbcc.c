@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：仅在配置 +0x41 的高两位为 2 时组合前后轮胎压告警。先合并低压和高温，仅当这两类均未触发时才选择传感器低电量文字，非空时请求 0x79。
 // 名称：slots_tirePressureFault
 // 地址：0x3dbcc
 // 组件：libmcucommodule.so
@@ -132,6 +132,7 @@ DialogControl::slots_tirePressureFault
     FUN_00031df8(&local_64,iVar7,uVar9);
     uVar10 = uVar10 + 1;
   } while (uVar10 != 4);
+  // 先取出两轮各自的位 3，避免电量提示与压力、温度同时参与组合。
   cVar1 = *(char *)(local_64 + *(int *)(local_64 + 0xc) + 3);
   if (cVar1 != '\0') {
     FUN_00031df8((QVector<unsigned_char> *)&local_64,3,0);
@@ -177,6 +178,7 @@ DialogControl::slots_tirePressureFault
   QString::~QString((QString *)aQStack_50);
   QDateTime::~QDateTime((QDateTime *)aQStack_54);
   QDebug::~QDebug(aQStack_58);
+  // 前轮低压、高温分别占 0x80、0x20，后轮分别占 0x08、0x02。
   if (uVar10 == 0) {
     if (cVar1 == '\0') {
       if (cVar2 == '\0') goto switchD_0003e042_caseD_21;

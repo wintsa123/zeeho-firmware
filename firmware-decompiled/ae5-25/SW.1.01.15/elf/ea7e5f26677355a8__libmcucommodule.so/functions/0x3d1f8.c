@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：车型 0x1b 的 ACC 不可用提示。1 至 4 分别表示电量高、温度高、温度低、后轮打滑，5 至 7 共用车辆故障文字。
 // 名称：slots_acc_restrain
 // 地址：0x3d1f8
 // 组件：libmcucommodule.so
@@ -47,30 +47,37 @@ void __thiscall DialogControl::slots_acc_restrain(DialogControl *this,int param_
   QDebug::~QDebug(aQStack_54);
   if (this[0x3f] == (DialogControl)0x1b) {
     switch(param_1) {
+    // 0x3d398 对应「电量过高,ACC无法使用」。
     case 1:
       QString::QString((QString *)&local_3c,&DAT_0006b654);
       showFlault(this,0x72,1,(QString *)&local_3c);
       break;
+    // 0x3d3b0 对应「电池温度过高,ACC无法使用」。
     case 2:
       QString::QString((QString *)&local_3c,&DAT_0006b671);
       showFlault(this,0x72,2,(QString *)&local_3c);
       break;
+    // 0x3d3c8 对应「电池温度过低,ACC无法使用」。
     case 3:
       QString::QString((QString *)&local_3c,&DAT_0006b694);
       showFlault(this,0x72,3,(QString *)&local_3c);
       break;
+    // 0x3d3e0 对应「后轮打滑,ACC无法使用」。
     case 4:
       QString::QString((QString *)&local_3c,&DAT_0006b6b7);
       showFlault(this,0x72,4,(QString *)&local_3c);
       break;
+    // 0x3d3f8 对应「车辆故障,ACC无法使用」。
     case 5:
       QString::QString((QString *)&local_3c,&DAT_0006b6d4);
       showFlault(this,0x72,5,(QString *)&local_3c);
       break;
+    // 0x3d410 对应「车辆故障,ACC无法使用」。
     case 6:
       QString::QString((QString *)&local_3c,&DAT_0006b6d4);
       showFlault(this,0x72,6,(QString *)&local_3c);
       break;
+    // 0x3d428 对应「车辆故障,ACC无法使用」。
     case 7:
       QString::QString((QString *)&local_3c,&DAT_0006b6d4);
       showFlault(this,0x72,7,(QString *)&local_3c);

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x62「自定义按键设置成功」。本槽不主动隐藏。
 // 名称：slots_custom_button_set_success
 // 地址：0x3b00c
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_custom_button_set_success(DialogControl *th
   QDebug::~QDebug(aQStack_54);
   if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_0006ab1d);
+    // 0x3b106 传入提示编号和子项 0，0x6ab1d 对应「自定义按键设置成功」。
     showFlault(this,0x62,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：声音更新状态为零时隐藏 0x56，否则传空字符串请求显示同一编号。
 // 名称：slots_sound_update
 // 地址：0x40078
 // 组件：libmcucommodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：前轮传感器电量标志等于 1 时请求 0x7c，压力原始值低于 140 时请求 0x7e。分别缓存两种状态，避免重复弹出，条件解除时隐藏。
 // 名称：slots_getFrontWheelInfo
 // 地址：0x3e2d4
 // 组件：libmcucommodule.so
@@ -57,6 +57,7 @@ DialogControl::slots_getFrontWheelInfo
   QString::~QString(aQStack_58);
   QDateTime::~QDateTime(aQStack_5c);
   QDebug::~QDebug(aQStack_60);
+  // 第四个参数控制传感器低电量提示，另一分支独立判断压力。
   if (param_4 == 1) {
     if (this[0x5a] != (DialogControl)0x0) goto LAB_0003e4d6;
     local_3c[0] = param_4;
@@ -89,6 +90,7 @@ DialogControl::slots_getFrontWheelInfo
   }
   this[0x5a] = DVar2;
 LAB_0003e4d6:
+  // 本处只比较压力原始值，未根据日志中的压力标志换算。
   if (param_1 < 0x8c) {
     if (this[0x59] != (DialogControl)0x0) {
       return;

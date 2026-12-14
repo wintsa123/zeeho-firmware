@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：输入非零时请求弹窗 0x69「动力电池电量低」。本槽不主动隐藏。
 // 名称：slots_low_power_battery_level
 // 地址：0x3bcc0
 // 组件：libmcucommodule.so
@@ -47,6 +47,7 @@ void __thiscall DialogControl::slots_low_power_battery_level(DialogControl *this
   QDebug::~QDebug(aQStack_54);
   if (param_1 != 0) {
     QString::QString((QString *)&local_3c,&DAT_0006af75);
+    // 0x3bdba 传入提示编号和子项 0，0x6af75 对应「动力电池电量低」。
     showFlault(this,0x69,0,(QString *)&local_3c);
     QString::~QString((QString *)&local_3c);
   }
