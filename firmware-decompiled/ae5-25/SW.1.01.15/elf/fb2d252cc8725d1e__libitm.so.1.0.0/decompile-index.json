@@ -9,8 +9,8 @@
     "external": 48,
     "entries": 349,
     "functions": 301,
-    "unconfirmed": 247,
-    "truncated": 2
+    "unconfirmed": 246,
+    "truncated": 1
   },
   "external_index": "external-symbols.json",
   "external_sha256": "7a7e64f7405c74b547e7f3af45c09d59c42ecebb1d91cb272d7131fab95f05f0",
@@ -3154,14 +3154,20 @@
       "address": "0x1d9b8",
       "name": "_DT_FINI",
       "block": ".fini",
-      "mode": "Thumb",
+      "mode": "ARM",
       "old_status": "truncated",
       "relative_path": "functions/0x1d9b8.c",
-      "sha256": "c442d7665c6fe7345c233a3521d6ef15c8c1f7333db21fbbbf16188ad2623d74",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "ec755f3b06fa1c750fc573e11d41d2d84bc4ebec7215fee3c4fa9bf576d4d20a",
       "status": "written",
-      "reason": "在 .fini 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "DT_FINI 0xd9b8 对应 8 字节 .fini，ARM 解码为 PUSH {r3,lr} 和 POP {r3,pc}。独立重导直接返回，原 Thumb 解码越过节尾",
+      "reviewed": true,
+      "analysis_evidence": "DT_FINI 0xd9b8 对应 8 字节 .fini，ARM 解码为 PUSH {r3,lr} 和 POP {r3,pc}。独立重导直接返回，原 Thumb 解码越过节尾",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ]
     }
   ]
 }

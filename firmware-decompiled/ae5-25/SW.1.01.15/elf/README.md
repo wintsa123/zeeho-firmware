@@ -4,7 +4,7 @@
 
 [上级目录](../README.md)
 
-正文 324,830 · 未确认 135,198 · 截断正文 232 · 无正文 117 · 候选 3,398 · 原始警告 3,917 · 已解释 0 · 剩余疑点 3,917
+正文 324,830 · 未确认 135,193 · 截断正文 229 · 无正文 117 · 候选 3,398 · 原始警告 3,917 · 已解释 1 · 剩余疑点 3,916
 
 AE5i · SW.1.01.15 · ARM:LE:32:v8
 
@@ -13,7 +13,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | 目录 | 职责或入口线索 | 正文 | 未确认 | 截断正文 | 无正文 | 候选 | 原始警告 | 已解释 | 剩余疑点 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [inetcat · 00505bf2ac66](00505bf2ac662e5a__inetcat/README.md) | 应用、系统库和驱动 · entry、close、\_DT\_INIT | 71 | 14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [ec\_manager\_service · 0091543f0933](0091543f09339a99__ec_manager_service/README.md) | 应用、系统库和驱动 · entry、\~IPCString、\~IPCString | 327 | 193 | 1 | 0 | 0 | 2 | 0 | 2 |
+| [ec\_manager\_service · 0091543f0933](0091543f09339a99__ec_manager_service/README.md) | 应用、系统库和驱动 · entry | 327 | 190 | 0 | 0 | 0 | 2 | 1 | 1 |
 | [libECSink.so · 016cef0b4c21](016cef0b4c215833__libECSink.so/README.md) | 应用、系统库和驱动 · entry、ECIntegration、\~ECIntegration | 2519 | 155 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [as\_track · 024be08efb52](024be08efb528800__as_track/README.md) | 应用、系统库和驱动 · entry、setVolume、\_DT\_INIT | 35 | 4 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [linear.so · 029cd155f148](029cd155f148adf8__linear.so/README.md) | 应用、系统库和驱动 · entry、\_DT\_INIT | 26 | 6 | 0 | 0 | 0 | 2 | 0 | 2 |
@@ -168,7 +168,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libdirect-1.6.so.0.3.0 · 5387cca1d159](5387cca1d159578a__libdirect-1.6.so.0.3.0/README.md) | 应用、系统库和驱动 · direct\_clock\_get\_micros、direct\_clock\_get\_abs\_micros、direct\_fastlz\_decompress | 534 | 229 | 0 | 0 | 0 | 7 | 0 | 7 |
 | [libqoffscreen.so · 53a130a6cafe](53a130a6cafe4657__libqoffscreen.so/README.md) | 应用、系统库和驱动 · qt\_plugin\_query\_metadata、setDefaultHintStyle、ascent | 444 | 158 | 0 | 0 | 0 | 3 | 0 | 3 |
 | [lib4758cca.so · 5497851c71e6](5497851c71e6595a__lib4758cca.so/README.md) | 应用、系统库和驱动 · entry、\_init | 59 | 9 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libCJsonObject.so.1.0.0 · 54fef6a5cb34](54fef6a5cb3484fc__libCJsonObject.so.1.0.0/README.md) | 应用、系统库和驱动 · entry、CJsonObject、CJsonObject | 200 | 129 | 2 | 0 | 0 | 0 | 0 | 0 |
+| [libCJsonObject.so.1.0.0 · 54fef6a5cb34](54fef6a5cb3484fc__libCJsonObject.so.1.0.0/README.md) | 应用、系统库和驱动 · \_DT\_FINI、entry、CJsonObject | 200 | 128 | 1 | 0 | 0 | 0 | 0 | 0 |
 | [mtdpart · 56141b27ffef](56141b27ffefb5d4__mtdpart/README.md) | 应用、系统库和驱动 · entry、\_DT\_INIT | 29 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [wpa\_supplicant · 5679ba03f7a3](5679ba03f7a309ec__wpa_supplicant/README.md) | 应用、系统库和驱动 · entry、free、random | 4260 | 3438 | 0 | 0 | 0 | 118 | 0 | 118 |
 | [rdjpgcom · 56af29549af0](56af29549af06a7f__rdjpgcom/README.md) | 应用、系统库和驱动 · entry、\_DT\_INIT | 15 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -447,7 +447,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libhavege.so.1.1.0 · f95f0a3f3cdf](f95f0a3f3cdf2fbe__libhavege.so.1.1.0/README.md) | 应用、系统库和驱动 · entry、\_DT\_INIT | 93 | 38 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [glib-compile-schemas · fa1bbbad2dab](fa1bbbad2dab0db5__glib-compile-schemas/README.md) | 应用、系统库和驱动 · entry、\_init | 207 | 81 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libplayback.so · fad0e2c74f73](fad0e2c74f730bd4__libplayback.so/README.md) | 应用、系统库和驱动 · entry、\~ClientMetaData、\~ClientMetaData | 131 | 47 | 0 | 0 | 0 | 17 | 0 | 17 |
-| [libitm.so.1.0.0 · fb2d252cc872](fb2d252cc8725d1e__libitm.so.1.0.0/README.md) | 应用、系统库和驱动 · \_DT\_INIT | 301 | 247 | 2 | 0 | 0 | 72 | 0 | 72 |
+| [libitm.so.1.0.0 · fb2d252cc872](fb2d252cc8725d1e__libitm.so.1.0.0/README.md) | 应用、系统库和驱动 · \_DT\_FINI、\_DT\_INIT | 301 | 246 | 1 | 0 | 0 | 72 | 0 | 72 |
 | [libspwifi\_manager.so.1.11.3 · febcf5192988](febcf5192988d1bc__libspwifi_manager.so.1.11.3/README.md) | 应用、系统库和驱动 · do\_construct、do\_destroy、do\_construct | 182 | 41 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libstdc++.so.6.0.28 · ff4a28c5680b](ff4a28c5680bc9a4__libstdc++.so.6.0.28/README.md) | 应用、系统库和驱动 · \_\_cxa\_throw\_bad\_array\_length、swap、\~lock\_error | 5712 | 2081 | 1 | 0 | 0 | 150 | 0 | 150 |
 | [libidirectfbimageprovider\_gif.so · ff69859fcb99](ff69859fcb99ccd5__libidirectfbimageprovider_gif.so/README.md) | DirectFB 图像与媒体 | 37 | 12 | 0 | 0 | 0 | 0 | 0 | 0 |

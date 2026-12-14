@@ -11,10 +11,10 @@
     "external": 38034,
     "entries": 396943,
     "functions": 358631,
-    "unconfirmed": 161516,
-    "truncated": 564,
+    "unconfirmed": 161511,
+    "truncated": 561,
     "candidates": 3398,
-    "truncated_bodies": 400,
+    "truncated_bodies": 397,
     "truncated_candidates": 203,
     "flow_warnings": 6236,
     "failed": 165,
@@ -30,10 +30,10 @@
       "external": 38034,
       "entries": 362987,
       "functions": 324830,
-      "unconfirmed": 135198,
-      "truncated": 349,
+      "unconfirmed": 135193,
+      "truncated": 346,
       "candidates": 3398,
-      "truncated_bodies": 232,
+      "truncated_bodies": 229,
       "truncated_candidates": 203,
       "flow_warnings": 3917,
       "failed": 117,
@@ -92,34 +92,34 @@
     }
   },
   "comparison": {
-    "identical": 345588,
+    "identical": 345585,
     "external": 38034,
-    "changed": 11758,
+    "changed": 11761,
     "failed": 165,
     "misidentified": 109,
     "legacy": 35,
     "added": 1254
   },
   "body_sources": {
-    "fresh": 357240,
+    "fresh": 357237,
     "relaxed": 72,
     "thumb": 22,
     "legacy": 35,
     "section": 31,
-    "independent": 1222,
+    "independent": 1225,
     "angr": 2,
     "raw": 7
   },
   "diagnostics": {
     "output": "function-diagnostics.tsv",
-    "sha256": "13595599900e5778b6d8fc2cf2f0baac47ad6bee8614e897fa6f61fdb29432c2",
+    "sha256": "3f71dfaec87a0335a53c99c60709c6da369b7f57d12e106f31f205f8a7f1177e",
     "rows": 41059,
     "legacy_results": {
       "truncated": {
         "external": 38947,
-        "truncated": 376,
+        "truncated": 373,
         "failed": 164,
-        "recovered": 94,
+        "recovered": 97,
         "misidentified": 20,
         "partial": 2
       },
@@ -744,7 +744,7 @@
         "elf_entry": "0x12849"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0091543f09339a99__ec_manager_service/decompile-index.json",
-      "index_sha256": "8452f89db288787e18e593b2f44afeb9fcd42cbfd05dccbeaf373aae88f91795",
+      "index_sha256": "e367a4b1ba7afafc59d092fd8fb9f494f2fdce2d1c1d5461e4e2fc646b776891",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/ec_manager_service.c"
       ],
@@ -752,23 +752,25 @@
       "old_entries": 408,
       "fresh_entries": 408,
       "comparison": {
-        "identical": 327,
-        "external": 81
+        "identical": 326,
+        "external": 81,
+        "changed": 1
       },
       "function_counts": {
         "written": 327,
         "external": 81,
         "entries": 408,
         "functions": 327,
-        "unconfirmed": 193,
-        "truncated": 1
+        "unconfirmed": 190,
+        "truncated": 0
       },
       "body_sources": {
-        "fresh": 327
+        "fresh": 326,
+        "independent": 1
       },
       "body_details": {
         "candidates": 0,
-        "truncated_bodies": 1,
+        "truncated_bodies": 0,
         "truncated_candidates": 0,
         "flow_warnings": 2
       }
@@ -7133,7 +7135,7 @@
         "elf_entry": "0x3920"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/54fef6a5cb3484fc__libCJsonObject.so.1.0.0/decompile-index.json",
-      "index_sha256": "b0cbc6f60df0dcf1e2cf97022e77f2b8eb8d1dea357a51f947aa4a1ff403f7c5",
+      "index_sha256": "637b7dee96399b8011e13b32e243515a0501d83d439087ebdcd746148294ad3e",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libCJsonObject.so.1.0.0.c"
       ],
@@ -7141,23 +7143,25 @@
       "old_entries": 237,
       "fresh_entries": 237,
       "comparison": {
-        "identical": 200,
-        "external": 37
+        "identical": 199,
+        "external": 37,
+        "changed": 1
       },
       "function_counts": {
         "written": 200,
         "external": 37,
         "entries": 237,
         "functions": 200,
-        "unconfirmed": 129,
-        "truncated": 2
+        "unconfirmed": 128,
+        "truncated": 1
       },
       "body_sources": {
-        "fresh": 200
+        "fresh": 199,
+        "independent": 1
       },
       "body_details": {
         "candidates": 0,
-        "truncated_bodies": 2,
+        "truncated_bodies": 1,
         "truncated_candidates": 0,
         "flow_warnings": 0
       }
@@ -18610,7 +18614,7 @@
         "elf_entry": "0x3bf8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/fb2d252cc8725d1e__libitm.so.1.0.0/decompile-index.json",
-      "index_sha256": "de98dba3c85dad1360aef76201dbc32da30aa90bfd847690820bf5625eb4b2eb",
+      "index_sha256": "bd370f035162cacde8f16d27f17e352cbcc737101e69ddff1b9bb75f5cda1280",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/rootfs/lib/libitm.so.1.0.0.c"
       ],
@@ -18618,23 +18622,25 @@
       "old_entries": 349,
       "fresh_entries": 349,
       "comparison": {
-        "identical": 301,
-        "external": 48
+        "identical": 300,
+        "external": 48,
+        "changed": 1
       },
       "function_counts": {
         "written": 301,
         "external": 48,
         "entries": 349,
         "functions": 301,
-        "unconfirmed": 247,
-        "truncated": 2
+        "unconfirmed": 246,
+        "truncated": 1
       },
       "body_sources": {
-        "fresh": 301
+        "fresh": 300,
+        "independent": 1
       },
       "body_details": {
         "candidates": 0,
-        "truncated_bodies": 2,
+        "truncated_bodies": 1,
         "truncated_candidates": 0,
         "flow_warnings": 72
       }

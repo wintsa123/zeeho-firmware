@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 327 · 未确认 193 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 327 · 未确认 190 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 1 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/bin/ec_manager_service`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-应用、系统库和驱动 · entry、\~IPCString、\~IPCString。以下功能依据静态注释推断。
+应用、系统库和驱动 · entry。以下功能依据静态注释推断。
 
 - [0x12848](functions/0x12848.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x143c4](functions/0x143c4.c) 析构 IPCString 对象。
-- [0x143e8](functions/0x143e8.c) 析构 IPCString 对象。
+- [0x12d00](functions/0x12d00.c) 复制 0x180 字节的复合记录，r0 是目的地址，r1 是源地址，返回目的地址。0x12eca 用栈上副本调用虚方法后经 0x12e4c 清理。
+- [0x12e4c](functions/0x12e4c.c) 释放 0x12d00 复制的记录，先析构后八个字符串，释放 +0x94 的动态存储，再析构前五个字符串。
 
 ## 调用线索
 

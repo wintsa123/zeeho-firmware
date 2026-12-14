@@ -2,7 +2,7 @@
 
 [上级目录](../README.md)
 
-正文 358,631 · 未确认 161,516 · 截断正文 400 · 无正文 165 · 候选 3,398 · 原始警告 6,236 · 已解释 0 · 剩余疑点 6,236
+正文 358,631 · 未确认 161,511 · 截断正文 397 · 无正文 165 · 候选 3,398 · 原始警告 6,236 · 已解释 1 · 剩余疑点 6,235
 
 AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:32:16e、NDS32:LE:32:default
 
@@ -10,7 +10,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:3
 
 | 目录 | 职责或入口线索 | 正文 | 未确认 | 截断正文 | 无正文 | 候选 | 原始警告 | 已解释 | 剩余疑点 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ae5-25](ae5-25/README.md) | 原厂反编译 | 358631 | 161516 | 400 | 165 | 3398 | 6236 | 0 | 6236 |
+| [ae5-25](ae5-25/README.md) | 原厂反编译 | 358631 | 161511 | 397 | 165 | 3398 | 6236 | 1 | 6235 |
 
 从目录表进入组件，先读推荐入口，再查函数表的状态和控制流。统计按组件内地址去重，注释中的推断仍需复核。
 
@@ -20,7 +20,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:3
 
 [组件清单](decompile-manifest.json) · [逐项诊断](function-diagnostics.tsv)
 
-`resolved` 0 · `conditional` 103 · `partial` 1 · `unresolved` 6,132 · `misidentified` 0
+`resolved` 1 · `conditional` 103 · `partial` 1 · `unresolved` 6,131 · `misidentified` 0
 
 已解释包括 resolved（目标及行为有证据）与 misidentified（证实误识别）。疑点包括 conditional（依赖运行条件）、partial（部分恢复）、unresolved（证据不足，含未标状态）。原始警告保留。
 

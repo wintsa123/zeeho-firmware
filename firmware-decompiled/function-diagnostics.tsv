@@ -1139,7 +1139,7 @@ ae5-25/SW.1.01.15/filesystems/rootfs/lib/libgomp.so.1.0.0.c	truncated	strncmp	0x
 ae5-25/SW.1.01.15/filesystems/rootfs/lib/libgomp.so.1.0.0.c	truncated	abort	0x43108	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/a3866a6433706791__libgomp.so.1.0.0
 ae5-25/SW.1.01.15/filesystems/rootfs/lib/libgomp.so.1.0.0.c	truncated	__assert_fail	0x4310c	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/a3866a6433706791__libgomp.so.1.0.0
 ae5-25/SW.1.01.15/filesystems/rootfs/lib/libitm.so.1.0.0.c	truncated	FUN_00017070	0x17070	truncated	.text	fresh	独立复核：5 条指令、5 条入口引用；在 .text 按 ARM 复核，保留停止前的可见路径	ae5-25/SW.1.01.15/elf/fb2d252cc8725d1e__libitm.so.1.0.0
-ae5-25/SW.1.01.15/filesystems/rootfs/lib/libitm.so.1.0.0.c	truncated	_DT_FINI	0x1d9b8	truncated	.fini	fresh	独立复核：75 条指令、3 条入口引用；在 .fini 按 Thumb 复核，保留停止前的可见路径	ae5-25/SW.1.01.15/elf/fb2d252cc8725d1e__libitm.so.1.0.0
+ae5-25/SW.1.01.15/filesystems/rootfs/lib/libitm.so.1.0.0.c	truncated	_DT_FINI	0x1d9b8	recovered	.fini	independent	DT_FINI 0xd9b8 对应 8 字节 .fini，ARM 解码为 PUSH {r3,lr} 和 POP {r3,pc}。独立重导直接返回，原 Thumb 解码越过节尾	ae5-25/SW.1.01.15/elf/fb2d252cc8725d1e__libitm.so.1.0.0
 ae5-25/SW.1.01.15/filesystems/rootfs/lib/libitm.so.1.0.0.c	truncated	__aeabi_unwind_cpp_pr0	0x31000	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/fb2d252cc8725d1e__libitm.so.1.0.0
 ae5-25/SW.1.01.15/filesystems/rootfs/lib/libitm.so.1.0.0.c	truncated	calloc	0x31004	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/fb2d252cc8725d1e__libitm.so.1.0.0
 ae5-25/SW.1.01.15/filesystems/rootfs/lib/libitm.so.1.0.0.c	truncated	__cxa_finalize	0x31008	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/fb2d252cc8725d1e__libitm.so.1.0.0
@@ -10089,7 +10089,7 @@ ae5-25/SW.1.01.15/filesystems/spsdk/bin/dumpsys.c	truncated	operator=	0x23078	ex
 ae5-25/SW.1.01.15/filesystems/spsdk/bin/dumpsys.c	truncated	add	0x2307c	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/2482a33be4b4f9a5__dumpsys
 ae5-25/SW.1.01.15/filesystems/spsdk/bin/dumpsys.c	truncated	String16	0x23080	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/2482a33be4b4f9a5__dumpsys
 ae5-25/SW.1.01.15/filesystems/spsdk/bin/dumpsys.c	truncated	memmove	0x23084	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/2482a33be4b4f9a5__dumpsys
-ae5-25/SW.1.01.15/filesystems/spsdk/bin/ec_manager_service.c	truncated	FUN_00012d00	0x12d00	truncated	.text	fresh	独立复核：63 条指令、1 条入口引用；在 .text 按 Thumb 复核，保留停止前的可见路径	ae5-25/SW.1.01.15/elf/0091543f09339a99__ec_manager_service
+ae5-25/SW.1.01.15/filesystems/spsdk/bin/ec_manager_service.c	truncated	FUN_00012d00	0x12d00	recovered	.text	independent	独立 Thumb 导出和 Capstone 的 96 个指令地址一致，0x12db8、0x12dc0 是参数地址计算，0x12e4a 弹出 PC，下一入口 0x12e4c	ae5-25/SW.1.01.15/elf/0091543f09339a99__ec_manager_service
 ae5-25/SW.1.01.15/filesystems/spsdk/bin/ec_manager_service.c	truncated	__gmon_start__	0x2c000	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/0091543f09339a99__ec_manager_service
 ae5-25/SW.1.01.15/filesystems/spsdk/bin/ec_manager_service.c	truncated	addState	0x2c028	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/0091543f09339a99__ec_manager_service
 ae5-25/SW.1.01.15/filesystems/spsdk/bin/ec_manager_service.c	truncated	obtainMessage	0x2c02c	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/0091543f09339a99__ec_manager_service
@@ -18030,7 +18030,7 @@ ae5-25/SW.1.01.15/filesystems/spsdk/lib/engines/libubsec.so.c	truncated	strcmp	0
 ae5-25/SW.1.01.15/filesystems/spsdk/lib/engines/libubsec.so.c	truncated	ERR_put_error	0x1c0bc	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/47f15edfe3065ffa__libubsec.so
 ae5-25/SW.1.01.15/filesystems/spsdk/lib/engines/libubsec.so.c	truncated	__cxa_finalize	0x1c0c0	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/47f15edfe3065ffa__libubsec.so
 ae5-25/SW.1.01.15/filesystems/spsdk/lib/libCJsonObject.so.1.0.0.c	truncated	_M_construct<char*>	0x19440	truncated	.text	fresh	独立复核：54 条指令、3 条入口引用；在 .text 按 Thumb 复核，保留停止前的可见路径	ae5-25/SW.1.01.15/elf/54fef6a5cb3484fc__libCJsonObject.so.1.0.0
-ae5-25/SW.1.01.15/filesystems/spsdk/lib/libCJsonObject.so.1.0.0.c	truncated	_DT_FINI	0x194b4	truncated	.fini	fresh	独立复核：170 条指令、3 条入口引用；在 .fini 按 Thumb 复核，保留停止前的可见路径	ae5-25/SW.1.01.15/elf/54fef6a5cb3484fc__libCJsonObject.so.1.0.0
+ae5-25/SW.1.01.15/filesystems/spsdk/lib/libCJsonObject.so.1.0.0.c	truncated	_DT_FINI	0x194b4	recovered	.fini	independent	DT_FINI 0x94b4 对应 8 字节 .fini，ARM 解码为 PUSH {r3,lr} 和 POP {r3,pc}。独立重导直接返回，原 Thumb 解码越过节尾	ae5-25/SW.1.01.15/elf/54fef6a5cb3484fc__libCJsonObject.so.1.0.0
 ae5-25/SW.1.01.15/filesystems/spsdk/lib/libCJsonObject.so.1.0.0.c	truncated	memcmp	0x2b000	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/54fef6a5cb3484fc__libCJsonObject.so.1.0.0
 ae5-25/SW.1.01.15/filesystems/spsdk/lib/libCJsonObject.so.1.0.0.c	truncated	_Rb_tree_rebalance_for_erase	0x2b004	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/54fef6a5cb3484fc__libCJsonObject.so.1.0.0
 ae5-25/SW.1.01.15/filesystems/spsdk/lib/libCJsonObject.so.1.0.0.c	truncated	__aeabi_unwind_cpp_pr0	0x2b008	external	EXTERNAL	-	EXTERNAL 未初始化占位，无本地指令	ae5-25/SW.1.01.15/elf/54fef6a5cb3484fc__libCJsonObject.so.1.0.0

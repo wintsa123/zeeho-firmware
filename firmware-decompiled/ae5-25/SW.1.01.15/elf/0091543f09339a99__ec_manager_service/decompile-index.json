@@ -9,8 +9,8 @@
     "external": 81,
     "entries": 408,
     "functions": 327,
-    "unconfirmed": 193,
-    "truncated": 1
+    "unconfirmed": 190,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "a76abbc0afb800af897c4a322c059b648c3d6c054aba7914d9e3930d46f7dd53",
@@ -916,13 +916,28 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x12d00.c",
-      "sha256": "10dbce7e99fd23af6df330d971ff13b69c1dae9c4fdbb5c894523ef5239ebb89",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "abee3bcface64b319c5e76539a2beb4831ff44a6706f62678a0ac80b43b8049d",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00012db8、0x00012dc0）",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "独立 Thumb 导出和 Capstone 的 96 个指令地址一致，0x12db8、0x12dc0 是参数地址计算，0x12e4a 弹出 PC，下一入口 0x12e4c",
+      "flow_status": "resolved",
+      "flow_evidence": "独立 Thumb 导出和 Capstone 的 96 个指令地址一致，0x12db8、0x12dc0 是参数地址计算，0x12e4a 弹出 PC，下一入口 0x12e4c",
+      "reviewed": true,
+      "analysis_evidence": "独立 Thumb 导出和 Capstone 的 96 个指令地址一致，0x12db8、0x12dc0 是参数地址计算，0x12e4a 弹出 PC，下一入口 0x12e4c",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Removing unreachable block (ram,0x00012dc4) */",
+        "/* WARNING: Removing unreachable block (ram,0x00012dc0) */",
+        "/* WARNING: Could not recover jumptable at 0x00012db8. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */",
+        "/* WARNING: Could not recover jumptable at 0x00012dc0. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */",
+        "/* WARNING: Could not recover jumptable at 0x00012dc4. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ]
     },
     {
       "address": "0x12e4c",
@@ -930,9 +945,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12e4c.c",
-      "sha256": "e3f3bc4199d79793d28c287d8ed1c5e2f692c47e25489a7ccd5e89a0313df29e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e933b08dba532711860c3042b7700d386f8f6eb8af634c689c16820a1a9da21",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "与 0x12d00 的 13 个字符串复制构造和动态存储布局反向对应"
     },
     {
       "address": "0x12eca",
@@ -940,9 +956,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12eca.c",
-      "sha256": "aec587210a9b480e09c4b0eceeb733ecec0b5ba8119408417cee9754b2952395",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "125f006d5520244dbeb72ae5e61a20a12246ae93749fd0c85059becda85f6ea3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "0x12ed8 调用 0x12d00，副本地址同时传给虚方法和 0x12e4c"
     },
     {
       "address": "0x12f06",
