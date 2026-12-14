@@ -1,19 +1,14 @@
-// 功能：功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。
+// 功能：保存初始栈指针，将栈向下对齐到 16 字节，向启动包装函数传入参数栈。
 // 名称：entry
 // 地址：0x18f90
 // 组件：busybox
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Control flow encountered bad instruction data */
+// 反编译器：Ghidra 12.2，按原始指令和静态引用复核
 
 void entry(void)
-
 {
-  undefined1 extraout_r2;
-  int unaff_r4;
-
-  FUN_00018fac();
-  *(undefined1 *)(unaff_r4 + 1) = extraout_r2;
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  uint *initial = sp;
+  fp = 0;
+  lr = 0;
+  sp = (uint *)((uint)initial & ~15u);
+  FUN_00018fac(initial, 0, r2);  // 启动链最终转入退出例程，不再返回。
 }

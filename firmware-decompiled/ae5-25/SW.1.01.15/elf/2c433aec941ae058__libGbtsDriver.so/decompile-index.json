@@ -6,9 +6,9 @@
   "image_base": "00010000",
   "function_counts": {
     "written": 2210,
-    "misidentified": 34,
+    "misidentified": 35,
     "external": 98,
-    "entries": 2342,
+    "entries": 2343,
     "functions": 2210,
     "unconfirmed": 335,
     "truncated": 0
@@ -451,6 +451,22 @@
       "status": "written"
     },
     {
+      "address": "0x16340",
+      "name": "plt___gmon_start__",
+      "block": ".plt",
+      "mode": "ARM",
+      "old_status": "new",
+      "analysis_evidence": "0x16340 位于 0x16334 和 0x1634c 之间，连续三条 ARM 指令构造 0x130c20，该槽的 R_ARM_JUMP_SLOT 指向 __gmon_start__",
+      "entry_bytes": "01c68fe21aca8ce2d8f8bce5",
+      "relocation": "R_ARM_JUMP_SLOT 0x130c20 __gmon_start__",
+      "reason": "0x16340 位于 0x16334 和 0x1634c 之间，连续三条 ARM 指令构造 0x130c20，该槽的 R_ARM_JUMP_SLOT 指向 __gmon_start__",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x16340.c",
+      "reviewed": true,
+      "sha256": "816df659a7079674c449c3c2420cc666f3de075b3a6c12dac937f1765a4977d1"
+    },
+    {
       "address": "0x1634c",
       "name": "print_time",
       "block": ".plt",
@@ -687,9 +703,12 @@
       "name": "driver_set_module",
       "block": ".plt",
       "mode": "ARM",
-      "relative_path": "functions/0x16474.c",
-      "sha256": "df85448489a9fa7f88a05eee829ed4037ec358ec904a0589b1e99c87b63b5e33",
-      "status": "written"
+      "status": "misidentified",
+      "analysis_evidence": "逐项匹配 307 个 R_ARM_JUMP_SLOT。0x16474 只含 0x1646c 的第三条 LDR PC，地址依赖前两条 ADD 算出的 IP，绑定 driver_set_module 的槽为 0x130c84",
+      "entry_bytes": "10f8bce501c68fe2",
+      "prior_sha256": "df85448489a9fa7f88a05eee829ed4037ec358ec904a0589b1e99c87b63b5e33",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "逐项匹配 307 个 R_ARM_JUMP_SLOT。0x16474 只含 0x1646c 的第三条 LDR PC，地址依赖前两条 ADD 算出的 IP，绑定 driver_set_module 的槽为 0x130c84"
     },
     {
       "address": "0x16478",

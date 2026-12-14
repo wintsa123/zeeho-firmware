@@ -1,10 +1,8 @@
-// 功能：功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。
+// 功能：分派 shell 函数、内建命令和外部程序，按结果退出当前执行分支。
 // 名称：FUN_0004cde4
 // 地址：0x4cde4
 // 组件：busybox
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Control flow encountered bad instruction data */
+// 反编译器：Ghidra 12.2，按原始指令和静态引用复核
 
 void FUN_0004cde4(int param_1,int param_2,undefined4 *param_3)
 
@@ -42,9 +40,8 @@ void FUN_0004cde4(int param_1,int param_2,undefined4 *param_3)
       bVar6 = 0;
 LAB_0004cf1a:
       FUN_0004bd5c(bVar6,*param_3,0);
-      FUN_0004bdbc(param_3);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-      halt_baddata();
+      FUN_0004bdbc(param_3);  // 此路径不返回。
+
     }
     piVar4 = (int *)FUN_000489a4(uVar2);
     iVar3 = DAT_000d9a80;

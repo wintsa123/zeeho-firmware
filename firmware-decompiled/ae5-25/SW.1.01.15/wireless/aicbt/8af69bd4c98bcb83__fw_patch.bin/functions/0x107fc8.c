@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、isIRQinterruptsEnabled 的调用。
+// 功能：生成含两个参数值的断言记录，输出 ASSERT_PARAM 诊断并进入原地循环。
 // 名称：entry_00107fc8
 // 地址：0x107fc8
 // 组件：fw_patch.bin

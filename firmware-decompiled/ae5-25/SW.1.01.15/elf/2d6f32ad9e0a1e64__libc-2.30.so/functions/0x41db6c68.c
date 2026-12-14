@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：为无缓冲宽字符输出准备 32768 字节栈缓冲，调用格式化主函数后把剩余内容写到原始流。
 // 名称：FUN_41db6c68
 // 地址：0x41db6c68
 // 组件：libc-2.30.so

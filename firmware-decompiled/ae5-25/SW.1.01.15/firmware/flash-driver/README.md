@@ -2,9 +2,9 @@
 
 # FLASH_DRIVER · ARM:LE:32:Cortex · 068f1673b2ec
 
-[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [闪存驱动复核](../../wireless/aicbt/aicbt-review.md)
 
-正文 11 · 未确认 9 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 11 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `partitions/FLASH_DRIVER.srec`
 
@@ -16,9 +16,9 @@
 
 闪存驱动。以下功能依据静态注释推断。
 
-- [0x2000f000](functions/0x2000f000.c) 检查寄存器的第 7 位并按条件写入常量，容量值大于 0x200 时还检查第二组寄存器。
-- [0x2000f490](functions/0x2000f490.c) 返回全局数据 \_DAT\_40022020。
-- [0x2000f064](functions/0x2000f064.c) 功能未能确认；可见对 \_DAT\_40022010 执行掩码为 0x80 的按位或操作。
+- [0x2000f000](functions/0x2000f000.c) 检查闪存控制字的锁定位，置位时依次写入两个控制字。容量半字大于 512 时对第二组寄存器重复检查。
+- [0x2000f064](functions/0x2000f064.c) 锁定闪存控制器，先设置第一组控制字的位 7，容量超过 512 时再设置第二组同一位。
+- [0x2000f0a0](functions/0x2000f0a0.c) 按容量和无符号地址选择闪存组，等待空闲后发起页擦除，保留第二组条件镜像地址写入，返回轮询结果。
 
 ## 调用线索
 

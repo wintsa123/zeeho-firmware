@@ -10,8 +10,8 @@
     "external": 6,
     "entries": 2706,
     "functions": 2698,
-    "unconfirmed": 2408,
-    "truncated": 2
+    "unconfirmed": 2403,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "a07e94019d4a53632590896c5e4fb2af6213a36e964e5037210c3055a7e39799",
@@ -4553,15 +4553,32 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x41db4e70.c",
-      "sha256": "e9467c3263d774ddc8609ca389a234138d6eae4765d44ef01c4570159ad36d5c",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "e76c95c110e19d582eaf2d32c7c77b70c83d9c078f4e79581068059d7dca21c6",
       "control_flow_warning": true,
       "status": "written",
-      "flow_review": "跳转目标未完全恢复（0x41db58ba）",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对非连续块和共享尾段"
+      "flow_review": "对照分支和实际函数边界核实",
+      "reason": "断言字符串为 __vfwprintf_internal。复核 2585 条 Thumb 指令。91 项分类表的最大值为 29，六张偏移表各 30 项。29 处 BX r2 中 16 处按表取目标，其余 13 处汇到 0x41db5098。0x41db6bec 调 __assert_fail，后为常量池。变量类型传播仍有限制",
+      "flow_status": "resolved",
+      "flow_evidence": "断言字符串为 __vfwprintf_internal。复核 2585 条 Thumb 指令。91 项分类表的最大值为 29，六张偏移表各 30 项。29 处 BX r2 中 16 处按表取目标，其余 13 处汇到 0x41db5098。0x41db6bec 调 __assert_fail，后为常量池。变量类型传播仍有限制",
+      "analysis_evidence": "断言字符串为 __vfwprintf_internal。复核 2585 条 Thumb 指令。91 项分类表的最大值为 29，六张偏移表各 30 项。29 处 BX r2 中 16 处按表取目标，其余 13 处汇到 0x41db5098。0x41db6bec 调 __assert_fail，后为常量池。变量类型传播仍有限制",
+      "entry_bytes": "2de9f04fadf2dc4db34c0aaf",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Type propagation algorithm not settling */",
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */",
+        "/* WARNING: Subroutine does not return */",
+        "/* WARNING: Could not recover jumptable at 0x41db58ba. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */",
+        "/* WARNING: Could not find normalized switch variable to match jumptable */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "e9467c3263d774ddc8609ca389a234138d6eae4765d44ef01c4570159ad36d5c",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "original_flow_review": "跳转目标未完全恢复（0x41db58ba）",
+      "original_flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对非连续块和共享尾段",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x41db6c68",
@@ -4569,9 +4586,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41db6c68.c",
-      "sha256": "848cebf3e30f9b3f24511bcc67dd920d2ffaf00059bbd6aa78dcc4017ea93cbc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "541778dfe8a577c43a3ad5d48ebe6c29bb2cc0d5c85930c49366d54a8abcfab9",
+      "status": "written",
+      "analysis_evidence": "0x41db50ca 调用此处，反向调用 0x41db4e70 时传入临时流。末段比较写入字数和缓存的宽字符数，失败返回 -1",
+      "reviewed": true
     },
     {
       "address": "0x41db6e3c",
@@ -5728,9 +5746,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41dbcfcc.c",
-      "sha256": "d7f76c3781baafccf4de2b5ad5548657e36e1967a327048b00a2ad28b71a9c30",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5fa6c617c6ae77553210b356161af93c34a09a31800de0484f3ddaa1563ed1f6",
+      "status": "written",
+      "analysis_evidence": "iofwide.c 中的 _IO_fwide 断言，+0x6c 保存方向，+0x98 写操作表。0x41db4e9a 请求方向 1",
+      "reviewed": true
     },
     {
       "address": "0x41dbd098",
@@ -11958,9 +11977,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41de4e2c.c",
-      "sha256": "f31b26ba8e7db568e287f2c53030889d453a60bdf82e86751b79671b980b88ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22eef32c9e1fe80498f18ccde83de1c173d8599fc35b05c2a7279e35471eb978",
+      "status": "written",
+      "analysis_evidence": "0x41de4e2c 与 0x41de4e40 分别把 248、1 写到 IP，0x41de4e5c 为 UDF，0x41e219ee 的调用无正常续段",
+      "reviewed": true
     },
     {
       "address": "0x41de4e80",
@@ -24008,11 +24028,20 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x41e21910.c",
-      "sha256": "9c13b650e9eae121661e35dcaca9ad406c28e57b38e2fc1c673711bd9883002c",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "7850e6e0d8e8b1320ff857e1366548487c5ef7ef8e61674f81339a924162fa33",
       "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "0x41e2191e 与 0x41e2192c 调 pipe，0x41e21934 调 fork，0x41e21972 和 0x41e2197e 为清理分支。子进程 0x41e219de 调 execlp，失败后 0x41e219ee 以 -1 调用 _Exit",
+      "analysis_evidence": "0x41e2191e 与 0x41e2192c 调 pipe，0x41e21934 调 fork，0x41e21972 和 0x41e2197e 为清理分支。子进程 0x41e219de 调 execlp，失败后 0x41e219ee 以 -1 调用 _Exit",
+      "entry_bytes": "2de9f04184b0074688466846",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "9c13b650e9eae121661e35dcaca9ad406c28e57b38e2fc1c673711bd9883002c",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x41e21a08",

@@ -1,8 +1,8 @@
-// 功能：处理 mce_line。
+// 功能：解析蓝牙 MAP 消息行，按 FN、N、TEL、FOLDER 和 LENGTH 等前缀定位字段，再从最后一个冒号后取值。
 // 名称：handle_mce_line
 // 地址：0xffc60
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按原始指令和静态引用复核
 
 void handle_mce_line(int param_1)
 
@@ -57,9 +57,9 @@ void handle_mce_line(int param_1)
           }
           goto LAB_000fff02;
         }
-        pcVar6 = (char *)start_with(pcVar17,&DAT_00301168);
+        pcVar6 = (char *)start_with(pcVar17,"FN");
         if (pcVar6 != (char *)0x0) {
-          pbVar7 = (byte *)entry();
+          pbVar7 = (byte *)entry(pcVar6);
 LAB_00100044:
           pcVar17 = strstr(pcVar6,"QUOTED");
           iVar4 = __stack_chk_guard;
@@ -144,11 +144,11 @@ LAB_000ea1a6:
         if (pcVar6 == (char *)0x0) {
           iVar4 = start_with(pcVar17,"FOLDER");
           if (iVar4 == 0) {
-            iVar4 = start_with(pcVar17,&DAT_0030117c);
+            iVar4 = start_with(pcVar17,"TEL");
             if (iVar4 == 0) {
               pcVar6 = (char *)start_with(pcVar17,"STATUS");
               if (pcVar6 == (char *)0x0) {
-                pcVar6 = (char *)start_with(pcVar17,&DAT_00301190);
+                pcVar6 = (char *)start_with(pcVar17,"TYPE");
                 if (pcVar6 == (char *)0x0) {
                   pcVar6 = (char *)start_with(pcVar17,"ENCODING");
                   if (pcVar6 == (char *)0x0) {
@@ -156,7 +156,7 @@ LAB_000ea1a6:
                     if (__endptr == (char **)0x0) {
                       iVar4 = start_with(pcVar17,"LENGTH");
                       if (iVar4 != 0) {
-                        pcVar17 = (char *)entry();
+                        pcVar17 = entry((char *)iVar4);
                         lVar8 = strtol(pcVar17,__endptr,10);
                         *(char *)(param_1 + 0x5d1) = (char)lVar8;
                       }
@@ -295,7 +295,7 @@ LAB_000dff8c:
               }
               goto LAB_000ffc92;
             }
-            pcVar17 = (char *)entry();
+            pcVar17 = entry((char *)iVar4);
             pcVar6 = (char *)(param_1 + 0x449);
             do {
               cVar2 = *pcVar17;
@@ -307,7 +307,7 @@ LAB_000dff8c:
             } while (pcVar11 != (char *)(param_1 + 0x469));
           }
           else {
-            pcVar17 = (char *)entry();
+            pcVar17 = entry((char *)iVar4);
             pcVar6 = (char *)(param_1 + 0x46a);
             do {
               cVar2 = *pcVar17;
@@ -321,7 +321,7 @@ LAB_000dff8c:
           *pcVar11 = '\0';
         }
         else if (*(char *)(param_1 + 0x418) == '\0') {
-          pbVar7 = (byte *)entry();
+          pbVar7 = (byte *)entry(pcVar6);
           goto LAB_00100044;
         }
       }

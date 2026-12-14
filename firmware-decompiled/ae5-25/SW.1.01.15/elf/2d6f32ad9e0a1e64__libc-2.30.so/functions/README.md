@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 2,698 · 未确认 2,408 · 截断正文 2 · 无正文 0 · 候选 0 · 原始警告 75 · 已解释 0 · 剩余疑点 75
+正文 2,698 · 未确认 2,403 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 75 · 已解释 1 · 剩余疑点 74
 
 建议从 0x41d88c08 → 0x41d97ee8 → 0x41d9a1ac 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -475,8 +475,8 @@
 | [0x41db332c](0x41db332c.c) | `FUN_41db332c` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
 | [0x41db33c8](0x41db33c8.c) | `FUN_41db33c8` | 功能未能确认；可见对 wctrans、towctrans 的调用。 | 待确认 | — |
 | [0x41db3548](0x41db3548.c) | `FUN_41db3548` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_libc\_scratch\_buffer\_grow\_preserve 的调用。 | 待确认 | — |
-| [0x41db4e70](0x41db4e70.c) | `FUN_41db4e70` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | unresolved 跳转目标未完全恢复（0x41db58ba） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对非连续块和共享尾段 |
-| [0x41db6c68](0x41db6c68.c) | `FUN_41db6c68` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
+| [0x41db4e70](0x41db4e70.c) | `FUN_41db4e70` | 按宽字符格式串输出文本，解析标志、宽度、精度和转换类型，处理无缓冲流、输出计数和流锁。 | 已确认（静态）、重点复核 | resolved 对照分支和实际函数边界核实 断言字符串为 \_\_vfwprintf\_internal。复核 2585 条 Thumb 指令。91 项分类表的最大值为 29，六张偏移表各 30 项。29 处 BX r2 中 16 处按表取目标，其余 13 处汇到 0x41db5098。0x41db6bec 调 \_\_assert\_fail，后为常量池。变量类型传播仍有限制 |
+| [0x41db6c68](0x41db6c68.c) | `FUN_41db6c68` | 为无缓冲宽字符输出准备 32768 字节栈缓冲，调用格式化主函数后把剩余内容写到原始流。 | 已确认（静态）、重点复核 | — |
 | [0x41db6e3c](0x41db6e3c.c) | `FUN_41db6e3c` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
 | [0x41db6e98](0x41db6e98.c) | `FUN_41db6e98` | 功能未能确认；可见对 strchrnul 的调用。 | 待确认 | — |
 | [0x41db7370](0x41db7370.c) | `FUN_41db7370` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
@@ -591,7 +591,7 @@
 | [0x41dbcc5c](0x41dbcc5c.c) | `_IO_wfile_overflow` | 功能未能确认；可见对 coprocessor\_movefromRt、\_IO\_wdoallocbuf 的调用。 | 待确认 | — |
 | [0x41dbcdf4](0x41dbcdf4.c) | `_IO_wfile_sync` | 功能未能确认；可见对 \_IO\_do\_write、\_IO\_wdo\_write 的调用。 | 待确认 | — |
 | [0x41dbcef4](0x41dbcef4.c) | `_IO_wfile_xsputn` | 功能未能确认；可见对 wmempcpy、\_IO\_wdefault\_xsputn 的调用。 | 待确认 | — |
-| [0x41dbcfcc](0x41dbcfcc.c) | `FUN_41dbcfcc` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
+| [0x41dbcfcc](0x41dbcfcc.c) | `FUN_41dbcfcc` | 读取或设置文件流的宽字符方向，需要时建立编码转换状态，返回方向值。 | 已确认（静态）、重点复核 | — |
 | [0x41dbd098](0x41dbd098.c) | `FUN_41dbd098` | 功能未能确认；可见对 \_dl\_mcount\_wrapper\_check 的调用。 | 待确认 | — |
 | [0x41dbd11c](0x41dbd11c.c) | `FUN_41dbd11c` | 功能未能确认；可见对 \_dl\_mcount\_wrapper\_check 的调用。 | 待确认 | — |
 | [0x41dbd1a0](0x41dbd1a0.c) | `FUN_41dbd1a0` | 功能未能确认；可见调用方 fgetpos。 | 待确认 | — |
@@ -1210,7 +1210,7 @@
 | [0x41de4c40](0x41de4c40.c) | `nanosleep` | 按指定时间暂停执行。 | 已注释 | — |
 | [0x41de4cb4](0x41de4cb4.c) | `fork` | 功能未能确认；可见对 coprocessor\_movefromRt、\_IO\_list\_lock 的调用。 | 待确认 | — |
 | [0x41de4e10](0x41de4e10.c) | `vfork` | 功能未能确认；可见对 software\_interrupt、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x41de4e2c](0x41de4e2c.c) | `_Exit` | 功能未能确认；可见对 coprocessor\_movefromRt、software\_udf 的调用。 | 待确认 | — |
+| [0x41de4e2c](0x41de4e2c.c) | `_Exit` | 请求进程组内线程退出，若系统调用返回则继续请求线程退出，失败记录线程错误号。 | 已确认（静态）、重点复核 | — |
 | [0x41de4e80](0x41de4e80.c) | `execve` | 功能未能确认；可见对 software\_interrupt、coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x41de4e98](0x41de4e98.c) | `fexecve` | 功能未能确认；可见对 coprocessor\_movefromRt、snprintf 的调用。 | 待确认 | — |
 | [0x41de4f80](0x41de4f80.c) | `execv` | 调用 execve 并返回其结果。 | 已注释 | — |
@@ -2425,7 +2425,7 @@
 | [0x41e21894](0x41e21894.c) | `xdr_getcredres` | 功能未能确认；可见对 xdr\_enum、xdr\_unixcred 的调用。 | 待确认 | — |
 | [0x41e218b8](0x41e218b8.c) | `xdr_key_netstarg` | 功能未能确认；可见对 xdr\_opaque、xdr\_string 的调用。 | 待确认 | — |
 | [0x41e218ec](0x41e218ec.c) | `xdr_key_netstres` | 功能未能确认；可见对 xdr\_enum、xdr\_key\_netstarg 的调用。 | 待确认 | — |
-| [0x41e21910](0x41e21910.c) | `FUN_41e21910` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | — |
+| [0x41e21910](0x41e21910.c) | `FUN_41e21910` | 为子进程配置两条单向管道，父进程获得读写流和子进程号，失败时依次关闭已打开的管道。 | 已确认（静态）、重点复核 | — |
 | [0x41e21a08](0x41e21a08.c) | `rtime` | 功能未能确认；可见对 socket、connect 的调用。 | 待确认 | — |
 | [0x41e22024](0x41e22024.c) | `authdes_getucred` | 功能未能确认；可见对 netname2user 的调用。 | 待确认 | — |
 | [0x41e22164](0x41e22164.c) | `getrpcent` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |

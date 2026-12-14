@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见对 func_0x000d6950、func_0x000d853c 的调用。
+// 功能：在调度链表中查找可用时点，依据 +0x14 的三位相位和 28 位时钟对齐，命中后更新 +4 与 +0x16，无法安排时返回零。
 // 名称：FUN_00101548
 // 地址：0x101548
 // 组件：fw_patch_u03.bin
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按原始 Thumb 指令及补丁表复核
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -42,8 +42,9 @@ undefined4 FUN_00101548(int param_1,undefined4 param_2,uint param_3)
       iVar5 = puVar7[1];
       func_0x000d8648(iVar4 + iVar2,0x271);
       iVar1 = iVar1 + iVar5 + (uint)(*(uint *)(param_1 + 8) < extraout_r1);
-      if ((*(ushort *)(param_1 + 0x14) & 0x3fff) >> 0xb != 4) {
-        iVar1 = FUN_0010135c(iVar1);
+      uint phase = (*(ushort *)(param_1 + 0x14) >> 11) & 7;
+      if (phase != 4) {
+        iVar1 = FUN_0010135c(iVar1,phase);
       }
       uVar6 = iVar1 - iVar3 & 0xfffffff;
       if (0x8000000 < uVar6) {

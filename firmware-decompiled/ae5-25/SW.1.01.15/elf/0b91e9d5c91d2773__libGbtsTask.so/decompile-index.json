@@ -6,12 +6,12 @@
   "image_base": "00010000",
   "function_counts": {
     "written": 18924,
-    "misidentified": 303,
+    "misidentified": 305,
     "external": 150,
-    "entries": 19377,
+    "entries": 19379,
     "functions": 18924,
-    "unconfirmed": 6283,
-    "truncated": 2
+    "unconfirmed": 6277,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "52f45a991901e28718eda9c6e96738a1d70492cb1b669e642681042be1338161",
@@ -32380,24 +32380,40 @@
       "address": "0xea0c8",
       "name": "entry",
       "block": ".text",
-      "mode": "ARM",
+      "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xea0c8.c",
-      "sha256": "938cfc3d318a5df62dd8e995f0ff014e0fc11fda635afee0daf8f18f29caec9b",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "1ab5e46738c9190ef323b437bf3a37294f31108de941a403390774f5f3e887dc",
       "status": "written",
-      "reason": "在 .text 按 ARM 复核，保留停止前的可见路径"
+      "reason": "0xffc60 内五处 BL 指向 Thumb 0xea0c8。0xea0da 调 strlen，0xea0e2 比较 0x3a，0xea0f0 加一，0xea100 恢复 PC。0xea104 与 0xea108 是头两条加载读取的常量",
+      "analysis_evidence": "0xffc60 内五处 BL 指向 Thumb 0xea0c8。0xea0da 调 strlen，0xea0e2 比较 0x3a，0xea0f0 加一，0xea100 恢复 PC。0xea104 与 0xea108 是头两条加载读取的常量",
+      "entry_bytes": "0e4b0f4a30b504467b4483b0",
+      "original_mode": "ARM",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */",
+        "/* WARNING: Subroutine does not return */"
+      ],
+      "prior_sha256": "938cfc3d318a5df62dd8e995f0ff014e0fc11fda635afee0daf8f18f29caec9b",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 ARM 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xea0cc",
       "name": "FUN_000ea0cc",
       "block": ".text",
       "mode": "Thumb",
-      "relative_path": "functions/0xea0cc.c",
-      "sha256": "6aac601ab212548cecadc6bb9f36e394b2ba9b59c6316e5a87a65f385f778f05",
-      "unconfirmed": true,
-      "status": "written"
+      "status": "misidentified",
+      "analysis_evidence": "0xea0c8 和 0xea0ca 顺序装载两个偏移，0xea0cc 的 PUSH 位于相同栈帧内，0xea0d4 依赖前两条加载。从 0xffc60 跟踪的五处调用都指向 0xea0c8，未发现直接进入 +4 的独立调用",
+      "entry_bytes": "30b504467b4483b0",
+      "original_warnings": [
+        "/* WARNING: Subroutine does not return */"
+      ],
+      "prior_sha256": "6aac601ab212548cecadc6bb9f36e394b2ba9b59c6316e5a87a65f385f778f05",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0xea0c8 和 0xea0ca 顺序装载两个偏移，0xea0cc 的 PUSH 位于相同栈帧内，0xea0d4 依赖前两条加载。从 0xffc60 跟踪的五处调用都指向 0xea0c8，未发现直接进入 +4 的独立调用"
     },
     {
       "address": "0xea1e4",
@@ -36433,8 +36449,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xffc10.c",
-      "sha256": "60aa41dd5db79b521caed30b76f84f208d3c8fc2a491a6e0c6eecb662c376852",
-      "status": "written"
+      "sha256": "ce8d86b6212a9368b31bc0abffe06a80b37d1022f32f8e9165d2cdf042d161a8",
+      "status": "written",
+      "analysis_evidence": "0xffc22 的空前缀跳至 0xffc50，0xffc32 更新 r0，0xffc3e 在前缀结束时保留 r0。0xffc4c 将失败值置零",
+      "entry_bytes": "114a30b583b0114c7a440b78",
+      "original_warnings": [
+        "/* WARNING: Removing unreachable block (ram,0x000ffc54) */"
+      ],
+      "prior_sha256": "60aa41dd5db79b521caed30b76f84f208d3c8fc2a491a6e0c6eecb662c376852",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0xffc22 的空前缀跳至 0xffc50，0xffc32 更新 r0，0xffc3e 在前缀结束时保留 r0。0xffc4c 将失败值置零",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xffc60",
@@ -36442,8 +36468,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xffc60.c",
-      "sha256": "ee036ed66238d26817182285f76f8c14e9ad9ad789872681d987fe66e431eec2",
-      "status": "written"
+      "sha256": "4a8f14d2bb3d6a54f3512d4450d96b62613f17be301b7273c0dda8249cc19cbc",
+      "status": "written",
+      "analysis_evidence": "0x100036、0x100092、0x10011a、0x10014a 和 0x100392 均将 start_with 的非零结果以 r0 传入 0xea0c8。0x301168、0x30117c、0x301190 分别是 FN、TEL、TYPE",
+      "entry_bytes": "dff85c37dff85c272de9f041",
+      "original_warnings": [
+        "/* WARNING: Subroutine does not return */"
+      ],
+      "prior_sha256": "ee036ed66238d26817182285f76f8c14e9ad9ad789872681d987fe66e431eec2",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x100036、0x100092、0x10011a、0x10014a 和 0x100392 均将 start_with 的非零结果以 r0 传入 0xea0c8。0x301168、0x30117c、0x301190 分别是 FN、TEL、TYPE",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x10055c",
@@ -160574,6 +160610,21 @@
       "status": "written"
     },
     {
+      "address": "0x2dce4c",
+      "name": "FUN_002dce4c",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "0x2ddd28 装入回调 0x2dce4d。0x2dce56 读 +0x54 的位 1，0x2dce68 取 +8 标识，不同时 0x2dce72 写上下文 +4，末尾检查栈保护字",
+      "entry_bytes": "0d4b0e4a30b583b07b44b0f8",
+      "reason": "0x2ddd28 装入回调 0x2dce4d。0x2dce56 读 +0x54 的位 1，0x2dce68 取 +8 标识，不同时 0x2dce72 写上下文 +4，末尾检查栈保护字",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x2dce4c.c",
+      "reviewed": true,
+      "sha256": "fbc7656ed8ecb0e6321c78fecda36e4e8c4d88c4168e7df238449c2f26cf66be"
+    },
+    {
       "address": "0x2dce8c",
       "name": "FUN_002dce8c",
       "block": ".text",
@@ -160738,9 +160789,25 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2ddc44.c",
-      "sha256": "fe1934de3b24121a357144234303e11b51cc3cd139d7e5f6719bb473b1952352",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5685120973120b3e86afa9a52e49075f1e937dde5fe7cc7e00de9a452cdcfec0",
+      "status": "written",
+      "analysis_evidence": "0x2ddc52 取 +0x48，0x2ddc5a 与 0x2ddc5e 分别取 +2、+4 半字，0x2ddc68 调 CsrBtGattStartScanCentralProcedure，0x2ddc8e 调异常报告",
+      "reviewed": true
+    },
+    {
+      "address": "0x2ddca8",
+      "name": "FUN_002ddca8",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "0x2de25c 计算奇指针 0x2ddca9，0x2de260 传到栈。函数内 0x2ddd2e 遍历应用，0x2ddd4e、0x2ddd5a 调用 __aeabi_uidiv，0x2ddd7e 启动扫描。0x43a02c 日志为 csrBtGattParamScanRestoreHandler。0x2dde52 失败处理后为常量池",
+      "entry_bytes": "6b4b6c4a2de9f04f88467b44",
+      "reason": "0x2de25c 计算奇指针 0x2ddca9，0x2de260 传到栈。函数内 0x2ddd2e 遍历应用，0x2ddd4e、0x2ddd5a 调用 __aeabi_uidiv，0x2ddd7e 启动扫描。0x43a02c 日志为 csrBtGattParamScanRestoreHandler。0x2dde52 失败处理后为常量池",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x2ddca8.c",
+      "reviewed": true,
+      "sha256": "09676eae8cef29b1b599b2d9e4cc5916074c2a54fb2171d68a7c1fa9b737ec30"
     },
     {
       "address": "0x2dde64",
@@ -160748,12 +160815,17 @@
       "block": ".text",
       "mode": "Thumb",
       "old_status": "truncated",
-      "relative_path": "functions/0x2dde64.c",
-      "sha256": "1d69307d92737dae6a969f5b99ec54fae1bc5534fcee7e926a1a8c90c8123a43",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "status": "misidentified",
+      "reason": "0x2ddd1c 的 LDR 取此处 0xfffff121，0x2ddd28 加 PC 得 Thumb 回调 0x2dce4d，0x2ddd2e 传给 CsrCmnListIterate。0x2dde58 到 0x2dde84 为该函数的字面量池",
+      "analysis_evidence": "0x2ddd1c 的 LDR 取此处 0xfffff121，0x2ddd28 加 PC 得 Thumb 回调 0x2dce4d，0x2ddd2e 传给 CsrCmnListIterate。0x2dde58 到 0x2dde84 为该函数的字面量池",
+      "entry_bytes": "21f1ffff48c01500",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "1d69307d92737dae6a969f5b99ec54fae1bc5534fcee7e926a1a8c90c8123a43",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
     },
     {
       "address": "0x2dde84",
@@ -160781,9 +160853,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2de1fc.c",
-      "sha256": "70def8b9a065e0656b5bb91b89bb65d7fa6df56ff9ca90c12ce9951e92309c38",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5a05ac029a40f5e768335b2627169f180201af372bdefaae0a771f665d279ff",
+      "status": "written",
+      "analysis_evidence": "0x2de214 计算回调地址，0x2de222 调用请求处理器。与相邻 0x2de244 采用同一参数布局",
+      "reviewed": true
     },
     {
       "address": "0x2de244",
@@ -160791,9 +160864,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2de244.c",
-      "sha256": "a054b7f6d6de61d1845a8892907c4d303aeb4de68abc973a1dbceb8e7d1f04cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0694f72372fa87d5eeb91c8b41b3e8a0cf1cd0ee7ee6bd214110bb8c40688722",
+      "status": "written",
+      "analysis_evidence": "0x2de256 取相对偏移，0x2de25c 加 PC，0x2de260 将其存到栈顶，0x2de26a 调用 CsrBtGattNewReqHandler",
+      "entry_bytes": "0e4b4ff48032f0b587b00d4e",
+      "original_warnings": [
+        "/* WARNING: Subroutine does not return */"
+      ],
+      "prior_sha256": "a054b7f6d6de61d1845a8892907c4d303aeb4de68abc973a1dbceb8e7d1f04cd",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x2de256 取相对偏移，0x2de25c 加 PC，0x2de260 将其存到栈顶，0x2de26a 调用 CsrBtGattNewReqHandler",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x2de28c",

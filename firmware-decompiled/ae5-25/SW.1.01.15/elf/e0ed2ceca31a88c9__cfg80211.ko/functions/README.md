@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 518 · 未确认 485 · 截断正文 2 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 518 · 未确认 482 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10024 → 0x10034 → 0x10dec 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1eb9c → 0x242a4 → 0x1e890 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -276,8 +276,8 @@
 | [0x1e534](0x1e534.c) | `nl80211_set_rekey_data` | 功能未能确认；可见对 nla\_parse、mutex\_lock 的调用。 | 待确认 | — |
 | [0x1e5d8](0x1e5d8.c) | `FUN_0001e5d8` | 功能未能确认；可见对 nla\_parse 的调用。 | 待确认 | — |
 | [0x1e824](0x1e824.c) | `nl80211_update_mesh_config` | 功能未能确认；可见对 mutex\_lock、mutex\_unlock 的调用。 | 待确认 | — |
-| [0x1e890](0x1e890.c) | `FUN_0001e890` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | — |
-| [0x1eb9c](0x1eb9c.c) | `nl80211_set_tx_bitrate_mask` | 功能未能确认；通过 \*piVar2 + 0xdc 处的函数指针间接调用。 | 待确认 | — |
+| [0x1e890](0x1e890.c) | `FUN_0001e890` | 构造按频段划分的发送速率掩码，核对传统速率和 HT、VHT 选择，超出设备能力的索引返回 -22。 | 已确认（静态）、重点复核 | — |
+| [0x1eb9c](0x1eb9c.c) | `nl80211_set_tx_bitrate_mask` | 构造 108 字节的发送速率掩码，解析成功后调用驱动表的设置回调，缺少回调返回 -95。 | 已确认（静态）、重点复核 | — |
 | [0x1ebd4](0x1ebd4.c) | `FUN_0001ebd4` | 功能未能确认；可见对 \_\_memzero、ieee80211\_hdrlen 的调用。 | 待确认 | — |
 | [0x1ed58](0x1ed58.c) | `nl80211_channel_switch` | 功能未能确认；可见对 \_\_memzero、nla\_parse 的调用。 | 待确认 | — |
 | [0x1ef50](0x1ef50.c) | `nl80211_set_beacon` | 功能未能确认；可见对 mutex\_lock、mutex\_unlock 的调用。 | 待确认 | — |
@@ -347,7 +347,7 @@
 | [0x23f7c](0x23f7c.c) | `nl80211_dump_interface` | 功能未能确认；可见对 rtnl\_lock、rtnl\_unlock 的调用。 | 待确认 | — |
 | [0x24094](0x24094.c) | `nl80211_dump_wiphy` | 功能未能确认；可见对 rtnl\_lock、kmem\_cache\_alloc 的调用。 | 待确认 | — |
 | [0x241b0](0x241b0.c) | `FUN_000241b0` | 功能未能确认；可见对 rtnl\_is\_locked、printk 的调用。 | 待确认 | — |
-| [0x242a4](0x242a4.c) | `nl80211_set_wiphy` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | — |
+| [0x242a4](0x242a4.c) | `nl80211_set_wiphy` | 处理 nl80211 无线设备配置，解析队列参数并按四字节对齐逐项调用驱动，任一项出错即返回。 | 已确认（静态）、重点复核 | — |
 | [0x2461c](0x2461c.c) | `nl80211_get_reg_do` | 功能未能确认；可见对 \_\_alloc\_skb、genlmsg\_put 的调用。 | 待确认 | — |
 | [0x24788](0x24788.c) | `nl80211_testmode_dump` | 功能未能确认；可见对 rtnl\_lock、nla\_parse 的调用。 | 待确认 | — |
 | [0x24968](0x24968.c) | `FUN_00024968` | 功能未能确认；可见对 rtnl\_is\_locked、printk 的调用。 | 待确认 | — |

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 676 · 未确认 405 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 0 · 剩余疑点 6
+正文 676 · 未确认 404 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 1 · 剩余疑点 5
 
 原件路径 `filesystems/spsdk/lib/libavfilter.so.5.2.103`
 

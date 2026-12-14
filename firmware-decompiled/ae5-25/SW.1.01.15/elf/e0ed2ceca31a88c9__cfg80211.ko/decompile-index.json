@@ -9,8 +9,8 @@
     "external": 113,
     "entries": 631,
     "functions": 518,
-    "unconfirmed": 485,
-    "truncated": 2
+    "unconfirmed": 482,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "eb7172357e4e6f8e61f0b38b205499c37e3c60429435d2c0080e97d4f05f5230",
@@ -2603,11 +2603,20 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x1e890.c",
-      "sha256": "e41091cb5cc32c9dfa3080a9b99842aac0a87fc474380192a9dbca681e9bc390",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "0be541ad2fa9756e2f175a526b43ecff3461c55d7dfd5104f858b68fd8717965",
       "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "独立重导核对 275 条指令，0x1eaf4 的 CSDB 仅在分析副本按等宽占位解码，正文已恢复屏障。0x1eb10 读取下一项，0x1eb14 限制为 0 至 79，0x1eafc 检查支持掩码，0x1eb0a 合并目标位",
+      "analysis_evidence": "独立重导核对 275 条指令，0x1eaf4 的 CSDB 仅在分析副本按等宽占位解码，正文已恢复屏障。0x1eb10 读取下一项，0x1eb14 限制为 0 至 79，0x1eafc 检查支持掩码，0x1eb0a 合并目标位",
+      "entry_bytes": "2de9f04f0e46d0f8188091b0",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "e41091cb5cc32c9dfa3080a9b99842aac0a87fc474380192a9dbca681e9bc390",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x1eb9c",
@@ -2615,9 +2624,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1eb9c.c",
-      "sha256": "4f01ea2ee026535ceedecb46789df48d5cf6a125c4f4a223cbd5d2b7bc06f65c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dda7a76c919569fcba58f189c77b962e7abd42c737575634617a1e3c7d39f146",
+      "status": "written",
+      "analysis_evidence": "0x1ebb0 调 0x1e890，返回为零时把栈上掩码传给虚表 +0xdc，非零错误码原样返回",
+      "reviewed": true
     },
     {
       "address": "0x1ebd4",
@@ -3312,11 +3322,21 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x242a4.c",
-      "sha256": "7da8970c2b0814aed08e83bf71e81d94d0d9061ca0d24a25e989d78e78f27dbf",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "46ab59f4d7718afba271b870419a48d8e71312d9c1cbb6e81c4d6ed8f92e2ca6",
       "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "独立重导核对 309 条指令，0x243c8 的 CSDB 仅在分析副本按等宽占位解码，正文已恢复屏障。0x243c2 检查队列号小于 4，0x243ce 写临时结构，0x243da 取驱动表 +0x84，0x243de 经 r3 调用。0x245e4 的 UDF 保留",
+      "analysis_evidence": "独立重导核对 309 条指令，0x243c8 的 CSDB 仅在分析副本按等宽占位解码，正文已恢复屏障。0x243c2 检查队列号小于 4，0x243ce 写临时结构，0x243da 取驱动表 +0x84，0x243de 经 r3 调用。0x245e4 的 UDF 保留",
+      "entry_bytes": "2de9f0478cb00d46fff7feff",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Does not return */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "7da8970c2b0814aed08e83bf71e81d94d0d9061ca0d24a25e989d78e78f27dbf",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x2461c",

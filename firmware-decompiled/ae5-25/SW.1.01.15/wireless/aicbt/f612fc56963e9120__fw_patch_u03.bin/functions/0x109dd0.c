@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、isIRQinterruptsEnabled 的调用。
+// 功能：根据断言类别记录错误或警告文本，生成 0x57 诊断记录，并在错误结束路径进入原地循环。
 // 名称：entry_00109dd0
 // 地址：0x109dd0
 // 组件：fw_patch_u03.bin

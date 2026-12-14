@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,860 · 未确认 368 · 截断正文 3 · 无正文 0 · 候选 0 · 原始警告 28 · 已解释 0 · 剩余疑点 28
+正文 1,860 · 未确认 364 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 28 · 已解释 0 · 剩余疑点 28
 
-建议从 0x3e308 → 0x3e334 → 0x3e36c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x50954 → 0x50b34 → 0x5053c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -980,10 +980,10 @@
 | [0x4fcac](0x4fcac.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::queryPageIcon` | ECSDKAPPManagerImpl：查询 PageIcon。 | 已注释 | — |
 | [0x4feb4](0x4feb4.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleRegisterCarCmds` | ECSDKAPPManagerImpl：处理 RegisterCarCmds。 | 已注释 | — |
 | [0x50220](0x50220.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::registerCarCmds` | ECSDKAPPManagerImpl：注册 CarCmds。 | 已注释 | — |
-| [0x5053c](0x5053c.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadBTCallData` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | — |
-| [0x50954](0x50954.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::callECSDKEvent` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | unresolved 跳转目标未完全恢复（0x0004c88a、0x0004cbbc） .text Thumb，入口 push {r3, r4, r5, lr}。核对非连续块和共享尾段 |
-| [0x50b2c](0x50b2c.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::callECSDKEvent` | 将调用转交给 callECSDKEvent。 | 已注释 | — |
-| [0x50b34](0x50b34.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::uploadBTCallData` | 功能未能确认；可见对 AEvent::AEvent、AEvent::setInt32 的调用。 | 待确认 | — |
+| [0x5053c](0x5053c.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadBTCallData` | 取蓝牙通话记录、类型和上传状态，组装每项 252 字节的数组后调用 SDK 虚表 +0x180，缺少字段时返回 -2。 | 已确认（静态）、重点复核 | — |
+| [0x50954](0x50954.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::callECSDKEvent` | 按 23 个事件编号分派投屏应用请求，其他编号返回零。0x1700 交给蓝牙通话数据处理函数。 | 已确认（静态）、重点复核 | conditional 23 个静态分支均已核对，动态绑定待验证 0x50954 的符号长 470 字节，0x5095c 调用 getEventType，23 个分支均恢复 LR 后经 Thumb B.W 转到过程链接表。逐个对照 R\_ARM\_JUMP\_SLOT 和同件实现，原警告 0x4c88a 与 0x4cbbc 在此范围之外，实际绑定依赖运行环境 |
+| [0x50b2c](0x50b2c.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::callECSDKEvent` | 把接口指针向前调整 8 字节，以原事件引用尾跳到 0x50954，返回分派结果。 | 已确认（静态）、重点复核 | — |
+| [0x50b34](0x50b34.c) | `ECSDKFrameWork::ECSDKAPPManagerImpl::uploadBTCallData` | 创建编号 0x1700 的蓝牙通话上传事件，写入 type、uploadState 与 data 后经对象回调交给分派层。 | 已确认（静态）、重点复核 | — |
 | [0x50e40](0x50e40.c) | `ECBadVarCast::what` | 功能未能确认。 | 待确认 | — |
 | [0x50e4c](0x50e4c.c) | `ECVariant::Content<bool>::~Content` | 析构 Content 对象。 | 已注释 | — |
 | [0x50e50](0x50e50.c) | `ECVariant::Content<std::vector<ECSDKFrameWork::ECBTCallData,std::allocator<ECSDKFrameWork::ECBTCallData>>>::type` | 功能未能确认。 | 待确认 | — |
@@ -1792,7 +1792,7 @@
 | [0x78e00](0x78e00.c) | `Json::valueToString[abi:cxx11]` | 功能未能确认；可见对 \_\_aeabi\_uldivmod、strlen 的调用。 | 待确认 | — |
 | [0x78e9c](0x78e9c.c) | `Json::valueToString[abi:cxx11]` | 功能未能确认；可见对 valueToString\_abi\_cxx11\_ 的调用。 | 待确认 | — |
 | [0x78eac](0x78eac.c) | `Json::valueToString[abi:cxx11]` | 功能未能确认；可见对 valueToString\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x78ebc](0x78ebc.c) | `Json::valueToString[abi:cxx11]` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | — |
+| [0x78ebc](0x78ebc.c) | `Json::valueToString[abi:cxx11]` | 把 double 格式化为 JSON 数字文本，统一小数点，定点模式裁去尾零，既无小数点也无指数标记时追加 .0。 | 已确认（静态）、重点复核 | — |
 | [0x790a4](0x790a4.c) | `Json::valueToString[abi:cxx11]` | 功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。 | 待确认 | — |
 | [0x790e8](0x790e8.c) | `Json::valueToQuotedString[abi:cxx11]` | 调用 strlen 计算字符串长度。 | 已注释 | — |
 | [0x79104](0x79104.c) | `Json::Writer::~Writer` | 析构 Writer 对象。 | 已注释 | — |

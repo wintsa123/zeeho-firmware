@@ -1,25 +1,20 @@
-// 功能：功能未能确认；在 .text 按 ARM 复核，保留停止前的可见路径，正文不完整。
+// 功能：格式化并向标准错误流输出线程亲和性信息，超过栈缓冲容量时另行分配并重新格式化。
 // 名称：entry
 // 地址：0x17d70
 // 组件：libgomp.so.1.0.0
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按原始指令和静态引用复核
 
-/* WARNING: Control flow encountered bad instruction data */
-
-void processEntry entry(void)
-
+void entry(uint thread, void *team, uint flags)
 {
-  int in_r3;
-  bool in_NG;
-  bool in_OV;
-  undefined4 in_cr15;
-
-  if (in_NG) {
-    software_interrupt(0xf0e92d);
+  byte local[512];
+  const char **format = (const char **)0x42234;
+  uint size = FUN_0002e7c8(local, 512, *format, thread, team, flags);
+  byte *line = local;
+  if (size >= 512) {
+    line = FUN_00019d80(size + 1);
+    FUN_0002e7c8(line, size + 1, *format, thread, team, flags);
   }
-  if (!in_OV) {
-    coprocessor_store(5,in_cr15,in_r3 + -0x2b4);
-  }
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  line[size] = '\n';
+  fwrite(line, 1, size + 1, stderr);
+  if (line != local) free(line);
 }

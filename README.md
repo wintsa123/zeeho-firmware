@@ -2,7 +2,7 @@
 
 # AE5i 原厂固件，仅供学习，不做任何买卖。
 
-正文 359,633 · 未确认 155,632 · 截断正文 26 · 无正文 0 · 候选 3,197 · 原始警告 6,399 · 已解释 1,859 · 剩余疑点 4,540
+正文 359,734 · 未确认 155,187 · 截断正文 0 · 无正文 0 · 候选 3,197 · 原始警告 6,399 · 已解释 1,866 · 剩余疑点 4,533
 
 AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:32:16e、NDS32:LE:32:default
 
@@ -12,7 +12,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:3
 
 | 目录 | 职责或入口线索 | 正文 | 未确认 | 截断正文 | 无正文 | 候选 | 原始警告 | 已解释 | 剩余疑点 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [firmware-decompiled](firmware-decompiled/README.md) | 原厂反编译 | 359633 | 155632 | 26 | 0 | 3197 | 6399 | 1859 | 4540 |
+| [firmware-decompiled](firmware-decompiled/README.md) | 原厂反编译 | 359734 | 155187 | 0 | 0 | 3197 | 6399 | 1866 | 4533 |
 
 用 `rg -n "待确认|截断|unresolved" -g README.md .` 找到待复核项。
 
@@ -21,6 +21,10 @@ AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:3
 [主固件入口复核](firmware-decompiled/ae5-25/SW.1.01.15/firmware/recovery.md) · [诊断表](firmware-decompiled/function-diagnostics.tsv)
 
 [蓝牙内嵌载荷](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md) · [Realtek 无线载荷](firmware-decompiled/ae5-25/SW.1.01.15/wireless/realtek/realtek-review.md)
+
+[ELF 截断复核](firmware-decompiled/ae5-25/SW.1.01.15/elf/recovery.md) · [libnl 归档](firmware-decompiled/ae5-25/SW.1.01.15/archives/libnl-review.md) · [AIC 蓝牙与闪存驱动](firmware-decompiled/ae5-25/SW.1.01.15/wireless/aicbt/aicbt-review.md)
+
+基线 `7e2cfc87037` 的 165 个无正文地址中，29 个恢复、136 个证实误识别。397 份截断正文中，209 份补全、188 处证实误识别。以上统计只覆盖原有索引，未验证实机行为。
 
 “未确认”统计已有正文但功能尚未核实的项。“已解释”和“剩余疑点”只统计控制流警告。误识别地址保留在组件页和诊断表中。
 

@@ -4,13 +4,13 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 3,160 · 未确认 438 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
+正文 3,159 · 未确认 437 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 1 · 剩余疑点 4
 
 建议从 0x6499c → 0x649a0 → 0x649a4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
-[0x5fde0–0x63064](#range-0) · [0x63070–0x72f30](#range-1000) · [0x72f44–0xa5754](#range-2000) · [0xa579c–0x16ddca](#range-3000)
+[0x5fde0–0x63064](#range-0) · [0x63070–0x72f30](#range-1000) · [0x72f44–0xa5754](#range-2000) · [0xa579c–0xa7a98](#range-3000)
 
 <a id="range-0"></a>
 
@@ -3190,4 +3190,3 @@
 | [0xa7a2c](0xa7a2c.c) | `SmartPhoneListView::qt_metacast` | SmartPhoneListView：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0xa7a5c](0xa7a5c.c) | `SmartPhoneListView::qt_metacall` | SmartPhoneListView：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0xa7a98](0xa7a98.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16ddca](0x16ddca.c) | `FUN_0016ddca` | 功能未能确认；入口落在非执行节 .ARM.extab，可能是元数据，当前正文显式截断。 | 待确认、截断 | unresolved 入口落在非执行节 .ARM.extab，可能是元数据 .ARM.extab Thumb，入口 push {r0, lr}。比较末端指令与相邻入口 |

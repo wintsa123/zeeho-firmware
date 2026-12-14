@@ -1,10 +1,8 @@
-// 功能：功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。
+// 功能：解析 find 条件和动作，处理文件类型、分组及命令参数，遇到未知选项时输出帮助并退出。
 // 名称：FUN_00025258
 // 地址：0x25258
 // 组件：busybox
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Control flow encountered bad instruction data */
+// 反编译器：Ghidra 12.2，按原始指令和静态引用复核
 
 int FUN_00025258(undefined4 *param_1)
 
@@ -270,9 +268,8 @@ LAB_00025654:
                               if (iVar2 != 0x1d) {
                                 if (iVar2 != 0x1e) {
                                   FUN_000974ac("unrecognized: %s",pcVar13);
-                                  FUN_000812cc();
-                    /* WARNING: Bad instruction - Truncating control flow here */
-                                  halt_baddata();
+                                  FUN_000812cc();  // 此路径不返回。
+
                                 }
                                 puVar6 = &LAB_00090dfe_1;
                                 goto LAB_000255c2;

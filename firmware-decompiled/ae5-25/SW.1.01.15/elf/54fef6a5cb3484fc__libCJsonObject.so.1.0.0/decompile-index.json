@@ -9,8 +9,8 @@
     "external": 37,
     "entries": 237,
     "functions": 200,
-    "unconfirmed": 127,
-    "truncated": 1
+    "unconfirmed": 126,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "11c51205960b9ee2e6513994f24e51a1e131101ad46b6009460619b7e12bb01d",
@@ -2088,11 +2088,21 @@
       "qualified_name": "std::__cxx11::string::_M_construct<char*>",
       "old_status": "truncated",
       "relative_path": "functions/0x19440.c",
-      "sha256": "7596dec5add5341057aec2d94ebd1baef85719cdcf33e3cd738966e0ecd6dc46",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "6ae46ed0d6acc871ae26078fa2303614c19cb18367e2092f5e1959f9ba7bb2a4",
       "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "0x19440 的 Thumb 符号长 116 字节。0x19450 检查空起点，0x19486 调 _M_create，0x19494 调 memcpy，0x194aa 抛出逻辑异常。0x194b0 是指向错误字符串的相对值",
+      "analysis_evidence": "0x19440 的 Thumb 符号长 116 字节。0x19450 检查空起点，0x19486 调 _M_create，0x19494 调 memcpy，0x194aa 抛出逻辑异常。0x194b0 是指向错误字符串的相对值",
+      "entry_bytes": "b1fa81f370b55b09002a08bf",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "7596dec5add5341057aec2d94ebd1baef85719cdcf33e3cd738966e0ecd6dc46",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x194b4",

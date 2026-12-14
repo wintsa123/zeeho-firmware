@@ -4,13 +4,13 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 18,924 · 未确认 6,283 · 截断正文 2 · 无正文 0 · 候选 1,500 · 原始警告 218 · 已解释 45 · 剩余疑点 173
+正文 18,924 · 未确认 6,277 · 截断正文 0 · 无正文 0 · 候选 1,500 · 原始警告 218 · 已解释 45 · 剩余疑点 173
 
-建议从 0x104b4c → 0x156394 → 0x17aab0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0xffc10 → 0xffc60 → 0x104b4c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
-[0xdd094–0xe08e4](#range-0) · [0xe08f4–0xe43dc](#range-1000) · [0xe43e8–0xe7e44](#range-2000) · [0xe7e50–0x102cec](#range-3000) · [0x102d58–0x15163c](#range-4000) · [0x151858–0x1840e4](#range-5000) · [0x1842cc–0x1affc8](#range-6000) · [0x1b000c–0x1cf9f8](#range-7000) · [0x1cfa4c–0x1e8f6c](#range-8000) · [0x1e8ff0–0x201964](#range-9000) · [0x2019cc–0x21ba50](#range-10000) · [0x21bac8–0x23588c](#range-11000) · [0x2358e8–0x24e9a8](#range-12000) · [0x24e9d8–0x273288](#range-13000) · [0x2733e0–0x297034](#range-14000) · [0x297088–0x2ae6e4](#range-15000) · [0x2ae74c–0x2d8844](#range-16000) · [0x2d88b8–0x3f6f52](#range-17000) · [0x3f6f5e–0x42d346](#range-18000)
+[0xdd094–0xe08e4](#range-0) · [0xe08f4–0xe43dc](#range-1000) · [0xe43e8–0xe7e44](#range-2000) · [0xe7e50–0x102d58](#range-3000) · [0x103154–0x151858](#range-4000) · [0x1518a4–0x1842cc](#range-5000) · [0x1843a0–0x1b000c](#range-6000) · [0x1b0090–0x1cfa4c](#range-7000) · [0x1cfabc–0x1e8ff0](#range-8000) · [0x1e9024–0x2019cc](#range-9000) · [0x201a00–0x21bac8](#range-10000) · [0x21bafc–0x2358e8](#range-11000) · [0x235974–0x24e9d8](#range-12000) · [0x24ea0c–0x2733e0](#range-13000) · [0x273564–0x297088](#range-14000) · [0x2970e4–0x2ae74c](#range-15000) · [0x2ae780–0x2d88b8](#range-16000) · [0x2d8960–0x3f6f52](#range-17000) · [0x3f6f5e–0x42d346](#range-18000)
 
 <a id="range-0"></a>
 
@@ -3611,8 +3611,7 @@
 | [0xea094](0xea094.c) | `sdp_uint16_r` | 通过过程链接表转发对 sdp\_uint16\_r 的调用。 | 已注释 | — |
 | [0xea0a0](0xea0a0.c) | `hidd_data_send_nolock` | 通过过程链接表转发对 hidd\_data\_send\_nolock 的调用。 | 已注释 | — |
 | [0xea0bc](0xea0bc.c) | `SdsRoleRegister` | 通过过程链接表转发对 SdsRoleRegister 的调用。 | 已注释 | — |
-| [0xea0c8](0xea0c8.c) | `entry` | 功能未能确认；在 .text 按 ARM 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | — |
-| [0xea0cc](0xea0cc.c) | `FUN_000ea0cc` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
+| [0xea0c8](0xea0c8.c) | `entry` | 从消息行末向前找最后一个冒号，返回冒号后首字符的地址，找不到时返回原指针。 | 已确认（静态）、重点复核 | — |
 | [0xea1e4](0xea1e4.c) | `FUN_000ea1e4` | 功能未能确认；可见对 rfc\_validate\_server\_connect\_req、rfc\_send\_dm\_frame 的调用。 | 待确认 | — |
 | [0xea258](0xea258.c) | `FUN_000ea258` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0xea27c](0xea27c.c) | `FUN_000ea27c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -3988,8 +3987,8 @@
 | [0xfeff0](0xfeff0.c) | `map_parse_reset` | 按字节填充内存（memset）。 | 已注释 | — |
 | [0xff024](0xff024.c) | `FUN_000ff024` | 功能未能确认；可见对 strstr、strtol 的调用。 | 待确认 | — |
 | [0xff5fc](0xff5fc.c) | `FUN_000ff5fc` | 功能未能确认；可见对 strstr、strtol 的调用。 | 待确认 | — |
-| [0xffc10](0xffc10.c) | `start_with` | 启动 with。 | 已注释 | — |
-| [0xffc60](0xffc60.c) | `handle_mce_line` | 处理 mce\_line。 | 已注释 | — |
+| [0xffc10](0xffc10.c) | `start_with` | 比较非空前缀，匹配时返回输入串越过该前缀的位置，前缀为空或不匹配时返回空指针。 | 已确认（静态）、重点复核 | — |
+| [0xffc60](0xffc60.c) | `handle_mce_line` | 解析蓝牙 MAP 消息行，按 FN、N、TEL、FOLDER 和 LENGTH 等前缀定位字段，再从最后一个冒号后取值。 | 已确认（静态）、重点复核 | — |
 | [0x10055c](0x10055c.c) | `validate_data` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | — |
 | [0x100618](0x100618.c) | `map_handle_msg_data` | 功能未能确认；可见对 handle\_mce\_line 的调用。 | 待确认 | — |
 | [0x1006f4](0x1006f4.c) | `map_handle_msg_list` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x9d5 处的操作。 | 待确认 | — |
@@ -4031,12 +4030,12 @@
 | [0x102b58](0x102b58.c) | `FUN_00102b58` | 功能未能确认；可见对 CsrPmemAlloc、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x102c78](0x102c78.c) | `hidd_register_status_callback` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x102cec](0x102cec.c) | `showHeader` | 显示 Header。 | 已注释 | — |
+| [0x102d58](0x102d58.c) | `getReport` | 功能未能确认；可见对 showHeader、\_\_android\_log\_print 的调用。 | 待确认 | — |
 
 <a id="range-4000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x102d58](0x102d58.c) | `getReport` | 功能未能确认；可见对 showHeader、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x103154](0x103154.c) | `sendBluetoothResponse` | 发送 BluetoothResponse。 | 已注释 | — |
 | [0x1032bc](0x1032bc.c) | `sendResponse` | 发送 Response。 | 已注释 | — |
 | [0x103644](0x103644.c) | `hiddControlIndHandler` | 功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。 | 待确认 | — |
@@ -5036,12 +5035,12 @@
 | [0x151540](0x151540.c) | `CsrBtPacPullVcardListReqSendEx` | 功能未能确认；可见对 CsrPmemAlloc、strlen 的调用。 | 待确认 | — |
 | [0x1515fc](0x1515fc.c) | `FUN_001515fc` | 功能未能确认；可见对 CsrBtPacDisconnectIndSend、CsrBtPacResetLocalAppHeaderPar 的调用。 | 待确认 | — |
 | [0x15163c](0x15163c.c) | `FUN_0015163c` | 功能未能确认；可见对 CsrBtPacAuthenticateIndSend 的调用。 | 待确认 | — |
+| [0x151858](0x151858.c) | `FUN_00151858` | 功能未能确认；可见将 0 写入 param\_1 偏移 4 处的操作。 | 待确认 | — |
 
 <a id="range-5000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x151858](0x151858.c) | `FUN_00151858` | 功能未能确认；可见将 0 写入 param\_1 偏移 4 处的操作。 | 待确认 | — |
 | [0x1518a4](0x1518a4.c) | `FUN_001518a4` | 功能未能确认；可见对 CsrBtPbApplicationHeaderLen、strlen 的调用。 | 待确认 | — |
 | [0x151c28](0x151c28.c) | `FUN_00151c28` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x151ecc](0x151ecc.c) | `CsrBtPacConnectReqHandler` | 功能未能确认；可见对 CsrBtUtilSdrCreateServiceHandleEntryFromUuid32、CsrBtUtilSdrCreateAndInsertAttribute 的调用。 | 待确认 | — |
@@ -6041,12 +6040,12 @@
 | [0x183fe8](0x183fe8.c) | `CsrBtScDmHciCreateConnectionCancelCompleteRemoteBonding` | 功能未能确认；可见对 CsrBtBdAddrEq、CsrBtScBondReqCancelHandlerAllowReset 的调用。 | 待确认 | — |
 | [0x184098](0x184098.c) | `CsrBtScBondReqIdlePostLisbonS` | 功能未能确认；可见对 CsrPmemAlloc、CsrBtCmPutMessageDownstream 的调用。 | 待确认 | — |
 | [0x1840e4](0x1840e4.c) | `CsrBtScCancelBondReqHandler` | 功能未能确认；可见对 CsrBtBdAddrEq、CsrPmemAlloc 的调用。 | 待确认 | — |
+| [0x1842cc](0x1842cc.c) | `CsrBtScDmSmLinkKeyRequestIndLocalBondingS` | 功能未能确认；可见对 \_\_android\_log\_print、CsrBtBdAddrEq 的调用。 | 待确认 | — |
 
 <a id="range-6000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x1842cc](0x1842cc.c) | `CsrBtScDmSmLinkKeyRequestIndLocalBondingS` | 功能未能确认；可见对 \_\_android\_log\_print、CsrBtBdAddrEq 的调用。 | 待确认 | — |
 | [0x1843a0](0x1843a0.c) | `CsrBtScSmIoCapabilityRequestIndLocalBondingS` | 功能未能确认；可见对 CsrBtCmScDmIoCapabilityRequestNegRes、CsrBtBdAddrEq 的调用。 | 待确认 | — |
 | [0x184468](0x184468.c) | `CsrBtScSmIoCapabilityResponseIndLocalBondingS` | 功能未能确认；可见对 CsrBtBdAddrEq、CsrBtScDmSaveMessage 的调用。 | 待确认 | — |
 | [0x1844ec](0x1844ec.c) | `CsrBtScDmSmUserConfirmationRequestIndLocalBondingS` | 功能未能确认；可见对 CsrBtCmScDmUserConfirmationRequestNegRes、CsrBtScDmSmUserConfirmationRequestIndBondingS 的调用。 | 待确认 | — |
@@ -7046,12 +7045,12 @@
 | [0x1aff48](0x1aff48.c) | `CsrBtCmBnepDisconnectRes_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x1aff8c](0x1aff8c.c) | `CsrBtCmBnepSwitchRoleReq_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x1affc8](0x1affc8.c) | `CsrBtCmBnepModeChangeReq_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
+| [0x1b000c](0x1b000c.c) | `CsrBtCmDmBnepModeSettingsReq_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 
 <a id="range-7000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x1b000c](0x1b000c.c) | `CsrBtCmDmBnepModeSettingsReq_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x1b0090](0x1b0090.c) | `CsrBtCmDmHciQosSetupReq_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x1b00e4](0x1b00e4.c) | `CsrBtCmReadEncryptionStatusReq_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
 | [0x1b0130](0x1b0130.c) | `CsrBtCmClearEventFilterReq_struct` | 功能未能确认；可见分配内存的操作。 | 待确认 | — |
@@ -8051,12 +8050,12 @@
 | [0x1cf978](0x1cf978.c) | `CsrBtAvRegisterStreamHandleCfmDes` | 从输入缓冲区逐字段反序列化 CsrBtAvRegisterStreamHandleCfm 消息。 | 已注释 | — |
 | [0x1cf9c4](0x1cf9c4.c) | `CsrBtAvGetConfigurationIndSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1cf9f8](0x1cf9f8.c) | `CsrBtAvGetConfigurationIndSer` | 按字段序列化 CsrBtAvGetConfigurationInd 消息。 | 已注释 | — |
+| [0x1cfa4c](0x1cfa4c.c) | `CsrBtAvGetConfigurationIndDes` | 从输入缓冲区逐字段反序列化 CsrBtAvGetConfigurationInd 消息。 | 已注释 | — |
 
 <a id="range-8000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x1cfa4c](0x1cfa4c.c) | `CsrBtAvGetConfigurationIndDes` | 从输入缓冲区逐字段反序列化 CsrBtAvGetConfigurationInd 消息。 | 已注释 | — |
 | [0x1cfabc](0x1cfabc.c) | `CsrBtAvStartResSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1cfaec](0x1cfaec.c) | `CsrBtAvStartResSer` | 按字段序列化 CsrBtAvStartRes 消息。 | 已注释 | — |
 | [0x1cfb70](0x1cfb70.c) | `CsrBtAvStartResDes` | 从输入缓冲区逐字段反序列化 CsrBtAvStartRes 消息。 | 已注释 | — |
@@ -9056,12 +9055,12 @@
 | [0x1e8ec8](0x1e8ec8.c) | `CsrBtCmSetEventFilterCodReqSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1e8efc](0x1e8efc.c) | `CsrBtCmSetEventFilterCodReqSer` | 按字段序列化 CsrBtCmSetEventFilterCodReq 消息。 | 已注释 | — |
 | [0x1e8f6c](0x1e8f6c.c) | `CsrBtCmSetEventFilterCodReqDes` | 从输入缓冲区逐字段反序列化 CsrBtCmSetEventFilterCodReq 消息。 | 已注释 | — |
+| [0x1e8ff0](0x1e8ff0.c) | `CsrBtCmSmRepairResSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 
 <a id="range-9000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x1e8ff0](0x1e8ff0.c) | `CsrBtCmSmRepairResSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1e9024](0x1e9024.c) | `CsrBtCmSmRepairResSer` | 按字段序列化 CsrBtCmSmRepairRes 消息。 | 已注释 | — |
 | [0x1e90a0](0x1e90a0.c) | `CsrBtCmSmRepairResDes` | 从输入缓冲区逐字段反序列化 CsrBtCmSmRepairRes 消息。 | 已注释 | — |
 | [0x1e9134](0x1e9134.c) | `CsrBtCmSmRepairIndSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -10061,12 +10060,12 @@
 | [0x2018e8](0x2018e8.c) | `DM_HCI_ULP_RAND_REQ_TSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x20191c](0x20191c.c) | `DM_HCI_ULP_RAND_REQ_TSer` | 按字段序列化 DM\_HCI\_ULP\_RAND\_REQ\_T 消息。 | 已注释 | — |
 | [0x201964](0x201964.c) | `DM_HCI_ULP_RAND_REQ_TDes` | 从输入缓冲区逐字段反序列化 DM\_HCI\_ULP\_RAND\_REQ\_T 消息。 | 已注释 | — |
+| [0x2019cc](0x2019cc.c) | `DM_HCI_READ_AFH_CHANNEL_MAP_REQ_TSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 
 <a id="range-10000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x2019cc](0x2019cc.c) | `DM_HCI_READ_AFH_CHANNEL_MAP_REQ_TSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x201a00](0x201a00.c) | `DM_HCI_READ_AFH_CHANNEL_MAP_REQ_TSer` | 按字段序列化 DM\_HCI\_READ\_AFH\_CHANNEL\_MAP\_REQ\_T 消息。 | 已注释 | — |
 | [0x201a70](0x201a70.c) | `DM_HCI_READ_AFH_CHANNEL_MAP_REQ_TDes` | 从输入缓冲区逐字段反序列化 DM\_HCI\_READ\_AFH\_CHANNEL\_MAP\_REQ\_T 消息。 | 已注释 | — |
 | [0x201af4](0x201af4.c) | `DM_HCI_WRITE_SCAN_ENABLE_CFM_TSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -11066,12 +11065,12 @@
 | [0x21b9d4](0x21b9d4.c) | `CsrBtHfGetAllStatusIndicatorsReqSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x21ba08](0x21ba08.c) | `CsrBtHfGetAllStatusIndicatorsReqSer` | 按字段序列化 CsrBtHfGetAllStatusIndicatorsReq 消息。 | 已注释 | — |
 | [0x21ba50](0x21ba50.c) | `CsrBtHfGetAllStatusIndicatorsReqDes` | 从输入缓冲区逐字段反序列化 CsrBtHfGetAllStatusIndicatorsReq 消息。 | 已注释 | — |
+| [0x21bac8](0x21bac8.c) | `CsrBtHfSetCallWaitingNotificationCfmSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 
 <a id="range-11000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x21bac8](0x21bac8.c) | `CsrBtHfSetCallWaitingNotificationCfmSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x21bafc](0x21bafc.c) | `CsrBtHfSetCallWaitingNotificationCfmSer` | 按字段序列化 CsrBtHfSetCallWaitingNotificationCfm 消息。 | 已注释 | — |
 | [0x21bb50](0x21bb50.c) | `CsrBtHfSetCallWaitingNotificationCfmDes` | 从输入缓冲区逐字段反序列化 CsrBtHfSetCallWaitingNotificationCfm 消息。 | 已注释 | — |
 | [0x21bbe4](0x21bbe4.c) | `CsrBtHfGenerateDtmfReqSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -12071,12 +12070,12 @@
 | [0x2357f0](0x2357f0.c) | `CsrBtMapcRemoveNotiCfmDes` | 从输入缓冲区逐字段反序列化 CsrBtMapcRemoveNotiCfm 消息。 | 已注释 | — |
 | [0x235858](0x235858.c) | `CsrBtMapcSecurityInCfmSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x23588c](0x23588c.c) | `CsrBtMapcSecurityInCfmSer` | 按字段序列化 CsrBtMapcSecurityInCfm 消息。 | 已注释 | — |
+| [0x2358e8](0x2358e8.c) | `CsrBtMapcSecurityInCfmDes` | 从输入缓冲区逐字段反序列化 CsrBtMapcSecurityInCfm 消息。 | 已注释 | — |
 
 <a id="range-12000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x2358e8](0x2358e8.c) | `CsrBtMapcSecurityInCfmDes` | 从输入缓冲区逐字段反序列化 CsrBtMapcSecurityInCfm 消息。 | 已注释 | — |
 | [0x235974](0x235974.c) | `CsrBtMapcGetMasInstanceInformationCfmSizeof` | 功能未能确认；可见对 CsrUtf8StringSerLen 的调用。 | 待确认 | — |
 | [0x2359ac](0x2359ac.c) | `CsrBtMapcGetMasInstanceInformationCfmSer` | 按字段序列化 CsrBtMapcGetMasInstanceInformationCfm 消息。 | 已注释 | — |
 | [0x235a50](0x235a50.c) | `CsrBtMapcGetMasInstanceInformationCfmDes` | 从输入缓冲区逐字段反序列化 CsrBtMapcGetMasInstanceInformationCfm 消息。 | 已注释 | — |
@@ -13076,12 +13075,12 @@
 | [0x24e8d8](0x24e8d8.c) | `CsrBtSdCloseSearchIndSer` | 按字段序列化 CsrBtSdCloseSearchInd 消息。 | 已注释 | — |
 | [0x24e92c](0x24e92c.c) | `CsrBtSdCloseSearchIndDes` | 从输入缓冲区逐字段反序列化 CsrBtSdCloseSearchInd 消息。 | 已注释 | — |
 | [0x24e9a8](0x24e9a8.c) | `CsrBtSdsPfree` | 释放内存（CsrPmemFree）。 | 已注释 | — |
+| [0x24e9d8](0x24e9d8.c) | `SDS_UNREGISTER_CFM_TSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 
 <a id="range-13000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x24e9d8](0x24e9d8.c) | `SDS_UNREGISTER_CFM_TSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x24ea0c](0x24ea0c.c) | `SDS_UNREGISTER_CFM_TSer` | 按字段序列化 SDS\_UNREGISTER\_CFM\_T 消息。 | 已注释 | — |
 | [0x24ea74](0x24ea74.c) | `SDS_UNREGISTER_CFM_TDes` | 从输入缓冲区逐字段反序列化 SDS\_UNREGISTER\_CFM\_T 消息。 | 已注释 | — |
 | [0x24eaec](0x24eaec.c) | `SDS_REGISTER_CFM_TSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -14081,12 +14080,12 @@
 | [0x2730b0](0x2730b0.c) | `CID_ConfigComplete` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2730f4](0x2730f4.c) | `CID_FsmConfigRsp` | 功能未能确认；可见对 L2CA\_FreeConfigPtrs、SIG\_SignalCreateConfigSignal 的调用。 | 待确认 | — |
 | [0x273288](0x273288.c) | `CID_FsmConfigInd` | 功能未能确认；可见对 CID\_ConfigTimerStart、FLOW\_FixConfig 的调用。 | 待确认 | — |
+| [0x2733e0](0x2733e0.c) | `CID_FsmConfigCfm` | 功能未能确认；可见对 L2CA\_ConfigCfm、CID\_ConfigComplete 的调用。 | 待确认 | — |
 
 <a id="range-14000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x2733e0](0x2733e0.c) | `CID_FsmConfigCfm` | 功能未能确认；可见对 L2CA\_ConfigCfm、CID\_ConfigComplete 的调用。 | 待确认 | — |
 | [0x273564](0x273564.c) | `CID_FsmConfigOk` | 功能未能确认；可见对 timer\_cancel、FLOW\_Choke 的调用。 | 待确认 | — |
 | [0x2735c0](0x2735c0.c) | `CID_FsmDisconnectReqInternal` | 功能未能确认；可见对 CID\_DisconnectCleanup、SIG\_SignalCreateDisconnectReq 的调用。 | 待确认 | — |
 | [0x273610](0x273610.c) | `CID_FsmDisconnectIndInternal` | 功能未能确认；可见对 SIG\_SignalCreateDisconnectRsp、SIGH\_DuplicateSetResponse 的调用。 | 待确认 | — |
@@ -15086,12 +15085,12 @@
 | [0x296fd8](0x296fd8.c) | `CsrBccmdWritePsValueReqSend` | 功能未能确认；可见对 CsrBccmdPsKeyCommandBuild、CsrBccmdReq\_struct 的调用。 | 待确认 | — |
 | [0x297020](0x297020.c) | `CsrBccmdFlushReq_struct` | 调用 CsrPmemAlloc 分配内存。 | 已注释 | — |
 | [0x297034](0x297034.c) | `CsrTmBlueCoreBuildBccmdSetMsg` | 功能未能确认；可见对 CsrPmemAlloc、CsrBccmdBccmdCommandBuild 的调用。 | 待确认 | — |
+| [0x297088](0x297088.c) | `CsrTmBlueCoreBuildBccmdPsSetMsg` | 功能未能确认；可见对 CsrPmemAlloc、CsrBccmdPsKeyCommandBuild 的调用。 | 待确认 | — |
 
 <a id="range-15000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x297088](0x297088.c) | `CsrTmBlueCoreBuildBccmdPsSetMsg` | 功能未能确认；可见对 CsrPmemAlloc、CsrBccmdPsKeyCommandBuild 的调用。 | 待确认 | — |
 | [0x2970e4](0x2970e4.c) | `CsrBccmdFreeDownstreamMessageContents` | 功能未能确认；可见释放内存的操作。 | 待确认 | — |
 | [0x297104](0x297104.c) | `CsrBccmdFreeUpstreamMessageContents` | 功能未能确认；可见释放内存的操作。 | 待确认 | — |
 | [0x297128](0x297128.c) | `CsrTmBluecoreResetInd_struct` | 调用 CsrPmemAlloc 分配内存。 | 已注释 | — |
@@ -16091,12 +16090,12 @@
 | [0x2ae668](0x2ae668.c) | `CsrIpSocketTcpListenReqSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2ae69c](0x2ae69c.c) | `CsrIpSocketTcpListenReqSer` | 按字段序列化 CsrIpSocketTcpListenReq 消息。 | 已注释 | — |
 | [0x2ae6e4](0x2ae6e4.c) | `CsrIpSocketTcpListenReqDes` | 从输入缓冲区逐字段反序列化 CsrIpSocketTcpListenReq 消息。 | 已注释 | — |
+| [0x2ae74c](0x2ae74c.c) | `CsrIpSocketTcpConnectCfmSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 
 <a id="range-16000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x2ae74c](0x2ae74c.c) | `CsrIpSocketTcpConnectCfmSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2ae780](0x2ae780.c) | `CsrIpSocketTcpConnectCfmSer` | 按字段序列化 CsrIpSocketTcpConnectCfm 消息。 | 已注释 | — |
 | [0x2ae7d4](0x2ae7d4.c) | `CsrIpSocketTcpConnectCfmDes` | 从输入缓冲区逐字段反序列化 CsrIpSocketTcpConnectCfm 消息。 | 已注释 | — |
 | [0x2ae850](0x2ae850.c) | `CsrIpSocketTcpDataResSizeof` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -17096,12 +17095,12 @@
 | [0x2d875c](0x2d875c.c) | `CsrBtGattConnFsmPeripheralCancelledQueued` | 功能未能确认；可见对 \_\_android\_log\_print、CsrBtGattDisconnectReq\_struct 的调用。 | 待确认 | — |
 | [0x2d87d0](0x2d87d0.c) | `CsrBtGattConnFsmPeripheralConnectOk` | 功能未能确认；可见对 \_\_android\_log\_print、CsrBtGattConnFsmConnectOk 的调用。 | 待确认 | — |
 | [0x2d8844](0x2d8844.c) | `CsrBtGattConnFsmPeripheralParamFailed` | 功能未能确认；可见对 \_\_android\_log\_print、CsrCmnListElementRemove 的调用。 | 待确认 | — |
+| [0x2d88b8](0x2d88b8.c) | `CsrBtGattConnFsmPeripheralConnectFail` | 功能未能确认；可见对 \_\_android\_log\_print、CsrBtGattConnFsmConnectFail 的调用。 | 待确认 | — |
 
 <a id="range-17000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x2d88b8](0x2d88b8.c) | `CsrBtGattConnFsmPeripheralConnectFail` | 功能未能确认；可见对 \_\_android\_log\_print、CsrBtGattConnFsmConnectFail 的调用。 | 待确认 | — |
 | [0x2d8960](0x2d8960.c) | `CsrBtGattConnFsmPeripheralTimeoutQueued` | 功能未能确认；可见对 \_\_android\_log\_print、CsrBtGattConnFsmTimeoutQueued 的调用。 | 待确认 | — |
 | [0x2d89d4](0x2d89d4.c) | `CsrBtGattConnFsmPeripheralReq` | 功能未能确认；可见对 CsrCmnListSearch、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x2d91e0](0x2d91e0.c) | `CsrBtGattConnFsmPrivatePeripheralReq` | 功能未能确认；可见对 \_\_android\_log\_print、CsrCmnListIterate 的调用。 | 待确认 | — |
@@ -17182,6 +17181,7 @@
 | [0x2dc7f0](0x2dc7f0.c) | `FUN_002dc7f0` | 功能未能确认；可见对 CsrBtGattReadByUuidCfmSend、CsrCmnListElementRemove 的调用。 | 待确认 | — |
 | [0x2dc864](0x2dc864.c) | `FUN_002dc864` | 功能未能确认；可见对 CsrBtGattReadRemoteLeNameCfmSend、CsrBtGattReadByUuidCfmSend 的调用。 | 待确认 | — |
 | [0x2dcd48](0x2dcd48.c) | `FUN_002dcd48` | 功能未能确认；可见对 \_\_android\_log\_print、CsrCmnListSearch 的调用。 | 待确认 | — |
+| [0x2dce4c](0x2dce4c.c) | `FUN_002dce4c` | 统计已置扫描标志且标识不等于当前实例首字的 GATT 应用记录，累加遍历上下文的半字计数。 | 已确认（静态）、重点复核 | — |
 | [0x2dce8c](0x2dce8c.c) | `FUN_002dce8c` | 功能未能确认；可见调用方 CsrBtGattDbAllocReqExHandler。 | 待确认 | — |
 | [0x2dcf40](0x2dcf40.c) | `FUN_002dcf40` | 功能未能确认；可见对 CsrCmnListSearch、\_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x2dd234](0x2dd234.c) | `CsrBtGattSdsRestoreHandler` | 功能未能确认；可见对 CsrCmnListSearch、CsrBtCmSetEventMaskReqSend 的调用。 | 待确认 | — |
@@ -17197,12 +17197,12 @@
 | [0x2dd940](0x2dd940.c) | `CsrBtGattBredrConnectReqHandler` | 为 GATT 的 BR/EDR 连接请求添加列表项并查找应用记录，异常分支上报状态事件。 | 已注释、重点复核 | — |
 | [0x2dd9e8](0x2dd9e8.c) | `CsrBtGattBredrAcceptReqHandler` | 功能未能确认；可见对 CsrCmnListElementAddLast、CsrCmnListSearch 的调用。 | 待确认 | — |
 | [0x2dda90](0x2dda90.c) | `CsrBtGattStartScanCentralProcedure` | 功能未能确认；可见对 CsrPmemAlloc、CsrCmnListIterate 的调用。 | 待确认 | — |
-| [0x2ddc44](0x2ddc44.c) | `CsrBtGattStartScanProcedure` | 功能未能确认；可见对 CsrStateEventExceptionWithInfo、CsrBtGattStartScanCentralProcedure 的调用。 | 待确认 | — |
-| [0x2dde64](0x2dde64.c) | `FUN_002dde64` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | — |
+| [0x2ddc44](0x2ddc44.c) | `CsrBtGattStartScanProcedure` | 读取当前 GATT 记录的扫描参数，转交两个时间字段和原请求，未配置时报告异常。 | 已确认（静态）、重点复核 | — |
+| [0x2ddca8](0x2ddca8.c) | `FUN_002ddca8` | 恢复 GATT 扫描参数请求，核对两个时间字段并更新应用缓存，按参与数量和整数比决定是否重新启动扫描。 | 已确认（静态）、重点复核 | — |
 | [0x2dde84](0x2dde84.c) | `CsrBtGattStopScanProcedure` | 功能未能确认；可见对 CsrCmnListSearch、CsrStateEventExceptionWithInfo 的调用。 | 待确认 | — |
 | [0x2de004](0x2de004.c) | `FUN_002de004` | 功能未能确认；可见对 CsrCmnListSearch、CsrStateEventExceptionWithInfo 的调用。 | 待确认 | — |
-| [0x2de1fc](0x2de1fc.c) | `CsrBtGattScanReqHandler` | 功能未能确认；可见对 CsrBtGattNewReqHandler 的调用。 | 待确认 | — |
-| [0x2de244](0x2de244.c) | `CsrBtGattParamScanReqHandler` | 功能未能确认；可见对 CsrBtGattNewReqHandler 的调用。 | 待确认 | — |
+| [0x2de1fc](0x2de1fc.c) | `CsrBtGattScanReqHandler` | 将普通 GATT 扫描请求及 0x2de004 回调交给队列，随后清除对象 +0xc。 | 已确认（静态）、重点复核 | — |
+| [0x2de244](0x2de244.c) | `CsrBtGattParamScanReqHandler` | 把扫描参数请求连同 0x2ddca8 回调加入 GATT 请求队列，随后清空当前消息指针。 | 已确认（静态）、重点复核 | — |
 | [0x2de28c](0x2de28c.c) | `print_advparam` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
 | [0x2de4cc](0x2de4cc.c) | `CsrBtGattModifyAdvertiseProcedure` | 功能未能确认；可见对 \_\_android\_log\_print、CsrStateEventExceptionWithInfo 的调用。 | 待确认 | — |
 | [0x2debe8](0x2debe8.c) | `CsrBtGattStopAdvertiseProcedure` | 功能未能确认；可见对 \_\_android\_log\_print、CsrBtGattModifyAdvertiseProcedure 的调用。 | 待确认 | — |

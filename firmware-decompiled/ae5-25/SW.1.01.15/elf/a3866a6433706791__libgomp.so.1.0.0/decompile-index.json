@@ -9,8 +9,8 @@
     "external": 67,
     "entries": 707,
     "functions": 640,
-    "unconfirmed": 431,
-    "truncated": 1
+    "unconfirmed": 428,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "7f207e586629205d081962bb2e05cc0c600136185445925a07c3a76684275b97",
@@ -962,14 +962,24 @@
       "address": "0x17d70",
       "name": "entry",
       "block": ".text",
-      "mode": "ARM",
+      "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x17d70.c",
-      "sha256": "225defd62e09501e1bb8ec05061e9f1542e80277a30b7d4031e0e7e9e7b3480f",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "e489db38f333380117bdc0931fb4e37c2bf7a9daa8f99c321cca899344380b45",
       "status": "written",
-      "reason": "在 .text 按 ARM 复核，保留停止前的可见路径"
+      "reason": "0x24b94 等五处 Thumb BL 指向此处。0x17d98 与 0x17de4 调亲和性格式化，0x17da6 比较 512，重定位 0x421c0 指向 stderr。0x17e04 经 0x178f4 尾跳 free",
+      "analysis_evidence": "0x24b94 等五处 Thumb BL 指向此处。0x17d98 与 0x17de4 调亲和性格式化，0x17da6 比较 512，重定位 0x421c0 指向 stderr。0x17e04 经 0x178f4 尾跳 free",
+      "entry_bytes": "2de9f04fadf5037ddff88c90",
+      "original_mode": "ARM",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "225defd62e09501e1bb8ec05061e9f1542e80277a30b7d4031e0e7e9e7b3480f",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 ARM 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x17e14",
@@ -1108,9 +1118,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19d80.c",
-      "sha256": "91c09e340174971584c2ecd282178a8df86a9cc342aa93aa56717b99f786b9dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73b47e08dcbd867cbafc09a7f0ee088001426076d41f5e5fa360ffd798e81aa4",
+      "status": "written",
+      "analysis_evidence": "malloc 返回的 r0 非零时返回，0x17dd0 调用后保存到 r5，用作第二次格式化缓冲",
+      "entry_bytes": "10b50446fdf776ee00b110bd",
+      "original_warnings": [
+        "/* WARNING: Subroutine does not return */"
+      ],
+      "prior_sha256": "91c09e340174971584c2ecd282178a8df86a9cc342aa93aa56717b99f786b9dd",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "malloc 返回的 r0 非零时返回，0x17dd0 调用后保存到 r5，用作第二次格式化缓冲",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x19d9c",
@@ -5590,9 +5609,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2e7c8.c",
-      "sha256": "2798d96be3a865e34b7f45f7560c8816c62346bfe15ab45408a29c18977d1728",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f8598831fa0cd62161f5a109321859dfe9462445b8e29938c6bdac401c78e25",
+      "status": "written",
+      "analysis_evidence": "逐个检索 %，按字段分派，错误日志含 affinity format。0x17d98 用返回长度判断是否重分配",
+      "reviewed": true
     },
     {
       "address": "0x2eb88",

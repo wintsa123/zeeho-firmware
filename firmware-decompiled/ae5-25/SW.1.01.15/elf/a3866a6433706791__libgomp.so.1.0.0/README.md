@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 640 · 未确认 431 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
+正文 640 · 未确认 428 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
 
 原件路径 `filesystems/rootfs/lib/libgomp.so.1.0.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · omp\_get\_max\_active\_levels、omp\_get\_cancellation、omp\_get\_max\_task\_priority。以下功能依据静态注释推断。
+共享库 · omp\_get\_max\_active\_levels。以下功能依据静态注释推断。
 
+- [0x19d80](functions/0x19d80.c) 按请求长度分配内存，失败时报告所需字节数并终止，成功返回分配地址。
+- [0x2e7c8](functions/0x2e7c8.c) 解析线程亲和性格式串，依次拼接文字、转义百分号及线程字段，返回所需总长度。
 - [0x1a1c8](functions/0x1a1c8.c) 返回全局数据 DAT\_000421ec。
-- [0x1a1d4](functions/0x1a1d4.c) 返回全局数据 DAT\_000423bc。
-- [0x1a1e0](functions/0x1a1e0.c) 返回全局数据 DAT\_000423c0。
 
 ## 调用线索
 
-[0x17824](functions/0x17824.c) → [0x19cb8](functions/0x19cb8.c) · [0x17e28](functions/0x17e28.c) → [0x19fb0](functions/0x19fb0.c) · [0x17eb4](functions/0x17eb4.c) → [0x19fb0](functions/0x19fb0.c) · [0x17f50](functions/0x17f50.c) → [0x27210](functions/0x27210.c) · [0x17f50](functions/0x17f50.c) → [0x26e7c](functions/0x26e7c.c)
+[0x19d80](functions/0x19d80.c) → [0x19fd8](functions/0x19fd8.c) · [0x2e7c8](functions/0x2e7c8.c) → [0x2e650](functions/0x2e650.c) · [0x2e7c8](functions/0x2e7c8.c) → [0x19fd8](functions/0x19fd8.c) · [0x2e7c8](functions/0x2e7c8.c) → [0x2774c](functions/0x2774c.c) · [0x2e7c8](functions/0x2e7c8.c) → [0x2e520](functions/0x2e520.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见对 func_0x000841f0、func_0x000890f4 的调用。
+// 功能：进入基带测试模式，保存运行态指针与模式字段，按参数选择测试分支并更新相应硬件控制位。
 // 名称：FUN_0010afe4
 // 地址：0x10afe4
 // 组件：fw_patch_u03.bin
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按原始 Thumb 指令及补丁表复核
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -15,7 +15,7 @@ void FUN_0010afe4(uint param_1)
   func_0x000841f0("test_mode_enter:%x\n",param_1);
   iVar1 = func_0x000890f4();
   if (iVar1 == 1) {
-    FUN_0010af90();
+    FUN_0010af90(1);
     DAT_0010e7ae = DAT_001620d0;
     DAT_0010e5c0 = _DAT_40620754;
     DAT_0010e5d0 = (*_DAT_000001cc)(0x50010058);

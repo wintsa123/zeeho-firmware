@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattNewReqHandler 的调用。
+// 功能：将普通 GATT 扫描请求及 0x2de004 回调交给队列，随后清除对象 +0xc。
 // 名称：CsrBtGattScanReqHandler
 // 地址：0x2de1fc
 // 组件：libGbtsTask.so

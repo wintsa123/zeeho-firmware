@@ -5,12 +5,13 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 3160,
+    "written": 3159,
     "external": 823,
     "entries": 3983,
-    "functions": 3160,
-    "unconfirmed": 438,
-    "truncated": 1
+    "functions": 3159,
+    "unconfirmed": 437,
+    "truncated": 0,
+    "misidentified": 1
   },
   "external_index": "external-symbols.json",
   "external_sha256": "f78e199fc9ef98b0ecd1d61fe3e075adb4444ac49540fa198333081115e7ebf3",
@@ -31916,16 +31917,22 @@
       "block": ".ARM.extab",
       "mode": "Thumb",
       "old_status": "truncated",
-      "relative_path": "functions/0x16ddca.c",
-      "sha256": "2d9581fffc4dfd19c99196eb83b04ba3386c2dd24a7f38050a6497927de71990",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
+      "status": "misidentified",
       "control_flow_warning": true,
-      "flow_review": "入口落在非执行节 .ARM.extab，可能是元数据",
-      "reason": "入口落在非执行节 .ARM.extab，可能是元数据",
-      "flow_status": "unresolved",
-      "flow_evidence": ".ARM.extab Thumb，入口 push {r0, lr}。比较末端指令与相邻入口"
+      "reason": "0x1752c0 的 .ARM.exidx 记录经 PREL31 指向 0x7f1a8，第二字 0x7fff8afc 指向 .ARM.extab 的 0x16ddc0。此处位于异常展开记录 +0xa，所在节无执行标志",
+      "flow_status": "misidentified",
+      "flow_evidence": "0x1752c0 的 .ARM.exidx 记录经 PREL31 指向 0x7f1a8，第二字 0x7fff8afc 指向 .ARM.extab 的 0x16ddc0。此处位于异常展开记录 +0xa，所在节无执行标志",
+      "analysis_evidence": "0x1752c0 的 .ARM.exidx 记录经 PREL31 指向 0x7f1a8，第二字 0x7fff8afc 指向 .ARM.extab 的 0x16ddc0。此处位于异常展开记录 +0xa，所在节无执行标志",
+      "entry_bytes": "01b5011c18000038",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "2d9581fffc4dfd19c99196eb83b04ba3386c2dd24a7f38050a6497927de71990",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "入口落在非执行节 .ARM.extab，可能是元数据",
+      "original_flow_review": "入口落在非执行节 .ARM.extab，可能是元数据",
+      "original_flow_evidence": ".ARM.extab Thumb，入口 push {r0, lr}。比较末端指令与相邻入口"
     }
   ]
 }

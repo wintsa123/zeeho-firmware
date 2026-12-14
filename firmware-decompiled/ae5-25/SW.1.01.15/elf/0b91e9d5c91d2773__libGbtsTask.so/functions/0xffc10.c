@@ -1,22 +1,20 @@
-// 功能：启动 with。
+// 功能：比较非空前缀，匹配时返回输入串越过该前缀的位置，前缀为空或不匹配时返回空指针。
 // 名称：start_with
 // 地址：0xffc10
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按原始指令和静态引用复核
 
-/* WARNING: Removing unreachable block (ram,0x000ffc54) */
-
-void start_with(char *param_1,char *param_2)
-
+char *start_with(char *text, const char *prefix)
 {
-  if ((*param_2 != '\0') && (*param_1 == *param_2)) {
-    do {
-      param_1 = param_1 + 1;
-      param_2 = param_2 + 1;
-      if (*param_1 != *param_2) {
-        return;
-      }
-    } while (*param_1 != '\0');
+  uint guard = __stack_chk_guard;
+  char *result = NULL;
+  if (*prefix) {
+    while (*prefix && *text == *prefix) {
+      ++text;
+      ++prefix;
+    }
+    if (!*prefix) result = text;
   }
-  return;
+  if (guard != __stack_chk_guard) __stack_chk_fail();
+  return result;
 }

@@ -1,10 +1,9 @@
-// 功能：功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。
+// 功能：取蓝牙通话记录、类型和上传状态，组装每项 252 字节的数组后调用 SDK 虚表 +0x180，缺少字段时返回 -2。
 // 名称：handleUploadBTCallData
 // 地址：0x5053c
 // 组件：libECSDKFramework.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按原始指令和静态引用复核
 
-/* WARNING: Control flow encountered bad instruction data */
 /* ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadBTCallData(std::shared_ptr<AEvent> const&) */
 
 undefined4 __thiscall
@@ -28,9 +27,6 @@ ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadBTCallData
   void *__dest;
   undefined4 uVar13;
   uint uVar14;
-  undefined4 in_cr0;
-  undefined4 in_cr2;
-  undefined4 in_cr14;
   int *local_4c;
   int local_48;
   int local_44;
@@ -43,7 +39,7 @@ ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadBTCallData
   local_48 = 0;
   local_44 = 0;
   local_40[0] = auStack_38;
-  FUN_0004bf5c((string *)local_40,&DAT_0007f498,&DAT_0007f49c);
+  FUN_0004bf5c((string *)local_40,"data","data" + 4);
   iVar1 = AEvent::findVariant(pAVar7,(string *)local_40,(ECVariant *)&local_4c);
   if (local_40[0] != auStack_38) {
     operator_delete(local_40[0]);
@@ -67,7 +63,7 @@ ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadBTCallData
                       ::typeinfo);
   piVar4 = local_4c;
   if ((iVar1 == 0) || (local_4c == (int *)0xfffffffc)) {
-    entry();
+    entry();  // 0x3e080 抛出类型异常，此处不返回。
 LAB_0005082e:
                     /* WARNING: Subroutine does not return */
     std::__throw_bad_alloc();
@@ -104,7 +100,7 @@ LAB_0005082e:
   }
   pAVar7 = *(AEvent **)param_1;
   local_40[0] = auStack_38;
-  FUN_0004bf5c((string *)local_40,&DAT_000802c4,&DAT_000802c8);
+  FUN_0004bf5c((string *)local_40,"type","type" + 4);
   iVar1 = AEvent::findInt32(pAVar7,(string *)local_40,&local_48);
   if (local_40[0] != auStack_38) {
     operator_delete(local_40[0]);
@@ -117,7 +113,7 @@ LAB_000506be:
   else {
     pAVar7 = *(AEvent **)param_1;
     local_40[0] = auStack_38;
-    FUN_0004bf5c((string *)local_40,"uploadState","");
+    FUN_0004bf5c((string *)local_40,"uploadState","uploadState" + 11);
     iVar1 = AEvent::findInt32(pAVar7,(string *)local_40,&local_44);
     if (local_40[0] != auStack_38) {
       operator_delete(local_40[0]);
@@ -133,12 +129,11 @@ LAB_000506be:
     }
     else {
       if (0x820820 < uVar11) {
-        __cxa_throw_bad_array_new_length();
-        coprocessor_function2(0,1,0,in_cr0,in_cr14,in_cr2);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-        halt_baddata();
+        __cxa_throw_bad_array_new_length();  // 此路径不返回。
+
       }
-      uVar14 = iVar1 * -0x27627614;
+      // 把每个 0x68 字节的源记录展开成 0xfc 字节的 SDK 记录。
+      uVar14 = uVar11 * 0xfc;
       pvVar3 = operator_new__(uVar14);
       puVar10 = puVar2;
       __dest = pvVar3;
@@ -174,6 +169,7 @@ LAB_000506be:
       }
     }
     piVar4 = (int *)CarbitECSDK::ECSDK::getInstance();
+    // 计数通过栈传入，UXTB 只保留低八位。
     uVar13 = (**(code **)(*piVar4 + 0x180))(piVar4,local_48,local_44,pvVar3,uVar11 & 0xff);
     if (pvVar3 != (void *)0x0) {
       operator_delete__(pvVar3);

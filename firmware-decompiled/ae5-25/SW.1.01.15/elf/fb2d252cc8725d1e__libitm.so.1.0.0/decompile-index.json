@@ -9,8 +9,8 @@
     "external": 48,
     "entries": 349,
     "functions": 301,
-    "unconfirmed": 245,
-    "truncated": 1
+    "unconfirmed": 241,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "7a7e64f7405c74b547e7f3af45c09d59c42ecebb1d91cb272d7131fab95f05f0",
@@ -2122,9 +2122,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15a88.c",
-      "sha256": "a80659aa606cd62f22cce4f37e002c8fcd0787b4769ba19c6b540fade0c5fc12",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b84ba6b04686413b89e83a38aa324c3a9b157b76a7b45eb3bf18b1c11396553a",
+      "status": "written",
+      "analysis_evidence": "0x15ae4 将事务地址置入 r1，0x15ae6 调用 0x17070 后转到已保存的返回地址",
+      "prior_sha256": "a80659aa606cd62f22cce4f37e002c8fcd0787b4769ba19c6b540fade0c5fc12",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x15ae4 将事务地址置入 r1，0x15ae6 调用 0x17070 后转到已保存的返回地址",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x15b04",
@@ -2132,9 +2137,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15b04.c",
-      "sha256": "5cdc81c0c57d031c9b8af74fd17df932ace06c85ae9764f576fde0e4bd0306e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be3ed4e5d8759e119d21eacbf4e7a0ee00d5424852c4307a928824b18743a76e",
+      "status": "written",
+      "analysis_evidence": "0x15b8e 和 0x15bde 前均令 r0 为 0x18，r1 为帧地址。0x17070 先覆盖 r2，未使用第三实参",
+      "entry_bytes": "2de9f04120f01005012da6b0",
+      "original_warnings": [
+        "/* WARNING: Subroutine does not return */"
+      ],
+      "prior_sha256": "5cdc81c0c57d031c9b8af74fd17df932ace06c85ae9764f576fde0e4bd0306e2",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x15b8e 和 0x15bde 前均令 r0 为 0x18，r1 为帧地址。0x17070 先覆盖 r2，未使用第三实参",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x15c10",
@@ -2690,26 +2704,49 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17028.c",
-      "sha256": "8b03c2ce7a26b5eacf3a50157114d871e833325bc031728781b6b7bae4285303",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9bcefc7cf0e6f081d93d910ec59d224a14391211f8a6b2e427491dc48243a310",
+      "status": "written",
+      "analysis_evidence": "0x1702a 保存 r4 至 r12、LR，0x1702e 再留 0x70 字节。0x17042 与 0x1704c 至 0x17060 的写入和恢复函数相符",
+      "entry_bytes": "ec462de9f05f9cb049f2dc02",
+      "prior_sha256": "8b03c2ce7a26b5eacf3a50157114d871e833325bc031728781b6b7bae4285303",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x1702a 保存 r4 至 r12、LR，0x1702e 再留 0x70 字节。0x17042 与 0x1704c 至 0x17060 的写入和恢复函数相符",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x17070",
       "name": "FUN_00017070",
       "block": ".text",
-      "mode": "ARM",
+      "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x17070.c",
-      "sha256": "652cea4e6852fdea2caa92622d411a7b0ff775570cfdb0fd9cb6d303b1a0adcd",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "fd193181d72b7d357727ec59f38d92096e6e3968193fdcb40ec8f90f27705b4d",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00017070）",
-      "reason": "在 .text 按 ARM 复核，保留停止前的可见路径",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text ARM，入口 addseq pc, ip, #0x90000004。比较末端指令与相邻入口"
+      "flow_review": "对照分支和实际函数边界核实",
+      "reason": "0x15ae6、0x15b8e、0x15bde 是 Thumb BL。0x17082 装载 d8 至 d15，0x1708c 至 0x170a0 是六条 LDCL。0x170a8 从 +0x70 恢复十个字，0x170ac 令 SP 等于 IP，0x170ae 经 LR 返回",
+      "flow_status": "resolved",
+      "flow_evidence": "0x15ae6、0x15b8e、0x15bde 是 Thumb BL。0x17082 装载 d8 至 d15，0x1708c 至 0x170a0 是六条 LDCL。0x170a8 从 +0x70 恢复十个字，0x170ac 令 SP 等于 IP，0x170ae 经 LR 返回",
+      "analysis_evidence": "0x15ae6、0x15b8e、0x15bde 是 Thumb BL。0x17082 装载 d8 至 d15，0x1708c 至 0x170a0 是六条 LDCL。0x170a8 从 +0x70 恢复十个字，0x170ac 令 SP 等于 IP，0x170ae 经 LR 返回",
+      "entry_bytes": "49f29c02c0f201027a441268",
+      "original_mode": "ARM",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Removing unreachable block (ram,0x0001707c) */",
+        "/* WARNING: Removing unreachable block (ram,0x00017074) */",
+        "/* WARNING: Could not recover jumptable at 0x00017070. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */",
+        "/* WARNING: Jumptable at 0x00017074 did not pass sanity check. */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "652cea4e6852fdea2caa92622d411a7b0ff775570cfdb0fd9cb6d303b1a0adcd",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 ARM 复核，保留停止前的可见路径",
+      "original_flow_review": "跳转目标未完全恢复（0x00017070）",
+      "original_flow_evidence": ".text ARM，入口 addseq pc, ip, #0x90000004。比较末端指令与相邻入口",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x170b0",

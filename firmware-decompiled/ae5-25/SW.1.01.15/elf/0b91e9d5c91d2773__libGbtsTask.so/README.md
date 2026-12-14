@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [内嵌载荷与地址映射](../embedded-review.md)
 
-正文 18,924 · 未确认 6,283 · 截断正文 2 · 无正文 0 · 候选 1,500 · 原始警告 218 · 已解释 45 · 剩余疑点 173
+正文 18,924 · 未确认 6,277 · 截断正文 0 · 无正文 0 · 候选 1,500 · 原始警告 218 · 已解释 45 · 剩余疑点 173
 
 原件路径 `filesystems/spsdk/lib/libGbtsTask.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · hid\_menu\_click、CsrBtMapcGetOwnerStatusReqHandler、CsrBtHfXStateHfSetClipHandler。以下功能依据静态注释推断。
+共享库 · start\_with、handle\_mce\_line、hid\_menu\_click。以下功能依据静态注释推断。
 
+- [0xffc10](functions/0xffc10.c) 比较非空前缀，匹配时返回输入串越过该前缀的位置，前缀为空或不匹配时返回空指针。
+- [0xffc60](functions/0xffc60.c) 解析蓝牙 MAP 消息行，按 FN、N、TEL、FOLDER 和 LENGTH 等前缀定位字段，再从最后一个冒号后取值。
 - [0x104b4c](functions/0x104b4c.c) 处理 HID 菜单单击，先提交按键值 8，成功时再提交零值释放。汇编中 r0 带回状态，伪代码的 void 签名待核。
-- [0x156394](functions/0x156394.c) 构造 MAP 客户端查询所有者状态所需的 OBEX 应用参数并释放旧缓冲区。
-- [0x17aab0](functions/0x17aab0.c) 检查免提连接状态，符合条件时发送来电号码显示设置 CLIP，否则回送状态 3。栈保护比较按反编译结果保留。
 
 ## 调用线索
 
-[0x104b4c](functions/0x104b4c.c) → [0x102b58](functions/0x102b58.c) · [0xdd094](functions/0xdd094.c) → [0xea258](functions/0xea258.c) · [0xea2e0](functions/0xea2e0.c) → [0xea27c](functions/0xea27c.c) · [0xeac40](functions/0xeac40.c) → [0x2fd5c4](functions/0x2fd5c4.c) · [0xeb71c](functions/0xeb71c.c) → [0xeae18](functions/0xeae18.c)
+[0xffc60](functions/0xffc60.c) → [0xea0c8](functions/0xea0c8.c) · [0x104b4c](functions/0x104b4c.c) → [0x102b58](functions/0x102b58.c) · [0xdd094](functions/0xdd094.c) → [0xea258](functions/0xea258.c) · [0xea2e0](functions/0xea2e0.c) → [0xea27c](functions/0xea27c.c) · [0xeac40](functions/0xeac40.c) → [0x2fd5c4](functions/0x2fd5c4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
@@ -34,6 +34,8 @@
 
 | 误识别地址 | 原名称 | 排除依据 |
 | --- | --- | --- |
+| 0xea0cc | FUN\_000ea0cc | 0xea0c8 和 0xea0ca 顺序装载两个偏移，0xea0cc 的 PUSH 位于相同栈帧内，0xea0d4 依赖前两条加载。从 0xffc60 跟踪的五处调用都指向 0xea0c8，未发现直接进入 +4 的独立调用 |
+| 0x2dde64 | FUN\_002dde64 | 0x2ddd1c 的 LDR 取此处 0xfffff121，0x2ddd28 加 PC 得 Thumb 回调 0x2dce4d，0x2ddd2e 传给 CsrCmnListIterate。0x2dde58 到 0x2dde84 为该函数的字面量池 |
 | 0x2fe09e | FUN\_002fe09e | libGbtsTask.so .rodata 0x2fe094 至 0x2fe0b0 为带 NUL 的字符串“p pairlist error index:%s %d”，该地址是其偏移 0xa 的字节 |
 | 0x2feb56 | FUN\_002feb56 | libGbtsTask.so .rodata 0x2feb40 至 0x2feb59 为带 NUL 的字符串“ap\_send\_opp\_received\_file”，该地址是其偏移 0x16 的字节 |
 | 0x3030f4 | FUN\_003030f4 | libGbtsTask.so .rodata 0x3030e4 至 0x3030f4 为带 NUL 的字符串“pan dhcp success”，该地址是其终止字节 |

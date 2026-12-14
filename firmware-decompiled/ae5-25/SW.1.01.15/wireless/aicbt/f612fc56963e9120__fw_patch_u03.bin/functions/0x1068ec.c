@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见对 func_0x000b4b18、func_0x00081830 的调用。
+// 功能：按共享读写位置遍历事件记录，先执行 RSSI 调整，按位图状态停止旧计时，队列清空后按条件发出 0x200 通知。
 // 名称：entry_001068ec
 // 地址：0x1068ec
 // 组件：fw_patch_u03.bin
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按原始 Thumb 指令及补丁表复核
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -65,7 +65,8 @@ void entry_001068ec(void)
           if (iVar4 == 0) {
             if (DAT_0010df08 == 2) {
               *(undefined **)(iVar1 + 0x1c) = &DAT_00100001;
-              if ((uVar3 == 0) && (uVar8 = FUN_00103f04(), uVar8 < 2)) {
+              // BX LR 保留此时的 r0，该值来自上游路径。
+              if ((uVar3 == 0) && (uVar8 = FUN_00103f04(r0), uVar8 < 2)) {
                 *(undefined2 *)(iVar1 + 0x2c) = 0x100;
                 *(undefined2 *)(iVar1 + 0x2e) = 0x12;
               }

@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：回滚并轮询事务方法状态，按事务属性选择 9 或 10 作为恢复现场的返回值。
 // 名称：FUN_00015a88
 // 地址：0x15a88
 // 组件：libitm.so.1.0.0
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
 void FUN_00015a88(int param_1,undefined4 *param_2,int param_3,undefined4 param_4)
 
@@ -32,7 +32,7 @@ void FUN_00015a88(int param_1,undefined4 *param_2,int param_3,undefined4 param_4
     else {
       uVar2 = 9;
     }
-    FUN_00017070(uVar2,param_1);
+    return FUN_00017070(uVar2,param_1);  // 不会落入后面的解锁分支。
 LAB_00015aea:
     FUN_00016c34(&DAT_000301c0,param_1);
   } while( true );

@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见对 func_0x000ab570、func_0x000d6668 的调用。
+// 功能：按 28 位回绕差计算剩余时长，与传入窗口比较，时间足够时重设共享状态并记录 Wi-Fi 可用窗口。
 // 名称：FUN_00103d88
 // 地址：0x103d88
 // 组件：fw_patch.bin
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按原始 Thumb 指令及补丁表复核
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -25,7 +25,7 @@ LAB_00103dfc:
     DAT_0010c3a0 = 1;
     DAT_0010c39f = 0;
     if (DAT_0010c3d4 != 0) {
-      FUN_00103d70();
+      FUN_00103d70(DAT_0010c3d4);
     }
   }
   else {

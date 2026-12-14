@@ -62,6 +62,7 @@
 | [0x1631c](0x1631c.c) | `getSuperMode` | 通过过程链接表转发对 getSuperMode 的调用。 | 已注释 | — |
 | [0x16328](0x16328.c) | `<EXTERNAL>::pthread_attr_setschedpolicy` | 通过过程链接表转发对 pthread\_attr\_setschedpolicy 的调用。 | 已注释 | — |
 | [0x16334](0x16334.c) | `onHciEvtnxp` | 通过过程链接表转发对 onHciEvtnxp 的调用。 | 已注释 | — |
+| [0x16340](0x16340.c) | `plt___gmon_start__` | 通过 GOT 转交可选的 \_\_gmon\_start\_\_ 调用，参数寄存器和 LR 透传。 | 已确认（静态）、重点复核 | — |
 | [0x1634c](0x1634c.c) | `print_time` | 通过过程链接表转发对 print\_time 的调用。 | 已注释 | — |
 | [0x16358](0x16358.c) | `driver_set_logcat` | 通过过程链接表转发对 driver\_set\_logcat 的调用。 | 已注释 | — |
 | [0x16364](0x16364.c) | `get_app_wifi_status` | 通过过程链接表转发对 get\_app\_wifi\_status 的调用。 | 已注释 | — |
@@ -87,7 +88,6 @@
 | [0x16454](0x16454.c) | `CsrAbcspTxMsgInit` | 通过过程链接表转发对 CsrAbcspTxMsgInit 的调用。 | 已注释 | — |
 | [0x16460](0x16460.c) | `<EXTERNAL>::pclose` | 通过过程链接表转发对 pclose 的调用。 | 已注释 | — |
 | [0x1646c](0x1646c.c) | `driver_set_module` | 通过过程链接表转发对 driver\_set\_module 的调用。 | 已注释 | — |
-| [0x16474](0x16474.c) | `driver_set_module` | 通过过程链接表转发对 driver\_set\_module 的调用。 | 已注释 | — |
 | [0x16478](0x16478.c) | `driver_CsrUartDrvGetBaudrate` | 通过过程链接表转发对 driver\_CsrUartDrvGetBaudrate 的调用。 | 已注释 | — |
 | [0x16484](0x16484.c) | `get_goc_random` | 通过过程链接表转发对 get\_goc\_random 的调用。 | 已注释 | — |
 | [0x16490](0x16490.c) | `copy_file` | 通过过程链接表转发对 copy\_file 的调用。 | 已注释 | — |

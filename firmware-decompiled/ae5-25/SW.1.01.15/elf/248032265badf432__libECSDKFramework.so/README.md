@@ -2,9 +2,9 @@
 
 # libECSDKFramework.so · ARM:LE:32:v8 · 248032265bad
 
-[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [事件分派表](dispatch.md)
 
-正文 1,860 · 未确认 368 · 截断正文 3 · 无正文 0 · 候选 0 · 原始警告 28 · 已解释 0 · 剩余疑点 28
+正文 1,860 · 未确认 364 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 28 · 已解释 0 · 剩余疑点 28
 
 原件路径 `filesystems/spsdk/lib/libECSDKFramework.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · ABuffer、\~ABuffer、AEvent。以下功能依据静态注释推断。
+投屏应用事件分派与通话记录。以下功能依据静态注释推断。
 
-- [0x3e308](functions/0x3e308.c) 构造 ABuffer 对象。
-- [0x3e334](functions/0x3e334.c) 析构 ABuffer 对象。
-- [0x3e36c](functions/0x3e36c.c) 构造 AEvent 对象。
+- [0x50954](functions/0x50954.c) 按 23 个事件编号分派投屏应用请求，其他编号返回零。0x1700 交给蓝牙通话数据处理函数。
+- [0x50b34](functions/0x50b34.c) 创建编号 0x1700 的蓝牙通话上传事件，写入 type、uploadState 与 data 后经对象回调交给分派层。
+- [0x5053c](functions/0x5053c.c) 取蓝牙通话记录、类型和上传状态，组装每项 252 字节的数组后调用 SDK 虚表 +0x180，缺少字段时返回 -2。
 
 ## 调用线索
 
-[0x3bdf4](functions/0x3bdf4.c) → [0x3e240](functions/0x3e240.c) · [0x3e2c4](functions/0x3e2c4.c) → [0x3e264](functions/0x3e264.c) · [0x409c4](functions/0x409c4.c) → [0x40804](functions/0x40804.c) · [0x409c4](functions/0x409c4.c) → [0x408e4](functions/0x408e4.c) · [0x40e5c](functions/0x40e5c.c) → [0x408e4](functions/0x408e4.c)
+[0x5053c](functions/0x5053c.c) → [0x4bf5c](functions/0x4bf5c.c) · [0x5053c](functions/0x5053c.c) → [0x3e080](functions/0x3e080.c) · [0x50954](functions/0x50954.c) → [0x4c2f0](functions/0x4c2f0.c) · [0x50954](functions/0x50954.c) → [0x4c350](functions/0x4c350.c) · [0x50954](functions/0x50954.c) → [0x4c420](functions/0x4c420.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

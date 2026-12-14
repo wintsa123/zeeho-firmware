@@ -26,6 +26,7 @@ ROLES = {
     'ec_manager_service': ('投屏服务的记录复制与回调', '0x12eca 0x12d00 0x12e4c'),
     'libbluetoothmodule.so': ('蓝牙设备与通话事件', '0x449c4 0x2b6ea 0x3ae5c'),
     'libeasyconnectmodule.so': ('投屏连接与显示', '0x2eec4 0x25aa4'),
+    'libECSDKFramework.so': ('投屏应用事件分派与通话记录', '0x50954 0x50b34 0x5053c'),
     'libotamodule.so': ('升级状态与进度通知', '0x16f9c 0x16fb4 0x19888'),
 }
 GROUP = {'elf': '应用、系统库和驱动', 'archives': '静态库成员', 'firmware': '主固件',
@@ -243,6 +244,12 @@ def component(c, diag, pages, review):
         refs += ' · [弹窗与按键反馈](dialog-review.md)'
     if (base / 'callbacks.md').is_file():
         refs += ' · [回调表](callbacks.md)'
+    if (base / 'dispatch.md').is_file():
+        refs += ' · [事件分派表](dispatch.md)'
+    if c['group'] == 'wireless/aicbt':
+        refs += ' · [AIC 补丁复核](../aicbt-review.md)'
+    if name == 'FLASH_DRIVER':
+        refs += ' · [闪存驱动复核](../../wireless/aicbt/aicbt-review.md)'
     if c['group'] == 'wireless/realtek':
         refs += ' · [地址换算和分支约定](../realtek-review.md)'
     if c['group'] == 'archives':
@@ -319,6 +326,8 @@ def generate():
             lines += ['[版本导航](firmware-decompiled/ae5-25/README.md) · [生成与校验工具](index_readmes.py)',
                       '[主固件入口复核](firmware-decompiled/ae5-25/SW.1.01.15/firmware/recovery.md) · [诊断表](firmware-decompiled/function-diagnostics.tsv)',
                       '[蓝牙内嵌载荷](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md) · [Realtek 无线载荷](firmware-decompiled/ae5-25/SW.1.01.15/wireless/realtek/realtek-review.md)',
+                      '[ELF 截断复核](firmware-decompiled/ae5-25/SW.1.01.15/elf/recovery.md) · [libnl 归档](firmware-decompiled/ae5-25/SW.1.01.15/archives/libnl-review.md) · [AIC 蓝牙与闪存驱动](firmware-decompiled/ae5-25/SW.1.01.15/wireless/aicbt/aicbt-review.md)',
+                      '基线 `7e2cfc87037` 的 165 个无正文地址中，29 个恢复、136 个证实误识别。397 份截断正文中，209 份补全、188 处证实误识别。以上统计只覆盖原有索引，未验证实机行为。',
                       '“未确认”统计已有正文但功能尚未核实的项。“已解释”和“剩余疑点”只统计控制流警告。误识别地址保留在组件页和诊断表中。',
                       '[本轮复核结果](firmware-decompiled/review.md) · [电量链路](firmware-decompiled/battery-review.md) · [逐入口复查](firmware-decompiled/entry-review.tsv)',
                       '更新正文、组件索引、复查记录和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。']
@@ -328,8 +337,10 @@ def generate():
             lines += ['[libnl 选项、队列解析器和外部调用](libnl-review.md)']
         if folder.name == 'realtek':
             lines += ['[分支约定、段地址换算与复核范围](realtek-review.md)']
+        if folder.name == 'aicbt':
+            lines += ['[AIC 蓝牙补丁与闪存驱动复核](aicbt-review.md)']
         if folder.name == 'elf':
-            lines += ['[蓝牙内嵌载荷与只读候选说明](embedded-review.md)']
+            lines += ['[截断正文与调用边界](recovery.md) · [蓝牙内嵌载荷与只读候选说明](embedded-review.md)']
         if folder == DATA:
             lines += ['[电量链路复核](battery-review.md) · [静态复核说明](review.md) · [入口和调用线索](entry-review.tsv)']
             lines += ['[组件清单](decompile-manifest.json) · [逐项诊断](function-diagnostics.tsv)',

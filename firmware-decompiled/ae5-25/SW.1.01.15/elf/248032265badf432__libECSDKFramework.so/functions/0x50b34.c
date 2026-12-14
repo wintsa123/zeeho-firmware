@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、AEvent::setInt32 的调用。
+// 功能：创建编号 0x1700 的蓝牙通话上传事件，写入 type、uploadState 与 data 后经对象回调交给分派层。
 // 名称：uploadBTCallData
 // 地址：0x50b34
 // 组件：libECSDKFramework.so

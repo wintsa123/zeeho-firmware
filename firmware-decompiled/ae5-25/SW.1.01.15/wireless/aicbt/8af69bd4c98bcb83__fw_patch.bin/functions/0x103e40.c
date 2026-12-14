@@ -1,0 +1,43 @@
+// 功能：功能未能确认。按首参数从 0x20 字节步长表取配置，换算第二、第三参数形成的比例与余数，再写出时序控制字段。
+// 名称：FUN_00103e40
+// 地址：0x103e40
+// 组件：fw_patch.bin
+// 反编译器：Ghidra 12.2，按原始 Thumb 指令及补丁表复核
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00103e40(int param_1,int param_2,int param_3)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  int extraout_r1;
+  int iVar4;
+  uint uVar5;
+  uint uVar6;
+
+  uVar5 = (*_DAT_00103f78 & 0x3fff) >> 8;
+  uVar1 = func_0x000d8254(param_3 * uVar5 * 160000);
+  iVar2 = func_0x000d8254(0x400,param_2);
+  iVar4 = param_2 * iVar2;
+  if (iVar4 == 0) {
+    (**(code **)(_DAT_00103f7c + 0x68))(0,0,0);
+  }
+  iVar3 = func_0x000d8254(param_3 * 0x271,param_2);
+  uVar6 = iVar3 * uVar5 >> 5;
+  *_DAT_00103f84 = *(undefined4 *)(param_1 * 0x20 + _DAT_00103f80);
+  *_DAT_00103f8c = *(undefined4 *)(param_1 * 0x20 + _DAT_00103f88);
+  *_DAT_00103f90 = uVar1 >> 8;
+  func_0x000d8360(uVar5 * 0x45,iVar4);
+  *_DAT_00103f94 = extraout_r1 << 0x14 | iVar4 - (param_2 * (uVar1 & 0xff) >> 8) * iVar2;
+  *_DAT_00103f98 = iVar4;
+  *_DAT_00103f9c = 0;
+  iVar2 = _DAT_00103fa0;
+  *_DAT_00103fa4 = *(undefined4 *)(_DAT_00103fa0 + 0x19a);
+  *_DAT_00103fa8 =
+       ((uVar6 + 1) * 0x20 - iVar3 * uVar5) * 0x10000 |
+       (uint)*(ushort *)(iVar2 + 0x19e) << 0x10 | uVar6;
+  *_DAT_00103fac = param_1 << 8 | (uint)*(ushort *)(iVar2 + 0x198) | 1;
+  return;
+}

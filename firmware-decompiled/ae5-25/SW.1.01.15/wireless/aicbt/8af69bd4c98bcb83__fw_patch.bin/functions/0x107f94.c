@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、isIRQinterruptsEnabled 的调用。
+// 功能：生成标识 0x57 的错误断言记录，输出 ASSERT_ERRz 诊断并进入原地循环。
 // 名称：entry_00107f94
 // 地址：0x107f94
 // 组件：fw_patch.bin

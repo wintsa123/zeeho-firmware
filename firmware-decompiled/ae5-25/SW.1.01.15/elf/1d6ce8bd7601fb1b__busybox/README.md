@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 2,591 · 未确认 2,439 · 截断正文 3 · 无正文 0 · 候选 0 · 原始警告 20 · 已解释 0 · 剩余疑点 20
+正文 2,592 · 未确认 2,427 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 20 · 已解释 1 · 剩余疑点 19
 
 原件路径 `filesystems/rootfs/bin/busybox`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-用户态程序 · entry、thunk\_FUN\_00090cf6、thunk\_FUN\_0009e692。以下功能依据静态注释推断。
+用户态程序 · entry。以下功能依据静态注释推断。
 
-- [0x18f90](functions/0x18f90.c) 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。
-- [0x90d3e](functions/0x90d3e.c) 将调用转交给 FUN\_00090cf6，不传入参数。
-- [0x9e694](functions/0x9e694.c) 直接返回，伪代码中未见其他操作。
+- [0x18f90](functions/0x18f90.c) 保存初始栈指针，将栈向下对齐到 16 字节，向启动包装函数传入参数栈。
+- [0x100e0](functions/0x100e0.c) 保存退出状态，依次完成三项清理后转到不返回的退出调用。
+- [0x100f8](functions/0x100f8.c) 处理 bootchartd，按参数停止采样或读取配置后收集进程、CPU、磁盘和内存统计。
 
 ## 调用线索
 
-[0x18f90](functions/0x18f90.c) → [0x18fac](functions/0x18fac.c) · [0x90d3e](functions/0x90d3e.c) → [0x90cf6](functions/0x90cf6.c) · [0x100e0](functions/0x100e0.c) → [0x986c8](functions/0x986c8.c) · [0x100e0](functions/0x100e0.c) → [0x85050](functions/0x85050.c) · [0x100e0](functions/0x100e0.c) → [0x8f2f4](functions/0x8f2f4.c)
+[0x100e0](functions/0x100e0.c) → [0x986c8](functions/0x986c8.c) · [0x100e0](functions/0x100e0.c) → [0x85050](functions/0x85050.c) · [0x100e0](functions/0x100e0.c) → [0x8f2f4](functions/0x8f2f4.c) · [0x100e0](functions/0x100e0.c) → [0x9f18a](functions/0x9f18a.c) · [0x100f8](functions/0x100f8.c) → [0x9ecdc](functions/0x9ecdc.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 202 · 未确认 178 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 11 · 已解释 0 · 剩余疑点 11
+正文 202 · 未确认 177 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 11 · 已解释 1 · 剩余疑点 10
 
 原件路径 `filesystems/rootfs/lib/ld-2.30.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · entry、malloc、calloc。以下功能依据静态注释推断。
+共享库 · entry、malloc。以下功能依据静态注释推断。
 
 - [0x41000a00](functions/0x41000a00.c) 功能未能确认；可见间接跳转，跳转表未能完全还原。
+- [0x410060c8](functions/0x410060c8.c) 初始化动态库查找路径，处理 RUNPATH 与 RPATH，按冒号或分号拆分 LD\_LIBRARY\_PATH 并建立目录表。
 - [0x41010924](functions/0x41010924.c) 分配堆内存。
-- [0x410109e4](functions/0x410109e4.c) 分配清零的内存。
 
 ## 调用线索
 
-[0x41000a00](functions/0x41000a00.c) → [0x410010d0](functions/0x410010d0.c) · [0x41000a00](functions/0x41000a00.c) → [0x4100b724](functions/0x4100b724.c) · [0x41010924](functions/0x41010924.c) → [0x41011f68](functions/0x41011f68.c) · [0x410109e4](functions/0x410109e4.c) → [0x41013978](functions/0x41013978.c) · [0x41000b68](functions/0x41000b68.c) → [0x410075f0](functions/0x410075f0.c)
+[0x41000a00](functions/0x41000a00.c) → [0x410010d0](functions/0x410010d0.c) · [0x41000a00](functions/0x41000a00.c) → [0x4100b724](functions/0x4100b724.c) · [0x410060c8](functions/0x410060c8.c) → [0x4100aa54](functions/0x4100aa54.c) · [0x410060c8](functions/0x410060c8.c) → [0x41005f70](functions/0x41005f70.c) · [0x410060c8](functions/0x410060c8.c) → [0x41012980](functions/0x41012980.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

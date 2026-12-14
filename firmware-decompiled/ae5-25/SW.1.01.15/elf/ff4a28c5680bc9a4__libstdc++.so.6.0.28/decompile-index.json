@@ -5,12 +5,13 @@
   "language": "ARM:LE:32:v8",
   "image_base": "41c00000",
   "function_counts": {
-    "written": 5712,
+    "written": 5711,
     "external": 172,
     "entries": 5884,
-    "functions": 5712,
-    "unconfirmed": 2080,
-    "truncated": 1
+    "functions": 5711,
+    "unconfirmed": 2079,
+    "truncated": 0,
+    "misidentified": 1
   },
   "external_index": "external-symbols.json",
   "external_sha256": "7fb6756982f8216397494f8cc4c28dcb32bc9c31ee4b961aa3579d891c826bf2",
@@ -31967,12 +31968,17 @@
       "block": ".text",
       "mode": "Thumb",
       "old_status": "truncated",
-      "relative_path": "functions/0x41ccfb10.c",
-      "sha256": "b80551b937158a26e99dcfdb985227185e65979237d06969b48c499d0830bc40",
-      "unconfirmed": true,
-      "truncated": true,
-      "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "status": "misidentified",
+      "reason": "宽字符串 replace 的符号范围为 [0x41ccf9b0, 0x41ccfb28)。0x41ccf9c0 的 LDR.W 读取此处的 0x978a4，后五个字亦有 PC 相对加载。这里是字面量池",
+      "analysis_evidence": "宽字符串 replace 的符号范围为 [0x41ccf9b0, 0x41ccfb28)。0x41ccf9c0 的 LDR.W 读取此处的 0x978a4，后五个字亦有 PC 相对加载。这里是字面量池",
+      "entry_bytes": "a4780900cc180000",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "b80551b937158a26e99dcfdb985227185e65979237d06969b48c499d0830bc40",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
     },
     {
       "address": "0x41ccfb28",

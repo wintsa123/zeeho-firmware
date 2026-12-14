@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见对 func_0x000d8828、func_0x000d853c 的调用。
+// 功能：功能未能确认。按共享位图遍历候选时点，比较记录中的时间窗口并向输出指针写入换算结果。
 // 名称：FUN_0010140c
 // 地址：0x10140c
 // 组件：fw_patch_u03.bin
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按原始 Thumb 指令及补丁表复核
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -35,8 +35,9 @@ void FUN_0010140c(uint *param_1,int *param_2,uint *param_3,int param_4)
         iVar5 = *(int *)(iVar5 + 4);
         func_0x000d8648(iVar3,0x271);
         uVar4 = iVar1 + iVar5 + (uint)(*(uint *)(param_4 + 8) < extraout_r1);
-        if ((*(ushort *)(param_4 + 0x14) & 0x3fff) >> 0xb != 4) {
-          uVar4 = FUN_0010135c(uVar4);
+        uint phase = (*(ushort *)(param_4 + 0x14) >> 11) & 7;
+        if (phase != 4) {
+          uVar4 = FUN_0010135c(uVar4,phase);
         }
         uVar2 = uVar4 - *param_1;
         if (((uVar2 & 0xfffffff) < 0x8000001) && ((uVar2 & 0xfffffff) != 0)) {

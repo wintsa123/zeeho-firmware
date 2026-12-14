@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 676 · 未确认 405 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 0 · 剩余疑点 6
+正文 676 · 未确认 404 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 1 · 剩余疑点 5
 
 建议从 0x38760 → 0x38a4c → 0x38a54 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -260,7 +260,7 @@
 | [0x1f398](0x1f398.c) | `<EXTERNAL>::av_fifo_space` | 通过过程链接表转发对 av\_fifo\_space 的调用。 | 已注释 | — |
 | [0x1f3a4](0x1f3a4.c) | `<EXTERNAL>::sws_isSupportedOutput` | 通过过程链接表转发对 sws\_isSupportedOutput 的调用。 | 已注释 | — |
 | [0x1f3b0](0x1f3b0.c) | `<EXTERNAL>::av_get_pix_fmt_name` | 通过过程链接表转发对 av\_get\_pix\_fmt\_name 的调用。 | 已注释 | — |
-| [0x1f3c0](0x1f3c0.c) | `entry` | 功能未能确认；在 .text 按 ARM 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | unresolved 跳转目标未完全恢复（0x0001f3d0） .text ARM，入口 strhs fp, \[r0\], #-0x570。比较末端指令与相邻入口 |
+| [0x1f3c0](0x1f3c0.c) | `entry` | 释放滤镜私有结构的表达式数组，逐项销毁并清空指针，最后释放整个数组。 | 已确认（静态）、重点复核 | resolved 对照分支和实际函数边界核实 两个 Thumb 指针值为 0xf3c1。0x1f3d4 调用 av\_expr\_free，0x1f3da 清零。0x1f3e6 恢复 LR，0x1f3ea 尾跳 0x1e81c 的 BX PC，经 ARM 续段转 av\_freep |
 | [0x1f710](0x1f710.c) | `FUN_0001f710` | 功能未能确认；可见对 strchr、av\_log 的调用。 | 待确认 | — |
 | [0x1f8a8](0x1f8a8.c) | `FUN_0001f8a8` | 功能未能确认；可见对 av\_frame\_free、av\_freep 的调用。 | 待确认 | — |
 | [0x1f928](0x1f928.c) | `FUN_0001f928` | 功能未能确认；可见对 av\_calloc、av\_asprintf 的调用。 | 待确认 | — |

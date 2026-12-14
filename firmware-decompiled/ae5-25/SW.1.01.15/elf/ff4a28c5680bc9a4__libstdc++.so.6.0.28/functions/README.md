@@ -4,13 +4,13 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 5,712 · 未确认 2,080 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 150 · 已解释 0 · 剩余疑点 150
+正文 5,711 · 未确认 2,079 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 150 · 已解释 0 · 剩余疑点 150
 
 建议从 0x41c996e8 → 0x41c9aacc → 0x41c9ac14 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
-[0x41c95820–0x41c98a54](#range-0) · [0x41c98a60–0x41cb28e4](#range-1000) · [0x41cb2970–0x41ccddb0](#range-2000) · [0x41ccddb8–0x41cf06b4](#range-3000) · [0x41cf06dc–0x41d0f1b4](#range-4000) · [0x41d0f200–0x41d3af74](#range-5000)
+[0x41c95820–0x41c98a54](#range-0) · [0x41c98a60–0x41cb28e4](#range-1000) · [0x41cb2970–0x41ccddb0](#range-2000) · [0x41ccddb8–0x41cf06dc](#range-3000) · [0x41cf06f4–0x41d0f200](#range-4000) · [0x41d0f24c–0x41d3af74](#range-5000)
 
 <a id="range-0"></a>
 
@@ -3159,7 +3159,6 @@
 | [0x41ccf964](0x41ccf964.c) | `std::wstring::_S_construct<wchar_t_const*>` | 功能未能确认；可见对 \_\_throw\_logic\_error、\_Rep::\_S\_create 的调用。 | 待确认 | — |
 | [0x41ccf994](0x41ccf994.c) | `std::wstring::wstring` | 构造 wstring 对象。 | 已注释 | — |
 | [0x41ccf9b0](0x41ccf9b0.c) | `std::wstring::replace` | 功能未能确认；可见对 \_\_throw\_out\_of\_range\_fmt、\_\_throw\_length\_error 的调用。 | 待确认 | — |
-| [0x41ccfb10](0x41ccfb10.c) | `FUN_41ccfb10` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | — |
 | [0x41ccfb28](0x41ccfb28.c) | `std::wstring::replace` | 将调用转交给 replace。 | 已注释 | — |
 | [0x41ccfb3c](0x41ccfb3c.c) | `std::wstring::replace` | 功能未能确认；可见对 \_\_throw\_out\_of\_range\_fmt、replace 的调用。 | 待确认 | — |
 | [0x41ccfb7c](0x41ccfb7c.c) | `std::wstring::replace` | 功能未能确认；可见对 wcslen、replace 的调用。 | 待确认 | — |
@@ -4031,12 +4030,12 @@
 | [0x41cf0664](0x41cf0664.c) | `std::time_put_byname<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::~time_put_byname` | 析构 time\_put\_byname 对象。 | 已注释 | — |
 | [0x41cf068c](0x41cf068c.c) | `std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::~time_get` | 析构 time\_get 对象。 | 已注释 | — |
 | [0x41cf06b4](0x41cf06b4.c) | `std::time_get_byname<char,std::istreambuf_iterator<char,std::char_traits<char>>>::~time_get_byname` | 析构 time\_get\_byname 对象。 | 已注释 | — |
+| [0x41cf06dc](0x41cf06dc.c) | `std::moneypunct<char,false>::do_grouping` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 
 <a id="range-4000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x41cf06dc](0x41cf06dc.c) | `std::moneypunct<char,false>::do_grouping` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x41cf06f4](0x41cf06f4.c) | `std::moneypunct<char,false>::do_curr_symbol` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x41cf070c](0x41cf070c.c) | `std::moneypunct<char,false>::do_positive_sign` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
 | [0x41cf0724](0x41cf0724.c) | `std::moneypunct<char,false>::do_negative_sign` | 功能未能确认；可见对 std::string::string 的调用。 | 待确认 | — |
@@ -5036,12 +5035,12 @@
 | [0x41d0f11c](0x41d0f11c.c) | `std::has_facet<std::num_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>>` | std：检查是否具有 facet。 | 已注释 | — |
 | [0x41d0f168](0x41d0f168.c) | `std::has_facet<std::moneypunct<wchar_t,false>>` | std：检查是否具有 facet。 | 已注释 | — |
 | [0x41d0f1b4](0x41d0f1b4.c) | `std::has_facet<std::money_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>>` | std：检查是否具有 facet。 | 已注释 | — |
+| [0x41d0f200](0x41d0f200.c) | `std::has_facet<std::money_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>>` | std：检查是否具有 facet。 | 已注释 | — |
 
 <a id="range-5000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x41d0f200](0x41d0f200.c) | `std::has_facet<std::money_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>>` | std：检查是否具有 facet。 | 已注释 | — |
 | [0x41d0f24c](0x41d0f24c.c) | `std::has_facet<std::__timepunct<wchar_t>>` | std：检查是否具有 facet。 | 已注释 | — |
 | [0x41d0f298](0x41d0f298.c) | `std::has_facet<std::time_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>>` | std：检查是否具有 facet。 | 已注释 | — |
 | [0x41d0f2e4](0x41d0f2e4.c) | `std::has_facet<std::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>>` | std：检查是否具有 facet。 | 已注释 | — |

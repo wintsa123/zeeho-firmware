@@ -1,10 +1,8 @@
-// 功能：功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。
+// 功能：保存线程退出值，依次弹出清理回调并处理线程状态，最后将原映射地址和长度交给 0x20180。
 // 名称：FUN_0000e54c
 // 地址：0xe54c
 // 组件：rtwpriv
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Control flow encountered bad instruction data */
+// 反编译器：Ghidra 12.2，按原始指令和静态引用复核
 
 void FUN_0000e54c(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -55,7 +53,6 @@ void FUN_0000e54c(undefined4 param_1,undefined4 *param_2,undefined4 param_3,unde
   }
   FUN_0000e9ec(&local_24);
   FUN_0000ea0c(2,&local_24,iVar2);
-  FUN_00020180(uVar5,uVar4);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  FUN_00020180(uVar5,uVar4);  // 此路径不返回。
+
 }

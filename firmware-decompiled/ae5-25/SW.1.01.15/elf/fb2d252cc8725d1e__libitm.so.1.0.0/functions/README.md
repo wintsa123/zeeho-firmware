@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 301 · 未确认 245 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 72 · 已解释 0 · 剩余疑点 72
+正文 301 · 未确认 241 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 72 · 已解释 1 · 剩余疑点 71
 
-建议从 0x13d7c → 0x13da0 → 0x13dcc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x15a88 → 0x15b04 → 0x17028 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -198,8 +198,8 @@
 | [0x15658](0x15658.c) | `FUN_00015658` | 功能未能确认；可见对 pthread\_once、pthread\_setspecific 的调用。 | 待确认 | — |
 | [0x157d0](0x157d0.c) | `FUN_000157d0` | 功能未能确认；可见对 coprocessor\_movefromRt、memcpy 的调用。 | 待确认 | — |
 | [0x15914](0x15914.c) | `FUN_00015914` | 功能未能确认；可见对 memcpy、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x15a88](0x15a88.c) | `FUN_00015a88` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x15b04](0x15b04.c) | `_ITM_abortTransaction` | 功能未能确认；可见对 \_\_assert\_fail、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x15a88](0x15a88.c) | `FUN_00015a88` | 回滚并轮询事务方法状态，按事务属性选择 9 或 10 作为恢复现场的返回值。 | 已确认（静态）、重点复核 | — |
+| [0x15b04](0x15b04.c) | `_ITM_abortTransaction` | 检查事务中止原因并回滚，用原帧或栈上的 0x98 字节副本恢复上下文。 | 已确认（静态）、重点复核 | — |
 | [0x15c10](0x15c10.c) | `_ITM_commitTransaction` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x15c38](0x15c38.c) | `_ITM_commitTransactionEH` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
 | [0x15c6c](0x15c6c.c) | `FUN_00015c6c` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_assert\_fail 的调用。 | 待确认 | — |
@@ -255,8 +255,8 @@
 | [0x16fac](0x16fac.c) | `FUN_00016fac` | 功能未能确认；可见对 posix\_memalign 的调用。 | 待确认 | — |
 | [0x16fec](0x16fec.c) | `FUN_00016fec` | 功能未能确认；可见分配清零的内存的操作。 | 待确认 | — |
 | [0x1700c](0x1700c.c) | `FUN_0001700c` | 功能未能确认；可见调整已分配内存的大小的操作。 | 待确认 | — |
-| [0x17028](0x17028.c) | `_ITM_beginTransaction` | 功能未能确认；可见对 coprocessor\_storelong 的调用。 | 待确认 | — |
-| [0x17070](0x17070.c) | `FUN_00017070` | 功能未能确认；在 .text 按 ARM 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | unresolved 跳转目标未完全恢复（0x00017070） .text ARM，入口 addseq pc, ip, #0x90000004。比较末端指令与相邻入口 |
+| [0x17028](0x17028.c) | `_ITM_beginTransaction` | 保存事务上下文，按 0x40 和 0x200 两项能力位分别保存浮点和协处理器寄存器，向 0x15c6c 传递帧地址。 | 已确认（静态）、重点复核 | — |
+| [0x17070](0x17070.c) | `FUN_00017070` | 按能力位恢复浮点及协处理器上下文，恢复栈与 LR，带原 r0 返回事务保存点。 | 已确认（静态）、重点复核 | resolved 对照分支和实际函数边界核实 0x15ae6、0x15b8e、0x15bde 是 Thumb BL。0x17082 装载 d8 至 d15，0x1708c 至 0x170a0 是六条 LDCL。0x170a8 从 +0x70 恢复十个字，0x170ac 令 SP 等于 IP，0x170ae 经 LR 返回 |
 | [0x170b0](0x170b0.c) | `FUN_000170b0` | 功能未能确认。 | 待确认 | — |
 | [0x171d4](0x171d4.c) | `FUN_000171d4` | 返回表达式 &amp;DAT\_00030200 的值。 | 已注释 | — |
 | [0x171e0](0x171e0.c) | `FUN_000171e0` | 返回表达式 &amp;DAT\_000301f0 的值。 | 已注释 | — |

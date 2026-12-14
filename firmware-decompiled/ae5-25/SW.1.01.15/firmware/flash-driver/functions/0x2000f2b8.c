@@ -1,41 +1,39 @@
-// 功能：功能未能确认；可见对 entry_2000f544、entry_2000f57e 的调用。
+// 功能：按容量和地址选择闪存组，等待空闲后设置编程位，写入 32 位值，再次轮询并清除编程位。
 // 名称：entry_2000f2b8
 // 地址：0x2000f2b8
 // 组件：FLASH_DRIVER
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按 Thumb 指令及易失寄存器访问顺序复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-char entry_2000f2b8(undefined4 *param_1,undefined4 param_2)
+char entry_2000f2b8(volatile uint *param_1,uint param_2)
 
 {
   char local_9;
 
-  if (_DAT_1ffff7e0 < 0x201) {
+  if ((*(volatile ushort *)0x1ffff7e0) < 0x201) {
     local_9 = entry_2000f544(0xfff0000);
     if (local_9 == '\0') {
-      _DAT_40022010 = _DAT_40022010 | 1;
+      (*(volatile uint *)0x40022010) = (*(volatile uint *)0x40022010) | 1;
       *param_1 = param_2;
       local_9 = entry_2000f544(0xfff0000);
-      _DAT_40022010 = _DAT_40022010 & 0xfffffffe;
+      (*(volatile uint *)0x40022010) = (*(volatile uint *)0x40022010) & 0xfffffffe;
     }
   }
-  else if (param_1 < (undefined4 *)0x807ffff) {
+  else if ((uint)param_1 < 0x0807ffff) {
     local_9 = entry_2000f544(0xfff0000);
     if (local_9 == '\0') {
-      _DAT_40022010 = _DAT_40022010 | 1;
+      (*(volatile uint *)0x40022010) = (*(volatile uint *)0x40022010) | 1;
       *param_1 = param_2;
       local_9 = entry_2000f544(0xfff0000);
-      _DAT_40022010 = _DAT_40022010 & 0xfffffffe;
+      (*(volatile uint *)0x40022010) = (*(volatile uint *)0x40022010) & 0xfffffffe;
     }
   }
   else {
     local_9 = entry_2000f57e(0xfff0000);
     if (local_9 == '\0') {
-      _DAT_40022050 = _DAT_40022050 | 1;
+      (*(volatile uint *)0x40022050) = (*(volatile uint *)0x40022050) | 1;
       *param_1 = param_2;
       local_9 = entry_2000f57e(0xfff0000);
-      _DAT_40022050 = _DAT_40022050 & 0xfffffffe;
+      (*(volatile uint *)0x40022050) = (*(volatile uint *)0x40022050) & 0xfffffffe;
     }
   }
   return local_9;

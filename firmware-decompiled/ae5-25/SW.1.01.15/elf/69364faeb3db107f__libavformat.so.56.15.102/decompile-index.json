@@ -9,8 +9,8 @@
     "external": 308,
     "entries": 1629,
     "functions": 1321,
-    "unconfirmed": 968,
-    "truncated": 1
+    "unconfirmed": 965,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "f1ccb1afab50a7a760fe86c17a85d640089e8dc93f910e8f425a51edc52b6462",
@@ -3008,14 +3008,24 @@
       "address": "0x1e8b8",
       "name": "entry",
       "block": ".text",
-      "mode": "ARM",
+      "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x1e8b8.c",
-      "sha256": "c8815490fad53c700213af9865c6d69b14e24398b65a300c63c8ef8fbbfa98e9",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "726f0cdc15b7aa1466428117ead7d2992c4388ba9a8912116c23180d636ce4ce",
       "status": "written",
-      "reason": "在 .text 按 ARM 复核，保留停止前的可见路径"
+      "reason": "0x1e9ec 和 0x1ea02 的 BL 进入 Thumb 段。0x1e8d0 调 0x2d5f4，0x1e8d4 按位或，0x1e8da 调 av_freep，0x1e8de 算术右移 31 位，0x1e8e0 恢复 PC",
+      "analysis_evidence": "0x1e9ec 和 0x1ea02 的 BL 进入 Thumb 段。0x1e8d0 调 0x2d5f4，0x1e8d4 按位或，0x1e8da 调 av_freep，0x1e8de 算术右移 31 位，0x1e8e0 恢复 PC",
+      "entry_bytes": "f8b500248668254637687368",
+      "original_mode": "ARM",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "c8815490fad53c700213af9865c6d69b14e24398b65a300c63c8ef8fbbfa98e9",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 ARM 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x1ebb0",
@@ -3914,9 +3924,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2d5a8.c",
-      "sha256": "df843e36a63b1ffa6c059b704dad2bc00231198910b2b9706b25cec1cb7426da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce7131bf5f02a6e344b8e22a4b76a903380289f135e18183e2d0f3ac7905cda4",
+      "status": "written",
+      "analysis_evidence": "检查对象 +0x1c 和协议表 +0x18，选项释放调用 av_opt_free，末尾 av_freep 作用于首参数",
+      "reviewed": true
     },
     {
       "address": "0x2d5f4",
@@ -3924,9 +3935,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2d5f4.c",
-      "sha256": "25e5ee16ed4ff7910c6b31abf956d1ff51c927c8a65a9a304c5e04c0447a7aa7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "933b9366650907010580b1df098f379a710e220d9f86662f8daedc8e98406d23",
+      "status": "written",
+      "analysis_evidence": "0x1e8d4 使用该调用的 r0，0x2d5a8 清理选项和 URL 后返回协议关闭结果",
+      "entry_bytes": "00b583b0019001a8fff7d4ff",
+      "prior_sha256": "25e5ee16ed4ff7910c6b31abf956d1ff51c927c8a65a9a304c5e04c0447a7aa7",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x1e8d4 使用该调用的 r0，0x2d5a8 清理选项和 URL 后返回协议关闭结果",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x2d608",

@@ -9,8 +9,8 @@
     "external": 129,
     "entries": 1989,
     "functions": 1860,
-    "unconfirmed": 368,
-    "truncated": 3
+    "unconfirmed": 364,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "c55b98d6c27f690e7d3c28c26540e5271a72e2b3bdef4755af6731987201cadc",
@@ -9766,11 +9766,21 @@
       "qualified_name": "ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadBTCallData",
       "old_status": "truncated",
       "relative_path": "functions/0x5053c.c",
-      "sha256": "090b20dcf0bd789d6a4bf30c4fb8fa3e0701ff40eebd545e2cac109763cdbe5f",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "a3c0bc1592247c2e6935337952e6e398f6d08e5fcc28b1730753876ff705ff0e",
       "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "0x5076c 长度异常分支到 0x50918 的 __cxa_throw_bad_array_new_length，后接字面量池。0x507d6 与 0x507dc 的步长为 0x68、0xfc，0x507e8 截取低八位，0x507f8 经 r5 调用",
+      "analysis_evidence": "0x5076c 长度异常分支到 0x50918 的 __cxa_throw_bad_array_new_length，后接字面量池。0x507d6 与 0x507dc 的步长为 0x68、0xfc，0x507e8 截取低八位，0x507f8 经 r5 调用",
+      "entry_bytes": "f74b1020f74a2de9f04f8b46",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Subroutine does not return */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "090b20dcf0bd789d6a4bf30c4fb8fa3e0701ff40eebd545e2cac109763cdbe5f",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x50954",
@@ -9780,15 +9790,32 @@
       "qualified_name": "ECSDKFrameWork::ECSDKAPPManagerImpl::callECSDKEvent",
       "old_status": "truncated",
       "relative_path": "functions/0x50954.c",
-      "sha256": "de624a357df902496be7c7915f821aa0f14204e556f796b02e3c4f5c89bf0c9b",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "2fd06718319c4305a2fe5591f2884fcbcea7ba7b3ee9ac6cb16c02557fb3c593",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x0004c88a、0x0004cbbc）",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r3, r4, r5, lr}。核对非连续块和共享尾段"
+      "flow_review": "23 个静态分支均已核对，动态绑定待验证",
+      "reason": "0x50954 的符号长 470 字节，0x5095c 调用 getEventType，23 个分支均恢复 LR 后经 Thumb B.W 转到过程链接表。逐个对照 R_ARM_JUMP_SLOT 和同件实现，原警告 0x4c88a 与 0x4cbbc 在此范围之外，实际绑定依赖运行环境",
+      "flow_status": "conditional",
+      "flow_evidence": "0x50954 的符号长 470 字节，0x5095c 调用 getEventType，23 个分支均恢复 LR 后经 Thumb B.W 转到过程链接表。逐个对照 R_ARM_JUMP_SLOT 和同件实现，原警告 0x4c88a 与 0x4cbbc 在此范围之外，实际绑定依赖运行环境",
+      "analysis_evidence": "0x50954 的符号长 470 字节，0x5095c 调用 getEventType，23 个分支均恢复 LR 后经 Thumb B.W 转到过程链接表。逐个对照 R_ARM_JUMP_SLOT 和同件实现，原警告 0x4c88a 与 0x4cbbc 在此范围之外，实际绑定依赖运行环境",
+      "entry_bytes": "38b5054608680c46ebf714ed",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Subroutine does not return */",
+        "/* WARNING: Could not recover jumptable at 0x0004c88a. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */",
+        "/* WARNING: Could not recover jumptable at 0x0004cbbc. Too many branches */",
+        "/* WARNING: Bad instruction - Truncating control flow here */",
+        "/* WARNING: Could not recover jumptable at 0x0004ca38. Too many branches */",
+        "/* WARNING: Could not recover jumptable at 0x0004cb90. Too many branches */"
+      ],
+      "prior_sha256": "de624a357df902496be7c7915f821aa0f14204e556f796b02e3c4f5c89bf0c9b",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "original_flow_review": "跳转目标未完全恢复（0x0004c88a、0x0004cbbc）",
+      "original_flow_evidence": ".text Thumb，入口 push {r3, r4, r5, lr}。核对非连续块和共享尾段",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x50b2c",
@@ -9797,8 +9824,15 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::ECSDKAPPManagerImpl::callECSDKEvent",
       "relative_path": "functions/0x50b2c.c",
-      "sha256": "f76393ae83e9f57f2bc624cd387c259f9854f66a024ad753209d2a8b99fb72a7",
-      "status": "written"
+      "sha256": "3f737eb29dc91ec5389723e3299dbb6afbc82005707cac7821c11048764026aa",
+      "status": "written",
+      "analysis_evidence": "0x50b2c 的 SUB.W 只修改 r0，0x50b30 直接 B 到 callECSDKEvent",
+      "entry_bytes": "a0f1080010e700bf2de9f04f",
+      "prior_sha256": "f76393ae83e9f57f2bc624cd387c259f9854f66a024ad753209d2a8b99fb72a7",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x50b2c 的 SUB.W 只修改 r0，0x50b30 直接 B 到 callECSDKEvent",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x50b34",
@@ -9807,9 +9841,10 @@
       "mode": "Thumb",
       "qualified_name": "ECSDKFrameWork::ECSDKAPPManagerImpl::uploadBTCallData",
       "relative_path": "functions/0x50b34.c",
-      "sha256": "e65381f1243bf15e43377feab6f3a314f3619900df991a357737da4c44fcc1ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8a2579370b2b1eefedb14af9f5dd0c656ebc165678fd4db195830fcbd91f22e7",
+      "status": "written",
+      "analysis_evidence": "0x50b64 设置事件号，0x50b6e 调用 AEvent 构造，两个 setInt32 和一个 setVariant 与 0x5053c 的读取次序对应",
+      "reviewed": true
     },
     {
       "address": "0x50e40",
@@ -18142,11 +18177,20 @@
       "qualified_name": "Json::valueToString[abi:cxx11]",
       "old_status": "truncated",
       "relative_path": "functions/0x78ebc.c",
-      "sha256": "0bbfffc589084edc84fb56052c81cfc0232d8c14d412f69f5f9c932f0f14a949",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "f2664b3ede82ba4ed7e709a51013ca79ff1595443ba933cf17667226c87833d6",
       "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "0x78edc、0x78ee6 区分有限值和 NaN，0x78f56 将 d8 传给 snprintf。0x78f8c 替换逗号，0x79042 追加两字节，0x7907a 经 PLT 抛出长度异常，0x79080 起为常量",
+      "analysis_evidence": "0x78edc、0x78ee6 区分有限值和 NaN，0x78f56 将 d8 传给 snprintf。0x78f8c 替换逗号，0x79042 追加两字节，0x7907a 经 PLT 抛出长度异常，0x79080 起为常量",
+      "entry_bytes": "9fed707bb0eec06b2de9f043",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "0bbfffc589084edc84fb56052c81cfc0232d8c14d412f69f5f9c932f0f14a949",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x790a4",

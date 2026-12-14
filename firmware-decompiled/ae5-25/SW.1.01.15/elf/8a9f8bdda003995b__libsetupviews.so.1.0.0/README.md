@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 3,160 · 未确认 438 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
+正文 3,159 · 未确认 437 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 1 · 剩余疑点 4
 
 原件路径 `filesystems/spapp/lib/libsetupviews.so.1.0.0`
 
@@ -31,3 +31,7 @@
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
 
 在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `8a9f8bdda003995b` 和地址查找待复核项。
+
+| 误识别地址 | 原名称 | 排除依据 |
+| --- | --- | --- |
+| 0x16ddca | FUN\_0016ddca | 0x1752c0 的 .ARM.exidx 记录经 PREL31 指向 0x7f1a8，第二字 0x7fff8afc 指向 .ARM.extab 的 0x16ddc0。此处位于异常展开记录 +0xa，所在节无执行标志 |

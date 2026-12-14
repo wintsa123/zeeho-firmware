@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见对 __assert_fail、coprocessor_movefromRt 的调用。
+// 功能：检查事务中止原因并回滚，用原帧或栈上的 0x98 字节副本恢复上下文。
 // 名称：_ITM_abortTransaction
 // 地址：0x15b04
 // 组件：libitm.so.1.0.0
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按原始指令和静态引用复核
 
 void _ITM_abortTransaction(uint param_1)
 
@@ -17,7 +17,6 @@ void _ITM_abortTransaction(uint param_1)
   undefined1 auStack_b0 [152];
 
   if ((param_1 & 0xffffffef) != 1) {
-LAB_00015b92:
                     /* WARNING: Subroutine does not return */
     __assert_fail("reason == userAbort || reason == (userAbort | outerAbort)",
                   "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbot/rhe6x86_64--arm-none-linux-gnueabihf/build/src/gcc/libitm/beginend.cc"
@@ -42,8 +41,7 @@ LAB_00015b92:
         FUN_00016c44(&DAT_000301c0,__src);
       }
       *(undefined4 *)((int)__src + 0xe0) = 0;
-      FUN_00017070(0x18,__src,*(undefined4 *)((int)__src + 0xd8));
-      goto LAB_00015b92;
+      return FUN_00017070(0x18,__src);  // 恢复后回到事务保存点。
     }
     if (*(char *)(puVar1[1] + 7) == '\0') {
                     /* WARNING: Subroutine does not return */
@@ -54,7 +52,7 @@ LAB_00015b92:
     *(int *)((int)__src + 0x104) = iVar2;
     memcpy(auStack_b0,__src,0x98);
     FUN_000157d0(__src,iVar2 * 200 + iVar4,1);
-    FUN_00017070(0x18,auStack_b0,iVar3);
+    return FUN_00017070(0x18,auStack_b0);  // 不会顺序进入 abort。
   }
                     /* WARNING: Subroutine does not return */
   abort();

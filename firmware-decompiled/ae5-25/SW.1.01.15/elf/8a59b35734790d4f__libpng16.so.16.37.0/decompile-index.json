@@ -9,8 +9,8 @@
     "external": 43,
     "entries": 631,
     "functions": 588,
-    "unconfirmed": 427,
-    "truncated": 2
+    "unconfirmed": 424,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "7e7e6badf7140e16518b4d13c85cfae58d4a2ec495ca826da0bd4a3f45bc3018",
@@ -1780,11 +1780,20 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x4205643c.c",
-      "sha256": "3cd69905c5f7fa2724bc697c19893eeb7cbfebc4561bc5c46d528c34e389d222",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "2ebae07e506e97cf8b32732e6d9732149e3fc30aa23797b643bf57bb4cd192cf",
       "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "0x4205644a 乘加，0x42056452 调 floor。阈值来自 0x42056488 起的三个双精度常量。0x4205647a 返回，0x42056480 以原 r0、r1 调 0x42057df8",
+      "analysis_evidence": "0x4205644a 乘加，0x42056452 调 floor。阈值来自 0x42056488 起的三个双精度常量。0x4205647a 返回，0x42056480 以原 r0、r1 调 0x42057df8",
+      "entry_bytes": "f6ee000bdfed111b38b50446",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "3cd69905c5f7fa2724bc697c19893eeb7cbfebc4561bc5c46d528c34e389d222",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x420564a0",
@@ -2225,9 +2234,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x42057df8.c",
-      "sha256": "72f0c4b28821402029f9bc584a0156ec99ae24d0369535142a0f547138a3d3d2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f39ea47c1e4a7c1452e688f4dca1ee954756e926d0874fb6d61e79a4212ced1",
+      "status": "written",
+      "analysis_evidence": "前缀 fixed point overflow in 占 24 字节，附加计数上限 0xc3。0x42056480 与 0x4205d7e6 均以此调用结束",
+      "reviewed": true
     },
     {
       "address": "0x42057e4c",
@@ -3557,11 +3567,20 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x4205d788.c",
-      "sha256": "ef4ce7a496013fddb0f3e8a1e012cd611cc1d2f2fb7bc0d958e7cd90ccc868b8",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "855f3b5fb07609df1f012ac7aaf20a4862c1ab1bd78e66fb014194e9810ad28e",
       "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "0x4205d7a2 跳到 0x4205d7d6 做缩放。0x4205d7f0 起为 128、正负 2147483647、100000 四个双精度常量，0x4205d7e6 调用溢出处理",
+      "analysis_evidence": "0x4205d7a2 跳到 0x4205d7d6 做缩放。0x4205d7f0 起为 128、正负 2147483647、100000 四个双精度常量，0x4205d7e6 调用溢出处理",
+      "entry_bytes": "b5eec00b10b50446f1ee10fa",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "ef4ce7a496013fddb0f3e8a1e012cd611cc1d2f2fb7bc0d958e7cd90ccc868b8",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x4205d814",

@@ -2,9 +2,9 @@
 
 # fw_patch_test.bin · ARM:LE:32:v8 · 2c5b4458fb6e
 
-[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [AIC 补丁复核](../aicbt-review.md)
 
-正文 22 · 未确认 21 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 34 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/firmware/fw_patch_test.bin`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-AIC 蓝牙补丁 · entry\_00100002、entry\_00100004。以下功能依据静态注释推断。
+AIC 蓝牙补丁 · entry\_00100000、entry\_00100004。以下功能依据静态注释推断。
 
-- [0x100002](functions/0x100002.c) 直接返回，伪代码中未见其他操作。
-- [0x100004](functions/0x100004.c) 功能未能确认；可见对 func\_0x000d7244 的调用。
-- [0x100090](functions/0x100090.c) 功能未能确认；可见对 func\_0x000d7244 的调用。
+- [0x100000](functions/0x100000.c) 仅执行 Thumb 的 BX LR，沿调用者返回地址退出，无额外寄存器或内存操作。
+- [0x100004](functions/0x100004.c) 读取测试对象 +0x9e 的索引，组装定时记录并提交。递增 +0xa9 待处理数，按 0x62 字节步长选取硬件记录并把状态设为 1。
+- [0x100090](functions/0x100090.c) 根据选中对象 +0xa6 的低两位在 28 位环形时间轴上对齐下一时点。满足间隔条件时提交记录、递增待处理数，并按模式更新半字寄存器。
 
 ## 调用线索
 

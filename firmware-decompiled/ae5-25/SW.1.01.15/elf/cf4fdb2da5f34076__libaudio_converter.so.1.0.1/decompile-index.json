@@ -9,8 +9,8 @@
     "external": 25,
     "entries": 77,
     "functions": 52,
-    "unconfirmed": 7,
-    "truncated": 1
+    "unconfirmed": 5,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "51b2ba78e1e6f63c1b62bcc976a704d466581b4b10591ef8df83eeefc1840a06",
@@ -318,14 +318,24 @@
       "address": "0x114f8",
       "name": "entry",
       "block": ".text",
-      "mode": "ARM",
+      "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x114f8.c",
-      "sha256": "86d439b45e2a6fdddf732f7119c5aa5fbf96cc525057f8de666dc1fc6e2758ae",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "56f109248f50b88dbce3b048eb9130b2406eb54f1b7ccbd3a8205135d304c694",
       "status": "written",
-      "reason": "在 .text 按 ARM 复核，保留停止前的可见路径"
+      "reason": "0x22ed8 存放 0x15b9，装载偏移 0x10000。0x115b8 的 Thumb B.W 指向 0x114f8，61 条指令至 0x11596。0x11498 和 0x114b0 的重定位分别指向 SampleChannel、SampleFormat 两种 map 构造，0x11552、0x1158e 调用 __aeabi_atexit",
+      "analysis_evidence": "0x22ed8 存放 0x15b9，装载偏移 0x10000。0x115b8 的 Thumb B.W 指向 0x114f8，61 条指令至 0x11596。0x11498 和 0x114b0 的重定位分别指向 SampleChannel、SampleFormat 两种 map 构造，0x11552、0x1158e 调用 __aeabi_atexit",
+      "entry_bytes": "2de9f047adf52c7d264c0aaf",
+      "original_mode": "ARM",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "86d439b45e2a6fdddf732f7119c5aa5fbf96cc525057f8de666dc1fc6e2758ae",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 ARM 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x115b8",
@@ -333,9 +343,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x115b8.c",
-      "sha256": "e6222acddb56dc4929ea0fcaf3908444ab44e0f44e9579fa1bdcdc52b1561bbc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c048d444eaa655011a79e9881ca72dc8f331a8050203d4924e7d289fa4c2d17",
+      "status": "written",
+      "analysis_evidence": "0x115b8 唯一的 Thumb B.W 指向 0x114f8，0x115bc 为另一 ARM 入口",
+      "entry_bytes": "fff79ebf14309fe514209fe5",
+      "prior_sha256": "e6222acddb56dc4929ea0fcaf3908444ab44e0f44e9579fa1bdcdc52b1561bbc",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x115b8 唯一的 Thumb B.W 指向 0x114f8，0x115bc 为另一 ARM 入口",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x115bc",

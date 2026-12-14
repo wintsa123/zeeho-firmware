@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrStateEventExceptionWithInfo、CsrBtGattStartScanCentralProcedure 的调用。
+// 功能：读取当前 GATT 记录的扫描参数，转交两个时间字段和原请求，未配置时报告异常。
 // 名称：CsrBtGattStartScanProcedure
 // 地址：0x2ddc44
 // 组件：libGbtsTask.so

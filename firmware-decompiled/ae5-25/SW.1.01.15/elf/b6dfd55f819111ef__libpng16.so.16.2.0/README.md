@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 604 · 未确认 445 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 14 · 已解释 0 · 剩余疑点 14
+正文 604 · 未确认 443 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 14 · 已解释 1 · 剩余疑点 13
 
 原件路径 `filesystems/spsdk/lib/libpng16.so.16.2.0`
 
@@ -16,13 +16,13 @@
 
 PNG 图像编解码。以下功能依据静态注释推断。
 
+- [0x15a2c](functions/0x15a2c.c) 扫描带符号、小数点和指数的数值文本，保存解析状态和停止位置，返回状态位 3。
+- [0x15b12](functions/0x15b12.c) 从头验证数值文本，成功且读到末尾或零字符时返回完整状态，否则返回零。
 - [0x1537c](functions/0x1537c.c) 将调用转交给 png\_get\_header\_ver，不传入参数。
-- [0x153ec](functions/0x153ec.c) 直接返回常量 0x296a。
-- [0x18270](functions/0x18270.c) 读取并返回 param\_1 偏移 0x40c 处的字段。
 
 ## 调用线索
 
-[0x14034](functions/0x14034.c) → [0x14798](functions/0x14798.c) · [0x1481c](functions/0x1481c.c) → [0x147bc](functions/0x147bc.c) · [0x14930](functions/0x14930.c) → [0x27150](functions/0x27150.c) · [0x1496c](functions/0x1496c.c) → [0x14860](functions/0x14860.c) · [0x14ab2](functions/0x14ab2.c) → [0x17224](functions/0x17224.c)
+[0x15b12](functions/0x15b12.c) → [0x15a2c](functions/0x15a2c.c) · [0x14034](functions/0x14034.c) → [0x14798](functions/0x14798.c) · [0x1481c](functions/0x1481c.c) → [0x147bc](functions/0x147bc.c) · [0x14930](functions/0x14930.c) → [0x27150](functions/0x27150.c) · [0x1496c](functions/0x1496c.c) → [0x14860](functions/0x14860.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、software_udf 的调用。
+// 功能：请求进程组内线程退出，若系统调用返回则继续请求线程退出，失败记录线程错误号。
 // 名称：_Exit
 // 地址：0x41de4e2c
 // 组件：libc-2.30.so

@@ -5,11 +5,11 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00010000",
   "function_counts": {
-    "written": 2591,
-    "entries": 2591,
-    "functions": 2591,
-    "unconfirmed": 2439,
-    "truncated": 3
+    "written": 2592,
+    "entries": 2592,
+    "functions": 2592,
+    "unconfirmed": 2427,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
@@ -29,13 +29,41 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x100e0.c",
-      "sha256": "8bc125fb362a512e4515a5ed3d23ba1abc7f0e5faf40108bd8c9a3f93e2296eb",
-      "unconfirmed": true,
+      "sha256": "85863b550012ae1d528609aff8b1513ed072774f04e5f55e61a240223df85c8e",
       "status": "written",
       "control_flow_warning": true,
-      "flow_review": "跳转目标未完全恢复（0x00010138）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 mov r4, r0。核对间接跳转目标及返回寄存器"
+      "flow_review": "对照分支和实际函数边界核实",
+      "flow_status": "resolved",
+      "flow_evidence": "0x100e0 保存 r0，0x100f0 恢复到 r0，0x100f2 调用 0x9f18a。旧跳转警告 0x10138 属于另有栈帧的 0x100f8，地址 0xa493c 存指针 0x100f9",
+      "analysis_evidence": "0x100e0 保存 r0，0x100f0 恢复到 r0，0x100f2 调用 0x9f18a。旧跳转警告 0x10138 属于另有栈帧的 0x100f8，地址 0xa493c 存指针 0x100f9",
+      "entry_bytes": "044608b588f0f0fa74f0b2ff",
+      "original_warnings": [
+        "/* WARNING: Subroutine does not return */",
+        "/* WARNING: Could not recover jumptable at 0x00010138. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ],
+      "prior_sha256": "8bc125fb362a512e4515a5ed3d23ba1abc7f0e5faf40108bd8c9a3f93e2296eb",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x100e0 保存 r0，0x100f0 恢复到 r0，0x100f2 调用 0x9f18a。旧跳转警告 0x10138 属于另有栈帧的 0x100f8，地址 0xa493c 存指针 0x100f9",
+      "original_flow_review": "跳转目标未完全恢复（0x00010138）",
+      "original_flow_evidence": ".text Thumb，入口 mov r4, r0。核对间接跳转目标及返回寄存器",
+      "source": "independent",
+      "reviewed": true
+    },
+    {
+      "address": "0x100f8",
+      "name": "FUN_000100f8",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "只读表 0xa493c 存 Thumb 指针 0x100f9。入口保存通用寄存器及 d8，0x10132 至 0x10138 按原栈帧恢复。独立重导 307 条，最后 0x104bc 回跳退出路径，配置名来自 0x103ec",
+      "entry_bytes": "2de9f04f2ded028b91b00291",
+      "reason": "只读表 0xa493c 存 Thumb 指针 0x100f9。入口保存通用寄存器及 d8，0x10132 至 0x10138 按原栈帧恢复。独立重导 307 条，最后 0x104bc 回跳退出路径，配置名来自 0x103ec",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x100f8.c",
+      "reviewed": true,
+      "sha256": "14048e1691a8860b447edcb3b921752c6de616566ae43f62da41e00cab53764d"
     },
     {
       "address": "0x104c8",
@@ -424,11 +452,20 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x18f90.c",
-      "sha256": "a0d45ca269405aa877c389d0ee3c5a1666c4d5aa5f394e5b5e35bbbde0c2a80e",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "31141aaa0e4dc89d5b43136297d37e2c7a524d5de0bb5c93ea3c6f454d56e581",
       "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "Thumb 的 0x18f9c 保存原 SP，0x18f9e 清低四位，0x18fa4 调用 0x18fac。0x18fa8 是 0x18f98 读取的相对字面量。调用链经 0x985f4、0x100e0 到 0x9f18a",
+      "analysis_evidence": "Thumb 的 0x18f9c 保存原 SP，0x18f9e 清低四位，0x18fa4 调用 0x18fac。0x18fa8 是 0x18f98 读取的相对字面量。调用链经 0x985f4、0x100e0 到 0x9f18a",
+      "entry_bytes": "4ff0000b4ff0000e03497944",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "a0d45ca269405aa877c389d0ee3c5a1666c4d5aa5f394e5b5e35bbbde0c2a80e",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x18fac",
@@ -436,8 +473,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18fac.c",
-      "sha256": "a8a2f13d41cd274dd3459f75125d1fd281da49b2d06b342cf82162814367b91f",
-      "status": "written"
+      "sha256": "551a28cee9ca6ed0b56c13f6167bc1e04e6e902f25c9ba6658ddbf52ec33dd2f",
+      "status": "written",
+      "analysis_evidence": "0x18fb0 取 argv，0x18fba 取 argc，0x18fc8、0x18fcc、0x18fd0 存三个奇地址。0x18fbe 调用 0x84d68",
+      "entry_bytes": "002307b5021d0193044b0093",
+      "prior_sha256": "a8a2f13d41cd274dd3459f75125d1fd281da49b2d06b342cf82162814367b91f",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x18fb0 取 argv，0x18fba 取 argc，0x18fc8、0x18fcc、0x18fd0 存三个奇地址。0x18fbe 调用 0x84d68",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x18fd4",
@@ -2379,11 +2423,21 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x25258.c",
-      "sha256": "af009355dc202aba67dd8bb3710c27559aa40571cac3f4dc1423b00754bf13af",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "8030007db39dfdbbf0954c543cd5624e83bb37421b920075735030b1af096513",
       "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "0x256ba 报告 unrecognized，0x256be 调 0x812cc，其后为字面量。可见 -follow、-type、-exec、括号和占位符检查",
+      "analysis_evidence": "0x256ba 报告 unrecognized，0x256be 调 0x812cc，其后为字面量。可见 -follow、-type、-exec、括号和占位符检查",
+      "entry_bytes": "2de9f04fa3b0dff818b30023",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Subroutine does not return */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "af009355dc202aba67dd8bb3710c27559aa40571cac3f4dc1423b00754bf13af",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x25854",
@@ -6443,9 +6497,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4bdbc.c",
-      "sha256": "b756a5c50c12c4ad47661b0b34b80e1ce348a10d8dd7a1402f3857e31105e174",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4db30d7fc85aad32a34378b55a39fd63e6d9444eb914b89a61859fbe4cd85b32",
+      "status": "written",
+      "analysis_evidence": "0x4bdd4 传入程序名和参数数组，0x4bdde 与 0x4bde2 比较错误码 13、2。0x4bdf4 调 0x9ea06",
+      "reviewed": true
     },
     {
       "address": "0x4be38",
@@ -6604,11 +6659,21 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0x4cde4.c",
-      "sha256": "3df00a09b0b6ecf4ba8870218444eb0aadecc9b97574626243fe15124601641f",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "29046f0af94112b27730e2edbe22f589738301ee3158910d8379bd997129957a",
       "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "0x4ceee 和 0x4cf1a 附近处理命令查询，0x4cf26 调 0x4bdbc，失败经 0x4bdf4 退出。其后常量不属于命令分派",
+      "analysis_evidence": "0x4ceee 和 0x4cf1a 附近处理命令查询，0x4cf26 调 0x4bdbc，失败经 0x4bdf4 退出。其后常量不属于命令分派",
+      "entry_bytes": "0546144680b50f46fff7d2ff",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */",
+        "/* WARNING: Subroutine does not return */"
+      ],
+      "prior_sha256": "3df00a09b0b6ecf4ba8870218444eb0aadecc9b97574626243fe15124601641f",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x4cf40",
@@ -13512,9 +13577,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x80764.c",
-      "sha256": "0854ee61f718ac230f19d3449c9fdfef85a38266f44ed4b498c7ef0cf8dc4ee4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3d34ea990b172ff474c0e64284c3e491114f953affcf0f13b6ac2a57b0075cd",
+      "status": "written",
+      "analysis_evidence": "读取 DAT_000d9a94 作为可选回调，随后以 DAT_000d9222 调用 0x100e0",
+      "reviewed": true
     },
     {
       "address": "0x80780",
@@ -13904,9 +13970,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x812cc.c",
-      "sha256": "c447c5d10155e7a8143ad470026cfcaed3a4b2c7f46dcd74e744eba7a4b4ff14",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "70eb032b1a7312d647118a8b1011e2107053e3c73ac2a1ddcf923c842c5518d4",
+      "status": "written",
+      "analysis_evidence": "0x812d8 查找名称，0x812e0 调 0x80764。文本包含 BusyBox 版本、Usage 和无帮助提示",
+      "reviewed": true
     },
     {
       "address": "0x81344",
@@ -14458,9 +14525,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x84d68.c",
-      "sha256": "0326e5f9207bbd4075f6f75336119831eb529df4f13733fbd6372b9a5cd6393f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3cc06a0797a3b16143f26987974959a724a72f2e9738c5b0cde2d5c734dd715",
+      "status": "written",
+      "analysis_evidence": "先以 argv + argc + 1 和 argv[0] 调用 0x84c30，再转交主入口和参数",
+      "reviewed": true
     },
     {
       "address": "0x84d90",
@@ -21620,9 +21688,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x985f4.c",
-      "sha256": "4e257a593dc05e2686ea8e7285306f2efa093f27662e51c94b2f60d9f0c07b91",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa6dc4dc05bdf5f727de92d8a4a4f755e3224e0eda46d9a173fd49e099afbbca",
+      "status": "written",
+      "analysis_evidence": "0x985fc 计算环境数组，0x9860c 以 argc、argv、envp 调用 r6，0x9860e 保留 r0 调退出例程",
+      "entry_bytes": "f8b54f1c0c46154602eb8707",
+      "original_warnings": [
+        "/* WARNING: Subroutine does not return */"
+      ],
+      "prior_sha256": "4e257a593dc05e2686ea8e7285306f2efa093f27662e51c94b2f60d9f0c07b91",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x985fc 计算环境数组，0x9860c 以 argc、argv、envp 调用 r6，0x9860e 保留 r0 调退出例程",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x98612",
@@ -24731,9 +24808,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x9ea06.c",
-      "sha256": "18fd35a32a50eacf79c3fd5217af26c7805b5e3729e2da4c140151fe1c5e2fb5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "513107c19f46c33e085e9dac2841886b5a20d575e323e401c145a15ca1773e19",
+      "status": "written",
+      "analysis_evidence": "0x9ea06 入栈后在 0x9ea08 直接调用 0x9f18a，后者不返回。0x1959a 独立调用 0x9ea0c",
+      "entry_bytes": "08b500f0bffb3b464ff02107",
+      "prior_sha256": "18fd35a32a50eacf79c3fd5217af26c7805b5e3729e2da4c140151fe1c5e2fb5",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x9ea06 入栈后在 0x9ea08 直接调用 0x9f18a，后者不返回。0x1959a 独立调用 0x9ea0c",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x9ea0c",
@@ -24741,9 +24824,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x9ea0c.c",
-      "sha256": "68a4b5b5553813285c0534c777dc34ba00d50f468c12080443c98bc1a03e0012",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "407990a428dabe78b5d82fbccf2c5e599742fa51db77885830d18956a5e502f6",
+      "status": "written",
+      "analysis_evidence": "0x1959a 传入路径和模式 6，0x9ea0e 设置 r7，0x9ea12 执行 SVC，0x9ea16 尾跳 0x850cc",
+      "entry_bytes": "3b464ff0210700df1f46e6f7",
+      "prior_sha256": "68a4b5b5553813285c0534c777dc34ba00d50f468c12080443c98bc1a03e0012",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x1959a 传入路径和模式 6，0x9ea0e 设置 r7，0x9ea12 执行 SVC，0x9ea16 尾跳 0x850cc",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x9ea1a",
@@ -25372,9 +25461,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x9f18a.c",
-      "sha256": "de96b161bae39fbf0e9cede74e08d2c6d7036df26ed49aac82a9b996db445c0d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "72c9f30c427e7272d99ca7349e8e25296cdee03af3446957db99d570e80b3702",
+      "status": "written",
+      "analysis_evidence": "0x9f18a 保存 r0，0x9f18e 设 r7 为 248，0x9f19a 设为 1。0x9f1a2 回跳 0x9f196，未见正常返回",
+      "entry_bytes": "03463a464ff0f80700df1746",
+      "prior_sha256": "de96b161bae39fbf0e9cede74e08d2c6d7036df26ed49aac82a9b996db445c0d",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x9f18a 保存 r0，0x9f18e 设 r7 为 248，0x9f19a 设为 1。0x9f1a2 回跳 0x9f196，未见正常返回",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x9f1a4",

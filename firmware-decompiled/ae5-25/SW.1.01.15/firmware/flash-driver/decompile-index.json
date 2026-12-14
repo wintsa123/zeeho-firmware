@@ -8,7 +8,7 @@
     "written": 11,
     "entries": 11,
     "functions": 11,
-    "unconfirmed": 9,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -20,9 +20,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2000f000.c",
-      "sha256": "0c7be905ad6973bb65c5ad62392d60ebbcfdf486f6a0bbff48bf5c1f0e1323e0",
+      "sha256": "ed46862e36e23f9b71948a701c9fb90f22065e2fe07ad4cc565b29960f2fefa0",
       "reviewed": true,
-      "status": "written"
+      "status": "written",
+      "analysis_evidence": "原始 S3 记录与 ELF .text 一致，核对 32 条 Thumb 指令。0x2000f014、0x2000f01a 依次写同一端口。0x2000f036、0x2000f03c 对第二组重复该顺序。0x2000f01e 是容量半字读取，0x2000f024 在不超过 512 时跳过第二组",
+      "entry_bytes": "80b400af104b1b6803f08003002b05d0",
+      "original_warnings": [
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+      ],
+      "prior_sha256": "0c7be905ad6973bb65c5ad62392d60ebbcfdf486f6a0bbff48bf5c1f0e1323e0",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "原始 S3 记录与 ELF .text 一致，核对 32 条 Thumb 指令。0x2000f014、0x2000f01a 依次写同一端口。0x2000f036、0x2000f03c 对第二组重复该顺序。0x2000f01e 是容量半字读取，0x2000f024 在不超过 512 时跳过第二组",
+      "source": "independent"
     },
     {
       "address": "0x2000f064",
@@ -30,9 +39,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2000f064.c",
-      "sha256": "83f39fb739d1400f495fae418fb2359d2427d29bde517d29a5b24b342484529e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "300bda19b0829a6dc0cd00b4f9d1d7ff3212cbe63fc4552d19f5544c5e490083",
+      "status": "written",
+      "analysis_evidence": "原始 S3 记录与 ELF .text 一致，核对 20 条 Thumb 指令。0x2000f06e 和 0x2000f084 的 ORR 掩码均为 0x80，0x2000f07c 的 BLS 可直接跳到收尾",
+      "entry_bytes": "80b400af0a4b1b68094a43f080031360",
+      "original_warnings": [
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+      ],
+      "prior_sha256": "83f39fb739d1400f495fae418fb2359d2427d29bde517d29a5b24b342484529e",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "原始 S3 记录与 ELF .text 一致，核对 20 条 Thumb 指令。0x2000f06e 和 0x2000f084 的 ORR 掩码均为 0x80，0x2000f07c 的 BLS 可直接跳到收尾",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x2000f0a0",
@@ -40,9 +58,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2000f0a0.c",
-      "sha256": "ce717cc13d6091b4acaca2105aad80d85c7c00efcb4e2832ba331a5c8fab7808",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f6e573c131b561c5ee88272889c90afc985db8c0f9d3377562f8b175c067329c",
+      "status": "written",
+      "analysis_evidence": "原始 S3 记录与 ELF .text 一致，核对 114 条 Thumb 指令。0x2000f0b8 的 BHS 以 0x0807ffff 为含等号边界。0x2000f0d4、0x2000f0da、0x2000f0e6 分别设置模式、写地址和启动。第二组顺序为 0x2000f11a、0x2000f120、条件写 0x2000f132、0x2000f13e",
+      "entry_bytes": "80b584b000af78603f4b1b88b3f5007f",
+      "original_warnings": [
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+      ],
+      "prior_sha256": "ce717cc13d6091b4acaca2105aad80d85c7c00efcb4e2832ba331a5c8fab7808",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "原始 S3 记录与 ELF .text 一致，核对 114 条 Thumb 指令。0x2000f0b8 的 BHS 以 0x0807ffff 为含等号边界。0x2000f0d4、0x2000f0da、0x2000f0e6 分别设置模式、写地址和启动。第二组顺序为 0x2000f11a、0x2000f120、条件写 0x2000f132、0x2000f13e",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x2000f1c8",
@@ -50,9 +77,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2000f1c8.c",
-      "sha256": "651ec03087930d2f5c6d81b39519e3d218e5bb196717775a94f43862697fd77d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77e7ecb0c62a6a01bc710400ea9066e1446802250ffa806f140c1f689cff597d",
+      "status": "written",
+      "analysis_evidence": "原始 S3 记录与 ELF .text 一致，核对 96 条 Thumb 指令。0x2000f1e6 的 BNE 到 0x2000f220。0x2000f20e 如果未跳转则经 0x2000f212 直接退出。三个路径均分别 ORR 4 与 0x40，保留两次寄存器写入",
+      "entry_bytes": "80b582b000af364b1b88b3f5007f43d9",
+      "original_warnings": [
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+      ],
+      "prior_sha256": "651ec03087930d2f5c6d81b39519e3d218e5bb196717775a94f43862697fd77d",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "原始 S3 记录与 ELF .text 一致，核对 96 条 Thumb 指令。0x2000f1e6 的 BNE 到 0x2000f220。0x2000f20e 如果未跳转则经 0x2000f212 直接退出。三个路径均分别 ORR 4 与 0x40，保留两次寄存器写入",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x2000f2b8",
@@ -60,9 +96,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2000f2b8.c",
-      "sha256": "ffa82d4252f8ccf5aafe64bc25c4a3308b4597a4700374e82dc47e6bd5a2fa25",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0dcf226f7ef7912882b8f08e766215a9e0d81b23014fb980051c16077cd53689",
+      "status": "written",
+      "analysis_evidence": "原始 S3 记录与 ELF .text 一致，核对 94 条 Thumb 指令。0x2000f2f8、0x2000f332、0x2000f36c 均为 STR。容量不超过 512 时仅走第一组，否则用无符号地址与 0x0807ffff 比较。两个组分别调用 0x2000f544、0x2000f57e",
+      "entry_bytes": "80b584b000af786039600023fb73324b",
+      "original_warnings": [
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+      ],
+      "prior_sha256": "ffa82d4252f8ccf5aafe64bc25c4a3308b4597a4700374e82dc47e6bd5a2fa25",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "原始 S3 记录与 ELF .text 一致，核对 94 条 Thumb 指令。0x2000f2f8、0x2000f332、0x2000f36c 均为 STR。容量不超过 512 时仅走第一组，否则用无符号地址与 0x0807ffff 比较。两个组分别调用 0x2000f544、0x2000f57e",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x2000f3a4",
@@ -70,9 +115,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2000f3a4.c",
-      "sha256": "8a73f2fcd12052e6cbeea10193fe57ee65767632eaeb2e5e28f717f323ee43b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3c17fc52b701be16c2faac368fb01a85f4921da73e3d02a1cf1419fa76c71fd6",
+      "status": "written",
+      "analysis_evidence": "原始 S3 记录与 ELF .text 一致，核对 95 条 Thumb 指令。0x2000f3e6、0x2000f420、0x2000f45a 均为 STRH。容量不超过 512 时仅走第一组，否则用无符号地址与 0x0807ffff 比较。两个组分别调用 0x2000f544、0x2000f57e",
+      "entry_bytes": "80b584b000af78600b467b800023fb73",
+      "original_warnings": [
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+      ],
+      "prior_sha256": "8a73f2fcd12052e6cbeea10193fe57ee65767632eaeb2e5e28f717f323ee43b6",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "原始 S3 记录与 ELF .text 一致，核对 95 条 Thumb 指令。0x2000f3e6、0x2000f420、0x2000f45a 均为 STRH。容量不超过 512 时仅走第一组，否则用无符号地址与 0x0807ffff 比较。两个组分别调用 0x2000f544、0x2000f57e",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x2000f490",
@@ -80,8 +134,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2000f490.c",
-      "sha256": "f04ca73e553cce9c502e9b4ba109023e589a52f67cfb06410666b3694a6420d5",
-      "status": "written"
+      "sha256": "9a562eeac9c23e8a05514145bc2aa21b3f597a17a8f743f294423ee1d9c055d4",
+      "status": "written",
+      "analysis_evidence": "原始 S3 记录与 ELF .text 一致，核对 8 条 Thumb 指令。0x2000f494 的 PC 相对加载指向 0x2000f4a0，值为 0x40022020。0x2000f496 读取一个字，0x2000f498 传给 r0",
+      "entry_bytes": "80b400af024b1b681846bd4680bc7047",
+      "original_warnings": [
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+      ],
+      "prior_sha256": "f04ca73e553cce9c502e9b4ba109023e589a52f67cfb06410666b3694a6420d5",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "原始 S3 记录与 ELF .text 一致，核对 8 条 Thumb 指令。0x2000f494 的 PC 相对加载指向 0x2000f4a0，值为 0x40022020。0x2000f496 读取一个字，0x2000f498 传给 r0",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x2000f4a4",
@@ -89,9 +153,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2000f4a4.c",
-      "sha256": "6aded432fca80a97781589083acca3d2f2ea03d187fbb643843f79525583296b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "536d1de70294865ebd9c583ca0a4861dd5932400ec4d3fabfe4a040ade1f3712",
+      "status": "written",
+      "analysis_evidence": "原始 S3 记录与 ELF .text 一致，核对 34 条 Thumb 指令。字面量 0x2000f4f0 指向 0x4002200c。三次独立的 LDR 在 0x2000f4b0、0x2000f4c2、0x2000f4d4，按命中顺序短路",
+      "entry_bytes": "80b483b000af0023fb71104b1b6803f0",
+      "original_warnings": [
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+      ],
+      "prior_sha256": "6aded432fca80a97781589083acca3d2f2ea03d187fbb643843f79525583296b",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "原始 S3 记录与 ELF .text 一致，核对 34 条 Thumb 指令。字面量 0x2000f4f0 指向 0x4002200c。三次独立的 LDR 在 0x2000f4b0、0x2000f4c2、0x2000f4d4，按命中顺序短路",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x2000f4f4",
@@ -99,9 +172,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2000f4f4.c",
-      "sha256": "a15eb5d020959248a0b8ccff4c5332a9edb3e326d084b130d15a116797182b0e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "687eff36958d990212af00b69e4029f60b43c5e419450bfc82256eae2ac76c5b",
+      "status": "written",
+      "analysis_evidence": "原始 S3 记录与 ELF .text 一致，核对 34 条 Thumb 指令。字面量 0x2000f540 指向 0x4002204c。三次独立的 LDR 在 0x2000f500、0x2000f512、0x2000f524，按命中顺序短路",
+      "entry_bytes": "80b483b000af0023fb71104b1b6803f0",
+      "original_warnings": [
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+      ],
+      "prior_sha256": "a15eb5d020959248a0b8ccff4c5332a9edb3e326d084b130d15a116797182b0e",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "原始 S3 记录与 ELF .text 一致，核对 34 条 Thumb 指令。字面量 0x2000f540 指向 0x4002204c。三次独立的 LDR 在 0x2000f500、0x2000f512、0x2000f524，按命中顺序短路",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x2000f544",
@@ -109,9 +191,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2000f544.c",
-      "sha256": "6500da64710b1621e790d78c27456a421babe4595d4c3208c24fd7ee09916a53",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db997e1334912659e6e2af2880576b91aa08d92260e508d9a5cfe1b58ae9c8ca",
+      "status": "written",
+      "analysis_evidence": "原始 S3 记录与 ELF .text 一致，核对 28 条 Thumb 指令。0x2000f550 调 0x2000f4a4。SUBS 在判零之前，输入零会按 32 位回绕。最终把仍处于 1 的状态映射到 4",
+      "entry_bytes": "80b584b000af78600123fb73fff7a8ff",
+      "prior_sha256": "6500da64710b1621e790d78c27456a421babe4595d4c3208c24fd7ee09916a53",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "原始 S3 记录与 ELF .text 一致，核对 28 条 Thumb 指令。0x2000f550 调 0x2000f4a4。SUBS 在判零之前，输入零会按 32 位回绕。最终把仍处于 1 的状态映射到 4",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x2000f57e",
@@ -119,9 +207,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2000f57e.c",
-      "sha256": "c92f38aa70f3e95a66fc49a7dc76c5d8a400fd09db4d9f3fe97c0fe4eb401a3a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "488a08e92fc7aa6c9597df764d2d723e8af3b5e422a09cd56baafd95357205fa",
+      "status": "written",
+      "analysis_evidence": "原始 S3 记录与 ELF .text 一致，核对 28 条 Thumb 指令。0x2000f58a 调 0x2000f4f4。SUBS 在判零之前，输入零会按 32 位回绕。最终把仍处于 1 的状态映射到 4",
+      "entry_bytes": "80b584b000af78600123fb73fff7b3ff",
+      "prior_sha256": "c92f38aa70f3e95a66fc49a7dc76c5d8a400fd09db4d9f3fe97c0fe4eb401a3a",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "原始 S3 记录与 ELF .text 一致，核对 28 条 Thumb 指令。0x2000f58a 调 0x2000f4f4。SUBS 在判零之前，输入零会按 32 位回绕。最终把仍处于 1 的状态映射到 4",
+      "source": "independent",
+      "reviewed": true
     }
   ]
 }

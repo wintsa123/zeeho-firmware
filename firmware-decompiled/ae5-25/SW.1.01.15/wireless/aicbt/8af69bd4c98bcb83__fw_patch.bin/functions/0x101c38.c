@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_0010c39d 的操作。
+// 功能：把对象 +0x16 的参数设为配置值加 2 并标记 +0x4a。按全局对象状态决定立即处理或在 +0x4b 设置待处理标志。
 // 名称：FUN_00101c38
 // 地址：0x101c38
 // 组件：fw_patch.bin
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按原始 Thumb 指令及补丁表复核
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -47,7 +47,7 @@ LAB_00101cdc:
 LAB_00101cac:
   DAT_0010c3e8 = 0x162a74;
   if (DAT_00162b76 == '\0') {
-    FUN_00101a9c();
+    FUN_00101a9c(param_1);
   }
   else {
     *(undefined1 *)(param_1 + 0x4b) = 1;

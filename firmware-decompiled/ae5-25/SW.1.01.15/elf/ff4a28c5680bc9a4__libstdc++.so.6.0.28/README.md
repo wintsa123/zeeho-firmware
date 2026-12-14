@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 5,712 · 未确认 2,080 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 150 · 已解释 0 · 剩余疑点 150
+正文 5,711 · 未确认 2,079 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 150 · 已解释 0 · 剩余疑点 150
 
 原件路径 `filesystems/rootfs/lib/libstdc++.so.6.0.28`
 
@@ -31,3 +31,7 @@
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
 
 在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `ff4a28c5680bc9a4` 和地址查找待复核项。
+
+| 误识别地址 | 原名称 | 排除依据 |
+| --- | --- | --- |
+| 0x41ccfb10 | FUN\_41ccfb10 | 宽字符串 replace 的符号范围为 \[0x41ccf9b0, 0x41ccfb28)。0x41ccf9c0 的 LDR.W 读取此处的 0x978a4，后五个字亦有 PC 相对加载。这里是字面量池 |

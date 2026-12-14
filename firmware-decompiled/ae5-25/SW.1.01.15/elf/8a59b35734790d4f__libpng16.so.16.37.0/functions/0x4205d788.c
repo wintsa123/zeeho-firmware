@@ -1,25 +1,14 @@
-// 功能：功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。
+// 功能：仅对 0 到 128 的开区间内的 Gamma 值乘以十万，取整后检查对称的有符号范围。
 // 名称：FUN_4205d788
 // 地址：0x4205d788
 // 组件：libpng16.so.16.37.0
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按原始指令和静态引用复核
 
-/* WARNING: Control flow encountered bad instruction data */
-
-undefined4 FUN_4205d788(undefined4 param_1)
-
+int FUN_4205d788(void *png, double value)
 {
-  double in_d0;
-  double dVar1;
-
-  if ((0.0 < in_d0) && (in_d0 < 128.0)) {
-    in_d0 = in_d0 * 100000.0;
-  }
-  dVar1 = floor(in_d0 + 0.5);
-  if ((dVar1 <= 2147483647.0) && (-2147483647.0 <= dVar1)) {
-    return (int)(longlong)dVar1;
-  }
-  FUN_42057df8(param_1,"gamma value");
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  if (value > 0.0 && value < 128.0) value *= 100000.0;
+  double scaled = floor(value + 0.5);
+  if (scaled > 2147483647.0 || scaled < -2147483647.0)
+    FUN_42057df8(png, "gamma value");  // png_error 不返回。
+  return (int)scaled;
 }

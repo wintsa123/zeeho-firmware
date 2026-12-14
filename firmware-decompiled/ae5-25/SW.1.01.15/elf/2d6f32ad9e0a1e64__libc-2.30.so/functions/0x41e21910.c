@@ -1,10 +1,8 @@
-// 功能：功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。
+// 功能：为子进程配置两条单向管道，父进程获得读写流和子进程号，失败时依次关闭已打开的管道。
 // 名称：FUN_41e21910
 // 地址：0x41e21910
 // 组件：libc-2.30.so
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Control flow encountered bad instruction data */
+// 反编译器：Ghidra 12.2，按原始指令和静态引用复核
 
 __pid_t FUN_41e21910(char *param_1,undefined4 *param_2,undefined4 *param_3)
 
@@ -52,9 +50,8 @@ __pid_t FUN_41e21910(char *param_1,undefined4 *param_2,undefined4 *param_3)
       fflush(stderr);
       execlp(param_1,param_1,0);
       perror("exec");
-      _Exit(-1);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-      halt_baddata();
+      _Exit(-1);  // 此路径不返回。
+
     }
     close(local_20);
     close(local_1c);

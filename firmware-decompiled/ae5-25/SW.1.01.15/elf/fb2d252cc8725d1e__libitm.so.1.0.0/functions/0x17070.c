@@ -1,33 +1,21 @@
-// 功能：功能未能确认；在 .text 按 ARM 复核，保留停止前的可见路径，正文不完整。
+// 功能：按能力位恢复浮点及协处理器上下文，恢复栈与 LR，带原 r0 返回事务保存点。
 // 名称：FUN_00017070
 // 地址：0x17070
 // 组件：libitm.so.1.0.0
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，按原始指令和静态引用复核
 
-/* WARNING: Control flow encountered bad instruction data */
-/* WARNING: Removing unreachable block (ram,0x0001707c) */
-/* WARNING: Removing unreachable block (ram,0x00017074) */
-
-void FUN_00017070(undefined4 param_1,undefined4 param_2,int param_3)
-
+// r0 跨越上下文切换保留，返回到 _ITM_beginTransaction 保存的 LR。
+_Noreturn void FUN_00017070(uint result, byte *frame)
 {
-  int in_r12;
-  bool in_ZR;
-  bool in_OV;
-  undefined4 in_cr13;
-
-                    /* WARNING: Could not recover jumptable at 0x00017070. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  if (in_ZR) {
-    (*(code *)(in_r12 + -0x6ffffffc))();
-    return;
+  uint caps = DAT_00030118;
+  if (caps & 0x40)
+    restore_d8_d15(frame);
+  if (caps & 0x200) {
+    for (int i = 0; i < 6; ++i)
+      restore_coprocessor_1_long(10 + i, frame + 0x40 + i * 8);
   }
-                    /* WARNING: Jumptable at 0x00017074 did not pass sanity check. */
-                    /* WARNING: Treating indirect jump as call */
-  if (in_OV) {
-    param_2 = *(undefined4 *)(param_3 + -0x18);
-  }
-  coprocessor_load(0,in_cr13,param_2);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  restore_r4_to_r11(frame + 0x70);
+  sp = *(uint *)(frame + 0x90);
+  lr = *(uint *)(frame + 0x94);
+  resume_at(lr, result);
 }

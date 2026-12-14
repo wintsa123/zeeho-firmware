@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 200 · 未确认 127 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 200 · 未确认 126 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x14e30 → 0x14e84 → 0x151e4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x19440 → 0x14e30 → 0x14e84 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -214,5 +214,5 @@
 | [0x1935c](0x1935c.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,neb::CJsonObject*>,std::_Select1st<std::pair<unsigned_int_const,neb::CJsonObject*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,neb::CJsonObject*>>>::_M_emplace_unique<std::pair<unsigned_int,neb::CJsonObject*>>` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement、std::\_Rb\_tree\_insert\_and\_rebalance 的调用。 | 待确认 | — |
 | [0x193fc](0x193fc.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,neb::CJsonObject*>,std::_Select1st<std::pair<std::__cxx11::string_const,neb::CJsonObject*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,neb::CJsonObject*>>>::_M_erase_aux` | 功能未能确认；可见对 std::\_Rb\_tree\_rebalance\_for\_erase 的调用。 | 待确认 | — |
 | [0x19428](0x19428.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,neb::CJsonObject*>,std::_Select1st<std::pair<unsigned_int_const,neb::CJsonObject*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,neb::CJsonObject*>>>::_M_erase_aux` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x19440](0x19440.c) | `std::__cxx11::string::_M_construct<char*>` | 功能未能确认；在 .text 按 Thumb 复核，保留停止前的可见路径，正文不完整。 | 待确认、截断 | — |
+| [0x19440](0x19440.c) | `std::__cxx11::string::_M_construct<char*>` | 从字符范围构造字符串，长度超过 15 时另分配空间，单字节直接复制，最后写回长度和零终止符。 | 已确认（静态）、重点复核 | — |
 | [0x194b4](0x194b4.c) | `_DT_FINI` | ELF 终止入口，保存 r3、lr 后恢复 r3 并返回，无额外操作。 | 已确认（静态）、重点复核 | — |

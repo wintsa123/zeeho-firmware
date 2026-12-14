@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 615 · 未确认 572 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 1 · 剩余疑点 3
+正文 615 · 未确认 570 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 1 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/bin/rtwpriv`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-用户态程序 · entry、thunk\_FUN\_000138d4。以下功能依据静态注释推断。
+用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x8904](functions/0x8904.c) 功能未能确认；函数体调用了 FUN\_0000d7ac。
-- [0xe99c](functions/0xe99c.c) 将调用转交给 thunk\_FUN\_000138d4，不传入参数。
-- [0x31a54](functions/0x31a54.c) 将调用转交给 thunk\_FUN\_000138d4，不传入参数。
+- [0xe54c](functions/0xe54c.c) 保存线程退出值，依次弹出清理回调并处理线程状态，最后将原映射地址和长度交给 0x20180。
+- [0x20180](functions/0x20180.c) 用当前 r0 和 r1 请求解除映射，随后以零状态退出线程。
 
 ## 调用线索
 
-[0x8904](functions/0x8904.c) → [0xd7ac](functions/0xd7ac.c) · [0x80f8](functions/0x80f8.c) → [0xf048](functions/0xf048.c) · [0x80f8](functions/0x80f8.c) → [0xa640](functions/0xa640.c) · [0x80f8](functions/0x80f8.c) → [0xfc50](functions/0xfc50.c) · [0x80f8](functions/0x80f8.c) → [0x8f78](functions/0x8f78.c)
+[0x8904](functions/0x8904.c) → [0xd7ac](functions/0xd7ac.c) · [0xe54c](functions/0xe54c.c) → [0xe658](functions/0xe658.c) · [0xe54c](functions/0xe54c.c) → [0xe70c](functions/0xe70c.c) · [0xe54c](functions/0xe54c.c) → [0x13660](functions/0x13660.c) · [0xe54c](functions/0xe54c.c) → [0xd35c](functions/0xd35c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

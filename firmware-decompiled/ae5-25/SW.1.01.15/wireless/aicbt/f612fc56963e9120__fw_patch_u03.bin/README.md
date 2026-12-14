@@ -2,9 +2,9 @@
 
 # fw_patch_u03.bin · ARM:LE:32:v8 · f612fc56963e
 
-[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [AIC 补丁复核](../aicbt-review.md)
 
-正文 232 · 未确认 216 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 279 · 未确认 28 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/firmware/fw_patch_u03.bin`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-AIC 蓝牙补丁 · entry\_0010090c、entry\_0010090e、entry\_001053c8。以下功能依据静态注释推断。
+AIC 蓝牙补丁 · entry\_00100000、entry\_001001c0、entry\_00100518。以下功能依据静态注释推断。
 
-- [0x10090c](functions/0x10090c.c) 直接返回，伪代码中未见其他操作。
-- [0x10090e](functions/0x10090e.c) 直接返回，伪代码中未见其他操作。
-- [0x1053c8](functions/0x1053c8.c) 直接返回常量 0。
+- [0x100000](functions/0x100000.c) 模式为 2 且对象 +0x3f 为零时循环递增 0 至 16 的字节计数，按 +0x3d 索引把计数拆到两个半字，再调用原回调。
+- [0x1001c0](functions/0x1001c0.c) 核对事件描述符的类型与 16 字节记录状态，需要时更正类型并输出 ETERR。转交原函数前后清除和恢复回调槽，按索引保存当前时点。
+- [0x100518](functions/0x100518.c) 依据主机唤醒模式选择处理分支，模式 6 下申请临时消息并检查记录，转交原处理后恢复状态和自身回调。
 
 ## 调用线索
 

@@ -5,15 +5,30 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00100000",
   "function_counts": {
-    "written": 22,
-    "entries": 22,
-    "functions": 22,
-    "unconfirmed": 21,
+    "written": 34,
+    "entries": 34,
+    "functions": 34,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
   "functions": [
+    {
+      "address": "0x100000",
+      "name": "entry_00100000",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "0x100f04 内 0x100f78 读取字面量 0x101060，值为 0x100001。新增 1 条 Thumb 指令，不与其他入口重叠，返回点 0x100000。0x100000 bx lr",
+      "entry_bytes": "7047704730b589b0041e32d09e23c55c",
+      "reason": "0x100f04 内 0x100f78 读取字面量 0x101060，值为 0x100001。新增 1 条 Thumb 指令，不与其他入口重叠，返回点 0x100000。0x100000 bx lr",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x100000.c",
+      "reviewed": true,
+      "sha256": "e6e62281b29b79d2d1d06d9b700430df2b898777e97aa1084cf24179f9b3b02b"
+    },
     {
       "address": "0x100002",
       "name": "entry_00100002",
@@ -29,9 +44,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x100004.c",
-      "sha256": "5b4ab83cbd3d5037d27664665fa66d611b462d7740f52174e09f463bd0a27b54",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84e76b16177028ac6385360762d890f406d81d0c7b8338b75a32cf6914c069a1",
+      "status": "written",
+      "analysis_evidence": "0x100f04 内 0x100f74 读取字面量 0x10105c，值为 0x100005。BL 来自 0x100c64。复核 61 条 Thumb 指令。0x100010 从 0x100080 取 0x100c95。0x100022 从 0x100084 取 0x5de。0x10001e strb r5, [r3, #0x18]。0x100046 bl #0xd7244。0x10007c blx r3",
+      "reviewed": true
     },
     {
       "address": "0x100090",
@@ -39,9 +55,25 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x100090.c",
-      "sha256": "289e801a8c3c8cf55b3fc69343ea83247fcac1d14a50494bc725e27bcd5b4e40",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "650bab74858054c6f2c2e1dec375dfa36e0584c51384dab90f04874d66838786",
+      "status": "written",
+      "analysis_evidence": "0x1001c4 内 0x100274 读取字面量 0x1002a8，值为 0x100091。复核 91 条 Thumb 指令。0x10009a 从 0x100148 取 0x102754。0x1000c8 从 0x10014c 取 0x1019fd。0x100098 lsls r1, r1, #2。0x1000aa ands r0, r2。0x1000fc bl #0xd7244。0x100144 strh r3, [r5]",
+      "reviewed": true
+    },
+    {
+      "address": "0x100164",
+      "name": "FUN_00100164",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "0x100db8 内 0x100ec2 读取字面量 0x100f00，值为 0x100165。新增 36 条 Thumb 指令，不与其他入口重叠，返回点 0x1001a4。0x10016a 从 0x1001b4 取 0x10274c。0x10017e 从 0x1001b8 取 0x63f。0x100166 cmp r0, #0。0x100178 orrs r1, r3。0x100180 bl #0x81f98。0x1001b0 blx r3",
+      "entry_bytes": "70b500281cd0124b1d68002d18d0e978",
+      "reason": "0x100db8 内 0x100ec2 读取字面量 0x100f00，值为 0x100165。新增 36 条 Thumb 指令，不与其他入口重叠，返回点 0x1001a4。0x10016a 从 0x1001b4 取 0x10274c。0x10017e 从 0x1001b8 取 0x63f。0x100166 cmp r0, #0。0x100178 orrs r1, r3。0x100180 bl #0x81f98。0x1001b0 blx r3",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x100164.c",
+      "reviewed": true,
+      "sha256": "70ab267fb0da85f6213c189f8860f106c510bd8f36cf4d73183b874556cc1d22"
     },
     {
       "address": "0x1001c4",
@@ -49,9 +81,25 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1001c4.c",
-      "sha256": "443813b0e05f4657a567ea7ddbcf4032fa1dfdab22f3442d4daafa1fffef56bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cbac63dab193f9f5961056888a821d7f683f490ba73022e4956ced40979a70d5",
+      "status": "written",
+      "analysis_evidence": "0x101a58 内 0x101ac6 读取字面量 0x101bbc，值为 0x1001c5。复核 100 条 Thumb 指令。0x1001e2 从 0x100290 取 0x1019fd。0x1001f4 从 0x100294 取 0x5de。0x1001d0 cmp r3, #1。0x1001d8 strb r2, [r4, r3]。0x100218 bl #0xd7244。0x10028c blx r3",
+      "reviewed": true
+    },
+    {
+      "address": "0x1002b0",
+      "name": "FUN_001002b0",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "与 fw_patch.bin 的 0x1094f8 指令序列相符，忽略调用位移与字面量位置。按独立返回及相邻代码、字面量边界分离，当前未见入口引用。新增 11 条 Thumb 指令，不与其他入口重叠，返回点 0x1002c4。0x1002b0 从 0x1002c8 取 0x169e98。0x1002b6 cmp r2, #0。0x1002c4 bx lr。r0 从零递增，BEQ 遇空项直接跳 BX LR。最后一次比较 r0 与 7，未找到时 r0 为 7",
+      "entry_bytes": "054b00201a78002a04d00130c0b20933",
+      "reason": "与 fw_patch.bin 的 0x1094f8 指令序列相符，忽略调用位移与字面量位置。按独立返回及相邻代码、字面量边界分离，当前未见入口引用。新增 11 条 Thumb 指令，不与其他入口重叠，返回点 0x1002c4。0x1002b0 从 0x1002c8 取 0x169e98。0x1002b6 cmp r2, #0。0x1002c4 bx lr。r0 从零递增，BEQ 遇空项直接跳 BX LR。最后一次比较 r0 与 7，未找到时 r0 为 7",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x1002b0.c",
+      "reviewed": true,
+      "sha256": "0650cc0710ec297b1f812869029e546c276a91758fa3bfe0650be60d70e616c4"
     },
     {
       "address": "0x1002cc",
@@ -59,9 +107,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1002cc.c",
-      "sha256": "0fa888c705a7838134cb2236dbb57a258a2602e7a1b0bbba7a905d3aa1be8c37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "36f25dcc4922992883a0640ebbac550d2090f5c712fb65387552a55eaa4c6193",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x100b6e。复核 84 条 Thumb 指令。0x1002d0 从 0x100374 取 0x102754。0x1002d4 从 0x100378 取 0x16a314。0x1002ce lsls r0, r0, #2。0x1002f4 strh r1, [r3]。0x100370 strb r3, [r2, r1]",
+      "reviewed": true
     },
     {
       "address": "0x100390",
@@ -69,9 +118,19 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x100390.c",
-      "sha256": "88087e69a926ed71f4a8cba7e196035df182d9fab82cd027e273cbe506cb8e00",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "554cf9d4d837de31be5779514e5794c6323b5c2194300e4f4a7a4eee6ed7d4b4",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x100b9c、0x101806、0x101cae。复核 96 条 Thumb 指令。0x101cd0 为 tst_end。0x100392 从 0x100464 取 0x10274c。0x10039a 从 0x100464 取 0x10274c。0x100396 cmp r3, #0。0x1003be orrs r3, r1。0x1003d6 blx r3。0x10045c bl #0x8c150",
+      "entry_bytes": "70b5344b1b68002b18d0324b1c68e378",
+      "original_warnings": [
+        "/* WARNING: Removing unreachable block (ram,0x001003b6) */",
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+      ],
+      "prior_sha256": "88087e69a926ed71f4a8cba7e196035df182d9fab82cd027e273cbe506cb8e00",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "BL 来自 0x100b9c、0x101806、0x101cae。复核 96 条 Thumb 指令。0x101cd0 为 tst_end。0x100392 从 0x100464 取 0x10274c。0x10039a 从 0x100464 取 0x10274c。0x100396 cmp r3, #0。0x1003be orrs r3, r1。0x1003d6 blx r3。0x10045c bl #0x8c150",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x100484",
@@ -79,9 +138,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x100484.c",
-      "sha256": "28c091105c0514ee844665c823cc309df19b5a6802c0e8c3600f71d008c2bf77",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5eaebd8badf0aadcc5ab25040aadd1d80db9cdeac686e5f9201d3c65eba1f21",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x100f10、0x101a64。复核 38 条 Thumb 指令。0x100486 从 0x1004d4 取 0x10274c。0x1004a0 从 0x1004d8 取 0x161928。0x10048c cmp r5, #0。0x1004ba strb r3, [r4, #2]。0x1004aa blx r3。0x1004c6 bl #0xd8af0",
+      "reviewed": true
     },
     {
       "address": "0x1004dc",
@@ -89,9 +149,20 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1004dc.c",
-      "sha256": "d099d49b5f6ffc56102c2af65f72a7a974112691a90d2592de3187226f4d73c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c75a9e5d025c2444b3d55d20d844a8bf057fcf329617feb4cb0115cde6b41d96",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x100b14、0x100fc4、0x101b08。复核 668 条 Thumb 指令。0x10076e 按 0x101d0c 的 8 个跳表项转到 8 个已核实目标。0x101cdc 为 ld_bb_tst_update:%x。0x101cf4 为 edr_pkt=%x。0x100500 从 0x1007f0 取 0x102754。0x10050c 从 0x1007f0 取 0x102754。0x1004fe lsls r2, r0, #2。0x1004fc strh r3, [r2, #4]。0x100514 bl #0x841b0。0x100ab4 strh r3, [r2]。恢复八项图样分支及原来被折叠的硬件写入",
+      "entry_bytes": "f0b5de4657464e464546e0b58bb00500",
+      "original_warnings": [
+        "/* WARNING: Removing unreachable block (ram,0x001007a4) */",
+        "/* WARNING: Removing unreachable block (ram,0x001007dc) */",
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+      ],
+      "prior_sha256": "d099d49b5f6ffc56102c2af65f72a7a974112691a90d2592de3187226f4d73c9",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "BL 来自 0x100b14、0x100fc4、0x101b08。复核 668 条 Thumb 指令。0x10076e 按 0x101d0c 的 8 个跳表项转到 8 个已核实目标。0x101cdc 为 ld_bb_tst_update:%x。0x101cf4 为 edr_pkt=%x。0x100500 从 0x1007f0 取 0x102754。0x10050c 从 0x1007f0 取 0x102754。0x1004fe lsls r2, r0, #2。0x1004fc strh r3, [r2, #4]。0x100514 bl #0x841b0。0x100ab4 strh r3, [r2]。恢复八项图样分支及原来被折叠的硬件写入",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x100b00",
@@ -99,9 +170,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x100b00.c",
-      "sha256": "06c9978183ca86b301b5a09d6eb5563c94c8f7b9e839e60ede430dfdaa0ebb19",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dfecaebd4ff02e83d6ff81e28e6c8be02cb8da1b5db3d0bfe102f3dc617bfd51",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x100c5e、0x101788。复核 14 条 Thumb 指令。0x100b02 从 0x100b20 取 0x10274c。0x100b08 cmp r3, #0。0x100b1a strb r3, [r4, #2]。0x100b14 bl #0x1004dc",
+      "reviewed": true
     },
     {
       "address": "0x100b24",
@@ -109,9 +181,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x100b24.c",
-      "sha256": "1bdb02b7d1317463cdbbe1e365667357b9cf803054ebf9d7772680a08d1f1bc7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15b1cf294811c47eabcd304ea7d19d07ec39aec3b1db6617d91a3f217a31b328",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x100cd0。复核 163 条 Thumb 指令。0x100b2e 从 0x100c78 取 0x102754。0x100b40 从 0x100c7c 取 0x161928。0x100b2c lsls r2, r0, #2。0x100b54 strb r3, [r4, r2]。0x100b4a blx r3。0x100c74 blx r4",
+      "reviewed": true
     },
     {
       "address": "0x100c94",
@@ -119,9 +192,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x100c94.c",
-      "sha256": "cd1620bbc87ac1213af7487e5dc8cdb05358e36c8bb413f42b856ec26bfac718",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f37686a65e268b5d48596fcf2f5d7ab63548869d1d6f36ce3154e6ff89cdb6a",
+      "status": "written",
+      "analysis_evidence": "0x100004 内 0x100010 读取字面量 0x100080，值为 0x100c95。复核 32 条 Thumb 指令。0x100ca8 从 0x100cd8 取 0x161928。0x100cbc 从 0x100cd8 取 0x161928。0x100ca0 cmp r7, #6。0x100ca6 ands r0, r1。0x100cb2 blx r6。0x100cd0 bl #0x100b24",
+      "reviewed": true
     },
     {
       "address": "0x100cdc",
@@ -129,9 +203,25 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x100cdc.c",
-      "sha256": "7935b5302af81962f1786874786f6353c7391f9e632201be3b009dc49e22a82c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8818f88118829c9b350b5eb9b5790c09cff8c61c3ffbbf9a30dc87495a9407b3",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x101c3e。复核 92 条 Thumb 指令。0x101d2c 为 po:%4d, so:%4d, he:%4d, ce:%4d, oe:%4d, cole:%4d。0x101d8c 为 po:%4d, so:%4d, he:%4d, ce:%4d, bc:%7d, be:%7d, 。0x100ce4 从 0x100da4 取 0x10274c。0x100d20 从 0x100da8 取 0x2710。0x100cee lsls r3, r3, #0x1f。0x100d34 orrs r3, r7。0x100cfa bl #0xd8af0。0x100d9c bl #0xd8af0",
+      "reviewed": true
+    },
+    {
+      "address": "0x100db4",
+      "name": "FUN_00100db4",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "与 fw_patch.bin 的 0x1000b8 指令序列相符，忽略调用位移与字面量位置。位于统计输出字面量池结尾和测试上下文创建序言之间，与另两份补丁相同，未见直接引用。新增 1 条 Thumb 指令，不与其他入口重叠，返回点 0x100db4。0x100db4 bx lr",
+      "entry_bytes": "70470000f0b5c64600b505000f001600",
+      "reason": "与 fw_patch.bin 的 0x1000b8 指令序列相符，忽略调用位移与字面量位置。位于统计输出字面量池结尾和测试上下文创建序言之间，与另两份补丁相同，未见直接引用。新增 1 条 Thumb 指令，不与其他入口重叠，返回点 0x100db4。0x100db4 bx lr",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x100db4.c",
+      "reviewed": true,
+      "sha256": "1684f0e794e4d07e06a54bc914d79c69b0f19cea71fa4a15a495e525ed4efb20"
     },
     {
       "address": "0x100db8",
@@ -139,9 +229,25 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x100db8.c",
-      "sha256": "720ed2471ca4c8a1d401dac59726936039ae6182c80b3a30f6177a094eb5ed0a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f32cd060d51851edba25f5d474064020d42e04977cc36f0b6784e9c46914b51",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x10102e、0x101b14。复核 147 条 Thumb 指令。0x100dc6 从 0x100ef4 取 0x10274c。0x100dce 从 0x100ef8 取 0x161928。0x100dca cmp r3, #0。0x100de4 str r0, [r3]。0x100dd8 blx r3。0x100eee blx r3",
+      "reviewed": true
+    },
+    {
+      "address": "0x100f04",
+      "name": "FUN_00100f04",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "BL 来自 0x101c02。新增 149 条 Thumb 指令，不与其他入口重叠，返回点 0x100f18。0x101dd4 为 ld_bb_burst_tx_start。0x100f08 从 0x101044 取 0x10274c。0x100f1a 从 0x101048 取 0x101dd4。0x100f0c cmp r3, #0。0x100f42 str r0, [r3]。0x100f10 bl #0x100484。0x10103e blx r3",
+      "entry_bytes": "f8b504004e4b1b68002b04d0fff7b8fa",
+      "reason": "BL 来自 0x101c02。新增 149 条 Thumb 指令，不与其他入口重叠，返回点 0x100f18。0x101dd4 为 ld_bb_burst_tx_start。0x100f08 从 0x101044 取 0x10274c。0x100f1a 从 0x101048 取 0x101dd4。0x100f0c cmp r3, #0。0x100f42 str r0, [r3]。0x100f10 bl #0x100484。0x10103e blx r3",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x100f04.c",
+      "reviewed": true,
+      "sha256": "0755677bd1e2c0329e348a0962b613d9df5657cc61c6d4a26fab294ab6023395"
     },
     {
       "address": "0x101074",
@@ -149,9 +255,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x101074.c",
-      "sha256": "84b3d6947b66e8bde5ea23186d6cf869f8c2de887a13b2235898fe7e6d0a092d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f2e85f3d503ecf7d2e3930772230cf7f060c568f87e12d8e7b8864ee3c3c574",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x101282。复核 61 条 Thumb 指令。四次字节比较立即数为 ff、c1、fb、e8，匹配长度与 4 比较。0x1010a4 从 0x1010f0 取 0x102744。0x101076 cmp r1, #0。0x1010d2 cmp r3, #0xe8",
+      "reviewed": true
     },
     {
       "address": "0x1010f4",
@@ -159,9 +266,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1010f4.c",
-      "sha256": "ea4afa9b7022ab1470600c3bca3fdcd105e8b43e3cc8f4a64e81b96a1c7577ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a74363ac393401857956c52969f6c0534671999ecb2c2d43d7ed2b26356432a2",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x101222。复核 71 条 Thumb 指令。0x102644 的 256 项均与各索引的置位数一致。0x1010f6 从 0x101184 取 0x10274c。0x10110c 从 0x101188 取 0x102644。0x1010fa cmp r3, #0。0x10111e str r1, [r2, #0x2c]。0x10117e blx r3",
+      "reviewed": true
     },
     {
       "address": "0x10119c",
@@ -169,9 +277,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10119c.c",
-      "sha256": "de0b6615db141be50759bee0d539116e588e47b00298d7b28d6873226773eaae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b52ad7a59d2bfc9723fb4e7ffb798963dfa479454f77cb995a4bffdd69d79759",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x101758。复核 237 条 Thumb 指令。0x1011aa 从 0x10137c 取 0x10274c。0x1011ba 从 0x101380 取 0x16a314。0x1011b4 cmp r2, #0。0x1011c2 ands r0, r2。0x101210 blx r3。0x10136c str r3, [r5, #0x20]",
+      "reviewed": true
     },
     {
       "address": "0x1013a0",
@@ -179,9 +288,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1013a0.c",
-      "sha256": "7cc4e780ff321a4d539a9c007e3af2c9632cf1bd1c3a3503be04699b681e1e0a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53b12cb76f36a8bbcdb14bfe334d375824c88d1e49a7f8a9990becb9f35405f1",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x101772。复核 137 条 Thumb 指令。0x1013ae 从 0x1014b4 取 0x102754。0x1013bc 从 0x1014b8 取 0x4061654c。0x1013ac lsls r2, r0, #2。0x1013ca orrs r4, r3。0x1014a2 blx r3。0x1014ae lsrs r1, r1, #4",
+      "reviewed": true
     },
     {
       "address": "0x1014d8",
@@ -189,9 +299,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1014d8.c",
-      "sha256": "2c2c3ee2590b46268cb583b27d3620214195eade8cf3e75cbc0a607fad2f0a5b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3aaf72a9a8a3245913d1d5c2f937219b987e3d43a978ef0d32855ddc219320df",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x1018cc。复核 77 条 Thumb 指令。0x1014dc 从 0x101574 取 0x102754。0x1014ee 从 0x101578 取 0x61a8。0x1014da lsls r0, r0, #2。0x101526 str r4, [r5, #0x78]。0x1014f4 bl #0xd8254。0x101570 str r1, [r5, #8]",
+      "reviewed": true
     },
     {
       "address": "0x101584",
@@ -199,9 +310,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x101584.c",
-      "sha256": "2d3369b3aba8b6426b55e6071220c45fa2fd99488d560f2753861fc59300a5af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd5a226d40c5adbfd3f63cf9a75b115e7a1af1d0520ca2e55ca9c09dcae952bd",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x1018da。复核 166 条 Thumb 指令。0x101dec 为 rxabort。0x101590 从 0x1016dc 取 0x102754。0x1015fe 从 0x1016e0 取 0x7fffffe。0x10158e lsls r2, r1, #2。0x1015a4 ands r3, r4。0x1015a8 bl #0xab570。0x1016ce bl #0x841b0",
+      "reviewed": true
     },
     {
       "address": "0x101704",
@@ -209,9 +321,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x101704.c",
-      "sha256": "88d505e0aadbf3e63204b31e66da95f2116be29e6d5fcc86d8ee5bbca43a24b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ed1c0e7ea0e70c850cca65aa281e8bc627a87a9fdaed12ac72dd31ab008c00a",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x101a3e。复核 307 条 Thumb 指令。0x101df8 为 sch_prog_disable:%x。0x101712 从 0x101988 取 0x102754。0x10171c 从 0x10198c 取 0x10274c。0x101710 lsls r2, r0, #2。0x10173e strb r3, [r4, r2]。0x101734 blx r3。0x10197e blx r4",
+      "reviewed": true
     },
     {
       "address": "0x1019bc",
@@ -219,9 +332,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1019bc.c",
-      "sha256": "8f43a1133531c74446c3472ab84f5cc8efaf657639831dcbc864cb1fb3aaac14",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "93d2778e8808f3c0175d0900b956fdd62c2c208cf02d7f69f3186c374e951c0d",
+      "status": "written",
+      "analysis_evidence": "BL 来自 0x101a4c。复核 28 条 Thumb 指令。0x1019c0 从 0x1019f4 取 0x102754。0x1019d0 从 0x1019f8 取 0x161928。0x1019be lsls r2, r0, #2。0x1019e2 strb r3, [r4, r2]。0x1019da blx r3。0x1019f0 blx r4",
+      "reviewed": true
     },
     {
       "address": "0x1019fc",
@@ -229,9 +343,115 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1019fc.c",
-      "sha256": "463e0fb47617f0f8f7bf988ddaf867834686949cd8554a8add312184a6df5d9a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bedf6cc3bb6cdc75bd465e8d878031748956b37804b8c7ca058c8e56fda0d51f",
+      "status": "written",
+      "analysis_evidence": "0x100090 内 0x1000c8 读取字面量 0x10014c，值为 0x1019fd。复核 41 条 Thumb 指令。0x101a12 从 0x101a54 取 0x161928。0x101a2c 从 0x101a54 取 0x161928。0x101a0a cmp r7, #6。0x101a10 ands r0, r1。0x101a1e blx r8。0x101a4c bl #0x1019bc",
+      "reviewed": true
+    },
+    {
+      "address": "0x101a58",
+      "name": "FUN_00101a58",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "BL 来自 0x101c26。新增 155 条 Thumb 指令，不与其他入口重叠，返回点 0x101a68。0x101e10 为 ld_bb_rx_tst_start。0x101a5c 从 0x101ba4 取 0x10274c。0x101a6a 从 0x101ba8 取 0x101e10。0x101a60 cmp r3, #0。0x101a92 str r0, [r3]。0x101a64 bl #0x100484。0x101b9e blx r3",
+      "entry_bytes": "f8b50500514b1b68002b02d0fef70efd",
+      "reason": "BL 来自 0x101c26。新增 155 条 Thumb 指令，不与其他入口重叠，返回点 0x101a68。0x101e10 为 ld_bb_rx_tst_start。0x101a5c 从 0x101ba4 取 0x10274c。0x101a6a 从 0x101ba8 取 0x101e10。0x101a60 cmp r3, #0。0x101a92 str r0, [r3]。0x101a64 bl #0x100484。0x101b9e blx r3",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x101a58.c",
+      "reviewed": true,
+      "sha256": "056136cf834f0fcde56158f0320c100ccfccd109a3309af1455822df6e1b654e"
+    },
+    {
+      "address": "0x101bd8",
+      "name": "FUN_00101bd8",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "BL 来自 0x101c0a、0x101c2e、0x101cb6。新增 10 条 Thumb 指令，不与其他入口重叠，返回点 0x101bee。0x101be2 从 0x101bf0 取 0x1101。0x101be8 strb r4, [r0]。0x101be4 bl #0x81f98。0x101bea bl #0xd39c0",
+      "entry_bytes": "10b502000c0001230021034880f7d8f9",
+      "reason": "BL 来自 0x101c0a、0x101c2e、0x101cb6。新增 10 条 Thumb 指令，不与其他入口重叠，返回点 0x101bee。0x101be2 从 0x101bf0 取 0x1101。0x101be8 strb r4, [r0]。0x101be4 bl #0x81f98。0x101bea bl #0xd39c0",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x101bd8.c",
+      "reviewed": true,
+      "sha256": "a44d00fdfe3b1ffeb4e4c4f4fda05befd8dabb35e5a58bd5f4ccf8fe39c0743e"
+    },
+    {
+      "address": "0x101bf4",
+      "name": "FUN_00101bf4",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "与 fw_patch.bin 的 0x10ae08 指令序列相符，忽略调用位移与字面量位置。按独立返回及相邻代码、字面量边界分离，当前未见入口引用。新增 12 条 Thumb 指令，不与其他入口重叠，返回点 0x101c10。0x101e24 为 tx_tst。0x101bfa 从 0x101c14 取 0x101e24。0x101bfc bl #0x841b0。0x101c0a bl #0x101bd8",
+      "entry_bytes": "70b505000c00064882f7d8fa2800fff7",
+      "reason": "与 fw_patch.bin 的 0x10ae08 指令序列相符，忽略调用位移与字面量位置。按独立返回及相邻代码、字面量边界分离，当前未见入口引用。新增 12 条 Thumb 指令，不与其他入口重叠，返回点 0x101c10。0x101e24 为 tx_tst。0x101bfa 从 0x101c14 取 0x101e24。0x101bfc bl #0x841b0。0x101c0a bl #0x101bd8",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x101bf4.c",
+      "reviewed": true,
+      "sha256": "e965a3a727ed9eb26c41d0ca1d7d5c2831f4c86cb50505fe223d60b1dca41267"
+    },
+    {
+      "address": "0x101c18",
+      "name": "FUN_00101c18",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "与 fw_patch.bin 的 0x10ae08 指令序列相符，忽略调用位移与字面量位置。按独立返回及相邻代码、字面量边界分离，当前未见入口引用。新增 12 条 Thumb 指令，不与其他入口重叠，返回点 0x101c34。0x101e2c 为 rx_tst。0x101c1e 从 0x101c38 取 0x101e2c。0x101c20 bl #0x841b0。0x101c2e bl #0x101bd8",
+      "entry_bytes": "70b505000c00064882f7c6fa2800fff7",
+      "reason": "与 fw_patch.bin 的 0x10ae08 指令序列相符，忽略调用位移与字面量位置。按独立返回及相邻代码、字面量边界分离，当前未见入口引用。新增 12 条 Thumb 指令，不与其他入口重叠，返回点 0x101c34。0x101e2c 为 rx_tst。0x101c1e 从 0x101c38 取 0x101e2c。0x101c20 bl #0x841b0。0x101c2e bl #0x101bd8",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x101c18.c",
+      "reviewed": true,
+      "sha256": "5dd8bb6a1ecaf30a5bb37ab22199caf2b0ee34abc6da5b40c42f27b5093118cc"
+    },
+    {
+      "address": "0x101c3c",
+      "name": "FUN_00101c3c",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "与 fw_patch.bin 的 0x10ae50 指令序列相符，忽略调用位移与字面量位置。按独立返回及相邻代码、字面量边界分离，当前未见入口引用。新增 4 条 Thumb 指令，不与其他入口重叠，返回点 0x101c44。0x101c3e bl #0x100cdc",
+      "entry_bytes": "10b5fff74df8002010bd000010b50d4b",
+      "reason": "与 fw_patch.bin 的 0x10ae50 指令序列相符，忽略调用位移与字面量位置。按独立返回及相邻代码、字面量边界分离，当前未见入口引用。新增 4 条 Thumb 指令，不与其他入口重叠，返回点 0x101c44。0x101c3e bl #0x100cdc",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x101c3c.c",
+      "reviewed": true,
+      "sha256": "2207b4e2b5ec41c570cd2dfb7c7c728ce690c0c3f1e8c1302b11fa628b109f32"
+    },
+    {
+      "address": "0x101c48",
+      "name": "FUN_00101c48",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "BL 来自 0x101cbe。新增 26 条 Thumb 指令，不与其他入口重叠，返回点 0x101c7e。0x101c4a 从 0x101c80 取 0x10274c。0x101c56 从 0x101c84 取 0x1103。0x101c5e strb r3, [r0]。0x101c58 bl #0x81f98。0x101c7a bl #0xd39c0",
+      "entry_bytes": "10b50d4b1b68dc6818230d2200210b48",
+      "reason": "BL 来自 0x101cbe。新增 26 条 Thumb 指令，不与其他入口重叠，返回点 0x101c7e。0x101c4a 从 0x101c80 取 0x10274c。0x101c56 从 0x101c84 取 0x1103。0x101c5e strb r3, [r0]。0x101c58 bl #0x81f98。0x101c7a bl #0xd39c0",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x101c48.c",
+      "reviewed": true,
+      "sha256": "885cb68a986281751c523ee702a1123a6dbec6aefa2e2c8a2ff91a0597c346e9"
+    },
+    {
+      "address": "0x101c88",
+      "name": "FUN_00101c88",
+      "block": ".text",
+      "mode": "Thumb",
+      "old_status": "new",
+      "analysis_evidence": "按独立返回及相邻代码、字面量边界分离，当前未见入口引用。新增 27 条 Thumb 指令，不与其他入口重叠，返回点 0x101cbc。0x101e34 为 bb_tst_stop:%x。0x101c90 从 0x101cc8 取 0x101e34。0x101ca0 从 0x101ccc 取 0x161928。0x101c98 cmp r3, #0。0x101c92 bl #0x841b0。0x101cc2 bl #0x100390",
+      "entry_bytes": "70b504000d0001780d4882f78dfa2378",
+      "reason": "按独立返回及相邻代码、字面量边界分离，当前未见入口引用。新增 27 条 Thumb 指令，不与其他入口重叠，返回点 0x101cbc。0x101e34 为 bb_tst_stop:%x。0x101c90 从 0x101cc8 取 0x101e34。0x101ca0 从 0x101ccc 取 0x161928。0x101c98 cmp r3, #0。0x101c92 bl #0x841b0。0x101cc2 bl #0x100390",
+      "source": "independent",
+      "status": "written",
+      "relative_path": "functions/0x101c88.c",
+      "reviewed": true,
+      "sha256": "e76c71dadd5b4b6252f3636b1e2d1139ada4c1f3cdec4a9b7ba6d240e543b4ca"
     }
   ]
 }

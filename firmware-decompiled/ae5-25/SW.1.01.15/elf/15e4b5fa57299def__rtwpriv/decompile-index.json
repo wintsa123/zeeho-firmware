@@ -8,8 +8,8 @@
     "written": 615,
     "entries": 616,
     "functions": 615,
-    "unconfirmed": 572,
-    "truncated": 1,
+    "unconfirmed": 570,
+    "truncated": 0,
     "misidentified": 1
   },
   "external_index": "external-symbols.json",
@@ -1295,11 +1295,20 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xe54c.c",
-      "sha256": "1495c32b439fdc720145c4d2d4dac72c997010785ba6b6cc4442c160836131ad",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "5b2fba5f98d05f248d585b6d152afc62ae394a4dd8350e3d6e08e740098b1efa",
       "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "0xe558 写 +0x38，0xe55a 至 0xe568 弹出 +0x2c 回调链。0xe594 及 0xe598 保存 +0x18 和 +0x1c，0xe5e6 通过 BLX 切换 ARM 执行退出序列",
+      "analysis_evidence": "0xe558 写 +0x38，0xe55a 至 0xe568 弹出 +0x2c 回调链。0xe594 及 0xe598 保存 +0x18 和 +0x1c，0xe5e6 通过 BLX 切换 ARM 执行退出序列",
+      "entry_bytes": "2de9ff41054600f081f80446",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "1495c32b439fdc720145c4d2d4dac72c997010785ba6b6cc4442c160836131ad",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xe5f4",
@@ -3393,9 +3402,20 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x20180.c",
-      "sha256": "ea0b58ad7ab2c1af053fd4619ea7b2dcfaefd277479d17bbc3947bc723608bdb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8285d7d80e7c243fc77782191a59719f92131ad989fa0953788abf1a4ee2349b",
+      "status": "written",
+      "analysis_evidence": "0x20180 至 0x20190 的 ARM 指令分别以 r7=91、r7=1 执行 SVC。0x20194 另起独立函数，旧版把后续比较误并入",
+      "entry_bytes": "5b70a0e3000000ef0000a0e3",
+      "original_warnings": [
+        "/* WARNING: Removing unreachable block (ram,0x000201cc) */",
+        "/* WARNING: Removing unreachable block (ram,0x000201d0) */",
+        "/* WARNING: Removing unreachable block (ram,0x000201e0) */"
+      ],
+      "prior_sha256": "ea0b58ad7ab2c1af053fd4619ea7b2dcfaefd277479d17bbc3947bc723608bdb",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0x20180 至 0x20190 的 ARM 指令分别以 r7=91、r7=1 执行 SVC。0x20194 另起独立函数，旧版把后续比较误并入",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x20194",

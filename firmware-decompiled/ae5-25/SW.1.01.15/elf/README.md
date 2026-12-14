@@ -4,7 +4,7 @@
 
 [上级目录](../README.md)
 
-正文 324,808 · 未确认 130,921 · 截断正文 26 · 无正文 0 · 候选 3,197 · 原始警告 4,078 · 已解释 58 · 剩余疑点 4,020
+正文 324,807 · 未确认 130,860 · 截断正文 0 · 无正文 0 · 候选 3,197 · 原始警告 4,078 · 已解释 65 · 剩余疑点 4,013
 
 AE5i · SW.1.01.15 · ARM:LE:32:v8
 
@@ -30,7 +30,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [speexenc · 0929d3e9b362](0929d3e9b362a64f__speexenc/README.md) | 用户态程序 · entry | 88 | 20 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [trietool-0.2 · 094e1aca1cc8](094e1aca1cc887fc__trietool-0.2/README.md) | 用户态程序 · entry | 55 | 11 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libbt\_stack\_config.so · 0a9847d53687](0a9847d53687ac15__libbt_stack_config.so/README.md) | 蓝牙服务 | 18 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libGbtsTask.so · 0b91e9d5c91d](0b91e9d5c91d2773__libGbtsTask.so/README.md) | 共享库 · hid\_menu\_click、CsrBtMapcGetOwnerStatusReqHandler、CsrBtHfXStateHfSetClipHandler | 18924 | 6283 | 2 | 0 | 1500 | 218 | 45 | 173 |
+| [libGbtsTask.so · 0b91e9d5c91d](0b91e9d5c91d2773__libGbtsTask.so/README.md) | 共享库 · start\_with、handle\_mce\_line、hid\_menu\_click | 18924 | 6277 | 0 | 0 | 1500 | 218 | 45 | 173 |
 | [dfbinspector · 0bce72417606](0bce72417606fc72__dfbinspector/README.md) | 用户态程序 · entry | 35 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libresolv-2.30.so · 0bec7735be5e](0bec7735be5e02f1__libresolv-2.30.so/README.md) | 共享库 | 189 | 121 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libdevice\_client.so.2.0.6 · 0c9e257ae77c](0c9e257ae77c69f9__libdevice_client.so.2.0.6/README.md) | 共享库 · startup、shutdown | 97 | 6 | 0 | 0 | 0 | 2 | 0 | 2 |
@@ -48,7 +48,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [gst-inspect-1.0 · 122ae5c79107](122ae5c791074471__gst-inspect-1.0/README.md) | 用户态程序 · entry | 194 | 34 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libicoreresourcemanager\_test.so · 142aad5019ff](142aad5019ff4dde__libicoreresourcemanager_test.so/README.md) | 共享库 | 20 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libswscale.so.3.1.101 · 14fce0302e26](14fce0302e26e64a__libswscale.so.3.1.101/README.md) | 共享库 · swscale\_version、sws\_getIdentityVec | 420 | 385 | 0 | 0 | 0 | 3 | 0 | 3 |
-| [rtwpriv · 15e4b5fa5729](15e4b5fa57299def__rtwpriv/README.md) | 用户态程序 · entry、thunk\_FUN\_000138d4 | 615 | 572 | 1 | 0 | 0 | 4 | 1 | 3 |
+| [rtwpriv · 15e4b5fa5729](15e4b5fa57299def__rtwpriv/README.md) | 用户态程序 · entry | 615 | 570 | 0 | 0 | 0 | 4 | 1 | 3 |
 | [networkmanager · 17b986390227](17b9863902276a52__networkmanager/README.md) | 用户态程序 · entry、\~sp、sp | 542 | 242 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libbt\_storage.so · 180c22cb1e09](180c22cb1e09c1c5__libbt_storage.so/README.md) | 蓝牙服务 | 38 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libmessage\_queue.so.2.0.0 · 185686041af4](185686041af4a3ba__libmessage_queue.so.2.0.0/README.md) | 共享库 · threadLoop、sendMessage、sendMessageDelayed | 55 | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -61,7 +61,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libxosal.so · 1b9fb38e5543](1b9fb38e55434e79__libxosal.so/README.md) | 共享库 · Condition、\~Condition、wait | 209 | 50 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [as\_spaudiotrack · 1bdae6b098dc](1bdae6b098dc9f1e__as_spaudiotrack/README.md) | 用户态程序 · entry | 100 | 41 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libaudio.so.2.14.4 · 1c18689a5119](1c18689a51191c0d__libaudio.so.2.14.4/README.md) | 音频服务 | 41 | 10 | 0 | 0 | 0 | 6 | 0 | 6 |
-| [busybox · 1d6ce8bd7601](1d6ce8bd7601fb1b__busybox/README.md) | 用户态程序 · entry、thunk\_FUN\_00090cf6、thunk\_FUN\_0009e692 | 2591 | 2439 | 3 | 0 | 0 | 20 | 0 | 20 |
+| [busybox · 1d6ce8bd7601](1d6ce8bd7601fb1b__busybox/README.md) | 用户态程序 · entry | 2592 | 2427 | 0 | 0 | 0 | 20 | 1 | 19 |
 | [libnl-route-3.so.200.26.0 · 1de00ca88227](1de00ca88227b880__libnl-route-3.so.200.26.0/README.md) | Netlink 通信 | 1910 | 1212 | 0 | 0 | 0 | 7 | 0 | 7 |
 | [libcurl.so · 1e1163c7a718](1e1163c7a718ac8d__libcurl.so/README.md) | 共享库 · curl\_easy\_getinfo、curl\_escape、curl\_pushheader\_bynum | 1295 | 845 | 0 | 0 | 0 | 33 | 0 | 33 |
 | [logset · 1e40ef06cce9](1e40ef06cce932ca__logset/README.md) | 用户态程序 · entry、\~sp | 26 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -78,7 +78,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libplaybackfunction.so · 239c76bba8e6](239c76bba8e6673b__libplaybackfunction.so/README.md) | 共享库 · type、isSeekable、programNum | 200 | 34 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libhal.so · 2449520f2608](2449520f26082828__libhal.so/README.md) | 共享库 · init\_hw\_module\_by\_class | 16 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libqminimal.so · 2462f9fd8bc2](2462f9fd8bc27154__libqminimal.so/README.md) | 共享库 · qt\_plugin\_query\_metadata | 90 | 22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libECSDKFramework.so · 248032265bad](248032265badf432__libECSDKFramework.so/README.md) | 共享库 · ABuffer、\~ABuffer、AEvent | 1860 | 368 | 3 | 0 | 0 | 28 | 0 | 28 |
+| [libECSDKFramework.so · 248032265bad](248032265badf432__libECSDKFramework.so/README.md) | 投屏应用事件分派与通话记录 | 1860 | 364 | 0 | 0 | 0 | 28 | 0 | 28 |
 | [dumpsys · 2482a33be4b4](2482a33be4b4f9a5__dumpsys/README.md) | 用户态程序 · entry、\~Vector | 47 | 9 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libnmea.so.0.5.3 · 252b5da4d707](252b5da4d707d8bf__libnmea.so.0.5.3/README.md) | 共享库 · nmea\_property、nmea\_gen\_GPGGA、nmea\_gen\_GPGGA\_CP | 195 | 77 | 0 | 0 | 0 | 3 | 0 | 3 |
 | [libgost.so · 25af32e2cc76](25af32e2cc76e7d7__libgost.so/README.md) | 共享库 · gost\_destroy、register\_ameth\_gost、d2i\_GOST\_KEY\_TRANSPORT | 317 | 105 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -96,7 +96,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libprotoc.so.8.0.0 · 2c74800f19b2](2c74800f19b286b4__libprotoc.so.8.0.0/README.md) | 共享库 · \~CodeGenerator、\~GeneratorContext | 1367 | 468 | 0 | 0 | 0 | 8 | 0 | 8 |
 | [libidirectfbvideoprovider\_v4l.so · 2c888fac7db7](2c888fac7db72d45__libidirectfbvideoprovider_v4l.so/README.md) | DirectFB 图像与媒体 | 56 | 10 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [dbus-daemon · 2d54e1636b53](2d54e1636b535840__dbus-daemon/README.md) | 用户态程序 · entry、thunk\_FUN\_0002fb48、getpid | 1432 | 1116 | 0 | 0 | 0 | 22 | 0 | 22 |
-| [libc-2.30.so · 2d6f32ad9e0a](2d6f32ad9e0a1e64__libc-2.30.so/README.md) | 共享库 · entry、bsearch、strtol | 2698 | 2408 | 2 | 0 | 0 | 75 | 0 | 75 |
+| [libc-2.30.so · 2d6f32ad9e0a](2d6f32ad9e0a1e64__libc-2.30.so/README.md) | 共享库 · entry、bsearch、strtol | 2698 | 2403 | 0 | 0 | 0 | 75 | 1 | 74 |
 | [nf-ct-events · 2ddcc8bf7ccf](2ddcc8bf7ccf928f__nf-ct-events/README.md) | 用户态程序 · entry | 27 | 2 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libservice\_framework\_2\_0.so.1.0.4 · 2e19de13cd74](2e19de13cd7488ce__libservice_framework_2_0.so.1.0.4/README.md) | 共享库 · Discoverer、serialization | 325 | 181 | 0 | 0 | 0 | 11 | 0 | 11 |
 | [tjbench · 2e6e2eeb6071](2e6e2eeb6071e8e4__tjbench/README.md) | 用户态程序 · entry | 111 | 38 | 0 | 0 | 0 | 4 | 0 | 4 |
@@ -168,7 +168,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libdirect-1.6.so.0.3.0 · 5387cca1d159](5387cca1d159578a__libdirect-1.6.so.0.3.0/README.md) | 共享库 · direct\_clock\_get\_micros、direct\_clock\_get\_abs\_micros、direct\_fastlz\_decompress | 534 | 228 | 0 | 0 | 0 | 7 | 0 | 7 |
 | [libqoffscreen.so · 53a130a6cafe](53a130a6cafe4657__libqoffscreen.so/README.md) | 共享库 · qt\_plugin\_query\_metadata、setDefaultHintStyle、ascent | 444 | 157 | 0 | 0 | 0 | 3 | 0 | 3 |
 | [lib4758cca.so · 5497851c71e6](5497851c71e6595a__lib4758cca.so/README.md) | 共享库 | 59 | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libCJsonObject.so.1.0.0 · 54fef6a5cb34](54fef6a5cb3484fc__libCJsonObject.so.1.0.0/README.md) | 共享库 · CJsonObject、operator() | 200 | 127 | 1 | 0 | 0 | 0 | 0 | 0 |
+| [libCJsonObject.so.1.0.0 · 54fef6a5cb34](54fef6a5cb3484fc__libCJsonObject.so.1.0.0/README.md) | 共享库 · CJsonObject | 200 | 126 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [mtdpart · 56141b27ffef](56141b27ffefb5d4__mtdpart/README.md) | 用户态程序 · entry | 29 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [wpa\_supplicant · 5679ba03f7a3](5679ba03f7a309ec__wpa_supplicant/README.md) | 用户态程序 · entry、free、random | 4260 | 3437 | 0 | 0 | 0 | 118 | 0 | 118 |
 | [rdjpgcom · 56af29549af0](56af29549af06a7f__rdjpgcom/README.md) | 用户态程序 · entry | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -203,7 +203,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [vs\_server · 68bf92b0e39f](68bf92b0e39f08b6__vs_server/README.md) | 用户态程序 · entry | 22 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [as\_spaudiosetting · 69047fcda5e5](69047fcda5e5f035__as_spaudiosetting/README.md) | 用户态程序 · entry、setLoudness、getLoudness | 66 | 8 | 0 | 0 | 0 | 4 | 0 | 4 |
 | [libwifi\_client.so.1.12.4 · 692041522a76](692041522a76df56__libwifi_client.so.1.12.4/README.md) | 无线网络 | 213 | 14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libavformat.so.56.15.102 · 69364faeb3db](69364faeb3db107f__libavformat.so.56.15.102/README.md) | 音视频处理 | 1321 | 968 | 1 | 0 | 0 | 13 | 0 | 13 |
+| [libavformat.so.56.15.102 · 69364faeb3db](69364faeb3db107f__libavformat.so.56.15.102/README.md) | 音视频处理 | 1321 | 965 | 0 | 0 | 0 | 13 | 0 | 13 |
 | [libnetwork\_common.so.1.1.2 · 696b0fb66cc5](696b0fb66cc52288__libnetwork_common.so.1.1.2/README.md) | 共享库 · type、\~ServiceItem | 171 | 12 | 0 | 0 | 0 | 3 | 0 | 3 |
 | [resourcemanager · 6985dce7a3cb](6985dce7a3cb7930__resourcemanager/README.md) | 用户态程序 · entry、\~Autolock、lock | 731 | 481 | 0 | 0 | 0 | 3 | 0 | 3 |
 | [input.so · 69ff7f517aaf](69ff7f517aafcb82__input.so/README.md) | 共享库 | 24 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -260,8 +260,8 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [idiag-socket-details · 88fe87506b96](88fe87506b96532d__idiag-socket-details/README.md) | 用户态程序 · entry | 15 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [genl-ctrl-list · 890adb44dc0b](890adb44dc0b7945__genl-ctrl-list/README.md) | 用户态程序 · entry | 21 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libqtmultimedia\_m3u.so · 8a50a8bafa10](8a50a8bafa10046a__libqtmultimedia_m3u.so/README.md) | 共享库 · qt\_plugin\_query\_metadata | 83 | 19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libpng16.so.16.37.0 · 8a59b3573479](8a59b35734790d4f__libpng16.so.16.37.0/README.md) | PNG 图像编解码 | 588 | 427 | 2 | 0 | 0 | 13 | 0 | 13 |
-| [libsetupviews.so.1.0.0 · 8a9f8bdda003](8a9f8bdda003995b__libsetupviews.so.1.0.0/README.md) | 共享库 · setupSetFunc、setupGetFunc、getOffStr | 3160 | 438 | 1 | 0 | 0 | 5 | 0 | 5 |
+| [libpng16.so.16.37.0 · 8a59b3573479](8a59b35734790d4f__libpng16.so.16.37.0/README.md) | PNG 图像编解码 | 588 | 424 | 0 | 0 | 0 | 13 | 0 | 13 |
+| [libsetupviews.so.1.0.0 · 8a9f8bdda003](8a9f8bdda003995b__libsetupviews.so.1.0.0/README.md) | 共享库 · setupSetFunc、setupGetFunc、getOffStr | 3159 | 437 | 0 | 0 | 0 | 5 | 1 | 4 |
 | [dfbmaster · 8b1a171076a3](8b1a171076a32fe2__dfbmaster/README.md) | 用户态程序 · entry | 21 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libutils.so · 8b1fb7408c4f](8b1fb7408c4f9ba6__libutils.so/README.md) | 共享库 · Printer、\~Printer、\~PrefixPrinter | 624 | 194 | 0 | 0 | 0 | 10 | 0 | 10 |
 | [libopus.so.0.5.3 · 8b3bd96572f0](8b3bd96572f06650__libopus.so.0.5.3/README.md) | 共享库 · opus\_packet\_parse、opus\_decoder\_destroy、opus\_decoder\_get\_nb\_samples | 333 | 274 | 0 | 0 | 0 | 3 | 0 | 3 |
@@ -296,7 +296,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libidirectfbimageprovider\_jpeg.so · 9f369295d5ee](9f369295d5ee1f51__libidirectfbimageprovider_jpeg.so/README.md) | DirectFB 图像与媒体 | 38 | 7 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libfdk-aac.so.2.0.1 · a0b13ce13043](a0b13ce1304360d3__libfdk-aac.so.2.0.1/README.md) | 共享库 · aacDecoder\_AncDataInit、thunk\_FUN\_00094134、thunk\_FUN\_0009416c | 1278 | 1129 | 0 | 0 | 0 | 3 | 0 | 3 |
 | [dbus-monitor · a2cb5ee66a2f](a2cb5ee66a2ff93d__dbus-monitor/README.md) | 用户态程序 · entry | 54 | 7 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [libgomp.so.1.0.0 · a3866a643370](a3866a6433706791__libgomp.so.1.0.0/README.md) | 共享库 · omp\_get\_max\_active\_levels、omp\_get\_cancellation、omp\_get\_max\_task\_priority | 640 | 431 | 1 | 0 | 0 | 16 | 0 | 16 |
+| [libgomp.so.1.0.0 · a3866a643370](a3866a6433706791__libgomp.so.1.0.0/README.md) | 共享库 · omp\_get\_max\_active\_levels | 640 | 428 | 0 | 0 | 0 | 16 | 0 | 16 |
 | [ehci-hcd.ko · a3983565e131](a3983565e13126e5__ehci-hcd.ko/README.md) | 内核模块 · ehci\_port\_handed\_over、show\_usb\_role、ehci\_relinquish\_port | 111 | 98 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libbinder.so · a4e36ed1d5a8](a4e36ed1d5a8fb76__libbinder.so/README.md) | 共享库 · IInterface、\~IInterface | 1064 | 175 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libvehiclesignalmodule.so · a61f742ae43a](a61f742ae43a2b13__libvehiclesignalmodule.so/README.md) | 车辆属性映射与持久化 | 1159 | 226 | 0 | 0 | 0 | 17 | 0 | 17 |
@@ -331,7 +331,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libanl-2.30.so · b624dd756043](b624dd75604391bb__libanl-2.30.so/README.md) | 共享库 · gai\_suspend | 78 | 31 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [png-fix-itxt · b627cda948df](b627cda948df4a54__png-fix-itxt/README.md) | 用户态程序 · entry | 15 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [adbd · b64546b9b877](b64546b9b8774309__adbd/README.md) | 用户态程序 · entry、free | 2337 | 1683 | 0 | 0 | 0 | 10 | 0 | 10 |
-| [libpng16.so.16.2.0 · b6dfd55f8191](b6dfd55f819111ef__libpng16.so.16.2.0/README.md) | PNG 图像编解码 | 604 | 445 | 1 | 0 | 0 | 14 | 0 | 14 |
+| [libpng16.so.16.2.0 · b6dfd55f8191](b6dfd55f819111ef__libpng16.so.16.2.0/README.md) | PNG 图像编解码 | 604 | 443 | 0 | 0 | 0 | 14 | 1 | 13 |
 | [libxrpc.so · b751fd79e429](b751fd79e429948c__libxrpc.so/README.md) | 共享库 · \~ASyncTransformor、ASyncTransformor | 156 | 30 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libbt-vendor.so · b764c16a61c5](b764c16a61c513d2__libbt-vendor.so/README.md) | 蓝牙服务 | 476 | 164 | 0 | 0 | 0 | 9 | 0 | 9 |
 | [libqtmedia\_audioengine.so · b78fee10b2e9](b78fee10b2e99e3f__libqtmedia_audioengine.so/README.md) | 共享库 · qt\_plugin\_query\_metadata | 250 | 83 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -363,13 +363,13 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libdirectfb\_gal.so · c84650758526](c84650758526fcdc__libdirectfb_gal.so/README.md) | 共享库 · checkConvert\_valid\_rectangle、checkConvert\_valid\_line | 167 | 46 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libvolume\_manager.so.2.4.1 · c9a950711dcd](c9a950711dcd994c__libvolume_manager.so.2.4.1/README.md) | 共享库 · startup、shutdown | 112 | 10 | 0 | 0 | 0 | 5 | 0 | 5 |
 | [uchardet · c9e22d66f5bf](c9e22d66f5bf721f__uchardet/README.md) | 用户态程序 · show\_version、show\_usage | 37 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libavfilter.so.5.2.103 · ca9525c4e73f](ca9525c4e73f6467__libavfilter.so.5.2.103/README.md) | 音视频处理 | 676 | 405 | 1 | 0 | 0 | 6 | 0 | 6 |
+| [libavfilter.so.5.2.103 · ca9525c4e73f](ca9525c4e73f6467__libavfilter.so.5.2.103/README.md) | 音视频处理 | 676 | 404 | 0 | 0 | 0 | 6 | 1 | 5 |
 | [libaep.so · cb5c27328de0](cb5c27328de02894__libaep.so/README.md) | 共享库 | 60 | 13 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [chipcheck · cb70e5544a00](cb70e5544a00ef08__chipcheck/README.md) | 用户态程序 | 78 | 36 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libspaccessory\_manager.so.2.20.4 · cc4424c08aca](cc4424c08acab886__libspaccessory_manager.so.2.20.4/README.md) | 共享库 · getFeature、\~sp | 33 | 3 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libfreetype.so.6.11.1 · cd53f9b9fba4](cd53f9b9fba4778f__libfreetype.so.6.11.1/README.md) | 共享库 · FT\_Done\_Memory、ft\_debug\_init、FT\_Trace\_Get\_Count | 988 | 744 | 0 | 0 | 0 | 40 | 0 | 40 |
 | [pngfix · ce43d7493b45](ce43d7493b45762e__pngfix/README.md) | 用户态程序 · entry | 96 | 37 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libaudio\_converter.so.1.0.1 · cf4fdb2da5f3](cf4fdb2da5f34076__libaudio_converter.so.1.0.1/README.md) | 音频服务 | 52 | 7 | 1 | 0 | 0 | 0 | 0 | 0 |
+| [libaudio\_converter.so.1.0.1 · cf4fdb2da5f3](cf4fdb2da5f34076__libaudio_converter.so.1.0.1/README.md) | 音频服务 | 52 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libQt5DBus.so.5.3.2 · d024c878345d](d024c878345d837a__libQt5DBus.so.5.3.2/README.md) | Qt 框架 | 1714 | 860 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [gst-discoverer-1.0 · d0974f5acc88](d0974f5acc886410__gst-discoverer-1.0/README.md) | 用户态程序 · entry | 139 | 23 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libavcodec.so.56.13.100 · d0a0d17a1e22](d0a0d17a1e227eaa__libavcodec.so.56.13.100/README.md) | 音视频处理 | 3366 | 2966 | 0 | 0 | 0 | 58 | 0 | 58 |
@@ -388,7 +388,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [sp\_wd\_usr · d922d2d5cdad](d922d2d5cdad024c__sp_wd_usr/README.md) | 用户态程序 · entry | 27 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libbt\_log.so · d939ced0c814](d939ced0c814b459__libbt_log.so/README.md) | 蓝牙服务 | 10 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libqevdevtabletplugin.so · d93a1965655d](d93a1965655dff8b__libqevdevtabletplugin.so/README.md) | 共享库 · qt\_plugin\_query\_metadata | 113 | 39 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [ld-2.30.so · d9ca928c857c](d9ca928c857c8a6f__ld-2.30.so/README.md) | 共享库 · entry、malloc、calloc | 202 | 178 | 1 | 0 | 0 | 11 | 0 | 11 |
+| [ld-2.30.so · d9ca928c857c](d9ca928c857c8a6f__ld-2.30.so/README.md) | 共享库 · entry、malloc | 202 | 177 | 0 | 0 | 0 | 11 | 1 | 10 |
 | [librtkvnd.so · da030de40894](da030de40894a185__librtkvnd.so/README.md) | 共享库 · getmacaddr、get\_heartbeat\_from\_hardware、userial\_vendor\_ioctl | 525 | 195 | 0 | 0 | 0 | 8 | 0 | 8 |
 | [ohci-hcd.ko · daeddd02e989](daeddd02e9892793__ohci-hcd.ko/README.md) | 内核模块 · ohci\_get\_frame、show\_eanble\_psu、ohci\_platform\_suspend | 64 | 56 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libidirectfbvideoprovider\_gif.so · db9314eb9158](db9314eb91587c9b__libidirectfbvideoprovider_gif.so/README.md) | DirectFB 图像与媒体 | 49 | 13 | 0 | 0 | 0 | 1 | 0 | 1 |
@@ -400,12 +400,12 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [as\_spaudiorecord · dee7fc5594e0](dee7fc5594e03a96__as_spaudiorecord/README.md) | 用户态程序 · entry | 73 | 21 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libprettymediaplayer.so.1.0.0 · df7669cd75e3](df7669cd75e3d203__libprettymediaplayer.so.1.0.0/README.md) | 共享库 · \~QByteArray、\~QString、QFunnyPlayerControl | 293 | 47 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [dfbg · df9023379a95](df9023379a957f56__dfbg/README.md) | 用户态程序 · entry | 25 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [cfg80211.ko · e0ed2ceca31a](e0ed2ceca31a88c9__cfg80211.ko/README.md) | 内核模块 · cfg80211\_rfkill\_poll、cfg80211\_rfkill\_sync\_work、wiphy\_free | 518 | 485 | 2 | 0 | 0 | 0 | 0 | 0 |
+| [cfg80211.ko · e0ed2ceca31a](e0ed2ceca31a88c9__cfg80211.ko/README.md) | 内核模块 · nl80211\_set\_tx\_bitrate\_mask、nl80211\_set\_wiphy | 518 | 482 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libswresample.so.1.1.100 · e2e8e4df31f5](e2e8e4df31f55554__libswresample.so.1.1.100/README.md) | 共享库 · swresample\_version、swr\_is\_initialized | 123 | 78 | 0 | 0 | 0 | 4 | 0 | 4 |
 | [log\_server · e2f9acf76698](e2f9acf76698d4f3__log_server/README.md) | 用户态程序 · entry、\~sp | 51 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libproperty.so.2.1.0 · e32c59ab12bd](e32c59ab12bd391c__libproperty.so.2.1.0/README.md) | 共享库 · PropertyLog、PropertyLogWarn | 50 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libusb\_usbdisc\_upgrade.so · e33f9a58f004](e33f9a58f004bd76__libusb_usbdisc_upgrade.so/README.md) | USB 服务 | 41 | 9 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libasan.so.5.0.0 · e50ebf498a5b](e50ebf498a5bfaac__libasan.so.5.0.0/README.md) | 共享库 · pthread\_mutex\_lock、pthread\_mutex\_unlock | 2333 | 1405 | 1 | 0 | 0 | 333 | 0 | 333 |
+| [libasan.so.5.0.0 · e50ebf498a5b](e50ebf498a5bfaac__libasan.so.5.0.0/README.md) | 共享库 | 2333 | 1398 | 0 | 0 | 0 | 333 | 0 | 333 |
 | [8733bs.ko · e55393bc0794](e55393bc0794a894__8733bs.ko/README.md) | 内核模块 · rtw\_mesh\_set\_plink\_state\_cmd\_hdl、rtw\_init\_cmd\_priv、rtw\_init\_evt\_priv | 4666 | 3674 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [init · e6daafef12f8](e6daafef12f83c56__init/README.md) | 用户态程序 · entry、mkdir | 241 | 100 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libnetwork\_utils.so.1.0.1 · e84b87904dc1](e84b87904dc1767a__libnetwork_utils.so.1.0.1/README.md) | 共享库 | 32 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -447,9 +447,9 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libhavege.so.1.1.0 · f95f0a3f3cdf](f95f0a3f3cdf2fbe__libhavege.so.1.1.0/README.md) | 共享库 | 93 | 37 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [glib-compile-schemas · fa1bbbad2dab](fa1bbbad2dab0db5__glib-compile-schemas/README.md) | 用户态程序 · entry | 207 | 80 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libplayback.so · fad0e2c74f73](fad0e2c74f730bd4__libplayback.so/README.md) | 共享库 · \~ClientMetaData、setUrl | 131 | 46 | 0 | 0 | 0 | 17 | 0 | 17 |
-| [libitm.so.1.0.0 · fb2d252cc872](fb2d252cc8725d1e__libitm.so.1.0.0/README.md) | 共享库 | 301 | 245 | 1 | 0 | 0 | 72 | 0 | 72 |
+| [libitm.so.1.0.0 · fb2d252cc872](fb2d252cc8725d1e__libitm.so.1.0.0/README.md) | 共享库 | 301 | 241 | 0 | 0 | 0 | 72 | 1 | 71 |
 | [libspwifi\_manager.so.1.11.3 · febcf5192988](febcf5192988d1bc__libspwifi_manager.so.1.11.3/README.md) | 共享库 · do\_construct、do\_destroy | 182 | 40 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [libstdc++.so.6.0.28 · ff4a28c5680b](ff4a28c5680bc9a4__libstdc++.so.6.0.28/README.md) | 共享库 · swap、\~lock\_error | 5712 | 2080 | 1 | 0 | 0 | 150 | 0 | 150 |
+| [libstdc++.so.6.0.28 · ff4a28c5680b](ff4a28c5680bc9a4__libstdc++.so.6.0.28/README.md) | 共享库 · swap、\~lock\_error | 5711 | 2079 | 0 | 0 | 0 | 150 | 0 | 150 |
 | [libidirectfbimageprovider\_gif.so · ff69859fcb99](ff69859fcb99ccd5__libidirectfbimageprovider_gif.so/README.md) | DirectFB 图像与媒体 | 37 | 11 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [qmi8658.ko · ffbe434de58c](ffbe434de58c05ce__qmi8658.ko/README.md) | 内核模块 · show\_sensordata\_value、show\_chipinfo\_value、show\_layout\_value | 41 | 33 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -457,4 +457,4 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 
 用 `rg -n "待确认|截断|unresolved" -g README.md .` 找到待复核项。
 
-[蓝牙内嵌载荷与只读候选说明](embedded-review.md)
+[截断正文与调用边界](recovery.md) · [蓝牙内嵌载荷与只读候选说明](embedded-review.md)

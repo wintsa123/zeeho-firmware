@@ -9,8 +9,8 @@
     "external": 65,
     "entries": 2398,
     "functions": 2333,
-    "unconfirmed": 1405,
-    "truncated": 1
+    "unconfirmed": 1398,
+    "truncated": 0
   },
   "external_index": "external-symbols.json",
   "external_sha256": "b530d8535d13688193f03a2d4910bad28a0f730becbb72087931c37496c4425a",
@@ -19061,9 +19061,15 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xe2594.c",
-      "sha256": "11d4ba14bd92c38fcc8248e7e140d2c71969cc349db200f44807608a62bc791d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f517dc00ae2be10df22cd29a50302b8a033e976fa7c34a9492475ef74e98bb32",
+      "status": "written",
+      "analysis_evidence": "0xe259c 调用有界长度函数，0xe25ac 分配长度加一，0xe25b6 复制并在 0xe25be 写入终止字节",
+      "entry_bytes": "38b50d462846114600f0eafb",
+      "prior_sha256": "11d4ba14bd92c38fcc8248e7e140d2c71969cc349db200f44807608a62bc791d",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0xe259c 调用有界长度函数，0xe25ac 分配长度加一，0xe25b6 复制并在 0xe25be 写入终止字节",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xe25c8",
@@ -19071,9 +19077,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xe25c8.c",
-      "sha256": "e3dabfb25f4d2dfbc9dd00672225af0ab43ac0ac0d4ecc8bc89ea3013ffee929",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45af174759a38065af2497bf1d1997a9740524ac7fe68622149ea5ab0df9f038",
+      "status": "written",
+      "analysis_evidence": "Available flags for 消息后以 12 字节为步长读取 +0 的名称与 +4 的说明",
+      "reviewed": true
     },
     {
       "address": "0xe2618",
@@ -19081,9 +19088,18 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xe2618.c",
-      "sha256": "26f0dcf36afb712b3e37864a505163dc51dbbb3f19bf554deb8ae6058423cb27",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42171829afd1d42d2ccac8445281941d7bd7b198d91f60bc605571623eb9859a",
+      "status": "written",
+      "analysis_evidence": "0xe2618 加载格式，r1 保留调用方的消息指针。0xe261e 调 0xe6ef0，0xe2622 调不返回的 0xed68c",
+      "entry_bytes": "034808b5784404f067fc0bf0",
+      "original_warnings": [
+        "/* WARNING: Subroutine does not return */"
+      ],
+      "prior_sha256": "26f0dcf36afb712b3e37864a505163dc51dbbb3f19bf554deb8ae6058423cb27",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "reason": "0xe2618 加载格式，r1 保留调用方的消息指针。0xe261e 调 0xe6ef0，0xe2622 调不返回的 0xed68c",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xe262c",
@@ -19091,9 +19107,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xe262c.c",
-      "sha256": "0cffd0faec16649dfc12aeaad1ae934c25248b62e467a1450a64b016d582daba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6beb1b0e0c3f26e9449f411d580048f33d741369004483a91b67573b48d34b04",
+      "status": "written",
+      "analysis_evidence": "0xe2632 检查 32 至 58 的字符，0xe263e 和 0xe2642 组合位图 0x04001001。另比较 10 和清位后等于 9 的字符",
+      "reviewed": true
     },
     {
       "address": "0xe2660",
@@ -19111,13 +19128,16 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xe2684.c",
-      "sha256": "0d4abe919083ac240233df1f0ade303d5057fd3ccc70510732138c937f2e80a3",
-      "unconfirmed": true,
+      "sha256": "9ce12cce75925d8a4b6267924683e1efd828c8c67bf1c7330a09b362ac41f5f0",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000e26c6）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #4]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "0xe26c6 从匹配项 +8 的对象取虚表首槽，实际目标随注册类型变化。断言字符串含 n_unknown_flags_ 与 kMaxUnknownFlags",
+      "analysis_evidence": "0xe26c6 从匹配项 +8 的对象取虚表首槽，实际目标随注册类型变化。断言字符串含 n_unknown_flags_ 与 kMaxUnknownFlags",
+      "original_flow_review": "跳转目标未完全恢复（0x000e26c6）",
+      "original_flow_evidence": ".text Thumb，入口 ldr r3, [r0, #4]。核对间接跳转目标及返回寄存器",
+      "reviewed": true
     },
     {
       "address": "0xe2710",
@@ -19126,11 +19146,20 @@
       "mode": "Thumb",
       "old_status": "truncated",
       "relative_path": "functions/0xe2710.c",
-      "sha256": "737353937b5f781ba2ee1525d34f1664e63b60e33c8408b765a26e8ed7938119",
-      "unconfirmed": true,
-      "truncated": true,
+      "sha256": "7c7657fa80d544f16fb644b67caddb6ac4db9fadcec44d7d60bae03d737bbfa3",
       "status": "written",
-      "reason": "在 .text 按 Thumb 复核，保留停止前的可见路径"
+      "reason": "0xe2716 一次加载 +8 的文本和 +12 的游标，0xe2756 比较等号。0xe2772、0xe2776 区分引号。0xe27e2 提交，三条错误路径均汇入 0xe2618，正常路径 0xe27e8 恢复 PC",
+      "analysis_evidence": "0xe2716 一次加载 +8 的文本和 +12 的游标，0xe2756 比较等号。0xe2772、0xe2776 区分引号。0xe27e2 提交，三条错误路径均汇入 0xe2618，正常路径 0xe27e8 恢复 PC",
+      "entry_bytes": "2de9f84f0446d0e9026706eb",
+      "original_warnings": [
+        "/* WARNING: Control flow encountered bad instruction data */",
+        "/* WARNING: Bad instruction - Truncating control flow here */"
+      ],
+      "prior_sha256": "737353937b5f781ba2ee1525d34f1664e63b60e33c8408b765a26e8ed7938119",
+      "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
+      "prior_reason": "在 .text 按 Thumb 复核，保留停止前的可见路径",
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0xe2818",
@@ -19348,9 +19377,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0xe2d74.c",
-      "sha256": "322242d67325a5f8ca87b94a887bc15608db67a794b63b1d963047733522b6db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c2614bf98a8970e29855ee7b9831436397b47d6e7e6c3355e029983e8397a2b6",
+      "status": "written",
+      "analysis_evidence": "循环终止条件为读到零字节或累计计数等于第二参数。0xe259c 用结果确定文本复制长度",
+      "reviewed": true
     },
     {
       "address": "0xe2d94",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCurrentModePrivileged、isIRQinterruptsEnabled 的调用。
+// 功能：记录带两个参数的断言，生成 0x57 诊断消息并进入原地循环。
 // 名称：entry_00109e30
 // 地址：0x109e30
 // 组件：fw_patch_u03.bin

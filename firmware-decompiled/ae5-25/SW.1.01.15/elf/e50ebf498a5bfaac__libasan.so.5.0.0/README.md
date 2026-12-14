@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 2,333 · 未确认 1,405 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 333 · 已解释 0 · 剩余疑点 333
+正文 2,333 · 未确认 1,398 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 333 · 已解释 0 · 剩余疑点 333
 
 原件路径 `filesystems/rootfs/lib/libasan.so.5.0.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · pthread\_mutex\_lock、pthread\_mutex\_unlock。以下功能依据静态注释推断。
+共享库。以下功能依据静态注释推断。
 
 - [0xb9fc4](functions/0xb9fc4.c) 按表项上限登记 ioctl 名称和数值；替代反编译仅恢复了部分控制流。
-- [0x41b68](functions/0x41b68.c) 获取互斥锁。
-- [0x41bb4](functions/0x41bb4.c) 释放互斥锁。
+- [0xe2594](functions/0xe2594.c) 在长度上限和首个零字符之间取较短的长度，分配并复制文本，写入尾零。
+- [0xe25c8](functions/0xe25c8.c) 逐项输出每个可用标志的名称和说明。
 
 ## 调用线索
 
-[0x41b68](functions/0x41b68.c) → [0xd9ddc](functions/0xd9ddc.c) · [0x41bb4](functions/0x41bb4.c) → [0xd9ddc](functions/0xd9ddc.c) · [0x2dc94](functions/0x2dc94.c) → [0x2e6cc](functions/0x2e6cc.c) · [0x2e6c8](functions/0x2e6c8.c) → [0xed6e4](functions/0xed6e4.c) · [0x2e6c8](functions/0x2e6c8.c) → [0xde534](functions/0xde534.c)
+[0xe2594](functions/0xe2594.c) → [0xe2d74](functions/0xe2d74.c) · [0xe2594](functions/0xe2594.c) → [0xdc2a8](functions/0xdc2a8.c) · [0xe2594](functions/0xe2594.c) → [0xe29fc](functions/0xe29fc.c) · [0xe25c8](functions/0xe25c8.c) → [0xe6ef0](functions/0xe6ef0.c) · [0x2dc94](functions/0x2dc94.c) → [0x2e6cc](functions/0x2e6cc.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 
