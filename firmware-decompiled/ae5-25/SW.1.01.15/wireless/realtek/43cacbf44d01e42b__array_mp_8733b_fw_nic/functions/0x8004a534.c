@@ -1,165 +1,296 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80201804 的字，写入 v1+0x0 指向的字，比较 v1 与 0，调用 0x800487ec。
 // 名称：FUN_8004a534
 // 地址：0x8004a534
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x8004acc0) overlaps instruction at (ram,0x8004acbc)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004a534(void)
 
 {
-  int iVar1;
-  undefined *puVar2;
-  int extraout_v1;
-  code *UNRECOVERED_JUMPTABLE;
-
-  *DAT_80201804 = 0x8004a535;
-  iVar1 = (*DAT_80200190)();
-  if (*(int *)(iVar1 + 0x514c) != 0) {
-    FUN_800487ec(0);
-    FUN_8004845c();
-    FUN_8004908c();
-    FUN_8004907c();
-    FUN_8004847c();
-    (*DAT_8020020c)();
-    FUN_8004906c();
-    FUN_8004905c();
-    iVar1 = (*DAT_802003a8)();
-    if (((*(uint *)(iVar1 + 0x1b94) & _DAT_8020514c) == 0) || ((DAT_802015a0 & _DAT_8020514c) != 0))
-    {
-      puVar2 = &DAT_80200000;
+  *puRam80201804 = 0x8004a535;
+  (*pcRam80200190)();
+  if (uRam8020514c != 0) {
+    if ((uRam8020514c & 8) != 0) {
+      FUN_800487ec(0);
     }
-    else {
-      puVar2 = (undefined *)FUN_8004859c(0);
+    if ((uRam8020514c & 2) != 0) {
+      FUN_8004845c();
     }
-    if (((*(uint *)(puVar2 + 0x1b98) & _DAT_8020514c) == 0) || ((DAT_8020183c & _DAT_8020514c) != 0)
-       ) {
-      puVar2 = &DAT_80200000;
+    if ((uRam8020514c & 0x10) != 0) {
+      FUN_8004908c();
     }
-    else {
-      puVar2 = (undefined *)FUN_8004859c(1);
+    if ((uRam8020514c & 0x20) != 0) {
+      FUN_8004907c();
     }
-    if (((*(uint *)(puVar2 + 0x1b9c) & _DAT_8020514c) == 0) || ((DAT_80201b90 & _DAT_8020514c) != 0)
-       ) {
-      puVar2 = &DAT_80200000;
+    if ((uRam8020514c & 0x40) != 0) {
+      FUN_8004847c();
     }
-    else {
-      puVar2 = (undefined *)FUN_8004859c(2);
+    if ((uRam8020514c & 0x80) != 0) {
+      (*pcRam8020020c)();
     }
-    if (((*(uint *)(puVar2 + 0x1ba0) & _DAT_8020514c) == 0) || ((DAT_8020171c & _DAT_8020514c) != 0)
-       ) {
-      puVar2 = &DAT_80200000;
+    if ((uRam8020514c & 0x100) != 0) {
+      FUN_8004906c();
     }
-    else {
-      puVar2 = (undefined *)FUN_8004859c(3);
+    if ((uRam8020514c & 0x200) != 0) {
+      FUN_8004905c();
     }
-    if (((*(uint *)(puVar2 + 0x1ba4) & _DAT_8020514c) == 0) || ((DAT_802017e8 & _DAT_8020514c) != 0)
-       ) {
-      puVar2 = &DAT_80200000;
+    if ((uRam8020514c & 0x4000) != 0) {
+      (*pcRam802003a8)();
     }
-    else {
-      puVar2 = (undefined *)FUN_8004859c(4);
+    if ((uRam80201b94 & uRam8020514c) != 0) {
+      if ((uRam802015a0 & uRam8020514c) == 0) {
+        FUN_8004859c(0);
+      }
+      else {
+        FUN_800485a8(0);
+      }
     }
-    if (((*(uint *)(puVar2 + 0x1ba8) & _DAT_8020514c) == 0) || ((DAT_8020157c & _DAT_8020514c) != 0)
-       ) {
-      puVar2 = &DAT_80200000;
+    if ((uRam80201b98 & uRam8020514c) != 0) {
+      if ((uRam8020183c & uRam8020514c) == 0) {
+        FUN_8004859c(1);
+      }
+      else {
+        FUN_800485a8(1);
+      }
     }
-    else {
-      puVar2 = (undefined *)FUN_8004859c(5);
+    if ((uRam80201b9c & uRam8020514c) != 0) {
+      if ((uRam80201b90 & uRam8020514c) == 0) {
+        FUN_8004859c(2);
+      }
+      else {
+        FUN_800485a8(2);
+      }
     }
-    if (((*(uint *)(puVar2 + 0x1bac) & _DAT_8020514c) == 0) || ((DAT_802014f4 & _DAT_8020514c) != 0)
-       ) {
-      puVar2 = &DAT_80200000;
+    if ((uRam80201ba0 & uRam8020514c) != 0) {
+      if ((uRam8020171c & uRam8020514c) == 0) {
+        FUN_8004859c(3);
+      }
+      else {
+        FUN_800485a8(3);
+      }
     }
-    else {
-      puVar2 = (undefined *)FUN_8004859c(6);
+    if ((uRam80201ba4 & uRam8020514c) != 0) {
+      if ((uRam802017e8 & uRam8020514c) == 0) {
+        FUN_8004859c(4);
+      }
+      else {
+        FUN_800485a8(4);
+      }
     }
-    if (((*(uint *)(puVar2 + 0x1bb0) & _DAT_8020514c) != 0) && (-1 < (int)_DAT_8020514c)) {
-      puVar2 = (undefined *)FUN_8004859c(7);
-      goto code_r0x8004a77a;
+    if ((uRam80201ba8 & uRam8020514c) != 0) {
+      if ((uRam8020157c & uRam8020514c) == 0) {
+        FUN_8004859c(5);
+      }
+      else {
+        FUN_800485a8(5);
+      }
+    }
+    if ((uRam80201bac & uRam8020514c) != 0) {
+      if ((uRam802014f4 & uRam8020514c) == 0) {
+        FUN_8004859c(6);
+      }
+      else {
+        FUN_800485a8(6);
+      }
+    }
+    if ((uRam80201bb0 & uRam8020514c) != 0) {
+      if ((int)uRam8020514c < 0) {
+        FUN_800485a8(7);
+      }
+      else {
+        FUN_8004859c(7);
+      }
     }
   }
-  puVar2 = &DAT_80200000;
-code_r0x8004a77a:
-  if (*(int *)(puVar2 + 0x5134) != 0) {
-    FUN_800489d8(0);
-    FUN_800489d8(1);
-    FUN_800489d8(2);
-    FUN_800489d8(3);
-    FUN_800489d8(4);
-    FUN_80048714(0);
-    FUN_800488b8(0);
-    FUN_80048948(0);
-    FUN_8004885c(0);
-    FUN_8004901c();
-  }
-  iVar1 = FUN_8004902c();
-  puVar2 = (undefined *)(iVar1 + 0x5120);
-  if (*(uint *)(iVar1 + 0x5138) != 0) {
-    if ((*(uint *)(iVar1 + 0x5138) & 1) == 0) {
-      puVar2 = &DAT_80200000;
+  if (uRam80205134 != 0) {
+    if ((uRam8020189c & uRam80205134) != 0) {
+      FUN_800489d8(0);
     }
-    *(uint *)(puVar2 + 0x54) = *(uint *)(puVar2 + 0x54) | 1;
-    FUN_80049204(0);
-    FUN_800490d0(0x10);
-    FUN_800490d0(0x20);
-    FUN_800490d0(0x30);
-    FUN_800490d0(0x40);
-    FUN_800490d0(0x50);
-    FUN_800490d0(0x60);
-    FUN_800490d0(0x70);
-    FUN_80049204(1);
-    FUN_80049204(2);
-    FUN_80049204(3);
+    if ((uRam80201b8c & uRam80205134) != 0) {
+      FUN_800489d8(1);
+    }
+    if ((uRam802017d0 & uRam80205134) != 0) {
+      FUN_800489d8(2);
+    }
+    if ((uRam802015a0 & uRam80205134) != 0) {
+      FUN_800489d8(3);
+    }
+    if ((uRam8020183c & uRam80205134) != 0) {
+      FUN_800489d8(4);
+    }
+    if ((uRam80201414 & uRam80205134) != 0) {
+      FUN_80048714(0);
+    }
+    if ((uRam80201418 & uRam80205134) != 0) {
+      FUN_800488b8(0);
+    }
+    if ((uRam8020141c & uRam80205134) != 0) {
+      FUN_80048948(0);
+    }
+    if ((uRam80201584 & uRam80205134) != 0) {
+      FUN_8004885c(0);
+    }
+    if ((uRam80205134 & 0x4000) != 0) {
+      FUN_8004901c();
+    }
+    if ((uRam80201410 & uRam80205134) != 0) {
+      FUN_8004902c();
+    }
   }
-  iVar1 = FUN_80049204(4);
-  if (*(int *)(iVar1 + 0x513c) != 0) {
-    FUN_80048fac(0);
-    FUN_80048f88(0x10);
-    FUN_80048f88(0x20);
-    FUN_80048f88(0x30);
-    FUN_80048f88(0x40);
-    FUN_80048f88(0x50);
-    FUN_80048f88(0x60);
-    FUN_80048f88(0x70);
-    FUN_80048fac(1);
-    FUN_80048fac(2);
-    FUN_80048fac(3);
-    FUN_80048fac(4);
-    FUN_80040d88(0);
-    FUN_80040d88(1);
-    FUN_80040d88(2);
-    FUN_80040d88(3);
+  if (uRam80205138 != 0) {
+    if ((uRam80205138 & 1) != 0) {
+      uRam80205174 = uRam80205174 | 1;
+      FUN_80049204(0);
+    }
+    if ((uRam80205138 & 2) != 0) {
+      FUN_800490d0(0x10);
+    }
+    if ((uRam80205138 & 4) != 0) {
+      FUN_800490d0(0x20);
+    }
+    if ((uRam80205138 & 8) != 0) {
+      FUN_800490d0(0x30);
+    }
+    if ((uRam80205138 & 0x10) != 0) {
+      FUN_800490d0(0x40);
+    }
+    if ((uRam80205138 & 0x20) != 0) {
+      FUN_800490d0(0x50);
+    }
+    if ((uRam80205138 & 0x40) != 0) {
+      FUN_800490d0(0x60);
+    }
+    if ((uRam80205138 & 0x80) != 0) {
+      FUN_800490d0(0x70);
+    }
+    if ((uRam80205138 & 0x100) != 0) {
+      FUN_80049204(1);
+    }
+    if ((uRam80205138 & 0x200) != 0) {
+      FUN_80049204(2);
+    }
+    if ((uRam80205138 & 0x400) != 0) {
+      FUN_80049204(3);
+    }
+    if ((uRam80205138 & 0x800) != 0) {
+      FUN_80049204(4);
+    }
   }
-  iVar1 = FUN_80040d88(4);
-  if (*(int *)(iVar1 + 0x5140) != 0) {
-    FUN_80048714(1);
-    FUN_800488b8(1);
-    FUN_80048948(1);
-    FUN_8004885c(1);
-    FUN_80048714(2);
-    FUN_800488b8(2);
-    FUN_80048948(2);
-    FUN_8004885c(2);
-    FUN_80048714(3);
-    FUN_800488b8(3);
-    FUN_80048948(3);
-    FUN_8004885c(3);
-    FUN_80048714(4);
-    FUN_800488b8(4);
-    FUN_80048948(4);
-    FUN_8004885c(4);
-    FUN_800487ec(1);
-    FUN_800487ec(2);
-    FUN_800487ec(3);
+  if (uRam8020513c != 0) {
+    if ((uRam8020513c & 1) != 0) {
+      FUN_80048fac(0);
+    }
+    if ((uRam8020513c & 2) != 0) {
+      FUN_80048f88(0x10);
+    }
+    if ((uRam8020513c & 4) != 0) {
+      FUN_80048f88(0x20);
+    }
+    if ((uRam8020513c & 8) != 0) {
+      FUN_80048f88(0x30);
+    }
+    if ((uRam8020513c & 0x10) != 0) {
+      FUN_80048f88(0x40);
+    }
+    if ((uRam8020513c & 0x20) != 0) {
+      FUN_80048f88(0x50);
+    }
+    if ((uRam8020513c & 0x40) != 0) {
+      FUN_80048f88(0x60);
+    }
+    if ((uRam8020513c & 0x80) != 0) {
+      FUN_80048f88(0x70);
+    }
+    if ((uRam8020513c & 0x100) != 0) {
+      FUN_80048fac(1);
+    }
+    if ((uRam8020513c & 0x200) != 0) {
+      FUN_80048fac(2);
+    }
+    if ((uRam8020513c & 0x400) != 0) {
+      FUN_80048fac(3);
+    }
+    if ((uRam8020513c & 0x800) != 0) {
+      FUN_80048fac(4);
+    }
+    if ((uRam8020513c & 0x8000) != 0) {
+      FUN_80040d88(0);
+    }
+    if ((uRam802017e8 & uRam8020513c) != 0) {
+      FUN_80040d88(1);
+    }
+    if ((uRam8020157c & uRam8020513c) != 0) {
+      FUN_80040d88(2);
+    }
+    if ((uRam802014f4 & uRam8020513c) != 0) {
+      FUN_80040d88(3);
+    }
+    if ((int)uRam8020513c < 0) {
+      FUN_80040d88(4);
+    }
   }
-  FUN_800487ec(4);
-  **(undefined4 **)(extraout_v1 + 0x1804) = 0x8004a536;
-                    /* WARNING: Could not recover jumptable at 0x8004acd6. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  if (uRam80205140 != 0) {
+    if ((uRam80205140 & 1) != 0) {
+      FUN_80048714(1);
+    }
+    if ((uRam80205140 & 2) != 0) {
+      FUN_800488b8(1);
+    }
+    if ((uRam80205140 & 4) != 0) {
+      FUN_80048948(1);
+    }
+    if ((uRam80205140 & 8) != 0) {
+      FUN_8004885c(1);
+    }
+    if ((uRam80205140 & 0x10) != 0) {
+      FUN_80048714(2);
+    }
+    if ((uRam80205140 & 0x20) != 0) {
+      FUN_800488b8(2);
+    }
+    if ((uRam80205140 & 0x40) != 0) {
+      FUN_80048948(2);
+    }
+    if ((uRam80205140 & 0x80) != 0) {
+      FUN_8004885c(2);
+    }
+    if ((uRam80205140 & 0x100) != 0) {
+      FUN_80048714(3);
+    }
+    if ((uRam80205140 & 0x200) != 0) {
+      FUN_800488b8(3);
+    }
+    if ((uRam80205140 & 0x400) != 0) {
+      FUN_80048948(3);
+    }
+    if ((uRam80205140 & 0x800) != 0) {
+      FUN_8004885c(3);
+    }
+    if ((uRam80205140 & 0x1000) != 0) {
+      FUN_80048714(4);
+    }
+    if ((uRam80205140 & 0x2000) != 0) {
+      FUN_800488b8(4);
+    }
+    if ((uRam80205140 & 0x4000) != 0) {
+      FUN_80048948(4);
+    }
+    if ((uRam80205140 & 0x8000) != 0) {
+      FUN_8004885c(4);
+    }
+    if ((uRam80201410 & uRam80205140) != 0) {
+      FUN_800487ec(1);
+    }
+    if ((uRam80201414 & uRam80205140) != 0) {
+      FUN_800487ec(2);
+    }
+    if ((uRam80201418 & uRam80205140) != 0) {
+      FUN_800487ec(3);
+    }
+    if ((uRam8020141c & uRam80205140) != 0) {
+      FUN_800487ec(4);
+    }
+  }
+  *puRam80201804 = 0x8004a536;
   return;
 }

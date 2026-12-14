@@ -1,35 +1,29 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读写 0x802043f0 的字节，向 0x8020708d 写入字节，比较 a0 与 20，经 0x8020069c 回调。
 // 名称：FUN_800565cc
 // 地址：0x800565cc
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x80056642) overlaps instruction at (ram,0x80056640)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_800565cc(void)
 
 {
-  code *pcVar1;
-  byte extraout_v1;
-  code *UNRECOVERED_JUMPTABLE;
-
-  if ((DAT_802070b5 & 3) == 0) {
-    if (DAT_802070b6 < DAT_802070b5 >> 2) goto LAB_8005666a;
-    DAT_802070b6 = DAT_802070b5 & 3;
+  if ((bRam802070b5 & 3) == 0) {
+    if (bRam802070b6 < bRam802070b5 >> 2) {
+      return;
+    }
+    bRam802070b6 = bRam802070b5 & 3;
   }
-  if (((DAT_80205207 & 1) != 0) && (DAT_8020708f == '\0')) {
-    DAT_802043f0 = DAT_8020708f;
-    pcVar1 = (code *)(*DAT_8020069c)();
-    pcVar1 = (code *)(*pcVar1)(7);
-    (*pcVar1)(8);
-    (*DAT_802006f0)(DAT_80205208);
-    DAT_8020708f = '\x01';
-    DAT_8020708d = extraout_v1 | 1;
+  if (((bRam80205207 & 1) != 0) && (bRam8020708f == 0)) {
+    bRam802043f0 = bRam802043f0 + 1;
+    if (0x13 < bRam802043f0) {
+      bRam802043f0 = bRam8020708f;
+      (*pcRam8020069c)();
+      (*pcRam8020068c)(7);
+      (*pcRam8020068c)(8);
+    }
+    (*pcRam802006f0)(uRam80205208);
+    bRam8020708f = 1;
+    bRam8020708d = bRam8020708d | 1;
   }
-LAB_8005666a:
-                    /* WARNING: Could not recover jumptable at 0x80056670. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

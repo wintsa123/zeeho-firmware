@@ -1,42 +1,33 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x8003e3f8 的字，比较 v0 与 1，调用 0x80104acc。
 // 名称：FUN_80104b70
 // 地址：0x80104b70
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80104bec) overlaps instruction at (ram,0x80104bea)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-void FUN_80104b70(undefined2 param_1,undefined1 param_2,uint param_3,uint param_4)
+// 执行地址 0x80034b70。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_80104b70(undefined2 param_1,undefined1 param_2,undefined1 param_3,undefined1 param_4)
 
 {
-  int iVar1;
-  undefined *puVar2;
-  uint uVar3;
-  code *UNRECOVERED_JUMPTABLE;
-  undefined8 uVar4;
+  undefined1 uVar1;
+  int iVar2;
+  undefined4 uVar3;
 
-  param_3 = param_3 & 0xff;
-  param_4 = param_4 & 0xff;
-  if (*_DAT_8003e3f8 >> 4 == 0) {
-    iVar1 = FUN_80034acc(param_2,param_4);
-    uVar4 = (**(code **)(iVar1 + 0x727c))(param_1,1,param_3,0);
-    puVar2 = (undefined *)
-             (**(code **)((int)((ulonglong)uVar4 >> 0x20) + 0x742c))(param_2,(int)uVar4,param_4);
+  if (*pbRam8003e3f8 >> 4 == 0) {
+    FUN_80104acc(param_2,param_4);
+    uVar3 = (*pcRam8020727c)(param_1,1,param_3,0);
+    (*pcRam8020742c)(param_2,uVar3,param_4);
   }
   else {
-    uVar3 = (uint)*_DAT_8003e34c;
-    iVar1 = (*DAT_80207278)(0,0xff,0x26);
-    (**(code **)(iVar1 + 0x72c0))();
-    uVar4 = (*DAT_8020727c)(param_1,1,param_3,0,param_4,param_3,uVar3);
-    iVar1 = (**(code **)((int)((ulonglong)uVar4 >> 0x20) + 0x742c))(param_2,(int)uVar4,param_4);
-    (**(code **)(iVar1 + 0x7278))(0,param_4,0x27);
-    puVar2 = &DAT_80200000;
+    uVar1 = *puRam8003e34c;
+    (*pcRam80207278)(0,0xff,0x26);
+    iVar2 = (*pcRam802072c0)();
+    if (iVar2 == 1) {
+      uVar3 = (*pcRam8020727c)(param_1,1,param_3,0);
+      (*pcRam8020742c)(param_2,uVar3,param_4);
+    }
+    (*pcRam80207278)(0,uVar1,0x27);
+    FUN_80104acc(param_2,param_4);
   }
-  (**(code **)(puVar2 + 0x729c))();
-                    /* WARNING: Could not recover jumptable at 0x80104c42. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  (*pcRam8020729c)();
   return;
 }

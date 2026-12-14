@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。写入 s0+0xc 指向的字节，比较 v1 与 1，调用 0x80051d30。
 // 名称：FUN_80051d80
 // 地址：0x80051d80
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 /* WARNING: Removing unreachable block (ram,0x80051e78) */
 /* WARNING: Removing unreachable block (ram,0x80051e8c) */
@@ -10,61 +10,61 @@
 /* WARNING: Removing unreachable block (ram,0x80051e60) */
 /* WARNING: Removing unreachable block (ram,0x80051e98) */
 
-void FUN_80051d80(uint param_1,char param_2,uint param_3,char param_4)
+uint FUN_80051d80(uint param_1,char param_2,uint param_3,char param_4)
 
 {
   int iVar1;
-  undefined *puVar2;
-  byte bVar3;
+  int iVar2;
+  uint uVar3;
   char cVar4;
-  uint uVar5;
-  int iVar6;
-  code *UNRECOVERED_JUMPTABLE;
 
   iVar1 = (param_3 & 0xff) * 0x30;
   param_1 = param_1 & 0x7f;
   if (param_2 == '\x01') {
-    if (0xb < param_1) {
-      if (param_4 == '\0') {
-        uVar5 = param_1 - 0xc & 0xff;
-        puVar2 = &DAT_80203dac;
-      }
-      else {
-        if (param_1 < 0x2c) goto LAB_80051ea4;
-        uVar5 = param_1 - 0x2c & 0xff;
-        puVar2 = &DAT_80203da0;
-      }
-LAB_80051e1e:
-      cVar4 = puVar2[uVar5];
-      if ((cVar4 == ',') && (cVar4 = ',', param_4 == '\0')) {
-        cVar4 = '\f';
-      }
-      iVar6 = -0x100;
-      FUN_80051d30(cVar4);
-      if (iVar6 == 0) {
-        (&DAT_80207624)[iVar1] = (&DAT_80207624)[iVar1] & 0xe7;
-      }
-      goto LAB_80051ea4;
+    if (param_1 < 0xc) {
+      iVar2 = -0x7fdfc374;
+LAB_80051dea:
+      uVar3 = FUN_80051d30(*(undefined1 *)(iVar2 + param_1));
+      *(byte *)(iVar1 + -0x7fdf89dc) = *(byte *)(iVar1 + -0x7fdf89dc) & 0xe7;
+      return uVar3;
     }
-  }
-  else if (0xb < param_1) {
     if (param_4 == '\0') {
-      uVar5 = param_1 - 0xc & 0xff;
-      puVar2 = &DAT_80203dc0;
+      uVar3 = param_1 - 0xc & 0xff;
+      iVar2 = -0x7fdfc254;
     }
     else {
-      if (param_1 < 0x2c) goto LAB_80051ea4;
-      uVar5 = param_1 - 0x2c & 0xff;
-      puVar2 = &DAT_80203db4;
+      if (param_1 < 0x2c) {
+        return 0xff;
+      }
+      uVar3 = param_1 - 0x2c & 0xff;
+      iVar2 = -0x7fdfc260;
     }
-    goto LAB_80051e1e;
   }
-  bVar3 = (&DAT_80207624)[iVar1];
-  FUN_80051d30();
-  (&DAT_80207624)[iVar1] = bVar3 & 0xe7;
-LAB_80051ea4:
-                    /* WARNING: Could not recover jumptable at 0x80051eaa. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
-  return;
+  else {
+    if (param_1 < 0xc) {
+      iVar2 = -0x7fdfc368;
+      goto LAB_80051dea;
+    }
+    if (param_4 == '\0') {
+      uVar3 = param_1 - 0xc & 0xff;
+      iVar2 = -0x7fdfc240;
+    }
+    else {
+      if (param_1 < 0x2c) {
+        return 0xff;
+      }
+      uVar3 = param_1 - 0x2c & 0xff;
+      iVar2 = -0x7fdfc24c;
+    }
+  }
+  cVar4 = *(char *)(iVar2 + uVar3);
+  if ((cVar4 == ',') && (cVar4 = ',', param_4 == '\0')) {
+    cVar4 = '\f';
+  }
+  uVar3 = FUN_80051d30(cVar4);
+  if (uVar3 == 0xff) {
+    *(byte *)(iVar1 + -0x7fdf89dc) = *(byte *)(iVar1 + -0x7fdf89dc) & 0xe7;
+    return 0xff;
+  }
+  return uVar3 & 0xff;
 }

@@ -1,31 +1,31 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：对已启用的两组状态分别置 0x40，直接写入或调用读改写例程，再将阶段改为 2。
 // 名称：FUN_8010ccb0
 // 地址：0x8010ccb0
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Control flow encountered bad instruction data */
-/* WARNING: Instruction at (ram,0x8010cd04) overlaps instruction at (ram,0x8010cd00)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x8003ccb0。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_8010ccb0(void)
 
 {
   undefined1 uVar1;
-  undefined *puVar2;
-  undefined8 uVar3;
+  byte bVar2;
 
-  if ((DAT_802044d2 & 2) != 0) {
-    *_DAT_8003e728 = *_DAT_8003e728 | 0x40;
+  if ((bRam802044d2 & 2) != 0) {
+    *pbRam8003e728 = *pbRam8003e728 | 0x40;
   }
-  puVar2 = &DAT_80207ce8;
-  if ((DAT_8020837c & 2) == 0) {
-    puVar2 = &DAT_80200000;
+  uVar1 = uRam8020837e;
+  if ((bRam8020837c & 2) != 0) {
+    bVar2 = FUN_8010c030(uRam8020837e);
+    FUN_8010bffc(uVar1,bVar2 | 0x40);
   }
-  uVar1 = puVar2[0x696];
-  uVar3 = func_0x8003c030(uVar1);
-  func_0x8003bffc(uVar1,((uint)((ulonglong)uVar3 >> 0x20) | (uint)uVar3) & 0xff);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  (*pcRam80207278)(0xff,0xff,0x23);
+  FUN_8010b508();
+  if ((bRam802044d2 & 2) != 0) {
+    uRam802044d5 = 2;
+  }
+  if ((bRam8020837c & 2) != 0) {
+    uRam80208396 = 2;
+  }
+  return;
 }

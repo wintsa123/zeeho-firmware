@@ -1,67 +1,47 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x802073ec 的字，比较 a1 与 1，经 0x802073e0 回调。
 // 名称：FUN_8010d72c
 // 地址：0x8010d72c
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8010d7f0) overlaps instruction at (ram,0x8010d7ee)
-    */
-
-void FUN_8010d72c(char param_1,uint param_2,uint param_3,uint param_4)
+// 执行地址 0x8003d72c。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_8010d72c(char param_1,char param_2,uint param_3,uint param_4)
 
 {
   code *pcVar1;
   uint uVar2;
   int iVar3;
-  uint uVar4;
+  int iVar4;
   uint uVar5;
-  uint unaff_s0;
-  uint unaff_s1;
   uint uVar6;
-  uint unaff_retaddr;
 
-  pcVar1 = DAT_802073ec;
-  param_2 = param_2 & 0xff;
+  pcVar1 = pcRam802073ec;
   param_3 = param_3 & 0xff;
-  uVar2 = param_4 & 0xff;
-  if (param_2 == 0) {
+  param_4 = param_4 & 0xff;
+  if (param_2 == '\0') {
     iVar3 = 10;
-    param_2 = 0xe;
+    iVar4 = 0xe;
   }
   else {
-    if (param_2 != 1) goto LAB_8010d7c8;
+    if (param_2 != '\x01') {
+      return;
+    }
     iVar3 = 8;
-    param_2 = 0xc;
+    iVar4 = 0xc;
   }
   if (param_1 == '\x01') {
-    param_3 = param_3 << param_2;
-    uVar4 = uVar2 << param_2 + 1 | param_3;
-    uVar2 = 1 << param_2 + 1 | 1 << param_2;
+    uVar6 = param_4 << iVar4 + 1 | param_3 << iVar4;
+    uVar5 = 1 << iVar4 + 1 | 1 << iVar4;
+  }
+  else if (param_1 == '\x02') {
+    uVar6 = param_4 << iVar3 + 1 | param_3 << iVar3;
+    uVar5 = 1 << iVar3 + 1 | 1 << iVar3;
   }
   else {
-    if (param_1 != '\x02') {
-      unaff_retaddr = param_2 + 1;
-      uVar5 = param_3 << param_2;
-      uVar6 = param_3 << iVar3;
-      param_3 = iVar3 + 1;
-      uVar4 = 1 << param_2;
-      param_2 = 1 << unaff_retaddr;
-      unaff_s1 = (uVar6 | uVar5 | uVar2 << unaff_retaddr | uVar2 << param_3) & 0xffff;
-      unaff_s0 = (1 << iVar3 | uVar4 | param_2 | 1 << param_3) & 0xffff;
-      goto LAB_8010d7c8;
-    }
-    param_3 = param_3 << iVar3;
-    param_2 = 1 << iVar3 + 1;
-    uVar4 = uVar2 << iVar3 + 1 | param_3;
-    uVar2 = param_2 | 1 << iVar3;
+    uVar6 = param_3 << iVar3 | param_3 << iVar4 | param_4 << iVar4 + 1 | param_4 << iVar3 + 1;
+    uVar5 = 1 << iVar3 | 1 << iVar4 | 1 << iVar4 + 1 | 1 << iVar3 + 1;
   }
-  unaff_s1 = uVar4 & 0xffff;
-  unaff_s0 = uVar2 & 0xffff;
-  unaff_retaddr = param_4;
-LAB_8010d7c8:
-  uVar2 = ~unaff_s0 & (uint)DAT_802073e0;
-  (*DAT_802073e0)(0x38,param_2,param_3,unaff_retaddr);
-  (*pcVar1)(0x38,(uVar2 | unaff_s1) & 0xffff);
-                    /* WARNING: Treating indirect jump as return */
+  uVar2 = (*pcRam802073e0)(0x38);
+  (*pcVar1)(0x38,~(uVar5 & 0xffff) & uVar2 & 0xffff | uVar6 & 0xffff);
   return;
 }

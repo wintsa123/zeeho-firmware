@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x21774，检查两项计数和 +0x34 缓冲，按模式回退 6 或 8 字节处理已有数据，随后清理指针与位图。
 // 名称：FUN_003f8312
 // 地址：0x3f8312
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x21774 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int FUN_003f8312(int param_1,int param_2,uint param_3,uint param_4,int param_5)
@@ -25,8 +26,8 @@ int FUN_003f8312(int param_1,int param_2,uint param_3,uint param_4,int param_5)
     else {
       uVar2 = sVar1 - 8;
     }
-    if (((param_5 != 1) && (_DAT_7a18001d != (code *)0x0)) &&
-       (iVar3 = (*_DAT_7a18001d)(uVar2 + param_4 & 0xffff), iVar3 != 1)) {
+    if (((param_5 != 1) && (*(code **)(_DAT_0002197c + 0x1c) != (code *)0x0)) &&
+       (iVar3 = (**(code **)(_DAT_0002197c + 0x1c))(uVar2 + param_4 & 0xffff), iVar3 != 1)) {
       return iVar3;
     }
   }

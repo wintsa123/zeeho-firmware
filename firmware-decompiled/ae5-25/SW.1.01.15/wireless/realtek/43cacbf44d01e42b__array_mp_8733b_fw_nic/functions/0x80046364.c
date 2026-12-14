@@ -1,16 +1,17 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。按 a0 是否为零选择路径，调用 0x800461a0。
 // 名称：FUN_80046364
 // 地址：0x80046364
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80046370) overlaps instruction at (ram,0x8004636c)
-    */
-
-void FUN_80046364(void)
+undefined4 FUN_80046364(int param_1)
 
 {
-  FUN_800461a0();
-                    /* WARNING: Treating indirect jump as return */
-  return;
+  undefined4 uVar1;
+
+  uVar1 = 0;
+  if (param_1 != 0) {
+    uVar1 = FUN_800461a0();
+  }
+  return uVar1;
 }

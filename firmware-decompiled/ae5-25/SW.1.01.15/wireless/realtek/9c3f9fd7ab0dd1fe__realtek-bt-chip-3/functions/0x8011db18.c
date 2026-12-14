@@ -1,10 +1,10 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x80121247 的字节，写入 v1+0x0 指向的字，比较 v0 与 2，通过 0x8011dbd4 的字面量 0x8003639d 转交处理。
 // 名称：FUN_8011db18
 // 地址：0x8011db18
 // 组件：realtek-bt-chip-3
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，MIPS16 带延迟槽
 
-void FUN_8011db18(int param_1,int param_2,int param_3)
+bool FUN_8011db18(int param_1,int param_2,int param_3)
 
 {
   byte bVar1;
@@ -13,10 +13,10 @@ void FUN_8011db18(int param_1,int param_2,int param_3)
   int *piVar4;
   uint uVar5;
   int iVar6;
-  code *UNRECOVERED_JUMPTABLE;
+  bool bVar7;
 
   piVar4 = *(int **)(param_1 + 0x40c);
-  if (*DAT_8011dbd0 == '\0') {
+  if (*pcRam8011dbd0 == '\0') {
     bVar1 = *(byte *)(param_1 + 1) >> 4;
     if ((bVar1 & 3) != 0) {
       if ((bVar1 & 3) != 2) goto LAB_8011db50;
@@ -35,22 +35,24 @@ LAB_8011db50:
   iVar6 = *piVar4;
   if (iVar6 == -1) {
     *(undefined1 *)(param_2 + 0x247) = 1;
+    bVar7 = true;
   }
-  else if (((*(char *)(param_2 + 0x247) != '\x01') && (*(char *)(param_2 + 0x247) != '\x02')) &&
-          (param_3 != 0)) {
-    (*DAT_8011dbd4)();
-    uVar3 = (*DAT_8011dbd8)();
-    uVar5 = CONCAT22(*DAT_8011dbdc,*DAT_8011dbe0) & DAT_8011dbe4;
-    if ((int)uVar5 < iVar6) {
-      uVar5 = uVar5 | DAT_8011dbe8;
+  else {
+    bVar7 = true;
+    if (((*(char *)(param_2 + 0x247) != '\x01') &&
+        (bVar7 = false, *(char *)(param_2 + 0x247) != '\x02')) && (param_3 != 0)) {
+      (*pcRam8011dbd4)();
+      uVar3 = (*pcRam8011dbd8)();
+      uVar5 = CONCAT22(*puRam8011dbdc,*puRam8011dbe0) & uRam8011dbe4;
+      if ((int)uVar5 < iVar6) {
+        uVar5 = uVar5 | uRam8011dbe8;
+      }
+      bVar7 = param_3 < (int)(uVar5 - iVar6);
+      if (bVar7) {
+        *(undefined1 *)(param_2 + 0x247) = 1;
+      }
+      (*pcRam8011dbec)(uVar3);
     }
-    if (param_3 < (int)(uVar5 - iVar6)) {
-      *(undefined1 *)(param_2 + 0x247) = 1;
-    }
-    (*DAT_8011dbec)(uVar3);
   }
-                    /* WARNING: Could not recover jumptable at 0x8011db66. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
-  return;
+  return bVar7;
 }

@@ -1,31 +1,34 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x49c46，对非空对象检查 0x403ff008 的位 9，按条件增加 +0x1fc 计数，更新 +0x21c 并写回寄存器状态。
 // 名称：FUN_004207e4
 // 地址：0x4207e4
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x49c46 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_004207e4(int *param_1)
 
 {
   int iVar1;
-  uint uVar2;
+  int iVar2;
+  uint uVar3;
 
-  iVar1 = *param_1;
-  if (iVar1 != 0) {
-    if (_DAT_3d784047 << 0x16 < 0) {
-      *(short *)(iVar1 + 0x1fc) = *(short *)(iVar1 + 0x1fc) + 1;
+  iVar1 = _DAT_0004a02c;
+  iVar2 = *param_1;
+  if (iVar2 != 0) {
+    if (*(int *)(_DAT_0004a02c + 8) << 0x16 < 0) {
+      *(short *)(iVar2 + 0x1fc) = *(short *)(iVar2 + 0x1fc) + 1;
       *(char *)(*param_1 + 0x20c) = *(char *)(*param_1 + 0x20c) + '\x01';
-      iVar1 = *param_1;
-      if (iVar1 != 0) {
-        uVar2 = *(uint *)(iVar1 + 0x21c) & 0xfffffff0;
-        *(uint *)(iVar1 + 0x21c) = uVar2;
-        *(uint *)(*param_1 + 0x21c) = uVar2 | 5;
+      iVar2 = *param_1;
+      if (iVar2 != 0) {
+        uVar3 = *(uint *)(iVar2 + 0x21c) & 0xfffffff0;
+        *(uint *)(iVar2 + 0x21c) = uVar3;
+        *(uint *)(*param_1 + 0x21c) = uVar3 | 5;
       }
-      _DAT_3d784047 = 0x200;
+      *(undefined4 *)(iVar1 + 8) = 0x200;
     }
-    thunk_EXT_FUN_b4031002();
+    func_0x0005634c();
   }
   return;
 }

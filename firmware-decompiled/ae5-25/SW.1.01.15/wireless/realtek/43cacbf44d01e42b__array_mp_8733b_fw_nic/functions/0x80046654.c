@@ -1,42 +1,37 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_802046a4 的操作。
+// 功能：功能未能确认。读取 0x802046a4 的字节，写入 v1+0x4d 指向的字节，比较 v0 与 36，调用 0x80046634。
 // 名称：FUN_80046654
 // 地址：0x80046654
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80046654(byte param_1)
 
 {
-  if (DAT_802046a4 == param_1) {
+  byte bVar1;
+
+  bVar1 = bRam802046a4;
+  if (bRam802046a4 == param_1) {
     return;
   }
+  bRam802046a4 = param_1;
   if (param_1 < 0xf) {
-    if (DAT_802046a5 == '\0') {
-      DAT_802046a4 = param_1;
-      return;
+    if (cRam802046a5 != '\0') {
+      cRam802046a5 = '\0';
+      goto LAB_800466a4;
     }
-    DAT_802046a5 = 0;
   }
-  else {
-    if (param_1 < 0x24) {
-      _DAT_802046ac = _DAT_802046ac | 1;
-      if (DAT_802046a4 == 0) {
-        DAT_802046a4 = param_1;
-        FUN_80046634(4,2,0,0);
-        return;
-      }
-      DAT_802046a4 = param_1;
-      return;
-    }
-    if (DAT_802046a5 == '\x01') {
-      DAT_802046a4 = param_1;
-      return;
-    }
-    DAT_802046a5 = 1;
+  else if (param_1 < 0x24) {
+    uRam802046ac = uRam802046ac | 1;
+    FUN_80046634(4,2,0,0);
   }
-  DAT_802046a4 = param_1;
-                    /* WARNING: Treating indirect jump as return */
+  else if (cRam802046a5 != '\x01') {
+    cRam802046a5 = '\x01';
+    goto LAB_800466a4;
+  }
+  if (bVar1 != 0) {
+    return;
+  }
+LAB_800466a4:
+  FUN_80046524();
   return;
 }

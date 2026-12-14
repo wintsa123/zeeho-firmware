@@ -1,8 +1,11 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x3351a，以第五参数从 0x56f24 取一对系数，对两路输入逐对加权并按八位右移传递余量。
 // 名称：FUN_0040a0b8
 // 地址：0x40a0b8
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x3351a 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 uint FUN_0040a0b8(byte *param_1,byte *param_2,int param_3,int param_4,int param_5)
 
@@ -16,8 +19,8 @@ uint FUN_0040a0b8(byte *param_1,byte *param_2,int param_3,int param_4,int param_
   int iVar7;
   int iVar8;
 
-  iVar8 = *(int *)(&DAT_7fa40005 + param_5 * 8);
-  iVar7 = *(int *)(param_5 * 8 + 0x7fa40009);
+  iVar8 = *(int *)(_DAT_00033728 + param_5 * 8);
+  iVar7 = *(int *)(param_5 * 8 + _DAT_00033728 + 4);
   uVar6 = 0;
   if (1 < param_4 + 1U) {
     puVar4 = (undefined1 *)(param_3 + 1);

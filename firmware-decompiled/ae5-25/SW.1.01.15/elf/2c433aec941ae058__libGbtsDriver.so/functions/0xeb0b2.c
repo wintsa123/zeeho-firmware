@@ -1,14 +1,16 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x25a32，在 0x1b57c 记录 +0x54 的字段设置 0x200000 位，随后调用转发入口。
 // 名称：FUN_000eb0b2
 // 地址：0xeb0b2
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x25a32 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000eb0b2(void)
 
 {
-                    /* WARNING: Read-only address (ram,0x0001b5d0) is written */
-  uRam0001b5d0 = 0xf52d6011;
-  thunk_EXT_FUN_1000db32();
+  *(uint *)(_DAT_00025b60 + 0x54) = *(uint *)(_DAT_00025b60 + 0x54) | 0x200000;
+  func_0x00055500();
   return;
 }

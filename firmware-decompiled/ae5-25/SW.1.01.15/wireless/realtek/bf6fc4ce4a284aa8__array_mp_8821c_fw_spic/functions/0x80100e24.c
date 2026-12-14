@@ -1,68 +1,63 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x8020759c 的字，写入 v1+0x0 指向的字节，比较 s0 与 8，调用 0x80102af8。
 // 名称：FUN_80100e24
 // 地址：0x80100e24
 // 组件：array_mp_8821c_fw_spic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
+// 执行地址 0x80030e24。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80100e24(uint param_1,int param_2)
 
 {
   undefined1 uVar1;
-  int *piVar2;
-  int iVar3;
-  int extraout_v1;
-  int extraout_v1_00;
+  int iVar2;
+  int *piVar3;
   undefined1 *puVar4;
-  int extraout_v1_01;
-  code *UNRECOVERED_JUMPTABLE;
-  int local_118 [64];
-  int local_18 [3];
+  int aiStack_118 [64];
+  int aiStack_18 [3];
 
+  FUN_80102af8(aiStack_118,0,0x100);
   while (param_1 != 0) {
-    local_18[0] = 0;
+    aiStack_18[0] = 0;
     if (param_1 < 8) {
       do {
-        FUN_80032af8(local_118,0,0x100);
-        (*DAT_802075a4)(extraout_v1 + param_2,0x100,local_118);
-        piVar2 = local_118;
-        puVar4 = (undefined1 *)(local_18[0] + *(int *)(extraout_v1_00 + 0x72dc));
+        FUN_80102af8(aiStack_118,0,0x100);
+        (*pcRam802075a4)(aiStack_18[0] + param_2,0x100,aiStack_118);
+        piVar3 = aiStack_118;
+        puVar4 = (undefined1 *)(aiStack_18[0] + iRam800372dc);
         do {
-          iVar3 = *piVar2;
-          piVar2 = (int *)((int)piVar2 + 1);
-          *puVar4 = (char)iVar3;
+          iVar2 = *piVar3;
+          piVar3 = (int *)((int)piVar3 + 1);
+          *puVar4 = (char)iVar2;
           puVar4 = puVar4 + 1;
-        } while (piVar2 != local_18);
-        local_18[0] = local_18[0] + 0x100;
-      } while (local_18[0] != 0x1000);
-      iVar3 = (*DAT_8020759c)(param_2);
-      param_1 = param_1 << 9;
-      iVar3 = (**(code **)(iVar3 + 0x7588))();
-      (**(code **)(iVar3 + 0x7584))(2);
-      local_18[0] = extraout_v1_01;
+        } while (piVar3 != aiStack_18);
+        aiStack_18[0] = aiStack_18[0] + 0x100;
+      } while (aiStack_18[0] != 0x1000);
+      (*pcRam8020759c)(param_2);
+      param_1 = param_1 * 0x200;
+      (*pcRam80207588)();
+      (*pcRam80207584)(2);
+      aiStack_18[0] = param_1 + param_2;
       do {
-        iVar3 = FUN_80032af8(local_118,0,0x100);
-        piVar2 = local_118;
-        puVar4 = (undefined1 *)(param_1 + *(int *)(iVar3 + 0x72dc));
+        FUN_80102af8(aiStack_118,0,0x100);
+        piVar3 = aiStack_118;
+        puVar4 = (undefined1 *)(param_1 + iRam800372dc);
         do {
           uVar1 = *puVar4;
           puVar4 = puVar4 + 1;
-          *(undefined1 *)piVar2 = uVar1;
-          piVar2 = (int *)((int)piVar2 + 1);
-        } while (piVar2 != local_18);
-        (*DAT_802075a0)(local_18[0],0x100,local_118);
+          *(undefined1 *)piVar3 = uVar1;
+          piVar3 = (int *)((int)piVar3 + 1);
+        } while (piVar3 != aiStack_18);
+        (*pcRam802075a0)(aiStack_18[0],0x100,aiStack_118);
         param_1 = param_1 + 0x100;
-        local_18[0] = local_18[0] + 0x100;
+        aiStack_18[0] = aiStack_18[0] + 0x100;
       } while (param_1 < 0x1000);
       param_1 = 0;
     }
     else {
       param_1 = param_1 - 8;
-      (*DAT_8020759c)(param_2);
+      (*pcRam8020759c)(param_2);
       param_2 = param_2 + 0x1000;
     }
   }
-                    /* WARNING: Could not recover jumptable at 0x80100f24. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

@@ -1,47 +1,39 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x8003e314 的字，比较 a1 与 1，经 0x802074d0 回调。
 // 名称：FUN_80039a4c
 // 地址：0x80039a4c
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x80109a4c。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80039a4c(undefined4 param_1,int param_2)
 
 {
-  code *pcVar1;
-  int iVar2;
-  undefined4 uVar3;
-  undefined4 uVar4;
-  code *UNRECOVERED_JUMPTABLE;
+  undefined4 uVar1;
+  undefined4 uVar2;
 
-  uVar4 = _DAT_8003e314;
+  uVar2 = uRam8003e314;
   if (param_2 == 1) {
-    pcVar1 = (code *)(*DAT_802074d0)(0x948,_DAT_8003e314,2);
-    iVar2 = (*pcVar1)(0x94c,uVar4,2);
-    uVar4 = *(undefined4 *)(iVar2 + -0x1ba8);
-    uVar3 = 0;
+    (*pcRam802074d0)(0x948,uRam8003e314,2);
+    (*pcRam802074d0)(0x94c,uVar2,2);
+    uVar2 = 0;
   }
   else {
     if (param_2 == 2) {
-      pcVar1 = (code *)(*DAT_802074d0)(0x948,_DAT_8003e314,2);
-      iVar2 = (*pcVar1)(0x94c,uVar4,1);
-      uVar4 = *(undefined4 *)(iVar2 + -0x1ba8);
-      pcVar1 = (code *)(*DAT_802074d0)(0xc20,uVar4,0);
-      uVar3 = 1;
-      goto LAB_80039b30;
+      (*pcRam802074d0)(0x948,uRam8003e314,2);
+      (*pcRam802074d0)(0x94c,uVar2,1);
+      uVar1 = uRam8003e458;
+      (*pcRam802074d0)(0xc20,uRam8003e458,0);
+      uVar2 = 1;
+      goto LAB_80109b30;
     }
-    pcVar1 = (code *)(*DAT_802074d0)(0x948,_DAT_8003e314,2);
-    iVar2 = (*pcVar1)(0x94c,uVar4,2);
-    uVar4 = *(undefined4 *)(iVar2 + -0x1ba8);
-    uVar3 = 1;
+    (*pcRam802074d0)(0x948,uRam8003e314,2);
+    (*pcRam802074d0)(0x94c,uVar2,2);
+    uVar2 = 1;
   }
-  pcVar1 = (code *)(*DAT_802074d0)(0xc20,uVar4,uVar3);
-  uVar3 = 0;
-LAB_80039b30:
-  (*pcVar1)(0x8f0,uVar4,uVar3);
-                    /* WARNING: Could not recover jumptable at 0x80039b3a. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  uVar1 = uRam8003e458;
+  (*pcRam802074d0)(0xc20,uRam8003e458,uVar2);
+  uVar2 = 0;
+LAB_80109b30:
+  (*pcRam802074d0)(0x8f0,uVar1,uVar2);
   return;
 }

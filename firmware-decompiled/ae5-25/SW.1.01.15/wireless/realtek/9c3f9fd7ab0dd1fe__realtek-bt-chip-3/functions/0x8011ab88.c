@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见对 SUB41 的调用。
+// 功能：功能未能确认。向 0x8012de41 写入字节，向 0x8012de1c 写入半字，按 v0 是否为零选择路径，通过 0x8011ac88 的字面量 0x800882d1 转交处理。
 // 名称：FUN_8011ab88
 // 地址：0x8011ab88
 // 组件：realtek-bt-chip-3
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，MIPS16 带延迟槽
 
 void FUN_8011ab88(void)
 
@@ -14,28 +14,28 @@ void FUN_8011ab88(void)
   uint uVar5;
   int iVar6;
   int iVar7;
-  undefined4 local_28;
-  undefined4 local_24;
-  undefined4 local_20;
-  undefined4 *local_1c;
-  undefined4 local_18;
-  undefined4 local_14;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 *puStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
 
-  local_1c = &local_18;
-  local_28 = 0;
-  local_24 = 0;
-  local_20 = 0;
-  local_18 = 0;
-  local_14 = 0;
-  uVar5 = (*DAT_8011ac88)();
-  puVar3 = local_1c;
-  local_24 = local_24 & 0xffffff00;
-  *(undefined1 *)(local_1c + 1) = 0;
-  iVar6 = DAT_8011ac8c;
+  puStack_1c = &uStack_18;
+  uStack_28 = 0;
+  uStack_24 = 0;
+  uStack_20 = 0;
+  uStack_18 = 0;
+  uStack_14 = 0;
+  uVar5 = (*pcRam8011ac88)();
+  puVar3 = puStack_1c;
+  uStack_24 = uStack_24 & 0xffffff00;
+  *(undefined1 *)(puStack_1c + 1) = 0;
+  iVar6 = iRam8011ac8c;
   if ((uVar5 & 1) != 0) {
-    if (*(int *)(DAT_8011ac8c + 4) != 0) {
-      local_24 = CONCAT31(local_24._1_3_,1);
-      *(undefined2 *)(DAT_8011ac8c + 6) = *(undefined2 *)(DAT_8011ac8c + 4);
+    if (*(int *)(iRam8011ac8c + 4) != 0) {
+      uStack_24 = CONCAT31(uStack_24._1_3_,1);
+      *(undefined2 *)(iRam8011ac8c + 6) = *(undefined2 *)(iRam8011ac8c + 4);
     }
     iVar7 = *(int *)(iVar6 + 0x48);
     *(undefined2 *)(iVar6 + 4) = 0;
@@ -43,40 +43,39 @@ void FUN_8011ab88(void)
     if (*(char *)(iVar7 + 0x1f) != cVar1) {
       *(undefined1 *)(puVar3 + 1) = 1;
       *(char *)(iVar7 + 0x1f) = cVar1;
-      (*DAT_8011ac94)(4,0xfe,0x6c3,0x4c32,1,PTR_DAT_8011ac90,cVar1);
+      (*pcRam8011ac94)(4,0xfe,0x6c3,0x4c32,1,uRam8011ac90,cVar1);
     }
     *(undefined1 *)(iVar7 + 0x1e) = 0;
   }
-  uVar4 = (*DAT_8011ac98)(uVar5);
-  uVar2 = local_24;
-  iVar6 = DAT_8011ac8c;
-  local_20 = CONCAT31(local_20._1_3_,uVar4);
+  uVar4 = (*pcRam8011ac98)(uVar5);
+  uVar2 = uStack_24;
+  iVar6 = iRam8011ac8c;
+  uStack_20 = CONCAT31(uStack_20._1_3_,uVar4);
   if ((uVar5 & 4) == 0) {
-    local_24._0_2_ = (ushort)(byte)local_24;
+    uStack_24._0_2_ = (ushort)(byte)uStack_24;
   }
   else {
-    local_24._0_2_ = CONCAT11(1,(byte)local_24);
-    *(undefined1 *)(DAT_8011ac8c + 0x41) = 0;
+    uStack_24._0_2_ = CONCAT11(1,(byte)uStack_24);
+    *(undefined1 *)(iRam8011ac8c + 0x41) = 0;
     *(undefined2 *)(iVar6 + 0x1a) = 0xffff;
   }
-  iVar6 = DAT_8011ac8c;
-  local_24._3_1_ = SUB41(uVar2,3);
+  iVar6 = iRam8011ac8c;
+  uStack_24._3_1_ = SUB41(uVar2,3);
   if ((uVar5 & 8) == 0) {
-    local_24._0_3_ = (uint3)(ushort)local_24;
+    uStack_24._0_3_ = (uint3)(ushort)uStack_24;
   }
   else {
-    local_24._0_3_ = CONCAT12(1,(ushort)local_24);
-    *(undefined1 *)(DAT_8011ac8c + 0x42) = 0;
+    uStack_24._0_3_ = CONCAT12(1,(ushort)uStack_24);
+    *(undefined1 *)(iRam8011ac8c + 0x42) = 0;
     *(undefined2 *)(iVar6 + 0x1c) = 0xffff;
   }
-  (*DAT_8011ac9c)(&local_28);
-  iVar6 = (*DAT_8011aca0)(&local_28);
-  (*DAT_8011aca4)(&local_28);
+  (*pcRam8011ac9c)(&uStack_28);
+  iVar6 = (*pcRam8011aca0)(&uStack_28);
+  (*pcRam8011aca4)(&uStack_28);
   if (iVar6 != 0) {
-    (*DAT_8011aca8)(0x27,iVar6);
+    (*pcRam8011aca8)(0x27,iVar6);
   }
-  (*DAT_8011acac)();
-  (*DAT_8011acb0)();
-                    /* WARNING: Treating indirect jump as return */
+  (*pcRam8011acac)();
+  (*pcRam8011acb0)();
   return;
 }

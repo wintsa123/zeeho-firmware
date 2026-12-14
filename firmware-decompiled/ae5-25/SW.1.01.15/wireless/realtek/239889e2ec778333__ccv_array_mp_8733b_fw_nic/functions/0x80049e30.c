@@ -1,41 +1,42 @@
-// 功能：功能未能确认；通过 pbVar3 + 0xf 处的函数指针间接调用。
+// 功能：功能未能确认。写入 s0+0x0 指向的字节，比较 s1 与 10，在 0x80049e78 经 v0 转交处理。
 // 名称：FUN_80049e30
 // 地址：0x80049e30
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80049e30(void)
 
 {
   int iVar1;
-  undefined4 uVar2;
-  byte *pbVar3;
-  int iVar4;
+  byte *pbVar2;
+  int iVar3;
 
-  pbVar3 = &DAT_802070fd;
-  iVar4 = 0;
+  pbVar2 = (byte *)0x802070fd;
+  iVar3 = 0;
   do {
-    iVar1 = iVar4 * 0x18;
+    iVar1 = iVar3 * 0x18;
     if (((*(byte *)(iVar1 + -0x7fdf8f04) & 1) != 0) &&
-       (*(uint *)(pbVar3 + 7) <= *(uint *)(pbVar3 + 0xb))) {
-      if ((char)pbVar3[1] == -1) {
-        uVar2 = (**(code **)(pbVar3 + 0xf))(*(undefined4 *)(pbVar3 + 0x13));
+       (*(uint *)(pbVar2 + 7) <= *(uint *)(pbVar2 + 0xb))) {
+      if ((char)pbVar2[1] == -1) {
+        (**(code **)(pbVar2 + 0xf))(*(undefined4 *)(pbVar2 + 0x13));
       }
       else {
-        *pbVar3 = *pbVar3 + 1;
-        if ((int)(char)pbVar3[1] < (int)(uint)*pbVar3) {
+        *pbVar2 = *pbVar2 + 1;
+        if ((int)(char)pbVar2[1] < (int)(uint)*pbVar2) {
           *(byte *)(iVar1 + -0x7fdf8f04) = *(byte *)(iVar1 + -0x7fdf8f04) & 0xfe;
           goto LAB_80049eaa;
         }
-        uVar2 = (**(code **)(pbVar3 + 0xf))(*(undefined4 *)(pbVar3 + 0x13));
+        (**(code **)(pbVar2 + 0xf))(*(undefined4 *)(pbVar2 + 0x13));
       }
-      *(undefined4 *)(pbVar3 + 0xb) = uVar2;
+      pbVar2[0xb] = 0;
+      pbVar2[0xc] = 0;
+      pbVar2[0xd] = 0;
+      pbVar2[0xe] = 0;
     }
 LAB_80049eaa:
-    iVar4 = iVar4 + 1;
-    pbVar3 = pbVar3 + 0x18;
-    if (iVar4 == 10) {
-                    /* WARNING: Treating indirect jump as return */
+    iVar3 = iVar3 + 1;
+    pbVar2 = pbVar2 + 0x18;
+    if (iVar3 == 10) {
       return;
     }
   } while( true );

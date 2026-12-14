@@ -1,8 +1,11 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x3dc5c，读取消息 +2 并右移一位区分类型，依据对象 +0x89 状态筛选，匹配时送入 +0x228 队列。
 // 名称：FUN_001032dc
 // 地址：0x1032dc
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x3dc5c 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_001032dc(int param_1,int param_2)
 
@@ -65,6 +68,6 @@ undefined4 FUN_001032dc(int param_1,int param_2)
       return 1;
     }
   }
-  FUN_000d0010(param_2,param_1 + 0x228);
+  (*(code *)*_DAT_0003dde0)(param_2,param_1 + 0x228);
   return 0;
 }

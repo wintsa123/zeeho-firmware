@@ -1,63 +1,62 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x1a240 CsrH4Event，按 H4 事件编号分派日志，区分初始化、反初始化、发送参数错误及未知事件。
 // 名称：FUN_0033b75e
 // 地址：0x33b75e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-void FUN_0033b75e(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x2a240。
+void FUN_0033b75e(uint param_1)
 
 {
   int iVar1;
 
   switch(param_1) {
   case 1:
-    iVar1 = FUN_00327b48();
+    iVar1 = driver_get_log_level();
     if (0 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_105e74a0,0xa727b792,0xb3d7b78e,_DAT_105e74a0,param_4);
+      fprintf(stderr,"[GOC-E] EVT_INITIATED%s","\n");
+      return;
     }
     break;
   case 2:
-    iVar1 = FUN_00327b48();
+    iVar1 = driver_get_log_level();
     if (0 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_105e74a0,0xa70bb7ae,0xb3d3b7aa);
+      fprintf(stderr,"[GOC-E] EVT_DEINITIATED%s","\n");
+      return;
     }
     break;
   case 3:
-    iVar1 = FUN_00327b48();
+    iVar1 = driver_get_log_level();
     if (0 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_105e74a0,0xa6efb7ca,0xb3d3b7c6);
+      fprintf(stderr,"[GOC-E] EVT_DUFF_TX_PARAMS%s","\n");
+      return;
     }
     break;
   default:
-    iVar1 = FUN_00327b48();
+    iVar1 = driver_get_log_level();
     if (0 < iVar1) {
-      FUN_00328010(*_DAT_105e74a0,0xb3d9b83c,param_1,0xb3d9b836);
+      fprintf(stderr,"[GOC-E] Unknown event:0x%x%s",param_1,"\n");
     }
     break;
   case 6:
-    iVar1 = FUN_00327b48();
+    iVar1 = driver_get_log_level();
     if (0 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_105e74a0,0xa6d3b7e6,0xb3d7b7e2);
+      fprintf(stderr,"[GOC-E] H4_EVT_OVERRUN%s","\n");
+      return;
     }
     break;
   case 7:
-    iVar1 = FUN_00327b48();
+    iVar1 = driver_get_log_level();
     if (0 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_105e74a0,0xa6b7b802,0xb3d7b7fe);
+      fprintf(stderr,"[GOC-E] EVT_TOO_MUCH_TX%s","\n");
+      return;
     }
     break;
   case 8:
-    iVar1 = FUN_00327b48();
+    iVar1 = driver_get_log_level();
     if (0 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_105e74a0,0xa69bb81e,0xb3d7b81a);
+      fprintf(stderr,"[GOC-E] EVT_DUFF_RX_PARAMS%s","\n");
+      return;
     }
   }
   return;

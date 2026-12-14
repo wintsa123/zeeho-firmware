@@ -1,23 +1,28 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：BW2231 内嵌 QCA 补丁 0x19d40，初始化两个半字参数，标志为 1 时把暂存字节移到另一记录并清空状态，最后以 2 调用通知槽。
 // 名称：FUN_000a24b4
 // 地址：0xa24b4
 // 组件：libbt-ipc.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Removing unreachable block (ram,0x000a24d2) */
+// BW2231 内嵌 QCA 补丁 0x19d40 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000a24b4(void)
 
 {
-                    /* WARNING: Read-only address (ram,0x000100a0) is written */
-  Elf32_Phdr_ARRAY_00010034[3].p_paddr = 0x16b58;
-                    /* WARNING: Read-only address (ram,0x0001008e) is written */
-  Elf32_Phdr_ARRAY_00010034[2].p_flags._2_2_ = 0x4b4;
-                    /* WARNING: Read-only address (ram,0x00010090) is written */
-  Elf32_Phdr_ARRAY_00010034[2].p_align._0_2_ = 0x55c;
-  thunk_EXT_FUN_1000fbdc();
-                    /* WARNING: Read-only address (ram,0x00028fa7) is written */
-                    /* WARNING: Read-only address (ram,0x00028fa8) is written */
-  (*(code *)0x1802004)(2);
+  int iVar1;
+
+  *(undefined4 *)(_DAT_00019de8 + 8) = _DAT_00019de4;
+  iVar1 = _DAT_00019df0;
+  *(short *)(_DAT_00019df0 + 2) = (short)_DAT_00019dec;
+  *(short *)(iVar1 + 4) = (short)_DAT_00019df4;
+  func_0x00027220();
+  iVar1 = _DAT_00019df8;
+  if (*(char *)(_DAT_00019df8 + 3) == '\x01') {
+    *(undefined1 *)(_DAT_00019dfc + 0x18) = *(undefined1 *)(_DAT_00019df8 + 2);
+    *(undefined1 *)(iVar1 + 2) = 0;
+    *(undefined1 *)(iVar1 + 3) = 0;
+  }
+  (*(code *)*_DAT_00019e00)(2);
   return;
 }

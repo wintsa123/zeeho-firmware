@@ -1,32 +1,29 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x13894 wifi_unload，根据无线驱动路径是否已配置，选择默认或指定的模块文件交给卸载处理。
 // 名称：FUN_00334db2
 // 地址：0x334db2
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x23894。
 void FUN_00334db2(void)
 
 {
   int iVar1;
 
-  iVar1 = FUN_00327b44();
+  iVar1 = driver_get_log_level();
   if (0 < iVar1) {
-    FUN_00328010(*_DAT_d95e0adc,0xff6d4dd5,0x11014dcc);
+    fprintf(stderr,"[GOC-E] unload%s","\n");
   }
-  if (*_DAT_e3900acc == '\0') {
-    iVar1 = FUN_003345ee(0x109f4e1a);
-    if ((iVar1 < 0) && (iVar1 = FUN_00327b48(), 0 < iVar1)) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_e3c80acc,0x4b344e3a,0xff1b4e36,0xff374e33);
+  if (g_wifi_ko_patch[0] == '\0') {
+    iVar1 = FUN_000230d0("/vendor/lib/modules/8189fs.ko");
+    if ((iVar1 < 0) && (iVar1 = driver_get_log_level(), 0 < iVar1)) {
+      fprintf(stderr,"[GOC-E] rmmod %s fail%s","/vendor/lib/modules/8189fs.ko","\n");
     }
   }
   else {
-    iVar1 = FUN_003345ee(_DAT_e3900acc);
-    if ((iVar1 < 0) && (iVar1 = FUN_00327b48(), 0 < iVar1)) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_d95e0adc,0xff534e0e,_DAT_e3900acc,0x10c94e04);
+    iVar1 = FUN_000230d0(g_wifi_ko_patch);
+    if ((iVar1 < 0) && (iVar1 = driver_get_log_level(), 0 < iVar1)) {
+      fprintf(stderr,"[GOC-E] rmmod %s fail%s",g_wifi_ko_patch,"\n");
     }
   }
   return;

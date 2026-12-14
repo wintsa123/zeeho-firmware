@@ -1,8 +1,11 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x318d0，长度不足 60 时清除两个状态字节，否则按标志对 15 组四个值执行逐组递减移位量的右移。
 // 名称：FUN_0040846e
 // 地址：0x40846e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x318d0 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0040846e(short *param_1,uint param_2)
 
@@ -11,15 +14,16 @@ void FUN_0040846e(short *param_1,uint param_2)
   int iVar2;
   char cVar3;
 
+  iVar2 = _DAT_00031a38;
   if (param_2 < 0x3c) {
-    DAT_84020008 = 0;
-    DAT_84020007 = 0;
+    *(undefined1 *)(_DAT_00031a38 + 3) = 0;
+    *(undefined1 *)(iVar2 + 2) = 0;
     return;
   }
-  if (DAT_84020007 == '\0') {
-    if (DAT_84020008 != '\0') {
-      DAT_84020008 = 0;
-      DAT_8402000c = DAT_8402000c + '\x01';
+  if (*(char *)(_DAT_00031a38 + 2) == '\0') {
+    if (*(char *)(_DAT_00031a38 + 3) != '\0') {
+      *(undefined1 *)(_DAT_00031a38 + 3) = 0;
+      *(char *)(iVar2 + 7) = *(char *)(iVar2 + 7) + '\x01';
       iVar2 = 0;
       cVar3 = '\x0f';
       do {
@@ -36,8 +40,8 @@ void FUN_0040846e(short *param_1,uint param_2)
     }
   }
   else {
-    DAT_84020007 = '\0';
-    DAT_8402000b = DAT_8402000b + '\x01';
+    *(undefined1 *)(_DAT_00031a38 + 2) = 0;
+    *(char *)(iVar2 + 6) = *(char *)(iVar2 + 6) + '\x01';
     param_1 = param_1 + (param_2 - 0x3c);
     iVar2 = 0;
     cVar3 = '\x0f';

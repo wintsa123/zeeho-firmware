@@ -1,22 +1,23 @@
-// 功能：功能未能确认；可见对 DAT_80206d94 执行掩码为 0xdf 的按位与操作。
+// 功能：功能未能确认。读取 0x80200488 的字，写入 s0+0x1c74 指向的字节，比较 v0 与 1，调用 0x80043ac0。
 // 名称：FUN_800441bc
 // 地址：0x800441bc
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-void FUN_800441bc(void)
+void FUN_800441bc(undefined1 param_1)
 
 {
-  uint uVar1;
+  int iVar1;
 
-  uVar1 = (uint)DAT_80200488 ^ 1;
-  (*DAT_80200488)(DAT_802051d4);
-  if (uVar1 == 0) {
-    DAT_80206d94 = DAT_80206d94 & 0xdf;
+  iVar1 = (*pcRam80200488)(uRam802051d4);
+  if (iVar1 == 1) {
+    bRam80206d94 = bRam80206d94 & 0xdf;
+    if ((bRam80206d97 & 4) == 0) {
+      FUN_80043ac0(4,1,param_1);
+    }
   }
   else {
-    DAT_80206d94 = DAT_80206d94 | 0x20;
+    bRam80206d94 = bRam80206d94 | 0x20;
   }
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

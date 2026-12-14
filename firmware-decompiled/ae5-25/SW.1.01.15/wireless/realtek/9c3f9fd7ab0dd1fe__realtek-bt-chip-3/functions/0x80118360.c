@@ -1,13 +1,12 @@
-// 功能：功能未能确认；间接跳转在伪代码中表示为通过 DAT_80118380 的调用。
+// 功能：功能未能确认。读取 0x8012de10 的字节，按 v1 是否为零选择路径，通过 0x80118380 的字面量 0x80118021 转交处理。
 // 名称：FUN_80118360
 // 地址：0x80118360
 // 组件：realtek-bt-chip-3
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，MIPS16 带延迟槽
 
 void FUN_80118360(void)
 
 {
-  (*DAT_80118380)(*(char *)(DAT_8011837c + 0x10) == '\0');
-                    /* WARNING: Treating indirect jump as return */
+  (*pcRam80118380)(*(char *)(iRam8011837c + 0x10) == '\0');
   return;
 }

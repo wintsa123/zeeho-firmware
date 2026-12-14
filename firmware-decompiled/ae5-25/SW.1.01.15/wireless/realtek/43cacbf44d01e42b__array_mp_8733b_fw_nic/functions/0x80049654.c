@@ -1,33 +1,32 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：检查并读出待处理记录，回调非空时按输入是否为零选择事件码 5 或 4，传入记录属性后完成收尾。
 // 名称：FUN_80049654
 // 地址：0x80049654
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Control flow encountered bad instruction data */
-/* WARNING: Instruction at (ram,0x8004968a) overlaps instruction at (ram,0x80049686)
-    */
-
-void FUN_80049654(void)
+void FUN_80049654(char param_1)
 
 {
-  int in_v0;
   int iVar1;
-  code *UNRECOVERED_JUMPTABLE;
+  undefined4 uVar2;
+  undefined4 uVar3;
   undefined1 auStack_40 [4];
-  int local_3c;
+  code *pcStack_3c;
 
-  if (in_v0 == 0) {
-    iVar1 = FUN_80049374();
-    if ((iVar1 != 0) && (FUN_800494cc(auStack_40), local_3c != 0)) {
-      FUN_800495a0(auStack_40,local_3c);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-      halt_baddata();
+  iVar1 = FUN_80049374();
+  if (iVar1 == 0) {
+    iVar1 = FUN_800494cc(auStack_40);
+    if (iVar1 != 0) {
+      if (pcStack_3c != (code *)0x0) {
+        uVar2 = FUN_800495a0(auStack_40);
+        uVar3 = 4;
+        if (param_1 == '\0') {
+          uVar3 = 5;
+        }
+        (*pcStack_3c)(uVar3,uVar2);
+      }
+      FUN_800495f4();
     }
   }
-  FUN_800495f4();
-                    /* WARNING: Could not recover jumptable at 0x80049692. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

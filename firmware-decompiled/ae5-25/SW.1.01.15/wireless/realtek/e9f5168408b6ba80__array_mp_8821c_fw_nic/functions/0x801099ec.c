@@ -1,18 +1,15 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：检查 (0x8020453c & 0x7f) != 0，按结果决定是否调用 0x80103a14。
 // 名称：FUN_801099ec
 // 地址：0x801099ec
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80109a10) overlaps instruction at (ram,0x80109a0c)
-    */
-
-void FUN_801099ec(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+// 执行地址 0x800399ec。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_801099ec(void)
 
 {
-  undefined4 unaff_retaddr;
-
-  FUN_80033a14(DAT_8020453f >> 5,param_2,param_3,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  if ((bRam8020453c & 0x7f) != 0) {
+    FUN_80103a14(bRam8020453f >> 5);
+  }
   return;
 }

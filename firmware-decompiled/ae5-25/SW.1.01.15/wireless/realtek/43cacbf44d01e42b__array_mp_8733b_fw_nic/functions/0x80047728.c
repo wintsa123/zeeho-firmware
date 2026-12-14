@@ -1,39 +1,36 @@
-// 功能：功能未能确认；可见将 0x8020475c 写入 _DAT_802046d0 的操作。
+// 功能：功能未能确认。向 0x802046c0 写入字，向 0x802046bc 写入字，比较 v0 与 80，经 0x80200174 回调。
 // 名称：FUN_80047728
 // 地址：0x80047728
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80047728(void)
 
 {
   int iVar1;
-  undefined4 *puVar2;
-  int iVar3;
+  int iVar2;
+  undefined4 *puVar3;
   int iVar4;
 
-  _DAT_802046c0 = &DAT_8020472c;
-  _DAT_802046c4 = &DAT_80204764;
-  _DAT_802046c8 = &DAT_802047a8;
-  _DAT_802046cc = &DAT_80204732;
-  _DAT_802046d0 = 0x8020475c;
-  _DAT_802046bc = 0x802046d8;
-  iVar3 = -0x7fdfb928;
-  (*DAT_80200174)(0x802046d8,0,0xf4);
-  iVar1 = 0;
+  puRam802046c0 = (undefined1 *)0x8020472c;
+  puRam802046c4 = (undefined1 *)0x80204764;
+  puRam802046c8 = (undefined1 *)0x802047a8;
+  puRam802046cc = (undefined1 *)0x80204732;
+  uRam802046d0 = 0x8020475c;
+  iRam802046bc = -0x7fdfb928;
+  (*pcRam80200174)(0x802046d8,0,0xf4);
+  iVar1 = iRam802046bc;
+  iVar2 = 0;
   do {
-    puVar2 = (undefined4 *)((int)&DAT_80200968 + iVar1);
-    iVar4 = iVar3 + iVar1;
-    iVar1 = iVar1 + 4;
-    *(undefined4 *)(iVar4 + 4) = *puVar2;
-  } while (iVar1 != 0x50);
-  _DAT_802046c4[2] = 1;
-  *_DAT_802046c0 = 1;
-  *_DAT_802046c4 = 1;
-  *_DAT_802046c8 = 1;
-  *_DAT_802046cc = 1;
-                    /* WARNING: Treating indirect jump as return */
+    puVar3 = (undefined4 *)(iVar2 + -0x7fdff698);
+    iVar4 = iVar1 + iVar2;
+    iVar2 = iVar2 + 4;
+    *(undefined4 *)(iVar4 + 4) = *puVar3;
+  } while (iVar2 != 0x50);
+  puRam802046c4[2] = 1;
+  *puRam802046c0 = 1;
+  *puRam802046c4 = 1;
+  *puRam802046c8 = 1;
+  *puRam802046cc = 1;
   return;
 }

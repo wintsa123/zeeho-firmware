@@ -7,38 +7,36 @@
   "legacy_entries": 400270,
   "component_count": 464,
   "counts": {
-    "written": 359383,
+    "written": 359607,
     "external": 38034,
-    "entries": 397734,
-    "functions": 359383,
-    "unconfirmed": 160365,
-    "truncated": 476,
-    "candidates": 3398,
-    "truncated_bodies": 335,
-    "truncated_candidates": 203,
-    "flow_warnings": 6386,
-    "failed": 141,
-    "misidentified": 176,
-    "stops_only": 141,
-    "valid_non_candidate": 355985,
-    "annotated": 359383,
-    "annotation_coverage_percent": 100
+    "entries": 398448,
+    "functions": 359607,
+    "unconfirmed": 156668,
+    "truncated": 28,
+    "candidates": 3197,
+    "truncated_bodies": 28,
+    "truncated_candidates": 0,
+    "flow_warnings": 6397,
+    "misidentified": 807,
+    "valid_non_candidate": 356410,
+    "annotated": 359607,
+    "annotation_coverage_percent": 100,
+    "failed": 0,
+    "stops_only": 0
   },
   "by_group": {
     "elf": {
-      "written": 324981,
+      "written": 324780,
       "external": 38034,
-      "entries": 363138,
-      "functions": 324981,
-      "unconfirmed": 134349,
-      "truncated": 346,
-      "candidates": 3398,
-      "truncated_bodies": 229,
-      "truncated_candidates": 203,
-      "flow_warnings": 4067,
-      "failed": 117,
-      "misidentified": 6,
-      "stops_only": 117
+      "entries": 363157,
+      "functions": 324780,
+      "unconfirmed": 130951,
+      "truncated": 26,
+      "candidates": 3197,
+      "truncated_bodies": 26,
+      "truncated_candidates": 0,
+      "flow_warnings": 4078,
+      "misidentified": 343
     },
     "wireless/aicbt": {
       "written": 454,
@@ -76,56 +74,51 @@
       "misidentified": 71
     },
     "wireless/realtek": {
-      "failed": 24,
-      "written": 2124,
-      "entries": 2148,
-      "functions": 2124,
-      "unconfirmed": 2004,
-      "truncated": 128,
-      "stops_only": 24,
+      "written": 2549,
+      "entries": 2843,
+      "functions": 2549,
+      "unconfirmed": 1705,
+      "truncated": 0,
       "candidates": 0,
-      "truncated_bodies": 104,
+      "truncated_bodies": 0,
       "truncated_candidates": 0,
-      "flow_warnings": 1786
+      "flow_warnings": 1786,
+      "misidentified": 294
     }
   },
   "comparison": {
-    "identical": 345519,
+    "identical": 341140,
     "external": 38034,
-    "changed": 11788,
-    "failed": 141,
-    "misidentified": 172,
+    "changed": 15677,
+    "misidentified": 803,
     "legacy": 35,
-    "added": 2045
+    "added": 2759
   },
   "body_sources": {
-    "fresh": 357180,
-    "relaxed": 56,
+    "fresh": 352734,
     "thumb": 22,
     "legacy": 35,
     "section": 31,
-    "independent": 2050,
+    "independent": 6776,
     "angr": 2,
     "raw": 7
   },
   "diagnostics": {
     "output": "function-diagnostics.tsv",
-    "sha256": "b69a81dcf62de40bd95ac724fe64719f71bbc7a846e4571504b476bce5b6efab",
-    "rows": 41860,
+    "sha256": "817ceef00aa83c5806f1c37941618e4ce1b8bfb10bff02e862e864c0b8d0c966",
+    "rows": 42921,
     "legacy_results": {
       "truncated": {
         "external": 38947,
-        "truncated": 327,
-        "failed": 141,
-        "recovered": 125,
-        "misidentified": 61,
-        "partial": 2
+        "truncated": 28,
+        "recovered": 241,
+        "misidentified": 327,
+        "partial": 60
       },
       "failed": {
-        "misidentified": 14,
-        "truncated": 8,
-        "recovered": 8,
-        "partial": 50
+        "misidentified": 32,
+        "recovered": 41,
+        "partial": 7
       }
     }
   },
@@ -1444,7 +1437,7 @@
         "elf_entry": "0xda0c8"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/0b91e9d5c91d2773__libGbtsTask.so/decompile-index.json",
-      "index_sha256": "fdd3d6b7e30b21f9f4dd53a7d6b9476699b18f7300fd4cf98bdad7f2310b6c5b",
+      "index_sha256": "48785a7b0cea9bbafcddd6f053a4c0edaab01d09dd72b64a075e04f139c368ac",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libGbtsTask.so.c"
       ],
@@ -1452,34 +1445,31 @@
       "old_entries": 19359,
       "fresh_entries": 19359,
       "comparison": {
-        "identical": 19089,
-        "changed": 11,
-        "failed": 108,
-        "misidentified": 1,
+        "identical": 17419,
+        "changed": 1487,
+        "misidentified": 303,
         "external": 150,
-        "added": 10
+        "added": 18
       },
       "function_counts": {
-        "written": 19110,
-        "failed": 108,
-        "misidentified": 1,
+        "written": 18924,
+        "misidentified": 303,
         "external": 150,
-        "entries": 19369,
-        "functions": 19110,
-        "unconfirmed": 7969,
-        "truncated": 257
+        "entries": 19377,
+        "functions": 18924,
+        "unconfirmed": 6283,
+        "truncated": 2
       },
       "body_sources": {
-        "fresh": 19091,
+        "fresh": 17408,
         "thumb": 16,
-        "relaxed": 3
+        "independent": 1500
       },
       "body_details": {
-        "candidates": 1686,
-        "truncated_bodies": 149,
-        "truncated_candidates": 147,
-        "flow_warnings": 216,
-        "stops_only": 108
+        "candidates": 1500,
+        "truncated_bodies": 2,
+        "truncated_candidates": 0,
+        "flow_warnings": 218
       }
     },
     {
@@ -2191,7 +2181,7 @@
         "elf_entry": "0x8904"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/15e4b5fa57299def__rtwpriv/decompile-index.json",
-      "index_sha256": "b99cfcec1adde9409d622f6b14f0bedfd19482be56bd8f2bd094bea04fefa74a",
+      "index_sha256": "e3796633ce0b14af3c03e1d5f15598a5bdcec356c49cf51a67b1bcc55c8a2f13",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/bin/rtwpriv.c"
       ],
@@ -2199,20 +2189,22 @@
       "old_entries": 616,
       "fresh_entries": 616,
       "comparison": {
-        "identical": 616
+        "identical": 615,
+        "misidentified": 1
       },
       "function_counts": {
-        "written": 616,
+        "written": 615,
         "entries": 616,
-        "functions": 616,
-        "unconfirmed": 573,
-        "truncated": 1
+        "functions": 615,
+        "unconfirmed": 572,
+        "truncated": 1,
+        "misidentified": 1
       },
       "body_sources": {
-        "fresh": 616
+        "fresh": 615
       },
       "body_details": {
-        "candidates": 1,
+        "candidates": 0,
         "truncated_bodies": 1,
         "truncated_candidates": 0,
         "flow_warnings": 4
@@ -4005,7 +3997,7 @@
         "elf_entry": "0x6f98"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/2c433aec941ae058__libGbtsDriver.so/decompile-index.json",
-      "index_sha256": "c45d2df5ab20415e29cf5d681b9708e633ffee3209e2db300ab01e6d94d548fa",
+      "index_sha256": "0278436bf9944fedb8f3f5369d456ea90456886ce7d03ca8f6e356bbf6eaa7bf",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/libGbtsDriver.so.c"
       ],
@@ -4013,32 +4005,30 @@
       "old_entries": 2334,
       "fresh_entries": 2334,
       "comparison": {
-        "identical": 2214,
-        "changed": 12,
-        "failed": 9,
-        "misidentified": 1,
-        "external": 98
+        "identical": 1599,
+        "changed": 603,
+        "misidentified": 34,
+        "external": 98,
+        "added": 8
       },
       "function_counts": {
-        "written": 2226,
-        "failed": 9,
-        "misidentified": 1,
+        "written": 2210,
+        "misidentified": 34,
         "external": 98,
-        "entries": 2334,
-        "functions": 2226,
-        "unconfirmed": 1774,
-        "truncated": 63
+        "entries": 2342,
+        "functions": 2210,
+        "unconfirmed": 335,
+        "truncated": 0
       },
       "body_sources": {
-        "fresh": 2223,
-        "relaxed": 3
+        "fresh": 1597,
+        "independent": 613
       },
       "body_details": {
-        "candidates": 1439,
-        "truncated_bodies": 54,
-        "truncated_candidates": 54,
-        "flow_warnings": 15,
-        "stops_only": 9
+        "candidates": 1423,
+        "truncated_bodies": 0,
+        "truncated_candidates": 0,
+        "flow_warnings": 22
       }
     },
     {
@@ -10315,7 +10305,7 @@
         "elf_entry": "0x20d60"
       },
       "index_file": "ae5-25/SW.1.01.15/elf/8345475ab3b62a71__libbt-ipc.so/decompile-index.json",
-      "index_sha256": "51adf3e01d6934c339bfbeac66bf3b81a4bf6a5084aa497516ae1af8776b7491",
+      "index_sha256": "133e4b21cde2f4586472cc21d174ce56a8d8cbabfea975410c3562deeca1fdb7",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/filesystems/spsdk/lib/BW2231/libbt-ipc.so.c"
       ],
@@ -10323,29 +10313,30 @@
       "old_entries": 3176,
       "fresh_entries": 3176,
       "comparison": {
-        "identical": 3025,
-        "changed": 3,
-        "misidentified": 2,
-        "external": 146
+        "identical": 2966,
+        "changed": 61,
+        "misidentified": 3,
+        "external": 146,
+        "added": 3
       },
       "function_counts": {
-        "written": 3028,
-        "misidentified": 2,
+        "written": 3030,
+        "misidentified": 3,
         "external": 146,
-        "entries": 3176,
-        "functions": 3028,
-        "unconfirmed": 1755,
-        "truncated": 2
+        "entries": 3179,
+        "functions": 3030,
+        "unconfirmed": 1483,
+        "truncated": 0
       },
       "body_sources": {
-        "fresh": 3027,
-        "relaxed": 1
+        "fresh": 2966,
+        "independent": 64
       },
       "body_details": {
-        "candidates": 272,
-        "truncated_bodies": 2,
-        "truncated_candidates": 2,
-        "flow_warnings": 22
+        "candidates": 274,
+        "truncated_bodies": 0,
+        "truncated_candidates": 0,
+        "flow_warnings": 24
       }
     },
     {
@@ -19496,7 +19487,7 @@
         "input_sha256": "28436af858ba1a40df83d78de758f829fe34efeff5f92fde6ca18e0b776e1ceb"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/239889e2ec778333__ccv_array_mp_8733b_fw_nic/decompile-index.json",
-      "index_sha256": "792c1a1b980aefbf992c6dbfdecf818b8b2fced03c421cbb7fe3d6a59b91fbc0",
+      "index_sha256": "51912b1e5b82b0d40d3496740292bbfe215788d2afc6f5a6b54d03867081d9d0",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/ccv_array_mp_8733b_fw_nic.c"
       ],
@@ -19504,26 +19495,23 @@
       "old_entries": 550,
       "fresh_entries": 550,
       "comparison": {
-        "failed": 4,
-        "identical": 532,
-        "changed": 14
+        "identical": 17,
+        "changed": 533,
+        "added": 126
       },
       "function_counts": {
-        "failed": 4,
-        "written": 546,
-        "entries": 550,
-        "functions": 546,
-        "unconfirmed": 508,
-        "truncated": 36
+        "written": 676,
+        "entries": 676,
+        "functions": 676,
+        "unconfirmed": 437,
+        "truncated": 0
       },
       "body_sources": {
-        "fresh": 532,
-        "relaxed": 14
+        "independent": 676
       },
       "body_details": {
-        "stops_only": 4,
         "candidates": 0,
-        "truncated_bodies": 32,
+        "truncated_bodies": 0,
         "truncated_candidates": 0,
         "flow_warnings": 448
       }
@@ -19579,7 +19567,7 @@
         "input_sha256": "e9dff57d0cb99ba2f41af8bd929badedc395bd2db17297a23266f762ef24a7a8"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/43cacbf44d01e42b__array_mp_8733b_fw_nic/decompile-index.json",
-      "index_sha256": "f24f9af3174a066840c8165c8bcd59cee91c7c57d27f62281d55ae19cda8ae37",
+      "index_sha256": "300e481190e2d6e60f9deba39556e81de020ebb42f44d2bb48b4d3021f532510",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/array_mp_8733b_fw_nic.c"
       ],
@@ -19587,26 +19575,23 @@
       "old_entries": 550,
       "fresh_entries": 550,
       "comparison": {
-        "failed": 4,
-        "identical": 532,
-        "changed": 14
+        "identical": 17,
+        "changed": 533,
+        "added": 125
       },
       "function_counts": {
-        "failed": 4,
-        "written": 546,
-        "entries": 550,
-        "functions": 546,
-        "unconfirmed": 508,
-        "truncated": 36
+        "written": 675,
+        "entries": 675,
+        "functions": 675,
+        "unconfirmed": 436,
+        "truncated": 0
       },
       "body_sources": {
-        "fresh": 532,
-        "relaxed": 14
+        "independent": 675
       },
       "body_details": {
-        "stops_only": 4,
         "candidates": 0,
-        "truncated_bodies": 32,
+        "truncated_bodies": 0,
         "truncated_candidates": 0,
         "flow_warnings": 448
       }
@@ -19649,7 +19634,7 @@
         "input_sha256": "db71d151f6ca5698e475b8103cdb23ce959e69d6ac3cacea82479fa22bd58d57"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/942f6e8efc1394e3__realtek-bt-chip-1/decompile-index.json",
-      "index_sha256": "5bbb90b42a3d7665e6f3c68aff1d7ab1cd3a77392e6dd94c6480ddb66c0dd628",
+      "index_sha256": "577f77f99819cecb39ce419d9dfb76cc4e0de5ce1f35bdca4450b89b310bc0bf",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/realtek-bt-chip-1.c"
       ],
@@ -19657,17 +19642,19 @@
       "old_entries": 68,
       "fresh_entries": 68,
       "comparison": {
-        "identical": 68
+        "identical": 2,
+        "changed": 66,
+        "added": 6
       },
       "function_counts": {
-        "written": 68,
-        "entries": 68,
-        "functions": 68,
-        "unconfirmed": 65,
+        "written": 74,
+        "entries": 74,
+        "functions": 74,
+        "unconfirmed": 61,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 68
+        "independent": 74
       },
       "body_details": {
         "candidates": 0,
@@ -19714,7 +19701,7 @@
         "input_sha256": "54cd34e684006908b918b99fc263a0c7fb99cf4e71e068060a61af4a536e3599"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/9c3f9fd7ab0dd1fe__realtek-bt-chip-3/decompile-index.json",
-      "index_sha256": "117e01f373fc8287c4af72581db498e749d7a9297a1f92bc2dc894d61dea880b",
+      "index_sha256": "2c3e1cebc59705f4936001aed3ff8e4030f8fa18f5c33514b489fcf39d814be2",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/realtek-bt-chip-3.c"
       ],
@@ -19722,17 +19709,19 @@
       "old_entries": 261,
       "fresh_entries": 261,
       "comparison": {
-        "identical": 261
+        "identical": 5,
+        "changed": 256,
+        "added": 28
       },
       "function_counts": {
-        "written": 261,
-        "entries": 261,
-        "functions": 261,
-        "unconfirmed": 257,
+        "written": 289,
+        "entries": 289,
+        "functions": 289,
+        "unconfirmed": 233,
         "truncated": 0
       },
       "body_sources": {
-        "fresh": 261
+        "independent": 289
       },
       "body_details": {
         "candidates": 0,
@@ -19802,7 +19791,7 @@
         "input_sha256": "01a8dbcb318bc877c6580e3024db10bbc5819c3fc2de5812a95b2ad7ba12218c"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/bf6fc4ce4a284aa8__array_mp_8821c_fw_spic/decompile-index.json",
-      "index_sha256": "dd6dd5c67d09c5e9e831145c265046dfbea9f49c275dbc2afba0bfb2460eac42",
+      "index_sha256": "b457efe1125f26b40dc0ca7381509c1135769c2c96124e0fdc463fc776327c07",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/array_mp_8821c_fw_spic.c"
       ],
@@ -19810,28 +19799,26 @@
       "old_entries": 140,
       "fresh_entries": 140,
       "comparison": {
-        "identical": 136,
-        "failed": 2,
-        "changed": 2
+        "changed": 106,
+        "misidentified": 34,
+        "added": 136
       },
       "function_counts": {
-        "written": 138,
-        "failed": 2,
-        "entries": 140,
-        "functions": 138,
-        "unconfirmed": 122,
-        "truncated": 12
+        "written": 242,
+        "entries": 276,
+        "functions": 242,
+        "unconfirmed": 154,
+        "truncated": 0,
+        "misidentified": 34
       },
       "body_sources": {
-        "fresh": 136,
-        "relaxed": 2
+        "independent": 242
       },
       "body_details": {
         "candidates": 0,
-        "truncated_bodies": 10,
+        "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 107,
-        "stops_only": 2
+        "flow_warnings": 107
       }
     },
     {
@@ -19895,7 +19882,7 @@
         "input_sha256": "9f1b2a1ee438dcb9b7ada5b16cc8d0f51d3e0a4737bf6cb21c5e17833edfcf6b"
       },
       "index_file": "ae5-25/SW.1.01.15/wireless/realtek/e9f5168408b6ba80__array_mp_8821c_fw_nic/decompile-index.json",
-      "index_sha256": "0254c13ba7a9847f27a96369c38fe11eb46042b071d50796cbf21508b67b9aac",
+      "index_sha256": "2f01d023a0000e518b471fdd40a10c5f83ddf1f5c556b86581a37c8930322265",
       "legacy_outputs": [
         "ae5-25/SW.1.01.15/wireless/realtek/array_mp_8821c_fw_nic.c"
       ],
@@ -19903,35 +19890,33 @@
       "old_entries": 579,
       "fresh_entries": 579,
       "comparison": {
-        "identical": 546,
-        "failed": 14,
-        "changed": 19
+        "changed": 319,
+        "misidentified": 260,
+        "added": 274
       },
       "function_counts": {
-        "written": 565,
-        "failed": 14,
-        "entries": 579,
-        "functions": 565,
-        "unconfirmed": 544,
-        "truncated": 44
+        "written": 593,
+        "entries": 853,
+        "functions": 593,
+        "unconfirmed": 384,
+        "truncated": 0,
+        "misidentified": 260
       },
       "body_sources": {
-        "fresh": 546,
-        "relaxed": 19
+        "independent": 593
       },
       "body_details": {
         "candidates": 0,
-        "truncated_bodies": 30,
+        "truncated_bodies": 0,
         "truncated_candidates": 0,
-        "flow_warnings": 484,
-        "stops_only": 14
+        "flow_warnings": 484
       }
     }
   ],
   "entry_review": {
     "output": "entry-review.tsv",
-    "sha256": "0a0c9ff35921822d08d766fa8f03c9d175dee57af658ccfeed84fbadec07f975",
-    "rows": 161981,
+    "sha256": "5d9285f507027a4aef5cf0775c469ce6dcf6eb983bc78403a1c5b97983def441",
+    "rows": 162397,
     "baseline": "04a09b08142dfd478f6b8beeece816d7a11ea18f",
     "retries": 565
   }

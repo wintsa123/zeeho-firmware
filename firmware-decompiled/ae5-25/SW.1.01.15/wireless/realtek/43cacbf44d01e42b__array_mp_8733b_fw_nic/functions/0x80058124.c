@@ -1,22 +1,17 @@
-// 功能：功能未能确认。
+// 功能：功能未能确认。读取 0x80200734 的字，按 v0 是否为零选择路径，经 0x80200734 回调。
 // 名称：FUN_80058124
 // 地址：0x80058124
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-undefined4 FUN_80058124(void)
+bool FUN_80058124(void)
 
 {
-  undefined4 extraout_v1;
-  undefined4 uVar1;
-  undefined8 uVar2;
+  int iVar1;
 
-  uVar2 = (*DAT_80200734)();
-  uVar1 = (undefined4)((ulonglong)uVar2 >> 0x20);
-  if ((int)uVar2 == 0) {
-    (*DAT_80200710)(6);
-    uVar1 = extraout_v1;
+  iVar1 = (*pcRam80200734)();
+  if (iVar1 == 0) {
+    (*pcRam80200710)(6);
   }
-                    /* WARNING: Treating indirect jump as return */
-  return uVar1;
+  return iVar1 != 0;
 }

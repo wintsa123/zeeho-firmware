@@ -1,29 +1,29 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读写 0x80206d94 的字节，向 0x80206d99 写入字节，比较 v0 与 1，调用 0x80044064。
 // 名称：FUN_800488b8
 // 地址：0x800488b8
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8004893c) overlaps instruction at (ram,0x80048938)
-    */
-
-void FUN_800488b8(undefined1 param_1,undefined4 param_2,undefined4 param_3)
+void FUN_800488b8(undefined1 param_1)
 
 {
-  uint uVar1;
-  undefined4 unaff_retaddr;
+  byte bVar1;
+  int iVar2;
+  byte bVar3;
 
-  uVar1 = (uint)DAT_80200488 ^ 1;
-  (*DAT_80200488)(DAT_802051d4);
-  if ((uVar1 == 0) && ((DAT_802051b7 & 0x7f) != 0)) {
-    if (DAT_80206da5 == '\x01') {
-      *DAT_802017f0 = 0;
-      *DAT_802017f4 = 2;
+  iVar2 = (*pcRam80200488)(uRam802051d4);
+  if ((iVar2 == 1) && ((bRam802051b7 & 0x7f) != 0)) {
+    if (cRam80206da5 == '\x01') {
+      *puRam802017f0 = 0;
+      *puRam802017f4 = 2;
     }
-    DAT_80206d94 = DAT_80206d94 & 0xfd;
-    DAT_80206d99 = DAT_80206d99 & 0xfd;
+    bRam80206d94 = bRam80206d94 & 0xfd;
+    bVar3 = bRam80206d99 & 0xfd;
+    bVar1 = bRam80206d99 & 5;
+    bRam80206d99 = bVar3;
+    if (bVar1 == 0) {
+      FUN_80044064(param_1);
+    }
   }
-  FUN_80044064(param_1,param_2,param_3,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

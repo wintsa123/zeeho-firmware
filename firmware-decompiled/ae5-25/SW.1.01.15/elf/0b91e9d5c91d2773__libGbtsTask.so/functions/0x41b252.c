@@ -1,38 +1,41 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x446b4，检查长度上限 32，将输入复制到共享缓冲区，按转换状态决定是否将结果复制到输出。
 // 名称：FUN_0041b252
 // 地址：0x41b252
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x446b4 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 char FUN_0041b252(uint param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
 {
-  char cVar1;
-  uint uVar2;
+  int iVar1;
+  char cVar2;
+  uint uVar3;
 
   if (0x20 < param_1) {
-    (*_DAT_e4300001)(0,0x8f,1,0x85);
-    thunk_EXT_FUN_b4031000();
+    (*(code *)*_DAT_0004473c)(0,0x8f,1,0x85);
+    func_0x000553f8();
   }
-  thunk_EXT_FUN_b403100a(0xe4540001,param_3,param_1);
-  uVar2 = param_1 & 0xfffffffc;
-  *(undefined4 *)(&DAT_e4300001 + uVar2) = 0;
-  thunk_EXT_FUN_b403100a(0xe4c80001,param_3 + param_1,param_1);
-  *(undefined4 *)(uVar2 + 0xe4300025) = 0;
-  _DAT_e4300049 = 0;
-  thunk_EXT_FUN_b4031000(0xe4c80001,param_2,param_1);
-  *(undefined4 *)(uVar2 + 0xe4c80001) = 0;
+  func_0x00055434(_DAT_00044740,param_3,param_1);
+  iVar1 = _DAT_00044740;
+  uVar3 = param_1 & 0xfffffffc;
+  *(undefined4 *)(_DAT_00044740 + uVar3) = 0;
+  func_0x00055434(_DAT_00044744,param_3 + param_1,param_1);
+  *(undefined4 *)(uVar3 + iVar1 + 0x24) = 0;
+  *(undefined4 *)(iVar1 + 0x48) = 0;
+  func_0x000554dc(_DAT_00044748,param_2,param_1);
+  *(undefined4 *)(_DAT_00044748 + uVar3) = 0;
   if (param_1 == 0x20) {
-    (*_DAT_b5100001)();
+    (*(code *)*_DAT_00044758)();
   }
   else {
-    (*_DAT_63980001)();
+    (*(code *)*_DAT_0004474c)();
   }
-  cVar1 = (*_DAT_639c0001)(0x63940001,0xe4c80001,&DAT_e4300001);
-  if (cVar1 == '\x01') {
-    thunk_EXT_FUN_b403100a(param_4,0xe47c0001,param_1);
+  cVar2 = (*(code *)*_DAT_00044754)(_DAT_00044750,_DAT_00044748,_DAT_00044740);
+  if (cVar2 == '\x01') {
+    func_0x00055434(param_4,_DAT_00044750,param_1);
   }
-  return cVar1;
+  return cVar2;
 }

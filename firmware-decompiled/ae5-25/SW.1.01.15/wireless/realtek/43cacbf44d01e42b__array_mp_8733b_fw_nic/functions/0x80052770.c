@@ -1,47 +1,44 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：比较参与和未参与波束成形的记录计数，更新发送决策。
 // 名称：FUN_80052770
 // 地址：0x80052770
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8005286c) overlaps instruction at (ram,0x80052868)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-void FUN_80052770(undefined1 param_1)
+void FUN_80052770(char param_1)
 
 {
   undefined1 uVar1;
   byte bVar2;
   uint uVar3;
   int iVar4;
-  uint uVar5;
-  int iVar6;
-  code *UNRECOVERED_JUMPTABLE;
-  undefined8 uVar7;
+  int iVar5;
 
-  iVar6 = (int)(*DAT_80201940 & 0x10) >> 4;
-  uVar1 = *(undefined1 *)(iVar6 + -0x7fdf8a0a);
-  uVar5 = 0x7f;
-  uVar3 = FUN_80051af0(0x7f);
-  uVar7 = FUN_80051b34(uVar5 & uVar3);
-  bVar2 = *(byte *)((int)((ulonglong)uVar7 >> 0x20) + 0x24d8);
-  if (DAT_802075ff != '\0') {
-    iVar4 = FUN_8005062c(s_SndD_M__bx_R__bx_R_bx_Ct__bx_80202184,uVar1,param_1,uVar3,bRam802075fe);
-    if (iVar4 == 0) {
-      bRam802075fd = ~(byte)(1 << iVar6) & bRam802075fd;
+  iVar5 = (int)(*pbRam80201940 & 0x10) >> 4;
+  uVar1 = *(undefined1 *)(iVar5 + -0x7fdf8a0a);
+  uVar3 = FUN_80051af0(uVar1);
+  iVar4 = FUN_80051b34(uVar3 & 0x7f);
+  bVar2 = *(byte *)(iVar5 + -0x7fdf8a08);
+  if (cRam802075ff != '\0') {
+    if ((uRam80207228 & 0x10) != 0) {
+      FUN_8005062c(0x80202184,uVar1,param_1,uVar3,bRam802075fe);
+    }
+    if (param_1 == '\0') {
+      bRam802075fd = ~(byte)(1 << iVar5) & bRam802075fd;
     }
     else {
-      bRam802075fd = (byte)(1 << iVar6) | bRam802075fd;
-      if (((int)uVar7 <= (int)(bVar2 + 1)) && (((int)(uint)bRam802075fe >> iVar6 & 1U) != 0)) {
-        FUN_8005062c(iVar6,iVar6);
+      bRam802075fd = (byte)(1 << iVar5) | bRam802075fd;
+      if ((iVar4 <= (int)(bVar2 + 1)) && (((int)(uint)bRam802075fe >> iVar5 & 1U) != 0)) {
+        if ((uRam80207228 & 0x10) != 0) {
+          FUN_8005062c(0x802021a4,iVar5);
+        }
+        FUN_80052720(iVar5);
+        return;
       }
     }
+    if ((uRam80207228 & 0x10) != 0) {
+      FUN_8005062c(0x802021b0,iVar5);
+    }
+    FUN_80052680(iVar5,0);
   }
-  FUN_8005062c(iVar6,iVar6);
-  FUN_80052680();
-                    /* WARNING: Could not recover jumptable at 0x8005287c. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

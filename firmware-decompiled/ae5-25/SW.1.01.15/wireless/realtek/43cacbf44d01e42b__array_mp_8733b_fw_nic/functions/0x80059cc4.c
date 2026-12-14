@@ -1,59 +1,24 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：将输入低字节加上基准索引，按 0x80 字节步长选择数据块，再按第二参数指定的字数逐个提交。
 // 名称：FUN_80059cc4
 // 地址：0x80059cc4
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80059d84) overlaps instruction at (ram,0x80059d82)
-    */
-
-undefined8 FUN_80059cc4(uint param_1,ushort param_2)
+void FUN_80059cc4(uint param_1,ushort param_2)
 
 {
-  code *pcVar1;
-  int extraout_v1;
-  undefined4 uVar2;
-  int iVar3;
-  ushort uVar4;
-  code *UNRECOVERED_JUMPTABLE;
-  undefined8 uVar5;
-  undefined4 *local_20;
+  undefined4 uVar1;
+  ushort uVar2;
+  undefined4 *puStack_20;
 
-  iVar3 = ((param_1 & 0xff) + (uint)*DAT_80201820) * 0x80;
-  local_20 = (undefined4 *)(iVar3 + DAT_80201480);
-  for (uVar4 = 0; uVar4 < param_2; uVar4 = uVar4 + 1) {
-    uVar2 = *local_20;
-    if (uVar4 == 0) {
-      pcVar1 = (code *)(*DAT_802004b0)(0x1998,0xffffffff,uVar2);
+  puStack_20 = (undefined4 *)(((param_1 & 0xff) + (uint)*pbRam80201820) * 0x80 + iRam80201480);
+  for (uVar2 = 0; uVar2 < param_2; uVar2 = uVar2 + 1) {
+    uVar1 = *puStack_20;
+    if (uVar2 == 0) {
+      (*pcRam802004b0)(0x1998,0xffffffff,uVar1);
     }
-    else {
-      pcVar1 = DAT_802004b0;
-    }
-    iVar3 = 0x1998;
-    (*pcVar1)(0x1998,0xffffffff,uVar2);
-    local_20 = (undefined4 *)(extraout_v1 + 4);
+    (*pcRam802004b0)(0x1998,0xffffffff,uVar1);
+    puStack_20 = puStack_20 + 1;
   }
-                    /* WARNING: Could not recover jumptable at 0x80059d4a. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  if (iVar3 == 0) {
-    uVar5 = (*UNRECOVERED_JUMPTABLE)();
-    return uVar5;
-  }
-  iRam8020a710 = iVar3;
-  if (iVar3 == 0x28) {
-    uRam80204c10 = 2;
-    return 0x380200000;
-  }
-  if (iVar3 == 0x50) {
-    uVar2 = 3;
-    uRam80204c10 = 3;
-  }
-  else {
-    uVar2 = 1;
-    if (iVar3 == 0x14) {
-      uRam80204c10 = 1;
-      return 0x380200000;
-    }
-  }
-  return CONCAT44(uVar2,&DAT_80200000);
+  return;
 }

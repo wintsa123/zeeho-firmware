@@ -1,61 +1,57 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x80206bdc 的字节，写入 s0+0x1ab3 指向的字节，比较 v1 与 2，调用映射外地址 0x80017660。
 // 名称：FUN_80058abc
 // 地址：0x80058abc
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80058abc(byte param_1)
 
 {
   int iVar1;
   byte bVar2;
-  uint uVar3;
-  int extraout_v1;
-  code *UNRECOVERED_JUMPTABLE;
-  undefined1 local_68 [32];
-  undefined4 local_48;
-  undefined4 local_44;
-  undefined4 local_40;
-  undefined4 local_3c;
-  undefined2 local_38;
-  byte local_36;
-  undefined1 local_35;
-  byte local_34;
-  uint local_18;
+  int iVar3;
+  uint uVar4;
+  undefined1 auStack_68 [32];
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined2 uStack_38;
+  byte bStack_36;
+  undefined1 uStack_35;
+  byte bStack_34;
+  uint uStack_18;
 
-  local_18 = DAT_80206bdc >> 1 & 0xf;
-  iVar1 = local_18 * 0xc;
-  if ((((&DAT_80206be8)[iVar1] & 0xf) == param_1) &&
+  uStack_18 = bRam80206bdc >> 1 & 0xf;
+  iVar1 = uStack_18 * 0xc;
+  if (((*(byte *)(iVar1 + -0x7fdf9418) & 0xf) == param_1) &&
      ((*(byte *)(iVar1 + -0x7fdf9415) >> 4 & 1) != 0)) {
     *(byte *)(iVar1 + -0x7fdf9415) = *(byte *)(iVar1 + -0x7fdf9415) & 0xef;
-    if (DAT_80200584 == 0) {
-      (*(code *)0x0)(param_1,0);
+    iVar3 = (*pcRam80200584)(param_1,0);
+    if (iVar3 == 0) {
       bVar2 = *(byte *)(iVar1 + -0x7fdf9419) >> 4;
       if (((bVar2 & 1) == 0) && (*(byte *)(iVar1 + -0x7fdf9415) >> 5 < 2)) {
         *(byte *)(iVar1 + -0x7fdf9415) = *(byte *)(iVar1 + -0x7fdf9415) | 0x10;
-        local_38 = func_0x80017660(&local_48,0,0x2c);
-        local_36 = bVar2 & 1;
-        local_35 = 0xff;
-        local_34 = (&DAT_80206be8)[iVar1] & 0xf;
-        local_48 = 0x8005927d;
-        local_44 = 0x8004ba99;
-        for (uVar3 = 0; uVar3 < 0x1c; uVar3 = uVar3 + 1) {
-          local_68[uVar3] = *(undefined1 *)((int)&local_38 + uVar3);
+        func_0x80017660(&uStack_48,0,0x2c);
+        bStack_36 = bVar2 & 1;
+        uStack_38 = *(undefined2 *)(iVar1 + -0x7fdf9414);
+        uStack_35 = 0xff;
+        bStack_34 = *(byte *)(iVar1 + -0x7fdf9418) & 0xf;
+        uStack_48 = 0x8005927d;
+        uStack_44 = 0x8004ba99;
+        for (uVar4 = 0; uVar4 < 0x1c; uVar4 = uVar4 + 1) {
+          auStack_68[uVar4] = *(undefined1 *)((int)&uStack_38 + uVar4);
         }
-        FUN_8004940c(0x8005927d,0x8004ba99,local_40,local_3c);
-        *(char *)(extraout_v1 * 0xc + -0x7fdf9415) =
-             *(char *)(extraout_v1 * 0xc + -0x7fdf9415) + ' ';
+        FUN_8004940c(0x8005927d,0x8004ba99,uStack_40,uStack_3c);
+        *(char *)(uStack_18 * 0xc + -0x7fdf9415) = *(char *)(uStack_18 * 0xc + -0x7fdf9415) + ' ';
       }
       else {
-        *(int *)(local_18 * 0x34 + -0x7fdf92dc) = *(int *)(local_18 * 0x34 + -0x7fdf92dc) + 1;
+        *(int *)(uStack_18 * 0x34 + -0x7fdf92dc) = *(int *)(uStack_18 * 0x34 + -0x7fdf92dc) + 1;
       }
     }
     else {
-      *(int *)(local_18 * 0x34 + -0x7fdf92e0) = *(int *)(local_18 * 0x34 + -0x7fdf92e0) + 1;
+      *(int *)(uStack_18 * 0x34 + -0x7fdf92e0) = *(int *)(uStack_18 * 0x34 + -0x7fdf92e0) + 1;
     }
   }
-                    /* WARNING: Could not recover jumptable at 0x80058bf6. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

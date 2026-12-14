@@ -1,69 +1,82 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：BW2231 内嵌 QCA 补丁 0x21252，以索引同时访问 0x48 和 8 字节记录，检查标志并用地址字段查询编号，按结果更新对应项目。
 // 名称：FUN_000a99c6
 // 地址：0xa99c6
 // 组件：libbt-ipc.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// BW2231 内嵌 QCA 补丁 0x21252 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000a99c6(int param_1)
 
 {
   byte bVar1;
-  int iVar2;
-  undefined4 uVar3;
-  int iVar4;
+  int *piVar2;
+  int *piVar3;
+  undefined2 *puVar4;
   int iVar5;
-  int iVar6;
+  undefined4 uVar6;
+  int iVar7;
+  int iVar8;
+  int iVar9;
+  int iVar10;
 
-  iVar6 = param_1 * 0x48 + _DAT_00000704;
-  iVar5 = 0xff;
+  piVar3 = _DAT_000213c0;
+  iVar10 = param_1 * 0x48 + *_DAT_00021364;
+  iVar9 = 0xff;
   param_1 = param_1 * 8;
-  if ((((DAT_00002dac == '\0') || (-1 < (int)((uint)*(byte *)(param_1 + 0xc4797) << 0x1e))) ||
-      (iVar5 = (*(code *)0xf85f6d56)(iVar6 + 0x37,*(undefined1 *)(iVar6 + 0x36)), iVar5 == 0xff)) ||
-     (iVar2 = thunk_EXT_FUN_10097c68(_DAT_00002da4 + iVar5 * 0x30,0x1009afb6,0x10), iVar2 == 0)) {
-    bVar1 = *(byte *)(param_1 + 0xc4797);
-    *(byte *)(iVar6 + 0x28) = bVar1 & 1;
+  if (((((char)_DAT_00021350[2] == '\0') ||
+       (-1 < (int)((uint)*(byte *)(param_1 + *_DAT_000213c0 + 7) << 0x1e))) ||
+      (iVar9 = (*(code *)*_DAT_000213e4)(iVar10 + 0x37,*(undefined1 *)(iVar10 + 0x36)),
+      iVar9 == 0xff)) ||
+     (iVar5 = func_0x00027424(*_DAT_00021350 + iVar9 * 0x30,_DAT_000213c8,0x10), iVar5 == 0)) {
+    bVar1 = *(byte *)(param_1 + *piVar3 + 7);
+    *(byte *)(iVar10 + 0x28) = bVar1 & 1;
+    puVar4 = _DAT_0002169c;
     if ((bVar1 & 1) == 0) {
-      *(undefined2 *)(iVar6 + 0x30) = _DAT_00002414;
-      *(undefined2 *)(iVar6 + 0x32) = _DAT_00002416;
-      *(undefined2 *)(iVar6 + 0x34) = _DAT_00002418;
+      *(undefined2 *)(iVar10 + 0x30) = *_DAT_0002169c;
+      *(undefined2 *)(iVar10 + 0x32) = puVar4[1];
+      *(undefined2 *)(iVar10 + 0x34) = puVar4[2];
     }
     else {
-      thunk_EXT_FUN_10099b0a(iVar6 + 0x30,iVar6 + 0x3d);
+      func_0x00027418(iVar10 + 0x30,iVar10 + 0x3d);
     }
   }
   else {
-    *(undefined1 *)(iVar6 + 0x28) = 1;
-    thunk_EXT_FUN_10099b0a(iVar6 + 0x30,iVar5 * 6 + 0xc4794);
+    *(undefined1 *)(iVar10 + 0x28) = 1;
+    func_0x00027418(iVar10 + 0x30,iVar9 * 6 + *_DAT_000213cc);
   }
-  uVar3 = thunk_EXT_FUN_100035dc(iVar6 + 0x30);
-  thunk_EXT_FUN_100977a4(0x5a30,0x78,"Setup AdvAddr:%s",uVar3);
-  if ((int)((uint)_DAT_0000127c << 0x1e) < 0) {
-    (*(code *)0x23008300)(3,1,0x5a30);
+  uVar6 = func_0x000277b4(iVar10 + 0x30);
+  func_0x00027238(_DAT_000213fc,0x78,0x213e8,uVar6);
+  iVar5 = _DAT_00021400;
+  if ((int)((uint)*(ushort *)(_DAT_00021400 + 8) << 0x1e) < 0) {
+    (*(code *)*_DAT_00021404)(3,1,_DAT_000213fc);
   }
-  if ((*(char *)(iVar6 + 0x27) != '\x04') && (*(char *)(iVar6 + 0x27) != '\x01')) {
+  if ((*(char *)(iVar10 + 0x27) != '\x04') && (*(char *)(iVar10 + 0x27) != '\x01')) {
     return;
   }
-  if (iVar5 != 0xff) {
-    iVar2 = iVar5 * 0x30 + 0x10;
-    iVar4 = thunk_EXT_FUN_10097c68(_DAT_00002da4 + iVar2,0x1009afb6,0x10);
-    if (iVar4 != 0) {
-      *(undefined1 *)(param_1 + 0xc4796) = 1;
-      iVar6 = iVar5 * 0x30 + 0x20;
-      thunk_EXT_FUN_1003826a(_DAT_00002da4 + iVar2,_DAT_00002da4 + iVar6);
-      iVar6 = _DAT_00002da4 + iVar6;
-      goto LAB_000a9bb6;
+  if (iVar9 != 0xff) {
+    iVar7 = iVar9 * 0x30 + 0x10;
+    iVar8 = func_0x00027424(*_DAT_00021350 + iVar7,_DAT_000213c8,0x10);
+    if (iVar8 != 0) {
+      *(undefined1 *)(param_1 + *piVar3 + 6) = 1;
+      piVar2 = _DAT_00021350;
+      iVar10 = iVar9 * 0x30 + 0x20;
+      func_0x000277c0(*_DAT_00021350 + iVar7,*_DAT_00021350 + iVar10);
+      iVar10 = *piVar2 + iVar10;
+      iVar9 = *piVar3;
+      goto LAB_00021442;
     }
   }
-  *(undefined1 *)(param_1 + 0xc4796) = *(undefined1 *)(iVar6 + 0x36);
-  iVar6 = iVar6 + 0x37;
-LAB_000a9bb6:
-  thunk_EXT_FUN_10099b0a(param_1 + 0xc4790,iVar6);
-  uVar3 = thunk_EXT_FUN_100035dc(param_1 + 0xc4790);
-  thunk_EXT_FUN_100977a4(0x5a30,0x78,"Setup DirectAddr:%s",uVar3);
-  if ((int)((uint)_DAT_0000127c << 0x1e) < 0) {
-    (*(code *)0x23008300)(3,1,0x5a30);
+  *(undefined1 *)(param_1 + *piVar3 + 6) = *(undefined1 *)(iVar10 + 0x36);
+  iVar9 = *piVar3;
+  iVar10 = iVar10 + 0x37;
+LAB_00021442:
+  func_0x00027418(param_1 + iVar9,iVar10);
+  uVar6 = func_0x000277b4(param_1 + *piVar3);
+  func_0x00027238(_DAT_000216b4,0x78,0x216a0,uVar6);
+  if ((int)((uint)*(ushort *)(iVar5 + 8) << 0x1e) < 0) {
+    (*(code *)*_DAT_000216b8)(3,1,_DAT_000216b4);
   }
   return;
 }

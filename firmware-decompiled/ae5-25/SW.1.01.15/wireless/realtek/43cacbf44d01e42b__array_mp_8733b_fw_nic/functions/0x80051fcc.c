@@ -1,64 +1,58 @@
-// 功能：功能未能确认；可见对 func_0x8001778c 的调用。
+// 功能：功能未能确认。向 0x802079aa 写入半字，向 0x80207a52 写入半字，按比较结果决定是否转到 0x8005201e，调用映射外地址 0x8001778c。
 // 名称：FUN_80051fcc
 // 地址：0x80051fcc
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80051fcc(void)
 
 {
-  int iVar1;
-  code *pcVar2;
-  undefined2 *puVar3;
-  undefined1 *extraout_v1;
-  undefined *puVar4;
-  undefined1 *puVar5;
-  undefined4 local_d0;
-  undefined4 local_cc;
-  undefined2 local_c8;
+  undefined2 *puVar1;
+  undefined1 *puVar2;
+  undefined4 uStack_d0;
+  undefined4 uStack_cc;
+  undefined2 uStack_c8;
   undefined1 auStack_c4 [84];
   undefined1 auStack_70 [88];
-  undefined4 local_18;
+  undefined1 *puStack_18;
 
-  puVar4 = &DAT_80200000;
-  func_0x8001778c(auStack_c4,&DAT_80200000,0x54);
-  iVar1 = func_0x8001778c(auStack_70,puVar4 + 0xf6c,0x54);
-  local_d0 = *(undefined4 *)(iVar1 + 0xf60);
-  local_cc = *(undefined4 *)(iVar1 + 0xf64);
-  local_c8 = *(undefined2 *)(iVar1 + 0xf68);
-  puVar5 = &DAT_80207600;
-  local_18 = 0x80207900;
+  func_0x8001778c(auStack_c4,0x80200fc0,0x54);
+  func_0x8001778c(auStack_70,0x80200f6c,0x54);
+  uStack_d0 = uRam80200f60;
+  puVar2 = (undefined1 *)0x80207600;
+  uStack_cc = uRam80200f64;
+  uStack_c8 = uRam80200f68;
+  puStack_18 = (undefined1 *)0x80207900;
   do {
-    puVar5[7] = puVar5[7] & 0xf0;
-    puVar5[8] = puVar5[8] & 0xe0 | 0x69;
-    puVar5[1] = 0;
-    puVar5[2] = 0;
-    puVar5[0x19] = 0;
-    puVar5[0xf] = puVar5[0xf] & 0xcf;
-    puVar5[10] = 0;
-    *(undefined2 *)(puVar5 + 0x14) = 0;
-    puVar5[0x1a] = puVar5[0x1a] & 0x9d;
-    puVar5[0xc] = puVar5[0xc] & 0x7c | 4;
-    puVar5[0xd] = puVar5[0xd] & 0xfe;
-    puVar5[0x1f] = 0;
-    puVar5[0x2e] = 0;
-    *puVar5 = 0x33;
-    puVar5[6] = 0x33;
-    puVar5[0x28] = 1;
-    pcVar2 = (code *)(*DAT_80200174)(puVar5 + 0x21,0xff,2);
-    (*pcVar2)(puVar5 + 0x23,0,2);
-    puVar5 = puVar5 + 0x30;
-  } while (puVar5 != extraout_v1);
+    puVar2[7] = puVar2[7] & 0xf0;
+    puVar2[8] = puVar2[8] & 0xe0 | 0x69;
+    puVar2[1] = 0;
+    puVar2[2] = 0;
+    puVar2[0x19] = 0;
+    puVar2[0xf] = puVar2[0xf] & 0xcf;
+    puVar2[10] = 0;
+    *(undefined2 *)(puVar2 + 0x14) = 0;
+    puVar2[0x1a] = puVar2[0x1a] & 0x9d;
+    puVar2[0xc] = puVar2[0xc] & 0x7c | 4;
+    puVar2[0xd] = puVar2[0xd] & 0xfe;
+    puVar2[0x1f] = 0;
+    puVar2[0x2e] = 0;
+    *puVar2 = 0x33;
+    puVar2[6] = 0x33;
+    puVar2[0x28] = 1;
+    (*pcRam80200174)(puVar2 + 0x21,0xff,2);
+    (*pcRam80200174)(puVar2 + 0x23,0,2);
+    puVar2 = puVar2 + 0x30;
+  } while (puVar2 != puStack_18);
   FUN_80051f60();
-  pcVar2 = (code *)(*DAT_80200178)(0x80207900,auStack_70,0x54);
-  pcVar2 = (code *)(*pcVar2)(0x80207954,auStack_c4,0x54);
-  iVar1 = (*pcVar2)(0x80207afa,&local_d0,10);
-  puVar3 = (undefined2 *)(iVar1 + 0x79aa);
+  (*pcRam80200178)(0x80207900,auStack_70,0x54);
+  (*pcRam80200178)(0x80207954,auStack_c4,0x54);
+  (*pcRam80200178)(0x80207afa,&uStack_d0,10);
+  puVar1 = (undefined2 *)0x802079aa;
   do {
-    *puVar3 = 10;
-    puVar3[0x54] = 0;
-    puVar3 = puVar3 + 1;
-  } while (puVar3 != (undefined2 *)0x80207a52);
-                    /* WARNING: Treating indirect jump as return */
+    *puVar1 = 10;
+    puVar1[0x54] = 0;
+    puVar1 = puVar1 + 1;
+  } while (puVar1 != (undefined2 *)0x80207a52);
   return;
 }

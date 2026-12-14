@@ -1,59 +1,54 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x132f4 get_addr_from_random，检查本地地址文件，按存在与否读取已有地址或生成并保存地址。
 // 名称：FUN_00334812
 // 地址：0x334812
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x232f4。
 void FUN_00334812(undefined1 *param_1)
 
 {
   int iVar1;
   int iVar2;
-  int iVar3;
+  ssize_t sVar3;
   undefined4 local_1c [2];
 
   local_1c[0] = 0;
-  FUN_003281cc(0x2cb482b);
-  FUN_003281cc(0x2c94833);
-  iVar1 = FUN_00327bc8(0x2c9483d,0);
+  print_step_time("radom 1");
+  print_step_time("radom 2");
+  iVar1 = access("/data/.goc_addr",0);
   if (iVar1 != 0) {
-    iVar1 = FUN_00327674(0x697484b,0x42);
+    iVar1 = open("/data/.goc_addr",0x42);
     if (iVar1 == -1) {
-      iVar2 = FUN_00327b48();
+      iVar2 = driver_get_log_level();
       if (0 < iVar2) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_1903482e,0x164f486b,0x2ab4867);
+        fprintf(stderr,"[GOC-E] create addr file error%s","\n");
       }
     }
     else {
-      iVar2 = FUN_00327b48();
+      iVar2 = driver_get_log_level();
       if (0 < iVar2) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_1903482e,0x58b4887,0x2b34883);
+        fprintf(stderr,"[GOC-E] create addr file success%s","\n");
       }
     }
-    local_1c[0] = FUN_003279a0();
-    iVar2 = FUN_00327b9c(iVar1,local_1c,4);
-    if ((iVar2 != 4) && (iVar3 = FUN_00327b44(), 0 < iVar3)) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_092f4833,0x29d48c1,4,iVar2,0x29d48b7);
+    local_1c[0] = get_goc_random();
+    sVar3 = write(iVar1,local_1c,4);
+    if ((sVar3 != 4) && (iVar2 = driver_get_log_level(), 0 < iVar2)) {
+      fprintf(stderr,"[GOC-E] toaddr file write : %d,written:%d\n%s",4,sVar3,"");
     }
-    FUN_00327f38(iVar1);
-    FUN_00327af0(10);
+    close(iVar1);
+    usleep(10);
   }
-  iVar1 = FUN_00327674(0x15df48d7,0);
+  iVar1 = open("/data/.goc_addr",0);
   if (iVar1 == -1) {
-    iVar1 = FUN_00327b48();
+    iVar1 = driver_get_log_level();
     if (0 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_1903482e,0x15b748f7,0x29748f3);
+      fprintf(stderr,"[GOC-E] open addr file err7%s","\n");
     }
   }
   else {
-    iVar2 = FUN_00327b90(iVar1,local_1c,4);
-    if (iVar2 == 4) {
+    sVar3 = read(iVar1,local_1c,4);
+    if (sVar3 == 4) {
       *param_1 = 0;
       param_1[1] = (char)local_1c[0];
       param_1[4] = (char)((uint)local_1c[0] >> 8);
@@ -62,15 +57,14 @@ void FUN_00334812(undefined1 *param_1)
       param_1[5] = 0;
       param_1[6] = 0xd;
       param_1[7] = 0;
-      FUN_00327f38(iVar1);
+      close(iVar1);
     }
     else {
-      iVar2 = FUN_00327b48();
+      iVar2 = driver_get_log_level();
       if (0 < iVar2) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_1903482e,0xb5a3491f,0x28f491b);
+        fprintf(stderr,"[GOC-E] read addr file error%s","\n");
       }
-      FUN_00327f38(iVar1);
+      close(iVar1);
     }
   }
   return;

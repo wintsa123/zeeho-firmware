@@ -1,20 +1,24 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x432c6，将 +0x105 的值限制在 0x10250 指定的上限内，再缓存 +0x2c0 的半字并清理三个计数。
 // 名称：FUN_00419e64
 // 地址：0x419e64
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x432c6 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00419e64(int param_1)
 
 {
-  if (DAT_02500001 < *(byte *)(param_1 + 0x105)) {
-    *(byte *)(param_1 + 0x105) = DAT_02500001;
+  undefined2 *puVar1;
+
+  if (*_DAT_00043314 < *(byte *)(param_1 + 0x105)) {
+    *(byte *)(param_1 + 0x105) = *_DAT_00043314;
   }
-  _DAT_01630005 = *(undefined2 *)(param_1 + 0x2c0);
-  _DAT_01630007 = 0;
-  _DAT_0163000b = 0;
-  _DAT_01630009 = 0;
+  puVar1 = _DAT_00043300;
+  *_DAT_00043300 = *(undefined2 *)(param_1 + 0x2c0);
+  puVar1[1] = 0;
+  puVar1[3] = 0;
+  puVar1[2] = 0;
   return;
 }

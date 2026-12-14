@@ -1,28 +1,27 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x9698，按模块号和配置类型选择服务地址，部分类型读取可变的地址缓冲区。
 // 名称：FUN_0032abb6
 // 地址：0x32abb6
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-undefined4 FUN_0032abb6(void)
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x19698。
+char * FUN_0032abb6(void)
 
 {
   int iVar1;
 
-  iVar1 = FUN_00327ef0();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x80f1) {
-    return 0x7c3eac91;
+    return "pwdserverqz.goodocom.com";
   }
-  iVar1 = FUN_00327ef0();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x8002) {
-    return 0x7c36ac99;
+    return "pwdserverqz.goodocom.com";
   }
-  iVar1 = FUN_00327ce0();
-  if (((iVar1 == 0xae) || (iVar1 = FUN_00327ce0(), iVar1 == 0xaa)) ||
-     (iVar1 = FUN_00327ce0(), iVar1 == 0xa9)) {
-    return _DAT_7c46abff;
+  iVar1 = get_enc_pwdtype();
+  if (((iVar1 == 0xae) || (iVar1 = get_enc_pwdtype(), iVar1 == 0xaa)) ||
+     (iVar1 = get_enc_pwdtype(), iVar1 == 0xa9)) {
+    return DAT_00131244;
   }
-  return 0xb5a2ac6f;
+  return "pwdserver.goodocom.com";
 }

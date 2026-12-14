@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x3a82c，通过 0x1520c 槽识别操作码，对 0x2034 等类型结合输入长度和返回编号选择处理分支。
 // 名称：FUN_004113ca
 // 地址：0x4113ca
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x3a82c 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_004113ca(int param_1,ushort *param_2)
@@ -18,37 +19,39 @@ undefined4 FUN_004113ca(int param_1,ushort *param_2)
   short sVar8;
   short sVar7;
 
-  iVar2 = (*_DAT_520c0001)(*param_2);
+  iVar2 = (*(code *)*_DAT_0003a974)(*param_2);
   if (iVar2 != 0) {
     uVar3 = (uint)*param_2;
-    iVar2 = uVar3 + 0xdfcbffff;
-    if (uVar3 == 0x20340001) {
+    iVar2 = uVar3 - _DAT_0003a978;
+    if (uVar3 == _DAT_0003a978) {
       if (*(char *)(param_1 + 2) == '\x04') {
-        thunk_EXT_FUN_b403100a(param_1 + 4,param_1 + 3,4);
+        func_0x00055d7c(param_1 + 4,param_1 + 3,4);
         return 0;
       }
       return 0x12;
     }
-    if (uVar3 < 0x20340002) {
-      if (uVar3 != 0xfbbc0000) {
-        if (-0x4440000 < (int)uVar3) {
-          if (uVar3 == 0xbe20001) {
+    if ((int)uVar3 < (int)_DAT_0003a978) {
+      if (uVar3 != _DAT_0003a97c) {
+        if ((int)_DAT_0003a97c <= (int)uVar3) {
+          iVar2 = (uVar3 - _DAT_0003a97c) + _DAT_0003a988;
+          if (iVar2 == 0) {
             if (*(char *)(param_1 + 2) == '\0') {
               return 0;
             }
           }
           else {
-            if (uVar3 != 0x1c080002) goto LAB_0041142e;
+            if (iVar2 + _DAT_0003a98c != 0) goto LAB_0003a890;
             if (*(char *)(param_1 + 2) == '\x03') {
-              thunk_EXT_FUN_b403100a(param_1 + 4,param_1 + 3,3);
+              func_0x00055d7c(param_1 + 4,param_1 + 3,3);
               return 0;
             }
           }
           return 0x12;
         }
-        if (((uVar3 != 0x4440000) && (uVar3 != 0x7e10001)) && (uVar3 != 0x7e10002)) {
-LAB_0041142e:
-          uVar4 = thunk_EXT_FUN_b4031006(param_1,param_2);
+        if (((uVar3 + _DAT_0003a980 != 0) &&
+            (iVar2 = uVar3 + _DAT_0003a980 + _DAT_0003a984, iVar2 != 0)) && (iVar2 != 1)) {
+LAB_0003a890:
+          uVar4 = func_0x00055d70(param_1,param_2);
           return uVar4;
         }
       }
@@ -90,14 +93,14 @@ LAB_0041142e:
           }
         }
         else {
-          if (iVar2 != 0x10) goto LAB_0041142e;
+          if (iVar2 != 0x10) goto LAB_0003a890;
           if (*(char *)(param_1 + 2) != '\x0e') {
             return 0x92;
           }
         }
         return 0;
       }
-      if ((iVar2 != 0x2a) && (iVar2 != 0x2b)) goto LAB_0041142e;
+      if ((iVar2 != 0x2a) && (iVar2 != 0x2b)) goto LAB_0003a890;
     }
   }
   return 1;

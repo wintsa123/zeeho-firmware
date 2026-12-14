@@ -1,16 +1,15 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80204a74 的字节，按 v0 是否为零选择路径，经 0x80207390 回调。
 // 名称：FUN_80033758
 // 地址：0x80033758
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80033774) overlaps instruction at (ram,0x80033772)
-    */
-
+// 执行地址 0x80103758。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80033758(void)
 
 {
-  (*DAT_80207390)();
-                    /* WARNING: Treating indirect jump as return */
+  if ((bRam80204a74 & 4) != 0) {
+    (*pcRam80207390)();
+  }
   return;
 }

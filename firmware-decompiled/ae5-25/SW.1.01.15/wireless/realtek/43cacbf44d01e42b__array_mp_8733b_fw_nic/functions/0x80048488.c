@@ -1,19 +1,14 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：只在所读状态字节的位 0 置位时，经 0x80200710 槽发送数值 7。
 // 名称：FUN_80048488
 // 地址：0x80048488
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Control flow encountered bad instruction data */
-/* WARNING: Instruction at (ram,0x800484a6) overlaps instruction at (ram,0x800484a4)
-    */
-
-void FUN_80048488(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+void FUN_80048488(void)
 
 {
-  undefined4 unaff_retaddr;
-
-  (*DAT_80200710)(7,param_2,param_3,unaff_retaddr);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  if ((bRam80206bc4 & 1) != 0) {
+    (*pcRam80200710)(7);
+  }
+  return;
 }

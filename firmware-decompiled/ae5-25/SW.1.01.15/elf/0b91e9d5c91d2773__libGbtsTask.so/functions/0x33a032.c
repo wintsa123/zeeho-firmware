@@ -1,36 +1,38 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x18b14，检查 HCI 事件类型，对 0x0e 事件读取 +3 的操作码并与当前内部命令比较。
 // 名称：FUN_0033a032
 // 地址：0x33a032
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-bool FUN_0033a032(char *param_1)
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x28b14。
+bool FUN_0033a032(byte *param_1)
 
 {
-  char cVar1;
-  short sVar2;
+  byte bVar1;
+  ushort uVar2;
   int iVar3;
   bool bVar4;
 
-  cVar1 = *param_1;
-  if (cVar1 == '\x0e') {
-    sVar2 = *(short *)(param_1 + 3);
-    iVar3 = FUN_00327b44();
+  bVar1 = *param_1;
+  if (bVar1 == 0xe) {
+    uVar2 = *(ushort *)(param_1 + 3);
+    iVar3 = driver_get_log_level();
     if (1 < iVar3) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_3e8c5f3c,0xc4e1a098,0xc459a094,_DAT_fb81a088,sVar2,0xbe45a088);
+      fprintf(stdout,"[GOC-D] %s internal_command.opcode = %04X opcode = %04x%s",
+              "internal_command_event_match",(uint)DAT_001386b4,(uint)uVar2,"\n");
     }
-    bVar4 = _DAT_fb61a0a8 == sVar2;
+    bVar4 = (uint)DAT_001386b4 == (uint)uVar2;
   }
   else {
-    iVar3 = FUN_00327b48();
-    if (0 < iVar3) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_3ec05f3c,0xc4eda064,0xc48da060,cVar1,0xbe79a054);
+    iVar3 = driver_get_log_level();
+    if (iVar3 < 1) {
+      bVar4 = false;
     }
-    bVar4 = false;
+    else {
+      fprintf(stderr,"[GOC-E] %s: Unhandled event type %02X%s","internal_command_event_match",
+              (uint)bVar1,"\n");
+      bVar4 = false;
+    }
   }
   return bVar4;
 }

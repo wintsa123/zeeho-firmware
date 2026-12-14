@@ -1,22 +1,20 @@
-// 功能：功能未能确认；通过 iVar1 + 0x72b8 处的函数指针间接调用。
+// 功能：功能未能确认。读取 0x802072b8 的字，写入 v1+0x10 指向的字节，调用 0x8010781c。
 // 名称：FUN_80107a44
 // 地址：0x80107a44
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-void FUN_80107a44(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+// 执行地址 0x80037a44。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_80107a44(void)
 
 {
-  int iVar1;
-  undefined4 unaff_retaddr;
-  undefined1 local_18 [2];
+  undefined1 auStack_18 [2];
   undefined1 auStack_16 [12];
-  undefined2 local_a;
+  undefined2 uStack_a;
 
-  local_18[0] = 0x1a;
-  local_a = 5;
-  iVar1 = FUN_8003781c(auStack_16);
-  (**(code **)(iVar1 + 0x72b8))(local_18,param_2,param_3,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  auStack_18[0] = 0x1a;
+  uStack_a = 5;
+  FUN_8010781c(auStack_16);
+  (*pcRam802072b8)(auStack_18);
   return;
 }

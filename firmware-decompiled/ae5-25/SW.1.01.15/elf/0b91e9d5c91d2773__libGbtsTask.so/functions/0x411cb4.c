@@ -1,20 +1,24 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x3b116，按 +0x45、全局模式和关联项状态选择附加处理，以对象编号查表后再转交原函数。
 // 名称：FUN_00411cb4
 // 地址：0x411cb4
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x3b116 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00411cb4(int param_1,undefined4 param_2)
 
 {
   if (*(char *)(param_1 + 0x45) != '\x03') {
-    DAT_78c40001 = 5;
+    *_DAT_0003b298 = 5;
   }
-  if ((int)((uint)DAT_85dc001e << 0x1e) < 0) {
-    if (*(char *)((uint)*(byte *)(*(int *)(param_1 + 0x14) + 0x1f2) * 0x50 + 0x7c8004d) != '\0') {
+  if ((int)((uint)*(byte *)(_DAT_0003b29c + 0x1d) << 0x1e) < 0) {
+    if (*(char *)((uint)*(byte *)(*(int *)(param_1 + 0x14) + 0x1f2) * 0x50 + _DAT_0003b2a0 + 0x48)
+        != '\0') {
       FUN_00419c4c();
     }
   }
-  thunk_EXT_FUN_b4031006(param_1,param_2);
+  func_0x00055db8(param_1,param_2);
   return;
 }

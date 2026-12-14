@@ -1,49 +1,49 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：更新指定速率索引对应的单字节发射增益字段。
 // 名称：FUN_80039ce4
 // 地址：0x80039ce4
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-void FUN_80039ce4(uint *param_1,uint param_2,int param_3,uint param_4)
+// 执行地址 0x80109ce4。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+undefined4 FUN_80039ce4(uint *param_1,uint param_2,int param_3,uint param_4)
 
 {
   uint uVar1;
-  uint uVar2;
+  undefined4 uVar2;
   uint uVar3;
   uint uVar4;
-  uint uVar5;
-  code *UNRECOVERED_JUMPTABLE;
-  uint uVar6;
+  uint uStack_20;
+  uint uStack_1c;
 
-  uVar4 = param_4 & 0xff;
-  uVar1 = param_4 & 0xfc;
-  if ((param_3 == 0) && (uVar4 < 0x54)) {
-    uVar5 = 0;
-    uVar6 = 0;
-    uVar3 = uVar1;
+  uVar3 = param_4 & 0xff;
+  if ((param_3 == 0) && (uVar3 < 0x54)) {
+    uVar4 = 0;
+    uStack_20 = 0;
+    uStack_1c = param_4 & 0xfc;
     do {
-      uVar2 = uVar5 & 0xff ^ param_4 & 3;
-      if (uVar2 == 0) {
-        uVar2 = param_2 & 0x3f;
+      if ((uVar4 & 0xff) == (param_4 & 3)) {
+        uVar1 = param_2 & 0x3f;
       }
-      uVar6 = uVar6 | uVar2 << ((uVar5 & 3) << 3);
-      uVar5 = uVar5 + 1;
-      uVar3 = uVar3 + 1 & 0xff;
-    } while (uVar5 != 4);
-    (*DAT_802074d0)(param_1,0xffffffff,uVar6);
-    if ((_DAT_8003e370 & *param_1) != 0) {
-                    /* WARNING: Subroutine does not return */
-      FUN_801064d4(0x8003f1e0,0x8003e028,0,uVar4,uVar4 + 0x1d00,param_2,uVar6,uVar3,uVar1);
+      else {
+        uVar1 = FUN_80039c04(param_1,0,uStack_1c);
+      }
+      uStack_20 = uStack_20 | uVar1 << ((uVar4 & 3) << 3);
+      uVar4 = uVar4 + 1;
+      uStack_1c = uStack_1c + 1 & 0xff;
+    } while (uVar4 != 4);
+    (*pcRam802074d0)((param_4 & 0xfc) + 0x1d00,0xffffffff,uStack_20);
+    uVar2 = 1;
+    if ((uRam8003e370 & *param_1) != 0) {
+      FUN_800364d4(0x8003f1e0,0x8003e028,0,uVar3,uVar3 + 0x1d00,param_2);
+      uVar2 = 1;
     }
   }
-  else if ((_DAT_8003e370 & *param_1) != 0) {
-                    /* WARNING: Subroutine does not return */
-    FUN_801064d4(0x8003f1c0,0x8003e028);
+  else {
+    uVar2 = 0;
+    if ((uRam8003e370 & *param_1) != 0) {
+      FUN_800364d4(0x8003f1c0,0x8003e028);
+      uVar2 = 0;
+    }
   }
-                    /* WARNING: Could not recover jumptable at 0x80039dc6. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
-  return;
+  return uVar2;
 }

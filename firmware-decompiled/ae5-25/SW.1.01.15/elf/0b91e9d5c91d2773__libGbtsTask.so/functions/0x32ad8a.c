@@ -1,29 +1,28 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x986c，读取设备序列号文件，检查内容后将结果复制到调用方缓冲，打开失败时返回全 1。
 // 名称：FUN_0032ad8a
 // 地址：0x32ad8a
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-undefined4 FUN_0032ad8a(undefined4 param_1)
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x1986c。
+undefined4 FUN_0032ad8a(char *param_1)
 
 {
   char cVar1;
   bool bVar2;
   int iVar3;
   undefined4 uVar4;
-  int iVar5;
+  size_t sVar5;
   char local_4c [56];
 
-  iVar3 = FUN_00327670(0x7c78adad,0);
+  iVar3 = open("/sys/class/ak/source/serialno",0);
   if (iVar3 == -1) {
-    iVar3 = FUN_00327b44();
+    iVar3 = driver_get_log_level();
     if (iVar3 < 1) {
       uVar4 = 0xffffffff;
     }
     else {
-      FUN_00328010(*_DAT_82dcadac,0x7c78adc1,0xa084adb8);
+      fprintf(stderr,"[GOC-E] open file error7\n%s","");
       uVar4 = 0xffffffff;
     }
   }
@@ -78,15 +77,15 @@ undefined4 FUN_0032ad8a(undefined4 param_1)
     local_4c[0x2f] = '\0';
     local_4c[0x30] = '\0';
     local_4c[0x31] = '\0';
-    FUN_00327b8c(iVar3,local_4c,100);
-    FUN_00327f38(iVar3);
-    iVar3 = FUN_00327d24(local_4c);
-    if (iVar3 == 0 || 0x32 < iVar3) {
+    read(iVar3,local_4c,100);
+    close(iVar3);
+    sVar5 = strlen(local_4c);
+    if (sVar5 == 0 || 0x32 < (int)sVar5) {
       uVar4 = 0xffffffff;
     }
     else {
-      for (iVar5 = 0; iVar5 < iVar3; iVar5 = iVar5 + 1) {
-        cVar1 = local_4c[iVar5];
+      for (iVar3 = 0; iVar3 < (int)sVar5; iVar3 = iVar3 + 1) {
+        cVar1 = local_4c[iVar3];
         if ((byte)(cVar1 + 0x9fU) < 0x1a) {
           bVar2 = true;
         }
@@ -103,13 +102,15 @@ undefined4 FUN_0032ad8a(undefined4 param_1)
           return 0xffffffff;
         }
       }
-      FUN_00327e20(param_1,local_4c);
-      iVar3 = FUN_00327b44();
-      if (0 < iVar3) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_82dcadac,0xb56aae73,param_1,0xb064ae6d);
+      strcpy(param_1,local_4c);
+      iVar3 = driver_get_log_level();
+      if (iVar3 < 1) {
+        uVar4 = 0;
       }
-      uVar4 = 0;
+      else {
+        fprintf(stderr,"[GOC-E] serial:%s%s",param_1,"\n");
+        uVar4 = 0;
+      }
     }
   }
   return uVar4;

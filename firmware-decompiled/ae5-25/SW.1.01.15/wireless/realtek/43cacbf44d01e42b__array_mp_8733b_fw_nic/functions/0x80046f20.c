@@ -1,20 +1,27 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。写入 v1+0x10 指向的字节，比较 s0 与 1，调用 0x80046dc8。
 // 名称：FUN_80046f20
 // 地址：0x80046f20
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80046f66) overlaps instruction at (ram,0x80046f62)
-    */
-
-void FUN_80046f20(undefined4 param_1,char param_2)
+void FUN_80046f20(undefined4 param_1,char param_2,undefined1 param_3,undefined4 param_4,
+                 undefined2 param_5)
 
 {
-  undefined4 unaff_retaddr;
-  char local_10 [8];
+  char acStack_10 [8];
 
-  local_10[0] = param_2;
-  FUN_80046d70(param_1,2,local_10,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  acStack_10[0] = param_2;
+  if (param_2 == '\x01') {
+    FUN_80046e50(param_1,param_3,param_4,param_5);
+  }
+  else if (param_2 == '\0') {
+    FUN_80046dc8(param_1,param_3,param_4);
+  }
+  else if (param_2 == -2) {
+    FUN_80046e6c(param_1,param_3,param_4);
+  }
+  else {
+    FUN_80046d70(param_1,2,acStack_10,1);
+  }
   return;
 }

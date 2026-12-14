@@ -1,19 +1,18 @@
-// 功能：功能未能确认。
+// 功能：功能未能确认。读取 0x80201bd4 的字，比较 v1 与 1，经 0x8020073c 回调。
 // 名称：FUN_8004cf54
 // 地址：0x8004cf54
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-undefined4 FUN_8004cf54(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+void FUN_8004cf54(void)
 
 {
   uint uVar1;
   uint uVar2;
   undefined4 uVar3;
-  undefined4 unaff_retaddr;
 
-  uVar2 = *DAT_80201bd4 >> 0x14 & 3;
-  uVar1 = *DAT_802017d4 >> 0xc & 3;
+  uVar2 = *puRam80201bd4 >> 0x14 & 3;
+  uVar1 = *puRam802017d4 >> 0xc & 3;
   if (uVar2 == 1) {
     if (1 < uVar1) {
       if (uVar1 != 2) goto LAB_8004cfaa;
@@ -38,7 +37,6 @@ LAB_8004cfaa:
   }
   uVar3 = 0x14;
 LAB_8004cfac:
-  (*DAT_8020073c)(uVar3,param_2,param_3,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
-  return 0x80060000;
+  (*pcRam8020073c)(uVar3);
+  return;
 }

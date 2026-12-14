@@ -1,25 +1,22 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x15420，分配输入长度加 0x11 的帧缓冲，填写长度和半字字段并循环写串口，短写时从已发送位置继续。
 // 名称：FUN_0033693e
 // 地址：0x33693e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x25420。
 void FUN_0033693e(int param_1,undefined4 param_2,int param_3,uint param_4,undefined2 param_5,
                  undefined2 param_6)
 
 {
   undefined1 *puVar1;
-  int iVar2;
+  ssize_t sVar2;
   uint uVar3;
   int iVar4;
   int iVar5;
-  uint uVar6;
 
   iVar5 = param_4 + 0x11;
-  uVar6 = param_4;
-  puVar1 = (undefined1 *)FUN_003277f4(iVar5);
+  puVar1 = (undefined1 *)driver_CsrPmemAlloc(iVar5);
   *puVar1 = 2;
   puVar1[1] = (char)param_1;
   puVar1[2] = (char)((uint)param_1 >> 8);
@@ -45,12 +42,12 @@ void FUN_0033693e(int param_1,undefined4 param_2,int param_3,uint param_4,undefi
   }
   iVar4 = 0;
   while (iVar4 < iVar5) {
-    iVar2 = FUN_00327b9c(_DAT_be75f9ec,puVar1 + iVar4,iVar5 - iVar4,&DAT_be75f9ec,uVar6);
-    if (iVar2 < 1) {
-      FUN_00327af0(5);
+    sVar2 = write(DAT_00131318,puVar1 + iVar4,iVar5 - iVar4);
+    if (sVar2 < 1) {
+      usleep(5);
     }
     else {
-      iVar4 = iVar4 + iVar2;
+      iVar4 = iVar4 + sVar2;
     }
   }
   return;

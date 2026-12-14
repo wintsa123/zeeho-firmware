@@ -1,40 +1,34 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读写 0x80206bdc 的字节，比较 v1 与 2，调用 0x800582b0。
 // 名称：FUN_800584b0
 // 地址：0x800584b0
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_800584b0(void)
 
 {
-  byte extraout_v1;
-  byte extraout_v1_00;
   byte bVar1;
-  code *UNRECOVERED_JUMPTABLE;
 
-  if ((DAT_80206bdc & 0x80) != 0) {
-    bVar1 = (DAT_80206bdf & 0xf) + 1 & 0xf;
-    DAT_80206bdf = DAT_80206bdf & 0xf0 | bVar1;
-    if (DAT_802051ca <= bVar1) {
-      if ((DAT_802051cd & 1) != 0) {
-        DAT_802051cd = DAT_802051cd & 0xfe;
-        DAT_802051c9 = DAT_80206d00;
-        DAT_802051ca = DAT_80206d03;
-        DAT_80206be6 = DAT_80206d01;
-        DAT_80206bf2 = DAT_80206d02;
+  if ((bRam80206bdc & 0x80) != 0) {
+    bVar1 = (bRam80206bdf & 0xf) + 1 & 0xf;
+    bRam80206bdf = bRam80206bdf & 0xf0 | bVar1;
+    if (bRam802051ca <= bVar1) {
+      if ((bRam802051cd & 1) != 0) {
+        bRam802051cd = bRam802051cd & 0xfe;
+        cRam802051c9 = cRam80206d00;
+        bRam802051ca = bRam80206d03;
+        uRam80206be6 = uRam80206d01;
+        uRam80206bf2 = uRam80206d02;
       }
-      if ((DAT_80206bdc & 0x1e) == 2) {
-        DAT_80206d78 = DAT_80206d78 + '\x01';
+      if ((bRam80206bdc & 0x1e) == 2) {
+        cRam80206d78 = cRam80206d78 + '\x01';
       }
-      (*DAT_80200710)(8);
-      DAT_80206bdc = extraout_v1 & 0xe1;
-      FUN_800582b0(DAT_802051c9 - (DAT_80206be8 >> 4));
-      DAT_80206bdf = extraout_v1_00 & 0xf0;
-      DAT_80206bdd = DAT_80206bdd & 0x1f;
+      (*pcRam80200710)(8);
+      bRam80206bdc = bRam80206bdc & 0xe1;
+      FUN_800582b0(cRam802051c9 - (bRam80206be8 >> 4));
+      bRam80206bdf = bRam80206bdf & 0xf0;
+      bRam80206bdd = bRam80206bdd & 0x1f;
     }
   }
-                    /* WARNING: Could not recover jumptable at 0x800585ae. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

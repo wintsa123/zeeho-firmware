@@ -1,24 +1,22 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80206ba8 的字节，按 v0 是否为零选择路径，调用 0x8004b77c。
 // 名称：FUN_8004f9f4
 // 地址：0x8004f9f4
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x8004fa10) overlaps instruction at (ram,0x8004fa0c)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004f9f4(void)
 
 {
-  int iVar1;
-  int extraout_v1;
-
-  FUN_8004b77c();
-  if ((*(byte *)(extraout_v1 + 0x6ba8) & 0x80) == 0) {
-    (*DAT_80200214)(0xff,0xc,0);
+  if ((bRam80206ba8 & 0x80) == 0) {
+    FUN_8004b77c();
   }
-  iVar1 = FUN_8004156c(1);
-  (**(code **)(iVar1 + 0x468))(0xc);
-                    /* WARNING: Treating indirect jump as return */
+  if ((bRam80206ba8 & 0x80) == 0) {
+    (*pcRam80200214)(0xff,0,0);
+  }
+  else {
+    FUN_8004fd20(uRam80206bab);
+  }
+  FUN_8004156c(1,0xc);
+  (*pcRam80200468)(0xc);
   return;
 }

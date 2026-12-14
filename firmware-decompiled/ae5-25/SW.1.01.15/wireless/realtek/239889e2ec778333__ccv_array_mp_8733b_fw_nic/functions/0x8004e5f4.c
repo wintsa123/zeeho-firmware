@@ -1,41 +1,31 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。向 0x80206e48 写入字节，向 0x80206e49 写入字节，比较 v1 与 4，调用 0x800443f0。
 // 名称：FUN_8004e5f4
 // 地址：0x8004e5f4
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x8004e6a2) overlaps instruction at (ram,0x8004e69e)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004e5f4(undefined4 param_1)
 
 {
-  int iVar1;
-  undefined *puVar2;
-  undefined *puVar3;
-
-  iVar1 = (*DAT_80200178)(&DAT_802051cf,param_1,7);
-  *(undefined1 *)(iVar1 + 0x6e48) = *(undefined1 *)(iVar1 + 0x51d3);
-  *(undefined1 *)(iVar1 + 0x6e4a) = 0;
-  if ((*(byte *)(iVar1 + 0x51cf) & 0x7f) == 0) {
-    *(undefined1 *)(iVar1 + 0x6e4b) = 1;
+  (*pcRam80200178)(0x802051cf,param_1,7);
+  uRam80206e48 = CONCAT31(uRam80206e48._1_3_,uRam802051d3);
+  uRam80206e48 = uRam80206e48 & 0xffff;
+  if ((bRam802051cf & 0x7f) == 0) {
+    uRam80206e48 = CONCAT13(1,(undefined3)uRam80206e48);
+  }
+  if (uRam80206e48._1_1_ == (bRam802051cf & 0x7f)) {
+    if ((bRam802051cf & 0x7f) != 0) {
+      FUN_800441bc(bRam802051d2 >> 5);
+    }
   }
   else {
-    *(undefined1 *)(iVar1 + 0x6e4b) = 0;
+    FUN_800443f0(bRam802051d2 >> 5);
   }
-  if ((DAT_80206e49 == (DAT_802051cf & 0x7f)) && ((DAT_802051cf & 0x7f) != 0)) {
-    puVar2 = (undefined *)FUN_800441bc(DAT_802051d2 >> 5);
+  if (((uRam802015c8 & uRam80206e48) == 4) && ((bRam80206daf & 4) != 0)) {
+    uRam80206e48._0_3_ = CONCAT12(1,(undefined2)uRam80206e48);
+    FUN_800427ec(1,0);
   }
-  else {
-    puVar2 = &DAT_80200000;
-  }
-  puVar3 = puVar2 + 0x5138;
-  if (((DAT_802015c8 & *(uint *)(puVar2 + 0x6e48)) != 4) || ((puVar2[0x6daf] & 4) == 0)) {
-    puVar3 = &DAT_80200000;
-  }
-  puVar3[0x1d12] = 1;
-  iVar1 = FUN_800427ec(1,0);
-  *(byte *)(iVar1 + 0x6e49) = *(byte *)(iVar1 + 0x51cf) & 0x7f;
-                    /* WARNING: Treating indirect jump as return */
+  uRam80206e48 = CONCAT22(uRam80206e48._2_2_,CONCAT11(bRam802051cf,(undefined1)uRam80206e48)) &
+                 0xffff7fff;
   return;
 }

@@ -1,73 +1,72 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x18090 driver_CsrUartDrvTx，检查模块和串口状态，记录发送缓冲并根据传输路径处理写入量。
 // 名称：FUN_003395ae
 // 地址：0x3395ae
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-undefined4 FUN_003395ae(undefined4 param_1,undefined4 param_2,int param_3,int *param_4)
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x28090。
+undefined4 FUN_003395ae(undefined4 param_1,void *param_2,size_t param_3,size_t *param_4)
 
 {
+  FILE *param0;
   int iVar1;
   undefined4 uVar2;
+  size_t param3;
   int iVar3;
-  undefined4 *puVar4;
-  undefined4 uVar5;
-  int *piVar6;
-  undefined4 uVar7;
+  int *piVar4;
+  char *param4;
   int local_24;
 
-  iVar1 = FUN_00327eec();
-  if ((iVar1 == 0x8303) || (_DAT_929d95e0 != -1)) {
-    FUN_003280c0(param_2,param_3,0);
-    iVar1 = FUN_00327eec();
+  iVar1 = driver_get_module();
+  if ((iVar1 == 0x8303) || (DAT_0013131c != -1)) {
+    log_uart(param_2,param_3,0);
+    iVar1 = driver_get_module();
     if (iVar1 == 0x8303) {
-      iVar1 = FUN_00327b44();
+      iVar1 = driver_get_log_level();
       if (iVar1 < 1) {
         uVar2 = 1;
       }
       else {
-        FUN_00328010(*_DAT_538a1db0,0xcbcd9614,0xcbcd961e,0xc373960a);
+        fprintf(stderr,"[GOC-E] %s%s","driver_CsrUartDrvTx","\n");
         uVar2 = 1;
       }
     }
     else {
-      iVar1 = FUN_00327b98(_DAT_92179632,param_2,param_3);
-      if (iVar1 < 0) {
+      param3 = write(DAT_0013131c,param_2,param_3);
+      if ((int)param3 < 0) {
         local_24 = 0;
         while( true ) {
-          FUN_00327af4(5);
-          iVar3 = FUN_00327b48();
-          uVar2 = _DAT_c8659666;
+          usleep(5);
+          iVar3 = driver_get_log_level();
+          param0 = stderr;
+          iVar1 = DAT_0013131c;
           if (0 < iVar3) {
-            uVar7 = *_DAT_538a1db0;
-            puVar4 = (undefined4 *)FUN_00328454();
-            uVar5 = FUN_003276a0(*puVar4);
-            FUN_00328010(uVar7,0xcb799678,uVar2,iVar1,uVar5,0xc8659678);
+            piVar4 = __errno_location();
+            param4 = strerror(*piVar4);
+            fprintf(param0,"[GOC-E] TX FAILURE fd:%d res:%zd error:%s,again%s",iVar1,param3,param4,
+                    "\n");
           }
-          iVar1 = FUN_00327b98(_DAT_06739692,param_2,param_3);
-          if (-1 < iVar1) break;
+          param3 = write(DAT_0013131c,param_2,param_3);
+          if (-1 < (int)param3) break;
           local_24 = local_24 + 1;
-          piVar6 = (int *)FUN_00328450();
-          iVar3 = *piVar6;
-          if ((iVar3 == 0x10 || iVar3 == 5) || (iVar3 == 0x20)) {
+          piVar4 = __errno_location();
+          iVar1 = *piVar4;
+          if ((iVar1 == 0x10 || iVar1 == 5) || (iVar1 == 0x20)) {
             *param_4 = 0;
-            iVar3 = FUN_00327b48();
-            if (1 < iVar3) {
-                    /* WARNING: Subroutine does not return */
-              FUN_0032800c(*_DAT_52ca1db0,0xf8f796ce,0xcb5796ca);
+            iVar1 = driver_get_log_level();
+            if (1 < iVar1) {
+              fprintf(stdout,"[GOC-D] write uart fail ,must reset EIO err%s","\n");
             }
-            FUN_00328430(0);
-          }
-          if ((_DAT_f8e7a306 < local_24) &&
-             (_DAT_c7cfa316 = local_24, iVar3 = FUN_00327b48(), 1 < iVar3)) {
                     /* WARNING: Subroutine does not return */
-            FUN_0032800c(*_DAT_52ca1db0,0xb56b970e,_DAT_cb47a32e,0xf8cf9702);
+            exit(0);
+          }
+          if ((DAT_0013869c < local_24) &&
+             (DAT_0013869c = local_24, iVar1 = driver_get_log_level(), 1 < iVar1)) {
+            fprintf(stdout,"[GOC-D] max_resnd_time max_time:%d%s",DAT_0013869c,"\n");
           }
         }
-        *param_4 = iVar1;
-        if (param_3 == iVar1) {
+        *param_4 = param3;
+        if (param_3 == param3) {
           uVar2 = 1;
         }
         else {
@@ -75,15 +74,15 @@ undefined4 FUN_003395ae(undefined4 param_1,undefined4 param_2,int param_3,int *p
         }
       }
       else {
-        *param_4 = iVar1;
-        if (param_3 == iVar1) {
+        *param_4 = param3;
+        if (param_3 == param3) {
           uVar2 = 1;
         }
         else {
           uVar2 = 0;
         }
       }
-      FUN_00327eb0();
+      driver_watch_goodocom_value();
     }
   }
   else {

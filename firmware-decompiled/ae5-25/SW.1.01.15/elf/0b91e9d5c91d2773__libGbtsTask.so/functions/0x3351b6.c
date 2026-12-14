@@ -1,26 +1,25 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x13c98 pclose_ext_tmp，关闭描述符，按对应进程号等待子进程结束。被中断时重试，成功后将表项置为 −1 并返回等待状态。
 // 名称：FUN_003351b6
 // 地址：0x3351b6
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x23c98。
 undefined4 FUN_003351b6(int param_1)
 
 {
   int *piVar1;
-  int iVar2;
-  undefined4 local_14 [2];
+  __pid_t _Var2;
+  int local_14 [2];
 
-  FUN_00327f38();
+  close(param_1);
   do {
-    iVar2 = FUN_00327e3c(*(undefined4 *)(_DAT_f4ae10d4 + param_1 * 4),local_14,0);
-    if (-1 < iVar2) {
-      *(undefined4 *)(_DAT_b62351fa + param_1 * 4) = 0xffffffff;
+    _Var2 = waitpid(*(__pid_t *)(DAT_00133130 + param_1 * 4),local_14,0);
+    if (-1 < _Var2) {
+      *(undefined4 *)(DAT_00133130 + param_1 * 4) = 0xffffffff;
       return local_14[0];
     }
-    piVar1 = (int *)FUN_00328450();
+    piVar1 = __errno_location();
   } while (*piVar1 == 4);
   return 0xffffffff;
 }

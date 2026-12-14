@@ -1,39 +1,37 @@
-// 功能：功能未能确认；可见对 func_0x80017730 的调用。
+// 功能：功能未能确认。读取 0x802051d2 的字节，写入 a1+0x0 指向的字节，比较 a1 与 4096，调用映射外地址 0x80017730。
 // 名称：FUN_8004ae38
 // 地址：0x8004ae38
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004ae38(void)
 
 {
-  int iVar1;
-  char *pcVar2;
-  byte bVar3;
-  uint *puVar4;
-  uint uVar5;
+  char *pcVar1;
+  byte bVar2;
+  uint *puVar3;
+  uint uVar4;
   undefined1 auStack_20 [4];
-  uint local_1c [6];
+  uint auStack_1c [6];
 
-  iVar1 = func_0x80017730(auStack_20,&DAT_8020138c,0x14);
-  pcVar2 = (char *)(iVar1 + 0x4b29);
-  puVar4 = local_1c;
-  bVar3 = 1;
+  func_0x80017730(auStack_20,0x8020138c,0x14);
+  pcVar1 = (char *)0x80204b29;
+  puVar3 = auStack_1c;
+  bVar2 = 1;
   do {
-    if ((DAT_802051d2 >> 5 != bVar3) && (*pcVar2 != '\0')) {
-      uVar5 = *puVar4 & 0xff00;
-      if ((uVar5 == 0x1000) || (uVar5 == 0)) {
-        *(char *)(DAT_80201410 + *puVar4) = *pcVar2;
+    if ((bRam802051d2 >> 5 != bVar2) && (*pcVar1 != '\0')) {
+      uVar4 = *puVar3 & 0xff00;
+      if ((uVar4 == 0x1000) || (uVar4 == 0)) {
+        *(char *)(iRam80201410 + *puVar3) = *pcVar1;
       }
       else {
-        *(char *)(DAT_80201414 + *puVar4) = *pcVar2;
+        *(char *)(iRam80201414 + *puVar3) = *pcVar1;
       }
-      *pcVar2 = '\0';
+      *pcVar1 = '\0';
     }
-    bVar3 = bVar3 + 1;
-    pcVar2 = pcVar2 + 1;
-    puVar4 = puVar4 + 1;
-  } while (bVar3 != 4);
-                    /* WARNING: Treating indirect jump as return */
+    bVar2 = bVar2 + 1;
+    pcVar1 = pcVar1 + 1;
+    puVar3 = puVar3 + 1;
+  } while (bVar2 != 4);
   return;
 }

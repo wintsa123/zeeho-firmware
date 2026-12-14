@@ -1,57 +1,41 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x802071ec 的字节，写入 s0+0x20b4 指向的字节，按 v0 是否为零选择路径，经 0x802004e0 回调。
 // 名称：FUN_8004ca60
 // 地址：0x8004ca60
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004ca60(void)
 
 {
-  int extraout_v1;
-  int extraout_v1_00;
-  int extraout_v1_01;
-  undefined1 *puVar1;
-  undefined1 *puVar2;
-  undefined1 *puVar3;
-  undefined1 *puVar4;
-  code *UNRECOVERED_JUMPTABLE;
-  undefined1 auStack_20 [16];
-  undefined1 auStack_10 [8];
+  byte abStack_10 [8];
 
-  puVar1 = auStack_20;
-  puVar2 = auStack_20;
-  puVar3 = auStack_20;
-  puVar4 = auStack_20;
-  if (DAT_802071ec == 0) {
-    (*DAT_802004e0)(auStack_20,auStack_10);
-    DAT_802071ec = puVar1[0x10] & 7;
+  if (bRam802071ec == 0) {
+    (*pcRam802004e0)(0x1fa,abStack_10);
+    bRam802071ec = abStack_10[0] & 7;
   }
-  if (DAT_802071ed == 0) {
-    (*DAT_802004e0)(0x1fa,auStack_10);
-    DAT_802071ed = *(byte *)(extraout_v1 + 0x10) >> 5;
+  if (bRam802071ed == 0) {
+    (*pcRam802004e0)(0x1fa,abStack_10);
+    bRam802071ed = abStack_10[0] >> 5;
   }
-  if (DAT_802071f2 == '\0') {
-    (*DAT_802004e0)(auStack_20,auStack_10);
-    DAT_802071f2 = (char)((int)((byte)puVar2[0x10] & 0x18) >> 3);
+  if (cRam802071f2 == '\0') {
+    (*pcRam802004e0)(0x1fa,abStack_10);
+    cRam802071f2 = (char)((int)(abStack_10[0] & 0x18) >> 3);
   }
-  if (DAT_802071f0 == 0) {
-    (*DAT_802004e0)(0x1fc,auStack_10);
-    DAT_802071f0 = *(byte *)(extraout_v1_00 + 0x10) >> 4;
+  if (bRam802071f0 == 0) {
+    (*pcRam802004e0)(0x1fc,abStack_10);
+    bRam802071f0 = abStack_10[0] >> 4;
   }
-  if (DAT_802071ee == 0) {
-    (*DAT_802004e0)(auStack_20,auStack_10);
-    DAT_802071ee = puVar3[0x10] & 3;
+  if (bRam802071ee == 0) {
+    (*pcRam802004e0)(0x1fd,abStack_10);
+    bRam802071ee = abStack_10[0] & 3;
   }
-  if (DAT_802071ef == '\0') {
-    (*DAT_802004e0)(0x1fd,auStack_10);
-    DAT_802071ef = (char)((int)(*(byte *)(extraout_v1_01 + 0x10) & 0x30) >> 4);
+  if (cRam802071ef == '\0') {
+    (*pcRam802004e0)(0x1fd,abStack_10);
+    cRam802071ef = (char)((int)(abStack_10[0] & 0x30) >> 4);
   }
-  if (DAT_802071f1 == 0) {
-    (*DAT_802004e0)(auStack_20,auStack_10);
-    DAT_802071f1 = puVar4[0x10] & 0xf;
+  if (bRam802071f1 == 0) {
+    (*pcRam802004e0)(0x1f0,abStack_10);
+    bRam802071f1 = abStack_10[0] & 0xf;
   }
-                    /* WARNING: Could not recover jumptable at 0x8004cb92. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

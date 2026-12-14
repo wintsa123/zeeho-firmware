@@ -1,24 +1,22 @@
-// 功能：功能未能确认；通过 iVar2 + 0x468 处的函数指针间接调用。
+// 功能：功能未能确认。读取 0x80200214 的字，调用 0x8004156c。
 // 名称：FUN_80041a68
 // 地址：0x80041a68
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80041a68(void)
 
 {
-  undefined1 uVar1;
-  int iVar2;
-  code *pcVar3;
-  undefined8 uVar4;
+  code *pcVar1;
+  undefined1 uVar2;
+  byte bVar3;
 
-  (*DAT_80200214)(0xff,4,0);
-  iVar2 = FUN_8004156c(1);
-  uVar1 = DAT_80206bc2;
-  pcVar3 = *(code **)(iVar2 + 0x3b8);
-  uVar4 = (*DAT_802003bc)(DAT_80206bc2);
-  iVar2 = (*pcVar3)(uVar1,((uint)((ulonglong)uVar4 >> 0x20) | (uint)uVar4) & 0xff);
-  (**(code **)(iVar2 + 0x468))(4);
-                    /* WARNING: Treating indirect jump as return */
+  (*pcRam80200214)(0xff,0,0);
+  FUN_8004156c(1,4);
+  uVar2 = uRam80206bc2;
+  pcVar1 = pcRam802003b8;
+  bVar3 = (*pcRam802003bc)(uRam80206bc2);
+  (*pcVar1)(uVar2,bVar3 | 0x40);
+  (*pcRam80200468)(4);
   return;
 }

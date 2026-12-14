@@ -1,31 +1,22 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：两个输出指针可独立为空。第一处接收拼接后的 64 位读数，第二处接收另一对高低字读数的除法余数。
 // 名称：FUN_80044758
 // 地址：0x80044758
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-void FUN_80044758(undefined4 *param_1,undefined4 *param_2)
+void FUN_80044758(undefined8 *param_1,uint *param_2)
 
 {
-  byte bVar1;
-  undefined4 uVar2;
-  undefined4 in_v0;
-  undefined4 extraout_v1;
-  code *UNRECOVERED_JUMPTABLE;
+  uint uVar1;
+  undefined8 uVar2;
 
-  if (param_1 != (undefined4 *)0x0) {
-    *param_1 = in_v0;
-    FUN_800482d4();
-    param_1[1] = extraout_v1;
+  if (param_1 != (undefined8 *)0x0) {
+    uVar2 = FUN_800482d4();
+    *param_1 = uVar2;
   }
-  uVar2 = DAT_80201804;
-  if (param_2 != (undefined4 *)0x0) {
-    bVar1 = DAT_802051d2 >> 5;
-    *param_2 = &DAT_80200000;
-    FUN_8004dbb0(bVar1,uVar2);
+  if (param_2 != (uint *)0x0) {
+    uVar1 = FUN_8004dbb0(bRam802051d2 >> 5,uRam80201804);
+    *param_2 = uVar1;
   }
-                    /* WARNING: Could not recover jumptable at 0x80044790. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

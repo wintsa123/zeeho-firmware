@@ -1,14 +1,14 @@
-// 功能：功能未能确认；函数体调用了 FUN_80037ac4、FUN_80037c50。
+// 功能：功能未能确认。按顺序调用 0x80107ac4、0x80107c50，随后返回。
 // 名称：FUN_80107d04
 // 地址：0x80107d04
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-void FUN_80107d04(undefined1 param_1)
+// 执行地址 0x80037d04。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_80107d04(undefined1 param_1,undefined1 param_2)
 
 {
-  FUN_80037ac4(param_1,0xa0,0xa1);
-  FUN_80037c50();
-                    /* WARNING: Treating indirect jump as return */
+  FUN_80107ac4(param_1,0xa0,0xa1);
+  FUN_80107c50(param_1,param_2);
   return;
 }

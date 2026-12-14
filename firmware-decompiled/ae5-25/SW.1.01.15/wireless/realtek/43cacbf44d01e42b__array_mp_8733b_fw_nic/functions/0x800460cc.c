@@ -1,27 +1,23 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读写 0x80204c24 的字，按 a0 是否为零选择路径，调用 0x80046078。
 // 名称：FUN_800460cc
 // 地址：0x800460cc
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x80046108) overlaps instruction at (ram,0x80046104)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_800460cc(int param_1)
 
 {
-  uint in_v0;
-  uint in_v1;
+  uint uVar1;
+  int *piVar2;
 
   if (param_1 != 0) {
-    param_1 = param_1 - _DAT_80204c18;
-    in_v0 = *(uint *)(param_1 + 4);
-    in_v1 = _DAT_80204c28;
+    piVar2 = (int *)(param_1 - iRam80204c18);
+    if (((uRam80204c28 & piVar2[1]) != 0) && (*piVar2 == 0)) {
+      uVar1 = ~uRam80204c28 & piVar2[1];
+      piVar2[1] = uVar1;
+      iRam80204c24 = uVar1 + iRam80204c24;
+      FUN_80046078();
+    }
   }
-  *(uint *)(param_1 + 4) = ~in_v1 & in_v0;
-  _DAT_80204c24 = (~in_v1 & in_v0) + _DAT_80204c24;
-  FUN_80046078();
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

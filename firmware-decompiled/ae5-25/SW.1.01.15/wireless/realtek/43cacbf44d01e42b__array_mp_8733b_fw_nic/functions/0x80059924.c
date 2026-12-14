@@ -1,28 +1,24 @@
-// 功能：功能未能确认；检查 extraout_v1 与掩码 2 按位与的结果是否为零。
+// 功能：功能未能确认。读取 0x80200214 的字，写入 s0+0x1a85 指向的字节，按 v0 是否为零选择路径，调用 0x8004b77c。
 // 名称：FUN_80059924
 // 地址：0x80059924
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80059924(void)
 
 {
   code *pcVar1;
   undefined1 uVar2;
-  int iVar3;
-  uint uVar4;
-  uint extraout_v1;
-  uint uVar5;
+  uint uVar3;
 
-  iVar3 = FUN_8004b77c();
-  (**(code **)(iVar3 + 0x214))(0xff,0x6f,0x24);
-  uVar2 = DAT_80206baa;
-  pcVar1 = DAT_802003b8;
-  if ((extraout_v1 & 2) != 0) {
-    uVar5 = 0xbf;
-    uVar4 = (*DAT_802003bc)(DAT_80206baa,0xbf);
-    DAT_80206ba5 = (*pcVar1)(uVar2,uVar5 & uVar4);
+  FUN_8004b77c();
+  (*pcRam80200214)(0xff,0x6f,0x24);
+  uVar2 = uRam80206baa;
+  pcVar1 = pcRam802003b8;
+  if ((bRam80206ba8 & 2) != 0) {
+    uVar3 = (*pcRam802003bc)(uRam80206baa);
+    (*pcVar1)(uVar2,uVar3 & 0xbf);
+    uRam80206ba5 = 4;
   }
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

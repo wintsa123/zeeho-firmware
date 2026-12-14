@@ -1,28 +1,25 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：功能未能确认。读取 0x802004d4 的字，写入 v1+0x0 指向的字，按 v0 是否为零选择路径，经 0x802004d4 回调。
 // 名称：FUN_8004bf20
 // 地址：0x8004bf20
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 undefined4 FUN_8004bf20(void)
 
 {
-  undefined *puVar1;
+  int iVar1;
   undefined4 uVar2;
-  undefined8 uVar3;
 
-  uVar3 = (*DAT_802004d4)();
-  uVar2 = (undefined4)((ulonglong)uVar3 >> 0x20);
-  if ((int)uVar3 == 0) {
-    *DAT_80201cdc = *DAT_80201cdc | DAT_80201410;
-    *DAT_8020181c = *DAT_8020181c | DAT_8020171c;
-    puVar1 = &DAT_80200000;
-    while ((**(uint **)(puVar1 + 0x181c) & 0x100) != 0) {
-      puVar1 = (undefined *)(*DAT_80200744)(1);
+  iVar1 = (*pcRam802004d4)();
+  uVar2 = 0;
+  if (iVar1 == 0) {
+    *puRam80201cdc = *puRam80201cdc | uRam80201410;
+    *puRam8020181c = *puRam8020181c | uRam8020171c;
+    while ((*puRam8020181c & 0x100) != 0) {
+      (*pcRam80200744)(1);
     }
-    *DAT_80201cdc = *DAT_80201cdc & DAT_80201540;
+    *puRam80201cdc = *puRam80201cdc & uRam80201540;
     uVar2 = 1;
   }
-                    /* WARNING: Treating indirect jump as return */
   return uVar2;
 }

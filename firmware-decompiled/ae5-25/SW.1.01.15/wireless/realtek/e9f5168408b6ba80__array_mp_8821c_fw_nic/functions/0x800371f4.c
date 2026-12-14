@@ -1,18 +1,16 @@
-// 功能：功能未能确认；可见对 func_0x801071b4 的调用。
+// 功能：功能未能确认。写入 v1+0x8 指向的字节，调用 0x800371b4。
 // 名称：FUN_800371f4
 // 地址：0x800371f4
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-void FUN_800371f4(uint param_1)
+// 执行地址 0x801071f4。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_800371f4(uint param_1,uint param_2)
 
 {
   char cVar1;
-  char cVar2;
 
-  cVar2 = '\x14';
-  cVar1 = func_0x801071b4();
-  (&DAT_80207cf0)[((param_1 & 0xff) + 0x4a) * 8] = cVar1 * cVar2;
-                    /* WARNING: Treating indirect jump as return */
+  cVar1 = FUN_800371b4(param_2 & 0x7f);
+  *(char *)(((param_1 & 0xff) + 0x4a) * 8 + -0x7fdf8310) = cVar1 * '\x14';
   return;
 }

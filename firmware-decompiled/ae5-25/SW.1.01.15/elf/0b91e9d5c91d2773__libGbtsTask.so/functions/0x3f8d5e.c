@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x221c0，遍历 0x260 起的记录表，对已建立且 +0x2b6 指定位有效的对象更新状态并调用 0x50b76。
 // 名称：FUN_003f8d5e
 // 地址：0x3f8d5e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x221c0 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003f8d5e(undefined4 param_1)
@@ -12,42 +13,51 @@ void FUN_003f8d5e(undefined4 param_1)
   byte bVar1;
   bool bVar2;
   int iVar3;
-  uint uVar4;
-  uint uVar5;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+  uint uVar9;
+  uint uVar10;
 
-  uVar5 = 0;
-  if (DAT_b550001f != 0) {
+  iVar5 = _DAT_0002225c;
+  iVar4 = _DAT_00022258;
+  iVar3 = _DAT_00022240;
+  uVar10 = 0;
+  if (*(char *)(_DAT_00022258 + 0x1e) != '\0') {
     do {
-      iVar3 = uVar5 * 0x28;
-      if ((((*(int *)(&DAT_85dc0000 + iVar3) != 0) &&
-           (bVar1 = *(byte *)(*(int *)(&DAT_85dc0000 + iVar3) + 0x2b6),
-           (int)((uint)bVar1 << 0x1e) < 0)) && ((bVar1 & 1) != 0)) &&
-         (((uint)DAT_01b4001e & 1 << uVar5) != 0)) {
-        if (((iVar3 == 0x7a23fffc) || (*(int *)(iVar3 + -0x7a23fffc) == 0)) ||
-           (*(int *)(iVar3 + -0x7a23fffc) == *(int *)(iVar3 + -0x7a23fff8))) {
-          uVar4 = 0;
+      iVar7 = uVar10 * 0x28;
+      if ((((*(int *)(iVar3 + iVar7) != 0) &&
+           (bVar1 = *(byte *)(*(int *)(iVar3 + iVar7) + 0x2b6), (int)((uint)bVar1 << 0x1e) < 0)) &&
+          ((bVar1 & 1) != 0)) && (((uint)*(byte *)(iVar5 + 0x1d) & 1 << uVar10) != 0)) {
+        iVar8 = iVar7 + iVar3;
+        if (((iVar8 == -4) || (*(int *)(iVar8 + 4) == 0)) ||
+           (*(int *)(iVar8 + 4) == *(int *)(iVar8 + 8))) {
+          uVar9 = 0;
           bVar2 = (bool)isCurrentModePrivileged();
           if (bVar2) {
-            uVar4 = isIRQinterruptsEnabled();
+            uVar9 = isIRQinterruptsEnabled();
           }
-          _DAT_ad300001 = _DAT_ad300001 << 1 | uVar4;
+          *_DAT_00022668 = *_DAT_00022668 << 1 | uVar9;
+          iVar6 = _DAT_0002266c;
           disableIRQinterrupts();
-          *(undefined4 *)(iVar3 + -0x7a23fffc) = _DAT_ad30001d;
-          *(undefined4 *)(iVar3 + -0x7a23fff8) = _DAT_ad300021;
-          *(undefined4 *)(iVar3 + -0x7a23fff4) = param_1;
-          *(undefined4 *)(iVar3 + -0x7a23fff0) = param_1;
+          *(undefined4 *)(iVar8 + 4) = *(undefined4 *)(_DAT_0002266c + 0x1c);
+          *(undefined4 *)(iVar8 + 8) = *(undefined4 *)(iVar6 + 0x20);
+          *(undefined4 *)(iVar8 + 0xc) = param_1;
+          *(undefined4 *)(iVar8 + 0x10) = param_1;
           bVar2 = (bool)isCurrentModePrivileged();
           if (bVar2) {
-            enableIRQinterrupts((_DAT_ad300001 & 1) == 1);
+            enableIRQinterrupts((*_DAT_00022668 & 1) == 1);
           }
-          _DAT_01b40000 = _DAT_ad300001 >> 1;
+          *_DAT_00022668 = *_DAT_00022668 >> 1;
         }
-        *(undefined4 *)(iVar3 + -0x7a23fff4) = _DAT_ad300025;
-        *(short *)(iVar3 + -0x7a23ffe0) = *(short *)(iVar3 + -0x7a23ffe0) + 1;
-        FUN_00427714(*(undefined4 *)(&DAT_85dc0000 + iVar3),0x50,2);
+        *(undefined4 *)(iVar8 + 0xc) = *(undefined4 *)(_DAT_0002266c + 0x24);
+        *(short *)(iVar8 + 0x20) = *(short *)(iVar8 + 0x20) + 1;
+        FUN_00427714(*(undefined4 *)(iVar3 + iVar7),0x50,2);
       }
-      uVar5 = uVar5 + 1 & 0xff;
-    } while (uVar5 < DAT_b550001f);
+      uVar10 = uVar10 + 1 & 0xff;
+    } while (uVar10 < *(byte *)(iVar4 + 0x1e));
   }
   return;
 }

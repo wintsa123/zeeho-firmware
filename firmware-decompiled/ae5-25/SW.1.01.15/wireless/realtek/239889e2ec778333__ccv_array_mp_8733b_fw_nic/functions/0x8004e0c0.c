@@ -1,30 +1,25 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：递增采样次数，以位 1 比较当前掩码读数和上次快照，按变化情况执行回调并保存新值。
 // 名称：FUN_8004e0c0
 // 地址：0x8004e0c0
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Control flow encountered bad instruction data */
-/* WARNING: Instruction at (ram,0x8004e118) overlaps instruction at (ram,0x8004e114)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004e0c0(void)
 
 {
-  int iVar1;
-  uint uVar2;
+  uint uVar1;
 
-  uVar2 = *DAT_80201a04 & DAT_80201580;
+  uVar1 = *puRam80201a04 & uRam80201580;
   sRam802046a0 = sRam802046a0 + 1;
-  if (((_DAT_802070e0 ^ uVar2) & 2) != 0) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-    halt_baddata();
+  if (((uRam802070e0 ^ uVar1) & 2) != 0) {
+    FUN_8004d6e0();
+    FUN_80046424();
   }
-  iVar1 = func_0x8004d6e0();
-  *(uint *)(iVar1 + 0x70e0) = uVar2;
-  _DAT_802046a4 = uVar2;
-  (*DAT_8020068c)();
-                    /* WARNING: Treating indirect jump as return */
+  if (((uVar1 & 2) == 0) && ((uRam802070e0 & 2) == 0)) {
+    FUN_8004d6e0();
+  }
+  uRam802046a4 = uVar1;
+  uRam802070e0 = uVar1;
+  (*pcRam8020068c)(4);
   return;
 }

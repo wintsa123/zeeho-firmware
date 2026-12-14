@@ -1,152 +1,169 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x3b158，在临界区检查 0x7c8 的 +0x10 标志，按状态选择回调并清理关联项，部分路径重新安排计时。
 // 名称：FUN_001007d8
 // 地址：0x1007d8
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x3b158 独立重导。绝对地址使用载荷坐标，未定型寄存器和栈参数仍需复核。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_001007d8(void)
 
 {
   bool bVar1;
-  int iVar2;
+  ushort *puVar2;
   uint *puVar3;
-  uint uVar4;
+  int iVar4;
+  undefined4 *puVar5;
+  code *pcVar6;
+  int *piVar7;
+  byte bVar8;
+  uint uVar9;
   int extraout_r1;
   int extraout_r1_00;
-  uint uVar5;
-  uint *local_1c [2];
+  uint uVar10;
+  int iVar11;
+  uint *apuStack_1c [2];
 
-  uVar5 = 0;
-  uVar4 = 0;
+  uVar10 = 0;
+  uVar9 = 0;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
-    uVar4 = isIRQinterruptsEnabled();
+    uVar9 = isIRQinterruptsEnabled();
   }
-  DWORD_ARRAY_00010120[0x25] = uVar4 | 0x332;
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
+  *_DAT_0003b250 = *_DAT_0003b250 << 1 | uVar9;
+  iVar4 = _DAT_0003b2a4;
   disableIRQinterrupts();
-  if (DAT_000007d8 == 0x80) {
-    (*(code *)0xed15)();
+  if (*(char *)(_DAT_0003b2a4 + 0x10) == -0x80) {
+    (*(code *)*_DAT_0003b2a8)();
   }
-  DAT_000007d8 = DAT_000007d8 | 0x40;
+  puVar3 = _DAT_0003b250;
+  *(byte *)(iVar4 + 0x10) = *(byte *)(iVar4 + 0x10) | 0x40;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
-    enableIRQinterrupts(1);
+    enableIRQinterrupts((*puVar3 & 1) == 1);
   }
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
-  uVar4 = 0;
+  *puVar3 = *puVar3 >> 1;
+  uVar9 = 0;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
-    uVar4 = isIRQinterruptsEnabled();
+    uVar9 = isIRQinterruptsEnabled();
   }
-  DWORD_ARRAY_00010120[0x25] = uVar4 | 0x332;
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
+  *puVar3 = *puVar3 << 1 | uVar9;
   disableIRQinterrupts();
-  (*(code *)0x4c75634d)(local_1c);
+  (*(code *)*_DAT_0003b2ac)(apuStack_1c);
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
-    enableIRQinterrupts(1);
+    enableIRQinterrupts((*puVar3 & 1) == 1);
   }
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
-  DWORD_ARRAY_00010120[0x25] = 0xcc;
-  if (local_1c[0] != (uint *)0x0) {
-    *(undefined1 *)(local_1c[0] + 5) = 0x2f;
-    *(undefined2 *)(local_1c[0] + 4) = 0;
-    uVar4 = (*(code *)&SUB_705f6700)(_DAT_00000ae4);
-    *local_1c[0] = uVar4 & 0xffffffc;
-    DAT_0005785c = local_1c[0];
-    (*(code *)0x63624172)(local_1c[0],_DAT_00000ae4);
-    do {
-      if (-1 < (int)((uint)DAT_000007d8 << 0x19)) goto LAB_0010099e;
-      (*(code *)((int)&DAT_00020518 + 2))(0x1a322);
-      uVar5 = uVar5 + 1;
-    } while (uVar5 < 100000);
-    (*(code *)0x639)(0x20b,1,6,0,0,0x2e3,0);
-    puVar3 = DAT_0005785c;
-    uVar5 = 0;
-    bVar1 = (bool)isCurrentModePrivileged();
-    if (bVar1) {
-      uVar5 = isIRQinterruptsEnabled();
-    }
-    DWORD_ARRAY_00010120[0x25] = uVar5 | 0x332;
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
-    disableIRQinterrupts();
-    if (DAT_0005785c != (uint *)0x0) {
-      thunk_EXT_FUN_100b854e((char)DAT_0005785c[5],0x4c);
-      (**(code **)("file_access_check" + extraout_r1 * 4 + 3))(puVar3);
-      *(char *)((int)DAT_0005785c + 0x16) = (char)DAT_0005785c[5];
-      *(undefined1 *)(DAT_0005785c + 5) = 0;
-      *(undefined1 *)((int)DAT_0005785c + 0x12) = 0;
-      *(undefined1 *)((int)DAT_0005785c + 0x13) = 0;
-      *(undefined2 *)(DAT_0005785c + 4) = 0;
-      DAT_0005785c = (uint *)0x0;
-    }
-    bVar1 = (bool)isCurrentModePrivileged();
-    if (bVar1) {
-      enableIRQinterrupts(1);
-    }
-  }
-LAB_0010099e:
-  uVar5 = 0;
-  bVar1 = (bool)isCurrentModePrivileged();
-  if (bVar1) {
-    uVar5 = isIRQinterruptsEnabled();
-  }
-  DWORD_ARRAY_00010120[0x25] = uVar5 | 0x332;
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
-  disableIRQinterrupts();
-  DAT_000007d8 = DAT_000007d8 & 0xbf;
-  if (DAT_000007d8 == 0x80) {
-    if (DAT_000007b4 != '\0') {
-      (*(code *)0x1210a4)(0x7ac,0);
-    }
-    iVar2 = _DAT_000007a8;
-    uVar5 = 0;
-    bVar1 = (bool)isCurrentModePrivileged();
-    if (bVar1) {
-      uVar5 = isIRQinterruptsEnabled();
-    }
-    DWORD_ARRAY_00010120[0x25] = uVar5 | 0x332;
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
-    disableIRQinterrupts();
-    if (_DAT_000007a8 != 0) {
-      thunk_EXT_FUN_100b854e(*(undefined1 *)(_DAT_000007a8 + 0x14),0x4c);
-      (**(code **)("file_access_check" + extraout_r1_00 * 4 + 3))(iVar2);
-      *(undefined1 *)(_DAT_000007a8 + 0x16) = *(undefined1 *)(_DAT_000007a8 + 0x14);
-      *(undefined1 *)(_DAT_000007a8 + 0x14) = 0;
-      *(undefined1 *)(_DAT_000007a8 + 0x12) = 0;
-      *(undefined1 *)(_DAT_000007a8 + 0x13) = 0;
-      *(undefined2 *)(_DAT_000007a8 + 0x10) = 0;
-      _DAT_000007a8 = 0;
-    }
-    bVar1 = (bool)isCurrentModePrivileged();
-    if (bVar1) {
-      enableIRQinterrupts(1);
-    }
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
-    DAT_000007d8 = 0;
-  }
-  bVar1 = (bool)isCurrentModePrivileged();
-  if (bVar1) {
-    enableIRQinterrupts(1);
-  }
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
-  DWORD_ARRAY_00010120[0x25] = 0xcc;
-  if (DAT_000007d8 != 0x82) {
-    if (_DAT_0000081c != 0) {
-      if (*(char *)(_DAT_0000081c + 0x1e6) != '\x0e') {
-        (*(code *)0xc416)(*(undefined1 *)(_DAT_0000081c + 0x28c),_DAT_0000081c + 0x180,0,2,0,0);
-        (*(code *)0x6d5f7465)(_DAT_0000081c);
+  *puVar3 = *puVar3 >> 1;
+  if (apuStack_1c[0] != (uint *)0x0) {
+    *(undefined1 *)(apuStack_1c[0] + 5) = 0x2f;
+    *(undefined2 *)(apuStack_1c[0] + 4) = 0;
+    iVar11 = _DAT_0003b2b0;
+    uVar9 = (*(code *)*_DAT_0003b2b4)(*(undefined4 *)(_DAT_0003b2b0 + 0x10));
+    puVar5 = _DAT_0003b2c0;
+    *apuStack_1c[0] = uVar9 & _DAT_0003b2b8;
+    *_DAT_0003b2bc = apuStack_1c[0];
+    (*(code *)*puVar5)(apuStack_1c[0],*(undefined4 *)(iVar11 + 0x10));
+    pcVar6 = _DAT_0003b2c8;
+    puVar2 = _DAT_0003b234;
+    bVar8 = *(byte *)(iVar4 + 0x10);
+    while ((int)((uint)bVar8 << 0x19) < 0) {
+      (*pcVar6)((uint)*puVar2 * 10 + -2);
+      uVar10 = uVar10 + 1;
+      if (_DAT_0003b238 <= uVar10) {
+        (*(code *)*_DAT_0003b244)(_DAT_0003b240,1,6,0,0,_DAT_0003b2cc,0);
+        puVar3 = _DAT_0003b250;
+        uVar10 = 0;
+        bVar1 = (bool)isCurrentModePrivileged();
+        if (bVar1) {
+          uVar10 = isIRQinterruptsEnabled();
+        }
+        *_DAT_0003b250 = *_DAT_0003b250 << 1 | uVar10;
+        piVar7 = _DAT_0003b6d0;
+        disableIRQinterrupts();
+        iVar11 = *_DAT_0003b6d0;
+        if (iVar11 != 0) {
+          func_0x00055404(*(undefined1 *)(iVar11 + 0x14),0x4c);
+          (**(code **)(_DAT_0003b6d4 + extraout_r1 * 4))(iVar11);
+          iVar11 = *piVar7;
+          *(undefined1 *)(iVar11 + 0x16) = *(undefined1 *)(iVar11 + 0x14);
+          *(undefined1 *)(iVar11 + 0x14) = 0;
+          *(undefined1 *)(iVar11 + 0x12) = 0;
+          *(undefined1 *)(iVar11 + 0x13) = 0;
+          *(undefined2 *)(iVar11 + 0x10) = 0;
+          *piVar7 = 0;
+        }
+        bVar1 = (bool)isCurrentModePrivileged();
+        if (bVar1) {
+          enableIRQinterrupts((*puVar3 & 1) == 1);
+        }
+        *puVar3 = *puVar3 >> 1;
+        break;
       }
-      _DAT_0000081c = 0;
+      bVar8 = *(byte *)(iVar4 + 0x10);
     }
-    if (DAT_000007d8 == 0x81) {
+  }
+  puVar3 = _DAT_0003b6dc;
+  uVar10 = 0;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    uVar10 = isIRQinterruptsEnabled();
+  }
+  *_DAT_0003b6dc = *_DAT_0003b6dc << 1 | uVar10;
+  piVar7 = _DAT_0003b6d8;
+  disableIRQinterrupts();
+  bVar8 = *(byte *)(iVar4 + 0x10) & 0xbf;
+  *(byte *)(iVar4 + 0x10) = bVar8;
+  if (bVar8 == 0x80) {
+    if ((char)piVar7[3] != '\0') {
+      (*(code *)*_DAT_0003b6e0)(piVar7 + 1,0);
+    }
+    uVar10 = 0;
+    bVar1 = (bool)isCurrentModePrivileged();
+    if (bVar1) {
+      uVar10 = isIRQinterruptsEnabled();
+    }
+    *puVar3 = *puVar3 << 1 | uVar10;
+    disableIRQinterrupts();
+    iVar11 = *piVar7;
+    if (iVar11 != 0) {
+      func_0x00055404(*(undefined1 *)(iVar11 + 0x14),0x4c);
+      (**(code **)(_DAT_0003b6d4 + extraout_r1_00 * 4))(iVar11);
+      iVar11 = *piVar7;
+      *(undefined1 *)(iVar11 + 0x16) = *(undefined1 *)(iVar11 + 0x14);
+      *(undefined1 *)(iVar11 + 0x14) = 0;
+      *(undefined1 *)(iVar11 + 0x12) = 0;
+      *(undefined1 *)(iVar11 + 0x13) = 0;
+      *(undefined2 *)(iVar11 + 0x10) = 0;
+      *piVar7 = 0;
+    }
+    bVar1 = (bool)isCurrentModePrivileged();
+    if (bVar1) {
+      enableIRQinterrupts((*puVar3 & 1) == 1);
+    }
+    *puVar3 = *puVar3 >> 1;
+    *(undefined1 *)(iVar4 + 0x10) = 0;
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    enableIRQinterrupts((*puVar3 & 1) == 1);
+  }
+  *puVar3 = *puVar3 >> 1;
+  if (*(char *)(iVar4 + 0x10) != -0x7e) {
+    iVar11 = piVar7[0x1d];
+    if (iVar11 != 0) {
+      if (*(char *)(iVar11 + 0x1e6) != '\x0e') {
+        (*(code *)*_DAT_0003b6e4)(*(undefined1 *)(iVar11 + 0x28c),iVar11 + 0x180,0,2,0,0);
+        (*(code *)*_DAT_0003b6e8)(piVar7[0x1d]);
+      }
+      piVar7[0x1d] = 0;
+    }
+    if (*(char *)(iVar4 + 0x10) == -0x7f) {
       return;
     }
   }
-  (*(code *)0x7465675f)(_DAT_000001cc);
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
+  (*(code *)*_DAT_0003b6f0)(*_DAT_0003b6ec);
   return;
 }

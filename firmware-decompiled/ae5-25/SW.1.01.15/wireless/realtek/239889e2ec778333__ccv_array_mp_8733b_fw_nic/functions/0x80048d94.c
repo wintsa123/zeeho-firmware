@@ -1,50 +1,44 @@
-// 功能：功能未能确认；可见将 3 写入 _DAT_80206dc4 的操作。
+// 功能：功能未能确认。向 0x80206ea8 写入字节，向 0x80206db8 写入字节，比较 v1 与 0，调用 0x8004b1f8。
 // 名称：FUN_80048d94
 // 地址：0x80048d94
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-void FUN_80048d94(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+void FUN_80048d94(void)
 
 {
-  bool bVar1;
+  byte bVar1;
   char cVar2;
-  uint in_v0;
-  uint uVar3;
-  undefined4 unaff_retaddr;
 
-  FUN_8004b1f8();
-  uVar3 = FUN_8004156c(0,(in_v0 & 1) != 0);
-  if ((uVar3 & in_v0) != 0) {
+  bVar1 = FUN_8004b1f8();
+  FUN_8004156c(0,(bVar1 & 1) != 0);
+  if ((bVar1 & 0x40) != 0) {
     cVar2 = '\0';
-    if (-1 < *DAT_80201b18) {
+    if (-1 < *pcRam80201b18) {
       cVar2 = -0x80;
     }
-    *DAT_80201b18 = cVar2;
+    *pcRam80201b18 = cVar2;
   }
-  bVar1 = (in_v0 & 0x10) == 0;
-  if (bVar1) {
-    _DAT_80206dc4 = 3;
+  bRam80206ea8 = bVar1 & 0x10;
+  if ((bVar1 & 0x10) == 0) {
+    sRam80206dc4 = 3;
   }
   else {
-    _DAT_80206dc4 = 4;
-    DAT_80206eb0 = 0;
+    bRam80206ea8 = 1;
+    sRam80206dc4 = 4;
+    uRam80206eb0 = 0;
   }
-  DAT_80206ea8 = !bVar1;
-  DAT_80206dbb = 0;
-  DAT_80206dbc = 0;
-  DAT_80206dc9 = 0;
-  DAT_80206dc8 = 0;
-  cVar2 = FUN_80041ac8();
-  DAT_80206dcd = 0x60;
-  DAT_80206dcc = (cVar2 + '\x05') * '\b';
-  DAT_80206db8 = 0x60;
-  _DAT_80206dc4 = DAT_80206dfd + 5;
-  *DAT_80201448 = (char)_DAT_80206dc4;
-  *DAT_8020144c = *DAT_8020144c & 0xf8;
-  FUN_8004adc0(&DAT_80206dc0,DAT_80206ea8,param_3,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  uRam80206dbb = 0;
+  uRam80206dbc = 0;
+  uRam80206dc9 = 0;
+  uRam80206dc8 = 0;
+  FUN_80041ac8();
+  uRam80206dcd = 0x60;
+  cRam80206dcc = (bRam80206dfd + 5) * '\b';
+  uRam80206db8 = 0x60;
+  sRam80206dc4 = bRam80206dfd + 5;
+  *puRam80201448 = (char)sRam80206dc4;
+  *pbRam8020144c = *pbRam8020144c & 0xf8;
+  FUN_8004adc0(0x80206dc0,bRam80206ea8);
   return;
 }

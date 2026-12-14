@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x1f4fc MD5Transform，把 64 字节输入解成字数组，执行 MD5 轮函数并将结果累加到四字状态。
 // 名称：FUN_00340a1a
 // 地址：0x340a1a
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x2f4fc。
 void FUN_00340a1a(int *param_1,undefined4 param_2)
 
 {
@@ -34,7 +35,7 @@ void FUN_00340a1a(int *param_1,undefined4 param_2)
   uVar3 = param_1[1];
   uVar4 = param_1[2];
   uVar5 = param_1[3];
-  FUN_00327e6c(&local_128,param_2,0x40);
+  MD5Decode(&local_128,param_2,0x40);
   uVar1 = (uVar5 & ~uVar3 | uVar3 & uVar4) + local_128 + iVar6 + 0xd76aa478;
   uVar2 = uVar3 + (uVar1 >> 0x19 | uVar1 * 0x80);
   uVar1 = uVar5 + (uVar4 & ~uVar2 | uVar2 & uVar3) + local_124 + 0xe8c7b756;

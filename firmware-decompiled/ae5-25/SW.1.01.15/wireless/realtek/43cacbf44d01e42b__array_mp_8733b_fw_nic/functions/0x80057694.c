@@ -1,8 +1,8 @@
-// 功能：功能未能确认。
+// 功能：功能未能确认。读写 0x80206bc0 的字节，经 0x80200178 回调。
 // 名称：FUN_80057694
 // 地址：0x80057694
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80057694(int param_1)
 
@@ -11,21 +11,17 @@ void FUN_80057694(int param_1)
   byte bVar2;
   byte bVar3;
   byte bVar4;
-  int iVar5;
-  uint uVar6;
 
-  (*DAT_80200178)(&DAT_80206bc1,param_1,2);
+  (*pcRam80200178)(0x80206bc1,param_1,2);
   bVar1 = *(byte *)(param_1 + 6);
   bVar2 = *(byte *)(param_1 + 5);
   bVar3 = *(byte *)(param_1 + 3);
   bVar4 = *(byte *)(param_1 + 4);
-  DAT_80206bc0 = DAT_80206bc0 & 0xf | *(char *)(param_1 + 2) << 4 | 1;
-  uVar6 = (uint)DAT_80206bc0;
-  (*DAT_802001e8)(uVar6);
-  iVar5 = (*DAT_802001f0)(uVar6 >> 4);
-  **(byte **)(iVar5 + 0x1ab8) = **(byte **)(iVar5 + 0x1ab8) & 0xf8 | DAT_80206bc0 >> 4;
-  *DAT_80201abc = (uint)bVar1 << 0x18 | (uint)bVar2 << 0x10 | (uint)bVar3 | (uint)bVar4 << 8;
-  (*DAT_802001b0)(0,0x2000);
-                    /* WARNING: Treating indirect jump as return */
+  bRam80206bc0 = bRam80206bc0 & 0xf | *(byte *)(param_1 + 2) << 4 | 1;
+  (*pcRam802001e8)(*(byte *)(param_1 + 2) & 0xf);
+  (*pcRam802001f0)(bRam80206bc0 >> 4);
+  *pbRam80201ab8 = *pbRam80201ab8 & 0xf8 | bRam80206bc0 >> 4;
+  *puRam80201abc = (uint)bVar1 << 0x18 | (uint)bVar2 << 0x10 | (uint)bVar3 | (uint)bVar4 << 8;
+  (*pcRam802001b0)(0,0x2000);
   return;
 }

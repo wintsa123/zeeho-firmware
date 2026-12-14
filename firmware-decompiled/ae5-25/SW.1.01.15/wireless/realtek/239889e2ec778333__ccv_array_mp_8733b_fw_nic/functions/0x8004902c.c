@@ -1,19 +1,15 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：只有第一个状态的位 0 置位且第二个状态的位 0 清零时才先执行可选调用。两条路径均在 0x80047f60 收尾。
 // 名称：FUN_8004902c
 // 地址：0x8004902c
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Control flow encountered bad instruction data */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004902c(void)
 
 {
-  if (((DAT_80205207 & 1) != 0) && ((DAT_802070b7 & 1) == 0)) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-    halt_baddata();
+  if (((bRam80205207 & 1) != 0) && ((bRam802070b7 & 1) == 0)) {
+    FUN_800564c8();
   }
   FUN_80047f60();
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

@@ -1,38 +1,29 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x8003e3bc 的字，写入 v0+0x0 指向的字节，比较 v0 与 1，经 0x80207578 回调。
 // 名称：FUN_801012d8
 // 地址：0x801012d8
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x800312d8。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_801012d8(void)
 
 {
-  uint uVar1;
-  code *UNRECOVERED_JUMPTABLE;
+  int iVar1;
 
-  if (*_DAT_8003e3bc != '\0') {
-    *_DAT_8003e3bc = '\0';
-    *_DAT_8003e348 = 2;
-    if ((DAT_80204541 & 2) == 0) {
-      DAT_8020454d = DAT_8020454d + 1;
-      DAT_80204545 = DAT_80204545 & 0xef;
-      if (DAT_802045ac < DAT_8020454d) {
-        uVar1 = (uint)DAT_80207578 ^ 1;
-        (*DAT_80207578)(DAT_80207ee5);
-        if (uVar1 == 0) {
-          DAT_80204541 = DAT_80204541 & 0xdf;
-        }
+  if (*pcRam8003e3bc != '\0') {
+    *pcRam8003e3bc = '\0';
+    *puRam8003e348 = 2;
+    if ((bRam80204541 & 2) == 0) {
+      bRam8020454d = bRam8020454d + 1;
+      bRam80204545 = bRam80204545 & 0xef;
+      if ((bRam802045ac < bRam8020454d) && (iVar1 = (*pcRam80207578)(uRam80207ee5), iVar1 == 1)) {
+        bRam80204541 = bRam80204541 & 0xdf;
       }
     }
     else {
-      DAT_80204541 = DAT_80204541 & 0xfd;
-      DAT_80204545 = DAT_80204545 & 0xfd;
+      bRam80204541 = bRam80204541 & 0xfd;
+      bRam80204545 = bRam80204545 & 0xfd;
     }
   }
-                    /* WARNING: Could not recover jumptable at 0x80101374. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

@@ -1,18 +1,19 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x39882，关联对象 +0x1d 为零时先发送 0x24 通知，再把三个输入传给原处理。
 // 名称：FUN_00410420
 // 地址：0x410420
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x39882 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00410420(undefined4 param_1,int param_2,int param_3)
 
 {
   if (*(char *)(*(int *)(param_2 + 0x164) + 0x1d) == '\0') {
-    (*_DAT_4ec80000)(param_2,0x24,*(undefined1 *)(param_3 + 4),0);
+    (*(code *)*_DAT_00039ac0)(param_2,0x24,*(undefined1 *)(param_3 + 4),0);
     return;
   }
-  thunk_EXT_FUN_b4031006(param_1,param_2,param_3);
+  func_0x00055d04(param_1,param_2,param_3);
   return;
 }

@@ -1,33 +1,26 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。向 0x80204b30 写入字节，向 0x80206d07 写入字节，按 a0 是否为零选择路径，调用 0x80057c1c。
 // 名称：FUN_8004bafc
 // 地址：0x8004bafc
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8004bb74) overlaps instruction at (ram,0x8004bb70)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-void FUN_8004bafc(char *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+void FUN_8004bafc(char *param_1,undefined4 param_2)
 
 {
-  char in_v0;
-  undefined4 unaff_retaddr;
+  char cVar1;
 
-  if ((param_1 == (char *)0x0) || (in_v0 = *param_1, in_v0 != '\0')) {
-    param_4 = unaff_retaddr;
+  if ((param_1 != (char *)0x0) && (cVar1 = *param_1, cVar1 == '\0')) {
+    uRam80204b32 = 0x78;
+    uRam80206d04 = uRam802051c9;
+    uRam80206d05 = uRam802051ca;
+    uRam80206d06 = uRam80206be4;
+    uRam80206d07 = uRam80206bf0;
+    uRam80206d08 = uRam80206be6;
+    uRam80206d09 = uRam80206bf2;
+    cRam80204b30 = cVar1;
+    cRam80204b31 = cVar1;
+    (*pcRam80200178)(0x80204b34,0x80206d04,0x78);
+    FUN_80057c1c(param_2,0x80204b30,0x7c);
   }
-  _DAT_80204b32 = 0x78;
-  DAT_80206d04 = DAT_802051c9;
-  DAT_80206d05 = DAT_802051ca;
-  DAT_80206d06 = DAT_80206be4;
-  DAT_80206d07 = DAT_80206bf0;
-  DAT_80206d08 = DAT_80206be6;
-  DAT_80206d09 = DAT_80206bf2;
-  DAT_80204b30 = in_v0;
-  DAT_80204b31 = in_v0;
-  (*DAT_80200178)(param_2,&DAT_80206d04,0x78,param_4);
-  FUN_80057c1c();
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

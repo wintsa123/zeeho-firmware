@@ -1,42 +1,37 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80206d97 的字节，写入 s0+0x1c75 指向的字节，比较 v0 与 12，调用 0x80044444。
 // 名称：FUN_80044544
 // 地址：0x80044544
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x800445e0) overlaps instruction at (ram,0x800445dc)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80044544(undefined1 param_1)
 
 {
-  int iVar1;
-  uint uVar2;
-  byte extraout_v1;
-  undefined4 unaff_retaddr;
-  undefined1 local_60 [32];
-  undefined4 local_40;
-  undefined1 *local_3c;
-  undefined4 local_38;
-  undefined2 local_30;
-  undefined1 local_2d;
-  undefined1 local_2c;
+  uint uVar1;
+  undefined1 auStack_60 [32];
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  ushort uStack_30;
+  undefined1 uStack_2d;
+  undefined1 uStack_2c;
 
-  iVar1 = FUN_80044444(param_1);
-  if (iVar1 != 0xc) {
-    iVar1 = FUN_80043ac0(0xc,0,param_1);
-    (**(code **)(iVar1 + 0x214))(0xff,0,0);
-    DAT_80206d95 = extraout_v1 | 1;
-    local_30 = func_0x800176bc(&local_40,0,0x2c);
-    local_2c = param_1;
-    local_2d = 8;
-    local_40 = 0x80043985;
-    local_3c = &LAB_800417a0_1;
-    for (uVar2 = 0; uVar2 < 0x1c; uVar2 = uVar2 + 1) {
-      local_60[uVar2] = *(undefined1 *)((int)&local_30 + uVar2);
+  FUN_80044444(param_1);
+  if (cRam80206d97 != '\f') {
+    FUN_80043ac0(0xc,0,param_1);
+    (*pcRam80200214)(0xff,0,0);
+    bRam80206d95 = bRam80206d95 | 1;
+    func_0x800176bc(&uStack_40,0,0x2c);
+    uStack_2c = param_1;
+    uStack_30 = (ushort)bRam802051a6;
+    uStack_2d = 8;
+    uStack_40 = 0x80043985;
+    uStack_3c = 0x800417a1;
+    for (uVar1 = 0; uVar1 < 0x1c; uVar1 = uVar1 + 1) {
+      auStack_60[uVar1] = *(undefined1 *)((int)&uStack_30 + uVar1);
     }
+    FUN_8004940c(0x80043985,0x800417a1,uStack_38,uStack_34);
   }
-  FUN_8004940c(local_40,local_3c,local_38,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

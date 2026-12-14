@@ -1,26 +1,18 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80201a04 的字，写入 a0+0x0 指向的字节，比较 a0 与 1。
 // 名称：FUN_80047068
 // 地址：0x80047068
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x80047086) overlaps instruction at (ram,0x80047084)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80047068(char param_1)
 
 {
-  byte *pbVar1;
-
-  pbVar1 = DAT_80201a04;
   if (param_1 == '\x01') {
-    *DAT_80201a04 = *DAT_80201a04 | 3;
-    if (pbVar1 == (byte *)0x0) {
-      return;
-    }
+    *pbRam80201a04 = *pbRam80201a04 | 3;
+    return;
   }
-  else if (param_1 == '\0') {
-    *DAT_80201a04 = *DAT_80201a04 & 0xfc;
+  if (param_1 == '\0') {
+    *pbRam80201a04 = *pbRam80201a04 & 0xfc;
   }
   return;
 }

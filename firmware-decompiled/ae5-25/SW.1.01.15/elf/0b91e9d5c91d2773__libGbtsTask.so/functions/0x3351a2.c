@@ -1,15 +1,16 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x13c84 freecmd，若包装对象首字段指向一块已分配缓冲则先释放它，再释放包装对象。
 // 名称：FUN_003351a2
 // 地址：0x3351a2
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-void FUN_003351a2(int *param_1)
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x23c84。
+void FUN_003351a2(undefined4 *param_1)
 
 {
-  if (*param_1 != 0) {
-    FUN_00327b74();
+  if ((void *)*param_1 != (void *)0x0) {
+    free((void *)*param_1);
   }
-  FUN_00327b78(param_1);
+  free(param_1);
   return;
 }

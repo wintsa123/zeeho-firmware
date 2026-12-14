@@ -1,43 +1,32 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。向 0x80204a45 写入字节，向 0x80204a46 写入半字，比较 v0 与 6，调用 0x80057c1c。
 // 名称：FUN_80057ef8
 // 地址：0x80057ef8
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80057f6c) overlaps instruction at (ram,0x80057f68)
-    */
-
-void FUN_80057ef8(int param_1,int param_2,uint param_3)
+void FUN_80057ef8(int param_1,undefined4 param_2)
 
 {
   byte bVar1;
-  int iVar2;
-  code *UNRECOVERED_JUMPTABLE;
+  char cVar2;
 
   if (*(short *)(param_1 + 2) != 0) {
     bVar1 = *(byte *)(param_1 + 4);
-    param_1 = param_2;
     if (bVar1 < 6) {
       uRam80204a45 = 0;
       uRam80204a44 = 0;
       uRam80204a46 = 4;
-      iVar2 = 4;
       bRam80204a48 = bVar1;
-      (*DAT_80200178)(0x80204a49,(uint)bVar1 * 3 + -0x7fdfd2e8,4);
-      param_3 = iVar2 + 4U & 0xff;
-      param_2 = -0x7fdfb5bc;
+      (*pcRam80200178)(0x80204a49,(uint)bVar1 * 3 + -0x7fdfd2e8,3);
+      cVar2 = (char)uRam80204a46 + '\x04';
     }
     else {
       uRam80204a45 = 0;
       uRam80204a44 = 0;
       uRam80204a46 = 0;
-      param_3 = 4;
-      param_2 = -0x7fdfb5bc;
+      cVar2 = '\x04';
     }
+    FUN_80057c1c(param_2,0x80204a44,cVar2);
   }
-  FUN_80057c1c(param_1,param_2,param_3);
-                    /* WARNING: Could not recover jumptable at 0x80057f74. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

@@ -1,26 +1,34 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x3e4b0，保存共享记录 +8 的值，满足模式和计数条件时临时清空相关字段，原处理完成后恢复。
 // 名称：FUN_0041504e
 // 地址：0x41504e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x3e4b0 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0041504e(void)
 
 {
-  undefined1 uVar1;
+  byte bVar1;
+  undefined1 uVar2;
+  int iVar3;
+  int iVar4;
 
-  uVar1 = DAT_d5c00009;
-  if (((int)((uint)DAT_d5c00007 << 0x1c) < 0) && (_DAT_d5c00015 <= _DAT_d5c00013)) {
-    DAT_82880009 = DAT_82880018;
+  iVar3 = _DAT_0003e7bc;
+  bVar1 = *(byte *)(_DAT_0003e7bc + 6);
+  uVar2 = *(undefined1 *)(_DAT_0003e7bc + 8);
+  if (((int)((uint)bVar1 << 0x1c) < 0) &&
+     (*(ushort *)(_DAT_0003e7c0 + 0x14) <= *(ushort *)(_DAT_0003e7bc + 0x12))) {
+    *(undefined1 *)(_DAT_0003e7c8 + 8) = *(undefined1 *)(_DAT_0003e7c4 + 0x17);
   }
-  if ((((DAT_d5c00007 & 7) >> 2 != 1 || DAT_0a5c0000 != '\0') || (_DAT_0a5c0034 << 8 < 0)) ||
-     (DAT_7f300018 != '\0')) {
-    DAT_d5c00009 = 0;
-    DAT_3920001f = 0;
+  iVar4 = _DAT_0003e7d8;
+  if ((((bVar1 & 7) >> 2 != 1 || *_DAT_0003e7cc != '\0') ||
+      (*(int *)(_DAT_0003e7d0 + 0x34) << 8 < 0)) || (*(char *)(_DAT_0003e7d4 + 0x18) != '\0')) {
+    *(undefined1 *)(iVar3 + 8) = 0;
+    *(undefined1 *)(iVar4 + 0x1e) = 0;
   }
-  thunk_EXT_FUN_b4031004();
-  DAT_d5c00009 = uVar1;
+  func_0x00055ef0();
+  *(undefined1 *)(iVar3 + 8) = uVar2;
   return;
 }

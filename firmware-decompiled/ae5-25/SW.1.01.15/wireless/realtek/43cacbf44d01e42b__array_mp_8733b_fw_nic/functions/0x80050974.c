@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x80200f18 的字，写入 a0+0x18 指向的字节，比较 v0 与 1，调用 0x8004fef4。
 // 名称：FUN_80050974
 // 地址：0x80050974
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80050974(char param_1)
 
@@ -10,104 +10,99 @@ void FUN_80050974(char param_1)
   undefined4 uVar1;
   undefined4 uVar2;
   ushort uVar3;
-  byte *pbVar4;
+  uint uVar4;
   uint uVar5;
-  byte *pbVar6;
+  int iVar6;
   byte *pbVar7;
-  uint uVar8;
-  code *UNRECOVERED_JUMPTABLE;
-  undefined4 local_40;
-  undefined4 local_3c;
-  undefined1 local_38;
-  undefined4 local_34;
-  undefined4 local_30;
-  undefined1 local_2c;
-  undefined1 auStack_2b [3];
-  undefined4 local_28;
-  undefined4 local_24;
-  undefined4 local_20;
-  undefined4 local_1c;
-  undefined1 *local_18;
-  undefined1 *local_14;
+  byte *pbVar8;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined1 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined1 uStack_2c;
+  byte abStack_2b [3];
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  byte *pbStack_18;
+  byte *pbStack_14;
 
-  local_40 = DAT_80200f18;
-  local_3c = DAT_80200f1c;
-  local_38 = DAT_80200f20;
-  local_34 = DAT_80200f0c;
-  local_30 = DAT_80200f10;
-  local_2c = DAT_80200f14;
+  uStack_40 = uRam80200f18;
+  uStack_3c = uRam80200f1c;
+  uStack_38 = uRam80200f20;
+  uStack_34 = uRam80200f0c;
+  uStack_30 = uRam80200f10;
+  uStack_2c = uRam80200f14;
   if (param_1 == '\x01') {
-    uVar5 = 0;
+    iVar6 = 0;
     do {
-      uVar1 = local_28;
-      uVar3 = (ushort)(byte)auStack_2b[uVar5 - 9];
-      if (10 < (byte)auStack_2b[uVar5 - 9]) {
+      uVar1 = uStack_28;
+      uVar3 = (ushort)abStack_2b[iVar6 + -9];
+      if (10 < abStack_2b[iVar6 + -9]) {
         uVar3 = 10;
       }
-      local_1c = CONCAT22(uVar3 + 2,(undefined2)local_1c);
-      local_28 = CONCAT31(local_28._1_3_,0xe);
-      uVar2 = local_28;
-      local_28._3_1_ = SUB41(uVar1,3);
-      local_28._0_2_ = (undefined2)uVar2;
-      local_28._0_3_ = CONCAT12(1,(undefined2)local_28);
-      local_28 = CONCAT13(auStack_2b[uVar5 - 0x15],(undefined3)local_28);
-      uVar5 = uVar5 + 1;
-      uVar8 = uVar5 ^ 9;
-      FUN_8004fef4(local_28,local_24,local_20,local_1c);
-    } while (uVar8 != 0);
+      uStack_1c = CONCAT22(uVar3 + 2,(undefined2)uStack_1c);
+      uStack_28 = CONCAT31(uStack_28._1_3_,0xe);
+      uVar2 = uStack_28;
+      uStack_28._3_1_ = SUB41(uVar1,3);
+      uStack_28._0_2_ = (undefined2)uVar2;
+      uStack_28._0_3_ = CONCAT12(1,(undefined2)uStack_28);
+      uStack_28 = CONCAT13(abStack_2b[iVar6 + -0x15],(undefined3)uStack_28);
+      iVar6 = iVar6 + 1;
+      FUN_8004fef4(uStack_28,uStack_24,uStack_20,uStack_1c);
+    } while (iVar6 != 9);
   }
   else if (param_1 == '\b') {
-    pbVar6 = (byte *)&local_34;
-    pbVar7 = (byte *)&local_40;
-    local_18 = auStack_2b;
+    pbVar7 = (byte *)&uStack_34;
+    pbVar8 = (byte *)&uStack_40;
+    pbStack_18 = abStack_2b;
     do {
-      uVar1 = local_28;
-      uVar5 = (uint)*pbVar6;
-      if (10 < uVar5) {
-        uVar5 = 10;
+      uVar1 = uStack_28;
+      uVar4 = (uint)*pbVar7;
+      if (10 < uVar4) {
+        uVar4 = 10;
       }
-      local_1c = CONCAT22((short)uVar5 + 2,(undefined2)local_1c);
-      local_28 = CONCAT31(local_28._1_3_,0xe);
-      uVar2 = local_28;
-      local_28._3_1_ = SUB41(uVar1,3);
-      local_28._0_2_ = (undefined2)uVar2;
-      local_28._0_3_ = CONCAT12(8,(undefined2)local_28);
-      local_28 = CONCAT13(*pbVar7,(undefined3)local_28);
-      for (uVar8 = 0; (uVar8 & 0xff) < uVar5; uVar8 = uVar8 + 1) {
-        auStack_2b[uVar8 + 7] = *(undefined1 *)(uVar8 + *pbVar7 + -0x7fdf8700);
+      uStack_1c = CONCAT22((short)uVar4 + 2,(undefined2)uStack_1c);
+      uStack_28 = CONCAT31(uStack_28._1_3_,0xe);
+      uVar2 = uStack_28;
+      uStack_28._3_1_ = SUB41(uVar1,3);
+      uStack_28._0_2_ = (undefined2)uVar2;
+      uStack_28._0_3_ = CONCAT12(8,(undefined2)uStack_28);
+      uStack_28 = CONCAT13(*pbVar8,(undefined3)uStack_28);
+      for (uVar5 = 0; (uVar5 & 0xff) < uVar4; uVar5 = uVar5 + 1) {
+        abStack_2b[uVar5 + 7] = *(byte *)(uVar5 + *pbVar8 + -0x7fdf8700);
       }
-      pbVar6 = pbVar6 + 1;
       pbVar7 = pbVar7 + 1;
-      pbVar4 = (byte *)FUN_8004fef4(local_28,local_24,local_20,local_1c);
-    } while (pbVar6 != pbVar4);
+      pbVar8 = pbVar8 + 1;
+      FUN_8004fef4(uStack_28,uStack_24,uStack_20,uStack_1c);
+    } while (pbVar7 != pbStack_18);
   }
   else if (param_1 == '\t') {
-    pbVar6 = (byte *)&local_34;
-    pbVar7 = (byte *)&local_40;
-    local_14 = auStack_2b;
+    pbVar7 = (byte *)&uStack_34;
+    pbVar8 = (byte *)&uStack_40;
+    pbStack_14 = abStack_2b;
     do {
-      uVar1 = local_28;
-      uVar5 = (uint)*pbVar6;
-      if (10 < uVar5) {
-        uVar5 = 10;
+      uVar1 = uStack_28;
+      uVar4 = (uint)*pbVar7;
+      if (10 < uVar4) {
+        uVar4 = 10;
       }
-      local_1c = CONCAT22((short)uVar5 + 2,(undefined2)local_1c);
-      local_28 = CONCAT31(local_28._1_3_,0xe);
-      uVar2 = local_28;
-      local_28._3_1_ = SUB41(uVar1,3);
-      local_28._0_2_ = (undefined2)uVar2;
-      local_28._0_3_ = CONCAT12(9,(undefined2)local_28);
-      local_28 = CONCAT13(*pbVar7,(undefined3)local_28);
-      for (uVar8 = 0; (uVar8 & 0xff) < uVar5; uVar8 = uVar8 + 1) {
-        auStack_2b[uVar8 + 7] = *(undefined1 *)(uVar8 + *pbVar7 + -0x7fdf86ac);
+      uStack_1c = CONCAT22((short)uVar4 + 2,(undefined2)uStack_1c);
+      uStack_28 = CONCAT31(uStack_28._1_3_,0xe);
+      uVar2 = uStack_28;
+      uStack_28._3_1_ = SUB41(uVar1,3);
+      uStack_28._0_2_ = (undefined2)uVar2;
+      uStack_28._0_3_ = CONCAT12(9,(undefined2)uStack_28);
+      uStack_28 = CONCAT13(*pbVar8,(undefined3)uStack_28);
+      for (uVar5 = 0; (uVar5 & 0xff) < uVar4; uVar5 = uVar5 + 1) {
+        abStack_2b[uVar5 + 7] = *(byte *)(uVar5 + *pbVar8 + -0x7fdf86ac);
       }
-      pbVar6 = pbVar6 + 1;
       pbVar7 = pbVar7 + 1;
-      pbVar4 = (byte *)FUN_8004fef4(local_28,local_24,local_20,local_1c);
-    } while (pbVar6 != pbVar4);
+      pbVar8 = pbVar8 + 1;
+      FUN_8004fef4(uStack_28,uStack_24,uStack_20,uStack_1c);
+    } while (pbVar7 != pbStack_14);
   }
-                    /* WARNING: Could not recover jumptable at 0x80050ae0. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

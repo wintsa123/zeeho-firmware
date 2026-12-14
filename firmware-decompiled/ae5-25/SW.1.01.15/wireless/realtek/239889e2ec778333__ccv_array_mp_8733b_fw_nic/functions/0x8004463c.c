@@ -1,51 +1,48 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读写 0x80206db1 的字节，向 0x80206dac 写入字节，比较 v0 与 4096，调用 0x80044064。
 // 名称：FUN_8004463c
 // 地址：0x8004463c
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004463c(uint param_1)
 
 {
   ushort uVar1;
-  byte bVar2;
-  code *UNRECOVERED_JUMPTABLE;
-  undefined4 local_20;
-  undefined4 local_1c;
-  undefined2 local_18;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined2 uStack_18;
 
-  local_20 = DAT_80200e90;
+  uStack_20 = uRam80200e90;
   param_1 = param_1 & 0xff;
-  local_1c = DAT_80200e94;
-  local_18 = DAT_80200e98;
-  uVar1 = *(ushort *)((int)&local_20 + param_1 * 2);
+  uStack_1c = uRam80200e94;
+  uStack_18 = uRam80200e98;
+  uVar1 = *(ushort *)((int)&uStack_20 + param_1 * 2);
   if (((uVar1 & 0xff00) == 0x1000) || ((uVar1 & 0xff00) == 0)) {
-    uVar1 = *(ushort *)((uint)*(ushort *)((int)&local_20 + param_1 * 2) + DAT_80201410);
+    uVar1 = *(ushort *)((uint)*(ushort *)((int)&uStack_20 + param_1 * 2) + iRam80201410);
   }
   else {
-    uVar1 = *(ushort *)((uint)uVar1 + DAT_80201414);
+    uVar1 = *(ushort *)((uint)uVar1 + iRam80201414);
   }
   if ((uVar1 & 0xc000) == 0) {
-    DAT_80206db1 = DAT_80206db1 & 0xf8;
+    bRam80206db1 = bRam80206db1 & 0xf8;
+    FUN_80044064(param_1);
   }
   else {
     if ((uVar1 & 0x4000) == 0) {
-      DAT_80206db1 = DAT_80206db1 & 0xfa;
+      bRam80206db1 = bRam80206db1 & 0xfa;
     }
     else {
-      FUN_800405bc(param_1);
+      FUN_800405bc(0);
+      FUN_800445ec(param_1);
     }
     if ((short)uVar1 < 0) {
-      DAT_80206db1 = DAT_80206db1 | 2;
-      bVar2 = (*DAT_80200248)(0x154,0,DAT_802051d7);
-      DAT_80206dac = bVar2 | 2;
+      bRam80206db1 = bRam80206db1 | 2;
+      (*pcRam80200248)(0x154,0,uRam802051d7);
+      bRam80206dac = bRam80206dac | 2;
     }
     else {
-      DAT_80206db1 = DAT_80206db1 & 0xfd;
+      bRam80206db1 = bRam80206db1 & 0xfd;
     }
   }
-                    /* WARNING: Could not recover jumptable at 0x80044754. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

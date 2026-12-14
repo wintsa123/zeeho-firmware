@@ -1,45 +1,38 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。写入 a0+0x0 指向的字节，比较 v0 与 28，调用 0x80040de0。
 // 名称：FUN_800495f4
 // 地址：0x800495f4
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_800495f4(void)
 
 {
-  int in_v0;
-  uint uVar1;
-  code *pcVar2;
-  code *UNRECOVERED_JUMPTABLE;
-  byte abStack_58 [32];
-  code *apcStack_38 [4];
-  byte abStack_28 [32];
+  int iVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  char acStack_58 [32];
+  code *pcStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  char acStack_28 [32];
 
-  pcVar2 = (code *)0x0;
-  if (in_v0 == 0) {
+  iVar1 = FUN_80040de0();
+  if (iVar1 == 0) {
     do {
       do {
-        if (pcVar2 == (code *)0x0) {
-          FUN_80049280(apcStack_38);
-          goto LAB_8004964c;
+        iVar1 = FUN_80049280(&pcStack_38);
+        if (iVar1 == 0) {
+          return;
         }
-        pcVar2 = (code *)(uint)abStack_28[0x17];
-      } while (((code *)(uint)abStack_28[0x17] != (code *)0x0) ||
-              (pcVar2 = apcStack_38[0], apcStack_38[0] == (code *)0x0));
-      FUN_800495a0(apcStack_38,apcStack_38[0]);
-      pcVar2 = apcStack_38[0];
-    } while (apcStack_38[0] == (code *)0x0);
-    (*apcStack_38[0])(abStack_28);
-    for (uVar1 = 0; uVar1 < 0x1c; uVar1 = uVar1 + 1) {
-      abStack_58[uVar1] = abStack_28[uVar1];
+      } while ((acStack_28[0x17] != '\0') || (pcStack_38 == (code *)0x0));
+      uVar2 = FUN_800495a0(&pcStack_38);
+      iVar1 = (*pcStack_38)(acStack_28,uVar2);
+    } while (iVar1 == 0);
+    for (uVar3 = 0; uVar3 < 0x1c; uVar3 = uVar3 + 1) {
+      acStack_58[uVar3] = acStack_28[uVar3];
     }
+    FUN_80049548(pcStack_38,uStack_34,uStack_30,uStack_2c);
   }
-  else {
-    FUN_80040de0();
-  }
-LAB_8004964c:
-                    /* WARNING: Could not recover jumptable at 0x80049652. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

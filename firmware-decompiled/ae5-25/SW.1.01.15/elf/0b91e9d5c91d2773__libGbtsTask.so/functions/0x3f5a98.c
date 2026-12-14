@@ -1,27 +1,32 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6574 补丁 0x248fe，第二参数为 1 时换算 3200 与输入字段的比值，将结果限制在 10 至 65535 并同步到两个半字。
 // 名称：FUN_003f5a98
 // 地址：0x3f5a98
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6574 补丁 0x248fe 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003f5a98(int param_1,int param_2)
 
 {
-  uint uVar1;
+  int iVar1;
+  uint uVar2;
 
   if (param_2 != 1) {
     return;
   }
-  uVar1 = thunk_EXT_FUN_b4031008(0xc80,*(undefined2 *)(param_1 + 8));
-  if ((uVar1 < 0x6ddc0001) && (uVar1 < 10)) {
-    uVar1 = 10;
+  uVar2 = func_0x00025914(0xc80,*(undefined2 *)(param_1 + 8));
+  iVar1 = _DAT_00024ad8;
+  if ((_DAT_00024ad4 < uVar2) || (9 < uVar2)) {
+    if (_DAT_00024ad4 < uVar2) {
+      uVar2 = _DAT_00024ad4;
+    }
   }
-  else if (0x6ddc0000 < uVar1) {
-    uVar1 = 0;
+  else {
+    uVar2 = 10;
   }
-  _DAT_01b8000a = (short)uVar1;
-  _DAT_01b80008 = (short)uVar1;
+  *(short *)(_DAT_00024ad8 + 8) = (short)uVar2;
+  *(short *)(iVar1 + 6) = (short)uVar2;
   return;
 }

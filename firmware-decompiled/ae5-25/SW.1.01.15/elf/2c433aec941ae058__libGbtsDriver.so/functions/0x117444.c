@@ -1,42 +1,43 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x51dc4，检查表、记录指针和输入是否有效，通过 0x13968 槽查询记录并在临界区处理匹配结果。
 // 名称：FUN_00117444
 // 地址：0x117444
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x51dc4 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int FUN_00117444(int *param_1,int param_2)
 
 {
   bool bVar1;
-  int iVar2;
-  uint uVar3;
+  uint *puVar2;
+  int iVar3;
+  uint uVar4;
 
   if (((param_2 == 0) || (param_1 == (int *)0x0)) || (*param_1 == 0)) {
-    DWORD_ARRAY_00010120[0x25] = 0x199;
     return 0xff;
   }
-  iVar2 = (*(code *)0x72657669)(param_1);
-  uVar3 = 0;
+  iVar3 = (*(code *)*_DAT_00051e64)(param_1);
+  puVar2 = _DAT_00051e5c;
+  uVar4 = 0;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
-    uVar3 = isIRQinterruptsEnabled();
+    uVar4 = isIRQinterruptsEnabled();
   }
-  DWORD_ARRAY_00010120[0x25] = uVar3 | 0x332;
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
+  *_DAT_00051e5c = *_DAT_00051e5c << 1 | uVar4;
   disableIRQinterrupts();
-  if (iVar2 < (int)(*(byte *)((int)param_1 + 5) - 1)) {
-    thunk_EXT_FUN_100b8490
-              (*param_1 + iVar2 * 8,*param_1 + iVar2 * 8 + 8,
-               ((uint)*(byte *)((int)param_1 + 5) - iVar2) * 8 + -8);
+  if (iVar3 < (int)(*(byte *)((int)param_1 + 5) - 1)) {
+    func_0x00055d7c(*param_1 + iVar3 * 8,*param_1 + iVar3 * 8 + 8,
+                    ((uint)*(byte *)((int)param_1 + 5) - iVar3) * 8 + -8);
   }
-  if (iVar2 != 0xff) {
+  if (iVar3 != 0xff) {
     *(char *)((int)param_1 + 5) = *(char *)((int)param_1 + 5) + -1;
   }
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
-    enableIRQinterrupts(1);
+    enableIRQinterrupts((*puVar2 & 1) == 1);
   }
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
-  DWORD_ARRAY_00010120[0x25] = 0xcc;
-  return iVar2;
+  *puVar2 = *puVar2 >> 1;
+  return iVar3;
 }

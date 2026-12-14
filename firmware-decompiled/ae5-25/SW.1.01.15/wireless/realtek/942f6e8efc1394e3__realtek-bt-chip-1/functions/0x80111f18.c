@@ -1,19 +1,14 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。按 v0 是否为零选择路径，通过 0x80111f34 的字面量 0x8011342d 转交处理。
 // 名称：FUN_80111f18
 // 地址：0x80111f18
 // 组件：realtek-bt-chip-1
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，MIPS16 带延迟槽
 
-void FUN_80111f18(int param_1)
+undefined4 FUN_80111f18(int param_1)
 
 {
-  code *UNRECOVERED_JUMPTABLE;
-
   if ((*(byte *)(param_1 + 3) & 9) != 0) {
-    (*DAT_80111f34)();
+    (*pcRam80111f34)();
   }
-                    /* WARNING: Could not recover jumptable at 0x80111f2e. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
-  return;
+  return 0;
 }

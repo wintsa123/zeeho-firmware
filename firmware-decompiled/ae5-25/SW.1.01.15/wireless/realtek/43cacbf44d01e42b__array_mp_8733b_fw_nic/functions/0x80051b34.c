@@ -1,11 +1,8 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。比较 a0 与 12，返回路径可见 2 或 3 或 4 或 1。
 // 名称：FUN_80051b34
 // 地址：0x80051b34
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x80051b4c) overlaps instruction at (ram,0x80051b4a)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 uint FUN_80051b34(uint param_1)
 

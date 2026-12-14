@@ -1,70 +1,68 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x10670，按当月日期个位和标识尾字符安排首次等待，再循环查询状态并按结果决定重试或清理本地记录。
 // 名称：FUN_00331b8e
 // 地址：0x331b8e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x20670。
 void FUN_00331b8e(void)
 
 {
-  bool bVar1;
-  int iVar2;
-  undefined4 uVar3;
+  byte bVar1;
+  bool bVar2;
+  FILE *param0;
+  size_t sVar3;
   int iVar4;
-  undefined4 uVar5;
-  undefined1 auStack_10c [252];
+  char *param2;
+  char acStack_10c [252];
 
-  iVar2 = FUN_00327d24(0xe191c91);
-  iVar4 = *(byte *)(iVar2 + 0xe191c90) - 0x30;
-  iVar2 = FUN_00327b48();
-  if (0 < iVar2) {
-    uVar5 = *_DAT_47f7da98;
-    uVar3 = FUN_00327a0c();
-                    /* WARNING: Subroutine does not return */
-    FUN_0032800c(uVar5,0x6931bcf,uVar3,iVar4,0x430d1bc0);
+  sVar3 = strlen(&DAT_00131548);
+  bVar1 = (&DAT_00131547)[sVar3];
+  iVar4 = driver_get_log_level();
+  param0 = stderr;
+  if (0 < iVar4) {
+    iVar4 = get_day_of_month();
+    fprintf(param0,"[GOC-E] heart handle %d,time:%d%s",iVar4,bVar1 - 0x30,"\n");
   }
-  iVar2 = FUN_00327a0c();
-  if (iVar2 == iVar4) {
-    FUN_0032813c(600);
+  iVar4 = get_day_of_month();
+  if (iVar4 == bVar1 - 0x30) {
+    sleep(600);
   }
   else {
-    FUN_00328138(18000);
+    sleep(18000);
   }
   do {
-    iVar2 = FUN_0032d3c6(_DAT_23a3da98,0xdb91cf1,0x1eb921d0);
-    if (iVar2 < 0) {
-      bVar1 = true;
+    iVar4 = FUN_0001bea8(g_custom_code,&DAT_00131548,&DAT_00132b38);
+    if (iVar4 < 0) {
+      bVar2 = true;
     }
-    else if (iVar2 == 1) {
-      iVar2 = FUN_00327b44();
-      if (iVar2 < 1) {
-        bVar1 = false;
+    else if (iVar4 == 1) {
+      iVar4 = driver_get_log_level();
+      if (iVar4 < 1) {
+        bVar2 = false;
       }
       else {
-        FUN_00328010(*_DAT_0b81daa9,0x25d11c25,0x42b11c2d);
-        bVar1 = false;
+        fprintf(stderr,"[GOC-E] current device ok%s","\n");
+        bVar2 = false;
       }
     }
-    else if (iVar2 == 2) {
-      FUN_003279f8(auStack_10c,0,0xfa);
-      uVar3 = FUN_00327f74();
-      FUN_0032846c(auStack_10c,0x1e151c49,uVar3);
-      iVar2 = FUN_00327b48();
-      if (0 < iVar2) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_47f7da98,0xd4b1c63,0x25af1c5f);
+    else if (iVar4 == 2) {
+      memset(acStack_10c,0,0xfa);
+      param2 = (char *)driver_get_goc_dir();
+      sprintf(acStack_10c,"%s/.goc_database",param2);
+      iVar4 = driver_get_log_level();
+      if (0 < iVar4) {
+        fprintf(stderr,"[GOC-E] ...%s","\n");
       }
-      bVar1 = false;
-      _DAT_b6231ec7 = 0;
-      FUN_0032c8b2();
-      FUN_00327fb8(auStack_10c);
+      bVar2 = false;
+      DAT_001316b0 = 0;
+      FUN_0001b394();
+      remove(acStack_10c);
     }
     else {
-      bVar1 = false;
+      bVar2 = false;
     }
-    FUN_0032813c(0x1e);
-  } while (bVar1);
+    sleep(0x1e);
+  } while (bVar2);
   return;
 }

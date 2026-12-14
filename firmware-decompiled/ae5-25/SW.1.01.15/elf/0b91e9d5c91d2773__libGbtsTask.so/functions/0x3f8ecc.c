@@ -1,54 +1,58 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x2232e，按通道号选择两组上下文之一，检查两路启用状态，按条件复位记录字段与计数。
 // 名称：FUN_003f8ecc
 // 地址：0x3f8ecc
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x2232e 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_003f8ecc(int param_1)
 
 {
-  int iVar1;
-  undefined4 *puVar2;
-  int iVar3;
-  undefined1 *puVar4;
-  undefined4 local_1c;
+  undefined4 *puVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  int iVar4;
+  int iVar5;
+  undefined4 uStack_1c;
 
-  local_1c = 0;
-  if ((DAT_ad300018 != '\x01') && (DAT_7a38001c != '\x01')) {
+  uStack_1c = 0;
+  if ((*(char *)((int)_DAT_0002266c + 0x17) != '\x01') &&
+     (*(char *)((int)_DAT_00022680 + 0x17) != '\x01')) {
     FUN_00400e94();
   }
   if (param_1 == 0) {
-    puVar2 = (undefined4 *)&DAT_ad300001;
-    puVar4 = &DAT_425c0001;
+    puVar3 = _DAT_0002266c;
+    iVar5 = _DAT_00022688;
   }
   else {
-    puVar2 = (undefined4 *)&DAT_7a380005;
-    puVar4 = &DAT_b5300005;
+    puVar3 = _DAT_00022680;
+    iVar5 = _DAT_00022684;
   }
-  if (*(char *)((int)puVar2 + 0x17) == '\0') {
-    iVar1 = (*_DAT_42640001)(1);
-    iVar3 = puVar2[7];
-    if ((iVar3 == 0) &&
-       ((iVar3 = (*_DAT_7a180001)(1), iVar3 == 0 ||
-        ((*(char *)(param_1 + 0x17d00012) != '\x01' && (iVar3 = param_1 * iVar1 + iVar3, iVar3 == 0)
-         ))))) {
-      local_1c = 7;
+  if (*(char *)((int)puVar3 + 0x17) == '\0') {
+    iVar2 = (*(code *)*_DAT_0002268c)(1);
+    iVar4 = puVar3[7];
+    if ((iVar4 == 0) &&
+       ((iVar4 = (*(code *)*_DAT_00022690)(1), iVar4 == 0 ||
+        ((*(char *)(_DAT_00022694 + param_1 + 0xd) != '\x01' &&
+         (iVar4 = param_1 * iVar2 + iVar4, iVar4 == 0)))))) {
+      uStack_1c = 7;
     }
     else {
-      (*_DAT_17d00005)(puVar2 + 7,iVar3,iVar1);
-      (*_DAT_17d00005)(puVar4 + 0x18,iVar3,iVar1);
+      puVar1 = _DAT_00022698;
+      (*(code *)*_DAT_00022698)(puVar3 + 7,iVar4,iVar2);
+      (*(code *)*puVar1)(iVar5 + 0x18,iVar4,iVar2);
     }
-    *(undefined2 *)(puVar4 + 0x34) = 0;
-    puVar4[0x14] = 0;
-    *(undefined2 *)(puVar4 + 0x36) = 0;
-    *(undefined4 *)(puVar4 + 0x44) = 0;
-    puVar2[6] = 0;
-    puVar2[1] = 0;
-    *puVar2 = 0;
-    puVar2[2] = 0;
-    puVar2[3] = 0;
+    *(undefined2 *)(iVar5 + 0x34) = 0;
+    *(undefined1 *)(iVar5 + 0x14) = 0;
+    *(undefined2 *)(iVar5 + 0x36) = 0;
+    *(undefined4 *)(iVar5 + 0x44) = 0;
+    puVar3[6] = 0;
+    puVar3[1] = 0;
+    *puVar3 = 0;
+    puVar3[2] = 0;
+    puVar3[3] = 0;
   }
-  return local_1c;
+  return uStack_1c;
 }

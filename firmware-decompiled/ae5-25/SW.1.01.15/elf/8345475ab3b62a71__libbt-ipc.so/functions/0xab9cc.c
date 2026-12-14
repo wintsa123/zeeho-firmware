@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：BW2231 内嵌 QCA 补丁 0x23258，核对消息指针和 +0xe 的状态，经分派表处理后写入关联对象的下一项，失配时释放原消息。
 // 名称：FUN_000ab9cc
 // 地址：0xab9cc
 // 组件：libbt-ipc.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// BW2231 内嵌 QCA 补丁 0x23258 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_000ab9cc(undefined4 *param_1)
@@ -15,7 +16,7 @@ undefined4 FUN_000ab9cc(undefined4 *param_1)
   undefined4 uVar4;
   int iVar5;
 
-  if (((DAT_000006e9 & 1) == 0) && (DAT_000006e9 != 0)) {
+  if (((*_DAT_0002341c & 1) == 0) && (*_DAT_0002341c != 0)) {
     bVar1 = true;
   }
   else {
@@ -25,7 +26,7 @@ undefined4 FUN_000ab9cc(undefined4 *param_1)
   if (*(undefined4 **)(iVar5 + 8) == param_1) {
     if (*(char *)((int)param_1 + 0xe) != '\x01') {
       if (*(int *)(iVar5 + 0xc) != 0) {
-        (*(code *)(&__DT_SYMTAB[0xeb].st_name)[*(byte *)(*(int *)(iVar5 + 0xc) + 0xe)])();
+        (**(code **)(_DAT_00023424 + (uint)*(byte *)(*(int *)(iVar5 + 0xc) + 0xe) * 4))();
         *(undefined1 *)(*(int *)(iVar5 + 0xc) + 0xf) = *(undefined1 *)(*(int *)(iVar5 + 0xc) + 0xe);
         *(undefined1 *)(*(int *)(iVar5 + 0xc) + 0xe) = 0;
         *(undefined2 *)(*(int *)(iVar5 + 0xc) + 10) = 0;
@@ -33,7 +34,7 @@ undefined4 FUN_000ab9cc(undefined4 *param_1)
         *(undefined4 *)(iVar5 + 0xc) = 0;
       }
       if ((*(char *)(iVar5 + 0x36) != '\0') && (!bVar1)) {
-        (*(code *)0x40)(iVar5);
+        (*(code *)*_DAT_00023418)(iVar5);
         iVar3 = *(int *)(iVar5 + 0xc);
         if (iVar3 != 0) {
           if (*(char *)(*(int *)(iVar3 + 4) + 8) != '\0') {
@@ -49,22 +50,22 @@ undefined4 FUN_000ab9cc(undefined4 *param_1)
     }
     uVar2 = *(ushort *)(iVar5 + 0x7a);
     if ((int)((uint)uVar2 << 0x10) < 0) {
-      uVar2 = (uVar2 & 0x1f1f) << 1;
+      uVar2 = (ushort)((uVar2 & _DAT_00023428) << 1);
       *(ushort *)(iVar5 + 0x7a) = uVar2;
     }
     *(ushort *)(iVar5 + 0x7a) = uVar2 | 0x8000;
-    uVar4 = FUN_00064850(iVar5,_DAT_00000a88);
-    (*(code *)0x2a2)(*(undefined4 *)(iVar5 + 0x14),uVar4);
+    uVar4 = (*(code *)*_DAT_00023400)(iVar5,*_DAT_000233fc);
+    (*(code *)*_DAT_00023404)(*(undefined4 *)(iVar5 + 0x14),uVar4);
     if (*(int *)(iVar5 + 0xc) == 0) {
-      iVar3 = (*(code *)0x54)(iVar5 + 0x7a);
-      (*(code *)0x29f)(*(undefined1 *)(iVar5 + 0x78),iVar3 != 0,1);
+      iVar3 = (*(code *)*_DAT_000233e0)(iVar5 + 0x7a);
+      (*(code *)*_DAT_000233e4)(*(undefined1 *)(iVar5 + 0x78),iVar3 != 0,1);
     }
     *param_1 = *(undefined4 *)(iVar5 + 0x1c);
-    (*(code *)0x9a7b)(param_1,_DAT_00002670);
+    (*(code *)*_DAT_000233ec)(param_1,*(undefined4 *)(_DAT_000233e8 + 8));
   }
   else {
-    thunk_EXT_FUN_1006ac0c(param_1);
-    FUN_000a0012(param_1);
+    func_0x00027964(param_1);
+    (*(code *)*_DAT_00023420)(param_1);
   }
   return 0;
 }

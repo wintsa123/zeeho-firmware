@@ -1,41 +1,39 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：依据 TBTT 计数和重复上限调度 CLM 测量。每三次检查一轮结果，必要时递增轮次并重新触发。
 // 名称：FUN_800370cc
 // 地址：0x800370cc
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8003710a) overlaps instruction at (ram,0x80037106)
-    */
-/* WARNING: Control flow encountered bad instruction data */
-/* WARNING: Control flow encountered unimplemented instructions */
-/* WARNING: Removing unreachable block (ram,0x80037118) */
-/* WARNING: Removing unreachable block (ram,0x8003711e) */
-/* WARNING: Removing unreachable block (ram,0x80037134) */
-/* WARNING: Removing unreachable block (ram,0x80037140) */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 执行地址 0x801070cc。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+/* WARNING: Removing unreachable block (ram,0x80107118) */
 
-undefined4 FUN_800370cc(void)
+void FUN_800370cc(void)
 
 {
-  int extraout_v1;
+  int iVar1;
 
-  if ((DAT_80208373 != '\0') && (DAT_80208372 <= DAT_80208371)) {
-    if ((DAT_80202e28 & 0x8000) != 0) {
-                    /* WARNING: Subroutine does not return */
-      FUN_801064d4(0x8003ed6c,_DAT_80208378);
+  if ((cRam80208373 != '\0') && (bRam80208372 <= bRam80208371)) {
+    if ((uRam80202e28 & 0x8000) != 0) {
+      FUN_800364d4(0x8003ed6c,uRam80208378);
     }
-    if (_DAT_80208378 % 3 == 0) {
-      cRam0000068a = cRam0000068a + '\x01';
-      FUN_80107070((uint)uRam0000068c * 100 + 0x8000 >> 0x10,cRam0000068a);
-      if ((*(uint *)(extraout_v1 + 0x2e28) & 0x8000) == 0) {
-                    /* WARNING: Unimplemented instruction - Truncating control flow here */
-        halt_unimplemented();
+    if (uRam80208378 % 3 == 0) {
+      iVar1 = FUN_80036fec();
+      if (iVar1 != 0) {
+        if ((uRam80202e28 & 0x8000) != 0) {
+          FUN_800364d4(0x8003ed80);
+        }
+        FUN_80037030();
+        if (sRam80208376 == -1) {
+          bRam80208372 = bRam80208372 + 1;
+          FUN_80037074((uint)uRam80208374 * 100 + 0x8000 >> 0x10,bRam80208372);
+        }
       }
-                    /* WARNING: Bad instruction - Truncating control flow here */
-      halt_baddata();
+      if ((uRam80202e28 & 0x8000) != 0) {
+        FUN_800364d4(0x8003ed88);
+      }
+      FUN_80036f20();
     }
-    _DAT_80208378 = _DAT_80208378 + 1;
+    uRam80208378 = uRam80208378 + 1;
   }
-                    /* WARNING: Treating indirect jump as return */
-  return 0x80040000;
+  return;
 }

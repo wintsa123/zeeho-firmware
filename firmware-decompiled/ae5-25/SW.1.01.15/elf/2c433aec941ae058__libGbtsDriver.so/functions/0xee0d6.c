@@ -1,73 +1,86 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x28a56，对 +3 等于 0x14 的消息按 +4 低位更新配置，提交 12 字节报告并触发 0x20000 通知。
 // 名称：FUN_000ee0d6
 // 地址：0xee0d6
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x28a56 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000ee0d6(int param_1)
 
 {
   char *pcVar1;
-  uint uVar2;
-  int iVar3;
-  uint uVar4;
+  byte bVar2;
+  undefined4 *puVar3;
+  undefined1 *puVar4;
+  uint uVar5;
+  int iVar6;
+  ushort uVar7;
+  code *pcVar8;
+  uint uVar9;
 
+  puVar4 = _DAT_00028de0;
+  puVar3 = _DAT_00028dcc;
+  pcVar8 = (code *)*_DAT_00028dd4;
   if (*(char *)(param_1 + 3) == '\x14') {
     if ((*(byte *)(param_1 + 4) & 1) == 0) {
-      set_check_type = set_check_type & 0xfffe;
+      uVar7 = *(ushort *)(_DAT_00028dd8 + 0xc) & 0xfffe;
     }
     else {
-      set_check_type = set_check_type | 1;
+      uVar7 = *(ushort *)(_DAT_00028dd8 + 0xc) | 1;
     }
-    iVar3 = (*(code *)Elf32_Ehdr_00010000.e_ident_magic_str)(2,0xfc17,0);
-    if (iVar3 != 0) {
-      *(undefined1 *)(iVar3 + 6) = *(undefined1 *)(param_1 + 3);
-      (*(code *)Elf32_Ehdr_00010000.e_ident_magic_str)();
+    *(ushort *)(_DAT_00028dd8 + 0xc) = uVar7;
+    iVar6 = (*pcVar8)(2,_DAT_00028ddc,0);
+    if (iVar6 != 0) {
+      *(undefined1 *)(iVar6 + 6) = *(undefined1 *)(param_1 + 3);
+      (*(code *)*puVar3)();
       return;
     }
   }
   else {
     if (*(char *)(param_1 + 3) == '\x15') {
-      DAT_00057808._0_1_ = *(undefined1 *)(param_1 + 4);
-      DAT_00057808._1_1_ = *(undefined1 *)(param_1 + 5);
-      if (*(byte *)(param_1 + 2) != 2) {
-        DAT_00057808._2_1_ = *(undefined1 *)(param_1 + 6);
-        DAT_00057808._3_1_ = *(undefined1 *)(param_1 + 7);
-        uVar2 = 8;
-        uVar4 = *(byte *)(param_1 + 2) + 2;
-        if (8 < uVar4) {
+      bVar2 = *(byte *)(param_1 + 2);
+      *_DAT_00028de0 = *(undefined1 *)(param_1 + 4);
+      puVar4[1] = *(undefined1 *)(param_1 + 5);
+      if (bVar2 != 2) {
+        puVar4[2] = *(undefined1 *)(param_1 + 6);
+        puVar4[3] = *(undefined1 *)(param_1 + 7);
+        uVar5 = 8;
+        uVar9 = bVar2 + 2;
+        if (8 < uVar9) {
           do {
-            pcVar1 = (char *)(param_1 + uVar2);
-            uVar2 = uVar2 + 2 & 0xff;
+            pcVar1 = (char *)(param_1 + uVar5);
+            uVar5 = uVar5 + 2 & 0xff;
             if (*pcVar1 == '\x03') {
-              DAT_0005780c._0_1_ = *(undefined1 *)(param_1 + uVar2);
-              DAT_0005780c._1_1_ = *(undefined1 *)(param_1 + uVar2 + 1);
-              uVar2 = uVar2 + 2 & 0xff;
-              DAT_0005780e = *(undefined1 *)(param_1 + uVar2);
-              DAT_0005780f = *(undefined1 *)(param_1 + uVar2 + 1);
-              uVar2 = uVar2 + 2 & 0xff;
+              puVar4[4] = *(undefined1 *)(param_1 + uVar5);
+              puVar4[5] = *(undefined1 *)(param_1 + uVar5 + 1);
+              uVar5 = uVar5 + 2 & 0xff;
+              puVar4[6] = *(undefined1 *)(param_1 + uVar5);
+              puVar4[7] = *(undefined1 *)(param_1 + uVar5 + 1);
+              uVar5 = uVar5 + 2 & 0xff;
             }
             else if (*pcVar1 == '\x04') {
-              DAT_00057810 = *(undefined1 *)(param_1 + uVar2);
-              DAT_00057811 = *(undefined1 *)(param_1 + uVar2 + 1);
-              uVar2 = uVar2 + 2 & 0xff;
-              DAT_00057812._0_1_ = *(undefined1 *)(param_1 + uVar2);
-              DAT_00057812._1_1_ = *(undefined1 *)(param_1 + uVar2 + 1);
-              uVar2 = uVar2 + 2 & 0xff;
+              puVar4[8] = *(undefined1 *)(param_1 + uVar5);
+              puVar4[9] = *(undefined1 *)(param_1 + uVar5 + 1);
+              uVar5 = uVar5 + 2 & 0xff;
+              puVar4[10] = *(undefined1 *)(param_1 + uVar5);
+              puVar4[0xb] = *(undefined1 *)(param_1 + uVar5 + 1);
+              uVar5 = uVar5 + 2 & 0xff;
             }
-          } while (uVar2 < uVar4);
+          } while (uVar5 < uVar9);
         }
       }
-      iVar3 = (*(code *)Elf32_Ehdr_00010000.e_ident_magic_str)(2,0xfc17);
-      if (iVar3 != 0) {
-        *(undefined1 *)(iVar3 + 6) = *(undefined1 *)(param_1 + 3);
-        (*(code *)Elf32_Ehdr_00010000.e_ident_magic_str)();
+      iVar6 = (*pcVar8)(2,_DAT_00028ddc);
+      if (iVar6 != 0) {
+        *(undefined1 *)(iVar6 + 6) = *(undefined1 *)(param_1 + 3);
+        (*(code *)*puVar3)();
       }
-      (*(code *)0x639)(0x105,1,1,&DAT_00057808,0xc,0x109,0);
-      (*(code *)0x1b82)(0x73,0x20000);
+      (*(code *)*_DAT_00028de4)(0x105,1,1,_DAT_00028de0,0xc,0x109,0);
+      (*(code *)*_DAT_00028dec)(*_DAT_00028de8,0x20000);
       return;
     }
-    thunk_EXT_FUN_10016dd0(param_1);
+    func_0x00055668(param_1);
   }
   return;
 }

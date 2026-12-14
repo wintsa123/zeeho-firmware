@@ -1,27 +1,21 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x80204a70 的字节，按 a0 是否为零选择路径，调用 0x80104540。
 // 名称：FUN_8010bb88
 // 地址：0x8010bb88
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x8003bb88。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_8010bb88(void)
 
 {
-  code *UNRECOVERED_JUMPTABLE;
-
-  if (((DAT_80204a70 & 1) != 0) && ((DAT_80204a72 & 8) != 0)) {
-    if ((((DAT_80204a8d & 1) == 0) && ((DAT_80204a73 & 1) == 0)) || ((_DAT_80207dd8 & 0x100) != 0))
-    {
-      FUN_8003a7f0(0x8003bb89,0,1,UNRECOVERED_JUMPTABLE,0);
+  if (((bRam80204a70 & 1) != 0) && ((bRam80204a72 & 8) != 0)) {
+    if ((((bRam80204a8d & 1) == 0) && ((bRam80204a73 & 1) == 0)) || ((uRam80207dd8 & 0x100) != 0)) {
+      FUN_8010a7f0(0x8003bb89,0,1,1,0);
     }
     else {
-      FUN_80034540(DAT_80207dc5 & 7,1);
+      FUN_80104540(bRam80207dc5 & 7,1);
+      (*pcRam80207434)();
     }
   }
-                    /* WARNING: Could not recover jumptable at 0x8010bc06. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

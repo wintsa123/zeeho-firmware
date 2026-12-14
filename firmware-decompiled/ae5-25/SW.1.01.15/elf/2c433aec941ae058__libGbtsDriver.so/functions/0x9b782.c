@@ -1,20 +1,19 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：bcm4339 补丁 0xd3020，以第二参数 +3 的半字和 1 调用 0x43100，命中时把结果首字与输入 +5、+6 的两个字节传给 0xd1070。
 // 名称：FUN_0009b782
 // 地址：0x9b782
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Control flow encountered bad instruction data */
-
+// 按 0xfc4c 的目标地址拼接 bcm4339 补丁 0xd3020。正文中的绝对地址按内层镜像解释。
 void FUN_0009b782(undefined4 param_1,int param_2)
 
 {
-  int iVar1;
+  undefined4 *puVar1;
 
-  iVar1 = func_0x0000b862(*(undefined2 *)(param_2 + 3),1);
-  if (iVar1 != 0) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-    halt_baddata();
+  puVar1 = (undefined4 *)func_0x00043100(*(undefined2 *)(param_2 + 3),1);
+  if (puVar1 == (undefined4 *)0x0) {
+    return;
   }
+  func_0x000d1070(*puVar1,*(undefined1 *)(param_2 + 5),*(undefined1 *)(param_2 + 6));
   return;
 }

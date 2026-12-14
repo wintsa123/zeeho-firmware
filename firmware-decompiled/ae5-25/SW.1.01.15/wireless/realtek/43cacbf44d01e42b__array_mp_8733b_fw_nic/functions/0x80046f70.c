@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见对 *DAT_80201a5c 执行掩码为 0xfb 的按位与操作。
+// 功能：功能未能确认。读取 0x80201a5c 的字，写入 v1+0x0 指向的字节，比较 a0 与 1。
 // 名称：FUN_80046f70
 // 地址：0x80046f70
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80046f70(char param_1,char param_2)
 
@@ -10,29 +10,29 @@ void FUN_80046f70(char param_1,char param_2)
   byte bVar1;
   byte bVar2;
 
-  *DAT_80201a5c = *DAT_80201a5c & 0xfb;
-  *DAT_80201a34 = *DAT_80201a34 & 0xf3;
-  *DAT_80201a60 = *DAT_80201a60 & 0xf3;
-  *DAT_80201a64 = *DAT_80201a64 | 0xc;
+  *pbRam80201a5c = *pbRam80201a5c & 0xfb;
+  *pbRam80201a34 = *pbRam80201a34 & 0xf3;
+  *pbRam80201a60 = *pbRam80201a60 & 0xf3;
+  *pbRam80201a64 = *pbRam80201a64 | 0xc;
   if (param_1 == '\0') {
     if (param_2 == '\0') {
-      *DAT_80201a68 = *DAT_80201a68 & 0xfb;
+      *pbRam80201a68 = *pbRam80201a68 & 0xfb;
       return;
     }
     bVar2 = 4;
-    bVar1 = *DAT_80201a68;
+    bVar1 = *pbRam80201a68;
   }
   else {
     if (param_1 != '\x01') {
       return;
     }
     if (param_2 == '\0') {
-      *DAT_80201a68 = *DAT_80201a68 & 0xf7;
+      *pbRam80201a68 = *pbRam80201a68 & 0xf7;
       return;
     }
     bVar2 = 8;
-    bVar1 = *DAT_80201a68;
+    bVar1 = *pbRam80201a68;
   }
-  *DAT_80201a68 = bVar1 | bVar2;
+  *pbRam80201a68 = bVar1 | bVar2;
   return;
 }

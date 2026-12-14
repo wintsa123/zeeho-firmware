@@ -1,10 +1,8 @@
-// 功能：功能未能确认。
+// 功能：功能未能确认。读取 0x80207cc0 的字，写入 v1+0x0 指向的半字，比较 v1 与 2。
 // 名称：FUN_80051460
 // 地址：0x80051460
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80051460(uint param_1,int param_2,ushort param_3,ushort param_4,uint param_5,ushort param_6
                  ,char param_7)
@@ -36,8 +34,8 @@ void FUN_80051460(uint param_1,int param_2,ushort param_3,ushort param_4,uint pa
   if ((int)(uint)uVar1 <= (int)(0xffff - uVar8)) {
     *puVar7 = param_4 + uVar1;
   }
-  if (_DAT_80207cc0 <= ~uVar9) {
-    _DAT_80207cc0 = uVar9 + _DAT_80207cc0;
+  if (uRam80207cc0 <= ~uVar9) {
+    uRam80207cc0 = uVar9 + uRam80207cc0;
   }
   iVar4 = (param_1 + 0x15d0) * 2;
   uVar1 = *(ushort *)(iVar4 + -0x7fdfaedc);

@@ -1,17 +1,27 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：轮询至忙位清零，撤销 0x10 标志并结束等待。可选路径两次写入 7，最后清除状态位 7。
 // 名称：FUN_8004b464
 // 地址：0x8004b464
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Control flow encountered bad instruction data */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004b464(void)
 
 {
+  int iVar1;
+
   do {
-  } while ((*DAT_80201c50 & 1) != 0);
-  *DAT_80201be4 = *DAT_80201be4 & 0xef;
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  } while ((*pbRam80201c50 & 1) != 0);
+  *pbRam80201be4 = *pbRam80201be4 & 0xef;
+  FUN_8004b3dc(0);
+  iVar1 = FUN_800427a4();
+  if ((iVar1 != 0) && ((bRam802051c5 & 8) != 0)) {
+    *puRam80201c58 = *puRam80201c58 & 0xff7f;
+    (*pcRam80200744)(10);
+    *puRam802014a4 = 7;
+    (*pcRam80200744)(10);
+    *puRam80201c5c = 7;
+    (*pcRam80200744)(10);
+  }
+  bRam80206d94 = bRam80206d94 & 0x7f;
+  return;
 }

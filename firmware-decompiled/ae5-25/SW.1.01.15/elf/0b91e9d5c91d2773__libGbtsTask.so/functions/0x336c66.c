@@ -1,11 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x15748 psk_auth_elf，汇总芯片信息并比对计算结果，按比对是否一致更新全局状态和返回值。
 // 名称：FUN_00336c66
 // 地址：0x336c66
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x25748。
 undefined4 FUN_00336c66(undefined4 *param_1,undefined4 *param_2,short *param_3,undefined4 *param_4)
 
 {
@@ -48,25 +47,25 @@ undefined4 FUN_00336c66(undefined4 *param_1,undefined4 *param_2,short *param_3,u
   local_56 = (undefined2)((uint)param_4[1] >> 0x10);
   local_20 = local_56;
   local_24 = *param_3 * 2 + -1;
-  FUN_00336c3a(&local_54,&local_54,0x1b);
-  local_1c = FUN_00336c0a(&local_54,0x36);
+  FUN_0002571c(&local_54,&local_54,0x1b);
+  local_1c = FUN_000256ec(&local_54,0x36);
   local_54 = *param_4;
   local_50 = CONCAT22((short)((uint)param_4[1] >> 0x10),(undefined2)local_54);
-  iVar1 = FUN_00327760(&local_54,&local_1c,4);
+  iVar1 = memcmp(&local_54,&local_1c,4);
   if (iVar1 == 0) {
-    iVar1 = FUN_00327b44();
+    iVar1 = driver_get_log_level();
     if (0 < iVar1) {
-      FUN_00328010(*_DAT_e53b6c9a,0xec096d4c,0xe0f96d48);
+      fprintf(stderr,"[GOC-E] [stack security]current ic ok\n%s","");
     }
     uVar2 = 1;
-    _DAT_de996d58 = 1;
+    DAT_0013369c = 1;
   }
   else {
     local_54 = CONCAT22(local_54._2_2_,1);
-    _DAT_06976d26 = 0;
-    iVar1 = FUN_00327b44();
+    DAT_0013369c = 0;
+    iVar1 = driver_get_log_level();
     if (0 < iVar1) {
-      FUN_00328010(*_DAT_e53b6c9a,0xebf96d30,0xe1156d28);
+      fprintf(stderr,"[GOC-E] [stack security]bad buletooth ic\n%s","");
     }
     uVar2 = 0xff;
   }

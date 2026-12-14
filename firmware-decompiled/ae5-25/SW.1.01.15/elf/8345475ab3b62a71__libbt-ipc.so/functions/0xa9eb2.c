@@ -1,43 +1,49 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：BW2231 内嵌 QCA 补丁 0x2173e，检查关联记录 +0x8e 的标志后读取对象状态，值变化时更新 +0xe5，并通过两个表槽继续处理。
 // 名称：FUN_000a9eb2
 // 地址：0xa9eb2
 // 组件：libbt-ipc.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// BW2231 内嵌 QCA 补丁 0x2173e 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000a9eb2(byte *param_1,undefined4 param_2,undefined4 param_3)
 
 {
-  uint uVar1;
-  byte bVar2;
-  undefined4 uVar3;
-  byte *pbVar4;
+  undefined4 *puVar1;
+  uint uVar2;
+  byte bVar3;
+  undefined4 uVar4;
+  byte *pbVar5;
 
   if ((int)((uint)*(byte *)(*(int *)(param_1 + 0x38) + 0x8e) << 0x1a) < 0) {
     return;
   }
-  pbVar4 = param_1;
-  uVar1 = (*(code *)0)(*(undefined4 *)(param_1 + 0x78),0xff1e);
-  if (param_1[0xe5] == uVar1) goto LAB_000a9f56;
-  param_1[0xe5] = (byte)uVar1;
-  (*(code *)0x1a5a)(param_1,*(char *)(*(int *)(*(int *)(param_1 + 0x78) + 0xc) + 0xed) != '\0',0x2d,
-                    1,uVar1,0,pbVar4);
-  if ((*(ushort *)(param_1 + 0xec) & 1) == 0) goto LAB_000a9f56;
-  (*(code *)(&__DT_SYMTAB[0x50].st_size)[(uint)*param_1 * 2])(param_1);
+  pbVar5 = param_1;
+  uVar2 = (*(code *)*_DAT_00021964)(*(undefined4 *)(param_1 + 0x78),_DAT_00021960);
+  if (param_1[0xe5] == uVar2) goto LAB_000217e2;
+  param_1[0xe5] = (byte)uVar2;
+  puVar1 = _DAT_00021968;
+  (*(code *)*_DAT_00021968)
+            (param_1,*(char *)(*(int *)(*(int *)(param_1 + 0x78) + 0xc) + 0xed) != '\0',0x2d,1,uVar2
+             ,0,pbVar5);
+  if ((*(ushort *)(param_1 + 0xec) & 1) == 0) goto LAB_000217e2;
+  (**(code **)(_DAT_0002196c + (uint)*param_1 * 8))(param_1);
   if (*param_1 == 1) {
-    bVar2 = param_1[0xe0] * '\b' + 2;
-    if (*(char *)(*(int *)(*(int *)(param_1 + 0x78) + 0xc) + 0xed) != '\0') goto LAB_000a9f2c;
-LAB_000a9f4a:
-    uVar3 = 0;
+    bVar3 = param_1[0xe0] * '\b' + 2;
+    if (*(char *)(*(int *)(*(int *)(param_1 + 0x78) + 0xc) + 0xed) != '\0') goto LAB_000217b8;
+LAB_000217d6:
+    uVar4 = 0;
   }
   else {
-    bVar2 = param_1[0xe0] | 0x28;
-    if (*(char *)(*(int *)(*(int *)(param_1 + 0x78) + 0xc) + 0xed) == '\0') goto LAB_000a9f4a;
-LAB_000a9f2c:
-    uVar3 = 1;
+    bVar3 = param_1[0xe0] | 0x28;
+    if (*(char *)(*(int *)(*(int *)(param_1 + 0x78) + 0xc) + 0xed) == '\0') goto LAB_000217d6;
+LAB_000217b8:
+    uVar4 = 1;
   }
-  (*(code *)0x1a5a)(param_1,uVar3,0x24,1,bVar2,0);
-LAB_000a9f56:
-  (*(code *)0)(param_1,param_2,param_3);
-  (*(code *)0x11)(*(undefined4 *)(param_1 + 0x78));
+  (*(code *)*puVar1)(param_1,uVar4,0x24,1,bVar3,0);
+LAB_000217e2:
+  (*(code *)*_DAT_00021970)(param_1,param_2,param_3);
+  (*(code *)*_DAT_00021974)(*(undefined4 *)(param_1 + 0x78));
   return;
 }

@@ -1,28 +1,26 @@
-// 功能：功能未能确认。
+// 功能：功能未能确认。读取 0x802072bc 的字，写入 a1+0x16 指向的字节，经 0x802072bc 回调。
 // 名称：FUN_8010ab54
 // 地址：0x8010ab54
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-void FUN_8010ab54(undefined1 param_1,uint param_2,undefined4 param_3)
+// 执行地址 0x8003ab54。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_8010ab54(undefined1 param_1,uint param_2)
 
 {
-  undefined4 unaff_retaddr;
-  undefined1 auStack_100 [16];
-  undefined1 local_f0 [2];
-  undefined1 local_ee;
-  undefined1 local_ed;
-  undefined1 local_ec;
-  undefined1 local_ea;
-  undefined1 local_e9;
+  undefined1 auStack_f0 [2];
+  undefined1 uStack_ee;
+  undefined1 uStack_ed;
+  undefined1 uStack_ec;
+  undefined1 uStack_ea;
+  undefined1 uStack_e9;
 
-  local_ea = (undefined1)(param_2 & 0xffff);
-  local_e9 = (undefined1)((param_2 & 0xffff) >> 8);
-  local_f0[0] = 0xff;
-  local_ee = 3;
-  local_ed = 4;
-  local_ec = param_1;
-  (*DAT_802072bc)(local_f0,auStack_100,param_3,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  uStack_ea = (undefined1)(param_2 & 0xffff);
+  uStack_e9 = (undefined1)((param_2 & 0xffff) >> 8);
+  auStack_f0[0] = 0xff;
+  uStack_ee = 3;
+  uStack_ed = 4;
+  uStack_ec = param_1;
+  (*pcRam802072bc)(auStack_f0);
   return;
 }

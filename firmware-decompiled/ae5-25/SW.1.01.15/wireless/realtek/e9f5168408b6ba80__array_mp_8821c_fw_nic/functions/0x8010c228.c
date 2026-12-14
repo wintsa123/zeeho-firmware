@@ -1,21 +1,19 @@
-// 功能：功能未能确认；可见将 3 写入 DAT_80208396 的操作。
+// 功能：提交 0xff、0xff、0x21 后检查两组启用位，命中的组将阶段字段设为 3。
 // 名称：FUN_8010c228
 // 地址：0x8010c228
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
+// 执行地址 0x8003c228。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_8010c228(void)
 
 {
-  int iVar1;
-
-  iVar1 = (*DAT_80207278)(0xff,0xff,0x21);
-  if ((*(byte *)(iVar1 + 0x44d2) & 2) != 0) {
-    *(undefined1 *)(iVar1 + 0x44d5) = 3;
+  (*pcRam80207278)(0xff,0xff,0x21);
+  if ((bRam802044d2 & 2) != 0) {
+    uRam802044d5 = 3;
   }
-  if ((DAT_8020837c & 2) != 0) {
-    DAT_80208396 = 3;
+  if ((bRam8020837c & 2) != 0) {
+    uRam80208396 = 3;
   }
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

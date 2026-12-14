@@ -1,60 +1,53 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80201724 的字，比较 s0 与 15，调用映射外地址 0x80017730。
 // 名称：FUN_800543f8
 // 地址：0x800543f8
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80054474) overlaps instruction at (ram,0x80054472)
-    */
-
-void FUN_800543f8(undefined4 param_1,char param_2)
+void FUN_800543f8(undefined4 param_1,uint param_2)
 
 {
-  int iVar1;
-  int extraout_v1;
-  int extraout_v1_00;
-  undefined *puVar2;
-  undefined4 uVar3;
-  undefined4 unaff_retaddr;
+  undefined4 uVar1;
   undefined4 auStack_90 [15];
   undefined1 auStack_54 [60];
   undefined4 *puStack_18;
 
-  puVar2 = &DAT_80200000;
-  func_0x80017730(auStack_90,&DAT_80200000,0x3c);
-  func_0x80017730(auStack_54,puVar2 + 0x1094,0x3c);
-  iVar1 = (*DAT_802004b0)(0x2a38,DAT_80201724,0);
-  puStack_18 = (undefined4 *)((int)auStack_90 + iVar1);
-  (*DAT_802004b0)(0x2a38,uRam802019b0,*puStack_18);
-  (*DAT_802004b0)(0x2a3c,*(undefined4 *)(extraout_v1 + 0x15e0),puStack_18[0xf]);
-  if ((extraout_v1_00 - 5U & 0xff) < 2) {
-    uVar3 = 0x969;
+  param_2 = param_2 & 0xff;
+  func_0x80017730(auStack_90,0x802010d0,0x3c);
+  func_0x80017730(auStack_54,0x80201094,0x3c);
+  if (param_2 < 0xf) {
+    (*pcRam802004b0)(0x2a38,uRam80201724,0);
+    puStack_18 = auStack_90 + param_2;
+    (*pcRam802004b0)(0x2a38,uRam802019b0,*puStack_18);
+    (*pcRam802004b0)(0x2a3c,uRam802015e0,puStack_18[0xf]);
   }
-  else if ((byte)(param_2 - 0xbU) < 2) {
-    uVar3 = 0x96a;
+  if ((param_2 - 0xd & 0xff) < 2) {
+    uVar1 = 0x969;
   }
-  else if ((byte)(param_2 - 1U) < 10) {
-    uVar3 = 0x9aa;
+  else if ((param_2 - 0xb & 0xff) < 2) {
+    uVar1 = 0x96a;
   }
-  else if ((byte)(param_2 - 0x24U) < 0x10) {
-    uVar3 = 0x494;
+  else if ((param_2 - 1 & 0xff) < 10) {
+    uVar1 = 0x9aa;
   }
-  else if ((byte)(param_2 - 0x34U) < 4) {
-    uVar3 = 0x493;
+  else if ((param_2 - 0x24 & 0xff) < 0x10) {
+    uVar1 = 0x494;
   }
-  else if ((byte)(param_2 - 0x38U) < 0x38) {
-    uVar3 = 0x453;
+  else if ((param_2 - 0x34 & 0xff) < 4) {
+    uVar1 = 0x493;
   }
-  else if ((byte)(param_2 + 0x90U) < 8) {
-    uVar3 = 0x452;
+  else if ((param_2 - 0x38 & 0xff) < 0x38) {
+    uVar1 = 0x453;
   }
-  else if ((byte)(param_2 + 0x88U) < 0x35) {
-    uVar3 = 0x412;
+  else if ((param_2 - 0x70 & 0xff) < 8) {
+    uVar1 = 0x452;
+  }
+  else if ((param_2 - 0x78 & 0xff) < 0x35) {
+    uVar1 = 0x412;
   }
   else {
-    uVar3 = 0x411;
+    uVar1 = 0x411;
   }
-  (*DAT_802004b0)(0xc30,0xfff,uVar3,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  (*pcRam802004b0)(0xc30,0xfff,uVar1);
   return;
 }

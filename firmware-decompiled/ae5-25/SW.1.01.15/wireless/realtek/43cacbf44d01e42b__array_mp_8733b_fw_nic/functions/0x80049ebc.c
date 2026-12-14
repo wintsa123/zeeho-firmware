@@ -1,16 +1,16 @@
-// 功能：功能未能确认；可见将 0x80049ebd 写入 *DAT_80201804 的操作。
+// 功能：功能未能确认。读取 0x80201804 的字，写入 v1+0x0 指向的字。
 // 名称：FUN_80049ebc
 // 地址：0x80049ebc
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80049ebc(void)
 
 {
   undefined4 *puVar1;
 
-  puVar1 = DAT_80201804;
-  *DAT_80201804 = 0x80049ebd;
+  puVar1 = puRam80201804;
+  *puRam80201804 = 0x80049ebd;
   *puVar1 = 0x80049ebe;
   return;
 }

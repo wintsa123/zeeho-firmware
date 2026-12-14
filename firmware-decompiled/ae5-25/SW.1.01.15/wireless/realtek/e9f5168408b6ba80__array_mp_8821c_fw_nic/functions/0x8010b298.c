@@ -1,38 +1,35 @@
-// 功能：功能未能确认；通过 iVar1 + 0x72bc 处的函数指针间接调用。
+// 功能：功能未能确认。读取 0x8003e7a4 的字，写入 v1+0x14 指向的字节，经 0x80207250 回调。
 // 名称：FUN_8010b298
 // 地址：0x8010b298
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x8003b298。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_8010b298(uint param_1)
 
 {
   int iVar1;
-  int iVar2;
-  undefined4 local_100;
-  undefined1 local_fc [2];
-  undefined1 local_fa;
-  undefined1 local_f9;
+  undefined4 uStack_100;
+  undefined1 auStack_fc [2];
+  undefined1 uStack_fa;
+  undefined1 uStack_f9;
   undefined1 auStack_f8 [4];
   undefined1 auStack_f4 [4];
   undefined1 auStack_f0 [4];
   undefined1 auStack_ec [224];
 
-  local_fc[0] = 0xff;
-  local_fa = 0xf;
-  local_f9 = 0x10;
-  iVar2 = (param_1 & 0xff) * 0x10;
-  local_100 = *(undefined4 *)(iVar2 + _DAT_8003e7a4);
-  iVar1 = (*DAT_80207250)(auStack_f8,&local_100,4);
-  local_100 = *(undefined4 *)(iVar2 + *(int *)(iVar1 + -0x19f8));
-  iVar1 = (*DAT_80207250)(auStack_f4,&local_100,4);
-  local_100 = *(undefined4 *)(iVar2 + *(int *)(iVar1 + -0x1a04));
-  iVar1 = (*DAT_80207250)(auStack_f0,&local_100,4);
-  local_100 = *(undefined4 *)(iVar2 + *(int *)(iVar1 + -0x19f0));
-  iVar1 = (*DAT_80207250)(auStack_ec,&local_100,4);
-  (**(code **)(iVar1 + 0x72bc))(local_fc);
-                    /* WARNING: Treating indirect jump as return */
+  auStack_fc[0] = 0xff;
+  uStack_fa = 0xf;
+  uStack_f9 = 0x10;
+  iVar1 = (param_1 & 0xff) * 0x10;
+  uStack_100 = *(undefined4 *)(iVar1 + iRam8003e7a4);
+  (*pcRam80207250)(auStack_f8,&uStack_100,4);
+  uStack_100 = *(undefined4 *)(iVar1 + iRam8003e608);
+  (*pcRam80207250)(auStack_f4,&uStack_100,4);
+  uStack_100 = *(undefined4 *)(iVar1 + iRam8003e5fc);
+  (*pcRam80207250)(auStack_f0,&uStack_100,4);
+  uStack_100 = *(undefined4 *)(iVar1 + iRam8003e610);
+  (*pcRam80207250)(auStack_ec,&uStack_100,4);
+  (*pcRam802072bc)(auStack_fc);
   return;
 }

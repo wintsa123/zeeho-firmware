@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见对 *DAT_802014f8 执行掩码为 0xffff3fff 的按位与操作。
+// 功能：功能未能确认。读取 0x802014e0 的字，写入 v1+0x0 指向的字，比较 v0 与 1。
 // 名称：FUN_800402f8
 // 地址：0x800402f8
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_800402f8(char param_1)
 
@@ -15,74 +15,74 @@ void FUN_800402f8(char param_1)
   uint uVar6;
   uint *puVar7;
 
-  uVar3 = DAT_802014f4;
-  uVar1 = DAT_802014ec;
-  puVar2 = DAT_802014e0;
+  uVar3 = uRam802014f4;
+  uVar1 = uRam802014ec;
+  puVar2 = puRam802014e0;
   if (param_1 == '\x01') {
-    *DAT_802014e0 = *DAT_802014e0 & DAT_802014e4;
-    *DAT_802014e8 = *DAT_802014e8 & uVar1 | DAT_802014f0;
-    *puVar2 = *puVar2 | DAT_802014f4;
-    *DAT_802014f8 = *DAT_802014f8 & 0xffff3fff | 0x4000;
-    uVar5 = DAT_80201500;
-    puVar4 = DAT_802014fc;
-    *DAT_802014fc = DAT_80201500;
+    *puRam802014e0 = *puRam802014e0 & uRam802014e4;
+    *puRam802014e8 = *puRam802014e8 & uVar1 | uRam802014f0;
+    *puVar2 = *puVar2 | uRam802014f4;
+    *puRam802014f8 = *puRam802014f8 & 0xffff3fff | 0x4000;
+    uVar5 = uRam80201500;
+    puVar4 = puRam802014fc;
+    *puRam802014fc = uRam80201500;
     *puVar4 = uVar5;
-    *puVar4 = DAT_80201504;
-    *puVar4 = DAT_80201508;
-    *puVar4 = DAT_8020150c;
-    *puVar4 = DAT_80201510;
-    *puVar4 = DAT_80201514;
-    *puVar4 = DAT_80201518;
-    *puVar4 = DAT_8020151c;
-    *puVar4 = DAT_80201520;
-    uVar6 = DAT_80201540;
-    uVar1 = DAT_802013f4;
-    *puVar4 = DAT_80201524;
-    uVar5 = DAT_80201528;
-    *puVar4 = DAT_80201528;
+    *puVar4 = uRam80201504;
+    *puVar4 = uRam80201508;
+    *puVar4 = uRam8020150c;
+    *puVar4 = uRam80201510;
+    *puVar4 = uRam80201514;
+    *puVar4 = uRam80201518;
+    *puVar4 = uRam8020151c;
+    *puVar4 = uRam80201520;
+    uVar6 = uRam80201540;
+    uVar1 = uRam802013f4;
+    *puVar4 = uRam80201524;
+    uVar5 = uRam80201528;
+    *puVar4 = uRam80201528;
     *puVar4 = uVar5;
-    *DAT_8020152c = *DAT_8020152c | uVar1;
-    uVar3 = DAT_80201538;
-    uVar1 = DAT_80201534;
-    puVar2 = DAT_80201530;
-    *DAT_80201530 = *DAT_80201530 & DAT_80201534 | DAT_80201538;
-    *DAT_8020153c = *DAT_8020153c & uVar6;
-    puVar7 = DAT_80201544;
-    *DAT_80201544 = *DAT_80201544 & 0xffffe3ff | 0x1800;
+    *puRam8020152c = *puRam8020152c | uVar1;
+    uVar3 = uRam80201538;
+    uVar1 = uRam80201534;
+    puVar2 = puRam80201530;
+    *puRam80201530 = *puRam80201530 & uRam80201534 | uRam80201538;
+    *puRam8020153c = *puRam8020153c & uVar6;
+    puVar7 = puRam80201544;
+    *puRam80201544 = *puRam80201544 & 0xffffe3ff | 0x1800;
     *puVar7 = *puVar7 & 0xffff1fff | 0xc000;
     *puVar2 = *puVar2 & uVar1 | uVar3;
     *puVar7 = *puVar7 & 0xffffe3ff | 0x1800;
     *puVar7 = *puVar7 & 0xffff1fff | 0xc000;
   }
   else {
-    *DAT_802014e8 = *DAT_802014e8 & DAT_802014ec | DAT_80201548;
-    uVar1 = DAT_802014e4;
-    puVar2 = DAT_802014e0;
-    *DAT_802014e0 = *DAT_802014e0 & DAT_802014e4;
+    *puRam802014e8 = *puRam802014e8 & uRam802014ec | uRam80201548;
+    uVar1 = uRam802014e4;
+    puVar2 = puRam802014e0;
+    *puRam802014e0 = *puRam802014e0 & uRam802014e4;
     *puVar2 = *puVar2 | uVar3;
     *puVar2 = *puVar2 & uVar1;
-    *DAT_802014f8 = *DAT_802014f8 & 0xffff3fff;
-    uVar5 = DAT_8020154c;
-    puVar4 = DAT_802014fc;
-    *DAT_802014fc = DAT_8020154c;
+    *puRam802014f8 = *puRam802014f8 & 0xffff3fff;
+    uVar5 = uRam8020154c;
+    puVar4 = puRam802014fc;
+    *puRam802014fc = uRam8020154c;
     *puVar4 = uVar5;
-    *puVar4 = DAT_80201550;
-    *puVar4 = DAT_80201554;
-    *puVar4 = DAT_80201558;
-    *puVar4 = DAT_8020155c;
-    *puVar4 = DAT_80201560;
-    *puVar4 = DAT_80201564;
-    *puVar4 = DAT_80201568;
-    uVar1 = DAT_80201578;
-    *puVar4 = DAT_8020156c;
-    *puVar4 = DAT_80201570;
-    uVar5 = DAT_80201574;
-    *puVar4 = DAT_80201574;
+    *puVar4 = uRam80201550;
+    *puVar4 = uRam80201554;
+    *puVar4 = uRam80201558;
+    *puVar4 = uRam8020155c;
+    *puVar4 = uRam80201560;
+    *puVar4 = uRam80201564;
+    *puVar4 = uRam80201568;
+    uVar1 = uRam80201578;
+    *puVar4 = uRam8020156c;
+    *puVar4 = uRam80201570;
+    uVar5 = uRam80201574;
+    *puVar4 = uRam80201574;
     *puVar4 = uVar5;
-    *DAT_8020152c = *DAT_8020152c & uVar1;
-    *DAT_80201530 = *DAT_80201530 & DAT_80201534 | DAT_8020157c;
-    puVar2 = DAT_80201544;
-    *DAT_80201544 = *DAT_80201544 & 0xffffe3ff | 0x1000;
+    *puRam8020152c = *puRam8020152c & uVar1;
+    *puRam80201530 = *puRam80201530 & uRam80201534 | uRam8020157c;
+    puVar2 = puRam80201544;
+    *puRam80201544 = *puRam80201544 & 0xffffe3ff | 0x1000;
     *puVar2 = *puVar2 & 0xffff1fff | 0x8000;
   }
   return;

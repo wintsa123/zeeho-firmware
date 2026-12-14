@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA1023 补丁 0x2499e，按模式检查每个八字节记录的 +6 或 +7 字段，将保留项向前压紧并重写有效项数。
 // 名称：FUN_003e9258
 // 地址：0x3e9258
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA1023 补丁 0x2499e 独立重导。正文中的绝对地址按内层镜像解释。
 void FUN_003e9258(int *param_1,int param_2)
 
 {
@@ -18,12 +19,12 @@ void FUN_003e9258(int *param_1,int param_2)
     if (*(char *)((int)param_1 + 5) != '\0') {
       do {
         if (param_2 == 1) {
-          if (*(char *)(iVar1 * 8 + iVar3 + 6) != -1) goto LAB_003e9282;
+          if (*(char *)(iVar1 * 8 + iVar3 + 6) != -1) goto LAB_000249c8;
         }
         else if (*(byte *)(iVar1 * 8 + iVar3 + 7) >> 2 != 0) {
-LAB_003e9282:
+LAB_000249c8:
           if (iVar2 != iVar1) {
-            thunk_EXT_FUN_b4031008(iVar2 * 8 + iVar3,iVar1 * 8 + iVar3);
+            func_0x00025950(iVar2 * 8 + iVar3,iVar1 * 8 + iVar3);
           }
           iVar2 = iVar2 + 1;
         }

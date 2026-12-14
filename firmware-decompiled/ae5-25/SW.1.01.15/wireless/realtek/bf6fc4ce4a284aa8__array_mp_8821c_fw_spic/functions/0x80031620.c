@@ -1,18 +1,20 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：经 0x8020724c 分三次请求清零 0x6754、0xc1c、0xfe0 字节，随后复位状态字段。
 // 名称：FUN_80031620
 // 地址：0x80031620
 // 组件：array_mp_8821c_fw_spic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Control flow encountered bad instruction data */
-
+// 执行地址 0x80101620。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80031620(void)
 
 {
-  int iVar1;
-
-  iVar1 = (*DAT_8020724c)(&DAT_802001c8,0,0x6754);
-  (*DAT_8020724c)(iVar1 + 0x7cb8,0,0xc1c);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  (*pcRam8020724c)(0x802001c8,0,0x6754);
+  (*pcRam8020724c)(0x80207cb8,0,0xc1c);
+  (*pcRam8020724c)(0x80100000,0,0xfe0);
+  FUN_800314d4();
+  uRam80100040 = 0;
+  uRam80200254 = 0;
+  FUN_800314f0();
+  uRam80207e64 = 0;
+  return;
 }

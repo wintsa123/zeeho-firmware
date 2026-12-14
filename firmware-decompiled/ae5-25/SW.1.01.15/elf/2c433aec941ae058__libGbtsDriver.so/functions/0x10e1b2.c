@@ -1,162 +1,138 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x48b32，安装一组 Thumb 回调，其中 0x13324、0x1333c、0x13338 分别指向 0x45b30、0x48abc、0x45b80。
 // 名称：FUN_0010e1b2
 // 地址：0x10e1b2
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x48b32 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0010e1b2(void)
 
 {
-  s_memcpy_000133a4._0_4_ = &DAT_0004574b;
-                    /* WARNING: Read-only address (ram,0x00013438) is written */
-  s_g_forbidden_resault_00013435._3_4_ = &DAT_00045793;
-  s_CsrTransportBcspStop_00013310._12_4_ = &DAT_0004588d;
-  ram0x00013324 = &DAT_00045b31;
-                    /* WARNING: Read-only address (ram,0x00013414) is written */
-  s___errno_location_00013411._3_4_ = &DAT_00045b91;
-                    /* WARNING: Read-only address (ram,0x0001342c) is written */
-  s_send_0001342b._1_4_ = &DAT_00045b91;
-                    /* WARNING: Read-only address (ram,0x00013418) is written */
-  s___errno_location_00013411._7_4_ = &DAT_00045c13;
-  s_recv_00013430._0_4_ = &DAT_00045c13;
-                    /* WARNING: Read-only address (ram,0x00013410) is written */
-  ram0x00013410 = &DAT_00045edb;
-                    /* WARNING: Read-only address (ram,0x00013364) is written */
-  s_GetMcuLocalBtAddr_inter_00013355._15_4_ = &DAT_00046239;
-                    /* WARNING: Read-only address (ram,0x000133e8) is written */
-  s_prctl_000133e7._1_4_ = &DAT_00046239;
-                    /* WARNING: Read-only address (ram,0x00013494) is written */
-  s_get_base_dir_00013491._3_4_ = &DAT_0004628f;
-                    /* WARNING: Read-only address (ram,0x00013518) is written */
-  ram0x00013518 = &DAT_0004628f;
-                    /* WARNING: Read-only address (ram,0x000133ec) is written */
-  ram0x000133ec = &DAT_000462dd;
-                    /* WARNING: Read-only address (ram,0x0001332c) is written */
-  s_Pwd_flag_0304_00013325._7_4_ = &DAT_000462f7;
-                    /* WARNING: Read-only address (ram,0x00013864) is written */
-  s_driver_get_bt_conf_path_0001385c._8_4_ = &DAT_00046521;
-                    /* WARNING: Read-only address (ram,0x000133a0) is written */
-  s_strchr_0001339d._3_4_ = &DAT_0004666f;
-                    /* WARNING: Read-only address (ram,0x00013778) is written */
-  s_get_relation_inter_hf_0001376a._14_4_ = &DAT_00046743;
-                    /* WARNING: Read-only address (ram,0x000136f4) is written */
-  ram0x000136f4 = &DAT_00046743;
-                    /* WARNING: Read-only address (ram,0x00013764) is written */
-  s_get_relation_inter_serial_00013750._20_4_ = &DAT_000467a5;
-                    /* WARNING: Read-only address (ram,0x00013794) is written */
-  ram0x00013794 = &DAT_000467f1;
-                    /* WARNING: Read-only address (ram,0x000137a4) is written */
-  s_watch_inter_query_00013796._14_4_ = &DAT_0004694b;
-                    /* WARNING: Read-only address (ram,0x000137bc) is written */
-  s_GOC_MD5_supper_check_000137b4._8_4_ = &DAT_0004694b;
-  s_g_auth_code_000137a8._0_4_ = &DAT_0004694b;
-                    /* WARNING: Read-only address (ram,0x000137c0) is written */
-  s_GOC_MD5_supper_check_000137b4._12_4_ = &DAT_0004694b;
-  s_g_auth_code_000137a8._4_4_ = &DAT_00046a6b;
-                    /* WARNING: Read-only address (ram,0x0001341c) is written */
-  s___errno_location_00013411._11_4_ = &DAT_00046a73;
-                    /* WARNING: Read-only address (ram,0x0001354c) is written */
-  s_GOC_MD5_0001354a._2_4_ = &DAT_00046a73;
-  s_g_machine_id_0001346c._8_4_ = &DAT_00046d41;
-  ram0x00013478 = &DAT_00046d41;
-  s_find_auth_database_local_000135a4._0_4_ = &DAT_00046f31;
-  s_find_auth_database_local_000135a4._4_4_ = &DAT_00046f31;
-  s_CsrTransportBcspStop_00013310._16_4_ = &DAT_0004701b;
-                    /* WARNING: Read-only address (ram,0x00013488) is written */
-  ram0x00013488 = &DAT_000471d9;
-  s_find_auth_database_local_000135a4._20_4_ = &DAT_00047401;
-                    /* WARNING: Read-only address (ram,0x0001348c) is written */
-  s_strtol_0001348a._2_4_ = &DAT_00047a43;
-  ram0x000135bc = &DAT_000474e7;
-                    /* WARNING: Read-only address (ram,0x00013468) is written */
-  s_g_databse_id_sever_00013459._15_4_ = &DAT_000476b7;
-  s_g_machine_id_0001346c._0_4_ = &DAT_000476b7;
-                    /* WARNING: Read-only address (ram,0x0001347c) is written */
-  s_g_status_resault_00013479._3_4_ = &DAT_00047a43;
-  s_g_machine_id_0001346c._4_4_ = &DAT_0004789b;
-                    /* WARNING: Read-only address (ram,0x00013480) is written */
-  s_g_status_resault_00013479._7_4_ = &DAT_00047a43;
-                    /* WARNING: Read-only address (ram,0x00013484) is written */
-  s_g_status_resault_00013479._11_4_ = &DAT_00047be1;
-                    /* WARNING: Read-only address (ram,0x000128bc) is written */
-  __DT_SYMTAB[0x1b9]._12_4_ = &DAT_00047cbd;
-                    /* WARNING: Read-only address (ram,0x00013404) is written */
-  s_strcat_00013402._2_4_ = &DAT_00047c95;
-                    /* WARNING: Read-only address (ram,0x00013388) is written */
-  s_driver_get_goc_dir_00013383._5_4_ = &DAT_00047ce1;
-                    /* WARNING: Read-only address (ram,0x00013458) is written */
-  ram0x00013458 = &DAT_00047d09;
-                    /* WARNING: Read-only address (ram,0x000137e8) is written */
-  s_lseek_000137e6._2_4_ = &DAT_00047e01;
-                    /* WARNING: Read-only address (ram,0x00013460) is written */
-  s_g_databse_id_sever_00013459._7_4_ = &DAT_00047e45;
-                    /* WARNING: Read-only address (ram,0x00013568) is written */
-  s_copy_file_00013566._2_4_ = &DAT_00047f95;
-                    /* WARNING: Read-only address (ram,0x0001339c) is written */
-  ram0x0001339c = &DAT_00046565;
-                    /* WARNING: Read-only address (ram,0x000133e0) is written */
-  s_start_auth_from_server_query_000133ca._22_4_ = &DAT_00048155;
-                    /* WARNING: Read-only address (ram,0x0001380c) is written */
-  s_g_check_file_name_0001380a._2_4_ = &DAT_00048177;
-                    /* WARNING: Read-only address (ram,0x00013810) is written */
-  s_g_check_file_name_0001380a._6_4_ = &DAT_00048177;
-                    /* WARNING: Read-only address (ram,0x00013814) is written */
-  s_g_check_file_name_0001380a._10_4_ = &DAT_00048177;
-                    /* WARNING: Read-only address (ram,0x00013818) is written */
-  s_g_check_file_name_0001380a._14_4_ = &DAT_00048177;
-  s_config_init_key_0001381c._0_4_ = &DAT_00048177;
-                    /* WARNING: Read-only address (ram,0x000137f8) is written */
-  s_set_check_file_name_000137f6._2_4_ = &DAT_000481bf;
-                    /* WARNING: Read-only address (ram,0x000137fc) is written */
-  s_set_check_file_name_000137f6._6_4_ = &DAT_000481bf;
-                    /* WARNING: Read-only address (ram,0x00013800) is written */
-  s_set_check_file_name_000137f6._10_4_ = &DAT_000481bf;
-                    /* WARNING: Read-only address (ram,0x00013804) is written */
-  s_set_check_file_name_000137f6._14_4_ = &DAT_000481d1;
-                    /* WARNING: Read-only address (ram,0x00013808) is written */
-  ram0x00013808 = &DAT_000481d1;
-  ram0x00013434 = &DAT_000481e3;
-                    /* WARNING: Read-only address (ram,0x00013598) is written */
-  s_find_auth_database_00013591._7_4_ = &DAT_00048313;
-                    /* WARNING: Read-only address (ram,0x0001359c) is written */
-  s_find_auth_database_00013591._11_4_ = &DAT_00048313;
-                    /* WARNING: Read-only address (ram,0x000135a0) is written */
-  s_find_auth_database_00013591._15_4_ = &DAT_00048313;
-                    /* WARNING: Read-only address (ram,0x00013420) is written */
-  ram0x00013420 = &DAT_00048551;
-                    /* WARNING: Read-only address (ram,0x00013550) is written */
-  ram0x00013550 = &DAT_00048551;
-  s_CsrTransportBcspStop_00013310._0_4_ = &DAT_000485c7;
-                    /* WARNING: Read-only address (ram,0x00013348) is written */
-  s_get_server_addr_00013345._3_4_ = &DAT_000485f5;
-                    /* WARNING: Read-only address (ram,0x000134d0) is written */
-  s_is_wifi_connected_000134cf._1_4_ = &DAT_0004653b;
-  ram0x000133a8 = &DAT_000486ef;
-                    /* WARNING: Read-only address (ram,0x000134d8) is written */
-  s_is_wifi_connected_000134cf._9_4_ = &DAT_000486ef;
-                    /* WARNING: Read-only address (ram,0x00013448) is written */
-  ram0x00013448 = &DAT_00047feb;
-                    /* WARNING: Read-only address (ram,0x0001344c) is written */
-  s_g_license_sever_00013449._3_4_ = &DAT_0004808f;
-                    /* WARNING: Read-only address (ram,0x00013578) is written */
-  s_save_server_database_00013576._2_4_ = &DAT_000480d5;
-                    /* WARNING: Read-only address (ram,0x0001377c) is written */
-  s_get_relation_inter_hf_0001376a._18_4_ = &DAT_00048731;
-                    /* WARNING: Read-only address (ram,0x000137d8) is written */
-  s_create_check_supper_database_000137c9._15_4_ = &DAT_000487dd;
-                    /* WARNING: Read-only address (ram,0x000133b8) is written */
-  s_g_serverBt_addr_000133b3._5_4_ = &DAT_00048807;
-                    /* WARNING: Read-only address (ram,0x000132d8) is written */
-  s_driver_watch_goodocom_value_000132cd._11_4_ = &DAT_000488ef;
-                    /* WARNING: Read-only address (ram,0x00013358) is written */
-  s_GetMcuLocalBtAddr_inter_00013355._3_4_ = &DAT_000489c9;
-                    /* WARNING: Read-only address (ram,0x000137c8) is written */
-  ram0x000137c8 = &DAT_000489df;
-                    /* WARNING: Read-only address (ram,0x0001333c) is written */
-  s_GetMcuLocalBtAddr_00013333._9_4_ = &DAT_00048abd;
-                    /* WARNING: Read-only address (ram,0x00013338) is written */
-  s_GetMcuLocalBtAddr_00013333._5_4_ = &DAT_00045b81;
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  undefined4 *puVar3;
+  int iVar4;
+  undefined4 *puVar5;
+  int iVar6;
+  int iVar7;
+  undefined4 uVar8;
+  int iVar9;
+
+  *(undefined4 *)(_DAT_00048cdc + 0x44) = _DAT_00048cd8;
+  puVar1 = _DAT_00048ce4;
+  _DAT_00048ce4[6] = _DAT_00048ce0;
+  *_DAT_00048cec = _DAT_00048ce8;
+  *_DAT_00048cf4 = _DAT_00048cf0;
+  puVar3 = _DAT_00048cfc;
+  uVar2 = _DAT_00048cf8;
+  _DAT_00048cfc[0xd] = _DAT_00048cf8;
+  puVar1[3] = uVar2;
+  uVar2 = _DAT_00048d00;
+  puVar3[0xe] = _DAT_00048d00;
+  puVar1[4] = uVar2;
+  puVar3[0xc] = _DAT_00048d04;
+  uVar2 = _DAT_00048d08;
+  *(undefined4 *)(_DAT_00048cdc + 4) = _DAT_00048d08;
+  puVar3[2] = uVar2;
+  uVar2 = _DAT_00048d0c;
+  *(undefined4 *)(_DAT_00048d10 + 4) = _DAT_00048d0c;
+  puVar5 = _DAT_00048d20;
+  iVar4 = _DAT_00048d14;
+  *(undefined4 *)(_DAT_00048d14 + 8) = uVar2;
+  puVar3[3] = _DAT_00048d18;
+  *puVar5 = _DAT_00048d1c;
+  *_DAT_00048d28 = _DAT_00048d24;
+  *(undefined4 *)(_DAT_00048cdc + 0x40) = _DAT_00048d2c;
+  iVar7 = _DAT_00048d38;
+  iVar6 = _DAT_00048d34;
+  uVar2 = _DAT_00048d30;
+  *(undefined4 *)(_DAT_00048d34 + 8) = _DAT_00048d30;
+  *(undefined4 *)(iVar7 + 4) = uVar2;
+  *(undefined4 *)(iVar7 + 0x74) = _DAT_00048d3c;
+  *(undefined4 *)(iVar6 + 0x24) = _DAT_00048d40;
+  iVar7 = _DAT_00048d48;
+  uVar2 = _DAT_00048d44;
+  *(undefined4 *)(iVar6 + 0x34) = _DAT_00048d44;
+  *(undefined4 *)(iVar7 + 0xc) = uVar2;
+  *(undefined4 *)(iVar6 + 0x38) = uVar2;
+  *(undefined4 *)(iVar7 + 0x10) = uVar2;
+  *(undefined4 *)(iVar6 + 0x3c) = _DAT_00048d4c;
+  uVar2 = _DAT_00048d50;
+  puVar3[0xf] = _DAT_00048d50;
+  *(undefined4 *)(iVar4 + 0x3c) = uVar2;
+  puVar5 = _DAT_00048d58;
+  uVar2 = _DAT_00048d54;
+  _DAT_00048d58[5] = _DAT_00048d54;
+  puVar5[6] = uVar2;
+  iVar4 = _DAT_00048d60;
+  uVar2 = _DAT_00048d5c;
+  *(undefined4 *)(_DAT_00048d60 + 0x14) = _DAT_00048d5c;
+  *(undefined4 *)(iVar4 + 0x18) = uVar2;
+  *_DAT_00048d68 = _DAT_00048d64;
+  puVar5[10] = _DAT_00048d6c;
+  *(undefined4 *)(iVar4 + 0x28) = _DAT_00048d70;
+  uVar8 = _DAT_00048d78;
+  uVar2 = _DAT_00048d74;
+  puVar5[0xb] = _DAT_00048d74;
+  *(undefined4 *)(iVar4 + 0x2c) = uVar8;
+  uVar8 = _DAT_00048d7c;
+  puVar5[2] = _DAT_00048d7c;
+  puVar5[3] = uVar8;
+  uVar8 = _DAT_00048d80;
+  puVar5[7] = uVar2;
+  puVar5[4] = uVar8;
+  puVar5[8] = uVar2;
+  puVar5[9] = _DAT_00048d84;
+  *_DAT_00048d8c = _DAT_00048d88;
+  puVar3[9] = _DAT_00048d90;
+  *(undefined4 *)(_DAT_00048cdc + 0x28) = _DAT_00048d94;
+  puVar1[0xe] = _DAT_00048d98;
+  *(undefined4 *)(iVar7 + 0x38) = _DAT_00048d9c;
+  *puVar5 = _DAT_00048da0;
+  puVar5 = _DAT_00048da8;
+  _DAT_00048da8[6] = _DAT_00048da4;
+  *(undefined4 *)(_DAT_00048cdc + 0x3c) = _DAT_00048dac;
+  *puVar3 = _DAT_00048db0;
+  iVar9 = _DAT_00048db8;
+  uVar2 = _DAT_00048db4;
+  *(undefined4 *)(_DAT_00048db8 + 0x1c) = _DAT_00048db4;
+  *(undefined4 *)(iVar9 + 0x20) = uVar2;
+  *(undefined4 *)(iVar9 + 0x24) = uVar2;
+  *(undefined4 *)(iVar9 + 0x28) = uVar2;
+  *(undefined4 *)(iVar9 + 0x2c) = uVar2;
+  uVar2 = _DAT_00048dbc;
+  *(undefined4 *)(iVar9 + 8) = _DAT_00048dbc;
+  *(undefined4 *)(iVar9 + 0xc) = uVar2;
+  *(undefined4 *)(iVar9 + 0x10) = uVar2;
+  uVar2 = _DAT_00048dc0;
+  *(undefined4 *)(iVar9 + 0x14) = _DAT_00048dc0;
+  *(undefined4 *)(iVar9 + 0x18) = uVar2;
+  puVar1[5] = _DAT_00048dc4;
+  uVar2 = _DAT_00048dc8;
+  *(undefined4 *)(iVar4 + 8) = _DAT_00048dc8;
+  *(undefined4 *)(iVar4 + 0xc) = uVar2;
+  *(undefined4 *)(iVar4 + 0x10) = uVar2;
+  uVar2 = _DAT_00048dcc;
+  *puVar1 = _DAT_00048dcc;
+  *puVar5 = uVar2;
+  *_DAT_00048dd4 = _DAT_00048dd0;
+  *_DAT_00048ddc = _DAT_00048dd8;
+  *(undefined4 *)(_DAT_00048d10 + 0x40) = _DAT_00048de0;
+  uVar2 = _DAT_00048de4;
+  *(undefined4 *)(_DAT_00048cdc + 0x48) = _DAT_00048de4;
+  *(undefined4 *)(_DAT_00048d10 + 0x48) = uVar2;
+  puVar1[10] = _DAT_00048de8;
+  puVar1[0xb] = _DAT_00048dec;
+  puVar5[10] = _DAT_00048df0;
+  *(undefined4 *)(iVar6 + 0xc) = _DAT_00048df4;
+  *(undefined4 *)(iVar7 + 0x28) = _DAT_00048df8;
+  *(undefined4 *)(_DAT_00048cdc + 0x58) = _DAT_00048dfc;
+  *_DAT_00048e04 = _DAT_00048e00;
+  *_DAT_00048e0c = _DAT_00048e08;
+  *(undefined4 *)(iVar7 + 0x18) = _DAT_00048e10;
+  *_DAT_00048e18 = _DAT_00048e14;
+  *_DAT_00048e20 = _DAT_00048e1c;
   return;
 }

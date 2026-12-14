@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x45db8，以对象 +0xb8 为表索引合并固定偏移与加权参数，以 0x138 调用运算入口，返回低 16 位。
 // 名称：FUN_0041c956
 // 地址：0x41c956
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x45db8 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined2 FUN_0041c956(int param_1,int param_2,int param_3)
@@ -12,10 +13,9 @@ undefined2 FUN_0041c956(int param_1,int param_2,int param_3)
   undefined2 uVar1;
   uint uVar2;
 
-  uVar2 = (uint)*(byte *)(param_1 * 0xe8 + _DAT_33580000 + 0xb8);
-  uVar1 = thunk_EXT_FUN_b403100a
-                    (param_3 + (uint)_DAT_06ea100b +
-                     (uint)*(ushort *)(uVar2 * 2 + -0x2d89ffff) +
-                     param_2 * (uint)(byte)(&DAT_06ea100b)[uVar2],0x138);
+  uVar2 = (uint)*(byte *)(param_1 * 0xe8 + *_DAT_00045f2c + 0xb8);
+  uVar1 = func_0x00055404(param_3 + (uint)*_DAT_00045f6c +
+                          (uint)*(ushort *)(_DAT_00045f64 + uVar2 * 2) +
+                          param_2 * (uint)*(byte *)(_DAT_00045f68 + uVar2),0x138);
   return uVar1;
 }

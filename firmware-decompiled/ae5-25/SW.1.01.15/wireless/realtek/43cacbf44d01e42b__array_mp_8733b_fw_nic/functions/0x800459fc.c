@@ -1,19 +1,17 @@
-// 功能：功能未能确认。
+// 功能：功能未能确认。读取 0x80201878 的字，写入 s0+0x0 指向的字，经 0x80200744 回调。
 // 名称：FUN_800459fc
 // 地址：0x800459fc
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_800459fc(undefined4 param_1,uint param_2,uint param_3)
 
 {
   uint *puVar1;
-  uint uVar2;
 
-  puVar1 = DAT_80201868;
-  *DAT_80201868 = param_3 & 0xff | DAT_80201878 | (param_2 & 0x1ff) << 0x10;
-  uVar2 = (*DAT_80200744)(1);
-  *puVar1 = uVar2;
-                    /* WARNING: Treating indirect jump as return */
+  puVar1 = puRam80201868;
+  *puRam80201868 = param_3 & 0xff | uRam80201878 | (param_2 & 0x1ff) << 0x10;
+  (*pcRam80200744)(1);
+  *puVar1 = 0;
   return;
 }

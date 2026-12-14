@@ -1,19 +1,16 @@
-// 功能：功能未能确认；可见将 1 写入 iVar1 偏移 0x6bbd 处的操作。
+// 功能：功能未能确认。读取 0x80200214 的字，写入 v0+0x1a85 指向的字节，按 v1 是否为零选择路径，调用 0x8004b77c。
 // 名称：FUN_80059aec
 // 地址：0x80059aec
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80059aec(void)
 
 {
-  int iVar1;
-
-  iVar1 = FUN_8004b77c();
-  iVar1 = (**(code **)(iVar1 + 0x214))(0xff,0,0);
-  if ((*(byte *)(iVar1 + 0x6bc0) & 2) != 0) {
-    *(undefined1 *)(iVar1 + 0x6bbd) = 1;
+  FUN_8004b77c();
+  (*pcRam80200214)(0xff,0,0);
+  if ((bRam80206bc0 & 2) != 0) {
+    uRam80206bbd = 1;
   }
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

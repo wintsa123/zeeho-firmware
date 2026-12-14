@@ -1,20 +1,19 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读写 0x802045a1 的字节，比较 v0 与 12，调用 0x801044cc。
 // 名称：FUN_80106fe4
 // 地址：0x80106fe4
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80107064) overlaps instruction at (ram,0x80107060)
-    */
-
+// 执行地址 0x80036fe4。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80106fe4(int param_1)
 
 {
-  (*DAT_80207250)(&DAT_8020453c,param_1,5);
-  DAT_802045a1 = *(byte *)(param_1 + 6) & 0x80 | *(byte *)(param_1 + 6) & 0x1f |
+  (*pcRam80207250)(0x8020453c,param_1,5);
+  bRam802045a1 = *(byte *)(param_1 + 6) & 0x80 | *(byte *)(param_1 + 6) & 0x1f |
                  (*(byte *)(param_1 + 6) >> 5 & 3) << 5;
-  func_0x800344cc(param_1,DAT_8020453f >> 5);
-  FUN_80035828(0,1);
-                    /* WARNING: Treating indirect jump as return */
+  FUN_801044cc(param_1,bRam8020453f >> 5);
+  if (cRam80204540 == '\f') {
+    FUN_80105828(0,1);
+  }
   return;
 }

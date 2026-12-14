@@ -1,63 +1,69 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x39118，依据第二参数决定是否在两个同步调用之间遍历 0x1d828 链表，按关联对象编号选取节点。
 // 名称：FUN_000fe798
 // 地址：0xfe798
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x39118 独立重导。绝对地址使用载荷坐标，未定型寄存器和栈参数仍需复核。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_000fe798(uint param_1,int param_2,undefined1 *param_3)
 
 {
-  byte *pbVar1;
-  int iVar2;
-  undefined1 *puVar3;
-  int iVar4;
+  undefined4 *puVar1;
+  byte *pbVar2;
+  int iVar3;
+  undefined1 *puVar4;
+  int iVar5;
   undefined4 extraout_r3;
-  uint uVar5;
+  uint uVar6;
 
   if (param_2 == 0) {
-    DWORD_ARRAY_0001053c[0x92] = 0x26;
     return 0xc;
   }
-  uVar5 = param_1;
-  puVar3 = param_3;
-  thunk_EXT_FUN_1001b0ea();
-  pbVar1 = &DAT_f8dfe01e;
-  while ((*pbVar1 != param_1 || (pbVar1[1] != *(byte *)(param_2 + 0x1f2)))) {
-    pbVar1 = *(byte **)(pbVar1 + -4);
-    if (pbVar1 == (byte *)0x0) {
-      iVar4 = param_2;
-      thunk_EXT_FUN_1001b182();
+  uVar6 = param_1;
+  puVar4 = param_3;
+  func_0x00055458();
+  pbVar2 = (byte *)*_DAT_000391d0;
+  while( true ) {
+    if (pbVar2 == (byte *)0x0) {
+      iVar5 = param_2;
+      func_0x00055464();
       if (param_3 == (undefined1 *)0x0) {
-        puVar3 = (undefined1 *)FUN_00037f10(0x1d81c,1,0x37f10,extraout_r3,uVar5,iVar4,puVar3);
-        if (puVar3 == (undefined1 *)0x0) {
+        puVar4 = (undefined1 *)
+                 (*(code *)*_DAT_000395c8)
+                           (_DAT_000395c4,1,(code *)*_DAT_000395c8,extraout_r3,uVar6,iVar5,puVar4);
+        if (puVar4 == (undefined1 *)0x0) {
           return 7;
         }
       }
       else {
-        puVar3 = param_3;
+        puVar4 = param_3;
       }
-      *puVar3 = (char)param_1;
-      puVar3[1] = *(undefined1 *)(param_2 + 0x1f2);
-      iVar2 = FUN_00020000(iVar4);
-      if ((iVar2 == 0) &&
-         (iVar4 = (*(code *)(Elf32_Ehdr_00010000.e_ident_magic_str + 2))(iVar4), iVar4 == 0)) {
-        (*(code *)0x1b82)(0,0x8000);
+      *puVar4 = (char)param_1;
+      puVar1 = _DAT_000391ac;
+      puVar4[1] = *(undefined1 *)(param_2 + 0x1f2);
+      iVar3 = (*(code *)*puVar1)(iVar5);
+      if ((iVar3 == 0) && (iVar5 = (*(code *)*_DAT_000395cc)(iVar5), iVar5 == 0)) {
+        (*(code *)*_DAT_000395d4)(*_DAT_000395d0,0x8000);
       }
       if ((((((param_1 == 0x73) || (param_1 == 0x7a)) || (param_1 == 0x7d)) ||
            ((param_1 == 0x80 || (param_1 == 0x81)))) ||
           ((param_1 == 0x87 || ((param_1 == 0x88 || (param_1 == 0x89)))))) || (param_1 == 0x8b)) {
-        (*(code *)0x1e8)(puVar3,0x1d828);
+        (*(code *)*_DAT_000395e4)(puVar4,_DAT_000395d8);
       }
       else {
-        FUN_000d0010(puVar3,0x1d828);
+        (*(code *)*_DAT_000395dc)(puVar4,_DAT_000395d8);
       }
-      if (param_3 == (undefined1 *)0x26) {
-                    /* WARNING: Read-only address (ram,0x00010784) is written */
-        DWORD_ARRAY_0001053c[0x92] = 0;
+      if (((undefined1 *)*_DAT_000395e0 != (undefined1 *)0x0) &&
+         (param_3 == (undefined1 *)*_DAT_000395e0)) {
+        *_DAT_000395e0 = 0;
       }
       return 0;
     }
+    if ((*pbVar2 == param_1) && (pbVar2[1] == *(byte *)(param_2 + 0x1f2))) break;
+    pbVar2 = *(byte **)(pbVar2 + -4);
   }
-  thunk_EXT_FUN_1001b182();
+  func_0x00055464();
   return 0x3a;
 }

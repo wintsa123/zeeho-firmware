@@ -1,86 +1,120 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA1023 补丁 0x1aba4，将上下文前四个字复制到两组寄存器，分批读取处理结果到输出缓冲，结束时清除控制位。
 // 名称：FUN_003df45e
 // 地址：0x3df45e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA1023 补丁 0x1aba4 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003df45e(int param_1,int param_2)
 
 {
   short sVar1;
-  short sVar2;
-  uint uVar3;
-  undefined4 *puVar4;
-  uint uVar5;
-  uint uVar6;
-  int local_1c;
-  int local_18;
+  uint *puVar2;
+  int *piVar3;
+  int iVar4;
+  int iVar5;
+  int *piVar6;
+  short sVar7;
+  uint uVar8;
+  uint uVar9;
+  int *piVar10;
+  uint uVar11;
+  uint uVar12;
+  int iStack_1c;
+  int iStack_18;
 
-  _DAT_05000000 = _DAT_05000000 & 0xfff7ffff | 0x6000;
-  _DAT_04004050 = *_DAT_03000000;
-  _DAT_04004054 = _DAT_03000000[1];
-  _DAT_04004058 = _DAT_03000000[2];
-  _DAT_0400405c = _DAT_03000000[3];
-  _DAT_03404050 = 0;
-  _DAT_03404054 = 0;
-  _DAT_03404058 = 0;
-  _DAT_0340405c = 0;
-  _DAT_00004040 = param_2 + 0x10;
+  *_DAT_0001af2c = *_DAT_0001af2c & 0xfff7ffff | 0x6000;
+  piVar3 = _DAT_0001af34;
+  piVar10 = (int *)*_DAT_0001af30;
+  _DAT_0001af34[4] = *piVar10;
+  iVar4 = _DAT_0001af38;
+  *(int *)(_DAT_0001af38 + 0x10) = *piVar10;
+  piVar3[5] = piVar10[1];
+  *(int *)(iVar4 + 0x14) = piVar10[1];
+  piVar3[6] = piVar10[2];
+  *(int *)(iVar4 + 0x18) = piVar10[2];
+  piVar3[7] = piVar10[3];
+  *(int *)(iVar4 + 0x1c) = piVar10[3];
+  iVar5 = _DAT_0001af3c;
+  *(undefined4 *)(_DAT_0001af3c + 0x10) = 0;
+  *(undefined4 *)(iVar5 + 0x14) = 0;
+  *(undefined4 *)(iVar5 + 0x18) = 0;
+  *(undefined4 *)(iVar5 + 0x1c) = 0;
   sVar1 = (short)param_2;
-  if (_DAT_04004040 * 0x200000 < 0) {
-    puVar4 = _DAT_03000000 + 4;
-    sVar2 = sVar1 + 4;
+  if (*piVar3 * 0x200000 < 0) {
+    piVar10 = piVar10 + 4;
+    *(int *)(iVar4 + 4) = param_2 + 0x10;
+    sVar7 = sVar1 + 4;
   }
   else {
-    puVar4 = _DAT_03000000 + 0x10;
-    sVar2 = sVar1 + -4;
+    piVar10 = piVar10 + 0x10;
+    *(int *)(iVar4 + 4) = param_2 + 0xc;
+    sVar7 = sVar1 + -4;
   }
-  uVar5 = (uint)sVar2;
-  _DAT_04804050 = puVar4[4];
-  _DAT_04804054 = puVar4[5];
-  _DAT_04804058 = puVar4[6];
-  _DAT_0480405c = puVar4[7];
-  _DAT_04004048 = 0;
-  _DAT_00004044 = 3;
-  _DAT_01004048 = puVar4[0xb];
-  local_18 = 1000;
-  uVar6 = (uint)sVar1;
+  iVar5 = _DAT_0001af40;
+  uVar11 = (uint)sVar7;
+  *(int *)(_DAT_0001af40 + 0x10) = *piVar10;
+  *(int *)(iVar5 + 0x14) = piVar10[1];
+  *(int *)(iVar5 + 0x18) = piVar10[2];
+  *(int *)(iVar5 + 0x1c) = piVar10[3];
+  iVar5 = _DAT_0001af44;
+  *(int *)(_DAT_0001af44 + 0x10) = piVar10[4];
+  *(int *)(iVar5 + 0x14) = piVar10[5];
+  *(int *)(iVar5 + 0x18) = piVar10[6];
+  *(int *)(iVar5 + 0x1c) = piVar10[7];
+  piVar6 = _DAT_0001af48;
+  *_DAT_0001af48 = param_2 + 0x10;
+  piVar3 = _DAT_0001af34;
+  _DAT_0001af34[2] = 0x10;
+  piVar3[1] = param_2;
+  *(undefined4 *)(iVar4 + 8) = 0;
+  piVar6[1] = 3;
+  iVar4 = _DAT_0001af4c;
+  *(int *)(_DAT_0001af4c + 8) = piVar10[8];
+  *(int *)(iVar4 + 8) = piVar10[9];
+  *(int *)(iVar4 + 8) = piVar10[10];
+  *(int *)(iVar4 + 8) = piVar10[0xb];
+  iStack_18 = 1000;
+  uVar12 = (uint)sVar1;
   do {
-    if ((int)(_DAT_13804040 << 0x1c) < 0) break;
-    local_18 = local_18 + -1;
-  } while (local_18 != 0);
-  local_1c = param_1;
-  _DAT_04004044 = param_2;
-  local_18 = _DAT_01004050;
-  while (0 < (int)uVar5) {
-    if (((_DAT_13804040 & 0x3fffff) >> 0x13 == 4) && (0 < (int)uVar6)) {
-      if ((int)uVar6 < 5) {
-        uVar3 = uVar6 & 0xffff;
+    if ((int)(*_DAT_0001af50 << 0x1c) < 0) break;
+    iStack_18 = iStack_18 + -1;
+  } while (iStack_18 != 0);
+  iStack_18 = *(int *)(iVar4 + 0x10);
+  iStack_1c = param_1;
+  puVar2 = _DAT_0001af50;
+  while (_DAT_0001af50 = puVar2, 0 < (int)uVar11) {
+    if (((*puVar2 & 0x3fffff) >> 0x13 == 4) && (0 < (int)uVar12)) {
+      if ((int)uVar12 < 5) {
+        uVar8 = uVar12 & 0xffff;
       }
       else {
-        uVar3 = 4;
+        uVar8 = 4;
       }
-      thunk_EXT_FUN_b4031008(&local_18,local_1c,uVar3);
-      _DAT_01004048 = local_18;
-      local_1c = local_1c + uVar3;
-      uVar6 = (uint)(short)((short)uVar6 - (short)uVar3);
+      func_0x00025938(&iStack_18,iStack_1c,uVar8);
+      *(int *)(_DAT_0001af4c + 8) = iStack_18;
+      iStack_1c = iStack_1c + uVar8;
+      uVar12 = (uint)(short)((short)uVar12 - (short)uVar8);
     }
-    uVar3 = (_DAT_13804040 & 0x1ffffff) >> 0x16;
-    if (((_DAT_13804040 & 0xf) >> 3 != 0) && ((uVar3 == 4 || (uVar3 == uVar5)))) {
-      if ((int)uVar5 < 5) {
-        uVar3 = uVar5 & 0xffff;
+    uVar8 = *puVar2;
+    uVar9 = (*puVar2 & 0x1ffffff) >> 0x16;
+    puVar2 = _DAT_0001af50;
+    if (((uVar8 & 0xf) >> 3 != 0) && ((uVar9 == 4 || (uVar9 == uVar11)))) {
+      if ((int)uVar11 < 5) {
+        uVar8 = uVar11 & 0xffff;
       }
       else {
-        uVar3 = 4;
+        uVar8 = 4;
       }
-      local_18 = _DAT_01004050;
-      thunk_EXT_FUN_b4031008(param_1,&local_18,uVar3);
-      param_1 = param_1 + uVar3;
-      uVar5 = (uint)(short)((short)uVar5 - (short)uVar3);
+      iStack_18 = *(int *)(_DAT_0001af4c + 0x10);
+      func_0x00025938(param_1,&iStack_18,uVar8);
+      param_1 = param_1 + uVar8;
+      uVar11 = (uint)(short)((short)uVar11 - (short)uVar8);
+      puVar2 = _DAT_0001af50;
     }
   }
-  _DAT_05000000 = _DAT_05000000 & 0xfff79fff;
+  *_DAT_0001af2c = *_DAT_0001af2c & 0xfff79fff;
   return;
 }

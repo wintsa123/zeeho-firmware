@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x2a3d4，在起止指针限定的环形缓冲中按当前偏移处理数据，支持额外跳过两字节，跨过末尾时减去容量回绕。
 // 名称：FUN_000efa54
 // 地址：0xefa54
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x2a3d4 独立重导。正文中的绝对地址按内层镜像解释。
 void FUN_000efa54(ushort *param_1,undefined1 *param_2,uint param_3,undefined1 *param_4,int param_5,
                  int param_6)
 
@@ -17,7 +18,7 @@ void FUN_000efa54(ushort *param_1,undefined1 *param_2,uint param_3,undefined1 *p
   undefined1 *puVar7;
   undefined1 *puVar8;
   uint uVar9;
-  undefined1 *local_20;
+  undefined1 *puStack_20;
 
   puVar8 = (undefined1 *)(uint)param_1[3];
   uVar1 = 0;
@@ -27,7 +28,7 @@ void FUN_000efa54(ushort *param_1,undefined1 *param_2,uint param_3,undefined1 *p
     puVar8 = (undefined1 *)((int)puVar8 - uVar2 & 0xffff);
   }
   uVar9 = 0;
-  local_20 = param_2;
+  puStack_20 = param_2;
   if (param_3 != 0) {
     do {
       if ((uVar9 & 3) < 2) {
@@ -38,15 +39,15 @@ void FUN_000efa54(ushort *param_1,undefined1 *param_2,uint param_3,undefined1 *p
         }
         uVar3 = uVar3 & 0xffff;
         if ((uVar3 == 0) || ((uVar9 & 3) != 0)) {
-          *local_20 = *puVar8;
-          local_20 = local_20 + 1;
+          *puStack_20 = *puVar8;
+          puStack_20 = puStack_20 + 1;
           uVar1 = uVar1 + 1 & 0xffff;
-          goto LAB_000efac2;
+          goto LAB_0002a442;
         }
         if (3 < uVar3) {
           uVar5 = uVar3 >> 2;
           puVar4 = puVar8;
-          puVar6 = local_20;
+          puVar6 = puStack_20;
           do {
             *puVar6 = *puVar4;
             puVar6[1] = puVar4[1];
@@ -59,11 +60,11 @@ void FUN_000efa54(ushort *param_1,undefined1 *param_2,uint param_3,undefined1 *p
         }
         puVar8 = puVar8 + uVar3 * 2;
         uVar1 = uVar1 + uVar3 & 0xffff;
-        local_20 = local_20 + uVar3;
+        puStack_20 = puStack_20 + uVar3;
         uVar9 = uVar9 + uVar3;
       }
       else {
-LAB_000efac2:
+LAB_0002a442:
         puVar8 = puVar8 + 1;
         uVar9 = uVar9 + 1;
       }
@@ -87,7 +88,7 @@ LAB_000efac2:
           *param_4 = *puVar8;
           param_4 = param_4 + 1;
           uVar1 = uVar1 + 1 & 0xffff;
-          goto LAB_000efb26;
+          goto LAB_0002a4a6;
         }
         if (3 < uVar3) {
           uVar5 = uVar3 >> 2;
@@ -109,7 +110,7 @@ LAB_000efac2:
         uVar1 = uVar1 + uVar3 & 0xffff;
       }
       else {
-LAB_000efb26:
+LAB_0002a4a6:
         puVar8 = puVar8 + 1;
         uVar9 = uVar9 + 1;
       }

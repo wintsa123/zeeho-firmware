@@ -1,28 +1,24 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x1ab8c，以实例 +0x4c 的单位时间乘输入次数重新安排发送等待，并在 +0x50 保存计时器标识。
 // 名称：FUN_0033c0aa
 // 地址：0x33c0aa
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x2ab8c。
 void FUN_0033c0aa(int param_1)
 
 {
   int iVar1;
-  undefined4 uVar2;
 
-  iVar1 = *(int *)(_DAT_654e7fc4 + 0x50);
-  if ((iVar1 != 0) && (iVar1 != 0)) {
-    (**(code **)(*_DAT_66427fb4 + 0x78))(iVar1,0);
-    *(undefined4 *)(_DAT_654e7fc4 + 0x50) = 0;
+  if ((CsrH4Inst._80_4_ != 0) && (CsrH4Inst._80_4_ != 0)) {
+    (**(code **)(g_profile_func + 0x78))(CsrH4Inst._80_4_,0);
+    CsrH4Inst._80_4_ = 0;
   }
-  param_1 = *(int *)(_DAT_654e7fc4 + 0x4c) * param_1;
-  iVar1 = FUN_00327b48();
+  param_1 = CsrH4Inst._76_4_ * param_1;
+  iVar1 = driver_get_log_level();
   if (1 < iVar1) {
-    FUN_00328010(*_DAT_fdae7fb4,0xabf1c0f8,param_1,0xabf1c0f2);
+    fprintf(stdout,"[GOC-D] txWaitTime:%d%s",param_1,"\n");
   }
-  uVar2 = (**(code **)(*_DAT_66427fb4 + 0x74))(param_1,0xb624c109,0);
-  *(undefined4 *)(_DAT_66267fb4 + 0x50) = uVar2;
+  CsrH4Inst._80_4_ = (**(code **)(g_profile_func + 0x74))(param_1,&LAB_0002aab8_1,0);
   return;
 }

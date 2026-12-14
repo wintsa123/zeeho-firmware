@@ -1,116 +1,119 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x80123348 的字节，写入 v1+0x0 指向的字节，比较 s0 与 1，通过 0x8011da98 的字面量 0x800094e4 转交处理。
 // 名称：FUN_8011d8f4
 // 地址：0x8011d8f4
 // 组件：realtek-bt-chip-3
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，MIPS16 带延迟槽
 
-void FUN_8011d8f4(undefined4 param_1)
+uint FUN_8011d8f4(undefined4 param_1)
 
 {
   undefined4 uVar1;
   int iVar2;
   code *pcVar3;
-  uint uVar4;
-  ushort uVar5;
-  byte *pbVar6;
-  undefined4 uVar7;
-  uint uVar8;
-  undefined4 uVar9;
-  byte bVar10;
-  code *UNRECOVERED_JUMPTABLE;
-  undefined2 local_30;
-  byte local_2e;
-  byte local_2d;
-  char local_2c;
-  code *local_20;
-  byte *local_1c;
-  uint local_18;
+  ushort uVar4;
+  byte *pbVar5;
+  undefined4 uVar6;
+  uint uVar7;
+  undefined4 uVar8;
+  byte bVar9;
+  uint uVar10;
+  undefined2 uStack_30;
+  byte bStack_2e;
+  byte bStack_2d;
+  char cStack_2c;
+  code *pcStack_20;
+  byte *pbStack_1c;
+  uint uStack_18;
 
-  uVar1 = (*DAT_8011da98)();
-  bVar10 = *DAT_8011da9c;
-  local_1c = DAT_8011da9c;
-  if (DAT_8011da9c[1] == bVar10) {
-    (*DAT_8011daa0)(uVar1);
-    uVar9 = 0x624;
-    uVar7 = 0x84db;
+  uVar1 = (*pcRam8011da98)();
+  bVar9 = *pbRam8011da9c;
+  pbStack_1c = pbRam8011da9c;
+  if (pbRam8011da9c[1] == bVar9) {
+    (*pcRam8011daa0)(uVar1);
+    uVar8 = 0x624;
+    uVar6 = 0x84db;
     uVar1 = 0;
-    bVar10 = 0;
-LAB_8011d98e:
-    (*DAT_8011dab4)(6,0xfa,uVar7,uVar9,uVar1,PTR_DAT_8011dab0,bVar10);
-    goto LAB_8011d9e8;
+    bVar9 = 0;
+    goto LAB_8011d98e;
   }
-  local_20 = DAT_8011daa0;
-  (*DAT_8011daa8)(&local_30,DAT_8011daa4 + (uint)bVar10 * 0x10,0x10);
-  *local_1c = bVar10 + 1 & 0xf;
-  (*local_20)(uVar1);
-  pbVar6 = (byte *)(local_2d >> 3 & 7);
-  uVar8 = (uint)(local_2e >> 4);
-  pcVar3 = (code *)(local_30._1_1_ >> 2 & 1);
-  bVar10 = 0;
-  if ((local_2e & 0xb) == 1) {
-    bVar10 = (local_30._1_1_ >> 3 ^ 1) & 1;
+  pcStack_20 = pcRam8011daa0;
+  (*pcRam8011daa8)(&uStack_30,iRam8011daa4 + (uint)bVar9 * 0x10,0x10);
+  *pbStack_1c = bVar9 + 1 & 0xf;
+  (*pcStack_20)(uVar1);
+  pbVar5 = (byte *)(bStack_2d >> 3 & 7);
+  uVar7 = (uint)(bStack_2e >> 4);
+  pcVar3 = (code *)(uStack_30._1_1_ >> 2 & 1);
+  uVar10 = 0;
+  if ((bStack_2e & 0xb) == 1) {
+    uVar10 = (uStack_30._1_1_ >> 3 ^ 1) & 1;
   }
-  if (*DAT_8011daac == 0) {
-    if (bVar10 == 0) goto LAB_8011d9e8;
-    if ((local_2e & 4) == 0) goto LAB_8011d99e;
-    if (uVar8 != 2) {
-      (*DAT_8011dac4)(local_30 & 0x3ff,0);
-      goto LAB_8011d9e8;
+  if (*piRam8011daac == 0) {
+    if (uVar10 == 0) {
+      return 1;
+    }
+    if ((bStack_2e & 4) == 0) goto LAB_8011d99e;
+    if (uVar7 != 2) {
+      (*pcRam8011dac4)(uStack_30 & 0x3ff,0);
+      return uVar10;
     }
 LAB_8011da0c:
-    if (local_2c == '\x01') goto LAB_8011d9c0;
-    uVar4 = (int)pcVar3 << 1 | (uint)(local_2d >> 7);
-    if (uVar8 == 2) {
-      (*DAT_8011dacc)(&local_30,pbVar6,uVar4,param_1);
-      goto LAB_8011d9e8;
-    }
-    bVar10 = local_30._1_1_ >> 4 & 3;
-    uVar5 = local_30 & 0x3ff;
-    if (bVar10 == 3) {
-      if (((uVar8 != 3) && (uVar8 != 8)) || (0x11 < uVar5)) {
-LAB_8011da7c:
-        if ((local_30 & 0x3ff) != 0) {
-          (*DAT_8011dac4)(uVar5,0);
+    if (cStack_2c != '\x01') {
+      uVar10 = (int)pcVar3 << 1 | (uint)(bStack_2d >> 7);
+      if (uVar7 == 2) {
+        (*pcRam8011dacc)(&uStack_30,pbVar5,uVar10,param_1);
+        return 1;
+      }
+      bVar9 = uStack_30._1_1_ >> 4 & 3;
+      uVar4 = uStack_30 & 0x3ff;
+      if (bVar9 == 3) {
+        if (((uVar7 == 3) || (uVar7 == 8)) && (uVar4 < 0x12)) {
+          if (pbVar5 != (byte *)0x0) {
+            (*pcRam8011dad0)();
+            return 1;
+          }
+          goto LAB_8011d9cc;
         }
-        uVar1 = 1;
-        uVar9 = 0x641;
-        uVar7 = 0x85c8;
-        goto LAB_8011d98e;
       }
-      if (pbVar6 != (byte *)0x0) {
-        (*DAT_8011dad0)();
-        goto LAB_8011d9e8;
+      else if ((byte)(bVar9 - 1) < 2) {
+        if (pbVar5 != (byte *)0x0) {
+          uVar7 = (*pcRam8011dad4)(uVar4,pbVar5,uVar10,bVar9);
+          return uVar7;
+        }
+        goto LAB_8011d9cc;
       }
-    }
-    else {
-      if (1 < (byte)(bVar10 - 1)) goto LAB_8011da7c;
-      if (pbVar6 != (byte *)0x0) {
-        (*DAT_8011dad4)(uVar5,pbVar6,uVar4,bVar10);
-        goto LAB_8011d9e8;
+      if ((uStack_30 & 0x3ff) != 0) {
+        (*pcRam8011dac4)(uVar4,0);
       }
+      uVar1 = 1;
+      uVar8 = 0x641;
+      uVar6 = 0x85c8;
+LAB_8011d98e:
+      (*pcRam8011dab4)(6,0xfa,uVar6,uVar8,uVar1,uRam8011dab0,bVar9);
+      return 1;
     }
   }
   else {
-    local_20 = pcVar3;
-    local_1c = pbVar6;
-    local_18 = uVar8;
-    iVar2 = (*DAT_8011dac8)(&local_30);
-    if ((iVar2 != 0) || (bVar10 == 0)) goto LAB_8011d9e8;
-    pcVar3 = local_20;
-    pbVar6 = local_1c;
-    uVar8 = local_18;
+    pcStack_20 = pcVar3;
+    pbStack_1c = pbVar5;
+    uStack_18 = uVar7;
+    iVar2 = (*pcRam8011dac8)(&uStack_30);
+    if (iVar2 != 0) {
+      return 1;
+    }
+    if (uVar10 == 0) {
+      return 1;
+    }
+    pcVar3 = pcStack_20;
+    pbVar5 = pbStack_1c;
+    uVar7 = uStack_18;
 LAB_8011d99e:
-    if (((uVar8 != 9) || ((*DAT_8011dab8 & 0x20) == 0)) ||
-       ((*(uint *)(DAT_8011dabc + 0x178) & DAT_8011dac0) != 0)) goto LAB_8011da0c;
-    local_2c = '\x01';
-LAB_8011d9c0:
-    pbVar6 = (byte *)0x0;
-    uVar5 = local_30 & 0x3ff;
+    if (((uVar7 != 9) || ((*pbRam8011dab8 & 0x20) == 0)) ||
+       ((*(uint *)(iRam8011dabc + 0x178) & uRam8011dac0) != 0)) goto LAB_8011da0c;
+    cStack_2c = '\x01';
   }
-  (*DAT_8011dac4)(uVar5,pbVar6);
-LAB_8011d9e8:
-                    /* WARNING: Could not recover jumptable at 0x8011d9f0. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
-  return;
+  pbVar5 = (byte *)0x0;
+  uVar4 = uStack_30 & 0x3ff;
+LAB_8011d9cc:
+  (*pcRam8011dac4)(uVar4,pbVar5);
+  return 1;
 }

@@ -1,44 +1,44 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读写 0x80206dad 的字节，比较 v0 与 1，调用映射外地址 0x80017660。
 // 名称：FUN_8004370c
 // 地址：0x8004370c
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x800437d4) overlaps instruction at (ram,0x800437d2)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004370c(undefined1 param_1)
 
 {
   int iVar1;
   uint uVar2;
-  undefined1 local_60 [32];
-  undefined4 local_40;
-  undefined1 *local_3c;
-  undefined2 local_30;
-  undefined1 local_2e;
-  undefined1 local_2d;
-  undefined1 local_2c;
+  undefined1 auStack_60 [32];
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  ushort uStack_30;
+  undefined1 uStack_2e;
+  undefined1 uStack_2d;
+  undefined1 uStack_2c;
 
-  uVar2 = (uint)DAT_80200488 ^ 1;
-  (*DAT_80200488)(DAT_802051ec);
-  if (uVar2 == 0) {
-    DAT_80206dad = DAT_80206dad & 0xf7;
-    (*DAT_80200214)(&local_40,0x6f,0x2c);
-    local_30 = func_0x80017660();
-    local_2c = param_1;
-    local_2e = 1;
-    local_2d = 8;
-    local_40 = 0x80043985;
-    local_3c = &LAB_80041748_1;
+  iVar1 = (*pcRam80200488)(uRam802051ec);
+  if (iVar1 == 1) {
+    bRam80206dad = bRam80206dad & 0xf7;
+    (*pcRam80200214)(0xff,0x6f,0x2c);
+    func_0x80017660(&uStack_40,0,0x2c);
+    uStack_2c = param_1;
+    uStack_30 = (ushort)bRam802051be;
+    uStack_2e = 1;
+    uStack_2d = 8;
+    uStack_40 = 0x80043985;
+    uStack_3c = 0x80041749;
     for (uVar2 = 0; uVar2 < 0x1c; uVar2 = uVar2 + 1) {
-      local_60[uVar2] = *(undefined1 *)((int)&local_30 + uVar2);
+      auStack_60[uVar2] = *(undefined1 *)((int)&uStack_30 + uVar2);
+    }
+    iVar1 = FUN_8004940c(0x80043985,0x80041749,uStack_38,uStack_34);
+    if (iVar1 != 0) {
+      bRam80206dad = bRam80206dad | 2;
+      FUN_8004156c(1,0xe);
+      (*pcRam80200468)(0xe);
     }
   }
-  FUN_8004940c();
-  DAT_80206dad = DAT_80206dad | 2;
-  iVar1 = FUN_8004156c(1,0xe);
-  (**(code **)(iVar1 + 0x468))(0xe);
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

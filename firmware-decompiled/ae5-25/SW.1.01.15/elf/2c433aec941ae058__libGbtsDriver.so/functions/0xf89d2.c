@@ -1,64 +1,72 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x33352，根据 0x57f30 的 +0x20 参数换算长度，更新缓存状态，并以编号 0x214 提交 16 字节统计。
 // 名称：FUN_000f89d2
 // 地址：0xf89d2
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Removing unreachable block (ram,0x000f8acc) */
+// QCA6125 补丁 0x33352 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_000f89d2(void)
 
 {
-  undefined1 uVar1;
-  uint uVar2;
-  int iVar3;
+  int iVar1;
+  uint *puVar2;
+  undefined1 uVar3;
   uint uVar4;
-  uint uVar5;
-  undefined *puVar6;
-  undefined4 local_1c;
+  int iVar5;
+  uint uVar6;
+  int iVar7;
+  int iVar8;
+  undefined4 uStack_1c;
 
-  local_1c = 0;
-  puVar6 = &DAT_00057f50;
-  uVar2 = 0;
-  uVar1 = thunk_EXT_FUN_100b854e(0,_DAT_00057f50);
-  puVar6[8] = uVar1;
-  uVar4 = 0;
+  uStack_1c = 0;
+  if (*(char *)(_DAT_0003339c + 10) == '\0') {
+    uVar4 = 0x548;
+  }
+  else {
+    uVar4 = 0;
+  }
+  iVar8 = _DAT_0003339c;
+  uVar3 = func_0x00055404(uVar4,*(undefined2 *)(_DAT_000333c0 + 0x20));
+  iVar1 = _DAT_000333a4;
+  *(undefined1 *)(iVar8 + 8) = uVar3;
+  uVar6 = 0;
   do {
-    iVar3 = (&DAT_00057f64)[uVar4 * 5];
-    if (iVar3 == 0) {
-LAB_000f8a16:
-      iVar3 = (*(code *)0x12d01)(uVar2);
-      (&DAT_00057f64)[uVar4 * 5] = iVar3;
-      if (iVar3 == 0) {
-        local_1c = 7;
+    iVar7 = uVar6 * 0x14 + iVar1;
+    iVar5 = *(int *)(iVar7 + 8);
+    if (iVar5 == 0) {
+LAB_00033396:
+      iVar5 = (*(code *)*_DAT_000333e0)(uVar4);
+      *(int *)(iVar7 + 8) = iVar5;
+      if (iVar5 == 0) {
+        uStack_1c = 7;
         break;
       }
     }
-    else if (DAT_00057f88 < uVar2) {
-      (*(code *)0x1c)();
-      goto LAB_000f8a16;
+    else if (*(ushort *)(iVar1 + 0x2c) < uVar4) {
+      (*(code *)*_DAT_000333dc)();
+      goto LAB_00033396;
     }
-    (&DAT_00057f68)[uVar4 * 5] = iVar3;
-    (&DAT_00057f6e)[uVar4 * 0x14] = 0;
-    (&DAT_00057f5c)[uVar4 * 0x14] = 0;
-    uVar5 = uVar4 + 1 & 0xff;
-    (&DAT_00057f6c)[uVar4 * 10] = 0;
-    uVar4 = uVar5;
-  } while (uVar5 < 2);
-  uRam00019ca8 = uVar2;
-  DAT_00057f88 = (ushort)uRam00019ca8;
-  DAT_00057f84 = 0;
-  DAT_00057f85 = 0;
-  DAT_00057f86 = 0;
-  DAT_00057f8a = 0;
-  DAT_00057f8b = 0;
-                    /* WARNING: Read-only address (ram,0x00019ca8) is written */
-  uRam00019cac = (uint)_DAT_00057f50;
-                    /* WARNING: Read-only address (ram,0x00019cac) is written */
-  uRam00019cb0 = FUN_000f7ace();
-                    /* WARNING: Read-only address (ram,0x00019cb0) is written */
-  _FUN_00019cb4 = (uint)(byte)puVar6[8];
-  (*(code *)0x639)(0x214,1,0,0x19ca8,0x10,0x2bf,0);
-  return local_1c;
+    *(int *)(iVar7 + 0xc) = iVar5;
+    *(undefined1 *)(iVar7 + 0x12) = 0;
+    *(undefined1 *)(iVar1 + uVar6 * 0x14) = 0;
+    uVar6 = uVar6 + 1 & 0xff;
+    *(undefined2 *)(iVar7 + 0x10) = 0;
+  } while (uVar6 < 2);
+  *(short *)(iVar1 + 0x2c) = (short)uVar4;
+  iVar1 = _DAT_00033458;
+  *(undefined1 *)(_DAT_00033458 + 8) = 0;
+  *(undefined1 *)(iVar1 + 9) = 0;
+  *(undefined1 *)(iVar1 + 10) = 0;
+  *(undefined1 *)(iVar1 + 0xe) = 0;
+  *(undefined1 *)(iVar1 + 0xf) = 0;
+  puVar2 = _DAT_0003345c;
+  *_DAT_0003345c = uVar4;
+  puVar2[1] = (uint)*(ushort *)(_DAT_00033460 + 0x20);
+  uVar4 = FUN_000f7ace();
+  puVar2[2] = uVar4;
+  puVar2[3] = (uint)*(byte *)(iVar8 + 8);
+  (*(code *)*_DAT_00033468)(0x214,1,0,puVar2,0x10,_DAT_00033464,0);
+  return uStack_1c;
 }

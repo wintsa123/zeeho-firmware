@@ -1,45 +1,19 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：bcm4335C0 补丁 0xd312c，以第二参数 +3 的半字和 1 调用 0x43100，命中时把结果首字与输入 +5、+6 的两个字节传给 0xd1100。
 // 名称：FUN_000aaaf2
 // 地址：0xaaaf2
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Control flow encountered bad instruction data */
-
-undefined4
-FUN_000aaaf2(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
-            ,undefined4 param_6,uint param_7,undefined4 param_8,uint param_9,undefined4 param_10,
-            undefined4 param_11,undefined4 param_12,undefined4 param_13,undefined4 param_14)
+// 按 0xfc4c 的目标地址拼接 bcm4335C0 补丁 0xd312c。正文中的绝对地址按内层镜像解释。
+void FUN_000aaaf2(undefined4 param_1,int param_2)
 
 {
-  int *piVar1;
-  int unaff_r4;
-  undefined4 in_cr0;
+  undefined4 *puVar1;
 
-  piVar1 = (int *)FUN_0001aac6(*(undefined2 *)(param_2 + 3),1);
-  if (piVar1 == (int *)0x0) {
-    return 0;
+  puVar1 = (undefined4 *)func_0x00043100(*(undefined2 *)(param_2 + 3),1);
+  if (puVar1 == (undefined4 *)0x0) {
+    return;
   }
-  if (((*(int *)(*piVar1 + 0xc4) == 0) || (*(char *)(unaff_r4 + 0xf) == '\x01')) ||
-     (*(short *)(unaff_r4 + 0xc) != 0)) {
-    return 0;
-  }
-  func_0xfffdcefe(*(undefined1 *)(unaff_r4 + 0xe),*(undefined1 *)(unaff_r4 + 100),
-                  *(undefined1 *)(param_2 + 6));
-  param_9 = *(int *)(unaff_r4 + 0x18) * 2;
-  if (*(char *)(unaff_r4 + 0xf) == '\0') {
-    param_9 = param_9 + (uint)*(byte *)(unaff_r4 + 0x30) * 2 & 0xfffffff;
-  }
-  param_10 = 0;
-  param_7 = param_9 + (uint)*(byte *)(unaff_r4 + 0x2a) * 2 & 0xfffffff;
-  param_8 = 0;
-  func_0xfffdd0d6(*(undefined1 *)(unaff_r4 + 0xe),&param_5);
-  func_0xfffdcf1e(*(undefined1 *)(unaff_r4 + 0xe),&param_9,*(undefined1 *)(unaff_r4 + 0xe),&param_5)
-  ;
-  func_0xfffdcf1e(*(undefined1 *)(unaff_r4 + 0xe),&param_7,*(undefined1 *)(unaff_r4 + 0xe),&param_5)
-  ;
-  uRam00000003 = (char)(param_7 & 0xfffffff);
-  coprocessor_storelong(6,in_cr0,(param_7 & 0xfffffff) - 0x2c8);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  func_0x000d1100(*puVar1,*(undefined1 *)(param_2 + 5),*(undefined1 *)(param_2 + 6));
+  return;
 }

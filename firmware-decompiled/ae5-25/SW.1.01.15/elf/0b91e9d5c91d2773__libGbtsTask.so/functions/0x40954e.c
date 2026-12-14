@@ -1,35 +1,47 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x329b0，发送 0x218 统计报告，按当前模式处理缓存和计数，再初始化统计区并把 +0x18 状态置 1。
 // 名称：FUN_0040954e
 // 地址：0x40954e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x329b0 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0040954e(void)
 
 {
-  (*_DAT_03270001)(0x218,1,0,0x42640005,0x16,&DAT_18500000,0);
-  if (((DAT_426c001d == '\0') && (_DAT_17fc0009 == 0)) &&
-     (_DAT_17fc0009 = (*_DAT_05020001)(3), _DAT_17fc0009 == 0)) {
-    (*_DAT_0ca00000)(0,&DAT_05020001,1,0x85);
-    thunk_EXT_FUN_b4031000();
-    if (_DAT_17fc0009 == 0) {
-      return 7;
+  int iVar1;
+  undefined4 *puVar2;
+  int iVar3;
+
+  (*(code *)*_DAT_00032c08)(0x218,1,0,_DAT_00032bc8,0x16,_DAT_00032c04,0);
+  iVar1 = _DAT_00032be8;
+  if ((*(char *)(_DAT_00032bf8 + 0x18) == '\0') && (*(int *)(_DAT_00032be8 + 4) == 0)) {
+    iVar3 = (*(code *)*_DAT_00032bec)(3);
+    *(int *)(iVar1 + 4) = iVar3;
+    if (iVar3 == 0) {
+      (*(code *)*_DAT_00032bf4)(0,_DAT_00032bf0,1,0x85);
+      func_0x000553f8();
+      if (*(int *)(iVar1 + 4) == 0) {
+        return 7;
+      }
     }
   }
-  (*_DAT_42740001)();
-  (*_DAT_42740001)();
-  (*_DAT_0fec0001)(7);
-  _DAT_7fb00010 = 0;
-  _DAT_7fb00020 = 0;
-  _DAT_7fb00030 = 0;
-  (*_DAT_17980005)(&DAT_17980005);
-  (*_DAT_17980005)(&DAT_7fbc0001);
-  (*_DAT_12780001)(0x1f,7);
-  _DAT_7f8c0009 = 0;
-  thunk_EXT_FUN_b403100a(0x7f8bffed,0x16);
-  thunk_EXT_FUN_b403100a(&DAT_7f8c0005,0x16);
-  DAT_426c001d = 1;
+  (*(code *)*_DAT_00032ba8)();
+  (*(code *)*_DAT_00032bac)();
+  (*(code *)*_DAT_00032bb0)(7);
+  puVar2 = _DAT_00032bbc;
+  iVar1 = _DAT_00032bb4;
+  *(undefined4 *)(_DAT_00032bb4 + 0x10) = 0;
+  *(undefined2 *)(iVar1 + 0x20) = 0;
+  *(undefined2 *)(iVar1 + 0x30) = 0;
+  (*(code *)*puVar2)(_DAT_00032bb8);
+  (*(code *)*puVar2)(_DAT_00032b98);
+  (*(code *)*_DAT_00032bc0)(0x1f,7);
+  iVar1 = _DAT_00032bc4;
+  *(undefined2 *)(_DAT_00032bc4 + 4) = 0;
+  func_0x000554e8(iVar1 + -0x18,0x16);
+  func_0x000554e8(_DAT_00032bc8,0x16);
+  *(undefined1 *)(_DAT_00032bf8 + 0x18) = 1;
   return 0;
 }

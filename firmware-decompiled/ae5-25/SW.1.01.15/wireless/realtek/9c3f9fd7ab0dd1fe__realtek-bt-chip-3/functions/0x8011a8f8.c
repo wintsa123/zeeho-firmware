@@ -1,13 +1,12 @@
-// 功能：功能未能确认；间接跳转在伪代码中表示为通过 DAT_8011a908 的调用。
+// 功能：通过字面量 0x8011a908 指定的 0x80119aed 调用回调。
 // 名称：FUN_8011a8f8
 // 地址：0x8011a8f8
 // 组件：realtek-bt-chip-3
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，MIPS16 带延迟槽
 
 void FUN_8011a8f8(void)
 
 {
-  (*DAT_8011a908)();
-                    /* WARNING: Treating indirect jump as return */
+  (*pcRam8011a908)();
   return;
 }

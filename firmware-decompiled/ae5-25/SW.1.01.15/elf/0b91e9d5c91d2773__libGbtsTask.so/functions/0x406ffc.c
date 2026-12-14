@@ -1,41 +1,46 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x3045e，在使能位有效时更新 0x574e0 的累计值，依据第二参数和阈值 6 决定是否重置 0xf0 字节缓冲。
 // 名称：FUN_00406ffc
 // 地址：0x406ffc
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x3045e 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00406ffc(undefined4 param_1,int param_2)
 
 {
-  ushort uVar1;
-  byte bVar2;
+  ushort *puVar1;
+  ushort uVar2;
+  byte bVar3;
 
-  if ((int)((uint)DAT_ff6f0001 << 0x1c) < 0) {
-    thunk_EXT_FUN_b4031008(param_1);
-    _DAT_cb380005 = _DAT_cb380005 * 2;
+  if ((int)((uint)*_DAT_00030518 << 0x1c) < 0) {
+    func_0x00055a7c(param_1);
+    puVar1 = _DAT_00030514;
+    uVar2 = *_DAT_00030514 * 2;
+    *_DAT_00030514 = uVar2;
     if (param_2 == 0) {
-      _DAT_cb38000d = _DAT_cb38000d + 1;
-      bVar2 = 0;
-      uVar1 = _DAT_cb380005;
-      if (_DAT_cb380005 != 0) {
+      *(int *)(puVar1 + 4) = *(int *)(puVar1 + 4) + 1;
+      bVar3 = 0;
+      if (uVar2 != 0) {
         do {
-          bVar2 = bVar2 + 1;
-          uVar1 = uVar1 & uVar1 - 1;
-        } while (uVar1 != 0);
-        if (3 < bVar2) {
-          thunk_EXT_FUN_b403100a(param_1,0xf0);
+          bVar3 = bVar3 + 1;
+          uVar2 = uVar2 & uVar2 - 1;
+        } while (uVar2 != 0);
+        if (3 < bVar3) {
+          func_0x000554e8(param_1,0xf0);
         }
       }
-      _DAT_cb380009 = 0;
+      puVar1[2] = 0;
+      puVar1[3] = 0;
       return;
     }
-    _DAT_cb380005 = _DAT_cb380005 | 1;
-    if (_DAT_cb38000d < 6) {
-      thunk_EXT_FUN_b403100a(param_1,0xf0);
+    *puVar1 = uVar2 | 1;
+    if (*(int *)(puVar1 + 4) < 6) {
+      func_0x000554e8(param_1,0xf0);
     }
-    _DAT_cb38000d = 0;
+    puVar1[4] = 0;
+    puVar1[5] = 0;
   }
   return;
 }

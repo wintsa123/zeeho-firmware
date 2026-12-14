@@ -1,14 +1,13 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x1aa6c，读取 H4 实例 +0x54 的半字并传给 g_profile_func 表 +0x70 的回调。
 // 名称：FUN_0033bf8a
 // 地址：0x33bf8a
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x2aa6c。
 void FUN_0033bf8a(void)
 
 {
-  (**(code **)(*_DAT_0ba3bfa2 + 0x70))(*(undefined2 *)(_DAT_bb5fbfa2 + 0x54));
+  (**(code **)(g_profile_func + 0x70))(CsrH4Inst._84_2_);
   return;
 }

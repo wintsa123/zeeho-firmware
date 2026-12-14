@@ -1,50 +1,36 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x8020197c 的字，比较 v0 与 14，经 0x802004b0 回调。
 // 名称：FUN_80054288
 // 地址：0x80054288
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80054288(undefined4 param_1,char param_2)
 
 {
   undefined4 uVar1;
-  code *pcVar2;
-  int extraout_v1;
-  int extraout_v1_00;
-  int extraout_v1_01;
-  int extraout_v1_02;
-  int extraout_v1_03;
-  int extraout_v1_04;
-  int extraout_v1_05;
-  int extraout_v1_06;
-  undefined4 uVar3;
-  code *UNRECOVERED_JUMPTABLE;
+  undefined4 uVar2;
 
-  uVar1 = DAT_8020197c;
+  uVar1 = uRam8020197c;
   if (param_2 == '\x0e') {
-    (*DAT_802004b0)(0x1a00,DAT_8020197c,DAT_80201980);
-    pcVar2 = (code *)(*DAT_802004b0)(0x1a04,uVar1,*(undefined4 *)(extraout_v1 + 0x1984));
-    pcVar2 = (code *)(*pcVar2)(0x1a08,uVar1,0);
-    pcVar2 = (code *)(*pcVar2)(0x1a0c,uVar1,0);
-    pcVar2 = (code *)(*pcVar2)(0x1a10,uVar1,0);
-    pcVar2 = (code *)(*pcVar2)(0x1a14,uVar1,0);
-    pcVar2 = (code *)(*pcVar2)(0x1a18,uVar1,0);
-    uVar3 = 0;
+    (*pcRam802004b0)(0x1a00,uRam8020197c,uRam80201980);
+    (*pcRam802004b0)(0x1a04,uVar1,uRam80201984);
+    (*pcRam802004b0)(0x1a08,uVar1,0);
+    (*pcRam802004b0)(0x1a0c,uVar1,0);
+    (*pcRam802004b0)(0x1a10,uVar1,0);
+    (*pcRam802004b0)(0x1a14,uVar1,0);
+    (*pcRam802004b0)(0x1a18,uVar1,0);
+    uVar2 = 0;
   }
   else {
-    (*DAT_802004b0)(0x1a00,DAT_8020197c,DAT_80201988);
-    (*DAT_802004b0)(0x1a04,uVar1,*(undefined4 *)(extraout_v1_00 + 0x198c));
-    (*DAT_802004b0)(0x1a08,0xffffffff,*(undefined4 *)(extraout_v1_01 + 0x1990));
-    (*DAT_802004b0)(0x1a0c,uVar1,*(undefined4 *)(extraout_v1_02 + 0x1994));
-    (*DAT_802004b0)(0x1a10,uVar1,*(undefined4 *)(extraout_v1_03 + 0x1998));
-    (*DAT_802004b0)(0x1a14,uVar1,*(undefined4 *)(extraout_v1_04 + 0x199c));
-    (*DAT_802004b0)(0x1a18,uVar1,*(undefined4 *)(extraout_v1_05 + 0x19a0));
-    uVar3 = *(undefined4 *)(extraout_v1_06 + 0x19a4);
-    pcVar2 = DAT_802004b0;
+    (*pcRam802004b0)(0x1a00,uRam8020197c,uRam80201988);
+    (*pcRam802004b0)(0x1a04,uVar1,uRam8020198c);
+    (*pcRam802004b0)(0x1a08,0xffffffff,uRam80201990);
+    (*pcRam802004b0)(0x1a0c,uVar1,uRam80201994);
+    (*pcRam802004b0)(0x1a10,uVar1,uRam80201998);
+    (*pcRam802004b0)(0x1a14,uVar1,uRam8020199c);
+    (*pcRam802004b0)(0x1a18,uVar1,uRam802019a0);
+    uVar2 = uRam802019a4;
   }
-  (*pcVar2)(0x1a1c,uVar1,uVar3);
-                    /* WARNING: Could not recover jumptable at 0x800543d6. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  (*pcRam802004b0)(0x1a1c,uVar1,uVar2);
   return;
 }

@@ -1,58 +1,64 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x428f4，分别处理两组六字节输入并保存到 0x58402、0x58408，写入第三参数后在临界区更新状态。
 // 名称：FUN_00419492
 // 地址：0x419492
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x428f4 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00419492(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
   bool bVar1;
-  uint uVar2;
-  int iVar3;
-  int iVar4;
-  uint *puVar5;
+  int iVar2;
+  byte *pbVar3;
+  uint uVar4;
+  int iVar5;
+  int iVar6;
+  uint *puVar7;
 
-  thunk_EXT_FUN_b403100a(0x84080005,param_1,param_3,param_4,param_4);
-  thunk_EXT_FUN_b403100a(0x84080005,param_2);
-  DAT_84080011 = (undefined1)param_3;
-  uVar2 = 0;
+  iVar2 = _DAT_00042cd8;
+  func_0x000556ec(_DAT_00042cd8,param_1,param_3,param_4,param_4);
+  func_0x000556ec(_DAT_00042cdc,param_2);
+  *(char *)(iVar2 + 0xc) = (char)param_3;
+  uVar4 = 0;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
-    uVar2 = isIRQinterruptsEnabled();
+    uVar4 = isIRQinterruptsEnabled();
   }
-  _DAT_01b40005 = _DAT_01b40005 << 1 | uVar2;
+  *_DAT_00042ce0 = *_DAT_00042ce0 << 1 | uVar4;
+  iVar2 = _DAT_00042ce8;
+  pbVar3 = _DAT_00042ce4;
   disableIRQinterrupts();
-  uVar2 = 0;
-  if (DAT_0bf40000 != 0) {
+  uVar4 = 0;
+  if (*_DAT_00042ce4 != 0) {
     do {
-      iVar3 = *(int *)(&DAT_0bf40000 + uVar2 * 4);
-      if (iVar3 != 0) {
-        puVar5 = (uint *)(iVar3 + 0x300);
-        *puVar5 = *puVar5 & 0xf3ffffff;
-        if (((*(byte *)(iVar3 + 0x1f2) < 0x17) &&
-            (iVar4 = (uint)*(byte *)(iVar3 + 0x1f2) * 8, *(int *)(iVar4 + 0xc480000) != 0)) &&
-           (*(char *)(iVar4 + 0xc480004) == '\x01')) {
-          iVar3 = iVar3 + 0x180;
-          iVar4 = thunk_EXT_FUN_b403100a(0x84080005,iVar3,6);
-          if (iVar4 == 0) {
-            *puVar5 = *puVar5 | 0x4000000;
+      iVar5 = *(int *)(iVar2 + uVar4 * 4);
+      if (iVar5 != 0) {
+        puVar7 = (uint *)(iVar5 + 0x300);
+        *puVar7 = *puVar7 & 0xf3ffffff;
+        if (((*(byte *)(iVar5 + 0x1f2) < 0x17) &&
+            (iVar6 = (uint)*(byte *)(iVar5 + 0x1f2) * 8, *(int *)(_DAT_00042cec + iVar6) != 0)) &&
+           (*(char *)(iVar6 + _DAT_00042cec + 4) == '\x01')) {
+          iVar5 = iVar5 + 0x180;
+          iVar6 = func_0x000555d8(_DAT_00042cd8,iVar5,6);
+          if (iVar6 == 0) {
+            *puVar7 = *puVar7 | 0x4000000;
           }
-          iVar3 = thunk_EXT_FUN_b403100a(&DAT_01b40005,iVar3,6);
-          if (iVar3 == 0) {
-            *puVar5 = *puVar5 | 0x8000000;
+          iVar5 = func_0x000555d8(_DAT_00042cdc,iVar5,6);
+          if (iVar5 == 0) {
+            *puVar7 = *puVar7 | 0x8000000;
           }
         }
       }
-      uVar2 = uVar2 + 1;
-    } while (uVar2 < DAT_0bf40000);
+      uVar4 = uVar4 + 1;
+    } while (uVar4 < *pbVar3);
   }
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
-    enableIRQinterrupts((_DAT_01b40005 & 1) == 1);
+    enableIRQinterrupts((*_DAT_00042ce0 & 1) == 1);
   }
-  _DAT_01b40005 = _DAT_01b40005 >> 1;
+  *_DAT_00042ce0 = *_DAT_00042ce0 >> 1;
   return;
 }

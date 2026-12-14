@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x346fe，单项时直接复制基准值，多项时先调用 0x34688 合并参数，再累计各项换算后的结果。
 // 名称：FUN_0040b29c
 // 地址：0x40b29c
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x346fe 独立重导。正文中的绝对地址按内层镜像解释。
 void FUN_0040b29c(int param_1)
 
 {
@@ -26,9 +27,8 @@ void FUN_0040b29c(int param_1)
   if (*(int *)(param_1 + 4) != 0) {
     do {
       iVar4 = uVar3 * 0x18 + param_1;
-      uVar1 = thunk_EXT_FUN_b403100a
-                        (*(int *)(iVar4 + 0x20) * *(int *)(param_1 + 8) * 8,
-                         *(undefined4 *)(iVar4 + 0x1c));
+      uVar1 = func_0x00055404(*(int *)(iVar4 + 0x20) * *(int *)(param_1 + 8) * 8,
+                              *(undefined4 *)(iVar4 + 0x1c));
       *(uint *)(iVar4 + 0x28) = uVar1 >> 3;
       uVar3 = uVar3 + 1;
       *(uint *)(param_1 + 0x10) = *(int *)(param_1 + 0x10) + (uVar1 >> 3);

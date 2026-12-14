@@ -1,23 +1,15 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x802046c0 的字，按 v0 是否为零选择路径，调用 0x80047164。
 // 名称：FUN_800479f8
 // 地址：0x800479f8
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80047a22) overlaps instruction at (ram,0x80047a1e)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-void FUN_800479f8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+void FUN_800479f8(undefined4 param_1)
 
 {
-  undefined4 unaff_retaddr;
-
-  if ((*(char *)(_DAT_802046c0 + 1) == '\0') || (*_DAT_802046d0 != '\0')) {
-    param_4 = unaff_retaddr;
+  if ((*(char *)(iRam802046c0 + 1) != '\0') && (*pcRam802046d0 == '\0')) {
+    FUN_80047164();
+    FUN_800479e8(param_1);
   }
-  FUN_80047164(param_1,param_2,param_3,param_4);
-  FUN_800479e8();
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

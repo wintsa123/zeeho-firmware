@@ -1,35 +1,38 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x2117a，按配置数量遍历 0x28 字节记录，跳过空项，依据首半字是否为 0x2000 调用两组回调调整状态。
 // 名称：FUN_003f7d18
 // 地址：0x3f7d18
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x2117a 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003f7d18(short *param_1)
 
 {
   short sVar1;
-  uint uVar2;
+  int iVar2;
+  uint uVar3;
 
+  iVar2 = _DAT_000214ec;
   sVar1 = *param_1;
-  uVar2 = 0;
-  if (DAT_0260001f != 0) {
+  uVar3 = 0;
+  if (*(char *)(_DAT_000214ec + 0x1e) != '\0') {
     do {
-      if (*(int *)(&DAT_02600001 + uVar2 * 0x28) != 0) {
+      if (*(int *)(_DAT_000214f0 + uVar3 * 0x28) != 0) {
         if (sVar1 == 0x2000) {
-          (*_DAT_127c0001)((char)*(undefined2 *)(&DAT_12780005 + uVar2 * 2),2);
-          (*_DAT_127c0001)((char)*(undefined2 *)(&DAT_12780005 + uVar2 * 2),8);
-          DAT_72e40002 = 1;
+          (*(code *)*_DAT_000214f8)((char)*(undefined2 *)(_DAT_000214f4 + uVar3 * 2),2);
+          (*(code *)*_DAT_000214fc)((char)*(undefined2 *)(_DAT_000214f4 + uVar3 * 2),8);
+          *(undefined1 *)(_DAT_000214d8 + 1) = 1;
         }
         else if (sVar1 == 0x1000) {
-          (*_DAT_12780005)((char)*(undefined2 *)(uVar2 * 2 + 0x7a180000),8);
-          (*_DAT_7c640001)((char)*(undefined2 *)(uVar2 * 2 + 0x7a180000),2);
-          DAT_730c0006 = 2;
+          (*(code *)*_DAT_000214f8)((char)*(undefined2 *)(_DAT_000214f4 + uVar3 * 2),8);
+          (*(code *)*_DAT_000214fc)((char)*(undefined2 *)(_DAT_000214f4 + uVar3 * 2),2);
+          *(undefined1 *)(_DAT_000214d8 + 1) = 2;
         }
       }
-      uVar2 = uVar2 + 1 & 0xff;
-    } while (uVar2 < DAT_0260001f);
+      uVar3 = uVar3 + 1 & 0xff;
+    } while (uVar3 < *(byte *)(iVar2 + 0x1e));
   }
   return;
 }

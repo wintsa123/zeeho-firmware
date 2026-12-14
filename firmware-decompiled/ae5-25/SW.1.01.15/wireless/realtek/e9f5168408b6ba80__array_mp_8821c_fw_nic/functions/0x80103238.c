@@ -1,15 +1,18 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：用参数对 1、0xf0 开始处理，调用两个本地例程后改用 1、0 收尾。
 // 名称：FUN_80103238
 // 地址：0x80103238
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Control flow encountered bad instruction data */
-
+// 执行地址 0x80033238。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80103238(void)
 
 {
-  FUN_80032394(0,0xf0);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  FUN_80102394(1,0xf0);
+  FUN_8010d868(0);
+  FUN_8010a0ec();
+  FUN_8010a1c8();
+  FUN_8010d868(1);
+  FUN_80102394(1,0);
+  return;
 }

@@ -5,11 +5,12 @@
   "language": "ARM:LE:32:v8",
   "image_base": "00008000",
   "function_counts": {
-    "written": 616,
+    "written": 615,
     "entries": 616,
-    "functions": 616,
-    "unconfirmed": 573,
-    "truncated": 1
+    "functions": 615,
+    "unconfirmed": 572,
+    "truncated": 1,
+    "misidentified": 1
   },
   "external_index": "external-symbols.json",
   "external_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
@@ -6141,16 +6142,22 @@
       "name": "FUN_00033dde",
       "block": ".rodata",
       "mode": "Thumb",
-      "candidate": true,
-      "relative_path": "functions/0x33dde.c",
-      "sha256": "0a92f179d4334a9bc095e319e0dd8ebd6fa485397b705e3354f0eb4d8833475a",
-      "unconfirmed": true,
       "control_flow_warning": true,
-      "status": "written",
-      "reason": "只读数据节候选，归属与模式待确认",
-      "flow_review": "跳转目标未完全恢复（0x000344ec）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".rodata Thumb，入口 strb r0, [r0, #0x18]。查找内嵌载荷装载基址与引用"
+      "status": "misidentified",
+      "reason": "rtwpriv .rodata 0x33dbc 起为 jemalloc 统计首行，0x33dde 是换行后的 NUL，后接 version 和 Version: %s 字符串。原 Thumb 解码从终止字节跨入相邻字符串",
+      "flow_status": "misidentified",
+      "flow_evidence": "rtwpriv .rodata 0x33dbc 起为 jemalloc 统计首行，0x33dde 是换行后的 NUL，后接 version 和 Version: %s 字符串。原 Thumb 解码从终止字节跨入相邻字符串",
+      "analysis_evidence": "rtwpriv .rodata 0x33dbc 起为 jemalloc 统计首行，0x33dde 是换行后的 NUL，后接 version 和 Version: %s 字符串。原 Thumb 解码从终止字节跨入相邻字符串",
+      "original_warnings": [
+        "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */",
+        "/* WARNING: Could not recover jumptable at 0x000344ec. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ],
+      "prior_sha256": "0a92f179d4334a9bc095e319e0dd8ebd6fa485397b705e3354f0eb4d8833475a",
+      "prior_commit": "1464ef0c82dcd3016b094077998e1463d4362000",
+      "prior_reason": "只读数据节候选，归属与模式待确认",
+      "original_flow_review": "跳转目标未完全恢复（0x000344ec）",
+      "original_flow_evidence": ".rodata Thumb，入口 strb r0, [r0, #0x18]。查找内嵌载荷装载基址与引用"
     }
   ]
 }

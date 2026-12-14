@@ -2,9 +2,9 @@
 
 # realtek-bt-chip-3 · MIPS:LE:32:16e · 9c3f9fd7ab0d
 
-[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [地址换算和分支约定](../realtek-review.md)
 
-正文 261 · 未确认 257 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 237 · 已解释 0 · 剩余疑点 237
+正文 289 · 未确认 233 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 237 · 已解释 237 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/etc/bluetooth/rtl8733bs_8723fs_fw`
 
@@ -16,9 +16,9 @@
 
 Realtek 无线固件。以下功能依据静态注释推断。
 
-- [0x80113730](functions/0x80113730.c) 功能未能确认；可见将 0 写入 \*DAT\_80113b70 的操作。
-- [0x80118020](functions/0x80118020.c) 通过函数指针 \*DAT\_8011805c 转发调用。
-- [0x8011ba60](functions/0x8011ba60.c) 直接返回，伪代码中未见其他操作。
+- [0x80113730](functions/0x80113730.c) 拆分初始 32 位值，将多个补丁入口及常量写入固定地址和回调表，包含 0x80113d04、0x80113d48 的奇地址指针。
+- [0x80113cf4](functions/0x80113cf4.c) 清零字面量 0x80113d00 所指单元并返回 0。
+- [0x80113d04](functions/0x80113d04.c) 遍历十条 700 字节记录，检查 +0xb2、+0x219、+0xe7 和 +0xd0，仅为满足条件的记录置 +0x219 标志。
 
 ## 调用线索
 

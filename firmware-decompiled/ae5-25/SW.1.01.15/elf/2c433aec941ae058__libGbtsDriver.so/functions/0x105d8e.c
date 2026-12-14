@@ -1,29 +1,35 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x4070e，初始化两组位图和附属记录，并将当前计时值同时保存到两个共享字段。
 // 名称：FUN_00105d8e
 // 地址：0x105d8e
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x4070e 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00105d8e(void)
 
 {
-  uint uVar1;
+  int iVar1;
+  uint *puVar2;
+  uint uVar3;
 
-  thunk_EXT_FUN_1005e5a2();
-  thunk_EXT_FUN_100baa1e(&DAT_00057880);
-  thunk_EXT_FUN_100baafe(0x106f8,0xff);
-                    /* WARNING: Read-only address (ram,0x000106fc) is written */
-  DWORD_ARRAY_0001053c[0x70]._0_1_ = 0x1f;
-  thunk_EXT_FUN_100baafe(0x106ec,0xff);
-                    /* WARNING: Read-only address (ram,0x000106f0) is written */
-  DWORD_ARRAY_0001053c[0x6d]._0_1_ = 0x1f;
-  DAT_00058288 = 0;
-  DAT_0005828c = 0;
-  _DAT_00058290 = 0xdc;
-  uVar1 = (*(code *)0x69666f72)();
-  DAT_00058288 = uVar1 & 0xffffffc;
-  DAT_0005828c = uVar1 & 0xffffffc;
+  func_0x00055f5c();
+  func_0x00055e00(_DAT_000407b8);
+  iVar1 = _DAT_00040840;
+  func_0x00055b9c(_DAT_00040840,0xff);
+  *(undefined1 *)(iVar1 + 4) = 0x1f;
+  iVar1 = _DAT_00040844;
+  func_0x00055b9c(_DAT_00040844,0xff);
+  puVar2 = _DAT_00040848;
+  *(undefined1 *)(iVar1 + 4) = 0x1f;
+  *puVar2 = 0;
+  puVar2[1] = 0;
+  puVar2[2] = 0;
+  *(undefined1 *)(puVar2 + 2) = *(undefined1 *)(_DAT_0004084c + 0x17);
+  uVar3 = (*(code *)*_DAT_00040850)();
+  uVar3 = uVar3 & _DAT_00040854;
+  *puVar2 = uVar3;
+  puVar2[1] = uVar3;
   return;
 }

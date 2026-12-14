@@ -1,31 +1,28 @@
-// 功能：功能未能确认；可见对 DAT_80207075 执行掩码为 0xfe 的按位与操作。
+// 功能：功能未能确认。读写 0x80207075 的字节，按 v1 是否为零选择路径，经 0x802006f0 回调。
 // 名称：FUN_8005631c
 // 地址：0x8005631c
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8005631c(void)
 
 {
-  int iVar1;
-  undefined4 unaff_retaddr;
-  byte local_10 [12];
+  byte abStack_10 [12];
 
-  iVar1 = (*DAT_802006f0)(3);
-  iVar1 = (**(code **)(iVar1 + 0x6e0))(2);
-  if ((*(byte *)(iVar1 + 0x51f3) & 0x40) == 0) {
-    *(undefined1 *)(iVar1 + 0x7077) = 5;
+  (*pcRam802006f0)(3);
+  (*pcRam802006e0)(2);
+  if ((bRam802051f3 & 0x40) == 0) {
+    uRam80207077 = 5;
   }
   else {
-    *(byte *)(iVar1 + 0x7075) = *(byte *)(iVar1 + 0x7075) & 0xf9 | 2;
-    *(undefined1 *)(iVar1 + 0x7076) = 0;
-    if (*(char *)(iVar1 + 0x6b86) != '\0') {
-      *(byte *)(iVar1 + 0x7074) = *(byte *)(iVar1 + 0x7074) | 4;
+    bRam80207075 = bRam80207075 & 0xf9 | 2;
+    uRam80207076 = 0;
+    if (cRam80206b86 != '\0') {
+      bRam80207074 = bRam80207074 | 4;
     }
   }
-  DAT_80207075 = DAT_80207075 & 0xfe;
-  local_10[0] = DAT_8020709f >> 1;
-  (*DAT_80200688)(0x42,1,local_10,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  bRam80207075 = bRam80207075 & 0xfe;
+  abStack_10[0] = bRam8020709f >> 1;
+  (*pcRam80200688)(0x42,1,abStack_10);
   return;
 }

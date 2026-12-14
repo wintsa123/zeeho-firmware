@@ -1,144 +1,291 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x23a1e，通过 0x14230 槽按长度 0x15 核对输入，匹配时解包字段并选择处理分支，经 0x15110 槽提交结果。
 // 名称：FUN_000e909e
 // 地址：0xe909e
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Removing unreachable block (ram,0x000e90d0) */
-/* WARNING: Removing unreachable block (ram,0x000e90ec) */
-/* WARNING: Removing unreachable block (ram,0x000e90fc) */
-/* WARNING: Removing unreachable block (ram,0x000e910e) */
-/* WARNING: Removing unreachable block (ram,0x000e90f4) */
-/* WARNING: Removing unreachable block (ram,0x000e9110) */
-/* WARNING: Removing unreachable block (ram,0x000e9132) */
-/* WARNING: Removing unreachable block (ram,0x000e913e) */
-/* WARNING: Removing unreachable block (ram,0x000e91ea) */
-/* WARNING: Removing unreachable block (ram,0x000e91ec) */
-/* WARNING: Removing unreachable block (ram,0x000e91fc) */
-/* WARNING: Removing unreachable block (ram,0x000e90fa) */
-/* WARNING: Removing unreachable block (ram,0x000e9152) */
-/* WARNING: Removing unreachable block (ram,0x000e91fe) */
-/* WARNING: Removing unreachable block (ram,0x000e920e) */
-/* WARNING: Removing unreachable block (ram,0x000e921e) */
-/* WARNING: Removing unreachable block (ram,0x000e9220) */
-/* WARNING: Removing unreachable block (ram,0x000e9228) */
-/* WARNING: Removing unreachable block (ram,0x000e922a) */
-/* WARNING: Removing unreachable block (ram,0x000e922e) */
-/* WARNING: Removing unreachable block (ram,0x000e9230) */
-/* WARNING: Removing unreachable block (ram,0x000e9238) */
-/* WARNING: Removing unreachable block (ram,0x000e9240) */
-/* WARNING: Removing unreachable block (ram,0x000e9258) */
-/* WARNING: Removing unreachable block (ram,0x000e9244) */
-/* WARNING: Removing unreachable block (ram,0x000e9254) */
-/* WARNING: Removing unreachable block (ram,0x000e9162) */
-/* WARNING: Removing unreachable block (ram,0x000e925c) */
-/* WARNING: Removing unreachable block (ram,0x000e9264) */
-/* WARNING: Removing unreachable block (ram,0x000e926c) */
-/* WARNING: Removing unreachable block (ram,0x000e9272) */
-/* WARNING: Removing unreachable block (ram,0x000e927a) */
-/* WARNING: Removing unreachable block (ram,0x000e927e) */
-/* WARNING: Removing unreachable block (ram,0x000e9284) */
-/* WARNING: Removing unreachable block (ram,0x000e9288) */
-/* WARNING: Removing unreachable block (ram,0x000e928c) */
-/* WARNING: Removing unreachable block (ram,0x000e9290) */
-/* WARNING: Removing unreachable block (ram,0x000e9294) */
-/* WARNING: Removing unreachable block (ram,0x000e9298) */
-/* WARNING: Removing unreachable block (ram,0x000e929a) */
-/* WARNING: Removing unreachable block (ram,0x000e92aa) */
-/* WARNING: Removing unreachable block (ram,0x000e92ac) */
-/* WARNING: Removing unreachable block (ram,0x000e92ec) */
-/* WARNING: Removing unreachable block (ram,0x000e92b2) */
-/* WARNING: Removing unreachable block (ram,0x000e9168) */
-/* WARNING: Removing unreachable block (ram,0x000e92b6) */
-/* WARNING: Removing unreachable block (ram,0x000e92f2) */
-/* WARNING: Removing unreachable block (ram,0x000e930a) */
-/* WARNING: Removing unreachable block (ram,0x000e92bc) */
-/* WARNING: Removing unreachable block (ram,0x000e930c) */
-/* WARNING: Removing unreachable block (ram,0x000e932a) */
-/* WARNING: Removing unreachable block (ram,0x000e9338) */
-/* WARNING: Removing unreachable block (ram,0x000e9348) */
-/* WARNING: Removing unreachable block (ram,0x000e934e) */
-/* WARNING: Removing unreachable block (ram,0x000e9352) */
-/* WARNING: Removing unreachable block (ram,0x000e9356) */
-/* WARNING: Removing unreachable block (ram,0x000e935a) */
-/* WARNING: Removing unreachable block (ram,0x000e935e) */
-/* WARNING: Removing unreachable block (ram,0x000e9362) */
-/* WARNING: Removing unreachable block (ram,0x000e936a) */
-/* WARNING: Removing unreachable block (ram,0x000e9366) */
-/* WARNING: Removing unreachable block (ram,0x000e9344) */
-/* WARNING: Removing unreachable block (ram,0x000e939e) */
-/* WARNING: Removing unreachable block (ram,0x000e93b0) */
-/* WARNING: Removing unreachable block (ram,0x000e92c0) */
-/* WARNING: Removing unreachable block (ram,0x000e93bc) */
-/* WARNING: Removing unreachable block (ram,0x000e948c) */
-/* WARNING: Removing unreachable block (ram,0x000e9494) */
-/* WARNING: Removing unreachable block (ram,0x000e94a4) */
-/* WARNING: Removing unreachable block (ram,0x000e93d0) */
-/* WARNING: Removing unreachable block (ram,0x000e93d8) */
-/* WARNING: Removing unreachable block (ram,0x000e93da) */
-/* WARNING: Removing unreachable block (ram,0x000e93e8) */
-/* WARNING: Removing unreachable block (ram,0x000e93f6) */
-/* WARNING: Removing unreachable block (ram,0x000e9412) */
-/* WARNING: Removing unreachable block (ram,0x000e941a) */
-/* WARNING: Removing unreachable block (ram,0x000e9428) */
-/* WARNING: Removing unreachable block (ram,0x000e9432) */
-/* WARNING: Removing unreachable block (ram,0x000e943a) */
-/* WARNING: Removing unreachable block (ram,0x000e9442) */
-/* WARNING: Removing unreachable block (ram,0x000e9446) */
-/* WARNING: Removing unreachable block (ram,0x000e944c) */
-/* WARNING: Removing unreachable block (ram,0x000e9452) */
-/* WARNING: Removing unreachable block (ram,0x000e945e) */
-/* WARNING: Removing unreachable block (ram,0x000e9468) */
-/* WARNING: Removing unreachable block (ram,0x000e947a) */
-/* WARNING: Removing unreachable block (ram,0x000e9482) */
-/* WARNING: Removing unreachable block (ram,0x000e948a) */
-/* WARNING: Removing unreachable block (ram,0x000e94b2) */
-/* WARNING: Removing unreachable block (ram,0x000e94c4) */
-/* WARNING: Removing unreachable block (ram,0x000e92c4) */
-/* WARNING: Removing unreachable block (ram,0x000e93b4) */
-/* WARNING: Removing unreachable block (ram,0x000e94d8) */
-/* WARNING: Removing unreachable block (ram,0x000e945c) */
-/* WARNING: Removing unreachable block (ram,0x000e92c8) */
-/* WARNING: Removing unreachable block (ram,0x000e93b6) */
-/* WARNING: Removing unreachable block (ram,0x000e950c) */
-/* WARNING: Removing unreachable block (ram,0x000e9516) */
-/* WARNING: Removing unreachable block (ram,0x000e951a) */
-/* WARNING: Removing unreachable block (ram,0x000e9512) */
-/* WARNING: Removing unreachable block (ram,0x000e951c) */
-/* WARNING: Removing unreachable block (ram,0x000e951e) */
-/* WARNING: Removing unreachable block (ram,0x000e9530) */
-/* WARNING: Removing unreachable block (ram,0x000e92cc) */
-/* WARNING: Removing unreachable block (ram,0x000e93b8) */
-/* WARNING: Removing unreachable block (ram,0x000e9542) */
-/* WARNING: Removing unreachable block (ram,0x000e9546) */
-/* WARNING: Removing unreachable block (ram,0x000e954a) */
-/* WARNING: Removing unreachable block (ram,0x000e953e) */
-/* WARNING: Removing unreachable block (ram,0x000e9552) */
-/* WARNING: Removing unreachable block (ram,0x000e9562) */
-/* WARNING: Removing unreachable block (ram,0x000e92d0) */
-/* WARNING: Removing unreachable block (ram,0x000e92d4) */
-/* WARNING: Removing unreachable block (ram,0x000e93ba) */
-/* WARNING: Removing unreachable block (ram,0x000e95ae) */
-/* WARNING: Removing unreachable block (ram,0x000e95bc) */
-/* WARNING: Removing unreachable block (ram,0x000e95b8) */
-/* WARNING: Removing unreachable block (ram,0x000e9590) */
-/* WARNING: Removing unreachable block (ram,0x000e9592) */
-/* WARNING: Removing unreachable block (ram,0x000e94b0) */
-/* WARNING: Removing unreachable block (ram,0x000e92e2) */
+// QCA6125 补丁 0x23a1e 独立重导。绝对地址使用载荷坐标，未定型寄存器和栈参数仍需复核。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000e909e(undefined2 *param_1)
 
 {
-  undefined2 uVar1;
-  int iVar2;
+  byte bVar1;
+  undefined2 uVar2;
+  ushort *puVar3;
+  char *pcVar4;
+  int *piVar5;
+  undefined4 *puVar6;
+  undefined4 *puVar7;
+  int iVar8;
+  int iVar9;
+  char cVar10;
+  int iVar11;
+  undefined4 uVar12;
+  uint uVar13;
+  ushort uVar14;
+  undefined4 in_stack_ffffffc0;
+  uint uVar15;
+  undefined2 uVar16;
+  int iStack_38;
+  ushort uStack_34;
+  int iStack_30;
+  int iStack_2c;
+  int iStack_24;
+  undefined4 uStack_20;
+  int iStack_1c;
 
-  uVar1 = *param_1;
-  iVar2 = (*(code *)0x44747261)(param_1,&DAT_000568bc,0x15);
-  if ((iVar2 != 0) &&
-     (iVar2 = (*(code *)Elf32_Ehdr_00010000.e_ident_magic_str)(2,uVar1,0xd), iVar2 != 0)) {
-    *(undefined1 *)(iVar2 + 6) = *(undefined1 *)((int)param_1 + 3);
-    (*(code *)Elf32_Ehdr_00010000.e_ident_magic_str)();
+  uVar16 = (undefined2)((uint)in_stack_ffffffc0 >> 0x10);
+  iStack_2c = *_DAT_00023b38;
+  uVar2 = *param_1;
+  uVar13 = 0;
+  iStack_1c = iStack_2c;
+  iVar8 = (*(code *)*_DAT_00023b4c)(param_1,_DAT_00023b48,0x15);
+  if (iVar8 == 0) goto LAB_00023c5a;
+  if ((*(char *)(_DAT_00023b50 + 0x16) == '\0') && (iVar8 = func_0x0005547c(), iVar8 == 0)) {
+    if (*(char *)(_DAT_00023b58 + 0x18) == '\x02') {
+      iVar8 = (*(code *)*_DAT_00023b54)(2,uVar2,0xd);
+    }
+    else if (*(char *)((int)param_1 + 3) == '\x03') {
+      uVar14 = *(ushort *)((int)param_1 + 5) & 0xfff;
+      uVar15 = CONCAT22(uVar16,*(ushort *)((int)param_1 + 5)) & 0xffff0fff;
+      iVar8 = (*(code *)*_DAT_00023b5c)(uVar14,&iStack_38);
+      puVar3 = _DAT_00023b2c;
+      if (iVar8 == 0) {
+        if (*(char *)(iStack_38 + 0x1e6) != 'J') {
+          *(undefined1 *)(_DAT_00023b2c + 6) = 0;
+          *(undefined1 *)((int)puVar3 + 0xd) = 1;
+          *(undefined1 *)(puVar3 + 7) = 0;
+          *puVar3 = uVar14;
+          FUN_000e7a4a(1);
+          uVar16 = (undefined2)(uVar15 >> 0x10);
+          goto LAB_00023ad2;
+        }
+        iVar8 = 2;
+      }
+      iVar8 = (*(code *)*_DAT_00023f6c)(2,uVar2,iVar8,(code *)*_DAT_00023f6c,uVar15);
+    }
+    else {
+LAB_00023ad2:
+      iVar9 = _DAT_00023b64;
+      iVar8 = _DAT_00023b60;
+      pcVar4 = _DAT_00023b44;
+      iStack_30 = _DAT_00023b60;
+      if (*(char *)((int)param_1 + 3) == '\x04') {
+        *_DAT_00023f70 = 0;
+        iVar11 = 0x12;
+        if ((uint)*(byte *)(param_1 + 2) < (uint)*(byte *)(iVar9 + 0x1e)) {
+          iVar11 = 0;
+          iStack_38 = _DAT_00023f74[(uint)*(byte *)(param_1 + 2) * 10];
+          if (iStack_38 == 0) {
+            iVar11 = 2;
+          }
+          if ((*(byte *)(iStack_38 + 0x2b6) & 1) == 0) {
+            iVar11 = 0x1f;
+          }
+          if ((int)((uint)*(byte *)(iStack_38 + 0x2b6) << 0x1e) < 0) {
+            iVar11 = 0xc;
+          }
+          if ((*(char *)(iVar8 + 0xd) == '\n') && (*(char *)(iVar8 + 0xe) == '\0')) {
+            iVar11 = 0xc;
+          }
+          else if (iVar11 == 0) {
+LAB_00023c54:
+            func_0x00055488(param_1);
+            goto LAB_00023c5a;
+          }
+        }
+        iVar8 = (*(code *)*_DAT_00023f6c)(2,uVar2,iVar11);
+      }
+      else {
+        if (*(char *)((int)param_1 + 3) == '\t') {
+          if (((*_DAT_00023f74 != 0) && ((int)((uint)*(byte *)(*_DAT_00023f74 + 0x2b6) << 0x1e) < 0)
+              ) || ((_DAT_00023f74[10] != 0 &&
+                    ((int)((uint)*(byte *)(_DAT_00023f74[10] + 0x2b6) << 0x1e) < 0)))) {
+            uVar12 = 0xc;
+LAB_00023c1a:
+            iVar8 = (*(code *)*_DAT_00023f6c)(2,uVar2,uVar12);
+            goto joined_r0x00023bd2;
+          }
+          cVar10 = *(char *)(param_1 + 2);
+          if ((((cVar10 != '\x02') && (cVar10 != '\0')) && (cVar10 != '\b')) &&
+             ((cVar10 != '\n' && (cVar10 != '\t')))) {
+            if (cVar10 != '\x04') {
+              uVar12 = 0x12;
+              goto LAB_00023c1a;
+            }
+            if (*_DAT_00023b44 == '\x7f') {
+              FUN_000ee52a();
+              goto LAB_00023c36;
+            }
+          }
+          FUN_000ee558();
+        }
+LAB_00023c36:
+        iVar8 = _DAT_00023f84;
+        cVar10 = *(char *)((int)param_1 + 3);
+        if (cVar10 == '\n') {
+          uVar12 = FUN_000e8ae2(param_1);
+          iVar8 = (*(code *)*_DAT_00023f6c)(2,uVar2,uVar12);
+        }
+        else if (cVar10 == '\x10') {
+          uVar13 = CONCAT22(uVar16,param_1[4]) & 0xffff0fff;
+          iVar9 = (*(code *)*_DAT_00023f78)(param_1[4] & 0xfff,&iStack_38);
+          iVar8 = _DAT_00023f7c;
+          if (iVar9 == 0) {
+            if ((*(char *)(iStack_38 + 0x1e6) == 'J') && (*(int *)(iStack_38 + 0x300) << 0x1e < 0))
+            {
+              iVar9 = 2;
+            }
+            else {
+              cVar10 = *(char *)(param_1 + 2);
+              if (((cVar10 == '\0') ||
+                  ((((cVar10 == '\x02' || (cVar10 == '\b')) || (cVar10 == '\n')) ||
+                   ((cVar10 == '\t' || (cVar10 == '\x04')))))) || (cVar10 == '\v')) {
+                *(undefined1 *)((uint)*(byte *)(iStack_38 + 0x1f2) * 0x50 + _DAT_00023f7c + 0x10) =
+                     *(undefined1 *)((int)param_1 + 5);
+                *(undefined1 *)((uint)*(byte *)(iStack_38 + 0x1f2) * 0x50 + iVar8 + 0x11) =
+                     *(undefined1 *)(param_1 + 3);
+                FUN_00116af2(iStack_38);
+                *(undefined1 *)((uint)*(byte *)(iStack_38 + 0x1f2) * 0x50 + iVar8 + 0x45) = 1;
+              }
+              else {
+                iVar9 = 0x12;
+              }
+            }
+          }
+          iVar8 = (*(code *)*_DAT_00023f6c)(2,uVar2,iVar9,(code *)*_DAT_00023f6c,uVar13);
+        }
+        else if (cVar10 == '\x05') {
+          uVar12 = 0x12;
+          uStack_20 = 0;
+          *(short *)(_DAT_00023f84 + 0x10) = (short)_DAT_00023f80;
+          if (*(char *)(iVar8 + 0xc) == '\0') {
+            if (((uint)*(byte *)(param_1 + 2) < (uint)*(byte *)(iVar9 + 0x1e)) &&
+               (uVar12 = 2, _DAT_00023f74[(uint)*(byte *)(param_1 + 2) * 10] != 0)) {
+              *(undefined1 *)(iVar8 + 0xf) = 1;
+              (*(code *)*_DAT_00023f90)(*(undefined1 *)(param_1 + 2));
+              goto LAB_00023c5a;
+            }
+          }
+          else {
+            *(undefined1 *)(iVar8 + 0xf) = 0;
+            puVar6 = _DAT_00023f88;
+            if (*(char *)(iVar9 + 0x1e) != '\0') {
+              do {
+                if (_DAT_00023f74[uVar13 * 10] != 0) {
+                  *(undefined1 *)((int)&uStack_20 + uVar13) = 1;
+                  *(char *)(_DAT_00023f84 + 0xf) = *(char *)(_DAT_00023f84 + 0xf) + '\x01';
+                }
+                iStack_24 = uVar13 * 2;
+                (*(code *)*puVar6)((char)*(undefined2 *)(_DAT_00023f84 + iStack_24),2);
+                if ((*(char *)(iStack_30 + 0xe) == '\n') && (*_DAT_00023f8c == '\x01')) {
+                  (*(code *)*puVar6)((char)*(undefined2 *)(_DAT_00023f84 + iStack_24),8);
+                }
+                puVar7 = _DAT_00023f90;
+                uVar13 = uVar13 + 1 & 0xff;
+              } while (uVar13 < *(byte *)(iVar9 + 0x1e));
+              if (*(char *)(_DAT_00023f84 + 0xf) != '\0') {
+                uVar13 = 0;
+                if (*(char *)(iVar9 + 0x1e) != '\0') {
+                  do {
+                    if (*(char *)((int)&uStack_20 + uVar13) != '\0') {
+                      (*(code *)*puVar7)(uVar13);
+                    }
+                    uVar13 = uVar13 + 1 & 0xff;
+                  } while (uVar13 < *(byte *)(iVar9 + 0x1e));
+                }
+                goto LAB_00023c5a;
+              }
+            }
+            iVar8 = _DAT_00023f84;
+            piVar5 = _DAT_00023f74;
+            uVar13 = 0;
+            uVar12 = 0;
+            do {
+              *(undefined1 *)(iVar8 + uVar13 + 0xd) = 0;
+              if (piVar5[uVar13 * 10] != 0) {
+                (*(code *)*_DAT_00023f94)(uVar13);
+              }
+              uVar13 = uVar13 + 1 & 0xff;
+            } while (uVar13 < 2);
+          }
+          iVar8 = (*(code *)*_DAT_00023f6c)(2,uVar2,uVar12);
+        }
+        else {
+          if (cVar10 == '\x11') {
+            iVar8 = (*(code *)*_DAT_00023f6c)(7,uVar2,0);
+            if (iVar8 != 0) {
+              *(undefined1 *)(iVar8 + 6) = *(undefined1 *)((int)param_1 + 3);
+              func_0x00055494(iVar8 + 7,_DAT_00023f98);
+              (*(code *)*_DAT_00023f9c)(iVar8);
+            }
+            goto LAB_00023c5a;
+          }
+          if (cVar10 == '\x12') {
+            uVar13 = CONCAT22(uVar16,*(ushort *)((int)param_1 + 5)) & 0xffff0fff;
+            iVar8 = (*(code *)*_DAT_00023f78)(*(ushort *)((int)param_1 + 5) & 0xfff,&iStack_38);
+            if (iVar8 == 0) {
+              if ((*(byte *)(param_1 + 2) & 1) == 0) {
+                if (-1 < (int)((uint)*(byte *)(param_1 + 2) << 0x1e)) goto LAB_00023e9e;
+                cVar10 = '\x03';
+              }
+              else {
+                cVar10 = '\x7f';
+              }
+              *pcVar4 = cVar10;
+            }
+LAB_00023e9e:
+            iVar8 = (*(code *)*_DAT_00023f6c)(2,uVar2,iVar8,(code *)*_DAT_00023f6c,uVar13);
+          }
+          else if (cVar10 == '\x13') {
+            bVar1 = *(byte *)(param_1 + 2);
+            uVar12 = 0x12;
+            if ((int)((uint)*(byte *)(_DAT_00023fa0 + 6) << 0x1e) < 0) {
+              if ((bVar1 != 0) && (bVar1 < 3)) {
+                FUN_000e6880((int)param_1 + 5,bVar1,0x12);
+                uVar12 = 0;
+              }
+            }
+            else {
+              uVar12 = 0xc;
+            }
+            iVar8 = (*(code *)*_DAT_00023f6c)(2,uVar2,uVar12);
+          }
+          else {
+            if (cVar10 != '\x14') goto LAB_00023c54;
+            uVar13 = CONCAT22(uVar16,param_1[2]) & 0xffff0fff;
+            iVar8 = (*(code *)*_DAT_00023f78)(param_1[2] & 0xfff,&iStack_38);
+            uStack_34 = param_1[3];
+            if (iVar8 == 0) {
+              if (uStack_34 - 0x32 < 0x65) {
+                *(ushort *)(pcVar4 + 2) = uStack_34;
+                uVar12 = 0;
+              }
+              else {
+                uVar12 = 0x12;
+              }
+            }
+            else {
+              uVar12 = 2;
+            }
+            iVar8 = (*(code *)*_DAT_00023f6c)(2,uVar2,uVar12,(code *)*_DAT_00023f6c,uVar13);
+          }
+        }
+      }
+    }
+  }
+  else {
+    iVar8 = (*(code *)*_DAT_00023b54)(2,uVar2,0xd);
+  }
+joined_r0x00023bd2:
+  if (iVar8 != 0) {
+    *(undefined1 *)(iVar8 + 6) = *(undefined1 *)((int)param_1 + 3);
+    (*(code *)*_DAT_00023f9c)();
+  }
+LAB_00023c5a:
+  if (iStack_1c != iStack_2c) {
+    func_0x00055410();
   }
   return;
 }

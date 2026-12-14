@@ -1,13 +1,13 @@
-// 功能：功能未能确认；间接跳转在伪代码中表示为通过 DAT_8020757c 的调用。
+// 功能：通过地址 0x8020757c 中的指针转交处理。
 // 名称：FUN_80031844
 // 地址：0x80031844
 // 组件：array_mp_8821c_fw_spic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
+// 执行地址 0x80101844。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80031844(void)
 
 {
-  (*DAT_8020757c)();
-                    /* WARNING: Treating indirect jump as return */
+  (*pcRam8020757c)();
   return;
 }

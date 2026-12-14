@@ -1,45 +1,50 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x3fe2e，在已有区间内逐项比较阈值，统计连续偏低的长度，按间隔重置计数或改变区间起点。
 // 名称：FUN_001054ae
 // 地址：0x1054ae
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x3fe2e 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_001054ae(byte *param_1,int param_2,int param_3)
 
 {
-  uint uVar1;
-  byte bVar2;
-  uint uVar3;
-  byte bVar4;
+  int iVar1;
+  uint uVar2;
+  byte bVar3;
+  uint uVar4;
+  byte bVar5;
 
-  uVar1 = (uint)param_1[1];
-  bVar2 = 4;
-  bVar4 = 0;
-  if (param_1[2] + 1 <= uVar1) {
+  iVar1 = _DAT_0003ff20;
+  uVar2 = (uint)param_1[1];
+  bVar3 = 4;
+  bVar5 = 0;
+  if (param_1[2] + 1 <= uVar2) {
     return;
   }
   do {
-    if (*(char *)(param_2 + uVar1) < param_3) {
-      bVar2 = bVar2 + 1;
+    if (*(char *)(param_2 + uVar2) < param_3) {
+      bVar3 = bVar3 + 1;
     }
     else {
-      if ((4 < bVar2) && (bVar4 < 3)) {
-        for (uVar3 = (uint)param_1[1]; uVar3 < uVar1; uVar3 = uVar3 + 1 & 0xff) {
-          if (param_3 <= *(char *)(param_2 + uVar3)) {
+      if ((4 < bVar3) && (bVar5 < 3)) {
+        for (uVar4 = (uint)param_1[1]; uVar4 < uVar2; uVar4 = uVar4 + 1 & 0xff) {
+          if (param_3 <= *(char *)(param_2 + uVar4)) {
             *param_1 = *param_1 - 1;
           }
         }
-        if ((int)(uint)*param_1 < -1) {
+        if ((int)(uint)*param_1 < (int)(*(byte *)(iVar1 + 0x17) - 1)) {
           *param_1 = 0;
           return;
         }
-        param_1[1] = (byte)uVar1;
+        param_1[1] = (byte)uVar2;
       }
-      bVar2 = 0;
-      bVar4 = bVar4 + 1;
+      bVar3 = 0;
+      bVar5 = bVar5 + 1;
     }
-    uVar1 = uVar1 + 1 & 0xff;
-    if (param_1[2] + 1 <= uVar1) {
+    uVar2 = uVar2 + 1 & 0xff;
+    if (param_1[2] + 1 <= uVar2) {
       return;
     }
   } while( true );

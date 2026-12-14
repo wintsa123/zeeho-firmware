@@ -1,8 +1,11 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x4fc0c，结合原查询结果、0x520 的 +8 字段和对象 +0x27d 的范围确定上限，并与关联记录中的阈值比较。
 // 名称：FUN_004267aa
 // 地址：0x4267aa
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x4fc0c 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_004267aa(int param_1)
 
@@ -11,8 +14,8 @@ undefined4 FUN_004267aa(int param_1)
   ushort uVar2;
   int iVar3;
 
-  iVar3 = thunk_EXT_FUN_b4031008();
-  if ((iVar3 != 1) || (uVar2 = (ushort)DAT_05200009, uVar2 < 4)) {
+  iVar3 = func_0x0005655c();
+  if ((iVar3 != 1) || (uVar2 = (ushort)*(byte *)(_DAT_0004fe30 + 8), uVar2 < 4)) {
     return 0;
   }
   if ((*(byte *)(param_1 + 0x27d) < 2) && (uVar2 < 0x1b)) {
@@ -24,7 +27,7 @@ undefined4 FUN_004267aa(int param_1)
       if (*(short *)(param_1 + 0x1e2) != 4) {
         return 1;
       }
-      if (*(char *)(((*(byte *)(iVar3 + 1) & 0x3f) >> 4) + 0xcdce0000) != '\x02') {
+      if (*(char *)(_DAT_0004fe34 + ((*(byte *)(iVar3 + 1) & 0x3f) >> 4)) != '\x02') {
         return 1;
       }
       uVar1 = *(ushort *)(iVar3 + 2);

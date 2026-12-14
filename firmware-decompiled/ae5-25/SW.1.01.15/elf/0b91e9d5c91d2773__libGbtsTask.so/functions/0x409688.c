@@ -1,24 +1,27 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x32aea，仅在 0x57f30 的 +0x18 状态为零时分配类型 3 消息，放入 0x57fbc 队列并通知。
 // 名称：FUN_00409688
 // 地址：0x409688
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x32aea 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00409688(void)
 
 {
-  undefined2 *puVar1;
+  undefined4 *puVar1;
+  undefined2 *puVar2;
 
-  if (DAT_426c001d == '\0') {
+  if (*(char *)(_DAT_00032bf8 + 0x18) == '\0') {
     return;
   }
-  puVar1 = (undefined2 *)(*_DAT_38e80005)(2);
-  if (puVar1 != (undefined2 *)0x0) {
-    *puVar1 = 3;
-    (*_DAT_24c10001)(puVar1,&DAT_7fbc0001);
-    (*_DAT_1a800001)((uint)_DAT_1a800001 & 0xff,0x2000000);
+  puVar2 = (undefined2 *)(*(code *)*_DAT_00032b94)(2);
+  puVar1 = _DAT_00032b9c;
+  if (puVar2 != (undefined2 *)0x0) {
+    *puVar2 = 3;
+    (*(code *)*puVar1)(puVar2,_DAT_00032b98);
+    (*(code *)*_DAT_00032c14)(*_DAT_00032c10,0x2000000);
   }
   return;
 }

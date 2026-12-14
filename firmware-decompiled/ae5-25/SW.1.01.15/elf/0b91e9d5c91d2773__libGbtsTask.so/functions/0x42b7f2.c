@@ -1,32 +1,37 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x54c54，对事件 0x100 处理 0x59104 的八槽环形队列，逐项调用 0x540d4，将读下标加一后按掩码 7 回绕。
 // 名称：FUN_0042b7f2
 // 地址：0x42b7f2
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x54c54 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0042b7f2(int *param_1)
 
 {
-  char cVar1;
+  byte bVar1;
+  char cVar2;
+  byte *pbVar3;
 
   if (*param_1 == 0x100) {
-    (*_DAT_5ba80001)(0xb);
+    (*(code *)*_DAT_00054d28)(0xb);
+    pbVar3 = _DAT_00054d24;
     while( true ) {
-      if ((uint)DAT_1aa40005 < (uint)DAT_1aa40006) {
-        cVar1 = '\b' - DAT_1aa40006;
+      bVar1 = pbVar3[1];
+      if ((uint)*pbVar3 < (uint)bVar1) {
+        cVar2 = '\b' - bVar1;
       }
       else {
-        cVar1 = -DAT_1aa40006;
+        cVar2 = -bVar1;
       }
-      if ((char)(DAT_1aa40005 + cVar1) < '\x01') break;
-      FUN_0042ac72(*(undefined4 *)((uint)DAT_1aa40006 * 4 + 0x1aa40009));
-      DAT_1aa40007 = DAT_1aa40007 + -1;
-      DAT_1aa40006 = DAT_1aa40006 + 1 & 7;
+      if ((char)(*pbVar3 + cVar2) < '\x01') break;
+      FUN_0042ac72(*(undefined4 *)(pbVar3 + (uint)bVar1 * 4 + 4));
+      pbVar3[2] = pbVar3[2] - 1;
+      pbVar3[1] = pbVar3[1] + 1 & 7;
     }
-    (*_DAT_1aa00001)(0xb,_DAT_5ba80001);
-    (*_DAT_1aa00001)(0xb);
+    (*(code *)*_DAT_00054d30)(0xb,*_DAT_00054d2c);
+    (*(code *)*_DAT_00054d34)(0xb);
   }
   return;
 }

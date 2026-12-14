@@ -1,40 +1,56 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读写 0x802084d2 的字节，向 0x802084d1 写入字节，比较 v0 与 6，调用 0x8010dacc。
 // 名称：FUN_8010dc7c
 // 地址：0x8010dc7c
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8010dd38) overlaps instruction at (ram,0x8010dd34)
-    */
-/* WARNING: Removing unreachable block (ram,0x8010dc9c) */
-/* WARNING: Removing unreachable block (ram,0x8010dcb8) */
-/* WARNING: Removing unreachable block (ram,0x8010dcfc) */
-
-void FUN_8010dc7c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+// 执行地址 0x8003dc7c。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_8010dc7c(void)
 
 {
-  code *UNRECOVERED_JUMPTABLE;
+  byte bVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
 
-  if ((DAT_80207cf2 & 1) != 0) {
-    if (DAT_802084d1 == '\0') {
-      DAT_802084d2 = DAT_802084d1;
-    }
-    func_0x8003daa4();
-    DAT_802084d1 = DAT_802084d1 + '\x01';
-    if (DAT_802084d1 == '\0') {
-      param_1 = 0x8003dc7d;
-      param_2 = 0;
-      param_3 = 200;
+  bVar1 = bRam802084d1;
+  if ((bRam80207cf2 & 1) == 0) {
+    return;
+  }
+  if (bRam802084d1 == 0) {
+    iVar2 = FUN_8010dacc();
+    if (iVar2 == 0) {
+      bRam802084d2 = bRam802084d2 + 1;
+      if (5 < bRam802084d2) {
+        FUN_8010dc08(1);
+        uVar4 = 1;
+        uVar3 = 200;
+        goto LAB_8003dd34;
+      }
     }
     else {
-      param_3 = 1;
-      param_1 = 0x8003dc7d;
-      param_2 = 0;
+      bRam802084d2 = bVar1;
     }
   }
-  FUN_8003a7f0(param_1,param_2,param_3);
-                    /* WARNING: Could not recover jumptable at 0x8010dd40. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  iVar2 = FUN_8010daa4();
+  if (iVar2 == 0) {
+    bRam802084d1 = 0;
+  }
+  else {
+    bRam802084d1 = bRam802084d1 + 1;
+    if (10 < bRam802084d1) {
+      FUN_8010dc08(3);
+    }
+  }
+  if (bRam802084d1 == 0) {
+    uVar4 = 1;
+    uVar3 = 200;
+  }
+  else {
+    uVar3 = 1;
+    uVar4 = 0;
+  }
+LAB_8003dd34:
+  FUN_8010a7f0(0x8003dc7d,0,uVar3,1,uVar4);
   return;
 }

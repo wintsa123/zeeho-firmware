@@ -1,49 +1,51 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：记录当前执行位置，按状态位决定是否转存一组寄存器值。末尾进入自跳转，特殊寄存器编号按指令保留。
 // 名称：FUN_80049f08
 // 地址：0x80049f08
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Control flow encountered bad instruction data */
-
+// rtl_* 表示字节码推断的扩展操作，特殊寄存器编号按低五位记录，硬件语义待核。
 void FUN_80049f08(void)
 
 {
-  uint uVar1;
-  undefined4 *puVar2;
-  uint *puVar3;
-  int iVar4;
+  undefined4 *puVar1;
+  uint *puVar2;
+  int iVar3;
+  uint uVar4;
   undefined4 uVar5;
   undefined4 uVar6;
   undefined4 uVar7;
   undefined4 uVar8;
   undefined4 uVar9;
 
-  puVar3 = DAT_80201b48;
-  puVar2 = DAT_80201804;
-  *DAT_80201804 = 0x80049f09;
-  if ((*puVar3 & 1) == 0) {
-    *puVar2 = 0x80049f0a;
+  puVar2 = puRam80201b48;
+  puVar1 = puRam80201804;
+  *puRam80201804 = 0x80049f09;
+  if ((*puVar2 & 1) == 0) {
+    *puVar1 = 0x80049f0a;
     return;
   }
-  uVar9 = *DAT_80201b4c;
-  uVar8 = *DAT_80201b50;
-  uVar7 = *DAT_80201b54;
-  uVar6 = *DAT_80201b58;
-  uVar5 = *DAT_80201b5c;
-  iVar4 = *DAT_80201b60;
-  if (iVar4 != 0) {
-    *DAT_80201b64 = 1;
-    *DAT_80201b68 = uVar9;
-    *DAT_8020194c = uVar8;
-    *DAT_80201b6c = uVar7;
-    *DAT_80201b70 = uVar6;
-    *DAT_80201b74 = uVar5;
-    uVar1 = DAT_80201584;
-    *DAT_80201b78 = iVar4;
-    *DAT_80201838 = *DAT_80201838 | uVar1;
-                    /* WARNING: Bad instruction - Truncating control flow here */
-    halt_baddata();
+  uVar9 = *puRam80201b4c;
+  uVar8 = *puRam80201b50;
+  uVar7 = *puRam80201b54;
+  uVar6 = *puRam80201b58;
+  uVar5 = *puRam80201b5c;
+  iVar3 = *piRam80201b60;
+  if (iVar3 != 0) {
+    *puRam80201b64 = 1;
+    *puRam80201b68 = uVar9;
+    *puRam8020194c = uVar8;
+    *puRam80201b6c = uVar7;
+    *puRam80201b70 = uVar6;
+    *puRam80201b74 = uVar5;
+    *piRam80201b78 = iVar3;
+    uVar4 = *puRam80201838;
+    *puRam80201838 = uVar4 | uRam80201584;
+    rtl_write_special(0x1c,uVar4 | uRam80201584);
+    rtl_write_special(0x1d,puRam80201838);
+    rtl_read_special(0xe);
+    rtl_read_special(0x1a);
+    rtl_read_special(0x1b);
   }
   do {
                     /* WARNING: Do nothing block with infinite loop */

@@ -1,55 +1,54 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x1228c，打开已存在的配置文件，在互斥锁内按 0x66 字节步长遍历项目并以键值对写回，最后同步并关闭。
 // 名称：FUN_003337aa
 // 地址：0x3337aa
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x2228c。
 void FUN_003337aa(void)
 
 {
+  FILE *param0;
   int iVar1;
   int iVar2;
-  undefined4 uVar3;
-  int iVar4;
-  undefined4 uVar5;
-  undefined1 auStack_88 [120];
+  char *pcVar3;
+  size_t __n;
+  char acStack_88 [120];
 
-  iVar1 = FUN_00327bcc(_DAT_ee29f6c4,0);
+  iVar1 = access(filename,0);
   if (iVar1 == 0) {
-    iVar1 = FUN_00327670(_DAT_ee29f6c4,0x241,0x1ff);
-    iVar2 = FUN_00327b48();
+    iVar1 = open(filename,0x241,0x1ff);
+    iVar2 = driver_get_log_level();
     if (1 < iVar2) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_0fc1f6b4,0x697381a,0xfb973817,0xf9b3813);
+      fprintf(stdout,"[GOC-D] %s%s","do_update_config_file","\n");
     }
     if (iVar1 < 0) {
-      iVar2 = FUN_00327b44();
+      iVar2 = driver_get_log_level();
+      param0 = stderr;
       if (0 < iVar2) {
-        uVar5 = *_DAT_ef65f6b8;
-        uVar3 = FUN_00327e0c();
-        FUN_00328010(uVar5,0xfc93845,uVar3,iVar1,0xfc9383b);
+        pcVar3 = (char *)driver_get_bt_conf_path();
+        fprintf(param0,"[GOC-E] open %s error fd=%d%s",pcVar3,iVar1,"\n");
       }
     }
     else {
-      FUN_00327d18(0xb293851);
-      for (iVar2 = 0; iVar2 < 1000; iVar2 = iVar2 + 1) {
-        iVar4 = _DAT_0fb5388b + iVar2 * 0x66;
-        if (*(char *)(_DAT_0fb5388b + iVar2 * 0x66) == '\0') break;
-        FUN_003282f8(auStack_88,0x78,0xfb53885,iVar4,iVar4 + 0x33);
-        uVar3 = FUN_00327d24(auStack_88);
-        FUN_00327b9c(iVar1,auStack_88,uVar3);
+      pthread_mutex_lock((pthread_mutex_t *)&DAT_00132e24);
+      for (iVar2 = 0;
+          (iVar2 < 1000 &&
+          (pcVar3 = (char *)(DAT_00132e3c + iVar2 * 0x66),
+          *(char *)(DAT_00132e3c + iVar2 * 0x66) != '\0')); iVar2 = iVar2 + 1) {
+        snprintf(acStack_88,0x78,"%s=%s\n",pcVar3,pcVar3 + 0x33);
+        __n = strlen(acStack_88);
+        write(iVar1,acStack_88,__n);
       }
-      FUN_00327c50(0xb53b38ab);
-      FUN_00327a60(iVar1);
-      FUN_00327f38(iVar1);
+      pthread_mutex_unlock((pthread_mutex_t *)&DAT_00132e24);
+      fsync(iVar1);
+      close(iVar1);
     }
   }
   else {
-    iVar1 = FUN_00327b44();
+    iVar1 = driver_get_log_level();
     if (1 < iVar1) {
-      FUN_00328010(*_DAT_0fc1f6b4,0x100937e5,_DAT_ee29f6c4,0x100937df);
+      fprintf(stdout,"[GOC-D] not have this file:%s%s",filename,"\n");
     }
   }
   return;

@@ -1,42 +1,37 @@
-// 功能：功能未能确认；可见对 func_0x800362b8 的调用。
+// 功能：功能未能确认。读写 0x80100fc8 的字节，比较 v0 与 1，调用 0x801062b8。
 // 名称：FUN_801063cc
 // 地址：0x801063cc
 // 组件：array_mp_8821c_fw_spic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x800363cc。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_801063cc(void)
 
 {
-  undefined1 *puVar1;
+  uint uVar1;
   undefined1 *puVar2;
-  int iVar3;
-  uint uVar4;
+  undefined1 *puVar3;
+  int iVar4;
 
-  *_DAT_80037548 = *_DAT_80037548 | _DAT_8003732c;
-  puVar2 = _DAT_80037550;
-  puVar1 = _DAT_8003754c;
-  *_DAT_8003754c = 0;
+  *puRam80037548 = *puRam80037548 | uRam8003732c;
+  puVar3 = puRam80037550;
+  puVar2 = puRam8003754c;
+  *puRam8003754c = 0;
+  *puVar3 = 1;
+  uVar1 = uRam800372e4;
+  *puRam80037554 = 1;
+  *puRam80037558 = 0;
+  *puRam8003755c = *puRam8003755c | uVar1;
+  *puRam80037560 = 0;
   *puVar2 = 1;
-  uVar4 = _DAT_800372e4;
-  *_DAT_80037554 = 1;
-  *_DAT_80037558 = 0;
-  *_DAT_8003755c = *_DAT_8003755c | uVar4;
-  *_DAT_80037560 = 0;
-  *puVar1 = 1;
-  iVar3 = (*DAT_8020724c)(0x80100fc8,0,0x18);
-  uVar4 = (uint)*(code **)(iVar3 + 0x7590) ^ 1;
-  (**(code **)(iVar3 + 0x7590))(0x80100fc9);
-  if (uVar4 == 0) {
-    iVar3 = func_0x800362b8();
-    if ((_DAT_80037238 < *(uint *)(iVar3 + 0xfd0)) && (*(char *)(iVar3 + 0xfdd) == '\0')) {
-      *(uint *)(iVar3 + 0xfd8) = (uint)*(byte *)(iVar3 + 0xfcd) << 0x18;
+  (*pcRam8020724c)(0x80100fc8,0,0x18);
+  iVar4 = (*pcRam80207590)(0x80100fc9);
+  if (iVar4 == 1) {
+    FUN_801062b8();
+    if ((uRam80037238 < uRam80100fd0) && (cRam80100fdd == '\0')) {
+      iRam80100fd8 = (uint)bRam80100fcd << 0x18;
     }
-                    /* WARNING (jumptable): Read-only address (ram,0x80100fc8) is written */
-                    /* WARNING: Read-only address (ram,0x80100fc8) is written */
-    uRam80100fc8 = 7;
+    bRam80100fc8 = bRam80100fc8 | 1;
   }
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

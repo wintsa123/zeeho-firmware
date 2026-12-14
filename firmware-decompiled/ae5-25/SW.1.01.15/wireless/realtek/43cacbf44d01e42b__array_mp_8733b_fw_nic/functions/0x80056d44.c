@@ -1,45 +1,38 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x802051ef 的字节，写入 s0+0x1f7f 指向的字节，比较 v0 与 1，调用 0x8005631c。
 // 名称：FUN_80056d44
 // 地址：0x80056d44
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x80056e10) overlaps instruction at (ram,0x80056e0c)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80056d44(void)
 
 {
-  byte bVar1;
-  int iVar2;
-  code *UNRECOVERED_JUMPTABLE;
+  int iVar1;
+  byte bVar2;
 
-  bVar1 = DAT_802051ef;
-  if ((DAT_802051ef & 1) != 0) {
-    if ((DAT_802051f3 & 0x40) != 0) {
-      if (DAT_802006ec == (code *)0x0) goto code_r0x80056e1c;
-      (*DAT_802006ec)();
+  bVar2 = bRam802051ef;
+  if (((bRam802051ef & 1) != 0) &&
+     (((bRam802051f3 & 0x40) == 0 || (iVar1 = (*pcRam802006ec)(), iVar1 != 0)))) {
+    if (cRam80207077 == '\x01') {
+      FUN_8005631c();
     }
-    if (DAT_80207077 != '\x01') {
-      if (DAT_80207077 == '\0') {
-        bVar1 = DAT_8020709f & 1;
-        if ((DAT_8020709f & 1) != 0) {
-          bVar1 = 0;
-        }
-        DAT_80207074 = bVar1 + 0x80 | DAT_80207074;
-        iVar2 = FUN_80049b30(0x800564bd);
-        (**(code **)(iVar2 + 0x6f8))();
+    else if (cRam80207077 == '\0') {
+      if ((bRam8020709f & 1) == 0) {
+        bRam80207074 = (bRam8020709f & 1) + 0x80 | bRam80207074;
+        FUN_80049b30(0x800564bd);
       }
-      else if (((DAT_80207077 == '\x05') && ((bVar1 & 0x30) != 0x20)) && ((DAT_8020709f & 1) == 0))
-      {
-        bVar1 = (*DAT_802001a8)(1,DAT_80201410);
-        DAT_8020709f = bVar1 & 1;
+      (*pcRam802006f8)();
+    }
+    else if (cRam80207077 == '\x05') {
+      if (((bVar2 & 0x30) == 0x20) || (bVar2 = bRam8020709f & 1, (bRam8020709f & 1) != 0)) {
+        FUN_800563b4();
+      }
+      else {
+        (*pcRam802001a8)(1,uRam80201410);
+        bRam8020709f = bRam8020709f & 1;
+        (*pcRam8020024c)(0x800564bd,0,5,1,bVar2);
       }
     }
   }
-code_r0x80056e1c:
-                    /* WARNING: Could not recover jumptable at 0x80056e22. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

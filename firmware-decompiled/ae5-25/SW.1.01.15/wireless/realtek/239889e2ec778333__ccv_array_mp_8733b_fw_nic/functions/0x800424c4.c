@@ -1,13 +1,12 @@
-// 功能：功能未能确认。
+// 功能：通过地址 0x802004d8 中的指针转交处理。
 // 名称：FUN_800424c4
 // 地址：0x800424c4
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-undefined * FUN_800424c4(void)
+void FUN_800424c4(void)
 
 {
-  (*DAT_802004d8)();
-                    /* WARNING: Treating indirect jump as return */
-  return &DAT_80200000;
+  (*pcRam802004d8)();
+  return;
 }

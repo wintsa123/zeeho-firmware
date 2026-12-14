@@ -1,94 +1,92 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x76d8 download_patch，按 driver_get_module 返回的模块编号选择补丁分支，分别转交 Broadcom、Qualcomm、Realtek 等下载处理。
 // 名称：FUN_00328bf6
 // 地址：0x328bf6
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x176d8。
 void FUN_00328bf6(void)
 
 {
   int iVar1;
   uint uVar2;
 
-  iVar1 = FUN_00327eec();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x8410) {
-    FUN_00327e80();
+    download_patch_brcm();
     return;
   }
-  iVar1 = FUN_00327ef0();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x8411) {
-    FUN_00327e84();
+    download_patch_brcm();
     return;
   }
-  iVar1 = FUN_00327eec();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x8416) {
-    iVar1 = FUN_00327b44();
+    iVar1 = driver_get_log_level();
     if (1 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_0cb28c22,0xf1ba8c4f,0xf1ba8c49);
+      fprintf(stdout,"[GOC-D] download for Goc BA%s","\n");
     }
-    FUN_00327e80();
+    download_patch_brcm();
     return;
   }
-  iVar1 = FUN_00327ef0();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x8417) {
-    iVar1 = FUN_00327b48();
+    iVar1 = driver_get_log_level();
     if (1 < iVar1) {
-      FUN_00328010(*_DAT_d8c88c11,0xcd968c7d,0xd2568c77);
+      fprintf(stdout,"[GOC-D] download for Goc BG%s","\n");
     }
-    FUN_00327e84();
+    download_patch_brcm();
     return;
   }
-  iVar1 = FUN_00327eec();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x8412) {
-    FUN_00327e80();
+    download_patch_brcm();
     return;
   }
-  iVar1 = FUN_00327ef0();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x8301) {
-    FUN_0032819c();
+    download_patch_qcom();
     return;
   }
-  iVar1 = FUN_00327eec();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x8303) {
     return;
   }
-  iVar1 = FUN_00327ef0();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x8302) {
-    FUN_0032819c();
+    download_patch_qcom();
     return;
   }
-  iVar1 = FUN_00327eec();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x8414) {
-    FUN_00327e80();
+    download_patch_brcm();
     return;
   }
-  iVar1 = FUN_00327ef0();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x8415) {
-    FUN_00327e84();
+    download_patch_brcm();
     return;
   }
-  iVar1 = FUN_00327eec();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x8202) {
-LAB_00328dd8:
+LAB_000178ba:
     iVar1 = 2;
   }
   else if (iVar1 < 0x8203) {
     if (iVar1 < 0x800f) {
       if (iVar1 < 0x800c) {
         if (0x8008 < iVar1) {
-          if (0x800a < iVar1) goto LAB_00328df8;
+          if (0x800a < iVar1) goto LAB_000178da;
           iVar1 = 4;
-          goto LAB_00328e00;
+          goto LAB_000178e2;
         }
         if (iVar1 < 0x8007) {
           if (iVar1 == 0x8000) {
             iVar1 = 3;
-            goto LAB_00328e00;
+            goto LAB_000178e2;
           }
-          if ((iVar1 < 0x8000) || (0x8002 < iVar1)) goto LAB_00328df8;
+          if ((iVar1 < 0x8000) || (0x8002 < iVar1)) goto LAB_000178da;
         }
       }
       iVar1 = 1;
@@ -97,8 +95,8 @@ LAB_00328dd8:
       iVar1 = 6;
     }
     else if (iVar1 < 0x8102) {
-      if (iVar1 == 0x800f) goto LAB_00328dfe;
-      if (iVar1 != 0x80f1) goto LAB_00328df8;
+      if (iVar1 == 0x800f) goto LAB_000178e0;
+      if (iVar1 != 0x80f1) goto LAB_000178da;
       iVar1 = 6;
     }
     else if (iVar1 == 0x8103) {
@@ -106,8 +104,8 @@ LAB_00328dd8:
     }
     else {
       if (0x8102 < iVar1) {
-        if (iVar1 == 0x8201) goto LAB_00328de0;
-        goto LAB_00328df8;
+        if (iVar1 == 0x8201) goto LAB_000178c2;
+        goto LAB_000178da;
       }
       iVar1 = 7;
     }
@@ -118,63 +116,63 @@ LAB_00328dd8:
         if (iVar1 < 0x8208) {
           if ((iVar1 < 0x8206) && (iVar1 != 0x8204)) {
             if (iVar1 < 0x8205) {
-LAB_00328dd4:
+LAB_000178b6:
               iVar1 = 3;
             }
             else {
-LAB_00328de0:
+LAB_000178c2:
               iVar1 = 2;
             }
-            goto LAB_00328e00;
+            goto LAB_000178e2;
           }
-          goto LAB_00328dd8;
+          goto LAB_000178ba;
         }
         uVar2 = iVar1 - 0x8301;
-joined_r0x00328db2:
+joined_r0x00017894:
         if (2 < uVar2) {
-LAB_00328df8:
+LAB_000178da:
           iVar1 = -1;
-          goto LAB_00328e00;
+          goto LAB_000178e2;
         }
       }
     }
     else if (iVar1 != 0x8501) {
       if (iVar1 < 0x8502) {
         uVar2 = iVar1 - 0x8414;
-        goto joined_r0x00328db2;
+        goto joined_r0x00017894;
       }
       if (iVar1 != 0x8701) {
-        if (iVar1 == 0x8702) goto LAB_00328dd4;
-        if (iVar1 != 0x8601) goto LAB_00328df8;
+        if (iVar1 == 0x8702) goto LAB_000178b6;
+        if (iVar1 != 0x8601) goto LAB_000178da;
       }
     }
-LAB_00328dfe:
+LAB_000178e0:
     iVar1 = 5;
   }
-LAB_00328e00:
+LAB_000178e2:
   if (iVar1 == 6) {
-    FUN_00327c2c();
+    driver_bt_vendor_download_patch();
     return;
   }
-  iVar1 = FUN_00327eec();
+  iVar1 = driver_get_module();
   if (iVar1 == 0x8202) {
-LAB_00328ef4:
+LAB_000179d6:
     iVar1 = 2;
   }
   else if (iVar1 < 0x8203) {
     if (iVar1 < 0x800f) {
       if (iVar1 < 0x800c) {
         if (0x8008 < iVar1) {
-          if (0x800a < iVar1) goto LAB_00328f14;
+          if (0x800a < iVar1) goto LAB_000179f6;
           iVar1 = 4;
-          goto LAB_00328f1c;
+          goto LAB_000179fe;
         }
         if (iVar1 < 0x8007) {
           if (iVar1 == 0x8000) {
             iVar1 = 3;
-            goto LAB_00328f1c;
+            goto LAB_000179fe;
           }
-          if ((iVar1 < 0x8000) || (0x8002 < iVar1)) goto LAB_00328f14;
+          if ((iVar1 < 0x8000) || (0x8002 < iVar1)) goto LAB_000179f6;
         }
       }
       iVar1 = 1;
@@ -183,8 +181,8 @@ LAB_00328ef4:
       iVar1 = 6;
     }
     else if (iVar1 < 0x8102) {
-      if (iVar1 == 0x800f) goto LAB_00328f1a;
-      if (iVar1 != 0x80f1) goto LAB_00328f14;
+      if (iVar1 == 0x800f) goto LAB_000179fc;
+      if (iVar1 != 0x80f1) goto LAB_000179f6;
       iVar1 = 6;
     }
     else if (iVar1 == 0x8103) {
@@ -192,8 +190,8 @@ LAB_00328ef4:
     }
     else {
       if (0x8102 < iVar1) {
-        if (iVar1 == 0x8201) goto LAB_00328efc;
-        goto LAB_00328f14;
+        if (iVar1 == 0x8201) goto LAB_000179de;
+        goto LAB_000179f6;
       }
       iVar1 = 7;
     }
@@ -204,57 +202,57 @@ LAB_00328ef4:
         if (iVar1 < 0x8208) {
           if ((iVar1 < 0x8206) && (iVar1 != 0x8204)) {
             if (iVar1 < 0x8205) {
-LAB_00328ef0:
+LAB_000179d2:
               iVar1 = 3;
             }
             else {
-LAB_00328efc:
+LAB_000179de:
               iVar1 = 2;
             }
-            goto LAB_00328f1c;
+            goto LAB_000179fe;
           }
-          goto LAB_00328ef4;
+          goto LAB_000179d6;
         }
         uVar2 = iVar1 - 0x8301;
-joined_r0x00328ece:
+joined_r0x000179b0:
         if (2 < uVar2) {
-LAB_00328f14:
+LAB_000179f6:
           iVar1 = -1;
-          goto LAB_00328f1c;
+          goto LAB_000179fe;
         }
       }
     }
     else if (iVar1 != 0x8501) {
       if (iVar1 < 0x8502) {
         uVar2 = iVar1 - 0x8414;
-        goto joined_r0x00328ece;
+        goto joined_r0x000179b0;
       }
       if (iVar1 != 0x8701) {
-        if (iVar1 == 0x8702) goto LAB_00328ef0;
-        if (iVar1 != 0x8601) goto LAB_00328f14;
+        if (iVar1 == 0x8702) goto LAB_000179d2;
+        if (iVar1 != 0x8601) goto LAB_000179f6;
       }
     }
-LAB_00328f1a:
+LAB_000179fc:
     iVar1 = 5;
   }
-LAB_00328f1c:
+LAB_000179fe:
   if (iVar1 == 7) {
-    FUN_0032801c();
+    driver_bt_vendor_mct_download_patch();
     return;
   }
-  iVar1 = FUN_00327eec();
+  iVar1 = driver_get_module();
   if (iVar1 < 0x8208) {
     if (iVar1 < 0x8201) {
       if (iVar1 < 0x800b) {
         if (iVar1 < 0x8009) {
-          if (iVar1 < 0x8000) goto LAB_00329018;
+          if (iVar1 < 0x8000) goto LAB_00017afa;
           if (iVar1 < 0x8003) {
-LAB_00328fe8:
+LAB_00017aca:
             iVar1 = 1;
           }
           else {
-            if (iVar1 < 0x8007) goto LAB_00329018;
-LAB_00328fec:
+            if (iVar1 < 0x8007) goto LAB_00017afa;
+LAB_00017ace:
             iVar1 = 2;
           }
         }
@@ -266,8 +264,8 @@ LAB_00328fec:
         iVar1 = 2;
       }
       else if (iVar1 < 0x800f) {
-        if (iVar1 == 0x800c) goto LAB_00328fe8;
-        if (iVar1 != 0x800d) goto LAB_00329018;
+        if (iVar1 == 0x800c) goto LAB_00017aca;
+        if (iVar1 != 0x800d) goto LAB_00017afa;
         iVar1 = 2;
       }
       else if (iVar1 == 0x80f1) {
@@ -275,8 +273,8 @@ LAB_00328fec:
       }
       else {
         if (iVar1 != 0x8102) {
-          if (iVar1 == 0x800f) goto LAB_00328fec;
-          goto LAB_00329018;
+          if (iVar1 == 0x800f) goto LAB_00017ace;
+          goto LAB_00017afa;
         }
         iVar1 = 8;
       }
@@ -290,11 +288,11 @@ LAB_00328fec:
       if (0x8300 < iVar1) {
         if (iVar1 < 0x8304) {
           iVar1 = 6;
-          goto LAB_0032901e;
+          goto LAB_00017b00;
         }
-        if (iVar1 - 0x8410U < 3) goto LAB_00328ffc;
+        if (iVar1 - 0x8410U < 3) goto LAB_00017ade;
       }
-LAB_00329018:
+LAB_00017afa:
       iVar1 = 0;
     }
     else {
@@ -306,34 +304,34 @@ LAB_00329018:
   }
   else if (iVar1 < 0x8602) {
     if (iVar1 != 0x8416) {
-      if (iVar1 == 0x8501) goto LAB_00328fe8;
-      goto LAB_00329018;
+      if (iVar1 == 0x8501) goto LAB_00017aca;
+      goto LAB_00017afa;
     }
-LAB_00328ffc:
+LAB_00017ade:
     iVar1 = 5;
   }
   else {
-    if (1 < iVar1 - 0x8701U) goto LAB_00329018;
+    if (1 < iVar1 - 0x8701U) goto LAB_00017afa;
     iVar1 = 10;
   }
-LAB_0032901e:
+LAB_00017b00:
   if (iVar1 == 3) {
-    FUN_003283e4();
+    download_patch_rtl();
     return;
   }
-  iVar1 = FUN_00327ef0();
+  iVar1 = driver_get_module();
   if (iVar1 < 0x8208) {
     if (iVar1 < 0x8201) {
       if (iVar1 < 0x800b) {
         if (iVar1 < 0x8009) {
-          if (iVar1 < 0x8000) goto LAB_0032911a;
+          if (iVar1 < 0x8000) goto LAB_00017bfc;
           if (iVar1 < 0x8003) {
-LAB_003290ea:
+LAB_00017bcc:
             iVar1 = 1;
           }
           else {
-            if (iVar1 < 0x8007) goto LAB_0032911a;
-LAB_003290ee:
+            if (iVar1 < 0x8007) goto LAB_00017bfc;
+LAB_00017bd0:
             iVar1 = 2;
           }
         }
@@ -345,8 +343,8 @@ LAB_003290ee:
         iVar1 = 2;
       }
       else if (iVar1 < 0x800f) {
-        if (iVar1 == 0x800c) goto LAB_003290ea;
-        if (iVar1 != 0x800d) goto LAB_0032911a;
+        if (iVar1 == 0x800c) goto LAB_00017bcc;
+        if (iVar1 != 0x800d) goto LAB_00017bfc;
         iVar1 = 2;
       }
       else if (iVar1 == 0x80f1) {
@@ -354,8 +352,8 @@ LAB_003290ee:
       }
       else {
         if (iVar1 != 0x8102) {
-          if (iVar1 == 0x800f) goto LAB_003290ee;
-          goto LAB_0032911a;
+          if (iVar1 == 0x800f) goto LAB_00017bd0;
+          goto LAB_00017bfc;
         }
         iVar1 = 8;
       }
@@ -369,11 +367,11 @@ LAB_003290ee:
       if (0x8300 < iVar1) {
         if (iVar1 < 0x8304) {
           iVar1 = 6;
-          goto LAB_00329120;
+          goto LAB_00017c02;
         }
-        if (iVar1 - 0x8410U < 3) goto LAB_003290fe;
+        if (iVar1 - 0x8410U < 3) goto LAB_00017be0;
       }
-LAB_0032911a:
+LAB_00017bfc:
       iVar1 = 0;
     }
     else {
@@ -385,118 +383,117 @@ LAB_0032911a:
   }
   else if (iVar1 < 0x8602) {
     if (iVar1 != 0x8416) {
-      if (iVar1 == 0x8501) goto LAB_003290ea;
-      goto LAB_0032911a;
+      if (iVar1 == 0x8501) goto LAB_00017bcc;
+      goto LAB_00017bfc;
     }
-LAB_003290fe:
+LAB_00017be0:
     iVar1 = 5;
   }
   else {
-    if (1 < iVar1 - 0x8701U) goto LAB_0032911a;
+    if (1 < iVar1 - 0x8701U) goto LAB_00017bfc;
     iVar1 = 10;
   }
-LAB_00329120:
+LAB_00017c02:
   if (iVar1 == 9) {
-    iVar1 = FUN_00327b48();
+    iVar1 = driver_get_log_level();
     if (1 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_d8c88c11,0xcc68913b,0xed0a913b);
+      fprintf(stdout,"[GOC-D] download for Goc n78690%s","\n");
     }
-    FUN_00328274(1);
-    FUN_00327fe0();
+    set_check_type(1);
+    download_patch_nxp();
     return;
   }
-  iVar1 = FUN_00327eec();
+  iVar1 = driver_get_module();
   if (iVar1 < 0x8208) {
     if (0x8200 < iVar1) {
       iVar1 = 3;
-      goto LAB_00329242;
+      goto LAB_00017d24;
     }
     if (iVar1 < 0x800b) {
       if (0x8008 < iVar1) {
         iVar1 = 4;
-        goto LAB_00329242;
+        goto LAB_00017d24;
       }
       if (0x7fff < iVar1) {
         if (iVar1 < 0x8003) {
-LAB_0032920c:
+LAB_00017cee:
           iVar1 = 1;
-          goto LAB_00329242;
+          goto LAB_00017d24;
         }
         if (0x8006 < iVar1) {
-LAB_00329210:
+LAB_00017cf2:
           iVar1 = 2;
-          goto LAB_00329242;
+          goto LAB_00017d24;
         }
       }
     }
     else {
       if (iVar1 == 0x800e) {
         iVar1 = 2;
-        goto LAB_00329242;
+        goto LAB_00017d24;
       }
       if (iVar1 < 0x800f) {
-        if (iVar1 == 0x800c) goto LAB_0032920c;
+        if (iVar1 == 0x800c) goto LAB_00017cee;
         if (iVar1 == 0x800d) {
           iVar1 = 2;
-          goto LAB_00329242;
+          goto LAB_00017d24;
         }
       }
       else {
         if (iVar1 == 0x80f1) {
           iVar1 = 7;
-          goto LAB_00329242;
+          goto LAB_00017d24;
         }
         if (iVar1 == 0x8102) {
           iVar1 = 8;
-          goto LAB_00329242;
+          goto LAB_00017d24;
         }
-        if (iVar1 == 0x800f) goto LAB_00329210;
+        if (iVar1 == 0x800f) goto LAB_00017cf2;
       }
     }
   }
   else if (iVar1 < 0x8416) {
     if (0x8413 < iVar1) {
       iVar1 = 5;
-      goto LAB_00329242;
+      goto LAB_00017d24;
     }
     if (0x8300 < iVar1) {
       if (iVar1 < 0x8304) {
         iVar1 = 6;
-        goto LAB_00329242;
+        goto LAB_00017d24;
       }
-      if (iVar1 - 0x8410U < 3) goto LAB_00329220;
+      if (iVar1 - 0x8410U < 3) goto LAB_00017d02;
     }
   }
   else {
     if (iVar1 == 0x8601) {
       iVar1 = 9;
-      goto LAB_00329242;
+      goto LAB_00017d24;
     }
     if (iVar1 < 0x8602) {
       if (iVar1 == 0x8416) {
-LAB_00329220:
+LAB_00017d02:
         iVar1 = 5;
-        goto LAB_00329242;
+        goto LAB_00017d24;
       }
-      if (iVar1 == 0x8501) goto LAB_0032920c;
+      if (iVar1 == 0x8501) goto LAB_00017cee;
     }
     else if (iVar1 - 0x8701U < 2) {
       iVar1 = 10;
-      goto LAB_00329242;
+      goto LAB_00017d24;
     }
   }
   iVar1 = 0;
-LAB_00329242:
+LAB_00017d24:
   if (iVar1 == 10) {
-    FUN_00328274(3);
-    FUN_00327a04();
+    set_check_type(3);
+    download_patch_aic();
     return;
   }
-  iVar1 = FUN_00327b44();
+  iVar1 = driver_get_log_level();
   if (1 < iVar1) {
-    FUN_00328010(*_DAT_0cb28c22,0xec00926d,0xcc689265);
+    fprintf(stdout,"[GOC-D] no patch%s","\n");
   }
-  *_DAT_bc628c11 = 1;
+  patch_done = 1;
   return;
 }

@@ -1,41 +1,33 @@
-// 功能：功能未能确认；可见将 0x10 写入 iVar3 偏移 0x6e6c 处的操作。
+// 功能：功能未能确认。读取 0x80206dc4 的半字，写入 v1+0x0 指向的字节，按 v1 是否为零选择路径，调用 0x80041364。
 // 名称：FUN_8004421c
 // 地址：0x8004421c
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004421c(undefined1 param_1)
 
 {
-  byte bVar1;
-  byte *pbVar2;
+  byte *pbVar1;
+  byte bVar2;
   int iVar3;
-  byte bVar4;
-  int iVar5;
-  uint uVar6;
-  undefined4 unaff_retaddr;
 
   FUN_80041364(param_1,1);
-  iVar3 = FUN_800412c0();
-  *DAT_80201448 = (char)*(undefined2 *)(iVar3 + 0x6dc4);
-  pbVar2 = DAT_8020144c;
-  *DAT_8020144c = *DAT_8020144c & 0xf8 | 5;
-  bVar1 = *(byte *)(iVar3 + 0x51d5);
-  uVar6 = (uint)bVar1;
-  bVar4 = bVar1 & 0x80;
-  if ((bVar1 & 0x80) == 0) {
-    *(undefined1 *)(iVar3 + 0x6e6c) = 0x10;
-    *(undefined1 *)(iVar3 + 0x6e6d) = 0x18;
+  FUN_800412c0(param_1,1);
+  *puRam80201448 = (char)uRam80206dc4;
+  pbVar1 = pbRam8020144c;
+  *pbRam8020144c = *pbRam8020144c & 0xf8 | 5;
+  bVar2 = bRam802051d5 & 0x80;
+  if ((bRam802051d5 & 0x80) == 0) {
+    uRam80206e6c = 0x10;
+    cRam80206e6d = '\x18';
   }
   else {
-    iVar5 = (int)(uVar6 & 0x1f) >> 3;
-    uVar6 = iVar5 << 3;
-    *(char *)(iVar3 + 0x6e6d) = ((char)iVar5 + '\x01') * '\b';
-    *(char *)(iVar3 + 0x6e6c) = (char)uVar6;
-    bVar4 = bVar1 & 7 | (*(byte *)(iVar3 + 0x51d2) >> 5) << 3;
+    iVar3 = (int)(bRam802051d5 & 0x1f) >> 3;
+    cRam80206e6d = ((char)iVar3 + '\x01') * '\b';
+    uRam80206e6c = (undefined1)(iVar3 << 3);
+    bVar2 = bRam802051d5 & 7 | (bRam802051d2 >> 5) << 3;
   }
-  *pbVar2 = bVar4;
-  FUN_800441bc(param_1,pbVar2,uVar6,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  *pbVar1 = bVar2;
+  FUN_800441bc(param_1);
   return;
 }

@@ -1,51 +1,48 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。向 0x8012f800 写入字节，向 0x8012f811 写入字节，比较 v0 与 1029，通过 0x8011231c 的字面量 0x80111cc5 转交处理。
 // 名称：FUN_8011227c
 // 地址：0x8011227c
 // 组件：realtek-bt-chip-1
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，MIPS16 带延迟槽
 
-void FUN_8011227c(ushort *param_1)
+undefined4 FUN_8011227c(ushort *param_1)
 
 {
   ushort uVar1;
   byte bVar2;
   code *pcVar3;
-  code *UNRECOVERED_JUMPTABLE;
-  undefined2 local_10;
+  undefined2 uStack_10;
 
   uVar1 = *param_1;
   if (uVar1 == 0x405) {
-    (*DAT_8011231c)();
-    *DAT_80112320 = 1;
-    pcVar3 = DAT_80112324;
+    (*pcRam8011231c)();
+    *puRam80112320 = 1;
+    pcVar3 = pcRam80112324;
   }
   else {
     if (uVar1 < 0x406) {
-      if (uVar1 == 0x401) {
-        bVar2 = (byte)*DAT_8011230c;
-        if (*(char *)(DAT_80112310 + 0x10) == '\0') {
-          bVar2 = bVar2 | 0x14;
-        }
-        else {
-          bVar2 = bVar2 & 0xeb;
-        }
-        local_10 = CONCAT11((char)((ushort)*DAT_8011230c >> 8),bVar2);
-        (*(code *)*DAT_80112314)(0x120,local_10);
+      if (uVar1 != 0x401) {
+        return 0;
       }
-      goto LAB_80112302;
+      bVar2 = (byte)*puRam8011230c;
+      if (*(char *)(iRam80112310 + 0x10) == '\0') {
+        bVar2 = bVar2 | 0x14;
+      }
+      else {
+        bVar2 = bVar2 & 0xeb;
+      }
+      uStack_10 = CONCAT11((char)((ushort)*puRam8011230c >> 8),bVar2);
+      (*(code *)*puRam80112314)(0x120,uStack_10);
+      return 0;
     }
     if (uVar1 != 0x419) {
       if (uVar1 == 0xc3f) {
-        *DAT_80112318 = 1;
+        *puRam80112318 = 1;
+        return 0;
       }
-      goto LAB_80112302;
+      return 0;
     }
-    pcVar3 = DAT_8011231c;
+    pcVar3 = pcRam8011231c;
   }
   (*pcVar3)();
-LAB_80112302:
-                    /* WARNING: Could not recover jumptable at 0x80112306. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
-  return;
+  return 0;
 }

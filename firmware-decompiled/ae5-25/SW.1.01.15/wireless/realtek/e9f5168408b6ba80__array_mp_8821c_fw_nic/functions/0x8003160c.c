@@ -1,48 +1,40 @@
-// 功能：功能未能确认；可见对 func_0x8003d7fc 的调用。
+// 功能：功能未能确认。向 0x8020453e 写入字节，向 0x8020455f 写入字节，调用 0x801029b8。
 // 名称：FUN_8003160c
 // 地址：0x8003160c
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-code * FUN_8003160c(void)
+// 执行地址 0x8010160c。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_8003160c(void)
 
 {
-  int iVar1;
-  byte extraout_v1;
-  undefined4 uVar2;
-  undefined *puVar3;
-  undefined4 unaff_retaddr;
-
-  (*DAT_8020724c)(&DAT_8020453c,0,0x70);
-  DAT_8020453e = FUN_800329b8();
-  DAT_8020454c = 0x10;
-  DAT_80204552 = 5;
-  DAT_8020454a = 1;
-  DAT_8020455e = DAT_80204563 + '\x04';
-  DAT_8020455f = 0x10;
-  DAT_8020454b = 1;
-  uVar2 = 0;
-  FUN_801015e4(0);
-  FUN_80032394(2,uVar2);
-  FUN_80032394(1,0xc);
-  puVar3 = &DAT_80200000;
-  FUN_80032394(&DAT_80200000,0xc);
-  func_0x8003d7fc(puVar3 + 0x4550,0);
-  DAT_802045ad = 0xf;
-  DAT_802045ae = extraout_v1 & 1 | 0x28;
-  DAT_802045af = 7;
-  DAT_802045ac = 1;
-  DAT_8020455e = DAT_80204563 + '\x04';
-  DAT_8020455f = 0x10;
-  uVar2 = 0;
-  FUN_800326b8(0);
-  FUN_80034540(1,uVar2);
-  FUN_80034540(2,0);
-  FUN_80034540(3,0);
-  FUN_80034540(4,0);
-  iVar1 = FUN_80034540();
-  **(byte **)(iVar1 + -0x1c8c) = **(byte **)(iVar1 + -0x1c8c) & 0xf8;
-  (*DAT_80207278)(0xff,0,0,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
-  return FUN_80100000;
+  (*pcRam8020724c)(0x8020453c,0,0x70);
+  FUN_801029b8();
+  uRam8020453e = 2;
+  uRam8020454c = 0x10;
+  uRam80204552 = 5;
+  uRam8020454a = 1;
+  cRam8020455e = cRam80204563 + '\x04';
+  uRam8020455f = 0x10;
+  uRam8020454b = 1;
+  FUN_800315e4();
+  FUN_80102394(0,0);
+  FUN_80102394(2,0xc);
+  FUN_80102394(1,0xc);
+  FUN_8010d7fc(0x80204550,0);
+  uRam802045ad = 0xf;
+  bRam802045ae = bRam802045ae & 1 | 0x28;
+  uRam802045af = 7;
+  uRam802045ac = 1;
+  cRam8020455e = cRam80204563 + '\x04';
+  uRam8020455f = 0x10;
+  FUN_801026b8(1);
+  FUN_80104540(0,0);
+  FUN_80104540(1,0);
+  FUN_80104540(2,0);
+  FUN_80104540(3,0);
+  FUN_80104540(4,0);
+  *pbRam8003e374 = *pbRam8003e374 & 0xf8;
+  (*pcRam80207278)(0xff,0,0);
+  return;
 }

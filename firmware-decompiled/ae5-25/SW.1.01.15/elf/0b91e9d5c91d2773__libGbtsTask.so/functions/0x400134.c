@@ -1,46 +1,52 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x29596，校验模式和两项长度范围及大小关系，合法时更新记录并调度 0x346fe，最后经表槽回送状态。
 // 名称：FUN_00400134
 // 地址：0x400134
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x29596 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00400134(undefined2 *param_1)
 
 {
   byte bVar1;
-  undefined2 uVar2;
-  undefined1 *puVar3;
-  undefined1 *puVar4;
-  undefined4 uVar5;
+  byte bVar2;
+  undefined2 uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint *puVar6;
+  undefined4 uVar7;
 
-  uVar2 = *param_1;
+  puVar6 = _DAT_00029754;
+  uVar3 = *param_1;
   bVar1 = *(byte *)((int)param_1 + 3);
-  puVar3 = *(undefined1 **)(param_1 + 2);
-  puVar4 = *(undefined1 **)(param_1 + 4);
-  uVar5 = 0x12;
-  if (((((bVar1 < 2) && ((undefined1 *)0x3 < puVar3)) && (puVar3 < &DAT_ffff0002)) &&
-      (((undefined1 *)0x3 < puVar4 && (puVar4 < (undefined1 *)0xffffff01)))) &&
-     ((puVar4 <= puVar3 && (*(byte *)(param_1 + 6) < 4)))) {
-    uVar5 = 0;
-    if (((~DAT_07c80010 & 0x81) == 0) && (DAT_08c40002 != '\x01')) {
-      uVar5 = 0xc;
+  uVar4 = *(uint *)(param_1 + 2);
+  uVar5 = *(uint *)(param_1 + 4);
+  uVar7 = 0x12;
+  bVar2 = *(byte *)(param_1 + 6);
+  if (((((bVar1 < 2) && (3 < uVar4)) && (uVar4 <= _DAT_00029750)) &&
+      ((3 < uVar5 && (uVar5 <= (uint)((int)_DAT_00029750 >> 8))))) &&
+     ((uVar5 <= uVar4 && (bVar2 < 4)))) {
+    uVar7 = 0;
+    if (((~*(byte *)(_DAT_00029720 + 0x10) & 0x81) == 0) && (*(char *)(_DAT_00029724 + 2) != '\x01')
+       ) {
+      uVar7 = 0xc;
     }
     else {
-      DAT_08200109 = *(undefined1 *)((int)param_1 + 0xd);
-      _DAT_082000ff = puVar4;
-      _DAT_08200103 = puVar3;
-      DAT_08200107 = *(byte *)(param_1 + 6);
-      DAT_08200108 = bVar1;
-      thunk_EXT_FUN_48fb100a(0x8e200000,0x48);
-      FUN_0040b2fc(&DAT_8e380005,bVar1,puVar3,puVar4,0);
-      if (_DAT_8e380009 == 0) {
-        _DAT_8e380009 = 1;
+      *(byte *)((int)_DAT_00029754 + 9) = bVar1;
+      puVar6[1] = uVar4;
+      *puVar6 = uVar5;
+      *(byte *)(puVar6 + 2) = bVar2;
+      *(undefined1 *)((int)puVar6 + 10) = *(undefined1 *)((int)param_1 + 0xd);
+      func_0x00020c80(_DAT_00029758,0x48);
+      FUN_0040b2fc(_DAT_0002975c,bVar1,uVar4,uVar5,0);
+      if (*(int *)(_DAT_00029758 + 4) == 0) {
+        *(undefined4 *)(_DAT_00029758 + 4) = 1;
       }
-      FUN_0040b29c(&DAT_8e380005);
+      FUN_0040b29c(_DAT_00029758);
     }
   }
-  (*_DAT_52700005)(uVar5,uVar2);
+  (*(code *)*_DAT_00029760)(uVar7,uVar3);
   return;
 }

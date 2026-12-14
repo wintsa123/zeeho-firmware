@@ -1,19 +1,14 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：根据 RSSI 进入或解除限制条件，更新速率限制状态。
 // 名称：FUN_80052550
 // 地址：0x80052550
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x800525d8) overlaps instruction at (ram,0x800525d4)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80052550(uint param_1,uint param_2,uint param_3,char param_4)
 
 {
-  code *pcVar1;
+  undefined4 uVar1;
   int iVar2;
-  code *UNRECOVERED_JUMPTABLE;
 
   param_2 = param_2 & 0xff;
   param_3 = param_3 & 0xff;
@@ -23,14 +18,21 @@ void FUN_80052550(uint param_1,uint param_2,uint param_3,char param_4)
   else {
     iVar2 = param_2 - param_3;
   }
-  if ((2 < iVar2) || (param_4 != '\0')) {
-    iVar2 = (param_1 & 0xff) * 0x30;
-    pcVar1 = (code *)(*DAT_80200174)(iVar2 + -0x7fdf89df,0xff,2);
-    (*pcVar1)(iVar2 + -0x7fdf89dd,0,2);
+  if ((iVar2 < 3) && (param_4 == '\0')) {
+    if ((uRam80207228 & 0x800) == 0) {
+      return;
+    }
+    uVar1 = 0x8020212c;
   }
-  FUN_8005062c();
-                    /* WARNING: Could not recover jumptable at 0x800525e0. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  else {
+    iVar2 = (param_1 & 0xff) * 0x30;
+    (*pcRam80200174)(iVar2 + -0x7fdf89df,0xff,2);
+    (*pcRam80200174)(iVar2 + -0x7fdf89dd,0,2);
+    if ((uRam80207228 & 0x800) == 0) {
+      return;
+    }
+    uVar1 = 0x80202120;
+  }
+  FUN_8005062c(uVar1);
   return;
 }

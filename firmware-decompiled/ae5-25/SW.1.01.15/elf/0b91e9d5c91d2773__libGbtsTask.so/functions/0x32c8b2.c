@@ -1,11 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0xb394，检查数据库文件是否存在，成功打开后分三次写入 4 字节记录并关闭。
 // 名称：FUN_0032c8b2
 // 地址：0x32c8b2
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x1b394。
 void FUN_0032c8b2(void)
 
 {
@@ -14,30 +13,29 @@ void FUN_0032c8b2(void)
   undefined4 local_18;
   undefined4 local_14 [2];
 
-  iVar1 = FUN_00327bcc(0x696ca23,0);
+  iVar1 = access((char *)&DAT_001315b4,0);
   if (iVar1 == 0) {
-    iVar1 = FUN_00327674(0x852eca4f,2);
+    iVar1 = open((char *)&DAT_001315b4,2);
     if (iVar1 == -1) {
-      iVar1 = FUN_00327b48();
+      iVar1 = driver_get_log_level();
       if (0 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_edb787bc,0xb542c917,0x67aec913);
+        fprintf(stderr,"[GOC-E] create file error\n%s","");
       }
     }
     else {
       local_14[0] = 0xfffa1234;
       local_18 = 0;
       local_1c = 0xfafd4567;
-      FUN_00327b9c(iVar1,local_14,4);
-      FUN_00327b98(iVar1,&local_18,4);
-      FUN_00327b98(iVar1,&local_1c);
-      FUN_00327f38(iVar1);
+      write(iVar1,local_14,4);
+      write(iVar1,&local_18,4);
+      write(iVar1,&local_1c,4);
+      close(iVar1);
     }
   }
   else {
-    iVar1 = FUN_00327b44();
+    iVar1 = driver_get_log_level();
     if (0 < iVar1) {
-      FUN_00328010(*_DAT_5e5d87cd,0x67c4c8e5,0x95f0c8dc);
+      fprintf(stderr,"[GOC-E] file not access%s","\n");
     }
   }
   return;

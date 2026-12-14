@@ -1,20 +1,19 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x1472c，向已保存的串口描述符写指定长度，实际写入量不符时按日志级别记录差异。
 // 名称：FUN_00335c4a
 // 地址：0x335c4a
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-void FUN_00335c4a(undefined4 param_1,int param_2)
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x2472c。
+void FUN_00335c4a(void *param_1,size_t param_2)
 
 {
+  size_t param3;
   int iVar1;
-  int iVar2;
 
-  iVar1 = FUN_00327b98(_DAT_06975c6e,param_1,param_2);
-  if ((iVar1 != param_2) && (iVar2 = FUN_00327b48(), 0 < iVar2)) {
-    FUN_00328010(*_DAT_bd095c66,0xe9605c8a,param_2,iVar1,0xf1c15c7c);
+  param3 = write(DAT_00131288,param_1,param_2);
+  if ((param3 != param_2) && (iVar1 = driver_get_log_level(), 0 < iVar1)) {
+    fprintf(stderr,"[GOC-E] towrite : %d,written:%d\n%s",param_2,param3,"");
   }
   return;
 }

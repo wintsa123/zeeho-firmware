@@ -1,19 +1,33 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：按 0x802044d2 的低两位及阶段字段选择通知路径，必要时把 0x802044d6 的值 12 或 4 映射为事件 8 或 0。
 // 名称：FUN_801097d4
 // 地址：0x801097d4
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Control flow encountered bad instruction data */
-
+// 执行地址 0x800397d4。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_801097d4(void)
 
 {
-  if (((((DAT_802044d2 & 1) != 0) && (DAT_802044d5 != '\x04')) && (DAT_802044d6 != '\x02')) &&
-     ((DAT_802044d2 & 2) == 0)) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-    halt_baddata();
+  undefined4 uVar1;
+
+  if ((((bRam802044d2 & 1) != 0) && (cRam802044d5 != '\x04')) && (cRam802044d6 != '\x02')) {
+    if ((bRam802044d2 & 2) == 0) {
+      (*pcRam80207278)(0xff,0xff,0xff);
+      FUN_801012d8();
+      if (cRam802044d6 == '\f') {
+        uVar1 = 8;
+      }
+      else {
+        if (cRam802044d6 != '\x04') {
+          return;
+        }
+        uVar1 = 0;
+      }
+      (*pcRam80207428)(uVar1,0,0);
+    }
+    else {
+      FUN_801015b4();
+    }
   }
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

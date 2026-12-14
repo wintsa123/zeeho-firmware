@@ -1,11 +1,11 @@
-// 功能：返回表达式 &DAT_80200000 的值。
+// 功能：读取指针槽 0x80201880 所指的数据并返回。
 // 名称：FUN_80045b88
 // 地址：0x80045b88
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-undefined * FUN_80045b88(void)
+undefined2 FUN_80045b88(void)
 
 {
-  return &DAT_80200000;
+  return *puRam80201880;
 }

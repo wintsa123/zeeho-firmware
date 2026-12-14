@@ -1,26 +1,22 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x8003e420 的字，写入 v1+0x0 指向的字，按 v0 是否为零选择路径，经 0x802074b4 回调。
 // 名称：FUN_801066a4
 // 地址：0x801066a4
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x800366a4。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_801066a4(void)
 
 {
   uint uVar1;
-  code *UNRECOVERED_JUMPTABLE;
+  int iVar2;
   undefined1 auStack_10 [8];
 
-  uVar1 = _DAT_8003e310;
-  *_DAT_8003e420 = *_DAT_8003e420 | _DAT_8003e310;
-  if (DAT_802074b4 == 0) {
-    (*(code *)0x0)(0x41d,0x10,0,5000,auStack_10);
-    *_DAT_8003e36c = *_DAT_8003e36c | uVar1;
+  uVar1 = uRam8003e310;
+  *puRam8003e420 = *puRam8003e420 | uRam8003e310;
+  iVar2 = (*pcRam802074b4)(0x41d,0x10,0,5000,auStack_10);
+  if (iVar2 == 0) {
+    *puRam8003e36c = *puRam8003e36c | uVar1;
   }
-                    /* WARNING: Could not recover jumptable at 0x801066f0. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

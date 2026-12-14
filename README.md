@@ -2,7 +2,7 @@
 
 # AE5i 原厂固件，仅供学习，不做任何买卖。
 
-正文 359,383 · 未确认 160,365 · 截断正文 335 · 无正文 141 · 候选 3,398 · 原始警告 6,386 · 已解释 9 · 剩余疑点 6,377
+正文 359,607 · 未确认 156,668 · 截断正文 28 · 无正文 0 · 候选 3,197 · 原始警告 6,397 · 已解释 1,851 · 剩余疑点 4,546
 
 AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:32:16e、NDS32:LE:32:default
 
@@ -12,13 +12,15 @@ AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:3
 
 | 目录 | 职责或入口线索 | 正文 | 未确认 | 截断正文 | 无正文 | 候选 | 原始警告 | 已解释 | 剩余疑点 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [firmware-decompiled](firmware-decompiled/README.md) | 原厂反编译 | 359383 | 160365 | 335 | 141 | 3398 | 6386 | 9 | 6377 |
+| [firmware-decompiled](firmware-decompiled/README.md) | 原厂反编译 | 359607 | 156668 | 28 | 0 | 3197 | 6397 | 1851 | 4546 |
 
 用 `rg -n "待确认|截断|unresolved" -g README.md .` 找到待复核项。
 
 [版本导航](firmware-decompiled/ae5-25/README.md) · [生成与校验工具](index_readmes.py)
 
 [主固件入口复核](firmware-decompiled/ae5-25/SW.1.01.15/firmware/recovery.md) · [诊断表](firmware-decompiled/function-diagnostics.tsv)
+
+[蓝牙内嵌载荷](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md) · [Realtek 无线载荷](firmware-decompiled/ae5-25/SW.1.01.15/wireless/realtek/realtek-review.md)
 
 “未确认”统计已有正文但功能尚未核实的项。“已解释”和“剩余疑点”只统计控制流警告。误识别地址保留在组件页和诊断表中。
 

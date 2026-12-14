@@ -1,28 +1,29 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。比较 s0 与 1，调用 0x800426d4。
 // 名称：FUN_80043cc0
 // 地址：0x80043cc0
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80043cc0(char param_1,undefined1 param_2)
 
 {
-  int in_v0;
-  code *UNRECOVERED_JUMPTABLE;
+  int iVar1;
 
-  if (in_v0 == 0) {
-    if (param_1 == '\x01') {
-      FUN_80043ac0(0,1,param_2);
-    }
-    else {
+  iVar1 = FUN_800426d4();
+  if (iVar1 == 0) {
+    if (param_1 != '\x01') {
       FUN_800429e0(param_2);
+      return;
     }
+    FUN_80043ac0(4,1,param_2);
   }
   else {
-    FUN_800426d4();
+    if (param_1 == '\0') {
+      FUN_8004fa5c();
+      return;
+    }
+    FUN_8004f9f4();
   }
-                    /* WARNING: Could not recover jumptable at 0x80043d08. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  FUN_800405bc(0);
   return;
 }

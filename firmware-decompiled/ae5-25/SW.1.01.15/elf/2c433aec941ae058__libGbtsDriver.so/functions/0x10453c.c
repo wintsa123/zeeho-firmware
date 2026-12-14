@@ -1,66 +1,71 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x3eebc，读取消息 +4 和关联对象的 +0x1d 模式，按条件调用编号 7 通知并回收消息，或转交原处理。
 // 名称：FUN_0010453c
 // 地址：0x10453c
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x3eebc 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0010453c(int param_1,int param_2)
 
 {
-  uint uVar1;
-  bool bVar2;
+  undefined4 *puVar1;
+  uint uVar2;
+  bool bVar3;
 
+  puVar1 = _DAT_0003f030;
   if (param_2 == 0) {
-    (*(code *)0xfc)(0,0x11b,1,0x85);
-    thunk_EXT_FUN_10002b7e();
+    (*(code *)*_DAT_0003f034)(0,0x11b,1,0x85);
+    func_0x000553f8();
     return;
   }
-  uVar1 = (uint)*(byte *)(param_2 + 4);
-  bVar2 = *(char *)(*(int *)(param_1 + 0x164) + 0x1d) == '\0';
-  if (uVar1 == 8) {
-switchD_0010456e_caseD_0:
-    if (bVar2) goto LAB_001045f2;
+  uVar2 = (uint)*(byte *)(param_2 + 4);
+  bVar3 = *(char *)(*(int *)(param_1 + 0x164) + 0x1d) == '\0';
+  if (uVar2 == 8) {
+LAB_0003ef32:
+    if (bVar3) goto LAB_0003ef72;
   }
   else {
-    if (8 < uVar1) {
-      if (uVar1 == 0x10) goto switchD_0010456e_caseD_4;
-      if (uVar1 < 0x11) {
-        if (uVar1 != 10) {
-          if (uVar1 == 0xe) goto switchD_0010456e_caseD_4;
-          goto switchD_0010456e_caseD_2;
+    if (8 < uVar2) {
+      if (uVar2 == 0x10) goto LAB_0003ef2c;
+      if (uVar2 < 0x11) {
+        if (uVar2 != 10) {
+          if (uVar2 == 0xe) goto LAB_0003ef2c;
+          goto LAB_0003ef36;
         }
       }
       else {
-        if (uVar1 == 0x17) goto switchD_0010456e_caseD_4;
-        if (uVar1 != 0x18) goto switchD_0010456e_caseD_2;
+        if (uVar2 == 0x17) goto LAB_0003ef2c;
+        if (uVar2 != 0x18) goto LAB_0003ef36;
       }
-      goto switchD_0010456e_caseD_0;
+      goto LAB_0003ef32;
     }
-    switch(uVar1) {
+    switch(uVar2) {
     case 0:
     case 1:
     case 3:
-      goto switchD_0010456e_caseD_0;
+      goto LAB_0003ef32;
     default:
       break;
     case 4:
     case 5:
-switchD_0010456e_caseD_4:
-      if (!bVar2) goto LAB_001045f2;
+LAB_0003ef2c:
+      if (!bVar3) goto LAB_0003ef72;
     }
   }
-switchD_0010456e_caseD_2:
-  if (uVar1 == 0xc) {
+LAB_0003ef36:
+  if (uVar2 == 0xc) {
     if (((*(char *)(param_2 + 5) == '\a') && (*(short *)(param_2 + 6) == 0x30)) &&
-       (*(short *)(param_2 + 8) == 0x3107)) goto LAB_00104604;
+       (*(ushort *)(param_2 + 8) == _DAT_0003f024)) goto LAB_0003ef84;
   }
-  if ((&LAB_00056faa_1)[uVar1] != (*(byte *)(param_2 + 3) & 0x1f)) {
-LAB_001045f2:
-    (*(code *)Elf32_Ehdr_00010000.e_ident_magic_str)(param_1,7,uVar1,0);
-    (*(code *)0x3b)(param_2);
+  if (*(byte *)(_DAT_0003f028 + uVar2) != (*(byte *)(param_2 + 3) & 0x1f)) {
+LAB_0003ef72:
+    (*(code *)*_DAT_0003f02c)(param_1,7,uVar2,0);
+    (*(code *)*puVar1)(param_2);
     return;
   }
-LAB_00104604:
-  thunk_EXT_FUN_10071e14(param_1,param_2);
+LAB_0003ef84:
+  func_0x00055f08(param_1,param_2);
   return;
 }

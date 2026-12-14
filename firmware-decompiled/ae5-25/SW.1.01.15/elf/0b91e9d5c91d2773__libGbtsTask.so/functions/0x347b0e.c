@@ -1,54 +1,26 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x265f0，计算 32 位带符号除法，先按绝对值做逐位比较和减法再恢复商的符号。除数为零时调用 raise(8)。
 // 名称：FUN_00347b0e
 // 地址：0x347b0e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Thumb 移位分派与逐位比较，按指令手工还原等效伪 C
 
-ulonglong FUN_00347b0e(uint param_1,uint param_2)
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x365f0。
+uint FUN_00347b0e(uint dividend, uint divisor)
 {
-  uint uVar1;
-  uint uVar2;
-  uint uVar3;
-  ulonglong uVar4;
-
-  if (param_2 == 0) {
-    uVar2 = FUN_00327e78(8);
-    return (ulonglong)uVar2;
-  }
-  uVar3 = param_1 ^ param_2;
-  uVar2 = param_2;
-  if ((int)param_2 < 0) {
-    uVar2 = -param_2;
-  }
-  if (uVar2 - 1 == 0) {
-    if ((int)param_2 < 0) {
-      param_1 = -param_1;
+  if (divisor == 0) return raise(8);
+  uint magnitude = (int)divisor < 0 ? -divisor : divisor;
+  uint rest = (int)dividend < 0 ? -dividend : dividend;
+  uint quotient = 0;
+  if (rest >= magnitude) {
+    // 内层 0x26630 按 CLZ 差跳到 32 个等长比较段之一。
+    for (int shift = LZCOUNT(magnitude) - LZCOUNT(rest); shift >= 0; --shift) {
+      uint unit = magnitude << shift;
+      quotient <<= 1;
+      if (rest >= unit) {
+        rest -= unit;
+        quotient |= 1;
+      }
     }
-    return CONCAT44(uVar2,param_1);
   }
-  uVar1 = param_1;
-  if ((int)param_1 < 0) {
-    uVar1 = -param_1;
-  }
-  if (uVar2 < uVar1) {
-    if ((uVar2 & uVar2 - 1) != 0) {
-                    /* WARNING: Could not recover jumptable at 0x00347b4e. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-      uVar4 = (*(code *)(&UNK_00347b58 + (0x1f - (LZCOUNT(uVar2) - LZCOUNT(uVar1))) * 0x10))(0);
-      return uVar4;
-    }
-    uVar1 = uVar1 >> (0x1fU - LZCOUNT(uVar2) & 0xff);
-    if ((int)uVar3 < 0) {
-      uVar1 = -uVar1;
-    }
-    return CONCAT44(uVar2,uVar1);
-  }
-  if (uVar1 < uVar2) {
-    param_1 = 0;
-  }
-  if (uVar1 == uVar2) {
-    param_1 = (int)uVar3 >> 0x1f | 1;
-  }
-  return CONCAT44(uVar2,param_1);
+  return (int)(dividend ^ divisor) < 0 ? -quotient : quotient;
 }

@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x438f4，申请 0x8c 字节临时记录，通过 0x14740 槽填充对象列表，逐项计算结果后释放记录。
 // 名称：FUN_0041a492
 // 地址：0x41a492
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x438f4 独立重导。绝对地址使用载荷坐标，未定型寄存器和栈参数仍需复核。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0041a492(int param_1,undefined4 param_2)
@@ -25,15 +26,15 @@ undefined4 FUN_0041a492(int param_1,undefined4 param_2)
   uint uVar13;
   uint uVar14;
   int iVar15;
-  uint local_44;
+  uint uStack_44;
 
-  pbVar5 = (byte *)(*_DAT_47400001)(0x8c);
+  pbVar5 = (byte *)(*(code *)*_DAT_00043b44)(0x8c);
   if (pbVar5 != (byte *)0x0) {
     uVar12 = 0;
     cVar4 = '\x14';
     uVar13 = 0;
     uVar14 = 0;
-    (*_DAT_17780001)(pbVar5,*(undefined4 *)(param_1 + 0x164),param_2);
+    (*(code *)*_DAT_00043b48)(pbVar5,*(undefined4 *)(param_1 + 0x164),param_2);
     uVar10 = (uint)*pbVar5;
     if (uVar10 != 0) {
       puVar6 = (ushort *)(pbVar5 + 4);
@@ -57,19 +58,19 @@ undefined4 FUN_0041a492(int param_1,undefined4 param_2)
       uVar10 = (uint)bVar1;
       uVar11 = (uint)*(ushort *)(pbVar5 + uVar10 * 6 + 4);
       if (uVar11 < 0x21) {
-        local_44 = 0;
+        uStack_44 = 0;
         uVar2 = *(ushort *)(pbVar5 + uVar10 * 6 + 6);
         if (uVar2 != 0) {
           uVar3 = *(ushort *)(pbVar5 + uVar10 * 6 + 2);
           do {
-            thunk_EXT_FUN_b403100a(uVar3 + local_44,uVar11);
+            func_0x00055404(uVar3 + uStack_44,uVar11);
             for (uVar9 = (uint)extraout_r1; uVar9 < uVar8; uVar9 = uVar11 + uVar9 & 0xffff) {
               uVar7 = 1 << (uVar9 & 0xff);
               uVar12 = uVar12 | uVar7;
               uVar13 = uVar13 | (int)uVar7 >> 0x1f;
             }
-            local_44 = local_44 + 1 & 0xffff;
-          } while (local_44 < uVar2);
+            uStack_44 = uStack_44 + 1 & 0xffff;
+          } while (uStack_44 < uVar2);
         }
       }
       *pbVar5 = bVar1 - 1;
@@ -101,7 +102,7 @@ undefined4 FUN_0041a492(int param_1,undefined4 param_2)
       cVar4 = cVar4 + -2;
     }
     if (pbVar5 != (byte *)0x0) {
-      (*_DAT_17780001)();
+      (*(code *)*_DAT_00043b4c)();
     }
     if ('\x05' < cVar4) {
       return 5;

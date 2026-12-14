@@ -1,69 +1,53 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：bcm88335 补丁 0xd30a6，以第二参数 +3 的值索引 8 项 TBB 表，分组调用不同处理函数，越界时把首字节置为 0x12。
 // 名称：FUN_003d4828
 // 地址：0x3d4828
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Control flow encountered bad instruction data */
+// 按 0xfc4c 的目标地址拼接 bcm88335 补丁 0xd30a6。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void FUN_003d4828(undefined1 *param_1,uint param_2)
+void FUN_003d4828(char *param_1,int param_2)
 
 {
-  uint extraout_r1;
-  uint extraout_r1_00;
-  uint extraout_r1_01;
-  uint extraout_r1_02;
-  uint extraout_r1_03;
-  undefined4 in_r12;
-  undefined4 extraout_r12;
-  undefined4 extraout_r12_00;
-  undefined4 extraout_r12_01;
-  undefined4 extraout_r12_02;
-  undefined4 extraout_r12_03;
-  undefined4 in_cr15;
+  char cVar1;
+  char *pcVar2;
 
+  pcVar2 = _DAT_000d3194;
   switch(*(undefined1 *)(param_2 + 3)) {
   case 0:
-    DAT_200eac00 = *(byte *)(param_2 + 4);
-    param_2 = (uint)DAT_200eac00;
-    param_1[0xf] = DAT_200eac00;
-    param_1[3] = 2;
+    cVar1 = *(char *)(param_2 + 4);
+    *_DAT_000d3194 = cVar1;
+    param_1[0xf] = cVar1;
+    param_1[3] = '\x02';
     break;
   case 1:
-    func_0x0052791a(param_1);
-    param_2 = extraout_r1;
-    in_r12 = extraout_r12;
+    func_0x00226198(param_1);
     break;
   case 2:
-    func_0x00528210(param_1);
-    param_2 = extraout_r1_00;
-    in_r12 = extraout_r12_00;
+    func_0x00226a8e(param_1);
     break;
   case 3:
   case 4:
-    DAT_200eac01 = 1;
-    func_0x00528298(param_1);
-    DAT_200eac01 = 0;
-    param_2 = extraout_r1_01;
-    in_r12 = extraout_r12_01;
+    _DAT_000d3194[1] = '\x01';
+    func_0x00226b16(param_1);
+    pcVar2[1] = '\0';
     break;
   case 5:
-    func_0x005283a0(param_1);
-    param_2 = extraout_r1_02;
-    in_r12 = extraout_r12_02;
+    func_0x00226c1e(param_1);
     break;
   case 6:
   case 7:
-    DAT_200eac02 = 1;
-    func_0x005283a0(param_1);
-    DAT_200eac02 = 0;
-    param_2 = extraout_r1_03;
-    in_r12 = extraout_r12_03;
+    _DAT_000d3194[2] = '\x01';
+    func_0x00226c1e(param_1);
+    pcVar2[2] = '\0';
     break;
   default:
-    *param_1 = 0x12;
+    *param_1 = '\x12';
   }
-  coprocessor_moveto2(0,0xf,param_2,in_r12,in_cr15);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  if (((param_1[0x30] == '\x02') || (param_1[0x30] == '\x01')) &&
+     (param_1[0xe] = *(char *)(param_2 + 3), *param_1 != '\0')) {
+    param_1[3] = '\x01';
+  }
+  return;
 }

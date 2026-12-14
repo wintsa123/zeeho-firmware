@@ -1,20 +1,15 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：状态高四位为零时，将缓存字节与参数 0、0x18、0 传入 0x80200218 槽，再经 0x8020022c 通知。
 // 名称：FUN_80045158
 // 地址：0x80045158
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Control flow encountered bad instruction data */
-/* WARNING: Instruction at (ram,0x80045192) overlaps instruction at (ram,0x80045190)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80045158(void)
 
 {
-  int iVar1;
-
-  iVar1 = (*DAT_80200218)(DAT_802051a5,0,0x18,0);
-  (**(code **)(iVar1 + 0x22c))();
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  if (*pbRam80201810 >> 4 == 0) {
+    (*pcRam80200218)(uRam802051a5,0,0x18,0);
+    (*pcRam8020022c)();
+  }
+  return;
 }

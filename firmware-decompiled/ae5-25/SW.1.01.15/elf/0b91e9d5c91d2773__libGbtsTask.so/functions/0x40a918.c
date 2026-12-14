@@ -1,25 +1,32 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x33d7a，调用 0x36efe 复位多项记录并处理 0x57490 位图，再按状态配置 0xc0018000 起的寄存器。
 // 名称：FUN_0040a918
 // 地址：0x40a918
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x33d7a 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0040a918(undefined4 param_1)
 
 {
+  uint *puVar1;
+
   FUN_0040da9c();
-  thunk_EXT_FUN_b4031002(param_1);
-  thunk_EXT_FUN_b403100a(&DAT_74900001);
-  if (DAT_02480001 == '\x01') {
-    (*_DAT_72f00001)(1);
+  func_0x00055b60(param_1);
+  func_0x00055698(_DAT_00033ed4);
+  if (*_DAT_00033ed8 == '\x01') {
+    (*(code *)*_DAT_00033ee0)(*_DAT_00033edc);
   }
-  if ((DAT_72f0001d == 0) || ((int)((uint)_DAT_74140001 << 0x12) < 0)) {
-    _DAT_8000000d = 0x69;
+  puVar1 = _DAT_00033ee8;
+  if ((*(byte *)(_DAT_00033ee4 + 0x1c) == 0) || ((int)((uint)*_DAT_00033eec << 0x12) < 0)) {
+    _DAT_00033ee8[3] = 0x5a;
+    puVar1[3] = 0xa5;
+    puVar1[3] = 0x96;
+    puVar1[3] = 0x69;
     return;
   }
-  _DAT_80000001 = (uint)DAT_72f0001d;
-  _DAT_80000005 = 0x19;
+  *_DAT_00033ee8 = (uint)*(byte *)(_DAT_00033ee4 + 0x1c);
+  puVar1[1] = 0x19;
   return;
 }

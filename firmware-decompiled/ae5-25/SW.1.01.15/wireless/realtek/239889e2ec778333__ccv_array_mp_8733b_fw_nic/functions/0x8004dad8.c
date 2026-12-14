@@ -1,10 +1,10 @@
-// 功能：功能未能确认；可见对 trap 的调用。
+// 功能：以高低两个字表示被除数，先处理高字再移位试减，返回余数。第三参数为 1 时把双字商写回输入区。
 // 名称：FUN_8004dad8
 // 地址：0x8004dad8
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-void FUN_8004dad8(uint *param_1,uint param_2,char param_3)
+uint FUN_8004dad8(uint *param_1,uint param_2,char param_3)
 
 {
   uint uVar1;
@@ -14,12 +14,12 @@ void FUN_8004dad8(uint *param_1,uint param_2,char param_3)
   uint uVar5;
   uint uVar6;
   uint in_lo;
-  uint local_20;
-  uint local_1c;
+  uint uStack_20;
+  uint uStack_1c;
 
   uVar4 = param_1[1];
   uVar1 = *param_1;
-  local_1c = 0;
+  uStack_1c = 0;
   if (param_2 <= uVar4) {
     if (param_2 == 0) {
       trap(7);
@@ -28,9 +28,9 @@ void FUN_8004dad8(uint *param_1,uint param_2,char param_3)
       in_lo = uVar4 / param_2;
     }
     uVar4 = uVar4 - in_lo * param_2;
-    local_1c = in_lo;
+    uStack_1c = in_lo;
   }
-  local_20 = 0;
+  uStack_20 = 0;
   uVar2 = 0;
   uVar3 = 0;
   uVar6 = 1;
@@ -46,8 +46,8 @@ void FUN_8004dad8(uint *param_1,uint param_2,char param_3)
     if ((uVar2 <= uVar4) && ((uVar2 != uVar4 || (param_2 <= uVar1)))) {
       uVar5 = uVar1 - param_2;
       uVar4 = (uVar4 - uVar2) - (uint)(uVar1 < uVar5);
-      local_1c = (uint)(local_20 + uVar6 < local_20) + local_1c + uVar3;
-      local_20 = local_20 + uVar6;
+      uStack_1c = (uint)(uStack_20 + uVar6 < uStack_20) + uStack_1c + uVar3;
+      uStack_20 = uStack_20 + uVar6;
     }
     uVar6 = uVar3 << 0x1f | uVar6 >> 1;
     uVar3 = uVar3 >> 1;
@@ -57,8 +57,8 @@ void FUN_8004dad8(uint *param_1,uint param_2,char param_3)
     uVar1 = uVar5;
   }
   if (param_3 == '\x01') {
-    *param_1 = local_20;
-    param_1[1] = local_1c;
+    *param_1 = uStack_20;
+    param_1[1] = uStack_1c;
   }
-  return;
+  return uVar5;
 }

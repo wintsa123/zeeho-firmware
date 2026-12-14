@@ -1,26 +1,28 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80207578 的字，写入 a0+0x0 指向的字节，按 v0 是否为零选择路径，调用 0x801031e8。
 // 名称：FUN_801090a4
 // 地址：0x801090a4
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8010911c) overlaps instruction at (ram,0x80109118)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x800390a4。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_801090a4(undefined1 param_1)
 
 {
-  undefined8 uVar1;
+  byte bVar1;
+  byte bVar2;
+  int iVar3;
 
-  uVar1 = (*DAT_80207578)(DAT_80207ee5);
-  if (((int)uVar1 == (int)((ulonglong)uVar1 >> 0x20)) && ((DAT_8020453c & 0x7f) != 0)) {
-    *_DAT_8003e3bc = 0;
-    *_DAT_8003e348 = 2;
-    DAT_80204541 = DAT_80204541 & 0xfd;
-    DAT_80204545 = DAT_80204545 & 0xfd;
+  iVar3 = (*pcRam80207578)(uRam80207ee5);
+  if ((iVar3 == 1) && ((bRam8020453c & 0x7f) != 0)) {
+    *puRam8003e3bc = 0;
+    *puRam8003e348 = 2;
+    bRam80204541 = bRam80204541 & 0xfd;
+    bVar2 = bRam80204545 & 0xfd;
+    bVar1 = bRam80204545 & 5;
+    bRam80204545 = bVar2;
+    if (bVar1 == 0) {
+      FUN_801031e8(param_1);
+    }
   }
-  FUN_800331e8(param_1);
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

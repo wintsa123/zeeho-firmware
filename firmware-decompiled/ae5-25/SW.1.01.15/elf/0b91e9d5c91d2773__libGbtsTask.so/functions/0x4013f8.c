@@ -1,26 +1,27 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x2a85a，写入 82 f7 ef 41 帧头，按数量追加小端数据并以两个零字节结尾，返回总长度的低 16 位。
 // 名称：FUN_004013f8
 // 地址：0x4013f8
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x2a85a 独立重导。正文中的绝对地址按内层镜像解释。
 uint FUN_004013f8(undefined1 *param_1,undefined4 param_2,uint param_3,uint param_4,int param_5)
 
 {
   uint uVar1;
   uint uVar2;
   uint uVar3;
-  undefined1 local_20;
-  undefined1 local_1f;
+  undefined1 uStack_20;
+  undefined1 uStack_1f;
 
   *param_1 = 0x82;
   param_1[1] = 0xf7;
   param_1[2] = 0xef;
   param_1[3] = 0x41;
-  local_20 = (undefined1)param_2;
-  param_1[4] = local_20;
-  local_1f = (undefined1)((uint)param_2 >> 8);
-  param_1[5] = local_1f;
+  uStack_20 = (undefined1)param_2;
+  param_1[4] = uStack_20;
+  uStack_1f = (undefined1)((uint)param_2 >> 8);
+  param_1[5] = uStack_1f;
   param_1[6] = (char)param_3;
   param_1[7] = 0;
   uVar1 = 8;
@@ -31,7 +32,7 @@ uint FUN_004013f8(undefined1 *param_1,undefined4 param_2,uint param_3,uint param
       param_1[uVar1] = (char)param_4;
       param_1[uVar1 + 1] = (char)(param_4 >> 8);
       uVar1 = uVar1 + 2 & 0xffff;
-      thunk_EXT_FUN_b403100a(param_1 + uVar1,uVar3 * uVar2 + param_5,uVar3);
+      func_0x00055434(param_1 + uVar1,uVar3 * uVar2 + param_5,uVar3);
       uVar1 = uVar1 + uVar3 & 0xffff;
       if ((param_4 & 1) != 0) {
         param_1[uVar1] = 0;

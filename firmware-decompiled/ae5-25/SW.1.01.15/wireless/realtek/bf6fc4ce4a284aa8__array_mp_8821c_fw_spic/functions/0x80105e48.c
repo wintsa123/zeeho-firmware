@@ -1,20 +1,20 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x802074ec 的字，按 v1 是否为零选择路径，调用 0x80032a1c。
 // 名称：FUN_80105e48
 // 地址：0x80105e48
 // 组件：array_mp_8821c_fw_spic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80105e90) overlaps instruction at (ram,0x80105e8c)
-    */
-
-void FUN_80105e48(undefined1 param_1,undefined1 param_2,undefined1 param_3,undefined4 param_4)
+// 执行地址 0x80035e48。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+undefined4 FUN_80105e48(undefined1 param_1,undefined1 param_2,undefined1 param_3)
 
 {
-  undefined4 unaff_retaddr;
+  undefined4 uVar1;
 
-  (*DAT_802074ec)(param_1,param_2,param_3,param_4,param_3);
-  FUN_80102a1c();
-  FUN_80102840(&DAT_80202e28,param_1,param_2,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
-  return;
+  (*pcRam802074ec)(param_1,param_2);
+  FUN_80032a1c(param_1);
+  uVar1 = 0;
+  if (cRam80207e63 == '\0') {
+    uVar1 = FUN_80032840(0x80202e28,param_1,param_2,param_3);
+  }
+  return uVar1;
 }

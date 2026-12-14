@@ -1,40 +1,37 @@
-// 功能：功能未能确认；检查 uVar2 与掩码 0x2000 按位与的结果是否为零。
+// 功能：功能未能确认。读写 0x80207040 的字，比较 v0 与 1，经 0x80200488 回调。
 // 名称：FUN_80042198
 // 地址：0x80042198
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 undefined4 FUN_80042198(uint param_1)
 
 {
   ushort uVar1;
-  uint uVar2;
-  undefined4 local_28;
-  undefined4 local_24;
-  undefined2 local_20;
-  uint local_18;
+  int iVar2;
+  uint uVar3;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined2 uStack_20;
+  uint uStack_18;
 
-  local_28 = DAT_80200e78;
-  local_24 = DAT_80200e7c;
-  local_18 = param_1 & 0xff;
-  local_20 = DAT_80200e80;
-  uVar2 = (uint)DAT_80200488 ^ 1;
-  (*DAT_80200488)(DAT_802051ec);
-  if ((uVar2 == 0) && ((DAT_802051cf & 0x7f) != 0)) {
-    uVar1 = *(ushort *)((int)&local_28 + local_18 * 2);
+  uStack_28 = uRam80200e78;
+  uStack_24 = uRam80200e7c;
+  uStack_18 = param_1 & 0xff;
+  uStack_20 = uRam80200e80;
+  iVar2 = (*pcRam80200488)(uRam802051ec);
+  if ((iVar2 == 1) && ((bRam802051cf & 0x7f) != 0)) {
+    uVar1 = *(ushort *)((int)&uStack_28 + uStack_18 * 2);
     if (((uVar1 & 0xff00) == 0x1000) || ((uVar1 & 0xff00) == 0)) {
-      uVar2 = *(uint *)((uint)*(ushort *)((int)&local_28 + local_18 * 2) + DAT_80201410);
+      uVar3 = *(uint *)((uint)*(ushort *)((int)&uStack_28 + uStack_18 * 2) + iRam80201410);
     }
     else {
-      uVar2 = *(uint *)((uint)uVar1 + DAT_80201414);
+      uVar3 = *(uint *)((uint)uVar1 + iRam80201414);
     }
-    if ((uVar2 & 0x2000) == 0) {
-      _DAT_80207040 = _DAT_80207040 + 1;
+    if ((uVar3 & 0x2000) == 0) {
+      iRam80207040 = iRam80207040 + 1;
       return 0;
     }
   }
-                    /* WARNING: Treating indirect jump as return */
   return 1;
 }

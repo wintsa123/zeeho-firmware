@@ -1,19 +1,16 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读写 0x80204a8d 的字节，按 v0 是否为零选择路径，经 0x80207390 回调。
 // 名称：FUN_8003377c
 // 地址：0x8003377c
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8003379e) overlaps instruction at (ram,0x8003379c)
-    */
-
+// 执行地址 0x8010377c。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_8003377c(void)
 
 {
-  int iVar1;
-
-  iVar1 = (*DAT_80207390)();
-  *(byte *)(iVar1 + 0x4a8d) = *(byte *)(iVar1 + 0x4a8d) & 0xdf;
-                    /* WARNING: Treating indirect jump as return */
+  if ((bRam80204a8c & 0x80) == 0) {
+    (*pcRam80207390)();
+  }
+  bRam80204a8d = bRam80204a8d & 0xdf;
   return;
 }

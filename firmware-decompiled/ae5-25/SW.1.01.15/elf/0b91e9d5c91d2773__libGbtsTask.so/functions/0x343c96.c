@@ -1,16 +1,15 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x22778 CsrAbcspUartBytesSend，从 ABCSP 实例中取出 UART 句柄，提交指定字节串并在栈上接收实际发送长度。
 // 名称：FUN_00343c96
 // 地址：0x343c96
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x32778。
 void FUN_00343c96(undefined4 param_1,undefined4 param_2)
 
 {
   undefined1 auStack_c [4];
 
-  FUN_00327c34(*(undefined4 *)(_DAT_ea8af9bf + 0x1164),param_1,param_2,auStack_c);
+  driver_CsrUartDrvTx(CsrAbcspInstanceData._4452_4_,param_1,param_2,auStack_c);
   return;
 }

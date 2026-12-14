@@ -1,23 +1,18 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x802044d2 的字节，写入 v0+0x430b 指向的字节，按 a1 是否为零选择路径，调用 0x801015b4。
 // 名称：FUN_8010c914
 // 地址：0x8010c914
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8010c93e) overlaps instruction at (ram,0x8010c93a)
-    */
-
+// 执行地址 0x8003c914。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_8010c914(void)
 
 {
-  if (((DAT_802044d2 & 1) != 0) && (DAT_802044d3 = 1, (DAT_802044d2 & 2) != 0)) {
-                    /* WARNING: Subroutine does not return */
-    FUN_800315b4();
+  if (((bRam802044d2 & 1) != 0) && (uRam802044d3 = 1, (bRam802044d2 & 2) != 0)) {
+    FUN_801015b4();
   }
-  if (((DAT_8020837c & 1) != 0) && (DAT_80208394 = 1, (DAT_8020837c & 2) != 0)) {
-                    /* WARNING: Subroutine does not return */
-    FUN_800315b4();
+  if (((bRam8020837c & 1) != 0) && (uRam80208394 = 1, (bRam8020837c & 2) != 0)) {
+    FUN_801015b4();
   }
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

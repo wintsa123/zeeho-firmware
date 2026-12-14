@@ -1,57 +1,65 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x2723c，累计调用次数，对可用的 60 字节块逐字节调用处理槽，排空后按输入掩码清除待处理标志。
 // 名称：FUN_003fddda
 // 地址：0x3fddda
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x2723c 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003fddda(uint param_1)
 
 {
-  int iVar1;
-  byte bVar2;
-  char cVar3;
-  uint uVar4;
-  uint uVar5;
-  undefined1 local_58 [60];
-  int local_1c;
-  uint local_18;
+  int *piVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  byte bVar4;
+  char cVar5;
+  int iVar6;
+  uint uVar7;
+  uint uVar8;
+  undefined1 auStack_58 [60];
+  int iStack_1c;
+  uint uStack_18;
 
-  iVar1 = _DAT_009d0002;
-  local_1c = _DAT_009d0002;
-  if (_DAT_75ac0015 == 0) {
-    _DAT_75ac0019 = 0;
+  iVar2 = _DAT_000274f4;
+  iVar6 = *_DAT_000274ac;
+  piVar1 = (int *)(_DAT_000274f4 + 0x14);
+  if (*piVar1 == 0) {
+    *(undefined4 *)(_DAT_000274f4 + 0x18) = 0;
   }
-  _DAT_75ac0015 = _DAT_75ac0015 + 1;
-  local_18 = param_1;
-  bVar2 = (*_DAT_132c0001)();
-  while (uVar4 = (uint)bVar2, 0x3b < uVar4) {
-    (*_DAT_13440001)(local_58,0x3c);
-    _DAT_75ac0019 = _DAT_75ac0019 + 0x3c;
-    uVar4 = 0;
+  *(int *)(iVar2 + 0x14) = *piVar1 + 1;
+  iStack_1c = iVar6;
+  uStack_18 = param_1;
+  bVar4 = (*(code *)*_DAT_00027530)();
+  puVar3 = _DAT_00027534;
+  while (uVar7 = (uint)bVar4, 0x3b < uVar7) {
+    (*(code *)*_DAT_00027538)(auStack_58,0x3c);
+    uVar7 = 0;
+    *(int *)(iVar2 + 0x18) = *(int *)(iVar2 + 0x18) + 0x3c;
     do {
-      (*_DAT_41d80001)(local_58[uVar4]);
-      uVar4 = uVar4 + 1 & 0xff;
-    } while (uVar4 < 0x3c);
-    bVar2 = (*_DAT_132c0001)();
+      (*(code *)*puVar3)(auStack_58[uVar7]);
+      uVar7 = uVar7 + 1 & 0xff;
+    } while (uVar7 < 0x3c);
+    bVar4 = (*(code *)*_DAT_00027530)();
   }
-  (*_DAT_13440001)(local_58,uVar4);
-  uVar5 = 0;
-  _DAT_75cc0019 = _DAT_75cc0019 + uVar4;
-  if (uVar4 != 0) {
+  (*(code *)*_DAT_00027538)(auStack_58,uVar7);
+  uVar8 = 0;
+  *(uint *)(_DAT_000274f4 + 0x18) = *(int *)(_DAT_000274f4 + 0x18) + uVar7;
+  puVar3 = _DAT_00027534;
+  if (uVar7 != 0) {
     do {
-      (*_DAT_41d80001)(local_58[uVar5]);
-      uVar5 = uVar5 + 1 & 0xff;
-    } while (uVar5 < uVar4);
+      (*(code *)*puVar3)(auStack_58[uVar8]);
+      uVar8 = uVar8 + 1 & 0xff;
+    } while (uVar8 < uVar7);
   }
-  cVar3 = (*_DAT_41d80001)();
-  if (cVar3 == '\0') {
-    (*_DAT_13bc0001)(local_18);
-    _DAT_75cc0011 = _DAT_75cc0011 & ~local_18;
+  cVar5 = (*(code *)*_DAT_00027530)();
+  if (cVar5 == '\0') {
+    (*(code *)*_DAT_000274fc)(uStack_18);
+    *(uint *)(_DAT_000274f4 + 0x10) = *(uint *)(_DAT_000274f4 + 0x10) & ~uStack_18;
   }
-  if (local_1c != iVar1) {
-    thunk_EXT_FUN_b4031000();
+  if (iStack_1c != iVar6) {
+    func_0x00055410();
   }
   return;
 }

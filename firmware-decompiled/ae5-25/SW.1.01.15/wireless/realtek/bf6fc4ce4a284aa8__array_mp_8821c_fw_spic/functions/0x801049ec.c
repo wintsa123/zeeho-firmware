@@ -1,24 +1,18 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80204d31 的字节，按 a1 是否为零选择路径，调用 0x80105770。
 // 名称：FUN_801049ec
 // 地址：0x801049ec
 // 组件：array_mp_8821c_fw_spic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80104a24) overlaps instruction at (ram,0x80104a20)
-    */
-
-void FUN_801049ec(byte param_1,undefined4 param_2,undefined4 param_3)
+// 执行地址 0x800349ec。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_801049ec(uint param_1)
 
 {
-  byte bVar1;
-  undefined4 unaff_retaddr;
-
-  bVar1 = DAT_80204d31 ^ param_1;
-  if ((DAT_80204d31 ^ param_1) == 0) {
-    param_3 = 0x1f;
-    bVar1 = DAT_80204d30;
+  if ((uint)bRam80204d31 == (param_1 & 0xff)) {
+    if ((((int)(bRam80204d30 >> 2 & 0x1f) >> (param_1 & 0x1f) & 1U) != 0) &&
+       ((bRam80204d30 & 2) != 0)) {
+      FUN_80105770(0);
+    }
   }
-  func_0x80035770(0,bVar1,param_3,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

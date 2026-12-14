@@ -1,23 +1,20 @@
-// 功能：功能未能确认；函数体调用了 FUN_8004dad8。
+// 功能：按同一索引依次向 0x80200590 请求高字和低字，将组成的双字对第二参数取余并返回。
 // 名称：FUN_8004dbb0
 // 地址：0x8004dbb0
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-void FUN_8004dbb0(undefined1 param_1,undefined4 param_2)
+uint FUN_8004dbb0(byte param_1,uint param_2)
 
 {
-  undefined4 unaff_retaddr;
-  code *local_20;
-  code *local_1c;
-  code *local_18;
+  uint uVar1;
+  uint uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
 
-  local_18 = DAT_80200590;
-  (*DAT_80200590)(param_1,1);
-  local_20 = DAT_80200590;
-  (*DAT_80200590)(param_1,0);
-  local_1c = local_18;
-  FUN_8004dad8(&local_20,param_2,0,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
-  return;
+  uStack_18 = (*pcRam80200590)(param_1,1);
+  uStack_20 = (*pcRam80200590)(param_1,0);
+  uStack_1c = uStack_18;
+  uVar1 = FUN_8004dad8(&uStack_20,param_2,'\0');
+  return uVar1;
 }

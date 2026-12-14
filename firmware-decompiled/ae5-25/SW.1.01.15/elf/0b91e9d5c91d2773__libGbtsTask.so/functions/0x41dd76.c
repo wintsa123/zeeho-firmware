@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x471d8，由对象编号查找 0x50 字节记录的 +0x44 字段，设置对象 +0x295 为 2 并按条件更新 28 位计时。
 // 名称：FUN_0041dd76
 // 地址：0x41dd76
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x471d8 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0041dd76(int param_1)
@@ -11,16 +12,19 @@ undefined4 FUN_0041dd76(int param_1)
 {
   byte bVar1;
   int iVar2;
+  int iVar3;
+  int iVar4;
 
-  iVar2 = *(int *)(param_1 + 4);
-  bVar1 = *(byte *)((uint)*(byte *)(iVar2 + 0x1f2) * 0x50 + -0x7a23ffbc);
-  *(undefined1 *)(iVar2 + 0x295) = 2;
+  iVar3 = _DAT_000475e4;
+  iVar4 = *(int *)(param_1 + 4);
+  bVar1 = *(byte *)((uint)*(byte *)(iVar4 + 0x1f2) * 0x50 + _DAT_000475e4 + 0x44);
+  *(undefined1 *)(iVar4 + 0x295) = 2;
   FUN_0041c7b0();
-  _DAT_04e00011 = &DAT_04e00005 + (uint)bVar1 * 0x1c;
-  DAT_05000017 = 4;
-  iVar2 = thunk_EXT_FUN_b403100a
-                    (*(undefined4 *)(&DAT_85dc0000 + (uint)*(byte *)(iVar2 + 0x1f2) * 0x50),
-                     0x2710000);
-  _DAT_04e0001d = iVar2 * 2 + _DAT_0a8d0001 + 2U & 0xfffffff;
+  iVar2 = _DAT_000475ec;
+  *(uint *)(_DAT_000475ec + 0xc) = (uint)bVar1 * 0x1c + _DAT_000475e8;
+  *(undefined1 *)(_DAT_000475f0 + 0x17) = 4;
+  iVar3 = func_0x00055404(*(undefined4 *)(iVar3 + (uint)*(byte *)(iVar4 + 0x1f2) * 0x50),
+                          _DAT_000475f4);
+  *(uint *)(iVar2 + 0x18) = iVar3 * 2 + *_DAT_000475f8 + 2U & 0xfffffff;
   return 1;
 }

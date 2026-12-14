@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 616 · 未确认 573 · 截断正文 1 · 无正文 0 · 候选 1 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 615 · 未确认 572 · 截断正文 1 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 1 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/bin/rtwpriv`
 
@@ -31,3 +31,7 @@
 在 `functions/README.md` 查待确认、截断和控制流列。用 `rg -n "WARNING:|halt_" functions -g "*.c"` 定位原始警告。
 
 在 [入口复查表](../../../../entry-review.tsv) 用组件摘要前缀 `15e4b5fa57299def` 和地址查找待复核项。
+
+| 误识别地址 | 原名称 | 排除依据 |
+| --- | --- | --- |
+| 0x33dde | FUN\_00033dde | rtwpriv .rodata 0x33dbc 起为 jemalloc 统计首行，0x33dde 是换行后的 NUL，后接 version 和 Version: %s 字符串。原 Thumb 解码从终止字节跨入相邻字符串 |

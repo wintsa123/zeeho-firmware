@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x25d90，检查使能与编号上限 23，依据是否属于两个活动通道选择普通报告或 0x25a60 的双路报告。
 // 名称：FUN_003fc92e
 // 地址：0x3fc92e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x25d90 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003fc92e(undefined4 param_1,uint param_2,undefined4 param_3,undefined4 param_4,
@@ -14,14 +15,14 @@ void FUN_003fc92e(undefined4 param_1,uint param_2,undefined4 param_3,undefined4 
   uint uVar2;
 
   uVar2 = param_2;
-  iVar1 = (*_DAT_0d400001)();
-  if (((iVar1 != 0) && (DAT_b9800001 != '\0')) && (param_2 < 0x17)) {
-    if (((DAT_3d700011 == '\0') ||
-        (((DAT_3d700012 == '\0' || (_DAT_3d700005 != param_2)) &&
-         ((DAT_3d700013 == '\0' || (_DAT_3d700007 != param_2)))))) &&
-       (((iVar1 = *(int *)(param_2 * 8 + 0x2040000), iVar1 == 0 ||
+  iVar1 = (*(code *)*_DAT_00025f8c)();
+  if (((iVar1 != 0) && (*_DAT_00025f90 != '\0')) && (param_2 < 0x17)) {
+    if ((((char)_DAT_00025fa4[6] == '\0') ||
+        (((*(char *)((int)_DAT_00025fa4 + 0xd) == '\0' || (*_DAT_00025fa4 != param_2)) &&
+         (((char)_DAT_00025fa4[7] == '\0' || (_DAT_00025fa4[1] != param_2)))))) &&
+       (((iVar1 = *(int *)(_DAT_00025f80 + param_2 * 8), iVar1 == 0 ||
          ((*(uint *)(iVar1 + 0x300) & 0xfffffff) >> 0x1a == 0)) ||
-        (iVar1 = (*_DAT_07c80001)(), iVar1 == 0)))) {
+        (iVar1 = (*(code *)*_DAT_00025fa8)(), iVar1 == 0)))) {
       FUN_003fc880(param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_1,uVar2);
       return;
     }

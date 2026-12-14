@@ -1,0 +1,63 @@
+// 功能：功能未能确认。读取 0x802046c0 的字，写入 v1+0x1 指向的字节，比较 v0 与 1。
+// 名称：FUN_80047588
+// 地址：0x80047588
+// 组件：array_mp_8733b_fw_nic
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
+
+void FUN_80047588(char param_1)
+
+{
+  undefined1 uVar1;
+
+  if (param_1 == '\0') {
+    *(undefined1 *)(iRam802046c0 + 1) = 0;
+  }
+  else {
+    if (param_1 == '\x01') {
+      uVar1 = 1;
+    }
+    else if (param_1 == '\x02') {
+      uVar1 = 2;
+    }
+    else {
+      if (param_1 != '\x03') goto LAB_800475ca;
+      uVar1 = 3;
+    }
+    *(undefined1 *)(iRam802046c0 + 1) = uVar1;
+  }
+LAB_800475ca:
+  *(undefined1 *)(iRam802046c0 + 2) = 1;
+  *(undefined1 *)(iRam802046c0 + 3) = 1;
+  *(undefined1 *)(iRam802046c0 + 4) = 4;
+  *(undefined2 *)(iRam802046cc + 2) = 0xff;
+  *(undefined1 *)(iRam802046cc + 4) = 5;
+  *(undefined1 *)(iRam802046cc + 5) = 1;
+  *(undefined2 *)(iRam802046cc + 6) = 5;
+  *(undefined1 *)(iRam802046cc + 8) = 5;
+  *(undefined1 *)(iRam802046cc + 9) = 1;
+  *(undefined2 *)(iRam802046cc + 10) = 0x32;
+  *(undefined1 *)(iRam802046cc + 0xc) = 5;
+  *(undefined1 *)(iRam802046cc + 0xd) = 1;
+  *(undefined2 *)(iRam802046cc + 0xe) = 0x32;
+  *(undefined1 *)(iRam802046cc + 0x10) = 5;
+  *(undefined1 *)(iRam802046cc + 0x11) = 1;
+  *(undefined2 *)(iRam802046cc + 0x12) = 0xf;
+  *(undefined1 *)(iRam802046cc + 0x14) = 5;
+  *(undefined1 *)(iRam802046cc + 0x15) = 1;
+  *(undefined2 *)(iRam802046cc + 0x26) = 0x14;
+  *(undefined1 *)(iRam802046cc + 0x28) = 5;
+  *(undefined1 *)(iRam802046cc + 0x29) = 1;
+  *(undefined2 *)(iRam802046cc + 0x16) = 0x1e;
+  *(undefined1 *)(iRam802046cc + 0x18) = 2;
+  *(undefined1 *)(iRam802046cc + 0x19) = 0;
+  *(undefined2 *)(iRam802046cc + 0x1a) = 5;
+  *(undefined1 *)(iRam802046cc + 0x1c) = 5;
+  *(undefined1 *)(iRam802046cc + 0x1d) = 0;
+  *(undefined2 *)(iRam802046cc + 0x1e) = *(undefined2 *)(iRam802046cc + 0x1a);
+  *(undefined1 *)(iRam802046cc + 0x20) = 2;
+  *(undefined1 *)(iRam802046cc + 0x21) = 0;
+  *(short *)(iRam802046cc + 0x22) = *(short *)(iRam802046cc + 0x16) + -10;
+  *(undefined1 *)(iRam802046cc + 0x24) = *(undefined1 *)(iRam802046cc + 0x18);
+  *(undefined1 *)(iRam802046cc + 0x25) = *(undefined1 *)(iRam802046cc + 0x19);
+  return;
+}

@@ -1,15 +1,15 @@
-// 功能：功能未能确认；检查 param_1 与掩码 0xff 按位与的结果是否为零。
+// 功能：功能未能确认。按 v0 是否为零选择路径，调用 0x80108660。
 // 名称：FUN_8010b134
 // 地址：0x8010b134
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-void FUN_8010b134(uint param_1,undefined4 param_2,undefined4 param_3)
+// 执行地址 0x8003b134。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_8010b134(uint param_1)
 
 {
   undefined4 uVar1;
   int iVar2;
-  undefined4 unaff_retaddr;
 
   if ((param_1 & 0xff) == 0) {
     uVar1 = 1;
@@ -19,7 +19,6 @@ void FUN_8010b134(uint param_1,undefined4 param_2,undefined4 param_3)
     uVar1 = 2;
     iVar2 = 1 << ((param_1 & 0xff) * 2 - 1 & 0x1f);
   }
-  FUN_80038660(uVar1,iVar2,param_3,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  FUN_80108660(uVar1,iVar2);
   return;
 }

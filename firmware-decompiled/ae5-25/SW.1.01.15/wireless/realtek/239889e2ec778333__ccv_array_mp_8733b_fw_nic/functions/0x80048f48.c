@@ -1,18 +1,14 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：检查 (0x802051cf & 0x7f) != 0，按结果决定是否调用 0x800447f4。
 // 名称：FUN_80048f48
 // 地址：0x80048f48
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80048f6c) overlaps instruction at (ram,0x80048f68)
-    */
-
-void FUN_80048f48(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+void FUN_80048f48(void)
 
 {
-  undefined4 unaff_retaddr;
-
-  FUN_800447f4(DAT_802051d2 >> 5,param_2,param_3,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  if ((bRam802051cf & 0x7f) != 0) {
+    FUN_800447f4(bRam802051d2 >> 5);
+  }
   return;
 }

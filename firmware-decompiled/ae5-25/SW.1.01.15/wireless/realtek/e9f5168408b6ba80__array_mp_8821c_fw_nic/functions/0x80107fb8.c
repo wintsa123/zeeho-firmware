@@ -1,27 +1,17 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80207250 的字，按 a0 是否为零选择路径，调用 0x80101d70。
 // 名称：FUN_80107fb8
 // 地址：0x80107fb8
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8010800a) overlaps instruction at (ram,0x80108006)
-    */
-
+// 执行地址 0x80037fb8。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80107fb8(undefined4 param_1)
 
 {
-  byte bVar1;
-  int extraout_v1;
-  uint uVar2;
-  uint unaff_retaddr;
-
-  (*DAT_80207250)(&DAT_80207eed,param_1,7);
-  uVar2 = 1;
-  if ((*(byte *)(extraout_v1 + 0x7eed) & 1) == 0) {
-    uVar2 = unaff_retaddr;
+  (*pcRam80207250)(0x80207eed,param_1,7);
+  if ((bRam80207eed & 1) != 0) {
+    FUN_80101d70(bRam80207eed >> 1 & 1,bRam80207eed >> 2 & 1,bRam80207eed >> 3 & 1,
+                 bRam80207eee & 0x7f);
   }
-  bVar1 = *(byte *)(extraout_v1 + 0x7eed);
-  FUN_80031d70(bVar1 >> 1 & uVar2,bVar1 >> 2 & uVar2,bVar1 >> 3 & uVar2,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

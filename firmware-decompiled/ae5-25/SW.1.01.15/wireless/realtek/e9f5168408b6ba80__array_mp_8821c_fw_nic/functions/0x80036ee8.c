@@ -1,19 +1,14 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：功能未能确认。读取 0x80208376 的半字，经 0x802074d0 回调。
 // 名称：FUN_80036ee8
 // 地址：0x80036ee8
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x80106ee8。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80036ee8(void)
 
 {
-  code *pcVar1;
-  undefined4 unaff_retaddr;
-
-  pcVar1 = (code *)(*DAT_802074d0)(0x990,0xffff,_DAT_80208376);
-  (*pcVar1)(0x994,0x100,1,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  (*pcRam802074d0)(0x990,0xffff,uRam80208376);
+  (*pcRam802074d0)(0x994,0x100,1);
   return;
 }

@@ -1,35 +1,38 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：暂时清除控制位 0，按状态选择掩码缓存硬件读数，首次进入时初始化一组回调，再恢复位 0。
 // 名称：FUN_8004360c
 // 地址：0x8004360c
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Control flow encountered bad instruction data */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004360c(void)
 
 {
-  int iVar1;
-  uint uVar2;
+  uint uVar1;
 
-  *DAT_802017e0 = *DAT_802017e0 & 0xfe;
-  DAT_80206e51 = (*DAT_80201580 & DAT_80201584) != 0;
-  if ((bool)DAT_80206e51) {
-    _DAT_80206f78 = *DAT_802015d4;
-    uVar2 = DAT_8020157c;
+  *pbRam802017e0 = *pbRam802017e0 & 0xfe;
+  uRam80206e51 = (*puRam80201580 & uRam80201584) != 0;
+  if ((bool)uRam80206e51) {
+    uRam80206f78 = *puRam802015d4;
+    uVar1 = uRam8020157c;
   }
   else {
-    _DAT_80206f78 = *DAT_802015d4;
-    uVar2 = DAT_802017e8;
+    uRam80206f78 = *puRam802015d4;
+    uVar1 = uRam802017e8;
   }
-  _DAT_80206f78 = _DAT_80206f78 & uVar2;
-  iVar1 = FUN_80042f0c(1,DAT_80206e51);
-  **(uint **)(iVar1 + 0x148c) = **(uint **)(iVar1 + 0x148c) | DAT_80201414;
-  if (DAT_80206e98 == '\0') {
-    DAT_80206e98 = FUN_80040f48();
+  uRam80206f78 = uRam80206f78 & uVar1;
+  FUN_80042f0c(1,uRam80206e51);
+  *puRam8020148c = *puRam8020148c | uRam80201414;
+  if (cRam80206e98 == '\0') {
+    FUN_80040f48();
+    cRam80206e98 = '\x01';
   }
   FUN_8004102c(1);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  FUN_8004109c(1);
+  FUN_80041148();
+  *pbRam802017e0 = *pbRam802017e0 | 1;
+  *pbRam802017d4 = *pbRam802017d4 & 0xfd;
+  *puRam802014a4 = 0;
+  FUN_8004224c(0);
+  FUN_8004adbc(0);
+  return;
 }

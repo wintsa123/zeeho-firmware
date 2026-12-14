@@ -1,30 +1,17 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：RTL8703B 第 2 片 MIPS16 入口 0x801033d0，仅当 0x8011787c 的值为全 1 时先调用回调，再提交同一回调并用更新后的槽值和参数 2000 发起后续调用。
 // 名称：FUN_000468fc
 // 地址：0x468fc
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：GNU objdump MIPS16，按指令与延迟槽手工还原伪 C
 
-/* WARNING: Control flow encountered bad instruction data */
-
-void FUN_000468fc(int param_1,int param_2,int param_3,undefined4 param_4)
-
+void FUN_000468fc(void)
 {
-  int unaff_r4;
-  int unaff_r6;
-  int unaff_r7;
-  char in_ZR;
+  uint *slot = (uint *)0x8011787c;
 
-  *(undefined4 *)(unaff_r7 + 0x3c) = param_4;
-  *(int *)(param_2 + 0x20) = param_2;
-  if ((in_ZR != '\0') && (in_ZR == '\0')) {
-    if (unaff_r4 != 0) {
-      param_1 = 0x6c016500;
-    }
-    param_1 = param_1 + param_3;
-    *(int *)(param_1 + 0x50) = param_1;
-    param_2 = *(int *)(param_1 + 0x40);
+  if (*slot == 0xffffffff) {
+    // MIPS16 的 JAL 目标和回调指针保留低位模式标志。
+    (*(code *)0x80103351)();
+    (*(code *)0x80008855)(1,slot,0x80103351,0,0);
+    (*(code *)0x800087e9)(*slot,2000);
   }
-  *(int *)(unaff_r6 + 0x78) = param_2;
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
 }

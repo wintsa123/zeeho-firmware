@@ -1,29 +1,22 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。向 0x80206b7a 写入字节，比较 s1 与 83，调用 0x80049384。
 // 名称：FUN_800493b4
 // 地址：0x800493b4
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x800493dc) overlaps instruction at (ram,0x800493d8)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_800493b4(char param_1,byte param_2,char param_3)
 
 {
-  int iVar1;
-  code *UNRECOVERED_JUMPTABLE;
-
-  if ((param_3 == 'S') || (param_1 != '\0')) {
-    iVar1 = FUN_80049384();
-    param_2 = *(byte *)(iVar1 + 0x6b7c) | *(byte *)(iVar1 + 0x6b7d);
+  if (param_3 != 'S') {
+    if (param_1 == '\0') {
+      param_2 = bRam80206b7c | param_2;
+      goto LAB_800493ee;
+    }
+    FUN_80049384();
   }
-  else {
-    param_2 = DAT_80206b7c | param_2;
-  }
-  *DAT_802015cc = param_2;
-  DAT_80206b7a = param_3;
-                    /* WARNING: Could not recover jumptable at 0x8004940a. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  param_2 = bRam80206b7c | bRam80206b7d;
+LAB_800493ee:
+  *pbRam802015cc = param_2;
+  cRam80206b7a = param_3;
   return;
 }

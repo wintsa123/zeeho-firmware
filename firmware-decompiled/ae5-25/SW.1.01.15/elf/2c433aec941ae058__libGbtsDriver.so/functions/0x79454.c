@@ -1,38 +1,44 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：bcm20704 补丁 0xd1d0c，检查 0x320050 的最低位并等待状态变化，按条件向 0x320028 写 0x205，调用 0x38f04 后停留在 0xd1d88 自循环。
 // 名称：FUN_00079454
 // 地址：0x79454
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Control flow encountered bad instruction data */
+// 按 0xfc4c 的目标地址拼接 bcm20704 补丁 0xd1d0c。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00079454(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  undefined4 uVar1;
-  undefined4 extraout_r2;
-  undefined4 extraout_r3;
-  undefined4 extraout_r12;
-  undefined4 in_cr12;
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  uint uVar3;
 
-  uVar1 = _DAT_0032002c;
-  func_0xfffe8314(0xffffffff,0x7fffffff,param_3,param_4,param_3,param_4);
-  func_0xfffe8314(0xffffffff,0xffffffff);
-  _DAT_dc0000e7 = 0x200000;
-  _DAT_dc0000eb = 0;
-  DAT_00002150 = 0;
-  func_0xfffd082c();
-  if ((_DAT_00320050 & 1) == 0) {
-    uRam00000062 = 0x62;
-    uRam00000066 = extraout_r2;
-    _DAT_0000006a = extraout_r3;
-    uRam0000006e = uVar1;
-    uRam00000072 = 0x320000;
-                    /* WARNING: Bad instruction - Truncating control flow here */
-    halt_baddata();
+  uVar3 = uRam0032002c;
+  puVar1 = _DAT_000d1d8c;
+  func_0x00040bcc(0xffffffff,0x7fffffff,param_3,param_4,param_3,param_4);
+  func_0x00040bcc(0xffffffff,0xffffffff);
+  puVar2 = _DAT_000d1d90;
+  *_DAT_000d1d90 = 0x200000;
+  puVar2[1] = 0;
+  *_DAT_000d1d94 = 0;
+  func_0x000290e4();
+  if ((uRam00320050 & 1) != 0) {
+    while (uRam0032002c != uVar3) {
+      uVar3 = uRam0032002c;
+    }
+    if ((2 < uRam0032002c) || (*_DAT_000d1d98 != '\0')) {
+      uRam00320028 = 0x205;
+    }
+    do {
+    } while ((uRam00320050 & 1) != 0);
   }
-  coprocessor_moveto2(8,0xc,uVar1,extraout_r12,in_cr12);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  func_0x0003b5d2(0xd1d9c,0x44,*puVar1);
+  puVar1 = _DAT_000d1da8;
+  *_DAT_000d1da8 = _DAT_000d1da4;
+  puVar1[1] = _DAT_000d1dac;
+  func_0x00038f04();
+  do {
+                    /* WARNING: Do nothing block with infinite loop */
+  } while( true );
 }

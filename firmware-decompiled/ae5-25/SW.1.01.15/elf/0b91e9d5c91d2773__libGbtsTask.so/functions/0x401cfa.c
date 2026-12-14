@@ -1,15 +1,12 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x2b15c，用 r3 暂存首参数，调用 0x2ab00 更新寄存器，再把 r3 送给 0x55890。
 // 名称：FUN_00401cfa
 // 地址：0x401cfa
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-void FUN_00401cfa(void)
-
+// QCA6125 补丁 0x2b15c 独立重导。正文中的绝对地址按内层镜像解释。
+void FUN_00401cfa(undefined4 param_1)
 {
-  undefined4 extraout_r3;
-
   FUN_0040169e();
-  thunk_EXT_FUN_b4031000(extraout_r3);
-  return;
+  func_0x00055890(param_1);
 }

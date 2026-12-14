@@ -1,24 +1,22 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x19fd8 eventFirmwareCompleteCallback，完成标志非零时提交 0x1009 的 HCI 请求并将 patch_done 置 1。
 // 名称：FUN_0033b4f6
 // 地址：0x33b4f6
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x29fd8。
 void FUN_0033b4f6(int param_1)
 
 {
   int iVar1;
 
-  iVar1 = FUN_00327b48();
+  iVar1 = driver_get_log_level();
   if (1 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-    FUN_0032800c(*_DAT_aff9b512,0xb5e9b524,0xb5a5b520,param_1,0xa9b9b514);
+    fprintf(stdout,"[GOC-D] %s isPatchDone:%d%s","eventFirmwareCompleteCallback",param_1,"\n");
   }
   if (param_1 != 0) {
-    FUN_00327968(0x1009,0);
-    *_DAT_bc63b512 = 1;
+    vendor_send_hci_cmd(0x1009,0);
+    patch_done = 1;
   }
   return;
 }

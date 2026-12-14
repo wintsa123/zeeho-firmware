@@ -1,137 +1,154 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0xbea8，组装客户状态查询，分离服务地址和请求路径并处理查询结果。
 // 名称：FUN_0032d3c6
 // 地址：0x32d3c6
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-undefined4 FUN_0032d3c6(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x1bea8。
+undefined4 FUN_0032d3c6(char *param_1,char *param_2,char *param_3)
 
 {
-  undefined4 uVar1;
-  int iVar2;
-  undefined1 *puVar3;
-  int iVar4;
-  undefined4 *puVar5;
-  char *pcVar6;
-  undefined4 uVar7;
-  undefined4 uStack_13b8;
-  undefined4 uStack_13b4;
-  undefined4 auStack_13b0 [248];
-  undefined2 local_fd0 [500];
-  undefined1 auStack_be8 [1000];
-  undefined1 auStack_800 [1000];
+  FILE *param0;
+  char *pcVar1;
+  size_t sVar2;
+  int iVar3;
+  undefined4 uVar4;
+  hostent *phVar5;
+  int iVar6;
+  int *piVar7;
+  ssize_t sVar8;
+  char acStack_13b8 [12];
+  char acStack_13ac [4];
+  char acStack_13a8 [4];
+  char acStack_13a4 [4];
+  char acStack_13a0 [976];
+  char local_fd0 [1000];
+  char acStack_be8 [1000];
+  char acStack_800 [1000];
   char local_418 [1000];
-  undefined4 local_30;
-  undefined4 local_2c;
-  undefined4 local_28;
-  undefined4 local_24;
+  sockaddr local_30;
 
-  FUN_003279f8(auStack_800,0,1000);
-  FUN_003279f4(&uStack_13b8,0,1000);
-  uVar1 = FUN_0032abb6();
-  FUN_0032846c(auStack_800,0x5ec0d41d,uVar1,param_1,param_2,param_3);
-  pcVar6 = local_418;
-  FUN_003279f4(pcVar6,0,1000);
-  FUN_003279f4(auStack_be8,0,1000);
-  FUN_003279f8(local_fd0,0,1000);
-  FUN_00327e24(pcVar6,auStack_800);
-  for (; *pcVar6 != '/' && *pcVar6 != '\0'; pcVar6 = pcVar6 + 1) {
+  memset(acStack_800,0,1000);
+  memset(acStack_13b8,0,1000);
+  pcVar1 = (char *)FUN_00019698();
+  sprintf(acStack_800,"%s:8080/app/CustomerManage/getCustomer?c_code=%s&c_id=%s&auth_code=%s",pcVar1
+          ,param_1,param_2,param_3);
+  pcVar1 = local_418;
+  memset(pcVar1,0,1000);
+  memset(acStack_be8,0,1000);
+  memset(local_fd0,0,1000);
+  strcpy(pcVar1,acStack_800);
+  for (; *pcVar1 != '/' && *pcVar1 != '\0'; pcVar1 = pcVar1 + 1) {
   }
-  iVar2 = FUN_00327d28();
-  if ((int)pcVar6 - (int)local_418 == iVar2) {
-    local_fd0[0] = 0x2f;
-  }
-  else {
-    FUN_00327e24(local_fd0,pcVar6);
-  }
-  *pcVar6 = '\0';
-  FUN_00327e20(auStack_be8,local_418);
-  puVar3 = (undefined1 *)FUN_00327940(auStack_be8,0x3a);
-  *puVar3 = 0;
-  iVar2 = FUN_00327c88(2,1,0);
-  if (iVar2 == -1) {
-    iVar2 = FUN_00327b44();
-    if (0 < iVar2) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_c63957cc,0x5c4ed4b3,0x5e66d4af);
-    }
-    uVar1 = 0xffffffff;
+  sVar2 = strlen(local_418);
+  if ((int)pcVar1 - (int)local_418 == sVar2) {
+    local_fd0[0] = '/';
+    local_fd0[1] = '\0';
   }
   else {
-    iVar4 = FUN_00328370(auStack_be8);
-    if (iVar4 == 0) {
-      FUN_00327f34(iVar2);
-      uVar1 = 0xfffffffb;
+    strcpy(local_fd0,pcVar1);
+  }
+  *pcVar1 = '\0';
+  strcpy(acStack_be8,local_418);
+  pcVar1 = strchr(acStack_be8,0x3a);
+  *pcVar1 = '\0';
+  iVar3 = socket(2,1,0);
+  if (iVar3 == -1) {
+    iVar3 = driver_get_log_level();
+    if (iVar3 < 1) {
+      uVar4 = 0xffffffff;
     }
     else {
-      local_28 = 0;
-      local_24 = 0;
-      local_2c = *(undefined4 *)**(undefined4 **)(iVar4 + 0x10);
-      local_30 = 0x901f0002;
-      FUN_003279f4(&uStack_13b8,0,1000);
-      iVar4 = FUN_00327d28(&uStack_13b8);
-      *(undefined4 *)((int)&uStack_13b8 + iVar4) = _DAT_5c38d537;
-      *(undefined1 *)((int)auStack_13b0 + iVar4 + -4) = DAT_5c38d53b;
-      FUN_00328160(&uStack_13b8,local_fd0);
-      iVar4 = FUN_00327d24(&uStack_13b8);
-      *(undefined4 *)((int)&uStack_13b8 + iVar4) = _DAT_5c38d555;
-      *(undefined4 *)((int)auStack_13b0 + iVar4 + -4) = _DAT_5c38d559;
-      *(undefined4 *)((int)auStack_13b0 + iVar4) = _DAT_5c38d55d;
-      iVar4 = FUN_00327d28(&uStack_13b8,_DAT_5c38d559,_DAT_5c38d55d,0x5c38d561);
-      *(undefined4 *)((int)&uStack_13b8 + iVar4) = _DAT_5c14d56b;
-      *(undefined2 *)((int)auStack_13b0 + iVar4 + -4) = _DAT_5c14d56f;
-      *(undefined1 *)((int)auStack_13b0 + iVar4 + -2) = DAT_5c14d571;
-      FUN_0032815c(&uStack_13b8,auStack_be8);
-      iVar4 = FUN_00327d28(&uStack_13b8);
-      *(undefined2 *)((int)&uStack_13b8 + iVar4) = _DAT_5c14d58d;
-      *(undefined1 *)((int)auStack_13b0 + iVar4 + -6) = DAT_5c14d58f;
-      iVar4 = FUN_00327d28(&uStack_13b8);
-      *(undefined4 *)((int)&uStack_13b8 + iVar4) = _DAT_785ad5a3;
-      *(undefined4 *)((int)auStack_13b0 + iVar4 + -4) = _DAT_785ad5a7;
-      *(undefined4 *)((int)auStack_13b0 + iVar4) = _DAT_785ad5ab;
-      *(undefined4 *)((int)auStack_13b0 + iVar4 + 4) = _DAT_785ad5af;
-      *(undefined4 *)((int)auStack_13b0 + iVar4 + 8) = _DAT_785ad5b3;
-      *(undefined4 *)((int)auStack_13b0 + iVar4 + 0xc) = _DAT_785ad5b7;
-      *(undefined4 *)((int)auStack_13b0 + iVar4 + 0x10) = _DAT_785ad5bb;
-      iVar4 = FUN_0032770c(iVar2,&local_30,0x10);
-      if (iVar4 == -1) {
-        iVar4 = FUN_00327b48();
-        if (0 < iVar4) {
-          uVar7 = *_DAT_c63957cc;
-          puVar5 = (undefined4 *)FUN_00328450();
-          uVar1 = FUN_003276a4(*puVar5);
-          FUN_00328010(uVar7,0x5d48d5ed,uVar1,0x5d48d5e7);
+      fprintf(stderr,"[GOC-E] create s failed\n%s","");
+      uVar4 = 0xffffffff;
+    }
+  }
+  else {
+    phVar5 = gethostbyname(acStack_be8);
+    if (phVar5 == (hostent *)0x0) {
+      close(iVar3);
+      uVar4 = 0xfffffffb;
+    }
+    else {
+      local_30.sa_data[6] = '\0';
+      local_30.sa_data[7] = '\0';
+      local_30.sa_data[8] = '\0';
+      local_30.sa_data[9] = '\0';
+      local_30.sa_data[10] = '\0';
+      local_30.sa_data[0xb] = '\0';
+      local_30.sa_data[0xc] = '\0';
+      local_30.sa_data[0xd] = '\0';
+      local_30.sa_data._2_4_ = *(undefined4 *)*phVar5->h_addr_list;
+      local_30.sa_family = 2;
+      local_30.sa_data[0] = '\x1f';
+      local_30.sa_data[1] = -0x70;
+      memset(acStack_13b8,0,1000);
+      sVar2 = strlen(acStack_13b8);
+      builtin_strncpy(acStack_13b8 + sVar2,"GET ",5);
+      strcat(acStack_13b8,local_fd0);
+      sVar2 = strlen(acStack_13b8);
+      pcVar1 = acStack_13b8 + sVar2;
+      pcVar1[0] = ' ';
+      pcVar1[1] = 'H';
+      pcVar1[2] = 'T';
+      pcVar1[3] = 'T';
+      pcVar1 = acStack_13b8 + sVar2 + 4;
+      pcVar1[0] = 'P';
+      pcVar1[1] = '/';
+      pcVar1[2] = '1';
+      pcVar1[3] = '.';
+      *(undefined **)(acStack_13b8 + sVar2 + 8) = &DAT_000a0d31;
+      sVar2 = strlen(acStack_13b8);
+      builtin_strncpy(acStack_13b8 + sVar2,"HOST: ",7);
+      strcat(acStack_13b8,acStack_be8);
+      sVar2 = strlen(acStack_13b8);
+      pcVar1 = acStack_13b8 + sVar2;
+      pcVar1[0] = '\r';
+      pcVar1[1] = '\n';
+      acStack_13b8[sVar2 + 2] = '\0';
+      sVar2 = strlen(acStack_13b8);
+      builtin_strncpy(acStack_13b8 + sVar2,"Cache-Contro",0xc);
+      builtin_strncpy(acStack_13ac + sVar2,"l: n",4);
+      builtin_strncpy(acStack_13a8 + sVar2,"o-ca",4);
+      builtin_strncpy(acStack_13a4 + sVar2,"che\r",4);
+      builtin_strncpy(acStack_13a0 + sVar2,"\n\r\n",4);
+      iVar6 = connect(iVar3,&local_30,0x10);
+      if (iVar6 == -1) {
+        iVar6 = driver_get_log_level();
+        param0 = stderr;
+        if (0 < iVar6) {
+          piVar7 = __errno_location();
+          pcVar1 = strerror(*piVar7);
+          fprintf(param0,"[GOC-E] get connect fail :%s\n%s",pcVar1,"");
         }
-        FUN_00327f34(iVar2);
-        uVar1 = 0xfffffffe;
+        close(iVar3);
+        uVar4 = 0xfffffffe;
       }
       else {
-        uVar1 = FUN_00327d28(&uStack_13b8);
-        iVar4 = FUN_00328148(iVar2,&uStack_13b8,uVar1,0);
-        if (iVar4 == -1) {
-          FUN_00327f38(iVar2);
-          uVar1 = 0xfffffffd;
+        sVar2 = strlen(acStack_13b8);
+        sVar8 = send(iVar3,acStack_13b8,sVar2,0);
+        if (sVar8 == -1) {
+          close(iVar3);
+          uVar4 = 0xfffffffd;
         }
         else {
-          FUN_003279f8(0x5390e431,0,1000);
-          iVar4 = FUN_00327908(iVar2,0x5390e431,1000,0);
-          if (iVar4 == -1) {
-            iVar4 = FUN_00327b44();
-            if (0 < iVar4) {
-              FUN_00328010(*_DAT_533d57d1,0x5b8cd661,0x77e4d669);
+          memset(&DAT_0013226c,0,1000);
+          sVar8 = recv(iVar3,&DAT_0013226c,1000,0);
+          if (sVar8 == -1) {
+            iVar6 = driver_get_log_level();
+            if (0 < iVar6) {
+              fprintf(stderr,"[GOC-E] recieve failed!\n%s","");
             }
-            FUN_00327f34(iVar2);
-            uVar1 = 0xfffffffc;
+            close(iVar3);
+            uVar4 = 0xfffffffc;
           }
           else {
-            FUN_00327f34(iVar2);
-            uVar1 = FUN_0032c766(0x533ce485);
+            close(iVar3);
+            uVar4 = FUN_0001b248(&DAT_0013226c);
           }
         }
       }
     }
   }
-  return uVar1;
+  return uVar4;
 }

@@ -1,14 +1,16 @@
-// 功能：功能未能确认；函数体调用了 FUN_80046450。
+// 功能：功能未能确认。按顺序调用 0x80046450、0x80046450，随后返回。
 // 名称：FUN_800464a4
 // 地址：0x800464a4
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-undefined8 FUN_800464a4(void)
+bool FUN_800464a4(void)
 
 {
-  FUN_80046450(DAT_802046b6);
-  FUN_80046450();
-                    /* WARNING: Treating indirect jump as return */
-  return 0xff80200000;
+  byte bVar1;
+  byte bVar2;
+
+  bVar1 = FUN_80046450(uRam802046b4);
+  bVar2 = FUN_80046450(uRam802046b6);
+  return (bVar1 | bVar2) == 1;
 }

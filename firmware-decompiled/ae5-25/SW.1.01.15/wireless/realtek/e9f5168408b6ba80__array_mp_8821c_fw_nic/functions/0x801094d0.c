@@ -1,26 +1,22 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80204542 的字节，写入 s0+0x437a 指向的字节，按 v0 是否为零选择路径，调用 0x801087b0。
 // 名称：FUN_801094d0
 // 地址：0x801094d0
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80109524) overlaps instruction at (ram,0x80109520)
-    */
-
+// 执行地址 0x800394d0。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_801094d0(undefined1 param_1)
 
 {
   byte bVar1;
-  code *UNRECOVERED_JUMPTABLE;
 
-  if ((DAT_80204542 & 1) != 0) {
-    DAT_80204542 = DAT_80204542 & 0xfe;
-    bVar1 = FUN_800387b0(DAT_80204542,0);
-    DAT_80204542 = DAT_80204542 & 0xfb | (bVar1 & 1) << 2;
+  if ((bRam80204542 & 1) != 0) {
+    bRam80204542 = bRam80204542 & 0xfe;
+    bVar1 = FUN_801087b0(param_1,0);
+    bRam80204542 = bRam80204542 & 0xfb | (bVar1 & 1) << 2;
+    if ((bVar1 & 1) != 0) {
+      FUN_801031e8(param_1);
+    }
   }
-  FUN_800331e8(param_1);
-                    /* WARNING: Could not recover jumptable at 0x8010952c. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

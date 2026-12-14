@@ -1,22 +1,21 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：bcm88335 补丁 0xd3eb2，调用 0x27544 后检查状态字节与四字位图，满足条件时把对象及其 +0x58 指针转交 0xd3e20。
 // 名称：FUN_003d5696
 // 地址：0x3d5696
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// 按 0xfc4c 的目标地址拼接 bcm88335 补丁 0xd3eb2。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-undefined4 FUN_003d5696(void)
+void FUN_003d5696(int param_1)
 
 {
-  undefined4 unaff_r4;
-  undefined4 extraout_r12;
-  undefined4 in_cr15;
+  int iVar1;
 
-  FUN_00328d28();
-  if (*(char *)(_DAT_44002025 + 2) == '\x01') {
-    FUN_003d55f0();
-    coprocessor_moveto2(10,0xf,extraout_r12,extraout_r12,in_cr15);
+  func_0x00027544();
+  if ((*(char *)(*_DAT_000d3f54 + 2) == '\x01') && (iVar1 = FUN_003d55f0(), iVar1 != 0)) {
+    FUN_003d5604(param_1,*(undefined4 *)(param_1 + 0x58));
+    return;
   }
-  return unaff_r4;
+  return;
 }

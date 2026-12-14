@@ -1,8 +1,11 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x3476e，初始化 0x48 字节工作区，按 0x18 字节步长遍历输入记录，按结果更新累计量和记录数。
 // 名称：FUN_000f9dee
 // 地址：0xf9dee
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x3476e 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000f9dee(int param_1,int param_2,int param_3,int param_4)
 
@@ -13,43 +16,41 @@ void FUN_000f9dee(int param_1,int param_2,int param_3,int param_4)
   uint uVar4;
   uint uVar5;
   undefined1 auStack_70 [24];
-  undefined1 local_58;
-  int local_48;
-  undefined1 local_40;
-  int local_30;
-  int local_28;
+  undefined1 uStack_58;
+  int iStack_48;
+  undefined1 uStack_40;
+  int iStack_30;
+  int iStack_28;
   int iStack_24;
   int iStack_20;
-  int local_1c;
-  int local_18;
+  int iStack_1c;
+  int iStack_18;
 
   uVar4 = 0;
   iStack_24 = param_1;
   iStack_20 = param_2;
-  local_1c = param_3;
-  local_18 = param_4;
-  thunk_EXT_FUN_100b854a(auStack_70,0x48);
+  iStack_1c = param_3;
+  iStack_18 = param_4;
+  func_0x00020c80(auStack_70,0x48);
   uVar5 = *(uint *)(param_2 + 4);
-  local_28 = local_18 * 100;
+  iStack_28 = iStack_18 * 100;
   if (uVar5 != 0) {
     do {
       iVar2 = uVar4 * 0x18 + param_2;
       cVar1 = *(char *)(iVar2 + 0x18);
       if (cVar1 == '\0') {
         if (*(int *)(param_2 + 0xc) != 0) {
-          uVar3 = thunk_EXT_FUN_100b854e
-                            (*(int *)(iVar2 + 0x28) * *(int *)(param_2 + 8) * local_28,
-                             local_1c * *(int *)(param_2 + 0xc));
-          iVar2 = thunk_EXT_FUN_100b854e(uVar3,100);
-          local_48 = iVar2 + local_48;
+          uVar3 = func_0x00055404(*(int *)(iVar2 + 0x28) * *(int *)(param_2 + 8) * iStack_28,
+                                  iStack_1c * *(int *)(param_2 + 0xc));
+          iVar2 = func_0x00055404(uVar3,100);
+          iStack_48 = iVar2 + iStack_48;
         }
       }
       else if (((cVar1 == '\x02') || (cVar1 == '\x03')) && (*(int *)(param_2 + 0xc) != 0)) {
-        uVar3 = thunk_EXT_FUN_100b854e
-                          (local_28 * *(int *)(iVar2 + 0x28) * *(int *)(param_2 + 8),
-                           local_1c * *(int *)(param_2 + 0xc));
-        iVar2 = thunk_EXT_FUN_100b854e(uVar3,100);
-        local_30 = iVar2 + local_30;
+        uVar3 = func_0x00055404(iStack_28 * *(int *)(iVar2 + 0x28) * *(int *)(param_2 + 8),
+                                iStack_1c * *(int *)(param_2 + 0xc));
+        iVar2 = func_0x00055404(uVar3,100);
+        iStack_30 = iVar2 + iStack_30;
       }
       uVar4 = uVar4 + 1;
     } while (uVar4 < uVar5);
@@ -62,34 +63,34 @@ void FUN_000f9dee(int param_1,int param_2,int param_3,int param_4)
       cVar1 = *(char *)(iVar2 + 0x18);
       if (cVar1 == '\0') {
         if (*(int *)(param_1 + 0xc) != 0) {
-          uVar3 = thunk_EXT_FUN_100b854e
-                            (local_28 * *(int *)(iVar2 + 0x28) * *(int *)(param_1 + 8),
-                             local_1c * *(int *)(param_1 + 0xc));
-          iVar2 = thunk_EXT_FUN_100b854e(uVar3,100);
-          local_48 = iVar2 + local_48;
+          uVar3 = func_0x00055404(iStack_28 * *(int *)(iVar2 + 0x28) * *(int *)(param_1 + 8),
+                                  iStack_1c * *(int *)(param_1 + 0xc));
+          iVar2 = func_0x00055404(uVar3,100);
+          iStack_48 = iVar2 + iStack_48;
         }
       }
       else if (((cVar1 == '\x02') || (cVar1 == '\x03')) && (*(int *)(param_1 + 0xc) != 0)) {
-        uVar3 = thunk_EXT_FUN_100b854e
-                          (local_28 * *(int *)(iVar2 + 0x28) * *(int *)(param_1 + 8),
-                           local_1c * *(int *)(param_1 + 0xc));
-        iVar2 = thunk_EXT_FUN_100b854e(uVar3,100);
-        local_30 = iVar2 + local_30;
+        uVar3 = func_0x00055404(iStack_28 * *(int *)(iVar2 + 0x28) * *(int *)(param_1 + 8),
+                                iStack_1c * *(int *)(param_1 + 0xc));
+        iVar2 = func_0x00055404(uVar3,100);
+        iStack_30 = iVar2 + iStack_30;
       }
       uVar4 = uVar4 + 1;
     } while (uVar4 < uVar5);
   }
-  if (local_48 != 0) {
-    DAT_00058e80 = local_58;
-    DAT_00058e90 = local_48;
-    DAT_00058e78 = DAT_00058e78 + local_48;
+  iVar2 = _DAT_00034a38;
+  *(undefined4 *)(_DAT_00034a38 + 4) = 0;
+  if (iStack_48 != 0) {
+    *(undefined1 *)(iVar2 + 0x18) = uStack_58;
+    *(int *)(iVar2 + 0x28) = iStack_48;
+    *(int *)(iVar2 + 0x10) = *(int *)(iVar2 + 0x10) + iStack_48;
+    *(undefined4 *)(iVar2 + 4) = 1;
   }
-  DAT_00058e6c = (uint)(local_48 != 0);
-  if (local_30 != 0) {
-    DAT_00058e98 = local_40;
-    DAT_00058ea8 = local_30;
-    DAT_00058e78 = DAT_00058e78 + local_30;
-    DAT_00058e6c = DAT_00058e6c + 1;
+  if (iStack_30 != 0) {
+    *(undefined1 *)(_DAT_00034a3c + 0x10) = uStack_40;
+    *(int *)(iVar2 + 0x40) = iStack_30;
+    *(int *)(iVar2 + 0x10) = *(int *)(iVar2 + 0x10) + iStack_30;
+    *(int *)(iVar2 + 4) = *(int *)(iVar2 + 4) + 1;
   }
   return;
 }

@@ -1,0 +1,19 @@
+// 功能：功能未能确认。读取 0x80207db9 的字节，按 v0 是否为零选择路径，调用 0x801029e8。
+// 名称：FUN_80102fa8
+// 地址：0x80102fa8
+// 组件：array_mp_8821c_fw_nic
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
+
+// 执行地址 0x80032fa8。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_80102fa8(undefined1 param_1)
+
+{
+  int iVar1;
+
+  iVar1 = FUN_801029e8();
+  if (((iVar1 != 0) && (iVar1 = FUN_801029f8(param_1), iVar1 != 0)) &&
+     (iVar1 = FUN_801029a4(), iVar1 == 0)) {
+    FUN_80102f18(param_1,uRam80207db9);
+  }
+  return;
+}

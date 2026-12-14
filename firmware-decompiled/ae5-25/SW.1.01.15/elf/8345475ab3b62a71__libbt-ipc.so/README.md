@@ -2,9 +2,9 @@
 
 # libbt-ipc.so · ARM:LE:32:v8 · 8345475ab3b6
 
-[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [内嵌载荷与地址映射](../embedded-review.md)
 
-正文 3,028 · 未确认 1,755 · 截断正文 2 · 无正文 0 · 候选 272 · 原始警告 22 · 已解释 0 · 剩余疑点 22
+正文 3,030 · 未确认 1,483 · 截断正文 0 · 无正文 0 · 候选 274 · 原始警告 24 · 已解释 0 · 剩余疑点 24
 
 原件路径 `filesystems/spsdk/lib/BW2231/libbt-ipc.so`
 
@@ -34,5 +34,6 @@
 
 | 误识别地址 | 原名称 | 排除依据 |
 | --- | --- | --- |
+| 0xa0012 | FUN\_000a0012 | BW2231 版 libbt-ipc.so 的 .rodata 0x9fe38 起连续 256 个小端半字与按 0xa001 反射多项式逐项计算的 CRC16 表完全相同。该处为下标 237 的表值 0x4dc0，且不满足 ARM 字对齐 |
 | 0x120010 | FUN\_00120010 | 非代码节 .bss |
 | 0x17000c | FUN\_0017000c | 非代码节 .bss |

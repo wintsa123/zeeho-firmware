@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x14784，把地址、模式、字数与数据组装成厂商命令缓冲，按模式设置头字段并交给串口发送。
 // 名称：FUN_00335ca2
 // 地址：0x335ca2
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x24784。
 void FUN_00335ca2(int param_1,undefined4 *param_2,ushort param_3,int param_4)
 
 {
@@ -15,7 +16,7 @@ void FUN_00335ca2(int param_1,undefined4 *param_2,ushort param_3,int param_4)
   undefined1 local_110;
   undefined1 local_10f;
 
-  FUN_003279f8(local_118,0,0x100);
+  memset(local_118,0,0x100);
   local_118[0] = 1;
   local_118[1] = 2;
   local_118[2] = 0xfd;
@@ -44,6 +45,6 @@ void FUN_00335ca2(int param_1,undefined4 *param_2,ushort param_3,int param_4)
     local_118[uVar3 + 3] = (byte)((uint)uVar2 >> 0x18);
     param_2 = param_2 + 1;
   }
-  FUN_00335c4a(local_118,local_118[3] + 4);
+  FUN_0002472c(local_118,local_118[3] + 4);
   return;
 }

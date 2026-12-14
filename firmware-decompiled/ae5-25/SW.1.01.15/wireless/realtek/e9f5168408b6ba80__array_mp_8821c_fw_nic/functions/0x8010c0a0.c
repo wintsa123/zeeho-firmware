@@ -1,19 +1,21 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x802044d2 的字节，按 v1 是否为零选择路径，调用 0x8010c068。
 // 名称：FUN_8010c0a0
 // 地址：0x8010c0a0
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8010c0dc) overlaps instruction at (ram,0x8010c0d8)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-undefined8 FUN_8010c0a0(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+// 执行地址 0x8003c0a0。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+uint FUN_8010c0a0(void)
 
 {
-  undefined4 unaff_retaddr;
+  uint uVar1;
 
-  func_0x8003c068(DAT_8020837e,DAT_8020837c,param_3,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
-  return 0xff80200000;
+  uVar1 = 0;
+  if ((bRam802044d2 & 1) != 0) {
+    uVar1 = (uint)*pbRam8003e940;
+  }
+  if ((bRam8020837c & 1) != 0) {
+    uVar1 = FUN_8010c068(uRam8020837e);
+  }
+  return uVar1 >> 7 & 0xff;
 }

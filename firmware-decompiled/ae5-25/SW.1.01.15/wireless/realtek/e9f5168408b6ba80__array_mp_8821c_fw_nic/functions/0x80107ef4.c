@@ -1,25 +1,24 @@
-// 功能：功能未能确认；函数体调用了 FUN_80037e48。
+// 功能：功能未能确认。读取 0x80207f36 的字节，按 v1 是否为零选择路径，调用 0x80107e48。
 // 名称：FUN_80107ef4
 // 地址：0x80107ef4
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-void FUN_80107ef4(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+// 执行地址 0x80037ef4。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_80107ef4(void)
 
 {
   undefined4 uVar1;
-  undefined4 unaff_retaddr;
 
-  if (DAT_80207f36 == '\0') {
+  if (cRam80207f36 == '\0') {
     uVar1 = 0xa3;
   }
-  else if (DAT_80207f37 == '\0') {
+  else if (cRam80207f37 == '\0') {
     uVar1 = 0xa4;
   }
   else {
     uVar1 = 0xa5;
   }
-  FUN_80037e48(DAT_80207f34,uVar1,param_3,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  FUN_80107e48(uRam80207f34,uVar1);
   return;
 }

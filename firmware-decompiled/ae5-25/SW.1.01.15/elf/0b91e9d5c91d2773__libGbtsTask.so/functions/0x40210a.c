@@ -1,30 +1,33 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x2b56c，以编号定位 0x7c 字节对象，用 +0x72 的长度申请记录，成功时经 0x1177c 入队并发出高位通知。
 // 名称：FUN_0040210a
 // 地址：0x40210a
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x2b56c 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0040210a(int param_1)
 
 {
-  uint uVar1;
-  undefined1 *puVar2;
-  int iVar3;
+  int *piVar1;
+  uint uVar2;
+  undefined1 *puVar3;
+  int iVar4;
 
-  iVar3 = param_1 * 0x7c;
-  uVar1 = (uint)*(byte *)(iVar3 + _DAT_79540000 + 0x72);
-  if ((uVar1 == 0) ||
-     (puVar2 = (undefined1 *)(*_DAT_3a300005)(uVar1 + 3), puVar2 == (undefined1 *)0x0)) {
+  piVar1 = _DAT_0002b88c;
+  iVar4 = param_1 * 0x7c;
+  uVar2 = (uint)*(byte *)(iVar4 + *_DAT_0002b88c + 0x72);
+  if ((uVar2 == 0) ||
+     (puVar3 = (undefined1 *)(*(code *)*_DAT_0002b890)(uVar2 + 3), puVar3 == (undefined1 *)0x0)) {
     return 0;
   }
-  *puVar2 = 0;
-  puVar2[1] = (char)param_1;
-  puVar2[2] = *(undefined1 *)(iVar3 + _DAT_79540000 + 0x72);
-  thunk_EXT_FUN_b403100a
-            (puVar2 + 3,iVar3 + _DAT_79540000 + 0x71,*(undefined1 *)(iVar3 + _DAT_79540000 + 0x72));
-  (*_DAT_177c0005)(puVar2,&DAT_177c0005);
-  (*_DAT_05200001)(DAT_02f90001,0x80000000);
+  *puVar3 = 0;
+  puVar3[1] = (char)param_1;
+  puVar3[2] = *(undefined1 *)(iVar4 + *piVar1 + 0x72);
+  iVar4 = iVar4 + *piVar1;
+  func_0x00055434(puVar3 + 3,iVar4 + 0x71,*(undefined1 *)(iVar4 + 0x72));
+  (*(code *)*_DAT_0002b898)(puVar3,_DAT_0002b894);
+  (*(code *)*_DAT_0002b8a0)(*_DAT_0002b89c,0x80000000);
   return 1;
 }

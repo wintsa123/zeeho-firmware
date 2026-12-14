@@ -1,15 +1,16 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x531cc，比较 0x58f5c 的 +4 半字与 0x57808 的 +10 半字，达到或超过阈值时返回 1。
 // 名称：FUN_00429d6a
 // 地址：0x429d6a
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x531cc 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_00429d6a(void)
 
 {
-  if (_DAT_8f5c0005 < _DAT_5108000f) {
+  if (*(ushort *)(_DAT_000533f8 + 4) < *(ushort *)(_DAT_00053408 + 10)) {
     return 0;
   }
   return 1;

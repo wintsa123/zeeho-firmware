@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x52980，按输入编号清空 16 字节统计项，结合当前时间与 0x57808 的 +4 字段计算并保存下次到期时刻。
 // 名称：FUN_0042951e
 // 地址：0x42951e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x52980 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0042951e(int param_1)
@@ -11,14 +12,15 @@ void FUN_0042951e(int param_1)
 {
   int iVar1;
   int iVar2;
+  undefined4 *puVar3;
 
-  param_1 = param_1 * 0x10;
-  *(undefined4 *)(&DAT_8f6c0001 + param_1) = 0;
-  *(undefined4 *)(param_1 + -0x7093fffb) = 0;
-  *(undefined4 *)(param_1 + -0x7093fff7) = 0;
-  *(undefined4 *)(param_1 + -0x7093fff3) = 0;
-  iVar1 = (*_DAT_8fac0001)();
-  iVar2 = thunk_EXT_FUN_b403100a((uint)_DAT_51080009 << 5,10);
-  *(uint *)(param_1 + -0x7093fff7) = iVar1 + iVar2 & 0xfffffff;
+  puVar3 = (undefined4 *)(param_1 * 0x10 + _DAT_00052b54);
+  *puVar3 = 0;
+  puVar3[1] = 0;
+  puVar3[2] = 0;
+  puVar3[3] = 0;
+  iVar1 = (*(code *)*_DAT_00052b44)();
+  iVar2 = func_0x00055404((uint)*(ushort *)(_DAT_00052b58 + 4) << 5,10);
+  puVar3[2] = iVar1 + iVar2 & 0xfffffff;
   return;
 }

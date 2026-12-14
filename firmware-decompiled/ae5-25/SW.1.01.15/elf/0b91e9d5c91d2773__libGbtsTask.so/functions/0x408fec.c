@@ -1,25 +1,28 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x3244e，将配置半字乘 1000，按模式 0 或 1 选择换算参数，结果加 4 并取低字节，其他模式走异常处理。
 // 名称：FUN_00408fec
 // 地址：0x408fec
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x3244e 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 char FUN_00408fec(void)
 
 {
   char cVar1;
+  int iVar2;
 
-  if (DAT_7f50000e == '\0') {
-    cVar1 = thunk_EXT_FUN_b403100a((uint)_DAT_0ca00027 * 1000,0xbb800000);
+  iVar2 = (uint)*(ushort *)(_DAT_00032760 + 0x22) * 1000;
+  if (*(char *)(_DAT_0003275c + 9) == '\0') {
+    cVar1 = func_0x00055404(iVar2,_DAT_00032768);
     return cVar1 + '\x04';
   }
-  if (DAT_7f50000e == '\x01') {
-    cVar1 = thunk_EXT_FUN_b403100a((uint)_DAT_0ca00027 * 1000,0x7fbc0000);
+  if (*(char *)(_DAT_0003275c + 9) == '\x01') {
+    cVar1 = func_0x00055404(iVar2,_DAT_0003276c);
     return cVar1 + '\x04';
   }
-  (*_DAT_ac440001)(0,0x13f,1,0x85);
-  thunk_EXT_FUN_b4031000();
+  (*(code *)*_DAT_00032764)(0,0x13f,1,0x85);
+  func_0x000553f8();
   return '\0';
 }

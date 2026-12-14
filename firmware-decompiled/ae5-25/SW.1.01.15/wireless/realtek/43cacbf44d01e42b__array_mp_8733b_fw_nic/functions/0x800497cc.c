@@ -1,33 +1,40 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：复制索引指定的 0x2c 字节记录，用记录值乘 1000 或缺省值 5000 判断是否到期，并按结果调用处理及收尾例程。
 // 名称：FUN_800497cc
 // 地址：0x800497cc
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x80049832) overlaps instruction at (ram,0x8004982e)
-    */
-/* WARNING: Control flow encountered bad instruction data */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_800497cc(void)
 
 {
   int iVar1;
-  code *UNRECOVERED_JUMPTABLE;
-  undefined1 auStack_38 [42];
+  uint uVar2;
+  uint uVar3;
+  undefined1 auStack_38 [40];
+  ushort uStack_10;
   char cStack_e;
 
-  iVar1 = func_0x8001778c(auStack_38,(uint)DAT_80204860 * 0x2c + -0x7fdfaf0c,0x2c);
-  if (*(int *)(iVar1 + 0x4d4) == 0) {
-    (*(code *)0x0)();
-    FUN_800496c0(auStack_38);
+  func_0x8001778c(auStack_38,(uint)bRam80204860 * 0x2c + -0x7fdfaf0c,0x2c);
+  iVar1 = (*pcRam802004d4)();
+  if (iVar1 == 0) {
+    if (uStack_10 == 0) {
+      uVar3 = 5000;
+    }
+    else {
+      uVar3 = (uint)uStack_10 * 1000;
+    }
+    uVar2 = FUN_800496c0(auStack_38);
+    if (uVar2 < uVar3) {
+      return;
+    }
+    FUN_800497bc();
   }
-  else if (cStack_e == '\0') {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-    halt_baddata();
+  else {
+    if (cStack_e != '\0') {
+      return;
+    }
+    FUN_80049694();
   }
   FUN_800495f4();
-                    /* WARNING: Could not recover jumptable at 0x80049838. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

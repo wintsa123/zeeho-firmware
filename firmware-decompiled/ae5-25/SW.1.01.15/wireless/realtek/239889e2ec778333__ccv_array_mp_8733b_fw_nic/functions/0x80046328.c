@@ -1,16 +1,14 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：检查 参数1 != 0，按结果决定是否调用 0x800460cc。
 // 名称：FUN_80046328
 // 地址：0x80046328
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80046332) overlaps instruction at (ram,0x8004632e)
-    */
-
-void FUN_80046328(void)
+void FUN_80046328(int param_1)
 
 {
-  FUN_800460cc();
-                    /* WARNING: Treating indirect jump as return */
+  if (param_1 != 0) {
+    FUN_800460cc();
+  }
   return;
 }

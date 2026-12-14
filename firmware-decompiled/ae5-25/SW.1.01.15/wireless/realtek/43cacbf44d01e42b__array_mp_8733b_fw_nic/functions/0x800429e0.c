@@ -1,22 +1,32 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：保存当前字节并用 0x2d 发起回调。按两次状态检查选择原字节配 0x2d、0x5b，或执行另一组通知。
 // 名称：FUN_800429e0
 // 地址：0x800429e0
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Control flow encountered bad instruction data */
-
-code * FUN_800429e0(undefined1 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+void FUN_800429e0(undefined1 param_1)
 
 {
-  int iVar1;
+  undefined1 uVar1;
+  int iVar2;
+  undefined4 uVar3;
 
-  iVar1 = (*DAT_80200214)(0xff,0xff,0x2d,param_4,param_1);
-  if (*(int *)(iVar1 + 0x57c) != 0) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-    halt_baddata();
+  uVar1 = *puRam802015c4;
+  (*pcRam80200214)(0xff,0xff,0x2d);
+  iVar2 = (*pcRam8020057c)();
+  if (iVar2 == 0) {
+    uVar3 = 0x2d;
   }
-  (*(code *)0x0)();
-                    /* WARNING: Treating indirect jump as return */
-  return DAT_80200214;
+  else {
+    FUN_800412c0(param_1,1);
+    iVar2 = FUN_8004b7d0();
+    if (iVar2 != 0) {
+      FUN_8004156c(1,0);
+      (*pcRam80200468)(0);
+      return;
+    }
+    uVar3 = 0x5b;
+  }
+  (*pcRam80200214)(0xff,uVar1,uVar3);
+  return;
 }

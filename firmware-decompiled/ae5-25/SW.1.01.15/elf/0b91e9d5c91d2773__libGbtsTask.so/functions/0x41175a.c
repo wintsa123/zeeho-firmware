@@ -1,20 +1,21 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x3abbc，取对象 +0x1f2 字节组装两字节 0x2fe 报告，随后将对象转交原处理。
 // 名称：FUN_0041175a
 // 地址：0x41175a
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x3abbc 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0041175a(int param_1)
 
 {
-  undefined1 local_14;
-  undefined1 local_13;
+  undefined1 uStack_14;
+  undefined1 uStack_13;
 
-  local_14 = 0;
-  local_13 = *(undefined1 *)(param_1 + 0x1f2);
-  (*_DAT_18500000)(&DAT_18500000,1,2,&local_14,2,0x10a,0);
-  thunk_EXT_FUN_b4031006(param_1);
+  uStack_14 = 0;
+  uStack_13 = *(undefined1 *)(param_1 + 0x1f2);
+  (*(code *)*_DAT_0003ae08)(_DAT_0003ae04,1,2,&uStack_14,2,0x10a,0);
+  func_0x00055d94(param_1);
   return;
 }

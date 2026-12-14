@@ -1,24 +1,21 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_802046ec 的操作。
+// 功能：功能未能确认。读写 0x802046ec 的字节，按比较结果决定是否转到 0x80047b00，调用 0x8004785c。
 // 名称：FUN_80047acc
 // 地址：0x80047acc
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-void FUN_80047acc(void)
+void FUN_80047acc(undefined4 param_1)
 
 {
   int iVar1;
 
   iVar1 = 2;
-  DAT_802046ec = DAT_802046ec + 1;
-  if (*(byte *)(_DAT_802046d8 + 2) < DAT_802046ec) {
-    DAT_802046ec = 0;
+  bRam802046ec = bRam802046ec + 1;
+  if (*(byte *)(iRam802046d8 + 2) < bRam802046ec) {
+    bRam802046ec = 0;
     iVar1 = 3;
   }
-  (*DAT_8020024c)(iVar1,0,*(undefined2 *)(_DAT_802046e4 + iVar1 * 4 + 2),1,0);
-  FUN_8004785c();
-                    /* WARNING: Treating indirect jump as return */
+  (*pcRam8020024c)(0x80047f31,0,*(undefined2 *)(iRam802046e4 + iVar1 * 4 + 2),1,0);
+  FUN_8004785c(iVar1,param_1);
   return;
 }

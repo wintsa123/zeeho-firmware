@@ -1,24 +1,25 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x80200178 的字，写入 a0+0x0 指向的字节，比较 v1 与 227，经 0x80200178 回调。
 // 名称：FUN_80057958
 // 地址：0x80057958
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-void FUN_80057958(undefined1 *param_1,undefined4 param_2,byte param_3)
+undefined4 FUN_80057958(undefined1 *param_1,undefined4 param_2,byte param_3)
 
 {
-  code *UNRECOVERED_JUMPTABLE;
+  undefined4 uVar1;
 
-  if ((param_1 != (undefined1 *)0x0) && (param_3 < 0xe3)) {
+  if ((param_1 == (undefined1 *)0x0) || (0xe2 < param_3)) {
+    uVar1 = 0;
+  }
+  else {
     *param_1 = 0xff;
     param_1[2] = 0x1f;
     param_1[3] = param_3 + 8;
     param_1[4] = 0;
     param_1[5] = param_3 + 6;
-    (*DAT_80200178)(param_1 + 6,param_2,param_3);
+    (*pcRam80200178)(param_1 + 6,param_2,param_3);
+    uVar1 = 1;
   }
-                    /* WARNING: Could not recover jumptable at 0x80057996. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
-  return;
+  return uVar1;
 }

@@ -1,39 +1,56 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6574 补丁 0x1caa4，将两组四字节时长合并成八项表，依据总和和配置字节初始化序号并提交编号 0x19 的通知。
 // 名称：FUN_003edc3e
 // 地址：0x3edc3e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6574 补丁 0x1caa4 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003edc3e(byte *param_1,byte *param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  code *pcVar1;
-  int iVar2;
+  byte bVar1;
+  byte bVar2;
+  byte bVar3;
+  byte bVar4;
+  char cVar5;
+  byte *pbVar6;
+  undefined4 *puVar7;
+  int iVar8;
+  int iVar9;
+  code *pcVar10;
 
-  pcVar1 = _DAT_00b00001;
-  DAT_4f340002 = *param_1;
-  DAT_4f340006 = *param_2;
-  DAT_4f340003 = param_1[1];
-  DAT_4f340007 = param_2[1];
-  DAT_4f340004 = param_1[2];
-  DAT_4f340008 = param_2[2];
-  iVar2 = (uint)param_1[2] + (uint)param_2[2] +
-          (uint)param_1[1] + (uint)param_2[1] + (uint)*param_1 + (uint)*param_2;
-  DAT_4f340005 = param_1[3];
-  DAT_4f340009 = param_2[3];
-  if ((uint)param_1[3] + (uint)param_2[3] + iVar2 == 0) {
-    thunk_EXT_FUN_b4031008();
-    (*pcVar1)(0x19,0);
+  pbVar6 = _DAT_0001cbc4;
+  *_DAT_0001cbc4 = *param_1;
+  pbVar6[4] = *param_2;
+  bVar1 = *param_1;
+  bVar2 = *param_2;
+  pbVar6[1] = param_1[1];
+  pbVar6[5] = param_2[1];
+  bVar3 = param_1[1];
+  bVar4 = param_2[1];
+  pbVar6[2] = param_1[2];
+  pbVar6[6] = param_2[2];
+  iVar9 = (uint)param_1[2] + (uint)param_2[2] +
+          (uint)bVar3 + (uint)bVar4 + (uint)bVar1 + (uint)bVar2;
+  pbVar6[3] = param_1[3];
+  pbVar6[7] = param_2[3];
+  iVar8 = _DAT_0001cbd0;
+  puVar7 = _DAT_0001cbc8;
+  pcVar10 = (code *)*_DAT_0001cbc8;
+  if ((uint)param_1[3] + (uint)param_2[3] + iVar9 == 0) {
+    func_0x00025ae8();
+    (*pcVar10)(0x19,0);
     return;
   }
-  DAT_6b300006 = *(char *)(_DAT_6b300001 + 2);
-  if (DAT_6b300006 == '\0') {
-    DAT_6b300006 = '\x16';
+  cVar5 = *(char *)(*_DAT_0001cbcc + 2);
+  *(char *)(_DAT_0001cbd0 + 5) = cVar5;
+  if (cVar5 == '\0') {
+    *(undefined1 *)(iVar8 + 5) = 0x16;
   }
-  DAT_6b300007 = 0;
-  (*_DAT_00b00001)(0x19,0,&DAT_00b00001,iVar2,param_4);
-  (*_DAT_b4300001)(0x19,0,0,0,0);
+  *(undefined1 *)(iVar8 + 6) = 0;
+  (*pcVar10)(0x19,0,puVar7,iVar9,param_4);
+  (*(code *)*_DAT_0001cbd4)(0x19,0,0,0,0);
   return;
 }

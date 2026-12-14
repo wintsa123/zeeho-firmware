@@ -1,20 +1,20 @@
-// 功能：功能未能确认；函数体调用了 FUN_800329e8。
+// 功能：功能未能确认。读取 0x80207dba 的字节，按 v0 是否为零选择路径，调用 0x801029e8。
 // 名称：FUN_80102a10
 // 地址：0x80102a10
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-uint FUN_80102a10(void)
+// 执行地址 0x80032a10。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+byte FUN_80102a10(void)
 
 {
-  uint uVar1;
-  undefined8 uVar2;
+  int iVar1;
+  byte bVar2;
 
-  uVar2 = FUN_800329e8();
-  uVar1 = (uint)((ulonglong)uVar2 >> 0x20);
-  if ((int)uVar2 != 0) {
-    uVar1 = DAT_80207dba & 1;
+  iVar1 = FUN_801029e8();
+  bVar2 = 0;
+  if (iVar1 != 0) {
+    bVar2 = bRam80207dba & 1;
   }
-                    /* WARNING: Treating indirect jump as return */
-  return uVar1;
+  return bVar2;
 }

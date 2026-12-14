@@ -1,25 +1,24 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x21344 CsrAbcspTxMsgQueueClean，锁定 ABCSP 发送队列，逐项取出并释放载荷与节点，解锁后返回清理条数。
 // 名称：FUN_00342862
 // 地址：0x342862
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x31344。
 int FUN_00342862(void)
 
 {
   int iVar1;
   int iVar2;
 
-  FUN_00327d18(_DAT_fd2ae5eb);
+  pthread_mutex_lock((pthread_mutex_t *)abcsp_queue_mutex);
   iVar2 = 0;
-  while (*_DAT_fe76e5dc != 0) {
-    iVar1 = FUN_00328048(_DAT_fe76e5dc);
-    FUN_00327fac(*(undefined4 *)(iVar1 + 4));
-    FUN_00327fb0(iVar1);
+  while (CsrAbcspQStart != 0) {
+    iVar1 = driver_CsrQueueMsgTake(&CsrAbcspQStart);
+    driver_CsrPmemFree(*(undefined4 *)(iVar1 + 4));
+    driver_CsrPmemFree(iVar1);
     iVar2 = iVar2 + 1;
   }
-  FUN_00327c50(_DAT_fe76e5dc);
+  pthread_mutex_unlock((pthread_mutex_t *)abcsp_queue_mutex);
   return iVar2;
 }

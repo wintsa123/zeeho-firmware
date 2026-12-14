@@ -1,13 +1,12 @@
-// 功能：将调用转交给 func_0x8005002c，不传入参数。
+// 功能：把调用转交给 0x8005002c。
 // 名称：FUN_80042a5c
 // 地址：0x80042a5c
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80042a5c(void)
 
 {
-  func_0x8005002c();
-                    /* WARNING: Treating indirect jump as return */
+  FUN_8005002c();
   return;
 }

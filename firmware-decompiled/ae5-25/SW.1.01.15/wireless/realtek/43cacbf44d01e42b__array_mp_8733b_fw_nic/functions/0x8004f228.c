@@ -1,25 +1,21 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x80200490 的字，按 v0 是否为零选择路径，调用 0x8004f150。
 // 名称：FUN_8004f228
 // 地址：0x8004f228
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004f228(undefined1 param_1,undefined2 param_2,uint param_3,uint param_4)
 
 {
   uint uVar1;
-  int iVar2;
-  code *UNRECOVERED_JUMPTABLE;
+  uint uVar2;
 
-  if (param_3 + 1 != 0) {
-    FUN_8004f150(param_1,param_2);
-    uVar1 = (*DAT_80200490)(param_3);
-    param_4 = param_4 << (uVar1 & 0x1f) & param_3 | ~param_3 & param_3 + 1;
+  if (param_3 != 0xffffffff) {
+    uVar1 = FUN_8004f150(param_1,param_2);
+    uVar2 = (*pcRam80200490)(param_3);
+    param_4 = param_4 << (uVar2 & 0x1f) & param_3 | ~param_3 & uVar1;
   }
-  iVar2 = FUN_8004f19c(param_1,param_2,param_4);
-  (**(code **)(iVar2 + 0x744))(10);
-                    /* WARNING: Could not recover jumptable at 0x8004f28e. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  FUN_8004f19c(param_1,param_2,param_4);
+  (*pcRam80200744)(10);
   return;
 }

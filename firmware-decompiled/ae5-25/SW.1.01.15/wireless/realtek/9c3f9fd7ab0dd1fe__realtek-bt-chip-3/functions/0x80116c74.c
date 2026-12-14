@@ -1,8 +1,8 @@
-// 功能：功能未能确认。
+// 功能：功能未能确认。比较 v0 与 7，返回路径可见 0x12。
 // 名称：FUN_80116c74
 // 地址：0x80116c74
 // 组件：realtek-bt-chip-3
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，MIPS16 带延迟槽
 
 undefined4 FUN_80116c74(int param_1)
 

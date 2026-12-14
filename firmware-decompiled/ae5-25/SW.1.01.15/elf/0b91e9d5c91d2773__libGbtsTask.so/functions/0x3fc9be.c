@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x25e20，从共享标志选取编号与类型，截取两个字段低 16 位并连同当前对象信息提交到 0x11118 槽。
 // 名称：FUN_003fc9be
 // 地址：0x3fc9be
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x25e20 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003fc9be(int param_1)
@@ -15,9 +16,9 @@ void FUN_003fc9be(int param_1)
 
   uVar2 = 4;
   uVar3 = 0x19;
-  if ((~DAT_015d0010 & 0x82) == 0) {
-    uVar3 = *(undefined1 *)(_DAT_07a80074 + 0x1f2);
-    if ((DAT_015d0000 & 1) == 0) {
+  if ((~*(byte *)(_DAT_00025fac + 0x10) & 0x82) == 0) {
+    uVar3 = *(undefined1 *)(*(int *)(_DAT_00025fb4 + 0x74) + 0x1f2);
+    if ((*_DAT_00025fb0 & 1) == 0) {
       uVar2 = 6;
     }
     else {
@@ -25,10 +26,10 @@ void FUN_003fc9be(int param_1)
     }
   }
   else {
-    if ((~DAT_015d0010 & 0x81) != 0) {
+    if ((~*(byte *)(_DAT_00025fac + 0x10) & 0x81) != 0) {
       return;
     }
-    if ((DAT_015d0000 & 1) != 0) {
+    if ((*_DAT_00025fb0 & 1) != 0) {
       uVar2 = 0xe;
     }
   }
@@ -36,6 +37,8 @@ void FUN_003fc9be(int param_1)
   if (param_1 != 0) {
     uVar1 = 2;
   }
-  (*_DAT_11180000)(uVar1,uVar2,_DAT_07a80020 & 0xffff,_DAT_07a8001c & 0xffff,uVar3,0);
+  (*(code *)*_DAT_00025fb8)
+            (uVar1,uVar2,*(uint *)(_DAT_00025fb4 + 0x20) & 0xffff,
+             *(uint *)(_DAT_00025fb4 + 0x1c) & 0xffff,uVar3,0);
   return;
 }

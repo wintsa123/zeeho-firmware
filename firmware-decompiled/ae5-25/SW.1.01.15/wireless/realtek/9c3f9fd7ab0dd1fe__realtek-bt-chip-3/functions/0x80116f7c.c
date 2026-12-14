@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：功能未能确认。比较 s0 与 1601，通过 0x80116fd0 的字面量 0x80116e55 转交处理。
 // 名称：FUN_80116f7c
 // 地址：0x80116f7c
 // 组件：realtek-bt-chip-3
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，MIPS16 带延迟槽
 
 uint FUN_80116f7c(undefined4 param_1)
 
@@ -10,20 +10,19 @@ uint FUN_80116f7c(undefined4 param_1)
   uint uVar1;
   uint uVar2;
   uint uVar3;
-  undefined4 local_18;
-  undefined4 local_14 [2];
+  undefined4 uStack_18;
+  undefined4 auStack_14 [2];
 
-  (*DAT_80116fd0)(param_1,0xf710,0x256,0x20,0,local_14,&local_18);
+  (*pcRam80116fd0)(param_1,0xf710,0x256,0x20,0,auStack_14,&uStack_18);
   uVar3 = 0;
   uVar2 = 0x4b0;
   do {
-    uVar1 = (*DAT_80116fd4)(uVar2,0);
+    uVar1 = (*pcRam80116fd4)(uVar2,0);
     if (uVar3 < uVar1) {
       uVar3 = uVar1;
     }
     uVar2 = uVar2 + 0x21;
   } while (uVar2 < 0x641);
-  (*DAT_80116fd8)(local_14[0],local_18);
-                    /* WARNING: Treating indirect jump as return */
+  (*pcRam80116fd8)(auStack_14[0],uStack_18);
   return uVar3;
 }

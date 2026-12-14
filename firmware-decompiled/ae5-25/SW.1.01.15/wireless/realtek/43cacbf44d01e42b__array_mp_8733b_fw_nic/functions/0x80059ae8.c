@@ -1,68 +1,61 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：登记事件读数，按启用位与阶段选择恢复或通知路径，并在两组均启用时按低四位数量遍历记录。
 // 名称：FUN_80059ae8
 // 地址：0x80059ae8
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x80059c74) overlaps instruction at (ram,0x80059c72)
-    */
-/* WARNING: Control flow encountered bad instruction data */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80059ae8(undefined1 param_1)
 
 {
-  byte bVar1;
+  uint uVar1;
   int iVar2;
-  uint uVar3;
-  uint uVar4;
-  byte extraout_v1;
-  undefined4 uVar5;
-  code *UNRECOVERED_JUMPTABLE;
-  code *in_pc;
+  undefined4 uVar3;
 
-  iVar2 = FUN_800457a8(param_1,0,*DAT_80201844);
-  bVar1 = *(byte *)(iVar2 + 0x6ba8);
-  if (((((bVar1 & 1) != 0) && (*(char *)(iVar2 + 0x6ba5) != '\x04')) &&
-      (*(char *)(iVar2 + 0x6ba6) != '\x02')) && ((bVar1 & 2) == 0)) {
-    if ((bVar1 & 0x80) == 0) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-      halt_baddata();
-    }
-    iVar2 = func_0x8004fbb4(*(undefined1 *)(iVar2 + 0x6bab));
-    if (*(char *)(iVar2 + 0x6ba6) == '\f') {
-      uVar5 = 8;
+  FUN_800457a8(param_1,0,*puRam80201844);
+  if ((((bRam80206ba8 & 1) != 0) && (cRam80206ba5 != '\x04')) && (cRam80206ba6 != '\x02')) {
+    if ((bRam80206ba8 & 2) == 0) {
+      if ((bRam80206ba8 & 0x80) == 0) {
+        (*pcRam80200214)(0xff,0xff,0xff);
+      }
+      else {
+        FUN_8004fd38(uRam80206bab);
+      }
+      FUN_8004fbb4();
+      if (cRam80206ba6 == '\f') {
+        uVar3 = 8;
+      }
+      else {
+        if (cRam80206ba6 != '\x04') goto LAB_80059b84;
+        uVar3 = 0;
+      }
+      FUN_80043ac0(uVar3,0,uRam80206ba9);
     }
     else {
-      if (*(char *)(iVar2 + 0x6ba6) != '\x04') goto code_r0x80059b88;
-      uVar5 = 0;
+      FUN_8004fb84();
     }
-    FUN_80043ac0(uVar5,0,*(undefined1 *)(iVar2 + 0x6ba9));
   }
-code_r0x80059b88:
-  if (((DAT_80206bc4 & 1) != 0) && ((DAT_80206ba8 & 1) != 0)) {
-    if ((DAT_80206bc9 & 0x40) != 0) {
-      DAT_80206bc9 = DAT_80206bc9 | 0x20;
-      iVar2 = FUN_80049b30(DAT_80200720);
-      uVar3 = FUN_80049b30(*(undefined4 *)(iVar2 + 0x728));
-      uVar4 = 0;
-      while ((uVar4 < (uVar3 & 0xf) && ((*(byte *)(uVar4 * 0xc + -0x7fdf9431) & 7) != 2))) {
-        uVar4 = uVar4 + 1 & 0xff;
+LAB_80059b84:
+  if (((bRam80206bc4 & 1) != 0) && ((bRam80206ba8 & 1) != 0)) {
+    if ((bRam80206bc9 & 0x40) != 0) {
+      bRam80206bc9 = bRam80206bc9 | 0x20;
+      FUN_80049b30(uRam80200720);
+      FUN_80049b30(uRam80200728);
+      uVar1 = 0;
+      while ((uVar1 < (bRam80206bc6 & 0xf) && ((*(byte *)(uVar1 * 0xc + -0x7fdf9431) & 7) != 2))) {
+        uVar1 = uVar1 + 1 & 0xff;
       }
-      DAT_80206bc4 = DAT_80206bc4 & 0xe1 | (byte)((uVar4 & 0xf) << 1);
-      (*DAT_802001c4)(DAT_80206bd0 & 0xf);
-      DAT_80206bc9 = extraout_v1 & 0xbf;
+      bRam80206bc4 = bRam80206bc4 & 0xe1 | (byte)((uVar1 & 0xf) << 1);
+      (*pcRam802001c4)(bRam80206bd0 & 0xf);
+      bRam80206bc9 = bRam80206bc9 & 0xbf;
     }
-    iVar2 = (*DAT_80200708)(2,DAT_80206bc4 >> 1 & 0xf);
-    in_pc = (code *)(*(uint *)(iVar2 + 0x734) & 0xfffffffe);
+    (*pcRam80200708)(2,bRam80206bc4 >> 1 & 0xf);
+    iVar2 = (*pcRam80200734)();
+    if (iVar2 == 0) {
+      (*pcRam80200710)(6);
+    }
+    FUN_8005814c(((uRam80206bb0 >> 10) -
+                 (uint)(*(byte *)((bRam80206bc4 >> 1 & 0xf) * 0xc + -0x7fdf9430) >> 4)) -
+                 ((int)(*pbRam80201a9c - 1) >> 5) & 0xff);
   }
-  (*in_pc)();
-  iVar2 = (*DAT_80200710)(6);
-  FUN_8005814c(((_DAT_80206bb0 >> 10) -
-               (uint)((byte)(&DAT_80206bd0)[(DAT_80206bc4 >> 1 & 0xf) * 0xc] >> 4)) -
-               ((int)(**(byte **)(iVar2 + 0x1a9c) - 1) >> 5) & 0xff);
-                    /* WARNING: Could not recover jumptable at 0x80059cc0. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

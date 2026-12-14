@@ -1,13 +1,17 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6574 补丁 0x244a4，拆分输入字段，填入输出指针、状态和多字节数据，再通过回调换算输出中的两个编号。
 // 名称：FUN_000e4120
 // 地址：0xe4120
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6574 补丁 0x244a4 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000e4120(undefined1 *param_1,int param_2)
 
 {
-  undefined1 uVar1;
+  undefined4 *puVar1;
+  undefined1 uVar2;
 
   param_1[6] = 1;
   *(int *)(param_1 + 8) = param_2 + 0xd;
@@ -38,13 +42,14 @@ void FUN_000e4120(undefined1 *param_1,int param_2)
   param_1[0x2d] = *(undefined1 *)(param_2 + 0x36);
   param_1[0x2e] = *(undefined1 *)(param_2 + 0x37);
   param_1[0x2f] = *(undefined1 *)(param_2 + 0x38);
-  uVar1 = (*(code *)0x7475615f)(**(undefined1 **)(param_1 + 8));
-  param_1[5] = uVar1;
-  uVar1 = (*(code *)0x6c655f68)(**(undefined1 **)(param_1 + 0x1c));
-  *param_1 = uVar1;
+  uVar2 = (*(code *)*_DAT_00024828)(**(undefined1 **)(param_1 + 8));
+  param_1[5] = uVar2;
+  uVar2 = (*(code *)*_DAT_0002482c)(**(undefined1 **)(param_1 + 0x1c));
+  *param_1 = uVar2;
   *(undefined2 *)(param_1 + 2) = *(undefined2 *)(param_1 + 0x24);
+  puVar1 = _DAT_00024830;
   param_1[4] = param_1[0x2a];
-  uVar1 = (*(code *)&SUB_63620066)(param_1[0x28]);
-  param_1[1] = uVar1;
+  uVar2 = (*(code *)*puVar1)(param_1[0x28]);
+  param_1[1] = uVar2;
   return;
 }

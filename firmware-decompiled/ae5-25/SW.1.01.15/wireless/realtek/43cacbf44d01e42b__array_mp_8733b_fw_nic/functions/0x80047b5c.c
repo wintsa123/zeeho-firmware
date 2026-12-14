@@ -1,26 +1,31 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x802046c0 的字，写入 v0+0x16 指向的半字，比较 v0 与 2，调用 0x80047a84。
 // 名称：FUN_80047b5c
 // 地址：0x80047b5c
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80047b5c(void)
 
 {
   char cVar1;
-  code *UNRECOVERED_JUMPTABLE;
 
-  if (((byte)(*(char *)(_DAT_802046c0 + 1) - 2U) < 2) && (_DAT_802046d0[5] == '\0')) {
-    *(short *)(_DAT_802046c4 + 0x16) = *(short *)(_DAT_802046c4 + 0x16) + 1;
+  if (((byte)(*(char *)(iRam802046c0 + 1) - 2U) < 2) && (pcRam802046d0[5] == '\0')) {
+    *(short *)(iRam802046c4 + 0x16) = *(short *)(iRam802046c4 + 0x16) + 1;
   }
-  cVar1 = *_DAT_802046d0;
-  if (((cVar1 != '\x05') && (cVar1 != '\x06')) && (2 < (byte)(cVar1 - 1U))) {
+  cVar1 = *pcRam802046d0;
+  if (cVar1 == '\x05') {
+    if (pcRam802046d0[3] != '\0') {
+      FUN_80047a84();
+      return;
+    }
+  }
+  else if (cVar1 != '\x06') {
+    if ((byte)(cVar1 - 1U) < 3) {
+      return;
+    }
     FUN_80047530(4);
+    return;
   }
-                    /* WARNING: Could not recover jumptable at 0x80047bc4. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  FUN_80047b3c();
   return;
 }

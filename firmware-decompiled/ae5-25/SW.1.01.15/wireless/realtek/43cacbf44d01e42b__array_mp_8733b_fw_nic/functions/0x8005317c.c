@@ -1,127 +1,100 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：根据当前速率与带宽限制选择降速、调整保护间隔或降低带宽的路径。
 // 名称：FUN_8005317c
 // 地址：0x8005317c
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x8005333c) overlaps instruction at (ram,0x80053338)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8005317c(uint param_1,uint param_2,uint param_3)
 
 {
-  byte bVar1;
-  byte bVar2;
-  int iVar3;
-  undefined1 uVar4;
-  int iVar5;
-  byte extraout_v1;
-  int extraout_v1_00;
-  int extraout_v1_01;
-  char *pcVar6;
-  undefined1 *puVar7;
-  undefined4 uVar8;
-  uint uVar9;
-  undefined4 unaff_retaddr;
-  undefined1 auStack_50 [16];
-  undefined4 local_40;
-  uint local_3c;
-  char local_38;
-  byte local_37 [7];
-  uint local_30;
-  uint local_2c;
-  uint local_28;
-  uint local_24;
-  uint local_20;
-  uint local_1c;
-  uint local_18;
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  byte bStack_38;
+  byte abStack_37 [7];
+  uint uStack_30;
+  uint uStack_2c;
+  uint uStack_28;
+  uint uStack_24;
+  uint uStack_20;
+  uint uStack_1c;
+  uint uStack_18;
 
-  uVar8 = 0xff;
-  local_2c = param_1 & 0xff;
-  iVar3 = local_2c * 0x30;
-  local_1c = param_2 & 0xff;
-  local_18 = param_3 & 0xff;
-  uVar4 = FUN_80051af0();
-  *(undefined1 *)(extraout_v1_00 + 0x18) = uVar4;
-  local_20 = (uint)*(byte *)(extraout_v1_00 + 0x18);
-  local_28 = (uint)(byte)(&DAT_80207600)[iVar3];
-  local_24 = (uint)(byte)(&DAT_80207601)[iVar3];
-  bVar1 = (&DAT_80207607)[iVar3];
-  local_37[0] = bVar1 >> 2 & 3;
-  bVar2 = (&DAT_8020760c)[iVar3];
-  *(undefined1 *)(iVar3 + -0x7fdf89fc) = 0xff;
-  *(undefined1 *)(iVar3 + -0x7fdf89fb) = 0xff;
-  *(undefined1 *)(iVar3 + -0x7fdf89da) = 0xff;
-  *(undefined1 *)(iVar3 + -0x7fdf89d9) = 0xff;
-  (&DAT_8020760c)[iVar3] = bVar2 & 0xe7;
-  uVar9 = 3;
-  if ((_DAT_80207228 & 0x400) == 0) {
-    uVar9 = local_1c;
+  uStack_2c = param_1 & 0xff;
+  iVar1 = uStack_2c * 0x30;
+  uStack_1c = param_2 & 0xff;
+  uStack_18 = param_3 & 0xff;
+  bStack_38 = FUN_80051af0();
+  uStack_20 = (uint)bStack_38;
+  uStack_28 = (uint)*(byte *)(iVar1 + -0x7fdf8a00);
+  uStack_24 = (uint)*(byte *)(iVar1 + -0x7fdf89ff);
+  abStack_37[0] = *(byte *)(iVar1 + -0x7fdf89f9) >> 2 & 3;
+  *(undefined1 *)(iVar1 + -0x7fdf89fc) = 0xff;
+  *(undefined1 *)(iVar1 + -0x7fdf89fb) = 0xff;
+  *(undefined1 *)(iVar1 + -0x7fdf89da) = 0xff;
+  *(undefined1 *)(iVar1 + -0x7fdf89d9) = 0xff;
+  *(byte *)(iVar1 + -0x7fdf89f4) = *(byte *)(iVar1 + -0x7fdf89f4) & 0xe7;
+  if ((uRam80207228 & 0x400) != 0) {
+    FUN_8005062c(0x8020234c,uStack_20,abStack_37[0],*(byte *)(iVar1 + -0x7fdf89f9) & 3);
   }
-  FUN_8005062c(s_DnRate_bx_BW_bx_MaxBW_bx_8020234c,local_20,local_37[0],bVar1 & uVar9);
-  if (extraout_v1_01 == 0) goto code_r0x8005331c;
-  local_30 = local_20 & 0x7f;
-  if (local_28 < local_30) {
-    local_38 = (char)local_28;
+  if (uStack_1c == 0) {
+    return;
   }
-  if (local_30 == local_24) goto code_r0x8005331c;
-  if (local_24 < local_30) {
-    if (local_30 == 0) {
-      uVar9 = 0;
-      iVar5 = FUN_80051e8c(local_2c,&local_38,2,2);
-      if (iVar5 == 0) {
-        for (; uVar9 < local_1c; uVar9 = uVar9 + 1 & 0xff) {
-          local_28 = local_30 - 0x54 & 0xff;
-          while( true ) {
-            puVar7 = auStack_50;
-            uVar4 = FUN_80051d60(auStack_50,2,local_2c,(&DAT_8020760c)[iVar3] & 3);
-            puVar7[0x18] = uVar4;
-            if (local_30 <= local_24) break;
-            if ((local_38 != -1) || (local_30 = local_30 - 1 & 0xff, local_30 == local_28))
-            goto code_r0x800532c0;
-          }
-          puVar7[0x18] = (char)local_24;
-code_r0x800532c0:
+  uStack_30 = uStack_20 & 0x7f;
+  if (uStack_28 < uStack_30) {
+    bStack_38 = (byte)uStack_28;
+  }
+  if (uStack_30 == uStack_24) {
+    return;
+  }
+  if (uStack_30 <= uStack_24) {
+    bStack_38 = (byte)uStack_24;
+    uVar3 = 0;
+    goto LAB_800532fa;
+  }
+  iVar2 = FUN_80051ce8(uStack_2c,&bStack_38,abStack_37,2);
+  if (iVar2 == 0) {
+    iVar2 = FUN_80051e8c(uStack_2c,&bStack_38,2);
+    uVar4 = 0;
+    if (iVar2 == 0) {
+      for (; uVar4 < uStack_1c; uVar4 = uVar4 + 1 & 0xff) {
+        uStack_28 = uStack_30 - 0x54 & 0xff;
+        while (bStack_38 = FUN_80051d60(uStack_30,2,uStack_2c,*(byte *)(iVar1 + -0x7fdf89f4) & 3),
+              uStack_24 < uStack_30) {
+          if ((bStack_38 != 0xff) || (uStack_30 = uStack_30 - 1 & 0xff, uStack_30 == uStack_28))
+          goto LAB_800532c0;
         }
-        if ((_DAT_80207228 & 0x400) != 0) {
-          pcVar6 = (char *)0x80202384;
-          goto code_r0x800532f4;
-        }
+        bStack_38 = (byte)uStack_24;
+LAB_800532c0:
       }
-      else if ((_DAT_80207228 & 0x400) != 0) {
-        pcVar6 = (char *)0x80202374;
-code_r0x800532f4:
-        uVar8 = 1;
-        FUN_8005062c(pcVar6,local_38);
-        goto LAB_800532fa;
+      if ((uRam80207228 & 0x400) != 0) {
+        uVar3 = 0x80202384;
+        goto LAB_800532f4;
       }
     }
-    else {
-      FUN_80051ce8(local_2c,&local_38,local_37);
-      if ((_DAT_80207228 & 0x400) != 0) {
-        pcVar6 = s_5_BwDwn__bx_80202368;
-        goto code_r0x800532f4;
-      }
+    else if ((uRam80207228 & 0x400) != 0) {
+      uVar3 = 0x80202374;
+LAB_800532f4:
+      FUN_8005062c(uVar3,bStack_38);
     }
-    uVar8 = 1;
   }
-  else {
-    local_38 = (char)local_24;
-    uVar8 = 0;
+  else if ((uRam80207228 & 0x400) != 0) {
+    uVar3 = 0x80202368;
+    goto LAB_800532f4;
   }
+  uVar3 = 1;
 LAB_800532fa:
-  if (local_18 == 1) {
-    (&DAT_8020760c)[iVar3] = (&DAT_8020760c)[iVar3] & 0xe7;
-    uVar8 = 0;
+  if (uStack_18 == 1) {
+    *(byte *)(iVar1 + -0x7fdf89f4) = *(byte *)(iVar1 + -0x7fdf89f4) & 0xe7;
+    uVar3 = 0;
   }
-code_r0x8005331c:
-  local_3c = (byte)(&DAT_8020760c)[iVar3] >> 3 & 3;
-  local_40 = uVar8;
-  FUN_8005062c(s_Rt__bx__bx__bx_Try__bx_M_Try__bx_80202394,local_38,
-               *(undefined1 *)(iVar3 + -0x7fdf89fc),*(undefined1 *)(iVar3 + -0x7fdf89fb));
-  *(byte *)(iVar3 + -0x7fdf89f5) = extraout_v1 & 0xf | 0x20;
-  FUN_80052954(local_2c,local_38,uVar8,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  if ((uRam80207228 & 0x400) != 0) {
+    FUN_8005062c(0x80202394,bStack_38,*(undefined1 *)(iVar1 + -0x7fdf89fc),
+                 *(undefined1 *)(iVar1 + -0x7fdf89fb),uVar3,*(byte *)(iVar1 + -0x7fdf89f4) >> 3 & 3)
+    ;
+  }
+  *(byte *)(iVar1 + -0x7fdf89f5) = *(byte *)(iVar1 + -0x7fdf89f5) & 0xf | 0x20;
+  FUN_80052954(uStack_2c,bStack_38,uVar3,abStack_37[0]);
   return;
 }

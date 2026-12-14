@@ -2,9 +2,9 @@
 
 # realtek-bt-chip-1 · MIPS:LE:32:16e · 942f6e8efc13
 
-[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
+[上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [地址换算和分支约定](../realtek-review.md)
 
-正文 68 · 未确认 65 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 62 · 已解释 0 · 剩余疑点 62
+正文 74 · 未确认 61 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 62 · 已解释 62 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/etc/bluetooth/rtl8733bs_8723fs_fw`
 
@@ -16,9 +16,9 @@
 
 Realtek 无线固件。以下功能依据静态注释推断。
 
-- [0x80111b60](functions/0x80111b60.c) 功能未能确认。
-- [0x80111fbc](functions/0x80111fbc.c) 通过 DAT\_80111fcc 指向的例程转发调用，间接跳转目标未确认。
-- [0x80113eb4](functions/0x80113eb4.c) 直接返回，伪代码中未见其他操作。
+- [0x80111b60](functions/0x80111b60.c) 拆分并写出首个 32 位读数的高低半字，随后从 PC 相对常量池安装多个回调，包括 0x80111d4c 和 0x80111d5c。
+- [0x80111d4c](functions/0x80111d4c.c) 将 0x80111d58 字面量指向的存储单元清零，并在返回延迟槽中置返回值为 0。
+- [0x80111d5c](functions/0x80111d5c.c) 按首字节选择 700 字节记录。状态为 0xf 且其余使能条件成立时清零第三参数所指字节并返回 1，否则返回 0。
 
 ## 调用线索
 

@@ -1,17 +1,18 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA1023 补丁 0x21c54，配置状态为 1 时先处理 0x28c0 记录，再将 0x2894、输入和零提交到下一回调。
 // 名称：FUN_003e650e
 // 地址：0x3e650e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA1023 补丁 0x21c54 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003e650e(undefined4 param_1)
 
 {
-  if (DAT_28d40003 == '\x01') {
-    (*_DAT_28c40000)(&DAT_28c40000);
+  if (*(char *)(_DAT_00021e7c + 3) == '\x01') {
+    (*(code *)*_DAT_00021e84)(_DAT_00021e80);
   }
-  (*_DAT_41e40000)(&DAT_28940001,param_1,0);
+  (*(code *)*_DAT_00021e8c)(_DAT_00021e88,param_1,0);
   return;
 }

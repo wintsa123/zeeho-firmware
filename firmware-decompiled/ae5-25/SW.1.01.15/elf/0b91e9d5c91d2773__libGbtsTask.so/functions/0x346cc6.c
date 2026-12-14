@@ -1,492 +1,472 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x257a8 download_patch_rtl，读取模块与 PCM 配置，选择匹配的 Realtek ePatch 和配置数据，准备后续传输。
 // 名称：FUN_00346cc6
 // 地址：0x346cc6
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x357a8。
 void FUN_00346cc6(void)
 
 {
-  int iVar1;
-  undefined4 uVar2;
-  int iVar3;
+  FILE *pFVar1;
+  int iVar2;
+  uint uVar3;
   code *pcVar4;
   int iVar5;
   undefined4 *puVar6;
-  uint uVar7;
-  dword *pdVar8;
-  undefined4 uVar9;
-  uint *puVar10;
-  short *psVar11;
-  undefined1 *puVar12;
-  undefined4 uStack_34;
-  undefined4 uStack_30;
-  undefined4 uStack_2c;
-  undefined4 uStack_28;
-  undefined4 uStack_24;
-  char local_20;
+  void *pvVar7;
+  uint *param2;
+  short *psVar8;
+  void *pvVar9;
+  undefined1 *puVar10;
+  char acStack_34 [21];
   char local_1f;
   char local_1b;
 
-  iVar1 = FUN_00327b48();
-  if (0 < iVar1) {
-    uVar9 = *_DAT_a5932bd2;
-    uVar2 = FUN_00327ef0();
-    FUN_00328010(uVar9,0xf1c06d02,uVar2,0x9e826cef);
+  iVar2 = driver_get_log_level();
+  pFVar1 = stderr;
+  if (0 < iVar2) {
+    uVar3 = driver_get_module();
+    fprintf(pFVar1,"[GOC-E] download_patch_rtl:%x%s",uVar3,"\n");
   }
-  iVar1 = FUN_00327b48();
-  if (0 < iVar1) {
-    FUN_00328010(*_DAT_a5932bd2,0x6746d22,0xf1c06d1c);
+  iVar2 = driver_get_log_level();
+  if (0 < iVar2) {
+    fprintf(stderr,"[GOC-E] get pcm from ap%s","\n");
   }
-  FUN_0032806c(&local_20);
-  iVar1 = FUN_00327eec();
-  if (iVar1 == 0x8204) {
-    iVar3 = FUN_00327b44();
-    iVar1 = _DAT_b7432bd2;
-    if (1 < iVar3) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_ba252be0,0x9e506d49,0x9e506d43);
+  driver_get_pcm_type(acStack_34 + 0x14);
+  iVar2 = driver_get_module();
+  if (iVar2 == 0x8204) {
+    iVar2 = driver_get_log_level();
+    if (1 < iVar2) {
+      fprintf(stdout,"[GOC-D] download for 8723b%s","\n");
     }
-    _DAT_05dc6d85 = _DAT_ba552be0 - _DAT_b7432bd2;
-    _DAT_05dc6d81 = FUN_003277f4();
-    FUN_00327d9c(_DAT_05dc6d81,iVar1,_DAT_05dc6d85);
-    iVar1 = _DAT_a4cf2bd2;
-    _DAT_05dc6d7d = _DAT_b98d2be3 - _DAT_a4cf2bd2;
-    _DAT_05dc6d79 = FUN_003277f0();
-    FUN_00327da0(_DAT_05dc6d79,iVar1,_DAT_05dc6d7d);
+    DAT_00145bb4 = 0xb598;
+    DAT_00145bb0 = (void *)driver_CsrPmemAlloc();
+    memcpy(DAT_00145bb0,&DAT_00036999,DAT_00145bb4);
+    DAT_00145bac = 0x3b;
+    DAT_00145ba8 = (void *)driver_CsrPmemAlloc();
+    memcpy(DAT_00145ba8,&DAT_00041f31,DAT_00145bac);
   }
   else {
-    iVar1 = FUN_00327eec();
-    if (iVar1 == 0x8202) {
-      iVar3 = FUN_00327b44();
-      iVar1 = _DAT_b6d32bd2;
-      if (1 < iVar3) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_ba252be0,0x9e006db9,0x9e006db3);
+    iVar2 = driver_get_module();
+    if (iVar2 == 0x8202) {
+      iVar2 = driver_get_log_level();
+      if (1 < iVar2) {
+        fprintf(stdout,"[GOC-D] download for 8703b%s","\n");
       }
-      _DAT_05786df5 = _DAT_ba652be0 - _DAT_b6d32bd2;
-      _DAT_05786df1 = FUN_003277f4();
-      FUN_00327d9c(_DAT_05786df1,iVar1,_DAT_05786df5);
-      iVar1 = _DAT_a4532bd2;
-      _DAT_05786ded = _DAT_b9292be3 - _DAT_a4532bd2;
-      _DAT_05786de9 = FUN_003277f0();
-      FUN_00327da0(_DAT_05786de9,iVar1,_DAT_05786ded);
+      DAT_00145bb4 = 0x5fa4;
+      DAT_00145bb0 = (void *)driver_CsrPmemAlloc();
+      memcpy(DAT_00145bb0,&rtl8703b_fw_start,DAT_00145bb4);
+      DAT_00145bac = 0x3b;
+      DAT_00145ba8 = (void *)driver_CsrPmemAlloc();
+      memcpy(DAT_00145ba8,&rtl8703b_config_start,DAT_00145bac);
     }
     else {
-      iVar1 = FUN_00327eec();
-      if ((iVar1 == 0x8206) || (iVar1 = FUN_00327eec(), iVar1 == 0x8207)) {
-        iVar3 = FUN_00327b44();
-        iVar1 = _DAT_b6572bd2;
-        if (1 < iVar3) {
-                    /* WARNING: Subroutine does not return */
-          FUN_0032800c(*_DAT_ba252be0,0x9da46e35,0x9da46e2f);
+      iVar2 = driver_get_module();
+      if ((iVar2 == 0x8206) || (iVar2 = driver_get_module(), iVar2 == 0x8207)) {
+        iVar2 = driver_get_log_level();
+        if (1 < iVar2) {
+          fprintf(stdout,"[GOC-D] download for 8761%s","\n");
         }
-        _DAT_05946e71 = _DAT_b9012be0 - _DAT_b6572bd2;
-        _DAT_05946e6d = FUN_003277f4();
-        FUN_00327d9c(_DAT_05946e6d,iVar1,_DAT_05946e71);
-        iVar1 = _DAT_a3e32bd2;
-        _DAT_05946e69 = _DAT_b9452be3 - _DAT_a3e32bd2;
-        _DAT_05946e65 = FUN_003277f0();
-        FUN_00327da0(_DAT_05946e65,iVar1,_DAT_05946e69);
+        DAT_00145bb4 = 0x6dd0;
+        DAT_00145bb0 = (void *)driver_CsrPmemAlloc();
+        memcpy(DAT_00145bb0,&DAT_00047f4b,DAT_00145bb4);
+        DAT_00145bac = 0x26;
+        DAT_00145ba8 = (void *)driver_CsrPmemAlloc();
+        memcpy(DAT_00145ba8,&DAT_0004ed1b,DAT_00145bac);
       }
       else {
-        iVar1 = FUN_00327eec();
-        if (iVar1 == 0x8201) {
-          iVar3 = FUN_00327b44();
-          iVar1 = _DAT_b5e72bd2;
-          if (1 < iVar3) {
-                    /* WARNING: Subroutine does not return */
-            FUN_0032800c(*_DAT_ba252be0,0x9d506ea5,0x9d506e9f);
+        iVar2 = driver_get_module();
+        if (iVar2 == 0x8201) {
+          iVar2 = driver_get_log_level();
+          if (1 < iVar2) {
+            fprintf(stdout,"[GOC-D] download for 8723ds%s","\n");
           }
-          _DAT_06846ee1 = _DAT_b8dd2be0 - _DAT_b5e72bd2;
-          _DAT_06846edd = FUN_003277f4();
-          FUN_00327d9c(_DAT_06846edd,iVar1,_DAT_06846ee1);
-          iVar1 = _DAT_a3732bd2;
-          _DAT_06846ed9 = _DAT_ba352be3 - _DAT_a3732bd2;
-          _DAT_06846ed5 = FUN_003277f0();
-          FUN_00327da0(_DAT_06846ed5,iVar1,_DAT_06846ed9);
+          DAT_00145bb4 = 0x9ed4;
+          DAT_00145bb0 = (void *)driver_CsrPmemAlloc();
+          memcpy(DAT_00145bb0,&DAT_0004ed41,DAT_00145bb4);
+          DAT_00145bac = 0x27;
+          DAT_00145ba8 = (void *)driver_CsrPmemAlloc();
+          memcpy(DAT_00145ba8,&DAT_00058c15,DAT_00145bac);
         }
         else {
-          iVar1 = FUN_00327eec();
-          if (iVar1 == 0x8205) {
-            iVar1 = FUN_00327b44();
-            uVar2 = _DAT_b9712bd2;
-            if (1 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-              FUN_0032800c(*_DAT_ba252be0,0x9d006f15,0x9d006f0f);
+          iVar2 = driver_get_module();
+          if (iVar2 == 0x8205) {
+            iVar2 = driver_get_log_level();
+            if (1 < iVar2) {
+              fprintf(stdout,"[GOC-D] download for 8821cs%s","\n");
             }
-            if (local_20 == '\0') {
-              iVar1 = FUN_00327b48();
-              if (1 < iVar1) {
-                FUN_00328010(*_DAT_a53f2bd2,0x6546f46,0xef9c6f40);
+            if (acStack_34[0x14] == '\0') {
+              iVar2 = driver_get_log_level();
+              if (1 < iVar2) {
+                fprintf(stdout,"[GOC-D] pcm patch%s","\n");
               }
-              uVar2 = _DAT_b9a12bd2;
-              _DAT_01a06f66 = 0;
-              _DAT_01a06f62 = FUN_003277f0();
-              FUN_00327da0(_DAT_01a06f62,uVar2,_DAT_01a06f66);
-              uVar2 = _DAT_b92d2bd2;
-              _DAT_01a06f5e = 0;
-              _DAT_01a06f5a = FUN_003277f4();
-              FUN_00327d9c(_DAT_01a06f5a,uVar2,_DAT_01a06f5e);
+              DAT_00145bb4 = 0xd2bc;
+              DAT_00145bb0 = (void *)driver_CsrPmemAlloc();
+              memcpy(DAT_00145bb0,&rtl8821cs_fw_oob_start,DAT_00145bb4);
+              DAT_00145bac = 0x30;
+              DAT_00145ba8 = (void *)driver_CsrPmemAlloc();
+              memcpy(DAT_00145ba8,&rtl8821cs_pcm_config_start,DAT_00145bac);
             }
             else {
-              _DAT_015c6faa = 0;
-              _DAT_015c6fa6 = FUN_003277f0();
-              FUN_00327da0(_DAT_015c6fa6,uVar2,_DAT_015c6faa);
-              uVar2 = _DAT_b9e12bd2;
-              _DAT_015c6fa2 = 0;
-              _DAT_015c6f9e = FUN_003277f4();
-              FUN_00327d9c(_DAT_015c6f9e,uVar2,_DAT_015c6fa2);
+              DAT_00145bb4 = 0xb000;
+              DAT_00145bb0 = (void *)driver_CsrPmemAlloc();
+              memcpy(DAT_00145bb0,&rtl8821cs_fw_start,DAT_00145bb4);
+              DAT_00145bac = 0x3c;
+              DAT_00145ba8 = (void *)driver_CsrPmemAlloc();
+              memcpy(DAT_00145ba8,&rtl8821cs_config_start,DAT_00145bac);
             }
           }
           else {
-            iVar1 = FUN_00327b48();
-            if (0 < iVar1) {
-              FUN_00328010(*_DAT_a5932bd2,0xeece6fee,0xeef46fda);
+            iVar2 = driver_get_log_level();
+            if (0 < iVar2) {
+              fprintf(stderr,"[GOC-E] ------------------------------%s","\n");
             }
-            iVar1 = FUN_00327b48();
-            if (0 < iVar1) {
-              uVar9 = *_DAT_a5932bd2;
-              uVar2 = FUN_00327ef0();
-              FUN_00328010(uVar9,0xeeac7016,uVar2,0x9c6a7003);
+            iVar2 = driver_get_log_level();
+            pFVar1 = stderr;
+            if (0 < iVar2) {
+              iVar2 = driver_get_module();
+              fprintf(pFVar1,"[GOC-E] error unkown module:%d for h5%s",iVar2,"\n");
             }
-            iVar1 = FUN_00327b48();
-            if (0 < iVar1) {
-              FUN_00328010(*_DAT_a5932bd2,0xb67036,0xeeac7030);
+            iVar2 = driver_get_log_level();
+            if (0 < iVar2) {
+              fprintf(stderr,"[GOC-E] ------------------------------%s","\n");
             }
           }
         }
       }
     }
   }
-  iVar1 = FUN_00327b48();
-  if (1 < iVar1) {
-    FUN_00328010(*_DAT_ba252be0,0x9c447059,_DAT_ee807061,_DAT_ee807059,0xee80705f);
+  iVar2 = driver_get_log_level();
+  if (1 < iVar2) {
+    fprintf(stdout,"[GOC-D] fw_len:%ld config_len:%ld%s",DAT_00145bb4,DAT_00145bac,"\n");
   }
-  iVar1 = _DAT_05d47079;
-  iVar3 = FUN_00327760(_DAT_05d47079,_DAT_a1f52bd2,4);
-  if (iVar3 != 0) {
-    iVar1 = FUN_00327b48();
-    if (0 < iVar1) {
-      FUN_00328010(*_DAT_a5932bd2,0x56709e,0xee44708a);
+  pvVar9 = DAT_00145ba8;
+  iVar2 = memcmp(DAT_00145ba8,&CONFIG_SIGNATURE,4);
+  if (iVar2 != 0) {
+    iVar2 = driver_get_log_level();
+    if (0 < iVar2) {
+      fprintf(stderr,"[GOC-E] config error,signature error%s","\n");
     }
-    FUN_00327fb0(0x1846114b);
-                    /* WARNING: Read-only address (ram,0x001070b5) is written */
-    uRam001070b5 = 0;
-                    /* WARNING: Read-only address (ram,0x001070b9) is written */
-    uRam001070b9 = 0;
-    goto LAB_00347612;
+    driver_CsrPmemFree(DAT_00145ba8);
+    DAT_00145ba8 = (void *)0x0;
+    DAT_00145bac = 0;
+    goto LAB_000360f4;
   }
-  uVar7 = 0;
-  iVar3 = iVar1;
-  while (uVar7 < *(ushort *)(iVar1 + 4)) {
-    if (*(short *)(iVar3 + 6) == 0xc) {
-      puVar10 = (uint *)(iVar3 + 9);
-      goto LAB_003470cc;
+  uVar3 = 0;
+  pvVar7 = pvVar9;
+  while (uVar3 < *(ushort *)((int)pvVar9 + 4)) {
+    if (*(short *)((int)pvVar7 + 6) == 0xc) {
+      param2 = (uint *)((int)pvVar7 + 9);
+      goto LAB_00035bae;
     }
-    uVar7 = uVar7 + *(byte *)(iVar3 + 8) + 3 & 0xffff;
-    iVar3 = iVar1 + uVar7;
+    uVar3 = uVar3 + *(byte *)((int)pvVar7 + 8) + 3 & 0xffff;
+    pvVar7 = (void *)((int)pvVar9 + uVar3);
   }
-  puVar10 = (uint *)0x0;
-LAB_003470cc:
-  if (puVar10 == (uint *)0x0) {
-    iVar1 = FUN_00327b44();
-    if (0 < iVar1) {
-      FUN_00328010(*_DAT_ba492be1,0xfd56739e,0xeb447398);
+  param2 = (uint *)0x0;
+LAB_00035bae:
+  if (param2 == (uint *)0x0) {
+    iVar2 = driver_get_log_level();
+    if (0 < iVar2) {
+      fprintf(stderr,"[GOC-E] error:cannot find uart_config%s","\n");
     }
   }
   else {
-    iVar1 = FUN_00327b44();
-    if (1 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_ba252be0,0xecc4710a,puVar10,0xf0e92d00,0xeddc7102);
+    iVar2 = driver_get_log_level();
+    if (1 < iVar2) {
+      fprintf(stdout,"[GOC-D] uart_config:%p config:%p%s",param2,DAT_00145ba8,"\n");
     }
-    *(byte *)(puVar10 + 3) = (byte)puVar10[3] & 0xfb;
-    pcVar4 = (code *)FUN_003280e4();
-    if (pcVar4 == (code *)&DAT_000f4240) {
-      uVar7 = 0x5004;
+    *(byte *)(param2 + 3) = (byte)param2[3] & 0xfb;
+    pcVar4 = (code *)driver_get_baudrate();
+    if (pcVar4 == FUN_000f423e + 2) {
+      uVar3 = 0x5004;
     }
-    else if (&DAT_000f4240 < pcVar4) {
-      if (pcVar4 == (code *)&DAT_002dc6c0) {
-        uVar7 = 0x8001;
+    else if (FUN_000f423e + 2 < pcVar4) {
+      if (pcVar4 == (code *)0x2dc6c0) {
+        uVar3 = 0x8001;
       }
-      else if (&DAT_002dc6c0 < pcVar4) {
-        if (pcVar4 == (code *)&DAT_00319750) {
-          uVar7 = 0x7001;
+      else if (pcVar4 < (code *)0x2dc6c1) {
+        if (pcVar4 == (code *)0x16e360) {
+          uVar3 = 0x8002;
         }
         else {
-          if (pcVar4 != (code *)&DAT_003d0900) goto LAB_003471dc;
-          uVar7 = 0x5001;
+          if (pcVar4 != (code *)0x1e8480) goto LAB_00035cbe;
+          uVar3 = 0x5002;
         }
       }
-      else if (pcVar4 == (code *)0x16e360) {
-        uVar7 = 0x8002;
+      else if (pcVar4 == (code *)0x319750) {
+        uVar3 = 0x7001;
       }
       else {
-        if (pcVar4 != (code *)&DAT_001e8480) goto LAB_003471dc;
-        uVar7 = 0x5002;
+        if (pcVar4 != (code *)0x3d0900) goto LAB_00035cbe;
+        uVar3 = 0x5001;
       }
     }
-    else if (pcVar4 == (code *)0x70800) {
-      uVar7 = 0x252c005;
+    else if (pcVar4 == (code *)&DAT_00070800) {
+      uVar3 = 0x252c005;
     }
-    else if ((code *)0x70800 < pcVar4) {
-      if (pcVar4 == (code *)0x7a120) {
-        uVar7 = 0x5008;
+    else if (&DAT_00070800 < pcVar4) {
+      if (pcVar4 == (code *)&DAT_0007a120) {
+        uVar3 = 0x5008;
       }
       else {
-        if (pcVar4 != strtoul + 4) goto LAB_003471dc;
-        uVar7 = 0x6004;
+        if (pcVar4 != (code *)&DAT_000e1000) goto LAB_00035cbe;
+        uVar3 = 0x6004;
       }
     }
-    else if (pcVar4 == (code *)(DWORD_ARRAY_00018184 + 0x101f)) {
-      uVar7 = 0x252c014;
+    else if (pcVar4 == (code *)0x1c200) {
+      uVar3 = 0x252c014;
     }
-    else if (pcVar4 == (code *)&__DT_SYMTAB[0x12d2].st_value) {
-      uVar7 = 0x6010;
+    else if (pcVar4 == (code *)&DAT_00038400) {
+      uVar3 = 0x6010;
     }
     else {
-LAB_003471dc:
-      uVar7 = 0;
+LAB_00035cbe:
+      uVar3 = 0;
     }
-    *puVar10 = uVar7;
-    *(byte *)(puVar10 + 3) = (byte)puVar10[3] & 0xfc;
-    iVar1 = FUN_00327b44();
-    if (1 < iVar1) {
-      FUN_00328010(*_DAT_a53f2bd2,0xebd07222,(byte)puVar10[2] & 1,0xecc47218);
+    *param2 = uVar3;
+    *(byte *)(param2 + 3) = (byte)param2[3] & 0xfc;
+    iVar2 = driver_get_log_level();
+    if (1 < iVar2) {
+      fprintf(stdout,"[GOC-D] protocol_h5:%d%s",(byte)param2[2] & 1,"\n");
     }
-    iVar1 = FUN_00327b48();
-    if (1 < iVar1) {
-      uVar7 = *puVar10;
-      if (uVar7 == 0x6010) {
-        pdVar8 = &__DT_SYMTAB[0x12d2].st_value;
+    iVar2 = driver_get_log_level();
+    if (1 < iVar2) {
+      uVar3 = *param2;
+      if (uVar3 == 0x6010) {
+        pcVar4 = (code *)&DAT_00038400;
       }
-      else if (uVar7 < 0x6011) {
-        if (uVar7 == 0x5004) {
-          pdVar8 = &DAT_000f4240;
+      else if (uVar3 < 0x6011) {
+        if (uVar3 == 0x5004) {
+          pcVar4 = FUN_000f423e + 2;
         }
-        else if (uVar7 < 0x5005) {
-          if (uVar7 == 0x5001) {
-            pdVar8 = (dword *)&DAT_003d0900;
+        else if (uVar3 < 0x5005) {
+          if (uVar3 == 0x5001) {
+            pcVar4 = (code *)0x3d0900;
           }
-          else if (uVar7 == 0x5002) {
-            pdVar8 = &DAT_001e8480;
+          else if (uVar3 == 0x5002) {
+            pcVar4 = (code *)0x1e8480;
           }
           else {
-LAB_003472ee:
-            pdVar8 = (dword *)0x0;
+LAB_00035dd0:
+            pcVar4 = (code *)0x0;
           }
         }
-        else if (uVar7 == 0x5008) {
-          pdVar8 = (dword *)0x7a120;
+        else if (uVar3 == 0x5008) {
+          pcVar4 = (code *)&DAT_0007a120;
         }
         else {
-          if (uVar7 != 0x6004) goto LAB_003472ee;
-          pdVar8 = (dword *)(strtoul + 4);
+          if (uVar3 != 0x6004) goto LAB_00035dd0;
+          pcVar4 = (code *)&DAT_000e1000;
         }
       }
-      else if (uVar7 == 0x8002) {
-        pdVar8 = (dword *)0x16e360;
+      else if (uVar3 == 0x8002) {
+        pcVar4 = (code *)0x16e360;
       }
-      else if (uVar7 < 0x8003) {
-        if (uVar7 == 0x7001) {
-          pdVar8 = (dword *)&DAT_00319750;
+      else if (uVar3 < 0x8003) {
+        if (uVar3 == 0x7001) {
+          pcVar4 = (code *)0x319750;
         }
         else {
-          if (uVar7 != 0x8001) goto LAB_003472ee;
-          pdVar8 = (dword *)&DAT_002dc6c0;
+          if (uVar3 != 0x8001) goto LAB_00035dd0;
+          pcVar4 = (code *)0x2dc6c0;
         }
       }
-      else if (uVar7 == 0x252c005) {
-        pdVar8 = (dword *)0x70800;
+      else if (uVar3 == 0x252c005) {
+        pcVar4 = (code *)&DAT_00070800;
       }
       else {
-        if (uVar7 != 0x252c014) goto LAB_003472ee;
-        pdVar8 = DWORD_ARRAY_00018184 + 0x101f;
+        if (uVar3 != 0x252c014) goto LAB_00035dd0;
+        pcVar4 = (code *)0x1c200;
       }
-      FUN_00328010(*_DAT_a53f2bd2,0x99f87309,uVar7,pdVar8,0xebd0730c);
+      fprintf(stdout,"[GOC-D] baudrate:0x%x=%d%s",uVar3,(int)pcVar4,"\n");
     }
-    iVar1 = FUN_00327b48();
-    if (1 < iVar1) {
-      FUN_00328010(*_DAT_ba252be0,0xeb8c7336,((byte)puVar10[3] & 7) >> 2,0xebb0732c);
+    iVar2 = driver_get_log_level();
+    if (1 < iVar2) {
+      fprintf(stdout,"[GOC-D] flow_control:%d%s",((byte)param2[3] & 7) >> 2,"\n");
     }
-    iVar1 = FUN_00327b48();
-    if (1 < iVar1) {
-      FUN_00328010(*_DAT_ba252be0,0xeb68735a,(byte)puVar10[3] & 1,0xeb8c7350);
+    iVar2 = driver_get_log_level();
+    if (1 < iVar2) {
+      fprintf(stdout,"[GOC-D] parity_enabled:%d%s",(byte)param2[3] & 1,"\n");
     }
-    iVar1 = FUN_00327b48();
-    if (1 < iVar1) {
-      FUN_00328010(*_DAT_ba252be0,0xeb44737e,((byte)puVar10[3] & 3) >> 1,0xeb687374);
+    iVar2 = driver_get_log_level();
+    if (1 < iVar2) {
+      fprintf(stdout,"[GOC-D] parity_even:%d%s",((byte)param2[3] & 3) >> 1,"\n");
     }
   }
-  uVar7 = 0;
-  iVar1 = _DAT_eae273b4;
-  while (uVar7 < *(ushort *)(_DAT_eae273b4 + 4)) {
-    if (*(short *)(iVar1 + 6) == 0xf4) {
-      iVar1 = iVar1 + 9;
-      goto LAB_003473c0;
+  uVar3 = 0;
+  pvVar9 = DAT_00145ba8;
+  while (uVar3 < *(ushort *)((int)DAT_00145ba8 + 4)) {
+    if (*(short *)((int)pvVar9 + 6) == 0xf4) {
+      iVar2 = (int)pvVar9 + 9;
+      goto LAB_00035ea2;
     }
-    uVar7 = uVar7 + *(byte *)(iVar1 + 8) + 3 & 0xffff;
-    iVar1 = _DAT_eae273b4 + uVar7;
+    uVar3 = uVar3 + *(byte *)((int)pvVar9 + 8) + 3 & 0xffff;
+    pvVar9 = (void *)((int)DAT_00145ba8 + uVar3);
   }
-  iVar1 = 0;
-LAB_003473c0:
-  if ((iVar1 == 0) || (local_20 != '\0')) {
-    iVar1 = FUN_00327b48();
-    if (0 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_a5932bd2,0xfc2474b8,0x918474a9);
+  iVar2 = 0;
+LAB_00035ea2:
+  if ((iVar2 == 0) || (acStack_34[0x14] != '\0')) {
+    iVar2 = driver_get_log_level();
+    if (0 < iVar2) {
+      fprintf(stderr,"[GOC-E] not find pcm if setting%s","\n");
     }
   }
   else {
     if (local_1f == '\x01') {
-      *(undefined1 *)(iVar1 + 3) = 0x90;
-      iVar3 = FUN_00327b48();
-      if (1 < iVar3) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_a53f2bd2,0x913c73f5,0x913c73ef);
+      *(undefined1 *)(iVar2 + 3) = 0x90;
+      iVar5 = driver_get_log_level();
+      if (1 < iVar5) {
+        fprintf(stdout,"[GOC-D] pcm 256k%s","\n");
       }
     }
     else if (local_1f == '\x02') {
-      *(undefined1 *)(iVar1 + 3) = 0xa0;
-      iVar3 = FUN_00327b48();
-      if (1 < iVar3) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_a53f2bd2,0x9128741d,0x91287417);
+      *(undefined1 *)(iVar2 + 3) = 0xa0;
+      iVar5 = driver_get_log_level();
+      if (1 < iVar5) {
+        fprintf(stdout,"[GOC-D] pcm 512k%s","\n");
       }
     }
     else if (local_1f == '\x03') {
-      *(undefined1 *)(iVar1 + 3) = 0xb0;
-      iVar3 = FUN_00327b48();
-      if (1 < iVar3) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_a53f2bd2,0xea6c744c,0x9118743d);
+      *(undefined1 *)(iVar2 + 3) = 0xb0;
+      iVar5 = driver_get_log_level();
+      if (1 < iVar5) {
+        fprintf(stdout,"[GOC-D] pcm 1024k%s","\n");
       }
     }
     if (local_1b == '\0') {
-      *(byte *)(iVar1 + 6) = *(byte *)(iVar1 + 6) | 0x10;
-      iVar1 = FUN_00327b48();
-      if (1 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_a53f2bd2,0xea447474,0x91047465);
+      *(byte *)(iVar2 + 6) = *(byte *)(iVar2 + 6) | 0x10;
+      iVar2 = driver_get_log_level();
+      if (1 < iVar2) {
+        fprintf(stdout,"[GOC-D] pcm fs 8k%s","\n");
       }
     }
     else if (local_1b == '\x01') {
-      *(byte *)(iVar1 + 6) = *(byte *)(iVar1 + 6) & 0xef;
-      iVar1 = FUN_00327b48();
-      if (1 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_a53f2bd2,0xea28749c,0x90f0748d);
+      *(byte *)(iVar2 + 6) = *(byte *)(iVar2 + 6) & 0xef;
+      iVar2 = driver_get_log_level();
+      if (1 < iVar2) {
+        fprintf(stdout,"[GOC-D] pcm fs 16k%s","\n");
       }
     }
   }
-  iVar1 = FUN_00327eec();
-  if ((iVar1 == 0x8206) || (iVar1 = FUN_00327eec(), iVar1 == 0x8207)) {
-    iVar3 = _DAT_f5ae74e6;
-    uVar7 = 0;
-    iVar1 = _DAT_f5ae74e6;
-    while (psVar11 = (short *)(iVar1 + 6), uVar7 < *(ushort *)(iVar3 + 4)) {
-      iVar5 = FUN_00327ef0();
-      if ((iVar5 == 0x8206) || (iVar5 = FUN_00327ef0(), iVar5 == 0x8207)) {
-        if (*psVar11 == 0x30) {
-          puVar12 = (undefined1 *)(iVar1 + 9);
-          goto LAB_0034752a;
+  iVar2 = driver_get_module();
+  if ((iVar2 == 0x8206) || (iVar2 = driver_get_module(), iVar2 == 0x8207)) {
+    pvVar7 = DAT_00145ba8;
+    uVar3 = 0;
+    pvVar9 = DAT_00145ba8;
+    while (psVar8 = (short *)((int)pvVar9 + 6), uVar3 < *(ushort *)((int)pvVar7 + 4)) {
+      iVar2 = driver_get_module();
+      if ((iVar2 == 0x8206) || (iVar2 = driver_get_module(), iVar2 == 0x8207)) {
+        if (*psVar8 == 0x30) {
+          puVar10 = (undefined1 *)((int)pvVar9 + 9);
+          goto LAB_0003600c;
         }
       }
       else {
-        iVar5 = FUN_00327eec();
-        if (iVar5 == 0x8205) {
-          if (*psVar11 == 0x44) {
-            puVar12 = (undefined1 *)(iVar1 + 9);
-            goto LAB_0034752a;
+        iVar2 = driver_get_module();
+        if (iVar2 == 0x8205) {
+          if (*psVar8 == 0x44) {
+            puVar10 = (undefined1 *)((int)pvVar9 + 9);
+            goto LAB_0003600c;
           }
         }
-        else if (*psVar11 == 0x3c) {
-          puVar12 = (undefined1 *)(iVar1 + 9);
-          goto LAB_0034752a;
+        else if (*psVar8 == 0x3c) {
+          puVar10 = (undefined1 *)((int)pvVar9 + 9);
+          goto LAB_0003600c;
         }
       }
-      uVar7 = *(byte *)(iVar1 + 8) + uVar7 + 3 & 0xffff;
-      iVar1 = iVar3 + uVar7;
+      uVar3 = *(byte *)((int)pvVar9 + 8) + uVar3 + 3 & 0xffff;
+      pvVar9 = (void *)((int)pvVar7 + uVar3);
     }
-    puVar12 = (undefined1 *)0x0;
-LAB_0034752a:
-    if (puVar12 == (undefined1 *)0x0) {
-      iVar1 = FUN_00327b48();
-      if (0 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_a5932bd2,0xfada761c,0x97a0760d);
+    puVar10 = (undefined1 *)0x0;
+LAB_0003600c:
+    if (puVar10 == (undefined1 *)0x0) {
+      iVar2 = driver_get_log_level();
+      if (0 < iVar2) {
+        fprintf(stderr,"[GOC-E] error:cannot find btaddr config%s","\n");
       }
     }
     else {
-      uStack_34 = 0;
-      uStack_30 = 0;
-      uStack_2c = 0;
-      uStack_28 = 0;
-      uStack_24 = 0;
-      iVar1 = FUN_00327cdc();
-      if (((((iVar1 == 0xb7) || (iVar1 = FUN_00327eec(), iVar1 == 0x8207)) ||
-           (iVar1 = FUN_00327cdc(), iVar1 == 0xb4)) ||
-          ((iVar1 = FUN_00327cdc(), iVar1 == 0xb5 || (iVar1 = FUN_00327cdc(), iVar1 == 0xb1)))) ||
-         (iVar1 = FUN_00327cdc(), iVar1 == 0xa0)) {
-        puVar6 = (undefined4 *)FUN_00327fe8();
-        *puVar12 = *(undefined1 *)((int)puVar6 + 5);
-        puVar12[1] = *(undefined1 *)(puVar6 + 1);
-        puVar12[2] = *(undefined1 *)((int)puVar6 + 3);
-        puVar12[3] = *(undefined1 *)((int)puVar6 + 2);
-        puVar12[4] = *(undefined1 *)((int)puVar6 + 1);
-        puVar12[5] = *(undefined1 *)puVar6;
-        for (iVar1 = 0; iVar1 < 6; iVar1 = iVar1 + 1) {
-          FUN_0032846c((int)&uStack_34 + iVar1 * 2,0xf5ae75a8,puVar12[iVar1]);
+      acStack_34[0] = '\0';
+      acStack_34[1] = '\0';
+      acStack_34[2] = '\0';
+      acStack_34[3] = '\0';
+      acStack_34[4] = '\0';
+      acStack_34[5] = '\0';
+      acStack_34[6] = '\0';
+      acStack_34[7] = '\0';
+      acStack_34[8] = '\0';
+      acStack_34[9] = '\0';
+      acStack_34[10] = '\0';
+      acStack_34[0xb] = '\0';
+      acStack_34[0xc] = '\0';
+      acStack_34[0xd] = '\0';
+      acStack_34[0xe] = '\0';
+      acStack_34[0xf] = '\0';
+      acStack_34[0x10] = '\0';
+      acStack_34[0x11] = '\0';
+      acStack_34[0x12] = '\0';
+      acStack_34[0x13] = '\0';
+      iVar2 = get_enc_pwdtype();
+      if (((((iVar2 == 0xb7) || (iVar2 = driver_get_module(), iVar2 == 0x8207)) ||
+           (iVar2 = get_enc_pwdtype(), iVar2 == 0xb4)) ||
+          ((iVar2 = get_enc_pwdtype(), iVar2 == 0xb5 || (iVar2 = get_enc_pwdtype(), iVar2 == 0xb1)))
+          ) || (iVar2 = get_enc_pwdtype(), iVar2 == 0xa0)) {
+        puVar6 = (undefined4 *)get_server_addr();
+        *puVar10 = *(undefined1 *)((int)puVar6 + 5);
+        puVar10[1] = *(undefined1 *)(puVar6 + 1);
+        puVar10[2] = *(undefined1 *)((int)puVar6 + 3);
+        puVar10[3] = *(undefined1 *)((int)puVar6 + 2);
+        puVar10[4] = *(undefined1 *)((int)puVar6 + 1);
+        puVar10[5] = *(undefined1 *)puVar6;
+        for (iVar2 = 0; iVar2 < 6; iVar2 = iVar2 + 1) {
+          sprintf(acStack_34 + iVar2 * 2,"%02X",(uint)(byte)puVar10[iVar2]);
         }
       }
       else {
-        puVar6 = (undefined4 *)FUN_00328094();
-        for (iVar1 = 0; iVar1 < 6; iVar1 = iVar1 + 1) {
-          puVar12[iVar1] = *(undefined1 *)((int)puVar6 + (5 - iVar1));
-          FUN_0032846c((int)&uStack_34 + iVar1 * 2,0xf58675c3);
+        puVar6 = (undefined4 *)pwd_513b_pwd5_get_addr();
+        for (iVar2 = 0; iVar2 < 6; iVar2 = iVar2 + 1) {
+          puVar10[iVar2] = *(undefined1 *)((int)puVar6 + (5 - iVar2));
+          sprintf(acStack_34 + iVar2 * 2,"%02X");
         }
       }
-      iVar1 = FUN_00327b44();
-      if (1 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_ba252be0,0xfb0275f4,&uStack_34,0xe8ee75e3);
+      iVar2 = driver_get_log_level();
+      if (1 < iVar2) {
+        fprintf(stdout,"[GOC-D] addr_str:%s%s",acStack_34,"\n");
       }
-      _DAT_fb0275fe = *puVar6;
-      _DAT_fb027602 = *(undefined2 *)(puVar6 + 1);
+      DAT_00145ba0 = *puVar6;
+      DAT_00145ba4 = *(undefined2 *)(puVar6 + 1);
     }
   }
-LAB_00347612:
-  iVar1 = _DAT_fada7636;
-  iVar3 = FUN_00327764(_DAT_fada7636,uRam9c432bd2,8);
-  if (iVar3 == 0) {
-    iVar1 = FUN_00327764(_DAT_0528767a + -4 + iVar1,uRam9c032bd2,4);
-    if (iVar1 == 0) {
-      DAT_fa5a76d0 = 1;
-      iVar1 = FUN_00327eec();
-      if (((iVar1 != 0x8206) && (iVar1 = FUN_00327eec(), iVar1 != 0x8205)) &&
-         (iVar1 = FUN_00327eec(), iVar1 != 0x8207)) {
-        FUN_00327f7c();
+LAB_000360f4:
+  pvVar9 = DAT_00145bb0;
+  iVar2 = memcmp(DAT_00145bb0,"Realtechtrue",8);
+  if (iVar2 == 0) {
+    iVar2 = memcmp((void *)((DAT_00145bb4 - 4) + (int)pvVar9),&Extension_Section_SIGNATURE,4);
+    if (iVar2 == 0) {
+      DAT_00145bc8 = 1;
+      iVar2 = driver_get_module();
+      if (((iVar2 != 0x8206) && (iVar2 = driver_get_module(), iVar2 != 0x8205)) &&
+         (iVar2 = driver_get_module(), iVar2 != 0x8207)) {
+        Pwd_mcu_inter();
       }
-      _DAT_b2c276dc = 0xffffffff;
-      FUN_00328004();
+      DAT_0013143c = 0xffffffff;
+      send_next_cmd();
     }
     else {
-      iVar1 = FUN_00327b44();
-      if (0 < iVar1) {
-        FUN_00328010(*_DAT_ba492be1,0x977e7683,0xe852767c);
+      iVar2 = driver_get_log_level();
+      if (0 < iVar2) {
+        fprintf(stderr,"[GOC-E] fw error,signature ext error%s","\n");
       }
-      FUN_00327fac(_DAT_fa5a76aa);
+      driver_CsrPmemFree(DAT_00145bb0);
     }
   }
   else {
-    iVar1 = FUN_00327b44();
-    if (0 < iVar1) {
-      FUN_00328010(*_DAT_ba492be1,0x979a7643,0xe892763c);
+    iVar2 = driver_get_log_level();
+    if (0 < iVar2) {
+      fprintf(stderr,"[GOC-E] fw error,signature error%s","\n");
     }
-    FUN_00327fac(_DAT_fa9c766a);
+    driver_CsrPmemFree(DAT_00145bb0);
   }
   return;
 }

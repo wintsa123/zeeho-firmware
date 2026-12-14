@@ -1,23 +1,18 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x8020454d 的字节，写入 v0+0x4398 指向的字节，按比较结果决定是否转到 0x801026b0，调用 0x801024e8。
 // 名称：FUN_80102654
 // 地址：0x80102654
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x801026b0) overlaps instruction at (ram,0x801026ac)
-    */
-
+// 执行地址 0x80032654。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80102654(void)
 
 {
-  undefined4 unaff_retaddr;
-
-  if (DAT_802045ac < DAT_8020454d) {
-    DAT_80204560 = DAT_80204560 + '\x01';
+  if ((bRam802045ac < bRam8020454d) &&
+     (bRam80204560 = bRam80204560 + 1, bRam80204560 <= bRam802045a9)) {
+    cRam80204558 = cRam80204558 + '\x01';
+    cRam8020455f = cRam8020454c + -2 + bRam8020454d * '\x03';
+    FUN_801024e8(cRam80204558,uRam80204559,cRam8020455f,4);
   }
-  DAT_80204558 = DAT_80204558 + '\x01';
-  DAT_8020455f = DAT_8020454c + -2 + DAT_8020454d * '\x03';
-  FUN_800324e8(DAT_80204558,DAT_80204559,DAT_8020455f,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

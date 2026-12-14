@@ -1,8 +1,11 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x33a76，初始化块处理上下文，按剩余长度循环调用 0x3376c，完成后交由 0x33a08 更新四字节结果。
 // 名称：FUN_000f90f6
 // 地址：0xf90f6
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x33a76 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000f90f6(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,int param_5,
                  int param_6,int param_7)
@@ -10,50 +13,50 @@ void FUN_000f90f6(undefined4 param_1,undefined4 param_2,int param_3,undefined4 p
 {
   int iVar1;
   undefined4 *puVar2;
-  undefined4 local_44;
-  undefined4 local_40;
-  undefined *local_3c;
-  undefined4 local_38;
-  undefined4 local_34;
-  undefined4 local_30;
-  undefined4 local_2c;
-  undefined *local_28;
-  undefined4 local_24;
-  undefined4 local_20;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  int iStack_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  int iStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
   int iStack_1c;
   undefined4 uStack_18;
 
-  local_3c = &DAT_00111206;
-  local_28 = &DAT_00111206;
-  local_38 = 0;
-  local_34 = 0;
-  local_30 = 0;
+  iStack_3c = *_DAT_00033b60;
+  uStack_38 = 0;
+  uStack_34 = 0;
+  uStack_30 = 0;
   iVar1 = 0;
-  local_2c = 0;
-  puVar2 = &local_38;
-  local_44 = CONCAT22(local_44._2_2_,(short)param_5);
-  local_40 = (undefined4 *)CONCAT22(local_40._2_2_,(short)param_3);
-  local_24 = param_1;
-  local_20 = param_2;
+  uStack_2c = 0;
+  puVar2 = &uStack_38;
+  uStack_44 = CONCAT22(uStack_44._2_2_,(short)param_5);
+  uStack_40 = (undefined4 *)CONCAT22(uStack_40._2_2_,(short)param_3);
+  iStack_28 = iStack_3c;
+  uStack_24 = param_1;
+  uStack_20 = param_2;
   iStack_1c = param_3;
   uStack_18 = param_4;
   if ((param_6 != 0) && (param_7 != 0)) {
-    local_38 = (uint)(byte)((param_5 != 0) * '@' + 9);
-    (*(code *)0x1188)((int)&local_38 + 1,0xd);
-    local_44._0_2_ = CONCAT11((undefined1)local_40,local_40._1_1_);
-    (*(code *)0x1188)((int)puVar2 + 0xe,2,&local_44);
-    (*(code *)0x654c6675)(puVar2,puVar2,param_7);
+    uStack_38 = (uint)(byte)((param_5 != 0) * '@' + 9);
+    (*(code *)*_DAT_00033b6c)((int)&uStack_38 + 1,0xd);
+    uStack_44._0_2_ = CONCAT11((undefined1)uStack_40,uStack_40._1_1_);
+    (*(code *)*_DAT_00033b6c)((int)puVar2 + 0xe,2,&uStack_44);
+    (*(code *)*_DAT_00033b68)(puVar2,puVar2,param_7);
   }
   if (param_3 != 0) {
     do {
-      local_44 = param_7;
-      local_40 = &local_38;
-      iVar1 = FUN_000f8dec(local_24,local_20,param_3,iVar1,1);
+      uStack_44 = param_7;
+      uStack_40 = &uStack_38;
+      iVar1 = FUN_000f8dec(uStack_24,uStack_20,param_3,iVar1,1);
     } while (iVar1 != param_3);
   }
-  FUN_000f9088(local_24,param_6,param_7);
-  if (local_28 != local_3c) {
-    thunk_EXT_FUN_10000fc2();
+  FUN_000f9088(uStack_24,param_6,param_7);
+  if (iStack_28 != iStack_3c) {
+    func_0x00055410();
   }
   return;
 }

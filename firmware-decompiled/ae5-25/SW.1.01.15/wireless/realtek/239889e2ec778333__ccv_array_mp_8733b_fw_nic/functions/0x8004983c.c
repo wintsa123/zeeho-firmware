@@ -1,29 +1,29 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x802004d4 的字，按 v0 是否为零选择路径，调用 0x80049374。
 // 名称：FUN_8004983c
 // 地址：0x8004983c
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004983c(void)
 
 {
-  int in_v0;
-  code *UNRECOVERED_JUMPTABLE;
+  int iVar1;
 
-  if (in_v0 == 0) {
-    FUN_80049374();
-  }
-  else if (in_v0 == 0) {
-    FUN_80040de0();
-    if (DAT_802004d4 != (code *)0x0) {
-      (*DAT_802004d4)();
-    }
+  iVar1 = FUN_80049374();
+  if (iVar1 == 0) {
+    FUN_800497cc();
   }
   else {
-    (*DAT_802004d4)();
+    iVar1 = FUN_80040de0();
+    if (iVar1 == 0) {
+      iVar1 = (*pcRam802004d4)();
+      if (iVar1 != 0) {
+        FUN_800495f4();
+      }
+    }
+    else {
+      (*pcRam802004d4)();
+    }
   }
-                    /* WARNING: Could not recover jumptable at 0x80049872. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

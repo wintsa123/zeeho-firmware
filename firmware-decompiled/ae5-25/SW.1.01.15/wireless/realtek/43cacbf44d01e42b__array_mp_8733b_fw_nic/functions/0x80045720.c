@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 8 处的操作。
+// 功能：功能未能确认。写入 a3+0xa 指向的字节，比较 v1 与 40。
 // 名称：FUN_80045720
 // 地址：0x80045720
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 /* WARNING: Removing unreachable block (ram,0x80045728) */
 

@@ -1,21 +1,24 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x31e9a，经 0x11774 槽取记录，若为空则递增计数并用 0x721 报告，再触发 0x20000 通知。
 // 名称：FUN_00408a38
 // 地址：0x408a38
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x31e9a 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int FUN_00408a38(void)
 
 {
-  int iVar1;
+  undefined4 *puVar1;
+  int iVar2;
 
-  iVar1 = (*_DAT_17740001)(&DAT_ab340001,0);
-  if (iVar1 == 0) {
-    _DAT_78140005 = _DAT_78140005 + 1;
-    (*_DAT_02f80001)(&DAT_17a00000,0,3,0x7210005,4,0x75,0);
-    (*_DAT_ab340001)((uint)_DAT_02f80001 & 0xff,0x20000);
+  iVar2 = (*(code *)*_DAT_00032254)(_DAT_00032268,0);
+  puVar1 = _DAT_0003225c;
+  if (iVar2 == 0) {
+    *(int *)(_DAT_00032258 + 4) = *(int *)(_DAT_00032258 + 4) + 1;
+    (*(code *)*puVar1)(_DAT_00032270,0,3,_DAT_0003226c,4,0x75,0);
+    (*(code *)*_DAT_00032264)(*_DAT_00032260,0x20000);
   }
-  return iVar1;
+  return iVar2;
 }

@@ -1,48 +1,47 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x1492c rda_poweron_init，按模块号执行 RDA 上电初始化，打开串口并依次提交对应配置表。
 // 名称：FUN_00335e4a
 // 地址：0x335e4a
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x2492c。
 int FUN_00335e4a(void)
 
 {
-  int iVar1;
-  undefined4 uVar2;
-  undefined4 uVar3;
+  FILE *pFVar1;
+  int iVar2;
+  uint param2;
+  char *pcVar3;
   int iVar4;
-  undefined4 uVar5;
   ushort local_48;
   ushort local_46;
   ushort local_44;
   ushort local_42;
   uint local_40 [8];
 
-  iVar1 = FUN_00327b44();
-  if (1 < iVar1) {
-    uVar5 = *_DAT_0cb35e78;
-    uVar2 = FUN_00327eec();
-    uVar3 = FUN_00327b30();
-    FUN_00328010(uVar5,0x1d5e88,uVar2,uVar3,0xf7b55e7d);
+  iVar2 = driver_get_log_level();
+  pFVar1 = stdout;
+  if (1 < iVar2) {
+    param2 = driver_get_module();
+    pcVar3 = (char *)driver_get_serial_port();
+    fprintf(pFVar1,"[GOC-D] poweron_init comport:%x,%s%s",param2,pcVar3,"\n");
   }
-  iVar1 = FUN_00327ef0();
-  if (iVar1 == 0x8007) {
-    iVar1 = FUN_00327b48();
-    if (1 < iVar1) {
-      uVar3 = *_DAT_06955e68;
-      uVar2 = FUN_00327f68();
-      FUN_00328010(uVar3,0x6975ebc,uVar2,0xf7a95eb4);
+  iVar2 = driver_get_module();
+  if (iVar2 == 0x8007) {
+    iVar2 = driver_get_log_level();
+    pFVar1 = stdout;
+    if (1 < iVar2) {
+      iVar2 = Pwd_flag_0304();
+      fprintf(pFVar1,"[GOC-D] pwd_flag:%d%s",iVar2,"\n");
     }
-    iVar1 = FUN_00327f68();
-    if (iVar1 == 0) {
+    iVar2 = Pwd_flag_0304();
+    if (iVar2 == 0) {
       return -1;
     }
-    iVar1 = FUN_003282ac();
-LAB_00336122:
-    iVar4 = FUN_00335b3e();
-    _DAT_c6ad6130 = iVar4;
+    iVar2 = GetMcuLocalBtAddr_0304();
+LAB_00024c04:
+    iVar4 = FUN_00024620();
+    DAT_00131288 = iVar4;
     if (iVar4 != -1) {
       local_40[0] = 0;
       local_40[1] = 0;
@@ -53,10 +52,10 @@ LAB_00336122:
       local_40[6] = 0;
       local_40[7] = 0;
       for (iVar4 = 0; iVar4 < 8; iVar4 = iVar4 + 1) {
-        local_40[iVar4] = (uint)*(byte *)(iVar1 + iVar4);
+        local_40[iVar4] = (uint)*(byte *)(iVar2 + iVar4);
       }
-      iVar1 = FUN_00327eec();
-      if (iVar1 == 0x800e) {
+      iVar2 = driver_get_module();
+      if (iVar2 == 0x800e) {
         local_46 = (short)local_40[5] + (short)(local_40[4] << 8);
         local_44 = (ushort)(local_40[2] << 8);
         local_42 = (short)local_40[0] + (short)(local_40[1] << 8);
@@ -68,231 +67,228 @@ LAB_00336122:
         local_44 = (short)local_40[5] + (short)(local_40[4] << 8);
         local_42 = (short)local_40[7] + (short)(local_40[6] << 8);
       }
-      _DAT_ec236236 = (uint)(local_42 >> 8) + (local_42 & 0xff) * 0x100;
-      _DAT_ec23622e =
-           (uint)local_48 * 0x10000 + (uint)(local_44 >> 8) * 0x1000000 +
-           (uint)(local_46 >> 8) * 0x100 + (uint)(byte)local_46;
-      iVar1 = FUN_00327b44();
-      if (1 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(*_DAT_0cb35e78,0xf46d6248,local_42 & 0xff,(uint)(local_42 >> 8),
-                     (uint)(local_44 >> 8),(uint)local_48,(uint)(local_46 >> 8),(uint)(byte)local_46
-                     ,_DAT_c5b96230,0xc5b9621e);
+      DAT_001312b8 = (uint)(local_42 >> 8) + (local_42 & 0xff) * 0x100;
+      DAT_001312b0 = (uint)local_48 * 0x10000 + (uint)(local_44 >> 8) * 0x1000000 +
+                     (uint)(local_46 >> 8) * 0x100 + (uint)(byte)local_46;
+      iVar2 = driver_get_log_level();
+      if (1 < iVar2) {
+        fprintf(stdout,"[GOC-D] BtAddr [%02x %02x %02x %02x %02x %02x],%x\n%s",local_42 & 0xff,
+                (uint)(local_42 >> 8),(uint)(local_44 >> 8),(uint)local_48,(uint)(local_46 >> 8),
+                (uint)(byte)local_46,DAT_00131294,"");
       }
-      _DAT_c5956288 = FUN_003280e4();
-      iVar1 = FUN_00327b48();
-      if (1 < iVar1) {
-        uVar3 = *_DAT_06955e68;
-        uVar2 = FUN_003280e4();
-                    /* WARNING: Subroutine does not return */
-        FUN_0032800c(uVar3,0xc5436266,uVar2,0xfc71626c);
+      DAT_001312c8 = driver_get_baudrate();
+      iVar2 = driver_get_log_level();
+      pFVar1 = stdout;
+      if (1 < iVar2) {
+        iVar2 = driver_get_baudrate();
+        fprintf(pFVar1,"[GOC-D] baudrate:%d%s",iVar2,"\n");
       }
-      FUN_00335d9e();
-      FUN_00335dca();
-      FUN_00335dea();
-      FUN_00335e16();
-      FUN_00327af0(50000);
-      FUN_00335e2e();
-      FUN_00327af4(100000);
-      FUN_00327f34(_DAT_eb8562a6);
-      _DAT_eb8562a6 = 0xffffffff;
-      FUN_00327af0(100000);
-      iVar1 = FUN_00327b44();
-      if (iVar1 < 1) {
+      FUN_00024880();
+      FUN_000248ac();
+      FUN_000248cc();
+      FUN_000248f8();
+      usleep(50000);
+      FUN_00024910();
+      usleep(100000);
+      close(DAT_00131288);
+      DAT_00131288 = -1;
+      usleep(100000);
+      iVar2 = driver_get_log_level();
+      if (iVar2 < 1) {
         iVar4 = 0;
       }
       else {
-        FUN_00328010(*_DAT_0cd75e6c,0xf43962c0,0xeb8562c8);
+        fprintf(stderr,"[GOC-E] rdabt_poweron_init Leave\n%s","");
         iVar4 = 0;
       }
     }
     return iVar4;
   }
-  iVar1 = FUN_00327eec();
-  if (iVar1 == 0x800e) {
-    iVar1 = FUN_00327fe8();
-    goto LAB_00336122;
+  iVar2 = driver_get_module();
+  if (iVar2 == 0x800e) {
+    iVar2 = get_server_addr();
+    goto LAB_00024c04;
   }
-  iVar1 = FUN_00327b44();
-  if (iVar1 < 1) {
+  iVar2 = driver_get_log_level();
+  pFVar1 = stderr;
+  if (iVar2 < 1) {
     return -1;
   }
-  uVar2 = *_DAT_faed5e68;
-  iVar1 = FUN_00327ef0();
-  if (iVar1 == 0x8203) {
-    uVar3 = 0xf4c1604a;
-    goto LAB_00336104;
+  iVar2 = driver_get_module();
+  if (iVar2 == 0x8203) {
+    pcVar3 = "MD725";
+    goto LAB_00024be6;
   }
-  if (iVar1 < 0x8204) {
-    if (iVar1 == 0x800d) {
-      uVar3 = 0xf4e16092;
-      goto LAB_00336104;
+  if (iVar2 < 0x8204) {
+    if (iVar2 == 0x800d) {
+      pcVar3 = "MD585C";
+      goto LAB_00024be6;
     }
-    if (iVar1 < 0x800e) {
-      if (iVar1 == 0x8007) {
-        uVar3 = 0xf4c96068;
-        goto LAB_00336104;
+    if (iVar2 < 0x800e) {
+      if (iVar2 == 0x8007) {
+        pcVar3 = "MD806";
+        goto LAB_00024be6;
       }
-      if (iVar1 < 0x8008) {
-        if (iVar1 == 0x8001) {
-          uVar3 = 0xfdc3610a;
-          goto LAB_00336104;
+      if (iVar2 < 0x8008) {
+        if (iVar2 == 0x8001) {
+          pcVar3 = "MD705";
+          goto LAB_00024be6;
         }
-        if (iVar1 == 0x8002) {
-          uVar3 = 0xf4bd603e;
-          goto LAB_00336104;
+        if (iVar2 == 0x8002) {
+          pcVar3 = "MD705A";
+          goto LAB_00024be6;
         }
-        if (iVar1 == 0x8000) {
-          uVar3 = 0xf4ad6034;
-          goto LAB_00336104;
+        if (iVar2 == 0x8000) {
+          pcVar3 = "USB_DONGLE";
+          goto LAB_00024be6;
         }
       }
       else {
-        if (iVar1 == 0x8009) {
-          uVar3 = 0xf4cd6074;
-          goto LAB_00336104;
+        if (iVar2 == 0x8009) {
+          pcVar3 = "MT6582";
+          goto LAB_00024be6;
         }
-        if (iVar1 < 0x8009) {
-          uVar3 = 0xf4cd606e;
-          goto LAB_00336104;
+        if (iVar2 < 0x8009) {
+          pcVar3 = "MD805S";
+          goto LAB_00024be6;
         }
-        if (iVar1 == 0x800a) {
-          uVar3 = 0xf4d1607a;
-          goto LAB_00336104;
+        if (iVar2 == 0x800a) {
+          pcVar3 = "MT6735";
+          goto LAB_00024be6;
         }
-        if (iVar1 == 0x800c) {
-          uVar3 = 0xf4dd608c;
-          goto LAB_00336104;
+        if (iVar2 == 0x800c) {
+          pcVar3 = "CSR_ROM";
+          goto LAB_00024be6;
         }
       }
     }
     else {
-      if (iVar1 == 0x8101) {
-        uVar3 = 0xf51d60e6;
-        goto LAB_00336104;
+      if (iVar2 == 0x8101) {
+        pcVar3 = "BT_VENDOR";
+        goto LAB_00024be6;
       }
-      if (iVar1 < 0x8102) {
-        if (iVar1 == 0x800f) {
-          uVar3 = 0xf4e5609e;
-          goto LAB_00336104;
+      if (iVar2 < 0x8102) {
+        if (iVar2 == 0x800f) {
+          pcVar3 = "RDA5842";
+          goto LAB_00024be6;
         }
-        if (iVar1 < 0x800f) {
-          uVar3 = 0xf4e16098;
-          goto LAB_00336104;
+        if (iVar2 < 0x800f) {
+          pcVar3 = "RDA5876";
+          goto LAB_00024be6;
         }
-        if (iVar1 == 0x80f1) {
-          uVar3 = 0xf51160e0;
-          goto LAB_00336104;
+        if (iVar2 == 0x80f1) {
+          pcVar3 = "AW_XR829";
+          goto LAB_00024be6;
         }
       }
       else {
-        if (iVar1 == 0x8103) {
-          uVar3 = 0xf51d60ec;
-          goto LAB_00336104;
+        if (iVar2 == 0x8103) {
+          pcVar3 = "BLUEZ";
+          goto LAB_00024be6;
         }
-        if (iVar1 < 0x8103) {
-          uVar3 = 0xf4e560a4;
-          goto LAB_00336104;
+        if (iVar2 < 0x8103) {
+          pcVar3 = "BT_MCT";
+          goto LAB_00024be6;
         }
-        if (iVar1 == 0x8201) {
-          uVar3 = 0xf4dd6086;
-          goto LAB_00336104;
+        if (iVar2 == 0x8201) {
+          pcVar3 = "RTL8723DS";
+          goto LAB_00024be6;
         }
-        if (iVar1 == 0x8202) {
-          uVar3 = 0xf4c56056;
-          goto LAB_00336104;
+        if (iVar2 == 0x8202) {
+          pcVar3 = "MD727";
+          goto LAB_00024be6;
         }
       }
     }
   }
   else {
-    if (iVar1 == 0x8411) {
-      uVar3 = 0xf4ed60b0;
-      goto LAB_00336104;
+    if (iVar2 == 0x8411) {
+      pcVar3 = "BCM20713";
+      goto LAB_00024be6;
     }
-    if (iVar1 < 0x8412) {
-      if (iVar1 == 0x8207) {
-        uVar3 = 0xf4c96062;
-        goto LAB_00336104;
+    if (iVar2 < 0x8412) {
+      if (iVar2 == 0x8207) {
+        pcVar3 = "R18671";
+        goto LAB_00024be6;
       }
-      if (iVar1 < 0x8208) {
-        if (iVar1 == 0x8205) {
-          uVar3 = 0xf4d16080;
+      if (iVar2 < 0x8208) {
+        if (iVar2 == 0x8205) {
+          pcVar3 = "RTL8821CS";
         }
-        else if (iVar1 < 0x8206) {
-          uVar3 = 0xf4c16050;
+        else if (iVar2 < 0x8206) {
+          pcVar3 = "MD726B";
         }
         else {
-          uVar3 = 0xf4c5605c;
+          pcVar3 = "MD909";
         }
-        goto LAB_00336104;
+        goto LAB_00024be6;
       }
-      if (iVar1 == 0x8302) {
-        uVar3 = 0xf4fd60c2;
-        goto LAB_00336104;
+      if (iVar2 == 0x8302) {
+        pcVar3 = "QCA6574";
+        goto LAB_00024be6;
       }
-      if (iVar1 < 0x8303) {
-        if (iVar1 == 0x8301) {
-          uVar3 = 0xf4f960bc;
-          goto LAB_00336104;
+      if (iVar2 < 0x8303) {
+        if (iVar2 == 0x8301) {
+          pcVar3 = "QCA1023";
+          goto LAB_00024be6;
         }
       }
       else {
-        if (iVar1 == 0x8303) {
-          uVar3 = 0xf4fd60c8;
-          goto LAB_00336104;
+        if (iVar2 == 0x8303) {
+          pcVar3 = "QCA6125";
+          goto LAB_00024be6;
         }
-        if (iVar1 == 0x8410) {
-          uVar3 = 0xf4ed60aa;
-          goto LAB_00336104;
+        if (iVar2 == 0x8410) {
+          pcVar3 = "BCM20704";
+          goto LAB_00024be6;
         }
       }
     }
     else {
-      if (iVar1 == 0x8416) {
-        uVar3 = 0xf51160da;
-        goto LAB_00336104;
+      if (iVar2 == 0x8416) {
+        pcVar3 = "BCM43455";
+        goto LAB_00024be6;
       }
-      if (iVar1 < 0x8417) {
-        if (iVar1 == 0x8414) {
-          uVar3 = 0xf50560ce;
-          goto LAB_00336104;
+      if (iVar2 < 0x8417) {
+        if (iVar2 == 0x8414) {
+          pcVar3 = "BCM88335";
+          goto LAB_00024be6;
         }
-        if (0x8414 < iVar1) {
-          uVar3 = 0xf50560d4;
-          goto LAB_00336104;
+        if (0x8414 < iVar2) {
+          pcVar3 = "BCM89373";
+          goto LAB_00024be6;
         }
-        if (iVar1 == 0x8412) {
-          uVar3 = 0xf4f960b6;
-          goto LAB_00336104;
+        if (iVar2 == 0x8412) {
+          pcVar3 = "BCM43438";
+          goto LAB_00024be6;
         }
       }
       else {
-        if (iVar1 == 0x8601) {
-          uVar3 = 0xf52160f2;
-          goto LAB_00336104;
+        if (iVar2 == 0x8601) {
+          pcVar3 = "NXP9098";
+          goto LAB_00024be6;
         }
-        if (iVar1 < 0x8602) {
-          if (iVar1 == 0x8501) {
-            uVar3 = 0xf4bd6044;
-            goto LAB_00336104;
+        if (iVar2 < 0x8602) {
+          if (iVar2 == 0x8501) {
+            pcVar3 = "CSR3007";
+            goto LAB_00024be6;
           }
         }
         else {
-          if (iVar1 == 0x8701) {
-            uVar3 = 0xf52160f8;
-            goto LAB_00336104;
+          if (iVar2 == 0x8701) {
+            pcVar3 = "AIC8800_UART";
+            goto LAB_00024be6;
           }
-          if (iVar1 == 0x8702) {
-            uVar3 = 0xf53160fe;
-            goto LAB_00336104;
+          if (iVar2 == 0x8702) {
+            pcVar3 = "AIC8800_USB";
+            goto LAB_00024be6;
           }
         }
       }
     }
   }
-  uVar3 = 0xf5316104;
-LAB_00336104:
-  FUN_00328010(uVar2,0xf561611c,0xee3d6644,uVar3,0xee3d610e);
+  pcVar3 = "UNKNOWN";
+LAB_00024be6:
+  fprintf(pFVar1,"[GOC-E] %s error unsupported module:%s%s","rda_poweron_init",pcVar3,"\n");
   return -1;
 }

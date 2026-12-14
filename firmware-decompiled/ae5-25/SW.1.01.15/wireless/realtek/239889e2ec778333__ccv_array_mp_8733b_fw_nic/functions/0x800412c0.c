@@ -1,71 +1,66 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：按第二参数选择一张五项跳表。索引 0 选择回调类型并传 0、8，索引 1 至 4 分别传 4 和对应掩码。
 // 名称：FUN_800412c0
 // 地址：0x800412c0
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x800412e0) overlaps instruction at (ram,0x800412de)
-    */
-
-void FUN_800412c0(undefined1 param_1,char param_2,undefined4 param_3)
+void FUN_800412c0(undefined1 param_1,char param_2)
 
 {
   code *pcVar1;
   undefined4 uVar2;
   undefined4 uVar3;
-  undefined4 unaff_retaddr;
 
-  pcVar1 = DAT_802001a8;
+  pcVar1 = pcRam802001a8;
   if (param_2 == '\0') {
     switch(param_1) {
     case 0:
-      pcVar1 = DAT_802001ac;
+      pcVar1 = pcRam802001ac;
       break;
     case 1:
-      goto switchD_800412de_caseD_1;
+      goto code_r0x8004130c;
     case 2:
-      goto switchD_800412de_caseD_2;
+      goto code_r0x80041320;
     case 3:
-      goto switchD_800412de_caseD_3;
+      goto code_r0x80041334;
     case 4:
-      goto switchD_800412de_caseD_4;
+      goto code_r0x80041348;
     default:
-      goto switchD_800412de_default;
+      goto LAB_8004135c;
     }
-code_r0x80041306:
+LAB_80041306:
     uVar2 = 0;
     uVar3 = 8;
   }
   else {
     switch(param_1) {
     case 0:
-      goto code_r0x80041306;
+      goto LAB_80041306;
     case 1:
-switchD_800412de_caseD_1:
+code_r0x8004130c:
       uVar2 = 4;
-      uVar3 = DAT_80201418;
+      uVar3 = uRam80201418;
       break;
     case 2:
-switchD_800412de_caseD_2:
+code_r0x80041320:
       uVar2 = 4;
-      uVar3 = DAT_8020141c;
+      uVar3 = uRam8020141c;
       break;
     case 3:
-switchD_800412de_caseD_3:
+code_r0x80041334:
       uVar2 = 4;
-      uVar3 = DAT_80201420;
+      uVar3 = uRam80201420;
       break;
     case 4:
-switchD_800412de_caseD_4:
+code_r0x80041348:
       uVar2 = 4;
-      uVar3 = DAT_80201424;
+      uVar3 = uRam80201424;
       break;
     default:
-      goto switchD_800412de_default;
+      goto LAB_8004135c;
     }
   }
-  (*pcVar1)(uVar2,uVar3,param_3,unaff_retaddr);
-switchD_800412de_default:
-                    /* WARNING: Treating indirect jump as return */
+  (*pcVar1)(uVar2,uVar3);
+LAB_8004135c:
   return;
 }

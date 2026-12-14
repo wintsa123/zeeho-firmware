@@ -1,88 +1,97 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：BW2231 内嵌 QCA 补丁 0x1a474，申请类型 0xfd56 的响应，检查输入 +4 的类型和当前状态，将状态码和输入 +3 写到响应 +5 与 +6 后提交。
 // 名称：FUN_000a2be8
 // 地址：0xa2be8
 // 组件：libbt-ipc.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// BW2231 内嵌 QCA 补丁 0x1a474 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000a2be8(int param_1)
 
 {
   byte bVar1;
-  byte bVar2;
-  int iVar3;
-  undefined4 uVar4;
-  undefined1 uVar5;
-  byte bVar6;
-  uint local_30;
-  uint local_2c;
+  char *pcVar2;
+  ushort *puVar3;
+  byte bVar4;
+  int iVar5;
+  undefined4 uVar6;
+  undefined1 uVar7;
+  byte bVar8;
+  uint uStack_30;
+  uint uStack_2c;
 
-  uVar5 = 0;
-  local_2c = 0;
-  local_30 = 0;
-  bVar2 = 0;
-  bVar6 = 0;
-  iVar3 = (*(code *)0x12)(0xfd56,2);
-  if (iVar3 == 0) {
+  uVar7 = 0;
+  uStack_2c = 0;
+  uStack_30 = 0;
+  bVar4 = 0;
+  bVar8 = 0;
+  iVar5 = (*(code *)*_DAT_0001a7a8)(_DAT_0001a7a4,2);
+  if (iVar5 == 0) {
     return;
   }
-  if (DAT_00002948 == '\0') {
-    uVar5 = 0xc;
-    goto LAB_000a2d00;
+  if (*_DAT_0001a7a0 == '\0') {
+    uVar7 = 0xc;
+    goto LAB_0001a58c;
   }
   bVar1 = *(byte *)(param_1 + 4);
   if (bVar1 < 4) {
     if (bVar1 == 0) {
-LAB_000a2c8e:
-      if (((DAT_00002949 == bVar1) && (_DAT_000028f8 == local_30)) &&
-         ((_DAT_000028f6 == local_2c && ((DAT_000028fa == bVar2 && (DAT_0000294b == bVar6))))))
-      goto LAB_000a2d00;
-      DAT_00002949 = bVar1;
+LAB_0001a51a:
+      puVar3 = _DAT_0001a7b4;
+      pcVar2 = _DAT_0001a7a0;
+      if (((_DAT_0001a7a0[1] == bVar1) && (_DAT_0001a7b4[1] == uStack_30)) &&
+         ((*_DAT_0001a7b4 == uStack_2c &&
+          (((byte)_DAT_0001a7b4[2] == bVar4 && (_DAT_0001a7a0[3] == bVar8)))))) goto LAB_0001a58c;
+      _DAT_0001a7a0[1] = bVar1;
       if (bVar1 != 0) {
-        _DAT_000028f8 = (ushort)local_30;
-        _DAT_000028f6 = (ushort)local_2c;
-        DAT_000028fb = bVar1 != 1;
-        DAT_000028fa = bVar2;
-        DAT_0000294b = bVar6;
-        if (DAT_0000294a == '\x01') {
-                    /* WARNING: Read-only address (ram,0x00028f09) is written */
-          __DT_REL[0x38].r_offset._1_1_ = 1;
-          goto LAB_000a2d00;
+        puVar3[1] = (ushort)uStack_30;
+        *puVar3 = (ushort)uStack_2c;
+        *(byte *)(puVar3 + 2) = bVar4;
+        pcVar2[3] = bVar8;
+        if (bVar1 == 1) {
+          *(undefined1 *)((int)puVar3 + 5) = 0;
+        }
+        else {
+          *(undefined1 *)((int)puVar3 + 5) = 1;
+        }
+        if (pcVar2[2] == '\x01') {
+          *_DAT_0001a7b8 = 1;
+          goto LAB_0001a58c;
         }
       }
-      if (DAT_0000294a == '\x02') {
-        if (bVar1 != 0) goto LAB_000a2d00;
-LAB_000a2cf8:
-        uVar4 = 0;
+      if (pcVar2[2] == '\x02') {
+        if (bVar1 != 0) goto LAB_0001a58c;
+LAB_0001a584:
+        uVar6 = 0;
       }
       else {
-        if (bVar1 == 0) goto LAB_000a2cf8;
-        uVar4 = 1;
+        if (bVar1 == 0) goto LAB_0001a584;
+        uVar6 = 1;
       }
-      (*(code *)0)(uVar4);
-      goto LAB_000a2d00;
+      (*(code *)*_DAT_0001a7bc)(uVar6);
+      goto LAB_0001a58c;
     }
-    local_2c = *(uint *)(param_1 + 5);
-    if (((local_2c - 4 < 0x1fffffc) && (local_30 = *(uint *)(param_1 + 9), local_30 - 4 < 0x1fffffc)
-        ) && (local_2c <= local_30)) {
-      if (local_30 >> 0x10 != 0) {
-        local_2c = thunk_EXT_FUN_10097f84(local_2c * 0xffff,local_30);
-        local_30 = 0xffff;
-        if (local_2c < 4) {
-          local_2c = 4;
+    uStack_2c = *(uint *)(param_1 + 5);
+    if (((uStack_2c - 4 < _DAT_0001a7ac) &&
+        (uStack_30 = *(uint *)(param_1 + 9), uStack_30 - 4 < _DAT_0001a7ac)) &&
+       (uStack_2c <= uStack_30)) {
+      if (uStack_30 >> 0x10 != 0) {
+        uStack_2c = func_0x00027280(uStack_2c * 0xffff,uStack_30);
+        uStack_30 = _DAT_0001a7b0;
+        if (uStack_2c < 4) {
+          uStack_2c = 4;
         }
       }
-      bVar2 = *(byte *)(param_1 + 0xd) & 1;
-      bVar6 = *(byte *)(param_1 + 0xe);
-      if (bVar6 < 2) goto LAB_000a2c8e;
+      bVar4 = *(byte *)(param_1 + 0xd) & 1;
+      bVar8 = *(byte *)(param_1 + 0xe);
+      if (bVar8 < 2) goto LAB_0001a51a;
     }
   }
-  uVar5 = 0x12;
-LAB_000a2d00:
-  *(undefined1 *)(iVar3 + 5) = uVar5;
-  *(undefined1 *)(iVar3 + 6) = *(undefined1 *)(param_1 + 3);
-  (*(code *)0)(iVar3);
-                    /* WARNING: Read-only address (ram,0x00028f09) is written */
+  uVar7 = 0x12;
+LAB_0001a58c:
+  *(undefined1 *)(iVar5 + 5) = uVar7;
+  *(undefined1 *)(iVar5 + 6) = *(undefined1 *)(param_1 + 3);
+  (*(code *)*_DAT_0001a77c)(iVar5);
   return;
 }

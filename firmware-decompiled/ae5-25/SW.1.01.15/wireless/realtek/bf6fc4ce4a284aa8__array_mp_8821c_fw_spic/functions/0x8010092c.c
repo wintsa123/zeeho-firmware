@@ -1,47 +1,69 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x800371f8 的字，写入 v1+0x0 指向的字，按 v1 是否为零选择路径，调用 0x801047e0。
 // 名称：FUN_8010092c
 // 地址：0x8010092c
 // 组件：array_mp_8821c_fw_spic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80100a94) overlaps instruction at (ram,0x80100a90)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x8003092c。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_8010092c(void)
 
 {
-  int iVar1;
-  int extraout_v1;
-  code *UNRECOVERED_JUMPTABLE;
-
-  *_DAT_800371f8 = 0x8003092d;
-  iVar1 = func_0x800347e0();
-  if (*(int *)(iVar1 + 0x1dc) != 0) {
-    func_0x800348d4();
-    func_0x80034a80();
-    func_0x80034a70();
-    func_0x800348e8();
-    func_0x80034a60();
+  *puRam800371f8 = 0x8003092d;
+  FUN_801047e0();
+  if (uRam802001dc != 0) {
+    if ((uRam802001dc & 2) != 0) {
+      FUN_801048d4();
+    }
+    if ((uRam802001dc & 0x10) != 0) {
+      FUN_80104a80();
+    }
+    if ((uRam802001dc & 0x20) != 0) {
+      FUN_80104a70();
+    }
+    if ((uRam802001dc & 0x40) != 0) {
+      FUN_801048e8();
+    }
+    if ((uRam802001dc & 0x100) != 0) {
+      FUN_80104a60();
+    }
+    if ((uRam802001dc & 0x200) != 0) {
+      FUN_80104a50();
+    }
   }
-  iVar1 = func_0x80034a50();
-  if (*(int *)(iVar1 + 0x1e4) != 0) {
-    func_0x80034a2c(0);
-    func_0x80034a2c(1);
-    func_0x80034a2c(2);
-    func_0x80034a2c(3);
+  if (uRam802001e4 != 0) {
+    if ((uRam802001e4 & 1) != 0) {
+      FUN_80104a2c(0);
+    }
+    if ((uRam802001e4 & 0x100) != 0) {
+      FUN_80104a2c(1);
+    }
+    if ((uRam802001e4 & 0x200) != 0) {
+      FUN_80104a2c(2);
+    }
+    if ((uRam802001e4 & 0x400) != 0) {
+      FUN_80104a2c(3);
+    }
+    if ((uRam802001e4 & 0x800) != 0) {
+      FUN_80104a2c(4);
+    }
   }
-  iVar1 = func_0x80034a2c(4);
-  if (*(int *)(iVar1 + 0x1e8) != 0) {
-    func_0x8003494c(0);
-    func_0x8003494c(1);
-    func_0x8003494c(2);
-    func_0x8003494c(3);
+  if (uRam802001e8 != 0) {
+    if ((uRam802001e8 & 1) != 0) {
+      FUN_8010494c(0);
+    }
+    if ((uRam802001e8 & 0x100) != 0) {
+      FUN_8010494c(1);
+    }
+    if ((uRam802001e8 & 0x200) != 0) {
+      FUN_8010494c(2);
+    }
+    if ((uRam802001e8 & 0x400) != 0) {
+      FUN_8010494c(3);
+    }
+    if ((uRam802001e8 & 0x800) != 0) {
+      FUN_8010494c(4);
+    }
   }
-  func_0x8003494c(4);
-  **(undefined4 **)(extraout_v1 + 0x71f8) = 0x8003092e;
-                    /* WARNING: Could not recover jumptable at 0x80100aaa. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  *puRam800371f8 = 0x8003092e;
   return;
 }

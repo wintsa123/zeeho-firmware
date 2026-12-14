@@ -1,13 +1,14 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA1023 补丁 0x25316，保留其余参数，将第三参数转换为是否等于零的布尔值，再调用下层函数。
 // 名称：FUN_000d86b2
 // 地址：0xd86b2
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA1023 补丁 0x25316 独立重导。正文中的绝对地址按内层镜像解释。
 void FUN_000d86b2(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,
                  undefined4 param_5,undefined4 param_6,undefined4 param_7)
 
 {
-  thunk_EXT_FUN_1000bf78(param_1,param_2,param_3 == 0,param_4,param_5,param_6,param_7);
+  func_0x00026154(param_1,param_2,param_3 == 0,param_4,param_5,param_6,param_7);
   return;
 }

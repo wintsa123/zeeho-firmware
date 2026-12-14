@@ -1,18 +1,14 @@
-// 功能：功能未能确认；可见对 *_DAT_8003e7b0 执行掩码为 0xc0 的按位与操作。
+// 功能：功能未能确认。读取 0x8003e7b0 的字，写入 v1+0x0 指向的字节，经 0x802074dc 回调。
 // 名称：FUN_8010837c
 // 地址：0x8010837c
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x8003837c。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 byte FUN_8010837c(void)
 
 {
-  int iVar1;
-
-  *_DAT_8003e7b0 = *_DAT_8003e7b0 & 0xc0;
-  iVar1 = (*DAT_802074dc)(10);
-                    /* WARNING: Treating indirect jump as return */
-  return **(byte **)(iVar1 + -0x184c) >> 7 ^ 1;
+  *pbRam8003e7b0 = *pbRam8003e7b0 & 0xc0;
+  (*pcRam802074dc)(10);
+  return *pbRam8003e7b4 >> 7 ^ 1;
 }

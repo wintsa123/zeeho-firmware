@@ -1,12 +1,10 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：逐项清除 128 个 0x20 字节记录的低三位，随后执行四个本地初始化例程。
 // 名称：FUN_80035fdc
 // 地址：0x80035fdc
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Control flow encountered bad instruction data */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x80105fdc。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80035fdc(void)
 
 {
@@ -15,10 +13,13 @@ void FUN_80035fdc(void)
 
   uVar1 = 0;
   do {
-    pbVar2 = (byte *)(uVar1 * 0x20 + _DAT_8003e58c);
+    pbVar2 = (byte *)(uVar1 * 0x20 + iRam8003e58c);
     *pbVar2 = *pbVar2 & 0xf8;
     uVar1 = uVar1 + 1 & 0xff;
   } while (uVar1 != 0x80);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  FUN_80033f30();
+  FUN_80033f48();
+  FUN_80039300();
+  FUN_80036f54();
+  return;
 }

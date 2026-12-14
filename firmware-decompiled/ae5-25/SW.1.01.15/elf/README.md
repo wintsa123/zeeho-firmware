@@ -4,7 +4,7 @@
 
 [上级目录](../README.md)
 
-正文 324,981 · 未确认 134,349 · 截断正文 229 · 无正文 117 · 候选 3,398 · 原始警告 4,067 · 已解释 1 · 剩余疑点 4,066
+正文 324,780 · 未确认 130,951 · 截断正文 26 · 无正文 0 · 候选 3,197 · 原始警告 4,078 · 已解释 57 · 剩余疑点 4,021
 
 AE5i · SW.1.01.15 · ARM:LE:32:v8
 
@@ -30,7 +30,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [speexenc · 0929d3e9b362](0929d3e9b362a64f__speexenc/README.md) | 用户态程序 · entry | 88 | 20 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [trietool-0.2 · 094e1aca1cc8](094e1aca1cc887fc__trietool-0.2/README.md) | 用户态程序 · entry | 55 | 11 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libbt\_stack\_config.so · 0a9847d53687](0a9847d53687ac15__libbt_stack_config.so/README.md) | 蓝牙服务 | 18 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libGbtsTask.so · 0b91e9d5c91d](0b91e9d5c91d2773__libGbtsTask.so/README.md) | 共享库 · hid\_menu\_click、CsrBtMapcGetOwnerStatusReqHandler、CsrBtHfXStateHfSetClipHandler | 19110 | 7969 | 149 | 108 | 1686 | 216 | 0 | 216 |
+| [libGbtsTask.so · 0b91e9d5c91d](0b91e9d5c91d2773__libGbtsTask.so/README.md) | 共享库 · hid\_menu\_click、CsrBtMapcGetOwnerStatusReqHandler、CsrBtHfXStateHfSetClipHandler | 18924 | 6283 | 2 | 0 | 1500 | 218 | 45 | 173 |
 | [dfbinspector · 0bce72417606](0bce72417606fc72__dfbinspector/README.md) | 用户态程序 · entry | 35 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libresolv-2.30.so · 0bec7735be5e](0bec7735be5e02f1__libresolv-2.30.so/README.md) | 共享库 | 189 | 121 | 0 | 0 | 0 | 2 | 0 | 2 |
 | [libdevice\_client.so.2.0.6 · 0c9e257ae77c](0c9e257ae77c69f9__libdevice_client.so.2.0.6/README.md) | 共享库 · startup、shutdown | 97 | 6 | 0 | 0 | 0 | 2 | 0 | 2 |
@@ -48,7 +48,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [gst-inspect-1.0 · 122ae5c79107](122ae5c791074471__gst-inspect-1.0/README.md) | 用户态程序 · entry | 194 | 34 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libicoreresourcemanager\_test.so · 142aad5019ff](142aad5019ff4dde__libicoreresourcemanager_test.so/README.md) | 共享库 | 20 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libswscale.so.3.1.101 · 14fce0302e26](14fce0302e26e64a__libswscale.so.3.1.101/README.md) | 共享库 · swscale\_version、sws\_getIdentityVec | 420 | 385 | 0 | 0 | 0 | 3 | 0 | 3 |
-| [rtwpriv · 15e4b5fa5729](15e4b5fa57299def__rtwpriv/README.md) | 用户态程序 · entry、thunk\_FUN\_000138d4 | 616 | 573 | 1 | 0 | 1 | 4 | 0 | 4 |
+| [rtwpriv · 15e4b5fa5729](15e4b5fa57299def__rtwpriv/README.md) | 用户态程序 · entry、thunk\_FUN\_000138d4 | 615 | 572 | 1 | 0 | 0 | 4 | 1 | 3 |
 | [networkmanager · 17b986390227](17b9863902276a52__networkmanager/README.md) | 用户态程序 · entry、\~sp、sp | 542 | 242 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libbt\_storage.so · 180c22cb1e09](180c22cb1e09c1c5__libbt_storage.so/README.md) | 蓝牙服务 | 38 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libmessage\_queue.so.2.0.0 · 185686041af4](185686041af4a3ba__libmessage_queue.so.2.0.0/README.md) | 共享库 · threadLoop、sendMessage、sendMessageDelayed | 55 | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -92,7 +92,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libspwifi\_manager.so.1.12.4 · 2bbe4b92b2fe](2bbe4b92b2fe39d4__libspwifi_manager.so.1.12.4/README.md) | 共享库 · do\_construct、do\_destroy | 193 | 40 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libcomviews.so.1.0.0 · 2bc5775b3b26](2bc5775b3b262d49__libcomviews.so.1.0.0/README.md) | 共享库 · entry、keyReleaseEvent、nativeEvent | 1582 | 313 | 0 | 0 | 0 | 4 | 0 | 4 |
 | [hfsc.so · 2bdc6060fa21](2bdc6060fa21732a__hfsc.so/README.md) | 共享库 | 27 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [libGbtsDriver.so · 2c433aec941a](2c433aec941ae058__libGbtsDriver.so/README.md) | 共享库 · get\_check\_suc、set\_check\_type、is\_goodocom\_dev | 2226 | 1774 | 54 | 9 | 1439 | 15 | 0 | 15 |
+| [libGbtsDriver.so · 2c433aec941a](2c433aec941ae058__libGbtsDriver.so/README.md) | 共享库 · get\_check\_suc、set\_check\_type、is\_goodocom\_dev | 2210 | 335 | 0 | 0 | 1423 | 22 | 10 | 12 |
 | [libprotoc.so.8.0.0 · 2c74800f19b2](2c74800f19b286b4__libprotoc.so.8.0.0/README.md) | 共享库 · \~CodeGenerator、\~GeneratorContext | 1367 | 468 | 0 | 0 | 0 | 8 | 0 | 8 |
 | [libidirectfbvideoprovider\_v4l.so · 2c888fac7db7](2c888fac7db72d45__libidirectfbvideoprovider_v4l.so/README.md) | DirectFB 图像与媒体 | 56 | 10 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [dbus-daemon · 2d54e1636b53](2d54e1636b535840__dbus-daemon/README.md) | 用户态程序 · entry、thunk\_FUN\_0002fb48、getpid | 1432 | 1116 | 0 | 0 | 0 | 22 | 0 | 22 |
@@ -245,7 +245,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 | [libidirectfbfont\_ft2.so · 811bcafd45ec](811bcafd45eca177__libidirectfbfont_ft2.so/README.md) | DirectFB 图像与媒体 | 47 | 12 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [spsdc.ko · 812165c41f75](812165c41f75d623__spsdc.ko/README.md) | 内核模块 · spsdc\_drv\_resume、loglevel\_show、config\_timeout\_factor\_show | 40 | 31 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libcorkscrew.so · 8342156c0f5f](8342156c0f5f4778__libcorkscrew.so/README.md) | 共享库 · unwind\_backtrace\_ptrace、free\_backtrace\_symbols、add\_backtrace\_entry | 112 | 25 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [libbt-ipc.so · 8345475ab3b6](8345475ab3b62a71__libbt-ipc.so/README.md) | 蓝牙服务 | 3028 | 1755 | 2 | 0 | 272 | 22 | 0 | 22 |
+| [libbt-ipc.so · 8345475ab3b6](8345475ab3b62a71__libbt-ipc.so/README.md) | 蓝牙服务 | 3030 | 1483 | 0 | 0 | 274 | 24 | 0 | 24 |
 | [libdisc\_ipc.so · 83a571fff1c0](83a571fff1c07cd8__libdisc_ipc.so/README.md) | 共享库 | 224 | 206 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [libnss\_files-2.30.so · 83f07417e682](83f07417e6825778__libnss_files-2.30.so/README.md) | 共享库 | 146 | 89 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [libts.so.0.7.1 · 8459f4fc6ee9](8459f4fc6ee9d591__libts.so.0.7.1/README.md) | 共享库 · ts\_fd、ts\_read\_mt、ts\_read\_raw\_mt | 54 | 17 | 0 | 0 | 0 | 4 | 0 | 4 |
@@ -456,3 +456,5 @@ AE5i · SW.1.01.15 · ARM:LE:32:v8
 从目录表进入组件，先读推荐入口，再查函数表的状态和控制流。统计按组件内地址去重，注释中的推断仍需复核。
 
 用 `rg -n "待确认|截断|unresolved" -g README.md .` 找到待复核项。
+
+[蓝牙内嵌载荷与只读候选说明](embedded-review.md)

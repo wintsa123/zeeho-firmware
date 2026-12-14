@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x4b1b0，在原处理前保存 +0x160 与共享计数，按状态位将移位后的字段合并入 +0x2a4，并调用 0x52854。
 // 名称：FUN_00421d4e
 // 地址：0x421d4e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x4b1b0 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00421d4e(int *param_1)
@@ -11,15 +12,17 @@ void FUN_00421d4e(int *param_1)
 {
   byte bVar1;
   byte bVar2;
-  ushort uVar3;
+  int *piVar3;
+  ushort uVar4;
 
-  bVar2 = DAT_061c0012;
   bVar1 = *(byte *)(*param_1 + 0x160);
-  thunk_EXT_FUN_b4031002(param_1);
-  if (((int)((uint)_DAT_059c0010 << 0x1d) < 0) && (bVar2 < bVar1)) {
-    uVar3 = *(ushort *)(*param_1 + 0x2a4) & 0xfffc;
-    *(ushort *)(*param_1 + 0x2a4) = uVar3;
-    *(ushort *)(*param_1 + 0x2a4) = uVar3 | *(byte *)(_DAT_059c0000 + 0x2ac) >> 1;
+  bVar2 = *(byte *)(_DAT_0004b314 + 0x11);
+  func_0x00056370(param_1);
+  piVar3 = _DAT_0004b31c;
+  if (((int)((uint)*(ushort *)(_DAT_0004b318 + 0x10) << 0x1d) < 0) && (bVar2 < bVar1)) {
+    uVar4 = *(ushort *)(*param_1 + 0x2a4) & 0xfffc;
+    *(ushort *)(*param_1 + 0x2a4) = uVar4;
+    *(ushort *)(*param_1 + 0x2a4) = uVar4 | *(byte *)(*piVar3 + 0x2ac) >> 1;
   }
   FUN_004293f2(*param_1);
   return;

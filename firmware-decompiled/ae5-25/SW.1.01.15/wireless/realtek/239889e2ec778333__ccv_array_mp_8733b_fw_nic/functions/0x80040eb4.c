@@ -1,33 +1,27 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：把索引低八位拆成字节号和位号，根据第二参数更新位图，并经 0x802005f8 通知。
 // 名称：FUN_80040eb4
 // 地址：0x80040eb4
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80040eb4(uint param_1,char param_2)
 
 {
   uint uVar1;
   uint uVar2;
-  code *UNRECOVERED_JUMPTABLE;
 
   uVar2 = param_1 & 0xff;
   uVar1 = uVar2 >> 3;
   if (param_2 == '\x01') {
-    (&DAT_80206b78)[uVar1] = (byte)(1 << (param_1 & 7)) | (&DAT_80206b78)[uVar1];
-    uVar1 = (*DAT_802005f8)(uVar2,0);
-    if (uVar2 == uVar1) {
-      _DAT_80206db4 = (ushort)((uint)*DAT_802013d8 >> 0x10) & 0xfff;
+    *(byte *)(uVar1 + 0x80206b78) = (byte)(1 << (param_1 & 7)) | *(byte *)(uVar1 + 0x80206b78);
+    (*pcRam802005f8)(uVar2,0);
+    if (uVar2 == bRam802051ec) {
+      uRam80206db4 = (ushort)((uint)*puRam802013d8 >> 0x10) & 0xfff;
     }
   }
   else {
-    (&DAT_80206b78)[uVar1] = ~(byte)(1 << (param_1 & 7)) & (&DAT_80206b78)[uVar1];
-    (*DAT_802005f8)(uVar2,1);
+    *(byte *)(uVar1 + 0x80206b78) = ~(byte)(1 << (param_1 & 7)) & *(byte *)(uVar1 + 0x80206b78);
+    (*pcRam802005f8)(uVar2,1);
   }
-                    /* WARNING: Could not recover jumptable at 0x80040f44. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

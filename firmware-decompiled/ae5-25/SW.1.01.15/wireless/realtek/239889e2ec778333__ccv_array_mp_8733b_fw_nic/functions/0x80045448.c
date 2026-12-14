@@ -1,53 +1,36 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x802004d8 的字，写入 s0+0x1c75 指向的字节，比较 a0 与 2，调用 0x8004156c。
 // 名称：FUN_80045448
 // 地址：0x80045448
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80045500) overlaps instruction at (ram,0x800454fe)
-    */
-
-void FUN_80045448(uint param_1,undefined1 param_2)
+void FUN_80045448(byte param_1,undefined1 param_2)
 
 {
-  code *in_v0;
-  code *pcVar1;
-  int iVar2;
-  code *pcVar3;
-  code *pcVar4;
-  code *UNRECOVERED_JUMPTABLE;
-  undefined8 uVar5;
+  short sVar1;
 
-  pcVar3 = (code *)(param_1 & 0xff);
-  pcVar1 = in_v0;
-  pcVar4 = pcVar3;
-  if (pcVar3 < (code *)0x2) {
-    uVar5 = (*DAT_802004d8)();
-    pcVar4 = (code *)(uint)**(ushort **)((int)((ulonglong)uVar5 >> 0x20) + 0x1824);
-    pcVar1 = (code *)((int)pcVar4 - (int)uVar5 & 0xffU ^ (uint)DAT_802051be);
-    if (pcVar1 == (code *)0x0) {
-      pcVar1 = (code *)(uint)DAT_80206daf;
-      if (pcVar1 == (code *)0xe) {
-        pcVar1 = pcVar3;
-        if (pcVar3 == (code *)0x0) {
-          DAT_80206dad = DAT_80206dad & 0xfd;
-          (*DAT_8020021c)(1,0);
-          iVar2 = FUN_8004156c();
-          pcVar1 = *(code **)(iVar2 + 0x214);
-          pcVar4 = (code *)0xff;
-        }
+  if ((param_1 < 2) &&
+     (sVar1 = (*pcRam802004d8)(), (*psRam80201824 - sVar1 & 0xffU) == (ushort)bRam802051be)) {
+    if (cRam80206daf == '\x0e') {
+      if (param_1 != 0) {
+        return;
       }
-      else if ((pcVar1 == (code *)0x6) && (pcVar1 = pcVar3, pcVar3 != (code *)0x0)) {
-        DAT_80206dad = DAT_80206dad & 0xfe;
-        DAT_80206daf = (*DAT_8020021c)(param_2,1);
-        pcVar1 = DAT_80200214;
-        pcVar4 = (code *)0xff;
-      }
+      bRam80206dad = bRam80206dad & 0xfd;
+      (*pcRam8020021c)(param_2,0);
+      FUN_8004156c(1,0xc);
     }
+    else {
+      if (cRam80206daf != '\x06') {
+        return;
+      }
+      if (param_1 == 0) {
+        return;
+      }
+      bRam80206dad = bRam80206dad & 0xfe;
+      (*pcRam8020021c)(param_2,1);
+      cRam80206daf = '\x04';
+    }
+    (*pcRam80200214)(0xff,0,0);
   }
-  (*pcVar1)(pcVar4,0,0);
-                    /* WARNING: Could not recover jumptable at 0x80045508. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

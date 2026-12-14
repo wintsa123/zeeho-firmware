@@ -1,20 +1,16 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80200178 的字，按 v1 是否为零选择路径，经 0x80200178 回调。
 // 名称：FUN_8004edf8
 // 地址：0x8004edf8
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x8004ee34) overlaps instruction at (ram,0x8004ee32)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004edf8(undefined4 param_1)
 
 {
-  int iVar1;
-
-  iVar1 = (*DAT_80200178)(0x80205200,param_1,7);
-  iVar1 = (*DAT_802001e0)(*(byte *)(iVar1 + 0x5200) >> 5);
-  (*DAT_802001a0)(1 << ((*(byte *)(iVar1 + 0x5201) & 0x1f) + 0xc & 0x1f));
-                    /* WARNING: Treating indirect jump as return */
+  (*pcRam80200178)(0x80205200,param_1,7);
+  if ((bRam80205200 & 0x10) != 0) {
+    (*pcRam802001e0)(bRam80205200 >> 5);
+  }
+  (*pcRam802001a0)(1 << ((bRam80205201 & 0x1f) + 0xc & 0x1f));
   return;
 }

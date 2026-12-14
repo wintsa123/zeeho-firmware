@@ -1,42 +1,51 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x447d4，从 0x1aad4 获取记录，构造首字节为 0xa9 的消息，搬入缓存字段后清理原缓存。
 // 名称：FUN_00109e54
 // 地址：0x109e54
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x447d4 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00109e54(void)
 
 {
   undefined2 uVar1;
-  undefined1 *puVar2;
+  undefined2 *puVar2;
+  undefined2 *puVar3;
+  undefined4 *puVar4;
+  undefined1 *puVar5;
 
-  puVar2 = (undefined1 *)FUN_00037f10(0x1aad4,0);
-  if (puVar2 != (undefined1 *)0x0) {
-    *puVar2 = 0xa9;
-    puVar2[4] = (char)DAT_000584dc;
-    puVar2[5] = (char)((ushort)DAT_000584dc >> 8);
-    puVar2[6] = (char)DAT_000584e0;
-    puVar2[7] = (char)((ushort)DAT_000584e0 >> 8);
-    puVar2[8] = (char)DAT_000584e4;
-    puVar2[9] = (char)((ushort)DAT_000584e4 >> 8);
-    puVar2[10] = (char)DAT_000584e6;
-    puVar2[0xb] = (char)((ushort)DAT_000584e6 >> 8);
-    puVar2[0xc] = (char)DAT_000584e8;
-    puVar2[0xd] = (char)((ushort)DAT_000584e8 >> 8);
-    puVar2[0xe] = (char)DAT_000584ea;
-    puVar2[0xf] = (char)((ushort)DAT_000584ea >> 8);
-    uVar1 = DAT_000578b4;
-    puVar2[0x10] = (char)DAT_000578b4;
-    puVar2[0x11] = (char)((ushort)uVar1 >> 8);
-    FUN_000d0010(puVar2,0x19afc);
-    (*(code *)0x1b82)(0,0x20);
+  puVar5 = (undefined1 *)(*(code *)*_DAT_00044bd4)(_DAT_00044bd0,0);
+  puVar3 = _DAT_00044bdc;
+  puVar2 = _DAT_00044bd8;
+  if (puVar5 != (undefined1 *)0x0) {
+    *puVar5 = 0xa9;
+    puVar5[4] = (char)*puVar2;
+    puVar4 = _DAT_00044be4;
+    puVar5[5] = (char)((ushort)*puVar2 >> 8);
+    puVar5[6] = (char)puVar2[2];
+    puVar5[7] = (char)((ushort)puVar2[2] >> 8);
+    puVar5[8] = (char)puVar2[4];
+    puVar5[9] = (char)((ushort)puVar2[4] >> 8);
+    puVar5[10] = (char)puVar2[5];
+    puVar5[0xb] = (char)((ushort)puVar2[5] >> 8);
+    puVar5[0xc] = (char)puVar2[6];
+    puVar5[0xd] = (char)((ushort)puVar2[6] >> 8);
+    puVar5[0xe] = (char)puVar2[7];
+    puVar5[0xf] = (char)((ushort)puVar2[7] >> 8);
+    uVar1 = *puVar3;
+    puVar5[0x10] = (char)uVar1;
+    puVar5[0x11] = (char)((ushort)uVar1 >> 8);
+    (*(code *)*puVar4)(puVar5,_DAT_00044be0);
+    (*(code *)*_DAT_00044bec)(*_DAT_00044be8,0x20);
   }
-  DAT_000578b4 = 0;
-  DAT_000584dc = 0;
-  DAT_000584e0 = 0;
-  DAT_000584e4 = 0;
-  DAT_000584e6 = 0;
-  DAT_000584e8 = 0;
-  DAT_000584ea = 0;
+  *puVar3 = 0;
+  *puVar2 = 0;
+  puVar2[2] = 0;
+  puVar2[4] = 0;
+  puVar2[5] = 0;
+  puVar2[6] = 0;
+  puVar2[7] = 0;
   return;
 }

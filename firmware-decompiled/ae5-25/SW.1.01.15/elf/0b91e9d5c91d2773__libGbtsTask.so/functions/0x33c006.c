@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x1aae8，按消息类型和 H4 状态处理多通道传输，用载荷起点及已发送偏移计算剩余区间。
 // 名称：FUN_0033c006
 // 地址：0x33c006
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x2aae8。
 undefined4 FUN_0033c006(int param_1,int param_2,int param_3,undefined4 param_4)
 
 {
@@ -26,11 +27,11 @@ undefined4 FUN_0033c006(int param_1,int param_2,int param_3,undefined4 param_4)
     }
   }
   iVar2 = *(int *)(param_3 + 0xc);
-  FUN_00328360(param_2,*(int *)(param_3 + 4) + iVar2,*(int *)(param_3 + 8) - iVar2 & 0xffff,iVar2,
-               param_4);
+  bt_vendor_tx_mct(param_2,*(int *)(param_3 + 4) + iVar2,*(int *)(param_3 + 8) - iVar2 & 0xffff,
+                   iVar2,param_4);
   *(undefined1 *)(param_1 + 0x49) = 0;
   if (param_2 == 3) {
-    FUN_00327fac(*(undefined4 *)(param_3 + 4));
+    driver_CsrPmemFree(*(undefined4 *)(param_3 + 4));
     *(undefined4 *)(param_3 + 4) = 0;
     *(undefined4 *)(param_3 + 8) = 0;
     *(undefined4 *)(param_3 + 0xc) = 0;
@@ -44,9 +45,9 @@ undefined4 FUN_0033c006(int param_1,int param_2,int param_3,undefined4 param_4)
     }
   }
   else {
-    FUN_00327fac(*(undefined4 *)(param_3 + 4));
-    FUN_00327fb0(param_3);
-    iVar2 = FUN_00327d6c(*(undefined4 *)(param_1 + 8));
+    driver_CsrPmemFree(*(undefined4 *)(param_3 + 4));
+    driver_CsrPmemFree(param_3);
+    iVar2 = driver_CsrQueueLength(*(undefined4 *)(param_1 + 8));
     if (iVar2 == 0) {
       bVar1 = false;
     }
@@ -56,7 +57,7 @@ undefined4 FUN_0033c006(int param_1,int param_2,int param_3,undefined4 param_4)
   }
   *(undefined4 *)(param_1 + 0xc) = 0;
   if (bVar1) {
-    FUN_0033bf8a();
+    FUN_0002aa6c();
   }
   return 0;
 }

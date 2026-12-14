@@ -1,20 +1,17 @@
-// 功能：功能未能确认；可见将 0x80049ed5 写入 *DAT_80201804 的操作。
+// 功能：功能未能确认。读取 0x80201804 的字，写入 s1+0x0 指向的字，经 0x802006bc 回调。
 // 名称：FUN_80049ed4
 // 地址：0x80049ed4
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80049ed4(void)
 
 {
-  code *pcVar1;
-  undefined4 *puVar2;
+  undefined4 *puVar1;
 
-  puVar2 = DAT_80201804;
-  *DAT_80201804 = 0x80049ed5;
-  pcVar1 = DAT_802006bc;
-  *puVar2 = 0x80049ed6;
-  (*pcVar1)();
-                    /* WARNING: Treating indirect jump as return */
+  puVar1 = puRam80201804;
+  *puRam80201804 = 0x80049ed5;
+  (*pcRam802006bc)();
+  *puVar1 = 0x80049ed6;
   return;
 }

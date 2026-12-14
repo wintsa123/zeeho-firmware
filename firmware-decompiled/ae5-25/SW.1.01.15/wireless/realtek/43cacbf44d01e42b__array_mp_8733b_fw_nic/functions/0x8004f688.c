@@ -1,26 +1,23 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：功能未能确认。读取 0x802004d8 的字，写入 a0+0x0 指向的字，比较 v1 与 22，经 0x802004d8 回调。
 // 名称：FUN_8004f688
 // 地址：0x8004f688
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004f688(uint param_1)
 
 {
   int iVar1;
   int iVar2;
-  code *pcVar3;
-  int iVar4;
+  int iVar3;
 
-  pcVar3 = DAT_802004d8 + (param_1 & 0xff);
-  (*DAT_802004d8)();
-  iVar4 = ((uint)pcVar3 & 0xffff) * 0x80;
-  iVar2 = 0;
+  iVar1 = (*pcRam802004d8)();
+  iVar3 = (iVar1 + (param_1 & 0xff) & 0xffff) * 0x80;
+  iVar1 = 0;
   do {
-    iVar1 = iVar2 * 4;
-    iVar2 = iVar2 + 1;
-    *(undefined4 *)(iVar4 + DAT_802013d4 + iVar1) = *(undefined4 *)(iVar4 + DAT_80201480 + iVar1);
-  } while (iVar2 != 0x16);
-                    /* WARNING: Treating indirect jump as return */
+    iVar2 = iVar1 * 4;
+    iVar1 = iVar1 + 1;
+    *(undefined4 *)(iVar3 + iRam802013d4 + iVar2) = *(undefined4 *)(iVar3 + iRam80201480 + iVar2);
+  } while (iVar1 != 0x16);
   return;
 }

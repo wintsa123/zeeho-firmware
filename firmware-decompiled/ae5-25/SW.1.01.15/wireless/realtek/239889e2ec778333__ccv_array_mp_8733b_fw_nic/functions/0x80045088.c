@@ -1,37 +1,28 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读写 0x8020406e 的半字，向 0x8020407c 写入字，按 v0 是否为零选择路径，调用 0x800482d4。
 // 名称：FUN_80045088
 // 地址：0x80045088
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80045088(void)
 
 {
   uint uVar1;
-  int iVar2;
-  uint uVar3;
-  int extraout_v1;
-  code *UNRECOVERED_JUMPTABLE;
+  undefined8 uVar2;
 
-  uVar1 = _DAT_80204070;
-  _DAT_8020406e = _DAT_8020406e + 1;
-  if (_DAT_80204070 != 0) {
-    FUN_800482d4();
-    iVar2 = (*DAT_8020024c)(0x80045089,0,100,1,1);
-    uVar3 = uVar1 - iVar2;
-    if ((extraout_v1 - _DAT_80204078 != (uint)(uVar1 < uVar3)) || (DAT_80201810 < uVar3)) {
+  sRam8020406e = sRam8020406e + 1;
+  if (iRam80204070 != 0) {
+    uVar2 = FUN_800482d4();
+    (*pcRam8020024c)(0x80045089,0,100,1,1);
+    uVar1 = (uint)uVar2 - iRam8020407c;
+    if (((int)((ulonglong)uVar2 >> 0x20) - iRam80204078 != (uint)((uint)uVar2 < uVar1)) ||
+       (uRam80201810 < uVar1)) {
       FUN_8004391c();
-      DAT_80204081 = 0;
-      DAT_80204083 = 0;
-      _DAT_80204078 = FUN_800482ec(0);
-      _DAT_8020407c = _DAT_80204078;
-      FUN_800482ec();
+      uRam80204081 = 0;
+      uRam80204083 = 0;
+      iRam80204078 = FUN_800482ec(1);
+      iRam8020407c = FUN_800482ec(0);
     }
   }
-                    /* WARNING: Could not recover jumptable at 0x8004510e. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

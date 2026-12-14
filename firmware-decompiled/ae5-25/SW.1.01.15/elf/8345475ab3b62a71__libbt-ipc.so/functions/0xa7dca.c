@@ -1,95 +1,100 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：BW2231 内嵌 QCA 补丁 0x1f656，依据 +0xc 的总长遍历变长字段，按类型选择 2、4 或 16 字节的标识长度并查找匹配项。
 // 名称：FUN_000a7dca
 // 地址：0xa7dca
 // 组件：libbt-ipc.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// BW2231 内嵌 QCA 补丁 0x1f656 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_000a7dca(int param_1,int param_2)
 
 {
   byte bVar1;
-  uint uVar2;
-  int iVar3;
-  undefined1 *puVar4;
-  int iVar5;
-  uint uVar6;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  undefined1 *puVar5;
+  int iVar6;
   uint uVar7;
-  undefined4 uVar8;
-  int iVar9;
-  uint local_48;
+  uint uVar8;
+  undefined4 uVar9;
+  int iVar10;
+  uint uStack_48;
   undefined1 auStack_30 [12];
   undefined1 auStack_24 [4];
-  dword local_20;
-  int local_1c;
+  int iStack_20;
+  int iStack_1c;
   int iStack_18;
 
-  local_20 = 0x55ca;
-  uVar2 = (uint)*(byte *)(param_1 + 0xc);
-  local_48 = 0;
-  local_1c = param_1;
+  iVar2 = *_DAT_0001f7f0;
+  uVar3 = (uint)*(byte *)(param_1 + 0xc);
+  uStack_48 = 0;
+  iStack_20 = iVar2;
+  iStack_1c = param_1;
   iStack_18 = param_2;
-  if (uVar2 != 0) {
+  if (uVar3 != 0) {
     do {
-      iVar3 = local_1c + local_48;
-      uVar6 = (uint)*(byte *)(iVar3 + 0xd);
-      local_48 = uVar6 + local_48 + 1 & 0xff;
-      if (uVar2 < local_48) break;
-      bVar1 = *(byte *)(iVar3 + 0xe);
+      iVar4 = iStack_1c + uStack_48;
+      uVar7 = (uint)*(byte *)(iVar4 + 0xd);
+      uStack_48 = uVar7 + uStack_48 + 1 & 0xff;
+      if (uVar3 < uStack_48) break;
+      bVar1 = *(byte *)(iVar4 + 0xe);
       if (bVar1 == 6) {
-LAB_000a7e42:
-        iVar9 = 0x10;
-LAB_000a7e44:
-        uVar7 = 0;
-        if (0 < (int)(uVar6 - 1)) {
+LAB_0001f6ce:
+        iVar10 = 0x10;
+LAB_0001f6d0:
+        uVar8 = 0;
+        if (0 < (int)(uVar7 - 1)) {
           do {
-            if (iVar9 == 0x10) {
-              iVar5 = 0x10;
-              puVar4 = auStack_30;
+            if (iVar10 == 0x10) {
+              iVar6 = 0x10;
+              puVar5 = auStack_30;
             }
             else {
-              thunk_EXT_FUN_10097d08(auStack_30,0x1009bebc,0x10);
-              puVar4 = auStack_24;
-              iVar5 = iVar9;
+              func_0x000272a4(auStack_30,_DAT_0001f7f4,0x10);
+              puVar5 = auStack_24;
+              iVar6 = iVar10;
             }
-            thunk_EXT_FUN_10097d08(puVar4,iVar3 + 0xf + uVar7,iVar5);
-            iVar5 = thunk_EXT_FUN_10097c68(auStack_30,param_2 + 6,0x10);
-            if (iVar5 == 0) {
-              uVar8 = 1;
-              goto LAB_000a7e8a;
+            func_0x000272a4(puVar5,iVar4 + 0xf + uVar8,iVar6);
+            iVar6 = func_0x00027424(auStack_30,param_2 + 6,0x10);
+            if (iVar6 == 0) {
+              uVar9 = 1;
+              goto LAB_0001f716;
             }
-            uVar7 = uVar7 + iVar9 & 0xff;
-          } while ((int)uVar7 < (int)(*(byte *)(iVar3 + 0xd) - 1));
+            uVar8 = uVar8 + iVar10 & 0xff;
+          } while ((int)uVar8 < (int)(*(byte *)(iVar4 + 0xd) - 1));
         }
       }
       else {
         if (6 < bVar1) {
           if (bVar1 != 7) {
-            if (bVar1 == 0x14) goto LAB_000a7e3a;
+            if (bVar1 == 0x14) goto LAB_0001f6c6;
             if (bVar1 != 0x15) {
-              if (bVar1 == 0x1f) goto LAB_000a7e3e;
-              goto LAB_000a7e80;
+              if (bVar1 == 0x1f) goto LAB_0001f6ca;
+              goto LAB_0001f70c;
             }
           }
-          goto LAB_000a7e42;
+          goto LAB_0001f6ce;
         }
         if ((bVar1 == 2) || (bVar1 == 3)) {
-LAB_000a7e3a:
-          iVar9 = 2;
-          goto LAB_000a7e44;
+LAB_0001f6c6:
+          iVar10 = 2;
+          goto LAB_0001f6d0;
         }
         if ((bVar1 == 4) || (bVar1 == 5)) {
-LAB_000a7e3e:
-          iVar9 = 4;
-          goto LAB_000a7e44;
+LAB_0001f6ca:
+          iVar10 = 4;
+          goto LAB_0001f6d0;
         }
       }
-LAB_000a7e80:
-    } while (local_48 < uVar2);
+LAB_0001f70c:
+    } while (uStack_48 < uVar3);
   }
-  uVar8 = 0;
-LAB_000a7e8a:
-  if (local_20 != 0x55ca) {
-    thunk_EXT_FUN_10000cc6();
+  uVar9 = 0;
+LAB_0001f716:
+  if (iStack_20 != iVar2) {
+    func_0x000272b0();
   }
-  return uVar8;
+  return uVar9;
 }

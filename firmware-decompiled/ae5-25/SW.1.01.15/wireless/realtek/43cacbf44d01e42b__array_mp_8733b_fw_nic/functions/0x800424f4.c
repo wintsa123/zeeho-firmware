@@ -1,32 +1,27 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x8020148c 的字，写入 v1+0x0 指向的字，比较 s0 与 251，经 0x80200744 回调。
 // 名称：FUN_800424f4
 // 地址：0x800424f4
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_800424f4(void)
 
 {
   byte bVar1;
   int iVar2;
-  int iVar3;
-  code *UNRECOVERED_JUMPTABLE;
 
-  iVar3 = 0;
-  *DAT_8020148c = *DAT_8020148c & DAT_80201490;
-  *DAT_80201494 = 0;
-  *DAT_80201498 = *DAT_80201498 | DAT_80201410;
-  bVar1 = *DAT_8020149c;
+  iVar2 = 0;
+  *puRam8020148c = *puRam8020148c & uRam80201490;
+  *puRam80201494 = 0;
+  *puRam80201498 = *puRam80201498 | uRam80201410;
+  bVar1 = *pbRam8020149c;
   do {
     if ((bVar1 & 1) == 0) break;
-    iVar3 = iVar3 + 1;
-    iVar2 = (*DAT_80200744)(10);
-    bVar1 = **(byte **)(iVar2 + 0x149c);
-  } while (iVar3 != 0xfb);
-  *DAT_802014a0 = *DAT_802014a0 | DAT_802013f4;
-  *DAT_802014a4 = DAT_80206ed7;
-                    /* WARNING: Could not recover jumptable at 0x80042598. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+    iVar2 = iVar2 + 1;
+    (*pcRam80200744)(10);
+    bVar1 = *pbRam8020149c;
+  } while (iVar2 != 0xfb);
+  *puRam802014a0 = *puRam802014a0 | uRam802013f4;
+  *puRam802014a4 = uRam80206ed7;
   return;
 }

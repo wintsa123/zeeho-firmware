@@ -1,58 +1,50 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读写 0x80204c24 的字，按 v0 是否为零选择路径，调用 0x80046110。
 // 名称：FUN_800461a0
 // 地址：0x800461a0
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8004623c) overlaps instruction at (ram,0x80046238)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-void FUN_800461a0(uint param_1)
+int FUN_800461a0(uint param_1)
 
 {
   int iVar1;
-  uint uVar2;
-  undefined4 *puVar3;
-  undefined *puVar4;
-  int extraout_v1;
-  undefined4 *puVar5;
-  code *UNRECOVERED_JUMPTABLE;
+  int *piVar2;
+  int *piVar3;
+  int iVar4;
 
-  iVar1 = FUN_80046110();
-  if (((*(uint *)(iVar1 + 0x4c28) & param_1) == 0) && (param_1 != 0)) {
-    param_1 = param_1 + _DAT_80204c18;
+  if (piRam80204c1c == (int *)0x0) {
+    FUN_80046110();
+  }
+  iVar1 = iRam80204c18;
+  if (((uRam80204c28 & param_1) == 0) && (param_1 != 0)) {
+    param_1 = param_1 + iRam80204c18;
     if ((param_1 & 3) != 0) {
       param_1 = (param_1 & 0xfffffffc) + 4;
     }
-    if ((param_1 != 0) && (param_1 <= _DAT_80204c24)) {
-      puVar3 = (undefined4 *)&DAT_80204c2c;
-      puVar5 = _DAT_80204c2c;
-      while (((uint)puVar5[1] < param_1 && ((undefined4 *)*puVar5 != (undefined4 *)0x0))) {
-        puVar3 = puVar5;
-        puVar5 = (undefined4 *)*puVar5;
+    if ((param_1 != 0) && (param_1 <= uRam80204c24)) {
+      piVar2 = (int *)0x80204c2c;
+      piVar3 = piRam80204c2c;
+      while (((uint)piVar3[1] < param_1 && ((int *)*piVar3 != (int *)0x0))) {
+        piVar2 = piVar3;
+        piVar3 = (int *)*piVar3;
       }
-      if (_DAT_80204c1c != puVar5) {
-        *puVar3 = *puVar5;
-        puVar4 = (undefined *)(puVar5[1] - param_1);
-        if (puVar4 <= (undefined *)(_DAT_80204c18 << 1)) {
-          puVar4 = &DAT_80200000;
+      if (piRam80204c1c != piVar3) {
+        iVar4 = *piVar2;
+        *piVar2 = *piVar3;
+        if ((uint)(iRam80204c18 << 1) < piVar3[1] - param_1) {
+          *(uint *)((int)piVar3 + param_1 + 4) = piVar3[1] - param_1;
+          piVar3[1] = param_1;
+          FUN_80046078();
         }
-        *(undefined **)((int)puVar5 + param_1 + 4) = puVar4;
-        puVar5[1] = param_1;
-        FUN_80046078();
-        uVar2 = *(int *)(extraout_v1 + 0x4c24) - puVar5[1];
-        *(uint *)(extraout_v1 + 0x4c24) = uVar2;
-        if (uVar2 < _DAT_80204c20) {
-          _DAT_80204c20 = uVar2;
+        uRam80204c24 = uRam80204c24 - piVar3[1];
+        if (uRam80204c24 < uRam80204c20) {
+          uRam80204c20 = uRam80204c24;
         }
-        puVar5[1] = puVar5[1] | _DAT_80204c28;
-        *puVar5 = 0;
+        piVar3[1] = piVar3[1] | uRam80204c28;
+        *piVar3 = 0;
+        return iVar4 + iVar1;
       }
     }
   }
-                    /* WARNING: Could not recover jumptable at 0x8004627e. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
-  return;
+  return 0;
 }

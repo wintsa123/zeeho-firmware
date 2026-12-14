@@ -1,23 +1,26 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x53090，将 0x58f5c 的四个字清零，用当前时间和 0x57808 的 +8 参数计算低 28 位的下一时刻。
 // 名称：FUN_00118710
 // 地址：0x118710
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x53090 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00118710(void)
 
 {
-  int iVar1;
+  undefined4 *puVar1;
   int iVar2;
+  int iVar3;
 
-  DAT_00058f5c = 0;
-  DAT_00058f60 = 0;
-  DAT_00058f64 = 0;
-  DAT_00058f68 = 0;
-  iVar1 = (*(code *)0x69666f72)();
-  iVar2 = thunk_EXT_FUN_100b854e((uint)_DAT_00057810 << 5,10);
-  DAT_00058f64 = iVar1 + iVar2 & 0xfffffff;
+  puVar1 = _DAT_000533f8;
+  *_DAT_000533f8 = 0;
+  puVar1[1] = 0;
+  puVar1[2] = 0;
+  puVar1[3] = 0;
+  iVar2 = (*(code *)*_DAT_00053404)();
+  iVar3 = func_0x00055404((uint)*(ushort *)(_DAT_00053408 + 8) << 5,10);
+  puVar1[2] = iVar2 + iVar3 & 0xfffffff;
   return;
 }

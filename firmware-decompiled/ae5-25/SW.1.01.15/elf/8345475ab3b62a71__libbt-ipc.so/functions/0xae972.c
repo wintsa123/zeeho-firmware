@@ -1,29 +1,32 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：BW2231 内嵌 QCA 补丁 0x261fe，第二参数为 1 时换算 3200 与输入字段的比值，将结果限制在 10 至 65535 并同步到两个半字。
 // 名称：FUN_000ae972
 // 地址：0xae972
 // 组件：libbt-ipc.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// BW2231 内嵌 QCA 补丁 0x261fe 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000ae972(int param_1,int param_2)
 
 {
-  uint uVar1;
+  int iVar1;
+  uint uVar2;
 
   if (param_2 != 1) {
-    __DT_REL[0xc3].r_offset._2_2_ = 0xc;
-    __DT_REL[0xc3].r_info._0_2_ = 0x17;
     return;
   }
-  uVar1 = thunk_EXT_FUN_10097f84(0xc80,*(undefined2 *)(param_1 + 8));
-  if ((uVar1 < 0x10000) && (uVar1 < 10)) {
-    uVar1 = 10;
+  uVar2 = func_0x00027280(0xc80,*(undefined2 *)(param_1 + 8));
+  iVar1 = _DAT_000263f8;
+  if ((_DAT_000263f4 < uVar2) || (9 < uVar2)) {
+    if (_DAT_000263f4 < uVar2) {
+      uVar2 = _DAT_000263f4;
+    }
   }
-  else if (0xffff < uVar1) {
-    uVar1 = 0xffff;
+  else {
+    uVar2 = 10;
   }
-                    /* WARNING: Read-only address (ram,0x00029364) is written */
-  __DT_REL[0xc3].r_info._0_2_ = (short)uVar1;
-                    /* WARNING: Read-only address (ram,0x00029362) is written */
-  __DT_REL[0xc3].r_offset._2_2_ = (short)uVar1;
+  *(short *)(_DAT_000263f8 + 8) = (short)uVar2;
+  *(short *)(iVar1 + 6) = (short)uVar2;
   return;
 }

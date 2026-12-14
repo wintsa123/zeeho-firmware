@@ -1,75 +1,72 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x123d4 config_init_key，检查文件名后在互斥锁内打开配置文件，逐项构造配置缓存。
 // 名称：FUN_003338f2
 // 地址：0x3338f2
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-void FUN_003338f2(char *param_1,char *param_2)
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x223d4。
+void FUN_003338f2(char *param_1)
 
 {
   char cVar1;
-  undefined4 uVar2;
+  FILE *__stream;
+  int iVar2;
   int iVar3;
-  int iVar4;
+  size_t sVar4;
   char *pcVar5;
-  int iVar6;
-  char *pcVar7;
-  char *pcVar8;
-  int iVar9;
+  char *pcVar6;
+  char *__src;
+  void *__dest;
   char local_420 [1024];
 
-  uVar2 = _DAT_ecddf810;
-  if ((param_1 == (char *)0x0) || (param_2 = param_1, *param_1 == '\0')) {
-    iVar3 = FUN_00327b44(param_1,param_2);
-    if (0 < iVar3) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_0d11f800,0xa273947,0xeef3943);
+  if ((param_1 == (char *)0x0) || (*param_1 == '\0')) {
+    iVar2 = driver_get_log_level();
+    if (0 < iVar2) {
+      fprintf(stderr,"[GOC-E] config_init_key fail%s","\n");
     }
   }
   else {
-    FUN_00327e20(_DAT_ecddf810);
-    FUN_00327d18(0xa5d3918);
-    iVar3 = FUN_003279c8(uVar2,0x32d3931);
-    if (iVar3 == 0) {
-      FUN_00327c50(0x2563395f);
-      iVar3 = FUN_00327b48();
-      if (0 < iVar3) {
-        FUN_00328010(*_DAT_0d11f800,0xee13975,_DAT_ecddf810,0xee1396f);
+    strcpy(filename,param_1);
+    pthread_mutex_lock((pthread_mutex_t *)&DAT_00132e24);
+    __stream = fopen(filename,"r");
+    if (__stream == (FILE *)0x0) {
+      pthread_mutex_unlock((pthread_mutex_t *)&DAT_00132e24);
+      iVar2 = driver_get_log_level();
+      if (0 < iVar2) {
+        fprintf(stderr,"[GOC-E] open %s error%s",filename,"\n");
       }
     }
     else {
-      _DAT_09ed39a5 = FUN_00328054(0x18e70);
-      if (_DAT_09ed39a5 == 0) {
-        iVar4 = FUN_00327b44();
-        if (0 < iVar4) {
-          FUN_00328010(*_DAT_ee19f805,0xec939a5,0x253139ad);
+      DAT_00132e3c = malloc(0x18e70);
+      if (DAT_00132e3c == (void *)0x0) {
+        iVar2 = driver_get_log_level();
+        if (0 < iVar2) {
+          fprintf(stderr,"[GOC-E] config is malloc fail%s","\n");
         }
-        FUN_003278e0(iVar3);
+        fclose(__stream);
       }
       else {
-        FUN_003279f4(_DAT_09ed39a5,0,0x18e70);
-        iVar4 = 0;
-        while (iVar6 = FUN_003278f0(local_420,0x400,iVar3), iVar6 != 0) {
-          pcVar5 = (char *)FUN_00327944(local_420,0x3d);
+        memset(DAT_00132e3c,0,0x18e70);
+        iVar2 = 0;
+        while (pcVar5 = fgets(local_420,0x400,__stream), pcVar5 != (char *)0x0) {
+          pcVar5 = strchr(local_420,0x3d);
           if (pcVar5 != (char *)0x0) {
             if (pcVar5 == local_420) {
-              iVar6 = FUN_00327b44();
-              if (0 < iVar6) {
-                FUN_00328010(*_DAT_0d11f800,0xe9939f5,local_420,0xe9939ef);
+              iVar3 = driver_get_log_level();
+              if (0 < iVar3) {
+                fprintf(stderr,"[GOC-E] empty key:%s%s",local_420,"\n");
               }
             }
             else {
               *pcVar5 = '\0';
-              for (pcVar8 = local_420;
-                  ((cVar1 = *pcVar8, cVar1 == '\t' || cVar1 == ' ' || (cVar1 == '\r')) ||
-                  (pcVar7 = pcVar5, cVar1 == '\n')); pcVar8 = pcVar8 + 1) {
+              for (__src = local_420;
+                  ((cVar1 = *__src, cVar1 == '\t' || cVar1 == ' ' || (cVar1 == '\r')) ||
+                  (pcVar6 = pcVar5, cVar1 == '\n')); __src = __src + 1) {
               }
-              while ((pcVar7 = pcVar7 + -1, pcVar8 < pcVar7 &&
-                     (((cVar1 = *pcVar7, cVar1 == '\t' || cVar1 == ' ' || (cVar1 == '\r')) ||
+              while ((pcVar6 = pcVar6 + -1, __src < pcVar6 &&
+                     (((cVar1 = *pcVar6, cVar1 == '\t' || cVar1 == ' ' || (cVar1 == '\r')) ||
                       (cVar1 == '\n'))))) {
-                *pcVar7 = '\0';
+                *pcVar6 = '\0';
               }
               do {
                 do {
@@ -77,43 +74,43 @@ void FUN_003338f2(char *param_1,char *param_2)
                   cVar1 = *pcVar5;
                 } while (cVar1 == '\t' || cVar1 == ' ');
               } while ((cVar1 == '\r') || (cVar1 == '\n'));
-              iVar6 = FUN_00327d28(pcVar5);
-              for (pcVar7 = pcVar5 + iVar6 + -1;
-                  (pcVar5 < pcVar7 &&
-                  (((cVar1 = *pcVar7, cVar1 == '\t' || cVar1 == ' ' || (cVar1 == '\r')) ||
-                   (cVar1 == '\n')))); pcVar7 = pcVar7 + -1) {
-                *pcVar7 = '\0';
+              sVar4 = strlen(pcVar5);
+              for (pcVar6 = pcVar5 + (sVar4 - 1);
+                  (pcVar5 < pcVar6 &&
+                  (((cVar1 = *pcVar6, cVar1 == '\t' || cVar1 == ' ' || (cVar1 == '\r')) ||
+                   (cVar1 == '\n')))); pcVar6 = pcVar6 + -1) {
+                *pcVar6 = '\0';
               }
-              if ((*pcVar8 != '\0') && (*pcVar5 != '\0')) {
-                for (; (iVar4 < 1000 && (*(char *)(_DAT_08d93ab9 + iVar4 * 0x66) != '\0'));
-                    iVar4 = iVar4 + 1) {
+              if ((*__src != '\0') && (*pcVar5 != '\0')) {
+                for (; (iVar2 < 1000 && (*(char *)((int)DAT_00132e3c + iVar2 * 0x66) != '\0'));
+                    iVar2 = iVar2 + 1) {
                 }
-                if (999 < iVar4) {
-                  iVar6 = FUN_00327b48();
-                  if (0 < iVar6) {
-                    FUN_00328010(*_DAT_0d11f800,0xde13ac5,iVar4,0xde13abf);
+                if (999 < iVar2) {
+                  iVar3 = driver_get_log_level();
+                  if (0 < iVar3) {
+                    fprintf(stderr,"[GOC-E] empty_config_pos:%d%s",iVar2,"\n");
                   }
                   break;
                 }
-                iVar6 = FUN_00327d28(local_420);
-                if (0x32 < iVar6) {
-                  iVar6 = 0x32;
+                sVar4 = strlen(local_420);
+                if (0x32 < (int)sVar4) {
+                  sVar4 = 0x32;
                 }
-                iVar9 = iVar4 * 0x66 + _DAT_088d3b05;
-                FUN_00327da0(iVar9,pcVar8,iVar6);
-                *(undefined1 *)(iVar9 + iVar6) = 0;
-                iVar6 = FUN_00327d28(pcVar5);
-                if (0x32 < iVar6) {
-                  iVar6 = 0x32;
+                __dest = (void *)(iVar2 * 0x66 + (int)DAT_00132e3c);
+                memcpy(__dest,__src,sVar4);
+                *(undefined1 *)((int)__dest + sVar4) = 0;
+                sVar4 = strlen(pcVar5);
+                if (0x32 < (int)sVar4) {
+                  sVar4 = 0x32;
                 }
-                FUN_00327da0(iVar9 + 0x33,pcVar5,iVar6);
-                *(undefined1 *)(iVar6 + iVar9 + 0x33) = 0;
+                memcpy((void *)((int)__dest + 0x33),pcVar5,sVar4);
+                *(undefined1 *)((int)__dest + sVar4 + 0x33) = 0;
               }
             }
           }
         }
-        FUN_003278e4(iVar3);
-        FUN_00327c50(0xb5433b4b);
+        fclose(__stream);
+        pthread_mutex_unlock((pthread_mutex_t *)&DAT_00132e24);
       }
     }
   }

@@ -1,72 +1,84 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x53b24，将输入的高低半字与 12 字节表中的两类阈值比较，结合对象 +0x2ae 掩码筛选记录。
 // 名称：FUN_0042a6c2
 // 地址：0x42a6c2
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x53b24 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0042a6c2(uint param_1,uint param_2,uint param_3,int param_4)
 
 {
-  int iVar1;
-  uint uVar2;
-  byte bVar3;
+  byte bVar1;
+  int iVar2;
+  int iVar3;
   uint uVar4;
-  undefined4 uVar5;
+  byte bVar5;
+  int iVar6;
+  uint uVar7;
+  undefined4 uVar8;
 
-  uVar5 = 0;
-  uVar4 = 5;
-  while ((((iVar1 = uVar4 * 0xc, (uint)*(ushort *)(iVar1 + 0x7ecbfff9) < (param_1 & 0xffff) ||
-           ((uint)*(ushort *)(iVar1 + 0x7ecbfffb) < param_1 >> 0x10)) ||
-          (*(uint *)(iVar1 + 0x7ecbfffd) < param_2)) || (*(uint *)(iVar1 + 0x7ecc0001) < param_3)))
-  {
-    uVar4 = uVar4 - 1 & 0xff;
-    if (uVar4 == 0) {
-LAB_0042a70c:
-      uVar4 = 1;
-LAB_0042a72a:
-      uVar2 = (uint)DAT_7c640008;
-      if ((uVar4 < uVar2) && (DAT_78c80000 == '\0')) {
-        uVar4 = uVar2;
+  iVar3 = _DAT_00053d34;
+  iVar2 = _DAT_00053d0c;
+  uVar8 = 0;
+  uVar7 = 5;
+  while ((((iVar6 = uVar7 * 0xc + _DAT_00053d38,
+           (uint)*(ushort *)(iVar6 + -0xc) < (param_1 & 0xffff) ||
+           ((uint)*(ushort *)(iVar6 + -10) < param_1 >> 0x10)) || (*(uint *)(iVar6 + -8) < param_2))
+         || (*(uint *)(iVar6 + -4) < param_3))) {
+    uVar7 = uVar7 - 1 & 0xff;
+    if (uVar7 == 0) {
+LAB_00053b6e:
+      uVar7 = 1;
+LAB_00053b8c:
+      bVar1 = *(byte *)(_DAT_00053d34 + 8);
+      uVar4 = (uint)bVar1;
+      if ((uVar7 < uVar4) && (*_DAT_00053d44 == '\0')) {
+        uVar7 = uVar4;
       }
-      if ((3 < uVar4) && ((DAT_09940014 != '\0' || (DAT_7999000c != '\0')))) {
-        uVar4 = 3;
+      if ((3 < uVar7) &&
+         ((*(char *)(_DAT_00053d48 + 0x14) != '\0' || (*(char *)(_DAT_00053d4c + 0xc) != '\0')))) {
+        uVar7 = 3;
       }
-      if (uVar2 < uVar4) {
-        bVar3 = DAT_79980002 + 1;
-        DAT_79980002 = DAT_79980002 + 1;
-        if (99 < bVar3) {
-          DAT_7c640008 = DAT_7c640008 + 1;
-          DAT_79980002 = '\0';
-          uVar5 = 1;
+      bVar5 = *(byte *)(_DAT_00053d0c + 1);
+      if (uVar4 < uVar7) {
+        *(byte *)(_DAT_00053d0c + 1) = bVar5 + 1;
+        if (99 < (byte)(bVar5 + 1)) {
+          *(byte *)(iVar3 + 8) = bVar1 + 1;
+          *(undefined1 *)(iVar2 + 1) = 0;
+          uVar8 = 1;
         }
       }
       else {
-        if (0x31 < DAT_79980002) {
-          (*_DAT_18440000)(0x9180005,1,2,0x79990000,1,param_1,param_2,param_3);
+        if (0x31 < bVar5) {
+          (*(code *)*_DAT_00053d08)(_DAT_00053d54,1,2,_DAT_00053d50,1,param_1,param_2,param_3);
         }
-        DAT_79980002 = '\0';
+        *(undefined1 *)(_DAT_00053d0c + 1) = 0;
       }
-      if (uVar4 < DAT_7c640008) {
-        DAT_79980003 = DAT_79980003 + 1;
-        if (1 < DAT_79980003) {
-          DAT_7c640008 = DAT_7c640008 - 1;
-          DAT_79980003 = 0;
-          uVar5 = 1;
+      iVar2 = _DAT_00053d0c;
+      bVar1 = *(byte *)(iVar3 + 8);
+      if (uVar7 < bVar1) {
+        bVar5 = *(char *)(_DAT_00053d0c + 2) + 1;
+        *(byte *)(_DAT_00053d0c + 2) = bVar5;
+        if (1 < bVar5) {
+          *(byte *)(iVar3 + 8) = bVar1 - 1;
+          *(undefined1 *)(iVar2 + 2) = 0;
+          uVar8 = 1;
         }
       }
       else {
-        DAT_78080007 = 0;
+        *(undefined1 *)(_DAT_00053d0c + 2) = 0;
       }
-      return uVar5;
+      return uVar8;
     }
   }
-  if (uVar4 != 0) {
-    if (((uVar4 == 5) && (DAT_22040023 != '\0')) && ((*(ushort *)(param_4 + 0x2ae) & 5) == 0)) {
-      uVar4 = 4;
+  if (uVar7 != 0) {
+    if (((uVar7 == 5) && (*(char *)(_DAT_00053d3c + 0x1e) != '\0')) &&
+       ((*(ushort *)(param_4 + 0x2ae) & _DAT_00053d40) == 0)) {
+      uVar7 = 4;
     }
-    goto LAB_0042a72a;
+    goto LAB_00053b8c;
   }
-  goto LAB_0042a70c;
+  goto LAB_00053b6e;
 }

@@ -1,119 +1,139 @@
-// 功能：功能未能确认；可见对 *DAT_80201838 执行掩码为 1 的按位或操作。
+// 功能：功能未能确认。读写 0x80206b8c 的字，比较 v1 与 32，调用 0x800512a8。
 // 名称：FUN_8004e884
 // 地址：0x8004e884
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-undefined4 FUN_8004e884(byte param_1)
+void FUN_8004e884(byte param_1,undefined4 param_2)
 
 {
-  undefined4 uVar1;
+  code *pcVar1;
 
   if ((byte)(param_1 - 0x40) < 0x20) {
-    return 0xff;
+    FUN_800512a8();
+    return;
   }
   if (param_1 == 0x2e) {
-    return 0xff;
+    FUN_8004ec38(param_2);
+    return;
   }
   if (param_1 < 0x2f) {
     if (param_1 == 0x19) {
-      return 0xff;
+      FUN_80057590(param_2);
+      return;
     }
     if (param_1 < 0x1a) {
       if (param_1 == 0x10) {
-        return 0xff;
+        FUN_80057874(param_2);
+        return;
       }
       if (param_1 < 0x11) {
         if (param_1 == 9) {
-          return 0xff;
+          FUN_8004d764(param_2);
+          return;
         }
         if (param_1 < 10) {
           if (param_1 == 0) {
-            return 0xff;
+            FUN_8004e858(param_2);
+            return;
           }
           if (param_1 == 1) {
-            return 0xff;
+            FUN_8004e69c(param_2);
+            return;
           }
         }
         else {
           if (param_1 == 0xb) {
-            return 0xff;
+            FUN_80057008(param_2);
+            return;
           }
           if (param_1 == 0xe) {
-            return 0xff;
+            FUN_80057694(param_2);
+            return;
           }
         }
       }
       else {
         if (param_1 == 0x16) {
-          return 0xff;
+          FUN_80057560(param_2);
+          return;
         }
         if (param_1 < 0x17) {
           if (param_1 == 0x14) {
-            return 0xff;
+            return;
           }
           if (param_1 == 0x15) {
-            return 0xff;
+            FUN_80057500(param_2);
+            return;
           }
         }
         else {
           if (param_1 == 0x17) {
-            return 0xff;
+            FUN_800586e0(param_2);
+            return;
           }
           if (param_1 == 0x18) {
-            return 0xff;
+            FUN_800584ac(param_2);
+            return;
           }
         }
       }
     }
     else {
       if (param_1 == 0x21) {
-        return 0xff;
+        return;
       }
       if (param_1 < 0x22) {
         if (param_1 == 0x1e) {
-          return 0xff;
+          FUN_80047fec(param_2);
+          return;
         }
         if (param_1 < 0x1f) {
           if (param_1 == 0x1c) {
-            return 0xff;
+            FUN_80058684(param_2);
+            return;
           }
           if (param_1 == 0x1d) {
-            return 0xff;
+            FUN_80058688(param_2);
+            return;
           }
         }
         else {
           if (param_1 == 0x1f) {
-            return 0xff;
+            FUN_80048054(param_2);
+            return;
           }
           if (param_1 == 0x20) {
-            return 0xff;
+            FUN_8004e5d4(param_2);
+            return;
           }
         }
       }
       else {
         if (param_1 == 0x25) {
-          return 0xff;
+          return;
         }
         if (param_1 < 0x26) {
           if (param_1 == 0x23) {
-            return 0xff;
+            return;
           }
           if (param_1 == 0x24) {
-            return 0xff;
+            FUN_8005704c(param_2);
+            return;
           }
         }
         else {
           if (param_1 == 0x2b) {
-            return 0xff;
+            FUN_80048130(param_2);
+            return;
           }
           if (param_1 == 0x2c) {
-            return 0xff;
+            FUN_80040ce8(param_2);
+            return;
           }
           if (param_1 == 0x27) {
-            return 0xff;
+            FUN_80057028(param_2);
+            return;
           }
         }
       }
@@ -121,111 +141,132 @@ undefined4 FUN_8004e884(byte param_1)
   }
   else {
     if (param_1 == 0x69) {
-      return 0xff;
+      FUN_80056010(param_2);
+      return;
     }
     if (param_1 < 0x6a) {
       if (param_1 == 0x62) {
-        uVar1 = uRam802006a4;
+        pcVar1 = pcRam802006a4;
       }
       else {
         if (param_1 < 99) {
           if (param_1 == 0x31) {
-            return 0xff;
+            FUN_8004e11c(param_2);
+            return;
           }
           if (param_1 < 0x32) {
             if (param_1 == 0x2f) {
-              return 0xff;
+              FUN_8004ecf8(param_2);
+              return;
             }
             if (param_1 == 0x30) {
-              return 0xff;
+              FUN_8004edd8(param_2);
+              return;
             }
           }
           else {
             if (param_1 == 0x60) {
-              return 0xff;
+              FUN_80056814(param_2);
+              return;
             }
             if (param_1 == 0x61) {
-              return uRam802006a0;
+              pcVar1 = pcRam802006a0;
+              goto LAB_8004eb34;
             }
           }
-          goto code_r0x8004eb9c;
+          goto LAB_8004eb9c;
         }
         if (param_1 == 0x65) {
-          return 0xff;
+          FUN_80056868(param_2);
+          return;
         }
         if (param_1 < 0x66) {
           if (param_1 != 99) {
             if (param_1 == 100) {
-              return 0xff;
+              FUN_80056864(param_2);
+              return;
             }
-            goto code_r0x8004eb9c;
+            goto LAB_8004eb9c;
           }
-          uVar1 = uRam802006a8;
+          pcVar1 = pcRam802006a8;
         }
         else if (param_1 == 0x67) {
-          uVar1 = uRam802006b0;
+          pcVar1 = pcRam802006b0;
         }
         else if (param_1 < 0x68) {
-          uVar1 = uRam802006ac;
+          pcVar1 = pcRam802006ac;
         }
         else {
-          uVar1 = uRam802006b4;
+          pcVar1 = pcRam802006b4;
         }
       }
-      return uVar1;
+LAB_8004eb34:
+      (*pcVar1)(param_2);
+      return;
     }
     if (param_1 == 0x71) {
-      return 0xff;
+      FUN_800569c0(param_2);
+      return;
     }
     if (param_1 < 0x72) {
       if (param_1 == 0x6e) {
-        return 0xff;
+        FUN_8005689c(param_2);
+        return;
       }
       if (param_1 < 0x6f) {
         if (param_1 == 0x6c) {
-          return uRam802006b8;
+          pcVar1 = pcRam802006b8;
+          goto LAB_8004eb34;
         }
         if (param_1 == 0x6d) {
-          return 0xff;
+          FUN_80056a08(param_2);
+          return;
         }
       }
       else {
         if (param_1 == 0x6f) {
-          return 0xff;
+          FUN_800568d8(param_2);
+          return;
         }
         if (param_1 == 0x70) {
-          return 0xff;
+          FUN_80056908(param_2);
+          return;
         }
       }
     }
     else {
       if (param_1 == 0xbb) {
-        return 0xff;
+        FUN_8004c514(param_2);
+        return;
       }
       if (param_1 < 0xbc) {
         if (param_1 == 0x72) {
-          return 0xff;
+          FUN_800561a0(param_2);
+          return;
         }
         if (param_1 == 0xba) {
-          return 0xff;
+          FUN_8004d784(param_2);
+          return;
         }
       }
       else {
         if (param_1 == 0xcd) {
-          return 0xff;
+          FUN_8004e140(param_2);
+          return;
         }
         if (param_1 == 0xd8) {
-          return 0xff;
+          FUN_8004e1a4(param_2);
+          return;
         }
         if (param_1 == 0xc3) {
-          return 0xff;
+          FUN_800573e8(param_2);
+          return;
         }
       }
     }
   }
-code_r0x8004eb9c:
-  *DAT_80201838 = *DAT_80201838 | 1;
-  _DAT_80206b8c = _DAT_80206b8c | 1;
-                    /* WARNING: Treating indirect jump as return */
-  return 0x80205120;
+LAB_8004eb9c:
+  *puRam80201838 = *puRam80201838 | 1;
+  uRam80206b8c = uRam80206b8c | 1;
+  return;
 }

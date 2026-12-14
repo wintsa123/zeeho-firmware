@@ -1,8 +1,8 @@
-// 功能：功能未能确认；可见将 0 写入 iVar12 偏移 0x2e 处的操作。
+// 功能：功能未能确认。读写 0x801213ab 的字节，比较 v0 与 2，通过 0x8011dea4 的字面量 0x8002bfd1 转交处理。
 // 名称：FUN_8011dbf0
 // 地址：0x8011dbf0
 // 组件：realtek-bt-chip-3
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，MIPS16 带延迟槽
 
 void FUN_8011dbf0(int param_1,undefined1 *param_2,undefined1 *param_3)
 
@@ -36,7 +36,7 @@ void FUN_8011dbf0(int param_1,undefined1 *param_2,undefined1 *param_3)
     if ((*(byte *)(param_1 + 3) & 4) == 0) {
       *(char *)(iVar12 + 0x34) = *(char *)(iVar12 + 0x34) + '\x01';
     }
-    iVar6 = DAT_8011de94 + uVar14 * 700;
+    iVar6 = iRam8011de94 + uVar14 * 700;
     if (*(char *)(iVar6 + 0xb7) == '\x02') {
       if ((*(uint *)(param_1 + 4) & 0x4410) == 0) {
         if ((*(uint *)(param_1 + 4) & 0x8900) != 0) {
@@ -48,39 +48,39 @@ void FUN_8011dbf0(int param_1,undefined1 *param_2,undefined1 *param_3)
       }
     }
   }
-  if ((((cVar1 == '\0') && (*(char *)(DAT_8011de94 + uVar14 * 700 + 0xd0) != '\x01')) ||
+  if ((((cVar1 == '\0') && (*(char *)(iRam8011de94 + uVar14 * 700 + 0xd0) != '\x01')) ||
       ((*(byte *)(param_1 + 3) & 2) == 0)) ||
-     ((uVar2 = *(ushort *)((uint)*(ushort *)(DAT_8011de98 + uVar5 * 8 + 6) + DAT_8011de9c),
+     ((uVar2 = *(ushort *)((uint)*(ushort *)(iRam8011de98 + uVar5 * 8 + 6) + iRam8011de9c),
       (uVar2 >> 8 & 0xfff0) != 0 && (uVar2 != 0xc000)))) goto LAB_8011de04;
   *param_3 = 1;
   *(undefined1 *)(iVar12 + 0x2e) = 0;
-  *(char *)(DAT_8011dea0 + uVar5) = *(char *)(DAT_8011dea0 + uVar5) + '\x02';
-  (*DAT_8011dea4)(uVar13 + 2 & 0xff);
-  (*DAT_8011dea8)(uVar13);
+  *(char *)(iRam8011dea0 + uVar5) = *(char *)(iRam8011dea0 + uVar5) + '\x02';
+  (*pcRam8011dea4)(uVar13 + 2 & 0xff);
+  (*pcRam8011dea8)(uVar13);
   uVar7 = (uint)(char)~(byte)(1 << (uVar13 & 0x1f));
-  uVar11 = *DAT_8011deac & uVar7;
-  *DAT_8011deac = (byte)uVar11;
+  uVar11 = *pbRam8011deac & uVar7;
+  *pbRam8011deac = (byte)uVar11;
   if (uVar11 == 0) {
-    (*DAT_8011deb0)();
-    (*DAT_8011deb4)(0);
+    (*pcRam8011deb0)();
+    (*pcRam8011deb4)(0);
   }
-  if (*DAT_8011deb8 == '\0') {
-    if ((((int)(uint)*DAT_8011debc >> (uVar13 & 0x1f) & 1U) != 0) &&
-       (uVar7 = uVar7 & *DAT_8011debc, *DAT_8011debc = (byte)uVar7, uVar7 == 0)) {
-      (*(code *)*DAT_8011dec0)(*DAT_8011dec4);
+  if (*pcRam8011deb8 == '\0') {
+    if ((((int)(uint)*pbRam8011debc >> (uVar13 & 0x1f) & 1U) != 0) &&
+       (uVar7 = uVar7 & *pbRam8011debc, *pbRam8011debc = (byte)uVar7, uVar7 == 0)) {
+      (*(code *)*puRam8011dec0)(*puRam8011dec4);
     }
   }
-  pcVar4 = DAT_8011dec8;
-  if (*(char *)(*(int *)(DAT_8011de94 + uVar14 * 700 + 0x58) + 0x26) != '\x02') goto LAB_8011de04;
+  pcVar4 = pcRam8011dec8;
+  if (*(char *)(*(int *)(iRam8011de94 + uVar14 * 700 + 0x58) + 0x26) != '\x02') goto LAB_8011de04;
   uVar13 = (uint)*(ushort *)(param_1 + 0x10);
   uVar14 = uVar5 * 0xc - 0xc & 0xff;
   iVar8 = uVar14 + 7;
   iVar15 = uVar14 + 8;
-  iVar6 = (*DAT_8011dec8)(iVar8);
+  iVar6 = (*pcRam8011dec8)(iVar8);
   uVar14 = (*pcVar4)(iVar15);
-  pcVar4 = DAT_8011ded0;
-  iVar10 = DAT_8011decc;
-  iVar9 = DAT_8011decc + uVar13 * 0x1c;
+  pcVar4 = pcRam8011ded0;
+  iVar10 = iRam8011decc;
+  iVar9 = iRam8011decc + uVar13 * 0x1c;
   if (*(char *)(iVar9 + 0x16) == '\0') {
     uVar7 = *(uint *)(iVar9 + 0xc);
     if (((uVar14 & 0xf) != uVar7) || (iVar6 - *(int *)(iVar9 + 0x10) != 1)) {
@@ -89,14 +89,14 @@ void FUN_8011dbf0(int param_1,undefined1 *param_2,undefined1 *param_3)
         uVar7 = uVar7 + 1;
       }
       uVar14 = uVar14 ^ (uVar7 ^ uVar14) & 0xf;
-      (*DAT_8011ded0)(iVar8,iVar6);
+      (*pcRam8011ded0)(iVar8,iVar6);
       (*pcVar4)(iVar15,uVar14);
     }
   }
   else {
     if (*(byte *)(iVar9 + 0x17) < *(byte *)(iVar12 + 0x32)) {
       if (((uVar14 & 0xf) != 0) || (iVar6 != 1)) {
-        (*DAT_8011ded0)(iVar8,1);
+        (*pcRam8011ded0)(iVar8,1);
         (*pcVar4)(iVar15,uVar14 & 0xfffffff0);
         iVar6 = 1;
 LAB_8011ddde:
@@ -107,7 +107,7 @@ LAB_8011ddde:
       bVar3 = iVar6 != 0;
       iVar6 = 0;
       if (bVar3 || (uVar14 & 0xf) != 0) {
-        (*DAT_8011ded0)(iVar8,0);
+        (*pcRam8011ded0)(iVar8,0);
         (*pcVar4)(iVar15,uVar14 & 0xfffffff0);
         iVar6 = 0;
         goto LAB_8011ddde;
@@ -119,7 +119,6 @@ LAB_8011ddde:
   *(uint *)(iVar10 + 0xc) = uVar14 & 0xf;
   *(int *)(iVar10 + 0x10) = iVar6;
 LAB_8011de04:
-  *(byte *)(DAT_8011de98 + uVar5 * 8) = *(byte *)(param_1 + 3) >> 2 & 1;
-                    /* WARNING: Treating indirect jump as return */
+  *(byte *)(iRam8011de98 + uVar5 * 8) = *(byte *)(param_1 + 3) >> 2 & 1;
   return;
 }

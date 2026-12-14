@@ -1,0 +1,13 @@
+// 功能：功能未能确认。读写 0x80207dc5 的字节，运算见 0x80105bf0 lbu v1,0(a0)。
+// 名称：FUN_80105bf0
+// 地址：0x80105bf0
+// 组件：array_mp_8821c_fw_nic
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
+
+// 执行地址 0x80035bf0。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+void FUN_80105bf0(byte *param_1)
+
+{
+  bRam80207dc5 = bRam80207dc5 & 0xf8 | *param_1 & 7;
+  return;
+}

@@ -1,27 +1,24 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：打包测量回传记录，写入两个状态字段并交给发送回调。
 // 名称：FUN_80037074
 // 地址：0x80037074
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x800370a4) overlaps instruction at (ram,0x800370a0)
-    */
-
+// 执行地址 0x80107074。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80037074(undefined1 param_1,undefined1 param_2)
 
 {
-  undefined4 unaff_retaddr;
   undefined4 uStack_20;
   undefined4 uStack_1c;
   undefined4 uStack_18;
+  undefined4 uStack_14;
 
-  if ((DAT_80202e28 & 0x8000) != 0) {
-                    /* WARNING: Subroutine does not return */
-    FUN_801064d4(0x8003ed60,param_1,param_2);
+  if ((uRam80202e28 & 0x8000) != 0) {
+    FUN_800364d4(0x8003ed60,param_1,param_2);
   }
   uStack_20 = CONCAT13(param_2,CONCAT12(param_1,(undefined2)uStack_20));
   uStack_20 = CONCAT31(uStack_20._1_3_,0x2a);
-  FUN_8010411c(uStack_20,uStack_1c,uStack_18,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  uStack_14 = CONCAT22(2,(undefined2)uStack_14);
+  FUN_8003411c(uStack_20,uStack_1c,uStack_18,uStack_14);
   return;
 }

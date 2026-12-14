@@ -1,18 +1,14 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。按 v0 是否为零选择路径，调用 0x80057e94。
 // 名称：FUN_80057ee4
 // 地址：0x80057ee4
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80057ef2) overlaps instruction at (ram,0x80057eee)
-    */
-
-void FUN_80057ee4(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+void FUN_80057ee4(int param_1,undefined4 param_2)
 
 {
-  undefined4 unaff_retaddr;
-
-  FUN_80057e94(param_2,param_2,param_3,unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  if (*(char *)(param_1 + 1) == '\0') {
+    FUN_80057e94(param_2);
+  }
   return;
 }

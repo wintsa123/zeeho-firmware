@@ -1,18 +1,14 @@
-// 功能：功能未能确认。
+// 功能：功能未能确认。通过地址 0x802074d0 中的指针转交处理。
 // 名称：FUN_80109df4
 // 地址：0x80109df4
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x80039df4。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80109df4(int param_1,int param_2,uint param_3)
 
 {
-  undefined4 unaff_retaddr;
-
-  (*DAT_802074d0)(*(undefined2 *)(&DAT_80204300 + param_1 * 4),0xffffffff,
-                  _DAT_8003e634 & (_DAT_8003e4d4 & param_3 | param_2 << 0x14),unaff_retaddr);
-                    /* WARNING: Treating indirect jump as return */
+  (*pcRam802074d0)(*(undefined2 *)(param_1 * 4 + -0x7fdfbd00),0xffffffff,
+                   uRam8003e634 & (uRam8003e4d4 & param_3 | param_2 << 0x14));
   return;
 }

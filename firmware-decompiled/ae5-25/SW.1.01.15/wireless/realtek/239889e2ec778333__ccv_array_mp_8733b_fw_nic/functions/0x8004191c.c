@@ -1,44 +1,35 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80206dad 的字节，按 v0 是否为零选择路径，调用 0x8004156c。
 // 名称：FUN_8004191c
 // 地址：0x8004191c
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x800419e6) overlaps instruction at (ram,0x800419e4)
-    */
-
-void FUN_8004191c(void)
+void FUN_8004191c(undefined1 param_1)
 
 {
-  undefined1 uVar1;
-  uint uVar2;
-  code *pcVar3;
-  undefined *puVar4;
-  int iVar5;
-  uint uVar6;
-  code *UNRECOVERED_JUMPTABLE;
+  code *pcVar1;
+  undefined1 uVar2;
+  byte bVar3;
 
-  if ((DAT_80206dad & 8) == 0) {
-    puVar4 = &DAT_80200000;
+  if ((bRam80206dad & 8) == 0) {
+    FUN_8004156c(1,0xc);
   }
   else {
-    (*DAT_8020021c)(1,1);
-    FUN_8004156c();
-    uVar1 = DAT_80206bc2;
-    pcVar3 = DAT_802003b8;
-    iVar5 = 0x80;
-    uVar2 = (*DAT_802003bc)(DAT_80206bc2,0x80);
-    iVar5 = (*pcVar3)(uVar1,(-iVar5 | uVar2) & 0xff);
-    uVar1 = DAT_80206bc2;
-    pcVar3 = *(code **)(iVar5 + 0x3b8);
-    uVar6 = 0x20;
-    uVar2 = (*DAT_802003bc)(DAT_80206bc2,0x20);
-    iVar5 = (*pcVar3)(uVar1,(uVar6 | uVar2) & 0xff);
-    puVar4 = (undefined *)(**(code **)(iVar5 + 0x468))(4);
+    (*pcRam8020021c)(param_1,1);
+    FUN_8004156c(1,4);
+    uVar2 = uRam80206bc2;
+    pcVar1 = pcRam802003b8;
+    if ((((bRam802051ce & 1) != 0) || ((bRam80206bc0 & 1) != 0)) &&
+       (((bRam802051ce & 4) != 0 || ((bRam80206bc0 & 4) != 0)))) {
+      bVar3 = (*pcRam802003bc)(uRam80206bc2);
+      (*pcVar1)(uVar2,bVar3 | 0x80);
+      uVar2 = uRam80206bc2;
+      pcVar1 = pcRam802003b8;
+      bVar3 = (*pcRam802003bc)(uRam80206bc2);
+      (*pcVar1)(uVar2,bVar3 | 0x20);
+    }
+    (*pcRam80200468)(4);
   }
-  (**(code **)(puVar4 + 0x214))(0xff,0,0);
-                    /* WARNING: Could not recover jumptable at 0x80041a0a. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  (*pcRam80200214)(0xff,0,0);
   return;
 }

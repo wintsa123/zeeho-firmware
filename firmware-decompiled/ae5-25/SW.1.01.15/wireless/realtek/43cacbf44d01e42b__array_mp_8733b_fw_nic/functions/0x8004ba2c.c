@@ -1,40 +1,37 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x80206bc4 的字节，写入 v0+0x1c 指向的字，比较 a0 与 1，经 0x80200710 回调。
 // 名称：FUN_8004ba2c
 // 地址：0x8004ba2c
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004ba2c(int param_1)
 
 {
   int iVar1;
   undefined4 uVar2;
-  code *UNRECOVERED_JUMPTABLE;
 
-  iVar1 = (DAT_80206bc4 >> 1 & 0xf) * 0x34;
+  iVar1 = (bRam80206bc4 >> 1 & 0xf) * 0x34;
   if (param_1 == 1) {
     *(int *)(iVar1 + -0x7fdf92e8) = *(int *)(iVar1 + -0x7fdf92e8) + 1;
-LAB_8004ba86:
-    uVar2 = 0xe;
   }
   else {
-    if (param_1 != 0) {
-      if (param_1 == 2) {
-        *(int *)(iVar1 + -0x7fdf92e4) = *(int *)(iVar1 + -0x7fdf92e4) + 1;
-      }
-      else {
-        if (param_1 != 3) goto code_r0x8004ba94;
-        *(int *)(iVar1 + -0x7fdf92d8) = *(int *)(iVar1 + -0x7fdf92d8) + 1;
-      }
-      goto LAB_8004ba86;
+    if (param_1 == 0) {
+      uVar2 = 0xd;
+      *(int *)(iVar1 + -0x7fdf92ec) = *(int *)(iVar1 + -0x7fdf92ec) + 1;
+      goto LAB_8004ba90;
     }
-    uVar2 = 0xd;
-    *(int *)(iVar1 + -0x7fdf92ec) = *(int *)(iVar1 + -0x7fdf92ec) + 1;
+    if (param_1 == 2) {
+      *(int *)(iVar1 + -0x7fdf92e4) = *(int *)(iVar1 + -0x7fdf92e4) + 1;
+    }
+    else {
+      if (param_1 != 3) {
+        return;
+      }
+      *(int *)(iVar1 + -0x7fdf92d8) = *(int *)(iVar1 + -0x7fdf92d8) + 1;
+    }
   }
-  (*DAT_80200710)(uVar2);
-code_r0x8004ba94:
-                    /* WARNING: Could not recover jumptable at 0x8004ba96. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  uVar2 = 0xe;
+LAB_8004ba90:
+  (*pcRam80200710)(uVar2);
   return;
 }

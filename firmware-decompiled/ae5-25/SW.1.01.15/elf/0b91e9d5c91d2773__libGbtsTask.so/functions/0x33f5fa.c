@@ -1,70 +1,68 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x1e0dc，按每块 0xf3 字节定位补丁片段，读完后释放旧缓冲并根据模块选择下一段 NVM 内容。
 // 名称：FUN_0033f5fa
 // 地址：0x33f5fa
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-uint FUN_0033f5fa(int param_1,int *param_2)
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x2e0dc。
+uint FUN_0033f5fa(int param_1,undefined4 *param_2)
 
 {
-  int iVar1;
-  uint uVar2;
+  size_t sVar1;
+  int iVar2;
+  uint uVar3;
 
-  if (_DAT_5ae1f62b <= param_1 * 0xf3) {
-    iVar1 = FUN_00327b44();
-    if (1 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_9318b378,0x8665f640,param_1,_DAT_5ae1f63d,DAT_5ae1f641,0x689df630);
+  if ((int)DAT_00143bbc <= param_1 * 0xf3) {
+    iVar2 = driver_get_log_level();
+    if (1 < iVar2) {
+      fprintf(stdout,"[GOC-D] get_patch:%d,fw_len:%ld,rampatch_download_done:%d%s",param_1,
+              DAT_00143bbc,(uint)DAT_00143bc0,"\n");
     }
-    if (DAT_5ac1f654 != '\0') {
+    if (DAT_00143bc0 != 0) {
       return 0;
     }
-    DAT_5aa5f66b = 1;
-    if (_DAT_5aa5f663 != 0) {
-      FUN_00327fb0();
+    DAT_00143bc0 = 1;
+    if (DAT_00143bb8 != (void *)0x0) {
+      driver_CsrPmemFree();
     }
-    _DAT_5aa5f675 = 0;
-    _DAT_8665f676 = 0;
-    iVar1 = FUN_00327eec();
-    if (iVar1 == 0x8303) {
-      iVar1 = FUN_00327a84(0x8665f688);
-      if (iVar1 != 0) {
-        iVar1 = FUN_00327b44();
-        if (1 < iVar1) {
-          FUN_00328010(*_DAT_30eeb389,0x8651f698,0x683df694);
+    DAT_00143bb8 = (void *)0x0;
+    DAT_001313cc = 0;
+    iVar2 = driver_get_module();
+    if (iVar2 == 0x8303) {
+      iVar2 = rechange_nvm_qcom(&DAT_0007678c);
+      if (iVar2 != 0) {
+        iVar2 = driver_get_log_level();
+        if (1 < iVar2) {
+          fprintf(stdout,"[GOC-D] not found nvm file%s","\n");
         }
-        iVar1 = _DAT_84d8b378;
-        _DAT_5a5df6b0 = _DAT_313ab378 - _DAT_84d8b378;
-        _DAT_5a5df6ac = FUN_003277f4();
-        FUN_00327d9c(_DAT_5a5df6ac,iVar1,_DAT_5a5df6b0);
+        DAT_00143bbc = 0x1294;
+        DAT_00143bb8 = (void *)driver_CsrPmemAlloc();
+        memcpy(DAT_00143bb8,&qca6125_nvm_start,DAT_00143bbc);
       }
     }
     else {
-      iVar1 = FUN_00327a88(0x67f9f6c2);
-      if (iVar1 != 0) {
-        iVar1 = FUN_00327b44();
-        if (1 < iVar1) {
-          FUN_00328010(*_DAT_30eeb389,0x860df6dc,0x67f9f6d8);
+      iVar2 = rechange_nvm_qcom(&DAT_000767b4);
+      if (iVar2 != 0) {
+        iVar2 = driver_get_log_level();
+        if (1 < iVar2) {
+          fprintf(stdout,"[GOC-D] not found nvm file%s","\n");
         }
-        iVar1 = _DAT_8494b378;
-        _DAT_5a19f6f4 = _DAT_307eb378 - _DAT_8494b378;
-        _DAT_5a19f6f0 = FUN_003277f4();
-        FUN_00327d9c(_DAT_5a19f6f0,iVar1,_DAT_5a19f6f4);
+        DAT_00143bbc = 0x7f2;
+        DAT_00143bb8 = (void *)driver_CsrPmemAlloc();
+        memcpy(DAT_00143bb8,&qca1023_nvm_start,DAT_00143bbc);
       }
     }
-    FUN_0033f0e6(_DAT_5a05f715,_DAT_5a05f719);
+    FUN_0002dbc8(DAT_00143bb8,DAT_00143bbc);
     param_1 = 0;
   }
-  iVar1 = _DAT_59f1f72d;
-  if (_DAT_59f1f72d < param_1 * 0xf3 + 0xf3) {
-    *param_2 = param_1 * 0xf3 + _DAT_59c9f733;
-    uVar2 = param_1 * 0xd + iVar1 & 0xff;
+  sVar1 = DAT_00143bbc;
+  if ((int)DAT_00143bbc < param_1 * 0xf3 + 0xf3) {
+    *param_2 = (void *)(param_1 * 0xf3 + (int)DAT_00143bb8);
+    uVar3 = param_1 * 0xd + sVar1 & 0xff;
   }
   else {
-    uVar2 = 0xf3;
-    *param_2 = param_1 * 0xf3 + _DAT_59c9f751;
+    uVar3 = 0xf3;
+    *param_2 = (void *)(param_1 * 0xf3 + (int)DAT_00143bb8);
   }
-  return uVar2;
+  return uVar3;
 }

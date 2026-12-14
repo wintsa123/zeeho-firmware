@@ -1,29 +1,32 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6574 补丁 0x248fe，第二参数为 1 时换算 3200 与输入字段的比值，将结果限制在 10 至 65535 并同步到两个半字。
 // 名称：FUN_000e457a
 // 地址：0xe457a
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6574 补丁 0x248fe 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000e457a(int param_1,int param_2)
 
 {
-  uint uVar1;
+  int iVar1;
+  uint uVar2;
 
   if (param_2 != 1) {
-    uRam00026de2 = 0xf7ef;
-    uRam00026de4 = 0xedf6;
     return;
   }
-  uVar1 = thunk_EXT_FUN_10097f84(0xc80,*(undefined2 *)(param_1 + 8));
-  if ((uVar1 < 0x10000) && (uVar1 < 10)) {
-    uVar1 = 10;
+  uVar2 = func_0x00025914(0xc80,*(undefined2 *)(param_1 + 8));
+  iVar1 = _DAT_00024ad8;
+  if ((_DAT_00024ad4 < uVar2) || (9 < uVar2)) {
+    if (_DAT_00024ad4 < uVar2) {
+      uVar2 = _DAT_00024ad4;
+    }
   }
-  else if (0xffff < uVar1) {
-    uVar1 = 0xffff;
+  else {
+    uVar2 = 10;
   }
-                    /* WARNING: Read-only address (ram,0x00026de4) is written */
-  uRam00026de4 = (short)uVar1;
-                    /* WARNING: Read-only address (ram,0x00026de2) is written */
-  uRam00026de2 = (short)uVar1;
+  *(short *)(_DAT_00024ad8 + 8) = (short)uVar2;
+  *(short *)(iVar1 + 6) = (short)uVar2;
   return;
 }

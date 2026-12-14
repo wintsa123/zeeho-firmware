@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x45b30，先调用两个处理入口，按编号查询 0x50 字节统计项，依据 +0x3d 状态决定是否更新对象 +0x28b。
 // 名称：FUN_0041c6ce
 // 地址：0x41c6ce
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x45b30 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0041c6ce(int param_1)
@@ -12,13 +13,13 @@ void FUN_0041c6ce(int param_1)
   undefined1 uVar1;
   int iVar2;
 
-  (*_DAT_85dc0001)();
-  thunk_EXT_FUN_b4031002(param_1);
-  iVar2 = (uint)*(byte *)(param_1 + 0x1f2) * 0x50;
-  if (*(char *)(iVar2 + -0x7a23ffc2) == '\x01') {
-    uVar1 = FUN_00425d78(&DAT_85dc0037 + iVar2,*(byte *)(param_1 + 0x27c) & 0x1f,
-                         *(undefined2 *)(iVar2 + -0x7a23ffcb),*(undefined2 *)(param_1 + 0x288),
-                         *(undefined1 *)(param_1 + 0x28b),1);
+  (*(code *)*_DAT_00045f18)();
+  func_0x00056148(param_1);
+  iVar2 = (uint)*(byte *)(param_1 + 0x1f2) * 0x50 + _DAT_00045f1c;
+  if (*(char *)(iVar2 + 0x3d) == '\x01') {
+    uVar1 = FUN_00425d78(iVar2 + 0x36,*(byte *)(param_1 + 0x27c) & 0x1f,
+                            *(undefined2 *)(iVar2 + 0x34),*(undefined2 *)(param_1 + 0x288),
+                            *(undefined1 *)(param_1 + 0x28b),1);
     *(undefined1 *)(param_1 + 0x28b) = uVar1;
   }
   return;

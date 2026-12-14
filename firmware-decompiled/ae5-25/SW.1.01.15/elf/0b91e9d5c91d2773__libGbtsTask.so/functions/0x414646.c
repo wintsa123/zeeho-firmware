@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x3daa8，根据 +0x2f3、+0x2f1 的位标志和输入类型 0x17、0x18 选择附加处理，再交给 0x55e78。
 // 名称：FUN_00414646
 // 地址：0x414646
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x3daa8 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_00414646(int param_1,int *param_2,int param_3,undefined4 param_4)
@@ -22,29 +23,31 @@ undefined4 FUN_00414646(int param_1,int *param_2,int param_3,undefined4 param_4)
       if ((uVar2 != 0x4a) && (uVar2 != 0x4b)) {
         bVar1 = *(byte *)(*param_2 + 2);
         if (((int)(uVar2 << 0x1a) < 0) ||
-           (iVar3 = (*_DAT_177c0001)(param_1,0x4c,*param_2,_DAT_177c0001,param_4), iVar3 != 0)) {
-          (*_DAT_52d40001)(param_1,bVar1 & 1,bVar1 >> 1,0x24);
+           (iVar3 = (*(code *)*_DAT_0003dddc)(param_1,0x4c,*param_2,(code *)*_DAT_0003dddc,param_4),
+           iVar3 != 0)) {
+          (*(code *)*_DAT_0003ddd4)(param_1,bVar1 & 1,bVar1 >> 1,0x24);
           return 0x24;
         }
         return 0;
       }
     }
     else if (param_3 == 0x11) {
-      pbVar4 = (byte *)(*_DAT_496c0001)();
+      pbVar4 = (byte *)(*(code *)*_DAT_0003db60)();
       if (((int)((uint)*pbVar4 << 0x1d) < 0) && (*(char *)(param_1 + 0x81) == '\x0f')) {
         *(undefined1 *)*param_2 = 0x2d;
-        (*_DAT_177c0001)(*param_2,param_1 + 0x234);
-        (*_DAT_01ac0001)(DAT_02f90001,0x10);
+        (*(code *)*_DAT_0003dde0)(*param_2,param_1 + 0x234);
+        (*(code *)*_DAT_0003dde8)(*_DAT_0003dde4,0x10);
         *param_2 = 0;
         return 0;
       }
     }
     else if (((param_3 == 0xf) &&
-             (pbVar4 = (byte *)(*_DAT_496c0001)(), (int)((uint)*pbVar4 << 0x1d) < 0)) &&
+             (pbVar4 = (byte *)(*(code *)*_DAT_0003db60)(), (int)((uint)*pbVar4 << 0x1d) < 0)) &&
             (((int)((uint)*(byte *)(param_1 + 0x10c) << 0x1b) < 0 &&
-             (((_DAT_04b40000 != 0 || (_DAT_04d40004 != 0)) &&
-              (-1 < (int)((uint)DAT_4a280004 << 0x1a))))))) {
-      (*_DAT_52d40001)(param_1,*(byte *)(*param_2 + 2) & 1,*(byte *)(*param_2 + 2) >> 1,0x2a);
+             (((*_DAT_0003ddec != 0 || (*(int *)(_DAT_0003ddf0 + 4) != 0)) &&
+              (-1 < (int)((uint)*(byte *)(_DAT_0003ddf4 + 4) << 0x1a))))))) {
+      (*(code *)*_DAT_0003ddd4)
+                (param_1,*(byte *)(*param_2 + 2) & 1,*(byte *)(*param_2 + 2) >> 1,0x2a);
       return 0x2a;
     }
   }
@@ -54,16 +57,16 @@ undefined4 FUN_00414646(int param_1,int *param_2,int param_3,undefined4 param_4)
       bVar1 = *(byte *)(*param_2 + 2);
       *(byte *)(param_1 + 0x10c) = *(byte *)(param_1 + 0x10c) & 0xfe;
       if (*(char *)(*(int *)(param_1 + 0x164) + 0x1d) == '\0') {
-        (*_DAT_4c204770)(param_1);
+        (*(code *)*_DAT_0003ddd0)(param_1);
       }
-      (*_DAT_49fc0001)(param_1,bVar1 & 1,bVar1 >> 1,0x1a);
+      (*(code *)*_DAT_0003ddd4)(param_1,bVar1 & 1,bVar1 >> 1,0x1a);
       if ((int)((uint)*(ushort *)(param_1 + 0x3c) << 0x16) < 0) {
-        (*_DAT_47ac0001)(param_1,0x11,0);
+        (*(code *)*_DAT_0003ddd8)(param_1,0x11,0);
       }
       *(undefined1 *)(iVar3 + 0x14) = 0;
       return 0x1a;
     }
   }
-  uVar5 = thunk_EXT_FUN_b4031006(param_1,param_2,param_3);
+  uVar5 = func_0x00055e78(param_1,param_2,param_3);
   return uVar5;
 }

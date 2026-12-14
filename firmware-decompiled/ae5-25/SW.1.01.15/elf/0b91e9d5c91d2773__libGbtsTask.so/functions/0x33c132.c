@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x1ac14，根据模块号选择厂商 HCI 或 H4 UART 发送路径，处理类型字节、发送偏移和消息释放。
 // 名称：FUN_0033c132
 // 地址：0x33c132
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x2ac14。
 undefined4 FUN_0033c132(int param_1,char param_2,int param_3)
 
 {
@@ -17,20 +18,20 @@ undefined4 FUN_0033c132(int param_1,char param_2,int param_3)
   char local_19 [5];
 
   local_19[0] = param_2;
-  iVar2 = FUN_00327eec();
+  iVar2 = driver_get_module();
   if (iVar2 == 0x8303) {
-    FUN_00328174(local_19[0],*(int *)(param_3 + 4) + *(int *)(param_3 + 0xc),
-                 *(undefined2 *)(param_3 + 8));
-    FUN_00327fb0(*(undefined4 *)(param_3 + 4));
-    FUN_00327fac(param_3);
+    goc_vendor_send_hci(local_19[0],*(int *)(param_3 + 4) + *(int *)(param_3 + 0xc),
+                        *(undefined2 *)(param_3 + 8));
+    driver_CsrPmemFree(*(undefined4 *)(param_3 + 4));
+    driver_CsrPmemFree(param_3);
     *(undefined4 *)(param_1 + 0xc) = 0;
     uVar3 = 1;
   }
   else {
     if (*(char *)(param_1 + 0x49) == '\0') {
-      iVar2 = FUN_00327e60(local_19,1);
+      iVar2 = CsrH4UartBytesSend(local_19,1);
       if (iVar2 == 0) {
-        FUN_0033c0aa(1);
+        FUN_0002ab8c(1);
         return 1;
       }
       *(undefined1 *)(param_1 + 0x49) = 1;
@@ -56,12 +57,12 @@ undefined4 FUN_0033c132(int param_1,char param_2,int param_3)
       uVar7 = 0;
     }
     uVar6 = *(int *)(param_3 + 8) - *(int *)(param_3 + 0xc) & 0xffff;
-    uVar1 = FUN_00327e60(*(int *)(param_3 + 0xc) + *(int *)(param_3 + 4),uVar6);
+    uVar1 = CsrH4UartBytesSend(*(int *)(param_3 + 0xc) + *(int *)(param_3 + 4),uVar6);
     uVar5 = (uint)uVar1;
     if (uVar5 == uVar6) {
       *(undefined1 *)(param_1 + 0x49) = 0;
       if (local_19[0] == '\x03') {
-        FUN_00327fac(*(undefined4 *)(param_3 + 4));
+        driver_CsrPmemFree(*(undefined4 *)(param_3 + 4));
         *(undefined4 *)(param_3 + 4) = 0;
         *(undefined4 *)(param_3 + 8) = 0;
         *(undefined4 *)(param_3 + 0xc) = 0;
@@ -75,9 +76,9 @@ undefined4 FUN_0033c132(int param_1,char param_2,int param_3)
         }
       }
       else {
-        FUN_00327fb0(*(undefined4 *)(param_3 + 4));
-        FUN_00327fac(param_3);
-        iVar2 = FUN_00327d70(*(undefined4 *)(param_1 + 8));
+        driver_CsrPmemFree(*(undefined4 *)(param_3 + 4));
+        driver_CsrPmemFree(param_3);
+        iVar2 = driver_CsrQueueLength(*(undefined4 *)(param_1 + 8));
         if (iVar2 == 0) {
           bVar4 = false;
         }
@@ -87,7 +88,7 @@ undefined4 FUN_0033c132(int param_1,char param_2,int param_3)
       }
       *(undefined4 *)(param_1 + 0xc) = 0;
       if (bVar4) {
-        FUN_0033bf8a();
+        FUN_0002aa6c();
         uVar3 = 0;
       }
       else {
@@ -98,12 +99,12 @@ undefined4 FUN_0033c132(int param_1,char param_2,int param_3)
       *(undefined1 *)(param_1 + 0x44) = 1;
       *(uint *)(*(int *)(param_1 + 0xc) + 0xc) =
            *(int *)(*(int *)(param_1 + 0xc) + 0xc) + (uint)uVar1;
-      FUN_0033c0aa(uVar6 - uVar5 & 0xffff);
+      FUN_0002ab8c(uVar6 - uVar5 & 0xffff);
       uVar3 = 0;
     }
     else {
-      FUN_00327ecc(7);
-      FUN_00327cf8(0,0xf,0xb56bc276);
+      CsrH4Event(7);
+      driver_CsrPanic(0,0xf,"h4 tx overrun");
       uVar3 = 0;
     }
   }

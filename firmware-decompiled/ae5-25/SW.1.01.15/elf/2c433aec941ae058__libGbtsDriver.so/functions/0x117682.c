@@ -1,114 +1,115 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x52002，检查指针、容量和编号 0xff 的特殊情况，遍历八字节表项筛选目标并在临界区更新记录。
 // 名称：FUN_00117682
 // 地址：0x117682
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x52002 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00117682(int *param_1,uint *param_2,int param_3)
 
 {
   bool bVar1;
-  byte *pbVar2;
-  int iVar3;
-  uint uVar4;
-  char *pcVar5;
-  uint uVar6;
+  uint *puVar2;
+  byte *pbVar3;
+  int iVar4;
+  uint uVar5;
+  char *pcVar6;
   uint uVar7;
-  int iVar8;
-  uint uVar9;
-  byte bVar10;
+  uint uVar8;
+  int iVar9;
+  uint uVar10;
   byte bVar11;
-  uint local_28;
+  byte bVar12;
+  uint uStack_28;
 
-  bVar11 = 0;
-  local_28 = 0;
-  uVar7 = 0xff;
-  iVar8 = *param_1;
-  if ((iVar8 == 0) || ((param_3 == 0xff && (*(char *)((int)param_1 + 5) == (char)param_1[1])))) {
-    DWORD_ARRAY_00010120[0x25] = 0x199;
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
+  bVar12 = 0;
+  uStack_28 = 0;
+  uVar8 = 0xff;
+  iVar9 = *param_1;
+  if ((iVar9 == 0) || ((param_3 == 0xff && (*(char *)((int)param_1 + 5) == (char)param_1[1])))) {
     return;
   }
-  uVar6 = (uint)*(byte *)((int)param_1 + 5);
-  if (uVar6 != 0) {
-    pbVar2 = (byte *)(iVar8 + 7);
-    pcVar5 = (char *)(iVar8 + 6);
-    uVar4 = 0;
+  uVar7 = (uint)*(byte *)((int)param_1 + 5);
+  if (uVar7 != 0) {
+    pbVar3 = (byte *)(iVar9 + 7);
+    pcVar6 = (char *)(iVar9 + 6);
+    uVar5 = 0;
     do {
-      bVar10 = *pbVar2;
-      if (bVar10 < 0xfe) {
-        if (*pcVar5 == -1) {
-          bVar10 = bVar10 + 2;
+      bVar11 = *pbVar3;
+      if (bVar11 < 0xfe) {
+        if (*pcVar6 == -1) {
+          bVar11 = bVar11 + 2;
         }
         else {
-          bVar10 = bVar10 + 1;
+          bVar11 = bVar11 + 1;
         }
-        *pbVar2 = bVar10;
+        *pbVar3 = bVar11;
       }
-      if (bVar11 < bVar10) {
-        local_28 = uVar4;
-        bVar11 = bVar10;
+      if (bVar12 < bVar11) {
+        uStack_28 = uVar5;
+        bVar12 = bVar11;
       }
-      if (uVar7 == 0xff) {
-        uVar9 = *(uint *)(iVar8 + uVar4 * 8);
-        if ((*param_2 < uVar9) ||
-           ((*param_2 == uVar9 &&
-            ((param_2[1] & 0xffff) < (*(uint *)(uVar4 * 8 + iVar8 + 4) & 0xffff))))) {
-          uVar7 = uVar4;
+      if (uVar8 == 0xff) {
+        uVar10 = *(uint *)(iVar9 + uVar5 * 8);
+        if ((*param_2 < uVar10) ||
+           ((*param_2 == uVar10 &&
+            ((param_2[1] & 0xffff) < (*(uint *)(uVar5 * 8 + iVar9 + 4) & 0xffff))))) {
+          uVar8 = uVar5;
         }
       }
-      pbVar2 = pbVar2 + 8;
-      pcVar5 = pcVar5 + 8;
-      uVar4 = uVar4 + 1;
-      uVar6 = uVar6 - 1;
-    } while (uVar6 != 0);
+      pbVar3 = pbVar3 + 8;
+      pcVar6 = pcVar6 + 8;
+      uVar5 = uVar5 + 1;
+      uVar7 = uVar7 - 1;
+    } while (uVar7 != 0);
   }
-  uVar6 = 0;
+  puVar2 = _DAT_000521f0;
+  uVar7 = 0;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
-    uVar6 = isIRQinterruptsEnabled();
+    uVar7 = isIRQinterruptsEnabled();
   }
-  DWORD_ARRAY_00010120[0x25] = uVar6 | 0x332;
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
+  *_DAT_000521f0 = *_DAT_000521f0 << 1 | uVar7;
   disableIRQinterrupts();
   if ((uint)*(byte *)((int)param_1 + 5) == (uint)*(byte *)(param_1 + 1)) {
-    if (uVar7 == local_28) {
-      iVar8 = uVar7 * 8 + iVar8;
-      thunk_EXT_FUN_100baa98(iVar8,param_2);
-      *(char *)(iVar8 + 6) = (char)param_3;
-      *(undefined1 *)(iVar8 + 7) = 0;
+    if (uVar8 == uStack_28) {
+      iVar9 = uVar8 * 8 + iVar9;
+      func_0x000556ec(iVar9,param_2);
+      *(char *)(iVar9 + 6) = (char)param_3;
+      *(undefined1 *)(iVar9 + 7) = 0;
       bVar1 = (bool)isCurrentModePrivileged();
       if (bVar1) {
-        enableIRQinterrupts(1);
+        enableIRQinterrupts((*puVar2 & 1) == 1);
       }
-      DWORD_ARRAY_00010120[0x25] = 0xcc;
+      *puVar2 = *puVar2 >> 1;
       return;
     }
-    if ((int)local_28 < (int)(*(byte *)(param_1 + 1) - 1)) {
-      iVar3 = local_28 * 8 + iVar8;
-      thunk_EXT_FUN_100b8490(iVar3,iVar3 + 8,(*(byte *)((int)param_1 + 5) - local_28) * 8);
+    if ((int)uStack_28 < (int)(*(byte *)(param_1 + 1) - 1)) {
+      iVar4 = uStack_28 * 8 + iVar9;
+      func_0x00055d7c(iVar4,iVar4 + 8,(*(byte *)((int)param_1 + 5) - uStack_28) * 8);
     }
     *(char *)((int)param_1 + 5) = *(char *)((int)param_1 + 5) + -1;
-    if (((int)local_28 < (int)uVar7) && (uVar7 != 0xff)) {
-      uVar7 = uVar7 - 1;
+    if (((int)uStack_28 < (int)uVar8) && (uVar8 != 0xff)) {
+      uVar8 = uVar8 - 1;
     }
   }
-  uVar6 = (uint)*(byte *)((int)param_1 + 5);
-  if ((int)uVar7 < (int)uVar6) {
-    iVar3 = uVar7 * 8 + iVar8;
-    thunk_EXT_FUN_100b8490(iVar3 + 8,iVar3,(uVar6 - uVar7) * 8);
-    uVar6 = uVar7;
+  uVar7 = (uint)*(byte *)((int)param_1 + 5);
+  if ((int)uVar8 < (int)uVar7) {
+    iVar4 = uVar8 * 8 + iVar9;
+    func_0x00055d7c(iVar4 + 8,iVar4,(uVar7 - uVar8) * 8);
+    uVar7 = uVar8;
   }
-  iVar8 = uVar6 * 8 + iVar8;
-  thunk_EXT_FUN_100baa98(iVar8,param_2);
-  *(char *)(iVar8 + 6) = (char)param_3;
-  *(undefined1 *)(iVar8 + 7) = 0;
+  iVar9 = uVar7 * 8 + iVar9;
+  func_0x000556ec(iVar9,param_2);
+  *(char *)(iVar9 + 6) = (char)param_3;
+  *(undefined1 *)(iVar9 + 7) = 0;
   *(char *)((int)param_1 + 5) = *(char *)((int)param_1 + 5) + '\x01';
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
-    enableIRQinterrupts(1);
+    enableIRQinterrupts((*puVar2 & 1) == 1);
   }
-                    /* WARNING: Read-only address (ram,0x000101b4) is written */
-  DWORD_ARRAY_00010120[0x25] = 0xcc;
+  *puVar2 = *puVar2 >> 1;
   return;
 }

@@ -1,26 +1,24 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x18d2c，保存当前操作码和回调，将消息头后内容复制到新缓冲并提交 HCI 命令请求。
 // 名称：FUN_0033a24a
 // 地址：0x33a24a
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-undefined4 FUN_0033a24a(undefined4 param_1,int param_2,undefined4 param_3)
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x28d2c。
+undefined4 FUN_0033a24a(uint param_1,int param_2,void *param_3)
 
 {
   int iVar1;
-  undefined4 uVar2;
+  void *__dest;
 
-  iVar1 = FUN_00327b48();
+  iVar1 = driver_get_log_level();
   if (1 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-    FUN_0032800c(*_DAT_c2a1a26a,0xc36da280,0xc36da2c2,param_1,param_3,0xbc61a26c);
+    fprintf(stdout,"[GOC-D] %s opcode:0x%x cback=%p%s","xmit_cb",param_1,param_3,"\n");
   }
-  _DAT_f979a290 = (undefined2)param_1;
-  _DAT_f979a28c = param_3;
-  uVar2 = FUN_003277f4(*(undefined2 *)(param_2 + 2));
-  FUN_00327da0(uVar2,param_2 + 8,*(undefined2 *)(param_2 + 2));
-  FUN_003283f4(*(undefined2 *)(param_2 + 2),uVar2);
+  DAT_001386b4 = (undefined2)param_1;
+  DAT_001386b0 = param_3;
+  __dest = (void *)driver_CsrPmemAlloc(*(undefined2 *)(param_2 + 2));
+  memcpy(__dest,(void *)(param_2 + 8),(uint)*(ushort *)(param_2 + 2));
+  driver_CsrHciCommandReqSend(*(undefined2 *)(param_2 + 2),__dest);
   return 0;
 }

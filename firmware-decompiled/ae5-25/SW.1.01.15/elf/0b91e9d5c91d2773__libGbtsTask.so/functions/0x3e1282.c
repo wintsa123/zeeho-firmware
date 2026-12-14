@@ -1,35 +1,38 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA1023 补丁 0x1c9c8，首次使用时在 0x26b48 建立四个 8 字节表项，遍历编号 0 至 3，匹配后从该项 +4 尾跳到回调。
 // 名称：FUN_003e1282
 // 地址：0x3e1282
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA1023 的 TLV 代码段按 0x19b08 重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003e1282(uint param_1)
 
 {
-  uint uVar1;
+  undefined1 *puVar1;
+  uint uVar2;
 
-  uVar1 = 0;
-  if (_DAT_6b480004 == (undefined1 *)0x0) {
-    DAT_6b480000 = 0;
-    _DAT_6b480004 = &LAB_c7ed0002;
-    _DAT_6b48000c = 0xc91b0001;
-    DAT_6b480008 = 1;
-    _DAT_6b480014 = 0xc8bb0001;
-    DAT_6b480010 = 2;
-    _DAT_6b48001c = 0xc8430001;
-    DAT_6b480018 = 3;
+  puVar1 = _DAT_0001ca54;
+  uVar2 = 0;
+  if (*(int *)(_DAT_0001ca54 + 4) == 0) {
+    *_DAT_0001ca54 = 0;
+    *(undefined4 *)(puVar1 + 4) = _DAT_0001ca58;
+    *(undefined4 *)(puVar1 + 0xc) = _DAT_0001ca5c;
+    puVar1[8] = 1;
+    *(undefined4 *)(puVar1 + 0x14) = _DAT_0001ca60;
+    puVar1[0x10] = 2;
+    *(undefined4 *)(puVar1 + 0x1c) = _DAT_0001ca64;
+    puVar1[0x18] = 3;
   }
   do {
-    if ((byte)(&DAT_6b480000)[uVar1 * 8] == param_1) {
-                    /* WARNING: Could not emulate address calculation at 0x003e12b6 */
+    if ((byte)puVar1[uVar2 * 8] == param_1) {
+                    /* WARNING: Could not recover jumptable at 0x0001c9fe. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-      (**(code **)(&DAT_6b480004 + uVar1 * 8))();
+      (**(code **)(puVar1 + uVar2 * 8 + 4))();
       return;
     }
-    uVar1 = uVar1 + 1 & 0xff;
-  } while (uVar1 < 4);
+    uVar2 = uVar2 + 1 & 0xff;
+  } while (uVar2 < 4);
   return;
 }

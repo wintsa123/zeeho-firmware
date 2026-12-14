@@ -1,65 +1,73 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x530bc，在使能条件下申请类型 0xff、长度 0x32 的消息，填写 0x8d 和子类型 4 并附加统计数据。
 // 名称：FUN_0011873c
 // 地址：0x11873c
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x530bc 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0011873c(int param_1)
 
 {
-  undefined1 uVar1;
-  int local_18;
+  undefined1 *puVar1;
+  int iVar2;
+  undefined1 uVar3;
+  int iStack_18;
 
-  if (DAT_00057808 << 0x1b < 0) {
-    (*(code *)Elf32_Ehdr_00010000.e_ident_magic_str)(0xff,0x32);
-    if (local_18 != 0) {
-      *(undefined1 *)(local_18 + 2) = 0x8d;
-      *(undefined1 *)(local_18 + 3) = 4;
-      *(undefined1 *)(local_18 + 4) = 0;
-      *(undefined1 *)(local_18 + 5) = 0x2e;
-      thunk_EXT_FUN_100baa98(local_18 + 6,param_1 + 0x180);
-      *(undefined1 *)(local_18 + 0xc) = *(undefined1 *)(param_1 + 0x1f2);
-      *(undefined1 *)(local_18 + 0xd) = *(undefined1 *)(param_1 + 499);
-      *(undefined1 *)(local_18 + 0xe) = (undefined1)DAT_00058f5c;
-      *(undefined1 *)(local_18 + 0xf) = DAT_00058f5c._1_1_;
-      *(undefined1 *)(local_18 + 0x10) = DAT_00058f5c._2_1_;
-      *(undefined1 *)(local_18 + 0x11) = DAT_00058f5c._3_1_;
-      *(undefined1 *)(local_18 + 0x12) = *(undefined1 *)(param_1 + 0x105);
-      uVar1 = (*(code *)0x6400656d)(*(undefined4 *)(param_1 + 0xd0));
-      *(undefined1 *)(local_18 + 0x13) = uVar1;
-      *(undefined1 *)(local_18 + 0x14) = (undefined1)DAT_00058f60;
-      *(undefined1 *)(local_18 + 0x15) = DAT_00058f60._1_1_;
-      *(undefined1 *)(local_18 + 0x16) = 0x7b;
-      *(undefined1 *)(local_18 + 0x17) = 0x44;
-      *(undefined1 *)(local_18 + 0x18) = 0xd3;
-      *(undefined1 *)(local_18 + 0x19) = 0x48;
-      *(undefined1 *)(local_18 + 0x1a) = 0xf8;
-      *(undefined1 *)(local_18 + 0x1b) = 0x31;
-      *(undefined1 *)(local_18 + 0x1c) = DAT_00058f98;
-      *(undefined1 *)(local_18 + 0x1d) = 0xb3;
-      *(undefined1 *)(local_18 + 0x1e) = 0x20;
-      *(undefined1 *)(local_18 + 0x1f) = 0xe8;
-      *(undefined1 *)(local_18 + 0x20) = DAT_00058f9c;
-      *(undefined1 *)(local_18 + 0x21) = 0xdb;
-      *(undefined1 *)(local_18 + 0x22) = 0;
-      *(undefined1 *)(local_18 + 0x23) = 0x65;
-      *(undefined1 *)(local_18 + 0x24) = DAT_00058fa0;
-      *(undefined1 *)(local_18 + 0x25) = 0x78;
-      *(undefined1 *)(local_18 + 0x26) = 0x12;
-      *(undefined1 *)(local_18 + 0x27) = 0x80;
-      *(undefined1 *)(local_18 + 0x28) = DAT_00058fa4;
-      *(undefined1 *)(local_18 + 0x29) = 0;
-      *(undefined1 *)(local_18 + 0x2a) = 0;
-      *(undefined1 *)(local_18 + 0x2b) = 0x80;
-      *(undefined1 *)(local_18 + 0x2c) = DAT_00058fa8;
-      *(undefined1 *)(local_18 + 0x2d) = 0xa0;
-      *(undefined1 *)(local_18 + 0x2e) = 0;
-      *(undefined1 *)(local_18 + 0x2f) = 0xb0;
-      *(undefined1 *)(local_18 + 0x30) = DAT_00058f8c;
-      *(undefined1 *)(local_18 + 0x31) = 0x32;
-      *(undefined1 *)(local_18 + 0x32) = 0x40;
-      *(undefined1 *)(local_18 + 0x33) = 0x32;
-      (*(code *)Elf32_Ehdr_00010000.e_ident_magic_str)();
+  if (*_DAT_00053408 << 0x1b < 0) {
+    (*(code *)*_DAT_0005340c)(0xff,0x32);
+    if (iStack_18 != 0) {
+      *(undefined1 *)(iStack_18 + 2) = 0x8d;
+      *(undefined1 *)(iStack_18 + 3) = 4;
+      *(undefined1 *)(iStack_18 + 4) = 0;
+      *(undefined1 *)(iStack_18 + 5) = 0x2e;
+      func_0x000556ec(iStack_18 + 6,param_1 + 0x180);
+      *(undefined1 *)(iStack_18 + 0xc) = *(undefined1 *)(param_1 + 0x1f2);
+      puVar1 = _DAT_000533f8;
+      *(undefined1 *)(iStack_18 + 0xd) = *(undefined1 *)(param_1 + 499);
+      *(undefined1 *)(iStack_18 + 0xe) = *puVar1;
+      *(undefined1 *)(iStack_18 + 0xf) = puVar1[1];
+      *(undefined1 *)(iStack_18 + 0x10) = puVar1[2];
+      *(undefined1 *)(iStack_18 + 0x11) = puVar1[3];
+      *(undefined1 *)(iStack_18 + 0x12) = *(undefined1 *)(param_1 + 0x105);
+      uVar3 = (*(code *)*_DAT_00053410)(*(undefined4 *)(param_1 + 0xd0));
+      *(undefined1 *)(iStack_18 + 0x13) = uVar3;
+      *(undefined1 *)(iStack_18 + 0x14) = puVar1[4];
+      *(undefined1 *)(iStack_18 + 0x15) = puVar1[5];
+      iVar2 = _DAT_00053414;
+      *(undefined1 *)(iStack_18 + 0x16) = *(undefined1 *)(_DAT_00053414 + 6);
+      *(undefined1 *)(iStack_18 + 0x17) = *(undefined1 *)(iVar2 + 7);
+      *(undefined1 *)(iStack_18 + 0x18) = *(undefined1 *)(iVar2 + 8);
+      *(undefined1 *)(iStack_18 + 0x19) = *(undefined1 *)(iVar2 + 10);
+      *(undefined1 *)(iStack_18 + 0x1a) = *(undefined1 *)(iVar2 + 9);
+      puVar1 = _DAT_000533ec;
+      *(undefined1 *)(iStack_18 + 0x1b) = *(undefined1 *)(iVar2 + 0xb);
+      *(undefined1 *)(iStack_18 + 0x1c) = puVar1[0xc];
+      *(undefined1 *)(iStack_18 + 0x1d) = puVar1[0xd];
+      *(undefined1 *)(iStack_18 + 0x1e) = puVar1[0xe];
+      *(undefined1 *)(iStack_18 + 0x1f) = puVar1[0xf];
+      *(undefined1 *)(iStack_18 + 0x20) = puVar1[0x10];
+      *(undefined1 *)(iStack_18 + 0x21) = puVar1[0x11];
+      *(undefined1 *)(iStack_18 + 0x22) = puVar1[0x12];
+      *(undefined1 *)(iStack_18 + 0x23) = puVar1[0x13];
+      *(undefined1 *)(iStack_18 + 0x24) = puVar1[0x14];
+      *(undefined1 *)(iStack_18 + 0x25) = puVar1[0x15];
+      *(undefined1 *)(iStack_18 + 0x26) = puVar1[0x16];
+      *(undefined1 *)(iStack_18 + 0x27) = puVar1[0x17];
+      *(undefined1 *)(iStack_18 + 0x28) = puVar1[0x18];
+      *(undefined1 *)(iStack_18 + 0x29) = puVar1[0x19];
+      *(undefined1 *)(iStack_18 + 0x2a) = puVar1[0x1a];
+      *(undefined1 *)(iStack_18 + 0x2b) = puVar1[0x1b];
+      *(undefined1 *)(iStack_18 + 0x2c) = puVar1[0x1c];
+      *(undefined1 *)(iStack_18 + 0x2d) = puVar1[0x1d];
+      *(undefined1 *)(iStack_18 + 0x2e) = puVar1[0x1e];
+      *(undefined1 *)(iStack_18 + 0x2f) = puVar1[0x1f];
+      *(undefined1 *)(iStack_18 + 0x30) = *puVar1;
+      *(undefined1 *)(iStack_18 + 0x31) = puVar1[1];
+      *(undefined1 *)(iStack_18 + 0x32) = puVar1[2];
+      *(undefined1 *)(iStack_18 + 0x33) = puVar1[3];
+      (*(code *)*_DAT_00053418)();
     }
   }
   return;

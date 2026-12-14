@@ -1,8 +1,11 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：BW2231 内嵌 QCA 补丁 0x217fa，申请 0x8c 字节工作区，经回调填充候选项后遍历计算限制值，最后经表槽回收缓冲。
 // 名称：FUN_000a9f6e
 // 地址：0xa9f6e
 // 组件：libbt-ipc.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// BW2231 内嵌 QCA 补丁 0x217fa 独立重导。绝对地址使用载荷坐标，未定型寄存器和栈参数仍需复核。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_000a9f6e(int param_1,undefined4 param_2)
 
@@ -23,12 +26,12 @@ undefined4 FUN_000a9f6e(int param_1,undefined4 param_2)
   uint uVar13;
   uint uVar14;
 
-  pbVar5 = (byte *)(*(code *)0)(0x8c);
+  pbVar5 = (byte *)(*(code *)*_DAT_00021978)(0x8c);
   if (pbVar5 != (byte *)0x0) {
     uVar13 = 0;
     cVar4 = '\x14';
     uVar12 = 0;
-    (*(code *)0x4c)(pbVar5,*(undefined4 *)(param_1 + 0xc),param_2);
+    (*(code *)*_DAT_0002197c)(pbVar5,*(undefined4 *)(param_1 + 0xc),param_2);
     uVar9 = (uint)*pbVar5;
     if (uVar9 != 0) {
       puVar8 = (ushort *)(pbVar5 + 4);
@@ -58,7 +61,7 @@ undefined4 FUN_000a9f6e(int param_1,undefined4 param_2)
           if (uVar2 != 0) {
             uVar3 = *(ushort *)(pbVar5 + uVar9 * 6 + 2);
             do {
-              thunk_EXT_FUN_10097f84(uVar3 + uVar14,uVar11);
+              func_0x00027280(uVar3 + uVar14,uVar11);
               for (uVar7 = (uint)extraout_r1; uVar7 < uVar6; uVar7 = uVar11 + uVar7 & 0xffff) {
                 uVar13 = uVar13 | 1 << (uVar7 & 0xff);
               }
@@ -101,7 +104,7 @@ undefined4 FUN_000a9f6e(int param_1,undefined4 param_2)
       cVar4 = '\x04';
     }
     if (pbVar5 != (byte *)0x0) {
-      (*(code *)0x345)();
+      (*(code *)*_DAT_00021980)();
     }
     if ('\x05' < cVar4) {
       return 5;

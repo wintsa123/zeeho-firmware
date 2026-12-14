@@ -1,21 +1,25 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6574 补丁 0x24174，调用原处理并清除位图，初始化表计数、容量和默认长度 0x1b、0x148。
 // 名称：FUN_003f530e
 // 地址：0x3f530e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6574 补丁 0x24174 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003f530e(void)
 
 {
-  thunk_EXT_FUN_b4031002();
-  FUN_003f521e(0,0x2da40000);
-  DAT_6ddc0008 = 0;
-  _DAT_6ba40008 = 0xffffffff;
-  DAT_06fa0007 = 0;
-  DAT_06fa0006 = 0x40;
-  _DAT_06fc0000 = 0x1b;
-  _DAT_7a380000 = 0x148;
+  int iVar1;
+
+  func_0x000260e8();
+  FUN_003f521e(0,_DAT_0002440c);
+  *(undefined1 *)(_DAT_00024410 + 8) = 0;
+  *(undefined4 *)(_DAT_000243e4 + 8) = 0xffffffff;
+  iVar1 = _DAT_00024414;
+  *(undefined1 *)(_DAT_00024414 + 5) = 0;
+  *(undefined1 *)(iVar1 + 4) = 0x40;
+  *_DAT_00024418 = 0x1b;
+  *_DAT_0002441c = 0x148;
   return;
 }

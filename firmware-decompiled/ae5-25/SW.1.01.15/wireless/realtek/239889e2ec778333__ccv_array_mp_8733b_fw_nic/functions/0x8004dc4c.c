@@ -1,31 +1,26 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x8020184c 的字，写入 v1+0x0 指向的字，比较 s0 与 256，调用 0x8004dbf4。
 // 名称：FUN_8004dc4c
 // 地址：0x8004dc4c
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004dc4c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
 {
   int iVar1;
-  uint uVar2;
-  code *UNRECOVERED_JUMPTABLE;
 
-  iVar1 = _DAT_80204368 * 0x10;
-  *(undefined4 *)(iVar1 + DAT_80201850) = *DAT_8020184c;
-  *(undefined4 *)(iVar1 + DAT_80201854) = param_1;
-  *(undefined4 *)(iVar1 + DAT_80201858) = param_2;
-  *(undefined4 *)(iVar1 + DAT_8020185c) = param_3;
-  uVar2 = _DAT_80204368 + 1;
-  if ((uVar2 != 0x100) && (_DAT_80204368 = uVar2 ^ 0x200, _DAT_80204368 == 0)) {
-    FUN_8004dbf4(0x11,1);
-    uVar2 = _DAT_80204368;
+  iVar1 = iRam80204368 * 0x10;
+  *(undefined4 *)(iVar1 + iRam80201850) = *puRam8020184c;
+  *(undefined4 *)(iVar1 + iRam80201854) = param_1;
+  *(undefined4 *)(iVar1 + iRam80201858) = param_2;
+  *(undefined4 *)(iVar1 + iRam8020185c) = param_3;
+  iRam80204368 = iRam80204368 + 1;
+  if (iRam80204368 == 0x100) {
+    FUN_8004dbf4(0x10,1);
   }
-  _DAT_80204368 = uVar2;
-                    /* WARNING: Could not recover jumptable at 0x8004dcd0. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  else if (iRam80204368 == 0x200) {
+    FUN_8004dbf4(0x11,1);
+    iRam80204368 = 0;
+  }
   return;
 }

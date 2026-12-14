@@ -1,15 +1,13 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：通过 0x80207270 的函数指针执行一次无显式实参的回调，随后从栈中恢复返回地址。
 // 名称：FUN_80108dd8
 // 地址：0x80108dd8
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Control flow encountered bad instruction data */
-
+// 执行地址 0x80038dd8。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_80108dd8(void)
 
 {
-  (*DAT_80207270)();
-                    /* WARNING: Bad instruction - Truncating control flow here */
-  halt_baddata();
+  (*pcRam80207270)();
+  return;
 }

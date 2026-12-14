@@ -1,40 +1,45 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x26eb4，从输入 +6 解析最多五组编号与值，小于 0x36 的编号用于更新配置，0x1a 与 0x16 有额外处理。
 // 名称：FUN_003fda52
 // 地址：0x3fda52
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x26eb4 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003fda52(int param_1)
 
 {
   byte *pbVar1;
   char cVar2;
-  byte *pbVar3;
-  uint uVar4;
-  byte bVar5;
+  int iVar3;
+  byte *pbVar4;
+  uint uVar5;
+  byte bVar6;
 
-  cVar2 = DAT_4dcd001d;
-  bVar5 = 0;
-  pbVar3 = (byte *)(param_1 + 6);
-  if ((DAT_b9a0001d != '\0') && (DAT_3f840003 == '\0')) {
+  iVar3 = _DAT_00026fdc;
+  bVar6 = 0;
+  pbVar4 = (byte *)(param_1 + 6);
+  if ((*(char *)(_DAT_00026fc0 + 0x1c) != '\0') && (*(char *)(_DAT_00026fc4 + 2) == '\0')) {
+    cVar2 = *(char *)(_DAT_00026fe0 + 0x18);
     do {
-      uVar4 = (uint)*pbVar3;
-      pbVar1 = pbVar3 + 1;
-      pbVar3 = pbVar3 + 2;
-      if (uVar4 == 0xff) {
+      uVar5 = (uint)*pbVar4;
+      pbVar1 = pbVar4 + 1;
+      pbVar4 = pbVar4 + 2;
+      if (uVar5 == 0xff) {
         return;
       }
-      if (uVar4 < 0x36) {
-        *(byte *)(uVar4 + 0x7f3002a5) = *pbVar1;
-        if (uVar4 == 0x1a) {
-          DAT_7f3002bf = 0x7b;
+      if (uVar5 < 0x36) {
+        *(byte *)(iVar3 + uVar5 + 0x2a4) = *pbVar1;
+        if (uVar5 == 0x1a) {
+          *(undefined1 *)(iVar3 + 0x2be) = 0x7b;
         }
-        else if ((uVar4 == 0x16) && (cVar2 == '\x02')) {
-          DAT_7f3002bb = 0xbe;
+        else if ((uVar5 == 0x16) && (cVar2 == '\x02')) {
+          *(undefined1 *)(iVar3 + 0x2ba) = 0xbe;
         }
       }
-      bVar5 = bVar5 + 1;
-    } while (bVar5 < 5);
+      bVar6 = bVar6 + 1;
+    } while (bVar6 < 5);
   }
   return;
 }

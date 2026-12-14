@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA1023 补丁 0x1e6a0，筛选地址类型及最高两位，组装地址的三字节片段供回调计算，比对返回的三个字节后给出匹配结果。
 // 名称：FUN_000d1a3c
 // 地址：0xd1a3c
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA1023 补丁 0x1e6a0 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_000d1a3c(int param_1,int param_2)
@@ -11,40 +12,40 @@ undefined4 FUN_000d1a3c(int param_1,int param_2)
 {
   int iVar1;
   undefined4 uVar2;
-  undefined4 local_50;
-  undefined4 local_4c;
-  undefined4 local_48;
-  int local_44;
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  undefined4 uStack_48;
+  int iStack_44;
   undefined1 auStack_40 [13];
-  char local_33;
-  char local_32;
-  char local_31;
-  char local_30;
-  char local_2f;
-  char local_2e;
-  undefined1 local_2d;
-  undefined1 local_2c;
-  undefined1 local_2b;
+  char cStack_33;
+  char cStack_32;
+  char cStack_31;
+  char cStack_30;
+  char cStack_2f;
+  char cStack_2e;
+  undefined1 uStack_2d;
+  undefined1 uStack_2c;
+  undefined1 uStack_2b;
   undefined1 auStack_28 [16];
-  int local_18;
+  int iStack_18;
 
-  iVar1 = FUN_000191da;
-  local_18 = FUN_000191da;
+  iVar1 = *_DAT_0001e75c;
   uVar2 = 0;
+  iStack_18 = iVar1;
   if ((*(char *)(param_1 + 5) == '\x01') && (*(byte *)(param_1 + 0xb) >> 6 == 1)) {
-    thunk_EXT_FUN_10099b0a(&local_30,param_1 + 6);
-    local_48 = 0;
-    local_4c = 0;
-    local_50 = 0;
-    local_44 = (uint)CONCAT21(CONCAT11(local_2d,local_2c),local_2b) << 8;
-    (*(code *)0x68634253)(auStack_28,param_2 + 6,0x10);
-    (*(code *)0x61313637)(auStack_40,&local_50,auStack_28);
-    if ((local_31 == local_30) && ((local_32 == local_2f && (local_33 == local_2e)))) {
+    func_0x00025ab8(&cStack_30,param_1 + 6);
+    uStack_48 = 0;
+    uStack_4c = 0;
+    uStack_50 = 0;
+    iStack_44 = (uint)CONCAT21(CONCAT11(uStack_2d,uStack_2c),uStack_2b) << 8;
+    (*(code *)*_DAT_0001e764)(auStack_28,param_2 + 6,0x10);
+    (*(code *)*_DAT_0001e768)(auStack_40,&uStack_50,auStack_28);
+    if ((cStack_31 == cStack_30) && ((cStack_32 == cStack_2f && (cStack_33 == cStack_2e)))) {
       uVar2 = 1;
     }
   }
-  if (local_18 != iVar1) {
-    thunk_EXT_FUN_10000cc6();
+  if (iStack_18 != iVar1) {
+    func_0x00025944();
   }
   return uVar2;
 }

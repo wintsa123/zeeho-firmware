@@ -1,58 +1,62 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x22572，遍历两组上下文，分别以长度 0x38 和 0x4c 交给同一处理入口，清理 0x28 字节表项与全局标志。
 // 名称：FUN_000e7bf2
 // 地址：0xe7bf2
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x22572 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000e7bf2(void)
 
 {
   int iVar1;
-  undefined4 *puVar2;
-  uint uVar3;
-  undefined4 *puVar4;
+  undefined4 uVar2;
+  undefined4 *puVar3;
+  uint uVar4;
+  undefined4 uVar5;
 
-  (*(code *)0x14eb9)(0x20);
-  uVar3 = 0;
+  (*(code *)*_DAT_000226b4)(0x20);
+  iVar1 = _DAT_00022674;
+  uVar4 = 0;
   do {
-    puVar2 = (undefined4 *)&LAB_0001ad30;
-    puVar4 = (undefined4 *)0x1b530;
+    uVar2 = _DAT_0002266c;
+    uVar5 = _DAT_00022688;
     while( true ) {
-      thunk_EXT_FUN_100b854a(puVar2,0x38);
-      thunk_EXT_FUN_100b854a(puVar4,0x4c);
-      iVar1 = uVar3 * 0x28;
-      *(undefined4 *)(iVar1 + 0x260) = 0;
-      *(undefined4 *)(iVar1 + 0x264) = 0;
-      *(undefined4 *)(iVar1 + 0x268) = 0;
-      *(undefined4 *)(iVar1 + 0x26c) = 0;
-      *(undefined4 *)(iVar1 + 0x270) = 0;
-      *(undefined4 *)(iVar1 + 0x274) = 0;
-      *(undefined4 *)(iVar1 + 0x278) = 0;
-      *(undefined4 *)(iVar1 + 0x27c) = 0;
-      *(undefined4 *)(iVar1 + 0x280) = 0;
-      uVar3 = uVar3 + 1 & 0xff;
-      *(undefined4 *)(iVar1 + 0x284) = 0;
-      if (1 < uVar3) {
-        thunk_EXT_FUN_100b854a(0x10f4,0x24b8);
-        thunk_EXT_FUN_100b854a(&LAB_0001ad68,0x7c8);
-        _DAT_00057a18 = 0;
-        DAT_00057a1c = 0;
-        DAT_00057a20 = 0;
-        _DAT_00057a24 = 0;
-        DAT_00057a28 = 0;
-        DAT_00057a2c = 0;
-        DAT_00057a30 = 0;
-        _DAT_00057a34 = 0;
-        (*(code *)0x72657669)();
-        (*(code *)0x7273435f)();
-        DAT_000572e4 = 0;
+      func_0x00020c80(uVar2,0x38);
+      func_0x00020c80(uVar5,0x4c);
+      puVar3 = (undefined4 *)(uVar4 * 0x28 + iVar1);
+      *puVar3 = 0;
+      puVar3[1] = 0;
+      puVar3[2] = 0;
+      puVar3[3] = 0;
+      puVar3[4] = 0;
+      puVar3[5] = 0;
+      puVar3[6] = 0;
+      puVar3[7] = 0;
+      puVar3[8] = 0;
+      uVar4 = uVar4 + 1 & 0xff;
+      puVar3[9] = 0;
+      if (1 < uVar4) {
+        func_0x00020c80(_DAT_000226d4,_DAT_000226d0);
+        func_0x00020c80(_DAT_000226d8,0x7c8);
+        puVar3 = _DAT_00022694;
+        *_DAT_00022694 = 0;
+        puVar3[1] = 0;
+        puVar3[2] = 0;
+        puVar3[3] = 0;
+        puVar3[4] = 0;
+        puVar3[5] = 0;
+        puVar3[6] = 0;
+        puVar3[7] = 0;
+        (*(code *)*_DAT_000226ac)();
+        (*(code *)*_DAT_000226b0)();
+        *_DAT_0002269c = 0;
         return;
       }
-      if (uVar3 == 0) break;
-      puVar2 = &DAT_00057a38;
-      puVar4 = &DAT_00057a70;
+      if (uVar4 == 0) break;
+      uVar2 = _DAT_00022680;
+      uVar5 = _DAT_00022684;
     }
   } while( true );
 }

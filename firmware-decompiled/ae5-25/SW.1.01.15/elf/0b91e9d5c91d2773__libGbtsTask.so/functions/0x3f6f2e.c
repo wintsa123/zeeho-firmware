@@ -1,12 +1,13 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6574 补丁 0x25d94 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x1004e82e，透传其余参数寄存器。
 // 名称：thunk_EXT_FUN_b4031004
 // 地址：0x3f6f2e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Thumb 补丁跳板，按栈与常量地址修正 Ghidra 伪 C
 
+// 原自动名称来自宿主坐标。载荷中的实际跳转由 0x25d9c 的常量决定，原型未恢复。
 void thunk_EXT_FUN_b4031004(undefined4 param_1)
-
 {
-  (*(code *)&LAB_b4031004)(param_1);
+  // 栈和 r0 在 POP 时恢复，r1 至 r3 及 LR 原样传递。
+  (*(code *)0x1004e82f)(param_1);
   return;
 }

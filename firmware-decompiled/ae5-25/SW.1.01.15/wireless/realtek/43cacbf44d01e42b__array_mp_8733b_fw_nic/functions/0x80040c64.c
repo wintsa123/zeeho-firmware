@@ -1,31 +1,28 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：配置 CCK 收发。参数二为 1 或 2 时分别用 0、1 更新 0x2a24 和 0x2a00 的相应掩码，随后调用本地收尾例程。
 // 名称：FUN_80040c64
 // 地址：0x80040c64
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80040cd8) overlaps instruction at (ram,0x80040cd6)
-    */
-
-void FUN_80040c64(undefined4 param_1,uint param_2)
+void FUN_80040c64(int param_1,char param_2)
 
 {
-  code *pcVar1;
-  uint uVar2;
-  code *UNRECOVERED_JUMPTABLE;
+  undefined4 uVar1;
 
-  uVar2 = param_2 & 0xff ^ 1;
-  pcVar1 = (code *)FUN_8005062c(s_CCK_TRX_Setting_80202954);
-  if (uVar2 == 0) {
-    pcVar1 = (code *)(*DAT_802004b0)(0x2a24,0x2000,0);
+  if ((uRam802017e8 & *(uint *)(param_1 + 0x10)) != 0) {
+    FUN_8005062c(0x80202954);
   }
-  else if ((param_2 & 0xff) == 2) {
-    pcVar1 = (code *)(*DAT_802004b0)(0x2a24,0x2000,1);
+  if (param_2 == '\x01') {
+    (*pcRam802004b0)(0x2a24,0x2000,0);
+    uVar1 = 0;
   }
-  (*pcVar1)(param_1);
-  FUN_80055030();
-                    /* WARNING: Could not recover jumptable at 0x80040ce6. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  else {
+    if (param_2 != '\x02') goto LAB_80040cd8;
+    (*pcRam802004b0)(0x2a24,0x2000,1);
+    uVar1 = 1;
+  }
+  (*pcRam802004b0)(0x2a00,2,uVar1);
+LAB_80040cd8:
+  FUN_80055030(param_1);
   return;
 }

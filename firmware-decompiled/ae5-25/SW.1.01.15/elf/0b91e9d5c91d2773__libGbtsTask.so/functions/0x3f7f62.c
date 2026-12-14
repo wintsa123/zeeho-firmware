@@ -1,8 +1,11 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x213c4，先取得原始上限，另一查询非零时再取按模式折半的候选值，两者取较小值返回。
 // 名称：FUN_003f7f62
 // 地址：0x3f7f62
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x213c4 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 uint FUN_003f7f62(void)
 
@@ -11,11 +14,11 @@ uint FUN_003f7f62(void)
   int iVar2;
   uint uVar3;
 
-  uVar1 = thunk_EXT_FUN_b4031004();
+  uVar1 = func_0x0005541c();
   iVar2 = FUN_00400bf8();
   if (iVar2 != 0) {
     uVar3 = FUN_00400bfe();
-    if (DAT_7a18000c != '\0') {
+    if (*(char *)(_DAT_000214f4 + 0xc) != '\0') {
       uVar3 = uVar3 >> 1;
     }
     if (uVar3 < uVar1) {

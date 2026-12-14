@@ -1,38 +1,39 @@
-// 功能：功能未能确认；检查 param_1 与掩码 0xff 按位与的结果是否为零。
+// 功能：检查 0xff7e 对应位，从 0xff80 至 0xff83 选择一对字段拼接长度。按 0x400 步长选源区，复制到第二参数并返回长度。
 // 名称：FUN_80104e04
 // 地址：0x80104e04
 // 组件：array_mp_8821c_fw_spic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-void FUN_80104e04(uint param_1,undefined1 *param_2)
+// 执行地址 0x80034e04。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
+ushort FUN_80104e04(uint param_1,byte *param_2)
 
 {
-  int extraout_v1;
-  undefined1 *puVar1;
-  undefined4 uVar2;
-  undefined1 *puVar3;
-  undefined8 uVar4;
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  byte *pbVar4;
+  undefined4 uVar5;
+  byte *pbVar6;
 
-  FUN_800326d8(0,0xff7e);
-  if ((extraout_v1 >> (param_1 & 0x1f) & 1U) != 0) {
+  iVar1 = FUN_801026d8(0,0xff7e);
+  uVar2 = 0;
+  if ((iVar1 >> (param_1 & 0x1f) & 1U) != 0) {
     if ((param_1 & 0xff) == 0) {
-      FUN_800326d8(0,0xff80);
-      uVar2 = 0xff81;
+      uVar2 = FUN_801026d8(0,0xff80);
+      uVar5 = 0xff81;
     }
     else {
-      FUN_800326d8(0,0xff82);
-      uVar2 = 0xff83;
+      uVar2 = FUN_801026d8(0,0xff82);
+      uVar5 = 0xff83;
     }
-    uVar4 = FUN_800326d8(0,uVar2);
-    puVar3 = (undefined1 *)((param_1 & 0xff) * 0x400 + _DAT_800373a4);
-    puVar1 = puVar3 + ((uint)((ulonglong)uVar4 >> 0x20) & (uint)uVar4 & 0xff) * 0x100;
-    for (; puVar3 != puVar1; puVar3 = puVar3 + 1) {
-      *param_2 = *puVar3;
+    uVar3 = FUN_801026d8(0,uVar5);
+    uVar2 = (uVar3 & 0xf) << 8 | uVar2 & 0xffff;
+    pbVar6 = (byte *)((param_1 & 0xff) * 0x400 + iRam800373a4);
+    pbVar4 = pbVar6 + uVar2;
+    for (; pbVar6 != pbVar4; pbVar6 = pbVar6 + 1) {
+      *param_2 = *pbVar6;
       param_2 = param_2 + 1;
     }
   }
-                    /* WARNING: Treating indirect jump as return */
-  return;
+  return (ushort)uVar2;
 }

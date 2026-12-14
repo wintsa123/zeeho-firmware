@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x334cc，每轮从两个输入各取一对值，按第三和第四参数加权累加，右移八位保留余量并交错写回。
 // 名称：FUN_0040a06a
 // 地址：0x40a06a
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x334cc 独立重导。正文中的绝对地址按内层镜像解释。
 uint FUN_0040a06a(byte *param_1,byte *param_2,int param_3,int param_4,int param_5,int param_6)
 
 {

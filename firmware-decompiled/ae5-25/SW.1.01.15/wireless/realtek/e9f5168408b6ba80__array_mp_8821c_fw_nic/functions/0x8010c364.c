@@ -1,28 +1,26 @@
-// 功能：功能未能确认；可见对 func_0x8003c030、func_0x8003bffc 的调用。
+// 功能：功能未能确认。读取 0x80207278 的字，写入 a0+0x0 指向的字节，按 v0 是否为零选择路径，调用 0x8010c030。
 // 名称：FUN_8010c364
 // 地址：0x8010c364
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x8003c364。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_8010c364(void)
 
 {
   undefined1 uVar1;
-  int extraout_v1;
-  undefined8 uVar2;
+  byte bVar2;
 
-  (*DAT_80207278)(0xff,0xff,0x22);
-  if ((*(byte *)(extraout_v1 + 0x44d2) & 2) != 0) {
-    *_DAT_8003e728 = *_DAT_8003e728 | 0x40;
-    *(undefined1 *)(extraout_v1 + 0x44d5) = 3;
+  (*pcRam80207278)(0xff,0xff,0x22);
+  if ((bRam802044d2 & 2) != 0) {
+    *pbRam8003e728 = *pbRam8003e728 | 0x40;
+    uRam802044d5 = 3;
   }
-  uVar1 = DAT_8020837e;
-  if ((DAT_8020837c & 2) != 0) {
-    uVar2 = func_0x8003c030(DAT_8020837e);
-    DAT_80208396 = func_0x8003bffc(uVar1,((uint)((ulonglong)uVar2 >> 0x20) | (uint)uVar2) & 0xff);
+  uVar1 = uRam8020837e;
+  if ((bRam8020837c & 2) != 0) {
+    bVar2 = FUN_8010c030(uRam8020837e);
+    FUN_8010bffc(uVar1,bVar2 | 0x40);
+    uRam80208396 = 3;
   }
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

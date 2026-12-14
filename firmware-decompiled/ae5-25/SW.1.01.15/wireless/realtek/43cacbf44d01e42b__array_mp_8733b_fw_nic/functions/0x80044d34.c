@@ -1,23 +1,16 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80206d97 的字节，比较 v0 与 8，调用 0x80042718。
 // 名称：FUN_80044d34
 // 地址：0x80044d34
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x80044d52) overlaps instruction at (ram,0x80044d4e)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80044d34(void)
 
 {
-  code *UNRECOVERED_JUMPTABLE;
+  int iVar1;
 
-  if ((DAT_80206d97 == '\0') || (DAT_80206d97 == '\b')) {
-    FUN_80042718();
+  if (((cRam80206d97 == '\0') || (cRam80206d97 == '\b')) && (iVar1 = FUN_80042718(), iVar1 == 1)) {
+    FUN_80044c08();
   }
-  FUN_80044c08();
-                    /* WARNING: Could not recover jumptable at 0x80044d56. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

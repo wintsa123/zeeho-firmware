@@ -1,23 +1,15 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x802046c4 的字，按比较结果决定是否转到 0x8004724c。
 // 名称：FUN_80047214
 // 地址：0x80047214
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8004724c) overlaps instruction at (ram,0x8004724a)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-undefined8 FUN_80047214(void)
+bool FUN_80047214(void)
 
 {
-  undefined *puVar1;
-
-  puVar1 = _DAT_802046c4;
-  if (((*(ushort *)(_DAT_802046c4 + 0x12) < 0xfff0) &&
-      (puVar1 = (undefined *)(uint)*(ushort *)(_DAT_802046c4 + 0x22), puVar1 < (undefined *)0xfff0))
-     && (puVar1 = &DAT_80200000, _DAT_8020484c <= DAT_8020182c)) {
-    return CONCAT44(_DAT_80204850,1);
+  if (((*(ushort *)(iRam802046c4 + 0x12) < 0xfff0) && (*(ushort *)(iRam802046c4 + 0x22) < 0xfff0))
+     && (uRam8020484c <= uRam8020182c)) {
+    return uRam8020182c < uRam80204850;
   }
-  return CONCAT44(puVar1,1);
+  return true;
 }

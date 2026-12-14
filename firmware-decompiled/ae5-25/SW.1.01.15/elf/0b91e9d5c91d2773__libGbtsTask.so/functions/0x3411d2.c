@@ -1,11 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x1fcb4 MD5Final，补齐 MD5 最后一块，附加八字节原始长度并编码四字状态得到 16 字节结果。
 // 名称：FUN_003411d2
 // 地址：0x3411d2
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x2fcb4。
 void FUN_003411d2(uint *param_1,undefined4 param_2)
 
 {
@@ -20,9 +19,9 @@ void FUN_003411d2(uint *param_1,undefined4 param_2)
   else {
     iVar2 = 0x78 - uVar1;
   }
-  FUN_003282dc(auStack_20,param_1);
-  FUN_00327ab4(param_1,_DAT_0b441202,iVar2);
-  FUN_00327ab8(param_1,auStack_20,8);
-  FUN_003282e0(param_2,param_1 + 2,0x10);
+  MD5Encode(auStack_20,param_1);
+  MD5Update(param_1,PADDING,iVar2);
+  MD5Update(param_1,auStack_20,8);
+  MD5Encode(param_2,param_1 + 2,0x10);
   return;
 }

@@ -1,35 +1,36 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x33a08，把 13 字节输入填入工作区并经 0x142a0 槽转换，用结果前四字节异或更新输出。
 // 名称：FUN_0040a5a6
 // 地址：0x40a5a6
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x33a08 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0040a5a6(byte *param_1,undefined4 param_2,undefined4 param_3)
 
 {
   int iVar1;
-  undefined4 local_28;
-  undefined4 local_24;
-  undefined4 local_20;
-  undefined4 local_1c;
-  int local_18;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  int iStack_18;
 
-  iVar1 = _DAT_05200000;
-  local_18 = _DAT_05200000;
-  local_24 = 0;
-  local_20 = 0;
-  local_1c = 0;
-  local_28 = 1;
-  (*_DAT_7fc80001)((int)&local_28 + 1,0xd,param_2);
-  (*_DAT_42a00000)(&local_28,&local_28,param_3);
-  *param_1 = *param_1 ^ (byte)local_28;
-  param_1[1] = param_1[1] ^ local_28._1_1_;
-  param_1[2] = param_1[2] ^ local_28._2_1_;
-  param_1[3] = param_1[3] ^ local_28._3_1_;
-  if (local_18 != iVar1) {
-    thunk_EXT_FUN_b4031000();
+  iVar1 = *_DAT_00033b60;
+  uStack_24 = 0;
+  uStack_20 = 0;
+  uStack_1c = 0;
+  uStack_28 = 1;
+  iStack_18 = iVar1;
+  (*(code *)*_DAT_00033b6c)((int)&uStack_28 + 1,0xd,param_2);
+  (*(code *)*_DAT_00033b68)(&uStack_28,&uStack_28,param_3);
+  *param_1 = *param_1 ^ (byte)uStack_28;
+  param_1[1] = param_1[1] ^ uStack_28._1_1_;
+  param_1[2] = param_1[2] ^ uStack_28._2_1_;
+  param_1[3] = param_1[3] ^ uStack_28._3_1_;
+  if (iStack_18 != iVar1) {
+    func_0x00055410();
   }
   return;
 }

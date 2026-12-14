@@ -1,17 +1,18 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x2f04e，先调用原处理，首参数为 1 时将 0x40200000 的字段与掩码 0x3fbf 相与。
 // 名称：FUN_000f46ce
 // 地址：0xf46ce
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x2f04e 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000f46ce(int param_1)
 
 {
-  thunk_EXT_FUN_1001fb0a();
+  func_0x000559c8();
   if (param_1 == 1) {
-    _DAT_40200000 = _DAT_40200000 & 0x3fbf;
+    *_DAT_0002f378 = *_DAT_0002f378 & _DAT_0002f37c;
   }
   return;
 }

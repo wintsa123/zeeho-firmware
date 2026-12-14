@@ -1,29 +1,29 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读取 0x802051b6 的字节，比较 v0 与 4，调用 0x8004fb84。
 // 名称：FUN_8004fc50
 // 地址：0x8004fc50
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004fc50(void)
 
 {
-  int iVar1;
-  undefined4 uVar2;
-  code *UNRECOVERED_JUMPTABLE;
+  undefined4 uVar1;
 
-  if (((((DAT_802051b6 & 1) != 0) && (DAT_80206ba5 != '\x04')) && (DAT_80206ba6 != '\x02')) &&
-     ((DAT_802051b6 & 2) == 0)) {
-    iVar1 = (*DAT_80200450)();
-    uVar2 = 0xc;
-    if (iVar1 != 8) {
-      if (iVar1 != 0) goto code_r0x8004fcaa;
-      uVar2 = 4;
+  if ((((bRam802051b6 & 1) != 0) && (cRam80206ba5 != '\x04')) && (cRam80206ba6 != '\x02')) {
+    if ((bRam802051b6 & 2) == 0) {
+      (*pcRam80200450)();
+      uVar1 = 0xc;
+      if (cRam80206ba6 != '\b') {
+        if (cRam80206ba6 != '\0') {
+          return;
+        }
+        uVar1 = 4;
+      }
+      FUN_80043ac0(uVar1,0,0);
     }
-    FUN_80043ac0(uVar2,0,0);
+    else {
+      FUN_8004fb84();
+    }
   }
-code_r0x8004fcaa:
-                    /* WARNING: Could not recover jumptable at 0x8004fcae. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

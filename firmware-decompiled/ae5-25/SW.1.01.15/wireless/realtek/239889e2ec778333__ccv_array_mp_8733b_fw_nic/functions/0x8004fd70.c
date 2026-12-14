@@ -1,65 +1,61 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。读写 0x80206db1 的字节，向 0x80206dac 写入字节，比较 v1 与 4096，调用 0x8004519c。
 // 名称：FUN_8004fd70
 // 地址：0x8004fd70
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004fd70(uint param_1)
 
 {
   ushort uVar1;
-  byte bVar2;
-  code *UNRECOVERED_JUMPTABLE;
-  undefined4 local_20;
-  undefined4 local_1c;
-  undefined2 local_18;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined2 uStack_18;
 
-  local_20 = DAT_80200ea8;
-  local_1c = DAT_80200eac;
-  local_18 = DAT_80200eb0;
-  uVar1 = *(ushort *)((int)&local_20 + (param_1 & 0xff) * 2);
+  param_1 = param_1 & 0xff;
+  uStack_20 = uRam80200ea8;
+  uStack_1c = uRam80200eac;
+  uStack_18 = uRam80200eb0;
+  uVar1 = *(ushort *)((int)&uStack_20 + param_1 * 2);
   if (((uVar1 & 0xff00) == 0x1000) || ((uVar1 & 0xff00) == 0)) {
-    uVar1 = *(ushort *)((uint)*(ushort *)((int)&local_20 + (param_1 & 0xff) * 2) + DAT_80201410);
+    uVar1 = *(ushort *)((uint)*(ushort *)((int)&uStack_20 + param_1 * 2) + iRam80201410);
   }
   else {
-    uVar1 = *(ushort *)((uint)uVar1 + DAT_80201414);
+    uVar1 = *(ushort *)((uint)uVar1 + iRam80201414);
   }
   if ((uVar1 & 0xc000) == 0) {
-    DAT_80206db1 = DAT_80206db1 & 0xfc;
-    goto LAB_8004fee8;
+    bRam80206db1 = bRam80206db1 & 0xfc;
+    return;
   }
   if ((uVar1 & 0x4000) == 0) {
-    bVar2 = DAT_80206db1 & 0xfe;
+    bRam80206db1 = bRam80206db1 & 0xfe;
   }
-  else if ((DAT_802051cf & 0x7f) == 2) {
-    if ((DAT_802051d2 & 1) == 0) {
-LAB_8004fe6e:
-      DAT_80206db1 = DAT_80206db1 | 1;
-      bVar2 = DAT_80206db1;
-    }
-    else {
-      bVar2 = DAT_80206db1;
-      if ((DAT_802051d0 & 0xf0) == 0x10) {
-        bVar2 = DAT_80206db1 | 4;
+  else {
+    if ((bRam802051cf & 0x7f) == 2) {
+      if ((bRam802051d2 & 1) != 0) {
+        if ((bRam802051d0 & 0xf0) == 0x10) {
+          bRam80206db1 = bRam80206db1 | 4;
+          FUN_8004519c(1,0);
+        }
+        goto LAB_8004fe98;
       }
     }
+    else if ((bRam802051d0 & 0xf0) == 0x20) {
+      bRam80206db1 = bRam80206db1 | 1;
+      FUN_80044544(param_1);
+      goto LAB_8004fe98;
+    }
+    bRam80206db1 = bRam80206db1 | 1;
+    (*pcRam802005a0)();
   }
-  else {
-    bVar2 = DAT_80206db1 | 1;
-    if ((DAT_802051d0 & 0xf0) != 0x20) goto LAB_8004fe6e;
-  }
-  DAT_80206db1 = bVar2;
+LAB_8004fe98:
   if ((short)uVar1 < 0) {
-    DAT_80206db1 = DAT_80206db1 | 2;
-    bVar2 = (*DAT_80200248)(0x154,0,DAT_802051d7);
-    DAT_80206dac = bVar2 | 2;
+    bRam80206db1 = bRam80206db1 | 2;
+    (*pcRam80200248)(0x154,0,uRam802051d7);
+    bRam80206dac = bRam80206dac | 2;
   }
   else {
-    DAT_80206db1 = DAT_80206db1 & 0xfd;
+    bRam80206db1 = bRam80206db1 & 0xfd;
   }
-LAB_8004fee8:
-                    /* WARNING: Could not recover jumptable at 0x8004fef0. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

@@ -1,20 +1,15 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：功能未能确认。比较 v0 与 4，通过 0x80112fe0 的字面量 0x80112f05 转交处理。
 // 名称：FUN_80112fb0
 // 地址：0x80112fb0
 // 组件：realtek-bt-chip-1
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，MIPS16 带延迟槽
 
 void FUN_80112fb0(uint param_1,char param_2)
 
 {
-  code *UNRECOVERED_JUMPTABLE;
-
   param_1 = param_1 & 0xff;
-  if ((param_1 < 4) && (PTR_DAT_80112fdc[param_1] == '\x01')) {
-    (*DAT_80112fe0)(param_1,(int)param_2);
+  if ((param_1 < 4) && (*(char *)(iRam80112fdc + param_1) == '\x01')) {
+    (*pcRam80112fe0)(param_1,(int)param_2);
   }
-                    /* WARNING: Could not recover jumptable at 0x80112fd8. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

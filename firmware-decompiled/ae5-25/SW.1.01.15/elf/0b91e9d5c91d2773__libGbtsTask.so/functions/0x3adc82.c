@@ -1,21 +1,24 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：bcm4339 补丁 0xd3eea，检查全局标志和 0x1930c 的结果，在满足条件时调用 0x17660、0x196b6 和 0x16a34 并更新状态。
 // 名称：FUN_003adc82
 // 地址：0x3adc82
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// 按 0xfc4c 的目标地址拼接 bcm4339 补丁 0xd3eea。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003adc82(undefined4 param_1)
 
 {
   int iVar1;
+  int iVar2;
 
-  iVar1 = FUN_002f30a4();
-  if (iVar1 != 0) {
-    FUN_002f13f8(2,0x46);
-    FUN_002f344e(DAT_46297972,0);
-    DAT_00200b73 = 0;
-    FUN_002f07cc(param_1,1);
-    DAT_462968b4 = 2;
+  if ((*_DAT_000d3f44 != '\0') && (iVar2 = func_0x0001930c(), iVar1 = _DAT_000d3f34, iVar2 != 0)) {
+    func_0x00017660(2,*(undefined1 *)(_DAT_000d3f34 + 0x5d));
+    func_0x000196b6(*(undefined1 *)(*(int *)(iVar1 + 0x58) + 0xc0),0);
+    *_DAT_000d3f48 = 0;
+    func_0x00016a34(param_1,1);
+    *(undefined1 *)(*_DAT_000d3f30 + 2) = 2;
   }
   return;
 }

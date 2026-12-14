@@ -1,28 +1,36 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x2110e，比较当前和暂存的两组参数，有变化时同步到共享记录及镜像，再计算传给 0x51420 的调整值。
 // 名称：FUN_003f7cac
 // 地址：0x3f7cac
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x2110e 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003f7cac(undefined4 param_1)
 
 {
-  short sVar1;
+  int iVar1;
+  int iVar2;
+  short sVar3;
+  int iVar4;
 
-  if ((_DAT_72e4000d != _DAT_72e40011) || (_DAT_72e40005 != _DAT_72e40003)) {
-    _DAT_72e4000d = _DAT_72e40011;
-    _DAT_09160009 = (undefined2)_DAT_72e40011;
-    _DAT_72e40003 = _DAT_72e40005;
-    (*_DAT_18440000)(&DAT_09160005,1,0,&DAT_09160005,8);
-    if (_DAT_72e40003 != 0x2000) {
-      sVar1 = thunk_EXT_FUN_b403100a(_DAT_72e4000d << 1,0x2710001);
-      FUN_00427fbe(param_1,sVar1 + -8,0x1a4);
+  iVar2 = _DAT_000214dc;
+  iVar1 = _DAT_000214d8;
+  iVar4 = *(int *)(_DAT_000214d8 + 0x10);
+  sVar3 = *(short *)(_DAT_000214d8 + 4);
+  if ((*(int *)(_DAT_000214d8 + 0xc) != iVar4) || (sVar3 != *(short *)(_DAT_000214d8 + 2))) {
+    *(int *)(_DAT_000214d8 + 0xc) = iVar4;
+    *(short *)(iVar2 + 4) = (short)iVar4;
+    *(short *)(iVar1 + 2) = sVar3;
+    (*(code *)*_DAT_000214e4)(_DAT_000214e0,1,0,iVar2,8);
+    if (*(short *)(iVar1 + 2) != 0x2000) {
+      sVar3 = func_0x00055404(*(int *)(iVar1 + 0xc) << 1,_DAT_000214e8);
+      FUN_00427fbe(param_1,sVar3 + -8,0x1a4);
       return;
     }
-    sVar1 = thunk_EXT_FUN_b403100a(_DAT_72e4000d << 1,0x2710001);
-    FUN_00427fbe(param_1,sVar1 + -4,0x1a4);
+    sVar3 = func_0x00055404(*(int *)(iVar1 + 0xc) << 1,_DAT_000214e8);
+    FUN_00427fbe(param_1,sVar3 + -4,0x1a4);
   }
   return;
 }

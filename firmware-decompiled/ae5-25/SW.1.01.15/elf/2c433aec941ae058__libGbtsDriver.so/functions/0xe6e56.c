@@ -1,30 +1,37 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x217d6，依次检查两组状态，值为 1 或 3 时选择对应的上下文对交给 0x21774 收尾。
 // 名称：FUN_000e6e56
 // 地址：0xe6e56
 // 组件：libGbtsDriver.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
+
+// QCA6125 补丁 0x217d6 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_000e6e56(void)
 
 {
-  undefined4 *puVar1;
-  undefined4 *puVar2;
-  uint uVar3;
+  char cVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  uint uVar5;
 
-  uVar3 = 0;
+  iVar2 = _DAT_00021980;
+  uVar5 = 0;
   do {
-    if (((&DAT_00057a25)[uVar3] == '\x03') || ((&DAT_00057a25)[uVar3] == '\x01')) {
-      if (uVar3 == 0) {
-        puVar1 = (undefined4 *)0x1b530;
-        puVar2 = (undefined4 *)&LAB_0001ad30;
+    cVar1 = *(char *)(iVar2 + uVar5 + 0xd);
+    if ((cVar1 == '\x03') || (cVar1 == '\x01')) {
+      if (uVar5 == 0) {
+        uVar3 = _DAT_0002198c;
+        uVar4 = _DAT_00021960;
       }
       else {
-        puVar1 = &DAT_00057a70;
-        puVar2 = &DAT_00057a38;
+        uVar3 = _DAT_00021984;
+        uVar4 = _DAT_00021988;
       }
-      FUN_000e6df4(puVar1,puVar2,0,0,1);
+      FUN_000e6df4(uVar3,uVar4,0,0,1);
     }
-    uVar3 = uVar3 + 1 & 0xff;
-  } while (uVar3 < 2);
+    uVar5 = uVar5 + 1 & 0xff;
+  } while (uVar5 < 2);
   return;
 }

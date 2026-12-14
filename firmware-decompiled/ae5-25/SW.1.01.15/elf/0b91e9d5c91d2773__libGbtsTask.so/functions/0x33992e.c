@@ -1,51 +1,49 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x18410 driver_CsrUartDrvLowLevelTransportRx，从 9000 字节接收缓冲读取最多请求长度的数据，按可用量限制并处理跨末尾的分段复制。
 // 名称：FUN_0033992e
 // 地址：0x33992e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-uint FUN_0033992e(undefined4 param_1,uint param_2,undefined4 param_3)
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x28410。
+size_t FUN_0033992e(undefined4 param_1,uint param_2,void *param_3)
 
 {
   uint uVar1;
-  int iVar2;
-  bool bVar3;
+  bool bVar2;
   undefined1 local_19;
 
-  if (DAT_b2a39f7a == '\0') {
+  if (DAT_00135ebc == '\0') {
     param_2 = 0;
   }
   else {
-    FUN_00327d18(0xd489995e);
-    uVar1 = _DAT_d4899f98;
-    FUN_00327c50(0xd489995e);
+    pthread_mutex_lock((pthread_mutex_t *)&DAT_001336a0);
+    uVar1 = DAT_00135ec0;
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_001336a0);
     if (uVar1 <= param_2) {
       param_2 = uVar1;
     }
-    if (9000U - _DAT_f665a584 < param_2) {
-      param_2 = 9000 - _DAT_f645a596;
+    if (9000 - DAT_00138688 < param_2) {
+      param_2 = 9000 - DAT_00138688;
     }
-    FUN_00327da0(param_3,_DAT_f645a5a4 + 0xf613a3e2,param_2);
-    _DAT_f645a5a4 = _DAT_f645a5a4 + param_2;
-    if (8999 < _DAT_f645a5a4) {
-      _DAT_b22ba5d6 = 0;
+    memcpy(param_3,&DAT_001362cc + DAT_00138688,param_2);
+    DAT_00138688 = DAT_00138688 + param_2;
+    if (8999 < DAT_00138688) {
+      DAT_00138688 = 0;
     }
-    FUN_00327d1c(0xd41399d6);
-    iVar2 = _DAT_8e8da00e - param_2;
-    bVar3 = (_DAT_8e8d99f4 & 1) == 0;
-    if (bVar3) {
-      _DAT_8e7d9a04 = _DAT_8e8d99f4 | 1;
+    pthread_mutex_lock((pthread_mutex_t *)&DAT_001336a0);
+    uVar1 = DAT_00135ec0 - param_2;
+    bVar2 = (DAT_00131320 & 1) == 0;
+    if (bVar2) {
+      DAT_00131320 = DAT_00131320 | 1;
     }
-    _DAT_8e8da00e = iVar2;
-    func_0x00327c4c(0xb1f59a0c);
-    if (bVar3) {
+    DAT_00135ec0 = uVar1;
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_001336a0);
+    if (bVar2) {
       local_19 = 0;
-      FUN_00327b98(_DAT_f5c1a634,&local_19,1);
+      write(DAT_00138694,&local_19,1);
     }
-    if (iVar2 != 0) {
-      (**(code **)(*_DAT_62b7994a + 0x70))(_DAT_20339a46);
+    if (uVar1 != 0) {
+      (**(code **)(g_profile_func + 0x70))(DAT_0013132c);
     }
   }
   return param_2;

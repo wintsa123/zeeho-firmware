@@ -1,61 +1,53 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读写 0x802060bd 的字节，向 0x802060bc 写入字节，比较 v0 与 1，调用 0x8010a7f0。
 // 名称：FUN_8010aca0
 // 地址：0x8010aca0
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x8010adfa) overlaps instruction at (ram,0x8010adf6)
-    */
-
+// 执行地址 0x8003aca0。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_8010aca0(void)
 
 {
-  byte extraout_v1;
-  uint extraout_v1_00;
-  undefined4 uVar1;
-  undefined2 uVar2;
+  int iVar1;
+  undefined4 uVar2;
 
-  (*DAT_80207250)(&DAT_802060c8,DAT_802060c0 + 0x802060ce,4);
-  if ((extraout_v1_00 & 0x80) == 0) {
-    DAT_802060c0 = DAT_802060c0 + 4;
+  (*pcRam80207250)(0x802060c8,uRam802060c0 + 0x802060ce,4);
+  if ((bRam802060cb & 0x80) == 0) {
+    uRam802060c0 = uRam802060c0 + 4;
   }
-  if (DAT_802072b4 == 0) {
-    (*(code *)0x0)(DAT_802060c8);
-    (*DAT_802074f4)();
-    uVar1 = 1;
-    DAT_802060bc = extraout_v1;
+  iVar1 = (*pcRam802072b4)(uRam802060c8,bRam802060c9 & 0xf,bRam802060c9 >> 4);
+  if (iVar1 == 0) {
+    (*pcRam802074f4)();
+    uVar2 = 1;
   }
   else {
-    if ((DAT_802060cb & 0x7f) == 0) {
-code_r0x8010ad66:
-      DAT_802060bd = DAT_802060bd + '\x01';
-      DAT_802060c2 = (ushort)bRam802060ca + DAT_802060c2;
-      if (cRam802060aa == DAT_802060bd) {
-        uVar1 = 0x8003ae21;
+    if ((bRam802060cb & 0x7f) == 0) {
+LAB_8003ad66:
+      cRam802060bd = cRam802060bd + '\x01';
+      sRam802060c2 = (ushort)bRam802060ca + sRam802060c2;
+      if (cRam802060aa == cRam802060bd) {
+        uVar2 = 0x8003ae21;
       }
       else {
-        uVar1 = 0x8003ae05;
+        uVar2 = 0x8003ae05;
       }
-      uVar2 = 0;
-      goto LAB_8010adf6;
+      FUN_8010a7f0(uVar2,0,(uint)bRam802060ca * 100,1,0);
+      return;
     }
-    if ((DAT_802060cb & 0x7f) == 1) {
-      if (DAT_802075cc != (code *)0x0) {
-        (*DAT_802075cc)(0,DAT_802060c9 & 0xf,DAT_802060c9 >> 4);
-        if (iRam80207350 != 0) goto code_r0x8010ad66;
-        (*(code *)0x0)(DAT_802060a5,0);
+    if ((bRam802060cb & 0x7f) == 1) {
+      iVar1 = (*pcRam802075cc)(0);
+      if (iVar1 != 0) {
+        iVar1 = (*pcRam80207350)(uRam802060a5,0);
+        if (iVar1 != 0) goto LAB_8003ad66;
+        (*pcRam802074f4)();
       }
-      DAT_802060bc = DAT_802060bc & 0xfe;
-      uVar1 = 3;
-      uVar2 = DAT_802060ba;
-      goto LAB_8010adf6;
+      uVar2 = 3;
     }
-    uVar1 = 2;
+    else {
+      uVar2 = 2;
+    }
   }
-  DAT_802060bc = DAT_802060bc & 0xfe;
-  uVar2 = DAT_802060ba;
-LAB_8010adf6:
-  FUN_8003ab54(uVar1,uVar2);
-                    /* WARNING: Treating indirect jump as return */
+  bRam802060bc = bRam802060bc & 0xfe;
+  FUN_8010ab54(uVar2,uRam802060ba);
   return;
 }

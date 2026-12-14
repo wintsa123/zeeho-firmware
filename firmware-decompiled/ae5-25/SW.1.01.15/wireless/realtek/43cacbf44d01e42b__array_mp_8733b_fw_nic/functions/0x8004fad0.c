@@ -1,22 +1,19 @@
-// 功能：功能未能确认；通过 iVar2 + 0x228 处的函数指针间接调用。
+// 功能：功能未能确认。读取 0x80200218 的字，调用 0x80045110。
 // 名称：FUN_8004fad0
 // 地址：0x8004fad0
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 undefined4 FUN_8004fad0(undefined2 *param_1)
 
 {
-  code *pcVar1;
-  int iVar2;
-  undefined8 uVar3;
+  undefined4 uVar1;
+  undefined4 uVar2;
 
-  pcVar1 = DAT_80200218;
-  (*DAT_80200218)(*param_1,1,*(undefined1 *)((int)param_1 + 3),4);
-  (*DAT_8020059c)(*(undefined1 *)(param_1 + 1),pcVar1,*(undefined1 *)(param_1 + 2));
-  uVar3 = FUN_80045110();
-  iVar2 = (**(code **)((int)((ulonglong)uVar3 >> 0x20) + 0x224))(pcVar1,(int)uVar3);
-  (**(code **)(iVar2 + 0x228))(pcVar1,*(undefined1 *)(param_1 + 2));
-                    /* WARNING: Treating indirect jump as return */
+  uVar1 = (*pcRam80200218)(*param_1,1,*(undefined1 *)((int)param_1 + 3),4);
+  (*pcRam8020059c)(*(undefined1 *)(param_1 + 1),uVar1,*(undefined1 *)(param_1 + 2));
+  uVar2 = FUN_80045110(*(undefined1 *)(param_1 + 1));
+  (*pcRam80200224)(uVar1,uVar2);
+  (*pcRam80200228)(uVar1,*(undefined1 *)(param_1 + 2));
   return 1;
 }

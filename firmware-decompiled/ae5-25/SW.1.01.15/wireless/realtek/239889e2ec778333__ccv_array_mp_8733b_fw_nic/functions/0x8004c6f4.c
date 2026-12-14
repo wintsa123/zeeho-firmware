@@ -1,37 +1,32 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：经 0x802004e0 读取偏移 0x1fe 的字节，将低四位 10 至 14 对应到 5 至 1，其他情况保持 0。
 // 名称：FUN_8004c6f4
 // 地址：0x8004c6f4
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x8004c73c) overlaps instruction at (ram,0x8004c73a)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004c6f4(void)
 
 {
-  int extraout_v1;
-  undefined1 auStack_10 [12];
+  byte abStack_10 [12];
 
-  DAT_802071f4 = 0;
-  DAT_802071f3 = DAT_802071f1;
-  (*DAT_802004e0)(0x1fe,auStack_10);
-  switch(*(byte *)(extraout_v1 + 0x10) & 0xf) {
+  uRam802071f4 = 0;
+  uRam802071f3 = uRam802071f1;
+  (*pcRam802004e0)(0x1fe,abStack_10);
+  switch(abStack_10[0] & 0xf) {
   case 10:
-    DAT_802071f4 = 5;
+    uRam802071f4 = 5;
     break;
   case 0xb:
-    DAT_802071f4 = 4;
+    uRam802071f4 = 4;
     break;
   case 0xc:
-    DAT_802071f4 = 3;
+    uRam802071f4 = 3;
     break;
   case 0xd:
-    DAT_802071f4 = 2;
+    uRam802071f4 = 2;
     break;
   case 0xe:
-    DAT_802071f4 = 1;
+    uRam802071f4 = 1;
   }
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

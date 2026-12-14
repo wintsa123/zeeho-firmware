@@ -1,65 +1,43 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：bcm43455 补丁 0xd2052，若 +0x10b 不为 0xff，按索引读取记录，将两个字节分别累加到 +0x118 和 +0x114，达到按 +0x120 移位的阈值时调用 0xd202c。
 // 名称：FUN_00397210
 // 地址：0x397210
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Control flow encountered bad instruction data */
+// 按 0xfc4c 的目标地址拼接 bcm43455 补丁 0xd2052。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void FUN_00397210(int param_1,undefined4 param_2,undefined4 param_3,uint param_4)
+void FUN_00397210(int param_1)
 
 {
-  uint uVar1;
+  int iVar1;
   int iVar2;
-  int iVar3;
-  undefined4 *puVar4;
-  byte unaff_r5;
-  int unaff_r6;
-  int unaff_r7;
-  undefined4 in_r12;
-  code *unaff_lr;
-  char cVar5;
-  char cVar6;
-  undefined4 in_cr12;
 
-  uVar1 = (uint)*(byte *)(param_1 + 0x10b);
-  if (uVar1 != 0xff) {
-    unaff_r5 = 0xf7;
-    uVar1 = uVar1 * 3;
-    if (*(char *)(uVar1 + 0x94f8def9) == '\0') {
-      if (*(char *)(uVar1 + 0x94f8def7) == '\0') {
-        *(undefined1 *)(uVar1 + 0x94f8def7) = 1;
+  iVar2 = _DAT_000d240c;
+  if (*(byte *)(param_1 + 0x10b) != 0xff) {
+    iVar1 = (uint)*(byte *)(param_1 + 0x10b) * 3;
+    if (*(char *)(iVar1 + _DAT_000d240c + 2) == '\0') {
+      if (*(char *)(_DAT_000d240c + iVar1) == '\0') {
+        *(undefined1 *)(_DAT_000d240c + iVar1) = 1;
       }
-      coprocessor_moveto2(8,0xc,unaff_r7,in_r12,in_cr12);
-      puVar4 = (undefined4 *)((int)(unaff_r7 + param_4) >> 5);
-      *puVar4 = param_3;
-      puVar4[1] = 1;
-      if (-1 < unaff_r7) {
-        puVar4[2] = param_3;
-        puVar4[3] = 1;
-        uRam00000008 = (undefined2)param_3;
-        _DAT_000000bc = 0xb2;
+      iVar1 = (uint)*(byte *)(param_1 + 0x10b) * 3;
+      *(uint *)(param_1 + 0x118) = *(int *)(param_1 + 0x118) + (uint)*(byte *)(iVar2 + iVar1);
+      *(uint *)(param_1 + 0x114) = (uint)*(byte *)(iVar1 + iVar2 + 1) + *(int *)(param_1 + 0x114);
+      if ((int)(*(ushort *)(*(int *)(param_1 + 0x50) + 8) + 1 << (uint)*(byte *)(param_1 + 0x120))
+          <= (int)((uint)*(ushort *)(param_1 + 0x8e) - (uint)*(ushort *)(param_1 + 0x11e) & 0xffff))
+      {
+        func_0x000d202c(param_1);
+        if (*(byte *)(param_1 + 0x120) < *_DAT_000d2410) {
+          *(byte *)(param_1 + 0x120) = *(byte *)(param_1 + 0x120) + 1;
+        }
+        else {
+          *(undefined4 *)(param_1 + 0x114) = 0;
+          *(undefined4 *)(param_1 + 0x118) = 0;
+          *(undefined2 *)(param_1 + 0x11e) = *(undefined2 *)(param_1 + 0x8e);
+        }
       }
-                    /* WARNING: Bad instruction - Truncating control flow here */
-      halt_baddata();
+      *(undefined1 *)((uint)*(byte *)(param_1 + 0x10b) * 3 + iVar2 + 2) = 1;
     }
   }
-  cVar6 = '\0';
-  *(short *)(uVar1 + 0x32) = (short)param_1;
-  *(char *)(unaff_r6 + 1) = (char)uVar1;
-  *(byte *)(unaff_r7 + 2) = unaff_r5;
-  iVar3 = *(int *)(param_1 + 4);
-  uVar1 = *(uint *)(param_1 + 0x14);
-  _DAT_072ed39e = (undefined2)iVar3;
-  *(short *)(uVar1 + 0x3e) = (short)*(undefined4 *)(param_1 + 0x18);
-  iVar2 = (param_4 >> (uint)unaff_r5) * 0x80000;
-  *(short *)(iVar2 + 0x20) = (short)(iVar3 << (uVar1 & 0xff));
-  do {
-    _DAT_840104fe = (undefined2)iVar2;
-    cVar5 = '\0';
-    iVar2 = (*unaff_lr)();
-    unaff_lr = FUN_003972e2;
-  } while (cVar5 == cVar6);
   return;
 }

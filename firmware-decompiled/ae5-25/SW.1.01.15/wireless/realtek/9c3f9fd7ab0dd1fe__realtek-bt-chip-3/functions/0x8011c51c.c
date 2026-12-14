@@ -1,8 +1,8 @@
-// 功能：功能未能确认。
+// 功能：功能未能确认。通过 0x8011c570 的字面量 0x8003ca89 转交处理，运算见 0x8011c530 or v0,a2。
 // 名称：FUN_8011c51c
 // 地址：0x8011c51c
 // 组件：realtek-bt-chip-3
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，MIPS16 带延迟槽
 
 uint FUN_8011c51c(void)
 
@@ -13,13 +13,12 @@ uint FUN_8011c51c(void)
   uint uVar4;
   uint uVar5;
 
-  pcVar1 = DAT_8011c570;
-  uVar3 = (*DAT_8011c570)(0xe,0);
-  pcVar2 = DAT_8011c574;
-  (*DAT_8011c574)(0xe,0,uVar3 | 0x4000);
+  pcVar1 = pcRam8011c570;
+  uVar3 = (*pcRam8011c570)(0xe,0);
+  pcVar2 = pcRam8011c574;
+  (*pcRam8011c574)(0xe,0,uVar3 | 0x4000);
   uVar4 = (*pcVar1)(0x2e,0);
   uVar5 = (*pcVar1)(0xe,0);
   (*pcVar2)(0xe,0,uVar5 & 0xbfff);
-                    /* WARNING: Treating indirect jump as return */
   return uVar4 >> 4 & 7;
 }

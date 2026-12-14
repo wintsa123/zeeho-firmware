@@ -1,18 +1,19 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x31ee2，消息首字节等于 3 时用参数 0x3b、10、0 调用计时槽，再进入原处理。
 // 名称：FUN_00408a80
 // 地址：0x408a80
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x31ee2 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00408a80(char *param_1)
 
 {
   if (*param_1 == '\x03') {
-    (*_DAT_17a00000)(0x3b,10,0);
+    (*(code *)*_DAT_00032274)(0x3b,10,0);
     return;
   }
-  thunk_EXT_FUN_b4031004();
+  func_0x00055b30();
   return;
 }

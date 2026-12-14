@@ -1,52 +1,51 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：读取参与分派的计数值，按十项跳表选择本地处理例程，并将读数交给选中的分支。
 // 名称：FUN_80047e30
 // 地址：0x80047e30
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80047ec6) overlaps instruction at (ram,0x80047ec2)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-void FUN_80047e30(byte param_1)
+void FUN_80047e30(char param_1)
 
 {
-  uint uVar1;
-  code *UNRECOVERED_JUMPTABLE;
+  undefined4 uVar1;
 
-  if ((*(char *)(_DAT_802046d8 + 1) != '\0') || (param_1 == 0)) {
-    FUN_800482ec(1);
-    uVar1 = (uint)(param_1 < 10);
-    FUN_800474d4();
-    if (uVar1 != 0) {
-                    /* WARNING (jumptable): Sanity check requires truncation of jumptable */
-                    /* WARNING: Could not find normalized switch variable to match jumptable */
-      switch(param_1) {
-      case 0:
-        break;
-      case 1:
-        break;
-      case 2:
-        break;
-      case 3:
-        break;
-      case 4:
-        break;
-      case 5:
-        break;
-      case 6:
-        break;
-      case 7:
-        break;
-      case 8:
-        break;
-      case 9:
-      }
+  if ((*(char *)(iRam802046d8 + 1) != '\0') || (param_1 == '\0')) {
+    uVar1 = FUN_800482ec(0);
+    FUN_800474d4(1,param_1);
+    switch(param_1) {
+    case '\0':
+      FUN_800479f8(uVar1);
+      break;
+    case '\x01':
+      FUN_80047a40(uVar1);
+      break;
+    case '\x02':
+      FUN_80047b5c(uVar1);
+      break;
+    case '\x03':
+      FUN_80047d48(uVar1);
+      break;
+    case '\x04':
+      FUN_80047bc8(uVar1);
+      break;
+    case '\x05':
+      FUN_80047bf8(uVar1);
+      break;
+    case '\x06':
+      FUN_80047c90(uVar1);
+      break;
+    case '\a':
+      FUN_80047d8c(uVar1);
+      break;
+    case '\b':
+      FUN_80047994(uVar1);
+      break;
+    case '\t':
+      FUN_80047554(uVar1);
+      break;
+    default:
+      FUN_80047530(0x800);
     }
   }
-  FUN_80047530(0x800);
-                    /* WARNING: Could not recover jumptable at 0x80047ece. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
   return;
 }

@@ -1,54 +1,52 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x80206bdc 的字节，写入 a0+0x10 指向的字节，比较 v1 与 3，经 0x80200590 回调。
 // 名称：FUN_80057444
 // 地址：0x80057444
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Instruction at (ram,0x80057516) overlaps instruction at (ram,0x80057514)
-    */
-
-void FUN_80057444(char param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+void FUN_80057444(char param_1)
 
 {
   undefined4 uVar1;
-  undefined *puVar2;
-  undefined1 *puVar3;
-  undefined4 unaff_retaddr;
-  undefined1 auStack_38 [16];
-  undefined1 local_28 [3];
-  byte local_25;
-  undefined1 local_24;
-  undefined1 local_23;
-  undefined1 local_22;
-  undefined1 local_21;
-  undefined1 local_20;
-  undefined1 local_1f;
-  undefined1 local_1e;
-  undefined1 local_1d;
-  undefined4 local_18;
+  byte bVar2;
+  undefined1 auStack_28 [2];
+  char cStack_26;
+  byte bStack_25;
+  undefined1 uStack_24;
+  undefined1 uStack_23;
+  undefined1 uStack_22;
+  undefined1 uStack_21;
+  undefined1 uStack_20;
+  undefined1 uStack_1f;
+  undefined1 uStack_1e;
+  undefined1 uStack_1d;
+  undefined2 uStack_1a;
+  undefined4 uStack_18;
 
-  puVar3 = auStack_38;
-  if ((((DAT_80206bdc & 0x60) != 0x40) &&
-      ((((DAT_80206bdc & 0x60) != 0x20 || (2 < (byte)(param_1 - 4U) && param_1 != '\x01')) &&
-       (param_1 != '\x03')))) && ((param_1 != '\x02' && (param_1 != '\t')))) {
-    param_4 = unaff_retaddr;
+  if ((((bRam80206bdc & 0x60) == 0x40) ||
+      ((((bRam80206bdc & 0x60) == 0x20 && ((byte)(param_1 - 4U) < 3 || param_1 == '\x01')) ||
+       (param_1 == '\x03')))) || ((param_1 == '\x02' || (param_1 == '\t')))) {
+    if (param_1 == '\t') {
+      bVar2 = bRam80206bde >> 4;
+    }
+    else {
+      bVar2 = bRam80206be8 & 0xf;
+    }
+    uStack_18 = (*pcRam80200590)(bVar2,0);
+    uVar1 = (*pcRam80200590)(bVar2,1);
+    auStack_28[0] = 0x17;
+    uStack_1a = 10;
+    bStack_25 = bRam80206bdc >> 1 & 0xf;
+    uStack_24 = (undefined1)uStack_18;
+    uStack_23 = (undefined1)((uint)uStack_18 >> 8);
+    uStack_22 = (undefined1)((uint)uStack_18 >> 0x10);
+    uStack_21 = (undefined1)((uint)uStack_18 >> 0x18);
+    uStack_20 = (undefined1)uVar1;
+    uStack_1d = (undefined1)((uint)uVar1 >> 0x18);
+    uStack_1f = (undefined1)((uint)uVar1 >> 8);
+    uStack_1e = (undefined1)((uint)uVar1 >> 0x10);
+    cStack_26 = param_1;
+    (*pcRam80200520)(auStack_28);
   }
-  puVar2 = &DAT_80200000;
-  local_18 = (*DAT_80200590)(&DAT_80200000,0,param_3,param_4);
-  uVar1 = (**(code **)(puVar2 + 0x590))(auStack_38,1);
-  puVar3[0x10] = 0x17;
-  *(undefined2 *)(puVar3 + 0x1e) = 10;
-  puVar3[0x12] = param_1;
-  local_25 = DAT_80206bdc >> 1 & 0xf;
-  local_24 = (undefined1)local_18;
-  local_23 = (undefined1)((uint)local_18 >> 8);
-  local_22 = (undefined1)((uint)local_18 >> 0x10);
-  local_21 = (undefined1)((uint)local_18 >> 0x18);
-  local_20 = (undefined1)uVar1;
-  local_1d = (undefined1)((uint)uVar1 >> 0x18);
-  local_1f = (undefined1)((uint)uVar1 >> 8);
-  local_1e = (undefined1)((uint)uVar1 >> 0x10);
-  (*DAT_80200520)(local_28);
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

@@ -1,16 +1,19 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x55342，首参数为四个指定队列之一时把第二参数改为 1，再调用 0x5679c 的转发入口。
 // 名称：FUN_0042bee0
 // 地址：0x42bee0
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-void FUN_0042bee0(undefined1 *param_1,undefined4 param_2)
+// QCA6125 补丁 0x55342 独立重导。正文中的绝对地址按内层镜像解释。
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0042bee0(int param_1,undefined4 param_2)
 
 {
-  if ((((param_1 == &DAT_ab880001) || (param_1 == (undefined1 *)0xab8800a9)) ||
-      (param_1 == (undefined1 *)0xab8800b5)) || (param_1 == (undefined1 *)0xab87fff5)) {
+  if ((((param_1 == _DAT_000553a8) || (param_1 == _DAT_000553a8 + 0xa8)) ||
+      (param_1 == _DAT_000553a8 + 0xb4)) || (param_1 == _DAT_000553a8 + -0xc)) {
     param_2 = 1;
   }
-  thunk_EXT_FUN_b4031000(param_1,param_2);
+  func_0x0005679c(param_1,param_2);
   return;
 }

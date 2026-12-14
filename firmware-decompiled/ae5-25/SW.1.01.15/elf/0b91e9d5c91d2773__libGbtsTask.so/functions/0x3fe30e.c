@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x27770，提取输入 +0x58 的高位类型，按模式与关联数据计算附加值，写入 0x57b04 的 +0xc 和 +0xf。
 // 名称：FUN_003fe30e
 // 地址：0x3fe30e
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x27770 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003fe30e(int param_1)
@@ -24,8 +25,8 @@ void FUN_003fe30e(int param_1)
       do {
         iVar2 = uVar3 * 4 + param_1;
         if ((int)((uint)*(ushort *)(iVar2 + 0x3a) << 0x11) < 0) {
-          iVar2 = thunk_EXT_FUN_b403100a(*(undefined2 *)(iVar2 + 0x38),10);
-          if (iVar2 + 0xf7040000U < 0x65) {
+          iVar2 = func_0x00055404(*(undefined2 *)(iVar2 + 0x38),10);
+          if ((uint)(iVar2 + _DAT_00027978) < 0x65) {
             uVar4 = 0x28;
             break;
           }
@@ -38,8 +39,9 @@ void FUN_003fe30e(int param_1)
       } while (uVar3 < uVar5);
     }
   }
-  _DAT_01b40011 = (ushort)bVar1;
-  DAT_01b40014 = uVar4;
-  thunk_EXT_FUN_b4031000(param_1);
+  iVar2 = _DAT_00027980;
+  *(ushort *)(_DAT_00027980 + 0xc) = (ushort)bVar1;
+  *(undefined1 *)(iVar2 + 0xf) = uVar4;
+  func_0x000555e4(param_1);
   return;
 }

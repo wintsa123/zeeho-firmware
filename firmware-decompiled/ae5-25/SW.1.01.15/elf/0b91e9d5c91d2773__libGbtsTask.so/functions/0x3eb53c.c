@@ -1,86 +1,97 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6574 补丁 0x1a3a2，申请类型 0xfd56 的两字节响应，核对状态及输入 +4 的类型，写入状态码和输入 +3 字节后提交。
 // 名称：FUN_003eb53c
 // 地址：0x3eb53c
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6574 补丁 0x1a3a2 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_003eb53c(int param_1)
 
 {
   byte bVar1;
-  byte bVar2;
-  int iVar3;
-  undefined4 uVar4;
-  undefined1 uVar5;
-  byte bVar6;
-  uint local_30;
-  uint local_2c;
+  char *pcVar2;
+  ushort *puVar3;
+  byte bVar4;
+  int iVar5;
+  undefined4 uVar6;
+  undefined1 uVar7;
+  byte bVar8;
+  uint uStack_30;
+  uint uStack_2c;
 
-  uVar5 = 0;
-  local_2c = 0;
-  local_30 = 0;
-  bVar2 = 0;
-  bVar6 = 0;
-  iVar3 = (*_DAT_fffc0001)(&DAT_fd560000,2);
-  if (iVar3 == 0) {
+  uVar7 = 0;
+  uStack_2c = 0;
+  uStack_30 = 0;
+  bVar4 = 0;
+  bVar8 = 0;
+  iVar5 = (*(code *)*_DAT_0001a734)(_DAT_0001a730,2);
+  if (iVar5 == 0) {
     return;
   }
-  if (DAT_fd560000 == '\0') {
-    uVar5 = 0xc;
-    goto LAB_003eb654;
+  if (*_DAT_0001a72c == '\0') {
+    uVar7 = 0xc;
+    goto LAB_0001a4ba;
   }
   bVar1 = *(byte *)(param_1 + 4);
   if (bVar1 < 4) {
     if (bVar1 == 0) {
-LAB_003eb5e2:
-      if (((DAT_29480001 == bVar1) && (_DAT_6b090002 == local_30)) &&
-         ((_DAT_6b090000 == local_2c && ((DAT_6b090004 == bVar2 && (DAT_29480003 == bVar6))))))
-      goto LAB_003eb654;
-      DAT_29480001 = bVar1;
+LAB_0001a448:
+      puVar3 = _DAT_0001a740;
+      pcVar2 = _DAT_0001a72c;
+      if (((_DAT_0001a72c[1] == bVar1) && (_DAT_0001a740[1] == uStack_30)) &&
+         ((*_DAT_0001a740 == uStack_2c &&
+          (((byte)_DAT_0001a740[2] == bVar4 && (_DAT_0001a72c[3] == bVar8)))))) goto LAB_0001a4ba;
+      _DAT_0001a72c[1] = bVar1;
       if (bVar1 != 0) {
-        _DAT_6b090002 = (ushort)local_30;
-        _DAT_6b090000 = (ushort)local_2c;
-        DAT_6b090005 = bVar1 != 1;
-        DAT_29480003 = bVar6;
-        DAT_6b090004 = bVar2;
-        if (DAT_29480002 == '\x01') {
-          _DAT_6b090000 = CONCAT11((char)(local_2c >> 8),1);
-          goto LAB_003eb654;
+        puVar3[1] = (ushort)uStack_30;
+        *puVar3 = (ushort)uStack_2c;
+        *(byte *)(puVar3 + 2) = bVar4;
+        pcVar2[3] = bVar8;
+        if (bVar1 == 1) {
+          *(undefined1 *)((int)puVar3 + 5) = 0;
+        }
+        else {
+          *(undefined1 *)((int)puVar3 + 5) = 1;
+        }
+        if (pcVar2[2] == '\x01') {
+          *_DAT_0001a744 = 1;
+          goto LAB_0001a4ba;
         }
       }
-      if (DAT_29480002 == '\x02') {
-        if (bVar1 != 0) goto LAB_003eb654;
-LAB_003eb64c:
-        uVar4 = 0;
+      if (pcVar2[2] == '\x02') {
+        if (bVar1 != 0) goto LAB_0001a4ba;
+LAB_0001a4b2:
+        uVar6 = 0;
       }
       else {
-        if (bVar1 == 0) goto LAB_003eb64c;
-        uVar4 = 1;
+        if (bVar1 == 0) goto LAB_0001a4b2;
+        uVar6 = 1;
       }
-      (*_DAT_0ff40002)(uVar4);
-      goto LAB_003eb654;
+      (*(code *)*_DAT_0001a748)(uVar6);
+      goto LAB_0001a4ba;
     }
-    local_2c = *(uint *)(param_1 + 5);
-    if (((local_2c - 4 < 0xfffc0001) &&
-        (local_30 = *(uint *)(param_1 + 9), local_30 - 4 < 0xfffc0001)) && (local_2c <= local_30)) {
-      if (local_30 >> 0x10 != 0) {
-        local_2c = thunk_EXT_FUN_b4031008(local_2c * 0xffff,local_30);
-        local_30 = 0xffff01ff;
-        if (local_2c < 4) {
-          local_2c = 4;
+    uStack_2c = *(uint *)(param_1 + 5);
+    if (((uStack_2c - 4 < _DAT_0001a738) &&
+        (uStack_30 = *(uint *)(param_1 + 9), uStack_30 - 4 < _DAT_0001a738)) &&
+       (uStack_2c <= uStack_30)) {
+      if (uStack_30 >> 0x10 != 0) {
+        uStack_2c = func_0x00025914(uStack_2c * 0xffff,uStack_30);
+        uStack_30 = _DAT_0001a73c;
+        if (uStack_2c < 4) {
+          uStack_2c = 4;
         }
       }
-      bVar2 = *(byte *)(param_1 + 0xd) & 1;
-      bVar6 = *(byte *)(param_1 + 0xe);
-      if (bVar6 < 2) goto LAB_003eb5e2;
+      bVar4 = *(byte *)(param_1 + 0xd) & 1;
+      bVar8 = *(byte *)(param_1 + 0xe);
+      if (bVar8 < 2) goto LAB_0001a448;
     }
   }
-  uVar5 = 0x12;
-LAB_003eb654:
-  *(undefined1 *)(iVar3 + 5) = uVar5;
-  *(undefined1 *)(iVar3 + 6) = *(undefined1 *)(param_1 + 3);
-  (*_DAT_37b80000)(iVar3);
+  uVar7 = 0x12;
+LAB_0001a4ba:
+  *(undefined1 *)(iVar5 + 5) = uVar7;
+  *(undefined1 *)(iVar5 + 6) = *(undefined1 *)(param_1 + 3);
+  (*(code *)*_DAT_0001a720)(iVar5);
   return;
 }

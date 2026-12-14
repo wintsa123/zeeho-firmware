@@ -186,7 +186,7 @@ def component(c, diag, pages, review):
                         break
         status = ['待确认' if r.get('unconfirmed') else '已注释']
         if r.get('analysis_evidence') and not r.get('unconfirmed'):
-            status[0] = '已确认（静态）'
+            status[0] = '内层指令已复核' if cand else '已确认（静态）'
         if r.get('reviewed'):
             status.append('重点复核')
         if cand:
@@ -243,6 +243,10 @@ def component(c, diag, pages, review):
         refs += ' · [弹窗与按键反馈](dialog-review.md)'
     if (base / 'callbacks.md').is_file():
         refs += ' · [回调表](callbacks.md)'
+    if c['group'] == 'wireless/realtek':
+        refs += ' · [地址换算和分支约定](../realtek-review.md)'
+    if details['candidates']:
+        refs += ' · [内嵌载荷与地址映射](../embedded-review.md)'
     pages[base] = [f'# {title}', '[上级分类](../README.md) · ' + refs, summary(stats),
                    '原件路径 ' + '、'.join(f'`{s}`' for s in c['source_paths']),
                    f"原件 SHA-256 `{c['target_sha256']}`\n\n分析输入 SHA-256 `{idx['input_sha256']}`",
@@ -312,11 +316,16 @@ def generate():
         if folder == ROOT:
             lines += ['[版本导航](firmware-decompiled/ae5-25/README.md) · [生成与校验工具](index_readmes.py)',
                       '[主固件入口复核](firmware-decompiled/ae5-25/SW.1.01.15/firmware/recovery.md) · [诊断表](firmware-decompiled/function-diagnostics.tsv)',
+                      '[蓝牙内嵌载荷](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md) · [Realtek 无线载荷](firmware-decompiled/ae5-25/SW.1.01.15/wireless/realtek/realtek-review.md)',
                       '“未确认”统计已有正文但功能尚未核实的项。“已解释”和“剩余疑点”只统计控制流警告。误识别地址保留在组件页和诊断表中。',
                       '[本轮复核结果](firmware-decompiled/review.md) · [电量链路](firmware-decompiled/battery-review.md) · [逐入口复查](firmware-decompiled/entry-review.tsv)',
                       '更新正文、组件索引、复查记录和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。']
         if folder.name == 'firmware':
             lines += ['[主固件入口复核与 DSP 载荷范围](recovery.md)']
+        if folder.name == 'realtek':
+            lines += ['[分支约定、段地址换算与复核范围](realtek-review.md)']
+        if folder.name == 'elf':
+            lines += ['[蓝牙内嵌载荷与只读候选说明](embedded-review.md)']
         if folder == DATA:
             lines += ['[电量链路复核](battery-review.md) · [静态复核说明](review.md) · [入口和调用线索](entry-review.tsv)']
             lines += ['[组件清单](decompile-manifest.json) · [逐项诊断](function-diagnostics.tsv)',

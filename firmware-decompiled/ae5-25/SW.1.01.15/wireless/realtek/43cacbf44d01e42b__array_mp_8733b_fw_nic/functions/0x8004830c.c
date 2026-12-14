@@ -1,47 +1,39 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：功能未能确认。读取 0x802001c8 的字，比较 s0 与 5，经 0x802001c8 回调。
 // 名称：FUN_8004830c
 // 地址：0x8004830c
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x800483a6) overlaps instruction at (ram,0x800483a4)
-    */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004830c(uint param_1)
 
 {
-  int iVar1;
-  code *pcVar2;
+  code *pcVar1;
+  uint uVar2;
   uint uVar3;
-  uint uVar4;
-  uint uVar5;
-  code *UNRECOVERED_JUMPTABLE;
 
   param_1 = param_1 & 0xff;
-  uVar4 = 0;
+  uVar3 = 0;
   do {
-    if ((uVar4 & 0xff) == param_1) {
-      iVar1 = (*DAT_802001c8)(param_1);
-      iVar1 = (**(code **)(iVar1 + 0x1d8))(param_1);
-      iVar1 = (**(code **)(iVar1 + 0x1c0))(param_1);
-      iVar1 = (**(code **)(iVar1 + 0x1e8))(param_1);
-      pcVar2 = *(code **)(iVar1 + 0x1f0);
-      uVar3 = param_1;
+    if ((uVar3 & 0xff) == param_1) {
+      (*pcRam802001c8)(param_1);
+      (*pcRam802001d8)(param_1);
+      (*pcRam802001c0)(param_1);
+      (*pcRam802001e8)(param_1);
+      pcVar1 = pcRam802001f0;
+      uVar2 = param_1;
     }
     else {
-      iVar1 = (*DAT_802001c4)(uVar4);
-      (**(code **)(iVar1 + 0x1d4))(uVar4);
-      iVar1 = (*DAT_802001bc)(uVar4);
-      iVar1 = (**(code **)(iVar1 + 0x1e4))(uVar4);
-      pcVar2 = *(code **)(iVar1 + 0x1ec);
-      uVar3 = uVar4;
+      (*pcRam802001c4)(uVar3);
+      (*pcRam802001d4)(uVar3);
+      if (((bRam8020524d & 1) == 0) || ((bRam8020524d >> 1 & 7) != uVar3)) {
+        (*pcRam802001bc)(uVar3);
+      }
+      (*pcRam802001e4)(uVar3);
+      pcVar1 = pcRam802001ec;
+      uVar2 = uVar3;
     }
-    uVar4 = uVar4 + 1;
-    uVar5 = uVar4 ^ 5;
-    (*pcVar2)(uVar3);
-  } while (uVar5 != 0);
-                    /* WARNING: Could not recover jumptable at 0x800483cc. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+    uVar3 = uVar3 + 1;
+    (*pcVar1)(uVar2);
+  } while (uVar3 != 5);
   return;
 }

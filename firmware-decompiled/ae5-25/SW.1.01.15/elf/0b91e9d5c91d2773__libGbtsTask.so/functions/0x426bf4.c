@@ -1,9 +1,10 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x50056，临时清除对象 +0xf8 字段的 0x08000000 位，调用 0x56574 后恢复原值。
 // 名称：FUN_00426bf4
 // 地址：0x426bf4
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x50056 独立重导。正文中的绝对地址按内层镜像解释。
 void FUN_00426bf4(int param_1)
 
 {
@@ -11,7 +12,7 @@ void FUN_00426bf4(int param_1)
 
   uVar1 = *(uint *)(param_1 + 0xf8);
   *(uint *)(param_1 + 0xf8) = uVar1 & 0xf7ffffff;
-  thunk_EXT_FUN_b4031008();
+  func_0x00056574();
   *(uint *)(param_1 + 0xf8) = uVar1;
   return;
 }

@@ -1,17 +1,21 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x30436，调用原处理后清零 0x574e0 的首字段和 +2、+4 两个字段。
 // 名称：FUN_00406fd4
 // 地址：0x406fd4
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x30436 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_00406fd4(void)
 
 {
-  thunk_EXT_FUN_b4031008();
-  _DAT_74e00005 = 0;
-  _DAT_74e00009 = 0;
-  _DAT_74e00001 = 0;
+  undefined2 *puVar1;
+
+  func_0x00055a70();
+  puVar1 = _DAT_00030514;
+  *(undefined4 *)(_DAT_00030514 + 2) = 0;
+  *(undefined4 *)(puVar1 + 4) = 0;
+  *puVar1 = 0;
   return;
 }

@@ -1,16 +1,15 @@
-// 功能：功能未能确认；检查 *DAT_8011c264 与掩码 0x20 按位与的结果是否为零。
+// 功能：功能未能确认。向 0x801204b0 写入字节，按 v0 是否为零选择路径，在 0x8011c25a 经 v0 转交处理。
 // 名称：FUN_8011c240
 // 地址：0x8011c240
 // 组件：realtek-bt-chip-3
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，MIPS16 带延迟槽
 
 void FUN_8011c240(void)
 
 {
-  if ((*DAT_8011c264 & 0x20) != 0) {
-    *(byte *)(DAT_8011c268 + 0x408) = DAT_8011c264[0x17];
+  if ((*pbRam8011c264 & 0x20) != 0) {
+    *(byte *)(iRam8011c268 + 0x408) = pbRam8011c264[0x17];
   }
-  (*(code *)*DAT_8011c26c)();
-                    /* WARNING: Treating indirect jump as return */
+  (*(code *)*puRam8011c26c)();
   return;
 }

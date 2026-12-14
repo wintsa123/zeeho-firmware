@@ -1,95 +1,104 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x417ae，清除 0x58fac 的 +0xc 和 +0xd，扫描 23 个八字节对象项，按类型与状态汇总记录。
 // 名称：FUN_0041834c
 // 地址：0x41834c
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x417ae 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0041834c(void)
 
 {
-  char cVar1;
+  int iVar1;
   int iVar2;
-  uint uVar3;
-  byte *pbVar4;
-  ushort *puVar5;
+  uint *puVar3;
+  char cVar4;
+  int iVar5;
   uint uVar6;
-  uint uVar7;
+  byte *pbVar7;
+  ushort *puVar8;
+  uint uVar9;
+  uint uVar10;
 
-  uVar7 = 0xffffffff;
-  uVar6 = 0;
-  DAT_0c480011 = '\0';
-  DAT_0c480012 = '\0';
+  iVar1 = _DAT_00041ae8;
+  uVar10 = 0xffffffff;
+  uVar9 = 0;
+  *(undefined1 *)(_DAT_00041ae8 + 0xc) = 0;
+  *(undefined1 *)(iVar1 + 0xd) = 0;
+  iVar2 = _DAT_00041aec;
   do {
-    iVar2 = *(int *)(uVar6 * 8 + 0x102c0000);
-    if (iVar2 != 0) {
-      cVar1 = *(char *)(uVar6 * 8 + 0x102c0004);
-      if (cVar1 == '\0') {
-LAB_004183c0:
-        if ((*(int *)(iVar2 + 8) != 0) && (*(byte *)(iVar2 + 0x35) < uVar7)) {
-          uVar7 = (uint)*(byte *)(iVar2 + 0x35);
+    iVar5 = *(int *)(iVar2 + uVar9 * 8);
+    if (iVar5 != 0) {
+      cVar4 = *(char *)(uVar9 * 8 + iVar2 + 4);
+      if (cVar4 == '\0') {
+LAB_00041822:
+        if ((*(int *)(iVar5 + 8) != 0) && (*(byte *)(iVar5 + 0x35) < uVar10)) {
+          uVar10 = (uint)*(byte *)(iVar5 + 0x35);
         }
       }
-      else if (cVar1 == '\x01') {
-        if ((*(char *)(iVar2 + 0xce) == 'J') || (*(char *)(iVar2 + 0xce) == 'K')) {
-          uVar3 = (uint)*(ushort *)(iVar2 + 0x48);
-          if (uVar3 < uVar7) {
-            uVar7 = uVar3;
+      else if (cVar4 == '\x01') {
+        if ((*(char *)(iVar5 + 0xce) == 'J') || (*(char *)(iVar5 + 0xce) == 'K')) {
+          uVar6 = (uint)*(ushort *)(iVar5 + 0x48);
+          if (uVar6 < uVar10) {
+            uVar10 = uVar6;
           }
-          if (uVar3 * 0x14 >> 5 < 0x65) {
-            cVar1 = thunk_EXT_FUN_b403100a((uint)*(ushort *)(iVar2 + 0x44) * 100);
+          if (uVar6 * 0x14 >> 5 < 0x65) {
+            cVar4 = func_0x00055404((uint)*(ushort *)(iVar5 + 0x44) * 100);
           }
           else {
-            cVar1 = '\0';
+            cVar4 = '\0';
           }
-          DAT_0c480011 = cVar1 + DAT_0c480011;
-          DAT_0c480012 = DAT_0c480012 + '\x01';
+          *(char *)(iVar1 + 0xc) = cVar4 + *(char *)(iVar1 + 0xc);
+          *(char *)(iVar1 + 0xd) = *(char *)(iVar1 + 0xd) + '\x01';
         }
       }
       else {
-        if (cVar1 == '\x02') goto LAB_004183c0;
-        if ((cVar1 == '\x03') && (*(char *)(iVar2 + 0x1e6) == '\x0e')) {
-          uVar3 = (uint)*(ushort *)(iVar2 + 0x26c) << 1;
-          if (uVar3 < uVar7) {
-            uVar7 = uVar3;
+        if (cVar4 == '\x02') goto LAB_00041822;
+        if ((cVar4 == '\x03') && (*(char *)(iVar5 + 0x1e6) == '\x0e')) {
+          uVar6 = (uint)*(ushort *)(iVar5 + 0x26c) << 1;
+          if (uVar6 < uVar10) {
+            uVar10 = uVar6;
           }
-          if ((uint)*(ushort *)(iVar2 + 0x26c) * 0x28 >> 5 < 0x65) {
-            cVar1 = thunk_EXT_FUN_b403100a(100);
+          if ((uint)*(ushort *)(iVar5 + 0x26c) * 0x28 >> 5 < 0x65) {
+            cVar4 = func_0x00055404(100);
           }
           else {
-            cVar1 = '\0';
+            cVar4 = '\0';
           }
-          DAT_0c480011 = cVar1 + DAT_0c480011;
+          *(char *)(iVar1 + 0xc) = cVar4 + *(char *)(iVar1 + 0xc);
         }
       }
     }
     do {
-      uVar6 = uVar6 + 1 & 0xff;
-      if (0x16 < uVar6) {
-        if ((DAT_102c0001 != '\0') && (_DAT_0fec0008 < uVar7)) {
-          uVar7 = (uint)_DAT_0fec0008;
+      puVar3 = _DAT_00041af8;
+      iVar5 = _DAT_00041ac4;
+      uVar9 = uVar9 + 1 & 0xff;
+      if (0x16 < uVar9) {
+        if ((*(char *)(_DAT_00041af0 + 1) != '\0') && (*(ushort *)(_DAT_00041af4 + 8) < uVar10)) {
+          uVar10 = (uint)*(ushort *)(_DAT_00041af4 + 8);
         }
-        if (uVar7 != 0xffffffff) {
-          uVar7 = uVar7 << 1;
+        if (uVar10 != 0xffffffff) {
+          uVar10 = uVar10 << 1;
         }
-        uVar6 = (uint)DAT_01880009;
-        uVar7 = uVar7 >> 1;
-        if (uVar6 != 0) {
-          pbVar4 = (byte *)(_DAT_0ad40000 + 0x52);
-          puVar5 = (ushort *)(_DAT_79540001 + 0x58);
+        *_DAT_00041af8 = uVar10;
+        uVar9 = (uint)*(byte *)(iVar5 + 8);
+        uVar10 = uVar10 >> 1;
+        if (uVar9 != 0) {
+          pbVar7 = (byte *)(*_DAT_00041ac8 + 0x52);
+          puVar8 = (ushort *)(*_DAT_00041ad8 + 0x58);
           do {
-            if (((int)((uint)*pbVar4 << 0x1a) < 0) && ((uint)*puVar5 << 1 < uVar7)) {
-              uVar7 = (uint)*puVar5 << 1;
+            if (((int)((uint)*pbVar7 << 0x1a) < 0) && ((uint)*puVar8 << 1 < uVar10)) {
+              uVar10 = (uint)*puVar8 << 1;
             }
-            pbVar4 = pbVar4 + 0xe8;
-            puVar5 = puVar5 + 0x3e;
-            uVar6 = uVar6 - 1;
-          } while (uVar6 != 0);
+            pbVar7 = pbVar7 + 0xe8;
+            puVar8 = puVar8 + 0x3e;
+            uVar9 = uVar9 - 1;
+          } while (uVar9 != 0);
         }
-        _DAT_019c0000 = uVar7 << 1;
+        *puVar3 = uVar10 << 1;
         return;
       }
-    } while (0x16 < uVar6);
+    } while (0x16 < uVar9);
   } while( true );
 }

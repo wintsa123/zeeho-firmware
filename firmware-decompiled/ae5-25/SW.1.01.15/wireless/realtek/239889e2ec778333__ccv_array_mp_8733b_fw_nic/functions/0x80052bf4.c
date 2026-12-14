@@ -1,71 +1,79 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：按标识及带宽字段处理固定速率配置并更新各项统计。
 // 名称：FUN_80052bf4
 // 地址：0x80052bf4
 // 组件：ccv_array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Instruction at (ram,0x80052dd8) overlaps instruction at (ram,0x80052dd4)
-    */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_80052bf4(void)
 
 {
   byte bVar1;
-  undefined1 uVar2;
-  int iVar3;
-  uint uVar4;
-  ushort *puVar5;
-  code *UNRECOVERED_JUMPTABLE;
-  ushort *local_28;
-  byte *local_24;
-  ushort *local_20;
+  int iVar2;
+  undefined4 uVar3;
+  undefined1 uVar4;
+  undefined1 uVar5;
+  uint uVar6;
+  int iVar7;
+  ushort *puStack_28;
+  byte *pbStack_24;
 
-  puVar5 = (ushort *)&DAT_80207618;
-  bVar1 = *DAT_8020194c;
-  uVar4 = 0;
-  DAT_80207b24 = DAT_80207b24 & 0xfb | (*DAT_80201950 >> 5 & 1) << 2;
-  local_24 = &DAT_80207c08;
-  local_28 = (ushort *)&DAT_80207bc8;
+  iVar7 = -0x7fdf89e8;
+  bVar1 = *pbRam8020194c;
+  uVar6 = 0;
+  bRam80207b24 = bRam80207b24 & 0xfb | (*pbRam80201950 >> 5 & 1) << 2;
+  pbStack_24 = (byte *)0x80207c08;
+  puStack_28 = (ushort *)0x80207bc8;
   do {
-    if ((DAT_80200488 != (code *)0x0) && ((*DAT_80200488)(uVar4), (puVar5[4] & 0x40) == 0)) {
-      if ((DAT_80207b24 & 4) != 0) {
-        if ((uVar4 & 0xff) == (uint)bVar1) {
-          FUN_8005064c(uVar4,uVar4,*DAT_80201958,*DAT_80201954);
+    iVar2 = (*pcRam80200488)(uVar6);
+    if ((iVar2 != 0) && ((*(byte *)(iVar7 + 8) & 0x40) == 0)) {
+      if ((bRam80207b24 & 4) != 0) {
+        if ((uVar6 & 0xff) == (uint)bVar1) {
+          uVar4 = *puRam80201954;
+          uVar5 = *puRam80201958;
+          if ((uRam80207240 & 0x800) != 0) {
+            FUN_8005064c(0x80202218,uVar6,uVar5,uVar4);
+          }
         }
-        else if (bVar1 == 0xff) {
-          FUN_8005064c(s_Fix_id__bx_Bw__bx_Rt__bx_80202218,*DAT_80201954,*DAT_80201958,*DAT_80201954
-                      );
+        else {
+          if (bVar1 != 0xff) goto LAB_80052d28;
+          uVar4 = *puRam80201954;
+          uVar5 = *puRam80201958;
+          if ((uRam80207240 & 0x800) != 0) {
+            FUN_8005064c(0x80202218,uVar6,uVar5,uVar4);
+          }
         }
+        FUN_80052974(uVar6,uVar4,0,uVar5);
       }
-      iVar3 = FUN_80052974();
-      if (iVar3 == 0) {
-        *(byte *)((int)puVar5 + 0xf) = *(byte *)((int)puVar5 + 0xf) | 0x40;
+LAB_80052d28:
+      if (*(char *)(iVar7 + 0x25) == '\0') {
+        *(byte *)(iVar7 + 0xf) = *(byte *)(iVar7 + 0xf) | 0x40;
       }
       else {
-        *(byte *)((int)puVar5 + 0xf) = *(byte *)((int)puVar5 + 0xf) & 0xbf;
+        *(byte *)(iVar7 + 0xf) = *(byte *)(iVar7 + 0xf) & 0xbf;
       }
-      *local_24 = *local_24 + 1;
-      local_20 = puVar5;
-      if (0x27 < *local_24) {
-        local_20 = local_28;
-        FUN_80051b88((uint)*local_28 - (uint)local_28[0x10]);
-        FUN_8005064c(s_ID__bx_BCnt__bx_BT__x_BOk__x_80202234,uVar4,*local_24,*local_28,
-                     local_28[0x10]);
+      *pbStack_24 = *pbStack_24 + 1;
+      if (0x27 < *pbStack_24) {
+        uVar3 = FUN_80051b88((uint)*puStack_28 - (uint)puStack_28[0x10]);
+        if ((uRam80207240 & 0x10) != 0) {
+          FUN_8005064c(0x80202234,uVar6,*pbStack_24,*puStack_28,puStack_28[0x10]);
+        }
+        if ((uRam80207240 & 0x10) != 0) {
+          FUN_8005064c(0x80202254,uVar6,*(undefined1 *)(iVar7 + 3),uVar3);
+        }
+        FUN_80051408(uVar6);
       }
-      FUN_8005064c(uVar4,uVar4,*(undefined1 *)((int)puVar5 + 3),local_20);
-      FUN_80051408();
+      if (((uVar6 & 0xff) == 0) && ((uRam80207240 & 0x800) != 0)) {
+        FUN_8005064c(0x80202270,*(undefined1 *)(iVar7 + 0x25));
+      }
+      *(undefined1 *)(iVar7 + 0x25) = 0;
+      FUN_80052604(uVar6);
     }
-    uVar2 = FUN_8005064c(s_RaOccNum_bx_80202270,*(undefined1 *)((int)puVar5 + 0x25));
-    *(undefined1 *)((int)puVar5 + 0x25) = uVar2;
-    FUN_80052604(uVar4);
-    uVar4 = uVar4 + 1;
-    local_24 = local_24 + 1;
-    local_28 = local_28 + 1;
-    puVar5 = puVar5 + 0x18;
-  } while (uVar4 != 0x10);
-                    /* WARNING: Could not recover jumptable at 0x80052e02. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
-  return;
+    uVar6 = uVar6 + 1;
+    pbStack_24 = pbStack_24 + 1;
+    puStack_28 = puStack_28 + 1;
+    iVar7 = iVar7 + 0x30;
+    if (uVar6 == 0x10) {
+      return;
+    }
+  } while( true );
 }

@@ -1,11 +1,10 @@
-// 功能：功能未能确认。
+// 功能：功能未能确认。读取 0x80204a70 的字节，写入 s0+0x0 指向的半字，比较 a2 与 255。
 // 名称：FUN_8010a390
 // 地址：0x8010a390
 // 组件：array_mp_8821c_fw_nic
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
+// 执行地址 0x8003a390。FUN_ 使用索引地址，数据、标签与指针值沿用执行坐标。
 void FUN_8010a390(short param_1,char param_2,uint param_3,uint param_4)
 
 {
@@ -16,10 +15,10 @@ void FUN_8010a390(short param_1,char param_2,uint param_3,uint param_4)
   undefined2 uVar5;
   uint uVar6;
 
-  bVar2 = DAT_80204a70 & 1;
-  bVar1 = DAT_802044d8 & 1;
-  uVar4 = param_1 + (*_DAT_8003e408 & 0xfff);
-  *_DAT_8003e404 = uVar4;
+  bVar2 = bRam80204a70 & 1;
+  bVar1 = bRam802044d8 & 1;
+  uVar4 = param_1 + (*puRam8003e408 & 0xfff);
+  *puRam8003e404 = uVar4;
   iVar3 = (uint)uVar4 * 0x80;
   uVar4 = *(ushort *)(iVar3 + iRam8003e86c);
   uVar6 = *(uint *)(iVar3 + iRam8003e870);
@@ -34,8 +33,8 @@ void FUN_8010a390(short param_1,char param_2,uint param_3,uint param_4)
     uVar6 = uVar6 & 0xffffe0ff;
   }
   if ((param_3 & 0xff) != 0xff) {
-    *(uint *)(iVar3 + iRam8003e870) =
-         (param_3 & 0xff) << 0x12 | _DAT_8003e354 | uRam8003e878 & uVar6;
+    *(uint *)(iVar3 + iRam8003e870) = (param_3 & 0xff) << 0x12 | uRam8003e354 | uRam8003e878 & uVar6
+    ;
   }
   if ((bVar1 == 0) && (bVar2 == 0)) {
     *(byte *)(iVar3 + iRam8003e87c) = *(byte *)(iVar3 + iRam8003e87c) & 0x7f;

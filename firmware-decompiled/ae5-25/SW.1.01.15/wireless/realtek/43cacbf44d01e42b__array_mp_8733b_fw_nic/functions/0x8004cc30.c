@@ -1,49 +1,33 @@
-// 功能：功能未能确认；按 MIPS16 独立重试仍未得到完整正文，延迟槽和间接调用需结合原指令核对，正文不完整。
+// 功能：通过 0x802004e0 读取 0x1f9 至 0x1fd 的配置字段，拆分位域，并对 0x4f 与字符 W 的组合单独赋值。
 // 名称：FUN_8004cc30
 // 地址：0x8004cc30
 // 组件：array_mp_8733b_fw_nic
-// 反编译器：Ghidra 12.2
-
-/* WARNING: Control flow encountered bad instruction data */
+// 反编译器：Ghidra 12.2 与 GNU objdump 2.40，Realtek Wi-Fi 压缩指令，无延迟槽模型
 
 void FUN_8004cc30(void)
 
 {
-  byte bVar1;
-  int iVar2;
-  int extraout_v1;
-  int extraout_v1_00;
-  int extraout_v1_01;
-  undefined1 *puVar3;
-  undefined1 *puVar4;
-  undefined1 auStack_28 [16];
-  undefined1 local_18;
-  undefined1 auStack_17 [11];
+  byte bStack_18;
+  char acStack_17 [11];
 
-  puVar3 = auStack_28;
-  puVar4 = auStack_28;
-  (*DAT_802004e0)(0x1f9,&local_18);
-  DAT_802071d8 = *(byte *)(extraout_v1 + 0x10) >> 4;
-  (*DAT_802004e0)(auStack_28,&local_18);
-  bVar1 = puVar3[0x10];
-  DAT_802071d4 = bVar1 & 7;
-  DAT_802071da = (undefined1)((int)(bVar1 & 0x18) >> 3);
-  DAT_802071d5 = bVar1 >> 5;
-  (*DAT_802004e0)(auStack_28,&local_18);
-  DAT_802071d9 = puVar4[0x10] & 0xf;
-  if ((puVar4[0x10] == 0x4f) &&
-     ((*DAT_802004e0)(0x1fa,auStack_17), *(char *)(extraout_v1_00 + 0x11) == 'W')) {
-    DAT_802071da = 2;
+  (*pcRam802004e0)(0x1f9,&bStack_18);
+  bRam802071d8 = bStack_18 >> 4;
+  (*pcRam802004e0)(0x1fb,&bStack_18);
+  bRam802071d4 = bStack_18 & 7;
+  uRam802071da = (undefined1)((int)(bStack_18 & 0x18) >> 3);
+  bRam802071d5 = bStack_18 >> 5;
+  (*pcRam802004e0)(0x1fc,&bStack_18);
+  bRam802071d9 = bStack_18 & 0xf;
+  if ((bStack_18 == 0x4f) && ((*pcRam802004e0)(0x1fa,acStack_17), acStack_17[0] == 'W')) {
+    uRam802071da = 2;
   }
-  (*DAT_802004e0)(0x1fd,&local_18);
-  DAT_802071d7 = *(byte *)(extraout_v1_01 + 0x10) >> 6;
-  DAT_802071d6 = (undefined1)((int)(*(byte *)(extraout_v1_01 + 0x10) & 0xc) >> 2);
-  iVar2 = FUN_8004ca60();
-  if (**(char **)(iVar2 + 0x1ab4) == -3) {
-                    /* WARNING: Bad instruction - Truncating control flow here */
-    halt_baddata();
+  (*pcRam802004e0)(0x1fd,&bStack_18);
+  bRam802071d7 = bStack_18 >> 6;
+  uRam802071d6 = (undefined1)((int)(bStack_18 & 0xc) >> 2);
+  FUN_8004ca60();
+  if (*pcRam80201ab4 == -3) {
+    FUN_8004cb94();
   }
   FUN_8004c860();
-                    /* WARNING: Treating indirect jump as return */
   return;
 }

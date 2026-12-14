@@ -1,42 +1,53 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x387ae，清理当前索引和活动计数，更新 0xe8 字节记录表中的关联项，再同步全局状态。
 // 名称：FUN_0040f34c
 // 地址：0x40f34c
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x387ae 独立重导。正文中的绝对地址按内层镜像解释。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0040f34c(uint param_1)
 
 {
-  int iVar1;
+  int *piVar1;
   int iVar2;
-  uint uVar3;
+  ushort *puVar3;
   int iVar4;
+  int iVar5;
+  uint uVar6;
+  int iVar7;
 
-  iVar1 = _DAT_79600001;
-  _DAT_79600001 = 0;
-  _DAT_021c0009 = 0;
-  DAT_021c0007 = DAT_021c0007 + -1;
-  *(undefined4 *)(param_1 * 0xe8 + _DAT_aa040000 + 8) = 0;
-  *(undefined4 *)(param_1 * 0xe8 + _DAT_aa040000 + 4) = 0;
-  if ((DAT_021c0007 != '\0') && (uVar3 = 0, DAT_70900009 != 0)) {
+  iVar5 = _DAT_00038a74;
+  iVar4 = *_DAT_00038a70;
+  *_DAT_00038a70 = 0;
+  *(undefined4 *)(iVar5 + 4) = 0;
+  *(char *)(iVar5 + 2) = *(char *)(iVar5 + 2) + -1;
+  piVar1 = _DAT_00038a78;
+  *(undefined4 *)(param_1 * 0xe8 + *_DAT_00038a78 + 8) = 0;
+  *(undefined4 *)(param_1 * 0xe8 + *piVar1 + 4) = 0;
+  puVar3 = _DAT_00038a80;
+  iVar2 = _DAT_00038a7c;
+  if ((*(char *)(iVar5 + 2) != '\0') && (uVar6 = 0, *(char *)(_DAT_00038a7c + 8) != '\0')) {
     do {
-      if (uVar3 != param_1) {
-        iVar4 = uVar3 * 0xe8;
-        iVar2 = *(int *)(iVar4 + _DAT_aa040000 + 4);
-        if ((iVar2 != 0) && (iVar2 == iVar1)) {
-          if ((_DAT_79600001 == 0) &&
-             ((_DAT_79600001 = (*_DAT_4b7c0005)(&DAT_4b7c0005), _DAT_79600001 == 0 &&
-              ((int)((uint)_DAT_70900001 << 0x1e) < 0)))) {
-            (*_DAT_0c980000)(3,1,"locate memory for MultiAdvInfo_pLE_Conn failed!");
+      if (uVar6 != param_1) {
+        iVar7 = uVar6 * 0xe8;
+        iVar5 = *(int *)(iVar7 + *_DAT_00038a78 + 4);
+        if ((iVar5 != 0) && (iVar5 == iVar4)) {
+          if (*_DAT_00038a70 == 0) {
+            iVar5 = (*(code *)*_DAT_00038a88)(_DAT_00038a84);
+            *_DAT_00038a70 = iVar5;
+            if ((iVar5 == 0) && ((int)((uint)*puVar3 << 0x1e) < 0)) {
+              (*(code *)*_DAT_00038ac0)(3,1,0x38a8c);
+            }
           }
-          *(int *)(iVar4 + _DAT_01880000 + 4) = _DAT_79600001;
-          *(undefined4 *)(iVar4 + _DAT_01880000 + 8) = _DAT_021c0009;
+          piVar1 = _DAT_00038a78;
+          *(int *)(iVar7 + *_DAT_00038a78 + 4) = *_DAT_00038a70;
+          *(undefined4 *)(iVar7 + *piVar1 + 8) = *(undefined4 *)(_DAT_00038a74 + 4);
         }
       }
-      uVar3 = uVar3 + 1 & 0xff;
-    } while (uVar3 < DAT_70900009);
+      uVar6 = uVar6 + 1 & 0xff;
+    } while (uVar6 < *(byte *)(iVar2 + 8));
   }
   return 0;
 }

@@ -1,75 +1,86 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：QCA6125 补丁 0x43e0e，保存共享状态并换算当前计时，临时切换标志调用 0x127d4，恢复标志并请求类型 3 消息。
 // 名称：FUN_0041a9ac
 // 地址：0x41a9ac
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// QCA6125 补丁 0x43e0e 独立重导。绝对地址使用载荷坐标，未定型寄存器和栈参数仍需复核。
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0041a9ac(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  bool bVar1;
-  int iVar2;
-  undefined2 uVar3;
-  int iVar4;
-  uint uVar5;
-  int extraout_r1;
-  uint uVar6;
+  undefined2 uVar1;
+  bool bVar2;
+  undefined2 *puVar3;
+  uint *puVar4;
+  int iVar5;
+  int iVar6;
   uint uVar7;
+  int extraout_r1;
   uint uVar8;
+  undefined4 uVar9;
+  undefined4 uVar10;
+  uint uVar11;
 
-  uVar3 = _DAT_102c0007;
-  iVar4 = (*_DAT_391c0000)(_DAT_0ad40015);
-  iVar2 = _DAT_0fcc0000;
-  uVar6 = 0;
-  bVar1 = (bool)isCurrentModePrivileged();
-  if (bVar1) {
-    uVar6 = isIRQinterruptsEnabled();
+  uVar1 = _DAT_00043f78[1];
+  iVar6 = (*(code *)*_DAT_00043f98)(*(undefined4 *)(_DAT_00043f94 + 0x10));
+  puVar4 = _DAT_00043f84;
+  uVar8 = 0;
+  bVar2 = (bool)isCurrentModePrivileged();
+  if (bVar2) {
+    uVar8 = isIRQinterruptsEnabled();
   }
+  *_DAT_00043f84 = *_DAT_00043f84 << 1 | uVar8;
   disableIRQinterrupts();
-  bVar1 = (bool)isCurrentModePrivileged();
-  if (bVar1) {
-    enableIRQinterrupts((uVar6 & 1) == 1);
+  uVar8 = *(uint *)(_DAT_00043fb0 + 4);
+  bVar2 = (bool)isCurrentModePrivileged();
+  if (bVar2) {
+    enableIRQinterrupts((*puVar4 & 1) == 1);
   }
-  _DAT_8ed0000d = param_1[1];
-  _DAT_8ed00009 = *param_1;
-  _DAT_8ed00011 = param_1[2];
-  uVar7 = _DAT_0fec0005 - iVar4 & 0xfffffff;
-  uVar8 = _DAT_0fec0005;
-  if (uVar7 < 0x641) {
-    uVar7 = (uint)_DAT_0fec0009 * 2;
+  *puVar4 = *puVar4 >> 1;
+  iVar5 = _DAT_00043f90;
+  uVar10 = param_1[1];
+  uVar9 = *param_1;
+  *(undefined4 *)(_DAT_00043f90 + 0x10) = param_1[2];
+  *(undefined4 *)(iVar5 + 0xc) = uVar10;
+  *(undefined4 *)(iVar5 + 8) = uVar9;
+  uVar11 = uVar8 - iVar6 & 0xfffffff;
+  if (uVar11 < 0x641) {
+    uVar11 = (uint)*(ushort *)(_DAT_00043fb0 + 8) * 2;
     do {
-      uVar8 = uVar7 + uVar8 & 0xfffffff;
-    } while ((uVar8 - iVar4 & 0xfffffff) < 0x641);
+      uVar8 = uVar11 + uVar8 & 0xfffffff;
+    } while ((uVar8 - iVar6 & 0xfffffff) < 0x641);
   }
-  uVar5 = 0;
-  bVar1 = (bool)isCurrentModePrivileged();
-  if (bVar1) {
-    uVar5 = isIRQinterruptsEnabled();
+  uVar7 = 0;
+  bVar2 = (bool)isCurrentModePrivileged();
+  if (bVar2) {
+    uVar7 = isIRQinterruptsEnabled();
   }
-  _DAT_01b40000 = _DAT_01b40000 << 1 | uVar6 & 0xfffffffe | uVar5;
+  *puVar4 = *puVar4 << 1 | uVar7;
   disableIRQinterrupts();
-  if (_DAT_0fcc0000 != 0) {
-    thunk_EXT_FUN_b403100a(*(undefined1 *)(_DAT_0fcc0000 + 0x14),0x4c,0x640,uVar7,param_4);
-    (**(code **)(extraout_r1 * 4 + 0x27d40001))(iVar2);
-    uVar6 = _DAT_01b40000;
-    *(undefined1 *)(_DAT_01b40000 + 0x16) = *(undefined1 *)(_DAT_01b40000 + 0x14);
-    *(undefined1 *)(uVar6 + 0x14) = 0;
-    *(undefined1 *)(uVar6 + 0x12) = 0;
-    *(undefined1 *)(uVar6 + 0x13) = 0;
-    *(undefined2 *)(uVar6 + 0x10) = 0;
-    _DAT_0fcc0000 = 0;
+  iVar6 = *_DAT_00043f80;
+  if (iVar6 != 0) {
+    func_0x00055404(*(undefined1 *)(iVar6 + 0x14),0x4c,0x640,uVar11,param_4);
+    (**(code **)(_DAT_00043f88 + extraout_r1 * 4))(iVar6);
+    iVar6 = *_DAT_00043f80;
+    *(undefined1 *)(iVar6 + 0x16) = *(undefined1 *)(iVar6 + 0x14);
+    *(undefined1 *)(iVar6 + 0x14) = 0;
+    *(undefined1 *)(iVar6 + 0x12) = 0;
+    *(undefined1 *)(iVar6 + 0x13) = 0;
+    *(undefined2 *)(iVar6 + 0x10) = 0;
+    *_DAT_00043f80 = 0;
   }
-  bVar1 = (bool)isCurrentModePrivileged();
-  if (bVar1) {
-    enableIRQinterrupts((_DAT_01b40000 & 1) == 1);
+  bVar2 = (bool)isCurrentModePrivileged();
+  if (bVar2) {
+    enableIRQinterrupts((*puVar4 & 1) == 1);
   }
-  _DAT_01b40000 = _DAT_01b40000 >> 1;
-  _DAT_797ee066 = _DAT_797ee064;
-  _DAT_0ad40009 = uVar8;
-  (*_DAT_8ed00001)();
-  _DAT_797ee066 = uVar3;
+  *puVar4 = *puVar4 >> 1;
+  puVar3 = _DAT_00043f78;
+  _DAT_00043f78[1] = *_DAT_00043f78;
+  *(uint *)(_DAT_00043f90 + 4) = uVar8;
+  (*(code *)*_DAT_00043f8c)();
+  puVar3[1] = uVar1;
   FUN_00409688();
   return;
 }

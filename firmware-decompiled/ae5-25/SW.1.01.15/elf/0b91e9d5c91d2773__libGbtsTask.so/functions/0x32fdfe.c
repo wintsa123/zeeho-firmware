@@ -1,58 +1,56 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0xe8e0 copy_file，打开源文件和目标文件，循环读写复制数据，并在返回前关闭描述符。
 // 名称：FUN_0032fdfe
 // 地址：0x32fdfe
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-undefined4 FUN_0032fdfe(undefined4 param_1,undefined4 param_2)
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x1e8e0。
+undefined4 FUN_0032fdfe(char *param_1,char *param_2)
 
 {
   int iVar1;
-  uint uVar2;
-  uint uVar3;
-  undefined4 uVar4;
-  int iVar5;
-  undefined1 *puVar6;
+  uint __fd;
+  uint __fd_00;
+  undefined4 uVar2;
+  ssize_t sVar3;
+  size_t __n;
+  undefined1 *__buf;
   undefined1 auStack_2c [24];
 
-  iVar1 = FUN_00327b44();
+  iVar1 = driver_get_log_level();
   if (1 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-    FUN_0032800c(*_DAT_28e9bc0d,0x3b88fe2d,param_1,param_2,0x3b88fe23);
+    fprintf(stdout,"[GOC-D] copy %s to %s%s",param_1,param_2,"\n");
   }
-  uVar2 = FUN_00327670(param_1,0);
-  uVar3 = FUN_00327674(param_2,0x41,0x1a4);
-  if ((int)(uVar3 | uVar2) < 0) {
-    iVar1 = FUN_00327b48();
+  __fd = open(param_1,0);
+  __fd_00 = open(param_2,0x41,0x1a4);
+  if ((int)(__fd_00 | __fd) < 0) {
+    iVar1 = driver_get_log_level();
     if (0 < iVar1) {
-                    /* WARNING: Subroutine does not return */
-      FUN_0032800c(*_DAT_82e9bbfc,0xe95ffe63,0x3b6afe5f);
+      fprintf(stderr,"[GOC-E] open file err%s","\n");
     }
-    if (-1 < (int)uVar3) {
-      FUN_00327f38(uVar3);
+    if (-1 < (int)__fd_00) {
+      close(__fd_00);
     }
-    if ((int)uVar2 < 0) {
-      uVar4 = 0xffffffff;
+    if ((int)__fd < 0) {
+      uVar2 = 0xffffffff;
     }
     else {
-      FUN_00327f34(uVar2);
-      uVar4 = 0xffffffff;
+      close(__fd);
+      uVar2 = 0xffffffff;
     }
   }
   else {
-    while (iVar1 = FUN_00327b90(uVar2,auStack_2c,0x14), 0 < iVar1) {
-      puVar6 = auStack_2c;
-      for (; iVar1 != 0; iVar1 = iVar1 - iVar5) {
-        iVar5 = FUN_00327b98(uVar3,puVar6,iVar1);
-        puVar6 = puVar6 + iVar5;
+    while (__n = read(__fd,auStack_2c,0x14), 0 < (int)__n) {
+      __buf = auStack_2c;
+      for (; __n != 0; __n = __n - sVar3) {
+        sVar3 = write(__fd_00,__buf,__n);
+        __buf = __buf + sVar3;
       }
     }
-    FUN_00327a60(uVar3);
-    FUN_00327f38(uVar2);
-    FUN_00327f34(uVar3);
-    uVar4 = 0;
+    fsync(__fd_00);
+    close(__fd);
+    close(__fd_00);
+    uVar2 = 0;
   }
-  return uVar4;
+  return uVar2;
 }

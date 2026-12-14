@@ -1,16 +1,17 @@
-// 功能：功能未能确认；只读数据节中的候选入口，可能属于嵌入载荷，指令模式与边界未证实。
+// 功能：内嵌驱动 0x1063c get_day_of_month，读取本地时间，返回当月日期对 10 取余的个位数字。
 // 名称：FUN_00331b5a
 // 地址：0x331b5a
 // 组件：libGbtsTask.so
-// 反编译器：Ghidra 12.2
+// 反编译器：Ghidra 12.2，结合静态指令复核
 
+// 内嵌驱动与独立驱动装载段逐字节相同。以下数据地址和调用名沿用独立驱动索引 0x2063c。
 int FUN_00331b5a(void)
 
 {
-  int iVar1;
-  undefined1 auStack_c [4];
+  tm *ptVar1;
+  time_t tStack_c;
 
-  FUN_00327fd0(auStack_c);
-  iVar1 = FUN_0032774c(auStack_c);
-  return *(int *)(iVar1 + 0xc) % 10;
+  time(&tStack_c);
+  ptVar1 = localtime(&tStack_c);
+  return ptVar1->tm_mday % 10;
 }
