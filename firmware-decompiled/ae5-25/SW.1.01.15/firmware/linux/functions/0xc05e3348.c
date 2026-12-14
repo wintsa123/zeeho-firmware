@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0xe。
+// 功能：把 USB OTG 状态枚举转换为可读名称，下标越界（>=14）时返回 "UNDEFINED"。
 // 名称：usb_otg_state_string
 // 地址：0xc05e3348
 // 组件：Linux

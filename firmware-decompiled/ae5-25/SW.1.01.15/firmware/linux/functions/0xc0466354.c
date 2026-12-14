@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：迁移整个 pageblock 内的空闲页：先校验 pageblock 范围在 zone 内并钳制边界，然后调用 move_freepages 迁移并返回页数。
 // 名称：move_freepages_block
 // 地址：0xc0466354
 // 组件：Linux

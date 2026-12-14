@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：QList<QString> 共享数据析构：从后向前对 [begin,end) 内每个 QString 元素调用 ~QString，然后 QListData::dispose 释放数据块；供 QList<QString> 的 detach/detach_helper_grow 在引用归零时调用。
 // 名称：FUN_421e5674
 // 地址：0x421e5674
 // 组件：libexesvc.so.1.0.0

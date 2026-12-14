@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_alloc_clusters、fat_chain_add 的调用。
+// 功能：为 FAT inode 分配新簇并加入簇链：fat_alloc_clusters 取簇，fat_chain_add 扩展链，失败释放簇。
 // 名称：fat_add_cluster
 // 地址：0xc04db39c
 // 组件：Linux

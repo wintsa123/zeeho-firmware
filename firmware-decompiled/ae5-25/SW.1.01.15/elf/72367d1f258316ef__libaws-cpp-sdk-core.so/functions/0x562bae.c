@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_utf8_decoder_update、aws_utf8_decoder_finalize 的调用。
+// 功能：校验一段内存是否为合法 UTF-8：构造临时解码器状态并喂入全部数据，再执行 finalize，两步均成功返回0，失败返回 -1。
 // 名称：aws_decode_utf8
 // 地址：0x562bae
 // 组件：libaws-cpp-sdk-core.so

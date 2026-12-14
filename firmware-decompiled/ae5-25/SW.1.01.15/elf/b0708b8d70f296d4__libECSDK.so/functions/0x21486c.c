@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_txt2obj、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OBJ_txt2obj、ERR_put_error、ERR_add_error_data、ASN1_OBJECT_free、ASN1_STRING_free，使用字符串 "v3_conf.c"，并访问全局量 LAB_00214914，根据条件分支处理。
 // 名称：FUN_0021486c
 // 地址：0x21486c
 // 组件：libECSDK.so

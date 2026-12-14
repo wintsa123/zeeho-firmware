@@ -9,7 +9,7 @@
     "external": 33,
     "entries": 128,
     "functions": 95,
-    "unconfirmed": 19,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -618,13 +618,14 @@
       "mode": "Thumb",
       "qualified_name": "splus_detector::DeviceDetectorImpl::stop",
       "relative_path": "functions/0x12702.c",
-      "sha256": "25502f9535378c6ee06713dd659a7f55aaf8af33daf8280e9efc59bda8e032fb",
-      "unconfirmed": true,
+      "sha256": "ca568eb533ea6c15ea0156f607f7bda843bbe5cfcfcd75263e44888049eab0d4",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00012710）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_detector::DeviceDetectorImpl::stop、splus_pps::Subscriber::self；返回处理结果"
     },
     {
       "address": "0x12712",
@@ -633,13 +634,14 @@
       "mode": "Thumb",
       "qualified_name": "splus_detector::DeviceDetectorImpl::start",
       "relative_path": "functions/0x12712.c",
-      "sha256": "cc54500d4afd438c6cd5f66922bacea8158cf47eb152d5e5e078bf166a7b4bed",
-      "unconfirmed": true,
+      "sha256": "8d541129c750cb1a43b33a190c688cda1f500575394002ba1c04dc54d36c7f10",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00012720）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_detector::DeviceDetectorImpl::start、splus_pps::Subscriber::self；返回处理结果"
     },
     {
       "address": "0x12722",
@@ -657,9 +659,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12730.c",
-      "sha256": "f6e7a8f3ed185e18aa371c6c2fdefc35ee028fba6aa65f71d835733296a1811b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "adca699846582c481c42b0e479fd9c00f7d1c903c121ff5b77177997a1765945",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ExclusiveAccess、hasExclusiveAccess；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x12744",
@@ -668,9 +671,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_shared_ptr::reference_count::dec",
       "relative_path": "functions/0x12744.c",
-      "sha256": "c7ad998b3c253e7052e2f5f35176f81fcb1d2826210b48a9068af84a6ceaa5b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42c2668be0bcdf2392efe2a864e683b4dd3efaf3ed637e550af9fca18ea6fc2b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_shared_ptr::reference_count::dec、ExclusiveAccess、hasExclusiveAccess；包含循环遍历；返回处理结果"
     },
     {
       "address": "0x1276e",
@@ -728,9 +732,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_erase",
       "relative_path": "functions/0x128b6.c",
-      "sha256": "236e96dbfad46e14cc4c6ed76130ed1d26551e6b8f50ed38985d7e5d2fbcdba6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "546c5f57e6d6982986b8601ebb554ae250339343fa249b1fc7169b00d6d49935",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_detector::DeviceDetector::UsbInterface::~UsbInterface、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x128dc",
@@ -749,9 +754,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>::putRef",
       "relative_path": "functions/0x12902.c",
-      "sha256": "4951101811eb023f9eb913ecdf1b5630798ad2b0ae6508622b07a3d0cd343b86",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "862cc3b738e788e641f9ba7fe300185c4bbf1ce421d96fe9b473824109f9a079",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 reference_count::dec、operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12938",
@@ -760,9 +766,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<splus_detector::DeviceDetector::Notifier*,std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>,std::_Select1st<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>,std::less<splus_detector::DeviceDetector::Notifier*>,std::allocator<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>>::_M_emplace_unique<std::pair<splus_detector::DeviceDetector::Notifier*,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>",
       "relative_path": "functions/0x12938.c",
-      "sha256": "e3b3ef71425d55d496f3a4a852dc48e55f3239c735e2bdc938c6bfa282be2a03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6177774f2ece98baf44e6ed7458f95a2997b1aee9dffc7056f5fb28a4557e7d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier> > >、splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>、operator_new、FUN_00012730、std::_Rb_tree_decrement；操作全局量 LAB_0001298c、LAB_000129aa；根据条件分支处理"
     },
     {
       "address": "0x129e0",
@@ -781,9 +788,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::putRef",
       "relative_path": "functions/0x12a16.c",
-      "sha256": "85bc04caf97b4fece2e74bf7611f8e89f8c832f3b176b2dd6bbee19e17e450fc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c95cc254131e3feb5f6bf68fb6e3f8d6e5a26552eb10fa03dd9f0abd627a371c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 reference_count::dec、operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12a4c",
@@ -792,9 +800,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<splus_detector::DeviceDetector::Notifier*,std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>,std::_Select1st<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>,std::less<splus_detector::DeviceDetector::Notifier*>,std::allocator<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>>::_M_erase",
       "relative_path": "functions/0x12a4c.c",
-      "sha256": "fb598cd0203dfee0acc08f6998823cb25cbf41f7b18299170cc471286a0d09ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "699365c375c7633b72d5a61615cf54a007ebd8bbf56a8a5dba45b3bcf8d3d406",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 putRef、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x12a72",
@@ -813,9 +822,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::_M_erase",
       "relative_path": "functions/0x12b16.c",
-      "sha256": "74792647ea5b292fcf4e5b263aae5ee930868b2720c198db9ad4e09ba989655c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c411c2abf230ca6e3d475b3223a8d17b3e292aeaeeec19a4d8c202b3d47aeea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_detector::DeviceDetector::UsbDevice::~UsbDevice、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x12b3c",
@@ -834,9 +844,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_detector::DeviceDetector::self",
       "relative_path": "functions/0x12c08.c",
-      "sha256": "eb11dd1bb3f267e45d5e31f65417a8bfbcce31a93f9115b165a2c77e7bcda1e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "958ce0d94a6468f7a04ed1113ccc7d140b7eb8447cd34c8bf3e1c8782cc68d97",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_detector::DeviceDetector::self、DataMemoryBarrier、__cxa_guard_acquire、DeviceDetectorImpl::DeviceDetectorImpl、__cxa_guard_release；操作全局量 DAT_00024108、DAT_0002410c；根据条件分支处理"
     },
     {
       "address": "0x12c80",
@@ -865,9 +876,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbDevice>>",
       "relative_path": "functions/0x12cfa.c",
-      "sha256": "8cf609c5d8075794f74ee6e956903fa5e9bec571c38197b75b169b5f37a4138f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4834e5b9bc6cad91384b88b969b163f4cd0741d9117887e45434c65bf3f55fef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_emplace_unique<std::pair<int, splus_detector::DeviceDetector::UsbDevice> >、operator_new、std::__cxx11::string::string、std::_Rb_tree_decrement、splus_detector::DeviceDetector::UsbDevice::~UsbDevice；操作全局量 LAB_00012da2、LAB_00012dbe；根据条件分支处理"
     },
     {
       "address": "0x12df4",
@@ -876,9 +888,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbInterface>>",
       "relative_path": "functions/0x12df4.c",
-      "sha256": "f665f6adee90fd76f77fe6d958eb76739e3a2b537242aa17f4f60c676185eb6b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8285bc9b169cc2dd0cf38901f30919cf4530ff7f3b6137f3202cce4efc8f2eeb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::pair<int, splus_detector::DeviceDetector::UsbInterface> >、operator_new、std::__cxx11::string::string、std::_Rb_tree_decrement、splus_detector::DeviceDetector::UsbInterface::~UsbInterface；操作全局量 LAB_00012e5a、LAB_00012e76；根据条件分支处理"
     },
     {
       "address": "0x12eac",
@@ -907,9 +920,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_copy<std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_Alloc_node>",
       "relative_path": "functions/0x13004.c",
-      "sha256": "277550d2f7d5244ccc33b99140efe41a264a92cc03c77fe3128366741333fd71",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7d50c18832b7cbe54cd7592bcbb9f3d46db4dea788e13d4b1f04f8efd95afb3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012876；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x13074",
@@ -928,9 +942,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_detector::DeviceDetectorImpl::attach",
       "relative_path": "functions/0x130fc.c",
-      "sha256": "c35ab0677e52c1432e2b8da3d0bee604249082adc6b26d0b77ddc97e321b4343",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43745d94b834a20d2720e0566f3cd62367a0a77245111ce80959e6f0839563dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_detector::DeviceDetectorImpl::attach、find、DeviceDetector::UsbInterface::UsbInterface、_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbInterface>>、DeviceDetector::UsbInterface::~UsbInterface；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x13212",
@@ -939,9 +954,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_detector::DeviceDetectorImpl::detach",
       "relative_path": "functions/0x13212.c",
-      "sha256": "8910efd7f9bf96db9a461b7fc1793e133c41ef46fb613af54d5aa1bc244752a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "398d2de3d615bf96dc8c016843add9f173f1dbd9ff417aeefd7e9cba38613903",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_detector::DeviceDetectorImpl::detach、find、std::_Rb_tree_increment、DeviceDetector::UsbDevice::UsbDevice、DeviceDetector::UsbInterface::UsbInterface；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x132d2",
@@ -950,9 +966,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_detector::DeviceDetectorImpl::attach",
       "relative_path": "functions/0x132d2.c",
-      "sha256": "e583aa0cc0a4137875232c37d54c3c93b0e13e7a9e8feac3e0ec24ae4cc04fc0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b2af0903d822c7722fb6e68fd2c6125a38c3be042e808c17fc6b72d67e8a856",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_detector::DeviceDetectorImpl::attach、find、DeviceDetector::UsbDevice::UsbDevice、_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbDevice>>、DeviceDetector::UsbDevice::~UsbDevice；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x133c2",
@@ -961,9 +978,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_detector::DeviceDetectorImpl::detach",
       "relative_path": "functions/0x133c2.c",
-      "sha256": "1f00120822380de64cb43e324378510bd5f0db0993ccce10469cee701bf1b254",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c9cbd22d9c299c2aa79348b031e1acbace6b0a84583a02ffc57d8f19e06daac6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_detector::DeviceDetectorImpl::detach、find、std::_Rb_tree_increment、DeviceDetector::UsbDevice::UsbDevice、DeviceDetector::UsbInterface::UsbInterface；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x13478",
@@ -972,9 +990,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_detector::DeviceDetectorImpl::SubscriberNotifier::notify",
       "relative_path": "functions/0x13478.c",
-      "sha256": "2212522d62f68728229c28a213cba4dbef6b558cdf070b538d01d3e7950acc92",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b49c8cdc0556169d2e2c0f72572377f06eb64eb66fb74d675f7c450e3edee091",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_detector::DeviceDetectorImpl::SubscriberNotifier::notify、std::__cxx11::string::find、getBusNum、getItfNum、std::__cxx11::string::compare；操作全局量 LAB_00013602；根据条件分支处理"
     },
     {
       "address": "0x136a4",

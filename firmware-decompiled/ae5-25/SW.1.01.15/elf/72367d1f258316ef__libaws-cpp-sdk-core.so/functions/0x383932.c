@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：AWSEndpoint 的 SetHeaders 实现：设置 AWSEndpoint 附加的 HTTP 头映射。
 // 名称：SetHeaders
 // 地址：0x383932
 // 组件：libaws-cpp-sdk-core.so

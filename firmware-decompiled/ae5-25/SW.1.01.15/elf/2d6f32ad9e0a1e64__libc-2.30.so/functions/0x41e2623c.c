@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、poll 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、poll、read，操作全局量 LAB_41e26286，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41e2623c
 // 地址：0x41e2623c
 // 组件：libc-2.30.so

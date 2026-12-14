@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc_track_caller、CARRY4 的调用。
+// 功能：从用户空间复制数据并追加 NUL 结尾，校验用户地址范围。
 // 名称：memdup_user_nul
 // 地址：0xc0473f90
 // 组件：Linux

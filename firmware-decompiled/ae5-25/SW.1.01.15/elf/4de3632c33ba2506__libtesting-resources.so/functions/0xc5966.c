@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：销毁 [first,last) 区间内 vector<double> 元素的 std::_Destroy 包装。
 // 名称：_Destroy<std::vector<double,std::allocator<double>>*,std::vector<double,std::allocator<double>>>
 // 地址：0xc5966
 // 组件：libtesting-resources.so

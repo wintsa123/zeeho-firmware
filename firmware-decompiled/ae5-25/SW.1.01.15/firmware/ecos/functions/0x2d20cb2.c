@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d1adfc、FUN_ram_02d2b4d2。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1adfc、FUN_ram_02d2b4d2、FUN_ram_02d2b4b2、FUN_ram_02d2c606、FUN_ram_02d2c612，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d20cb2
 // 地址：0x2d20cb2
 // 组件：eCos

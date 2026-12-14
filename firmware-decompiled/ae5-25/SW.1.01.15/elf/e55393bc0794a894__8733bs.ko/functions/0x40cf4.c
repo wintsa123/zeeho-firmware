@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_get_ap_mesh_ifbmp、rtw_mi_get_ld_sta_ifbmp 的调用。
+// 功能：实现 rtw_check_bcn_info：检查条件或比较数据并返回判断结果；调用 rtw_mi_get_ap_mesh_ifbmp、rtw_mi_get_ld_sta_ifbmp、is_client_associated_to_ap、rtw_get_bcn_keys、is_hidden_ssid，使用字符串 "%s%sRTW: %s(%s) "，并访问全局量 LAB_00040d4c，根据条件分支处理。
 // 名称：rtw_check_bcn_info
 // 地址：0x40cf4
 // 组件：8733bs.ko

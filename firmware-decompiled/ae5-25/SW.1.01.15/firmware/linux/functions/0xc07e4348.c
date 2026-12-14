@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/modules 表项，导出已加载内核模块列表。
 // 名称：proc_modules_init
 // 地址：0xc07e4348
 // 组件：Linux

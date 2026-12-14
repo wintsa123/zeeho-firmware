@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：分配并清零网络设备名哈希表（约 1KB），返回表指针。
 // 名称：netdev_create_hash
 // 地址：0xc07edf1a
 // 组件：Linux

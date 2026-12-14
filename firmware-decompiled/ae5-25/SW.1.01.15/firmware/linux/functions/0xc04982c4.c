@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 create_pipe_files、get_unused_fd_flags 的调用。
+// 功能：__do_pipe_flags 核心创建：校验 flags 合法性后调用 create_pipe_files 建立两个文件，再申请两个空闲 fd，任一步失败则 put_unused_fd/fput 回滚并返回错误码。
 // 名称：__do_pipe_flags
 // 地址：0xc04982c4
 // 组件：Linux

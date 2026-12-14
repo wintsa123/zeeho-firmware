@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_shutdown_super、put_mtd_device 的调用。
+// 功能：关闭 MTD 文件系统超级块：调用 generic_shutdown_super 并 put_mtd_device 释放设备引用。
 // 名称：kill_mtd_super
 // 地址：0xc05a8cfc
 // 组件：Linux

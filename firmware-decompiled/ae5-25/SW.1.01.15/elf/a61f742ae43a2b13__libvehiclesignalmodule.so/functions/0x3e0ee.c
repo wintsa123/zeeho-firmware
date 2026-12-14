@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、lock_guard 的调用。
+// 功能：在锁保护下判断 failed 分片集合是否非空。
 // 名称：HasFailedParts
 // 地址：0x3e0ee
 // 组件：libvehiclesignalmodule.so

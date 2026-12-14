@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nla_reserve 的调用。
+// 功能：为普通 netlink 属性在 skb 中预留空间：校验 skb 尾部余量后调用 __nla_reserve，返回属性数据区指针。
 // 名称：nla_reserve
 // 地址：0xc054462c
 // 组件：Linux

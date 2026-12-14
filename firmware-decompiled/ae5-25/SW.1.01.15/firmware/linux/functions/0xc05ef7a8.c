@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ida_simple_get 的调用。
+// 功能：看门狗注册内部实现：校验 ops/info/超时参数，经 IDA 分配 id 并调用 watchdog_dev_register 注册设备，随后注册重启/关机通知器并更新状态。
 // 名称：__watchdog_register_device
 // 地址：0xc05ef7a8
 // 组件：Linux

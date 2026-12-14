@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：恢复ESP输入时被挪动的IP头/ESP头位置，把保存的原始头拷回skb。
 // 名称：esp_input_restore_header
 // 地址：0xc0685efc
 // 组件：Linux

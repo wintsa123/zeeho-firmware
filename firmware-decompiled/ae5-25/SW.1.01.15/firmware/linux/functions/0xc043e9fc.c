@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：与 __irq_get_desc_lock 配对，按标志调用所属中断芯片的 irq_bus_sync_unlock 完成 IRQ 描述符解锁
 // 名称：__irq_put_desc_unlock
 // 地址：0xc043e9fc
 // 组件：Linux

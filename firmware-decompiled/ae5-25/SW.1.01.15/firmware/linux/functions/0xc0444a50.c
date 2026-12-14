@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：计算当前 CPU 各 hrtimer base 中最早的到期时刻及事件模式，用于重编程时钟事件
 // 名称：__hrtimer_get_next_event
 // 地址：0xc0444a50
 // 组件：Linux

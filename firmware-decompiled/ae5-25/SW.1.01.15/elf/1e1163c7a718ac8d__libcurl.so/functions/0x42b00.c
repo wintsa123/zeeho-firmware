@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 curl_easy_setopt：处理相关业务逻辑；调用 FUN_0004061c，根据条件分支处理，返回处理结果。
 // 名称：curl_easy_setopt
 // 地址：0x42b00
 // 组件：libcurl.so

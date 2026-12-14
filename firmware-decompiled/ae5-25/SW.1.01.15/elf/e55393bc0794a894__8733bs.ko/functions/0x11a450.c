@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mpt_to_mgnt_rate、phy_get_tx_power_final_absolute_value 的调用。
+// 功能：实现 mpt_get_tx_power_finalabs_val：查询、读取或获取所需数据；调用 mpt_to_mgnt_rate、phy_get_tx_power_final_absolute_value、printk、Power，使用字符串 "%s%sRTW: bw=%d, ch=%d, rateid=%d, TSSI Power(…"，根据条件分支处理，读写参数对象字段。
 // 名称：mpt_get_tx_power_finalabs_val
 // 地址：0x11a450
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRcode_free 的调用。
+// 功能：释放结构化二维码链表：逐个释放 QRcode 与链表节点。
 // 名称：QRcode_List_free
 // 地址：0x41ea89ca
 // 组件：libcomviews.so.1.0.0

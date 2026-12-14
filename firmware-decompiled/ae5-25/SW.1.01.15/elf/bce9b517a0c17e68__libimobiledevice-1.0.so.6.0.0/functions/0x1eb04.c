@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、property_list_service_send_xml_plist 的调用。
+// 功能：实现 house_arrest_send_request：设置、写入或发送数据；调用 plist_get_node_type、property_list_service_send_xml_plist，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：house_arrest_send_request
 // 地址：0x1eb04
 // 组件：libimobiledevice-1.0.so.6.0.0

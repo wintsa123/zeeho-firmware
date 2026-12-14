@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_in_init、SSL_in_before 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_in_init、SSL_in_before、SSL_CTX_remove_session，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0003a7c0
 // 地址：0x3a7c0
 // 组件：libssl.so.1.1

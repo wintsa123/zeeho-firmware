@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、__local_bh_enable_ip 的调用。
+// 功能：续订套接字flowlabel：检查权限后更新linger、过期时间与选项，重置引用与定时器。
 // 名称：fl6_renew
 // 地址：0xc06b99dc
 // 组件：Linux

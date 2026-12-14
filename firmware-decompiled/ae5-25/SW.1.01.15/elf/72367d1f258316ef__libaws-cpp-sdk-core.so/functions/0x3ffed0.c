@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TlsContextOptions、aws_tls_ctx_options_init_client_mtls 的调用。
+// 功能：从内存字节缓冲区初始化 mTLS 客户端 TLS 选项：调用 aws_tls_ctx_options_init_client_mtls，传入证书与私钥游标。
 // 名称：InitClientWithMtls
 // 地址：0x3ffed0
 // 组件：libaws-cpp-sdk-core.so

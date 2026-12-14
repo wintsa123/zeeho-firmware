@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、RMTLogError 的调用。
+// 功能：实现 action：处理相关业务逻辑；调用 resourcemanager::CResourceArbiter::action、AutoTrace::AutoTrace、RMTLogError、AutoTrace::~AutoTrace，使用字符串 "action"，根据条件分支处理，读写参数对象字段。
 // 名称：action
 // 地址：0x23624
 // 组件：libresourcemanager_client.so

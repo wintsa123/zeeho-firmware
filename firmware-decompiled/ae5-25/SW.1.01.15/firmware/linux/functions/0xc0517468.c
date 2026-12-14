@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 part_round_stats、HintPreloadData 的调用。
+// 功能：开始统计一次块 I/O：更新分区的轮询统计、读写次数和扇区数，增加队列/分区 in_flight 以及时间相关计数，供磁盘统计和拥塞判断使用。
 // 名称：generic_start_io_acct
 // 地址：0xc0517468
 // 组件：Linux

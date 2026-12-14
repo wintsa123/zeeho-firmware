@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：TopDialog 对话框区域点击槽：上报标志 1。
 // 名称：dialogClickedSlot
 // 地址：0x41e9f1d0
 // 组件：libcomviews.so.1.0.0

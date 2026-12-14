@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sem_getvalue、sem_post 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0003ac84、FUN_0003a7c0、sem_getvalue、sem_post、FUN_0003ae74，使用字符串 "<2>[%s %s %s %d] WRN:"，并访问全局量 PTR_FUN_000198c0_1_00056e64，根据条件分支处理。
 // 名称：FUN_000198c0
 // 地址：0x198c0
 // 组件：as_server

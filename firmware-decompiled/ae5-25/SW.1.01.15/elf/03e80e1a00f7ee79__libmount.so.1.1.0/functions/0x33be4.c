@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strchr 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、strchr、sprintf、__ctype_b_loc、__ctype_get_mb_cur_max，使用字符串 "\\x%02x"，并访问全局量 LAB_00033c52，根据条件分支处理。
 // 名称：FUN_00033be4
 // 地址：0x33be4
 // 组件：libmount.so.1.1.0

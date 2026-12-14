@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的释放路径（devm_release_resource），调用 devres_release、warn_slowpath_null。
+// 功能：通过 devres 机制释放设备申请的资源。
 // 名称：devm_release_resource
 // 地址：0xc0421fac
 // 组件：Linux

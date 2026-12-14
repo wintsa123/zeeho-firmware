@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x30 处的函数指针间接调用。
+// 功能：实现 polish：处理相关业务逻辑；调用 QProxyStyle::polish、FUN_418a8644、FUN_4186e0fe，返回处理结果，反编译提示：通过 *piVar1 + 0x30 处的函数指针间接调用。
 // 名称：polish
 // 地址：0x418a8a6c
 // 组件：libQt5Widgets.so.5.3.2

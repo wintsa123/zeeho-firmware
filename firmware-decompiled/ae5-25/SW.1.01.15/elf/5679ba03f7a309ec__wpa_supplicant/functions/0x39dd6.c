@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、memcmp、FUN_00020a34、FUN_00020888、FUN_0002f496，使用字符串 "DPP: No matching exchange in progress"，并访问全局量 LAB_000fd686_1，根据条件分支处理。
 // 名称：FUN_00039dd6
 // 地址：0x39dd6
 // 组件：wpa_supplicant

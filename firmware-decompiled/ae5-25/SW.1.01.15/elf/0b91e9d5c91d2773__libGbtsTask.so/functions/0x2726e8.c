@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CID_FsmRun 的调用。
+// 功能：实现 CID_DisconnectReqInternal：清理、释放相关资源或注销对象；调用 CID_FsmRun、__stack_chk_fail，根据条件分支处理。
 // 名称：CID_DisconnectReqInternal
 // 地址：0x2726e8
 // 组件：libGbtsTask.so

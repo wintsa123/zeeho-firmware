@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_sink_get_state 的调用。
+// 功能：记录待中止连接的 HFP 设备地址（仅在连接中状态时保存）。
 // 名称：hfp_sink_abort_connecting
 // 地址：0x49c84
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ProcessingComponent::is_component_enabled、AudioProcessingImpl::was_stream_delay_set 的调用。
+// 功能：实现 ProcessCaptureAudio：中止执行流程或报告断言失败；调用 webrtc::EchoControlMobileImpl::ProcessCaptureAudio、ProcessingComponent::is_component_enabled、AudioProcessingImpl::was_stream_delay_set、AudioBuffer::samples_per_split_channel、AudioBuffer::num_channels，使用字符串 "audio->num…
 // 名称：ProcessCaptureAudio
 // 地址：0x39800
 // 组件：libwapm.so

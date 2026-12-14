@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_tnode），调用 yaffs_alloc_raw_tnode、__memzero。
+// 功能：从 dev 池分配原始 tnode：yaffs_alloc_raw_tnode 成功后按需清零（缩短 tnode 模式），递增 tnode 计数并复位查找失败标志。
 // 名称：yaffs_get_tnode
 // 地址：0xc04f1420
 // 组件：Linux

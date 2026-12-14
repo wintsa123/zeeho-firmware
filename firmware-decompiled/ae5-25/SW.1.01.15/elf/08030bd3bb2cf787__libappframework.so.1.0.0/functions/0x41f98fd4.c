@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<QString>::detach：仅当共享引用计数 >1 时执行写时复制分离并复制元素。
 // 名称：detach
 // 地址：0x41f98fd4
 // 组件：libappframework.so.1.0.0

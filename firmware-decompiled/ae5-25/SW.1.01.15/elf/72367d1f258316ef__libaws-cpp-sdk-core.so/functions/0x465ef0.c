@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、shutdown 的调用。
+// 功能：按方向调用 shutdown 关闭 socket 的读或写半边
 // 名称：aws_socket_shutdown_dir
 // 地址：0x465ef0
 // 组件：libaws-cpp-sdk-core.so

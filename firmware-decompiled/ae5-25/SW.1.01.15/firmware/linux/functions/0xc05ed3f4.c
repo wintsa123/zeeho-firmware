@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_for_each_child、i2cdev_check_mux_parents 的调用。
+// 功能：检查 mux 父链地址冲突：沿适配器父设备逐级向上，通过 device_for_each_child 对每个 i2c_client 比较目标地址，命中返回 -EBUSY。
 // 名称：i2cdev_check_mux_parents
 // 地址：0xc05ed3f4
 // 组件：Linux

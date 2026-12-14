@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：设置网络设备载波恢复：清 __LINK_STATE_NOCARRIER 位，若载波由断变通且设备已注册则触发 linkwatch 事件，并在设备运行状态下启用看门狗定时器。
 // 名称：netif_carrier_on
 // 地址：0xc063dd00
 // 组件：Linux

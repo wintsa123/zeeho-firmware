@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_h1_trailer_new 的调用。
+// 功能：提交流式 trailer 写操作：构造并校验 aws_h1_trailer_new，加锁要求流打开且可写 chunk 响应、尚未写过 trailer 且未写最终块，保存 trailer 指针并置标志后调度流任务；重复写/在终块后写均返回 0x26
 // 名称：FUN_004325d4
 // 地址：0x4325d4
 // 组件：libaws-cpp-sdk-core.so

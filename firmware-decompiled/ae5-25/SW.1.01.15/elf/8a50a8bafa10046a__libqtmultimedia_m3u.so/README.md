@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 83 · 未确认 19 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 83 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/qt/plugins/playlistformats/libqtmultimedia_m3u.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · qt\_plugin\_query\_metadata。以下功能依据静态注释推断。
+共享库 · qt\_plugin\_instance。以下功能依据静态注释推断。
 
-- [0x12170](functions/0x12170.c) 返回表达式 &amp;DAT\_0001238c 的值。
-- [0x118f4](functions/0x118f4.c) 直接返回，伪代码中未见其他操作。
-- [0x11920](functions/0x11920.c) 直接返回，伪代码中未见其他操作。
+- [0x1217c](functions/0x1217c.c) 实现 qt\_plugin\_instance：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、\_\_cxa\_guard\_release、\_\_aeabi\_atexit、operator\_new，操作全局量 DAT\_00023120、DAT\_00023124，根据条件分支处理，读写参数对象字段。
+- [0x11998](functions/0x11998.c) 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QUrl::\~QUrl、QListData::dispose，包含循环遍历，读写参数对象字段。
+- [0x119c4](functions/0x119c4.c) 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMediaPlaylistIOPlugin::QMediaPlaylistIOPlugin，操作全局量 PTR\_LAB\_0001215a\_1\_00022e68、PTR\_DAT\_00022eb8，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 
-[0x115e4](functions/0x115e4.c) → [0x118d0](functions/0x118d0.c) · [0x11954](functions/0x11954.c) → [0x118f4](functions/0x118f4.c) · [0x11a14](functions/0x11a14.c) → [0x119ec](functions/0x119ec.c) · [0x11c88](functions/0x11c88.c) → [0x11c40](functions/0x11c40.c) · [0x11cc8](functions/0x11cc8.c) → [0x11c9c](functions/0x11c9c.c)
+[0x1217c](functions/0x1217c.c) → [0x119c4](functions/0x119c4.c) · [0x1217c](functions/0x1217c.c) → [0x12280](functions/0x12280.c) · [0x115e4](functions/0x115e4.c) → [0x118d0](functions/0x118d0.c) · [0x11954](functions/0x11954.c) → [0x118f4](functions/0x118f4.c) · [0x11a14](functions/0x11a14.c) → [0x119ec](functions/0x119ec.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、_Rb_tree_const_iterator 的调用。
+// 功能：_Rb_tree 的 _M_erase_aux(iterator)：调用 _Rb_tree_rebalance_for_erase 解除并重平衡节点，再 drop 该节点。
 // 名称：_M_erase_aux
 // 地址：0x344848
 // 组件：libaws-cpp-sdk-core.so

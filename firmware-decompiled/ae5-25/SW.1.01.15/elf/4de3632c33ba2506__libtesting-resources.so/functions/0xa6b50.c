@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FilePath::FilePath、GetArgvs_abi_cxx11_ 的调用。
+// 功能：取得当前可执行文件名：取 argv[0] 去掉目录部分。
 // 名称：GetCurrentExecutableName
 // 地址：0xa6b50
 // 组件：libtesting-resources.so

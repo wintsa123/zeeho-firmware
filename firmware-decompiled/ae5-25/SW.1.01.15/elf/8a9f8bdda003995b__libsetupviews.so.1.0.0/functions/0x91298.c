@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::setRgb、SpMaskBackground::setPainterColor 的调用。
+// 功能：SetupBongiovi::releaseProfile：取消 Profile 区遮罩高亮（恢复黑色），并显示默认模式选项提示文本。
 // 名称：releaseProfile
 // 地址：0x91298
 // 组件：libsetupviews.so.1.0.0

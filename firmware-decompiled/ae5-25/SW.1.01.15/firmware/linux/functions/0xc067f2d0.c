@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_trie_get_next 的调用。
+// 功能：/proc/net/fib_trie序列遍历起点：按seq位置定位trie节点，必要时调用fib_trie_get_next找首个节点。
 // 名称：fib_trie_seq_start
 // 地址：0xc067f2d0
 // 组件：Linux

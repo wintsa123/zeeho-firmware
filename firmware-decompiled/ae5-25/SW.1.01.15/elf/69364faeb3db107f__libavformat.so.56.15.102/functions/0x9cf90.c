@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 av_stream_get_r_frame_rate：查询、读取或获取所需数据；读写参数对象字段，使用常量 0x1a8、0x1a4，返回处理结果。
 // 名称：av_stream_get_r_frame_rate
 // 地址：0x9cf90
 // 组件：libavformat.so.56.15.102

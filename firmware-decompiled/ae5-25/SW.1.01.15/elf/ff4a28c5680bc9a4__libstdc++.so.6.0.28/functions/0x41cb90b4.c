@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_detach_single：清理、释放相关资源或注销对象；调用 __gnu_debug::_Safe_sequence_base::_M_detach_single，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_M_detach_single
 // 地址：0x41cb90b4
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::ServiceRequest::ResponseStreamFactory、AlibabaCloud::OSS::ContentCryptoMaterial::ContentKey 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 function<std::shared_ptr<std::iostream>、AlibabaCloud::OSS::ServiceRequest::ResponseStreamFactory、std::function<std::shared_ptr<std::iostream>、operator、AlibabaCloud::OSS::ContentCryptoMaterial::ContentKey。
 // 名称：FUN_001a6270
 // 地址：0x1a6270
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、dma_alloc_from_coherent 的调用。
+// 功能：设备托管非一致性 DMA 分配：分配 devres 记录结果，尝试 coherent 分配或 dma_ops alloc(attrs=8)。
 // 名称：dmam_alloc_noncoherent
 // 地址：0xc058bc10
 // 组件：Linux

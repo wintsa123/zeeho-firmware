@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02e6869e、s、FUN_ram_02d1b476、FUN_ram_02d10b6c、FUN_ram_02d1b5be，使用字符串 "[DVD GCU] Entering %s() "，并访问全局量 LAB_ram_02d58ff2，根据条件分支处理。
 // 名称：FUN_ram_02d58cf4
 // 地址：0x2d58cf4
 // 组件：eCos

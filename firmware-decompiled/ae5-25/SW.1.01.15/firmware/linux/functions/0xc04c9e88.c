@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、ptrace_may_access 的调用。
+// 功能：读取 /proc/pid/ns/<类型> 符号链接目标：从 inode-8 取命名空间操作表、由 inode-0x28 取 pid 并通过 get_pid_task 取 task，ptrace_may_access(9) 检查权限，ns_get_name 生成命名空间名称（如 pid:[4026531836]），再用 readlink_copy 复制到用户缓冲区；失败返回 -EACCES，结束释放 task。
 // 名称：proc_ns_readlink
 // 地址：0xc04c9e88
 // 组件：Linux

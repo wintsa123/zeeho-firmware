@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkLastUTF8HeadInChar、__android_log_print 的调用。
+// 功能：实现 changeUTF8CharEndToValid：中止执行流程或报告断言失败；调用 spbt::BTUTF8CharCheck::changeUTF8CharEndToValid、checkLastUTF8HeadInChar、memset、__android_log_print、abort，使用字符串 "[%s %s:%d] AssertNotNull is not successfully.…"，并访问全局量 LAB_00047832，根据条件分支处理。
 // 名称：changeUTF8CharEndToValid
 // 地址：0x477f8
 // 组件：libbluetooth_service.so

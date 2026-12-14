@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 default_mul_16s_32s_hi 的调用。
+// 功能：执行 4 子带余弦调制：对 4 个输入样本做蝶形和常数乘法，生成 8 点输出。
 // 名称：cosineModulateSynth4
 // 地址：0x7ecac
 // 组件：libbt-ipc.so

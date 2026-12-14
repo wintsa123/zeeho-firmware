@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cmp、QVariant 的调用。
+// 功能：实现 compare：检查条件或比较数据并返回判断结果；调用 QVariant::compare、cmp、QVariant、FUN_415b19e4、QMetaType::compare，操作全局量 LAB_415b4850、LAB_415b487e，根据条件分支处理，返回处理结果。
 // 名称：compare
 // 地址：0x415b477a
 // 组件：libQt5Core.so.5.3.2

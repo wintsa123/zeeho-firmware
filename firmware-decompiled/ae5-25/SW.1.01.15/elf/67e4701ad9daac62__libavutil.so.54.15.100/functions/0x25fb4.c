@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_find2、av_log 的调用。
+// 功能：实现 av_opt_set_video_rate：设置、写入或发送数据；调用 av_opt_find2、av_log、VectorSignedToFloat、llrint，使用字符串 "The value set by option \'%s\' is not a video…"，并访问全局量 LAB_0002617c，按多分支选择处理路径。
 // 名称：av_opt_set_video_rate
 // 地址：0x25fb4
 // 组件：libavutil.so.54.15.100

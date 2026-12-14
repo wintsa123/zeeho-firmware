@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 uninitialized_copy，把 vector<double> 的 const_iterator 区间拷贝到未初始化 double 数组并返回尾指针。
 // 名称：__uninitialized_copy_a<__gnu_cxx::__normal_iterator<double_const*,std::vector<double,std::allocator<double>>>,double*,double>
 // 地址：0xd3ee6
 // 组件：libtesting-resources.so

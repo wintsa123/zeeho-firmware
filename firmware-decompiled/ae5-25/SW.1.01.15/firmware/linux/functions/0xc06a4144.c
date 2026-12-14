@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、hasExclusiveAccess 的调用。
+// 功能：为 IPv6 网关查找或创建邻居项：按设备与目标地址查询 neigh 表，不存在时创建。
 // 名称：ip6_neigh_lookup
 // 地址：0xc06a4144
 // 组件：Linux

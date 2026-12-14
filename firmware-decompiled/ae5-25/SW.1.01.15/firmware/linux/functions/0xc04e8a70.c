@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 piVar1[0x16] + 4 处的函数指针间接调用。
+// 功能：overlayfs dentry 弱重验证：遍历 ovl_entry 中满足条件的各层 dentry，调用其 d_op->d_weak_revalidate，若返回小于 1 则将该结果返回，全部通过返回 1。
 // 名称：ovl_dentry_weak_revalidate
 // 地址：0xc04e8a70
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufFromBuffer、xmlBufAttrSerializeTxtContent 的调用。
+// 功能：实现 xmlAttrSerializeTxtContent：转换、编码或序列化数据；调用 xmlBufFromBuffer、xmlBufAttrSerializeTxtContent、xmlBufBackToBuffer，根据条件分支处理。
 // 名称：xmlAttrSerializeTxtContent
 // 地址：0xc18b0
 // 组件：libxml2.so.2.9.4

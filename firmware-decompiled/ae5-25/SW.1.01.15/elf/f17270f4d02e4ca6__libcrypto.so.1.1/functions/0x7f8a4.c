@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、getsockopt 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 __errno_location、memset、getsockopt、perror、gettimeofday，使用字符串 "getsockopt"，并访问全局量 LAB_0007f964，根据条件分支处理。
 // 名称：FUN_0007f8a4
 // 地址：0x7f8a4
 // 组件：libcrypto.so.1.1

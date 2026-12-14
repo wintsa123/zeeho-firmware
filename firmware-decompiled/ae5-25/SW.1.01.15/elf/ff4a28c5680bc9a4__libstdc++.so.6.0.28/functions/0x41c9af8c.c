@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、lambda 的调用。
+// 功能：实现 call_once<void(std::thread::*)(),std::thread*>：处理相关业务逻辑；调用 block、__tls_get_addr、lambda、pthread_once、__throw_system_error，操作全局量 PTR_41d68798、PTR_41d68b64，根据条件分支处理。
 // 名称：call_once<void(std::thread::*)(),std::thread*>
 // 地址：0x41c9af8c
 // 组件：libstdc++.so.6.0.28

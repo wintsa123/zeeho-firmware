@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 BTServiceCbk：中止执行流程或报告断言失败；调用 spbt::BlueToothCallBackHandle::BTServiceCbk、__android_log_print、abort、BTServiceCbkHandle，使用字符串 "BlueToothCallBackHandle"，根据条件分支处理，返回处理结果。
 // 名称：BTServiceCbk
 // 地址：0x476b0
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、abort，操作全局量 LAB_0001ac5a、DAT_000421d0，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001ac1c
 // 地址：0x1ac1c
 // 组件：libgomp.so.1.0.0

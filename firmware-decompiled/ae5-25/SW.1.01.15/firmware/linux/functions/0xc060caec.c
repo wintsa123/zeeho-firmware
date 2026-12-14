@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__wake_up 的调用。
+// 功能：断开 hidraw：标记设备离线、通知已打开实例并唤醒等待者、销毁设备节点，若无打开实例则释放 hidraw_dev。
 // 名称：hidraw_disconnect
 // 地址：0xc060caec
 // 组件：Linux

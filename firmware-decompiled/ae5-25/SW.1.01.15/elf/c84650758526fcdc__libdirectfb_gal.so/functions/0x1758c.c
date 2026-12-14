@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、dfb_core_world 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 builtin_strncpy、dfb_core_world、fusion_call_init，使用字符串 "GAL"，并访问全局量 LAB_00017578_1，读写参数对象字段。
 // 名称：FUN_0001758c
 // 地址：0x1758c
 // 组件：libdirectfb_gal.so

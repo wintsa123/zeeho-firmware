@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_highest_rate_idx、MGN_RATE_STR 的调用。
+// 功能：实现 rtw_init_bmc_sta_tx_rate：初始化、分配或创建对象并建立所需关联；调用 get_highest_rate_idx、MGN_RATE_STR、printk，使用字符串 "%s%sRTW: %s BMC Init Tx rate - %s "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_init_bmc_sta_tx_rate
 // 地址：0x4f61c
 // 组件：8821cs.ko

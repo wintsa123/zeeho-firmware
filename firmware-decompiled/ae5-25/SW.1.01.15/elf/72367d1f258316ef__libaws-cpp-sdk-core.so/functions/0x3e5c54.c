@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调整 MemPoolT<52> 的跟踪计数：将对象偏移 +0x48 的整数减一，用于 TinyXML2 内存池在启用 MemPool tracking 时更新存活分配计数。
 // 名称：SetTracked
 // 地址：0x3e5c54
 // 组件：libaws-cpp-sdk-core.so

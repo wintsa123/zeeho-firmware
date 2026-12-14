@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 engine_table_register 的调用。
+// 功能：实现 ENGINE_register_ECDSA：初始化、分配或创建对象并建立所需关联；调用 engine_table_register，操作全局量 DAT_00372d54、LAB_0020c6f0_1，根据条件分支处理，读写参数对象字段。
 // 名称：ENGINE_register_ECDSA
 // 地址：0x20c70c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 resolveEntity：解析输入并执行相应处理流程；调用 QXmlStreamEntityResolver::resolveEntity，返回处理结果。
 // 名称：resolveEntity
 // 地址：0x415d133e
 // 组件：libQt5Core.so.5.3.2

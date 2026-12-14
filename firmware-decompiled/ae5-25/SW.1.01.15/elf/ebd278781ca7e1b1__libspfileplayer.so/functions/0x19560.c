@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_set、__android_log_print 的调用。
+// 功能：实现 bringupFilePlayerServer：处理相关业务逻辑；调用 spfileplayer::SPFilePlayerImpl::bringupFilePlayerServer、property_set、__android_log_print、property_get、strcmp，使用字符串 "init.svc.fpserver"，并访问全局量 DAT_0001a839，根据条件分支处理。
 // 名称：bringupFilePlayerServer
 // 地址：0x19560
 // 组件：libspfileplayer.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 SBORROW4、FUN_0001f5a6、av_log，使用字符串 "Type %d is not implemented "，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0001f908
 // 地址：0x1f908
 // 组件：libavformat.so.56.15.102

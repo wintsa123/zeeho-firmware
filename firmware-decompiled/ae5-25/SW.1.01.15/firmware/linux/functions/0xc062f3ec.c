@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kfree_skb 的调用。
+// 功能：直连邻居输出：调用邻居的 output 回调发射 skb，发送失败时释放 skb 并返回错误码。
 // 名称：neigh_connected_output
 // 地址：0xc062f3ec
 // 组件：Linux

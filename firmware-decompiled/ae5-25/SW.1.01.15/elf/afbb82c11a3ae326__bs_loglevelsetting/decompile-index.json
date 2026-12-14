@@ -9,7 +9,7 @@
     "external": 10,
     "entries": 29,
     "functions": 19,
-    "unconfirmed": 2,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -176,9 +176,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1068c.c",
-      "sha256": "f92a3e4e646863ad15fff32fd0d578f75baf0c389cf08eb756f827cd578ef963",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a44820d51a31d0c4a9239c943b17a915f3bcc5523d1b8899d07e246333e3fc2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、puts；使用字符串 \"[Bt_Stack][BS_loglevelsetting]Usage:bs_loglev…\"；根据条件分支处理"
     },
     {
       "address": "0x10748",
@@ -186,9 +187,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10748.c",
-      "sha256": "c0cd80a0e4f2977af6d540af7e50778df310334cb3e7ffacdd9569a09ca24456",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95f326ab10b7b7c2896c6a115fbcd8f9ce86f48abd3f477bb784ae9651325ce1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x1078c",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：系统挂起时暂停调频：遍历 policy 链表，对在线且未暂停的 policy 调用驱动 suspend 回调并标记 suspended。
 // 名称：cpufreq_suspend
 // 地址：0xc05f1f60
 // 组件：Linux

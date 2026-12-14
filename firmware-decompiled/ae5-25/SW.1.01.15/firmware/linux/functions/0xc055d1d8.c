@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 k_deadunicode_part_0 的调用。
+// 功能：死键符号处理：在按下事件中把传入的键值交给 k_deadunicode_part_0 处理组合字符。
 // 名称：k_dead2
 // 地址：0xc055d1d8
 // 组件：Linux

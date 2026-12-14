@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_state_string、sprintf 的调用。
+// 功能：显示 UDC 当前状态：读取 udc 状态字段并经 usb_state_string 转成字符串，sprintf 加上换行输出。
 // 名称：state_show
 // 地址：0xc05d2bb0
 // 组件：Linux

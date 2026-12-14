@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 vector<char*> 的 [first,last) 从尾部向前移动构造/赋值到以 result 结尾的目标区间。
 // 名称：move_backward<char**,char**>
 // 地址：0xcd844
 // 组件：libtesting-resources.so

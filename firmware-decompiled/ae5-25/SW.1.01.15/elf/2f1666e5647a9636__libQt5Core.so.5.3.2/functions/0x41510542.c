@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 replace 的调用。
+// 功能：实现 replace：处理相关业务逻辑；调用 QString::replace、FUN_415125c0、FUN_4150cf8a、FUN_415125ee，返回处理结果。
 // 名称：replace
 // 地址：0x41510542
 // 组件：libQt5Core.so.5.3.2

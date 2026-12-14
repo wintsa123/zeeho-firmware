@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 6。
+// 功能：实现 qt_pointMultiplier：处理相关业务逻辑；操作全局量 DAT_41bd0c64，根据条件分支处理，使用常量 0x3f800000，返回处理结果。
 // 名称：qt_pointMultiplier
 // 地址：0x41b76368
 // 组件：libQt5Gui.so.5.3.2

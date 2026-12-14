@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_user_state_lookup_constprop_0、xfrm_state_netlink 的调用。
+// 功能：处理查询 SA 请求：查找状态后构造 netlink 回复并单播给请求方。
 // 名称：xfrm_get_sa
 // 地址：0xc0693dd8
 // 组件：Linux

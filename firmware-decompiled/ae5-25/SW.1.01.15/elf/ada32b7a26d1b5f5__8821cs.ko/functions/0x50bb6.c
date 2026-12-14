@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 rtw_ap_set_group_key：设置、写入或发送数据；调用 printk、FUN_0004f00a，使用字符串 "%s%sRTW: %s "，根据条件分支处理。
 // 名称：rtw_ap_set_group_key
 // 地址：0x50bb6
 // 组件：8821cs.ko

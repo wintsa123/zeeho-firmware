@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、strlen 的调用。
+// 功能：实现 generate_MD5_license：处理相关业务逻辑；调用 memset、sprintf、strlen、GOC_MD5，使用字符串 "%s\r%s %s"，根据条件分支处理。
 // 名称：generate_MD5_license
 // 地址：0x1e7f0
 // 组件：libGbtsDriver.so

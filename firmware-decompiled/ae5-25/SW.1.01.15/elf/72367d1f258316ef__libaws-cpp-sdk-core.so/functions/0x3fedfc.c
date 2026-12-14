@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：allocator_traits<StlAllocator<aws_host_address>>::destroy：调用分配器 destroy 析构一个 aws_host_address 对象。
 // 名称：_S_destroy<Aws::Crt::StlAllocator<aws_host_address>,aws_host_address>
 // 地址：0x3fedfc
 // 组件：libaws-cpp-sdk-core.so

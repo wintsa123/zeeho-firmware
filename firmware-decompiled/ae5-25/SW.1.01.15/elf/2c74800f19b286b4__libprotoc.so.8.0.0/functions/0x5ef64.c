@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、PrintNestedBuilderCondition 的调用。
+// 功能：实现 GenerateBuildingCode：处理相关业务逻辑；调用 google::protobuf::compiler::java::MessageFieldGenerator::GenerateBuildingCode、google::protobuf::io::Printer::Print、PrintNestedBuilderCondition，使用字符串 "result.$name$_ = $name$_; "，返回处理结果。
 // 名称：GenerateBuildingCode
 // 地址：0x5ef64
 // 组件：libprotoc.so.8.0.0

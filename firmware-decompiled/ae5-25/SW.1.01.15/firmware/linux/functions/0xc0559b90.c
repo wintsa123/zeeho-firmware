@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、init_timer_key 的调用。
+// 功能：初始化 sysrq input 处理句柄：分配结构并设名 "sysrq"、event 回调、work/timer，注册 input_handle 并打开输入设备，失败回滚
 // 名称：sysrq_connect
 // 地址：0xc0559b90
 // 组件：Linux

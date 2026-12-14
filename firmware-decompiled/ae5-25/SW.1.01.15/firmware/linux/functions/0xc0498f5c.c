@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __atime_needs_update、unlazy_walk 的调用。
+// 功能：处理路径末段符号链接：更新链接 inode 的 atime（RCU 下先 __atime_needs_update，必要时 unlazy 后 touch_atime），通过 i_op->get_link 取链接文本；若目标以“/”开头则 set_root 并 nd_jump_root 跳转根，返回剩余路径指针。
 // 名称：trailing_symlink
 // 地址：0xc0498f5c
 // 组件：Linux

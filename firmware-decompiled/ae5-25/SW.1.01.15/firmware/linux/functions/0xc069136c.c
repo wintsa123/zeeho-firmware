@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、mmiocpy 的调用。
+// 功能：位图重放通知：拷贝窗口状态，判断 diff 后向 KM 发送重放事件并安排下一次通知。
 // 名称：xfrm_replay_notify_bmp
 // 地址：0xc069136c
 // 组件：Linux

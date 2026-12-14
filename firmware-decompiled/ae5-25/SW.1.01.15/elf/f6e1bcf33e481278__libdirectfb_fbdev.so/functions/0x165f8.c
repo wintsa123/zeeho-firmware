@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fxstat、ioctl 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __fxstat、ioctl、__errno_location、direct_messages_perror，使用字符串 "DirectFB/FBDev/vt: FBIOPUT_CON2FBMAP failed! "，根据条件分支处理。
 // 名称：FUN_000165f8
 // 地址：0x165f8
 // 组件：libdirectfb_fbdev.so

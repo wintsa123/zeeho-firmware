@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_string、plist_dict_set_item 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 plist_new_string、plist_dict_set_item，使用字符串 "HostID"，返回处理结果。
 // 名称：FUN_00023200
 // 地址：0x23200
 // 组件：libimobiledevice-1.0.so.6.0.1

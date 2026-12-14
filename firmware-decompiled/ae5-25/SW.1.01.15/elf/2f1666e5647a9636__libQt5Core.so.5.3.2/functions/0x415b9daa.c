@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415ba270。
+// 功能：实现 registeredTimers：处理相关业务逻辑；调用 QTimerInfoList::registeredTimers、FUN_415ba270，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：registeredTimers
 // 地址：0x415b9daa
 // 组件：libQt5Core.so.5.3.2

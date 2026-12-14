@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AssertionSuccess 的调用。
+// 功能：CmpHelperNE<unsigned long long,unsigned long long>：比较两值是否不等，不等返回 AssertionSuccess，否则生成 "!=" 失败断言。
 // 名称：CmpHelperNE<unsigned_long_long,unsigned_long_long>
 // 地址：0x9e748
 // 组件：libtesting-resources.so

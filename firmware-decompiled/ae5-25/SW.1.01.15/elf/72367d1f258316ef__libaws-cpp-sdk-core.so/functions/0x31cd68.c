@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84 的调用。
+// 功能：创建数值节点：分配节点后调用 SetNumberHelper 写入 double 并处理整数/精度与字符串化
 // 名称：cJSON_AS4CPP_CreateNumber
 // 地址：0x31cd68
 // 组件：libaws-cpp-sdk-core.so

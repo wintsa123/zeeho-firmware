@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<QString>::detach_helper_grow：调用 QListData::detach_grow 扩容并在插入位置腾位，使用 FUN_421e5302 分两段复制原 QString 指针并 ref，deref 旧共享数据并在归零时析构，返回新插入区地址。
 // 名称：detach_helper_grow
 // 地址：0x421e5a90
 // 组件：libexesvc.so.1.0.0

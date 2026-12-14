@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromUtf8_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 strlen、QString::fromUtf8_helper、ExclusiveAccess、hasExclusiveAccess、QArrayData::deallocate，操作全局量 LAB_4187f81e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4187f7ea
 // 地址：0x4187f7ea
 // 组件：libQt5Widgets.so.5.3.2

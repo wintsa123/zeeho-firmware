@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、warn_slowpath_null 的调用。
+// 功能：把外部缓冲区数据写入 skb 指定偏移范围，逐段写入线性区与分片，范围越界返回错误并触发告警。
 // 名称：skb_store_bits
 // 地址：0xc061bb84
 // 组件：Linux

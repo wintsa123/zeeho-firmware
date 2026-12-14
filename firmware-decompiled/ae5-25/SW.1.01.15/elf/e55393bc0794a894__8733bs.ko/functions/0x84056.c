@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 proc_get_scan_deny：解析输入并执行相应处理流程；调用 printk、seq_printf，使用字符串 "enable"，根据条件分支处理，读写参数对象字段。
 // 名称：proc_get_scan_deny
 // 地址：0x84056
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注销 attribute container：确认其 class device 链表为空后从全局链表摘除，否则返回 -EBUSY。
 // 名称：attribute_container_unregister
 // 地址：0xc0587ac0
 // 组件：Linux

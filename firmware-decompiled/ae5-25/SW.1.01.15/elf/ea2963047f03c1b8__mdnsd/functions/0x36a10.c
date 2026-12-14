@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 send、__errno_location、strerror、FUN_0003cd9c、send_all，使用字符串 "ERROR: send_all(%d) wrote %d of %d errno %d (…"，根据条件分支处理。
 // 名称：FUN_00036a10
 // 地址：0x36a10
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_clock 的调用。
+// 功能：返回调度时钟：若 sched_clock 尚未启用（DAT_c0800860==0）返回 0，否则调用 sched_clock() 取当前纳秒时间戳。
 // 名称：sched_clock_cpu
 // 地址：0xc0435c18
 // 组件：Linux

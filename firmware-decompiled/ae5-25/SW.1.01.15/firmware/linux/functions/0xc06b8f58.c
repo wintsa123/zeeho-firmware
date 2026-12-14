@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_cmsg 的调用。
+// 功能：为recvmsg填充通用IPv6控制消息：按cmsg_flags用put_cmsg输出目的/源地址与接口、TCLASS、HOPLIMIT等。
 // 名称：ip6_datagram_recv_common_ctl
 // 地址：0xc06b8f58
 // 组件：Linux

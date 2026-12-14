@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip6_flush_pending_frames_constprop_0 的调用。
+// 功能：IPv6 flush 待发帧封装：调用内部清队函数。
 // 名称：ip6_flush_pending_frames
 // 地址：0xc069a794
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tick_oneshot_mode_active 的调用。
+// 功能：比较候选与当前 tick 设备的特性、评分类字段和单次模式状态，判断候选是否更适合作为该 CPU 的 tick 设备。
 // 名称：tick_check_preferred
 // 地址：0xc044e9a4
 // 组件：Linux

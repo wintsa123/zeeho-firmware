@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathCastToBoolean、valuePop 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000700f4、FUN_000703a0、xmlXPathCastToBoolean、FUN_00067fb4、valuePop，操作全局量 LAB_0007010c，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_00070100
 // 地址：0x70100
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper 的调用。
+// 功能：实现 errorString：输出日志或调试信息；调用 QImageReader::errorString、FUN_41ae827e、QString::fromLatin1_helper、FUN_41ad6a76，使用字符串 "Unknown error"，根据条件分支处理，返回处理结果。
 // 名称：errorString
 // 地址：0x41af7f3e
 // 组件：libQt5Gui.so.5.3.2

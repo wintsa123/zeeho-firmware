@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：获取硬件时钟的父时钟 hw：若 hw->core->parent（+0x10）为空则返回 NULL，否则返回父 core 的 hw 指针（parent+8）。
 // 名称：clk_hw_get_parent
 // 地址：0xc054d24c
 // 组件：Linux

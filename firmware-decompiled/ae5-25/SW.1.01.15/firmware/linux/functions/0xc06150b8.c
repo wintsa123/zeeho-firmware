@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：HID gadget function 实例初始化：打印日志并把实例私有字段 +4 设为 0x10，返回 0。
 // 名称：hid_function_init
 // 地址：0xc06150b8
 // 组件：Linux

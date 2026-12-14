@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙电话 slot_btphone_both_connect 中可见请求重绘，间接调用目标待核。
+// 功能：蓝牙电话双连接槽：记录地址、刷新配对列表、移除失败项并更新设备列表；按地址查找模型项并刷新界面。
 // 名称：slot_btphone_both_connect
 // 地址：0x153778
 // 组件：libdashclustoractivity.so

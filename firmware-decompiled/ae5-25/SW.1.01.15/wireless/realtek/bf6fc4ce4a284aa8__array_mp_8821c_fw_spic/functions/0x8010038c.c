@@ -1,4 +1,4 @@
-// 功能：功能未能确认。写入 v1+0x18 指向的字，在 0x801003d4 经 v0 转交处理。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtl_read_special、rtl_write_special、rtl_leave，返回处理结果。
 // 名称：FUN_8010038c
 // 地址：0x8010038c
 // 组件：array_mp_8821c_fw_spic

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_variant_parse 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_variant_parse、FUN_0000c7c8，读写参数对象字段。
 // 名称：FUN_0000cd78
 // 地址：0xcd78
 // 组件：glib-compile-schemas

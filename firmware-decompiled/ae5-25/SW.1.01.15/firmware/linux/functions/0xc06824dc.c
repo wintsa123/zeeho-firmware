@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_from_iter、software_udf 的调用。
+// 功能：ping通用sendmsg准备：校验msghdr并copy_from_iter读取用户数据到icmp消息缓冲，返回长度或错误。
 // 名称：ping_common_sendmsg
 // 地址：0xc06824dc
 // 组件：Linux

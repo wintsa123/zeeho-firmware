@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003f7232。
+// 功能：销毁 StlAllocator<HttpClientStream>（经 FUN_003f7232 内部状态）：返回对象地址。
 // 名称：FUN_003f714c
 // 地址：0x3f714c
 // 组件：libaws-cpp-sdk-core.so

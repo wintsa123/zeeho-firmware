@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、input_print_modalias_bits 的调用。
+// 功能：生成输入设备 modalias：输出 input:b/v/p/e 总线信息，并附加 evbit/keybit/rel/abs/msc/led/snd/ff/sw 能力位图。
 // 名称：input_print_modalias
 // 地址：0xc05e5000
 // 组件：Linux

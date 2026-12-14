@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_options、__memzero 的调用。
+// 功能：解析 ether 等网络设备启动参数：取选项数值与前导设备名并写入最多 8 项的启动设备配置表，成功返回 1。
 // 名称：netdev_boot_setup
 // 地址：0xc07ede8c
 // 组件：Linux

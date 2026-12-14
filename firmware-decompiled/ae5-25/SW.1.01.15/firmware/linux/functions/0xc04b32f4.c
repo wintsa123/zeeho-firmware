@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：设置块设备 inode 大小：持 inode->i_rwsem 写锁后将 64 位的大小写入 bdev inode 的 i_size 字段再释放锁
 // 名称：bd_set_size
 // 地址：0xc04b32f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_create、__android_log_print 的调用。
+// 功能：实现 msbc_init_msg：初始化、分配或创建对象并建立所需关联；调用 pthread_create、ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，使用字符串 "queue thread create succeed "，并访问全局量 DAT_004892c0，根据条件分支处理。
 // 名称：msbc_init_msg
 // 地址：0x2eff88
 // 组件：libGbtsTask.so

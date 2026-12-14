@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __seq_open_private 的调用。
+// 功能：seq_open_private 的包装：调用 __seq_open_private 分配并打开 seq_file，失败返回 -ENOMEM，成功返回 0
 // 名称：seq_open_private
 // 地址：0xc04a85b8
 // 组件：Linux

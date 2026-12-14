@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、get_task_exe_file 的调用。
+// 功能：proc_exe_link：读取 /proc/pid/exe 路径；get_pid_task 取任务，get_task_exe_file 取可执行文件，复制其 f_path（file+8），path_get 增加引用后 fput 释放文件，返回 0 或 -ENOENT。
 // 名称：proc_exe_link
 // 地址：0xc04c4d00
 // 组件：Linux

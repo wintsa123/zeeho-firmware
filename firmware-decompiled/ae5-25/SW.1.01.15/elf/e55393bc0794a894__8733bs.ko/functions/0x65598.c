@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aes_encrypt_init、_rtw_memset 的调用。
+// 功能：实现 omac1_aes_vector：处理相关业务逻辑；调用 aes_encrypt_init、_rtw_memset、aes_encrypt、FUN_00065564、aes_encrypt_deinit，操作全局量 LAB_0006564a、LAB_0006567a，根据条件分支处理，包含循环遍历。
 // 名称：omac1_aes_vector
 // 地址：0x65598
 // 组件：8733bs.ko

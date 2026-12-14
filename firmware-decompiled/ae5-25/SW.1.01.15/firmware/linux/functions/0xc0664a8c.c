@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kfree_skb、dst_release 的调用。
+// 功能：TCP 接收数据主逻辑：判断按序/乱序、处理窗口外数据、插入 rbtree、合并 skb、处理 FIN 与 DSACK，更新窗口与内存统计。
 // 名称：tcp_data_queue
 // 地址：0xc0664a8c
 // 组件：Linux

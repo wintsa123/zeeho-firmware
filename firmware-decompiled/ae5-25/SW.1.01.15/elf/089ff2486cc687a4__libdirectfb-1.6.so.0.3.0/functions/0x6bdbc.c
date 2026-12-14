@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::IDataBuffer_Requestor::PutData 的调用。
+// 功能：实现 DataBuffer_PutData：设置、写入或发送数据；调用 DirectFB::IDataBuffer_Requestor::PutData，操作全局量 PTR_Flush_000bddf4。
 // 名称：DataBuffer_PutData
 // 地址：0x6bdbc
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存的操作。
+// 功能：实现 CsrBtCmSmSetEncryptionKeySizeReq_struct：检查条件或比较数据并返回判断结果；调用 CsrPmemAlloc、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSmSetEncryptionKeySizeReq_struct
 // 地址：0x1b0880
 // 组件：libGbtsTask.so

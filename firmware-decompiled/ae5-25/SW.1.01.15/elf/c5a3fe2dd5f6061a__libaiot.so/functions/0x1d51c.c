@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 utils_internal_md5_process：解析输入并执行相应处理流程；读写参数对象字段，使用常量 0x28955b88、0xe8c7b756、0x1000，返回处理结果。
 // 名称：utils_internal_md5_process
 // 地址：0x1d51c
 // 组件：libaiot.so

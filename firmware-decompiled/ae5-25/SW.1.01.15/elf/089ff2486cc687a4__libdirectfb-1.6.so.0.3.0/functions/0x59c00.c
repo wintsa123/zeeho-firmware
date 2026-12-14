@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_surface_pool_unlock、fusion_ref_down 的调用。
+// 功能：实现 dfb_surface_buffer_unlock：执行同步、等待或加解锁操作；调用 dfb_surface_pool_unlock、fusion_ref_down、direct_messages_derror，使用字符串 "Core/SurfBuffer: Unlocking allocation failed!…"，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_surface_buffer_unlock
 // 地址：0x59c00
 // 组件：libdirectfb-1.6.so.0.3.0

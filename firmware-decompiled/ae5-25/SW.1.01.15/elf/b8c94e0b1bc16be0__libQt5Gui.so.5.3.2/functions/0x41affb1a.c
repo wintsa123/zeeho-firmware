@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41aff998、FUN_41affccc。
+// 功能：实现 executePlatformPixmapDestructionHooks：解析输入并执行相应处理流程；调用 QImagePixmapCleanupHooks::executePlatformPixmapDestructionHooks、FUN_41aff998、FUN_41affccc，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：executePlatformPixmapDestructionHooks
 // 地址：0x41affb1a
 // 组件：libQt5Gui.so.5.3.2

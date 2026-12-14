@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_ts64、set_normalized_timespec64 的调用。
+// 功能：把剩余超时回写用户：读取当前时间与 end_time 计算剩余 jiffies，转换为 timespec 并通过 arm_copy_to_user 写入用户结构（兼容 32 位 timeval/timespec 及 64 位布局），处理 set 标志与 EFAULT。
 // 名称：poll_select_copy_remaining
 // 地址：0xc049e76c
 // 组件：Linux

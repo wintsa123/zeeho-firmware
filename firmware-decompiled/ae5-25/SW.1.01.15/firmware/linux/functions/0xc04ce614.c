@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：sysfs 二进制属性 mmap 包装：直接从 kobj 与 attr 取得 bin_attr，调用其 mmap 回调(kobj, attr, vma) 将物理内存映射到用户空间，不检查返回值（调用者由 sysfs 层处理 vma 设置）。
 // 名称：sysfs_kf_bin_mmap
 // 地址：0xc04ce614
 // 组件：Linux

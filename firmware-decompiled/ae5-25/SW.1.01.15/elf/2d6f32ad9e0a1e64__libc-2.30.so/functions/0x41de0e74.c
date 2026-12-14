@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、realloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 calloc、free、realloc、strlen、wcschr，操作全局量 DAT_41e6467c、DAT_41e6464c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41de0e74
 // 地址：0x41de0e74
 // 组件：libc-2.30.so

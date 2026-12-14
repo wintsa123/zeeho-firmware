@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、seq_list_start 的调用。
+// 功能：/proc/misc 遍历起点：加锁后调用 seq_list_start 从 misc_list 取位置对应的节点。
 // 名称：misc_seq_start
 // 地址：0xc0569a48
 // 组件：Linux

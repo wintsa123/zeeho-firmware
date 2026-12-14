@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：扫描指定 memcg 的 shadow_nodes list_lru：调用 list_lru_walk_node 对每个节点执行 shadow_lru_isolate 清理无效项，返回仍需扫描的数量。
 // 名称：scan_shadow_nodes
 // 地址：0xc0478e94
 // 组件：Linux

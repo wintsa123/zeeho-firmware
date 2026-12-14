@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：vector<pair<char const*,string>>::_S_do_relocate：对区间执行移动并析构旧元素的搬移实现。
 // 名称：_S_do_relocate
 // 地址：0x9ffa2
 // 组件：libtesting-resources.so

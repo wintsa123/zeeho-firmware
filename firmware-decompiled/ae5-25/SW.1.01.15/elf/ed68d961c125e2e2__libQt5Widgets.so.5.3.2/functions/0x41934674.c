@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、QWidget::update 的调用。
+// 功能：实现 dataChanged：处理相关业务逻辑；调用 QListView::dataChanged、FUN_418cd874、FUN_418cd85a、FUN_41926572、QWidget::isVisible，操作全局量 PTR_LAB_41929560_1_41a2ce2c，根据条件分支处理，读写参数对象字段。
 // 名称：dataChanged
 // 地址：0x41934674
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_remove_card_debugfs、printk 的调用。
+// 功能：实现 mmc_remove_card：清理、释放相关资源或注销对象；调用 mmc_remove_card_debugfs、printk、device_del、put_device，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_remove_card
 // 地址：0x12690
 // 组件：mmc_core.ko

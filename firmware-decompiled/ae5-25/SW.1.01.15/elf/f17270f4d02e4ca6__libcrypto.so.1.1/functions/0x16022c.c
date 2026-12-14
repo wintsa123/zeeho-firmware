@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_pop_free、CRYPTO_free 的调用。
+// 功能：实现 X509_VERIFY_PARAM_free：检查条件或比较数据并返回判断结果；调用 OPENSSL_sk_pop_free、CRYPTO_free，操作全局量 LAB_001601f8_1，根据条件分支处理。
 // 名称：X509_VERIFY_PARAM_free
 // 地址：0x16022c
 // 组件：libcrypto.so.1.1

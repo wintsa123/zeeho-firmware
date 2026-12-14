@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 GOACC_data_start：初始化、分配或创建对象并建立所需关联；调用 FUN_00019f2c、FUN_0002cf8c、coprocessor_movefromRt、FUN_00028854，使用字符串 "%s: mapnum=%llu, hostaddrs=%p, size=%p, kinds…"，并访问全局量 DAT_00042428，根据条件分支处理。
 // 名称：GOACC_data_start
 // 地址：0x2bc24
 // 组件：libgomp.so.1.0.0

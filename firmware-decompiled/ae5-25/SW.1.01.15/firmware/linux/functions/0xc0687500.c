@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：比较两个bitstring（地址/掩码前缀）：memcmp按bitlen比较用于diag过滤匹配。
 // 名称：bitstring_match
 // 地址：0xc0687500
 // 组件：Linux

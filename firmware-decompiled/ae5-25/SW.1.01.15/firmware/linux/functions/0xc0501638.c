@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_user_key、key_unlink 的调用。
+// 功能：KEYCTL_UNLINK 实现：查找待摘除密钥与目标 keyring 并校验权限，调用 key_unlink 解除链接后 key_put 释放引用。
 // 名称：keyctl_keyring_unlink
 // 地址：0xc0501638
 // 组件：Linux

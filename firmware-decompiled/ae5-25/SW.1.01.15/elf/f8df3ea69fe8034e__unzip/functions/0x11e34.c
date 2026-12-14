@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、strlen、memcpy、SBORROW4、free，操作全局量 LAB_00011f4e、DAT_000c18b0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00011e34
 // 地址：0x11e34
 // 组件：unzip

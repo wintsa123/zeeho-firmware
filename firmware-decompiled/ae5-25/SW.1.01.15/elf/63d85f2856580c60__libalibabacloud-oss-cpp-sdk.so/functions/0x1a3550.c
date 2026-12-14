@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninit_default_n<unsigned_char*,unsigned_int>：清理、释放相关资源或注销对象；调用 std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned char*, unsigned int>、std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned_char*,unsigned_int>、fill_n<unsi…
 // 名称：__uninit_default_n<unsigned_char*,unsigned_int>
 // 地址：0x1a3550
 // 组件：libalibabacloud-oss-cpp-sdk.so

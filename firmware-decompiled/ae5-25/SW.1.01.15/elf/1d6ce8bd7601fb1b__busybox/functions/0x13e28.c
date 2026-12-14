@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorFloatToUnsignedFixed、SUB84 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 thunk_FUN_0008f50c、FUN_0008a950、FUN_000974c8、FUN_00097996、FUN_0008f540，使用字符串 "CompactFlash ATA device, with"，并访问全局量 DAT_000a9e01，根据条件分支处理。
 // 名称：FUN_00013e28
 // 地址：0x13e28
 // 组件：busybox

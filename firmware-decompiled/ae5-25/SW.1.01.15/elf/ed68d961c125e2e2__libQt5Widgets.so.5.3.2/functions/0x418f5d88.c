@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDataStream::QDataStream、setChildrenCollapsible 的调用。
+// 功能：实现 restoreState：处理相关业务逻辑；调用 QSplitter::restoreState、FUN_4186dfd8、QDataStream::QDataStream、FUN_418f61a4、FUN_418f5cdc，根据条件分支处理，返回处理结果。
 // 名称：restoreState
 // 地址：0x418f5d88
 // 组件：libQt5Widgets.so.5.3.2

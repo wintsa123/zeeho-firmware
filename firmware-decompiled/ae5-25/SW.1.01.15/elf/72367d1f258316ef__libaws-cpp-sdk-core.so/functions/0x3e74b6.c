@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：返回std::tuple 内部访问第 4 个元素（bool）的引用，供 std::get<4> 从存储元组中取值。
 // 名称：__get_helper<4u,bool>
 // 地址：0x3e74b6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xlate_dir、strlen 的调用。
+// 功能：跟随 sysctl 符号链接：读取链接表项所属根的父表（若 +0x34 提供回调先调用取表），用 xlate_dir 解析父目录，再用 find_entry 按链接名找到目标条目；要求目标存在且不在注销中（+0x10==0），递增目标条目使用计数（+4），递减原 header 引用（归零则 unuse_table_part_0），把 header 与表项指针写回两个 inout 参数并返回 0，失败返回 -ENOENT。
 // 名称：sysctl_follow_link
 // 地址：0xc04caa54
 // 组件：Linux

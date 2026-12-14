@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_json_value_new_from_string 的调用。
+// 功能：解析 GetCredentialsForIdentity 响应：从响应缓冲解析 JSON 对象，取 Credentials 子对象并按字段列表解析为 AWS 凭证，失败报 0x180c。
 // 名称：FUN_00413cc8
 // 地址：0x413cc8
 // 组件：libaws-cpp-sdk-core.so

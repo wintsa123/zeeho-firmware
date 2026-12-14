@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x44 处的操作。
+// 功能：实现 mnt_context_set_mountdata：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0xffffffea、0x100000，返回处理结果。
 // 名称：mnt_context_set_mountdata
 // 地址：0x26f30
 // 组件：libmount.so.1.1.0

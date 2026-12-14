@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BT_GL_Free 的调用。
+// 功能：实现 BTPhone_deinit：清理、释放相关资源或注销对象；调用 __android_log_print、BT_GL_Free、BT_GL_MutexDelete，使用字符串 "%s "，并访问全局量 DAT_0006ba64，根据条件分支处理。
 // 名称：BTPhone_deinit
 // 地址：0x3eb44
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、QMessageLogger::debug 的调用。
+// 功能：蓝牙配对确认槽：从弹窗参数取 6 字节蓝牙 MAC 与 0x1e 字节设备名打印日志，再调用 Api_BtPhone::api_btphone_confirm_btPair 发送配对确认。
 // 名称：slot_ConfirmBtPairingReq
 // 地址：0x16e080
 // 组件：libdashclustoractivity.so

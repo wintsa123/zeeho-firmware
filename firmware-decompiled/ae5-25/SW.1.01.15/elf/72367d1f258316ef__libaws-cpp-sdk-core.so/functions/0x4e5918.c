@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置 TLS 1.3 记录密钥：校验连接、param_4、param_5 及当前密码套件非空，调用 FUN_004a641c 获取连接密钥信息，再按 param_2/param_3 选择密钥类型并调用 FUN_004ea690 等接口安装到指定密钥槽。
 // 名称：FUN_004e5918
 // 地址：0x4e5918
 // 组件：libaws-cpp-sdk-core.so

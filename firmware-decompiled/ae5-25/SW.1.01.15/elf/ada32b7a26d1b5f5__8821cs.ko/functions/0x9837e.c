@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_get_network_type、_rtw_memset 的调用。
+// 功能：实现 GetHwReg：查询、读取或获取所需数据；调用 rtw_halmac_get_network_type、_rtw_memset、rtw_halmac_get_mac_address、printk、port，使用字符串 "%s%sRTW: %s %s- hw port(%d) mac_addr =%02x:%0…"，按多分支选择处理路径，读写参数对象字段。
 // 名称：GetHwReg
 // 地址：0x9837e
 // 组件：8821cs.ko

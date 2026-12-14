@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：比较两个fib4规则是否等价：核对src/dst/mask、tos、table、priority等字段。
 // 名称：fib4_rule_compare
 // 地址：0xc0685ab8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、BtPhoneModule::btCallUISignal 的调用。
+// 功能：Qt 元调用/队列信号适配器：按调用码分发 BtPhoneModule 的 btCallUISignal 与 btCallStatesSlot，并处理 BtCallEvent 元类型 ID 或成员函数存在性检测。
 // 名称：FUN_000465f0
 // 地址：0x465f0
 // 组件：libbluetoothmodule.so

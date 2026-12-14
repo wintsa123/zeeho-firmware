@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max 的调用。
+// 功能：实现 max：处理相关业务逻辑；调用 duration<long_long,void>，返回处理结果。
 // 名称：max
 // 地址：0x2d764c
 // 组件：libaws-cpp-sdk-s3.so

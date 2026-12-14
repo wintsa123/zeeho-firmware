@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant、QVariant::QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::~QVariant、FUN_4194b35c、QVariant::QVariant、FUN_4186e0b6、FUN_41948ae0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_4194b368
 // 地址：0x4194b368
 // 组件：libQt5Widgets.so.5.3.2

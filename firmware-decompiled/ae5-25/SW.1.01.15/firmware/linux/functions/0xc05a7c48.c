@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x80 处的函数指针间接调用。
+// 功能：读取工厂保护寄存器区域封装：转发到 mtd->_read_fact_prot_reg 回调并返回结果。
 // 名称：mtd_read_fact_prot_reg
 // 地址：0xc05a7c48
 // 组件：Linux

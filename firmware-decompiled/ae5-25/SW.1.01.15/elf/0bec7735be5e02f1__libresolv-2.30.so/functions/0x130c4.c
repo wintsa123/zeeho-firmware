@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __p_fqnname、fputs 的调用。
+// 功能：实现 __p_fqname：处理相关业务逻辑；调用 __p_fqnname、fputs，根据条件分支处理，返回处理结果。
 // 名称：__p_fqname
 // 地址：0x130c4
 // 组件：libresolv-2.30.so

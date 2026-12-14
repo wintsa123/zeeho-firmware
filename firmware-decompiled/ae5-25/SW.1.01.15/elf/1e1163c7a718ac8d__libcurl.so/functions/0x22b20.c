@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_easy_strerror、curl_slist_free_all 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00020e30、curl_easy_strerror、curl_slist_free_all、FUN_00039c60，使用字符串 "a DoH request is completed, %u to go"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00022b20
 // 地址：0x22b20
 // 组件：libcurl.so

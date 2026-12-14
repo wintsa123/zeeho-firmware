@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 RangeToString[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::InputFormat::RangeToString_abi_cxx11_、allocator、std::__cxx11::string::string、FUN_001f715c、std::__cxx11::string::~string，使用字符串 "split-range="，根据条件分支处理，读写参数对象字段。
 // 名称：RangeToString[abi:cxx11]
 // 地址：0x1f74de
 // 组件：libalibabacloud-oss-cpp-sdk.so

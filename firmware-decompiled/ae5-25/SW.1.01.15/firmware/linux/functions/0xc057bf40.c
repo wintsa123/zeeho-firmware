@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_ReadRegisterEx、gckOS_WriteRegisterEx 的调用。
+// 功能：检测 GPU 是否存在：读取版本寄存器并与配置 ID 比较，同时复位设备标识。
 // 名称：_IsGPUPresent
 // 地址：0xc057bf40
 // 组件：Linux

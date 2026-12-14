@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strzcmp16 的调用。
+// 功能：实现 startsWith：处理相关业务逻辑；调用 android::String16::startsWith、FUN_0001c9ee、strzcmp16，根据条件分支处理，返回处理结果。
 // 名称：startsWith
 // 地址：0x1cdec
 // 组件：libutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_register_gpio），调用 kmem_cache_alloc、devm_kmalloc、gpio_request_one。
+// 功能：注册 GPIO 控制时钟的通用实现：分配 clk_gpio 结构，按是否传 device 用 devm_kmalloc 或 slab，申请 GPIO（gpio_request_one/devm_gpio），填 ops 后注册时钟
 // 名称：clk_register_gpio
 // 地址：0xc0550af8
 // 组件：Linux

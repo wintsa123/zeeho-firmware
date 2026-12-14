@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对可平凡搬移的 unsigned char 目标启用 memmove 优化，将 move_iterator 区间复制到未初始化存储并返回终点。
 // 名称：__uninit_copy<std::move_iterator<unsigned_char*>,unsigned_char*>
 // 地址：0x364c84
 // 组件：libaws-cpp-sdk-core.so

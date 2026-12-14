@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConsumeEndOfDeclaration、TryConsumeEndOfDeclaration 的调用。
+// 功能：实现 ParseMessageBlock：输出日志或调试信息；调用 google::protobuf::compiler::Parser::ParseMessageBlock、ConsumeEndOfDeclaration、TryConsumeEndOfDeclaration、std::__cxx11::string::_M_create、definition，使用字符串 "Reached end of input in message definition (m…"，并访问全局量 LAB_0009ce40，…
 // 名称：ParseMessageBlock
 // 地址：0x9cd10
 // 组件：libprotobuf.so.8.0.0

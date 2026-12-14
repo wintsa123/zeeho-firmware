@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、is_in_mon_shell 的调用。
+// 功能：打印回溯栈项：输出帧地址与符号，并在监控 shell 下用 dbg_printf 再输出，命中异常栈范围时转储栈内存
 // 名称：dump_backtrace_entry
 // 地址：0xc0411c5a
 // 组件：Linux

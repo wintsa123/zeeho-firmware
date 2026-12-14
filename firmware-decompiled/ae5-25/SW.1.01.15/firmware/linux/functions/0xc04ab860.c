@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_nr_dirty_inodes、__writeback_inodes_sb_nr 的调用。
+// 功能：对 super_block 发起后台写回：以全局脏 inode 计数(get_nr_dirty_inodes()+_DAT_c08423e8+_DAT_c0842404) 作为待写 inode 数上限，调用 __writeback_inodes_sb_nr(sb, nr, reason, 0) 提交并等待该批 inode 写回完成。
 // 名称：writeback_inodes_sb
 // 地址：0xc04ab860
 // 组件：Linux

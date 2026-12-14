@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_write_cfm、read_uint16 的调用。
+// 功能：实现 att_handle_write_common_rsp：解析输入并执行相应处理流程；调用 att_write_cfm、read_uint16、CsrPmemAlloc、memcpy、att_prepare_write_cfm，根据条件分支处理，读写参数对象字段。
 // 名称：att_handle_write_common_rsp
 // 地址：0x27d594
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_setscheduler、snprintf 的调用。
+// 功能：实现 rtl8733bs_xmit_thread：处理相关业务逻辑；调用 sched_setscheduler、snprintf、kernel_sigaction、printk、s，使用字符串 "RTWHALXT-%s"，并访问全局量 LAB_000b2de0，根据条件分支处理。
 // 名称：rtl8733bs_xmit_thread
 // 地址：0xb2d3c
 // 组件：8733bs.ko

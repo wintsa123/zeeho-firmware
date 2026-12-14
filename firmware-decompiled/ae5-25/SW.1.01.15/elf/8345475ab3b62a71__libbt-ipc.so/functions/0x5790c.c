@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_bt_nvm_database、hci_reserve_packet_buffer 的调用。
+// 功能：在 NVM 启用 BCCMD 时预留包缓冲，调用厂商回调构造 BCCMD 请求并通过传输层类型 1 发送。
 // 名称：hci_send_bccmd_packet
 // 地址：0x5790c
 // 组件：libbt-ipc.so

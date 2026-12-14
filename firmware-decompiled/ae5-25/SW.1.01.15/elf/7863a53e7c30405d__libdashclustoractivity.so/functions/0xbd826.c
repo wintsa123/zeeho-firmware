@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QList 节点引用拷贝：将一段节点数组中的对象指针写入目标区间，并对每个对象调用 QtPrivate::RefCount::ref 增加引用计数。
 // 名称：FUN_000bd826
 // 地址：0xbd826
 // 组件：libdashclustoractivity.so

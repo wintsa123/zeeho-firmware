@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回 map<string,unsigned int> 红黑树结点中 pair<const string,unsigned int> 值的指针。
 // 名称：_M_valptr
 // 地址：0xcea46
 // 组件：libtesting-resources.so

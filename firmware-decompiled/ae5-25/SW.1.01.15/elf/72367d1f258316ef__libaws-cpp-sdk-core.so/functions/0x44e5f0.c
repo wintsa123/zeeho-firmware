@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：获取所有同名头的值并拼接：遍历头集合，用逗号加空格分隔各匹配值，返回新分配的 aws_string；无匹配时抛出错误 0x801
 // 名称：aws_http_headers_get_all
 // 地址：0x44e5f0
 // 组件：libaws-cpp-sdk-core.so

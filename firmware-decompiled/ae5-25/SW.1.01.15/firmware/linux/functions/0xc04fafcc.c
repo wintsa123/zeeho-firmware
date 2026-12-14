@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __seq_open_private、PDE_DATA 的调用。
+// 功能：打开 sysvipc proc 文件：调用 __seq_open_private 分配 seq 私有结构，并把 PDE_DATA(inode) 关联的 ipc_ids 存入其中。
 // 名称：sysvipc_proc_open
 // 地址：0xc04fafcc
 // 组件：Linux

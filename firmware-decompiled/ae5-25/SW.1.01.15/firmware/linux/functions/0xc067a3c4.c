@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_wait_queue、release_sock 的调用。
+// 功能：实现流式套接字连接核心逻辑：处理 AF_UNSPEC 断开、状态检查、调用协议 connect 并等待非阻塞/超时完成，处理信号中断，成功后置 TCP_ESTABLISHED、清错误队列并返回 0 或错误码。
 // 名称：__inet_stream_connect
 // 地址：0xc067a3c4
 // 组件：Linux

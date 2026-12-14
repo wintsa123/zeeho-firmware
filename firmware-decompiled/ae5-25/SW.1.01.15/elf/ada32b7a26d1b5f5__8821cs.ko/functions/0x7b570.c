@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_get_ap_mesh_ifbmp、rtw_ch2freq 的调用。
+// 功能：实现 cfg80211_rtw_channel_switch：处理相关业务逻辑；调用 rtw_mi_get_ap_mesh_ifbmp、rtw_ch2freq、printk、warn_slowpath_null、rtw_get_offset_by_chbw，使用字符串 "%s%sRTW: invalid channel:%d "，按多分支选择处理路径，包含循环遍历。
 // 名称：cfg80211_rtw_channel_switch
 // 地址：0x7b570
 // 组件：8821cs.ko

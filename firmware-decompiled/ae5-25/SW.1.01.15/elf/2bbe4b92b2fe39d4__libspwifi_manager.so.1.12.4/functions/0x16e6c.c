@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、std::__cxx11::string::_M_dispose 的调用。
+// 功能：实现 getVersion：查询、读取或获取所需数据；调用 spnetwork::SPWifiManagerImpl::getVersion、FUN_00016324、std::__cxx11::string::_M_assign、std::__cxx11::string::_M_dispose、FUN_00016408，使用字符串 "SPWifiManagerImpl"，返回处理结果。
 // 名称：getVersion
 // 地址：0x16e6c
 // 组件：libspwifi_manager.so.1.12.4

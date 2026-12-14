@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NAN、logf 的调用。
+// 功能：计算噪声抑制频谱平坦度：求谱几何均值与算术均值之比并平滑更新平坦度特征。
 // 名称：WebRtcNs_ComputeSpectralFlatness
 // 地址：0x882ac
 // 组件：libbt-ipc.so

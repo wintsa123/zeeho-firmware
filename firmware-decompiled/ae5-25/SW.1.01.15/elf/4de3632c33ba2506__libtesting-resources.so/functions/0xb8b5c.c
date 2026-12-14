@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::wstring::find 的调用。
+// 功能：判断 std::wstring 中是否包含指定宽字符串。
 // 名称：FUN_000b8b5c
 // 地址：0xb8b5c
 // 组件：libtesting-resources.so

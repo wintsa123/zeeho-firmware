@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、QMessageLogger::debug 的调用。
+// 功能：DashTheme01::clickEnter：仅当界面可见时处理确认键；根据页面状态字段 this+0x748 分流：状态 2 时（未处于过场动画）切到 cfeasyconnect 界面并把父对象状态置 3，状态 6 且蓝牙通话状态为 3 时接听来电，状态 5/7 直接返回；另若 this+0x6fc 非空且 this[0x7ac] 为 0 则赋值到 this+0x1c4 并返回 false；处于充电控件/关机流程时仅记录日志。
 // 名称：clickEnter
 // 地址：0xc2130
 // 组件：libdashclustoractivity.so

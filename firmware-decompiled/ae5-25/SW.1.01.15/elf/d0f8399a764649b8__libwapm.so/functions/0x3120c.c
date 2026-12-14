@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAgc_SaturationCtrl、WebRtcAgc_ZeroCtrl 的调用。
+// 功能：实现 WebRtcAgc_ProcessAnalog：解析输入并执行相应处理流程；调用 WebRtcAgc_SaturationCtrl、WebRtcAgc_ZeroCtrl、WebRtcAgc_SpeakerInactiveCtrl、FUN_000439a8、WebRtcAgc_ExpCurve，操作全局量 LAB_00031500、DAT_00045c98，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcAgc_ProcessAnalog
 // 地址：0x3120c
 // 组件：libwapm.so

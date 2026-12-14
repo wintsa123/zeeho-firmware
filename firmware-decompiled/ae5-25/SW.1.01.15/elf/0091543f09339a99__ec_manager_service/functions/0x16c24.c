@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00016980。
+// 功能：构造内容为 SetLogInfoAction 的 std::string 并返回该对象。
 // 名称：FUN_00016c24
 // 地址：0x16c24
 // 组件：ec_manager_service

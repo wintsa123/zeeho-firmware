@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、warn_slowpath_null 的调用。
+// 功能：把指定页面的页内偏移区域清零：调用 __memzero，偏移+长度越出 0x1000 时 warn_slowpath_null 告警。
 // 名称：memzero_page
 // 地址：0xc053a148
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_device_del_part_0 的调用。
+// 功能：删除平台设备的包装入口：空指针直接返回，否则调用 platform_device_del_part_0。
 // 名称：platform_device_del
 // 地址：0xc0586ad8
 // 组件：Linux

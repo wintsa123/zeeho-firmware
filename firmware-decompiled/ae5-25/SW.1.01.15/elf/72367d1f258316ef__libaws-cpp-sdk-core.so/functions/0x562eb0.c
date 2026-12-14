@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr 的调用。
+// 功能：设置线程局部错误处理函数：把新处理器写入 TLS 指针并保存上下文数据，返回旧的处理器指针。
 // 名称：aws_set_thread_local_error_handler_fn
 // 地址：0x562eb0
 // 组件：libaws-cpp-sdk-core.so

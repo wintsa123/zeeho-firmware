@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetLineControl::moveCursor、SUB41 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418e36f4、QWidgetLineControl::moveCursor、FUN_4186e0ca。
 // 名称：FUN_41910df0
 // 地址：0x41910df0
 // 组件：libQt5Widgets.so.5.3.2

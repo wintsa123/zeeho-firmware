@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 Skip：处理相关业务逻辑；调用 google::protobuf::io::FileInputStream::CopyingFileInputStream::Skip、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage、lseek、CopyingInputStream::Skip，使用字符串 "google/protobuf/io/zero_copy_stream_impl.cc"，根据条件分支处理，返回处理结果。
 // 名称：Skip
 // 地址：0x976d0
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_ifi_info、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 get_ifi_info、__assert_fail、debugf_、FUN_001472ac、free_ifi_info，使用字符串 "m != NULL"，并访问全局量 LAB_00147560，根据条件分支处理。
 // 名称：FUN_00147530
 // 地址：0x147530
 // 组件：libECSDK.so

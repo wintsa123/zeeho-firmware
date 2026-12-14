@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _test_and_clear_bit、sdev_evt_send_simple 的调用。
+// 功能：SCSI 设备事件工作线程：从事件位图和链表取出 UE 事件，生成环境变量并向用户态发送 uevent，必要时触发重新扫描。
 // 名称：scsi_evt_thread
 // 地址：0xc059b1c0
 // 组件：Linux

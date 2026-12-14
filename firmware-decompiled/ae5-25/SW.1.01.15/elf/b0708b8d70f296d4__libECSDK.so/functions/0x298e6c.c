@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nl_langinfo_l、bind_textdomain_codeset 的调用。
+// 功能：实现 do_open：初始化、分配或创建对象并建立所需关联；调用 use_facet<std::codecvt<char,char,__mbstate_t>>、__nl_langinfo_l、bind_textdomain_codeset、get_catalogs、locale::locale，返回处理结果。
 // 名称：do_open
 // 地址：0x298e6c
 // 组件：libECSDK.so

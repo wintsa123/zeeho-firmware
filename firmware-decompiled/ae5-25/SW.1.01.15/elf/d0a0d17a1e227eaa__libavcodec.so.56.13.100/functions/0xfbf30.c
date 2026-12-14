@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_crc_get_table 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log、code、av_crc_get_table、av_crc，使用字符串 "invalid channel mode: %d "，并访问全局量 DAT_00438390，根据条件分支处理。
 // 名称：FUN_000fbf30
 // 地址：0xfbf30
 // 组件：libavcodec.so.56.13.100

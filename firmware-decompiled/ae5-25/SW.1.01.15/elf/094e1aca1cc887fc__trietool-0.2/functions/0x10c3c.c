@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setlocale、nl_langinfo 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 setlocale、nl_langinfo、iconv_open、strcmp、fprintf，使用字符串 "UCS-4LE"，并访问全局量 DAT_00011d7c，根据条件分支处理。
 // 名称：FUN_00010c3c
 // 地址：0x10c3c
 // 组件：trietool-0.2

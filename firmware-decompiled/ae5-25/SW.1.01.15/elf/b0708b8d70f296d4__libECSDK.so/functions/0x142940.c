@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 utf8size_lazy：检查条件或比较数据并返回判断结果；操作全局量 LAB_000e3be0，使用常量 0xffffffff。
 // 名称：utf8size_lazy
 // 地址：0x142940
 // 组件：libECSDK.so

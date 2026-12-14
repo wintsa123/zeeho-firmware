@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar1 偏移 0x100 处的操作。
+// 功能：实现 SetBlittingFlags：设置、写入或发送数据；调用 DirectFB::IGraphicsState_Real::SetBlittingFlags，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：SetBlittingFlags
 // 地址：0x3b08c
 // 组件：libdirectfb-1.6.so.0.3.0

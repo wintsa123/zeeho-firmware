@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec_minmax、writeback_set_ratelimit 的调用。
+// 功能：dirty_ratio 的 sysctl 处理器：写入变化后刷新限流并清零 dirty_bytes。
 // 名称：dirty_ratio_handler
 // 地址：0xc046a614
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::graphicsEffect、QGraphicsEffect::source 的调用。
+// 功能：实现 invalidateGraphicsEffectsRecursively：处理相关业务逻辑；调用 QWidgetPrivate::invalidateGraphicsEffectsRecursively、QWidget::graphicsEffect、QGraphicsEffect::source、FUN_4198ed1c，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：invalidateGraphicsEffectsRecursively
 // 地址：0x41880c56
 // 组件：libQt5Widgets.so.5.3.2

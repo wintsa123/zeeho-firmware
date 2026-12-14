@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_cancel、dm_acl_exists 的调用。
+// 功能：实现 dm_acl_idle_timeout_change：执行同步、等待或加解锁操作；调用 timer_cancel、__stack_chk_fail、dm_acl_exists、FUN_00262668、timer_start，操作全局量 LAB_00262992，根据条件分支处理，读写参数对象字段。
 // 名称：dm_acl_idle_timeout_change
 // 地址：0x263818
 // 组件：libGbtsTask.so

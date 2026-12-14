@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的创建路径（fuse_create_open），调用 software_udf、fuse_alloc_forget、fuse_file_alloc。
+// 功能：FUSE 原子创建并打开：发送 FUSE_CREATE 请求（含 open flags、mode、umask），解析 entry_out/open_out，实例化 dentry/inode，分配并初始化 fuse_file，处理 ACL 与打开方式，失败时清理 forget 记录。
 // 名称：fuse_create_open
 // 地址：0xc04e206c
 // 组件：Linux

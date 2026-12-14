@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 append、ConfigWord::GetInstance 的调用。
+// 功能：BoardTopBar::InitConfigList：向顶栏回调列表追加各指示灯/文本控件创建回调，并按 ConfigWord 配置位有条件地加入自动大灯、ABS、TC 灯回调。
 // 名称：InitConfigList
 // 地址：0x4b9a4
 // 组件：libcfeasyconnect.so

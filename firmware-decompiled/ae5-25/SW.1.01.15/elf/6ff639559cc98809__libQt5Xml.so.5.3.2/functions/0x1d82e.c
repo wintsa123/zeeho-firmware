@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomElement::QDomElement 的调用。
+// 功能：实现 documentElement：处理相关业务逻辑；调用 QDomDocument::documentElement、QDomElement::QDomElement、FUN_0001cc98，根据条件分支处理，返回处理结果。
 // 名称：documentElement
 // 地址：0x1d82e
 // 组件：libQt5Xml.so.5.3.2

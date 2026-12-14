@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：遍历并调用所有 rtnetlink 协议族的 dump 处理器：按请求消息类型遍历 protocol 表，对匹配的 dumpit 回调逐个调用，遇错误停止并返回。
 // 名称：rtnl_dump_all
 // 地址：0xc0632fe0
 // 组件：Linux

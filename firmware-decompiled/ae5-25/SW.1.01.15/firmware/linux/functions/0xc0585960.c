@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_node_attached 的调用。
+// 功能：判断设备是否已绑定驱动：检查 device 的 klist_driver 节点是否挂在链表上。
 // 名称：device_is_bound
 // 地址：0xc0585960
 // 组件：Linux

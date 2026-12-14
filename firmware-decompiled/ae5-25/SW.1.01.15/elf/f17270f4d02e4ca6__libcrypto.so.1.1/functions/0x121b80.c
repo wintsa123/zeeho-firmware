@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_LH_retrieve、OBJ_bsearch_ 的调用。
+// 功能：实现 OBJ_sn2nid：处理相关业务逻辑；调用 OPENSSL_LH_retrieve、OBJ_bsearch_，操作全局量 DAT_001de1a4、DAT_001a3450，根据条件分支处理，返回处理结果。
 // 名称：OBJ_sn2nid
 // 地址：0x121b80
 // 组件：libcrypto.so.1.1

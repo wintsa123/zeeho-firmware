@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetArgvs_abi_cxx11_、vector 的调用。
+// 功能：取得注入的命令行参数向量；未注入时返回默认 GetArgvs()。
 // 名称：GetInjectableArgvs[abi:cxx11]
 // 地址：0xa497a
 // 组件：libtesting-resources.so

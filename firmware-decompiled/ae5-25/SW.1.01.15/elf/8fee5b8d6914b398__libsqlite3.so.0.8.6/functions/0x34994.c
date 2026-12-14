@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_mutex_leave 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00034964、FUN_00031f9c、sqlite3_mutex_enter、FUN_000277f0、sqlite3_mutex_leave，使用字符串 "ntrol"，并访问全局量 LAB_00034a1e，根据条件分支处理。
 // 名称：FUN_00034994
 // 地址：0x34994
 // 组件：libsqlite3.so.0.8.6

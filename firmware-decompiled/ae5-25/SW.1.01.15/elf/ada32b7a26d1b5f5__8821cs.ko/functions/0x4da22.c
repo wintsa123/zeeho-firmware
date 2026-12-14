@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、dbg_rtw_mfree 的调用。
+// 功能：实现 rtw_st_ctl_unregister：清理、释放相关资源或注销对象；调用 rtw_end_of_queue_search、dbg_rtw_mfree、__local_bh_enable_ip、warn_slowpath_null，使用字符串 "rtw_st_ctl_clear_tracker_q"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_st_ctl_unregister
 // 地址：0x4da22
 // 组件：8821cs.ko

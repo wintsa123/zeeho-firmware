@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QComboBox::QComboBox、QMetaObject::tr 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QComboBox::QComboBox、QMetaObject::tr、FUN_41950f88、QVariant::~QVariant、FUN_4186e0ca，操作全局量 PTR_LAB_41950f68_1_41a2e268、PTR_LAB_419505e4_1_41a2e190，读写参数对象字段，返回处理结果。
 // 名称：FUN_41950928
 // 地址：0x41950928
 // 组件：libQt5Widgets.so.5.3.2

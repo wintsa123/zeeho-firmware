@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：销毁管道日志记录器实现：取出内部实现结构，依次校验并调用通道、格式化器、写入器的 vtable clean_up 回调，再用分配器释放这三个组件及实现结构。
 // 名称：FUN_0056947a
 // 地址：0x56947a
 // 组件：libaws-cpp-sdk-core.so

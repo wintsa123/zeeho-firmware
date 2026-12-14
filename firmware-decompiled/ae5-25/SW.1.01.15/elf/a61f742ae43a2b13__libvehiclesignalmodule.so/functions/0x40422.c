@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。
+// 功能：QWeakPointer<QObject>::assign：为非空 QObject 取得 ExternalRefCountData 并增加弱引用计数，替换原有计数并释放旧计数，同时保存对象指针。
 // 名称：assign<QObject>
 // 地址：0x40422
 // 组件：libvehiclesignalmodule.so

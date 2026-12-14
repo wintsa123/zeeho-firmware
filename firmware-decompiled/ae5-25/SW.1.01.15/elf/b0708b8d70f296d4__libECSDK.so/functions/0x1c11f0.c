@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、BN_copy 的调用。
+// 功能：实现 BN_dup：处理相关业务逻辑；调用 BN_new、BN_copy、BN_free，根据条件分支处理，返回处理结果。
 // 名称：BN_dup
 // 地址：0x1c11f0
 // 组件：libECSDK.so

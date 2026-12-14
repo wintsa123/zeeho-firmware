@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_c0816608 的操作。
+// 功能：CPU 热插拔准备：初始化各 hrtimer clock base 的 timerqueue 与偏移，供该 CPU 使用
 // 名称：hrtimers_prepare_cpu
 // 地址：0xc0445694
 // 组件：Linux

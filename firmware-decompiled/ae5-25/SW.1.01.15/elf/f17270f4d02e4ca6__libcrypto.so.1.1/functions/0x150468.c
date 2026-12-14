@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 == 5。
+// 功能：实现 OSSL_STORE_INFO_get0_CRL：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：OSSL_STORE_INFO_get0_CRL
 // 地址：0x150468
 // 组件：libcrypto.so.1.1

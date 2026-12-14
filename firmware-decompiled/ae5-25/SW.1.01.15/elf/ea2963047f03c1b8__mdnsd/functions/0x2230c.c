@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_2 偏移 1 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_0003cd9c、FUN_00033258、FUN_0003330c、FUN_000196e8、s，使用字符串 "mDNS_RegisterInterface: Error! Tried to regis…"，并访问全局量 LAB_00022468，根据条件分支处理。
 // 名称：FUN_0002230c
 // 地址：0x2230c
 // 组件：mdnsd

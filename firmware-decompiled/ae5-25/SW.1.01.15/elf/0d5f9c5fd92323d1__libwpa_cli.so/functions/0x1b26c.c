@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 os_get_reltime 的调用。
+// 功能：实现 eloop_cancel_timeout_one：执行同步、等待或加解锁操作；调用 os_get_reltime、pthread_mutex_lock、pthread_mutex_unlock、FUN_0001adec、FUN_0001ae0c，操作全局量 DAT_00034400、DAT_000343b0，根据条件分支处理，包含循环遍历。
 // 名称：eloop_cancel_timeout_one
 // 地址：0x1b26c
 // 组件：libwpa_cli.so

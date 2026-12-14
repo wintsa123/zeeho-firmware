@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_alloc_urb、usb_start_wait_urb 的调用。
+// 功能：按端点地址查找 usb_host_endpoint 并构造批量 URB 同步发送，对特殊端点设置 interval/burst，等待完成返回结果。
 // 名称：usb_bulk_msg
 // 地址：0xc05c1e04
 // 组件：Linux

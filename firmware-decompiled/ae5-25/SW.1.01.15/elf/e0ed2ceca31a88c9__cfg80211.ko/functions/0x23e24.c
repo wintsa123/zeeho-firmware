@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、get_wiphy_regdom 的调用。
+// 功能：实现 nl80211_get_reg_dump：输出日志或调试信息；调用 rtnl_lock、FUN_00023d20、get_wiphy_regdom、rtnl_unlock，操作全局量 LAB_00023ea6，根据条件分支处理，包含循环遍历。
 // 名称：nl80211_get_reg_dump
 // 地址：0x23e24
 // 组件：cfg80211.ko

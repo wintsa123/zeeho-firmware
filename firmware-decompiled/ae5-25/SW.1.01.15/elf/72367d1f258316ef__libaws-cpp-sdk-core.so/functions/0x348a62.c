@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：_Rb_tree_node<pair<const string,DocumentView>>::_M_valptr：返回节点偏移 0x10 处的值区地址。
 // 名称：_M_valptr
 // 地址：0x348a62
 // 组件：libaws-cpp-sdk-core.so

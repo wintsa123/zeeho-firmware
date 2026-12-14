@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取日期的秒数：按参数选择 UTC 或本地 tm，返回 tm_sec 的低8位。
 // 名称：aws_date_time_second
 // 地址：0x561a26
 // 组件：libaws-cpp-sdk-core.so

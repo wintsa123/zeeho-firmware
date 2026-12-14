@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：释放蓝牙音频源：先按位检查并清除状态位 bit0，随后若持有音频源则关闭音频、调用 *(this+0x10) 虚表 +0x14 归还并更新持有标记。
 // 名称：btAudioUntakeSource
 // 地址：0x2d348
 // 组件：libbluetoothmodule.so

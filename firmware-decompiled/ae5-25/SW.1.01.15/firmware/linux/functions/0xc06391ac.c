@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_reserve、mmiocpy 的调用。
+// 功能：向 netlink 消息附加 socket 上挂载的 BPF 过滤器指令：有 filter 时预留 8*指令数 字节的属性并拷贝指令内容，无 filter 时预留空属性。
 // 名称：sock_diag_put_filterinfo
 // 地址：0xc06391ac
 // 组件：Linux

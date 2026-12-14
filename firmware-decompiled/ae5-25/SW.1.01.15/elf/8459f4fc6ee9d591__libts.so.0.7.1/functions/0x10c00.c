@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strdup 的调用。
+// 功能：实现 ts_config：处理相关业务逻辑；调用 getenv、strdup、__errno_location、strerror、FUN_00010e54，使用字符串 "TSLIB_CONFFILE"，并访问全局量 LAB_00010d8c，根据条件分支处理。
 // 名称：ts_config
 // 地址：0x10c00
 // 组件：libts.so.0.7.1

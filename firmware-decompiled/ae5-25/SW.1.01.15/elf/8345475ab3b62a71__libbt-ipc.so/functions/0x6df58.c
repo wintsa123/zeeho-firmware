@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_client_query 的调用。
+// 功能：发起串口服务连接：在实例槽中找到空闲项，保存对方地址/通道并调用 SDP 查询端口服务记录。
 // 名称：lib_serial_port_connect
 // 地址：0x6df58
 // 组件：libbt-ipc.so

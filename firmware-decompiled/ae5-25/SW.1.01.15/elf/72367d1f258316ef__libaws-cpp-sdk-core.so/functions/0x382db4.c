@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、allocator 的调用。
+// 功能：Defaults::SetSmartDefaultsConfigurationParameters 读取缓存配置项 "defaults_mode"，经 ResolveDefaultModeName 解析为具体 defaults 模式名称后分派到 legacy/standard/in-region/cross-region/mobile 配置函数应用对应默认值。
 // 名称：SetSmartDefaultsConfigurationParameters
 // 地址：0x382db4
 // 组件：libaws-cpp-sdk-core.so

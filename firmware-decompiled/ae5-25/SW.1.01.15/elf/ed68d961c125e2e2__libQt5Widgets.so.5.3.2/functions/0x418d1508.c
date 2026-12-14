@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTimeParser::sectionText 的调用。
+// 功能：实现 sectionText：处理相关业务逻辑；调用 QDateTimeEdit::sectionText、FUN_418d0d2c、FUN_4186e0ca、FUN_418cf73c、QDateTimeParser::sectionText，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sectionText
 // 地址：0x418d1508
 // 组件：libQt5Widgets.so.5.3.2

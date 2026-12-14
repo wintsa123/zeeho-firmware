@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NAN、ABS 的调用。
+// 功能：实现 __mulsc3：处理相关业务逻辑；调用 NAN、ABS、VectorSignedToFloat，操作全局量 LAB_420d191e、LAB_420d179e，根据条件分支处理，读写参数对象字段。
 // 名称：__mulsc3
 // 地址：0x420d1744
 // 组件：libgcc_s.so.1

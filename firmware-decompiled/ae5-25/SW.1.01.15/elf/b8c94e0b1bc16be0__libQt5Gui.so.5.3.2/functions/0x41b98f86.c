@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(uint *)(iVar2 + 0xc) 分派处理分支。
+// 功能：实现 dashPattern：处理相关业务逻辑；调用 QPen::dashPattern、FUN_41b99632、FUN_41b9965e、FUN_41b7c9a4，操作全局量 LAB_41b99018、LAB_41b98fe0，按多分支选择处理路径，返回处理结果。
 // 名称：dashPattern
 // 地址：0x41b98f86
 // 组件：libQt5Gui.so.5.3.2

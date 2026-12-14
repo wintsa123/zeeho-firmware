@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_unlock、aws_fatal_assert 的调用。
+// 功能：解锁 H1 连接同步数据：对连接 offset 0x170 处的 aws_mutex 调用 aws_mutex_unlock
 // 名称：aws_h1_connection_unlock_synced_data
 // 地址：0x429cac
 // 组件：libaws-cpp-sdk-core.so

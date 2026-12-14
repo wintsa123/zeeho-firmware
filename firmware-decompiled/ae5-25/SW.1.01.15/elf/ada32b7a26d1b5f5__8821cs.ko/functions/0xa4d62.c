@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_scch_by_cch_opch、printk 的调用。
+// 功能：实现 dump_tx_power_idx_title：输出日志或调试信息；调用 rtw_get_scch_by_cch_opch、printk、phy_is_txpwr_user_target_specified、min、seq_printf，使用字符串 "CHANNEL_WIDTH_MAX"，并访问全局量 LAB_000a4e7e，根据条件分支处理。
 // 名称：dump_tx_power_idx_title
 // 地址：0xa4d62
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl80211_iftype_to_rtw_mlme_state、nl80211_iftype_to_rtw_network_type 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nl80211_iftype_to_rtw_mlme_state、nl80211_iftype_to_rtw_network_type、warn_slowpath_null、printk、s，使用字符串 "../sdk/wifi/drivers/rtl8821cs/os_dep/linux/io…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000800ea
 // 地址：0x800ea
 // 组件：8821cs.ko

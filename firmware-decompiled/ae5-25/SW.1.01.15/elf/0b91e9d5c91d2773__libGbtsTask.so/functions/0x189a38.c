@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEqZero、tbdaddr_eq_bd_addr 的调用。
+// 功能：实现 CsrBtScHasOobDataFor：检查条件或比较数据并返回判断结果；调用 CsrBtBdAddrEqZero、tbdaddr_eq_bd_addr、__stack_chk_fail，操作全局量 LAB_00189a98、LAB_00189a58，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScHasOobDataFor
 // 地址：0x189a38
 // 组件：libGbtsTask.so

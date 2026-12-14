@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::cbegin、std::__cxx11::string::cend 的调用。
+// 功能：Message::WriteEventPayload：把给定字节缓冲区/字符串追加到事件消息负载存储，供事件流编码使用。（参数：std::__cxx11::string const&）
 // 名称：WriteEventPayload
 // 地址：0x3642fe
 // 组件：libaws-cpp-sdk-core.so

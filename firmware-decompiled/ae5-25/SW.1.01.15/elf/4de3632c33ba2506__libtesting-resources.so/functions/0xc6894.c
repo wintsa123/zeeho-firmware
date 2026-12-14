@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
+// 功能：vector<TestPartResult>::_M_erase_at_end：尾指针与 param_1 不同时调用 _Destroy 析构 param_1 到 end 的元素，并把 finish 设为 param_1。
 // 名称：_M_erase_at_end
 // 地址：0xc6894
 // 组件：libtesting-resources.so

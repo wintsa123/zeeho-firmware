@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_cmp、ASN1_TYPE_get 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 OBJ_cmp、ASN1_TYPE_get、ASN1_STRING_length、ASN1_STRING_get0_data、memcmp，使用字符串 "crypto/ts/ts_rsp_verify.c"，并访问全局量 LAB_001541c4，根据条件分支处理。
 // 名称：FUN_00154198
 // 地址：0x154198
 // 组件：libcrypto.so.1.1

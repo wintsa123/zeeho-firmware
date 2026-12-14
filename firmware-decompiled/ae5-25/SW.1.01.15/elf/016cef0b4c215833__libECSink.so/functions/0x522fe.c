@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usleep、InternalCommonEvent::InternalCommonEvent 的调用。
+// 功能：实现 run：解析输入并执行相应处理流程；调用 ECProbeTimer::run、usleep、operator_new、InternalCommonEvent::InternalCommonEvent、std::shared_ptr<InternalEvent>::shared_ptr<InternalCommonEvent,void>，操作全局量 LAB_0005237a，根据条件分支处理，包含循环遍历。
 // 名称：run
 // 地址：0x522fe
 // 组件：libECSink.so

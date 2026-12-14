@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_miter_start、sg_miter_skip 的调用。
+// 功能：在 scatterlist 与线性缓冲区之间批量拷贝数据，支持指定偏移与方向
 // 名称：sg_copy_buffer
 // 地址：0xc0538238
 // 组件：Linux

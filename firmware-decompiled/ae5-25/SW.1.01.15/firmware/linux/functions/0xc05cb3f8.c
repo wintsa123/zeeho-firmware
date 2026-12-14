@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示端口 USB3 LPM 许可设置：u1、u2、u1_u2 或 0。
 // 名称：usb3_lpm_permit_show
 // 地址：0xc05cb3f8
 // 组件：Linux

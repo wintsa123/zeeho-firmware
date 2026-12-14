@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_mutex_lock、direct_mutex_unlock 的调用。
+// 功能：实现 dfb_colorhash_lookup：查询、读取或获取所需数据；调用 direct_mutex_lock、direct_mutex_unlock，操作全局量 DAT_000c0c24，根据条件分支处理，包含循环遍历。
 // 名称：dfb_colorhash_lookup
 // 地址：0x451c8
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 readlink_copy 的调用。
+// 功能：通用符号链接读取：取 inode->i_link 指向的目标字符串，调用 readlink_copy 复制到用户缓冲；用于只用内存保存链接的内核内建文件系统。
 // 名称：generic_readlink
 // 地址：0xc049ce50
 // 组件：Linux

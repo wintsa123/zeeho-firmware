@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SSL_CTX_sess_set_get_cb：查询、读取或获取所需数据；对传入参数执行基本运算并返回结果。
 // 名称：SSL_CTX_sess_set_get_cb
 // 地址：0x3a84c
 // 组件：libssl.so.1.1

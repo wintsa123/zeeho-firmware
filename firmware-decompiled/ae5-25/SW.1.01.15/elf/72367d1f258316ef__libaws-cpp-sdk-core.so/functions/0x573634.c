@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memchr 的调用。
+// 功能：解析 XML 下一个兄弟节点：定位下一个标签边界，解析名字与属性，弹出栈顶回调执行，必要时跳过正文到闭合标签
 // 名称：s_node_next_sibling
 // 地址：0x573634
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addr_equal、IsHaveSubMem 的调用。
+// 功能：实现 has_uuid_in_pairlist_by_addr：检查条件或比较数据并返回判断结果；调用 pthread_mutex_lock、addr_equal、IsHaveSubMem、pthread_mutex_unlock、__stack_chk_fail，操作全局量 DAT_0003e470、LAB_0001696a，根据条件分支处理，包含循环遍历。
 // 名称：has_uuid_in_pairlist_by_addr
 // 地址：0x168ec
 // 组件：libbt-ipc.so

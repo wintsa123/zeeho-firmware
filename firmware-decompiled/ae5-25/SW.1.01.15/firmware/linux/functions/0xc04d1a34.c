@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：输出 devpts 挂载选项：seq_printf 依次打印 uid、gid、mode 和 ptmxmode。
 // 名称：devpts_show_options
 // 地址：0xc04d1a34
 // 组件：Linux

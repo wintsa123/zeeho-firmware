@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jent_zfree 的调用。
+// 功能：释放 Jitterentropy 熵收集器：先 jent_zfree 混洗内存并清空其指针，再 jent_zfree 收集器自身。
 // 名称：jent_entropy_collector_free
 // 地址：0xc0512124
 // 组件：Linux

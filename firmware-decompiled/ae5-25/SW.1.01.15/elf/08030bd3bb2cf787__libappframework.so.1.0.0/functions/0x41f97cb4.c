@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、Thread::setPriority 的调用。
+// 功能：启动工作队列：按队列容量分配 WorkQueueThread 数组，逐个设置优先级、绑定所属 WorkQueue 并启动线程，返回全部启动是否成功。
 // 名称：start
 // 地址：0x41f97cb4
 // 组件：libappframework.so.1.0.0

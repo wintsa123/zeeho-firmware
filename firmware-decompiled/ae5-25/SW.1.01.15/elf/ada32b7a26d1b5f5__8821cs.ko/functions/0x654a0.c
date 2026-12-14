@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、dbg_rtw_mfree 的调用。
+// 功能：实现 aes_encrypt_deinit：转换、编码或序列化数据；调用 _rtw_memset、dbg_rtw_mfree，使用字符串 "aes_encrypt_deinit"。
 // 名称：aes_encrypt_deinit
 // 地址：0x654a0
 // 组件：8821cs.ko

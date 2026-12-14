@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_cplus_demangle_print_callback 的调用。
+// 功能：实现 __asan_cplus_demangle_print：输出日志或调试信息；调用 malloc、__asan_cplus_demangle_print_callback、free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__asan_cplus_demangle_print
 // 地址：0xfbbc8
 // 组件：libasan.so.5.0.0

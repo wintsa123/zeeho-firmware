@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::this_thread::get_id 的调用。
+// 功能：获取 std::this_thread::get_id()，经 stringstream 转为文本字符串并返回。
 // 名称：FUN_003903e8
 // 地址：0x3903e8
 // 组件：libaws-cpp-sdk-core.so

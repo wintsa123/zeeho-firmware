@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ep_unregister_pollwait_constprop_0、rb_erase 的调用。
+// 功能：从 epoll 实例删除 epitem：先 ep_unregister_pollwait 注销 poll 等待，摘除 ffd 文件侧的 epoll 链接，rb_erase 从 ep 红黑树移除，清空就绪链表链接，随后 call_rcu_sched 延迟释放 epitem（回调 0xc04ba181），并原子递减 user 结构引用计数
 // 名称：ep_remove
 // 地址：0xc04ba2c4
 // 组件：Linux

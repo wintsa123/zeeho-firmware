@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewSpeedUnitTxt：若车速单位文本项存在，将其加入场景并定位到 (538.5,16)，设置 Alibaba PuHuiTi 字体、颜色及文本块边距。
 // 名称：NewSpeedUnitTxt
 // 地址：0x4e304
 // 组件：libcfeasyconnect.so

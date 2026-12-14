@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 follow_up、follow_mount 的调用。
+// 功能：非 RCU 模式下处理“..”：若当前处于挂载根则 follow_up 跨到父挂载，否则 path_parent_directory 取父目录；完成后 follow_mount 进入目标目录，并更新 nd->inode。
 // 名称：follow_dotdot
 // 地址：0xc0498b40
 // 组件：Linux

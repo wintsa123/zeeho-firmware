@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[3] == 0。
+// 功能：实现 aacDecoder_GetLibInfo：查询、读取或获取所需数据；调用 FUN_00084f60、FUN_000685c8、FUN_0005cda8、FUN_0009a390、FUN_00099cc4，使用字符串 "%d.%d.%d"，根据条件分支处理，包含循环遍历。
 // 名称：aacDecoder_GetLibInfo
 // 地址：0x1de9c
 // 组件：libfdk-aac.so.2.0.1

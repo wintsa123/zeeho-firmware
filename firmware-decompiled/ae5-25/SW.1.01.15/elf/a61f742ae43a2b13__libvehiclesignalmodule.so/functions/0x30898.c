@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：返回 AmazonWebServiceRequest 上以 shared_ptr 保存的 ServiceSpecificParameters 副本并递增其引用计数。
 // 名称：GetServiceSpecificParameters
 // 地址：0x30898
 // 组件：libvehiclesignalmodule.so

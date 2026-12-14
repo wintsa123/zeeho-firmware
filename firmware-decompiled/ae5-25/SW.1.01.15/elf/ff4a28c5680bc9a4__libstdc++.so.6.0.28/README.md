@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 5,711 · 未确认 2,079 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 150 · 已解释 0 · 剩余疑点 150
+正文 5,711 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 150 · 已解释 0 · 剩余疑点 150
 
 原件路径 `filesystems/rootfs/lib/libstdc++.so.6.0.28`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · swap、\~lock\_error。以下功能依据静态注释推断。
+共享库 · ignore。以下功能依据静态注释推断。
 
-- [0x41c996e8](functions/0x41c996e8.c) 功能未能确认。
-- [0x41c9aacc](functions/0x41c9aacc.c) \_List\_node\_base：交换对象内容。
-- [0x41c9ac14](functions/0x41c9ac14.c) 析构 lock\_error 对象。
+- [0x41c996e8](functions/0x41c996e8.c) 实现 \_\_cxa\_throw\_bad\_array\_length：构造异常对象并抛出异常；调用 \_\_cxa\_allocate\_exception、\_\_cxa\_throw，操作全局量 PTR\_\_bad\_array\_length\_41d63218。
+- [0x41c9a7b8](functions/0x41c9a7b8.c) 实现 ignore：处理相关业务逻辑；调用 std::istream::ignore、sentry::sentry、ios::clear，操作全局量 LAB\_41c9a876、LAB\_41c9a852，根据条件分支处理，包含循环遍历。
+- [0x41c9a934](functions/0x41c9a934.c) 实现 ignore：处理相关业务逻辑；调用 std::wistream::ignore、sentry::sentry、wios::clear，操作全局量 LAB\_41c9a9fa、LAB\_41c9a9d6，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 

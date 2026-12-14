@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::GetNotDefaultOrNull、testing::internal::IsTrue 的调用。
+// 功能：返回 SetUpTestSuite/SetUpTestCase 钩子中非默认者，两者同时定义时打印冲突日志。
 // 名称：FUN_000b88ec
 // 地址：0xb88ec
 // 组件：libtesting-resources.so

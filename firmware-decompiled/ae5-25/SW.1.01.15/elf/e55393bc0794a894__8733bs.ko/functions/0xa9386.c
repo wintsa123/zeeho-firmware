@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、EXhalbtcoutsrc_InitlizeVariables 的调用。
+// 功能：实现 hal_btcoex_Initialize：初始化、分配或创建对象并建立所需关联；调用 _rtw_memset、EXhalbtcoutsrc_InitlizeVariables。
 // 名称：hal_btcoex_Initialize
 // 地址：0xa9386
 // 组件：8733bs.ko

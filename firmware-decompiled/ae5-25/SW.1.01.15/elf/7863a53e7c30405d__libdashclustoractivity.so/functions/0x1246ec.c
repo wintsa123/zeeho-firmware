@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、Menu::slot_keyUp 的调用。
+// 功能：CallInfo::slot_cycleTimeOut：循环定时超时槽，按 this[0xd5] 标志模拟按键：为 0 调用 Menu::slot_keyUp，否则调用 Menu::slot_keyDo。
 // 名称：slot_cycleTimeOut
 // 地址：0x1246ec
 // 组件：libdashclustoractivity.so

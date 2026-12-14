@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、MCUCOMModule::mcucom_get_tireInfo 的调用。
+// 功能：BaseWidget::reinitTire：重新初始化胎压显示；配置模式 1 时从 this+0x80 BLE 设备数据调用 bleDeviceIsLearn、FW_getBleTireFront、RW_getBleTireRear 并处理前后轮失联；模式 2 时从 MCU 读取胎压与故障弹窗位，更新前后轮并构造 2 字节位图调用 update_tire_warn。
 // 名称：reinitTire
 // 地址：0x10b180
 // 组件：libdashclustoractivity.so

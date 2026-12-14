@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDate::daysTo、QDate::day 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418c44c6、FUN_418c80c8、FUN_418c4500、QDate::daysTo、QDate::day，操作全局量 LAB_418c45ca，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418c45ae
 // 地址：0x418c45ae
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0006d5c8。
+// 功能：实现 ASN1_UTCTIME_free：清理、释放相关资源或注销对象；调用 FUN_0006d5c8，根据条件分支处理。
 // 名称：ASN1_UTCTIME_free
 // 地址：0x75d90
 // 组件：libcrypto.so.1.1

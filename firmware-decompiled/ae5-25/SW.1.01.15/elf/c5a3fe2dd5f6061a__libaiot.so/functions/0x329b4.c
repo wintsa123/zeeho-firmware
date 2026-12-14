@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、FUN_000328e0、memcpy、memcmp、core_uint2str，操作全局量 DAT_0003ffde、LAB_00032a60，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000329b4
 // 地址：0x329b4
 // 组件：libaiot.so

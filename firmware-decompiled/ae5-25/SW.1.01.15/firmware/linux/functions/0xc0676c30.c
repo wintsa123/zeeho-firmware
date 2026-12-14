@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、inet_addr_type_dev_table 的调用。
+// 功能：处理 ICMP 目的不可达：确认 IP/ICMP 头与内层传输层头完整，按内层协议解析端口，将报文交给 icmp_socket_deliver 分发，对广播地址限速打印诊断日志。
 // 名称：icmp_unreach
 // 地址：0xc0676c30
 // 组件：Linux

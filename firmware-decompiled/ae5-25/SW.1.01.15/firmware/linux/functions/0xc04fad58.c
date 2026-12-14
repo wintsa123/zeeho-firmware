@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_filesystem、__wait_rcu_gp 的调用。
+// 功能：卸载 FUSE 文件系统模块时清理：注销 fuse 与 fusectl 两个文件系统，等待 RCU 宽限期后销毁 fuse_inode 缓存。
 // 名称：fuse_fs_cleanup
 // 地址：0xc04fad58
 // 组件：Linux

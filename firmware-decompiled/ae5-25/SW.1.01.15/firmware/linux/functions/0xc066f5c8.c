@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_get_metrics、get_seconds 的调用。
+// 功能：为 TIME_WAIT 套接字获取度量：调用 tcp_get_metrics 并传入当前时间，返回可用的 metrics 条目。
 // 名称：tcp_fetch_timewait_stamp
 // 地址：0xc066f5c8
 // 组件：Linux

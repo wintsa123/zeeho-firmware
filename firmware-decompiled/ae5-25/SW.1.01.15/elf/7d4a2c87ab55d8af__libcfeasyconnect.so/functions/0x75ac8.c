@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：ACC 设定速度显示：ACC 启用时按参数和配置字限幅、支持 mph 换算，并更新巡航设定值。
 // 名称：slots_lamp_acc_dest_speed
 // 地址：0x75ac8
 // 组件：libcfeasyconnect.so

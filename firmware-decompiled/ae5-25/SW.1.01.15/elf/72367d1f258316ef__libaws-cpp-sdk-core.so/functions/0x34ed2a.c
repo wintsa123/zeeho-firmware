@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：CRC32::Calculate(string)：取对象内 Hash 实现的 shared_ptr，通过虚表偏移 8 的 Calculate(const string&) 委托并返回 4 字节校验数组。
 // 名称：Calculate
 // 地址：0x34ed2a
 // 组件：libaws-cpp-sdk-core.so

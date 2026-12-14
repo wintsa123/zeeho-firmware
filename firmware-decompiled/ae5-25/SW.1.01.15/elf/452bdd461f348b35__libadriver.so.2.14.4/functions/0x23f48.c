@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AUDIF_CmdProcess、AUDIF_Clean_Audio_Buf 的调用。
+// 功能：实现 unInit：清理、释放相关资源或注销对象；调用 SpHandsfree::unInit、AUDIF_CmdProcess、AUDIF_Clean_Audio_Buf、AUDIF_Free_Bsbuf_Virt，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：unInit
 // 地址：0x23f48
 // 组件：libadriver.so.2.14.4

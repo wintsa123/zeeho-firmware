@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_AcquireMutex、gcoOS_AllocateMemory 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gcoOS_AcquireMutex、gcoOS_AllocateMemory、CARRY4、VectorShiftRight、VectorAdd，操作全局量 DAT_00055524、LAB_0001ef66，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001ef10
 // 地址：0x1ef10
 // 组件：libGAL.so

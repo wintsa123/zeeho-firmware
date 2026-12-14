@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 if_nametoindex、nla_put 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000337a0、d、FUN_0003380c、FUN_0004b368、nla_put，使用字符串 "%s: ifindex=%d (%s) alg=%d addr=%p key_idx=%d…"，并访问全局量 LAB_0004b3fc，按多分支选择处理路径。
 // 名称：FUN_0004b372
 // 地址：0x4b372
 // 组件：hostapd

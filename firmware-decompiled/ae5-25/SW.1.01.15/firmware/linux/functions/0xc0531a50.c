@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __radix_tree_preload 的调用。
+// 功能：按所需树高度 order 预加载 radix 树节点
 // 名称：radix_tree_maybe_preload_order
 // 地址：0xc0531a50
 // 组件：Linux

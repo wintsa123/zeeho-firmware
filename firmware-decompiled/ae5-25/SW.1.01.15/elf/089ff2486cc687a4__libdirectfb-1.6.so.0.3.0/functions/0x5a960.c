@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_surface_pool_join2、dfb_surface_pool_bridge_join 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb_surface_pool_join2、dfb_surface_pool_bridge_join，读写参数对象字段，返回处理结果。
 // 名称：FUN_0005a960
 // 地址：0x5a960
 // 组件：libdirectfb-1.6.so.0.3.0

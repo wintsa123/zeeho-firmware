@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[3] != 0。
+// 功能：输出统一 diff 块头："@@ -old,oldlen +new,newlen @@\n"，按段长度是否为 0 决定是否省略。
 // 名称：FUN_000a8c22
 // 地址：0xa8c22
 // 组件：libtesting-resources.so

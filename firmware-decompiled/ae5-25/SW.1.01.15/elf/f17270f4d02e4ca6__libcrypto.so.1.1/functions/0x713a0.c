@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EVP_PBE_scrypt 的调用。
+// 功能：实现 PKCS5_pbe2_set_scrypt：设置、写入或发送数据；调用 ERR_put_error、EVP_PBE_scrypt、EVP_CIPHER_type、PBE2PARAM_new、OBJ_nid2obj，使用字符串 "crypto/asn1/p5_scrypt.c"，并访问全局量 LAB_00071576，根据条件分支处理。
 // 名称：PKCS5_pbe2_set_scrypt
 // 地址：0x713a0
 // 组件：libcrypto.so.1.1

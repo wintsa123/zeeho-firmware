@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、ENGINE_ctrl 的调用。
+// 功能：实现 ENGINE_ctrl_cmd_string：处理相关业务逻辑；调用 ERR_put_error、ENGINE_ctrl、ERR_clear_error、ENGINE_cmd_is_executable、strtol，使用字符串 "eng_ctrl.c"，根据条件分支处理，读写参数对象字段。
 // 名称：ENGINE_ctrl_cmd_string
 // 地址：0x1cd6e8
 // 组件：libECSDK.so

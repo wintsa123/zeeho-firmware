@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_flags、software_udf 的调用。
+// 功能：设备恢复UP时同步FIB：遍历fib_info，清除该设备下一跳的dead标志，按设备flags与地址重新激活，返回更新数量。
 // 名称：fib_sync_up
 // 地址：0xc067efe4
 // 组件：Linux

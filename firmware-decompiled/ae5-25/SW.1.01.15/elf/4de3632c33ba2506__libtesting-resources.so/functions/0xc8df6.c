@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：__uniq_ptr_impl::_M_deleter：调用 std::get<1> 从 tuple 中取出 unique_ptr 的 deleter 返回。
 // 名称：_M_deleter
 // 地址：0xc8df6
 // 组件：libtesting-resources.so

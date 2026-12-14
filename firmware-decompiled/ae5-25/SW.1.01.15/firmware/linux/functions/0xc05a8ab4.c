@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、parse_mtd_partitions 的调用。
+// 功能：注册 MTD 设备并解析分区：检查重复注册，解析命令行/DT 分区，注册主设备 mtd 与分区，注册重启通知；失败时回滚并打印错误。
 // 名称：mtd_device_parse_register
 // 地址：0xc05a8ab4
 // 组件：Linux

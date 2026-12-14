@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 BitStream_append。
+// 功能：libqrencode 位流缓冲重分配 BitStream_resize：为长度 param_2 分配新缓冲区，释放旧 data 并写回 length/data，失败返回 -1。
 // 名称：FUN_001793e0
 // 地址：0x1793e0
 // 组件：libdashclustoractivity.so

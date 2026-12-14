@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、find_vma 的调用。
+// 功能：把用户虚拟地址翻译成物理地址：读锁 mmap_sem、查 VMA 与页表项，非法时打印并返回 0
 // 名称：translate_va_to_pa
 // 地址：0xc0415f08
 // 组件：Linux

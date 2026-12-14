@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：校验应答超时处理：若 this[0xb2] 标志未置位则用保存的头部字段重发 otaVerifyMessage，否则停止校验应答定时器并调用 Upgrade::upgradePack 开始升级。
 // 名称：slots_recvVerifyAckTimeout
 // 地址：0x4de1c
 // 组件：libapis.so.1.0.0

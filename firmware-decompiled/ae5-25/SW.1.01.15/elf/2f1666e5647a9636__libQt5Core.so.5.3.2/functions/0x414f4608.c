@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fromMSecsSinceEpoch 的调用。
+// 功能：实现 fromTime_t：处理相关业务逻辑；调用 QDateTime::fromTime_t、fromMSecsSinceEpoch，返回处理结果。
 // 名称：fromTime_t
 // 地址：0x414f4608
 // 组件：libQt5Core.so.5.3.2

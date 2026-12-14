@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的读取路径（nand_read_page_syndrome），调用 nand_check_erased_ecc_chunk。
+// 功能：带 syndrome 的读页实现：读取主区及 OOB 中的 ECC，调用正确性检查/纠错并返回错误状态，支持擦除页识别。
 // 名称：nand_read_page_syndrome
 // 地址：0xc05ada60
 // 组件：Linux

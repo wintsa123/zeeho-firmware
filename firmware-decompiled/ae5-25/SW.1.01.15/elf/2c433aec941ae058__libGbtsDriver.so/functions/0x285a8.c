@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module、driver_get_log_level 的调用。
+// 功能：实现 driver_CsrUartDrvInitialise：处理相关业务逻辑；调用 driver_get_module、driver_get_log_level、fprintf、CsrUartDrvOpen、vendor_init，使用字符串 "[GOC-D] uart drvinit%s"，并访问全局量 DAT_0013131c，根据条件分支处理。
 // 名称：driver_CsrUartDrvInitialise
 // 地址：0x285a8
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 goep_client_get_request_opcode、obex_iterator_init_with_response_packet 的调用。
+// 功能：OBEX GOEP 客户端事件处理器（BIP 图片传输）：处理 GOEP 事件，解析响应包 opcode/头字段，按状态保存 ImageHandle/ImageDescriptor，发送 CONNECT/GET/PUT/ABORT 请求并上报 Blueware 事件。
 // 名称：FUN_0006e22c
 // 地址：0x6e22c
 // 组件：libbt-ipc.so

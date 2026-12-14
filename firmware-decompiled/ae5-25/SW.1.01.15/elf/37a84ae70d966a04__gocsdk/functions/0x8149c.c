@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorGetElement、VectorMultiplyAccumulate 的调用。
+// 功能：实现 WebRtcSpl_DownsampleFastNeon：处理相关业务逻辑；调用 VectorGetElement、VectorMultiplyAccumulate、VectorShiftRightNarrow、SatQ、SUB168，操作全局量 LAB_00081690、LAB_0008160c，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcSpl_DownsampleFastNeon
 // 地址：0x8149c
 // 组件：gocsdk

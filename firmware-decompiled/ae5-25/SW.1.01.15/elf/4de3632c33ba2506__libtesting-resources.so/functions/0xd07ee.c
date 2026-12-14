@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 n 个 EditType 值初始化为 0 并返回尾指针。
 // 名称：__uninit_default_n<testing::internal::edit_distance::EditType*,unsigned_int>
 // 地址：0xd07ee
 // 组件：libtesting-resources.so

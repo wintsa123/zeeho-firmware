@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_StrNCmp、CalcSlot 的调用。
+// 功能：实现 PushTagAndCount：检查条件或比较数据并返回判断结果；调用 ECSDK_MARKUP::ElemStack::PushTagAndCount、x_StrNCmp、CalcSlot、std::__cxx11::string::_M_replace、operator_new__，操作全局量 DAT_002ca5a0、LAB_001897fa，根据条件分支处理，包含循环遍历。
 // 名称：PushTagAndCount
 // 地址：0x189770
 // 组件：libECSDK.so

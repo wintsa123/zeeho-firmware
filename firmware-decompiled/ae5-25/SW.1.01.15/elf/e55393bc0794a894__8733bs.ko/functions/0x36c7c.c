@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、ATOMIC_INC_RETURN 的调用。
+// 功能：实现 report_del_sta_event：处理相关业务逻辑；调用 _rtw_zmalloc、ATOMIC_INC_RETURN、_rtw_memcpy、rtw_get_stainfo、rtw_stadel_event_callback，使用字符串 "%s%sRTW: %s(%s) %02x:%02x:%02x:%02x:%02x:%02x…"，根据条件分支处理，读写参数对象字段。
 // 名称：report_del_sta_event
 // 地址：0x36c7c
 // 组件：8733bs.ko

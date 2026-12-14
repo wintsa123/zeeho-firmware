@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 replyCustomData：处理相关业务逻辑；调用 block、CarbitECSDK::ECCustomManager::replyCustomData、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 PTR___Sp_counted_ptr_inplace_00321ec0，根据条件分支处理，包含循环遍历。
 // 名称：replyCustomData
 // 地址：0x121d94
 // 组件：libECSDK.so

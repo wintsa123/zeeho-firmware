@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0x200。
+// 功能：实现 IPC_UnregFunc：清理、释放相关资源或注销对象；调用 pthread_mutex_lock、pthread_mutex_unlock，操作全局量 DAT_000220ac，根据条件分支处理，读写参数对象字段。
 // 名称：IPC_UnregFunc
 // 地址：0x1124c
 // 组件：libdrv_ipc.so

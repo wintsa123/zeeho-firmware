@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、android::SortedVectorImpl::indexOf 的调用。
+// 功能：实现 unregistP2pEventListener：处理相关业务逻辑；调用 spnetwork::SPWifiEventListenerImpl::unregistP2pEventListener、FUN_00015e20、android::Mutex::lock、android::SortedVectorImpl::indexOf、android::VectorImpl::removeItemsAt，使用字符串 "SPWifiManagerImpl"，根据条件分支处理，返回处理结果。
 // 名称：unregistP2pEventListener
 // 地址：0x1714c
 // 组件：libspwifi_manager.so.1.11.3

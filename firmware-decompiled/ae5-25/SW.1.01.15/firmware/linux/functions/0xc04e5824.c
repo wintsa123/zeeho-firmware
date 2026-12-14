@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的加锁路径（fuse_file_lock），调用 posix_test_lock、fuse_getlk、fuse_setlk。
+// 功能：FUSE POSIX 锁分发：F_GETLK 走远程 fuse_getlk 或本地 posix_test_lock；加解锁在未启用远程 posix 锁时调 fuse_setlk，否则走 posix_lock_file。
 // 名称：fuse_file_lock
 // 地址：0xc04e5824
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_env_mntr_trigger、printk 的调用。
+// 功能：实现 rtw_acs_trigger：处理相关业务逻辑；调用 phydm_env_mntr_trigger、printk、failed，使用字符串 "%s%sRTW: ERROR [ACS] trigger failed (rst = 0x…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_acs_trigger
 // 地址：0xa83f2
 // 组件：8821cs.ko

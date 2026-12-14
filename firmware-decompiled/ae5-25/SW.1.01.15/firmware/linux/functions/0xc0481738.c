@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_anon_vma、CARRY4 的调用。
+// 功能：由页的 rmap 信息反算它在 VMA 中的虚拟地址：校验匿名页 anon_vma 或文件页 mapping 与 VMA 一致，再算 vm_start+(page->index-vm_pgoff)*PAGE_SIZE 并检查边界，失败返回 -EFAULT。
 // 名称：page_address_in_vma
 // 地址：0xc0481738
 // 组件：Linux

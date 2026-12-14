@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Crypto::Sha256::Sha256、list 的调用。
+// 功能：HashingUtils::CalculateSHA256TreeHash(std::iostream&)：记录流位置并分块读取（每块 1MB），逐块计算 SHA-256 存入 list，完成后恢复读取位置并计算树哈希根。
 // 名称：CalculateSHA256TreeHash
 // 地址：0x34a086
 // 组件：libaws-cpp-sdk-core.so

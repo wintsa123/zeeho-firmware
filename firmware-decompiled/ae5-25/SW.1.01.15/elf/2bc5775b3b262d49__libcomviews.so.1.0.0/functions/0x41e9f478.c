@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::tr、QtPrivate::RefCount::ref 的调用。
+// 功能：SetupDevicesModel 获取当前指示灯文案：索引有效时返回列表项，否则返回翻译默认串。
 // 名称：getLightStr
 // 地址：0x41e9f478
 // 组件：libcomviews.so.1.0.0

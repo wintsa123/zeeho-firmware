@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str 的调用。
+// 功能：异步获取实例 SSH 公钥（/public-keys/0/openssh-key）。
 // 名称：aws_imds_client_get_public_key
 // 地址：0x40b964
 // 组件：libaws-cpp-sdk-core.so

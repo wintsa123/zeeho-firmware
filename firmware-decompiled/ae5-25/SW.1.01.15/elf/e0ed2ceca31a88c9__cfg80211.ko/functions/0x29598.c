@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfg80211_get_bss、warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_roamed：处理相关业务逻辑；调用 cfg80211_get_bss、warn_slowpath_null、cfg80211_roamed_bss，使用字符串 "net/wireless/sme.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_roamed
 // 地址：0x29598
 // 组件：cfg80211.ko

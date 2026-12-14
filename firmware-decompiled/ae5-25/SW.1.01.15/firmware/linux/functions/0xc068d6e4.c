@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：向 KM 广播 SA 状态事件：遍历 KM 列表调用 state_notify 回调。
 // 名称：km_state_notify
 // 地址：0xc068d6e4
 // 组件：Linux

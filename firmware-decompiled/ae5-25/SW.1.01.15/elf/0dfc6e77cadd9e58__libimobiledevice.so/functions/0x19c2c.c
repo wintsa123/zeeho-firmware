@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_send_xml_plist、debug_info_real 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000190a0、property_list_service_send_xml_plist、debug_info_real、FUN_000190cc、FUN_00019a38，使用字符串 "instproxy_send_command"，并访问全局量 LAB_00019c3e，根据条件分支处理。
 // 名称：FUN_00019c2c
 // 地址：0x19c2c
 // 组件：libimobiledevice.so

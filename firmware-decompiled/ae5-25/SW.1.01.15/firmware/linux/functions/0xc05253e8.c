@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disk_block_events、mutex_lock 的调用。
+// 功能：注销 gendisk：阻塞事件、删除 sysfs 属性、遍历删除全部分区并使缓存失效、注销块设备队列与设备模型、kobject_put 释放磁盘。
 // 名称：del_gendisk
 // 地址：0xc05253e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：任务组限流（向下传播）：沿任务组链把 cfs_rq 的 throttle_count 加一，首次进入限流时记录 throttled_clock_task 基准。
 // 名称：tg_throttle_down
 // 地址：0xc04368c8
 // 组件：Linux

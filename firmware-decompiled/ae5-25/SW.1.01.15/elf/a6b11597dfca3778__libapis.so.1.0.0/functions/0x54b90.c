@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、WifiControl::getWifiState 的调用。
+// 功能：STA 扫描接口：仅当接口状态为 4（STA 模式）时把 ifname 转交给 STA 后端对象的虚表 +0x10 扫描方法，否则返回 -1。
 // 名称：staScan
 // 地址：0x54b90
 // 组件：libapis.so.1.0.0

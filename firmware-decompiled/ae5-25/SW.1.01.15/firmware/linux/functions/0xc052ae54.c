@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：blkg 的 RCU 释放回调：递减引用并在满足条件时通知各 policy 释放 pd，最终调用 blkg_free 释放结构。
 // 名称：__blkg_release_rcu
 // 地址：0xc052ae54
 // 组件：Linux

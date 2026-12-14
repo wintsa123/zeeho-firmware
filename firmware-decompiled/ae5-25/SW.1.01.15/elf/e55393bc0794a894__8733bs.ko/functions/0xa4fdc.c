@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_iqk 的调用。
+// 功能：实现 rtw_phydm_fw_iqk：处理相关业务逻辑；调用 rtw_halmac_iqk，读写参数对象字段，返回处理结果。
 // 名称：rtw_phydm_fw_iqk
 // 地址：0xa4fdc
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_sha256_new 的调用。
+// 功能：一次性计算 SHA256：新建、更新、收尾并释放哈希上下文；入参 param_1、param_2、param_3、param_4，主要调用 aws_sha256_new、FUN_00545a74，返回处理结果。
 // 名称：aws_sha256_compute
 // 地址：0x545b00
 // 组件：libaws-cpp-sdk-core.so

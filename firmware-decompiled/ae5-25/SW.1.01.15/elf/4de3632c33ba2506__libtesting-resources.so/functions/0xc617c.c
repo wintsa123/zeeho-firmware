@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：销毁 [first,last) 区间内 unsigned int 元素的 std::_Destroy 包装。
 // 名称：_Destroy<unsigned_int*,unsigned_int>
 // 地址：0xc617c
 // 组件：libtesting-resources.so

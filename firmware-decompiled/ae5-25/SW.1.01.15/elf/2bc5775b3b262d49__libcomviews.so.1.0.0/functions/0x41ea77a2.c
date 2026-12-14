@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BitStream_new、BitStream_append 的调用。
+// 功能：按字节追加：把 param_2 个字节拆成位（高位优先）后追加到位流。
 // 名称：BitStream_appendBytes
 // 地址：0x41ea77a2
 // 组件：libcomviews.so.1.0.0

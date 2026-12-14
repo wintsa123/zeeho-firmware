@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的读取路径（yaffs_mtd_read），调用 __memzero、mtd_read_oob。
+// 功能：MTD 读回调：封装 mtd_read_oob 读取一页数据与 OOB，按返回码区分成功、ECC 可纠正(-0x75)与其他错误，并设置输出错误状态与统计计数。
 // 名称：yaffs_mtd_read
 // 地址：0xc04f6ffc
 // 组件：Linux

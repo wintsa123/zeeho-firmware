@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::Value、CARRY4 的调用。
+// 功能：Json::Reader::decodeNumber，解析整数 token 并写入 Value，越界时回退浮点解析。
 // 名称：decodeNumber
 // 地址：0x6d470
 // 组件：libECSDKFramework.so

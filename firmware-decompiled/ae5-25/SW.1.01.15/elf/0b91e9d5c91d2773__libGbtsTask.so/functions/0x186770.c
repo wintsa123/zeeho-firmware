@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEqZero、CsrBtScDbReadFirst 的调用。
+// 功能：实现 CsrBtScDmRemoveDeviceCfmPendingS：清理、释放相关资源或注销对象；调用 CsrBtBdAddrEqZero、CsrBtScDbReadFirst、CsrPmemAlloc、CsrSchedMessagePut、memset，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScDmRemoveDeviceCfmPendingS
 // 地址：0x186770
 // 组件：libGbtsTask.so

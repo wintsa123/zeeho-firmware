@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlListEmpty、xmlListDup 的调用。
+// 功能：实现 xmlListSort：复制、移动或整理数据；调用 xmlListEmpty、xmlListDup、xmlListClear、xmlListMerge、xmlListDelete，根据条件分支处理。
 // 名称：xmlListSort
 // 地址：0x47864
 // 组件：libxml2.so.2.7.8

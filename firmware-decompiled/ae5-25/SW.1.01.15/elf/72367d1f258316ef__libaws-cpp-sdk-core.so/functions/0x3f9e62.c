@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_add_header 的调用。
+// 功能：添加 HTTP 头：调用 aws_http_message_add_header，返回错误码是否为 0。
 // 名称：AddHeader
 // 地址：0x3f9e62
 // 组件：libaws-cpp-sdk-core.so

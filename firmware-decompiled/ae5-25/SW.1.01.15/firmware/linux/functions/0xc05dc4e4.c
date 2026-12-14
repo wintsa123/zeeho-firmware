@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：IAP/EAN 复合设备端点完成回调：成功时把请求链回空闲链表并唤醒复合设备队列，失败时打印并停止端点或重排队请求。
 // 名称：iap_ean_complete
 // 地址：0xc05dc4e4
 // 组件：Linux

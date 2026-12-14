@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_csk_route_req 的调用。
+// 功能：为TCPv6 SYN请求查路由：调用inet6_csk_route_req按请求flow结构查路由并返回dst。
 // 名称：tcp_v6_route_req
 // 地址：0xc06b57b8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：设置 GPIO 压摆率/斜率控制：pin<9 选用 _DAT_c084815c+0x10 寄存器组，pin 9-0x35 选用 _DAT_c0848158+0x30 组；按 param_2 是否为 1 清除或置位对应引脚的位（同时写高 16 位掩码位），非法 pin 打印错误返回 -EINVAL。
 // 名称：gpio_sl
 // 地址：0xc0548e58
 // 组件：Linux

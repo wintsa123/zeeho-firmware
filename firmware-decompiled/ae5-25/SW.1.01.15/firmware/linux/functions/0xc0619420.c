@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mod_timer、HintPreloadData 的调用。
+// 功能：重置 socket 定时器：调用 mod_timer，若定时器原本未激活则递增 socket 引用计数。
 // 名称：sk_reset_timer
 // 地址：0xc0619420
 // 组件：Linux

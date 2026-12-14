@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、mutex_lock 的调用。
+// 功能：percpu 分配主函数：校验大小/对齐、加锁查找 slot、必要时创建/扩展 chunk，失败报错返回。
 // 名称：pcpu_alloc
 // 地址：0xc0475e1c
 // 组件：Linux

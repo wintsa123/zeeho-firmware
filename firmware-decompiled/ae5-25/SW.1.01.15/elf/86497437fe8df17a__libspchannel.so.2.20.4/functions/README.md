@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 66 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 66 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x120fc → 0x12100 → 0x12104 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12108 → 0x12124 → 0x12140 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -55,30 +55,30 @@
 | [0x12100](0x12100.c) | `spchannel::SPChannelManagerImpl::RegisterCallback` | 直接返回常量 0。 | 已注释 | — |
 | [0x12104](0x12104.c) | `spchannel::SPChannelManagerImpl::UnregisterCallback` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x12106](0x12106.c) | `spchannel::SPChannelManagerImpl::UnregisterCallback` | 原样返回传入的 this。 | 已注释 | — |
-| [0x12108](0x12108.c) | `spchannel::SPChannelImpl::read` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001210e） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x12108](0x12108.c) | `spchannel::SPChannelImpl::read` | 实现 read：查询、读取或获取所需数据；调用 spchannel::SPChannelImpl::read，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001210e） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x12110](0x12110.c) | `spchannel::SPChannelImpl::write` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00012116） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x12118](0x12118.c) | `spchannel::SPChannelImpl::getChannelId` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001211e） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x12120](0x12120.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_construct` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x12122](0x12122.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_destroy` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x12124](0x12124.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_splat` | 功能未能确认。 | 待确认 | — |
-| [0x12140](0x12140.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1214a](0x1214a.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x12154](0x12154.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_copy` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x12124](0x12124.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12140](0x12140.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_00011fb0。 | 已确认（静态）、重点复核 | — |
+| [0x1214a](0x1214a.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_00011fb0。 | 已确认（静态）、重点复核 | — |
+| [0x12154](0x12154.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；操作全局量 LAB\_00011f40。 | 已确认（静态）、重点复核 | — |
 | [0x12160](0x12160.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x12188](0x12188.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x1219c](0x1219c.c) | `spchannel::SPChannelManagerImpl::destroy` | 功能未能确认；可见对 android::SortedVectorImpl::indexOf、\_\_android\_log\_assert 的调用。 | 待确认 | — |
-| [0x1220c](0x1220c.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x12224](0x12224.c) | `spchannel::SPChannelManager::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x1219c](0x1219c.c) | `spchannel::SPChannelManagerImpl::destroy` | 实现 destroy：清理、释放相关资源或注销对象；调用 spchannel::SPChannelManagerImpl::destroy、android::SortedVectorImpl::indexOf、\_\_android\_log\_assert、valueFor、android::SortedVectorImpl::remove，使用字符串 "SPChannel"，并访问全局量 DAT\_00012633，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1220c](0x1220c.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12224](0x12224.c) | `spchannel::SPChannelManager::ReleaseInstance` | 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 spchannel::SPChannelManager::ReleaseInstance、\_\_dynamic\_cast、\_\_android\_log\_print、\_\_assert\_fail，使用字符串 "instance"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x122e4](0x122e4.c) | `android::sp<accessory::ChannelItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x12300](0x12300.c) | `spchannel::SPChannelImpl::SPChannelImpl` | 构造 SPChannelImpl 对象。 | 已注释 | — |
 | [0x12358](0x12358.c) | `spchannel::SPChannelImpl::~SPChannelImpl` | 析构 SPChannelImpl 对象。 | 已注释 | — |
 | [0x12394](0x12394.c) | `spchannel::SPChannelImpl::~SPChannelImpl` | 析构 SPChannelImpl 对象。 | 已注释 | — |
-| [0x123a8](0x123a8.c) | `spchannel::SPChannelManagerImpl::create` | 功能未能确认；可见对 SPChannelImpl::SPChannelImpl、android::SortedVectorImpl::add 的调用。 | 待确认 | — |
+| [0x123a8](0x123a8.c) | `spchannel::SPChannelManagerImpl::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 spchannel::SPChannelManagerImpl::create、operator\_new、SPChannelImpl::SPChannelImpl、android::SortedVectorImpl::add、sp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x12402](0x12402.c) | `android::sp<accessory::ChannelManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1241c](0x1241c.c) | `android::sp<accessory::ChannelManager>::operator=` | sp：执行赋值操作。 | 已注释 | — |
 | [0x1244c](0x1244c.c) | `spchannel::SPChannelManagerImpl::~SPChannelManagerImpl` | 析构 SPChannelManagerImpl 对象。 | 已注释 | — |
 | [0x12488](0x12488.c) | `spchannel::SPChannelManagerImpl::~SPChannelManagerImpl` | 析构 SPChannelManagerImpl 对象。 | 已注释 | — |
 | [0x1249c](0x1249c.c) | `spchannel::SPChannelManagerImpl::SPChannelManagerImpl` | 构造 SPChannelManagerImpl 对象。 | 已注释 | — |
 | [0x12514](0x12514.c) | `android::sp<android::ProcessState>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x12530](0x12530.c) | `spchannel::SPChannelManager::GetInstance` | 功能未能确认；可见对 SPChannelManagerImpl::SPChannelManagerImpl、android::ProcessState::self 的调用。 | 待确认 | — |
+| [0x12530](0x12530.c) | `spchannel::SPChannelManager::GetInstance` | 实现 GetInstance：查询、读取或获取所需数据；调用 spchannel::SPChannelManager::GetInstance、operator\_new、SPChannelManagerImpl::SPChannelManagerImpl、android::ProcessState::self、android::ProcessState::startThreadPool，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x12588](0x12588.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

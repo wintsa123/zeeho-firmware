@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_uses_single_bucket、_M_deallocate_buckets 的调用。
+// 功能：释放 thread::id→std::thread 哈希表的桶数组，跳过内嵌单桶特例后回收桶指针存储。
 // 名称：_M_deallocate_buckets
 // 地址：0x3c50b4
 // 组件：libaws-cpp-sdk-core.so

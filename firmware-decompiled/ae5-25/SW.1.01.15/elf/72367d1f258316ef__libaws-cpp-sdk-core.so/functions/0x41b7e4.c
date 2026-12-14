@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_error_str 的调用。
+// 功能：STS Web Identity 获取连接回调：连接获取失败时记录错误日志并完成请求；成功时保存连接并调用 0x41b5d0 发送请求。
 // 名称：FUN_0041b7e4
 // 地址：0x41b7e4
 // 组件：libaws-cpp-sdk-core.so

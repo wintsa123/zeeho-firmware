@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、disableIRQinterrupts 的调用。
+// 功能：alarmtimer nanosleep 系统调用实现：校验权限与时间，初始化 stack hrtimer、绑定唤醒回调，把绝对到期时间传给 alarmtimer_do_nsleep 并更新剩余时间。
 // 名称：alarm_timer_nsleep
 // 地址：0xc044e0ac
 // 组件：Linux

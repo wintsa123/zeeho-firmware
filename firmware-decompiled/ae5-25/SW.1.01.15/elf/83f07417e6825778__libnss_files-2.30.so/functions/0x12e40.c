@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存、关闭文件流的操作。
+// 功能：实现 _nss_files_gethostbyaddr_r：处理相关业务逻辑；调用 FUN_00012830、FUN_000124bc、memcmp、fclose，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_nss_files_gethostbyaddr_r
 // 地址：0x12e40
 // 组件：libnss_files-2.30.so

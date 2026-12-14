@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_getbyhwaddr_rcu、disableIRQinterrupts 的调用。
+// 功能：设置或新增静态 ARP 项：解析请求标志与设备，校验目标地址，查找/创建 pneigh 或 neigh 项，调用 neigh_update 写入硬件地址与 NUD 状态，返回错误或 0。
 // 名称：arp_req_set
 // 地址：0xc0675b1c
 // 组件：Linux

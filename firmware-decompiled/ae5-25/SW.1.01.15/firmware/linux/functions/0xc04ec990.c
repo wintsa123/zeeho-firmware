@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 up_write、dput 的调用。
+// 功能：debugfs 创建节点失败时的清理函数：释放父目录 i_rwsem 写锁，dput 失败的 dentry 并 simple_release_fs 放下文件系统引用。
 // 名称：failed_creating
 // 地址：0xc04ec990
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp_lib_setsockopt、ip_setsockopt 的调用。
+// 功能：UDP setsockopt 分发：协议号为 UDP(17) 或 UDP-Lite(136) 时调用 udp_lib_setsockopt，其他选项转交 ip_setsockopt。
 // 名称：udp_setsockopt
 // 地址：0xc06738f8
 // 组件：Linux

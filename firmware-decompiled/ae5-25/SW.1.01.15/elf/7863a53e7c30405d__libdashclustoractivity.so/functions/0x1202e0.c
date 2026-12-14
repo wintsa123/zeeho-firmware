@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetMusicInitState、QMessageLogger::debug 的调用。
+// 功能：MusicThread::InitState：读取初始蓝牙音乐状态并打日志；状态 1（播放）调用 Music::slot_btMusicPlay，状态 2（停止/暂停）调用 Music::slot_btMusicStop，两种都继续同步音乐信息、拼装并更新播放时间。
 // 名称：InitState
 // 地址：0x1202e0
 // 组件：libdashclustoractivity.so

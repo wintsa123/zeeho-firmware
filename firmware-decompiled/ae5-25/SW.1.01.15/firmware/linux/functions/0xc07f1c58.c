@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proto_register、sock_register 的调用。
+// 功能：注册 AF_UNIX 协议族：登记 unix 协议、socket 处理函数和 pernet 子系统，协议注册失败时打印错误。
 // 名称：af_unix_init
 // 地址：0xc07f1c58
 // 组件：Linux

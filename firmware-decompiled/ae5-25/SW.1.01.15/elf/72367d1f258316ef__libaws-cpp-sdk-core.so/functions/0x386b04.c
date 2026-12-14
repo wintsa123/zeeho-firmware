@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf 的调用。
+// 功能：XMLUtil 的 ToUnsigned 实现：将字符串解析为 unsigned；包含负号/非法字符时返回失败标志。
 // 名称：ToUnsigned
 // 地址：0x386b04
 // 组件：libaws-cpp-sdk-core.so

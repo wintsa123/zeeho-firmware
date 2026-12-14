@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：实现 qt_plugin_instance：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release、__aeabi_atexit、operator_new，操作全局量 DAT_00025164、DAT_00025168，根据条件分支处理，读写参数对象字段。
 // 名称：qt_plugin_instance
 // 地址：0x12064
 // 组件：libqevdevmouseplugin.so

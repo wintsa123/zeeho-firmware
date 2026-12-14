@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetJavaType、BoxedPrimitiveTypeName 的调用。
+// 功能：实现 GetBoxedType[abi:cxx11]：查询、读取或获取所需数据；调用 google::protobuf::compiler::java::RepeatedPrimitiveFieldGenerator::GetBoxedType_abi_cxx11_、GetJavaType、BoxedPrimitiveTypeName、std::__throw_logic_error、strlen，使用字符串 "basic_string::_M_construct null not valid"，并访问全局量…
 // 名称：GetBoxedType[abi:cxx11]
 // 地址：0x61c60
 // 组件：libprotoc.so.8.0.0

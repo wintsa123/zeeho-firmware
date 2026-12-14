@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 fill_n<unsigned_char*,unsigned_int,unsigned_char>：处理相关业务逻辑；调用 std::fill_n<unsigned char*, unsigned int, unsigned char>、std::fill_n<unsigned_char*,unsigned_int,unsigned_char>、__niter_base<unsigned_char*>、__fill_n_a<unsigned_int,unsigned_char>、__niter_wrap…
 // 名称：fill_n<unsigned_char*,unsigned_int,unsigned_char>
 // 地址：0x1a37a6
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 androidGetTid：查询、读取或获取所需数据；操作全局量 LAB_0001b824。
 // 名称：androidGetTid
 // 地址：0x1d19c
 // 组件：libutils.so

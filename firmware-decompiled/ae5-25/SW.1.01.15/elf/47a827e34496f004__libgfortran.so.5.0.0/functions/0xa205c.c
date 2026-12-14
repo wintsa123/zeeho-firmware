@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _gfortran_selected_int_kind：处理相关业务逻辑；操作全局量 DAT_000b1dd0，根据条件分支处理，使用常量 0xffffffff，返回处理结果。
 // 名称：_gfortran_selected_int_kind
 // 地址：0xa205c
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_dict_set_int、ffurl_open 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0009c038、av_dict_set_int、ffurl_open、av_dict_free、av_log，使用字符串 "timeout"，并访问全局量 DAT_000b3380，根据条件分支处理。
 // 名称：FUN_0003f024
 // 地址：0x3f024
 // 组件：libavformat.so.56.15.102

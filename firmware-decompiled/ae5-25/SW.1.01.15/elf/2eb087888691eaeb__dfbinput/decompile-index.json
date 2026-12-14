@@ -9,7 +9,7 @@
     "external": 19,
     "entries": 50,
     "functions": 31,
-    "unconfirmed": 7,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -190,9 +190,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x108d8.c",
-      "sha256": "cbab50a86ebccd80ac49b712d5103a875e5b88107b1b61f4528ae8ac4098a9f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9674936976ea7e87cfb9f7a5ba5f72d8a9d3c8efa786dcc9a16b32f3e1fb2f81",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_mcount_nc、DirectFBInit、direct_messages_derror、strcmp、FUN_00010c5c；使用字符串 \"Tools/Input: DirectFBInit() failed! \"；并访问全局量 LAB_00010904"
     },
     {
       "address": "0x10b34",
@@ -218,9 +219,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b8c.c",
-      "sha256": "f01c475b5a648e6c9914107505554ad843969e7d46635b2969f8eeb985c13268",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0dbf4541e55b42eee19e2a81497045c83d784ea44727fd54fc49727ee79465c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __monstartup、__cxa_atexit；使用字符串 \"1.6.3\"；并访问全局量 DAT_00024084"
     },
     {
       "address": "0x10bcc",
@@ -228,9 +230,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x10bcc.c",
-      "sha256": "6285503498cd205d9a33d21448d33116291b676fce6794e1e4e5c023bb1f459f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce0581b1d81366c8fc28bc9ce2d408df3195916b688276094f4eef00281cb769",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__monstartup、__cxa_atexit；使用字符串 \"1.6.3\"；并访问全局量 DAT_00024084"
     },
     {
       "address": "0x10bf0",
@@ -276,9 +279,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c5c.c",
-      "sha256": "d390b71f2edd8cea692f5dd622961a1be9d0093ea92904254090f42db05c9d2f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f50aedc6c81ab61dda494fe9b29a9ed58609bb7b15bffafa2ca23b590ff81f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_mcount_nc、fprintf、Configuration、fputs、fputc；使用字符串 \" DirectFB Input Device Configuration (version…\"；并访问全局量 DAT_00012264"
     },
     {
       "address": "0x10ce8",
@@ -286,9 +290,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ce8.c",
-      "sha256": "92798884002fad706f79851244676959e97b07c86fc04dcc8e5a2aeac5fdc0d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4fada59fa44dd0340f3983b87462847843686f7cf845758baf5224117741809e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_mcount_nc、strtoul、fprintf；使用字符串 \" Invalid argument to \\'%s\\' or \\'%s\\' specifi…\"；根据条件分支处理"
     },
     {
       "address": "0x10d30",
@@ -296,9 +301,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d30.c",
-      "sha256": "d9865806427425979d84c9b9aee8d08386621f2c1e4cb469cf57ac35a8c35c87",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8a83d1dcad10075352dde70d37b6c3b5489557d89ec99b7a5cb728415ee43260",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_mcount_nc、snprintf；使用字符串 \"<0x%08x>\"；并访问全局量 DAT_000122d0"
     },
     {
       "address": "0x10d74",
@@ -306,9 +312,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d74.c",
-      "sha256": "95a8abc68d05c792f19a262bd33a2091be42533e82da556d429fde5dfd744209",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f1c8ebbba02f8ffe7552b005ad4bd31c7bfe58f2df51f37e44395d6aed69ade",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x10dd0",

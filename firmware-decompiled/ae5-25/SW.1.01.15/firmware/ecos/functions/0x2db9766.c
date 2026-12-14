@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x959 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02dc943e、FUN_ram_02d828d6、FUN_ram_02d7d1c2、FUN_ram_02db9758，使用字符串 "[PE FILE] pPEInstance->stage = PE_FILE_STAGE_…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02db9766
 // 地址：0x2db9766
 // 组件：eCos

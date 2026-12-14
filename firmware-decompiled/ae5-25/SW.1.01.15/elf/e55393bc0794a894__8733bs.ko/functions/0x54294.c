@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、rtw_parse_wpa_ie 的调用。
+// 功能：实现 rtw_ap_parse_sta_security_ie：解析输入并执行相应处理流程；调用 _rtw_memset、rtw_parse_wpa_ie、rtw_parse_wpa2_ie、rtw_check_amsdu_disable、security_type_bip_to_gmcs，使用字符串 "%s%sRTW: SAE: No PMKSA cache entry found "，并访问全局量 LAB_00054432，根据条件分支处理。
 // 名称：rtw_ap_parse_sta_security_ie
 // 地址：0x54294
 // 组件：8733bs.ko

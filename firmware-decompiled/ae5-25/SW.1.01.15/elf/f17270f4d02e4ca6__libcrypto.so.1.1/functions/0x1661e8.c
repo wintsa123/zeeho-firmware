@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、OPENSSL_sk_value 的调用。
+// 功能：实现 X509v3_addr_is_canonical：检查条件或比较数据并返回判断结果；调用 OPENSSL_sk_num、OPENSSL_sk_value、memcmp、X509v3_addr_get_afi、FUN_00165450，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：X509v3_addr_is_canonical
 // 地址：0x1661e8
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：cpufreq 属性写入包装：校验属性 store 回调存在且 policy 未离线，在写锁下调用回调。
 // 名称：store
 // 地址：0xc05f0c4c
 // 组件：Linux

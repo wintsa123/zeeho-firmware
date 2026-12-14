@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 GetRRDisplayString_rdb、debugf_、mDNS_StopQuery、DNSTypeName、LogMsgWithLevel，使用字符串 "GetZoneData_QuestionCallback: %s %s"，并访问全局量 DAT_002b7ec0，根据条件分支处理。
 // 名称：FUN_0014a0fc
 // 地址：0x14a0fc
 // 组件：libECSDK.so

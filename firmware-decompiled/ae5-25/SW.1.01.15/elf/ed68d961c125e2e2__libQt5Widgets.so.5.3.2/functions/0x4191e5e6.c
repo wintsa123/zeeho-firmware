@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::connect、Connection 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41920fc0、QObject::connect、QMetaObject::Connection::~Connection、FUN_41920154、QHashData::willGrow，使用字符串 "2newListOfFiles(QString,QStringList)"，并访问全局量 DAT_419b0848，读写参数对象字段。
 // 名称：FUN_4191e5e6
 // 地址：0x4191e5e6
 // 组件：libQt5Widgets.so.5.3.2

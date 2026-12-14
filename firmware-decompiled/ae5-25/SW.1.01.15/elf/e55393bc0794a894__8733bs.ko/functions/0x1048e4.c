@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _iqk_switch_rf_path_8733b、_iq_calibrate_8733b_init 的调用。
+// 功能：实现 phy_iq_calibrate_8733b：处理相关业务逻辑；调用 _iqk_switch_rf_path_8733b、_iq_calibrate_8733b_init、_phy_iq_calibrate_8733b，根据条件分支处理，读写参数对象字段。
 // 名称：phy_iq_calibrate_8733b
 // 地址：0x1048e4
 // 组件：8733bs.ko

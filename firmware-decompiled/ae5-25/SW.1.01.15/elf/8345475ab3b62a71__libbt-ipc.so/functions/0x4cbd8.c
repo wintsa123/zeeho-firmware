@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、bw_debug 的调用。
+// 功能：BLE Central 状态机切换：更新 profile 状态、关闭/重建 socket、启停扫描并安排连接超时消息。
 // 名称：le_central_set_state
 // 地址：0x4cbd8
 // 组件：libbt-ipc.so

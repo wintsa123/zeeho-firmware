@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_next、av_dict_free 的调用。
+// 功能：实现 av_opt_free：清理、释放相关资源或注销对象；调用 av_opt_next、av_dict_free、av_freep，操作全局量 LAB_00025d12，根据条件分支处理，包含循环遍历。
 // 名称：av_opt_free
 // 地址：0x25d0c
 // 组件：libavutil.so.54.15.100

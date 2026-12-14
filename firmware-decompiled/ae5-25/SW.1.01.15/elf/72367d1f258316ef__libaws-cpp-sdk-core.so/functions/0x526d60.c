@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 证书 exist 用于 authmethod；入参 param_1、param_2，主要调用 FUN_005261d0、FUN_004abe94，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00526d60
 // 地址：0x526d60
 // 组件：libaws-cpp-sdk-core.so

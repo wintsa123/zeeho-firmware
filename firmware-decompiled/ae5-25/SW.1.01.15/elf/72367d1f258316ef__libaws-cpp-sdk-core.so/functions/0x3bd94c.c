@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_init_functor 的调用。
+// 功能：把 Profile::SsoSession 设置器成员函数指针包装到 _Simple_type_wrapper 并写入 std::function 存储区。
 // 名称：_M_init_functor
 // 地址：0x3bd94c
 // 组件：libaws-cpp-sdk-core.so

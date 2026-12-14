@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、synchronize_sched 的调用。
+// 功能：注销原子通知链回调：关中断摘除匹配块，再用 synchronize_sched 等待正在执行的回调结束，返回注销结果。
 // 名称：atomic_notifier_chain_unregister
 // 地址：0xc04306d0
 // 组件：Linux

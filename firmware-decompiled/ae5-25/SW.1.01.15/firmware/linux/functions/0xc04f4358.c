@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的刷新路径（yaffs_flush_file），调用 yaffs_flush_file_cache、yaffs_load_current_time、yaffs_update_oh。
+// 功能：刷写单个对象：若对象有已缓存数据则先 yaffs_flush_file_cache；需要时刷新时间戳并调用 yaffs_update_oh 写回对象头，返回是否成功。
 // 名称：yaffs_flush_file
 // 地址：0xc04f4358
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 absolutePath、cleanPath 的调用。
+// 功能：实现 relativeFilePath：处理相关业务逻辑；调用 QDir::relativeFilePath、absolutePath、cleanPath、FUN_414d7bdc、isRelativePath，操作全局量 DAT_4167cba0，根据条件分支处理，包含循环遍历。
 // 名称：relativeFilePath
 // 地址：0x4155108e
 // 组件：libQt5Core.so.5.3.2

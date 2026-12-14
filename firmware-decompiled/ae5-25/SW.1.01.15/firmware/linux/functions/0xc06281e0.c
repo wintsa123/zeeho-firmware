@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：本机回环发送：调整 skb 数据区与长度、设置 loopback 相关状态位，处理 dst 引用计数，然后调用 netif_rx_ni 将报文重新送入接收路径，返回 0。
 // 名称：dev_loopback_xmit
 // 地址：0xc06281e0
 // 组件：Linux

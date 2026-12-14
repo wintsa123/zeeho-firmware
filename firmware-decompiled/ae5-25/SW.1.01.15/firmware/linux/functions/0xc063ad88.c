@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取设备 gro_flush_timeout：注册状态检查通过后用 %lu 输出超时值并返回格式化长度，否则返回 -EINVAL。
 // 名称：gro_flush_timeout_show
 // 地址：0xc063ad88
 // 组件：Linux

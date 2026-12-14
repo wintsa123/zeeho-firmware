@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp_table_init、nr_free_buffer_pages 的调用。
+// 功能：初始化 UDP 协议表：根据系统空闲页数计算哈希大小并调用 udp_table_init 建立 UDP 查找表。
 // 名称：udp_init
 // 地址：0xc07ef7ce
 // 组件：Linux

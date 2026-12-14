@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select_on_container_copy_construction 的调用。
+// 功能：__alloc_traits<StlAllocator<string_view>>::_S_select_on_copy：拷贝并返回 string_view 元素分配器，用于 vector 复制构造。
 // 名称：_S_select_on_copy
 // 地址：0x3f5b92
 // 组件：libaws-cpp-sdk-core.so

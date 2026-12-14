@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_messages_warn 的调用。
+// 功能：实现 dfb_surface_pool_join2：处理相关业务逻辑；调用 direct_calloc、direct_messages_warn、direct_messages_derror、direct_free、FUN_0005abf8，使用字符串 "dfb_surface_pool_join2"，并访问全局量 DAT_000c0d18，根据条件分支处理。
 // 名称：dfb_surface_pool_join2
 // 地址：0x5af7c
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：注册IPv6 offload处理器：独占写inet6_offloads[proto]。
 // 名称：inet6_add_offload
 // 地址：0xc06bef80
 // 组件：Linux

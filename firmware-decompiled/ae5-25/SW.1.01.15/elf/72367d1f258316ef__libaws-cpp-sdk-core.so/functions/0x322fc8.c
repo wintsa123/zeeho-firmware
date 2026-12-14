@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：把 Scheme 枚举转为 http 或 https 名称，未知值按 http 返回
 // 名称：ToString
 // 地址：0x322fc8
 // 组件：libaws-cpp-sdk-core.so

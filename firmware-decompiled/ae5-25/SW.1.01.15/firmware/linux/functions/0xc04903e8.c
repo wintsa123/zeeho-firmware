@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、__udivsi3 的调用。
+// 功能：打印 per-CPU 分配器 chunk 的分配信息：按块输出偏移/类型/大小/对齐/已用长度与填充布局，输出 "%spcpu-alloc: s%zu r%zu d%zu u%zu alloc=%zu*%zu"
 // 名称：pcpu_dump_alloc_info
 // 地址：0xc04903e8
 // 组件：Linux

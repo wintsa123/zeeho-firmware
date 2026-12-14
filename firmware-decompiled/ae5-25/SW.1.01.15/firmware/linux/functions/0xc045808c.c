@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cset_cgroup_from_root、kernfs_path_from_node 的调用。
+// 功能：在已持锁的前提下计算 cgroup 相对命名空间根目录的路径：先用 cset_cgroup_from_root 取得 cgroup，再用 kernfs_path_from_node 生成路径字符串。
 // 名称：cgroup_path_ns_locked
 // 地址：0xc045808c
 // 组件：Linux

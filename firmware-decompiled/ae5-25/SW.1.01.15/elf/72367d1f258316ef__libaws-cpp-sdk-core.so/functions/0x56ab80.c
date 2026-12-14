@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、pthread_cond_broadcast 的调用。
+// 功能：广播唤醒所有等待条件变量的线程：断言已初始化，调用 pthread_cond_broadcast 并转换错误码，成功返回 0。
 // 名称：aws_condition_variable_notify_all
 // 地址：0x56ab80
 // 组件：libaws-cpp-sdk-core.so

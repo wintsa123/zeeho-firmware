@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nval_find、yaffs_do_endian_s32 的调用。
+// 功能：删除指定名称的 nval 条目：nval_find 定位后把后续内容前移覆盖该条目，并把原条目占用空间清零，找到返回 0，未找到返回 0xffffffc3。
 // 名称：nval_del
 // 地址：0xc04f74f4
 // 组件：Linux

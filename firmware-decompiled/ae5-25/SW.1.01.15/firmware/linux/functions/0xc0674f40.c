@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、xfrm_policy_delete 的调用。
+// 功能：UDP close 回调：调用协议族 destroy，清空套接字状态并释放 xfrm policy，递减引用计数，归零时调用 sk_free 释放套接字。
 // 名称：udp_lib_close
 // 地址：0xc0674f40
 // 组件：Linux

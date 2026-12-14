@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：/proc/scsi/device_info 的 seq_show：进入新 devinfo 链表时输出“列表名:”，随后输出厂商、型号与标志字段。
 // 名称：devinfo_seq_show
 // 地址：0xc059e340
 // 组件：Linux

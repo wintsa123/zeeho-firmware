@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：带内存序校验的 32 位原子加：通过 ldrex/strex 独占访问循环把 param_2 加到 *param_1，返回加前旧值，并用 DataMemoryBarrier 保证顺序
 // 名称：FUN_0042920c
 // 地址：0x42920c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toRgb、toHsv 的调用。
+// 功能：实现 toHsv：处理相关业务逻辑；调用 QColor::toHsv、toRgb、invalidate、VectorSignedToFloat、FUN_41ad8038，操作全局量 LAB_41b60ca0、LAB_41b60cf0，根据条件分支处理，返回处理结果。
 // 名称：toHsv
 // 地址：0x41b60bb0
 // 组件：libQt5Gui.so.5.3.2

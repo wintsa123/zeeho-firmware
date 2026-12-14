@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h2_frame_new_window_update、aws_logger_get 的调用。
+// 功能：请求增大连接级流控窗口：非零增量时创建流 0 的 WINDOW_UPDATE 帧，在锁内累加待发送窗口增量、校验溢出并标记有待发更新，将帧加入发送队列后调度跨线程任务
 // 名称：FUN_004382da
 // 地址：0x4382da
 // 组件：libaws-cpp-sdk-core.so

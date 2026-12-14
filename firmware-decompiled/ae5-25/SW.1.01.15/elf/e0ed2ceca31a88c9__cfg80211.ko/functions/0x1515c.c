@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on 的调用。
+// 功能：实现 regulatory_set_wiphy_regd：设置、写入或发送数据；调用 FUN_000150bc、queue_work_on，操作全局量 DAT_0003531c，根据条件分支处理，返回处理结果。
 // 名称：regulatory_set_wiphy_regd
 // 地址：0x1515c
 // 组件：cfg80211.ko

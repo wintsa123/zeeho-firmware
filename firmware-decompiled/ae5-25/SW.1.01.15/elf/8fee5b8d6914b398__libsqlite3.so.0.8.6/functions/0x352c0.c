@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar4 偏移 0xc 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001e600、FUN_00031f9c、FUN_00034e6c、FUN_00017998、FUN_000277f0，使用字符串 "unable to delete/modify collation sequence du…"，并访问全局量 LAB_0003537e，根据条件分支处理。
 // 名称：FUN_000352c0
 // 地址：0x352c0
 // 组件：libsqlite3.so.0.8.6

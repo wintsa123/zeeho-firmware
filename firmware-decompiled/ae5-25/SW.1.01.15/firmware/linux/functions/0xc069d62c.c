@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addrconf_get_prefix_route、ip6_del_rt 的调用。
+// 功能：清理接口地址对应的自动前缀路由：查到路由后按参数选择立即用 ip6_del_rt 删除，或设置路由失效标志并释放引用等待老化。
 // 名称：cleanup_prefix_route
 // 地址：0xc069d62c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、builtin_strncpy 的调用。
+// 功能：实现 get_call_list：查询、读取或获取所需数据；调用 ap_is_log_enable、get_log_level、__tls_get_addr、builtin_strncpy、snprintf，使用字符串 "null"，并访问全局量 PTR_0046c7b8，根据条件分支处理。
 // 名称：get_call_list
 // 地址：0x12d2a8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_rx_physts_bw_parsing、phydm_pw_2_percent 的调用。
+// 功能：实现 phydm_rx_physts_1st_type：处理相关业务逻辑；调用 phydm_rx_physts_bw_parsing、phydm_pw_2_percent、FUN_000d08dc、phydm_parsing_cfo、phydm_get_cck_rssi，操作全局量 LAB_000d10d0，根据条件分支处理，包含循环遍历。
 // 名称：phydm_rx_physts_1st_type
 // 地址：0xd0efa
 // 组件：8821cs.ko

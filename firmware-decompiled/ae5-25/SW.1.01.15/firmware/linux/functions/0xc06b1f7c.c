@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_alloc_send_skb、software_udf 的调用。
+// 功能：为MLD报告分配skb：sock_alloc_send_skb申请缓冲，__ipv6_get_lladdr取链路本地源地址，再调用ip6_mc_hdr写入IPv6头，失败返回空。
 // 名称：mld_newpack
 // 地址：0xc06b1f7c
 // 组件：Linux

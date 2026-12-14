@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OurReader::parse、OurReader::getFormattedErrorMessages_abi_cxx11_ 的调用。
+// 功能：OurCharReader::parse：调用内嵌 OurReader::parse 解析输入并传入 collectComments 标志；当 errors 输出参数非空时用 getFormattedErrorMessages 生成格式化错误文本写回该 string。
 // 名称：parse
 // 地址：0x73404
 // 组件：libECSDKFramework.so

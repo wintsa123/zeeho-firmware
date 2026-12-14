@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 mbedtls_md_info_from_type：处理相关业务逻辑；按多分支选择处理路径，使用常量 0x638、0x640、0x5fc，返回处理结果。
 // 名称：mbedtls_md_info_from_type
 // 地址：0x2b53c
 // 组件：libaiot.so

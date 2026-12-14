@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qUnregisterResourceData 的调用。
+// 功能：Qt 资源清理函数：以版本 1 调用 qUnregisterResourceData 注销 sysset 的静态资源数据并返回 1。
 // 名称：qCleanupResources_sysset
 // 地址：0x4212e4ec
 // 组件：libsysset.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BaseDialog::hideFaultClick、showMenu 的调用。
+// 功能：确认/左键点击处理：按 CFmoto Ride、自定义配对状态与弹窗标志显示菜单/详情、隐藏维修弹窗或关闭配对界面。
 // 名称：button_click_en
 // 地址：0x7977c
 // 组件：libcfeasyconnect.so

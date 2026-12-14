@@ -9,7 +9,7 @@
     "external": 139,
     "entries": 503,
     "functions": 364,
-    "unconfirmed": 70,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1878,9 +1878,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundPlugin::availableDevices",
       "relative_path": "functions/0x17b64.c",
-      "sha256": "3c20d605e59b1dda25d8e5f96779ac5f2162992560a7ee7607f7cd20ee8652bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e21f9e0b497b834a94e804f89588022449f62dc2fc030271b8edc2be5becc80d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundPlugin::availableDevices、QMagicsoundAudioDeviceInfo::availableDevices；返回处理结果"
     },
     {
       "address": "0x17b72",
@@ -1958,9 +1959,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17c30.c",
-      "sha256": "b975b081b58311ec6d84a229b7027fc38eedc99ca6162ff185b33f49fdf3f892",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2d4529b65cf37add16df2251b4e42c55ff7413032ab0cec4c6162f4447cabf5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcpy；根据条件分支处理"
     },
     {
       "address": "0x17c4e",
@@ -1968,9 +1970,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17c4e.c",
-      "sha256": "d186b118962090a5ec2a64716ab3e57391c13f539c70432e023c1abea29432e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3c4608005fb399e0051db1bee9fc76b85bc56f06e69413fb555195fe3ed942d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete、QListData::dispose；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x17c80",
@@ -1978,9 +1981,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17c80.c",
-      "sha256": "f9b83d18645e3f2b43a9816fcc00878c60381710ca948462501871286308abc4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e3ba162fdb3bc75d098a9736a7b5d6f87a3b7c3da0969830d02f0dc7e76d3aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete、QListData::dispose；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x17cb2",
@@ -1989,9 +1993,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::ref",
       "relative_path": "functions/0x17cb2.c",
-      "sha256": "94c81f9c16d021d24668cf2f0e3e24f0a51f24fc49c55ab156e7f6841c028423",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e878c9d1921f02da5f912ccee77eb7c405c61cf828463d2ac17548593bc7a35",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QtPrivate::RefCount::ref、ExclusiveAccess、hasExclusiveAccess；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x17cd4",
@@ -1999,9 +2004,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17cd4.c",
-      "sha256": "52bf41444ea03b43abedf9493cf629a306f5e674dcf44f2e0d5756b7a0fe2011",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33ed945d4cde3e5b8deab497986d4244a685d3000cffd9c196370ec8373b5e4f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QtPrivate::RefCount::ref；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x17cf0",
@@ -2009,9 +2015,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17cf0.c",
-      "sha256": "9d5542caa5ae417b79296c931ef0768b9523f0d7dd9d41859a9d3bda59d14f5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae0218c6729f165e4804fec8448810f516b8af39276b438b396879b2bbe1a586",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QtPrivate::RefCount::ref；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x17d0c",
@@ -2020,9 +2027,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x17d0c.c",
-      "sha256": "9fdbe2cdccfd74315a73a14e5c30d3ba39b5b5713f166a639c78e24e486188d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec1e316ee6fcdd4ef6c28e6f064aa33f545f1cf8a0813f4cfde020a8cf562dc6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QtPrivate::RefCount::deref、ExclusiveAccess、hasExclusiveAccess；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x17d36",
@@ -2030,9 +2038,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17d36.c",
-      "sha256": "1165795f32bb76229a5bd786f5639a77f7efbfe16b6b9e6efe262d4851327eef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "949903441809db0e0f2d008926237799fa0c1c8f3c19484960a05dfa165d2940",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QByteArray::~QByteArray、QListData::dispose；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x17d62",
@@ -2050,9 +2059,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17d7c.c",
-      "sha256": "09cb10ad05f715fa4187dab2b17e802dca7848ed287d95f9029f66750d85fb54",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ed4134bf2b6e0545fbeff8e44adc33c38c3d9cd5270283eef8540375d955f14",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QString::~QString、QListData::dispose；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x17da8",
@@ -2071,9 +2081,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioDeviceInfo::deviceName",
       "relative_path": "functions/0x17df6.c",
-      "sha256": "0782c95e964131299914afe1a260ee4ad67ee01d2f56c039307a14351f0dcc28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3d5120f7e891542006bcfcad23890b6ef86d2c2edcb0c48a9619f43709c0beb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioDeviceInfo::deviceName、QtPrivate::RefCount::ref；返回处理结果"
     },
     {
       "address": "0x17e06",
@@ -2172,9 +2183,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QByteArray>::first",
       "relative_path": "functions/0x17f76.c",
-      "sha256": "884670f963d45e46a1c55e9a56c8b396eef13c035f3a8736d6df36752cdd4b3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d25bddddaea5f320589a678f779dd0bd3cd761b63d442864458657825a68fd6c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QListData::detach、FUN_00017cf0、QtPrivate::RefCount::deref、FUN_00017d36；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x17fc4",
@@ -2183,9 +2195,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper_grow",
       "relative_path": "functions/0x17fc4.c",
-      "sha256": "5eb71c47394a7133ae620b4251c333d9cefc940717c83cbe04aa176c27c2beb1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f1336884041dead2293d23e1916afdeb4822e0629d6b2cd6f64116cb4c8ad00",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QListData::detach_grow、FUN_00017cd4、QtPrivate::RefCount::deref、FUN_00017d7c；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1803c",
@@ -2244,9 +2257,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<int>::detach_helper_grow",
       "relative_path": "functions/0x181d0.c",
-      "sha256": "f0f224e480ba08516ecc73a20285b26ea04e39e365a2fceb880e4ce19128f695",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7667f73c1c2fb43ae865669c8b1a50efbd2a545f9067f59f05462dd2fc8be87b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QListData::detach_grow、FUN_00017c30、QtPrivate::RefCount::deref、QListData::dispose；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18248",
@@ -2265,9 +2279,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QAudioFormat::Endian>::detach_helper_grow",
       "relative_path": "functions/0x1827e.c",
-      "sha256": "7d8626325755f9ae64befaf2c44eb7ebf7ca1132db3ce2521c083bda6a86e696",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e366fb4e7169ed7e23097de35a502da60bbd8d91801f2e50e43131551eae6ac3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QListData::detach_grow、node_copy、QtPrivate::RefCount::deref、FUN_00017c4e；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18350",
@@ -2286,9 +2301,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QAudioFormat::SampleType>::detach_helper_grow",
       "relative_path": "functions/0x183b4.c",
-      "sha256": "1a0646c13f6b495f474b115f1c79bca4fe9beefb997b292875374918790c4eda",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f4f16e4a4f7dd0d2a8a6ce0a1c4944994204d0d450f071df45778a83d0a1322e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QListData::detach_grow、node_copy、QtPrivate::RefCount::deref、FUN_00017c80；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18486",
@@ -2327,9 +2343,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioDeviceInfo::supportedCodecs",
       "relative_path": "functions/0x1872c.c",
-      "sha256": "1985e16cf17f099fb23ae9adc72ca958d4083e82d7d42a17899920855651f7e4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f13fde1a5362dd4433499191cd74cfb44d2f462a941ec2a4fa6de71d4da35d2b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioDeviceInfo::supportedCodecs、updateLists、QList；返回处理结果"
     },
     {
       "address": "0x18746",
@@ -2338,9 +2355,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioDeviceInfo::supportedSampleRates",
       "relative_path": "functions/0x18746.c",
-      "sha256": "e4d7c3ae9065cc90be8f18cd10fe3b19e6060ad1608164181d38911c88a1c8a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f38579dfa5757bb66ca79cf846622115d0e21672929d71b1a26cb8780f922c09",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioDeviceInfo::supportedSampleRates、updateLists、QList；返回处理结果"
     },
     {
       "address": "0x18760",
@@ -2349,9 +2367,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioDeviceInfo::supportedChannelCounts",
       "relative_path": "functions/0x18760.c",
-      "sha256": "eedf041fe01d4f9608df1111debc6b6c29d8b14b28767e33fcdab2f595c4d43b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aeffabd131d624fb9243f288fd6eb47422b4c71f2adc624d3785fbfcfcdd5dff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioDeviceInfo::supportedChannelCounts、updateLists、QList；返回处理结果"
     },
     {
       "address": "0x1877a",
@@ -2360,9 +2379,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioDeviceInfo::supportedSampleSizes",
       "relative_path": "functions/0x1877a.c",
-      "sha256": "e2d1191e3c40768911184cc6006a8038aa36c77d64e3a1ab4c576efbb3f4e684",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc659e17ef8024fcf7bb1c51d33675f9bac2fa4d2237384dca334c5e8515e143",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioDeviceInfo::supportedSampleSizes、updateLists、QList；返回处理结果"
     },
     {
       "address": "0x18794",
@@ -2371,9 +2391,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioDeviceInfo::supportedByteOrders",
       "relative_path": "functions/0x18794.c",
-      "sha256": "ad63fbdf38857f82c4a08915a0f1b7cb702589f1d1e52d1d0f84471522dcff05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f3d7fc8385d07c055563566a382efdfc5257150db99365b61b8209e1ec2af43",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioDeviceInfo::supportedByteOrders、updateLists、QList；返回处理结果"
     },
     {
       "address": "0x187ae",
@@ -2382,9 +2403,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioDeviceInfo::supportedSampleTypes",
       "relative_path": "functions/0x187ae.c",
-      "sha256": "d630b24de28e499928b330dbeebf06bd48610a172bf056262700fec3fb895b0c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "581acca6c17ed0fb4577713fd56badc803342ceae95ef4f9d6afe93d6eeb818a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioDeviceInfo::supportedSampleTypes、updateLists、QList；返回处理结果"
     },
     {
       "address": "0x187c8",
@@ -2393,9 +2415,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QByteArray>::detach_helper_grow",
       "relative_path": "functions/0x187c8.c",
-      "sha256": "8e11d3310213e060850b094c06385fb64899690e4687daf0c91f40e0e1cd4108",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b58e953cbf47ebbadd55d5756f5e467d67b2201a8fb2549d5c2999223b876300",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QListData::detach_grow、FUN_00017cf0、QtPrivate::RefCount::deref、FUN_00017d36；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18840",
@@ -2414,9 +2437,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioDeviceInfo::availableDevices",
       "relative_path": "functions/0x18890.c",
-      "sha256": "895b3432a9689128bfe5d8154256b587ccb7a6008f3c17d63966103032e04f6b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5ef0b707f1ec6afa95062bc7c790f93b8c072286f7f34c7721a52e54d33aa18",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioDeviceInfo::availableDevices、QByteArray::QByteArray、append、QByteArray::~QByteArray；使用字符串 \"magicsound\"；返回处理结果"
     },
     {
       "address": "0x188e4",
@@ -2425,9 +2449,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioDeviceInfo::defaultInputDevice",
       "relative_path": "functions/0x188e4.c",
-      "sha256": "d439ba3b88c70c96a774708dc7cc51f7fab261eb6a47f2e43ac255493ac62b41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e51f2f03ab066223c9420923a91c7f3c54fcbb40ec48e5c19f60d02fbd3995e1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioDeviceInfo::defaultInputDevice、availableDevices、first、QtPrivate::RefCount::ref、QList；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18934",
@@ -2436,9 +2461,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioDeviceInfo::defaultOutputDevice",
       "relative_path": "functions/0x18934.c",
-      "sha256": "18ff2cd275fb0c2904c375eb390d8b3017e3a82ffe730a88b4f052a57a7a6c1c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b210189cc1530b5f0c5cd7e880925d1e9947ab8aeb8c4537ee09133984e4244",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioDeviceInfo::defaultOutputDevice、availableDevices、first、QtPrivate::RefCount::ref、QList；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18984",
@@ -2457,9 +2483,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioDeviceInfo::testSettings",
       "relative_path": "functions/0x189f4.c",
-      "sha256": "af05f6070cc11bf7f0dfcd8b7ccb374dc4d5c3f0010620cf413e6d68c5d196e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8951bb269a839d22c12a9bdef051516468e9a5ac0f9150e8455d2412c3049c85",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioDeviceInfo::testSettings、QAudioFormat::sampleType、QAudioFormat::sampleSize、QAudioFormat::codec、QString::~QString；使用字符串 \"qmagicsoundaudiodeviceinfo.cpp\"；并访问全局量 LAB_00018b56"
     },
     {
       "address": "0x18c1c",
@@ -2478,9 +2505,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioDeviceInfo::preferredFormat",
       "relative_path": "functions/0x18c20.c",
-      "sha256": "f2160894661b7138369f0a97b5872f0e2453364694abe066fe367581654cda90",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f171221be0852e5d93bce7899c70bedb2edb6bb566572e545e7c2802f285bfa9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioDeviceInfo::preferredFormat、QAudioFormat::QAudioFormat、QAudioFormat::setSampleRate、QAudioFormat::setChannelCount、QAudioFormat::setByteOrder；使用字符串 \"audio/pcm\"；根据条件分支处理"
     },
     {
       "address": "0x18cfc",
@@ -2488,9 +2516,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18cfc.c",
-      "sha256": "1c409731d9dbfcf5dcba5aff0130bd0b4d8be54bb42a1658334fae712f0e0584",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63c4ed054d5ccd51b107a7d94a83e4d6f33a220823b3b50b106a75aad1d3ab4c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMutex::unlock；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18d10",
@@ -2559,9 +2588,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::close",
       "relative_path": "functions/0x18f62.c",
-      "sha256": "6f5dcc3d14b22ba1992752d7761cffedb28955154ac8d9063d8cc665b33eae45",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e2e2151c151c658dfe4fbdd1225f958461d3934ceb85cc974d496e4af1daa55",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::close、timerStop、audio::SPAudioTrack::destroy、operator_delete__；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18fa0",
@@ -2590,13 +2620,14 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::bytesFree",
       "relative_path": "functions/0x1903c.c",
-      "sha256": "aab6f71f8e60e9dba21ecf9fb41183c90f00acbee1b07a6e3579b6e0cbcd94a7",
-      "unconfirmed": true,
+      "sha256": "9693a41f4bd4de2b0933987617753f777cac6c0381b89ad93cdf5093cf47f098",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001904a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0x14]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0x14]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::bytesFree；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x19050",
@@ -2655,9 +2686,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::processedUSecs",
       "relative_path": "functions/0x19070.c",
-      "sha256": "030a2b105505c2b3912d334a6f56dbc43941d2921b456e740495bef180773554",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b9d276495c4fb6772f3a198b421b08d73aa5d48991b93b28340fb31912abe48",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::processedUSecs、QAudioFormat::channelCount、QAudioFormat::sampleSize、__aeabi_ldivmod、QAudioFormat::sampleRate；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x190c4",
@@ -2676,9 +2708,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::format",
       "relative_path": "functions/0x190d2.c",
-      "sha256": "93df0e3e954f8be788a2aacca5891f6dc33ff1e7807040b5143160e530364660",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f32536d097c93a8a988c02e7c1b0ac97651adef56c0d889690738983ac89630",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::format、QAudioFormat::QAudioFormat；返回处理结果"
     },
     {
       "address": "0x190e0",
@@ -2687,9 +2720,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::elapsedUSecs",
       "relative_path": "functions/0x190e0.c",
-      "sha256": "e6dedd664fb3f2688e43b20210148ce700239a9ddbda958ac701b39a158b77a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2213ef00f153e9e2feb7dd54436dd50a206179e4e10933dc78f2bff0a0981d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::elapsedUSecs、QTime::elapsed；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x190fe",
@@ -2732,9 +2766,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::stop",
       "relative_path": "functions/0x19134.c",
-      "sha256": "4110e64d9e8b3b065568458657bf31f8d048b2c26340b4c828354ebf46c5b11d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73aecda912908d0338ae1cafd68aeed17cc965c144ef49a0b57f26922b243f8b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::stop、QMutexLocker::QMutexLocker、close、setError、setState；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1917a",
@@ -2743,9 +2778,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::write",
       "relative_path": "functions/0x1917a.c",
-      "sha256": "768613f26d3473a66e025671895b7138a83dbc31de7dc5130298fdf209feab6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec5cb1018625606b98f7f274683e9ed4447a6011c70dec031d6e07152f6536ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::write、close、setError、CARRY4、setState；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1923c",
@@ -2754,9 +2790,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::resume",
       "relative_path": "functions/0x1923c.c",
-      "sha256": "b16e879b11e69d1328a3308b0385cdb9ccb3177e927ec3a1e9d8811b08605aa6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "452a70cca34a8eac07dff1a8194281387d77b4b0dabfacec932e3edaf5746448",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::resume、close、setError、setState、timerStart；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1928c",
@@ -2765,9 +2802,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::suspend",
       "relative_path": "functions/0x1928c.c",
-      "sha256": "8a00d81941551db504522d9c92c56eb88ecdcc85fb83c7a031023bd89c45e9d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "85930a477375d5bcabdc1eabea9848ef4673dc90f345b7330cb31b65b3ae1f1e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::suspend、timerStop、close、setError、setState；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x192dc",
@@ -2776,9 +2814,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::deviceReady",
       "relative_path": "functions/0x192dc.c",
-      "sha256": "d5d6b88950662822ad175e6d274d5fd9ac3fd3f64d4d0f88e0d47377a4d634e1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df3d8a03f52d9401523d43c84f094722a40b95776c9a0041e6371e198badde5b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::deviceReady、setError、QIODevice::read、write、close；操作全局量 LAB_000193fa、LAB_00019380；根据条件分支处理"
     },
     {
       "address": "0x19438",
@@ -2787,9 +2826,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::userFeed",
       "relative_path": "functions/0x19438.c",
-      "sha256": "499ab61b7fc9e85e39928811d2bff8548c7abf46dde585c5fa39f0185a427e4a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87627e7e2998aa9ee1f445248df8972d12e3467a19ef358d6c078cbd88967a35",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::userFeed、QMutexLocker::QMutexLocker、deviceReady、FUN_00018cfc；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x19478",
@@ -2848,9 +2888,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::open",
       "relative_path": "functions/0x19548.c",
-      "sha256": "e918587d603e23a4d3ced42597d9179ef0e3c46edbd69d19d445c4b2ccaa48ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5868241792d6d363b4e4c8db243d3322cb55fd0b472e6eedcb7f04026299888",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::open、QAudioFormat::isValid、QAudioFormat::channelCount、QAudioFormat::sampleSize、QAudioFormat::sampleRate；使用字符串 \"default\"；并访问全局量 LAB_000195f8"
     },
     {
       "address": "0x19824",
@@ -2859,9 +2900,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::start",
       "relative_path": "functions/0x19824.c",
-      "sha256": "db92503dd264d7b2d9cea2441c4671935c263cf0108313f4f90bc72854585e4f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f1a693ec55903ac0c8bae3cbb338b3b90b64885ba8f6a9614939b308fe914cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::start、close、open、setError、setState；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x19876",
@@ -2870,9 +2912,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioOutput::start",
       "relative_path": "functions/0x19876.c",
-      "sha256": "bb4f8085b441c4aceb613c7f20c4ea4959ed7f49a155e7c4333d6e55a82c9dbb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3d90a02a82c30f5f595a331222e800adc3d86b369b8165759a9b95def091746c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioOutput::start、close、operator_new、OutputPrivate::OutputPrivate、QIODevice::open；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x198e2",
@@ -2881,9 +2924,10 @@
       "mode": "Thumb",
       "qualified_name": "QByteArray::detach",
       "relative_path": "functions/0x198e2.c",
-      "sha256": "cbad9b1016667af309f8e9dff5dac27e51d0c8dd93a3c31318638fddea86b469",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44d3575b5cb34a3919fadf8355d185ff807a4f3face919640cad6e1e201e93b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QByteArray::detach、QByteArray::reallocData；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19910",
@@ -2942,9 +2986,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::format",
       "relative_path": "functions/0x19998.c",
-      "sha256": "2e1bd1895fbdffbfdb59e940b928e01fc2a14dec2c8df0126c82f6541d213d88",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "60cbc8c0f29640b20008b9c1c290cf709216c048dd287a2ba829bf21c72725b8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::format、QAudioFormat::QAudioFormat；返回处理结果"
     },
     {
       "address": "0x199a6",
@@ -2953,9 +2998,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::close",
       "relative_path": "functions/0x199a6.c",
-      "sha256": "c2a26c61fad02ce321be46829a53a9b3d3b97251ceee771ef757c3b69f3cefac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "182d76a2d6839bbc71ef1fcc2a0017ea10d003c958578d963af6bb1b70a808f8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::close、QTimer::stop、audio::SPAudioRecord::destroy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x199d8",
@@ -2998,9 +3044,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::bytesReady",
       "relative_path": "functions/0x19a6c.c",
-      "sha256": "3d7f5208c80ba601b9681f2bcb1e8da59105db0163da18b8b7af8cb8d5f9dd45",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7aebc7e6316be5697cbad1f7ca8e673bf2d36cf26ab74889d3b6ca96c2163e96",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::bytesReady；返回处理结果"
     },
     {
       "address": "0x19a74",
@@ -3059,9 +3106,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::processedUSecs",
       "relative_path": "functions/0x19a8c.c",
-      "sha256": "b563855cef23ba85bacb1980f66104fad2d8a5265a5c6ef68c77f4b3738231d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32817f12c05ef99da7bbffdcdb9a2a5dfe805720fe308ff5f3e703cf3ba2b7ac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::processedUSecs、QAudioFormat::channelCount、QAudioFormat::sampleSize、__aeabi_ldivmod、QAudioFormat::sampleRate；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19ae0",
@@ -3070,9 +3118,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::elapsedUSecs",
       "relative_path": "functions/0x19ae0.c",
-      "sha256": "a97e5118306b090452599bcae4905974c6d21c4d78eb0215534b054279b0a171",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "afcf3b402ad9f8f49ef32dda2619b568d24b5926119da0754e5f9dfece52dc4a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::elapsedUSecs、QTime::elapsed；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x19afe",
@@ -3115,9 +3164,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::stop",
       "relative_path": "functions/0x19b34.c",
-      "sha256": "2cd4b014b11d43c7dbb8235a2c22fcfdbdd728b0a6223c648f2728ce3c280b87",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "324638030f03b0b5856f08f4475791f0179f717a7ffa468a99382b3d58adb311",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::stop、close、setError、setState；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x19b58",
@@ -3126,9 +3176,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::resume",
       "relative_path": "functions/0x19b58.c",
-      "sha256": "28fe69e829da5ea88eb1a9bb891f32d6c5e512f077e35502ae113f143b0d30d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1c7e908cd1f8920042100aef4bc2d371fb9bbd6842d476d7122aa96c8a0e9a6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::resume、close、setError、setState、QTimer::start；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19ba4",
@@ -3137,9 +3188,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::suspend",
       "relative_path": "functions/0x19ba4.c",
-      "sha256": "14bae13e77f6df63d8f52e08e943a0bc4433852016e89f023094859031670109",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf6e55acec7e8ed4846b10e7017c8e08f2e2d92293205be96e515f17cf819668",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::suspend、QTimer::stop、close、setError、setState；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19bf0",
@@ -3218,9 +3270,10 @@
       "mode": "Thumb",
       "qualified_name": "RingBuffer::resize",
       "relative_path": "functions/0x19da4.c",
-      "sha256": "86059837333d9ed6a8da226d41064aed73096c228fd0d73ec8d5251c389b5a76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3ade19dc5fc9370b9cad404f019acbb1e29411a18a5cdac09b7393410ad32d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 RingBuffer::resize；操作全局量 LAB_00017128；读写参数对象字段"
     },
     {
       "address": "0x19dac",
@@ -3229,9 +3282,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::open",
       "relative_path": "functions/0x19dac.c",
-      "sha256": "146c3a2b6f4269bc34a0eacef21a4d641f10dd7e605cce23c437d596fb7930c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a20a398f4ba018484e1325666501d1de152c6d4df5bd909e4e3995e248819e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::open、QAudioFormat::isValid、QAudioFormat::channelCount、QAudioFormat::sampleSize、QAudioFormat::sampleRate；使用字符串 \"default\"；并访问全局量 LAB_00019e5e"
     },
     {
       "address": "0x19fec",
@@ -3240,9 +3294,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::start",
       "relative_path": "functions/0x19fec.c",
-      "sha256": "c09ed12f7d8213460ce9c0cdd5edced78d9323efdbbbb70557318c9ae9804837",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "155dacad2ab661ea80a7d49243bd1efd78fa511665bface9f9ab3ea3953b6987",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::start、close、open、setError、setState；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1a03e",
@@ -3251,9 +3306,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::start",
       "relative_path": "functions/0x1a03e.c",
-      "sha256": "ab1ff0adc116294aa0d0f1fca47748418e8b114125943e3d94d90e000bee1610",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4d45644b724bd270f8855a090eccca75c937999c4468afa2ae8eb9aed14c817",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::start、close、operator_new、InputPrivate::InputPrivate、QIODevice::open；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1a0ac",
@@ -3262,9 +3318,10 @@
       "mode": "Thumb",
       "qualified_name": "RingBuffer::bytesOfDataInBuffer",
       "relative_path": "functions/0x1a0ac.c",
-      "sha256": "a8b194b0dcbb4619fc18ab4bd2f67eab8c8951673dab993bd79c624237bcf95b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14032ef3e4eb8e1424f6950c9efb1c7a7fde83cc8c576538d32280a3ece4c3dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 RingBuffer::bytesOfDataInBuffer；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1a0c8",
@@ -3273,9 +3330,10 @@
       "mode": "Thumb",
       "qualified_name": "RingBuffer::freeBytes",
       "relative_path": "functions/0x1a0c8.c",
-      "sha256": "8e3bb63d3391a8905145557d88e65b9da722bde251563a379938d8cbfb994a4a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30a9ee69fa845b91d3467f7e6b1d9664bea3a278cee5419aa6b81c0cc85f25cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 RingBuffer::freeBytes；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1a0e2",
@@ -3284,9 +3342,10 @@
       "mode": "Thumb",
       "qualified_name": "RingBuffer::availableData",
       "relative_path": "functions/0x1a0e2.c",
-      "sha256": "93d997de012ab5672769627fd4edca5ac010085ddb568774da0d36db7e43362d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "50771533779713e6e0d5768e8f29dcf699574b587a979a2d8e8797c1e525e82b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 RingBuffer::availableData；返回处理结果"
     },
     {
       "address": "0x1a0ee",
@@ -3295,9 +3354,10 @@
       "mode": "Thumb",
       "qualified_name": "RingBuffer::availableDataBlockSize",
       "relative_path": "functions/0x1a0ee.c",
-      "sha256": "b837b95bce2bb12d6b69d41c2319dc80935e3e08855f3f9bc8545794fa740337",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f357f8a9151aa02a6003c29297364cfa8fe2d5b5da1046406296c8e0099ce1a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 RingBuffer::availableDataBlockSize；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1a106",
@@ -3316,9 +3376,10 @@
       "mode": "Thumb",
       "qualified_name": "RingBuffer::write",
       "relative_path": "functions/0x1a11c.c",
-      "sha256": "e37f451b3c4a1774ac1401b2cc77f0fc4d58b8da360f4264db18bcb9157cced2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66ffe962e0b3c0474c76e7ecf65e60c90683c983183ea0a50e4828eb78f388b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 RingBuffer::write、QByteArray::detach、memcpy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1a190",
@@ -3327,9 +3388,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::read",
       "relative_path": "functions/0x1a190.c",
-      "sha256": "661b032f3489645b6070e910d9c0cc90e5c1576357ad768a0714d3aa23288c38",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21e5466322d338b2832593f7cf217fe5dedd81b65aa38eeaf6b4b7dd777b18cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::read、RingBuffer::bytesOfDataInBuffer、SBORROW4、checkBytesReady、close；操作全局量 LAB_0001a268、LAB_0001a30e；根据条件分支处理"
     },
     {
       "address": "0x1a3c2",
@@ -3348,9 +3410,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::deviceReady",
       "relative_path": "functions/0x1a3c8.c",
-      "sha256": "2202c0089e7685fa0968c1feeb1564d16b09a8d44ba39a184f45404aaf5c1541",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "227fd5f5a62718dd5c0c33efac12b8413a3630b13520324f66f41c2a7ce99954",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::deviceReady、QMetaObject::cast、InputPrivate::trigger、read、checkBytesReady；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1a468",
@@ -3359,9 +3422,10 @@
       "mode": "Thumb",
       "qualified_name": "QMagicsoundAudioInput::userFeed",
       "relative_path": "functions/0x1a468.c",
-      "sha256": "7795e1a390dbc0a11978e7db81bc41e9a78572cd865a4d7b7b4c04b6e685c1bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3647f381cc42e585ebe460a4aa5614be5fd8fbb390dfdda1a9889dcd9a002f16",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::userFeed、checkBytesReady、deviceReady；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1a488",
@@ -3429,9 +3493,10 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x1a508.c",
-      "sha256": "e379760fad068fdcc10ec8be92f4ef33f4d1b39022f069476f5940575739e189",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ee994f7cbe73d7ae94d3b377d22948b98b72662b64a17557e2e7d7e157cec55",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QBasicAtomicOps<4>::deref<int>、ExclusiveAccess、hasExclusiveAccess；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1a522",
@@ -3460,9 +3525,10 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::assign<QObject>",
       "relative_path": "functions/0x1a548.c",
-      "sha256": "ad22cd4b4779ea7a1783aec17b919a04fec20860a689c4d1e4819a1321badce2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e489a0df716ee1bcdf060fde08dae276d793eeb28e3c6487f552d0d808801c8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QWeakPointer<QObject>& QWeakPointer<QObject>::assign<QObject>、QWeakPointer<QObject>::assign<QObject>、QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess、hasExclusiveAccess；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1a59c",
@@ -3470,9 +3536,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a59c.c",
-      "sha256": "ae2683b386eef9ea611936d5721510f33bb96f8d6eb01ee2120d0c2cebd63e9c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26d4606cba2e86e1067f57fbedabd3b21497a00d5fc0d15fbac3611009467e5e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release、__aeabi_atexit、operator_new；操作全局量 DAT_0002c378、DAT_0002c37c；根据条件分支处理"
     },
     {
       "address": "0x1a640",
@@ -3531,9 +3598,10 @@
       "mode": "Thumb",
       "qualified_name": "QAbstractAudioOutput::category",
       "relative_path": "functions/0x1a6cc.c",
-      "sha256": "4d5e8fd2379875b008ce453ce77dd5bedfedaec24edcb0cf817821c02c5a9842",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "97221b9f4554f60a298b1ba868524a8d50a13a10d21b22c2a2ae0f2f2d4943d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QAbstractAudioOutput::category；返回处理结果"
     },
     {
       "address": "0x1a6e0",
@@ -3601,9 +3669,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a7a4.c",
-      "sha256": "68e6ffb4c7a73f1edc40ccfbe8032832b580b8292c3416db0721c61d453de441",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77fa41525349e0a4a24c17481e505b5c47cfae23b0d0e7f02a52e865e64b3887",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMetaObject::activate、QMagicsoundAudioOutput::timerStart、QMagicsoundAudioOutput::timerStop、QMutexLocker::QMutexLocker、QMagicsoundAudioOutput::deviceReady；按多分支选择处理路径；读写参数对象字段"
     },
     {
       "address": "0x1a83c",
@@ -3671,9 +3740,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a928.c",
-      "sha256": "be0de7434b4c31e55f93ab73c4e3941c0be2ba5915202eedc373fa9429918b88",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff7bdeb882b8780772f94dba1dec2186f9b9d948fe910fe914614ce0d37ff302",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMagicsoundAudioInput::checkBytesReady、QMagicsoundAudioInput::deviceReady；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1a94c",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QRcode_encodeInput。
+// 功能：释放编码临时结构 B：对非空对象依次 free +0xc、+0x10、+0x1c 三个缓冲字段，再 free 结构体本身。
 // 名称：FUN_0017a176
 // 地址：0x17a176
 // 组件：libdashclustoractivity.so

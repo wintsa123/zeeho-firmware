@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 srand、QThreadStorageData::get 的调用。
+// 功能：实现 qsrand：处理相关业务逻辑；调用 FUN_414d9b8a、srand、QThreadStorageData::get、QThreadStorageData::set、operator_new，操作全局量 DAT_4178d198，根据条件分支处理，返回处理结果。
 // 名称：qsrand
 // 地址：0x414d9ef6
 // 组件：libQt5Core.so.5.3.2

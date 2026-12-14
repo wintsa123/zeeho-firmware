@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 m_signal_btSignalLevel、QMessageLogger::debug 的调用。
+// 功能：api_btphone_getSignalLevel，发出蓝牙信号等级信号 m_signal_btSignalLevel 并记录 str_signallevel 调试日志。
 // 名称：api_btphone_getSignalLevel
 // 地址：0x31848
 // 组件：libdashclustormodule.so

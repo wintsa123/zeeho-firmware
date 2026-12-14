@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：SetupPage 的 QSharedPointer 删除器：经虚表第 2 槽析构并删除对象。
 // 名称：deleter
 // 地址：0x6530c
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：按游标添加 int64 header：断言 headers 非空，构造 type=5 的 header 描述，用 FUN_00402c68 写大端 64 位值并 push_back。
 // 名称：aws_event_stream_add_int64_header_by_cursor
 // 地址：0x4046c0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：返回 std::string→std::string 的键提取器（_Select1st）引用，用于从哈希节点值 pair<std::string const,std::string> 中取出键。
 // 名称：_M_extract
 // 地址：0x3ce1e6
 // 组件：libaws-cpp-sdk-core.so

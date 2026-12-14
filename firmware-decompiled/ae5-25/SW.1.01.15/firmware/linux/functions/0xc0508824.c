@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 hash 算法是否实现 setkey：shash 类型直接检查 setkey 字段，其他类型与哨兵函数指针比较。
 // 名称：crypto_hash_alg_has_setkey
 // 地址：0xc0508824
 // 组件：Linux

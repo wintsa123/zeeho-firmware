@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f57ed8、FUN_00f57eac。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f57ed8、FUN_00f57eac、FUN_00f19ce4，使用字符串 "## Warning: Unknown environment variable type…"，并访问全局量 DAT_00f5e212，根据条件分支处理。
 // 名称：FUN_00f0e090
 // 地址：0xf0e090
 // 组件：U-Boot

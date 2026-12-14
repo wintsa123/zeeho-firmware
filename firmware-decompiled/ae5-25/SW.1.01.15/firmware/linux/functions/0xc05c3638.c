@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：取消接口授权：加设备锁，若接口已授权则清授权位、解锁接口自锁并强制解绑其驱动。
 // 名称：usb_deauthorize_interface
 // 地址：0xc05c3638
 // 组件：Linux

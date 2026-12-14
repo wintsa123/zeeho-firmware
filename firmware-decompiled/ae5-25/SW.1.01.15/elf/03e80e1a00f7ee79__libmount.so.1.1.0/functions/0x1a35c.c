@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_free_fs 的调用。
+// 功能：实现 mnt_unref_fs：处理相关业务逻辑；调用 mnt_free_fs，根据条件分支处理，读写参数对象字段。
 // 名称：mnt_unref_fs
 // 地址：0x1a35c
 // 组件：libmount.so.1.1.0

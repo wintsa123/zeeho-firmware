@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_ep_queue、warn_slowpath_fmt 的调用。
+// 功能：将 ep0 请求排队到 gadget 的 ep0 端点，成功后按请求属于 req/硬性请求之一置位 composite_dev 的 ep0 忙标志，未知请求则告警。
 // 名称：composite_ep0_queue.constprop.0
 // 地址：0xc05cf57c
 // 组件：Linux

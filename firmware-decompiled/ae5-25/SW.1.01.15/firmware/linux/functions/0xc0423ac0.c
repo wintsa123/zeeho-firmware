@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cap_capable 的调用。
+// 功能：判断 tracer 是否具备追踪权限：查看 tracer 的 cred，用 cap_capable 检查 CAP_SYS_PTRACE。
 // 名称：ptracer_capable
 // 地址：0xc0423ac0
 // 组件：Linux

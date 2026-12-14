@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41aeb148。
+// 功能：实现 inputDirection：处理相关业务逻辑；调用 QPlatformInputContext::inputDirection、FUN_41aeb148，返回处理结果。
 // 名称：inputDirection
 // 地址：0x41adac72
 // 组件：libQt5Gui.so.5.3.2

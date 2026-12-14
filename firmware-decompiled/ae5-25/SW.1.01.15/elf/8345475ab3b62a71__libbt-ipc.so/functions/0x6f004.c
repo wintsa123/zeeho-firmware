@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：向 GOEP/OBEX 请求添加 APPLICATION_PARAMETERS 头字段。
 // 名称：goep_client_header_add_application_parameters
 // 地址：0x6f004
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jent_measure_jitter 的调用。
+// 功能：Jitterentropy 无偏比特提取：循环调用两次 jent_measure_jitter，直到两次结果不同，以先出现的结果作为 0/1 输出。
 // 名称：jent_unbiased_bit
 // 地址：0xc0511c28
 // 组件：Linux

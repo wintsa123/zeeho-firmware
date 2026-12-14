@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：Ui_TimeCorrectionForm::retranslateUi：设置延时校正界面标题、Return 及 Center、Front L/Rear L/Front R/Rear R/Sub W.L 与 upDec/upAdd、flDec/flAdd、rlDec/rlAdd、frDec/frAdd、rrDec/rrAdd、downDec/downAdd 等 13 个标签和 12 个 SpIconButton 的按钮 ID。
 // 名称：retranslateUi
 // 地址：0x901b4
 // 组件：libsetupviews.so.1.0.0

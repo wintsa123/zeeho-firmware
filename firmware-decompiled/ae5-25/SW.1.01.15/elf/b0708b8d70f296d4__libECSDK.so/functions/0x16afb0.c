@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、mDNS_Lock_ 的调用。
+// 功能：实现 mDNSCoreMachineSleep：执行同步、等待或加解锁操作；调用 LogMsgWithLevel、s、mDNS_Lock_、mDNSCoreBeSleepProxyServer_internal、GetFirstActiveInterface，使用字符串 "Waking"，根据条件分支处理，包含循环遍历。
 // 名称：mDNSCoreMachineSleep
 // 地址：0x16afb0
 // 组件：libECSDK.so

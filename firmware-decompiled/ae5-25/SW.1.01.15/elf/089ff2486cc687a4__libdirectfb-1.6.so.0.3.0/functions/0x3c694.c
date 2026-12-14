@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_is_master、CoreGraphicsStateClient_Update 的调用。
+// 功能：实现 CoreGraphicsStateClient_DrawRectangles：处理相关业务逻辑；调用 dfb_core_is_master、CoreGraphicsStateClient_Update、DirectFB::IGraphicsState_Real::DrawRectangles、DirectFB::IGraphicsState_Requestor::DrawRectangles、dfb_gfxcard_drawrectangle，操作全局量 PTR_SetDrawingFlags_000b…
 // 名称：CoreGraphicsStateClient_DrawRectangles
 // 地址：0x3c694
 // 组件：libdirectfb-1.6.so.0.3.0

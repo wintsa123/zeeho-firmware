@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、inode_newsize_ok_part_0 的调用。
+// 功能：属性修改前的权限与合法性检查：按 ATTR_SIZE 校验新大小（inode_newsize_ok）、ATTR_MODE 需属主/CAP_FOWNER、ATTR_UID/GID 校验属主与组权限、ATTR_KILL_SUID/SGID 走 cap_inode_killpriv，成功返回 0。
 // 名称：setattr_prepare
 // 地址：0xc04a3d4c
 // 组件：Linux

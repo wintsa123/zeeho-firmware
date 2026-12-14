@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qRound、xposConvert2Volume 的调用。
+// 功能：鼠标拖动滑块：取事件 X 坐标换算音量，与当前值不同时更新滑块值。
 // 名称：mouseMoveEvent
 // 地址：0x41ea62b8
 // 组件：libcomviews.so.1.0.0

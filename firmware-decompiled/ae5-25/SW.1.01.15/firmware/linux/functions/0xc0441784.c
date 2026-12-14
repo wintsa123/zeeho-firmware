@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：解析双 cell 中断说明符：第一 cell 为 hwirq，第二 cell 为触发标志，并校验处理结果
 // 名称：irq_domain_xlate_twocell
 // 地址：0xc0441784
 // 组件：Linux

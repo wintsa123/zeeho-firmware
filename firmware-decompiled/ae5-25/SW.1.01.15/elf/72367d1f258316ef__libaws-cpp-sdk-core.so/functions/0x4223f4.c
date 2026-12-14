@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：查询 HTTP 连接是否允许发起新请求：断言后调用 vtable 槽 +0x44 返回。
 // 名称：aws_http_connection_new_requests_allowed
 // 地址：0x4223f4
 // 组件：libaws-cpp-sdk-core.so

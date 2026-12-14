@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flush_dcache_page、__get_locked_pte 的调用。
+// 功能：把单个 struct page 插入 VMA 指定地址：校验页对齐、VMA 范围与 VM_MIXEDMAP 标志、pfn 与页一致性，加锁确认 PTE 为空后 set_pte_at 并返回 0/错误。
 // 名称：insert_page
 // 地址：0xc047ba88
 // 组件：Linux

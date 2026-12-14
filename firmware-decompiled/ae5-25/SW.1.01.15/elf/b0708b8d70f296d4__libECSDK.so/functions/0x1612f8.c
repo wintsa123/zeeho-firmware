@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNSRandom、debugf_ 的调用。
+// 功能：实现 mDNS_NewMessageID：输出日志或调试信息；调用 mDNSRandom、debugf_，使用字符串 "mDNS_NewMessageID: %5d"，并访问全局量 LAB_00161304，根据条件分支处理。
 // 名称：mDNS_NewMessageID
 // 地址：0x1612f8
 // 组件：libECSDK.so

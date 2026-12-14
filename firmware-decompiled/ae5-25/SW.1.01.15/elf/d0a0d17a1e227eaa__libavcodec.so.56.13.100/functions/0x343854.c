@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_005c9214 是否为空。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_log、abort、close、av_lockmgr_register、FUN_003437d8，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 DAT_005c9214，根据条件分支处理。
 // 名称：FUN_00343854
 // 地址：0x343854
 // 组件：libavcodec.so.56.13.100

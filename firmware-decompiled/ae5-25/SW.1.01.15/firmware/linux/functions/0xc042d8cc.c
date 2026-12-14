@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on、mutex_lock 的调用。
+// 功能：CPU 离线回调：向该 CPU 排队解绑工作并 flush_work，等待池管理者处理完解绑，避免 work 滞留在离线 CPU。
 // 名称：workqueue_offline_cpu
 // 地址：0xc042d8cc
 // 组件：Linux

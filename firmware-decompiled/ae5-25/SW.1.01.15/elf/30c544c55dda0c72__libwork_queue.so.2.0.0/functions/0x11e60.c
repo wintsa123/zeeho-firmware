@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、AccThread::setPriority 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 service_utils::AccWorkQueue::start、operator_new__、AccThread::setPriority、AccThread::start，操作全局量 PTR__AccWorkQueueThread_00022ed4，根据条件分支处理，包含循环遍历。
 // 名称：start
 // 地址：0x11e60
 // 组件：libwork_queue.so.2.0.0

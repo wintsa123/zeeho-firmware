@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_mfree 的调用。
+// 功能：实现 _halmac_mfree：处理相关业务逻辑；调用 _rtw_mfree。
 // 名称：_halmac_mfree
 // 地址：0xb4b3c
 // 组件：8733bs.ko

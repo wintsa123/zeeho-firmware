@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00022ea8。
+// 功能：实现 errorName：输出日志或调试信息；调用 QDBusMessage::errorName、FUN_00022ea8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：errorName
 // 地址：0x2c5d8
 // 组件：libQt5DBus.so.5.3.2

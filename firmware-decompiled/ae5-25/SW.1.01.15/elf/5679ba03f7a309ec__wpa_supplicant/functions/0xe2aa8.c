@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、FUN_000204c8、FUN_000252c2、FUN_000eb314、__errno_location，使用字符串 "%s.sta%d"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000e2aa8
 // 地址：0xe2aa8
 // 组件：wpa_supplicant

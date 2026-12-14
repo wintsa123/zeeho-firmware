@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018b1fc。
+// 功能：实现 GetBucketCors：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetBucketCors、FUN_0017cf3a、FUN_0018b1fc，返回处理结果。
 // 名称：GetBucketCors
 // 地址：0x17009a
 // 组件：libalibabacloud-oss-cpp-sdk.so

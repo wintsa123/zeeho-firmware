@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 directfbwm_default：处理相关业务逻辑；使用字符串 "default"，并访问全局量 LAB_00011708。
 // 名称：directfbwm_default
 // 地址：0x119a8
 // 组件：libdirectfbwm_default.so

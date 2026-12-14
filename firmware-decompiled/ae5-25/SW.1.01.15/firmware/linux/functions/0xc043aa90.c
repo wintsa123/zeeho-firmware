@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__down_timeout 的调用。
+// 功能：带超时获取信号量：快路径失败后把超时 jiffies 传给 __down_timeout，超时返回 -ETIME。
 // 名称：down_timeout
 // 地址：0xc043aa90
 // 组件：Linux

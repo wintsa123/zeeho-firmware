@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：D-cache 清理辅助函数：与 cpu_v7_dcache_clean_area 相同的按行清理循环
 // 名称：FUN_c0414f2c
 // 地址：0xc0414f2c
 // 组件：Linux

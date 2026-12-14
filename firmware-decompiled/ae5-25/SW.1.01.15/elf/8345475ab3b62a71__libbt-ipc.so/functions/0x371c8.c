@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、get_fifo_instance 的调用。
+// 功能：按 IAP/AAP 状态位选择 FIFO 通道（0xe/0x10）写入待发数据并发送 AT+IAPSEND 或 AT+AAPSEND，容量不足或状态无效时返回 1。
 // 名称：BTRfcommMgr_sendData
 // 地址：0x371c8
 // 组件：libbt-ipc.so

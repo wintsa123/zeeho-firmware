@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、klist_init 的调用。
+// 功能：注册 class：分配 class_private，初始化类接口链表、kset、互斥锁与 kobject 名称，注册 kset 并逐个创建 class_attrs 中的属性文件。
 // 名称：__class_register
 // 地址：0xc0585f88
 // 组件：Linux

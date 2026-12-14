@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty 的调用。
+// 功能：判断凭据是否为空：access key 与 secret key 两个字符串均为空时返回真。
 // 名称：IsEmpty
 // 地址：0x3a40a0
 // 组件：libaws-cpp-sdk-core.so

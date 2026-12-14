@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment、Extension::Clear 的调用。
+// 功能：实现 Clear：清理、释放相关资源或注销对象；调用 google::protobuf::internal::ExtensionSet::Clear、std::_Rb_tree_increment、Extension::Clear，包含循环遍历，返回处理结果。
 // 名称：Clear
 // 地址：0x1dbf8
 // 组件：libprotobuf-lite.so.8.0.0

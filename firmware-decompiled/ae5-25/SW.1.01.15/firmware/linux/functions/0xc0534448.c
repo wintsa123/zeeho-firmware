@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip4_string、string 的调用。
+// 功能：IPv4 地址转换：把指针指向的 in_addr 格式化为点分十进制字符串
 // 名称：ip4_addr_string
 // 地址：0xc0534448
 // 组件：Linux

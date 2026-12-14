@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_idle_timeout_extend_short、CH_DataTxBasic 的调用。
+// 功能：实现 CID_DataWriteReq：设置、写入或发送数据；调用 dm_acl_idle_timeout_extend_short、CH_DataTxBasic、FLOW_DataWrite、L2CA_DataWriteCfm、__stack_chk_fail，操作全局量 LAB_0026ebc4、LAB_0026eba0，根据条件分支处理，读写参数对象字段。
 // 名称：CID_DataWriteReq
 // 地址：0x26eb74
 // 组件：libGbtsTask.so

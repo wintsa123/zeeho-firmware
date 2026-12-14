@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、qNormalizeRadii 的调用。
+// 功能：实现 qDrawBorder：处理相关业务逻辑；调用 VectorSignedToFloat、qNormalizeRadii、FUN_41b65c52、QBrush::QBrush、FUN_41b66428，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：qDrawBorder
 // 地址：0x41b66b54
 // 组件：libQt5Gui.so.5.3.2

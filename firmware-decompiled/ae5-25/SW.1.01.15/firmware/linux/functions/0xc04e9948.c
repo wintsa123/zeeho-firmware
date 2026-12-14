@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：填充 upper 路径：令 path 指向 overlay 的 upper 挂载与 ovl_entry 中保存的 upper dentry。
 // 名称：ovl_path_upper
 // 地址：0xc04e9948
 // 组件：Linux

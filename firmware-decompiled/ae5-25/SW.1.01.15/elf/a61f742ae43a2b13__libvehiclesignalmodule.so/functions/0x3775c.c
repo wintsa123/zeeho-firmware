@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_3 分派处理分支。
+// 功能：目录上传任务闭包的管理函数：按操作码设置 vtable 0x5bbbc、以 FUN_0003767c 克隆 0x58 字节对象或经 FUN_00034d5e 销毁。
 // 名称：FUN_0003775c
 // 地址：0x3775c
 // 组件：libvehiclesignalmodule.so

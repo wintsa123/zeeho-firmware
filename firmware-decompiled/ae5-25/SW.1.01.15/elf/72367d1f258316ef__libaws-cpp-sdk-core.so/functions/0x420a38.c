@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_init、aws_signing_result_clean_up 的调用。
+// 功能：初始化签名结果：清零 12 字节结构并保存分配器，初始化普通属性表（10 桶、字符串键和字符串值销毁）与属性列表表（值类型 8 字节、自定义销毁回调 FUN_004209c5），任一失败清理返回 -1。
 // 名称：aws_signing_result_init
 // 地址：0x420a38
 // 组件：libaws-cpp-sdk-core.so

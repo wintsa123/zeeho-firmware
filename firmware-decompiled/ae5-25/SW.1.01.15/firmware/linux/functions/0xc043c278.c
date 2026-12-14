@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：devkmsg 轮询：注册等待队列后比较用户读取序号与日志序号，返回 EPOLLIN|EPOLLRDNORM 等可读掩码，无新日志返回 0。
 // 名称：devkmsg_poll
 // 地址：0xc043c278
 // 组件：Linux

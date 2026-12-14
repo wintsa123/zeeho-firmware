@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT_GL_SemaphoreTake、logsystem_get_level 的调用。
+// 功能：实现 BT_NVM_FS_Read：查询、读取或获取所需数据；调用 BT_GL_SemaphoreTake、logsystem_get_level、puts、FUN_00011140、open64，使用字符串 "[Bt_Stack][BT_NVMFS]dSize = 0 or pBuffer null"，并访问全局量 DAT_00022080，根据条件分支处理。
 // 名称：BT_NVM_FS_Read
 // 地址：0x10c00
 // 组件：libbt_storage.so

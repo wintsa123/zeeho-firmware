@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：激活 blkcg 策略：调用 blk_queue_bypass_start 隔离队列，遍历所有 blkcg/blkg 分配并初始化该策略的 pd，失败回滚，最后 bypass_end。
 // 名称：blkcg_activate_policy
 // 地址：0xc052af30
 // 组件：Linux

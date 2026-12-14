@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_is_band_support、rtw_regsty_get_target_tx_power 的调用。
+// 功能：实现 phy_store_target_tx_power：设置、写入或发送数据；调用 hal_is_band_support、rtw_regsty_get_target_tx_power、FUN_0009d174、printk，使用字符串 "%s%sRTW: %s invalid RateSection:%d in %sG, Rf…"，并访问全局量 LAB_0009d40a，根据条件分支处理。
 // 名称：phy_store_target_tx_power
 // 地址：0x9d24c
 // 组件：8733bs.ko

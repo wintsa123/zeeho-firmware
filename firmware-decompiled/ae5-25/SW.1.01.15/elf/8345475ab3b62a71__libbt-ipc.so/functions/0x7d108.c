@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 < 0x10。
+// 功能：分配 SBC 剩余 bitpool 位：若当前子带位数小于 16，则加 1 并减少 1 位剩余预算。
 // 名称：allocExcessBits
 // 地址：0x7d108
 // 组件：libbt-ipc.so

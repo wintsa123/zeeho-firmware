@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_by_index_rcu 的调用。
+// 功能：按设备索引查找并返回其 inet_dev（IPv4 配置）指针，未找到设备返回 NULL。
 // 名称：inetdev_by_index
 // 地址：0xc0677b4c
 // 组件：Linux

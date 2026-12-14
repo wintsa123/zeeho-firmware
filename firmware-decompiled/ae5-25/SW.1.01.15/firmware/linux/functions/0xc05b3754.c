@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SPI 总线的读取路径（spi_nand_read_by_dma），调用 spi_nand_trigger_and_wait_dma。
+// 功能：通过 DMA 执行 SPI NAND 读：按操作码设置命令、地址、长度、时序与 DMA 描述符寄存器，调用触发等待函数返回结果。
 // 名称：spi_nand_read_by_dma
 // 地址：0xc05b3754
 // 组件：Linux

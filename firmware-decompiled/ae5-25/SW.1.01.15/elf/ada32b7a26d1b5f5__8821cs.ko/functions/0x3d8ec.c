@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、ratetbl2rateset 的调用。
+// 功能：实现 get_rate_set：查询、读取或获取所需数据；调用 _rtw_memset、ratetbl2rateset、_rtw_memcpy，读写参数对象字段。
 // 名称：get_rate_set
 // 地址：0x3d8ec
 // 组件：8821cs.ko

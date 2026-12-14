@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000192b0。
+// 功能：实现 wpa_hexdump_ascii_key：处理相关业务逻辑；调用 FUN_000192b0，根据条件分支处理。
 // 名称：wpa_hexdump_ascii_key
 // 地址：0x194ec
 // 组件：libwpa_cli.so

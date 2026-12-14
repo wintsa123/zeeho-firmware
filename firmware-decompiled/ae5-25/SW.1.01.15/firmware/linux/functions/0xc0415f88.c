@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、translate_va_to_pa 的调用。
+// 功能：GP cache 控制 ioctl：处理缓存刷/失效与回写请求，校验用户参数后按地址执行 DMA cache 操作
 // 名称：gp_cache_ioctl
 // 地址：0xc0415f88
 // 组件：Linux

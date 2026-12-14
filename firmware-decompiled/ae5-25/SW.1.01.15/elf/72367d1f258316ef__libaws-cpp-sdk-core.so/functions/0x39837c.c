@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get 的调用。
+// 功能：从上下文取 HttpClient(+0x2c) 与读写限流器，调用 MakeRequest 虚函数发起请求并返回响应 Outcome。
 // 名称：FUN_0039837c
 // 地址：0x39837c
 // 组件：libaws-cpp-sdk-core.so

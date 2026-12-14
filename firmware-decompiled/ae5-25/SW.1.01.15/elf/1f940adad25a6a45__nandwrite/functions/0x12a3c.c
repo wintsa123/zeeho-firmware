@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000125d4、ioctl、__errno_location、fprintf、d，使用字符串 "%s: error!: %s ioctl failed for eraseblock %d…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00012a3c
 // 地址：0x12a3c
 // 组件：nandwrite

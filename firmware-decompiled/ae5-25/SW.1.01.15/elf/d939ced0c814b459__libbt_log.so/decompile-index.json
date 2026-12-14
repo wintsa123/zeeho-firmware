@@ -9,7 +9,7 @@
     "external": 4,
     "entries": 14,
     "functions": 10,
-    "unconfirmed": 1,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -87,9 +87,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10400.c",
-      "sha256": "28717e18c539a994df4702e0547b2d56afaeec63ae89b614cc4c2007acca221f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8c4888776679590059c800a9816fccce744393e7799a31ea39ee1fca45cd2d39",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00021028；返回处理结果"
     },
     {
       "address": "0x10410",

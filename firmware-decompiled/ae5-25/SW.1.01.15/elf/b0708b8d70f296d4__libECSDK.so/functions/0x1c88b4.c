@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_KEY_new、EC_KEY_copy 的调用。
+// 功能：实现 EC_KEY_dup：处理相关业务逻辑；调用 EC_KEY_new、EC_KEY_copy、EC_KEY_free，根据条件分支处理，返回处理结果。
 // 名称：EC_KEY_dup
 // 地址：0x1c88b4
 // 组件：libECSDK.so

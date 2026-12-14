@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_avctp_controller_can_perform_operation、lib_avctp_controller_disconnect 的调用。
+// 功能：执行 AVRCP 控制器操作：按操作码分派播放/暂停/停止/切歌/音量/查询播放状态/设置随机与重复模式等 AVCTP 控制器调用。
 // 名称：avrcp_ct_perform_operation
 // 地址：0x47470
 // 组件：libbt-ipc.so

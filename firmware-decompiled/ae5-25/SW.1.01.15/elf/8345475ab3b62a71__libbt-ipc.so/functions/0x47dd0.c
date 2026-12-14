@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_avctp_controller_unregister_service、lib_avctp_controller_register_service 的调用。
+// 功能：注册/注销 AVRCP 控制器 AVCTP 服务：按参数登记服务并保存句柄。
 // 名称：avrcp_ct_service_regiser
 // 地址：0x47dd0
 // 组件：libbt-ipc.so

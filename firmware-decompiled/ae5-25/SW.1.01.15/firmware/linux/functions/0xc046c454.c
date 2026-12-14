@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pagevec_lru_move_fn、disableIRQinterrupts 的调用。
+// 功能：排空本 CPU 的 per-cpu LRU pagevec：依次处理 lru_add、lru_deactivate、lru_rotate 等缓存链表。
 // 名称：lru_add_drain_cpu
 // 地址：0xc046c454
 // 组件：Linux

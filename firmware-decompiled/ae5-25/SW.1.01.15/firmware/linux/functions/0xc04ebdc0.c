@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_dir_reset、iterate_dir 的调用。
+// 功能：overlay 目录遍历：无合并标志时直接 iterate_dir 到真实目录；否则按需构建带版本校验的目录缓存（ovl_dir_read_merged 或复用已有缓存），再把可见条目逐项填入 dir_context，跳过 whiteout。
 // 名称：ovl_iterate
 // 地址：0xc04ebdc0
 // 组件：Linux

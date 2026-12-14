@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_file_llseek_size 的调用。
+// 功能：不支持 SEEK_END 的 llseek 包装：whence<2 时调用 generic_file_llseek_size，其余返回 -EINVAL
 // 名称：no_seek_end_llseek
 // 地址：0xc04922e0
 // 组件：Linux

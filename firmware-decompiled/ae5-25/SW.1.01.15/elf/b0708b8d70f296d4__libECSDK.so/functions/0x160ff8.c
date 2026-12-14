@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeconstructServiceName、IncrementLabelSuffix 的调用。
+// 功能：实现 mDNS_RenameAndReregisterService：处理相关业务逻辑；调用 DeconstructServiceName、IncrementLabelSuffix、SameDomainName、debugf_、service，使用字符串 "%##s service (domain %##s) renamed from "%#s"…"，并访问全局量 DAT_002bc90c，根据条件分支处理。
 // 名称：mDNS_RenameAndReregisterService
 // 地址：0x160ff8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_alloc、std::__detail::_List_node_base::_M_hook 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00073c70、operator_new、FUN_00044cac、FUN_00044d94、webrtc::Config::identifier<webrtc::Intelligibility>，操作全局量 PTR_FUN_000af1d8、LAB_000457bc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00045058
 // 地址：0x45058
 // 组件：gocsdk

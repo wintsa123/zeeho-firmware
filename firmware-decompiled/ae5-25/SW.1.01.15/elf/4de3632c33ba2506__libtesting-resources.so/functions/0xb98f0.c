@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ios_base::setf 的调用。
+// 功能：为 ios_base 设置 uppercase 格式标志。
 // 名称：uppercase
 // 地址：0xb98f0
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigfillset、pthread_sigmask 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 sigfillset、pthread_sigmask。
 // 名称：FUN_422033bc
 // 地址：0x422033bc
 // 组件：librt-2.30.so

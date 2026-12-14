@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_fatal_assert_library_initialized、aws_logger_get 的调用。
+// 功能：创建 HTTP 连接管理器：校验 options/socket_options 非空、max_connections 非零且 TLS 与 HTTP/2 prior-knowledge 不并存，分配 0xf8 字节结构，初始化互斥量、引用计数、连接链表与字段，复制 host/TLS 选项/HTTP2 settings/代理配置，acquire bootstrap 并初始化工作结构，失败销毁返回空。
 // 名称：aws_http_connection_manager_new
 // 地址：0x426730
 // 组件：libaws-cpp-sdk-core.so

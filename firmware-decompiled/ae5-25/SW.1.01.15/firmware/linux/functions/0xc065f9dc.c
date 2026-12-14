@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jiffies_to_usecs、minmax_running_min 的调用。
+// 功能：更新最小 RTT 滑动窗口估计，将当前 RTT 样本纳入 minmax 运行统计。
 // 名称：tcp_update_rtt_min
 // 地址：0xc065f9dc
 // 组件：Linux

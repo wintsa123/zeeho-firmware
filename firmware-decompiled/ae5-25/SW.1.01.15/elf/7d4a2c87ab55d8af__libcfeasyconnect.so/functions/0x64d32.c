@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QString 的调用。
+// 功能：BaseWidget::appCallComing：将来电的两个 QString 参数各自增加引用计数后，经仪表对象虚表 +0x118 槽转交来电信息，随后析构临时 QString。
 // 名称：appCallComing
 // 地址：0x64d32
 // 组件：libcfeasyconnect.so

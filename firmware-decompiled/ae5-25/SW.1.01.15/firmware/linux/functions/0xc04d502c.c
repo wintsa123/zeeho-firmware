@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的初始化路径（squashfs_page_actor_init_special），调用 kmem_cache_alloc。
+// 功能：分配并初始化直接映射模式的页 actor：设置页数组、页数、长度和 direct_first_page/direct_next_page/direct_finish_page 回调。
 // 名称：squashfs_page_actor_init_special
 // 地址：0xc04d502c
 // 组件：Linux

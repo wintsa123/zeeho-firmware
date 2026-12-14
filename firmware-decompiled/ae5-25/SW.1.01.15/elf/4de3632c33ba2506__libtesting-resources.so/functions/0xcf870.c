@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 unique_ptr<ThreadLocal<vector<TraceInfo>>::ValueHolderFactory> 的内部元组取出第二项删除器并返回其引用。
 // 名称：_M_deleter
 // 地址：0xcf870
 // 组件：libtesting-resources.so

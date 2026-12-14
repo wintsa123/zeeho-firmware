@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_bytes_per_sample、av_sample_fmt_is_planar 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_get_bytes_per_sample、av_sample_fmt_is_planar、FUN_0003fe9c，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_0003ffb8
 // 地址：0x3ffb8
 // 组件：libavfilter.so.5.2.103

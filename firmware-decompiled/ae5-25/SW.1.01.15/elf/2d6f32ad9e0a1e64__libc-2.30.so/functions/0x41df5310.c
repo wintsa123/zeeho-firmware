@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort、dcgettext 的调用。
+// 功能：实现 regerror：中止执行流程或报告断言失败；调用 abort、dcgettext、strlen、memcpy，使用字符串 "Success"，并访问全局量 DAT_41e3fc74，根据条件分支处理。
 // 名称：regerror
 // 地址：0x41df5310
 // 组件：libc-2.30.so

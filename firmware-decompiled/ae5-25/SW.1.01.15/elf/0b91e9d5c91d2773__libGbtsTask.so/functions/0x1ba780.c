@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBslFindBdAddrIndex、CsrMessageQueuePop 的调用。
+// 功能：实现 CsrBtBslXStateCancelConnectReqHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtBslFindBdAddrIndex、CsrMessageQueuePop、CsrMessageQueuePush、CsrBtBdAddrEq、CsrPmemFree，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtBslXStateCancelConnectReqHandler
 // 地址：0x1ba780
 // 组件：libGbtsTask.so

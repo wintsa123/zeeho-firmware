@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_hw_register_mux_table），调用 kmem_cache_alloc、clk_hw_register。
+// 功能：注册 mux 时钟 hw：校验位宽，分配结构填 reg/shift/width/table/flags，按是否带 table 选择 mux ops，调用 clk_hw_register
 // 名称：clk_hw_register_mux_table
 // 地址：0xc05501f4
 // 组件：Linux

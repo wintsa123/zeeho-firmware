@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：FUN_000e6f86(int*)：Qt 引用计数对象析构辅助；先对 param_1+4 原子递减，归零则调用 param_1[2] 处回调；再对 param_1 原子递减，归零则 operator_delete 释放对象。
 // 名称：FUN_000e6f86
 // 地址：0xe6f86
 // 组件：libdashclustoractivity.so

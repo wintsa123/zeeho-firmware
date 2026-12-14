@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、rtw_ch2freq 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 _rtw_memset、rtw_ch2freq、rtw_get_center_ch、__ieee80211_get_channel、warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8821cs/os_dep/linux/io…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007aca8
 // 地址：0x7aca8
 // 组件：8821cs.ko

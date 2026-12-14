@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、HintPreloadData 的调用。
+// 功能：把 inode 关联到 dentry 并处理目录 alias：若 inode 为目录且已有 alias，则尝试把它 splice 到本 dentry（必要时 __d_move 搬移），处理 DCACHE_DISCONNECTED 与 rename 锁竞争，失败时 iput 释放 inode。
 // 名称：d_splice_alias
 // 地址：0xc04a12a0
 // 组件：Linux

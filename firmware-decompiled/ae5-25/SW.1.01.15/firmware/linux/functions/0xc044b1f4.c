@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calc_global_load、update_wall_time 的调用。
+// 功能：推进墙上时间与时序统计：递增 xtime 序列计数、更新 jiffies 和全局负载，然后调用 update_wall_time 完成基于时钟源的墙上时间累积。
 // 名称：xtime_update
 // 地址：0xc044b1f4
 // 组件：Linux

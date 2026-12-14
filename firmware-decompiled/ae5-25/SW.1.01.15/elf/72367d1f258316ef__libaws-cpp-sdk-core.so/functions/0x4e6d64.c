@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 1.3 密钥与导出器：计算当前握手记录哈希摘要；先检查 param_1 是否为空；主要调用 FUN_00514cf8、FUN_0050e5c2、FUN_004f3c00、FUN_004ab692；返回计算结果或状态码。
 // 名称：FUN_004e6d64
 // 地址：0x4e6d64
 // 组件：libaws-cpp-sdk-core.so

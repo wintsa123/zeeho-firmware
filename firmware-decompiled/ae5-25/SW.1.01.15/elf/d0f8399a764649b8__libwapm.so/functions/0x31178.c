@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 WebRtcAgc_SpeakerInactiveCtrl：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x188、0x9c4、0x5dc。
 // 名称：WebRtcAgc_SpeakerInactiveCtrl
 // 地址：0x31178
 // 组件：libwapm.so

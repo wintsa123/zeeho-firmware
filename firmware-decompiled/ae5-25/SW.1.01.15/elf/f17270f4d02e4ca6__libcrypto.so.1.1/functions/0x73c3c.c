@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_object_size、ASN1_put_object 的调用。
+// 功能：实现 ASN1_item_ex_i2d：处理相关业务逻辑；调用 block、FUN_00073944、FUN_00073f60、FUN_000760a0、FUN_000762a0，操作全局量 LAB_00073d32、LAB_00073dfc，按多分支选择处理路径，包含循环遍历。
 // 名称：ASN1_item_ex_i2d
 // 地址：0x73c3c
 // 组件：libcrypto.so.1.1

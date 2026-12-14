@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sws_freeVec、av_free 的调用。
+// 功能：实现 sws_freeFilter：清理、释放相关资源或注销对象；调用 sws_freeVec、av_free，根据条件分支处理。
 // 名称：sws_freeFilter
 // 地址：0x40bc8
 // 组件：libswscale.so.3.1.101

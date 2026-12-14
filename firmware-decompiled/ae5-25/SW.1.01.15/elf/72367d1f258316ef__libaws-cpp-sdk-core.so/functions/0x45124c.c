@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_find、aws_fatal_assert 的调用。
+// 功能：在 HPACK 头表中按名称/值搜索匹配条目索引，支持仅名称查找并维护反向索引
 // 名称：aws_hpack_find_index
 // 地址：0x45124c
 // 组件：libaws-cpp-sdk-core.so

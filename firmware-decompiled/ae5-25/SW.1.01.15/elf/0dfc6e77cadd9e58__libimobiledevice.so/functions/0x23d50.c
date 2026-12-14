@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 restored_reboot：处理相关业务逻辑；调用 plist_new_dict、FUN_00023764、plist_new_string、plist_dict_set_item、restored_send，使用字符串 "Reboot"，根据条件分支处理，读写参数对象字段。
 // 名称：restored_reboot
 // 地址：0x23d50
 // 组件：libimobiledevice.so

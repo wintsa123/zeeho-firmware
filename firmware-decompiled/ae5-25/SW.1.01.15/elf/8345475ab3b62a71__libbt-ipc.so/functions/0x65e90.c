@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_controller_connection_for_bd_addr、avrcp_get_next_cid 的调用。
+// 功能：建立 AVBP 浏览信道：完成地址检查后分配 CID，以 ERTM 模式连接 PSM 0x1b 并置连接状态。
 // 名称：lib_avbp_ct_connect
 // 地址：0x65e90
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_CsrQueueMsgTake、driver_CsrPmemFree 的调用。
+// 功能：实现 CsrH4Deinitialize：处理相关业务逻辑；调用 FUN_0002a3e0、driver_CsrQueueMsgTake、driver_CsrPmemFree、CsrH4Event，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrH4Deinitialize
 // 地址：0x2a468
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_fragment、config_item_get 的调用。
+// 功能：处理 configfs mkdir：解析 "name type" 参数，按类型查找或新分配 config_item，try_module_get 取模块，调用其 make_item 或默认组创建，link_obj 登记，失败 unlink_obj 并释放。
 // 名称：configfs_mkdir
 // 地址：0xc04d0fa0
 // 组件：Linux

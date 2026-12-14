@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 getUsbCertificationSetting：查询、读取或获取所需数据；调用 usb::BnUsbManager::getUsbCertificationSetting，返回处理结果。
 // 名称：getUsbCertificationSetting
 // 地址：0x28bca
 // 组件：libusb_common.so.2.9.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 default_error_condition：输出日志或调试信息；调用 std::error_code::default_error_condition，返回处理结果。
 // 名称：default_error_condition
 // 地址：0x41cbb0a8
 // 组件：libstdc++.so.6.0.28

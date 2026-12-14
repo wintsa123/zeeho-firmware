@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockFace、FT_Set_Transform 的调用。
+// 功能：实现 getUnscaledGlyph：查询、读取或获取所需数据；调用 QFontEngineFT::getUnscaledGlyph、lockFace、FT_Set_Transform、FT_Load_Glyph、FUN_0001bbec，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：getUnscaledGlyph
 // 地址：0x1bdac
 // 组件：libqoffscreen.so

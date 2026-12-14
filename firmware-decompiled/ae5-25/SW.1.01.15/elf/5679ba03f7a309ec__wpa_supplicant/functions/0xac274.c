@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 3 写入 param_4 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ae5a8、FUN_000c5680、FUN_000204c8、packet、FUN_00020f40，使用字符串 "SSL: Invalid TLS message: no Flags octet incl…"，并访问全局量 LAB_000ac2b0，根据条件分支处理。
 // 名称：FUN_000ac274
 // 地址：0xac274
 // 组件：wpa_supplicant

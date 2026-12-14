@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_timer_key 的调用。
+// 功能：初始化网络设备调度器：把设备根 qdisc 及各发送队列 qdisc/qdisc_sleeping 设为 noop_qdisc，初始化看门狗定时器（回调 dev_watchdog、数据为 net_device）。
 // 名称：dev_init_scheduler
 // 地址：0xc063e18c
 // 组件：Linux

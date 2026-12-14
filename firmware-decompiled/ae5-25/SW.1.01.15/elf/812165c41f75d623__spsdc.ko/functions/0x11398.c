@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、DataSynchronizationBarrier 的调用。
+// 功能：实现 timeout_timer_func：执行同步、等待或加解锁操作；调用 disableIRQinterrupts、DataSynchronizationBarrier、printk、FUN_00010c9c、add_timer，使用字符串 "SPSDC [DEBUG] %s: sd_state %x "，并访问全局量 DAT_00013904，根据条件分支处理。
 // 名称：timeout_timer_func
 // 地址：0x11398
 // 组件：spsdc.ko

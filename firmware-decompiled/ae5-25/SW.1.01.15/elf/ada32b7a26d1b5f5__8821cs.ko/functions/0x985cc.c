@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、printk 的调用。
+// 功能：实现 GetHalDefVar：查询、读取或获取所需数据；调用 rtw_get_stainfo、printk、HAL_DEF_VARIABLE、rtw_halmac_get_page_size、s，使用字符串 "%s%sRTW: %s: [WARNING] HAL_DEF_VARIABLE(%d) n…"，按多分支选择处理路径，读写参数对象字段。
 // 名称：GetHalDefVar
 // 地址：0x985cc
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_REQ_get_attr_by_NID、X509_REQ_get_attr 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_REQ_get_attr_by_NID、X509_REQ_get_attr、X509_ATTRIBUTE_get0_type、ASN1_TYPE_get、X509_ATTRIBUTE_get0_data，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000b288a
 // 地址：0xb288a
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 _Destroy_aux<false>::__destroy 逐个析构 vector<double> 元素。
 // 名称：_Destroy<std::vector<double,std::allocator<double>>*>
 // 地址：0xca8b0
 // 组件：libtesting-resources.so

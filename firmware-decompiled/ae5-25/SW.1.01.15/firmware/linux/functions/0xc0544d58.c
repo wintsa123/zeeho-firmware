@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc 的调用。
+// 功能：初始化 sbitmap：校验 depth 合法性、计算字数并用 __kmalloc 分配位图、按 round_robin 标志设轮转粒度，失败返回 -EINVAL/-ENOMEM。
 // 名称：sbitmap_init_node
 // 地址：0xc0544d58
 // 组件：Linux

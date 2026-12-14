@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_ssl_transform_free、mbedtls_ssl_session_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 mbedtls_ssl_transform_free、mbedtls_ssl_session_free、mbedtls_ssl_handshake_free、mbedtls_calloc、mbedtls_ssl_session_init，使用字符串 "external/mbedtls/library/ssl_tls.c"，并访问全局量 LAB_00027bac，根据条件分支处理。
 // 名称：FUN_00027b6a
 // 地址：0x27b6a
 // 组件：libaiot.so

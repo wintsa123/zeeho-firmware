@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、DataMemoryBarrier 的调用。
+// 功能：实现 releaseNextThread：清理、释放相关资源或注销对象；调用 block、CarbitECSDK::DataService::releaseNextThread、pthread_mutex_lock、std::__throw_system_error、DataMemoryBarrier，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：releaseNextThread
 // 地址：0xfb254
 // 组件：libECSDK.so

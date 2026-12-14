@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的初始化路径（tty_port_init），调用 __memzero、tty_buffer_init、__init_waitqueue_head。
+// 功能：初始化 tty_port：清零 0xa8 字节结构，初始化 tty_buffer、open_wait/delta_msr_wait 等待队列与 mutex，设置 close_delay=50、closing_wait=3000、引用计数=1
 // 名称：tty_port_init
 // 地址：0xc0558574
 // 组件：Linux

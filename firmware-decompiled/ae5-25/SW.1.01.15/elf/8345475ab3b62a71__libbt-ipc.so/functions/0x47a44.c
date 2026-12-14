@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageSendLater 的调用。
+// 功能：设置 AVRCP 控制器忙标志并投递500ms超时消息0x38，已有忙标志时返回0。
 // 名称：avrcp_ct_set_busy
 // 地址：0x47a44
 // 组件：libbt-ipc.so

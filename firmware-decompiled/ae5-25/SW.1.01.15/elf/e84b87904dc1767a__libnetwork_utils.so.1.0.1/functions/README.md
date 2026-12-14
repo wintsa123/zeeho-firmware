@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 32 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 32 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10810 → 0x1083c → 0x108b0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10a24 → 0x10b14 → 0x10c88 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -42,9 +42,9 @@
 | [0x1083c](0x1083c.c) | `FUN_0001083c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10870](0x10870.c) | `_FINI_0` | ELF 退出清理，0x22074 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x107e0 调用 \_\_cxa\_finalize，再调用 0x10810 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x108b0](0x108b0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x108b4](0x108b4.c) | `FUN_000108b4` | 功能未能确认；可见对 android::String8::String8、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x109b0](0x109b0.c) | `FUN_000109b0` | 功能未能确认；可见对 \_\_android\_log\_print、gettimeofday 的调用。 | 待确认 | — |
-| [0x10a24](0x10a24.c) | `Network_setLocalAddrIpv4` | 功能未能确认；可见对 \_\_android\_log\_print、socket 的调用。 | 待确认 | — |
-| [0x10b14](0x10b14.c) | `Network_getLocalAddrIpv4` | 功能未能确认；可见对 \_\_android\_log\_print、getifaddrs 的调用。 | 待确认 | — |
-| [0x10c88](0x10c88.c) | `Network_getLocalAddrIpv6` | 功能未能确认；可见对 \_\_android\_log\_print、getifaddrs 的调用。 | 待确认 | — |
+| [0x108b4](0x108b4.c) | `FUN_000108b4` | 内部函数：中止执行流程或报告断言失败；调用 android::String8::String8、\_\_android\_log\_print、gettimeofday、\_\_assert\_fail、AutoTrace::AutoTrace，使用字符串 "tag"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x109b0](0x109b0.c) | `FUN_000109b0` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_android\_log\_print、gettimeofday、android::String8::\~String8，使用字符串 "\[%s\]\[%s\] \[-OUT-\] "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x10a24](0x10a24.c) | `Network_setLocalAddrIpv4` | 实现 Network\_setLocalAddrIpv4：设置、写入或发送数据；调用 FUN\_000108b4、\_\_android\_log\_print、socket、\_\_errno\_location、strerror，使用字符串 "local\_address"，并访问全局量 LAB\_00010a5e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10b14](0x10b14.c) | `Network_getLocalAddrIpv4` | 实现 Network\_getLocalAddrIpv4：查询、读取或获取所需数据；调用 FUN\_000108b4、\_\_android\_log\_print、getifaddrs、X、strcmp，使用字符串 "local\_address"，并访问全局量 LAB\_00010c3a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10c88](0x10c88.c) | `Network_getLocalAddrIpv6` | 实现 Network\_getLocalAddrIpv6：查询、读取或获取所需数据；调用 FUN\_000108b4、\_\_android\_log\_print、getifaddrs、X、strcmp，使用字符串 "local\_address"，并访问全局量 LAB\_00010dc8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x10e18](0x10e18.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

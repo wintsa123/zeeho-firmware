@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 queryLocalInterface：查询、读取或获取所需数据；调用 android::IBinder::queryLocalInterface，返回处理结果。
 // 名称：queryLocalInterface
 // 地址：0x28e8e
 // 组件：libbinder.so

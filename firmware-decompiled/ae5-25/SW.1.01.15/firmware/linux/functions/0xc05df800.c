@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、find_ep 的调用。
+// 功能：SuperSpeed USB 端点自动配置：按端点描述符类型/方向在 UDC 端点表中用 find_ep 搜索空闲端点，调用 ep_matches_part_0 校验匹配，特别处理 net2280、goku_udc、sunplus_udc 等控制器的端点数量与命名限制，成功设置端点 maxpacket 等字段并返回端点指针，失败返回 NULL。
 // 名称：usb_ep_autoconfig_ss
 // 地址：0xc05df800
 // 组件：Linux

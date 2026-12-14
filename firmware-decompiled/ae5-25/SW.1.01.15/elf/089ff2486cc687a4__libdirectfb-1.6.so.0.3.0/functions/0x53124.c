@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_at、dfb_core_create_layer_region 的调用。
+// 功能：实现 dfb_layer_region_create：初始化、分配或创建对象并建立所需关联；调用 dfb_layer_at、dfb_core_create_layer_region、fusion_ref_up、fusion_object_destroy、dfb_core_world，使用字符串 "Layer Region"，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_layer_region_create
 // 地址：0x53124
 // 组件：libdirectfb-1.6.so.0.3.0

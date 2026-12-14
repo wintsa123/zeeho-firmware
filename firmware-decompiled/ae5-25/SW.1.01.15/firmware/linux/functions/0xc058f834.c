@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、regcache_lzo_decompress_cache_block_constprop_0 的调用。
+// 功能：从 LZO 压缩缓存读取寄存器值：按需解压所在块并提取值。
 // 名称：regcache_lzo_read
 // 地址：0xc058f834
 // 组件：Linux

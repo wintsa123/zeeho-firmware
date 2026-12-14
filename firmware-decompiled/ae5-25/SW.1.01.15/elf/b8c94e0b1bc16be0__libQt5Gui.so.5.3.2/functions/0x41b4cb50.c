@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QCss::StyleSelector::selectorMatches。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41ad6a76、FUN_41ada9fe、FUN_41b2d13c、FUN_41b2d1e0，读写参数对象字段，返回处理结果。
 // 名称：FUN_41b4cb50
 // 地址：0x41b4cb50
 // 组件：libQt5Gui.so.5.3.2

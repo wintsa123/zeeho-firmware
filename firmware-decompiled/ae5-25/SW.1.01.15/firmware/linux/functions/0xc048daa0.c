@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_shrinker、init_wait_entry 的调用。
+// 功能：销毁 zsmalloc 池：标记关闭、注销 shrinker、等待迁移与工作队列排空、释放各 size class 的 zspage 与缓存及 handle inode，最后释放池结构
 // 名称：zs_destroy_pool
 // 地址：0xc048daa0
 // 组件：Linux

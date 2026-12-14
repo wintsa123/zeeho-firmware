@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontEngine 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QFontEngine::~QFontEngine，操作全局量 PTR_FUN_41b0efee_1_41bf1d44，返回处理结果。
 // 名称：FUN_41b0efee
 // 地址：0x41b0efee
 // 组件：libQt5Gui.so.5.3.2

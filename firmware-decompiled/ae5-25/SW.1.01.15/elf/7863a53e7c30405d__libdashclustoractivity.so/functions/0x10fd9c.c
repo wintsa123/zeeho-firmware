@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：Qt 动态向下转换辅助：用 __dynamic_cast 将 spappframework::Module 转换为 IpcModulePlugin，成功后递增 QObject 共享引用并返回 QSharedPointer。
 // 名称：qSharedPointerDynamicCast<IpcModulePlugin,spappframework::Module>
 // 地址：0x10fd9c
 // 组件：libdashclustoractivity.so

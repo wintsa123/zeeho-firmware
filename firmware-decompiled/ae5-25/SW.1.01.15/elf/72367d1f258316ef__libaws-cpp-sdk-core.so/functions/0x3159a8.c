@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Any_data::_M_access 的调用。
+// 功能：从 std::_Any_data 取出保存的指向 iostream*(*)() 函数指针的二级指针引用，供 std::function 管理函数指针地址
 // 名称：(**&std::_Any_data::_M_access<std::iostream*(**)()>())
 // 地址：0x3159a8
 // 组件：libaws-cpp-sdk-core.so

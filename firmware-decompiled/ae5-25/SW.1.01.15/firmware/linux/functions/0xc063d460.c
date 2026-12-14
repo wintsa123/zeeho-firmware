@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xc4 处的操作。
+// 功能：初始化 pfifo_fast 调度器：清零三个优先级 band 的队列头与统计，并设置 qdisc 状态标志位 4。
 // 名称：pfifo_fast_init
 // 地址：0xc063d460
 // 组件：Linux

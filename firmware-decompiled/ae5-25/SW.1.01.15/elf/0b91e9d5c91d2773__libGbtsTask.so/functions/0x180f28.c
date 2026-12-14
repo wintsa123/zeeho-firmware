@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePush、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtSppIdleStateSppExtendedConnectReqHandler：初始化、分配或创建对象并建立所需关联；调用 CsrMessageQueuePush、__stack_chk_fail、CsrPmemAlloc、CsrBtSppMessagePut、FUN_00180338，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSppIdleStateSppExtendedConnectReqHandler
 // 地址：0x180f28
 // 组件：libGbtsTask.so

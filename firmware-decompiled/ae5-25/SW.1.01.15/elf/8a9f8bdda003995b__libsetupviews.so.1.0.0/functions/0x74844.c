@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 SetupFactoryPage::SetupFactoryPage。
+// 功能：Qt 共享指针外部计数块释放：弱计数归零调用销毁回调，强计数归零释放内存。
 // 名称：FUN_00074844
 // 地址：0x74844
 // 组件：libsetupviews.so.1.0.0

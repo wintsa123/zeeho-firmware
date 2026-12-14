@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：__uninitialized_move_if_noexcept_a<TestPartResult*>：把区间包装为 move_iterator 后用 __uninitialized_copy_a 搬迁构造到目标内存。
 // 名称：__uninitialized_move_if_noexcept_a<testing::TestPartResult*,testing::TestPartResult*,std::allocator<testing::TestPartResult>>
 // 地址：0xc9648
 // 组件：libtesting-resources.so

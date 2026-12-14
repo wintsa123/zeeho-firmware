@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Music::DoubleUpClick：双击上键处理目前仅输出调试日志，未执行其它操作。
 // 名称：DoubleUpClick
 // 地址：0x121048
 // 组件：libdashclustoractivity.so

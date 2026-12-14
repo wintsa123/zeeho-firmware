@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：更新 socket 的 IPv6 发送选项：替换 txoptions，处理扩展头/分片相关字段并释放旧选项。
 // 名称：ipv6_update_options
 // 地址：0xc06a8fdc
 // 组件：Linux

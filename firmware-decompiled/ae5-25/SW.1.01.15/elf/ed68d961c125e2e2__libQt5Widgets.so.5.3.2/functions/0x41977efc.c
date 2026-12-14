@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 updateScroll、__aeabi_l2f 的调用。
+// 功能：实现 mapToViewRect：处理相关业务逻辑；调用 QGraphicsViewPrivate::mapToViewRect、updateScroll、FUN_4195f968、__aeabi_l2f、QTransform::mapRect，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mapToViewRect
 // 地址：0x41977efc
 // 组件：libQt5Widgets.so.5.3.2

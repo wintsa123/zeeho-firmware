@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ilookup5_nowait、out_of_line_wait_on_bit 的调用。
+// 功能：按自定义条件查找 inode：ilookup5_nowait 在 hash 桶中按 sb/ino/test 查找；若命中正在初始化的 I_NEW inode，则等待并重查，失败返回 NULL。
 // 名称：ilookup5
 // 地址：0xc04a3208
 // 组件：Linux

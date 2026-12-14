@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：读取 gadget 配置名称字符串：取偏移 -4 的配置名列，为空用空串后带换行输出。
 // 名称：gadget_config_name_configuration_show
 // 地址：0xc05d15d8
 // 组件：Linux

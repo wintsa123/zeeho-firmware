@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<std::__cxx11::regex_traits<char>::_RegexMask*,std::__cxx11::regex_traits<char>::_RegexMask>：清理、释放相关资源或注销对象；调用 std::__cxx11::regex_traits<char>::_RegexMask>、_Destroy<std::__cxx11::regex_traits<char>::_RegexMask*>。
 // 名称：_Destroy<std::__cxx11::regex_traits<char>::_RegexMask*,std::__cxx11::regex_traits<char>::_RegexMask>
 // 地址：0x23d3e4
 // 组件：libalibabacloud-oss-cpp-sdk.so

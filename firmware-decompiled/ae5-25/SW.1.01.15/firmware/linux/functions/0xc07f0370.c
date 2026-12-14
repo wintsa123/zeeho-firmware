@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_add_protocol、inet_del_protocol 的调用。
+// 功能：注册 IPv4 隧道协议处理：登记 IP 协议 4 与 0x29 的处理函数，失败时撤销第一个协议。
 // 名称：tunnel4_init
 // 地址：0xc07f0370
 // 组件：Linux

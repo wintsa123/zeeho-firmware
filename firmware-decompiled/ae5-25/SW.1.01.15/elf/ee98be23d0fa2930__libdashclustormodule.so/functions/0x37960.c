@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：get_btphone_AudioPlayTimeData，从模块播放时间结构读取当前/总时长，更新 this+0x49c 缓存与进度字段 this+0x4e0/0x4e4，发出 m_signal_btAudioPlayTimeData 并通知播放进度。
 // 名称：get_btphone_AudioPlayTimeData
 // 地址：0x37960
 // 组件：libdashclustormodule.so

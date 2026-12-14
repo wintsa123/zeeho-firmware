@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 SquashFS 块缓存：遍历缓存 hash 桶，回收等待队列与缓存项，最后 kfree 缓存结构。
 // 名称：squashfs_cache_delete.part.0
 // 地址：0xc04d2590
 // 组件：Linux

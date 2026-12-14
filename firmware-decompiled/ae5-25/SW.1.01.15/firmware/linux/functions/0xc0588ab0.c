@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar9 与掩码 8 按位与的结果是否为零。
+// 功能：导出缓存 allocation_policy：根据 flags 位输出 ReadWriteAllocate、ReadAllocate 或 WriteAllocate 字符串。
 // 名称：allocation_policy_show
 // 地址：0xc0588ab0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 std::ios_base::Init::Init、__aeabi_atexit、basic_regex，使用字符串 "((25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|…"，并访问全局量 DAT_00280a3c，根据条件分支处理。
 // 名称：FUN_0022ddd4
 // 地址：0x22ddd4
 // 组件：libalibabacloud-oss-cpp-sdk.so

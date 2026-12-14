@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_neigh_alloc、nl_addr_build 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_neigh_alloc、nl_addr_build、FUN_000204c8、nl_addr_set_prefixlen、rtnl_neigh_set_dst，使用字符串 "nl80211: bridge must be set before adding an …"，并访问全局量 LAB_000db1fa，根据条件分支处理。
 // 名称：FUN_000db0fc
 // 地址：0xdb0fc
 // 组件：wpa_supplicant

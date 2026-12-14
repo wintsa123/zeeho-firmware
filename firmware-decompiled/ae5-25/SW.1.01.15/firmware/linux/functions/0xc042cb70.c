@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kmem_cache_alloc 的调用。
+// 功能：分配工作队列属性：从缓存取属性结构，初始化 cpumask 和 nice 等字段，失败返回空。
 // 名称：alloc_workqueue_attrs
 // 地址：0xc042cb70
 // 组件：Linux

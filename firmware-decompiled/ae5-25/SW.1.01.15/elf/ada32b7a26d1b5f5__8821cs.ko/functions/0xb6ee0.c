@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_mfree 的调用。
+// 功能：实现 _halmac_mfree：处理相关业务逻辑；调用 dbg_rtw_mfree，使用字符串 "_halmac_mfree"，返回处理结果。
 // 名称：_halmac_mfree
 // 地址：0xb6ee0
 // 组件：8821cs.ko

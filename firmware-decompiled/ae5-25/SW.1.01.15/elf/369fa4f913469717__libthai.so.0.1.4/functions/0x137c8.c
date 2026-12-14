@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 th_uni2tis、th_normalize 的调用。
+// 功能：实现 th_wnormalize：处理相关业务逻辑；调用 malloc、th_uni2tis、th_normalize、th_tis2uni、free，操作全局量 LAB_0001391a、LAB_000138c4，根据条件分支处理，包含循环遍历。
 // 名称：th_wnormalize
 // 地址：0x137c8
 // 组件：libthai.so.0.1.4

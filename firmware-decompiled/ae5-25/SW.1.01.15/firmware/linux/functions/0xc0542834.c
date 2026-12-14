@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、try_module_get 的调用。
+// 功能：准备文本搜索配置：按名称查找算法（未找到时 __request_module 加载 'ts_%s' 模块），try_module_get 取引用、校验 flags 并分配初始化配置对象，返回配置指针或错误码。
 // 名称：textsearch_prepare
 // 地址：0xc0542834
 // 组件：Linux

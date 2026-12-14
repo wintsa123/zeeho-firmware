@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：ECC 椭圆曲线运算：调用 EC_KEY_check_key 校验 ECC 密钥；先检查 param_1 是否为空；主要调用 EC_KEY_check_key；返回计算结果或状态码。
 // 名称：FUN_00507b5c
 // 地址：0x507b5c
 // 组件：libaws-cpp-sdk-core.so

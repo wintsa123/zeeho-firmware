@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、__assert_fail、memmove、FUN_00019fd8，使用字符串 "thr && thr->dev"，根据条件分支处理。
 // 名称：FUN_0002cfdc
 // 地址：0x2cfdc
 // 组件：libgomp.so.1.0.0

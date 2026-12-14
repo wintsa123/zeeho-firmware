@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、QRinput_new2 的调用。
+// 功能：QRcode_encodeStringStructured：用 Split_splitStringToQRinput 解析给定编码模式(2/3)的字符串输入，再执行结构化二维码编码并释放输入。
 // 名称：QRcode_encodeStringStructured
 // 地址：0x17a8b4
 // 组件：libdashclustoractivity.so

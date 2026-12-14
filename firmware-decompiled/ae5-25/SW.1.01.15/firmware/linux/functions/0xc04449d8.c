@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset 的调用。
+// 功能：读取 CLOCK_REALTIME 当前时间并以 ktime_t 返回
 // 名称：ktime_get_real
 // 地址：0xc04449d8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、aws_credentials_provider_new_cached 的调用。
+// 功能：创建带缓存的凭证提供器：取 config 内底层提供器指针填入 options，调用 aws_credentials_provider_new_cached，返回包装结果。
 // 名称：CreateCredentialsProviderCached
 // 地址：0x3ed702
 // 组件：libaws-cpp-sdk-core.so

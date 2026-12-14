@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kmem_cache_alloc 的调用。
+// 功能：cryptodev 创建会话：解析用户传入的 cipher/hash/aead 参数与算法名（如 cbc(des)、cbc(des3_ede)、ecb、ctr、gcm、hmac 等），查找并分配算法 tfm、读取密钥并初始化 cipher/hash 上下文，构造会话挂入列表并返回会话句柄。
 // 名称：crypto_create_session
 // 地址：0xc0512b50
 // 组件：Linux

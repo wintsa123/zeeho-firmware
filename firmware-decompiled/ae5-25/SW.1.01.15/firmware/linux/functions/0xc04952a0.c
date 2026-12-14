@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __register_chrdev_region、cdev_alloc 的调用。
+// 功能：注册字符设备驱动：分配设备号区域并初始化 cdev（owner/fops/name），cdev_add 挂入映射表，失败回滚区域与 cdev
 // 名称：__register_chrdev
 // 地址：0xc04952a0
 // 组件：Linux

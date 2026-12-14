@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_release 的调用。
+// 功能：递减主机解析器对象引用计数
 // 名称：aws_host_resolver_release
 // 地址：0x45f08a
 // 组件：libaws-cpp-sdk-core.so

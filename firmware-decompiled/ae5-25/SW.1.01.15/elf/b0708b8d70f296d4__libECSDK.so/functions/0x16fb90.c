@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock、pthread_mutex_unlock 的调用。
+// 功能：实现 get_memory_list_count：检查条件或比较数据并返回判断结果；调用 pthread_mutex_lock、pthread_mutex_unlock，操作全局量 LAB_0016fbbc、LAB_0016fba2，根据条件分支处理，包含循环遍历。
 // 名称：get_memory_list_count
 // 地址：0x16fb90
 // 组件：libECSDK.so

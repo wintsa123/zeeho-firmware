@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_start_range_ns 的调用。
+// 功能：恢复调度时钟：读取当前 sched_clock 源，保存基准时间，重新启动调度时钟高精度定时器并切回运行态读取函数。
 // 名称：sched_clock_resume
 // 地址：0xc044edd8
 // 组件：Linux

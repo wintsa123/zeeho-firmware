@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_checksums_crc32、aws_mem_acquire 的调用。
+// 功能：解码 header name：按期望长度累积字节、更新 CRC；读满后调用 name 完成回调并切到 value type 状态 0x405609，必要时先分配临时缓冲区。
 // 名称：FUN_004050ac
 // 地址：0x4050ac
 // 组件：libaws-cpp-sdk-core.so

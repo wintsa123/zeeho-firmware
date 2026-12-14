@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：IPv6 xfrm传输模式解封：移动首部恢复内层IP头并调整skb。
 // 名称：xfrm6_transport_input
 // 地址：0xc06bc80c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remap_pfn_range 的调用。
+// 功能：把设备声明的一致内存分配映射到用户 VMA：确认范围后 remap_pfn_range。
 // 名称：dma_mmap_from_coherent
 // 地址：0xc058c2b4
 // 组件：Linux

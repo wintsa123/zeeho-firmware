@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、mnt_fs_get_comment 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、mnt_fs_get_comment、mnt_fs_get_source、mnt_fs_get_fstype、mnt_fs_get_options，使用字符串 "fs"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00022be4
 // 地址：0x22be4
 // 组件：libmount.so.1.1.0

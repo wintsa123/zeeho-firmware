@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_freep 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 block、FUN_003336cc、av_log、av_freep、FUN_00332af8，使用字符串 "Invalid TIFF header "，并访问全局量 LAB_00332888，按多分支选择处理路径。
 // 名称：FUN_00330bd0
 // 地址：0x330bd0
 // 组件：libavcodec.so.56.13.100

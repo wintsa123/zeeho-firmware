@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__raise_softirq_irqoff 的调用。
+// 功能：NAPI 看门狗定时器回调：检查 NAPI 状态，若其仍处于调度中且未禁用则抬升 NET_RX softirq，防止轮询长期挂起导致收包饥饿。
 // 名称：napi_watchdog
 // 地址：0xc0626bac
 // 组件：Linux

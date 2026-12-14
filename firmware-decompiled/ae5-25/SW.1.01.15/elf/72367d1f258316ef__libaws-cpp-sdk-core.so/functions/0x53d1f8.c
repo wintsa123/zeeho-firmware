@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：kTLS sendfile 路径：校验发送参数后调用 sendfile 发送文件数据并映射 errno；入参 param_1、param_2、param_3、param_4、param_5、param_6，返回处理结果。
 // 名称：s2n_sendfile
 // 地址：0x53d1f8
 // 组件：libaws-cpp-sdk-core.so

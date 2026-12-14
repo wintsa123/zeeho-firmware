@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 pernet 私有数据：遍历 net_exit_list 中每个 net，若 ops 定义了 id 与 size，则从 net_generic 对应槽取出私有指针并 kfree。
 // 名称：ops_free_list.part.0
 // 地址：0xc0621fcc
 // 组件：Linux

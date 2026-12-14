@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_spinlock_init、_rtw_init_sema 的调用。
+// 功能：实现 _rtw_init_xmit_priv：初始化、分配或创建对象并建立所需关联；调用 _rtw_spinlock_init、_rtw_init_sema、_rtw_init_queue、dbg_rtw_zvmalloc、_rtw_init_listhead，使用字符串 "_rtw_init_xmit_priv"，根据条件分支处理，包含循环遍历。
 // 名称：_rtw_init_xmit_priv
 // 地址：0x59f4c
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__memzero 的调用。
+// 功能：从用户空间拷贝 force-feedback 效果结构，失败时清零并回传错误。
 // 名称：input_ff_effect_from_user
 // 地址：0xc05e6d3c
 // 组件：Linux

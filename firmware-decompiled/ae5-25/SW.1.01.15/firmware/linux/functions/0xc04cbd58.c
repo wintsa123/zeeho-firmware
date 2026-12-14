@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：kernfs 超级块 remount_fs 回调：从 sb->s_fs_info 取 kernfs_super_info/root 的 super_operations 钩子，若存在 remount_fs 指针则转调，否则返回 0。
 // 名称：kernfs_sop_remount_fs
 // 地址：0xc04cbd58
 // 组件：Linux

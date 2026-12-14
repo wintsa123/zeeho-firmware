@@ -9,7 +9,7 @@
     "external": 127,
     "entries": 579,
     "functions": 452,
-    "unconfirmed": 105,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -2354,9 +2354,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x195e8.c",
-      "sha256": "716aa4a5e19761271334bde32e3ed25219c0f045d8f5999d523ea75d7c70c474",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5eb36acb7f7366a15cbdd8288fa3502caee14cdaca1d2409a5e585d64ed2adb6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 qRegisterMetaType<QFunnyPlayerSession::MessageId>、qRegisterMetaType<QFunnyPlayerSession::PlayerState>、qRegisterMetaType<QFunnyPlayerSession::PlayerMetaData>、qRegisterMetaType<QFunnyPlayerSession::AudioAttribute>、qRegisterMetaType<QFunnyPlayerSession::VideoAttribute>"
     },
     {
       "address": "0x19678",
@@ -2422,9 +2423,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::ResumeData,true>::Construct",
       "relative_path": "functions/0x19742.c",
-      "sha256": "373f6cb5e1b7297c0234476d54a122eeaac815fdbb9a166a79645f4f4990223d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1517637d7588ec960f33f3399280f24e4e4fa2277459c2e61d3e1c0993c2552",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcpy；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19754",
@@ -2443,9 +2445,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Construct",
       "relative_path": "functions/0x19756.c",
-      "sha256": "2d1d7974383d69a55430cbe87f08cf2361908f4b8048c383da45f68918311cc5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b999309223e304e809d051d68a5bba22d6e2ed71500771ff2292c68f503524b8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x1975e",
@@ -2464,9 +2467,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Construct",
       "relative_path": "functions/0x19760.c",
-      "sha256": "d0d5841e8cd4e94fadde1133bb1996ee6359ed791c176e915cbe8635100ce503",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "542dd341feb52cad7f6f610be306bc1c3ec9319e0f8f9a9ee9a636f47ecb66ae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x19768",
@@ -2485,9 +2489,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerMetaData,true>::Construct",
       "relative_path": "functions/0x1976a.c",
-      "sha256": "98c15b07f95901c13773fdd3da0a3595b6c0de482254fb44a215fb191746a511",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be5c53fab7e855f58ef0b094780331cbe6cbced8a810e6c4f82e2ade1f87c1f7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x19784",
@@ -2506,9 +2511,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::AudioAttribute,true>::Construct",
       "relative_path": "functions/0x19786.c",
-      "sha256": "aeb0ad83297dc64b268061c52ca126ad7fcdb02eb349b569e8af05b28e52b3ae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ebb9fd8aee7d4df17ad61b8985da7f3ba3750a8dedd1bdc72c272921310da0b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x197a0",
@@ -2527,9 +2533,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::VideoAttribute,true>::Construct",
       "relative_path": "functions/0x197a2.c",
-      "sha256": "15bfd5be1a94328ee433a2989e09e5a5204de980b407abe1e362fe6a82e47584",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "963cf7e3c8f4e4ad6d6557058d3d52300443f0265be1dd094da0a022e0a6f744",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0xffffffff"
     },
     {
       "address": "0x197c6",
@@ -2548,9 +2555,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::SubtitleAttribute,true>::Construct",
       "relative_path": "functions/0x197c8.c",
-      "sha256": "cf9dcac8fc0224abb1f99e0c6d99d0e04e9927e381fab029b8826002d6cbaeee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8d6062dfe3d9d247b28c22fbf3451c076b6a7949f71eea10014ed6ba1d11559c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x197e2",
@@ -2569,9 +2577,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::ResumeData,true>::Create",
       "relative_path": "functions/0x197e4.c",
-      "sha256": "1823fd89782b72fc3bf612d79883df8ea60f6c4d7bc3d6e7c45c678fc60c8713",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e2fc5e52380d25ac362bd7bb1e8be5fd91924934109163dd1d3e689167288c5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new、memset、memcpy；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19814",
@@ -2580,9 +2589,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Create",
       "relative_path": "functions/0x19814.c",
-      "sha256": "2e194e00ed668132bf5cfed142fe3f2a0611b1dd6ef6807a3cbba2ea0301c0c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2271fa8310b0d8dcb737f3dc35ea13bc794217f11fb360d22c4257353fbd612",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1982e",
@@ -2591,9 +2601,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Create",
       "relative_path": "functions/0x1982e.c",
-      "sha256": "085b0c7e938f11c2e099b750912f1206fcf851007d54713e55926151e27c29a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "094d9d2d45061abfd1ba1cf9c522d69ab108c1f6c453ece259fd055ae85970e4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19848",
@@ -2602,9 +2613,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerMetaData,true>::Create",
       "relative_path": "functions/0x19848.c",
-      "sha256": "dc121b1e2e09e81006bed425ad5a64e01b5987981b54f9e38f96cc2197c5d768",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d601035d928543b32761174d0dc1a0aec5fae4e8e4bd24d1f6400e49f78a4a61",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x19880",
@@ -2613,9 +2625,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::AudioAttribute,true>::Create",
       "relative_path": "functions/0x19880.c",
-      "sha256": "88b114bf9d4aafd3e14ad5f53c1a6ca650669e9aac2164d80d5d5730fc0f625e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "29681e3fbf145311b05e4535c7122eaa0668e8a2c0f4ccc4a650605a7fdd14c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x198bc",
@@ -2624,9 +2637,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::SubtitleAttribute,true>::Create",
       "relative_path": "functions/0x198bc.c",
-      "sha256": "e47aa1dd5b4eac57304da08f0fab958be6bb500bb482db6eb755cda75fef7dde",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c983d1dcb423957b9a372739939eea04aa9d8bf58baff57fcc39b3ce24494091",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x198f4",
@@ -2635,9 +2649,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::ResumeData,true>::Delete",
       "relative_path": "functions/0x198f4.c",
-      "sha256": "aaeef110955adc8e46b8b0eb4c94d5eb9247cb6e7f07f06031e848cae5de63e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d587fdca06fe2c9bc58d8ee5fd593d2bb8e636c7e39c7438ec00f7df3df5cde0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19900",
@@ -2646,9 +2661,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Delete",
       "relative_path": "functions/0x19900.c",
-      "sha256": "7ef87e17a413efba38f1f269f42828a2b47aa0df7cbeb1f4f7d33c1db316189d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2adc845f0d2980fd869651b67d2ebddee5128e6225a984e8b7996f91884c12a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1990a",
@@ -2657,9 +2673,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Delete",
       "relative_path": "functions/0x1990a.c",
-      "sha256": "dccf6bbfb48ad3122a5ce6db1cb8ff259a24d8704f8ef9398333688bd965418d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f5be3b0d602201805c904d2f2ec99887766ec3c4c74a52214654c53841ce8e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19914",
@@ -2668,9 +2685,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerMetaData,true>::Delete",
       "relative_path": "functions/0x19914.c",
-      "sha256": "d088f7d167871e0f766bcbaf12ea5410e67b740f40b1e62437c3b1b693edf8d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d1f62be0cb6c341256086cd68bd595fe6be991ccba5491755c6daeadf66dca8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理"
     },
     {
       "address": "0x1991e",
@@ -2679,9 +2697,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::AudioAttribute,true>::Delete",
       "relative_path": "functions/0x1991e.c",
-      "sha256": "3098347c95a7caf973ddc96f6fecce860125b34675c4c209b280201ffccbe927",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b624b82bc1ddb8b4477686a5fe36760cd6d65953af3cf7b5dcb67a982e60a38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理"
     },
     {
       "address": "0x19928",
@@ -2690,9 +2709,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::VideoAttribute,true>::Delete",
       "relative_path": "functions/0x19928.c",
-      "sha256": "ddcacc8faba29652b4033c6875ce14b1ff327c2f517b7f3f8f17c4b38a0eeb6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8bad404ae38da1e7a3e0370eb803af2dc6935d24b9045951ff7f459d4da8f0b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理"
     },
     {
       "address": "0x19932",
@@ -2701,9 +2721,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::SubtitleAttribute,true>::Delete",
       "relative_path": "functions/0x19932.c",
-      "sha256": "daaf6e5e58031f9eb407f7bceff1cc0dce984c1403fa60b8d828a766e28c1428",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ae3068a6312c1f3c6acbe3379a7f54f3071c55af51e89adb0335e37eb5ef5f7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理"
     },
     {
       "address": "0x1993c",
@@ -2721,9 +2742,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1994a.c",
-      "sha256": "406cf68724308b16f892939a4cd92f2a408cdbbd908cd9a8af59d82b84fe02d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd500e57cd379b1154b04b149c18a261a2267ae087bcde0def019f3b77129f38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMutex::unlock；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1995e",
@@ -2732,9 +2754,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::VideoAttribute,true>::Create",
       "relative_path": "functions/0x1995e.c",
-      "sha256": "d7d353e6331f6b45b9c42aff78b53ea837557fe4e365dcdec4a2b3c3558a226a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c0f942edca712f78162dfedb62678fb3cb7a52d14a078d95598c0eb15c0bf7b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1999e",
@@ -2752,9 +2775,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::ref",
       "relative_path": "functions/0x199a4.c",
-      "sha256": "0f08a1822230c89206f102a1beb6b5aad482b741e462aef8b55e132803b1ca18",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e8ffd76f462920b4c33721394f59c8ddd35dc5287ba47aff73bb5659160cfeac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QtPrivate::RefCount::ref、ExclusiveAccess、hasExclusiveAccess；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x199c8",
@@ -2763,9 +2787,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::SubtitleInfo,true>::Construct",
       "relative_path": "functions/0x199c8.c",
-      "sha256": "b79827e9d68aa4f78d6a140b1be4922be0ecb783a438e0e8b6365add8b0610ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e61245caecaa6b86489c56981e5b4e27122fb2b20869a75006a1fee90775fb2a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QtPrivate::RefCount::ref；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x199f0",
@@ -2774,9 +2799,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::SubtitleInfo,true>::Create",
       "relative_path": "functions/0x199f0.c",
-      "sha256": "53da5dd369f5cd2ebacdc8688959af532998ad5d8e10d8d166c7bbb878a813c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "741819f79e6fbaf64f56d5e01f56d03bd67e6c03637daa9b51585c7b7560dc22",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new、QtPrivate::RefCount::ref；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19a24",
@@ -2785,9 +2811,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::AudioStreamInfo,true>::Create",
       "relative_path": "functions/0x19a24.c",
-      "sha256": "e6d60f18eaeeddcd3a93d4172f5cde6e13ef333a66c27379387e6ba8e382746e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b6cf85d8905432905ca9b2f794440900e6e95499315ec4da38f645911f68569b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new、QtPrivate::RefCount::ref；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x19a68",
@@ -2796,9 +2823,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::AudioStreamInfo,true>::Construct",
       "relative_path": "functions/0x19a68.c",
-      "sha256": "2eed2bc1bbce076f7bc6973c56304c706494795f6cbda21a9b42f70284e35975",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "261605412be623d2e9cb39598d1cb8f288bc65f27c7e31c0b4254131a44e8256",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QtPrivate::RefCount::ref；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x19aa0",
@@ -2807,9 +2835,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x19aa0.c",
-      "sha256": "a961cee1b0bd57fd20bed722a437ed29763785460394c33d9b1cff6b43d476df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "daa09d0b975406c798d80acce2ab19efb833465d3c12659a8509b437722b0456",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QtPrivate::RefCount::deref、ExclusiveAccess、hasExclusiveAccess；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x19aca",
@@ -2848,9 +2877,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::SubtitleInfo,true>::Destruct",
       "relative_path": "functions/0x19b20.c",
-      "sha256": "0284e58bafbeee9e4a447c0ee37d928745ddd677a1bc23c9b6d7fd493eef0297",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4bf71c9099951cde1e02c87b451aeb5abdb3c12aae2187c81a52130b7a6b493b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QString::~QString；返回处理结果"
     },
     {
       "address": "0x19b24",
@@ -2859,9 +2889,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::SubtitleInfo,true>::Delete",
       "relative_path": "functions/0x19b24.c",
-      "sha256": "2987b31c4b8cf4cb44718776e53560bb184e9785d0a090abc3ce00da1ae49a63",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c731a351298f95e2f1332064ca78c18af69f32aed4aa222edc20cb6145231b52",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QString::~QString、operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19b3c",
@@ -2870,9 +2901,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::toStdString[abi:cxx11]",
       "relative_path": "functions/0x19b3c.c",
-      "sha256": "791a02a8989b1bea22482a3d98cb6c99fce886a3e24defcdfca7610055bfa425",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8c4de3f6dbdbeac9e79a026387bb0c389bdb11d4398a14fc5b200dbf6f0a038c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QString::toStdString_abi_cxx11_、QString::toUtf8_helper、std::__throw_logic_error、QByteArray::~QByteArray、__cxa_end_cleanup；使用字符串 \"basic_string::_M_construct null not valid\"；根据条件分支处理"
     },
     {
       "address": "0x19ba8",
@@ -2891,9 +2923,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x19bbc.c",
-      "sha256": "af20e3d0c9c00fe07d7775a7a1cf2e28fb3d1b5390cb573dd934173f6d21f4fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "704f494939346d65c6d4a3619c8c0a39de4fbc523fc7ac4a7f8e43326651767b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QDebug::TEMPNAMEPLACEHOLDERVALUE、maybeSpace"
     },
     {
       "address": "0x19bd0",
@@ -2902,9 +2935,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x19bd0.c",
-      "sha256": "7a5952bbce27df8f829dc07a64bda1e3153bb042566b14c0d7e6669fe9e0eb3a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "16386462537cc69fb685582463844f238d8875fee2e2260eb2eeb85da0ec0478",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QDebug::TEMPNAMEPLACEHOLDERVALUE、strlen、QString::fromUtf8_helper、QString::~QString、maybeSpace；根据条件分支处理"
     },
     {
       "address": "0x19c18",
@@ -2913,9 +2947,10 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<QMediaPlayer::ResumeData>::qt_metatype_id",
       "relative_path": "functions/0x19c18.c",
-      "sha256": "0474b2d618854b148f241416f22a926a1ba7377bcbf71cd1ce5c8241ada40373",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f3265962c7da3d6a3b9849f781a7b3991a43251e67b555765aabc6bd0ce7dd97",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001999e、QMetaObject::normalizedType、QMetaType::registerNormalizedType、QByteArray::~QByteArray；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19ca4",
@@ -2934,9 +2969,10 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<QMediaPlayer::SubtitleInfo>::qt_metatype_id",
       "relative_path": "functions/0x19cf4.c",
-      "sha256": "5ad69148b780efee57723edee79d8b72c3d30034c46bb83702da73b007eeda6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c0f3629fb897b25ba050d295c7efe16ec388accd95ab100572741c00de38bdb4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001999e、QMetaObject::normalizedType、QMetaType::registerNormalizedType、QByteArray::~QByteArray；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19d80",
@@ -2945,9 +2981,10 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<QMediaPlayer::AudioStreamInfo>::qt_metatype_id",
       "relative_path": "functions/0x19d80.c",
-      "sha256": "f85bac4aa9ed337500e474e8fdba5dca5c56b7cb9794fc261fbca95459b9114b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "19d2ef6b037b8317c90fc928858c9d80ab233d2930c1d279078c4f47ac77ea56",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001999e、QMetaObject::normalizedType、QMetaType::registerNormalizedType、QByteArray::~QByteArray；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19e0c",
@@ -3016,9 +3053,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSessionPrivate::resumePlay",
       "relative_path": "functions/0x1a450.c",
-      "sha256": "8d3c15c90d9f7f6b71de792d89deeb93d6f2e44487ecb82aae0324b1544411d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7caa6e00e671d0f9bc180d93f973bec02f13ec3bbc7b3e734e3fadefeac3b5f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSessionPrivate::resumePlay、QMessageLogger::debug、s；使用字符串 \"V/FPSession %s(%d) called\"；返回处理结果"
     },
     {
       "address": "0x1a498",
@@ -3027,9 +3065,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSessionPrivate::listLock",
       "relative_path": "functions/0x1a498.c",
-      "sha256": "c9dec4a9b84d1d229a14405052e7fe0a497ad665d260c3c4de414f92e0217fb0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eaa9e6aa79514782d2e322060135289e1997bd38b874d53ae9176c744897db26",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSessionPrivate::listLock、QMessageLogger::debug、s、QMutex::lock；使用字符串 \"qfunnyplayersession.cpp\"；返回处理结果"
     },
     {
       "address": "0x1a4ec",
@@ -3038,9 +3077,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSessionPrivate::listUnlock",
       "relative_path": "functions/0x1a4ec.c",
-      "sha256": "5caf40120cc8b6e345363df57556d19aa5f3a4967d5119c10f572af56222bff0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5905848e14d74557f2b566ca1c8426576f9b465ead975b6762df1ce28074eaf5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSessionPrivate::listUnlock、QMessageLogger::debug、s、QMutex::unlock；使用字符串 \"qfunnyplayersession.cpp\"；返回处理结果"
     },
     {
       "address": "0x1a540",
@@ -3049,9 +3089,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSessionPrivate::getID3Pic",
       "relative_path": "functions/0x1a540.c",
-      "sha256": "c2e1f8a9b594667452bb33272284ae921f4a86f19b3ead63b632c1342966f974",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a72daf17df6c2d62f172ef26aa904c277e1b0c5b96c172cc3a113565d692de00",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSessionPrivate::getID3Pic、QMessageLogger::debug、s、QImage::QImage、QFunnyMetaDataSession::updateID3Pic；使用字符串 \"qfunnyplayersession.cpp\"；并访问全局量 LAB_0001a5e6"
     },
     {
       "address": "0x1a630",
@@ -3060,9 +3101,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSessionPrivate::position",
       "relative_path": "functions/0x1a630.c",
-      "sha256": "a1041d6e3714646b7eb0b4d997289fd095062aa734ae2e5164ef1885cb47b552",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "629b8f1e4b8a81ba6b0f4807a5f23ffdefe6043679c30dccb7035afec21d0b57",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSessionPrivate::position、QMessageLogger::debug、s；使用字符串 \"qfunnyplayersession.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x1a690",
@@ -3081,9 +3123,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSessionPrivate::playbackRate",
       "relative_path": "functions/0x1a6e4.c",
-      "sha256": "0e8f397b22dc7f2ab0be1ad17ed82fc75ed01ba1e3c0f770df0dcb6a54768ceb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66fcc50027604f6eb926b1504f206745892a67e4162984796e0754362c51ceb4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSessionPrivate::playbackRate、QMessageLogger::debug、s；使用字符串 \"qfunnyplayersession.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x1a7a4",
@@ -3102,9 +3145,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSessionPrivate::pause",
       "relative_path": "functions/0x1a800.c",
-      "sha256": "f5626b0d203f44b812b9c9dd847606fa5c3fca1215f428b6369675b57d327ac8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "16486cf9f51247e03098bf0b0b28a89b50b9d8241171408ac4669d9e7b5eeaff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSessionPrivate::pause、QMessageLogger::debug、s、QMutexLocker::QMutexLocker、setState；使用字符串 \"qfunnyplayersession.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x1a9bc",
@@ -3133,9 +3177,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSessionPrivate::init",
       "relative_path": "functions/0x1af40.c",
-      "sha256": "d74c3b4af19f7a7cf8931ccf73d30bbd8d1cf61107738f428c422ddc1cc5a694",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d2e070a861e8b635e37b036ea2ae86e4825462e2ef190f8fe9fbb44e6fa000ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSessionPrivate::init、QMessageLogger::debug、s、operator_new、playback::SPPlayer::create；使用字符串 \"qfunnyplayersession.cpp\"；并访问全局量 DAT_00020d18"
     },
     {
       "address": "0x1b0a8",
@@ -3154,9 +3199,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSessionPrivate::getSubtitleAttribute",
       "relative_path": "functions/0x1b110.c",
-      "sha256": "013dc72defcd717ab433b59b64c7daaa839ab53de2eae35d6ed44a8589a3c5df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07db5574425ea26ef9a6a469c28990f086937c19885d6ad9efdbfc5903b3f447",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSessionPrivate::getSubtitleAttribute、QMessageLogger::debug、s；使用字符串 \"void QFunnyPlayerSessionPrivate::getSubtitleA…\"；根据条件分支处理"
     },
     {
       "address": "0x1b1a4",
@@ -3165,9 +3211,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSessionPrivate::getAudioAttribute",
       "relative_path": "functions/0x1b1a4.c",
-      "sha256": "edc56d9ef2f921ee3a53d5b0077627611f483bb29d71d3996851a5ea7e28dcd7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cfbfd1d1584d40169b7f36e87d4c1dfc071e74b4e657f2492616895d6860c5e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSessionPrivate::getAudioAttribute、QMessageLogger::debug、s；使用字符串 \"void QFunnyPlayerSessionPrivate::getAudioAttr…\"；根据条件分支处理"
     },
     {
       "address": "0x1b238",
@@ -3186,9 +3233,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::AudioStreamInfo,true>::Destruct",
       "relative_path": "functions/0x1b24c.c",
-      "sha256": "7c3214c7c4d11e9c8a8960cadbfb9937bacadd7fbd64c3d915d05902da2532f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ccd49c3b5061909c203070525c0939f42d61621a120aae5a023d596601aab72b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMediaPlayer::AudioStreamInfo::~AudioStreamInfo；返回处理结果"
     },
     {
       "address": "0x1b250",
@@ -3197,9 +3245,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::AudioStreamInfo,true>::Delete",
       "relative_path": "functions/0x1b250.c",
-      "sha256": "b8cb4295e68705175a3cdc9a4e68fc97118223cfa4a2927c1caedd78adee5106",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f697020236ff5da59ecfe9575d2cdab528b5ef6f1bcf653e3aab2b8d24b2e0e9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMediaPlayer::AudioStreamInfo::~AudioStreamInfo、operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1b268",
@@ -3208,9 +3257,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSession::metadataInvoke",
       "relative_path": "functions/0x1b268.c",
-      "sha256": "d72917fed2165b93debed3965e5c0c78e7784d472d9012868b28488e0b3766b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7d165a09b5c8ac5db9bc5d01976c3aa1bf6876cff00f0767dc73315f4a576d06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSession::metadataInvoke、QMessageLogger::debug、s、QVariant::toInt、QFunnyPlayerSessionPrivate::getAudioAttribute；使用字符串 \"qfunnyplayersession.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x1b3bc",
@@ -3249,9 +3299,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSession::waitMessageDone",
       "relative_path": "functions/0x1b450.c",
-      "sha256": "4dae6b98dc3e0bb52ce8b2477ebc7cb1a148981e292df3a8fc3c559281107ade",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e2d740c44dba55068e5ab77164591f6eefdba20e70779ecc03734b14dc5df8f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSession::waitMessageDone、QMessageLogger::debug、s、QMutex::lock、QMutex::unlock；使用字符串 \"qfunnyplayersession.cpp\"；返回处理结果"
     },
     {
       "address": "0x1b4d8",
@@ -3304,9 +3355,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSession::playbackRate",
       "relative_path": "functions/0x1b4ec.c",
-      "sha256": "cc5a06c5509e60e336271c57f6fa865a3710bf40962b4208daad83c5ddbcb748",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf0805eee5179b8c3815e1f891d6cf288e19961aa9fb93b7ca5ccd6f55c3ef6c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSession::playbackRate、QFunnyPlayerSessionPrivate::playbackRate；返回处理结果"
     },
     {
       "address": "0x1b4f2",
@@ -3365,9 +3417,10 @@
       "mode": "Thumb",
       "qualified_name": "MSPCBK_NavQueue::bufferingProgessChanged",
       "relative_path": "functions/0x1b6e4.c",
-      "sha256": "9346790178274df27519400e0eff36b78352701a842d418b75d4a5622823928b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06469e64e28da16ab2bfc552f28afbee6c7f13da1532aecb79edc6475904262f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MSPCBK_NavQueue::bufferingProgessChanged、QVariant::QVariant、QFunnyPlayerSessionPrivate::navQueueCallBack、QVariant::~QVariant；返回处理结果"
     },
     {
       "address": "0x1b710",
@@ -3376,9 +3429,10 @@
       "mode": "Thumb",
       "qualified_name": "MSPCBK_NavQueue::positionChanged",
       "relative_path": "functions/0x1b710.c",
-      "sha256": "f82a86584e1cb428b44656329214637981ecdda3892720f2cc1f5e2d74b075fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4d44fd4893cbc6eaf2887e1f265ee9841aa13083c7bfc29270d53a2a3f33d0c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MSPCBK_NavQueue::positionChanged、QVariant::QVariant、QFunnyPlayerSessionPrivate::navQueueCallBack、QVariant::~QVariant；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1b73c",
@@ -3397,9 +3451,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSession::availablePlaybackRanges",
       "relative_path": "functions/0x1b744.c",
-      "sha256": "254c3c57650dc9efdc556446a47345a83cb87478fe13d5fafbb302058eb3ed6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "68717b90ebd7a892377a6a8e463bb10f7a7be05cb7be169b0cd7c74bd8d95586",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSession::availablePlaybackRanges、QMediaTimeRange::QMediaTimeRange；返回处理结果"
     },
     {
       "address": "0x1b754",
@@ -3407,9 +3462,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b754.c",
-      "sha256": "496348d5fe3549b4a630c4754087d4ad6c8b06781e018e43a525fb348a99eb24",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd3fe232c22deec65384777cfbfffce0c9e24521e9b695387f9c9a19530f0f8b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMetaObject::normalizedType、FUN_0001999e、qt_metatype_id、QMetaType::registerNormalizedTypedef、QMetaType::registerNormalizedType；操作全局量 LAB_0001b7d2；根据条件分支处理"
     },
     {
       "address": "0x1b808",
@@ -3417,9 +3473,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b808.c",
-      "sha256": "70acfeea564d6f6445afeb6d15edb45c597c22fe3e9342cda52c42dc5d14155b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "70c16992091b11e2890cd64a1a9e9963d70a763846fa7bdf0b8575cf79be4a96",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMetaObject::normalizedType、FUN_0001999e、qt_metatype_id、QMetaType::registerNormalizedTypedef、QMetaType::registerNormalizedType；操作全局量 LAB_0001b886；根据条件分支处理"
     },
     {
       "address": "0x1b8bc",
@@ -3427,9 +3484,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b8bc.c",
-      "sha256": "cbd3c1d4e08f1caea5334990d29cd88c937d4f8a6949c36673837d067e3cb761",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1dc4e4553f41e94d1ea2c83be92b1d9e55b1ff03af49c7e77f59c2ca220ec6df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMetaObject::normalizedType、FUN_0001999e、qt_metatype_id、QMetaType::registerNormalizedTypedef、QMetaType::registerNormalizedType；操作全局量 LAB_0001b93a；根据条件分支处理"
     },
     {
       "address": "0x1b970",
@@ -3437,9 +3495,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b970.c",
-      "sha256": "7d182dee4c1f4f8b6e00ebace198ffdd6e68481d4160f4c756790f83caf72d64",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dad5333a4f24c11ff01cbfc1465967122e74533ba9b1a7a74f6cfa3fb7e94a75",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMetaObject::normalizedType、FUN_0001999e、qt_metatype_id、QMetaType::registerNormalizedTypedef、QMetaType::registerNormalizedType；操作全局量 LAB_0001b9ee；根据条件分支处理"
     },
     {
       "address": "0x1ba24",
@@ -3447,9 +3506,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ba24.c",
-      "sha256": "1aaf0af5e86b8c40a2196c3a03e35c03194bd3717bb01262fe3e78a5b973d9d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8887dddde2c436cf403f6112f5ee5f4f62a09a796984c308370bc4985ea653cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMetaObject::normalizedType、FUN_0001999e、qt_metatype_id、QMetaType::registerNormalizedTypedef、QMetaType::registerNormalizedType；操作全局量 LAB_0001baa2；根据条件分支处理"
     },
     {
       "address": "0x1bad8",
@@ -3457,9 +3517,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1bad8.c",
-      "sha256": "b525fe3298a8ead54bed402a9d5ee59a84e82ad7d47097266aab99db1d8db47c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "163f69cab1bc98b42287997c4b8fc78eccd4725b7e9e4c7643769fbf2fb31a67",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMetaObject::normalizedType、FUN_0001999e、qt_metatype_id、QMetaType::registerNormalizedTypedef、QMetaType::registerNormalizedType；操作全局量 LAB_0001bb56；根据条件分支处理"
     },
     {
       "address": "0x1bb8c",
@@ -3478,9 +3539,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,QVariant>::copy",
       "relative_path": "functions/0x1bbee.c",
-      "sha256": "2c0ecc8f2331a1d606bf251a1f30950c8021b47b7adf05579d181616938c13d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "03b9f8a57cd392d9ace509b2fc6045b2f4e5a7d956667f2358318099dcaeb906",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 createNode；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1bc56",
@@ -3499,9 +3561,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMap<QString,QVariant>,true>::Construct",
       "relative_path": "functions/0x1bc9c.c",
-      "sha256": "7760a99ad359e274ec89671d10e12ab1dfa06b64f21c05d25414cbe2fe10d77a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4a1857a1721763483436049570c88112c39ceaee96271ccc78ed24a9c22a1f2d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMap；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1bcc0",
@@ -3510,9 +3573,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMap<QString,QVariant>,true>::Create",
       "relative_path": "functions/0x1bcc0.c",
-      "sha256": "7631b25f6db0836e31aca3dd32245eed7391fbac34f07eae3c16148bcd1d0ac0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b49133eaf6979c696e5e2bc862bed2d949861dd3ad9883a229724fc7ed26083",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new、QMap；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1bd00",
@@ -3531,9 +3595,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QFunnyPlayerSession::MessageId,QVariant>::copy",
       "relative_path": "functions/0x1bd54.c",
-      "sha256": "877e1335965d45ff1700506b286112f67cf389ae279dee6ce900b831d6205f37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84a397bfe93dbb32b10e143f1d99212732906831be5c46701d4f35443e5d6bba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 createNode；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1bdbc",
@@ -3611,9 +3676,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMap<QString,QVariant>,true>::Destruct",
       "relative_path": "functions/0x1c324.c",
-      "sha256": "5313361e39f45e3148fa9942b0dfb2d7cdeb30ea9725823694186a036047464d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "730f76d230609a26fe2b93e6e14f01ce8d5e69f6707c6544d4d001299ce8b052",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMap；返回处理结果"
     },
     {
       "address": "0x1c328",
@@ -3622,9 +3688,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMap<QString,QVariant>,true>::Delete",
       "relative_path": "functions/0x1c328.c",
-      "sha256": "23b4e8c42c0a91fd4d142a383c13ddec2fae65d4ce44c1bb701595cd5786e380",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4af72ba22f4d25569db8b67e809aabcf99054d8a0e41a6b2c675a867c8bc2773",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMap、operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1c340",
@@ -3653,9 +3720,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QFunnyPlayerSession::MessageId,QVariant>::destroy",
       "relative_path": "functions/0x1c448.c",
-      "sha256": "06535d2da1e1e0695c7d8d6d9d897624c8b84a4beb2ceb655e367689fe93fa93",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec35c9a049b985d110115e49068ff39290ee4a5f3ecc52f6b6a58f4521b7ece2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 destroySubTree、QMapDataBase::freeTree、QMapDataBase::freeData；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1c468",
@@ -3673,9 +3741,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c47e.c",
-      "sha256": "4c4e251f0c31e45a4b95381b87081bf0d52658b6b4cdb0c2346b90507660991b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c79c06a6e54597fb1eb70bd482b86803d7cfd2c09456861558ae5982ce5147e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QMap、operator_delete；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1c4a2",
@@ -3683,9 +3752,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c4a2.c",
-      "sha256": "953fec7bb02b75ab4a5ce97b3844a9189b47b7a280f68b2f330cc473f185929b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac4513e06a094c153add4b5a7600dd2771672a606ec2afca1667b3c5806c1fa4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001c47e、QListData::dispose；读写参数对象字段"
     },
     {
       "address": "0x1c4c4",
@@ -3704,9 +3774,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSession::stop",
       "relative_path": "functions/0x1c4dc.c",
-      "sha256": "58c0f22a5a7f30273dd2aef8ac94a810bcc133b9c251ba8984981d39b582e7b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f678d0475efffc5e6367f0b251adc459dd3840e959e41888f329276976c1a145",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSession::stop、QMutex::lock、QMutex::unlock、QFunnyPlayerSessionPrivate::listLock、QList；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1c538",
@@ -3725,9 +3796,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::detach_helper_grow",
       "relative_path": "functions/0x1c59c.c",
-      "sha256": "31a3ee18ded05c266a8dbc8c225e40bbebda5ed70efa7797b7bdff2737356e85",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "495d438316a957e6e2aca5990f98187fc5ff6a843de835c728a79767e1514f49",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QListData::detach_grow、node_copy、QtPrivate::RefCount::deref、FUN_0001c4a2；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1c65e",
@@ -3746,9 +3818,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSession::manageActList",
       "relative_path": "functions/0x1c6bc.c",
-      "sha256": "5314fc488850cbb8c798bdec17646ac3c3fd8c9d0076bfb78cce05b977307382",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb3e46dafc7eca560f240dfbf9cb5ad8da7eaea291995443ca5d1c9fd52383ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSession::manageActList、QFunnyPlayerSessionPrivate::listLock、QMutex::lock、QFunnyPlayerSessionPrivate::listUnlock、QMessageLogger::debug；使用字符串 \"qfunnyplayersession.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x1c8d0",
@@ -3757,9 +3830,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QVariantValueHelper<int>::metaType",
       "relative_path": "functions/0x1c8d0.c",
-      "sha256": "08ad67b022c5462417af9995de057defaf31cc08757c2974abfdc4805ed9cb40",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ef642c54b3568ef7dad36cca6a5efc8af551200f7e669308d8b6623a74cbff4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QVariant::userType、QVariant::constData、QVariant::convert；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1c8fa",
@@ -3768,9 +3842,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QVariantValueHelper<bool>::metaType",
       "relative_path": "functions/0x1c8fa.c",
-      "sha256": "9496ec07d00a7b57b44d0178e21dc2c1560da083799971aca4ccfb7374479d7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a11cb95dc14875c8ec7c4c3c209add2980b57d9bf8abff2f1b879c9678da908f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QVariant::userType、QVariant::constData、QVariant::convert；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1c928",
@@ -3779,9 +3854,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::detach_helper",
       "relative_path": "functions/0x1c928.c",
-      "sha256": "125e4eb65ac978efb7922b47573e18c80516c7ae87dc9f3e2aa57eb3c103f9a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eea1237fab2fd0a110b768968dacc13828ba10b7012360256df9f0bfd90caf32",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QListData::detach、node_copy、QtPrivate::RefCount::deref、FUN_0001c4a2；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1c984",
@@ -3830,9 +3906,10 @@
       "mode": "Thumb",
       "qualified_name": "MSPCBK_NavQueue::mediaAvailableChanged",
       "relative_path": "functions/0x1cbd0.c",
-      "sha256": "9663cdd5ae038ccf8313561aa7b714e93505050f1e346280b89eb691ba992c32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "114f8e69121d34403e88e3ef1d6c31f81a034fc3a8736b74791bd21e9372926f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MSPCBK_NavQueue::mediaAvailableChanged、QMessageLogger::debug、QDebug::~QDebug；使用字符串 \"qfunnyplayersession.cpp\"；返回处理结果"
     },
     {
       "address": "0x1cc50",
@@ -3841,9 +3918,10 @@
       "mode": "Thumb",
       "qualified_name": "MSPCBK_NavQueue::aboutToFinish",
       "relative_path": "functions/0x1cc50.c",
-      "sha256": "b735e8a64acc143074c7129d2d3d27bd7c41e847de8eeda02e5d4f8859bc221a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3c6a493ce00b2075ca3c008c70a73612bd9758ebf05ee3ebb9cdc8a182c1d7cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MSPCBK_NavQueue::aboutToFinish、QMessageLogger::debug、QDebug::~QDebug；使用字符串 \"qfunnyplayersession.cpp\"；返回处理结果"
     },
     {
       "address": "0x1ccb4",
@@ -3852,9 +3930,10 @@
       "mode": "Thumb",
       "qualified_name": "MSPCBK_NavQueue::playbackFinish",
       "relative_path": "functions/0x1ccb4.c",
-      "sha256": "870c242711bdf7b35b35d38b981dc432a099459dcf9f49a33176d94a6b27736b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5f74819c1630a40fc1edffbcf324af16c3dbd5346d884b02c18d2388729ab0fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MSPCBK_NavQueue::playbackFinish、QMessageLogger::debug、QDebug::~QDebug、QVariant::QVariant、QFunnyPlayerSessionPrivate::navQueueCallBack；使用字符串 \"qfunnyplayersession.cpp\"；返回处理结果"
     },
     {
       "address": "0x1cd3c",
@@ -3863,9 +3942,10 @@
       "mode": "Thumb",
       "qualified_name": "MSPCBK_NavQueue::prepared",
       "relative_path": "functions/0x1cd3c.c",
-      "sha256": "4557a22c4daf79f108de92658bef87dac7935e36a47e89e554cc095455236b41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "901b8cf9e570159a86fd1ef0c7ea3f6397f7a08931a22702b171dc6e27fa33ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MSPCBK_NavQueue::prepared、QMessageLogger::debug、QDebug::~QDebug、QFunnyPlayerSessionPrivate::prepareDone、QSemaphore::release；使用字符串 \"qfunnyplayersession.cpp\"；返回处理结果"
     },
     {
       "address": "0x1cdb0",
@@ -3874,9 +3954,10 @@
       "mode": "Thumb",
       "qualified_name": "MSPCBK_NavQueue::speedChanged",
       "relative_path": "functions/0x1cdb0.c",
-      "sha256": "1dbe71b90b0d44735bf4809448287d89c677ca49e9b587949a75e38b240307ec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc41cd854495056dad9c8c45fd13ba72dac3cb95c77d37b8b5c74ce1718fe75e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MSPCBK_NavQueue::speedChanged、QMessageLogger::debug、QDebug::maybeSpace、QDebug::~QDebug、QVariant::QVariant；使用字符串 \"qfunnyplayersession.cpp\"；返回处理结果"
     },
     {
       "address": "0x1ce58",
@@ -3885,9 +3966,10 @@
       "mode": "Thumb",
       "qualified_name": "MSPCBK_NavQueue::error",
       "relative_path": "functions/0x1ce58.c",
-      "sha256": "2ce6dd240fcffc7c4f95ad3e1a1fd57e6b50dd3e7a4d819b7327dfc682e71a96",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "143765eea44ab13e5ab556b3cfbdf07c0d605bf40643b2b3a68327e3ea01e8b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MSPCBK_NavQueue::error、QMessageLogger::debug、QDebug::~QDebug、QVariant::QVariant、QFunnyPlayerSessionPrivate::navQueueCallBack；使用字符串 \"qfunnyplayersession.cpp\"；返回处理结果"
     },
     {
       "address": "0x1cee8",
@@ -3896,9 +3978,10 @@
       "mode": "Thumb",
       "qualified_name": "MSPCBK_NavQueue::seekableChanged",
       "relative_path": "functions/0x1cee8.c",
-      "sha256": "2b105399cfa8bc90b6f37944f2e5ad99dfda2a32e923df6df1aef23e22116f4f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6db41ef192e82262dde5477acce27588aa6ccb78a102a244243e5736cc350beb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MSPCBK_NavQueue::seekableChanged、QMessageLogger::debug、QDebug::maybeSpace、QDebug::~QDebug、QVariant::QVariant；使用字符串 \"qfunnyplayersession.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x1cf9c",
@@ -3907,9 +3990,10 @@
       "mode": "Thumb",
       "qualified_name": "MSPCBK_NavQueue::streamChanged",
       "relative_path": "functions/0x1cf9c.c",
-      "sha256": "7abf785d5308b749a394409959c30cb6467442e8f3daec6cb696e9fc0dac10cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13e555cbec9709065216e565fe4284b932acc6aee073ea983f030996c8564eef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MSPCBK_NavQueue::streamChanged、QMessageLogger::debug、QDebug::~QDebug；使用字符串 \"qfunnyplayersession.cpp\"；返回处理结果"
     },
     {
       "address": "0x1d01c",
@@ -3918,9 +4002,10 @@
       "mode": "Thumb",
       "qualified_name": "MSPCBK_NavQueue::volumeChanged",
       "relative_path": "functions/0x1d01c.c",
-      "sha256": "f1ed4a5369fb002b00d25ed9895e6ba7d9f7f7dbcb2edd4ca84cb873516b9c36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "191f22d5c64d46ce6808bd22b8fe149d6c0e5140066afc789720f1a545f797cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MSPCBK_NavQueue::volumeChanged、QMessageLogger::debug、QDebug::~QDebug；使用字符串 \"qfunnyplayersession.cpp\"；返回处理结果"
     },
     {
       "address": "0x1d088",
@@ -3929,9 +4014,10 @@
       "mode": "Thumb",
       "qualified_name": "MSPCBK_NavQueue::stateChanged",
       "relative_path": "functions/0x1d088.c",
-      "sha256": "c9213d08ad283166529571ea7ecb1af7fbd791260ddcea69748da38355945ea0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71a053f2a641a9e7f58302dfde10ccf1b69c42c26d9d75840d8417d3fac081cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MSPCBK_NavQueue::stateChanged、QMessageLogger::debug、QDebug::~QDebug、QVariant::QVariant、QFunnyPlayerSessionPrivate::navQueueCallBack；使用字符串 \"qfunnyplayersession.cpp\"；返回处理结果"
     },
     {
       "address": "0x1d118",
@@ -3940,9 +4026,10 @@
       "mode": "Thumb",
       "qualified_name": "MSPCBK_NavQueue::durationChanged",
       "relative_path": "functions/0x1d118.c",
-      "sha256": "fbd2f5ed9754b492b681c8b9af9a4779b05cacf40084c773dd630b0403a98b9b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d34d00a7328d1c1881a65a503cb713fee5de314a8ad010e5c4aa7aef4ccc06e0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MSPCBK_NavQueue::durationChanged、QMessageLogger::debug、QDebug::maybeSpace、QDebug::~QDebug、QVariant::QVariant；使用字符串 \"qfunnyplayersession.cpp\"；读写参数对象字段"
     },
     {
       "address": "0x1d1c0",
@@ -3991,9 +4078,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSessionPrivate::play",
       "relative_path": "functions/0x1d868.c",
-      "sha256": "85e1b47618dc97e1395648f244b01afeb270b1994bda8bc9a25c632ac170c616",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aafc0f40252abe4a337b137cb7aaa7e04b091773235a943660bc46e24bf631b5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSessionPrivate::play、QMessageLogger::debug、s、QMutexLocker::QMutexLocker、QString::QString；使用字符串 \"qfunnyplayersession.cpp\"；并访问全局量 LAB_0001d8f4"
     },
     {
       "address": "0x1dbcc",
@@ -4012,9 +4100,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyPlayerSession::actMessage",
       "relative_path": "functions/0x1de84.c",
-      "sha256": "cd5bebbabe14e0490c77220de6184b66fb4c8d1dbaf90d3486462e22267a3ad2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b2c63501913a62a22af4c87919077c2e0816105dbf698d0c3164d19ed0879ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyPlayerSession::actMessage、QMessageLogger::debug、s、QMutex::unlock、QVariant::userType；使用字符串 \"default\"；并访问全局量 LAB_0001e14a"
     },
     {
       "address": "0x1e274",
@@ -4032,9 +4121,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1e304.c",
-      "sha256": "fa7c4cff4a42f27c8c0c2f1e02d34cf2055ae7759d3f4ab44d2e85269ca32e28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db8ca17cefeed2219987cf64a28fb27fa2fb575d23a30a5731d92ec36f5c0de9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、QString::QString；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1e360",
@@ -4043,9 +4133,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromUtf8",
       "relative_path": "functions/0x1e360.c",
-      "sha256": "da769a18dd8874dd1da8088261d12f7e690d811f147bdad0fb537fa8105399b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e55bfa4b6982c309308722a9675c012b17737d4ad8ed932a36c30bea3075da86",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QString::fromUtf8、strlen、QString::fromUtf8_helper；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1e380",
@@ -4054,9 +4145,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromUtf8",
       "relative_path": "functions/0x1e380.c",
-      "sha256": "986bedb10a81dec3bb1fc97ae7678ae3cb5928e8c89c637ea123267584f2d1a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76687e30552582825c9146f4a3623d370050bbe6d4cce9f85704357a6a93bf4c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QString::fromUtf8；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1e3a8",
@@ -4064,9 +4156,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1e3a8.c",
-      "sha256": "2936353f63681dbe38e5b77c2d76a2d53a6ac232db0a265ffc54f3b656902083",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd85b6c75f723863fb35b4121d67bd694c7e97e798cb9c1541193396144b4f63",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QByteArray::QByteArray、QTextCodec::codecForName、QByteArray::~QByteArray、QString::QString、QTextCodec::toUnicode；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1e422",
@@ -4074,9 +4167,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1e422.c",
-      "sha256": "80218da68566b7c31c848cf5c1ef3cf84344748db571b33f690ae1c8bb82f482",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c47c0cc7868c8161cc25e6968ff1a6bd33902665c37658ef0c6daa77a9f4d785",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QString::toUtf8_helper、QTextCodec::codecForName、QByteArray::~QByteArray、QString::QString、QTextCodec::toUnicode；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1e498",
@@ -4145,9 +4239,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyMetaDataSession::detect",
       "relative_path": "functions/0x1e80c.c",
-      "sha256": "e34cc80466facbcb6bab850ca41391e8f6195c7f8126c1b590d45df24a3eb0c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2905b36aa6a2a4b0e4de10c5fa1e5d62d644a7930962a24f13d3c548527d5e96",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyMetaDataSession::detect、malloc、s、memcpy、uchardet_new；使用字符串 \"D/FPMetaSession %s(%d):data is null\"；根据条件分支处理"
     },
     {
       "address": "0x1e990",
@@ -4156,9 +4251,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyMetaDataSession::fromCharToQstring",
       "relative_path": "functions/0x1e990.c",
-      "sha256": "ae088c9d71390eb30f76b4f303b42fe8f20733044ac0db1af26e649002b0d5da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af497976d177d19412cc2d25c4aba2d9d3622fbfb270c40fb607bde394cbdb95",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyMetaDataSession::fromCharToQstring、strlen、spplfctrl::SPPlatformControl::GetInstance、QString::QString、spplfctrl::SPPlatformControl::ReleaseInstance；使用字符串 \"qfunnymetadatasession.cpp\"；并访问全局量 LAB_0001ea24"
     },
     {
       "address": "0x1eac4",
@@ -4187,9 +4283,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QString,QVariant>::destroy",
       "relative_path": "functions/0x1eae6.c",
-      "sha256": "7add894eea2cbc8b489e9d166709cdd955ad211936fb608fb2668c01b3785e99",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a4dd2825c330bb8b44ddb30a016318f00aa8862c571464adc44cd267ca638c9c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 destroySubTree、QMapDataBase::freeTree、QMapDataBase::freeData；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1eb06",
@@ -4208,9 +4305,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyMetaDataSession::fillMetadataMap",
       "relative_path": "functions/0x1ebb4.c",
-      "sha256": "ecaddd04fa9f5a35131e0a9d5e0346965f8edee27f68cd4e58c322ec191e3723",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "688c455268eafe81399739a0192064758b1c8f1ef78f6974816edfff8c21e4e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyMetaDataSession::fillMetadataMap、QtPrivate::RefCount::deref、destroy、QVariant::QVariant、insert；使用字符串 \"%s%s\"；并访问全局量 LAB_0001f004"
     },
     {
       "address": "0x1f1f8",
@@ -4219,9 +4317,10 @@
       "mode": "Thumb",
       "qualified_name": "QFunnyMetaDataSession::SubCharToQstring",
       "relative_path": "functions/0x1f1f8.c",
-      "sha256": "349042e919a10785ac6860f6b546c092941a5d289bf023ef0c55320c275b6a50",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c807ea5eb383ea6b7073c60f41712a7879a54dd907728178dcdf5d4e3919f3f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QFunnyMetaDataSession::SubCharToQstring、QString::QString、FUN_0001e422、FUN_0001e304、QMessageLogger::debug；使用字符串 \"ISO-8859-1\"；并访问全局量 LAB_0001f23e"
     },
     {
       "address": "0x1f3c0",
@@ -4360,9 +4459,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaMessage,true>::Construct",
       "relative_path": "functions/0x1fac6.c",
-      "sha256": "73ccf264a8060a65f0ad3ba9935399c9d24f14aa9822f1204c2543694848a9c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca7d8fdd6af5cca14633d7fbfc61f26ac71d19b55446b523618f09ef2c4c3478",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1face",
@@ -4371,9 +4471,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaMessage,true>::Create",
       "relative_path": "functions/0x1face.c",
-      "sha256": "36183ed9fb1e8e4376e0b95dcd54b8335dcc4ec41ed3b082e6cea8e0d92c69c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7bb263ae9660ee9ad876dbed40220b129e8520e2f81702915ae8aab0e4166bcc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1fae8",
@@ -4382,9 +4483,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaMessage,true>::Delete",
       "relative_path": "functions/0x1fae8.c",
-      "sha256": "18c22b89eec592df457ec56d4000929d26742090fb85b2efa870b127b975798d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6de1a0cacb3d8fc01c967665fdbbeab57c192af73294674cc05f0f30ecc4920",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1faf4",
@@ -4572,9 +4674,10 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<QMediaPlayer::MediaMessage>::qt_metatype_id",
       "relative_path": "functions/0x1fe20.c",
-      "sha256": "230452a40ef6ad53a29d7c3e3f58f9e931edcaf38031dd3518c2adbe99e0d6eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "885aee730d2367c8ff8c899da7113f3698851077d1c7220643f1a1de6a0ade4e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001fe18、QMetaObject::normalizedType、QMetaType::registerNormalizedType、QByteArray::~QByteArray；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1feac",
@@ -4583,9 +4686,10 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<QFunnyPlayerSession::MessageId>::qt_metatype_id",
       "relative_path": "functions/0x1feac.c",
-      "sha256": "4b4f92f0a4699c7156b3f99e07edb16a127dc57e5210edad9155a40841d30b7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d155322d87a6ec0946e04805aff6630755d5e9a0a02be44a1639e7dc5db66d2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001fe18、QMetaObject::normalizedType、QMetaType::registerNormalizedType、QByteArray::~QByteArray；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1ff38",
@@ -4594,9 +4698,10 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<QFunnyPlayerSession::PlayerState>::qt_metatype_id",
       "relative_path": "functions/0x1ff38.c",
-      "sha256": "dbf971ef24bf62499ac992d5605b28644804c41b6b038d22a800e7954f468cfe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c566c304166fe04d264c29185789150ecf69497e18baf279d58c50fb76c28f5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001fe18、QMetaObject::normalizedType、QMetaType::registerNormalizedType、QByteArray::~QByteArray；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1ffc4",

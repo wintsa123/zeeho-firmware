@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：设置 URI scheme 并同步端口（HTTP 用 80，HTTPS 用 443），非法枚举触发断言
 // 名称：SetScheme
 // 地址：0x3235fe
 // 组件：libaws-cpp-sdk-core.so

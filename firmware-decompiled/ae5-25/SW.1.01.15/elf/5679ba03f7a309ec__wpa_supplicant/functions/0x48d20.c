@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 1 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001e760、FUN_0004886c、FUN_0001eaba、FUN_000545e2、FUN_000204c8，使用字符串 "P2P: Could not figure out whether group is pe…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00048d20
 // 地址：0x48d20
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、do_writepages 的调用。
+// 功能：对单个 inode 执行写回：断言持有 I_SYNC 锁（否则 warn）；调 do_writepages 写回页缓存；若 WB_SYNC_ALL 且要求等待则 filemap_fdatawait；依据 i_state 与 writeback_control 计算需清除/保留的脏标志，仍有待写数据时重新 __mark_inode_dirty(I_DIRTY_SYNC)；若需同步元数据且 inode 非坏，则调用 sb->s_op->write_inode 回调；返回写回过程中的错误码。
 // 名称：__writeback_single_inode
 // 地址：0xc04ab260
 // 组件：Linux

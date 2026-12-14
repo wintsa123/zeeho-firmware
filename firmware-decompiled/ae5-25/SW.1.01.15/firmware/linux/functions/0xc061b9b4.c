@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_release_all、__skb_clone 的调用。
+// 功能：把目标 skb 改造成源 skb 的克隆：先释放目标原有数据区，再复制头部与共享数据引用。
 // 名称：skb_morph
 // 地址：0xc061b9b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OpenSSLDie、EVP_MD_CTX_init 的调用。
+// 功能：实现 EVP_BytesToKey：处理相关业务逻辑；调用 OpenSSLDie、EVP_MD_CTX_init、EVP_DigestInit_ex、EVP_DigestUpdate、EVP_DigestFinal_ex，使用字符串 "evp_key.c"，并访问全局量 LAB_0020d002，根据条件分支处理。
 // 名称：EVP_BytesToKey
 // 地址：0x20cfc0
 // 组件：libECSDK.so

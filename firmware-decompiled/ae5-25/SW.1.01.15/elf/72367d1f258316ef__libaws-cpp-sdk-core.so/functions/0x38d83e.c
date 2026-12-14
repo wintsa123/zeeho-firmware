@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_new、__assert_fail 的调用。
+// 功能：OpenSSLCipher Init：根据给定密钥/IV 字节和算法初始化 EVP_CIPHER_CTX，创建 cipher 并设置填充/模式，失败记录 OpenSSL 错误。
 // 名称：Init
 // 地址：0x38d83e
 // 组件：libaws-cpp-sdk-core.so

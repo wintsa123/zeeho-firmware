@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、disableIRQinterrupts 的调用。
+// 功能：回收指定链表中的干净页：构造扫描上下文后调用 shrink_page_list 回收。
 // 名称：reclaim_clean_pages_from_list
 // 地址：0xc046eb60
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tuple 的调用。
+// 功能：析构 SubmitToThread 捕获对象内部的 tuple<std::function<void()>> 并返回对象首地址。
 // 名称：FUN_00392a42
 // 地址：0x392a42
 // 组件：libaws-cpp-sdk-core.so

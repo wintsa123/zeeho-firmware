@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、session_tracker_chk_for_sta 的调用。
+// 功能：实现 session_tracker_chk_for_adapter：处理相关业务逻辑；调用 rtw_end_of_queue_search、session_tracker_chk_for_sta、__local_bh_enable_ip，包含循环遍历，读写参数对象字段。
 // 名称：session_tracker_chk_for_adapter
 // 地址：0x144f8
 // 组件：8821cs.ko

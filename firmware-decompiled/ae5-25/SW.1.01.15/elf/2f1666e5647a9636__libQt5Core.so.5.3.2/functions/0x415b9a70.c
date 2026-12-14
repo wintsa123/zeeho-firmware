@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 updateCurrentTime、repairTimersIfNeeded 的调用。
+// 功能：实现 timerWait：执行同步、等待或加解锁操作；调用 QTimerInfoList::timerWait、updateCurrentTime、repairTimersIfNeeded、FUN_415ba036、FUN_415ba058，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：timerWait
 // 地址：0x415b9a70
 // 组件：libQt5Core.so.5.3.2

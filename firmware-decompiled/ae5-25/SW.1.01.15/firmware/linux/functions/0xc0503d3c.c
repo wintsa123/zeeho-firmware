@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、mnt_may_suid 的调用。
+// 功能：cap_bprm_set_creds 回调：exec 时计算新凭据的能力：校验能力集一致性，按需读取文件 capabilities（mnt_may_suid/get_vfs_caps_from_disk），合并 permitted/inheritable 并设置 secureexec 等标志，处理错误返回。
 // 名称：cap_bprm_set_creds
 // 地址：0xc0503d3c
 // 组件：Linux

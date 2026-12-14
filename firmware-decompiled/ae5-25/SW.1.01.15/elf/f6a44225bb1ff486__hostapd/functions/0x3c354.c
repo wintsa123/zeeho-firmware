@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00034404、FUN_00033bd0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00034404、FUN_00033bd0、FUN_0003bf60，使用字符串 "No response from Authentication server %s:%d …"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003c354
 // 地址：0x3c354
 // 组件：hostapd

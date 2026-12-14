@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、sr_do_ioctl 的调用。
+// 功能：设置光盘读取速度：根据请求速度构造 SET CD SPEED 命令（速度值与标志），调用 sr_do_ioctl 执行并返回结果。
 // 名称：sr_select_speed
 // 地址：0xc05a4790
 // 组件：Linux

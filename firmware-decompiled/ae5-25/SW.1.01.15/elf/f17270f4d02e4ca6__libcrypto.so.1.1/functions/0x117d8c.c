@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：实现 CRYPTO_cbc128_decrypt：处理相关业务逻辑；调用 CONCAT17、CONCAT16、CONCAT15，操作全局量 LAB_0011839c、LAB_00117e60，根据条件分支处理，包含循环遍历。
 // 名称：CRYPTO_cbc128_decrypt
 // 地址：0x117d8c
 // 组件：libcrypto.so.1.1

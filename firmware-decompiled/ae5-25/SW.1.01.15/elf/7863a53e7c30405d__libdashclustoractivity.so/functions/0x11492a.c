@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach_helper、append 的调用。
+// 功能：MainMenu::SetMenuConfig：遍历传入的配置项列表，把每项内嵌的 OperatorWidget 共享指针追加到主菜单的控件列表（this+0x30）（必要时先分离配置列表）。
 // 名称：SetMenuConfig
 // 地址：0x11492a
 // 组件：libdashclustoractivity.so

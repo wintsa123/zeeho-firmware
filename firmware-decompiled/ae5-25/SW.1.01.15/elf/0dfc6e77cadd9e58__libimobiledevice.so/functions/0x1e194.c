@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 heartbeat_receive：查询、读取或获取所需数据；操作全局量 LAB_000171c8。
 // 名称：heartbeat_receive
 // 地址：0x1e194
 // 组件：libimobiledevice.so

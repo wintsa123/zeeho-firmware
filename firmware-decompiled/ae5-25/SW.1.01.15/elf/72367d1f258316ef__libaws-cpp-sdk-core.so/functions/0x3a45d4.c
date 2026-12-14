@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 Continue 请求处理回调 std::function<bool(const HttpRequest*)> 赋值到请求对象 +0x74 槽位。
 // 名称：SetContinueRequestHandle
 // 地址：0x3a45d4
 // 组件：libaws-cpp-sdk-core.so

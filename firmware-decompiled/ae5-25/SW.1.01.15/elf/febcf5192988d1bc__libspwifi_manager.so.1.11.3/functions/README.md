@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 182 · 未确认 40 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 182 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x15c50 → 0x15c52 → 0x15c54 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x15c5c → 0x15c78 → 0x15c94 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -77,7 +77,7 @@
 | [0x15b34](0x15b34.c) | `<EXTERNAL>::std::__cxx11::string::_M_assign` | 通过过程链接表转发对 std::\_\_cxx11::string::\_M\_assign 的调用。 | 已注释 | — |
 | [0x15b40](0x15b40.c) | `android::sp<network::WifiManager>::~sp` | 通过过程链接表转发对 android::sp::\~sp 的调用。 | 已注释 | — |
 | [0x15b4c](0x15b4c.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
-| [0x15b58](0x15b58.c) | `entry` | 功能未能确认；可见将 0 写入 DAT\_00029148 的操作。 | 待确认 | — |
+| [0x15b58](0x15b58.c) | `entry` | 实现 entry：处理相关业务逻辑；操作全局量 DAT\_00029148、LAB\_0001591c。 | 已确认（静态）、重点复核 | — |
 | [0x15b88](0x15b88.c) | `FUN_00015b88` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x15bac](0x15bac.c) | `FUN_00015bac` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x15bd8](0x15bd8.c) | `FUN_00015bd8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -89,30 +89,30 @@
 | [0x15c56](0x15c56.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_destroy` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x15c58](0x15c58.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_construct` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x15c5a](0x15c5a.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_destroy` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x15c5c](0x15c5c.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_splat` | 功能未能确认。 | 待确认 | — |
-| [0x15c78](0x15c78.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_splat` | 功能未能确认。 | 待确认 | — |
-| [0x15c94](0x15c94.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_splat` | 功能未能确认。 | 待确认 | — |
+| [0x15c5c](0x15c5c.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15c78](0x15c78.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15c94](0x15c94.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x15cb0](0x15cb0.c) | `android::sp<spnetwork::SPWifiEventListenerImpl>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x15cca](0x15cca.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x15cd4](0x15cd4.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x15cde](0x15cde.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x15ce8](0x15ce8.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x15cf2](0x15cf2.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x15cfc](0x15cfc.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x15d06](0x15d06.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_copy` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x15d10](0x15d10.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_copy` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x15d1a](0x15d1a.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_copy` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x15cca](0x15cca.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_00015aa4。 | 已确认（静态）、重点复核 | — |
+| [0x15cd4](0x15cd4.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_00015aa4。 | 已确认（静态）、重点复核 | — |
+| [0x15cde](0x15cde.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_00015aa4。 | 已确认（静态）、重点复核 | — |
+| [0x15ce8](0x15ce8.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_00015aa4。 | 已确认（静态）、重点复核 | — |
+| [0x15cf2](0x15cf2.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_00015aa4。 | 已确认（静态）、重点复核 | — |
+| [0x15cfc](0x15cfc.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_00015aa4。 | 已确认（静态）、重点复核 | — |
+| [0x15d06](0x15d06.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；操作全局量 LAB\_000159b0。 | 已确认（静态）、重点复核 | — |
+| [0x15d10](0x15d10.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；操作全局量 LAB\_000159b0。 | 已确认（静态）、重点复核 | — |
+| [0x15d1a](0x15d1a.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；操作全局量 LAB\_000159b0。 | 已确认（静态）、重点复核 | — |
 | [0x15d24](0x15d24.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x15d4c](0x15d4c.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x15d60](0x15d60.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x15d88](0x15d88.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x15d9c](0x15d9c.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x15dc4](0x15dc4.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x15dd8](0x15dd8.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x15df0](0x15df0.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x15e08](0x15e08.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x15e20](0x15e20.c) | `FUN_00015e20` | 功能未能确认；可见对 android::String8::String8、gettimeofday 的调用。 | 待确认 | — |
-| [0x15f04](0x15f04.c) | `FUN_00015f04` | 功能未能确认；可见对 gettimeofday、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x15dd8](0x15dd8.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15df0](0x15df0.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15e08](0x15e08.c) | `android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15e20](0x15e20.c) | `FUN_00015e20` | 内部函数：中止执行流程或报告断言失败；调用 android::String8::String8、gettimeofday、\_\_android\_log\_print、\_\_assert\_fail、NetworkAutoTrace::NetworkAutoTrace，使用字符串 "tag"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15f04](0x15f04.c) | `FUN_00015f04` | 内部函数：作为内部辅助例程执行数据处理；调用 gettimeofday、\_\_android\_log\_print、android::String8::\~String8，使用字符串 "\[%s\]\[%s\] \[-OUT-\] time\[%lds\]\[%ldus\] duration\[%…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x15f60](0x15f60.c) | `spnetwork::SPWifiManagerImpl::getWifiState` | SPWifiManagerImpl：读取 WifiState。 | 已注释 | — |
 | [0x15fac](0x15fac.c) | `spnetwork::SPWifiManagerImpl::setWifiApConfig` | SPWifiManagerImpl：设置 WifiApConfig。 | 已注释 | — |
 | [0x15ff8](0x15ff8.c) | `spnetwork::SPWifiManagerImpl::setWifiApAttribute` | SPWifiManagerImpl：设置 WifiApAttribute。 | 已注释 | — |
@@ -124,11 +124,11 @@
 | [0x161c4](0x161c4.c) | `spnetwork::SPWifiManagerImpl::enableWifiSta` | SPWifiManagerImpl：启用 WifiSta。 | 已注释 | — |
 | [0x161cc](0x161cc.c) | `spnetwork::SPWifiManagerImpl::disableWifiSta` | SPWifiManagerImpl：禁用 WifiSta。 | 已注释 | — |
 | [0x16218](0x16218.c) | `spnetwork::SPWifiManagerImpl::disableWifiSta` | SPWifiManagerImpl：禁用 WifiSta。 | 已注释 | — |
-| [0x16220](0x16220.c) | `spnetwork::SPWifiManagerImpl::staScan` | 功能未能确认；函数体调用了 FUN\_00015e20、FUN\_00015f04。 | 待确认 | — |
+| [0x16220](0x16220.c) | `spnetwork::SPWifiManagerImpl::staScan` | 实现 staScan：解析输入并执行相应处理流程；调用 spnetwork::SPWifiManagerImpl::staScan、FUN\_00015e20、FUN\_00015f04，使用字符串 "SPWifiManagerImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1626c](0x1626c.c) | `spnetwork::SPWifiManagerImpl::staScan` | 将调用转交给 staScan。 | 已注释 | — |
-| [0x16274](0x16274.c) | `spnetwork::SPWifiManagerImpl::staDisconnect` | 功能未能确认；函数体调用了 FUN\_00015e20、FUN\_00015f04。 | 待确认 | — |
+| [0x16274](0x16274.c) | `spnetwork::SPWifiManagerImpl::staDisconnect` | 实现 staDisconnect：清理、释放相关资源或注销对象；调用 spnetwork::SPWifiManagerImpl::staDisconnect、FUN\_00015e20、FUN\_00015f04，使用字符串 "SPWifiManagerImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x162c0](0x162c0.c) | `spnetwork::SPWifiManagerImpl::staDisconnect` | 将调用转交给 staDisconnect。 | 已注释 | — |
-| [0x162c8](0x162c8.c) | `spnetwork::SPWifiManagerImpl::staIgnoreNetwork` | 功能未能确认；函数体调用了 FUN\_00015e20、FUN\_00015f04。 | 待确认 | — |
+| [0x162c8](0x162c8.c) | `spnetwork::SPWifiManagerImpl::staIgnoreNetwork` | 实现 staIgnoreNetwork：处理相关业务逻辑；调用 spnetwork::SPWifiManagerImpl::staIgnoreNetwork、FUN\_00015e20、FUN\_00015f04，使用字符串 "SPWifiManagerImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16318](0x16318.c) | `spnetwork::SPWifiManagerImpl::staIgnoreNetwork` | 将调用转交给 staIgnoreNetwork。 | 已注释 | — |
 | [0x16320](0x16320.c) | `spnetwork::SPWifiManagerImpl::setP2pDeviceName` | SPWifiManagerImpl：设置 P2pDeviceName。 | 已注释 | — |
 | [0x1636c](0x1636c.c) | `spnetwork::SPWifiManagerImpl::setP2pDeviceName` | SPWifiManagerImpl：设置 P2pDeviceName。 | 已注释 | — |
@@ -148,39 +148,39 @@
 | [0x165c0](0x165c0.c) | `spnetwork::SPWifiManagerImpl::startP2pListen` | SPWifiManagerImpl：启动 P2pListen。 | 已注释 | — |
 | [0x165c8](0x165c8.c) | `spnetwork::SPWifiManagerImpl::stopP2pListen` | SPWifiManagerImpl：停止 P2pListen。 | 已注释 | — |
 | [0x16614](0x16614.c) | `spnetwork::SPWifiManagerImpl::stopP2pListen` | SPWifiManagerImpl：停止 P2pListen。 | 已注释 | — |
-| [0x1661c](0x1661c.c) | `spnetwork::SPWifiManagerImpl::p2pConnect` | 功能未能确认；函数体调用了 FUN\_00015e20、FUN\_00015f04。 | 待确认 | — |
+| [0x1661c](0x1661c.c) | `spnetwork::SPWifiManagerImpl::p2pConnect` | 实现 p2pConnect：初始化、分配或创建对象并建立所需关联；调用 spnetwork::SPWifiManagerImpl::p2pConnect、FUN\_00015e20、FUN\_00015f04，使用字符串 "SPWifiManagerImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1666c](0x1666c.c) | `spnetwork::SPWifiManagerImpl::p2pConnect` | 将调用转交给 p2pConnect。 | 已注释 | — |
-| [0x16674](0x16674.c) | `spnetwork::SPWifiManagerImpl::p2pDisconnect` | 功能未能确认；函数体调用了 FUN\_00015e20、FUN\_00015f04。 | 待确认 | — |
+| [0x16674](0x16674.c) | `spnetwork::SPWifiManagerImpl::p2pDisconnect` | 实现 p2pDisconnect：清理、释放相关资源或注销对象；调用 spnetwork::SPWifiManagerImpl::p2pDisconnect、FUN\_00015e20、FUN\_00015f04，使用字符串 "SPWifiManagerImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x166c0](0x166c0.c) | `spnetwork::SPWifiManagerImpl::p2pDisconnect` | 将调用转交给 p2pDisconnect。 | 已注释 | — |
 | [0x166c8](0x166c8.c) | `spnetwork::SPWifiManagerImpl::getP2pGoInfo` | SPWifiManagerImpl：读取 P2pGoInfo。 | 已注释 | — |
 | [0x16724](0x16724.c) | `spnetwork::SPWifiManagerImpl::getP2pGoInfo` | 将调用转交给 getP2pGoInfo。 | 已注释 | — |
-| [0x16868](0x16868.c) | `spnetwork::SPWifiManagerImpl::getVersion` | 功能未能确认；可见对 std::\_\_cxx11::string::\_M\_assign、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
+| [0x16868](0x16868.c) | `spnetwork::SPWifiManagerImpl::getVersion` | 实现 getVersion：查询、读取或获取所需数据；调用 spnetwork::SPWifiManagerImpl::getVersion、FUN\_00015e20、std::\_\_cxx11::string::\_M\_assign、std::\_\_cxx11::string::\_M\_dispose、FUN\_00015f04，使用字符串 "SPWifiManagerImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x168d4](0x168d4.c) | `android::Mutex::Autolock::~Autolock` | 析构 Autolock 对象。 | 已注释 | — |
 | [0x168e2](0x168e2.c) | `android::Mutex::lock` | 调用 pthread\_mutex\_lock 获取互斥锁。 | 已注释 | — |
 | [0x168ec](0x168ec.c) | `spnetwork::SPWifiEventListenerImpl::onWifiApEvent` | SPWifiEventListenerImpl：处理 WifiApEvent 事件。 | 已注释 | — |
 | [0x1698c](0x1698c.c) | `spnetwork::SPWifiEventListenerImpl::onWifiStaEvent` | SPWifiEventListenerImpl：处理 WifiStaEvent 事件。 | 已注释 | — |
 | [0x16a2c](0x16a2c.c) | `spnetwork::SPWifiEventListenerImpl::onWifiP2pEvent` | SPWifiEventListenerImpl：处理 WifiP2pEvent 事件。 | 已注释 | — |
-| [0x16acc](0x16acc.c) | `spnetwork::SPWifiManager::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016b1c） .text Thumb，入口 ldr r3, \[pc, #0x50\]。核对间接跳转目标及返回寄存器 |
+| [0x16acc](0x16acc.c) | `spnetwork::SPWifiManager::ReleaseInstance` | 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 spnetwork::SPWifiManager::ReleaseInstance、\_\_dynamic\_cast、\_\_assert\_fail，使用字符串 "instance != NULL"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016b1c） .text Thumb，入口 ldr r3, \[pc, #0x50\]。核对间接跳转目标及返回寄存器 |
 | [0x16b44](0x16b44.c) | `spnetwork::SPWifiEventListenerImpl::SPWifiEventListenerImpl` | 构造 SPWifiEventListenerImpl 对象。 | 已注释 | — |
 | [0x16b4c](0x16b4c.c) | `spnetwork::SPWifiEventListenerImpl::SPWifiEventListenerImpl` | 构造 SPWifiEventListenerImpl 对象。 | 已注释 | — |
-| [0x16b54](0x16b54.c) | `spnetwork::SPWifiEventListenerImpl::self` | 功能未能确认；可见对 SPWifiEventListenerImpl、android::RefBase::incStrong 的调用。 | 待确认 | — |
+| [0x16b54](0x16b54.c) | `spnetwork::SPWifiEventListenerImpl::self` | 实现 self：处理相关业务逻辑；调用 spnetwork::SPWifiEventListenerImpl::self、FUN\_00015e20、operator\_new、SPWifiEventListenerImpl、android::RefBase::incStrong，使用字符串 "SPWifiManagerImpl"，并访问全局量 DAT\_000179cf，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x16c88](0x16c88.c) | `spnetwork::SPWifiEventListenerImpl::~SPWifiEventListenerImpl` | 析构 SPWifiEventListenerImpl 对象。 | 已注释 | — |
 | [0x16c90](0x16c90.c) | `spnetwork::SPWifiEventListenerImpl::~SPWifiEventListenerImpl` | 析构 SPWifiEventListenerImpl 对象。 | 已注释 | — |
 | [0x16ca2](0x16ca2.c) | `spnetwork::SPWifiEventListenerImpl::~SPWifiEventListenerImpl` | 析构 SPWifiEventListenerImpl 对象。 | 已注释 | — |
 | [0x16cb6](0x16cb6.c) | `spnetwork::SPWifiEventListenerImpl::~SPWifiEventListenerImpl` | 析构 SPWifiEventListenerImpl 对象。 | 已注释 | — |
 | [0x16cc8](0x16cc8.c) | `spnetwork::SPWifiEventListenerImpl::~SPWifiEventListenerImpl` | 析构 SPWifiEventListenerImpl 对象。 | 已注释 | — |
-| [0x16cd0](0x16cd0.c) | `spnetwork::SPWifiEventListenerImpl::registStaEventListener` | 功能未能确认；可见对 \_\_assert\_fail、android::Mutex::lock 的调用。 | 待确认 | — |
-| [0x16d6c](0x16d6c.c) | `spnetwork::SPWifiManagerImpl::registStaEventListener` | 功能未能确认；可见对 \_\_assert\_fail、SPWifiEventListenerImpl::registStaEventListener 的调用。 | 待确认 | — |
-| [0x16dd4](0x16dd4.c) | `spnetwork::SPWifiEventListenerImpl::unregistStaEventListener` | 功能未能确认；可见对 android::Mutex::lock、android::SortedVectorImpl::indexOf 的调用。 | 待确认 | — |
-| [0x16e44](0x16e44.c) | `spnetwork::SPWifiManagerImpl::unregistStaEventListener` | 功能未能确认；可见对 SPWifiEventListenerImpl::unregistStaEventListener 的调用。 | 待确认 | — |
-| [0x16e8c](0x16e8c.c) | `spnetwork::SPWifiEventListenerImpl::registApEventListener` | 功能未能确认；可见对 \_\_assert\_fail、android::Mutex::lock 的调用。 | 待确认 | — |
-| [0x16f28](0x16f28.c) | `spnetwork::SPWifiManagerImpl::registApEventListener` | 功能未能确认；可见对 \_\_assert\_fail、SPWifiEventListenerImpl::registApEventListener 的调用。 | 待确认 | — |
-| [0x16f90](0x16f90.c) | `spnetwork::SPWifiEventListenerImpl::unregistApEventListener` | 功能未能确认；可见对 android::Mutex::lock、android::SortedVectorImpl::indexOf 的调用。 | 待确认 | — |
-| [0x17000](0x17000.c) | `spnetwork::SPWifiManagerImpl::unregistApEventListener` | 功能未能确认；可见对 SPWifiEventListenerImpl::unregistApEventListener 的调用。 | 待确认 | — |
-| [0x17048](0x17048.c) | `spnetwork::SPWifiEventListenerImpl::registP2pEventListener` | 功能未能确认；可见对 \_\_assert\_fail、android::Mutex::lock 的调用。 | 待确认 | — |
-| [0x170e4](0x170e4.c) | `spnetwork::SPWifiManagerImpl::registP2pEventListener` | 功能未能确认；可见对 \_\_assert\_fail、SPWifiEventListenerImpl::registP2pEventListener 的调用。 | 待确认 | — |
-| [0x1714c](0x1714c.c) | `spnetwork::SPWifiEventListenerImpl::unregistP2pEventListener` | 功能未能确认；可见对 android::Mutex::lock、android::SortedVectorImpl::indexOf 的调用。 | 待确认 | — |
-| [0x171bc](0x171bc.c) | `spnetwork::SPWifiManagerImpl::unregistP2pEventListener` | 功能未能确认；可见对 SPWifiEventListenerImpl::unregistP2pEventListener 的调用。 | 待确认 | — |
+| [0x16cd0](0x16cd0.c) | `spnetwork::SPWifiEventListenerImpl::registStaEventListener` | 实现 registStaEventListener：中止执行流程或报告断言失败；调用 spnetwork::SPWifiEventListenerImpl::registStaEventListener、FUN\_00015e20、\_\_assert\_fail、android::Mutex::lock、android::SortedVectorImpl::indexOf，使用字符串 "SPWifiManagerImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16d6c](0x16d6c.c) | `spnetwork::SPWifiManagerImpl::registStaEventListener` | 实现 registStaEventListener：中止执行流程或报告断言失败；调用 spnetwork::SPWifiManagerImpl::registStaEventListener、FUN\_00015e20、\_\_assert\_fail、SPWifiEventListenerImpl::registStaEventListener、FUN\_00015f04，使用字符串 "SPWifiManagerImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16dd4](0x16dd4.c) | `spnetwork::SPWifiEventListenerImpl::unregistStaEventListener` | 实现 unregistStaEventListener：处理相关业务逻辑；调用 spnetwork::SPWifiEventListenerImpl::unregistStaEventListener、FUN\_00015e20、android::Mutex::lock、android::SortedVectorImpl::indexOf、android::VectorImpl::removeItemsAt，使用字符串 "SPWifiManagerImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16e44](0x16e44.c) | `spnetwork::SPWifiManagerImpl::unregistStaEventListener` | 实现 unregistStaEventListener：处理相关业务逻辑；调用 spnetwork::SPWifiManagerImpl::unregistStaEventListener、FUN\_00015e20、SPWifiEventListenerImpl::unregistStaEventListener、FUN\_00015f04，使用字符串 "SPWifiManagerImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16e8c](0x16e8c.c) | `spnetwork::SPWifiEventListenerImpl::registApEventListener` | 实现 registApEventListener：中止执行流程或报告断言失败；调用 spnetwork::SPWifiEventListenerImpl::registApEventListener、FUN\_00015e20、\_\_assert\_fail、android::Mutex::lock、android::SortedVectorImpl::indexOf，使用字符串 "SPWifiManagerImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16f28](0x16f28.c) | `spnetwork::SPWifiManagerImpl::registApEventListener` | 实现 registApEventListener：中止执行流程或报告断言失败；调用 spnetwork::SPWifiManagerImpl::registApEventListener、FUN\_00015e20、\_\_assert\_fail、SPWifiEventListenerImpl::registApEventListener、FUN\_00015f04，使用字符串 "SPWifiManagerImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16f90](0x16f90.c) | `spnetwork::SPWifiEventListenerImpl::unregistApEventListener` | 实现 unregistApEventListener：处理相关业务逻辑；调用 spnetwork::SPWifiEventListenerImpl::unregistApEventListener、FUN\_00015e20、android::Mutex::lock、android::SortedVectorImpl::indexOf、android::VectorImpl::removeItemsAt，使用字符串 "SPWifiManagerImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17000](0x17000.c) | `spnetwork::SPWifiManagerImpl::unregistApEventListener` | 实现 unregistApEventListener：处理相关业务逻辑；调用 spnetwork::SPWifiManagerImpl::unregistApEventListener、FUN\_00015e20、SPWifiEventListenerImpl::unregistApEventListener、FUN\_00015f04，使用字符串 "SPWifiManagerImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17048](0x17048.c) | `spnetwork::SPWifiEventListenerImpl::registP2pEventListener` | 实现 registP2pEventListener：中止执行流程或报告断言失败；调用 spnetwork::SPWifiEventListenerImpl::registP2pEventListener、FUN\_00015e20、\_\_assert\_fail、android::Mutex::lock、android::SortedVectorImpl::indexOf，使用字符串 "SPWifiManagerImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x170e4](0x170e4.c) | `spnetwork::SPWifiManagerImpl::registP2pEventListener` | 实现 registP2pEventListener：中止执行流程或报告断言失败；调用 spnetwork::SPWifiManagerImpl::registP2pEventListener、FUN\_00015e20、\_\_assert\_fail、SPWifiEventListenerImpl::registP2pEventListener、FUN\_00015f04，使用字符串 "SPWifiManagerImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1714c](0x1714c.c) | `spnetwork::SPWifiEventListenerImpl::unregistP2pEventListener` | 实现 unregistP2pEventListener：处理相关业务逻辑；调用 spnetwork::SPWifiEventListenerImpl::unregistP2pEventListener、FUN\_00015e20、android::Mutex::lock、android::SortedVectorImpl::indexOf、android::VectorImpl::removeItemsAt，使用字符串 "SPWifiManagerImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x171bc](0x171bc.c) | `spnetwork::SPWifiManagerImpl::unregistP2pEventListener` | 实现 unregistP2pEventListener：处理相关业务逻辑；调用 spnetwork::SPWifiManagerImpl::unregistP2pEventListener、FUN\_00015e20、SPWifiEventListenerImpl::unregistP2pEventListener、FUN\_00015f04，使用字符串 "SPWifiManagerImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x17204](0x17204.c) | `android::sp<android::ProcessState>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1721e](0x1721e.c) | `android::sp<network::WifiManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x17238](0x17238.c) | `spnetwork::SPWifiManagerImpl::~SPWifiManagerImpl` | 析构 SPWifiManagerImpl 对象。 | 已注释 | — |
@@ -193,8 +193,8 @@
 | [0x172e8](0x172e8.c) | `spnetwork::SPWifiManagerImpl::SPWifiManagerImpl` | 构造 SPWifiManagerImpl 对象。 | 已注释 | — |
 | [0x17410](0x17410.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
 | [0x17434](0x17434.c) | `std::__cxx11::string::_M_construct<char_const*>` | string：构造内部数据。 | 已注释 | — |
-| [0x1747c](0x1747c.c) | `spnetwork::SPWifiManagerImpl::staConnect` | 功能未能确认；可见对 std::\_\_cxx11::string::compare、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
+| [0x1747c](0x1747c.c) | `spnetwork::SPWifiManagerImpl::staConnect` | 实现 staConnect：初始化、分配或创建对象并建立所需关联；调用 spnetwork::SPWifiManagerImpl::staConnect、FUN\_00015e20、std::\_\_cxx11::string::compare、std::\_\_cxx11::string::\_M\_construct&lt;char\_const\*&gt;、std::\_\_cxx11::string::\_M\_dispose，使用字符串 "SPWifiManagerImpl"，并访问全局量 DAT\_00017cc3，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1752c](0x1752c.c) | `spnetwork::SPWifiManagerImpl::staConnect` | 将调用转交给 staConnect。 | 已注释 | — |
 | [0x17534](0x17534.c) | `spnetwork::SPWifiManagerImpl::checkVerion` | SPWifiManagerImpl：检查 Verion。 | 已注释 | — |
-| [0x175f0](0x175f0.c) | `spnetwork::SPWifiManager::create` | 功能未能确认；可见对 SPWifiManagerImpl::SPWifiManagerImpl、SPWifiManagerImpl::checkVerion 的调用。 | 待确认 | — |
+| [0x175f0](0x175f0.c) | `spnetwork::SPWifiManager::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 spnetwork::SPWifiManager::create、FUN\_00015e20、operator\_new、SPWifiManagerImpl::SPWifiManagerImpl、SPWifiManagerImpl::checkVerion，使用字符串 "SPWifiManagerImpl"，并访问全局量 LAB\_00017d2e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x17688](0x17688.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

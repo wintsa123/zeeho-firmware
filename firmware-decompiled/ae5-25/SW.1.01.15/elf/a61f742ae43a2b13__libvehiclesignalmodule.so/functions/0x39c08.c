@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Transfer::TransferHandle::ShouldContinue、std::__cxx11::stringstream::stringstream 的调用。
+// 功能：目录上传遍历中的文件回调：检查句柄仍应继续后，按目录相对路径拼接 S3 Key，以 binary/octet-stream 内容类型调用 UploadFile 并触发用户上传回调。
 // 名称：FUN_00039c08
 // 地址：0x39c08
 // 组件：libvehiclesignalmodule.so

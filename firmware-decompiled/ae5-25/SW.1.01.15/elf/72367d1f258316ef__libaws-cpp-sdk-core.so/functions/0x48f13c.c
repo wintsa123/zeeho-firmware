@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：重协商时解析 renegotiation_info 并比对 verify_data 与上次握手记录
 // 名称：FUN_0048f13c
 // 地址：0x48f13c
 // 组件：libaws-cpp-sdk-core.so

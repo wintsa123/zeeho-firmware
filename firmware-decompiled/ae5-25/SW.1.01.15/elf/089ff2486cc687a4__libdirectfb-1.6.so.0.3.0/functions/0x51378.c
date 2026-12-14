@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_at、CoreLayerContext_Deinit_Dispatch 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb_layer_at、CoreLayerContext_Deinit_Dispatch、dfb_layer_remove_context、dfb_windowstack_detach_devices、dfb_layer_context_lock，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00051378
 // 地址：0x51378
 // 组件：libdirectfb-1.6.so.0.3.0

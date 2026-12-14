@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_mem_release 的调用。
+// 功能：释放 STS Web Identity 提供者的配置上下文：清理端点、role ARN、token 文件与 session name 四个字节缓冲并释放结构内存。
 // 名称：FUN_0041bdf8
 // 地址：0x41bdf8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、_M_initialize_numpunct 的调用。
+// 功能：实现 _M_sso_shim：处理相关业务逻辑；调用 block、std::locale::facet::_M_sso_shim、__dynamic_cast、operator_new、_M_initialize_numpunct，使用字符串 "cannot create shim for unknown locale::facet"，并访问全局量 PTR____numpunct_cache_41d63ed0，根据条件分支处理。
 // 名称：_M_sso_shim
 // 地址：0x41cc2e64
 // 组件：libstdc++.so.6.0.28

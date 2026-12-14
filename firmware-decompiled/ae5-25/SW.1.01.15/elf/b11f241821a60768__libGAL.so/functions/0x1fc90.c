@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_DestroySignal、gcoOS_FreeSharedMemory 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0001fb90、gcoOS_DestroySignal、gcoOS_FreeSharedMemory、gcoOS_DebugStatus2Name，操作全局量 DAT_00055530、LAB_0001fcd6，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001fc90
 // 地址：0x1fc90
 // 组件：libGAL.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createNode、ExclusiveAccess 的调用。
+// 功能：QMap 节点构造辅助：用 QMapDataBase::createNode 分配 0x18 字节节点，把 payload 指针存到 +0xc 并对其引用计数加1（ExclusiveAccess 循环后自增），拷贝 param_3 的两个值到 +0x10/+0x14。
 // 名称：FUN_0003b74c
 // 地址：0x3b74c
 // 组件：libdashclustormodule.so

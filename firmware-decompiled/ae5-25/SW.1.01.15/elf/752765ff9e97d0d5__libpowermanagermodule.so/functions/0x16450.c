@@ -1,4 +1,4 @@
-// 功能：功能未能确认；电源管理 connectSlots 中可见建立信号连接。
+// 功能：PowerManagerModule::connectSlots：连接三个 QState 的 entered()/exited() 信号到 defaultStateEnter/Exit、runOnStateEnter/Exit、offStateEnter/Exit，连接关机定时器 timeout() 到 shutDownTask()；若 this+0xc 的 cfcpctl 非空则启动 CFCP 并连接 sendIntVehiclePropValue(int,int,int) 到 processVehicleSignal，空则输出 “cfcpctl null---”；返回 0。
 // 名称：connectSlots
 // 地址：0x16450
 // 组件：libpowermanagermodule.so

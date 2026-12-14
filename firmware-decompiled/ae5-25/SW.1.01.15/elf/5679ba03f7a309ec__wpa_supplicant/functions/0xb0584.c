@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_aes_192_ecb、EVP_aes_256_ecb 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_aes_192_ecb、EVP_aes_256_ecb、EVP_aes_128_ecb，根据条件分支处理，返回处理结果。
 // 名称：FUN_000b0584
 // 地址：0xb0584
 // 组件：wpa_supplicant

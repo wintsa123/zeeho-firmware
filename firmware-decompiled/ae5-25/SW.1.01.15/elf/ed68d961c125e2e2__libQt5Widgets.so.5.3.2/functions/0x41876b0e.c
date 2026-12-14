@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsEffect::isEnabled、QRectF::toAlignedRect 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QGraphicsEffect::isEnabled、FUN_41876aaa、QRectF::toAlignedRect，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41876b0e
 // 地址：0x41876b0e
 // 组件：libQt5Widgets.so.5.3.2

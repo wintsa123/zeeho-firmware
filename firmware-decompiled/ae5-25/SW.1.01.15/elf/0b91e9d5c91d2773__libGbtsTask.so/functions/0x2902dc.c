@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdcGetTypeDescriptorInsideList、CsrBtSdcGetUint16Value 的调用。
+// 功能：实现 CsrBtSdcIndexOfUuid：处理相关业务逻辑；调用 CsrBtSdcGetTypeDescriptorInsideList、CsrBtSdcGetUint16Value、__stack_chk_fail，操作全局量 LAB_00290356、LAB_0029034c，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtSdcIndexOfUuid
 // 地址：0x2902dc
 // 组件：libGbtsTask.so

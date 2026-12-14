@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的创建路径（squashfs_decompressor_create），调用 kmem_cache_alloc、__mutex_init。
+// 功能：创建解压流对象：分配 stream 结构并调用解压器 alloc 回调建立解压状态，初始化 stream->mutex，失败释放参数与 stream。
 // 名称：squashfs_decompressor_create
 // 地址：0xc04d507c
 // 组件：Linux

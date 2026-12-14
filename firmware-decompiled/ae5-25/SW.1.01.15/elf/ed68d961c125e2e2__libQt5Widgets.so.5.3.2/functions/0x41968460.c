@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::mapRect、QGraphicsItem::boundingRegionGranularity 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4195ffbe、FUN_41970468、FUN_41970578、QTransform::mapRect、FUN_4190e1fc，操作全局量 LAB_419684fc、LAB_41968480，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41968460
 // 地址：0x41968460
 // 组件：libQt5Widgets.so.5.3.2

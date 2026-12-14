@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc 的调用。
+// 功能：实现 CRYPTO_zalloc：处理相关业务逻辑；调用 CRYPTO_malloc、memset，根据条件分支处理，返回处理结果。
 // 名称：CRYPTO_zalloc
 // 地址：0x1168fc
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_sha1、EVP_MD_size 的调用。
+// 功能：返回 SHA1 计算器当前哈希数组（20 字节）。
 // 名称：GetHash
 // 地址：0x38cfb0
 // 组件：libaws-cpp-sdk-core.so

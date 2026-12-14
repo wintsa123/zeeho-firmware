@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf 的调用。
+// 功能：从 ECC 密钥对取出公钥缓冲区并以游标返回；入参 param_1、param_2、param_3，主要调用 aws_byte_cursor_from_buf，并更新 p1+0x1c 指针对应字段，返回无返回值。
 // 名称：aws_ecc_key_pair_get_public_key
 // 地址：0x5454b8
 // 组件：libaws-cpp-sdk-core.so

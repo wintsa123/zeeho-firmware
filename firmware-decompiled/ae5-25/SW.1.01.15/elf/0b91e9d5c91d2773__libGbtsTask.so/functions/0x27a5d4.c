@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_uint16、att_read_uuid 的调用。
+// 功能：实现 att_handle_read_by_common_req：解析输入并执行相应处理流程；调用 read_uint16、att_read_uuid、att_send_error_rsp、memcmp、att_attr_find，使用字符串 "att_handle_read_by_common_req"，并访问全局量 LAB_0027a654，根据条件分支处理。
 // 名称：att_handle_read_by_common_req
 // 地址：0x27a5d4
 // 组件：libGbtsTask.so

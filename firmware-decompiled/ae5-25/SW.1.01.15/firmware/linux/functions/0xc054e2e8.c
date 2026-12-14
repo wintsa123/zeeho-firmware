@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的禁用路径（clk_disable_unused），调用 clk_prepare_lock、clk_disable_unused_subtree、clk_prepare_unlock。
+// 功能：clk_disable_unused 启动清理入口：若 clk_ignore_unused 全局标志置位则 printk 跳过提示并返回 0；否则持 prepare 锁遍历 clk_root_list 与 clk_orphan_list，对所有顶层时钟调用 clk_disable_unused_subtree 关闭未使用硬件，再遍历两链表调用 clk_unprepare_unused_subtree 清除 bootloader 遗留 prepare 状态，解锁返回 0。
 // 名称：clk_disable_unused
 // 地址：0xc054e2e8
 // 组件：Linux

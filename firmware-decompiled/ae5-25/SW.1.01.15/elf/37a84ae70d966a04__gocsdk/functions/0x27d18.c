@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、strcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 get_log_level、FUN_000233b0、FUN_0001e62c、__android_log_print、FUN_00027bc0，使用字符串 "goc_app"，根据条件分支处理。
 // 名称：FUN_00027d18
 // 地址：0x27d18
 // 组件：gocsdk

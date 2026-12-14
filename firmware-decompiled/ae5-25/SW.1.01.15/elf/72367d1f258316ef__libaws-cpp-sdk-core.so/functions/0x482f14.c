@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：从 stuffer 读取指定长度到 aws_byte_buf，随后把源区域逐字节清零以擦除数据
 // 名称：FUN_00482f14
 // 地址：0x482f14
 // 组件：libaws-cpp-sdk-core.so

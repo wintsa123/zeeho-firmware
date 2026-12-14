@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、HintPreloadData 的调用。
+// 功能：打开 loop 块设备时增加 lo_refcnt，设备引用不存在则返回 -ENXIO。
 // 名称：lo_open
 // 地址：0xc0591808
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_read_rfreg、printk 的调用。
+// 功能：实现 rtw_rf_set_tx_gain_offset：设置、写入或发送数据；调用 rtw_hal_read_rfreg、printk、warn_slowpath_null，使用字符串 "%s%sRTW: kfree gain_offset 0x55:0x%x"，并访问全局量 LAB_00047f08，按多分支选择处理路径。
 // 名称：rtw_rf_set_tx_gain_offset
 // 地址：0x47e9c
 // 组件：8733bs.ko

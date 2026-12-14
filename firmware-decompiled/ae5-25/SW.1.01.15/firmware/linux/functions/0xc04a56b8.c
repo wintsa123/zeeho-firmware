@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、seq_list_next 的调用。
+// 功能：mounts seq_file 迭代器的 start：加 namespace_sem 读锁定位首个 mount，若位置与上次缓存连续则 seq_list_next 续读，否则 seq_list_start 从头定位；记录 ns 版本与位置。
 // 名称：m_start
 // 地址：0xc04a56b8
 // 组件：Linux

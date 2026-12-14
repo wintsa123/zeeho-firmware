@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_ASN1_UTF8STRING、__tls_get_addr 的调用。
+// 功能：将 X.509 扩展原始 DER 数据转换为 UTF-8 字符串
 // 名称：FUN_004782a4
 // 地址：0x4782a4
 // 组件：libaws-cpp-sdk-core.so

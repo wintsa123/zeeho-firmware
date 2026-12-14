@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_wep_decrypt 的调用。
+// 功能：实现 OnAuth：处理相关业务逻辑；调用 printk、rtw_wep_decrypt、rtw_check_invalid_mac_address、_rtw_get_current_time、_rtw_systime_to_ms，使用字符串 "%s%sRTW: +OnAuth from %02x:%02x:%02x:%02x:%02…"，并访问全局量 DAT_001c5568，根据条件分支处理。
 // 名称：OnAuth
 // 地址：0x32b84
 // 组件：8733bs.ko

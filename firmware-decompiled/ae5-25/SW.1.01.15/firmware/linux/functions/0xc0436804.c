@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：idle 调度类的 dequeue_task 回调：idle 任务不应被出队，开启中断后 printk 打印告警字符串并 dump_stack，再关中断返回以暴露调度错误。
 // 名称：dequeue_task_idle
 // 地址：0xc0436804
 // 组件：Linux

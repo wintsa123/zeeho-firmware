@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：Qt 元调用/队列信号适配器：对 QString 参数做原子引用复制后调用 btServiceConCbk::UpdateCustomizeSoundEffects，并支持成员函数存在性检测。
 // 名称：FUN_00046a50
 // 地址：0x46a50
 // 组件：libbluetoothmodule.so

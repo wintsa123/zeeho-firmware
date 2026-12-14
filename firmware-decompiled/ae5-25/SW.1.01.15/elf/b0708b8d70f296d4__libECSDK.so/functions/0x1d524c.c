@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 EVP_PKEY_meth_get0_info：查询、读取或获取所需数据；根据条件分支处理。
 // 名称：EVP_PKEY_meth_get0_info
 // 地址：0x1d524c
 // 组件：libECSDK.so

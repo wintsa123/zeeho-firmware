@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strpbrk 的调用。
+// 功能：实现 StripString：处理相关业务逻辑；调用 google::protobuf::StripString、strpbrk，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：StripString
 // 地址：0x5ce28
 // 组件：libprotobuf.so.8.0.0

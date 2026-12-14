@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 insertionPointsForLine：处理相关业务逻辑；调用 QTextEngine::insertionPointsForLine、FUN_41b1d0a0、FUN_41b1dc50、FUN_41b1a49a、FUN_41b1dd10，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：insertionPointsForLine
 // 地址：0x41b1d1b4
 // 组件：libQt5Gui.so.5.3.2

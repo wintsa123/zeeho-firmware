@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_Call、gcoOS_FreeContiguous 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gcoHAL_Call、FUN_0001b214、FUN_0001b268、gcoOS_FreeContiguous、FUN_00027fcc，操作全局量 DAT_00055530、LAB_0001fbca，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001fb90
 // 地址：0x1fb90
 // 组件：libGAL.so

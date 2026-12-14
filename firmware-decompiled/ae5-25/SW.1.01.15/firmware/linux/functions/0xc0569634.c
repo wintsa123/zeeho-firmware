@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_random_bytes 的调用。
+// 功能：体系结构随机源读取入口：当前实现直接调用 get_random_bytes 生成随机字节。
 // 名称：get_random_bytes_arch
 // 地址：0xc0569634
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、AppendMessage 的调用。
+// 功能：AssertionResult::operator<<(std::string const&)：把 C++ 字符串追加到断言消息。
 // 名称：operator<<
 // 地址：0x9ed9a
 // 组件：libtesting-resources.so

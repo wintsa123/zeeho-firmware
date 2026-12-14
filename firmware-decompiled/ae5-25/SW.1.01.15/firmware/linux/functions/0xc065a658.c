@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：重传 SYN-ACK 的回调入口：调用传输层实现（tcp_rtx_synack）重发 SYN-ACK 报文并返回结果。
 // 名称：inet_rtx_syn_ack
 // 地址：0xc065a658
 // 组件：Linux

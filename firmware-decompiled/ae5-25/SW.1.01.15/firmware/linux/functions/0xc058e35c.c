@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _regmap_write、warn_slowpath_null 的调用。
+// 功能：多寄存器写主实现：逐条 _regmap_write 或按 raw 写批量下发，并处理缓存同步与补丁。
 // 名称：_regmap_multi_reg_write
 // 地址：0xc058e35c
 // 组件：Linux

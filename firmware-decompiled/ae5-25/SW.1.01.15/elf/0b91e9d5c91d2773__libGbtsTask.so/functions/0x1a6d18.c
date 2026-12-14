@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmDmWriteLpSettingsAllMsgSend、returnAclConnectionElement 的调用。
+// 功能：实现 CsrBtCmDmWriteLpSettingsReqHandler：设置、写入或发送数据；调用 CsrBtCmDmWriteLpSettingsAllMsgSend、CsrBtCmDmGetAclRoleVars、CsrBtBdAddrEq、CsrBtCmDmWriteLpSettingsOverrideMssMsgSend、CsrBtCmRoleSwitchCfmSend，使用字符串 "%s %d CsrBtCmServiceManagerLocalQueueHandler"，并访问全局量 LAB_…
 // 名称：CsrBtCmDmWriteLpSettingsReqHandler
 // 地址：0x1a6d18
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_remove_file、driver_unregister 的调用。
+// 功能：注销 HID 驱动：移除 sysfs 属性文件，driver_unregister 后释放待匹配的设备 ID 链表。
 // 名称：hid_unregister_driver
 // 地址：0xc0606034
 // 组件：Linux

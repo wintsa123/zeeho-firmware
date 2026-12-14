@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、__create_ib_request 的调用。
+// 功能：实现 nis_next_entry：处理相关业务逻辑；调用 calloc、__create_ib_request、FUN_0001659c、nis_free_request，根据条件分支处理，返回处理结果。
 // 名称：nis_next_entry
 // 地址：0x1737c
 // 组件：libnsl-2.30.so

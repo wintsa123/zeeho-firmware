@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、strcmp 的调用。
+// 功能：实现 logCMD：输出日志或调试信息；调用 splog::LogService::logCMD、__android_log_print、strcmp、klogctl、clearKernelLog，使用字符串 "%s failed: service is not start "，并访问全局量 DAT_0001bc28，根据条件分支处理。
 // 名称：logCMD
 // 地址：0x1b014
 // 组件：libsplog.so

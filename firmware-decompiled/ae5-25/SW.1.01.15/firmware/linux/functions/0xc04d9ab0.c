@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cont_write_begin、fat_write_failed 的调用。
+// 功能：写开始回调：cont_write_begin 准备页缓冲，失败时 fat_write_failed 截断超出部分。
 // 名称：fat_write_begin
 // 地址：0xc04d9ab0
 // 组件：Linux

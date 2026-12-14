@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init_copy_from_cursor、aws_byte_buf_append_dynamic 的调用。
+// 功能：拼接 IMDS 资源路径并异步查询：复制前缀、追加后缀到 byte_buf、调用 aws_imds_client_get_resource_async，随后释放临时缓冲。
 // 名称：FUN_0040b518
 // 地址：0x40b518
 // 组件：libaws-cpp-sdk-core.so

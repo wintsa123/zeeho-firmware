@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。
+// 功能：销毁 QMap<string, WifiControl::WifiType> 内部数据：若根节点存在则递归 destroySubTree 后 freeTree，最后 freeData 释放映射头。
 // 名称：destroy
 // 地址：0x56828
 // 组件：libapis.so.1.0.0

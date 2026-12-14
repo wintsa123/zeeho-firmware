@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bt_create_socket、Blueware_AddProc 的调用。
+// 功能：SPP 数据接收处理：把数据写入 FIFO 槽0xb（必要时创建 socket），并监控溢出后启用写事件。
 // 名称：FUN_0004dae4
 // 地址：0x4dae4
 // 组件：libbt-ipc.so

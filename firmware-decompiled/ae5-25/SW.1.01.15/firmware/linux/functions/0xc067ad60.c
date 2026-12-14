@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_create_kern 的调用。
+// 功能：创建内核 IPv4 控制套接字：调用 sock_create_kern 创建指定类型/协议的 socket，成功后保存 sk、设置分配/用户锁标志并调用协议初始化，返回错误码。
 // 名称：inet_ctl_sock_create
 // 地址：0xc067ad60
 // 组件：Linux

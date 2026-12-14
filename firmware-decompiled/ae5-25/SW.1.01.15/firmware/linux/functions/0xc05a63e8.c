@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_finish_rem_req、sg_remove_request 的调用。
+// 功能：sg 新接口读：处理读取完成请求，把结果头与数据拷贝到用户态，清理请求并返回实际读取长度。
 // 名称：sg_new_read
 // 地址：0xc05a63e8
 // 组件：Linux

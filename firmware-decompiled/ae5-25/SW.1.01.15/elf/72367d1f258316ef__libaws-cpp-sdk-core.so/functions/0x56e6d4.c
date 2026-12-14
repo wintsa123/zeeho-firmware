@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_eq_c_str 的调用。
+// 功能：比较 aws_string 与以 NUL 结尾的 C 字符串：校验字符串有效性，同为空指针为真、任一为空为假，否则调用 aws_array_eq_c_str 比较字符串数据区和 C 字符串。
 // 名称：aws_string_eq_c_str
 // 地址：0x56e6d4
 // 组件：libaws-cpp-sdk-core.so

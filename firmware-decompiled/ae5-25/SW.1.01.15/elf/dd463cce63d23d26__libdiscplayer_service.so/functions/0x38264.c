@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetDiStructure、__android_log_print 的调用。
+// 功能：实现 VCD_DiscInsert：设置、写入或发送数据；调用 spdiscplayer::DiscPlayer::VCD_DiscInsert、GetDiStructure、__android_log_print、VCD_IF_DiscInsert，使用字符串 "DiscPlayerServer"，根据条件分支处理，返回处理结果。
 // 名称：VCD_DiscInsert
 // 地址：0x38264
 // 组件：libdiscplayer_service.so

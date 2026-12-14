@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、AutoPrint::point 的调用。
+// 功能：BtPhoneTransferProgram::unborrowed：仅用 AutoPrint 记录 bluetoothmodule.cpp/unborrowed 并在行号 0x7e 打点。
 // 名称：unborrowed
 // 地址：0x2e054
 // 组件：libbluetoothmodule.so

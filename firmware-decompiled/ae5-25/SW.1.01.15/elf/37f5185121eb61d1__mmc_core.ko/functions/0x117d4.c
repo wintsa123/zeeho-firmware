@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_retune_disable 的调用。
+// 功能：实现 mmc_set_initial_state：设置、写入或发送数据；调用 mmc_retune_disable，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_set_initial_state
 // 地址：0x117d4
 // 组件：mmc_core.ko

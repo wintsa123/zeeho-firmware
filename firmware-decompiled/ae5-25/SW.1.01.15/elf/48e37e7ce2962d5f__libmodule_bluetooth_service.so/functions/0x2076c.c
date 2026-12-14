@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTAudioMgr_getAudioStatus 的调用。
+// 功能：实现 btAudioMgr_getAudioStatus：查询、读取或获取所需数据；调用 spbt::RG440_BlueTooth::btAudioMgr_getAudioStatus、__android_log_print、pstBtAddr、BTAudioMgr_getAudioStatus，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btAudioMgr_getAudioStatus
 // 地址：0x2076c
 // 组件：libmodule_bluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimeZone::QTimeZone、QTimeZone 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 QDateTime::detach、operator_new、QTimeZone::QTimeZone、FUN_414f55b6、FUN_414d552c，根据条件分支处理，返回处理结果。
 // 名称：detach
 // 地址：0x414f42da
 // 组件：libQt5Core.so.5.3.2

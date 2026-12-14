@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 splus_pps::SubscriptionItem::SubscriptionItem 的调用。
+// 功能：实现 __uninit_copy<__gnu_cxx::__normal_iterator<splus_pps::SubscriptionItem_const*,std::vector<splus_p…：清理、释放相关资源或注销对象；调用 std::allocator<splus_pps::SubscriptionItem>>>,splus_pps::SubscriptionItem*>、splus_pps::SubscriptionItem::SubscriptionItem，包含循环遍历，读写参数对象字段。
 // 名称：__uninit_copy<__gnu_cxx::__normal_iterator<splus_pps::SubscriptionItem_const*,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,splus_pps::SubscriptionItem*>
 // 地址：0x14048
 // 组件：libspluspps.so.2.0.2

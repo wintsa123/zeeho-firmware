@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear_bits_ll 的调用。
+// 功能：在链式位图中清零 [start, start+len) 位区间：处理起始未对齐与末尾剩余位，对齐部分用 clear_bits_ll 批量清零，返回新偏移。
 // 名称：bitmap_clear_ll
 // 地址：0xc0540288
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPalette::QPalette、QPalette 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPalette::QPalette、QPalette::~QPalette、QApplicationPrivate::setSystemPalette、QPalette::resolve、QApplicationPrivate::initializeWidgetPaletteHash，根据条件分支处理。
 // 名称：FUN_41870668
 // 地址：0x41870668
 // 组件：libQt5Widgets.so.5.3.2

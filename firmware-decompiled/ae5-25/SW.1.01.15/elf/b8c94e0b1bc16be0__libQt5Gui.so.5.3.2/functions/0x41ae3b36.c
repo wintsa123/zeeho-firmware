@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QGuiApplication::devicePixelRatio。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41add1a2，返回处理结果。
 // 名称：FUN_41ae3b36
 // 地址：0x41ae3b36
 // 组件：libQt5Gui.so.5.3.2

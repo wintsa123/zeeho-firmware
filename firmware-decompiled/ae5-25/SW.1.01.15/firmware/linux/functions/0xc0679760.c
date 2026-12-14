@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：处理网络设备事件以维护 IPv4 配置：NETDEV_REGISTER/UP 时创建 in_dev、为回环设备添加 127.0.0.1/8 地址并启用组播，DOWN 时停组播，CHANGE/ADDRCONF 时刷新地址与 ARP 宣告，UNREGISTER 时清理引用。
 // 名称：inetdev_event
 // 地址：0xc0679760
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_remove_properties、device_del 的调用。
+// 功能：移除平台设备：删除设备属性与 device，释放自动分配的 ID，并释放已占用的资源。
 // 名称：platform_device_del.part.0
 // 地址：0xc0586a84
 // 组件：Linux

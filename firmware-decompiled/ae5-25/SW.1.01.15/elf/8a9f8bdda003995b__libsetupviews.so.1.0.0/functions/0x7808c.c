@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、SpIconButton::setIsDown 的调用。
+// 功能：SetupEqView::balanceFadeBtnClicked：切换到 Balance/Fade 调整页，隐藏/显示控件并同步按钮状态，取两个滑块触摸坐标构造点列表交给 SpSetupSliderContainer::setPointList。
 // 名称：balanceFadeBtnClicked
 // 地址：0x7808c
 // 组件：libsetupviews.so.1.0.0

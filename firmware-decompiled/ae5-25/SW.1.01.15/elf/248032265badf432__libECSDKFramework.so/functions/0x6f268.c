@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::Value、builtin_strncpy 的调用。
+// 功能：CharReaderBuilder::validate：遍历设置对象 param_1 的成员名，凡不在合法键名白名单（collectComments、allowComments、strictRoot、stackLimit、failIfExtra、rejectDupKeys 等）中的项复制到 invalid 值对象；返回 invalid 是否为空。
 // 名称：validate
 // 地址：0x6f268
 // 组件：libECSDKFramework.so

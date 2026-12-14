@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat::property、QVariant::isNull 的调用。
+// 功能：实现 tabPositions：处理相关业务逻辑；调用 QTextBlockFormat::tabPositions、QTextFormat::property、QVariant::isNull、FUN_41b252ec、FUN_41b251ee，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：tabPositions
 // 地址：0x41b23888
 // 组件：libQt5Gui.so.5.3.2

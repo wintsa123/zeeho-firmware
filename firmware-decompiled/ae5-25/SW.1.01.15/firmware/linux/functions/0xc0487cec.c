@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap_info_get、swap_entry_free 的调用。
+// 功能：释放 swap cache 条目的槽位引用：按 entry 取 swap_info/offset 并调用 swap_entry_free 递减计数，归零时更新 inuse/cluster 统计。
 // 名称：swapcache_free
 // 地址：0xc0487cec
 // 组件：Linux

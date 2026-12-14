@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sentry::sentry、ios::clear 的调用。
+// 功能：实现 get：查询、读取或获取所需数据；调用 std::istream::get、sentry::sentry、ios::clear，操作全局量 LAB_41cec8f2，根据条件分支处理，读写参数对象字段。
 // 名称：get
 // 地址：0x41cec8a0
 // 组件：libstdc++.so.6.0.28

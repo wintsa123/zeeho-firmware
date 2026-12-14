@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、s_aws_imds_get_converted_resource 的调用。
+// 功能：异步获取完整 EC2 实例信息：分配上下文后调用实例信息解析回调。
 // 名称：aws_imds_client_get_instance_info
 // 地址：0x40bd10
 // 组件：libaws-cpp-sdk-core.so

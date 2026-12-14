@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_config_add_dhparams。
+// 功能：设置 stuffer 的写位置/水位并校验新位置不超过缓冲容量
 // 名称：FUN_004820d8
 // 地址：0x4820d8
 // 组件：libaws-cpp-sdk-core.so

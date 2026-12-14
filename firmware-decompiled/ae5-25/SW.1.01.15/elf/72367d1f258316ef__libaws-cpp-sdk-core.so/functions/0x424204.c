@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：配置服务端 HTTP 连接：校验连接、选项和 on_incoming_connection 回调，仅允许服务端连接且只配置一次，保存用户回调与上下文并返回 0，否则返回错误码 0x22/0x26。
 // 名称：aws_http_connection_configure_server
 // 地址：0x424204
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_object_a<std::shared_ptr<Aws::Client::AWSAuthSigner>,std::shared_ptr<Aws::Client::AWSA…：处理相关业务逻辑；调用 std::allocator<std::shared_ptr<Aws::Client::AWSAuthSigner> > >、std::allocator<std::shared_ptr<Aws::Client::AWSAuthSigner>>>、move<std::shared_pt…
 // 名称：__relocate_object_a<std::shared_ptr<Aws::Client::AWSAuthSigner>,std::shared_ptr<Aws::Client::AWSAuthSigner>,std::allocator<std::shared_ptr<Aws::Client::AWSAuthSigner>>>
 // 地址：0x30324c
 // 组件：libaws-cpp-sdk-s3.so

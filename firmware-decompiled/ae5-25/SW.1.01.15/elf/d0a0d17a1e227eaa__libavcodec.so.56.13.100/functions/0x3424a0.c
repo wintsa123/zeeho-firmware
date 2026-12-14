@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 av_get_exact_bits_per_sample：查询、读取或获取所需数据；按多分支选择处理路径，读写参数对象字段，使用常量 0x1001c、0x10000、0x10001，返回处理结果。
 // 名称：av_get_exact_bits_per_sample
 // 地址：0x3424a0
 // 组件：libavcodec.so.56.13.100

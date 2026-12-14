@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、skb_put 的调用。
+// 功能：把源 skb 的线性数据与分片 zerocopy 复制到目标 skb，尽量复用页面引用；目标不可写或长度异常时回退复制并报错。
 // 名称：skb_zerocopy
 // 地址：0xc061ce10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 _DAT_c0838500 是否为空。
+// 功能：执行内核关机：发送 poweroff 通知、禁用辅助程序、关闭设备与 syscore，迁移 CPU 后调用 machine_power_off，并检查 pm_power_off 回调是否为空。
 // 名称：kernel_power_off
 // 地址：0xc043138c
 // 组件：Linux

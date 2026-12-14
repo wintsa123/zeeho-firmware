@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：该符号入口实际是 software_udf 未定义指令陷阱桩，反编译仅见陷阱调用而无设备名解析逻辑，作为异常跳转占位存在。
 // 名称：dev_get_valid_name.part.0
 // 地址：0xc0626dc0
 // 组件：Linux

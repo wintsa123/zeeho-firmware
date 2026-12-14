@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 lastScreenPos：处理相关业务逻辑；调用 QGraphicsSceneMouseEvent::lastScreenPos，返回处理结果。
 // 名称：lastScreenPos
 // 地址：0x41974d04
 // 组件：libQt5Widgets.so.5.3.2

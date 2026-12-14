@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、timekeeping_forward_now_constprop_0 的调用。
+// 功能：向系统时间注入 timespec 偏移：校验范围与偏移合法性，前推当前计时后调整单调基准、墙上时间和 wall_to_mono，刷新 timekeeper 并通知时钟变更。
 // 名称：timekeeping_inject_offset
 // 地址：0xc0449bf4
 // 组件：Linux

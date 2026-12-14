@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Value::CZString::CZString、Json::Value::Value 的调用。
+// 功能：实现 _M_copy<std::_Rb_tree<Json::Value::CZString,std::pair<Json::Value::CZString_const,Json::Value>,st…：查询、读取或获取所需数据；调用 std::pair<Json::Value::CZString_const,Json::Value>>>::_Alloc_node>、operator_new、Json::Value::CZString::CZString、Json::Value::Value，根据条件分支处理…
 // 名称：_M_copy<std::_Rb_tree<Json::Value::CZString,std::pair<Json::Value::CZString_const,Json::Value>,std::_Select1st<std::pair<Json::Value::CZString_const,Json::Value>>,std::less<Json::Value::CZString>,std::allocator<std::pair<Json::Value::CZString_const,Json::Value>>>::_Alloc_node>
 // 地址：0x17c704
 // 组件：libECSDK.so

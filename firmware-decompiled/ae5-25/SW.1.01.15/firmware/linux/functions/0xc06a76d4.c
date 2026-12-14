@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、fib6_walk 的调用。
+// 功能：RTM_GETROUTE 批量导出 IPv6 FIB：分配遍历器并遍历表，用 fib6_walk 输出路由，支持断点续导。
 // 名称：inet6_dump_fib
 // 地址：0xc06a76d4
 // 组件：Linux

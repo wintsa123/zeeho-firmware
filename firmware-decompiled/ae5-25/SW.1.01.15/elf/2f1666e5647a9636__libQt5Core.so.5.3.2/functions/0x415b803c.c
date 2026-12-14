@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isAttached 的调用。
+// 功能：实现 attach：处理相关业务逻辑；调用 QSharedMemory::attach、isAttached、FUN_415b7bf0、FUN_414dabe4、FUN_414f8bc8，使用字符串 "QSharedMemory::attach"，并访问全局量 LAB_415b80bc，根据条件分支处理。
 // 名称：attach
 // 地址：0x415b803c
 // 组件：libQt5Core.so.5.3.2

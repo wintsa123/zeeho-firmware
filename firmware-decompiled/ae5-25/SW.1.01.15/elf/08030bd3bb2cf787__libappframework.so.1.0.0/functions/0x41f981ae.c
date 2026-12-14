@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：EventPrivateData::getEventName：返回事件名 QString，并递增底层数据引用计数。
 // 名称：getEventName
 // 地址：0x41f981ae
 // 组件：libappframework.so.1.0.0

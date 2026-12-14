@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、free_irq 的调用。
+// 功能：清除设备 wake IRQ：关中断摘除 wakeirq 指针，专用中断则 free_irq 并清标志，最后 kfree 结构。
 // 名称：dev_pm_clear_wake_irq
 // 地址：0xc058b3f8
 // 组件：Linux

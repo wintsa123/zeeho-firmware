@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FloatVectorNeg、VectorMultiply 的调用。
+// 功能：计算 16 位向量的互相关：对每个滞后位置做乘加并按 scale 移位输出。
 // 名称：WebRtcSpl_CrossCorrelationC
 // 地址：0x8f1ec
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __d_path、mangle_path 的调用。
+// 功能：向 seq_file 输出相对给定根目录的路径：__d_path 生成路径字符串，mangle_path 按转义表处理，成功追加并返回 0；特殊错误 -ENAMETOOLONG 时返回 0，其他失败置满 count 并返回错误
 // 名称：seq_path_root
 // 地址：0xc04a8b68
 // 组件：Linux

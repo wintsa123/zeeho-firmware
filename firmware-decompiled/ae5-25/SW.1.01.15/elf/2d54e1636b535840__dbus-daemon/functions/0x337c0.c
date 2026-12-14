@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getresuid、getresgid 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getresuid、getresgid、getuid、getgid、geteuid，操作全局量 DAT_00059858、DAT_0005985c，根据条件分支处理，返回处理结果。
 // 名称：FUN_000337c0
 // 地址：0x337c0
 // 组件：dbus-daemon

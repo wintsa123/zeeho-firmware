@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00012f48。
+// 功能：实现 mxmlSAXLoadString：查询、读取或获取所需数据；调用 FUN_00012f48，操作全局量 LAB_0001284c_1。
 // 名称：mxmlSAXLoadString
 // 地址：0x14434
 // 组件：libmxml.so.1.6

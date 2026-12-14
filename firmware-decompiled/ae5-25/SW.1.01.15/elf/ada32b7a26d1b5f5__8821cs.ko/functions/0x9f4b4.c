@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_is_band_support、printk 的调用。
+// 功能：实现 PHY_TxPowerByRateConfiguration：处理相关业务逻辑；调用 hal_is_band_support、printk、phy_store_target_tx_power，使用字符串 "%s%sRTW: ERROR %s all power by rate undefined…"，并访问全局量 LAB_0009f512，根据条件分支处理。
 // 名称：PHY_TxPowerByRateConfiguration
 // 地址：0x9f4b4
 // 组件：8821cs.ko

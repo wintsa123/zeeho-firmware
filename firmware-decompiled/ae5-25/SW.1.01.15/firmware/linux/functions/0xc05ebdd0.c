@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpio_request_one、dev_warn 的调用。
+// 功能：基于 GPIO 的 I2C 总线恢复：分别申请名为 i2c-scl 和可选 i2c-sda 的 GPIO，调用 i2c_generic_recovery 执行恢复，最后释放 GPIO；SDA 申请失败时关闭 SDA 轮询并输出告警。
 // 名称：i2c_generic_gpio_recovery
 // 地址：0xc05ebdd0
 // 组件：Linux

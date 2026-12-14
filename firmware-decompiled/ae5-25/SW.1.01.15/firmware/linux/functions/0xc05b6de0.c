@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 media_changed 的调用。
+// 功能：查询设备介质是否变化：包装调用 media_changed 回调并返回变化标志。
 // 名称：cdrom_media_changed
 // 地址：0xc05b6de0
 // 组件：Linux

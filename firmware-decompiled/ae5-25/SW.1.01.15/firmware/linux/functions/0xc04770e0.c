@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched 的调用。
+// 功能：压缩时释放锁并检查是否应中止：检测信号、fatal 信号与 zone 需要调度，执行 cond_resched 返回是否继续。
 // 名称：compact_unlock_should_abort.constprop.0
 // 地址：0xc04770e0
 // 组件：Linux

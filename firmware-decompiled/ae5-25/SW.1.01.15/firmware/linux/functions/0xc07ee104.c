@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netlink_kernel_create 的调用。
+// 功能：为网络命名空间创建 NETLINK_ROUTE 内核 socket，保存到 netns 的 rtnetlink 字段，失败返回 -ENOMEM。
 // 名称：rtnetlink_net_init
 // 地址：0xc07ee104
 // 组件：Linux

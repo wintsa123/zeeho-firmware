@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_snprintf、ERR_add_error_data 的调用。
+// 功能：实现 asn1_add_error：输出日志或调试信息；调用 BIO_snprintf、ERR_add_error_data，使用字符串 "%lu"。
 // 名称：asn1_add_error
 // 地址：0x1e14c4
 // 组件：libECSDK.so

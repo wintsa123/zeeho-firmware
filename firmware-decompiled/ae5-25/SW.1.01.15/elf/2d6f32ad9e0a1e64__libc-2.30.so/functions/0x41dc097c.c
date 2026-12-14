@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_do_write、_IO_wdo_write 的调用。
+// 功能：实现 _IO_file_finish：处理相关业务逻辑；调用 _IO_do_write、_IO_wdo_write、FUN_41dbf290、_IO_default_finish，根据条件分支处理。
 // 名称：_IO_file_finish
 // 地址：0x41dc097c
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 policy_data_free、sk_pop_free 的调用。
+// 功能：实现 policy_cache_free：清理、释放相关资源或注销对象；调用 policy_data_free、sk_pop_free、CRYPTO_free，根据条件分支处理。
 // 名称：policy_cache_free
 // 地址：0x1f08a4
 // 组件：libECSDK.so

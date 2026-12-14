@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg 的调用。
+// 功能：实现 _dpk_result_reset_8733b：清理、释放相关资源或注销对象；调用 odm_set_bb_reg，读写参数对象字段。
 // 名称：_dpk_result_reset_8733b
 // 地址：0x10a890
 // 组件：8733bs.ko

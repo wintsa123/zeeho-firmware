@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_context_switch_target_ns、mnt_new_table 的调用。
+// 功能：实现 mnt_context_get_mtab：查询、读取或获取所需数据；调用 mnt_context_switch_target_ns、FUN_00028520、mnt_new_table、mnt_table_set_parser_errcb、FUN_00022578，使用字符串 "%d: %s: %8s:"，并访问全局量 LAB_00028b94，根据条件分支处理。
 // 名称：mnt_context_get_mtab
 // 地址：0x28b54
 // 组件：libmount.so.1.1.0

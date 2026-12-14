@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::find、getBusNum 的调用。
+// 功能：实现 notify：处理相关业务逻辑；调用 splus_detector::DeviceDetectorImpl::SubscriberNotifier::notify、std::__cxx11::string::find、getBusNum、getItfNum、std::__cxx11::string::compare，操作全局量 LAB_00013602，根据条件分支处理，包含循环遍历。
 // 名称：notify
 // 地址：0x13478
 // 组件：libdevice_detector_2_0.so.0.0.0

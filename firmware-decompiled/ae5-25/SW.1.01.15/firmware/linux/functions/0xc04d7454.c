@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__getblk_gfp 的调用。
+// 功能：将指定簇范围清零：逐块 __getblk_gfp、加锁后 __memzero、unlock_buffer、mark_buffer_dirty_inode 并同步写回，处理失败块。
 // 名称：fat_zeroed_cluster.constprop.0
 // 地址：0xc04d7454
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_checksum、CARRY4 的调用。
+// 功能：GRO 路径补算并校验传输层校验和：若 skb 尚未拉取线性数据则先拉取，调用 skb_checksum 计算校验和并比较结果，按情况设置 CHECKSUM_COMPLETE 或报错，失败时打印未知协议告警并 dump_stack。
 // 名称：__skb_gro_checksum_complete
 // 地址：0xc0626f60
 // 组件：Linux

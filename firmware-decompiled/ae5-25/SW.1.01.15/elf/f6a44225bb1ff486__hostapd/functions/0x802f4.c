@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00035bc4、FUN_000337a0。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00035bc4、FUN_000337a0、FUN_0007fba0、FUN_0007fcac、FUN_0007fcf2，使用字符串 "DFS: No current_mode information - assume no …"，并访问全局量 DAT_000bbaf5，根据条件分支处理。
 // 名称：FUN_000802f4
 // 地址：0x802f4
 // 组件：hostapd

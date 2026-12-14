@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calc_sbc_frame_len 的调用。
+// 功能：实现 CsrSbcReadHeader：查询、读取或获取所需数据；调用 FUN_00150094、FUN_00150340、calc_sbc_frame_len、__stack_chk_fail，操作全局量 LAB_00150408，根据条件分支处理，包含循环遍历。
 // 名称：CsrSbcReadHeader
 // 地址：0x1503d0
 // 组件：libGbtsTask.so

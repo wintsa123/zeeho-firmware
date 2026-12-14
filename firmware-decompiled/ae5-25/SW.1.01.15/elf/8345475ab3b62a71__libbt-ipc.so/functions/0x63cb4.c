@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_service_search_pattern_for_uuid16、sdp_client_query 的调用。
+// 功能：按 16 位服务 UUID 发起 SDP 查询的便捷包装。
 // 名称：lib_sdp_client_query_uuid16
 // 地址：0x63cb4
 // 组件：libbt-ipc.so

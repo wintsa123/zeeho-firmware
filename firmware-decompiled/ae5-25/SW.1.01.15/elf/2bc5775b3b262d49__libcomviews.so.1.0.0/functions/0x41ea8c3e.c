@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：设置 QRinput 纠错级别（仅非微 QR 且 level<4），非法返回 -1。
 // 名称：QRinput_setErrorCorrectionLevel
 // 地址：0x41ea8c3e
 // 组件：libcomviews.so.1.0.0

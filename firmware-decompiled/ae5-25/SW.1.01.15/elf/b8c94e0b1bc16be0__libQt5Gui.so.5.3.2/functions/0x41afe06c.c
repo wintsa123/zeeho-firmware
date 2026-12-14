@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImageReader::scaledSize 的调用。
+// 功能：实现 scaledSize：检查条件或比较数据并返回判断结果；调用 QMovie::scaledSize、QImageReader::scaledSize，返回处理结果。
 // 名称：scaledSize
 // 地址：0x41afe06c
 // 组件：libQt5Gui.so.5.3.2

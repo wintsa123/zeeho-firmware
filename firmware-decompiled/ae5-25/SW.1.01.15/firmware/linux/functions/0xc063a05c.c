@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched、__local_bh_enable_ip 的调用。
+// 功能：把 socket 从 reuseport 组摘除：清空 sk 的组指针，在组数组中查找并删除该 socket（末尾元素补位），组内成员清零时用 call_rcu_sched 异步释放组结构。
 // 名称：reuseport_detach_sock
 // 地址：0xc063a05c
 // 组件：Linux

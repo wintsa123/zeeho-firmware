@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：整体重定位 aws_host_address 区间：调用 _S_relocate 搬到新 buffer 并返回末端。
 // 名称：_S_do_relocate
 // 地址：0x3feebe
 // 组件：libaws-cpp-sdk-core.so

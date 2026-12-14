@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_pm_qos_remove_request、kfree 的调用。
+// 功能：隐藏设备 latency limit：移除内部 latency limit 请求并释放其内存，清空约束指针。
 // 名称：__dev_pm_qos_hide_latency_limit
 // 地址：0xc05897e8
 // 组件：Linux

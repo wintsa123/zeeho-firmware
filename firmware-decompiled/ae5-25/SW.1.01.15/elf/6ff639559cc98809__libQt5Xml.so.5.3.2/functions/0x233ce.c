@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00021b1a、FUN_00021b64。
+// 功能：实现 type：处理相关业务逻辑；调用 QXmlAttributes::type、FUN_00021b1a、FUN_00021b64，使用字符串 "CDATA"，返回处理结果。
 // 名称：type
 // 地址：0x233ce
 // 组件：libQt5Xml.so.5.3.2

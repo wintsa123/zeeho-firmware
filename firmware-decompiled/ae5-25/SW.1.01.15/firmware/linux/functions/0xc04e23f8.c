@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、mmioset 的调用。
+// 功能：FUSE 实现 symlink：取链接目标长度构造 FUSE_SYMLINK 请求（父 inode、名字、链接长度与内容），调用 create_new_entry 建立 mode 为 0xa000 的符号链接目录项。
 // 名称：fuse_symlink
 // 地址：0xc04e23f8
 // 组件：Linux

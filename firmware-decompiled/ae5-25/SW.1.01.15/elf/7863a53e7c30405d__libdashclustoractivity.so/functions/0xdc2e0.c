@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slot_shortClick 的调用。
+// 功能：PasswordUL::clickUp：上键点击处理；当 this[0x218] 标志非 0 且虚函数偏移 0x50c 返回 0 时调用 slot_shortClick(this,1)，始终返回 1。
 // 名称：clickUp
 // 地址：0xdc2e0
 // 组件：libdashclustoractivity.so

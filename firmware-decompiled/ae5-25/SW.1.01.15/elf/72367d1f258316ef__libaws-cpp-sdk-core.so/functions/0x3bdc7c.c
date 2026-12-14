@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回 map<string,Profile> 树节点内 pair<const string,Profile> 值的指针（节点偏移0x10）。
 // 名称：_M_valptr
 // 地址：0x3bdc7c
 // 组件：libaws-cpp-sdk-core.so

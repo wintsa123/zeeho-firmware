@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getnstimeofday64、vmalloc_to_page 的调用。
+// 功能：退休当前TPACKET块：设置block_status、flush dcache并唤醒等待者，处理块时间戳。
 // 名称：prb_retire_current_block
 // 地址：0xc06c0ad8
 // 组件：Linux

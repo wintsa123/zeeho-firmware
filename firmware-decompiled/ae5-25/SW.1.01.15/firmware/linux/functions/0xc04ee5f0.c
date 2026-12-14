@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的设置属性路径（yaffs_setattr），调用 setattr_prepare、setattr_copy、truncate_setsize。
+// 功能：设置 inode 属性：setattr_prepare 校验后 setattr_copy 更新 VFS inode；若改动大小则 truncate_setsize 并重算 i_size/i_blocks，再持全局锁调用 yaffs_set_attribs 写回 YAFFS 对象。
 // 名称：yaffs_setattr
 // 地址：0xc04ee5f0
 // 组件：Linux

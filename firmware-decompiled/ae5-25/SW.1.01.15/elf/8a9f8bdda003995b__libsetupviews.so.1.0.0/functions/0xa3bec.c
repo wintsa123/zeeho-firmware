@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qRegisterResourceData 的调用。
+// 功能：qInitResources_setupres：Qt 静态资源初始化入口，调用 qRegisterResourceData 注册 setupres 资源（空名称占位）。
 // 名称：qInitResources_setupres
 // 地址：0xa3bec
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<WifiApP2pInfo> 写时复制分离：QListData::detach 后复制原区间节点，旧共享块引用归零时调用 FUN_000503e4 释放。
 // 名称：detach_helper
 // 地址：0x51678
 // 组件：libapis.so.1.0.0

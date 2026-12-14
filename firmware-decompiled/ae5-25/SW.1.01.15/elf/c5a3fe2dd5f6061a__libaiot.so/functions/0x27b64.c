@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mbedtls_ssl_sig_hash_set_const_hash：设置、写入或发送数据；读写参数对象字段。
 // 名称：mbedtls_ssl_sig_hash_set_const_hash
 // 地址：0x27b64
 // 组件：libaiot.so

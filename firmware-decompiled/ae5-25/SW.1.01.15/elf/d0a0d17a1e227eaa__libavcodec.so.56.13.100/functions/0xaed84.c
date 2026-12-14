@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_request_sample、av_fast_padded_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avpriv_request_sample、FUN_0033fa10、FUN_00340694、memset、FUN_000aec10，使用字符串 "Pixel format 0x%0x"，并访问全局量 LAB_000aefac，按多分支选择处理路径。
 // 名称：FUN_000aed84
 // 地址：0xaed84
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、PropertyDelegate::GetSYSPRO_NAME_AUTOLIGHT 的调用。
+// 功能：Menu::SetAutoLight：读取自动亮度属性与当前背光档位，拼装 echo 命令写入 als308 的 enable 节点；非自动模式时再写 backlight_duty 节点，通过 system() 执行。
 // 名称：SetAutoLight
 // 地址：0x117924
 // 组件：libdashclustoractivity.so

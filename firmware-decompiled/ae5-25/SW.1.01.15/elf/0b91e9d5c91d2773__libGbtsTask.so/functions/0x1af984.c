@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存的操作。
+// 功能：实现 CsrBtCml2caCancelConnectAcceptReq_struct：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtCml2caCancelConnectAcceptReq_struct
 // 地址：0x1af984
 // 组件：libGbtsTask.so

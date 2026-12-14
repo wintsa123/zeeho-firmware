@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：通过移动赋值设置认证方案的签名区域集合可选字段。
 // 名称：SetSigningRegionSet
 // 地址：0x3a649c
 // 组件：libaws-cpp-sdk-core.so

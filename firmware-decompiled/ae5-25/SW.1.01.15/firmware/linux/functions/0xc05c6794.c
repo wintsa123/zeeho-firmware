@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、mutex_unlock 的调用。
+// 功能：加锁显示 USB3 硬件 LPM 的 U2 启用状态（enabled/disabled）。
 // 名称：usb3_hardware_lpm_u2_show
 // 地址：0xc05c6794
 // 组件：Linux

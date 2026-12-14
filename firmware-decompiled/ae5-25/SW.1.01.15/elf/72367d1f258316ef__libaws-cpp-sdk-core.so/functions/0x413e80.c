@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_retry_token_record_success 的调用。
+// 功能：Cognito HTTP 响应回调：读取 HTTP 状态码并关闭消息，200 时记录重试成功并解析凭证，失败时计算重试类型、安排重试或回调错误。
 // 名称：FUN_00413e80
 // 地址：0x413e80
 // 组件：libaws-cpp-sdk-core.so

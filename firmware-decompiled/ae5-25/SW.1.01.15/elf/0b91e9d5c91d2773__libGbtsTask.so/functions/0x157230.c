@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ObexUtilGetRequestEx 的调用。
+// 功能：实现 CsrBtOpcGetHeaderReqHandler：查询、读取或获取所需数据；调用 FUN_00156e64、ObexUtilGetRequestEx、__stack_chk_fail，使用字符串 "text/x-vcard"，并访问全局量 LAB_001572a6，按多分支选择处理路径。
 // 名称：CsrBtOpcGetHeaderReqHandler
 // 地址：0x157230
 // 组件：libGbtsTask.so

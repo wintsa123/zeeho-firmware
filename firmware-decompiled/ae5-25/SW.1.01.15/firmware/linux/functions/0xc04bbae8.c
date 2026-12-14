@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timerfd_triggered 的调用。
+// 功能：timerfd 的 alarm 定时器到期回调：调用 timerfd_triggered 递增到期计数并唤醒等待者，返回 0（供 CLOCK_REALTIME_ALARM/CLOCK_BOOTTIME_ALARM 使用）
 // 名称：timerfd_alarmproc
 // 地址：0xc04bbae8
 // 组件：Linux

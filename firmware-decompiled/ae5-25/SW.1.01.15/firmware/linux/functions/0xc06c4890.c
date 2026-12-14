@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：估算把 xfrm_policy 编码为 PF_KEY 消息的字节数：按策略地址族(AF_INET取16/32、AF_INET6取64)确定基础大小，遍历全部 xfrm_tmpl 累加每个模板源与目的地址扩展(*2)的增量，再按 sec_ctx 扩展长度做8字节对齐，加上头部与模板数组得到总长。
 // 名称：pfkey_xfrm_policy2msg_size
 // 地址：0xc06c4890
 // 组件：Linux

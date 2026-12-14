@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：排空工作队列：置为 draining 状态并循环 flush_workqueue，直到没有新的工作可被提交，恢复 max_active 后返回，供 destroy_workqueue 使用。
 // 名称：drain_workqueue
 // 地址：0xc042b00c
 // 组件：Linux

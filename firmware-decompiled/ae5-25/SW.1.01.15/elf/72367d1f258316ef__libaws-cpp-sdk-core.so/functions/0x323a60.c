@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、begin 的调用。
+// 功能：遍历路径段并逐段调用 URLEncodePath 拼接，返回 URL 编码后的路径
 // 名称：GetURLEncodedPath[abi:cxx11]
 // 地址：0x323a60
 // 组件：libaws-cpp-sdk-core.so

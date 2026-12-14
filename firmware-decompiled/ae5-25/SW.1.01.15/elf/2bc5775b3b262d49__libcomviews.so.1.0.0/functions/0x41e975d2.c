@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BaseControlPrivate 的调用。
+// 功能：QScopedPointerDeleter<BaseControlPrivate>::cleanup：析构并释放 BaseControlPrivate 对象。
 // 名称：cleanup
 // 地址：0x41e975d2
 // 组件：libcomviews.so.1.0.0

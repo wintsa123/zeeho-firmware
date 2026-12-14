@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的释放路径（fuse_release），调用 write_inode_now、fuse_release_common。
+// 功能：FUSE 文件 release 回调：写回缓存开启时先 write_inode_now 写回 inode，然后以 FUSE_RELEASE（0x12）走释放公共流程。
 // 名称：fuse_release
 // 地址：0xc04e50c0
 // 组件：Linux

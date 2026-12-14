@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 timerEvent：处理相关业务逻辑；调用 QAbstractSpinBox::timerEvent、QObject::killTimer、QGuiApplication::styleHints、QStyleHints::keyboardAutoRepeatRate、QObject::startTimer，操作全局量 LAB_418c1866、LAB_418c18f4，根据条件分支处理，读写参数对象字段。
 // 名称：timerEvent
 // 地址：0x418c1830
 // 组件：libQt5Widgets.so.5.3.2

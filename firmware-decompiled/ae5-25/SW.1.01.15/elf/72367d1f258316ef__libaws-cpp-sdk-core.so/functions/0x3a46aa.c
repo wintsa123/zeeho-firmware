@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：向 +0x104 的响应校验哈希列表 emplace_back 一个 (header name, hash) pair。
 // 名称：AddResponseValidationHash
 // 地址：0x3a46aa
 // 组件：libaws-cpp-sdk-core.so

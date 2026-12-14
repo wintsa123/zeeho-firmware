@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QMessageLogger::debug 的调用。
+// 功能：电源键处理：日志区分 Press/Release；释放时询问 ModuleManager 是否允许关机，允许则执行 system("poweroff -d 3 -f")。
 // 名称：KeyPowerProcess
 // 地址：0x41e979c4
 // 组件：libcomviews.so.1.0.0

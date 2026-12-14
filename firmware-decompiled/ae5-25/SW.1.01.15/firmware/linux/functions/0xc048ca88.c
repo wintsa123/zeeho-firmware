@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched、disableIRQinterrupts 的调用。
+// 功能：批量迁移页的核心流程：遍历页列表隔离、锁页、尝试解除映射，分配新页并 move_to_new_page 搬移数据，随后更新 rmap，失败页按原因放回 LRU 或恢复
 // 名称：migrate_pages
 // 地址：0xc048ca88
 // 组件：Linux

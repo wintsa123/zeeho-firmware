@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmDisconnectReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtSppConnectedStateSppDisconnectReqHandler：清理、释放相关资源或注销对象；调用 CsrBtCmDisconnectReq_struct、CsrBtCmPutMessageDownstream、__stack_chk_fail、FUN_0018018c、CsrMessageQueuePush，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSppConnectedStateSppDisconnectReqHandler
 // 地址：0x18187c
 // 组件：libGbtsTask.so

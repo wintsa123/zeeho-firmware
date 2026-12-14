@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、fcntl 的调用。
+// 功能：实现 posix_fallocate64：处理相关业务逻辑；调用 FUN_41d88d10、CARRY4、fcntl、__fxstat64、SBORROW4，操作全局量 LAB_41e023fc、DAT_41e45c00，根据条件分支处理，包含循环遍历。
 // 名称：posix_fallocate64
 // 地址：0x41e022f0
 // 组件：libc-2.30.so

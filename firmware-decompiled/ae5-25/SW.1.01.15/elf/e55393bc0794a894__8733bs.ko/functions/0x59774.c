@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_setscheduler、kernel_sigaction 的调用。
+// 功能：实现 rtw_xmit_thread：处理相关业务逻辑；调用 sched_setscheduler、kernel_sigaction、rtw_hal_xmit_thread_handler、flush_signals、printk，使用字符串 "%s%sRTW: %s(%s) Exit "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_xmit_thread
 // 地址：0x59774
 // 组件：8733bs.ko

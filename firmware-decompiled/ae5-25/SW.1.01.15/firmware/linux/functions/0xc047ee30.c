@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __split_vma_constprop_0 的调用。
+// 功能：拆分 VMA 的公开入口：检查 addr 位于 VMA 内部（非边界），调用 __split_vma 把区间拆成 [vm_start,addr) 与 [addr,vm_end)，返回 0 或错误码。
 // 名称：split_vma
 // 地址：0xc047ee30
 // 组件：Linux

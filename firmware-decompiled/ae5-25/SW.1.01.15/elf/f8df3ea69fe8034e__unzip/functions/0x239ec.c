@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strrchr、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000235a0、strrchr、strlen、__ctype_b_loc、FUN_00018790，使用字符串 "warning: skipped "../" path component(s) in …"，并访问全局量 DAT_000c18ac，根据条件分支处理。
 // 名称：FUN_000239ec
 // 地址：0x239ec
 // 组件：unzip

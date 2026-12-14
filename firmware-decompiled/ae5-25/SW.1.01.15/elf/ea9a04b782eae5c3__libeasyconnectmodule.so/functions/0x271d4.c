@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、QMessageLogger::debug 的调用。
+// 功能：ECAudioPlayer::stop：加锁停止并销毁主、备两条音频轨道，清空句柄，并记录 track 为空或停止失败的日志。
 // 名称：stop
 // 地址：0x271d4
 // 组件：libeasyconnectmodule.so

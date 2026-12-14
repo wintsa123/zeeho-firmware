@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002414c、FUN_000241fc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002414c、FUN_000241fc、FUN_000244ec、FUN_000204c8，使用字符串 "WMM AC: Failed to delete TS, WMM AC is disabl…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000246b8
 // 地址：0x246b8
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__wake_up_common 的调用。
+// 功能：按位等待唤醒：根据等待位定位 waitqueue 后调用 __wake_up_common，唤醒 key 匹配的任务。
 // 名称：__wake_up_bit
 // 地址：0xc043a0d8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cnv_to_sdio_bus_offset_88xx、dl_rsvd_page_88xx 的调用。
+// 功能：实现 verify_platform_api_88xx：检查条件或比较数据并返回判断结果；调用 cnv_to_sdio_bus_offset_88xx、dl_rsvd_page_88xx、dump_fifo_88xx，使用字符串 "[TRACE]%s ===> "，并访问全局量 LAB_000c54b0，根据条件分支处理。
 // 名称：verify_platform_api_88xx
 // 地址：0xc52ec
 // 组件：8821cs.ko

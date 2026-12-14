@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroy_workqueue、sysfs_remove_group 的调用。
+// 功能：als308 驱动移除：销毁工作队列并注销 sysfs 属性组。
 // 名称：als308_remove
 // 地址：0xc0594ad0
 // 组件：Linux

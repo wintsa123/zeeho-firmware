@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：percpu_ref 计数模式切换核心：按当前状态在原子模式与每 CPU 模式间切换，处理并发切换的等待队列，必要时 schedule 等待并用 call_rcu_sched 延迟释放旧计数区。
 // 名称：__percpu_ref_switch_mode
 // 地址：0xc053c20c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorMultiply 的调用。
+// 功能：实现 jinit_1pass_quantizer：处理相关业务逻辑；调用 SUB168、undefined1、VectorMultiply、FUN_00044690、FUN_0003ac98，操作全局量 DAT_0003af41、LAB_0003af44_1，根据条件分支处理，包含循环遍历。
 // 名称：jinit_1pass_quantizer
 // 地址：0x3b5f0
 // 组件：libjpeg.so.62.2.0

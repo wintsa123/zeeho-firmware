@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsArray、__assert_fail 的调用。
+// 功能：JsonView::AsArray：返回当前 JsonView 的数组子视图。
 // 名称：AsArray
 // 地址：0x369784
 // 组件：libaws-cpp-sdk-core.so

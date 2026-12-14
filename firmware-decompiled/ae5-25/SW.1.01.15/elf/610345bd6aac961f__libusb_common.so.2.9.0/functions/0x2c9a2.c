@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::incStrong 的调用。
+// 功能：实现 getConfig：查询、读取或获取所需数据；调用 usb::UsbDevice::getConfig、android::RefBase::incStrong，根据条件分支处理，返回处理结果。
 // 名称：getConfig
 // 地址：0x2c9a2
 // 组件：libusb_common.so.2.9.0

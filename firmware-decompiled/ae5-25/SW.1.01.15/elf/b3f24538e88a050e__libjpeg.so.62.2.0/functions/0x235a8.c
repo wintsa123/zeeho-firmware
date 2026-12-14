@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 iVar1 分派处理分支。
+// 功能：实现 jpeg_consume_input：处理相关业务逻辑；操作全局量 LAB_0002362c、LAB_00023706，按多分支选择处理路径，读写参数对象字段，使用常量 0x000235d2、0xffffffff、0x3ff00000。
 // 名称：jpeg_consume_input
 // 地址：0x235a8
 // 组件：libjpeg.so.62.2.0

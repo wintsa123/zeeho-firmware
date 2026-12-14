@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、mkdir 的调用。
+// 功能：创建单个目录，已存在时视为成功。
 // 名称：CreateFolder
 // 地址：0xa3da2
 // 组件：libtesting-resources.so

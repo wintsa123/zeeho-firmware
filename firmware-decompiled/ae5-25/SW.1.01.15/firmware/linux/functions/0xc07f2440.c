@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：在网络命名空间的 /proc/net 下创建 ipv6_route 和 rt6_stats 两个 IPv6 路由统计文件。
 // 名称：ip6_route_net_init_late
 // 地址：0xc07f2440
 // 组件：Linux

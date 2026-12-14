@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_uri_handler_get_type、g_type_check_instance_is_a 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gst_uri_handler_get_type、g_type_check_instance_is_a、FUN_0000b0e0、gst_uri_handler_get_uri_type、gst_uri_handler_get_protocols，使用字符串 "Element has no URI handling capabilities. "，并访问全局量 DAT_0000fb64，根据条件分支处理。
 // 名称：FUN_0000d024
 // 地址：0xd024
 // 组件：gst-inspect-1.0

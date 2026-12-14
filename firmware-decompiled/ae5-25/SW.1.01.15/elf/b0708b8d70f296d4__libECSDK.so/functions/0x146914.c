@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 outsig_add、mDNSPosixGetFDSet 的调用。
+// 功能：实现 service_thread：处理相关业务逻辑；调用 outsig_add、mDNSPosixGetFDSet、verbosedebugf_、select、__errno_location，使用字符串 "select(%d, %d.%06d)"，并访问全局量 DAT_003635c4，根据条件分支处理。
 // 名称：service_thread
 // 地址：0x146914
 // 组件：libECSDK.so

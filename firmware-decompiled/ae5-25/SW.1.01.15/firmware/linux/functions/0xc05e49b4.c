@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0。
+// 功能：把输入事件批量分发给 input handler：先调用 handler 的 filter 过滤，再按 events 或 event 回调上报有效事件并返回剩余数量。
 // 名称：input_to_handler
 // 地址：0xc05e49b4
 // 组件：Linux

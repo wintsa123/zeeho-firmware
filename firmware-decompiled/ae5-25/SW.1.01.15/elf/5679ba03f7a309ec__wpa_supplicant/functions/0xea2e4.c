@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_nest_start、nla_put 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00020a34、FUN_000e9b18、FUN_000204c8、nla_nest_start、nla_put，使用字符串 "nl80211: scan request"，并访问全局量 DAT_00156fae，根据条件分支处理。
 // 名称：FUN_000ea2e4
 // 地址：0xea2e4
 // 组件：wpa_supplicant

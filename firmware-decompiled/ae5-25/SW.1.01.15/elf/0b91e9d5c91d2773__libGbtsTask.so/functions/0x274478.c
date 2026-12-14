@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkGetLength、CsrMblkMap 的调用。
+// 功能：实现 SIGH_SignalPresend：执行同步、等待或加解锁操作；调用 CsrMblkGetLength、CsrMblkMap、CsrMblkIncRefcount、timer_start、CsrPmemFree，操作全局量 LAB_002745da、DAT_00274645，按多分支选择处理路径，包含循环遍历。
 // 名称：SIGH_SignalPresend
 // 地址：0x274478
 // 组件：libGbtsTask.so

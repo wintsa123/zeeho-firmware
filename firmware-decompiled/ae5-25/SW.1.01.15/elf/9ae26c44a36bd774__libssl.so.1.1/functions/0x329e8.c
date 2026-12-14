@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xc 处的操作。
+// 功能：实现 SSL_CONF_CTX_set_ssl_ctx：设置、写入或发送数据；根据条件分支处理，读写参数对象字段。
 // 名称：SSL_CONF_CTX_set_ssl_ctx
 // 地址：0x329e8
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：bsg 设备的 ioctl 分发：支持 SG_IO（映射/执行/回拷 sg_io_v4）、SG_GET_* 查询，以及转交 scsi_cmd_ioctl 处理传统 SCSI 命令。
 // 名称：bsg_ioctl
 // 地址：0xc0529834
 // 组件：Linux

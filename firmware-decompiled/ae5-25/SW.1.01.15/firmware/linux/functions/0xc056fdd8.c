@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vmap、__kmalloc 的调用。
+// 功能：为默认分配器创建内核虚拟映射：非连续页用 vmap，连续页先构造页数组再 vmap。
 // 名称：_CreateKernelVirtualMapping
 // 地址：0xc056fdd8
 // 组件：Linux

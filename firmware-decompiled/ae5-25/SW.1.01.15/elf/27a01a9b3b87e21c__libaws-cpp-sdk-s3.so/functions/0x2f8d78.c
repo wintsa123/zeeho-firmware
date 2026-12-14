@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CommonPrefix 的调用。
+// 功能：实现 _Destroy<Aws::S3::Model::CommonPrefix>：清理、释放相关资源或注销对象；调用 std::_Destroy<Aws::S3::Model::CommonPrefix>、Aws::S3::Model::CommonPrefix::~CommonPrefix，返回处理结果。
 // 名称：_Destroy<Aws::S3::Model::CommonPrefix>
 // 地址：0x2f8d78
 // 组件：libaws-cpp-sdk-s3.so

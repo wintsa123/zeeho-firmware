@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QChar::digitValue、QLocale::negativeSign 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4155d9ac、FUN_4155fb94、FUN_4155fbaa、FUN_4155d2a8、FUN_414f54c0，操作全局量 LAB_4155e0b8、LAB_4155e1c0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4155de50
 // 地址：0x4155de50
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、str2hex 的调用。
+// 功能：解析 SDP UUID 命令（34 字符）：把 32 位十六进制 UUID 转字节并与 Android Auto/iAP2/SPP 已知 128 位 UUID 比较，按首个参数 1/0 调用 RFCOMM 回调注册或注销该 UUID。
 // 名称：FUN_0003ab1c
 // 地址：0x3ab1c
 // 组件：libbt-ipc.so

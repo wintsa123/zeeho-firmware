@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_hash_get_size、av_hash_final 的调用。
+// 功能：实现 av_hash_final_hex：处理相关业务逻辑；调用 av_hash_get_size、av_hash_final、snprintf，使用字符串 "%02x"，根据条件分支处理，包含循环遍历。
 // 名称：av_hash_final_hex
 // 地址：0x2171c
 // 组件：libavutil.so.54.15.100

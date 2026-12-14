@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsEffectSource::boundingRect 的调用。
+// 功能：实现 sourceBoundingRect：处理相关业务逻辑；调用 QGraphicsEffect::sourceBoundingRect、QGraphicsEffectSource::boundingRect，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sourceBoundingRect
 // 地址：0x4198ecc2
 // 组件：libQt5Widgets.so.5.3.2

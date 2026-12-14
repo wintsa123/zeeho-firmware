@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shmem_file_setup_part_0 的调用。
+// 功能：创建匿名 shmem 文件（tmpfile/memfd 用）：校验大小与名称后调用 __shmem_file_setup。
 // 名称：shmem_file_setup
 // 地址：0xc0471894
 // 组件：Linux

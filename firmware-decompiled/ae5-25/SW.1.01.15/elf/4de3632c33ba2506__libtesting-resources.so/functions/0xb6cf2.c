@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：解析命令行中的 GoogleTest 标志（wchar_t 版入口）。
 // 名称：ParseGoogleTestFlagsOnly
 // 地址：0xb6cf2
 // 组件：libtesting-resources.so

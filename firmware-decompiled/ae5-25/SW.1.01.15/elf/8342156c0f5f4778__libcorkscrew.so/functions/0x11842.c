@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_symbol_ptrace、strdup 的调用。
+// 功能：实现 get_backtrace_symbols_ptrace：查询、读取或获取所需数据；调用 find_symbol_ptrace、strdup、demangle_symbol_name，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：get_backtrace_symbols_ptrace
 // 地址：0x11842
 // 组件：libcorkscrew.so

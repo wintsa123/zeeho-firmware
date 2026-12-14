@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [内嵌载荷与地址映射](../embedded-review.md)
 
-正文 18,924 · 未确认 6,277 · 截断正文 0 · 无正文 0 · 候选 1,500 · 原始警告 218 · 已解释 45 · 剩余疑点 173
+正文 18,924 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 1,500 · 原始警告 218 · 已解释 45 · 剩余疑点 173
 
 原件路径 `filesystems/spsdk/lib/libGbtsTask.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · start\_with、handle\_mce\_line、hid\_menu\_click。以下功能依据静态注释推断。
+共享库 · CsrPanicCb、Start\_WatchDog\_Thread、gocsdk\_main。以下功能依据静态注释推断。
 
-- [0xffc10](functions/0xffc10.c) 比较非空前缀，匹配时返回输入串越过该前缀的位置，前缀为空或不匹配时返回空指针。
-- [0xffc60](functions/0xffc60.c) 解析蓝牙 MAP 消息行，按 FN、N、TEL、FOLDER 和 LENGTH 等前缀定位字段，再从最后一个冒号后取值。
-- [0x104b4c](functions/0x104b4c.c) 处理 HID 菜单单击，先提交按键值 8，成功时再提交零值释放。汇编中 r0 带回状态，伪代码的 void 签名待核。
+- [0xea34c](functions/0xea34c.c) 实现 CsrPanicCb：处理异常、断言或终止执行流程；调用 ap\_is\_log\_enable、get\_log\_level、\_\_android\_log\_print、s、spp\_update\_disconnectind\_except，使用字符串 "PANIC: %s (tech %hhu, reason %hu) "，并访问全局量 DAT\_002fd634，根据条件分支处理。
+- [0xea6a4](functions/0xea6a4.c) 实现 Start\_WatchDog\_Thread：初始化、分配或创建对象并建立所需关联；调用 ap\_is\_log\_enable、get\_log\_level、\_\_android\_log\_print、pthread\_attr\_init、pthread\_attr\_setdetachstate，使用字符串 "watchdog not start"，并访问全局量 DAT\_00478734，根据条件分支处理。
+- [0xea778](functions/0xea778.c) 实现 gocsdk\_main：处理相关业务逻辑；调用 ap\_is\_log\_enable、get\_log\_level、\_\_android\_log\_print、setbuf、umask，使用字符串 "&gt;&gt;&gt;&gt;&gt;&gt; gocsdk\_main start date:%s %s &lt;&lt;&lt;&lt;&lt;&lt;&lt;"，并访问全局量 DAT\_002fd634，根据条件分支处理。
 
 ## 调用线索
 
-[0xffc60](functions/0xffc60.c) → [0xea0c8](functions/0xea0c8.c) · [0x104b4c](functions/0x104b4c.c) → [0x102b58](functions/0x102b58.c) · [0xdd094](functions/0xdd094.c) → [0xea258](functions/0xea258.c) · [0xea2e0](functions/0xea2e0.c) → [0xea27c](functions/0xea27c.c) · [0xeac40](functions/0xeac40.c) → [0x2fd5c4](functions/0x2fd5c4.c)
+[0xdd094](functions/0xdd094.c) → [0xea258](functions/0xea258.c) · [0xea2e0](functions/0xea2e0.c) → [0xea27c](functions/0xea27c.c) · [0xeac40](functions/0xeac40.c) → [0x2fd5c4](functions/0x2fd5c4.c) · [0xeb71c](functions/0xeb71c.c) → [0xeae18](functions/0xeae18.c) · [0xeb71c](functions/0xeb71c.c) → [0xead20](functions/0xead20.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

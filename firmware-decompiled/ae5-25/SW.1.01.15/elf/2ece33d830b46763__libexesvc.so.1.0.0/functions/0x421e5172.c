@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLocal8Bit_helper 的调用。
+// 功能：QString::toLocal8Bit 的右值版本：从 QString 的 d 指针取数据与长度，调用 QString::toLocal8Bit_helper 转成本地 8 位编码字节串返回。
 // 名称：toLocal8Bit
 // 地址：0x421e5172
 // 组件：libexesvc.so.1.0.0

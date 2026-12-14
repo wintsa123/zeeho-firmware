@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_RegisterReq 的调用。
+// 功能：实现 rfc_handle_init_req：解析输入并执行相应处理流程；调用 L2CA_RegisterReq、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_handle_init_req
 // 地址：0x2813c0
 // 组件：libGbtsTask.so

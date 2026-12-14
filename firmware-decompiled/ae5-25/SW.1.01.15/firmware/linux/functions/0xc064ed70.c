@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 match_tcp 的调用。
+// 功能：IPv4 ECN 匹配器：先比较 IPv4 头 TOS 字段中的 ECN 两位（按取反标志），未配置 TCP 标志条件时直接返回结果，否则调用 match_tcp 检查 TCP ECN 标志。
 // 名称：ecn_mt4
 // 地址：0xc064ed70
 // 组件：Linux

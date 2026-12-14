@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、mnt_want_write 的调用。
+// 功能：按路径设置 xattr：user_path_at_empty 解析路径，mnt_want_write 取得写许可后调用 setxattr 设置属性，遇 -ENOENT 时置 LOOKUP_REVAL 重试一次
 // 名称：path_setxattr
 // 地址：0xc04a94c4
 // 组件：Linux

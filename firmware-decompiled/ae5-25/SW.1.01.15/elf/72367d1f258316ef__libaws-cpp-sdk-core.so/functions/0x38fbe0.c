@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetLogSystem 的调用。
+// 功能：DefaultCRTLogSystem::Log：按级别与格式化文本生成日志行并写入 CRT 日志输出，使用互斥锁保证线程安全。
 // 名称：Log
 // 地址：0x38fbe0
 // 组件：libaws-cpp-sdk-core.so

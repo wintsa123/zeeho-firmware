@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、cfg80211_scan_done 的调用。
+// 功能：实现 rtw_cfg80211_indicate_scan_done：解析输入并执行相应处理流程；调用 __memzero、cfg80211_scan_done、printk、__local_bh_enable_ip，使用字符串 "%s%sRTW: error wiphy compare "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_cfg80211_indicate_scan_done
 // 地址：0x81ef4
 // 组件：8821cs.ko

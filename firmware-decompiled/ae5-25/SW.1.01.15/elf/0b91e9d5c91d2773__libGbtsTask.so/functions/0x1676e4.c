@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、memcpy 的调用。
+// 功能：实现 CsrBtAvSetConfigurationReqHandler：设置、写入或发送数据；调用 FUN_0016556c、CsrPmemAlloc、memcpy、FUN_001668ac、csrBtAvCalculateStreamBitRate，操作全局量 LAB_0016784a、DAT_002dc6c0，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvSetConfigurationReqHandler
 // 地址：0x1676e4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 list 的调用。
+// 功能：构造统一 diff 状态结构：初始化左右起始行与计数，并构造三个 pair<char,char const*> 列表（块/删除/添加）。
 // 名称：FUN_000a89a8
 // 地址：0xa89a8
 // 组件：libtesting-resources.so

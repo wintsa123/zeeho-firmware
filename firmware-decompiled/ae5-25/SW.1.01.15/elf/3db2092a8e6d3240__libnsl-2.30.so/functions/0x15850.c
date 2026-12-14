@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nis_dir_cmp、__nis_finddirectory 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 nis_dir_cmp、FUN_00018b90、__nis_finddirectory、nis_free_directory、calloc，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00015850
 // 地址：0x15850
 // 组件：libnsl-2.30.so

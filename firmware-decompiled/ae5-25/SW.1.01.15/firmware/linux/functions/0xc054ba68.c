@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：把 fb_videomode 格式化为一行可读文本：根据 sync 字段位生成首字符（无同步位 U、bit0 D、bit2 V、bit1 S 覆盖前者），按 flags 位生成扫描方式字符（bit0 i 隔行、bit1 d 双扫描、否则 p 逐行），再用 snprintf 以 "%c:%dx%d%c-%d\n" 写入缓冲区剩余空间（4096 字节上限），包含 xres、yres 和刷新率。
 // 名称：mode_string
 // 地址：0xc054ba68
 // 组件：Linux

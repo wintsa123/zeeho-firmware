@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：初始化动态数组列表：清零 0x14 字节头结构，按初始元素数和元素大小计算并分配存储，填充 0xdd，记录分配器、元素大小和当前容量并验证列表有效性
 // 名称：FUN_0044aafc
 // 地址：0x44aafc
 // 组件：libaws-cpp-sdk-core.so

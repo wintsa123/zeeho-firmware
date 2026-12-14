@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_chk_wl_func、printk 的调用。
+// 功能：实现 rtw_mlme_update_wfd_ie_data：设置、写入或发送数据；调用 block、hal_chk_wl_func、printk、s、warn_slowpath_null，使用字符串 "%s%sRTW: %s(%s) type:%u, ie:%p, ie_len:%u"，并访问全局量 LAB_00026c96，按多分支选择处理路径。
 // 名称：rtw_mlme_update_wfd_ie_data
 // 地址：0x26b20
 // 组件：8733bs.ko

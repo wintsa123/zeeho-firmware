@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 bVar1 ^ 1。
+// 功能：Json::Value::operator>=：实现为 !(this < param_1)，调用 operator< 后取反返回。
 // 名称：operator>=
 // 地址：0x73e04
 // 组件：libECSDKFramework.so

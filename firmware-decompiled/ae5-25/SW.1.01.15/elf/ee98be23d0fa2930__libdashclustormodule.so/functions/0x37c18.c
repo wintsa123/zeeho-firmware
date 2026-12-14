@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：api_btphone_AudioPlayControl，打印地址与命令后，在模块可用且蓝牙服务启用时把 0–3 号音频控制命令转交 BlueToothModule::btAudioPlayControl，超范围命令仅打印 fail 日志。
 // 名称：api_btphone_AudioPlayControl
 // 地址：0x37c18
 // 组件：libdashclustormodule.so

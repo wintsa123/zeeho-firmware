@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EC_POINT_set_to_infinity 的调用。
+// 功能：实现 ec_GFp_simple_oct2point：处理相关业务逻辑；调用 ERR_put_error、EC_POINT_set_to_infinity、BN_num_bits、BN_CTX_new、BN_CTX_start，使用字符串 "ecp_oct.c"，并访问全局量 LAB_00204882，根据条件分支处理。
 // 名称：ec_GFp_simple_oct2point
 // 地址：0x20485c
 // 组件：libECSDK.so

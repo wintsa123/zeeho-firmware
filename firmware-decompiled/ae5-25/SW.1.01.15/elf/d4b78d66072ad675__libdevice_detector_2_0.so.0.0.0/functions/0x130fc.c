@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、DeviceDetector::UsbInterface::UsbInterface 的调用。
+// 功能：实现 attach：处理相关业务逻辑；调用 splus_detector::DeviceDetectorImpl::attach、find、DeviceDetector::UsbInterface::UsbInterface、_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbInterface>>、DeviceDetector::UsbInterface::~UsbInterface，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：attach
 // 地址：0x130fc
 // 组件：libdevice_detector_2_0.so.0.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、_cond_resched 的调用。
+// 功能：inetpeer 垃圾回收工作函数：遍历挂起释放的 peer 列表，跳过仍被引用的项，释放引用计数归零的 peer 并重新调度自身。
 // 名称：inetpeer_gc_worker
 // 地址：0xc065274c
 // 组件：Linux

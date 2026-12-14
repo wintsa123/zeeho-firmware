@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_is_cckratesonly_included、rtw_is_cckrates_included 的调用。
+// 功能：实现 rtw_check_network_type：检查条件或比较数据并返回判断结果；调用 rtw_is_cckratesonly_included、rtw_is_cckrates_included，根据条件分支处理，返回处理结果。
 // 名称：rtw_check_network_type
 // 地址：0x23594
 // 组件：8733bs.ko

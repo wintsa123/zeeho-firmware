@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_create_ctrl_frame、L2CA_DataWriteReqEx 的调用。
+// 功能：实现 rfc_send_dm_frame：设置、写入或发送数据；调用 rfc_create_ctrl_frame、__stack_chk_fail、L2CA_DataWriteReqEx，根据条件分支处理。
 // 名称：rfc_send_dm_frame
 // 地址：0x27d97c
 // 组件：libGbtsTask.so

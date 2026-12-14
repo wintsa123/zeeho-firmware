@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_local_ssp_activated、hci_remote_ssp_supported 的调用。
+// 功能：判断本端与对端是否同时支持 SSP。
 // 名称：hci_ssp_supported_on_both_sides
 // 地址：0x57994
 // 组件：libbt-ipc.so

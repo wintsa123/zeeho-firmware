@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_kn_lock_live、cgroup_destroy_locked 的调用。
+// 功能：cgroup 目录 rmdir 回调：通过 cgroup_kn_lock_live 锁定并取得 cgroup，调用 cgroup_destroy_locked 销毁，最后解锁。
 // 名称：cgroup_rmdir
 // 地址：0xc045a57c
 // 组件：Linux

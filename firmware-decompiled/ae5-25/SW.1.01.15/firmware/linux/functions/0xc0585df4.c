@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kset_find_obj、kobject_put 的调用。
+// 功能：按名称在总线驱动集合中查找驱动：kset_find_obj 命中后递减 kobject 引用并返回驱动对象。
 // 名称：driver_find
 // 地址：0xc0585df4
 // 组件：Linux

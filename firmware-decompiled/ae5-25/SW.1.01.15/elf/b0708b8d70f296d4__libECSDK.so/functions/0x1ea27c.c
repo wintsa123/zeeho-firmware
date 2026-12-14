@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BUF_strdup、ERR_put_error 的调用。
+// 功能：实现 X509V3_parse_list：解析输入并执行相应处理流程；调用 BUF_strdup、ERR_put_error、__ctype_b_loc、strlen、X509V3_add_value，使用字符串 "v3_utl.c"，并访问全局量 LAB_001ea536，根据条件分支处理。
 // 名称：X509V3_parse_list
 // 地址：0x1ea27c
 // 组件：libECSDK.so

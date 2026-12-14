@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_append_byte_dynamic 的调用。
+// 功能：编码 HPACK 整数：把整数按前缀位数和前缀位模式写入首字节，超出前缀范围时继续写入带高位的 7 位延续字节；失败时回滚输出长度
 // 名称：aws_hpack_encode_integer
 // 地址：0x444baa
 // 组件：libaws-cpp-sdk-core.so

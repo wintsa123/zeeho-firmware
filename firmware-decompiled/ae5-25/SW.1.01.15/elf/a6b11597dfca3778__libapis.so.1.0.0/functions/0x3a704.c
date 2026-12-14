@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：DisplayControlPrivate::aspectFromDisplayToQt()：显示端宽高比模式到 Qt 枚举的映射，仅保留 1/2，其余归为 0。
 // 名称：aspectFromDisplayToQt
 // 地址：0x3a704
 // 组件：libapis.so.1.0.0

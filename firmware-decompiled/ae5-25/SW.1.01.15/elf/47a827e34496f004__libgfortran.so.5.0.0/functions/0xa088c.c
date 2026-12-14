@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 _gfortran_concat_string_char4：处理相关业务逻辑；调用 memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_gfortran_concat_string_char4
 // 地址：0xa088c
 // 组件：libgfortran.so.5.0.0

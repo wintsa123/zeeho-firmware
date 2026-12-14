@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __xmlGenericError、__xmlGenericErrorContext，使用字符串 "xmlregexp.c"，并访问全局量 LAB_000709ac，根据条件分支处理。
 // 名称：FUN_0007099c
 // 地址：0x7099c
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__vunmap 的调用。
+// 功能：释放 vmalloc 内存的入口：若当前处于中断上下文则安排 free_work 延迟 __vunmap，否则直接 __vunmap(addr, 1)，由调用者保证地址来自 vmalloc。
 // 名称：vfree
 // 地址：0xc0483a3c
 // 组件：Linux

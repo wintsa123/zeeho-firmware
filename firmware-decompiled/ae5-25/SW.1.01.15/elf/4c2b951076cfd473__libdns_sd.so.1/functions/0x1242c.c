@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DNSServiceRefDeallocate、put_uint16 的调用。
+// 功能：实现 DNSServiceGetPID：查询、读取或获取所需数据；调用 FUN_00011dd4、FUN_00011568、DNSServiceRefDeallocate、put_uint16、FUN_00011b14，根据条件分支处理，返回处理结果。
 // 名称：DNSServiceGetPID
 // 地址：0x1242c
 // 组件：libdns_sd.so.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLUtil::GetCharacterRef、memcpy 的调用。
+// 功能：StrPair 的 GetStr 实现：把 StrPair 范围解码为以 NUL 结尾的字符串，处理字符引用与转义并按需分配/重定位缓冲区。
 // 名称：GetStr
 // 地址：0x38640a
 // 组件：libaws-cpp-sdk-core.so

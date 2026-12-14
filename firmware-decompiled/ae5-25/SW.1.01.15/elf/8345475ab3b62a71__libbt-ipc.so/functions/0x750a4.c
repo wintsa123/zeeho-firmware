@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、lib_gatt_client_send_request 的调用。
+// 功能：登记无响应写的可发送回调，并在 L2CAP 发送窗口可用时请求通知；已有挂起请求时返回 0x6c。
 // 名称：gatt_client_request_can_write_without_response_event
 // 地址：0x750a4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、try_module_get 的调用。
+// 功能：按名称查找 MTD 分区解析器：遍历全局解析器链表比较 name，并用 try_module_get 获取模块引用，找到后返回 parser。
 // 名称：mtd_part_parser_get
 // 地址：0xc05aa6e0
 // 组件：Linux

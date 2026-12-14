@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::focusOutEvent、QCoreApplication::sendEvent 的调用。
+// 功能：实现 focusOutEvent：处理相关业务逻辑；调用 QGraphicsView::focusOutEvent、QWidget::focusOutEvent、FUN_4186e0fe、QCoreApplication::sendEvent，根据条件分支处理，返回处理结果。
 // 名称：focusOutEvent
 // 地址：0x4197c0e0
 // 组件：libQt5Widgets.so.5.3.2

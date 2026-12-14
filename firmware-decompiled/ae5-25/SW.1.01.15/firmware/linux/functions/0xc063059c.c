@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neigh_cleanup_and_release 的调用。
+// 功能：遍历邻居表并让回调决定去留：对每个邻居调用回调，返回非 0 的条目从哈希链摘除、置 dead 并通过 neigh_cleanup_and_release 释放，返回 0 的保留。
 // 名称：__neigh_for_each_release
 // 地址：0xc063059c
 // 组件：Linux

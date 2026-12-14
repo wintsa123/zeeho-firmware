@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<QSharedPointer<OperatorWidget>>::detach_helper：分离列表数据块并整体 node_copy 节点，旧数据引用归零时释放。
 // 名称：detach_helper
 // 地址：0x114664
 // 组件：libdashclustoractivity.so

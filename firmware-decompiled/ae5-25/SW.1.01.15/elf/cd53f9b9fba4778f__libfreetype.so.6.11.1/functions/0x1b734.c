@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_GlyphLoader_CheckPoints、memcpy 的调用。
+// 功能：实现 FT_GlyphLoader_CopyPoints：复制、移动或整理数据；调用 FT_GlyphLoader_CheckPoints、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FT_GlyphLoader_CopyPoints
 // 地址：0x1b734
 // 组件：libfreetype.so.6.11.1

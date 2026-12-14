@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_for_each_child、i2c_verify_client 的调用。
+// 功能：检查 mux 子设备地址冲突：遍历适配器子设备，对 i2c_client 比较地址并检查是否已绑定驱动，冲突返回 -EBUSY。
 // 名称：i2cdev_check_mux_children
 // 地址：0xc05edab0
 // 组件：Linux

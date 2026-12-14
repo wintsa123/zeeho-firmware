@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QArrayData::deallocate 的调用。
+// 功能：QVector<QSharedPointer<QGraphicsPixmapItem>> 的数据块析构辅助：按字节偏移计算元素区间，逐个调用 QSharedPointer 析构，然后 QArrayData::deallocate(param_1,8,4)。
 // 名称：FUN_000bdf76
 // 地址：0xbdf76
 // 组件：libdashclustoractivity.so

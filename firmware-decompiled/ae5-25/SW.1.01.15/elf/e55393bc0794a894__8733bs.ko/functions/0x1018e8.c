@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _phy_query_rf_path_switch_8733b、odm_fill_h2c_cmd 的调用。
+// 功能：实现 halrf_rfk_handshake_8733b：处理相关业务逻辑；调用 _phy_query_rf_path_switch_8733b、odm_fill_h2c_cmd、hal_btcoex_WLRFKNotify、ODM_delay_us、printk，使用字符串 "%s%sRTW: [RF] [RFK] WiFi / BT RFK handshake f…"，根据条件分支处理，包含循环遍历。
 // 名称：halrf_rfk_handshake_8733b
 // 地址：0x1018e8
 // 组件：8733bs.ko

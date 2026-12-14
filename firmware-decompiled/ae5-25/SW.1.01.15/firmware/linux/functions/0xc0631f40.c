@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、__local_bh_enable_ip 的调用。
+// 功能：查找或创建 proxy neighbour：在 pneigh 哈希链中按地址/设备匹配，命中时递增引用计数；带 create 标志且未命中时分配新项、初始化并插入表。
 // 名称：pneigh_lookup
 // 地址：0xc0631f40
 // 组件：Linux

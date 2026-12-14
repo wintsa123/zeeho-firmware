@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、curl_slist_free_all 的调用。
+// 功能：实现 curl_easy_duphandle：处理相关业务逻辑；调用 memcpy、FUN_00036100、memset、FUN_00040554、FUN_000405a8，操作全局量 DAT_00075880、LAB_000245ea，根据条件分支处理，包含循环遍历。
 // 名称：curl_easy_duphandle
 // 地址：0x24578
 // 组件：libcurl.so

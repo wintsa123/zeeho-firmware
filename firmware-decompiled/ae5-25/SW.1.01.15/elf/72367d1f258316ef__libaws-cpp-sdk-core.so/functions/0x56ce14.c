@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：取 aws_string 的 C 字符串：调用有效性校验函数，无效时触发致命断言，返回对象偏移 8 的字符指针。
 // 名称：FUN_0056ce14
 // 地址：0x56ce14
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：禁止设备 runtime PM 自动挂起：若 runtime_auto 标志为真则清除它，原子递增 usage_count 计数并调用 rpm_resume 保持设备活跃。
 // 名称：pm_runtime_forbid
 // 地址：0xc058aec0
 // 组件：Linux

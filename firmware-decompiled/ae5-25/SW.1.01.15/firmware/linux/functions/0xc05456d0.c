@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：批量初始化 GIC 分发器：对 hwirq 0x20..count 清除 GICD_ICFGR(+0xc00)，把 GICD_IPRIORITYR(+0x400) 统一设为 0xa0a0a0a0，并把 ICENABLER(+0x180) 与 ICACTIVER(+0x380) 按 32 位一组写 0xffffffff，最后调用传入的同步回调；count<=0x20 时仅调用回调。
 // 名称：gic_dist_config
 // 地址：0xc05456d0
 // 组件：Linux

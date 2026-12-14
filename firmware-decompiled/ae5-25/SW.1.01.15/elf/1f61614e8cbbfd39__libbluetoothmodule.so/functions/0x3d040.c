@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询当前是否有通话正在进行，返回布尔值。
 // 名称：BTPhoneIMPL_isCallProgressing
 // 地址：0x3d040
 // 组件：libbluetoothmodule.so

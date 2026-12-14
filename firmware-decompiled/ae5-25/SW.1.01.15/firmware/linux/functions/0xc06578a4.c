@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、rtnl_lock 的调用。
+// 功能：实现 IP 层 getsockopt 各选项：按 optname 读取并写回 TTL、TOS、选项、分片/拥塞标志、组成员信息与 MTU 等，必要时加锁后拷贝到用户空间。
 // 名称：do_ip_getsockopt.constprop.0
 // 地址：0xc06578a4
 // 组件：Linux

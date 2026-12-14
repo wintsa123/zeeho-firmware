@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,367 · 未确认 446 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
+正文 1,367 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
 
 原件路径 `filesystems/spsdk/lib/libprotoc.so.8.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · \~CodeGenerator、\~GeneratorContext。以下功能依据静态注释推断。
+共享库 · OpenForInsert、ListParsedFiles、ParseGeneratorParameter。以下功能依据静态注释推断。
 
-- [0x3647c](functions/0x3647c.c) 析构 CodeGenerator 对象。
-- [0x36480](functions/0x36480.c) 析构 CodeGenerator 对象。
-- [0x36494](functions/0x36494.c) 析构 GeneratorContext 对象。
+- [0x363f4](functions/0x363f4.c) 实现 OpenForInsert：设置、写入或发送数据；调用 google::protobuf::compiler::GeneratorContext::OpenForInsert、google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::\~LogMessage，使用字符串 "google/protobuf/compiler/code\_generator.cc"，返回处理结果。
+- [0x36438](functions/0x36438.c) 实现 ListParsedFiles：处理相关业务逻辑；调用 google::protobuf::compiler::GeneratorContext::ListParsedFiles、google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::\~LogMessage，使用字符串 "google/protobuf/compiler/code\_generator.cc"，返回处理结果。
+- [0x364ac](functions/0x364ac.c) 实现 ParseGeneratorParameter：解析输入并执行相应处理流程；调用 google::protobuf::compiler::ParseGeneratorParameter、google::protobuf::SplitStringUsing、std::\_\_cxx11::string::find、std::\_\_cxx11::string::\_M\_assign、std::\_\_cxx11::string::\_M\_replace，使用字符串 "%s: \_\_pos (which is %zu) &gt; …
 
 ## 调用线索
 

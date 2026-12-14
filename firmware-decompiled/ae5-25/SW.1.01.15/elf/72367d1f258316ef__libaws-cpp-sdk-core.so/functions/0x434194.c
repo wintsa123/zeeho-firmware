@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_unlock、aws_fatal_assert 的调用。
+// 功能：释放 H1 流互斥锁：对 stream offset 0x238 的 aws_mutex 调用 aws_mutex_unlock，失败断言
 // 名称：FUN_00434194
 // 地址：0x434194
 // 组件：libaws-cpp-sdk-core.so

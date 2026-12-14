@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004344cc。
+// 功能：创建 H2 服务端连接：转调统一构造函数并设置服务端标志指针（conn+0x38=conn+0x30），失败返回 NULL
 // 名称：aws_http_connection_new_http2_server
 // 地址：0x4349fc
 // 组件：libaws-cpp-sdk-core.so

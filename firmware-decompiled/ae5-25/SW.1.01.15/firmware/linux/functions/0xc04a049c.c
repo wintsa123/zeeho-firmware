@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：查找 inode 的可用 alias dentry：遍历 inode->i_dentry，优先取已 hash 的 dentry（目录要求 hashed，非目录可返回 disconnected 项），用 lockref_get 取引用；优先返回 hashed 项。
 // 名称：d_find_alias
 // 地址：0xc04a049c
 // 组件：Linux

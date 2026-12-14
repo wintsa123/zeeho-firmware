@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 utf8lwrcodepoint 的调用。
+// 功能：实现 utf8isupper：处理相关业务逻辑；调用 utf8lwrcodepoint，返回处理结果。
 // 名称：utf8isupper
 // 地址：0x1432b0
 // 组件：libECSDK.so

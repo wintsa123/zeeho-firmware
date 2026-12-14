@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 _dump_regd_exc_list：输出日志或调试信息；调用 printk、seq_printf、rtw_end_of_queue_search，使用字符串 "%s%sRTW: regd_exc_num:%u "，根据条件分支处理，包含循环遍历。
 // 名称：_dump_regd_exc_list
 // 地址：0x46a4e
 // 组件：8821cs.ko

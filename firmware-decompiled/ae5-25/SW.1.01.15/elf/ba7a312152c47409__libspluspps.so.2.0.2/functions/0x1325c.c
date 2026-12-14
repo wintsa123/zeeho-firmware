@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::append 的调用。
+// 功能：实现 publish_priv：设置、写入或发送数据；调用 splus_pps::PublisherImpl::publish_priv、std::__cxx11::string::string、std::__cxx11::string::append、open64、write，操作全局量 LAB_00013346，根据条件分支处理，包含循环遍历。
 // 名称：publish_priv
 // 地址：0x1325c
 // 组件：libspluspps.so.2.0.2

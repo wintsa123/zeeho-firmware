@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::setw 的调用。
+// 功能：String::FormatByte：把字节值格式化为两位大写十六进制文本。
 // 名称：FormatByte[abi:cxx11]
 // 地址：0xaa44a
 // 组件：libtesting-resources.so

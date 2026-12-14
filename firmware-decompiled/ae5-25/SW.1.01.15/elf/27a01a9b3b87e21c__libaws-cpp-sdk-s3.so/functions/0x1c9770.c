@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、find 的调用。
+// 功能：实现 GetMutexForBucketName：执行同步、等待或加解锁操作；调用 Aws::S3::S3ExpressIdentityProvider::GetMutexForBucketName、lock_guard、find、end、MakeShared<std::mutex>，根据条件分支处理，返回处理结果。
 // 名称：GetMutexForBucketName
 // 地址：0x1c9770
 // 组件：libaws-cpp-sdk-s3.so

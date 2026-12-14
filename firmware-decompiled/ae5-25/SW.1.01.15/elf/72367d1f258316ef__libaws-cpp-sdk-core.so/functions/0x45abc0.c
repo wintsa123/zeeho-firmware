@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_acquire_hold 的调用。
+// 功能：注册绑定通道任务的 future 完成回调并持有通道引用
 // 名称：aws_future_impl_register_channel_callback
 // 地址：0x45abc0
 // 组件：libaws-cpp-sdk-core.so

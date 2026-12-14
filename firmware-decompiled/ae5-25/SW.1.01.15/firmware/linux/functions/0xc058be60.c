@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_mmap_from_coherent、remap_pfn_range 的调用。
+// 功能：将 DMA 一致区域映射到用户 VMA：先 dma_mmap_from_coherent，失败则 remap_pfn_range 映射 DMA 页。
 // 名称：dma_common_mmap
 // 地址：0xc058be60
 // 组件：Linux

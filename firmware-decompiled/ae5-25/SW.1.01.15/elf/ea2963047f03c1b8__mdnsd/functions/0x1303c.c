@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、socket 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 fopen、socket、FUN_00013008、freeaddrinfo、__isoc99_fscanf，使用字符串 "/proc/net/if_inet6"，并访问全局量 LAB_0001321c，根据条件分支处理。
 // 名称：FUN_0001303c
 // 地址：0x1303c
 // 组件：mdnsd

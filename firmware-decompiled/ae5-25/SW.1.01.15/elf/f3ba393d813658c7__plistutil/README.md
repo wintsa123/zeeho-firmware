@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 41 · 未确认 2 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 41 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/plistutil`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x10ff4](functions/0x10ff4.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x11024](functions/0x11024.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x11048](functions/0x11048.c) 直接返回，伪代码中未见其他操作。
+- [0x10af0](functions/0x10af0.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 calloc、strcmp、free、strrchr、printf，使用字符串 "--infile"，并访问全局量 LAB\_00010b84，根据条件分支处理。
+- [0x110b4](functions/0x110b4.c) 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。
 
 ## 调用线索
 
-[0x10950](functions/0x10950.c) → [0x11024](functions/0x11024.c) · [0x11098](functions/0x11098.c) → [0x11048](functions/0x11048.c) · [0x110b4](functions/0x110b4.c) → [0x10950](functions/0x10950.c)
+[0x110b4](functions/0x110b4.c) → [0x10950](functions/0x10950.c) · [0x10950](functions/0x10950.c) → [0x11024](functions/0x11024.c) · [0x11098](functions/0x11098.c) → [0x11048](functions/0x11048.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

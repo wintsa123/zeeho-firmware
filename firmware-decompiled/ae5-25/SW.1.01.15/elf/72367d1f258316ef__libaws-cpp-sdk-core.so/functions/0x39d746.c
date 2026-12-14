@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetResult、Aws::Utils::Xml::XmlDocument::CreateFromXmlStream 的调用。
+// 功能：XML 响应流解析：读取响应体到字符串/流中解析为 XmlDocument，失败时记录 tinyxml2 错误并生成 CoreErrors 错误结果。
 // 名称：FUN_0039d746
 // 地址：0x39d746
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 private_AES_set_encrypt_key 的调用。
+// 功能：实现 private_AES_set_decrypt_key：设置、写入或发送数据；调用 private_AES_set_encrypt_key，操作全局量 DAT_002d35c4、DAT_002d299c，根据条件分支处理，包含循环遍历。
 // 名称：private_AES_set_decrypt_key
 // 地址：0x1b4e60
 // 组件：libECSDK.so

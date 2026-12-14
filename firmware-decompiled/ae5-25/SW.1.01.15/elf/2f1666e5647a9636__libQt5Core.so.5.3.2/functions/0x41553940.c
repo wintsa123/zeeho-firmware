@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFileInfo::isDir、QFileInfo::isSymLink 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QFileInfo::isDir、QFileInfo::isSymLink、QFileInfo::fileName、QFileInfo::isHidden、QFileInfo::canonicalFilePath，使用字符串 ".."，并访问全局量 LAB_415539ca，根据条件分支处理。
 // 名称：FUN_41553940
 // 地址：0x41553940
 // 组件：libQt5Core.so.5.3.2

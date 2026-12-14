@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、EC_KEY_get0_group 的调用。
+// 功能：实现 X509_CRL_check_suiteb：检查条件或比较数据并返回判断结果；调用 OBJ_obj2nid、EC_KEY_get0_group、EC_GROUP_get_curve_name，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：X509_CRL_check_suiteb
 // 地址：0x1e3c78
 // 组件：libECSDK.so

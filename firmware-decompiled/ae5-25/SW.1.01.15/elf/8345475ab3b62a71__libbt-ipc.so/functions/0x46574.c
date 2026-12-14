@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_sink_get_connected_device、app_get_paired_device 的调用。
+// 功能：A2DP Sink 连接接口：IDLE 时取已连接 HFP 地址或配对设备地址，调用 lib_avdtp_connect 并进入连接中状态。
 // 名称：btAPI_A2DP_SNK_Connect
 // 地址：0x46574
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 std::ostream::TEMPNAMEPLACEHOLDERVALUE、decltype、__ostream_insert<char,std::char_traits<char>>，使用字符串 "nullptr"，返回处理结果。
 // 名称：operator<<
 // 地址：0x41d3acac
 // 组件：libstdc++.so.6.0.28

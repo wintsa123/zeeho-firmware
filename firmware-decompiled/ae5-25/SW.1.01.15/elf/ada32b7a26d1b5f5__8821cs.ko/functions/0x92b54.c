@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dump_trx_nss、printk 的调用。
+// 功能：实现 rtw_hal_trxnss_init：初始化、分配或创建对象并建立所需关联；调用 _dump_trx_nss、printk，使用字符串 "%s%sRTW: %s tx_nss:%u, rx_nss:%u "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_hal_trxnss_init
 // 地址：0x92b54
 // 组件：8821cs.ko

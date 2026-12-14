@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：实现 _M_insert_unique<google::protobuf::FileDescriptor_const*const&>：设置、写入或发送数据；调用 _M_insert_unique<google::protobuf::FileDescriptor const* const&>、std::_Rb_tree_decrement、operator_new、std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_0003b810、LAB_0003b7da，根据条件分支处…
 // 名称：_M_insert_unique<google::protobuf::FileDescriptor_const*const&>
 // 地址：0x3b7a0
 // 组件：libprotoc.so.8.0.0

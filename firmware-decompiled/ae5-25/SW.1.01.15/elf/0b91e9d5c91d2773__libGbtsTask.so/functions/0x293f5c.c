@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock 的调用。
+// 功能：实现 CsrMutexLock：执行同步、等待或加解锁操作；调用 pthread_mutex_lock、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrMutexLock
 // 地址：0x293f5c
 // 组件：libGbtsTask.so

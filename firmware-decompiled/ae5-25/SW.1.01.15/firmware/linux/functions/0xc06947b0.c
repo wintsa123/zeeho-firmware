@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_alloc、verify_newpolicy_info 的调用。
+// 功能：处理用户态 ACQUIRE 消息：分配状态、校验策略模板、构造策略并调用 km_query 通知 KM。
 // 名称：xfrm_add_acquire
 // 地址：0xc06947b0
 // 组件：Linux

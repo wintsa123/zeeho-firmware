@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：断开 USB Gadget：调用 pullup(gadget,0) 对断开，已处于软连接状态时只清状态标志。
 // 名称：usb_gadget_disconnect
 // 地址：0xc05d27a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_inode、get_next_ino 的调用。
+// 功能：创建 shmem inode：new_inode 后按类型初始化操作表、权限、时间、设备号，并处理 tmpfs 大小限制。
 // 名称：shmem_get_inode
 // 地址：0xc0471058
 // 组件：Linux

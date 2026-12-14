@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_000342f0 是否为空。
+// 功能：实现 hostapd_logger：处理相关业务逻辑；调用 vsnprintf、malloc、wpa_printf、bin_clear_free，使用字符串 "hostapd_logger: Failed to allocate message bu…"，并访问全局量 DAT_000342f0，根据条件分支处理。
 // 名称：hostapd_logger
 // 地址：0x19968
 // 组件：libwpa_cli.so

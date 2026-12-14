@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_new_id、EVP_MD_size 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_PKEY_CTX_new_id、FUN_00042048、EVP_MD_size、EVP_MD_CTX_new、EVP_DigestInit_ex，使用字符串 "ssl/tls13_enc.c"，并访问全局量 UNK_0005d120，根据条件分支处理。
 // 名称：FUN_000526ac
 // 地址：0x526ac
 // 组件：libssl.so.1.1

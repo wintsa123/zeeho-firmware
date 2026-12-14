@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：设置 AmazonWebServiceRequest 的 ServiceSpecificParameters shared_ptr：替换 this+0x7c 的数据指针与 this+0x80 的控制块，递增新控制块强引用并释放旧控制块。
 // 名称：SetServiceSpecificParameters
 // 地址：0x30f84
 // 组件：libvehiclesignalmodule.so

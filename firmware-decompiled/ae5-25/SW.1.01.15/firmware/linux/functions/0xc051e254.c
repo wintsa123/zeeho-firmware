@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 io_context 的活动引用：最后一个活动用户退出时，遍历 icq 将其标记为 exiting 并调用 exit 回调，再递减主动引用并调用 put_io_context。
 // 名称：put_io_context_active
 // 地址：0xc051e254
 // 组件：Linux

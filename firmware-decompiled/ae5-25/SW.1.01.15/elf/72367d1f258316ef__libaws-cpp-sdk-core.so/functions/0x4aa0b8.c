@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取连接配置的最大 early data 字节数
 // 名称：s2n_connection_get_max_early_data_size
 // 地址：0x4aa0b8
 // 组件：libaws-cpp-sdk-core.so

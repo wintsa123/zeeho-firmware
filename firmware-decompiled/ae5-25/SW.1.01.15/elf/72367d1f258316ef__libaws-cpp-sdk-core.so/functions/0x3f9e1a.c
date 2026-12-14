@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_get_header、Optional 的调用。
+// 功能：读取第 index 个 HTTP 头：调用 aws_http_message_get_header，成功则把 aws_http_header 包装进 Optional 返回，否则返回空 Optional。
 // 名称：GetHeader
 // 地址：0x3f9e1a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var 的调用。
+// 功能：生成 USB 设备 uevent：加入 PRODUCT=vendor/product/bcdDevice 与 TYPE=class/subclass/protocol 环境变量，设备状态异常时返回错误。
 // 名称：usb_uevent
 // 地址：0xc05c3b88
 // 组件：Linux

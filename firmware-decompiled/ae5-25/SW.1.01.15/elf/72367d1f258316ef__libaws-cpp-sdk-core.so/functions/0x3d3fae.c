@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc 的调用。
+// 功能：为 Aws::External::tinyxml2::MemPoolT<56>::Block* 数组分配连续对象存储（数量来自参数），调用构造/记录数组 cookie 后返回首地址，供 TinyXML2 的 XML 节点/内存池块数组使用。
 // 名称：NewArray<Aws::External::tinyxml2::MemPoolT<56>::Block*>
 // 地址：0x3d3fae
 // 组件：libaws-cpp-sdk-core.so

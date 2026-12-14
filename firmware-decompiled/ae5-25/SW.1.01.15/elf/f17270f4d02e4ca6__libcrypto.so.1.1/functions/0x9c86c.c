@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_ReceiptRequest_new、ASN1_STRING_set0 的调用。
+// 功能：实现 CMS_ReceiptRequest_create0：初始化、分配或创建对象并建立所需关联；调用 CMS_ReceiptRequest_new、ASN1_STRING_set0、OPENSSL_sk_pop_free、ASN1_STRING_set、RAND_bytes，使用字符串 "crypto/cms/cms_ess.c"，并访问全局量 LAB_0009c894，根据条件分支处理。
 // 名称：CMS_ReceiptRequest_create0
 // 地址：0x9c86c
 // 组件：libcrypto.so.1.1

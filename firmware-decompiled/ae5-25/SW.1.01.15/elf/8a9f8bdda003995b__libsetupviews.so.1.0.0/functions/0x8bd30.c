@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UsbControl::getInstance、UsbControl::setUsbTestMode 的调用。
+// 功能：SetupUsbTest::TEST_K：设置 USB 测试模式为 2（TEST_K）并打印日志。
 // 名称：TEST_K
 // 地址：0x8bd30
 // 组件：libsetupviews.so.1.0.0

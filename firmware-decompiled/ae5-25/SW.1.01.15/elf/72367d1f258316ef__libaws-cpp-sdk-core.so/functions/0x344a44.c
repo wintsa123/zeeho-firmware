@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_buffer_size、_M_get_Tp_allocator 的调用。
+// 功能：deque<DirectoryEntry>::_M_destroy_data_aux：按节点缓冲区遍历，对其中 DirectoryEntry 区间调用析构辅助释放元素。
 // 名称：_M_destroy_data_aux
 // 地址：0x344a44
 // 组件：libaws-cpp-sdk-core.so

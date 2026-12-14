@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_s_file、BIO_new 的调用。
+// 功能：实现 X509_print_ex_fp：输出日志或调试信息；调用 BIO_s_file、BIO_new、ERR_put_error、BIO_ctrl、X509_print_ex，使用字符串 "crypto/x509/t_x509.c"，根据条件分支处理，返回处理结果。
 // 名称：X509_print_ex_fp
 // 地址：0x15a6dc
 // 组件：libcrypto.so.1.1

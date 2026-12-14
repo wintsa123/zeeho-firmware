@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 HID 字段 usage 是否匹配指定按键码：要求字段为 key 类型且 usage 等于 keycode。
 // 名称：match_keycode
 // 地址：0xc06070c8
 // 组件：Linux

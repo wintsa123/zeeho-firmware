@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MD5Init、MD5Update 的调用。
+// 功能：实现 md5_wd：处理相关业务逻辑；调用 MD5Init、MD5Update、MD5Final。
 // 名称：md5_wd
 // 地址：0x10f66
 // 组件：libspdovcfg.so

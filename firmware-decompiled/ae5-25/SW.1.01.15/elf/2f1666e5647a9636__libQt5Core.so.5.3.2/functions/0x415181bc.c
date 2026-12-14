@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用内存屏障的操作。
+// 功能：实现 clockType：处理相关业务逻辑；调用 QElapsedTimer::clockType、DataMemoryBarrier、FUN_41518164，操作全局量 DAT_4178ccd0，根据条件分支处理，返回处理结果。
 // 名称：clockType
 // 地址：0x415181bc
 // 组件：libQt5Core.so.5.3.2

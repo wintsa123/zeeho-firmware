@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：判断当前 clocksource 是否支持高精度定时：在序列计数保护下检查其 flags 中的 CLOCK_SOURCE_VALID_FOR_HRES 位。
 // 名称：timekeeping_valid_for_hres
 // 地址：0xc0449f54
 // 组件：Linux

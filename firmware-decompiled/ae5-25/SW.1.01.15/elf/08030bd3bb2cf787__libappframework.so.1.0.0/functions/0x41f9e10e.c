@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode 的调用。
+// 功能：QHash<QString,QSharedPointer<Activity>>::contains：按名查找 Activity 哈希节点，存在返回 true。
 // 名称：contains
 // 地址：0x41f9e10e
 // 组件：libappframework.so.1.0.0

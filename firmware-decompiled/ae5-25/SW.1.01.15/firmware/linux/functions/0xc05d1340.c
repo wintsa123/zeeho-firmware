@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kstrtou8 的调用。
+// 功能：configfs 写 OS 扩展属性类型：解析 u8 并校验取值 1~7，同时针对部分类型要求 UTF-16 兼容性检查，合法后更新属性类型字段。
 // 名称：ext_prop_type_store
 // 地址：0xc05d1340
 // 组件：Linux

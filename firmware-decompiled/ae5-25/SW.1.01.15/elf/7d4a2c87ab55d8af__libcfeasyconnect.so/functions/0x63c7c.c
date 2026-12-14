@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant 的调用。
+// 功能：BaseWidget::viewShowPasswordUi：对传入控件调用虚表 +200 槽传入页面标识 6 与 QVariant 参数，并把控件 +0x198 成员置为 6。
 // 名称：viewShowPasswordUi
 // 地址：0x63c7c
 // 组件：libcfeasyconnect.so

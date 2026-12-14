@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：释放块设备打开引用：mutex 下递减 bd_holders 与 bd_openers，计数未归零则仅 iput；归零时写回页缓存、kill_bdev 清空页缓存、对脏 inode 反复 write_inode_now（失败经 bdevname/printk 限速告警）、调用磁盘 release 回调并释放 holder 分区引用、put_disk/module_put
 // 名称：__blkdev_put
 // 地址：0xc04b3318
 // 组件：Linux

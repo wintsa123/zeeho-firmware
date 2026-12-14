@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mp_trigger_lck 的调用。
+// 功能：实现 rtw_mp_lck：处理相关业务逻辑；调用 rtw_mp_trigger_lck，读写参数对象字段，返回处理结果。
 // 名称：rtw_mp_lck
 // 地址：0x8efea
 // 组件：8821cs.ko

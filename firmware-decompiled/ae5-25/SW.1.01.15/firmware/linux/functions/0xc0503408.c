@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、sprintf 的调用。
+// 功能：获取指定 id 的实例化授权 key：用 sprintf 构造十六进制描述并在当前进程 keyring 中 search_process_keyrings 查找 request_key_auth 类型密钥，校验已实例化后返回其引用。
 // 名称：key_get_instantiation_authkey
 // 地址：0xc0503408
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::mcucom_get_MaintenanceInfo、slots_update_timeunix 的调用。
+// 功能：StatusDataInfo::ReInit：两次调用 mcucom_get_MaintenanceInfo 获取合并的保养信息，低 16 位写入 this+0x68（剩余里程）、高 16 位写入 this+0x6c（剩余天数）；调用 slots_update_timeunix 刷新到期日期，IpcModule 存在时调用 get_ipc_setItem1 并用返回的单位信息调用 slots_unit_data，最后 checkStatusUpdate。
 // 名称：ReInit
 // 地址：0x133b8c
 // 组件：libdashclustoractivity.so

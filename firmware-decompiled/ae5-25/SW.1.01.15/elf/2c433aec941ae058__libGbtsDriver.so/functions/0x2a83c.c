@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 processReassembledPacket、CsrH4Panic 的调用。
+// 功能：实现 CsrH4LowLevelPacketReassembly：处理相关业务逻辑；调用 FUN_0002a7c8、FUN_0002a6c0、FUN_0002a5b0、processReassembledPacket、CsrH4Panic，根据条件分支处理。
 // 名称：CsrH4LowLevelPacketReassembly
 // 地址：0x2a83c
 // 组件：libGbtsDriver.so

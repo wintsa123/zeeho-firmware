@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_create_rfcomm_service、bw_debug 的调用。
+// 功能：在串口实例上注册服务：分配槽位、创建 RFCOMM SDP 记录并按信用模式调用 rfcomm_register_service(_with_initial_credits)，记录服务句柄。
 // 名称：lib_serial_port_register_service
 // 地址：0x6dff0
 // 组件：libbt-ipc.so

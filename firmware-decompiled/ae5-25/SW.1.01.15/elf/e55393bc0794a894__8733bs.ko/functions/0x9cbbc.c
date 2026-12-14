@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_get_ch_idx、warn_slowpath_null 的调用。
+// 功能：实现 phy_chk_ch_setting_consistency：处理相关业务逻辑；调用 phy_get_ch_idx、warn_slowpath_null、printk，使用字符串 "../sdk/wifi/drivers/rtl8733bs/hal/hal_com_phy…"，根据条件分支处理，读写参数对象字段。
 // 名称：phy_chk_ch_setting_consistency
 // 地址：0x9cbbc
 // 组件：8733bs.ko

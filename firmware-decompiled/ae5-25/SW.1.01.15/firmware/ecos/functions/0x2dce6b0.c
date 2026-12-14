@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02e3bd9a。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e3bd9a，使用字符串 "[VPP][ERR][%s:%d]%s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02dce6b0
 // 地址：0x2dce6b0
 // 组件：eCos

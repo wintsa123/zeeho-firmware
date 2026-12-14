@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：准备清空 assoc_array：分配并初始化编辑记录，把 flush 标志与根节点写入编辑结构，返回编辑对象供 apply_edit 使用。
 // 名称：assoc_array_clear
 // 地址：0xc053ef40
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xlate_dir、strlen 的调用。
+// 功能：解析 sysctl 表项所在目录：若表项存在父目录（param_2[8] 非空）先递归 xlate_dir 解析父目录，出错直接返回错误指针；随后用表项名（*(*param_2)）的 strlen 结果通过 find_subdir 在父目录中查找并返回对应 ctl_dir 指针（或错误）。
 // 名称：xlate_dir
 // 地址：0xc04ca554
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audio::SPAudioTrack::create、audio::SPAudioSetting::createSource 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00011ffc、FUN_00012cac、FUN_00012cd4、FUN_00012d00、audio::SPAudioTrack::create，使用字符串 "RealtimeTrack"，并访问全局量 PTR_FUN_000125a4_1_00024e80，根据条件分支处理。
 // 名称：FUN_00012608
 // 地址：0x12608
 // 组件：as_spaudiorecord

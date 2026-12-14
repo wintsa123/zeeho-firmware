@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：CPU 下线时清空本 CPU 的块层请求完成链表，并重新触发 BLOCK_SOFTIRQ 软中断（编号 4）以保证剩余完成项被处理。
 // 名称：blk_softirq_cpu_dead
 // 地址：0xc051ff7c
 // 组件：Linux

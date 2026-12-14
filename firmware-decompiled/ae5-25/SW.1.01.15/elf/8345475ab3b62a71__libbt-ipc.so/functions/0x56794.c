@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_is_packet_buffer_reserved 的调用。
+// 功能：判断 LE ACL 包当前是否可发送：同经典路径，检查缓冲与传输层并统计各连接待发包数。
 // 名称：hci_can_send_acl_le_packet_now
 // 地址：0x56794
 // 组件：libbt-ipc.so

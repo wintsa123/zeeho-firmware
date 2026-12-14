@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。
+// 功能：QWeakPointer<QObject>::assign<QObject>：参数为空时清空；否则从 QObject 取共享控制块，若与本弱指针当前控制块不同，则对新控制块弱引用+1、对旧控制块 deref 并在归零时释放，保存控制块与对象指针；最后析构临时对象并返回自身。
 // 名称：assign<QObject>
 // 地址：0x16e2e
 // 组件：libpowermanagermodule.so

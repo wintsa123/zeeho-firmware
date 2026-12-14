@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_GetStringValue、std::__cxx11::string::string 的调用。
+// 功能：JsonView::AsString：把 JsonView 指向的字符串节点复制返回为 std::string。
 // 名称：AsString[abi:cxx11]
 // 地址：0x369200
 // 组件：libaws-cpp-sdk-core.so

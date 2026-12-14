@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBrush::QBrush、QVariant::type 的调用。
+// 功能：实现 brushValue：处理相关业务逻辑；调用 QCss::Declaration::brushValue、QBrush::QBrush、QVariant::type、FUN_41b25742、QVariant::toInt，根据条件分支处理，返回处理结果。
 // 名称：brushValue
 // 地址：0x41b4bdfe
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cleancache_invalidate_inode、pagevec_lookup_entries 的调用。
+// 功能：使 inode 指定区间的页缓存强制失效：逐页加锁、等待写回与解除映射，失败时返回 -EBUSY；处理 direct IO 冲突。
 // 名称：invalidate_inode_pages2_range
 // 地址：0xc046c794
 // 组件：Linux

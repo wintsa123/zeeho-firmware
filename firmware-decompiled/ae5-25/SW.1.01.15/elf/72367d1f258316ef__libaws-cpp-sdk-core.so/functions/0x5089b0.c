@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：ECC 椭圆曲线运算：服务端用本端 ECC 私钥和对端公钥计算共享密钥；先检查 param_1、param_2 是否为空；把结果写入输出参数 *param_1；主要调用 EVP_PKEY_new、EVP_PKEY_set_type、EVP_PKEY_CTX_new_id、EVP_PKEY_paramgen_init；失败返回 -1。
 // 名称：FUN_005089b0
 // 地址：0x5089b0
 // 组件：libaws-cpp-sdk-core.so

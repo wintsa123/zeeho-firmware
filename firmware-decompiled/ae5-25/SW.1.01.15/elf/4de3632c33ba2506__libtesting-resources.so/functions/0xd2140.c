@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector 的调用。
+// 功能：在目标内存用拷贝构造创建 vector<EditType> 对象（operator new 分配并调用其拷贝构造函数）。
 // 名称：_Construct<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>const&>
 // 地址：0xd2140
 // 组件：libtesting-resources.so

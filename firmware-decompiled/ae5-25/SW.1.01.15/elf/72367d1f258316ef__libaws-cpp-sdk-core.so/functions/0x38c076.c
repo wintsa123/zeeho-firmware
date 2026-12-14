@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CalculateBase64DecodedLength、Array 的调用。
+// 功能：按每 4 个 Base64 字符还原 3 字节的规则解码，跳过空白/终止填充，失败时返回已解出的数据并记录错误。
 // 名称：Decode
 // 地址：0x38c076
 // 组件：libaws-cpp-sdk-core.so

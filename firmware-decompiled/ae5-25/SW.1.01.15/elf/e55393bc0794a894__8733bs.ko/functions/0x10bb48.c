@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_rf_reg 的调用。
+// 功能：实现 _txgapk_rf_gain_setting_8733b：处理相关业务逻辑；调用 printk、odm_set_rf_reg、odm_get_rf_reg，使用字符串 "%s%sRTW: [RF] [TXGAPK] ======>%s "，根据条件分支处理，包含循环遍历。
 // 名称：_txgapk_rf_gain_setting_8733b
 // 地址：0x10bb48
 // 组件：8733bs.ko

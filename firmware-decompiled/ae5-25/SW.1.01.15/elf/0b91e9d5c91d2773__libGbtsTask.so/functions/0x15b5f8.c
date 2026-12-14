@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCml2caRegisterReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrBtCml2caRegisterReq_struct、__stack_chk_fail、CsrBtCmPutMessageDownstream，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0015b5f8
 // 地址：0x15b5f8
 // 组件：libGbtsTask.so

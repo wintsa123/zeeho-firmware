@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、queue_delayed_work_on 的调用。
+// 功能：inet_peer 的 RCU 回收回调：把失效 peer 挂入待回收处理，并通过 delayed work 唤醒 GC 工作线程释放内存。
 // 名称：inetpeer_inval_rcu
 // 地址：0xc06526f4
 // 组件：Linux

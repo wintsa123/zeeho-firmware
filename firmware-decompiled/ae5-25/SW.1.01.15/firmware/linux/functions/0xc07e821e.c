@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kern_mount_data、panic 的调用。
+// 功能：初始化 AIO 子系统：挂载 aio 文件系统（失败 panic），并创建 kioctx 与 aio_kiocb 两个 slab 缓存。
 // 名称：aio_setup
 // 地址：0xc07e821e
 // 组件：Linux

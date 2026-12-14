@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftLongLeft、WebRtcSpl_AllPassQMF 的调用。
+// 功能：执行 QMF 分析滤波：把宽带 PCM 分为两个半采样率子带并输出。
 // 名称：WebRtcSpl_AnalysisQMF
 // 地址：0x8eef4
 // 组件：libbt-ipc.so

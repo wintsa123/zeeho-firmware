@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_fast_padded_malloc 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_002430d4、FUN_0028266c、FUN_00282284、av_log、av_fast_padded_malloc，使用字符串 "encoded frame too large "，并访问全局量 LAB_0028780c，按多分支选择处理路径。
 // 名称：FUN_002875d0
 // 地址：0x2875d0
 // 组件：libavcodec.so.56.13.100

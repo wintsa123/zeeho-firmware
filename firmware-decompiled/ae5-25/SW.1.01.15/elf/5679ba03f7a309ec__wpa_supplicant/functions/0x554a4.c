@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[0x128] != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00054846、FUN_00054a40、drv_in_listen，使用字符串 "Skip stop_listen since we are on correct chan…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000554a4
 // 地址：0x554a4
 // 组件：wpa_supplicant

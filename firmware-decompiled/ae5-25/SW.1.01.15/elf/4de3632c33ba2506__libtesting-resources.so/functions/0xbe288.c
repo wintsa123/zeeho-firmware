@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::insert、std::__cxx11::string::string 的调用。
+// 功能：const char* 前缀与 std::string 右值的拼接重载，通过 insert 前缀并移动构造返回。
 // 名称：operator+
 // 地址：0xbe288
 // 组件：libtesting-resources.so

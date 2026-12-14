@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkReadTail、CsrMblkGetLength 的调用。
+// 功能：实现 CRC_FLOW_CheckFcs：检查条件或比较数据并返回判断结果；调用 CsrMblkReadTail、CsrMblkGetLength、CsrMblkIterateRegion、__stack_chk_fail，操作全局量 DAT_0027844d，根据条件分支处理，包含循环遍历。
 // 名称：CRC_FLOW_CheckFcs
 // 地址：0x27852c
 // 组件：libGbtsTask.so

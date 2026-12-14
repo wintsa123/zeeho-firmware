@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_next_chunk、LZCOUNT 的调用。
+// 功能：批量查找带指定 tag 的 radix 树条目及 slot 指针
 // 名称：radix_tree_gang_lookup_tag_slot
 // 地址：0xc0531824
 // 组件：Linux

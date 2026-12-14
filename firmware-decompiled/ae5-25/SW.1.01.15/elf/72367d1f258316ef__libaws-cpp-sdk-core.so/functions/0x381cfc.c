@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Threading::WriterLockGuard::WriterLockGuard、AWSConfigFileProfileConfigLoader::SetFileName 的调用。
+// 功能：ConfigAndCredentialsCacheManager 的 ReloadCredentialsFile 实现：重新加载共享凭据文件到凭据缓存，处理解析失败并使旧缓存失效。
 // 名称：ReloadCredentialsFile
 // 地址：0x381cfc
 // 组件：libaws-cpp-sdk-core.so

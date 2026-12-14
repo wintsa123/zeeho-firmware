@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：通过输入流虚表获取读取状态
 // 名称：aws_input_stream_get_status
 // 地址：0x46db88
 // 组件：libaws-cpp-sdk-core.so

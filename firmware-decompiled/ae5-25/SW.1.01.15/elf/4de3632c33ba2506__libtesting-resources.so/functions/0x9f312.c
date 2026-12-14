@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：StreamPrinter::PrintValue<unsigned long long,void,ostream&>：调用 std::ostream::operator<< 输出 unsigned long long 值。
 // 名称：PrintValue<unsigned_long_long,void,std::ostream&>
 // 地址：0x9f312
 // 组件：libtesting-resources.so

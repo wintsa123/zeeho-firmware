@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：获取指定块设备/块号的 buffer_head(带高速缓存)：先在 16 项全局 buffer_head LRU 表 DAT_c0819a90 中按 b_bdev/b_blocknr/b_size 匹配，命中则移至表首、原子递增 b_count、mark_page_accessed 并返回；未命中调 __find_get_block_slow 从页缓存查找，找到则插入 LRU 首项、维护旧表项(移位并 __brelse 被淘汰/重复项)后返回该 bh。
 // 名称：__find_get_block
 // 地址：0xc04b00b8
 // 组件：Linux

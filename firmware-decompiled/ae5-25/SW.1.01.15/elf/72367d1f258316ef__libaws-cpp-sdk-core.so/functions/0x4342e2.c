@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_thread_is_callers_thread 的调用。
+// 功能：发起 H2 连接关闭：根据本地/远程/错误标志分别置位 +0x140/+0x141（要求通道线程），加锁写入关闭错误码 0x80a 并清标志，错误路径记录日志并调用 aws_channel_shutdown
 // 名称：FUN_004342e2
 // 地址：0x4342e2
 // 组件：libaws-cpp-sdk-core.so

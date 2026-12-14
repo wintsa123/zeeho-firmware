@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 emplace<std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>>：处理相关业务逻辑；调用 std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>>。
 // 名称：emplace<std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>>
 // 地址：0x2c0b8c
 // 组件：libaws-cpp-sdk-s3.so

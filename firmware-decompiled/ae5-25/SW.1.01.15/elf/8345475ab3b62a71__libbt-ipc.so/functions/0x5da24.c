@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：断开正在建立的连接：给定地址时匹配该地址或全局待连地址并取消对应连接，地址为空时取消所有处于建立阶段（状态≤6）的记录；返回是否有动作并驱动状态机。
 // 名称：lib_gap_disconnect_connecting_link
 // 地址：0x5da24
 // 组件：libbt-ipc.so

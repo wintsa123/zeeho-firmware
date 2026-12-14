@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 htons、inet_pton 的调用。
+// 功能：构造 IPv6 sockaddr_in6：清零 28 字节结构，填 AF_INET6、htons(port) 并用 inet_pton 填入 IPv6 地址。
 // 名称：FUN_0033cc08
 // 地址：0x33cc08
 // 组件：libaws-cpp-sdk-core.so

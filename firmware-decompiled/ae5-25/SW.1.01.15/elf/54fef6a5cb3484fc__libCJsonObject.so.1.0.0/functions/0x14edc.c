@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_replace、std::__cxx11::string::_M_create 的调用。
+// 功能：实现 AddEmptySubObject：检查条件或比较数据并返回判断结果；调用 neb::CJsonObject::AddEmptySubObject、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4、FUN_00014a08，操作全局量 LAB_00014ffe，根据条件分支处理，读写参数对象字段。
 // 名称：AddEmptySubObject
 // 地址：0x14edc
 // 组件：libCJsonObject.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmDmSignalHandler、__android_log_print 的调用。
+// 功能：实现 CsrBtCmDmProvider：处理相关业务逻辑；调用 CsrBtCmDmSignalHandler、ap_is_log_enable、get_log_level、__android_log_print、CsrMessageQueuePush，使用字符串 "%s primPtr:%04X MessageQueuePush"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtCmDmProvider
 // 地址：0x19fb78
 // 组件：libGbtsTask.so

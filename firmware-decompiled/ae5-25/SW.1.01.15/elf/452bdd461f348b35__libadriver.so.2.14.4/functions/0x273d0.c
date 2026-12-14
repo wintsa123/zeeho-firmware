@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audioPrint、ioctl 的调用。
+// 功能：实现 plf_cache_clean：清理、释放相关资源或注销对象；调用 audioPrint、ioctl、failed，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 DAT_00043438，根据条件分支处理。
 // 名称：plf_cache_clean
 // 地址：0x273d0
 // 组件：libadriver.so.2.14.4

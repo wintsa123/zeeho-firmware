@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：模拟语音助手按键：输出按键日志后调用 baseKeyEvent 转发按键值及按下/释放状态。
 // 名称：keyASRProcess
 // 地址：0x41e97938
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OALThread::setName、OALThread::start 的调用。
+// 功能：实现 startup：处理相关业务逻辑；调用 ECProbeTimer::startup、OALThread::setName、OALThread::start，使用字符串 "PbTimer"，返回处理结果。
 // 名称：startup
 // 地址：0x5229c
 // 组件：libECSink.so

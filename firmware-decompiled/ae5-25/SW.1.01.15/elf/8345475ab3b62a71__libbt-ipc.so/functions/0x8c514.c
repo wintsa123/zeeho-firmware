@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FloatVectorNeg、VectorMultiply 的调用。
+// 功能：按定点增益缩放 16 位向量并右移，结果写入目标缓冲。
 // 名称：WebRtcSpl_ScaleVector
 // 地址：0x8c514
 // 组件：libbt-ipc.so

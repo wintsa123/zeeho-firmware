@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSError、char_const 的调用。
+// 功能：CoreErrorsMapper::InitCoreErrorsMapper：在地图/错误名注册表中初始化 AWS SDK core 通用错误代码与错误名映射，供跨服务错误解析复用。
 // 名称：InitCoreErrorsMapper
 // 地址：0x37dc18
 // 组件：libaws-cpp-sdk-core.so

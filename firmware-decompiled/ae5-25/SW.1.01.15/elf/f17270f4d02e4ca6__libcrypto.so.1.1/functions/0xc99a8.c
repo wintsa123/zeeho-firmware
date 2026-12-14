@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_MONT_CTX_free 的调用。
+// 功能：实现 EC_GROUP_copy：复制、移动或整理数据；调用 ERR_put_error、FUN_000f56cc、FUN_000ca654、BN_MONT_CTX_free、BN_MONT_CTX_new，使用字符串 "crypto/ec/ec_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：EC_GROUP_copy
 // 地址：0xc99a8
 // 组件：libcrypto.so.1.1

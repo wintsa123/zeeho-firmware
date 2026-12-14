@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetTimeStruct 的调用。
+// 功能：DateTime::GetDayOfWeek：调用 GetTimeStruct 获取 tm 后返回星期字段。
 // 名称：GetDayOfWeek
 // 地址：0x340ba0
 // 组件：libaws-cpp-sdk-core.so

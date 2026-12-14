@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、ioremap 的调用。
+// 功能：绑定 Apple EAP 接口：写 SoC 寄存器选择 EAN 模式，调用 ean_bind_config 注册功能、iap_ean_bind 查找端点并 iap_ean_probe 建立字符设备。
 // 名称：eap_function_bind_config
 // 地址：0xc05e2e74
 // 组件：Linux

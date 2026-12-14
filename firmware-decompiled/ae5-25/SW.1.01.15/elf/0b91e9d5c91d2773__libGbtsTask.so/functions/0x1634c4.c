@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、CsrBtCmL2caGetChannelInfoReq_struct 的调用。
+// 功能：实现 CsrBtAvCmL2caConnectAcceptCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtBdAddrEq、CsrBtCmL2caGetChannelInfoReq_struct、CsrBtCmPutMessageDownstream、CsrBtAvStreamMtuSizeIndSend、CsrBtCmLogicalChannelTypeReq_struct，使用字符串 "av signal connect mode,other addr is connecte……
 // 名称：CsrBtAvCmL2caConnectAcceptCfmHandler
 // 地址：0x1634c4
 // 组件：libGbtsTask.so

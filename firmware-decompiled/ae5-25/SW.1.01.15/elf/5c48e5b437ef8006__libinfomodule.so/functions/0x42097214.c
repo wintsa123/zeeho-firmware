@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：Qt 共享指针 QStringList 的自定义删除器。
 // 名称：deleter
 // 地址：0x42097214
 // 组件：libinfomodule.so

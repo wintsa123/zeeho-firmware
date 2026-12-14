@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ioctl、__errno_location、strerror、FUN_000337a0，使用字符串 "Could not add bridge %s: %s"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00057dd0
 // 地址：0x57dd0
 // 组件：hostapd

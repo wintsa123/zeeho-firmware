@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、udp_queue_rcv_skb 的调用。
+// 功能：单播 UDP 接收：当套接字启用校验和且报文为 CHECKSUM_UNNECESSARY 时重新计算/写入部分校验和，调用 udp_queue_rcv_skb 入队并把正返回值转换为负错误码返回。
 // 名称：udp_unicast_rcv_skb
 // 地址：0xc0674674
 // 组件：Linux

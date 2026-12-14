@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AT_INDICATE_HFP_MIC_MUTE 的调用。
+// 功能：HFP 麦克风静音切换接口：已连接通话时保存静音状态并上报 AT_INDICATE_HFP_MIC_MUTE。
 // 名称：btAPI_HFP_SNK_Toggle_MicMute
 // 地址：0x49938
 // 组件：libbt-ipc.so

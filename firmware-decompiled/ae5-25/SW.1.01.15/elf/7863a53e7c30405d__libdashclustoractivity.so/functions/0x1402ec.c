@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：亮度设置页初始化：构建背光等级列表项并初始化列表视图。
 // 名称：Init
 // 地址：0x1402ec
 // 组件：libdashclustoractivity.so

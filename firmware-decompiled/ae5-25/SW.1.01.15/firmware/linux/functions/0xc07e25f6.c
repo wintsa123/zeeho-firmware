@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _set_bit 的调用。
+// 功能：标记引导 CPU 状态：将 possible、present、online、active 四个 CPU 位图的第 0 位置位，使之成为已上线可调度 CPU。
 // 名称：boot_cpu_init
 // 地址：0xc07e25f6
 // 组件：Linux

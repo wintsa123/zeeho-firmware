@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、SPVolumeImpl 的调用。
+// 功能：实现 freeVolume：中止执行流程或报告断言失败；调用 sp_volume::SPVolumeManagerImpl::freeVolume、__assert_fail、SPVolumeImpl::~SPVolumeImpl、operator_delete，使用字符串 "volume"，根据条件分支处理，返回处理结果。
 // 名称：freeVolume
 // 地址：0x130c8
 // 组件：libvolume_manager.so.2.4.1

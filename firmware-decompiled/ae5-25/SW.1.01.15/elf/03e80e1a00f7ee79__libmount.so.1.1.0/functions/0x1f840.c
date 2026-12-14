@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、mnt_fs_get_target 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 getpid、fprintf、mnt_fs_get_target、mnt_fs_get_source、FUN_0001d888，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：FUN_0001f840
 // 地址：0x1f840
 // 组件：libmount.so.1.1.0

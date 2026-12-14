@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 v7_invalidate_l1、__v7_setup_cont 的调用。
+// 功能：v7 cr7mp 平台启动回调：保存 processor 信息、使 L1 失效并进入 __v7_setup_cont
 // 名称：__v7_cr7mp_setup
 // 地址：0xc0414f78
 // 组件：Linux

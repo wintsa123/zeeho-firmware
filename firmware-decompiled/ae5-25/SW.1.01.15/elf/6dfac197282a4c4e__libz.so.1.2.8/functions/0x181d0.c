@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、gzwrite 的调用。
+// 功能：实现 gzputs：处理相关业务逻辑；调用 strlen、gzwrite，根据条件分支处理，返回处理结果。
 // 名称：gzputs
 // 地址：0x181d0
 // 组件：libz.so.1.2.8

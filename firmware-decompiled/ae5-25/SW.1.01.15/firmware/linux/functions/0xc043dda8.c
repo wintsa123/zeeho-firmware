@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down、down_trylock 的调用。
+// 功能：解除控制台 blank：down 获取 console 锁，遍历 console_drivers 调用 unblank 回调，最后 console_unlock 释放。
 // 名称：console_unblank
 // 地址：0xc043dda8
 // 组件：Linux

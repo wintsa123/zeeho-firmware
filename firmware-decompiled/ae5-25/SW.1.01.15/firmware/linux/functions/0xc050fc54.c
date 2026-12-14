@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 param_1 偏移 0x40 处的操作。
+// 功能：CRC32C 算法 init 回调：把 shash 上下文 +0x40 的当前 CRC 初始化为 0xffffffff。
 // 名称：crc32c_cra_init
 // 地址：0xc050fc54
 // 组件：Linux

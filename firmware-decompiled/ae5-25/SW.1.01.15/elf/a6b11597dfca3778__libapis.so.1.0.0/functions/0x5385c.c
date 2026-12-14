@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理接口 attach：记录 ifName/mac/accName，若 this+0x34 保存的接口名与传入 ifName 相同，则把状态置 0，并在 accName（this+0x50）非空时调用 enableWifiState 恢复该接口。
 // 名称：attach
 // 地址：0x5385c
 // 组件：libapis.so.1.0.0

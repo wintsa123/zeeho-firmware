@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、fuse_update_attributes 的调用。
+// 功能：FUSE lseek 入口：SEEK_END(2) 时持 inode 锁刷新属性再调用 generic_file_llseek；SEEK_DATA/SEEK_HOLE(3/4) 时持锁走 fuse_lseek；其他 whence 直接 generic_file_llseek。
 // 名称：fuse_file_llseek
 // 地址：0xc04e33ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_page_dirty_lock、HintPreloadData 的调用。
+// 功能：完成一个 DIO bio：若 bio 带错误则把 dio 错误置为 -EIO；遍历 bio 的 bvec 页（需延迟置脏时先 set_page_dirty_lock，否则交给 bio_check_pages_dirty 处理），递减页引用并 __put_page，最后 bio_put 释放 bio 并返回 bio 错误码
 // 名称：dio_bio_complete
 // 地址：0xc04b4210
 // 组件：Linux

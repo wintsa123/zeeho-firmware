@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_creds、key_put 的调用。
+// 功能：KEYCTL_ASSUME_AUTHORITY 修改当前进程的 request_key_auth：prepare_creds 复制凭据，替换 cred 中相关 key 指针并 key_put 旧值，再 commit_creds 生效。
 // 名称：keyctl_change_reqkey_auth
 // 地址：0xc0500ec8
 // 组件：Linux

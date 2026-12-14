@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ODM_sleep_ms、ODM_sleep_us 的调用。
+// 功能：实现 odm_config_rf_reg_8821c：处理相关业务逻辑；调用 ODM_sleep_ms、ODM_sleep_us、odm_set_rf_reg、ODM_delay_us、phydm_set_reg_by_fw，根据条件分支处理，读写参数对象字段。
 // 名称：odm_config_rf_reg_8821c
 // 地址：0xf9fd0
 // 组件：8821cs.ko

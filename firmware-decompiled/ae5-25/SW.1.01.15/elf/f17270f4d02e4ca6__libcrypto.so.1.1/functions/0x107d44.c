@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、CRYPTO_memdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00130160、CRYPTO_zalloc、CRYPTO_memdup、ERR_put_error、memcpy，使用字符串 "crypto/evp/e_chacha20_poly1305.c"，并访问全局量 LAB_00107e52，按多分支选择处理路径。
 // 名称：FUN_00107d44
 // 地址：0x107d44
 // 组件：libcrypto.so.1.1

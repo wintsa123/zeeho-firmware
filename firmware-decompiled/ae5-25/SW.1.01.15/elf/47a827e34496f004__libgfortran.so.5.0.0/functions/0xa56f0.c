@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84 的调用。
+// 功能：实现 _gfortran_specific__dim_r8：处理相关业务逻辑；根据条件分支处理，返回处理结果。
 // 名称：_gfortran_specific__dim_r8
 // 地址：0xa56f0
 // 组件：libgfortran.so.5.0.0

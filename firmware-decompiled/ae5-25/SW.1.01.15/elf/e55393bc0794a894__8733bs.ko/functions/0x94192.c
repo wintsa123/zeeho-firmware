@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_sec_read_cam_ent 的调用。
+// 功能：实现 rtw_sec_read_cam_is_gk：查询、读取或获取所需数据；调用 rtw_sec_read_cam_ent，返回处理结果。
 // 名称：rtw_sec_read_cam_is_gk
 // 地址：0x94192
 // 组件：8733bs.ko

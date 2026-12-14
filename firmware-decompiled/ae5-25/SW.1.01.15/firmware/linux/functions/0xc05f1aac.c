@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_offline、_clear_bit 的调用。
+// 功能：移除 CPU 设备时的清理：引导 CPU 执行 offline，清 policy 位图中该 CPU、删除 cpufreq sysfs 链接，无 CPU 关联时释放 policy。
 // 名称：cpufreq_remove_dev
 // 地址：0xc05f1aac
 // 组件：Linux

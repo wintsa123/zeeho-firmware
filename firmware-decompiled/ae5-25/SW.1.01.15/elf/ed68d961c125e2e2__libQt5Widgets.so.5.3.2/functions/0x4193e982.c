@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isColumnHidden、isRowHidden 的调用。
+// 功能：实现 isIndexHidden：检查条件或比较数据并返回判断结果；调用 QTreeView::isIndexHidden、isColumnHidden、FUN_418cd89c、isRowHidden，根据条件分支处理，返回处理结果。
 // 名称：isIndexHidden
 // 地址：0x4193e982
 // 组件：libQt5Widgets.so.5.3.2

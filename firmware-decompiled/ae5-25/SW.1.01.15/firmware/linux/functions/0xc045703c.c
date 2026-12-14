@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mod_delayed_work_on、mutex_unlock 的调用。
+// 功能：关闭 pidlist 迭代器时，若缓存延迟工作项存在则将其重排延迟，并解锁对应 cgroup 的 pidlist 互斥锁。
 // 名称：cgroup_pidlist_stop
 // 地址：0xc045703c
 // 组件：Linux

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 196 · 未确认 37 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 196 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x142a4 → 0x142a8 → 0x142d8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x142a8 → 0x142ec → 0x143ce 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -131,10 +131,10 @@
 | [0x14260](0x14260.c) | `_FINI_0` | ELF 退出清理，0x29274 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14184 调用 \_\_cxa\_finalize，再调用 0x14200 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x142a0](0x142a0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x142a4](0x142a4.c) | `spappframework::Module::getModuleObj` | Module：读取 ModuleObj。 | 已注释 | — |
-| [0x142a8](0x142a8.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<PowerManagerModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000142b0） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x142b4](0x142b4.c) | `FUN_000142b4` | 功能未能确认；可见对 std::\_\_cxx11::string::\_S\_copy\_chars 的调用。 | 待确认 | — |
+| [0x142a8](0x142a8.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<PowerManagerModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000142b0） 原始 ELF Thumb 线性反汇编可达警告点 0x142b0，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x142b2；ldr r3, \[r0\]；ldr r3, \[r3, #0x10\]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
+| [0x142b4](0x142b4.c) | `FUN_000142b4` | 构造指向 “wlan0” 的 std::string 对象：把数据指针设为对象内联缓冲区(param\_1+2)，用 \_S\_copy\_chars 拷贝 5 个字符，设置长度 5 并写结尾 0；用于无线网卡名。 | 已确认（静态）、重点复核 | — |
 | [0x142d8](0x142d8.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
-| [0x142ec](0x142ec.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
+| [0x142ec](0x142ec.c) | `QDebug::operator<<` | QDebug 输出整数：写入内部 QTextStream 后调用 maybeSpace 追加分隔空格。 | 已确认（静态）、重点复核 | — |
 | [0x14300](0x14300.c) | `PowerManagerModulePlugin::getModuleObj` | PowerManagerModulePlugin：读取 ModuleObj。 | 已注释 | — |
 | [0x14304](0x14304.c) | `QSharedPointer<QStringList>::QSharedPointer` | 构造 QSharedPointer 对象。 | 已注释 | — |
 | [0x14338](0x14338.c) | `QBasicAtomicOps<4>::ref<int>` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 ref&lt;int&gt;。 | 已注释 | — |
@@ -143,70 +143,70 @@
 | [0x14386](0x14386.c) | `QBasicAtomicOps<4>::deref<int>` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 deref&lt;int&gt;。 | 已注释 | — |
 | [0x143a0](0x143a0.c) | `QtPrivate::RefCount::deref` | 原子递减引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
 | [0x143b4](0x143b4.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
-| [0x143ce](0x143ce.c) | `QDebug::operator<<` | 功能未能确认；可见对 strlen、QString::fromUtf8\_helper 的调用。 | 待确认 | — |
-| [0x14414](0x14414.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QtPrivate::RefCount::deref、QString 的调用。 | 待确认 | — |
-| [0x14456](0x14456.c) | `FUN_00014456` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x143ce](0x143ce.c) | `QDebug::operator<<` | QDebug 输出 C 字符串：按 strlen 用 QString::fromUtf8\_helper 转为 QString，写入 QTextStream 后析构临时对象并补空格。 | 已确认（静态）、重点复核 | — |
+| [0x14414](0x14414.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter` | QSharedPointer&lt;QStringList&gt; 自定义删除器：deref 其内部 QListData，引用归零时从后向前析构各 QString 元素并 QListData::dispose，最后删除 4 字节的 QStringList 包装对象。 | 已确认（静态）、重点复核 | — |
+| [0x14456](0x14456.c) | `FUN_00014456` | QSharedPointer 控制块释放：对弱引用计数(param\_1+1)deref，归零时调用控制块 +8 的删除器；再对强引用计数(param\_1)deref，归零则 operator\_delete 控制块。 | 已确认（静态）、重点复核 | — |
 | [0x1447c](0x1447c.c) | `QSharedPointer<spappframework::ModuleManager>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x1448c](0x1448c.c) | `QSharedPointer<spappframework::Module>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x1449c](0x1449c.c) | `QSharedPointer<BlueToothModulePlugin>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x144ac](0x144ac.c) | `PowerManagerModulePlugin::~PowerManagerModulePlugin` | 析构 PowerManagerModulePlugin 对象。 | 已注释 | — |
 | [0x144ec](0x144ec.c) | `PowerManagerModulePlugin::~PowerManagerModulePlugin` | 析构 PowerManagerModulePlugin 对象。 | 已注释 | — |
 | [0x14500](0x14500.c) | `QSharedPointer<QStringList>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x14510](0x14510.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QSharedPointer、QString 的调用。 | 待确认 | — |
+| [0x14510](0x14510.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter` | spappframework::ModuleProperty 的 QSharedPointer 删除器：析构 +0xc 与 +4 两个 QSharedPointer&lt;QStringList&gt;、+0 的 QString，再释放 0x18 字节对象。 | 已确认（静态）、重点复核 | — |
 | [0x14538](0x14538.c) | `QSharedPointer<BlueToothModule>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x14548](0x14548.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
 | [0x145b8](0x145b8.c) | `PowerManagerModule::PowerManagerModule` | 构造 PowerManagerModule 对象。 | 已注释 | — |
-| [0x14ab8](0x14ab8.c) | `PowerManagerModulePlugin::initial` | 功能未能确认；可见对 PowerManagerModule::PowerManagerModule、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。 | 待确认 | — |
+| [0x14ab8](0x14ab8.c) | `PowerManagerModulePlugin::initial` | PowerManagerModulePlugin::initial：若模块实例尚未创建，new 0x50 字节的 PowerManagerModule 并构造，分配带强/弱引用计数和 deleter 的共享控制块，调用 setQObjectShared 后存入 this+0x10/+0x14，旧控制块存在时释放；返回 0。 | 已确认（静态）、重点复核 | — |
 | [0x14b10](0x14b10.c) | `PowerManagerModule::~PowerManagerModule` | 析构 PowerManagerModule 对象。 | 已注释 | — |
 | [0x14bbc](0x14bbc.c) | `PowerManagerModule::~PowerManagerModule` | 析构 PowerManagerModule 对象。 | 已注释 | — |
 | [0x14bd0](0x14bd0.c) | `PowerManagerModule::closeScreen` | PowerManagerModule：关闭 Screen。 | 已注释 | — |
 | [0x14c5c](0x14c5c.c) | `PowerManagerModule::openScreen` | PowerManagerModule：打开 Screen。 | 已注释 | — |
 | [0x14ce8](0x14ce8.c) | `PowerManagerModule::shutDown` | 电源管理 shutDown 中可见提交整型车辆属性。 | 已注释 | — |
 | [0x14d8c](0x14d8c.c) | `PowerManagerModule::shutDownTask` | 调用 QTimer::stop 停止 Qt 定时器。 | 已注释 | — |
-| [0x14da0](0x14da0.c) | `PowerManagerModule::processVehicleSignal` | 功能未能确认；电源管理 processVehicleSignal 中可见启动定时器。 | 待确认 | — |
-| [0x15194](0x15194.c) | `PowerManagerModule::btModuleInit` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x14da0](0x14da0.c) | `PowerManagerModule::processVehicleSignal` | PowerManagerModule::processVehicleSignal：处理三路整车信号。0x21400030(ACC)：0 时记录 ACC OFF、切到关机中状态 this+0x4c=2、打印 10 秒后关机并启动 this+0x30 定时器；1/2 时记录 ACC ON 并按电池状态调用 accOn\_batteryVoltageLevelNormal，同时更新去抖字段 this+0x34/0x38。0x21400031(电池电压)：0 时清 this+0x3c，恢复时若在关机中且 ACC 有效则回调 accOn\_batteryVoltageLevelNormal；1/2 时置位并调用 batteryVoltageLevelUnnormal，更新 this+0x40。0x21407180(OPC 状态)：关机中且上一次状态 this+0x48==1 且值为 0 时输出 MCU 通知 OPC 退出并 shutDown；其它值打印调试。0x2140100e 仅记录电源状态。 | 已确认（静态）、重点复核 | — |
+| [0x15194](0x15194.c) | `PowerManagerModule::btModuleInit` | PowerManagerModule::btModuleInit：通过 ModuleManager 取名为 “bluetooth” 的模块并 dynamic\_cast 到 BlueToothModulePlugin，取出其 BlueToothModule 共享指针替换本对象 this+0x18/+0x1c 中的旧值并释放旧引用，输出 Get BT Module Success/Failed。 | 已确认（静态）、重点复核 | — |
 | [0x15474](0x15474.c) | `PowerManagerModule::openBT` | PowerManagerModule：打开 BT。 | 已注释 | — |
 | [0x15540](0x15540.c) | `PowerManagerModule::closeBT` | PowerManagerModule：关闭 BT。 | 已注释 | — |
 | [0x1560c](0x1560c.c) | `PowerManagerModule::openWiFi` | PowerManagerModule：打开 WiFi。 | 已注释 | — |
 | [0x156c0](0x156c0.c) | `PowerManagerModule::closeWiFi` | PowerManagerModule：关闭 WiFi。 | 已注释 | — |
-| [0x15774](0x15774.c) | `PowerManagerModule::doneChargingTask` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x15814](0x15814.c) | `PowerManagerModule::doneWelcomeTask` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x158b4](0x158b4.c) | `PowerManagerModule::doneMEMSWakeupTask` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x15954](0x15954.c) | `PowerManagerModule::doneRTCWakeupTask` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x159f4](0x159f4.c) | `PowerManagerModule::doneLTEWakeupTask` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x15774](0x15774.c) | `PowerManagerModule::doneChargingTask` | PowerManagerModule::doneChargingTask 槽：打印任务运行日志，若当前电源状态 this+0x4c==2(关机流程)则调用 shutDown(this)。 | 已确认（静态）、重点复核 | — |
+| [0x15814](0x15814.c) | `PowerManagerModule::doneWelcomeTask` | PowerManagerModule::doneWelcomeTask 槽：打印任务日志，当前状态 this+0x4c==2 时调用 shutDown(this)。 | 已确认（静态）、重点复核 | — |
+| [0x158b4](0x158b4.c) | `PowerManagerModule::doneMEMSWakeupTask` | PowerManagerModule::doneMEMSWakeupTask 槽：打印任务日志，当前状态 this+0x4c==2 时调用 shutDown(this)。 | 已确认（静态）、重点复核 | — |
+| [0x15954](0x15954.c) | `PowerManagerModule::doneRTCWakeupTask` | PowerManagerModule::doneRTCWakeupTask 槽：打印任务日志，当前状态 this+0x4c==2 时调用 shutDown(this)。 | 已确认（静态）、重点复核 | — |
+| [0x159f4](0x159f4.c) | `PowerManagerModule::doneLTEWakeupTask` | PowerManagerModule::doneLTEWakeupTask 槽：打印任务日志，当前状态 this+0x4c==2 时调用 shutDown(this)。 | 已确认（静态）、重点复核 | — |
 | [0x15a94](0x15a94.c) | `PowerManagerModule::getVehicleOPCConfig` | PowerManagerModule：读取 VehicleOPCConfig。 | 已注释 | — |
 | [0x15b98](0x15b98.c) | `PowerManagerModule::getWakeupSrcCode` | PowerManagerModule：读取 WakeupSrcCode。 | 已注释 | — |
-| [0x15efc](0x15efc.c) | `PowerManagerModule::defaultStateEnter` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x16020](0x16020.c) | `PowerManagerModule::defaultStateExit` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x16098](0x16098.c) | `PowerManagerModule::runOnStateEnter` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x1611c](0x1611c.c) | `PowerManagerModule::runOnStateExit` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x16194](0x16194.c) | `PowerManagerModule::offStateEnter` | 功能未能确认；电源管理 offStateEnter 中可见启动定时器。 | 待确认 | — |
-| [0x163d4](0x163d4.c) | `PowerManagerModule::offStateExit` | 功能未能确认；电源管理 offStateExit 中可见停止定时器。 | 待确认 | — |
-| [0x16450](0x16450.c) | `PowerManagerModule::connectSlots` | 功能未能确认；电源管理 connectSlots 中可见建立信号连接。 | 待确认 | — |
-| [0x16688](0x16688.c) | `PowerManagerModule::initial` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x1674c](0x1674c.c) | `PowerManagerModulePlugin::startup` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x15efc](0x15efc.c) | `PowerManagerModule::defaultStateEnter` | PowerManagerModule::defaultStateEnter 状态进入处理：打印日志、置电源状态 this+0x4c=0，按 getWakeupSrcCode() 分派：1 置启动类型 0x101 并读 persist.battery.state，值为 normal 时 normalBoot 否则 wakeupBoot；2 充电/3 欢迎任务设 0x101 后执行对应任务并 wakeupBoot；4 MEMS/5 RTC/6 LTE 设启动类型 1 后执行任务并 wakeupBoot；其它设 0x100 并 normalBoot。 | 已确认（静态）、重点复核 | — |
+| [0x16020](0x16020.c) | `PowerManagerModule::defaultStateExit` | PowerManagerModule::defaultStateExit 状态退出处理：打印日志并把上一状态字段 this+0x48 清 0。 | 已确认（静态）、重点复核 | — |
+| [0x16098](0x16098.c) | `PowerManagerModule::runOnStateEnter` | PowerManagerModule::runOnStateEnter 运行状态进入处理：打印日志、置电源状态 this+0x4c=1，打开屏幕并打开蓝牙。 | 已确认（静态）、重点复核 | — |
+| [0x1611c](0x1611c.c) | `PowerManagerModule::runOnStateExit` | PowerManagerModule::runOnStateExit 运行状态退出处理：打印日志并把上一状态字段 this+0x48 置 1。 | 已确认（静态）、重点复核 | — |
+| [0x16194](0x16194.c) | `PowerManagerModule::offStateEnter` | PowerManagerModule::offStateEnter 关机状态进入处理：打印日志、置电源状态 this+0x4c=2；按上一状态 this+0x48 处理屏幕开关(0 时仅当 this\[0x45\] 非零才 openScreen，1 时 closeScreen)，随后 closeBT/closeWiFi；上一状态为1时读取 getVehicleOPCConfig 存 this\[0x46\]，OPC 模式则等待 MCU 通知退出，否则在 ACC 关闭(this+0x34==0)时打印 10 秒后关机并启动 this+0x30 定时器；上一状态为0且 ACC 关闭同样启动关机定时器。 | 已确认（静态）、重点复核 | — |
+| [0x163d4](0x163d4.c) | `PowerManagerModule::offStateExit` | PowerManagerModule::offStateExit 关机状态退出处理：打印日志，停止关机定时器 this+0x30，并把上一状态字段 this+0x48 置 2。 | 已确认（静态）、重点复核 | — |
+| [0x16450](0x16450.c) | `PowerManagerModule::connectSlots` | PowerManagerModule::connectSlots：连接三个 QState 的 entered()/exited() 信号到 defaultStateEnter/Exit、runOnStateEnter/Exit、offStateEnter/Exit，连接关机定时器 timeout() 到 shutDownTask()；若 this+0xc 的 cfcpctl 非空则启动 CFCP 并连接 sendIntVehiclePropValue(int,int,int) 到 processVehicleSignal，空则输出 “cfcpctl null---”；返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x16688](0x16688.c) | `PowerManagerModule::initial` | PowerManagerModule::initial：打印日志，把 ACC/电压去抖字段 this+0x34/0x38/0x3c/0x40 初始化为 -1、this\[0x46\]=0、启动类型 this+0x44=0x100、状态字段 this+0x48/0x4c=0，调用 connectSlots、启动 QStateMachine、初始化蓝牙模块并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x1674c](0x1674c.c) | `PowerManagerModulePlugin::startup` | PowerManagerModulePlugin::startup：取插件持有的 PowerManagerModule(this+0x10)，为空返回 -1；否则内联执行 PowerManagerModule::initial 的初始化序列（字段复位、connectSlots、启动状态机、btModuleInit）并返回 0。 | 已确认（静态）、重点复核 | — |
 | [0x1675c](0x1675c.c) | `PowerManagerModule::disconnectSlots` | 电源管理 disconnectSlots 中可见断开信号连接。 | 已注释 | — |
-| [0x16818](0x16818.c) | `PowerManagerModule::final` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x168b0](0x168b0.c) | `PowerManagerModulePlugin::final` | 功能未能确认；可见对 PowerManagerModule::final 的调用。 | 待确认 | — |
+| [0x16818](0x16818.c) | `PowerManagerModule::final` | PowerManagerModule::final：打印日志并调用 disconnectSlots 断开本模块的信号连接，返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x168b0](0x168b0.c) | `PowerManagerModulePlugin::final` | PowerManagerModulePlugin::final：若插件持有模块(this+0x10)非空则调用 PowerManagerModule::final 停止该模块，返回 0。 | 已确认（静态）、重点复核 | — |
 | [0x168c0](0x168c0.c) | `PowerManagerModulePlugin::PowerManagerModulePlugin` | 构造 PowerManagerModulePlugin 对象。 | 已注释 | — |
 | [0x16a74](0x16a74.c) | `PowerManagerModulePlugin::metaObject` | PowerManagerModulePlugin：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x16a9c](0x16a9c.c) | `PowerManagerModule::metaObject` | PowerManagerModule：返回 Qt 元对象信息。 | 已注释 | — |
-| [0x16ac4](0x16ac4.c) | `PowerManagerModule::normalBoot` | 功能未能确认；电源管理接口 normalBoot 通过 LAB\_00013bc8 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x16ae4](0x16ae4.c) | `PowerManagerModule::wakeupBoot` | 功能未能确认；电源管理接口 wakeupBoot 通过 LAB\_00013bc8 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x16b04](0x16b04.c) | `PowerManagerModule::accOff` | 功能未能确认；电源管理接口 accOff 通过 LAB\_00013bc8 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x16b24](0x16b24.c) | `PowerManagerModule::batteryVoltageLevelUnnormal` | 功能未能确认；电源管理接口 batteryVoltageLevelUnnormal 通过 LAB\_00013bc8 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x16b44](0x16b44.c) | `PowerManagerModule::accOn_batteryVoltageLevelNormal` | 功能未能确认；电源管理接口 accOn\_batteryVoltageLevelNormal 通过 LAB\_00013bc8 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x16b64](0x16b64.c) | `PowerManagerModule::doLTEWakeupTask` | 功能未能确认；电源管理接口 doLTEWakeupTask 通过 LAB\_00013bc8 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x16b84](0x16b84.c) | `PowerManagerModule::dochargingTask` | 功能未能确认；电源管理接口 dochargingTask 通过 LAB\_00013bc8 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x16ba4](0x16ba4.c) | `PowerManagerModule::doWelcomeTask` | 功能未能确认；电源管理接口 doWelcomeTask 通过 LAB\_00013bc8 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x16bc4](0x16bc4.c) | `PowerManagerModule::doRTCWakeupTask` | 功能未能确认；电源管理接口 doRTCWakeupTask 通过 LAB\_00013bc8 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x16be4](0x16be4.c) | `PowerManagerModule::doMEMSWakeupTask` | 功能未能确认；电源管理接口 doMEMSWakeupTask 通过 LAB\_00013bc8 间接转交，实际处理方法待核。 | 待确认 | — |
+| [0x16ac4](0x16ac4.c) | `PowerManagerModule::normalBoot` | PowerManagerModule 的信号发射包装(normalBoot)：以 this、staticMetaObject 和信号索引 0 调用 0x13bc8 处的元对象激活函数，发出 normalBoot 信号。 | 已确认（静态）、重点复核 | — |
+| [0x16ae4](0x16ae4.c) | `PowerManagerModule::wakeupBoot` | PowerManagerModule 的信号发射包装(wakeupBoot)：以 this、staticMetaObject 和信号索引 1 调用 0x13bc8 处的元对象激活函数，发出 wakeupBoot 信号。 | 已确认（静态）、重点复核 | — |
+| [0x16b04](0x16b04.c) | `PowerManagerModule::accOff` | PowerManagerModule 的信号发射包装(accOff)：以 this、staticMetaObject 和信号索引 2 调用 0x13bc8 处的元对象激活函数，发出 accOff 信号。 | 已确认（静态）、重点复核 | — |
+| [0x16b24](0x16b24.c) | `PowerManagerModule::batteryVoltageLevelUnnormal` | PowerManagerModule 的信号发射包装(batteryVoltageLevelUnnormal)：以 this、staticMetaObject 和信号索引 3 调用 0x13bc8 处的元对象激活函数，发出 batteryVoltageLevelUnnormal 信号。 | 已确认（静态）、重点复核 | — |
+| [0x16b44](0x16b44.c) | `PowerManagerModule::accOn_batteryVoltageLevelNormal` | PowerManagerModule 的信号发射包装(accOn\_batteryVoltageLevelNormal)：以 this、staticMetaObject 和信号索引 4 调用 0x13bc8 处的元对象激活函数，发出 accOn\_batteryVoltageLevelNormal 信号。 | 已确认（静态）、重点复核 | — |
+| [0x16b64](0x16b64.c) | `PowerManagerModule::doLTEWakeupTask` | PowerManagerModule 的信号发射包装(doLTEWakeupTask)：以 this、staticMetaObject 和信号索引 5 调用 0x13bc8 处的元对象激活函数，发出 doLTEWakeupTask 信号。 | 已确认（静态）、重点复核 | — |
+| [0x16b84](0x16b84.c) | `PowerManagerModule::dochargingTask` | PowerManagerModule 的信号发射包装(dochargingTask)：以 this、staticMetaObject 和信号索引 6 调用 0x13bc8 处的元对象激活函数，发出 dochargingTask 信号。 | 已确认（静态）、重点复核 | — |
+| [0x16ba4](0x16ba4.c) | `PowerManagerModule::doWelcomeTask` | PowerManagerModule 的信号发射包装(doWelcomeTask)：以 this、staticMetaObject 和信号索引 7 调用 0x13bc8 处的元对象激活函数，发出 doWelcomeTask 信号。 | 已确认（静态）、重点复核 | — |
+| [0x16bc4](0x16bc4.c) | `PowerManagerModule::doRTCWakeupTask` | PowerManagerModule 的信号发射包装(doRTCWakeupTask)：以 this、staticMetaObject 和信号索引 8 调用 0x13bc8 处的元对象激活函数，发出 doRTCWakeupTask 信号。 | 已确认（静态）、重点复核 | — |
+| [0x16be4](0x16be4.c) | `PowerManagerModule::doMEMSWakeupTask` | PowerManagerModule 的信号发射包装(doMEMSWakeupTask)：以 this、staticMetaObject 和信号索引 9 调用 0x13bc8 处的元对象激活函数，发出 doMEMSWakeupTask 信号。 | 已确认（静态）、重点复核 | — |
 | [0x16c04](0x16c04.c) | `FUN_00016c04` | 由 PowerManagerModule::qt\_metacall（0x16f98）转入，按元方法编号分派调用，支持按信号指针反查编号。 | 已注释 | — |
 | [0x16dfc](0x16dfc.c) | `qt_plugin_query_metadata` | 返回表达式 &amp;DAT\_00018384 的值。 | 已注释 | — |
 | [0x16e08](0x16e08.c) | `QWeakPointer<QObject>::~QWeakPointer` | 析构 QWeakPointer 对象。 | 已注释 | — |
 | [0x16e22](0x16e22.c) | `QPointer<QObject>::~QPointer` | 析构 QPointer 对象。 | 已注释 | — |
-| [0x16e2e](0x16e2e.c) | `QWeakPointer<QObject>::assign<QObject>` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x16e84](0x16e84.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x16e2e](0x16e2e.c) | `QWeakPointer<QObject>::assign<QObject>` | QWeakPointer&lt;QObject&gt;::assign&lt;QObject&gt;：参数为空时清空；否则从 QObject 取共享控制块，若与本弱指针当前控制块不同，则对新控制块弱引用+1、对旧控制块 deref 并在归零时释放，保存控制块与对象指针；最后析构临时对象并返回自身。 | 已确认（静态）、重点复核 | — |
+| [0x16e84](0x16e84.c) | `qt_plugin_instance` | Qt 插件入口 qt\_plugin\_instance：用 \_\_cxa\_guard 保护函数内静态指针，首次调用时创建 PowerManagerModulePlugin(0x18 字节)并通过 QWeakPointer&lt;QObject&gt;::assign 保存到模块级弱指针；若静态指针无效或已销毁则重建实例，返回当前插件对象指针。 | 已确认（静态）、重点复核 | — |
 | [0x16f28](0x16f28.c) | `PowerManagerModulePlugin::qt_metacast` | PowerManagerModulePlugin：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x16f64](0x16f64.c) | `PowerManagerModule::qt_metacast` | PowerManagerModule：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x16f94](0x16f94.c) | `PowerManagerModulePlugin::qt_metacall` | PowerManagerModulePlugin：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |

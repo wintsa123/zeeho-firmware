@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：命名空间 capability 检查公共实现：校验能力号范围后对当前 cred 的 user_ns 调用 cap_capable，成功时返回 1 并清零审计标志。
 // 名称：ns_capable_common
 // 地址：0xc0423760
 // 组件：Linux

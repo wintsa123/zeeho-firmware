@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、mDNSPlatformUnlock 的调用。
+// 功能：实现 mDNS_Unlock_：执行同步、等待或加解锁操作；调用 LogMsgWithLevel、mDNS_busy、mDNS_reentrancy、mDNSPlatformUnlock，使用字符串 "%s: mDNS_Unlock: Locking failure! mDNS_busy (…"，并访问全局量 LAB_00153d96，根据条件分支处理。
 // 名称：mDNS_Unlock_
 // 地址：0x153d44
 // 组件：libECSDK.so

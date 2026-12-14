@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFreeDoc 的调用。
+// 功能：实现 xmlRelaxNGFree：清理、释放相关资源或注销对象；调用 FUN_00092036、xmlFreeDoc、FUN_00092140、FUN_0009986c、FUN_0009207c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlRelaxNGFree
 // 地址：0x997fc
 // 组件：libxml2.so.2.7.8

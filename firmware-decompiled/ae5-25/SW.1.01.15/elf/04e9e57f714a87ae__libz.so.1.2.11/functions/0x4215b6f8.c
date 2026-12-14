@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 deflateInit_、deflate 的调用。
+// 功能：实现 compress2：转换、编码或序列化数据；调用 deflateInit_、deflate、deflateEnd，使用字符串 "1.2.11"，根据条件分支处理，包含循环遍历。
 // 名称：compress2
 // 地址：0x4215b6f8
 // 组件：libz.so.1.2.11

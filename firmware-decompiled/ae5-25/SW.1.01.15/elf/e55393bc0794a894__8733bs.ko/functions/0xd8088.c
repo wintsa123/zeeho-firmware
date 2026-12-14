@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_rate_order_compute、printk 的调用。
+// 功能：实现 phydm_ra_common_info_update：设置、写入或发送数据；调用 phydm_rate_order_compute、printk，使用字符串 "%s%sRTW: [PHYDM] MACID[%d], Highest Tx order …"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_ra_common_info_update
 // 地址：0xd8088
 // 组件：8733bs.ko

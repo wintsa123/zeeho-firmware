@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_frame_unref 的调用。
+// 功能：实现 avcodec_decode_audio4：解析输入并执行相应处理流程；调用 av_log、av_frame_unref、memcpy、av_packet_split_side_data、FUN_0033fa80，使用字符串 "invalid packet: NULL data, size != 0 "，并访问全局量 LAB_00341928，根据条件分支处理。
 // 名称：avcodec_decode_audio4
 // 地址：0x3416f0
 // 组件：libavcodec.so.56.13.100

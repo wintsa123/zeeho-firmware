@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_SetupViewForm::setupUi：构建设置视图界面，384x600 窗口、背景图、带上一页图标(pixmap)的返回按钮与 System 标题标签，布局后调用 retranslateUi 并按名称连接信号。
 // 名称：setupUi
 // 地址：0x6c8cc
 // 组件：libsetupviews.so.1.0.0

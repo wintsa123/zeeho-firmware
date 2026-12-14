@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__wb_calc_thresh 的调用。
+// 功能：包装 __wb_calc_thresh：构造 wb_domain 临时参数后计算 wb 脏页阈值。
 // 名称：wb_calc_thresh
 // 地址：0xc046a45c
 // 组件：Linux

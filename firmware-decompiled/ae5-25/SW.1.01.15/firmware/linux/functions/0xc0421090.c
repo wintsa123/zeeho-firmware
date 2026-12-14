@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__local_bh_enable 的调用。
+// 功能：恢复 softirq 处理：检查 softirq 计数位后调用 __local_bh_enable(SOFTIRQ_DISABLE_OFFSET=0x200)。
 // 名称：_local_bh_enable
 // 地址：0xc0421090
 // 组件：Linux

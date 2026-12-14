@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCursor::beginEditBlock、QTextCursor::endEditBlock 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QTextCursor::beginEditBlock、QTextCursor::endEditBlock、FUN_41b34418、FUN_41b4013c、QTextFormat::QTextFormat，操作全局量 LAB_41b4158a、LAB_41b4151e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b413f0
 // 地址：0x41b413f0
 // 组件：libQt5Gui.so.5.3.2

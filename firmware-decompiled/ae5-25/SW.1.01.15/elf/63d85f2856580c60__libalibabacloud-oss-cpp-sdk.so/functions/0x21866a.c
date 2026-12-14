@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_M_erase 的调用。
+// 功能：实现 _M_erase：清理、释放相关资源或注销对象；调用 _S_right、_S_left、_M_drop_node，包含循环遍历。
 // 名称：_M_erase
 // 地址：0x21866a
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：解析固定或描述符格式 sense 到 scsi_sense_hdr，提取 key/asc/ascq 和长度并判断有效性。
 // 名称：scsi_normalize_sense
 // 地址：0xc059b5b4
 // 组件：Linux

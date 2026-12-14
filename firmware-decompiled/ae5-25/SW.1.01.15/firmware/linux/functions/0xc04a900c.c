@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、listxattr 的调用。
+// 功能：按路径列出 xattr 名称：user_path_at_empty 解析路径后对 dentry 调用 listxattr，遇 -ENOENT 时设置 LOOKUP_REVAL 重试一次，最后释放路径
 // 名称：path_listxattr
 // 地址：0xc04a900c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_registry_get、gst_registry_get_plugin_list 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst_registry_get、gst_registry_get_plugin_list、gst_plugin_get_name、gst_registry_get_feature_list_by_plugin、gst_element_factory_get_type，使用字符串 "element plugin %s couldn\'t be loaded "，并访问全局量 DAT_0000fbe4，根据条件分支处理。
 // 名称：FUN_0000e20c
 // 地址：0xe20c
 // 组件：gst-inspect-1.0

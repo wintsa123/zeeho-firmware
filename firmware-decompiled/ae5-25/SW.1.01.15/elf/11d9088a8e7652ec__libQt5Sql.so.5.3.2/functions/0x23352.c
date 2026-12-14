@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlError::QSqlError 的调用。
+// 功能：实现 lastError：输出日志或调试信息；调用 QSqlResult::lastError、QSqlError::QSqlError，返回处理结果。
 // 名称：lastError
 // 地址：0x23352
 // 组件：libQt5Sql.so.5.3.2

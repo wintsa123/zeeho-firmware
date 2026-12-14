@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __irq_domain_activate_irq 的调用。
+// 功能：激活 irq_data 的中断层级，内部调用 __irq_domain_activate_irq 完成芯片电源与父级激活
 // 名称：irq_domain_activate_irq
 // 地址：0xc0442508
 // 组件：Linux

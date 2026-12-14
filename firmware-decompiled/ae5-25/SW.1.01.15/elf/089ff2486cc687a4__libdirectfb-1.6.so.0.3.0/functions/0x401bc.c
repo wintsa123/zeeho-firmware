@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_PushIdentity、IScreen_Real::SetPowerMode 的调用。
+// 功能：实现 CoreScreenDispatch__Dispatch：解析输入并执行相应处理流程；调用 DirectFB::CoreScreenDispatch__Dispatch、Core_PushIdentity、IScreen_Real::SetPowerMode、IScreen_Real::WaitVSync、IScreen_Real::GetVSyncCount，使用字符串 "%s: Looking up layer by ID %u failed! "，并访问全局量 PTR_SetPowerMode_0…
 // 名称：CoreScreenDispatch__Dispatch
 // 地址：0x401bc
 // 组件：libdirectfb-1.6.so.0.3.0

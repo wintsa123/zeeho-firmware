@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hwmem_cache_clean、PE_ES_GetInitialInfo 的调用。
+// 功能：实现 getInitialInfo：查询、读取或获取所需数据；调用 video::VideoDecoder::getInitialInfo、hwmem_cache_clean、PE_ES_GetInitialInfo，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：getInitialInfo
 // 地址：0x1486c
 // 组件：libvideofunction.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、sk_alloc 的调用。
+// 功能：创建 AF_PACKET 套接字：检查 CAP_NET_RAW 权限，限制类型为 SOCK_DGRAM/SOCK_RAW/SOCK_PACKET(10)，sk_alloc 分配并 sock_init_data 初始化，初始化等待队列与 pg_vec_lock、分配每CPU计数，最后注册包接收钩子并更新协议在用计数。
 // 名称：packet_create
 // 地址：0xc06c1da0
 // 组件：Linux

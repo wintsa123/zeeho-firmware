@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 fetchPrevious：查询、读取或获取所需数据；调用 QSqlResult::fetchPrevious、at，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：fetchPrevious
 // 地址：0x23320
 // 组件：libQt5Sql.so.5.3.2

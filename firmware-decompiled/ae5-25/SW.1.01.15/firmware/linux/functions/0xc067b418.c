@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_rt_multicast_event、kfree 的调用。
+// 功能：从ip_mc_list源列表中移除指定源：若为最后一个源则按状态置标志，删除source项并释放，必要时通知路由组播事件。
 // 名称：ip_mc_del1_src
 // 地址：0xc067b418
 // 组件：Linux

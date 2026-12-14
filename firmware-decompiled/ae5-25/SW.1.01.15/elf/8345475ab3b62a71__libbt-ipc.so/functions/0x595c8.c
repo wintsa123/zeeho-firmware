@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle 的调用。
+// 功能：由本地发起指定连接的 LE 连接参数更新：按句柄保存四个参数并将连接动作模式设为 1，随后触发状态机；无连接返回 2。
 // 名称：lib_gap_request_connection_parameter_update
 // 地址：0x595c8
 // 组件：libbt-ipc.so

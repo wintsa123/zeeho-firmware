@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_atexit 的调用。
+// 功能：实现 _INIT_2：初始化全局对象并登记析构回调；调用 __aeabi_atexit，操作全局量 DAT_000304a4、DAT_00030488。
 // 名称：_INIT_2
 // 地址：0x18b88
 // 组件：libqoffscreen.so

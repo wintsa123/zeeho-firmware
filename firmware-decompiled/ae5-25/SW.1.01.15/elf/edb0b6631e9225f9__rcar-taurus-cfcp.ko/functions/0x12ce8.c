@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_wait_entry、prepare_to_wait_event 的调用。
+// 功能：实现 cfcp_write_kthread：设置、写入或发送数据；调用 init_wait_entry、prepare_to_wait_event、printk、schedule_timeout、finish_wait，使用字符串 "cfcp_write_kthread"，并访问全局量 LAB_00012d04，根据条件分支处理。
 // 名称：cfcp_write_kthread
 // 地址：0x12ce8
 // 组件：rcar-taurus-cfcp.ko

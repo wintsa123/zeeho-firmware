@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取 LRU 缓存中最近使用的条目值：断言缓存与实现指针非空，调用实现 vtable 第二个回调并返回其结果。
 // 名称：aws_lru_cache_get_mru_element
 // 地址：0x56a5e4
 // 组件：libaws-cpp-sdk-core.so

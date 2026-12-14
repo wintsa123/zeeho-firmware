@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0016c514。
+// 功能：实现 LogMsgWithLevel：输出日志或调试信息；调用 FUN_0016c514。
 // 名称：LogMsgWithLevel
 // 地址：0x16c5f0
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_bd_addr、little_endian_read_16 的调用。
+// 功能：处理 PBAP 事件：GEOP/通道打开关闭、SDP、电话本大小、下载开始/完成，并写入电话本文件及上报 AT 事件。
 // 名称：pbapc_evt_callback
 // 地址：0x4f53c
 // 组件：libbt-ipc.so

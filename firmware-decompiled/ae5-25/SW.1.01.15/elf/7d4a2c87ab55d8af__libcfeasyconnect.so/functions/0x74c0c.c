@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：充电连接指示灯：param_1==1 调用虚表 +0x31c，否则调用 +0x320。
 // 名称：slots_lamp_electricity_connect
 // 地址：0x74c0c
 // 组件：libcfeasyconnect.so

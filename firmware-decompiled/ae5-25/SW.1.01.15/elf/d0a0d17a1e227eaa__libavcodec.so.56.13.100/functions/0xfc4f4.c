@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_get_channel_layout_nb_channels 的调用。
+// 功能：实现 avpriv_flac_parse_streaminfo：解析输入并执行相应处理流程；调用 av_log、av_get_channel_layout_nb_channels、FUN_000fc3cc，使用字符串 "invalid max blocksize: %d "，并访问全局量 LAB_000fc496，根据条件分支处理。
 // 名称：avpriv_flac_parse_streaminfo
 // 地址：0xfc4f4
 // 组件：libavcodec.so.56.13.100

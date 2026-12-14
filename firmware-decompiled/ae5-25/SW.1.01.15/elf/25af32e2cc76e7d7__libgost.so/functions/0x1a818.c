@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_base_id、EVP_PKEY_get0 的调用。
+// 功能：实现 gost_get0_priv_key：查询、读取或获取所需数据；调用 EVP_PKEY_base_id、EVP_PKEY_get0、EC_KEY_get0_private_key，根据条件分支处理，返回处理结果。
 // 名称：gost_get0_priv_key
 // 地址：0x1a818
 // 组件：libgost.so

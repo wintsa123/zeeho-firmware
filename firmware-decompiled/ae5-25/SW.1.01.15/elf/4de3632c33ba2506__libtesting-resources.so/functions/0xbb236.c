@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestInfo::is_reportable 的调用。
+// 功能：判断指定索引测试是否为可报告且被禁用的测试。
 // 名称：TestReportableDisabled
 // 地址：0xbb236
 // 组件：libtesting-resources.so

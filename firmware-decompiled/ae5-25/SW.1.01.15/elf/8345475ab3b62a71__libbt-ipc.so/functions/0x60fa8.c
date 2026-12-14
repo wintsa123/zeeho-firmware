@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_max_mtu、linked_list_add 的调用。
+// 功能：创建经典 L2CAP 信道：分配记录、加入链表，按连接/安全状态设置阶段并请求配对或建立 ACL 连接。
 // 名称：l2cap_create_channel
 // 地址：0x60fa8
 // 组件：libbt-ipc.so

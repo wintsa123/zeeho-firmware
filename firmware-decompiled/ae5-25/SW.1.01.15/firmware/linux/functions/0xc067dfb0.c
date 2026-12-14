@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neigh_lookup、HintPreloadData 的调用。
+// 功能：在多个默认网关候选中检测邻居状态以选择存活网关：neigh_lookup查网关邻居，按NUD状态与优先级比较选出可用默认下一跳。
 // 名称：fib_detect_death
 // 地址：0xc067dfb0
 // 组件：Linux

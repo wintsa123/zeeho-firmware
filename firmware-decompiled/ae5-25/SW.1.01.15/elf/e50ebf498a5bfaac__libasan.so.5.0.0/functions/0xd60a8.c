@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight 的调用。
+// 功能：实现 __asan_poison_intra_object_redzone：处理相关业务逻辑；调用 block、FUN_000e6ef0、FUN_000e833c、FUN_000dbd74、FUN_000e88fc，使用字符串 "__asan_%spoison_intra_object_redzone [%p,%p) …"，并访问全局量 DAT_00189984，根据条件分支处理。
 // 名称：__asan_poison_intra_object_redzone
 // 地址：0xd60a8
 // 组件：libasan.so.5.0.0

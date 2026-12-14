@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_000217b4、FUN_0001e540、QListData::append、FUN_0001e6e4、FUN_00020e20，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000217f4
 // 地址：0x217f4
 // 组件：libqtaccessiblewidgets.so

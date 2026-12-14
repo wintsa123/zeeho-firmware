@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、WithDouble 的调用。
+// 功能：Document::WithDouble(const string&, double)：键转 c_str 后委托 char* 键的 WithDouble。
 // 名称：WithDouble
 // 地址：0x3467f0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_init、phydm_supportability_init 的调用。
+// 功能：实现 odm_dm_init：初始化、分配或创建对象并建立所需关联；调用 halrf_init、phydm_supportability_init、phydm_pause_func_init、phydm_rfe_init、phydm_common_info_self_init，返回处理结果。
 // 名称：odm_dm_init
 // 地址：0xd52ca
 // 组件：8821cs.ko

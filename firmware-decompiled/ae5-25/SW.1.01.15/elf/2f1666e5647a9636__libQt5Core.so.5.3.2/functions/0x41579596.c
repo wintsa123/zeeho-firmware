@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThread::start、fork 的调用。
+// 功能：内部函数：构造异常对象并抛出异常；调用 FUN_4157951c、QThread::start、FUN_414dc7d4、FUN_4157852c、memset，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 LAB_4157990c，根据条件分支处理。
 // 名称：FUN_41579596
 // 地址：0x41579596
 // 组件：libQt5Core.so.5.3.2

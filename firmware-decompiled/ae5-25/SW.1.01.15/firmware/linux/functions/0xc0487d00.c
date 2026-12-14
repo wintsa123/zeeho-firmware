@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap_info_get 的调用。
+// 功能：查询页的 swap 引用计数：由 page->private 取 swap entry，swap_info_get 后返回 swap_map[offset]&0xbf（去掉计数编码标志）；非 swap 页或无效返回 0。
 // 名称：page_swapcount
 // 地址：0xc0487d00
 // 组件：Linux

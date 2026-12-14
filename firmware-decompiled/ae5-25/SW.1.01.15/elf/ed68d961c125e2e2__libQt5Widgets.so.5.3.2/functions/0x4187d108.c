@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 geometry：处理相关业务逻辑；调用 QLayout::geometry，返回处理结果。
 // 名称：geometry
 // 地址：0x4187d108
 // 组件：libQt5Widgets.so.5.3.2

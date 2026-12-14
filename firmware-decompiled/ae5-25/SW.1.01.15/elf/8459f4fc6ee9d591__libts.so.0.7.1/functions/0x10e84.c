@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getenv、strlen、snprintf、dlopen、dlsym，使用字符串 "TSLIB_PLUGINDIR"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00010e84
 // 地址：0x10e84
 // 组件：libts.so.0.7.1

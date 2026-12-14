@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_settings_delay、g_settings_list_children 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_settings_delay、FUN_0000a354、g_settings_list_children、g_settings_get_child、g_object_unref，操作全局量 DAT_000157f4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0000a3d4
 // 地址：0xa3d4
 // 组件：gsettings

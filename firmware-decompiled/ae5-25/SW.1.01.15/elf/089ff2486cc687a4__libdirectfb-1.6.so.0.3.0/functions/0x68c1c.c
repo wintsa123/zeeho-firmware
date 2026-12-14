@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CoreWindow_SetOpaque 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 SBORROW4、CoreWindow_SetOpaque，根据条件分支处理，返回处理结果。
 // 名称：FUN_00068c1c
 // 地址：0x68c1c
 // 组件：libdirectfb-1.6.so.0.3.0

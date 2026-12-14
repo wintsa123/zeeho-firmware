@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：查询 alarmtimer 时钟分辨率：关中断后读取 alarmtimer 的 hrtimer 分辨率并写入 timespec 输出。
 // 名称：alarm_clock_getres
 // 地址：0xc044d840
 // 组件：Linux

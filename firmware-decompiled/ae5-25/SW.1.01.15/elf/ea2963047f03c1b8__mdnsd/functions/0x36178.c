@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strerror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __errno_location、strerror、FUN_0003cd9c、d，使用字符串 "%s: %d (%s)"。
 // 名称：FUN_00036178
 // 地址：0x36178
 // 组件：mdnsd

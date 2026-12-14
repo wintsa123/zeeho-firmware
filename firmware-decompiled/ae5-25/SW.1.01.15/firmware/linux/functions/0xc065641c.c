@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、__icmp_send 的调用。
+// 功能：发送前分片包装：若 skb 长度超过 MTU 则调用 ip_do_fragment 分片发送，失败时按情况发送 ICMP 不可达并释放 skb，未超长则直接发给输出函数。
 // 名称：ip_fragment.constprop.0
 // 地址：0xc065641c
 // 组件：Linux

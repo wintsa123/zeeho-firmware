@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mempool_alloc 的调用。
+// 功能：从 SG 缓冲池分配 scatterlist 内存：按条目数计算阶数与池索引，调用 mempool_alloc 取内存返回，条目数非法时 software_udf 报错。
 // 名称：sg_pool_alloc
 // 地址：0xc0544bd8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、getpid 的调用。
+// 功能：实现 mnt_get_mountpoint：查询、读取或获取所需数据；调用 strdup、FUN_000249a0、free、FUN_00033134、getpid，使用字符串 "%d: %s: %8s:"，并访问全局量 LAB_00025e56，根据条件分支处理。
 // 名称：mnt_get_mountpoint
 // 地址：0x25dcc
 // 组件：libmount.so.1.1.0

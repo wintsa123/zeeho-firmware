@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_strequal 的调用。
+// 功能：实现 curl_mime_encoder：处理相关业务逻辑；调用 curl_strequal，使用字符串 "binary"，并访问全局量 PTR_s_binary_0007475c，根据条件分支处理。
 // 名称：curl_mime_encoder
 // 地址：0x36450
 // 组件：libcurl.so

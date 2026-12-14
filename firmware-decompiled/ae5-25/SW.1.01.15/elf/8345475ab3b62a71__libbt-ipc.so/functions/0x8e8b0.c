@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168 的调用。
+// 功能：把 16 位数组全部置为 1。
 // 名称：WebRtcSpl_OnesArrayW16
 // 地址：0x8e8b0
 // 组件：libbt-ipc.so

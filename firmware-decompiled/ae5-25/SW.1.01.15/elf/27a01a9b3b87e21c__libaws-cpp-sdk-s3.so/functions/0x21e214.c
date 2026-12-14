@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSError、std::__cxx11::string::empty 的调用。
+// 功能：实现 MarshallError：输出日志或调试信息；调用 Aws::S3::Model::SelectObjectContentHandler::MarshallError、AWSError、std::__cxx11::string::empty、std::__cxx11::string::c_str、Client::S3ErrorMarshaller::FindErrorByName，使用字符串 "Encountered Unknown AWSError \'"，并访问全局量 PTR__S3ErrorMa…
 // 名称：MarshallError
 // 地址：0x21e214
 // 组件：libaws-cpp-sdk-s3.so

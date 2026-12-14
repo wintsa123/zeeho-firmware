@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_ComplexBitReverse、WebRtcSpl_ComplexIFFT 的调用。
+// 功能：实现 WebRtcNsx_DataSynthesis：中止执行流程或报告断言失败；调用 WebRtcSpl_ComplexBitReverse、WebRtcSpl_ComplexIFFT、WebRtcSpl_Energy、__assert_fail、FUN_000439a8，使用字符串 "inst->energyIn > 0"，并访问全局量 DAT_000469a8，根据条件分支处理。
 // 名称：WebRtcNsx_DataSynthesis
 // 地址：0x33a40
 // 组件：libwapm.so

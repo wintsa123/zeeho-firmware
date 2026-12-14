@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 3。
+// 功能：MQRspec_maximumWords：按版本与纠错等级查字符计数位宽表 DAT_001a9008，返回 2^位宽-1，Micro 版本 3 时再乘 2。
 // 名称：MQRspec_maximumWords
 // 地址：0x179f20
 // 组件：libdashclustoractivity.so

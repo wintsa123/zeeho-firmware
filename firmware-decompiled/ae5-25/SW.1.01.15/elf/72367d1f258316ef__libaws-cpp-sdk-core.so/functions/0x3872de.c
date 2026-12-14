@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ToElementWithName 的调用。
+// 功能：XMLNode 的 NextSiblingElement 实现：返回当前节点之后的下一个元素型兄弟节点。
 // 名称：NextSiblingElement
 // 地址：0x3872de
 // 组件：libaws-cpp-sdk-core.so

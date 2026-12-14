@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UpgradeHostIFClientSendData 的调用。
+// 功能：实现 UpgradeHostIFDataSendShortMsg：设置、写入或发送数据；调用 malloc、UpgradeHostIFClientSendData、free，根据条件分支处理，读写参数对象字段。
 // 名称：UpgradeHostIFDataSendShortMsg
 // 地址：0x12364
 // 组件：libgocdfu.so

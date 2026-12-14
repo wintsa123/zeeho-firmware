@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netdev_printk 的调用。
+// 功能：错误级别设备日志封装：以 KERN_ERR 级别调用 __netdev_printk 输出设备错误信息。
 // 名称：netdev_err
 // 地址：0xc062684c
 // 组件：Linux

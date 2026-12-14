@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 DVDVR_Resume：处理相关业务逻辑；调用 BpDiscPlayer::DVDVR_Resume、android::Parcel::Parcel、__android_log_print、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "DiscPlayerServer"，根据条件分支处理，返回处理结果。
 // 名称：DVDVR_Resume
 // 地址：0x32294
 // 组件：libdiscplayer_service.so

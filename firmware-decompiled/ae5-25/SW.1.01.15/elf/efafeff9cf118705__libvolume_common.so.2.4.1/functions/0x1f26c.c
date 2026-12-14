@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::writeString8 的调用。
+// 功能：实现 serializeVolume：转换、编码或序列化数据；调用 volume::serializeVolume、android::Parcel::writeString8，读写参数对象字段，返回处理结果。
 // 名称：serializeVolume
 // 地址：0x1f26c
 // 组件：libvolume_common.so.2.4.1

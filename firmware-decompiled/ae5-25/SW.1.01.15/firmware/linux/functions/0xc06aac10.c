@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ndisc_parse_options_part_0 的调用。
+// 功能：NDISC 选项解析封装：调用带错误返回的实现并传入 skb 选项区与结果缓冲。
 // 名称：ndisc_parse_options
 // 地址：0xc06aac10
 // 组件：Linux

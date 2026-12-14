@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、cJSON_Compare 的调用。
+// 功能：比较两个 cJSON 节点是否相等：类型不同返回假，数字按 epsilon 比较，字符串 strcmp，数组逐项、对象按键递归比较，支持大小写选项
 // 名称：cJSON_Compare
 // 地址：0x576edc
 // 组件：libaws-cpp-sdk-core.so

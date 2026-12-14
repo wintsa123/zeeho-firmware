@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android_log_format_new、fputs 的调用。
+// 功能：实现 logprint_run_tests：解析输入并执行相应处理流程；调用 android_log_format_new、fputs、android_log_addFilterRule、android_log_addFilterString，使用字符串 "running tests "，并访问全局量 DAT_421a326e。
 // 名称：logprint_run_tests
 // 地址：0x421a2248
 // 组件：liblog.so

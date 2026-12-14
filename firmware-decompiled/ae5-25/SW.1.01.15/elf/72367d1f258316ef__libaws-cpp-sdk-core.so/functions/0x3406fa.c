@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DateTime 的调用。
+// 功能：DateTime::operator-：复制自身 time_point，把毫秒 duration 转为纳秒后减去，再用新时间点构造并返回 DateTime。
 // 名称：operator-
 // 地址：0x3406fa
 // 组件：libaws-cpp-sdk-core.so

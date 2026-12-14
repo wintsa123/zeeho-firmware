@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：根据当前握手进度与版本设置连接的 TLS1.3 握手类型字段
 // 名称：FUN_004ad592
 // 地址：0x4ad592
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_sort、OPENSSL_sk_num 的调用。
+// 功能：实现 X509_CRL_sort：复制、移动或整理数据；调用 OPENSSL_sk_sort、OPENSSL_sk_num、OPENSSL_sk_value，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：X509_CRL_sort
 // 地址：0x160a9c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrMessageQueuePush 的调用。
+// 功能：实现 CsrBtSdDiscoverGattDatabaseReqOtherState：处理相关业务逻辑；调用 CsrCmnListSearch、CsrMessageQueuePush、__stack_chk_fail、CsrBtSdUtilDLAddFromAddrOnly、CsrBtSdGattDbAddSubscriber，使用字符串 "Changing deviceInfo->gattDbState state from %…"，并访问全局量 LAB_0018dd16，按多分支选择处理路径。
 // 名称：CsrBtSdDiscoverGattDatabaseReqOtherState
 // 地址：0x18dcbc
 // 组件：libGbtsTask.so

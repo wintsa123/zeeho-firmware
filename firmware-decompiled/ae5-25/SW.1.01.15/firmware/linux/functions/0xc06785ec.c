@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、strcpy 的调用。
+// 功能：实现 SIOCGIFCONF 接口地址枚举：遍历接口 IPv4 地址列表，把名称、family、地址等填入 32 字节 socket 地址结构并逐个复制到用户态，返回已写字节数或 -EFAULT。
 // 名称：inet_gifconf
 // 地址：0xc06785ec
 // 组件：Linux

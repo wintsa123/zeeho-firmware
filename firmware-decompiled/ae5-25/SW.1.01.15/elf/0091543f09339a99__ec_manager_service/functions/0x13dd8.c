@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00012f16、FUN_00013da8。
+// 功能：Shutdown 动作执行器：以 param_5+0xc 处的 ECManagerService 调用 FUN_00012f16 触发 +0x184 回调的虚表 +0xc 方法，并返回空结果句柄。
 // 名称：FUN_00013dd8
 // 地址：0x13dd8
 // 组件：ec_manager_service

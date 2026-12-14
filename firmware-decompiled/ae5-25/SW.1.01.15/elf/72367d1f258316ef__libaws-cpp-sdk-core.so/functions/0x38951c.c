@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StrPair::Empty、StrPair::GetStr 的调用。
+// 功能：返回内部 SetError 生成的错误文本缓冲区指针（尚未格式化时为空串）。
 // 名称：ErrorStr
 // 地址：0x38951c
 // 组件：libaws-cpp-sdk-core.so

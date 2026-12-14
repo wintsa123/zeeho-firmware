@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_frame_filename、avio_open2 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_get_frame_filename、avio_open2、av_log、avio_size、strlen，使用字符串 "Could not open file : %s "，并访问全局量 LAB_0004b8a8，根据条件分支处理。
 // 名称：FUN_0004b848
 // 地址：0x4b848
 // 组件：libavformat.so.56.15.102

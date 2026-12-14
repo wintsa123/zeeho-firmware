@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0x1e。
+// 功能：实现 av_timecode_adjust_ntsc_framenum2：处理相关业务逻辑；调用 FUN_0003e664、FUN_0003e3d0，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：av_timecode_adjust_ntsc_framenum2
 // 地址：0x3ca54
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_argv_expect、aws_byte_buf_init 的调用。
+// 功能：端点标准库函数 uriEncode：对字符串参数做 URI 百分号编码；入参 param_1、param_2、param_3、param_4，返回处理结果。
 // 名称：FUN_005528dc
 // 地址：0x5528dc
 // 组件：libaws-cpp-sdk-core.so

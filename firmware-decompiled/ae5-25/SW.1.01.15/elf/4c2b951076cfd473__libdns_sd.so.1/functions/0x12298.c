@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syslog、close 的调用。
+// 功能：实现 DNSServiceRefDeallocate：处理相关业务逻辑；调用 syslog、close、FUN_00011960、FUN_00011568、ConvertHeaderBytes，使用字符串 "dnssd_clientstub DNSServiceRefDeallocate call…"，根据条件分支处理，包含循环遍历。
 // 名称：DNSServiceRefDeallocate
 // 地址：0x12298
 // 组件：libdns_sd.so.1

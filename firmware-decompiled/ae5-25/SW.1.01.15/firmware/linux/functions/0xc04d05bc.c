@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockref_get、configfs_drop_dentry 的调用。
+// 功能：分离 configfs 目录中的属性条目：遍历 dirent，对属性类型项摘链、configfs_drop_dentry 并递减 dirent 引用，必要时释放名称与 fragment。
 // 名称：detach_attrs
 // 地址：0xc04d05bc
 // 组件：Linux

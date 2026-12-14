@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mutex_lock 的调用。
+// 功能：注册 hidraw 设备：分配 hidraw_dev，在 0..63 中寻找空闲 minor，创建 /dev/hidrawN，初始化等待队列并挂到 hid 设备。
 // 名称：hidraw_connect
 // 地址：0xc060c5f8
 // 组件：Linux

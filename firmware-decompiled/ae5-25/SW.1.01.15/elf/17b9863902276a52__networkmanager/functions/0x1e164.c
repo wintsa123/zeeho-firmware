@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::incStrong、std::__cxx11::string::_M_assign 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00017c9c、operator_new、FUN_0001ddd8、android::RefBase::incStrong、std::__cxx11::string::_M_assign，使用字符串 "WifiServiceImpl"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001e164
 // 地址：0x1e164
 // 组件：networkmanager

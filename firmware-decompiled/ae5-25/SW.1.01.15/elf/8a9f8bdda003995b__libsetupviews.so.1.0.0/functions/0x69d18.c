@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：QBasicAtomicInteger<int>::ref：以独占访问循环对原子整数自增，返回新值是否非零。
 // 名称：ref
 // 地址：0x69d18
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。
+// 功能：QWeakPointer 赋值：获取目标的 ExternalRefCountData 引用计数，替换旧弱引用并在需要时释放旧控制块。
 // 名称：assign<QObject>
 // 地址：0x8027a
 // 组件：libcfeasyconnect.so

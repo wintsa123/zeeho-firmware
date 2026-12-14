@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 ECVariant 中 std::string 载荷的 RTTI 类型信息。
 // 名称：type
 // 地址：0x4a4ac
 // 组件：libECSDKFramework.so

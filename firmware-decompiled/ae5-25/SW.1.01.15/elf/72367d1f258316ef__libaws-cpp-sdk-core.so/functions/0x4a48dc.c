@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：判断连接是否采用 cork 方式的托管 I/O
 // 名称：FUN_004a48dc
 // 地址：0x4a48dc
 // 组件：libaws-cpp-sdk-core.so

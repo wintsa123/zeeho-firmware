@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toString、QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418cd8be、QVariant::toString、FUN_4186e0ca、QVariant::~QVariant，使用字符串 "separator"，返回处理结果。
 // 名称：FUN_418cd944
 // 地址：0x418cd944
 // 组件：libQt5Widgets.so.5.3.2

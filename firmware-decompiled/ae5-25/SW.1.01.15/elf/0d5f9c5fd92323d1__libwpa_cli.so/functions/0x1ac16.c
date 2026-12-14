@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、fseek 的调用。
+// 功能：实现 os_readfile：处理相关业务逻辑；调用 fopen、fseek、ftell、malloc、fread，使用字符串 "rb"，根据条件分支处理，读写参数对象字段。
 // 名称：os_readfile
 // 地址：0x1ac16
 // 组件：libwpa_cli.so

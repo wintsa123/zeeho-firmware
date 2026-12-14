@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_queue_invalidate_tags），调用 blk_requeue_request。
+// 功能：使队列中所有活动标签请求失效：遍历活动标签链表，对每个请求清除标签并重新排队，随后恢复标签位图状态。
 // 名称：blk_queue_invalidate_tags
 // 地址：0xc051cae0
 // 组件：Linux

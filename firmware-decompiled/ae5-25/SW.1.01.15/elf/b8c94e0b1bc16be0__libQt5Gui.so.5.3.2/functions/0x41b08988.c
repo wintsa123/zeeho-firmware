@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::offset、png_create_write_struct 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QImage::offset、png_create_write_struct、png_set_error_fn、png_create_info_struct、png_destroy_write_struct，使用字符串 "1.6.37"，并访问全局量 LAB_41b0791c_1，根据条件分支处理。
 // 名称：FUN_41b08988
 // 地址：0x41b08988
 // 组件：libQt5Gui.so.5.3.2

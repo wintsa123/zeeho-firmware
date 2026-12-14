@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：按音频流标识（如 second/main）设置静音开关：创建 Volume 对象，按开关选择虚表 +0x44（静音）或 +0x48（取消静音）接口并记录失败日志。
 // 名称：muteAudio
 // 地址：0x423c8
 // 组件：libapis.so.1.0.0

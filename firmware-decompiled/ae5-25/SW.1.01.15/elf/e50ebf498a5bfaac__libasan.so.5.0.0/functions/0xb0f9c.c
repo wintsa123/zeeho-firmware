@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__asan_region_is_poisoned 的调用。
+// 功能：实现 __sanitizer_syscall_pre_impl_io_submit：设置、写入或发送数据；调用 CARRY4、FUN_000e833c、FUN_000dbd74、FUN_000e88fc、FUN_000dab68，操作全局量 LAB_000b10a2、LAB_000b110e，根据条件分支处理，包含循环遍历。
 // 名称：__sanitizer_syscall_pre_impl_io_submit
 // 地址：0xb0f9c
 // 组件：libasan.so.5.0.0

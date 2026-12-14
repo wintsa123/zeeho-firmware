@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、insert 的调用。
+// 功能：实现 threadSafeKeyInsert：设置、写入或发送数据；调用 Aws::S3::DefaultAsyncS3ExpressIdentityProvider::threadSafeKeyInsert、lock_guard、insert，读写参数对象字段，返回处理结果。
 // 名称：threadSafeKeyInsert
 // 地址：0x1ca516
 // 组件：libaws-cpp-sdk-s3.so

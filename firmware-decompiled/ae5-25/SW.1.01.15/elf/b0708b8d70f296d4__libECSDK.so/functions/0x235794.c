@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Unwind_GetTextRelBase、_Unwind_GetRegionStart 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 _Unwind_GetTextRelBase、_Unwind_GetRegionStart、_Unwind_GetDataRelBase、abort，根据条件分支处理，返回处理结果。
 // 名称：FUN_00235794
 // 地址：0x235794
 // 组件：libECSDK.so

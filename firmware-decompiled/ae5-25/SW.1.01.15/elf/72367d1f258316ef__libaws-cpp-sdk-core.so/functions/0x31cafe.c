@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_Delete 的调用。
+// 功能：用新节点替换父节点链表中指定旧节点：保留位置指针、调用删除释放旧节点并返回结果
 // 名称：cJSON_AS4CPP_ReplaceItemViaPointer
 // 地址：0x31cafe
 // 组件：libaws-cpp-sdk-core.so

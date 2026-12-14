@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qstrcmp、QApplication::focusWidget 的调用。
+// 功能：实现 nativeEvent：处理相关业务逻辑；调用 QWidget::nativeEvent、qstrcmp、QApplication::focusWidget，使用字符串 "FLIP"，根据条件分支处理，返回处理结果。
 // 名称：nativeEvent
 // 地址：0x418803ac
 // 组件：libQt5Widgets.so.5.3.2

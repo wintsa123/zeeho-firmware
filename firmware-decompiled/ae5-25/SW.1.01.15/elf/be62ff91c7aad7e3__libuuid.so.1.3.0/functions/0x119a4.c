@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000120a0、FUN_00012800。
+// 功能：实现 uuid_generate_md5：处理相关业务逻辑；调用 FUN_000120a0、FUN_00012800、FUN_000128b8、FUN_00011c18、FUN_00011ab4。
 // 名称：uuid_generate_md5
 // 地址：0x119a4
 // 组件：libuuid.so.1.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x314 处的操作。
+// 功能：设置逻辑块大小：写入 limits logical_block_size，并把物理块大小、最小 I/O 与对齐约束至少提升到逻辑块大小，保持限制一致。
 // 名称：blk_queue_logical_block_size
 // 地址：0xc051da10
 // 组件：Linux

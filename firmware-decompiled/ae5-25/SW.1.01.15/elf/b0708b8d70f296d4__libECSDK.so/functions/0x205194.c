@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、RSA_size 的调用。
+// 功能：实现 RSA_sign：转换、编码或序列化数据；调用 ERR_put_error、RSA_size、RSA_private_encrypt、OBJ_nid2obj、i2d_X509_SIG，使用字符串 "rsa_sign.c"，根据条件分支处理，返回处理结果。
 // 名称：RSA_sign
 // 地址：0x205194
 // 组件：libECSDK.so

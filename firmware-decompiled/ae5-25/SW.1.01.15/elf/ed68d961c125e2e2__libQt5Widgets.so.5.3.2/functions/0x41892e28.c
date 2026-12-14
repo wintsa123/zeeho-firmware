@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 window、windowHandle 的调用。
+// 功能：实现 activateWindow：处理相关业务逻辑；调用 QWidget::activateWindow、window、windowHandle、QWindow::requestActivate，根据条件分支处理，返回处理结果。
 // 名称：activateWindow
 // 地址：0x41892e28
 // 组件：libQt5Widgets.so.5.3.2

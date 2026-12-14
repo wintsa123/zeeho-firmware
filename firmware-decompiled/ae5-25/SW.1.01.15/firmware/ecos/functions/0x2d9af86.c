@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 != 0xff。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_ram_02d1c196、FUN_ram_02d1c212、FUN_ram_02d9dd8a、FUN_ram_02d9d62c，使用字符串 "get dec anchor fail "，并访问全局量 LAB_ram_02d9b04c，根据条件分支处理。
 // 名称：FUN_ram_02d9af86
 // 地址：0x2d9af86
 // 组件：eCos

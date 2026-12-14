@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kzfree、cfg80211_mlme_down 的调用。
+// 功能：实现 cfg80211_disconnect：清理、释放相关资源或注销对象；调用 kzfree、cfg80211_mlme_down、software_udf、cfg80211_mlme_deauth、FUN_00029060，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：cfg80211_disconnect
 // 地址：0x2a3b8
 // 组件：cfg80211.ko

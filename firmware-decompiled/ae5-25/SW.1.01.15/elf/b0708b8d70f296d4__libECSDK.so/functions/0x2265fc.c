@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ERR_put_error 的调用。
+// 功能：实现 CMS_set1_eContentType：设置、写入或发送数据；调用 OBJ_obj2nid、ERR_put_error、OBJ_dup、ASN1_OBJECT_free，使用字符串 "cms_lib.c"，并访问全局量 LAB_00226664，根据条件分支处理。
 // 名称：CMS_set1_eContentType
 // 地址：0x2265fc
 // 组件：libECSDK.so

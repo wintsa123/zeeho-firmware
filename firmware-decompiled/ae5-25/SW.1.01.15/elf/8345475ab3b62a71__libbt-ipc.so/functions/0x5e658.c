@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：发送已填好负载的 L2CAP 包：必要时补 ERTM 监视定时器并发送 ACL 帧，失败时释放预留缓冲。
 // 名称：l2cap_send_prepared
 // 地址：0x5e658
 // 组件：libbt-ipc.so

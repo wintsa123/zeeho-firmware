@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、tcflush 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 time、FUN_00023eac、FUN_00023edc、FUN_00023f24、tcflush，使用字符串 "[GOC-E] towrite : %d,written:%d %s"，并访问全局量 DAT_0013313c，根据条件分支处理。
 // 名称：FUN_00024198
 // 地址：0x24198
 // 组件：libGbtsDriver.so

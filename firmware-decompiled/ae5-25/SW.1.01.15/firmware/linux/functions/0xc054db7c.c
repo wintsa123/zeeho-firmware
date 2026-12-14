@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、__clk_lookup_subtree 的调用。
+// 功能：在单棵时钟子树中按名称查找 core：先对当前 core 的名称（*param_2）做 strcmp，匹配则返回该 core；否则沿 children 链表递归搜索每个子节点，命中返回对应 core，未找到返回 NULL。
 // 名称：__clk_lookup_subtree
 // 地址：0xc054db7c
 // 组件：Linux

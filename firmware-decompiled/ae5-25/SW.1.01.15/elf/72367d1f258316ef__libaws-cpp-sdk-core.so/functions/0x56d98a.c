@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_init 的调用。
+// 功能：执行外部命令并收集输出：断言分配器、选项和结果指针非空，初始化 0x800 字节动态缓冲区，用 popen 以读模式启动命令；循环 fgets 读取最多 2048 字节行并追加到缓冲区直到 feof，pclose 获取退出状态写入结果首字段；随后裁剪输出尾部空白，用剩余内容创建 aws_string 存入结果，最后安全清空缓冲区。
 // 名称：aws_run_command
 // 地址：0x56d98a
 // 组件：libaws-cpp-sdk-core.so

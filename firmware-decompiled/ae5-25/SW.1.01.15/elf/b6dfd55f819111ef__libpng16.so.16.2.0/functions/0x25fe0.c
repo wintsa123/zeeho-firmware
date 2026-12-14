@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_save_uint_16、png_warning 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_save_uint_16、png_warning、FUN_0002580a，使用字符串 "Ignoring attempt to write bKGD chunk out-of-r…"，并访问全局量 LAB_00026002，根据条件分支处理。
 // 名称：FUN_00025fe0
 // 地址：0x25fe0
 // 组件：libpng16.so.16.2.0

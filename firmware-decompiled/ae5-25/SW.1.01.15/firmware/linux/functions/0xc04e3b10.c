@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_short_read、fuse_invalidate_atime 的调用。
+// 功能：批量读页完成回调：成功且发生短读时调用 fuse_short_read 修正尾页，失效 atime，按结果设置页 uptodate/error 并解锁、递减页引用。
 // 名称：fuse_readpages_end
 // 地址：0xc04e3b10
 // 组件：Linux

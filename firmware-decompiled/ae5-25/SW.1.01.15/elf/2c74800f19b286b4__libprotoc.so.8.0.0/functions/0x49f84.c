@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateClear：清理、释放相关资源或注销对象；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateClear、google::protobuf::io::Printer::Print、$classname$::Clear、google::protobuf::io::Printer::Indent、google::protobuf::io::Printer::Outdent，使用字符串 "void $classname$:…
 // 名称：GenerateClear
 // 地址：0x49f84
 // 组件：libprotoc.so.8.0.0

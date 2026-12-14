@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 filesystem::__cxx11::path::_List::_Impl_deleter::operator、closedir 的调用。
+// 功能：实现 _M_pop_back_aux：处理相关业务逻辑；调用 operator_delete、filesystem::__cxx11::path::_List::_Impl_deleter::operator、closedir，根据条件分支处理，读写参数对象字段。
 // 名称：_M_pop_back_aux
 // 地址：0x41d1b7b4
 // 组件：libstdc++.so.6.0.28

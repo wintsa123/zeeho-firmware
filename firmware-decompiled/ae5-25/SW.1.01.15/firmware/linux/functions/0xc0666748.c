@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、HintPreloadData 的调用。
+// 功能：按给定长度裁剪 skb 头部：释放被裁掉的页面片段，调整首部指针与长度并更新汇总信息。
 // 名称：__pskb_trim_head
 // 地址：0xc0666748
 // 组件：Linux

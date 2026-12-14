@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的分配路径（usb_hcd_alloc_bandwidth），调用 usb_find_alt_setting、usb_ifnum_to_if、usb_altnum_to_altsetting。
+// 功能：USB 配置或接口变更时分配/释放带宽：检查 HCD 的 check_bandwidth 回调，遍历接口并通过 usb_find_alt_setting/usb_altnum_to_altsetting 找到备用设置，调用端点分配与释放回调。
 // 名称：usb_hcd_alloc_bandwidth
 // 地址：0xc05c0d44
 // 组件：Linux

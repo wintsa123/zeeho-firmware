@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、strncpy 的调用。
+// 功能：GPIO 字符设备 ioctl 分发：处理芯片信息查询、按索引查询线信息（回填 desc 状态）、创建 linehandle（linehandle_create）与创建 lineevent（gpiod_request、配置方向与中断标志、request_threaded_irq 挂 0xc05469cd 线程、anon_inode_getfile 返回 fd），均做用户态拷贝与失败回滚。
 // 名称：gpio_ioctl
 // 地址：0xc0547874
 // 组件：Linux

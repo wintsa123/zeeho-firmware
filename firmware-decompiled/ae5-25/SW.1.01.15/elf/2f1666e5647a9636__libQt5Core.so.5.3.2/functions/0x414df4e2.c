@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWaitCondition::wakeAll 的调用。
+// 功能：实现 release：清理、释放相关资源或注销对象；调用 QSemaphore::release、FUN_414de02c、QWaitCondition::wakeAll、FUN_414df438，读写参数对象字段，返回处理结果。
 // 名称：release
 // 地址：0x414df4e2
 // 组件：libQt5Core.so.5.3.2

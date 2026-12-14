@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00024d4c、FUN_0001fef0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00024d4c、FUN_0001fef0、FUN_0009bf00、FUN_0009ef9e、FUN_0009ef76，使用字符串 "The system is going down NOW!"，并访问全局量 DAT_000a7667。
 // 名称：FUN_00024dac
 // 地址：0x24dac
 // 组件：busybox

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：ptrace 停止任务：设置退出码与 siginfo，处理 group stop 参与、清理 jobctl 位，通知父进程后调度等待 tracer 继续。
 // 名称：ptrace_stop
 // 地址：0xc0425c60
 // 组件：Linux

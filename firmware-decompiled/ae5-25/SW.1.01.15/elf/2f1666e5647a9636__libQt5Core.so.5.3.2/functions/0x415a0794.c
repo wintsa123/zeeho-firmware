@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 this 分派处理分支。
+// 功能：实现 typeFlags：处理相关业务逻辑；调用 QMetaType::typeFlags、FUN_4159f700、FUN_4159fa20、FUN_4159f6ae、FUN_4159f6cc，按多分支选择处理路径，返回处理结果。
 // 名称：typeFlags
 // 地址：0x415a0794
 // 组件：libQt5Core.so.5.3.2

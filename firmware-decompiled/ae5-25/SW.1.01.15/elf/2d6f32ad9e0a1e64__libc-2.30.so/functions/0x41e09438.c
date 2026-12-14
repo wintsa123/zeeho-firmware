@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、socket 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、socket、coprocessor_movefromRt、access、builtin_strncpy，使用字符串 "last_type != 0"，并访问全局量 DAT_41e63510，根据条件分支处理。
 // 名称：FUN_41e09438
 // 地址：0x41e09438
 // 组件：libc-2.30.so

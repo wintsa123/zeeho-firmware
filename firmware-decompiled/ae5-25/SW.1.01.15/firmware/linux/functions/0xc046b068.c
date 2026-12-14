@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 force_page_cache_readahead、ondemand_readahead 的调用。
+// 功能：同步预读入口：根据 ra 状态与页标志选择 ondemand_readahead 或 force_page_cache_readahead。
 // 名称：page_cache_sync_readahead
 // 地址：0xc046b068
 // 组件：Linux

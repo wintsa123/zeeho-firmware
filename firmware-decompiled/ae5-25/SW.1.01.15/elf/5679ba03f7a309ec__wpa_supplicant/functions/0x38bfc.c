@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 memcmp、FUN_00020e90、FUN_00037792、FUN_000377ac、FUN_000379ac，使用字符串 "DPP: Outgoing TCP message"，并访问全局量 LAB_00038c1a，根据条件分支处理。
 // 名称：FUN_00038bfc
 // 地址：0x38bfc
 // 组件：wpa_supplicant

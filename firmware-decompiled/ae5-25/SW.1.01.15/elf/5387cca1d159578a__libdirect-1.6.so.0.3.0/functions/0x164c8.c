@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_map_iterate、direct_map_destroy 的调用。
+// 功能：实现 __D_conf_deinit：清理、释放相关资源或注销对象；调用 direct_map_iterate、direct_map_destroy，操作全局量 DAT_000354ec、LAB_000163e4_1，根据条件分支处理。
 // 名称：__D_conf_deinit
 // 地址：0x164c8
 // 组件：libdirect-1.6.so.0.3.0

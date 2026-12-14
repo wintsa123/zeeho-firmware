@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetInt32、std::_Rb_tree_increment 的调用。
+// 功能：实现 MergeFrom：复制、移动或整理数据；调用 google::protobuf::internal::ExtensionSet::MergeFrom、SetInt32、std::_Rb_tree_increment、SetInt64、SetUInt32，操作全局量 LAB_0002032c、LAB_0001fece，按多分支选择处理路径，包含循环遍历。
 // 名称：MergeFrom
 // 地址：0x1fe6c
 // 组件：libprotobuf-lite.so.8.0.0

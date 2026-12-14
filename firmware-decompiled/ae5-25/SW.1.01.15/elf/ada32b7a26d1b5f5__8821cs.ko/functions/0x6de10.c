@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdio_claim_host、sdio_memcpy_toio 的调用。
+// 功能：实现 rtw_sdio_raw_write：设置、写入或发送数据；调用 FUN_0006d95c、sdio_claim_host、sdio_memcpy_toio、sdio_writesb、sdio_writeb，使用字符串 "../sdk/wifi/drivers/rtl8821cs/os_dep/linux/sd…"，并访问全局量 LAB_0006dfd4，根据条件分支处理。
 // 名称：rtw_sdio_raw_write
 // 地址：0x6de10
 // 组件：8821cs.ko

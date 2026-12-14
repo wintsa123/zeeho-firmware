@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_key_delete 的调用。
+// 功能：实现 CRYPTO_THREAD_cleanup_local：清理、释放相关资源或注销对象；调用 pthread_key_delete，返回处理结果。
 // 名称：CRYPTO_THREAD_cleanup_local
 // 地址：0x150d90
 // 组件：libcrypto.so.1.1

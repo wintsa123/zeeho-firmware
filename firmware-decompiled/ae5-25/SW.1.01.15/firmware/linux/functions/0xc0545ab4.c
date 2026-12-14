@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的释放路径（devm_gpio_free），调用 devres_release、warn_slowpath_null。
+// 功能：释放设备托管的 GPIO 申请：调用 devres_release(dev, 释放回调 0xc05459dd, 匹配回调 0xc0545789, &gpio) 注销 devres 并释放 GPIO，失败时 warn_slowpath_null（drivers/gpio/devres.c:0x185）。
 // 名称：devm_gpio_free
 // 地址：0xc0545ab4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、__errno_location 的调用。
+// 功能：实现 hwmem_cache_invalidate：处理相关业务逻辑；调用 puts、ioctl、__errno_location、printf，使用字符串 "invalid gCachefd"，并访问全局量 DAT_0002a208，根据条件分支处理。
 // 名称：hwmem_cache_invalidate
 // 地址：0x17be8
 // 组件：libxosal.so

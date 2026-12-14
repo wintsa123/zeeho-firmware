@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_permission、capable 的调用。
+// 功能：创建设备/管道等特殊 inode：may_create 检查，S_ISCHR/S_ISBLK 等需 capable(CAP_MKNOD) 与 devcgroup_inode_mknod 校验，调用 dir->i_op->mknod，d_instantiate 并 fsnotify_create。
 // 名称：vfs_mknod
 // 地址：0xc049af20
 // 组件：Linux

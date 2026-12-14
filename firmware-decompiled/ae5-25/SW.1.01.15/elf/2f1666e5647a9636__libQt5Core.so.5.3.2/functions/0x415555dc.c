@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFile、resize 的调用。
+// 功能：实现 resize：处理相关业务逻辑；调用 QFile::resize、QFile，返回处理结果。
 // 名称：resize
 // 地址：0x415555dc
 // 组件：libQt5Core.so.5.3.2

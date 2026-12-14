@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00033724。
+// 功能：实现 CsrAbcspTxSlipMsgDelim：处理相关业务逻辑；调用 FUN_00033724，根据条件分支处理，返回处理结果。
 // 名称：CsrAbcspTxSlipMsgDelim
 // 地址：0x339d4
 // 组件：libGbtsDriver.so

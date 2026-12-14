@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfprintf 的调用。
+// 功能：实现 __fprintf_chk：处理相关业务逻辑；调用 FUN_000d9ddc、vfprintf，操作全局量 DAT_0015ea00、DAT_0015b3b0，根据条件分支处理。
 // 名称：__fprintf_chk
 // 地址：0x84e94
 // 组件：libasan.so.5.0.0

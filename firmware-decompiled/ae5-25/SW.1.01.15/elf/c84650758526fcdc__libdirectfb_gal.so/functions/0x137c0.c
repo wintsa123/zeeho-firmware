@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType 的调用。
+// 功能：实现 galFillRectangle：处理相关业务逻辑；调用 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType、checkConvert_valid_rectangle、_FillRectangles、_FlushPendingPrimitives，使用字符串 "galFillRectangle"，并访问全局量 LAB_00013812，根据条件分支处理。
 // 名称：galFillRectangle
 // 地址：0x137c0
 // 组件：libdirectfb_gal.so

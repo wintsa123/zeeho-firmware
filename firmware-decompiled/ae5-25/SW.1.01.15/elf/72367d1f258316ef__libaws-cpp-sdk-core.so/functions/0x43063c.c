@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_message_get_body_stream 的调用。
+// 功能：初始化 H1 响应编码消息：acquire body 流、保存校验状态，读取状态码并保证 0..999，格式化三位状态码和标准原因短语，按状态码计算 204/1xx/304 无体标志，调用头分帧校验后写入状态行与头块；失败时清理
 // 名称：aws_h1_encoder_message_init_from_response
 // 地址：0x43063c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、serio_queue_event 的调用。
+// 功能：serio 中断处理入口：关中断保护写入 serio 数据与标志，队列忙时直接调用事件回调，否则投递中断事件。
 // 名称：serio_interrupt
 // 地址：0xc05e3c54
 // 组件：Linux

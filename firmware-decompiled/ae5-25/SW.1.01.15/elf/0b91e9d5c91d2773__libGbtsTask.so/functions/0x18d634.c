@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdUtilSearchInstGetFromHandle、CsrBtSdSendSdSearchConfigCfm 的调用。
+// 功能：实现 CsrBtSdSearchConfigReqIdleState：查询、读取或获取所需数据；调用 CsrBtSdUtilSearchInstGetFromHandle、CsrBtSdSendSdSearchConfigCfm、__stack_chk_fail、CsrBtSdUtilGo2Idle，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSdSearchConfigReqIdleState
 // 地址：0x18d634
 // 组件：libGbtsTask.so

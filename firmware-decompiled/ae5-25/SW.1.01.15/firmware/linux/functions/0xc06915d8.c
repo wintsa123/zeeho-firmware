@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 iVar2 偏移 0xc 处的操作。
+// 功能：检查 ESN 模式序号溢出：32 位 wrap 时递增高位并同步状态。
 // 名称：xfrm_replay_overflow_esn
 // 地址：0xc06915d8
 // 组件：Linux

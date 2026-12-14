@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：按服务句柄范围发起特征发现：绑定连接并设置 30 秒超时，保存起始/结束句柄及回调，置状态 5 并驱动请求。
 // 名称：gatt_client_discover_characteristics_for_service
 // 地址：0x74158
 // 组件：libbt-ipc.so

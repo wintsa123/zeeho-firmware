@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_time、__mnt_want_write_file 的调用。
+// 功能：更新文件访问/修改时间：取 mnt_want_write_file，按 flags 调用 current_time 更新 mtime/ctime 或 atime 并 generic_update_time，失败回滚写计数；用于 read/write 后时间戳维护。
 // 名称：file_update_time
 // 地址：0xc04a2b80
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：发起 HFP 协议连接：按 profile 编号调用底层连接接口，非零返回值记错误日志并作为布尔结果返回。
 // 名称：BTIMPL_Connect_Profile_Hfp
 // 地址：0x39618
 // 组件：libbluetoothmodule.so

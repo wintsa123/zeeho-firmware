@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EntranceInfo_t 的调用。
+// 功能：释放 EntranceInfo_t 指针数组：反向逐个析构并释放元素内存。
 // 名称：FUN_41e9cf3e
 // 地址：0x41e9cf3e
 // 组件：libcomviews.so.1.0.0

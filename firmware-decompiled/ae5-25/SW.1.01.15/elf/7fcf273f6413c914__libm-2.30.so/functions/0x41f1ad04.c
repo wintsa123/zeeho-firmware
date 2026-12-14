@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 feraiseexcept、__y0f_finite 的调用。
+// 功能：实现 y0f：处理相关业务逻辑；调用 feraiseexcept、FUN_41f1b7b4、__y0f_finite，操作全局量 LAB_41f1ad38，根据条件分支处理，返回处理结果。
 // 名称：y0f
 // 地址：0x41f1ad04
 // 组件：libm-2.30.so

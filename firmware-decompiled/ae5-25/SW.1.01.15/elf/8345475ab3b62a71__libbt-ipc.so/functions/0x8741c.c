@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAgc_UpdateAgcThresholds、WebRtcAgc_CalculateGainTable 的调用。
+// 功能：设置模拟 AGC 配置：校验状态与模式、范围，更新门限并重算数字增益表。
 // 名称：WebRtcAgc_set_config
 // 地址：0x8741c
 // 组件：libbt-ipc.so

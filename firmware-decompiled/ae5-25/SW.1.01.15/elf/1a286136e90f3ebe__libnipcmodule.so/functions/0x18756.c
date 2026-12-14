@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::final 的调用。
+// 功能：IpcModulePlugin::final：若已创建 IpcModule 实例则调用 IpcModule::final 结束模块并返回0。
 // 名称：final
 // 地址：0x18756
 // 组件：libnipcmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_nbi_enable、printk 的调用。
+// 功能：实现 phydm_nbi_setting：处理相关业务逻辑；调用 phydm_nbi_enable、printk、phydm_find_fc、phydm_find_intf_distance、phydm_set_nbi_reg，使用字符串 "Don\'t care"，并访问全局量 LAB_000edac0，根据条件分支处理。
 // 名称：phydm_nbi_setting
 // 地址：0xed9f0
 // 组件：8733bs.ko

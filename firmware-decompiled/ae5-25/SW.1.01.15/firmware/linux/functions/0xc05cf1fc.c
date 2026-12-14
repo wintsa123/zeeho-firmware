@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_gadget_get_string 的调用。
+// 功能：在 composite 字符串表中按字符串 ID 查找并生成 USB 字符串描述符，未找到返回 -EINVAL。
 // 名称：lookup_string
 // 地址：0xc05cf1fc
 // 组件：Linux

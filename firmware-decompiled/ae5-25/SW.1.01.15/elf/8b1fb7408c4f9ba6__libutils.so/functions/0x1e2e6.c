@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 insertVectorAt：设置、写入或发送数据；调用 android::VectorImpl::insertVectorAt，操作全局量 LAB_0001b300，读写参数对象字段，返回处理结果。
 // 名称：insertVectorAt
 // 地址：0x1e2e6
 // 组件：libutils.so

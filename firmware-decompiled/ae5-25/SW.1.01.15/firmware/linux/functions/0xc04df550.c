@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的申请路径（__fuse_request_send），调用 software_udf、queue_request、init_wait_entry。
+// 功能：发送同步 FUSE 请求：检查连接、设置发送时间和状态、调用 queue_request 入队，再在请求 waitq 上等待完成；被信号打断时发送 INTERRUPT 请求并继续等待。
 // 名称：__fuse_request_send
 // 地址：0xc04df550
 // 组件：Linux

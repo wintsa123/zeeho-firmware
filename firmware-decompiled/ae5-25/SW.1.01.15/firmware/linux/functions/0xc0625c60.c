@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mmiocpy 的调用。
+// 功能：将 skb 首个 frag 的数据搬到线性区头部以支持 GRO：更新 frag 页偏移与大小，按需 memmove 复制或释放空 page，同步 linear 长度与 data_len。
 // 名称：gro_pull_from_frag0
 // 地址：0xc0625c60
 // 组件：Linux

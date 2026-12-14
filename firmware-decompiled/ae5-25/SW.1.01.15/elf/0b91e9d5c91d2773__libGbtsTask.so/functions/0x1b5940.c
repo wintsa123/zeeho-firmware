@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、sdc_service_attribute_req 的调用。
+// 功能：实现 CsrBtCmSdcAttrReqHandle：解析输入并执行相应处理流程；调用 CsrPmemAlloc、sdc_service_attribute_req、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSdcAttrReqHandle
 // 地址：0x1b5940
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、__memzero 的调用。
+// 功能：构造并发送diag响应：分配nlmsg，填充inet_diag_msg及inet_diag属性，加锁查询并返回消息。
 // 名称：inet_diag_handler_get_info
 // 地址：0xc0687948
 // 组件：Linux

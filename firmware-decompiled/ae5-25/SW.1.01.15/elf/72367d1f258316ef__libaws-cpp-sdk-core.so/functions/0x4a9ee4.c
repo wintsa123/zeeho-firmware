@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取连接当前剩余可接收的 early data 字节数
 // 名称：s2n_connection_get_remaining_early_data_size
 // 地址：0x4a9ee4
 // 组件：libaws-cpp-sdk-core.so

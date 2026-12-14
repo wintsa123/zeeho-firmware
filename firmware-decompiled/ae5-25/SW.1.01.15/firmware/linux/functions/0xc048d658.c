@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、get_pfnblock_flags_mask 的调用。
+// 功能：回滚一段页帧范围的迁移隔离：校验 pfn 按 1024 对齐，逐页块检测隔离标记并调用 unset_migratetype_isolate
 // 名称：undo_isolate_page_range
 // 地址：0xc048d658
 // 组件：Linux

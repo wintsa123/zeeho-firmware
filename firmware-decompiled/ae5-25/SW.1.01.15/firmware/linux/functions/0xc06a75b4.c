@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_walker_link、fib6_walk_continue 的调用。
+// 功能：启动或继续 FIB6 树遍历：挂接 walker 后调用 fib6_walk_continue，遍历结束时摘除。
 // 名称：fib6_walk
 // 地址：0xc06a75b4
 // 组件：Linux

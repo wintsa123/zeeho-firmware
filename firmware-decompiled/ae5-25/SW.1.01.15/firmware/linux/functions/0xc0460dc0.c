@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset、__msecs_to_jiffies 的调用。
+// 功能：尝试冻结任务：按用户态/内核态模式遍历任务调用 freeze_task，并计时检查超时未冻结任务与 workqueue 状态，打印失败信息，返回未冻结计数。
 // 名称：try_to_freeze_tasks
 // 地址：0xc0460dc0
 // 组件：Linux

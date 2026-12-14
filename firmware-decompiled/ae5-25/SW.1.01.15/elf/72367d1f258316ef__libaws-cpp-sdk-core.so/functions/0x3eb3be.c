@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：allocator_traits<StlAllocator<JsonView>> 的 construct 分支：在当前未初始化存储上用 placement new 以另一 JsonView 拷贝构造元素。
 // 名称：_S_construct<Aws::Crt::JsonView,Aws::Crt::JsonView>
 // 地址：0x3eb3be
 // 组件：libaws-cpp-sdk-core.so

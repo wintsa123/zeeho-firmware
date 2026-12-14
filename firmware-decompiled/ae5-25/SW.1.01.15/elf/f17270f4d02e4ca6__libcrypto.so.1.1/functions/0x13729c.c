@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RSA_PSS_PARAMS_new、ASN1_INTEGER_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 RSA_PSS_PARAMS_new、ASN1_INTEGER_new、ASN1_INTEGER_set、EVP_MD_type、X509_ALGOR_new，操作全局量 LAB_00137302，根据条件分支处理，返回处理结果。
 // 名称：FUN_0013729c
 // 地址：0x13729c
 // 组件：libcrypto.so.1.1

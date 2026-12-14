@@ -9,7 +9,7 @@
     "external": 79,
     "entries": 593,
     "functions": 514,
-    "unconfirmed": 169,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1779,9 +1779,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x187c8.c",
-      "sha256": "068d2d4a2af022eaa90a3f3c55c0781c2f5c69d43e869935d4767844bf9a416a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f26cb4026983fc8661a5fe0a1ac83d1f13fc307d9a0338d97caca31a3f21dd69",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_init、__aeabi_atexit；操作全局量 DAT_00043520、DAT_00043370"
     },
     {
       "address": "0x187fc",
@@ -1789,9 +1790,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x187fc.c",
-      "sha256": "b8befe7c01c59956aefc0dc4433f394ba0dc39b6a2ca376b7e4e822aefb919ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7fb36384f77f6e80eb6ebbea57436948ebb84c067257a140210f8978a1a8d430",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_init、__aeabi_atexit；操作全局量 DAT_00043540、DAT_00043370"
     },
     {
       "address": "0x18830",
@@ -1799,9 +1801,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18830.c",
-      "sha256": "406c422d3cf6839181a4226542b9a9cb307af9080db9f53f2b78f3ebcf492a58",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a55249b8834bbcb5972b7eb78cacbd1b770645b2956eb51d02688e3d5bf3a4e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_init、__aeabi_atexit；操作全局量 DAT_0004355c、DAT_00043370"
     },
     {
       "address": "0x18864",
@@ -1809,9 +1812,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18864.c",
-      "sha256": "8dfa78fdd34c44d3acc9d1f2d8980f6d78a63df57e7883551597aa3990e1c5b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45477b0dd47c42dd5e7c163c49e8f80313e92c103c3943c5875287115764edb7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_init、__aeabi_atexit；操作全局量 DAT_00043578、DAT_00043370"
     },
     {
       "address": "0x18898",
@@ -1819,9 +1823,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18898.c",
-      "sha256": "192a1ea1956d5f6df1b437db0381e71e10c2b083194357b9aac032ee72a8a3a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf45e2e5c9389895495f21b62bf25e85065a55c5e469851c59822ee4106189b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_init、__aeabi_atexit；操作全局量 DAT_000435dc、DAT_00043370"
     },
     {
       "address": "0x188cc",
@@ -1829,9 +1834,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x188cc.c",
-      "sha256": "a285a82a75879d33db04e19fea529e1afe37769176e6a887d69e0b8883a355c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e077403803e902b8b36d83ef75623263e2e703b284f1b1a6456be52a33f0e390",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_init、__aeabi_atexit；操作全局量 DAT_000435f8、DAT_00043370"
     },
     {
       "address": "0x18900",
@@ -1839,9 +1845,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18900.c",
-      "sha256": "95115d0865839ba678ee7a0188269c0a6b8bcc6ed5d45ac10524920bb4082113",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4c02bae0161e024ac969e6ad78d445cacbeb7bd83f4204389cc64cad8c7d97ee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_init、__aeabi_atexit；操作全局量 DAT_00043614、DAT_00043370"
     },
     {
       "address": "0x18934",
@@ -1849,9 +1856,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18934.c",
-      "sha256": "ca76405e6fa55289a396b6f35334c5e8153a9c9e96725a6aea8b2cea22b3e99b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ca8385d87e76023681d7774c5100eec9aaeeca5c7b4a92e9f587e327129db64",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_init、__aeabi_atexit；操作全局量 DAT_00043630、DAT_00043370"
     },
     {
       "address": "0x18968",
@@ -1859,9 +1867,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18968.c",
-      "sha256": "8d813e18b170b350b6b1552e68004cd0dabe89a7295b782c1f049e51be604c1e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8001718c669a78fb3f35f1f8d09ada85a7301b22291003eb5ef00d3481d7b9e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_init、__aeabi_atexit；操作全局量 DAT_00043650、DAT_00043370"
     },
     {
       "address": "0x1899c",
@@ -1869,9 +1878,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1899c.c",
-      "sha256": "d77fe94eef6175264713c870c0f9482c976321d2586f10dafe5b23450888b683",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1c4349885254668405fd3abd4e182f8bbe471b1a3d95b94f07c6f7bd44a9a2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __aeabi_atexit、pthread_mutex_init；操作全局量 DAT_00043370"
     },
     {
       "address": "0x189f0",
@@ -1967,9 +1977,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdc::init",
       "relative_path": "functions/0x18b2c.c",
-      "sha256": "dc21e612fe3624f6940c5f51cc80ae6c3450a745c6b190174f65c2b106896906",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "168e538c4dfa246c05f8e31b73d1ccbf864caf242f81b4ca503c51c184afebc1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdc::init、AUDIF_Get_Bsbuf_Base、AUDIF_Get_Bsbuf_Size；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x18b48",
@@ -1978,9 +1989,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdc::unInit",
       "relative_path": "functions/0x18b48.c",
-      "sha256": "5479e0c13bbf8f53e41357d8da14b98628654443b067840b7ad6cfd50b08f06e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "109334aabb55e6d5f8ea49a1b801f4c8f46c6e1215cf740122bbafd08ca41930",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdc::unInit、AUDIF_Free_Bsbuf_Virt；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18b68",
@@ -1989,9 +2001,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdc::write",
       "relative_path": "functions/0x18b68.c",
-      "sha256": "5e5cb5e2615c12857fe2a446f47ca59686e52e8d7d5892ece207846fa1c1db1e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82d59b529614bbe98871ba05ad9d20c414528c7eb73b827ce39703f725db04b8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdc::write、audioPrint；使用字符串 \"<3>[%s %s %s %d] ERR:\"；返回处理结果"
     },
     {
       "address": "0x18ba8",
@@ -2020,9 +2033,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdc::control",
       "relative_path": "functions/0x18bb8.c",
-      "sha256": "d646c025f30d7efba8b9bfe9e179ff17d9d798610072aca77ac98351da14fe23",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "74e1c8aa996c09ab0ef35965fdb1df8b863a5c1cb812d93f40c167828ac75b2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdc::control；操作全局量 LAB_00018264；返回处理结果"
     },
     {
       "address": "0x18bc4",
@@ -2031,9 +2045,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdc::read",
       "relative_path": "functions/0x18bc4.c",
-      "sha256": "296dabdcb18a8b2b06b9ef494d73705bbb36058d16e4a36add64f6257cf77cfa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce2614d3f19ed654979d1dd2b2ee9c4cb4ae8e7b5be49e396813e3ee9e6198e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdc::read、AudioSleep、AUDIF_Get_BarrierPtr、AUDIF_Get_DumpPtr、audioPrint；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x18d14",
@@ -2042,9 +2057,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdc::getConfig",
       "relative_path": "functions/0x18d14.c",
-      "sha256": "aec98e9ac10b9feb7ae8e9e4a12ff8805914cac00e9f9681357ba544064b821d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01310c217edbcb1a2ce426b5349309f1b3f843a834ece5d9078fde6bcbbd15d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdc::getConfig、audioPrint、exit；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x18d74",
@@ -2282,9 +2298,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdcWithAec::init",
       "relative_path": "functions/0x18f10.c",
-      "sha256": "3707cb68fad02a4645aa898132b9489857b56e0bc6cf5e9f4b5dc8ecfe12682b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ed1e522dd99382015c1100ec8300a7b7868277d7bf0711c3d867268e0ed37c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdcWithAec::init、audioPrint、AudioGetSysTimeMs、AUDIF_DpsCmd、AUDIF_Set_DumpPtr；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x19168",
@@ -2293,9 +2310,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdcWithAec::unInit",
       "relative_path": "functions/0x19168.c",
-      "sha256": "e8244cc9ca551e223f4f03403225f33ea81da5d669ae92ef7b6e3c9938ecb60e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3415d88024f04576de1f13a93d2816deb6da55ecc36381b0904f05d894538d7f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdcWithAec::unInit、AUDIF_CmdProcess、AUDIF_Clean_Audio_Buf、AUDIF_Free_Bsbuf_Virt；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x191c4",
@@ -2334,9 +2352,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdcWithAec::control",
       "relative_path": "functions/0x191dc.c",
-      "sha256": "a1a8a454f126c07b5467b5f777a7f428883d0dfbaa85809f4b781520470cd421",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d4be5c5edd2948c1ce84f5053e2c1967cf7e83390b8b1ae61e84839161c25ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdcWithAec::control；操作全局量 LAB_00018264；返回处理结果"
     },
     {
       "address": "0x191e8",
@@ -2345,9 +2364,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdcWithAec::write",
       "relative_path": "functions/0x191e8.c",
-      "sha256": "522b146336eb6f93178fcf5e62ead3c69ad8c278a41af57c459c9abb4080702d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee0ee0cbcc8a5229f36c9e3324529b000f389d544f7be8a9faf26470a530023f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdcWithAec::write、audioPrint、exit、memcpy、plf_cache_clean；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x192e0",
@@ -2356,9 +2376,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdcWithAec::getConfig",
       "relative_path": "functions/0x192e0.c",
-      "sha256": "676312d5a44563e8fab61f6ec93da3a915abc18cfe7e3f1cdd4d750b27585165",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a57d2c6236fda4dd5bdccbe37c613fd864ccae786b4f447a2358c25b9193a346",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdcWithAec::getConfig、audioPrint、exit；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x19358",
@@ -2367,9 +2388,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdcWithAec::getOutFreeSize",
       "relative_path": "functions/0x19358.c",
-      "sha256": "2de64b0fd83d14135dd507620b53015e5bce87c04b96d2dab4683ed40581c0fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b0009e0cf9da3774f5ae68f99da0d5cd75040c195bd9a364309d2304bccd9f06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdcWithAec::getOutFreeSize、AUDIF_Get_Bsbuf_Free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x19374",
@@ -2378,9 +2400,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdcWithAec::read",
       "relative_path": "functions/0x19374.c",
-      "sha256": "9f28a1bae09f2520b46dd5319b51686780be2c0b998066ead20b22ff856861d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bcaa67719f9a083f58398e3a525d2552e70770b7416473abc7a5312478f46ed9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdcWithAec::read、AUDIF_Get_Bsbuf_Used、audioPrint、AudioSleep、exit；使用字符串 \"<2>[%s %s %s %d] WRN:\"；根据条件分支处理"
     },
     {
       "address": "0x1950c",
@@ -2498,9 +2521,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdcWithRt::stop",
       "relative_path": "functions/0x195d8.c",
-      "sha256": "2873ee5d0e32e0b9fc802788b31bbe25d2e26179b4a510cd73149942d96cc95b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52cf1df8e7fb48a847c187a053fbdcd060f0b13923d12daffe9aa14b13bb2653",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdcWithRt::stop、AUDIF_CmdProcess、audioPrint；使用字符串 \"<2>[%s %s %s %d] WRN:\"；根据条件分支处理"
     },
     {
       "address": "0x1962c",
@@ -2509,9 +2533,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdcWithRt::init",
       "relative_path": "functions/0x1962c.c",
-      "sha256": "8eb5e8c20edb4e470f76ea324f2e0d8f62e6227d36c9f6b2982acb1cd0c8e710",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ebdec9f9d8a6d358f97f9d73b681be89c3c5834f9239d913ab5dc914742f687b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdcWithRt::init、PerformanceChecker::PerformanceChecker、audioPrint、PerformanceChecker::~PerformanceChecker、asGetChannelNumber；使用字符串 \"spaudif_8388/SpAdcwithRt.cpp\"；并访问全局量 LAB_0001986e"
     },
     {
       "address": "0x19be8",
@@ -2520,9 +2545,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdcWithRt::flush",
       "relative_path": "functions/0x19be8.c",
-      "sha256": "5c41164522a2d447a06c0b14dab4ba101d3d4add0ead172f8ecd87b8ac18db7a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21ab9d45d7cb8132e9d7adbf99148aff185a4cd22d2d0b7223cca636495b139f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdcWithRt::flush、AUDIF_CmdProcess、AUDIF_Clean_Audio_Buf、audioPrint、AUDIF_Set_DumpPtr；使用字符串 \"<2>[%s %s %s %d] WRN:\"；根据条件分支处理"
     },
     {
       "address": "0x19d1c",
@@ -2531,9 +2557,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdcWithRt::unInit",
       "relative_path": "functions/0x19d1c.c",
-      "sha256": "984225215d41ce0d97d807ea6e157a0fd324a7d1ba18b6e3a3ecd02f015af184",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f446c49a5e0450096bd3dc45a0649a67a84643acfbd34d35bcaef9bc60e3c6d6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdcWithRt::unInit、PerformanceChecker::PerformanceChecker、AUDIF_CmdProcess、AUDIF_Clean_Audio_Buf、AUDIF_Free_Bsbuf_Virt；使用字符串 \"spaudif_8388/SpAdcwithRt.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x19d84",
@@ -2542,9 +2569,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdcWithRt::getConfig",
       "relative_path": "functions/0x19d84.c",
-      "sha256": "6549d226943c7acd38700f9fa8b9116616c8466a4acfc36821dd477ced614b39",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "957928863d13a5333f6a92bd269efc4fe0f1532ce23ddcea07ca8e628db1562d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdcWithRt::getConfig、audioPrint、exit；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x19dfc",
@@ -2553,9 +2581,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAdcWithRt::read",
       "relative_path": "functions/0x19dfc.c",
-      "sha256": "80b3f10ba2ca4f88fa6f769f65a15428be7b67bad792e3309f5e742a77061c83",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44c56a99536a3436a862e4fd29ae97f3c0d3f519b65abf003990bc7b48453120",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAdcWithRt::read、audioPrint、AUDIF_CmdProcess、AUDIF_Get_DumpPtr、exit；使用字符串 \"<2>[%s %s %s %d] WRN:\"；并访问全局量 LAB_00019e10"
     },
     {
       "address": "0x1a188",
@@ -2673,9 +2702,10 @@
       "mode": "Thumb",
       "qualified_name": "SpAudSysController::control",
       "relative_path": "functions/0x1a320.c",
-      "sha256": "ed7ae3cfd7bda3a517651dea10d3da977cbab97c67ff98ab0a11627b9bb9c530",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a63a0e7bdb29b985aabe58883f637a145204ab198a1ad016382c03ea06cbfe6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpAudSysController::control、pthread_mutex_lock、audioPrint、AUDIF_AppCmd、AUDIF_GET_MPSIZE；使用字符串 \"<4>[%s %s %s %d] BUG:\"；并访问全局量 DAT_00043578"
     },
     {
       "address": "0x23c90",
@@ -2744,9 +2774,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHandsfree::init",
       "relative_path": "functions/0x23d70.c",
-      "sha256": "e22c706dfad680e544c8c7c475f4a33fc3a011bf49352aceafe2b52913d380d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b3fdba1f7e677ad0bde1db526a33d33ab8014a6af97251f088f6f23fd36f0164",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpHandsfree::init、audioPrint、AudioGetSysTimeMs、AUDIF_CmdProcess、AUDIF_Set_DumpPtr；使用字符串 \"<3>[%s %s %s %d] ERR:\"；并访问全局量 LAB_00023dde"
     },
     {
       "address": "0x23f48",
@@ -2755,9 +2786,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHandsfree::unInit",
       "relative_path": "functions/0x23f48.c",
-      "sha256": "0001de83d053e07b3bd1065c59ca682cb44d81a14301a7cffb21d99636d8b7a2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc09db2a05d59c60501565d2ea2277c37c925897f456a1d782230753def30be1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpHandsfree::unInit、AUDIF_CmdProcess、AUDIF_Clean_Audio_Buf、AUDIF_Free_Bsbuf_Virt；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x23f9c",
@@ -2796,9 +2828,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHandsfree::control",
       "relative_path": "functions/0x23fb4.c",
-      "sha256": "b29cfc866537233eb00e6288b3b9dcfdc2c33ca4cdbdabb233199089cd1fff25",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd523e67ebb84fd36edbb7ed8affa862e81456499d772e43940f4c4c68fee895",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpHandsfree::control；操作全局量 LAB_00018264；返回处理结果"
     },
     {
       "address": "0x23fc0",
@@ -2807,9 +2840,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHandsfree::read",
       "relative_path": "functions/0x23fc0.c",
-      "sha256": "5a49d8028b1cc822e11d2e00b97a03c57ea421d27c95643a902486312c551231",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5fdedb947d426559499b18720b659788f2c7f7aa141761655da43e69a5d4aed3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpHandsfree::read、audioPrint、exit、plf_cache_invalidate、memcpy；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x24078",
@@ -2818,9 +2852,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHandsfree::write",
       "relative_path": "functions/0x24078.c",
-      "sha256": "ed1e933ecdaa25a344f7b5b900ac8c562ad65fd67dffcaa3d806188a0044783a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "900b2b692babfdf51dc8f4cd218f5381f02682f5586fa548cc3a07000a64dd8d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpHandsfree::write、audioPrint、exit、memcpy、plf_cache_clean；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x24170",
@@ -2829,9 +2864,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHandsfree::getConfig",
       "relative_path": "functions/0x24170.c",
-      "sha256": "4deaa67c1643fbb9d2e3192f40bfbe845016bd9e4a6e9e62369508f28025501d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e4065edac578e36451f5e7e7900d075d272b3fee5b74f99bf322d3b2a4d311a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpHandsfree::getConfig、audioPrint、exit；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x241e8",
@@ -2840,9 +2876,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHandsfree::getOutFreeSize",
       "relative_path": "functions/0x241e8.c",
-      "sha256": "9a076f0a7db4267a22c8fcdb069b73cdd68c93f1c43acf02a1b5519a863e6500",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb30b82383c5b0588103855602f68fdf063062e00ee2d0075ddd7eead277512c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpHandsfree::getOutFreeSize、AUDIF_Get_Bsbuf_Free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x24204",
@@ -2950,9 +2987,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMainAudio::dumpDataStop",
       "relative_path": "functions/0x2435c.c",
-      "sha256": "74ddd396e9d695572a6b32eead4cae05edbcc7fc95b928ff4fbb78b854613d7e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ab9558fcbff336ac5153f1d08d6405333351fb77149618d243eccdfc4f5b727",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMainAudio::dumpDataStop、free、audioPrint、path；使用字符串 \"<2>[%s %s %s %d] WRN:\"；根据条件分支处理"
     },
     {
       "address": "0x243b4",
@@ -2961,9 +2999,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMainAudio::init",
       "relative_path": "functions/0x243b4.c",
-      "sha256": "b57da5230ed5ac20e3d4ca5542a6cdcb63de7a3ee27dc87384499a41c221d8e4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63f17f084616953b499f90c06c1d69063571a14b1f795e9d20f7fb703120e11b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMainAudio::init、PerformanceChecker::PerformanceChecker、audioPrint、AUDIF_CmdProcess、AUDIF_Set_DumpPtr；使用字符串 \"spaudif_8388/SpMainAudio.cpp\"；并访问全局量 LAB_00024574"
     },
     {
       "address": "0x2463c",
@@ -2972,9 +3011,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMainAudio::init",
       "relative_path": "functions/0x2463c.c",
-      "sha256": "6dc84a8b91f7b8751a32162f057e8615ec0359a4e1105c412d0327c75cf374d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ceffc007fefef2feb2dbe2c627951b90de3828ed490d74f9bcd77f73b86b278c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMainAudio::init、PerformanceChecker::PerformanceChecker、audioPrint、exit、param；使用字符串 \"spaudif_8388/SpMainAudio.cpp\"；并访问全局量 LAB_000249d4"
     },
     {
       "address": "0x24b44",
@@ -2983,9 +3023,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMainAudio::unInit",
       "relative_path": "functions/0x24b44.c",
-      "sha256": "91deed8ecbbb882a9923d4dc3ce62ad0d152e8bdab0845e9bc872be92cf67221",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0641f4f24c07729daa2ef5d3cf56d36216e5d9165775c309ff0ac6a573752e6c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMainAudio::unInit、PerformanceChecker::PerformanceChecker、AUDIF_CmdProcess、audioPrint、AUDIF_Clean_Audio_Buf；使用字符串 \"spaudif_8388/SpMainAudio.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x24c3c",
@@ -2994,9 +3035,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMainAudio::flush",
       "relative_path": "functions/0x24c3c.c",
-      "sha256": "fc4661f196fe856e279671ea8a9551a03112055c4776ba26fc5d43574dbf12b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c499bda5ecb071adbf505e2cbe4adb86e6ba0d713ff55e8527efb582ca362784",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMainAudio::flush、PerformanceChecker::PerformanceChecker、AUDIF_CmdProcess、audioPrint、AUDIF_Set_DumpPtr；使用字符串 \"spaudif_8388/SpMainAudio.cpp\"；并访问全局量 LAB_00024d60"
     },
     {
       "address": "0x24e90",
@@ -3015,9 +3057,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMainAudio::control",
       "relative_path": "functions/0x24e98.c",
-      "sha256": "09676f9172a00bb6422e4d8ee8f2bb8d15f6d3f5f61ff148951f7cdb558173bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5744e0fb98702042b092f7d841887932429409a05d21cd38cfba5360c32a20f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMainAudio::control；操作全局量 LAB_00018264；返回处理结果"
     },
     {
       "address": "0x24ea4",
@@ -3036,9 +3079,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMainAudio::dumpDataStart",
       "relative_path": "functions/0x24ed0.c",
-      "sha256": "fea951a095640db37ef95b706c1e52ad6cb19cb969185a2ded42c34a9354c8d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a83f2907e6d504d5b41afbf9385235fdd5282614bb9b9b9618386a1793d20c51",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMainAudio::dumpDataStart、strdup、audioPrint、path；使用字符串 \"/media/sda1/mainaudio.pcm\"；根据条件分支处理"
     },
     {
       "address": "0x24f6c",
@@ -3057,9 +3101,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMainAudio::getOutFreeSize",
       "relative_path": "functions/0x24fd4.c",
-      "sha256": "d27b5a33b5b411f719ceec70d8283371d846ff5428be15a1fa1d055162b6c306",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84d46a5bdd3b0bca76dc871c5ddcf09ac1daf71840a22cca2ff7c86a4eab317a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMainAudio::getOutFreeSize、AUDIF_Get_Bsbuf_Free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x24ff4",
@@ -3098,9 +3143,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMainAudio::write",
       "relative_path": "functions/0x25184.c",
-      "sha256": "46d7189f68643ff11ad5bcaae25dfea03b8d1fb61a8512b49c430caf7f2d4fe8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2de80c4182e615f0ccf2a4973ee260f424a22d782eb81fe63ffc1460da68bf17",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMainAudio::write、audioPrint、exit、memcpy、plf_cache_clean；使用字符串 \"<4>[%s %s %s %d] BUG:\"；并访问全局量 LAB_000252a2"
     },
     {
       "address": "0x25530",
@@ -3168,9 +3214,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMediaStream::init",
       "relative_path": "functions/0x255ec.c",
-      "sha256": "b1bc0a4796f5d1fc194a91faa91d3abb0feb8d5bf54efbefd69eb08f9e8266d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef6bc465e2cd377b263f959956893c10e60cac6886dc5cae5cb3fc059be614fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMediaStream::init、audioPrint、exit、AudioGetSysTimeMs、AUDIF_CmdProcess；使用字符串 \"<1>[%s %s %s %d] INF:\"；根据条件分支处理"
     },
     {
       "address": "0x25894",
@@ -3179,9 +3226,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMediaStream::unInit",
       "relative_path": "functions/0x25894.c",
-      "sha256": "539e73e765177872d1cfbe86c9bc0b0974cb7885f33b98374485776dab68a3e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cdef1f9067f38065291eff67e6579a7c5b6ffda7dff754092bf6978c4bca2cda",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMediaStream::unInit、AUDIF_CmdProcess、audioPrint、AUDIF_Clean_Audio_Buf、AUDIF_Free_Bsbuf_Virt；使用字符串 \"<2>[%s %s %s %d] WRN:\"；根据条件分支处理"
     },
     {
       "address": "0x25928",
@@ -3200,9 +3248,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMediaStream::control",
       "relative_path": "functions/0x25930.c",
-      "sha256": "c1b8892f77c6173e44fbee7414480b883ef1093f4ba1f4c38efdfbbffed736ed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2a77d4da14bed6cdeab4b64000f6676ca319c5dcd57075b1adaa633694a39692",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMediaStream::control；操作全局量 LAB_00018264；返回处理结果"
     },
     {
       "address": "0x2593c",
@@ -3221,9 +3270,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMediaStream::getOutFreeSize",
       "relative_path": "functions/0x2599c.c",
-      "sha256": "b587b020033cebc48c322a35eb5c4579f20cb8c7c8a7fa396705e28479035d9d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e984eedbcf2dd7faf725c23d2273147ef86483de2e7c07d1591795cea169afe8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMediaStream::getOutFreeSize、AUDIF_Get_Bsbuf_Free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x259b8",
@@ -3252,9 +3302,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMediaStream::write",
       "relative_path": "functions/0x25a64.c",
-      "sha256": "1cacad12f5ff6dc2a18ca71f67822b2d9946e3a9107b32f6c2f0de5b19cbbd2d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4095629dfdc4d4981475af7aadab608bfc15f2eea4ac27fb804c1770c314087c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpMediaStream::write、audioPrint、exit、memcpy、plf_cache_clean；使用字符串 \"<4>[%s %s %s %d] BUG:\"；并访问全局量 LAB_00025b2e"
     },
     {
       "address": "0x25d44",
@@ -3302,9 +3353,10 @@
       "mode": "Thumb",
       "qualified_name": "SpRiscFifo::unInit",
       "relative_path": "functions/0x25da8.c",
-      "sha256": "57048930a78b500d88c7ee1f55d9fa1df91feb86414c808d6cde087b3872fbb4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f01830b97abdbd24e6a1a8f493958ad535683b6546f2af963c30d45d0179f09f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpRiscFifo::unInit、audioPrint；使用字符串 \"<1>[%s %s %s %d] INF:\"；返回处理结果"
     },
     {
       "address": "0x25de8",
@@ -3353,9 +3405,10 @@
       "mode": "Thumb",
       "qualified_name": "SpRiscFifo::init",
       "relative_path": "functions/0x25e84.c",
-      "sha256": "2e6ceada55ab2fca26ca6c16089b7d600af8949803deff717f5c1ae70684b83a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a55df4b29766dfd0a7b79256cd5ae50c0b432f9b4ca3ef043f02b34fe315d64",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpRiscFifo::init、audioPrint、AudioGetSysTimeMs、AUDIF_SoundEffectCmd、exit；使用字符串 \"<1>[%s %s %s %d] INF:\"；根据条件分支处理"
     },
     {
       "address": "0x25f60",
@@ -3364,9 +3417,10 @@
       "mode": "Thumb",
       "qualified_name": "SpRiscFifo::control",
       "relative_path": "functions/0x25f60.c",
-      "sha256": "12523ef3c8b0b695dce26cedc9f5e557cf7613330dbbd3626adc1ed127d44538",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9fa728ac2f3d18ad875f6bf86c079cee1ea1e2a04659584332050cec1b2f3916",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpRiscFifo::control；操作全局量 LAB_00018264；返回处理结果"
     },
     {
       "address": "0x25f6c",
@@ -3375,9 +3429,10 @@
       "mode": "Thumb",
       "qualified_name": "SpRiscFifo::dumpDataStart",
       "relative_path": "functions/0x25f6c.c",
-      "sha256": "ca8e84c50f891b68bfb19d64ab3852339d92b1f26ea684540dc5666954f9c811",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3e0e3fc37cd87ac4eb3428651900add5735fa7c7da497af3b520f33e8fcdf3a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpRiscFifo::dumpDataStart、AudioAutoDump::resume、audioPrint；使用字符串 \"<1>[%s %s %s %d] INF:\"；返回处理结果"
     },
     {
       "address": "0x25fb0",
@@ -3386,9 +3441,10 @@
       "mode": "Thumb",
       "qualified_name": "SpRiscFifo::dumpDataStop",
       "relative_path": "functions/0x25fb0.c",
-      "sha256": "e592d406c6c3a0b38e09d3287affc279efd1ec6ac87e20cf1f767595e1fae3aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "273889019065b52bc8c826d5811934ce61b605e816f52d8e1b16649ddf0978ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpRiscFifo::dumpDataStop、AudioAutoDump::suspend、audioPrint；使用字符串 \"<1>[%s %s %s %d] INF:\"；返回处理结果"
     },
     {
       "address": "0x25ff4",
@@ -3407,9 +3463,10 @@
       "mode": "Thumb",
       "qualified_name": "SpRiscFifo::write",
       "relative_path": "functions/0x26054.c",
-      "sha256": "4be4451becbafe062860568a17647a910dbc3beadd115c03bf9cd08ddfc07a7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d4592a620abb9c7bc32575ffe38d4ca274db6e39a46cbe39e1a7ea9b6ca9879",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpRiscFifo::write、AudioAutoDump::write、audioPrint、exit、AudioSleep；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x260d4",
@@ -3497,9 +3554,10 @@
       "mode": "Thumb",
       "qualified_name": "SpRiscSound::init",
       "relative_path": "functions/0x261f8.c",
-      "sha256": "062596eafda4ed3a023fe315f56326e74e313e1a48ed5943e18955f4b1afa7c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18789cd1c5f402878a0dbaa8af0b01d5c393511052bcf0e616cb3098203038c7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpRiscSound::init、audioPrint、AudioGetSysTimeMs、AUDIF_SoundEffectCmd、exit；使用字符串 \"<1>[%s %s %s %d] INF:\"；根据条件分支处理"
     },
     {
       "address": "0x262ec",
@@ -3508,9 +3566,10 @@
       "mode": "Thumb",
       "qualified_name": "SpRiscSound::unInit",
       "relative_path": "functions/0x262ec.c",
-      "sha256": "4872a8154f62fa5b9d10ed223f7d2bb9ea4b3ec1ef30669c1f3b74889a3e8937",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bda843d3faff41cec7ee9790c162217cf45936087e396e95e469006271ce1a62",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpRiscSound::unInit、AUDIF_Free_Bsbuf_Virt；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x2630c",
@@ -3539,9 +3598,10 @@
       "mode": "Thumb",
       "qualified_name": "SpRiscSound::control",
       "relative_path": "functions/0x2631c.c",
-      "sha256": "bd435db06549a6cf9fd90e4b39045f71589f97c2b5103b1705897cdfc7a8e36f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a4d0ff3dff86919d18732c436917a1231580e1ee6ca907154438c6d33adb9eb7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpRiscSound::control；操作全局量 LAB_00018264；返回处理结果"
     },
     {
       "address": "0x26328",
@@ -3560,9 +3620,10 @@
       "mode": "Thumb",
       "qualified_name": "SpRiscSound::write",
       "relative_path": "functions/0x26384.c",
-      "sha256": "afd3daa82c3eb4ebda574a2f2549fe130e057a855c452b289260ca986bee508d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9355ee7a85ebbbc3eb5069576be299e144dbd753cee65ffdf82c6b7371b314c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpRiscSound::write、audioPrint、exit、AudioSleep、memcpy；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x26400",
@@ -3571,9 +3632,10 @@
       "mode": "Thumb",
       "qualified_name": "SpRiscSound::read",
       "relative_path": "functions/0x26400.c",
-      "sha256": "8b1ac2d392ffeb48daa2132962d95c397014bb7ca432e9fb9ae0166d62c755c8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54f23f555c1e383c1b0e92ce03a314e81d8cd5e6ef754692dc731355620860aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpRiscSound::read、AUDIF_Get_Bsbuf_Used、AudioSleep、AUDIF_Get_BarrierPtr、AUDIF_Get_DumpPtr；使用字符串 \"<3>[%s %s %s %d] ERR:\"；并访问全局量 LAB_00026424"
     },
     {
       "address": "0x26568",
@@ -3621,9 +3683,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::configMixer",
       "relative_path": "functions/0x26718.c",
-      "sha256": "37d587f0b26afc358310ad45c7927fbf71b9c0360c72ef480524ee0af2cfe7b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef1502b453fbfa7f18b5786372b8836c2d9c480ddf396f24da557afe3bc56ffb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::configMixer；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x26724",
@@ -3652,9 +3715,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::read",
       "relative_path": "functions/0x26798.c",
-      "sha256": "51d095d69293ab9d2c0991215e255a0fbf8abffea98120bf59cd4a22c929a34f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a4cea8e3615bd5d48da4c2d3ec2c4209c8b779cfd9fdf77e7e21bd69609f34e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::read、audioPrint、exit；使用字符串 \"<3>[%s %s %s %d] ERR:\"；返回处理结果"
     },
     {
       "address": "0x267fc",
@@ -3663,9 +3727,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::init",
       "relative_path": "functions/0x267fc.c",
-      "sha256": "b10d6a093ba66e3628e77ca6889a1e7fdefbe92808c4fe36779c9ac009cb5193",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "85deeb35f310a34e173904dd5552e5278b52a1341d7a5255da4b811f40a0645c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::init、audioPrint、AudioGetSysTimeMs、AUDIF_Set_DumpPtr、AUDIF_Set_BarrierPtr；使用字符串 \"<1>[%s %s %s %d] INF:\"；根据条件分支处理"
     },
     {
       "address": "0x268ec",
@@ -3684,9 +3749,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::control",
       "relative_path": "functions/0x268f4.c",
-      "sha256": "24540d1477bfe68a6987b04c994e83aee54cbd17c0744890ff37f88ae62425a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "03fe26ac6c923134a42b5acfd1447be321c3ec838fa81eae6e6acf90bb04a841",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::control；操作全局量 LAB_00018264；返回处理结果"
     },
     {
       "address": "0x26900",
@@ -3695,9 +3761,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::init",
       "relative_path": "functions/0x26900.c",
-      "sha256": "3dc342595adbb0ef348db75ca438777059b5a9b0eb21af5755afbd1768dfaa35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06db7e4aec2b0207df958a8c62dd7c356d3d609a27326138dead0db37dba18ee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::init、PerformanceChecker::PerformanceChecker、audioPrint、exit、AUDTrkMgr_Track_Create；使用字符串 \"spaudif_8388/SpSnd.cpp\"；并访问全局量 DAT_0002fae4"
     },
     {
       "address": "0x26b7c",
@@ -3706,9 +3773,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::write",
       "relative_path": "functions/0x26b7c.c",
-      "sha256": "f669afbf3ecd3d9d51b2f57797145162ceef51f9fd6f0622767456390ca2df7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "79ae429dffaf6a4e1efbea2c78bd2a95206a668ccadaa57dba0c214ad0e4cc63",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::write、AUDTrkMgr_Set_DumpPtr；返回处理结果"
     },
     {
       "address": "0x26b8c",
@@ -3717,9 +3785,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::getFreeSize",
       "relative_path": "functions/0x26b8c.c",
-      "sha256": "b849c745bb3125cec0c243a53a6f5002761f7bfe266e3f97e8090cc5dca1610a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1758b4f4df8e70de8626365cc7edc67406b6a3135aeb077cfef9bf2679a8a3fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::getFreeSize；操作全局量 LAB_00018100；返回处理结果"
     },
     {
       "address": "0x26b94",
@@ -3728,9 +3797,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::dumpDataStart",
       "relative_path": "functions/0x26b94.c",
-      "sha256": "ebde252ff58fcdb54f2f30c2ac63d9197f6f308f482a441cc18b68424f52c1e1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "38cd547cace9b946ab7955bb09fa53b0213a35bbc2619e9add82ac3d00312f8a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::dumpDataStart、AudioAutoDump::resume、audioPrint；使用字符串 \"<1>[%s %s %s %d] INF:\"；返回处理结果"
     },
     {
       "address": "0x26bdc",
@@ -3739,9 +3809,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::dumpDataStop",
       "relative_path": "functions/0x26bdc.c",
-      "sha256": "63b1db3e955b8102ed06c3c66dd344d3386a3b80b7f55fd2b695e902d5115a9e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43edc0824a0f99790bc7a61fa228ee2ad2aa90a70dbad81f5d3b145afbc08d83",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::dumpDataStop、AudioAutoDump::suspend、audioPrint；使用字符串 \"<1>[%s %s %s %d] INF:\"；返回处理结果"
     },
     {
       "address": "0x26c24",
@@ -3750,9 +3821,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::getConfig",
       "relative_path": "functions/0x26c24.c",
-      "sha256": "54a429ede843a4a30d4de91c5f4ddb3dc871a1ce8a2e796e91749737c36715bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9317a8999a84b6eabeff8225cf8419b5b0a8036a524a141f7ebd940c47b2da1b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::getConfig、audioPrint、exit；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x26c84",
@@ -3761,9 +3833,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::unInit",
       "relative_path": "functions/0x26c84.c",
-      "sha256": "e7bba8b877cefb02b0fc5d99ab052aa4242de63046916f566532704eba224388",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ea9b592acc50ddbaeb3bb4e2a54ffd17f0b5e0862106a41299b80fdd4ea672a6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::unInit、audioPrint、AUDIF_Clean_Audio_Buf、AUDIF_Free_Bsbuf_Virt；使用字符串 \"<1>[%s %s %s %d] INF:\"；根据条件分支处理"
     },
     {
       "address": "0x26d18",
@@ -3772,9 +3845,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::getOutFreeSize",
       "relative_path": "functions/0x26d18.c",
-      "sha256": "142f8ae0cfee322149fe4162cd1909223f107337cde97f74dab9882dd1bda859",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "11b746b1895cbd51243ce3f1360f35a221a2bd4ddfbcd573b3749cb70f232558",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::getOutFreeSize、AUDIF_Get_Bsbuf_Free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x26d34",
@@ -3783,9 +3857,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::write",
       "relative_path": "functions/0x26d34.c",
-      "sha256": "6b6919a866c9f0ef087b7bf470b0a1e44334e4160d60d76395ea60c2f6a92fb9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d0d443d37c15c34111bd20011e90ba8e07b9ccbb9d9a26f0b997a9638b56f95c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::write、audioPrint、exit、AudioAutoDump::write、AUDIF_Get_Bsbuf_Free；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x26e4c",
@@ -3794,9 +3869,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSnd::unInit",
       "relative_path": "functions/0x26e4c.c",
-      "sha256": "c9d1bd53960868ca26f3fcb113174da3bab8000885cef01bfe325955b0955d3f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bbf4f3415c4c8530f3fb2f4bf9e3b97797fee84551ce9c1d3401e43ba82d3efd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SpSnd::unInit、AUDTrkMgr_Track_Destroy、ShareMemory::~ShareMemory、operator_delete、audioPrint；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x26eb0",
@@ -3823,9 +3899,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x26fb4.c",
-      "sha256": "e4368768010617c36b8ce14e94bfaa475e39fdc3bc0eb506e4b60db481724d6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4eeeceb2e3788e6fe634fdf0642138f0cf34509a3684b8ac4b6de4e70abd8e0f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 calloc、audioPrint、ioctl、mem、free；使用字符串 \"<3>[%s %s %s %d] ERR:\"；并访问全局量 DAT_00043430"
     },
     {
       "address": "0x27078",
@@ -3833,9 +3910,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27078.c",
-      "sha256": "9407a1b273681838c17714b40dd6007c359852156a8691ce28e31a8028939f18",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d33b67d0fa3ab386ef0fa5799b6e9c5c4812f1e8b4a0ea02d435bccd54ff434a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 calloc、audioPrint、ioctl、mem、free；使用字符串 \"<3>[%s %s %s %d] ERR:\"；并访问全局量 DAT_00043430"
     },
     {
       "address": "0x2713c",
@@ -3843,9 +3921,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2713c.c",
-      "sha256": "eb04535599a94db263b646aff4168e7d2adcd43ead103de58a6b848e8bd8d181",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3eec9830267c568b19102232627d75de2eaf35d248f1e547e6345b99c85b04e1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ioctl、audioPrint、mem、free；使用字符串 \"<3>[%s %s %s %d] ERR:\"；并访问全局量 DAT_00043430"
     },
     {
       "address": "0x271b4",
@@ -3853,9 +3932,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x271b4.c",
-      "sha256": "6d53d33d374864034352984381e0a73232bcf044f33142d52e3f78784252fa09",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "00f78ce8b481b402dd03fce1cdc66a69e381594c79926afcab1d218bd0746589",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open、audioPrint、close；使用字符串 \"/dev/chunkmem\"；并访问全局量 DAT_00043430"
     },
     {
       "address": "0x272d0",
@@ -3863,9 +3943,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x272d0.c",
-      "sha256": "a3548eff48f313209a5347066d4092a914195733b7292828bb6b2e4a833f3add",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f74bd6b349e1627ffb20974c6abe977fa770e69ac5587718f0d5521ef74bac64",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 close；操作全局量 DAT_00043430、DAT_00043434；根据条件分支处理"
     },
     {
       "address": "0x27320",
@@ -3873,9 +3954,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27320.c",
-      "sha256": "fb83a0b77bb203a59008b58db3e2fb7db78e5add692a1bd62ed5c0c9c2e1eb56",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "891aca58b4753f44892c8a8dc9434e358a82bf2f0d98a3418dd5326016b4d8b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getpagesize、mmap；操作全局量 DAT_00043434；根据条件分支处理"
     },
     {
       "address": "0x27364",
@@ -3883,9 +3965,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27364.c",
-      "sha256": "860eb1d36a6de7431d924ec0a41d08eca4df39a957f89757f4c8772c67929503",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "559fbdb26c2168df1b18fb67b390a8daefe3e38cef75dcae2a02bf9be7d9615b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getpagesize、munmap、audioPrint、x、d；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x273d0",
@@ -3893,9 +3976,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x273d0.c",
-      "sha256": "95bad067683e0dbe57dab398b0a696d96f6204b30e2f9e120d7cfc5eb82d426e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ba2ae7c70adeff8b4499fb4146e0778a39e31adc86e78b7d70cd47b4e60de8f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audioPrint、ioctl、failed；使用字符串 \"<3>[%s %s %s %d] ERR:\"；并访问全局量 DAT_00043438"
     },
     {
       "address": "0x2746c",
@@ -3903,9 +3987,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2746c.c",
-      "sha256": "82a85efb53e2a35b1b47308da252c92df3eb10ad73f29096a36216bd4ace5888",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d0ce1da95b1e944060f5548d8cfe53dd1c4a1eb3b2661f80637bf88029c1937b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audioPrint、ioctl、failed；使用字符串 \"<3>[%s %s %s %d] ERR:\"；并访问全局量 DAT_00043438"
     },
     {
       "address": "0x27508",
@@ -3913,9 +3998,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27508.c",
-      "sha256": "bb921b661c35d7cbfcb398cdc0e5da230e3b983e87a3b971d123897505aa174a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f924dbf8fdf22e91a5036106589145f65839f82eda255db690fa476b8f59f9be",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 puts；使用字符串 \"Impossible Error\"；返回处理结果"
     },
     {
       "address": "0x2751c",
@@ -3923,9 +4009,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2751c.c",
-      "sha256": "cff274287af6cd30ba546cf2633cb626ffab9d993f440b59c3d5fe49cb83f485",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0971b2c9f39c36c4c375dcfcc1234f3e753a6e4744728238e0879e3c8c8a43b0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf；使用字符串 \"[%s] \"；根据条件分支处理"
     },
     {
       "address": "0x27544",
@@ -3933,9 +4020,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27544.c",
-      "sha256": "e9320e01ede4a2e3814be27d5173c07df97c3136e55fbe0a6fdccbfc3b2260e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e904ad2863951c623797bb5f7673b9bfdd3b1aa996b21b33857b1447b1f270e6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 puts；使用字符串 \"Impossible Error\"；返回处理结果"
     },
     {
       "address": "0x27558",
@@ -3943,9 +4031,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27558.c",
-      "sha256": "a32758b0b2541e30a94c719c9a88450f1e286001208339ff0e38f80a37aa3fef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99729baaf3332c91db87a9d953856e2742db72da1fbba1b37ca335ee764c5130",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x275b4",
@@ -3953,9 +4042,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x275b4.c",
-      "sha256": "48a17c9eed7a955340af5601bd9981582aa02c99716e77ec8c8267efdd90a594",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57b225163389a8a784e815c00c690b66b452fcc20688d0ce53c1f25ef8c69283",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _FS_GetOneFromPool、plf_mem_noncache_alloc、puts；使用字符串 \"alloc plf mem failed\"；根据条件分支处理"
     },
     {
       "address": "0x27618",
@@ -3963,9 +4053,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27618.c",
-      "sha256": "ff8849fedf5e8afb13f7ebc514dde96dc4e81e852bb6ecb27d6fefb0edca83fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "865349d2ab336e6ed22837a265bbc8faeac00ecf403f6867c9645a6edd85abe4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 plf_mem_free；操作全局量 LAB_00027652、DAT_0004351c；根据条件分支处理"
     },
     {
       "address": "0x27678",
@@ -3973,9 +4064,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27678.c",
-      "sha256": "24e1fc57ca9d0230265a99150becace808a860b98affadc328dd6430d9da1379",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5713498e0aaadfe6d22fad022f6f9c8316a88e8d1cbc874799742ce798f016e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _FS_GetOneFromPool、plf_mem_free、plf_mem_noncache_alloc；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x27714",
@@ -3983,9 +4075,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27714.c",
-      "sha256": "15ef87d498a6e2fed50c8313e2b982d69cf392d52720d682cfdff57f172a46d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49f5c6cc43607a7264b7b03ae909683a72a391397de28d6e3575648c006930fc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、open、printf、_FS_OpenFileHandle；使用字符串 \"[FS ERR]FS_Open ERR\"；按多分支选择处理路径"
     },
     {
       "address": "0x27804",
@@ -4011,9 +4104,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27840.c",
-      "sha256": "7a991b8434f1c9d9fba7a7a4151d66095bfad3c639b16733259feced7979918a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "094e6986ec0a05ffd7c2fd17dff26c75730831a386f76ae8b79801656a9d2dd0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、puts、FS_Seek；使用字符串 \"[%s] \"；根据条件分支处理"
     },
     {
       "address": "0x27890",
@@ -4021,9 +4115,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27890.c",
-      "sha256": "315a799fc42e809f5e4720345a8bd302e4093960db28b57da6caf6efb7b824d2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "150a9f39e9af11749f9bd8a84a149d41760dfdb150aaf01f1ea794c16d8f15f8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _FS_GetFileTempReadBuffer、printf、GL_MemAllocAlignedB、read；使用字符串 \"[FS ERR] Call GL_MemAllocAlignedB() Fail at %…\"；根据条件分支处理"
     },
     {
       "address": "0x278ec",
@@ -4031,9 +4126,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x278ec.c",
-      "sha256": "a7aeb35432745f071fda31cd128ea1f66237fe04f4eaaea83ef9b9564614fcfc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fcc6b2985acf6dc67886a87000d4fc2f8db2ea24181c6275e96311d5c03386e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、puts、FS_Read；使用字符串 \"[%s] \"；根据条件分支处理"
     },
     {
       "address": "0x27934",
@@ -4041,9 +4137,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27934.c",
-      "sha256": "9cff9f5c7b0eac5d424b3875c296716c9e3e181597614f23f06e6a62f5a32121",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1cceef6cd690132b7a810e4920e7c7555b3ddad2f82437c901c615293f129b10",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fsync、_FS_CloseFileHandle、close；返回处理结果"
     },
     {
       "address": "0x2794c",
@@ -4051,9 +4148,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2794c.c",
-      "sha256": "efc63d6c612f8bd1c4cf9a8ec99866ad9116fbde9f53b9aff7850f2eafe659a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b657003ad8cb5684f2654b63ad83817940b4f9e639a872e87641e70d03afa4df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、puts、FS_Close；使用字符串 \"[%s] \"；根据条件分支处理"
     },
     {
       "address": "0x2798c",
@@ -4061,9 +4159,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2798c.c",
-      "sha256": "e01c381dce3ff3312ad907f6eb4b82e37fc05031af3af6e5be7f4946a31489d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f085bafdeedc2e61f252e703b9ec9f3dd877a826daa20e2a5e2a55abac61b4fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __fxstat、printf；使用字符串 \"[FS ERR]FS_Fstat ERR\"；根据条件分支处理"
     },
     {
       "address": "0x279b8",
@@ -4071,9 +4170,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x279b8.c",
-      "sha256": "b20e8ff15c00736b58471ae7e4805a56a3e4f3130e5cc3d34eaa88da5816e59f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0dc17bed61c4f5f6d3209ed256b48b8d25bb6f7cb471b45fc19e846fb052fc25",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、FS_Fstat；使用字符串 \"[%s] \"；根据条件分支处理"
     },
     {
       "address": "0x279f8",
@@ -4081,9 +4181,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x279f8.c",
-      "sha256": "c81786be4f44cecf333f08b4612ded2f709d2735eef3c168cf2d74aba8aabf37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "352399afa8e9155f17f8922200672cabf34b58e03788e76cab516da51640b4dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 puts、write；使用字符串 \"convert virt failed\"；根据条件分支处理"
     },
     {
       "address": "0x27a14",
@@ -4091,9 +4192,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27a14.c",
-      "sha256": "566a34faaf160c5f9e8efa3516f0f3ed9ee6de3912fc61028108906652a6bee5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f281be7b83315f8f49867920a93e77449db71345c999ae642702533572f42831",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、puts、plf_mem_phys2virt、FS_Write；使用字符串 \"[%s] \"；根据条件分支处理"
     },
     {
       "address": "0x27a64",
@@ -4101,9 +4203,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27a64.c",
-      "sha256": "b5a253ed46a1f386abf014fe720169ffdfe59a523db9edc225efb37e21fe3438",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "29f095c14313f8139172563ddbf935a257074813e300465f4c02ab4cdda1b1e4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、__fxstat；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x27a90",
@@ -4111,9 +4214,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27a90.c",
-      "sha256": "6c44bd3950b2287c38d33b2a97fea63d260cdbcf2f77a1cbbd76f820e9e7e0ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "262ce5b1447fad5fecc2b3bf0267db3bff14427752c70f3b68a27361f1e3fcc6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、GetFileSize；使用字符串 \"[%s] \"；根据条件分支处理"
     },
     {
       "address": "0x27ac8",
@@ -4130,9 +4234,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27af8.c",
-      "sha256": "9e696c8d07ef677c71f0a7fbb2f08f564331c66b645c3309108bbc16f85ccd5b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "216c49ca89de53dc4ad2c3d13478ae71436a8af3046b39944055aec94e88993c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、GetFileSize64；使用字符串 \"[%s] \"；根据条件分支处理"
     },
     {
       "address": "0x27b40",
@@ -4140,9 +4245,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27b40.c",
-      "sha256": "652badc6325381e1840f22d3f2493281d625bdb467d8bd903bea2fd318daa626",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "973b05532e89801d8237ded406aac1948783f8a14049785a583d70abffe34cb0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 puts；使用字符串 \"eCOS -> Linux IPC Arg is Null Ptr !\"；并访问全局量 PTR_IPC_FS_BeginHandler_00042e8c"
     },
     {
       "address": "0x27b8c",
@@ -4150,9 +4256,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27b8c.c",
-      "sha256": "77f2bb5cdf6d8f381e9dff92d3d90250b3ca3449824a90d38e98e25dd715d9b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26486dd872242300d22a11e3db2d83a574d3c3b2e9335782c96ab92b8ed188cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 plf_mem_init、regs0_init、plf_mem_noncache_alloc、pthread_attr_init、pthread_attr_setinheritsched；操作全局量 DAT_00043670、DAT_00043674；返回处理结果"
     },
     {
       "address": "0x27c0c",
@@ -4160,9 +4267,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27c0c.c",
-      "sha256": "5bd05a53c5c1a7f2a839c1db3634736af81ac44596c8efbb3f12a183c17b4e07",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66d2d5d812f92a39fab1a2cb7574ac66ec6c480f7cdd79b86c950adcffffdc1e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；并访问全局量 DAT_00043670"
     },
     {
       "address": "0x27c4c",
@@ -4170,9 +4278,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27c4c.c",
-      "sha256": "cd958d5ebc3281fb46bd647b6a475c98566507e05a93059a4bc91b5e2596e34c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee6f10280adb55a0f61bc3037f774fd46eeae5c6c383ea33fc6bda995534fff2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；并访问全局量 DAT_00043670"
     },
     {
       "address": "0x27c8c",
@@ -4180,9 +4289,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27c8c.c",
-      "sha256": "f93f64968851033654d02edfe62a066262c7dc5605e0bc4378ad0c1fedaad655",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a0dc2d36aad0463c8775636643525de692cb821f81d8a17c35eb6d6a4a774c85",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；并访问全局量 DAT_00043670"
     },
     {
       "address": "0x27ccc",
@@ -4190,9 +4300,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27ccc.c",
-      "sha256": "4ce21d453df26cd70157de3559b2a7909ddb45a2c79c2b40b9508e39ed5c87eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "424011d48728abf5c09544379af5a19c6bb9737ee1f306db4865387182d66f0e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、memset、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x27d38",
@@ -4200,9 +4311,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27d38.c",
-      "sha256": "fa32c2a3870f05a2318e470a79a150d9169e48d60c9a4f20531365db6202eb0d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3fca72e6d45b5077a5aebc0db9d2a2d07ffbb0528e05626eaa3a042942318204",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、snprintf、PerformanceChecker::PerformanceChecker、audioPrint、IPC_FunctionCall；使用字符串 \"CmdID:%u\"；并访问全局量 LAB_00028146"
     },
     {
       "address": "0x28334",
@@ -4210,9 +4322,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x28334.c",
-      "sha256": "6e995fe10ec587a312ef8dfbda9b9a81c10be6fe4d14b51cc53e5f15b21cf64e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a581957a0990afd50d2ed7ccba8068e43cfaeca22c5055ec7e8b9e304b97af03",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、memset、IPC_FunctionCall、audioPrint、exit；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x28410",
@@ -4220,9 +4333,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x28410.c",
-      "sha256": "95e5a99976fdada0324a08247a200b60166e7c94cfe8ff4d395a588de67b842e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7fd0da9999eff683f2ec6ab2203f25a765c8f225878bc2336a7d4424fbdd5b54",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、memset、audioPrint、exit、IPC_FunctionCall；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；并访问全局量 LAB_00028ab8"
     },
     {
       "address": "0x29108",
@@ -4230,9 +4344,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29108.c",
-      "sha256": "207941db284172a1347a95a3cc25bba9b70b9c53a07a3c3f3ebfc093306ec7c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49cb826fa7d91784755cdea57db9aabb79abeb4c18969bb635e3d000de73104e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、memset、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker、audioPrint；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x29234",
@@ -4240,9 +4355,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29234.c",
-      "sha256": "4a37beaedf7f47f0a9b15680cea0acfd5189d666c730390b9508c9b2c6f0c22b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7009ec06319aab6016dd688ee29727234c9a427876320aa2c4c364138dc792e4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、memset、IPC_FunctionCall、memcpy、audioPrint；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；并访问全局量 LAB_000292a2"
     },
     {
       "address": "0x29350",
@@ -4250,9 +4366,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29350.c",
-      "sha256": "2187c83845cbb7b3e9614604518227c9663655bfe44e7eab6100e843a4ae06b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ec0797c3a224f4373102c78b57f9cd09408122cd2aead75100d569c8722c0d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、memset、audioPrint、exit、IPC_FunctionCall；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；并访问全局量 LAB_00029490"
     },
     {
       "address": "0x2950c",
@@ -4260,9 +4377,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2950c.c",
-      "sha256": "19ffffc832378ff2a67e8b59ab2c7fd8182494840c7147cc76341484d63475ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2eea2760b7b192306a5148c08400a7918f0c35a29fe47a5bb1ebbad3eff5a7a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、memset、audioPrint、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；并访问全局量 LAB_00029702"
     },
     {
       "address": "0x29808",
@@ -4270,9 +4388,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29808.c",
-      "sha256": "f0ea1d80dea1aa2c108171081ddf6338c2e7a4d3eaa646c1c951dce3b1ec3314",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "377445a9582809c948305a04501933483dd28234af826a39af57361303fb36e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、memset、audioPrint、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；返回处理结果"
     },
     {
       "address": "0x2989c",
@@ -4280,9 +4399,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2989c.c",
-      "sha256": "b8c037cf2df79b5b613c9edb04503422bdd3b976658143f8e06a00edc0a256b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d7ce03a6b8f435bde021bb799be990316755ac7eae893d2a2fc6da9bfa952dbf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x2990c",
@@ -4290,9 +4410,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2990c.c",
-      "sha256": "969ed33977ca277f39be2109b4ce844dad975a8571cf7ae49b32d8e692a031fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be6635215407ba83ac79d4177573e952a86284baa2b5c8993744a8d15d308d6f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x2997c",
@@ -4300,9 +4421,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2997c.c",
-      "sha256": "ec2b14fbe24f47ce5f68d234a6eb4cb31328e74ae9432485ca2351f7c48c357c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "839ba7ebe5e7b4dee6f9a280baa4314664644c6f52400960405f1473661e990c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x299f0",
@@ -4310,9 +4432,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x299f0.c",
-      "sha256": "ab58a16ceee934c19db91442061729ba07701620359825231cabe684c18e20ed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f9fd9b97f60d557ce5ced6cc096ba4880e4862fe6a3980918a84bd98978033af",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x29a64",
@@ -4320,9 +4443,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29a64.c",
-      "sha256": "442983e76dfe900c07b0e5e067c15c13b9934bb883110404720e20df34d345e1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b8a5ef49930a4825943a5ecd91d759cd0db7b13add24347bdfaabf3ea4387c7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x29ad4",
@@ -4330,9 +4454,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29ad4.c",
-      "sha256": "cf5d66b9a25472538b31bd1e4bbaa557a4b8ca94ad47f364cdf888acfc358114",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4052780ac00a138556e0ef136656c962bf7a405fffbc6eb330f905debf58a05b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x29b44",
@@ -4340,9 +4465,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29b44.c",
-      "sha256": "29fbdd187324f7c18a78aa2d2d9668ef2d451a0be871d4737421346e3df74305",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb249e2a6701a245b6bc148535209f4837d002928522c8a992f0bb8f6efb66ae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、plf_mem_phys2virt、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x29bf0",
@@ -4350,9 +4476,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29bf0.c",
-      "sha256": "c4467b23f505010a1e75e3fc34294316fb001d1bae7b84105eb58773594b3d7f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "670a30b6829f38df96220be9f078cb9703c37c15094751a019e342b601869712",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x29c60",
@@ -4360,9 +4487,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29c60.c",
-      "sha256": "83a14d0dacfc50c6f5a8e86e32d09e3f2842b0fecd6504cb306b6daee3efa71c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "195d112f5bc3ed9a4705399089c641d839cddd1173ab3db7216906231a890348",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audioPrint、exit、plf_mem_free_virt；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x29ca8",
@@ -4370,9 +4498,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29ca8.c",
-      "sha256": "58cd57cb4620eb477d852c5df31970fc174f28b4a3e11ccbb79cd5b8344d9fae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db79fb539176b7f7a5ab6d105276e453627c97985be44c6c5e6ca84c0fbe2611",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x29d18",
@@ -4380,9 +4509,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29d18.c",
-      "sha256": "aa9d2daf0b0c61ef09d094643067e2172e59f9c02136259f19c6cbbb6f5417f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "623da777aa7c9b692317dbb9e9e477082dfba829595038921d10a5d5ba7feb77",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x29d88",
@@ -4390,9 +4520,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29d88.c",
-      "sha256": "00eaa0c345c5b4c71b73e7b65a6464e6942f8e2256074a62f463cca1ac335c71",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb5842ebbb3695362adb07c2af5ab19376d66dd39065b6b2cd6b37de8586924a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、plf_mem_phys2virt、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x29e3c",
@@ -4400,9 +4531,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29e3c.c",
-      "sha256": "8a73dd2b2f55727cbca012146bd52ab9f24676b1f7e8941a42f0a888186cb5ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6eef17aab097af8228524a1de4b889e2788b2fd3e95f6932749cdf80c9c0de8e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x29eac",
@@ -4410,9 +4542,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29eac.c",
-      "sha256": "d6f2dd56995fb69b9541c7a4a7921130fdfdf911099e9f4ffc08312343bcd016",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bdd1beafc6e13a7868eb293ad69cb9ac78ee7d6f97787d45e5e28a068c7358f1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、memset、audioPrint、IPC_FunctionCall、exit；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；并访问全局量 LAB_0002a13a"
     },
     {
       "address": "0x2a384",
@@ -4420,9 +4553,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a384.c",
-      "sha256": "4be757fbd8115c046571b3d051f0b9625f6305988102bacb2d017e98cbe5c8a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "924a8d21f8c21cfdb12ee22916fa8d485edfcc99fec46afb11852fac9b8659b5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x2a41c",
@@ -4430,9 +4564,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a41c.c",
-      "sha256": "ecbc785ec7df384b98f40946a71a4318c2621b7e259b4811147871dc1d284e20",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9d0104ed475760e143063253a5ea16107667f3152820cae1fb6e62113feb685",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x2a488",
@@ -4440,9 +4575,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a488.c",
-      "sha256": "aa4de207e9a9a17bfcc7eac529f9102ef1826e9e8dec740ae88031ca41ccee40",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "620a7bd7b80f479b6491c2e44bf39009a68c0869e9cb3ac4dc8206d04ce088a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x2a4f8",
@@ -4450,9 +4586,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a4f8.c",
-      "sha256": "341af10b5b008b110c01dd947c117bec7d1228a0da00ff320aeef08c29ba7a60",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f385f44a9152a252f27b5346473f28590c27ae31b4677fcf73685fb6d904dcec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x2a564",
@@ -4460,9 +4597,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a564.c",
-      "sha256": "c64f5125ff5a33bd600516aa13d129ebccca5a662bef6b80bb2d0a466c69964c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e55c9da177bdbcf4d31896e7fb2cb0d80b4538aaf30883ce7128ae18d92a2ddd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PerformanceChecker::PerformanceChecker、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker；使用字符串 \"spaudif_8388/auddrv_linux.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x2a5d0",
@@ -4470,9 +4608,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a5d0.c",
-      "sha256": "356ec6ead0e04a649c2228adefdaa55ea58cf6b4c026f9db759e3e164e362700",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f933f88a3d4daf3057ab96ca4ac27bcfdebe7d0a99a338260b87e49e4b00523e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 plf_mem_phys2virt、audioPrint；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x2a634",
@@ -4480,9 +4619,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a634.c",
-      "sha256": "02577a55054e04ae3f7e710827c075d8cbce4f4186451b84e38490e5d1221fa7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2e788f132e460696c9192393fac001387264c016c09fee9fc73ebe259e3a0a9d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 plf_mem_free_virt；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2a658",
@@ -4490,9 +4630,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a658.c",
-      "sha256": "212b2d38f620c05995ea4c1670b9fc2ed054d37f9fb683728124e333ed180624",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee63c50e30b640712aa66e7673acbea536fde700760c4aca616e223664ecb0a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 calloc、audioPrint、open、__errno_location、strerror；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x2a748",
@@ -4500,9 +4641,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a748.c",
-      "sha256": "ea2088baef423a1a96f39c05a3fb2952246bba7f8bf9611805aab95db94c4ef6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c077299ae81165b65da1a29088717291df33375c97dc79c1b890eadc5e3c49f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audioPrint、lseek；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x2a79c",
@@ -4510,9 +4652,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a79c.c",
-      "sha256": "71abf89a81f466bac03ee73b83c554febd215ec56116fb558b788d07e0b92d89",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a9c936ba350e6c97b0ed6e56f708bf308366d92e65a69001f3de90cd8858ffae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audioPrint、read、__errno_location、strerror、handle；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x2a834",
@@ -4520,9 +4663,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a834.c",
-      "sha256": "4685d9d84e8d3c1436bbab8ffcf44a3d1ef8a0ce74bf04188d11da28b9881582",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba8aca4d5c731266d1829e06ae870a5bce1e0690b926ebf4007da6656cfe5e5b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audioPrint、write、__errno_location、strerror、handle；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x2a8cc",
@@ -4530,9 +4674,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a8cc.c",
-      "sha256": "4cd21365555baef675e5796aeeb000035a275f8ced36c8e04076b4a0810b9dbc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "604467a59ce3a6502363957094ebbdd5434ce4ca91a3619246d420859f22cdd6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audioPrint、fsync、close、__errno_location、strerror；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x2a970",
@@ -4540,9 +4685,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a970.c",
-      "sha256": "3fe53e1e31b8f21fca4f1a14894705b15d8722d72217d2d435828b6c37554fed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43557539f951549bfa1e9446e56400cd5dac1522564bdbed5c7f7e7e95b51e7c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audioPrint；使用字符串 \"<3>[%s %s %s %d] ERR:\"；返回处理结果"
     },
     {
       "address": "0x2a9b0",
@@ -4550,9 +4696,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a9b0.c",
-      "sha256": "2be5a16f6b418e209553f63fc542f71f0f610f04ff5a465ce7e24f8a303d7d7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ef13168d1b15866ddb156adc3c82e691421cf245931329b46d52cca9dda6653",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audioPrint；使用字符串 \"<3>[%s %s %s %d] ERR:\"；返回处理结果"
     },
     {
       "address": "0x2ab94",
@@ -4560,9 +4707,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2ab94.c",
-      "sha256": "209fad1ec6a57c9a33e88eeadf2e0f46a5df9ca9e7b5f63a5250c1fe05691a21",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6892dceaba32fdadb371231ab94c6e3919dd6c68c2ad8dfae080acfa8e829b87",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 calloc、audioPrint、plf_mem_alloc、free、AudioFile_Open；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x2ace4",
@@ -4570,13 +4718,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2ace4.c",
-      "sha256": "f5d3c7da40d67ec559c3af68066e138609718d387df3f5d056533b9b1d60406f",
-      "unconfirmed": true,
+      "sha256": "46d65f6e52325b2c6d510ff902b318879f75247ac109892948b70f1f53bf7aeb",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002acfe）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audioPrint；使用字符串 \"<3>[%s %s %s %d] ERR:\"；并访问全局量 PTR_FUN_0002a9b0_1_0004297c"
     },
     {
       "address": "0x2ad74",
@@ -4615,9 +4764,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioAutoDump::write",
       "relative_path": "functions/0x2ae88.c",
-      "sha256": "bec231e4304db8645c332a13076b3f3a8e8888a410d653f9ffd94cf96afdfdcb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e195be951798bb2004c5bd1b76637ef43e480c37b18e32dc6bbb30be40d0a5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioAutoDump::write、pthread_mutex_lock、fwrite、pthread_mutex_unlock；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2aec0",
@@ -4646,9 +4796,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioAutoDump::_checkTagType",
       "relative_path": "functions/0x2af0c.c",
-      "sha256": "ccd0272a7d988e42cc91b4b82dbdd16aeed542f3f6a9aa80a0d9620c86d63b4a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c236dcf3c7c0dce1da0db1d77a3d7bdb8de948b945e6495c613337eba595f162",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioAutoDump::_checkTagType、audioPrint；使用字符串 \"<3>[%s %s %s %d] ERR:\"；并访问全局量 DAT_000306dc"
     },
     {
       "address": "0x2af60",
@@ -4657,9 +4808,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioAutoDump::_findDumpInfo",
       "relative_path": "functions/0x2af60.c",
-      "sha256": "e9a9f3df73e4c055fc274f234f9496f3073edff26ddedaf25cf1d00f4ac8242f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e1d93d08dd89105f672a58c042cdad52478345a35bf9e6cd125ae9742107b9a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioAutoDump::_findDumpInfo、strcmp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2afac",
@@ -4668,9 +4820,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioAutoDump::_storeDumpInfoList",
       "relative_path": "functions/0x2afac.c",
-      "sha256": "92a2785af3b3020d355dfc9583a67d11bc4d630b11cf835be230c3f039a20754",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b4c20727b23a2040b8b3d476e9871f397778768f72800834188e3109eb4ca5ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioAutoDump::_storeDumpInfoList、fopen、memset、feof、fgets；使用字符串 \"/media/flash/nvm/audio_data_dump.cfg\"；并访问全局量 LAB_0002afea"
     },
     {
       "address": "0x2b130",
@@ -4679,9 +4832,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioAutoDump::_clearDumpInfoList",
       "relative_path": "functions/0x2b130.c",
-      "sha256": "8773d48fea4a75d22b7ccea20f4afac9fb77fe273972991676d00da18f2a5846",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "177bb09dd449571449d5bac5360937eb876eb0f53692f51093f4bb3823f6aac3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioAutoDump::_clearDumpInfoList、free、operator_delete；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2b170",
@@ -4690,9 +4844,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioAutoDump::_init",
       "relative_path": "functions/0x2b170.c",
-      "sha256": "d573c75f61d5588a203b4288a4c55acebaa436fd20fd5955fbca37f122ae5342",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d6e3589bdeaad2860b4cd3480883b6e6ad46e0032ed33b2c9491bc49a647de5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioAutoDump::_init、audioPrint、_checkTagType、_storeDumpInfoList、strncpy；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x2b238",
@@ -4711,9 +4866,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioAutoDump::_updateDumpConfigFile",
       "relative_path": "functions/0x2b324.c",
-      "sha256": "9edb4bf5b055855c64697aac24cffd922cdf30da53dc2f27f88b74daace9539f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1017cea93248f914dda645d01f409d5cc047c6026942c7e1de9f0e6027b6d193",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioAutoDump::_updateDumpConfigFile、fopen、__errno_location、strerror、audioPrint；使用字符串 \"/media/flash/nvm/audio_data_dump.cfg\"；根据条件分支处理"
     },
     {
       "address": "0x2b450",
@@ -4761,9 +4917,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b60c.c",
-      "sha256": "75651c294a4a1d13bac7942f406a8b737afb63d83629f59321ebfbe1172a20bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6170c47b80953843854ccb6003d6273b554a2e40094cd1d6944907b1eab319f1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 vsnprintf；操作全局量 DAT_000436a0"
     },
     {
       "address": "0x2b634",
@@ -4780,9 +4937,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b638.c",
-      "sha256": "fd2bc7bb060865655dc11c13822593985e71bccb48072dbd31ecd9cbd4dbb3bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3fb82a90885bc92710741d46df82b117f5587bec835cc6c828429d6a0f9ea757",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fopen、fwrite、fflush、fclose；使用字符串 \"ab+\"；根据条件分支处理"
     },
     {
       "address": "0x2b67c",
@@ -4790,9 +4948,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b67c.c",
-      "sha256": "71c764862ca628f3d281d71b9496f5f85594c91cf78c376a33e9e7eb14b433d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "151c8abbde41a6aa51f10e8b2a4746b7156fbd32f9c37f699476ecd7937c1e42",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、vsnprintf、FUN_0002b60c、__android_log_print、pthread_mutex_unlock；使用字符串 \"AudioService\"；并访问全局量 DAT_000436e0"
     },
     {
       "address": "0x2b778",
@@ -4800,9 +4959,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b778.c",
-      "sha256": "804d53b734482625a158b4b0ed48b37c7c604720ba24672f138a10dc71ac638a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "48488c5763392efef30f5b3d10ba49464e09af96aadc7c67df756fcfbbe654d9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sleep、usleep；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2b7b4",
@@ -4810,9 +4970,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b7b4.c",
-      "sha256": "31fde4d3bf8feed525a519af452e462ca44f6794171f0b6800e8586c84bfe625",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f26d2476225a156475c5b6486ff7d7b348492f712eeb0d55280760ce139c2daf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 clock_gettime、audioPrint、exit、__aeabi_uldivmod；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x2b82c",
@@ -4820,9 +4981,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b82c.c",
-      "sha256": "57daf8fac659e5d1a40c2ff2881f247671908c4e58a39a0c5cc950ffe7ef57e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28b1667e0ebcf0ce5ac3cab6744e538027c3adfa91e44fc26e38230274444b6f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 clock_gettime、audioPrint、exit、__aeabi_uldivmod；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x2b8a8",
@@ -4830,9 +4992,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b8a8.c",
-      "sha256": "8da424eeff8dadc1b6982843bda8d31204eb8b37105384b6b5f5f44e6e9dd340",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b07cd4f00a17f1effffe5c583268559e1fc54a6000f01bc519b72b8021f53a0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 clock_gettime、audioPrint、exit；使用字符串 \"<4>[%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x2b90c",
@@ -4911,9 +5074,10 @@
       "mode": "Thumb",
       "qualified_name": "ShareMemory::flush",
       "relative_path": "functions/0x2c078.c",
-      "sha256": "dd61372cd7210061df0b2dc4414f17a8debc47cd19d9675f2f33dab5b943929b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15c46d61bc1a4121f04d01104e02165ec401435d7cdb5d519d34644bc2b916cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ShareMemory::flush、audioPrint、ioctl、failed；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x2c11c",
@@ -4922,9 +5086,10 @@
       "mode": "Thumb",
       "qualified_name": "ShareMemory::invalid",
       "relative_path": "functions/0x2c11c.c",
-      "sha256": "54f62b75497193211090e12d7150b60a4af6af2b6b7feaadf909f751714ba9a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a90a44baf491327f6ac9f89f54443b6b4d4b4a287300fef7e6b8dab41b2d8bd6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ShareMemory::invalid、audioPrint、ioctl、failed；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x2c1c0",
@@ -4952,9 +5117,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2c1c8.c",
-      "sha256": "102bb3ba9029d8685bc2ffad0f7b8d0efb94e6324c83e120586f60b931b3d93f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e61071636b37e579a47d36d249383a394b3a9b27adb39fac77ee59eda107d40",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00030950；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2c1e0",
@@ -4962,9 +5128,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2c1e0.c",
-      "sha256": "d6def66f1643a1acce69a284d82ad44cbb5c2ffc75f5cbd82ed4fa2090257f57",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d83bf9ff7f8bc392dbb7e6862683b2885aa279df9ddfdca03fc0f591f5ce6c63",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00030994；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2c1f8",
@@ -5132,9 +5299,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2c864.c",
-      "sha256": "a29daf3cd54a0e53301937c85ffa7f7f6f7d63bcfc1a6633ea78478a322ca86d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da9e33f65b36a8d273f2c32cd8ca31010b4eb8b2783ae54ad7d922b250072247",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorSignedFixedToFloat；操作全局量 DAT_00030d44；根据条件分支处理"
     },
     {
       "address": "0x2c918",
@@ -5142,9 +5310,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2c918.c",
-      "sha256": "fe947c7c7a604ed78528ce892f269ea6baef990161c6deb2e846c312c610e729",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0aa561ad247bf57a3b009f44b18561c2f9835876da8d17d85bb4902d9e82d27d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00030d44；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x2c940",

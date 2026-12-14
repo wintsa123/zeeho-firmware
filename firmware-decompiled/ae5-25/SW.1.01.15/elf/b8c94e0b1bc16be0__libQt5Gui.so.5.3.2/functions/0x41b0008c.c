@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant 的调用。
+// 功能：实现 operator.cast.to.QVariant：处理相关业务逻辑；调用 QVariant、QIcon::operator_cast_to_QVariant、QVariant::QVariant。
 // 名称：operator.cast.to.QVariant
 // 地址：0x41b0008c
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__process_echoes 的调用。
+// 功能：提交回显：把 echo_head 记录到 echo_tail，超过 256 字节阈值时持 output_lock 调用 __process_echoes 输出并唤醒
 // 名称：commit_echoes
 // 地址：0xc0555270
 // 组件：Linux

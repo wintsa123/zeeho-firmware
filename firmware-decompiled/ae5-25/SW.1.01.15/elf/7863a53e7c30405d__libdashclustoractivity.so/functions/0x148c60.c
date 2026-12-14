@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QList 的调用。
+// 功能：生成问题类型字符串：遍历 configListItem 列表，把已选项文本以固定分隔符拼接后返回。
 // 名称：getProblemType
 // 地址：0x148c60
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_find_before_node 的调用。
+// 功能：在 std::string→std::string 中查找给定键的节点：先计算哈希定位桶，再用 _M_find_before_node 找前驱并返回其后继；未找到返回 nullptr。
 // 名称：_M_find_node
 // 地址：0x3ce280
 // 组件：libaws-cpp-sdk-core.so

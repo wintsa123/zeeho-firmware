@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_v4_destroy_sock、inet6_destroy_sock 的调用。
+// 功能：销毁IPv6 TCP套接字：先tcp_v4_destroy_sock清TCP状态，再inet6_destroy_sock释放IPv6选项与flowlabel。
 // 名称：tcp_v6_destroy_sock
 // 地址：0xc06b578c
 // 组件：Linux

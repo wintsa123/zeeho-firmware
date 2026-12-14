@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __neigh_notify、HintPreloadData 的调用。
+// 功能：清理并释放邻居：调用协议/表的释放回调，发送 RTM_DELNEIGH(29) 删除通知，再递减邻居引用计数，归零时调用 neigh_destroy。
 // 名称：neigh_cleanup_and_release
 // 地址：0xc06301d8
 // 组件：Linux

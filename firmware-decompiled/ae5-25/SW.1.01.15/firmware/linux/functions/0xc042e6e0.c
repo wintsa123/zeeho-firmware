@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 iVar4 偏移 4 处的操作。
+// 功能：把任务挂接到 pid 的指定类型链表：初始化 task->pid_links 节点并加入 pid 哈希，使进程可被按 pid 查到。
 // 名称：attach_pid
 // 地址：0xc042e6e0
 // 组件：Linux

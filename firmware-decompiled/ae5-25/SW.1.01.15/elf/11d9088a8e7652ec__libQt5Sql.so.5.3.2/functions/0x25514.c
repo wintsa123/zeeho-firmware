@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlQuery::QSqlQuery 的调用。
+// 功能：实现 query：查询、读取或获取所需数据；调用 QSqlQueryModel::query、QSqlQuery::QSqlQuery，返回处理结果。
 // 名称：query
 // 地址：0x25514
 // 组件：libQt5Sql.so.5.3.2

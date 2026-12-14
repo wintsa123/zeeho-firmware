@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::defaultServiceManager、android::RefBase::incStrong 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::defaultServiceManager、operator_new、FUN_0001a838、android::RefBase::incStrong、android::String16::String16，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000194a0
 // 地址：0x194a0
 // 组件：libservice_framework_2_0.so.1.0.4

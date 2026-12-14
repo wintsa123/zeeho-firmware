@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_get_channels、png_get_bit_depth 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_get_channels、png_get_bit_depth、png_read_row、png_error，使用字符串 "lost rgb to gray"，并访问全局量 LAB_0001aaac，根据条件分支处理。
 // 名称：FUN_0001aa80
 // 地址：0x1aa80
 // 组件：libpng16.so.16.2.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的查找路径（fuse_lookup_name），调用 fuse_alloc_forget、__memzero、fuse_simple_request。
+// 功能：按名字向守护进程发送 FUSE_LOOKUP 请求并解析 entry_out：名字超过 0x400 返回 -ENAMETOOLONG；分配 forget 记录、按 inode 号获取 inode、校验属性并回填输出参数。
 // 名称：fuse_lookup_name
 // 地址：0xc04e2560
 // 组件：Linux

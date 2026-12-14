@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 4 写入 iVar1 偏移 0xc 处的操作。
+// 功能：分配并初始化 type=4 的 cJSON null 节点
 // 名称：cJSON_AS4CPP_CreateNull
 // 地址：0x31ccac
 // 组件：libaws-cpp-sdk-core.so

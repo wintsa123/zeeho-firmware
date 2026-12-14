@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_extension、String8 的调用。
+// 功能：实现 getPathExtension：查询、读取或获取所需数据；调用 android::String8::getPathExtension、find_extension、String8，根据条件分支处理，返回处理结果。
 // 名称：getPathExtension
 // 地址：0x1c8ec
 // 组件：libutils.so

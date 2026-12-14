@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hash_table_init 的调用。
+// 功能：初始化链式哈希表：断言表、分配器、哈希函数与相等函数非空，保存分配器和回调字段，初始化条目链表和底层 aws_hash_table，并注册节点销毁回调 0x568fe1。
 // 名称：aws_linked_hash_table_init
 // 地址：0x569022
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_compare_string 的调用。
+// 功能：实现 _gfortran_select_string：查询、读取或获取所需数据；调用 _gfortran_compare_string，操作全局量 LAB_00022c0a、LAB_00022c7e，根据条件分支处理，包含循环遍历。
 // 名称：_gfortran_select_string
 // 地址：0x22bec
 // 组件：libgfortran.so.5.0.0

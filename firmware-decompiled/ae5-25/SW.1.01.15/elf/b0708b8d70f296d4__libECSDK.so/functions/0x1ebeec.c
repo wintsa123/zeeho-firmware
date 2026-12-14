@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_type_new、ERR_put_error 的调用。
+// 功能：实现 s2i_ASN1_OCTET_STRING：处理相关业务逻辑；调用 ASN1_STRING_type_new、ERR_put_error、string_to_hex、ASN1_STRING_free，使用字符串 "v3_skey.c"，根据条件分支处理，返回处理结果。
 // 名称：s2i_ASN1_OCTET_STRING
 // 地址：0x1ebeec
 // 组件：libECSDK.so

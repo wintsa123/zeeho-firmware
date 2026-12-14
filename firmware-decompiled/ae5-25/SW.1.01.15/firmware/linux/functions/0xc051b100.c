@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的初始化路径（blk_init_allocated_queue），调用 blk_alloc_flush_queue、blk_init_rl、blk_queue_make_request。
+// 功能：初始化已分配的请求队列：分配 flush queue，建立 request_list，安装默认 make_request_fn，初始化定时器、延迟工作、请求锁和调度器；任一步失败即释放已申请资源。
 // 名称：blk_init_allocated_queue
 // 地址：0xc051b100
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：解除 dentry 与 inode 的绑定：清空 dentry->d_inode、把 dentry 从 inode 别名链表摘除，触发 __fsnotify_inode_delete 与 fsnotify 事件，最后 iput 释放 inode 引用。
 // 名称：dentry_unlink_inode
 // 地址：0xc04a0040
 // 组件：Linux

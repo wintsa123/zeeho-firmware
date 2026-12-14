@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __gnu_usadduha3：处理相关业务逻辑；根据条件分支处理，使用常量 0xffff、0xffffffff，返回处理结果。
 // 名称：__gnu_usadduha3
 // 地址：0x420d42b8
 // 组件：libgcc_s.so.1

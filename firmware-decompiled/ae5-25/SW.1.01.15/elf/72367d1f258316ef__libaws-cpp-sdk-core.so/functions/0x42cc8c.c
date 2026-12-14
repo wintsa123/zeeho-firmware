@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_h1_stream_new_request_handler 的调用。
+// 功能：在服务端入站请求回调中创建请求处理流：要求当前在通道线程且处于可回调状态，调用 aws_h1_stream_new_request_handler 生成流并摘出队列、增加连接引用，失败记录日志
 // 名称：FUN_0042cc8c
 // 地址：0x42cc8c
 // 组件：libaws-cpp-sdk-core.so

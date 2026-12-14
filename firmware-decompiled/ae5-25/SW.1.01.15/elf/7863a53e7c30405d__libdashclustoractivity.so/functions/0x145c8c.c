@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：QList<QString> 释放辅助：倒序析构 QString 后调用 QListData::dispose。
 // 名称：FUN_00145c8c
 // 地址：0x145c8c
 // 组件：libdashclustoractivity.so

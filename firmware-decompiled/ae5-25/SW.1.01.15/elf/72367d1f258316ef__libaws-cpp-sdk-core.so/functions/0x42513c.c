@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：在指定节点 before 之前插入节点 to_add：断言 before 的 prev 有效、to_add 非空，调整前后节点双向指针并断言 before->prev == to_add。
 // 名称：FUN_0042513c
 // 地址：0x42513c
 // 组件：libaws-cpp-sdk-core.so

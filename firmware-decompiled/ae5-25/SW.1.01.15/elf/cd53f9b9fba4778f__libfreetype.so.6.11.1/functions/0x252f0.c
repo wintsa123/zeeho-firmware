@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_realloc、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、ft_mem_realloc、FUN_0002174c、memcpy、FUN_0002146c，操作全局量 LAB_00025330、LAB_0002557a，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000252f0
 // 地址：0x252f0
 // 组件：libfreetype.so.6.11.1

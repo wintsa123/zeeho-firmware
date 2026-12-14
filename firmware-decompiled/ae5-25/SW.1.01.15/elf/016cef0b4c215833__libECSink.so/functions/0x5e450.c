@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：实现 run：解析输入并执行相应处理流程；调用 InternalEventWorkItem::run，返回处理结果，反编译提示：通过 *piVar1 + 8 处的函数指针间接调用。
 // 名称：run
 // 地址：0x5e450
 // 组件：libECSink.so

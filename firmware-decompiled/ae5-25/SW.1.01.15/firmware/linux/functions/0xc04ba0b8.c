@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_user_4、__put_user_8 的调用。
+// 功能：epoll_wait 的事件拷贝回调：从临时就绪链表移除队首 epitem，vfs_poll 重新确认就绪掩码，与注册 events 相交则用 put_user 向用户 struct epoll_event 写入 events 和 64 位 data，拷贝失败时把该项放回链表头并返回 -EFAULT；成功则计数加一、推进用户缓冲 0x10 字节，按 EPOLLONESHOT 清除注册位、按 ET/电平模式决定是否将 epitem 重新挂回就绪链表，达到 maxevents 后返回已发送数量
 // 名称：ep_send_events_proc
 // 地址：0xc04ba0b8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：QList<QSharedPointer<SetupDeviceInfo>> 节点复制：逐元素新建共享指针包装并递增控制块强弱计数。
 // 名称：node_copy
 // 地址：0x41e9fdb0
 // 组件：libcomviews.so.1.0.0

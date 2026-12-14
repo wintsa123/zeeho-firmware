@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的同步路径（yaffs_sync_object），调用 yaffs_gross_lock、yaffs_flush_file、yaffs_gross_unlock。
+// 功能：fsync 入口：取 inode 对应 yaffs_obj/dev，持全局锁调用 yaffs_flush_file 把对象脏数据写回 NAND，解锁并返回 0。
 // 名称：yaffs_sync_object
 // 地址：0xc04ee728
 // 组件：Linux

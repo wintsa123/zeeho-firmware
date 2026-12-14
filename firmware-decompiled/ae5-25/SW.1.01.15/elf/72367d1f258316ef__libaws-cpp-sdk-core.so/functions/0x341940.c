@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::string::empty 的调用。
+// 功能：DeepCopyDirectory 逐项复制回调：对 FileType::File 项用 FileSystem::Join 拼出目标路径，分别打开 ofstream/ifstream 并用 streambuf 迭代器复制文件内容，目录项跳过。
 // 名称：Join
 // 地址：0x341940
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_DivW32W16ResW16、__assert_fail 的调用。
+// 功能：生成数字 AGC 增益表：根据最小/最大增益、模式和门限计算 0x20 个定点增益步进值。
 // 名称：WebRtcAgc_CalculateGainTable
 // 地址：0x84f50
 // 组件：libbt-ipc.so

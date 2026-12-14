@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android_atomic_acquire_load 的调用。
+// 功能：实现 atrace_update_tags：设置、写入或发送数据；调用 android_atomic_acquire_load、pthread_mutex_lock、FUN_421848d8、pthread_mutex_unlock，操作全局量 DAT_42197240、DAT_421982c0，根据条件分支处理。
 // 名称：atrace_update_tags
 // 地址：0x42184a28
 // 组件：libcutils.so

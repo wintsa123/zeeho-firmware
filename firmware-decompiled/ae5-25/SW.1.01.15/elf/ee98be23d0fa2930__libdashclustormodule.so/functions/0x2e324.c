@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：转发后轮漏气/胎压值：记录日志后发出 m_signal_tireRearWheelLeakage。
 // 名称：dashclustorModule_tireRearWheelLeakage
 // 地址：0x2e324
 // 组件：libdashclustormodule.so

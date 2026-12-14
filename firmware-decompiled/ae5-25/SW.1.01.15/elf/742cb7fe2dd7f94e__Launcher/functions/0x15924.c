@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 directStageReady、normalStageReady 的调用。
+// 功能：按执行阶段值分派启动流程：1 进入直接就绪流程，2 进入普通就绪流程。
 // 名称：_stageReady
 // 地址：0x15924
 // 组件：Launcher

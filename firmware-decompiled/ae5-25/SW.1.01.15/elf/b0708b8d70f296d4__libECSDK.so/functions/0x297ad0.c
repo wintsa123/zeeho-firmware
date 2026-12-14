@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __uselocale、wmemchr 的调用。
+// 功能：实现 do_out：处理相关业务逻辑；调用 __uselocale、wmemchr、wcsnrtombs、wcrtomb、memcpy，操作全局量 LAB_00297b02、LAB_00297ba8，根据条件分支处理，包含循环遍历。
 // 名称：do_out
 // 地址：0x297ad0
 // 组件：libECSDK.so

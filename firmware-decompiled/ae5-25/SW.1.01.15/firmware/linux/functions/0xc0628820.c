@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netif_skb_features、pskb_expand_head 的调用。
+// 功能：发送前处理单个 skb：调用 netif_skb_features 计算可用特性，处理 VLAN 标签与软件 GSO/校验和；必要时扩容头部或分段，失败时释放 skb 并返回 NULL。
 // 名称：validate_xmit_skb
 // 地址：0xc0628820
 // 组件：Linux

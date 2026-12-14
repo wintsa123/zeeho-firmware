@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_policy_alloc、mmiocpy 的调用。
+// 功能：克隆 sock 的两方向策略：逐项 xfrm_policy_alloc 并拷贝选择器/模板字段，失败时返回错误并清理。
 // 名称：__xfrm_sk_clone_policy
 // 地址：0xc068d4ec
 // 组件：Linux

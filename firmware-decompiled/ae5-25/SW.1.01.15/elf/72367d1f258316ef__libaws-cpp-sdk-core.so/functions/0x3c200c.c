@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：在 TracerProvider 指针非空时调用其析构函数并通过 Aws::Free 释放内存，实现 Aws::Delete 删除策略。
 // 名称：Delete<smithy::components::tracing::TracerProvider>
 // 地址：0x3c200c
 // 组件：libaws-cpp-sdk-core.so

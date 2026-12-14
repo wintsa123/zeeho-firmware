@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___alloc_bootmem_nopanic_constprop_0、printk 的调用。
+// 功能：从低端内存范围分配启动内存的强制版本：调用无 panic 低端分配入口，失败时打印 Out of memory 并 panic。
 // 名称：__alloc_bootmem_low
 // 地址：0xc07e64de
 // 组件：Linux

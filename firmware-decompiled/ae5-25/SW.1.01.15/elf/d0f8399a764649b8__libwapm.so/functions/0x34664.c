@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_rdft、WebRtcNs_set_feature_extraction_parameters 的调用。
+// 功能：实现 WebRtcNs_InitCore：初始化、分配或创建对象并建立所需关联；调用 memset、WebRtc_rdft、WebRtcNs_set_feature_extraction_parameters、WebRtcNs_set_policy_core，操作全局量 DAT_00046f64、LAB_000346a6，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcNs_InitCore
 // 地址：0x34664
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_pages_nodemask、__free_pages 的调用。
+// 功能：为 bio 的每个 bvec 分配单页：按给定 gfp 标志逐段 __alloc_pages_nodemask，失败时回退释放已分配的页并返回 -ENOMEM。
 // 名称：bio_alloc_pages
 // 地址：0xc0517174
 // 组件：Linux

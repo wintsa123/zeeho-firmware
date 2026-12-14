@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、sprintf 的调用。
+// 功能：通话记录指示：格式化 +PBDATA 文本输出，并把记录写入 BTPhoneHistoryRecord 数组及更新 calllog_index 与类型字段。
 // 名称：AT_INDICATE_CALLLOG
 // 地址：0x3f39c
 // 组件：libbt-ipc.so

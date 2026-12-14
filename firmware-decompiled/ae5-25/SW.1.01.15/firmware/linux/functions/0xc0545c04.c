@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。
+// 功能：GPIO 描述符内部申请：在关中断下取 desc->chip，检查/置位 desc 的已申请标志并保存标签；若 chip->request 回调（+0x10）存在则调用，返回负值时回滚标签和标志并返回该错误；成功后若 chip 有 get_direction 回调则刷新方向缓存；已申请的描述符返回 -EBUSY。
 // 名称：__gpiod_request
 // 地址：0xc0545c04
 // 组件：Linux

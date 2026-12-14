@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_ifa_notify、__local_bh_enable_ip 的调用。
+// 功能：在禁用 BH 的上下文中封装 __ipv6_ifa_notify，供地址状态变化时统一发送 IPv6 地址通知。
 // 名称：ipv6_ifa_notify
 // 地址：0xc069de5c
 // 组件：Linux

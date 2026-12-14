@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpCtPendingMsgUpdateResult、CsrBtAvrcpCtCompletePendingMsg 的调用。
+// 功能：实现 CsrBtAvrcpCtUtilPendingMsgCompleteFromPsm：处理相关业务逻辑；调用 CsrBtAvrcpCtPendingMsgUpdateResult、CsrBtAvrcpCtCompletePendingMsg、__stack_chk_fail，操作全局量 LAB_00172098，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvrcpCtUtilPendingMsgCompleteFromPsm
 // 地址：0x172050
 // 组件：libGbtsTask.so

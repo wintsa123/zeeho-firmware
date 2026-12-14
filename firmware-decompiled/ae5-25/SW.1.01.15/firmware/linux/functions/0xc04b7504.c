@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 guard_bio_eod、submit_bio 的调用。
+// 功能：提交 mpage bio：设置 bio 结束回调 0xc04b7c69，把读写标志与提交时间戳写入 bi_flags（0xc 低位保留、param_2 OR、param_1<<29），经 guard_bio_eod 处理越界后 submit_bio 提交
 // 名称：mpage_bio_submit
 // 地址：0xc04b7504
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jiffies_to_clock_t、clock_t_to_jiffies 的调用。
+// 功能：用户 HZ 与 jiffies 转换：读时 jiffies_to_clock_t，写时 clock_t_to_jiffies 并处理符号。
 // 名称：do_proc_dointvec_userhz_jiffies_conv
 // 地址：0xc04228f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的检查路径（nand_check_erased_ecc_chunk），调用 nand_check_erased_buf。
+// 功能：检查数据与 ECC 字节是否属于擦除页：统计非全 1 位数，若在阈值内则视为擦除页并清零数据与校验区。
 // 名称：nand_check_erased_ecc_chunk
 // 地址：0xc05ad9d8
 // 组件：Linux

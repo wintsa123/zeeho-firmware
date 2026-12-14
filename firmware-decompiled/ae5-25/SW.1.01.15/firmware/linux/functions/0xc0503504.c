@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_payload_reserve、call_rcu_sched 的调用。
+// 功能：user 类型密钥的 update 回调：调用 key_payload_reserve 调整配额后，把新 payload 装入 key，若旧 payload 存在则通过 call_rcu_sched 延迟释放旧数据。
 // 名称：user_update
 // 地址：0xc0503504
 // 组件：Linux

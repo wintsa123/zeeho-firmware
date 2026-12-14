@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、DataSynchronizationBarrier 的调用。
+// 功能：实现 ehci_hub_control：处理相关业务逻辑；调用 disableIRQinterrupts、DataSynchronizationBarrier、msleep、_set_bit、FUN_000101e4，使用字符串 "port %d reset error %d "，并访问全局量 LAB_00012406，按多分支选择处理路径。
 // 名称：ehci_hub_control
 // 地址：0x11e9c
 // 组件：ehci-hcd.ko

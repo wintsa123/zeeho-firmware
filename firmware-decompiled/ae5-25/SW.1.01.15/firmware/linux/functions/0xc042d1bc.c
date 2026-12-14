@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_data 的调用。
+// 功能：判断当前线程是否为工作队列 rescuer：读取当前 worker 数据，比较其 rescue_wq 字段与 worker 类型。
 // 名称：current_is_workqueue_rescuer
 // 地址：0xc042d1bc
 // 组件：Linux

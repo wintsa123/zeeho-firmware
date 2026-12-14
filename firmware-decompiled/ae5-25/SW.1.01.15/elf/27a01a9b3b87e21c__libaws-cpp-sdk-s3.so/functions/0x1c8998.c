@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 data 的调用。
+// 功能：实现 GetRulesBlob：查询、读取或获取所需数据；调用 Aws::S3::S3EndpointRules::GetRulesBlob、data、operation，使用字符串 "{"version":"1.0","parameters":{"Bucket":{"req…"，返回处理结果。
 // 名称：GetRulesBlob
 // 地址：0x1c8998
 // 组件：libaws-cpp-sdk-s3.so

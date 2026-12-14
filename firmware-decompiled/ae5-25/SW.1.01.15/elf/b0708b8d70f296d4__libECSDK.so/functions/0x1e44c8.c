@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 sk_num、sk_value、X509_get_issuer_name、X509_NAME_cmp、X509_cmp_time，使用字符串 "x509_vfy.c"，并访问全局量 LAB_001e4500，根据条件分支处理。
 // 名称：FUN_001e44c8
 // 地址：0x1e44c8
 // 组件：libECSDK.so

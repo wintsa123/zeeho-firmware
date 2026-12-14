@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、current_time 的调用。
+// 功能：处理 configfs inode 属性变更：按需分配属性快照，调用 simple_setattr 应用权限与时间，再按 ATTR_MODE/UID/GID/ATIME/MTIME/CTIME 将截断后的时间戳和权限写回快照。
 // 名称：configfs_setattr
 // 地址：0xc04cf2d4
 // 组件：Linux

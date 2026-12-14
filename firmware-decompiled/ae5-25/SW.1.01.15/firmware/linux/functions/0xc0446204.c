@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：注册自定义 POSIX clock：校验 clockid 范围、回调完整性与唯一性后写入 posix_clocks 表
 // 名称：posix_timers_register_clock
 // 地址：0xc0446204
 // 组件：Linux

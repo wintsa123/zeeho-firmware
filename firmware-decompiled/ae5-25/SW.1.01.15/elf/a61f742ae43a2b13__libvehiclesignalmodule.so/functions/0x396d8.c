@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CreateUploadFileHandle、std::__cxx11::string::_M_dispose 的调用。
+// 功能：TransferManager::DoUploadFile（流重载）：以空内容类型创建上传句柄并提交上传，返回 TransferManager 结果对象。
 // 名称：DoUploadFile
 // 地址：0x396d8
 // 组件：libvehiclesignalmodule.so

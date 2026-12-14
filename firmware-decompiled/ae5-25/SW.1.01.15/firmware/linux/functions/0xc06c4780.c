@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 datagram_poll、packet_lookup_frame 的调用。
+// 功能：AF_PACKET 套接字的 poll：先 datagram_poll 取基础事件，RX ring 有可读帧时追加 EPOLLIN|EPOLLRDNORM，TX ring 有可写帧时追加 0x104 事件，并用 __packet_rcv_has_room 更新压力标志；环状态访问在 local_bh_disable 保护下进行。
 // 名称：packet_poll
 // 地址：0xc06c4780
 // 组件：Linux

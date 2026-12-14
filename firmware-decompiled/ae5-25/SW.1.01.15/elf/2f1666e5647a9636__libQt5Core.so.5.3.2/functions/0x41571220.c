@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractFileEngine::QAbstractFileEngine 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、FUN_41571194、QAbstractFileEngine::QAbstractFileEngine、FUN_41573570、FUN_4154ead6，操作全局量 PTR_FUN_41571850_1_41787440，读写参数对象字段，返回处理结果。
 // 名称：FUN_41571220
 // 地址：0x41571220
 // 组件：libQt5Core.so.5.3.2

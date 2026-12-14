@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::indexOf、__shared_count 的调用。
+// 功能：实现 indexOfKey：处理相关业务逻辑；调用 android::SortedVectorImpl::indexOf、__shared_count。
 // 名称：indexOfKey
 // 地址：0x21dd8
 // 组件：libresourcemanager_client.so

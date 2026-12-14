@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_Allocate、gcoHAL_GetHardwareType 的调用。
+// 功能：实现 gcoBUFFER_Construct：处理相关业务逻辑；调用 gcoOS_Allocate、gcoHAL_GetHardwareType、FUN_0002ea44、FUN_0001fcf8、FUN_0001feec，操作全局量 DAT_00055530、LAB_000201d0，根据条件分支处理，包含循环遍历。
 // 名称：gcoBUFFER_Construct
 // 地址：0x200c4
 // 组件：libGAL.so

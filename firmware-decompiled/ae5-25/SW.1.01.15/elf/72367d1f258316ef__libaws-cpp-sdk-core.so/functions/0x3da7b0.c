@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：返回unique_ptr/删除器包装的元组第 1 个元素（std::default_delete<std::thread::_State>）的引用，供 std::get<1> 从存储元组中取值。
 // 名称：__get_helper<1u,std::default_delete<std::thread::_State>>
 // 地址：0x3da7b0
 // 组件：libaws-cpp-sdk-core.so

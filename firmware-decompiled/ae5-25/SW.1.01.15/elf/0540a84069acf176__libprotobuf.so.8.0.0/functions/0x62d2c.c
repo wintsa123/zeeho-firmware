@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 CopyTo：复制、移动或整理数据；调用 google::protobuf::FieldDescriptor::CopyTo、operator_new、std::__cxx11::string::_M_assign、std::__cxx11::string::_M_replace、std::__cxx11::string::_M_append，操作全局量 LAB_00062d9c、LAB_00062ec0，根据条件分支处理，读写参数对象字段。
 // 名称：CopyTo
 // 地址：0x62d2c
 // 组件：libprotobuf.so.8.0.0

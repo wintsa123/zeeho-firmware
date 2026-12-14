@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：early data 发送前状态检查：查询连接配置/阶段并在不满足时返回错误；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00536c50
 // 地址：0x536c50
 // 组件：libaws-cpp-sdk-core.so

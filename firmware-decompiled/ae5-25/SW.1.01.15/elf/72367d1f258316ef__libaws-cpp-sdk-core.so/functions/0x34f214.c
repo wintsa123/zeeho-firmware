@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Crt::ByteCursorFromArray、aws_checksums_crc32 的调用。
+// 功能：CRC32Impl::Update：用 aws_byte_cursor_advance 把输入切分为至多 0x7fffffff 字节的块，逐块以 aws_checksums_crc32 更新偏移 4 处的累积校验值。
 // 名称：Update
 // 地址：0x34f214
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、QObject::deleteLater 的调用。
+// 功能：SmartPhoneListView::exitHelpView：若帮助视图对象 this+0x5c 存在则隐藏、延后删除并将指针清零。
 // 名称：exitHelpView
 // 地址：0xa02ec
 // 组件：libsetupviews.so.1.0.0

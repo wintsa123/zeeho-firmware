@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：销毁 [first,last) 区间内 TestSuite* 指针元素的 std::_Destroy 包装。
 // 名称：_Destroy<testing::TestSuite**,testing::TestSuite*>
 // 地址：0xc7f22
 // 组件：libtesting-resources.so

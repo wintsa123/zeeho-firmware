@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的申请路径（fuse_simple_request），调用 __fuse_get_req、fuse_request_send、software_udf。
+// 功能：发送无页简化 FUSE 请求并同步等待：获取请求、填充协议头与参数长度（按不同 opcode 设置最小长度），调用 fuse_request_send，完成后回拷输出并释放请求。
 // 名称：fuse_simple_request
 // 地址：0xc04e0e24
 // 组件：Linux

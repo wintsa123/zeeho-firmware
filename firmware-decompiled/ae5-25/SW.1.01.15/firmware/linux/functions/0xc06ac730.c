@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：计算 IPv6 UDP 连接哈希（四元组加随机密钥），用于 ehash 桶查找。
 // 名称：udp6_ehashfn
 // 地址：0xc06ac730
 // 组件：Linux

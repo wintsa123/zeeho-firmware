@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_termios_baud_rate 的调用。
+// 功能：解码 termios 输入波特率：检查 CIBAUD 位域，BOTHER 返回 c_ispeed，未设置输入波特率时回退 tty_termios_baud_rate
 // 名称：tty_termios_input_baud_rate
 // 地址：0xc0556a38
 // 组件：Linux

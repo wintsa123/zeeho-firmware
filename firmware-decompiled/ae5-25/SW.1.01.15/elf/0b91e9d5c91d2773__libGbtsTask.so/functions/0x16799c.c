@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtAvReconfigureReqHandler：处理相关业务逻辑；调用 CsrPmemFree、FUN_0016556c、CsrPmemAlloc、memcpy、FUN_001668ac，操作全局量 LAB_001679ee、DAT_002dc6c0，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvReconfigureReqHandler
 // 地址：0x16799c
 // 组件：libGbtsTask.so

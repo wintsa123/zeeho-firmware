@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、mutex_lock 的调用。
+// 功能：为 rename 同时锁两个目录：同目录只 down_write 一次；否则按父子关系排序后分别对父目录加 down_write 并用 mutex_lock 防止并发，返回需要后续解锁的目录指针。
 // 名称：lock_rename
 // 地址：0xc049ae94
 // 组件：Linux

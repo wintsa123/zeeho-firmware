@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OssObjectRequest::Bucket_abi_cxx11_、OssObjectRequest::Key_abi_cxx11_ 的调用。
+// 功能：实现 GetObject：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssEncryptionClient::GetObject、OssObjectRequest::Bucket_abi_cxx11_、OssObjectRequest::Key_abi_cxx11_、HeadObjectRequest::HeadObjectRequest、OssObjectRequest::RequestPayer，使用字符串 "ValidateError"，根据条件分支处理，返回处理结果。
 // 名称：GetObject
 // 地址：0x1accb4
 // 组件：libalibabacloud-oss-cpp-sdk.so

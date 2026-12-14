@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __class_create、printk 的调用。
+// 功能：初始化 vtconsole 设备类：创建 vtconsole 类并为每个已注册虚拟终端控制台调用 device_create_with_groups 创建 vtcon%i 设备节点。
 // 名称：vtconsole_class_init
 // 地址：0xc07eaa40
 // 组件：Linux

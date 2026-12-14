@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QWidget::setStyleSheet 的调用。
+// 功能：FnClickDialog::autoLightOff：关闭自动大灯高亮样式；把 this+0x58 控件样式设为白字/20% 白底的高亮样式，把 this+0x5c 设为 60% 白字/透明底的非高亮样式。
 // 名称：autoLightOff
 // 地址：0x10e750
 // 组件：libdashclustoractivity.so

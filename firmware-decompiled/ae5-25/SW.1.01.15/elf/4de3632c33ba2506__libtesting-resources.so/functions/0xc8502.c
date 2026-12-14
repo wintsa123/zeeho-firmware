@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：vector<TestSuite*>::_M_insert_aux：复制构造末尾元素并右移插入点后的元素，再把新元素写入插入位置。
 // 名称：_M_insert_aux<testing::TestSuite*>
 // 地址：0xc8502
 // 组件：libtesting-resources.so

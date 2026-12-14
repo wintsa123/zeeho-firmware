@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<EntranceInfo_t>::detach_helper_grow：调用 QListData::detach_grow 扩容并在插入点腾位，分两段用 node_copy 深拷贝原有 EntranceInfo_t 元素，deref 旧列表数据并在归零时调用 FUN_4212dfd6，返回新插入区首地址。
 // 名称：detach_helper_grow
 // 地址：0x4212e08a
 // 组件：libsysset.so.1.0.0

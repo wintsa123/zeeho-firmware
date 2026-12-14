@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _update_beacon、printk 的调用。
+// 功能：实现 bss_cap_update_on_sta_join：设置、写入或发送数据；调用 _update_beacon、printk、rtw_ht_operation_update、associated_clients_update，使用字符串 "bss_cap_update_on_sta_join"，并访问全局量 LAB_00051772，根据条件分支处理。
 // 名称：bss_cap_update_on_sta_join
 // 地址：0x516d4
 // 组件：8733bs.ko

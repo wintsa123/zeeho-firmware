@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 diagnostics_relay_query_ioregistry_plane：查询、读取或获取所需数据；调用 plist_new_dict、plist_new_string、plist_dict_set_item、FUN_0001fd60、plist_free，使用字符串 "CurrentPlane"，根据条件分支处理，读写参数对象字段。
 // 名称：diagnostics_relay_query_ioregistry_plane
 // 地址：0x202e0
 // 组件：libimobiledevice-1.0.so.6.0.1

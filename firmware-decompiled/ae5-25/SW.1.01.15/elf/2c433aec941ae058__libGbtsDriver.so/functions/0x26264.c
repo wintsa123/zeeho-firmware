@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、CsrStrNCpyZero 的调用。
+// 功能：实现 CsrUartDrvOpen：初始化、分配或创建对象并建立所需关联；调用 driver_get_log_level、fprintf、FUN_00025890、CsrStrNCpyZero，使用字符串 "[GOC-E] test GocUartDrvOpen instInUse:%d,baud…"，并访问全局量 DAT_001385f4，根据条件分支处理。
 // 名称：CsrUartDrvOpen
 // 地址：0x26264
 // 组件：libGbtsDriver.so

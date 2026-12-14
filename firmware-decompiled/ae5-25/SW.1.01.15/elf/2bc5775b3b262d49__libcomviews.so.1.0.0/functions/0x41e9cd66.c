@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IconGrid::getCurrentPage、IconGrid::changeToPage 的调用。
+// 功能：GridWidget 回到首页：当前页非 0 时切换回第 0 页。
 // 名称：moveToTop
 // 地址：0x41e9cd66
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0007ece8、FUN_00020f7a。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0007ece8、FUN_00020f7a、FUN_000b09d4、FUN_0007f36c、FUN_000204c8，使用字符串 "KaY: No SAK available to build Distributed SA…"，并访问全局量 DAT_00171928，根据条件分支处理。
 // 名称：FUN_0007f6b0
 // 地址：0x7f6b0
 // 组件：wpa_supplicant

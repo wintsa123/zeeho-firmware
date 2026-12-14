@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mld_in_v1_mode、mld_ifc_start_timer 的调用。
+// 功能：MLD接口状态事件处理：若设备处于MLDv1兼容模式则直接返回，否则同步接口记录并调用mld_ifc_start_timer安排延迟发送。
 // 名称：mld_ifc_event
 // 地址：0xc06b19cc
 // 组件：Linux

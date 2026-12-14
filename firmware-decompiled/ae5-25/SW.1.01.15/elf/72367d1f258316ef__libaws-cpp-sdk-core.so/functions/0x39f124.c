@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tuple 的调用。
+// 功能：复制 SubmitToThread 捕获包装对象：复制前置 getter 结果并移动构造内部 tuple<std::function<void()>>。
 // 名称：FUN_0039f124
 // 地址：0x39f124
 // 组件：libaws-cpp-sdk-core.so

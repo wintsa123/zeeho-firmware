@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0029b936、FUN_001c9ef2。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 FUN_0029b936、std::forward<std::__cxx11::string_const&>、FUN_001c9ef2，返回处理结果。
 // 名称：FUN_002900fc
 // 地址：0x2900fc
 // 组件：libaws-cpp-sdk-s3.so

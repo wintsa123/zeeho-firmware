@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_destroy、aws_hash_table_clean_up 的调用。
+// 功能：销毁端点规则集对象：释放参数表、规则列表与分配器内存；入参 param_1，返回无返回值。
 // 名称：FUN_00551c98
 // 地址：0x551c98
 // 组件：libaws-cpp-sdk-core.so

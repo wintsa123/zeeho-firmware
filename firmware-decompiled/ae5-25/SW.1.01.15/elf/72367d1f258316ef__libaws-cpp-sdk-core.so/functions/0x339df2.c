@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：为唯一键插入查找位置：比较 int_const 键并返回插入点及是否发现重复键
 // 名称：_M_get_insert_unique_pos
 // 地址：0x339df2
 // 组件：libaws-cpp-sdk-core.so

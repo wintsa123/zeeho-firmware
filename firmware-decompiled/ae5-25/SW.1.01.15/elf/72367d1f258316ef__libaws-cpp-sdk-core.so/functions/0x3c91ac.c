@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_extract、_M_v 的调用。
+// 功能：在 std::thread::id→std::thread 中原地构造一个 thread::id→thread 节点：分配节点并以给定参数构造 pair，按唯一键插入并返回 {iterator,bool}。
 // 名称：_M_emplace<std::thread::id_const&,std::thread>
 // 地址：0x3c91ac
 // 组件：libaws-cpp-sdk-core.so

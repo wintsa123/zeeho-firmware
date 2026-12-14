@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_memcmp 的调用。
+// 功能：实现 rtw_dbg_skb_process：解析输入并执行相应处理流程；调用 printk、length、_rtw_memcmp，使用字符串 "%s%sRTW: %s [WARN] recv_frame length(%d:%d) …"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_dbg_skb_process
 // 地址：0x3d40a
 // 组件：8733bs.ko

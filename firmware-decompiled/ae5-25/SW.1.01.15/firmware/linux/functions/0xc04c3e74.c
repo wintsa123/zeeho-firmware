@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_readdir、proc_pid_readdir 的调用。
+// 功能：proc_root_readdir：proc 根目录读取；先对位置小于 0x100 的条目调用 proc_readdir 列出固定项，成功后把位置推到 0x100，再从 0x100 开始调用 proc_pid_readdir 枚举各 pid 目录。
 // 名称：proc_root_readdir
 // 地址：0xc04c3e74
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：实现 nl_connect：初始化、分配或创建对象并建立所需关联；调用 socket、__errno_location、nl_strerror_l、fprintf、d，使用字符串 "DBG<4>%20s:%-4u %s: nl_connect(%p): socket() …"，并访问全局量 LAB_0001c90a，根据条件分支处理。
 // 名称：nl_connect
 // 地址：0x1c7a0
 // 组件：libnl-3.so.200.26.0

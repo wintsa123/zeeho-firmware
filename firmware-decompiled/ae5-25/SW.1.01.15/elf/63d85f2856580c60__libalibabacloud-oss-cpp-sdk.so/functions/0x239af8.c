@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _State、_M_get_matcher 的调用。
+// 功能：实现 _M_insert_matcher：设置、写入或发送数据；调用 _State、_M_get_matcher、move<std::__detail::_State<char>&>、_M_insert_state，返回处理结果。
 // 名称：_M_insert_matcher
 // 地址：0x239af8
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_free、av_frame_clone 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 av_frame_free、av_frame_clone、av_pix_fmt_desc_get、avpriv_frame_get_metadatap、CARRY4，使用字符串 "top"，并访问全局量 LAB_000645a4_1，按多分支选择处理路径。
 // 名称：FUN_00064608
 // 地址：0x64608
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：向字节缓冲区重复写入 n 个相同字节：容量不足返回0，否则用 memset 填充并增加已写长度。
 // 名称：aws_byte_buf_write_u8_n
 // 地址：0x55f344
 // 组件：libaws-cpp-sdk-core.so

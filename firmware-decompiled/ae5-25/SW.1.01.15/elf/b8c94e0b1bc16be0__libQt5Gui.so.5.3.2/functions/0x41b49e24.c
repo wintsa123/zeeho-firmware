@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 uriValue、QVariant::toString 的调用。
+// 功能：实现 borderImageValue：处理相关业务逻辑；调用 QCss::Declaration::borderImageValue、uriValue、FUN_41ad6ade、QVariant::toString、QString::toInt，操作全局量 LAB_41b49ed4、DAT_41beea88，根据条件分支处理，包含循环遍历。
 // 名称：borderImageValue
 // 地址：0x41b49e24
 // 组件：libQt5Gui.so.5.3.2

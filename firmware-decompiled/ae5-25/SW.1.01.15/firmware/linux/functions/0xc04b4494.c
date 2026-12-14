@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_workqueue_key、HintPreloadData 的调用。
+// 功能：为 DIO 启用延迟完成：若尚未设置则置 dio+0x30 标志，并在所属块设备延迟工作队列为空时以 "dio/%s" 为名创建单线程工作队列（__alloc_workqueue_key），用原子比较交换把它安装到 disk+0x2ac；创建失败返回 -ENOMEM，竞争失败销毁新队列
 // 名称：dio_set_defer_completion
 // 地址：0xc04b4494
 // 组件：Linux

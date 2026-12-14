@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、AutoTrace 的调用。
+// 功能：实现 moveTempStateStackToStateStack：复制、移动或整理数据；调用 HierarchicalStateMachine::SmHandler::moveTempStateStackToStateStack、AutoTrace::AutoTrace、AutoTrace::~AutoTrace，使用字符串 "SmHandler"，包含循环遍历，读写参数对象字段。
 // 名称：moveTempStateStackToStateStack
 // 地址：0x198d0
 // 组件：libHStateMachine.so.2.0.3

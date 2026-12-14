@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BitStream_new、BitStream_append 的调用。
+// 功能：按位追加数值：把 param_3 的低 param_2 位按高位优先追加到位流。
 // 名称：BitStream_appendNum
 // 地址：0x41ea7740
 // 组件：libcomviews.so.1.0.0

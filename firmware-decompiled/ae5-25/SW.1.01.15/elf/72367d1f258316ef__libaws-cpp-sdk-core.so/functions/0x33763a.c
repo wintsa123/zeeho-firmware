@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、_M_ptr 的调用。
+// 功能：释放 unique_ptr 对指针的所有权并返回裸指针，不销毁对象
 // 名称：release
 // 地址：0x33763a
 // 组件：libaws-cpp-sdk-core.so

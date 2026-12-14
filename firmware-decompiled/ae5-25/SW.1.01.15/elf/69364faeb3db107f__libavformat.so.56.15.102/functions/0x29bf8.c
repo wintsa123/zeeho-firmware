@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rl32、avio_rb32 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 avio_rl32、avio_rb32、av_log、avio_skip、FUN_0009f228，使用字符串 "Invalid negative data size \'%d\' found "，并访问全局量 DAT_000af260，根据条件分支处理。
 // 名称：FUN_00029bf8
 // 地址：0x29bf8
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、android::VectorImpl::clear 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00017c9c、FUN_00022534、operator_delete、android::Mutex::lock、android::VectorImpl::clear，使用字符串 "WifiManagerImpl"，并访问全局量 PTR_FUN_0001cc48_1_0003e5ec，根据条件分支处理。
 // 名称：FUN_0001cae4
 // 地址：0x1cae4
 // 组件：networkmanager

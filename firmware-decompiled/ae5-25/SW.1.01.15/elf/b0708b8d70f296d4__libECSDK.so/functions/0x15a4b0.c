@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DomainNameHashValue、AuthGroupForRecord 的调用。
+// 功能：实现 RemoveAuthRecord：清理、释放相关资源或注销对象；调用 DomainNameHashValue、AuthGroupForRecord、GetRRDisplayString_rdb、LogMsgWithLevel，使用字符串 "RemoveAuthRecord: ERROR!! AuthGroup not found…"，并访问全局量 LAB_0015a50c，根据条件分支处理。
 // 名称：RemoveAuthRecord
 // 地址：0x15a4b0
 // 组件：libECSDK.so

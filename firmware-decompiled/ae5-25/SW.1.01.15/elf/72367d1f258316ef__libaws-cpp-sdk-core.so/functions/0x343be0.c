@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr、get_deleter 的调用。
+// 功能：unique_ptr<Directory, Aws::Deleter>::reset：将新指针与内部指针交换，若旧指针非空则通过 Aws::Deleter 释放旧 Directory。
 // 名称：reset
 // 地址：0x343be0
 // 组件：libaws-cpp-sdk-core.so

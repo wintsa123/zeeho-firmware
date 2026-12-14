@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 con_release_unimap、kfree 的调用。
+// 功能：释放控制台 unimap 并清空其指针，恢复默认映射状态。
 // 名称：con_free_unimap
 // 地址：0xc055e9f0
 // 组件：Linux

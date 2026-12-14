@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_mkdir、printk 的调用。
+// 功能：在 procfs 创建 sp_psu 目录及权限 0666 的条目，失败时打印错误并返回 -ENOMEM。
 // 名称：psu_create_procfs_entry
 // 地址：0xc041a83c
 // 组件：Linux

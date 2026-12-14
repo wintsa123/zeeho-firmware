@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_endpoints_scope_value_new 的调用。
+// 功能：向端点请求上下文添加布尔变量；入参 param_1、param_2、param_3、param_4、param_5，主要调用 aws_endpoints_scope_value_new、aws_hash_table_put、aws_endpoints_scope_value_destroy、FUN_0054c208，并更新 p2+0x10 指针对应字段，返回布尔判断结果。
 // 名称：aws_endpoints_request_context_add_boolean
 // 地址：0x54e2b0
 // 组件：libaws-cpp-sdk-core.so

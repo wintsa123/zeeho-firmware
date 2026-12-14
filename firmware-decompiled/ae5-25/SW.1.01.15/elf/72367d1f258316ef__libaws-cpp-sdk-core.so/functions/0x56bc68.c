@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_get_hard_limit_io_handles、setrlimit64 的调用。
+// 功能：设置文件描述符软限制：先取硬限制，请求值超过硬限制时报错 0x22，否则填充 rlimit 并调用 setrlimit64(RLIMIT_NOFILE) 设置软限制，系统调用失败同样报错 0x22。
 // 名称：aws_set_soft_limit_io_handles
 // 地址：0x56bc68
 // 组件：libaws-cpp-sdk-core.so

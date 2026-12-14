@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 syncState：执行同步、等待或加解锁操作；调用 QPaintEngine::syncState，根据条件分支处理，返回处理结果。
 // 名称：syncState
 // 地址：0x41b7a12a
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar12 偏移 0x132f6 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d965a6、FUN_ram_02d8958e、FUN_ram_02e6869e、resolution、FUN_ram_02dd1a50，使用字符串 "[H264]H264_SERR_INVALID_SPS, unsupport resolu…"，并访问全局量 LAB_ram_02dd7e4e，根据条件分支处理。
 // 名称：FUN_ram_02dd7c30
 // 地址：0x2dd7c30
 // 组件：eCos

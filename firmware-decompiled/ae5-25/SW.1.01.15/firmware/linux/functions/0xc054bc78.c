@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、lock_fb_info 的调用。
+// 功能：sysfs 属性 modes 的 store 回调：校验写入长度是 56 字节 fb_videomode 的整数倍（否则 -EINVAL），计算模式个数；加 console_lock 与 fb_info 锁后把现有 modelist 剪下暂存到临时表头，调用 fb_videomode_to_modelist 用用户数据构建新列表加入 fb_info，再调用 fb_new_modelist 测试筛选；若 fb_new_modelist 返回 0 则销毁旧模式表，否则销毁新表并恢复旧列表；解锁并返回 0。
 // 名称：store_modes
 // 地址：0xc054bc78
 // 组件：Linux

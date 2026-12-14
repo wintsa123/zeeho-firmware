@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 force_sig_info 的调用。
+// 功能：向被跟踪任务发送断点 SIGTRAP，并把异常地址写入 siginfo
 // 名称：ptrace_break
 // 地址：0xc040ec4c
 // 组件：Linux

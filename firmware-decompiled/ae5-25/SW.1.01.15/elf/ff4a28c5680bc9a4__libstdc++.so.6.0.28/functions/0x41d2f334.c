@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _V2::system_category、is_empty 的调用。
+// 功能：实现 is_empty：构造异常对象并抛出异常；调用 std::filesystem::is_empty、_V2::system_category、__cxa_allocate_exception、std::string::string、filesystem_error::filesystem_error，使用字符串 "cannot check if file is empty"，根据条件分支处理，返回处理结果。
 // 名称：is_empty
 // 地址：0x41d2f334
 // 组件：libstdc++.so.6.0.28

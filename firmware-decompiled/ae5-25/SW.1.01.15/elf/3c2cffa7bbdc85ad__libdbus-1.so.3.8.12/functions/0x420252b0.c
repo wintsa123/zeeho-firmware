@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_set_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_4202d4dc、thunk_FUN_4202e7ec、FUN_42031b90、FUN_4203009c、socket，使用字符串 "Could not read nonce from socket (fd=%d)"，并访问全局量 LAB_4202535a，根据条件分支处理。
 // 名称：FUN_420252b0
 // 地址：0x420252b0
 // 组件：libdbus-1.so.3.8.12

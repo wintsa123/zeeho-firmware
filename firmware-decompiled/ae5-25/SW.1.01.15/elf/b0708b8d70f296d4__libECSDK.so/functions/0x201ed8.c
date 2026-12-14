@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、EC_GROUP_have_precompute_mult 的调用。
+// 功能：实现 ec_GF2m_simple_mul：处理相关业务逻辑；调用 BN_CTX_new、EC_GROUP_have_precompute_mult、ec_wNAF_mul、EC_POINT_new、EC_POINT_free，使用字符串 "ec2_mult.c"，并访问全局量 LAB_00201f22，根据条件分支处理。
 // 名称：ec_GF2m_simple_mul
 // 地址：0x201ed8
 // 组件：libECSDK.so

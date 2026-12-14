@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_new_error、dbus_message_unref 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dbus_message_new_error、thunk_FUN_4202c4c8、dbus_message_unref、FUN_42026038，使用字符串 "org.freedesktop.DBus.Error.NoReply"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_42026050
 // 地址：0x42026050
 // 组件：libdbus-1.so.3.8.12

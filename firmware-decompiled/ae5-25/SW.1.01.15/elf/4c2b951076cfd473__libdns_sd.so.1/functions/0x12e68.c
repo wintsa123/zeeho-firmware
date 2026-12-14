@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syslog、put_uint32 的调用。
+// 功能：实现 DNSServiceRemoveRecord：清理、释放相关资源或注销对象；调用 syslog、FUN_00011568、put_uint32、FUN_00011b14、free，使用字符串 "dnssd_clientstub DNSServiceRemoveRecord calle…"，并访问全局量 LAB_00012f0c，根据条件分支处理。
 // 名称：DNSServiceRemoveRecord
 // 地址：0x12e68
 // 组件：libdns_sd.so.1

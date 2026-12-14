@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __chk_fail、coprocessor_movefromRt 的调用。
+// 功能：实现 __gets_chk：处理相关业务逻辑；调用 __chk_fail、coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 LAB_41e116f8、LAB_41e1166c，根据条件分支处理，包含循环遍历。
 // 名称：__gets_chk
 // 地址：0x41e1163c
 // 组件：libc-2.30.so

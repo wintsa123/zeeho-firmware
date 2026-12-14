@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84 的调用。
+// 功能：设置 cJSON 数字值：把双精度值写入节点，并将 +0x14 的整数视图饱和到 INT_MIN 至 INT_MAX
 // 名称：cJSON_SetNumberHelper
 // 地址：0x573d10
 // 组件：libaws-cpp-sdk-core.so

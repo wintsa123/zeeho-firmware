@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QAbstractItemModel::dropMimeData 的调用。
+// 功能：实现 dropMimeData：处理相关业务逻辑；调用 QStandardItemModel::dropMimeData、QString::fromLatin1_helper、QAbstractItemModel::dropMimeData、QMimeData::data、QDataStream::QDataStream，使用字符串 "application/x-qstandarditemmodeldatalist"，并访问全局量 LAB_41bbd74e，根据条件分支处理。
 // 名称：dropMimeData
 // 地址：0x41bbd3fc
 // 组件：libQt5Gui.so.5.3.2

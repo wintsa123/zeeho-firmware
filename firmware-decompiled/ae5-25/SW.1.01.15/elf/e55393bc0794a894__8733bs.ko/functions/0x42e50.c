@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ATOMIC_READ 的调用。
+// 功能：实现 rtw_set_rpwm：设置、写入或发送数据；调用 printk、RPWM、ATOMIC_READ、rtw_hal_get_hwreg、rtw_hal_set_hwreg，使用字符串 "%s%sRTW: %s: RPWM timeout, force to set RPWM(…"，并访问全局量 LAB_00042f06，根据条件分支处理。
 // 名称：rtw_set_rpwm
 // 地址：0x42e50
 // 组件：8733bs.ko

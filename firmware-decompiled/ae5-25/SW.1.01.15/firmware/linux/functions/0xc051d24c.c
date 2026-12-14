@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的注册路径（blk_register_queue），调用 warn_slowpath_null、percpu_ref_switch_to_percpu、blk_queue_bypass_end。
+// 功能：注册队列到 sysfs 与块设备层：启用 percpu_ref、结束 bypass，创建 queue kobject/sysfs 属性，发送 uevent，并初始化 MQ 设备与调度器注册；失败逐项回滚。
 // 名称：blk_register_queue
 // 地址：0xc051d24c
 // 组件：Linux

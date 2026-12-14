@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_signing_clean_up_signing_tables、aws_unregister_log_subject_info_list 的调用。
+// 功能：清理 aws_auth 库单例：清理签名表，注销日志/错误项并反初始化 HTTP、cal、sdkutils 子库。
 // 名称：aws_auth_library_clean_up
 // 地址：0x407168
 // 组件：libaws-cpp-sdk-core.so

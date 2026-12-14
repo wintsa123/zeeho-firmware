@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_setopmode_cmd、set_channel_bwmode 的调用。
+// 功能：实现 rtw_ap_restore_network：处理相关业务逻辑；调用 rtw_setopmode_cmd、set_channel_bwmode、rtw_startbss_cmd、rtw_set_key、rtw_end_of_queue_search，使用字符串 "%s%sRTW: %s(%s) sta_info is null "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_ap_restore_network
 // 地址：0x52b54
 // 组件：8821cs.ko

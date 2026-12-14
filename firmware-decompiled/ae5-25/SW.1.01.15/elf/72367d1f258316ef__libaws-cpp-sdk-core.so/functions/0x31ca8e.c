@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 iVar1 偏移 4 处的操作。
+// 功能：把已有节点插入数组指定下标位置，处理首部/末尾插入并更新兄弟指针
 // 名称：cJSON_AS4CPP_InsertItemInArray
 // 地址：0x31ca8e
 // 组件：libaws-cpp-sdk-core.so

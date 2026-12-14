@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_warn 的调用。
+// 功能：非睡眠上下文写 GPIO 逻辑电平：校验描述符与芯片并检查 can_sleep，低有效时对值取反后调用 _gpiod_set_raw_value。
 // 名称：gpiod_set_value
 // 地址：0xc05473e0
 // 组件：Linux

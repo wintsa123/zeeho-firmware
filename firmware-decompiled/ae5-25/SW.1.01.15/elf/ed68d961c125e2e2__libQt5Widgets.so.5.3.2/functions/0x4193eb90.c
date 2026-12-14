@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHeaderView::count、QHeaderView::visualIndexAt 的调用。
+// 功能：实现 indexRowSizeHint：检查条件或比较数据并返回判断结果；调用 QTreeView::indexRowSizeHint、FUN_4193c71c、FUN_4186e0fe、QHeaderView::count、FUN_418cd89c，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：indexRowSizeHint
 // 地址：0x4193eb90
 // 组件：libQt5Widgets.so.5.3.2

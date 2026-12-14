@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_is_odd、BN_mod_exp_recp 的调用。
+// 功能：实现 BN_mod_exp：处理相关业务逻辑；调用 BN_is_odd、BN_mod_exp_recp、BN_get_flags、BN_mod_exp_mont_word、BN_mod_exp_mont，根据条件分支处理，返回处理结果。
 // 名称：BN_mod_exp
 // 地址：0x8d7c4
 // 组件：libcrypto.so.1.1

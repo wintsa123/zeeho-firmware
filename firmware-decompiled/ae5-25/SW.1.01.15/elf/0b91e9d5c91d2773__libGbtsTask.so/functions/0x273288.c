@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CID_ConfigTimerStart、FLOW_FixConfig 的调用。
+// 功能：实现 CID_FsmConfigInd：处理相关业务逻辑；调用 CID_ConfigTimerStart、FUN_0027249c、FUN_002724dc、FUN_00272258、FLOW_FixConfig，操作全局量 LAB_002732ae、LAB_002732bc，根据条件分支处理，包含循环遍历。
 // 名称：CID_FsmConfigInd
 // 地址：0x273288
 // 组件：libGbtsTask.so

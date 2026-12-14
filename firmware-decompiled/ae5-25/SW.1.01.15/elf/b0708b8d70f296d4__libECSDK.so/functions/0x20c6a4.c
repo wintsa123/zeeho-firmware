@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DSO_METHOD_openssl、ERR_put_error 的调用。
+// 功能：实现 DSO_global_lookup：查询、读取或获取所需数据；调用 DSO_METHOD_openssl、ERR_put_error，使用字符串 "dso_lib.c"，并访问全局量 DAT_00372d50，根据条件分支处理。
 // 名称：DSO_global_lookup
 // 地址：0x20c6a4
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、OBJ_nid2sn 的调用。
+// 功能：实现 CMS_SignerInfo_sign：转换、编码或序列化数据；调用 OBJ_obj2nid、OBJ_nid2sn、EVP_get_digestbyname、CMS_signed_get_attr_by_NID、X509_gmtime_adj，使用字符串 "crypto/cms/cms_sd.c"，并访问全局量 LAB_0009eb74，根据条件分支处理。
 // 名称：CMS_SignerInfo_sign
 // 地址：0x9ea84
 // 组件：libcrypto.so.1.1

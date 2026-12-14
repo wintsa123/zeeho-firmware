@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、dev_err 的调用。
+// 功能：解析 CDC 功能描述符集合：按 subtype 填充 cdc_parse 结构的 header/union/call mgmt/acm/ether 等成员指针，跳过垃圾字节并校验描述符长度。
 // 名称：cdc_parse_cdc_header
 // 地址：0xc05c2390
 // 组件：Linux

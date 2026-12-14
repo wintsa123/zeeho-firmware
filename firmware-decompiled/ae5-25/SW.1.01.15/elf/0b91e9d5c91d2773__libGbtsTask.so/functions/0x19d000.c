@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmReturnLowPowerSettings、CsrBtCmDmWriteLpSettingsForceLinkPolicyMsgSend 的调用。
+// 功能：实现 CsrBtCmDmWriteLpSettingsOverrideMssMsgSend：设置、写入或发送数据；调用 CsrBtCmReturnLowPowerSettings、CsrBtCmDmWriteLpSettingsForceLinkPolicyMsgSend、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtCmDmWriteLpSettingsOverrideMssMsgSend
 // 地址：0x19d000
 // 组件：libGbtsTask.so

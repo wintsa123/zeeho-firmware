@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 功能：从 iov_iter 读取数据到内核缓冲区并同时累加校验和：用户段用 csum_partial_copy_from_user，内核/pipe 段用 mmiocpy 或 csum_partial_copy_nocheck，返回复制的字节数并写出校验和。
 // 名称：csum_and_copy_from_iter
 // 地址：0xc053a8a4
 // 组件：Linux

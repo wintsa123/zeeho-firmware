@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：从字节游标复制创建 aws_string：断言分配器和游标有效，使用游标的数据指针与长度调用数组构造函数创建副本。
 // 名称：aws_string_new_from_cursor
 // 地址：0x56df8c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、readResumeActivity 的调用。
+// 功能：ExeSvcControl::prepare4ActivityResume：在自动打印作用域中读取持久化的活动恢复信息到 QString，输出 “resume <内容>” 调试日志，然后以该字符串和 this+0xc 处的 _ResumeActivityInfo 指针调用 checkActivityInfo 校验/恢复活动并返回结果。
 // 名称：prepare4ActivityResume
 // 地址：0x421e6e84
 // 组件：libexesvc.so.1.0.0

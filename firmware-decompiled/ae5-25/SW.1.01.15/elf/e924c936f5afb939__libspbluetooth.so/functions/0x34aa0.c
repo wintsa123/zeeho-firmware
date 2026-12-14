@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTAudioMgr_getAvrcpVersion：查询、读取或获取所需数据；调用 spbt::SPBlueToothImpl::BTAudioMgr_getAvrcpVersion、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTAudioMgr_getAvrcpVersion"，根据条件分支处理，返回处理结果。
 // 名称：BTAudioMgr_getAvrcpVersion
 // 地址：0x34aa0
 // 组件：libspbluetooth.so

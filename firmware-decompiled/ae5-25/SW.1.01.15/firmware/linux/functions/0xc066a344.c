@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tcp_send_ack_part_0 的调用。
+// 功能：发送立即 ACK：连接处于 CLOSE 时直接返回，否则以当前 snd_nxt 调用内部 __tcp_send_ack 构造并发出纯 ACK 段。
 // 名称：tcp_send_ack
 // 地址：0xc066a344
 // 组件：Linux

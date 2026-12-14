@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x10 处的函数指针间接调用。
+// 功能：CRC32::Update：取内部 Hash 实现并通过虚表偏移 0x10 的 Update(data,length) 把输入字节送入 CRC32 状态。
 // 名称：Update
 // 地址：0x34ed86
 // 组件：libaws-cpp-sdk-core.so

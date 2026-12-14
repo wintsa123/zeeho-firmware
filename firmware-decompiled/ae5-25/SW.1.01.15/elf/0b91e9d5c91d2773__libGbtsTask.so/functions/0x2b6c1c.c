@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CsrUint16Des：处理相关业务逻辑；调用 block，读写参数对象字段。
 // 名称：CsrUint16Des
 // 地址：0x2b6c1c
 // 组件：libGbtsTask.so

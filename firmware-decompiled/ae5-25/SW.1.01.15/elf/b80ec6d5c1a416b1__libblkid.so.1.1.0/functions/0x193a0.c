@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_init_debug、calloc 的调用。
+// 功能：实现 blkid_new_probe：初始化、分配或创建对象并建立所需关联；调用 blkid_init_debug、calloc、getpid、fprintf、FUN_00019368，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_0004f5b4，根据条件分支处理。
 // 名称：blkid_new_probe
 // 地址：0x193a0
 // 组件：libblkid.so.1.1.0

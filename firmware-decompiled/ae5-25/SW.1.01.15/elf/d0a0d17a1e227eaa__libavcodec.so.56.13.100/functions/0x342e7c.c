@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_exact_bits_per_sample、SBORROW4 的调用。
+// 功能：实现 av_get_audio_frame_duration：查询、读取或获取所需数据；调用 av_get_exact_bits_per_sample、FUN_003e8544、FUN_003e7d00、SBORROW4，操作全局量 LAB_00342f9e、LAB_003432d2，按多分支选择处理路径，读写参数对象字段。
 // 名称：av_get_audio_frame_duration
 // 地址：0x342e7c
 // 组件：libavcodec.so.56.13.100

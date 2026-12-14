@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：销毁解压流对象：释放 stream 后 kfree。
 // 名称：squashfs_decompressor_destroy
 // 地址：0xc04d50e0
 // 组件：Linux

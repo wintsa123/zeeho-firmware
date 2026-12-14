@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：读取节日彩蛋栈属性：property_get 读取 persist.sys.festivalindex 与 persist.sys.festivaltime，按 ":" 拆分解析索引和时间填回栈数组，无值时写默认值 0。
 // 名称：property_Stack_read
 // 地址：0x146f90
 // 组件：libdashclustoractivity.so

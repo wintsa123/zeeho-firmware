@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：获取设备的 master 上层设备：检查 rtnl 锁，遍历 upper 邻接列表返回 master 邻接项对应的 dev 指针，无 master 返回 NULL。
 // 名称：netdev_master_upper_dev_get
 // 地址：0xc062431c
 // 组件：Linux

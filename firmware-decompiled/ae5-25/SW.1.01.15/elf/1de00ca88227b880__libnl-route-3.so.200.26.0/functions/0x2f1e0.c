@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_dump_line、nl_cancel_down_bytes 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0002ef6c、nl_dump_line、nl_cancel_down_bytes、builtin_strncpy、FUN_0002d154，使用字符串 "Stats: bytes packets errors drop…"，并访问全局量 LAB_0002c86c_1，根据条件分支处理。
 // 名称：FUN_0002f1e0
 // 地址：0x2f1e0
 // 组件：libnl-route-3.so.200.26.0

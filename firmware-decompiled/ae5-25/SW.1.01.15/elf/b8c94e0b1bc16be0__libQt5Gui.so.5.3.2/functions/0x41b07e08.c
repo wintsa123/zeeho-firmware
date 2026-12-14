@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_create_read_struct、png_set_error_fn 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_create_read_struct、png_set_error_fn、png_create_info_struct、png_set_longjmp_fn、_setjmp，使用字符串 "1.6.37"，并访问全局量 LAB_41b0791c_1，根据条件分支处理。
 // 名称：FUN_41b07e08
 // 地址：0x41b07e08
 // 组件：libQt5Gui.so.5.3.2

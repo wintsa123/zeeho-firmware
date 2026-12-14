@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用标准分配器构造标准重试策略共享对象，返回 shared_ptr。
 // 名称：allocate_shared<Aws::Client::StandardRetryStrategy,std::allocator<Aws::Client::StandardRetryStrategy>>
 // 地址：0x3bc118
 // 组件：libaws-cpp-sdk-core.so

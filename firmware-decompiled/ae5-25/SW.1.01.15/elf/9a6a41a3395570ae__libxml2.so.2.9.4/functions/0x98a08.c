@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDocGetRootElement、xmlStrEqual 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlDocGetRootElement、xmlStrEqual、FUN_0008ca64、FUN_0008dcbc、__xmlSimpleError，使用字符串 "in_memory_buffer"，并访问全局量 LAB_00098c06，根据条件分支处理。
 // 名称：FUN_00098a08
 // 地址：0x98a08
 // 组件：libxml2.so.2.9.4

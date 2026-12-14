@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_obtain_object_check、ipcperms 的调用。
+// 功能：semctl 普通路径：按 cmd 分派 GETPID/GETVAL/GETALL/SETVAL/SETALL/GETNCNT/GETZCNT/GETUID/GETGID/SETUID/SETGID/SETPERM 等，获取集合、校验权限、读写用户数组，修改后调用 do_smart_update 唤醒等待者。
 // 名称：semctl_main
 // 地址：0xc04fd1c0
 // 组件：Linux

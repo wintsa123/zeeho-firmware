@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按下标从指针动态数组删除元素：用最后元素覆盖被删位置并递减长度，属于不保序的 swap-remove。
 // 名称：SwapRemove
 // 地址：0x3b40ce
 // 组件：libaws-cpp-sdk-core.so

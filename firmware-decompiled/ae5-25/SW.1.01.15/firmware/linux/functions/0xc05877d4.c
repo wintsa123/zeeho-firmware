@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_remove、devres_free 的调用。
+// 功能：移除并释放 devres 资源：devres_remove 找到节点后执行其 release 回调，再 devres_free 释放节点。
 // 名称：devres_release
 // 地址：0xc05877d4
 // 组件：Linux

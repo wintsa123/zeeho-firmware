@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理 OTA 开始请求：解析报文负载 JSON 的 fileName/version/md5/fileSize/vehicleType 并保存，初始化 OTA 进度与文件句柄，检查升级条件后启动 OTA 并通过 code JSON 回包。
 // 名称：otaStartMessage
 // 地址：0x4d5d4
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prctl、pthread_exit 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、prctl、pthread_exit、epoll_wait、bw_debug，使用字符串 "epoll_thread"，并访问全局量 DAT_00049314，按多分支选择处理路径。
 // 名称：FUN_00023454
 // 地址：0x23454
 // 组件：librtkvnd.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：kthread_worker 主循环：取工作队列头部 work 执行，处理 flush 完成量、暂停与冻结请求，队列为空时 schedule 睡眠直到新工作。
 // 名称：kthread_worker_fn
 // 地址：0xc042f9d8
 // 组件：Linux

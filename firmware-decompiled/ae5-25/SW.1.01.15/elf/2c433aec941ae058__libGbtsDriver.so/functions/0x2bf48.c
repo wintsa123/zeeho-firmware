@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、driver_get_log_level 的调用。
+// 功能：实现 rechange_firmware：处理相关业务逻辑；调用 strstr、driver_get_log_level、fprintf、driver_CsrPmemFree、FUN_0002ba6c，使用字符串 "BCM4373A0"，并访问全局量 DAT_00143b9c，根据条件分支处理。
 // 名称：rechange_firmware
 // 地址：0x2bf48
 // 组件：libGbtsDriver.so

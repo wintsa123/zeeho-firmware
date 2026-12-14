@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod、CARRY4 的调用。
+// 功能：实现 thunk_FUN_414ef5ea：处理相关业务逻辑；调用 __aeabi_uldivmod、FUN_414e99f4、FUN_414ea670、FUN_414eb2ec、FUN_414ebf68，操作全局量 LAB_414ef7d6，根据条件分支处理，包含循环遍历。
 // 名称：thunk_FUN_414ef5ea
 // 地址：0x414ef86e
 // 组件：libQt5Core.so.5.3.2

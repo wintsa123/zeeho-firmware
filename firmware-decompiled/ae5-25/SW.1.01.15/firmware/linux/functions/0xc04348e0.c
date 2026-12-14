@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 can_nice_part_0 的调用。
+// 功能：判断是否允许把任务 nice 降低到指定值：若任务当前 nice 不小于目标值直接允许，否则调用 can_nice_part_0 检查 CAP_SYS_NICE 能力。
 // 名称：can_nice
 // 地址：0xc04348e0
 // 组件：Linux

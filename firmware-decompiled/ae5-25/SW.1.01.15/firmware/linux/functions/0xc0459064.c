@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：启动一次 cgroup 任务迁移：关闭中断后沿 cgroup 祖先链（按 param_2 决定是否上溯）把带迁移标记的节点加入 taskset，恢复中断并调用 cgroup_taskset_migrate 执行。
 // 名称：cgroup_migrate
 // 地址：0xc0459064
 // 组件：Linux

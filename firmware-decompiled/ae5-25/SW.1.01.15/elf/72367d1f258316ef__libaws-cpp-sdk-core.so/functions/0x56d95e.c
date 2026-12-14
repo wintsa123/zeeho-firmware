@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy_secure 的调用。
+// 功能：清理命令执行结果：结果指针非空时安全销毁其中偏移 4 和偏移 8 保存的两个字符串，防止命令输出内容残留。
 // 名称：aws_run_command_result_cleanup
 // 地址：0x56d95e
 // 组件：libaws-cpp-sdk-core.so

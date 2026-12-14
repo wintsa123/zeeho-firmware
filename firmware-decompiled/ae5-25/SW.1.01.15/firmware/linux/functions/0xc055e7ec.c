@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vc_cons_allocated、memcmp 的调用。
+// 功能：在控制台间合并相同 unimap：遍历其他已分配 VC，比较映射内容相同则共享并释放重复表。
 // 名称：con_unify_unimap
 // 地址：0xc055e7ec
 // 组件：Linux

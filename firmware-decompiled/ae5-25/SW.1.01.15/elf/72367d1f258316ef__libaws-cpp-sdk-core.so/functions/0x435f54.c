@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s_get_active_stream_for_incoming_frame、aws_h2err_failed 的调用。
+// 功能：处理入站 HEADERS 起始回调：服务端校验连接角色后调用 s_get_active_stream_for_incoming_frame（帧类型 1）定位流，存在则调用 aws_h2_stream_on_decoder_headers_begin，并把流处理返回的 H2 错误向上传递；连接方向不符返回错误 0x25
 // 名称：FUN_00435f54
 // 地址：0x435f54
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、png_malloc 的调用。
+// 功能：实现 png_set_filter：设置、写入或发送数据；调用 png_error、FUN_42057d44、FUN_42057d2c、png_malloc，使用字符串 "Unknown custom filter method"，并访问全局量 LAB_420676f4，按多分支选择处理路径。
 // 名称：png_set_filter
 // 地址：0x42067638
 // 组件：libpng16.so.16.37.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 1 按位与的结果是否为零。
+// 功能：实现 LYM_ULP_Store_Local_Supported_Features：设置、写入或发送数据；调用 block，根据条件分支处理。
 // 名称：LYM_ULP_Store_Local_Supported_Features
 // 地址：0x262130
 // 组件：libGbtsTask.so

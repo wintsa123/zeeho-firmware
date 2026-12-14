@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_regsty_chk_target_tx_power_valid、phy_is_tx_power_by_rate_needed 的调用。
+// 功能：实现 phy_load_tx_power_ext_info：查询、读取或获取所需数据；调用 rtw_regsty_chk_target_tx_power_valid、phy_is_tx_power_by_rate_needed、phy_load_tx_power_by_rate、phy_is_tx_power_limit_needed、phy_load_tx_power_limit，根据条件分支处理，读写参数对象字段。
 // 名称：phy_load_tx_power_ext_info
 // 地址：0xa2ac0
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 schedule_timeout 的调用。
+// 功能：位等待的超时等待动作(bit_wait_timeout)：若剩余超时已不足(阈值 -30000)则返回 -ETIME(-11)；否则 schedule_timeout(timeout+30000) 睡眠，醒来后按唤醒模式(param_2 & 0x81)与任务 thread_info flags/PF 标志判断，有可打断信号时返回 -EINTR(-4)，否则返回0。
 // 名称：bit_wait_timeout
 // 地址：0xc06cd304
 // 组件：Linux

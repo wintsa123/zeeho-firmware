@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Upgrade timer_restart 中可见启动定时器。
+// 功能：重启升级定时器：调用 QTimer::start 重新启动定时器并清零计数/状态字段 0xb0。
 // 名称：timer_restart
 // 地址：0x161638
 // 组件：libdashclustoractivity.so

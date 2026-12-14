@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/stat 表项，输出 CPU、系统与进程统计信息。
 // 名称：proc_stat_init
 // 地址：0xc07e854c
 // 组件：Linux

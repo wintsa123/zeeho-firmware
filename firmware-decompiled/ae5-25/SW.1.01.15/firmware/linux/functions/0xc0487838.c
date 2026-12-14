@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap_do_scheduled_discard 的调用。
+// 功能：在 SSD 友好 cluster 中尝试分配 swap 槽：检查 si->cluster_next 对应的 cluster 是否可用，在其中找空闲槽并更新 cluster_next/swap_map，成功返回 offset，失败返回 0 交慢速路径。
 // 名称：scan_swap_map_try_ssd_cluster
 // 地址：0xc0487838
 // 组件：Linux

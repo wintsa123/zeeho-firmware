@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：设置 BYO 客户端 TLS 通道处理器回调；未启用 BYO_CRYPTO 时仅检查 logger 并可能以错误码 0x404 记录 SetBYOCryptoClientTlsCallback 无效果的警告。
 // 名称：SetBYOCryptoClientTlsCallback
 // 地址：0x3e7b10
 // 组件：libaws-cpp-sdk-core.so

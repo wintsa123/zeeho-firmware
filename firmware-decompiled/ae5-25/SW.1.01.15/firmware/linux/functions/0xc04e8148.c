@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的获取路径（fuse_ctl_file_conn_get），调用 mutex_lock、fuse_conn_get、mutex_unlock。
+// 功能：从控制文件获取连接并加引用：加全局 mutex 读取 file+0x120 处保存的 fuse_conn，存在时 fuse_conn_get，返回是否成功。
 // 名称：fuse_ctl_file_conn_get
 // 地址：0xc04e8148
 // 组件：Linux

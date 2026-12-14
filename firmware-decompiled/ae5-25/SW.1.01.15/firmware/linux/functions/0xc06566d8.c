@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_push、__ip_select_ident 的调用。
+// 功能：为请求套接字构造并发送 IPv4 报文（如 SYN）：压入 IP 头，填写地址、选项与标识，计算校验和后调用 ip_local_out。
 // 名称：ip_build_and_send_pkt
 // 地址：0xc06566d8
 // 组件：Linux

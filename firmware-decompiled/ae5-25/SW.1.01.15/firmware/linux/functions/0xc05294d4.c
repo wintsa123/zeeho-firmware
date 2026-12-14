@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、bsg_get_done_cmd 的调用。
+// 功能：读取 bsg 完成命令：等待 done_list 中命令就绪，调用 blk_complete_sgv4_hdr_rq 回填结果并释放命令。
 // 名称：bsg_read
 // 地址：0xc05294d4
 // 组件：Linux

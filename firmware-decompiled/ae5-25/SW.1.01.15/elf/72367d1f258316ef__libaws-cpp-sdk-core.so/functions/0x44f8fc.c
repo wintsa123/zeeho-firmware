@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_future_impl_get_result_address 的调用。
+// 功能：窥视 HTTP 消息 future 的结果槽：读取槽位中的消息指针但不转移所有权
 // 名称：aws_future_http_message_peek_result
 // 地址：0x44f8fc
 // 组件：libaws-cpp-sdk-core.so

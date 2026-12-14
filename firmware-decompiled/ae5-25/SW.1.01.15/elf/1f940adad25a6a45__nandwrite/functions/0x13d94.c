@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 printf、FUN_00011eb8、FUN_00013418、FUN_00013878、fprintf，使用字符串 "%s: run torture test for PEB %d "，并访问全局量 DAT_000168d0，根据条件分支处理。
 // 名称：FUN_00013d94
 // 地址：0x13d94
 // 组件：nandwrite

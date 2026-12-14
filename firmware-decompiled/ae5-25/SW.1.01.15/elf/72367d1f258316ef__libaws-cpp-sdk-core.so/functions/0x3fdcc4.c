@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_raise_error_private 的调用。
+// 功能：数组列表错误上报：调用 aws_raise_error_private 设置线程错误码并返回 -1，作为 add_list 校验失败统一出口。
 // 名称：FUN_003fdcc4
 // 地址：0x3fdcc4
 // 组件：libaws-cpp-sdk-core.so

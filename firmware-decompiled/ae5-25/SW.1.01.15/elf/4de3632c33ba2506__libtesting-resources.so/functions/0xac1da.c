@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestResult::Clear 的调用。
+// 功能：清空测试套件的汇总 TestResult 数据。
 // 名称：ClearResult
 // 地址：0xac1da
 // 组件：libtesting-resources.so

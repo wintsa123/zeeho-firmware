@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：logger ioctl：处理获取日志缓冲大小、日志长度、下一条记录长度与清空等控制命令，并做权限检查。
 // 名称：logger_ioctl
 // 地址：0xc060d96c
 // 组件：Linux

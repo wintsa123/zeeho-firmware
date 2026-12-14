@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：释放 QList<QSharedPointer<Notify>> 数据块：先批量析构区间内元素，再调用 QListData::dispose 释放数据。
 // 名称：FUN_41fa5120
 // 地址：0x41fa5120
 // 组件：libappframework.so.1.0.0

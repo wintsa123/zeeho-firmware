@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、dmem_load_page 的调用。
+// 功能：cleancache get_page 回调：拆出 pool/key/offset/page 参数调用 dmem_load_page，成功递增 get 计数
 // 名称：gcma_cleancache_get_page
 // 地址：0xc048fd70
 // 组件：Linux

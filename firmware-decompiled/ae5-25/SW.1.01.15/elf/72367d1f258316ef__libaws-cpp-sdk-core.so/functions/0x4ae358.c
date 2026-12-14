@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：根据握手类型位标志返回 Negotiation/ClientHello 等名称
 // 名称：s2n_connection_get_handshake_type_name
 // 地址：0x4ae358
 // 组件：libaws-cpp-sdk-core.so

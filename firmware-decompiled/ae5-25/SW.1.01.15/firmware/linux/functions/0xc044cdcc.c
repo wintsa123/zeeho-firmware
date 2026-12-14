@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、SEQ_printf 的调用。
+// 功能：SysRq 定时器列表导出：记录当前 ktime，向控制台打印版本头、CPU 定时器队列和 tick 设备详情，底层的 SEQ_printf 在 seq_file 为空时走 printk。
 // 名称：sysrq_timer_list_show
 // 地址：0xc044cdcc
 // 组件：Linux

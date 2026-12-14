@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 x_CheckSavedPos：检查条件或比较数据并返回判断结果；调用 ECSDK_MARKUP::CMarkup::x_CheckSavedPos、std::__cxx11::string::_M_assign，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：x_CheckSavedPos
 // 地址：0x18c53c
 // 组件：libECSDK.so

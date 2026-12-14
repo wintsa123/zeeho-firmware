@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_tls_exporter。
+// 功能：读取单字节长度/类型：调用 FUN_00514ee0 从 param_1 提取一个字节，失败时该值保持 0，返回读取值。
 // 名称：FUN_004e6c04
 // 地址：0x4e6c04
 // 组件：libaws-cpp-sdk-core.so

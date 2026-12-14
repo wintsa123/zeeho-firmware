@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 squashfs_copy_data、__memzero 的调用。
+// 功能：把 SquashFS 解压结果或零填充写入页缓存页：调用 squashfs_copy_data 填充数据、__memzero 清零剩余部分，flush_dcache_page 并解锁页。
 // 名称：squashfs_fill_page
 // 地址：0xc04d3094
 // 组件：Linux

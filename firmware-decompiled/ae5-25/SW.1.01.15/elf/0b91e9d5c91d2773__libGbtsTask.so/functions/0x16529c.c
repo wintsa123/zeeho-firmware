@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvDiscoverCfmSendReject、CsrBtAvGetCapabilitiesCfmSendReject 的调用。
+// 功能：实现 timeOutHandler：处理相关业务逻辑；调用 CsrBtAvDiscoverCfmSendReject、CsrBtAvGetCapabilitiesCfmSendReject、CsrBtAvSetConfigurationCfmSend、CsrBtAvClearStream、CsrBtAvGetConfigurationCfmSend，操作全局量 LAB_00165338、LAB_0016555e，按多分支选择处理路径，包含循环遍历。
 // 名称：timeOutHandler
 // 地址：0x16529c
 // 组件：libGbtsTask.so

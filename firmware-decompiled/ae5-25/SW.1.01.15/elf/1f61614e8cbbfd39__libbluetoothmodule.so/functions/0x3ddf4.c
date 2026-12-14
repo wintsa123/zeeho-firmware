@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：接听当前来电。
 // 名称：BTPhoneIMPL_acceptCall
 // 地址：0x3ddf4
 // 组件：libbluetoothmodule.so

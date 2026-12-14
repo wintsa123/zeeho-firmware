@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、pthread_cond_signal 的调用。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 HierarchicalStateMachine::Looper::stop、AutoTrace::AutoTrace、FUN_0001bc18、pthread_cond_signal、Thread::join，使用字符串 "Looper"，根据条件分支处理，返回处理结果。
 // 名称：stop
 // 地址：0x1bd04
 // 组件：libHStateMachine.so.2.0.2

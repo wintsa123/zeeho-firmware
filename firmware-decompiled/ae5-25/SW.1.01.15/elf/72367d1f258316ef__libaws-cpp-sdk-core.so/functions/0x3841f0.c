@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：BuiltInParameters 的 SetParameter 实现：在参数表中按键名删除旧项并插入给定 EndpointParameter 对象。
 // 名称：SetParameter
 // 地址：0x3841f0
 // 组件：libaws-cpp-sdk-core.so

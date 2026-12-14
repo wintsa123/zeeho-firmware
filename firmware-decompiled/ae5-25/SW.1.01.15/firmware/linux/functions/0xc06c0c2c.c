@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prb_retire_current_block、prb_dispatch_next_block 的调用。
+// 功能：RX块定时器到期：prb_retire_current_block退休当前块，prb_dispatch_next_block/prb_open_block推进并重设定时器。
 // 名称：prb_retire_rx_blk_timer_expired
 // 地址：0xc06c0c2c
 // 组件：Linux

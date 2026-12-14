@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fbdev_bg_lock、close 的调用。
+// 功能：实现 fbdev_bg_release_lock：清理、释放相关资源或注销对象；调用 printf、fbdev_bg_lock、close，使用字符串 "%s %d release lock"，根据条件分支处理，读写参数对象字段。
 // 名称：fbdev_bg_release_lock
 // 地址：0x15cf8
 // 组件：libdirectfb_fbdev.so

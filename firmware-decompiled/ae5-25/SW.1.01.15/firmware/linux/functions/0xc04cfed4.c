@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unlink_group、unlink_obj 的调用。
+// 功能：遍历 config_group 的子项链表，对每个 config_item 调用 unlink_obj 摘除。
 // 名称：unlink_group
 // 地址：0xc04cfed4
 // 组件：Linux

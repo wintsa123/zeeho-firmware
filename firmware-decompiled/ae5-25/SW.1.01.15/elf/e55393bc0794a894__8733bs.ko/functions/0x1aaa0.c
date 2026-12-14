@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_get_oper_ch 的调用。
+// 功能：实现 proc_get_rf_info：查询、读取或获取所需数据；调用 printk、rtw_get_oper_ch、rtw_get_oper_bw、rtw_get_oper_choffset、seq_printf，使用字符串 "%s%sRTW: cur_ch=%d, cur_bw=%d, cur_ch_offet=%…"，根据条件分支处理，读写参数对象字段。
 // 名称：proc_get_rf_info
 // 地址：0x1aaa0
 // 组件：8733bs.ko

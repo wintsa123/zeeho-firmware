@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::userType、QVariant::toString 的调用。
+// 功能：实现 stringProperty：处理相关业务逻辑；调用 QTextFormat::stringProperty、FUN_41b24c70、QVariant::userType、QVariant::toString、QVariant::~QVariant，根据条件分支处理，返回处理结果。
 // 名称：stringProperty
 // 地址：0x41b22fd4
 // 组件：libQt5Gui.so.5.3.2

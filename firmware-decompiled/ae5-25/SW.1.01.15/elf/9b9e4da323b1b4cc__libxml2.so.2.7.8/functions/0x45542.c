@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferResize 的调用。
+// 功能：实现 xmlBufferCCat：处理相关业务逻辑；调用 xmlBufferResize、FUN_00040268，使用字符串 "growing buffer"，根据条件分支处理，包含循环遍历。
 // 名称：xmlBufferCCat
 // 地址：0x45542
 // 组件：libxml2.so.2.7.8

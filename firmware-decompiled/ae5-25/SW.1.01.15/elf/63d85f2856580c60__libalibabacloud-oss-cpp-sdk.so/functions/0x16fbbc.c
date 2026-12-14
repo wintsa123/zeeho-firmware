@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeleteBucketCorsRequest::DeleteBucketCorsRequest、DeleteBucketCorsRequest 的调用。
+// 功能：实现 DeleteBucketCors：清理、释放相关资源或注销对象；调用 AlibabaCloud::OSS::OssClient::DeleteBucketCors、FUN_0017cf3a、DeleteBucketCorsRequest::DeleteBucketCorsRequest、FUN_0018a09e、DeleteBucketCorsRequest::~DeleteBucketCorsRequest，返回处理结果。
 // 名称：DeleteBucketCors
 // 地址：0x16fbbc
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的设置属性路径（fuse_setattr），调用 fuse_allow_current_process_part_0、fuse_do_getattr、fuse_do_setattr。
+// 功能：FUSE setattr 入口：检查 allow_other 与进程凭据，针对 ATTR_KILL_SUID/ATTR_KILL_SGID（0x1800 掩码）等标志先 GETATTR 取当前 mode 并补上 ATTR_MODE，再调用 fuse_do_setattr；DS? 返回错误则中止。
 // 名称：fuse_setattr
 // 地址：0xc04e2ec4
 // 组件：Linux

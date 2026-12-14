@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_length_error 的调用。
+// 功能：实现 _S_create：初始化、分配或创建对象并建立所需关联；调用 std::string::_Rep::_S_create、__throw_length_error、operator_new，使用字符串 "basic_string::_S_create"，根据条件分支处理，读写参数对象字段。
 // 名称：_S_create
 // 地址：0x2880f8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、sta2ap_data_frame 的调用。
+// 功能：实现 validate_recv_data_frame：检查条件或比较数据并返回判断结果；调用 _rtw_memcpy、sta2ap_data_frame、ap2sta_data_frame、sta2sta_data_frame、rtw_sta_rx_data_validate_hdr，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：validate_recv_data_frame
 // 地址：0x4b014
 // 组件：8733bs.ko

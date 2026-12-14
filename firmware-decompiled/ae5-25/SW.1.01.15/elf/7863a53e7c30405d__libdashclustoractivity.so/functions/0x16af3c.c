@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、Menu::slot_keyDo 的调用。
+// 功能：下键点击：转发 Menu::slot_keyDo；配置位同上且当前界面为 Music 时调用 BaseWidget::slots_cutSound 减小音量，返回 1。
 // 名称：clickDown
 // 地址：0x16af3c
 // 组件：libdashclustoractivity.so

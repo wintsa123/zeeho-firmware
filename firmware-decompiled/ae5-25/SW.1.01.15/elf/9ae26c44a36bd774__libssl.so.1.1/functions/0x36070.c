@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、SSL_in_before 的调用。
+// 功能：实现 SSL_read_early_data：查询、读取或获取所需数据；调用 ERR_put_error、SSL_in_before、SSL_accept、SSL_read_ex，使用字符串 "ssl/ssl_lib.c"，并访问全局量 LAB_000360f4，根据条件分支处理。
 // 名称：SSL_read_early_data
 // 地址：0x36070
 // 组件：libssl.so.1.1

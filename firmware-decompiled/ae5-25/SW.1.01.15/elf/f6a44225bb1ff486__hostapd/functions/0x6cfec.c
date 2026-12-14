@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x10 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0006cf50、FUN_000337a0、FUN_0006ce54、FUN_0003247e，使用字符串 "GAS: Failed to send Action frame to %02x:%02x…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0006cfec
 // 地址：0x6cfec
 // 组件：hostapd

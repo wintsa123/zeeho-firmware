@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 mbedtls_sha256_starts_ret：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x6a09e667、0xbb67ae85、0x3c6ef372，返回处理结果。
 // 名称：mbedtls_sha256_starts_ret
 // 地址：0x1f2c4
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Consume、LocationRecorder::LocationRecorder 的调用。
+// 功能：实现 ParseServiceDefinition：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseServiceDefinition、Consume、LocationRecorder::LocationRecorder、LocationRecorder::RecordLegacyLocation、operator_new，使用字符串 "service"，根据条件分支处理，读写参数对象字段。
 // 名称：ParseServiceDefinition
 // 地址：0x9d350
 // 组件：libprotobuf.so.8.0.0

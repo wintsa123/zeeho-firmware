@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_fatal_assert 的调用。
+// 功能：断言 socket 处理程序不会收到 process_read_message 调用
 // 名称：FUN_0046bcac
 // 地址：0x46bcac
 // 组件：libaws-cpp-sdk-core.so

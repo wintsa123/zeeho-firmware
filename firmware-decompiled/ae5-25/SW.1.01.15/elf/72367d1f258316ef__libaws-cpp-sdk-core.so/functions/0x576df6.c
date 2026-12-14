@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：判断 cJSON 节点是否为数字类型：节点非空且类型低字节为 8 时返回真
 // 名称：cJSON_IsNumber
 // 地址：0x576df6
 // 组件：libaws-cpp-sdk-core.so

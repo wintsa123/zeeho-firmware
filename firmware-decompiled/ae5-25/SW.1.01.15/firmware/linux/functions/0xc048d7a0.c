@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 zspage 按 fullness 组插入 zsmalloc 对应链表：根据当前组链表头对象数决定头插或尾插，并增加组计数
 // 名称：insert_zspage
 // 地址：0xc048d7a0
 // 组件：Linux

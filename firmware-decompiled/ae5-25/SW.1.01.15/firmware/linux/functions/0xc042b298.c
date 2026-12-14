@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、mod_timer 的调用。
+// 功能：worker 进入空闲态：校验 worker 状态，设置 IDLE 标志并加入 idle 链表，更新池空闲计数，并按需启动空闲超时定时器。
 // 名称：worker_enter_idle
 // 地址：0xc042b298
 // 组件：Linux

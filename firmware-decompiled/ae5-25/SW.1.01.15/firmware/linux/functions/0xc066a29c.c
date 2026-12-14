@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __usecs_to_jiffies、__tcp_send_ack_part_0 的调用。
+// 功能：计算并安排延迟 ACK：结合 icsk_ack 计数、接收窗口与 RTT 估计限定延迟上限，必要时立即调用 __tcp_send_ack 发 ACK，否则标记 pending 并重置 ACK 定时器。
 // 名称：tcp_send_delayed_ack
 // 地址：0xc066a29c
 // 组件：Linux

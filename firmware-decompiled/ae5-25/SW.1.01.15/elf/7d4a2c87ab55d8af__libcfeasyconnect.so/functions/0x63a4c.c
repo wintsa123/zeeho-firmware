@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromLocal8Bit_helper 的调用。
+// 功能：QString::fromLocal8Bit：传入 C 字符串且长度 -1 时先 strlen 求长，再调用 fromLocal8Bit_helper 按本地 8 位编码构造 QString。
 // 名称：fromLocal8Bit
 // 地址：0x63a4c
 // 组件：libcfeasyconnect.so

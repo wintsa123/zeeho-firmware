@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timerqueue_del、timerqueue_add 的调用。
+// 功能：将 alarmtimer 插入 timerqueue：若已有队列节点则先 timerqueue_del，再按到期时间 timerqueue_add 并更新节点时间。
 // 名称：alarmtimer_enqueue
 // 地址：0xc044d8a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、mutex_lock_interruptible 的调用。
+// 功能：实现 rtw_txpwr_lmt_add_with_nlen：设置、写入或发送数据；调用 block、warn_slowpath_null、mutex_lock_interruptible、rtw_end_of_queue_search、strlen，使用字符串 "../sdk/wifi/drivers/rtl8733bs/core/rtw_rf.c"，并访问全局量 LAB_00047be2，根据条件分支处理。
 // 名称：rtw_txpwr_lmt_add_with_nlen
 // 地址：0x47a86
 // 组件：8733bs.ko

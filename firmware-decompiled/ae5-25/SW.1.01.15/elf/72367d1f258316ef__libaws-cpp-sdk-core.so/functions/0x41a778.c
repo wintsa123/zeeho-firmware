@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_string_destroy 的调用。
+// 功能：销毁 STS Web Identity 请求上下文：关闭连接（vtable 回调）、清理内部缓冲与 HTTP 资源、释放上游 provider 与上下文内存。
 // 名称：FUN_0041a778
 // 地址：0x41a778
 // 组件：libaws-cpp-sdk-core.so

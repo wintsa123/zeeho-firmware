@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：销毁调度器实例：持有 eq 的 sysfs 锁调用调度器的 exit 回调，解锁后通过 kobject_put 触发引用释放。
 // 名称：elevator_exit
 // 地址：0xc0518f1c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv 的调用。
+// 功能：把信号强度原始值换算为显示格数：小于 56 返回 0，56–99 线性映射到 0..param_2-1，100 及以上返回 param_2-1。
 // 名称：CalculateSignalLevel
 // 地址：0x113cc6
 // 组件：libdashclustoractivity.so

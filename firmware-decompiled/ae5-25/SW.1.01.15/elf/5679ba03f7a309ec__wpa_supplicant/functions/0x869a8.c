@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0008b624、FUN_000204c8、memcmp、FUN_0009174e、FUN_00091724，使用字符串 "Data/PS-poll frame from not associated STA %0…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000869a8
 // 地址：0x869a8
 // 组件：wpa_supplicant

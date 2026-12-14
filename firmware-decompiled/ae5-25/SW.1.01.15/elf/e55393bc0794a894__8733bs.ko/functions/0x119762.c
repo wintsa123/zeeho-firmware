@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、hal_chk_proto_cap 的调用。
+// 功能：实现 mp_query_psd：查询、读取或获取所需数据；调用 strncmp、hal_chk_proto_cap、_rtw_read32、rtw_hal_write_bbreg、printk，使用字符串 "analysis,"，按多分支选择处理路径，包含循环遍历。
 // 名称：mp_query_psd
 // 地址：0x119762
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：StlAllocator<aws_credentials_provider*>::deallocate：断言 allocator 后调用 aws_mem_release 归还算术空间。
 // 名称：deallocate
 // 地址：0x3f0348
 // 组件：libaws-cpp-sdk-core.so

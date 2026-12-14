@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlUTF8Strsize、__xmlGenericError 的调用。
+// 功能：实现 xmlUTF8Strndup：处理相关业务逻辑；调用 xmlUTF8Strsize、__xmlGenericError、__xmlGenericErrorContext、memcpy，使用字符串 "malloc of %ld byte failed "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlUTF8Strndup
 // 地址：0x6fb8e
 // 组件：libxml2.so.2.7.8

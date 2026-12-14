@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMAC_CTX_cleanup、EVP_CIPHER_CTX_free 的调用。
+// 功能：实现 CMAC_CTX_free：清理、释放相关资源或注销对象；调用 CMAC_CTX_cleanup、EVP_CIPHER_CTX_free、CRYPTO_free，根据条件分支处理。
 // 名称：CMAC_CTX_free
 // 地址：0x9ab68
 // 组件：libcrypto.so.1.1

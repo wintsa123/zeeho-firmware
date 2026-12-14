@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002ce20。
+// 功能：递减 QSharedPointer<VehicleSignalModule> 的外部引用计数控制块，交由 FUN_0002ce20 处理归零释放。
 // 名称：deref
 // 地址：0x2d322
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_can_send_packet_now、l2cap_reserve_packet_buffer 的调用。
+// 功能：发送 RFCOMM 本地线路状态控制帧（类型 0x1 的 UIH 短帧），携带 line status 字节与 FCS。
 // 名称：rfcomm_send_local_line_status
 // 地址：0x6cb54
 // 组件：libbt-ipc.so

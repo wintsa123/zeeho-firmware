@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strim、strcmp 的调用。
+// 功能：写 cgroup.freezer 回调：strim 后比较 THAWED/FROZEN，加 freezer_mutex 并从传入 cgroup 的 css 开始遍历后代 css，按父状态继承后调用 freezer_apply_state（含父 css 冻结态传播）。
 // 名称：freezer_write
 // 地址：0xc045b5ac
 // 组件：Linux

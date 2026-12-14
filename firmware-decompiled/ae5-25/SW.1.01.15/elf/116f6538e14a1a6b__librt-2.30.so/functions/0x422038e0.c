@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_attr_init、__pthread_get_minstack 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_attr_init、__pthread_get_minstack、pthread_attr_setstacksize、sigfillset、FUN_42203790，操作全局量 DAT_42215240、LAB_42203798_1，根据条件分支处理。
 // 名称：FUN_422038e0
 // 地址：0x422038e0
 // 组件：librt-2.30.so

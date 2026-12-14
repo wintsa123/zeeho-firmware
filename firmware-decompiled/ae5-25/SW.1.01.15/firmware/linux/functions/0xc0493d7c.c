@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shrink_dcache_for_umount、sync_filesystem 的调用。
+// 功能：通用卸载超级块：同步文件系统、清除 SB_ACTIVE，fsnotify_unmount_inodes、evict_inodes，调用 s_op->put_super 释放私有数据，销毁 workqueue 与 shrinker 相关资源
 // 名称：generic_shutdown_super
 // 地址：0xc0493d7c
 // 组件：Linux

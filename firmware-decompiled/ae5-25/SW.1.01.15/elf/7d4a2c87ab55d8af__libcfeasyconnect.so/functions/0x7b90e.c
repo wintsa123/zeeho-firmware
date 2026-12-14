@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 refreshCloseTimer、Api_BtPhone::addCurrentVolume 的调用。
+// 功能：功能弹窗上键：按当前页签调整对应项——音量加、车把档位减一、自动灯光切换。
 // 名称：button_fn_up
 // 地址：0x7b90e
 // 组件：libcfeasyconnect.so

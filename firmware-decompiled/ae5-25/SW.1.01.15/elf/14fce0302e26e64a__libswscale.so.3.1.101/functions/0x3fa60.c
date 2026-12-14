@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lrint、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 lrint、VectorSignedToFloat、pow，操作全局量 LAB_0003fac4、LAB_0003fb1e，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0003fa60
 // 地址：0x3fa60
 // 组件：libswscale.so.3.1.101

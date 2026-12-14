@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __srcu_read_lock、fsnotify_compare_groups 的调用。
+// 功能：fsnotify 事件分发核心：按事件掩码判断 inode 标记与挂载点标记，忽略被屏蔽/合并的事件，遍历 inode->i_fsnotify_marks 及 mount 的 marks 列表，调用回调函数并把事件排队到各 notification group；返回是否已处理
 // 名称：fsnotify
 // 地址：0xc04b8844
 // 组件：Linux

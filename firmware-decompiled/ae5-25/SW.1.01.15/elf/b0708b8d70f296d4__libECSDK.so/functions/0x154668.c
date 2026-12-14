@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetRRDisplayString_rdb、LogMsgWithLevel 的调用。
+// 功能：实现 GetLargeResourceRecord：查询、读取或获取所需数据；调用 GetRRDisplayString_rdb、LogMsgWithLevel、getDomainName、debugf_、DomainNameHashValue，使用字符串 "GetLargeResourceRecord: m->rec appears to be …"，并访问全局量 LAB_001546a8，根据条件分支处理。
 // 名称：GetLargeResourceRecord
 // 地址：0x154668
 // 组件：libECSDK.so

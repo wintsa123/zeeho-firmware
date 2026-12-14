@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：初始化 LZO 缓存：分配块结构、压缩与解压缓冲并按默认值初始化缓存。
 // 名称：regcache_lzo_init
 // 地址：0xc058f904
 // 组件：Linux

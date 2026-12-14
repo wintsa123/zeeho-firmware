@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_PrintStrVSafe、gcoOS_Print 的调用。
+// 功能：实现 gcfDumpApi：输出日志或调试信息；调用 gcoOS_PrintStrVSafe、gcoOS_Print，操作全局量 DAT_00055500，根据条件分支处理，返回处理结果。
 // 名称：gcfDumpApi
 // 地址：0x19cc4
 // 组件：libGAL.so

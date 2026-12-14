@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_signing_state_new 的调用。
+// 功能：发起 AWS 请求签名：断言 base_config 且签名算法为 1，创建签名状态；若为 SigV4a 且凭据无 ECC 密钥对则派生密钥对，凭据为空时通过提供者异步获取（回调 0x41faa9），否则直接执行签名；失败销毁状态返回 -1。
 // 名称：aws_sign_request_aws
 // 地址：0x41fb80
 // 组件：libaws-cpp-sdk-core.so

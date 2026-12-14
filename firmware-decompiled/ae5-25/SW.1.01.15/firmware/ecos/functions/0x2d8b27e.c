@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d7e336、FUN_ram_02d928dc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d7e336、FUN_ram_02d928dc、FUN_ram_02d7f3a0、FUN_ram_02e6869e、MP4_ExtVolInit，使用字符串 "Unsupport format found in MP4_ExtVolInit() , …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d8b27e
 // 地址：0x2d8b27e
 // 组件：eCos

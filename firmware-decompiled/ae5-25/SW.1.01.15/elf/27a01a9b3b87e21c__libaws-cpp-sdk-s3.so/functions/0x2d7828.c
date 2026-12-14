@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 allocate_shared<Aws::S3::S3ExpressSigner,std::allocator<Aws::S3::S3ExpressSigner>,std::shared_ptr…：初始化、分配或创建对象并建立所需关联；对传入参数执行基本运算并返回结果。
 // 名称：allocate_shared<Aws::S3::S3ExpressSigner,std::allocator<Aws::S3::S3ExpressSigner>,std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>const&,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>const&,char_const*,std::__cxx11::string_const&,Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy&,bool&,Aws::Auth::AWSSigningAlgorithm>
 // 地址：0x2d7828
 // 组件：libaws-cpp-sdk-s3.so

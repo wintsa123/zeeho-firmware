@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<DIALOG_INFO>::detach_helper_grow：分离并增长列表，复制/释放 QDIALOG_INFO 节点。
 // 名称：detach_helper_grow
 // 地址：0x145ec8
 // 组件：libdashclustoractivity.so

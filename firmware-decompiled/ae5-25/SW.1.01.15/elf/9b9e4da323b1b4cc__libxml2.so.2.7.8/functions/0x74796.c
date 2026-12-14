@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0007106c、FUN_00073c10。
+// 功能：实现 xmlAutomataCompile：处理相关业务逻辑；调用 FUN_0007106c、FUN_00073c10，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlAutomataCompile
 // 地址：0x74796
 // 组件：libxml2.so.2.7.8

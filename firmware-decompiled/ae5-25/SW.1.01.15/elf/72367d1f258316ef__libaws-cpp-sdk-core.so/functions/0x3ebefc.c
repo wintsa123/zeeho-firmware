@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：通过分配器为 JsonView 向量申请 n 个元素空间：转调 StlAllocator<JsonView>::allocate，由 aws_mem_acquire 分配未构造存储。
 // 名称：allocate
 // 地址：0x3ebefc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_free、CRYPTO_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_PKEY_free、FUN_00042048、CRYPTO_free、CRYPTO_strndup、FUN_00045c14，使用字符串 "ssl/statem/statem_clnt.c"，并访问全局量 LAB_00045d4c，根据条件分支处理。
 // 名称：FUN_00045cf8
 // 地址：0x45cf8
 // 组件：libssl.so.1.1

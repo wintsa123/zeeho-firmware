@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、av_log，使用字符串 "cpb_count %d invalid "，并访问全局量 DAT_0043feb8，根据条件分支处理。
 // 名称：FUN_0013a878
 // 地址：0x13a878
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_init_functor 的调用。
+// 功能：实现 _M_init_functor：初始化、分配或创建对象并建立所需关联；调用 std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,true>&>，返回处理结果。
 // 名称：_M_init_functor
 // 地址：0x23de5a
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、rfcomm_create_channel 的调用。
+// 功能：建立 GOEP 客户端连接：校验 PSM/RFCOMM 参数，分配连接上下文并按 Transport 类型创建 L2CAP ERTM 或 RFCOMM 信道，保存回调/连接 ID 并加入链表。
 // 名称：goep_client_create_connection
 // 地址：0x6f3c8
 // 组件：libbt-ipc.so

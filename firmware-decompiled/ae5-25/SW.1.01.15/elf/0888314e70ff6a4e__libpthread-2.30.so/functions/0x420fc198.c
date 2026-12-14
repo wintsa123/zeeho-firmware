@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、calloc 的调用。
+// 功能：实现 pthread_setspecific：处理相关业务逻辑；调用 coprocessor_movefromRt、calloc，操作全局量 DAT_421122d8、LAB_420fc1c6，根据条件分支处理，读写参数对象字段。
 // 名称：pthread_setspecific
 // 地址：0x420fc198
 // 组件：libpthread-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：playNextSig，打印 UI 下发下一曲命令日志并以 BtAddr 调用 BlueToothModule::btAudioPlayControl(…,2) 执行下一曲。
 // 名称：playNextSig
 // 地址：0x38808
 // 组件：libdashclustormodule.so

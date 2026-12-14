@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clockevents_config_part_0、clockevents_program_event 的调用。
+// 功能：更新时钟事件设备频率：重算缩放参数；oneshot 模式按原到期时间重编程下一次事件，周期广播模式调用 set_periodic 或返回错误。
 // 名称：__clockevents_update_freq
 // 地址：0xc044e864
 // 组件：Linux

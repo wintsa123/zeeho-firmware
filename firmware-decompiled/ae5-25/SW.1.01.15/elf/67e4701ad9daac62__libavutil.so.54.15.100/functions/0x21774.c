@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_hash_get_size、av_hash_final 的调用。
+// 功能：实现 av_hash_final_b64：处理相关业务逻辑；调用 av_hash_get_size、av_hash_final、av_base64_encode、memcpy，根据条件分支处理，读写参数对象字段。
 // 名称：av_hash_final_b64
 // 地址：0x21774
 // 组件：libavutil.so.54.15.100

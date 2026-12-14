@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：对匹配的 attribute container 调用触发回调：加锁遍历全局容器，match 返回真时执行传入函数。
 // 名称：attribute_container_trigger
 // 地址：0xc0587bf0
 // 组件：Linux

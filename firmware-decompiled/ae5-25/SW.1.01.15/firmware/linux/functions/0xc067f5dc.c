@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_get_table、SBORROW4 的调用。
+// 功能：/proc/net/route序列遍历起点：根据请求的table id取fib表并用leaf_walk_rcu定位起始路由。
 // 名称：fib_route_seq_start
 // 地址：0xc067f5dc
 // 组件：Linux

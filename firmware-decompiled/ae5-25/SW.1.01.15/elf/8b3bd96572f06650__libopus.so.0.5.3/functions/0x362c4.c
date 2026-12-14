@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opus_repacketizer_init、memmove 的调用。
+// 功能：实现 opus_packet_pad：处理相关业务逻辑；调用 opus_repacketizer_init、memmove、opus_repacketizer_cat、FUN_00035fd0，根据条件分支处理，返回处理结果。
 // 名称：opus_packet_pad
 // 地址：0x362c4
 // 组件：libopus.so.0.5.3

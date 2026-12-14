@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strncmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 getenv、strncmp、FUN_0001492c、strrchr、strtol，使用字符串 "USBMUXD_SOCKET_ADDRESS"，并访问全局量 LAB_00011d52，根据条件分支处理。
 // 名称：FUN_00011ce0
 // 地址：0x11ce0
 // 组件：libusbmuxd-2.0.so.6.0.0

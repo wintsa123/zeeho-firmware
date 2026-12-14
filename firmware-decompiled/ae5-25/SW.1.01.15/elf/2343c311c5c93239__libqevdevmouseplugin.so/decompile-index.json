@@ -9,7 +9,7 @@
     "external": 80,
     "entries": 210,
     "functions": 130,
-    "unconfirmed": 48,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -727,9 +727,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1203c.c",
-      "sha256": "8ae8b054cf29359d7797d30d8f3c9616f521f0a0d99e642db7b792b5ca2ac3af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "892e154df4dfece02f7a0b6b52c7cf37c96f63ca0f68148bac5b434d00b724c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QGenericPlugin::QGenericPlugin；操作全局量 PTR_LAB_00011fe2_1_00024d84；返回处理结果"
     },
     {
       "address": "0x12058",
@@ -746,9 +747,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12064.c",
-      "sha256": "6ab4898fae9022ba89d37f3021a46115e48b6f01b6dbe96699ba2418662edb11",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7dbcf762a335eb6152537339b20b7936143030f524375620302febf76684316a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release、__aeabi_atexit、operator_new；操作全局量 DAT_00025164、DAT_00025168；根据条件分支处理"
     },
     {
       "address": "0x12124",
@@ -756,9 +758,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12124.c",
-      "sha256": "941b33d90a152c4728d852414c141c45c5fe33ac60de103fb2576367ba0f7cc4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "60bd45fec60e1e87c6dc14869b9de13c14448359280b78a5fed6317f144d2bb6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QGenericPlugin::~QGenericPlugin；操作全局量 PTR_LAB_00011fe2_1_00024d84；返回处理结果"
     },
     {
       "address": "0x1213c",
@@ -775,9 +778,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1214e.c",
-      "sha256": "d16e4c05e01bfcbf02ea8335bfd5f0be08aea049b288626cbcb171a08ab601ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0faad9d631e360c33bc2c66cb39d6c09813d3f6a04f5da2adf5c3b6352d048ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ExclusiveAccess、hasExclusiveAccess；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x12168",
@@ -785,9 +789,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12168.c",
-      "sha256": "378f8fba9e7bfa98ace48759554b7c2845d6c573374cbfdbf9d22030ba134838",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "58b1192df03ae8a7440a14723210c9945c9c5c402d93f69932cd736b4e9761eb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001214e、operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12182",
@@ -795,9 +800,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12182.c",
-      "sha256": "ea1f883f1593d961614f8103368ffc015507663a2ddce55b0e360dad8820315d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61964b24cab0ff2e089f30e703f4dad581905d49191039b3dcec418d424715e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012168；返回处理结果"
     },
     {
       "address": "0x1218e",
@@ -805,9 +811,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1218e.c",
-      "sha256": "a2d6bd25d9a418ff339abdbdcc17a92b4afef1f79f70254448195cc2d0ea33d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c2eff44636dd9e32d727e1d0ce8fb6f4b620c1302ae532a184f12c128c78274d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess、hasExclusiveAccess、FUN_0001214e、operator_delete；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x121e4",
@@ -815,9 +822,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x121e4.c",
-      "sha256": "5beed5a8d6e6e175ec3411063f00b5e289c8e2822f34f4e1620e91133d4ff4a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7325da1c58692135662194304516c39285a1ca7e66df0868429f8ad7dc9fae72",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012790；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x12200",
@@ -825,9 +833,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12200.c",
-      "sha256": "2f0da72f100b2aa2e612aa8bbf96fa22c2847c22183cca4a51b1a423cd2d1afb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "230d4a680952f1d3768a7fd95b2bf231b04a4151726f15c624b039f0703f727a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000127f8、QListData::dispose；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1222c",
@@ -835,9 +844,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1222c.c",
-      "sha256": "c0d0d463243784ae2cd48a19ac2eef32b421be30a2954c42d500e121194db42c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5004684fc91864d1288e74e2f482a72f2c5eebafeea346d75fe9d2b60c51a55",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QGuiApplication::primaryScreen、QScreen::virtualGeometry、VectorSignedToFloat、QWindowSystemInterface::handleMouseEvent；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x122bc",
@@ -845,9 +855,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x122bc.c",
-      "sha256": "8c4beed31ceb7a85f651d14184779263d36cdac606ec45dd2e784bf787b8104d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5fc1c10e2c0b23e852b9d6e532ea5b75b9bc9901cb9856042639968797aeaa5c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorSignedToFloat、QWindowSystemInterface::handleWheelEvent；读写参数对象字段"
     },
     {
       "address": "0x12300",
@@ -855,9 +866,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12300.c",
-      "sha256": "eebadf2bc299152c9c10ec0f0578a47dc438fdd6273073ecab514701f1f89e67",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd36d8aa87891412ab1ad66939002ca6e3fda6b3d02e2f75d526de007d7599fc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QHashData::nextNode、FUN_00012870、FUN_000127f8、QObject::~QObject；操作全局量 PTR_LAB_000130e0_1_00024df0、LAB_00012348；根据条件分支处理"
     },
     {
       "address": "0x12384",
@@ -874,9 +886,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12396.c",
-      "sha256": "f7a9662105cc7a135dfe594042f3d208f0d9b2a3f2dba861114b127b74b3c783",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "239af90b7fd3842ffc8941359785499421b51efde7f1d698794a9569ed1f5d60",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001363c、QEvdevMouseManager::addMouse、QMessageLogger::warning、QObject::connect、QMetaObject::Connection::~Connection；使用字符串 \"/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…\"；根据条件分支处理"
     },
     {
       "address": "0x12440",
@@ -884,9 +897,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12440.c",
-      "sha256": "8cd5c3aa2c1ab201bfe8d8e3a7aeb68faef47e881fc9f725abd55f6a3ba3d0e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d98103b7c4e3f6372385ee457680e457a4ddc83c36890df272bf50d40342bb5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QObject::QObject、qgetenv、strlen、QString::fromLocal8Bit_helper、FUN_000127ce；使用字符串 \"2deviceDetected(QString)\"；并访问全局量 PTR_LAB_000130e0_1_00024df0"
     },
     {
       "address": "0x12740",
@@ -894,13 +908,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12740.c",
-      "sha256": "c872953bcb8baac91c7b107a2dcd38ea8f460e92dfaf5d43194c1ad8a30b3641",
-      "unconfirmed": true,
+      "sha256": "c61686ecf8e3d00b6bef050b104aeb8fd2a2fec6116ed6b32a3803cba23e15c9",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00012774）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012a98、FUN_00012b70；操作全局量 LAB_00012760；根据条件分支处理"
     },
     {
       "address": "0x12790",
@@ -908,9 +923,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12790.c",
-      "sha256": "2b9e876f2407b07ba4bda93f37cd1ddefe8d7082c577ace25de3c4e148add035",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d4c31c6030b3c939628155b72ffbe99b798cca7ccd6dca8a91fe6abfa94e572",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ExclusiveAccess、hasExclusiveAccess；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x127b2",
@@ -918,9 +934,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x127b2.c",
-      "sha256": "1c0f6103295fcc8fe7a9f15e9ae9a0643633b91d5b63f91e7fb6a9f6e808c300",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2cf07b079b6e3968a4ea4d426a8508b01ca95d96fbe7040889511e7d8eab7584",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012790；读写参数对象字段"
     },
     {
       "address": "0x127ce",
@@ -928,9 +945,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x127ce.c",
-      "sha256": "a2190a5299f02d85de22e6107389c3f2ccf8fc5685d48d504f0046e5e827c14e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42583c571cfabb68f2b977fae3eef18c6441842503d25b2ef872ef90a0364704",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ExclusiveAccess、hasExclusiveAccess；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x127f8",
@@ -938,9 +956,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x127f8.c",
-      "sha256": "2172f556c56a81aa13f3dc88c3c2dbfa128e109ebd6c1bf66a3a007b53dddb90",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99f99e4ad4826fff11bd264ba7b48889cedfae16d05468d092afa6cee68ea1dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000127ce、QArrayData::deallocate；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12818",
@@ -948,9 +967,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12818.c",
-      "sha256": "a404d6d5bf3813847bc73eca4d7eb11656de8cc8f0b94c68f2a7030df6f58c36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "156cf25e26089d9b7ef01472ff2eb77c8912bf65ab7e0ad1c373eebd62a8417d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000127ce、FUN_00012200；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1282e",
@@ -958,9 +978,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1282e.c",
-      "sha256": "b153742a27d0f645e3cf9bd26acb5be01e6a0abe75ee319ef56dcfa65939968c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "543545a609e1dfd14142f581bfe61500f7eb0b36e4adf7b4040c69825af3e4c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012790、QListData::detach、FUN_000121e4；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x12870",
@@ -968,9 +989,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12870.c",
-      "sha256": "9558b3cb0acbe2d3b24abd2254f7cab8422c27931459ac8d56dcc14dc650bc0d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ebbf5161446b85463cfc826696c13a6f6a4e1dc2fa82373fa0fccaa8fe3323df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000127ce、QHashData::free_helper；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x128a0",
@@ -978,9 +1000,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x128a0.c",
-      "sha256": "440b573f4a20faf6e4a9caac0962e2719e5628cf8c325eb3a155699863e2a204",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ea923db2a149082a32b0bbcd966233e0d7ede3dbb9c0546deaf794541cf6a7c7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x128b8",
@@ -988,9 +1011,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x128b8.c",
-      "sha256": "d5eddacba9edba669010e389e4a1885f9694c6cfd1d8fe7e89ab83c51d1402de",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42b10fbd98e69192eeaad2b56f594318a3b6fa35bf677d899a64f93bff80034d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012790、QListData::detach、FUN_000121e4、FUN_000127ce、FUN_00012200；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x129a8",
@@ -998,9 +1022,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x129a8.c",
-      "sha256": "8cb2be1557a7647986296906933abb279fa03bd24c8efe02073e85a5cda35764",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "68227debfce261b9b1653fe91a98df86a473bbf962f6131c3ad16999596ae4d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QListData::detach_grow、FUN_000121e4、FUN_000127ce、FUN_00012200；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x12a20",
@@ -1008,9 +1033,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12a20.c",
-      "sha256": "ec515a83db37b0e04f372f9a40f103f629a86982087709d2608719ef7f3a665a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2cc5e8de9b6d370a5e8bc0fad530f288d4db17bd833c3abb8cf15c999e91660",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001282e；返回处理结果"
     },
     {
       "address": "0x12a48",
@@ -1018,9 +1044,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12a48.c",
-      "sha256": "304554dec2c21bcc007b41aab288e5bb4729884fc119a0d6a3c887e93824d32a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f9d1a821e9959afe3e8465ca2b1b56751e689654b27a647a6b5d7291037f0437",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QHashData::detach_helper、FUN_000127ce、QHashData::free_helper；操作全局量 LAB_00012812_1；根据条件分支处理"
     },
     {
       "address": "0x12a98",
@@ -1028,9 +1055,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12a98.c",
-      "sha256": "cccdf502209a27a1023eeb4c7e0e39f3c03e2615abc135994d61ebbdf8e30fc0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce13e9f5cafc4bf27e7401bbdcfdd7255c7dffd41c3a2e1d66e989e3a5811b75",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 qHash、__aeabi_uidivmod；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x12af2",
@@ -1038,9 +1066,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12af2.c",
-      "sha256": "c09ae5eff39c2e10b16b5a8830901692d75ba953bcd93bcc3120c5afd7ef1732",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84a92175e62eff90b729a887a5b604d4d0f7ba7e8f52101afb297a065960ceac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012a48、FUN_00012a98、QHashData::rehash、QHashData::allocateNode、FUN_00012790；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x12b70",
@@ -1048,9 +1077,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12b70.c",
-      "sha256": "6e9e0a6cd1e760928950c175af5ca48fdb8c088bccd0104188d65a31fd71f5fc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b947d88dc60e29fe4de5d77aea6477a3ac92d018bfbae017fde6d18412036d8b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012a48、FUN_00012a98、FUN_000127f8、QHashData::freeNode、QHashData::rehash；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x12c50",
@@ -1058,9 +1088,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12c50.c",
-      "sha256": "7470b6529dbed704b94996ee622b89a7057001df620c0d179cf4a23fd2459911",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ff7edb70fcdd599bfe30edd3d4459217e50a7d74b442c18484f3a571579e1f2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QObject::QObject；操作全局量 PTR_LAB_000131f8_1_00024e4c；读写参数对象字段"
     },
     {
       "address": "0x12c78",
@@ -1077,9 +1108,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12c92.c",
-      "sha256": "d248a54898937486690b7e85a3361070b5a1b110f8b7e137e6c4552d5dadc94a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0eb656613eeeb59f2de3cc4b47847fb3b878d37d31144e9fd9ffe29e894ed44f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QObject::~QObject；操作全局量 PTR_LAB_000131f8_1_00024e4c；返回处理结果"
     },
     {
       "address": "0x12cb4",
@@ -1096,9 +1128,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12cc6.c",
-      "sha256": "fc088f0899b1a11c9e290b0f9e50928f9ecdb84feb433aef02b5bb901bd8607f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e320b0c8c3430d6b7667a08349da87112bd2ae23f84dc29ee4e70506035a860a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QString::toLocal8Bit_helper、open64、fcntl、__errno_location、FUN_000127ce；操作全局量 DAT_00013c27；根据条件分支处理"
     },
     {
       "address": "0x12e18",
@@ -1106,9 +1139,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12e18.c",
-      "sha256": "6a125b396cd0aeaa4812e10cdb15f12d69a17c883cc6ce81062d6238ccafe3a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bab6fce0501418073f3b7629919a67956d29b3fd14607e92789b76f84f2a8817",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QDir::QDir、FUN_000127f8、QDir::setFilter、FUN_00013018、QDir::setPath；使用字符串 \"/dev/input/\"；并访问全局量 DAT_00013c40"
     },
     {
       "address": "0x13018",
@@ -1116,9 +1150,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13018.c",
-      "sha256": "d107fbae67e9a26858aa3375990f3cf1f66d566eda59efecf5dc3c254b23a1e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f223398dfe3b736bdd893ceb17967da0c06f672f6537d02fafdc3e4b34dd5f8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、QString::fromLatin1_helper；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1303a",
@@ -1135,9 +1170,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13058.c",
-      "sha256": "801949e4828d290577b07c657430e0cbdf1e4f1c72af0a54831b5f0d365d6fc0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "62e127ace8eff4c03ab32b10cbadfad73eeebb3de6fc5c16b04bea54ba2a6f7d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012790、QListData::append、FUN_000129a8；根据条件分支处理"
     },
     {
       "address": "0x13090",
@@ -1145,9 +1181,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13090.c",
-      "sha256": "70676f35377894252f750dfa1a2470a8690e943eea1fabbabd0693cd0f90633b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6821d316e7f51887e6c1ef70359c63353b9e1f1bc5f6643371d1e37d6a5629d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QString::QString、FUN_0001303a；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x130f4",
@@ -1155,9 +1192,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x130f4.c",
-      "sha256": "6822d3a3700b0a8e6455c74ea046c2b0c33d705b8b44a48257f1054698d3d366",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9eb3317e1355d8922f756100f1708a897453c60c3430b38526dda471aa80ebc9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001222c、FUN_000122bc、FUN_00012396、ExclusiveAccess、hasExclusiveAccess；按多分支选择处理路径；包含循环遍历"
     },
     {
       "address": "0x13192",
@@ -1165,9 +1203,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13192.c",
-      "sha256": "b8a09b7984b15a652e4ef4747944d19eb139fae4416e20e5ba55e12fa59e927f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "679e7566590f0808d21b8ccf6a81efb050bba6eb873c70bc0c32444b62099d18",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcmp、QObject::qt_metacast；使用字符串 \"QEvdevMouseManager\"；根据条件分支处理"
     },
     {
       "address": "0x13248",
@@ -1184,9 +1223,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13290.c",
-      "sha256": "7aa211b3ade2986ebabdb6b21210c637d6686b8231179b68a4c4f97e019140ec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "390ac135770537978e4b6e9115d4eebe9154758ed91d4d7fe803918cbf2462ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcmp、QObject::qt_metacast；使用字符串 \"QDeviceDiscovery\"；根据条件分支处理"
     },
     {
       "address": "0x132fc",
@@ -1194,9 +1234,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x132fc.c",
-      "sha256": "9e8b07eb4d8f37eceba5ad5303475ccf9df963d3f90ec9120ce31ab7a41e24e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ae670e6e47ee6d10febbbcf0caad368bdd70cdd74e69e65318c4481c8a2c717",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QObject::QObject、FUN_00012790、QString::fromLatin1_helper、QObject::setObjectName、FUN_000127f8；使用字符串 \"Evdev Mouse Handler\"；并访问全局量 PTR_LAB_00013868_1_00024ea8"
     },
     {
       "address": "0x133b0",
@@ -1204,9 +1245,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x133b0.c",
-      "sha256": "b78d7c2ee1d2fa1cce44231070e32e3276453e9a8fdd8c30ce8f91a8fe55ffd5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ccd86350b3ca2ca85b6846a8608671b5205a1addac4725d8c79727e48a4e7c3e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 close、__errno_location、FUN_000127f8、QObject::~QObject；操作全局量 PTR_LAB_00013868_1_00024ea8；根据条件分支处理"
     },
     {
       "address": "0x133f8",
@@ -1223,9 +1265,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1340a.c",
-      "sha256": "6882f25d519ef7d41677a050145aaa79947d73cbc0565248b7fd29906443179e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c549e25103231d5628e576983af4b03d9234b6bb025a94cdf9a340844690ad2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001387c；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1343c",
@@ -1233,9 +1276,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1343c.c",
-      "sha256": "c92697df8c776f4fc6ff8f0ae1b7578d3b22ebbd852e31ab0fa7bc3b39fb0522",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e36b5a72ff776d6393a8f859c25852598af03d2a264a3aeede0ec338464b3ac6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 read、QEvdevMouseHandler::readMouseData、QMessageLogger::warning、__errno_location、strerror；使用字符串 \"/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…\"；并访问全局量 LAB_0001344c"
     },
     {
       "address": "0x1363c",
@@ -1243,9 +1287,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1363c.c",
-      "sha256": "ce5f3d565377b1f36a3b5a150945b7ad7a9e13c21010abd5d4bf1fe70e9d5bd8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04ba7b731d3d0fba1240ddc23ffed712f2dbcc1eee387d215a78008199b63e2b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 QString::split、FUN_0001282e、QString::startsWith、QString::mid、QString::toInt；使用字符串 \"nocompress\"；并访问全局量 LAB_000136fc"
     },
     {
       "address": "0x1384c",
@@ -1253,9 +1298,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1384c.c",
-      "sha256": "6bddd04b05c9221d3babf933f76b5727a18a6a86c732b063428a6437477422e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4683c7ae0e59da4947bb6d855c6e49ea586890dc9df3440988e164d52879b4b2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000127ce、QArrayData::deallocate；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1387c",
@@ -1281,9 +1327,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x138d4.c",
-      "sha256": "ee7d3bcae965f729f6a9a89b23683197fe81e4e2bb42181a696233fea688eb51",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9f1f6f5fd21f1636856a69e3ea4d07c7d07681597d5115a3253813b5501ab462",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000138ac、FUN_0001343c、FUN_0001387c；根据条件分支处理"
     },
     {
       "address": "0x13944",
@@ -1291,9 +1338,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13944.c",
-      "sha256": "a2b247a32e4b34651bf1f09f14219fc00f48c3d7a795edf6a7345c07378c4534",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f564a3f1aaf2f88732de1424ed6638542e8165818f96d5ad3a98bff797eabeb1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcmp、QObject::qt_metacast；使用字符串 \"QEvdevMouseHandler\"；根据条件分支处理"
     },
     {
       "address": "0x139ac",

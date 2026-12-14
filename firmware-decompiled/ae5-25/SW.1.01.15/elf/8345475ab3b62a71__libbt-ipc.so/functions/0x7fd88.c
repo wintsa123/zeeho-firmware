@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、NAN 的调用。
+// 功能：估计 AEC 时钟偏移：根据延迟估计历史统计计算 skew 并更新快速/慢速缓冲状态。
 // 名称：WebRtcAec_GetSkew
 // 地址：0x7fd88
 // 组件：libbt-ipc.so

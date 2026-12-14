@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete__、QTextLayout 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator_delete__、QTextLayout::~QTextLayout、FUN_4186e0b6、QArrayData::deallocate、FUN_4186e0ca，操作全局量 PTR_metaObject_41a330ac，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_419961d4
 // 地址：0x419961d4
 // 组件：libQt5Widgets.so.5.3.2

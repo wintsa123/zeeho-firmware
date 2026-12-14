@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__kmalloc 的调用。
+// 功能：初始化 IPv6 cork 发送状态：保存路由、分片长度、选项和接口，必要时复制 options。
 // 名称：ip6_setup_cork
 // 地址：0xc06996c8
 // 组件：Linux

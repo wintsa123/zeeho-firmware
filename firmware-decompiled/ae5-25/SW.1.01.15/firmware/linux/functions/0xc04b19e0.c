@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 grab_cache_page_write_begin、__block_write_begin_int 的调用。
+// 功能：无 buffer_head 写准备：抓取目标页，页无私有缓冲区时分配临时 buffer_head 并读取已有块，IO 成功后交给调用方，失败则清零新缓冲区并退回 __block_write_begin_int
 // 名称：nobh_write_begin
 // 地址：0xc04b19e0
 // 组件：Linux

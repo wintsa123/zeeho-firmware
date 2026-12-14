@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：获取设备的物理端口 ID：若 netdev_ops 定义了 ndo_get_phys_port_id（偏移 0xc4）则调用并将 ID 写入输出结构，未实现返回 -EOPNOTSUPP。
 // 名称：dev_get_phys_port_id
 // 地址：0xc0623cc8
 // 组件：Linux

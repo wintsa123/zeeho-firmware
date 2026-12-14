@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::nextNode、QtPrivate::QStringList_sort 的调用。
+// 功能：实现 substitutions：处理相关业务逻辑；调用 QFont::substitutions、FUN_41b0939a、FUN_41ad6cfe、QHashData::nextNode、QtPrivate::QStringList_sort，操作全局量 LAB_41b0b1bc，根据条件分支处理，包含循环遍历。
 // 名称：substitutions
 // 地址：0x41b0b17c
 // 组件：libQt5Gui.so.5.3.2

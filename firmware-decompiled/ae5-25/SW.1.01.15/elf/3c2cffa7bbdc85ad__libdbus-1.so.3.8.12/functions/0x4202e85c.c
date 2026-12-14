@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、read 的调用。
+// 功能：实现 thunk_FUN_4202e7ec：处理相关业务逻辑；调用 FUN_4202d678、__errno_location、FUN_4202d588、read、thunk_FUN_4202d33c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：thunk_FUN_4202e7ec
 // 地址：0x4202e85c
 // 组件：libdbus-1.so.3.8.12

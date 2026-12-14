@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TouchPoint、QListData::dispose 的调用。
+// 功能：释放 QList<QTouchEvent::TouchPoint> 的共享数据：逆序析构区间内 TouchPoint 后 QListData::dispose。
 // 名称：FUN_0005023c
 // 地址：0x5023c
 // 组件：libcfeasyconnect.so

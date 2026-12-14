@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 VMA 是否由指定 special mapping 安装：比较 vm_private_data 与传入结构，且 vm_ops 为旧式或新式 special mapping 的固定 ops 地址。
 // 名称：vma_is_special_mapping
 // 地址：0xc0480454
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::QPixmap、QPixmapCache::find 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPixmap::QPixmap、FUN_41b5fa68、QPixmapCache::find、QBitmap::fromData、QPixmap::colorTable，使用字符串 "$qt-brush$"，并访问全局量 DAT_41bcf9ac，根据条件分支处理。
 // 名称：FUN_41b5ed20
 // 地址：0x41b5ed20
 // 组件：libQt5Gui.so.5.3.2

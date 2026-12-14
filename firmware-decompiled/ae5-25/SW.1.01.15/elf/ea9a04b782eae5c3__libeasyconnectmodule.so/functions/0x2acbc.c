@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioControl::getInstance、AudioControl::setOutputSource 的调用。
+// 功能：EasyConnectModuleImpl::unsetAudioRes：通过 AudioControl 把前座输出音源切换为 S+none_APP 并记录取消音频资源日志。
 // 名称：unsetAudioRes
 // 地址：0x2acbc
 // 组件：libeasyconnectmodule.so

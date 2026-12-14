@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x170 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00034170、FUN_0003cd9c、FUN_00031012、FUN_0002b1f4、FUN_0002a204，使用字符串 "uDNS_DeregisterRecord: Resource Record %s, st…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_0002e274
 // 地址：0x2e274
 // 组件：mdnsd

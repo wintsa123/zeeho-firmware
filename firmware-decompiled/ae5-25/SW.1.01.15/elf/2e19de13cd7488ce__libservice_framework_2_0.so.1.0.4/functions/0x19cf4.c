@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Rb_tree 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00019740、FUN_00019868、_Rb_tree、FUN_0001631c、FUN_000163f4，使用字符串 "[ServiceFramework]"，并访问全局量 PTR_LAB_00019f7c_1_0002e7cc，读写参数对象字段。
 // 名称：FUN_00019cf4
 // 地址：0x19cf4
 // 组件：libservice_framework_2_0.so.1.0.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lh_retrieve、ERR_put_error 的调用。
+// 功能：实现 OBJ_nid2sn：处理相关业务逻辑；调用 lh_retrieve、ERR_put_error，使用字符串 "obj_dat.c"，并访问全局量 DAT_0031865c，根据条件分支处理。
 // 名称：OBJ_nid2sn
 // 地址：0x1c0174
 // 组件：libECSDK.so

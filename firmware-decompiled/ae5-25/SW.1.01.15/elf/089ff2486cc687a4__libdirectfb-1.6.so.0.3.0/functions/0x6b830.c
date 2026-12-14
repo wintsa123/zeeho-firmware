@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 HasData：检查条件或比较数据并返回判断结果；调用 DirectFB::IDataBuffer_Requestor::HasData、fusion_call_execute3、direct_messages_derror、DataBuffer_Call，使用字符串 "%s: DataBuffer_Call( DataBuffer_HasData ) fai…"，根据条件分支处理，返回处理结果。
 // 名称：HasData
 // 地址：0x6b830
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WorkQueue::dequeueWork、Thread::yield 的调用。
+// 功能：工作线程主循环：反复从队列取出 WorkItem，若未收到停止标志则调用其虚方法执行任务并让出 CPU，最后释放任务引用。
 // 名称：run
 // 地址：0x41f97f14
 // 组件：libappframework.so.1.0.0

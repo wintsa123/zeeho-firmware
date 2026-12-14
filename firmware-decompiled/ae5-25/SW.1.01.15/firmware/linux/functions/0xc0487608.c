@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_file_path 的调用。
+// 功能：/proc/swaps 的 show 回调：读取当前 swap_info 的文件名、类型、总大小、已用页数（pages-inuse_pages）与优先级，按 seq_printf 表格格式输出。
 // 名称：swap_show
 // 地址：0xc0487608
 // 组件：Linux

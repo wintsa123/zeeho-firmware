@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：初始化 akcipher tfm：若算法有 exit 回调则设置对应清理函数，并调用底层 init 回调。
 // 名称：crypto_akcipher_init_tfm
 // 地址：0xc050962c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 signal、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_000237ac、FUN_00023000、signal、abort，使用字符串 " Program aborted. Backtrace: "，并访问全局量 DAT_000c49fc，根据条件分支处理。
 // 名称：FUN_00023804
 // 地址：0x23804
 // 组件：libgfortran.so.5.0.0

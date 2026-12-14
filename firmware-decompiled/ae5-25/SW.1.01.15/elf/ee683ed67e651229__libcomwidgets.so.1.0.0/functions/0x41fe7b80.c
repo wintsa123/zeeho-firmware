@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：SpDisLabel::normalBackgroundColor() const：以值返回偏移 0x3c 处保存的 QColor 颜色成员。
 // 名称：normalBackgroundColor
 // 地址：0x41fe7b80
 // 组件：libcomwidgets.so.1.0.0

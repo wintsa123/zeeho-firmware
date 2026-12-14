@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimeZone::isValid、__aeabi_ldivmod 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTimeZone::isValid、FUN_414f218e、FUN_414f32cc、FUN_414f2e94、FUN_414f14bc，操作全局量 LAB_414f3526，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_414f34f0
 // 地址：0x414f34f0
 // 组件：libQt5Core.so.5.3.2

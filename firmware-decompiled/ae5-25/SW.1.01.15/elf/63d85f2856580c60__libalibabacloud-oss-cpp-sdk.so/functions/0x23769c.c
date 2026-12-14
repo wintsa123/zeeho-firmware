@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_regex_error、begin 的调用。
+// 功能：实现 _M_insert_backref：设置、写入或发送数据；调用 __throw_regex_error、begin、end、_State、move<std::__detail::_State<char>&>，使用字符串 "Unexpected back-reference in polynomial mode."，根据条件分支处理，包含循环遍历。
 // 名称：_M_insert_backref
 // 地址：0x23769c
 // 组件：libalibabacloud-oss-cpp-sdk.so

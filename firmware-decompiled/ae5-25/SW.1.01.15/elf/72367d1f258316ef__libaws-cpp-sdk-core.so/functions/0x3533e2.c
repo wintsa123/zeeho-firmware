@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：basic_string::_M_construct_aux<char const*>：把 const char* 首尾区间转发给 _M_construct 的迭代器版本以初始化字符串内容。
 // 名称：_M_construct_aux<char_const*>
 // 地址：0x3533e2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：获取本地连接状态：打印 this+0x34 指向的 BtConnectDeviceInfo 的多个字段后返回该指针。
 // 名称：btGetLocalConnectStatus
 // 地址：0x32510
 // 组件：libbluetoothmodule.so

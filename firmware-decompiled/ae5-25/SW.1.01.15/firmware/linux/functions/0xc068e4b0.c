@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：按地址对查找 SA：哈希定位并匹配 family/源与目的地址，命中加引用。
 // 名称：__xfrm_state_lookup_byaddr
 // 地址：0xc068e4b0
 // 组件：Linux

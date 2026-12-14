@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：DIO 请求完成处理：根据已传输计数、错误码（含 -EIOCBQUEUED 0xfffffdef）与 dio 状态修正最终返回值，写且 O_SYNC 时对写入范围调用 vfs_fsync_range，随后调用 iocb 的 ki_complete 回调通知 AIO 完成并 kmem_cache_free 释放 dio 结构
 // 名称：dio_complete
 // 地址：0xc04b42c4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_destroy 的调用。
+// 功能：销毁指定虚拟控制台的 vcs%u 与 vcsa%u 设备节点。
 // 名称：vcs_remove_sysfs
 // 地址：0xc055bfcc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar2 偏移 0x65a 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00075370、FUN_000337a0、FUN_00075344、FUN_00034316，使用字符串 "Comeback: Invalid anti-clogging token from %0…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007a6dc
 // 地址：0x7a6dc
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：规范化路径分隔符：校验字节缓冲区有效后获取平台分隔符，遍历全部字节把 '/' 与 '\\' 替换为该平台字符，最后再次校验缓冲区。
 // 名称：aws_normalize_directory_separator
 // 地址：0x564418
 // 组件：libaws-cpp-sdk-core.so

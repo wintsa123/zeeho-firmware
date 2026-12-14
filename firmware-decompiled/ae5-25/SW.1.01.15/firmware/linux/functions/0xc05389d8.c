@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kmem_cache_alloc 的调用。
+// 功能：flex_array 的分页存储按需分配：当 parts 槽位为空时申请一页（0x1000 字节）并用 0x6c 填充，返回该 part 的基地址。
 // 名称：__fa_get_part.part.0
 // 地址：0xc05389d8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessagePut 的调用。
+// 功能：实现 dm_put_message：输出日志或调试信息；调用 __stack_chk_fail、CsrSchedMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：dm_put_message
 // 地址：0x288ff0
 // 组件：libGbtsTask.so

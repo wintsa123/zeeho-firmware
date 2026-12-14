@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dentry_path_part_0 的调用。
+// 功能：dentry_path_raw：读取 dentry 相对父链的路径字符串到缓冲（不加 mount 信息），用 rename_lock 序列保护读取 d_parent；用于 connect 等场景。
 // 名称：dentry_path_raw
 // 地址：0xc04a0a0c
 // 组件：Linux

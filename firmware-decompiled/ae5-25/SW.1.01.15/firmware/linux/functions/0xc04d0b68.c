@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：获取 dirent 关联的 fragment：未关联时分配新 fragment 并初始化引用，增加引用计数后返回。
 // 名称：get_fragment
 // 地址：0xc04d0b68
 // 组件：Linux

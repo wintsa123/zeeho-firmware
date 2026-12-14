@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaMethod::methodType 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QMetaMethod::methodType、FUN_4159f15a、FUN_4159f168、FUN_4159c7da、FUN_414d7b48，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_4159d6e6
 // 地址：0x4159d6e6
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_set_ie 的调用。
+// 功能：实现 rtw_set_ie_ch_switch：设置、写入或发送数据；调用 rtw_set_ie。
 // 名称：rtw_set_ie_ch_switch
 // 地址：0x2349c
 // 组件：8821cs.ko

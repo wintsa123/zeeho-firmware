@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_get_request_method、aws_byte_cursor_from_string 的调用。
+// 功能：判断 HTTP 请求是否为 CONNECT 请求：比较请求方法与全局 CONNECT 字符串，并比较请求目标路径与特定标识，均匹配返回 1
 // 名称：FUN_00449590
 // 地址：0x449590
 // 组件：libaws-cpp-sdk-core.so

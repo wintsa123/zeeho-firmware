@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、phydm_print_hist_2_buf 的调用。
+// 功能：实现 phydm_mp_dbg：处理相关业务逻辑；调用 memset、snprintf、phydm_print_hist_2_buf、phydm_nss_hitogram_mp、phydm_get_avg_phystatus_val，使用字符串 "BW=((%d)), fc=((CH-%d)) "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_mp_dbg
 // 地址：0xcc918
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance 的调用。
+// 功能：Music::DownOperator：读取 ConfigWord 同一位判断后，调用控件 this+0xb8 所指对象虚表 +0x30 的下键处理。
 // 名称：DownOperator
 // 地址：0x11ddf2
 // 组件：libdashclustoractivity.so

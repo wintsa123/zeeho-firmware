@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x344 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6c0e8、FUN_ram_02e6c0a2、FUN_ram_02d10b6c、FUN_ram_02d10b50、FUN_ram_02e6ecc0，使用字符串 "DVD_RTAV/VR_MOVIE.VRO"，并访问全局量 LAB_ram_02dc5f78，根据条件分支处理。
 // 名称：FUN_ram_02dc5ea4
 // 地址：0x2dc5ea4
 // 组件：eCos

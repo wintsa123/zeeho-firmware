@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、DNSTypeName 的调用。
+// 功能：实现 GetAuthInfoForName_internal：查询、读取或获取所需数据；调用 LogMsgWithLevel、mDNS_busy、mDNS_reentrancy、FUN_00149650、DNSTypeName，使用字符串 "GetAuthInfoForName_internal: Lock not held! m…"，并访问全局量 LAB_00149e74，根据条件分支处理。
 // 名称：GetAuthInfoForName_internal
 // 地址：0x149e0c
 // 组件：libECSDK.so

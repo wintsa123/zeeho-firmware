@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegExp::pattern 的调用。
+// 功能：实现 nameFilters：处理相关业务逻辑；调用 QFileSystemModel::nameFilters、QRegExp::pattern、FUN_41898f30、FUN_4186e0ca，包含循环遍历，返回处理结果。
 // 名称：nameFilters
 // 地址：0x4191caa0
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、ip_tunnel_find 的调用。
+// 功能：处理隧道ioctl：支持SIOCGETTUNNEL/SIOCADDTUNNEL/SIOCDELTUNNEL/SIOCCHGTUNNEL，查/建/改/删隧道并管理权限。
 // 名称：ip_tunnel_ioctl
 // 地址：0xc068492c
 // 组件：Linux

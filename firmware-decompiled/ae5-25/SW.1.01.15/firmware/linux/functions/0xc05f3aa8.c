@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_remove_update_util_hook、synchronize_sched 的调用。
+// 功能：dbs 调速器停止：移除调度器更新钩子，等待 RCU 宽限期，同步 irq_work 与工作队列并清理运行标志。
 // 名称：cpufreq_dbs_governor_stop
 // 地址：0xc05f3aa8
 // 组件：Linux

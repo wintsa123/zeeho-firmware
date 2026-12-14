@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 proc_get_mi_ap_bc_info：查询、读取或获取所需数据；调用 printk、seq_printf，使用字符串 "%s%sRTW: iface_id:%d, mac_id && sec_cam_id = …"，根据条件分支处理，包含循环遍历。
 // 名称：proc_get_mi_ap_bc_info
 // 地址：0x847d8
 // 组件：8733bs.ko

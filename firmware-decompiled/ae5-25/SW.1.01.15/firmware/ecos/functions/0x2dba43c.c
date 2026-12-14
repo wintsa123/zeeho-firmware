@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 param_1 偏移 0x44 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e1ca5c、FUN_ram_02e17bf4、FUN_ram_02dc6cb0、FUN_ram_02e170ba、FUN_ram_02dc91aa，使用字符串 "[PE FILE ERR] Call SOBJ_Stop() Fail at %d of …"，并访问全局量 LAB_ram_02dba48c，根据条件分支处理。
 // 名称：FUN_ram_02dba43c
 // 地址：0x2dba43c
 // 组件：eCos

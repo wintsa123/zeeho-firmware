@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b436b0、FUN_41b274d2。
+// 功能：实现 cellAt：处理相关业务逻辑；调用 QTextTable::cellAt、FUN_41b436b0、FUN_41b274d2、FUN_41b44ddc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：cellAt
 // 地址：0x41b43ca8
 // 组件：libQt5Gui.so.5.3.2

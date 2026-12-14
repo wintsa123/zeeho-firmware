@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_gro_complete 的调用。
+// 功能：完成SIT GRO：调整内层头并调用ipv6_gro_complete。
 // 名称：sit_gro_complete
 // 地址：0xc06bf118
 // 组件：Linux

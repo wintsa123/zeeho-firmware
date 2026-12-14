@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、Json::Value::Value 的调用。
+// 功能：实现 hudLoop：处理相关业务逻辑；调用 block、CarbitECSDK::P2CService::hudLoop、ecLog、Json::Value::Value、Json::Reader::Reader，使用字符串 "DEBUG"，并访问全局量 LAB_00111830，根据条件分支处理。
 // 名称：hudLoop
 // 地址：0x1117dc
 // 组件：libECSDK.so

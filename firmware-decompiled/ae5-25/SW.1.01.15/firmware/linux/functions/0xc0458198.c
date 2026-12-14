@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：查询任务在默认 cgroup 层级中的路径：在 cgroup_mutex 与中断保护下取 init cgroup_root，从 task->cgroups 找到对应 cgroup 并生成相对命名空间的路径。
 // 名称：task_cgroup_path
 // 地址：0xc0458198
 // 组件：Linux

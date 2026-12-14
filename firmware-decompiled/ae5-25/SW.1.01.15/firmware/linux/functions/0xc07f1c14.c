@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_sysctl_register、proc_create_data 的调用。
+// 功能：初始化网络命名空间的 AF_UNIX 支持：设置默认权限值、注册 unix sysctl 表并创建 /proc/net/unix，失败时回滚。
 // 名称：unix_net_init
 // 地址：0xc07f1c14
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ptype_get_idx 的调用。
+// 功能：/proc/net/ptype 序列的 start 回调：位置 0 返回 1 作为表头标记，否则用 ptype_get_idx 按前一个位置查找 packet_type 条目。
 // 名称：ptype_seq_start
 // 地址：0xc063bbfc
 // 组件：Linux

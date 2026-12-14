@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、remove_element_part_0 的调用。
+// 功能：销毁 mempool：先逐个调用 free 回调归还池中备用元素，再释放空闲数组与 pool 结构。
 // 名称：mempool_destroy
 // 地址：0xc04642a4
 // 组件：Linux

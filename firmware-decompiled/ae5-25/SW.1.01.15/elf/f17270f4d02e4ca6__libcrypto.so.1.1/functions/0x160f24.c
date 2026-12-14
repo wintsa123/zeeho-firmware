@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_txt2obj、ERR_put_error 的调用。
+// 功能：实现 X509_NAME_ENTRY_create_by_txt：初始化、分配或创建对象并建立所需关联；调用 OBJ_txt2obj、ERR_put_error、ERR_add_error_data、X509_NAME_ENTRY_create_by_OBJ、ASN1_OBJECT_free，使用字符串 "crypto/x509/x509name.c"，根据条件分支处理。
 // 名称：X509_NAME_ENTRY_create_by_txt
 // 地址：0x160f24
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_cleanse、CRYPTO_free 的调用。
+// 功能：实现 EVP_CIPHER_CTX_cleanup：清理、释放相关资源或注销对象；调用 OPENSSL_cleanse、CRYPTO_free、ENGINE_finish、memset，操作全局量 LAB_001d2b8c，根据条件分支处理，返回处理结果。
 // 名称：EVP_CIPHER_CTX_cleanup
 // 地址：0x1d2b68
 // 组件：libECSDK.so

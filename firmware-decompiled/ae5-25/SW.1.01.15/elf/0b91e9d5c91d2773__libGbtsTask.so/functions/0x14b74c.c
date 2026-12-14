@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrSchedMessageGet 的调用。
+// 功能：实现 CsrBtHiddHandler：处理相关业务逻辑；调用 CsrMessageQueuePop、CsrSchedMessageGet、CsrBtHiddReactivateIdleHandler、CsrStateEventExceptionWithInfo、CsrBtHiddFreeDownstreamMessageContents，使用字符串 "D:/PROJECT/CFMOTO_RG450_J_P/Q23015_8368U_RG45…"，并访问全局量 LAB_0014b77c，按多分支选择处理路径。
 // 名称：CsrBtHiddHandler
 // 地址：0x14b74c
 // 组件：libGbtsTask.so

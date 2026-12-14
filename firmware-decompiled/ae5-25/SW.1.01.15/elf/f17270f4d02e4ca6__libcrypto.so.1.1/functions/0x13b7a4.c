@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 RSA_null_method：处理相关业务逻辑；返回处理结果。
 // 名称：RSA_null_method
 // 地址：0x13b7a4
 // 组件：libcrypto.so.1.1

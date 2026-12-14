@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetRRDisplayString_rdb、LogMsgWithLevel 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 GetRRDisplayString_rdb、LogMsgWithLevel、SameDomainName、mDNS_Deregister、mDNSPlatformMemAllocate，使用字符串 "FoundDomain - unknown question"，并访问全局量 LAB_000e41f8，根据条件分支处理。
 // 名称：FUN_001493d0
 // 地址：0x1493d0
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socketpair、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 socketpair、__errno_location、FUN_00032498、FUN_00034e20、FUN_00031f58，使用字符串 "Failed to create socket pair: %s"，并访问全局量 LAB_000336a2，根据条件分支处理。
 // 名称：FUN_00033678
 // 地址：0x33678
 // 组件：dbus-daemon

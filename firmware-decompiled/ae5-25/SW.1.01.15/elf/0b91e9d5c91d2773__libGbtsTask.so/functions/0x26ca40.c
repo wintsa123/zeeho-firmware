@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、sm_data_sign_stage1 的调用。
+// 功能：实现 sm_handle_data_sign_req：解析输入并执行相应处理流程；调用 CsrPmemAlloc、memset、sm_data_sign_stage1、CsrPmemFree、FUN_0026bf60，操作全局量 LAB_0026caa6、LAB_0026caf4，根据条件分支处理，读写参数对象字段。
 // 名称：sm_handle_data_sign_req
 // 地址：0x26ca40
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_set_word、bn_expand2 的调用。
+// 功能：实现 BN_rshift1：处理相关业务逻辑；调用 BN_set_word、bn_expand2、HintPreloadData，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：BN_rshift1
 // 地址：0x1c3c60
 // 组件：libECSDK.so

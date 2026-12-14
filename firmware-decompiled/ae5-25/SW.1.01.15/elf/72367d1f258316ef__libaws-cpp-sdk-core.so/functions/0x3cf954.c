@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __deque_buf_size、deallocate 的调用。
+// 功能：释放 deque<std::function<void ()>*> 的元素缓冲区节点：先用 __deque_buf_size(元素字节数) 计算每块可容纳元素数，再调用 allocator_traits<allocator<std::function<void ()>*>>::deallocate(ptr, count) 归还缓冲区，不析构元素。
 // 名称：_M_deallocate_node
 // 地址：0x3cf954
 // 组件：libaws-cpp-sdk-core.so

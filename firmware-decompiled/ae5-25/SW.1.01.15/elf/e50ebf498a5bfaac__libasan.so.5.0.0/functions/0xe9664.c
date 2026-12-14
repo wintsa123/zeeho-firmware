@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、DataMemoryBarrier 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_self、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_000335a4，使用字符串 ": nested bug in the same thread, aborting. "，并访问全局量 LAB_000e967a，根据条件分支处理。
 // 名称：FUN_000e9664
 // 地址：0xe9664
 // 组件：libasan.so.5.0.0

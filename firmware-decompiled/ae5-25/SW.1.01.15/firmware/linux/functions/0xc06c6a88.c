@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 present_and_same_family_part_0、xfrm_find_acq_byseq 的调用。
+// 功能：处理 SADB_GETSPI：校验请求中的地址扩展同族与 satype 合法；按 seq 查找 larval 状态或新建 acquire，设置选择子/模式，调用 xfrm_alloc_spi 分配 SPI，再用 __pfkey_xfrm_state2msg 构造结果并经 pfkey_broadcast 回送请求者，释放状态引用返回结果。
 // 名称：pfkey_getspi
 // 地址：0xc06c6a88
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EC_POINT_is_at_infinity 的调用。
+// 功能：实现 EC_KEY_check_key：检查条件或比较数据并返回判断结果；调用 ERR_put_error、EC_POINT_is_at_infinity、BN_CTX_new、EC_POINT_new、EC_POINT_is_on_curve，使用字符串 "ec_key.c"，并访问全局量 LAB_001c8a50，根据条件分支处理。
 // 名称：EC_KEY_check_key
 // 地址：0x1c89f4
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_drive_mode：驾驶模式切换槽；模式 0 调用 vtable+0x380，其他模式先调用 vtable+0x37c 再按 1/3/5/7/9/11 分别调用 vtable+0x214/0x224/0x218/0x210/0x21c/0x220 切换对应界面。
 // 名称：slots_drive_mode
 // 地址：0x102048
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_execute_req_flags、sd_print_result 的调用。
+// 功能：向 sd 设备下发 SYNCHRONIZE CACHE 命令：按介质容量计算需要刷新的块数，执行带超时的命令，失败时打印结果和 sense 头，无法确定容量时返回错误。
 // 名称：sd_sync_cache
 // 地址：0xc05a15fc
 // 组件：Linux

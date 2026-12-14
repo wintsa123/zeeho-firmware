@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 task_active_pid_ns、mount_ns 的调用。
+// 功能：proc_mount：挂载 proc 文件系统；判断是否为内核挂载（MS_KERNMOUNT），选择目标 pid namespace 并取 proc_fill_super 作为挂载回调，调用 mount_ns 完成 proc 实例挂载。
 // 名称：proc_mount
 // 地址：0xc04c3e30
 // 组件：Linux

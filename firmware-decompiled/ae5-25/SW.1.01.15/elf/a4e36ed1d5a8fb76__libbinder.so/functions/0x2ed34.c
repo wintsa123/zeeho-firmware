@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::lock、getBuffer 的调用。
+// 功能：实现 print：输出日志或调试信息；调用 android::BufferedTextOutput::print、Mutex::lock、getBuffer、Mutex::Autolock::~Autolock、stringForIndent，操作全局量 LAB_0002ed5e、LAB_0002ed86，根据条件分支处理，包含循环遍历。
 // 名称：print
 // 地址：0x2ed34
 // 组件：libbinder.so

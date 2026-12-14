@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qUnregisterResourceData 的调用。
+// 功能：Qt 自动生成资源清理：注销 res_qr 二维码资源包。
 // 名称：qCleanupResources_res_qr
 // 地址：0x41eabc44
 // 组件：libcomviews.so.1.0.0

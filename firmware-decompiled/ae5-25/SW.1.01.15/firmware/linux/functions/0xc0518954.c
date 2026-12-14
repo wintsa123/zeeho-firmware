@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bvec_free_part_0、bio_clone_blkcg_association 的调用。
+// 功能：快速克隆 bio 元数据：要求目标没有自带 bvec，复制 bdev、读写标志、扇区迭代器、长度、bvec 指针等字段并置 BIO_CLONED，共享 bvec 数组且继承 blkcg 关联。
 // 名称：__bio_clone_fast
 // 地址：0xc0518954
 // 组件：Linux

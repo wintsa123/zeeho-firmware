@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_start、BN_CTX_get 的调用。
+// 功能：实现 BN_kronecker：处理相关业务逻辑；调用 BN_CTX_start、BN_CTX_get、BN_copy、BN_CTX_end、BN_is_bit_set，操作全局量 LAB_0021c82e、LAB_0021c7f6，根据条件分支处理，包含循环遍历。
 // 名称：BN_kronecker
 // 地址：0x21c7ac
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、HintPreloadData 的调用。
+// 功能：设置 skb 的写所有者：若已有 destructor 先调用并清除，绑定 sk 并安装 sock_wfree/tcp_wfree，增加 wmem 记账或关联 socket 的 sk_wmem_alloc。
 // 名称：skb_set_owner_w
 // 地址：0xc0618394
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ASN1_INTEGER_get 的调用。
+// 功能：实现 asn1_do_adb：处理相关业务逻辑；调用 OBJ_obj2nid、ASN1_INTEGER_get、ERR_put_error，使用字符串 "tasn_utl.c"，并访问全局量 LAB_001de8cc，根据条件分支处理。
 // 名称：asn1_do_adb
 // 地址：0x1de88c
 // 组件：libECSDK.so

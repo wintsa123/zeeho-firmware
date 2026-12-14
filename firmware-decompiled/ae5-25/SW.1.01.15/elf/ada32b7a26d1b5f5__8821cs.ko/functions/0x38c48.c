@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、dbg_rtw_mfree 的调用。
+// 功能：实现 report_sta_timeout_event：执行同步、等待或加解锁操作；调用 dbg_rtw_zmalloc、dbg_rtw_mfree、_rtw_init_listhead、ATOMIC_INC_RETURN、_rtw_memcpy，使用字符串 "report_sta_timeout_event"，根据条件分支处理，读写参数对象字段。
 // 名称：report_sta_timeout_event
 // 地址：0x38c48
 // 组件：8821cs.ko

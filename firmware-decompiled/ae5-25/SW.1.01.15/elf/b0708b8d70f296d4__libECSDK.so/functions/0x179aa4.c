@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str 的调用。
+// 功能：实现 asBool：处理相关业务逻辑；调用 Json::Value::asBool、std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str、throwLogicError、operator_delete，使用字符串 "Value is not convertible to bool."，按多分支选择处理路径，返回处理结果。
 // 名称：asBool
 // 地址：0x179aa4
 // 组件：libECSDK.so

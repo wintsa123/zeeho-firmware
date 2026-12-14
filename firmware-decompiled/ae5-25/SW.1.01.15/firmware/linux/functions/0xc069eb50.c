@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_netconf_fill_devconf_constprop_0 的调用。
+// 功能：RTM_GETNETCONF 批量导出回调：遍历网络命名空间及各设备的配置，多次调用 inet6_netconf_fill_devconf 输出全部项。
 // 名称：inet6_netconf_dump_devconf
 // 地址：0xc069eb50
 // 组件：Linux

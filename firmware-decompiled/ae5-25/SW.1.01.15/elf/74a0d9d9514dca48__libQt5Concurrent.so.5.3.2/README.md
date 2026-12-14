@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 82 · 未确认 25 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 82 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/qt/lib/libQt5Concurrent.so.5.3.2`
 
@@ -16,13 +16,13 @@
 
 Qt 框架。以下功能依据静态注释推断。
 
-- [0x11a76](functions/0x11a76.c) 构造 ThreadEngineBase 对象。
-- [0x11ac4](functions/0x11ac4.c) 析构 ThreadEngineBase 对象。
-- [0x11af0](functions/0x11af0.c) 析构 ThreadEngineBase 对象。
+- [0x11b24](functions/0x11b24.c) 实现 isCanceled：检查条件或比较数据并返回判断结果；调用 QtConcurrent::ThreadEngineBase::isCanceled、QFutureInterfaceBase::isCanceled，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x11b2e](functions/0x11b2e.c) 实现 waitForResume：执行同步、等待或加解锁操作；调用 QtConcurrent::ThreadEngineBase::waitForResume、QFutureInterfaceBase::waitForResume，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x11c22](functions/0x11c22.c) 实现 threadExit：处理相关业务逻辑；调用 QtConcurrent::ThreadEngineBase::threadExit、FUN\_00011b88，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 
-[0x11a76](functions/0x11a76.c) → [0x11a60](functions/0x11a60.c) · [0x11af0](functions/0x11af0.c) → [0x11a76](functions/0x11a76.c) · [0x1173c](functions/0x1173c.c) → [0x11998](functions/0x11998.c) · [0x1189c](functions/0x1189c.c) → [0x11a76](functions/0x11a76.c) · [0x11a1c](functions/0x11a1c.c) → [0x119bc](functions/0x119bc.c)
+[0x11c22](functions/0x11c22.c) → [0x11b88](functions/0x11b88.c) · [0x1173c](functions/0x1173c.c) → [0x11998](functions/0x11998.c) · [0x1189c](functions/0x1189c.c) → [0x11a76](functions/0x11a76.c) · [0x11a1c](functions/0x11a1c.c) → [0x119bc](functions/0x119bc.c) · [0x11a76](functions/0x11a76.c) → [0x11a60](functions/0x11a60.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

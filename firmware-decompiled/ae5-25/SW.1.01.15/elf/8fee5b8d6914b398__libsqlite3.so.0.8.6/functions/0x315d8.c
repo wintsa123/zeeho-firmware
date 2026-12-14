@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_value_blob、sqlite3_result_error_nomem 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sqlite3_value_blob、FUN_0001c53c、sqlite3_result_error_nomem、sqlite3_snprintf、strlen，操作全局量 DAT_0007ec90、DAT_0007ec98，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000315d8
 // 地址：0x315d8
 // 组件：libsqlite3.so.0.8.6

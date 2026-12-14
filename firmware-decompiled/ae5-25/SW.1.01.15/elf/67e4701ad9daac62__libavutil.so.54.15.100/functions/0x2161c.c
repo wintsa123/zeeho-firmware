@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_md5_update、av_murmur3_update 的调用。
+// 功能：实现 av_hash_update：设置、写入或发送数据；调用 av_md5_update、av_murmur3_update、av_ripemd_update、av_sha_update、av_sha512_update，按多分支选择处理路径。
 // 名称：av_hash_update
 // 地址：0x2161c
 // 组件：libavutil.so.54.15.100

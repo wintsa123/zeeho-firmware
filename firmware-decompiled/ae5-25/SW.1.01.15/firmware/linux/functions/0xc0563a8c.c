@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_con_write_part_0 的调用。
+// 功能：单字符控制台输出：调用 do_con_write_part_0 写入一个字符。
 // 名称：con_put_char
 // 地址：0xc0563a8c
 // 组件：Linux

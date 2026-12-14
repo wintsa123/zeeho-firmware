@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 decodeUnicodeEscapeSequence、addError 的调用。
+// 功能：实现 decodeUnicodeCodePoint：解析输入并执行相应处理流程；调用 Json::Reader::decodeUnicodeCodePoint、decodeUnicodeEscapeSequence、FUN_001722a0、addError、operator_delete，使用字符串 "additional six characters expected to parse u…"，根据条件分支处理，读写参数对象字段。
 // 名称：decodeUnicodeCodePoint
 // 地址：0x174a50
 // 组件：libECSDK.so

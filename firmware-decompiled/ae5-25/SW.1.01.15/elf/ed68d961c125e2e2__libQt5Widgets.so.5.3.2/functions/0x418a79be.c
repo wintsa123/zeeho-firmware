@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIcon::pixmap 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QIcon::pixmap。
 // 名称：FUN_418a79be
 // 地址：0x418a79be
 // 组件：libQt5Widgets.so.5.3.2

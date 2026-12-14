@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_IpsNotify、_rtw_down_sema 的调用。
+// 功能：实现 ips_enter：处理相关业务逻辑；调用 rtw_btcoex_IpsNotify、_rtw_down_sema、_ips_enter、_rtw_up_sema，读写参数对象字段。
 // 名称：ips_enter
 // 地址：0x42822
 // 组件：8733bs.ko

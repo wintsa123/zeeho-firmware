@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_rf_lna_setting、phydm_set_edcca_threshold 的调用。
+// 功能：实现 phydm_search_pwdb_lower_bound：查询、读取或获取所需数据；调用 halrf_rf_lna_setting、phydm_set_edcca_threshold、ODM_delay_ms、phydm_set_bb_dbg_port、phydm_get_bb_dbg_port_val，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：phydm_search_pwdb_lower_bound
 // 地址：0xd85b2
 // 组件：8733bs.ko

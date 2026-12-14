@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::VectorImpl::clear 的调用。
+// 功能：实现 kill：处理相关业务逻辑；调用 android::BpBinder::ObjectManager::kill、android::VectorImpl::clear，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：kill
 // 地址：0x29b04
 // 组件：libbinder.so

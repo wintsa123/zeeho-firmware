@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（irq_domain_set_info），调用 irq_domain_set_hwirq_and_chip、__irq_set_handler、irq_set_handler_data。
+// 功能：一次性为 virq 设置 hwirq、芯片、chip_data、handler 与名称
 // 名称：irq_domain_set_info
 // 地址：0xc0441ccc
 // 组件：Linux

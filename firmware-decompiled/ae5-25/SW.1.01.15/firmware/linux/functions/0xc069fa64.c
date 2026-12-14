@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_add_addr、addrconf_prefix_route 的调用。
+// 功能：为接口生成并添加链路本地地址（EUI-64 或稳定隐私地址），建立对应前缀路由并启动 DAD。
 // 名称：addrconf_add_linklocal
 // 地址：0xc069fa64
 // 组件：Linux

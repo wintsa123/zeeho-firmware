@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：停止蓝牙自动回连：发送 AT+HFPCFG 关闭命令并返回结果符号位。
 // 名称：BTSrv_stopAutoConnection
 // 地址：0x34834
 // 组件：libbt-ipc.so

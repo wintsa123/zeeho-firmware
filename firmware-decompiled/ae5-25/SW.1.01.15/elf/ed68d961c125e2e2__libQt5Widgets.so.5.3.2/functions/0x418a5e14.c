@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIcon::QIcon、QGuiApplication::layoutDirection 的调用。
+// 功能：实现 standardIcon：处理相关业务逻辑；调用 QCommonStyle::standardIcon、QIcon::QIcon、QGuiApplication::layoutDirection、QGuiApplication::desktopSettingsAware、QIcon::themeName，使用字符串 "dialog-information"，并访问全局量 LAB_418a5fe2，按多分支选择处理路径。
 // 名称：standardIcon
 // 地址：0x418a5e14
 // 组件：libQt5Widgets.so.5.3.2

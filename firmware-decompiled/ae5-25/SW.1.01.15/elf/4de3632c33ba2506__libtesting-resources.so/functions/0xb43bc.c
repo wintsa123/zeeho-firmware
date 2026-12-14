@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::length、internal::posix::GetEnv 的调用。
+// 功能：执行全部测试：检查 GTest 是否已在运行、解析环境开关并由 UnitTestImpl::RunAllTests 完成运行。
 // 名称：Run
 // 地址：0xb43bc
 // 组件：libtesting-resources.so

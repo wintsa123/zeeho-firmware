@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、gckOS_Print 的调用。
+// 功能：校验并打印断言/日志消息：确认首字段为 0x7fffffff 后按参数个数构造 %x 格式串并输出消息与参数值。
 // 名称：_VerifyMessage
 // 地址：0xc05763f4
 // 组件：Linux

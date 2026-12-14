@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_nest_start、nlmsg_append 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 nla_nest_start、nlmsg_append、__errno_location、fprintf、nla_nest_end，使用字符串 "DBG<3>%20s:%-4u %s: msg %p: added ematch [%d]…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002a644
 // 地址：0x2a644
 // 组件：libnl-route-3.so.200.26.0

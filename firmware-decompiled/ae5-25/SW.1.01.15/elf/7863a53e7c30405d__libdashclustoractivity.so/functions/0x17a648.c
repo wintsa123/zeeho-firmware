@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、QRinput_new2 的调用。
+// 功能：QRcode_encodeString 类入口的公共编码流程：按版本/纠错等级创建输入对象，调用 Split_splitStringToQRinput 解析字符串，再 QRcode_encodeInput 编码并释放输入对象。
 // 名称：FUN_0017a648
 // 地址：0x17a648
 // 组件：libdashclustoractivity.so

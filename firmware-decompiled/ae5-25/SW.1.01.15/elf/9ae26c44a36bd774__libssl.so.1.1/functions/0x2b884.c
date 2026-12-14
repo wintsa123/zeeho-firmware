@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、SSL_SRP_CTX_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_zalloc、SSL_SRP_CTX_init，使用字符串 "ssl/s3_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002b884
 // 地址：0x2b884
 // 组件：libssl.so.1.1

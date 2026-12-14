@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_rsne_info_parse、rtw_get_rsn_cipher_suite 的调用。
+// 功能：实现 rtw_parse_wpa2_ie：解析输入并执行相应处理流程；调用 rtw_rsne_info_parse、rtw_get_rsn_cipher_suite、rtw_get_akm_suite_bitmap，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_parse_wpa2_ie
 // 地址：0x24164
 // 组件：8733bs.ko

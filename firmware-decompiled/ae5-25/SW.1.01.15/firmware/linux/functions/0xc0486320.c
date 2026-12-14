@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched、bmap 的调用。
+// 功能：通用 swapfile 激活扫描：通过 block_device 的 bmap 逐块遍历文件，跳过空洞、合并连续块，记录 swap_info 的 bdev/起始块/页数，校验块范围与最大页数，设置 swap_info 的块偏移，失败返回错误。
 // 名称：generic_swapfile_activate
 // 地址：0xc0486320
 // 组件：Linux

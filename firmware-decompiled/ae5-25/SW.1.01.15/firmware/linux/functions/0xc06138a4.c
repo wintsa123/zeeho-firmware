@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_unregister、down_write 的调用。
+// 功能：注销传感器类设备：device_unregister 移除设备，再把 classdev 的链表节点从全局双向链表摘除。
 // 名称：sensors_classdev_unregister
 // 地址：0xc06138a4
 // 组件：Linux

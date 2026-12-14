@@ -9,7 +9,7 @@
     "external": 35,
     "entries": 82,
     "functions": 47,
-    "unconfirmed": 8,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -397,9 +397,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a8c.c",
-      "sha256": "43eb8046fe98fb4a2b230c5b830fa8737b29d90f7a609ddbf29d37c903e382cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ff9fb2d7c0b88490a5d49615b59e212dbee77b47542a4ff1fc696d81263f6b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ttyname_r、free、memchr、malloc、realloc；操作全局量 LAB_00010af8；根据条件分支处理"
     },
     {
       "address": "0x10b10",
@@ -407,9 +408,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b10.c",
-      "sha256": "360345f94c9c6bb834d03f56a7de3ee94a48f6198192932b1e3a43d307383c8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fab5fe2530cc6d203a93ad6b5915c5428a764f2fb9f747c64d80ced5837f055e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcpy、getpid、FUN_00010a8c、strncpy、strncmp；使用字符串 \"???\"；根据条件分支处理"
     },
     {
       "address": "0x10be8",
@@ -417,9 +419,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10be8.c",
-      "sha256": "b6f96bfc221a0b762a5872ad48d3a21c4529b9baf280e6468afbe14c51e8d0cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3c2bc1958ce4fc9e54a19d01355f271a6a087e93d26345cea156f175036d7d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 setsid、ioctl、coprocessor_movefromRt、dup2、close；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x10c7c",
@@ -427,9 +430,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c7c.c",
-      "sha256": "d7a9938d44bd580e4527e8575cc9ee2f062d4c6fca57f2d4f821e95a7525578a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5bcef86359e2ea13d78c2de20b5da6b6a3c20e7d477976a55949f7244305d488",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 utmpname、setutent、strncpy、getutline_r、memset；使用字符串 \"/var/run/utmp\"；根据条件分支处理"
     },
     {
       "address": "0x10d14",
@@ -437,9 +441,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d14.c",
-      "sha256": "e75bec5a3c6e1f595392218020cbf92b237191186c594885aa3a303295ef1223",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2528c10e0a6273c4195fa0ccb0710f9ac28fb217a8ec39b088c2147487fd5963",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、getpid、strncpy、__gettimeofday、updwtmp；使用字符串 \"/var/log/wtmp\"；根据条件分支处理"
     },
     {
       "address": "0x10d84",
@@ -447,9 +452,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d84.c",
-      "sha256": "29cd145824d9ad68b5920a92a0d55d94c8504fc3ab43301f22b50ffd6742cd05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ffeeda801deb2a9c2e417b8247c3e6fd2275bd25b02b1b6059479a06ba02a866",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ptsname_r、free、memchr、malloc、realloc；操作全局量 LAB_00010df0；根据条件分支处理"
     },
     {
       "address": "0x10e08",
@@ -457,9 +463,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e08.c",
-      "sha256": "8cb633d07d550211060a3c780377f23adf42cdd28dcd6e00a78a5f5588ba839a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56558b236f8a8b19af23aca79c4da9421729e94771be544b759a62cb43147dce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getpt、grantpt、unlockpt、ioctl、FUN_00010d84；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x10f1c",
@@ -467,9 +474,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10f1c.c",
-      "sha256": "80b07e9c2fca0d5946c4406d9f7eb244239366957ae51acdd5cf2fe692281463",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54a058053eb1b0f07c30effb3189f3da129f70882cd96891631d27a378fe4a87",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 openpty、close、login_tty、_exit；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x10f80",

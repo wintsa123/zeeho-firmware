@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 == 0x45。
+// 功能：实现 blkid_partition_is_extended：检查条件或比较数据并返回判断结果；调用 FUN_00020214，返回处理结果。
 // 名称：blkid_partition_is_extended
 // 地址：0x2027c
 // 组件：libblkid.so.1.1.0

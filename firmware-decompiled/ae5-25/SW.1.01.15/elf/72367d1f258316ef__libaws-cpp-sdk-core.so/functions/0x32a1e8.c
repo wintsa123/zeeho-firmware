@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HttpRequest::GetUri、URI::URI 的调用。
+// 功能：CurlHttpClient 发起请求主流程：创建/获取句柄，配置请求方法、URL、头、上传/下载回调和超时，执行 curl 并处理响应、重试和错误
 // 名称：MakeRequest
 // 地址：0x32a1e8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：决定测试输出格式：若环境变量 XML_OUTPUT_FILE 存在则返回 "xml:"，否则返回空串。
 // 名称：OutputFlagAlsoCheckEnvVar[abi:cxx11]
 // 地址：0xa4eb8
 // 组件：libtesting-resources.so

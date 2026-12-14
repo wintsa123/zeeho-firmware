@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_is_master、dfb_gfxcard_batchblit2 的调用。
+// 功能：实现 CoreGraphicsStateClient_Blit2：处理相关业务逻辑；调用 dfb_core_is_master、dfb_gfxcard_batchblit2、CoreGraphicsStateClient_Update、DirectFB::IGraphicsState_Real::Blit2、DirectFB::IGraphicsState_Requestor::Blit2，操作全局量 PTR_SetDrawingFlags_000bd780、PTR_SetDrawingFlags_000bd…
 // 名称：CoreGraphicsStateClient_Blit2
 // 地址：0x3c974
 // 组件：libdirectfb-1.6.so.0.3.0

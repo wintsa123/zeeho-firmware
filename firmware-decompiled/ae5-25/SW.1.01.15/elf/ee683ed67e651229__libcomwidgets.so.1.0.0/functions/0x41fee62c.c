@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 this 偏移 8 处的操作。
+// 功能：QSequentialIterableImpl::getImpl<QList<int>>：把元素索引、源 QList 数据指针与类型值写入返回的 VariantData 三字段。
 // 名称：getImpl<QList<int>>
 // 地址：0x41fee62c
 // 组件：libcomwidgets.so.1.0.0

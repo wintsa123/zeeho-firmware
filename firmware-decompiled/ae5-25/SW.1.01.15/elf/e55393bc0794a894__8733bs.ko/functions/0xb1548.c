@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 rtl8733b_fill_txdesc_force_bmc_camid：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x200000、0xffffff80。
 // 名称：rtl8733b_fill_txdesc_force_bmc_camid
 // 地址：0xb1548
 // 组件：8733bs.ko

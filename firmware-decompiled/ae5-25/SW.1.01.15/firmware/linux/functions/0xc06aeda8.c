@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：RAWv6 setsockopt：处理 ICMP6_FILTER 等选项并更新过滤规则，其余转交 IPv6 通用 setsockopt。
 // 名称：rawv6_setsockopt
 // 地址：0xc06aeda8
 // 组件：Linux

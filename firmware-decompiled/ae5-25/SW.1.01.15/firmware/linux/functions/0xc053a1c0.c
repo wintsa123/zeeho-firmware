@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memzero_page、warn_slowpath_fmt 的调用。
+// 功能：向 iov_iter 的剩余空间写入零字节：按迭代器类型分别对页、pipe、内核/用户缓冲区清零（memzero_page/__memzero/arm_clear_user），返回写入字节数。
 // 名称：iov_iter_zero
 // 地址：0xc053a1c0
 // 组件：Linux

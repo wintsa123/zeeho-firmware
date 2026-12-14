@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_0068972c 的操作。
+// 功能：设置是否启用 s2n 堆栈跟踪记录的全局开关
 // 名称：s2n_stack_traces_enabled_set
 // 地址：0x4813e0
 // 组件：libaws-cpp-sdk-core.so

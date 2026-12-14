@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的归还路径（fuse_file_put），调用 fuse_put_request、fuse_request_send_background、fuse_request_send。
+// 功能：释放 FUSE 文件句柄引用：计数归零后按异步打开标志走后台 RELEASE 或同步 FLUSH 路径，完成后 iput inode、归还请求并释放句柄内存。
 // 名称：fuse_file_put
 // 地址：0xc04e3a6c
 // 组件：Linux

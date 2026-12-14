@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、sprintf 的调用。
+// 功能：实现 ancs_msg_combination：处理相关业务逻辑；调用 strlen、sprintf、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "%c"，并访问全局量 DAT_004865f2，根据条件分支处理。
 // 名称：ancs_msg_combination
 // 地址：0x2c686c
 // 组件：libGbtsTask.so

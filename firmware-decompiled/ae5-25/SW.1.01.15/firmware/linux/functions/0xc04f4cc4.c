@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_obj_type），调用 yaffs_check_obj_details_loaded。
+// 功能：获取对象对应的 VFS 文件类型：硬链接取等价对象并加载详情，目录返回 DT_DIR(4)、符号链接返回 10、普通文件返回 8、特殊文件按 mode 高 4 位区分 FIFO/CHR/BLK/SOCK/REG。
 // 名称：yaffs_get_obj_type
 // 地址：0xc04f4cc4
 // 组件：Linux

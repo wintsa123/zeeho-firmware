@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTPhoneMgr_BTPhone_getProgressingCall：查询、读取或获取所需数据；调用 spbt::SPBlueToothImpl::BTPhoneMgr_BTPhone_getProgressingCall、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTPhoneMgr_BTPhone_getProgressingCall"，根据…
 // 名称：BTPhoneMgr_BTPhone_getProgressingCall
 // 地址：0x343e8
 // 组件：libspbluetooth.so

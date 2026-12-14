@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_send_disconnect_cfm、rfc_send_client_connect_cfm 的调用。
+// 功能：实现 rfc_af_protocol_disconnect：清理、释放相关资源或注销对象；调用 rfc_send_disconnect_cfm、rfc_send_client_connect_cfm、rfc_send_server_connect_cfm、rfc_channel_destroy、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_af_protocol_disconnect
 // 地址：0x280ac4
 // 组件：libGbtsTask.so

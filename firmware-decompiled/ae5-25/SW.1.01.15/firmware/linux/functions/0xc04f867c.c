@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_verify_objects 的调用。
+// 功能：保存 checkpoint：先校验对象/块/空闲 chunk，打开写入流并写起始标记，依次写出设备信息、块状态数组、chunk 位图、对象头与 tnode 树（含端序处理），写结束标记、校验和并关闭，成功时置 dev+0xec=1 返回 1，失败清理并返回 0。
 // 名称：yaffs_checkpoint_save
 // 地址：0xc04f867c
 // 组件：Linux

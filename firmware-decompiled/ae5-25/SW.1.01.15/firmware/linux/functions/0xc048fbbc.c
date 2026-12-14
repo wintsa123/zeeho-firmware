@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、HintPreloadData 的调用。
+// 功能：从 dmem 池读取页：按 pool/键查红黑树条目，调用节点匹配回调定位，成功 mmiocpy 拷出数据并返回 0，失败返回 -1
 // 名称：dmem_load_page
 // 地址：0xc048fbbc
 // 组件：Linux

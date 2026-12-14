@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log、FUN_003e7f94、FUN_001b480c、FUN_001bc478、FUN_001b4d8c，使用字符串 "Impossible initial tile. "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001b8aec
 // 地址：0x1b8aec
 // 组件：libavcodec.so.56.13.100

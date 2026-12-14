@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_rf_reg、printk 的调用。
+// 功能：实现 _iqk_start_iqk_8733b：初始化、分配或创建对象并建立所需关联；调用 odm_get_rf_reg、printk、_iqk_preset_8733b、btc_set_gnt_wl_bt_8733b、_iqk_iqk_by_step_8733b，使用字符串 "%s%sRTW: [RF] [IQK]backup pathA rf0[19:16] = …"，根据条件分支处理，包含循环遍历。
 // 名称：_iqk_start_iqk_8733b
 // 地址：0x1042c6
 // 组件：8733bs.ko

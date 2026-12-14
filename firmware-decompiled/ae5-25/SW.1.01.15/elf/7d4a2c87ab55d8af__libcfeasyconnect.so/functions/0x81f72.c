@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Qt 元类型转换器（MyQGraphicsPixmapItem）：把输入 QObject* 共享指针原样复制到输出并报告成功。
 // 名称：convert
 // 地址：0x81f72
 // 组件：libcfeasyconnect.so

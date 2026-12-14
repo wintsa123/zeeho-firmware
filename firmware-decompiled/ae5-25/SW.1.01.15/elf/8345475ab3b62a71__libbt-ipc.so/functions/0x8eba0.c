@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_DivW32W16 的调用。
+// 功能：用 32 位高/低半字比值计算定点商：基于乘法迭代近似后返回 Q 格式结果。
 // 名称：WebRtcSpl_DivW32HiLow
 // 地址：0x8eba0
 // 组件：libbt-ipc.so

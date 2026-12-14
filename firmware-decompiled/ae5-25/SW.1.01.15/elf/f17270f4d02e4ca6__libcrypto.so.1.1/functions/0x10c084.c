@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 EVP_CIPHER_CTX_set_app_data：设置、写入或发送数据；对传入参数执行基本运算并返回结果。
 // 名称：EVP_CIPHER_CTX_set_app_data
 // 地址：0x10c084
 // 组件：libcrypto.so.1.1

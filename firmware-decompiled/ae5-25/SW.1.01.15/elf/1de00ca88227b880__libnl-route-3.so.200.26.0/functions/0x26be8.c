@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_route_table2str、nl_dump_line 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_route_table2str、nl_dump_line、nl_rtntype2str、rtnl_scope2str、nl_strerror_l，使用字符串 "table %s prefixlen %u next-hop-selector %u "，读写参数对象字段。
 // 名称：FUN_00026be8
 // 地址：0x26be8
 // 组件：libnl-route-3.so.200.26.0

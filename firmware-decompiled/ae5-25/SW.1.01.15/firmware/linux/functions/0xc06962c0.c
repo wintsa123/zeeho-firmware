@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：按需在 skb 上附加发送方凭证（SO_PASSCRED/SCM_CREDENTIALS），填写 pid、uid/gid。
 // 名称：maybe_add_creds
 // 地址：0xc06962c0
 // 组件：Linux

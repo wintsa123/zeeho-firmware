@@ -1,4 +1,4 @@
-// 功能：功能未能确认；AmbientLightSetting RightOperator 中可见请求重绘。
+// 功能：AmbientLightSetting::RightOperator：IpcModule 存在且当前值 this+0xac 与已下发值 this+0xb4 不同时，读取 setItem3 报文，并从 Menu 的 "AmbientLight" 当前选中项取出标题；按标题 "ECO"/"STREET"/"SPORT" 分别把 this+0xac 低字节写入报文的对应字节位置（低 2 字节/第 4 字节/低 3 字节），调用 ipc_set_setItem3 下发，同步 this+0xb4=this+0xac 并刷新控件。
 // 名称：RightOperator
 // 地址：0x13b020
 // 组件：libdashclustoractivity.so

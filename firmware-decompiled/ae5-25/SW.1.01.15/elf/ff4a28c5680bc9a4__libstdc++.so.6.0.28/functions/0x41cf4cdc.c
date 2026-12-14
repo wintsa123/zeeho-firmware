@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::id::_M_id、_M_cache 的调用。
+// 功能：实现 _M_insert<false>：设置、写入或发送数据；调用 std::ostreambuf_iterator<char, std::char_traits<char> > >::_M_insert<false>、std::ostreambuf_iterator<char,std::char_traits<char>>>::_M_insert<false>、use_facet<std::ctype<char>>、locale::id::_M_id、operator_new，使用字符串 "%s: __po…
 // 名称：_M_insert<false>
 // 地址：0x41cf4cdc
 // 组件：libstdc++.so.6.0.28

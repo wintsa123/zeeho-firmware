@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调整已分配内存的大小的操作。
+// 功能：实现 rtnl_link_vlan_set_egress_map：设置、写入或发送数据；调用 realloc，操作全局量 DAT_00071ba8、LAB_0003ce18，根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_link_vlan_set_egress_map
 // 地址：0x3cdcc
 // 组件：libnl-route-3.so.200.26.0

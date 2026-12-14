@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrUtf8StrTruncate 的调用。
+// 功能：实现 CsrBtGattReadCfmHandler：查询、读取或获取所需数据；调用 CsrPmemAlloc、CsrUtf8StrTruncate、CsrBtGattMessagePut、ap_is_log_enable、get_log_level，使用字符串 "err:read config malloc fail"，并访问全局量 LAB_002e18da，按多分支选择处理路径。
 // 名称：CsrBtGattReadCfmHandler
 // 地址：0x2e17e4
 // 组件：libGbtsTask.so

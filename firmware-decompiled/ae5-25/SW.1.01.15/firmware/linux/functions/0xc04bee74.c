@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_locks_conflict、locks_copy_conflock 的调用。
+// 功能：测试文件上现有 POSIX 锁是否与新请求冲突：从 inode 的 file_lock_context（+0xc0，指针链）的 POSIX 锁链表取出每个锁，用 posix_locks_conflict 判断；无冲突则把请求 fl_type 置 F_UNLCK(2) 返回；找到冲突锁后 locks_copy_conflock 把其字段复制到请求中，并用 pid_vnr 把 fl_pid(+0x28) 转换后写回
 // 名称：posix_test_lock
 // 地址：0xc04bee74
 // 组件：Linux

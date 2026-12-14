@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_md5_final、av_murmur3_final 的调用。
+// 功能：实现 av_hash_final：处理相关业务逻辑；调用 av_md5_final、av_murmur3_final、av_ripemd_final、av_sha_final、av_sha512_final，按多分支选择处理路径，读写参数对象字段。
 // 名称：av_hash_final
 // 地址：0x21688
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTableView::selectRow、ShowSelectBar 的调用。
+// 功能：FirstBaseWidget::SetEnableState：启用态处理，重新选中当前行并调用 ShowSelectBar 绘制选中条。
 // 名称：SetEnableState
 // 地址：0x119b9e
 // 组件：libdashclustoractivity.so

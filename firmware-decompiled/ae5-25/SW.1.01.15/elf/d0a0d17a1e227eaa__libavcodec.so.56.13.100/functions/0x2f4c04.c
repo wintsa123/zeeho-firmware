@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、avpicture_get_size 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_pix_fmt_desc_get、avpicture_get_size、av_get_bits_per_pixel、thunk_FUN_00340468、av_frame_set_pkt_pos，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 UNK_00544942，根据条件分支处理。
 // 名称：FUN_002f4c04
 // 地址：0x2f4c04
 // 组件：libavcodec.so.56.13.100

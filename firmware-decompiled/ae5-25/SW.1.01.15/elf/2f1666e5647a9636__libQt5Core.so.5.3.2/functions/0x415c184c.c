@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::killTimer 的调用。
+// 功能：实现 _q_killDelayedEventTimer：处理相关业务逻辑；调用 QStateMachinePrivate::_q_killDelayedEventTimer、QObject::killTimer、FUN_414de02c、FUN_415c6000、FUN_415c12e4，返回处理结果。
 // 名称：_q_killDelayedEventTimer
 // 地址：0x415c184c
 // 组件：libQt5Core.so.5.3.2

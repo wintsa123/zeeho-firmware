@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QXmlNamespaceSupport::popContext、QXmlNamespaceSupport::processName 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00021dbe、FUN_0002a94c、QXmlNamespaceSupport::popContext、FUN_0002aadc、FUN_0002aafe，操作全局量 LAB_0002492a、LAB_00024842，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000247b8
 // 地址：0x247b8
 // 组件：libQt5Xml.so.5.3.2

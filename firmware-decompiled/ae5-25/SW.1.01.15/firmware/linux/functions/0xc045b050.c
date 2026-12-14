@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：fork 取消路径：遍历 cgroup 子系统，逐个调用其 cancel_fork 回调撤销 fork 前预留的资源。
 // 名称：cgroup_cancel_fork
 // 地址：0xc045b050
 // 组件：Linux

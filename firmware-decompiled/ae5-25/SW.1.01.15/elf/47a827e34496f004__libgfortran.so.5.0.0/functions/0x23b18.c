@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、vsnprintf 的调用。
+// 功能：实现 _gfortran_runtime_warning_at：输出日志或调试信息；调用 strlen、vsnprintf、writev，使用字符串 " Fortran runtime warning:"，根据条件分支处理。
 // 名称：_gfortran_runtime_warning_at
 // 地址：0x23b18
 // 组件：libgfortran.so.5.0.0

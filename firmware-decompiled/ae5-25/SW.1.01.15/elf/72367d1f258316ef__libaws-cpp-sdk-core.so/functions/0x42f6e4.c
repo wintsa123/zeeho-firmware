@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_h1_encoder_message_init_from_request。
+// 功能：校验链表节点的四指针布局：要求 head.next 非空、head.prev 为空、tail.prev 非空、tail.next 为空，全部满足返回 1
 // 名称：FUN_0042f6e4
 // 地址：0x42f6e4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：仅在 future 尚未完成时注册回调，返回注册是否成功
 // 名称：aws_future_impl_register_callback_if_not_done
 // 地址：0x45aaa8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：析构 QList<QSharedPointer<SetupPage>> 区间：逆序析构并释放每个 8 字节节点。
 // 名称：FUN_0006584e
 // 地址：0x6584e
 // 组件：libsetupviews.so.1.0.0

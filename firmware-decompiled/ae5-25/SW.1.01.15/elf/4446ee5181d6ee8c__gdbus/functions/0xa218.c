@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettext、g_option_context_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 gettext、g_option_context_new、g_option_context_set_help_enabled、g_option_context_parse、g_path_get_basename，使用字符串 "COMMAND"，并访问全局量 DAT_0000ed2c，根据条件分支处理。
 // 名称：FUN_0000a218
 // 地址：0xa218
 // 组件：gdbus

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilSdpCreateUint16DataElement、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtUtilSdpCreateUint16String：初始化、分配或创建对象并建立所需关联；调用 CsrBtUtilSdpCreateUint16DataElement、CsrPmemAlloc、memcpy、CsrBtUtilSdpCombineMemoryAndFree、CsrPmemFree，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtUtilSdpCreateUint16String
 // 地址：0x28c044
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[1] == 1。
+// 功能：实现 png_image_begin_read_from_stdio：查询、读取或获取所需数据；调用 FUN_0001b842、FUN_00017790、FUN_00017168，使用字符串 "png_image_begin_read_from_stdio: invalid argu…"，并访问全局量 LAB_0001a47c_1，根据条件分支处理。
 // 名称：png_image_begin_read_from_stdio
 // 地址：0x1ba6c
 // 组件：libpng16.so.16.2.0

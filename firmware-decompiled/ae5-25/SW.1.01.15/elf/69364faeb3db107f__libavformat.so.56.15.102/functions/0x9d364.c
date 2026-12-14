@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、av_buffer_ref 的调用。
+// 功能：实现 avformat_queue_attached_pictures：处理相关业务逻辑；调用 memcpy、av_buffer_ref、av_mallocz、av_log，使用字符串 "Attached picture on stream %d has invalid siz…"，并访问全局量 LAB_0009d3b2，根据条件分支处理。
 // 名称：avformat_queue_attached_pictures
 // 地址：0x9d364
 // 组件：libavformat.so.56.15.102

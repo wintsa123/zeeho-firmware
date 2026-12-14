@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的分配路径（scsi_host_alloc），调用 kmem_cache_alloc、__kmalloc、__init_waitqueue_head。
+// 功能：分配并初始化 scsi_host 结构：锁/队列/设备号、创建错误处理线程与工作队列、注册 procfs 入口和父设备。
 // 名称：scsi_host_alloc
 // 地址：0xc0595fdc
 // 组件：Linux

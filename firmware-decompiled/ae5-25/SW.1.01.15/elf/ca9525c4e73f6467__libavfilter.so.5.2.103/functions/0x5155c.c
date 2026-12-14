@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_pix_fmt_desc_get、av_log、differ，使用字符串 "Unknown packing mode."，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_0005155c
 // 地址：0x5155c
 // 组件：libavfilter.so.5.2.103

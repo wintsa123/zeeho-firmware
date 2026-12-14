@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_zspage_mapping_part_0、reset_page 的调用。
+// 功能：释放一个已空的 zspage：逐页 reset_page、解锁并 __put_page 归还，最后 kmem_cache_free 释放 zspage 描述结构
 // 名称：__free_zspage
 // 地址：0xc048e4b8
 // 组件：Linux

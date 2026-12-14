@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_skb_with_frags、skb_put 的调用。
+// 功能：把用户预先排队的数据作为 TCP 接收队列内容插入并尝试合并，用于 TCP Fast Open 接收数据路径。
 // 名称：tcp_send_rcvq
 // 地址：0xc06658c0
 // 组件：Linux

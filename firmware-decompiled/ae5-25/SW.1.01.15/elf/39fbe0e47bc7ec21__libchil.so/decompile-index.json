@@ -9,7 +9,7 @@
     "external": 72,
     "entries": 158,
     "functions": 86,
-    "unconfirmed": 13,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -729,9 +729,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1182c.c",
-      "sha256": "19bcabbf90d7c57aa3273e8d3408d3f7390709aa4520e4b491275545e2efaa91",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c28e9e2c81ebd0c0800db5da415bed2e995a66ea6adeb5b632d34264554d8f74",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_Jv_RegisterClasses；操作全局量 DAT_0001c1fc；根据条件分支处理"
     },
     {
       "address": "0x11938",
@@ -739,9 +740,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11938.c",
-      "sha256": "f153b6abb17e822d3e24a3076af5e46b9cb87873343f9bc22fffc2c9ebec9e46",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5839da78d01ac711d71e8d325d18cab4ec18b4119f9fcb22fdb303b397913dd4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 CRYPTO_get_new_dynlockid；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11954",
@@ -749,9 +751,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11954.c",
-      "sha256": "1cb81a9da4ab8db73642b1baa58efe1e0fa18af5283d3de8ff5611ad67712f27",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2bb40a57b800d31bc4b3f2427441baf81094c7cb09047635bbc970e46450026a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 CRYPTO_free、ERR_unload_strings；操作全局量 DAT_0001c650、DAT_0001c49c；根据条件分支处理"
     },
     {
       "address": "0x119dc",
@@ -759,9 +762,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x119dc.c",
-      "sha256": "6bffb596a947fd2fc17b7188175e71c10e70333c4e673a191dc92fdda3ce1024",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b9948ad97ff0433ef80128243f7eade77de7ca715f1ab93f0dfc35b7883957d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 RSA_get_ex_data、CRYPTO_free、RSA_set_ex_data；操作全局量 DAT_0001c4a0、DAT_0001c658；根据条件分支处理"
     },
     {
       "address": "0x11a3c",
@@ -769,9 +773,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11a3c.c",
-      "sha256": "4d1f163f4618ce95ecba2a4b0d767323c95d94a1a2c4cc27e864c493a905988b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "270f55b8da3f75d1c3f8d089cb87db3b0cdaf7def941ea010ad5f8725d528087",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_0001c66c、DAT_0001c65c；使用常量 0x400；返回处理结果"
     },
     {
       "address": "0x11be4",
@@ -779,9 +784,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11be4.c",
-      "sha256": "f7828ff0dbfc08ca6522f231ada254c2ea50399574a85fd90f855b9e112aca6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f47ce8062800f2785108719ac44117b591e88e00da130bef6a96710a4827fed2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、ERR_add_error_data；使用字符串 \"e_chil.c\"；并访问全局量 DAT_0001c66c"
     },
     {
       "address": "0x11d28",
@@ -789,9 +795,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11d28.c",
-      "sha256": "6c7bbebae8881e5b48c7a53344745f35aaabe331ee0539dbb900e926acb46e10",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32186f8d604dc84a44e8e8cf54b51056e81bd0038d2e87c6332f9c37b301754c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、bn_expand2、ERR_add_error_data；使用字符串 \"e_chil.c\"；并访问全局量 DAT_0001c66c"
     },
     {
       "address": "0x11fe8",
@@ -808,9 +815,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x124d4.c",
-      "sha256": "5354439473b48d7d1d6dedfb9455f55c5e2c7305983e2b73fc0df15e9dc99a91",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a7aac2a830ce2843b0a1aeea219b46a347916e9eb68cadedec9dd0c40875451",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DSO_load、ERR_get_next_error_library、ERR_put_error、DSO_bind_func、CRYPTO_get_dynlock_create_callback；使用字符串 \"nfhwcrhk\"；并访问全局量 DAT_0001c670"
     },
     {
       "address": "0x12cc8",
@@ -818,9 +826,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x12cc8.c",
-      "sha256": "b46b6391cc041281a11f026e3f793d812c2e12e8bd5fa388c38dc2a6f3390295",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "887b5aaf9b6b657c8a90f8d20f8c2e0ef84071e40dd7b437e12b6cb77e1a7282",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、RSA_get_ex_data、bn_expand2、ERR_add_error_data；使用字符串 \"e_chil.c\"；并访问全局量 DAT_0001c66c"
     },
     {
       "address": "0x1323c",
@@ -828,9 +837,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1323c.c",
-      "sha256": "e1e16b93ea11c1c465094db12ad56f2f099fe0af0446272c7d1ac5199ceaf42f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56cb21533df209fc0978922122ee76f73d51145d9425e881193be508b900307f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、CRYPTO_malloc、RSA_new_method、RSA_set_ex_data；使用字符串 \"e_chil.c\"；并访问全局量 DAT_0001c66c"
     },
     {
       "address": "0x137e4",
@@ -838,9 +848,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x137e4.c",
-      "sha256": "ef601decb42e95bb7bbb2870b04c66a6331af471b69cbc0cbd04b3260a7d223f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "955d000ffc45823a780002024e5ce60e6684eba5e9d65a80432bebb98d26ec9f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001323c、CRYPTO_lock、RSA_new、RSA_free、ERR_get_next_error_library；使用字符串 \"e_chil.c\"；并访问全局量 DAT_0001c654"
     },
     {
       "address": "0x138dc",
@@ -848,9 +859,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x138dc.c",
-      "sha256": "9c0a41485b2d207cde14765309e4834d10754c929f2ee3e7788c8f80be3152f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5181a03f8bafc3c3417e23daf698a99c7a83d024dca84081bf0092ff8d15f4aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x20000；返回处理结果"
     },
     {
       "address": "0x138ec",
@@ -858,9 +870,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x138ec.c",
-      "sha256": "f630128da9b95da37b18f612887be568443f1bebaabdf83a91a5dea99bbfa27b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3e02f4b1f2d15ff733c94e536913b798d8bc807a5329ba1d080d6c682e5956e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ENGINE_get_static_state、CRYPTO_set_mem_functions、CRYPTO_set_locking_callback、CRYPTO_set_add_lock_callback、CRYPTO_set_dynlock_create_callback；使用字符串 \"chil\"；并访问全局量 DAT_0001c5d8"
     },
     {
       "address": "0x13bc4",

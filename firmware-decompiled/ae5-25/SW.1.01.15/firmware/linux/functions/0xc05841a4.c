@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、device_initialize 的调用。
+// 功能：按 class、dev_t 和父设备创建设备：分配 device、初始化并设置 class/名称，最终 device_add。
 // 名称：device_create_groups_vargs
 // 地址：0xc05841a4
 // 组件：Linux

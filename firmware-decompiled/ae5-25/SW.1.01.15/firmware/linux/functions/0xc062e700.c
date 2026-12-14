@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、HintPreloadData 的调用。
+// 功能：全局 dst 垃圾回收任务：加锁遍历 dst_gc 链表，剥离引用计数为 0 的过期条目并调用 dst_destroy，仍被引用的保留，统计回收量并重新安排 GC 定时器。
 // 名称：dst_gc_task
 // 地址：0xc062e700
 // 组件：Linux

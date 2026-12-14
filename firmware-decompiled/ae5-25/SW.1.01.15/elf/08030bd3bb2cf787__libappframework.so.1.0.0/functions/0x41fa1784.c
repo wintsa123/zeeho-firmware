@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::normalizedType、QMetaType::registerNormalizedType 的调用。
+// 功能：活动管理器单例获取：首次调用时注册元类型 spappframework::ACTIVITY_STATE、构造 ActivityManagerImpl 并用 QSharedPointer 包装存入全局，返回共享指针拷贝。
 // 名称：self
 // 地址：0x41fa1784
 // 组件：libappframework.so.1.0.0

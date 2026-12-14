@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernel_sigaction、ATOMIC_SET 的调用。
+// 功能：实现 rtw_cmd_thread：处理相关业务逻辑；调用 kernel_sigaction、ATOMIC_SET、_rtw_up_sema、_rtw_down_sema、printk，使用字符串 "%s%sRTW: %s(%s) _rtw_down_sema(&pcmdpriv->cmd…"，并访问全局量 LAB_0001094c，根据条件分支处理。
 // 名称：rtw_cmd_thread
 // 地址：0x10852
 // 组件：8733bs.ko

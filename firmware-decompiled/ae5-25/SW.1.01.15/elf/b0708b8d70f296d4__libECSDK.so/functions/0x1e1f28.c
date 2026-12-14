@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BUF_strlcat、strlen 的调用。
+// 功能：实现 PEM_dek_info：处理相关业务逻辑；调用 BUF_strlcat、strlen，使用字符串 "DEK-Info:"，根据条件分支处理，包含循环遍历。
 // 名称：PEM_dek_info
 // 地址：0x1e1f28
 // 组件：libECSDK.so

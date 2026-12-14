@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。
+// 功能：实现 BTServiceCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTServiceCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "[%s:%d] EVENT_SRV_AT_GET_PHONE_TIME phoneTime……
 // 名称：BTServiceCbk
 // 地址：0x3fb2c
 // 组件：libbluetooth_service.so

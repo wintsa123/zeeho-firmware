@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCursor::QTextCursor、QTextCursor::position 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QTextCursor::QTextCursor、FUN_41ad6a76、QTextCursor::position、FUN_41b4162a，读写参数对象字段。
 // 名称：FUN_41b416e4
 // 地址：0x41b416e4
 // 组件：libQt5Gui.so.5.3.2

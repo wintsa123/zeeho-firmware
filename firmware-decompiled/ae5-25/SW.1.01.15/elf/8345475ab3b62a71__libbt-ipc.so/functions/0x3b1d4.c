@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 str2hex、btAPI_AVRCP_CT_BROWSING_PlayItem 的调用。
+// 功能：解析十六进制媒体项 UID 并调用 btAPI_AVRCP_CT_BROWSING_PlayItem 播放指定项。
 // 名称：FUN_0003b1d4
 // 地址：0x3b1d4
 // 组件：libbt-ipc.so

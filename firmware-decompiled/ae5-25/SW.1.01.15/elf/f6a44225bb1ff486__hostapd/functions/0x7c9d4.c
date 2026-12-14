@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 drand48、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 drand48、FUN_000337a0、handle_assoc、payload、FUN_00027d9a，使用字符串 "TESTING: ignoring assoc request from %02x:%02…"，并访问全局量 LAB_0007da62，根据条件分支处理。
 // 名称：FUN_0007c9d4
 // 地址：0x7c9d4
 // 组件：hostapd

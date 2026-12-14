@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：减少用户命名空间计数：定位 ucounts 后原子递减，计数下溢时告警，引用归零时 put_ucounts 回收。
 // 名称：dec_ucount
 // 地址：0xc0432270
 // 组件：Linux

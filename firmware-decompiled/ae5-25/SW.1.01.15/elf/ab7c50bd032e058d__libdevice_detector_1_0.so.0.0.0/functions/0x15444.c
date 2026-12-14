@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MFiLogDbg、InotifyDetectorStopMonitor 的调用。
+// 功能：实现 TransferDetectorStop：清理、释放相关资源或注销对象；调用 MFiLogDbg、InotifyDetectorStopMonitor、InotifyDetectorRemoveMonitorPath、InotifyDetectorRemoveFilter、InotifyDetectorDestroy，使用字符串 "TransferDetector"，并访问全局量 PTR_DAT_00026d80，根据条件分支处理。
 // 名称：TransferDetectorStop
 // 地址：0x15444
 // 组件：libdevice_detector_1_0.so.0.0.0

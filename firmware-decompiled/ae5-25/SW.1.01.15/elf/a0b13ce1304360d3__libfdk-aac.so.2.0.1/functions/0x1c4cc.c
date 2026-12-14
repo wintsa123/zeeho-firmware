@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 aacDecoder_SetParam：设置、写入或发送数据；调用 FUN_0001bfec、FUN_00013928、FUN_0005cb54、FUN_000487c4、FUN_0009724c，操作全局量 LAB_0001c6c8、DAT_000b06cc，按多分支选择处理路径，读写参数对象字段。
 // 名称：aacDecoder_SetParam
 // 地址：0x1c4cc
 // 组件：libfdk-aac.so.2.0.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：遍历 cgroup 的子 css：从当前 css 的 siblings 链表定位下一个子节点，并按 css 的序号/掩码比较过滤不可见项；param_1 为空时从 param_2 的首个子节点开始。
 // 名称：css_next_child
 // 地址：0xc0458408
 // 组件：Linux

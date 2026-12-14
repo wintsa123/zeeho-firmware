@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00020ea6、FUN_000204c8、FUN_00020f7a、memcpy，使用字符串 "GAS: No memory to store the response"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a37bc
 // 地址：0xa37bc
 // 组件：wpa_supplicant

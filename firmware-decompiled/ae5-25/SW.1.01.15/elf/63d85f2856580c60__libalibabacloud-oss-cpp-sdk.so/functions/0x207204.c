@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LiveChannelRequest::validate、std::__cxx11::string::empty 的调用。
+// 功能：实现 validate：检查条件或比较数据并返回判断结果；调用 AlibabaCloud::OSS::PutLiveChannelRequest::validate、LiveChannelRequest::validate、std::__cxx11::string::empty、std::__cxx11::string::size、FUN_0022aa74，使用字符串 "HLS"，根据条件分支处理，读写参数对象字段。
 // 名称：validate
 // 地址：0x207204
 // 组件：libalibabacloud-oss-cpp-sdk.so

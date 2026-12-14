@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_get0_CA_list、OPENSSL_sk_num 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_get0_CA_list、OPENSSL_sk_num、FUN_00023f2c、FUN_00023e74、FUN_0004a2e4，使用字符串 "ssl/statem/extensions.c"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0003bcc8
 // 地址：0x3bcc8
 // 组件：libssl.so.1.1

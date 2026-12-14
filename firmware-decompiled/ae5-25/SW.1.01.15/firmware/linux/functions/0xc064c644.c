@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：输出 /proc/net/netfilter/nfnetlink_log 的实例状态行：打印队列号、portid、队列长度、copy_mode、组号、最大消息长度与消息阈值等字段。
 // 名称：seq_show
 // 地址：0xc064c644
 // 组件：Linux

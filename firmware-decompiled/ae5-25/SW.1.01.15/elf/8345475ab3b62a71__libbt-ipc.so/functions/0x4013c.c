@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：GATT UUID 注册指示：构造地址与 UUID/句柄结构，经 mBTGattCbk 事件 0 上报 EVENT_GATT_REGISTER_UUID。
 // 名称：AT_INDICATE_GATT_REG_UUID
 // 地址：0x4013c
 // 组件：libbt-ipc.so

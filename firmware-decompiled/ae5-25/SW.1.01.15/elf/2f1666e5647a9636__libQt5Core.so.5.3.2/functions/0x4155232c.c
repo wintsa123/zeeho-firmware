@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 entryInfoList 的调用。
+// 功能：实现 entryInfoList：处理相关业务逻辑；调用 QDir::entryInfoList，读写参数对象字段，返回处理结果。
 // 名称：entryInfoList
 // 地址：0x4155232c
 // 组件：libQt5Core.so.5.3.2

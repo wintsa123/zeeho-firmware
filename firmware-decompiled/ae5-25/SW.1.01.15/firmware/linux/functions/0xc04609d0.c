@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、memremap 的调用。
+// 功能：设备管理版 memremap：分配 devres 节点保存映射结果，调用 memremap 建立映射并 devres_add 托管，失败时释放节点并返回错误码。
 // 名称：devm_memremap
 // 地址：0xc04609d0
 // 组件：Linux

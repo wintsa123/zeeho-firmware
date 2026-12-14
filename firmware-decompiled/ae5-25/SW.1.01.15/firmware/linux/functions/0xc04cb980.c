@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_proc_task_net、proc_readdir_de 的调用。
+// 功能：/proc/<pid>/net 目录的 readdir：从 m->private 取 inode，经 get_proc_task_net 获取目标任务 net；取不到返回 -EINVAL(-22)，否则用 proc_readdir_de 枚举 net->proc_net 下条目。
 // 名称：proc_tgid_net_readdir
 // 地址：0xc04cb980
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_ematch_data、nl_dump 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_ematch_data、nl_dump、FUN_0002b5b8、rtnl_ematch_opnd2txt，使用字符串 "%s"，并访问全局量 DAT_00051858。
 // 名称：FUN_0002b6a8
 // 地址：0x2b6a8
 // 组件：libnl-route-3.so.200.26.0

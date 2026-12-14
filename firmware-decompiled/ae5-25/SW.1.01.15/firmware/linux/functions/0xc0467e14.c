@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_pages_nodemask 的调用。
+// 功能：通过 __alloc_pages_nodemask 分配 2 的 order 次方个连续页并换算为内核虚拟地址返回。
 // 名称：__get_free_pages
 // 地址：0xc0467e14
 // 组件：Linux

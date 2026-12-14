@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、csum_partial 的调用。
+// 功能：从 skb 头部移除 len 字节并同步修正校验和：校验和已计算时扣减被移出部分的贡献，其余情况直接调整数据指针。
 // 名称：skb_pull_rcsum
 // 地址：0xc061c81c
 // 组件：Linux

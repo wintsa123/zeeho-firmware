@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_init_packet、av_frame_alloc 的调用。
+// 功能：实现 avcodec_encode_audio：转换、编码或序列化数据；调用 av_init_packet、av_frame_alloc、av_get_bits_per_sample、av_log、av_frame_free，使用字符串 "avcodec_encode_audio() does not support this …"，并访问全局量 LAB_0034275c，根据条件分支处理。
 // 名称：avcodec_encode_audio
 // 地址：0x342664
 // 组件：libavcodec.so.56.13.100

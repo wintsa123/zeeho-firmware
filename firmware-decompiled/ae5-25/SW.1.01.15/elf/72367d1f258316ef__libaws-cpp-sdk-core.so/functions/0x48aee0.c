@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：为选定 PQ 混合组调用 KEM 生成密钥对，把公私钥保存到连接密钥份额
 // 名称：FUN_0048aee0
 // 地址：0x48aee0
 // 组件：libaws-cpp-sdk-core.so

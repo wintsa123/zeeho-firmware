@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EFUSE_IsAddressMasked_MP_8733B_MSDIO 的调用。
+// 功能：实现 efuse_IsMasked：检查条件或比较数据并返回判断结果；调用 EFUSE_IsAddressMasked_MP_8733B_MSDIO，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：efuse_IsMasked
 // 地址：0x6102e
 // 组件：8733bs.ko

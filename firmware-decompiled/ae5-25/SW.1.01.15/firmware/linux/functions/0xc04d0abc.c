@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_create_file、configfs_create_bin_file 的调用。
+// 功能：为 config_item 创建属性文件：遍历 config_item_attribute 数组调用 configfs_create_file、binary_attribute 数组调用 configfs_create_bin_file；失败 detach_attrs、删除目录并标记 dentry 失效。
 // 名称：configfs_attach_item.part.0
 // 地址：0xc04d0abc
 // 组件：Linux

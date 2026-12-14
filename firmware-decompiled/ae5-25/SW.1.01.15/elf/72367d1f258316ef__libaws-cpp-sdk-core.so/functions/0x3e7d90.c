@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、ApiAllocator 的调用。
+// 功能：加锁后若 s_static_event_loop_group 非空，则用 ApiAllocator 删除 EventLoopGroup 实例并将静态指针清零。
 // 名称：ReleaseStaticDefaultEventLoopGroup
 // 地址：0x3e7d90
 // 组件：libaws-cpp-sdk-core.so

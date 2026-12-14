@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、usb_ifnum_to_if 的调用。
+// 功能：usbfs PROC_GETDRIVER：从用户态拷贝接口号，查接口当前绑定驱动名并写回用户结构。
 // 名称：proc_getdriver
 // 地址：0xc05c7fc4
 // 组件：Linux

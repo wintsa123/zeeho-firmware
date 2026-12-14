@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：返回 RSA 密钥模长对应的最大加解密块大小
 // 名称：FUN_0047c1c8
 // 地址：0x47c1c8
 // 组件：libaws-cpp-sdk-core.so

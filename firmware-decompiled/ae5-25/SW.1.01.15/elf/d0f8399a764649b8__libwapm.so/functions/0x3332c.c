@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_DivU32U16、WebRtcSpl_DivW32W16ResW16 的调用。
+// 功能：实现 WebRtcNsx_SpeechNoiseProb：处理相关业务逻辑；调用 FUN_0003263a、FUN_00043730、WebRtcSpl_DivU32U16、WebRtcSpl_DivW32W16ResW16、memset，操作全局量 DAT_0004696e、DAT_00046970，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcNsx_SpeechNoiseProb
 // 地址：0x3332c
 // 组件：libwapm.so

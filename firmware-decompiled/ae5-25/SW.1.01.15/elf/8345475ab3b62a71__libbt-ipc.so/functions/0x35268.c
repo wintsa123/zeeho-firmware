@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、bd_addr_to_str 的调用。
+// 功能：发送配对确认结果：把地址与 param_2==1 的布尔值经 AT+CFM 发给蓝牙芯片。
 // 名称：BTSrv_setPairingConfirmation
 // 地址：0x35268
 // 组件：libbt-ipc.so

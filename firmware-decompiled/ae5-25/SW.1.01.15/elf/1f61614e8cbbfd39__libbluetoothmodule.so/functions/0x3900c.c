@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：保存充电器状态到全局状态并打印调试日志。
 // 名称：chargerState
 // 地址：0x3900c
 // 组件：libbluetoothmodule.so

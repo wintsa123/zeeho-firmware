@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、SBORROW4、ffurl_seek、av_strerror、av_log，使用字符串 "Impossible to seek in file: %s "，并访问全局量 LAB_00097628，根据条件分支处理。
 // 名称：FUN_0009753c
 // 地址：0x9753c
 // 组件：libavformat.so.56.15.102

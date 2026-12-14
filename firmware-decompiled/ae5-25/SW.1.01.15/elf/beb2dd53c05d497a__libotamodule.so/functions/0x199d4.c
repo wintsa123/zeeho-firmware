@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：执行系统升级：通过 SPPlatformControl 虚表偏移 0x84 写入常量 0x6e6560（参数 0、3）并记录返回值，调用 upgradingSystem 后通知 OTAControl::upgradeSystem。
 // 名称：upgradeSystem
 // 地址：0x199d4
 // 组件：libotamodule.so

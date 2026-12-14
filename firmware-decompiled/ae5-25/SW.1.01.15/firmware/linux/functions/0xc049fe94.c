@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、HintPreloadData 的调用。
+// 功能：保存 dentry 名字快照：加 d_lock，若名字是外置 external_name 则递增其引用计数，否则把 inline 名字拷贝到快照结构中，供 rename 期间稳定读取名字。
 // 名称：take_dentry_name_snapshot
 // 地址：0xc049fe94
 // 组件：Linux

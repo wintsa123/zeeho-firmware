@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_node_init 的调用。
+// 功能：把节点插入 klist 尾部：klist_node_init 初始化后，把节点放到链表哨兵之前、原尾节点之后，更新尾节点与哨兵的链接。
 // 名称：klist_add_tail
 // 地址：0xc06c9148
 // 组件：Linux

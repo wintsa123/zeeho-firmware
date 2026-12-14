@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、write 的调用。
+// 功能：实现 rtk_btsnoop_capture：处理相关业务逻辑；调用 pthread_mutex_lock、gettimeofday、write、pthread_mutex_unlock，操作全局量 DAT_00041d04、LAB_00027aa8，按多分支选择处理路径，读写参数对象字段。
 // 名称：rtk_btsnoop_capture
 // 地址：0x27f0c
 // 组件：librtkvnd.so

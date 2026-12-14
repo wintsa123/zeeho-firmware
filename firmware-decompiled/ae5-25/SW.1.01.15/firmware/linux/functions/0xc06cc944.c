@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_proc_entry 的调用。
+// 功能：删除 IGMPv6 相关 proc 条目：remove_proc_entry("mcfilter6", net+0x5c) 与 remove_proc_entry("igmp6", net+0x5c)。
 // 名称：igmp6_proc_exit
 // 地址：0xc06cc944
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wake_up_process 的调用。
+// 功能：执行信号量等待者唤醒：遍历 wake_q 中登记的 sem_queue，取其中等待的 task 并调用 wake_up_process 逐个唤醒。
 // 名称：wake_up_sem_queue_do
 // 地址：0xc04fcc34
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存的操作。
+// 功能：实现 CsrBtCmBnepExtendedMultiCastDataReq_struct：处理相关业务逻辑；调用 CsrPmemAlloc、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmBnepExtendedMultiCastDataReq_struct
 // 地址：0x1afe88
 // 组件：libGbtsTask.so

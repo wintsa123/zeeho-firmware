@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rt6_dump_route 的调用。
+// 功能：FIB6 netlink dump 节点回调，调用 rt6_dump_route 将路由写入响应。
 // 名称：fib6_dump_node
 // 地址：0xc06a7198
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 changeHandlebar 的调用。
+// 功能：FnClickDialog::setting_item2：当对话框可见标志 this[0x94] 非 0 且设置页索引 this+0x90 为 2（手把设置页）时调用 changeHandlebar 应用手把设置。
 // 名称：setting_item2
 // 地址：0x10f224
 // 组件：libdashclustoractivity.so

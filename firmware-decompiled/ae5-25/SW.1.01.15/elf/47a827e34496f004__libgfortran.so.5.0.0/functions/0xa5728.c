@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod 的调用。
+// 功能：实现 _gfortran_specific__mod_i4：处理相关业务逻辑；调用 __aeabi_idivmod。
 // 名称：_gfortran_specific__mod_i4
 // 地址：0xa5728
 // 组件：libgfortran.so.5.0.0

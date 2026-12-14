@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_s_mem、BIO_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_s_mem、BIO_new、EVP_PKEY_print_private、BIO_ctrl_pending、malloc，使用字符串 "%s: %s"，根据条件分支处理。
 // 名称：FUN_000b2684
 // 地址：0xb2684
 // 组件：wpa_supplicant

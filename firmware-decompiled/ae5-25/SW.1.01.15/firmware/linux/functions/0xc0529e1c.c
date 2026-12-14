@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：输出指定 policy 字段的 blkg rwstat 统计，定位对应 pd 后调用 __blkg_prfill_rwstat。
 // 名称：blkg_prfill_rwstat_field
 // 地址：0xc0529e1c
 // 组件：Linux

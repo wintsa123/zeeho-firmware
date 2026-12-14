@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：写信号量获取失败慢路径(rwsem_down_write_failed)：先原子把计数加回 0xffff(撤销失败尝试)，关中断把写 waiter 挂入等待队列；若队列原本为空则尝试原子调整计数(减0x10000)抢锁，若有读者则 __rwsem_mark_wake 唤醒并 wake_up_q；随后循环设置 TASK_UNINTERRUPTIBLE(2)、enableIRQinterrupts、schedule() 睡眠，醒来检查计数低16位为0(获得写锁)后从队列摘除 waiter、恢复中断返回 sem。
 // 名称：rwsem_down_write_failed
 // 地址：0xc06ce380
 // 组件：Linux

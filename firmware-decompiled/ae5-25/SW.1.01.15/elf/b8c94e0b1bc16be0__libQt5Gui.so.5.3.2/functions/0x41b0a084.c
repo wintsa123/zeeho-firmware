@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex::lock、QFontDatabase::load 的调用。
+// 功能：实现 engineForScript：处理相关业务逻辑；调用 QFontPrivate::engineForScript、thunk_FUN_41b13978、QMutex::lock、FUN_41b09c10、FUN_41ad7834，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：engineForScript
 // 地址：0x41b0a084
 // 组件：libQt5Gui.so.5.3.2

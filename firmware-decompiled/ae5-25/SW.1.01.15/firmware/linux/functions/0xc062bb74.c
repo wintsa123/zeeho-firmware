@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：处理 ETHTOOL_GSSET_INFO：拷贝请求位图，对每个请求的集合类型调用 __ethtool_get_sset_count 取得数量，并把结果数组回写用户。
 // 名称：ethtool_get_sset_info
 // 地址：0xc062bb74
 // 组件：Linux

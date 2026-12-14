@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：记录请求成功日志并把响应结果与指标交给 CollectAndSendAttemptData 汇总发送
 // 名称：OnRequestSucceeded
 // 地址：0x335d20
 // 组件：libaws-cpp-sdk-core.so

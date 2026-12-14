@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、mDNSPlatformMemAllocate 的调用。
+// 功能：实现 mDNS_AddDynDNSHostName：设置、写入或发送数据；调用 LogMsgWithLevel、mDNSPlatformMemAllocate、mDNSPlatformMemZero、DomainNameLengthLimit、mDNSPlatformMemCopy，使用字符串 "mDNS_AddDynDNSHostName %##s"，并访问全局量 LAB_0014d8fe，根据条件分支处理。
 // 名称：mDNS_AddDynDNSHostName
 // 地址：0x14d8ac
 // 组件：libECSDK.so

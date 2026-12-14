@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_new、BIO_ctrl 的调用。
+// 功能：实现 BIO_dup_chain：处理相关业务逻辑；调用 BIO_new、BIO_ctrl、CRYPTO_dup_ex_data、BIO_free、BIO_free_all，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：BIO_dup_chain
 // 地址：0x1b6730
 // 组件：libECSDK.so

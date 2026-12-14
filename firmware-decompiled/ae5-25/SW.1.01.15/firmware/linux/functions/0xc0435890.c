@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tg_set_cfs_bandwidth 的调用。
+// 功能：设置 cgroup CFS 带宽周期：将 period 参数换算为微秒后调用 tg_set_cfs_bandwidth，更新该任务组的配额周期。
 // 名称：tg_set_cfs_period
 // 地址：0xc0435890
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_first_bit_le、_find_next_bit_le 的调用。
+// 功能：任务结构释放时的 cgroup 清理：按掩码调用各子系统的 free 回调，并 put_css_set 释放任务持有的 css_set。
 // 名称：cgroup_free
 // 地址：0xc045b184
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strlen、FUN_000204c8、FUN_00020e90、FUN_000a5f78、FUN_00020f7a，使用字符串 "HS 2.0: Too long URL for WNM-Notification: \'…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a60a6
 // 地址：0xa60a6
 // 组件：wpa_supplicant

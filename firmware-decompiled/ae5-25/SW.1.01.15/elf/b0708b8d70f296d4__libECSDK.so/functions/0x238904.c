@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gnu_cxx::__throw_concurrence_lock_error、locale::locale 的调用。
+// 功能：实现 _M_add：构造异常对象并抛出异常；调用 block、std::Catalogs::_M_add、pthread_mutex_lock、__gnu_cxx::__throw_concurrence_lock_error、locale::locale，操作全局量 PTR____concurrence_unlock_error_00325eec，根据条件分支处理，读写参数对象字段。
 // 名称：_M_add
 // 地址：0x238904
 // 组件：libECSDK.so

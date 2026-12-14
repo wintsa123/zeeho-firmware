@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorCompareGreaterThan、VectorAbsolute 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ZEXT816、VectorCompareGreaterThan、ZEXT016、VectorAbsolute、VectorCountLeadingZeros，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00043c48
 // 地址：0x43c48
 // 组件：libjpeg.so.62.2.0

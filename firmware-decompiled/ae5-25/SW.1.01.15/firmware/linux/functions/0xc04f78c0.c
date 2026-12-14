@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_attribs），调用 yaffs_get_equivalent_obj。
+// 功能：获取对象属性到 attrib 结构：填充 mode/uid/gid/ctime/mtime/atime，并按对象等价类型填大小——普通文件取 64 位 size，符号链接取别名 strnlen(0x9f)，其他为 0，置有效掩码 0x7f 返回 1。
 // 名称：yaffs_get_attribs
 // 地址：0xc04f78c0
 // 组件：Linux

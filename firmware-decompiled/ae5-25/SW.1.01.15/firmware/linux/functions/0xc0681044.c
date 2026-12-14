@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create 的调用。
+// 功能：初始化IPv4/IPv6分片管理结构：创建分片队列slab缓存（kmem_cache_create）并设置相关指针。
 // 名称：inet_frags_init
 // 地址：0xc0681044
 // 组件：Linux

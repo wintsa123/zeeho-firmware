@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__tasklet_schedule 的调用。
+// 功能：NCM 发送超时处理：关中断置位端口 TX 标志并调度发送 tasklet，若已调度则直接返回。
 // 名称：ncm_tx_timeout
 // 地址：0xc05daa24
 // 组件：Linux

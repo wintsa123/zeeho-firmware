@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、do_unregister_con_driver 的调用。
+// 功能：放弃当前 console：console_lock 下调用 do_unregister_con_driver 解除驱动绑定。
 // 名称：give_up_console
 // 地址：0xc055ffe0
 // 组件：Linux

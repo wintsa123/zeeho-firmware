@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_41dc3328，使用字符串 "lld"，并访问全局量 DAT_41e624f0，根据条件分支处理。
 // 名称：FUN_41d94228
 // 地址：0x41d94228
 // 组件：libc-2.30.so

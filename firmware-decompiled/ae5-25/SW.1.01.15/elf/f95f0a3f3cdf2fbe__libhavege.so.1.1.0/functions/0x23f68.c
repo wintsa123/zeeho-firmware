@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、socket 的调用。
+// 功能：实现 cmd_connect：初始化、分配或创建对象并建立所需关联；调用 memcpy、socket、fprintf、setsockopt、close，使用字符串 "%s: can not open UNIX socket "，并访问全局量 DAT_00025130，根据条件分支处理。
 // 名称：cmd_connect
 // 地址：0x23f68
 // 组件：libhavege.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferWriteChar、xmlBufferWriteCHAR 的调用。
+// 功能：实现 xmlDumpEntityDecl：输出日志或调试信息；调用 xmlBufferWriteChar、xmlBufferWriteCHAR、xmlBufferWriteQuotedString、__xmlSimpleError、FUN_0002fe0c，使用字符串 "<!ENTITY"，并访问全局量 DAT_000cfb60，按多分支选择处理路径。
 // 名称：xmlDumpEntityDecl
 // 地址：0x30480
 // 组件：libxml2.so.2.9.4

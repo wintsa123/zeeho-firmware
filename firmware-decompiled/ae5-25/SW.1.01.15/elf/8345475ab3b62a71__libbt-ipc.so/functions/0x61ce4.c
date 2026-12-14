@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_element_type、de_get_header_size 的调用。
+// 功能：判断 SDP 记录中是否包含指定 128 位 UUID：遍历属性值中的 UUID 元素并与目标 UUID 比较。
 // 名称：sdp_record_contains_UUID128
 // 地址：0x61ce4
 // 组件：libbt-ipc.so

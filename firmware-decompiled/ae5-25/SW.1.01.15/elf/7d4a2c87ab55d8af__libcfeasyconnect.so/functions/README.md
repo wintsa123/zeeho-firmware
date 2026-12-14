@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 2,650 · 未确认 367 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 43 · 已解释 0 · 剩余疑点 43
+正文 2,650 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 43 · 已解释 0 · 剩余疑点 43
 
-建议从 0x48df8 → 0x48e1a → 0x48e56 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x48dac → 0x48dce → 0x48e94 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -1108,7 +1108,7 @@
 | [0x486a8](0x486a8.c) | `<EXTERNAL>::QPen::QPen` | 通过过程链接表转发对 QPen::QPen 的调用。 | 已注释 | — |
 | [0x486b4](0x486b4.c) | `MCUCOMModule::GetInstance` | 通过过程链接表转发对 MCUCOMModule::GetInstance 的调用。 | 已注释 | — |
 | [0x486c0](0x486c0.c) | `<EXTERNAL>::QProgressBar::setRange` | 通过过程链接表转发对 QProgressBar::setRange 的调用。 | 已注释 | — |
-| [0x486d0](0x486d0.c) | `entry` | 功能未能确认；可见对 QMap、QString 的调用。 | 待确认 | — |
+| [0x486d0](0x486d0.c) | `entry` | 模块静态初始化入口：构造 15 项语言键值对 QMap（Chinese/English/Romana/Estonian 等）存入全局 DAT\_000d06f8，并在退出时注册 QMap 析构。 | 已确认（静态）、重点复核 | — |
 | [0x4886c](0x4886c.c) | `_INIT_2` | 执行静态对象初始化，调用 \_\_aeabi\_atexit 登记退出清理。 | 已注释 | — |
 | [0x488a4](0x488a4.c) | `_INIT_3` | 执行静态对象初始化，调用 \_\_aeabi\_atexit 登记退出清理。 | 已注释 | — |
 | [0x488dc](0x488dc.c) | `_INIT_4` | 执行静态对象初始化，调用 \_\_aeabi\_atexit 登记退出清理。 | 已注释 | — |
@@ -1135,22 +1135,22 @@
 | [0x48d34](0x48d34.c) | `FUN_00048d34` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x48d68](0x48d68.c) | `_FINI_0` | ELF 退出清理，0xd06f4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x484c4 调用 \_\_cxa\_finalize，再调用 0x48d08 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x48da8](0x48da8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x48dac](0x48dac.c) | `QtPrivate::RefCount::ref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x48dce](0x48dce.c) | `QtPrivate::RefCount::deref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
+| [0x48dac](0x48dac.c) | `QtPrivate::RefCount::ref` | QtPrivate::RefCount::ref：原子引用计数加一的循环 CAS 实现，计数为 0 视为静态对象、返回 0，为 -1 视为永久对象、不加计数。 | 已确认（静态）、重点复核 | — |
+| [0x48dce](0x48dce.c) | `QtPrivate::RefCount::deref` | QtPrivate::RefCount::deref：原子引用计数减一，返回减后计数仍非零（0 表示对象应被另处释放）。 | 已确认（静态）、重点复核 | — |
 | [0x48df8](0x48df8.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
 | [0x48e1a](0x48e1a.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
-| [0x48e34](0x48e34.c) | `FUN_00048e34` | 功能未能确认；可见对 QString::QString 的调用。 | 待确认 | — |
+| [0x48e34](0x48e34.c) | `FUN_00048e34` | 构造一对 QString 的辅助函数：用两个 C 字符串分别初始化 out 处及 out+4 处的 QString。 | 已确认（静态）、重点复核 | — |
 | [0x48e56](0x48e56.c) | `QMapData<QString,QString>::findNode` | QMapData：查找 Node。 | 已注释 | — |
-| [0x48e94](0x48e94.c) | `Translator::ChangeLanguage` | 功能未能确认；可见对 findNode、QCoreApplication::removeTranslator 的调用。 | 待确认 | — |
+| [0x48e94](0x48e94.c) | `Translator::ChangeLanguage` | 切换翻译语言：在语言 QMap 中查找目标语言名，卸载旧 QTranslator，新建并加载 /tmp/sp/usr/local/share/%1.qm，最后安装该翻译器。 | 已确认（静态）、重点复核 | — |
 | [0x48fd8](0x48fd8.c) | `QMapNode<QString,QString>::destroySubTree` | QMapNode：销毁 SubTree。 | 已注释 | — |
-| [0x48ffc](0x48ffc.c) | `QMapData<QString,QString>::destroy` | 功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。 | 待确认 | — |
+| [0x48ffc](0x48ffc.c) | `QMapData<QString,QString>::destroy` | QMapData&lt;QString,QString&gt;::destroy：递归销毁红黑树节点并释放根节点，最后释放 QMap 控制块。 | 已确认（静态）、重点复核 | — |
 | [0x4901c](0x4901c.c) | `QMap<QString,QString>::~QMap` | 析构 QMap 对象。 | 已注释 | — |
-| [0x49032](0x49032.c) | `QMapNode<QString,QString>::copy` | 功能未能确认；可见对 QMapDataBase::createNode、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x49032](0x49032.c) | `QMapNode<QString,QString>::copy` | QMapNode&lt;QString,QString&gt;::copy：在目标 QMapData 中创建新节点，引用计数加一复制键值 QString，并递归拷贝左右子树、重建父指针。 | 已确认（静态）、重点复核 | — |
 | [0x490a8](0x490a8.c) | `QMap<QString,QString>::QMap` | 构造 QMap 对象。 | 已注释 | — |
 | [0x49194](0x49194.c) | `CfEasyConnectProperty::getDispString` | CfEasyConnectProperty：读取 DispString。 | 已注释 | — |
 | [0x491c8](0x491c8.c) | `CfEasyConnectProperty::~CfEasyConnectProperty` | 析构 CfEasyConnectProperty 对象。 | 已注释 | — |
 | [0x491e8](0x491e8.c) | `CfEasyConnectProperty::~CfEasyConnectProperty` | 析构 CfEasyConnectProperty 对象。 | 已注释 | — |
-| [0x491fa](0x491fa.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<CfEasyConnectProperty,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00049202） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x491fa](0x491fa.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<CfEasyConnectProperty,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00049202） 原始 ELF Thumb 线性反汇编可达警告点 0x49202，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x49204；ldr r3, \[r0\]；ldr r3, \[r3, #4\]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
 | [0x49206](0x49206.c) | `QDebug::operator<<` | 向调试文本流写入参数，并按自动空格标志决定是否追加分隔空格。 | 已注释 | — |
 | [0x49220](0x49220.c) | `CfEasyConnectActivity::onStart` | 当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。 | 已注释 | — |
 | [0x49224](0x49224.c) | `CfEasyConnectActivity::onStart` | 当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。 | 已注释 | — |
@@ -1158,28 +1158,28 @@
 | [0x4922c](0x4922c.c) | `CfEasyConnectActivity::onDestory` | CfEasyConnectActivity：处理 Destory 事件。 | 已注释 | — |
 | [0x49242](0x49242.c) | `CfEasyConnectActivity::onDestory` | CfEasyConnectActivity：处理 Destory 事件。 | 已注释 | — |
 | [0x4924a](0x4924a.c) | `QBasicAtomicOps<4>::ref<int>` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 ref&lt;int&gt;。 | 已注释 | — |
-| [0x49264](0x49264.c) | `FUN_00049264` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x49296](0x49296.c) | `FUN_00049296` | 功能未能确认；可见调用方 CfEasyConnectActivity::getProperty。 | 待确认 | — |
-| [0x492ac](0x492ac.c) | `CfEasyConnectActivity::getProperty` | 功能未能确认；函数体调用了 FUN\_00049296。 | 待确认 | — |
+| [0x49264](0x49264.c) | `FUN_00049264` | 共享对象拷贝辅助：分配 0x18 字节节点，复制两个带引用计数的 QString 成员及其他字段，并把结果指针写回 param\_1。 | 已确认（静态）、重点复核 | — |
+| [0x49296](0x49296.c) | `FUN_00049296` | 对给定对象头部两个 4 字节原子计数分别加一，用于 QSharedData 类共享数据引用计数。 | 已确认（静态）、重点复核 | — |
+| [0x492ac](0x492ac.c) | `CfEasyConnectActivity::getProperty` | CfEasyConnectActivity::getProperty：把对象 +0xc 处的共享属性数据指针复制到返回值，并增加该共享数据（+0x10 指针）的引用计数。 | 已确认（静态）、重点复核 | — |
 | [0x492c4](0x492c4.c) | `CfEasyConnectActivity::getProperty` | 将调用转交给 getProperty，不传入参数。 | 已注释 | — |
 | [0x492cc](0x492cc.c) | `QBasicAtomicOps<4>::deref<int>` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 deref&lt;int&gt;。 | 已注释 | — |
 | [0x492e6](0x492e6.c) | `QDebug::operator<<` | 向调试文本流写入参数，并按自动空格标志决定是否追加分隔空格。 | 已注释 | — |
 | [0x49334](0x49334.c) | `spappframework::ImplicitRule::~ImplicitRule` | 析构 ImplicitRule 对象。 | 已注释 | — |
-| [0x49348](0x49348.c) | `FUN_00049348` | 功能未能确认；可见对 ImplicitRule 的调用。 | 待确认 | — |
-| [0x4936a](0x4936a.c) | `FUN_0004936a` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x4938c](0x4938c.c) | `FUN_0004938c` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
+| [0x49348](0x49348.c) | `FUN_00049348` | 销毁 QList&lt;spappframework::ImplicitRule&gt; 一段节点区间：从后往前对每个非空 ImplicitRule 指针调用析构并 operator delete。 | 已确认（静态）、重点复核 | — |
+| [0x4936a](0x4936a.c) | `FUN_0004936a` | 释放 QList&lt;spappframework::ImplicitRule&gt; 的 QListData：先析构 \[begin,end) 区间内元素，再调用 QListData::dispose 释放底层数组。 | 已确认（静态）、重点复核 | — |
+| [0x4938c](0x4938c.c) | `FUN_0004938c` | 释放 QList&lt;QString&gt; 的 QListData：逆序析构数据区 \[begin,end) 内每个 QString 后释放 QListData。 | 已确认（静态）、重点复核 | — |
 | [0x493b8](0x493b8.c) | `QList<QString>::~QList` | 析构 QList 对象。 | 已注释 | — |
-| [0x493ce](0x493ce.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QList 的调用。 | 待确认 | — |
+| [0x493ce](0x493ce.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter` | QStringList 的 Qt 共享指针自定义 deleter：取控制块 +0xc 处的 QList 指针，析构后 operator delete。 | 已确认（静态）、重点复核 | — |
 | [0x493e6](0x493e6.c) | `QList<spappframework::ImplicitRule>::~QList` | 析构 QList 对象。 | 已注释 | — |
-| [0x493fc](0x493fc.c) | `FUN_000493fc` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x493fc](0x493fc.c) | `FUN_000493fc` | QSharedPointer 外部引用计数释放：先递减弱引用（为 0 调用 deleter），再递减强引用，为 0 时释放控制块。 | 已确认（静态）、重点复核 | — |
 | [0x49422](0x49422.c) | `QSharedPointer<spappframework::ActivityEventCbk>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x49432](0x49432.c) | `QList<QString>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x49432](0x49432.c) | `QList<QString>::detach_helper_grow` | QList&lt;QString&gt;::detach\_helper\_grow：写时复制分离并扩容，将原数据搬移到新数组并逐个增加 QString 引用计数，最后释放旧 QListData。 | 已确认（静态）、重点复核 | — |
 | [0x494d0](0x494d0.c) | `QList<QString>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x49520](0x49520.c) | `CfEasyConnectProperty::getDependModules` | 功能未能确认；可见对 QString::QString、append 的调用。 | 待确认 | — |
-| [0x49598](0x49598.c) | `QList<spappframework::ImplicitRule>::node_copy` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x4960a](0x4960a.c) | `QList<spappframework::ImplicitRule>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、node\_copy 的调用。 | 待确认 | — |
+| [0x49520](0x49520.c) | `CfEasyConnectProperty::getDependModules` | CfEasyConnectProperty::getDependModules：构造只含 "easyconnect" 的 QStringList，包装为带自定义 deleter 的 QSharedPointer 并通过返回值返回。 | 已确认（静态）、重点复核 | — |
+| [0x49598](0x49598.c) | `QList<spappframework::ImplicitRule>::node_copy` | QList&lt;spappframework::ImplicitRule&gt;::node\_copy：为区间内每个节点新建 0x18 字节元素对象并复制其共享数据指针及字段。 | 已确认（静态）、重点复核 | — |
+| [0x4960a](0x4960a.c) | `QList<spappframework::ImplicitRule>::detach_helper_grow` | QList&lt;spappframework::ImplicitRule&gt;::detach\_helper\_grow：分离并扩容列表，分两段调用 node\_copy 复制原有元素，并释放旧数据。 | 已确认（静态）、重点复核 | — |
 | [0x496cc](0x496cc.c) | `QList<spappframework::ImplicitRule>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x49728](0x49728.c) | `QList<spappframework::ImplicitRule>::detach_helper` | 功能未能确认；可见对 QListData::detach、node\_copy 的调用。 | 待确认 | — |
+| [0x49728](0x49728.c) | `QList<spappframework::ImplicitRule>::detach_helper` | QList&lt;spappframework::ImplicitRule&gt;::detach\_helper：写时复制分离列表，把全部元素 node\_copy 到新数组后递减旧数据引用计数。 | 已确认（静态）、重点复核 | — |
 | [0x49784](0x49784.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
 | [0x497f0](0x497f0.c) | `CfEasyConnectActivity::CfEasyConnectActivity` | 构造 CfEasyConnectActivity 对象。 | 已注释 | — |
 | [0x499d8](0x499d8.c) | `CfEasyConnectActivity::~CfEasyConnectActivity` | 析构 CfEasyConnectActivity 对象。 | 已注释 | — |
@@ -1198,7 +1198,7 @@
 | [0x49e34](0x49e34.c) | `BaseView::~BaseView` | 析构 BaseView 对象。 | 已注释 | — |
 | [0x49e46](0x49e46.c) | `BaseView::~BaseView` | 析构 BaseView 对象。 | 已注释 | — |
 | [0x49e4c](0x49e4c.c) | `ClusterWidget::ClusterWidget` | 构造 ClusterWidget 对象。 | 已注释 | — |
-| [0x49fb0](0x49fb0.c) | `FUN_00049fb0` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x49fb0](0x49fb0.c) | `FUN_00049fb0` | QSharedPointer 控制块释放的另一实例：弱引用归零调用 deleter，强引用归零释放控制块。 | 已确认（静态）、重点复核 | — |
 | [0x49fd6](0x49fd6.c) | `QSharedPointer<spappframework::ModuleManager>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x49fe6](0x49fe6.c) | `QSharedPointer<spappframework::Module>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x49ff8](0x49ff8.c) | `ClusterView::~ClusterView` | 析构 ClusterView 对象。 | 已注释 | — |
@@ -1208,52 +1208,52 @@
 | [0x4a0ac](0x4a0ac.c) | `ClusterView::initModule` | ClusterView：初始化 Module。 | 已注释 | — |
 | [0x4a1cc](0x4a1cc.c) | `ClusterView::ClusterView` | 构造 ClusterView 对象。 | 已注释 | — |
 | [0x4a32c](0x4a32c.c) | `ClusterView::initSmartPhoneInfo` | ClusterView：初始化 SmartPhoneInfo。 | 已注释 | — |
-| [0x4a3a0](0x4a3a0.c) | `ClusterView::connectECmodule` | 功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。 | 待确认 | — |
+| [0x4a3a0](0x4a3a0.c) | `ClusterView::connectECmodule` | ClusterView::connectECmodule：向 ModuleManager 请求名为 "easyconnect" 的模块，取到后调用其 +0x40 处虚函数（建立连接/初始化）并输出 \[clusterview\] 调试日志。 | 已确认（静态）、重点复核 | — |
 | [0x4a490](0x4a490.c) | `ClusterWidget::~ClusterWidget` | 析构 ClusterWidget 对象。 | 已注释 | — |
 | [0x4a518](0x4a518.c) | `ClusterWidget::~ClusterWidget` | 析构 ClusterWidget 对象。 | 已注释 | — |
 | [0x4a520](0x4a520.c) | `ClusterWidget::~ClusterWidget` | 析构 ClusterWidget 对象。 | 已注释 | — |
 | [0x4a532](0x4a532.c) | `ClusterWidget::~ClusterWidget` | 析构 ClusterWidget 对象。 | 已注释 | — |
 | [0x4a53a](0x4a53a.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
-| [0x4a54e](0x4a54e.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
+| [0x4a54e](0x4a54e.c) | `QDebug::operator<<` | QDebug 输出 QString：经 QTextStream 前后写双引号包裹字符串，并调用 maybeSpace 补分隔空格。 | 已确认（静态）、重点复核 | — |
 | [0x4a574](0x4a574.c) | `MyCluster::MyCluster` | 构造 MyCluster 对象。 | 已注释 | — |
 | [0x4a5c4](0x4a5c4.c) | `MyCluster::~MyCluster` | 析构 MyCluster 对象。 | 已注释 | — |
 | [0x4a5ec](0x4a5ec.c) | `MyCluster::~MyCluster` | 析构 MyCluster 对象。 | 已注释 | — |
 | [0x4a5f4](0x4a5f4.c) | `MyCluster::~MyCluster` | 析构 MyCluster 对象。 | 已注释 | — |
 | [0x4a606](0x4a606.c) | `MyCluster::~MyCluster` | 析构 MyCluster 对象。 | 已注释 | — |
-| [0x4a610](0x4a610.c) | `MyCluster::changeTheme` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
+| [0x4a610](0x4a610.c) | `MyCluster::changeTheme` | MyCluster::changeTheme：打印带时间戳的调试日志；若成员 +0x44 的主题对象尚不存在，则 new DashTheme01 并设置其几何尺寸、写 +0x198=3，返回该主题对象。 | 已确认（静态）、重点复核 | — |
 | [0x4a844](0x4a844.c) | `DashTheme01::SingleUpClick` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x4a846](0x4a846.c) | `AbstractDoubleClickDelegate<DashTheme01>::NewTimer` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x4a848](0x4a848.c) | `AbstractDoubleClickDelegate<DashTheme01>::~AbstractDoubleClickDelegate` | 析构 AbstractDoubleClickDelegate 对象。 | 已注释 | — |
 | [0x4a868](0x4a868.c) | `AbstractDoubleClickDelegate<DashTheme01>::~AbstractDoubleClickDelegate` | 析构 AbstractDoubleClickDelegate 对象。 | 已注释 | — |
-| [0x4a87a](0x4a87a.c) | `AbstractDoubleClickDelegate<DashTheme01>::clickEvent` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004a8c6） .text Thumb，入口 ldr r3, \[r0\]。核对非连续块和共享尾段 |
+| [0x4a87a](0x4a87a.c) | `AbstractDoubleClickDelegate<DashTheme01>::clickEvent` | AbstractDoubleClickDelegate&lt;DashTheme01&gt;::clickEvent：双击检测状态机——首次点击调用原处理并启动定时器，定时器到期前再次点击则停止定时器并触发绑定回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0004a8c6） 原始 ELF Thumb 线性反汇编可达警告点 0x4a8c6，尾部为 it ne；ldrne r2, \[r2, r1\]；pop.w {r4, lr}；it ne；ldrne r3, \[r2, r3\]；bx r3；经对象虚表槽/运行时成员函数指针间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
 | [0x4a8ca](0x4a8ca.c) | `FUN_0004a8ca` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x4a8e4](0x4a8e4.c) | `FUN_0004a8e4` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x4a8fe](0x4a8fe.c) | `FUN_0004a8fe` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x4a918](0x4a918.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QGraphicsTextItem,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004a920） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x4a924](0x4a924.c) | `QtPrivate::QSlotObject<void(DashTheme01::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004a954） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0x4a980](0x4a980.c) | `FUN_0004a980` | 功能未能确认；可见对 QFont::QFont、QFont::setFamily 的调用。 | 待确认 | — |
+| [0x4a918](0x4a918.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QGraphicsTextItem,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0004a920） 原始 ELF Thumb 线性反汇编可达警告点 0x4a920，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x4a922；ldr r3, \[r0\]；ldr r3, \[r3, #0x10\]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
+| [0x4a924](0x4a924.c) | `QtPrivate::QSlotObject<void(DashTheme01::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0004a954） 原始 ELF Thumb 线性反汇编可达警告点 0x4a954，Qt 槽分发器 impl 尾部为 it mi；ldrmi r2, \[r2, r4\]；pop {r4, r5}；it mi；ldrmi r3, \[r2, r3\]；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。 |
+| [0x4a980](0x4a980.c) | `FUN_0004a980` | 构造 QFont 对象并配置字体族、像素大小和字重。 | 已确认（静态）、重点复核 | — |
 | [0x4a9b4](0x4a9b4.c) | `DashTheme01::SingleDownClick` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x4a9b6](0x4a9b6.c) | `FUN_0004a9b6` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x4a9e6](0x4a9e6.c) | `FUN_0004a9e6` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x4aa16](0x4aa16.c) | `FUN_0004aa16` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
+| [0x4a9b6](0x4a9b6.c) | `FUN_0004a9b6` | 释放 QList&lt;指针&gt; 类型：逆序对区间内每个非空指针 operator\_delete，然后 QListData::dispose。 | 已确认（静态）、重点复核 | — |
+| [0x4a9e6](0x4a9e6.c) | `FUN_0004a9e6` | 释放 QList&lt;指针&gt; 类型（第二模板实例）：逆序删除区间内每个非空元素指针并释放 QListData。 | 已确认（静态）、重点复核 | — |
+| [0x4aa16](0x4aa16.c) | `FUN_0004aa16` | 释放 QList&lt;指针&gt; 类型（第三模板实例）：逆序 operator\_delete 区间内非空元素指针并调用 QListData::dispose。 | 已确认（静态）、重点复核 | — |
 | [0x4aa46](0x4aa46.c) | `QRectF::QRectF` | 构造 QRectF 对象。 | 已注释 | — |
-| [0x4aa8c](0x4aa8c.c) | `MCUCOMModule::GetInstance` | 功能未能确认；可见对 QMessageLogger::debug 的调用。 | 待确认 | — |
+| [0x4aa8c](0x4aa8c.c) | `MCUCOMModule::GetInstance` | MCUCOMModule::GetInstance：返回全局单例指针；若尚未创建则打印 "MCUCOMmodule not running, please try later!" 调试日志。 | 已确认（静态）、重点复核 | — |
 | [0x4aae0](0x4aae0.c) | `QGraphicsItem::hide` | 将调用转交给 QGraphicsItem::setVisible。 | 已注释 | — |
 | [0x4aae6](0x4aae6.c) | `QGraphicsItem::show` | 将调用转交给 QGraphicsItem::setVisible。 | 已注释 | — |
 | [0x4aaec](0x4aaec.c) | `QGraphicsItem::setPos` | QGraphicsItem：设置 Pos。 | 已注释 | — |
-| [0x4ab04](0x4ab04.c) | `ConfigWord::GetInstance` | 功能未能确认；可见对 ConfigWord 的调用。 | 待确认 | — |
+| [0x4ab04](0x4ab04.c) | `ConfigWord::GetInstance` | ConfigWord::GetInstance：惰性创建 ConfigWord 单例（new 0x20 字节并以 QObject 父指针 0 构造）并缓存。 | 已确认（静态）、重点复核 | — |
 | [0x4ab38](0x4ab38.c) | `DashTheme01DoubleClickDelegate::DashTheme01DoubleClickDelegate` | 构造 DashTheme01DoubleClickDelegate 对象。 | 已注释 | — |
 | [0x4ab60](0x4ab60.c) | `QTextBlockFormat::setTopMargin` | QTextBlockFormat：设置 TopMargin。 | 已注释 | — |
-| [0x4ab8e](0x4ab8e.c) | `DashTheme01::clickBack` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x4ab9e](0x4ab9e.c) | `DashTheme01::clickUp` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x4abae](0x4abae.c) | `DashTheme01::clickDown` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x4abbe](0x4abbe.c) | `DashTheme01::clickEnter` | 功能未能确认；可见对 Api\_BtPhone::getInstance、Api\_BtPhone::getBtPhoneState 的调用。 | 待确认 | — |
-| [0x4abdc](0x4abdc.c) | `DashTheme01::clickLongEnter` | 功能未能确认；可见对 Api\_BtPhone::getInstance、Api\_BtPhone::getBtPhoneState 的调用。 | 待确认 | — |
+| [0x4ab8e](0x4ab8e.c) | `DashTheme01::clickBack` | DashTheme01::clickBack：调用成员 +0x23c 所指界面对象的 +0x30 虚函数（返回键动作），返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x4ab9e](0x4ab9e.c) | `DashTheme01::clickUp` | DashTheme01::clickUp：调用成员 +0x234 所指对象的 +0x30 虚函数（上键动作），返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x4abae](0x4abae.c) | `DashTheme01::clickDown` | DashTheme01::clickDown：调用成员 +0x238 所指对象的 +0x30 虚函数（下键动作），返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x4abbe](0x4abbe.c) | `DashTheme01::clickEnter` | DashTheme01::clickEnter：取 Api\_BtPhone 单例，若蓝牙电话状态为 3（来电）则调用 api\_btphone\_AcceptCall 接听来电。 | 已确认（静态）、重点复核 | — |
+| [0x4abdc](0x4abdc.c) | `DashTheme01::clickLongEnter` | DashTheme01::clickLongEnter：取蓝牙电话状态，状态为 7 时播放/暂停媒体，状态为 2 时恢复播放。 | 已确认（静态）、重点复核 | — |
 | [0x4ac0e](0x4ac0e.c) | `DashTheme01::keyPressUp` | 调用 QTimer::stop 停止 Qt 定时器；调用 QTimer::start 启动 Qt 定时器。 | 已注释 | — |
 | [0x4ac2e](0x4ac2e.c) | `DashTheme01::keyReleaseUp` | 调用 QTimer::stop 停止 Qt 定时器；调用 QTimer::start 启动 Qt 定时器。 | 已注释 | — |
 | [0x4ac4e](0x4ac4e.c) | `DashTheme01::keyPressDown` | 调用 QTimer::stop 停止 Qt 定时器；调用 QTimer::start 启动 Qt 定时器。 | 已注释 | — |
 | [0x4ac6e](0x4ac6e.c) | `DashTheme01::keyReleaseDown` | 调用 QTimer::stop 停止 Qt 定时器；调用 QTimer::start 启动 Qt 定时器。 | 已注释 | — |
-| [0x4ac8e](0x4ac8e.c) | `DashTheme01::updatePromotionAssist` | DashTheme01：更新 PromotionAssist。 | 已注释 | unresolved 跳转目标未完全恢复（0x0004acb2） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x4ac8e](0x4ac8e.c) | `DashTheme01::updatePromotionAssist` | DashTheme01：更新 PromotionAssist。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0004acb2） 原始 ELF Thumb 线性反汇编可达警告点 0x4acb2，尾部为 ldrb.w r1, \[sp, #4\]；mov r0, r4；ldr.w r3, \[r3, #0x198\]；add sp, #0x18；pop.w {r4, lr}；bx r3；经对象虚表槽 +0x198间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
 | [0x4acb4](0x4acb4.c) | `DashTheme01::ShowMusic` | DashTheme01 ShowMusic（音乐） 中可见显示图形项、写入图形文本。 | 已注释 | — |
 | [0x4acdc](0x4acdc.c) | `DashTheme01::ShowVolume` | DashTheme01 ShowVolume（音量） 中可见显示图形项。 | 已注释 | — |
 | [0x4ad54](0x4ad54.c) | `DashTheme01::HideVolume` | DashTheme01 HideVolume（音量） 中可见隐藏图形项。 | 已注释 | — |
@@ -1265,26 +1265,26 @@
 | [0x4afd8](0x4afd8.c) | `DashTheme01::slot_debugtimer` | DashTheme01 slot\_debugtimer 中可见写入图形文本、显示图形项、隐藏图形项，间接调用目标待核。 | 已注释 | — |
 | [0x4b198](0x4b198.c) | `DashTheme01::slot_contactTimerFunc` | DashTheme01 slot\_contactTimerFunc 中可见写入图形文本。 | 已注释 | — |
 | [0x4b1f0](0x4b1f0.c) | `DashTheme01::ShowPhone` | DashTheme01 ShowPhone 中可见显示图形项、隐藏图形项、写入图形文本。 | 已注释 | — |
-| [0x4b388](0x4b388.c) | `FUN_0004b388` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x4b388](0x4b388.c) | `FUN_0004b388` | QSharedPointer 控制块释放的实例：递减弱引用、必要时调 deleter，再递减强引用并释放控制块。 | 已确认（静态）、重点复核 | — |
 | [0x4b3ae](0x4b3ae.c) | `QSharedPointer<QGraphicsTextItem>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x4b3be](0x4b3be.c) | `QMapNode<int,UIItem>::destroySubTree` | QMapNode：销毁 SubTree。 | 已注释 | — |
 | [0x4b400](0x4b400.c) | `QMap<int,UIItem>::~QMap` | 析构 QMap 对象。 | 已注释 | — |
-| [0x4b42a](0x4b42a.c) | `QList<CCallbacllAdapter<DashTheme01,void>>::node_copy` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
-| [0x4b47a](0x4b47a.c) | `QList<CCallbacllAdapter<DashTheme01,void>>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、node\_copy 的调用。 | 待确认 | — |
+| [0x4b42a](0x4b42a.c) | `QList<CCallbacllAdapter<DashTheme01,void>>::node_copy` | QList&lt;CCallbacllAdapter&lt;DashTheme01,void&gt;&gt;::node\_copy：为区间内每个 12 字节回调适配器元素新分配节点并复制三字字段。 | 已确认（静态）、重点复核 | — |
+| [0x4b47a](0x4b47a.c) | `QList<CCallbacllAdapter<DashTheme01,void>>::detach_helper_grow` | QList&lt;CCallbacllAdapter&lt;DashTheme01,void&gt;&gt;::detach\_helper\_grow：分离扩容回调列表并分两段 node\_copy 原有元素，释放旧数据。 | 已确认（静态）、重点复核 | — |
 | [0x4b54a](0x4b54a.c) | `QList<CCallbacllAdapter<DashTheme01,void>>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x4b5a6](0x4b5a6.c) | `QList<CCallbacllAdapter<DashTheme01,void>>::detach_helper` | 功能未能确认；可见对 QListData::detach、node\_copy 的调用。 | 待确认 | — |
-| [0x4b602](0x4b602.c) | `QList<CCallbacllAdapter<BoardBottomBar,void>>::node_copy` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
-| [0x4b652](0x4b652.c) | `QList<CCallbacllAdapter<BoardBottomBar,void>>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、node\_copy 的调用。 | 待确认 | — |
+| [0x4b5a6](0x4b5a6.c) | `QList<CCallbacllAdapter<DashTheme01,void>>::detach_helper` | QList&lt;CCallbacllAdapter&lt;DashTheme01,void&gt;&gt;::detach\_helper：写时复制分离列表，node\_copy 全部元素后释放旧数据。 | 已确认（静态）、重点复核 | — |
+| [0x4b602](0x4b602.c) | `QList<CCallbacllAdapter<BoardBottomBar,void>>::node_copy` | QList&lt;CCallbacllAdapter&lt;BoardBottomBar,void&gt;&gt;::node\_copy：拷贝区间内每个回调适配器节点（new 0xc，复制三字段）。 | 已确认（静态）、重点复核 | — |
+| [0x4b652](0x4b652.c) | `QList<CCallbacllAdapter<BoardBottomBar,void>>::detach_helper_grow` | QList&lt;CCallbacllAdapter&lt;BoardBottomBar,void&gt;&gt;::detach\_helper\_grow：分离扩容底栏回调列表并复制元素，释放旧数据。 | 已确认（静态）、重点复核 | — |
 | [0x4b722](0x4b722.c) | `QList<CCallbacllAdapter<BoardBottomBar,void>>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x4b77e](0x4b77e.c) | `QList<CCallbacllAdapter<BoardBottomBar,void>>::detach_helper` | 功能未能确认；可见对 QListData::detach、node\_copy 的调用。 | 待确认 | — |
-| [0x4b7da](0x4b7da.c) | `BoardBottomBar::CallNewList` | 功能未能确认；可见对 detach\_helper 的调用。 | 待确认 | — |
-| [0x4b826](0x4b826.c) | `QList<CCallbacllAdapter<BoardTopBar,void>>::node_copy` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
-| [0x4b876](0x4b876.c) | `QList<CCallbacllAdapter<BoardTopBar,void>>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、node\_copy 的调用。 | 待确认 | — |
+| [0x4b77e](0x4b77e.c) | `QList<CCallbacllAdapter<BoardBottomBar,void>>::detach_helper` | QList&lt;CCallbacllAdapter&lt;BoardBottomBar,void&gt;&gt;::detach\_helper：写时复制分离底栏回调列表并复制全部元素。 | 已确认（静态）、重点复核 | — |
+| [0x4b7da](0x4b7da.c) | `BoardBottomBar::CallNewList` | BoardBottomBar::CallNewList：遍历底栏回调适配器列表，逐个通过成员函数指针调用回调（成员指针带虚函数调整时从对象虚表取函数）。 | 已确认（静态）、重点复核 | — |
+| [0x4b826](0x4b826.c) | `QList<CCallbacllAdapter<BoardTopBar,void>>::node_copy` | QList&lt;CCallbacllAdapter&lt;BoardTopBar,void&gt;&gt;::node\_copy：拷贝区间内每个顶栏回调适配器节点（new 0xc，复制三字段）。 | 已确认（静态）、重点复核 | — |
+| [0x4b876](0x4b876.c) | `QList<CCallbacllAdapter<BoardTopBar,void>>::detach_helper_grow` | QList&lt;CCallbacllAdapter&lt;BoardTopBar,void&gt;&gt;::detach\_helper\_grow：分离扩容顶栏回调列表并复制元素，释放旧数据。 | 已确认（静态）、重点复核 | — |
 | [0x4b946](0x4b946.c) | `QList<CCallbacllAdapter<BoardTopBar,void>>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x4b9a4](0x4b9a4.c) | `BoardTopBar::InitConfigList` | 功能未能确认；可见对 append、ConfigWord::GetInstance 的调用。 | 待确认 | — |
-| [0x4bb40](0x4bb40.c) | `QList<CCallbacllAdapter<BoardTopBar,void>>::detach_helper` | 功能未能确认；可见对 QListData::detach、node\_copy 的调用。 | 待确认 | — |
-| [0x4bb9c](0x4bb9c.c) | `BoardTopBar::CallNewList` | 功能未能确认；可见对 detach\_helper 的调用。 | 待确认 | — |
-| [0x4bbe8](0x4bbe8.c) | `BoardTopBar::Init` | 功能未能确认；可见对 InitConfigList、detach\_helper 的调用。 | 待确认 | — |
+| [0x4b9a4](0x4b9a4.c) | `BoardTopBar::InitConfigList` | BoardTopBar::InitConfigList：向顶栏回调列表追加各指示灯/文本控件创建回调，并按 ConfigWord 配置位有条件地加入自动大灯、ABS、TC 灯回调。 | 已确认（静态）、重点复核 | — |
+| [0x4bb40](0x4bb40.c) | `QList<CCallbacllAdapter<BoardTopBar,void>>::detach_helper` | QList&lt;CCallbacllAdapter&lt;BoardTopBar,void&gt;&gt;::detach\_helper：写时复制分离顶栏回调列表，node\_copy 全部元素后释放旧数据。 | 已确认（静态）、重点复核 | — |
+| [0x4bb9c](0x4bb9c.c) | `BoardTopBar::CallNewList` | BoardTopBar::CallNewList：遍历顶栏回调列表，按需分离写时复制数据，逐个调用回调适配器中的成员函数（带虚函数偏移时经虚表派发）。 | 已确认（静态）、重点复核 | — |
+| [0x4bbe8](0x4bbe8.c) | `BoardTopBar::Init` | BoardTopBar::Init：先调用 InitConfigList 构建回调列表，再遍历列表逐个执行新建控件的回调。 | 已确认（静态）、重点复核 | — |
 | [0x4bbfc](0x4bbfc.c) | `BoardTopBar::BoardTopBar` | 构造 BoardTopBar 对象。 | 已注释 | — |
 | [0x4bd14](0x4bd14.c) | `DashTheme01::viewShowCCSLight` | DashTheme01 viewShowCCSLight 中可见显示图形项。 | 已注释 | — |
 | [0x4bd4c](0x4bd4c.c) | `DashTheme01::viewHideCCSLight` | DashTheme01 viewHideCCSLight 中可见隐藏图形项。 | 已注释 | — |
@@ -1293,67 +1293,67 @@
 | [0x4bdcc](0x4bdcc.c) | `DashTheme01::viewHideACCStatusLight` | DashTheme01 viewHideACCStatusLight 中可见隐藏图形项。 | 已注释 | — |
 | [0x4bde8](0x4bde8.c) | `DashTheme01::slot_updateViewGear` | DashTheme01 slot\_updateViewGear（挡位） 中可见隐藏图形项、显示图形项、写入图形文本。 | 已注释 | — |
 | [0x4c1ac](0x4c1ac.c) | `DashTheme01::updateViewGear` | DashTheme01：更新 ViewGear。 | 已注释 | — |
-| [0x4c1d0](0x4c1d0.c) | `DashTheme01::callIncoming` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4c2c0](0x4c2c0.c) | `DashTheme01::callOutgoing` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4c3b0](0x4c3b0.c) | `DashTheme01::callProgress` | 功能未能确认；DashTheme01 callProgress 中可见启动定时器。 | 待确认 | — |
-| [0x4c4ac](0x4c4ac.c) | `DashTheme01::callIdle` | 功能未能确认；DashTheme01 callIdle 中可见停止定时器。 | 待确认 | — |
+| [0x4c1d0](0x4c1d0.c) | `DashTheme01::callIncoming` | DashTheme01::callIncoming：输出调试日志后，选择非空的来电号码字符串调用 ShowPhone(this,3,号码,"") 显示来电界面。 | 已确认（静态）、重点复核 | — |
+| [0x4c2c0](0x4c2c0.c) | `DashTheme01::callOutgoing` | DashTheme01::callOutgoing：输出调试日志后，选取非空号码字符串调用 ShowPhone(this,4,号码,"") 显示去电界面。 | 已确认（静态）、重点复核 | — |
+| [0x4c3b0](0x4c3b0.c) | `DashTheme01::callProgress` | DashTheme01::callProgress：启动 this+0x21c 处定时器，输出调试日志并以 ShowPhone(this,5,号码,"") 显示通话中界面。 | 已确认（静态）、重点复核 | — |
+| [0x4c4ac](0x4c4ac.c) | `DashTheme01::callIdle` | DashTheme01::callIdle：停止计时器并调用 HidePhone 隐藏通话界面。 | 已确认（静态）、重点复核 | — |
 | [0x4c528](0x4c528.c) | `DashTheme01::updateMusicInfo` | DashTheme01：更新 MusicInfo。 | 已注释 | — |
 | [0x4c62c](0x4c62c.c) | `DashTheme01::updateMusicPlay` | DashTheme01：更新 MusicPlay。 | 已注释 | — |
 | [0x4c790](0x4c790.c) | `DashTheme01::updateMusicPause` | DashTheme01：更新 MusicPause。 | 已注释 | — |
 | [0x4c804](0x4c804.c) | `DashTheme01::updateMusicStop` | DashTheme01：更新 MusicStop。 | 已注释 | — |
-| [0x4c878](0x4c878.c) | `DashTheme01::InitConfigList` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x4c878](0x4c878.c) | `DashTheme01::InitConfigList` | DashTheme01::InitConfigList：输出调试日志，并向 this+0x224 回调列表追加 NewCCSLight 创建回调。 | 已确认（静态）、重点复核 | — |
 | [0x4c90c](0x4c90c.c) | `DashTheme01::NewCCSLight` | DashTheme01 NewCCSLight 中可见隐藏图形项。 | 已注释 | — |
 | [0x4ca98](0x4ca98.c) | `DashTheme01::NewSideStand` | DashTheme01 NewSideStand 中可见隐藏图形项。 | 已注释 | — |
-| [0x4cb2c](0x4cb2c.c) | `DashTheme01::SingleBackClick` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4cc08](0x4cc08.c) | `DashTheme01::DoubleUpClick` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4cc90](0x4cc90.c) | `DashTheme01::DoubleDownClick` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4cd18](0x4cd18.c) | `DashTheme01::DoubleBackClick` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4ce10](0x4ce10.c) | `DashTheme01::slot_volumeTimeout` | 功能未能确认；DashTheme01 slot\_volumeTimeout 中可见停止定时器。 | 待确认 | — |
+| [0x4cb2c](0x4cb2c.c) | `DashTheme01::SingleBackClick` | DashTheme01::SingleBackClick：若蓝牙电话处于来电状态且标志位切换成功，则切换标志并隐藏电话界面；否则通过 ActivityManager 以 "cfeasyconnect" 关闭当前活动并释放返回的共享对象。 | 已确认（静态）、重点复核 | — |
+| [0x4cc08](0x4cc08.c) | `DashTheme01::DoubleUpClick` | DashTheme01::DoubleUpClick：输出调试日志；若蓝牙电话状态为 7（媒体播放）则调用 playPrevSig 切上一曲。 | 已确认（静态）、重点复核 | — |
+| [0x4cc90](0x4cc90.c) | `DashTheme01::DoubleDownClick` | DashTheme01::DoubleDownClick：输出调试日志；若蓝牙电话状态为 7 则调用 playNextSig 切下一曲。 | 已确认（静态）、重点复核 | — |
+| [0x4cd18](0x4cd18.c) | `DashTheme01::DoubleBackClick` | DashTheme01::DoubleBackClick：输出调试日志；蓝牙电话状态为 3/4/5（来电/去电/通话中）时调用 api\_btphone\_RejectCall 拒接挂断。 | 已确认（静态）、重点复核 | — |
+| [0x4ce10](0x4ce10.c) | `DashTheme01::slot_volumeTimeout` | DashTheme01::slot\_volumeTimeout：音量弹窗超时处理，调用 HideVolume 隐藏音量条并停止定时器。 | 已确认（静态）、重点复核 | — |
 | [0x4ce8c](0x4ce8c.c) | `DashTheme01::slot_AddVolume` | DashTheme01 slot\_AddVolume（音量） 中可见启动定时器。 | 已注释 | — |
 | [0x4cf68](0x4cf68.c) | `DashTheme01::slot_DecVolume` | DashTheme01 slot\_DecVolume（音量） 中可见启动定时器。 | 已注释 | — |
-| [0x4d044](0x4d044.c) | `BoardBottomBar::InitConfigList` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4d1cc](0x4d1cc.c) | `BoardBottomBar::Init` | 功能未能确认；可见对 InitConfigList、detach\_helper 的调用。 | 待确认 | — |
+| [0x4d044](0x4d044.c) | `BoardBottomBar::InitConfigList` | BoardBottomBar::InitConfigList：输出调试日志并向 this+0x24 回调列表追加底栏各控件创建回调，按 ConfigWord 配置位有条件追加胎压灯回调。 | 已确认（静态）、重点复核 | — |
+| [0x4d1cc](0x4d1cc.c) | `BoardBottomBar::Init` | BoardBottomBar::Init：调用 InitConfigList 构建底栏回调列表，再遍历执行所有控件创建回调。 | 已确认（静态）、重点复核 | — |
 | [0x4d1e0](0x4d1e0.c) | `BoardBottomBar::BoardBottomBar` | 构造 BoardBottomBar 对象。 | 已注释 | — |
-| [0x4d2f8](0x4d2f8.c) | `BoardBottomBar::NewBatteryImg` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x4d2f8](0x4d2f8.c) | `BoardBottomBar::NewBatteryImg` | BoardBottomBar::NewBatteryImg：输出调试日志；若主题对象 +0xa4 处的电池图形项存在，则把 this+0x18 的图形项加入场景。 | 已确认（静态）、重点复核 | — |
 | [0x4d378](0x4d378.c) | `BoardBottomBar::NewChargeImg` | BoardBottomBar NewChargeImg（充电） 中可见写入图形文本。 | 已注释 | — |
 | [0x4d538](0x4d538.c) | `BoardBottomBar::NewMaintenceTxt` | BoardBottomBar NewMaintenceTxt 中可见写入图形文本。 | 已注释 | — |
 | [0x4d714](0x4d714.c) | `BoardBottomBar::NewTurtleLight` | BoardBottomBar NewTurtleLight 中可见隐藏图形项。 | 已注释 | — |
-| [0x4d79c](0x4d79c.c) | `BoardBottomBar::NewCommonFaultLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x4d79c](0x4d79c.c) | `BoardBottomBar::NewCommonFaultLight` | BoardBottomBar::NewCommonFaultLight：输出调试日志；若 +0x54 处共因故障灯图形项存在则将其加入 QGraphicsScene。 | 已确认（静态）、重点复核 | — |
 | [0x4d818](0x4d818.c) | `BoardBottomBar::NewTireLight` | BoardBottomBar NewTireLight（轮胎） 中可见隐藏图形项。 | 已注释 | — |
-| [0x4d8a4](0x4d8a4.c) | `BoardBottomBar::NewMealigeTxt` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4d910](0x4d910.c) | `BoardBottomBar::NewDayTxt` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4d998](0x4d998.c) | `BoardBottomBar::NewTimeTxt` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4dad0](0x4dad0.c) | `BoardBottomBar::NewWeatherImg` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x4d8a4](0x4d8a4.c) | `BoardBottomBar::NewMealigeTxt` | BoardBottomBar::NewMealigeTxt：输出 "NewMealigeTxt" 调试日志后直接返回（里程文本控件的空实现占位）。 | 已确认（静态）、重点复核 | — |
+| [0x4d910](0x4d910.c) | `BoardBottomBar::NewDayTxt` | BoardBottomBar::NewDayTxt：输出调试日志，并清理主题对象中 +0xec 的日期文本共享对象（置零后按需释放控制块）。 | 已确认（静态）、重点复核 | — |
+| [0x4d998](0x4d998.c) | `BoardBottomBar::NewTimeTxt` | BoardBottomBar::NewTimeTxt：若时间文本项存在，将其加入场景、定位到 (929,547)、设置 Alibaba PuHuiTi 30 号字体、颜色及文本块上边距 0。 | 已确认（静态）、重点复核 | — |
+| [0x4dad0](0x4dad0.c) | `BoardBottomBar::NewWeatherImg` | BoardBottomBar::NewWeatherImg：若天气图标项存在，将其加入场景并定位到 (789,544)。 | 已确认（静态）、重点复核 | — |
 | [0x4db70](0x4db70.c) | `BoardBottomBar::NewTempTxt` | BoardBottomBar NewTempTxt 中可见写入图形文本。 | 已注释 | — |
-| [0x4dccc](0x4dccc.c) | `BoardTopBar::NewTurnLeftLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4ddac](0x4ddac.c) | `BoardTopBar::NewHighBeamLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4de8c](0x4de8c.c) | `BoardTopBar::NewLowBeamLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4dee4](0x4dee4.c) | `BoardTopBar::NewAutoLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4df50](0x4df50.c) | `BoardTopBar::NewAbsLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4dfcc](0x4dfcc.c) | `BoardTopBar::NewTCLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4e048](0x4e048.c) | `BoardTopBar::NewHeadLockDisableLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4e0c8](0x4e0c8.c) | `BoardTopBar::NewSpeedValueTxt` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4e304](0x4e304.c) | `BoardTopBar::NewSpeedUnitTxt` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4e44c](0x4e44c.c) | `BoardTopBar::NewReadyTxt` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x4dccc](0x4dccc.c) | `BoardTopBar::NewTurnLeftLight` | BoardTopBar::NewTurnLeftLight：若左转向灯图形项存在，再打印一次调试日志并将其加入场景。 | 已确认（静态）、重点复核 | — |
+| [0x4ddac](0x4ddac.c) | `BoardTopBar::NewHighBeamLight` | BoardTopBar::NewHighBeamLight：若远光灯图形项存在，再打印日志并将其加入场景。 | 已确认（静态）、重点复核 | — |
+| [0x4de8c](0x4de8c.c) | `BoardTopBar::NewLowBeamLight` | BoardTopBar::NewLowBeamLight：输出 "NewLowBeamLight" 调试日志后返回（近光灯控件占位实现）。 | 已确认（静态）、重点复核 | — |
+| [0x4dee4](0x4dee4.c) | `BoardTopBar::NewAutoLight` | BoardTopBar::NewAutoLight：输出 "NewAutoLight" 调试日志后返回（自动大灯控件占位实现）。 | 已确认（静态）、重点复核 | — |
+| [0x4df50](0x4df50.c) | `BoardTopBar::NewAbsLight` | BoardTopBar::NewAbsLight：若 ABS 指示灯图形项存在则将其加入场景。 | 已确认（静态）、重点复核 | — |
+| [0x4dfcc](0x4dfcc.c) | `BoardTopBar::NewTCLight` | BoardTopBar::NewTCLight：若牵引力控制（TC）指示灯图形项存在则将其加入场景。 | 已确认（静态）、重点复核 | — |
+| [0x4e048](0x4e048.c) | `BoardTopBar::NewHeadLockDisableLight` | BoardTopBar::NewHeadLockDisableLight：若大灯锁定禁用指示灯项存在则将其加入场景。 | 已确认（静态）、重点复核 | — |
+| [0x4e0c8](0x4e0c8.c) | `BoardTopBar::NewSpeedValueTxt` | BoardTopBar::NewSpeedValueTxt：创建并布局车速数字与单位文本项——设置字体 Alibaba PuHuiTi、像素大小/字重/字间距、文本颜色与块边距，单位项按 "P" 字宽右对齐定位。 | 已确认（静态）、重点复核 | — |
+| [0x4e304](0x4e304.c) | `BoardTopBar::NewSpeedUnitTxt` | BoardTopBar::NewSpeedUnitTxt：若车速单位文本项存在，将其加入场景并定位到 (538.5,16)，设置 Alibaba PuHuiTi 字体、颜色及文本块边距。 | 已确认（静态）、重点复核 | — |
+| [0x4e44c](0x4e44c.c) | `BoardTopBar::NewReadyTxt` | BoardTopBar::NewReadyTxt：若 Ready 文本项存在，将其加入场景并定位到 (296,0)。 | 已确认（静态）、重点复核 | — |
 | [0x4e4e8](0x4e4e8.c) | `BoardTopBar::NewDriveModeImg` | BoardTopBar NewDriveModeImg（驾驶模式） 中可见显示图形项。 | 已注释 | — |
 | [0x4e588](0x4e588.c) | `BoardTopBar::NewDriveModeTxt` | BoardTopBar NewDriveModeTxt（驾驶模式） 中可见显示图形项、写入图形文本。 | 已注释 | — |
 | [0x4e6f0](0x4e6f0.c) | `BoardTopBar::NewBtPhoneImg` | BoardTopBar NewBtPhoneImg（蓝牙电话） 中可见隐藏图形项。 | 已注释 | — |
-| [0x4e790](0x4e790.c) | `BoardTopBar::NewWifiImg` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4e828](0x4e828.c) | `BoardTopBar::NewTurnRightLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x4e790](0x4e790.c) | `BoardTopBar::NewWifiImg` | BoardTopBar::NewWifiImg：若 WiFi 图标项存在，将其加入场景并定位到 (913,0)。 | 已确认（静态）、重点复核 | — |
+| [0x4e828](0x4e828.c) | `BoardTopBar::NewTurnRightLight` | BoardTopBar::NewTurnRightLight：若右转向灯图形项存在，将其加入场景并定位到 (969,0)。 | 已确认（静态）、重点复核 | — |
 | [0x4e8c0](0x4e8c0.c) | `DashTheme01::updateViewEleLevel` | DashTheme01：更新 ViewEleLevel。 | 已注释 | — |
 | [0x4e9dc](0x4e9dc.c) | `DashTheme01::updateViewStartCharging` | DashTheme01：更新 ViewStartCharging。 | 已注释 | — |
 | [0x4ea90](0x4ea90.c) | `DashTheme01::updateViewEndCharging` | DashTheme01：更新 ViewEndCharging。 | 已注释 | — |
 | [0x4eaf4](0x4eaf4.c) | `DashTheme01::updatePhoneConnected` | DashTheme01：更新 PhoneConnected。 | 已注释 | — |
 | [0x4eaf8](0x4eaf8.c) | `DashTheme01::updatePhoneDisConnected` | DashTheme01：更新 PhoneDisConnected。 | 已注释 | — |
 | [0x4eb14](0x4eb14.c) | `DashTheme01::NewBtItem` | DashTheme01 NewBtItem 中可见写入图形文本。 | 已注释 | — |
-| [0x4eef4](0x4eef4.c) | `DashTheme01::NewVolumeItem` | 功能未能确认；可见对 GraphicsRoundRect::GraphicsRoundRect、QString::fromLatin1\_helper 的调用。 | 待确认 | — |
-| [0x4f168](0x4f168.c) | `DashTheme01::CallNewList` | 功能未能确认；可见对 detach\_helper、NewBtItem 的调用。 | 待确认 | — |
+| [0x4eef4](0x4eef4.c) | `DashTheme01::NewVolumeItem` | DashTheme01::NewVolumeItem：创建音量条图形项——深灰圆角矩形底框、两条水平线以及 v\_up.png 上箭头图标，分别设置位置/Z 值并加入场景。 | 已确认（静态）、重点复核 | — |
+| [0x4f168](0x4f168.c) | `DashTheme01::CallNewList` | DashTheme01::CallNewList：遍历 this+0x224 回调列表执行控件创建回调，随后调用 NewBtItem 并内联创建音量条底框、线条与上箭头图标。 | 已确认（静态）、重点复核 | — |
 | [0x4f1c8](0x4f1c8.c) | `DashTheme01::DashTheme01` | 构造 DashTheme01 对象。 | 已注释 | — |
 | [0x4f670](0x4f670.c) | `BatteryItem::boundingRect` | 读取并返回 this 偏移 0x14 处的字段。 | 已注释 | — |
 | [0x4f692](0x4f692.c) | `BatteryItem::boundingRect` | 将调用转交给 boundingRect。 | 已注释 | — |
-| [0x4f69a](0x4f69a.c) | `qRound` | 功能未能确认；可见对 SUB41、NAN 的调用。 | 待确认 | — |
-| [0x4f6de](0x4f6de.c) | `FUN_0004f6de` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x4f6fa](0x4f6fa.c) | `FUN_0004f6fa` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
+| [0x4f69a](0x4f69a.c) | `qRound` | qRound(float)：按当前浮点舍入模式把 float 四舍五入为 int（含 NaN 特判）。 | 已确认（静态）、重点复核 | — |
+| [0x4f6de](0x4f6de.c) | `FUN_0004f6de` | 复制一段元素指针数组到目标区间，并逐个对元素调用 QtPrivate::RefCount::ref 增加引用（QList 共享数据拷贝辅助）。 | 已确认（静态）、重点复核 | — |
+| [0x4f6fa](0x4f6fa.c) | `FUN_0004f6fa` | 释放 QList&lt;QString&gt; 的共享数据：逆序析构区间内每个 QString 后 QListData::dispose。 | 已确认（静态）、重点复核 | — |
 | [0x4f728](0x4f728.c) | `BatteryItem::~BatteryItem` | 析构 BatteryItem 对象。 | 已注释 | — |
 | [0x4f75c](0x4f75c.c) | `BatteryItem::~BatteryItem` | 析构 BatteryItem 对象。 | 已注释 | — |
 | [0x4f764](0x4f764.c) | `BatteryItem::~BatteryItem` | 析构 BatteryItem 对象。 | 已注释 | — |
@@ -1367,7 +1367,7 @@
 | [0x4fa98](0x4fa98.c) | `ChargeItem::~ChargeItem` | 析构 ChargeItem 对象。 | 已注释 | — |
 | [0x4faa0](0x4faa0.c) | `ChargeItem::~ChargeItem` | 析构 ChargeItem 对象。 | 已注释 | — |
 | [0x4fab2](0x4fab2.c) | `ChargeItem::~ChargeItem` | 析构 ChargeItem 对象。 | 已注释 | — |
-| [0x4fab8](0x4fab8.c) | `QRectF::toRect` | 功能未能确认；可见对 qRound 的调用。 | 待确认 | — |
+| [0x4fab8](0x4fab8.c) | `QRectF::toRect` | QRectF::toRect：把浮点矩形四个分量分别 qRound 为整数矩形，宽高换算为右/下坐标减一。 | 已确认（静态）、重点复核 | — |
 | [0x4fafc](0x4fafc.c) | `QColor::QColor` | 构造 QColor 对象。 | 已注释 | — |
 | [0x4fb36](0x4fb36.c) | `QPainter::drawPixmap` | QPainter：绘制 Pixmap。 | 已注释 | — |
 | [0x4fb60](0x4fb60.c) | `ChargeItem::paint` | 绘制 ChargeItem 的界面内容，涉及位图。 | 已注释 | — |
@@ -1386,7 +1386,7 @@
 | [0x50000](0x50000.c) | `GraphicsText::SetText` | GraphicsText SetText 中可见绘制文本，间接调用目标待核。 | 已注释 | — |
 | [0x5010e](0x5010e.c) | `GraphicsRoundRect::boundingRect` | 读取并返回 this 偏移 8 处的字段。 | 已注释 | — |
 | [0x50130](0x50130.c) | `GraphicsRoundRect::~GraphicsRoundRect` | 析构 GraphicsRoundRect 对象。 | 已注释 | — |
-| [0x50150](0x50150.c) | `GraphicsRoundRect::paint` | 功能未能确认；可见对 QBrush::QBrush、QPainter::setBrush 的调用。 | 待确认 | — |
+| [0x50150](0x50150.c) | `GraphicsRoundRect::paint` | GraphicsRoundRect::paint：用成员 +0x18 的颜色构造画刷并设置到 painter，画笔置空后绘制圆角矩形。 | 已确认（静态）、重点复核 | — |
 | [0x5019c](0x5019c.c) | `GraphicsRoundRect::~GraphicsRoundRect` | 析构 GraphicsRoundRect 对象。 | 已注释 | — |
 | [0x501b0](0x501b0.c) | `GraphicsRoundRect::GraphicsRoundRect` | 构造 GraphicsRoundRect 对象。 | 已注释 | — |
 | [0x501f0](0x501f0.c) | `EasyConnectNoticeView::getViewStateInfo` | EasyConnectNoticeView：读取 ViewStateInfo。 | 已注释 | — |
@@ -1394,8 +1394,8 @@
 | [0x5021c](0x5021c.c) | `EasyConnectNoticeView::~EasyConnectNoticeView` | 析构 EasyConnectNoticeView 对象。 | 已注释 | — |
 | [0x50224](0x50224.c) | `EasyConnectNoticeView::~EasyConnectNoticeView` | 析构 EasyConnectNoticeView 对象。 | 已注释 | — |
 | [0x50236](0x50236.c) | `EasyConnectNoticeView::~EasyConnectNoticeView` | 析构 EasyConnectNoticeView 对象。 | 已注释 | — |
-| [0x5023c](0x5023c.c) | `FUN_0005023c` | 功能未能确认；可见对 TouchPoint、QListData::dispose 的调用。 | 待确认 | — |
-| [0x50268](0x50268.c) | `QString::toLocal8Bit` | 功能未能确认；可见对 QString::toLocal8Bit\_helper 的调用。 | 待确认 | — |
+| [0x5023c](0x5023c.c) | `FUN_0005023c` | 释放 QList&lt;QTouchEvent::TouchPoint&gt; 的共享数据：逆序析构区间内 TouchPoint 后 QListData::dispose。 | 已确认（静态）、重点复核 | — |
+| [0x50268](0x50268.c) | `QString::toLocal8Bit` | QString::toLocal8Bit 的右值版本：委托 QString::toLocal8Bit\_helper 把字符串转为本地 8 位编码字节串。 | 已确认（静态）、重点复核 | — |
 | [0x5027c](0x5027c.c) | `EasyConnectNoticeView::EasyConnectNoticeView` | 构造 EasyConnectNoticeView 对象。 | 已注释 | — |
 | [0x502a8](0x502a8.c) | `EasyConnectWidget::mouseReleaseEvent` | EasyConnectWidget：处理鼠标释放事件。 | 已注释 | — |
 | [0x502ac](0x502ac.c) | `ecConnectView::ecConnectView` | 构造 ecConnectView 对象。 | 已注释 | — |
@@ -1423,9 +1423,9 @@
 | [0x50630](0x50630.c) | `QByteArray::~QByteArray` | 析构 QByteArray 对象。 | 已注释 | — |
 | [0x5064a](0x5064a.c) | `QList<QTouchEvent::TouchPoint>::~QList` | 析构 QList 对象。 | 已注释 | — |
 | [0x50660](0x50660.c) | `QSharedPointer<spappframework::ActivityManager>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x50688](0x50688.c) | `QList<QTouchEvent::TouchPoint>::node_copy` | 功能未能确认；可见对 QTouchEvent::TouchPoint::TouchPoint 的调用。 | 待确认 | — |
+| [0x50688](0x50688.c) | `QList<QTouchEvent::TouchPoint>::node_copy` | QList&lt;QTouchEvent::TouchPoint&gt;::node\_copy：对区间内每个节点调用 TouchPoint 的拷贝构造函数逐个复制。 | 已确认（静态）、重点复核 | — |
 | [0x506c4](0x506c4.c) | `QList<QTouchEvent::TouchPoint>::QList` | 构造 QList 对象。 | 已注释 | — |
-| [0x5071e](0x5071e.c) | `QList<QTouchEvent::TouchPoint>::detach_helper` | 功能未能确认；可见对 QListData::detach、node\_copy 的调用。 | 待确认 | — |
+| [0x5071e](0x5071e.c) | `QList<QTouchEvent::TouchPoint>::detach_helper` | QList&lt;QTouchEvent::TouchPoint&gt;::detach\_helper：写时复制分离列表，node\_copy 全部元素后递减旧数据引用计数。 | 已确认（静态）、重点复核 | — |
 | [0x5077a](0x5077a.c) | `EasyConnectView::eventFilter` | EasyConnectView：过滤 Qt 事件。 | 已注释 | — |
 | [0x508cc](0x508cc.c) | `EasyConnectView::EasyConnectView` | 构造 EasyConnectView 对象。 | 已注释 | — |
 | [0x509ac](0x509ac.c) | `EasyConnectView::~EasyConnectView` | 析构 EasyConnectView 对象。 | 已注释 | — |
@@ -1433,7 +1433,7 @@
 | [0x50a5c](0x50a5c.c) | `EasyConnectView::~EasyConnectView` | 析构 EasyConnectView 对象。 | 已注释 | — |
 | [0x50a6e](0x50a6e.c) | `EasyConnectView::~EasyConnectView` | 析构 EasyConnectView 对象。 | 已注释 | — |
 | [0x50a78](0x50a78.c) | `EasyConnectView::keyPressEvent` | EasyConnectView：处理按键按下事件。 | 已注释 | — |
-| [0x50b04](0x50b04.c) | `EasyConnectView::keyReleaseEvent` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x50b04](0x50b04.c) | `EasyConnectView::keyReleaseEvent` | EasyConnectView::keyReleaseEvent：输出 \[QT\]\[easyconnectview\_cf\] keyReleaseEvent line:94 run 调试日志后返回（空覆写）。 | 已确认（静态）、重点复核 | — |
 | [0x50b90](0x50b90.c) | `EasyConnectWidget::~EasyConnectWidget` | 析构 EasyConnectWidget 对象。 | 已注释 | — |
 | [0x50c60](0x50c60.c) | `EasyConnectWidget::~EasyConnectWidget` | 析构 EasyConnectWidget 对象。 | 已注释 | — |
 | [0x50c68](0x50c68.c) | `EasyConnectWidget::~EasyConnectWidget` | 析构 EasyConnectWidget 对象。 | 已注释 | — |
@@ -1441,18 +1441,18 @@
 | [0x50c84](0x50c84.c) | `AutoPrint::AutoPrint` | 构造 AutoPrint 对象。 | 已注释 | — |
 | [0x50db4](0x50db4.c) | `AutoPrint::~AutoPrint` | 析构 AutoPrint 对象。 | 已注释 | — |
 | [0x50e90](0x50e90.c) | `EasyConnectWidget::paintEvent` | EasyConnectWidget：处理重绘事件。 | 已注释 | — |
-| [0x50f64](0x50f64.c) | `EasyConnectWidget::ecGetQRCodeUrl` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x51078](0x51078.c) | `EasyConnectWidget::exitEcActivity` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x51144](0x51144.c) | `EasyConnectWidget::exitToHome` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x50f64](0x50f64.c) | `EasyConnectWidget::ecGetQRCodeUrl` | EasyConnectWidget::ecGetQRCodeUrl：记录日志，把传入 std::string 的内容赋给成员 mUrl（this+0x24 的 QString），再输出 "----mUrl:" 调试日志。 | 已确认（静态）、重点复核 | — |
+| [0x51078](0x51078.c) | `EasyConnectWidget::exitEcActivity` | EasyConnectWidget::exitEcActivity：记录日志后调用 ActivityManager 虚表 +0xc 的函数并传入 "cfeasyconnect"，结束 EasyConnect 活动，随后释放 ActivityManager 共享指针。 | 已确认（静态）、重点复核 | — |
+| [0x51144](0x51144.c) | `EasyConnectWidget::exitToHome` | EasyConnectWidget::exitToHome：记录日志后调用 ActivityManager 虚表 +8 的函数，以 "home" 与参数 0 切换到首页。 | 已确认（静态）、重点复核 | — |
 | [0x51210](0x51210.c) | `EasyConnectWidget::refreshEasyConnectView` | EasyConnectWidget refreshEasyConnectView 中可见显示控件，间接调用目标待核。 | 已注释 | — |
-| [0x5144c](0x5144c.c) | `EasyConnectWidget::activeStateChanged` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x5144c](0x5144c.c) | `EasyConnectWidget::activeStateChanged` | EasyConnectWidget::activeStateChanged：状态变化时更新成员 +0x20，并按新状态刷新界面（4→视图 5，6→刷新为 0 并退出活动，2→视图 4，其余→视图 0）。 | 已确认（静态）、重点复核 | — |
 | [0x51538](0x51538.c) | `EasyConnectWidget::initWidget` | EasyConnectWidget：初始化 Widget。 | 已注释 | — |
 | [0x5168c](0x5168c.c) | `EasyConnectWidget::EasyConnectWidget` | 构造 EasyConnectWidget 对象。 | 已注释 | — |
-| [0x5177c](0x5177c.c) | `EasyConnectWidget::jumpToAbout` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x51814](0x51814.c) | `EasyConnectWidget::jumpToDownload` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x518ac](0x518ac.c) | `EasyConnectWidget::jumpToScancode` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x51944](0x51944.c) | `EasyConnectWidget::returnToCon` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x519dc](0x519dc.c) | `EasyConnectWidget::returnToFailed` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x5177c](0x5177c.c) | `EasyConnectWidget::jumpToAbout` | EasyConnectWidget::jumpToAbout：记录日志后调用 refreshEasyConnectView(this,2) 切换到关于页面。 | 已确认（静态）、重点复核 | — |
+| [0x51814](0x51814.c) | `EasyConnectWidget::jumpToDownload` | EasyConnectWidget::jumpToDownload：记录日志后调用 refreshEasyConnectView(this,3) 切换到下载页面。 | 已确认（静态）、重点复核 | — |
+| [0x518ac](0x518ac.c) | `EasyConnectWidget::jumpToScancode` | EasyConnectWidget::jumpToScancode：记录日志后调用 refreshEasyConnectView(this,0xe) 切换到扫码页面。 | 已确认（静态）、重点复核 | — |
+| [0x51944](0x51944.c) | `EasyConnectWidget::returnToCon` | EasyConnectWidget::returnToCon：记录日志后调用 refreshEasyConnectView(this,0) 返回连接/初始页面。 | 已确认（静态）、重点复核 | — |
+| [0x519dc](0x519dc.c) | `EasyConnectWidget::returnToFailed` | EasyConnectWidget::returnToFailed：记录日志后调用 refreshEasyConnectView(this,1) 返回失败提示页面。 | 已确认（静态）、重点复核 | — |
 | [0x51a78](0x51a78.c) | `ecConnectView::~ecConnectView` | 析构 ecConnectView 对象。 | 已注释 | — |
 | [0x51b20](0x51b20.c) | `ecConnectView::~ecConnectView` | 析构 ecConnectView 对象。 | 已注释 | — |
 | [0x51b28](0x51b28.c) | `ecConnectView::~ecConnectView` | 析构 ecConnectView 对象。 | 已注释 | — |
@@ -1520,13 +1520,13 @@
 | [0x52740](0x52740.c) | `OtaRegistrationGuidance::keyEn` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x52742](0x52742.c) | `OtaRegistrationGuidance::keyRe` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x52744](0x52744.c) | `OtaRegistrationGuidance::all_hide` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x52746](0x52746.c) | `FUN_00052746` | 功能未能确认；可见调用方 OtaRegistrationGuidance::\~OtaRegistrationGuidance。 | 待确认 | — |
+| [0x52746](0x52746.c) | `FUN_00052746` | QSharedPointer 控制块释放的实例：先递减弱引用并在归零时调用 deleter，再递减强引用，归零时 operator\_delete 控制块。 | 已确认（静态）、重点复核 | — |
 | [0x5276c](0x5276c.c) | `OtaRegistrationGuidance::~OtaRegistrationGuidance` | 析构 OtaRegistrationGuidance 对象。 | 已注释 | — |
 | [0x527b0](0x527b0.c) | `OtaRegistrationGuidance::~OtaRegistrationGuidance` | 析构 OtaRegistrationGuidance 对象。 | 已注释 | — |
 | [0x527b8](0x527b8.c) | `OtaRegistrationGuidance::~OtaRegistrationGuidance` | 析构 OtaRegistrationGuidance 对象。 | 已注释 | — |
 | [0x527ca](0x527ca.c) | `OtaRegistrationGuidance::~OtaRegistrationGuidance` | 析构 OtaRegistrationGuidance 对象。 | 已注释 | — |
 | [0x527d4](0x527d4.c) | `OtaRegistrationGuidance::OtaRegistrationGuidance` | 构造 OtaRegistrationGuidance 对象。 | 已注释 | — |
-| [0x52888](0x52888.c) | `BaseDialog::slots_sigCustomDialog` | 功能未能确认；可见对 sig\_CustomDialog\_ctrl 的调用。 | 待确认 | — |
+| [0x52888](0x52888.c) | `BaseDialog::slots_sigCustomDialog` | BaseDialog::slots\_sigCustomDialog：仅当 this+0xdc 处标志为 0 时调用 sig\_CustomDialog\_ctrl(this)（自定义对话框控制信号处理）。 | 已确认（静态）、重点复核 | — |
 | [0x52894](0x52894.c) | `ActiveLable::~ActiveLable` | 析构 ActiveLable 对象。 | 已注释 | — |
 | [0x528bc](0x528bc.c) | `ActiveLable::~ActiveLable` | 析构 ActiveLable 对象。 | 已注释 | — |
 | [0x528c4](0x528c4.c) | `ActiveLable::~ActiveLable` | 析构 ActiveLable 对象。 | 已注释 | — |
@@ -1535,17 +1535,17 @@
 | [0x52904](0x52904.c) | `ActiveView::~ActiveView` | 析构 ActiveView 对象。 | 已注释 | — |
 | [0x5290c](0x5290c.c) | `ActiveView::~ActiveView` | 析构 ActiveView 对象。 | 已注释 | — |
 | [0x5291e](0x5291e.c) | `ActiveView::~ActiveView` | 析构 ActiveView 对象。 | 已注释 | — |
-| [0x52924](0x52924.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<GeneralDialog,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005292c） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x52930](0x52930.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QGraphicsScene,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052938） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x5293c](0x5293c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<MyQGraphicsPixmapItem,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052944） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x52948](0x52948.c) | `QtPrivate::QSlotObject<void(BaseDialog::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052978） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0x529a4](0x529a4.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,bool),QtPrivate::List<int,bool>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x000529dc） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0x52a08](0x52a08.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052a38） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0x52a64](0x52a64.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,int,int,int),QtPrivate::List<int,int,int,int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052aa6） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0x52ad2](0x52ad2.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(bool,bool),QtPrivate::List<bool,bool>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052b0a） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0x52b36](0x52b36.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00052b6a） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0x52b96](0x52b96.c) | `QString::fromUtf8` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
-| [0x52bb6](0x52bb6.c) | `QString::arg` | 功能未能确认；可见对 QString::arg 的调用。 | 待确认 | — |
+| [0x52924](0x52924.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<GeneralDialog,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0005292c） 原始 ELF Thumb 线性反汇编可达警告点 0x5292c，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x5292e；ldr r3, \[r0\]；ldr r3, \[r3, #0x10\]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
+| [0x52930](0x52930.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QGraphicsScene,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00052938） 原始 ELF Thumb 线性反汇编可达警告点 0x52938，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x5293a；ldr r3, \[r0\]；ldr r3, \[r3, #0x10\]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
+| [0x5293c](0x5293c.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<MyQGraphicsPixmapItem,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00052944） 原始 ELF Thumb 线性反汇编可达警告点 0x52944，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x52946；ldr r3, \[r0\]；ldr r3, \[r3, #0x10\]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
+| [0x52948](0x52948.c) | `QtPrivate::QSlotObject<void(BaseDialog::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00052978） 原始 ELF Thumb 线性反汇编可达警告点 0x52978，Qt 槽分发器 impl 尾部为 it mi；ldrmi r2, \[r2, r4\]；pop {r4, r5}；it mi；ldrmi r3, \[r2, r3\]；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。 |
+| [0x529a4](0x529a4.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,bool),QtPrivate::List<int,bool>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000529dc） 原始 ELF Thumb 线性反汇编可达警告点 0x529dc，Qt 槽分发器 impl 尾部为 ldrd r3, r2, \[r3, #4\]；ldr r1, \[r3\]；mov r3, r4；ldrb r2, \[r2\]；pop {r4, r5}；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。 |
+| [0x52a08](0x52a08.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00052a38） 原始 ELF Thumb 线性反汇编可达警告点 0x52a38，Qt 槽分发器 impl 尾部为 it mi；ldrmi r2, \[r2, r4\]；pop {r4, r5}；it mi；ldrmi r3, \[r2, r3\]；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。 |
+| [0x52a64](0x52a64.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int,int,int,int),QtPrivate::List<int,int,int,int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00052aa6） 原始 ELF Thumb 线性反汇编可达警告点 0x52aa6，Qt 槽分发器 impl 尾部为 str r3, \[sp, #8\]；ldr r3, \[r5\]；ldr r2, \[r2\]；pop {r4, r5}；ldr r1, \[r1\]；bx ip；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。 |
+| [0x52ad2](0x52ad2.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(bool,bool),QtPrivate::List<bool,bool>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00052b0a） 原始 ELF Thumb 线性反汇编可达警告点 0x52b0a，Qt 槽分发器 impl 尾部为 ldrd r3, r2, \[r3, #4\]；ldrb r1, \[r3\]；mov r3, r4；ldrb r2, \[r2\]；pop {r4, r5}；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。 |
+| [0x52b36](0x52b36.c) | `QtPrivate::QSlotObject<void(DialogControl::*)(int),QtPrivate::List<int>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00052b6a） 原始 ELF Thumb 线性反汇编可达警告点 0x52b6a，Qt 槽分发器 impl 尾部为 itt mi；ldrmi r2, \[r2, r5\]；ldrmi r4, \[r2, r4\]；mov r3, r4；pop {r4, r5}；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。 |
+| [0x52b96](0x52b96.c) | `QString::fromUtf8` | QString::fromUtf8：若传入 C 字符串非空且长度为 -1，则先 strlen 求长度，再调用 QString::fromUtf8\_helper 构造 UTF-8 字符串。 | 已确认（静态）、重点复核 | — |
+| [0x52bb6](0x52bb6.c) | `QString::arg` | QString::arg(int, int, int, QChar) const：转发到 ::QString::arg 完成整数占位符格式化替换，返回结果串。 | 已确认（静态）、重点复核 | — |
 | [0x52bd6](0x52bd6.c) | `QWidget::setGeometry` | QWidget：设置 Geometry。 | 已注释 | — |
 | [0x52bf6](0x52bf6.c) | `QDebug::operator<<` | 将底层文本流交给传入的操作函数，随后返回当前调试流。 | 已注释 | — |
 | [0x52c02](0x52c02.c) | `BaseDialog::viewShowFCWWarnLight` | BaseDialog viewShowFCWWarnLight 中可见更新图形项可见性。 | 已注释 | — |
@@ -1566,10 +1566,10 @@
 | [0x52e58](0x52e58.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<DIALOG_INFO,true>::Destruct` | 执行 Qt 元类型实例的析构处理。 | 已注释 | — |
 | [0x52e5c](0x52e5c.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<DIALOG_INFO,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x52e74](0x52e74.c) | `BaseDialog::callIdle` | BaseDialog callIdle 中可见隐藏控件、更新标签文本。 | 已注释 | — |
-| [0x52ec0](0x52ec0.c) | `FUN_00052ec0` | 功能未能确认；可见对 QtPrivate::RefCount::ref、QString::append 的调用。 | 待确认 | — |
+| [0x52ec0](0x52ec0.c) | `FUN_00052ec0` | 以给定共享数据构造 QString：写入数据指针并增加 RefCount 引用，然后调用 QString::append 拼接内容。 | 已确认（静态）、重点复核 | — |
 | [0x52ee8](0x52ee8.c) | `BaseDialog::send_MessageCenter` | BaseDialog：发送 MessageCenter。 | 已注释 | — |
 | [0x52f34](0x52f34.c) | `QtPrivate::QSlotObject<void(BaseDialog::*)(DIALOG_INFO),QtPrivate::List<DIALOG_INFO>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | — |
-| [0x52fb0](0x52fb0.c) | `FUN_00052fb0` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x52fb0](0x52fb0.c) | `FUN_00052fb0` | QSharedPointer 控制块释放的实例：弱引用归零时调用 deleter，强引用归零时释放控制块。 | 已确认（静态）、重点复核 | — |
 | [0x52fd6](0x52fd6.c) | `QSharedPointer<MyQGraphicsPixmapItem>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x52fe6](0x52fe6.c) | `QSharedPointer<QLabel>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x52ff6](0x52ff6.c) | `QSharedPointer<GeneralDialog>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
@@ -1579,13 +1579,13 @@
 | [0x53278](0x53278.c) | `BaseDialog::~BaseDialog` | 析构 BaseDialog 对象。 | 已注释 | — |
 | [0x53280](0x53280.c) | `BaseDialog::~BaseDialog` | 析构 BaseDialog 对象。 | 已注释 | — |
 | [0x53292](0x53292.c) | `BaseDialog::~BaseDialog` | 析构 BaseDialog 对象。 | 已注释 | — |
-| [0x5329c](0x5329c.c) | `ActiveLable::keyReleaseEvent` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x5329c](0x5329c.c) | `ActiveLable::keyReleaseEvent` | ActiveLable::keyReleaseEvent：输出调试日志后，把按键释放事件转发给所属对象（\*(this+4)+8 处对象）虚表 +0x60 的 keyReleaseEvent。 | 已确认（静态）、重点复核 | — |
 | [0x53308](0x53308.c) | `ActiveLable::keyPressEvent` | ActiveLable：处理按键按下事件。 | 已注释 | — |
-| [0x53374](0x53374.c) | `ActiveView::keyReleaseEvent` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x53374](0x53374.c) | `ActiveView::keyReleaseEvent` | ActiveView::keyReleaseEvent：输出调试日志后，把按键释放事件转发给所属对象虚表 +0x60 的 keyReleaseEvent。 | 已确认（静态）、重点复核 | — |
 | [0x533e0](0x533e0.c) | `ActiveView::keyPressEvent` | ActiveView：处理按键按下事件。 | 已注释 | — |
 | [0x5344c](0x5344c.c) | `BaseDialog::hideFaultClick` | BaseDialog：隐藏 FaultClick。 | 已注释 | — |
 | [0x53548](0x53548.c) | `BaseDialog::showToastDialog` | BaseDialog：显示 ToastDialog。 | 已注释 | — |
-| [0x53754](0x53754.c) | `BaseDialog::getBaseWidgetTheme` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
+| [0x53754](0x53754.c) | `BaseDialog::getBaseWidgetTheme` | BaseDialog::getBaseWidgetTheme：打印带时间戳和参数的调试日志，随后以 this+0x34 处首字节作为布尔参数调用 DialogControl::getBaseWidgetTheme 获取基础控件主题。 | 已确认（静态）、重点复核 | — |
 | [0x53898](0x53898.c) | `BaseDialog::showMaintenanceSoonDialog` | BaseDialog：显示 MaintenanceSoonDialog。 | 已注释 | — |
 | [0x53b84](0x53b84.c) | `BaseDialog::showMaintenanceDueDialog` | BaseDialog：显示 MaintenanceDueDialog。 | 已注释 | — |
 | [0x53ec8](0x53ec8.c) | `BaseDialog::showResetMaintenanceDialog` | BaseDialog：显示 ResetMaintenanceDialog。 | 已注释 | — |
@@ -1607,8 +1607,8 @@
 | [0x575ac](0x575ac.c) | `ActiveLable::eventFilter` | ActiveLable：过滤 Qt 事件。 | 已注释 | — |
 | [0x57618](0x57618.c) | `BaseDialog::initCustomDialog` | BaseDialog：初始化 CustomDialog。 | 已注释 | — |
 | [0x57af8](0x57af8.c) | `BaseDialog::showFaultDialog` | BaseDialog：显示 FaultDialog。 | 已注释 | — |
-| [0x5814c](0x5814c.c) | `BaseDialog::slot_debugtimer` | 功能未能确认；可见对 DIALOG\_INFO::DIALOG\_INFO、showFaultDialog 的调用。 | 待确认 | — |
-| [0x581a4](0x581a4.c) | `BaseDialog::reCreatWarnView` | 功能未能确认；可见对 showWarnView、hideFaultDialog 的调用。 | 待确认 | — |
+| [0x5814c](0x5814c.c) | `BaseDialog::slot_debugtimer` | BaseDialog::slot\_debugtimer：调试定时器槽，构造空的 DIALOG\_INFO（类型字段低位为 0x100）并调用 showFaultDialog 弹出故障对话框。 | 已确认（静态）、重点复核 | — |
+| [0x581a4](0x581a4.c) | `BaseDialog::reCreatWarnView` | BaseDialog::reCreatWarnView：重建警告/故障视图——先清标志并重显警告视图，再按需隐藏并重建故障对话框，最后置重建完成标志。 | 已确认（静态）、重点复核 | — |
 | [0x581fc](0x581fc.c) | `BaseDialog::callIncoming` | BaseDialog callIncoming 中可见替换标签图像、更新标签文本、显示控件，间接调用目标待核。 | 已注释 | — |
 | [0x5830c](0x5830c.c) | `BaseDialog::callOutgoing` | BaseDialog callOutgoing 中可见替换标签图像、更新标签文本、显示控件，间接调用目标待核。 | 已注释 | — |
 | [0x58424](0x58424.c) | `BaseDialog::callProgress` | BaseDialog callProgress 中可见隐藏控件、更新标签文本、替换标签图像，间接调用目标待核。 | 已注释 | — |
@@ -1627,13 +1627,13 @@
 | [0x597e8](0x597e8.c) | `DrawSOCBackground::~DrawSOCBackground` | 析构 DrawSOCBackground 对象。 | 已注释 | — |
 | [0x597f0](0x597f0.c) | `DrawSOCBackground::~DrawSOCBackground` | 析构 DrawSOCBackground 对象。 | 已注释 | — |
 | [0x59802](0x59802.c) | `DrawSOCBackground::~DrawSOCBackground` | 析构 DrawSOCBackground 对象。 | 已注释 | — |
-| [0x5980a](0x5980a.c) | `DrawSOCBackground::paint` | 功能未能确认；可见对 QPainter::setRenderHint、QColor::setRgb 的调用。 | 待确认 | — |
+| [0x5980a](0x5980a.c) | `DrawSOCBackground::paint` | DrawSOCBackground::paint：开启抗锯齿，用 RGB(10,45,23) 深色画刷、无边框绘制圆角矩形（半径 15.0）。 | 已确认（静态）、重点复核 | — |
 | [0x59872](0x59872.c) | `DrawSOCBackground::paint` | 将调用转交给 paint。 | 已注释 | — |
-| [0x5987a](0x5987a.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSOCBackground,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00059882） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x59886](0x59886.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSOCProgressbar,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005988e） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x59892](0x59892.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QLabel,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x0005989a） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x5989e](0x5989e.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSound,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000598a6） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x598aa](0x598aa.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawRadar,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x000598b2） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x5987a](0x5987a.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSOCBackground,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00059882） 原始 ELF Thumb 线性反汇编可达警告点 0x59882，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x59884；ldr r3, \[r0\]；ldr r3, \[r3, #0x10\]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
+| [0x59886](0x59886.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSOCProgressbar,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0005988e） 原始 ELF Thumb 线性反汇编可达警告点 0x5988e，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x59890；ldr r3, \[r0\]；ldr r3, \[r3, #0x10\]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
+| [0x59892](0x59892.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QLabel,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0005989a） 原始 ELF Thumb 线性反汇编可达警告点 0x5989a，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x5989c；ldr r3, \[r0\]；ldr r3, \[r3, #0x10\]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
+| [0x5989e](0x5989e.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawSound,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000598a6） 原始 ELF Thumb 线性反汇编可达警告点 0x598a6，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x598a8；ldr r3, \[r0\]；ldr r3, \[r3, #0x10\]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
+| [0x598aa](0x598aa.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<DrawRadar,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000598b2） 原始 ELF Thumb 线性反汇编可达警告点 0x598b2，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x598b4；ldr r3, \[r0\]；ldr r3, \[r3, #0x10\]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
 | [0x598b6](0x598b6.c) | `QString::operator==` | QString：比较两个值是否相等。 | 已注释 | — |
 | [0x598d8](0x598d8.c) | `QPainter::drawPixmap` | QPainter：绘制 Pixmap。 | 已注释 | — |
 | [0x59926](0x59926.c) | `QDebug::QDebug` | 构造 QDebug 对象。 | 已注释 | — |
@@ -1647,7 +1647,7 @@
 | [0x599b0](0x599b0.c) | `BaseTheme::viewHideWeatherReport` | 基础主题 viewHideWeatherReport（天气） 中可见隐藏图形项。 | 已注释 | — |
 | [0x599ba](0x599ba.c) | `BaseTheme::viewShowSound` | 调用 QTimer::start 启动 Qt 定时器。 | 已注释 | — |
 | [0x599e2](0x599e2.c) | `BaseTheme::viewHideSound` | 调用 QTimer::stop 停止 Qt 定时器。 | 已注释 | — |
-| [0x59a00](0x59a00.c) | `BaseTheme::slots_hideSound` | 通过表中偏移 0x488 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00059a06） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x59a00](0x59a00.c) | `BaseTheme::slots_hideSound` | 通过表中偏移 0x488 处的函数指针转发调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00059a06） 原始 ELF Thumb 线性反汇编可达警告点 0x59a06，尾部为 ldr r3, \[r0\]；ldr.w r3, \[r3, #0x488\]；bx r3；经对象虚表槽 +0x488间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
 | [0x59a08](0x59a08.c) | `BaseTheme::saveItemPos` | BaseTheme：保存 ItemPos。 | 已注释 | — |
 | [0x59a20](0x59a20.c) | `BaseTheme::setItemNewPos` | BaseTheme：设置 ItemNewPos。 | 已注释 | — |
 | [0x59a7c](0x59a7c.c) | `DrawSOCBackground::DrawSOCBackground` | 构造 DrawSOCBackground 对象。 | 已注释 | — |
@@ -1659,7 +1659,7 @@
 | [0x59bf6](0x59bf6.c) | `DrawSound::boundingRect` | 将调用转交给 boundingRect。 | 已注释 | — |
 | [0x59c00](0x59c00.c) | `DrawSound::drawSoundProgressbar` | DrawSound：绘制 SoundProgressbar。 | 已注释 | — |
 | [0x59d38](0x59d38.c) | `BaseTheme::updateHelmet1Level` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
-| [0x59d3a](0x59d3a.c) | `BaseTheme::getUnlockNotify` | 功能未能确认；可见对 ConfigWord::GetInstance、ConfigWord::getUnlockStatus 的调用。 | 待确认 | — |
+| [0x59d3a](0x59d3a.c) | `BaseTheme::getUnlockNotify` | BaseTheme::getUnlockNotify：取 ConfigWord 单例并调用 getUnlockStatus 返回车辆解锁状态通知。 | 已确认（静态）、重点复核 | — |
 | [0x59d48](0x59d48.c) | `BaseTheme::getRechargeNotify` | BaseTheme：读取 RechargeNotify。 | 已注释 | — |
 | [0x59d56](0x59d56.c) | `DrawRadar::boundingRect` | 读取并返回 this 偏移 0x10 处的字段。 | 已注释 | — |
 | [0x59d78](0x59d78.c) | `DrawRadar::boundingRect` | 将调用转交给 boundingRect。 | 已注释 | — |
@@ -1675,7 +1675,7 @@
 | [0x5a1b0](0x5a1b0.c) | `QVector<unsigned_int>::~QVector` | 析构 QVector 对象。 | 已注释 | — |
 | [0x5a1ca](0x5a1ca.c) | `QPixmap::operator=` | QPixmap：执行赋值操作。 | 已注释 | — |
 | [0x5a204](0x5a204.c) | `QVector<QPair<float,QColor>>::~QVector` | 析构 QVector 对象。 | 已注释 | — |
-| [0x5a21e](0x5a21e.c) | `FUN_0005a21e` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x5a21e](0x5a21e.c) | `FUN_0005a21e` | QSharedPointer 控制块释放的实例：递减弱引用并在归零时调用 deleter，再递减强引用，归零时释放控制块。 | 已确认（静态）、重点复核 | — |
 | [0x5a244](0x5a244.c) | `QSharedPointer<DrawSOCBackground>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x5a254](0x5a254.c) | `QSharedPointer<DrawSOCProgressbar>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x5a264](0x5a264.c) | `QSharedPointer<DrawSound>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
@@ -1689,13 +1689,13 @@
 | [0x5a66a](0x5a66a.c) | `QVector<QPointF>::~QVector` | 析构 QVector 对象。 | 已注释 | — |
 | [0x5a680](0x5a680.c) | `QSharedPointer<MyQGraphicsPixmapItem>::internalSwap` | 交换两个共享指针的对象地址和引用计数控制块，避免重复增减引用。 | 已注释 | — |
 | [0x5a692](0x5a692.c) | `QSharedPointer<QGraphicsTextItem>::internalSwap` | 交换两个共享指针的对象地址和引用计数控制块，避免重复增减引用。 | 已注释 | — |
-| [0x5a6a4](0x5a6a4.c) | `QVector<QPointF>::reallocData` | 功能未能确认；可见对 QArrayData::allocate、qBadAlloc 的调用。 | 待确认 | — |
+| [0x5a6a4](0x5a6a4.c) | `QVector<QPointF>::reallocData` | QVector&lt;QPointF&gt;::reallocData：按目标容量/大小重分配 QArrayData——复用共享数组或 allocate 新建，拷贝旧点数据、对新增元素补零，并释放旧数组引用。 | 已确认（静态）、重点复核 | — |
 | [0x5a7cc](0x5a7cc.c) | `QVector<QPointF>::append` | QVector：在末尾追加内容。 | 已注释 | — |
 | [0x5a81c](0x5a81c.c) | `DrawSOCProgressbar::drawSocProressbar` | DrawSOCProgressbar：绘制 SocProressbar。 | 已注释 | — |
 | [0x5a998](0x5a998.c) | `DrawSOCProgressbar::paint` | 绘制 DrawSOCProgressbar 的界面内容，涉及位图。 | 已注释 | — |
 | [0x5aa22](0x5aa22.c) | `DrawSOCProgressbar::paint` | 将调用转交给 paint。 | 已注释 | — |
 | [0x5aa2c](0x5aa2c.c) | `std::__cxx11::string::_M_construct<char_const*>` | string：构造内部数据。 | 已注释 | — |
-| [0x5aa74](0x5aa74.c) | `QString::toStdString[abi:cxx11]` | 功能未能确认；可见对 QString::toUtf8\_helper、QByteArray 的调用。 | 待确认 | — |
+| [0x5aa74](0x5aa74.c) | `QString::toStdString[abi:cxx11]` | QString::toStdString\[abi:cxx11\]：先通过 QString::toUtf8\_helper 转出 UTF-8 的 QByteArray，再用其区间构造 std::string 返回。 | 已确认（静态）、重点复核 | — |
 | [0x5aab4](0x5aab4.c) | `BaseTheme::viewShowTCCloseLight` | 基础主题 viewShowTCCloseLight 中可见显示图形项。 | 已注释 | — |
 | [0x5ab0c](0x5ab0c.c) | `BaseTheme::viewShowTCFlaultLight` | 基础主题 viewShowTCFlaultLight 中可见显示图形项。 | 已注释 | — |
 | [0x5ab64](0x5ab64.c) | `BaseTheme::viewShowTCOpenLight` | 基础主题 viewShowTCOpenLight 中可见显示图形项。 | 已注释 | — |
@@ -1746,18 +1746,18 @@
 | [0x5e338](0x5e338.c) | `BaseTheme::viewHideBigLightLight` | 基础主题 viewHideBigLightLight 中可见隐藏图形项。 | 已注释 | — |
 | [0x5e46c](0x5e46c.c) | `BaseTheme::viewShowABSFaultLight` | 基础主题 viewShowABSFaultLight 中可见显示图形项。 | 已注释 | — |
 | [0x5e5c8](0x5e5c8.c) | `BaseTheme::viewHideABSFaultLight` | 基础主题 viewHideABSFaultLight 中可见隐藏图形项。 | 已注释 | — |
-| [0x5e77c](0x5e77c.c) | `BaseTheme::changeTemperatureUintToC` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x5e884](0x5e884.c) | `BaseTheme::changeTemperatureUintToF` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
+| [0x5e77c](0x5e77c.c) | `BaseTheme::changeTemperatureUintToC` | BaseTheme::changeTemperatureUintToC：把温度单位成员 this+0x1c0 设为 0（摄氏度），并输出带时间戳的调试日志。 | 已确认（静态）、重点复核 | — |
+| [0x5e884](0x5e884.c) | `BaseTheme::changeTemperatureUintToF` | BaseTheme::changeTemperatureUintToF：把温度单位成员 this+0x1c0 设为 1（华氏度），并输出带时间戳的调试日志。 | 已确认（静态）、重点复核 | — |
 | [0x5e988](0x5e988.c) | `BaseTheme::changeUintToKm` | 基础主题 changeUintToKm 中可见写入图形文本。 | 已注释 | — |
 | [0x5eac4](0x5eac4.c) | `BaseTheme::changeUintToMile` | 基础主题 changeUintToMile 中可见写入图形文本。 | 已注释 | — |
 | [0x5ec00](0x5ec00.c) | `BaseTheme::viewShowGeneralFaultLight` | 基础主题 viewShowGeneralFaultLight 中可见显示图形项。 | 已注释 | — |
 | [0x5ed1c](0x5ed1c.c) | `BaseTheme::viewHideGeneralFaultLight` | 基础主题 viewHideGeneralFaultLight 中可见隐藏图形项。 | 已注释 | — |
-| [0x5ee38](0x5ee38.c) | `BaseTheme::viewShowBluetoothKey` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x5ef38](0x5ef38.c) | `BaseTheme::viewHideBluetoothKey` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x5f038](0x5f038.c) | `BaseTheme::viewShowBSDLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x5f138](0x5f138.c) | `BaseTheme::viewHideBSDLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x5f238](0x5f238.c) | `BaseTheme::viewShowRCWLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x5f338](0x5f338.c) | `BaseTheme::viewHideRCWLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
+| [0x5ee38](0x5ee38.c) | `BaseTheme::viewShowBluetoothKey` | BaseTheme::viewShowBluetoothKey：输出带时间戳的 "===\|viewShowBluetoothKey" 调试日志（基类默认空实现，由子类覆写显示蓝牙按键）。 | 已确认（静态）、重点复核 | — |
+| [0x5ef38](0x5ef38.c) | `BaseTheme::viewHideBluetoothKey` | BaseTheme::viewHideBluetoothKey：输出带时间戳的 "===\|viewHideBluetoothKey" 调试日志（基类默认空实现）。 | 已确认（静态）、重点复核 | — |
+| [0x5f038](0x5f038.c) | `BaseTheme::viewShowBSDLight` | BaseTheme::viewShowBSDLight：输出带时间戳的 "===\|viewShowBSDLight" 调试日志（基类默认空实现，用于显示 BSD 盲区监测指示灯）。 | 已确认（静态）、重点复核 | — |
+| [0x5f138](0x5f138.c) | `BaseTheme::viewHideBSDLight` | BaseTheme::viewHideBSDLight：输出带时间戳的 "===\|viewHideBSDLight" 调试日志（基类默认空实现）。 | 已确认（静态）、重点复核 | — |
+| [0x5f238](0x5f238.c) | `BaseTheme::viewShowRCWLight` | BaseTheme::viewShowRCWLight：输出带时间戳的 "===\|viewShowRCWLight" 调试日志（基类默认空实现，用于显示 RCW 后碰撞预警灯）。 | 已确认（静态）、重点复核 | — |
+| [0x5f338](0x5f338.c) | `BaseTheme::viewHideRCWLight` | BaseTheme::viewHideRCWLight：输出带时间戳的 "===\|viewHideRCWLight" 调试日志（基类默认空实现）。 | 已确认（静态）、重点复核 | — |
 | [0x5f438](0x5f438.c) | `BaseTheme::viewShowWifiConnect` | 基础主题 viewShowWifiConnect（无线网络） 中可见显示图形项。 | 已注释 | — |
 | [0x5f544](0x5f544.c) | `BaseTheme::viewHideWifiConnect` | 基础主题 viewHideWifiConnect（无线网络） 中可见隐藏图形项。 | 已注释 | — |
 | [0x5f650](0x5f650.c) | `BaseTheme::updateWifiState` | BaseTheme：更新 WifiState。 | 已注释 | — |
@@ -1766,28 +1766,28 @@
 | [0x5fad4](0x5fad4.c) | `BaseTheme::updateCCSMode` | BaseTheme：更新 CCSMode。 | 已注释 | — |
 | [0x5fc80](0x5fc80.c) | `BaseTheme::viewShowDrivingMode` | 基础主题 viewShowDrivingMode 中可见显示图形项。 | 已注释 | — |
 | [0x5fd78](0x5fd78.c) | `BaseTheme::viewHideDrivingMode` | 基础主题 viewHideDrivingMode 中可见隐藏图形项。 | 已注释 | — |
-| [0x5fe70](0x5fe70.c) | `BaseTheme::GetSYSPRO_NAME_AUTOLIGHT` | 功能未能确认；可见对 property\_get、strcmp 的调用。 | 待确认 | — |
-| [0x5ff88](0x5ff88.c) | `BaseTheme::GetBlackLightFromProperty` | 功能未能确认；可见对 property\_get、strlen 的调用。 | 待确认 | — |
-| [0x60048](0x60048.c) | `BaseTheme::SetAutoLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
+| [0x5fe70](0x5fe70.c) | `BaseTheme::GetSYSPRO_NAME_AUTOLIGHT` | BaseTheme::GetSYSPRO\_NAME\_AUTOLIGHT：读取系统属性 persist.sys.autolight，读取失败时用默认值字符串回退并回写属性，读取成功则转为 QString 返回。 | 已确认（静态）、重点复核 | — |
+| [0x5ff88](0x5ff88.c) | `BaseTheme::GetBlackLightFromProperty` | BaseTheme::GetBlackLightFromProperty：读取系统属性 persist.sys.blacklight\_level 并 atoi 为整数；超过 0xff 时返回 -2，否则返回该亮度值。 | 已确认（静态）、重点复核 | — |
+| [0x60048](0x60048.c) | `BaseTheme::SetAutoLight` | BaseTheme::SetAutoLight：查询自动灯光属性，按结果向 als308 的 enable 节点写入 1/0；非自动模式时再读取背光等级写入 backlight\_duty，自动模式时调用 DisplayControl 读取背光等级。 | 已确认（静态）、重点复核 | — |
 | [0x60290](0x60290.c) | `BaseTheme::viewShowLockDialog` | 基础主题 viewShowLockDialog（对话框） 中可见替换标签图像、更新标签文本、显示控件，间接调用目标待核。 | 已注释 | — |
 | [0x60c84](0x60c84.c) | `BaseTheme::viewHideLockDialog` | 基础主题 viewHideLockDialog（对话框） 中可见隐藏控件。 | 已注释 | — |
 | [0x60d98](0x60d98.c) | `BaseTheme::updateSound` | BaseTheme：更新 Sound。 | 已注释 | — |
 | [0x60eec](0x60eec.c) | `BaseTheme::viewShowAutoPoweroff` | 基础主题 viewShowAutoPoweroff（电源） 中可见更新标签文本、显示控件。 | 已注释 | — |
 | [0x610b4](0x610b4.c) | `BaseTheme::viewHideAutoPowerOff` | 基础主题 viewHideAutoPowerOff（电源） 中可见更新标签文本、隐藏控件。 | 已注释 | — |
-| [0x611d0](0x611d0.c) | `BaseTheme::viewShowPairingReqDialog` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x61324](0x61324.c) | `BaseTheme::viewHidePairingReqDialog` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x61428](0x61428.c) | `BaseTheme::acceptPairingReq` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x615d4](0x615d4.c) | `BaseTheme::rejectPairingReq` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x61780](0x61780.c) | `BaseTheme::viewShowFCWLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x61880](0x61880.c) | `BaseTheme::viewHideFCWLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x61980](0x61980.c) | `BaseTheme::viewShowACCLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x61a80](0x61a80.c) | `BaseTheme::viewHideACCLight` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
+| [0x611d0](0x611d0.c) | `BaseTheme::viewShowPairingReqDialog` | BaseTheme::viewShowPairingReqDialog：记录带参数的日志，按需惰性创建 this+0x1b8 的 GeneralDialog，再调用 showBluetoothPairingDialog 显示蓝牙配对请求对话框。 | 已确认（静态）、重点复核 | — |
+| [0x61324](0x61324.c) | `BaseTheme::viewHidePairingReqDialog` | BaseTheme::viewHidePairingReqDialog：记录日志；若配对对话框存在则隐藏并销毁该对话框对象，最后清空 this+0x1b8 指针。 | 已确认（静态）、重点复核 | — |
+| [0x61428](0x61428.c) | `BaseTheme::acceptPairingReq` | BaseTheme::acceptPairingReq：接受蓝牙配对请求——若 this+0x170 的配对地址对象非空，则读取配对请求信息并调用 api\_btphone\_confirm\_btPair 确认配对，随后调用本对象虚表 +0x4fc 的界面回调；为空则仅打印空指针警告日志。 | 已确认（静态）、重点复核 | — |
+| [0x615d4](0x615d4.c) | `BaseTheme::rejectPairingReq` | BaseTheme::rejectPairingReq：拒绝蓝牙配对请求——代码路径与 acceptPairingReq 一致：this+0x170 非空时读取配对请求信息、调用 api\_btphone\_confirm\_btPair 确认并调用虚表 +0x4fc 回调；为空时仅打印空指针日志。 | 已确认（静态）、重点复核 | — |
+| [0x61780](0x61780.c) | `BaseTheme::viewShowFCWLight` | BaseTheme::viewShowFCWLight：输出带时间戳的 "===\|viewShowFCWLight" 调试日志（基类默认空实现，用于显示前碰撞预警灯）。 | 已确认（静态）、重点复核 | — |
+| [0x61880](0x61880.c) | `BaseTheme::viewHideFCWLight` | BaseTheme::viewHideFCWLight：输出带时间戳的 "===\|viewHideFCWLight" 调试日志（基类默认空实现）。 | 已确认（静态）、重点复核 | — |
+| [0x61980](0x61980.c) | `BaseTheme::viewShowACCLight` | BaseTheme::viewShowACCLight：输出带时间戳的 "===\|viewShowACCLight" 调试日志（基类默认空实现，用于显示自适应巡航指示灯）。 | 已确认（静态）、重点复核 | — |
+| [0x61a80](0x61a80.c) | `BaseTheme::viewHideACCLight` | BaseTheme::viewHideACCLight：输出带时间戳的 "===\|viewHideACCLight" 调试日志（基类默认空实现）。 | 已确认（静态）、重点复核 | — |
 | [0x61b80](0x61b80.c) | `BaseTheme::updateACCLightState` | BaseTheme：更新 ACCLightState。 | 已注释 | — |
 | [0x61cdc](0x61cdc.c) | `BaseTheme::viewShowACCStatusLight` | 基础主题 viewShowACCStatusLight 中可见显示图形项。 | 已注释 | — |
 | [0x61df4](0x61df4.c) | `BaseTheme::viewHideACCStatusLight` | 基础主题 viewHideACCStatusLight 中可见隐藏图形项。 | 已注释 | — |
 | [0x61f0c](0x61f0c.c) | `BaseTheme::updateACCStatusLightState` | BaseTheme：更新 ACCStatusLightState。 | 已注释 | — |
-| [0x62124](0x62124.c) | `BaseTheme::viewShowACCFollowCarDistance` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
-| [0x62224](0x62224.c) | `BaseTheme::viewHideACCFollowCarDistance` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。 | 待确认 | — |
+| [0x62124](0x62124.c) | `BaseTheme::viewShowACCFollowCarDistance` | BaseTheme::viewShowACCFollowCarDistance：输出带时间戳的 "===\|viewShowACCFollowDistance" 调试日志（基类默认空实现，用于显示 ACC 跟车距离）。 | 已确认（静态）、重点复核 | — |
+| [0x62224](0x62224.c) | `BaseTheme::viewHideACCFollowCarDistance` | BaseTheme::viewHideACCFollowCarDistance：输出带时间戳的 "===\|viewHideACCFollowDistanceBg" 调试日志（基类默认空实现）。 | 已确认（静态）、重点复核 | — |
 | [0x62324](0x62324.c) | `BaseTheme::updateACCFollowCarDistance` | BaseTheme：更新 ACCFollowCarDistance。 | 已注释 | — |
 | [0x62450](0x62450.c) | `BaseTheme::viewShowTireLight` | 基础主题 viewShowTireLight（轮胎） 中可见显示图形项。 | 已注释 | — |
 | [0x62570](0x62570.c) | `BaseTheme::viewHideTireLight` | 基础主题 viewHideTireLight（轮胎） 中可见隐藏图形项。 | 已注释 | — |
@@ -1804,8 +1804,8 @@
 | [0x63080](0x63080.c) | `DrawRadar::updateRCWState` | DrawRadar：更新 RCWState。 | 已注释 | — |
 | [0x63118](0x63118.c) | `BaseTheme::updateRCWLightState` | BaseTheme：更新 RCWLightState。 | 已注释 | — |
 | [0x63258](0x63258.c) | `BaseWidget::showBlinkLight` | BaseWidget：显示 BlinkLight。 | 已注释 | — |
-| [0x63374](0x63374.c) | `BaseWidget::show4HzBlinkLight` | 功能未能确认；可见对 DAT\_000d077d 执行掩码为 1 的按位异或操作。 | 待确认 | — |
-| [0x633c0](0x633c0.c) | `BaseWidget::show3HzBlinkLight` | 功能未能确认；可见对 DAT\_000d077c 执行掩码为 1 的按位异或操作。 | 待确认 | — |
+| [0x63374](0x63374.c) | `BaseWidget::show4HzBlinkLight` | BaseWidget::show4HzBlinkLight：4Hz 闪烁灯刷新槽——根据 this+0xd4 的闪烁对象模式调用 on/off 虚函数（模式 3/模式 2/其他），并翻转全局闪烁相位 DAT\_000d077d。 | 已确认（静态）、重点复核 | — |
+| [0x633c0](0x633c0.c) | `BaseWidget::show3HzBlinkLight` | BaseWidget::show3HzBlinkLight：3Hz 闪烁灯刷新槽——根据 +0xd4/+0xd8/+0xdc/+0xe0 四个闪烁对象的模式分别调用对应 on/off 虚函数，并翻转全局相位 DAT\_000d077c。 | 已确认（静态）、重点复核 | — |
 | [0x63508](0x63508.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x6350a](0x6350a.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Construct` | 在调用方提供的存储中构造 Qt 元类型实例。 | 已注释 | — |
 | [0x6354a](0x6354a.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<unsigned_char,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
@@ -1818,14 +1818,14 @@
 | [0x63586](0x63586.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStr_IndLight,true>::Construct` | 在调用方提供的存储中构造 Qt 元类型实例。 | 已注释 | — |
 | [0x6359e](0x6359e.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt3,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x635a0](0x635a0.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt3,true>::Construct` | 在调用方提供的存储中构造 Qt 元类型实例。 | 已注释 | — |
-| [0x635b8](0x635b8.c) | `QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::convert` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x63630](0x63630.c) | `QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::convert` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x635b8](0x635b8.c) | `QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::convert` | Qt 元类型转换器：把 std::vector&lt;int&gt; 转换为 QSequentialIterableImpl，填充容器指针、元素类型、迭代器函数表（size/at/begin/end/advance/get/destroy/equal/assign）并返回成功。 | 已确认（静态）、重点复核 | — |
+| [0x63630](0x63630.c) | `QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::convert` | Qt 元类型转换器：把 std::vector&lt;unsigned char&gt; 转换为 QSequentialIterableImpl，填充容器指针、元素类型 0x25、迭代器函数表并返回成功。 | 已确认（静态）、重点复核 | — |
 | [0x636a8](0x636a8.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::equal` | 返回表达式 \*(int \*)\*param\_1 == \*(int \*)\*param\_2 的值。 | 已注释 | — |
 | [0x636b8](0x636b8.c) | `QtMetaTypePrivate::QSequentialIterableImpl::sizeImpl<std::vector<int,std::allocator<int>>>` | 返回表达式 \*(int \*)((int)param\_1 + 4) - \*(int \*)param\_1 &gt;&gt; 2 的值。 | 已注释 | — |
-| [0x636c2](0x636c2.c) | `QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<int,std::allocator<int>>>` | 功能未能确认；可见将 param\_3 写入 this 偏移 8 处的操作。 | 待确认 | — |
+| [0x636c2](0x636c2.c) | `QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<int,std::allocator<int>>>` | QSequentialIterableImpl::getImpl&lt;std::vector&lt;int&gt;&gt;：把容器指针第 0 个字、索引与类型标记组装成 VariantData 写回 this。 | 已确认（静态）、重点复核 | — |
 | [0x636d0](0x636d0.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::equal` | 返回表达式 \*(int \*)\*param\_1 == \*(int \*)\*param\_2 的值。 | 已注释 | — |
 | [0x636e0](0x636e0.c) | `QtMetaTypePrivate::QSequentialIterableImpl::sizeImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 返回表达式 \*(int \*)((int)param\_1 + 4) - \*(int \*)param\_1 的值。 | 已注释 | — |
-| [0x636e8](0x636e8.c) | `QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 功能未能确认；可见将 param\_3 写入 this 偏移 8 处的操作。 | 待确认 | — |
+| [0x636e8](0x636e8.c) | `QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | QSequentialIterableImpl::getImpl&lt;std::vector&lt;unsigned char&gt;&gt;：把容器数据首字、索引与类型标记组装成 VariantData 写回 this。 | 已确认（静态）、重点复核 | — |
 | [0x636f6](0x636f6.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::assign` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x6370c](0x6370c.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::assign` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x63722](0x63722.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<unsigned_char,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
@@ -1836,32 +1836,32 @@
 | [0x63806](0x63806.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<std::vector<int,std::allocator<int>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x63818](0x63818.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x6382a](0x6382a.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
-| [0x63832](0x63832.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::destroy` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x6383c](0x6383c.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
+| [0x63832](0x63832.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::destroy` | IteratorOwner&lt;\_\_normal\_iterator&lt;int const\*&gt;&gt;::destroy：若迭代器指针非空则调用 operator\_delete 释放。 | 已确认（静态）、重点复核 | — |
+| [0x6383c](0x6383c.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy` | IteratorOwner&lt;\_\_normal\_iterator&lt;unsigned char const\*&gt;&gt;::destroy：若迭代器指针非空则调用 operator\_delete 释放。 | 已确认（静态）、重点复核 | — |
 | [0x63846](0x63846.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<unsigned_char,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x6384e](0x6384e.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt2,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x63856](0x63856.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt1,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x6385e](0x6385e.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStr_IndLight,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x63866](0x63866.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<_tStrInfo_SetIt3,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
-| [0x6386e](0x6386e.c) | `FUN_0006386e` | 功能未能确认；可见对 clock\_gettime 的调用。 | 待确认 | — |
-| [0x63888](0x63888.c) | `FUN_00063888` | 功能未能确认；可见对 std::\_\_throw\_bad\_alloc 的调用。 | 待确认 | — |
-| [0x6389e](0x6389e.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x000638ce） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0x638fa](0x638fa.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(bool),QtPrivate::List<bool>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006392e） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x6386e](0x6386e.c) | `FUN_0006386e` | 读取 CLOCK\_MONOTONIC\_RAW（时钟 id=7）时间到 timespec；失败时把 tv\_sec/tv\_nsec 置为 -1。 | 已确认（静态）、重点复核 | — |
+| [0x63888](0x63888.c) | `FUN_00063888` | 分配 n 个 4 字节元素的内存（n&lt;&lt;2）；若元素数超过 0x1fffffff 则触发 std::\_\_throw\_bad\_alloc。 | 已确认（静态）、重点复核 | — |
+| [0x6389e](0x6389e.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000638ce） 原始 ELF Thumb 线性反汇编可达警告点 0x638ce，Qt 槽分发器 impl 尾部为 it mi；ldrmi r2, \[r2, r4\]；pop {r4, r5}；it mi；ldrmi r3, \[r2, r3\]；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。 |
+| [0x638fa](0x638fa.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(bool),QtPrivate::List<bool>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0006392e） 原始 ELF Thumb 线性反汇编可达警告点 0x6392e，Qt 槽分发器 impl 尾部为 itt mi；ldrmi r2, \[r2, r5\]；ldrmi r4, \[r2, r4\]；mov r3, r4；pop {r4, r5}；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。 |
 | [0x6395a](0x6395a.c) | `FUN_0006395a` | 将 \*param\_1 + param\_2 \* 4 写入 \*param\_1。 | 已注释 | — |
 | [0x63964](0x63964.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::advance` | 将调用转交给 FUN\_0006395a。 | 已注释 | — |
-| [0x6396a](0x6396a.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>` | 功能未能确认；函数体调用了 FUN\_0006395a。 | 待确认 | — |
+| [0x6396a](0x6396a.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>` | QSequentialIterableImpl::atImpl&lt;std::vector&lt;int&gt;&gt;：取容器首地址与索引，调用 FUN\_0006395a 计算该元素的指针并返回。 | 已确认（静态）、重点复核 | — |
 | [0x6397e](0x6397e.c) | `FUN_0006397e` | 将 \*param\_1 + param\_2 写入 \*param\_1。 | 已注释 | — |
 | [0x63986](0x63986.c) | `QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::advance` | 将调用转交给 FUN\_0006397e。 | 已注释 | — |
-| [0x6398c](0x6398c.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 功能未能确认；函数体调用了 FUN\_0006397e。 | 待确认 | — |
+| [0x6398c](0x6398c.c) | `QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | QSequentialIterableImpl::atImpl&lt;std::vector&lt;unsigned char&gt;&gt;：取容器首地址与索引，调用 FUN\_0006397e 计算该元素的指针并返回。 | 已确认（静态）、重点复核 | — |
 | [0x639a0](0x639a0.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToBeginImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x639b2](0x639b2.c) | `QtMetaTypePrivate::QSequentialIterableImpl::moveToBeginImpl<std::vector<int,std::allocator<int>>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x639c4](0x639c4.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
 | [0x63a10](0x63a10.c) | `QByteArray::reserve` | QByteArray：预留存储容量。 | 已注释 | — |
-| [0x63a4c](0x63a4c.c) | `QString::fromLocal8Bit` | 功能未能确认；可见对 strlen、QString::fromLocal8Bit\_helper 的调用。 | 待确认 | — |
-| [0x63a6c](0x63a6c.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x63a80](0x63a80.c) | `BaseWidget::ABS_close_show` | 功能未能确认；仪表主控件 ABS\_close\_show 中可见停止定时器，间接调用目标待核。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063aae） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
-| [0x63ab0](0x63ab0.c) | `BaseWidget::refresh_speed` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00063b22） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x63c7c](0x63c7c.c) | `BaseWidget::viewShowPasswordUi` | 功能未能确认；可见对 QVariant 的调用。 | 待确认 | — |
+| [0x63a4c](0x63a4c.c) | `QString::fromLocal8Bit` | QString::fromLocal8Bit：传入 C 字符串且长度 -1 时先 strlen 求长，再调用 fromLocal8Bit\_helper 按本地 8 位编码构造 QString。 | 已确认（静态）、重点复核 | — |
+| [0x63a6c](0x63a6c.c) | `QDebug::operator<<` | QDebug::operator&lt;&lt;(long)：对当前 QTextStream 输出 long 值，再调用 maybeSpace 补空格分隔。 | 已确认（静态）、重点复核 | — |
+| [0x63a80](0x63a80.c) | `BaseWidget::ABS_close_show` | BaseWidget::ABS\_close\_show：查询 ConfigWord 标志位 0x20，若未置位则调用仪表对象虚表 +0x2ac 槽并返回；否则调用 +0x2a8 槽传 1 后停止定时器。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00063aae） 原始 ELF Thumb 线性反汇编可达警告点 0x63aae，尾部为 ldr r0, \[r4, #0x6c\]；pop.w {r4, lr}；b.w #0x47244；pop.w {r4, lr}；ldr.w r3, \[r3, #0x2ac\]；bx r3；经对象虚表槽 +0x2ac间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
+| [0x63ab0](0x63ab0.c) | `BaseWidget::refresh_speed` | BaseWidget::refresh\_speed：把 this+0x1c0 的速度原始值按 ConfigWord 单位配置（字节+0xb 的 0x1f&gt;&gt;3）分三种量程换算取整，可选按 0.621 转为英里并向上取整，再经仪表对象虚表 +0x194 输出速度。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00063b22） 原始 ELF Thumb 线性反汇编可达警告点 0x63b22，尾部为 vmov r1, s0；ldr r0, \[r4, #0x44\]；ldr r3, \[r0\]；ldr.w r3, \[r3, #0x194\]；pop.w {r4, r5, r6, lr}；bx r3；经对象虚表槽 +0x194间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
+| [0x63c7c](0x63c7c.c) | `BaseWidget::viewShowPasswordUi` | BaseWidget::viewShowPasswordUi：对传入控件调用虚表 +200 槽传入页面标识 6 与 QVariant 参数，并把控件 +0x198 成员置为 6。 | 已确认（静态）、重点复核 | — |
 | [0x63cb4](0x63cb4.c) | `BaseWidget::initSignals` | BaseWidget：初始化 Signals。 | 已注释 | — |
 | [0x63f00](0x63f00.c) | `BaseWidget::initAteTest` | BaseWidget：初始化 AteTest。 | 已注释 | — |
 | [0x63f58](0x63f58.c) | `BaseWidget::cfmotoRideShow` | 仪表主控件 cfmotoRideShow 中可见显示控件。 | 已注释 | — |
@@ -1870,31 +1870,31 @@
 | [0x63f7c](0x63f7c.c) | `BaseWidget::button_click_fn` | 仪表主控件 button\_click\_fn 中可见显示控件。 | 已注释 | — |
 | [0x63fae](0x63fae.c) | `BaseWidget::isInterceptClick` | BaseWidget：判断是否为 InterceptClick。 | 已注释 | — |
 | [0x63fb4](0x63fb4.c) | `BaseWidget::isMusicPlayOrCall` | BaseWidget：判断是否为 MusicPlayOrCall。 | 已注释 | — |
-| [0x63fd4](0x63fd4.c) | `BaseWidget::app_phone_level` | 通过表中偏移 0x128 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00063fdc） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x63fd4](0x63fd4.c) | `BaseWidget::app_phone_level` | 通过表中偏移 0x128 处的函数指针转发调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00063fdc） 原始 ELF Thumb 线性反汇编可达警告点 0x63fdc，尾部为 ldr r0, \[r0, #0x44\]；ldr r3, \[r0\]；ldr.w r3, \[r3, #0x128\]；bx r3；经对象虚表槽 +0x128间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
 | [0x63fde](0x63fde.c) | `BaseWidget::app_phone_signal` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x63fe0](0x63fe0.c) | `BaseWidget::appCallidle` | 通过表中偏移 0x124 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00063fe8） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
-| [0x63fea](0x63fea.c) | `BaseWidget::app_helmet_1_level` | 通过表中偏移 0x134 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00063ff2） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
-| [0x63ff4](0x63ff4.c) | `BaseWidget::app_helmet_1_status` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064004） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
-| [0x64006](0x64006.c) | `BaseWidget::app_helmet_2_level` | 通过表中偏移 0x140 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006400e） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
-| [0x64010](0x64010.c) | `BaseWidget::app_helmet_2_status` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064020） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x63fe0](0x63fe0.c) | `BaseWidget::appCallidle` | 通过表中偏移 0x124 处的函数指针转发调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00063fe8） 原始 ELF Thumb 线性反汇编可达警告点 0x63fe8，尾部为 ldr r0, \[r0, #0x44\]；ldr r3, \[r0\]；ldr.w r3, \[r3, #0x124\]；bx r3；经对象虚表槽 +0x124间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
+| [0x63fea](0x63fea.c) | `BaseWidget::app_helmet_1_level` | 通过表中偏移 0x134 处的函数指针转发调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00063ff2） 原始 ELF Thumb 线性反汇编可达警告点 0x63ff2，尾部为 ldr r0, \[r0, #0x44\]；ldr r3, \[r0\]；ldr.w r3, \[r3, #0x134\]；bx r3；经对象虚表槽 +0x134间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
+| [0x63ff4](0x63ff4.c) | `BaseWidget::app_helmet_1_status` | BaseWidget::app\_helmet\_1\_status：头盔 1 状态联动——参数为 1 时调用仪表对象虚表 +0x138 槽，否则调用 +0x13c 槽。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00064004） 原始 ELF Thumb 线性反汇编可达警告点 0x64004，尾部为 cmp r1, #1；ldr r3, \[r0\]；ite eq；ldreq.w r3, \[r3, #0x138\]；ldrne.w r3, \[r3, #0x13c\]；bx r3；经对象虚表槽 +0x138间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
+| [0x64006](0x64006.c) | `BaseWidget::app_helmet_2_level` | 通过表中偏移 0x140 处的函数指针转发调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0006400e） 原始 ELF Thumb 线性反汇编可达警告点 0x6400e，尾部为 ldr r0, \[r0, #0x44\]；ldr r3, \[r0\]；ldr.w r3, \[r3, #0x140\]；bx r3；经对象虚表槽 +0x140间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
+| [0x64010](0x64010.c) | `BaseWidget::app_helmet_2_status` | BaseWidget::app\_helmet\_2\_status：头盔 2 状态联动——参数为 1 时调用仪表对象虚表 +0x138 槽，否则调用 +0x13c 槽。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00064020） 原始 ELF Thumb 线性反汇编可达警告点 0x64020，尾部为 cmp r1, #1；ldr r3, \[r0\]；ite eq；ldreq.w r3, \[r3, #0x138\]；ldrne.w r3, \[r3, #0x13c\]；bx r3；经对象虚表槽 +0x138间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
 | [0x64022](0x64022.c) | `BaseWidget::slots_setItem2_data` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x6402e](0x6402e.c) | `BaseWidget::slots_setItem3_data` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0006404a） .text Thumb，入口 sub sp, #0x10。核对间接跳转目标及返回寄存器 |
-| [0x6404c](0x6404c.c) | `BaseWidget::signal_indLight` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064070） .text Thumb，入口 sub sp, #0x10。核对间接跳转目标及返回寄存器 |
-| [0x64086](0x64086.c) | `BaseWidget::update_rpm_data` | BaseWidget：更新 rpm\_data。 | 已注释 | unresolved 跳转目标未完全恢复（0x000640fa、0x000640e4） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0x6402e](0x6402e.c) | `BaseWidget::slots_setItem3_data` | BaseWidget::slots\_setItem3\_data：取信号参数 param\_3 的第 2 个字节（&gt;&gt;8），据此调用仪表对象虚表 +0x228 槽设置第三项数据显示。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0006404a） 原始 ELF Thumb 线性反汇编可达警告点 0x6404a，尾部为 ldr r3, \[r0\]；ldrb.w r1, \[sp, #0xd\]；ldr r4, \[sp\], #4；ldr.w r3, \[r3, #0x228\]；add sp, #0x10；bx r3；经对象虚表槽 +0x228间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
+| [0x6404c](0x6404c.c) | `BaseWidget::signal_indLight` | BaseWidget::signal\_indLight：按转向/指示灯光信号参数的高字节判定——(b&amp;3)==1 调用仪表虚表 +0x288 槽，否则若 0x300 位非零直接返回，其余调用 +0x28c 槽。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00064070） 原始 ELF Thumb 线性反汇编可达警告点 0x64070，尾部为 ldr r0, \[r0, #0x44\]；ldr r3, \[r0\]；ldr.w r3, \[r3, #0x288\]；ldr r4, \[sp\], #4；add sp, #0x10；bx r3；经对象虚表槽 +0x288间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
+| [0x64086](0x64086.c) | `BaseWidget::update_rpm_data` | BaseWidget：更新 rpm\_data。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000640fa、0x000640e4） 原始 ELF Thumb 线性反汇编可达警告点 0x640e4，尾部为 ldr r0, \[r4, #0x44\]；ldr r3, \[r0\]；ldr.w r3, \[r3, #0x2e4\]；add sp, #0x14；pop.w {r4, r5, lr}；bx r3；经对象虚表槽 +0x2e4间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
 | [0x64100](0x64100.c) | `BaseWidget::get_damping` | BaseWidget：读取 damping。 | 已注释 | — |
 | [0x641a4](0x641a4.c) | `BaseWidget::get_rpm` | BaseWidget：读取 rpm。 | 已注释 | — |
-| [0x641c0](0x641c0.c) | `BaseWidget::refresh_rpm` | 功能未能确认；可见对 get\_damping、get\_rpm 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00064230） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x641c0](0x641c0.c) | `BaseWidget::refresh_rpm` | BaseWidget::refresh\_rpm：以 this+0x1bc 的非负转速值经 get\_damping/get\_rpm 计算当前转速并缓存到 DAT\_000d0764，依据挡位/阈值/车辆信息标志决定 +0xc8 状态（0 或 2）并调用仪表虚表 +0x27c 或直接经 +0x18c 显示转速。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00064230） 原始 ELF Thumb 线性反汇编可达警告点 0x64230，尾部为 mov r1, r5；ldr r3, \[r0\]；ldr.w r3, \[r3, #0x18c\]；add sp, #0x30；pop.w {r4, r5, r6, lr}；bx r3；经对象虚表槽 +0x18c间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
 | [0x6424c](0x6424c.c) | `BaseWidget::update_360_camera_info` | BaseWidget：更新 360\_camera\_info。 | 已注释 | — |
-| [0x642cc](0x642cc.c) | `BaseWidget::update_app_iconId_FaultIPK` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000642dc） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
-| [0x642de](0x642de.c) | `BaseWidget::update_side_stand` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000642ee） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
-| [0x642f0](0x642f0.c) | `BaseWidget::update_OFF_ROAD_show` | BaseWidget：更新 OFF\_ROAD\_show。 | 已注释 | unresolved 跳转目标未完全恢复（0x0006433c） .text Thumb，入口 cmp r1, #1。核对间接跳转目标及返回寄存器 |
-| [0x64340](0x64340.c) | `BaseWidget::update_fuel` | BaseWidget：更新 fuel。 | 已注释 | unresolved 跳转目标未完全恢复（0x00064376） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x642cc](0x642cc.c) | `BaseWidget::update_app_iconId_FaultIPK` | BaseWidget::update\_app\_iconId\_FaultIPK：故障图标更新——参数为 1 时调用仪表对象虚表 +0x280 槽，否则调用 +0x284 槽。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000642dc） 原始 ELF Thumb 线性反汇编可达警告点 0x642dc，尾部为 cmp r1, #1；ldr r3, \[r0\]；ite eq；ldreq.w r3, \[r3, #0x280\]；ldrne.w r3, \[r3, #0x284\]；bx r3；经对象虚表槽 +0x280间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
+| [0x642de](0x642de.c) | `BaseWidget::update_side_stand` | BaseWidget::update\_side\_stand：脚撑状态更新——参数为 1 时调用仪表对象虚表 +0x298 槽，否则调用 +0x29c 槽。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000642ee） 原始 ELF Thumb 线性反汇编可达警告点 0x642ee，尾部为 cmp r1, #1；ldr r3, \[r0\]；ite eq；ldreq.w r3, \[r3, #0x298\]；ldrne.w r3, \[r3, #0x29c\]；bx r3；经对象虚表槽 +0x298间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
+| [0x642f0](0x642f0.c) | `BaseWidget::update_OFF_ROAD_show` | BaseWidget：更新 OFF\_ROAD\_show。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0006433c） 原始 ELF Thumb 线性反汇编可达警告点 0x6433c，尾部为 blx r3；ldr r0, \[r4, #0x44\]；pop.w {r4, lr}；ldr r3, \[r0\]；ldr.w r3, \[r3, #0x2ac\]；bx r3；经对象虚表槽 +0x2ac间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
+| [0x64340](0x64340.c) | `BaseWidget::update_fuel` | BaseWidget：更新 fuel。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00064376） 原始 ELF Thumb 线性反汇编可达警告点 0x64376，尾部为 ldr r0, \[r4, #0x44\]；mov r1, r5；pop.w {r4, r5, r6, lr}；ldr r3, \[r0\]；ldr.w r3, \[r3, #0x188\]；bx r3；经对象虚表槽 +0x188间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
 | [0x64382](0x64382.c) | `BaseWidget::initMenu` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x64384](0x64384.c) | `BaseWidget::slots_lamp_downhill` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x64386](0x64386.c) | `BaseWidget::slots_keyUpLong` | 仪表主控件 slots\_keyUpLong 中可见停止定时器、启动定时器。 | 已注释 | — |
 | [0x643b8](0x643b8.c) | `BaseWidget::slots_keyDownLong` | 仪表主控件 slots\_keyDownLong 中可见停止定时器、启动定时器。 | 已注释 | — |
 | [0x643ec](0x643ec.c) | `BaseWidget::slots_get_bike_type` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x643ee](0x643ee.c) | `BaseWidget::slots_auto_light` | 通过表中偏移 0x46c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000643f6） .text Thumb，入口 ldr r0, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x643ee](0x643ee.c) | `BaseWidget::slots_auto_light` | 通过表中偏移 0x46c 处的函数指针转发调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000643f6） 原始 ELF Thumb 线性反汇编可达警告点 0x643f6，尾部为 ldr r0, \[r0, #0x44\]；ldr r3, \[r0\]；ldr.w r3, \[r3, #0x46c\]；bx r3；经对象虚表槽 +0x46c间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
 | [0x643f8](0x643f8.c) | `BaseWidget::closeAteScreenColor` | BaseWidget：关闭 AteScreenColor。 | 已注释 | — |
 | [0x64404](0x64404.c) | `BaseWidget::getPropertyTireisLearn` | BaseWidget：读取 PropertyTireisLearn。 | 已注释 | — |
 | [0x6445c](0x6445c.c) | `std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
@@ -1907,20 +1907,20 @@
 | [0x6475c](0x6475c.c) | `QObject::connect<void(Api_BtPhone::*)(),void(BaseWidget::*)()>` | 连接 Qt 信号与接收端。 | 已注释 | — |
 | [0x647b8](0x647b8.c) | `BaseWidget::initBt` | BaseWidget：初始化 Bt。 | 已注释 | — |
 | [0x64ce8](0x64ce8.c) | `std::vector<int,std::allocator<int>>::at` | vector：按位置访问元素。 | 已注释 | — |
-| [0x64d0c](0x64d0c.c) | `operator+` | 功能未能确认；可见对 QString::fromUtf8、QString::append 的调用。 | 待确认 | — |
-| [0x64d32](0x64d32.c) | `BaseWidget::appCallComing` | 功能未能确认；可见对 QtPrivate::RefCount::ref、QString 的调用。 | 待确认 | — |
-| [0x64d82](0x64d82.c) | `BaseWidget::appCallprogress` | 功能未能确认；可见对 QtPrivate::RefCount::ref、QString 的调用。 | 待确认 | — |
-| [0x64dd2](0x64dd2.c) | `BaseWidget::appOutGoing` | 功能未能确认；可见对 QtPrivate::RefCount::ref、QString 的调用。 | 待确认 | — |
+| [0x64d0c](0x64d0c.c) | `operator+` | operator+(char const\*, QString const&amp;)：以 C 字符串构造 QString 后追加右侧 QString，返回拼接结果。 | 已确认（静态）、重点复核 | — |
+| [0x64d32](0x64d32.c) | `BaseWidget::appCallComing` | BaseWidget::appCallComing：将来电的两个 QString 参数各自增加引用计数后，经仪表对象虚表 +0x118 槽转交来电信息，随后析构临时 QString。 | 已确认（静态）、重点复核 | — |
+| [0x64d82](0x64d82.c) | `BaseWidget::appCallprogress` | BaseWidget::appCallprogress：将通话进程的两个 QString 参数引用后，经仪表对象虚表 +0x120 槽转交通话状态信息。 | 已确认（静态）、重点复核 | — |
+| [0x64dd2](0x64dd2.c) | `BaseWidget::appOutGoing` | BaseWidget::appOutGoing：将去电的两个 QString 参数引用后，经仪表对象虚表 +0x11c 槽转交去电信息。 | 已确认（静态）、重点复核 | — |
 | [0x64e22](0x64e22.c) | `QString::append` | QString：在末尾追加内容。 | 已注释 | — |
 | [0x64e54](0x64e54.c) | `BaseWidget::initLanguage` | BaseWidget：初始化 语言。 | 已注释 | — |
-| [0x64efc](0x64efc.c) | `BaseWidget::refreshBleTirePressure` | 功能未能确认；可见对 ConfigWord::GetInstance、getPropertyTireisLearn 的调用。 | 待确认 | — |
-| [0x651cc](0x651cc.c) | `BaseWidget::refreshBleTireTemperature` | 功能未能确认；可见对 ConfigWord::GetInstance、getPropertyTireisLearn 的调用。 | 待确认 | — |
+| [0x64efc](0x64efc.c) | `BaseWidget::refreshBleTirePressure` | BaseWidget::refreshBleTirePressure：刷新 BLE 胎压显示——按 ConfigWord 字节+0xc 高位模式及胎压学习标志判断数据有效性，把原始 kPa 值(0.01 精度)四舍五入并为 bar/psi/整数格式，无效显示 "--"，最后按前后轮调用仪表虚表 +0x14c/+0x150 槽更新文本与报警标志。 | 已确认（静态）、重点复核 | — |
+| [0x651cc](0x651cc.c) | `BaseWidget::refreshBleTireTemperature` | BaseWidget::refreshBleTireTemperature：刷新 BLE 胎温显示——按 ConfigWord 模式与胎温标志校验数据，0xff 显示 "--"，否则按成员 +0x114 选择摄氏/华氏(swap::C\_to\_F) 数值转字符串，并调用仪表虚表 +0x158/+0x15c 槽更新温度文本及报警字节。 | 已确认（静态）、重点复核 | — |
 | [0x65374](0x65374.c) | `BaseWidget::update_cvt_temp` | BaseWidget：更新 cvt\_temp。 | 已注释 | — |
 | [0x65484](0x65484.c) | `BaseWidget::update_water_temperature_data` | BaseWidget：更新 water\_temperature\_data。 | 已注释 | — |
 | [0x655c4](0x655c4.c) | `_sTypeInfo_BtDevice::~_sTypeInfo_BtDevice` | 析构 \_sTypeInfo\_BtDevice 对象。 | 已注释 | — |
 | [0x655fa](0x655fa.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(_BTAddr,QString,QString),QtPrivate::List<_BTAddr,QString,QString>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | — |
-| [0x656a0](0x656a0.c) | `FUN_000656a0` | 功能未能确认；可见对 QtPrivate::RefCount::ref、QString::fromUtf8 的调用。 | 待确认 | — |
-| [0x656e8](0x656e8.c) | `BaseWidget::arrayToQString` | 功能未能确认；可见对 QByteArray::QByteArray、QString::fromLocal8Bit 的调用。 | 待确认 | — |
+| [0x656a0](0x656a0.c) | `FUN_000656a0` | 构造 QString：以共享数据 param\_2 初始化并增加 RefCount 引用，然后把 UTF-8 常量 "\\n" 追加到字符串末尾（析构临时串）。 | 已确认（静态）、重点复核 | — |
+| [0x656e8](0x656e8.c) | `BaseWidget::arrayToQString` | BaseWidget::arrayToQString：把指定长度的 char 字节数组拷贝为 QByteArray，取其数据指针在首个 NUL 或长度处截断，再经 QString::fromLocal8Bit 转为 QString；数组为空或长度&lt;1 时返回空串。 | 已确认（静态）、重点复核 | — |
 | [0x65748](0x65748.c) | `QMetaTypeId<QtMetaTypePrivate::QSequentialIterableImpl>::qt_metatype_id` | 按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。 | 已注释 | — |
 | [0x657d4](0x657d4.c) | `WifiControl::WifiStaInfo::~WifiStaInfo` | 析构 WifiStaInfo 对象。 | 已注释 | — |
 | [0x6582e](0x6582e.c) | `QList<int>::~QList` | 析构 QList 对象。 | 已注释 | — |
@@ -1936,7 +1936,7 @@
 | [0x66168](0x66168.c) | `BaseWidget::update_TRIP2_AVERAGE_SPD` | BaseWidget：更新 TRIP2\_AVERAGE\_SPD。 | 已注释 | — |
 | [0x6627c](0x6627c.c) | `BaseWidget::update_Optional_information_voltage` | BaseWidget：更新 Optional\_information\_voltage。 | 已注释 | — |
 | [0x66410](0x66410.c) | `BaseWidget::update_instantaneous_fuel_2Hz` | BaseWidget：更新 instantaneous\_fuel\_2Hz。 | 已注释 | — |
-| [0x6656c](0x6656c.c) | `FUN_0006656c` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x6656c](0x6656c.c) | `FUN_0006656c` | QSharedPointer 控制块释放实例：弱引用计数归零时执行 deleter，强引用计数归零时 operator\_delete 控制块。 | 已确认（静态）、重点复核 | — |
 | [0x66592](0x66592.c) | `QSharedPointer<DashClustorPlugin>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x665a2](0x665a2.c) | `QSharedPointer<DashClustorModule>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x665b2](0x665b2.c) | `std::_Vector_base<int,std::allocator<int>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
@@ -1945,16 +1945,16 @@
 | [0x665dc](0x665dc.c) | `QList<BtPhoneHistoryRecord>::node_copy` | 调用 operator\_new 分配对象存储空间；调用 memcpy 复制指定字节数的内存。 | 已注释 | — |
 | [0x6662e](0x6662e.c) | `QList<BtPhoneHistoryRecord>::QList` | 构造 QList 对象。 | 已注释 | — |
 | [0x66688](0x66688.c) | `QtPrivate::QSlotObject<void(BaseWidget::*)(QList<BtPhoneHistoryRecord>),QtPrivate::List<QList<BtPhoneHistoryRecord>>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | — |
-| [0x66704](0x66704.c) | `qSharedPointerDynamicCast<DashClustorPlugin,spappframework::Module>` | 功能未能确认；可见对 \_\_dynamic\_cast、ExclusiveAccess 的调用。 | 待确认 | — |
+| [0x66704](0x66704.c) | `qSharedPointerDynamicCast<DashClustorPlugin,spappframework::Module>` | qSharedPointerDynamicCast&lt;DashClustorPlugin,spappframework::Module&gt;：对输入智能指针执行 \_\_dynamic\_cast 类型转换，成功时原子增加 QObject 的引用计数并组装返回的 QSharedPointer，失败或引用计数为空时返回空，并释放被替换的旧控制块。 | 已确认（静态）、重点复核 | — |
 | [0x667ac](0x667ac.c) | `std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::_M_create_storage` | \_Vector\_base：创建内部存储。 | 已注释 | — |
 | [0x667d0](0x667d0.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::vector` | 构造 vector 对象。 | 已注释 | — |
 | [0x66804](0x66804.c) | `QtPrivate::ValueTypeIsMetaType<std::vector<int,std::allocator<int>>,true>::registerConverter` | ValueTypeIsMetaType：注册 Converter。 | 已注释 | — |
 | [0x6688c](0x6688c.c) | `qRegisterNormalizedMetaType<std::vector<int,std::allocator<int>>>` | 按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。 | 已注释 | — |
-| [0x6690c](0x6690c.c) | `QMetaTypeId<std::vector<int,std::allocator<int>>>::qt_metatype_id` | 功能未能确认；可见对 qt\_metatype\_id、QMetaType::typeName 的调用。 | 待确认 | — |
+| [0x6690c](0x6690c.c) | `QMetaTypeId<std::vector<int,std::allocator<int>>>::qt_metatype_id` | QMetaTypeId&lt;std::vector&lt;int&gt;&gt;::qt\_metatype\_id：单次初始化并缓存 std::vector&lt;int&gt; 的元类型 id——拼装含 int 类型名的规范名字节串，调用 qRegisterNormalizedMetaType 注册并存储，内存屏障后返回。 | 已确认（静态）、重点复核 | — |
 | [0x669b8](0x669b8.c) | `QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::~ConverterFunctor` | 析构 ConverterFunctor 对象。 | 已注释 | — |
 | [0x669d4](0x669d4.c) | `QtPrivate::ValueTypeIsMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::registerConverter` | ValueTypeIsMetaType：注册 Converter。 | 已注释 | — |
 | [0x66a5c](0x66a5c.c) | `qRegisterNormalizedMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>>` | 按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。 | 已注释 | — |
-| [0x66adc](0x66adc.c) | `QMetaTypeId<std::vector<unsigned_char,std::allocator<unsigned_char>>>::qt_metatype_id` | 功能未能确认；可见对 qt\_metatype\_id、QMetaType::typeName 的调用。 | 待确认 | — |
+| [0x66adc](0x66adc.c) | `QMetaTypeId<std::vector<unsigned_char,std::allocator<unsigned_char>>>::qt_metatype_id` | QMetaTypeId&lt;std::vector&lt;unsigned char&gt;&gt;::qt\_metatype\_id：单次初始化并缓存 std::vector&lt;unsigned char&gt; 的元类型 id——拼装含 uchar 类型名的规范名字节串并注册。 | 已确认（静态）、重点复核 | — |
 | [0x66b88](0x66b88.c) | `QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::~ConverterFunctor` | 析构 ConverterFunctor 对象。 | 已注释 | — |
 | [0x66ba2](0x66ba2.c) | `std::_Vector_base<int,std::allocator<int>>::_M_create_storage` | \_Vector\_base：创建内部存储。 | 已注释 | — |
 | [0x66bbc](0x66bbc.c) | `std::__copy_move<false,true,std::random_access_iterator_tag>::__copy_m<int>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
@@ -1971,7 +1971,7 @@
 | [0x670c2](0x670c2.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::vector` | 构造 vector 对象。 | 已注释 | — |
 | [0x670ea](0x670ea.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Construct` | 在调用方提供的存储中构造 Qt 元类型实例。 | 已注释 | — |
 | [0x67100](0x67100.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
-| [0x67130](0x67130.c) | `BaseWidget::slot_BLEpopupTimeout` | 功能未能确认；可见对 vector、BLE\_SIGNAL\_TIRE\_FAULT\_POPUP 的调用。 | 待确认 | — |
+| [0x67130](0x67130.c) | `BaseWidget::slot_BLEpopupTimeout` | BaseWidget::slot\_BLEpopupTimeout：复制 this+300 处的 vector&lt;unsigned char&gt; 为局部副本，调用 BLE\_SIGNAL\_TIRE\_FAULT\_POPUP(this, vec) 弹出胎压故障提示，随后析构副本。 | 已确认（静态）、重点复核 | — |
 | [0x67160](0x67160.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::vector` | 构造 vector 对象。 | 已注释 | — |
 | [0x671b8](0x671b8.c) | `BaseWidget::~BaseWidget` | 析构 BaseWidget 对象。 | 已注释 | — |
 | [0x67244](0x67244.c) | `BaseWidget::~BaseWidget` | 析构 BaseWidget 对象。 | 已注释 | — |
@@ -1983,40 +1983,40 @@
 | [0x68d20](0x68d20.c) | `BaseWidget::slots_init_ate` | 仪表主控件 slots\_init\_ate 中可见停止定时器、建立信号连接，间接调用目标待核。 | 已注释 | — |
 | [0x690b0](0x690b0.c) | `BaseWidget::app_key_up` | 仪表主控件 app\_key\_up 中可见停止定时器、启动定时器。 | 已注释 | — |
 | [0x691dc](0x691dc.c) | `BaseWidget::app_key_down` | 仪表主控件 app\_key\_down 中可见停止定时器、启动定时器。 | 已注释 | — |
-| [0x69308](0x69308.c) | `BaseWidget::app_key_right` | 功能未能确认；仪表主控件 app\_key\_right 中可见启动定时器。 | 待确认 | — |
-| [0x69414](0x69414.c) | `BaseWidget::app_key_left` | 功能未能确认；仪表主控件 app\_key\_left 中可见启动定时器。 | 待确认 | — |
-| [0x69520](0x69520.c) | `BaseWidget::app_key_fn` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
+| [0x69308](0x69308.c) | `BaseWidget::app_key_right` | BaseWidget::app\_key\_right：右键按下处理——启动 this+0x94、this+0xa8 两个 QTimer，并打印带时间戳的 app\_key\_right 调试日志。 | 已确认（静态）、重点复核 | — |
+| [0x69414](0x69414.c) | `BaseWidget::app_key_left` | BaseWidget::app\_key\_left：左键按下处理——启动 this+0x98、this+0xac 两个 QTimer，并打印带时间戳的 app\_key\_left 调试日志。 | 已确认（静态）、重点复核 | — |
+| [0x69520](0x69520.c) | `BaseWidget::app_key_fn` | BaseWidget::app\_key\_fn：FN 键处理——仅打印带时间戳的 app\_key\_fn 调试日志（无其他业务动作）。 | 已确认（静态）、重点复核 | — |
 | [0x69610](0x69610.c) | `BaseWidget::app_key_ota` | 仪表主控件 app\_key\_ota 中可见显示控件，间接调用目标待核。 | 已注释 | — |
 | [0x69808](0x69808.c) | `BaseWidget::app_key_960` | 仪表主控件 app\_key\_960 中可见显示控件。 | 已注释 | — |
 | [0x69b60](0x69b60.c) | `BaseWidget::app_close_OTA960` | 仪表主控件 app\_close\_OTA960（升级） 中可见隐藏控件。 | 已注释 | — |
-| [0x69c78](0x69c78.c) | `BaseWidget::app_keyFnLong` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x69d70](0x69d70.c) | `BaseWidget::app_keyUpLong10s` | 功能未能确认；仪表主控件 app\_keyUpLong10s 中可见停止定时器。 | 待确认 | — |
-| [0x69e70](0x69e70.c) | `BaseWidget::app_keyDoLong10s` | 功能未能确认；仪表主控件 app\_keyDoLong10s 中可见停止定时器。 | 待确认 | — |
-| [0x69f70](0x69f70.c) | `BaseWidget::app_keyEnLong10s` | 功能未能确认；仪表主控件 app\_keyEnLong10s 中可见停止定时器。 | 待确认 | — |
-| [0x6a07c](0x6a07c.c) | `BaseWidget::app_keyReLong10s` | 功能未能确认；仪表主控件 app\_keyReLong10s 中可见停止定时器。 | 待确认 | — |
-| [0x6a17c](0x6a17c.c) | `BaseWidget::app_keyFnLong10s` | 功能未能确认；仪表主控件 app\_keyFnLong10s 中可见停止定时器。 | 待确认 | — |
+| [0x69c78](0x69c78.c) | `BaseWidget::app_keyFnLong` | BaseWidget::app\_keyFnLong：FN 键长按处理——仅打印带时间戳的调试日志，并输出 "keylong03s: 14"。 | 已确认（静态）、重点复核 | — |
+| [0x69d70](0x69d70.c) | `BaseWidget::app_keyUpLong10s` | BaseWidget::app\_keyUpLong10s：上键长按 10 秒处理——打印带时间戳的调试日志（含 "keylong10s: 10"）后停止定时器。 | 已确认（静态）、重点复核 | — |
+| [0x69e70](0x69e70.c) | `BaseWidget::app_keyDoLong10s` | BaseWidget::app\_keyDoLong10s：下键长按 10 秒处理——打印带时间戳的调试日志（含 "keylong10s: 11"）后停止定时器。 | 已确认（静态）、重点复核 | — |
+| [0x69f70](0x69f70.c) | `BaseWidget::app_keyEnLong10s` | BaseWidget::app\_keyEnLong10s：Enter 键长按 10 秒处理——打印带时间戳的调试日志（含 "keylong10s: 12"），停止定时器并调用 MCUCOMModule::mcucom\_set\_trip1\_clean 清除小里程 1。 | 已确认（静态）、重点复核 | — |
+| [0x6a07c](0x6a07c.c) | `BaseWidget::app_keyReLong10s` | BaseWidget::app\_keyReLong10s：返回键长按 10 秒处理——打印带时间戳的调试日志（含 "keylong10s: 13"）后停止定时器。 | 已确认（静态）、重点复核 | — |
+| [0x6a17c](0x6a17c.c) | `BaseWidget::app_keyFnLong10s` | BaseWidget::app\_keyFnLong10s：FN 键长按 10 秒处理——打印带时间戳的调试日志（含 "keylong10s: 14"）后停止定时器。 | 已确认（静态）、重点复核 | — |
 | [0x6a27c](0x6a27c.c) | `BaseWidget::keyPressEvent` | BaseWidget：处理按键按下事件。 | 已注释 | — |
-| [0x6a640](0x6a640.c) | `BaseWidget::pre_button_click` | 功能未能确认；仪表主控件 pre\_button\_click 中可见停止定时器。 | 待确认 | — |
+| [0x6a640](0x6a640.c) | `BaseWidget::pre_button_click` | 按键事件预处理：按按键码停止对应数量的 QTimer，并记录 buttonTime 调试日志。 | 已确认（静态）、重点复核 | — |
 | [0x6a958](0x6a958.c) | `BaseWidget::getDeviceInfo` | BaseWidget：读取 DeviceInfo。 | 已注释 | — |
-| [0x6aafc](0x6aafc.c) | `BaseWidget::button_click_logo` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6abfc](0x6abfc.c) | `BaseWidget::button_click_mode_add` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6acfc](0x6acfc.c) | `BaseWidget::button_click_mode_sub` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6adfc](0x6adfc.c) | `BaseWidget::button_long_click_en` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6afd0](0x6afd0.c) | `BaseWidget::app_keyEnLong` | 功能未能确认；仪表主控件 app\_keyEnLong 中可见停止定时器。 | 待确认 | — |
-| [0x6b0e8](0x6b0e8.c) | `BaseWidget::button_long_click_re` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6b23c](0x6b23c.c) | `BaseWidget::app_keyReLong` | 功能未能确认；仪表主控件 app\_keyReLong 中可见停止定时器。 | 待确认 | — |
-| [0x6b354](0x6b354.c) | `BaseWidget::button_long_click_up` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6b4a4](0x6b4a4.c) | `BaseWidget::app_keyUpLong` | 功能未能确认；仪表主控件 app\_keyUpLong 中可见停止定时器。 | 待确认 | — |
-| [0x6b5bc](0x6b5bc.c) | `BaseWidget::button_long_click_down` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6b6d0](0x6b6d0.c) | `BaseWidget::app_keyDoLong` | 功能未能确认；仪表主控件 app\_keyDoLong 中可见停止定时器。 | 待确认 | — |
+| [0x6aafc](0x6aafc.c) | `BaseWidget::button_click_logo` | Logo 按钮点击处理：输出带时间戳的调试日志，再通过 UI 对象虚表槽 +0xdc 触发对应处理。 | 已确认（静态）、重点复核 | — |
+| [0x6abfc](0x6abfc.c) | `BaseWidget::button_click_mode_add` | 模式加按钮点击处理：记录调试日志后，经 this+0x44 处 UI 对象的虚表槽 +0xe0 分派。 | 已确认（静态）、重点复核 | — |
+| [0x6acfc](0x6acfc.c) | `BaseWidget::button_click_mode_sub` | 模式减按钮点击处理：记录调试日志后，经 this+0x44 处 UI 对象的虚表槽 +0xe4 分派。 | 已确认（静态）、重点复核 | — |
+| [0x6adfc](0x6adfc.c) | `BaseWidget::button_long_click_en` | 确认键长按处理：置长按标志；若弹窗未启用或未就绪则走虚表 +0xf0，若模式为3则弹出详情。 | 已确认（静态）、重点复核 | — |
+| [0x6afd0](0x6afd0.c) | `BaseWidget::app_keyEnLong` | 确认键长按超时槽：停止按键定时器，未被点击拦截时置标志并转入 button\_long\_click\_en。 | 已确认（静态）、重点复核 | — |
+| [0x6b0e8](0x6b0e8.c) | `BaseWidget::button_long_click_re` | 返回键长按处理：置长按标志；无故障弹窗时走虚表 +0xf4，否则关闭故障点击状态并清 persist.sys.customdialog。 | 已确认（静态）、重点复核 | — |
+| [0x6b23c](0x6b23c.c) | `BaseWidget::app_keyReLong` | 返回键长按超时槽：停止按键定时器，未被点击拦截时置标志并转入 button\_long\_click\_re。 | 已确认（静态）、重点复核 | — |
+| [0x6b354](0x6b354.c) | `BaseWidget::button_long_click_up` | 上键长按处理：置标志并按界面查询结果当前页签，清除 TRIP1 或 TRIP2 小计里程。 | 已确认（静态）、重点复核 | — |
+| [0x6b4a4](0x6b4a4.c) | `BaseWidget::app_keyUpLong` | 上键长按超时槽：停止定时器，未被点击拦截时置标志并转入 button\_long\_click\_up。 | 已确认（静态）、重点复核 | — |
+| [0x6b5bc](0x6b5bc.c) | `BaseWidget::button_long_click_down` | 下键长按处理：置长按标志，按界面查询结果切换摄像头/相机状态。 | 已确认（静态）、重点复核 | — |
+| [0x6b6d0](0x6b6d0.c) | `BaseWidget::app_keyDoLong` | 下键长按超时槽：停止定时器，未被点击拦截时置标志并转入 button\_long\_click\_down。 | 已确认（静态）、重点复核 | — |
 | [0x6b7e8](0x6b7e8.c) | `BaseWidget::update_music_info` | BaseWidget：更新 music\_info。 | 已注释 | — |
-| [0x6b9fc](0x6b9fc.c) | `BaseWidget::signal_btMusic_Play_Status` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6bb5c](0x6bb5c.c) | `BaseWidget::app_phone_status` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
+| [0x6b9fc](0x6b9fc.c) | `BaseWidget::signal_btMusic_Play_Status` | 蓝牙音乐播放状态槽：保存状态值；状态1走虚表 +0x10c，状态0或2走 +0x110，其它值忽略。 | 已确认（静态）、重点复核 | — |
+| [0x6bb5c](0x6bb5c.c) | `BaseWidget::app_phone_status` | 蓝牙电话状态槽：保存状态；状态2时刷新音乐信息并走虚表 +0x12c，否则走 +0x114 与 +0x130。 | 已确认（静态）、重点复核 | — |
 | [0x6bccc](0x6bccc.c) | `BaseWidget::refreshTireState` | 仪表主控件 refreshTireState（轮胎） 中可见启动定时器，间接调用目标待核。 | 已注释 | — |
-| [0x6bea8](0x6bea8.c) | `BaseWidget::FW_device_lose` | 功能未能确认；可见对 refreshTireState 的调用。 | 待确认 | — |
-| [0x6beac](0x6beac.c) | `BaseWidget::RW_device_lose` | 功能未能确认；可见对 refreshTireState 的调用。 | 待确认 | — |
-| [0x6beb0](0x6beb0.c) | `BaseWidget::FW_getBleTireFront` | 功能未能确认；可见对 refreshBleTirePressure、refreshBleTireTemperature 的调用。 | 待确认 | — |
-| [0x6c168](0x6c168.c) | `BaseWidget::RW_getBleTireRear` | 功能未能确认；可见对 refreshBleTirePressure、refreshBleTireTemperature 的调用。 | 待确认 | — |
+| [0x6bea8](0x6bea8.c) | `BaseWidget::FW_device_lose` | 前轮蓝牙胎压设备丢失信号处理：转发刷新轮胎状态。 | 已确认（静态）、重点复核 | — |
+| [0x6beac](0x6beac.c) | `BaseWidget::RW_device_lose` | 后轮蓝牙胎压设备丢失信号处理：转发刷新轮胎状态。 | 已确认（静态）、重点复核 | — |
+| [0x6beb0](0x6beb0.c) | `BaseWidget::FW_getBleTireFront` | 前轮蓝牙胎压数据更新：刷新前轮胎压/温度与学习状态，配置允许且数据变化时发送前轮信息信号。 | 已确认（静态）、重点复核 | — |
+| [0x6c168](0x6c168.c) | `BaseWidget::RW_getBleTireRear` | 后轮蓝牙胎压数据更新：刷新后轮胎压/温度与学习状态，配置允许且数据变化时发送后轮信息信号。 | 已确认（静态）、重点复核 | — |
 | [0x6c420](0x6c420.c) | `BaseWidget::update_temperature` | BaseWidget：更新 temperature。 | 已注释 | — |
 | [0x6c5f8](0x6c5f8.c) | `BaseWidget::update_odo` | BaseWidget：更新 odo。 | 已注释 | — |
 | [0x6c84c](0x6c84c.c) | `BaseWidget::updateOptionalinformation1View` | BaseWidget：更新 Optionalinformation1View。 | 已注释 | — |
@@ -2026,148 +2026,148 @@
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x6c9e0](0x6c9e0.c) | `BaseWidget::button_click_up` | 功能未能确认；可见对 property\_set、updateOptionalinformation1View 的调用。 | 待确认 | — |
+| [0x6c9e0](0x6c9e0.c) | `BaseWidget::button_click_up` | 可选信息1的上翻按钮：循环切换列表当前项，将原项属性置 no、新项置 yes 并刷新视图。 | 已确认（静态）、重点复核 | — |
 | [0x6ca00](0x6ca00.c) | `BaseWidget::update_Optional_information_cruis` | BaseWidget：更新 Optional\_information\_cruis。 | 已注释 | — |
 | [0x6cca0](0x6cca0.c) | `BaseWidget::updateOptionalinformation2View` | BaseWidget：更新 Optionalinformation2View。 | 已注释 | — |
 | [0x6cdf8](0x6cdf8.c) | `BaseWidget::updateOptionalinformation2` | BaseWidget：更新 Optionalinformation2。 | 已注释 | — |
-| [0x6ce64](0x6ce64.c) | `BaseWidget::button_click_down` | 功能未能确认；可见对 property\_set、updateOptionalinformation2View 的调用。 | 待确认 | — |
+| [0x6ce64](0x6ce64.c) | `BaseWidget::button_click_down` | 可选信息2的下翻按钮：循环切换列表当前项，将原项属性置 no、新项置 yes 并刷新视图。 | 已确认（静态）、重点复核 | — |
 | [0x6ce80](0x6ce80.c) | `BaseWidget::initOptionalinformation` | BaseWidget：初始化 Optionalinformation。 | 已注释 | — |
 | [0x6d100](0x6d100.c) | `BaseWidget::update_speed_data` | BaseWidget：更新 speed\_data。 | 已注释 | — |
-| [0x6d28c](0x6d28c.c) | `BaseWidget::slots_get_fun_config_word` | 功能未能确认；可见对 IpcModule::get\_ipc\_cfgwordfun、initCfmotoRide 的调用。 | 待确认 | — |
+| [0x6d28c](0x6d28c.c) | `BaseWidget::slots_get_fun_config_word` | 读取车机功能配置字并解析位域到 this+0x120/0x124，随后初始化 CFmoto Ride 并刷新车速。 | 已确认（静态）、重点复核 | — |
 | [0x6d2e0](0x6d2e0.c) | `BaseWidget::update_gear_data` | BaseWidget：更新 gear\_data。 | 已注释 | — |
 | [0x6d428](0x6d428.c) | `BaseWidget::update_dateTime` | BaseWidget：更新 dateTime。 | 已注释 | — |
 | [0x6d7c0](0x6d7c0.c) | `BaseWidget::update_TC_flault` | BaseWidget：更新 TC\_flault。 | 已注释 | — |
 | [0x6dd98](0x6dd98.c) | `BaseWidget::update_TC_open_state` | BaseWidget：更新 TC\_open\_state。 | 已注释 | — |
-| [0x6e380](0x6e380.c) | `BaseWidget::refreshSetting` | 功能未能确认；可见对 property\_get、strcmp 的调用。 | 待确认 | — |
+| [0x6e380](0x6e380.c) | `BaseWidget::refreshSetting` | 刷新换挡提醒等设置：读取系统属性，必要时把提醒值写入 this+0x140，最后初始化可选信息视图。 | 已确认（静态）、重点复核 | — |
 | [0x6e52c](0x6e52c.c) | `BaseWidget::appWidgetShow` | 仪表主控件 appWidgetShow 中可见显示控件。 | 已注释 | — |
-| [0x6e658](0x6e658.c) | `BaseWidget::slots_drive_mode` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6e824](0x6e824.c) | `BaseWidget::slots_motor_temp` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6ea04](0x6ea04.c) | `BaseWidget::slots_power_num` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6ec4c](0x6ec4c.c) | `BaseWidget::slots_power_100` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6edc0](0x6edc0.c) | `BaseWidget::slots_power_batt_vol` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6ef68](0x6ef68.c) | `BaseWidget::slots_power_batt_current` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6f118](0x6f118.c) | `BaseWidget::slots_charging_time` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6f284](0x6f284.c) | `BaseWidget::slots_battery_temp` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
+| [0x6e658](0x6e658.c) | `BaseWidget::slots_drive_mode` | 驾驶模式槽：模式0调用关闭分支，其余模式先重置再按枚举值选择对应主题/模式显示接口。 | 已确认（静态）、重点复核 | — |
+| [0x6e824](0x6e824.c) | `BaseWidget::slots_motor_temp` | 电机温度显示：0xff 显示 "--"，否则减去40偏移并按温度单位转换，带一位小数输出到 UI 槽 +0x1c8。 | 已确认（静态）、重点复核 | — |
+| [0x6ea04](0x6ea04.c) | `BaseWidget::slots_power_num` | 电量百分比显示：0xffff 显示 "--"，否则格式化为 "整数部分.十分位" 后送到 UI 槽 +0x1a4。 | 已确认（静态）、重点复核 | — |
+| [0x6ec4c](0x6ec4c.c) | `BaseWidget::slots_power_100` | 功率百分比相对值显示：0xff 归零，否则以100为基准限幅到 \[-100,100\]，按正负选择 UI 槽 +0x1a8/+0x1ac。 | 已确认（静态）、重点复核 | — |
+| [0x6edc0](0x6edc0.c) | `BaseWidget::slots_power_batt_vol` | 电池电压显示：无效值 0xffff 显示 "0"，否则按 0.1 比例格式化后送到 UI 槽 +0x1b8。 | 已确认（静态）、重点复核 | — |
+| [0x6ef68](0x6ef68.c) | `BaseWidget::slots_power_batt_current` | 电池电流显示：无效值 0xffff 显示 "0"，否则换算为 param\*0.1-1000.0 后送到 UI 槽 +0x1bc。 | 已确认（静态）、重点复核 | — |
+| [0x6f118](0x6f118.c) | `BaseWidget::slots_charging_time` | 充电时间显示：0x3ff 视为无数据(0小时0分)，否则按60进制拆分分钟数，调用 UI 槽 +0x1c0(小时,分钟)。 | 已确认（静态）、重点复核 | — |
+| [0x6f284](0x6f284.c) | `BaseWidget::slots_battery_temp` | 电池温度显示：0xffff 显示 "--"，否则减去40偏移并按单位转换，按正负格式化小数后送到 UI 槽 +0x1c4。 | 已确认（静态）、重点复核 | — |
 | [0x6f550](0x6f550.c) | `BaseWidget::read_temp_info` | BaseWidget：读取 temp\_info。 | 已注释 | — |
-| [0x6f680](0x6f680.c) | `BaseWidget::slots_average_power_consum` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6f880](0x6f880.c) | `BaseWidget::slots_day_average_power_consum` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6fa80](0x6fa80.c) | `BaseWidget::slots_trip1_average_power_consum` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6fc78](0x6fc78.c) | `BaseWidget::slots_trip2_average_power_consum` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6fe6c](0x6fe6c.c) | `BaseWidget::slots_instant_power_consum` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x6ffb4](0x6ffb4.c) | `BaseWidget::slots_power_limiting` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x70104](0x70104.c) | `BaseWidget::slots_power_battery_cut` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x70254](0x70254.c) | `BaseWidget::slots_power_battery_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x703a4](0x703a4.c) | `BaseWidget::slots_lamp_low_brake_fluid` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x704f4](0x704f4.c) | `BaseWidget::slots_lamp_eps_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x70660](0x70660.c) | `BaseWidget::slots_lamp_low_engline_oil` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x707b0](0x707b0.c) | `BaseWidget::slots_lamp_boosting` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x70900](0x70900.c) | `BaseWidget::slots_lamp_parking` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x70a50](0x70a50.c) | `BaseWidget::slots_lamp_OPC_alarm` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x70ba0](0x70ba0.c) | `BaseWidget::slots_lamp_batter_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x70d00](0x70d00.c) | `BaseWidget::slots_lamp_low_charge` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x70e50](0x70e50.c) | `BaseWidget::slots_lamp_ready` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x70fa0](0x70fa0.c) | `BaseWidget::slots_lamp_low_voltage` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x710f4](0x710f4.c) | `BaseWidget::slots_lamp_turn_left` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x71248](0x71248.c) | `BaseWidget::slots_lamp_turn_right` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x7139c](0x7139c.c) | `BaseWidget::slots_lamp_pos_light` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x714f0](0x714f0.c) | `BaseWidget::slots_lamp_engine_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x71644](0x71644.c) | `BaseWidget::slots_lamp_abs_fault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x717a8](0x717a8.c) | `BaseWidget::slots_lamp_high_beam` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x718fc](0x718fc.c) | `BaseWidget::slots_lamp_auto_light` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x71a50](0x71a50.c) | `BaseWidget::slots_lamp_big_light` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x71ba4](0x71ba4.c) | `BaseWidget::slots_lamp_abs_off` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x71d08](0x71d08.c) | `BaseWidget::slots_battery_all` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x71e50](0x71e50.c) | `BaseWidget::slots_driving_mode` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x71f98](0x71f98.c) | `BaseWidget::slots_lamp_promotion_assist` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x720e0](0x720e0.c) | `BaseWidget::slots_lamp_reverse_assist` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x72228](0x72228.c) | `BaseWidget::slots_lamp_ccs_light` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x72390](0x72390.c) | `BaseWidget::slots_lamp_css_speed` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
+| [0x6f680](0x6f680.c) | `BaseWidget::slots_average_power_consum` | 平均电耗显示：0 显示 "0.0"，否则乘以0.1并限幅到99.9，按单位设置做 0.621 换算后送到 UI 槽 +0x420。 | 已确认（静态）、重点复核 | — |
+| [0x6f880](0x6f880.c) | `BaseWidget::slots_day_average_power_consum` | 当日平均电耗显示：与平均电耗同逻辑，结果送到 UI 槽 +0x424。 | 已确认（静态）、重点复核 | — |
+| [0x6fa80](0x6fa80.c) | `BaseWidget::slots_trip1_average_power_consum` | 小计1平均电耗显示：0 显示 "0.0"，否则乘0.1；配置字字节+10为0x1b时限幅20000后送到 UI 槽 +0x1cc。 | 已确认（静态）、重点复核 | — |
+| [0x6fc78](0x6fc78.c) | `BaseWidget::slots_trip2_average_power_consum` | 小计2平均电耗显示：与小计1同逻辑，结果送到 UI 槽 +0x1d0。 | 已确认（静态）、重点复核 | — |
+| [0x6fe6c](0x6fe6c.c) | `BaseWidget::slots_instant_power_consum` | 瞬时电耗显示：把原始值直接转交 UI 槽 +0x1d4 处理。 | 已确认（静态）、重点复核 | — |
+| [0x6ffb4](0x6ffb4.c) | `BaseWidget::slots_power_limiting` | 功率限制指示灯：param\_1==1 调用虚表 +0x2cc，否则调用 +0x2d0。 | 已确认（静态）、重点复核 | — |
+| [0x70104](0x70104.c) | `BaseWidget::slots_power_battery_cut` | 电池断开指示灯：param\_1==1 调用虚表 +0x2d4，否则调用 +0x2d8。 | 已确认（静态）、重点复核 | — |
+| [0x70254](0x70254.c) | `BaseWidget::slots_power_battery_fault` | 电池故障指示灯：param\_1==1 调用虚表 +0x314，否则调用 +0x318。 | 已确认（静态）、重点复核 | — |
+| [0x703a4](0x703a4.c) | `BaseWidget::slots_lamp_low_brake_fluid` | 制动液不足警告灯：param\_1==1 调用虚表 +0x30c，否则调用 +0x310。 | 已确认（静态）、重点复核 | — |
+| [0x704f4](0x704f4.c) | `BaseWidget::slots_lamp_eps_fault` | EPS 故障灯：参数1/2记录故障等级并点亮，其他值清零并熄灭。 | 已确认（静态）、重点复核 | — |
+| [0x70660](0x70660.c) | `BaseWidget::slots_lamp_low_engline_oil` | 发动机机油不足警告灯：param\_1==1 调用虚表 +0x374，否则调用 +0x378。 | 已确认（静态）、重点复核 | — |
+| [0x707b0](0x707b0.c) | `BaseWidget::slots_lamp_boosting` | 制动助力异常(Boosting)警告灯：param\_1==1 调用虚表 +0x304，否则调用 +0x308。 | 已确认（静态）、重点复核 | — |
+| [0x70900](0x70900.c) | `BaseWidget::slots_lamp_parking` | 驻车(Parking)指示灯：param\_1==1 调用虚表 +0x2fc，否则调用 +0x300。 | 已确认（静态）、重点复核 | — |
+| [0x70a50](0x70a50.c) | `BaseWidget::slots_lamp_OPC_alarm` | OPC 报警灯：param\_1==1 调用虚表 +0x2ec，否则调用 +0x2f0。 | 已确认（静态）、重点复核 | — |
+| [0x70ba0](0x70ba0.c) | `BaseWidget::slots_lamp_batter_fault` | 电池故障灯：同步记录 this\[0x1d0\] 状态，按参数分别调用虚表 +0x2f4/+0x2f8。 | 已确认（静态）、重点复核 | — |
+| [0x70d00](0x70d00.c) | `BaseWidget::slots_lamp_low_charge` | 低电量警告灯：param\_1==1 调用虚表 +0x2dc，否则调用 +0x2e0。 | 已确认（静态）、重点复核 | — |
+| [0x70e50](0x70e50.c) | `BaseWidget::slots_lamp_ready` | READY 指示灯：param\_1==1 调用虚表 +0x32c，否则调用 +0x330。 | 已确认（静态）、重点复核 | — |
+| [0x70fa0](0x70fa0.c) | `BaseWidget::slots_lamp_low_voltage` | 低压警告灯：param\_1==0 调用虚表 +0x338，非0调用 +0x334（低有效）。 | 已确认（静态）、重点复核 | — |
+| [0x710f4](0x710f4.c) | `BaseWidget::slots_lamp_turn_left` | 左转向灯：param\_1==0 调用虚表 +0x340，非0调用 +0x33c。 | 已确认（静态）、重点复核 | — |
+| [0x71248](0x71248.c) | `BaseWidget::slots_lamp_turn_right` | 右转向灯：param\_1==0 调用虚表 +0x348，非0调用 +0x344。 | 已确认（静态）、重点复核 | — |
+| [0x7139c](0x7139c.c) | `BaseWidget::slots_lamp_pos_light` | 位置灯/示宽灯：param\_1==0 调用虚表 +0x358，非0调用 +0x354。 | 已确认（静态）、重点复核 | — |
+| [0x714f0](0x714f0.c) | `BaseWidget::slots_lamp_engine_fault` | 发动机故障灯：param\_1==0 调用虚表 +0x360，非0调用 +0x35c。 | 已确认（静态）、重点复核 | — |
+| [0x71644](0x71644.c) | `BaseWidget::slots_lamp_abs_fault` | ABS 故障灯：参数0或配置字允许时调用 +0x368，否则调用 +0x364。 | 已确认（静态）、重点复核 | — |
+| [0x717a8](0x717a8.c) | `BaseWidget::slots_lamp_high_beam` | 远光灯指示灯：param\_1==0 调用虚表 +0x2c8，非0调用 +0x2c4。 | 已确认（静态）、重点复核 | — |
+| [0x718fc](0x718fc.c) | `BaseWidget::slots_lamp_auto_light` | 自动灯光指示灯：param\_1==0 调用虚表 +0x294，非0调用 +0x290。 | 已确认（静态）、重点复核 | — |
+| [0x71a50](0x71a50.c) | `BaseWidget::slots_lamp_big_light` | 近光灯/大灯指示灯：param\_1==0 调用虚表 +0x350，非0调用 +0x34c。 | 已确认（静态）、重点复核 | — |
+| [0x71ba4](0x71ba4.c) | `BaseWidget::slots_lamp_abs_off` | ABS 关闭灯：参数0或配置字位允许时调用 +0x2ac，否则把参数传给 +0x2a8。 | 已确认（静态）、重点复核 | — |
+| [0x71d08](0x71d08.c) | `BaseWidget::slots_battery_all` | 电池总览显示：把参数直接透传到 UI 槽 +0x1b4。 | 已确认（静态）、重点复核 | — |
+| [0x71e50](0x71e50.c) | `BaseWidget::slots_driving_mode` | 驾驶模式显示更新：把参数直接透传到 UI 槽 +0x1b0。 | 已确认（静态）、重点复核 | — |
+| [0x71f98](0x71f98.c) | `BaseWidget::slots_lamp_promotion_assist` | 坡道辅助/促进辅助(ACC)指示灯：把参数透传到 UI 槽 +0x454。 | 已确认（静态）、重点复核 | — |
+| [0x720e0](0x720e0.c) | `BaseWidget::slots_lamp_reverse_assist` | 倒车辅助指示灯：把参数透传到 UI 槽 +0x458。 | 已确认（静态）、重点复核 | — |
+| [0x72228](0x72228.c) | `BaseWidget::slots_lamp_ccs_light` | CCS 定速巡航灯：仅 ACC 关闭(this\[0x1d8\]==0)时处理；param\_1==1 点亮并显示速度1，否则熄灭。 | 已确认（静态）、重点复核 | — |
+| [0x72390](0x72390.c) | `BaseWidget::slots_lamp_css_speed` | 定速巡航设定速度显示：仅在 ACC 关闭时更新，读取 MCU 指示灯状态、按车型配置限幅、支持 mph 换算后送 UI 槽 +0x434。 | 已确认（静态）、重点复核 | — |
 | [0x72584](0x72584.c) | `BaseWidget::setFaultLampState` | BaseWidget：设置 FaultLampState。 | 已注释 | — |
-| [0x72760](0x72760.c) | `BaseWidget::slots_lamp_mcu_mos_fault` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_mos\_fault 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x72766](0x72766.c) | `BaseWidget::slots_lamp_mcu_driver` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_driver 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x7276c](0x7276c.c) | `BaseWidget::slots_lamp_mcu_over_temperature` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_over\_temperature 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x72772](0x72772.c) | `BaseWidget::slots_lamp_mcu_over_voltage` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_over\_voltage 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x72778](0x72778.c) | `BaseWidget::slots_lamp_mcu_under_voltage` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_under\_voltage 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x7277e](0x7277e.c) | `BaseWidget::slots_lamp_mcu_phase_loss` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_phase\_loss 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x72784](0x72784.c) | `BaseWidget::slots_lamp_mcu_position_sensor` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_position\_sensor 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x7278a](0x7278a.c) | `BaseWidget::slots_lamp_mcu_stalling` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_stalling 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x72790](0x72790.c) | `BaseWidget::slots_lamp_motor_over_temperature` | 功能未能确认；仪表主控件接口 slots\_lamp\_motor\_over\_temperature 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x72796](0x72796.c) | `BaseWidget::slots_lamp_mcu_turn_around` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_turn\_around 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x7279c](0x7279c.c) | `BaseWidget::slots_lamp_mcu_motor_self_study` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_motor\_self\_study 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x727a2](0x727a2.c) | `BaseWidget::slots_lamp_mcu_controller_overcurrent` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_controller\_overcurrent 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x727a8](0x727a8.c) | `BaseWidget::slots_lamp_mcu_motor_over_speed` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_motor\_over\_speed 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x727ae](0x727ae.c) | `BaseWidget::slots_lamp_mcu_poweron_selftest` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_poweron\_selftest 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x727b4](0x727b4.c) | `BaseWidget::slots_lamp_mcu_over_temperature_warn` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_over\_temperature\_warn 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x727ba](0x727ba.c) | `BaseWidget::slots_lamp_motor_over_temperature_warn` | 功能未能确认；仪表主控件接口 slots\_lamp\_motor\_over\_temperature\_warn 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x727c0](0x727c0.c) | `BaseWidget::slots_lamp_mcu_mcu_under_voltage_warn` | 功能未能确认；仪表主控件接口 slots\_lamp\_mcu\_mcu\_under\_voltage\_warn 通过 LAB\_00045fc0 间接转交，实际处理方法待核。 | 待确认 | — |
-| [0x727c8](0x727c8.c) | `BaseWidget::slots_lamp_bluetooth_key` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x7291c](0x7291c.c) | `BaseWidget::slots_lamp_bsd_state` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x72a88](0x72a88.c) | `BaseWidget::slots_lamp_rcw_state` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x72bf4](0x72bf4.c) | `BaseWidget::slots_phone_callcomming` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x72d3c](0x72d3c.c) | `BaseWidget::slots_phone_callout` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x72e84](0x72e84.c) | `BaseWidget::slots_phone_finish_history` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x72fe4](0x72fe4.c) | `BaseWidget::slots_phone_call_progress` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x730ec](0x730ec.c) | `BaseWidget::slots_phone_call_idle` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x731f4](0x731f4.c) | `BaseWidget::slots_weather_report` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x73354](0x73354.c) | `BaseWidget::slots_password_ui` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x733cc](0x733cc.c) | `BaseWidget::slots_lamp_wificontrol` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x7389c](0x7389c.c) | `BaseWidget::refrash_lamp_wificontrol` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x73a30](0x73a30.c) | `BaseWidget::slots_wifi_timeout` | 功能未能确认；仪表主控件 slots\_wifi\_timeout 中可见建立信号连接。 | 待确认 | — |
-| [0x73b54](0x73b54.c) | `BaseWidget::slots_addSound` | 功能未能确认；可见对 Api\_BtPhone::getCurrentVolume、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x73ccc](0x73ccc.c) | `BaseWidget::slots_cutSound` | 功能未能确认；可见对 Api\_BtPhone::getCurrentVolume、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x73e44](0x73e44.c) | `BaseWidget::slots_muteSound` | 功能未能确认；可见对 Api\_BtPhone::getCurrentVolume、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x73fdc](0x73fdc.c) | `BaseWidget::auto_power_off` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
+| [0x72760](0x72760.c) | `BaseWidget::slots_lamp_mcu_mos_fault` | 电机控制器 MOS 故障灯槽：以故障位索引 0 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x72766](0x72766.c) | `BaseWidget::slots_lamp_mcu_driver` | 电机控制器驱动故障灯槽：以故障位索引 1 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x7276c](0x7276c.c) | `BaseWidget::slots_lamp_mcu_over_temperature` | 电机控制器过温故障灯槽：以故障位索引 2 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x72772](0x72772.c) | `BaseWidget::slots_lamp_mcu_over_voltage` | 电机控制器过压故障灯槽：以故障位索引 3 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x72778](0x72778.c) | `BaseWidget::slots_lamp_mcu_under_voltage` | 电机控制器欠压故障灯槽：以故障位索引 4 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x7277e](0x7277e.c) | `BaseWidget::slots_lamp_mcu_phase_loss` | 电机控制器缺相故障灯槽：以故障位索引 5 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x72784](0x72784.c) | `BaseWidget::slots_lamp_mcu_position_sensor` | 电机控制器位置传感器故障灯槽：以故障位索引 6 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x7278a](0x7278a.c) | `BaseWidget::slots_lamp_mcu_stalling` | 电机堵转故障灯槽：以故障位索引 7 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x72790](0x72790.c) | `BaseWidget::slots_lamp_motor_over_temperature` | 电机过温故障灯槽：以故障位索引 9 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x72796](0x72796.c) | `BaseWidget::slots_lamp_mcu_turn_around` | 电机反转故障灯槽：以故障位索引 10 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x7279c](0x7279c.c) | `BaseWidget::slots_lamp_mcu_motor_self_study` | 电机自学习故障灯槽：以故障位索引 11 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x727a2](0x727a2.c) | `BaseWidget::slots_lamp_mcu_controller_overcurrent` | 控制器过流故障灯槽：以故障位索引 12 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x727a8](0x727a8.c) | `BaseWidget::slots_lamp_mcu_motor_over_speed` | 电机超速故障灯槽：以故障位索引 13 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x727ae](0x727ae.c) | `BaseWidget::slots_lamp_mcu_poweron_selftest` | 上电自检故障灯槽：以故障位索引 14 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x727b4](0x727b4.c) | `BaseWidget::slots_lamp_mcu_over_temperature_warn` | 控制器过温预警灯槽：以故障位索引 8 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x727ba](0x727ba.c) | `BaseWidget::slots_lamp_motor_over_temperature_warn` | 电机过温预警灯槽：以故障位索引 15 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x727c0](0x727c0.c) | `BaseWidget::slots_lamp_mcu_mcu_under_voltage_warn` | 控制器欠压预警灯槽：以故障位索引 16 调用统一处理子程序。 | 已确认（静态）、重点复核 | — |
+| [0x727c8](0x727c8.c) | `BaseWidget::slots_lamp_bluetooth_key` | 蓝牙钥匙指示灯：param\_1==0 调用虚表 +0x3f8，非0调用 +0x3f4。 | 已确认（静态）、重点复核 | — |
+| [0x7291c](0x7291c.c) | `BaseWidget::slots_lamp_bsd_state` | BSD 盲区监测状态灯：参数0或配置字允许时只调用 +0x400，否则先 +0x3fc 再把状态传给 +0x404。 | 已确认（静态）、重点复核 | — |
+| [0x72a88](0x72a88.c) | `BaseWidget::slots_lamp_rcw_state` | RCW 后碰撞预警状态灯：参数0或配置字允许时调用 +0x40c，否则先 +0x408 再把状态传给 +0x410。 | 已确认（静态）、重点复核 | — |
+| [0x72bf4](0x72bf4.c) | `BaseWidget::slots_phone_callcomming` | 来电状态槽：置通话中标志 this+0x23c=1，并用来电名称/号码字符串调用 UI 槽 +0x43c（模式0）。 | 已确认（静态）、重点复核 | — |
+| [0x72d3c](0x72d3c.c) | `BaseWidget::slots_phone_callout` | 去电状态槽：置通话中标志 this+0x23c=1，并用被叫名称/号码调用 UI 槽 +0x43c（模式1）。 | 已确认（静态）、重点复核 | — |
+| [0x72e84](0x72e84.c) | `BaseWidget::slots_phone_finish_history` | 通话记录结束槽：检查 QList 起始/结束指针判断列表非空，把布尔结果传给 UI 槽 +0x440。 | 已确认（静态）、重点复核 | — |
+| [0x72fe4](0x72fe4.c) | `BaseWidget::slots_phone_call_progress` | 通话进行中槽：置通话标志 this+0x23c=1 与 this\[0x21f\]=1，通知 UI 槽 +0x444 刷新。 | 已确认（静态）、重点复核 | — |
+| [0x730ec](0x730ec.c) | `BaseWidget::slots_phone_call_idle` | 通话空闲槽：清通话标志 this+0x23c=0 与 this\[0x21f\]=0，通知 UI 槽 +0x444 刷新。 | 已确认（静态）、重点复核 | — |
+| [0x731f4](0x731f4.c) | `BaseWidget::slots_weather_report` | 天气报告槽：参数0时调用隐藏/清空分支 +0x44c，否则先设置值 +0x450 再调用刷新 +0x448。 | 已确认（静态）、重点复核 | — |
+| [0x73354](0x73354.c) | `BaseWidget::slots_password_ui` | 密码界面槽：param\_1==1 时置 this\[0x1bb\]=1 并调用对象自身虚表 +0x110 显示密码界面。 | 已确认（静态）、重点复核 | — |
+| [0x733cc](0x733cc.c) | `BaseWidget::slots_lamp_wificontrol` | WiFi 连接灯槽：接收连接状态与名称列表，读取已保存 WiFi 并按条目数值字段的 50/60/70 阈值分级，保存连接标志与最高等级并刷新 UI。 | 已确认（静态）、重点复核 | — |
+| [0x7389c](0x7389c.c) | `BaseWidget::refrash_lamp_wificontrol` | 刷新 WiFi 连接灯：连接成功按 sig 等级(上限4)更新图标与等级，否则调用断开分支。 | 已确认（静态）、重点复核 | — |
+| [0x73a30](0x73a30.c) | `BaseWidget::slots_wifi_timeout` | WiFi 超时槽：获取 WifiControl 单例并把其 STA 连接完成信号连接到 slots\_lamp\_wificontrol。 | 已确认（静态）、重点复核 | — |
+| [0x73b54](0x73b54.c) | `BaseWidget::slots_addSound` | 音量加一键：读取当前音量并加1（限幅0..15），刷新音量控件。 | 已确认（静态）、重点复核 | — |
+| [0x73ccc](0x73ccc.c) | `BaseWidget::slots_cutSound` | 音量减一键：读取当前音量并减1（限幅0..15），刷新音量控件。 | 已确认（静态）、重点复核 | — |
+| [0x73e44](0x73e44.c) | `BaseWidget::slots_muteSound` | 静音切换：当前音量有效时保存到 DAT\_000d0770 并置0，否则恢复上次保存的音量。 | 已确认（静态）、重点复核 | — |
+| [0x73fdc](0x73fdc.c) | `BaseWidget::auto_power_off` | 自动熄屏选项：参数1..3 时启用并保存值，否则关闭复选框状态。 | 已确认（静态）、重点复核 | — |
 | [0x7413c](0x7413c.c) | `BaseWidget::slots_lock_error` | 仪表主控件 slots\_lock\_error 中可见启动定时器、停止定时器，间接调用目标待核。 | 已注释 | — |
 | [0x742ac](0x742ac.c) | `BaseWidget::slots_lock_turn_handle` | 仪表主控件 slots\_lock\_turn\_handle 中可见启动定时器、停止定时器，间接调用目标待核。 | 已注释 | — |
 | [0x7441c](0x7441c.c) | `BaseWidget::slots_lock_power_on` | 仪表主控件 slots\_lock\_power\_on 中可见启动定时器、停止定时器，间接调用目标待核。 | 已注释 | — |
-| [0x7458c](0x7458c.c) | `BaseWidget::slots_charge_power` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x74700](0x74700.c) | `BaseWidget::slots_lock_timeout` | 功能未能确认；仪表主控件 slots\_lock\_timeout 中可见停止定时器，间接调用目标待核。 | 待确认 | — |
-| [0x74830](0x74830.c) | `BaseWidget::slots_bluetooth_pairing_request` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x74ab8](0x74ab8.c) | `BaseWidget::slots_lamp_changing` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x74c0c](0x74c0c.c) | `BaseWidget::slots_lamp_electricity_connect` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x74d5c](0x74d5c.c) | `BaseWidget::ateScreenColor` | 功能未能确认；仪表主控件 ateScreenColor 中可见请求重绘。 | 待确认 | — |
+| [0x7458c](0x7458c.c) | `BaseWidget::slots_charge_power` | 充电功率显示：0/0xffff 归零；非0x1b 配置车型把参数扣除 0x7530 偏置后显示。 | 已确认（静态）、重点复核 | — |
+| [0x74700](0x74700.c) | `BaseWidget::slots_lock_timeout` | 锁屏超时槽：条件停止已有定时器，刷新界面并调用 MCU 车辆信息2接口，将取到的值低8位传给 UI 槽 +0x198。 | 已确认（静态）、重点复核 | — |
+| [0x74830](0x74830.c) | `BaseWidget::slots_bluetooth_pairing_request` | 蓝牙配对请求槽：在状态可用时读取配对请求信息，开启/关闭配对界面并维护 this\[0x25a\] 标志。 | 已确认（静态）、重点复核 | — |
+| [0x74ab8](0x74ab8.c) | `BaseWidget::slots_lamp_changing` | 换挡提示灯槽：param\_1==0 调用虚表 +0x1fc 清除，否则把参数传给 +0x1f8 显示。 | 已确认（静态）、重点复核 | — |
+| [0x74c0c](0x74c0c.c) | `BaseWidget::slots_lamp_electricity_connect` | 充电连接指示灯：param\_1==1 调用虚表 +0x31c，否则调用 +0x320。 | 已确认（静态）、重点复核 | — |
+| [0x74d5c](0x74d5c.c) | `BaseWidget::ateScreenColor` | ATE 屏幕颜色测试：保存颜色值，置有效标志并重绘控件。 | 已确认（静态）、重点复核 | — |
 | [0x74e94](0x74e94.c) | `BaseWidget::ate_logic_test` | 仪表主控件 ate\_logic\_test 中可见隐藏控件、请求重绘、显示控件。 | 已注释 | — |
 | [0x74ebc](0x74ebc.c) | `BaseWidget::paintEvent` | BaseWidget：处理重绘事件。 | 已注释 | — |
-| [0x75088](0x75088.c) | `BaseWidget::slots_lamp_fcw_state` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
+| [0x75088](0x75088.c) | `BaseWidget::slots_lamp_fcw_state` | FCW 前碰撞预警状态灯：配置字 +0x12 位6 未启用时调用 +0x4b0 隐藏，否则先 +0x4ac 再把状态传给 +0x4b4。 | 已确认（静态）、重点复核 | — |
 | [0x751f0](0x751f0.c) | `BaseWidget::checkWarnView` | BaseWidget：检查 WarnView。 | 已注释 | — |
-| [0x753cc](0x753cc.c) | `BaseWidget::slots_lamp_fcw_warn_state` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x75534](0x75534.c) | `BaseWidget::slots_lamp_rcw_warn_state` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x75690](0x75690.c) | `BaseWidget::slots_lamp_bsdl_warn_state` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x757f4](0x757f4.c) | `BaseWidget::slots_lamp_bsdr_warn_state` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x75958](0x75958.c) | `BaseWidget::slots_lamp_acc_follow_car_dest` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x75ac8](0x75ac8.c) | `BaseWidget::slots_lamp_acc_dest_speed` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
+| [0x753cc](0x753cc.c) | `BaseWidget::slots_lamp_fcw_warn_state` | FCW 前碰撞预警等级灯：按配置字位允许时按参数映射内部状态 this+0xd4（1→3、2→2、其他0），再调用 checkWarnView 刷新警告视图。 | 已确认（静态）、重点复核 | — |
+| [0x75534](0x75534.c) | `BaseWidget::slots_lamp_rcw_warn_state` | RCW 后碰撞预警灯：配置字允许且 param\_1==1 时置 this+0xd8=2，否则置0，并刷新警告视图。 | 已确认（静态）、重点复核 | — |
+| [0x75690](0x75690.c) | `BaseWidget::slots_lamp_bsdl_warn_state` | BSD 左侧盲区预警灯：配置字允许且参数为1/2时保存参数，否则置0，并刷新警告视图。 | 已确认（静态）、重点复核 | — |
+| [0x757f4](0x757f4.c) | `BaseWidget::slots_lamp_bsdr_warn_state` | BSD 右侧盲区预警灯：配置字允许且参数为1/2时保存参数，否则置0，并刷新警告视图。 | 已确认（静态）、重点复核 | — |
+| [0x75958](0x75958.c) | `BaseWidget::slots_lamp_acc_follow_car_dest` | ACC 跟车目标灯：配置字 +0x12 位2 启用且参数1时显示，否则隐藏。 | 已确认（静态）、重点复核 | — |
+| [0x75ac8](0x75ac8.c) | `BaseWidget::slots_lamp_acc_dest_speed` | ACC 设定速度显示：ACC 启用时按参数和配置字限幅、支持 mph 换算，并更新巡航设定值。 | 已确认（静态）、重点复核 | — |
 | [0x75ccc](0x75ccc.c) | `BaseWidget::read_km_mile_info` | BaseWidget：读取 km\_mile\_info。 | 已注释 | — |
-| [0x75de2](0x75de2.c) | `BaseWidget::slots_theme1_data` | 功能未能确认；可见对 read\_temp\_info、read\_km\_mile\_info 的调用。 | 待确认 | — |
-| [0x75eb4](0x75eb4.c) | `BaseWidget::slots_lamp_acc_function_status` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x76024](0x76024.c) | `BaseWidget::slots_lamp_acc_switch_status` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x7620c](0x7620c.c) | `BaseWidget::slots_lamp_acc_follow_car_distance` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x76374](0x76374.c) | `BaseWidget::slots_lamp_tire_pressure_warn` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
+| [0x75de2](0x75de2.c) | `BaseWidget::slots_theme1_data` | 主题1数据更新：写入温度单位、里程单位及日期时间/胎压刷新标志，按需刷新日期时间，并根据蓝牙或 MCU 轮胎来源刷新胎压。 | 已确认（静态）、重点复核 | — |
+| [0x75eb4](0x75eb4.c) | `BaseWidget::slots_lamp_acc_function_status` | ACC 功能状态槽：ACC 启用时更新功能显示并读取巡航/跟车数据，刷新目标速度。 | 已确认（静态）、重点复核 | — |
+| [0x76024](0x76024.c) | `BaseWidget::slots_lamp_acc_switch_status` | ACC 开关状态槽：按配置字启用情况维护 this\[0x1d8\]，刷新指示灯、巡航速度及 ACC 视图。 | 已确认（静态）、重点复核 | — |
+| [0x7620c](0x7620c.c) | `BaseWidget::slots_lamp_acc_follow_car_distance` | ACC 跟车距离灯：配置字 +0x12 位2 未启用时隐藏，否则显示并把参数传给 UI 槽 +0x4e4。 | 已确认（静态）、重点复核 | — |
+| [0x76374](0x76374.c) | `BaseWidget::slots_lamp_tire_pressure_warn` | 胎压警告灯：参数0或未启用蓝牙胎压配置时调用 +0x16c，否则调用 +0x168。 | 已确认（静态）、重点复核 | — |
 | [0x764d8](0x764d8.c) | `BaseWidget::update_tire_warn` | BaseWidget：更新 tire\_warn。 | 已注释 | — |
-| [0x765c0](0x765c0.c) | `BaseWidget::slots_lamp_autolock_status` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x76724](0x76724.c) | `BaseWidget::slots_lamp_systemFault` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x76878](0x76878.c) | `BaseWidget::CustomKeyFunctionSet` | 功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。 | 待确认 | — |
-| [0x76a10](0x76a10.c) | `BaseWidget::button_click_CustomL` | 功能未能确认；可见对 IpcModule::get\_ipc\_setItem4、property\_get 的调用。 | 待确认 | — |
-| [0x76c7c](0x76c7c.c) | `BaseWidget::button_click_CustomR` | 功能未能确认；可见对 IpcModule::get\_ipc\_setItem4、CustomKeyFunctionSet 的调用。 | 待确认 | — |
+| [0x765c0](0x765c0.c) | `BaseWidget::slots_lamp_autolock_status` | 自动锁车状态灯：参数0或配置字位不允许时调用 +0x4ec，否则调用 +0x4e8。 | 已确认（静态）、重点复核 | — |
+| [0x76724](0x76724.c) | `BaseWidget::slots_lamp_systemFault` | 系统故障灯：param\_1==0 调用虚表 +0x3f0，非0调用 +0x3ec。 | 已确认（静态）、重点复核 | — |
+| [0x76878](0x76878.c) | `BaseWidget::CustomKeyFunctionSet` | 自定义按键功能分发：按功能码处理静音、返回、音量加减与自定义设置，其他功能发出设置与按键信号。 | 已确认（静态）、重点复核 | — |
+| [0x76a10](0x76a10.c) | `BaseWidget::button_click_CustomL` | 左侧自定义键点击：读取自定义功能码；属性 persist.sys.customdialog 为 yes 且功能码为 0x1f 时弹出自定义对话框，否则执行对应自定义功能。 | 已确认（静态）、重点复核 | — |
+| [0x76c7c](0x76c7c.c) | `BaseWidget::button_click_CustomR` | 右侧自定义键点击：读取自定义功能码并执行自定义按键功能。 | 已确认（静态）、重点复核 | — |
 | [0x76dcc](0x76dcc.c) | `BaseWidget::update_tire_pressure_data` | BaseWidget：更新 tire\_pressure\_data。 | 已注释 | — |
 | [0x76f4c](0x76f4c.c) | `BaseWidget::update_tire_temp_data` | BaseWidget：更新 tire\_temp\_data。 | 已注释 | — |
 | [0x770cc](0x770cc.c) | `BaseWidget::setPropertyTireisLearn` | BaseWidget：设置 PropertyTireisLearn。 | 已注释 | — |
 | [0x77498](0x77498.c) | `BaseWidget::bleDeviceIsLearn` | 仪表主控件 bleDeviceIsLearn 中可见建立信号连接、启动定时器，间接调用目标待核。 | 已注释 | — |
-| [0x77790](0x77790.c) | `BaseWidget::reinitTire` | 功能未能确认；可见对 ConfigWord::GetInstance、MCUCOMModule::mcucom\_get\_tireInfo 的调用。 | 待确认 | — |
-| [0x778b4](0x778b4.c) | `BaseWidget::refreshData` | 功能未能确认；可见对 MCUCOMModule::mcucom\_get\_TripInfo\_total、MCUCOMModule::mcucom\_get\_TripInfo\_1 的调用。 | 待确认 | — |
+| [0x77790](0x77790.c) | `BaseWidget::reinitTire` | 重新初始化胎压数据：按蓝牙或 MCU 轮胎配置读取前后轮胎压/温度/学习状态，刷新胎压与报警。 | 已确认（静态）、重点复核 | — |
+| [0x778b4](0x778b4.c) | `BaseWidget::refreshData` | 组合仪表全量刷新：从 MCU 读取行程、车辆信息、指示灯、电池、巡航/ACC 与故障列表，更新里程/油耗/温度/胎压/各类指示灯及警告视图，并同步蓝牙电话状态。 | 已确认（静态）、重点复核 | — |
 | [0x78418](0x78418.c) | `BaseWidget::showMenu` | BaseWidget：显示 Menu。 | 已注释 | — |
 | [0x7847c](0x7847c.c) | `BaseWidget::initData` | BaseWidget：初始化 数据。 | 已注释 | — |
 | [0x78620](0x78620.c) | `BaseWidget::initWidget` | BaseWidget：初始化 Widget。 | 已注释 | — |
 | [0x79158](0x79158.c) | `BaseWidget::slots_theme_chage` | 仪表主控件 slots\_theme\_chage 中可见隐藏控件、显示控件，间接调用目标待核。 | 已注释 | — |
 | [0x792b8](0x792b8.c) | `BaseWidget::slots_button_clicked_back` | 仪表主控件接口 slots\_button\_clicked\_back 调用 IpcModule::get\_ipc\_setItem1。 | 已注释 | — |
 | [0x792d4](0x792d4.c) | `BaseWidget::showEvent` | BaseWidget：显示 Event。 | 已注释 | — |
-| [0x794a8](0x794a8.c) | `BaseWidget::button_click_re` | 功能未能确认；可见对 CFmoto\_Ride::Get\_CFmoto\_Ride、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x7977c](0x7977c.c) | `BaseWidget::button_click_en` | 功能未能确认；可见对 BaseDialog::hideFaultClick、showMenu 的调用。 | 待确认 | — |
-| [0x79a44](0x79a44.c) | `BaseWidget::do_button_click` | 功能未能确认；可见对 IpcModule::get\_ipc\_setItem4、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x7a1d8](0x7a1d8.c) | `BaseWidget::keyReleaseEvent` | 功能未能确认；仪表主控件 keyReleaseEvent 中可见停止定时器，间接调用目标待核。 | 待确认 | — |
+| [0x794a8](0x794a8.c) | `BaseWidget::button_click_re` | 返回/右键点击处理：按 CFmoto Ride 状态、故障/详情弹窗标志与配对状态决定返回上一页、关闭弹窗或复位配对界面。 | 已确认（静态）、重点复核 | — |
+| [0x7977c](0x7977c.c) | `BaseWidget::button_click_en` | 确认/左键点击处理：按 CFmoto Ride、自定义配对状态与弹窗标志显示菜单/详情、隐藏维修弹窗或关闭配对界面。 | 已确认（静态）、重点复核 | — |
+| [0x79a44](0x79a44.c) | `BaseWidget::do_button_click` | 物理按键点击分发：读取按键映射项，按按键码调用确认/上/下/返回/自定义/Logo/模式加减处理，并按需播放按键音效。 | 已确认（静态）、重点复核 | — |
+| [0x7a1d8](0x7a1d8.c) | `BaseWidget::keyReleaseEvent` | 按键松开事件处理：清理长按计时与模式状态，按事件键码触发上/下抬起回调，并转发给 pre\_button\_click 与点击分发。 | 已确认（静态）、重点复核 | — |
 | [0x7a540](0x7a540.c) | `BaseWidget::update_tire_isLearn` | BaseWidget：更新 tire\_isLearn。 | 已注释 | — |
-| [0x7a6bc](0x7a6bc.c) | `BaseWidget::slot_delayCheckisLearn` | 功能未能确认；仪表主控件 slot\_delayCheckisLearn 中可见停止定时器。 | 待确认 | — |
+| [0x7a6bc](0x7a6bc.c) | `BaseWidget::slot_delayCheckisLearn` | 延迟检查轮胎学习状态：仅在 MCU 胎压配置下读取轮胎信息与故障位，更新学习属性并在状态变化时重刷轮胎，最后停止定时器。 | 已确认（静态）、重点复核 | — |
 | [0x7a850](0x7a850.c) | `BaseWidget::eventFilter` | BaseWidget：过滤 Qt 事件。 | 已注释 | — |
-| [0x7a8c0](0x7a8c0.c) | `QtPrivate::QSlotObject<void(FnClickDialog::*)(_tStrInfo_SetIt2),QtPrivate::List<_tStrInfo_SetIt2>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x0007a900） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x7a8c0](0x7a8c0.c) | `QtPrivate::QSlotObject<void(FnClickDialog::*)(_tStrInfo_SetIt2),QtPrivate::List<_tStrInfo_SetIt2>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0007a900） 原始 ELF Thumb 线性反汇编可达警告点 0x7a900，Qt 槽分发器 impl 尾部为 mov ip, r4；ldr r0, \[r0, #0xc\]；str r0, \[sp, #8\]；mov r0, r5；pop {r4, r5}；bx ip；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。 |
 | [0x7a92c](0x7a92c.c) | `FnClickDialog::refreshCloseTimer` | 调用 QTimer::stop 停止 Qt 定时器；调用 QTimer::start 启动 Qt 定时器。 | 已注释 | — |
 | [0x7a948](0x7a948.c) | `FnClickDialog::~FnClickDialog` | 析构 FnClickDialog 对象。 | 已注释 | — |
 | [0x7a97c](0x7a97c.c) | `FnClickDialog::~FnClickDialog` | 析构 FnClickDialog 对象。 | 已注释 | — |
@@ -2176,72 +2176,72 @@
 | [0x7a99e](0x7a99e.c) | `FnClickDialog::handlebarHide` | FnClickDialog handlebarHide 中可见隐藏控件。 | 已注释 | — |
 | [0x7a9bc](0x7a9bc.c) | `FnClickDialog::updataVolumeHide` | FnClickDialog updataVolumeHide（音量） 中可见隐藏控件。 | 已注释 | — |
 | [0x7a9d2](0x7a9d2.c) | `FnClickDialog::autoLightHide` | FnClickDialog autoLightHide 中可见隐藏控件。 | 已注释 | — |
-| [0x7a9ec](0x7a9ec.c) | `__gnu_cxx::__to_xstring<std::__cxx11::string,char>` | 功能未能确认；可见对 std::\_\_cxx11::string::\_M\_create、std::\_\_cxx11::string::\_S\_copy\_chars 的调用。 | 待确认 | — |
+| [0x7a9ec](0x7a9ec.c) | `__gnu_cxx::__to_xstring<std::__cxx11::string,char>` | std::string 格式化辅助包装：用指定 printf 风格函数向 128 字节栈缓冲输出内容，按长度构造短/长字符串。 | 已确认（静态）、重点复核 | — |
 | [0x7aa58](0x7aa58.c) | `FnClickDialog::changeLanguage` | FnClickDialog changeLanguage（语言） 中可见取本地化文本、更新标签文本。 | 已注释 | — |
 | [0x7aca8](0x7aca8.c) | `FnClickDialog::setViewPos` | FnClickDialog：设置 ViewPos。 | 已注释 | — |
-| [0x7ad5c](0x7ad5c.c) | `FnClickDialog::autoLightOff` | 功能未能确认；可见对 QString::QString、QWidget::setStyleSheet 的调用。 | 待确认 | — |
-| [0x7adb0](0x7adb0.c) | `FnClickDialog::autoLightOn` | 功能未能确认；可见对 QString::QString、QWidget::setStyleSheet 的调用。 | 待确认 | — |
-| [0x7ae04](0x7ae04.c) | `FnClickDialog::changeAutoLight` | 功能未能确认；可见对 IpcModule::get\_ipc\_setItem2、autoLightOn 的调用。 | 待确认 | — |
+| [0x7ad5c](0x7ad5c.c) | `FnClickDialog::autoLightOff` | 自动灯光控件的未选中样式：把控件样式设为透明背景、60% 白色文字，先写入选中样式再覆盖为未选中。 | 已确认（静态）、重点复核 | — |
+| [0x7adb0](0x7adb0.c) | `FnClickDialog::autoLightOn` | 自动灯光控件的选中样式：把控件样式设为 20% 白色背景、100% 白色文字。 | 已确认（静态）、重点复核 | — |
+| [0x7ae04](0x7ae04.c) | `FnClickDialog::changeAutoLight` | 切换自动灯光开关：读取 Ipc 设置项状态，更新按钮样式并把取反后的开关值写回。 | 已确认（静态）、重点复核 | — |
 | [0x7ae40](0x7ae40.c) | `FnClickDialog::updateFnView` | FnClickDialog：更新 FnView。 | 已注释 | — |
-| [0x7ae54](0x7ae54.c) | `FUN_0007ae54` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x7ae54](0x7ae54.c) | `FUN_0007ae54` | Qt 共享指针外部引用计数释放：原子减计数，归零时调用删除器或 operator\_delete 释放控制数据。 | 已确认（静态）、重点复核 | — |
 | [0x7ae7a](0x7ae7a.c) | `QSharedPointer<InfoModulePlugin>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x7ae8c](0x7ae8c.c) | `qSharedPointerDynamicCast<InfoModulePlugin,spappframework::Module>` | 功能未能确认；可见对 \_\_dynamic\_cast、ExclusiveAccess 的调用。 | 待确认 | — |
+| [0x7ae8c](0x7ae8c.c) | `qSharedPointerDynamicCast<InfoModulePlugin,spappframework::Module>` | 共享指针动态转换：将 spappframework::Module 共享指针动态转换为 InfoModulePlugin，并维护 QObject 共享引用计数。 | 已确认（静态）、重点复核 | — |
 | [0x7af40](0x7af40.c) | `FnClickDialog::initSetting` | FnClickDialog：初始化 设置。 | 已注释 | — |
-| [0x7b06c](0x7b06c.c) | `FnClickDialog::moduleStateChanged` | 功能未能确认；可见对 QString::compare\_helper、initSetting 的调用。 | 待确认 | — |
+| [0x7b06c](0x7b06c.c) | `FnClickDialog::moduleStateChanged` | 模块状态变化槽：当模块名等于目标字符串且状态为2（已加载）时，调用 initSetting 初始化设置界面。 | 已确认（静态）、重点复核 | — |
 | [0x7b0a4](0x7b0a4.c) | `FnClickDialog::FnClickDialog` | 构造 FnClickDialog 对象。 | 已注释 | — |
 | [0x7b6ac](0x7b6ac.c) | `FnClickDialog::fn_close_timer` | FnClickDialog fn\_close\_timer 中可见隐藏控件、停止定时器。 | 已注释 | — |
 | [0x7b72c](0x7b72c.c) | `FnClickDialog::changeHandlebar` | FnClickDialog changeHandlebar 中可见显示控件、替换标签图像。 | 已注释 | — |
-| [0x7b8e8](0x7b8e8.c) | `FnClickDialog::setting_item2` | 功能未能确认；可见对 changeHandlebar 的调用。 | 待确认 | — |
-| [0x7b90e](0x7b90e.c) | `FnClickDialog::button_fn_up` | 功能未能确认；可见对 refreshCloseTimer、Api\_BtPhone::addCurrentVolume 的调用。 | 待确认 | — |
-| [0x7b99e](0x7b99e.c) | `FnClickDialog::button_fn_down` | 功能未能确认；可见对 refreshCloseTimer、Api\_BtPhone::minusCurrentVolume 的调用。 | 待确认 | — |
+| [0x7b8e8](0x7b8e8.c) | `FnClickDialog::setting_item2` | 设置项2数据槽：功能弹窗打开且当前页签为2时，调用 changeHandlebar 切换车把设置。 | 已确认（静态）、重点复核 | — |
+| [0x7b90e](0x7b90e.c) | `FnClickDialog::button_fn_up` | 功能弹窗上键：按当前页签调整对应项——音量加、车把档位减一、自动灯光切换。 | 已确认（静态）、重点复核 | — |
+| [0x7b99e](0x7b99e.c) | `FnClickDialog::button_fn_down` | 功能弹窗下键：按当前页签调整对应项——音量减、车把档位加一、自动灯光切换。 | 已确认（静态）、重点复核 | — |
 | [0x7ba30](0x7ba30.c) | `FnClickDialog::showFN` | FnClickDialog：显示 FN。 | 已注释 | — |
-| [0x7bc0c](0x7bc0c.c) | `FnClickDialog::button_fn` | 功能未能确认；可见对 showFN 的调用。 | 待确认 | — |
+| [0x7bc0c](0x7bc0c.c) | `FnClickDialog::button_fn` | 功能弹窗页签切换：首次打开置页签0并置开启标志，之后在0/1/2循环，重置关闭计时并显示弹窗。 | 已确认（静态）、重点复核 | — |
 | [0x7bc3c](0x7bc3c.c) | `CFmoto_Ride::~CFmoto_Ride` | 析构 CFmoto\_Ride 对象。 | 已注释 | — |
 | [0x7bc70](0x7bc70.c) | `CFmoto_Ride::~CFmoto_Ride` | 析构 CFmoto\_Ride 对象。 | 已注释 | — |
 | [0x7bc78](0x7bc78.c) | `CFmoto_Ride::~CFmoto_Ride` | 析构 CFmoto\_Ride 对象。 | 已注释 | — |
 | [0x7bc8a](0x7bc8a.c) | `CFmoto_Ride::~CFmoto_Ride` | 析构 CFmoto\_Ride 对象。 | 已注释 | — |
-| [0x7bc94](0x7bc94.c) | `CFmoto_Ride::get_sys_CFmoto_Ride` | 功能未能确认；可见对 property\_get、strcmp 的调用。 | 待确认 | — |
+| [0x7bc94](0x7bc94.c) | `CFmoto_Ride::get_sys_CFmoto_Ride` | 读取 CFmoto Ride 系统开关：系统属性 persist.sys.CFmoto\_Ride 为 "exist" 或非 "yes" 时启用（this\[0x18\]=1），否则关闭。 | 已确认（静态）、重点复核 | — |
 | [0x7bce8](0x7bce8.c) | `CFmoto_Ride::set_sys_CFmoto_Ride` | CFmoto\_Ride：设置 sys\_CFmoto\_Ride。 | 已注释 | — |
 | [0x7bcfc](0x7bcfc.c) | `CFmoto_Ride::CFmoto_Ride_show` | CFmoto\_Ride CFmoto\_Ride\_show 中可见显示控件。 | 已注释 | — |
 | [0x7bd3e](0x7bd3e.c) | `CFmoto_Ride::CFmoto_Ride_hide` | CFmoto\_Ride CFmoto\_Ride\_hide 中可见隐藏控件。 | 已注释 | — |
 | [0x7bd76](0x7bd76.c) | `CFmoto_Ride::Get_CFmoto_Ride` | CFmoto\_Ride Get\_CFmoto\_Ride 中可见隐藏控件。 | 已注释 | — |
 | [0x7bd8c](0x7bd8c.c) | `CFmoto_Ride::CFmoto_Ride` | 构造 CFmoto\_Ride 对象。 | 已注释 | — |
-| [0x7c304](0x7c304.c) | `QByteArray::detach` | 功能未能确认；可见对 QByteArray::reallocData 的调用。 | 待确认 | — |
+| [0x7c304](0x7c304.c) | `QByteArray::detach` | QByteArray 写时复制分离：共享引用计数&gt;1或容量非0x10时按需重新分配数据并复制。 | 已确认（静态）、重点复核 | — |
 | [0x7c332](0x7c332.c) | `ConfigWord::getRechargeState` | ConfigWord：读取 RechargeState。 | 已注释 | — |
 | [0x7c354](0x7c354.c) | `ConfigWord::isUnableFestival` | ConfigWord：判断是否为 UnableFestival。 | 已注释 | — |
-| [0x7c3b4](0x7c3b4.c) | `Hexstring2QByteArray` | 功能未能确认；可见对 QString::mid、QString::toInt 的调用。 | 待确认 | — |
-| [0x7c420](0x7c420.c) | `FUN_0007c420` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x7c3b4](0x7c3b4.c) | `Hexstring2QByteArray` | 十六进制字符串转 QByteArray：每2个字符取子串解析为整数并 append 到结果。 | 已确认（静态）、重点复核 | — |
+| [0x7c420](0x7c420.c) | `FUN_0007c420` | Qt 共享指针外部引用计数释放辅助（Ipc 版本）：原子减计数，归零时调用删除器或释放控制块。 | 已确认（静态）、重点复核 | — |
 | [0x7c446](0x7c446.c) | `QSharedPointer<IpcModulePlugin>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x7c458](0x7c458.c) | `qSharedPointerDynamicCast<IpcModulePlugin,spappframework::Module>` | 功能未能确认；可见对 \_\_dynamic\_cast、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x7c500](0x7c500.c) | `ConfigWord::GetConfigWord` | 功能未能确认；可见对 spappframework::ModuleManager::self、QString::fromAscii\_helper 的调用。 | 待确认 | — |
+| [0x7c458](0x7c458.c) | `qSharedPointerDynamicCast<IpcModulePlugin,spappframework::Module>` | 共享指针动态转换：将 spappframework::Module 共享指针转换为 IpcModulePlugin，并维护 QObject 引用计数。 | 已确认（静态）、重点复核 | — |
+| [0x7c500](0x7c500.c) | `ConfigWord::GetConfigWord` | 读取 IPC 配置字：通过模块管理器取得 ipc 模块并转成 IpcModulePlugin，循环最多10次读取配置字，等待到非全零有效数据。 | 已确认（静态）、重点复核 | — |
 | [0x7c7d0](0x7c7d0.c) | `ConfigWord::ConfigWord` | 构造 ConfigWord 对象。 | 已注释 | — |
 | [0x7dcfc](0x7dcfc.c) | `ConfigWord::getUnlockStatus` | ConfigWord：读取 UnlockStatus。 | 已注释 | — |
-| [0x7dd5c](0x7dd5c.c) | `FUN_0007dd5c` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x7dd7a](0x7dd7a.c) | `FUN_0007dd7a` | 功能未能确认；可见对 QtPrivate::RefCount::ref、strlen 的调用。 | 待确认 | — |
-| [0x7ddc4](0x7ddc4.c) | `FUN_0007ddc4` | 功能未能确认；可见对 QString::QString 的调用。 | 待确认 | — |
-| [0x7de24](0x7de24.c) | `FUN_0007de24` | 功能未能确认；可见对 QString::toUtf8\_helper、std::\_\_throw\_logic\_error 的调用。 | 待确认 | — |
+| [0x7dd5c](0x7dd5c.c) | `FUN_0007dd5c` | 向量元素搬移辅助：把源区间 \[param\_3, param\_2) 拷贝到目标 param\_1，空区间或同址时跳过。 | 已确认（静态）、重点复核 | — |
+| [0x7dd7a](0x7dd7a.c) | `FUN_0007dd7a` | QString 拼接辅助：复制输入 QString，再把 UTF-8 字符串 param\_3 追加到末尾并返回。 | 已确认（静态）、重点复核 | — |
+| [0x7ddc4](0x7ddc4.c) | `FUN_0007ddc4` | 初始化 QVector&lt;TextElement&gt; 数组元素：清零索引字段并设置默认文本、宽度/高度和颜色。 | 已确认（静态）、重点复核 | — |
+| [0x7de24](0x7de24.c) | `FUN_0007de24` | 菜单文本翻译：QString→UTF-8→std::string 后调用 QCoreApplication::translate("TrMenu",...) 返回翻译结果。 | 已确认（静态）、重点复核 | — |
 | [0x7dee8](0x7dee8.c) | `TextElement::TextElement` | 构造 TextElement 对象。 | 已注释 | — |
 | [0x7df12](0x7df12.c) | `GeneralDialog::setDialogShadow` | GeneralDialog：设置 DialogShadow。 | 已注释 | — |
 | [0x7df74](0x7df74.c) | `GeneralDialog::getDialogVisiable` | GeneralDialog：读取 DialogVisiable。 | 已注释 | — |
 | [0x7df7a](0x7df7a.c) | `TextElement::~TextElement` | 析构 TextElement 对象。 | 已注释 | — |
-| [0x7df90](0x7df90.c) | `FUN_0007df90` | 功能未能确认；可见对 TextElement、QArrayData::deallocate 的调用。 | 待确认 | — |
-| [0x7dfc0](0x7dfc0.c) | `GeneralDialog::wrapText` | 功能未能确认；可见对 QString::QString、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x7df90](0x7df90.c) | `FUN_0007df90` | 释放 QVector&lt;TextElement&gt; 数据：对每个 0x20 字节元素调用 TextElement 析构，再 QArrayData::deallocate。 | 已确认（静态）、重点复核 | — |
+| [0x7dfc0](0x7dfc0.c) | `GeneralDialog::wrapText` | 文本换行/截断显示：按显示宽度截取文本并加 "..." 省略号，外层加引号，超长时在 param\_3 处插入换行。 | 已确认（静态）、重点复核 | — |
 | [0x7e144](0x7e144.c) | `QVector<TextElement>::~QVector` | 析构 QVector 对象。 | 已注释 | — |
 | [0x7e15a](0x7e15a.c) | `QVector<LineElement>::~QVector` | 析构 QVector 对象。 | 已注释 | — |
 | [0x7e174](0x7e174.c) | `QList<QLabel*>::~QList` | 析构 QList 对象。 | 已注释 | — |
 | [0x7e18a](0x7e18a.c) | `TextElement::TextElement` | 构造 TextElement 对象。 | 已注释 | — |
-| [0x7e1b2](0x7e1b2.c) | `QList<QLabel*>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
+| [0x7e1b2](0x7e1b2.c) | `QList<QLabel*>::detach_helper_grow` | QList&lt;QLabel\*&gt; 扩容分离辅助：调用 QListData::detach\_grow 扩容并把前后元素分段搬移，返回新元素槽地址。 | 已确认（静态）、重点复核 | — |
 | [0x7e22a](0x7e22a.c) | `QList<QLabel*>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x7e260](0x7e260.c) | `QList<QLabel*>::detach` | 功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
+| [0x7e260](0x7e260.c) | `QList<QLabel*>::detach` | QList&lt;QLabel\*&gt; 写时复制分离：引用计数&gt;1时调用 QListData::detach 并复制元素数据。 | 已确认（静态）、重点复核 | — |
 | [0x7e2ac](0x7e2ac.c) | `GeneralDialog::clearBluetoothDialogElements` | GeneralDialog：清除 BluetoothDialogElements。 | 已注释 | — |
 | [0x7e314](0x7e314.c) | `QTypedArrayData<TextElement>::allocate` | 将调用转交给 QArrayData::allocate。 | 已注释 | — |
-| [0x7e320](0x7e320.c) | `QVector<TextElement>::reallocData` | 功能未能确认；可见对 TextElement、allocate 的调用。 | 待确认 | — |
-| [0x7e45c](0x7e45c.c) | `QVector<TextElement>::detach` | 功能未能确认；可见对 reallocData、allocate 的调用。 | 待确认 | — |
+| [0x7e320](0x7e320.c) | `QVector<TextElement>::reallocData` | QVector&lt;TextElement&gt; 扩容/缩容：按新长度重新分配或复用空间，搬移并构造/析构 TextElement（默认文本、颜色）。 | 已确认（静态）、重点复核 | — |
+| [0x7e45c](0x7e45c.c) | `QVector<TextElement>::detach` | QVector&lt;TextElement&gt; 写时复制分离：共享引用&gt;1时按当前容量调用 reallocData，空容量则重新分配。 | 已确认（静态）、重点复核 | — |
 | [0x7e48c](0x7e48c.c) | `QVector<TextElement>::append` | QVector：在末尾追加内容。 | 已注释 | — |
 | [0x7e4f8](0x7e4f8.c) | `QVector<TextElement>::QVector` | 构造 QVector 对象。 | 已注释 | — |
 | [0x7e576](0x7e576.c) | `QTypedArrayData<LineElement>::allocate` | 将调用转交给 QArrayData::allocate。 | 已注释 | — |
-| [0x7e584](0x7e584.c) | `QVector<LineElement>::reallocData` | 功能未能确认；可见对 allocate、qBadAlloc 的调用。 | 待确认 | — |
-| [0x7e6b8](0x7e6b8.c) | `QVector<LineElement>::detach` | 功能未能确认；可见对 reallocData、allocate 的调用。 | 待确认 | — |
+| [0x7e584](0x7e584.c) | `QVector<LineElement>::reallocData` | QVector&lt;LineElement&gt; 重分配及初始化：按新长度分配/复用空间并搬移 0x10 字节元素，新增元素填充默认值。 | 已确认（静态）、重点复核 | — |
+| [0x7e6b8](0x7e6b8.c) | `QVector<LineElement>::detach` | QVector&lt;LineElement&gt; 写时复制分离：共享引用&gt;1时按当前容量调用 reallocData，空容量则重新分配。 | 已确认（静态）、重点复核 | — |
 | [0x7e6e8](0x7e6e8.c) | `QVector<LineElement>::append` | QVector：在末尾追加内容。 | 已注释 | — |
 | [0x7e742](0x7e742.c) | `QVector<LineElement>::QVector` | 构造 QVector 对象。 | 已注释 | — |
 | [0x7e7bc](0x7e7bc.c) | `GeneralDialog::initBluetoothDialogElements` | GeneralDialog：初始化 BluetoothDialogElements。 | 已注释 | — |
@@ -2265,12 +2265,12 @@
 | [0x7fb40](0x7fb40.c) | `GeneralDialog::setDialogBackground` | GeneralDialog：设置 DialogBackground。 | 已注释 | — |
 | [0x7fc74](0x7fc74.c) | `GeneralDialog::setDialogIcon` | GeneralDialog：设置 DialogIcon。 | 已注释 | — |
 | [0x7fd60](0x7fd60.c) | `GeneralDialog::setDialogShowDetails` | GeneralDialog：设置 DialogShowDetails。 | 已注释 | — |
-| [0x800e4](0x800e4.c) | `qInitResources_images` | 功能未能确认；可见对 qRegisterResourceData 的调用。 | 待确认 | — |
-| [0x80108](0x80108.c) | `qCleanupResources_images` | 功能未能确认；可见对 qUnregisterResourceData 的调用。 | 待确认 | — |
-| [0x8012c](0x8012c.c) | `FUN_0008012c` | 功能未能确认；可见对 qCleanupResources\_images 的调用。 | 待确认 | — |
-| [0x80138](0x80138.c) | `qInitResources_res` | 功能未能确认；可见对 qRegisterResourceData 的调用。 | 待确认 | — |
-| [0x8015c](0x8015c.c) | `qCleanupResources_res` | 功能未能确认；可见对 qUnregisterResourceData 的调用。 | 待确认 | — |
-| [0x80180](0x80180.c) | `FUN_00080180` | 功能未能确认；可见对 qCleanupResources\_res 的调用。 | 待确认 | — |
+| [0x800e4](0x800e4.c) | `qInitResources_images` | Qt 静态图像资源初始化：以空数据调用 qRegisterResourceData 并返回成功。 | 已确认（静态）、重点复核 | — |
+| [0x80108](0x80108.c) | `qCleanupResources_images` | Qt 静态图像资源清理：以空数据调用 qUnregisterResourceData 并返回成功。 | 已确认（静态）、重点复核 | — |
+| [0x8012c](0x8012c.c) | `FUN_0008012c` | 图像资源清理包装：调用 qCleanupResources\_images 后原样返回传入参数。 | 已确认（静态）、重点复核 | — |
+| [0x80138](0x80138.c) | `qInitResources_res` | Qt 静态资源初始化：以空数据调用 qRegisterResourceData 并返回成功。 | 已确认（静态）、重点复核 | — |
+| [0x8015c](0x8015c.c) | `qCleanupResources_res` | Qt 静态资源清理：以空数据调用 qUnregisterResourceData 并返回成功。 | 已确认（静态）、重点复核 | — |
+| [0x80180](0x80180.c) | `FUN_00080180` | 资源清理包装：调用 qCleanupResources\_res 后原样返回传入参数。 | 已确认（静态）、重点复核 | — |
 | [0x80190](0x80190.c) | `TrCommon::metaObject` | TrCommon：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x801b8](0x801b8.c) | `TrCommon::~TrCommon` | 析构 TrCommon 对象。 | 已注释 | — |
 | [0x801d8](0x801d8.c) | `TrCommon::~TrCommon` | 析构 TrCommon 对象。 | 已注释 | — |
@@ -2280,19 +2280,19 @@
 | [0x80248](0x80248.c) | `qt_plugin_query_metadata` | 返回表达式 &amp;DAT\_000b0c40 的值。 | 已注释 | — |
 | [0x80254](0x80254.c) | `QWeakPointer<QObject>::~QWeakPointer` | 析构 QWeakPointer 对象。 | 已注释 | — |
 | [0x8026e](0x8026e.c) | `QPointer<QObject>::~QPointer` | 析构 QPointer 对象。 | 已注释 | — |
-| [0x8027a](0x8027a.c) | `QWeakPointer<QObject>::assign<QObject>` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x802d0](0x802d0.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x8027a](0x8027a.c) | `QWeakPointer<QObject>::assign<QObject>` | QWeakPointer 赋值：获取目标的 ExternalRefCountData 引用计数，替换旧弱引用并在需要时释放旧控制块。 | 已确认（静态）、重点复核 | — |
+| [0x802d0](0x802d0.c) | `qt_plugin_instance` | Qt 插件实例入口：延迟创建并缓存 CfEasyConnectActivity 单例（用 QWeakPointer 保存），返回实例指针或空。 | 已确认（静态）、重点复核 | — |
 | [0x80370](0x80370.c) | `CfEasyConnectActivity::qt_metacast` | CfEasyConnectActivity：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x803c4](0x803c4.c) | `CfEasyConnectActivity::qt_metacall` | CfEasyConnectActivity：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x803cc](0x803cc.c) | `ClusterWidget::metaObject` | ClusterWidget：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x803f4](0x803f4.c) | `ClusterView::metaObject` | ClusterView：返回 Qt 元对象信息。 | 已注释 | — |
-| [0x8041c](0x8041c.c) | `FUN_0008041c` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
+| [0x8041c](0x8041c.c) | `FUN_0008041c` | 空桩函数：对参数0、1以及其它取值均直接返回，无实际处理。 | 已确认（静态）、重点复核 | — |
 | [0x80438](0x80438.c) | `ClusterWidget::qt_metacast` | ClusterWidget：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x80464](0x80464.c) | `ClusterWidget::qt_metacall` | ClusterWidget：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x8049c](0x8049c.c) | `ClusterView::qt_metacast` | ClusterView：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x804c8](0x804c8.c) | `ClusterView::qt_metacall` | ClusterView：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x804cc](0x804cc.c) | `BaseWidget::enter_Esayconnect` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x804ce](0x804ce.c) | `BaseWidget::dialogPos` | 功能未能确认；通过 \*in\_r1 + 0xd4 处的函数指针间接调用。 | 待确认 | — |
+| [0x804ce](0x804ce.c) | `BaseWidget::dialogPos` | 计算弹窗位置：通过对象的两个虚表方法取得基准坐标，写入 x/y 以及加固定宽高偏移的矩形。 | 已确认（静态）、重点复核 | — |
 | [0x804fc](0x804fc.c) | `BaseWidget::dialogPosX` | 直接返回常量 0x212。 | 已注释 | — |
 | [0x80502](0x80502.c) | `BaseWidget::dialogPosY` | 直接返回常量 1。 | 已注释 | — |
 | [0x80506](0x80506.c) | `BaseWidget::hasSpeedToZear` | BaseWidget：检查是否具有 SpeedToZear。 | 已注释 | — |
@@ -2302,19 +2302,19 @@
 | [0x80516](0x80516.c) | `BaseWidget::hasCheckAnim` | BaseWidget：检查是否具有 CheckAnim。 | 已注释 | — |
 | [0x8051a](0x8051a.c) | `BaseWidget::screenWidth` | 直接返回常量 0x400。 | 已注释 | — |
 | [0x80520](0x80520.c) | `BaseWidget::screenHeight` | 直接返回常量 600。 | 已注释 | — |
-| [0x80528](0x80528.c) | `BaseWidget::speedFourWheel` | 功能未能确认；可见对 VectorSignedToFloat 的调用。 | 待确认 | — |
+| [0x80528](0x80528.c) | `BaseWidget::speedFourWheel` | 四轮车速显示换算：低于0x15f时乘1.1取整，否则加4。 | 已确认（静态）、重点复核 | — |
 | [0x80558](0x80558.c) | `BaseWidget::isVoltageByHardWire` | BaseWidget：判断是否为 VoltageByHardWire。 | 已注释 | — |
 | [0x8055c](0x8055c.c) | `BaseWidget::updateUIMusicInfo` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x80560](0x80560.c) | `MyCluster::metaObject` | MyCluster：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x80588](0x80588.c) | `BaseWidget::createDialog` | BaseWidget：创建 Dialog。 | 已注释 | — |
-| [0x805d0](0x805d0.c) | `BaseWidget::speedTurnWheel` | 功能未能确认；检查条件 param\_1 &lt; 4。 | 待确认 | — |
-| [0x80620](0x80620.c) | `QList<int>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、memcpy 的调用。 | 待确认 | — |
+| [0x805d0](0x805d0.c) | `BaseWidget::speedTurnWheel` | 转向/车速曲线换算：按区间分段计算显示车速，低速取0，分段加偏移，上限0xbae。 | 已确认（静态）、重点复核 | — |
+| [0x80620](0x80620.c) | `QList<int>::detach_helper_grow` | QList&lt;int&gt; 扩容分离辅助：QListData::detach\_grow 扩容并 memcpy 搬移前后两段元素，返回新元素地址。 | 已确认（静态）、重点复核 | — |
 | [0x806b2](0x806b2.c) | `QList<int>::append` | QList：在末尾追加内容。 | 已注释 | — |
 | [0x806e8](0x806e8.c) | `BaseWidget::setOptionalInfo2List` | BaseWidget：设置 OptionalInfo2List。 | 已注释 | — |
 | [0x8073a](0x8073a.c) | `BaseWidget::setOptionalInfo1List` | BaseWidget：设置 OptionalInfo1List。 | 已注释 | — |
 | [0x80768](0x80768.c) | `MyCluster::qt_metacast` | MyCluster：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x80794](0x80794.c) | `MyCluster::qt_metacall` | MyCluster：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
-| [0x80798](0x80798.c) | `BaseWidget::event` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x80798](0x80798.c) | `BaseWidget::event` | QEvent 事件处理：对 FocusIn(8)/FocusOut(9) 事件打印日志，然后调用 QWidget::event 默认处理。 | 已确认（静态）、重点复核 | — |
 | [0x8084c](0x8084c.c) | `BaseTheme::clickLogo` | 直接返回常量 0。 | 已注释 | — |
 | [0x80850](0x80850.c) | `BaseTheme::clickModeAdd` | 直接返回常量 0。 | 已注释 | — |
 | [0x80854](0x80854.c) | `BaseTheme::clickModeSub` | 直接返回常量 0。 | 已注释 | — |
@@ -2375,7 +2375,7 @@
 | [0x808ca](0x808ca.c) | `BaseTheme::updateViewCVTTemp` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x808cc](0x808cc.c) | `BaseTheme::viewShowCameraLight` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x808ce](0x808ce.c) | `BaseTheme::viewHideCameraLight` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x808d0](0x808d0.c) | `BaseTheme::viewShowCameraBatt` | 功能未能确认。 | 待确认 | — |
+| [0x808d0](0x808d0.c) | `BaseTheme::viewShowCameraBatt` | 打包摄像头电量显示参数：把 int 与 bool 合并为 64 位值返回（bool 置于高字节）。 | 已确认（静态）、重点复核 | — |
 | [0x808d2](0x808d2.c) | `BaseTheme::viewHideCameraBatt` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x808d4](0x808d4.c) | `BaseTheme::updateCameraPlaying` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x808d6](0x808d6.c) | `BaseTheme::updateCameraNoPlay` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -2472,13 +2472,13 @@
 | [0x809bc](0x809bc.c) | `BoardTopBar::metaObject` | BoardTopBar：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x809e4](0x809e4.c) | `DashTheme01DoubleClickDelegate::metaObject` | DashTheme01DoubleClickDelegate：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x80a0c](0x80a0c.c) | `DashTheme01::metaObject` | DashTheme01：返回 Qt 元对象信息。 | 已注释 | — |
-| [0x80a34](0x80a34.c) | `DashTheme01DoubleClickDelegate::slot_oneClick` | 功能未能确认；DashTheme01DoubleClickDelegate slot\_oneClick 中可见停止定时器，间接调用目标待核。 | 待确认 | unresolved 跳转目标未完全恢复（0x00080a60） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x80a34](0x80a34.c) | `DashTheme01DoubleClickDelegate::slot_oneClick` | 双击委托单键超时槽：清标志并停止定时器，随后通过保存的成员函数指针调用目标对象的方法。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00080a60） 原始 ELF Thumb 线性反汇编可达警告点 0x80a60，尾部为 it ne；ldrne r2, \[r2, r1\]；pop.w {r4, lr}；it ne；ldrne r3, \[r2, r3\]；bx r3；经对象虚表槽/运行时成员函数指针间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。 |
 | [0x80a70](0x80a70.c) | `DashTheme01DoubleClickDelegate::qt_metacast` | DashTheme01DoubleClickDelegate：根据类型名转换 Qt 对象指针。 | 已注释 | — |
-| [0x80a9c](0x80a9c.c) | `DashTheme01DoubleClickDelegate::NewTimer` | 功能未能确认；可见对 QTimer::QTimer、QObject::connectImpl 的调用。 | 待确认 | — |
+| [0x80a9c](0x80a9c.c) | `DashTheme01DoubleClickDelegate::NewTimer` | 双击委托初始化定时器：若尚未创建则 new QTimer(this)，连接 timeout 信号到 slot\_oneClick。 | 已确认（静态）、重点复核 | — |
 | [0x80b2c](0x80b2c.c) | `DashTheme01DoubleClickDelegate::~DashTheme01DoubleClickDelegate` | 析构 DashTheme01DoubleClickDelegate 对象。 | 已注释 | — |
 | [0x80b4c](0x80b4c.c) | `DashTheme01DoubleClickDelegate::~DashTheme01DoubleClickDelegate` | 析构 DashTheme01DoubleClickDelegate 对象。 | 已注释 | — |
-| [0x80b5e](0x80b5e.c) | `FUN_00080b5e` | 功能未能确认；可见对 QString::QString、QString::arg 的调用。 | 待确认 | — |
-| [0x80b90](0x80b90.c) | `QtPrivate::QSlotObject<void(DashTheme01DoubleClickDelegate::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00080bc0） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x80b5e](0x80b5e.c) | `FUN_00080b5e` | DashTheme01 动作分发：按参数处理演示初始化、音量加减/显示、通话时长显示与档位刷新。 | 已确认（静态）、重点复核 | — |
+| [0x80b90](0x80b90.c) | `QtPrivate::QSlotObject<void(DashTheme01DoubleClickDelegate::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00080bc0） 原始 ELF Thumb 线性反汇编可达警告点 0x80bc0，Qt 槽分发器 impl 尾部为 it mi；ldrmi r2, \[r2, r4\]；pop {r4, r5}；it mi；ldrmi r3, \[r2, r3\]；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。 |
 | [0x80bee](0x80bee.c) | `DashTheme01DoubleClickDelegate::qt_metacall` | DashTheme01DoubleClickDelegate：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x80c20](0x80c20.c) | `BoardTopBar::~BoardTopBar` | 析构 BoardTopBar 对象。 | 已注释 | — |
 | [0x80c84](0x80c84.c) | `BoardTopBar::~BoardTopBar` | 析构 BoardTopBar 对象。 | 已注释 | — |
@@ -2531,9 +2531,9 @@
 | [0x81304](0x81304.c) | `ecDeclarationView::returnSignal` | 发出 ecDeclarationView 的 returnSignal 信号。 | 已注释 | — |
 | [0x81324](0x81324.c) | `ecWifiHelpView::returnSignal` | 发出 ecWifiHelpView 的 returnSignal 信号。 | 已注释 | — |
 | [0x81344](0x81344.c) | `ecQRCodeUrlView::returnSignal` | 发出 ecQRCodeUrlView 的 returnSignal 信号。 | 已注释 | — |
-| [0x81364](0x81364.c) | `FUN_00081364` | 功能未能确认；可见触发 Qt 信号分发的操作。 | 待确认 | — |
-| [0x81550](0x81550.c) | `FUN_00081550` | 功能未能确认；可见触发 Qt 信号分发的操作。 | 待确认 | — |
-| [0x815c0](0x815c0.c) | `FUN_000815c0` | 功能未能确认；可见对 ecAboutView::returnSignal、ecAboutView::dialogClicked 的调用。 | 待确认 | — |
+| [0x81364](0x81364.c) | `FUN_00081364` | ecConnectView 信号索引映射/派发：参数为0时按信号索引激活对应 QMetaObject 信号，参数10时把四个成员信号函数指针映射为枚举值。 | 已确认（静态）、重点复核 | — |
+| [0x81550](0x81550.c) | `FUN_00081550` | ecConnectingView 信号索引映射/派发：参数0时按子信号0/1激活对应信号，参数10时把 aboutSignal/returnSignal 映射为0/1。 | 已确认（静态）、重点复核 | — |
+| [0x815c0](0x815c0.c) | `FUN_000815c0` | ecAboutView 信号派发/索引映射：按信号索引调用返回/弹窗点击/显示弹窗/计时槽，参数10时映射 returnSignal 为0。 | 已确认（静态）、重点复核 | — |
 | [0x81640](0x81640.c) | `FUN_00081640` | 由 EasyConnectWidget::qt\_metacall（0x81a48）转入，按元方法编号分派调用，支持按信号指针反查编号。 | 已注释 | — |
 | [0x817dc](0x817dc.c) | `EasyConnectWidget::qt_metacast` | EasyConnectWidget：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x8180c](0x8180c.c) | `ecConnectView::qt_metacast` | ecConnectView：根据类型名转换 Qt 对象指针。 | 已注释 | — |
@@ -2577,13 +2577,13 @@
 | [0x81f6a](0x81f6a.c) | `BaseDialog::changePhoenDialogStyle` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x81f6c](0x81f6c.c) | `BaseDialog::changeFaultDialogStyle` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x81f6e](0x81f6e.c) | `BaseDialog::isShowTBox` | BaseDialog：判断是否为 ShowTBox。 | 已注释 | — |
-| [0x81f72](0x81f72.c) | `QtPrivate::ConverterFunctor<QSharedPointer<MyQGraphicsPixmapItem>,QObject*,QtPrivate::QSmartPointerConvertFunctor<QSharedPointer<MyQGraphicsPixmapItem>>>::convert` | 功能未能确认。 | 待确认 | — |
-| [0x81f7a](0x81f7a.c) | `QtPrivate::ConverterFunctor<QSharedPointer<QGraphicsScene>,QObject*,QtPrivate::QSmartPointerConvertFunctor<QSharedPointer<QGraphicsScene>>>::convert` | 功能未能确认。 | 待确认 | — |
+| [0x81f72](0x81f72.c) | `QtPrivate::ConverterFunctor<QSharedPointer<MyQGraphicsPixmapItem>,QObject*,QtPrivate::QSmartPointerConvertFunctor<QSharedPointer<MyQGraphicsPixmapItem>>>::convert` | Qt 元类型转换器（MyQGraphicsPixmapItem）：把输入 QObject\* 共享指针原样复制到输出并报告成功。 | 已确认（静态）、重点复核 | — |
+| [0x81f7a](0x81f7a.c) | `QtPrivate::ConverterFunctor<QSharedPointer<QGraphicsScene>,QObject*,QtPrivate::QSmartPointerConvertFunctor<QSharedPointer<QGraphicsScene>>>::convert` | Qt 元类型转换器（QGraphicsScene）：把输入 QObject\* 共享指针原样复制到输出并报告成功。 | 已确认（静态）、重点复核 | — |
 | [0x81f84](0x81f84.c) | `BaseDialog::metaObject` | BaseDialog：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x81fac](0x81fac.c) | `BaseDialog::sig_ask_mcu_dialog_state` | 发出 BaseDialog 的 sig\_ask\_mcu\_dialog\_state 信号。 | 已注释 | — |
 | [0x81fdc](0x81fdc.c) | `BaseDialog::sig_CustomDialog_ctrl` | 发出 BaseDialog 的 sig\_CustomDialog\_ctrl 信号。 | 已注释 | — |
 | [0x81ffc](0x81ffc.c) | `BaseDialog::sig_MessageCenter` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
-| [0x82028](0x82028.c) | `FUN_00082028` | 功能未能确认；可见调用方 QtMetaTypePrivate::QMetaTypeFunctionHelper::Construct。 | 待确认 | — |
+| [0x82028](0x82028.c) | `FUN_00082028` | 共享指针引用计数增加：对控制块中两个原子计数各执行一次 ref。 | 已确认（静态）、重点复核 | — |
 | [0x8203e](0x8203e.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<MyQGraphicsPixmapItem>,true>::Construct` | 在调用方提供的存储中构造 Qt 元类型实例。 | 已注释 | — |
 | [0x8205e](0x8205e.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<MyQGraphicsPixmapItem>,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
 | [0x8208c](0x8208c.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<QGraphicsScene>,true>::Construct` | 在调用方提供的存储中构造 Qt 元类型实例。 | 已注释 | — |
@@ -2592,7 +2592,7 @@
 | [0x8221c](0x8221c.c) | `QtPrivate::ConverterFunctor<QSharedPointer<MyQGraphicsPixmapItem>,QObject*,QtPrivate::QSmartPointerConvertFunctor<QSharedPointer<MyQGraphicsPixmapItem>>>::~ConverterFunctor` | 析构 ConverterFunctor 对象。 | 已注释 | — |
 | [0x82230](0x82230.c) | `QtPrivate::SharedPointerMetaTypeIdHelper<QSharedPointer<QGraphicsScene>,true>::qt_metatype_id` | 按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。 | 已注释 | — |
 | [0x82370](0x82370.c) | `QtPrivate::ConverterFunctor<QSharedPointer<QGraphicsScene>,QObject*,QtPrivate::QSmartPointerConvertFunctor<QSharedPointer<QGraphicsScene>>>::~ConverterFunctor` | 析构 ConverterFunctor 对象。 | 已注释 | — |
-| [0x82382](0x82382.c) | `FUN_00082382` | 功能未能确认；可见调用方 QtMetaTypePrivate::QMetaTypeFunctionHelper::Destruct。 | 待确认 | — |
+| [0x82382](0x82382.c) | `FUN_00082382` | Qt 共享指针外部引用计数释放辅助：原子减计数，归零时调用删除器并释放控制块。 | 已确认（静态）、重点复核 | — |
 | [0x823a8](0x823a8.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<MyQGraphicsPixmapItem>,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x823be](0x823be.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<MyQGraphicsPixmapItem>,true>::Destruct` | 执行 Qt 元类型实例的析构处理。 | 已注释 | — |
 | [0x823ca](0x823ca.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QSharedPointer<QGraphicsScene>,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
@@ -2628,7 +2628,7 @@
 | [0x82758](0x82758.c) | `BaseTheme::sig_updateViewEleLevel` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0x82788](0x82788.c) | `BaseTheme::sig_click_back` | 发出 BaseTheme 的 sig\_click\_back 信号。 | 已注释 | — |
 | [0x827a8](0x827a8.c) | `BaseTheme::end_check_anim` | 发出 BaseTheme 的 end\_check\_anim 信号。 | 已注释 | — |
-| [0x827c8](0x827c8.c) | `FUN_000827c8` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | unresolved 跳转目标未完全恢复（0x00059a06） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x827c8](0x827c8.c) | `FUN_000827c8` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00059a06） 原始 ELF Thumb 0x827c8: tbb \[pc,r2\] 跳转表 case4 经 0x485dc Thumb→ARM veneer → GOT 重定位 0xc0138 (\_ZN9BaseTheme15slots\_hideSoundEv)；函数体 0x59a00 ldr r3,\[r0\]; ldr r3,\[r3,#0x488\]; bx r3(警告 0x59a06) 为虚表槽 +0x488 间接尾跳，目标由实际主题对象动态类型决定，按条件分支记录。 |
 | [0x8287c](0x8287c.c) | `BaseTheme::qt_metacast` | BaseTheme：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x828a8](0x828a8.c) | `BaseTheme::qt_metacall` | BaseTheme：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x828e4](0x828e4.c) | `DrawSound::qt_metacast` | DrawSound：根据类型名转换 Qt 对象指针。 | 已注释 | — |
@@ -2655,7 +2655,7 @@
 | [0x83c18](0x83c18.c) | `FnClickDialog::qt_metacast` | FnClickDialog：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x83c44](0x83c44.c) | `FnClickDialog::qt_metacall` | FnClickDialog：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x83c80](0x83c80.c) | `CFmoto_Ride::metaObject` | CFmoto\_Ride：返回 Qt 元对象信息。 | 已注释 | — |
-| [0x83ca8](0x83ca8.c) | `FUN_00083ca8` | 功能未能确认；可见对 CFmoto\_Ride::get\_sys\_CFmoto\_Ride、QWidget::show 的调用。 | 待确认 | — |
+| [0x83ca8](0x83ca8.c) | `FUN_00083ca8` | CFmoto Ride 界面信号处理：按信号索引读取系统开关并显示/隐藏控件，或切换/查询 CFmoto Ride 功能状态。 | 已确认（静态）、重点复核 | — |
 | [0x83cd4](0x83cd4.c) | `CFmoto_Ride::qt_metacast` | CFmoto\_Ride：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x83d00](0x83d00.c) | `CFmoto_Ride::qt_metacall` | CFmoto\_Ride：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x83d3c](0x83d3c.c) | `ConfigWord::metaObject` | ConfigWord：返回 Qt 元对象信息。 | 已注释 | — |
@@ -2670,7 +2670,7 @@
 | [0x83e4a](0x83e4a.c) | `MyQGraphicsPixmapItem::~MyQGraphicsPixmapItem` | 析构 MyQGraphicsPixmapItem 对象。 | 已注释 | — |
 | [0x83e50](0x83e50.c) | `MyQGraphicsPixmapItem::qt_metacast` | MyQGraphicsPixmapItem：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x83e94](0x83e94.c) | `MyQGraphicsPixmapItem::qt_metacall` | MyQGraphicsPixmapItem：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
-| [0x83f60](0x83f60.c) | `MyQGraphicsPixmapItem::itemChange` | 功能未能确认；可见对 QVariant::toUInt、QGraphicsPixmapItem::pixmap 的调用。 | 待确认 | — |
+| [0x83f60](0x83f60.c) | `MyQGraphicsPixmapItem::itemChange` | 图元场景变化处理：场景切换时若位图为空，按保存的 QString 路径加载 QPixmap 并设置到图元，随后释放路径字符串并交基类处理。 | 已确认（静态）、重点复核 | — |
 | [0x840a8](0x840a8.c) | `MyQGraphicsPixmapItem::itemChange` | 将调用转交给 itemChange。 | 已注释 | — |
 | [0x840b4](0x840b4.c) | `GeneralDialog::metaObject` | GeneralDialog：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x840dc](0x840dc.c) | `GeneralDialog::qt_metacast` | GeneralDialog：根据类型名转换 Qt 对象指针。 | 已注释 | — |

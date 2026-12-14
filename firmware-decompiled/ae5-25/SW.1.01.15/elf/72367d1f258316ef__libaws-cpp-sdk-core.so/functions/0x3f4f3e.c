@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate_buckets 的调用。
+// 功能：为哈希表分配桶数组：申请 buckets*sizeof(_Hash_node_base*) 内存并把所有桶头指针初始化为 null。
 // 名称：_M_allocate_buckets
 // 地址：0x3f4f3e
 // 组件：libaws-cpp-sdk-core.so

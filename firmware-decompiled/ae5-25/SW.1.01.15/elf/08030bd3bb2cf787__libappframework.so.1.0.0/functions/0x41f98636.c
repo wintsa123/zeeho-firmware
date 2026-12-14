@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QString 指针数组区间拷贝：逐个复制 QString 数据指针并调用 QtPrivate::RefCount::ref 增加引用。
 // 名称：FUN_41f98636
 // 地址：0x41f98636
 // 组件：libappframework.so.1.0.0

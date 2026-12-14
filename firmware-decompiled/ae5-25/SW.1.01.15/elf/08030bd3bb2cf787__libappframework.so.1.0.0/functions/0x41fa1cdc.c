@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getCurActivityName、getActivityByName 的调用。
+// 功能：向活动投递系统事件：事件为空返回 -1；BaseType 事件投递给 this+0x3c 的通用对象，其他类型按当前活动名查活动并经属性取 UI 对象后投递，UI 为空时告警返回 -1。
 // 名称：postEvent
 // 地址：0x41fa1cdc
 // 组件：libappframework.so.1.0.0

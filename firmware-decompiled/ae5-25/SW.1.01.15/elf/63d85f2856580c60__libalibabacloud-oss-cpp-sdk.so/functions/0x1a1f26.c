@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001a1ffe。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __shared_count<DefaultRetryStrategy,std::allocator<DefaultRetryStrategy>>、FUN_001a1ffe，读写参数对象字段，返回处理结果。
 // 名称：FUN_001a1f26
 // 地址：0x1a1f26
 // 组件：libalibabacloud-oss-cpp-sdk.so

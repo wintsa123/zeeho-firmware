@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 android::TEMPNAMEPLACEHOLDERVALUE，使用字符串 "true"，根据条件分支处理，读写参数对象字段。
 // 名称：operator<<
 // 地址：0x2e70c
 // 组件：libbinder.so

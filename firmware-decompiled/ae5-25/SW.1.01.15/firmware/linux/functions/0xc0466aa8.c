@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_5 与掩码 0x10 按位与的结果是否为零。
+// 功能：判断 zone 当前空闲页是否满足分配水位：处理 ALLOC_WMARK_LOW/HIGH/MIN 掩码、CMA 与高阶分配扣减、检查 free_pages 与 watermark。
 // 名称：__zone_watermark_ok
 // 地址：0xc0466aa8
 // 组件：Linux

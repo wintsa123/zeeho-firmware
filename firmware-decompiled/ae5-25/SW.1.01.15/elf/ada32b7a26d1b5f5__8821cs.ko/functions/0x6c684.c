@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_is_adapter_up、printk 的调用。
+// 功能：实现 rtw_mi_resume_process_normal：解析输入并执行相应处理流程；调用 rtw_is_adapter_up、printk、s、rtw_ap_restore_network、rtw_roaming，使用字符串 "%s%sRTW: %s(%s) fwstate:0x%08x - ??? "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_mi_resume_process_normal
 // 地址：0x6c684
 // 组件：8821cs.ko

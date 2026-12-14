@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内核 sendpage 封装：若 socket ops 提供 sendpage 则调用，否则回退到 sock_no_sendpage 用 sendmsg 发送页数据。
 // 名称：kernel_sendpage
 // 地址：0xc0616d50
 // 组件：Linux

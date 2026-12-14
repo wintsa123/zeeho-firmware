@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_should_stop、init_wait_entry 的调用。
+// 功能：IAP/EAN 内核线程主循环：检查 kthread_should_stop 正常退出，否则在事件等待队列 0xc084a818 上等待 DAT_c084a824 状态变化；醒来后根据请求类型处理 IAP/EAN 数据，usb_ep_queue 发送响应，并通过 device_create/device_destroy 切换 mfi_iap_unkown 与 apple 字符设备节点。
 // 名称：iap_ean_task_handle
 // 地址：0xc05dd8e8
 // 组件：Linux

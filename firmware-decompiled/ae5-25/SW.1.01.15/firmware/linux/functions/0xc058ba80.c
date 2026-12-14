@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_release_from_coherent、LZCOUNT 的调用。
+// 功能：devres 释放回调：把 dmam_alloc_coherent 分配的内存归还 DMA 层，优先 dma_release_from_coherent，否则走 dma_ops free。
 // 名称：dmam_coherent_release
 // 地址：0xc058ba80
 // 组件：Linux

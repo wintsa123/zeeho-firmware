@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：交换两个日志模块数组列表的内容：断言 allocator/item_size 一致且列表不同，逐字段交换 5 个成员
 // 名称：FUN_00577824
 // 地址：0x577824
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phonebook_db_delete、fopen 的调用。
+// 功能：重建电话本数据库并写入总条目数：删除旧库后以 wb+ 打开并写2字节条目计数。
 // 名称：phonebook_db_save_entries
 // 地址：0x52e34
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：报告发送路径的异常中止存根：调用 software_udf 触发未定义指令，阻止错误分支继续。
 // 名称：xfrm_send_report.part.0
 // 地址：0xc0692e50
 // 组件：Linux

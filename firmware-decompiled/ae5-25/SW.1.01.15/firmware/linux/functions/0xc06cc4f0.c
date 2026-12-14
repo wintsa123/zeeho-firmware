@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_proc_entry 的调用。
+// 功能：退出 IPv4 路由缓存 proc 条目：分别在 net+0x60 与 net+0x5c 的 proc 目录下删除名为 "rt_cache" 的文件。
 // 名称：ip_rt_do_proc_exit
 // 地址：0xc06cc4f0
 // 组件：Linux

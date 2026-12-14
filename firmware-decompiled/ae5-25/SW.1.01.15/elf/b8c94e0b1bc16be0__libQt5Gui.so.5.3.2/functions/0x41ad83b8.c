@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41ad9c3a、FUN_41ad82a4。
+// 功能：实现 peekWindowSystemEvent：查询、读取或获取所需数据；调用 QWindowSystemInterfacePrivate::peekWindowSystemEvent、FUN_41ad9c3a、FUN_41ad82a4，操作全局量 LAB_41ad83f2，根据条件分支处理，包含循环遍历。
 // 名称：peekWindowSystemEvent
 // 地址：0x41ad83b8
 // 组件：libQt5Gui.so.5.3.2

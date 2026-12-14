@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2d_X509、i2d_X509_CERT_AUX 的调用。
+// 功能：实现 i2d_X509_AUX：处理相关业务逻辑；调用 i2d_X509、i2d_X509_CERT_AUX、CRYPTO_malloc、CRYPTO_free，使用字符串 "x_x509.c"，并访问全局量 LAB_001d8b6a，根据条件分支处理。
 // 名称：i2d_X509_AUX
 // 地址：0x1d8b4c
 // 组件：libECSDK.so

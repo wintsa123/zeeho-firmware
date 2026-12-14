@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNextChar、xmlSkipBlankChars 的调用。
+// 功能：实现 xmlParseElementContentDecl：解析输入并执行相应处理流程；调用 xmlNextChar、FUN_00034440、xmlSkipBlankChars、xmlParseElementMixedContentDecl、FUN_000362e8，使用字符串 "xmlParseElementContentDecl : %s \'(\' expecte…"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlParseElementContentDecl
 // 地址：0x3a214
 // 组件：libxml2.so.2.7.8

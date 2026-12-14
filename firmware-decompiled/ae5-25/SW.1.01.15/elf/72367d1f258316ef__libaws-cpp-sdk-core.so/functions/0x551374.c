@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_c_str 的调用。
+// 功能：解析端点单条规则：读取 type/conditions/endpoint 等字段并按类型构造规则；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00551374
 // 地址：0x551374
 // 组件：libaws-cpp-sdk-core.so

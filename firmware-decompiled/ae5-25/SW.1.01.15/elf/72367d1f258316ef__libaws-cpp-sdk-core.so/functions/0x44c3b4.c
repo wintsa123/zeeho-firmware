@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_ref_count_init 的调用。
+// 功能：创建包装型 NTLM 代理策略：分配 0x24 字节并初始化引用计数与虚表，获取内层策略引用后返回
 // 名称：FUN_0044c3b4
 // 地址：0x44c3b4
 // 组件：libaws-cpp-sdk-core.so

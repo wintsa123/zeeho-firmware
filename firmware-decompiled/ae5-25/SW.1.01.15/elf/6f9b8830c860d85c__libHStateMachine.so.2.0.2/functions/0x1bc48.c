@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday 的调用。
+// 功能：实现 GetNowUs：查询、读取或获取所需数据；调用 HierarchicalStateMachine::Looper::GetNowUs、gettimeofday，返回处理结果。
 // 名称：GetNowUs
 // 地址：0x1bc48
 // 组件：libHStateMachine.so.2.0.2

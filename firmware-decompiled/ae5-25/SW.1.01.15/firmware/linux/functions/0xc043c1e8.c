@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：devkmsg 定位：仅允许 offset=0，whence=SEEK_SET 定位到最早日志、SEEK_END 定位到最新日志、SEEK_DATA 定位到已读位置；其他 whence 返回 -EINVAL，偏移非 0 返回 -ESPIPE。
 // 名称：devkmsg_llseek
 // 地址：0xc043c1e8
 // 组件：Linux

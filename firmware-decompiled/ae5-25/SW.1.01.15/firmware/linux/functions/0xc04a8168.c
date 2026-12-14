@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、traverse 的调用。
+// 功能：seq_file 的 read 实现：加锁并校验缓存位置，必要时 traverse 重定位；若 seq->count 为空则调用 show 生成内容并处理溢出扩容；把缓冲区剩余数据 arm_copy_to_user 给用户（失败返回 -EFAULT），推进 count/from 与 64 位 read_pos，拼满缓冲区后更新 file 位置并返回读到的字节数
 // 名称：seq_read
 // 地址：0xc04a8168
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModuleImpl::curResoureStateSetting：按资源名（调用方传 MainScreen/MainAudio）把状态值 param_3 写入状态对象 this+0x94 的对应字段（+0xc 或 +8），无状态对象时告警，并打印资源类型与状态日志。
 // 名称：curResoureStateSetting
 // 地址：0x2cd7c
 // 组件：libeasyconnectmodule.so

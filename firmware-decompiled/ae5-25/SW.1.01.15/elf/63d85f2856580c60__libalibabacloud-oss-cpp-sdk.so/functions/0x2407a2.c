@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_access 的调用。
+// 功能：实现 _M_access<std::__detail::_CharMatcher<std::__cxx11::regex_traits<char>,true,true>*>：处理相关业务逻辑；调用 std::__detail::_CharMatcher<std::__cxx11::regex_traits<char>, true, true>*>、std::__detail::_CharMatcher<std::__cxx11::regex_traits<char>,true,true>*>、_M_access。
 // 名称：_M_access<std::__detail::_CharMatcher<std::__cxx11::regex_traits<char>,true,true>*>
 // 地址：0x2407a2
 // 组件：libalibabacloud-oss-cpp-sdk.so

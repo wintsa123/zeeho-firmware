@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的设置路径（rtc_set_time），调用 rtc_valid_tm、mutex_lock_interruptible、rtc_tm_to_time64。
+// 功能：设置 RTC 时间：校验 rtc_time 合法性，持 ops 互斥锁优先调用 set_time 回调，否则按驱动能力调用 set_mmss64 或 set_mmss 回调，完成后调度 irqwork。
 // 名称：rtc_set_time
 // 地址：0xc05e9cf4
 // 组件：Linux

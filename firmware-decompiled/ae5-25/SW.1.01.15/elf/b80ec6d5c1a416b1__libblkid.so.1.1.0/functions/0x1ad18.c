@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_probe_lookup_value 的调用。
+// 功能：实现 blkid_probe_has_value：检查条件或比较数据并返回判断结果；调用 blkid_probe_lookup_value。
 // 名称：blkid_probe_has_value
 // 地址：0x1ad18
 // 组件：libblkid.so.1.1.0

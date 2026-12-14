@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：YAFFS1 tags 兼容方式标记坏块：构造 16 字节 OOB 标签（对象号 0xffffffff、chunkId 0xffff59ff），调用底层写 OOB 回调把坏块标记写入块首两个 chunk 的 spare 区。
 // 名称：yaffs_tags_compat_mark_bad
 // 地址：0xc04f6404
 // 组件：Linux

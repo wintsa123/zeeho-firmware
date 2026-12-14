@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：计算xfrm路径默认advmss：按设备MTU与封装开销得出可用MSS写回dst。
 // 名称：xfrm_default_advmss
 // 地址：0xc0689b94
 // 组件：Linux

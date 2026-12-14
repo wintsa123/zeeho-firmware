@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __irq_get_desc_lock、__irq_put_desc_unlock 的调用。
+// 功能：持锁按 set/clear 掩码修改 IRQ 描述符的 status 状态位，用于设置强制线程化、per-CPU 等属性
 // 名称：irq_modify_status
 // 地址：0xc0440668
 // 组件：Linux

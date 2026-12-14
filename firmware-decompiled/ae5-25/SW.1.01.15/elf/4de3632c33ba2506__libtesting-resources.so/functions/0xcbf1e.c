@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：vector<testing::TestInfo*> 的容量检查：按当前长度与追加元素数 n 及 max_size 计算扩容后的新容量，超长时抛出 length_error。
 // 名称：_M_check_len
 // 地址：0xcbf1e
 // 组件：libtesting-resources.so

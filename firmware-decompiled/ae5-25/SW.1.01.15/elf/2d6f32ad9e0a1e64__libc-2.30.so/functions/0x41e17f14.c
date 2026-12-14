@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_41dc3328、coprocessor_movefromRt，使用字符串 "localhost"，并访问全局量 DAT_41e63af4，根据条件分支处理。
 // 名称：FUN_41e17f14
 // 地址：0x41e17f14
 // 组件：libc-2.30.so

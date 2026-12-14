@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __block_commit_write_constprop_0 的调用。
+// 功能：块文件系统 commit_write 入口的薄封装，直接调用 __block_commit_write_constprop_0 完成脏块提交并返回 0
 // 名称：block_commit_write
 // 地址：0xc04b0974
 // 组件：Linux

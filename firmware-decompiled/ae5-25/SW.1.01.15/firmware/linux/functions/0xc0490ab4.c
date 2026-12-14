@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：通用文件 open 校验：未设置 O_LARGEFILE 且文件大小可能超过 32 位有符号上限时返回 -EOVERFLOW，否则成功
 // 名称：generic_file_open
 // 地址：0xc0490ab4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 4 处的操作。
+// 功能：实现 operator.cast.to.function.pointer：处理相关业务逻辑；调用 std::__exception_ptr::exception_ptr::operator_cast_to_function_pointer，根据条件分支处理，读写参数对象字段。
 // 名称：operator.cast.to.function.pointer
 // 地址：0x41c9c29c
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：实现 XmlInitEncodingNS：初始化、分配或创建对象并建立所需关联；调用 FUN_00020674，操作全局量 LAB_0001aea4_1，根据条件分支处理，读写参数对象字段。
 // 名称：XmlInitEncodingNS
 // 地址：0x22c48
 // 组件：libexpat.so.1.6.0

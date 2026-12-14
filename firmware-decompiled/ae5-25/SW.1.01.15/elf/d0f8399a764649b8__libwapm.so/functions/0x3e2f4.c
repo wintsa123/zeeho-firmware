@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::swap<webrtc::SortKey<double>>、FUN_0003b9ec、FUN_0003babc，操作全局量 LAB_0003e306、LAB_0003e3de，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003e2f4
 // 地址：0x3e2f4
 // 组件：libwapm.so

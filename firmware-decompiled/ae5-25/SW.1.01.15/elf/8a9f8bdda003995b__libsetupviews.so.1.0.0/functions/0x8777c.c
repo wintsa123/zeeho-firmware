@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：Ui_SetupParkline::retranslateUi：设置窗口标题 SetupParkline/Form，并设置 Close、Ok 两个按钮的显示文本。
 // 名称：retranslateUi
 // 地址：0x8777c
 // 组件：libsetupviews.so.1.0.0

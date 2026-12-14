@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strnlen、__kmalloc 的调用。
+// 功能：复制 YAFFS 字符串：空指针按空串处理，strnlen 限制 159 字节，kmalloc 副本并补 NUL 结尾。
 // 名称：yaffs_clone_str
 // 地址：0xc04f1bb8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardBottomBar::NewBatteryImg：输出调试日志；若主题对象 +0xa4 处的电池图形项存在，则把 this+0x18 的图形项加入场景。
 // 名称：NewBatteryImg
 // 地址：0x4d2f8
 // 组件：libcfeasyconnect.so

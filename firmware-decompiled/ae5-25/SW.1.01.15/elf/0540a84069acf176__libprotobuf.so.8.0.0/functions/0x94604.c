@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 Deflate：处理相关业务逻辑；调用 google::protobuf::io::GzipOutputStream::Deflate、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage、deflate，使用字符串 "google/protobuf/io/gzip_stream.cc"，根据条件分支处理，包含循环遍历。
 // 名称：Deflate
 // 地址：0x94604
 // 组件：libprotobuf.so.8.0.0

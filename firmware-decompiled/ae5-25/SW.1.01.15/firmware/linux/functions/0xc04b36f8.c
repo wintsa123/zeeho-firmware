@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：关闭块设备打开：mutex 下若带独占标志则递减 bd_holders 和磁盘 openers 并在归零时清除 claiming 状态、解除事件阻塞；随后 disk_flush_events 通知事件，解锁并调用 __blkdev_put 释放引用
 // 名称：blkdev_put
 // 地址：0xc04b36f8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sem_post、__android_log_print 的调用。
+// 功能：实现 flushLogBufAll：复制、移动或整理数据；调用 splog::LogService::flushLogBufAll、sem_post、__android_log_print，使用字符串 "flush log buf success! "，并访问全局量 DAT_0001bc28，返回处理结果。
 // 名称：flushLogBufAll
 // 地址：0x173a4
 // 组件：libsplog.so

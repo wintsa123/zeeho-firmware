@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc、_lambda 的调用。
+// 功能：用 Aws 分配器分配并构造 TelemetryProvider，把无操作 TracerProvider、MeterProvider 及两个 lambda 工厂参数转发给构造函数。
 // 名称：New<smithy::components::tracing::TelemetryProvider,std::unique_ptr<smithy::components::tracing::NoopTracerProvider,Aws::Deleter<smithy::components::tracing::NoopTracerProvider>>,std::unique_ptr<smithy::components::tracing::NoopMeterProvider,Aws::Deleter<smithy::components::tracing::NoopMeterProvider>>,smithy::components::tracing::NoopTelemetryProvider::CreateProvider()::{lambda()#1},smithy::components::tracing::NoopTelemetryProvider::CreateProvider()::{lambda()#2}>
 // 地址：0x3b8694
 // 组件：libaws-cpp-sdk-core.so

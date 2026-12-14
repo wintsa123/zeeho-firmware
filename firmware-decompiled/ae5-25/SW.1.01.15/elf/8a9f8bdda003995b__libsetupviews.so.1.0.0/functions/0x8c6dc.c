@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：QList 元素搬移辅助：把 [param_3, param_3+(param_2-param_1)) 的字节 memcpy 到 param_1，区间不重叠且长度大于 0 时执行。
 // 名称：FUN_0008c6dc
 // 地址：0x8c6dc
 // 组件：libsetupviews.so.1.0.0

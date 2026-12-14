@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put 的调用。
+// 功能：导出 pfifo_fast 调度器参数：构造含 bands=3 与 16 字节 priomap 的 tc_prio_qopt 结构，写入 TCA_OPTIONS(2) 属性；成功返回 skb 长度，失败返回 -1。
 // 名称：pfifo_fast_dump
 // 地址：0xc063d51c
 // 组件：Linux

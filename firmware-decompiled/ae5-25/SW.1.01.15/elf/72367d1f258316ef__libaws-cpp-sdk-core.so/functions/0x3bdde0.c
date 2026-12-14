@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_comp 的调用。
+// 功能：取得 map<string,Profile> 使用的 less<string> 键比较器，用于调用方比较字符串键顺序。
 // 名称：key_comp
 // 地址：0x3bdde0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _S_do_relocate：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::Bucket>>。
 // 名称：_S_do_relocate
 // 地址：0x2f20f8
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[9] != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003cd9c、FUN_00033574、FUN_00031e32、FUN_0003da40，使用字符串 "SameNameRecordAnswersQuestion: ERROR!! called…"，并访问全局量 LAB_00033656，根据条件分支处理。
 // 名称：FUN_00033604
 // 地址：0x33604
 // 组件：mdnsd

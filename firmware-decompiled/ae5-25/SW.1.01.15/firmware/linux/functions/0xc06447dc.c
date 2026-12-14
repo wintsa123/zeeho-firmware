@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 u32_destroy_hnode、u32_remove_hw_knode 的调用。
+// 功能：删除 u32 knode 或 hnode：按句柄定位 knode 并摘链、通知硬件删除并 RCU 释放；hnode 仅在 divisor==1 且为空时通过 u32_destroy_hnode 删除，查找期间用 sigil 标记并发用户。
 // 名称：u32_delete
 // 地址：0xc06447dc
 // 组件：Linux

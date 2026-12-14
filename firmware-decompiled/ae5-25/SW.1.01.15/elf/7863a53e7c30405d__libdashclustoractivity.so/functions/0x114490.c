@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<QSharedPointer<OperatorWidget>> 私有节点析构：对节点区间调用 FUN_0011446c 逐个删除共享指针节点后释放 QList 数据块。
 // 名称：FUN_00114490
 // 地址：0x114490
 // 组件：libdashclustoractivity.so

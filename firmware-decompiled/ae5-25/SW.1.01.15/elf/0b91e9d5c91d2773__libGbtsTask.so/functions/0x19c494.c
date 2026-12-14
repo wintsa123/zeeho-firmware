@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmRfcFindRfcConnElementFromDeviceAddrScoHandle 的调用。
+// 功能：实现 returnReserveScoIndexToThisAddress：处理相关业务逻辑；调用 CsrBtCmRfcFindRfcConnElementFromDeviceAddrScoHandle、__stack_chk_fail，根据条件分支处理。
 // 名称：returnReserveScoIndexToThisAddress
 // 地址：0x19c494
 // 组件：libGbtsTask.so

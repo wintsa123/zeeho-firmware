@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flow_cache_flush 的调用。
+// 功能：处理网络设备事件并刷新 xfrm flow cache，使与该设备相关的 bundle 缓存失效。
 // 名称：xfrm_dev_event
 // 地址：0xc068aacc
 // 组件：Linux

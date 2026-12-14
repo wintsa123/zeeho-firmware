@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、strlen 的调用。
+// 功能：填充过滤器 netlink 消息节点：预留 0x14 字节 nlmsghdr 并填写 family=0、ifindex、handle、parent|prio、TCA_KIND 属性；DELTFILTER(0x2d) 直接写 info=handle，否则调用分类器 ops->dump 填充 TCA_OPTIONS，失败裁剪 skb 返回 -1。
 // 名称：tcf_fill_node.constprop.0
 // 地址：0xc0640788
 // 组件：Linux

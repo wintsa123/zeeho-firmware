@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 a2i_ipadd、X509_get_ext_d2i 的调用。
+// 功能：实现 X509_check_ip_asc：检查条件或比较数据并返回判断结果；调用 a2i_ipadd、X509_get_ext_d2i、sk_num、GENERAL_NAMES_free、sk_value，操作全局量 LAB_001eaf8e，根据条件分支处理，包含循环遍历。
 // 名称：X509_check_ip_asc
 // 地址：0x1eaf18
 // 组件：libECSDK.so

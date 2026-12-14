@@ -1,4 +1,4 @@
-// 功能：功能未能确认；GPIO 引脚的配置路径（gpio_int_setup），调用 request_threaded_irq。
+// 功能：配置并使能 GPIO 中断：向 regs[(0x135+pin)] 写入 (*(regs+0x4d4) | 1<<(pin&0xff)) 置位中断屏蔽；pin<0x24 时按触发极性置位或清除 regs+0x480 对应位并选择 irq flags 1/2/4/8，然后 request_threaded_irq(pin+0x20,0xc0548759,0,flags,"sp_gpio",0)；注册失败或 pin 越界返回 -1。
 // 名称：gpio_int_setup
 // 地址：0xc0549768
 // 组件：Linux

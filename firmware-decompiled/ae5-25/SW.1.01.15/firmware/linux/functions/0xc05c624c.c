@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示设备 USB 版本号 bcdUSB（格式 %2x.%02x，如 2.00）。
 // 名称：version_show
 // 地址：0xc05c624c
 // 组件：Linux

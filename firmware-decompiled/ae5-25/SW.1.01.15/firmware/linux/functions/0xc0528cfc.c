@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、mutex_lock 的调用。
+// 功能：为请求队列注册 bsg 字符设备：分配 bsg_class_device、初始化互斥锁、idr_alloc 分配 minor、device_create 与 sysfs 链接，失败回滚。
 // 名称：bsg_register_queue
 // 地址：0xc0528cfc
 // 组件：Linux

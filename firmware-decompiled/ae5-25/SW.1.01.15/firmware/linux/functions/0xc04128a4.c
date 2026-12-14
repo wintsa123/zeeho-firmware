@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dma_alloc_buffer_constprop_0 的调用。
+// 功能：简单分配器回调：分配物理页并把页指针写回输出参数，返回对应内核虚拟地址
 // 名称：simple_allocator_alloc
 // 地址：0xc04128a4
 // 组件：Linux

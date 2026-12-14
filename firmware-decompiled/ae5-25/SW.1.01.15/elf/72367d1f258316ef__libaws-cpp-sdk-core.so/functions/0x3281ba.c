@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：根据分配器 max_size 与元素大小计算 std::vector<void*> 最大可容纳元素数
 // 名称：_S_max_size
 // 地址：0x3281ba
 // 组件：libaws-cpp-sdk-core.so

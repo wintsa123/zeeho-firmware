@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_GetDispFrmRate 的调用。
+// 功能：实现 GetDispFrmRate：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetDispFrmRate、MID_DISP_GetDispFrmRate，返回处理结果。
 // 名称：GetDispFrmRate
 // 地址：0x205f4
 // 组件：libdisp_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：CoreErrorsMapper::CleanupCoreErrorsMapper：清理 core 错误名映射表并释放静态注册状态，供进程退出/重载时回收资源。
 // 名称：CleanupCoreErrorsMapper
 // 地址：0x37eb90
 // 组件：libaws-cpp-sdk-core.so

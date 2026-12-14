@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_tssi_set_de_for_tx_verify_8733b 的调用。
+// 功能：实现 halrf_tssi_set_de_for_tx_verify：检查条件或比较数据并返回判断结果；调用 halrf_tssi_set_de_for_tx_verify_8733b，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_tssi_set_de_for_tx_verify
 // 地址：0xf0e86
 // 组件：8733bs.ko

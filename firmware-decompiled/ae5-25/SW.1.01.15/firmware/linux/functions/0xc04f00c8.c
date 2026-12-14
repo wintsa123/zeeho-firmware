@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_inode），调用 yaffs_iget。
+// 功能：根据 yaffs_obj 获取 inode：检查 sb 与对象参数后用对象 inode 号调用 yaffs_iget，出错返回 0。
 // 名称：yaffs_get_inode
 // 地址：0xc04f00c8
 // 组件：Linux

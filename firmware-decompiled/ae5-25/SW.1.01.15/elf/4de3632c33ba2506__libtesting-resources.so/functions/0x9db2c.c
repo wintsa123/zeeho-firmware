@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::AssertionResult::operator_cast_to_bool、testing::AssertionResult::failure_message 的调用。
+// 功能：BaseTestMemorySystem 释放记账：断言未释放计数非零与 blockSize<=已分配字节，回退计数并 free 原分配块。
 // 名称：FreeMemory
 // 地址：0x9db2c
 // 组件：libtesting-resources.so

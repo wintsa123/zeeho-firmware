@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的启动路径（blk_mq_start_hw_queues），调用 blk_mq_run_hw_queue。
+// 功能：启动所有硬件队列：关中断检查 hctx 的 STOPPED 位并清除，然后调用 blk_mq_run_hw_queue 重新派发。
 // 名称：blk_mq_start_hw_queues
 // 地址：0xc0522048
 // 组件：Linux

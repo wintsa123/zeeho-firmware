@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 XmlPrologStateInit：初始化、分配或创建对象并建立所需关联；读写参数对象字段，使用常量 0x22cdd。
 // 名称：XmlPrologStateInit
 // 地址：0x23d70
 // 组件：libexpat.so.1.6.0

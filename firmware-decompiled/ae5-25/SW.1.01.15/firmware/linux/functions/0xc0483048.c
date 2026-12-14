@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_delete、vunmap_page_range_part_0 的调用。
+// 功能：释放 vmap_block：在 vmap_block_lock 下检查引用计数/状态，从全局 vmap_block 红黑树删除并 kfree，供 vm_unmap_aliases/vm_unmap_ram 回收空块。
 // 名称：free_vmap_block
 // 地址：0xc0483048
 // 组件：Linux

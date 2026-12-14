@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：块设备页释放：取 bdev inode 的 bd_holder，若 holder 文件系统提供 releasepage 回调则转发调用，否则用 try_to_free_buffers 释放该页的缓冲区
 // 名称：blkdev_releasepage
 // 地址：0xc04b304c
 // 组件：Linux

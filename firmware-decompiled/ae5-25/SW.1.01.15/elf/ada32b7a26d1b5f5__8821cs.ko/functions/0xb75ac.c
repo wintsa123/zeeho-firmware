@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_sctx_wait、printk 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtw_sctx_wait、FUN_000b6fa4、printk、id，使用字符串 "%s%sRTW: ERROR %s: id(%d, %s) status=0x%x ! R…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b75ac
 // 地址：0xb75ac
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::QColor、QString::QString 的调用。
+// 功能：蓝牙电话页列表基础样式：设置黄色前景色和 Alibaba PuHuiTi 字体并调用 MakeFont。
 // 名称：SetFirstBaseStyle
 // 地址：0x150794
 // 组件：libdashclustoractivity.so

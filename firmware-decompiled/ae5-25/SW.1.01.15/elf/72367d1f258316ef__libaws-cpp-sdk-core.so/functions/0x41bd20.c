@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_get_environment_value 的调用。
+// 功能：解析 STS Web Identity 配置字符串：若传入游标为空则按提供的名称从环境变量取值，否则从游标新建 aws_string，未配置时返回空。
 // 名称：FUN_0041bd20
 // 地址：0x41bd20
 // 组件：libaws-cpp-sdk-core.so

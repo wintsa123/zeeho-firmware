@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::GetMutableSuiteCase 的调用。
+// 功能：按索引返回可变测试套件（委托给 UnitTestImpl::GetMutableSuiteCase）。
 // 名称：GetMutableTestSuite
 // 地址：0xb40cc
 // 组件：libtesting-resources.so

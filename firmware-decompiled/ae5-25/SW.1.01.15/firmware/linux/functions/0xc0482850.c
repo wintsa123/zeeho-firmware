@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：vmalloc seq_file 的 next：递增 *pos 的 64 位序号，从当前 vmap_area 的 list 节点取下一个，若到达表头则返回 NULL，否则返回下一个 vmap_area。
 // 名称：s_next
 // 地址：0xc0482850
 // 组件：Linux

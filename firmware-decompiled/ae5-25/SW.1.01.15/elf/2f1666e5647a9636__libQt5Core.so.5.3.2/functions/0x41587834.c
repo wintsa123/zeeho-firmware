@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegExp::QRegExp 的调用。
+// 功能：实现 filterRegExp：处理相关业务逻辑；调用 QSortFilterProxyModel::filterRegExp、QRegExp::QRegExp，返回处理结果。
 // 名称：filterRegExp
 // 地址：0x41587834
 // 组件：libQt5Core.so.5.3.2

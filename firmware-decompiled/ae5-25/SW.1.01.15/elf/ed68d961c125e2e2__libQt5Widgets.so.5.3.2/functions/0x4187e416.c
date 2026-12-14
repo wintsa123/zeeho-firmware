@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv、QListData::append 的调用。
+// 功能：实现 qGeomCalc：处理相关业务逻辑；调用 FUN_41878700、FUN_4187ea80、__aeabi_idiv、QListData::append、FUN_4187ead6，操作全局量 LAB_4187e66a、LAB_4187e9f4，根据条件分支处理，包含循环遍历。
 // 名称：qGeomCalc
 // 地址：0x4187e416
 // 组件：libQt5Widgets.so.5.3.2

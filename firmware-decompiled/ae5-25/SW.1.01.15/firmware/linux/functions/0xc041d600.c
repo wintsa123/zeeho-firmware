@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__memzero 的调用。
+// 功能：分配并清零 mm_struct，调用 mm_init 初始化；分配失败返回空。
 // 名称：mm_alloc
 // 地址：0xc041d600
 // 组件：Linux

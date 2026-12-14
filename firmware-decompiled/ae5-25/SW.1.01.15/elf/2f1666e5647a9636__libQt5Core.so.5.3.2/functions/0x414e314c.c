@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：实现 endsWith：处理相关业务逻辑；调用 QByteArray::endsWith、memcmp，根据条件分支处理，返回处理结果。
 // 名称：endsWith
 // 地址：0x414e314c
 // 组件：libQt5Core.so.5.3.2

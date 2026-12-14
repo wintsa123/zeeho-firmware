@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_00361ffc 的操作。
+// 功能：实现 ecUtil_srand：处理相关业务逻辑；操作全局量 DAT_00361ffc，根据条件分支处理。
 // 名称：ecUtil_srand
 // 地址：0x1706cc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、strlen 的调用。
+// 功能：按名称搜索 keyring：拷贝类型名并计算长度，调用 keyring_search_aux 在目标 keyring 树中查找指定类型/描述的 key 引用。
 // 名称：keyring_search
 // 地址：0xc0500b44
 // 组件：Linux

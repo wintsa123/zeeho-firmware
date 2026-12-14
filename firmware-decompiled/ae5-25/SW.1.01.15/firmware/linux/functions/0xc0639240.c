@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册指定协议的 sock_diag 处理器：协议号需小于 43，在互斥锁下检查槽位并登记 handler，槽位已被占用返回 -EBUSY。
 // 名称：sock_diag_register
 // 地址：0xc0639240
 // 组件：Linux

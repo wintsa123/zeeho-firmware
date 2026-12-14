@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0026be6c。
+// 功能：实现 sm_aes_generate_hash：处理相关业务逻辑；调用 block、FUN_0026be6c、__stack_chk_fail，根据条件分支处理。
 // 名称：sm_aes_generate_hash
 // 地址：0x26c8b0
 // 组件：libGbtsTask.so

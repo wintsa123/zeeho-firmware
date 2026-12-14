@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、vzalloc 的调用。
+// 功能：分配哈希桶表：按桶数计算大小，用 __kmalloc 或 vzalloc 分配桶数组，初始化锁/size/mask 字段并用 get_random_bytes 生成哈希随机种子。
 // 名称：bucket_table_alloc
 // 地址：0xc053cd68
 // 组件：Linux

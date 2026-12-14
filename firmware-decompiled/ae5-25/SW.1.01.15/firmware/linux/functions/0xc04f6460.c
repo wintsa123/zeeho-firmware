@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_ecc_calc、yaffs_ecc_correct 的调用。
+// 功能：读取 NAND chunk 并做 YAFFS1 ECC 校验：调用底层读回调后对两段 256 字节数据计算/纠正 ECC，统计纠正与未纠正错误数，设置错误状态返回给调用者。
 // 名称：yaffs_rd_chunk_nand
 // 地址：0xc04f6460
 // 组件：Linux

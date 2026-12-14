@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListElementGetFirst 的调用。
+// 功能：实现 CsrAmFindAndRemoveConfigItemFromSinkList：清理、释放相关资源或注销对象；调用 CsrCmnListElementGetFirst，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrAmFindAndRemoveConfigItemFromSinkList
 // 地址：0x298df4
 // 组件：libGbtsTask.so

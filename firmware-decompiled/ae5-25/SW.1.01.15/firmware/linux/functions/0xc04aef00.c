@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockref_get_not_dead、mntget 的调用。
+// 功能：获取命名空间文件的 path：先用 lockref_get_not_dead 尝试增加 ns->dentry 缓存的 dentry 引用，成功则调用 ns_ops->? 回调并 mntget nsfs 挂载(mnt _DAT_c08448e0)，填 path 返回；缓存缺失时 new_inode_pseudo 新建 nsfs inode(模式 0x8124、i_op 指向 nsfs、挂时间并保存 ns 指针)，d_alloc_pseudo 建 dentry 并 instantiate、置 DCACHE? 位 0x80，最后用原子交换把 dentry 放入 ns->dentry 缓存；竞争失败则 d_delete/dput 并返回 -EAGAIN。
 // 名称：__ns_get_path
 // 地址：0xc04aef00
 // 组件：Linux

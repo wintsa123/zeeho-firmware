@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_ehashfn、inet_ehashfn 的调用。
+// 功能：按套接字地址族选择哈希实现：IPv6 调用 inet6_ehashfn，IPv4 调用 inet_ehashfn，返回 ehash 桶索引。
 // 名称：sk_ehashfn
 // 地址：0xc0659b74
 // 组件：Linux

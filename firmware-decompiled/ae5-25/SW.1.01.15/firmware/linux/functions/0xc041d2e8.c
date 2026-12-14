@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、pgd_free 的调用。
+// 功能：释放 mm_struct：校验 magic 后调用 pgd_free，打印未释放的页表计数，最后归还 mm_cache。
 // 名称：__mmdrop
 // 地址：0xc041d2e8
 // 组件：Linux

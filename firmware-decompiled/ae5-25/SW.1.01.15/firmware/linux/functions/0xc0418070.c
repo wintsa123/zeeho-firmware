@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mmiocpy 的调用。
+// 功能：同步 IPC 函数调用：分配请求对象、拷贝参数（>0x3c 时分配 hw 缓冲），写硬件后等待完成，把响应拷回调用者缓冲
 // 名称：IPC_FunctionCall
 // 地址：0xc0418070
 // 组件：Linux

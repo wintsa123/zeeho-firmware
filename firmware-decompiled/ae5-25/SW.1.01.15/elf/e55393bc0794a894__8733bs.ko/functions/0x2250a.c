@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RTW_STATUS_CODE 的调用。
+// 功能：实现 _rtw_write8：设置、写入或发送数据；调用 RTW_STATUS_CODE，读写参数对象字段。
 // 名称：_rtw_write8
 // 地址：0x2250a
 // 组件：8733bs.ko

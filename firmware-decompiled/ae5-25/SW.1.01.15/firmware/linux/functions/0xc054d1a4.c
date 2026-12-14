@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：销毁 clk_lookup 表项：加锁 DAT_c081d5c8 后从全局 clkdev 链表中摘除该节点（更新前后驱指针），解锁并 kfree 释放表项内存。
 // 名称：clkdev_drop
 // 地址：0xc054d1a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_ram_02e25f36、FUN_ram_02e6869e、CMA_MemAlloc、GL_MemAlloc、FUN_ram_02d1b476，使用字符串 "[%s], CMA_MemAlloc() is fail, use GL_MemAlloc…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02dea9da
 // 地址：0x2dea9da
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、__memzero 的调用。
+// 功能：还原被 ip_options_get 保存的选项现场：清除 opt+0x0 处的内部标记，把源地址指针与选项长度恢复回 iph 中，供释放临时选项前使用。
 // 名称：ip_options_undo
 // 地址：0xc0654eec
 // 组件：Linux

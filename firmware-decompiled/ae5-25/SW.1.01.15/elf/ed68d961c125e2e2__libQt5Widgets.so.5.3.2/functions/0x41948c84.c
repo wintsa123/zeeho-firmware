@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex 的调用。
+// 功能：实现 currentRow：处理相关业务逻辑；调用 QListWidget::currentRow、QAbstractItemView::currentIndex，返回处理结果。
 // 名称：currentRow
 // 地址：0x41948c84
 // 组件：libQt5Widgets.so.5.3.2

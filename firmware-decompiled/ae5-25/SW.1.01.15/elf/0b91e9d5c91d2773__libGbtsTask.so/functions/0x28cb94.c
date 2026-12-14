@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0028c928。
+// 功能：实现 CsrBtUtilSdrGetServiceUuid32AndResult：查询、读取或获取所需数据；调用 FUN_0028c928、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtUtilSdrGetServiceUuid32AndResult
 // 地址：0x28cb94
 // 组件：libGbtsTask.so

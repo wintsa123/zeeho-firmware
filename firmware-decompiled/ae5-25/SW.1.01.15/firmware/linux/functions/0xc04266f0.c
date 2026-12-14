@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：向调试器报告 ptrace 事件：取当前任务执行 task_work_run，关中断调用 ptrace_do_notify 传递 SIGTRAP 等状态，再开中断进入调试停顿。
 // 名称：ptrace_notify
 // 地址：0xc04266f0
 // 组件：Linux

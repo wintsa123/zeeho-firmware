@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：启动蓝牙自动回连：发送 AT+HFPCFG 开启命令并返回结果符号位。
 // 名称：BTSrv_startAutoConnection
 // 地址：0x347d8
 // 组件：libbt-ipc.so

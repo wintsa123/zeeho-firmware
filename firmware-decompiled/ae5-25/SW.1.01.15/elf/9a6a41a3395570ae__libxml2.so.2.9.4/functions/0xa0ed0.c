@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 xmlSchemaGetValidErrors：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0xffffffff。
 // 名称：xmlSchemaGetValidErrors
 // 地址：0xa0ed0
 // 组件：libxml2.so.2.9.4

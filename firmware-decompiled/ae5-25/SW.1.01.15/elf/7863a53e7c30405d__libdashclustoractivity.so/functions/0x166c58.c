@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙设备搜索 CloseWidget 中可见停止定时器。
+// 功能：关闭蓝牙查找页：先 DisConnectSignal 断开信号，再停止 +0xd4、+0xd8、+0xdc 三个仍处于活动状态的 QTimer。
 // 名称：CloseWidget
 // 地址：0x166c58
 // 组件：libdashclustoractivity.so

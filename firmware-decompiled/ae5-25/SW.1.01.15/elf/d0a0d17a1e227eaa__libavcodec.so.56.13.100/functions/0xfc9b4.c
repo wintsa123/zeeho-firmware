@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000fc82c、FUN_000fbf30、av_mallocz、av_log、av_malloc，使用字符串 "couldn\'t allocate FLACHeaderMarker "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000fc9b4
 // 地址：0xfc9b4
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、Value 的调用。
+// 功能：Json::Value::nullSingleton：函数内静态 Json null 值，用 __cxa_guard 保证线程安全初始化并在退出时注册析构，返回该单例地址。
 // 名称：nullSingleton
 // 地址：0x753f4
 // 组件：libECSDKFramework.so

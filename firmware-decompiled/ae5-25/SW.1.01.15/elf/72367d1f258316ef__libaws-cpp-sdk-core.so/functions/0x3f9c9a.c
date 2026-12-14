@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：读取 HttpMessage 的请求体流：返回保存的 shared_ptr<InputStream> 的副本（this+0xc）。
 // 名称：GetBody
 // 地址：0x3f9c9a
 // 组件：libaws-cpp-sdk-core.so

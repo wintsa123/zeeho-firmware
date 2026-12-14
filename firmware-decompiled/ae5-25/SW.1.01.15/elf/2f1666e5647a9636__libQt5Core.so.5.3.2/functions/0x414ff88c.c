@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLocale 的调用。
+// 功能：实现 system：处理相关业务逻辑；调用 QLocale::system、FUN_414ff458、FUN_41501ce4、QLocale，返回处理结果。
 // 名称：system
 // 地址：0x414ff88c
 // 组件：libQt5Core.so.5.3.2

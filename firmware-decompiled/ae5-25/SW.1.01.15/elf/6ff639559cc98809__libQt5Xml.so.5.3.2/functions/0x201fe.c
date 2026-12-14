@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomNode::QDomNode 的调用。
+// 功能：实现 namedItem：处理相关业务逻辑；调用 QDomNamedNodeMap::namedItem、QDomNode::QDomNode、FUN_00022264，根据条件分支处理，返回处理结果。
 // 名称：namedItem
 // 地址：0x201fe
 // 组件：libQt5Xml.so.5.3.2

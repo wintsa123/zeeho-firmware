@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_task_init 的调用。
+// 功能：请求停止 epoll 事件循环并调度停止任务
 // 名称：FUN_0046044c
 // 地址：0x46044c
 // 组件：libaws-cpp-sdk-core.so

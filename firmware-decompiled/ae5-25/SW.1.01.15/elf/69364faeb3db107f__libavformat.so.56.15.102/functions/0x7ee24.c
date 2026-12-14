@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、avio_skip 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_seek、avio_skip、avio_rl32、av_get_packet、av_free_packet，操作全局量 LAB_0007ef5e，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007ee24
 // 地址：0x7ee24
 // 组件：libavformat.so.56.15.102

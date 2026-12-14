@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar2 偏移 0x850 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02dec296、FUN_ram_02dec63a，操作全局量 LAB_ram_02decc8c、LAB_ram_02decc8e，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02decbce
 // 地址：0x2decbce
 // 组件：eCos

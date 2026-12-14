@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod 的调用。
+// 功能：模 312 的 __calc：调用 __aeabi_uldivmod 将 64 位输入除以 0x138，取余数寄存器的低/高 32 位组成结果返回。
 // 名称：__calc
 // 地址：0x34ebfc
 // 组件：libaws-cpp-sdk-core.so

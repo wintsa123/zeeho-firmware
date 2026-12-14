@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、usb_hcd_link_urb_to_ep 的调用。
+// 功能：实现 ehci_urb_enqueue：设置、写入或发送数据；调用 FUN_00013f24、disableIRQinterrupts、FUN_00013e6c、usb_hcd_link_urb_to_ep、FUN_00013a7c，操作全局量 LAB_0001682c、LAB_00016628，根据条件分支处理，包含循环遍历。
 // 名称：ehci_urb_enqueue
 // 地址：0x16054
 // 组件：ehci-hcd.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_csk_reqsk_queue_drop、__local_bh_enable_ip 的调用。
+// 功能：中止监听或已连接 TCP 套接字：摘除排队请求、停止监听、发送 RST、重置状态并释放 sock。
 // 名称：tcp_abort
 // 地址：0xc065cd98
 // 组件：Linux

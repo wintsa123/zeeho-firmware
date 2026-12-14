@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rhashtable_init 的调用。
+// 功能：初始化允许重复键的 rhltable：设置对象键偏移参数后调用 rhashtable_init 初始化底层哈希表，失败返回错误码。
 // 名称：rhltable_init
 // 地址：0xc053d3e8
 // 组件：Linux

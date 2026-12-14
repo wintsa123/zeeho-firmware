@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：按 MessageType 枚举返回对应消息类型名称字符串。
 // 名称：GetNameForMessageType[abi:cxx11]
 // 地址：0x364048
 // 组件：libaws-cpp-sdk-core.so

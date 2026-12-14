@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_ts64、timespec64_add_safe 的调用。
+// 功能：为 poll/select 设置绝对超时：把用户传入的相对 timespec 加到当前时间上得到 end_time（ktime_t），处理 timespec 合法性与溢出，返回 -EINVAL 或 0。
 // 名称：poll_select_set_timeout
 // 地址：0xc049e990
 // 组件：Linux

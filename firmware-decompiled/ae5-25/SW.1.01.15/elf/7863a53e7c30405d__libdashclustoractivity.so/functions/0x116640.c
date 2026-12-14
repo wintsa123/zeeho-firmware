@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::ConfigWord、SetMessageBox::SetMessageBox 的调用。
+// 功能：Menu::SecondInit：创建 ConfigWord 与 SetMessageBox 单例（为空时），向 ReflectFactory 注册全部菜单/设置页面类，并把菜单类名到构造函数的映射插入构造器表。
 // 名称：SecondInit
 // 地址：0x116640
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 w_indir_sdio_87xx、cnv_to_sdio_bus_offset_87xx 的调用。
+// 功能：实现 reg_w8_sdio_8733b：处理相关业务逻辑；调用 w_indir_sdio_87xx、cnv_to_sdio_bus_offset_87xx，使用字符串 "[ERR]convert offset "，根据条件分支处理，读写参数对象字段。
 // 名称：reg_w8_sdio_8733b
 // 地址：0xc601e
 // 组件：8733bs.ko

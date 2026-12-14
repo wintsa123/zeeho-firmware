@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NAN、ABS 的调用。
+// 功能：实现 __scalbf_finite：处理相关业务逻辑；调用 NAN、ABS、VectorSignedToFloat、FUN_41f3832c、rintf，根据条件分支处理，返回处理结果。
 // 名称：__scalbf_finite
 // 地址：0x41f35440
 // 组件：libm-2.30.so

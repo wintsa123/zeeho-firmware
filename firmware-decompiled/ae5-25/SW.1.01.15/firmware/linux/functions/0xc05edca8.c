@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：查找 I2C 设备最终所属的根适配器：沿 device 父链向上，以 bus_type 判断是否为 i2c_adapter 并继续回溯到顶层。
 // 名称：i2c_root_adapter
 // 地址：0xc05edca8
 // 组件：Linux

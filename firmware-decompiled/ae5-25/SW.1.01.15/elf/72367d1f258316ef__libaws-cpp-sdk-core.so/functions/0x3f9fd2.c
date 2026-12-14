@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_get_request_path、Optional 的调用。
+// 功能：读取请求路径：调用 aws_http_message_get_request_path 并把游标包装为 Optional 返回。
 // 名称：GetPath
 // 地址：0x3f9fd2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、kobject_get 的调用。
+// 功能：把 kobject 注册进内核对象体系：插父链表、创建 sysfs 目录与属性文件
 // 名称：kobject_add_internal
 // 地址：0xc052fbb8
 // 组件：Linux

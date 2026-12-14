@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_dbg_port_dump_ac 的调用。
+// 功能：实现 phydm_dbg_port_dump：输出日志或调试信息；调用 printk、phydm_dbg_port_dump_ac、phydm_dbg_port_dump_jgr3，使用字符串 "%s%sRTW: ------ BB debug port start ------ "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_dbg_port_dump
 // 地址：0xeb6f4
 // 组件：8733bs.ko

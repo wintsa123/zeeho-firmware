@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、std::__cxx11::string::c_str 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __android_log_print、std::__cxx11::string::c_str、strdup，使用字符串 "p2pTool"，并访问全局量 DAT_00026178，按多分支选择处理路径。
 // 名称：FUN_00013e30
 // 地址：0x13e30
 // 组件：cfmoto_P2p_server

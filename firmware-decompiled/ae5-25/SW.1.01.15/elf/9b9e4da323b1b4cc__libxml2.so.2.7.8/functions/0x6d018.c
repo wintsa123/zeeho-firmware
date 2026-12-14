@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitializeCatalog、__xmlGenericError 的调用。
+// 功能：实现 xmlCatalogLocalResolve：解析输入并执行相应处理流程；调用 xmlInitializeCatalog、__xmlGenericError、__xmlGenericErrorContext、FUN_0006bd94，使用字符串 "Local Resolve: sysID %s "，并访问全局量 DAT_000d7248，根据条件分支处理。
 // 名称：xmlCatalogLocalResolve
 // 地址：0x6d018
 // 组件：libxml2.so.2.7.8

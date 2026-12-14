@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Profile::SetDefaultsMode：设置 defaultsMode 字符串成员（+0x148）。
 // 名称：SetDefaultsMode
 // 地址：0x3a4b7e
 // 组件：libaws-cpp-sdk-core.so

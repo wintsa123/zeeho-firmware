@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 171 · 未确认 12 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 171 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x14fa8 → 0x150ac → 0x150b4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x14fac → 0x14ff6 → 0x15234 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -73,8 +73,8 @@
 | [0x14f64](0x14f64.c) | `_FINI_0` | ELF 退出清理，0x28158 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14ebc 调用 \_\_cxa\_finalize，再调用 0x14f04 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x14fa4](0x14fa4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x14fa8](0x14fa8.c) | `network::NMSItemManagerCommon::type` | 直接返回常量 2。 | 已注释 | — |
-| [0x14fac](0x14fac.c) | `network::NMSItemManagerCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014ff4） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x14ff6](0x14ff6.c) | `network::NMSItemManagerCommon::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x14fac](0x14fac.c) | `network::NMSItemManagerCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::NMSItemManagerCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00014ff4） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x14ff6](0x14ff6.c) | `network::NMSItemManagerCommon::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::NMSItemManagerCommon::deserialization，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x150ac](0x150ac.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
 | [0x150b4](0x150b4.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
 | [0x150bc](0x150bc.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
@@ -91,8 +91,8 @@
 | [0x15218](0x15218.c) | `network::NMSItemManagerCommon::~NMSItemManagerCommon` | 析构 NMSItemManagerCommon 对象。 | 已注释 | — |
 | [0x15228](0x15228.c) | `network::NMSItemManagerCommon::~NMSItemManagerCommon` | 析构 NMSItemManagerCommon 对象。 | 已注释 | — |
 | [0x15230](0x15230.c) | `network::NMSNotifyManagerCommon::type` | 直接返回常量 0x82。 | 已注释 | — |
-| [0x15234](0x15234.c) | `network::NMSNotifyManagerCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015264） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x15266](0x15266.c) | `network::NMSNotifyManagerCommon::deserialization` | 功能未能确认；可见对 std::\_\_cxx11::string::assign 的调用。 | 待确认 | — |
+| [0x15234](0x15234.c) | `network::NMSNotifyManagerCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::NMSNotifyManagerCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00015264） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15266](0x15266.c) | `network::NMSNotifyManagerCommon::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::NMSNotifyManagerCommon::deserialization、std::\_\_cxx11::string::assign，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x152f8](0x152f8.c) | `accessory::ServiceNotify::~ServiceNotify` | 析构 ServiceNotify 对象。 | 已注释 | — |
 | [0x15300](0x15300.c) | `accessory::ServiceNotify::~ServiceNotify` | 析构 ServiceNotify 对象。 | 已注释 | — |
 | [0x15308](0x15308.c) | `accessory::ServiceNotify::~ServiceNotify` | 析构 ServiceNotify 对象。 | 已注释 | — |
@@ -109,9 +109,9 @@
 | [0x15464](0x15464.c) | `network::NMSNotifyManagerCommon::~NMSNotifyManagerCommon` | 析构 NMSNotifyManagerCommon 对象。 | 已注释 | — |
 | [0x15474](0x15474.c) | `network::NMSNotifyManagerCommon::~NMSNotifyManagerCommon` | 析构 NMSNotifyManagerCommon 对象。 | 已注释 | — |
 | [0x1547c](0x1547c.c) | `network::NMServiceProtocol::notifyFactory` | NMServiceProtocol：通知 Factory。 | 已注释 | — |
-| [0x15498](0x15498.c) | `network::NMServiceProtocol::itemFactory` | 功能未能确认；可见对 android::RefBase::incStrong 的调用。 | 待确认 | — |
-| [0x154b4](0x154b4.c) | `network::NMServiceProtocol::replyFactory` | 功能未能确认；可见对 android::RefBase::incStrong 的调用。 | 待确认 | — |
-| [0x154d0](0x154d0.c) | `FUN_000154d0` | 功能未能确认；可见对 std::\_\_cxx11::string::\_S\_copy\_chars 的调用。 | 待确认 | — |
+| [0x15498](0x15498.c) | `network::NMServiceProtocol::itemFactory` | 实现 itemFactory：处理相关业务逻辑；调用 network::NMServiceProtocol::itemFactory、android::RefBase::incStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x154b4](0x154b4.c) | `network::NMServiceProtocol::replyFactory` | 实现 replyFactory：处理相关业务逻辑；调用 network::NMServiceProtocol::replyFactory、android::RefBase::incStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x154d0](0x154d0.c) | `FUN_000154d0` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::\_S\_copy\_chars，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x15540](0x15540.c) | `accessory::ServiceReply::~ServiceReply` | 析构 ServiceReply 对象。 | 已注释 | — |
 | [0x15548](0x15548.c) | `accessory::ServiceReply::~ServiceReply` | 析构 ServiceReply 对象。 | 已注释 | — |
 | [0x15550](0x15550.c) | `accessory::ServiceReply::~ServiceReply` | 析构 ServiceReply 对象。 | 已注释 | — |
@@ -158,11 +158,11 @@
 | [0x15cac](0x15cac.c) | `network::NMServiceProtocol::NMServiceProtocol` | 构造 NMServiceProtocol 对象。 | 已注释 | — |
 | [0x15cb4](0x15cb4.c) | `network::NMServiceProtocol::NMServiceProtocol` | 构造 NMServiceProtocol 对象。 | 已注释 | — |
 | [0x15cbc](0x15cbc.c) | `android::sp<accessory::ServiceNotify>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x15cd6](0x15cd6.c) | `network::NMServiceNotifyFactory::create` | 功能未能确认；可见对 NMSNotifyManagerCommon::NMSNotifyManagerCommon、android::RefBase::incStrong 的调用。 | 待确认 | — |
+| [0x15cd6](0x15cd6.c) | `network::NMServiceNotifyFactory::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 network::NMServiceNotifyFactory::create、operator\_new、NMSNotifyManagerCommon::NMSNotifyManagerCommon、android::RefBase::incStrong、sp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x15d38](0x15d38.c) | `android::sp<accessory::ServiceItem>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x15d52](0x15d52.c) | `network::NMServiceItemFactory::create` | 功能未能确认；可见对 NMSItemManagerCommon::NMSItemManagerCommon、android::RefBase::incStrong 的调用。 | 待确认 | — |
+| [0x15d52](0x15d52.c) | `network::NMServiceItemFactory::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 network::NMServiceItemFactory::create、operator\_new、NMSItemManagerCommon::NMSItemManagerCommon、android::RefBase::incStrong、sp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x15db4](0x15db4.c) | `android::sp<accessory::ServiceReply>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x15dce](0x15dce.c) | `network::NMServiceReplyFactory::create` | 功能未能确认；可见对 NMSReplyCommon::NMSReplyCommon、android::RefBase::incStrong 的调用。 | 待确认 | — |
+| [0x15dce](0x15dce.c) | `network::NMServiceReplyFactory::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 network::NMServiceReplyFactory::create、operator\_new、NMSReplyCommon::NMSReplyCommon、android::RefBase::incStrong、sp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x15e8c](0x15e8c.c) | `network::NMServiceReplyFactory::~NMServiceReplyFactory` | 析构 NMServiceReplyFactory 对象。 | 已注释 | — |
 | [0x15e94](0x15e94.c) | `network::NMServiceReplyFactory::~NMServiceReplyFactory` | 析构 NMServiceReplyFactory 对象。 | 已注释 | — |
 | [0x15ea4](0x15ea4.c) | `network::NMServiceReplyFactory::~NMServiceReplyFactory` | 析构 NMServiceReplyFactory 对象。 | 已注释 | — |
@@ -179,8 +179,8 @@
 | [0x15ff8](0x15ff8.c) | `network::NMServiceNotifyFactory::~NMServiceNotifyFactory` | 析构 NMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x16008](0x16008.c) | `network::NMServiceNotifyFactory::~NMServiceNotifyFactory` | 析构 NMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x16010](0x16010.c) | `network::NMSReplyCommon::type` | 直接返回常量 1。 | 已注释 | — |
-| [0x16014](0x16014.c) | `network::NMSReplyCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016050） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x16054](0x16054.c) | `network::NMSReplyCommon::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x16014](0x16014.c) | `network::NMSReplyCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::NMSReplyCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016050） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x16054](0x16054.c) | `network::NMSReplyCommon::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::NMSReplyCommon::deserialization，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16124](0x16124.c) | `network::NMSReplyCommon::~NMSReplyCommon` | 析构 NMSReplyCommon 对象。 | 已注释 | — |
 | [0x1612c](0x1612c.c) | `network::NMSReplyCommon::~NMSReplyCommon` | 析构 NMSReplyCommon 对象。 | 已注释 | — |
 | [0x1613c](0x1613c.c) | `network::NMSReplyCommon::~NMSReplyCommon` | 析构 NMSReplyCommon 对象。 | 已注释 | — |

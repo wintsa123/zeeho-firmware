@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：RCW 后碰撞预警灯：配置字允许且 param_1==1 时置 this+0xd8=2，否则置0，并刷新警告视图。
 // 名称：slots_lamp_rcw_warn_state
 // 地址：0x75534
 // 组件：libcfeasyconnect.so

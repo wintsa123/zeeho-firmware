@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b8ca8、FUN_000b8cbe。
+// 功能：将单字符值构造为字符串查找所需的临时对象，供 std::find 辅助使用。
 // 名称：FUN_000b8c04
 // 地址：0xb8c04
 // 组件：libtesting-resources.so

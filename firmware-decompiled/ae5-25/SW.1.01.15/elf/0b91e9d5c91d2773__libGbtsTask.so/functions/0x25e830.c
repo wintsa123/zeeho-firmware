@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、dm_acl_send_to_hci_with_handle 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrPmemAlloc、__stack_chk_fail、dm_acl_send_to_hci_with_handle，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0025e830
 // 地址：0x25e830
 // 组件：libGbtsTask.so

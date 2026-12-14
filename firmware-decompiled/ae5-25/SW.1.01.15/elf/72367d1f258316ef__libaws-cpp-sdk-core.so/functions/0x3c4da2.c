@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_S_right 的调用。
+// 功能：在 set<string> 红黑树中执行 const lower_bound：返回首个键不小于给定字符串的 const_iterator。
 // 名称：_M_lower_bound
 // 地址：0x3c4da2
 // 组件：libaws-cpp-sdk-core.so

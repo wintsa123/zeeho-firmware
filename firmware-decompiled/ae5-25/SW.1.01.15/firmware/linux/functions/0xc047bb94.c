@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read_trylock、software_udf 的调用。
+// 功能：驱动插入页接口：校验 page 非 compound 尾页、地址在 VMA 内并允许插入，调用 insert_page 把该页映射到用户空间，返回错误码。
 // 名称：vm_insert_page
 // 地址：0xc047bb94
 // 组件：Linux

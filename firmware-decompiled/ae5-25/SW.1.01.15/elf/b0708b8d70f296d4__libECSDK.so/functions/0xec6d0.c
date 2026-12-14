@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StatisticsTool::StatisticsTool、std::__throw_system_error 的调用。
+// 功能：实现 uploadDrivingStatus：处理相关业务逻辑；调用 CarbitECSDK::ECSDKImp::uploadDrivingStatus、FUN_000ec05c、StatisticsTool::StatisticsTool、operator_delete、pthread_mutex_lock，使用字符串 "uploadDrivingStatus"，根据条件分支处理，读写参数对象字段。
 // 名称：uploadDrivingStatus
 // 地址：0xec6d0
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 mmap64：处理相关业务逻辑；调用 FUN_0001113c、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_00010f20，操作全局量 DAT_000230b8、DAT_000230d0，根据条件分支处理，包含循环遍历。
 // 名称：mmap64
 // 地址：0x11c30
 // 组件：libmemusage.so

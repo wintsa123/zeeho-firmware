@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：退出复杂模式时把 pending 队列按信号量编号重新挂回各 sem 的普通等待链表：仅当 complex_count 为 0 时执行，遍历 sma->pending 链表并插入对应 sem 的 +0x10 队列。
 // 名称：unmerge_queues
 // 地址：0xc04fc53c
 // 组件：Linux

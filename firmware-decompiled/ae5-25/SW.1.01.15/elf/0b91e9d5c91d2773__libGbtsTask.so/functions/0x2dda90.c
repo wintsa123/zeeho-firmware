@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrCmnListIterate 的调用。
+// 功能：实现 CsrBtGattStartScanCentralProcedure：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、CsrCmnListIterate、CsrCmnListSearch、CsrBtGattCompareWhiteListWithAddrList，操作全局量 DAT_002db675、LAB_002ddae4，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtGattStartScanCentralProcedure
 // 地址：0x2dda90
 // 组件：libGbtsTask.so

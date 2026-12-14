@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：标记连接已使用服务器名称扩展（SNI），并更新相关状态字段
 // 名称：s2n_connection_server_name_extension_used
 // 地址：0x49d3b4
 // 组件：libaws-cpp-sdk-core.so

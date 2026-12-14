@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RC2_encrypt 的调用。
+// 功能：实现 RC2_cfb64_encrypt：转换、编码或序列化数据；调用 RC2_encrypt，操作全局量 LAB_00134ae0，根据条件分支处理，包含循环遍历。
 // 名称：RC2_cfb64_encrypt
 // 地址：0x1349dc
 // 组件：libcrypto.so.1.1

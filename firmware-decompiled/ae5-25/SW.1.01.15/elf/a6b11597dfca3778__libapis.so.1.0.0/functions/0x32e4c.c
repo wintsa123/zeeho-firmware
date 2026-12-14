@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BT936Control::responseAT()：循环 select 等待串口可读，read 最多 1024 字节并逐字节累积成行；遇 CR/LF 且行非空时 NUL 结尾、打印 command 日志并调用 parseResponse，随后清空行缓冲。
 // 名称：responseAT
 // 地址：0x32e4c
 // 组件：libapis.so.1.0.0

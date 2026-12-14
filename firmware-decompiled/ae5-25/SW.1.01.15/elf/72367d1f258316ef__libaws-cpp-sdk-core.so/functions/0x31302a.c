@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector 的调用。
+// 功能：默认实现返回空的 std::vector<std::string>，表示请求未指定响应校验算法名列表
 // 名称：GetResponseChecksumAlgorithmNames[abi:cxx11]
 // 地址：0x31302a
 // 组件：libaws-cpp-sdk-core.so

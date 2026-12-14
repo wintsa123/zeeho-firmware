@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：设置 FAT12 表项在缓冲中的指针：按 entry 计算奇偶偏移并校验边界。
 // 名称：fat12_ent_set_ptr
 // 地址：0xc04d840c
 // 组件：Linux

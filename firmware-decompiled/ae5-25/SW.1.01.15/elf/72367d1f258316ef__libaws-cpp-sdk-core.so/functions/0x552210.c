@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_argv_expect、aws_endpoints_path_through_object 的调用。
+// 功能：端点标准库函数 getAttr：沿对象/数组路径取属性值，允许缺省值；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00552210
 // 地址：0x552210
 // 组件：libaws-cpp-sdk-core.so

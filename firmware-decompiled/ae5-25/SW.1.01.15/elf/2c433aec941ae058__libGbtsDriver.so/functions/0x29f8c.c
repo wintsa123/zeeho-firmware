@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制字符串的操作。
+// 功能：实现 venfor_get_addr：查询、读取或获取所需数据；调用 strcpy，操作全局量 DAT_00143b88，根据条件分支处理，返回处理结果。
 // 名称：venfor_get_addr
 // 地址：0x29f8c
 // 组件：libGbtsDriver.so

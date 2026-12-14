@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_get_tx_desc_size、dbg_rtw_zmalloc 的调用。
+// 功能：实现 sdio_write_data_h2c：设置、写入或发送数据；调用 rtw_halmac_get_tx_desc_size、dbg_rtw_zmalloc、_rtw_memcpy、rtl8821cs_write_port、dbg_rtw_mfree，使用字符串 "sdio_write_data_h2c"，根据条件分支处理，读写参数对象字段。
 // 名称：sdio_write_data_h2c
 // 地址：0xb4774
 // 组件：8821cs.ko

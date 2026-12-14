@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、blk_mq_freeze_queue 的调用。
+// 功能：应用 loop 配置（offset/sizelimit/flags/块大小/加密参数）：校验权限和加密 key，必要时切换 xfer，更新大小与直接 IO 并处理分区重读。
 // 名称：loop_set_status
 // 地址：0xc05911b8
 // 组件：Linux

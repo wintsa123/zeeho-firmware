@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_next、_M_bucket_index 的调用。
+// 功能：实现 _M_erase：清理、释放相关资源或注销对象；调用 _M_next、_M_bucket_index、_M_remove_bucket_begin、_Node_iterator、_M_deallocate_node，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_M_erase
 // 地址：0x2287de
 // 组件：libalibabacloud-oss-cpp-sdk.so

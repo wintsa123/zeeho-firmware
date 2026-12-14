@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_init_packet、avio_seek 的调用。
+// 功能：实现 av_get_packet：查询、读取或获取所需数据；调用 av_init_packet、avio_seek、FUN_0009d104、av_grow_packet、avio_read，操作全局量 LAB_0009d288，根据条件分支处理，包含循环遍历。
 // 名称：av_get_packet
 // 地址：0x9d2b4
 // 组件：libavformat.so.56.15.102

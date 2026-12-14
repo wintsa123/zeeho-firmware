@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sw_hweight32、disableIRQinterrupts 的调用。
+// 功能：判断 cpuset 的 CPU 集合能否从当前掩码收缩到目标掩码：统计两端 CPU 数并按目标 CPU 数折算带宽上限，与当前已用总带宽比较，不超限返回 1，否则返回 0。
 // 名称：cpuset_cpumask_can_shrink
 // 地址：0xc0435208
 // 组件：Linux

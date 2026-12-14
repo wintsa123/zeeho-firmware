@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、_Vector_base 的调用。
+// 功能：base64::e_three：把 3 个输入字节按 6 位切分为 4 个索引值存入 vector，用 map<int,char> 查表生成 4 字符 base64 串返回。
 // 名称：e_three
 // 地址：0x33f6c
 // 组件：libapis.so.1.0.0

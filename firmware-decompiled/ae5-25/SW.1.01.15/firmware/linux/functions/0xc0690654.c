@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail 的调用。
+// 功能：解析入站报文中的 SPI：用 __pskb_pull_tail 确保线性头，取出 SPI 与序列号并推进 skb。
 // 名称：xfrm_parse_spi
 // 地址：0xc0690654
 // 组件：Linux

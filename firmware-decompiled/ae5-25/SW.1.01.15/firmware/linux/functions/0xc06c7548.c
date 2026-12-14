@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 present_and_same_family_part_0、xfrm_policy_alloc 的调用。
+// 功能：处理 SADB_X_SPDADD：校验源/目的地址扩展存在且同族、模板扩展存在且类型与方向合法；xfrm_policy_alloc 分配策略，填入动作、索引/优先级、地址选择子、生命周期与模板，parse_ipsecrequests 解析 IPsec 模板，复制 sec_ctx 后 xfrm_policy_insert 插入策略表，并用 km_policy_notify 通知(新增或替换)；失败销毁策略，成功递减引用返回0。
 // 名称：pfkey_spdadd
 // 地址：0xc06c7548
 // 组件：Linux

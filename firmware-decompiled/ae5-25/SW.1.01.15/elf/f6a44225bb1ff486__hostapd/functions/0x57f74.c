@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、readlink 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、readlink、strrchr、FUN_000342de，使用字符串 "/sys/class/net/%s/master"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00057f74
 // 地址：0x57f74
 // 组件：hostapd

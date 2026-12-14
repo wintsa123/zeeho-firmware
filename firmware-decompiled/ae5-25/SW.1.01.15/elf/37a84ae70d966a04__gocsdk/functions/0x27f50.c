@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gap_get_passkey、strcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gap_get_passkey、FUN_00021644、memset、strcpy、FUN_00023adc，使用字符串 "ER"，并访问全局量 DAT_0008b954，根据条件分支处理。
 // 名称：FUN_00027f50
 // 地址：0x27f50
 // 组件：gocsdk

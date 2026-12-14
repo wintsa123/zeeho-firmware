@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台主题 Animation_Pstop_init 中可见停止定时器。
+// 功能：platformtheme::Animation_Pstop_init(bool)：挡位切换停止处理，停止两个动画和三个定时器，调用 PGEARobj_showInit(this,false) 隐藏挡位界面，置 this[0x301]=1；参数为真时向 MCUCOM 写入 "exitnotice" 消息；复位 this+0x580=0、this+0x574=0、this+0x57c=4，最后输出日志。
 // 名称：Animation_Pstop_init
 // 地址：0xd4f1c
 // 组件：libdashclustoractivity.so

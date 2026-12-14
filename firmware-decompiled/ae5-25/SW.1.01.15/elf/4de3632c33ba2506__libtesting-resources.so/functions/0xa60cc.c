@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::GetArgvs_abi_cxx11_、size 的调用。
+// 功能：判断命令行参数向量是否非空。
 // 名称：FUN_000a60cc
 // 地址：0xa60cc
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：sg 映射区缺页处理：取文件私有数据与设备锁，在保留/请求的散射页中定位对应页并建立用户页表映射。
 // 名称：sg_vma_fault
 // 地址：0xc05a5020
 // 组件：Linux

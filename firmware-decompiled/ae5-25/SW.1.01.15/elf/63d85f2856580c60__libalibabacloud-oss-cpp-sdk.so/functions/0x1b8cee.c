@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001b90d0、FUN_001ba7c0、FUN_001b956a、FUN_001b95b8、FUN_001b9188，使用字符串 "nfinity"，并访问全局量 DAT_002501a8，按多分支选择处理路径。
 // 名称：FUN_001b8cee
 // 地址：0x1b8cee
 // 组件：libalibabacloud-oss-cpp-sdk.so

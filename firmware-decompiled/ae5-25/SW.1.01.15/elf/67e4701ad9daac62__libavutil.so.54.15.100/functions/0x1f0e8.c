@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtod、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strtod、FUN_0001e7a0、VectorSignedToFloat、av_expr_free、av_mallocz，操作全局量 LAB_0001f12a、LAB_0001f13e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001f0e8
 // 地址：0x1f0e8
 // 组件：libavutil.so.54.15.100

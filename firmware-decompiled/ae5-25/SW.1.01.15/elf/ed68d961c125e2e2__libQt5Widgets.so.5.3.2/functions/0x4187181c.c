@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::window、QEvent::QEvent 的调用。
+// 功能：实现 dispatchEnterLeave：解析输入并执行相应处理流程；调用 QApplicationPrivate::dispatchEnterLeave、FUN_4187399e、FUN_41874168、FUN_41874142、QWidget::window，操作全局量 LAB_41871b60、LAB_41871b3e，根据条件分支处理，包含循环遍历。
 // 名称：dispatchEnterLeave
 // 地址：0x4187181c
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：从 unique_ptr<StreamingListener::AbstractSocketWriter> 的内部元组第 0 项取出 AbstractSocketWriter* 指针并返回只读引用。
 // 名称：__get_helper<0u,testing::internal::StreamingListener::AbstractSocketWriter*,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>
 // 地址：0xcfcc8
 // 组件：libtesting-resources.so

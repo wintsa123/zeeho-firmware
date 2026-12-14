@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_signing_result_clean_up、aws_credentials_provider_release 的调用。
+// 功能：销毁 AWS 签名状态：清理签名结果、释放凭据/提供者、清理 12 组 byte_buf 并释放对象。
 // 名称：aws_signing_state_destroy
 // 地址：0x40d358
 // 组件：libaws-cpp-sdk-core.so

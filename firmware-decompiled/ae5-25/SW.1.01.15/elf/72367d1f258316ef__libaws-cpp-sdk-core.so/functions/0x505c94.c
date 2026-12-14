@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_key_length、__tls_get_addr 的调用。
+// 功能：确定性随机位生成器（DRBG）：将输入数据混入 DRBG 内部状态；主要调用 EVP_CIPHER_CTX_key_length；返回计算结果或状态码。
 // 名称：FUN_00505c94
 // 地址：0x505c94
 // 组件：libaws-cpp-sdk-core.so

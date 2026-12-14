@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、__aeabi_idivmod 的调用。
+// 功能：蓝牙列表向下选择：取当前行与列表行数，按 (row+1)%count 计算下一行，选中该行并把行号写回 +0x38。
 // 名称：DownOperator
 // 地址：0x166afc
 // 组件：libdashclustoractivity.so

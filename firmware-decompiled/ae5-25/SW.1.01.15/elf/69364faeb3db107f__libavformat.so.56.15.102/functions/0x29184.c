@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek_time、av_free_packet 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_seek_time、av_free_packet、avio_seek、CARRY4、FUN_0007c668，使用字符串 "itime:0x%llx, pct:%d, ict:%d "，并访问全局量 DAT_00026ba8，根据条件分支处理。
 // 名称：FUN_00029184
 // 地址：0x29184
 // 组件：libavformat.so.56.15.102

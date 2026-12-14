@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlNewDocNode 的调用。
+// 功能：实现 xmlSAX2StartElementNs：初始化、分配或创建对象并建立所需关联；调用 FUN_000b6928、xmlStrdup、xmlNewDocNode、xmlDictQLookup、xmlBuildQName，使用字符串 "Validation failed: no DTD found !"，并访问全局量 LAB_000b7ede，根据条件分支处理。
 // 名称：xmlSAX2StartElementNs
 // 地址：0xb7e80
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_user_arg_ptr、_cond_resched 的调用。
+// 功能：统计用户 argv/envp 指针数组的项数：逐项 get_user_arg_ptr 读取并校验地址，超过 INT_MAX 报 -E2BIG，校验访问权限与信号，必要时 _cond_resched
 // 名称：count.constprop.0
 // 地址：0xc0496c00
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、CRYPTO_realloc_clean 的调用。
+// 功能：实现 ASN1_BIT_STRING_set_bit：设置、写入或发送数据；调用 CRYPTO_malloc、CRYPTO_realloc_clean、ERR_put_error、memset，使用字符串 "a_bitstr.c"，并访问全局量 LAB_001d6c6e，根据条件分支处理。
 // 名称：ASN1_BIT_STRING_set_bit
 // 地址：0x1d6c30
 // 组件：libECSDK.so

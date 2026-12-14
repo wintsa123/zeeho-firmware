@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ENGINE_get_static_state、CRYPTO_set_mem_functions 的调用。
+// 功能：实现 bind_engine：初始化、分配或创建对象并建立所需关联；调用 ENGINE_get_static_state、CRYPTO_set_mem_functions、CRYPTO_set_locking_callback、CRYPTO_set_add_lock_callback、CRYPTO_set_dynlock_create_callback，使用字符串 "sureware"，并访问全局量 DAT_0001d324，根据条件分支处理。
 // 名称：bind_engine
 // 地址：0x143a0
 // 组件：libsureware.so

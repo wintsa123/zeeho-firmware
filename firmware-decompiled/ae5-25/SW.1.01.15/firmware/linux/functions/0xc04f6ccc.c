@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的写入路径（yaffs_tags_marshall_write），调用 software_udf、yaffs_pack_tags2、yaffs_pack_tags2_tags_only。
+// 功能：YAFFS2 tags marshall 写入：按是否带 OOB 将标签打包到缓冲或数据尾部 OOB 区，调用底层写回调把数据和标签一起写入 NAND。
 // 名称：yaffs_tags_marshall_write
 // 地址：0xc04f6ccc
 // 组件：Linux

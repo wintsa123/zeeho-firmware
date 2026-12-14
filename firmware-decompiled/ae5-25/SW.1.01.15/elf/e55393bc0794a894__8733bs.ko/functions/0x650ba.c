@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、aes_encrypt_deinit 的调用。
+// 功能：实现 aes_gcm_ad：处理相关业务逻辑；调用 FUN_00064d1c、FUN_00064f9e、_rtw_memcpy、FUN_00064c24、FUN_00064f0e，使用字符串 "GCM: Tag mismatch"，根据条件分支处理。
 // 名称：aes_gcm_ad
 // 地址：0x650ba
 // 组件：8733bs.ko

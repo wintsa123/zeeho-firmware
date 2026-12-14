@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、printk 的调用。
+// 功能：注册网络协议：为协议创建 sk/request_sock/tw_sock slab 缓存，分配协议号位并插入 proto_list，失败时销毁已建缓存。
 // 名称：proto_register
 // 地址：0xc06194ac
 // 组件：Linux

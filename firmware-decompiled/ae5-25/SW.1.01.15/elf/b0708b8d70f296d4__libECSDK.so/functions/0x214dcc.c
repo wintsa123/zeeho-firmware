@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509V3_EXT_get_nid、ERR_put_error 的调用。
+// 功能：实现 X509V3_EXT_i2d：处理相关业务逻辑；调用 X509V3_EXT_get_nid、ERR_put_error、CRYPTO_malloc、ASN1_item_i2d、ASN1_STRING_type_new，使用字符串 "v3_conf.c"，并访问全局量 LAB_00214e52，根据条件分支处理。
 // 名称：X509V3_EXT_i2d
 // 地址：0x214dcc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、keyring_compare_object 的调用。
+// 功能：在嵌套 keyring 中搜索密钥：用 assoc_array_find 在当前 keyring 中按类型/描述匹配，未命中时递归进入子 keyring（搜索凭据/引用 keyring），命中后校验权限并返回 key 引用，带深度/环保护。
 // 名称：search_nested_keyrings
 // 地址：0xc0500734
 // 组件：Linux

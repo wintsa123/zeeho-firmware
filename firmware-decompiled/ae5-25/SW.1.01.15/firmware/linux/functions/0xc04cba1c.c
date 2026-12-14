@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_syslog 的调用。
+// 功能：/proc/kmsg 的 read 回调：若文件为非阻塞(O_NONBLOCK)且 do_syslog(9) 显示无未读日志，返回 -EAGAIN(-11)；否则以 READ 动作(2)把内核环形日志读入用户缓冲，返回读取字节数或错误码。
 // 名称：kmsg_read
 // 地址：0xc04cba1c
 // 组件：Linux

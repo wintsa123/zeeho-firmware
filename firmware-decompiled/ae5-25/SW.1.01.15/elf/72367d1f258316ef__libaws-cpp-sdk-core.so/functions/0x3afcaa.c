@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 64 位毫秒时长的原子存储：通过独占访问循环与内存屏障写入新值，并按内存序参数完成同步。
 // 名称：store
 // 地址：0x3afcaa
 // 组件：libaws-cpp-sdk-core.so

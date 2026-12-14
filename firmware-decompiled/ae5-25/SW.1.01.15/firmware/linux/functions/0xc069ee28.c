@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、neigh_sysctl_register 的调用。
+// 功能：按设备类型注册 IPv6 sysctl 表项：普通接口委托 __addrconf_sysctl_register，default 模板走邻接 sysctl 注册路径并在失败时回滚。
 // 名称：addrconf_sysctl_register
 // 地址：0xc069ee28
 // 组件：Linux

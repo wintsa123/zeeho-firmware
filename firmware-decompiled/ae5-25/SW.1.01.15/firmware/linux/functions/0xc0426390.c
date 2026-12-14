@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vpid、kill_pid_info 的调用。
+// 功能：按 pid 编号发送信号：用 find_vpid 找到 pid 结构后复用 kill_pid_info 投递，供内核内部按进程号发信号。
 // 名称：kill_proc_info
 // 地址：0xc0426390
 // 组件：Linux

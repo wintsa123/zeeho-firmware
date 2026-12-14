@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libMessageCancel、__aeabi_idiv 的调用。
+// 功能：ERTM 发送空间评估与通知：当信道发送窗口满足条件时清除等待标记并向上层发送 MORE_SPACE 指示，同时取消对应监视定时器。
 // 名称：FUN_0005e3ec
 // 地址：0x5e3ec
 // 组件：libbt-ipc.so

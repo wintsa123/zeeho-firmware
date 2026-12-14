@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、mtd_read 的调用。
+// 功能：按扇区号读取 2KB 数据：用擦除块大小把扇区号换算为块索引，查好块表得到物理块，调用 mtd_read 读取对应偏移，出错时调用 sp_fb_draw 并处理 -EUCLEAN 为成功。
 // 名称：blockrom_readsect
 // 地址：0xc05ad00c
 // 组件：Linux

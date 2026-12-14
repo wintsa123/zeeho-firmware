@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_is_mem_check_on、CRYPTO_mem_ctrl 的调用。
+// 功能：实现 CRYPTO_dbg_malloc：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_is_mem_check_on、CRYPTO_mem_ctrl、CRYPTO_malloc、CRYPTO_free、lh_new，使用字符串 "mem_dbg.c"，并访问全局量 DAT_00372750，根据条件分支处理。
 // 名称：CRYPTO_dbg_malloc
 // 地址：0x1bede0
 // 组件：libECSDK.so

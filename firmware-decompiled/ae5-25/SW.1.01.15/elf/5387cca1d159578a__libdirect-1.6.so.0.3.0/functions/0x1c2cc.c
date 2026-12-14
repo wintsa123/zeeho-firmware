@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_snprintf、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 direct_snprintf、FUN_0001c028、__isoc99_sscanf、getaddrinfo、FUN_0001b1b0，使用字符串 "%u,%u,%u,%u,%u,%u"，并访问全局量 DAT_00022e60，根据条件分支处理。
 // 名称：FUN_0001c2cc
 // 地址：0x1c2cc
 // 组件：libdirect-1.6.so.0.3.0

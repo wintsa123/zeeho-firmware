@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_flush、av_rescale_q 的调用。
+// 功能：实现 av_write_trailer：中止执行流程或报告断言失败；调用 FUN_00068e68、avio_flush、av_rescale_q、av_rescale_q_rnd、snprintf，使用字符串 "%lld"，并访问全局量 LAB_0006961e，根据条件分支处理。
 // 名称：av_write_trailer
 // 地址：0x693ec
 // 组件：libavformat.so.56.15.102

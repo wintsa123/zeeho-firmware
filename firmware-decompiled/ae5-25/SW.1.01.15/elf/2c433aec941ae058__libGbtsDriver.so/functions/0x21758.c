@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module、pthread_attr_init 的调用。
+// 功能：实现 watch_inter_query：查询、读取或获取所需数据；调用 driver_get_module、pthread_attr_init、pthread_attr_setdetachstate、pthread_create、pthread_attr_destroy，操作全局量 LAB_00021852、LAB_00021822，根据条件分支处理。
 // 名称：watch_inter_query
 // 地址：0x21758
 // 组件：libGbtsDriver.so

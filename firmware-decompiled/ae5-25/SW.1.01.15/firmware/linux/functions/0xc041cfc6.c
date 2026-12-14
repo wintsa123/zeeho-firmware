@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sp_bootup_prot_get_range 的调用。
+// 功能：解析 CMA 保留内存参数：从结构读取起止页号并换算为字节写入全局变量，置类型为 2，并查询 bootup 保护范围。
 // 名称：assign_chunkmem_param_cma
 // 地址：0xc041cfc6
 // 组件：Linux

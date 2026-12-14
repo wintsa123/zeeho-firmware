@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_ksymbol、strlcpy 的调用。
+// 功能：在模块中按地址查找符号，同时输出模块名和符号名属性，找到返回 0，未找到返回 -ENOENT。
 // 名称：lookup_module_symbol_attrs
 // 地址：0xc0454e9c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、ProfileConnectManager::getInstance 的调用。
+// 功能：实现 btRfcommMgr_isRfcommDeviceHandleConnected：解析输入并执行相应处理流程；调用 spbt::BlueTooth::btRfcommMgr_isRfcommDeviceHandleConnected、__android_log_print、ProfileConnectManager::getInstance、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、ProfileConnectManager::getHandle…
 // 名称：btRfcommMgr_isRfcommDeviceHandleConnected
 // 地址：0x3caf4
 // 组件：libbluetooth_service.so

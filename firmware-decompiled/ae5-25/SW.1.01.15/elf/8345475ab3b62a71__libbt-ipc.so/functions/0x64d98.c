@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_24、big_endian_store_16 的调用。
+// 功能：查询 AVRCP 播放器的 Shuffle 与 Repeat 模式状态，构造查询命令并请求发送。
 // 名称：lib_avrcp_controller_query_shuffle_and_repeat_modes
 // 地址：0x64d98
 // 组件：libbt-ipc.so

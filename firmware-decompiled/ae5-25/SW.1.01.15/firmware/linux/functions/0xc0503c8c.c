@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vfs_removexattr 的调用。
+// 功能：cap_inode_killpriv 回调：删除 inode 上的 security.capability 扩展属性以清除文件能力，若属性不存在（-ENODATA）则视为成功返回 0，其他错误原样返回。
 // 名称：cap_inode_killpriv
 // 地址：0xc0503c8c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_ksym_addr、lookup_module_symbol_name 的调用。
+// 功能：按地址查询符号名：内核地址展开 kallsyms 而得，模块地址调用 lookup_module_symbol_name，结果写入 128 字节缓冲区。
 // 名称：lookup_symbol_name
 // 地址：0xc04556bc
 // 组件：Linux

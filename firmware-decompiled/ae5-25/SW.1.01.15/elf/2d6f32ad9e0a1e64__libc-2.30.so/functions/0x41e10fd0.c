@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_addr、strlen 的调用。
+// 功能：实现 backtrace_symbols：中止执行流程或报告断言失败；调用 malloc、_dl_addr、strlen、sprintf、s，使用字符串 "[%p]"，并访问全局量 LAB_41e1105c，根据条件分支处理。
 // 名称：backtrace_symbols
 // 地址：0x41e10fd0
 // 组件：libc-2.30.so

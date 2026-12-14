@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrBtScPairingSuccessUpdateDeviceReset 的调用。
+// 功能：实现 CsrBtScLeEncryptionChangeHandler：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、FUN_00187818、CsrBtScPairingSuccessUpdateDeviceReset，使用字符串 "SC_CHANGE_MSGTYPE"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtScLeEncryptionChangeHandler
 // 地址：0x188468
 // 组件：libGbtsTask.so

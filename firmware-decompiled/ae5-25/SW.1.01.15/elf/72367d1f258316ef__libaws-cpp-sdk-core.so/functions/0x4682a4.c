@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：移除并返回链表头节点
 // 名称：FUN_004682a4
 // 地址：0x4682a4
 // 组件：libaws-cpp-sdk-core.so

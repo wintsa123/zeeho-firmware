@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::stringstream::str 的调用。
+// 功能：AWS 测试环境重定向：构造以 /tmp 开头的路径并设置 HOME 环境变量。
 // 名称：RedirectHomeToTempIfAppropriate
 // 地址：0x9f350
 // 组件：libtesting-resources.so

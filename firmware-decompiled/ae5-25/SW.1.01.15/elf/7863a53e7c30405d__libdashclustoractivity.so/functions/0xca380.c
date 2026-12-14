@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、keyClickLeft 的调用。
+// 功能：DashTheme01::clickModeSub：界面可见且页面状态 this+0x748 等于 10（音乐播放页）时调用 keyClickLeft 切上一曲，返回可见性结果。
 // 名称：clickModeSub
 // 地址：0xca380
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、HintPreloadData 的调用。
+// 功能：回环网卡发送数据：调整 skb 长度/协议头并设置接收协议与设备，调用 netif_rx 送回网络栈，更新收发统计。
 // 名称：loopback_xmit
 // 地址：0xc05b576c
 // 组件：Linux

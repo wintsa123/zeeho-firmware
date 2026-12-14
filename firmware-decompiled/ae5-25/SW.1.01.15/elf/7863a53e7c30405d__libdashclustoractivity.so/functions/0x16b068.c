@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、Menu::slot_keyLeft 的调用。
+// 功能：模式减：取 Menu 单例并调用 slot_keyLeft，返回 1。
 // 名称：clickModeSub
 // 地址：0x16b068
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_memalign、fwrite 的调用。
+// 功能：对齐内存分配：不大于4096字节时按8字节对齐、否则按32字节对齐调用 posix_memalign，失败写 stderr 并 abort。
 // 名称：FUN_0055979a
 // 地址：0x55979a
 // 组件：libaws-cpp-sdk-core.so

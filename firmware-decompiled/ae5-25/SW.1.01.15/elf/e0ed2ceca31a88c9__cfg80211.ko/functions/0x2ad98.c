@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfg80211_chandef_valid、warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_chandef_dfs_cac_time：处理相关业务逻辑；调用 cfg80211_chandef_valid、warn_slowpath_null、FUN_0002aa5c、FUN_0002a6dc，使用字符串 "net/wireless/chan.c"，并访问全局量 DAT_00035681，根据条件分支处理。
 // 名称：cfg80211_chandef_dfs_cac_time
 // 地址：0x2ad98
 // 组件：cfg80211.ko

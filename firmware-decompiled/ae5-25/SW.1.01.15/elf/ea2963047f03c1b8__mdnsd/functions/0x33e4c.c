@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00031a66、FUN_00033c5c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00031a66、FUN_00033c5c、FUN_0003cd9c，使用字符串 "ERROR: putUpdateLeaseWithLimit - PutResourceR…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00033e4c
 // 地址：0x33e4c
 // 组件：mdnsd

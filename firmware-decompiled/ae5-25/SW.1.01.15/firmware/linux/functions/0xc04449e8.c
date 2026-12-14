@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset 的调用。
+// 功能：读取包含挂起时间的 CLOCK_BOOTTIME 当前值
 // 名称：ktime_get_boottime
 // 地址：0xc04449e8
 // 组件：Linux

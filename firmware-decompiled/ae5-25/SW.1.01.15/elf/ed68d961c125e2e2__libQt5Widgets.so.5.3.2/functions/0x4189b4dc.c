@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::rgba、QColor::rgb 的调用。
+// 功能：实现 styleHint：处理相关业务逻辑；调用 QCommonStyle::styleHint、FUN_418a78ac、QColor::rgba、QColor::rgb、QPlatformTheme::defaultThemeHint，操作全局量 LAB_4189b624、LAB_4189b8fe，按多分支选择处理路径，读写参数对象字段。
 // 名称：styleHint
 // 地址：0x4189b4dc
 // 组件：libQt5Widgets.so.5.3.2

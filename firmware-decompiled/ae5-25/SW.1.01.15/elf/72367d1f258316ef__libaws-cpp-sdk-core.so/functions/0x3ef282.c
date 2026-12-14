@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：把 aws_credentials_provider** 指针位置包装为 move_iterator：供提供器向量扩容时移动搬元素。
 // 名称：__make_move_if_noexcept_iterator<aws_credentials_provider*,std::move_iterator<aws_credentials_provider**>>
 // 地址：0x3ef282
 // 组件：libaws-cpp-sdk-core.so

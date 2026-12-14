@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b93302。
+// 功能：实现 currentPosition：处理相关业务逻辑；调用 QPainterPath::currentPosition、FUN_41b93302，根据条件分支处理，返回处理结果。
 // 名称：currentPosition
 // 地址：0x41b908de
 // 组件：libQt5Gui.so.5.3.2

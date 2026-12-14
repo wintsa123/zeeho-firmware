@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strlen 的调用。
+// 功能：实现 nis_local_group：处理相关业务逻辑；调用 getenv、strlen、__stpcpy、nis_local_directory、strcpy，使用字符串 "NIS_GROUP"，并访问全局量 DAT_0002d230，根据条件分支处理。
 // 名称：nis_local_group
 // 地址：0x148b8
 // 组件：libnsl-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、CRYPTO_free 的调用。
+// 功能：实现 SSL_CTX_add_client_custom_ext：设置、写入或发送数据；调用 CRYPTO_malloc、CRYPTO_free、SSL_CTX_ct_is_enabled、SSL_extension_supported、FUN_0003f114，使用字符串 "ssl/statem/extensions_cust.c"，并访问全局量 LAB_0003f6d4，根据条件分支处理。
 // 名称：SSL_CTX_add_client_custom_ext
 // 地址：0x3f664
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、fwrite 的调用。
+// 功能：实现 av_hex_dump：输出日志或调试信息；调用 av_log、fprintf、fwrite、fputc，使用字符串 "%08x"，并访问全局量 DAT_000b2338，根据条件分支处理。
 // 名称：av_hex_dump
 // 地址：0x36ef4
 // 组件：libavformat.so.56.15.102

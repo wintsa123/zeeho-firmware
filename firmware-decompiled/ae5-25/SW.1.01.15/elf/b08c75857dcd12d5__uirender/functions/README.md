@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 41 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 41 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x1144c → 0x1147c → 0x114a0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1144c → 0x11058 → 0x1109c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -44,16 +44,16 @@
 | [0x11028](0x11028.c) | `<EXTERNAL>::operator.delete` | 通过过程链接表转发对 operator.delete 的调用。 | 已注释 | — |
 | [0x11040](0x11040.c) | `<EXTERNAL>::operator.new` | 通过过程链接表转发对 operator.new 的调用。 | 已注释 | — |
 | [0x1104c](0x1104c.c) | `<EXTERNAL>::video::SPVideoUiRender::create` | 通过过程链接表转发对 video::SPVideoUiRender::create 的调用。 | 已注释 | — |
-| [0x11058](0x11058.c) | `_INIT_1` | 功能未能确认；可见对 open、dup2 的调用。 | 待确认 | — |
-| [0x1109c](0x1109c.c) | `FUN_0001109c` | 功能未能确认；可见对 \_INIT\_1、property\_set 的调用。 | 待确认 | — |
+| [0x11058](0x11058.c) | `_INIT_1` | 实现 \_INIT\_1：初始化、分配或创建对象并建立所需关联；调用 open、dup2、setvbuf、close，使用字符串 "/dev/log\_main"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1109c](0x1109c.c) | `FUN_0001109c` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 \_INIT\_1、puts、property\_set、dispctrl::SPDispControl::GetInstance、\_\_xstat，使用字符串 "please input play file."，并访问全局量 DAT\_000119cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1144c](0x1144c.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
 | [0x1147c](0x1147c.c) | `FUN_0001147c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x114a0](0x114a0.c) | `FUN_000114a0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x114c4](0x114c4.c) | `FUN_000114c4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x114f0](0x114f0.c) | `_FINI_0` | ELF 退出清理，0x220a8 标记非零时直接返回，否则调用 0x114a0 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11508](0x11508.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1150c](0x1150c.c) | `FUN_0001150c` | 功能未能确认；可见对 builtin\_strncpy、DataMemoryBarrier 的调用。 | 待确认 | — |
-| [0x11830](0x11830.c) | `FUN_00011830` | 功能未能确认；可见对 video::SPVideoUiRender::destroy 的调用。 | 待确认 | — |
+| [0x1150c](0x1150c.c) | `FUN_0001150c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、puts、builtin\_strncpy、operator\_new、DataMemoryBarrier，使用字符串 "Error: mH264Playback is NULL"，并访问全局量 PTR\_LAB\_000117f4\_1\_00021e38，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11830](0x11830.c) | `FUN_00011830` | 内部函数：作为内部辅助例程执行数据处理；调用 puts、video::SPVideoUiRender::destroy，使用字符串 "taked"，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x11878](0x11878.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000118d6） .text Thumb，入口 ldr r3, \[pc, #0x6c\]。核对间接跳转目标及返回寄存器 |
-| [0x118f0](0x118f0.c) | `FUN_000118f0` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x118f0](0x118f0.c) | `FUN_000118f0` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x11934](0x11934.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

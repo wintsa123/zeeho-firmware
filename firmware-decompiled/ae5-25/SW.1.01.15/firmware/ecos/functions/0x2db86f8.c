@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined4 *)(param_1 + 0x590) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 PTR_LAB_ram_02ddce4c_ram_02ea5a88、PTR_FUN_ram_02de0c32_ram_02ea6628，按多分支选择处理路径，读写参数对象字段，使用常量 0x590、0x5bc。
 // 名称：FUN_ram_02db86f8
 // 地址：0x2db86f8
 // 组件：eCos

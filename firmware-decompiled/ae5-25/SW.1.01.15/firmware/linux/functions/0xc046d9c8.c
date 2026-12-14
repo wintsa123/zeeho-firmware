@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up、zone_balanced 的调用。
+// 功能：判断 kswapd 是否可睡眠：检查等待队列、水位与各 zone 平衡状态，唤醒 waiters。
 // 名称：prepare_kswapd_sleep
 // 地址：0xc046d9c8
 // 组件：Linux

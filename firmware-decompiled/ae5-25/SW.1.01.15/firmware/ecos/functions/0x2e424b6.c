@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e6a0cc、FUN_ram_02d10ba6、FUN_ram_02e4163a、FUN_ram_02ddc66c，使用字符串 "[Disp][%s:%d] PQ header error "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02e424b6
 // 地址：0x2e424b6
 // 组件：eCos

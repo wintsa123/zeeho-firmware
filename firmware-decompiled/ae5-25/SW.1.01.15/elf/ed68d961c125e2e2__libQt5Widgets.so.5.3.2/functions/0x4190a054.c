@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAccessible::isActive、QTextCursor::QTextCursor 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAccessible::isActive、QTextCursor::QTextCursor、QTextCursor::setPosition、QTextCursor::selectedText、QString::QString，操作全局量 PTR_FUN_4190e338_1_41a2c154、PTR_FUN_4190e300_1_41a2c168，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4190a054
 // 地址：0x4190a054
 // 组件：libQt5Widgets.so.5.3.2

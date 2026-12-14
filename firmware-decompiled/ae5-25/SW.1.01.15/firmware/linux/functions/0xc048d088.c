@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：组装 cleancache 文件键：以 inode->i_ino 填入 key，若文件系统提供 get_key 回调则补齐 fs 相关键值并校验长度
 // 名称：cleancache_get_key
 // 地址：0xc048d088
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、NAN 的调用。
+// 功能：qRound(float)：按当前浮点舍入模式把 float 四舍五入为 int（含 NaN 特判）。
 // 名称：qRound
 // 地址：0x4f69a
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 end 的调用。
+// 功能：删除 std::vector<std::string> 指定区间元素，把后续元素前移并返回新末尾迭代器
 // 名称：_M_erase
 // 地址：0x325990
 // 组件：libaws-cpp-sdk-core.so

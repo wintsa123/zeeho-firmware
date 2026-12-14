@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_remove_file、hidinput_disconnect 的调用。
+// 功能：断开 HID 设备：移除 sysfs 属性文件，依次断开 input 与 hidraw 设备，释放调试资源并清连接标志。
 // 名称：hid_disconnect
 // 地址：0xc0605d10
 // 组件：Linux

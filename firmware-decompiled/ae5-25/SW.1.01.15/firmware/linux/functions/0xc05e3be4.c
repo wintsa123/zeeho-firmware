@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、serio_remove_pending_events 的调用。
+// 功能：注销 serio 驱动：持全局互斥锁移除待处理事件、driver_unregister 注销驱动并解锁。
 // 名称：serio_unregister_driver
 // 地址：0xc05e3be4
 // 组件：Linux

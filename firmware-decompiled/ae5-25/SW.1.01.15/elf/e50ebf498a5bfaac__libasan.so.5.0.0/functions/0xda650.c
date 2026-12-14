@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 local_f0 - local_e8。
+// 功能：实现 __sanitizer_get_heap_size：检查条件或比较数据并返回判断结果；调用 FUN_000da378、FUN_000da3c8，返回处理结果。
 // 名称：__sanitizer_get_heap_size
 // 地址：0xda650
 // 组件：libasan.so.5.0.0

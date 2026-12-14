@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sm_register_req、dm_hci_read_local_version 的调用。
+// 功能：实现 CsrBtCmDmArrivalHandler：处理相关业务逻辑；调用 dm_sm_register_req、dm_hci_read_local_version、CsrPmemAlloc、dm_lp_write_roleswitch_policy_req、CsrBtCmDmWriteCachedPageModeCfmHandler，使用字符串 "D:/PROJECT/CFMOTO_RG450_J_P/Q23015_8368U_RG45…"，并访问全局量 DAT_003157dc，按多分支选择处理路径。
 // 名称：CsrBtCmDmArrivalHandler
 // 地址：0x197e58
 // 组件：libGbtsTask.so

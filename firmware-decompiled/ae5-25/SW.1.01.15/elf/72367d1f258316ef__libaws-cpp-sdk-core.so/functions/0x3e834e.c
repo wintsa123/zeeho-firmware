@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、ApiAllocator 的调用。
+// 功能：用传入的 aws_allocator（调用处为 ApiAllocator()）通过 aws_mem_acquire 分配 Aws::Crt::Io::DefaultHostResolver 对象内存并就地构造（构造实参 Aws::Crt::Io::EventLoopGroup&, int, int&），返回其指针；分配失败返回空指针。
 // 名称：New<Aws::Crt::Io::DefaultHostResolver,Aws::Crt::Io::EventLoopGroup&,int,int&>
 // 地址：0x3e834e
 // 组件：libaws-cpp-sdk-core.so

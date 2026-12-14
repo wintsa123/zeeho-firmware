@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_S_right 的调用。
+// 功能：在 map<string,Aws::Config::Profile> 红黑树中执行 const lower_bound：从根向下按字符串键比较，返回第一个键不小于给定值的节点迭代器。
 // 名称：_M_lower_bound
 // 地址：0x3c32f8
 // 组件：libaws-cpp-sdk-core.so

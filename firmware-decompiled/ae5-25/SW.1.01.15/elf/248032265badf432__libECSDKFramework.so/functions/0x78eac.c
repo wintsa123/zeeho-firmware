@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valueToString_abi_cxx11_ 的调用。
+// 功能：Json::valueToString 的 unsigned int 重载：把 uint 零扩展为 64 位后转发给 unsigned long long 版 valueToString。
 // 名称：valueToString[abi:cxx11]
 // 地址：0x78eac
 // 组件：libECSDKFramework.so

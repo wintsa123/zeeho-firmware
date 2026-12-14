@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_message_parse_state_changed、gst_element_state_get_name 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 gst_message_parse_state_changed、gst_element_state_get_name、g_strdup_printf、g_strconcat、gst_debug_bin_to_dot_file_with_ts，使用字符串 "%s_%s"，并访问全局量 DAT_0000ed50，根据条件分支处理。
 // 名称：FUN_0000cae4
 // 地址：0xcae4
 // 组件：gst-launch-1.0

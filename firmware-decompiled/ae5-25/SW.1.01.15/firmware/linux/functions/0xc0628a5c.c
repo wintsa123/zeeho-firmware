@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_queue_xmit_nit 的调用。
+// 功能：把 skb（或其 GSO 分段链）交给网卡驱动发送：先经过 dev_queue_xmit_nit 抓包，再调用 netdev_ops->ndo_start_xmit，按返回值处理 BUSY/DROP 与队列状态。
 // 名称：dev_hard_start_xmit
 // 地址：0xc0628a5c
 // 组件：Linux

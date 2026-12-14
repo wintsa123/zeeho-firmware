@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、coprocessor_movefromRt 的调用。
+// 功能：刷新所有层级的 D-cache：读取 CLIDR 总层级数，逐层按 set/way 清理全部 cache 行
 // 名称：v7_flush_dcache_all
 // 地址：0xc0414844
 // 组件：Linux

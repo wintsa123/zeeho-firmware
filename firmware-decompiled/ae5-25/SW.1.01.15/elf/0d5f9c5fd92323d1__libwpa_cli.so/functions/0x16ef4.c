@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 os_zalloc、write_cmd 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 printf、os_zalloc、write_cmd、wpa_printf、FUN_00016d58，使用字符串 "is"，根据条件分支处理。
 // 名称：FUN_00016ef4
 // 地址：0x16ef4
 // 组件：libwpa_cli.so

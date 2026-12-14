@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_rate_to_num_ss、phydm_rate_2_rate_digit 的调用。
+// 功能：实现 phydm_print_rate_2_buff：输出日志或调试信息；调用 phydm_rate_to_num_ss、phydm_rate_2_rate_digit、snprintf，使用字符串 "VHT 1ss"，并访问全局量 LAB_000d8c72，根据条件分支处理。
 // 名称：phydm_print_rate_2_buff
 // 地址：0xd8bc4
 // 组件：8821cs.ko

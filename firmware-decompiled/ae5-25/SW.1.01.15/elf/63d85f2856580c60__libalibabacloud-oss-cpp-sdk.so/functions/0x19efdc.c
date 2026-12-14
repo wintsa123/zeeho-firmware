@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lower_bound 的调用。
+// 功能：实现 lower_bound：处理相关业务逻辑；对传入参数执行基本运算并返回结果。
 // 名称：lower_bound
 // 地址：0x19efdc
 // 组件：libalibabacloud-oss-cpp-sdk.so

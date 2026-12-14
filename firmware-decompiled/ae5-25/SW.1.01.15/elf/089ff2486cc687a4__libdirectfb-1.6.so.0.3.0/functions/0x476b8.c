@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_font_cache_row_destroy 的调用。
+// 功能：实现 dfb_font_cache_deinit：清理、释放相关资源或注销对象；调用 dfb_font_cache_row_destroy，包含循环遍历，读写参数对象字段。
 // 名称：dfb_font_cache_deinit
 // 地址：0x476b8
 // 组件：libdirectfb-1.6.so.0.3.0

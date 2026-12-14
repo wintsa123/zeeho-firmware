@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_move_if_noexcept_a<AlibabaCloud::OSS::Part*,AlibabaCloud::OSS::Part*,std::allocat…：复制、移动或整理数据；调用 std::allocator<AlibabaCloud::OSS::Part> >、std::allocator<AlibabaCloud::OSS::Part>>、std::move_iterator<AlibabaCloud::OSS::Part*>>。
 // 名称：__uninitialized_move_if_noexcept_a<AlibabaCloud::OSS::Part*,AlibabaCloud::OSS::Part*,std::allocator<AlibabaCloud::OSS::Part>>
 // 地址：0x203e74
 // 组件：libalibabacloud-oss-cpp-sdk.so

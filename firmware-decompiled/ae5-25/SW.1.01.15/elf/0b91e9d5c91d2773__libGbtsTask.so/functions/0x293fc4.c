@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_destroy 的调用。
+// 功能：实现 CsrMutexDestroy：清理、释放相关资源或注销对象；调用 block、pthread_mutex_destroy，根据条件分支处理。
 // 名称：CsrMutexDestroy
 // 地址：0x293fc4
 // 组件：libGbtsTask.so

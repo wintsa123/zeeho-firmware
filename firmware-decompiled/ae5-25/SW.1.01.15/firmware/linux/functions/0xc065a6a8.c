@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_i_uid 的调用。
+// 功能：判断新绑定请求是否与已有套接字冲突：遍历端口绑定桶，比较地址、设备绑定、SO_REUSEADDR/SO_REUSEPORT 与 UID 规则。
 // 名称：inet_csk_bind_conflict
 // 地址：0xc065a6a8
 // 组件：Linux

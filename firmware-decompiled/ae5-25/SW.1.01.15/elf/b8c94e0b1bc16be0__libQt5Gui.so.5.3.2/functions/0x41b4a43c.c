@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIcon::QIcon、QVariant::toString 的调用。
+// 功能：实现 iconValue：处理相关业务逻辑；调用 QCss::Declaration::iconValue、QIcon::QIcon、QVariant::toString、QVariant::toInt、QIcon::isNull，操作全局量 LAB_41b4a5aa、LAB_41b4a5a4，按多分支选择处理路径，包含循环遍历。
 // 名称：iconValue
 // 地址：0x41b4a43c
 // 组件：libQt5Gui.so.5.3.2

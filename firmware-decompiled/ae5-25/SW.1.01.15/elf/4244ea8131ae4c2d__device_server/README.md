@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 659 · 未确认 326 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 659 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/bin/device_server`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-用户态程序 · entry、\~sp。以下功能依据静态注释推断。
+用户态程序 · entry、do\_construct、do\_destroy。以下功能依据静态注释推断。
 
 - [0x18134](functions/0x18134.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x183ba](functions/0x183ba.c) 析构 sp 对象。
-- [0x183d4](functions/0x183d4.c) 析构 sp 对象。
+- [0x18508](functions/0x18508.c) 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段，返回处理结果。
+- [0x18b94](functions/0x18b94.c) 实现 do\_destroy：清理、释放相关资源或注销对象；调用 sp，包含循环遍历，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

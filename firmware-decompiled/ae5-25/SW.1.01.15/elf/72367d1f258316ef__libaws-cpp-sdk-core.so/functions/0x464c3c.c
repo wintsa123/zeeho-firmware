@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、memcpy 的调用。
+// 功能：获取 socket 已绑定的本地端点地址
 // 名称：aws_socket_get_bound_address
 // 地址：0x464c3c
 // 组件：libaws-cpp-sdk-core.so

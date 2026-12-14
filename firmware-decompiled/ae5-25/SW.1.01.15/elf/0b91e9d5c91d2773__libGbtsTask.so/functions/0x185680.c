@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScPasskeyResLocalBondingS、CsrBtScPasskeyResRemoteBondingS 的调用。
+// 功能：实现 CsrBtScPasskeyResHandler：处理相关业务逻辑；调用 CsrBtScPasskeyResLocalBondingS、CsrBtScPasskeyResRemoteBondingS、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScPasskeyResHandler
 // 地址：0x185680
 // 组件：libGbtsTask.so

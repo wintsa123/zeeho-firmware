@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的添加路径（platform_add_devices），调用 platform_device_register、platform_device_unregister。
+// 功能：批量注册平台设备数组：逐个 platform_device_register，任意一个失败时按逆序注销已注册设备并返回错误。
 // 名称：platform_add_devices
 // 地址：0xc0586d1c
 // 组件：Linux

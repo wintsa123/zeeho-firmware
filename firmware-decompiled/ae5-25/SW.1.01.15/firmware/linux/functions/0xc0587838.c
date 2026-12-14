@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_remove、warn_slowpath_null 的调用。
+// 功能：释放 devm_kmalloc 分配的内存：从 devres 链表移除对应资源并对节点 devres_free，告警未找到的情况。
 // 名称：devm_kfree
 // 地址：0xc0587838
 // 组件：Linux

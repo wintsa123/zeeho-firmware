@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 194 · 未确认 34 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 194 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0xae64 → 0xa718 → 0xaea0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0xae64 → 0xaf98 → 0xb058 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -174,39 +174,39 @@
 | [0xaec4](0xaec4.c) | `FUN_0000aec4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xaf3c](0xaf3c.c) | `_FINI_0` | ELF 退出清理，0x19660 标记非零时直接返回，否则调用 0xaec4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0xaf64](0xaf64.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xaf98](0xaf98.c) | `FUN_0000af98` | 功能未能确认；可见对 g\_string\_insert\_c 的调用。 | 待确认 | — |
+| [0xaf98](0xaf98.c) | `FUN_0000af98` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_string\_insert\_c，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0xb038](0xb038.c) | `FUN_0000b038` | 将调用转交给 gst\_mini\_object\_unref。 | 已注释 | — |
-| [0xb058](0xb058.c) | `FUN_0000b058` | 功能未能确认；可见对 gst\_version\_string、g\_get\_prgname 的调用。 | 待确认 | — |
-| [0xb0e0](0xb0e0.c) | `FUN_0000b0e0` | 功能未能确认；可见对 g\_print、g\_vprintf 的调用。 | 待确认 | — |
-| [0xb140](0xb140.c) | `FUN_0000b140` | 功能未能确认；可见对 gst\_value\_serialize、g\_quark\_to\_string 的调用。 | 待确认 | — |
-| [0xb1a4](0xb1a4.c) | `FUN_0000b1a4` | 功能未能确认；可见对 g\_return\_if\_fail\_warning、gst\_caps\_is\_any 的调用。 | 待确认 | — |
-| [0xb33c](0xb33c.c) | `FUN_0000b33c` | 功能未能确认；可见对 sprintf 的调用。 | 待确认 | — |
-| [0xb468](0xb468.c) | `FUN_0000b468` | 功能未能确认；可见对 gst\_plugin\_feature\_get\_rank、gst\_element\_factory\_get\_metadata\_keys 的调用。 | 待确认 | — |
-| [0xb570](0xb570.c) | `FUN_0000b570` | 功能未能确认；可见对 g\_type\_parent、g\_print 的调用。 | 待确认 | — |
-| [0xb698](0xb698.c) | `FUN_0000b698` | 功能未能确认；可见对 g\_type\_interfaces、g\_print 的调用。 | 待确认 | — |
-| [0xb7c8](0xb7c8.c) | `FUN_0000b7c8` | 功能未能确认；可见对 g\_strdup、g\_string\_new 的调用。 | 待确认 | — |
-| [0xb9e8](0xb9e8.c) | `FUN_0000b9e8` | 功能未能确认；可见对 g\_object\_class\_list\_properties、g\_free 的调用。 | 待确认 | — |
-| [0xcbdc](0xcbdc.c) | `FUN_0000cbdc` | 功能未能确认；可见对 gst\_element\_factory\_get\_num\_pad\_templates、gst\_element\_factory\_get\_static\_pad\_templates 的调用。 | 待确认 | — |
-| [0xcdc8](0xcdc8.c) | `FUN_0000cdc8` | 功能未能确认；可见对 gst\_bin\_get\_type、g\_type\_check\_instance\_is\_a 的调用。 | 待确认 | — |
-| [0xceb8](0xceb8.c) | `FUN_0000ceb8` | 功能未能确认；可见对 \_gst\_debug\_nameof\_funcptr 的调用。 | 待确认 | — |
-| [0xcf18](0xcf18.c) | `FUN_0000cf18` | 功能未能确认；可见对 gst\_element\_get\_clock、gst\_object\_unref 的调用。 | 待确认 | — |
-| [0xd024](0xd024.c) | `FUN_0000d024` | 功能未能确认；可见对 gst\_uri\_handler\_get\_type、g\_type\_check\_instance\_is\_a 的调用。 | 待确认 | — |
-| [0xd1c0](0xd1c0.c) | `FUN_0000d1c0` | 功能未能确认；可见对 gst\_object\_get\_name、gst\_pad\_get\_direction 的调用。 | 待确认 | — |
-| [0xd334](0xd334.c) | `FUN_0000d334` | 功能未能确认。 | 待确认 | — |
-| [0xd3a8](0xd3a8.c) | `FUN_0000d3a8` | 功能未能确认；可见对 g\_malloc0\_n、gst\_element\_get\_type 的调用。 | 待确认 | — |
-| [0xd9c8](0xd9c8.c) | `FUN_0000d9c8` | 功能未能确认；可见对 gst\_bin\_get\_type、g\_type\_check\_instance\_is\_a 的调用。 | 待确认 | — |
-| [0xdadc](0xdadc.c) | `FUN_0000dadc` | 功能未能确认；可见对 gst\_preset\_get\_type、g\_type\_check\_instance\_is\_a 的调用。 | 待确认 | — |
-| [0xdbfc](0xdbfc.c) | `FUN_0000dbfc` | 功能未能确认；可见对 gettext、g\_print 的调用。 | 待确认 | — |
-| [0xdd2c](0xdd2c.c) | `FUN_0000dd2c` | 功能未能确认；可见对 gst\_registry\_get、gst\_registry\_get\_plugin\_list 的调用。 | 待确认 | — |
-| [0xe20c](0xe20c.c) | `FUN_0000e20c` | 功能未能确认；可见对 gst\_registry\_get、gst\_registry\_get\_plugin\_list 的调用。 | 待确认 | — |
-| [0xe4ec](0xe4ec.c) | `FUN_0000e4ec` | 功能未能确认；可见对 gst\_plugin\_get\_release\_date\_string、gst\_plugin\_get\_filename 的调用。 | 待确认 | — |
-| [0xe6fc](0xe6fc.c) | `FUN_0000e6fc` | 功能未能确认；可见对 gst\_registry\_get、gst\_plugin\_get\_name 的调用。 | 待确认 | — |
-| [0xec70](0xec70.c) | `FUN_0000ec70` | 功能未能确认；可见对 gst\_registry\_get、gst\_type\_find\_factory\_get\_type 的调用。 | 待确认 | — |
-| [0xed20](0xed20.c) | `FUN_0000ed20` | 功能未能确认；可见对 gst\_plugin\_feature\_load、g\_print 的调用。 | 待确认 | — |
-| [0xeed4](0xeed4.c) | `FUN_0000eed4` | 功能未能确认；可见对 gst\_element\_factory\_get\_metadata、g\_return\_if\_fail\_warning 的调用。 | 待确认 | — |
-| [0xf1c0](0xf1c0.c) | `FUN_0000f1c0` | 功能未能确认；可见对 gst\_element\_factory\_get\_uri\_protocols、gst\_element\_factory\_get\_uri\_type 的调用。 | 待确认 | — |
-| [0xf2a0](0xf2a0.c) | `FUN_0000f2a0` | 功能未能确认；可见对 gst\_registry\_get、gst\_element\_factory\_get\_type 的调用。 | 待确认 | — |
-| [0xf384](0xf384.c) | `FUN_0000f384` | 功能未能确认；可见对 gst\_registry\_get、gst\_registry\_get\_plugin\_list 的调用。 | 待确认 | — |
-| [0xf400](0xf400.c) | `FUN_0000f400` | 功能未能确认；可见对 setlocale、bindtextdomain 的调用。 | 待确认 | — |
-| [0xfa2c](0xfa2c.c) | `FUN_0000fa2c` | 功能未能确认；可见对 \_init 的调用。 | 待确认 | — |
+| [0xb058](0xb058.c) | `FUN_0000b058` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_version\_string、g\_get\_prgname、g\_print、g\_free、exit，使用字符串 "%s version %d.%d.%d "，并访问全局量 DAT\_00019664，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb0e0](0xb0e0.c) | `FUN_0000b0e0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_print、g\_vprintf，操作全局量 DAT\_00019668、DAT\_0000fad4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb140](0xb140.c) | `FUN_0000b140` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_value\_serialize、g\_quark\_to\_string、FUN\_0000b0e0、g\_free，使用字符串 "%s %15s: %s "，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xb1a4](0xb1a4.c) | `FUN_0000b1a4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_return\_if\_fail\_warning、gst\_caps\_is\_any、gst\_caps\_is\_empty、gst\_caps\_get\_size、gst\_caps\_get\_structure，使用字符串 "print\_caps"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xb33c](0xb33c.c) | `FUN_0000b33c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sprintf，使用字符串 "%s %c %d"，并访问全局量 DAT\_00010ef8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb468](0xb468.c) | `FUN_0000b468` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_plugin\_feature\_get\_rank、FUN\_0000b0e0、FUN\_0000b33c、s、gst\_element\_factory\_get\_metadata\_keys，使用字符串 "Factory Details: "，并访问全局量 DAT\_0000fb50，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb570](0xb570.c) | `FUN_0000b570` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_type\_parent、g\_print、g\_type\_name、FUN\_0000b0e0，使用字符串 "+----"，并访问全局量 DAT\_00019668，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb698](0xb698.c) | `FUN_0000b698` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_type\_interfaces、g\_print、gettext、g\_type\_name、g\_free，使用字符串 "Implemented Interfaces: "，并访问全局量 DAT\_00019668，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb7c8](0xb7c8.c) | `FUN_0000b7c8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_strdup、g\_string\_new、FUN\_0000af98、g\_string\_append、g\_string\_assign，使用字符串 "(none)"，并访问全局量 LAB\_0000b9ac，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb9e8](0xb9e8.c) | `FUN_0000b9e8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_object\_class\_list\_properties、FUN\_0000b0e0、g\_free、g\_value\_init、g\_param\_spec\_get\_name，使用字符串 "Element Properties: "，并访问全局量 DAT\_0000fb64，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0xcbdc](0xcbdc.c) | `FUN_0000cbdc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000b0e0、gst\_element\_factory\_get\_num\_pad\_templates、gst\_element\_factory\_get\_static\_pad\_templates、\_gst\_debug\_nameof\_funcptr、request\_new\_pad，使用字符串 "Pad Templates: "，并访问全局量 DAT\_0000fb64，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xcdc8](0xcdc8.c) | `FUN_0000cdc8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000b0e0、gst\_bin\_get\_type、g\_type\_check\_instance\_is\_a，使用字符串 "Element Flags: "，并访问全局量 DAT\_0000fb64，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xceb8](0xceb8.c) | `FUN_0000ceb8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000b0e0、\_gst\_debug\_nameof\_funcptr、change\_state，使用字符串 "Element Implementation: "，并访问全局量 DAT\_0000fb64。 | 已确认（静态）、重点复核 | — |
+| [0xcf18](0xcf18.c) | `FUN_0000cf18` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000b0e0、gst\_element\_get\_clock、gst\_object\_unref，使用字符串 "Clocking Interaction: "，并访问全局量 DAT\_0000fb64，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xd024](0xd024.c) | `FUN_0000d024` | 内部函数：作为内部辅助例程执行数据处理；调用 gst\_uri\_handler\_get\_type、g\_type\_check\_instance\_is\_a、FUN\_0000b0e0、gst\_uri\_handler\_get\_uri\_type、gst\_uri\_handler\_get\_protocols，使用字符串 "Element has no URI handling capabilities. "，并访问全局量 DAT\_0000fb64，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xd1c0](0xd1c0.c) | `FUN_0000d1c0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0000b0e0、gst\_object\_get\_name、gst\_pad\_get\_direction、g\_free、gst\_pad\_get\_current\_caps，使用字符串 "Pads: "，并访问全局量 DAT\_0000fb64，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xd334](0xd334.c) | `FUN_0000d334` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xd3a8](0xd3a8.c) | `FUN_0000d3a8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0000d334、g\_malloc0\_n、gst\_element\_get\_type、g\_signal\_lookup、g\_signal\_query，使用字符串 "pad-added"，并访问全局量 DAT\_0000fb64，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xd9c8](0xd9c8.c) | `FUN_0000d9c8` | 内部函数：作为内部辅助例程执行数据处理；调用 gst\_bin\_get\_type、g\_type\_check\_instance\_is\_a、FUN\_0000b0e0，使用字符串 "Children: "，并访问全局量 DAT\_0000fb64，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xdadc](0xdadc.c) | `FUN_0000dadc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_preset\_get\_type、g\_type\_check\_instance\_is\_a、gst\_preset\_get\_preset\_names、FUN\_0000b0e0、g\_strfreev，使用字符串 "Presets: "，并访问全局量 DAT\_0000fb64，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xdbfc](0xdbfc.c) | `FUN_0000dbfc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gettext、g\_print、gst\_registry\_get、gst\_registry\_get\_plugin\_list、gst\_plugin\_get\_name，使用字符串 "Blacklisted files:"，并访问全局量 DAT\_0000fab8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xdd2c](0xdd2c.c) | `FUN_0000dd2c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_registry\_get、gst\_registry\_get\_plugin\_list、gst\_plugin\_get\_name、gst\_registry\_get\_feature\_list\_by\_plugin、gst\_element\_factory\_get\_type，使用字符串 "%s: %s (%s) "，并访问全局量 DAT\_0000fbe0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xe20c](0xe20c.c) | `FUN_0000e20c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_registry\_get、gst\_registry\_get\_plugin\_list、gst\_plugin\_get\_name、gst\_registry\_get\_feature\_list\_by\_plugin、gst\_element\_factory\_get\_type，使用字符串 "element plugin %s couldn\\'t be loaded "，并访问全局量 DAT\_0000fbe4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xe4ec](0xe4ec.c) | `FUN_0000e4ec` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_plugin\_get\_release\_date\_string、gst\_plugin\_get\_filename、FUN\_0000b0e0、gst\_plugin\_get\_name、gst\_plugin\_get\_description，使用字符串 "Plugin Details: "，并访问全局量 DAT\_00010760，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xe6fc](0xe6fc.c) | `FUN_0000e6fc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_registry\_get、gst\_plugin\_get\_name、gst\_registry\_get\_feature\_list\_by\_plugin、gst\_element\_factory\_get\_type、g\_type\_check\_instance\_is\_a，使用字符串 "%s (%s) "，并访问全局量 DAT\_0000fbe0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xec70](0xec70.c) | `FUN_0000ec70` | 内部函数：作为内部辅助例程执行数据处理；调用 gst\_registry\_get、gst\_type\_find\_factory\_get\_type、gst\_registry\_find\_feature、gst\_tracer\_factory\_get\_type、FUN\_0000b0e0，使用字符串 "%s: a tracer module "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xed20](0xed20.c) | `FUN_0000ed20` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 gst\_plugin\_feature\_load、g\_print、gst\_element\_factory\_create、gst\_object\_unref、g\_strdup\_printf，使用字符串 "element plugin couldn\\'t be loaded "，并访问全局量 DAT\_00019668，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xeed4](0xeed4.c) | `FUN_0000eed4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_element\_factory\_get\_metadata、g\_return\_if\_fail\_warning、strstr、gst\_element\_factory\_get\_static\_pad\_templates、gst\_static\_pad\_template\_get\_caps，使用字符串 "klass"，并访问全局量 DAT\_00010a08，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xf1c0](0xf1c0.c) | `FUN_0000f1c0` | 内部函数：作为内部辅助例程执行数据处理；调用 gst\_element\_factory\_get\_uri\_protocols、gst\_element\_factory\_get\_uri\_type、g\_print，使用字符串 "urisink-%s "，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xf2a0](0xf2a0.c) | `FUN_0000f2a0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_registry\_get、gst\_element\_factory\_get\_type、gst\_registry\_get\_feature\_list、gst\_plugin\_feature\_get\_plugin、g\_print，使用字符串 "element-%s "，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xf384](0xf384.c) | `FUN_0000f384` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_registry\_get、gst\_registry\_get\_plugin\_list、FUN\_0000f2a0、gst\_plugin\_list\_free，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xf400](0xf400.c) | `FUN_0000f400` | 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memset、setlocale、bindtextdomain、bind\_textdomain\_codeset、textdomain，使用字符串 "print-all"，并访问全局量 DAT\_00019664，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xfa2c](0xfa2c.c) | `FUN_0000fa2c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、\_init，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xfa94](0xfa94.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

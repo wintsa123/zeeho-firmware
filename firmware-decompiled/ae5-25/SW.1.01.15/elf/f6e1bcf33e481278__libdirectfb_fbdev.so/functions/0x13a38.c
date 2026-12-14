@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_screens_at、dfb_screen_wait_vsync 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 printf、dfb_screens_at、dfb_screen_wait_vsync、FUN_00017728、FUN_00013878，使用字符串 "primaryFlipRegion pollvsync_after = %d flags …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00013a38
 // 地址：0x13a38
 // 组件：libdirectfb_fbdev.so

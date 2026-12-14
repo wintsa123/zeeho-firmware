@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_UpBy2ShortToInt 的调用。
+// 功能：把 16 kHz PCM 重采样到 22 kHz：每 0x28 点经 2 倍上采样和 9 抽头滤波生成 0x6e 点输出。
 // 名称：WebRtcSpl_Resample16khzTo22khz
 // 地址：0x8f70c
 // 组件：libbt-ipc.so

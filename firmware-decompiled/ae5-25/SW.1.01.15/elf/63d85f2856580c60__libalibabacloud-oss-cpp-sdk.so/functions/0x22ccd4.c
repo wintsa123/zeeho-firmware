@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::compare、string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0022a6bc、std::__cxx11::string::compare、std::__cxx11::string::~string，根据条件分支处理，返回处理结果。
 // 名称：FUN_0022ccd4
 // 地址：0x22ccd4
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 le_peripheral_send_packet、is_hex_string 的调用。
+// 功能：解析并发送 LE peripheral 数据包：首 4 个十六进制字符表示长度，校验总长度后将剩余数据解码并调用 le_peripheral_send_packet；无参数时发送空包。
 // 名称：FUN_0003b92c
 // 地址：0x3b92c
 // 组件：libbt-ipc.so

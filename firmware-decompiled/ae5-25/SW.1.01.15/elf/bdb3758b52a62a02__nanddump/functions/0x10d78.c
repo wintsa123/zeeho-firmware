@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getopt_long、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getopt_long、strcmp、fprintf、exit、fwrite，使用字符串 "hs:f:l:opqncaV"，并访问全局量 DAT_000270f0，按多分支选择处理路径。
 // 名称：FUN_00010d78
 // 地址：0x10d78
 // 组件：nanddump

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、QMetaType::typeName 的调用。
+// 功能：懒注册 std::vector<int> 的 Qt 元类型：构造规范化类型名并调用 qRegisterNormalizedMetaType，缓存返回的类型 ID。
 // 名称：qt_metatype_id
 // 地址：0x2d08c
 // 组件：libvehiclesignalmodule.so

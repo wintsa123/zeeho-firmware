@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、i2d_X509_NAME 的调用。
+// 功能：实现 X509_ocspid_print：输出日志或调试信息；调用 BIO_printf、i2d_X509_NAME、CRYPTO_malloc、EVP_sha1、EVP_Digest，使用字符串 "Subject OCSP hash:"，并访问全局量 LAB_00210ecc，根据条件分支处理。
 // 名称：X509_ocspid_print
 // 地址：0x210e50
 // 组件：libECSDK.so

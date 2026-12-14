@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的归还路径（usb_put_intf），调用 put_device。
+// 功能：递减 USB 接口引用计数并触发释放。
 // 名称：usb_put_intf
 // 地址：0xc05b8cfc
 // 组件：Linux

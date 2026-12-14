@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __niter_wrap<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::InventoryOptionalField*,std::vector<…：处理相关业务逻辑；调用 std::allocator<AlibabaCloud::OSS::InventoryOptionalField>>>。
 // 名称：__niter_wrap<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::InventoryOptionalField*,std::vector<AlibabaCloud::OSS::InventoryOptionalField,std::allocator<AlibabaCloud::OSS::InventoryOptionalField>>>,AlibabaCloud::OSS::InventoryOptionalField*>
 // 地址：0x1e9fb6
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 ENGINE_set_destroy_function：清理、释放相关资源或注销对象；读写参数对象字段，返回处理结果。
 // 名称：ENGINE_set_destroy_function
 // 地址：0xfdaf0
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_i2cm_status_get、hal_i2cm_status_clear 的调用。
+// 功能：I2CM 中断事件处理：读取状态寄存器解析传输错误、完成与接收标志，清除状态并按错误原因复位控制器、设置错误码、唤醒等待队列；接收完成时按阈值读取数据。
 // 名称：_sp_i2cm_irqevent_handler
 // 地址：0xc05ee1cc
 // 组件：Linux

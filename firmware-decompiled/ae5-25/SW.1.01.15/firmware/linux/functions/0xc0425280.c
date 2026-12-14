@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、wake_up_bit 的调用。
+// 功能：清除任务 jobctl 挂起位：若目标位包含 GROUP_STOP 则连带清理相关位，更新 jobctl，并在无挂起位时清 TRAPPING 并唤醒等待者。
 // 名称：task_clear_jobctl_pending
 // 地址：0xc0425280
 // 组件：Linux

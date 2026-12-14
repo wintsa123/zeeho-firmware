@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netdev_adjacent_dev_insert、__netdev_adjacent_dev_remove 的调用。
+// 功能：把设备邻接关系加入双方列表：分别调用 __netdev_adjacent_dev_insert 将记录插入上下层邻接链表，任一失败时调用 __netdev_adjacent_dev_remove 回滚已插入项。
 // 名称：__netdev_adjacent_dev_link_lists
 // 地址：0xc0627c2c
 // 组件：Linux

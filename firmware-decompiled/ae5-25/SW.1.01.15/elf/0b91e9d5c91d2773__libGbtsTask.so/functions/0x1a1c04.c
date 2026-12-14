@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、dm_sm_key_request_neg_rsp 的调用。
+// 功能：实现 CsrBtCmSmKeyRequestResHandler：处理相关业务逻辑；调用 CsrPmemFree、dm_sm_key_request_neg_rsp、dm_sm_key_request_rsp、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSmKeyRequestResHandler
 // 地址：0x1a1c04
 // 组件：libGbtsTask.so

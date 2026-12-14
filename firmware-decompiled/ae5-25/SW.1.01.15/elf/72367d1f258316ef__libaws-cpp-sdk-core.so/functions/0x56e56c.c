@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_is_valid 的调用。
+// 功能：比较 aws_string 与 aws_byte_buf 内容：校验字符串有效性与缓冲区有效性，同为空为真、任一为空为假，否则以字符串长度/数据区和缓冲区 len/ptr 调用 aws_array_eq。
 // 名称：aws_string_eq_byte_buf
 // 地址：0x56e56c
 // 组件：libaws-cpp-sdk-core.so

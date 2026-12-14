@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qvsnprintf、fflush 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memset、qvsnprintf、fprintf、fflush、FUN_414db038，使用字符串 "%s "，根据条件分支处理。
 // 名称：FUN_414db098
 // 地址：0x414db098
 // 组件：libQt5Core.so.5.3.2

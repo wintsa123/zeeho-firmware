@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：输出 seq_file 型 cgroup 文件：按 cftype 调用 seq_show 或 read_u64/read_s64 回调，将结果格式化到 seq_file。
 // 名称：cgroup_seqfile_show
 // 地址：0xc045683c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_pkcs11_ckr_str 的调用。
+// 功能：记录带会话号的 PKCS#11 调用失败详情，映射错误并返回失败
 // 名称：FUN_00472ac8
 // 地址：0x472ac8
 // 组件：libaws-cpp-sdk-core.so

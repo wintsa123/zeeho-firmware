@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMediaContent::QMediaContent 的调用。
+// 功能：实现 media：处理相关业务逻辑；调用 QFunnyPlayerControl::media、QMediaContent::QMediaContent，返回处理结果。
 // 名称：media
 // 地址：0x172a8
 // 组件：libprettymediaplayer.so.1.0.0

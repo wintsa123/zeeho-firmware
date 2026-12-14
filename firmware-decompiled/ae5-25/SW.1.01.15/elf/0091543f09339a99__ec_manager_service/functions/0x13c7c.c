@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：动作名匹配函数（Activate）：取动作对象的动作名字符串，与 FUN_00016cb8 构造的 "Activate" 比较并返回是否相等。
 // 名称：FUN_00013c7c
 // 地址：0x13c7c
 // 组件：ec_manager_service

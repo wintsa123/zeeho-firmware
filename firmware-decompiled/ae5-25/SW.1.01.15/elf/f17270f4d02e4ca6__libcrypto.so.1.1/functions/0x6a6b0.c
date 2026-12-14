@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_tag2str、strlen 的调用。
+// 功能：实现 ASN1_STRING_print_ex_fp：输出日志或调试信息；调用 ASN1_tag2str、strlen、fwrite、FUN_00069700、i2d_ASN1_TYPE，使用字符串 "crypto/asn1/a_strex.c"，并访问全局量 DAT_00172d20，根据条件分支处理。
 // 名称：ASN1_STRING_print_ex_fp
 // 地址：0x6a6b0
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 invisibleRootItem、QStandardItem::columnCount 的调用。
+// 功能：实现 insertRow：设置、写入或发送数据；调用 QStandardItemModel::insertRow、invisibleRootItem、QStandardItem::columnCount、QStandardItem::setColumnCount、FUN_41bbb756，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：insertRow
 // 地址：0x41bbc348
 // 组件：libQt5Gui.so.5.3.2

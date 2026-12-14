@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：循环调用 _Construct<vector<double>,const vector<double>&> 在未初始化区间构造 n 个 vector<double> 并返回尾指针。
 // 名称：__uninit_fill_n<std::vector<double,std::allocator<double>>*,unsigned_int,std::vector<double,std::allocator<double>>>
 // 地址：0xd076c
 // 组件：libtesting-resources.so

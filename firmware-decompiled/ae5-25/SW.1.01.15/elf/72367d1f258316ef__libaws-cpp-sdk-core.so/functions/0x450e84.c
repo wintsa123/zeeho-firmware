@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_init、aws_fatal_assert 的调用。
+// 功能：初始化 HPACK 静态表哈希索引：创建完整头（名称+值）和仅名称两个 61 项哈希表，并把静态表中的 61 个头从尾部向前登记
 // 名称：aws_hpack_static_table_init
 // 地址：0x450e84
 // 组件：libaws-cpp-sdk-core.so

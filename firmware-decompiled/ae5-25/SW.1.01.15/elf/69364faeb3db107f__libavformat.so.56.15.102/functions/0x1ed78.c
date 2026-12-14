@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_skip、avio_rl32 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_skip、avio_rl32、avio_rb32、avio_rl16、avformat_new_stream，使用字符串 "Invalid number of channels: %d "，并访问全局量 LAB_0001effc，根据条件分支处理。
 // 名称：FUN_0001ed78
 // 地址：0x1ed78
 // 组件：libavformat.so.56.15.102

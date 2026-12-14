@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::string::_M_replace_aux、strcmp 的调用。
+// 功能：实现 name：处理相关业务逻辑；调用 std::locale::name、std::string::_M_replace_aux、strcmp、std::string::reserve、strlen，使用字符串 "LC_CTYPE"，并访问全局量 DAT_0032121c，根据条件分支处理。
 // 名称：name
 // 地址：0x252e18
 // 组件：libECSDK.so

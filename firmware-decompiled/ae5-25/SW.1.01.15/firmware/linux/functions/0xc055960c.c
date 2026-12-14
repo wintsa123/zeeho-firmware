@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：unix98 pty 专用 ioctl：TIOCGPTN 返回 pty 编号，TIOCSPTLCK 设置/查询锁标志，TIOCGPKT/TIOCPKT 读写 packet 模式，其他转 tty ioctl
 // 名称：pty_unix98_ioctl
 // 地址：0xc055960c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、sock_diag_register 的调用。
+// 功能：初始化 inet_diag 诊断接口：分配诊断对象缓存并注册 inet/ipv4 socket 诊断处理器及兼容处理器，失败时回滚。
 // 名称：inet_diag_init
 // 地址：0xc07f1774
 // 组件：Linux

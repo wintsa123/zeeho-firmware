@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：Qt 插件入口 qt_plugin_instance：用 __cxa_guard 保护函数内静态指针，首次调用时创建 PowerManagerModulePlugin(0x18 字节)并通过 QWeakPointer<QObject>::assign 保存到模块级弱指针；若静态指针无效或已销毁则重建实例，返回当前插件对象指针。
 // 名称：qt_plugin_instance
 // 地址：0x16e84
 // 组件：libpowermanagermodule.so

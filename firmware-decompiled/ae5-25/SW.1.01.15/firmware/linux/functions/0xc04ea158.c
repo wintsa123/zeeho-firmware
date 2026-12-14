@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_override_creds、get_acl 的调用。
+// 功能：获取 overlay 的 POSIX ACL：从 +0x120 取真实 inode，仅当其超级块启用 POSIX ACL 时，在覆盖凭证下调用 get_acl 读取访问/默认 ACL。
 // 名称：ovl_get_acl
 // 地址：0xc04ea158
 // 组件：Linux

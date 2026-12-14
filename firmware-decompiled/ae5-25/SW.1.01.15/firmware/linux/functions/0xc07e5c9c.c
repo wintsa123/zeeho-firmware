@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 _DAT_c0842488 的操作。
+// 功能：置位 slab_nomerge 全局标志，禁止 slab 缓存合并，便于调试时保持缓存独立。
 // 名称：setup_slab_nomerge
 // 地址：0xc07e5c9c
 // 组件：Linux

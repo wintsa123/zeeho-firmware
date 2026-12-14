@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_resize_file、yaffs_free_raw_tnode 的调用。
+// 功能：删除文件对象：需要时先缩放文件为空以释放数据 chunk；无剩余 chunk 则释放 tnode 并删除对象；否则按是否仍有 inode 引用把对象改名移入 deleted 或 unlinked 目录并软删除，返回状态。
 // 名称：yaffs_del_file
 // 地址：0xc04f45e0
 // 组件：Linux

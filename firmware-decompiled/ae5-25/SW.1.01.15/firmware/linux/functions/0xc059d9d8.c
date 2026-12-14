@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtouint、__msecs_to_jiffies 的调用。
+// 功能：sysfs queue_ramp_up_period 写回调：把用户输入的毫秒数转为 jiffies 写入 scsi_device 的队列爬升周期字段，解析失败返回 -EINVAL。
 // 名称：sdev_store_queue_ramp_up_period
 // 地址：0xc059d9d8
 // 组件：Linux

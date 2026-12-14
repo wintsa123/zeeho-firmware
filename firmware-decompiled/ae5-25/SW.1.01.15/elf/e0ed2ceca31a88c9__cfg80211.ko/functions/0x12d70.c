@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_calculate_bitrate：处理相关业务逻辑；调用 warn_slowpath_null，使用字符串 "net/wireless/util.c"，并访问全局量 DAT_0002d7b4，按多分支选择处理路径。
 // 名称：cfg80211_calculate_bitrate
 // 地址：0x12d70
 // 组件：cfg80211.ko

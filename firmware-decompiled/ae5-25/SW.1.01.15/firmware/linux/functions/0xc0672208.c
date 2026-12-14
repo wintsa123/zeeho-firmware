@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp_get_idx、udp_get_next 的调用。
+// 功能：UDP /proc 序列下一项：pos 为 1 时先调用 udp_get_idx 取首项，其余情况调用 udp_get_next 沿桶链表前进，随后递增 64 位 seq 位置。
 // 名称：udp_seq_next
 // 地址：0xc0672208
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __proc_create、proc_register 的调用。
+// 功能：创建 /proc 子目录：mode 为传入权限 | S_IFDIR（当权限为 0 时使用默认 0x416d = S_IFDIR|0555），__proc_create 分配 pde，写入 data、目录的 file_operations 与 inode_operations，增加父目录子项计数后 proc_register 注册；注册失败时递减父计数、kfree 并返回 0。
 // 名称：proc_mkdir_data
 // 地址：0xc04c6f78
 // 组件：Linux

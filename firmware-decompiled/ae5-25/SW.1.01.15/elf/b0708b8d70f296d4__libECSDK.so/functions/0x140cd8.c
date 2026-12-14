@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、__detail::_List_node_base::_M_transfer 的调用。
+// 功能：实现 merge：复制、移动或整理数据；调用 memcmp、__detail::_List_node_base::_M_transfer，操作全局量 LAB_00140d20、LAB_00140d08，根据条件分支处理，包含循环遍历。
 // 名称：merge
 // 地址：0x140cd8
 // 组件：libECSDK.so

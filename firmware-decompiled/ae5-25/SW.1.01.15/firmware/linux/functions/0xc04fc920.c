@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfree、kfree 的调用。
+// 功能：sem_array 的 RCU 释放回调：按分配来源调用 vfree 或 kfree 释放信号量集合内存。
 // 名称：sem_rcu_free
 // 地址：0xc04fc920
 // 组件：Linux

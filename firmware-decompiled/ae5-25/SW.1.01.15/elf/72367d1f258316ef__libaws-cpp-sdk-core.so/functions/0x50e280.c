@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：判断算法编号是否在全局白名单：遍历 DAT_006858d4 的 3 个表项，匹配 param_1 时把 *param_2 置 1，返回 0。
 // 名称：FUN_0050e280
 // 地址：0x50e280
 // 组件：libaws-cpp-sdk-core.so

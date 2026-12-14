@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、HintPreloadData 的调用。
+// 功能：停止 socket 定时器：调用 del_timer，若定时器原本挂起则递减 socket 引用计数。
 // 名称：sk_stop_timer
 // 地址：0xc061944c
 // 组件：Linux

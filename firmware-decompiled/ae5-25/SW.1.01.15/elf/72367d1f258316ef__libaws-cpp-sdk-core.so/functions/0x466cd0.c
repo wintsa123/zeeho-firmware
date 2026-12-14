@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_event_loop_thread_is_callers_thread、aws_logger_get 的调用。
+// 功能：向 socket 写入数据，必要时排队并由事件循环驱动发送
 // 名称：aws_socket_write
 // 地址：0x466cd0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_mutex_lock、strchr 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 direct_mutex_lock、strchr、direct_strcasecmp、strlen、direct_strncasecmp，操作全局量 DAT_000356b8、LAB_00018fa0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00018f88
 // 地址：0x18f88
 // 组件：libdirect-1.6.so.0.3.0

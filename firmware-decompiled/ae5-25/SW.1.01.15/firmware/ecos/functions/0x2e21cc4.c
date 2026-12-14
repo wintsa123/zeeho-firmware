@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d10ba6、FUN_ram_02e6c14e、FUN_ram_02d1b476、FUN_ram_02d1b5be、FUN_ram_02e6a5da，使用字符串 "UTF16_LE BOM error!"，并访问全局量 LAB_ram_02e21d0e，根据条件分支处理。
 // 名称：FUN_ram_02e21cc4
 // 地址：0x2e21cc4
 // 组件：eCos

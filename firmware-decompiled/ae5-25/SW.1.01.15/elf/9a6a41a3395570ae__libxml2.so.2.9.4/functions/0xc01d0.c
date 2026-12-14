@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufAdd、xmlStrlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlBufAdd、xmlStrlen、xmlBufAttrSerializeTxtContent，操作全局量 DAT_000c4080、DAT_000e1658，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000c01d0
 // 地址：0xc01d0
 // 组件：libxml2.so.2.9.4

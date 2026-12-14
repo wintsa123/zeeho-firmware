@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 panic、key_put 的调用。
+// 功能：延迟释放凭据对象：检查 usage 引用计数异常时 panic，否则释放 keyring、组信息与 uid 引用，最后 kmem_cache_free cred。
 // 名称：put_cred_rcu
 // 地址：0xc0430b48
 // 组件：Linux

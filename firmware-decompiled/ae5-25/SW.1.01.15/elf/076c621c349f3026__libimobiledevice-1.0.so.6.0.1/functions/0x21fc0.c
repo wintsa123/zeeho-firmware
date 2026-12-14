@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：实现 syslog_relay_start_capture_raw：初始化、分配或创建对象并建立所需关联；调用 malloc、FUN_00022cf0，操作全局量 LAB_00021f00_1，根据条件分支处理，读写参数对象字段。
 // 名称：syslog_relay_start_capture_raw
 // 地址：0x21fc0
 // 组件：libimobiledevice-1.0.so.6.0.1

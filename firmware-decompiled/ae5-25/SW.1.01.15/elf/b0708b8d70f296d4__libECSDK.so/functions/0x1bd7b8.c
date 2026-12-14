@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_pop_free、sk_dup 的调用。
+// 功能：实现 PKCS7_set_signed_attributes：设置、写入或发送数据；调用 sk_pop_free、sk_dup、sk_num、sk_value、X509_ATTRIBUTE_dup，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：PKCS7_set_signed_attributes
 // 地址：0x1bd7b8
 // 组件：libECSDK.so

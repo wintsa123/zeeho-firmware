@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __docbDefaultSAXHandler 的调用。
+// 功能：实现 docbDefaultSAXHandlerInit：初始化、分配或创建对象并建立所需关联；调用 __docbDefaultSAXHandler，根据条件分支处理。
 // 名称：docbDefaultSAXHandlerInit
 // 地址：0xb928c
 // 组件：libxml2.so.2.9.4

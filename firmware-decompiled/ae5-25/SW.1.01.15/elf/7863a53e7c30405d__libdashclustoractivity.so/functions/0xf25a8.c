@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::changeTemperatureUintToC：将温度单位切换为摄氏度；置单位字段 this+0x1c0=0，输出带时间戳的 [BaseTheme] ... ===|changeTemperatureUintToC 调试日志。
 // 名称：changeTemperatureUintToC
 // 地址：0xf25a8
 // 组件：libdashclustoractivity.so

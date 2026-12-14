@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、lock_get_status 的调用。
+// 功能：输出某文件描述符持有的锁列表到 seq 文件：遍历锁链表，过滤 fl_file(+0x3c)==param_4 且 fl_owner(+0x1c) 等于 param_4 或 param_5 的锁，递增计数并 seq_puts("lock:\t")，然后调用 lock_get_status 打印该锁
 // 名称：__show_fd_locks
 // 地址：0xc04becb8
 // 组件：Linux

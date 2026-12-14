@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 id::id 的调用。
+// 功能：判断 std::thread 对象是否可 join：比较线程 id 与默认空 id，不相等时返回真。
 // 名称：joinable
 // 地址：0x3a567c
 // 组件：libaws-cpp-sdk-core.so

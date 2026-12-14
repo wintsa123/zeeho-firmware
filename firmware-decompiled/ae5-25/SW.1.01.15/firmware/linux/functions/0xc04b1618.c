@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 grab_cache_page_write_begin、__block_write_begin_int 的调用。
+// 功能：块写入准备入口：用 grab_cache_page_write_begin 获取目标页，调用 __block_write_begin_int 建立缓冲区，失败时解锁并释放页，把页指针回传给调用者
 // 名称：block_write_begin
 // 地址：0xc04b1618
 // 组件：Linux

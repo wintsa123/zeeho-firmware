@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DisplayControl::getInstance、DisplayControl::getBlackLightLv 的调用。
+// 功能：读取当前屏幕背光等级：DisplayControl 单例存在时取 getBlackLightLv 返回值，并记录调试日志。
 // 名称：GetBlackLight
 // 地址：0x13f338
 // 组件：libdashclustoractivity.so

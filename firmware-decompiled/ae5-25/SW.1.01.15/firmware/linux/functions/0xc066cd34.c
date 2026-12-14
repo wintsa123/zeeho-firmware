@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_csk_route_req、tcp_make_synack 的调用。
+// 功能：发送 SYN-ACK：为 request_sock 查找路由并构造 SYNACK 段（tcp_make_synack），计算校验和后经 ip_build_and_send_pkt 发出。
 // 名称：tcp_v4_send_synack
 // 地址：0xc066cd34
 // 组件：Linux

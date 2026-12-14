@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::get_aws_allocator、Aws::Utils::Event::Message::GetEventHeaders_abi_cxx11_ 的调用。
+// 功能：按事件头类型分派读取 EventHeaderValue 的布尔/整数/字符串等成员并编码写入事件消息，同时记录不支持类型。
 // 名称：FUN_003666cc
 // 地址：0x3666cc
 // 组件：libaws-cpp-sdk-core.so

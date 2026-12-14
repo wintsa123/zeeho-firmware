@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_eq、_M_extract 的调用。
+// 功能：string_view 键相等比较：调用 equal_to<basic_string_view<char>> 比较两个键的字符与长度。
 // 名称：_M_equals
 // 地址：0x3f56fc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ListDeleteNode 的调用。
+// 功能：实现 flush_connection_hash：复制、移动或整理数据；调用 ListDeleteNode、free，包含循环遍历。
 // 名称：flush_connection_hash
 // 地址：0x1ff64
 // 组件：librtkvnd.so

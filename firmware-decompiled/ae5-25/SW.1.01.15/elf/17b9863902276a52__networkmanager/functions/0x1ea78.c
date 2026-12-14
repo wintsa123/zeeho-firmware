@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00017c9c、FUN_0001e6a0、FUN_0001e948、__android_log_print、FUN_00017d80，使用字符串 "WifiServiceImpl"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001ea78
 // 地址：0x1ea78
 // 组件：networkmanager

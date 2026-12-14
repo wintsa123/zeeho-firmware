@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、inet_ctl_sock_create 的调用。
+// 功能：为网络命名空间初始化 ICMPv6 控制 socket：分配 per-CPU socket 指针并创建 ICMPv6 控制 socket，失败时打印并释放。
 // 名称：icmpv6_sk_init
 // 地址：0xc07f293c
 // 组件：Linux

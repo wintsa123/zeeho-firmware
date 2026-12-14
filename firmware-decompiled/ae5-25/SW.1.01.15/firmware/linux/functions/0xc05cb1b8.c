@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：设备连接/断开事件：递增 usbfs 设备列表变更计数并唤醒 devices 文件 poll 等待队列。
 // 名称：usbfs_conn_disc_event
 // 地址：0xc05cb1b8
 // 组件：Linux

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 16 · 未确认 2 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 16 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/ts/dejitter.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · dejitter\_mod\_init。以下功能依据静态注释推断。
 
+- [0x106f0](functions/0x106f0.c) 实现 dejitter\_mod\_init：初始化、分配或创建对象并建立所需关联；调用 calloc、tslib\_parse\_vars、free，操作全局量 PTR\_FUN\_00010598\_1\_00020ee0、DAT\_00020eec，根据条件分支处理，返回处理结果。
+- [0x10598](functions/0x10598.c) 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_000105d6、LAB\_0001064c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 - [0x104f4](functions/0x104f4.c) 直接返回，伪代码中未见其他操作。
-- [0x10520](functions/0x10520.c) 直接返回，伪代码中未见其他操作。
-- [0x10594](functions/0x10594.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 

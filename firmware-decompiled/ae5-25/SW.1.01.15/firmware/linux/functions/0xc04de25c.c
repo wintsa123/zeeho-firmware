@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、msdos_find 的调用。
+// 功能：MSDOS 查找入口：加锁 msdos_find 定位目录项，fat_build_inode 构建 inode，解锁并 d_splice_alias 返回 dentry。
 // 名称：msdos_lookup
 // 地址：0xc04de25c
 // 组件：Linux

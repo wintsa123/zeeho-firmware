@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、ipip6_tunnel_locate 的调用。
+// 功能：SIT隧道ioctl处理：分派SIOCGETTUNNEL、SIOCADDTUNNEL、SIOCCHGTUNNEL、SIOCDELTUNNEL及PRL操作，拷贝ifreq参数并调用locate/update/del_prl。
 // 名称：ipip6_tunnel_ioctl
 // 地址：0xc06bd4dc
 // 组件：Linux

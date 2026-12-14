@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0006d7c8。
+// 功能：实现 xmlXPathValueFlipSign：转换、编码或序列化数据；调用 FUN_0006d7c8，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathValueFlipSign
 // 地址：0x6e698
 // 组件：libxml2.so.2.9.4

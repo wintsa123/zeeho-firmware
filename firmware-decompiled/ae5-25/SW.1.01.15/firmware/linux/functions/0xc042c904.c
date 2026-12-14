@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_to_grab_pending、__queue_delayed_work 的调用。
+// 功能：修改延迟工作的到期时间：先 try_to_grab_pending 摘除旧队列/定时器，再用新延迟重新调用 __queue_delayed_work 排队。
 // 名称：mod_delayed_work_on
 // 地址：0xc042c904
 // 组件：Linux

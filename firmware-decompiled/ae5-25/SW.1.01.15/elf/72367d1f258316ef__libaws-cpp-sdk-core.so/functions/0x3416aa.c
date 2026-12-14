@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::chrono::operator>=(time_point, time_point)：借助 operator< 取反判断左值是否大于等于右值。
 // 名称：operator>=
 // 地址：0x3416aa
 // 组件：libaws-cpp-sdk-core.so

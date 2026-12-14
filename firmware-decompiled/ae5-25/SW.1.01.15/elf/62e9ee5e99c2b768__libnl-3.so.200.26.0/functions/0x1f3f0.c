@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtoul、VectorShiftRight 的调用。
+// 功能：实现 nl_str2msec：处理相关业务逻辑；调用 strtoul、VectorShiftRight、strcspn、strncasecmp，使用字符串 "\t"，并访问全局量 LAB_0001f462，根据条件分支处理。
 // 名称：nl_str2msec
 // 地址：0x1f3f0
 // 组件：libnl-3.so.200.26.0

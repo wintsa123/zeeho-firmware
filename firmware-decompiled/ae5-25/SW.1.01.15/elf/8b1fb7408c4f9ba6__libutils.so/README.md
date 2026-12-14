@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 624 · 未确认 194 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
+正文 624 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
 原件路径 `filesystems/spsdk/lib/libutils.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · Printer、\~Printer、\~PrefixPrinter。以下功能依据静态注释推断。
+共享库 · printLine、printFormatLine。以下功能依据静态注释推断。
 
-- [0x1bb3c](functions/0x1bb3c.c) 构造 Printer 对象。
-- [0x1bb54](functions/0x1bb54.c) 析构 Printer 对象。
-- [0x1bb58](functions/0x1bb58.c) 析构 PrefixPrinter 对象。
+- [0x1ba10](functions/0x1ba10.c) 实现 printLine：输出日志或调试信息；调用 android::PrefixPrinter::printLine，操作全局量 DAT\_000205c4，返回处理结果。
+- [0x1ba30](functions/0x1ba30.c) 实现 printFormatLine：转换、编码或序列化数据；调用 android::Printer::printFormatLine、vasprintf、\_\_android\_log\_print、free，使用字符串 "Printer"，根据条件分支处理，返回处理结果。
+- [0x1baa4](functions/0x1baa4.c) 实现 printLine：输出日志或调试信息；调用 android::FdPrinter::printLine、\_\_android\_log\_print、range、dprintf，使用字符串 "Printer"，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

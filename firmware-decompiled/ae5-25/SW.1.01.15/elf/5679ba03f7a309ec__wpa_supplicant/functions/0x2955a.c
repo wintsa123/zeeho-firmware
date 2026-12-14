@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、FUN_000b13c6、FUN_000204c8、bignum、FUN_000208a8，使用字符串 "Could not print bignum (%s)"，根据条件分支处理。
 // 名称：FUN_0002955a
 // 地址：0x2955a
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::find 的调用。
+// 功能：为死亡测试输出正文逐行添加 "[  DEATH   ] " 前缀并拼接成字符串。
 // 名称：FUN_000a1134
 // 地址：0xa1134
 // 组件：libtesting-resources.so

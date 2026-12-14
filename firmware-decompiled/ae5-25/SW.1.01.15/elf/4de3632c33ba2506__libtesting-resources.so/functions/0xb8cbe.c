@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b8ca8。
+// 功能：构造单字符临时对象以驱动字符串迭代器查找。
 // 名称：FUN_000b8cbe
 // 地址：0xb8cbe
 // 组件：libtesting-resources.so

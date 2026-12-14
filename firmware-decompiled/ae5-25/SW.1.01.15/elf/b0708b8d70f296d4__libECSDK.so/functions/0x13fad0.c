@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、snprintf 的调用。
+// 功能：实现 downloadOTAResultFile：处理相关业务逻辑；调用 CarbitECSDK::OTAManager::downloadOTAResultFile、std::__cxx11::string::_M_assign、snprintf、getTmpPath、DataMemoryBarrier，使用字符串 "%d"，根据条件分支处理，读写参数对象字段。
 // 名称：downloadOTAResultFile
 // 地址：0x13fad0
 // 组件：libECSDK.so

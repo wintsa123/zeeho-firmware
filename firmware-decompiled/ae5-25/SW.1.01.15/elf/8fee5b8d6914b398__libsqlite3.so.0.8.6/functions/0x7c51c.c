@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、sqlite3_randomness 的调用。
+// 功能：实现 sqlite3_test_control：检查条件或比较数据并返回判断结果；调用 memcpy、sqlite3_randomness、FUN_0001c53c、sqlite3_malloc64、FUN_0007d844，操作全局量 DAT_0009a488、DAT_0009a378，按多分支选择处理路径，包含循环遍历。
 // 名称：sqlite3_test_control
 // 地址：0x7c51c
 // 组件：libsqlite3.so.0.8.6

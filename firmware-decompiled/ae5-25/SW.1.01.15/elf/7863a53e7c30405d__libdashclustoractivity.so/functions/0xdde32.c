@@ -1,4 +1,4 @@
-// 功能：功能未能确认；PasswordULFB70 slot_VertifyTimeout 中可见停止定时器。
+// 功能：PasswordULFB70::slot_VertifyTimeout：校验超时槽；调用 VertifyFailed 进入失败处理，清等待标志 this[0x224]=0，经 MCUCOMModule::getInstance 播放提示音并停止计时器。
 // 名称：slot_VertifyTimeout
 // 地址：0xdde32
 // 组件：libdashclustoractivity.so

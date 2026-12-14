@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、tcp_set_state 的调用。
+// 功能：将 TCP 连接置为 CLOSE 并清理定时器、请求与路由资源；在最后状态时调用 inet_csk_destroy_sock 释放套接字。
 // 名称：tcp_done
 // 地址：0xc065cd28
 // 组件：Linux

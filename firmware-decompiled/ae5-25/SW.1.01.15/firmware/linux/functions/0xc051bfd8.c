@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的启动路径（blk_start_request），调用 blk_dequeue_request、blk_start_request_part_0、blk_add_timer。
+// 功能：启动请求：从调度器取出请求，记录请求当前数据长度，调用 blk_dequeue_request 并从队列标签表分配标签，为请求设置定时器。
 // 名称：blk_start_request
 // 地址：0xc051bfd8
 // 组件：Linux

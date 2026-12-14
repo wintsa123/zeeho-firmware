@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString 的调用。
+// 功能：批量初始化 TextElement 默认值：按 0x20 字节步长重置数值字段、内联 QString 与颜色字符串等默认属性。
 // 名称：FUN_0011170c
 // 地址：0x11170c
 // 组件：libdashclustoractivity.so

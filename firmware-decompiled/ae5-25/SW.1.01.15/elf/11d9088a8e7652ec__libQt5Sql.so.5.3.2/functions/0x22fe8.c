@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toInt 的调用。
+// 功能：实现 number：处理相关业务逻辑；调用 QSqlError::number、QString::toInt，根据条件分支处理，返回处理结果。
 // 名称：number
 // 地址：0x22fe8
 // 组件：libQt5Sql.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module 的调用。
+// 功能：实现 vendor_deinit：清理、释放相关资源或注销对象；调用 driver_get_module，操作全局量 LAB_00029f58、LAB_00029f80，根据条件分支处理。
 // 名称：vendor_deinit
 // 地址：0x29e6c
 // 组件：libGbtsDriver.so

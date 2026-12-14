@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::reallocData、QSqlRecord::count 的调用。
+// 功能：实现 sqlStatement：处理相关业务逻辑；调用 QSqlDriver::sqlStatement、QString::reallocData、QSqlRecord::count、QSqlRecord::fieldName、FUN_00022070，使用字符串 "NULL"，并访问全局量 DAT_0002b6f1，按多分支选择处理路径。
 // 名称：sqlStatement
 // 地址：0x222d8
 // 组件：libQt5Sql.so.5.3.2

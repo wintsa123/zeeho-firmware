@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、rfc2863_policy 的调用。
+// 功能：处理单个设备的链路状态事件：更新 rfc2863_policy，若设备处于 up 且 carrier 变化则停用/重新激活 qdisc，并调用 netdev_state_change 通知上层。
 // 名称：linkwatch_do_dev
 // 地址：0xc06367cc
 // 组件：Linux

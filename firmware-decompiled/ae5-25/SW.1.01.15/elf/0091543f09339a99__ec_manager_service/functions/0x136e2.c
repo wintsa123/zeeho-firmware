@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 splus_detector::DeviceDetector::self、ExclusiveAccess 的调用。
+// 功能：ECManagerService 析构：从 DeviceDetector 注销回调（虚表 +0xc），退出并删除状态机，释放通知句柄并析构底层记录。
 // 名称：FUN_000136e2
 // 地址：0x136e2
 // 组件：ec_manager_service

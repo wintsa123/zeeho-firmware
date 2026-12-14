@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlIndex::QSqlIndex 的调用。
+// 功能：实现 primaryKey：处理相关业务逻辑；调用 QSqlTableModel::primaryKey、QSqlIndex::QSqlIndex，返回处理结果。
 // 名称：primaryKey
 // 地址：0x269ea
 // 组件：libQt5Sql.so.5.3.2

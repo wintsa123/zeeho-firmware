@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、usleep 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 block、memset、driver_get_log_level、fprintf、usleep，使用字符串 "[GOC-E] no sn 8 add ro%s"，并访问全局量 DAT_00132b38，根据条件分支处理。
 // 名称：FUN_0001d9a0
 // 地址：0x1d9a0
 // 组件：libGbtsDriver.so

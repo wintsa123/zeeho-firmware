@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、disableIRQinterrupts 的调用。
+// 功能：设置串口 modem 控制线：加锁取端口并调用驱动 tiocmset 回调修改 DTR/RTS 等信号。
 // 名称：uart_tiocmset
 // 地址：0xc056431c
 // 组件：Linux

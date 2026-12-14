@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的释放路径（tty_port_free_xmit_buf），调用 mutex_lock、free_pages、mutex_unlock。
+// 功能：释放 tty_port 的发送缓冲页并置空指针：持 buf_mutex 调 free_pages
 // 名称：tty_port_free_xmit_buf
 // 地址：0xc05586e4
 // 组件：Linux

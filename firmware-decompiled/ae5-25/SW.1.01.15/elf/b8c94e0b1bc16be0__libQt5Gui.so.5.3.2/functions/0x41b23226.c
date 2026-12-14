@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextListFormat::QTextListFormat 的调用。
+// 功能：实现 toListFormat：转换、编码或序列化数据；调用 QTextFormat::toListFormat、QTextListFormat::QTextListFormat，返回处理结果。
 // 名称：toListFormat
 // 地址：0x41b23226
 // 组件：libQt5Gui.so.5.3.2

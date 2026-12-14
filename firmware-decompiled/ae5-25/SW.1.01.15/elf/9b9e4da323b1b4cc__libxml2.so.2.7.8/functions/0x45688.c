@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_000d6e14 的操作。
+// 功能：实现 xmlSetCompressMode：转换、编码或序列化数据；操作全局量 DAT_000d6e14，根据条件分支处理。
 // 名称：xmlSetCompressMode
 // 地址：0x45688
 // 组件：libxml2.so.2.7.8

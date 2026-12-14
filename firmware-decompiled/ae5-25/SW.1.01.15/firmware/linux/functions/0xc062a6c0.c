@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__memzero 的调用。
+// 功能：处理固件烧写：拷贝 0x88 字节 ethtool_flashdev 请求，确保设备名字符串终止，再调用驱动 flash_device 回调。
 // 名称：ethtool_flash_device
 // 地址：0xc062a6c0
 // 组件：Linux

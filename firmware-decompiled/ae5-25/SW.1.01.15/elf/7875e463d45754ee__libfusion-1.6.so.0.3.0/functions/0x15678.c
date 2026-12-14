@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_error、direct_messages_warn 的调用。
+// 功能：实现 fusion_reactor_dispatch_channel：解析输入并执行相应处理流程；调用 direct_messages_error、dispatch、pthread_mutex_lock、direct_messages_warn、bounds，使用字符串 "Fusion/Reactor: global reactions exist but no…"，并访问全局量 LAB_0001570a，根据条件分支处理。
 // 名称：fusion_reactor_dispatch_channel
 // 地址：0x15678
 // 组件：libfusion-1.6.so.0.3.0

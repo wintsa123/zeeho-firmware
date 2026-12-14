@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::MultipartUploadCryptoContext::DataSize、allocator 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::MultipartUploadCryptoContext::DataSize、allocator、std::__cxx11::string::string、std::__cxx11::to_string、AlibabaCloud::OSS::ObjectMetaData::addUserHeader，使用字符串 "client-side-encryption-data-size"，根据条件分支处理。
 // 名称：FUN_001a72e4
 // 地址：0x1a72e4
 // 组件：libalibabacloud-oss-cpp-sdk.so

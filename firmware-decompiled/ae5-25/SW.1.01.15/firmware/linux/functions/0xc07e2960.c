@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_option 的调用。
+// 功能：解析 print-fatal-signals= 启动参数，用 get_option 把布尔值存入全局 print_fatal_signals 开关。
 // 名称：setup_print_fatal_signals
 // 地址：0xc07e2960
 // 组件：Linux

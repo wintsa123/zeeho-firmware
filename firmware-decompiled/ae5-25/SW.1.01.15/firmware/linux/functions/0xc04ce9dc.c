@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_create_file_ns、sysfs_remove_file_ns 的调用。
+// 功能：批量创建 sysfs 属性文件：遍历 NULL 结尾的 attribute 指针数组，逐个调用 sysfs_create_file_ns(kobj, attr, NULL)；任一失败时按逆序调用 sysfs_remove_file_ns 删除此前已创建的文件，并返回第一个错误码；全部成功返回 0。
 // 名称：sysfs_create_files
 // 地址：0xc04ce9dc
 // 组件：Linux

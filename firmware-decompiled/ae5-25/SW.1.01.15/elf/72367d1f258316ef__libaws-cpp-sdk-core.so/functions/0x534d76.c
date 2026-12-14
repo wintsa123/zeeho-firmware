@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_CRL_free 的调用。
+// 功能：s2nCRL 释放；入参 param_1，主要调用 X509_CRL_free、FUN_004f7fdc，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_crl_free
 // 地址：0x534d76
 // 组件：libaws-cpp-sdk-core.so

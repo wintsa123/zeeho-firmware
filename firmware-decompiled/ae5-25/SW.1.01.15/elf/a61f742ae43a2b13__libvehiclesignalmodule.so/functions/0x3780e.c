@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、__shared_ptr 的调用。
+// 功能：拷贝构造目录上传外层任务闭包：复制目录相关字符串及 FUN_000377b0 子闭包、并复制管理器与句柄共享指针。
 // 名称：FUN_0003780e
 // 地址：0x3780e
 // 组件：libvehiclesignalmodule.so

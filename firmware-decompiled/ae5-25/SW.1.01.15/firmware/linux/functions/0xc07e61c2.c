@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __free_pages_bootmem 的调用。
+// 功能：延迟释放 bootmem 区：把给定起始地址/长度交给 __free_pages_bootmem 逐页释放到伙伴系统，使启动期保留内存可供普通分配。
 // 名称：free_bootmem_late
 // 地址：0xc07e61c2
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromUtf8_helper、QString::append 的调用。
+// 功能：SysLanguage::exeLanguage：根据传入语言字符串选择翻译文件名 lang_zh(与 setupLangChinese 匹配)或 lang_en，拼出翻译文件路径，删除旧的 gTranslator，新建 QTranslator 并 load，加载成功则 installTranslator。
 // 名称：exeLanguage
 // 地址：0x4212b1d0
 // 组件：libsysset.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 WebRtcVad_Downsampling：处理相关业务逻辑；包含循环遍历，读写参数对象字段，使用常量 0x147b、0x570。
 // 名称：WebRtcVad_Downsampling
 // 地址：0x2b078
 // 组件：libwapm.so

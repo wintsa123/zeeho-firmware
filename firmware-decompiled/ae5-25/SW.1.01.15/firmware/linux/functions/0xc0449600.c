@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 功能：采集系统时间快照：在 sequence 读循环内读取当前 clocksource 周期及多组偏移，生成包含 monotonic/raw/real 基准与周期计数的快照结构。
 // 名称：ktime_get_snapshot
 // 地址：0xc0449600
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、pthread_mutex_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::RefBase::RefBase、operator_new、pthread_mutex_init、__android_log_print、android::RefBase::incStrong，使用字符串 "UsbTest"，并访问全局量 DAT_00042014，根据条件分支处理。
 // 名称：FUN_0001f4c4
 // 地址：0x1f4c4
 // 组件：device_server

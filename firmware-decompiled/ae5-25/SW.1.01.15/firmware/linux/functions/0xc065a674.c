@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：为 IPv4 连接套接字填充 sockaddr_in：拷贝本地/对端地址与端口，并把地址族设为 AF_INET。
 // 名称：inet_csk_addr2sockaddr
 // 地址：0xc065a674
 // 组件：Linux

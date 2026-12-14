@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 iostream*(*const)() 函数指针调用 std::__addressof 取得其真实地址，绕过可能的 operator& 重载
 // 名称：(*const*std::__addressof<std::iostream*(*const)()>(std::iostream*(*const&)()))
 // 地址：0x315dee
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcVad_Downsampling、WebRtcVad_CalcVad8khz 的调用。
+// 功能：将 16 kHz 输入做 2:1 抽取到 8 kHz 后执行 VAD 判决。
 // 名称：WebRtcVad_CalcVad16khz
 // 地址：0x91844
 // 组件：libbt-ipc.so

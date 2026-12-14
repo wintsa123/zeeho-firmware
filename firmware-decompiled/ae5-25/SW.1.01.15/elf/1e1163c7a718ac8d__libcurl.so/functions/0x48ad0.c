@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、curl_msnprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0003e694、FUN_00024d38、strlen、curl_msnprintf、FUN_00048a94，使用字符串 "netascii"，并访问全局量 LAB_00048c44，按多分支选择处理路径。
 // 名称：FUN_00048ad0
 // 地址：0x48ad0
 // 组件：libcurl.so

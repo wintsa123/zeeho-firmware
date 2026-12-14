@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：连接模块槽：通过 ModuleManager::self 取模块管理器，用名称 "bluetooth" 调其虚方法 +0x30 查找并取回 BlueToothModule 共享指针。
 // 名称：connectSlots
 // 地址：0x2c088
 // 组件：libbluetoothmodule.so

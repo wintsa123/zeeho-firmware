@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_error、direct_messages_bug 的调用。
+// 功能：实现 dfb_layer_context_allocate_surface：初始化、分配或创建对象并建立所需关联；调用 direct_messages_error、AllocateSurface、direct_messages_bug、dfb_surface_create、direct_messages_derror，使用字符串 "DirectFB/core/layers: AllocateSurface() faile…"，并访问全局量 LAB_00051de4，按多分支选择处理路径。
 // 名称：dfb_layer_context_allocate_surface
 // 地址：0x51dac
 // 组件：libdirectfb-1.6.so.0.3.0

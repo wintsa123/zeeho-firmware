@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAbcspEvent、driver_get_log_level 的调用。
+// 功能：实现 CsrAbcspMsgSend：设置、写入或发送数据；调用 CsrAbcspEvent、driver_get_log_level、fprintf、driver_get_module、CsrAbcspTxMsgDone，使用字符串 "[GOC-E] ABCSP_EVT_TX_CHOKE_DISCARD%s"，并访问全局量 LAB_000334e0，根据条件分支处理。
 // 名称：CsrAbcspMsgSend
 // 地址：0x333b8
 // 组件：libGbtsDriver.so

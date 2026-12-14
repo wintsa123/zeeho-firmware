@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IDirectFBSurface_StopAll、dfb_gfxcard_stop_drawing 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 IDirectFBSurface_StopAll、pthread_mutex_lock、dfb_gfxcard_stop_drawing、pthread_mutex_unlock、SBORROW4，操作全局量 LAB_00065568，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00065464
 // 地址：0x65464
 // 组件：libdirectfb-1.6.so.0.3.0

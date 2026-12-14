@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：安全规则校验：安全规则：校验连接选择的策略符合版本和规则要求；先检查 param_1、param_2、param_3 是否为空；主要调用 s、x、FUN_004d5e08、FUN_004fbaf6；通过循环遍历或分批处理数据；失败返回 -1。
 // 名称：FUN_004d6c40
 // 地址：0x4d6c40
 // 组件：libaws-cpp-sdk-core.so

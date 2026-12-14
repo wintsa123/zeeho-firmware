@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取设备名字分配类型 name_assign_type：字段为 0 或注册状态不小于 2 时返回 -EINVAL，否则以 %d 输出该枚举值。
 // 名称：name_assign_type_show
 // 地址：0xc063af74
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_M_get_insert_hint_unique_pos 的调用。
+// 功能：带插入提示的红黑树唯一 emplace：按 piecewise 构造参数创建 string 键节点，键已存在则丢弃，否则按提示位置插入。
 // 名称：_M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>
 // 地址：0x3bb5a6
 // 组件：libaws-cpp-sdk-core.so

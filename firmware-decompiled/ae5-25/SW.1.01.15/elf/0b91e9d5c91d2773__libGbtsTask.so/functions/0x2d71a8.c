@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、__android_log_print 的调用。
+// 功能：实现 CsrBtGattConnFsmCentralTimeoutQueued：执行同步、等待或加解锁操作；调用 ap_is_log_enable、get_log_level、SBORROW4、__android_log_print、FUN_002d5874，使用字符串 "%s"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtGattConnFsmCentralTimeoutQueued
 // 地址：0x2d71a8
 // 组件：libGbtsTask.so

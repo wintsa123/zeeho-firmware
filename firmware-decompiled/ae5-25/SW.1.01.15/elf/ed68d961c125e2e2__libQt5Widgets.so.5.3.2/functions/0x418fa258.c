@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QApplication::startDragDistance、tabRect 的调用。
+// 功能：实现 mouseMoveEvent：复制、移动或整理数据；调用 QTabBar::mouseMoveEvent、FUN_418f89e0、FUN_4187399e、QApplication::startDragDistance、FUN_418fa0a6，操作全局量 LAB_418fa2f2，根据条件分支处理，包含循环遍历。
 // 名称：mouseMoveEvent
 // 地址：0x418fa258
 // 组件：libQt5Widgets.so.5.3.2

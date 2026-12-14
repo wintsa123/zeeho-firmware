@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：当日平均电耗显示：与平均电耗同逻辑，结果送到 UI 槽 +0x424。
 // 名称：slots_day_average_power_consum
 // 地址：0x6f880
 // 组件：libcfeasyconnect.so

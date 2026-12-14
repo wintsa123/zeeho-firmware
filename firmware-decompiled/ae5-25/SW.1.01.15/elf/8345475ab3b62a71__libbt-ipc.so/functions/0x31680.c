@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、__errno_location 的调用。
+// 功能：向串口写入请求帧后 poll 等待响应并读取，支持超时重试与 POLLERR/POLLHUP 检查。
 // 名称：uart_xfer_recv
 // 地址：0x31680
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：分配请求套接字（SYN 队列 entry）：按是否带 listener 从协议缓存分配并清零，初始化 timer、引用计数和绑定的监听套接字。
 // 名称：inet_reqsk_alloc
 // 地址：0xc0660c30
 // 组件：Linux

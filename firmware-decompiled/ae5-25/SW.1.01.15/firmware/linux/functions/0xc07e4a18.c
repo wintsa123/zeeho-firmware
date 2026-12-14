@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、register_filesystem 的调用。
+// 功能：注册 cpuset 文件系统，并在关中断状态下初始化 cpuset 根目录与超级块相关全局字段。
 // 名称：cpuset_init
 // 地址：0xc07e4a18
 // 组件：Linux

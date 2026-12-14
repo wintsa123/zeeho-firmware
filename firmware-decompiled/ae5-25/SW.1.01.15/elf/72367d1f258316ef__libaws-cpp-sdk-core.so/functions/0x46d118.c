@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_error_str 的调用。
+// 功能：标准重试策略重试就绪回调：调用用户回调并释放重试令牌
 // 名称：s_standard_retry_strategy_on_retry_ready
 // 地址：0x46d118
 // 组件：libaws-cpp-sdk-core.so

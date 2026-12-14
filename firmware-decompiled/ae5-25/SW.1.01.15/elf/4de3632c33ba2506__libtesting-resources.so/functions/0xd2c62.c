@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：从 unique_ptr<ThreadLocal<vector<TraceInfo>>::ValueHolderFactory> 的内部元组第 0 项取出工厂指针并返回只读引用。
 // 名称：__get_helper<0u,testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>
 // 地址：0xd2c62
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_get_by_index、printk 的调用。
+// 功能：处理桥端口的 RTM_DELLINK 请求：解析桥属性，按模式调用 ndo_bridge_setlink 删除指定桥端口配置，并发送桥端口变更通知。
 // 名称：rtnl_bridge_dellink
 // 地址：0xc0634310
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QString 的调用。
+// 功能：QSharedPointer 删除器（ModuleProperty）：析构两个 QSharedPointer<QStringList>（偏移 0xc、4）和 QString，再释放对象内存。
 // 名称：deleter
 // 地址：0x2c1c6
 // 组件：libbluetoothmodule.so

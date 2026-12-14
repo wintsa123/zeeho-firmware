@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_init_packet、avio_skip 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_init_packet、avio_skip、avio_rl16、avio_rl32、avformat_new_stream，使用字符串 "invalid resolution: %ux%u "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00044948
 // 地址：0x44948
 // 组件：libavformat.so.56.15.102

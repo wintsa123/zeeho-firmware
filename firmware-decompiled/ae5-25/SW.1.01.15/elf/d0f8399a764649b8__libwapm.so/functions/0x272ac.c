@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 realloc、Push 的调用。
+// 功能：实现 Insert：设置、写入或发送数据；调用 webrtc::Resampler::Insert、FUN_000439a8、realloc、FUN_00043c3c、Push，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Insert
 // 地址：0x272ac
 // 组件：libwapm.so

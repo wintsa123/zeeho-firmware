@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 iter_swap<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::Part*,std::vector<AlibabaCloud::OSS::Pa…：复制、移动或整理数据；调用 std::allocator<AlibabaCloud::OSS::Part> > > >、std::allocator<AlibabaCloud::OSS::Part>>>>、swap<AlibabaCloud::OSS::Part>。
 // 名称：iter_swap<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::Part*,std::vector<AlibabaCloud::OSS::Part,std::allocator<AlibabaCloud::OSS::Part>>>,__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::Part*,std::vector<AlibabaCloud::OSS::Part,std::allocator<AlibabaCloud::OSS::Part>>>>
 // 地址：0x219e0e
 // 组件：libalibabacloud-oss-cpp-sdk.so

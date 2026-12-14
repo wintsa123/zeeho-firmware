@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QQuaternion::slerp、QQuaternion::operator_cast_to_QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QQuaternion::slerp、QQuaternion::operator_cast_to_QVariant。
 // 名称：FUN_41bba368
 // 地址：0x41bba368
 // 组件：libQt5Gui.so.5.3.2

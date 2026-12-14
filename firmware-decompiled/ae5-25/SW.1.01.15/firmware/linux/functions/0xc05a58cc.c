@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、sg_lookup_dev 的调用。
+// 功能：显示 sg 设备标识信息：按次设备号查找设备，输出厂商/型号/版本字段，设备不存在时输出 no active device。
 // 名称：sg_proc_seq_show_devstrs
 // 地址：0xc05a58cc
 // 组件：Linux

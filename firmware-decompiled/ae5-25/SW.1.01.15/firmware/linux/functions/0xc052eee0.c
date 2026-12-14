@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、disableIRQinterrupts 的调用。
+// 功能：释放 IDA 的扩展空闲位图并恢复中断状态
 // 名称：free_bitmap
 // 地址：0xc052eee0
 // 组件：Linux

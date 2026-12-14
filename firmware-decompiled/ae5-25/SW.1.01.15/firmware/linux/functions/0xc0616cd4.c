@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kmem_cache_free 的调用。
+// 功能：分配 socket inode：从 sock_inode_cache 取内存，再 kmem_cache_alloc 分配等待队列并初始化，设置引用计数/字段，返回 inode 指针。
 // 名称：sock_alloc_inode
 // 地址：0xc0616cd4
 // 组件：Linux

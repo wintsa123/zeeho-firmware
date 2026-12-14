@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cpufreq_driver_target、dbs_update 的调用。
+// 功能：ondemand 的周期调频工作函数：检查 dbs 标志与负载采样，通过 dbs_update 判断是否调整频率并调用 __cpufreq_driver_target 设置新目标。
 // 名称：od_dbs_timer
 // 地址：0xc05f3268
 // 组件：Linux

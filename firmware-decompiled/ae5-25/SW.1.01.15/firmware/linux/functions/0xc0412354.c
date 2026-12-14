@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_next 的调用。
+// 功能：DMA scatter-gather 解除映射：对每个 sg 项调用架构 unmap_page 操作
 // 名称：arm_dma_unmap_sg
 // 地址：0xc0412354
 // 组件：Linux

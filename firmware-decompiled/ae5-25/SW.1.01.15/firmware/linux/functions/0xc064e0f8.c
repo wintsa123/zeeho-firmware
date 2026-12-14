@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、printk 的调用。
+// 功能：校验用户下发的 xt target 描述：比对 target 名称与协议族、检查 targetsize/revision 与 hooks 掩码支持，调用 target 的 checkentry 回调校验参数，失败 printk 具体原因并返回 -EINVAL/-ENOENT/-ENOMEM，不合法 hook 调用 textify_hooks 打印。
 // 名称：xt_check_target
 // 地址：0xc064e0f8
 // 组件：Linux

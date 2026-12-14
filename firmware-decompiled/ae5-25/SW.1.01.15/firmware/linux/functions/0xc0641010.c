@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcf_hash_lookup 的调用。
+// 功能：按索引查找动作：调用 tcf_hash_lookup 在动作哈希表中查询，命中时把动作指针写入输出参数并返回 true，否则返回 false。
 // 名称：tcf_hash_search
 // 地址：0xc0641010
 // 组件：Linux

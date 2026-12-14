@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x44 处的操作。
+// 功能：设置 tty flip buffer 容量上限：小于 256 返回 -EINVAL，否则写入 limit 字段返回 0
 // 名称：tty_buffer_set_limit
 // 地址：0xc0558030
 // 组件：Linux

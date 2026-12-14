@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：allocator_traits<StlAllocator<UnmanagedConnection>>::destroy：调用分配器 destroy 析构内嵌的 UnmanagedConnection 对象。
 // 名称：_S_destroy<Aws::Crt::StlAllocator<Aws::Crt::Http::UnmanagedConnection>,Aws::Crt::Http::UnmanagedConnection>
 // 地址：0x3f9a40
 // 组件：libaws-cpp-sdk-core.so

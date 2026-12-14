@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、igmp6_mcf_get_next 的调用。
+// 功能：igmp6_mcf 序列的 next 回调：调用 igmp6_mcf_get_next 推进游标到下一个组播过滤条目。
 // 名称：igmp6_mcf_seq_next
 // 地址：0xc06b0e94
 // 组件：Linux

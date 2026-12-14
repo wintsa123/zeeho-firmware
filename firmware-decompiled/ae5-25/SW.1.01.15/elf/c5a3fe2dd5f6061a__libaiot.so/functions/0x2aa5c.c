@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_debug_print_msg、mbedtls_ssl_read_record 的调用。
+// 功能：实现 mbedtls_ssl_parse_certificate：解析输入并执行相应处理流程；调用 mbedtls_debug_print_msg、mbedtls_ssl_read_record、mbedtls_debug_print_ret、mbedtls_ssl_send_alert_message、mbedtls_x509_crt_free，使用字符串 "external/mbedtls/library/ssl_tls.c"，并访问全局量 LAB_0002aadc，根据条件分支处理。
 // 名称：mbedtls_ssl_parse_certificate
 // 地址：0x2aa5c
 // 组件：libaiot.so

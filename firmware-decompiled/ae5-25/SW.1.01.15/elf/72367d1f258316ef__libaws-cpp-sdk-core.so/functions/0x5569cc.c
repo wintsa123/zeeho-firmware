@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：复制数组列表指定下标元素：校验描述符与下标范围，将 list->data + index*item_size 处的元素 memcpy 到调用方缓冲，越界时调用 aws_raise_error 并返回错误码；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_005569cc
 // 地址：0x5569cc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DashTheme01 callProgress 中可见启动定时器。
+// 功能：DashTheme01::callProgress：启动 this+0x21c 处定时器，输出调试日志并以 ShowPhone(this,5,号码,"") 显示通话中界面。
 // 名称：callProgress
 // 地址：0x4c3b0
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 phydm_db_2_linear：处理相关业务逻辑；操作全局量 LAB_000ebc08，根据条件分支处理，使用常量 0xed4a555a、0xfffffff8、0x7ff，返回处理结果。
 // 名称：phydm_db_2_linear
 // 地址：0xebbd0
 // 组件：8733bs.ko

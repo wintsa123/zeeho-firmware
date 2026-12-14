@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：GPIO 时钟驱动 probe：打印 enable-gpios 资源信息后直接返回 -ENODEV，不做实际初始化。
 // 名称：gpio_clk_driver_probe
 // 地址：0xc06138d8
 // 组件：Linux

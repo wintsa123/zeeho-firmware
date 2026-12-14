@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：输出 /proc/PID/cpuset：按 pid 找任务并取 cpuset css，经 cgroup_path_ns 生成 cpuset 路径后 seq_puts 到文件并换行，失败返回错误码。
 // 名称：proc_cpuset_show
 // 地址：0xc045d53c
 // 组件：Linux

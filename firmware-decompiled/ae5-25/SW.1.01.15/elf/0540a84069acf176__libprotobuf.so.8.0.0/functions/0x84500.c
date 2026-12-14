@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00083f14。
+// 功能：实现 HasField：检查条件或比较数据并返回判断结果；调用 google::protobuf::internal::GeneratedMessageReflection::HasField、FUN_00083f14，使用字符串 "HasField"，根据条件分支处理，包含循环遍历。
 // 名称：HasField
 // 地址：0x84500
 // 组件：libprotobuf.so.8.0.0

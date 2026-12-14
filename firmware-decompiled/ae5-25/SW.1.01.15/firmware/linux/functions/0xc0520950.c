@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的释放路径（__blk_mq_free_request），调用 blk_mq_put_tag、blk_queue_exit。
+// 功能：释放 mq 请求：递减 hctx 的 nr_active，清空请求标志字段并清除 STARTED 位，归还标签（blk_mq_put_tag）并释放队列引用（blk_queue_exit）。
 // 名称：__blk_mq_free_request
 // 地址：0xc0520950
 // 组件：Linux

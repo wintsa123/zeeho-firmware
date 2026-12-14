@@ -9,7 +9,7 @@
     "external": 150,
     "entries": 1513,
     "functions": 1363,
-    "unconfirmed": 233,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -6771,9 +6771,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2af78.c",
-      "sha256": "a460a2fa48fd4bb6d33f9ca75defb0af12002c352b08c63b8da75a68be0409dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da97e590ccb425c3948a8f99983b921b5b28962f2d197c69a44e5f56cf4f6c49",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "processEntry entry；调用 QMutex::QMutex((QMutex *)&mutex,...)，并以 __aeabi_atexit(&mutex,QMutex::~QMutex,&DAT_00069d74) 注册析构。"
     },
     {
       "address": "0x2afb4",
@@ -7043,8 +7044,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002b0da）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b0d2 ldr r0,[r0,#0xc]；0x2b0d4 cbz r0,0x2b0dc；0x2b0d6 ldr r3,[r0]；0x2b0d8 ldr r3,[r3,0x4]；0x2b0da bx r3；0x2b0dc bx lr。0x2b0da 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b0d2 ldr r0,[r0,#0xc]；0x2b0d4 cbz r0,0x2b0dc；0x2b0d6 ldr r3,[r0]；0x2b0d8 ldr r3,[r3,0x4]；0x2b0da bx r3；0x2b0dc bx lr。0x2b0da 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b0d2 ldr r0,[r0,#0xc]；0x2b0d4 cbz r0,0x2b0dc；0x2b0d6 ldr r3,[r0]；0x2b0d8 ldr r3,[r3,0x4]；0x2b0da bx r3；0x2b0dc bx lr。0x2b0da 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002b0da. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2b0de",
@@ -7067,8 +7076,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002b0ea）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b0e2 ldr r0,[r0,#0xc]；0x2b0e4 cbz r0,0x2b0ec；0x2b0e6 ldr r3,[r0]；0x2b0e8 ldr r3,[r3,0x4]；0x2b0ea bx r3；0x2b0ec bx lr。0x2b0ea 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b0e2 ldr r0,[r0,#0xc]；0x2b0e4 cbz r0,0x2b0ec；0x2b0e6 ldr r3,[r0]；0x2b0e8 ldr r3,[r3,0x4]；0x2b0ea bx r3；0x2b0ec bx lr。0x2b0ea 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b0e2 ldr r0,[r0,#0xc]；0x2b0e4 cbz r0,0x2b0ec；0x2b0e6 ldr r3,[r0]；0x2b0e8 ldr r3,[r3,0x4]；0x2b0ea bx r3；0x2b0ec bx lr。0x2b0ea 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002b0ea. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2b0ee",
@@ -7091,8 +7108,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002b0fa）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b0f2 ldr r0,[r0,#0xc]；0x2b0f4 cbz r0,0x2b0fc；0x2b0f6 ldr r3,[r0]；0x2b0f8 ldr r3,[r3,0x4]；0x2b0fa bx r3；0x2b0fc bx lr。0x2b0fa 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b0f2 ldr r0,[r0,#0xc]；0x2b0f4 cbz r0,0x2b0fc；0x2b0f6 ldr r3,[r0]；0x2b0f8 ldr r3,[r3,0x4]；0x2b0fa bx r3；0x2b0fc bx lr。0x2b0fa 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b0f2 ldr r0,[r0,#0xc]；0x2b0f4 cbz r0,0x2b0fc；0x2b0f6 ldr r3,[r0]；0x2b0f8 ldr r3,[r3,0x4]；0x2b0fa bx r3；0x2b0fc bx lr。0x2b0fa 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002b0fa. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2b0fe",
@@ -7115,8 +7140,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002b10a）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b102 ldr r0,[r0,#0xc]；0x2b104 cbz r0,0x2b10c；0x2b106 ldr r3,[r0]；0x2b108 ldr r3,[r3,0x4]；0x2b10a bx r3；0x2b10c bx lr。0x2b10a 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b102 ldr r0,[r0,#0xc]；0x2b104 cbz r0,0x2b10c；0x2b106 ldr r3,[r0]；0x2b108 ldr r3,[r3,0x4]；0x2b10a bx r3；0x2b10c bx lr。0x2b10a 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b102 ldr r0,[r0,#0xc]；0x2b104 cbz r0,0x2b10c；0x2b106 ldr r3,[r0]；0x2b108 ldr r3,[r3,0x4]；0x2b10a bx r3；0x2b10c bx lr。0x2b10a 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002b10a. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2b10e",
@@ -7364,9 +7397,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b24e.c",
-      "sha256": "62efe2589cbeb962db6e79ce604ddd32ee506399d0a5e7e12f790fcfb7d76f62",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b70266b4f18ecf0642d39d23558f3956980be1b612b7d628c24665bf2a06c18a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "遍历从 param_1+*(int*)(param_1+0xc)*4+0x10 向前至 param_1+*(int*)(param_1+8)*4+0x10，对每个非空指针 operator_delete；末尾 QListData::dispose(param_1)。"
     },
     {
       "address": "0x2b27e",
@@ -7388,8 +7422,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002b28c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b284 ldr r0,[r0,#0xc]；0x2b286 cbz r0,0x2b28e；0x2b288 ldr r3,[r0]；0x2b28a ldr r3,[r3,0x10]；0x2b28c bx r3；0x2b28e bx lr。0x2b28c 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b284 ldr r0,[r0,#0xc]；0x2b286 cbz r0,0x2b28e；0x2b288 ldr r3,[r0]；0x2b28a ldr r3,[r3,0x10]；0x2b28c bx r3；0x2b28e bx lr。0x2b28c 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b284 ldr r0,[r0,#0xc]；0x2b286 cbz r0,0x2b28e；0x2b288 ldr r3,[r0]；0x2b28a ldr r3,[r3,0x10]；0x2b28c bx r3；0x2b28e bx lr。0x2b28c 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002b28c. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2b290",
@@ -7402,8 +7444,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002b298）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b290 ldr r0,[r0,#0xc]；0x2b292 cbz r0,0x2b29a；0x2b294 ldr r3,[r0]；0x2b296 ldr r3,[r3,0x4]；0x2b298 bx r3；0x2b29a bx lr。0x2b298 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b290 ldr r0,[r0,#0xc]；0x2b292 cbz r0,0x2b29a；0x2b294 ldr r3,[r0]；0x2b296 ldr r3,[r3,0x4]；0x2b298 bx r3；0x2b29a bx lr。0x2b298 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b290 ldr r0,[r0,#0xc]；0x2b292 cbz r0,0x2b29a；0x2b294 ldr r3,[r0]；0x2b296 ldr r3,[r3,0x4]；0x2b298 bx r3；0x2b29a bx lr。0x2b298 是经对象虚表槽 +0x4 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002b298. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2b29c",
@@ -7416,8 +7466,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002b2a4）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b29c ldr r0,[r0,#0xc]；0x2b29e cbz r0,0x2b2a6；0x2b2a0 ldr r3,[r0]；0x2b2a2 ldr r3,[r3,0x10]；0x2b2a4 bx r3；0x2b2a6 bx lr。0x2b2a4 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b29c ldr r0,[r0,#0xc]；0x2b29e cbz r0,0x2b2a6；0x2b2a0 ldr r3,[r0]；0x2b2a2 ldr r3,[r3,0x10]；0x2b2a4 bx r3；0x2b2a6 bx lr。0x2b2a4 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b29c ldr r0,[r0,#0xc]；0x2b29e cbz r0,0x2b2a6；0x2b2a0 ldr r3,[r0]；0x2b2a2 ldr r3,[r3,0x10]；0x2b2a4 bx r3；0x2b2a6 bx lr。0x2b2a4 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002b2a4. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2b2a8",
@@ -7430,8 +7488,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002b2b0）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b2a8 ldr r0,[r0,#0xc]；0x2b2aa cbz r0,0x2b2b2；0x2b2ac ldr r3,[r0]；0x2b2ae ldr r3,[r3,0x10]；0x2b2b0 bx r3；0x2b2b2 bx lr。0x2b2b0 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b2a8 ldr r0,[r0,#0xc]；0x2b2aa cbz r0,0x2b2b2；0x2b2ac ldr r3,[r0]；0x2b2ae ldr r3,[r3,0x10]；0x2b2b0 bx r3；0x2b2b2 bx lr。0x2b2b0 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b2a8 ldr r0,[r0,#0xc]；0x2b2aa cbz r0,0x2b2b2；0x2b2ac ldr r3,[r0]；0x2b2ae ldr r3,[r3,0x10]；0x2b2b0 bx r3；0x2b2b2 bx lr。0x2b2b0 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002b2b0. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2b2b4",
@@ -7444,8 +7510,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002b2bc）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b2b4 ldr r0,[r0,#0xc]；0x2b2b6 cbz r0,0x2b2be；0x2b2b8 ldr r3,[r0]；0x2b2ba ldr r3,[r3,0x10]；0x2b2bc bx r3；0x2b2be bx lr。0x2b2bc 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b2b4 ldr r0,[r0,#0xc]；0x2b2b6 cbz r0,0x2b2be；0x2b2b8 ldr r3,[r0]；0x2b2ba ldr r3,[r3,0x10]；0x2b2bc bx r3；0x2b2be bx lr。0x2b2bc 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2b2b4 ldr r0,[r0,#0xc]；0x2b2b6 cbz r0,0x2b2be；0x2b2b8 ldr r3,[r0]；0x2b2ba ldr r3,[r3,0x10]；0x2b2bc bx r3；0x2b2be bx lr。0x2b2bc 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002b2bc. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2b2c0",
@@ -7453,9 +7527,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b2c0.c",
-      "sha256": "30538f23cd1d747e1f58e518d0dd62e2aea0d3798f0c9bc8bacdd8c0185a16f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "374233608b375404c607b42284616627022a66b4e895a9bd15a543dd71a30958",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "strlen(param_2) 存 local_14；长度>0xf 调 std::__cxx11::string::_M_create 并写 param_1[2]；随后 _S_copy_chars 复制、param_1[1] 存长度、末尾写 0。"
     },
     {
       "address": "0x2b306",
@@ -7474,9 +7549,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::toLocal8Bit",
       "relative_path": "functions/0x2b340.c",
-      "sha256": "e93dd3f6a356e13a65443498b58e83fdeaa53589c1f30ddca46b803c34b2ac5b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3127cdf55170b91b851ce54d4d2b6e3b659b8d2c5d512ecae500cb3d581d60c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "反编译注释 QString::toLocal8Bit() &&；调用 ::QString::toLocal8Bit_helper(in_r0,*(int*)(*in_r1+0xc)+*in_r1)。"
     },
     {
       "address": "0x2b354",
@@ -7485,9 +7561,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromUtf8",
       "relative_path": "functions/0x2b354.c",
-      "sha256": "5ff2c37d7eaa1725940f3258d5313c26ff334607420de1917f453920c8ff6cf7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4bfa67bc7f2067643aa7c05caead902e78e70cd88025081460d96ccd2ff34f4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断 param_1!=0 且 param_2==-1 时执行 strlen(param_1)；调用 ::QString::fromUtf8_helper((char*)this,(int)param_1) 后返回 this。"
     },
     {
       "address": "0x2b374",
@@ -7516,9 +7593,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x2b3ac.c",
-      "sha256": "107cbd4695a817d5d9ae71269d1faa59ab37bb7d576a958fc5501e5a7ed52cab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a1c566fb2fe98443523f523520d3dbd6f353a824a6abcc43743c193e4cd92a72",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QTextStream::operator<<(*(QTextStream**)this, pcVar1)，pcVar1 依 param_1 取 \"true\" 或 \"false\"；末尾 maybeSpace(this)。"
     },
     {
       "address": "0x2b3d4",
@@ -7527,9 +7605,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x2b3d4.c",
-      "sha256": "5e5f864d811fc2d103944b18c4936ce8c65af8548ea566331f0e0f78b7e967af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8beea3969fbfcd73556065648895c6b43f937fabd848fe2d9b3d51aeaa8c6c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QTextStream::operator<<(*(QTextStream**)this,param_1)；末尾 maybeSpace(this)。"
     },
     {
       "address": "0x2b3e8",
@@ -7538,9 +7617,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x2b3e8.c",
-      "sha256": "f8951c9094747990cb25b5f2e79c9a5ec1c786895ee4306236fd05163a10ba7d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "197732bb8afc1f66049f1c1bfc43889d7142843ec9599f32878f35dc862f2fc1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QTextStream::operator<<(*(QTextStream**)this,param_1)；末尾 maybeSpace(this)。"
     },
     {
       "address": "0x2b3fc",
@@ -7549,9 +7629,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x2b3fc.c",
-      "sha256": "ab55eeaae3f128d5724d54e3ca803b7d437901ff2b1bb80314fa3254cc2566af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a95ea7e0ef94d0e9f30d869906ca8673ab5f27b787f117deaa31797aa2cfe6ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QTextStream::operator<<(*(QTextStream**)this,param_1)；末尾 maybeSpace(this)。"
     },
     {
       "address": "0x2b410",
@@ -8014,9 +8095,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSetState",
       "relative_path": "functions/0x2b764.c",
-      "sha256": "bbe83dd5663f952d6d9de8998ff093d25a169309ec8f5ea958f9c5c54a299515",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca6d6700ab72151bb1232c3e76653213d9dca994f258bf37a6e2dcf17e718446",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1 为 true 时取 BlueToothModuleImpl::spbluetooth 虚表 +0x84 调 BTIMPL_SetServiceEnable，否则 +0x8c 调 BTIMPL_SetServiceDisable；两次 QMessageLogger::debug 打印行号 0x8d5/0x8e6 及错误码，返回 iVar2!=0。"
     },
     {
       "address": "0x2b770",
@@ -8127,9 +8209,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btRegHidDescriptor",
       "relative_path": "functions/0x2b7a6.c",
-      "sha256": "e80a6f94b91bbce6771280857798895357598bf6bbd527b3d3876227845966ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac733e238c8f5cd762c438e25dec45902f17e233656eb2a074fea5797f7101b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QByteArray::data(param_3) 取数据、*(int*)(*(int*)param_3+4) 取长度；调用 spbluetooth 虚表 +0x234 的 BTIMPL_RegHidDescriptor(impl,param_1,data,len,*(this+0x5c)+0x90)；行号 0x95e/0x968。"
     },
     {
       "address": "0x2b7c6",
@@ -8150,9 +8233,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btRegSpHidDescriptor",
       "relative_path": "functions/0x2b7cc.c",
-      "sha256": "3ed7c4a53f25de253f05e4717dc8ca94554bac7fb4fb18384506ab4740911c5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7f99ec5f656e17dd6306e83162b7177d63253f1df9dee480785e90c65574ffa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体仅执行 (*(code *)&LAB_0002a0f0)(*(undefined4 *)(this + 0x5c),4); 无其他逻辑，为纯转发 thunk。"
     },
     {
       "address": "0x2b7d4",
@@ -8481,9 +8565,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhonebookLoadPhoneBookData",
       "relative_path": "functions/0x2b88a.c",
-      "sha256": "f795e2eb11b11cdc0a8979f867e882eca0e45a614c9730bcf9e24be8ec667007",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "680730cab14aa3d93ea308d90f667f4b94770b6325711c1e5dea2787f858ebd1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 btPhonebookClean(this)；param_3 不为 1 且不为 2 时置 0；调用 spbluetooth 虚表 +0x1bc 的 BTPhonebookIMPL_loadPhonebookData(impl,param_1,param_3)；返回结果非零即失败。"
     },
     {
       "address": "0x2b8a4",
@@ -8632,9 +8717,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioGetPlayerInfo",
       "relative_path": "functions/0x2b91e.c",
-      "sha256": "86ec44ea0fa2cc804eb5da581c48833746f2ded87232aeb4cd6a3cf703d1c16a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2228ef5ca2e9fa0ec61b39ca1990af1615367ff483fdb70e483849054805cd97",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体调用 (*(code *)&LAB_00029528)(*(undefined4*)(this+0x5c),param_1,1,*(undefined4*)(this+0x94))；纯转发 thunk。"
     },
     {
       "address": "0x2b92a",
@@ -8667,9 +8753,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoFolderDown",
       "relative_path": "functions/0x2b936.c",
-      "sha256": "8978cdf516dd3008572ec93981c1546c116a11a5dcaf1ce6d8ae86bb1726e4cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b09de67c2bcbc125d454c932e7b18c13e3612c90e40f5f801f6b488eaa5a656",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体调用 (*(code *)&LAB_0002939c)(*(undefined4*)(param_1+0x5c),param_2,param_3,param_4)；纯转发 thunk。"
     },
     {
       "address": "0x2b948",
@@ -8688,9 +8775,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoPlayMedia",
       "relative_path": "functions/0x2b978.c",
-      "sha256": "5ea13e974e4031cd21e94b699e2267780f97c26c14852a5cab1e865aa87b7097",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a936783dfcc5a2b88f3f4df951206b7337dd728877912159f26ed591775bede1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体调用 (*(code *)&LAB_00029370)(*(undefined4*)(param_1+0x5c),param_2,param_3,param_4)；纯转发 thunk。"
     },
     {
       "address": "0x2b98a",
@@ -8699,9 +8787,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioDoAddMediaToNowPlayingList",
       "relative_path": "functions/0x2b98a.c",
-      "sha256": "7694130b856e637225c8f61118148e27626660842dda0c6727005b7165eb55c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "547c4ac07915d8d9a4d687c32b2e268299f735776e649d75d9f734b43069261d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体调用 (*(code *)&LAB_0002ab40)(*(undefined4*)(param_1+0x5c),param_2,param_3,param_4)；纯转发 thunk。"
     },
     {
       "address": "0x2b99c",
@@ -8758,9 +8847,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btChangeArrayToBtAddr",
       "relative_path": "functions/0x2b9b4.c",
-      "sha256": "d8e5dc68fca1d3843c7a71711058c4e4bd68ae36c6fe825b9ad6dd222a5909b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cbf9639b26a2d4f5d49309877ec4a1ed2f51a9de4e633710b5bcc2c826402b94",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QByteArray::data(param_2) 取源指针 iVar1；do-while 按 iVar2 从 0 到 5 执行 *(this+0x8c)[iVar2]=*(iVar1+iVar2)。"
     },
     {
       "address": "0x2b9d0",
@@ -8801,9 +8891,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModulePlugin::final",
       "relative_path": "functions/0x2ba08.c",
-      "sha256": "f10327d65394d61c6137b2a6b345cafe239aa9d66d2ded2e4f9ee605b30c80cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "acf0b19598eba1832c51bff21be361a668cf0ff6950acc822ce0ef377c8f176e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (*(int*)(this+0x10)!=0) BlueToothModule::final(); return 0。"
     },
     {
       "address": "0x2ba16",
@@ -8861,9 +8952,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModulePlugin::getBtModule",
       "relative_path": "functions/0x2bafc.c",
-      "sha256": "5b1f8bd13105637466595e934afd5f4ffc47f6886e1528b15d7034fb25a4dd94",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d78042ca2b7443bc2cc953dad9975835c01be3a276feae189e9042bb3fb06a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "把 this+0x10、this+0x14 写入返回结构 in_r0[0..1]；若 iVar1!=0 调用 FUN_0002bae6(in_r0+1) 对共享指针加引用。"
     },
     {
       "address": "0x2bb14",
@@ -8922,9 +9014,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x2bb88.c",
-      "sha256": "11cc6e1a328ff801e3f7a94e0925ad9bc4aabe2b1e45b6a2b057acce6401638c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "140d15674ca2834f0bbcbd77f2a0d63a9098fc995ea0377c97c9850ac3a64e65",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString::fromUtf8(&stack,param_1,-1)；QTextStream::operator<<(this_00,(QString*)&pcStack_14)；QString::~QString；末尾 maybeSpace(this)。"
     },
     {
       "address": "0x2bbbc",
@@ -8942,9 +9035,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2bbe0.c",
-      "sha256": "bbdc5f3cfce578e2b8dc757a6563497955494bdc04e005b408d167be2c7ec06d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33696dc0692f4696814321a2bf8ede88eee5edcc0531098e6ce27090d9eca315",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从 param_1+*(int*)(param_1+0xc)*4+0x10 向前遍历至 param_1+*(int*)(param_1+8)*4+0x10，每次 QString::~QString(this-4)；末尾 QListData::dispose(param_1)。"
     },
     {
       "address": "0x2bc0c",
@@ -9009,9 +9103,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x2bf3c.c",
-      "sha256": "87093c0bdc46c977f175a064c36933dca3a79252c58ad0a21e6d0385cdb8fd87",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2a2d19c3aabb8e7fa9c8bc7948bdb9968bf189a1bf32526dc57b9a866c1e7c27",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "puVar2=*(ExternalRefCountData*)(param_1+0xc)；对 *puVar2 调 QtPrivate::RefCount::deref，返回 0 时调用 FUN_0002bbe0 销毁 QStringList 数据；随后 operator_delete(puVar2)。"
     },
     {
       "address": "0x2bf5c",
@@ -9029,9 +9124,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2bf72.c",
-      "sha256": "afd0b2eedce5ca095278ba62ae257db1582eb1392092fa30391d2898069b475f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95019286260c858f0aa3d27c471615cf824ce840f8d75452bb6e049006302488",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QBasicAtomicOps<4>::deref<int>(param_1+1) 为假时调用 (*(code*)param_1[2])(param_1)；再 deref(param_1)，为假时 operator_delete(param_1)。"
     },
     {
       "address": "0x2bf98",
@@ -9050,9 +9146,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ImplicitSource,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x2bfa8.c",
-      "sha256": "5c86e759e7e048f86e7751024c279af91b4aafd74639cb6f0198409d8807ac7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5040309bb61ae2ad4a7aa9f447cbe6ee37eeea538a6b86b8fde67c95d7847e40",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this=*(QString**)(param_1+0xc)；QSharedPointer<SysEvent>::~QSharedPointer(this+0xc)；QString::~QString(this)；operator_delete(this)。"
     },
     {
       "address": "0x2bfc8",
@@ -9111,9 +9208,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::connectSlots",
       "relative_path": "functions/0x2c088.c",
-      "sha256": "61f37e91e75d41e276655fe5067432ea23a9f8d4d70101e3c1749ff2bdadbc05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ed76e329a23ed73ff18bd8c3dc147f6fecba1a01c3a30fec2b07c8fdc82857a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 spappframework::ModuleManager::self()；构造 QString(\"bluetooth\")；调用 *(code*)(*local_28[0]+0x30)(&module,manager,&name) 返回 QSharedPointer<Module>；依次析构临时对象后返回 0。"
     },
     {
       "address": "0x2c0e8",
@@ -9142,9 +9240,10 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<spappframework::ImplicitSource>::reset",
       "relative_path": "functions/0x2c108.c",
-      "sha256": "9919f7c7e0eead9b4ad22f4c0b58bed89b0d5bde00aed4b1e3029c18d548b5df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe6a223127c5f944dbc7f5f837658b0f97b0b3f093b6c358401d5c2d5bc89cbf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1 非空时 operator_new(0x10)，+0xc 存对象、+8 写 ExternalRefCountWithCustomDeleter<ImplicitSource>::deleter、+0/+4 写 1；交换 (this) 与 (this+4) 后调用 ~QSharedPointer 释放旧值。"
     },
     {
       "address": "0x2c154",
@@ -9193,9 +9292,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x2c1c6.c",
-      "sha256": "efd7d8846678a573855918d4432e69b7f8320a64ad7af8b1c570f4cd391ea65a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc31d04b9dcdcc3a465b93d823c7f6817dec25b14f8c62c9151248c3e4598be5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this=*(QString**)(param_1+0xc)；QSharedPointer<QStringList>::~QSharedPointer(this+0xc) 与 (this+4)；QString::~QString(this)；operator_delete(this)。"
     },
     {
       "address": "0x2c1ec",
@@ -9204,9 +9304,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper_grow",
       "relative_path": "functions/0x2c1ec.c",
-      "sha256": "b70e294e604fd839039550e5eef95a6988eb8f2f159e996a7b59f5ca92e957b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3cd44d0cffbc59aae70191d7eba706a04b11913f6d1b18e3a3390ce816ad26c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QListData::detach_grow((int*)this,&local_24)；用两个循环复制局部数组并 QtPrivate::RefCount::ref(pRVar1)；对旧数据 QBasicAtomic deref，为 0 时 FUN_0002bbe0；返回 *(int*)this+0x10+(local_24+*(int*)(*(int*)this+8))*4。"
     },
     {
       "address": "0x2c28a",
@@ -9244,9 +9345,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2c4dc.c",
-      "sha256": "615659d4f1506a27b337b8ee87fca88d3fd7e58c20b01316579ec21103ccd6e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eddbd472dae280914727f62b274163c416b7228dbcf07026af9f3193c68b5c56",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 __dynamic_cast(*in_r1,&Module::typeinfo,&InfoModulePlugin::typeinfo,0)；对 pQVar7 的 Atomic 位域做 ExclusiveAccess/ref<int>，或 QtSharedPointer::ExternalRefCountData::checkQObjectShared；结果写 param_1，旧计数非空时 FUN_0002bf72。"
     },
     {
       "address": "0x2c584",
@@ -9255,9 +9357,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<_BTAddr>::detach_helper",
       "relative_path": "functions/0x2c584.c",
-      "sha256": "e1a137d867b67b2a0cc89656c8a397db1a7a5eb11be7b811913a6ab6769f426c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a1026e4c004709d01028c1a70022839bb6061f00e9cb5373f4380cd507db322f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QListData::detach(param_1)；对 iVar2 从 *(int*)(iVar5+8) 到 *(int*)(iVar3+0xc) 循环 operator_new(6) 并拷贝 *puVar4 与 *(undefined2*)(puVar4+1)；旧 RefCount deref 为 0 时 FUN_0002b24e。"
     },
     {
       "address": "0x2c61e",
@@ -9276,9 +9379,10 @@
       "mode": "Thumb",
       "qualified_name": "BtScreenTransferProgram::taked",
       "relative_path": "functions/0x2c68c.c",
-      "sha256": "82e8a8fc491137cbafb9cfdc3003d72b2f98144a6cc819881caa06166f144860",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6bd81da84290775fd5a7a5b037ade951767adc2d7fd6b92f8e135e0a08e9089a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 bluetoothmodule.cpp 行 0xc0 的 taked run；执行 *(byte*)(*(int*)(this+4)+0x3c) &= 0xef。"
     },
     {
       "address": "0x2c728",
@@ -9287,9 +9391,10 @@
       "mode": "Thumb",
       "qualified_name": "BtScreenTransferProgram::borrowed",
       "relative_path": "functions/0x2c728.c",
-      "sha256": "4057e36b73fdad8042c4dd899d3077c3f4a83a94f2e057ea61e5fef1d9c17574",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "90577f91abd2d26d7331956e8cffbbb3c3d40eaa5cf8c70b12111c87c8437ab8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 bluetoothmodule.cpp 行 0xca；执行 *(byte*)(*(int*)(this+4)+0x3c) &= 0xef。"
     },
     {
       "address": "0x2c7c4",
@@ -9298,9 +9403,10 @@
       "mode": "Thumb",
       "qualified_name": "BtScreenTransferProgram::unborrowed",
       "relative_path": "functions/0x2c7c4.c",
-      "sha256": "5abc1a07d211955846feef72f1c5723d803721ed1ab396bfa0d1e141b12f7a4b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9aab0389864620169e8f21a0df645261ee9bf597c860625fea8e738b61201944",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 bluetoothmodule.cpp 行 0xd0；执行 *(byte*)(*(int*)(this+4)+0x3c) |= 0x10。"
     },
     {
       "address": "0x2c860",
@@ -9309,9 +9415,10 @@
       "mode": "Thumb",
       "qualified_name": "BtAudioRearTransferProgram::taked",
       "relative_path": "functions/0x2c860.c",
-      "sha256": "52bab84a2dd036ef0ec8ea453570bf5b4433ac7eaf99a6c82c2abecffc2ea5cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5d6632d8c1ca6855e6233346e88399cca1b0b61640effa7d786b4544971f743",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先执行 *(byte*)(*(int*)(this+4)+0x3c) &= 0xfe；再 QMessageLogger::debug 输出行 0x11a 的 taked run。"
     },
     {
       "address": "0x2c900",
@@ -9320,9 +9427,10 @@
       "mode": "Thumb",
       "qualified_name": "BtAudioRearTransferProgram::untaked",
       "relative_path": "functions/0x2c900.c",
-      "sha256": "90c821616d9b51f53cb6d5e9232bc4c409e0bb09ba542ada19c20834afcc6138",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04a6d555f8dbd83d93f61249bbbd4010e8f68d109181ab02f20f69e38d724f9e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 bluetoothmodule.cpp 行 0x11f 的 \"virtual void BtAudioRearTransferProgram::untaked()\" 与 run 日志。"
     },
     {
       "address": "0x2c990",
@@ -9331,9 +9439,10 @@
       "mode": "Thumb",
       "qualified_name": "BtAudioRearTransferProgram::borrowed",
       "relative_path": "functions/0x2c990.c",
-      "sha256": "6dae58d29aa735a3592fd0865d5059fe14f908c7fb98500bc86232b2124504bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf1c31021669027064dfefbfcceca458c823224099a322692ac25d48d5ae0ed7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出行 0x125；随后 *(byte*)(*(int*)(this+4)+0x3c) &= 0xfe。"
     },
     {
       "address": "0x2ca30",
@@ -9342,9 +9451,10 @@
       "mode": "Thumb",
       "qualified_name": "BtAudioRearTransferProgram::unborrowed",
       "relative_path": "functions/0x2ca30.c",
-      "sha256": "edc545281dcf97b90b404a79c0bad266d6b70ce0a9508d93c37fabb2ffd7eab8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc5087b8194fabbd1198c56aa79867fdc3af2c952c548882df63be312c9c9ad2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出行 0x12c；随后 *(byte*)(*(int*)(this+4)+0x3c) |= 1。"
     },
     {
       "address": "0x2cad0",
@@ -9373,9 +9483,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::callChangeCheckCPCallState",
       "relative_path": "functions/0x2ccb4.c",
-      "sha256": "f4f92d88a6fa344d2d79207c1e9c0afe55e2a704d6285834127ad47d100625b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "807fd4c4064767d4aba10ac310baf10d6a2f5ac48861820a240209a669fff336",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (this[0xc6]!=0) 读取 local_24=*(int*)(this+0xb4)；==1 调 CallRequestInfoSignal(this)，==3 调 ShowCallRequestInfo_DialogInVisibleSignal(this)，其余仅打印日志。"
     },
     {
       "address": "0x2ced4",
@@ -9384,9 +9495,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::scoOnCheckCPCallState",
       "relative_path": "functions/0x2ced4.c",
-      "sha256": "6fa30cb64a61c404042d7cea17a92db15597d944de7c49ea9ea6e77d63dd24c3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b07728f4667c2fa9839d9bd8e014770cb3c4abcfc0af122e77593b2e11d1658",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出行 0x1f8 与 \"It is in CP call.So bt phone audio is set to phone.\"；随后 btPhoneToggleHandsfree((_BTAddr*)this)。"
     },
     {
       "address": "0x2cfc4",
@@ -9415,9 +9527,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::alTakebtAudioSource",
       "relative_path": "functions/0x2d218.c",
-      "sha256": "183dfe32f63381175cc626e05593693ac0eb943d780fe2f28d07067cafc19ff2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ffb7366212c164abba72aea2ec428ef016f067cf299a6f7fc7c12075cb2376e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar2=getBtAduioTakeState(this)；为 0 时调用 (**(code**)(**(int**)(this+0x10)+0x10))()；返回 0 打印 \"bt Audio resource take failed.\"，非 0 调用 setBtAudio(this,true)。"
     },
     {
       "address": "0x2d348",
@@ -9426,9 +9539,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioUntakeSource",
       "relative_path": "functions/0x2d348.c",
-      "sha256": "c86f6d438c8e8bb26a9f3da5ad2681c023133ba747b0591d2def97ff13ca5509",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4c32df16fd7e12abaccba74eb68f19e4f087c839006730e8676b36c0b8d17902",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 ((byte)this[0x3c]<<0x1f)<0 且 *(this+0x28) 虚表 +0x14 返回非 0，则 this[0x3c]&=0xfe；getBtAduioTakeState 非 0 时 enableBtAudio(this,false)，再调 *(this+0x10) 虚表 +0x14，成功 setBtAduioTakeState(this,false)，失败打印 \"bt Audio resource untake failed.\"。"
     },
     {
       "address": "0x2d49c",
@@ -9437,9 +9551,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btAudioTakeSource",
       "relative_path": "functions/0x2d49c.c",
-      "sha256": "3bd5471f1031a13b5b40a3e5b05836c97e36ef6cabbe1922910a6d925d3be9b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09952cd6d134f9942e83d67925397fff5c1fb4a3035cd3f749214f73d0271e8f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "getBtAduioTakeState(this)==0 时调 (**(code**)(**(int**)(this+0x10)+0x10))()；非 0 执行 enableBtAudio(this,true) 与 setBtAduioTakeState(this,true)；返回 0 打印 \"btmusic get audio source error!\"，已持有打印 \"btmusic audio source already been token!\"。"
     },
     {
       "address": "0x2d650",
@@ -9468,9 +9583,10 @@
       "mode": "Thumb",
       "qualified_name": "AutoPrint::point",
       "relative_path": "functions/0x2de70.c",
-      "sha256": "abc1496aa1da506ec21af3ff958a8f9cff2c912bb85bf08b6c44bf36ada30d12",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "35ac4483e5e227d975a8258155393f84ce693b43ad446d7994ba0726db0d38a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 *(RefCount**)this 与 *(RefCount**)(this+4)，分别 RefCount::ref 后 QString::toLocal8Bit()；QDebug::operator<< 输出转码字节串、\"[Debug]\"、\"[--RUN--]\"、\"line:\"、param_1；末尾析构 QByteArray/QString/QDebug。"
     },
     {
       "address": "0x2df78",
@@ -9489,9 +9605,10 @@
       "mode": "Thumb",
       "qualified_name": "BtPhoneTransferProgram::unborrowed",
       "relative_path": "functions/0x2e054.c",
-      "sha256": "833ad3696b7357c0f4ef04621d65785986dd3e66b7225fc6e3fa6058ea7e358b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a62cad2128567498fd4daca3b704b4e7d9db6c39bf9d85a2b71c1a749a1ffd03",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AutoPrint::AutoPrint(aAStack_10,\"bluetoothmodule.cpp\",\"unborrowed\")；AutoPrint::point(aAStack_10,0x7e)；AutoPrint::~AutoPrint。"
     },
     {
       "address": "0x2e08c",
@@ -9500,9 +9617,10 @@
       "mode": "Thumb",
       "qualified_name": "BtPhoneTransferProgram::untaked",
       "relative_path": "functions/0x2e08c.c",
-      "sha256": "efbbd4b641d0b4fd9ff8f9fc94ede4f391438e1de8d5b1a4d9949502c8aa5b0f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab26674d40a496931b6a7f06ee7acfdbef49e39cd4edc74f4a7e2d4bb9b87c3d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AutoPrint::AutoPrint(...,\"bluetoothmodule.cpp\",\"untaked\")；AutoPrint::point(...,0x6e)；AutoPrint::~AutoPrint。"
     },
     {
       "address": "0x2e0c4",
@@ -9511,9 +9629,10 @@
       "mode": "Thumb",
       "qualified_name": "BtPhoneTransferProgram::action",
       "relative_path": "functions/0x2e0c4.c",
-      "sha256": "5ee69fcea74d99f3497f8225d9c9fd00f758a6ddf2cfe73383b44f33e694008d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "566c9fde4c7ed5cba4b51a381d0c858239bca713dcb7efc089988fd354a3eabb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AutoPrint::AutoPrint(...,\"bluetoothmodule.cpp\",\"action\")；AutoPrint::point(...,0x84)；AutoPrint::~AutoPrint。"
     },
     {
       "address": "0x2e0fc",
@@ -9522,9 +9641,10 @@
       "mode": "Thumb",
       "qualified_name": "BtUiTransferProgram::untaked",
       "relative_path": "functions/0x2e0fc.c",
-      "sha256": "bf3283924572130896cba73030f5249107fe187f836907f5486e1b92ce3a8cf5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e107ee39815a9e55267a74a2826253f99034ada0918554d3becb57ecf0d24c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AutoPrint::AutoPrint(...,\"bluetoothmodule.cpp\",\"untaked\")；AutoPrint::point(...,0xe7)；AutoPrint::~AutoPrint。"
     },
     {
       "address": "0x2e134",
@@ -9533,9 +9653,10 @@
       "mode": "Thumb",
       "qualified_name": "BtUiTransferProgram::action",
       "relative_path": "functions/0x2e134.c",
-      "sha256": "3fabd39105d3ce900113c4f6b40c3fefe90c2f4b7e06ba1ca6e7e822b45c8f03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1aa43081686535c71c75c6757b63aa3623c9cdc1bae1d1cedb5b88d2afc77efb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AutoPrint::AutoPrint(...,\"bluetoothmodule.cpp\",\"action\")；AutoPrint::point(...,0x100)；AutoPrint::~AutoPrint。"
     },
     {
       "address": "0x2e16c",
@@ -9544,9 +9665,10 @@
       "mode": "Thumb",
       "qualified_name": "BtAudioTransferProgram::untaked",
       "relative_path": "functions/0x2e16c.c",
-      "sha256": "77152ec73b3a032ef9f1b98b1ada4dbb022c6db370aff6fe77a531045aeceb51",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a769e34e1ea4c5a1753d2c54117cc1530b516a46c74c4725268307dabf83581d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AutoPrint::AutoPrint(...,\"bluetoothmodule.cpp\",\"untaked\")；AutoPrint::point(...,0x96)；AutoPrint::~AutoPrint。"
     },
     {
       "address": "0x2e1a4",
@@ -9555,9 +9677,10 @@
       "mode": "Thumb",
       "qualified_name": "BtAudioTransferProgram::taked",
       "relative_path": "functions/0x2e1a4.c",
-      "sha256": "dfa56ac9e5219e8e7effe200f5bf2c3562e257510e7d17972fbe3fd512e6cc5f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "662ddd9441a56abea6a617117ef43bee9ef25832f133ef52db79323fd2913672",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AutoPrint::point(0x8f)；调用 BlueToothModule::setBtAudio(*(BlueToothModule**)(in_r0+4),false)；AutoPrint 析构。"
     },
     {
       "address": "0x2e1e4",
@@ -9566,9 +9689,10 @@
       "mode": "Thumb",
       "qualified_name": "BtAudioTransferProgram::action",
       "relative_path": "functions/0x2e1e4.c",
-      "sha256": "8eebbe79d04d7bc1cbe874b03edd137fde7e5f44a0e7c3dc7098dc62c38c7023",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33bcbb1987b2206f43954cf02c4e7d22bee810f794adf07afdd890390d30db88",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AutoPrint::AutoPrint(...,\"bluetoothmodule.cpp\",\"action\")；AutoPrint::point(...,0xaa)；AutoPrint::~AutoPrint。"
     },
     {
       "address": "0x2e21c",
@@ -9627,9 +9751,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::ShowCallRequestInfo_CPResourceReady",
       "relative_path": "functions/0x2e354.c",
-      "sha256": "e1d2a49516740ffe5666b15f14f9a920fc6f3f734b7c88cb244f30622ba9f910",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "65e8e1209d4361eb0e964b40967f9ce3066ef939ca52aa22527885d38f29954d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AutoPrint::point 行 0x9de（非来电）/0x9e3（CP 通话中）；条件满足时调用 btPhoneAcceptCall(in_r0)。"
     },
     {
       "address": "0x2e3b0",
@@ -9648,9 +9773,10 @@
       "mode": "Thumb",
       "qualified_name": "BtPhoneTransferProgram::borrowed",
       "relative_path": "functions/0x2e43c.c",
-      "sha256": "dc3387901b7450fea5553dd5c6207beba7ab93be8ac677d0f7332844b50747e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b54ad16c2288283b9f8b51bf53f0ca456b71696b762c837e1ad509d303a2837",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 \"bt phone source[phoneCallAudioSource] is borrowed...\"；执行 *(byte*)(*(int*)(this+4)+0x3c) &= 0xfb；AutoPrint 行 0x74/0x76。"
     },
     {
       "address": "0x2e4e8",
@@ -9659,9 +9785,10 @@
       "mode": "Thumb",
       "qualified_name": "BtPhoneTransferProgram::taked",
       "relative_path": "functions/0x2e4e8.c",
-      "sha256": "6ca016e3d0dd618949f1bac118411793e8054cf9657802dac4c091e294e6d233",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b49ed4d59b671c3b3eb896050f75a814e38287d03ed960310b0be7af2d09a8d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 \"bt phone source[phoneCallAudioSource] is taked...\"；执行 *(byte*)(*(int*)(this+4)+0x3c) &= 0xfb；AutoPrint 行 100/0x66。"
     },
     {
       "address": "0x2e594",
@@ -9670,9 +9797,10 @@
       "mode": "Thumb",
       "qualified_name": "BtUiTransferProgram::unborrowed",
       "relative_path": "functions/0x2e594.c",
-      "sha256": "3b525bf15a29d2e625127d4a18470490e10a71919c54ff40533776a9b2c982e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e49c5e7eb5f9783a944c384bc90a41f43b829176148bc82538d51ad31647cd50",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 \"bt phone source[phoneCallUiSource] is unborrowed...\"；执行 *(byte*)(*(int*)(this+4)+0x3c) |= 8；AutoPrint 行 0xf6/0xf8。"
     },
     {
       "address": "0x2e640",
@@ -9681,9 +9809,10 @@
       "mode": "Thumb",
       "qualified_name": "BtUiTransferProgram::borrowed",
       "relative_path": "functions/0x2e640.c",
-      "sha256": "4cfe055ebab2322bdf5d38ab2d1e72bf7bad7d4b1fd6f2c60650e754ae93169f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cacdd99e576bc3f0e1ebdc6afec8ad9cffc4ad439df4aa1e5b1f40d95e0ce92",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 \"bt phone source[phoneCallUiSource] is borrowed...\"；执行 *(byte*)(*(int*)(this+4)+0x3c) &= 0xf7；AutoPrint 行 0xed/0xef。"
     },
     {
       "address": "0x2e6ec",
@@ -9692,9 +9821,10 @@
       "mode": "Thumb",
       "qualified_name": "BtUiTransferProgram::taked",
       "relative_path": "functions/0x2e6ec.c",
-      "sha256": "91c9120cae180d670183a7b301efca9f90775edaf5e99d77c3eddb8d4baceaf9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd867b59b76ba5022855b455c1fb6c9b7b79761755a4e33014904783747a5a84",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 \"bt phone source[phoneCallUiSource] is taked...\"；执行 *(byte*)(*(int*)(this+4)+0x3c) &= 0xf7；AutoPrint 行 0xdd/0xdf。"
     },
     {
       "address": "0x2e798",
@@ -9703,9 +9833,10 @@
       "mode": "Thumb",
       "qualified_name": "BtAudioTransferProgram::unborrowed",
       "relative_path": "functions/0x2e798.c",
-      "sha256": "493857f82463f3b2f059d18de78bb6decb6da4683eb3068ad549b897b7edfa92",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d9d11cec00ed2ead48bd95ea97e77e62bee97e8f6ec7612f658147dc1d1b41e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 \"bt audio source is unborrowed...\"；BlueToothModule::setBtAudio(*(BlueToothModule**)(this+4),true)；AutoPrint 行 0xa3/0xa4。"
     },
     {
       "address": "0x2e840",
@@ -9714,9 +9845,10 @@
       "mode": "Thumb",
       "qualified_name": "BtAudioTransferProgram::borrowed",
       "relative_path": "functions/0x2e840.c",
-      "sha256": "074eaaf9139e32ef6e74730e03a93f1e53919cfbe79dffad2def88dc5757aa36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b0471cda80f93c4044e213253051329ae595a6fe72906788aab0649bae8da2d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 \"bt audio source is borrowed...\"；BlueToothModule::setBtAudio(*(BlueToothModule**)(this+4),false)；AutoPrint 行 0x9b/0x9d。"
     },
     {
       "address": "0x2e8e8",
@@ -9725,9 +9857,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::initial",
       "relative_path": "functions/0x2e8e8.c",
-      "sha256": "ac5b82557a0402379d4e47bc65301e3ff95fb9f9993a9cda33360fc36b372801",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f52d4f8776e9b37cc8fe04e1f74c84ec0f299e06dc0aa3caee4b63971d71f6e6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "operator_new(0x9c)+BlueToothModuleImpl::BlueToothModuleImpl；包装 ExternalRefCountWithCustomDeleter<BlueToothModuleImpl>::deleter 后存 this+0x5c/+0x60；设 BlueToothModuleImpl::btmodule=this；调 initPhoneHistoryData/initPhoneBookData/initBtMusicData/initBtPhoneData、BlueToothModuleImplinit；this[0xbc]=0、this[0xc4]=0、清空 this+0x44 QList；connectSlots()；QObject::startTimer(this,1000,1) 存 this+0xc0；返回 0。"
     },
     {
       "address": "0x2ea94",
@@ -9736,9 +9869,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModulePlugin::startup",
       "relative_path": "functions/0x2ea94.c",
-      "sha256": "5d5a67e3dc76be794d3a4b7ecd83265e9aceda8ecbd9859c99f0fed00ca33451",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "268556006f184e7b2320654142b4d14410a2be413802638a213e30bc64b742fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (*(BlueToothModule**)(this+0x10)==0) return 0xffffffff；否则 new BlueToothModuleImpl(0x9c)、设置共享指针到 this_01+0x5c/+0x60、btmodule=this_01、initPhoneHistoryData/initPhoneBookData/initBtMusicData/initBtPhoneData、BlueToothModuleImplinit、清 this_01+0x44、connectSlots()、startTimer(this_01,1000,1) 存 +0xc0；返回 0。"
     },
     {
       "address": "0x2eaa4",
@@ -9747,9 +9881,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btConnectProfileHfp",
       "relative_path": "functions/0x2eaa4.c",
-      "sha256": "5711fe922cd90fa44829252eb319a465d633ce5a2811d0ef192ef8f3daa802d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "326236c239cef64449163dcfdef8f184abd85b466a8b27698e025b2ff902b88d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "btGetRemoteDeviceState((_BTAddr*)this)；为 0 时 debug \"Dev hasn't bonded!\" 并返回 1；否则 BlueToothModuleImpl::BTIMPL_Connect_Profile_Hfp(*(this+0x5c),param_1)。"
     },
     {
       "address": "0x2eb30",
@@ -9758,9 +9893,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btConnectProfilePbap",
       "relative_path": "functions/0x2eb30.c",
-      "sha256": "ac53463ed0d78de943866eced693c71602f8f7c176d23ad92bca6b9953693a37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3742d234496947fd603549e42d2cb7a78daa8d8792e93f77f98f7ab05f8d61f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "btGetRemoteDeviceState((_BTAddr*)this)==0 时 debug \"Dev hasn't bonded!\" 返回 1；否则 BlueToothModuleImpl::BTIMPL_Connect_Profile_Pbapc(*(this+0x5c),param_1)。"
     },
     {
       "address": "0x2ebbc",
@@ -9769,9 +9905,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btConnectProfileA2dp",
       "relative_path": "functions/0x2ebbc.c",
-      "sha256": "1899ad7a86a5156d0b4ca5e8f4b7b20324739718d88f050857f33c76440dc5d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52d3fb19c72c923315ac6f3910a2c44b1711cba47358d449c4ea43f022a6d746",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "btGetRemoteDeviceState((_BTAddr*)this)==0 时 debug \"Dev hasn't bonded!\" 返回 1；否则 BlueToothModuleImpl::BTIMPL_Connect_Profile_A2dpsnk(*(this+0x5c),param_1)。"
     },
     {
       "address": "0x2ec48",
@@ -9780,9 +9917,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btConnectProfileSpp",
       "relative_path": "functions/0x2ec48.c",
-      "sha256": "067dd301967547b41af6e8caf5f7255adc55db2851c248d81451822b0d2026e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5fad84be3e8f28a0618a43aae6152c9c47188f4abfa1feda068a5a18d8736d2c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "btGetRemoteDeviceState((_BTAddr*)this)==0 时 debug \"Dev hasn't bonded!\" 返回 1；否则 BlueToothModuleImpl::BTIMPL_Connect_Profile_Spp(*(this+0x5c),param_1)。"
     },
     {
       "address": "0x2ecd4",
@@ -9791,9 +9929,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btConnectProfileHid",
       "relative_path": "functions/0x2ecd4.c",
-      "sha256": "28e2b93be632843f7f27f3d5b6c1d7d2f6b712faf43d6b1c148a2b8087a0ca4d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b8ef6563d9ed5ceeb398f4d4212fecf4d1d10ebb226b40768a3aba8d6decf20",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "btGetRemoteDeviceState((_BTAddr*)this)==0 时 debug \"Dev hasn't bonded!\" 返回 1；否则 BlueToothModuleImpl::BTIMPL_Connect_Profile_Hid(*(this+0x5c),param_1)。"
     },
     {
       "address": "0x2ed60",
@@ -9822,9 +9961,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetLocalAddr",
       "relative_path": "functions/0x2f1c0.c",
-      "sha256": "0b3701ccaa2041fef3bddfdb7923b6861ca0bb7ec3221de27dd89f54dff0498a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4052433d45a4d32016645b0a942d08228117b2820aebfe31d69b1bfae3e66f01",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 \"not support anymore,please call \\\"btGetLocalAddress()\\\" to get bt address!\"；函数直接 return 0。"
     },
     {
       "address": "0x2f234",
@@ -9833,9 +9973,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetLocalAddress",
       "relative_path": "functions/0x2f234.c",
-      "sha256": "7faf167580342e0216676b7a7b0e9dfb4e4251608f82d2356f4551f7a0f44127",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6e6ce9075ba3304a100d739078b254abb46f6f2d4a8e186788a4aae6b5a3845",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (*(int*)(*(int*)param_1+4)<6) 打错误 \"btGetLocalAddress need more memory...\"；否则 iVar2=BTIMPL_GetLocalAddr(*(this+0x5c),stack_addr)，为 0 时 QByteArray::data 复制 6 字节并打 \"btGetLocalAddress success.\"，非 0 时 QByteArray::fill(0) 并打 fail。"
     },
     {
       "address": "0x2f480",
@@ -9844,9 +9985,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetRemoteHidAddress",
       "relative_path": "functions/0x2f480.c",
-      "sha256": "3df316ffc44cb65fe47c96777895dd787f4321e891dbcba819e3d5f17b409c98",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a17d4eed3614b81667cb55899012a121796e2706cae2ba5ba300a787d257082",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "piVar2=BTIMPL_GetBondedDeviceList(*(this+0x5c))；for iVar6<*piVar2 时 pvVar8=iVar6*0x28+iVar5，调用 BTIMPL_GetHidConnectionState，==2 时 break；命中则把设备地址复制给 param_1 并打 success，否则 6 字节清零并打 fail。"
     },
     {
       "address": "0x2f63c",
@@ -9865,9 +10007,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btPhoneMuteMic",
       "relative_path": "functions/0x2f8b0.c",
-      "sha256": "932852e192bf97557e0ae5996a5eaa8e6a19fffc9ba4ff0abf57f4c34f9205e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca0ebe6e3b1fa328533f7457bfcc2e73baa3cf60ff63d0d9ffb3dbf9f95c1881",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AudioControl::getInstance()==0 时打 \"audioCtrl is null\" 返回 1；否则 BTPhoneIMPL_muteMic(*(this+0x5c),param_1)；param_1 为 true 时 AudioControl::getInputgain(iVar1,5,&DAT_00069dbc,&DAT_00069dc0) 后把增益设为 0xc1c80000，false 时使用 DAT_00069dbc/DAT_00069dc0；调用 AudioControl::setInputgain(...,iVar1,5)，返回 0。"
     },
     {
       "address": "0x2f9a0",
@@ -9936,9 +10079,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btSetCPDenyConnection",
       "relative_path": "functions/0x2ffc0.c",
-      "sha256": "5473111b19ba54f0c44a9931c9ed3a0fd864c099d0c5e116210f2c2472136ac9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55aa05f6b856447bc1f498f9f760ab6d1d26a32c136298b259af2f8043e6ed00",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "IsBtServiceEable(this)==0 时 this[0x3d]=1；否则 local_24/local_20 置 0xffffffff，调用 BTIMPL_SetDenyConnection(*(this+0x5c),&local_24,7,true) 与 BTIMPL_StopAutoConnection()。"
     },
     {
       "address": "0x300e4",
@@ -9957,9 +10101,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btClearCPDenyConnection",
       "relative_path": "functions/0x303f8.c",
-      "sha256": "388c1ca5ff01454883e24e99b46d959e6f29c7e2672c67c75ce60eb9145c8435",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7eee3ac1b5ba7f9d5f4c250377a4471ee090d8235659ceeac982c84c4d16f375",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "local_24=0xffffffff、local_20 高半字 0xffff 构造全 ff 地址；调用 BTIMPL_ClearDenyConnection(*(this+0x5c),&local_24)；this[0x3d]=0。"
     },
     {
       "address": "0x304ac",
@@ -9978,9 +10123,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetPhoneCallStatus",
       "relative_path": "functions/0x3075c.c",
-      "sha256": "efec75ff105282ba566e5d83bc4c903ad322e6a6c47f2b9ddcfc0ccc57dbc247",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "16930830fbc3db840c686f1634b7fc0d907d6f64a15ed405f08845c692a756ad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 btGetPhoneCallStatus run(行 0x770)；随后 btSendPhoneCallStatus(SUB41(this,0))。"
     },
     {
       "address": "0x30800",
@@ -9989,9 +10135,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::CPAAGetLocalAddress",
       "relative_path": "functions/0x30800.c",
-      "sha256": "fdd56a6f8d0add21dbe43b96c8f897e441c3369101bb46ccfd121505f6837a11",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a45f47215f47325788308696f1a65b9626ec1999744672dee2da2cbabeb0cfe5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "p_Var2=operator_new(6)；btGetLocalAddress(this,p_Var2) 返回 0 时构造 QByteArray(&local_30,p_Var2,6)、ref 计数并 btSendLocalAddress(this,&local_2c)，随后析构；失败打 \"Fail!!!\"；末尾 operator_delete(p_Var2)。"
     },
     {
       "address": "0x3099c",
@@ -10010,9 +10157,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btCheckHidConnected",
       "relative_path": "functions/0x30a74.c",
-      "sha256": "43c27eec6def46de3faecf9a61eebbbcb91da82b95cc5e4dedf23b9279a755fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "85183d0323f322f79adb8594fcc46bde0b3f844cb82d98e7c42b6c4177ce4b32",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QByteArray::data(param_2)；btGetHidConnectionState((_BTAddr*)this)；btSendHidConnected(SUB41(this,0))；前有 btCheckHidConnected run 日志（行 0x7a6）。"
     },
     {
       "address": "0x30b24",
@@ -10031,9 +10179,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::SetAutoConfirmState",
       "relative_path": "functions/0x30d2c.c",
-      "sha256": "34077afc88bf00dd9029f77fe4c10a2151577d1ebc66a2cee4200d363942dff8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8b584963664c2a2f4767ce922abc1f1b4b753077828d670dd5ec31a3bc2a13a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 \"BlueToothModule::SetAutoConfirmState! \" 与 param_1；执行 this[0xc5]=(BlueToothModule)param_1。"
     },
     {
       "address": "0x30dac",
@@ -10052,9 +10201,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::AAisActivated",
       "relative_path": "functions/0x30e48.c",
-      "sha256": "d7715758695e2ad2df89c2a1b4e2104aa1ef6c381620b473bff1aa2fb7ce5d1a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f3ec8cbe419325f8da54b3871c9cfeec707ff5826da63bcfeed4e2d076bf3df2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 AAisActivated run；SetAutoConfirmState(this,!param_1)。"
     },
     {
       "address": "0x30eec",
@@ -10063,9 +10213,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btEcSendAddress",
       "relative_path": "functions/0x30eec.c",
-      "sha256": "a4994ee897b09109e5c51028b12dc6c10f592285bd4c57467d9aa6ac7f9b22f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8a83f8057558c1381696c1a8b563e5fac2486dd52e4b7701868c9dd57a9f40ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 btEcSendAddress run；*(undefined4*)(param_1+200)=param_2；*(undefined2*)(param_1+0xcc)=param_3。"
     },
     {
       "address": "0x30f90",
@@ -10074,9 +10225,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::getEcPhoneAddress",
       "relative_path": "functions/0x30f90.c",
-      "sha256": "adc67d321d7e5abf279db682d372d93007f4100392f9c2263bb633a6ab931539",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee4a9b47116f8f265760e95717b3e7c5c810e92987e0b79535de5acb129336b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 getEcPhoneAddress run；uVar1=*(undefined2*)(in_r1+0xcc)，*in_r0=*(undefined4*)(in_r1+200)，*(undefined2*)(in_r0+1)=uVar1。"
     },
     {
       "address": "0x31034",
@@ -10225,9 +10377,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::btGetLocalConnectStatus",
       "relative_path": "functions/0x32510.c",
-      "sha256": "16374eab84d1c13ba4673741e77e0cf0f6f7339c6fba9dece9df9f6e321266d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "62490a6c3d2954518c1c884dc8635d5a45d783b211d4aee1398d5e235dc3f935",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "5 次 QMessageLogger::debug 分别输出 *(this+0x34)+0xc 字符串、+4、+0、+8、+0x12；函数返回 *(undefined4*)(this+0x34)。"
     },
     {
       "address": "0x327b4",
@@ -10256,9 +10409,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::allowAudioDspLater",
       "relative_path": "functions/0x32a30.c",
-      "sha256": "4632f3642b662e9576c7d786f1974e9b5b9df5a3782f3af82b6341f66c9e29cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4b79c08f7a535703abd9a15121a739c0d87e4c5e3b455129c38a05a14eaaf4f4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "uVar2=AudioControl::getInstance()；if (this[0x3f]!=0) { AudioControl::setOutputSource(uVar2,0,\"S+BtMusic_APP\")；iVar3=BlueToothModuleImpl::BTIMPL_AllowAudioDsp()；iVar3==0 时 this[0x3f]=0，否则 debug \" AllowAudioDsp failed.\" }。"
     },
     {
       "address": "0x32b48",
@@ -10267,9 +10421,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::ShowCallRequestInfo_okbtnClicked",
       "relative_path": "functions/0x32b48.c",
-      "sha256": "6537a9a7fd7d188e22a538049b35fced80272ca91c50d7db81a11e4a055202bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "19fe0a252d113b9059ed1d5a6eebc68ab723013ce8e4b6a58c7eb7c9db31dddb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "IsBtServiceEable(this)==0 打 \"IsBtServiceEable is false.\"；==1 时 QObject::connect(this,\"2setCPCallStateSignal(void)\",this,\"1ShowCallRequestInfo_CPResourceReady(void)\",0)；==3 时 btPhoneHangupCall((_BTAddr*)this)。"
     },
     {
       "address": "0x32c4c",
@@ -10278,9 +10433,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::ShowCallRequestInfo_nobtnClicked",
       "relative_path": "functions/0x32c4c.c",
-      "sha256": "ae49da5420824342783472092e0e16951291d96e5cc7569a9a774280b73117a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0621ac00e9319353e70f0bff9a9166b3cc20a986a0f70b9040c466a5e745ea60",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "IsBtServiceEable(this)==0 打 \"IsBtServiceEable is false.\"；else if (*(int*)(this+0xb4)==1) btPhoneRejectCall((_BTAddr*)this)。"
     },
     {
       "address": "0x32d24",
@@ -10299,9 +10455,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::ruleTriggerPhoneNewCall",
       "relative_path": "functions/0x32e54.c",
-      "sha256": "d3addea24ae72fde85d784febabc761c933987e2b9cb8e67907df6d5afc61716",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4489acd55fd46e7bf7d49f398b92831476de5bdb42ba34377e24246794503ad2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString(\"bluetooth\")；new ImplicitSource(0x14,&name,1,3,empty_shared)；QSharedPointer<ImplicitSource>::reset；ImplicitRuleTrigger::self() 后调用 *(code*)*local_2c(local_2c,&source)；析构临时共享指针，返回 0。"
     },
     {
       "address": "0x32f70",
@@ -10310,9 +10467,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::getPhoneSource",
       "relative_path": "functions/0x32f70.c",
-      "sha256": "555a67919d13092ee3333a902858c156176ee4c770ab53ba67611cf79f74a0f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf8598eb2846ad5c965191e09d14021b7660fa5c2d5ae8a02d579823dd1afd85",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this[0xc6]==0 分支：若 this[0xbc]==0 且 bit3 未置位，调 (**(code**)(**(int**)(this+0x18)+0x18))()，非 0 时 this[0x3c]|=8 并 ruleTriggerPhoneNewCall()；若 bit2 未置位，调 (**(code**)(**(int**)(this+8)+0x18))()，非 0 时 this[0x3c]|=4；若 (this+0xb4-2U<2) 或 *(this+0xb8)==0x501 则 enableBtHfp(this,true)，否则 0xb4==1 时 enableBtRingtone(this,true)。"
     },
     {
       "address": "0x332f0",
@@ -10321,9 +10479,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::SetAAState",
       "relative_path": "functions/0x332f0.c",
-      "sha256": "1032757562096942bee91fd5536d76e93e3030680c86708b81887987ed50e729",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d21bcabb5f494cb31b4310741cd8b82d6836751fbda9fade5debe1185a2f1274",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this[0xbc]=param_1；if (!param_1) { iVar2=0；if (*(int*)(this+0xb4)!=0 && *(int*)(this+0xb4)!=5) iVar2=(**(code**)(**(int**)(this+0x18)+0x18))()；debug \"btcalluiHolder->borrow\"；iVar2!=0 时 this[0x3c]|=8 并 ruleTriggerPhoneNewCall() }。"
     },
     {
       "address": "0x33400",
@@ -10332,9 +10491,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::ruleTriggerPhoneCallEnd",
       "relative_path": "functions/0x33400.c",
-      "sha256": "6505b7492fde3d3ca23d19809c93050b8d43f5102b7ec2d32ae0451f82d49fbc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "923e74e67e4b88916827071bb802ed7c4f71ffa1751d1ad86e814f87b6d7d0e9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString(\"bluetooth\")；new ImplicitSource(0x14,&name,2,4,empty_shared)；QSharedPointer<ImplicitSource>::reset；ImplicitRuleTrigger::self() 后调用虚方法；返回 0。"
     },
     {
       "address": "0x3351c",
@@ -10343,9 +10503,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::releasePhoneSource",
       "relative_path": "functions/0x3351c.c",
-      "sha256": "b593997a00915f49ed3114f44aeaad42db7648cf744d0a6bae3fa079ef125d33",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07647c08c2dce3e17a1e0807a5e3ba2f33133c357cb1d53310db4f6d3f12e32f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 this[0xc6]!=0 且 (*(int*)(this+0xb4)==0) 则 ShowCallRequestInfo_DialogInVisibleSignal(this) 并 return；若 bit3 置位且 0xb4 为 0/5，调 (**(code**)(**(int**)(this+0x18)+0x1c))()，非 0 时 this[0x3c]&=0xf7 并 ruleTriggerPhoneCallEnd()；随后 if (bit2 置位) enableBtRingtone(false)+enableBtHfp(false)、调 (**(code**)(**(int**)(this+8)+0x1c))()，非 0 时 this[0x3c]&=0xfb；若 *(int*)(*(int*)(this+0x34)+4)!=0 则 btAudioTakeSource(this)。"
     },
     {
       "address": "0x339bc",
@@ -10354,9 +10515,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::ruleTriggerA2dpConnect",
       "relative_path": "functions/0x339bc.c",
-      "sha256": "d86934d8cd4640f004d2c0a0299ea2ba54589d60d3042f5b6657223e0f7782bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae212a6161ae0763214b9ee7bbd9d2ff41bdc4e5e0027c643ff62605238fa388",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString(\"bluetooth\")；new ImplicitSource(0x14,&name,3,1,empty_shared)；QSharedPointer<ImplicitSource>::reset；ImplicitRuleTrigger::self() 虚调用；返回 0。"
     },
     {
       "address": "0x33ad8",
@@ -10365,9 +10527,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::ruleTriggerA2dpDisConnect",
       "relative_path": "functions/0x33ad8.c",
-      "sha256": "71ec9ed3ec27a48422fed13f9ad68df9e3756658d0e8cc7b99ef19ffbfd61e14",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d413faa61adc397ed92024ef4ad8c288f5feeab6448b747889c1f661d41d78ee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString(\"bluetooth\")；new ImplicitSource(0x14,&name,3,2,empty_shared)；QSharedPointer<ImplicitSource>::reset；ImplicitRuleTrigger::self() 虚调用；返回 0。"
     },
     {
       "address": "0x33bf4",
@@ -10376,9 +10539,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::ruleTriggerHfpConnect",
       "relative_path": "functions/0x33bf4.c",
-      "sha256": "9cd2bd96297592d2f2e98a904710f1487c33eae9934ce52c0cd5ffcf933fb14e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e8733e39f86082701bddc6b3e9fd9d5b9679504673ca9c5d2c15af707b3a91b5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString(\"bluetooth\")；new ImplicitSource(0x14,&name,3,5,empty_shared)；QSharedPointer<ImplicitSource>::reset；ImplicitRuleTrigger::self() 虚调用；返回 0。"
     },
     {
       "address": "0x33d10",
@@ -10387,9 +10551,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::ruleTriggerHfpDisConnect",
       "relative_path": "functions/0x33d10.c",
-      "sha256": "b7c813739ce079f83721b1cb69f6b93cd4e1ea3632bd88a9dca02f1ad520d340",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22119ae901e1f8461ab50100939f390b988a397d954a3943c0ccc8fad864e76b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString(\"bluetooth\")；new ImplicitSource(0x14,&name,3,6,empty_shared)；QSharedPointer<ImplicitSource>::reset；ImplicitRuleTrigger::self() 虚调用；返回 0。"
     },
     {
       "address": "0x33e2c",
@@ -10408,9 +10573,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModule::customEvent",
       "relative_path": "functions/0x341c0.c",
-      "sha256": "d5c867365db98c41351e7fd0439072286eff968101d8f98e09c64bc175c1042f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6fe177ac5b8b3adf5b29332381320771a66d120e12b51a93deeed487dba9e8f8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "debug 输出 (uint)*(ushort*)(param_1+8)；条件 (UserType==*(ushort*)(param_1+8) && SysEvent::getEventIdx()==0xf) 成立时调用 showBluetoohVisible_OKClicked(this) 与 SysEvent::setRetVal((int)param_1)。"
     },
     {
       "address": "0x34278",
@@ -10419,9 +10585,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModulePlugin::initial",
       "relative_path": "functions/0x34278.c",
-      "sha256": "8842c5b8d1024cd63720b7e2c486ca3f97a44351f6895bf2dadf5adea31466c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d95ca50cfa24d9aa7de957e613c3f7b18005aa4c903d1edb50164701cd4a0f96",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (*(int*)(this+0x10)==0) { this_00=operator_new(0xd0)；BlueToothModule::BlueToothModule(this_00)；包装 ExternalRefCountWithCustomDeleter<BlueToothModule>::deleter 到 this+0x10/+0x14；iVar3=-(uint)(*(int*)(this+0x10)==0) } else iVar3=0；返回 iVar3。"
     },
     {
       "address": "0x34364",
@@ -10430,9 +10597,10 @@
       "mode": "Thumb",
       "qualified_name": "BtAudioRearTransferProgram::action",
       "relative_path": "functions/0x34364.c",
-      "sha256": "b9c152f3cc5846ef18d0ddfcc9493523059fa68ab470ee0f3d0dfcf4f6163a0a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1fd61d58867b3c35dcd524b637079fa1bb18b9797db84d595e6560f6f448eb5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 [Error][bluetoothmodule] line:0x111 与 \"action\"。"
     },
     {
       "address": "0x343f4",
@@ -10441,9 +10609,10 @@
       "mode": "Thumb",
       "qualified_name": "BtScreenTransferProgram::action",
       "relative_path": "functions/0x343f4.c",
-      "sha256": "b20ae2fa48ccf24f0668a77aca059cd0b5c96a6d5da04462b4cc8e07c3c9817e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f3dc7f5d388911104ac4aed53476349439711b5e220c4b14e7c407e4e1ec47ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 [Error][bluetoothmodule] line:0xba 与 \"action\"。"
     },
     {
       "address": "0x34486",
@@ -10461,9 +10630,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<unsigned_long_long,std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>,std::_Select1st<std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>>,std::less<unsigned_long_long>,std::allocator<std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>>>::_M_erase",
       "relative_path": "functions/0x344de.c",
-      "sha256": "7ad610f7e3d70e3bdcba5c3543d3f6fb9500fcd9b85a2b9cf74a8237e3283a51",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3b25a138d9c706669982631a0eaac0cfc961c306df7bb34c31edcc50e00a132a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "while (param_1!=0) { _M_erase(this,*(node**)(param_1+0xc))；p_Var1=*(node**)(param_1+8)；std::__cxx11::string::_M_dispose()；operator_delete(param_1)；param_1=p_Var1 }。"
     },
     {
       "address": "0x34504",
@@ -10482,9 +10652,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<unsigned_long_long,std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>,std::_Select1st<std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>>,std::less<unsigned_long_long>,std::allocator<std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>>>::_M_copy<std::_Rb_tree<unsigned_long_long,std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>,std::_Select1st<std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>>,std::less<unsigned_long_long>,std::allocator<std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>>>::_Alloc_node>",
       "relative_path": "functions/0x34512.c",
-      "sha256": "77f80b473aa30b19382ae87dfe750ab5309983b0b71b7de9fae5baad75ffe5a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c26bb3221299665aa351cbeba5fb4653d9343f6f4f72f127a6cad11ce6c7f7e1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "p_Var1=FUN_00034486(param_1) 后写 *(p_Var1+4)=param_2；若 param_1+0xc 非空递归 _M_copy 并写回 +0xc；循环 iVar4=*(param_1+8) 沿左链为每节点 FUN_00034486 建节点、链接 p_Var5+8 与 p_Var3+4、递归复制其右子树；返回 p_Var1。"
     },
     {
       "address": "0x34584",
@@ -10523,9 +10694,10 @@
       "mode": "Thumb",
       "qualified_name": "DeviceListBluetooth::aaDisconnectAllProfileExceptRfcomm",
       "relative_path": "functions/0x346f4.c",
-      "sha256": "740b441752fbdc345a4a12e262e677b6e197135768a7ba74070c1a915279c1f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5c141d7044a1aee182b194875a7c532f8129cc0f4bb5b031f867fccec29ecc2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "piVar1=BlueToothModule::btGetBondedDevicelist()；对每个绑定设备 p_Var3=*(_BTAddr**)(in_r0+8) 分别 btGetHfpConnectionState/btGetA2dpConnectionState/btGetPbapConnectionState/btGetHidConnectionState，==2 时调 btDisConnectProfileHfp/A2dp/Pbap/Hid；设备地址先写入 operator_new(6) 的 p_Var2；末尾释放并 AutoPrint 析构。"
     },
     {
       "address": "0x347d0",
@@ -10565,9 +10737,10 @@
       "mode": "Thumb",
       "qualified_name": "DeviceListBluetooth::btServiceEventComingSlot",
       "relative_path": "functions/0x34e14.c",
-      "sha256": "1335f7b5f61998d7d46a96187220b4280b993f2c1146c9107edf845cc8cc3859",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c55e2c8c9b0fae7c32c8d9aef4ec7e79506c265405bba9b173e1188d054ed5a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "puVar2=(uint*)*param_2；若 !(1<*puVar2) 且 puVar2[3]==0x10 之外条件成立，则按 *puVar2 选 uVar1（2 或 0）并检查 *(char*)((int)puVar2+0xb)<0 置 bit0，调用 QByteArray::reallocData(param_2,puVar2[1]+1,uVar1)；if (param_3-5U<2) getPairedDevice(this)。"
     },
     {
       "address": "0x34e88",
@@ -10576,9 +10749,10 @@
       "mode": "Thumb",
       "qualified_name": "DeviceListBluetooth::btConnectStatesChangeSlot",
       "relative_path": "functions/0x34e88.c",
-      "sha256": "f3d7a86fe2a853b237ea192a313e0e7948075faff6e98eabec64dc2e9566c8cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "17f30c8f1b809ab39fded74785afefb1afe9166be5572fdcc893fc348e72077e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AutoPrint 记录；条件 (((param_4 | param_3) & 0xfffffffd)==0) 成立时调用 getPairedDevice(this)。"
     },
     {
       "address": "0x34ecc",
@@ -10587,9 +10761,10 @@
       "mode": "Thumb",
       "qualified_name": "DeviceListBluetooth::connectdevice",
       "relative_path": "functions/0x34ecc.c",
-      "sha256": "3d43762cec4b376446c98f51e3d50b7d319eeffe7bf9d68487646f2e65b12c74",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f10bdf57285d689fc8151db25c170e3b9e39bdb857d05b3ea29735167fe2d58",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "IsBtServiceEable(*(this+8))==0 打错误；否则按字节移位拼装 param_2/in_r3/in_stack 的 6 字节地址写入 this+0xc..0x10；isBtProfileDisconnectedExcept(this)==0 时 QObject::connect(*(this+8),\"2btConnectStatesChange(...)\",this,\"1btTryConnectDeviceSlot(...)\") 并 aaDisconnectAllProfileExceptRfcomm()，否则构造 0x18 字节 QByteArray 调 btTryConnectDeviceSlot(this,&ba,5,2)。"
     },
     {
       "address": "0x35068",
@@ -10598,9 +10773,10 @@
       "mode": "Thumb",
       "qualified_name": "DeviceListBluetooth::disconnectdevice",
       "relative_path": "functions/0x35068.c",
-      "sha256": "eb46ccca733370d6f08ef231b38411eed31d5162c640f25b6a64f969f87555a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "60e7a70f202d42e25b4fa31fb01eab3f3be6e86770481895892caa4070d4f35e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "IsBtServiceEable(*(iVar2+8))==0 打错误；否则按字节移位拼装地址到 &local_34；if (in_stack_00000000==0) btDisConnectProfileHfp(*(_BTAddr**)(iVar2+8))，else if ==2 btDisConnectProfileA2dp(*(BlueToothModule**)(iVar2+8),(_BTAddr*)&local_34)。"
     },
     {
       "address": "0x35188",
@@ -10752,8 +10928,18 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00035454）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x6c]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3540c–0x35418 对 [r4+4] 原子减一；0x3541e cmp r3,#1，相等时 0x35422 ldr r3,[r4]；0x35426 ldr r3,[r3,#8]；0x35428 blx r3；随后 0x35434–0x35440 对 [r4+8] 原子减一，相等时 0x3544e pop.w；0x35452 ldr r3,[r3,#0xc]；0x35454 bx r3。0x35454 是经对象虚表槽 +0xc 的 _M_release 间接尾跳，目标由对象动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3540c–0x35418 对 [r4+4] 原子减一；0x3541e cmp r3,#1，相等时 0x35422 ldr r3,[r4]；0x35426 ldr r3,[r3,#8]；0x35428 blx r3；随后 0x35434–0x35440 对 [r4+8] 原子减一，相等时 0x3544e pop.w；0x35452 ldr r3,[r3,#0xc]；0x35454 bx r3。0x35454 是经对象虚表槽 +0xc 的 _M_release 间接尾跳，目标由对象动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3540c–0x35418 对 [r4+4] 原子减一；0x3541e cmp r3,#1，相等时 0x35422 ldr r3,[r4]；0x35426 ldr r3,[r3,#8]；0x35428 blx r3；随后 0x35434–0x35440 对 [r4+8] 原子减一，相等时 0x3544e pop.w；0x35452 ldr r3,[r3,#0xc]；0x35454 bx r3。0x35454 是经对象虚表槽 +0xc 的 _M_release 间接尾跳，目标由对象动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Removing unreachable block (ram,0x00035456) */",
+        "/* WARNING: Removing unreachable block (ram,0x0003545e) */",
+        "/* WARNING: Could not recover jumptable at 0x00035454. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x35470",
@@ -10762,9 +10948,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<BtCallStatusConText,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x35470.c",
-      "sha256": "2cae14875a699c17acdcfbae83462a3cdcd3cabc51b8e7fcd4f82448f643dcd4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d1c43bb6e2cc2bb491e92cc3e06c63459c3b2355163e2d1cecdace7f575a7f1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "pvVar1=*(void**)(param_1+0xc)；if(pvVar1==0)return；若 *(void**)(pvVar1+4)!=0 调用 std::_Sp_counted_base<...>::_M_release；最后 operator_delete(pvVar1)。"
     },
     {
       "address": "0x3548c",
@@ -10813,9 +11000,10 @@
       "mode": "Thumb",
       "qualified_name": "BtCallIdleStatus::handle",
       "relative_path": "functions/0x35634.c",
-      "sha256": "3980221e8eaa9a0acd2676b5982c99976a1dd718533fcb5da1f396d37178fca5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "800b6f7ba4e5b9631c7f7ef976e792331b9723824330c995925cf40744566365",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AutoPrint 记录 btphonemodule.cpp/handle；if (in_r1==0) AutoPrint::point(0x141) else { BtPhoneModule::clearCallNumberList(); BtPhoneModule::clearCallTimeInfo(); }。"
     },
     {
       "address": "0x35680",
@@ -10834,9 +11022,10 @@
       "mode": "Thumb",
       "qualified_name": "BtPhoneModule::upDateCallNumber",
       "relative_path": "functions/0x356f4.c",
-      "sha256": "f6437f8e013f450ff2943261127a9aab569836681bc45be4b4d92fe91ad0d52c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ba5f527e48ffe3e8e706e8b316f724fa0edd80aa95b4d351f051a04ef7aaa83",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1==0) point 0x169；else 若 memcmp(this+0x20,this+0x130,0x80)==0 或 memcmp(this+0xa8,this+0x130,0x80)==0，则 memcpy(__s1,param_1,0x80)（__s1 为命中的槽）；未命中直接结束。"
     },
     {
       "address": "0x35784",
@@ -10845,9 +11034,10 @@
       "mode": "Thumb",
       "qualified_name": "BtPhoneModule::upDateCallstatus",
       "relative_path": "functions/0x35784.c",
-      "sha256": "9cbaedc2eef3eefe394f9d3d028571e8a0fcad48e56f3f03e1392171965b0f45",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc17381f192c14f809862e6a522de4c9de7233bc1e7b3b79329fca7c1994be4d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1==0) point 0x184；else if memcmp(this+0x20,param_1,0x80)==0 { point 0x18a；*(this+0xa0)=param_3 } else if memcmp(this+0xa8,param_1,0x80)==0 { point 0x190；*(this+0x128)=param_3 }。"
     },
     {
       "address": "0x35804",
@@ -10856,9 +11046,10 @@
       "mode": "Thumb",
       "qualified_name": "BtPhoneModule::upDateCallNumberAndStatus",
       "relative_path": "functions/0x35804.c",
-      "sha256": "aa11f9641dae4d648edda7950efbe4c7dc35e3dbdba89c3ec5cd83a9c3304ffc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e7b8ece3ed5ef577ae53d3f38d6ad44840d7a7f42eb321c944d9e585644eecc0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1==0) point 0x19e；else { if (findCallNumberList(this,param_1)==0) { point 0x1a7；upDateCallNumber(this,param_1); } else point 0x1a4；upDateCallstatus(this,param_1,param_3); }。"
     },
     {
       "address": "0x35878",
@@ -10867,9 +11058,10 @@
       "mode": "Thumb",
       "qualified_name": "BtPhoneModule::filterProgressMessage",
       "relative_path": "functions/0x35878.c",
-      "sha256": "7176b5bbabf5235845859c06b4ec520832d1b36639656182dc872549983c3cf0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "93857c87b7a8cb58f6262975109f262178c2ac7a09a7998922819679bd33e9ac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "puVar1=QByteArray::data(param_2)，取 *puVar1 与 *(undefined2*)(puVar1+1)；isFirstCall(this)==0 时 memset 号码缓冲并调 BlueToothModule::btPhoneGetProgressingCallNum(*(_BTAddr**)(this+8),&local_cc)，按 this+0x20/0xa8 与 *(this+0xa0)/*(this+0x128) 是否为 0x102/0x103 组合再调 btPhoneGetHoldCallNum 比对；命中分支打印 \"filter the progress message\" 并 this+0x18=0x100 返回 1；其余 this+0x14=0x104、this+0x18=0x100 返回 0；失败日志 \"... call fail.\"。"
     },
     {
       "address": "0x35ce4",
@@ -10878,9 +11070,10 @@
       "mode": "Thumb",
       "qualified_name": "BtCallInComingStatus::handle",
       "relative_path": "functions/0x35ce4.c",
-      "sha256": "e0334835a5887ab70d67e1e1814a10e59de7e0f4f66f187425563b5c69fbc7be",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "19cb42b9e32a9ab66ce003e5a560450b1006f167ae8426f8f9a4361e0a1e55c5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1==0) point 0xb0；else { local_90=0；memset(auStack_8c,0,0x7c)；iVar1=BlueToothModule::btPhoneGetIncomingCallNum(*(_BTAddr**)(param_1+8),(char*)(param_1+0xc))；==0 时 BtPhoneModule::upDateCallNumberAndStatus(param_1,&local_90,0x102)，否则打印 \"btPhoneGetIncomingCallNum call fail.\" }。"
     },
     {
       "address": "0x35dd0",
@@ -10889,9 +11082,10 @@
       "mode": "Thumb",
       "qualified_name": "BtCallOutGoingStatus::handle",
       "relative_path": "functions/0x35dd0.c",
-      "sha256": "36f08fa888dfe2b82ab749b19778b973cee3ff42a14a5d71c2fc96808141c131",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "46c9bcd0337ec714f0f9e87eb89c5754efe10f843417124b32169a8a9f61974b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1==0) point 0xc5；else { local_90=0；memset(auStack_8c,0,0x7c)；iVar1=BlueToothModule::btPhoneGetOutgoingCallNum(*(_BTAddr**)(param_1+8),(char*)(param_1+0xc))；==0 时 upDateCallNumberAndStatus(param_1,&local_90,0x103)，否则打印 \"btPhoneGetOutgoingCallNum call fail.\" }。"
     },
     {
       "address": "0x35ebc",
@@ -10900,9 +11094,10 @@
       "mode": "Thumb",
       "qualified_name": "BtCallProgressStatus::handle",
       "relative_path": "functions/0x35ebc.c",
-      "sha256": "83002ab07ee80457ce0063cef3fb287f61e413828339f4addc2e84c180633048",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "75a0a13755a9a00114d201e395b2d5d1540e560639fdd2481123cca8de115a31",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "local_a0 清零后调 btPhoneGetProgressingCallNum(*(_BTAddr**)(param_1+8),(char*)(param_1+0xc))；成功时若 isFirstCall(param_1)==0，分别 memcmp(param_1+0x20/local_a0) 与 (param_1+0xa8/local_a0)，不等则 memset 该槽并把对应状态 *(param_1+0xa0)/*(param_1+0x128) 置 0x101；最后 upDateCallNumberAndStatus(param_1,local_a0,0x104)；失败打 \"btPhoneGetProgressingCallNum call fail.\"。"
     },
     {
       "address": "0x36098",
@@ -10911,9 +11106,10 @@
       "mode": "Thumb",
       "qualified_name": "BtCallHoldStatus::handle",
       "relative_path": "functions/0x36098.c",
-      "sha256": "4f90a0c05e79452b988770fb98f2dfad3240f012061d1ccd0cd6f8d9cc4e9905",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8c5d5233fb628c19da37c3f9520331693a5ab3335379ee24e0c845f87e0b843a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "local_98 清零后调 btPhoneGetHoldCallNum(*(_BTAddr**)(param_1+8),(char*)(param_1+0xc))；成功时若 isFirstCall(param_1)==0，memcmp(param_1+0x20,&local_98,0x80) 与 (param_1+0xa8,&local_98,0x80)，不等则 memset 并把对应状态置 0x101；最后 upDateCallNumberAndStatus(param_1,&local_98,0x106)；失败打 \"btPhoneGetHoldCallNum call fail.\"。"
     },
     {
       "address": "0x361f4",
@@ -10922,9 +11118,10 @@
       "mode": "Thumb",
       "qualified_name": "BtCallPartialHoldStatus::handle",
       "relative_path": "functions/0x361f4.c",
-      "sha256": "18226aa54ded85618d85500d1b4ed495030a38dfcf9e1a8ac49a6a4b9cef7ca1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1873960cd35c28b4ad1bbd3255e992d0be1e248ebbc4ddb193348489578da66c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调 btPhoneGetHoldCallNum(*(_BTAddr**)(param_1+8),(char*)(param_1+0xc))==0 时 upDateCallNumberAndStatus(param_1,&local_98,0x106)，memset 缓冲后再调 btPhoneGetProgressingCallNum 并 ==0 时 upDateCallNumberAndStatus(param_1,&local_98,0x104)；分别失败打印 \"btPhoneGetHoldCallNum call fail.\" 与 \"btPhoneGetProgressingCallNum call fail.\"。"
     },
     {
       "address": "0x36388",
@@ -10943,9 +11140,10 @@
       "mode": "Thumb",
       "qualified_name": "BtPhoneModule::btCallStatesSlot",
       "relative_path": "functions/0x364e0.c",
-      "sha256": "9c5999898544925cd44a60c404dc0764a3ae50ce64af79a50b53b7d43ec53d62",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "62f1dd3909cc6cc281c44d9392bbf4c55762b5a1765b929dd45bb3dab5018839",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (*(this+0x1c)==0) this+0x1c=QObject::startTimer(this,1000,1)；param_3==0x104 时 this+0x18=0x104；param_3==0x108 且 this+0x18==0x104 时调用 filterProgressMessage(this,&ba)，成功则跳转结束；否则 this+0x14=param_3，param_3==0x101 时继续；从 QByteArray::data(param_2) 取 6 字节写入 this+0xc/+0x10；new BtCallStatusConText(0xc) 清 0，setCurretStatus(uVar2)，执行虚方法 (**local_34)(this)；调用 btCallUISignal(this,&ba)。"
     },
     {
       "address": "0x36724",
@@ -10953,9 +11151,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x36724.c",
-      "sha256": "c9a8c318813760ee4ca7573ee45e6ef48e166a5068670696745ad6435d26cd57",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b64e0ee45e419e7122740f4eb4ef8a69b39859337730d22d42d373db160315c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "switch(param_1) 的 8 个分支分别 return 字符串常量 \"HFPHF\"/\"PBAPC\"/\"A2DPSNK\"/\"SPP\"/\"HID\"/\"PROFILES_MAX\"/\"PROFILES_MIN\"/\"UNKNOWN_PROFILE_TYPE\"。"
     },
     {
       "address": "0x36788",
@@ -10984,9 +11183,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::convert",
       "relative_path": "functions/0x367cc.c",
-      "sha256": "148e6e44eb27d075ac3db936eff6f9cd52483078248682a52585295a5e796c2c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2eb70820d446dfc9dad36fb581652395b337ca37ca256be4af2a87b505b9ac08",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "convert(AbstractConverterFunction*, void*, void*)：向 param_3 写入数据指针与类型信息，并在 +0x14..+0x34 填入 QSequentialIterableImpl::sizeImpl/atImpl/moveToBeginImpl/moveToEndImpl、IteratorOwner::advance/getImpl/destroy/equal/assign 函数指针，末尾 return 1。"
     },
     {
       "address": "0x36844",
@@ -11015,9 +11215,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>",
       "relative_path": "functions/0x3685c.c",
-      "sha256": "e1c00cc9eea18c4098b3311a38874b2ba182320da299241b589712c8adfbf826",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "419c8b8a72bbc659bef2a7c451bf9657cc8f6b4c3972ba96c1dcff17afdedc28",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 *(undefined4*)*param_1，把 param_2 存入 this[0]、param_3 存入 this+8、该值存入 this+4；对应模板实例 std::vector<unsigned char> 的 getImpl。"
     },
     {
       "address": "0x3686a",
@@ -11036,9 +11237,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy",
       "relative_path": "functions/0x36872.c",
-      "sha256": "cc7fb0cf0109ee23503231df2b2d9c1b03d76c735575be1b4d0308431fde4a8f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "50dea9af7c1a062bf22575fc16967cb351597ef1087c5c4d0dcad2400735422a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "IteratorOwner<__normal_iterator<unsigned char const*,std::vector<unsigned char>>>::destroy(void**)：*param_1 非空时调用 operator_delete(*param_1)。"
     },
     {
       "address": "0x3687c",
@@ -11071,8 +11273,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000368ac）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368a4 ldr r0,[r0,#0xc]；0x368a6 cbz r0,0x368ae；0x368a8 ldr r3,[r0]；0x368aa ldr r3,[r3,0x10]；0x368ac bx r3；0x368ae bx lr。0x368ac 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368a4 ldr r0,[r0,#0xc]；0x368a6 cbz r0,0x368ae；0x368a8 ldr r3,[r0]；0x368aa ldr r3,[r3,0x10]；0x368ac bx r3；0x368ae bx lr。0x368ac 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368a4 ldr r0,[r0,#0xc]；0x368a6 cbz r0,0x368ae；0x368a8 ldr r3,[r0]；0x368aa ldr r3,[r3,0x10]；0x368ac bx r3；0x368ae bx lr。0x368ac 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000368ac. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x368b0",
@@ -11085,8 +11295,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000368b8）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368b0 ldr r0,[r0,#0xc]；0x368b2 cbz r0,0x368ba；0x368b4 ldr r3,[r0]；0x368b6 ldr r3,[r3,0x10]；0x368b8 bx r3；0x368ba bx lr。0x368b8 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368b0 ldr r0,[r0,#0xc]；0x368b2 cbz r0,0x368ba；0x368b4 ldr r3,[r0]；0x368b6 ldr r3,[r3,0x10]；0x368b8 bx r3；0x368ba bx lr。0x368b8 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368b0 ldr r0,[r0,#0xc]；0x368b2 cbz r0,0x368ba；0x368b4 ldr r3,[r0]；0x368b6 ldr r3,[r3,0x10]；0x368b8 bx r3；0x368ba bx lr。0x368b8 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000368b8. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x368bc",
@@ -11099,8 +11317,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000368c4）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368bc ldr r0,[r0,#0xc]；0x368be cbz r0,0x368c6；0x368c0 ldr r3,[r0]；0x368c2 ldr r3,[r3,0x10]；0x368c4 bx r3；0x368c6 bx lr。0x368c4 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368bc ldr r0,[r0,#0xc]；0x368be cbz r0,0x368c6；0x368c0 ldr r3,[r0]；0x368c2 ldr r3,[r3,0x10]；0x368c4 bx r3；0x368c6 bx lr。0x368c4 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368bc ldr r0,[r0,#0xc]；0x368be cbz r0,0x368c6；0x368c0 ldr r3,[r0]；0x368c2 ldr r3,[r3,0x10]；0x368c4 bx r3；0x368c6 bx lr。0x368c4 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000368c4. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x368c8",
@@ -11113,8 +11339,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000368d0）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368c8 ldr r0,[r0,#0xc]；0x368ca cbz r0,0x368d2；0x368cc ldr r3,[r0]；0x368ce ldr r3,[r3,0x10]；0x368d0 bx r3；0x368d2 bx lr。0x368d0 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368c8 ldr r0,[r0,#0xc]；0x368ca cbz r0,0x368d2；0x368cc ldr r3,[r0]；0x368ce ldr r3,[r3,0x10]；0x368d0 bx r3；0x368d2 bx lr。0x368d0 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368c8 ldr r0,[r0,#0xc]；0x368ca cbz r0,0x368d2；0x368cc ldr r3,[r0]；0x368ce ldr r3,[r3,0x10]；0x368d0 bx r3；0x368d2 bx lr。0x368d0 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000368d0. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x368d4",
@@ -11127,8 +11361,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000368dc）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368d4 ldr r0,[r0,#0xc]；0x368d6 cbz r0,0x368de；0x368d8 ldr r3,[r0]；0x368da ldr r3,[r3,0x10]；0x368dc bx r3；0x368de bx lr。0x368dc 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368d4 ldr r0,[r0,#0xc]；0x368d6 cbz r0,0x368de；0x368d8 ldr r3,[r0]；0x368da ldr r3,[r3,0x10]；0x368dc bx r3；0x368de bx lr。0x368dc 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368d4 ldr r0,[r0,#0xc]；0x368d6 cbz r0,0x368de；0x368d8 ldr r3,[r0]；0x368da ldr r3,[r3,0x10]；0x368dc bx r3；0x368de bx lr。0x368dc 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000368dc. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x368e0",
@@ -11141,8 +11383,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000368e8）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368e0 ldr r0,[r0,#0xc]；0x368e2 cbz r0,0x368ea；0x368e4 ldr r3,[r0]；0x368e6 ldr r3,[r3,0x10]；0x368e8 bx r3；0x368ea bx lr。0x368e8 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368e0 ldr r0,[r0,#0xc]；0x368e2 cbz r0,0x368ea；0x368e4 ldr r3,[r0]；0x368e6 ldr r3,[r3,0x10]；0x368e8 bx r3；0x368ea bx lr。0x368e8 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x368e0 ldr r0,[r0,#0xc]；0x368e2 cbz r0,0x368ea；0x368e4 ldr r3,[r0]；0x368e6 ldr r3,[r3,0x10]；0x368e8 bx r3；0x368ea bx lr。0x368e8 是经对象虚表槽 +0x10 的虚调用/删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000368e8. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x368ec",
@@ -11170,9 +11420,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>",
       "relative_path": "functions/0x368fa.c",
-      "sha256": "fafd7ad5a6f8c1e5f49dcca0f9d193c02f7e8d88a695168d8a1d903925ec3abb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d34c7066d42528eaf9ee8c29f31e5b842c1801332e9c4ba4ae14200d32b7172c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "local_c = *(void**)this; iStack_8 = param_2; 调用 FUN_000368ec(&local_c)（实现元素指针偏移计算），返回 local_c。"
     },
     {
       "address": "0x3690e",
@@ -11190,9 +11441,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x36920.c",
-      "sha256": "83439c171be43b9a9b5010538a108d0c9a60e02b3eebccfb0b274f07e396002f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22a680bfe1d2ab2d04b5997c3d5ad37cc89541fd9c6c8a3ebda90f8f2218cb16",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从元素末端向起始遍历 *(int*)(param_1+8) 个元素，非空指针逐个 operator_delete，然后调用 QListData::dispose(param_1)。"
     },
     {
       "address": "0x36950",
@@ -11211,9 +11463,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x3699c.c",
-      "sha256": "462b83cbc7e67ec05969c15ce40c2a156550278c8dca9fa4f3223f8c93feb39f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c98408be2f5889ae84495cddaf05fec75c89d989553259bfb0f1e6531f391233",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QDebug::operator<<(QDebug*, QString*)：QTextStream::operator<< 依次写入 '\"'、QString、'\"'，最后调用 maybeSpace(this)。"
     },
     {
       "address": "0x369c0",
@@ -11222,9 +11475,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x369c0.c",
-      "sha256": "f3c5b1b1e56531e35f73d6c71c846dccd85f6a925f8ee686f22d3a46fe4ffc86",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a1ef8c78192225b8f01eaace0bf8afc92e1d5adc24a506ac2a26b73ab46f21c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QDebug::operator<<(QDebug*, QByteArray*)：QTextStream::operator<< 依次写入 '\"'、QByteArray、'\"'，最后调用 maybeSpace(this)。"
     },
     {
       "address": "0x369e4",
@@ -11376,8 +11630,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00036b3a）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x36b16 movs r2,#0x50；0x36b1a movs r1,#0；0x36b1e ldr r0,[r0,#0x50]；0x36b20 blx #0x29aec 完成清零调用；0x36b2a ldr r1,[r4,#0x50]；0x36b34 ldr r0,[r3]；0x36b36 ldr r3,[r0]；0x36b38 ldr r3,[r3,#0x10]；0x36b3a bx r3。0x36b3a 是经全局单例对象虚表槽 +0x10 的间接尾跳，目标由运行时对象类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x36b16 movs r2,#0x50；0x36b1a movs r1,#0；0x36b1e ldr r0,[r0,#0x50]；0x36b20 blx #0x29aec 完成清零调用；0x36b2a ldr r1,[r4,#0x50]；0x36b34 ldr r0,[r3]；0x36b36 ldr r3,[r0]；0x36b38 ldr r3,[r3,#0x10]；0x36b3a bx r3。0x36b3a 是经全局单例对象虚表槽 +0x10 的间接尾跳，目标由运行时对象类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x36b16 movs r2,#0x50；0x36b1a movs r1,#0；0x36b1e ldr r0,[r0,#0x50]；0x36b20 blx #0x29aec 完成清零调用；0x36b2a ldr r1,[r4,#0x50]；0x36b34 ldr r0,[r3]；0x36b36 ldr r3,[r0]；0x36b38 ldr r3,[r3,#0x10]；0x36b3a bx r3。0x36b3a 是经全局单例对象虚表槽 +0x10 的间接尾跳，目标由运行时对象类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00036b3a. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x36b48",
@@ -11456,9 +11718,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_isAvrcp14BrowsingChanelSupported",
       "relative_path": "functions/0x36b88.c",
-      "sha256": "32a3f80f70c723eaf796f8b63779bd469af30545750ea3469a1cb676d49b390d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cea9e46de4fceda9077fb75538d22af5831f592ae2ebdafdc51ecff0e081f0b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (*spbluetooth 虚表 +0x1dc)(spbluetooth, in_r1, &uStack_c+3, ...)，返回栈上结果字节 uStack_c._3_1_。"
     },
     {
       "address": "0x36bb4",
@@ -11467,9 +11730,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_getAvrcpVersion",
       "relative_path": "functions/0x36bb4.c",
-      "sha256": "973e111580f38177e0b9f0e76b0b9ef3af1306af3d9e5eb2832ea9c59bf2782a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f7234a70ced10e41675122ae5a034cf2682c3fa9370bec82b2026d04dffbfebb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1e0))()，返回值 iVar1 != 0 作为布尔结果；输出参数为 param_2。"
     },
     {
       "address": "0x36bd8",
@@ -11478,9 +11742,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_listPlayerSettingRepeatValidValues",
       "relative_path": "functions/0x36bd8.c",
-      "sha256": "9b2dff03001ab188146f63e86be06bb316e5a14060a8c849dc821e3e195992d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61307990f8bde56c4c4647f30f8b27d14aacbb3506db8354930cec47f61250fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1e4))(spbluetooth, param_1, 2, param_2)，第二参数固定 2（重复模式），返回值 != 0。"
     },
     {
       "address": "0x36c00",
@@ -11493,8 +11758,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00036c10）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x10]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x36c00–0x36c08 从 PC 相对字面量取全局对象指针；0x36c08 ldr r0,[r3]；0x36c0a ldr r3,[r0]；0x36c0c ldr.w r3,[r3,#0xe8]；0x36c10 bx r3。0x36c10 是经全局单例对象虚表槽 +0xe8 的间接尾跳，目标由运行时对象类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x36c00–0x36c08 从 PC 相对字面量取全局对象指针；0x36c08 ldr r0,[r3]；0x36c0a ldr r3,[r0]；0x36c0c ldr.w r3,[r3,#0xe8]；0x36c10 bx r3。0x36c10 是经全局单例对象虚表槽 +0xe8 的间接尾跳，目标由运行时对象类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x36c00–0x36c08 从 PC 相对字面量取全局对象指针；0x36c08 ldr r0,[r3]；0x36c0a ldr r3,[r0]；0x36c0c ldr.w r3,[r3,#0xe8]；0x36c10 bx r3。0x36c10 是经全局单例对象虚表槽 +0xe8 的间接尾跳，目标由运行时对象类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00036c10. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x36c1c",
@@ -11572,9 +11845,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x36e58.c",
-      "sha256": "69d29b5e53914bb9b2875c16b9585386864daecb09f9cf8f8a876ee1bb404d9d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c406dbc55d5d488278217ef0d28d435869c26724010d4c71d9fa7a4e20c43e6e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QBasicAtomicOps<4>::deref(param_1+1) 为假时调用 (*(param_1[2]))(param_1)；再 deref(param_1)，为零则 operator_delete(param_1)。"
     },
     {
       "address": "0x36e7e",
@@ -11652,9 +11926,10 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<std::vector<unsigned_char,std::allocator<unsigned_char>>>::qt_metatype_id",
       "relative_path": "functions/0x37058.c",
-      "sha256": "9d29644bd5b2038b2b4cb0a55a8b0481cdde9bc70ae5c11eb18b364ef42111fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "79fceada999f6d4d49094e48f191bd0e4d4cdc3f39f4d1600a9eac66a9cce52c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaTypeId<...>::qt_metatype_id：若静态 metatype_id 非零直接返回；QMetaType::typeName(0x25)、QByteArray::append 拼接名称、qRegisterNormalizedMetaType 注册并写回 qt_metatype_id()::metatype_id。"
     },
     {
       "address": "0x37144",
@@ -11683,9 +11958,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<_BTAddr>::detach_helper_grow",
       "relative_path": "functions/0x371a8.c",
-      "sha256": "97ef5db766565193598a008c98bb2d4c0295fe6ca27be3fa02faef96e05efcd4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1f483bac2a22661cf7a52e6d99f064742ad9ace38f23426a518d7ca74feea29",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先记录旧末元素指针，调用 QListData::detach_grow(this, &local_1c)，两次 node_copy 搬运插入点前后元素，QtPrivate::RefCount::deref 旧块归零时 FUN_00036920 释放，返回 *(this)+0x10+(local_1c+*(*(this)+8))*4。"
     },
     {
       "address": "0x37278",
@@ -11704,9 +11980,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<_BTAddr>::detach",
       "relative_path": "functions/0x372e0.c",
-      "sha256": "f0cc87175bed124c2a906b478c2f5a4086b2ae898b0513e8b5b8867f372262c3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42e87f9630d40134ecd1a836d38fc60bab78d7238eb44ea11f2bc3912ee56c30",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<_BTAddr>::detach：若 **(uint**)this < 2 直接返回，否则调用 detach_helper((int)this)。"
     },
     {
       "address": "0x372f0",
@@ -11926,9 +12203,10 @@
       "mode": "Thumb",
       "qualified_name": "btServiceRfcommCbk::BTRfcommCBK",
       "relative_path": "functions/0x38230.c",
-      "sha256": "dbca41b68fe8025bd9855225aebfc7f8839c7fc14fbb8aca38e996de014ec202",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dbbe0320f905c6a35aa280adf35d2d2347e3a43aec97ab468bca83647c366152",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTRfcommCBK：param_3==4 时 printf(\"receive Rfcomm(0x%x), data=%d!\\n\",...) 并循环 QDebug 输出各字节；local_44[0]=0x8877 后调用 (**(*(this+0x14)+600))(*(this+0x14),param_1,*param_4,local_44,2)，非零输出 \"send data failure\"；事件 2/3 仅日志。"
     },
     {
       "address": "0x384b4",
@@ -12029,9 +12307,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::ResponseToAppResult",
       "relative_path": "functions/0x38e88.c",
-      "sha256": "bcb8c91486284737f1770cb3f82811dcd5c0777a0fbb55fab31082a0d1fe7fd3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13400e0d8fe272e7023931e2f43c03f9500434763115b2dcb2743aada246faf0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "local_38=0x193cdab、local_33=param_1、local_32=checkBleSum((uchar*)&local_38+2,4)、local_31=0xcf；日志 g_gattId 后调用 (**(*(*spbluetooth)+0x2a0))(spbluetooth,g_gattId,g_declarationHandle,0x10,0,&local_38,8)。"
     },
     {
       "address": "0x3900c",
@@ -12040,9 +12319,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::chargerState",
       "relative_path": "functions/0x3900c.c",
-      "sha256": "2d1dbf791d60a4858f6218ddd651d7309f7421d0b02c3ffa7955239381ea6aeb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "80afe085ae6d0bb7c94e539d16aa01e016ed0a1f52d6928cffe3afa0f6e4bc46",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "把 param_1 赋给 DAT_00069de8（日志字符串标为 g_stEnBTooth.m_ichargerstate），随后用 QMessageLogger::debug 输出该值。"
     },
     {
       "address": "0x39094",
@@ -12051,9 +12331,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::serviceInit",
       "relative_path": "functions/0x39094.c",
-      "sha256": "496ed2ab44d1d286c8fd5c9b2ddf6213619bde01b13e5e95f25f34130fc4cbd2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98449ba6dae4d81c3e95bd91adfb1291c7e0d8aab19b0549333a115a96c6db7d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this[0x46]=0，调用 resetConfig(this)，再调用 (**(code**)(*spbluetooth+0x18))(spbluetooth,*(undefined4*)(this+0x50))。"
     },
     {
       "address": "0x3914c",
@@ -12062,9 +12343,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::lockState",
       "relative_path": "functions/0x3914c.c",
-      "sha256": "8a247d41c035a72b0f54ef8ef14d570ef44ac8acccf55ba0ac72b6318cdda289",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21e9f151c2ba41a4b0c95a58c3b6051d3cbb433f32ea5c6d9ee1db65866f6965",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "把 param_1 写入 DAT_00069de4（日志标为 g_stEnBTooth.m_ilockstate1），打印日志后调用 serviceInit(this)。"
     },
     {
       "address": "0x391dc",
@@ -12123,9 +12405,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::downchargerShutdownBluetooth",
       "relative_path": "functions/0x39388.c",
-      "sha256": "71d65867e776cc6458de8502a7151c741e373f79969f611b622ef9b4126c5c53",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99078e3a585cb05668cd2cdbb61cb181909aef7cfbd4e4ba98c47b6d571167d8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "g_iDownChargerFlag=param_1；param_1==1 调用 serviceInit(this)，否则若 *(char*)(btmodule+0x40)==0 则置 1 并调用 setBtserviceDeinit()；返回 0。"
     },
     {
       "address": "0x3943c",
@@ -12144,9 +12427,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::savediscoverMode",
       "relative_path": "functions/0x39554.c",
-      "sha256": "447bd6edb39912806beb5044fe040126de17543c9cd52ef96dd027eb95f28338",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa086976d0f74a4f82ec5869a92f1eb887053050c7339804d76fc0050ab65ca4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QVariant::QVariant(&local_30,param_1) 后调用 DataSaveControl::saveSettingData(&SetupStrIdConst::setupBtScanMode,&local_30,&QString共享空值)，随后析构 QString/QVariant。"
     },
     {
       "address": "0x39618",
@@ -12155,9 +12439,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_Connect_Profile_Hfp",
       "relative_path": "functions/0x39618.c",
-      "sha256": "7f72e1bdf290985a5f1ce24daca5cd48823a448b03720725d14ebcf47d46c4e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "933f684a5ed2811895cceb9bd5ad7e298d91648e6292c88fe427c0e576d45298",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_Connect_Profile_Hfp：调用 (**(code**)(*spbluetooth+0xbc))(spbluetooth,param_1,0)，iVar2!=0 时 QDebug 输出错误日志（BTIMPL_Connect_Profile_Hfp error）并返回 iVar2!=0。"
     },
     {
       "address": "0x39758",
@@ -12166,9 +12451,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_Connect_Profile_Pbapc",
       "relative_path": "functions/0x39758.c",
-      "sha256": "10f50f0fe24d380f41e11eb1987aeb03ffc4c7d7440e7f6991a5c5cfd9c3ffbd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b2464b7f3ed6839173bbfe58adc8ec6b40b123c43c972f161bfeaec2c062a599",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_Connect_Profile_Pbapc：调用 (**(code**)(*spbluetooth+0xbc))(spbluetooth,param_1,1)，iVar2!=0 时 QDebug 输出错误日志（BTIMPL_Connect_Profile_Pbapc error）并返回 iVar2!=0。"
     },
     {
       "address": "0x39898",
@@ -12177,9 +12463,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_Connect_Profile_A2dpsnk",
       "relative_path": "functions/0x39898.c",
-      "sha256": "05173a6a2ac549763f000570e35abcee3bcb09f6e6ccc8553ed9d17384ca9537",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07a9d0ab0f598b8ff64c923d38d9cd22fe8ee257089447899b26bb0b8dc07844",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_Connect_Profile_A2dpsnk：调用 (**(code**)(*spbluetooth+0xbc))(spbluetooth,param_1,2)，iVar2!=0 时 QDebug 输出错误日志（BTIMPL_Connect_Profile_A2dpsnk error）并返回 iVar2!=0。"
     },
     {
       "address": "0x399d8",
@@ -12188,9 +12475,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_Connect_Profile_Spp",
       "relative_path": "functions/0x399d8.c",
-      "sha256": "dabab7474bbd78c421e2d096c23a5451f857e4ef7cb53fabce79e04f0d91cf2b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eec0fcbb4d411547749458988e6db411528f2b6e4a11ae77ac31559962da084a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_Connect_Profile_Spp：调用 (**(code**)(*spbluetooth+0xbc))(spbluetooth,param_1,3)，iVar2!=0 时 QDebug 输出错误日志（BTIMPL_Connect_Profile_Spp error）并返回 iVar2!=0。"
     },
     {
       "address": "0x39b18",
@@ -12199,9 +12487,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_Connect_Profile_Hid",
       "relative_path": "functions/0x39b18.c",
-      "sha256": "aebb31b1aeba67bdf0da5b8d21cf5317ae07e3ecab49e2eb4d9b8df1ed5e54d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "96dc099e76a4477984faa25e1d8ff6104d4fd2edd14f3eaad98e06681d5697b1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_Connect_Profile_Hid：调用 (**(code**)(*spbluetooth+0xbc))(spbluetooth,param_1,4)，iVar2!=0 时 QDebug 输出错误日志（BTIMPL_Connect_Profile_Hid error）并返回 iVar2!=0。"
     },
     {
       "address": "0x39c58",
@@ -12210,9 +12499,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_Disconnect_Profile_Hfp",
       "relative_path": "functions/0x39c58.c",
-      "sha256": "2b1bdf4553bdfab2ca544852e7e47946d7841c4cc4a4df65945b9b360dc106f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ddd622a212751ce551be6a0803ed86ef14ce120aaf3247724df9c9cf573e1ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_Disconnect_Profile_Hfp：调用 (**(code**)(*spbluetooth+0xc0))(spbluetooth,param_1,0)，iVar2!=0 时 QDebug 输出错误日志并返回 iVar2!=0。"
     },
     {
       "address": "0x39d98",
@@ -12221,9 +12511,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_Disconnect_Profile_Pbapc",
       "relative_path": "functions/0x39d98.c",
-      "sha256": "335c5f5d9bbedff396fad2da23e160f169a85e2d1d168eaadc32cd159ece3f4b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b914d6a14ef1530f48362be41beff25abd21a8e00a8907b191e8b73d2021f3e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_Disconnect_Profile_Pbapc：调用 (**(code**)(*spbluetooth+0xc0))(spbluetooth,param_1,1)，iVar2!=0 时 QDebug 输出错误日志并返回 iVar2!=0。"
     },
     {
       "address": "0x39ed8",
@@ -12232,9 +12523,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_Disconnect_Profile_All",
       "relative_path": "functions/0x39ed8.c",
-      "sha256": "309ab7d43c3c2b1dab93a20161b6544efa5d258d6010a2cd92c92c063a57009e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b3b5e91f1c6e98f11f01cfb3f3d61e378acc5b324851eb7ef001608cb41e7d58",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_Disconnect_Profile_All：调用 (**(code**)(*spbluetooth+0xc0))(spbluetooth,param_1,6)，iVar2!=0 时 QDebug 输出错误日志并返回 iVar2!=0。"
     },
     {
       "address": "0x3a018",
@@ -12243,9 +12535,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_Disconnect_Profile_A2dpsink",
       "relative_path": "functions/0x3a018.c",
-      "sha256": "09a3315b3f0900be6587e3006fa1d10aed513e18edbc332f09a38b10ccc66d45",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "38a4bc5fbe80b67aa7f3fbf676c24a64307fba3a9a7ef070f73151c93218b80c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_Disconnect_Profile_A2dpsink：调用 (**(code**)(*spbluetooth+0xc0))(spbluetooth,param_1,2)，iVar2!=0 时 QDebug 输出错误日志并返回 iVar2!=0。"
     },
     {
       "address": "0x3a158",
@@ -12254,9 +12547,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_Disconnect_Profile_Spp",
       "relative_path": "functions/0x3a158.c",
-      "sha256": "d38724ca3b728e1d47187c4ca09cc5c3a0fd5e0b691c9aff9667d882e3656596",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc65038185784c00eff79bddb6542cbf447cca5d8f0497538a4d8001d3a1412d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_Disconnect_Profile_Spp：调用 (**(code**)(*spbluetooth+0xc0))(spbluetooth,param_1,3)，iVar2!=0 时 QDebug 输出错误日志并返回 iVar2!=0。"
     },
     {
       "address": "0x3a298",
@@ -12265,9 +12559,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_Disconnect_Profile_Hid",
       "relative_path": "functions/0x3a298.c",
-      "sha256": "7d6a7b98f84783656490bd038ece7c91d848449232888a198ff26322f536d8ba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "faff1f6441fcbdba7af7126887b4a1845be07e19068b7942ee5d09fea25ae06f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_Disconnect_Profile_Hid：调用 (**(code**)(*spbluetooth+0xc0))(spbluetooth,param_1,4)，iVar2!=0 时 QDebug 输出错误日志并返回 iVar2!=0。"
     },
     {
       "address": "0x3a3d8",
@@ -12276,9 +12571,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_StartAutoConnection",
       "relative_path": "functions/0x3a3d8.c",
-      "sha256": "9bd98107faa8e3cedde92d8d67ee7eb62c3ba7e79895ec308eb4dd01c426f436",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "41bb335ce57672353b536250430ece2d63548579163be8e3cd0523cad7d384b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x20))()（无显式参数），iVar2!=0 时输出 \"BTIMPL_StartAutoConnection error\" 日志，返回 iVar2!=0。"
     },
     {
       "address": "0x3a510",
@@ -12287,9 +12583,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_StopAutoConnection",
       "relative_path": "functions/0x3a510.c",
-      "sha256": "f17792524f84212c2a0a26fe7a92c1adc688997ea73796b7c79110fdf2d88518",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "381c28de24b848a571860651b7f91b81fe7edc413332a78b8609158a49ede9f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x28))()，iVar2!=0 时输出 \"BTIMPL_StopAutoConnection error\" 日志，返回 iVar2!=0。"
     },
     {
       "address": "0x3a648",
@@ -12298,9 +12595,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_StartAutoConnectionAddr",
       "relative_path": "functions/0x3a648.c",
-      "sha256": "2f5bd6bc9cb0f4a38da3f96cd6a2254b437fcdc0abd7bbb659ecc690e4b3c9ba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0727a9d5fee0c1ffaf98a8eb9c376ab207d8a5c3369f0f26b1c62a7cdf75433c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x24))(spbluetooth,param_1)，iVar2!=0 时输出错误日志并返回 iVar2!=0。"
     },
     {
       "address": "0x3a784",
@@ -12309,9 +12607,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_SetScanModeNone",
       "relative_path": "functions/0x3a784.c",
-      "sha256": "abaa55c979453ebd208569f8323ab5837440e3b366e95b06a9e78c11e46c7f2a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "187e3d8166543e610927434bc4e68555df2f62197082b3c253d5471dad224352",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x30))(spbluetooth,0)，iVar2!=0 时日志 \"BTIMPL_SetScanModeNone error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3a8bc",
@@ -12320,9 +12619,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_SetScanModeConnectable",
       "relative_path": "functions/0x3a8bc.c",
-      "sha256": "36dbc234bd2bccf4330ba001fdf692e8bf253864d25f122953154a72c7e0385a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "658b9bd209ce442aa00a45603a2652885dae85c71030593c7e5d47be1918e6dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x30))(spbluetooth,1)，iVar2!=0 时日志 \"BTIMPL_SetScanModeConnectable error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3a9f4",
@@ -12331,9 +12631,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_SetScanModeDiscoverable",
       "relative_path": "functions/0x3a9f4.c",
-      "sha256": "8131171e41ae746c171a7fa1d8f0f89605d591cdb0cb6861a117e09fa9e1da6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff64f1b0a8f7778176e1d39532b16d55117a9c7a592092d8d5d6f4cb5decd098",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x30))(spbluetooth,2)，iVar2!=0 时日志 \"BTIMPL_SetScanModeDiscoverable error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3ab2c",
@@ -12342,9 +12643,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_GetScanMode",
       "relative_path": "functions/0x3ab2c.c",
-      "sha256": "ad4def85187d6d17276ce840608724694b64eaa3df983d4d3f0bb54bc0b8ef80",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc55c13e7fb2b19d1f77751ea1c5fc0ebe1d8d2690d87d753e12215a674d1b98",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x34))(spbluetooth,local_24) 输出模式；随后若 local_24[0] 不等于 1 且不等于 2 则置 0，返回 local_24[0]。"
     },
     {
       "address": "0x3abe4",
@@ -12353,9 +12655,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_GetState",
       "relative_path": "functions/0x3abe4.c",
-      "sha256": "35ae9a59b3466143198f5067fcd8f0b0ec01a0fa7375f7ec39e1887168ce8029",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57a4e9e2337eee6f576ebcfef093cdde93be8cc4dce625896bceffb5f271c19d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x50))(spbluetooth,&local_24)，返回输出值 local_24。"
     },
     {
       "address": "0x3ac94",
@@ -12364,9 +12667,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_IsDiscovering",
       "relative_path": "functions/0x3ac94.c",
-      "sha256": "6f6a506c797675ca840e6cb1e9e991300d0e502eed5834d13378b515b8e233b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55b5289688cd749123a11daf38f6b4b9603e133f3a640d6f219e8e410de0f65c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x44))(spbluetooth,local_24)，返回 local_24[0] & 0xff。"
     },
     {
       "address": "0x3ad44",
@@ -12375,9 +12679,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_CancelDiscovery",
       "relative_path": "functions/0x3ad44.c",
-      "sha256": "31c607e9e607806b40354accc9b848937bbfc506e417c303b312bb3f84383bb3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d41617d1adbebf37063bbed3aa5de73e0510275ba2f5302ba14d0723d5211929",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x48))()，iVar2!=0 时输出 \"BTIMPL_CancelDiscovery error\" 日志，返回 iVar2!=0。"
     },
     {
       "address": "0x3ae5c",
@@ -12398,9 +12703,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_IsBtServiceEable",
       "relative_path": "functions/0x3af74.c",
-      "sha256": "b4079aebfee587be96e85eeb39bbad462e22c819871870ccc4abd1105375b5ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64d6c5b79cc8137815bdec487adf86bb5f9feef05dd46c70e5c7e9da21d7f899",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先把 local_24[0] 低 8 位清零，再调用 (**(code**)(*spbluetooth+0x38))(spbluetooth,local_24)，返回 local_24[0] & 0xff。"
     },
     {
       "address": "0x3b02c",
@@ -12409,9 +12715,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_CreateBond",
       "relative_path": "functions/0x3b02c.c",
-      "sha256": "203c0343e2f88bcc4c62a077dd6feaaf326aa66365451db9a8657136411aca90",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d0422990cb17f784d45ed3b2be84ff4de0c0e878607550f0411cbcf7ac49f1b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x60))(spbluetooth,param_1)，iVar2!=0 时打印（误标为 BTIMPL_StartDiscovery error 的）错误日志并返回 iVar2!=0。"
     },
     {
       "address": "0x3b148",
@@ -12420,9 +12727,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_GetDeviceState",
       "relative_path": "functions/0x3b148.c",
-      "sha256": "0fdf1ea0b0a94f4a339c37f114c80b30a7e3de5bb22e26e939fdaf0bc8f6daf6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4465e28bc8bf15c733840a2a5f10bdcef8fe92a2cbe4b6fe6bfd5b35c7eb1b38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "local_34 初始 0；调用 (**(code**)(*spbluetooth+0x70))(spbluetooth,param_1,&local_34)，返回值非零时打印 \"get Device state err!\" 并把 local_34 置 0，返回 local_34。"
     },
     {
       "address": "0x3b264",
@@ -12431,9 +12739,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_RemoveBond",
       "relative_path": "functions/0x3b264.c",
-      "sha256": "2398d2bfbfc745cd2ebd8b518fc4a3c36ca8bc7df4e6146b8177fd9795fdd70d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca94b0f235239a2838a2cde129a25ce613998d603573c1f6b5c9bdb37bea6b11",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0xa4))(spbluetooth,param_1)，iVar2!=0 时输出 \"BTIMPL_RemoveBond error\" 日志并返回 iVar2!=0。"
     },
     {
       "address": "0x3b380",
@@ -12442,9 +12751,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BtConnStateSwitchToAP",
       "relative_path": "functions/0x3b380.c",
-      "sha256": "55ff0c6b873a638339bcefb2396ec13b7afa29749e8ea19c222fc98100622323",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f779dea4ec235fed11a6ea65d2fa7d1b5eac1ab49a472003affa2517877fed4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BtConnStateSwitchToAP：若 2 < (param_2 - 1U)（无符号比较，即不在 1..3）则 param_2=0，返回 param_2。"
     },
     {
       "address": "0x3b420",
@@ -12453,9 +12763,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_GetHfpConnectionState",
       "relative_path": "functions/0x3b420.c",
-      "sha256": "78beee28a6bb0a7480f44229282e96f97ccdc315468cc089c9599d18baad01bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2180f1b5dcbc2557e3c06b7404dcc568e6deb869f6e024fc0cb8131005774110",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_GetHfpConnectionState：调用 (**(code**)(*spbluetooth+0xc4))(spbluetooth,param_1,0,&local_2c)，再调用 BtConnStateSwitchToAP(this,local_2c)。"
     },
     {
       "address": "0x3b4e8",
@@ -12464,9 +12775,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_GetA2dpConnectionState",
       "relative_path": "functions/0x3b4e8.c",
-      "sha256": "961f11661cfadaf115b5a868dda19af86a4ccc62ed9b988525b65018c71ae5b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6597c4c1f24dd949579a88c383b59a92d0825fba9b2182b498b65b2578a866b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_GetA2dpConnectionState：调用 (**(code**)(*spbluetooth+0xc4))(spbluetooth,param_1,2,&local_2c)，再调用 BtConnStateSwitchToAP(this,local_2c)。"
     },
     {
       "address": "0x3b5b0",
@@ -12475,9 +12787,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_GetPbapConnectionState",
       "relative_path": "functions/0x3b5b0.c",
-      "sha256": "25c7c2a985e686a914b8f5777eceed156fd472824ed9d1645e7aa4d4475ee658",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4a4bac1e6b6feefb1a0bb97fd230cc6c9bcaef13ba6e8f12fde224a3ed1060d6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_GetPbapConnectionState：调用 (**(code**)(*spbluetooth+0xc4))(spbluetooth,param_1,1,&local_2c)，再调用 BtConnStateSwitchToAP(this,local_2c)。"
     },
     {
       "address": "0x3b678",
@@ -12486,9 +12799,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_GetSppConnectionState",
       "relative_path": "functions/0x3b678.c",
-      "sha256": "9f833dbdac04307deca91abc4dfd92411aa1953248e27389e87a199281373fa3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0fe446c356adbdfec3615c18dada926d0fdf0e56b1c4849a4bece9c4cfe9ca94",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_GetSppConnectionState：调用 (**(code**)(*spbluetooth+0xc4))(spbluetooth,param_1,3,&local_2c)，再调用 BtConnStateSwitchToAP(this,local_2c)。"
     },
     {
       "address": "0x3b740",
@@ -12497,9 +12811,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_GetHidConnectionState",
       "relative_path": "functions/0x3b740.c",
-      "sha256": "9e0f030f0f7711e2df338bfff668ea953aed760090d0963f9371f4f930d7dd8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9c7c36bf1a2bbd8681d00859ff160ae01905b1d4b63054bb8554c140a2607dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTIMPL_GetHidConnectionState：调用 (**(code**)(*spbluetooth+0xc4))(spbluetooth,param_1,4,&local_2c)，再调用 BtConnStateSwitchToAP(this,local_2c)。"
     },
     {
       "address": "0x3b808",
@@ -12508,9 +12823,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_SetDenyConnection",
       "relative_path": "functions/0x3b808.c",
-      "sha256": "ececefd55859abbec603ef2cc2e9a605729a63ea2675736dcbba74e3322d52f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6bbf738da9c8ccfb30d0eda3323c87ccc6ec076f12df792bbd3c03f36f5f9523",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "遍历 uVar4=0..5，若 (1<<uVar4)&param_2 非零则用 FUN_00036724(uVar4) 取 profile 名并打印；打印 param_1 的 6 字节 MAC；调用 (**(code**)(*spbluetooth+0xc8))(spbluetooth,param_1,param_2,param_3)，非零输出 \"BTIMPL_SetDenyConnection error\"，返回 iVar3!=0。"
     },
     {
       "address": "0x3ba54",
@@ -12519,9 +12835,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_ClearDenyConnection",
       "relative_path": "functions/0x3ba54.c",
-      "sha256": "e9c748c6a2a55b95acb10ffb20037e74d09076df794e8aa40061fd208aa0733d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01e70fb881455bc7da46b5105a9b8fdb2d5c3b28e3a8963c8c040320f0b50ffd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0xcc))(spbluetooth,param_1)，iVar2!=0 时输出 \"BTIMPL_ClearDenyConnection error\" 日志并返回 iVar2!=0。"
     },
     {
       "address": "0x3bb70",
@@ -12530,9 +12847,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_SetLocalName",
       "relative_path": "functions/0x3bb70.c",
-      "sha256": "5172aa8af7c5459de72400efcf043ffc08b3fe684d6228f3be6a2784566c91d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac1d592ce196bd7b1aba0d8dc9c141eb803fe2bf935ea5036ac65108570e96ff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PlatformControl::getInstance()->getPlatformMacName() 结果经 QString::operator= 存入 this+0x98；QString::toLatin1_helper 生成 QByteArray 并补 '\\0'；调用 (**(code**)(*spbluetooth+0x78))(spbluetooth, data)，iVar3!=0 时输出 \"AssertEqual is not successfully.So abort.\" 并 abort()；成功返回 0。"
     },
     {
       "address": "0x3bdcc",
@@ -12541,9 +12859,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_GetLocalName",
       "relative_path": "functions/0x3bdcc.c",
-      "sha256": "a01411041b8c22133e16c069a3e398d93dba0633431bcc5a04d2d0cbc6b48bcd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "576774e32632215cbf195c1627acc53ad967f301642064671b206d30f753dd7e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 param_2 > 0x1d 则改为 0x1e；调用 (**(code**)(*spbluetooth+0x74))(spbluetooth,param_1,param_2)，iVar2!=0 时输出 \"BTIMPL_GetLocalName error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3bef8",
@@ -12552,9 +12871,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_GetLocalAddr",
       "relative_path": "functions/0x3bef8.c",
-      "sha256": "3f17013fca98a504be23e5857fed3f206bfeaaf063a0130c00dbb5ed60207d1a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66de5d323a8f631c153c8d742bd71a740fbbb345c9f19aeff9138c31d71f5764",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1 非空时调用 (**(code**)(*spbluetooth+0x7c))(spbluetooth,param_1,6)；返回 0 时 QDebug 输出 6 个字节并 return 0，否则输出 \"get local address err!\" 后返回 1；param_1 为空直接返回 1。"
     },
     {
       "address": "0x3c0b4",
@@ -12573,9 +12893,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_GetBondedDeviceList",
       "relative_path": "functions/0x3c5ac.c",
-      "sha256": "c79a50df0a8b684f9a2e7b1571b285c06f06701e0771de0820f482e888803668",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d47a1abd6fc3e93a3386dfc54ff945d48b04ccc1de8185f4a632103087189e01",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+100))(spbluetooth,&local_74) 取数量并写入 **(uint**)(this+100)；对 uVar9=1..local_74 调用 (**(code**)(*spbluetooth+0x68))(spbluetooth,uVar9,&local_58)，把 0x28 字节记录（6 字节地址、名称、状态）拷入数组，状态经 BtConnStateSwitchToAP(this,local_2c) 归一化；返回 *(this+100)。"
     },
     {
       "address": "0x3c8d0",
@@ -12584,9 +12905,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_SetServiceEnable",
       "relative_path": "functions/0x3c8d0.c",
-      "sha256": "477fd4465ba3d7445ff7d8a5bbdcf393558aa2ae2176df2b4697e13ae6ab0925",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b6f2fdce69834f4beaf6c361b6adb99dfc011a6f3cbbf1260d135627c492f5a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x84))()，iVar2!=0 时输出 \"BTIMPL_SetServiceEnable error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3c9e8",
@@ -12595,9 +12917,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_SetServiceDisable",
       "relative_path": "functions/0x3c9e8.c",
-      "sha256": "96d4703680db044d0894183b4c8641de54a00871e4c1a3ad868e795ac23dffe3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "88a487244293ba58d385c68156d8c832276fef9962f0fe2d8eee168269825c4f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x8c))()，iVar2!=0 时输出 \"BTIMPL_SetServiceDisable error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3cb00",
@@ -12606,9 +12929,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_GetDeviceUuid",
       "relative_path": "functions/0x3cb00.c",
-      "sha256": "b185962ae34c3930ae6e3f35553a79ff11d7b1c356f09c7679a12f7332a76437",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a49f8fa5435d4fd4d1d342fd4a66aee0d039c632f92bb813f724fc8cce71e39b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0xe4))(spbluetooth,param_1,param_2)，iVar2!=0 时输出 \"BTIMPL_GetDeviceUuid error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3cc28",
@@ -12617,9 +12941,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_RegHidDescriptor",
       "relative_path": "functions/0x3cc28.c",
-      "sha256": "b50cdf426156d607e70ce4e89f1d0b41baa1f0601febc6e9dab65526835d6b5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4c6c9e561c1efe272567cad4e6fe290becf55340e0a4ffa1fc5ed8470d4ff574",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x234))(spbluetooth,param_1,param_2,param_3,this+0x90)，iVar2!=0 时输出 \"BTIMPL_RegHidDescriptor error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3cd5c",
@@ -12628,9 +12953,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_UnregHidDescriptor",
       "relative_path": "functions/0x3cd5c.c",
-      "sha256": "24acaa9e6d0c5b47c932ff726288d4f21ed32d99d7b70d0506c093a3ae51f9a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f1df2f87636143e225b5dd9833e5960faaf2d4da4167dd333684a6d1846076ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "把 this+0x90 处的描述符句柄作为参数调用 (**(code**)(*spbluetooth+0x23c))(spbluetooth,*(undefined4*)(this+0x90))，非零输出 \"BTIMPL_UnregHidDescriptor error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3ce7c",
@@ -12639,9 +12965,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_SendHidData",
       "relative_path": "functions/0x3ce7c.c",
-      "sha256": "c6661b99d239f1507bb5e2445f574adfc87e471aa3e5f6adc5aa3d88adfebd5d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d39a10bc5e2586c0bccdc4ceeab857518343fb11ae1d7af9128158be31a26a91",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x240))()，iVar1!=0 时 QDebug 输出 \"BTHidMgr_sendHidData error\"，返回 iVar1!=0。"
     },
     {
       "address": "0x3cf14",
@@ -12650,9 +12977,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTIMPL_RegSpHidDescriptor",
       "relative_path": "functions/0x3cf14.c",
-      "sha256": "26bf2b57cd358e4f99523f3cbfe9e6d97f73d26e8c0b38de5b38b91d39835f00",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9b3d3b32b4d03c58a20d8b5e0cfa3848d9d7dbcf829aef0d5cbefdb450cfc4d9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x238))(spbluetooth,param_1,this+0x90)，iVar2!=0 时输出 \"BTIMPL_RegSpHidDescriptor error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3d040",
@@ -12661,9 +12989,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_isCallProgressing",
       "relative_path": "functions/0x3d040.c",
-      "sha256": "df74ff832c9b49591d37336c5c1bb6a567ba67a7ea736317aed10460c4d848e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0304da18824389eb5b92bc4447c599164f708ee35ff90065b399295aae782fad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x13c))(spbluetooth,local_24)，返回 local_24[0] & 0xff。"
     },
     {
       "address": "0x3d0f4",
@@ -12672,9 +13001,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_isPhonebookDownloading",
       "relative_path": "functions/0x3d0f4.c",
-      "sha256": "312d580aacdc678780d15d392518ae564279227267cb01bdb4d88630face98b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c42400de39206fcf9c25647ed7fc8e267192b938f414b8890f2f90e3275c203",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x140))(spbluetooth,local_24)，返回 local_24[0] & 0xff。"
     },
     {
       "address": "0x3d1a8",
@@ -12683,9 +13013,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_isHistoryDownloading",
       "relative_path": "functions/0x3d1a8.c",
-      "sha256": "24ca8b9302e8a2a4b60c78020d229ad8747b160dad1553e9b538bdcdb1976eec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba08d1a58a767a7d7c04d9db0f82de079e6011535d0327b24b2172153f5f3e56",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x144))(spbluetooth,local_24)，返回 local_24[0] & 0xff。"
     },
     {
       "address": "0x3d25c",
@@ -12694,9 +13025,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_getIncomingCallPhone",
       "relative_path": "functions/0x3d25c.c",
-      "sha256": "72d272703a16fa818d1bc10bb400a929f88a5950533ab7c601b5cc3d9ced9a66",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e134bcc7df97e7ed9947cd3dec2bba620526b80dac3436c65173a21c7f111b20",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x148))(spbluetooth,*(undefined4*)(this+0x58))；把 *(this+0x5c) 指向的 6 字节清零，再把 *(this+0x58) 的 4+2 字节拷入，返回 *(this+0x5c)。"
     },
     {
       "address": "0x3d320",
@@ -12705,9 +13037,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_getOutgoingCallPhone",
       "relative_path": "functions/0x3d320.c",
-      "sha256": "159e521d5ae67d395077908e4eac03baad790f7e35af7e04d486d3d6f39f31d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6783ce6f6598d1c9094ae7d347abaf3c0addf42b84464c7af5781cef39fa8fbf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x14c))(spbluetooth,*(undefined4*)(this+0x58))；把 *(this+0x5c) 的 6 字节清零后从 *(this+0x58) 复制，返回 *(this+0x5c)。"
     },
     {
       "address": "0x3d3e4",
@@ -12716,9 +13049,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_getProgressCallPhone",
       "relative_path": "functions/0x3d3e4.c",
-      "sha256": "81feeebe7737260076e7393e1bd6074554f5b2e23ef4fc3639914c99d55cdc63",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8ba5d8395bf840dd2257e0403c2433b656739f33a8d07d012bdbc5e577a7b8a9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x150))(spbluetooth,*(undefined4*)(this+0x58))；把 *(this+0x5c) 的 6 字节清零后从 *(this+0x58) 复制，返回 *(this+0x5c)。"
     },
     {
       "address": "0x3d4a8",
@@ -12727,9 +13061,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_getIncomingCallNum",
       "relative_path": "functions/0x3d4a8.c",
-      "sha256": "820d9d49e016e57b4113e92a69897822a42f0cb8060a072f0fc27f52ed45cc05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f68e561e4ac9bbce46759dcbfab2f6324a2103a908cc9bc129a58a32d55f324c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1b0))(spbluetooth,param_1,*(undefined4*)(this+0x60))；memcpy(param_2, *(this+0x60)+0x18, 0x80) 并打印号码；iVar2!=0 时日志 \"BTPhoneIMPL_getIncomingCallNum error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3d6a8",
@@ -12738,9 +13073,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_getOutgoingCallNum",
       "relative_path": "functions/0x3d6a8.c",
-      "sha256": "0aad15de88fa547ce78dcef42a0b49349d02c5de8608ab422f1d6119448cde6b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "913b455adf671aa3edcaa0584af8761de08abe2ef17645ac0f9b0cb767a58b79",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1b4))(spbluetooth,param_1,*(undefined4*)(this+0x60))；memcpy(param_2, *(this+0x60)+0x18, 0x80)，并用 QString::fromUtf8 构造日志字符串；iVar2!=0 时输出错误日志，返回 iVar2!=0。"
     },
     {
       "address": "0x3d86c",
@@ -12749,9 +13085,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_getProgressingCallNum",
       "relative_path": "functions/0x3d86c.c",
-      "sha256": "3282a539599a46ae2d5219b2a25a05317bc70fe4008e024c0a552e9d547d7f55",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1dae117fcd30f5a2c9777058edac6e6766a40de12ced0a5afb2f07a35b14353",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1a8))(spbluetooth,param_1,*(undefined4*)(this+0x60))；memcpy(param_2, *(this+0x60)+0x18, 0x80)；iVar2!=0 时日志 \"BTPhoneIMPL_getProgressingCallNum error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3da08",
@@ -12760,9 +13097,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_getHoldCallCallNum",
       "relative_path": "functions/0x3da08.c",
-      "sha256": "aadfeff0679ff3c326c1444748096c20d76033edec50af2ef1d6045233340182",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aaa523fb58772b85af45573966a7336ce7fab587481e91e29392a2d9e51e1a36",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1ac))(spbluetooth,param_1,*(undefined4*)(this+0x60))；memcpy(param_2, *(this+0x60)+0x18, 0x80)；iVar2!=0 时日志 \"BTPhoneIMPL_getHoldCallCallNum error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3dba4",
@@ -12771,9 +13109,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_dial",
       "relative_path": "functions/0x3dba4.c",
-      "sha256": "23ae5074644094a7f6b30e6af19f318cab8e8e015ad738d812e5a3148ecbbf51",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82ceb5bf4eaf9227f9e5b260b0f39f4458b9ccab9aace5ebeed9ce393db60612",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x164))(spbluetooth,param_1,param_2)，iVar2!=0 时输出 \"BTPhoneIMPL_dial error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3dccc",
@@ -12782,9 +13121,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_PressDtmf",
       "relative_path": "functions/0x3dccc.c",
-      "sha256": "ae4215f7c6f886558760c4234534b6d3c425d059481ecc4b45bf62366310b484",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "247d49c87a4b0f0bd7f6614d31783802daeb4531edbaf82fc45ddff586514217",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x168))(spbluetooth,param_1,(int)param_2)，iVar2!=0 时输出（误标为 BTPhoneIMPL_dial error 的）日志，返回 iVar2!=0。"
     },
     {
       "address": "0x3ddf4",
@@ -12793,9 +13133,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_acceptCall",
       "relative_path": "functions/0x3ddf4.c",
-      "sha256": "fe96154ca790d49143191dc4e548f7767141760605a7416433a7260decde0117",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d80c1a69ef14551e95b64005b36084d70b47bd59959048bdf86487ca7e4aad6a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x16c))(spbluetooth,param_1)，iVar2!=0 时输出 \"BTPhoneIMPL_acceptCall error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3df10",
@@ -12804,9 +13145,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_rejectCall",
       "relative_path": "functions/0x3df10.c",
-      "sha256": "46c608fcb1794f4a7bbc49d122aacacf037ebd42fc44a959dd0ff2f30ec0629e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2abd85d284fde5eaf51dddc8c722171748a20316326a5ed645a2cface7ec3221",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x170))(spbluetooth,param_1)，iVar2!=0 时输出 \"BTPhoneIMPL_rejectCall error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3e04c",
@@ -12815,9 +13157,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_hangupCall",
       "relative_path": "functions/0x3e04c.c",
-      "sha256": "055c0197bee6f25f0ed032aec388bf42ab43c7741e5809e1c0c40574cf527fc3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e147351f70b20eb8c45f6e4fad6eff6687169658c29aac2f49e0f7f935a865cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x174))(spbluetooth,param_1)，iVar2!=0 时输出 \"BTPhoneIMPL_hangupCall error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3e188",
@@ -12826,9 +13169,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_holdCall",
       "relative_path": "functions/0x3e188.c",
-      "sha256": "131807f78e9d1c6235a6ecf0fdcb7021447cd7a2083ccf41f0a66cbe93c36685",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33b728347bf4efb660cc4b848afe6b22b2b6339641770e0baf75d8d9713da73e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x178))(spbluetooth,param_1)，iVar2!=0 时输出 \"BTPhoneIMPL_holdCall error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3e2c4",
@@ -12837,9 +13181,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_activateVoiceRecognition",
       "relative_path": "functions/0x3e2c4.c",
-      "sha256": "3ca63d7ff892774747f723d2a9c143607e743e0da2c2005a4296ab368d42ab52",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5473be1b4845e0d4e2a9ce7513522893284a09a9f2f086eae4d8fe285d523561",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x17c))(spbluetooth,param_1)，iVar2!=0 时输出 \"BTPhoneIMPL_activateVoiceRecognition error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3e400",
@@ -12848,9 +13193,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_deactivateVoiceRecognition",
       "relative_path": "functions/0x3e400.c",
-      "sha256": "585455afac1f53f656d306347badb89bc2371aafc7a2aa5dda886a13329d670e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d1fa4fbbab07245e472886cac66ab53c0da307369a0af658362626b434d3c8f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x180))(spbluetooth,param_1)，iVar2!=0 时输出 \"BTPhoneIMPL_deactivateVoiceRecognition error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3e53c",
@@ -12859,9 +13205,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_toggleHandsfree",
       "relative_path": "functions/0x3e53c.c",
-      "sha256": "3b2bb95022696455473e388d09501f124e7047e4aa74b42e36b4ca84d12b345d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "355ca2c15ee001e33d0056b7faf1598a370fb80eb974473987857ab8d3f7e3ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x184))(spbluetooth,param_1)，iVar2!=0 时输出 \"BTPhoneIMPL_toggleHandsfree error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3e678",
@@ -12870,9 +13217,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_muteMic",
       "relative_path": "functions/0x3e678.c",
-      "sha256": "44a0203ec9a3e704c221f32b4c4ca786793cc8a81b49cb1d53181383b37abe0e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bb043586b1f3066cc5e8ca9b7927d0fbf57fa173bdf7dd48c214146d668dcc4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x190))(spbluetooth,param_1)，iVar2!=0 时输出 \"BTPhoneIMPL_muteMic error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3e7b4",
@@ -12881,9 +13229,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_isMicMute",
       "relative_path": "functions/0x3e7b4.c",
-      "sha256": "18660db7ad53e780cd78cbc51d68f33207ad32cc2e277a5891753e5219dd63df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb44118cf294377c2565b3dadba674e5e863a7d4a3de41a06be3bf30d7b1f4b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x194))(spbluetooth,local_24)，返回 local_24[0] & 0xff。"
     },
     {
       "address": "0x3e868",
@@ -12902,9 +13251,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_setPlayRingtoneMode",
       "relative_path": "functions/0x3eab0.c",
-      "sha256": "24bee29459c7c48a29fb6d7b63fc17b27d9bac89184cd3470e87036411ec9680",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71be5790b3c0f6fdc0d8ad4fcc74a65ca84fdb7643e65147f8c438e971242d58",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1a0))(spbluetooth,param_2)，iVar2!=0 时输出 \"BTPhoneIMPL_setPlayRingtoneMode error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3ebcc",
@@ -12913,9 +13263,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhonebookIMPL_loadPhonebookData",
       "relative_path": "functions/0x3ebcc.c",
-      "sha256": "7c171fc12b216422867eaf3e5c736c05440125c1ae3ab5b19b46a7970771ae29",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c45d54485143c3bd336dc328ae3b1fada7c628bcee2a149dc6f696c94daf0e2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 param_3 不等于 1 且不等于 2 则置 0；调用 (**(code**)(*spbluetooth+0x1bc))(spbluetooth,param_1,param_3)，返回 iVar2!=0。"
     },
     {
       "address": "0x3ec90",
@@ -12924,9 +13275,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhonebookIMPL_cancelloading",
       "relative_path": "functions/0x3ec90.c",
-      "sha256": "566bf462a562bd3087852a4c462fd2e40dabac04a5556a2fde1807140e6d9942",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ae7d6ad96d93a22bc5f1a92280171abe92906735e207a6213f962155a16432e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1c0))(spbluetooth,param_1)，返回 iVar2!=0。"
     },
     {
       "address": "0x3ed44",
@@ -12935,9 +13287,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhonebookIMPL_loadHistoryLogData",
       "relative_path": "functions/0x3ed44.c",
-      "sha256": "067fdb6b4ef9402908a984f9997329fe6f1fdcf917a9263835d727a571481504",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bd952dc2e5ec39b1bdae3eaecff9b9be8f7524fd5653aa4e95f31c32cc29c49",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "bVar3 = (param_3 - 2U < 3) 为真时 iVar2=param_3 否则 iVar2=1；调用 (**(code**)(*spbluetooth+0x1b8))(spbluetooth,param_1,iVar2,1,param_4,param_5)，按返回值输出 BT_SUCCESS/BT_FAIL 日志，返回 iVar2!=0。"
     },
     {
       "address": "0x3eed8",
@@ -12946,9 +13299,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTPhoneIMPL_getScoSamplingRate",
       "relative_path": "functions/0x3eed8.c",
-      "sha256": "4f66dba5fe1c03c1cbe15d479aeac65721c7c8f2e883f59dc1376d068db6703d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28e4db34efc1f5a39d4695cf5cb6c2dfe2e3377d15b9764743ce1cec5046e4d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x15c))(spbluetooth,param_1,param_2)，iVar2!=0 时输出 \"BTPhoneIMPL_getScoSamplingRate error\"，返回 iVar2!=0。"
     },
     {
       "address": "0x3f03c",
@@ -12957,9 +13311,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::btAudioSendCmdNormalAuto",
       "relative_path": "functions/0x3f03c.c",
-      "sha256": "f3d04398bde566b87d73cf287297e813a62c2016988da5d3c803e373416c757b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc6a3a543ccbe2bc7e7fb0411c0956cf36b19068ec5aa765a4882846dfa8dc11",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1ec))(spbluetooth,param_1,param_3,0)，日志输出命令值后再调用 (**(code**)(*spbluetooth+0x1ec))(spbluetooth,param_1,param_3,1)，返回第二次返回值 iVar2!=0。"
     },
     {
       "address": "0x3f174",
@@ -12968,9 +13323,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_PlayControl",
       "relative_path": "functions/0x3f174.c",
-      "sha256": "efa3cd7b4915f41e2b25de481f99c96dc5e3ca01a6cec06ac0d7dd920278eabd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43d72d7c8fedfc1cf8e83ff13e34152f2b846d4ec6cf0f6532b9ffcc3869888f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "switch(param_3)：0/2/3 经 btAudioSendCmdNormalAuto 发送 0x44/0x4b/0x4c 并返回 1；1 发送 0x46 并返回 param_3；4/6 与 5/7 调 (+0x1ec)(addr,0x48/0x49,0/1)；10..13 与 0x11/0x12 调 (+0x1f8)(addr,2,1..4)/(addr,3,1|2)；未知命令日志 \"no this cmd\" 并返回 1。"
     },
     {
       "address": "0x3f374",
@@ -12979,9 +13335,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_getAudioStatus",
       "relative_path": "functions/0x3f374.c",
-      "sha256": "8f42e8249ffe27b253a2623e7f303f5aa68da955b7a522ef1664de481a3ad0d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13c1f94765434ca56b006ebcdcb18f970f7d5ec439baa4b6c5e9ede6b57141fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1d0))(spbluetooth,param_1,local_2c) 输出状态；若 local_2c[0] > 4 则置 0xff，返回 local_2c[0]。"
     },
     {
       "address": "0x3f430",
@@ -12990,9 +13347,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_getAvrcpPlayStatus",
       "relative_path": "functions/0x3f430.c",
-      "sha256": "5d9075ab6c5fe02df7c43a6f9587e3dfc5fa28c1026afab5b52f498608a65790",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71b7aea5ac292062456c02a8260beefaa949998a6ce27e715eaded7df7c1ff16",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1f0))(spbluetooth,param_1)，返回 iVar2!=0。"
     },
     {
       "address": "0x3f4e4",
@@ -13001,9 +13359,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_getAvrcpPlayerAppSettingValue",
       "relative_path": "functions/0x3f4e4.c",
-      "sha256": "657d9720666cedfbfd9efd134b7a5531cc66cb6d02cd96d710c3d88c844ac8b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7511a0d91192da6fe646f8e7cb4ef96e48e1df724513b65bbf36881fd050480",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1f4))(spbluetooth,param_1)，返回 iVar2!=0。"
     },
     {
       "address": "0x3f598",
@@ -13012,9 +13371,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_getAvrcpMusicInfo",
       "relative_path": "functions/0x3f598.c",
-      "sha256": "c02d4ba3a228ffe187b047a6087d2714d6ec2f1aae1262917f9f2e8f3d7d0764",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5975e174d8b61a04fa31f5c76fa500cd1ea6459d3ee325b8ecc5022e48adfdb5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1fc))(spbluetooth,param_1)，返回 iVar2!=0。"
     },
     {
       "address": "0x3f64c",
@@ -13023,9 +13383,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_doNextGroup",
       "relative_path": "functions/0x3f64c.c",
-      "sha256": "a6654a51945ed2c26d35d68dc3bfa254c7522d8c2feeb36fed0e7bb6c37a714e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f27c8d6040f6569cb7bebf7a508a088821d7d4fdff5361b0ff63d7448e7513a0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x200))(spbluetooth,param_1)，返回 iVar2!=0。"
     },
     {
       "address": "0x3f700",
@@ -13034,9 +13395,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_doPreviousGroup",
       "relative_path": "functions/0x3f700.c",
-      "sha256": "89cb7c7f89c4644fe06115237f0c1eb20020beb3cfb6ebaa34224f1478308ed9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6db2d6b5564eb75d87936462c5c42ea6686fdc8daab975cf6ab6ed4740ab1459",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x204))(spbluetooth,param_1)，返回 iVar2!=0。"
     },
     {
       "address": "0x3f7b4",
@@ -13045,9 +13407,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_getPlayerInfo",
       "relative_path": "functions/0x3f7b4.c",
-      "sha256": "abb1d5f7523bc3169cc8743595fbf9b342fdd3f86e1706739e38cf1a27c8fe76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83e16be48f6966a8c059c44d5b20fa0a2c11e4f9aa43d159b36936b810f6dc0a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x208))(spbluetooth,param_1,param_2,param_3)，返回 iVar2!=0。"
     },
     {
       "address": "0x3f878",
@@ -13056,9 +13419,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_setCurrentPlayer",
       "relative_path": "functions/0x3f878.c",
-      "sha256": "08e121a6d9b64066896d3d1ea94f41d61bf5dd070a1623ab08a1b958d716fd38",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ec274294a149e11abfb1d7b013064589941d03a3e8839152ce469dc0a039a60",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x20c))(spbluetooth,param_1,param_2)，返回 iVar2!=0。"
     },
     {
       "address": "0x3f930",
@@ -13067,9 +13431,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_doFolderUp",
       "relative_path": "functions/0x3f930.c",
-      "sha256": "bf9c2853024a3ada5fa9c2bb1a91f7199c0ab77fdefcd70594d72afaf1d36737",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6dc0add0a22a2d4429a095befa9151e85e77c76565d789e0f5307409df0a08cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x210))(spbluetooth,param_1,param_2)，返回 iVar2!=0。"
     },
     {
       "address": "0x3f9e8",
@@ -13078,9 +13443,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_doFolderDown",
       "relative_path": "functions/0x3f9e8.c",
-      "sha256": "71725f8b18ba841a33c87474a0819431e5ddbb1ec0782aa81b7d5cef3d48135f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d264603570329cc31801c7f51d13210ad4b655afb96260f176e97b47ec2b284",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x214))(spbluetooth,param_1,param_2,param_3,param_4)，返回 iVar2!=0。"
     },
     {
       "address": "0x3fab4",
@@ -13089,9 +13455,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_getFolderInfo",
       "relative_path": "functions/0x3fab4.c",
-      "sha256": "1f6c52b73c5eb135a7324eabc0b73d8d6f653fef330ea7e9a7d4171bd338638d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b57369fa5bde674a2a6927790d98c6b04ae7f643dc652b751d6127ff65e85a19",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x218))(spbluetooth,param_1,param_2,param_3)，返回 iVar2!=0。"
     },
     {
       "address": "0x3fb78",
@@ -13100,9 +13467,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_doPlayMedia",
       "relative_path": "functions/0x3fb78.c",
-      "sha256": "bf6fb1a5ad7d49ac2dc8d3f1d9dae0b840bd076bb1f81250ddf434e6ad51fcd1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ea10f482010a5803aa0ee09184b7d2ab3088c2565b6f395325afcef954bdc287",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x21c))(spbluetooth,param_1,1,param_2,param_3,param_4)，返回 iVar2!=0。"
     },
     {
       "address": "0x3fc44",
@@ -13111,9 +13479,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_doAddMediaToNowPlayingList",
       "relative_path": "functions/0x3fc44.c",
-      "sha256": "cfde77368dea9b1e586184aea69a5953df578b82b7607b740d0e0f8a3b93b182",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3737a6a178bd9cedde33d69122f5d311481d6fd806b727dd3d9e61fab0927af",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x220))(spbluetooth,param_1,3,param_2,param_3,param_4)，返回 iVar2!=0。"
     },
     {
       "address": "0x3fd10",
@@ -13122,9 +13491,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_doSearchSong",
       "relative_path": "functions/0x3fd10.c",
-      "sha256": "bd4c2b785c43303d9a4da8adad07bb0cc841764cb7dc1d0e887e02a9738ed509",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34e32440eb544421be34c0fb7e8d0e829658956655f3ac0d0dd1360e545bba17",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x224))(spbluetooth,param_1,param_2,param_3)，返回 iVar2!=0。"
     },
     {
       "address": "0x3fdd4",
@@ -13133,9 +13503,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_getNowPlayingInfo",
       "relative_path": "functions/0x3fdd4.c",
-      "sha256": "49dcf73f369cb714f63adf581a36537381935069b2fd538d9d53b630f9fc6155",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "931f33cb72ca1cb255be8cdce184445f7d85f37caf306d244e70e26906e34627",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x228))(spbluetooth,param_1,param_2,param_3)，返回 iVar2!=0。"
     },
     {
       "address": "0x3fe98",
@@ -13144,9 +13515,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_SetAbsoluteVolume",
       "relative_path": "functions/0x3fe98.c",
-      "sha256": "df6ed652a811269bde443d4849954eb0783889c9345398e448550e6baf076ae0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d0a8cd03a817b50a628f3f5a757d05ab862bc13f53cd80c4a393987ec872109",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x22c))(spbluetooth,param_1,param_2)，返回 iVar2!=0。"
     },
     {
       "address": "0x3ff50",
@@ -13155,9 +13527,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTAudioIMPL_isDeviceAudioOccupied",
       "relative_path": "functions/0x3ff50.c",
-      "sha256": "2b88c5ff005e701f25ced3bfe2d55ac1e1ad957994d4b1de7bfb215a06a8622f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e5820251acaa38d0dee6028b9fddd3921927364e74f5e675900f0c69d10af2c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0x1d4))(spbluetooth,param_1,param_2)，返回 iVar2!=0。"
     },
     {
       "address": "0x40008",
@@ -13166,9 +13539,10 @@
       "mode": "Thumb",
       "qualified_name": "BlueToothModuleImpl::BTSrv_setPairingConfirmation",
       "relative_path": "functions/0x40008.c",
-      "sha256": "060b07f83c06f82b4299321eb8954299dcebb8df17d384ecd820fccd02b0d0d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4857bb0b9675be81248b6bcee7fde65c7653d33d7c537bef727ec665989538d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 (**(code**)(*spbluetooth+0xb4))(spbluetooth,param_1,param_2)，返回 iVar2!=0。"
     },
     {
       "address": "0x400c0",
@@ -13228,9 +13602,10 @@
       "mode": "Thumb",
       "qualified_name": "btServiceGattCbk::BTGattCBK",
       "relative_path": "functions/0x413e4.c",
-      "sha256": "b88ae2ddb9d86bd79feed00e58b2089194c3bb4cd8291b0e9a6cbb0fb324dc5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae8d0332dcc47877903b2da4313677d16e9e84cc2bce139832b90f6347adf629",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BTGattCBK switch(param_3)：case0 保存 gattReg 并调用 (**(*(this+0x14)+0x290/0x294/0x2a4/0x29c)) 注册 UUID、置 g_iBleRegsiterReadyFlag=1；case3 清 *(*(this+0x18)+0x50)；case4 解析 BLEGattService 并在 memcmp(pbUUID,charac2Uuid16,0x10)==0 时 g_declarationHandle=valueHandle；case5 用 rx_buf 累积、memcpy，完整帧(checkBleSum 等) 时 write_buf_to_file(soundfilename, rx_buf+10, filelen) 并调 SendBleSoundEffectCrcCheck/SendBytesBleSoundEffectOneFrame，短帧按 __src[1]==0xEE/0xDD/0xCC/0xBB/0xAA 分派 SendTestBleResponseDataCmd/btSetDisconnectAndDenyA2dp/btClearIMDenyConnection/PlaySoundEffects/SendMcuTOSocNotice；case8 调 BleGattRemoteDeviceInfoEventComing。"
     },
     {
       "address": "0x435e4",
@@ -14287,9 +14662,10 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::assign<QObject>",
       "relative_path": "functions/0x448da.c",
-      "sha256": "0c280f7f72b0a7f4cd37b6c920712547f45b34df050b1e0569d7920739f1df5b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91d438c69ce1ca023f249fad793851aca0c0d5afdf2337e9b1fa7613abdd4207",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QWeakPointer<QObject>::assign<QObject>(QObject*)：param_1 非空时 QtSharedPointer::ExternalRefCountData::getAndRef(param_1)；与当前值不同时对新计数 ref、对旧计数 deref 并在归零时 operator_delete，然后写入计数与对象指针，末尾析构临时 QWeakPointer。"
     },
     {
       "address": "0x44924",
@@ -14297,9 +14673,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x44924.c",
-      "sha256": "0e04a95367e549cf7856e2bca8702d33ea9f35b283b711a72125458d87140819",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76ea448fe852f4e3a553728857b09f3cc93e672da248ed2c105dd7a97e4d9de8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对 DAT_00082ea4 做 __cxa_guard_acquire/release 保护，operator_new(0x18) 后 BlueToothModulePlugin::BlueToothModulePlugin(this)，QWeakPointer<QObject>::assign<QObject>(&DAT_00082ea8, this)，__aeabi_atexit 注册 QPointer<QObject>::~QPointer；返回 DAT_00082ea8/DAT_00082eac 中有效对象指针或 0。"
     },
     {
       "address": "0x449c4",
@@ -14435,9 +14812,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x465f0.c",
-      "sha256": "6543b1dcc630962555d5225cc353ce7e76f0a2c2438ba3a0265682878df01f82",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0176451f191709853e4b6e3a493d5f849c9bfd741ce11ae26e2ea05a9f191a15",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 param_2==0：param_3==0 时复制 *param_4[1] 的 QByteArray 调 BtPhoneModule::btCallUISignal，param_3==1 时调 BtPhoneModule::btCallStatesSlot；param_2==0xc 且 param_3==1、*param_4[1]==1 时把 QMetaTypeId<BtCallEvent>::qt_metatype_id() 写入 *param_4[0]，否则写 -1；param_2==10 且目标为 btCallUISignal 且成员索引 0 时写 0。"
     },
     {
       "address": "0x46690",
@@ -14613,9 +14991,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x46a50.c",
-      "sha256": "2cd2760f81b5f67c05af5d886e003b21f97f0af4004b59ba7efd1d7fb0c6a54f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42e6e00cb290c7a6324f8bfc032721af1c50a5cf6914f26b89cf6ca89097423a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 且 param_3==0 时取 *(uint**)param_4[1] 的 QString 数据指针，用 ExclusiveAccess/hasExclusiveAccess 循环原子加一，调用 btServiceConCbk::UpdateCustomizeSoundEffects(param_1, QString&)，随后析构 QString；param_2==10 且目标为 UpdateCustomizeSoundEffects 且成员索引 0 时把 0 写入 *param_4[0]。"
     },
     {
       "address": "0x46abc",

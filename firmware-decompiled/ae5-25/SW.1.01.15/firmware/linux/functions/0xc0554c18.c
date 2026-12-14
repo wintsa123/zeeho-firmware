@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__process_echoes 的调用。
+// 功能：处理并提交 n_tty 回显：比较 echo_head 与 echo_tail，持 output_lock 调用 __process_echoes，必要时唤醒线路规程写任务
 // 名称：process_echoes
 // 地址：0xc0554c18
 // 组件：Linux

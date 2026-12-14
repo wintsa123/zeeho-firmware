@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XmlDocument、InitDoc 的调用。
+// 功能：构造文档对象、InitDoc，用给定根节点名 NewElement 并 LinkEndChild 作为根元素。
 // 名称：CreateWithRootNode
 // 地址：0x3940ac
 // 组件：libaws-cpp-sdk-core.so

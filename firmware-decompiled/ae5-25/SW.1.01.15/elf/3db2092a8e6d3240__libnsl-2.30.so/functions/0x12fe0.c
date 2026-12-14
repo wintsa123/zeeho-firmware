@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xdr_string、xdr_bytes 的调用。
+// 功能：实现 xdr_ypreq_key：处理相关业务逻辑；调用 xdr_string、xdr_bytes，根据条件分支处理，返回处理结果。
 // 名称：xdr_ypreq_key
 // 地址：0x12fe0
 // 组件：libnsl-2.30.so

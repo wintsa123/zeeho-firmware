@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_current_mss、tcp_tso_segs 的调用。
+// 功能：按拥塞控制允许的数量从重传队列重发丢失数据，处理重传 skb 的拆分、计数与定时器，必要时继续发送新数据。
 // 名称：tcp_xmit_retransmit_queue.part.0
 // 地址：0xc0669a24
 // 组件：Linux

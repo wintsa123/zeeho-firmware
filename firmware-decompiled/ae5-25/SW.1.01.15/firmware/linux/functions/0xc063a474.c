@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flow_entry_valid_part_0、flow_cache_queue_garbage_part_0 的调用。
+// 功能：按哈希桶遍历并淘汰 flow 表项：检查每桶中表项的代际与有效性，把失效项从哈希链摘除并收集到临时链表，再调用 queue_garbage 批量回收。
 // 名称：__flow_cache_shrink
 // 地址：0xc063a474
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 STRM_BUF_GetStreamSize、GL_SemaphoreTake 的调用。
+// 功能：实现 SOBJ_WaitStreamBufSizeBlocked：检查条件或比较数据并返回判断结果；调用 STRM_BUF_GetStreamSize、GL_SemaphoreTake、GL_SemaphoreGive、__android_log_print，使用字符串 "StreamObject"，根据条件分支处理，读写参数对象字段。
 // 名称：SOBJ_WaitStreamBufSizeBlocked
 // 地址：0x1d418
 // 组件：libpregine.so

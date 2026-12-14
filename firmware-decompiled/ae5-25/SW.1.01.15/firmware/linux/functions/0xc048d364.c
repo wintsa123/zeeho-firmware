@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、get_pfnblock_flags_mask 的调用。
+// 功能：解除页块的迁移隔离：恢复原 migratetype，若页块空闲且仍隔离则把空闲页移回原迁移类型链表并刷新统计
 // 名称：unset_migratetype_isolate
 // 地址：0xc048d364
 // 组件：Linux

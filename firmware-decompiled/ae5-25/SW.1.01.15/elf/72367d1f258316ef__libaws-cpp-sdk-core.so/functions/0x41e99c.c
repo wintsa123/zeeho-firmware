@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_get_access_key_id、aws_byte_buf_init 的调用。
+// 功能：由 AWS 凭据派生 ECDSA P-256 私钥：取 access key/secret key 构造派生输入，以计数器递增生成 HMAC-SHA256 候选并调整到曲线阶范围内，成功则创建密钥对；临时缓冲用 secure cleanup 清零。
 // 名称：aws_ecc_key_pair_new_ecdsa_p256_key_from_aws_credentials
 // 地址：0x41e99c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、mutex_lock 的调用。
+// 功能：实现 cfg80211_process_wdev_events：解析输入并执行相应处理流程；调用 disableIRQinterrupts、mutex_lock、SBORROW4、LZCOUNT、__cfg80211_connect_result，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：cfg80211_process_wdev_events
 // 地址：0x13444
 // 组件：cfg80211.ko

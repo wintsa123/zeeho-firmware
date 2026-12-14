@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init、aws_byte_cursor_from_string 的调用。
+// 功能：为 CONNECT 请求添加 Proxy-Authorization 基本认证头：拼接用户名、冒号和密码，Base64 编码后加上认证方案前缀并作为 HTTP 头加入消息，失败清理缓冲
 // 名称：FUN_0044b31c
 // 地址：0x44b31c
 // 组件：libaws-cpp-sdk-core.so

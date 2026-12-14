@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_nnmod 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 BN_CTX_new、BN_nnmod、BN_is_one、BN_CTX_free，操作全局量 LAB_000f6570，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000f64fc
 // 地址：0xf64fc
 // 组件：libcrypto.so.1.1

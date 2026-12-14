@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regcache_lookup_reg 的调用。
+// 功能：判断寄存器是否需要同步：若不在默认值表中或当前值与默认值不同则返回真。
 // 名称：regcache_reg_needs_sync.part.0
 // 地址：0xc058ecf0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、ConfigWord::GetInstance 的调用。
+// 功能：时间设置页初始化：构造时间制式、在线时间等列表项并初始化列表视图，连接菜单和 IPC 信号。
 // 名称：Init
 // 地址：0x143138
 // 组件：libdashclustoractivity.so

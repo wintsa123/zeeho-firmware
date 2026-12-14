@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：创建分片队列：分配inet_frag_queue、初始化定时器与rbtree、设置key并mod_timer，加入rhashtable并处理竞争。
 // 名称：inet_frag_create
 // 地址：0xc0681304
 // 组件：Linux

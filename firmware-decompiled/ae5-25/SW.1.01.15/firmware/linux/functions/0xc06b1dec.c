@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、HintPreloadData 的调用。
+// 功能：收到一般查询后的组处理：删除组定时器，用prandom_u32与取模随机化报告延迟，再mod_timer重新安排该组的MLD定时器。
 // 名称：igmp6_group_queried
 // 地址：0xc06b1dec
 // 组件：Linux

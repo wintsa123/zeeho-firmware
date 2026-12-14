@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册inet_diag协议handler：mutex保护下把handlers[family][protocol]置位。
 // 名称：inet_diag_register
 // 地址：0xc06876c4
 // 组件：Linux

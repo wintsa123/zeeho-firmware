@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0003c092。
+// 功能：实现 rtw_mi_sreset_adapter_hdl：处理相关业务逻辑；调用 FUN_0003c092。
 // 名称：rtw_mi_sreset_adapter_hdl
 // 地址：0x3d1f4
 // 组件：8821cs.ko

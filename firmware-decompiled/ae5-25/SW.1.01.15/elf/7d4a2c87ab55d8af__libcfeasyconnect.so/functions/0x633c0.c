@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DAT_000d077c 执行掩码为 1 的按位异或操作。
+// 功能：BaseWidget::show3HzBlinkLight：3Hz 闪烁灯刷新槽——根据 +0xd4/+0xd8/+0xdc/+0xe0 四个闪烁对象的模式分别调用对应 on/off 虚函数，并翻转全局相位 DAT_000d077c。
 // 名称：show3HzBlinkLight
 // 地址：0x633c0
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DashTheme01 InitOtaModule 中可见建立信号连接，间接调用目标待核。
+// 功能：DashTheme01::InitOtaModule：向 ModuleManager 取 info 模块并检查 ota 模块是否就绪；未就绪时连接 moduleStateChanged 到 slot_MoudleConnect 等待通知，已就绪时直接调用 ConnectOtaSignal 绑定 OTA 信号，返回 1。
 // 名称：InitOtaModule
 // 地址：0xbfb30
 // 组件：libdashclustoractivity.so

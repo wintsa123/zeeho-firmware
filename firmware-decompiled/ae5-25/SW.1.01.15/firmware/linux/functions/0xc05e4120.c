@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4 的调用。
+// 功能：serport 行规程 ioctl：用 __get_user_4 从用户态取出命令/参数，支持 SERIO_SET_BIND_MODE 等透传 ioctl 到 serio 核心。
 // 名称：serport_ldisc_ioctl
 // 地址：0xc05e4120
 // 组件：Linux

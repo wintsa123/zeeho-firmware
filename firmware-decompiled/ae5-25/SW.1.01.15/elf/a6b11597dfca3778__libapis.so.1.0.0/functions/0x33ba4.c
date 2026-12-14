@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：std::_Rb_tree<int,char>::_M_insert_node：按节点键与插入位置比较确定左右方向，调用 _Rb_tree_insert_and_rebalance 重平衡并递增节点计数。
 // 名称：_M_insert_node
 // 地址：0x33ba4
 // 组件：libapis.so.1.0.0

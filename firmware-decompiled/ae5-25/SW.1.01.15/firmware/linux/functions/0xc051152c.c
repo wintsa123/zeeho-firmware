@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mutex_init 的调用。
+// 功能：DRBG 上下文初始化：对 ctx+0x40 的 drbg_mutex 调用 __mutex_init 初始化互斥锁，返回 0。
 // 名称：drbg_kcapi_init
 // 地址：0xc051152c
 // 组件：Linux

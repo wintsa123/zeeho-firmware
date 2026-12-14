@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_spinlock_free 的调用。
+// 功能：实现 _rtw_free_sta_xmit_priv_lock：清理、释放相关资源或注销对象；调用 _rtw_spinlock_free，读写参数对象字段。
 // 名称：_rtw_free_sta_xmit_priv_lock
 // 地址：0x4de48
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x11b8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d39008、FUN_ram_02d43d52、FUN_ram_02d31168、FUN_ram_02d10b6c，使用字符串 "assertion failed: psEnc->sCmn.nb_subfr == 2 |…"，并访问全局量 LAB_ram_02d39222，根据条件分支处理。
 // 名称：FUN_ram_02d390e2
 // 地址：0x2d390e2
 // 组件：eCos

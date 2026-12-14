@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettext 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0000c4f4、FUN_0000a738、gettext，使用字符串 "Could not change playback rate to %.2f"，并访问全局量 DAT_0000fbe0，根据条件分支处理。
 // 名称：FUN_0000c788
 // 地址：0xc788
 // 组件：gst-play-1.0

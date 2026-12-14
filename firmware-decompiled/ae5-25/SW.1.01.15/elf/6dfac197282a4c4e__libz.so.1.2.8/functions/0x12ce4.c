@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crc32、adler32 的调用。
+// 功能：实现 deflateResetKeep：清理、释放相关资源或注销对象；调用 crc32、adler32、FUN_00016ac8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：deflateResetKeep
 // 地址：0x12ce4
 // 组件：libz.so.1.2.8

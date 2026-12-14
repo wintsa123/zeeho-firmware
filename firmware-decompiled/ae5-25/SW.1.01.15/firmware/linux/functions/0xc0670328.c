@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jiffies_to_usecs、tcp_skb_mark_lost_uncond_verify 的调用。
+// 功能：RACK 丢包判定：按 RACK 定时阈值遍历未确认发送队列，对已超过重排窗口的 skb 调用 tcp_skb_mark_lost_uncond_verify 标记丢失，并递减 packets_out 统计，返回新增丢失数量。
 // 名称：tcp_rack_mark_lost
 // 地址：0xc0670328
 // 组件：Linux

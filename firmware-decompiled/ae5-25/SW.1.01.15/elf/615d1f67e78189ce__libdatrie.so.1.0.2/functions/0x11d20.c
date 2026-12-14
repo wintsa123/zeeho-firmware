@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00010e04。
+// 功能：实现 trie_state_rewind：处理相关业务逻辑；调用 FUN_00010e04，读写参数对象字段。
 // 名称：trie_state_rewind
 // 地址：0x11d20
 // 组件：libdatrie.so.1.0.2

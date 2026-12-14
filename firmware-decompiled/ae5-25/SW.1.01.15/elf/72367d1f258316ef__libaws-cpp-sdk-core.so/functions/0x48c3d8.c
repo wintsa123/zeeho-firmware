@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：解析客户端 PQ 混合密钥份额，读取组号与 KEM 公钥/密文并保存到连接
 // 名称：FUN_0048c3d8
 // 地址：0x48c3d8
 // 组件：libaws-cpp-sdk-core.so

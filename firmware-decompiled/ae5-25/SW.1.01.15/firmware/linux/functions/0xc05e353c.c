@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_attach、dev_warn 的调用。
+// 功能：为 serio 端口自动匹配驱动：调用 device_attach 绑定设备，除 -ENODEV 外的失败会打印告警。
 // 名称：serio_find_driver
 // 地址：0xc05e353c
 // 组件：Linux

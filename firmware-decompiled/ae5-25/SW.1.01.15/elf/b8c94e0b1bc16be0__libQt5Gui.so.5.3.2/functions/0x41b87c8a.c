@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QRegion::boundingRect 的调用。
+// 功能：实现 clipBoundingRect：处理相关业务逻辑；调用 QPainter::clipBoundingRect、QMessageLogger::warning、FUN_41b8ee32、FUN_41afc2d0、QRegion::boundingRect，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB_41b87d28，根据条件分支处理。
 // 名称：clipBoundingRect
 // 地址：0x41b87c8a
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sk_dst_check、__memzero 的调用。
+// 功能：重建 IPv6 传输头：校验/刷新目的缓存，重新解析路由并把结果写回 sk 的 flow。
 // 名称：inet6_sk_rebuild_header
 // 地址：0xc06980c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Dual_Prime_Arithmetic 的调用。
+// 功能：实现 MPEG2_form_predictions：处理相关业务逻辑；调用 FUN_00014b40、MPEG2_Dual_Prime_Arithmetic、puts，使用字符串 "invalid motion_type"，并访问全局量 LAB_00014de0，根据条件分支处理。
 // 名称：MPEG2_form_predictions
 // 地址：0x14c3c
 // 组件：libidirectfbimageprovider_mpeg2.so

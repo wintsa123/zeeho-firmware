@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_derror、ExclusiveAccess 的调用。
+// 功能：实现 direct_processor_post：设置、写入或发送数据；调用 direct_messages_derror、ExclusiveAccess、hasExclusiveAccess、direct_futex_wake，使用字符串 "Direct/Processor: Processing directly failed!…"，根据条件分支处理，包含循环遍历。
 // 名称：direct_processor_post
 // 地址：0x1a498
 // 组件：libdirect-1.6.so.0.3.0

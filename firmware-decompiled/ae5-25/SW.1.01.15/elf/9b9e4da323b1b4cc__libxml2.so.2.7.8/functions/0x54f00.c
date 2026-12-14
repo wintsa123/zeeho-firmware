@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitParser、xmlAllocParserInputBuffer 的调用。
+// 功能：实现 htmlCreatePushParserCtxt：初始化、分配或创建对象并建立所需关联；调用 xmlInitParser、xmlAllocParserInputBuffer、htmlNewParserCtxt、xmlFreeParserInputBuffer、__htmlDefaultSAXHandler，使用字符串 "couldn\'t allocate a new input stream "，根据条件分支处理。
 // 名称：htmlCreatePushParserCtxt
 // 地址：0x54f00
 // 组件：libxml2.so.2.7.8

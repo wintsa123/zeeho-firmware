@@ -1,4 +1,4 @@
-// 功能：功能未能确认；间接跳转在伪代码中表示为通过 DAT_006881ec 的调用。
+// 功能：cJSON 释放包装：把 param_1 交给当前全局 free 钩子
 // 名称：cJSON_free
 // 地址：0x5771f0
 // 组件：libaws-cpp-sdk-core.so

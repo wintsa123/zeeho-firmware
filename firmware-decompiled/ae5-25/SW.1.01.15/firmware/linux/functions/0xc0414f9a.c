@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、DataSynchronizationBarrier 的调用。
+// 功能：Cortex-A9 errata 处理：配置 ACTLR 位并返回修正后的控制寄存器值
 // 名称：__ca9_errata
 // 地址：0xc0414f9a
 // 组件：Linux

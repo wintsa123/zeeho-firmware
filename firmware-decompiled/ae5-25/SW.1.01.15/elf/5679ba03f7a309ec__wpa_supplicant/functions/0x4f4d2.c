@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset、free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00048b34、FUN_000ce024、memset、FUN_00053f14、FUN_0004aa64，使用字符串 "P2P: Update Listen channel to %u based on ope…"，并访问全局量 LAB_0004f598，根据条件分支处理。
 // 名称：FUN_0004f4d2
 // 地址：0x4f4d2
 // 组件：wpa_supplicant

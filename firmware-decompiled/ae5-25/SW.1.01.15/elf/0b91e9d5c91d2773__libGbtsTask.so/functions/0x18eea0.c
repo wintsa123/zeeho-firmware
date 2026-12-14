@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存、逐字节比较两段内存的操作。
+// 功能：实现 CsrSdReadServiceListExt：查询、读取或获取所需数据；调用 FUN_0018e9cc、__stack_chk_fail、CsrPmemAlloc、memcmp，操作全局量 LAB_0018eec6、LAB_0018eef8，根据条件分支处理，包含循环遍历。
 // 名称：CsrSdReadServiceListExt
 // 地址：0x18eea0
 // 组件：libGbtsTask.so

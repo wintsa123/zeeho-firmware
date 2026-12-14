@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：StlAllocator<aws_credentials_provider*>::allocate：调用 aws_mem_acquire 为提供器指针数组申请 n 个指针大小内存。
 // 名称：allocate
 // 地址：0x3f03c4
 // 组件：libaws-cpp-sdk-core.so

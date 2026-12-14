@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar13 偏移 0x18 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1a41a、FUN_ram_02e6ecc0、FUN_ram_02e6869e、FUN_ram_02e6c17e、FUN_ram_02e6e7e8，使用字符串 "[PE] Close Current File Fail "，并访问全局量 LAB_ram_02dc1332，根据条件分支处理。
 // 名称：FUN_ram_02dc1028
 // 地址：0x2dc1028
 // 组件：eCos

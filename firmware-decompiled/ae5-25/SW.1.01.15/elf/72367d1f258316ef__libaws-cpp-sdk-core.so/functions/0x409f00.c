@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_retry_strategy_acquire_retry_token 的调用。
+// 功能：使用缓存的 IMDSv2 token 异步发起资源请求：按 token 状态（复制成功、需等待、异常）决定申请重试令牌或直接返回。
 // 名称：s_get_resource_async_with_imds_token
 // 地址：0x409f00
 // 组件：libaws-cpp-sdk-core.so

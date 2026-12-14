@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。
+// 功能：实现 talkieLoop：处理相关业务逻辑；调用 block、CarbitECSDK::P2CService::talkieLoop、ecLog、DataMemoryBarrier、ECContext::getTransportLoop，使用字符串 "DEBUG"，并访问全局量 LAB_0011148c，根据条件分支处理。
 // 名称：talkieLoop
 // 地址：0x11145c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDataStream::atEnd、QArrayData::allocate 的调用。
+// 功能：实现 decodeData：解析输入并执行相应处理流程；调用 QAbstractItemModel::decodeData、QDataStream::atEnd、FUN_41580a00、FUN_4150a23c、FUN_41580c48，操作全局量 LAB_4157e9fe、LAB_4157e9e2，根据条件分支处理，包含循环遍历。
 // 名称：decodeData
 // 地址：0x4157e790
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：读取 os_desc 是否启用的开关：读取 gadget 结构偏移 0x2b4 的字节并用 %d 格式化输出。
 // 名称：os_desc_use_show
 // 地址：0xc05d1538
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、assoc_array_walk 的调用。
+// 功能：为 assoc_array 的插入操作构造编辑计划：调用 walk 定位、按需拆分或合并节点、分配新节点并设置 shortcut，失败时调用 cancel_edit 回滚已分配节点。
 // 名称：assoc_array_insert
 // 地址：0xc053f050
 // 组件：Linux

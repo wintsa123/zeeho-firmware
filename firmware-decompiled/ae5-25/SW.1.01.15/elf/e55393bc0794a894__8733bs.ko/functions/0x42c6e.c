@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、rtw_msleep_os 的调用。
+// 功能：实现 rtw_cpwm_polling：处理相关业务逻辑；调用 _rtw_get_current_time、rtw_msleep_os、rtw_hal_get_hwreg、_rtw_read8、printk，使用字符串 "%s%sRTW: %s: polling cpwm OK! rpwm_retry=%d, …"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_cpwm_polling
 // 地址：0x42c6e
 // 组件：8733bs.ko

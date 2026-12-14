@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、Message::setTarget 的调用。
+// 功能：实现 obtainMessage：输出日志或调试信息；调用 HierarchicalStateMachine::Handler::obtainMessage、Message::Message、FUN_0001b952、Message::setTarget、FUN_0001b920，读写参数对象字段，返回处理结果。
 // 名称：obtainMessage
 // 地址：0x1b9f2
 // 组件：libHStateMachine.so.2.0.3

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT936Module::final 的调用。
+// 功能：BT936 插件收尾：模块存在时调用模块的 final。
 // 名称：final
 // 地址：0x17370
 // 组件：libbt936module.so

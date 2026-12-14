@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 _DAT_c083fdb0 的操作。
+// 功能：设置全局默认 irq_domain（default_irq_host），供未显式指定 domain 的中断映射使用
 // 名称：irq_set_default_host
 // 地址：0xc0441680
 // 组件：Linux

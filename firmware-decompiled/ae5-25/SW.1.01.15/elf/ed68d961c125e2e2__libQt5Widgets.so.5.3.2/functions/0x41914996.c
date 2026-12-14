@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 mergeCurrentCharFormat：转换、编码或序列化数据；调用 QPlainTextEdit::mergeCurrentCharFormat，操作全局量 LAB_41864868，读写参数对象字段，返回处理结果。
 // 名称：mergeCurrentCharFormat
 // 地址：0x41914996
 // 组件：libQt5Widgets.so.5.3.2

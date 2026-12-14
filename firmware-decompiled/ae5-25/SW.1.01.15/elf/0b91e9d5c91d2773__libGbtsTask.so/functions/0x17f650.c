@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffff 写入 param_1 偏移 0xbc 处的操作。
+// 功能：实现 CsrSppAmReleaseCfm：清理、释放相关资源或注销对象；调用 block，读写参数对象字段。
 // 名称：CsrSppAmReleaseCfm
 // 地址：0x17f650
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_inode、current_time 的调用。
+// 功能：创建设备节点 pty：new_inode 分配 inode、init_special_inode 设为字符设备并写入设备号，d_alloc_name 命名、d_add 加入 pts 目录并触发 fsnotify。
 // 名称：devpts_pty_new
 // 地址：0xc04d1f8c
 // 组件：Linux

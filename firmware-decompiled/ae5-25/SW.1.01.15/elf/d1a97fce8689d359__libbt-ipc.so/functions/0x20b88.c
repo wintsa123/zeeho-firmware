@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00048fbc 是否为空。
+// 功能：实现 spp_app_socket_thread：处理相关业务逻辑；调用 is_log_enable、get_log_level、syscall、__android_log_print、prctl，使用字符串 "goc-ipc"，并访问全局量 DAT_0004901c，根据条件分支处理。
 // 名称：spp_app_socket_thread
 // 地址：0x20b88
 // 组件：libbt-ipc.so

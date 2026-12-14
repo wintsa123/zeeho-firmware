@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、mbrtowc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strlen、mbrtowc、coprocessor_movefromRt，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41e1a2b4
 // 地址：0x41e1a2b4
 // 组件：libc-2.30.so

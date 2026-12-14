@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlIOErr、strcmp 的调用。
+// 功能：实现 xmlNanoHTTPMethodRedir：处理相关业务逻辑；调用 FUN_00078c5c、FUN_00078a98、__xmlIOErr、FUN_000785e8、strcmp，使用字符串 "GET"，并访问全局量 DAT_000f72bc，根据条件分支处理。
 // 名称：xmlNanoHTTPMethodRedir
 // 地址：0x78d34
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 v7_invalidate_l1、__v7_setup_cont 的调用。
+// 功能：Cortex-A7 MP 平台启动回调：保存 MPIDR 等参数后使 L1 失效并继续初始化
 // 名称：__v7_ca7mp_setup
 // 地址：0xc0414f7e
 // 组件：Linux

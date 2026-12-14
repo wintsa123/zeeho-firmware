@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_find、OBJ_bsearch_ 的调用。
+// 功能：实现 EVP_PKEY_asn1_find：查询、读取或获取所需数据；调用 OPENSSL_sk_find、OBJ_bsearch_、ENGINE_get_pkey_asn1_meth_engine、ENGINE_get_pkey_asn1_meth、OPENSSL_sk_value，操作全局量 DAT_001dc928、PTR_DAT_001db7c0，根据条件分支处理，包含循环遍历。
 // 名称：EVP_PKEY_asn1_find
 // 地址：0x6c010
 // 组件：libcrypto.so.1.1

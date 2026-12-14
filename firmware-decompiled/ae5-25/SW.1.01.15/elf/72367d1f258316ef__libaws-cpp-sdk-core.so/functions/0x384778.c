@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::find_first_of、std::__cxx11::string::string 的调用。
+// 功能：Endpoint 的 PercentDecode 实现：按百分号编码规则解码输入字符串（%XX 转字节），返回解码结果并处理非法序列。
 // 名称：PercentDecode
 // 地址：0x384778
 // 组件：libaws-cpp-sdk-core.so

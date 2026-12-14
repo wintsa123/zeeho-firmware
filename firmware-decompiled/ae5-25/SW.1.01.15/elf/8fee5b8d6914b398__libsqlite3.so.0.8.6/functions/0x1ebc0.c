@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_mutex_leave 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 sqlite3_mutex_enter、sqlite3_mutex_leave、sqlite3_free，操作全局量 DAT_0009a1c0、DAT_0009a1c4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001ebc0
 // 地址：0x1ebc0
 // 组件：libsqlite3.so.0.8.6

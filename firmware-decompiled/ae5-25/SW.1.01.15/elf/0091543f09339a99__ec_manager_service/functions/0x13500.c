@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__throw_length_error 的调用。
+// 功能：std::vector<std::string> 的 _M_realloc_insert 实现：在 vector 末尾追加字符串，容量不足时扩容、移动旧元素并释放旧缓冲区。
 // 名称：FUN_00013500
 // 地址：0x13500
 // 组件：ec_manager_service

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、VectorShiftRight 的调用。
+// 功能：实现 avio_read：中止执行流程或报告断言失败；调用 memcpy、VectorShiftRight、VectorAdd、ffio_set_buf_size、av_log，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 LAB_0002f1dc，根据条件分支处理。
 // 名称：avio_read
 // 地址：0x2f078
 // 组件：libavformat.so.56.15.102

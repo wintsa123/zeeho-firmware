@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_destroy、iounmap 的调用。
+// 功能：设备管理版本 iounmap：先用 devres_destroy 查找并注销该映射的 devres 资源，再调用 iounmap 解除映射；未找到资源时 warn_slowpath_null 告警。
 // 名称：devm_iounmap
 // 地址：0xc053e9cc
 // 组件：Linux

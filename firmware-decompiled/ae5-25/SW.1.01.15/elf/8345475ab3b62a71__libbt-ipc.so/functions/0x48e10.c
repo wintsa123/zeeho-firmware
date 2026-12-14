@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_bip_client_init、remove_path 的调用。
+// 功能：切换 AVRCP 封面传输状态：初始化 BIP 客户端、创建/删除目录并在状态变化时上报 AT_INDICATE_STAT。
 // 名称：coverart_set_state
 // 地址：0x48e10
 // 组件：libbt-ipc.so

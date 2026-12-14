@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、operator_delete__ 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 operator_new、operator_new__、operator_delete__、operator_delete、FUN_0005e0cc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0005ea68
 // 地址：0x5ea68
 // 组件：gocsdk

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_print、g_assertion_message_expr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_print、g_assertion_message_expr、g_dbus_connection_signal_subscribe，使用字符串 "The name %s is owned by %s "，并访问全局量 DAT_00010338，根据条件分支处理。
 // 名称：FUN_0000dde4
 // 地址：0xdde4
 // 组件：gdbus

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module、Pwd_mcu_0304 的调用。
+// 功能：实现 Driver_CsrTmBlueCoreBcspInit：初始化、分配或创建对象并建立所需关联；调用 driver_get_module、Pwd_mcu_0304、rda_poweron_init、Pwd_mcu_inter、CsrTmBlueCoreTransportInit，根据条件分支处理。
 // 名称：Driver_CsrTmBlueCoreBcspInit
 // 地址：0x32720
 // 组件：libGbtsDriver.so

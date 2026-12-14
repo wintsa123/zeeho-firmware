@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：创建不拥有内存的端点游标；入参 param_1、param_2、param_3，返回处理结果。
 // 名称：aws_endpoints_non_owning_cursor_create
 // 地址：0x555bdc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lzo1x_decompress_safe 的调用。
+// 功能：LZO-RLE 解压：调用 lzo1x_decompress_safe 按输出容量上限安全解压，成功更新输出长度返回 0，失败返回 -EINVAL。
 // 名称：lzorle_decompress
 // 地址：0xc0510c48
 // 组件：Linux

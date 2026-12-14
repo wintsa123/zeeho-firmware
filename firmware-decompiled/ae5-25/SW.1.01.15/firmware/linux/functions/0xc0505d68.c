@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_spawn_alg、crypto_create_tfm 的调用。
+// 功能：从 crypto_spawn 实例取出底层算法并由 crypto_create_tfm 创建新的转换对象，创建失败时调用 crypto_mod_put 释放算法模块引用。
 // 名称：crypto_spawn_tfm2
 // 地址：0xc0505d68
 // 组件：Linux

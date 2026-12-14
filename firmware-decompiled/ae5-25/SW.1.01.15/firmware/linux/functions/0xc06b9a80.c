@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_release_private 的调用。
+// 功能：/proc/net/ip6_flowlabel序列文件释放：调用seq_release_private。
 // 名称：ip6fl_seq_release
 // 地址：0xc06b9a80
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_center_ch、rtw_get_on_oper_ch_time 的调用。
+// 功能：实现 rtw_dfs_rd_hdl：处理相关业务逻辑；调用 rtw_get_center_ch、rtw_get_on_oper_ch_time、_rtw_get_passing_time_ms、_rtw_get_current_time、_rtw_time_after，使用字符串 "%s%sRTW: %s radar detected on test mode, trig…"，并访问全局量 LAB_00013436，根据条件分支处理。
 // 名称：rtw_dfs_rd_hdl
 // 地址：0x133fc
 // 组件：8821cs.ko

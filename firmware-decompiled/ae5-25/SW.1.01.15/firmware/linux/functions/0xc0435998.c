@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：进入 idle 时折叠负载：计算 rq 时钟与上次采样点的差值，并累加到 per-CPU 的负载折叠数组（用独占原子读改写保护）。
 // 名称：calc_load_enter_idle
 // 地址：0xc0435998
 // 组件：Linux

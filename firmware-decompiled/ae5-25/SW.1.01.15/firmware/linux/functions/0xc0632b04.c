@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__rtnl_link_register 的调用。
+// 功能：rtnl_link_register 的加锁封装：持有 RTNL 互斥锁调用 __rtnl_link_register 注册链路类型，随后执行 netdev_run_todo。
 // 名称：rtnl_link_register
 // 地址：0xc0632b04
 // 组件：Linux

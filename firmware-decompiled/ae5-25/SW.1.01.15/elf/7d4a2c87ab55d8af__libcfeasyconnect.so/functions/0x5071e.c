@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<QTouchEvent::TouchPoint>::detach_helper：写时复制分离列表，node_copy 全部元素后递减旧数据引用计数。
 // 名称：detach_helper
 // 地址：0x5071e
 // 组件：libcfeasyconnect.so

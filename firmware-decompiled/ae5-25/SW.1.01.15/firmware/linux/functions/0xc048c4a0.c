@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lru_add_drain_all 的调用。
+// 功能：迁移前全局准备：调用 lru_add_drain_all 把各 CPU 临时 LRU 批中的页刷入 LRU 链，便于隔离
 // 名称：migrate_prep
 // 地址：0xc048c4a0
 // 组件：Linux

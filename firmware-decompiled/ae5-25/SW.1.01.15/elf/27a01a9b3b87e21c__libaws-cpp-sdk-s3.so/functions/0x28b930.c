@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>、allocator、FUN_00290a74、FUN_00290a8a，返回处理结果。
 // 名称：FUN_0028b930
 // 地址：0x28b930
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：带分配器的区间销毁转发：调用 _Destroy<TraceInfo*> 析构 vector<TraceInfo> 的 [first,last) 元素。
 // 名称：_Destroy<testing::internal::TraceInfo*,testing::internal::TraceInfo>
 // 地址：0xcc936
 // 组件：libtesting-resources.so

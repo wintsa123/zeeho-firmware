@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 preempt_schedule_common 的调用。
+// 功能：条件重调度点(_cond_resched)：当抢占计数为0且当前线程 TIF_NEED_RESCHED 置位时，调用 preempt_schedule_common 执行一次抢占调度并返回1，表示发生过调度；否则返回由 thread_info flags 低位计算出的值(未调度时为0)。
 // 名称：_cond_resched
 // 地址：0xc06cd11c
 // 组件：Linux

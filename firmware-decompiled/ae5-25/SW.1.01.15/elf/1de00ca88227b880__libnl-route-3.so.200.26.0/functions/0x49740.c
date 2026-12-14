@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 rtnl_route_set_metric：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x4000、0xfffffff8，返回处理结果。
 // 名称：rtnl_route_set_metric
 // 地址：0x49740
 // 组件：libnl-route-3.so.200.26.0

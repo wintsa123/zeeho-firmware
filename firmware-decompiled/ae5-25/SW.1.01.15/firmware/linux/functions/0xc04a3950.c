@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dentry_needs_remove_privs_part_0 的调用。
+// 功能：dentry_needs_remove_privs：对 dentry 的 inode 判断是否需要清除 suid/sgid 或 file capabilities，返回 ATTR_KILL_* 掩码（实现转发到从 rename_lock 上下文拆出的 part 函数）。
 // 名称：dentry_needs_remove_privs
 // 地址：0xc04a3950
 // 组件：Linux

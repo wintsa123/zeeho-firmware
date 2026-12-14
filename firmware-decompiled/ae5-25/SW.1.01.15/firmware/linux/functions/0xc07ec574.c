@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_netdev_mqs、register_netdev 的调用。
+// 功能：为网络命名空间分配并注册 loopback 回环设备，将设备保存到 net->loopback_dev；注册失败时释放设备或触发内核错误。
 // 名称：loopback_net_init
 // 地址：0xc07ec574
 // 组件：Linux

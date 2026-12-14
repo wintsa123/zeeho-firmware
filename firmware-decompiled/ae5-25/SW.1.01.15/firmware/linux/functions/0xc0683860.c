@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x150 处的操作。
+// 功能：设置隧道设备MTU：根据封装开销与dev->min_mtu/max_mtu计算并写入新MTU，返回错误/0。
 // 名称：__ip_tunnel_change_mtu
 // 地址：0xc0683860
 // 组件：Linux

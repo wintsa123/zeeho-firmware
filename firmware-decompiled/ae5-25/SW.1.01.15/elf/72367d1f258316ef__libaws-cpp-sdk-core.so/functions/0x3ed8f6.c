@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Crt::Auth::Credentials::GetUnderlyingHandle、shared_ptr 的调用。
+// 功能：Delegate 凭证获取回调：调用用户 std::function<std::shared_ptr<Credentials>()> 取凭证，经 GetUnderlyingHandle 取出 aws_credentials* 并连同错误码 0 传给底层回调。
 // 名称：FUN_003ed8f6
 // 地址：0x3ed8f6
 // 组件：libaws-cpp-sdk-core.so

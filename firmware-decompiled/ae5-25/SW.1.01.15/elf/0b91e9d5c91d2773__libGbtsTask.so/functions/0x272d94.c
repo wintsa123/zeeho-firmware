@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SIG_SignalCreateConnectRsp、SIGH_DuplicateSetResponse 的调用。
+// 功能：实现 CID_FsmSmAccessCfmNok：处理相关业务逻辑；调用 SIG_SignalCreateConnectRsp、SIGH_DuplicateSetResponse、SIGH_SignalSend、CID_Destroy、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CID_FsmSmAccessCfmNok
 // 地址：0x272d94
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、android::Mutex::lock 的调用。
+// 功能：实现 binderDied：处理相关业务逻辑；调用 usb::UsbManagerNotifierDeathRecipient::binderDied、__android_log_print、android::Mutex::lock、FUN_0002af48、sp，使用字符串 "IUsbManager"，根据条件分支处理，包含循环遍历。
 // 名称：binderDied
 // 地址：0x2b6f0
 // 组件：libusb_common.so.2.9.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_init_sock 的调用。
+// 功能：初始化IPv6 TCP套接字：调用tcp_init_sock并设置IPv6私有默认参数。
 // 名称：tcp_v6_init_sock
 // 地址：0xc06b57a0
 // 组件：Linux

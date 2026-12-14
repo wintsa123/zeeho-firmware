@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StatisticsTool::StatisticsTool、std::__throw_system_error 的调用。
+// 功能：实现 uploadEnvironmentStatus：处理相关业务逻辑；调用 CarbitECSDK::ECSDKImp::uploadEnvironmentStatus、FUN_000ec05c、StatisticsTool::StatisticsTool、operator_delete、pthread_mutex_lock，使用字符串 "uploadEnvironmentStatus"，根据条件分支处理，读写参数对象字段。
 // 名称：uploadEnvironmentStatus
 // 地址：0xed99c
 // 组件：libECSDK.so

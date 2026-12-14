@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_frag_kill、dev_get_by_index_rcu 的调用。
+// 功能：IPv6分片重组超时处理：inet_frag_kill标记删除，按入接口取设备并用icmpv6_send回ICMPv6超时，随后释放分片队列与skb。
 // 名称：ip6_frag_expire
 // 地址：0xc06b46f0
 // 组件：Linux

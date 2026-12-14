@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_cmp、ASN1_STRING_cmp 的调用。
+// 功能：实现 ASN1_TYPE_cmp：处理相关业务逻辑；调用 OBJ_cmp、ASN1_STRING_cmp，根据条件分支处理，返回处理结果。
 // 名称：ASN1_TYPE_cmp
 // 地址：0x1d74d8
 // 组件：libECSDK.so

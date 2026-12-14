@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_SetupParkline::setupUi：构建折线设置界面，1024x600 窗口、纵向布局与左右两个 SpIconButton（Close/Ok，使用 :/images/06_btn_n.png 与 :/images/06_btn_d.png），末尾 retranslateUi 与 connectSlotsByName。
 // 名称：setupUi
 // 地址：0x88728
 // 组件：libsetupviews.so.1.0.0

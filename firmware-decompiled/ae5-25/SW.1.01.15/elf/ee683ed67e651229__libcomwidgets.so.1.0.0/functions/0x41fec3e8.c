@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：SpRollingText::text() const：返回偏移 0x28 的 QString 文本并内联执行引用计数自旋自增。
 // 名称：text
 // 地址：0x41fec3e8
 // 组件：libcomwidgets.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、EVP_MD_size 的调用。
+// 功能：实现 PKCS1_MGF1：处理相关业务逻辑；调用 EVP_MD_CTX_new、EVP_MD_size、EVP_DigestInit_ex、EVP_DigestUpdate、EVP_DigestFinal_ex，操作全局量 LAB_00139a9a、LAB_00139a82，根据条件分支处理，包含循环遍历。
 // 名称：PKCS1_MGF1
 // 地址：0x1399dc
 // 组件：libcrypto.so.1.1

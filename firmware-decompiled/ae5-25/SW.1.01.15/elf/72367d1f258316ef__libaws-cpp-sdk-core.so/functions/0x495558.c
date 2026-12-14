@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_config_free_cert_chain_and_key、s2n_config_free_dhparams 的调用。
+// 功能：释放 s2n_config 内部字段但保留配置对象内存
 // 名称：FUN_00495558
 // 地址：0x495558
 // 组件：libaws-cpp-sdk-core.so

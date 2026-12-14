@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 sma->undo_list 中查找 pid 对应的 sem_undo 记录：命中后从链表摘除并移到链表头（LRU），返回该 undo 结构。
 // 名称：lookup_undo
 // 地址：0xc04fc8e0
 // 组件：Linux

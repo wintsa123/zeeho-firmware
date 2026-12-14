@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __enable_shared_from_this_base 的调用。
+// 功能：为 StdIOStreamInputStream 初始化 enable_shared_from_this 基类：找到继承基类后绑定 this 与控制块弱引用。
 // 名称：_M_enable_shared_from_this_with<Aws::Crt::Io::StdIOStreamInputStream,Aws::Crt::Io::StdIOStreamInputStream>
 // 地址：0x3fa8ae
 // 组件：libaws-cpp-sdk-core.so

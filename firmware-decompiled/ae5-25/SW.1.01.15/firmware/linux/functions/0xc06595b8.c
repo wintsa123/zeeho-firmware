@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：初始化 inet_hashinfo 的监听哈希表：遍历桶并初始化各自的 spinlock 与 hlist 头（空桶）。
 // 名称：inet_hashinfo_init
 // 地址：0xc06595b8
 // 组件：Linux

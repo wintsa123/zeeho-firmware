@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 underflow_error、_ITM_memcpyRnWt 的调用。
+// 功能：实现 string_const&)：处理相关业务逻辑；调用 std::underflow_error::underflow_error、std::__cxx11::string_const__、underflow_error、_ITM_memcpyRnWt、_txnal_runtime_error_get_msg。
 // 名称：string_const&)
 // 地址：0x41cb82b8
 // 组件：libstdc++.so.6.0.28

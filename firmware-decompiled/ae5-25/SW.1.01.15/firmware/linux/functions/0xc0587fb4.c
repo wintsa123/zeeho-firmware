@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bitmap_print_to_pagebuf 的调用。
+// 功能：导出 CPU thread_siblings_list 列表格式（如 0,2），按位图打印 CPU 编号列表。
 // 名称：thread_siblings_list_show
 // 地址：0xc0587fb4
 // 组件：Linux

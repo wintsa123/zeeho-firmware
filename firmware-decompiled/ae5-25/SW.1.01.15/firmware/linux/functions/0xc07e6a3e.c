@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_remove_range 的调用。
+// 功能：按内存上限截断 memblock 内存：找到达到 limit 的物理地址，调用 memblock_remove_range 从 memory 与 reserved 区域均移除超出部分。
 // 名称：memblock_enforce_memory_limit
 // 地址：0xc07e6a3e
 // 组件：Linux

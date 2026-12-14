@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、avfilter_config_links 的调用。
+// 功能：实现 avfilter_config_links：处理相关业务逻辑；调用 av_log、linked、config_props，使用字符串 "Not all input and output are properly linked …"，并访问全局量 LAB_00038cb6，根据条件分支处理。
 // 名称：avfilter_config_links
 // 地址：0x38b1c
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fwnode_property_read_string_array 的调用。
+// 功能：通用 fwnode 字符串数组属性读取接口：按类型分派调用 __fwnode_property_read_string_array。
 // 名称：fwnode_property_read_string_array
 // 地址：0xc0588448
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000eeb44、FUN_000dc2a8。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000eeb44、FUN_000dc2a8、FUN_000e28fc、variables、__lsan_register_root_region，使用字符串 "report_objects"，并访问全局量 DAT_00189aa4，读写参数对象字段。
 // 名称：FUN_000ef160
 // 地址：0xef160
 // 组件：libasan.so.5.0.0

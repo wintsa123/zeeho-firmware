@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、fileno 的调用。
+// 功能：实现 perror：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_41da6e10、fileno、dup、fdopen，使用字符串 "w+"，根据条件分支处理。
 // 名称：perror
 // 地址：0x41da6e68
 // 组件：libc-2.30.so

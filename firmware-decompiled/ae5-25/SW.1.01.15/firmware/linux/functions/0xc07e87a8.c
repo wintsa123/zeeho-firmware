@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、sysfs_create_mount_point 的调用。
+// 功能：初始化 configfs：创建 configfs_dir_cache，注册 configfs 文件系统并在 sysfs 下建立 /sys/kernel/config 挂载点，任一步失败时回滚挂载点、文件系统与缓存并打印错误。
 // 名称：configfs_init
 // 地址：0xc07e87a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _List::_Impl_deleter::operator、memchr 的调用。
+// 功能：实现 _M_split_cmpts：复制、移动或整理数据；调用 std::filesystem::__cxx11::path::_M_split_cmpts、_List::_Impl_deleter::operator、operator_delete、memset、memchr，使用字符串 "%s: __pos (which is %zu) > __size (which is %…"，并访问全局量 LAB_41d248b8，根据条件分支处理。
 // 名称：_M_split_cmpts
 // 地址：0x41d24560
 // 组件：libstdc++.so.6.0.28

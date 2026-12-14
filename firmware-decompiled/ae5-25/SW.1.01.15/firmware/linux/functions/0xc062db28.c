@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_flush 的调用。
+// 功能：清空设备的设备地址列表 dev->dev_addrs，并把 dev->dev_addr 指针置空。
 // 名称：dev_addr_flush
 // 地址：0xc062db28
 // 组件：Linux

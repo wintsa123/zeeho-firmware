@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hwaddr_aton、snprintf 的调用。
+// 功能：实现 cli_txt_list_add_addr：设置、写入或发送数据；调用 hwaddr_aton、snprintf、cli_txt_list_add，使用字符串 "%02x:%02x:%02x:%02x:%02x:%02x"，根据条件分支处理，返回处理结果。
 // 名称：cli_txt_list_add_addr
 // 地址：0x1a7aa
 // 组件：libwpa_cli.so

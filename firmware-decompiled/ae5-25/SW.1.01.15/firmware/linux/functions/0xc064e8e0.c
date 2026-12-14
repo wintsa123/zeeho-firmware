@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_bits 的调用。
+// 功能：xt NFQUEUE target v3：在 v1 基础上支持队列号范围（queue-balance/queue-cpu-fanout）与 hash 配置，解析报文网络头计算校验和与哈希队列号，返回带队列号的 NFQUEUE 裁决码。
 // 名称：nfqueue_tg_v3
 // 地址：0xc064e8e0
 // 组件：Linux

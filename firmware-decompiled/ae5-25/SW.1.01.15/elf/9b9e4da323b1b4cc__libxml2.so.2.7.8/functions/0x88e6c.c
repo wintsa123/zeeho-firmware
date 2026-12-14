@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaNewParserCtxt、xmlSchemaSetParserErrors 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 xmlSchemaNewParserCtxt、xmlSchemaSetParserErrors、xmlSchemaSetParserStructuredErrors、FUN_00079a40、FUN_00077c48，使用字符串 "xmlSchemaCreatePCtxtOnVCtxt"，并访问全局量 DAT_000b10d3，根据条件分支处理。
 // 名称：FUN_00088e6c
 // 地址：0x88e6c
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：退出网络命名空间时释放 netdevice sysctl 表参数：kfree net+0xa8(netdev sysctl 头)与 net+0xac 指向的两个表数组。
 // 名称：netdev_exit
 // 地址：0xc06cc16c
 // 组件：Linux

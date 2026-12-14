@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验页在 mm/addr 的 PTE 映射：逐级取 pmd/pte，检查 PTE present（可由参数控制），比较 pte_pfn 与 page 的 pfn，返回 pte 并把对应 pte 锁写入输出参数，否则 NULL。
 // 名称：__page_check_address
 // 地址：0xc04817a8
 // 组件：Linux

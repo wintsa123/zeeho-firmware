@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：实现 _M_emplace_equal<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,SPCallbackBas…：检查条件或比较数据并返回判断结果；调用 std::allocator<unsigned char> >, SPCallbackBase*> >、std::allocator<unsigned_char>>,SPCallbackBase*>>、operator_new、__lexicographical_com…
 // 名称：_M_emplace_equal<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,SPCallbackBase*>>
 // 地址：0x386b4
 // 组件：libspbluetooth.so

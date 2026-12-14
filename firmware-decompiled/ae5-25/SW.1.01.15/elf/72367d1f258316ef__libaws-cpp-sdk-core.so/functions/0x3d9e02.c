@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：uninitialized_copy 的内层实现：对源迭代器区间的 Aws::Endpoint::EndpointParameter 元素逐个调用 _Construct 拷贝构造到 Aws::Endpoint::EndpointParameter* 并返回尾指针，异常时回滚已构造对象。
 // 名称：__uninit_copy<std::move_iterator<Aws::Endpoint::EndpointParameter*>,Aws::Endpoint::EndpointParameter*>
 // 地址：0x3d9e02
 // 组件：libaws-cpp-sdk-core.so

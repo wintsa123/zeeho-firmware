@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<configItem>::detach_helper：分离共享列表并 node_copy 全部配置项节点，旧块引用归零时用 FUN_0011441c 释放。
 // 名称：detach_helper
 // 地址：0x1148ce
 // 组件：libdashclustoractivity.so

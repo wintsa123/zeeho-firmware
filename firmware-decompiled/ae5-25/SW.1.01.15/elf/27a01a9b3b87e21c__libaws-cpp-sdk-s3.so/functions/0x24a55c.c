@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 GetBucketLogging：查询、读取或获取所需数据；调用 Aws::S3::S3Client::GetBucketLogging、Aws::Utils::Outcome<Aws::S3::Model::GetBucketLoggingResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICounte…
 // 名称：GetBucketLogging
 // 地址：0x24a55c
 // 组件：libaws-cpp-sdk-s3.so

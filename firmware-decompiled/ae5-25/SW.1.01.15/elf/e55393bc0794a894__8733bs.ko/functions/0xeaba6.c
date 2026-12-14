@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_pause_dm_watchdog 的调用。
+// 功能：实现 phydm_check_hang_init：检查条件或比较数据并返回判断结果；调用 phydm_pause_dm_watchdog，读写参数对象字段。
 // 名称：phydm_check_hang_init
 // 地址：0xeaba6
 // 组件：8733bs.ko

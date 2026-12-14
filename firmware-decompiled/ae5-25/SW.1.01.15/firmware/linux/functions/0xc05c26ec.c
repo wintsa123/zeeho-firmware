@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的清除路径（usb_clear_halt），调用 usb_control_msg、usb_hcd_reset_endpoint。
+// 功能：向设备发送 CLEAR_FEATURE(ENDPOINT_HALT) 清除端点停止位，成功后重置对应 HCD 端点状态。
 // 名称：usb_clear_halt
 // 地址：0xc05c26ec
 // 组件：Linux

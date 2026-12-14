@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 DAT_001386a0 的操作。
+// 功能：实现 driver_CsrUartDrvRegister：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_001386a0、DAT_0013132c。
 // 名称：driver_CsrUartDrvRegister
 // 地址：0x28590
 // 组件：libGbtsDriver.so

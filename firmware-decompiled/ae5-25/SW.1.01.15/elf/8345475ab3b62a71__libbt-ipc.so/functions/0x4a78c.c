@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_sink_get_state、bd_addr_to_str 的调用。
+// 功能：处理 HFP 用户侧连接超时：连接中状态超时则中止连接、停止连接器并断开所有 profile。
 // 名称：hfp_sink_user_conn_timeout
 // 地址：0x4a78c
 // 组件：libbt-ipc.so

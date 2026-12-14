@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、s2n_error_get_type 的调用。
+// 功能：执行状态机处理函数，清理错误位、完成头部并分发后续 I/O 处理
 // 名称：FUN_004b051e
 // 地址：0x4b051e
 // 组件：libaws-cpp-sdk-core.so

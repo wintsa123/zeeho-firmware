@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_get_default_digest_nid、OBJ_nid2sn 的调用。
+// 功能：实现 PKCS7_add_signature：设置、写入或发送数据；调用 EVP_PKEY_get_default_digest_nid、OBJ_nid2sn、EVP_get_digestbyname、ERR_put_error、PKCS7_SIGNER_INFO_new，使用字符串 "pk7_lib.c"，并访问全局量 LAB_001bbc20，根据条件分支处理。
 // 名称：PKCS7_add_signature
 // 地址：0x1bbc10
 // 组件：libECSDK.so

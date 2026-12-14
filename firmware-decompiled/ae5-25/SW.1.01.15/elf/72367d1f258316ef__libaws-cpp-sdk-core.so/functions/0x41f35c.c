@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取新数组列表当前元素个数：断言 length 非零时 data 存在，并校验列表有效性后返回 +8 长度字段。
 // 名称：FUN_0041f35c
 // 地址：0x41f35c
 // 组件：libaws-cpp-sdk-core.so

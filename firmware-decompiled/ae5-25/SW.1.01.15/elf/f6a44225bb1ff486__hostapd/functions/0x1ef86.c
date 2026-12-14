@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x54c 处的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0003cd2c、FUN_000267d6、FUN_000271b4、FUN_000337a0、FUN_000235c2，使用字符串 "Failed to re-configure WPA PSK after reloadin…"，并访问全局量 LAB_0001f026，根据条件分支处理。
 // 名称：FUN_0001ef86
 // 地址：0x1ef86
 // 组件：hostapd

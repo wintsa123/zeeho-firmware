@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：proc_entry_rundown：卸载 proc 目录项前清理；把 pde+0x48 指向栈上 completion，将 pde+0x44 引用计数减 0x80000000 标记死亡，必要时 wait_for_completion 等待在途引用释放，随后循环 close_pdeo 清空打开者列表。
 // 名称：proc_entry_rundown
 // 地址：0xc04c3c24
 // 组件：Linux

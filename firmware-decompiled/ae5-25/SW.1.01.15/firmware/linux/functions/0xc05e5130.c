@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的生成输出路径（input_dev_show_modalias），调用 input_print_modalias。
+// 功能：sysfs modalias 属性读取入口：调用 input_print_modalias 把设备 ID 与能力位图写入缓冲区。
 // 名称：input_dev_show_modalias
 // 地址：0xc05e5130
 // 组件：Linux

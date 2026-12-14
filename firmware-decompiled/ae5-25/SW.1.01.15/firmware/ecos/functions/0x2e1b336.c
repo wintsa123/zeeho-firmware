@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 8。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 FUN_ram_02e17d5c、FUN_ram_02e1814e、FUN_ram_02dc98a0、FUN_ram_02e1834e、FUN_ram_02d10b6c，使用字符串 "size"，并访问全局量 LAB_ram_02e1b41a，根据条件分支处理。
 // 名称：FUN_ram_02e1b336
 // 地址：0x2e1b336
 // 组件：eCos

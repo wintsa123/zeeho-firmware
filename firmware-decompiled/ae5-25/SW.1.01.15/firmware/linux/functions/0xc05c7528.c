@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mutex_lock 的调用。
+// 功能：usbfs 打开设备：按字符设备号查找 usb_device，加锁自动恢复，初始化 usb_devfs_handle 的异步链表与等待队列；设备被内核驱动占用时返回 -EBUSY。
 // 名称：usbdev_open
 // 地址：0xc05c7528
 // 组件：Linux

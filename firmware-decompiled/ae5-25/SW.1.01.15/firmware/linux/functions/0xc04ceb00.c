@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kernfs_path_from_node 的调用。
+// 功能：重名 sysfs 目录告警：分配临时缓冲区并用 kernfs_path_from_node 取已存在节点的完整路径，经 warn_slowpath_fmt 打印重复名告警后释放缓冲区。
 // 名称：sysfs_warn_dup
 // 地址：0xc04ceb00
 // 组件：Linux

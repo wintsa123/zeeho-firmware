@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_futex_key、drop_futex_key_refs 的调用。
+// 功能：执行 FUTEX_REQUEUE/WAKE_OP 等重排队：锁住源和目标 futex 哈希桶，解锁对应等待队列，把等待者从源队列迁移到目标队列或唤醒，并检查 PI 相关限制。
 // 名称：futex_requeue
 // 地址：0xc0450a34
 // 组件：Linux

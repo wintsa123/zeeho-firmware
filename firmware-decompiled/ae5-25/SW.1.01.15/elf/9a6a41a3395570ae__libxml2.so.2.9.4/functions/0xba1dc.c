@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlStrcat 的调用。
+// 功能：实现 xmlTextWriterStartElementNS：初始化、分配或创建对象并建立所需关联；调用 xmlStrdup、xmlStrcat、xmlTextWriterStartElement、FUN_000b9558、xmlListFront，使用字符串 "xmlTextWriterStartElementNS : out of memory! "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlTextWriterStartElementNS
 // 地址：0xba1dc
 // 组件：libxml2.so.2.9.4

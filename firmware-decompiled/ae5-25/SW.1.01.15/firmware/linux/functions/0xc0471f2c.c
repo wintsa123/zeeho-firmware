@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：shmem 取页核心：查找 page cache 或 swap，分配新页/读入数据，处理错误、配额与自旋等待。
 // 名称：shmem_getpage_gfp.constprop.0
 // 地址：0xc0471f2c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：销毁 list_lru 实例：释放节点数组/每-node 的 list_lru_one 数据与锁资源，清空 node 指针。
 // 名称：list_lru_destroy
 // 地址：0xc0478cfc
 // 组件：Linux

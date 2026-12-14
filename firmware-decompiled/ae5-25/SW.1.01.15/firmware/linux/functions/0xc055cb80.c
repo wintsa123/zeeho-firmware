@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_set_keycode 的调用。
+// 功能：键盘 keycode 设置辅助回调：调用 input_set_keycode 更新扫描码映射，把结果写入上下文并返回成功与否。
 // 名称：setkeycode_helper
 // 地址：0xc055cb80
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_temp_buffer），调用 __kmalloc。
+// 功能：从 YAFFS dev 的 6 个临时缓冲池槽位取空闲缓冲并标记占用；池满时 kmalloc 新缓冲并记录池溢出统计，同时递增使用计数。
 // 名称：yaffs_get_temp_buffer
 // 地址：0xc04f1078
 // 组件：Linux

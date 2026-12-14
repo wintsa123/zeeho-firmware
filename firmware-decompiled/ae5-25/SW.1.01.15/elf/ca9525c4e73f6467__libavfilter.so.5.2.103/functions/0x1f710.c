@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strchr、av_log、av_get_sample_fmt、FUN_0003fe9c、strtol，使用字符串 "This syntax is deprecated, use \'|\' to separ…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001f710
 // 地址：0x1f710
 // 组件：libavfilter.so.5.2.103

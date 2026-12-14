@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_CTX_get_ex_data、X509_STORE_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_CTX_get_ex_data、FUN_00024f92、FUN_000204c8、X509_STORE_new、X509_STORE_load_locations，使用字符串 "s.tmp"，并访问全局量 LAB_000ae8c2，根据条件分支处理。
 // 名称：FUN_000ae850
 // 地址：0xae850
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、rtc_timer_cancel 的调用。
+// 功能：alarmtimer 恢复路径：关中断后取消 RTC 定时器并恢复 alarmtimer 挂起期间保存的唤醒配置。
 // 名称：alarmtimer_resume
 // 地址：0xc044da84
 // 组件：Linux

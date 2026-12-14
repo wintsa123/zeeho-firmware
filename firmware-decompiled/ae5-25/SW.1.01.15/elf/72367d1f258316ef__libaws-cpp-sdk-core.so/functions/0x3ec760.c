@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 data、size 的调用。
+// 功能：Base64 编码：用 aws_byte_cursor_from_array 包装字节数组，计算编码长度并分配 string，再调用 aws_base64_encode 输出编码串。
 // 名称：Base64Encode[abi:cxx11]
 // 地址：0x3ec760
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_fillattr 的调用。
+// 功能：获取 FAT inode 属性：generic_fillattr 填充标准属性后修正部分字段。
 // 名称：fat_getattr
 // 地址：0xc04d9050
 // 组件：Linux

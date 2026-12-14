@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、disableFIQinterrupts 的调用。
+// 功能：软重启入口：关中断后切换到重启栈调用 __soft_restart
 // 名称：_soft_restart
 // 地址：0xc040f020
 // 组件：Linux

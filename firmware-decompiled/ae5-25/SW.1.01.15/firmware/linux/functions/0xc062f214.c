@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、SBORROW4 的调用。
+// 功能：proxy neighbour 队列处理：遍历代理队列的 skb，按出队时间检查是否仍在限制窗口内，把可处理的项释放/回退，并计算下一次唤醒的定时器时间。
 // 名称：neigh_proxy_process
 // 地址：0xc062f214
 // 组件：Linux

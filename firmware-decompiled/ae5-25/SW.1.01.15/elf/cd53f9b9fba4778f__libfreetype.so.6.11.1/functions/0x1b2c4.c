@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_qalloc、ft_mem_free 的调用。
+// 功能：实现 FT_Stream_EnterFrame：处理相关业务逻辑；调用 ft_mem_qalloc、ft_mem_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FT_Stream_EnterFrame
 // 地址：0x1b2c4
 // 组件：libfreetype.so.6.11.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_request_can_send_now_event、btstack_hid_report_id_declared 的调用。
+// 功能：HID L2CAP 通道事件处理器：处理通道打开/关闭/连接请求及输入报告，校验报告 ID/长度并上报 Blueware HID 连接/输入事件。
 // 名称：FUN_00077424
 // 地址：0x77424
 // 组件：libbt-ipc.so

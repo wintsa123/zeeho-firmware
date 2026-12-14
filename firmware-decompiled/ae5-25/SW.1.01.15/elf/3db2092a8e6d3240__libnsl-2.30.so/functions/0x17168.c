@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、calloc 的调用。
+// 功能：实现 nis_modify_entry：处理相关业务逻辑；调用 strlen、calloc、__create_ib_request、nis_leaf_of_r、nis_local_principal，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：nis_modify_entry
 // 地址：0x17168
 // 组件：libnsl-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的复位路径（usb_stor_CB_reset），调用 usb_stor_reset_common_constprop_0。
+// 功能：Control/Bulk(CB) 协议复位：构造 12 字节复位 CBD（首字节 0x1d、次字节 0x04）并调用 usb_stor_reset_common。
 // 名称：usb_stor_CB_reset
 // 地址：0xc05cd294
 // 组件：Linux

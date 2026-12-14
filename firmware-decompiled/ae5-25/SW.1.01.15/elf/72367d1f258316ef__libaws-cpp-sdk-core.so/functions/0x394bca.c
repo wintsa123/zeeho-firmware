@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::URI::GetAuthority_abi_cxx11_、Utils::IsValidHost 的调用。
+// 功能：带请求工厂的 AttemptExhaustively 重载：在 RetryStrategy 控制下循环构造并尝试请求，处理退避、时钟偏差，直至成功或重试耗尽。
 // 名称：AttemptExhaustively
 // 地址：0x394bca
 // 组件：libaws-cpp-sdk-core.so

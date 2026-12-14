@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rb32、avpriv_request_sample 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_rb32、avpriv_request_sample、av_log、av_free、av_calloc，使用字符串 "Primer pack item length %d"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0006b88c
 // 地址：0x6b88c
 // 组件：libavformat.so.56.15.102

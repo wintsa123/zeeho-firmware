@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_cmn_sta_info_hook 的调用。
+// 功能：实现 SetHalODMVar：设置、写入或发送数据；调用 printk、STA_、phydm_cmn_sta_info_hook、odm_cmn_info_update、odm_pause_dig，使用字符串 "%s%sRTW: ### Clean STA_(%d) info ### "，并访问全局量 LAB_000a4e2c，按多分支选择处理路径。
 // 名称：SetHalODMVar
 // 地址：0xa4c5e
 // 组件：8733bs.ko

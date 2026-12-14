@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_scan_host_selected、msleep 的调用。
+// 功能：同步扫描整个 SCSI host：调用 host 驱动的 scan_start/scan_finished 握手或逐 channel/target 扫描。
 // 名称：do_scsi_scan_host
 // 地址：0xc059ccf4
 // 组件：Linux

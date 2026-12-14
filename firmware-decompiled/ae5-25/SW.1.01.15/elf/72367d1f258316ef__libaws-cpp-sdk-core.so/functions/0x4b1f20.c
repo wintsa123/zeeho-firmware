@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：复位连接握手类型位标志与 finished 长度状态
 // 名称：FUN_004b1f20
 // 地址：0x4b1f20
 // 组件：libaws-cpp-sdk-core.so

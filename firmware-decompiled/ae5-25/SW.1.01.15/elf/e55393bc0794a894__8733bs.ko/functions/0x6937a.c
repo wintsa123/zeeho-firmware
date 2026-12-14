@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_classify8021d、qos_acm 的调用。
+// 功能：实现 rtw_select_queue：查询、读取或获取所需数据；调用 rtw_classify8021d、qos_acm，操作全局量 DAT_0011e738，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_select_queue
 // 地址：0x6937a
 // 组件：8733bs.ko

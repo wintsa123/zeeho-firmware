@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_ContentInfo_new、ASN1_item_new 的调用。
+// 功能：实现 CMS_EnvelopedData_create：初始化、分配或创建对象并建立所需关联；调用 CMS_ContentInfo_new、ASN1_item_new、OBJ_nid2obj、ASN1_OBJECT_free、ERR_put_error，使用字符串 "cms_env.c"，并访问全局量 LAB_00219bf8，根据条件分支处理。
 // 名称：CMS_EnvelopedData_create
 // 地址：0x219b80
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_taskset_first、mutex_lock 的调用。
+// 功能：cpuset attach 取消回调：取 taskset 首任务，加 cpuset_mutex 递减任务 mm 迁移计数（task+0x90）并解锁。
 // 名称：cpuset_cancel_attach
 // 地址：0xc045c154
 // 组件：Linux

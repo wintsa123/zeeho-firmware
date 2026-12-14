@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_find_before_node 的调用。
+// 功能：实现 _M_find_node：查询、读取或获取所需数据；调用 _M_find_before_node，根据条件分支处理，返回处理结果。
 // 名称：_M_find_node
 // 地址：0x228658
 // 组件：libalibabacloud-oss-cpp-sdk.so

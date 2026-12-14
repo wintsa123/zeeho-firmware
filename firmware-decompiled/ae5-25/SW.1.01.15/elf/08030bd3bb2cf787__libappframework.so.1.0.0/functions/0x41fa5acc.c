@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AnimationPrivate::isRunning、QtPrivate::RefCount::ref 的调用。
+// 功能：设置动画信息：动画未运行时复制资源名字符串并调用 AnimationPrivate::setAnimationInfo（起止控件、类型、资源名），不启动动画。
 // 名称：set
 // 地址：0x41fa5acc
 // 组件：libappframework.so.1.0.0

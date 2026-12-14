@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilSdrCreateServiceHandleEntryFromUuid32、CsrBtUtilSdrCreateAndInsertAttribute 的调用。
+// 功能：实现 CsrBtPacConnectReqHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtUtilSdrCreateServiceHandleEntryFromUuid32、CsrBtUtilSdrCreateAndInsertAttribute、CsrBtUtilSdrInsertLocalServerChannel、CsrMemDup、is_pts_test，使用字符串 "BD_ADDR_CFM_TDes"，并访问全局量 DAT_001e8480，根据条件分支处理。
 // 名称：CsrBtPacConnectReqHandler
 // 地址：0x151ecc
 // 组件：libGbtsTask.so

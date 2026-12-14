@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：解析单 cell 的中断说明符：以第一个 cell 作为 hwirq，并从参数取得触发类型
 // 名称：irq_domain_xlate_onecell
 // 地址：0xc0441758
 // 组件：Linux

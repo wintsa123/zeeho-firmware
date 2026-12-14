@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_new_fp、X509_NAME_print 的调用。
+// 功能：实现 X509_NAME_print_ex_fp：输出日志或调试信息；调用 BIO_new_fp、X509_NAME_print、BIO_free、FUN_00069ddc，操作全局量 LAB_00069368_1，根据条件分支处理，返回处理结果。
 // 名称：X509_NAME_print_ex_fp
 // 地址：0x6a3ac
 // 组件：libcrypto.so.1.1

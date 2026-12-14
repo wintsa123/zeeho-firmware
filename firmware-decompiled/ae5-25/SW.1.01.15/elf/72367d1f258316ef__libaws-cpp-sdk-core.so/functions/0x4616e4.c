@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：弹出数组列表尾元素并拷贝到输出缓冲区，同时清零槽位
 // 名称：FUN_004616e4
 // 地址：0x4616e4
 // 组件：libaws-cpp-sdk-core.so

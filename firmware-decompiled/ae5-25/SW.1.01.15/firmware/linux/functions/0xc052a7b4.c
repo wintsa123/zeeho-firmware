@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_taskset_first、cgroup_taskset_next 的调用。
+// 功能：检查任务能否迁入 blkcg：遍历 cgroup_taskset 中的任务，若任务共享 io_context（引用计数大于 1）则返回 -EINVAL 阻止迁移。
 // 名称：blkcg_can_attach
 // 地址：0xc052a7b4
 // 组件：Linux

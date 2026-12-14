@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_pton、__isoc99_sscanf 的调用。
+// 功能：实现 nl_addr_valid：处理相关业务逻辑；调用 inet_pton、__isoc99_sscanf、FUN_0001b1b8，使用字符串 "%*02x:%*02x:%*02x:%*02x:%*02x:%*02x"，按多分支选择处理路径，包含循环遍历。
 // 名称：nl_addr_valid
 // 地址：0x1698c
 // 组件：libnl-3.so.200.26.0

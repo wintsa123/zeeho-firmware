@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：TestResult::total_part_count：返回测试结果项数量。
 // 名称：total_part_count
 // 地址：0xaaea0
 // 组件：libtesting-resources.so

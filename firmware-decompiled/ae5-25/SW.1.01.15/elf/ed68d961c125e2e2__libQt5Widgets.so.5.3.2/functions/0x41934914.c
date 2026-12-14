@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 viewMode、flow 的调用。
+// 功能：实现 dragMoveEvent：复制、移动或整理数据；调用 QListView::dragMoveEvent、viewMode、flow、QAbstractItemView::dragDropMode、QDropEvent::source，操作全局量 LAB_41925010、LAB_41924f46，按多分支选择处理路径，读写参数对象字段。
 // 名称：dragMoveEvent
 // 地址：0x41934914
 // 组件：libQt5Widgets.so.5.3.2

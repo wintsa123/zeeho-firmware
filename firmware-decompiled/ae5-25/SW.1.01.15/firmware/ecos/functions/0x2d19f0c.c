@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02e6d1b0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e6d1b0、FUN_ram_02e6d0c6、FUN_ram_02d19e86、FUN_ram_02d1c630，使用字符串 "--- panic for triggered watch --- "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d19f0c
 // 地址：0x2d19f0c
 // 组件：eCos

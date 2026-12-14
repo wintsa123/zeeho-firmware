@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00021e0e、FUN_00022e74。
+// 功能：实现 disconnectFromBus：清理、释放相关资源或注销对象；调用 QDBusConnection::disconnectFromBus、FUN_00021e0e、FUN_00022e74、FUN_000225d4、FUN_00022674，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：disconnectFromBus
 // 地址：0x226fa
 // 组件：libQt5DBus.so.5.3.2

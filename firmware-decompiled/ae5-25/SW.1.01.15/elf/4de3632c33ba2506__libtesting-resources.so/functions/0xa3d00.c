@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsDirectory、std::__cxx11::string::length 的调用。
+// 功能：递归创建目录：对以 '/' 结尾的路径检查父目录存在性，必要时递归创建父目录再创建自身。
 // 名称：CreateDirectoriesRecursively
 // 地址：0xa3d00
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4150c7ae。
+// 功能：实现 operator==：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_4150c7ae，根据条件分支处理，读写参数对象字段。
 // 名称：operator==
 // 地址：0x4150cffc
 // 组件：libQt5Core.so.5.3.2

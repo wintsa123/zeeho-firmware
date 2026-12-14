@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::update、sectionMoved 的调用。
+// 功能：实现 swapSections：复制、移动或整理数据；调用 QHeaderView::swapSections、FUN_419296cc、FUN_4192ad86、FUN_4192ae26、FUN_4192ed5a，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：swapSections
 // 地址：0x4192b774
 // 组件：libQt5Widgets.so.5.3.2

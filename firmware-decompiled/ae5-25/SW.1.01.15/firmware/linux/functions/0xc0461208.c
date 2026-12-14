@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk_deferred、printk 的调用。
+// 功能：NMI 打印行的刷新：根据上下文标志选择 printk_deferred 或普通 printk 输出已完成的一行 NMI 日志。
 // 名称：printk_nmi_flush_line
 // 地址：0xc0461208
 // 组件：Linux

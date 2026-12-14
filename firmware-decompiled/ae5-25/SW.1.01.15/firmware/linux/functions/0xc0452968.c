@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrdup 的调用。
+// 功能：使用 kstrdup 复制传入的 srcversion 字符串并保存到模块 modinfo 的 +0x84 字段。
 // 名称：setup_modinfo_srcversion
 // 地址：0xc0452968
 // 组件：Linux

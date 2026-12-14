@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_IsFeatureAvailable、gcoBRUSH_CACHE_FlushBrush 的调用。
+// 功能：实现 gco2D_Line：处理相关业务逻辑；调用 gcoHAL_IsFeatureAvailable、FUN_0002a674、gcoBRUSH_CACHE_FlushBrush、FUN_0002c220、gcoOS_DebugStatus2Name，操作全局量 DAT_00055520，根据条件分支处理，读写参数对象字段。
 // 名称：gco2D_Line
 // 地址：0x1c8c0
 // 组件：libGAL.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string、aws_http_connection_monitoring_options_is_valid 的调用。
+// 功能：组装底层 HTTP 连接选项并调用系统 vtable 发起新连接：从管理器读取 host、端口、bootstrap、TLS/代理/监控选项与回调，调用 vtable 创建连接，失败记录错误码与字符串并返回 -1。
 // 名称：FUN_00426cf8
 // 地址：0x426cf8
 // 组件：libaws-cpp-sdk-core.so

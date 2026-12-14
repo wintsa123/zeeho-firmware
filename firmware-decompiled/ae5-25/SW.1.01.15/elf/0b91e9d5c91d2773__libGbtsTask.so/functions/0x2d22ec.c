@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtGattValidateBtConnIdByMtu 的调用。
+// 功能：实现 CsrBtGattAttFindInfoCfmHandler：查询、读取或获取所需数据；调用 CsrCmnListSearch、CsrBtGattValidateBtConnIdByMtu、CsrBtGattDiscoverCharacDescriptorsIndSend、attlib_find_info_req、CsrBtGattStdBtConnIdCfmSend，使用字符串 "ATT_FIND_INFO_CFM received with invalid reque…"，并访问全局量 LAB_00…
 // 名称：CsrBtGattAttFindInfoCfmHandler
 // 地址：0x2d22ec
 // 组件：libGbtsTask.so

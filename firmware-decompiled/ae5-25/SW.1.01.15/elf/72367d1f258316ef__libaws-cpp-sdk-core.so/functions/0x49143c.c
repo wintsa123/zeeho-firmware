@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：同步解密路径：调用 s2n_pkey_decrypt 解密输入并写回输出长度
 // 名称：FUN_0049143c
 // 地址：0x49143c
 // 组件：libaws-cpp-sdk-core.so

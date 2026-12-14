@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、Aws::SimpleStringStream::SimpleStringStream 的调用。
+// 功能：把分片数据写入下载输出流：加锁后按需通过存储的回调创建下载流并记录初始写位置，定位到分片偏移后从输入流复制内容并 flush，返回空串或错误描述。
 // 名称：WritePartToDownloadStream[abi:cxx11]
 // 地址：0x3f8d0
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_free 的调用。
+// 功能：实现 mobileactivation_activate：处理相关业务逻辑；调用 FUN_000211a0、plist_free，使用字符串 "HandleActivationInfoRequest"，根据条件分支处理，返回处理结果。
 // 名称：mobileactivation_activate
 // 地址：0x213e0
 // 组件：libimobiledevice-1.0.so.6.0.1

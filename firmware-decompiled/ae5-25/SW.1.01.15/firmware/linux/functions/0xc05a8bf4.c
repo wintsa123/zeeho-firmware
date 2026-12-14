@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、idr_find_slowpath 的调用。
+// 功能：注销 MTD 设备：持锁从 idr 查找并移除设备，注销 device、释放模块引用与相关资源并记录状态。
 // 名称：del_mtd_device
 // 地址：0xc05a8bf4
 // 组件：Linux

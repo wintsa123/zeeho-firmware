@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回连接累计从网络读取的明文字节数
 // 名称：s2n_connection_get_wire_bytes_in
 // 地址：0x4a15b4
 // 组件：libaws-cpp-sdk-core.so

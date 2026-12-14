@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取 HTTP/2 对端 SETTINGS 快照：断言后调用 vtable 槽 +0x64。
 // 名称：aws_http2_connection_get_remote_settings
 // 地址：0x422868
 // 组件：libaws-cpp-sdk-core.so

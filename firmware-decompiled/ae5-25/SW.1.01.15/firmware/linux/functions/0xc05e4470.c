@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock 的调用。
+// 功能：开始 PS/2 命令事务：获取 ps2dev->cmd_mutex，串行化对 PS/2 设备的命令访问。
 // 名称：ps2_begin_command
 // 地址：0xc05e4470
 // 组件：Linux

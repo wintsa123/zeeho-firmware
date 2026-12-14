@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_UpBy2ShortToInt、WebRtcSpl_32khzTo22khzIntToInt 的调用。
+// 功能：把 8 kHz PCM 重采样到 22 kHz：每 0x28 点经 2 倍上采样、32→22 kHz 转换和 2 倍插值输出 0x6e 点。
 // 名称：WebRtcSpl_Resample8khzTo22khz
 // 地址：0x8fc50
 // 组件：libbt-ipc.so

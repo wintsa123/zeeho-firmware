@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlQueryModel::rowCount 的调用。
+// 功能：实现 rowCount：检查条件或比较数据并返回判断结果；调用 QSqlTableModel::rowCount、FUN_00025d70、QSqlQueryModel::rowCount、FUN_00026418，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rowCount
 // 地址：0x2840c
 // 组件：libQt5Sql.so.5.3.2

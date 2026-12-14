@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：从链表中摘除指定节点并清空其指针
 // 名称：FUN_0045f8ec
 // 地址：0x45f8ec
 // 组件：libaws-cpp-sdk-core.so

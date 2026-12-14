@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：批量释放对象：遍历指针数组，按对象所在 page 的 slab_cache 归位缓存，关中断调用 ___cache_free 逐项释放
 // 名称：kmem_cache_free_bulk
 // 地址：0xc048b3d0
 // 组件：Linux

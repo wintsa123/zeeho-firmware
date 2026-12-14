@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kasprintf 的调用。
+// 功能：生成 bsg 设备的 devnode 路径（"bsg/%s"）。
 // 名称：bsg_devnode
 // 地址：0xc05292a4
 // 组件：Linux

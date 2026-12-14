@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、d_alloc_pseudo 的调用。
+// 功能：为 socket 分配文件对象：创建伪 dentry、获取 socket 文件系统挂载、实例化连接 inode，调用 alloc_file 并把 socket 挂到 file->private_data。
 // 名称：sock_alloc_file
 // 地址：0xc06163e0
 // 组件：Linux

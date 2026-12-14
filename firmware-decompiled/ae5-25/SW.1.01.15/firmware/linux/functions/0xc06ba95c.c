@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、__csum_ipv6_magic 的调用。
+// 功能：IPv6 UDP GRO接收：检查UDP头与长度，按__csum_ipv6_magic校验校验和，满足条件时调用udp_gro_receive合并同流skb。
 // 名称：udp6_gro_receive
 // 地址：0xc06ba95c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[1] != 0。
+// 功能：实现 companion_proxy_start_listening_for_devices：初始化、分配或创建对象并建立所需关联；调用 malloc、FUN_00022cf0、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：companion_proxy_start_listening_for_devices
 // 地址：0x21abc
 // 组件：libimobiledevice-1.0.so.6.0.1

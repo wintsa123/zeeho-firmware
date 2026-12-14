@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _lambda、__tls_get_addr 的调用。
+// 功能：实现 call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_…：处理相关业务逻辑；调用 _lambda、__tls_get_addr、call_once、lambda、operator_cast_to_function_pointer，操作全局量 PTR_0027bc98、PTR_0027bfd4，根据条件分支处理。
 // 名称：call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>
 // 地址：0x17cb0c
 // 组件：libalibabacloud-oss-cpp-sdk.so

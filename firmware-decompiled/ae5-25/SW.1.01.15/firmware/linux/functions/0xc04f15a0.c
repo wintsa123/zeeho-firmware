@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：在对象的 tnode 树中按 chunkId 查找 tnode：根据 treeDepth 与 chunkId 逐级取 3 位索引下降，越界或树深度不足返回 NULL。
 // 名称：yaffs_find_tnode_0
 // 地址：0xc04f15a0
 // 组件：Linux

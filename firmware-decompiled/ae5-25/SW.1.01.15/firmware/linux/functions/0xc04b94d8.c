@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、HintPreloadData 的调用。
+// 功能：摘除 group 上的全部 marks：在 mark_mutex 下循环取 group->marks 链表首 mark，加引用后 fsnotify_detach_mark 摘除，解锁并 __fsnotify_free_mark、fsnotify_put_mark 释放，直到链表为空
 // 名称：fsnotify_detach_group_marks
 // 地址：0xc04b94d8
 // 组件：Linux

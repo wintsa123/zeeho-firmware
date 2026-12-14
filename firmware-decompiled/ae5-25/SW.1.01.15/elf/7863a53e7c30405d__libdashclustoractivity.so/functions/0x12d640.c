@@ -1,4 +1,4 @@
-// 功能：功能未能确认；RideDataInfo requestData 中可见启动定时器，间接调用目标待核。
+// 功能：RideDataInfo::requestData：在 this[0xd8]==0 且 MCU 模块单例存在时，调用 start_get_ride_info_from_cloud(10) 请求云端骑行记录；若 this+0xc4 的 QTimer 尚未创建则新建并连接 timeout 到 slot_Loading；置 this[0xd8]=1、启动定时器、把当前 QTime 存入 this+0xd0，打印 m_timerLoad->start 日志并调用 setShowType。
 // 名称：requestData
 // 地址：0x12d640
 // 组件：libdashclustoractivity.so

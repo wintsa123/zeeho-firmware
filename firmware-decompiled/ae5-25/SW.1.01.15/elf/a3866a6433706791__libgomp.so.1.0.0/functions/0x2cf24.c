@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、__assert_fail，使用字符串 "!thr->saved_bound_dev"，并访问全局量 DAT_000423e4，根据条件分支处理。
 // 名称：FUN_0002cf24
 // 地址：0x2cf24
 // 组件：libgomp.so.1.0.0

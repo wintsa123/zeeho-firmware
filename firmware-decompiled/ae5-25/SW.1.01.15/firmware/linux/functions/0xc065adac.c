@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_stop_timer 的调用。
+// 功能：停止连接套接字的重传、延迟确认与保活定时器。
 // 名称：inet_csk_clear_xmit_timers
 // 地址：0xc065adac
 // 组件：Linux

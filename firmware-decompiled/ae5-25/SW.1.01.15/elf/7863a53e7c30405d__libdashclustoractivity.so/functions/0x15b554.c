@@ -1,4 +1,4 @@
-// 功能：功能未能确认；WifiConnect slot_staScanSuccess 中可见启动定时器。
+// 功能：Wi-Fi 扫描结果槽：清空模型，按信号强度映射（MapSignalLevel）排序/去重后构造 WifiStaInfo 与 DeviceListItemData 插入模型，并触发 beginInsertRows/endInsertRows。
 // 名称：slot_staScanSuccess
 // 地址：0x15b554
 // 组件：libdashclustoractivity.so

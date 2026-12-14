@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、seq_printf 的调用。
+// 功能：输出 /proc/zoneinfo 单个 zone 的信息：水位、页面计数、锁与统计项。
 // 名称：zoneinfo_show
 // 地址：0xc04745a4
 // 组件：Linux

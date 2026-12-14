@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 indexOf、field 的调用。
+// 功能：实现 field：处理相关业务逻辑；调用 QSqlRecord::field、indexOf，返回处理结果。
 // 名称：field
 // 地址：0x21700
 // 组件：libQt5Sql.so.5.3.2

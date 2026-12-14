@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：实现 future_category：初始化全局对象并登记析构回调；调用 std::future_category、DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release、__aeabi_atexit，操作全局量 DAT_41d6acd0、DAT_41d69124，根据条件分支处理，返回处理结果。
 // 名称：future_category
 // 地址：0x41cb9eec
 // 组件：libstdc++.so.6.0.28

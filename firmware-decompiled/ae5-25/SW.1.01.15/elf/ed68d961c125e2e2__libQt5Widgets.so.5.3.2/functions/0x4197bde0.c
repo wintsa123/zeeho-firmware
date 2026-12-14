@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsSceneDragDropEvent::QGraphicsSceneDragDropEvent、QGraphicsViewPrivate::populateSceneDragDropEvent 的调用。
+// 功能：实现 dropEvent：处理相关业务逻辑；调用 QGraphicsView::dropEvent、FUN_4186e0fe、QGraphicsSceneDragDropEvent::QGraphicsSceneDragDropEvent、QGraphicsViewPrivate::populateSceneDragDropEvent、QCoreApplication::sendEvent，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dropEvent
 // 地址：0x4197bde0
 // 组件：libQt5Widgets.so.5.3.2

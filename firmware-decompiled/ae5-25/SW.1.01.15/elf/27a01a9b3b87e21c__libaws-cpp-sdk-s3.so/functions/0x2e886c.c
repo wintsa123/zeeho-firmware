@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：实现 _M_check_len：检查条件或比较数据并返回判断结果；调用 max_size、size、std::__throw_length_error、max<unsigned_int>，根据条件分支处理，返回处理结果。
 // 名称：_M_check_len
 // 地址：0x2e886c
 // 组件：libaws-cpp-sdk-s3.so

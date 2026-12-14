@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<std::pair<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,int>*>：清理、释放相关资源或注销对象；调用 __gnu_cxx::__normal_iterator<char const*, std::__cxx11::string >, int>*>、__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,int>*>。
 // 名称：_Destroy<std::pair<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,int>*>
 // 地址：0x232ae0
 // 组件：libalibabacloud-oss-cpp-sdk.so

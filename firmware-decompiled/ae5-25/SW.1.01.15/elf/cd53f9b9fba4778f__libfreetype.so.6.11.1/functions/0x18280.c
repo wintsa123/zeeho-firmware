@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Add_Module 的调用。
+// 功能：实现 FT_Add_Default_Modules：设置、写入或发送数据；调用 FT_Add_Module，操作全局量 PTR_tt_driver_class_00075c7c，包含循环遍历。
 // 名称：FT_Add_Default_Modules
 // 地址：0x18280
 // 组件：libfreetype.so.6.11.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_region_is_poisoned、CARRY4 的调用。
+// 功能：实现 getsockopt：处理相关业务逻辑；调用 FUN_000d9ddc、__asan_region_is_poisoned、FUN_000da72c、FUN_000da774、FUN_000e833c，使用字符串 "getsockopt"，并访问全局量 DAT_0015ea00，根据条件分支处理。
 // 名称：getsockopt
 // 地址：0x93820
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00225616。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::DownloadObjectRequest::TempFilePath_abi_cxx11_、AlibabaCloud::OSS::DownloadObjectRequest::FilePath_abi_cxx11_、FUN_00225616，读写参数对象字段，返回处理结果。
 // 名称：FUN_0021cd32
 // 地址：0x21cd32
 // 组件：libalibabacloud-oss-cpp-sdk.so

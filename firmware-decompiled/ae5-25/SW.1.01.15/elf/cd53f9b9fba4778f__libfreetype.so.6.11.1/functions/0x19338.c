@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xfffffffe 写入 iVar4 偏移 0x24 处的操作。
+// 功能：实现 FT_Get_Name_Index：查询、读取或获取所需数据；使用字符串 "glyph-dict"，并访问全局量 LAB_00019352，根据条件分支处理，读写参数对象字段。
 // 名称：FT_Get_Name_Index
 // 地址：0x19338
 // 组件：libfreetype.so.6.11.1

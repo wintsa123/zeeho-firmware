@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_Delete 的调用。
+// 功能：在 cJSON 容器中替换指定节点：把新节点接入旧节点的前后链接和头尾指针，再清空旧节点链接并释放
 // 名称：cJSON_ReplaceItemViaPointer
 // 地址：0x5761b0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、FUN_00011e5e、FUN_00030ea2、memcpy、FUN_000310a8，使用字符串 "InitializeNSEC3Record: NSEC3HashName failed f…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003d76e
 // 地址：0x3d76e
 // 组件：mdnsd

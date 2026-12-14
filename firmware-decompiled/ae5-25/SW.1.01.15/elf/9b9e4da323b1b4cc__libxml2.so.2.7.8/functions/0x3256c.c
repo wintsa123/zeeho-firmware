@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlLineNumbersDefaultValue 的调用。
+// 功能：实现 xmlLineNumbersDefault：处理相关业务逻辑；调用 __xmlLineNumbersDefaultValue，返回处理结果。
 // 名称：xmlLineNumbersDefault
 // 地址：0x3256c
 // 组件：libxml2.so.2.7.8

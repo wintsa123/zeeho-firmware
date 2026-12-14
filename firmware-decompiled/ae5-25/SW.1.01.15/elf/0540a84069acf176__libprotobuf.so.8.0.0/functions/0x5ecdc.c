@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UTF8GenericScanFastAscii 的调用。
+// 功能：实现 IsStructurallyValidUTF8：检查条件或比较数据并返回判断结果；调用 google::protobuf::internal::IsStructurallyValidUTF8、UTF8GenericScanFastAscii，操作全局量 DAT_000c1350、DAT_000beb70，根据条件分支处理，返回处理结果。
 // 名称：IsStructurallyValidUTF8
 // 地址：0x5ecdc
 // 组件：libprotobuf.so.8.0.0

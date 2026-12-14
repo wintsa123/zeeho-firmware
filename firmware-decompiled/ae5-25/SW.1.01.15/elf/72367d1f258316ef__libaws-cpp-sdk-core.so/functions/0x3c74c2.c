@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Vector_impl_data、_M_copy_data 的调用。
+// 功能：交换两个 vector 存储三元组（begin/end/capacity）的内容，通过 _M_copy_data 完成指针交换，用于 vector 移动/交换优化。
 // 名称：_M_swap_data
 // 地址：0x3c74c2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、printk_nmi_flush_line 的调用。
+// 功能：刷新 NMI printk 缓冲：关中断遍历每 CPU 的 NMI 环，逐行调用 printk_nmi_flush_line 输出到正常日志，处理重入与边界并打印内部错误提示。
 // 名称：__printk_nmi_flush
 // 地址：0xc043e450
 // 组件：Linux

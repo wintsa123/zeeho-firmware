@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_000251a0 是否为空。
+// 功能：实现 _nss_compat_getgrgid_r：处理相关业务逻辑；调用 __pthread_mutex_lock、FUN_00010da8、__pthread_mutex_unlock、FUN_00010e2c、fgetpos，操作全局量 DAT_000251ac、DAT_00025194，根据条件分支处理，包含循环遍历。
 // 名称：_nss_compat_getgrgid_r
 // 地址：0x114e0
 // 组件：libnss_compat-2.30.so

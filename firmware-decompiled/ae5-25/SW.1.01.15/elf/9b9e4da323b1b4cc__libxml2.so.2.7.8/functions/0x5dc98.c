@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathErr、xmlXPathStringFunction 的调用。
+// 功能：实现 xmlXPathTranslateFunction：转换、编码或序列化数据；调用 xmlXPathErr、xmlXPathStringFunction、valuePop、xmlBufferCreate、xmlUTF8Strlen，使用字符串 "xmlXPathTranslateFunction: Invalid UTF8 strin…"，并访问全局量 LAB_0005dd70，根据条件分支处理。
 // 名称：xmlXPathTranslateFunction
 // 地址：0x5dc98
 // 组件：libxml2.so.2.7.8

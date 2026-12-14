@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_append、FindInitializationErrors 的调用。
+// 功能：实现 FindInitializationErrors：查询、读取或获取所需数据；调用 google::protobuf::internal::ReflectionOps::FindInitializationErrors、std::__cxx11::string::_M_construct<char*>、std::__cxx11::string::_M_append、_M_realloc_insert<std::__cxx11::string>、operator_delete，操作全局量 LAB_0008a…
 // 名称：FindInitializationErrors
 // 地址：0x8a044
 // 组件：libprotobuf.so.8.0.0

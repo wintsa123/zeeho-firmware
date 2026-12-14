@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 updateRubberBand、storeMouseEvent 的调用。
+// 功能：实现 replayLastMouseEvent：处理相关业务逻辑；调用 QGraphicsViewPrivate::replayLastMouseEvent、FUN_4186e0fe、updateRubberBand、storeMouseEvent、QGraphicsSceneMouseEvent::QGraphicsSceneMouseEvent，操作全局量 LAB_4197ab5e，根据条件分支处理，包含循环遍历。
 // 名称：replayLastMouseEvent
 // 地址：0x4197abaa
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfGetNumberOfRecordsInUse、CsrBtHfSendHfActivateCfm 的调用。
+// 功能：实现 CsrBtHfXStateActivateReqHandler：处理相关业务逻辑；调用 CsrBtHfGetNumberOfRecordsInUse、CsrBtHfSendHfActivateCfm、CsrPmemFree、CsrPmemAlloc、memset，操作全局量 LAB_001794d2、LAB_001794dc，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtHfXStateActivateReqHandler
 // 地址：0x179470
 // 组件：libGbtsTask.so

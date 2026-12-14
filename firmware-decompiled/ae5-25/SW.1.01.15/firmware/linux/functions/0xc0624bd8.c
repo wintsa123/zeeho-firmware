@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、net_ratelimit 的调用。
+// 功能：发送方向的抓包分发：遍历 ptype_all 与 ptype_base 的 packet_type 回调，按设备/钩子过滤匹配项，首次命中时 skb_clone 并复制非线性数据、修正 skb 头，再以递增引用方式调用各 tap 回调派发 PACKET_OUTGOING 副本。
 // 名称：dev_queue_xmit_nit
 // 地址：0xc0624bd8
 // 组件：Linux

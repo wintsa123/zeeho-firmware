@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PrefixPrinter::PrefixPrinter、printInternal 的调用。
+// 功能：实现 print：输出日志或调试信息；调用 android::ProcessCallStack::print、PrefixPrinter::PrefixPrinter、printInternal、Printer::~Printer，操作全局量 PTR_printLine_00032a78，返回处理结果。
 // 名称：print
 // 地址：0x20120
 // 组件：libutils.so

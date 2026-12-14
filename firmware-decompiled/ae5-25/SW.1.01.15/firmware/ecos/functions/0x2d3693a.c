@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_17 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d40260、FUN_ram_02d3492e、FUN_ram_02d402d6、FUN_ram_02d34a06、FUN_ram_02d31168，使用字符串 "assertion failed: codedBands > start"，并访问全局量 DAT_ram_02e88f34，根据条件分支处理。
 // 名称：FUN_ram_02d3693a
 // 地址：0x2d3693a
 // 组件：eCos

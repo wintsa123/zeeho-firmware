@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_unique_pos、_Rb_tree_iterator 的调用。
+// 功能：实现 _M_insert_unique<std::__cxx11::string_const&>：设置、写入或发送数据；调用 _M_insert_unique<std::__cxx11::string const&>、operator、_M_get_insert_unique_pos、_Rb_tree_iterator、pair<std::_Rb_tree_iterator<std::__cxx11::string>,bool,true>，根据条件分支处理。
 // 名称：_M_insert_unique<std::__cxx11::string_const&>
 // 地址：0x2d7578
 // 组件：libaws-cpp-sdk-s3.so

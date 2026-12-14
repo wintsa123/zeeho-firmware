@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、cfg80211_shutdown_all_interfaces 的调用。
+// 功能：实现 cfg80211_rfkill_set_block：设置、写入或发送数据；调用 rtnl_lock、cfg80211_shutdown_all_interfaces、rtnl_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：cfg80211_rfkill_set_block
 // 地址：0x11244
 // 组件：cfg80211.ko

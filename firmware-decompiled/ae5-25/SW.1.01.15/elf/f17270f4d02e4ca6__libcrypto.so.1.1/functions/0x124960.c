@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_find_by_subject、OPENSSL_sk_num 的调用。
+// 功能：实现 OCSP_resp_get0_signer：查询、读取或获取所需数据；调用 X509_find_by_subject、OPENSSL_sk_num、OPENSSL_sk_value、EVP_sha1、X509_pubkey_digest，操作全局量 LAB_001249e4、LAB_001249e8，根据条件分支处理，包含循环遍历。
 // 名称：OCSP_resp_get0_signer
 // 地址：0x124960
 // 组件：libcrypto.so.1.1

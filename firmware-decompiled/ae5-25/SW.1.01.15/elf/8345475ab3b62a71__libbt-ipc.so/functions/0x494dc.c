@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、AT_INDICATE 的调用。
+// 功能：保存并上报 HFP 来电联系人姓名：限制长度后复制名称，并通过 AT_INDICATE/AT_INDICATE_PHONEBOOK 上报。
 // 名称：hfp_sink_set_call_name
 // 地址：0x494dc
 // 组件：libbt-ipc.so

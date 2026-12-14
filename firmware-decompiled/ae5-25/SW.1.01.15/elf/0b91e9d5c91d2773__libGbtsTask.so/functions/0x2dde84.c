@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrStateEventExceptionWithInfo 的调用。
+// 功能：实现 CsrBtGattStopScanProcedure：清理、释放相关资源或注销对象；调用 CsrCmnListSearch、CsrStateEventExceptionWithInfo、CsrBtGattResetPrivateCentralTimer、FUN_002db6e0、CsrBtGattStartScanProcedure，使用字符串 "CsrBtGattStopScanProcedure no conn"，并访问全局量 LAB_002ddea6，根据条件分支处理。
 // 名称：CsrBtGattStopScanProcedure
 // 地址：0x2dde84
 // 组件：libGbtsTask.so

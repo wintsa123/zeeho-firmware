@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、printk 的调用。
+// 功能：实现 rtw_ac_parm_cmd_hdl：处理相关业务逻辑；调用 _rtw_memcpy、printk、s、rtw_hal_set_hwreg，使用字符串 "%s%sRTW: %s(%s) AC_VO = 0x%08x "，按多分支选择处理路径，读写参数对象字段。
 // 名称：rtw_ac_parm_cmd_hdl
 // 地址：0x146d4
 // 组件：8821cs.ko

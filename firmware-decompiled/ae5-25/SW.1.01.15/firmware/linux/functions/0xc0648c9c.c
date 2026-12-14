@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、netlink_capable 的调用。
+// 功能：genetlink 报文分发：解析 genlmsghdr 的 cmd，按 family->ops 查找操作，校验权限/单位并处理 dump（__netlink_dump_start 启动会话）或 doit 回调，最后释放锁并回复 ACK。
 // 名称：genl_rcv_msg
 // 地址：0xc0648c9c
 // 组件：Linux

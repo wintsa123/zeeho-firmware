@@ -1,4 +1,4 @@
-// 功能：功能未能确认；CurrentDataInfo testFunc 中可见请求重绘，间接调用目标待核。
+// 功能：CurrentDataInfo::testFunc：按静态计数 DAT_02136880 对 7 取余循环注入测试场景——余 0 置未绑定标志，余 1 置服务到期标志，余 2 清标志并在 this[0xab]==0 时调用虚函数 +0x13c 后刷新，余 3 构造示例骑行记录（字符串与两个日期时间戳）并 SetRideInfo，余 4 设显示类型 4 与 this+0x18=1，其余设显示类型 2，末尾计数自增。
 // 名称：testFunc
 // 地址：0x1275c4
 // 组件：libdashclustoractivity.so

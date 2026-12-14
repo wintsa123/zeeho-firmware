@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_new_from_string、aws_logger_get 的调用。
+// 功能：从 JSON 文本解析 AWS 凭据：解析字符串为 JSON 根值，若选项配置了顶层对象名则先定位子对象，再交给 aws_parse_credentials_from_aws_json_object，最后销毁 JSON。
 // 名称：aws_parse_credentials_from_json_document
 // 地址：0x41e270
 // 组件：libaws-cpp-sdk-core.so

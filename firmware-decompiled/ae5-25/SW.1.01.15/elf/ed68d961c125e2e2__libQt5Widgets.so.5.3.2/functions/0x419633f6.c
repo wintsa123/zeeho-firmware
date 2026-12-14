@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QGraphicsGridLayout::QGraphicsGridLayout。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT_41a2800c，读写参数对象字段，使用常量 0xbf800000，返回处理结果。
 // 名称：FUN_419633f6
 // 地址：0x419633f6
 // 组件：libQt5Widgets.so.5.3.2

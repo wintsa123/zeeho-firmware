@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 block_write_begin 的调用。
+// 功能：块设备 write_begin 封装：把块设备专用结束回调 0xc04b2add 放入栈参数后交给 block_write_begin 建立页缓冲区
 // 名称：blkdev_write_begin
 // 地址：0xc04b30cc
 // 组件：Linux

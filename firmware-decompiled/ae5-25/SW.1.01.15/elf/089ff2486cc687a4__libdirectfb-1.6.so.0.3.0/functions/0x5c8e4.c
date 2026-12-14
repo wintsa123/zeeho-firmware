@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_modules_explore_directory、direct_messages_error 的调用。
+// 功能：实现 dfb_system_lookup：查询、读取或获取所需数据；调用 direct_modules_explore_directory、direct_messages_error、direct_module_ref、strcasecmp、direct_module_unref，使用字符串 "DirectFB/core/system: No system found! "，并访问全局量 DAT_000c0f00，根据条件分支处理。
 // 名称：dfb_system_lookup
 // 地址：0x5c8e4
 // 组件：libdirectfb-1.6.so.0.3.0

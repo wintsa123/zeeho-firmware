@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、LogPrint 的调用。
+// 功能：实现 anchor2VirtAddr：处理相关业务逻辑；调用 video::ClientRender::anchor2VirtAddr、open64、LogPrint、getpagesize、mmap64，使用字符串 "/dev/mem"，根据条件分支处理，包含循环遍历。
 // 名称：anchor2VirtAddr
 // 地址：0x13778
 // 组件：libvideo.so

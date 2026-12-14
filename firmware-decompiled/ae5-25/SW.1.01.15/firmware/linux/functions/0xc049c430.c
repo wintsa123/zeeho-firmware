@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dput、mntput 的调用。
+// 功能：把 nameidata 当前路径直接跳到给定 struct path：释放当前 path 的 dentry/mount 引用，获取新 path 引用并更新 nd->path/nd->inode，用于 procfs 等魔符号链接。
 // 名称：nd_jump_link
 // 地址：0xc049c430
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：把 move_iterator<string_view*> 区间逐个 move 构造到未初始化目标并返回目标尾。
 // 名称：__uninitialized_copy_a<std::move_iterator<Aws::Crt::basic_string_view<char,std::char_traits<char>>*>,Aws::Crt::basic_string_view<char,std::char_traits<char>>*,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>
 // 地址：0x3f5164
 // 组件：libaws-cpp-sdk-core.so

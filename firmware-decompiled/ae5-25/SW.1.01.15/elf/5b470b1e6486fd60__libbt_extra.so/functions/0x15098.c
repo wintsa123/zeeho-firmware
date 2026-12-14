@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ISettingSourceAdaptee::impl_destroy 的调用。
+// 功能：实现 impl_destroy：清理、释放相关资源或注销对象；调用 ISettingSourceAdaptor::impl_destroy、ISettingSourceAdaptee::impl_destroy，读写参数对象字段，返回处理结果。
 // 名称：impl_destroy
 // 地址：0x15098
 // 组件：libbt_extra.so

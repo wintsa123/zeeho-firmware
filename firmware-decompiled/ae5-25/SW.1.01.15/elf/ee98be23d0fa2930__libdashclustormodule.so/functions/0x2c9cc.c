@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表服务 dashclustor_init 中可见建立信号连接，间接调用目标待核。
+// 功能：模块初始化：依次初始化 IPC 与 MCUCom 模块、按配置字决定是否创建设备层，并检查 easyconnect 就绪状态以决定立即初始化或延迟连接信号。
 // 名称：dashclustor_init
 // 地址：0x2c9cc
 // 组件：libdashclustormodule.so

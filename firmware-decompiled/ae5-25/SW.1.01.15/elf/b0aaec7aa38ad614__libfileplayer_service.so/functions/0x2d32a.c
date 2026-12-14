@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 FILE_ReleaseSection：清理、释放相关资源或注销对象；调用 spfileplayer::FilePlayer::FILE_ReleaseSection，操作全局量 LAB_0002306c，返回处理结果。
 // 名称：FILE_ReleaseSection
 // 地址：0x2d32a
 // 组件：libfileplayer_service.so

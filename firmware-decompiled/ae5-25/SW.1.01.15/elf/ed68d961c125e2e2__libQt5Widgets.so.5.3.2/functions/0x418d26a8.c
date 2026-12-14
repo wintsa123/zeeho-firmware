@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、QStyleOptionComboBox::QStyleOptionComboBox 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMetaObject::cast、QStyleOptionComboBox::QStyleOptionComboBox、QStyleOption::init、QWidget::style、QWidget::mapToGlobal，操作全局量 LAB_418d275c、LAB_418d274c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418d26a8
 // 地址：0x418d26a8
 // 组件：libQt5Widgets.so.5.3.2

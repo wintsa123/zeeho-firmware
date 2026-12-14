@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ALGOR_set0、CRYPTO_free 的调用。
+// 功能：实现 X509_PUBKEY_set0_param：设置、写入或发送数据；调用 X509_ALGOR_set0、CRYPTO_free，根据条件分支处理。
 // 名称：X509_PUBKEY_set0_param
 // 地址：0x1d7bf0
 // 组件：libECSDK.so

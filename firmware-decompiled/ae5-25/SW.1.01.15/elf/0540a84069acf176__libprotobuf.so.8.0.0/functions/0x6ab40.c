@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 BuildFile：处理相关业务逻辑；调用 google::protobuf::DescriptorPool::BuildFile、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage、DescriptorBuilder::DescriptorBuilder、DescriptorBuilder::BuildFile，使用字符串 "google/protobuf/descriptor.cc"，根据条件分支处理，返回处理结果。
 // 名称：BuildFile
 // 地址：0x6ab40
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的写入路径（yaffs_write_new_chunk），调用 yaffs2_checkpt_invalidate、yaffs_calc_checkpt_blocks_required、yaffs_set_chunk_bit。
+// 功能：分配并写入新 chunk：从当前分配块顺序取 chunk，检查 checkpoint 与保留块阈值，标记块状态/位图、写入 NAND 并回读校验，出错时记录错误、删除失败 chunk、跳过块剩余部分并重试。
 // 名称：yaffs_write_new_chunk
 // 地址：0xc04f21a8
 // 组件：Linux

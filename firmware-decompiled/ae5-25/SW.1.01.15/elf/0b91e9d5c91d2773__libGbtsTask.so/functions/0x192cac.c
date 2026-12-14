@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存、分配内存的操作。
+// 功能：实现 CsrBtsdGenerateInfoUuid：处理相关业务逻辑；调用 memcpy、FUN_00192260、CsrPmemAlloc、FUN_00192408、__stack_chk_fail，操作全局量 LAB_00192d00，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtsdGenerateInfoUuid
 // 地址：0x192cac
 // 组件：libGbtsTask.so

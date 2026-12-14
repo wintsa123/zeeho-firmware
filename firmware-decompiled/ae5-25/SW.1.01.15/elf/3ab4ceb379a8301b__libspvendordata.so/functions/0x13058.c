@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vendor_data_parse_offset、__android_log_print 的调用。
+// 功能：实现 vendor_data_init_chunk：初始化、分配或创建对象并建立所需关联；调用 vendor_data_parse_offset、__android_log_print、sysconf、FUN_00014960、open64，使用字符串 "%s [%s %d] input pointer is null"，根据条件分支处理，读写参数对象字段。
 // 名称：vendor_data_init_chunk
 // 地址：0x13058
 // 组件：libspvendordata.so

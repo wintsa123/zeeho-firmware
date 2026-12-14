@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAbcspCrcInit、CsrAbcspCrcUpdate 的调用。
+// 功能：实现 CsrAbcspCrcBlock：处理相关业务逻辑；调用 CsrAbcspCrcInit、CsrAbcspCrcUpdate、CsrAbcspCrcReverse。
 // 名称：CsrAbcspCrcBlock
 // 地址：0x30770
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_server_set_new_connection_function、dbus_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_4202b950、dbus_server_set_new_connection_function、FUN_4202b394、FUN_420299e0、FUN_42029b24，读写参数对象字段。
 // 名称：FUN_42027098
 // 地址：0x42027098
 // 组件：libdbus-1.so.3.8.12

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。
+// 功能：实现 destroy：清理、释放相关资源或注销对象；调用 destroySubTree、QMapDataBase::freeTree、QMapDataBase::freeData，根据条件分支处理，返回处理结果。
 // 名称：destroy
 // 地址：0x1eae6
 // 组件：libfunnyutil.so.1.0.0

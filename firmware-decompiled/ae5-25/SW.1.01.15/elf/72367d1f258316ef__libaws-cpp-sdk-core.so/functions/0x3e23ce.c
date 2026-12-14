@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 Aws::Crt::basic_string_view<char> 迭代器区间 [first,last) 逐元素调用 allocator_traits<Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char>>>::destroy：用给定分配器销毁 Aws::Crt::basic_string_view<char> 对象（如 basic_string_view 的析构为空操作），不归还存储。
 // 名称：_Destroy<Aws::Crt::basic_string_view<char,std::char_traits<char>>*,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>
 // 地址：0x3e23ce
 // 组件：libaws-cpp-sdk-core.so

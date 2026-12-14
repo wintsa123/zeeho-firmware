@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pagecache_write_begin、mmiocpy 的调用。
+// 功能：把符号链接目标写入 inode 页缓存：pagecache_write_begin 准备页、拷贝链接字符串、pagecache_write_end 提交，设置 inode 大小与 S_IFLNK 模式并 __mark_inode_dirty。
 // 名称：__page_symlink
 // 地址：0xc0499710
 // 组件：Linux

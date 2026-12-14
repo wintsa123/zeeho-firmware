@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_get_cipher_data、EVP_CIPHER_CTX_key_length 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_CIPHER_CTX_get_cipher_data、EVP_CIPHER_CTX_key_length、BF_set_key，返回处理结果。
 // 名称：FUN_00106ed4
 // 地址：0x106ed4
 // 组件：libcrypto.so.1.1

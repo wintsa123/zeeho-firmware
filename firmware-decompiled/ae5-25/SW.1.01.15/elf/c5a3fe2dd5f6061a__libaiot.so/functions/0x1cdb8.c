@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_mqtt_get_product_key、core_mqtt_get_device_name 的调用。
+// 功能：实现 aiot_ota_report_version：处理相关业务逻辑；调用 core_mqtt_get_product_key、core_mqtt_get_device_name、core_sprintf、_ota_publish_base，使用字符串 ""}"，并访问全局量 DAT_000392c2，根据条件分支处理。
 // 名称：aiot_ota_report_version
 // 地址：0x1cdb8
 // 组件：libaiot.so

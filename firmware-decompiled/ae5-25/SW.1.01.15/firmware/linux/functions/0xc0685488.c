@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_printf 的调用。
+// 功能：/proc/net/snmp输出IcmpMsg行：按ICMP类型/代码打印收发计数。
 // 名称：icmpmsg_put_line.part.0
 // 地址：0xc0685488
 // 组件：Linux

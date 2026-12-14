@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FlushPutArea 的调用。
+// 功能：sync：调用 FlushPutArea 刷出 put 区后返回成功。
 // 名称：sync
 // 地址：0x391810
 // 组件：libaws-cpp-sdk-core.so

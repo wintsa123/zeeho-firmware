@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 dfb_gfxcard_start_drawing：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0x000491d4。
 // 名称：dfb_gfxcard_start_drawing
 // 地址：0x491c8
 // 组件：libdirectfb-1.6.so.0.3.0

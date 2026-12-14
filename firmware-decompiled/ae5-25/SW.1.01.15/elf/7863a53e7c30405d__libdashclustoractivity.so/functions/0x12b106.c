@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<RideInfo_t>::detach_helper_grow：写时复制插入空位，两次 node_copy 搬移节点，旧共享块引用归零时调用 FUN_0012add6 释放，返回插入位置指针。
 // 名称：detach_helper_grow
 // 地址：0x12b106
 // 组件：libdashclustoractivity.so

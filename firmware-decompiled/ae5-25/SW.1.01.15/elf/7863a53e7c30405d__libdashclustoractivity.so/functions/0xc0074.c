@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：DashTheme01::slot_MoudleConnect：模块状态变化回调，打印模块名与状态；当模块名为 easyconnect 且状态值为 2 时调用 ConnectEcModule，模块名为 ota 且状态值为 2 时调用 ConnectOtaSignal。
 // 名称：slot_MoudleConnect
 // 地址：0xc0074
 // 组件：libdashclustoractivity.so

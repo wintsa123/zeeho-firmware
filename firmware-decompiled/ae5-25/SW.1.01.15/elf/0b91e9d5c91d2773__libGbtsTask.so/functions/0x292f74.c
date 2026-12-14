@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrFileRead、CsrFileClose 的调用。
+// 功能：实现 CsrBtScDbReadNext：查询、读取或获取所需数据；调用 pthread_mutex_lock、CsrFileRead、CsrFileClose、pthread_mutex_unlock、__stack_chk_fail，操作全局量 DAT_00483400、DAT_004833e8，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtScDbReadNext
 // 地址：0x292f74
 // 组件：libGbtsTask.so

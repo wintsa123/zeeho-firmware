@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、__tls_get_addr 的调用。
+// 功能：实现 pbap_download_by_offset：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、__tls_get_addr、builtin_strncpy，使用字符串 "%s error, addr==NULL"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：pbap_download_by_offset
 // 地址：0x1396e4
 // 组件：libGbtsTask.so

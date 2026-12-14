@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：断开全部连接：遍历连接链表跳过 LE/已断开记录，按状态关闭或置 8，并在有正在建立的连接时置位取消标志 0x400，最后驱动状态机；日志打印时间戳。
 // 名称：lib_gap_disconnect_all
 // 地址：0x5d934
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__rwsem_mark_wake 的调用。
+// 功能：写锁降级后的唤醒：调用 __rwsem_mark_wake 准备唤醒等待的读者，并按需执行 wake_up_q。
 // 名称：rwsem_downgrade_wake
 // 地址：0xc043b7b0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415aa0bc、FUN_415ac68c。
+// 功能：实现 connect：初始化、分配或创建对象并建立所需关联；调用 QMetaObject::connect、FUN_415aa0bc、FUN_415ac68c，返回处理结果。
 // 名称：connect
 // 地址：0x415acfd8
 // 组件：libQt5Core.so.5.3.2

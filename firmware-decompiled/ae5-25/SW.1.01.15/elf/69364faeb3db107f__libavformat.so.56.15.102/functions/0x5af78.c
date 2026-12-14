@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、av_reallocp 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CARRY4、av_reallocp、avio_read、SBORROW4、av_log，使用字符串 "truncated extradata "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0005af78
 // 地址：0x5af78
 // 组件：libavformat.so.56.15.102

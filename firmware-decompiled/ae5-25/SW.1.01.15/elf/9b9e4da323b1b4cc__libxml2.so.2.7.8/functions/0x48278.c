@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRegisterOutputCallbacks 的调用。
+// 功能：实现 xmlRegisterDefaultOutputCallbacks：初始化、分配或创建对象并建立所需关联；调用 xmlRegisterOutputCallbacks，操作全局量 DAT_000d6f14、LAB_00047d7c_1，根据条件分支处理。
 // 名称：xmlRegisterDefaultOutputCallbacks
 // 地址：0x48278
 // 组件：libxml2.so.2.7.8

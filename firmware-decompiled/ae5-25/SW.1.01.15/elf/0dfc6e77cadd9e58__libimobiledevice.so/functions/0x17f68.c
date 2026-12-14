@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 socket_send：设置、写入或发送数据；操作全局量 LAB_000174ec。
 // 名称：socket_send
 // 地址：0x17f68
 // 组件：libimobiledevice.so

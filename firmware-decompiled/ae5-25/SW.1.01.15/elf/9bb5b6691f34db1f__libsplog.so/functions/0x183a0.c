@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、pthread_create 的调用。
+// 功能：实现 shellexecNotwait：处理相关业务逻辑；调用 splog::LogService::shellexecNotwait、memset、vsnprintf、pthread_create、__android_log_print，使用字符串 "fail to shellexecNotwait prtread_create! "，并访问全局量 DAT_0001bc28，根据条件分支处理。
 // 名称：shellexecNotwait
 // 地址：0x183a0
 // 组件：libsplog.so

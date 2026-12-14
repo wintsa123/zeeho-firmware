@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、network::WMServiceProtocol::WMServiceProtocol 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::RefBase、operator_new、network::WMServiceProtocol::WMServiceProtocol、android::RefBase::incStrong，操作全局量 PTR_FUN_00017b90_1_0003d804、PTR_LAB_00017b98_1_0003d830，读写参数对象字段，返回处理结果。
 // 名称：FUN_00017a30
 // 地址：0x17a30
 // 组件：networkmanager

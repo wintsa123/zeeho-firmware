@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_send_msc_cfm、rfc_dequeue_prim 的调用。
+// 功能：实现 rfc_af_client_msc_confirm：处理相关业务逻辑；调用 rfc_send_msc_cfm、rfc_dequeue_prim、rfc_is_timer_running、__stack_chk_fail，操作全局量 LAB_002803ee，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_af_client_msc_confirm
 // 地址：0x2803b8
 // 组件：libGbtsTask.so

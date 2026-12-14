@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_find_extension、__throw_out_of_range_fmt 的调用。
+// 功能：实现 replace_extension：处理相关业务逻辑；调用 std::filesystem::path::replace_extension、_M_find_extension、__throw_out_of_range_fmt、__pos、size，使用字符串 "%s: __pos (which is %zu) > this->size() (whic…"，根据条件分支处理，读写参数对象字段。
 // 名称：replace_extension
 // 地址：0x41d39238
 // 组件：libstdc++.so.6.0.28

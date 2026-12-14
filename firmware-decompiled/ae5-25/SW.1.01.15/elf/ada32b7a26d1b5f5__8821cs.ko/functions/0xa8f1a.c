@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ex_hal8821c_wifi_only_scannotify 的调用。
+// 功能：实现 hal_btcoex_wifionly_scan_notify：解析输入并执行相应处理流程；调用 ex_hal8821c_wifi_only_scannotify，根据条件分支处理，读写参数对象字段。
 // 名称：hal_btcoex_wifionly_scan_notify
 // 地址：0xa8f1a
 // 组件：8821cs.ko

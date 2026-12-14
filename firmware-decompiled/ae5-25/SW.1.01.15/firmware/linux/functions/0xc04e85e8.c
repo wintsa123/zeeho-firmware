@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__memzero 的调用。
+// 功能：设置扩展属性：构造 FUSE_SETXATTR（opcode 0x15）请求，携带名、值与 flags 发送；遇到 ENOSYS 置位不支持标志并返回 EOPNOTSUPP，成功后失效属性并更新 ctime。
 // 名称：fuse_setxattr
 // 地址：0xc04e85e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_ie_ex 的调用。
+// 功能：实现 rtw_parse_sta_vendor_ie_8812：解析输入并执行相应处理流程；调用 rtw_get_ie_ex，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_parse_sta_vendor_ie_8812
 // 地址：0x40708
 // 组件：8821cs.ko

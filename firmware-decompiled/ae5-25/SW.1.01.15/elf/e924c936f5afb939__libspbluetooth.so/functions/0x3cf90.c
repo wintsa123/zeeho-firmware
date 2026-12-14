@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 btAudioMgr_isDeviceAudioOccupied：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueToothImpl::btAudioMgr_isDeviceAudioOccupied、android::Parcel::Parcel、__android_log_print、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IBlueTooth"，根据条件分支处理，读…
 // 名称：btAudioMgr_isDeviceAudioOccupied
 // 地址：0x3cf90
 // 组件：libspbluetooth.so

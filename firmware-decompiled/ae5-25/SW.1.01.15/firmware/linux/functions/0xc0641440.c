@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys、strcmp 的调用。
+// 功能：注册 tcf 动作模块：校验动作 ops 必需回调非空，调用 register_pernet_subsys 注册每网络命名空间子系统，检查全局动作链表中是否有相同 id 或名称的重复项，通过后把 ops 插入全局链表；重复返回 -EEXIST，失败返回错误码。
 // 名称：tcf_register_action
 // 地址：0xc0641440
 // 组件：Linux

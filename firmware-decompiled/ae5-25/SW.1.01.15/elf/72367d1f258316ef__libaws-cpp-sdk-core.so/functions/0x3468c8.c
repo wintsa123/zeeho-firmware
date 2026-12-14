@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、WithArray 的调用。
+// 功能：Document::WithArray(const string&, Array<string> const&)：键转 c_str 后委托 char* 键版本。
 // 名称：WithArray
 // 地址：0x3468c8
 // 组件：libaws-cpp-sdk-core.so

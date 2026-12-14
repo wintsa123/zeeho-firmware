@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_int2str、core_sprintf 的调用。
+// 功能：实现 _download_generate_header_string：处理相关业务逻辑；调用 core_int2str、core_sprintf，使用字符串 "Accept: text/html, application/xhtml+xml, app…"，并访问全局量 DAT_0004059e，根据条件分支处理。
 // 名称：_download_generate_header_string
 // 地址：0x1ca40
 // 组件：libaiot.so

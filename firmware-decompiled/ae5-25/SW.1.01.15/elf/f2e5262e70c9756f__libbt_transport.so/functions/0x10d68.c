@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 logsystem_get_level、puts、printf，使用字符串 "[Bt_Stack][bt_transport]queue is empty,can no…"，并访问全局量 DAT_00022084，根据条件分支处理。
 // 名称：FUN_00010d68
 // 地址：0x10d68
 // 组件：libbt_transport.so

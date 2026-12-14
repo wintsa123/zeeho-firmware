@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0005bbee、FUN_000337d8、FUN_000337a0、malloc、FUN_00076c2a，使用字符串 "Missing or invalid required Wrapped Data attr…"，并访问全局量 DAT_000d01c4，根据条件分支处理。
 // 名称：FUN_000682ac
 // 地址：0x682ac
 // 组件：hostapd

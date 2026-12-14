@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __usermodehelper_disable、HintPreloadData 的调用。
+// 功能：冻结用户进程与内核线程：禁用 usermodehelper，循环调用 try_to_freeze_tasks 冻结任务直至完成或超时；失败时 thaw_processes 回滚并打印 kernel/power/process.c 告警。
 // 名称：freeze_processes
 // 地址：0xc043bff4
 // 组件：Linux

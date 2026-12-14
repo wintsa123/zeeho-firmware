@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_connection_get_next_stream_id、aws_logger_get 的调用。
+// 功能：由用户线程激活 H2 流：加锁 connection+stream，若流 ID 尚未分配则检查连接错误并调用 aws_http_connection_get_next_stream_id，把流加入待激活链表并置首个活动标志；解锁后初始化流任务引用，写流任务字段并调度通道任务；连接已出错时记录失败日志并返回 -1
 // 名称：aws_h2_stream_activate
 // 地址：0x437f36
 // 组件：libaws-cpp-sdk-core.so

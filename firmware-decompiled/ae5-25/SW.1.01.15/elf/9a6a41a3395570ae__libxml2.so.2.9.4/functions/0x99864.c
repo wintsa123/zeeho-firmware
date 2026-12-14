@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaNewParserCtxt、__xmlGenericError 的调用。
+// 功能：实现 xmlSchemaCheckFacet：检查条件或比较数据并返回判断结果；调用 FUN_0008dcbc、xmlSchemaNewParserCtxt、FUN_00091508、__xmlGenericError、__xmlGenericErrorContext，使用字符串 "xmlSchemaCheckFacet"，并访问全局量 DAT_000c712c，按多分支选择处理路径。
 // 名称：xmlSchemaCheckFacet
 // 地址：0x99864
 // 组件：libxml2.so.2.9.4

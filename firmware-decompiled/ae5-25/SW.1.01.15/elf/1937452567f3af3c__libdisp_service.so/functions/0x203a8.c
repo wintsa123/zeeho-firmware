@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_Set_Video_Luma 的调用。
+// 功能：实现 Set_Video_Luma：设置、写入或发送数据；调用 dispctrl::DispControl::Set_Video_Luma、MID_DISP_Set_Video_Luma，返回处理结果。
 // 名称：Set_Video_Luma
 // 地址：0x203a8
 // 组件：libdisp_service.so

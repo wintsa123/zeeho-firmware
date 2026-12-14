@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_iter_init、klist_next 的调用。
+// 功能：在指定 attribute container 中查找匹配的 class device：用 klist 遍历并发回调匹配设备指针。
 // 名称：attribute_container_find_class_device
 // 地址：0xc0587b2c
 // 组件：Linux

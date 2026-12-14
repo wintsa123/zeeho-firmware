@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、vmalloc 的调用。
+// 功能：从用户态复制 xtables 替换表的 counters 数据：校验长度 >=0x29 与 rev 结构大小、检查用户指针与配额，小块直接 kmalloc/大块 vmalloc 并 copy_from_user，校验首部版本/长度后返回缓冲指针或 -EINVAL/-ENOMEM/-EFAULT。
 // 名称：xt_copy_counters_from_user
 // 地址：0xc064dcdc
 // 组件：Linux

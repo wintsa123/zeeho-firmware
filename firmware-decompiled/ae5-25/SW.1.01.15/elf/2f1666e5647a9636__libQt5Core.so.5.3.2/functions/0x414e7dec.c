@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCommandLineOption::QCommandLineOption 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QCommandLineOption::QCommandLineOption，包含循环遍历，读写参数对象字段。
 // 名称：FUN_414e7dec
 // 地址：0x414e7dec
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、console_unlock 的调用。
+// 功能：控制台驱动注销回调：console_lock 下销毁 vtconsole 设备、解除驱动绑定并调度清理工作。
 // 名称：con_driver_unregister_callback
 // 地址：0xc055fb40
 // 组件：Linux

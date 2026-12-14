@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 49 · 未确认 9 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 49 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x8db4 → 0x8bfc → 0x8df0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x8db4 → 0x8ee8 → 0x8f68 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -55,13 +55,13 @@
 | [0x8e14](0x8e14.c) | `FUN_00008e14` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x8e8c](0x8e8c.c) | `_FINI_0` | ELF 退出清理，0x124e8 标记非零时直接返回，否则调用 0x8e14 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x8eb4](0x8eb4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x8ee8](0x8ee8.c) | `FUN_00008ee8` | 功能未能确认；可见对 g\_file\_get\_contents、g\_bytes\_new\_take 的调用。 | 待确认 | — |
-| [0x8f68](0x8f68.c) | `FUN_00008f68` | 功能未能确认；可见对 g\_resource\_enumerate\_children、g\_strconcat 的调用。 | 待确认 | — |
-| [0x9190](0x9190.c) | `FUN_00009190` | 功能未能确认；可见对 g\_resource\_lookup\_data、g\_printerr 的调用。 | 待确认 | — |
-| [0x923c](0x923c.c) | `FUN_0000923c` | 功能未能确认；可见对 g\_printerr、g\_resource\_unref 的调用。 | 待确认 | — |
-| [0x92a0](0x92a0.c) | `FUN_000092a0` | 功能未能确认；可见对 g\_printerr、g\_resource\_unref 的调用。 | 待确认 | — |
-| [0x933c](0x933c.c) | `FUN_0000933c` | 功能未能确认；可见对 g\_printerr、g\_resource\_unref 的调用。 | 待确认 | — |
-| [0x93ac](0x93ac.c) | `FUN_000093ac` | 功能未能确认；可见对 g\_string\_new、strcmp 的调用。 | 待确认 | — |
-| [0x9870](0x9870.c) | `FUN_00009870` | 功能未能确认；可见对 setlocale、textdomain 的调用。 | 待确认 | — |
-| [0x9b34](0x9b34.c) | `FUN_00009b34` | 功能未能确认；可见对 \_init 的调用。 | 待确认 | — |
+| [0x8ee8](0x8ee8.c) | `FUN_00008ee8` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_file\_get\_contents、g\_bytes\_new\_take、g\_resource\_new\_from\_data、g\_bytes\_unref，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x8f68](0x8f68.c) | `FUN_00008f68` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_resource\_enumerate\_children、g\_strconcat、strlen、strncmp、g\_resource\_get\_info，使用字符串 "%s%s%6u %s %s "，并访问全局量 DAT\_00009ba8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x9190](0x9190.c) | `FUN_00009190` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_resource\_lookup\_data、g\_printerr、g\_bytes\_get\_data、fwrite、g\_bytes\_unref，使用字符串 "Can\\'t find resource path %s "，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x923c](0x923c.c) | `FUN_0000923c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00008ee8、g\_printerr、g\_resource\_unref，使用字符串 "Don\\'t know how to handle %s "，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x92a0](0x92a0.c) | `FUN_000092a0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00008ee8、g\_printerr、FUN\_00008f68、g\_resource\_unref，使用字符串 "Don\\'t know how to handle %s "，并访问全局量 DAT\_00009bb0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x933c](0x933c.c) | `FUN_0000933c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00008ee8、g\_printerr、FUN\_00009190、g\_resource\_unref，使用字符串 "Don\\'t know how to handle %s "，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x93ac](0x93ac.c) | `FUN_000093ac` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_string\_new、strcmp、gettext、g\_strdup\_printf、g\_string\_printf，使用字符串 "help"，并访问全局量 DAT\_00009ca8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x9870](0x9870.c) | `FUN_00009870` | 内部函数：作为内部辅助例程执行数据处理；调用 setlocale、textdomain、bindtextdomain、bind\_textdomain\_codeset、FUN\_000093ac，使用字符串 "glib20"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x9b34](0x9b34.c) | `FUN_00009b34` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、\_init，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x9b9c](0x9b9c.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

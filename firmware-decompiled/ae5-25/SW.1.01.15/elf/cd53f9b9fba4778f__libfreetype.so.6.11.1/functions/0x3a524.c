@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、ft_mem_realloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcmp、FUN_00038d24、FUN_00039010、FUN_000394e0、ft_mem_realloc，使用字符串 "COMMENT"，并访问全局量 DAT_00044088，根据条件分支处理。
 // 名称：FUN_0003a524
 // 地址：0x3a524
 // 组件：libfreetype.so.6.11.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 views、QGraphicsView::invalidateScene 的调用。
+// 功能：实现 invalidate：处理相关业务逻辑；调用 QGraphicsScene::invalidate、views、FUN_41960af2、FUN_41891120、FUN_4196007a，包含循环遍历，返回处理结果。
 // 名称：invalidate
 // 地址：0x41968108
 // 组件：libQt5Widgets.so.5.3.2

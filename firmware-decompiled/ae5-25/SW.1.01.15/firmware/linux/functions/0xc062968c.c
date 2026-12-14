@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_change_flags、__dev_notify_flags 的调用。
+// 功能：设备 flags 修改的外层封装：保存旧 flags 与 allmulti 状态，执行 __dev_change_flags，成功后调用 __dev_notify_flags 广播差异。
 // 名称：dev_change_flags
 // 地址：0xc062968c
 // 组件：Linux

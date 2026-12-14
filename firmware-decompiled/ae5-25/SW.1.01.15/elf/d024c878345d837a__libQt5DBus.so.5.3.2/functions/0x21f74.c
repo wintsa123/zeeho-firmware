@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusUtil::isValidInterfaceName、QReadWriteLock::lockForWrite 的调用。
+// 功能：实现 disconnect：清理、释放相关资源或注销对象；调用 QDBusConnection::disconnect、QDBusUtil::isValidInterfaceName、QReadWriteLock::lockForWrite、FUN_0002623c、QReadWriteLock::unlock，操作全局量 LAB_00021fbc，根据条件分支处理，读写参数对象字段。
 // 名称：disconnect
 // 地址：0x21f74
 // 组件：libQt5DBus.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq 的调用。
+// 功能：实现 spp_get_connection_by_addr：查询、读取或获取所需数据；调用 CsrBtBdAddrEq、__stack_chk_fail，操作全局量 LAB_0014340c，根据条件分支处理，包含循环遍历。
 // 名称：spp_get_connection_by_addr
 // 地址：0x1433c0
 // 组件：libGbtsTask.so

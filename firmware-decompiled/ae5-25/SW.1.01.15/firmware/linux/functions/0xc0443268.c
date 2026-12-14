@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、freezing_slow_path 的调用。
+// 功能：请求冻结目标任务：设置冻结标志，若可中断则发送伪信号或唤醒使其进入 refrigerator
 // 名称：freeze_task
 // 地址：0xc0443268
 // 组件：Linux

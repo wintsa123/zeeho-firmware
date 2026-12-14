@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f096ec、FUN_00f33bb4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f096ec、FUN_00f33bb4、FUN_00f19ce4、FUN_00f0cd3c、FUN_00f1ce80，使用字符串 "main_loop, ota_logbuff_init_ptrs "，并访问全局量 DAT_00f61a6e，根据条件分支处理。
 // 名称：FUN_00f0a128
 // 地址：0xf0a128
 // 组件：U-Boot

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：skcipher 到旧 blkcipher 的 setkey 适配：保存 flags 并调用内部 blkcipher 的 setkey，回填密钥长度状态位。
 // 名称：skcipher_setkey_blkcipher
 // 地址：0xc0507f94
 // 组件：Linux

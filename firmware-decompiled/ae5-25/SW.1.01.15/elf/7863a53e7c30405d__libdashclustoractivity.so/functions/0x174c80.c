@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。
+// 功能：MessageCenter::UpOperator 上移选中项：取列表当前行，若当前索引无效则通过 OperatorWidget 虚函数取首个有效索引，再调用 FirstBaseWidget::SetSelectRow 选中上一行。
 // 名称：UpOperator
 // 地址：0x174c80
 // 组件：libdashclustoractivity.so

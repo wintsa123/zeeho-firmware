@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 component_match_realloc_constprop_0、kmem_cache_alloc 的调用。
+// 功能：注册带匹配表的 component master：补齐匹配数组后分配 master、插入全局链表并尝试启动。
 // 名称：component_master_add_with_match
 // 地址：0xc0582af8
 // 组件：Linux

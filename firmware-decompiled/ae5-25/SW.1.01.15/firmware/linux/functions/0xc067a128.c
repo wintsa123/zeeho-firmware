@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_autobind 的调用。
+// 功能：实现数据报 connect：校验地址长度，AF_UNSPEC 时调用协议 disconnect，否则在未绑定端口时自动绑定，再调用协议 connect 设置对端。
 // 名称：inet_dgram_connect
 // 地址：0xc067a128
 // 组件：Linux

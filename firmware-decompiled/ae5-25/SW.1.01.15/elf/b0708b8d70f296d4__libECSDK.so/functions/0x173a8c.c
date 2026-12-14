@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 getStructuredErrors：查询、读取或获取所需数据；调用 Json::OurReader::getStructuredErrors、std::__cxx11::string::_M_assign、_M_realloc_insert<Json::OurReader::StructuredError_const&>、FUN_001722a0、operator_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：getStructuredErrors
 // 地址：0x173a8c
 // 组件：libECSDK.so

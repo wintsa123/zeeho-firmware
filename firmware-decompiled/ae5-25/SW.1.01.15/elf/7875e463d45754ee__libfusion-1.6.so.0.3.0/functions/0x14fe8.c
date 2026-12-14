@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、fusion_hash_lookup 的调用。
+// 功能：实现 fusion_object_get：查询、读取或获取所需数据；调用 fusion_skirmish_prevail、fusion_hash_lookup、fusion_ref_up、fusion_skirmish_dismiss，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：fusion_object_get
 // 地址：0x14fe8
 // 组件：libfusion-1.6.so.0.3.0

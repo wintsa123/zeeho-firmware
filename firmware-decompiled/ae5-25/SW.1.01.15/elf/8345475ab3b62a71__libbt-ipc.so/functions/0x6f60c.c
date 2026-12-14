@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_16、big_endian_read_16 的调用。
+// 功能：向 OBEX 消息追加可变长度头字段（type + 大端长度 + 数据），容量不足返回 7。
 // 名称：obex_message_builder_header_add_variable
 // 地址：0x6f60c
 // 组件：libbt-ipc.so

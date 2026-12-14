@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、arm_copy_to_user 的调用。
+// 功能：读取完整 RSS 配置：取 indir_size 与 key_size，解析用户给的 hash/key/indir 需求，分配缓冲调用 get_rxfh 并通过 copy_to_user 回写。
 // 名称：ethtool_get_rxfh
 // 地址：0xc062af00
 // 组件：Linux

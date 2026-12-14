@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、module_put 的调用。
+// 功能：销毁 ematch 树：遍历 match 数组，调用 ops->destroy 回调或直接 kfree(data)，module_put 减少匹配器模块引用，最后清零头信息并释放数组。
 // 名称：tcf_em_tree_destroy.part.0
 // 地址：0xc064560c
 // 组件：Linux

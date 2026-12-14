@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_array_get_item 的调用。
+// 功能：实现 plist_array_set_item：设置、写入或发送数据；调用 plist_get_node_type、plist_array_get_item、FUN_00014b3a、node_attach、node_insert，根据条件分支处理。
 // 名称：plist_array_set_item
 // 地址：0x14e76
 // 组件：libplist.so

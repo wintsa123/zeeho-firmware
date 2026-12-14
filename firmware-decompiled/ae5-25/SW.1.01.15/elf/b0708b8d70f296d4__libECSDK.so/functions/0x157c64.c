@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SameDomainName、LogMsgWithLevel 的调用。
+// 功能：实现 DNSDigest_VerifyMessage：输出日志或调试信息；调用 SameDomainName、LogMsgWithLevel、DomainNameLengthLimit、mDNSPlatformUTC、mDNSPlatformMemCopy，使用字符串 "ERROR: DNSDigest_VerifyMessage - TSIG algorit…"，并访问全局量 DAT_002bec18，根据条件分支处理。
 // 名称：DNSDigest_VerifyMessage
 // 地址：0x157c64
 // 组件：libECSDK.so

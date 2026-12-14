@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：随机数生成：随机数线程局部状态的清理回调实现；主要调用 close、FUN_004fa0fc、FUN_004fbab4；返回计算结果或状态码。
 // 名称：FUN_004fb4fc
 // 地址：0x4fb4fc
 // 组件：libaws-cpp-sdk-core.so

@@ -9,7 +9,7 @@
     "external": 69,
     "entries": 159,
     "functions": 90,
-    "unconfirmed": 6,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -568,9 +568,10 @@
       "mode": "Thumb",
       "qualified_name": "video::ServerDecoder::transform",
       "relative_path": "functions/0x12f88.c",
-      "sha256": "2249b8a7f52c97991b25dac31a90e21a60939a87b6c80f8a0849b379e0eee881",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e66b5b81c557ce02d9bb4a984cb34ce014b6a7873de00efbf6f3c49a24383c5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、video::ServerDecoder::transform、operator_new、Parameter::Parameter、Parameter::readInt；使用字符串 \"<3>[video][%s %s %s %d] ERR:\"；按多分支选择处理路径"
     },
     {
       "address": "0x13280",
@@ -629,9 +630,10 @@
       "mode": "Thumb",
       "qualified_name": "video::ServerRender::transform",
       "relative_path": "functions/0x13300.c",
-      "sha256": "5f590a3f26776b0a3d7a68fa63258c3f394afc19f91b51ce745cdb28fe2d707b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "24b38c50a4925fb348b683bd85fd82439db204be8060c31eeab0d301f4fc91e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、video::ServerRender::transform、operator_new、Parameter::Parameter、Parameter::readInt；使用字符串 \"<3>[xxxxxxxxxx][%s %s %s %d] ERR:\"；并访问全局量 LAB_000133d2"
     },
     {
       "address": "0x13928",
@@ -700,9 +702,10 @@
       "mode": "Thumb",
       "qualified_name": "video::ServerUiRender::transform",
       "relative_path": "functions/0x139a4.c",
-      "sha256": "59dbdb3e36080f5a23769185ca13e4fc28e347a990dde0b187a7daa0f21645e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08aedcfbc070a08b08c89f9110774df6570beda15ad17f602267b43d4e225977",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、video::ServerUiRender::transform、operator_new、Parameter::Parameter、Parameter::readInt；使用字符串 \"<3>[video][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x13c84",
@@ -731,9 +734,10 @@
       "mode": "Thumb",
       "qualified_name": "VideoDecoderService::name",
       "relative_path": "functions/0x13cbc.c",
-      "sha256": "32b87cfd81b0111c30cc1e1ef1eb7c8458b906585bdc66b0094339c1af16ca1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "736e259c572e57f7de83baa9d06cce8742949a05604ca807f0acd5a77b3f25ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VideoDecoderService::name；使用字符串 \"VideoDecoderService\"；返回处理结果"
     },
     {
       "address": "0x13cc8",
@@ -796,9 +800,10 @@
       "mode": "Thumb",
       "qualified_name": "VideoRenderService::name",
       "relative_path": "functions/0x13eb4.c",
-      "sha256": "6e37d4cae362be5bab472695c37c8d8e200810c71c8dcd7f27d4e17564ae239f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f310007f55df7487984f765afa73d0ffecbd5d4102aea95064ae852b81b73148",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VideoRenderService::name；使用字符串 \"VideoRenderService\"；返回处理结果"
     },
     {
       "address": "0x13ec0",
@@ -861,9 +866,10 @@
       "mode": "Thumb",
       "qualified_name": "VideoUiRenderService::name",
       "relative_path": "functions/0x140bc.c",
-      "sha256": "32dc580b97426f616c231a9cece43c6dc92043def9539e5550137cb0d0ea05ed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b0b13e7c5aebb5a5e73195f75a34c7aaba8dcfd04fe84a1f8b39c5e51e792fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VideoUiRenderService::name；使用字符串 \"VideoUiRenderService\"；返回处理结果"
     },
     {
       "address": "0x140c8",

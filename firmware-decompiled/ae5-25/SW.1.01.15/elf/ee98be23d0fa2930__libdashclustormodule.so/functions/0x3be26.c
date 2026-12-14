@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<LeakageInfo> 全量 detach 辅助：调用 QListData::detach 复制整段元素到新数组，旧数据引用计数减1（归零则调用析构函数释放）。
 // 名称：detach_helper
 // 地址：0x3be26
 // 组件：libdashclustormodule.so

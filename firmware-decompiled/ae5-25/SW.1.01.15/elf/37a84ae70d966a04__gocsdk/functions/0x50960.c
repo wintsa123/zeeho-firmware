@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorUnsignedToFloat 的调用。
+// 功能：实现 DecayStep：处理相关业务逻辑；调用 webrtc::intelligibility::VarianceArray::DecayStep、FUN_000507d4、FUN_00088518、VectorUnsignedToFloat，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：DecayStep
 // 地址：0x50960
 // 组件：gocsdk

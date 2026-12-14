@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、__dev_get_by_index 的调用。
+// 功能：处理 RTM_NEWADDRLABEL/DELADDRLABEL：解析属性、分配或查找规则对象，添加至规则链或从链表删除并 RCU 释放。
 // 名称：ip6addrlbl_newdel
 // 地址：0xc06a33e4
 // 组件：Linux

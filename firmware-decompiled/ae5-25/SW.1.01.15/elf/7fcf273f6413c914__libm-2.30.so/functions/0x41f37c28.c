@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、VectorSignedToFloat 的调用。
+// 功能：实现 sincosf32：处理相关业务逻辑；调用 ABS、VectorSignedToFloat、FUN_41f40d4c、FUN_41f40280，操作全局量 DAT_41f63e40、UNK_41f63eb0，根据条件分支处理。
 // 名称：sincosf32
 // 地址：0x41f37c28
 // 组件：libm-2.30.so

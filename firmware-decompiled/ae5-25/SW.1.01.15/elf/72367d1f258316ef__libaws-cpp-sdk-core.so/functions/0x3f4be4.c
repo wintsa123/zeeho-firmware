@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_node_allocator、allocate 的调用。
+// 功能：为哈希表分配节点并构造非 const pair<string_view,vector<string_view>> 值：通过 _M_allocate_node 转发参数并在节点内就地构造。
 // 名称：_M_allocate_node<std::pair<Aws::Crt::basic_string_view<char,std::char_traits<char>>,std::vector<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>>>
 // 地址：0x3f4be4
 // 组件：libaws-cpp-sdk-core.so

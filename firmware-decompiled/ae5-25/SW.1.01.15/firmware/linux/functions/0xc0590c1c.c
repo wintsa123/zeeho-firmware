@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put 的调用。
+// 功能：释放 loop 当前绑定的传输回调模块引用并清空 lo_crypt。
 // 名称：loop_release_xfer
 // 地址：0xc0590c1c
 // 组件：Linux

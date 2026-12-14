@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的申请路径（__fuse_request_alloc），调用 kmem_cache_alloc、__kmalloc、kmem_cache_free。
+// 功能：从 fuse_req 缓存分配请求对象；参数个数小于 2 时使用内嵌数组，否则按 4 字节与 8 字节元素分别 kmalloc；分配失败回收内存并调用 fuse_request_init 初始化。
 // 名称：__fuse_request_alloc
 // 地址：0xc04de8c0
 // 组件：Linux

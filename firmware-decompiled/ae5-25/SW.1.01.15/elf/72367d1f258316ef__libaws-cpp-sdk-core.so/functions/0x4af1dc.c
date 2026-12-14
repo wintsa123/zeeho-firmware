@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：在应用数据阶段接收连接记录并交给应用数据读取处理
 // 名称：FUN_004af1dc
 // 地址：0x4af1dc
 // 组件：libaws-cpp-sdk-core.so

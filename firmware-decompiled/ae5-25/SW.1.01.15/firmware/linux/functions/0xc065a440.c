@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_bind_bucket_destroy、HintPreloadData 的调用。
+// 功能：将 TIME_WAIT 套接字从本地端口绑定桶摘除，减少桶引用并在计数归零时销毁桶。
 // 名称：inet_twsk_bind_unhash
 // 地址：0xc065a440
 // 组件：Linux

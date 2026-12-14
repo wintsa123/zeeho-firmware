@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vrev、IDEA_encrypt 的调用。
+// 功能：实现 IDEA_ecb_encrypt：转换、编码或序列化数据；调用 vrev、IDEA_encrypt，读写参数对象字段。
 // 名称：IDEA_ecb_encrypt
 // 地址：0x112ca0
 // 组件：libcrypto.so.1.1

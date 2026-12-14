@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 length、capacity 的调用。
+// 功能：basic_string 内部赋值：处理 *this 与 rhs 是否同一对象、目标容量是否足够以及重叠区间，必要时重新分配并拷贝 rhs 内容。
 // 名称：_M_assign
 // 地址：0x3f2ade
 // 组件：libaws-cpp-sdk-core.so

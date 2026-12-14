@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41ad6b32、FUN_41ad6b1e。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_41ad6b32、QTextLength、QTextLength::Type、FUN_41ad6b1e，使用字符串 "QTextLength(QTextLength::Type("，并访问全局量 DAT_41bc6d0f，读写参数对象字段。
 // 名称：operator<<
 // 地址：0x41b23262
 // 组件：libQt5Gui.so.5.3.2

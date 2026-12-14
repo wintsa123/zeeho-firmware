@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、cosf 的调用。
+// 功能：执行实数 DFT：按长度生成旋转表、调用复 FFT 子程序并把结果整理为共轭对称实数谱。
 // 名称：WebRtc_rdft
 // 地址：0x8a89c
 // 组件：libbt-ipc.so

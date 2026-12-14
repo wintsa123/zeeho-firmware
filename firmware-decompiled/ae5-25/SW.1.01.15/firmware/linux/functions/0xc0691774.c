@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_has_alg 的调用。
+// 功能：在算法名表中查找匹配项并用 crypto_has_alg 验证内核加密实现存在。
 // 名称：xfrm_find_algo
 // 地址：0xc0691774
 // 组件：Linux

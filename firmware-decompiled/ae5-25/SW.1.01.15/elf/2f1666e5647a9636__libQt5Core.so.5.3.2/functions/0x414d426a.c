@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUnifiedTimer::instance、QElapsedTimer::elapsed 的调用。
+// 功能：实现 elapsed：处理相关业务逻辑；调用 QAnimationDriver::elapsed、QUnifiedTimer::instance、QElapsedTimer::elapsed，返回处理结果。
 // 名称：elapsed
 // 地址：0x414d426a
 // 组件：libQt5Core.so.5.3.2

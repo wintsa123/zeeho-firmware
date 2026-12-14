@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、hid_match_one_id 的调用。
+// 功能：连接 HID 设备：匹配驱动 ID、检查忽略设备，初始化 input/hidraw 子设备并设置 LED、quirks 与名称，失败时清理并返回错误。
 // 名称：hid_connect
 // 地址：0xc0605a8c
 // 组件：Linux

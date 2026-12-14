@@ -1,4 +1,4 @@
-// 功能：功能未能确认；原分析范围与已核实的 Thumb 入口 0x1fab78 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x1fab78.c。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrMblkDestroy、__stack_chk_fail、CsrPmemFree，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001fab74
 // 地址：0x1fab74
 // 组件：libGbtsTask.so

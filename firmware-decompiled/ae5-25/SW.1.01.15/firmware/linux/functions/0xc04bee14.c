@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：判断两个 POSIX/BSD 文件锁是否冲突：若两锁 fl_lmops(+0x60) 相同且首成员 lm_compare_owner 回调非空，则用其判断是否同一 owner（返回非 0 则不冲突），否则比较 fl_owner(+0x1c) 相同不冲突；再判断两锁区间 [fl_start,fl_end]（+0x40/+0x48 与 +0x44/+0x4c 64 位）是否重叠，重叠时只要任一方为写锁（fl_type==1）即冲突，返回 bool
 // 名称：posix_locks_conflict
 // 地址：0xc04bee14
 // 组件：Linux

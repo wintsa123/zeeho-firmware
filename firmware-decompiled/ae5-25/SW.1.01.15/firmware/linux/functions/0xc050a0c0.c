@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkcipher_walk_virt、mmiocpy 的调用。
+// 功能：null skcipher 的加解密实现：通过 blkcipher_walk 遍历输入，逐段把明文原样拷贝到输出（空密码直通）。
 // 名称：skcipher_null_crypt
 // 地址：0xc050a0c0
 // 组件：Linux

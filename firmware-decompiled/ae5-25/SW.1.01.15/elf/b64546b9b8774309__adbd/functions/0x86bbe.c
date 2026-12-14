@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 getenv、FUN_00099a1a、strlen、FUN_00029df8、FUN_0003d720，使用字符串 "OPENSSL_CONF"，并访问全局量 DAT_000c77b4，根据条件分支处理。
 // 名称：FUN_00086bbe
 // 地址：0x86bbe
 // 组件：adbd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 full_name_hash 的调用。
+// 功能：VFAT 哈希回调：调用 full_name_hash 对名称计算回退哈希。
 // 名称：vfat_hash
 // 地址：0xc04dc2f8
 // 组件：Linux

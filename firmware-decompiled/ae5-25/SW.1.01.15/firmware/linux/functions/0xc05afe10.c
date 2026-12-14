@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的等待路径（nand_wait），调用 _cond_resched、panic_nand_wait_constprop_0、warn_slowpath_null。
+// 功能：等待 NAND 命令完成：循环等待芯片就绪或超时，超时打印警告并触发重置/panic 路径。
 // 名称：nand_wait
 // 地址：0xc05afe10
 // 组件：Linux

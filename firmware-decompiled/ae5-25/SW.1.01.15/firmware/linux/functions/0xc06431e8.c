@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、htb_deactivate_prios 的调用。
+// 功能：根据当前令牌与 rate/ceil 的比较结果切换 HTB 类的发送模式（CAN_SEND/MAY_BORROW/CANT_SEND），按新模式停用或重新激活优先级并返回模式值。
 // 名称：htb_change_class_mode
 // 地址：0xc06431e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NAN、floorf 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41ba0698、NAN、floorf、VectorSignedToFloat、FUN_41ba0670，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB_41ba0c92，根据条件分支处理。
 // 名称：FUN_41ba0a80
 // 地址：0x41ba0a80
 // 组件：libQt5Gui.so.5.3.2

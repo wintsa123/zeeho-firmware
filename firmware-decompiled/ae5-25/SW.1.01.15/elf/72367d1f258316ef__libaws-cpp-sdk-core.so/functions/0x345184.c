@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __deque_buf_size、__aeabi_uidiv 的调用。
+// 功能：_Deque_base 的 _M_initialize_map：按元素数量计算节点数，分配 map 数组与初始节点缓冲区，并设置 start/finish 迭代器。
 // 名称：_M_initialize_map
 // 地址：0x345184
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：Ui_TouchCalibrationForm::retranslateUi：设置窗口标题 "Form" 与返回按钮显示文本 "return"。
 // 名称：retranslateUi
 // 地址：0x800f8
 // 组件：libsetupviews.so.1.0.0

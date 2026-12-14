@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QItemSelection::merge、QPersistentModelIndex::column 的调用。
+// 功能：实现 columnIntersectsSelection：处理相关业务逻辑；调用 QItemSelectionModel::columnIntersectsSelection、FUN_4157fc0e、FUN_414d7c6a、FUN_415858fa、QItemSelection::merge，操作全局量 LAB_415847f0，根据条件分支处理，包含循环遍历。
 // 名称：columnIntersectsSelection
 // 地址：0x4158471e
 // 组件：libQt5Core.so.5.3.2

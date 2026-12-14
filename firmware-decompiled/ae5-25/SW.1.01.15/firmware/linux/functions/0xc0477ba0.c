@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 compaction_suitable、__reset_isolation_suitable 的调用。
+// 功能：对单个 zone 执行压缩：循环隔离可迁移页与空闲页、迁移页并检查需回收的水印。
 // 名称：compact_zone
 // 地址：0xc0477ba0
 // 组件：Linux

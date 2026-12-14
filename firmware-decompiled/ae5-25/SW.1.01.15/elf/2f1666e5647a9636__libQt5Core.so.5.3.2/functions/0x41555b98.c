@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevice::isOpen 的调用。
+// 功能：实现 syncToDisk：执行同步、等待或加解锁操作；调用 QFileDevice::syncToDisk、QIODevice::isOpen，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：syncToDisk
 // 地址：0x41555b98
 // 组件：libQt5Core.so.5.3.2

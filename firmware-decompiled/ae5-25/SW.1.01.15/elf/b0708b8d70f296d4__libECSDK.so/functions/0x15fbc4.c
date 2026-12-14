@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DNSTypeName、LogMsgWithLevel 的调用。
+// 功能：实现 mDNSCoreRestartQueries：处理相关业务逻辑；调用 DNSTypeName、LogMsgWithLevel、s、FUN_0015fa1c，使用字符串 "mDNSCoreRestartQueries: ERROR m->CurrentQuest…"，根据条件分支处理，包含循环遍历。
 // 名称：mDNSCoreRestartQueries
 // 地址：0x15fbc4
 // 组件：libECSDK.so

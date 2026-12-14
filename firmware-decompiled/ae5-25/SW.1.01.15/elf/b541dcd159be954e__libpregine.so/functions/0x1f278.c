@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lseek64、ioctl 的调用。
+// 功能：实现 FS_Seek：处理相关业务逻辑；调用 lseek64、ioctl、__android_log_print，使用字符串 "Filesystem"，根据条件分支处理，包含循环遍历。
 // 名称：FS_Seek
 // 地址：0x1f278
 // 组件：libpregine.so

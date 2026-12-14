@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_acl、posix_acl_to_xattr 的调用。
+// 功能：读取 inode 的 ACL 并转成 xattr 返回：仅当文件系统启用 POSIX ACL（inode+0x1c→+0x34 的 0x10000 位置位，<<0xf<0 判）且 inode 不是符号链接（mode&0xf000!=0xa000）时继续，否则返回 -EOPNOTSUPP(0xffffffa1)；调用 get_acl(inode, ACL_TYPE_ACCESS=0x8000) 取访问 ACL，为 NULL 返回 -ENODATA(0xffffffc3)；用 posix_acl_to_xattr 序列化到 param_5/param_6 缓冲区并返回大小或错误；最后释放 get_acl 返回的 ACL 引用（计数归零 call_rcu_sched）
 // 名称：posix_acl_xattr_get
 // 地址：0xc04c2244
 // 组件：Linux

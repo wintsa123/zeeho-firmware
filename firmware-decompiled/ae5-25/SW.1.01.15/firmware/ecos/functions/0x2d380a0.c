@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_5 != 0x78。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d10b6c、FUN_ram_02d31168、FUN_ram_02d38074、FUN_ram_02d34952、FUN_ram_02d38420，使用字符串 "assertion failed: frame_length == 12 * 10"，并访问全局量 DAT_ram_02e898d0，根据条件分支处理。
 // 名称：FUN_ram_02d380a0
 // 地址：0x2d380a0
 // 组件：eCos

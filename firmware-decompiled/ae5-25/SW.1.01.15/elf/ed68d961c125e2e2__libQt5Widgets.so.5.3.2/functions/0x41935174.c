@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::deallocate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418cdba8、FUN_4186e0b6、QArrayData::deallocate、FUN_4193515a、FUN_41930ed0，操作全局量 PTR_FUN_41935174_1_41a27efc，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41935174
 // 地址：0x41935174
 // 组件：libQt5Widgets.so.5.3.2

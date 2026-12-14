@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nulTerminated、QLocaleData::bytearrayToDouble 的调用。
+// 功能：实现 toDouble：处理相关业务逻辑；调用 QByteArray::toDouble、nulTerminated、QLocaleData::bytearrayToDouble、FUN_414d7bbc，返回处理结果。
 // 名称：toDouble
 // 地址：0x414e39be
 // 组件：libQt5Core.so.5.3.2

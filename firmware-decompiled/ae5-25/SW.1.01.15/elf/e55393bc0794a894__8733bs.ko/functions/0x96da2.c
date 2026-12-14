@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EFUSE_GetEfuseDefinition、rtw_mp_mode_check 的调用。
+// 功能：实现 Hal_readPGDataFromConfigFile：查询、读取或获取所需数据；调用 EFUSE_GetEfuseDefinition、rtw_mp_mode_check、rtw_read_efuse_from_file、printk、rtw_dump_cur_efuse，使用字符串 "/system/etc/wifi/wifi_efuse_8733bs.map"，根据条件分支处理，读写参数对象字段。
 // 名称：Hal_readPGDataFromConfigFile
 // 地址：0x96da2
 // 组件：8733bs.ko

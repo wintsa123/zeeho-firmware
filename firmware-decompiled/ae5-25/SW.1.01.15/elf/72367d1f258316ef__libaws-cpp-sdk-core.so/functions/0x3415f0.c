@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：duration_cast<duration<long long,milli>, double seconds> 的具体实现：调用 __cast 将 double 秒乘以 1000 得到毫秒数。
 // 名称：duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000ll>>,double,std::ratio<1ll,1ll>>
 // 地址：0x3415f0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：实现 core_utc2date：处理相关业务逻辑；调用 FUN_00038900、CARRY4、FUN_00038594、FUN_000385b0，使用字符串 "tion_resistance"，并访问全局量 LAB_000335c0，根据条件分支处理。
 // 名称：core_utc2date
 // 地址：0x334e8
 // 组件：libaiot.so

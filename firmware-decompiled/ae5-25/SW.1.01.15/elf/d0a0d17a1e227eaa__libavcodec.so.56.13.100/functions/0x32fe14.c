@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_fast_padded_malloc 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_pix_fmt_desc_get、FUN_003e7a88、FUN_003e7d00、av_fast_padded_malloc、av_log，使用字符串 "Not enough memory "，并访问全局量 DAT_0045dd88，根据条件分支处理。
 // 名称：FUN_0032fe14
 // 地址：0x32fe14
 // 组件：libavcodec.so.56.13.100

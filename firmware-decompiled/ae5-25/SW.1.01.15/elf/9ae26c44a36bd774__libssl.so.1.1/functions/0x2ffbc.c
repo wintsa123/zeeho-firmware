@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_nid2sn、EVP_get_cipherbyname 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_0002b818、OBJ_nid2sn、EVP_get_cipherbyname、EVP_get_digestbyname、EVP_MD_size，使用字符串 "gost-mac"，并访问全局量 DAT_00057020，根据条件分支处理。
 // 名称：FUN_0002ffbc
 // 地址：0x2ffbc
 // 组件：libssl.so.1.1

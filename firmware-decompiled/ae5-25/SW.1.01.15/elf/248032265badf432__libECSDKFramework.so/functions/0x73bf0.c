@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Json::Value::swapPayload：交换两个 Value 的 12 字节负载字段（类型、联合数据与标志位），不处理注释元数据。
 // 名称：swapPayload
 // 地址：0x73bf0
 // 组件：libECSDKFramework.so

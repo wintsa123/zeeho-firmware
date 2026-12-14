@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isalpha 的调用。
+// 功能：判断字符能否作为 XML 名称起始字符：非 ASCII 字节、字母、冒号或下划线为真。
 // 名称：IsNameStartChar
 // 地址：0x3ab25e
 // 组件：libaws-cpp-sdk-core.so

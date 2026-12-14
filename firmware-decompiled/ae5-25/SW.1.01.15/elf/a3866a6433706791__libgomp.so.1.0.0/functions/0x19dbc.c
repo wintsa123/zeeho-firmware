@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调整已分配内存的大小的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 realloc、FUN_00019fd8，使用字符串 "Out of memory allocating %lu bytes"，根据条件分支处理。
 // 名称：FUN_00019dbc
 // 地址：0x19dbc
 // 组件：libgomp.so.1.0.0

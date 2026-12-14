@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、addrconf_leave_solict 的调用。
+// 功能：销毁设备的 anycast 列表：逐项离开 solicitation 组并释放任播条目。
 // 名称：ipv6_ac_destroy_dev
 // 地址：0xc0698b84
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的启用路径（usb_enable_link_state），调用 kmem_cache_alloc、dev_warn、usb_control_msg。
+// 功能：启用指定 USB3 链路电源状态：分配 SEL 结构，设置超时并通过控制请求下发状态使能。
 // 名称：usb_enable_link_state
 // 地址：0xc05b9e28
 // 组件：Linux

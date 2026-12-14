@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001f3dc。
+// 功能：实现 filter：处理相关业务逻辑；调用 QSqlTableModel::filter、FUN_0001f3dc，返回处理结果。
 // 名称：filter
 // 地址：0x26bbc
 // 组件：libQt5Sql.so.5.3.2

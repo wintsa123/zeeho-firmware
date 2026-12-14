@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::asString_abi_cxx11_、Value::asBool 的调用。
+// 功能：Json::StreamWriterBuilder::newStreamWriter：读取 settings Value 的 indentation、commentStyle、precisionType、enableYAMLCompatibility、dropNullPlaceholders、useSpecialFloats、emitUTF8、precision 等项，校验枚举值后构造并返回 BuiltStyledStreamWriter。
 // 名称：newStreamWriter
 // 地址：0x79b60
 // 组件：libECSDKFramework.so

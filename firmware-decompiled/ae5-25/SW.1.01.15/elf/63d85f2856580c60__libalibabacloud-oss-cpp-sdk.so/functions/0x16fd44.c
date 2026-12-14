@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetBucketLocationRequest::GetBucketLocationRequest、GetBucketLocationRequest 的调用。
+// 功能：实现 GetBucketLocation：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetBucketLocation、FUN_0017cf3a、GetBucketLocationRequest::GetBucketLocationRequest、FUN_0018a5d4、GetBucketLocationRequest::~GetBucketLocationRequest，返回处理结果。
 // 名称：GetBucketLocation
 // 地址：0x16fd44
 // 组件：libalibabacloud-oss-cpp-sdk.so

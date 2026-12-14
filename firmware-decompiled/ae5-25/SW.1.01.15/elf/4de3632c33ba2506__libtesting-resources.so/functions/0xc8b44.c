@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 _Destroy_aux<true>::__destroy（平凡析构指针元素）处理 [first,last) 区间。
 // 名称：_Destroy<testing::internal::ParameterizedTestSuiteInfoBase**>
 // 地址：0xc8b44
 // 组件：libtesting-resources.so

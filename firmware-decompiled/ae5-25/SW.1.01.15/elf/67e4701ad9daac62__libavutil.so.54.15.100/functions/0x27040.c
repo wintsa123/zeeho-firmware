@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_find2、av_parse_time 的调用。
+// 功能：实现 av_opt_set：设置、写入或发送数据；调用 av_opt_find2、av_parse_time、av_log、av_freep、av_strdup，使用字符串 "Unable to parse option value "%s" as duration…"，并访问全局量 LAB_0002715c，按多分支选择处理路径。
 // 名称：av_opt_set
 // 地址：0x27040
 // 组件：libavutil.so.54.15.100

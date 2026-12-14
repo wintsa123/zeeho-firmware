@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc_track_caller、__memzero 的调用。
+// 功能：分配 devres 资源节点：申请 data 大小加 0x10 头部的内存，初始化链表头、类型并返回资源数据区。
 // 名称：devres_alloc_node
 // 地址：0xc05873d8
 // 组件：Linux

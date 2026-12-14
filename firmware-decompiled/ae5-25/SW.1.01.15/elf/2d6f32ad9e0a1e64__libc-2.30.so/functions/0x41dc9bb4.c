@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、strcoll_l 的调用。
+// 功能：实现 strcoll：处理相关业务逻辑；调用 coprocessor_movefromRt、strcoll_l，返回处理结果。
 // 名称：strcoll
 // 地址：0x41dc9bb4
 // 组件：libc-2.30.so

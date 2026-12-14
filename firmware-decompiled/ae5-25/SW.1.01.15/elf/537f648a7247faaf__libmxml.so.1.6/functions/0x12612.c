@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制字符串并分配存储空间的操作。
+// 功能：实现 mxmlElementSetAttr：设置、写入或发送数据；调用 strdup、FUN_0001249c、free，根据条件分支处理，读写参数对象字段。
 // 名称：mxmlElementSetAttr
 // 地址：0x12612
 // 组件：libmxml.so.1.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 print_tainted、strcspn 的调用。
+// 功能：打印栈回溯头部信息：输出内核版本（4.9.217）、编译时间、tainted 状态、CPU 号、PID、comm 名称，并打印硬件名与 worker 信息。
 // 名称：dump_stack_print_info
 // 地址：0xc043e2f0
 // 组件：Linux

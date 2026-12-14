@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：通过 AT+HFPCHUP 拒接来电并返回失败标志。
 // 名称：BTPhoneMgr_BTPhone_rejectCall
 // 地址：0x368f8
 // 组件：libbt-ipc.so

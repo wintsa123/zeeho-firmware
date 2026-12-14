@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlXPathCastNodeSetToString 的调用。
+// 功能：实现 xmlXPathCastToString：处理相关业务逻辑；调用 xmlStrdup、xmlXPathCastNodeSetToString、xmlXPathCastNumberToString、__xmlGenericError、__xmlGenericErrorContext，使用字符串 "Unimplemented block at %s:%d "，并访问全局量 DAT_000cfd98，按多分支选择处理路径。
 // 名称：xmlXPathCastToString
 // 地址：0x6cebc
 // 组件：libxml2.so.2.9.4

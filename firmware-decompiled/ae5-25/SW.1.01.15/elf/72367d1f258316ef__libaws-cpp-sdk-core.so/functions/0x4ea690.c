@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 1.3 密钥与导出器：获取连接当前 TLS 1.3 秘密状态和容量；先检查 param_1、param_4、param_2 是否为空；主要调用 FUN_004b07d8、FUN_004e6c04、FUN_004f4544；返回计算结果或状态码。
 // 名称：FUN_004ea690
 // 地址：0x4ea690
 // 组件：libaws-cpp-sdk-core.so

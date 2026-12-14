@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取 buckets 数组第 param_1 个桶头指针：桶为空时返回空，否则返回头节点的 next 指针。
 // 名称：_M_bucket_begin
 // 地址：0xca3c0
 // 组件：libtesting-resources.so

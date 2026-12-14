@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::deref 的调用。
+// 功能：QStringList 共享指针的自定义删除器：递减 QStringList 内部 QListData 引用计数，归零时析构列表，再释放 QStringList 对象本身。
 // 名称：deleter
 // 地址：0x24c5c
 // 组件：libeasyconnectmodule.so

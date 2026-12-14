@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 subChanged 的调用。
+// 功能：SetupEqView::rightSubChangedSlot：设置当前子模式为 1（右）并转调 subChanged 处理右滑块值变化。
 // 名称：rightSubChangedSlot
 // 地址：0x793e2
 // 组件：libsetupviews.so.1.0.0

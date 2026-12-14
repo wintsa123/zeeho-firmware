@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：释放 char const* 数组：按 ShouldDestroyArrayMembers 判断元素析构需求（字符指针无需销毁资源），随后整块 Free。
 // 名称：DeleteArray<char_const*>
 // 地址：0x3bf31e
 // 组件：libaws-cpp-sdk-core.so

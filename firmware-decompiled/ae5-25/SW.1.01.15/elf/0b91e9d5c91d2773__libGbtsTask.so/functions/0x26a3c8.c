@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_start、CsrMemDup 的调用。
+// 功能：实现 sm_l2cap_datawrite_req：处理相关业务逻辑；调用 timer_start、CsrMemDup、__stack_chk_fail、L2CA_DataWriteReqEx，根据条件分支处理，读写参数对象字段。
 // 名称：sm_l2cap_datawrite_req
 // 地址：0x26a3c8
 // 组件：libGbtsTask.so

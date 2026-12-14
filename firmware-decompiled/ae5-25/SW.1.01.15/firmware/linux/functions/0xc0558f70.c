@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：非阻塞获取 ldsem 写锁：仅当低 16 位读计数为 0 时把 count 减 0xffff 标记写锁，返回 1，否则返回 0
 // 名称：ldsem_down_write_trylock
 // 地址：0xc0558f70
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_url_get、strstr 的调用。
+// 功能：实现 curl_url_set：设置、写入或发送数据；调用 FUN_0004e834、FUN_0004ef00、curl_url_get、FUN_0004ef8c、strstr，使用字符串 "//"，并访问全局量 LAB_00050044，按多分支选择处理路径。
 // 名称：curl_url_set
 // 地址：0x4fe64
 // 组件：libcurl.so

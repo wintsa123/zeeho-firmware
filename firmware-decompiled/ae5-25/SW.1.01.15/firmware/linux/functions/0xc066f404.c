@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tcp_get_metrics_constprop_0、tcpm_check_stamp 的调用。
+// 功能：获取或创建 tcp_metrics：按套接字地址与端口构造键查哈希表，命中则刷新，缺失时可分配并插入新条目；整体在 bh 保护下进行。
 // 名称：tcp_get_metrics
 // 地址：0xc066f404
 // 组件：Linux

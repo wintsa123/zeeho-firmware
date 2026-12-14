@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：计算消息摘要后执行 RSA-PSS 签名
 // 名称：FUN_0047e718
 // 地址：0x47e718
 // 组件：libaws-cpp-sdk-core.so

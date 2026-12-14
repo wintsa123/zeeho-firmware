@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 this 偏移 8 处的操作。
+// 功能：QSequentialIterableImpl::getImpl：由迭代器所指数组首地址取值，组装并返回 VariantData（类型、数据指针与类型标志）。
 // 名称：getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // 地址：0x3685c
 // 组件：libbluetoothmodule.so

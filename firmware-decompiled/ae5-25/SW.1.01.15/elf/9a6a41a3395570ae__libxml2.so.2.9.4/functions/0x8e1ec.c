@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlSimpleError 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0008e77c、FUN_0008a0a0、FUN_0008bfc0、FUN_0008c08c、FUN_0008b0a8，使用字符串 "The intersection of the wilcard is not expres…"，并访问全局量 LAB_0008e30c，根据条件分支处理。
 // 名称：FUN_0008e1ec
 // 地址：0x8e1ec
 // 组件：libxml2.so.2.9.4

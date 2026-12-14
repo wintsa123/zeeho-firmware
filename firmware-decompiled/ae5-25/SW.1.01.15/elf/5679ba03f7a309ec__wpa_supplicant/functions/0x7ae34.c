@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000c5680、FUN_000c5784、FUN_0007c228、FUN_000204c8、Length，使用字符串 "EAP-IKEV2: The message should have included i…"，并访问全局量 LAB_0007ae50，根据条件分支处理。
 // 名称：FUN_0007ae34
 // 地址：0x7ae34
 // 组件：wpa_supplicant

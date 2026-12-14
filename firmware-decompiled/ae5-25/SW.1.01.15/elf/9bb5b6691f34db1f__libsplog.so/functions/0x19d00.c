@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sem_wait、logBufFlushExit 的调用。
+// 功能：实现 logBufFlush：复制、移动或整理数据；调用 splog::LogService::logBufFlush、sem_wait、logBufFlushExit、saveLogSection、__android_log_print，使用字符串 "error: failed to save log,please check it "，并访问全局量 LAB_00019d28，根据条件分支处理。
 // 名称：logBufFlush
 // 地址：0x19d00
 // 组件：libsplog.so

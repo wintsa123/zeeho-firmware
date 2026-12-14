@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_spinlock_init、_rtw_init_listhead 的调用。
+// 功能：实现 rtw_macaddr_acl_init：初始化、分配或创建对象并建立所需关联；调用 _rtw_spinlock_init、_rtw_init_listhead、__local_bh_enable_ip、warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8733bs/core/rtw_ap.c"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_macaddr_acl_init
 // 地址：0x501f4
 // 组件：8733bs.ko

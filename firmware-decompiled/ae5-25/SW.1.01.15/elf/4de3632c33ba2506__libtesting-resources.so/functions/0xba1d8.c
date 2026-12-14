@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将路径字符串复制到 FilePath 对象的内部存储。
 // 名称：Set
 // 地址：0xba1d8
 // 组件：libtesting-resources.so

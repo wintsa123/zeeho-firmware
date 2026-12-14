@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strlen、memcmp、FUN_00020dc4、FUN_00033cbc、curl_strequal，使用字符串 "PREAUTH"，并访问全局量 LAB_00033e0a，按多分支选择处理路径。
 // 名称：FUN_00033d24
 // 地址：0x33d24
 // 组件：libcurl.so

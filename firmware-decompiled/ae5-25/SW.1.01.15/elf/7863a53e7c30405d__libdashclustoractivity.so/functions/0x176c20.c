@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 ScreenInterface::initModule。
+// 功能：QSharedPointer 控制块释放辅助：先递减弱引用计数，归零时调用 +8 的函数指针清理；再递减强引用计数，归零时 operator_delete 释放控制块。
 // 名称：FUN_00176c20
 // 地址：0x176c20
 // 组件：libdashclustoractivity.so

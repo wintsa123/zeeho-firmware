@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_bits 的调用。
+// 功能：跳过IPv6扩展头链：skb_copy_bits逐个读头长度，遇上层协议返回协议号与偏移。
 // 名称：ipv6_skip_exthdr
 // 地址：0xc06be718
 // 组件：Linux

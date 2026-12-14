@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_options_get_alloc、ip_options_get_finish 的调用。
+// 功能：从用户态拷贝 IP 选项数据到内核临时缓冲，再调用 ip_options_get_finish 完成校验并填充 ip_options，失败时释放。
 // 名称：ip_options_get_from_user
 // 地址：0xc0654f84
 // 组件：Linux

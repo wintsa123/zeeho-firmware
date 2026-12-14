@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_tolower_loc、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0008db38、__ctype_tolower_loc、FUN_0008e8c8、FUN_0008cf34、FUN_000929b8，使用字符串 "Bad logical value while reading item %d"，并访问全局量 LAB_0008ecd6，按多分支选择处理路径。
 // 名称：FUN_0008e8f4
 // 地址：0x8e8f4
 // 组件：libgfortran.so.5.0.0

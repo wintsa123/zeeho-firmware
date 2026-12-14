@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StatisticsTool::StatisticsTool、StatisticsTool::getInfo_abi_cxx11_ 的调用。
+// 功能：实现 pauseMirror：处理相关业务逻辑；调用 CarbitECSDK::ECSDKImp::pauseMirror、FUN_000ec05c、StatisticsTool::StatisticsTool、operator_delete、StatisticsTool::getInfo_abi_cxx11_，使用字符串 "pauseMirror"，根据条件分支处理，读写参数对象字段。
 // 名称：pauseMirror
 // 地址：0xefd2c
 // 组件：libECSDK.so

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 334 · 未确认 61 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 334 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x1675c → 0x16760 → 0x1678c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x16760 → 0x1676c → 0x167c2 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -195,114 +195,114 @@
 | [0x16718](0x16718.c) | `_FINI_0` | ELF 退出清理，0x3238c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16640 调用 \_\_cxa\_finalize，再调用 0x166b8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x16758](0x16758.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1675c](0x1675c.c) | `spappframework::Module::getModuleObj` | Module：读取 ModuleObj。 | 已注释 | — |
-| [0x16760](0x16760.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<BT936Module,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016768） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x1676c](0x1676c.c) | `QString::fromUtf8` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
+| [0x16760](0x16760.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<BT936Module,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00016768） 原始 ELF Thumb 线性反汇编可达警告点 0x16768，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x1676a；ldr r3, \[r0\]；ldr r3, \[r3, #0x10\]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
+| [0x1676c](0x1676c.c) | `QString::fromUtf8` | 将 UTF-8 的 C 字符串按指定长度封装为 QString（长度为 -1 时先求 strlen）。 | 已确认（静态）、重点复核 | — |
 | [0x1678c](0x1678c.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
 | [0x167ae](0x167ae.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
-| [0x167c2](0x167c2.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x167d6](0x167d6.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x167ea](0x167ea.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
+| [0x167c2](0x167c2.c) | `QDebug::operator<<` | QDebug 输出有符号整数值并结束本次输出。 | 已确认（静态）、重点复核 | — |
+| [0x167d6](0x167d6.c) | `QDebug::operator<<` | QDebug 输出无符号整数值并结束本次输出。 | 已确认（静态）、重点复核 | — |
+| [0x167ea](0x167ea.c) | `QDebug::operator<<` | QDebug 以双引号包裹形式输出 QString 并结束本次输出。 | 已确认（静态）、重点复核 | — |
 | [0x16810](0x16810.c) | `BT936Module::BT936Module` | 构造 BT936Module 对象。 | 已注释 | — |
 | [0x16848](0x16848.c) | `DFUProgressThread::quit` | 将 (DFUProgressThread)0x0 写入 this\[8\]。 | 已注释 | — |
 | [0x1684e](0x1684e.c) | `BT936Plugin::startup` | 返回表达式 -(uint)(\*(int \*)(this + 0x10) == 0) 的值。 | 已注释 | — |
 | [0x1685a](0x1685a.c) | `BT936Plugin::getModuleObj` | BT936Plugin：读取 ModuleObj。 | 已注释 | — |
 | [0x1685e](0x1685e.c) | `__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::~_Save_errno` | 析构 \_Save\_errno 对象。 | 已注释 | — |
-| [0x16874](0x16874.c) | `std::__cxx11::stoi` | 功能未能确认；可见对 \_\_errno\_location、strtol 的调用。 | 待确认 | — |
+| [0x16874](0x16874.c) | `std::__cxx11::stoi` | 实现 std::stoi：按进制解析字符串，处理非法字符与溢出并返回整数值。 | 已确认（静态）、重点复核 | — |
 | [0x168e0](0x168e0.c) | `QSharedPointer<QStringList>::QSharedPointer` | 构造 QSharedPointer 对象。 | 已注释 | — |
 | [0x16914](0x16914.c) | `QBasicAtomicOps<4>::ref<int>` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 ref&lt;int&gt;。 | 已注释 | — |
 | [0x1692e](0x1692e.c) | `QSharedPointer<QStringList>::QSharedPointer` | 构造 QSharedPointer 对象。 | 已注释 | — |
 | [0x1694c](0x1694c.c) | `BT936Plugin::getProperty` | 复制模块属性的共享指针到输出区，控制块存在时增加引用。 | 已注释 | — |
 | [0x16962](0x16962.c) | `QtPrivate::RefCount::ref` | 原子递增引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
-| [0x16978](0x16978.c) | `BT936Plugin::getBT936Module` | 功能未能确认。 | 待确认 | — |
+| [0x16978](0x16978.c) | `BT936Plugin::getBT936Module` | 从 BT936Plugin 拷贝 BT936Module 的共享指针并增加引用计数。 | 已确认（静态）、重点复核 | — |
 | [0x16996](0x16996.c) | `QBasicAtomicOps<4>::deref<int>` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 deref&lt;int&gt;。 | 已注释 | — |
 | [0x169b0](0x169b0.c) | `QtPrivate::RefCount::deref` | 原子递减引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
 | [0x169c4](0x169c4.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
-| [0x169de](0x169de.c) | `QDebug::operator<<` | 功能未能确认；可见对 QString::fromUtf8、QString 的调用。 | 待确认 | — |
-| [0x16a12](0x16a12.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QtPrivate::RefCount::deref、QString 的调用。 | 待确认 | — |
-| [0x16a52](0x16a52.c) | `FUN_00016a52` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x169de](0x169de.c) | `QDebug::operator<<` | QDebug 将 const char\* 转成 UTF-8 QString 输出后释放临时对象。 | 已确认（静态）、重点复核 | — |
+| [0x16a12](0x16a12.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter` | Qt 共享指针 QStringList 的自定义删除器，释放列表及其字符串元素后删除控制块。 | 已确认（静态）、重点复核 | — |
+| [0x16a52](0x16a52.c) | `FUN_00016a52` | QSharedPointer 控制块释放例程：弱计数归零调用删除器、强计数归零释放内存。 | 已确认（静态）、重点复核 | — |
 | [0x16a78](0x16a78.c) | `QSharedPointer<BT936Module>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x16a88](0x16a88.c) | `DFUProgressThread::~DFUProgressThread` | 析构 DFUProgressThread 对象。 | 已注释 | — |
 | [0x16aa8](0x16aa8.c) | `FUN_00016aa8` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x16ab0](0x16ab0.c) | `DFUProgressThread::~DFUProgressThread` | 析构 DFUProgressThread 对象。 | 已注释 | — |
 | [0x16ac2](0x16ac2.c) | `QSharedPointer<BT936Plugin>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x16ad2](0x16ad2.c) | `QSharedPointer<QStringList>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x16ae2](0x16ae2.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QSharedPointer、QString 的调用。 | 待确认 | — |
+| [0x16ae2](0x16ae2.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter` | Qt 共享指针 ModuleProperty 的自定义删除器，析构其字符串与两个 QStringList 指针成员后释放对象。 | 已确认（静态）、重点复核 | — |
 | [0x16b08](0x16b08.c) | `std::vector<_Pair_List,std::allocator<_Pair_List>>::_M_realloc_insert<_Pair_List_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
-| [0x16bbc](0x16bbc.c) | `QSharedPointer<spappframework::ModuleProperty>::deref` | 功能未能确认；函数体调用了 FUN\_00016a52。 | 待确认 | — |
+| [0x16bbc](0x16bbc.c) | `QSharedPointer<spappframework::ModuleProperty>::deref` | QSharedPointer&lt;ModuleProperty&gt; 的引用计数递减并在归零时触发释放。 | 已确认（静态）、重点复核 | — |
 | [0x16bc4](0x16bc4.c) | `BT936Plugin::~BT936Plugin` | 析构 BT936Plugin 对象。 | 已注释 | — |
 | [0x16c18](0x16c18.c) | `BT936Plugin::~BT936Plugin` | 析构 BT936Plugin 对象。 | 已注释 | — |
 | [0x16c2c](0x16c2c.c) | `BT936Module::~BT936Module` | 析构 BT936Module 对象。 | 已注释 | — |
 | [0x16c64](0x16c64.c) | `BT936Module::~BT936Module` | 析构 BT936Module 对象。 | 已注释 | — |
 | [0x16c76](0x16c76.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
-| [0x16ce4](0x16ce4.c) | `BT936Module::initial` | 功能未能确认；蓝牙模组 initial 中可见建立信号连接。 | 待确认 | — |
-| [0x1716c](0x1716c.c) | `BT936Plugin::initial` | 功能未能确认；可见对 BT936Module::BT936Module、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。 | 待确认 | — |
-| [0x171d8](0x171d8.c) | `BT936Module::final` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x17370](0x17370.c) | `BT936Plugin::final` | 功能未能确认；可见对 BT936Module::final 的调用。 | 待确认 | — |
-| [0x17380](0x17380.c) | `BT936Module::responseError` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x17414](0x17414.c) | `BT936Module::responseScan` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x17898](0x17898.c) | `BT936Module::responseName` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x17950](0x17950.c) | `BT936Module::responseVersion` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x17a20](0x17a20.c) | `BT936Module::responseAddr` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x17ad8](0x17ad8.c) | `BT936Module::responsePairList` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x180b8](0x180b8.c) | `BT936Module::responsePIN` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x18170](0x18170.c) | `BT936Module::responseDiscoverMode` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x18210](0x18210.c) | `BT936Module::responseConnMode` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x182b0](0x182b0.c) | `BT936Module::responseHFPStatus` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x18368](0x18368.c) | `BT936Module::responseA2DPStatus` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x18420](0x18420.c) | `BT936Module::responseDeviceAddrName` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x1879c](0x1879c.c) | `BT936Module::responseMusicStatus` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x18840](0x18840.c) | `BT936Module::responseConnectionStatus` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x18914](0x18914.c) | `BT936Module::responseEnableStatus` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x189b8](0x189b8.c) | `BT936Module::responseAutoConnectStatus` | 功能未能确认；可见对 std::\_\_cxx11::string::substr、std::\_\_cxx11::stoi 的调用。 | 待确认 | — |
-| [0x18a84](0x18a84.c) | `BT936Module::responseDFUProgress` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x18b28](0x18b28.c) | `BT936Module::responseCallingStatus` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x18bcc](0x18bcc.c) | `BT936Module::responseBatteryStatus` | 功能未能确认；可见对 std::\_\_cxx11::string::substr、std::\_\_cxx11::stoi 的调用。 | 待确认 | — |
-| [0x18cd0](0x18cd0.c) | `BT936Module::responsePairListCount` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x18d54](0x18d54.c) | `BT936Module::responseA2dpStreamStatus` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x18dd8](0x18dd8.c) | `BT936Module::responseOTAMode` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x18e5c](0x18e5c.c) | `BT936Module::responsePrimaryDevice` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x18f10](0x18f10.c) | `BT936Module::responseATEMode` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x18f94](0x18f94.c) | `BT936Module::responseSetVolume` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x19018](0x19018.c) | `BT936Module::version_parse` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x19280](0x19280.c) | `BT936Module::sent_command` | 功能未能确认；可见对 vsnprintf、QMessageLogger::debug 的调用。 | 待确认 | — |
+| [0x16ce4](0x16ce4.c) | `BT936Module::initial` | 初始化 BT936 模块：获取控制对象并连接六个 AT 响应信号到处理槽后启动异步响应。 | 已确认（静态）、重点复核 | — |
+| [0x1716c](0x1716c.c) | `BT936Plugin::initial` | 插件首次取用时创建 BT936Module 实例并纳入共享指针、调用其初始化。 | 已确认（静态）、重点复核 | — |
+| [0x171d8](0x171d8.c) | `BT936Module::final` | BT936 模块收尾：若控制对象存在且响应线程仍在运行则停止 AT 响应。 | 已确认（静态）、重点复核 | — |
+| [0x17370](0x17370.c) | `BT936Plugin::final` | BT936 插件收尾：模块存在时调用模块的 final。 | 已确认（静态）、重点复核 | — |
+| [0x17380](0x17380.c) | `BT936Module::responseError` | 将 AT 错误响应转发给上层错误回调。 | 已确认（静态）、重点复核 | — |
+| [0x17414](0x17414.c) | `BT936Module::responseScan` | 解析扫描响应字符串，提取索引、信号强度等字段并回调扫描结果。 | 已确认（静态）、重点复核 | — |
+| [0x17898](0x17898.c) | `BT936Module::responseName` | 把查询到的蓝牙名称字符串回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x17950](0x17950.c) | `BT936Module::responseVersion` | 保存固件/模块版本字符串并回调版本信息。 | 已确认（静态）、重点复核 | — |
+| [0x17a20](0x17a20.c) | `BT936Module::responseAddr` | 将查询到的蓝牙地址回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x17ad8](0x17ad8.c) | `BT936Module::responsePairList` | 解析或上报配对列表：空结果时发送已缓存列表，否则逐条解析并追加到内部列表。 | 已确认（静态）、重点复核 | — |
+| [0x180b8](0x180b8.c) | `BT936Module::responsePIN` | 将 PIN 码字符串回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18170](0x18170.c) | `BT936Module::responseDiscoverMode` | 将可发现模式整数状态回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18210](0x18210.c) | `BT936Module::responseConnMode` | 将连接模式整数状态回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x182b0](0x182b0.c) | `BT936Module::responseHFPStatus` | 将 HFP 状态字符串回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18368](0x18368.c) | `BT936Module::responseA2DPStatus` | 将 A2DP 状态字符串回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18420](0x18420.c) | `BT936Module::responseDeviceAddrName` | 解析设备地址与名称响应，按索引回调设备信息。 | 已确认（静态）、重点复核 | — |
+| [0x1879c](0x1879c.c) | `BT936Module::responseMusicStatus` | 将音乐状态整数回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18840](0x18840.c) | `BT936Module::responseConnectionStatus` | 将连接状态（状态码与设备地址）回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18914](0x18914.c) | `BT936Module::responseEnableStatus` | 将蓝牙使能状态回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x189b8](0x189b8.c) | `BT936Module::responseAutoConnectStatus` | 解析自动连接状态字符串并回调整数值。 | 已确认（静态）、重点复核 | — |
+| [0x18a84](0x18a84.c) | `BT936Module::responseDFUProgress` | 将 DFU 升级进度回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18b28](0x18b28.c) | `BT936Module::responseCallingStatus` | 将通话状态回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18bcc](0x18bcc.c) | `BT936Module::responseBatteryStatus` | 解析电量与地址并把电量整数及地址回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18cd0](0x18cd0.c) | `BT936Module::responsePairListCount` | 将配对列表数量整数回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18d54](0x18d54.c) | `BT936Module::responseA2dpStreamStatus` | 将 A2DP 流状态回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18dd8](0x18dd8.c) | `BT936Module::responseOTAMode` | 将 OTA 模式回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18e5c](0x18e5c.c) | `BT936Module::responsePrimaryDevice` | 将主设备名称与类型回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18f10](0x18f10.c) | `BT936Module::responseATEMode` | 将 ATE 模式回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x18f94](0x18f94.c) | `BT936Module::responseSetVolume` | 将音量设置结果回调给上层。 | 已确认（静态）、重点复核 | — |
+| [0x19018](0x19018.c) | `BT936Module::version_parse` | 判定版本字符串类别：空串及不含位置 4 连字符的返回 -1，CFMT- 前缀返回 1，其他前缀返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x19280](0x19280.c) | `BT936Module::sent_command` | 按格式串格式化 AT 命令并通过控制对象发送。 | 已确认（静态）、重点复核 | — |
 | [0x1934c](0x1934c.c) | `BT936Module::setBtEnable` | BT936Module：设置 BtEnable。 | 已注释 | — |
-| [0x19488](0x19488.c) | `BT936Module::ScanDevice` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x19488](0x19488.c) | `BT936Module::ScanDevice` | 控制扫描流程：DFU 升级期间拒绝操作，否则按开关参数向蓝牙控制对象发送对应扫描命令。 | 已确认（静态）、重点复核 | — |
 | [0x195d0](0x195d0.c) | `BT936Module::getName` | BT936Module：读取 名称。 | 已注释 | — |
 | [0x19774](0x19774.c) | `BT936Module::setName` | BT936Module：设置 名称。 | 已注释 | — |
 | [0x1991c](0x1991c.c) | `BT936Module::getVersion` | BT936Module：读取 Version。 | 已注释 | — |
 | [0x19a4c](0x19a4c.c) | `BT936Module::getAddr` | BT936Module：读取 Addr。 | 已注释 | — |
 | [0x19b7c](0x19b7c.c) | `BT936Module::deletePaired` | BT936Module：删除 Paired。 | 已注释 | — |
 | [0x19cc0](0x19cc0.c) | `BT936Module::getPairedList` | BT936Module：读取 PairedList。 | 已注释 | — |
-| [0x19df0](0x19df0.c) | `BT936Module::disconnectAll` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x19df0](0x19df0.c) | `BT936Module::disconnectAll` | 断开全部蓝牙设备：DFU 期间拒绝，否则发送断开全部 AT 命令。 | 已确认（静态）、重点复核 | — |
 | [0x19f20](0x19f20.c) | `BT936Module::setSpeakerVolume` | BT936Module：设置 SpeakerVolume。 | 已注释 | — |
 | [0x1a06c](0x1a06c.c) | `BT936Module::getPIN` | BT936Module：读取 PIN。 | 已注释 | — |
 | [0x1a19c](0x1a19c.c) | `BT936Module::setPIN` | BT936Module：设置 PIN。 | 已注释 | — |
-| [0x1a2d0](0x1a2d0.c) | `BT936Module::pairedRequest` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x1a2d0](0x1a2d0.c) | `BT936Module::pairedRequest` | 向指定地址设备发起配对请求并发送配对 AT 命令。 | 已确认（静态）、重点复核 | — |
 | [0x1a404](0x1a404.c) | `BT936Module::setDiscoverMode` | BT936Module：设置 DiscoverMode。 | 已注释 | — |
 | [0x1a538](0x1a538.c) | `BT936Module::getDiscoverMode` | BT936Module：读取 DiscoverMode。 | 已注释 | — |
 | [0x1a668](0x1a668.c) | `BT936Module::setConnMode` | BT936Module：设置 ConnMode。 | 已注释 | — |
 | [0x1a79c](0x1a79c.c) | `BT936Module::getConnMode` | BT936Module：读取 ConnMode。 | 已注释 | — |
-| [0x1a8cc](0x1a8cc.c) | `BT936Module::connectHeadset` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x1a8cc](0x1a8cc.c) | `BT936Module::connectHeadset` | 连接或断开指定地址的耳机设备。 | 已确认（静态）、重点复核 | — |
 | [0x1aa18](0x1aa18.c) | `BT936Module::getHFPStatus` | BT936Module：读取 HFPStatus。 | 已注释 | — |
-| [0x1ab48](0x1ab48.c) | `BT936Module::disconnectHFP` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x1ac7c](0x1ac7c.c) | `BT936Module::AudioMode` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x1ab48](0x1ab48.c) | `BT936Module::disconnectHFP` | 断开指定地址设备的 HFP 连接。 | 已确认（静态）、重点复核 | — |
+| [0x1ac7c](0x1ac7c.c) | `BT936Module::AudioMode` | 设置蓝牙音频模式。 | 已确认（静态）、重点复核 | — |
 | [0x1adb0](0x1adb0.c) | `BT936Module::getA2DPStatus` | BT936Module：读取 A2DPStatus。 | 已注释 | — |
-| [0x1aee0](0x1aee0.c) | `BT936Module::play` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x1b010](0x1b010.c) | `BT936Module::pause` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x1b140](0x1b140.c) | `BT936Module::OTAUpdate` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x1aee0](0x1aee0.c) | `BT936Module::play` | 控制音频播放：DFU 期间拒绝，否则发送播放 AT 命令。 | 已确认（静态）、重点复核 | — |
+| [0x1b010](0x1b010.c) | `BT936Module::pause` | 控制音频暂停：DFU 期间拒绝，否则发送暂停 AT 命令。 | 已确认（静态）、重点复核 | — |
+| [0x1b140](0x1b140.c) | `BT936Module::OTAUpdate` | 执行 OTA 升级命令：根据版本前缀选择新旧 AT 命令并校验模式。 | 已确认（静态）、重点复核 | — |
 | [0x1b358](0x1b358.c) | `BT936Module::getDeviceAddrName` | BT936Module：读取 DeviceAddrName。 | 已注释 | — |
-| [0x1b488](0x1b488.c) | `BT936Module::BluetoothReset` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x1b5b8](0x1b5b8.c) | `BT936Module::SCOChange` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x1b488](0x1b488.c) | `BT936Module::BluetoothReset` | 复位蓝牙模块：DFU 期间拒绝，否则发送复位 AT 命令。 | 已确认（静态）、重点复核 | — |
+| [0x1b5b8](0x1b5b8.c) | `BT936Module::SCOChange` | 切换 SCO 通道开关状态并向控制器发送对应 AT 命令。 | 已确认（静态）、重点复核 | — |
 | [0x1b780](0x1b780.c) | `BT936Module::setAutoConnect` | BT936Module：设置 AutoConnect。 | 已注释 | — |
-| [0x1b948](0x1b948.c) | `BT936Module::Incoming` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x1b9ec](0x1b9ec.c) | `BT936Module::Calling` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x1ba90](0x1ba90.c) | `BT936Module::Talking` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x1bb34](0x1bb34.c) | `BT936Module::Hangup` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x1b948](0x1b948.c) | `BT936Module::Incoming` | 处理来电通知并发送来电 AT 命令。 | 已确认（静态）、重点复核 | — |
+| [0x1b9ec](0x1b9ec.c) | `BT936Module::Calling` | 处理拨号/呼叫状态并发送对应 AT 命令。 | 已确认（静态）、重点复核 | — |
+| [0x1ba90](0x1ba90.c) | `BT936Module::Talking` | 处理通话中状态并发送对应 AT 命令。 | 已确认（静态）、重点复核 | — |
+| [0x1bb34](0x1bb34.c) | `BT936Module::Hangup` | 处理挂断动作并发送挂断 AT 命令。 | 已确认（静态）、重点复核 | — |
 | [0x1bbd8](0x1bbd8.c) | `BT936Module::setPairListCount` | BT936Module：设置 PairListCount。 | 已注释 | — |
 | [0x1bc80](0x1bc80.c) | `BT936Module::setATEMode` | BT936Module：设置 ATEMode。 | 已注释 | — |
 | [0x1bd28](0x1bd28.c) | `DFUProgressThread::DFUProgressThread` | 构造 DFUProgressThread 对象。 | 已注释 | — |
-| [0x1bfec](0x1bfec.c) | `BT936Module::DFU` | 功能未能确认；可见对 QtPrivate::RefCount::ref、version\_parse 的调用。 | 待确认 | — |
-| [0x1c24c](0x1c24c.c) | `DFUProgressThread::run` | 功能未能确认；可见对 GetProgress、BT936Module::responseDFUProgress 的调用。 | 待确认 | — |
+| [0x1bfec](0x1bfec.c) | `BT936Module::DFU` | 执行蓝牙固件 DFU 升级：准备串口与进度线程、调用 BtDFU 烧写并恢复状态。 | 已确认（静态）、重点复核 | — |
+| [0x1c24c](0x1c24c.c) | `DFUProgressThread::run` | DFU 进度线程主循环：周期查询进度并回调，完成或 420 秒超时后退出。 | 已确认（静态）、重点复核 | — |
 | [0x1c338](0x1c338.c) | `BT936Plugin::BT936Plugin` | 构造 BT936Plugin 对象。 | 已注释 | — |
 | [0x1c4e8](0x1c4e8.c) | `BT936Plugin::metaObject` | BT936Plugin：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x1c510](0x1c510.c) | `BT936Module::metaObject` | BT936Module：返回 Qt 元对象信息。 | 已注释 | — |
@@ -340,8 +340,8 @@
 | [0x1cab0](0x1cab0.c) | `QMetaTypeId<std::vector<_Pair_List,std::allocator<_Pair_List>>>::qt_metatype_id` | 按规范化类型名向 Qt 元类型系统注册类型，取得信号和槽传参使用的类型编号。 | 已注释 | — |
 | [0x1cb3c](0x1cb3c.c) | `QWeakPointer<QObject>::~QWeakPointer` | 析构 QWeakPointer 对象。 | 已注释 | — |
 | [0x1cb56](0x1cb56.c) | `QPointer<QObject>::~QPointer` | 析构 QPointer 对象。 | 已注释 | — |
-| [0x1cb62](0x1cb62.c) | `QWeakPointer<QObject>::assign<QObject>` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x1cbb8](0x1cbb8.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x1cb62](0x1cb62.c) | `QWeakPointer<QObject>::assign<QObject>` | 把 QObject 指针赋给弱指针：获取共享计数、递增强引用并替换旧控制块。 | 已确认（静态）、重点复核 | — |
+| [0x1cbb8](0x1cbb8.c) | `qt_plugin_instance` | Qt 插件实例入口：线程安全地首次创建 BT936Plugin 并返回其指针。 | 已确认（静态）、重点复核 | — |
 | [0x1cc58](0x1cc58.c) | `std::_Vector_base<_Pair_List,std::allocator<_Pair_List>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
 | [0x1cc68](0x1cc68.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<_Pair_List,std::allocator<_Pair_List>>,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x1cc80](0x1cc80.c) | `FUN_0001cc80` | 由 BT936Module::qt\_metacall（0x1d388）转入，按元方法编号分派调用，支持按信号指针反查编号，包含参数类型查询。 | 已注释 | — |

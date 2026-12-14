@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_element_type、de_get_size_type 的调用。
+// 功能：解析 SDP UUID 数据元素为规范化 16 字节 UUID（识别短 UUID 并补蓝牙基 UUID 前缀）。
 // 名称：de_get_normalized_uuid
 // 地址：0x61584
 // 组件：libbt-ipc.so

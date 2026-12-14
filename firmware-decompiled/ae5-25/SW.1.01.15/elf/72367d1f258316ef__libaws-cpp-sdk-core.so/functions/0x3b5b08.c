@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 function、Free 的调用。
+// 功能：销毁并释放堆上的 std::function<void()> 对象：析构后调用 Free。
 // 名称：Delete<std::function<void()>>
 // 地址：0x3b5b08
 // 组件：libaws-cpp-sdk-core.so

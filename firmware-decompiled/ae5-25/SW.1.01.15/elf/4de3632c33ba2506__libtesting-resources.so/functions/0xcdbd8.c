@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr 的调用。
+// 功能：返回 std::set<string> 红黑树结点中 string 键的引用（_Identity 取值）。
 // 名称：_S_key
 // 地址：0xcdbd8
 // 组件：libtesting-resources.so

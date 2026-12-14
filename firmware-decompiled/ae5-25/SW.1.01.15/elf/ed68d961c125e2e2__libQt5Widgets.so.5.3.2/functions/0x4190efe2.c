@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clearString、isValidInput 的调用。
+// 功能：实现 maskString：处理相关业务逻辑；调用 QWidgetLineControl::maskString、FUN_4186dff2、clearString、FUN_4186e0ca、FUN_418b4aec，操作全局量 DAT_419a2261、LAB_4190f146，根据条件分支处理，包含循环遍历。
 // 名称：maskString
 // 地址：0x4190efe2
 // 组件：libQt5Widgets.so.5.3.2

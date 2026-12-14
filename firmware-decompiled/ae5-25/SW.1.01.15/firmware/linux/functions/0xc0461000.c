@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、thaw_workqueues 的调用。
+// 功能：解冻内核线程：清全局冻结标志，thaw_workqueues 解冻工作队列，遍历内核线程调用 __thaw_task 并 schedule 让出 CPU。
 // 名称：thaw_kernel_threads
 // 地址：0xc0461000
 // 组件：Linux

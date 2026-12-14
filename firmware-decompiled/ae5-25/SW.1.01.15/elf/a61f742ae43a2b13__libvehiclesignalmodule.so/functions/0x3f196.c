@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement 的调用。
+// 功能：在 int→shared_ptr<PartState> 分片映射红黑树中查找唯一插入位置，返回已有节点或插入父节点。
 // 名称：_M_get_insert_unique_pos
 // 地址：0x3f196
 // 组件：libvehiclesignalmodule.so

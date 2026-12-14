@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算前导零位数的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、FUN_000ed6e4、empty、size，使用字符串 "__sanitizer_syscall_post_impl_alarm"，并访问全局量 LAB_000df54c，根据条件分支处理。
 // 名称：FUN_000df320
 // 地址：0xdf320
 // 组件：libasan.so.5.0.0

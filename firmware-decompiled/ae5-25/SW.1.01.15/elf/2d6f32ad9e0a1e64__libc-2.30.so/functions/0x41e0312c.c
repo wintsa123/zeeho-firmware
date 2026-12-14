@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ioctl 的调用。
+// 功能：实现 tcgetsid：处理相关业务逻辑；调用 coprocessor_movefromRt、ioctl、tcgetpgrp、getsid，操作全局量 DAT_41e63300，根据条件分支处理，返回处理结果。
 // 名称：tcgetsid
 // 地址：0x41e0312c
 // 组件：libc-2.30.so

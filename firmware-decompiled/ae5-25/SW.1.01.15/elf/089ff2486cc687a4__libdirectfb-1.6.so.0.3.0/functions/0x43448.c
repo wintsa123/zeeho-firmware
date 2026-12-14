@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::IWindow_Real::MoveTo、DirectFB::IWindow_Requestor::MoveTo 的调用。
+// 功能：实现 CoreWindow_MoveTo：复制、移动或整理数据；调用 DirectFB::IWindow_Real::MoveTo、DirectFB::IWindow_Requestor::MoveTo，操作全局量 PTR_Repaint_000bdc84、PTR_Repaint_000bdbfc，根据条件分支处理，读写参数对象字段。
 // 名称：CoreWindow_MoveTo
 // 地址：0x43448
 // 组件：libdirectfb-1.6.so.0.3.0

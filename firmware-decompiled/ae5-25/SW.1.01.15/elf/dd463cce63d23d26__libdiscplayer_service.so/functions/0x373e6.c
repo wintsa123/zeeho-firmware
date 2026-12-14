@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 DVD_GetCurPlayBackDiscType：查询、读取或获取所需数据；调用 spdiscplayer::DiscPlayer::DVD_GetCurPlayBackDiscType，操作全局量 LAB_00028bb8，返回处理结果。
 // 名称：DVD_GetCurPlayBackDiscType
 // 地址：0x373e6
 // 组件：libdiscplayer_service.so

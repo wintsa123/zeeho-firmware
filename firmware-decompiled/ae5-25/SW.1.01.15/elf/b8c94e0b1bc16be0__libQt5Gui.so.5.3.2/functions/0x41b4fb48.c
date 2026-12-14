@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedFixedToFloat 的调用。
+// 功能：实现 lineThickness：处理相关业务逻辑；调用 QRawFont::lineThickness、VectorSignedFixedToFloat，根据条件分支处理，返回处理结果。
 // 名称：lineThickness
 // 地址：0x41b4fb48
 // 组件：libQt5Gui.so.5.3.2

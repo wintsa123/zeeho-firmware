@@ -1,4 +1,4 @@
-// 功能：功能未能确认；OTAModulePlugin startup 中可见建立信号连接。
+// 功能：启动 OTA 模块：获取 OTAControl 并连接升级/下载/解压/注册等信号，创建版本检查定时器与 LinkPhoneManager（192.168.0.1）电话服务，连接 OTA 传输、校验、壁纸和 WiFi P2P 信号。
 // 名称：startup
 // 地址：0x18438
 // 组件：libotamodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、find_vma 的调用。
+// 功能：对 [start,end) 范围应用锁定标志：循环 find_vma 并对每个 VMA 调用 mlock_fixup 设置/清除 VM_LOCKED，处理 VMA 切分与合并，遇到错误向上返回。
 // 名称：apply_vma_lock_flags
 // 地址：0xc047d6f0
 // 组件：Linux

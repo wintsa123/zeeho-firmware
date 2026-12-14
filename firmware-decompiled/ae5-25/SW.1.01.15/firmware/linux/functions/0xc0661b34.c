@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_try_coalesce、HintPreloadData 的调用。
+// 功能：尝试把新接收的 skb 合并到队列尾 skb：比较序号与数据段，调用 skb_try_coalesce 后更新统计。
 // 名称：tcp_try_coalesce
 // 地址：0xc0661b34
 // 组件：Linux

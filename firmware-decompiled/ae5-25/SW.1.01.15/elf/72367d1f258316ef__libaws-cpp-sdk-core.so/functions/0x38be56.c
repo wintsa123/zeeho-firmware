@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 localtime_r 的调用。
+// 功能：调用 localtime_r 将给定 Unix 时间戳转换为本地时间 tm 结构。
 // 名称：LocalTime
 // 地址：0x38be56
 // 组件：libaws-cpp-sdk-core.so

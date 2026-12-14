@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_acquire_message_from_pool、aws_byte_buf_write_from_whole_cursor 的调用。
+// 功能：发送 HTTP/2 客户端连接前言：从通道消息池获取 0x18 字节消息，向消息缓冲写入 "PRI * HTTP/2.0\r\n\r\nSM\r\n\r\n" 并通过 aws_channel_slot_send_message 发出；写入或发送失败释放消息并返回 -1
 // 名称：FUN_004373c4
 // 地址：0x4373c4
 // 组件：libaws-cpp-sdk-core.so

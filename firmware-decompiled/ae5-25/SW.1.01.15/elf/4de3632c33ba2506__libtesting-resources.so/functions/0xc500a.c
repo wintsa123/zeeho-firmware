@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：双向迭代器版 std::__partition：双指针相向移动按谓词交换元素，返回分界迭代器。
 // 名称：__partition<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,bool(*)(std::__cxx11::string_const&)>
 // 地址：0xc500a
 // 组件：libtesting-resources.so

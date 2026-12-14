@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QTextDocument::clone。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b2d3e6、FUN_41b2cbaa、FUN_41b2d47e、FUN_41b2cbe8、FUN_41b2ce6e，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41b2d50a
 // 地址：0x41b2d50a
 // 组件：libQt5Gui.so.5.3.2

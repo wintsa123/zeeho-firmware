@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：打印 sysctl 表项错误信息（表名、路径与格式化参数）并固定返回 -EINVAL，用于 sysctl 注册/处理异常。
 // 名称：sysctl_err
 // 地址：0xc04fac2e
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001619c0。
+// 功能：实现 ObexUtilServPutResponse：设置、写入或发送数据；调用 FUN_001619c0、__stack_chk_fail，根据条件分支处理。
 // 名称：ObexUtilServPutResponse
 // 地址：0x161bdc
 // 组件：libGbtsTask.so

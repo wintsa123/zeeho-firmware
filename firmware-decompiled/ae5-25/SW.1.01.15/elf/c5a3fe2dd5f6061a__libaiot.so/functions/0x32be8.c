@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：实现 core_log1：输出日志或调试信息；调用 memset、FUN_000329b4，根据条件分支处理。
 // 名称：core_log1
 // 地址：0x32be8
 // 组件：libaiot.so

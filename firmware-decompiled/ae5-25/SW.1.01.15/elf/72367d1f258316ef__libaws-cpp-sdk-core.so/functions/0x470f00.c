@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_ref_count_init 的调用。
+// 功能：创建 PKCS#11 TLS 操作处理器，校验 PKCS#11 库并绑定操作回调
 // 名称：aws_pkcs11_tls_op_handler_new
 // 地址：0x470f00
 // 组件：libaws-cpp-sdk-core.so

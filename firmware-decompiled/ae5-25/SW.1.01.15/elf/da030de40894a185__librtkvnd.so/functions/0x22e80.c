@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、pthread_mutex_init 的调用。
+// 功能：实现 rtk_parse_init：解析输入并执行相应处理流程；调用 bw_debug、FUN_0001f620、memset、pthread_mutex_init、alloc_polling_timer，使用字符串 "RTKBT_RELEASE_NAME: %s"，并访问全局量 DAT_0002d064，根据条件分支处理。
 // 名称：rtk_parse_init
 // 地址：0x22e80
 // 组件：librtkvnd.so

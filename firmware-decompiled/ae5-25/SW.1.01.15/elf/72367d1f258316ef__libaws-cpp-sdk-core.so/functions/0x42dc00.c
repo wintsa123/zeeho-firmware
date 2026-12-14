@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_next_split 的调用。
+// 功能：按分隔符把游标切分为固定数量字段：循环 aws_byte_cursor_next_split 填充分段游标数组，字段数不足或过多返回错误 0x81a；param_6 控制最后一段是否允许吸收剩余输入
 // 名称：FUN_0042dc00
 // 地址：0x42dc00
 // 组件：libaws-cpp-sdk-core.so

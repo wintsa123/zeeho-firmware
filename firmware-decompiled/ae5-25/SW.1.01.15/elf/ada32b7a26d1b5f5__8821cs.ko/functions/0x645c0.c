@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_ap_sta_states_check、printk 的调用。
+// 功能：实现 rtw_roch_stay_in_cur_chan：处理相关业务逻辑；调用 rtw_ap_sta_states_check、printk、WIFI_UNDER_KEY_HANDSHAKE，使用字符串 "%s%sRTW: %s- WIFI_UNDER_LINKING |WIFI_UNDER_W…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_roch_stay_in_cur_chan
 // 地址：0x645c0
 // 组件：8821cs.ko

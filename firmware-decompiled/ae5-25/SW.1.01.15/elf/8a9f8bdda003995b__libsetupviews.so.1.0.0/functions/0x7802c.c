@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 append、QList 的调用。
+// 功能：SetupEqView::balanceAdjustChange：把两个平衡/声场数值组成 QList<int> 并交给 setBalanceDataList 保存与刷新显示。
 // 名称：balanceAdjustChange
 // 地址：0x7802c
 // 组件：libsetupviews.so.1.0.0

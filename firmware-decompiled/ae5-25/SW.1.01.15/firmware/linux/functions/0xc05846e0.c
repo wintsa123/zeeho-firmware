@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置总线 drivers_autoprobe 开关：按写入首字符是否为 '0' 清除或置位总线私有标志的 bit0。
 // 名称：store_drivers_autoprobe
 // 地址：0xc05846e0
 // 组件：Linux

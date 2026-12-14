@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_workqueue_key、software_udf 的调用。
+// 功能：初始化 sock_diag：创建 socket 诊断事件工作队列并注册 pernet 子系统以初始化各 netns 的 diag 状态。
 // 名称：sock_diag_init
 // 地址：0xc07ee294
 // 组件：Linux

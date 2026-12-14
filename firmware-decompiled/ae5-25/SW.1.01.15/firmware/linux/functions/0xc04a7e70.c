@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：RCU 版 hlist next 回调：pos 加一并处理进位，哨兵节点 1 返回 head->first，否则返回 node->next
 // 名称：seq_hlist_next_rcu
 // 地址：0xc04a7e70
 // 组件：Linux

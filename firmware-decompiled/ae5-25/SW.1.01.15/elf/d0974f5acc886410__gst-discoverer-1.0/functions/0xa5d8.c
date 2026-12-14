@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_discoverer_stream_info_get_caps、gst_caps_to_string 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0000a570、gst_discoverer_stream_info_get_caps、gst_caps_to_string、FUN_0000a550、g_free，使用字符串 "Codec: "，根据条件分支处理。
 // 名称：FUN_0000a5d8
 // 地址：0xa5d8
 // 组件：gst-discoverer-1.0

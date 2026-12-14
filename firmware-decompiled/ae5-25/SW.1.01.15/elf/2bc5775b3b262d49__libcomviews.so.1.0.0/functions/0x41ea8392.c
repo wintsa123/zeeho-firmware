@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QRcode_encodeInput。
+// 功能：释放普通 QR 编码中间结构中的数据流/RS 块等缓冲。
 // 名称：FUN_41ea8392
 // 地址：0x41ea8392
 // 组件：libcomviews.so.1.0.0

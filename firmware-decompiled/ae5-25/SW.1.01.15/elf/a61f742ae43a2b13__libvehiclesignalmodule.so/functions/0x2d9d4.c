@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：VehicleSignalPlugin 启动入口：校验 this+0x10 的模块指针非空后执行与 VehicleSignalModule::initial 相同的初始化（按需创建并托管 VehicleSignalModuleImpl，取日志模块单例），指针为空返回 -1。
 // 名称：startup
 // 地址：0x2d9d4
 // 组件：libvehiclesignalmodule.so

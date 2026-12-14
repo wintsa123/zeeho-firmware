@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00548b98。
+// 功能：向 DER 编码器写入 NULL TLV；入参 param_1，主要调用 FUN_00548b98，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_der_encoder_write_null
 // 地址：0x548fda
 // 组件：libaws-cpp-sdk-core.so

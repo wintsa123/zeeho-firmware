@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::deref、QString 的调用。
+// 功能：Qt 共享指针 QStringList 的自定义删除器，释放列表及其字符串元素后删除控制块。
 // 名称：deleter
 // 地址：0x16a12
 // 组件：libbt936module.so

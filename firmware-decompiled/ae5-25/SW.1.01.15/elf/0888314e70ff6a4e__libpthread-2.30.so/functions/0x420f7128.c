@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 pthread_attr_getschedpolicy：处理相关业务逻辑；返回处理结果。
 // 名称：pthread_attr_getschedpolicy
 // 地址：0x420f7128
 // 组件：libpthread-2.30.so

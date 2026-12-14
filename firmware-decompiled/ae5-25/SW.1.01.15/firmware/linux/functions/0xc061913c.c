@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_page_frag_refill 的调用。
+// 功能：为 socket 补充页分片：以 32 字节对齐调用 skb_page_frag_refill，失败时触发协议内存压力回调并降低 sk_sndbuf 下限。
 // 名称：sk_page_frag_refill
 // 地址：0xc061913c
 // 组件：Linux

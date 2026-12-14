@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_rf_watchdog 的调用。
+// 功能：实现 halrf_watchdog：处理相关业务逻辑；调用 phydm_rf_watchdog，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_watchdog
 // 地址：0xeb838
 // 组件：8821cs.ko

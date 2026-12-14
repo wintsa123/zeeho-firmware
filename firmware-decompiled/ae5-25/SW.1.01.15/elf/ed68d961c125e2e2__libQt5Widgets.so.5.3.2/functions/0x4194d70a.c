@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::selectionModel 的调用。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 QTableWidget::clear、QAbstractItemView::selectionModel、FUN_4194f64c、FUN_4194d63a，返回处理结果。
 // 名称：clear
 // 地址：0x4194d70a
 // 组件：libQt5Widgets.so.5.3.2

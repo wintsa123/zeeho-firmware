@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_002252d8。
+// 功能：实现 CombineCRC64：处理相关业务逻辑；调用 AlibabaCloud::OSS::CombineCRC64、FUN_002252d8，返回处理结果。
 // 名称：CombineCRC64
 // 地址：0x16f230
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、itemSelect 的调用。
+// 功能：IconGrid 图标点击槽：忽略空字符串，否则调用 itemSelect 选中图标。
 // 名称：itemClickSlot
 // 地址：0x41e9cf84
 // 组件：libcomviews.so.1.0.0

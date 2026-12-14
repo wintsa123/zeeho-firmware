@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromUtf8_helper 的调用。
+// 功能：QDebug 输出 C 字符串：按 strlen 取长度并用 QString::fromUtf8_helper 转 QString，写入 QTextStream 后析构临时对象并补自动空格。
 // 名称：operator<<
 // 地址：0x421e53c4
 // 组件：libexesvc.so.1.0.0

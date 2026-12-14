@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_000f72c4 的操作。
+// 功能：实现 xmlNanoFTPCleanup：清理、释放相关资源或注销对象；操作全局量 DAT_000f72c4、DAT_000f72c8，根据条件分支处理。
 // 名称：xmlNanoFTPCleanup
 // 地址：0x79a18
 // 组件：libxml2.so.2.9.4

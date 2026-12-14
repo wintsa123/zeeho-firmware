@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、read 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 open、read、__errno_location、fprintf、strerror，使用字符串 "%s: error!: cannot read "%s" "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00011e50
 // 地址：0x11e50
 // 组件：nanddump

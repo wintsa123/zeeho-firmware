@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_once、__pthread_getspecific 的调用。
+// 功能：实现 dlerror：处理相关业务逻辑；调用 block、__pthread_once、__pthread_getspecific、__dcgettext、__asprintf，使用字符串 "%s%s%s"，并访问全局量 DAT_421d20b0，根据条件分支处理。
 // 名称：dlerror
 // 地址：0x421c0d88
 // 组件：libdl-2.30.so

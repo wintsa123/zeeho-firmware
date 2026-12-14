@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dm_sync_init：初始化、分配或创建对象并建立所需关联；调用 block。
 // 名称：dm_sync_init
 // 地址：0x25a214
 // 组件：libGbtsTask.so

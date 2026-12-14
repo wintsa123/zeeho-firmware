@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_monitor_get_fd、getpid 的调用。
+// 功能：实现 mnt_monitor_wait：执行同步、等待或加解锁操作；调用 mnt_monitor_get_fd、getpid、fprintf、FUN_00030894、epoll_wait，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_monitor_wait
 // 地址：0x318e0
 // 组件：libmount.so.1.1.0

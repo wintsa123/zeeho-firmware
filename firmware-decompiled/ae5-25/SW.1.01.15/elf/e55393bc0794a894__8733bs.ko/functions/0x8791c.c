@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 proc_set_tx_aclt_confs：设置、写入或发送数据；调用 CARRY4、arm_copy_from_user、sscanf、rtw_hal_set_tx_aclt_conf、rtw_run_in_thread_cmd，使用字符串 "%hhu %hhx %u %u"，根据条件分支处理，读写参数对象字段。
 // 名称：proc_set_tx_aclt_confs
 // 地址：0x8791c
 // 组件：8733bs.ko

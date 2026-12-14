@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcscasecmp 的调用。
+// 功能：String::CaseInsensitiveWideCStringEquals：忽略大小写比较两个宽字符串。
 // 名称：CaseInsensitiveWideCStringEquals
 // 地址：0xaa298
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__aeabi_ul2d 的调用。
+// 功能：TLS 会话恢复：计算票据加密密钥集合的权重/使用优先级；主要调用 CARRY4、__aeabi_ul2d、FUN_004fcf7c、FUN_004fbab4；通过循环遍历或分批处理数据；失败返回 -1。
 // 名称：FUN_004d1748
 // 地址：0x4d1748
 // 组件：libaws-cpp-sdk-core.so

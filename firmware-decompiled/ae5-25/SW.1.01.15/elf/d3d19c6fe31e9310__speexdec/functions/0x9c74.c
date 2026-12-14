@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 speex_packet_to_header、fwrite 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 speex_packet_to_header、fwrite、speex_lib_get_mode、free、speex_decoder_init，使用字符串 "Cannot read header "，并访问全局量 DAT_0000d2ac，根据条件分支处理。
 // 名称：FUN_00009c74
 // 地址：0x9c74
 // 组件：speexdec

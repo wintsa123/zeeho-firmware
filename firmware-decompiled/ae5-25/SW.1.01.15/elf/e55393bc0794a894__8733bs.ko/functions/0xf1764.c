@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_rf_watchdog、halrf_dpk_track 的调用。
+// 功能：实现 halrf_watchdog：处理相关业务逻辑；调用 phydm_rf_watchdog、halrf_dpk_track、halrf_powertracking_thermal，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_watchdog
 // 地址：0xf1764
 // 组件：8733bs.ko

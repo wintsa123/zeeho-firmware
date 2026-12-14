@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 narrow、_ScannerBase::_M_find_escape 的调用。
+// 功能：实现 _M_eat_escape_awk：处理相关业务逻辑；调用 narrow、_ScannerBase::_M_find_escape、is、std::__cxx11::string::assign、__throw_regex_error，使用字符串 "Unexpected escape character."，根据条件分支处理，包含循环遍历。
 // 名称：_M_eat_escape_awk
 // 地址：0x232df4
 // 组件：libalibabacloud-oss-cpp-sdk.so

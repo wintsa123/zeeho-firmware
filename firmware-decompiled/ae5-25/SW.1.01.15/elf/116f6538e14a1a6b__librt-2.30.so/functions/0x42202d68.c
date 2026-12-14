@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once、coprocessor_movefromRt 的调用。
+// 功能：实现 timer_create：初始化、分配或创建对象并建立所需关联；调用 malloc、pthread_once、coprocessor_movefromRt、pthread_attr_init、pthread_attr_setdetachstate，操作全局量 DAT_42215248、DAT_42215240，根据条件分支处理，读写参数对象字段。
 // 名称：timer_create
 // 地址：0x42202d68
 // 组件：librt-2.30.so

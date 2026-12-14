@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_use_count、__throw_bad_weak_ptr 的调用。
+// 功能：增加 shared_ptr 强引用计数：读取 use_count，若为 0 抛 bad_weak_ptr；否则用独占访问 CAS 方式把控制块强计数加一并重试。
 // 名称：_M_add_ref_lock
 // 地址：0x3edf60
 // 组件：libaws-cpp-sdk-core.so

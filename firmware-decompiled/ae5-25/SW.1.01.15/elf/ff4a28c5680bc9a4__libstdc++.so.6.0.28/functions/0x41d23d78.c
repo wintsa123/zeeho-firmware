@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、has_root_directory 的调用。
+// 功能：实现 compare：检查条件或比较数据并返回判断结果；调用 std::filesystem::__cxx11::path::compare、memcmp、has_root_directory、memchr、__throw_out_of_range_fmt，使用字符串 "%s: __pos (which is %zu) > __size (which is %…"，并访问全局量 LAB_41d23efc，根据条件分支处理。
 // 名称：compare
 // 地址：0x41d23d78
 // 组件：libstdc++.so.6.0.28

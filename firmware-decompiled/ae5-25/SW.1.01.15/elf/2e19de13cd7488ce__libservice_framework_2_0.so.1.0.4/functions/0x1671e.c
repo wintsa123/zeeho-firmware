@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 serialization：处理相关业务逻辑；调用 service_framework::IPCBoolArray::serialization，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：serialization
 // 地址：0x1671e
 // 组件：libservice_framework_2_0.so.1.0.4

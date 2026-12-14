@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QTextEngine::~QTextEngine。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b1dab8、FUN_41b1da2e、FUN_41b1d9e8、FUN_41ad6ade，读写参数对象字段，返回处理结果。
 // 名称：FUN_41b1dace
 // 地址：0x41b1dace
 // 组件：libQt5Gui.so.5.3.2

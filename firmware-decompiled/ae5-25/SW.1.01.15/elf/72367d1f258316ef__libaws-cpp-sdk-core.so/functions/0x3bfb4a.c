@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_M_get_insert_unique_pos 的调用。
+// 功能：向 string→string 红黑树唯一插入一对字符串键和值，构造节点并查询唯一位置，重复键时回收节点并返回已有迭代器。
 // 名称：_M_emplace_unique<std::__cxx11::string,std::__cxx11::string>
 // 地址：0x3bfb4a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedFixedToFloat 的调用。
+// 功能：实现 audioMathLog10Extend：输出日志或调试信息；调用 VectorSignedFixedToFloat，操作全局量 DAT_00030d44，根据条件分支处理，包含循环遍历。
 // 名称：audioMathLog10Extend
 // 地址：0x2c864
 // 组件：libadriver.so.2.14.4

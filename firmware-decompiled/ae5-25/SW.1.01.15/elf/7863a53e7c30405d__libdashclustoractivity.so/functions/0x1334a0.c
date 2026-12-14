@@ -1,4 +1,4 @@
-// 功能：功能未能确认；StatusDataInfo Init 中可见建立信号连接。
+// 功能：StatusDataInfo::Init：缓存 IpcModule/MCUCOMModule 单例指针到 this+0x84/0x88；连接 MCU 的 MAINTANCE_MILAGE→slots_update_remain_meil、MAINTANCE_DAY→slots_update_remain_day、SERVICE_EXPIRATION_TIMESTAMP→slots_update_timeunix 信号，注册 _tStrInfo_SetIt1 元类型，连接 IpcModule 的 m_signal_setItem1→slots_unit_data；再连接 DashTheme04 的前/后胎压（sig_updateFrontPressure/sig_updateRearPressure）、前/后温度（sig_updateFrontTemperature/sig_updateRearTemperature）QString,bool 信号与前/后设备未学习 bool 信号到对应 update* 槽，并调用 BaseWidget::reinitTire 重新初始化轮胎控件。
 // 名称：Init
 // 地址：0x1334a0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[9] != 0。
+// 功能：实现 mbedtls_ssl_get_max_frag_len：查询、读取或获取所需数据；操作全局量 DAT_0003f58c，根据条件分支处理，读写参数对象字段，使用常量 0x1ff、0x4000。
 // 名称：mbedtls_ssl_get_max_frag_len
 // 地址：0x274c4
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、vector 的调用。
+// 功能：AES-KeyWrap DecryptBuffer：调用 EVP_DecryptUpdate 对包装密文解包并暂存中间结果。
 // 名称：DecryptBuffer
 // 地址：0x38f080
 // 组件：libaws-cpp-sdk-core.so

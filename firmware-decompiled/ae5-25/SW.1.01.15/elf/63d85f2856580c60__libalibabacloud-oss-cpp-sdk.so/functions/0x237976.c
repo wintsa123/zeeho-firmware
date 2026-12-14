@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is、_BracketMatcher 的调用。
+// 功能：实现 _M_insert_character_class_matcher<false,false>：设置、写入或发送数据；调用 std::__cxx11::regex_traits<char> >::_M_insert_character_class_matcher<false, false>、std::__cxx11::regex_traits<char>>:: _M_insert_character_class_matcher<false,false>、is、_BracketMatcher、_M_add_…
 // 名称：_M_insert_character_class_matcher<false,false>
 // 地址：0x237976
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init、aws_byte_cursor_from_string 的调用。
+// 功能：向 profile 属性追加续行值：申请缓冲、把已有值与新片段拼接并更新字符串；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054a264
 // 地址：0x54a264
 // 组件：libaws-cpp-sdk-core.so

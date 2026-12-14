@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、printk 的调用。
+// 功能：创建 dmem 池：分配池结构、按区域数分配指针数组并登记到全局池表，失败打印 "dmem_init_pool" 并返回 -ENOMEM
 // 名称：dmem_init_pool
 // 地址：0xc048f550
 // 组件：Linux

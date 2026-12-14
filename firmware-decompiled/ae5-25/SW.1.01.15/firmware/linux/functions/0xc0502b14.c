@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 install_user_keyrings、sprintf 的调用。
+// 功能：通过 /sbin/request-key 用户态程序构造密钥：安装用户 keyring，创建 _req.<serial> keyring 并链接请求 key，构造 request_key_auth 授权及 UMH 环境参数调用 call_usermodehelper，等待完成后校验结果，失败时 complete_request_key 拒绝并释放。
 // 名称：call_sbin_request_key
 // 地址：0xc0502b14
 // 组件：Linux

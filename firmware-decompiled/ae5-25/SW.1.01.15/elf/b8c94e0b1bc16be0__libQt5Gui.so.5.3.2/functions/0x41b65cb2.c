@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、QBrush::QBrush 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41ad8038、VectorSignedToFloat、QBrush::QBrush、QBrush::~QBrush、QColor::light，操作全局量 LAB_41b65ef2、LAB_41b65fc2，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_41b65cb2
 // 地址：0x41b65cb2
 // 组件：libQt5Gui.so.5.3.2

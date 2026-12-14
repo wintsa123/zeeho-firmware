@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_list_ensure_capacity 的调用。
+// 功能：按下标设置数组列表元素：必要时扩容，复制元素到指定位置，若下标等于当前长度则同步增加长度，失败返回 -1
 // 名称：FUN_0044b05c
 // 地址：0x44b05c
 // 组件：libaws-cpp-sdk-core.so

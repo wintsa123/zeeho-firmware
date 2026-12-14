@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 dlopen。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e6f10、runtime、FUN_000ed68c，使用字符串 "You are trying to dlopen a %s shared library …"，根据条件分支处理。
 // 名称：FUN_000e4810
 // 地址：0xe4810
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SpSetupSlider::currentValue、append 的调用。
+// 功能：SetupEqView::getBalanceDataList：读取 Balance 与 Fade 两个滑块当前值并构造返回 QList<int>。
 // 名称：getBalanceDataList
 // 地址：0x77af8
 // 组件：libsetupviews.so.1.0.0

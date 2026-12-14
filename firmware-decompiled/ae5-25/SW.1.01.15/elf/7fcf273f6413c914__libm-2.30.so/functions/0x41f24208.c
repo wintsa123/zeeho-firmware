@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、rintl 的调用。
+// 功能：实现 __gamma_r_finite：处理相关业务逻辑；调用 rintl、NAN、FUN_41f23fa8、FUN_41f2d838、ABS，操作全局量 LAB_41f24318，根据条件分支处理，读写参数对象字段。
 // 名称：__gamma_r_finite
 // 地址：0x41f24208
 // 组件：libm-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base64Decode、decryptData 的调用。
+// 功能：实现 decryptBase64String：处理相关业务逻辑；调用 CarbitECSDK::LicenseManager::decryptBase64String、base64Decode、decryptData，根据条件分支处理，返回处理结果。
 // 名称：decryptBase64String
 // 地址：0x12c334
 // 组件：libECSDK.so

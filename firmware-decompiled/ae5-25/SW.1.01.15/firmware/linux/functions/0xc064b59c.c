@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、nla_parse 的调用。
+// 功能：处理 NFQNL_MSG_VERDICT 单条裁决消息：解析 nfgenmsg 与属性（VERDICT、DATA、SEQ），按队列号查找实例并匹配 packet_id 找到排队条目，校验裁决码与数据替换，改写 skb 后调用 nf_reinject 注入钩子链并释放条目。
 // 名称：nfqnl_recv_verdict
 // 地址：0xc064b59c
 // 组件：Linux

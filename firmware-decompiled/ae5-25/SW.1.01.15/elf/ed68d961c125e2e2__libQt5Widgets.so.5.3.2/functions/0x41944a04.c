@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、doCheck 的调用。
+// 功能：实现 editorEvent：处理相关业务逻辑；调用 QItemDelegate::editorEvent、FUN_418cd8be、QVariant::QVariant、doCheck、QVariant::~QVariant，操作全局量 LAB_41944acc、LAB_41944ade，根据条件分支处理，读写参数对象字段。
 // 名称：editorEvent
 // 地址：0x41944a04
 // 组件：libQt5Widgets.so.5.3.2

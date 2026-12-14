@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 vcard_handle_data：解析输入并执行相应处理流程；调用 FUN_0013b4b8、memset、ap_is_log_enable、get_log_level、__android_log_print，操作全局量 LAB_0013beb4、LAB_0013bea4，根据条件分支处理，包含循环遍历。
 // 名称：vcard_handle_data
 // 地址：0x13be74
 // 组件：libGbtsTask.so

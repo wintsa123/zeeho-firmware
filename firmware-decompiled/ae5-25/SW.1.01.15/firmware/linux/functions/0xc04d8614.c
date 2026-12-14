@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mutex_init 的调用。
+// 功能：初始化 FAT 访问器：按 fat_bits 设置 get/next/set_ptr/put/bread 函数操作表并初始化 fat_lock mutex。
 // 名称：fat_ent_access_init
 // 地址：0xc04d8614
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d86e80、FUN_ram_02d87d72，使用字符串 "[Aud_Timer] FeedingTimer return! Line:%d "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02d87fe2
 // 地址：0x2d87fe2
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str 的调用。
+// 功能：异步获取实例的 AMI 启动索引（/ami-launch-index）。
 // 名称：aws_imds_client_get_ami_launch_index
 // 地址：0x40b638
 // 组件：libaws-cpp-sdk-core.so

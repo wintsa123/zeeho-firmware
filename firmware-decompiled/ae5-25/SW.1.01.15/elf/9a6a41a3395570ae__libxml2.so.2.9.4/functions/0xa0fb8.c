@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：实现 xmlSchemaSAXPlug：处理相关业务逻辑；调用 memset、FUN_0009945c，操作全局量 LAB_00093b54_1、LAB_0008ba98_1，根据条件分支处理，读写参数对象字段。
 // 名称：xmlSchemaSAXPlug
 // 地址：0xa0fb8
 // 组件：libxml2.so.2.9.4

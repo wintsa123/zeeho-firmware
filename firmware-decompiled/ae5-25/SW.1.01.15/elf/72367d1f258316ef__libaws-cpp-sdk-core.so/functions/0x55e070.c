@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_is_valid 的调用。
+// 功能：从数组构造字节缓冲区只读视图：以给定指针和长度设置数据、长度、容量，分配器为0，不复制数据。
 // 名称：aws_byte_buf_from_array
 // 地址：0x55e070
 // 组件：libaws-cpp-sdk-core.so

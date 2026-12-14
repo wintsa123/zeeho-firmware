@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_get_super、statfs_by_dentry 的调用。
+// 功能：ustat 系统调用辅助：user_get_super(dev) 查找设备对应的超级块，未找到返回 -EINVAL；找到则用 sb->s_root(0x40) 调 statfs_by_dentry 填充结果，再 drop_super 释放超级块引用，返回错误码。
 // 名称：vfs_ustat
 // 地址：0xc04aecb4
 // 组件：Linux

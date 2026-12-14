@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：服务端证书消息：接收并解析服务端 Certificate 消息；主要调用 FUN_00484ba0、FUN_00484d54、FUN_0047ac08、FUN_00482df8；失败返回 -1。
 // 名称：FUN_004d8b78
 // 地址：0x4d8b78
 // 组件：libaws-cpp-sdk-core.so

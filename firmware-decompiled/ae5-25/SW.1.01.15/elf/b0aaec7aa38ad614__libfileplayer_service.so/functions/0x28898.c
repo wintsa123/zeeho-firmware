@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 Get_Playback_Size_Info：检查条件或比较数据并返回判断结果；调用 BpFilePlayer::Get_Playback_Size_Info、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "FilePlayerServer"，并访问全局量 LAB…
 // 名称：Get_Playback_Size_Info
 // 地址：0x28898
 // 组件：libfileplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy 的调用。
+// 功能：实现 _halmac_memcpy：处理相关业务逻辑；调用 _rtw_memcpy。
 // 名称：_halmac_memcpy
 // 地址：0xb679c
 // 组件：8821cs.ko

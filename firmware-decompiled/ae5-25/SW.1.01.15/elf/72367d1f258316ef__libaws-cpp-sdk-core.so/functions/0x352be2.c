@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：MD5::Calculate(string)：取内部 Hash 实现 shared_ptr，通过虚表偏移 8 的 Calculate(const string&) 委托计算并返回 MD5 结果数组。
 // 名称：Calculate
 // 地址：0x352be2
 // 组件：libaws-cpp-sdk-core.so

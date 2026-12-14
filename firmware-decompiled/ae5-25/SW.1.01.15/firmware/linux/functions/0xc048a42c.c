@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_release、warn_slowpath_null 的调用。
+// 功能：释放 devres 托管的 DMA 池：通过 devres_release 触发释放回调，未找到对应资源节点时记录内核告警
 // 名称：dmam_pool_destroy
 // 地址：0xc048a42c
 // 组件：Linux

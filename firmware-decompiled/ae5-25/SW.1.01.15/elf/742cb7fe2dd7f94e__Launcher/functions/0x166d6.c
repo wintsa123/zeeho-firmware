@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 data 的调用。
+// 功能：返回 QString 底层 UTF-16 数据的只读指针。
 // 名称：constData
 // 地址：0x166d6
 // 组件：Launcher

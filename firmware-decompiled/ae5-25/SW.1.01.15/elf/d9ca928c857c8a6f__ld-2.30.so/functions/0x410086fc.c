@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_signal_error、calloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_4100bea0、FUN_41011fe0、_dl_signal_error、FUN_4100bf14、FUN_4100fffc，使用字符串 "<main program>"，并访问全局量 DAT_41028aac，按多分支选择处理路径。
 // 名称：FUN_410086fc
 // 地址：0x410086fc
 // 组件：ld-2.30.so

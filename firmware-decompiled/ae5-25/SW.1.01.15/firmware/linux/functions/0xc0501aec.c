@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 import_iovec、keyctl_instantiate_key_common 的调用。
+// 功能：KEYCTL_INSTANTIATE_IOV 入口：用 import_iovec 导入用户 iovec 数组，调用 keyctl_instantiate_key_common 完成实例化，最后 kfree 释放 iovec。
 // 名称：keyctl_instantiate_key_iov
 // 地址：0xc0501aec
 // 组件：Linux

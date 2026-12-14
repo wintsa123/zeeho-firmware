@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、nlmsg_total_size 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 calloc、nlmsg_total_size、__errno_location、fprintf、free，使用字符串 "DBG<2>%20s:%-4u %s: msg %p: Allocated new mes…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0001b6ec
 // 地址：0x1b6ec
 // 组件：libnl-3.so.200.26.0

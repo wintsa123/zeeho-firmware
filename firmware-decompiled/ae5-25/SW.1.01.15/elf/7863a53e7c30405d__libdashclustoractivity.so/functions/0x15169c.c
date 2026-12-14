@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<_BTAddr>::detach_helper_grow：detach_grow 后 node_copy 复制前后两段节点，计数归零时 FUN_00150482 释放。
 // 名称：detach_helper_grow
 // 地址：0x15169c
 // 组件：libdashclustoractivity.so

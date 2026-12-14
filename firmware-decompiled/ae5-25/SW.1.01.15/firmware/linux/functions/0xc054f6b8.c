@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _get_div、clk_hw_get_name 的调用。
+// 功能：重算 divider 输出速率：_get_div 得实际除数，除数为 0 且未设置 CLK_DIVIDER_ALLOW_ZERO 时 warn_slowpath_fmt 告警，否则按 parent_rate/div 向上取整返回
 // 名称：divider_recalc_rate
 // 地址：0xc054f6b8
 // 组件：Linux

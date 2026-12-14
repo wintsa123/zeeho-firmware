@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 push_back 的调用。
+// 功能：向 Bearer 令牌提供器链尾部的 vector 追加一个新的提供器 shared_ptr。
 // 名称：AddProvider
 // 地址：0x3a59dc
 // 组件：libaws-cpp-sdk-core.so

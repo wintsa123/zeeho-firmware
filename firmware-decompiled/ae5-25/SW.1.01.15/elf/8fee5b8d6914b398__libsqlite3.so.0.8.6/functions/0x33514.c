@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、sqlite3_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __errno_location、sqlite3_log，使用字符串 "attempt to open "%s" as file descriptor %d"，并访问全局量 DAT_00099544，根据条件分支处理。
 // 名称：FUN_00033514
 // 地址：0x33514
 // 组件：libsqlite3.so.0.8.6

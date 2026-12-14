@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、SBORROW4 的调用。
+// 功能：实现 av_resample：处理相关业务逻辑；调用 FUN_003e7f94、VectorShiftRight、FUN_003e8544、SBORROW4、CARRY4，操作全局量 LAB_002f6682、LAB_002f65d6，根据条件分支处理，包含循环遍历。
 // 名称：av_resample
 // 地址：0x2f6560
 // 组件：libavcodec.so.56.13.100

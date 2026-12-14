@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromUtf8_helper 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 QDebug::TEMPNAMEPLACEHOLDERVALUE、strlen、QString::fromUtf8_helper、QString::~QString、maybeSpace，根据条件分支处理。
 // 名称：operator<<
 // 地址：0x17c68
 // 组件：libprettymediaplayer.so.1.0.0

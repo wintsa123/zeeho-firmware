@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、mmiocpy 的调用。
+// 功能：SHA-256 数据更新：累加 64 位长度，处理缓冲余量，凑满 64 字节块后调用 sha256_generic_block_fn。
 // 名称：crypto_sha256_update
 // 地址：0xc050b944
 // 组件：Linux

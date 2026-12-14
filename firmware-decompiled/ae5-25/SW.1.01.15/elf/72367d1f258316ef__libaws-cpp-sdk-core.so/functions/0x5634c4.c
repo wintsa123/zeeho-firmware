@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：创建 FIFO 缓存：断言分配器和最大条目数非空，分配并清零 0x30 字节日志缓存对象，保存分配器、最大条目数与默认销毁虚表，初始化内嵌链接哈希表，失败返回空指针。
 // 名称：aws_cache_new_fifo
 // 地址：0x5634c4
 // 组件：libaws-cpp-sdk-core.so

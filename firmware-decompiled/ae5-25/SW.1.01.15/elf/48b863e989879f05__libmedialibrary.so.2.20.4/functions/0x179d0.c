@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、snprintf 的调用。
+// 功能：实现 db_select：中止执行流程或报告断言失败；调用 malloc、__android_log_print、memset、snprintf、__assert_fail，使用字符串 "db"，并访问全局量 LAB_000179f8，按多分支选择处理路径。
 // 名称：db_select
 // 地址：0x179d0
 // 组件：libmedialibrary.so.2.20.4

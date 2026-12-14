@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_compare_string_char4 的调用。
+// 功能：实现 _gfortran_mfindloc2_s4：处理相关业务逻辑；调用 FUN_00023b80、_gfortran_compare_string_char4，使用字符串 "Funny sized logical array"，根据条件分支处理，包含循环遍历。
 // 名称：_gfortran_mfindloc2_s4
 // 地址：0x8929c
 // 组件：libgfortran.so.5.0.0

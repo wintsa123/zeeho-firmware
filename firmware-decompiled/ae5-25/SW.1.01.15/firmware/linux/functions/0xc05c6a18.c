@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、usb_deauthorize_device 的调用。
+// 功能：写入设备授权状态：0 调用 usb_deauthorize_device 取消授权，非 0 调用 usb_authorize_device 重新授权。
 // 名称：authorized_store
 // 地址：0xc05c6a18
 // 组件：Linux

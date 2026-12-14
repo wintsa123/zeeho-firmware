@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lexically_relative 的调用。
+// 功能：实现 lexically_proximate：处理相关业务逻辑；调用 std::filesystem::__cxx11::path::lexically_proximate、lexically_relative，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：lexically_proximate
 // 地址：0x41d27048
 // 组件：libstdc++.so.6.0.28

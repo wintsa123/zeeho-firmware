@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、s_advance_to_closing_tag 的调用。
+// 功能：把 XML 节点按正文读取：断言节点未处理过，标记 processed 后调用 s_advance_to_closing_tag 返回节点内部正文游标
 // 名称：aws_xml_node_as_body
 // 地址：0x573218
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_condition_variable_notify_all 的调用。
+// 功能：在加载器互斥锁下设置完成标志并通知所有等待者。
 // 名称：FUN_00406946
 // 地址：0x406946
 // 组件：libaws-cpp-sdk-core.so

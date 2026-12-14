@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：向结构化容器尾部追加一个 QRinput 段（要求输入非微 QR），返回新的段数或 -1。
 // 名称：QRinput_Struct_appendInput
 // 地址：0x41ea9718
 // 组件：libcomviews.so.1.0.0

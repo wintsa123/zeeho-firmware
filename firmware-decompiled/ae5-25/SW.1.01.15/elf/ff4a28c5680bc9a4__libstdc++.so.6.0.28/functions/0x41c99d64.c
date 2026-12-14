@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _V2::generic_category、runtime_error::runtime_error 的调用。
+// 功能：实现 __throw_system_error：构造异常对象并抛出异常；调用 std::__throw_system_error、__cxa_allocate_exception、_V2::generic_category、runtime_error::runtime_error、operator_delete，操作全局量 PTR__system_error_41d64584，根据条件分支处理，读写参数对象字段。
 // 名称：__throw_system_error
 // 地址：0x41c99d64
 // 组件：libstdc++.so.6.0.28

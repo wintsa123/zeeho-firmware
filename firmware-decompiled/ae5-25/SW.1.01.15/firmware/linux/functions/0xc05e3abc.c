@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __module_get、__mutex_init 的调用。
+// 功能：注册 serio 端口：初始化 device 与互斥锁、设置 serio 编号名称、投递注册事件到队列并增加模块引用。
 // 名称：__serio_register_port
 // 地址：0xc05e3abc
 // 组件：Linux

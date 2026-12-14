@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b8c04、FUN_000b8c28。
+// 功能：在字符迭代器区间中查找目标并返回是否找到（std::find 布尔封装）。
 // 名称：FUN_000b8bb6
 // 地址：0xb8bb6
 // 组件：libtesting-resources.so

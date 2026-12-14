@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的释放路径（devm_input_device_release），调用 put_device。
+// 功能：devm 输入设备释放回调：对托管的 input 设备调用 put_device 释放引用。
 // 名称：devm_input_device_release
 // 地址：0xc05e52d8
 // 组件：Linux

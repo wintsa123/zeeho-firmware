@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_mtd_device_nm、printk 的调用。
+// 功能：挂载 MTD 文件系统：解析设备名、分区号或块设备路径（get_mtd_device_nm、get_mtd_device、lookup_bdev），取得 MTD 后调用 mount_mtd_aux 完成挂载。
 // 名称：mount_mtd
 // 地址：0xc05a8d90
 // 组件：Linux

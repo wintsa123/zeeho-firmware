@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、Utils::DateTime::Millis 的调用。
+// 功能：RetryTokenBucket 的 Refill 实现：根据当前时间与上次补充时间向重试令牌桶补回令牌，并受最大容量限制。
 // 名称：Refill
 // 地址：0x37aa58
 // 组件：libaws-cpp-sdk-core.so

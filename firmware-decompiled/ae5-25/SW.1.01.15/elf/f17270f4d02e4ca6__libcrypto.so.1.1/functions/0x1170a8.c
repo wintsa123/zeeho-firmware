@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_lock_new、OPENSSL_die 的调用。
+// 功能：实现 CRYPTO_secure_malloc_init：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_THREAD_lock_new、OPENSSL_die、FUN_00171260、CRYPTO_zalloc、sysconf，使用字符串 "assertion failed: size > 0"，并访问全局量 DAT_001de178，根据条件分支处理。
 // 名称：CRYPTO_secure_malloc_init
 // 地址：0x1170a8
 // 组件：libcrypto.so.1.1

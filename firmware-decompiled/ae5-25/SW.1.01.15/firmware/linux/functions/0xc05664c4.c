@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_zeroed_page、HintPreloadData 的调用。
+// 功能：启动 UART 端口：分配页缓冲、初始化计数、调用驱动 startup，应用 termios 并配置发送/接收中断与定时器。
 // 名称：uart_startup.part.0
 // 地址：0xc05664c4
 // 组件：Linux

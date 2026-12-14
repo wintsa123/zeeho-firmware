@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：按 dentry 填充 kstatfs：取 dentry->d_sb->s_op->statfs 回调，未定义返回 -ENOSYS；清零 0x58 字节的 kstatfs 后调用回调，若成功且结果偏移 0x3c 的字段为 0，则用偏移 0x4 的字段补上。
 // 名称：statfs_by_dentry
 // 地址：0xc04ae994
 // 组件：Linux

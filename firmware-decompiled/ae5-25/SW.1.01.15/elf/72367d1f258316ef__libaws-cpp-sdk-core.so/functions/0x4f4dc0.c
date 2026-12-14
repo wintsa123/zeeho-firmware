@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、__tls_get_addr 的调用。
+// 功能：I/O 结果封装：检查套接字写入结果并把错误码映射为 s2n 结果；返回计算结果或状态码。
 // 名称：FUN_004f4dc0
 // 地址：0x4f4dc0
 // 组件：libaws-cpp-sdk-core.so

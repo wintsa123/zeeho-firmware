@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 enable_cpucache、__alloc_percpu 的调用。
+// 功能：初始化 kmem_cache 的 per-CPU 缓存结构：系统尚未启动完成(slab_state<4)时分配 per-cpu 数组(__alloc_percpu)并初始化计数，否则调用 enable_cpucache；按 CPU 数量选择静态共享 array_cache 或 kmem_cache_alloc 动态分配并初始化链表/计数/批大小；初始化 slab 的 cpu_cache 字段与 node 列表，失败时触发 software_udf 或返回1表示需要重试。
 // 名称：setup_cpu_cache
 // 地址：0xc06cbf74
 // 组件：Linux

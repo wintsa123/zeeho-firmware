@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的初始化路径（scsi_init_request），调用 kmem_cache_alloc。
+// 功能：为旧式请求队列初始化 SCSI 命令：从 host 命令池取 cmd 并清零，绑定 request。
 // 名称：scsi_init_request
 // 地址：0xc0598d10
 // 组件：Linux

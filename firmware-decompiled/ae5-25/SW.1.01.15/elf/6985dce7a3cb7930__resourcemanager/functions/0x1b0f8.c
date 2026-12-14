@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0001a2c2、operator_new、FUN_0001aabe、FUN_00020bbc、FUN_00022ba0，使用字符串 "InterruptState,impossible!!!!!!! mInterruptSo…"，并访问全局量 PTR_FUN_0001accc_1_0003e420，按多分支选择处理路径。
 // 名称：FUN_0001b0f8
 // 地址：0x1b0f8
 // 组件：resourcemanager

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的写入路径（fuse_conn_abort_write），调用 fuse_ctl_file_conn_get、fuse_abort_conn、fuse_conn_put。
+// 功能：向控制文件写入中止指令：获取连接并调用 fuse_abort_conn 中止该连接，释放引用后返回已写字节数。
 // 名称：fuse_conn_abort_write
 // 地址：0xc04e81c8
 // 组件：Linux

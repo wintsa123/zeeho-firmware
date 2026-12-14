@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSCredentials::GetExpiration、Utils::DateTime::Now 的调用。
+// 功能：读取缓存凭据的 Expiration 并与当前时间加提前刷新窗口比较，判断 ECS/容器 HTTP 凭据是否临近过期。
 // 名称：ExpiresSoon
 // 地址：0x36e5dc
 // 组件：libaws-cpp-sdk-core.so

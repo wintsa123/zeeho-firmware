@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_del、put_device 的调用。
+// 功能：实现 sdio_remove_func：清理、释放相关资源或注销对象；调用 device_del、put_device，根据条件分支处理，读写参数对象字段。
 // 名称：sdio_remove_func
 // 地址：0x18820
 // 组件：mmc_core.ko

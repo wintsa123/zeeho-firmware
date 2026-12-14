@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：互斥锁可杀慢路径：先尝试原子取锁成功返回0，否则挂入等待队列循环获取，使用 schedule_preempt_disabled 睡眠；仅当 TIF_SIGPENDING 与致命信号相关任务标志同时置位时返回 -EINTR(-4)，取锁成功后检查等待队列是否只剩自己并恢复计数。
 // 名称：__mutex_lock_killable_slowpath
 // 地址：0xc06cd894
 // 组件：Linux

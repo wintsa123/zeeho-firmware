@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::string::c_str 的调用。
+// 功能：构造并发送 AssumeRoleWithWebIdentity 请求，解析 XML 响应中的临时凭据和过期时间并返回 AWSCredentials
 // 名称：GetAssumeRoleWithWebIdentityCredentials
 // 地址：0x32fff4
 // 组件：libaws-cpp-sdk-core.so

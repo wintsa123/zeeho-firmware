@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、snprintf 的调用。
+// 功能：LE 数据接收指示：把句柄与载荷格式化为十六进制 +LEDATA 文本输出，并经 mBTGattCbk 事件类型 5 上报 EVENT_GATT_DATA_IND。
 // 名称：AT_INDICATE_LE_DATA
 // 地址：0x3eb18
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OssObjectRequest::specialHeaders_abi_cxx11_、std::__cxx11::stringstream::stringstream 的调用。
+// 功能：实现 specialHeaders[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::GetObjectRequest::specialHeaders_abi_cxx11_、OssObjectRequest::specialHeaders_abi_cxx11_、std::__cxx11::stringstream::stringstream、allocator、std::__cxx11::string::string，使用字符串 "bytes="，根据条件分支处理，包含循环遍历。
 // 名称：specialHeaders[abi:cxx11]
 // 地址：0x1f30c0
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_dup、CRYPTO_zalloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OBJ_dup、CRYPTO_zalloc、OPENSSL_sk_new_null、CRYPTO_free、ASN1_OBJECT_free，使用字符串 "crypto/x509v3/pcy_data.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00163f9c
 // 地址：0x163f9c
 // 组件：libcrypto.so.1.1

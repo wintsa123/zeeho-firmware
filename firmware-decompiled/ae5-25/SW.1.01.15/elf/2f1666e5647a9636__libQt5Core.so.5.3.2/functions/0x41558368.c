@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、QString::append 的调用。
+// 功能：实现 toString：处理相关业务逻辑；调用 QIPAddressUtils::toString、memcmp、QString::append、FUN_414e775e、FUN_41557f48，使用字符串 "::"，并访问全局量 LAB_4155839c，根据条件分支处理。
 // 名称：toString
 // 地址：0x41558368
 // 组件：libQt5Core.so.5.3.2

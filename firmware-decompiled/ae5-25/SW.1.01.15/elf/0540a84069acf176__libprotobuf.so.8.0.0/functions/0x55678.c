@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。
+// 功能：实现 OnShutdown：清理、释放相关资源或注销对象；调用 google::protobuf::internal::OnShutdown、GoogleOnceInitImpl、FunctionClosure0::~FunctionClosure0、Mutex::Lock、Mutex::Unlock，操作全局量 PTR__FunctionClosure0_000becbc，根据条件分支处理，读写参数对象字段。
 // 名称：OnShutdown
 // 地址：0x55678
 // 组件：libprotobuf.so.8.0.0

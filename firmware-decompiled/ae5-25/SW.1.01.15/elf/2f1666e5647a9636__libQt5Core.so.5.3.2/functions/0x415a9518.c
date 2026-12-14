@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414dabe4、FUN_414f8bc8。
+// 功能：实现 colorData：处理相关业务逻辑；调用 QMimeData::colorData、FUN_414dabe4、FUN_414f8bc8、FUN_415a8e30、FUN_414d7bdc，使用字符串 "application/x-color"，返回处理结果。
 // 名称：colorData
 // 地址：0x415a9518
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：为地址对象安排或改期 DAD 延迟工作项；若对象即将销毁则先走 inet6_ifa_finish_destroy，再调用 mod_delayed_work_on 设置延迟。
 // 名称：addrconf_mod_dad_work
 // 地址：0xc069f76c
 // 组件：Linux

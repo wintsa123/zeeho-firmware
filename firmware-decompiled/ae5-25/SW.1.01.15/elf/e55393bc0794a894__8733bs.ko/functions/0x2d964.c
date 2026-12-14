@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_channel_set、op_class_pref_apply_regulatory 的调用。
+// 功能：实现 rtw_rfctl_chplan_init：初始化、分配或创建对象并建立所需关联；调用 init_channel_set、op_class_pref_apply_regulatory、FUN_0002d886，读写参数对象字段。
 // 名称：rtw_rfctl_chplan_init
 // 地址：0x2d964
 // 组件：8733bs.ko

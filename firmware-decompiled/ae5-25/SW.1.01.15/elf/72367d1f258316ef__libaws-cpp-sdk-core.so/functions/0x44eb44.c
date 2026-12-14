@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_http_headers_new 的调用。
+// 功能：创建 HTTP 消息基础对象：分配 0x24 字节、保存分配器并初始化引用计数，传入头集合为空时新建、否则获取其引用
 // 名称：FUN_0044eb44
 // 地址：0x44eb44
 // 组件：libaws-cpp-sdk-core.so

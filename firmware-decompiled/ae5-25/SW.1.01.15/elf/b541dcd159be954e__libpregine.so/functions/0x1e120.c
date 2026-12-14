@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _SOBJ_VOD_ReadPreProcess、strncpy 的调用。
+// 功能：实现 _SOBJ_VOD_Transfer：处理相关业务逻辑；调用 _SOBJ_VOD_ReadPreProcess、strncpy、STRM_BUF_Write、__android_log_print、read，使用字符串 "_SOBJ_VOD_Transfer"，根据条件分支处理，读写参数对象字段。
 // 名称：_SOBJ_VOD_Transfer
 // 地址：0x1e120
 // 组件：libpregine.so

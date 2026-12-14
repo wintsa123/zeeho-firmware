@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_register_handler、printk 的调用。
+// 功能：开关 SysRq 支持：通过 input_register_handler/input_unregister_handler 注册或注销 sysrq 输入处理器，并记录启用标志。
 // 名称：sysrq_toggle_support
 // 地址：0xc055a124
 // 组件：Linux

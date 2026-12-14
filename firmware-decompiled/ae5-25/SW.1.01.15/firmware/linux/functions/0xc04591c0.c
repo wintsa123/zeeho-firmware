@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：处理 cgroup.procs 写入：解析用户 pid 字符串，锁定目标 cgroup 与 percpu_rwsem，根据权限与 pid namespace 找到任务，再构造目标 css_set 并以 cgroup_attach_task 迁移。
 // 名称：__cgroup_procs_write.constprop.0
 // 地址：0xc04591c0
 // 组件：Linux

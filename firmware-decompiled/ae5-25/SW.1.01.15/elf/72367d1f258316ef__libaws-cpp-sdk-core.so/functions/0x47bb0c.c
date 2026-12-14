@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0047a1b4、FUN_004fbab4。
+// 功能：解析 X509 证书为 s2n_pkey，失败时释放中间对象并返回错误
 // 名称：FUN_0047bb0c
 // 地址：0x47bb0c
 // 组件：libaws-cpp-sdk-core.so

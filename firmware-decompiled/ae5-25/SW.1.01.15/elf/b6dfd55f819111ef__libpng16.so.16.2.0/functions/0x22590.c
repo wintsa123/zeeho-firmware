@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_set_sCAL_s、png_warning 的调用。
+// 功能：实现 png_set_sCAL：设置、写入或发送数据；调用 FUN_00015b3c、png_set_sCAL_s、png_warning，使用字符串 "Invalid sCAL height ignored"，根据条件分支处理。
 // 名称：png_set_sCAL
 // 地址：0x22590
 // 组件：libpng16.so.16.2.0

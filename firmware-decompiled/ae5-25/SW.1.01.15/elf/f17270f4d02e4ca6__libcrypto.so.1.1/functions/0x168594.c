@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、ERR_add_error_data 的调用。
+// 功能：实现 v2i_GENERAL_NAME_ex：处理相关业务逻辑；调用 ERR_put_error、FUN_00170ba8、ERR_add_error_data、a2i_GENERAL_NAME，使用字符串 "crypto/x509v3/v3_alt.c"，并访问全局量 DAT_001b3670，根据条件分支处理。
 // 名称：v2i_GENERAL_NAME_ex
 // 地址：0x168594
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取 ECDSA 私钥/密钥对象指针：param_1 为空时记录错误栈并返回 0，否则返回 *param_1。
 // 名称：FUN_0050af68
 // 地址：0x50af68
 // 组件：libaws-cpp-sdk-core.so

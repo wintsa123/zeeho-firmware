@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardBottomBar::NewTimeTxt：若时间文本项存在，将其加入场景、定位到 (929,547)、设置 Alibaba PuHuiTi 30 号字体、颜色及文本块上边距 0。
 // 名称：NewTimeTxt
 // 地址：0x4d998
 // 组件：libcfeasyconnect.so

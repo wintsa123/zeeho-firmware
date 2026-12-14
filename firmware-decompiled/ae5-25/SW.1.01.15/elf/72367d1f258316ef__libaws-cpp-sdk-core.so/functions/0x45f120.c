@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_common_library_init、aws_cal_library_init 的调用。
+// 功能：初始化 aws-c-io 库：校准时钟、注册错误信息和 TLS 静态状态
 // 名称：aws_io_library_init
 // 地址：0x45f120
 // 组件：libaws-cpp-sdk-core.so

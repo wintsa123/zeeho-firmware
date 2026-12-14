@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error 的调用。
+// 功能：实现 _gfortran_minloc1_8_i2：处理相关业务逻辑；调用 _gfortran_runtime_error、FUN_000229a8、FUN_000223fc，使用字符串 "Dim argument incorrect in MINLOC intrinsic: i…"，并访问全局量 LAB_0003afae，根据条件分支处理。
 // 名称：_gfortran_minloc1_8_i2
 // 地址：0x3ae8c
 // 组件：libgfortran.so.5.0.0

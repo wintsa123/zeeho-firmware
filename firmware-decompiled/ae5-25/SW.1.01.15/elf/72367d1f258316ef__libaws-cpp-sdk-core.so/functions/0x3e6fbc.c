@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __type___ 的调用。
+// 功能：转发日志同步函数调用：把函数指针与 LogSynchronizationData*、shared_ptr<ostream>、字符串/char*、bool 参数原样 std::forward 给 __invoke_impl。
 // 名称：__invoke<void(*)(Aws::Utils::Logging::DefaultLogSystem::LogSynchronizationData*,std::shared_ptr<std::ostream>,std::__cxx11::string_const&,bool),Aws::Utils::Logging::DefaultLogSystem::LogSynchronizationData*,std::shared_ptr<std::ofstream>,std::__cxx11::string,bool>
 // 地址：0x3e6fbc
 // 组件：libaws-cpp-sdk-core.so

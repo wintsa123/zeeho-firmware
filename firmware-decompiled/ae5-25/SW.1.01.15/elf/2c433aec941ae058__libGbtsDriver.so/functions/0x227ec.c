@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_key_read、strtol 的调用。
+// 功能：实现 config_key_read_int：查询、读取或获取所需数据；调用 config_key_read、strtol，根据条件分支处理，返回处理结果。
 // 名称：config_key_read_int
 // 地址：0x227ec
 // 组件：libGbtsDriver.so

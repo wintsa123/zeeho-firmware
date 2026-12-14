@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disassociate_ctty_part_0、proc_clear_tty 的调用。
+// 功能：无控制终端时的清理：若进程仍有控制 tty 则先 disassociate，再 proc_clear_tty 清除
 // 名称：no_tty
 // 地址：0xc055307c
 // 组件：Linux

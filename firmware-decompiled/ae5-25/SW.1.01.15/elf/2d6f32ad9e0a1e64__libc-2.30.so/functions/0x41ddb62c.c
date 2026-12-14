@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncasecmp_l 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 block、FUN_41de10d0、strlen、strncasecmp_l、strcmp，使用字符串 "%H:%M:%S"，并访问全局量 LAB_41ddcaba，按多分支选择处理路径。
 // 名称：FUN_41ddb62c
 // 地址：0x41ddb62c
 // 组件：libc-2.30.so

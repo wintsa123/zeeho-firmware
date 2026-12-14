@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_to_timespec 的调用。
+// 功能：为TPACKET帧生成时间戳：取skb时间并转timespec，按软件/硬件时间戳与精度处理。
 // 名称：tpacket_get_timestamp
 // 地址：0xc06c09c0
 // 组件：Linux

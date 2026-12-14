@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_destroy 的调用。
+// 功能：实现 core_sysdep_mutex_deinit：清理、释放相关资源或注销对象；调用 pthread_mutex_destroy、FUN_0001a44a、free，使用字符串 "destroy mutex failed "，根据条件分支处理，读写参数对象字段。
 // 名称：core_sysdep_mutex_deinit
 // 地址：0x1a7f0
 // 组件：libaiot.so

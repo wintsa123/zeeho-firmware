@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_proc_dointvec、sysrq_toggle_support 的调用。
+// 功能：处理 sysrq sysctl：调用 __do_proc_dointvec 读写值，写成功后调用 sysrq_toggle_support(1) 更新支持状态。
 // 名称：sysrq_sysctl_handler
 // 地址：0xc0423194
 // 组件：Linux

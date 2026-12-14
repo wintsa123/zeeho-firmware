@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 rtw_halmac_set_network_type：设置、写入或发送数据；按多分支选择处理路径，读写参数对象字段，使用常量 0xd3c、0x104、0x1dc，返回处理结果。
 // 名称：rtw_halmac_set_network_type
 // 地址：0xb5d48
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、strcmp 的调用。
+// 功能：按名称与 revision 查找已注册 xt target：持协议族锁遍历 target 链表，strcmp 匹配名称且 rev 相等后 try_module_get，成功返回 target 指针，否则返回 -ENOENT。
 // 名称：xt_find_target
 // 地址：0xc064d590
 // 组件：Linux

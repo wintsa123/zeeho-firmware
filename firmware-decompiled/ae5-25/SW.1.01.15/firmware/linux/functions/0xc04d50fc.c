@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：执行解压：mutex 加锁调用解压器 decompress 回调，失败时打印解压器名称和错误码，最后解锁。
 // 名称：squashfs_decompress
 // 地址：0xc04d50fc
 // 组件：Linux

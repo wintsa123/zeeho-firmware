@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach_helper 的调用。
+// 功能：QList<WifiStaInfo> 的写时复制入口：共享引用计数小于 2 直接返回，否则调用 detach_helper 复制数据。
 // 名称：detach
 // 地址：0x5187c
 // 组件：libapis.so.1.0.0

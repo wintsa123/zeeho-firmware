@@ -1,4 +1,4 @@
-// 功能：功能未能确认；帧缓冲的读取路径（fb_read），调用 __kmalloc、arm_copy_to_user，控制流仍需复核。
+// 功能：实现帧缓冲 read：校验 fb_info 与 screen_base 非空（否则 -ENODEV），非阻塞标志置位时返回 -1；若 fbops->fb_read（+0xc）存在则转交驱动回调；否则以 +0x234（0 时用 screen_size +0xd8）为上限裁剪读取长度、按 4KB 分块 __kmalloc 缓冲、调用 fbops->fb_sync(+0x3c)、mmiocpy 从显存拷贝再 arm_copy_to_user 送回用户，累计并更新 64 位 *ppos，最后 kfree 返回读取字节数或错误码（复制失败 -EFAULT，分配失败 -ENOMEM）。
 // 名称：fb_read
 // 地址：0xc054aaf8
 // 组件：Linux

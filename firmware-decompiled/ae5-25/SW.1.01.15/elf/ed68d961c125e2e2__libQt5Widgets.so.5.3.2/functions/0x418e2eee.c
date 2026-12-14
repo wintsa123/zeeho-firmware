@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBasicTimer::stop、QTimer::singleShot 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QLineEdit::event、FUN_418e0a34、QBasicTimer::stop、QTimer::singleShot、QApplication::cursorFlashTime，使用字符串 "1_q_handleWindowActivate()"，并访问全局量 LAB_418e2f10，根据条件分支处理。
 // 名称：event
 // 地址：0x418e2eee
 // 组件：libQt5Widgets.so.5.3.2

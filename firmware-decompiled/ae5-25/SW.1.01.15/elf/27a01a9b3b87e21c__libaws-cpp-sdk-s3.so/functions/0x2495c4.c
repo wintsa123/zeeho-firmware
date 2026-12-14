@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 GetBucketLocation：查询、读取或获取所需数据；调用 Aws::S3::S3Client::GetBucketLocation、Aws::Utils::Outcome<Aws::S3::Model::GetBucketLocationResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICou…
 // 名称：GetBucketLocation
 // 地址：0x2495c4
 // 组件：libaws-cpp-sdk-s3.so

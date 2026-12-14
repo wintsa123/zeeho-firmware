@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QString::fromUtf8 的调用。
+// 功能：QString 追加换行辅助：复制入参 QString 后追加一个换行符并返回新串，用于多行文本拼接。
 // 名称：FUN_00088c78
 // 地址：0x88c78
 // 组件：libsetupviews.so.1.0.0

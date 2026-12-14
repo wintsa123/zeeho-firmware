@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_phydm_switch_rf_set_8821c、phydm_set_gnt_state_8821c 的调用。
+// 功能：实现 config_phydm_set_ant_path：设置、写入或发送数据；调用 config_phydm_switch_rf_set_8821c、phydm_set_gnt_state_8821c、odm_set_bb_reg，操作全局量 LAB_000f9d3c，根据条件分支处理，读写参数对象字段。
 // 名称：config_phydm_set_ant_path
 // 地址：0xf9cb2
 // 组件：8821cs.ko

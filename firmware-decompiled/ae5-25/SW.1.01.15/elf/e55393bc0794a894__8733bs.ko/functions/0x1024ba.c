@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_bb_reg 的调用。
+// 功能：实现 _iqk_rxk_rf_setting_8733b：处理相关业务逻辑；调用 printk、odm_set_bb_reg、odm_set_rf_reg、odm_get_rf_reg、ODM_delay_ms，使用字符串 "%s%sRTW: [RF] [IQK]rxk START : Set RF Setting…"，根据条件分支处理，读写参数对象字段。
 // 名称：_iqk_rxk_rf_setting_8733b
 // 地址：0x1024ba
 // 组件：8733bs.ko

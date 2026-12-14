@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 EC_GROUP_method_of：处理相关业务逻辑；返回处理结果。
 // 名称：EC_GROUP_method_of
 // 地址：0xc95bc
 // 组件：libcrypto.so.1.1

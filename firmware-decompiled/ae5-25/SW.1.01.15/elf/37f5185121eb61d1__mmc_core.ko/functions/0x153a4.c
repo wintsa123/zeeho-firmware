@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：实现 mmc_select_card：查询、读取或获取所需数据；调用 software_udf、FUN_00015220，根据条件分支处理。
 // 名称：mmc_select_card
 // 地址：0x153a4
 // 组件：mmc_core.ko

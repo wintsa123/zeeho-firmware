@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LockSet::slot_setItem4_updata、FirstBaseWidget::SetSelectRow 的调用。
+// 功能：LockSet 元调用分派：调用类型0 时索引0 以 5 参数调 LockSet::slot_setItem4_updata，索引1 调 FirstBaseWidget::SetSelectRow(this,0)。
 // 名称：FUN_001839e0
 // 地址：0x1839e0
 // 组件：libdashclustoractivity.so

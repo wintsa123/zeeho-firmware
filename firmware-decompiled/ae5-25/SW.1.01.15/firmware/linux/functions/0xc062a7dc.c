@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：设置 RSS/流分类规则：按 ETHTOOL_SRXNFC/SRXCLS 拷贝请求并调用驱动 set_rxnfc，SRXCLS 成功后把含 cookie 的规则回写用户态。
 // 名称：ethtool_set_rxnfc
 // 地址：0xc062a7dc
 // 组件：Linux

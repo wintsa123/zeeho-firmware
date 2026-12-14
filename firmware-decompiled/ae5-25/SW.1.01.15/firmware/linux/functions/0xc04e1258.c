@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的变更路径（fuse_change_entry_timeout），调用 time_to_jiffies_part_0。
+// 功能：根据 entry_valid 更新 dentry 的过期时间：全零时把 dentry 私有数据中的超时写 0，否则换算成绝对 jiffies 写回。
 // 名称：fuse_change_entry_timeout
 // 地址：0xc04e1258
 // 组件：Linux

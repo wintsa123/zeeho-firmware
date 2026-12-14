@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now、__aeabi_ldivmod 的调用。
+// 功能：实现 getTickCount：检查条件或比较数据并返回判断结果；调用 CarbitECSDK::Util::getTickCount、std::chrono::_V2::steady_clock::now、__aeabi_ldivmod，操作全局量 DAT_000f4240，返回处理结果。
 // 名称：getTickCount
 // 地址：0x143898
 // 组件：libECSDK.so

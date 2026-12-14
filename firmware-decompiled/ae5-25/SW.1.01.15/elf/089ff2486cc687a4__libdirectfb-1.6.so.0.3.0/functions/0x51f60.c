@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_bug、fusion_skirmish_prevail 的调用。
+// 功能：实现 dfb_layer_context_reallocate_surface：处理相关业务逻辑；调用 direct_messages_bug、fusion_skirmish_prevail、dfb_surface_reconfig、dfb_surface_init_palette、direct_messages_derror，使用字符串 "dfb_layer_context_reallocate_surface"，并访问全局量 LAB_000520e0，按多分支选择处理路径。
 // 名称：dfb_layer_context_reallocate_surface
 // 地址：0x51f60
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：恢复错误处理过程中被替换的 SCSI 命令字段，包括 CDB、sense、请求和结果。
 // 名称：scsi_eh_restore_cmnd
 // 地址：0xc0596c24
 // 组件：Linux

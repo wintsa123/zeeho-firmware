@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 rtw_ethtool_get_strings：查询、读取或获取所需数据；调用 memcpy，使用字符串 "rx_packets"，根据条件分支处理。
 // 名称：rtw_ethtool_get_strings
 // 地址：0x69a9a
 // 组件：8821cs.ko

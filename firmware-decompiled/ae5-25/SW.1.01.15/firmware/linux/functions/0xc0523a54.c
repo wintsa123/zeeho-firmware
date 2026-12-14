@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、arm_copy_from_user 的调用。
+// 功能：块设备 ioctl 总入口：按命令分发 BLKRRPART、BLKFLSBUF、BLKBSZGET/SET、BLKROSET/GET、BLKPG、BLKDISCARD、BLKZEROOUT、BLKPR 等，其余转发驱动 ioctl。
 // 名称：blkdev_ioctl
 // 地址：0xc0523a54
 // 组件：Linux

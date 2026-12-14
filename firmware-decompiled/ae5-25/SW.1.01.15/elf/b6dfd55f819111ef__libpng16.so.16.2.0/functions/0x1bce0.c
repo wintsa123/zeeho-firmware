@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning 的调用。
+// 功能：实现 png_set_read_fn：查询、读取或获取所需数据；调用 png_warning，使用字符串 "Can\'t set both read_data_fn and write_data_f…"，并访问全局量 LAB_0001bc9c_1，根据条件分支处理。
 // 名称：png_set_read_fn
 // 地址：0x1bce0
 // 组件：libpng16.so.16.2.0

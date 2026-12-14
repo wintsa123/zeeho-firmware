@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_handler_destroy、aws_mem_release 的调用。
+// 功能：销毁通道槽位：存在处理程序时调用 destroy 回调后释放槽位
 // 名称：FUN_00452df0
 // 地址：0x452df0
 // 组件：libaws-cpp-sdk-core.so

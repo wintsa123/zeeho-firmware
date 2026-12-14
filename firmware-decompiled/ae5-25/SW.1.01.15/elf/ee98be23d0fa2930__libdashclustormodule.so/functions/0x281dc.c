@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::deref、QString 的调用。
+// 功能：QSharedPointer 自定义 deleter：释放被管理的 QStringList，引用归零时逐个析构 QString 元素并释放 QList 数据块。
 // 名称：deleter
 // 地址：0x281dc
 // 组件：libdashclustormodule.so

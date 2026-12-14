@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0039fc3a、FUN_003a1560。
+// 功能：EndpointParameter 只读查找：构造临时 string 后调用 3a1560 遍历 vector 并应用谓词 3a2a3e。
 // 名称：FUN_0039fc5a
 // 地址：0x39fc5a
 // 组件：libaws-cpp-sdk-core.so

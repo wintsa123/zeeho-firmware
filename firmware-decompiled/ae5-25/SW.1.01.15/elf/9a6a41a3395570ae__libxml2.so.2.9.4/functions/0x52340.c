@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCanonicPath、__xmlSimpleError 的调用。
+// 功能：实现 xmlLoadExternalEntity：查询、读取或获取所需数据；调用 FUN_0005054c、xmlCanonicPath、__xmlSimpleError，使用字符串 "building canonical path "，并访问全局量 DAT_000f6598，根据条件分支处理。
 // 名称：xmlLoadExternalEntity
 // 地址：0x52340
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_delete、call_rcu_sched 的调用。
+// 功能：销毁 io_context 的 icq：从 ioc 的 radix tree 删除队列对应项、解除队列链表关联，调用 icq exit 回调并通过 RCU 释放对象。
 // 名称：ioc_destroy_icq
 // 地址：0xc051e0ec
 // 组件：Linux

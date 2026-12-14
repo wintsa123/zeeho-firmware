@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放帧缓冲结构：指针为空直接返回；先 kfree fb_info->apertures（+0x248）释放孔洞区间表，再 kfree fb_info 本身。
 // 名称：framebuffer_release
 // 地址：0xc054bdec
 // 组件：Linux

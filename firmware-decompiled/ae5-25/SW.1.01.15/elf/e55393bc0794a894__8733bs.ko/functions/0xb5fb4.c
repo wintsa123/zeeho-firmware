@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 rtw_halmac_set_rts_full_bw：设置、写入或发送数据；读写参数对象字段，使用常量 0xd3c、0x104、0x1b0，返回处理结果。
 // 名称：rtw_halmac_set_rts_full_bw
 // 地址：0xb5fb4
 // 组件：8733bs.ko

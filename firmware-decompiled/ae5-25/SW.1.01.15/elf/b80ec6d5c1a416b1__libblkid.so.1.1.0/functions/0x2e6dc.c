@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 localtime_r、gmtime_r 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 localtime_r、gmtime_r、dcgettext、warnx、FUN_0002e57c，使用字符串 "time %ld is out of range."，根据条件分支处理，返回处理结果。
 // 名称：FUN_0002e6dc
 // 地址：0x2e6dc
 // 组件：libblkid.so.1.1.0

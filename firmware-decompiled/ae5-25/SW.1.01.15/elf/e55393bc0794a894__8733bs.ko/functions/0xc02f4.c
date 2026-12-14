@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_download_fw 的调用。
+// 功能：实现 download_firmware_87xx：处理相关业务逻辑；调用 FUN_000c0274、FUN_000c02b2、rtw_download_fw，使用字符串 "[TRACE]%s ===> "，并访问全局量 LAB_000c0566，根据条件分支处理。
 // 名称：download_firmware_87xx
 // 地址：0xc02f4
 // 组件：8733bs.ko

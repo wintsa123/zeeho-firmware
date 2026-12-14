@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_name_uncompress 的调用。
+// 功能：实现 __dn_expand：处理相关业务逻辑；调用 ns_name_uncompress，根据条件分支处理，读写参数对象字段。
 // 名称：__dn_expand
 // 地址：0x124c0
 // 组件：libresolv-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 char_for_nibble 的调用。
+// 功能：把6字节蓝牙地址按逆序格式化为12位十六进制字符串。
 // 名称：bd_addr_reverse_to_str
 // 地址：0x54994
 // 组件：libbt-ipc.so

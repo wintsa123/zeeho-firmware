@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：构造临时 std::allocator<DefaultMonitoringFactory>，经 allocate_shared 在给定 shared_ptr 存储中创建 DefaultMonitoringFactory 的引用计数对象。
 // 名称：MakeShared<Aws::Monitoring::DefaultMonitoringFactory>
 // 地址：0x33b256
 // 组件：libaws-cpp-sdk-core.so

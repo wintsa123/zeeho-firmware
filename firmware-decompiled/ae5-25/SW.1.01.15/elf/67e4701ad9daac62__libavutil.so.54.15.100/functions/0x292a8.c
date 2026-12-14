@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：实现 av_opt_show2：处理相关业务逻辑；调用 av_log、FUN_00028c9c，使用字符串 "%s AVOptions: "，根据条件分支处理。
 // 名称：av_opt_show2
 // 地址：0x292a8
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetupBongiovi::exitSig、QObject::deleteLater 的调用。
+// 功能：SetupBongiovi 合并槽/信号分发（编译器内联副本）：处理返回（exitSig+deleteLater 或刷新两个模型标签/控件并清状态位）、pressOutput/clickOutput 变色、clickDspBtn/dspStateChange（setDpsState+exeDpsSetting）、clickedItem、stereoChange、updateLabel/volumeChange（AudioControl::setDpsUserGain+保存设置）等。
 // 名称：FUN_000a6cdc
 // 地址：0xa6cdc
 // 组件：libsetupviews.so.1.0.0

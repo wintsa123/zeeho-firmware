@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的释放路径（scsi_disk_release），调用 ida_remove、blk_mq_freeze_queue、blk_mq_unfreeze_queue。
+// 功能：释放 scsi_disk：归还磁盘号 ida，冻结/解冻请求队列以同步，断开主机的 scsi_disk 指针，释放磁盘、设备与结构体内存。
 // 名称：scsi_disk_release
 // 地址：0xc059f944
 // 组件：Linux

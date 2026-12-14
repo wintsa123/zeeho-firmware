@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414d5462、FUN_414de02c。
+// 功能：实现 value：处理相关业务逻辑；调用 QProcessEnvironment::value、FUN_414d5462、FUN_414de02c、FUN_4155ce50、FUN_4155cf08，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：value
 // 地址：0x4155b71e
 // 组件：libQt5Core.so.5.3.2

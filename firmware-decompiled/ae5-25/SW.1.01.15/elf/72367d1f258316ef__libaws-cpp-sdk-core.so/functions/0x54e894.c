@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_array_list_deep_clean_up、aws_mem_release 的调用。
+// 功能：清理端点规则头部/属性数组：逐元素释放后清理列表；入参 param_1，返回无返回值。
 // 名称：FUN_0054e894
 // 地址：0x54e894
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_trip2_average_power_consum：小计 2 平均电耗显示槽；param 为 0 显示 "0.0"，否则 param×0.1，配置字字节 10 为 0x1b 时上限 20000.0，经 vtable+0x1d0 更新。
 // 名称：slots_trip2_average_power_consum
 // 地址：0x103668
 // 组件：libdashclustoractivity.so

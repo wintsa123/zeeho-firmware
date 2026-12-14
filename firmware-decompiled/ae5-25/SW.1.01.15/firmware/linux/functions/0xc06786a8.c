@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec、rt_cache_flush 的调用。
+// 功能：IPv4 sysctl 整型项写入回调：调用 proc_dointvec 写入值，若产生写入且新旧值不同则调用 rt_cache_flush 刷新路由缓存。
 // 名称：ipv4_doint_and_flush
 // 地址：0xc06786a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 会话恢复：编码 TLS 1.3 密钥材料过期时间戳；先检查 param_1、param_5 是否为空；主要调用 CONCAT44、FUN_004851b4；返回计算结果或状态码。
 // 名称：FUN_004cd7fc
 // 地址：0x4cd7fc
 // 组件：libaws-cpp-sdk-core.so

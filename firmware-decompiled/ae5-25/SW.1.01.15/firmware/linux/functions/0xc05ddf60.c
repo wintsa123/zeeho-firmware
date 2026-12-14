@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__dev_kfree_skb_any 的调用。
+// 功能：USB Ethernet 发送完成回调：按请求状态更新 netdev 统计（成功累加 tx_bytes，失败累加 tx_errors 并打印），累加 tx_packets；关中断把请求挂回空闲请求链表，__dev_kfree_skb_any 释放发送 skb，netif_tx_wake_queue 唤醒网络栈发送队列。
 // 名称：tx_complete
 // 地址：0xc05ddf60
 // 组件：Linux

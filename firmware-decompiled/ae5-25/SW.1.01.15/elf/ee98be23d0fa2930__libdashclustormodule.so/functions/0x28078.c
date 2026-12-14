@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromUtf8、QString 的调用。
+// 功能：QDebug 输出 C 字符串：先转成 QString 再写入文本流。
 // 名称：operator<<
 // 地址：0x28078
 // 组件：libdashclustormodule.so

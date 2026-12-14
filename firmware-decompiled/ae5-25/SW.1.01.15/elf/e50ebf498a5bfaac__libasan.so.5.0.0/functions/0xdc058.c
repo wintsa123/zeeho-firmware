@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用内存屏障的操作。
+// 功能：实现 __sanitizer_finish_switch_fiber：处理相关业务逻辑；调用 FUN_000d6180、FUN_000e6f10、FUN_000ed68c、FUN_0003c8e0、DataMemoryBarrier，使用字符串 "__asan_finish_switch_fiber called from unknow…"，并访问全局量 DAT_00189984，根据条件分支处理。
 // 名称：__sanitizer_finish_switch_fiber
 // 地址：0xdc058
 // 组件：libasan.so.5.0.0

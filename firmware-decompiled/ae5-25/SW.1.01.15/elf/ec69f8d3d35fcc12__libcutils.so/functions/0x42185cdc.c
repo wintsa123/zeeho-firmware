@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __futex_wait 的调用。
+// 功能：实现 __system_property_wait_any：执行同步、等待或加解锁操作；调用 __futex_wait，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：__system_property_wait_any
 // 地址：0x42185cdc
 // 组件：libcutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、mnt_want_write 的调用。
+// 功能：按路径删除 xattr：user_path_at_empty 解析路径，mnt_want_write 取得写许可后调用 removexattr，遇 -ENOENT 且未带 LOOKUP_REVAL 时加标志重试一次
 // 名称：path_removexattr
 // 地址：0xc04a8ef0
 // 组件：Linux

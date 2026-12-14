@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 computeControlPointRect：处理相关业务逻辑；调用 QPainterPath::computeControlPointRect，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：computeControlPointRect
 // 地址：0x41b90262
 // 组件：libQt5Gui.so.5.3.2

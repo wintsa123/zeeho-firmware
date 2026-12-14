@@ -9,7 +9,7 @@
     "external": 11,
     "entries": 31,
     "functions": 20,
-    "unconfirmed": 5,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -157,9 +157,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x105d4.c",
-      "sha256": "8ca6d684a412b50e8e1b34942725fe679effb311b5149d115283fb92a53f3c06",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f89211646472283171c51b593ad6d4efd332d47bbaec09ee2f4ce7eca566e15",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、tslib_parse_vars、free；操作全局量 PTR_FUN_0001079c_1_00020ed4、DAT_00020ee0；根据条件分支处理"
     },
     {
       "address": "0x10624",
@@ -167,9 +168,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10624.c",
-      "sha256": "bb79709daa56bf579f31ef7e444de8baa2a89526ece24b236896e8160eda3132",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82a85b6ca41f3c002106902fb26fbdd6f0dd6559faece2f9a245040acda7110a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1064c",
@@ -177,9 +179,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1064c.c",
-      "sha256": "9d528571c19c71140b0311bd680c789176b1f67f3668c3091dd9a269ba4819ba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dbfb902fb6e56903fec06a554990a2e45b5d694d41829f2600804724204b934e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __errno_location、strtoul；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x10690",
@@ -187,9 +190,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10690.c",
-      "sha256": "34deda4e5b28162580130a812f7778dec65ba5af2b5a8b825cfa39dd4b1fd9bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a4b40202ed13a8db91821fb3af9e2195bc823ee1ca879e9ef2e4e2a60d3d5b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 calloc、free；操作全局量 LAB_0001077e、LAB_000106a8；根据条件分支处理"
     },
     {
       "address": "0x1079c",
@@ -197,9 +201,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1079c.c",
-      "sha256": "e6887b04744d819dbac5301d4a1cddb55fd0915a5c7da9cedd42e2f709a889c0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9966f635384b39d53c5f73a0fcb0887e1a07e72af067c77ff302546704785419",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memmove；操作全局量 DAT_00021054、DAT_00021050；根据条件分支处理"
     },
     {
       "address": "0x10838",

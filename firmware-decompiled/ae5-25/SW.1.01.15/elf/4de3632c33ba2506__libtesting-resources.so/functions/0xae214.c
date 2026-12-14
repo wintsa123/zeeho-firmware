@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、__aeabi_l2d 的调用。
+// 功能：将毫秒数转换为以秒为单位、保留三位小数的 "%.3fs" 文本。
 // 名称：FormatTimeInMillisAsSeconds[abi:cxx11]
 // 地址：0xae214
 // 组件：libtesting-resources.so

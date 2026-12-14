@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBasicTimer::stop 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4186e0ca、FUN_4186e0e4、QBasicTimer::stop、FUN_418ddac8，操作全局量 PTR_FUN_41917874_1_41a2c284、PTR_FUN_41906cb4_1_41a2c09c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41917874
 // 地址：0x41917874
 // 组件：libQt5Widgets.so.5.3.2

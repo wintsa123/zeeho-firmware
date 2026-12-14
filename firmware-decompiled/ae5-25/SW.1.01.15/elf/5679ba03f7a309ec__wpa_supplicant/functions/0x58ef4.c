@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000564c4、FUN_00058ba4、memcmp、FUN_00054846、FUN_000257a0，使用字符串 "Found GO Negotiation peer - try to start GO n…"，并访问全局量 LAB_00056478_1，根据条件分支处理。
 // 名称：FUN_00058ef4
 // 地址：0x58ef4
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：返回消息底层字节缓冲：断言消息指针非空后返回其 aws_byte_buf 成员。
 // 名称：aws_event_stream_message_buffer
 // 地址：0x403a68
 // 组件：libaws-cpp-sdk-core.so

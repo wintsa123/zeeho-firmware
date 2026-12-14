@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 BTPhonebookParser_getParserBuf：查询、读取或获取所需数据；操作全局量 DAT_0006ba48、DAT_0006ba4c，根据条件分支处理，返回处理结果。
 // 名称：BTPhonebookParser_getParserBuf
 // 地址：0x3e000
 // 组件：libbluetooth_service.so

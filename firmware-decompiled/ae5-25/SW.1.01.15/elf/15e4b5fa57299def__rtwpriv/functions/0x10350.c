@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、VectorUnsignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ABS、FUN_000101ca、FUN_00011596、VectorUnsignedToFloat、VectorSignedToFloat，使用字符串 "Infinity"，并访问全局量 LAB_000103b6，按多分支选择处理路径。
 // 名称：FUN_00010350
 // 地址：0x10350
 // 组件：rtwpriv

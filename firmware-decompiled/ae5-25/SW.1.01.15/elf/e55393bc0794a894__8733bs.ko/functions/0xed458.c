@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_nbi_reset_jgr3、phydm_nbi_enable_jgr3 的调用。
+// 功能：实现 phydm_nbi_setting_jgr3：处理相关业务逻辑；调用 phydm_nbi_reset_jgr3、phydm_nbi_enable_jgr3、printk、phydm_find_fc、phydm_find_intf_distance_jgr3，使用字符串 "Don\'t care"，并访问全局量 LAB_000ed4e4，根据条件分支处理。
 // 名称：phydm_nbi_setting_jgr3
 // 地址：0xed458
 // 组件：8733bs.ko

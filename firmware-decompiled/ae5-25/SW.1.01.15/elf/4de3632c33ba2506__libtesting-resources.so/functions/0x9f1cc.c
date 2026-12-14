@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：UniversalTersePrinter<unsigned long long>::Print：把无符号长整型值交给 UniversalPrint 输出到流。
 // 名称：Print
 // 地址：0x9f1cc
 // 组件：libtesting-resources.so

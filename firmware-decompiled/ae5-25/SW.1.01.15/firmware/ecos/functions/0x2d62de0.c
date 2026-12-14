@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d528fe、FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d528fe、FUN_ram_02e6869e、FUN_ram_02d5591c、FUN_ram_02d55c1e、FUN_ram_02d55c50，使用字符串 "[SS] WARNING!!!! pPGC is NULL. "，并访问全局量 LAB_ram_02d62f92，根据条件分支处理。
 // 名称：FUN_ram_02d62de0
 // 地址：0x2d62de0
 // 组件：eCos

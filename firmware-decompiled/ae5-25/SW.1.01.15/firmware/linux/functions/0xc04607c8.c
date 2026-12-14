@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 context_tracking_exit_part_0 的调用。
+// 功能：context tracking 退出的快速路径：仅当 CPU 已开启 context tracking（preempt_count/flags 位检查）时调用中间层退出。
 // 名称：context_tracking_exit
 // 地址：0xc04607c8
 // 组件：Linux

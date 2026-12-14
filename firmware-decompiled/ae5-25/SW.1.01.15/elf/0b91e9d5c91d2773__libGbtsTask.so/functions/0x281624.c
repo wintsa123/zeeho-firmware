@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_get_reg_server_chan 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 rfc_get_reg_server_chan、__stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00281624
 // 地址：0x281624
 // 组件：libGbtsTask.so

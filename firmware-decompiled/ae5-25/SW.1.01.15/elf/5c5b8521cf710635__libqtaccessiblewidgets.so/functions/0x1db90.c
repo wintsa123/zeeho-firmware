@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QComboBox::view、QAccessible::queryAccessibleInterface 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001db66、QComboBox::view、QAccessible::queryAccessibleInterface、QComboBox::isEditable、QComboBox::lineEdit，操作全局量 LAB_0001db9e，根据条件分支处理，返回处理结果。
 // 名称：FUN_0001db90
 // 地址：0x1db90
 // 组件：libqtaccessiblewidgets.so

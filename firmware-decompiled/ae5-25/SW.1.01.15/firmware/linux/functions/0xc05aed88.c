@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：大页 Hamming ECC 布局回调：根据 Hamming 布局选项确定 ECC 字节在 OOB 中的位置与长度。
 // 名称：nand_ooblayout_ecc_lp_hamming
 // 地址：0xc05aed88
 // 组件：Linux

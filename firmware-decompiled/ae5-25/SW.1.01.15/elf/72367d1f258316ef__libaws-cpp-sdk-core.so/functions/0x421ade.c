@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：原子 fetch-and-sub：通过独占存取循环读取 *param_1，减去 param_2 后写回，返回旧值。
 // 名称：FUN_00421ade
 // 地址：0x421ade
 // 组件：libaws-cpp-sdk-core.so

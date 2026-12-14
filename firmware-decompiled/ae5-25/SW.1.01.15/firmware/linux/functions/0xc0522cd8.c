@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的归还路径（blk_mq_put_tag），调用 sbitmap_queue_clear、software_udf。
+// 功能：归还 mq 标签：调用 sbitmap_queue_clear 清除标签位并唤醒等待者；越界或非法 tag 触发 software_udf。
 // 名称：blk_mq_put_tag
 // 地址：0xc0522cd8
 // 组件：Linux

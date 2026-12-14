@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：终止策略：递减引用，归零时删除定时器、清空排队 skb 并销毁策略对象。
 // 名称：xfrm_policy_kill
 // 地址：0xc068ae2c
 // 组件：Linux

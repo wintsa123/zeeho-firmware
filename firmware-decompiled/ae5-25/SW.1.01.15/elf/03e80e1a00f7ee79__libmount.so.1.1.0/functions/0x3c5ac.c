@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、socket 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、socket、dcgettext、warnx、setsockopt，使用字符串 "cannot open UNIX socket"，并访问全局量 DAT_000470fc，根据条件分支处理。
 // 名称：FUN_0003c5ac
 // 地址：0x3c5ac
 // 组件：libmount.so.1.1.0

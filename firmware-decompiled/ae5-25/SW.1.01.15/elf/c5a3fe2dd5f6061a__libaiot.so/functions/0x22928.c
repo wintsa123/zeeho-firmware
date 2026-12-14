@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_free 的调用。
+// 功能：实现 mbedtls_rsa_free：清理、释放相关资源或注销对象；调用 mbedtls_mpi_free，读写参数对象字段。
 // 名称：mbedtls_rsa_free
 // 地址：0x22928
 // 组件：libaiot.so

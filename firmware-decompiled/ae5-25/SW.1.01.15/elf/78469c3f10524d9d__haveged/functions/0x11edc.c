@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 havege_status_dump 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 havege_status_dump、FUN_00011e78，使用字符串 "%s "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00011edc
 // 地址：0x11edc
 // 组件：haveged

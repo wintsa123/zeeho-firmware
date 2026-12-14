@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 strlen、__assert_fail、strncmp、strdup、strndup，使用字符串 "strlen (what) == 6"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00018ec0
 // 地址：0x18ec0
 // 组件：libnsl-2.30.so

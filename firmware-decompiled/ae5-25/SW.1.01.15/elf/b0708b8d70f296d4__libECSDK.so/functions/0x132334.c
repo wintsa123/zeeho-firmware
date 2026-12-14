@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isalnum、sprintf 的调用。
+// 功能：实现 encodeURL：转换、编码或序列化数据；调用 CarbitECSDK::NetworkLicense::encodeURL、isalnum、sprintf、strlen、std::__throw_length_error，使用字符串 "%%%02X"，并访问全局量 LAB_001323c0，根据条件分支处理。
 // 名称：encodeURL
 // 地址：0x132334
 // 组件：libECSDK.so

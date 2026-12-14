@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SignalEvent::wait 的调用。
+// 功能：实现 waitEventHandle：解析输入并执行相应处理流程；调用 CarbitECSDK::AEvent::waitEventHandle、SignalEvent::wait，返回处理结果。
 // 名称：waitEventHandle
 // 地址：0x187a30
 // 组件：libECSDK.so

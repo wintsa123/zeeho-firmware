@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unlink_anon_vmas、unlink_file_vma 的调用。
+// 功能：释放 VMA 区间的页表：遍历 VMA 链并 unlink 匿名/文件反向映射，普通 VMA 先 unmap_vmas 后 free_pgd_range，hugepage 走 hugetlb_free_pgd_range，floor/ceiling 保留相邻共享页表。
 // 名称：free_pgtables
 // 地址：0xc047a530
 // 组件：Linux

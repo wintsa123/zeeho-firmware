@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_init_sema、_rtw_init_queue 的调用。
+// 功能：实现 _rtw_init_cmd_priv：初始化、分配或创建对象并建立所需关联；调用 _rtw_init_sema、_rtw_init_queue、_rtw_zmalloc、_rtw_mutex_init，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_rtw_init_cmd_priv
 // 地址：0x1017c
 // 组件：8733bs.ko

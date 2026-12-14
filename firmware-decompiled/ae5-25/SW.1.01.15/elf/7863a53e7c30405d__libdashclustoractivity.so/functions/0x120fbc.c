@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Music::SingleDownClick：记录调试日志后调用 slot_btMusicNext 触发下一曲。
 // 名称：SingleDownClick
 // 地址：0x120fbc
 // 组件：libdashclustoractivity.so

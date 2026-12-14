@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_dict_get_item、plist_get_string_val 的调用。
+// 功能：实现 instproxy_status_get_error：输出日志或调试信息；调用 plist_dict_get_item、plist_get_string_val、plist_get_uint_val、strcmp，使用字符串 "Error"，根据条件分支处理，读写参数对象字段。
 // 名称：instproxy_status_get_error
 // 地址：0x191e4
 // 组件：libimobiledevice.so

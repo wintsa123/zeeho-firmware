@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inetdev_by_index、mmioset 的调用。
+// 功能：组播操作中定位目标网络设备：按用户指定index取inetdev，或按组地址经路由查询找到输出设备（含路由失败返回）。
 // 名称：ip_mc_find_dev.constprop.0
 // 地址：0xc067bea4
 // 组件：Linux

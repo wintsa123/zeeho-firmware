@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_string、plist_dict_set_item 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000119a0、plist_new_string、plist_dict_set_item、plist_copy、FUN_00011b10，使用字符串 "PairRecordID"，根据条件分支处理。
 // 名称：FUN_00012144
 // 地址：0x12144
 // 组件：libusbmuxd.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 present_and_same_family_part_0、xfrm_state_alloc 的调用。
+// 功能：处理 SADB_ADD/SADB_UPDSA：校验地址与密钥扩展存在同族、satype 合法；xfrm_state_alloc 分配状态，按 satype 设置协议/模式/家族，提取 SPI、reqid、重放窗口、地址、生命周期，按算法名取 aalg/ealg/calg 并 copy 密钥，xfrm_init_state 初始化后调用 xfrm_state_add 或 xfrm_state_update 插入/更新，km_state_notify 通知；失败清理并销毁，返回错误码或0。
 // 名称：pfkey_add
 // 地址：0xc06c7938
 // 组件：Linux

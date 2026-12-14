@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toUpper、count 的调用。
+// 功能：实现 indexOf：处理相关业务逻辑；调用 QSqlRecord::indexOf、QString::toUpper、count、QSqlField::name、FUN_0001f4a6，操作全局量 LAB_0002162c，根据条件分支处理，包含循环遍历。
 // 名称：indexOf
 // 地址：0x215ca
 // 组件：libQt5Sql.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、QWidget::show 的调用。
+// 功能：SetupEqView::isDislableShow(bool,int)：按模式参数隐藏或显示指定控件，模式 0 时隐藏两个控件。
 // 名称：isDislableShow
 // 地址：0x77224
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString 的调用。
+// 功能：构造两个 QString 的结构体：用两个 C 字符串参数分别初始化 param_1+0 与 param_1+4 的 QString 并返回 param_1。
 // 名称：FUN_00175980
 // 地址：0x175980
 // 组件：libdashclustoractivity.so

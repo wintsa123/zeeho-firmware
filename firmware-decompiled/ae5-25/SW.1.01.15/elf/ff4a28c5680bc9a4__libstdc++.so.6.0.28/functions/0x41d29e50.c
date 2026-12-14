@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_rwlock_wrlock、__pool_resource::allocate 的调用。
+// 功能：实现 do_allocate：初始化、分配或创建对象并建立所需关联；调用 std::pmr::synchronized_pool_resource::do_allocate、pthread_rwlock_wrlock、__pool_resource::allocate、pthread_rwlock_unlock、__throw_system_error，操作全局量 LAB_41d2a452、DAT_41d41b38，根据条件分支处理，包含循环遍历。
 // 名称：do_allocate
 // 地址：0x41d29e50
 // 组件：libstdc++.so.6.0.28

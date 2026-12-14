@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、at 的调用。
+// 功能：ipc_set_dataToMCU：取 Api_VeData 的油量字节与本对象摄像头开关，组装4字节下行报文经 mcucom_tx_DownLinkData 发送。
 // 名称：ipc_set_dataToMCU
 // 地址：0x18cf8
 // 组件：libnipcmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::getInstance、MCUCOMModule::mcucom_set_Tbox_update_complate 的调用。
+// 功能：OTA 开始升级槽函数：通知 MCUCOMModule 置位 T-Box 升级完成标志。
 // 名称：slots_startUpgrade
 // 地址：0x171a8
 // 组件：libotamodule.so

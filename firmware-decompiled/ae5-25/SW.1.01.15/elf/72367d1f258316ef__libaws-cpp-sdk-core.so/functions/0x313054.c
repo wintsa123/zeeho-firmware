@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string 的调用。
+// 功能：默认实现返回空字符串，表示请求未指定校验算法名
 // 名称：GetChecksumAlgorithmName[abi:cxx11]
 // 地址：0x313054
 // 组件：libaws-cpp-sdk-core.so

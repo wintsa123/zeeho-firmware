@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__local_bh_enable_ip 的调用。
+// 功能：IPv4 组播输出：若发送回环则克隆报文经 dev_loopback_xmit 本地回送，否则按组播路由与设备进入 ip_finish_output。
 // 名称：ip_mc_output
 // 地址：0xc0656a94
 // 组件：Linux

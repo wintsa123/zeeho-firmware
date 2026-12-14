@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ParseField 的调用。
+// 功能：实现 ParseFieldMaybeLazily：解析输入并执行相应处理流程；调用 google::protobuf::internal::ExtensionSet::ParseFieldMaybeLazily、ParseField，返回处理结果。
 // 名称：ParseFieldMaybeLazily
 // 地址：0x8377c
 // 组件：libprotobuf.so.8.0.0

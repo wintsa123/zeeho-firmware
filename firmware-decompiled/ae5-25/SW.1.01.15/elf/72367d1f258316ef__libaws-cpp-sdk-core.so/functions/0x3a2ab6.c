@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0038452c。
+// 功能：EndpointParameter 可变迭代器解引用后调用 38452c 谓词，比较元素与给定键值。
 // 名称：FUN_003a2ab6
 // 地址：0x3a2ab6
 // 组件：libaws-cpp-sdk-core.so

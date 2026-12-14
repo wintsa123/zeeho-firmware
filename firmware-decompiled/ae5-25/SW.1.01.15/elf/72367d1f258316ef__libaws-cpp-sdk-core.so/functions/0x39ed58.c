@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 Aws::Endpoint::BuiltInParameters::SetParameter。
+// 功能：EndpointParameter 查找外壳之二：构造临时 EndpointParameter，经 39fca2/39fd00 以谓词 3a2a66 在可变列表中查找后清理。
 // 名称：FUN_0039ed58
 // 地址：0x39ed58
 // 组件：libaws-cpp-sdk-core.so

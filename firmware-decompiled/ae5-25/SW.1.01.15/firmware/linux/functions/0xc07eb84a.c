@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、printk 的调用。
+// 功能：探测早期平台设备：遍历早期设备列表并按类名/id 用 platform_match 判断与驱动的匹配，生成 printf 名（%s.%d）并在 slab 可用时执行 probe，输出错误信息。
 // 名称：early_platform_driver_probe
 // 地址：0xc07eb84a
 // 组件：Linux

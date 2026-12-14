@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HierarchicalStateMachine::StateMachine::sendMessage 的调用。
+// 功能：向 ECManagerService 的状态机发送 what=0 的消息（Startup 动作处理的一部分）。
 // 名称：FUN_00012f06
 // 地址：0x12f06
 // 组件：ec_manager_service

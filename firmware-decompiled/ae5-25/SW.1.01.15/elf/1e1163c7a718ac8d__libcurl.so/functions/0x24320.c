@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 curl_global_sslset：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、sched_yield、FUN_00056ed8，操作全局量 DAT_00076dc0，根据条件分支处理，包含循环遍历。
 // 名称：curl_global_sslset
 // 地址：0x24320
 // 组件：libcurl.so

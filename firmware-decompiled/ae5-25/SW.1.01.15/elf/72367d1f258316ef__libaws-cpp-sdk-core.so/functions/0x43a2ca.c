@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hpack_decoder_clean_up、aws_byte_buf_clean_up 的调用。
+// 功能：销毁 HTTP/2 解码器：清理数组列表与 HPACK 解码器，释放字符串与临时缓冲，清理输出字节缓冲和配置字段，最后释放主结构内存
 // 名称：aws_h2_decoder_destroy
 // 地址：0x43a2ca
 // 组件：libaws-cpp-sdk-core.so

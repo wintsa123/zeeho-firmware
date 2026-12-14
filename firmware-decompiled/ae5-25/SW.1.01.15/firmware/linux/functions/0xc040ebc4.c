@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：按寄存器名查偏移：遍历寄存器名/偏移表 strcmp，命中返回偏移，未命中返回 -EINVAL
 // 名称：regs_query_register_offset
 // 地址：0xc040ebc4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、RfcommFilterEventHandler::getInstance 的调用。
+// 功能：实现 btRfcommMgr_unbondCallBack：处理相关业务逻辑；调用 spbt::BlueTooth::btRfcommMgr_unbondCallBack、__android_log_print、RfcommFilterEventHandler::getInstance、RfcommFilterEventHandler::btRfcommMgr_unbondCallBack，使用字符串 "BlueToothImpl"，返回处理结果。
 // 名称：btRfcommMgr_unbondCallBack
 // 地址：0x3c3a0
 // 组件：libbluetooth_service.so

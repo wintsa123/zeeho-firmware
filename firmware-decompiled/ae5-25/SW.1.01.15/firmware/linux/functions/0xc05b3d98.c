@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spi_nand_wait_dev_idle、spi_nand_reset 的调用。
+// 功能：自动探测 SPI NAND 可用时钟时序：先确认设备空闲，遍历时钟分频值发送 READID 并比对期望 ID，匹配后记录分频并输出调整结果。
 // 名称：spi_nand_timing_adjust
 // 地址：0xc05b3d98
 // 组件：Linux

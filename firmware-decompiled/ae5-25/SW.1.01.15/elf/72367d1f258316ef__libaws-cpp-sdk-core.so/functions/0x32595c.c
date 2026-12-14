@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __normal_iterator 的调用。
+// 功能：返回 __normal_iterator<std::string*> 前进 n 个元素后的迭代器
 // 名称：operator+
 // 地址：0x32595c
 // 组件：libaws-cpp-sdk-core.so

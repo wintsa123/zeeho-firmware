@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_get、net_rx_queue_update_kobjects_part_0 的调用。
+// 功能：注销网络设备的 kobject：持有设备 kobject 引用，移除全部 RX/TX 队列 kobject（旧数量→0），注销 queues kset，关闭内存分配无 IO 限制并 device_del 移除设备。
 // 名称：netdev_unregister_kobject
 // 地址：0xc063b974
 // 组件：Linux

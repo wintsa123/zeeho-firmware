@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、task_active_pid_ns 的调用。
+// 功能：子进程退出时通知父进程：校验任务状态，按跟踪关系和退出码决定发送 SIGCHLD 或继续通知调试器，填充 siginfo 与累计 cputime，调用 __send_signal_constprop_0 并唤醒父进程。
 // 名称：do_notify_parent
 // 地址：0xc042651c
 // 组件：Linux

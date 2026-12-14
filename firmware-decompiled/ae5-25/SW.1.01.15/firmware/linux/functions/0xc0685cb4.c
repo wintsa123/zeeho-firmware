@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc 的调用。
+// 功能：为ESP加密/解密分配临时缓冲区（含IV/ESP头/tail/认证数据），返回__kmalloc指针。
 // 名称：esp_alloc_tmp
 // 地址：0xc0685cb4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Crt::JsonView::JsonView 的调用。
+// 功能：JSON 数组遍历回调：把参数中的 aws_json_value* 包装成 JsonView 并 emplace_back 到 JsonView 向量，返回 0 继续遍历。
 // 名称：FUN_003e9c1c
 // 地址：0x3e9c1c
 // 组件：libaws-cpp-sdk-core.so

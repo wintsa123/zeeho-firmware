@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_cancel、FLOW_Choke 的调用。
+// 功能：实现 CID_FsmConfigOk：处理相关业务逻辑；调用 timer_cancel、FUN_002723f8、FLOW_Choke、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CID_FsmConfigOk
 // 地址：0x273564
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_easy_cleanup、Utils::Logging::GetLogSystem 的调用。
+// 功能：对 curl 句柄调用 curl_easy_cleanup 销毁并记录日志
 // 名称：DestroyCurlHandle
 // 地址：0x326f48
 // 组件：libaws-cpp-sdk-core.so

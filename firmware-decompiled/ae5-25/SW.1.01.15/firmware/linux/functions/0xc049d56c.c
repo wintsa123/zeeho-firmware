@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：把新分配的 fasync_struct 插入 file 的 fasync 队列：写 fa->magic=FASYNC_MAGIC，关中断下链入 f_async_queue，若队列原先为空则设置 FASYNC_QUEUED 位；被占用时返回 -EBUSY。
 // 名称：fasync_insert_entry
 // 地址：0xc049d56c
 // 组件：Linux

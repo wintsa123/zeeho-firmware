@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x10c 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00033476、FUN_0003ded8、FUN_0003cd9c、s、FUN_00028b10，使用字符串 "Unable to refresh LLQ %##s (%s) - will retry …"，并访问全局量 DAT_0006414c，根据条件分支处理。
 // 名称：FUN_0002df54
 // 地址：0x2df54
 // 组件：mdnsd

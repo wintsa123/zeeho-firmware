@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：测试 swap offset 是否由 frontswap 管理：若该 swap_info 的 frontswap_map 为空返回 0，否则按 offset>>5 取位图字、取 bit 返回 0/1。
 // 名称：__frontswap_test
 // 地址：0xc04899ac
 // 组件：Linux

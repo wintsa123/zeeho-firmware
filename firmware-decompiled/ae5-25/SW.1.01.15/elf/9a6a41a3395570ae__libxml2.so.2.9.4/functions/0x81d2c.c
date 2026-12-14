@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 xmlUTF8Strndup：处理相关业务逻辑；调用 FUN_0008155c、__xmlGenericError、__xmlGenericErrorContext、memcpy，使用字符串 "malloc of %ld byte failed "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlUTF8Strndup
 // 地址：0x81d2c
 // 组件：libxml2.so.2.9.4

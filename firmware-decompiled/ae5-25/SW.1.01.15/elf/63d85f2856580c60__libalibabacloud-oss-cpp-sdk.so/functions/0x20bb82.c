@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Alloc_node::_Alloc_node、end 的调用。
+// 功能：实现 _M_insert_range_unique<std::__cxx11::string_const*>：设置、写入或发送数据；调用 _M_insert_range_unique<std::__cxx11::string const*>、_Alloc_node::_Alloc_node、end、_Rb_tree_const_iterator、std::allocator<std::__cxx11::string>>::_Alloc_node>，包含循环遍历。
 // 名称：_M_insert_range_unique<std::__cxx11::string_const*>
 // 地址：0x20bb82
 // 组件：libalibabacloud-oss-cpp-sdk.so

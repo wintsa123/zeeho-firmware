@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 420 · 未确认 385 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 420 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libswscale.so.3.1.101`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · swscale\_version、sws\_getIdentityVec。以下功能依据静态注释推断。
+共享库 · sws\_rgb2rgb\_init、sws\_init\_context、sws\_get\_class。以下功能依据静态注释推断。
 
-- [0x3fcf4](functions/0x3fcf4.c) 直接返回常量 0x30165。
-- [0x40534](functions/0x40534.c) 将调用转交给 sws\_getConstVec。
-- [0x167ac](functions/0x167ac.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x12d54](functions/0x12d54.c) 实现 sws\_rgb2rgb\_init：初始化、分配或创建对象并建立所需关联；操作全局量 DAT\_000611ec、LAB\_00031e3c\_1，使用常量 0x32271、0x32c1d、0x32bb1。
+- [0x1440c](functions/0x1440c.c) 实现 sws\_init\_context：中止执行流程或报告断言失败；调用 av\_get\_cpu\_flags、sws\_rgb2rgb\_init、FUN\_000131f0、av\_log、sws\_setColorspaceDetails，使用字符串 "deprecated pixel format used, make sure you d…"，并访问全局量 DAT\_000611ec，根据条件分支处理。
+- [0x1bd5c](functions/0x1bd5c.c) 实现 sws\_get\_class：查询、读取或获取所需数据；返回处理结果。
 
 ## 调用线索
 
-[0x40534](functions/0x40534.c) → [0x40508](functions/0x40508.c) · [0x11474](functions/0x11474.c) → [0x167ac](functions/0x167ac.c) · [0x130d8](functions/0x130d8.c) → [0x12290](functions/0x12290.c) · [0x130d8](functions/0x130d8.c) → [0x115e0](functions/0x115e0.c) · [0x130d8](functions/0x130d8.c) → [0x12fb4](functions/0x12fb4.c)
+[0x1440c](functions/0x1440c.c) → [0x12d54](functions/0x12d54.c) · [0x1440c](functions/0x1440c.c) → [0x131f0](functions/0x131f0.c) · [0x1440c](functions/0x1440c.c) → [0x3fd78](functions/0x3fd78.c) · [0x1440c](functions/0x1440c.c) → [0x3fa60](functions/0x3fa60.c) · [0x1440c](functions/0x1440c.c) → [0x3fd58](functions/0x3fd58.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

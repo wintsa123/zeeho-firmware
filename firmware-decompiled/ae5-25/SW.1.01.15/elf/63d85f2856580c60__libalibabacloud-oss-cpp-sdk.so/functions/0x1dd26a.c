@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::Part*,std::vector<AlibabaCloud::OSS::Par…：清理、释放相关资源或注销对象；调用 std::allocator<AlibabaCloud::OSS::Part> > > >、std::allocator<AlibabaCloud::OSS::Part>>>>。
 // 名称：_Destroy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::Part*,std::vector<AlibabaCloud::OSS::Part,std::allocator<AlibabaCloud::OSS::Part>>>>
 // 地址：0x1dd26a
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用内存屏障的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e39e4、FUN_000e44b8、FUN_000e0fd4、IsPowerOfTwo、FUN_000ed68c，使用字符串 "IsPowerOfTwo(boundary)"，并访问全局量 DAT_00187970，根据条件分支处理。
 // 名称：FUN_000e3074
 // 地址：0xe3074
 // 组件：libasan.so.5.0.0

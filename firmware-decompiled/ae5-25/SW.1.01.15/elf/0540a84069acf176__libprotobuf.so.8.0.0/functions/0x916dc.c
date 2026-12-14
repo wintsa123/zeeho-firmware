@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::WriteVarint32FallbackToArray、io::CodedOutputStream::WriteRawToArray 的调用。
+// 功能：实现 SerializeLengthDelimitedNoTagToArray：转换、编码或序列化数据；调用 google::protobuf::UnknownField::SerializeLengthDelimitedNoTagToArray、io::CodedOutputStream::WriteVarint32FallbackToArray、io::CodedOutputStream::WriteRawToArray，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：SerializeLengthDelimitedNoTagToArray
 // 地址：0x916dc
 // 组件：libprotobuf.so.8.0.0

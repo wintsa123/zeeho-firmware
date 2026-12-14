@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、coprocessor_movefromRt 的调用。
+// 功能：刷新 inner-shareable 域内的 D-cache 层级：读取 CLIDR 的 LoUIS 字段，逐层执行 set/way 清理
 // 名称：v7_flush_dcache_louis
 // 地址：0xc0414830
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：获取平台蓝牙名称写入本地名字段，转 Latin-1 后调用底层设置本机名称，失败触发断言中止。
 // 名称：BTIMPL_SetLocalName
 // 地址：0x3bb70
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dput、mntput 的调用。
+// 功能：把 nameidata 当前路径切回根目录：RCU 模式下复用 nd->root 并校验根 dentry 的 seqlock 序号，失配返回 -ECHILD；ref 模式下先 dput/mntput 旧路径再复制 root 并 path_get；最后置 LOOKUP_JUMPED 标志。
 // 名称：nd_jump_root
 // 地址：0xc0498814
 // 组件：Linux

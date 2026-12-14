@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slab_is_available、warn_slowpath_null 的调用。
+// 功能：从低端内存范围分配启动内存（无 panic）：slab 可用时按 GFP 标志 kmalloc，否则用 __alloc_memory_core_early 带低端范围限制分配，并处理状态告警。
 // 名称：__alloc_bootmem_low_nopanic
 // 地址：0xc07e6504
 // 组件：Linux

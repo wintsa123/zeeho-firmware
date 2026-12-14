@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_pid 的调用。
+// 功能：切换任务关联的 pid 结构：从旧 pid 的 tasks 链表删除、更新任务 pids 指针并递减旧 pid 引用，新 pid 的挂接由调用者完成。
 // 名称：__change_pid
 // 地址：0xc042e3c0
 // 组件：Linux

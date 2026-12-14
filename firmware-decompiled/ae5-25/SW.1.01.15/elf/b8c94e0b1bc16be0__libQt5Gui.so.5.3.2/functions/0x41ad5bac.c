@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 installUpdateHandler：设置、写入或发送数据；调用 QAccessible::installUpdateHandler，返回处理结果。
 // 名称：installUpdateHandler
 // 地址：0x41ad5bac
 // 组件：libQt5Gui.so.5.3.2

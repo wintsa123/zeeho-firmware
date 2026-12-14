@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar4 与掩码 1 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d246fc、FUN_ram_02e6c0e8、FUN_ram_02d1bf1a、FUN_ram_02d1bf28、FUN_ram_02d1b1be，使用字符串 "<IPC> get +++ "，并访问全局量 LAB_ram_02d1d014，根据条件分支处理。
 // 名称：FUN_ram_02d1cff4
 // 地址：0x2d1cff4
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 compaction_suitable、__wake_up 的调用。
+// 功能：唤醒节点的 kcompactd 后台线程：按本次请求的 order/zone 更新唤醒条件与统计，若线程在等待则 wake_up_interruptible 唤醒 kcompactd_wait。
 // 名称：wakeup_kcompactd
 // 地址：0xc0478434
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：进程退出时回滚其 SEM_UNDO 记录：遍历进程 undo 链表，按 semid 取集合，把每条 undo 调整加回 semval，移除对应 undo 项；对受影响集合执行 complexmode_enter、do_smart_update、unmerge_queues 并唤醒等待进程。
 // 名称：exit_sem
 // 地址：0xc04fdfa0
 // 组件：Linux

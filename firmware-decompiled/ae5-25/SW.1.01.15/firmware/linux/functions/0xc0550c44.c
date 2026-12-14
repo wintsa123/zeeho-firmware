@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_hw_register_gpio_gate），调用 clk_register_gpio。
+// 功能：注册 GPIO gate 时钟 hw：调用 clk_register_gpio 并传入 gate ops（DAT_c06ec32c），返回 hw 或错误指针
 // 名称：clk_hw_register_gpio_gate
 // 地址：0xc0550c44
 // 组件：Linux

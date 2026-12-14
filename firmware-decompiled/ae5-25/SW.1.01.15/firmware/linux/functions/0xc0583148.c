@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_link、sysfs_delete_link 的调用。
+// 功能：删除设备与 class 相关的 sysfs 符号链接：device、subsystem 以及 class 下的设备链接。
 // 名称：device_remove_class_symlinks
 // 地址：0xc0583148
 // 组件：Linux

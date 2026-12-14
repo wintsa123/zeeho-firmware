@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：向 seq_file 输出 shmem 挂载选项：size、nr_inodes、mode、uid、gid 等。
 // 名称：shmem_show_options
 // 地址：0xc0470790
 // 组件：Linux

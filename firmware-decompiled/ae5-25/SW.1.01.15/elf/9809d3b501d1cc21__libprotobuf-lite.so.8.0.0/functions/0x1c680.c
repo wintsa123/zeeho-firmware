@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StringAppendV 的调用。
+// 功能：实现 StringPrintf[abi:cxx11]：处理相关业务逻辑；调用 google::protobuf::StringPrintf_abi_cxx11_、StringAppendV，读写参数对象字段，返回处理结果。
 // 名称：StringPrintf[abi:cxx11]
 // 地址：0x1c680
 // 组件：libprotobuf-lite.so.8.0.0

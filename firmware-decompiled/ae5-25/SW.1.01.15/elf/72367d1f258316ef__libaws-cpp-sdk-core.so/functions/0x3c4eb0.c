@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_next、_M_deallocate_node 的调用。
+// 功能：遍历 string→string 哈希表节点链，通过 _M_next 前进并对每个节点调用 _M_deallocate_node 释放节点内存。
 // 名称：_M_deallocate_nodes
 // 地址：0x3c4eb0
 // 组件：libaws-cpp-sdk-core.so

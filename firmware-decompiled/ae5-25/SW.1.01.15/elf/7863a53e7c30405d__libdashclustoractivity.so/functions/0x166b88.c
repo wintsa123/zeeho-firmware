@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::disconnectImpl 的调用。
+// 功能：断开蓝牙查找页信号：对 Api_BtPhone 实例 disconnectImpl 四个连接（btDiscover→slot_btDiscover、双方连接/断开、local_bt_name→slot_local_bt_name）。
 // 名称：DisConnectSignal
 // 地址：0x166b88
 // 组件：libdashclustoractivity.so

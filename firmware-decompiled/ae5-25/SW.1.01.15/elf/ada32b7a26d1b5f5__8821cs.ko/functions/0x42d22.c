@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_vht_nss_to_mcsmap 的调用。
+// 功能：实现 VHT_caps_handler：处理相关业务逻辑；调用 printk、rtw_vht_nss_to_mcsmap、rtw_get_vht_highest_rate，使用字符串 "%s%sRTW: Current VHT LDPC Setting = %02X "，根据条件分支处理，读写参数对象字段。
 // 名称：VHT_caps_handler
 // 地址：0x42d22
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 asn1_GetSequence、ERR_put_error 的调用。
+// 功能：实现 ASN1_TYPE_get_int_octetstring：查询、读取或获取所需数据；调用 asn1_GetSequence、ERR_put_error、d2i_ASN1_INTEGER、d2i_ASN1_OCTET_STRING、ASN1_const_check_infinite_end，使用字符串 "evp_asn1.c"，根据条件分支处理，返回处理结果。
 // 名称：ASN1_TYPE_get_int_octetstring
 // 地址：0x1e1654
 // 组件：libECSDK.so

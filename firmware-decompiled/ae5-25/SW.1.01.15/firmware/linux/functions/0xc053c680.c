@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：归还一个 ID 到 percpu_ida：将其置回本地空闲位图并唤醒等待者，ID 超出范围时 software_udf 触发 BUG。
 // 名称：percpu_ida_free
 // 地址：0xc053c680
 // 组件：Linux

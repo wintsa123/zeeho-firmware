@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 deadline_remove_request 的调用。
+// 功能：deadline 请求合并后处理：删除被合并的请求，并保留两者中更早的 fifo 超时时间。
 // 名称：deadline_merged_requests
 // 地址：0xc052b6e4
 // 组件：Linux

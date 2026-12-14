@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_internal_read_super_constprop_0 的调用。
+// 功能：YAFFS2 的 MTD 超级块读取封装：调用 yaffs_internal_read_super_constprop_0(2,…)，失败转为 -EINVAL。
 // 名称：yaffs2_internal_read_super_mtd
 // 地址：0xc04f0ae0
 // 组件：Linux

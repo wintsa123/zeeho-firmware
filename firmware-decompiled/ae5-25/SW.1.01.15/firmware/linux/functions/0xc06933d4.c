@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__alloc_skb 的调用。
+// 功能：发送策略事件通知：按事件类型填充策略/模板/安全上下文并发送 netlink 消息。
 // 名称：xfrm_send_policy_notify
 // 地址：0xc06933d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar9 偏移 0xe0 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d7e392、FUN_ram_02d10d20、FUN_ram_02d12bec、FUN_ram_02d12428、FUN_ram_02d12d9c，使用字符串 "PCK size(%d) != interleave_block_size(%d), er…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d835d6
 // 地址：0x2d835d6
 // 组件：eCos

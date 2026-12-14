@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getaddrinfo、freeaddrinfo 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 getaddrinfo、freeaddrinfo、FUN_001b0f90，操作全局量 LAB_001b10ea、LAB_001b1198，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001b10b4
 // 地址：0x1b10b4
 // 组件：libECSDK.so

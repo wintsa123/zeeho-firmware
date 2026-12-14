@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toUInt、QGraphicsPixmapItem::pixmap 的调用。
+// 功能：图元场景变化处理：场景切换时若位图为空，按保存的 QString 路径加载 QPixmap 并设置到图元，随后释放路径字符串并交基类处理。
 // 名称：itemChange
 // 地址：0x83f60
 // 组件：libcfeasyconnect.so

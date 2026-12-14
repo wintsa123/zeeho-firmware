@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shm_open、warn_slowpath_null 的调用。
+// 功能：共享内存文件 open 回调：调用 __shm_open 增加附加计数并更新时间，失败时通过 warn_slowpath_null 记录并返回错误。
 // 名称：shm_open
 // 地址：0xc04fe9a0
 // 组件：Linux

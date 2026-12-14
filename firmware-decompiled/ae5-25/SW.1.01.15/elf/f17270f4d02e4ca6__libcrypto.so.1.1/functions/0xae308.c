@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_DSAparams、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 d2i_DSAparams、ERR_put_error、EVP_PKEY_assign，使用字符串 "crypto/dsa/dsa_ameth.c"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000ae308
 // 地址：0xae308
 // 组件：libcrypto.so.1.1

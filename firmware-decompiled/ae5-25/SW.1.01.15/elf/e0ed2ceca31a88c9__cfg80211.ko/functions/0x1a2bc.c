@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 genlmsg_put、warn_slowpath_null 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 genlmsg_put、warn_slowpath_null、nla_put、strlen、FUN_00018678，使用字符串 "net/wireless/nl80211.c"，并访问全局量 LAB_0001a326，按多分支选择处理路径。
 // 名称：FUN_0001a2bc
 // 地址：0x1a2bc
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 FileCheckRaggedEnd：检查条件或比较数据并返回判断结果；调用 ECSDK_MARKUP::FilePos::FileCheckRaggedEnd、strlen、std::__cxx11::string::_M_replace、TextEncoding::FindRaggedEnd、FUN_00188f14，使用字符串 "ANSI"，根据条件分支处理，读写参数对象字段。
 // 名称：FileCheckRaggedEnd
 // 地址：0x18d740
 // 组件：libECSDK.so

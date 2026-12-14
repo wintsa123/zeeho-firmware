@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_drop_spawn、kfree 的调用。
+// 功能：释放 ahash 实例：丢弃内嵌 spawn 并 kfree 实例基址（相对 -0x80）。
 // 名称：ahash_free_instance
 // 地址：0xc0508da0
 // 组件：Linux

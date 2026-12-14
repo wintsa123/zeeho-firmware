@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 outsig_send、pthread_join 的调用。
+// 功能：实现 mDNSInterface_StopService：清理、释放相关资源或注销对象；调用 outsig_send、pthread_join、printf、free，使用字符串 "free service %d "，并访问全局量 DAT_003635c4，根据条件分支处理。
 // 名称：mDNSInterface_StopService
 // 地址：0x146c44
 // 组件：libECSDK.so

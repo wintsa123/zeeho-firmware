@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_by_index_rcu、skb_clone 的调用。
+// 功能：BPF 辅助函数 bpf_clone_redirect：按 ifindex 查设备，skb_clone 克隆数据包并确保原 skb 可写，调用 __bpf_redirect 转发克隆，失败时 kfree_skb 并返回错误码。
 // 名称：bpf_clone_redirect
 // 地址：0xc0637a08
 // 组件：Linux

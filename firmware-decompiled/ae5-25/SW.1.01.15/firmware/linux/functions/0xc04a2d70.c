@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dentry_needs_remove_privs_part_0、notify_change 的调用。
+// 功能：写文件前清除特权位：调用 dentry_needs_remove_privs 得掩码，非零时用 notify_change 清除 suid/sgid 或文件 capability；供 vfs_write/open(O_TRUNC) 调用。
 // 名称：file_remove_privs
 // 地址：0xc04a2d70
 // 组件：Linux

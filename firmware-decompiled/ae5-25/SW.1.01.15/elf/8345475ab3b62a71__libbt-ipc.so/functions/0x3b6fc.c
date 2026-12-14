@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cmdGetParameterLen、is_digital_string 的调用。
+// 功能：HID 发送报告命令：校验 HID 使能位与数字报告 ID（1..0xfec），解析后续数据指针后调用 btAPI_HID_SendReport。
 // 名称：FUN_0003b6fc
 // 地址：0x3b6fc
 // 组件：libbt-ipc.so

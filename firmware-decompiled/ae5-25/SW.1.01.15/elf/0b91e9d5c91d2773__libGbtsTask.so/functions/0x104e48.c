@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffff 写入 param_1 偏移 0x342 处的操作。
+// 功能：实现 hiddInitInstanceData：初始化、分配或创建对象并建立所需关联；调用 __stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：hiddInitInstanceData
 // 地址：0x104e48
 // 组件：libGbtsTask.so

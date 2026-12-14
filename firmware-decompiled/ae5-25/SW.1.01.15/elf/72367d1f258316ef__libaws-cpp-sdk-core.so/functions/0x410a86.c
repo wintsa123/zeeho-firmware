@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy、aws_string_destroy_secure 的调用。
+// 功能：销毁凭证对象：按凭证类型 0/1/3 释放对应字符串、安全擦除密钥、释放 ECC 密钥对，最后释放内存。
 // 名称：FUN_00410a86
 // 地址：0x410a86
 // 组件：libaws-cpp-sdk-core.so

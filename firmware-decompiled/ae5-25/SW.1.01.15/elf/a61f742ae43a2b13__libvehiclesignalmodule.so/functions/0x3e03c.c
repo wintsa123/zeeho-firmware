@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、lock_guard 的调用。
+// 功能：在互斥锁保护下读取并返回传输句柄的当前状态值 +0x140。
 // 名称：GetStatus
 // 地址：0x3e03c
 // 组件：libvehiclesignalmodule.so

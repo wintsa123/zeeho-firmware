@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：MatcherBase<string>::Init<EqMatcher<string>>：设置 vtable_ 为对应 ValuePolicy 虚表并把匹配器转发给 ValuePolicy::Init。
 // 名称：Init<testing::internal::EqMatcher<std::__cxx11::string>>
 // 地址：0xc92fc
 // 组件：libtesting-resources.so

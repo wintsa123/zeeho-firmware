@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递减 in_dev 的 RCU 引用计数，计数归零时调用 in_dev_finish_destroy 销毁接口 IPv4 配置。
 // 名称：in_dev_rcu_put
 // 地址：0xc0677b94
 // 组件：Linux

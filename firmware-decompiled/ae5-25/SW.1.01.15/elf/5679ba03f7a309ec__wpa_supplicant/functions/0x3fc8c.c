@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x4c8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000c3126、FUN_000204c8、on，使用字符串 "TDLS: TDLS prohibited based on (Re)Associatio…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003fc8c
 // 地址：0x3fc8c
 // 组件：wpa_supplicant

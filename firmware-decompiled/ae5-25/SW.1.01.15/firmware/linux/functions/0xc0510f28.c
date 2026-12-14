@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：DRBG 设置熵源：在 drbg_mutex 下保存熵源函数与数据到上下文 +0xb8/+0xbc，并初始化熵源链表头为自环。
 // 名称：drbg_kcapi_set_entropy
 // 地址：0xc0510f28
 // 组件：Linux

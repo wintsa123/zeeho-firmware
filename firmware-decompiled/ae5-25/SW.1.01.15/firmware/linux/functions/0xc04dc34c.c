@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_scan、__brelse 的调用。
+// 功能：VFAT 查找已有短名目录项：fat_scan 扫描指定短名并返回槽位信息。
 // 名称：vfat_find_form
 // 地址：0xc04dc34c
 // 组件：Linux

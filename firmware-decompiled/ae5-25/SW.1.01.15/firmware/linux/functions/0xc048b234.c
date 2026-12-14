@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：回收 node 的部分空闲 slab：循环摘取 partial 链表尾部 slab，扣减对象统计并调用 slab_destroy 释放空 slab，直到达到目标数量
 // 名称：drain_freelist
 // 地址：0xc048b234
 // 组件：Linux

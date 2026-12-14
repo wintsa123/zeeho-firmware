@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findChannel、sp 的调用。
+// 功能：实现 unBondPortToChannel：处理相关业务逻辑；调用 spbt::BluetoothDataReceiverClient::unBondPortToChannel、findChannel、FUN_0004e114、sp、ChannelUnit::clearPort，使用字符串 "unbond port fail "，根据条件分支处理，返回处理结果。
 // 名称：unBondPortToChannel
 // 地址：0x4e660
 // 组件：libbluetooth_service.so

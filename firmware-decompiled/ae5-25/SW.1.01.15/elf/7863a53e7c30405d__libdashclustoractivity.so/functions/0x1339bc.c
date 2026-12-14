@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：StatusDataInfo::slots_update_remain_day：保存保养剩余天数参数到 this+0x6c，打印日志后调用 checkStatusUpdate。
 // 名称：slots_update_remain_day
 // 地址：0x1339bc
 // 组件：libdashclustoractivity.so

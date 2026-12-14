@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：共享对象拷贝辅助：分配 0x18 字节节点，复制两个带引用计数的 QString 成员及其他字段，并把结果指针写回 param_1。
 // 名称：FUN_00049264
 // 地址：0x49264
 // 组件：libcfeasyconnect.so

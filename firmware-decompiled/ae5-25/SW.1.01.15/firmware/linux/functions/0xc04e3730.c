@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的读取路径（fuse_short_read），调用 __memzero、warn_slowpath_null、flush_dcache_page。
+// 功能：FUSE 短读处理：读取长度短于请求时，结合 inode 大小与属性版本判断文件尾，更新请求输出长度和属性版本，并对未覆盖的页尾清零，避免向用户暴露旧数据。
 // 名称：fuse_short_read
 // 地址：0xc04e3730
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的通知路径（usb_bus_notify），调用 usb_create_sysfs_dev_files、usb_create_sysfs_intf_files、usb_remove_sysfs_dev_files。
+// 功能：USB 总线通知回调：在设备/接口加入或移除时创建/删除 sysfs 设备文件。
 // 名称：usb_bus_notify
 // 地址：0xc05b91ac
 // 组件：Linux

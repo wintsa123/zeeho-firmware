@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::getInstance、MCUCOMModule::mcucom_get_VersionInfo 的调用。
+// 功能：版本信息刷新：读取 MCUCOMModule::mcucom_get_VersionInfo 返回的多个字节向量，依次调用仪表/TBOX/BCM/电机版本槽写入系统属性。
 // 名称：VERSION_Reinit
 // 地址：0x146a20
 // 组件：libdashclustoractivity.so

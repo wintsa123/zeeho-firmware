@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：实现 _gfortran_getarg_i4：处理相关业务逻辑；调用 FUN_0002419c、memset、strlen、memcpy，根据条件分支处理。
 // 名称：_gfortran_getarg_i4
 // 地址：0x9d5fc
 // 组件：libgfortran.so.5.0.0

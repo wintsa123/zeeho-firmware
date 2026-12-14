@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_feof、av_rescale_q 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 avio_feof、av_rescale_q、avio_r8、avformat_new_stream、FUN_0003b680，使用字符串 "TIMEBASE=%d/%d"，并访问全局量 LAB_0003b712，根据条件分支处理。
 // 名称：FUN_0003b6e0
 // 地址：0x3b6e0
 // 组件：libavformat.so.56.15.102

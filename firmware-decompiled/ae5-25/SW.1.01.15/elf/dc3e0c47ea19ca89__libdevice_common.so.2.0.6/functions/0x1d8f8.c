@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_assert 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __android_log_assert、valueFor，使用字符串 "IDeviceManager"，并访问全局量 DAT_00020aa8，根据条件分支处理。
 // 名称：FUN_0001d8f8
 // 地址：0x1d8f8
 // 组件：libdevice_common.so.2.0.6

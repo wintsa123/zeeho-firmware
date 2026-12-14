@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：释放 fsnotify 事件：事件为空或为 FS_EVENT_ON_CHILD 合并标记（+0xc==0x4000）时直接返回；校验事件未被仍链接后调用所属 group 的 free_event 回调释放
 // 名称：fsnotify_destroy_event
 // 地址：0xc04b8c6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec_minmax 的调用。
+// 功能：sysvipc proc 整型参数处理器：提供 dointvec_minmax 包装，并在写入前检查 IPC 命名空间相关能力。
 // 名称：proc_ipc_dointvec_minmax
 // 地址：0xc04ff078
 // 组件：Linux

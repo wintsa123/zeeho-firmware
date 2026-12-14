@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、count 的调用。
+// 功能：ModuleManagerImpl::reorderbyDependency：按依赖映射对模块初始化序列做深度优先拓扑重排，发现循环或深度超限时输出错误日志。
 // 名称：reorderbyDependency
 // 地址：0x41f99e7c
 // 组件：libappframework.so.1.0.0

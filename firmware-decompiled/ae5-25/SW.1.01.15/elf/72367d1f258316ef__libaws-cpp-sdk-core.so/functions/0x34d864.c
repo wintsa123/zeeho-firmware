@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、Aws::FileSystem::CreateTempFilePath_abi_cxx11_ 的调用。
+// 功能：临时文件路径拼接：将可选前缀/后缀转为 string，调用 FileSystem::CreateTempFilePath 取基准路径，再追加前缀与后缀返回完整临时路径。
 // 名称：FUN_0034d864
 // 地址：0x34d864
 // 组件：libaws-cpp-sdk-core.so

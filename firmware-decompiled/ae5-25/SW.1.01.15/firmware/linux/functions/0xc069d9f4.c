@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__memzero 的调用。
+// 功能：装载接口 IPv6 SNMP 统计快照：清零目标缓冲后逐 CPU 汇总各 SNMP 计数器并拷贝到 netlink 属性缓冲区。
 // 名称：snmp6_fill_stats.part.0
 // 地址：0xc069d9f4
 // 组件：Linux

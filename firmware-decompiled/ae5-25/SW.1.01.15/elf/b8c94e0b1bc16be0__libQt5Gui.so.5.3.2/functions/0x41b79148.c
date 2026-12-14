@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromLatin1_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 strlen、QString::fromLatin1_helper、FUN_41ad6ade、QPageSize::name、FUN_41ad6a76，操作全局量 DAT_41bef36c、DAT_41bef378，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b79148
 // 地址：0x41b79148
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：获取 unix 套接字本地/对端地址：按未绑定、抽象名或文件路径格式填充 sockaddr_un。
 // 名称：unix_getname
 // 地址：0xc0695090
 // 组件：Linux

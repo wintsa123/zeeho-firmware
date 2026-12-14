@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 c_str、ValueExists 的调用。
+// 功能：字符串键版本的 ValueExists：取 basic_string 的 c_str 后转调 char const* 重载，判断该键对应值是否存在且非 null。
 // 名称：ValueExists
 // 地址：0x3e9df4
 // 组件：libaws-cpp-sdk-core.so

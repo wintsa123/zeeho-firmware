@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、__put_user_4 的调用。
+// 功能：RAWv6 getsockopt：处理 ICMP6_FILTER 等原始套接字选项，其余选项转交 IPv6 通用 getsockopt。
 // 名称：rawv6_getsockopt
 // 地址：0xc06aec6c
 // 组件：Linux

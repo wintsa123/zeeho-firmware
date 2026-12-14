@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sigqueue_free_part_0 的调用。
+// 功能：按掩码清除 sigqueue 中匹配信号的挂起节点：更新共享 pending 位图并释放匹配的 sigqueue 节点。
 // 名称：flush_sigqueue_mask
 // 地址：0xc0424e08
 // 组件：Linux

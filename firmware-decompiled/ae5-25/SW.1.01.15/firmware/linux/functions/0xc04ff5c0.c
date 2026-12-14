@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、queue_work_on 的调用。
+// 功能：按密钥类型触发 GC：置 GC 状态位并把 key_type 指针写入全局，queue_work_on 启动回收工作，需要时等待 GC 完成位并清空类型标记。
 // 名称：key_gc_keytype
 // 地址：0xc04ff5c0
 // 组件：Linux

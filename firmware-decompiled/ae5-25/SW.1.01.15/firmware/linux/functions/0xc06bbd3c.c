@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册IPv6 xfrm协议：加锁检查重复后设置protocol handler并inet6_add_protocol。
 // 名称：xfrm6_protocol_register
 // 地址：0xc06bbd3c
 // 组件：Linux

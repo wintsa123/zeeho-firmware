@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本、计算字符串长度的操作。
+// 功能：实现 mbedtls_strerror：处理相关业务逻辑；调用 memset、snprintf、failed、unsupported、invalid，使用字符串 "CIPHER - The selected feature is not availabl…"，并访问全局量 LAB_00019be0，根据条件分支处理。
 // 名称：mbedtls_strerror
 // 地址：0x1dcd8
 // 组件：libaiot.so

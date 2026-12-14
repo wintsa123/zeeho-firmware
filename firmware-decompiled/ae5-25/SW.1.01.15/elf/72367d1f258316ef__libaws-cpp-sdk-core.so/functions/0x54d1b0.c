@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_endpoints_value_clean_up 的调用。
+// 功能：校验并取出期望类型的端点规则函数参数，类型不符时报错；入参 param_1、param_2、param_3、param_4、param_5、param_6，主要调用 FUN_0054c87c、FUN_0054d30c、aws_logger_get、aws_endpoints_value_clean_up，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_argv_expect
 // 地址：0x54d1b0
 // 组件：libaws-cpp-sdk-core.so

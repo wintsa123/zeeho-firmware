@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_null 的调用。
+// 功能：移除 devres group：在 devres 链表中查找组标记（魔数 0xc0587261），满足组 ID 条件时摘除组标记及其资源链表并释放。
 // 名称：devres_remove_group
 // 地址：0xc0587404
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::decStrong 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::decStrong，操作全局量 PTR_FUN_00019f70_1_0003e3f8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00019f70
 // 地址：0x19f70
 // 组件：resourcemanager

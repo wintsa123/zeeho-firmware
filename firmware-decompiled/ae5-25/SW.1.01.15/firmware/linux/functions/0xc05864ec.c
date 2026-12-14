@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_get_irq 的调用。
+// 功能：统计平台设备的 IRQ 资源数量：循环调用 platform_get_irq 直到返回负值，遇 -EPROBE_DEFER 原样返回。
 // 名称：platform_irq_count
 // 地址：0xc05864ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_init_crypto、CRYPTO_THREAD_run_once 的调用。
+// 功能：实现 OPENSSL_init_ssl：初始化、分配或创建对象并建立所需关联；调用 OPENSSL_init_crypto、CRYPTO_THREAD_run_once、ERR_put_error，使用字符串 "ssl/ssl_init.c"，并访问全局量 DAT_000754a8，根据条件分支处理。
 // 名称：OPENSSL_init_ssl
 // 地址：0x32c38
 // 组件：libssl.so.1.1

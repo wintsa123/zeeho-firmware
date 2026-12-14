@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：实现 __niter_base<void**,std::vector<void*,std::allocator<void*>>>：处理相关业务逻辑；调用 std::__niter_base<void**, std::vector<void*, std::allocator<void*> > >、std::__niter_base<void**,std::vector<void*,std::allocator<void*>>>、base，返回处理结果。
 // 名称：__niter_base<void**,std::vector<void*,std::allocator<void*>>>
 // 地址：0x1d7b72
 // 组件：libalibabacloud-oss-cpp-sdk.so

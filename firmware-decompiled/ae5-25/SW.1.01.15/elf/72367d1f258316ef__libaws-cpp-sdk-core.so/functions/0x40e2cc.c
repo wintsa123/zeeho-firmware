@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_signing_result_append_property_list 的调用。
+// 功能：把请求头键值对加入待排序列表并记录为签名的 http_headers 属性，同时累加头部总长度。
 // 名称：FUN_0040e2cc
 // 地址：0x40e2cc
 // 组件：libaws-cpp-sdk-core.so

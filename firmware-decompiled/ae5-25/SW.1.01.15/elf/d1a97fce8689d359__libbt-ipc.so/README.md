@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 459 · 未确认 237 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 459 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/lib/libbt-ipc.so`
 
@@ -16,9 +16,9 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
-- [0x16178](functions/0x16178.c) 直接返回，伪代码中未见其他操作。
-- [0x1640c](functions/0x1640c.c) 设置 snd\_acl\_disconnect\_by\_addr。
-- [0x16480](functions/0x16480.c) 直接返回，伪代码中未见其他操作。
+- [0x161a8](functions/0x161a8.c) 实现 print\_uuid：输出日志或调试信息；调用 memcpy、memset、builtin\_strncpy、strlen、sprintf，使用字符串 "print\_uuid"，根据条件分支处理，包含循环遍历。
+- [0x16278](functions/0x16278.c) 实现 IsHaveSubMem：检查条件或比较数据并返回判断结果；调用 block、SBORROW4，根据条件分支处理，包含循环遍历，读写参数对象字段。
+- [0x16314](functions/0x16314.c) 实现 is\_device\_connected\_by\_addr：检查条件或比较数据并返回判断结果；调用 memcmp、\_\_stack\_chk\_fail，操作全局量 LAB\_00016366，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 

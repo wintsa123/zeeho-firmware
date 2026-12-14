@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QApplication::startDragDistance、QWidget::grabMouse 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418d6c74、FUN_418e3884、FUN_4187399e、QApplication::startDragDistance、FUN_4187385a，操作全局量 LAB_41901166、LAB_41901148，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_419010a8
 // 地址：0x419010a8
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 == 0x300。
+// 功能：注册协议包处理回调：按协议类型哈希把 packet_type 插入 ptype_base 链表（ETH_P_ALL 走 ptype_all 链表），供收包路径分发。
 // 名称：dev_add_pack
 // 地址：0xc0623ec4
 // 组件：Linux

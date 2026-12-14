@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 X509V3_set_conf_lhash：设置、写入或发送数据；操作全局量 DAT_001dc4b8。
 // 名称：X509V3_set_conf_lhash
 // 地址：0x16a534
 // 组件：libcrypto.so.1.1

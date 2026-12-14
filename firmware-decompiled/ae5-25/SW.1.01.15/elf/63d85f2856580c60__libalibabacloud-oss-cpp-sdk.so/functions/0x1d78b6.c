@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<__gnu_cxx::__normal_iterator<void**,std::vector<void*,std::allocator<void*>>>>：清理、释放相关资源或注销对象；调用 __gnu_cxx::__normal_iterator<void**, std::vector<void*, std::allocator<void*> > > >、__gnu_cxx::__normal_iterator<void**,std::vector<void*,std::alloc…
 // 名称：_Destroy<__gnu_cxx::__normal_iterator<void**,std::vector<void*,std::allocator<void*>>>>
 // 地址：0x1d78b6
 // 组件：libalibabacloud-oss-cpp-sdk.so

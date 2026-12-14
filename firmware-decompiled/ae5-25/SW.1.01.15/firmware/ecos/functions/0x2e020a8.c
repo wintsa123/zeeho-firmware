@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e01e62、FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e01e62、FUN_ram_02e6869e、frames，使用字符串 "[%s] warning: total number of frames(%d) exce…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e020a8
 // 地址：0x2e020a8
 // 组件：eCos

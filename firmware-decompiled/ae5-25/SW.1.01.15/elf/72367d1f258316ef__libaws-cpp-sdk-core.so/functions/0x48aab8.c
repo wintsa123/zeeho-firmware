@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：校验并接受 server_early_data_indication，调用 early data 接受/拒绝逻辑并置位标志
 // 名称：FUN_0048aab8
 // 地址：0x48aab8
 // 组件：libaws-cpp-sdk-core.so

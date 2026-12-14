@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、__open_nocancel 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 getenv、__open_nocancel、__fxstat64、mmap、__close_nocancel，使用字符串 "GCONV_PATH"，并访问全局量 DAT_41e644ac，根据条件分支处理。
 // 名称：FUN_41d90168
 // 地址：0x41d90168
 // 组件：libc-2.30.so

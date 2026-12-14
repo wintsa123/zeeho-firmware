@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtok、parseResponse 的调用。
+// 功能：BT936Control::processResponse()：用 strtok 按 "\r\n" 拆分响应串，逐段调用 parseResponse 处理。
 // 名称：processResponse
 // 地址：0x32e18
 // 组件：libapis.so.1.0.0

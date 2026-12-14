@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_free_backup_area 的调用。
+// 功能：实现 _IO_unsave_markers：处理相关业务逻辑；调用 _IO_free_backup_area，根据条件分支处理。
 // 名称：_IO_unsave_markers
 // 地址：0x41dc25ec
 // 组件：libc-2.30.so

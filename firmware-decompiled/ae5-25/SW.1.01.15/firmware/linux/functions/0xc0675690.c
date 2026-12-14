@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp_gro_complete、CARRY4 的调用。
+// 功能：完成 IPv4 UDP GRO：检查首段 UDP 校验和，按需累加伪首部与总长度重算并回填校验和，设置 IP 层 GSO 类型标志后调用 udp_gro_complete。
 // 名称：udp4_gro_complete
 // 地址：0xc0675690
 // 组件：Linux

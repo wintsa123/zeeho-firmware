@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：输出否定匹配器的描述：在正向描述前加 "not "。
 // 名称：DescribeNegationTo
 // 地址：0xba614
 // 组件：libtesting-resources.so

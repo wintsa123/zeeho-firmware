@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement 的调用。
+// 功能：实现 decrement：处理相关业务逻辑；调用 Json::ValueIteratorBase::decrement、std::_Rb_tree_decrement，返回处理结果。
 // 名称：decrement
 // 地址：0x178da0
 // 组件：libECSDK.so

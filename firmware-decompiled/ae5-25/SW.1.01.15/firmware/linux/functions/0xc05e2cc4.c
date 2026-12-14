@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、device_destroy 的调用。
+// 功能：销毁 IAP-EAN 设备节点和 apple 设备类，清空已附加会话指针及类注册标志。
 // 名称：iap_ean_dev_distroy
 // 地址：0xc05e2cc4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bpf_prog_realloc、memmove 的调用。
+// 功能：在 BPF 程序中插入/替换指令：目标指令数增加时调用 bpf_prog_realloc 扩容，memmove 移动后续指令并重新计算所有受影响跳转指令的相对偏移。
 // 名称：bpf_patch_insn_single
 // 地址：0xc045ead0
 // 组件：Linux

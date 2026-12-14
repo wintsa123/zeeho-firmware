@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：查找指定服务的包含服务：绑定连接并设置超时，保存服务起止句柄，置状态 0xb 后驱动 ATT 读/发现请求。
 // 名称：gatt_client_find_included_services_for_service
 // 地址：0x741e0
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pcpu_mem_zalloc、disableIRQinterrupts 的调用。
+// 功能：扩展 percpu chunk 的 area map：分配新数组、复制原内容并 kvfree 旧数组。
 // 名称：pcpu_extend_area_map
 // 地址：0xc0475cc0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::size、std::__cxx11::string::capacity 的调用。
+// 功能：拼接两个字符串（或字符串与 C 字符串）并返回新的 std::string
 // 名称：operator+
 // 地址：0x324dd8
 // 组件：libaws-cpp-sdk-core.so

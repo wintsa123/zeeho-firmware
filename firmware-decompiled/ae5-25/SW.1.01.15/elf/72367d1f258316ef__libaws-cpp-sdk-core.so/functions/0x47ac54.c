@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：按证书密钥类型安装 RSA/ECDSA 公钥操作回调表
 // 名称：FUN_0047ac54
 // 地址：0x47ac54
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0x3e。
+// 功能：按索引从 HPACK 表获取头字段条目指针并校验下标边界
 // 名称：aws_hpack_get_header
 // 地址：0x4511e8
 // 组件：libaws-cpp-sdk-core.so

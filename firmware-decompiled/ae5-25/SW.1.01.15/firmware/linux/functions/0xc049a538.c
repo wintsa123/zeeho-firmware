@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_init、link_path_walk 的调用。
+// 功能：把路径解析到挂载点：与 path_lookupat 类似逐段步行，但通过 LOOKUP_MOUNTPOINT 语义在到达挂载点时停止，处理“..”、挂载下穿与 trailing symlink，输出 mountpoint path。
 // 名称：path_mountpoint
 // 地址：0xc049a538
 // 组件：Linux

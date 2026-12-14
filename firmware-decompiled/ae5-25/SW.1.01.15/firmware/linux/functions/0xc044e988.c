@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：检查当前 tick 设备的广播单次模式特性位（0x8），该位未设置时返回 0，设置时返回 -EBUSY。
 // 名称：tick_broadcast_oneshot_control
 // 地址：0xc044e988
 // 组件：Linux

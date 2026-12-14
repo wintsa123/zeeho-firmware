@@ -1,4 +1,4 @@
-// 功能：功能未能确认；帧缓冲的查找路径（fb_find_mode_cvt），调用 __memzero、__udivsi3、kmem_cache_alloc。
+// 功能：按 VESA CVT 规范计算显示时序：清零工作 fb_videomode，从请求 var 读取 xres/yres、bpp、刷新率与对象标志；校验 bpp 为 8/15/16/24/32 及刷新率并依据输入标志选择 reduced blanking，按宽高比（4:3、16:9、16:10、5:4、15:9）判定计算水平/垂直总周期、消隐、sync 宽度与点时钟（使用 __udivsi3 定点运算）；输出 "fbcvt: ... CVT Name - ..." 调试信息（非标准模式标注 Not a CVT standard），最终把 pixclock、边距、hsync/vsync 长度、sync/vmode 写回模式结构并返回 0；输入参数非法时返回 1。
 // 名称：fb_find_mode_cvt
 // 地址：0xc054c8b8
 // 组件：Linux

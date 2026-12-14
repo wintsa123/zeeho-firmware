@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、pthread_rwlock_wrlock 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 fprintf、__assert_fail、pthread_rwlock_wrlock、pthread_rwlock_unlock，使用字符串 "BUG at file position %s:%d:%s "，并访问全局量 DAT_0003540c，根据条件分支处理。
 // 名称：FUN_0001deb8
 // 地址：0x1deb8
 // 组件：libnl-3.so.200.26.0

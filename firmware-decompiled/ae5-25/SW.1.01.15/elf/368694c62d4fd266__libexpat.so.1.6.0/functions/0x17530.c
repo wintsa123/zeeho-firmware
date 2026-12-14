@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XmlPrologStateInitExternalEntity、XML_ParserFree 的调用。
+// 功能：实现 XML_ExternalEntityParserCreate：初始化、分配或创建对象并建立所需关联；调用 FUN_00017300、XmlPrologStateInitExternalEntity、FUN_00013b30、FUN_00012a10、XML_ParserFree，操作全局量 LAB_0001771c，根据条件分支处理，包含循环遍历。
 // 名称：XML_ExternalEntityParserCreate
 // 地址：0x17530
 // 组件：libexpat.so.1.6.0

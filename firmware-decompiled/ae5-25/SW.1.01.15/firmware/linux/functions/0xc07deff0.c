@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sys_mkdir、sys_mknod 的调用。
+// 功能：创建默认根文件系统(default_rootfs)：sys_mkdir 创建 /dev(0755)，sys_mknod 创建字符设备 /dev/console(设备号5:1，权限0600)，sys_mkdir 创建 /root(0700)；任一步失败打印错误信息并返回负错误码，全部成功返回0。
 // 名称：default_rootfs
 // 地址：0xc07deff0
 // 组件：Linux

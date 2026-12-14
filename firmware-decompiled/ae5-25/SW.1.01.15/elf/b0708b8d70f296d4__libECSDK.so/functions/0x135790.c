@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：实现 batchCheckUpdate：设置、写入或发送数据；调用 CarbitECSDK::NetworkOTA::batchCheckUpdate、ecLog、pthread_mutex_lock、std::__throw_system_error、close，使用字符串 "DEBUG"，根据条件分支处理，读写参数对象字段。
 // 名称：batchCheckUpdate
 // 地址：0x135790
 // 组件：libECSDK.so

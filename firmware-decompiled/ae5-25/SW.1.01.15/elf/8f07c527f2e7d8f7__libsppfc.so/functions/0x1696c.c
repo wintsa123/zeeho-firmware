@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<int,SPCallbackBase*>>：处理相关业务逻辑；调用 _M_emplace_unique<std::pair<int, SPCallbackBase*> >、operator_new、std::_Rb_tree_decrement、operator_delete、std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_000169ba、LAB_000169ce，根据条件分支处理，包含循环遍历。
 // 名称：_M_emplace_unique<std::pair<int,SPCallbackBase*>>
 // 地址：0x1696c
 // 组件：libsppfc.so

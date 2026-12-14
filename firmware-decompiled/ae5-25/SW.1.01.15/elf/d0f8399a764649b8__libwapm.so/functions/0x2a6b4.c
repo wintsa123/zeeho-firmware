@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcVad_GaussianProbability、WebRtcSpl_DivW32W16 的调用。
+// 功能：实现 WebRtcVad_GmmProbability：处理相关业务逻辑；调用 WebRtcVad_GaussianProbability、FUN_0002a47c、WebRtcSpl_DivW32W16、WebRtcVad_FindMinimum，操作全局量 DAT_00044d78、DAT_00044d90，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcVad_GmmProbability
 // 地址：0x2a6b4
 // 组件：libwapm.so

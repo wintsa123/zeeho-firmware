@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、__get_free_pages 的调用。
+// 功能：按请求字节大小延迟初始化 SWIOTLB：向上取整为 2KB 槽数并计算页数，用 __get_free_pages 申请缓冲，失败打印错误返回 -ENOMEM，成功调用 swiotlb_late_init_with_tbl 并释放临时页。
 // 名称：swiotlb_late_init_with_default_size
 // 地址：0xc0543cd4
 // 组件：Linux

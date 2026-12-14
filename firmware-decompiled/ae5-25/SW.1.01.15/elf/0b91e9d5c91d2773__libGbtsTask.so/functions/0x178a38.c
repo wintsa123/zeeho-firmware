@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrSchedMessageGet 的调用。
+// 功能：实现 CsrBtHfCleanup_queue：清理、释放相关资源或注销对象；调用 CsrMessageQueuePop、CsrSchedMessageGet、CsrBtHfFreeDownstreamMessageContents、CsrBtCmFreeUpstreamMessageContents、CsrGeneralExceptionWithInfo，使用字符串 "Unhandled PRIM in HF Deinit"，并访问全局量 LAB_00178aca，根据条件分支处理。
 // 名称：CsrBtHfCleanup_queue
 // 地址：0x178a38
 // 组件：libGbtsTask.so

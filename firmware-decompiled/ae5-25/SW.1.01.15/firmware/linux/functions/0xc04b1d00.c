@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pagecache_get_page、create_empty_buffers 的调用。
+// 功能：截断块文件页尾：当文件偏移非块对齐时获取对应页，建立空 buffer_head，定位尾块并把块尾到页尾的数据清零，刷新 dcache、标记缓冲区脏并解锁释放页
 // 名称：block_truncate_page
 // 地址：0xc04b1d00
 // 组件：Linux

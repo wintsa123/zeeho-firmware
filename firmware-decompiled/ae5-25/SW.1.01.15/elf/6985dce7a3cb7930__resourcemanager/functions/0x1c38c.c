@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001a154、FUN_00024494、std::__cxx11::string::_M_dispose、FUN_00022384、operator_new，操作全局量 PTR_FUN_0001b010_1_0003e5d0、PTR_LAB_00019c2c_1_0003e470，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001c38c
 // 地址：0x1c38c
 // 组件：resourcemanager

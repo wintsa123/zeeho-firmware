@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_find_chan_by_id、rfc_send_disconnect_cfm 的调用。
+// 功能：实现 rfc_handle_disconnect_req：清理、释放相关资源或注销对象；调用 rfc_find_chan_by_id、rfc_send_disconnect_cfm、crank_channel_fsm、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_handle_disconnect_req
 // 地址：0x27fef4
 // 组件：libGbtsTask.so

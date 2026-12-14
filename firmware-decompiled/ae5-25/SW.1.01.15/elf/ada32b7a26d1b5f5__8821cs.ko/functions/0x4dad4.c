@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 session_tracker_add_cmd、session_tracker_del_cmd 的调用。
+// 功能：实现 rtw_st_ctl_rx：处理相关业务逻辑；调用 session_tracker_add_cmd、session_tracker_del_cmd，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_st_ctl_rx
 // 地址：0x4dad4
 // 组件：8821cs.ko

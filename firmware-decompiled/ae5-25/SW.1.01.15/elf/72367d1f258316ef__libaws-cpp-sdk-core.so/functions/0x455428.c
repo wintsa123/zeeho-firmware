@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：连接建立失败时以错误码调用用户的 on_connection_setup 回调
 // 名称：FUN_00455428
 // 地址：0x455428
 // 组件：libaws-cpp-sdk-core.so

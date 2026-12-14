@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：输出 cgroup.events 的内容：根据 cgroup 的 populated 计数是否非零打印 populated 1 或 0。
 // 名称：cgroup_events_show
 // 地址：0xc04568c0
 // 组件：Linux

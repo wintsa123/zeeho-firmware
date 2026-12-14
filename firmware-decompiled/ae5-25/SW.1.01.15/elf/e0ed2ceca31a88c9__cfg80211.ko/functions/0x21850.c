@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 genlmsg_put、nla_put 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 genlmsg_put、nla_put、nla_put_64bit、FUN_000217e0、FUN_0001d22c，使用字符串 "include/net/netlink.h"，并访问全局量 LAB_00021890，根据条件分支处理。
 // 名称：FUN_00021850
 // 地址：0x21850
 // 组件：cfg80211.ko

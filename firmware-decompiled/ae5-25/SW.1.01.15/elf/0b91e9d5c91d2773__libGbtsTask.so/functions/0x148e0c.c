@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 CsrBtHidhCmL2caModeChangeInd：处理相关业务逻辑；调用 CsrBtCml2caModeChangeReq_struct、CsrBtCmPutMessageDownstream、getDeviceIdFromCid、__stack_chk_fail，根据条件分支处理，读写参数对象字段，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：CsrBtHidhCmL2caModeChangeInd
 // 地址：0x148e0c
 // 组件：libGbtsTask.so

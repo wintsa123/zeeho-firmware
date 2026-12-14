@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audio::SPAudioTrack::destroy 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、track、audio::SPAudioTrack::destroy、FUN_00012060，使用字符串 "[AST][WRN]Failed to stop audio track(%s). "，并访问全局量 PTR_FUN_000125a4_1_00024e80，根据条件分支处理。
 // 名称：FUN_000125a4
 // 地址：0x125a4
 // 组件：as_spaudiorecord

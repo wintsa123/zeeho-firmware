@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：返回二元延迟估计质量，按 0x4000 减去质量累计值并钳位非负。
 // 名称：WebRtc_binary_last_delay_quality
 // 地址：0x8b4dc
 // 组件：libbt-ipc.so

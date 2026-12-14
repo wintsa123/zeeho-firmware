@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：实现 ehci_bus_resume：处理相关业务逻辑；调用 msleep、disableIRQinterrupts、DataSynchronizationBarrier、enableIRQinterrupts、_set_bit，操作全局量 LAB_000129e0、LAB_000129aa，根据条件分支处理，包含循环遍历。
 // 名称：ehci_bus_resume
 // 地址：0x12694
 // 组件：ehci-hcd.ko

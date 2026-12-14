@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_next_bit_le 的调用。
+// 功能：遍历单个 hctx 中忙碌的 tag：用 _find_next_bit_le 扫描位图，对置位 tag 调用回调函数，供请求超时/统计扫描使用。
 // 名称：bt_for_each
 // 地址：0xc0522a04
 // 组件：Linux

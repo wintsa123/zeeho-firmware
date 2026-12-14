@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorAdd 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、SUB168、undefined1、VectorAdd、VectorUnsignedFixedToFloat，操作全局量 DAT_0003f784，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00014058
 // 地址：0x14058
 // 组件：unzip

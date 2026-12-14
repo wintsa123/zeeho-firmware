@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string、std::__cxx11::string::c_str 的调用。
+// 功能：以当前 GMT 时间戳拼接给定日志文件名/后缀并构造日志用 shared_ptr<ostream>，返回新打开的日志流对象。
 // 名称：FUN_0038fc18
 // 地址：0x38fc18
 // 组件：libaws-cpp-sdk-core.so

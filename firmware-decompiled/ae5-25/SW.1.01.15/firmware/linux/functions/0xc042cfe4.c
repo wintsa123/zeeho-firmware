@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_workqueue_attrs 的调用。
+// 功能：为 sysfs 修改准备属性副本：调用 alloc_workqueue_attrs 分配新属性并复制 wq 当前的 cpumask 与 nice。
 // 名称：wq_sysfs_prep_attrs
 // 地址：0xc042cfe4
 // 组件：Linux

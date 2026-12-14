@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：创建结构化编码容器（size/parity/head/tail 四字段）并初始化。
 // 名称：QRinput_Struct_new
 // 地址：0x41ea96fa
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_gro_reset_offset、__pskb_pull_tail 的调用。
+// 功能：从 NAPI frag 缓冲接收报文：取出 napi->skb，调整 head/data_len 并确保以太网头线性，调用 dev_gro_receive 进行聚合，按结果合并、上送或复用 skb，无法复用则返回丢弃码 4。
 // 名称：napi_gro_frags
 // 地址：0xc062795c
 // 组件：Linux

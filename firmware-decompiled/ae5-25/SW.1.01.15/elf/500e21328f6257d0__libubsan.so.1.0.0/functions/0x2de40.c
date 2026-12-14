@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_internal_memset、VectorShiftRight 的调用。
+// 功能：实现 __asan_backtrace_dwarf_add：设置、写入或发送数据；调用 __asan_internal_memset、VectorShiftRight、FUN_0002be38、FUN_0002be68、FUN_0002be18，使用字符串 ".debug_info"，并访问全局量 LAB_0002e274，根据条件分支处理。
 // 名称：__asan_backtrace_dwarf_add
 // 地址：0x2de40
 // 组件：libubsan.so.1.0.0

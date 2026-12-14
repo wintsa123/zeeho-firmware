@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_insert_color 的调用。
+// 功能：把请求插入调度器红黑树：按请求的扇区键设置 rb_node 并调用 rb_insert_color 维护平衡，供后续按位置查找和排序调度。
 // 名称：elv_rb_add
 // 地址：0xc0518f48
 // 组件：Linux

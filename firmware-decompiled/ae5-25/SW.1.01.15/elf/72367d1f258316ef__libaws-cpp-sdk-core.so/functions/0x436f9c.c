@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_h2err_from_h2_code 的调用。
+// 功能：处理入站 WINDOW_UPDATE：流 ID 为 0 时更新连接窗口，增量 0 报 PROTOCOL_ERROR，增量加到 conn+0x1e8 溢出报 FLOW_CONTROL_ERROR，窗口过小时记录日志；流 ID 非 0 时查找活动流并调用 aws_h2_stream_on_decoder_window_update，异常转换为 H2 错误
 // 名称：FUN_00436f9c
 // 地址：0x436f9c
 // 组件：libaws-cpp-sdk-core.so

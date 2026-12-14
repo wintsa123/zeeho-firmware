@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x10 处的操作。
+// 功能：实现 rtw_secmicappendbyte：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xff00ff、0x100、0xff00ff00。
 // 名称：rtw_secmicappendbyte
 // 地址：0x14ece
 // 组件：8733bs.ko

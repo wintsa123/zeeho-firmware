@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、inode_init_always 的调用。
+// 功能：从超级块分配 inode 对象：优先调用 sb->s_op->alloc_inode，否则从 inode_cachep 取；随后 inode_init_always 初始化，失败则释放并返回 NULL。
 // 名称：alloc_inode
 // 地址：0xc04a26b4
 // 组件：Linux

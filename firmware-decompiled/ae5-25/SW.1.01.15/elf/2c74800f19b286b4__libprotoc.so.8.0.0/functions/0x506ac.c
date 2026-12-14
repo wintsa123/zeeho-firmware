@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateInterface：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::ServiceGenerator::GenerateInterface、google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent、GenerateMethodSignatures、google::protobuf::io::Printer::Outdent，返回处理结果。
 // 名称：GenerateInterface
 // 地址：0x506ac
 // 组件：libprotoc.so.8.0.0

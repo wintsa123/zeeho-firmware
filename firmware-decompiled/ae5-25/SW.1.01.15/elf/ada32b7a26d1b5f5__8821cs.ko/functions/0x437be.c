@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_ies_get_chbw、printk 的调用。
+// 功能：实现 rtw_check_for_vht20：检查条件或比较数据并返回判断结果；调用 rtw_ies_get_chbw、printk、s、rtw_get_ie，使用字符串 "%s%sRTW: %s(%s) vht80 is not allowed without …"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_check_for_vht20
 // 地址：0x437be
 // 组件：8821cs.ko

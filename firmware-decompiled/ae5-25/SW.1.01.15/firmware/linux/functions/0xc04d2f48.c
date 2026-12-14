@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 squashfs_export_iget 的调用。
+// 功能：处理 NFS 文件句柄的 dentry 请求：校验句柄长度/代际后调用 squashfs_export_iget 取 inode 并返回 dentry。
 // 名称：squashfs_fh_to_dentry
 // 地址：0xc04d2f48
 // 组件：Linux

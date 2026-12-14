@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
+// 功能：实现 policy_cache_set_mapping：设置、写入或发送数据；调用 sk_num、sk_value、OBJ_obj2nid、policy_cache_find_data、policy_data_new，操作全局量 LAB_001f0cbe、LAB_001f0ce6，根据条件分支处理，包含循环遍历。
 // 名称：policy_cache_set_mapping
 // 地址：0x1f0c00
 // 组件：libECSDK.so

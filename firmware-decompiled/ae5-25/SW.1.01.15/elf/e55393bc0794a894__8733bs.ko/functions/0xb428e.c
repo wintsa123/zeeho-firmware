@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 EFUSE_GetMaskArray_MP_8733B_MSDIO：查询、读取或获取所需数据；包含循环遍历，读写参数对象字段，使用常量 0x1b4bc3。
 // 名称：EFUSE_GetMaskArray_MP_8733B_MSDIO
 // 地址：0xb428e
 // 组件：8733bs.ko

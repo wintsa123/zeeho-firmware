@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、rtw_end_of_queue_search 的调用。
+// 功能：实现 rtw_txpwr_lmt_list_free：清理、释放相关资源或注销对象；调用 mutex_lock_interruptible、rtw_end_of_queue_search、strlen、dbg_rtw_vmfree、mutex_unlock，使用字符串 "rtw_txpwr_lmt_list_free"，包含循环遍历，读写参数对象字段。
 // 名称：rtw_txpwr_lmt_list_free
 // 地址：0x47da2
 // 组件：8821cs.ko

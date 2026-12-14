@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfg80211_iter_combinations 的调用。
+// 功能：实现 cfg80211_check_combinations：检查条件或比较数据并返回判断结果；调用 cfg80211_iter_combinations，根据条件分支处理，返回处理结果。
 // 名称：cfg80211_check_combinations
 // 地址：0x12814
 // 组件：cfg80211.ko

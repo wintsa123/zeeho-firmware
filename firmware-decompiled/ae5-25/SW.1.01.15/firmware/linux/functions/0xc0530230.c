@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 1。
+// 功能：按 netlink 协议与类型查找可用的 kobject namespace
 // 名称：kobj_ns_netlink
 // 地址：0xc0530230
 // 组件：Linux

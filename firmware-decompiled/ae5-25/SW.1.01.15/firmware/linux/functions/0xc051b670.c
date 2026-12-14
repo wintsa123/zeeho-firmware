@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：统计当前 plug 中属于指定队列的请求数：MQ 队列检查 mq_list 队列内请求的 q 指针，legacy 队列只判断 plug 队列指针匹配。
 // 名称：blk_plug_queued_count
 // 地址：0xc051b670
 // 组件：Linux

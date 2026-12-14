@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 GTestLog 内部用于日志输出的 ostream 引用。
 // 名称：GetStream
 // 地址：0xb99a8
 // 组件：libtesting-resources.so

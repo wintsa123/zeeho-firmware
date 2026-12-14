@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Utils::StringUtils::ToLower_abi_cxx11_ 的调用。
+// 功能：按小写头名从响应头 map 取出头值，缺失时返回空串的 const 引用。
 // 名称：GetHeader
 // 地址：0x38a8b6
 // 组件：libaws-cpp-sdk-core.so

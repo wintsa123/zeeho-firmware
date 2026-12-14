@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：请求重启传输：记录重启日志，并用内存屏障清除取消标志 +0x1f0 与 +0x88 原子标志。
 // 名称：Restart
 // 地址：0x3e2d0
 // 组件：libvehiclesignalmodule.so

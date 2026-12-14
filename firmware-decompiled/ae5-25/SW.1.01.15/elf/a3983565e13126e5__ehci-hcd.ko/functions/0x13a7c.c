@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_calc_bus_time、LZCOUNT 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_00010d04、usb_calc_bus_time、LZCOUNT、FUN_000131f0、memcpy，操作全局量 LAB_00013a90、LAB_00013bd6，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00013a7c
 // 地址：0x13a7c
 // 组件：ehci-hcd.ko

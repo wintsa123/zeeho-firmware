@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：保存请求签名完成回调 std::function<void(const HttpRequest&)> 到成员偏移 +0x5c
 // 名称：SetRequestSignedHandler
 // 地址：0x312e1c
 // 组件：libaws-cpp-sdk-core.so

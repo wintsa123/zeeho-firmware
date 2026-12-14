@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::setUpdatesEnabled 的调用。
+// 功能：实现 rowCountChanged：检查条件或比较数据并返回判断结果；调用 QTableView::rowCountChanged、QWidget::setUpdatesEnabled、FUN_41924a50，根据条件分支处理，返回处理结果。
 // 名称：rowCountChanged
 // 地址：0x419368e4
 // 组件：libQt5Widgets.so.5.3.2

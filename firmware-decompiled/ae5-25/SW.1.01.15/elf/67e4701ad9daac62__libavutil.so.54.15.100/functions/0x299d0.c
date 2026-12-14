@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、av_strlcpy 的调用。
+// 功能：实现 av_parse_color：解析输入并执行相应处理流程；调用 strlen、av_strlcpy、strchr、av_strcasecmp、av_get_random_seed，使用字符串 "random"，并访问全局量 DAT_00057ec8，根据条件分支处理。
 // 名称：av_parse_color
 // 地址：0x299d0
 // 组件：libavutil.so.54.15.100

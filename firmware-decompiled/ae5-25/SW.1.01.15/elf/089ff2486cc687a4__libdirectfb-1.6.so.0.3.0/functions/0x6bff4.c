@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod 的调用。
+// 功能：实现 WaitForDataWithTimeout：执行同步、等待或加解锁操作；调用 DirectFB::IDataBuffer_Real::WaitForDataWithTimeout、__aeabi_uldivmod，读写参数对象字段，返回处理结果。
 // 名称：WaitForDataWithTimeout
 // 地址：0x6bff4
 // 组件：libdirectfb-1.6.so.0.3.0

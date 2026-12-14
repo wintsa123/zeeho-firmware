@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、audioPrint 的调用。
+// 功能：实现 AudioGetTime：查询、读取或获取所需数据；调用 clock_gettime、audioPrint、exit，使用字符串 "<4>[%s %s %s %d] BUG:"，根据条件分支处理，读写参数对象字段。
 // 名称：AudioGetTime
 // 地址：0x2b8a8
 // 组件：libadriver.so.2.14.4

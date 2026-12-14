@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x1c 处的函数指针间接调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00030f98、FUN_00031a2c、FUN_0001bb64、FUN_0003cd9c，使用字符串 "Local Hostname %#s.local already in use; will…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001bc20
 // 地址：0x1bc20
 // 组件：mdnsd

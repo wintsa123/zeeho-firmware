@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlOutputBufferCreateBuffer、xmlNewTextWriter 的调用。
+// 功能：实现 xmlNewTextWriterMemory：初始化、分配或创建对象并建立所需关联；调用 xmlOutputBufferCreateBuffer、FUN_000b951c、xmlNewTextWriter、xmlOutputBufferClose，使用字符串 "xmlNewTextWriterMemory : out of memory! "，根据条件分支处理。
 // 名称：xmlNewTextWriterMemory
 // 地址：0xb9808
 // 组件：libxml2.so.2.9.4

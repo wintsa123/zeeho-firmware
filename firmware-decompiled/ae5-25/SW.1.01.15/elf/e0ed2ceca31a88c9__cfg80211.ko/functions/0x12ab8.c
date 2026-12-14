@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ieee80211_hdrlen、skb_copy_bits 的调用。
+// 功能：实现 ieee80211_data_to_8023_exthdr：处理相关业务逻辑；调用 ieee80211_hdrlen、skb_copy_bits、__pskb_pull_tail、skb_push，操作全局量 LAB_00012b5a、LAB_00012d22，根据条件分支处理，读写参数对象字段。
 // 名称：ieee80211_data_to_8023_exthdr
 // 地址：0x12ab8
 // 组件：cfg80211.ko

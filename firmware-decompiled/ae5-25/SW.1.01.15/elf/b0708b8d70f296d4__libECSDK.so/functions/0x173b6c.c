@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::Value、_M_erase 的调用。
+// 功能：实现 validate：检查条件或比较数据并返回判断结果；调用 Json::CharReaderBuilder::validate、Value::Value、_M_erase、FUN_001722a0、_M_insert_unique<std::__cxx11::string>，使用字符串 "collectComments"，并访问全局量 LAB_00173e0c，根据条件分支处理。
 // 名称：validate
 // 地址：0x173b6c
 // 组件：libECSDK.so

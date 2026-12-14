@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、rtw_mfree_stainfo 的调用。
+// 功能：实现 rtw_mfree_all_stainfo：处理相关业务逻辑；调用 rtw_end_of_queue_search、rtw_mfree_stainfo、__local_bh_enable_ip，包含循环遍历，读写参数对象字段。
 // 名称：rtw_mfree_all_stainfo
 // 地址：0x4dc7e
 // 组件：8733bs.ko

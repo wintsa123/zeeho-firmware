@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、CTLOG_STORE_get0_log_by_id 的调用。
+// 功能：实现 SCT_print：输出日志或调试信息；调用 BIO_printf、v1、CTLOG_STORE_get0_log_by_id、BIO_hex_string、CTLOG_get0_name，使用字符串 "%*sSigned Certificate Timestamp:"，并访问全局量 LAB_000a4394，根据条件分支处理。
 // 名称：SCT_print
 // 地址：0xa41fc
 // 组件：libcrypto.so.1.1

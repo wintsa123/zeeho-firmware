@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ac6_get_next 的调用。
+// 功能：seq_file 下一任播地址回调：调用 ac6_get_next 并推进位置。
 // 名称：ac6_seq_next
 // 地址：0xc0698538
 // 组件：Linux

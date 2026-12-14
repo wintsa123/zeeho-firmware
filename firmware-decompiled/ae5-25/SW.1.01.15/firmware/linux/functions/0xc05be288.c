@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：根据 hub 端口特性调整设备 removable 属性：读取端口状态并设置下游设备的 removable 标志。
 // 名称：usb_hub_adjust_deviceremovable
 // 地址：0xc05be288
 // 组件：Linux

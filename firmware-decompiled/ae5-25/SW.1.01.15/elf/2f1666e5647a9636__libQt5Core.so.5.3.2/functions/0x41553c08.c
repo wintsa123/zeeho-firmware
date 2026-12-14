@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QtPrivate::QStringList_contains 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_414d5462、QString::fromLatin1_helper、QtPrivate::QStringList_contains、FUN_414e5ca0、FUN_414d7bdc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41553c08
 // 地址：0x41553c08
 // 组件：libQt5Core.so.5.3.2

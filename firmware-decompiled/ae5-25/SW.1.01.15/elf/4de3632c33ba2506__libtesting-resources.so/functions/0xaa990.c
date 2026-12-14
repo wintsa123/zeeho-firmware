@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::IsTrue、testing::internal::GTestLog::GTestLog 的调用。
+// 功能：按 XML 元素名返回允许属性列表（宽表版本）：testsuites/testsuite 用 disabled 属性组，testcase 用 10 项 classname 属性组，未知元素记日志。
 // 名称：FUN_000aa990
 // 地址：0xaa990
 // 组件：libtesting-resources.so

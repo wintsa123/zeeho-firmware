@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 btSrv_disconnect：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv_disconnect、__android_log_print、pstBtAddr、abort、ProfileConnectManager::getInstance，使用字符串 "BlueToothImpl"，并访问全局量 DAT_00050c37，根据条件分支处理。
 // 名称：btSrv_disconnect
 // 地址：0x3ceec
 // 组件：libbluetooth_service.so

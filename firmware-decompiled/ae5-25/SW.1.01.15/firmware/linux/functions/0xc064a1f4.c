@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf 的调用。
+// 功能：在指定协议族已绑定的 logger 上输出 trace 日志：vsnprintf 格式化消息后调用 logger 的 log 回调，未绑定则直接返回。
 // 名称：nf_log_trace
 // 地址：0xc064a1f4
 // 组件：Linux

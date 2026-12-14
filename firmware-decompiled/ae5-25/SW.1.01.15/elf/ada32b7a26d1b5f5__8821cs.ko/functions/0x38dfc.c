@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_set_hwreg、rtw_btcoex_MediaStatusNotify 的调用。
+// 功能：实现 setopmode_hdl：处理相关业务逻辑；调用 rtw_hal_set_hwreg、rtw_btcoex_MediaStatusNotify，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：setopmode_hdl
 // 地址：0x38dfc
 // 组件：8821cs.ko

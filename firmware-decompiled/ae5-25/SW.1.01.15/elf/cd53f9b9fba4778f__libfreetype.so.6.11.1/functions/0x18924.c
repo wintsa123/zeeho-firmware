@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_MulDiv 的调用。
+// 功能：实现 FT_Matrix_Multiply_Scaled：处理相关业务逻辑；调用 FT_MulDiv，根据条件分支处理，读写参数对象字段。
 // 名称：FT_Matrix_Multiply_Scaled
 // 地址：0x18924
 // 组件：libfreetype.so.6.11.1

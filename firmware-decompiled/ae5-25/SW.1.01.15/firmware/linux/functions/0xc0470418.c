@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：重算 shmem inode 的页数差值：比较已分配页与配额使用，更新 inode 的 i_blocks 与 sb 已用页统计。
 // 名称：shmem_recalc_inode
 // 地址：0xc0470418
 // 组件：Linux

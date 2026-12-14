@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __devcgroup_check_permission 的调用。
+// 功能：devcgroup_inode_mknod 回调：仅在创建字符/块设备节点（S_IFCHR/S_IFBLK）时检查权限，从传入 dev 中解析主次设备号并调用 __devcgroup_check_permission，非设备节点直接放行。
 // 名称：devcgroup_inode_mknod
 // 地址：0xc0504e94
 // 组件：Linux

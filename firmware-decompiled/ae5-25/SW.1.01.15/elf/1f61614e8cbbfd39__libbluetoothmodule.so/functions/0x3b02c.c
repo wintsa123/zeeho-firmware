@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：对指定蓝牙地址发起配对，返回底层调用是否非零。
 // 名称：BTIMPL_CreateBond
 // 地址：0x3b02c
 // 组件：libbluetoothmodule.so

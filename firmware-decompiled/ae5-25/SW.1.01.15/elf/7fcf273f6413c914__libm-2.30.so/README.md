@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 394 · 未确认 369 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 394 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/rootfs/lib/libm-2.30.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · entry、matherr、feclearexcept。以下功能依据静态注释推断。
+共享库 · entry、fegetexceptflag、fetestexcept。以下功能依据静态注释推断。
 
 - [0x41f172d8](functions/0x41f172d8.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x41f173a0](functions/0x41f173a0.c) 直接返回常量 0。
-- [0x41f173a4](functions/0x41f173a4.c) 直接返回常量 0。
+- [0x41f173bc](functions/0x41f173bc.c) 实现 fegetexceptflag：处理相关业务逻辑；返回处理结果。
+- [0x41f17490](functions/0x41f17490.c) 实现 fetestexcept：处理相关业务逻辑；返回处理结果。
 
 ## 调用线索
 

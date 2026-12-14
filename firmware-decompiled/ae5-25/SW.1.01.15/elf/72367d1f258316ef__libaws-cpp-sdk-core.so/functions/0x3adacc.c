@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断左侧毫秒时长是否大于等于右侧时长，实现为对 operator< 取反。
 // 名称：operator>=
 // 地址：0x3adacc
 // 组件：libaws-cpp-sdk-core.so

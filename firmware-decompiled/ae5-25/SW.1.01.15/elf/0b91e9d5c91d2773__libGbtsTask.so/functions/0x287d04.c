@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_free_upstream_primitive、CsrPmemFree 的调用。
+// 功能：实现 dm_free_primitive：清理、释放相关资源或注销对象；调用 block、dm_free_upstream_primitive、CsrPmemFree、dm_free_downstream_primitive，根据条件分支处理。
 // 名称：dm_free_primitive
 // 地址：0x287d04
 // 组件：libGbtsTask.so

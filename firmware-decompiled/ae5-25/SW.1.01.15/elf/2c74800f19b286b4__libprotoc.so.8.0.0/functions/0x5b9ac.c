@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateParser：处理相关业务逻辑；调用 google::protobuf::compiler::java::MessageGenerator::GenerateParser、google::protobuf::io::Printer::Print、AbstractParser<$classname$>、google::protobuf::io::Printer::Indent、parsePartialFrom，使用字符串 "public static com.google.protobuf…
 // 名称：GenerateParser
 // 地址：0x5b9ac
 // 组件：libprotoc.so.8.0.0

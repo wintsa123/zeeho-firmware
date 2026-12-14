@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：按尺寸表计算 skb 的调整后包长：若 stab 存在，把 skb->len 加上 stab 的 overhead 后按 size/shift/mask 查 size 表计算分段包长，再左移 cell_align 得到结果并写回 skb->len，最小值为 1。
 // 名称：__qdisc_calculate_pkt_len
 // 地址：0xc063e85c
 // 组件：Linux

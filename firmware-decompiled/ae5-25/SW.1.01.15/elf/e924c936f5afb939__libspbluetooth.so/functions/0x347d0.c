@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTAudioMgr_allowAudioIn：处理相关业务逻辑；调用 spbt::SPBlueToothImpl::BTAudioMgr_allowAudioIn、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTAudioMgr_allowAudioIn"，根据条件分支处理，读写参数对象字段。
 // 名称：BTAudioMgr_allowAudioIn
 // 地址：0x347d0
 // 组件：libspbluetooth.so

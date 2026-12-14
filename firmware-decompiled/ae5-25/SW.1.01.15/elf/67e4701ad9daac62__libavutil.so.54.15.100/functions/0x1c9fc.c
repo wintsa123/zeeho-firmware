@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_cpu_flags 的调用。
+// 功能：实现 av_set_cpu_flags_mask：设置、写入或发送数据；调用 av_get_cpu_flags，操作全局量 DAT_0005c3d0、DAT_0005c3cc。
 // 名称：av_set_cpu_flags_mask
 // 地址：0x1c9fc
 // 组件：libavutil.so.54.15.100

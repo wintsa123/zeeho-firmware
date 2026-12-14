@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_3 与掩码 2 按位与的结果是否为零。
+// 功能：实现 doKerning：处理相关业务逻辑；调用 QFontEngine::doKerning、FUN_41b0c936，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：doKerning
 // 地址：0x41b0c968
 // 组件：libQt5Gui.so.5.3.2

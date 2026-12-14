@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_user_4、mutex_unlock 的调用。
+// 功能：binder 线程读的核心：等待并取出线程/proc 的待办事务，向用户缓冲写入 BR_NOOP/BR_TRANSACTION/BR_REPLY/BR_DEAD_REPLY 等命令，搬运事务数据与对象偏移并维护 todo 链表。
 // 名称：binder_thread_read
 // 地址：0xc060ec90
 // 组件：Linux

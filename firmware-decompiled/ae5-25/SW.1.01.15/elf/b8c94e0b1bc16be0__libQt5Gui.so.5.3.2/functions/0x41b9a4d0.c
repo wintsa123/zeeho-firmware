@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 piVar3 偏移 5 处的操作。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_41ad6b32、QPolygonF、FUN_41ad6ecc、FUN_41ade9a8，使用字符串 "QPolygonF("，根据条件分支处理，包含循环遍历。
 // 名称：operator<<
 // 地址：0x41b9a4d0
 // 组件：libQt5Gui.so.5.3.2

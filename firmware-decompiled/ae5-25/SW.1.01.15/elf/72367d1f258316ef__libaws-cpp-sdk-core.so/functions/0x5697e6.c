@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire 的调用。
+// 功能：从外部组件初始化日志记录器：分配 0x14 实现结构，保存调用者提供的通道、格式化器、写入器及分配器，设置级别并绑定外部 vtable；分配失败返回 -1。
 // 名称：aws_logger_init_from_external
 // 地址：0x5697e6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPlatformPixmap::create 的调用。
+// 功能：实现 doInit：初始化、分配或创建对象并建立所需关联；调用 QPixmap::doInit、QPlatformPixmap::create、FUN_41afc314，根据条件分支处理，返回处理结果。
 // 名称：doInit
 // 地址：0x41afae26
 // 组件：libQt5Gui.so.5.3.2

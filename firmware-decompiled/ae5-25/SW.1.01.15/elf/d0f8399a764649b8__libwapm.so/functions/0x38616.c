@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CriticalSectionScoped::CriticalSectionScoped、CriticalSectionScoped 的调用。
+// 功能：实现 StopDebugRecording：输出日志或调试信息；调用 webrtc::AudioProcessingImpl::StopDebugRecording、CriticalSectionScoped::CriticalSectionScoped、CriticalSectionScoped::~CriticalSectionScoped，返回处理结果。
 // 名称：StopDebugRecording
 // 地址：0x38616
 // 组件：libwapm.so

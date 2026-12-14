@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41929930、FUN_41873a42。
+// 功能：实现 itemDelegateForColumn：处理相关业务逻辑；调用 QAbstractItemView::itemDelegateForColumn、FUN_41929930、FUN_41873a42、FUN_4186e0fe、FUN_4186e0e4，根据条件分支处理，返回处理结果。
 // 名称：itemDelegateForColumn
 // 地址：0x4192607a
 // 组件：libQt5Widgets.so.5.3.2

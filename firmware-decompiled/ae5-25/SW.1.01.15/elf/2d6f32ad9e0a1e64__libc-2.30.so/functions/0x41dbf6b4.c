@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_sgetn 的调用。
+// 功能：实现 fread_unlocked：处理相关业务逻辑；调用 _IO_sgetn、FUN_41e2ee08，根据条件分支处理，返回处理结果。
 // 名称：fread_unlocked
 // 地址：0x41dbf6b4
 // 组件：libc-2.30.so

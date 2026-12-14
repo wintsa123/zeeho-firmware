@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kfree 的调用。
+// 功能：释放由 sock_kmalloc 分配的内存：kfree 并从 sk_omem_alloc 减去长度，内存为空时触发一次 WARN。
 // 名称：sock_kfree_s
 // 地址：0xc0618718
 // 组件：Linux

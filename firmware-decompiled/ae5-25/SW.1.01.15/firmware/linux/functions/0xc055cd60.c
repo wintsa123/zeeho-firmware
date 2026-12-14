@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 puts_queue 的调用。
+// 功能：小键盘方向键生成：按当前键盘模式和键码构造 ESC [ 或 ESC O 前缀序列并 puts_queue 输出。
 // 名称：k_cur.part.0
 // 地址：0xc055cd60
 // 组件：Linux

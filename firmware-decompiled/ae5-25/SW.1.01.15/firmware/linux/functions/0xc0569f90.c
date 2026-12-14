@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_interruptible、gckKERNEL_Notify 的调用。
+// 功能：galcore VG 工作线程：down_interruptible 等待事件信号量，唤醒后调用 gckKERNEL_Notify 分发事件；收到停止状态后循环 gckOS_Delay 并检测 kthread_should_stop 退出。
 // 名称：threadRoutineVG
 // 地址：0xc0569f90
 // 组件：Linux

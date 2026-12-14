@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_eh_tur、scsi_eh_try_stu_part_0 的调用。
+// 功能：对错误处理中的设备循环执行 TUR/STU 测试，成功则将命令移出并标记设备恢复。
 // 名称：scsi_eh_test_devices
 // 地址：0xc05978e4
 // 组件：Linux

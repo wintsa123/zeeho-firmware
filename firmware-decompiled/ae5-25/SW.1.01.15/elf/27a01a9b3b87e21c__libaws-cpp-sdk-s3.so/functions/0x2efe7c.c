@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：实现 __make_move_if_noexcept_iterator<Aws::S3::Model::InventoryOptionalField,std::move_iterator<Aws::S…：复制、移动或整理数据；调用 std::move_iterator<Aws::S3::Model::InventoryOptionalField*> >、std::move_iterator<Aws::S3::Model::InventoryOptionalField*>>、move_iterator。
 // 名称：__make_move_if_noexcept_iterator<Aws::S3::Model::InventoryOptionalField,std::move_iterator<Aws::S3::Model::InventoryOptionalField*>>
 // 地址：0x2efe7c
 // 组件：libaws-cpp-sdk-s3.so

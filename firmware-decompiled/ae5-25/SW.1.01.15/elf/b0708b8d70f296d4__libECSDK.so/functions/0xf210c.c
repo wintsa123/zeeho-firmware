@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECContext::getWifiPhoneIp_abi_cxx11_、std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 getWifiPhoneIp：查询、读取或获取所需数据；调用 CarbitECSDK::ECSDKImp::getWifiPhoneIp、ECContext::getWifiPhoneIp_abi_cxx11_、std::__cxx11::string::_M_assign，返回处理结果。
 // 名称：getWifiPhoneIp
 // 地址：0xf210c
 // 组件：libECSDK.so

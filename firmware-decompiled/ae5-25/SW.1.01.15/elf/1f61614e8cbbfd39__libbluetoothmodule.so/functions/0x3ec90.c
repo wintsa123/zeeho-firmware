@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：取消正在进行的电话本加载。
 // 名称：BTPhonebookIMPL_cancelloading
 // 地址：0x3ec90
 // 组件：libbluetoothmodule.so

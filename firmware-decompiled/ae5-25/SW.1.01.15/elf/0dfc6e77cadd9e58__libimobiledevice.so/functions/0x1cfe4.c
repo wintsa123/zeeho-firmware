@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_client_free、mutex_destroy 的调用。
+// 功能：实现 sbservices_client_free：清理、释放相关资源或注销对象；调用 property_list_service_client_free、mutex_destroy、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sbservices_client_free
 // 地址：0x1cfe4
 // 组件：libimobiledevice.so

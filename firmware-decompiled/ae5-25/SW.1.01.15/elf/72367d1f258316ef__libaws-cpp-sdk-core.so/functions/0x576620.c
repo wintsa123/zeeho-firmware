@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x20 写入 iVar1 偏移 0xc 处的操作。
+// 功能：创建空 cJSON 数组节点：分配节点并把类型设为 0x20
 // 名称：cJSON_CreateArray
 // 地址：0x576620
 // 组件：libaws-cpp-sdk-core.so

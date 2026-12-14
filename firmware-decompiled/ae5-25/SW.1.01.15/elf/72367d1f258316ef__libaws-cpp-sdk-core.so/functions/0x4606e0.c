@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_task_scheduler_cancel_task 的调用。
+// 功能：取消事件循环调度器中尚未执行的任务
 // 名称：FUN_004606e0
 // 地址：0x4606e0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__gnet_stats_copy_basic 的调用。
+// 功能：创建速率估计器：分配估计器节点并初始化定时器，绑定 bstats/rate_est/锁/running 状态，将其插入全局估计器红黑树后启动周期定时器；失败返回错误码。
 // 名称：gen_new_estimator
 // 地址：0xc0621bb0
 // 组件：Linux

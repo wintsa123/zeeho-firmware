@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __normal_iterator 的调用。
+// 功能：实现 operator-：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、__normal_iterator。
 // 名称：operator-
 // 地址：0x1d7508
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：尝试应用一个 fb_videomode：把 param_3 模式的 xres/yres、时序、sync/vm/flags 填入 var，设置 bits_per_pixel=param_4、xres_virtual/yres_virtual 等于分辨率、xoffset/yoffset 清零，activate 置位 bit1（FB_ACTIVATE_TEST）；若 fbops->fb_set_par（+0x14）存在则调用它验证并返回其结果，回调缺失直接返回 0；返回前清除 activate bit1。
 // 名称：fb_try_mode
 // 地址：0xc054beb8
 // 组件：Linux

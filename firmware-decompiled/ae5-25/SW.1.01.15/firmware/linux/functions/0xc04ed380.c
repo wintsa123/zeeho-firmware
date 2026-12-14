@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_use_file_start、try_module_get 的调用。
+// 功能：debugfs 全代理 open 实现：校验节点有效并 try_module_get 持有模块，分配代理 fops 结构，把底层 read/write/poll/ioctl/llseek 包装为代理回调后调用真实 open。
 // 名称：full_proxy_open
 // 地址：0xc04ed380
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：proc_alloc_inode：从 proc_inode 专用 kmem_cache 分配 inode 对象；分配成功后清零前 6 个字段及第 8 个字段（proc_inode 私有区初始化），返回给 VFS inode 分配流程。
 // 名称：proc_alloc_inode
 // 地址：0xc04c3acc
 // 组件：Linux

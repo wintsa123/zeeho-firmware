@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_sink_get_state、bw_debug 的调用。
+// 功能：按号码查询联系人姓名接口：校验 PBAP 与 HFP 状态后调用 lib_pbap_lookup_by_number。
 // 名称：btAPI_PBAPC_Get_Number
 // 地址：0x4f160
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、strlen 的调用。
+// 功能：实现 cli_txt_list_del_word：处理相关业务逻辑；调用 strchr、strlen、dup_binstr、cli_txt_list_del、free，根据条件分支处理，读写参数对象字段。
 // 名称：cli_txt_list_del_word
 // 地址：0x1a738
 // 组件：libwpa_cli.so

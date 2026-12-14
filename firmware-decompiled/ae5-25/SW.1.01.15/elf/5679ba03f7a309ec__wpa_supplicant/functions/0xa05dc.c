@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_2 偏移 0x24 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_00096a48，使用字符串 "EAP-WSC: Timeout while waiting for an Externa…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a05dc
 // 地址：0xa05dc
 // 组件：wpa_supplicant

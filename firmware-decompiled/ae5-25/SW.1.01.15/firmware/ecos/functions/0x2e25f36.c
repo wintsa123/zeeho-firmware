@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_2 偏移 0xc 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02e6869e、FUN_ram_02e6aab0、FUN_ram_02e6a352、FUN_ram_02d10b6c、FUN_ram_02ddb924，使用字符串 "[%s], [line]: %d, invalid input null ptr. "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e25f36
 // 地址：0x2e25f36
 // 组件：eCos

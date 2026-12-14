@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_inode_pseudo、get_next_ino 的调用。
+// 功能：分配匿名 inode：new_inode_pseudo 创建 inode，get_next_ino 赋 inode 号；设置 i_mode=0x180、i_size=7、从当前进程 cred(任务+0x308) 取 uid/gid，置 S_PRIVATE(0x200) 标志，设置 mapping 的 a_ops 与操作表并用 current_time 填充 atime/mtime/ctime；失败返回 ERR_PTR(-ENOMEM)。
 // 名称：alloc_anon_inode
 // 地址：0xc04aa8fc
 // 组件：Linux

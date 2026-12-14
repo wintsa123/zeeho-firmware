@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_online 的调用。
+// 功能：CPU 热插拔上线回调：调用 cpufreq_online 初始化该 CPU 的 policy 并返回 0。
 // 名称：cpuhp_cpufreq_online
 // 地址：0xc05f28a8
 // 组件：Linux

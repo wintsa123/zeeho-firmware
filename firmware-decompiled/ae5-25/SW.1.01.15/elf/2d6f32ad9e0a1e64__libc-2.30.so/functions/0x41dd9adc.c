@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset、free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN_41dd96a8、FUN_41dd9748、FUN_41dda89c、free，操作全局量 DAT_41e6307c、DAT_41e630a0，根据条件分支处理。
 // 名称：FUN_41dd9adc
 // 地址：0x41dd9adc
 // 组件：libc-2.30.so

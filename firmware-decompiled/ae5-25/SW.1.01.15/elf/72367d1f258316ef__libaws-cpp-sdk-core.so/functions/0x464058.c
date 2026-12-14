@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_event_loop_unsubscribe_from_io_events 的调用。
+// 功能：socket 连接超时任务：超时后解除 IO 订阅并设置超时错误
 // 名称：FUN_00464058
 // 地址：0x464058
 // 组件：libaws-cpp-sdk-core.so

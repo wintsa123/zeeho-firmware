@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fromUtf8 的调用。
+// 功能：把 std::__cxx11::string 转成 QString。
 // 名称：fromStdString
 // 地址：0x27e10
 // 组件：libdashclustormodule.so

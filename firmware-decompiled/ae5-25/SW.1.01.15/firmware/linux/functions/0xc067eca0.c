@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 piVar2 偏移 4 处的操作。
+// 功能：设备MTU变更时同步FIB：遍历fib_info，更新使用该输出设备的fib_nh的fib_mtu并调整advmss。
 // 名称：fib_sync_mtu
 // 地址：0xc067eca0
 // 组件：Linux

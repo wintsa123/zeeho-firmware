@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_proxy_user_data_destroy 的调用。
+// 功能：代理连接成功回调：先通知保存的连接/通道回调；无错误时把传入连接同时存入 proxy_connection 与 final_connection 字段并置状态为 4，有错误时销毁代理用户数据
 // 名称：FUN_00448910
 // 地址：0x448910
 // 组件：libaws-cpp-sdk-core.so

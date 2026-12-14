@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockdownd_client_new、lockdownd_query_type 的调用。
+// 功能：实现 lockdownd_client_new_with_handshake：初始化、分配或创建对象并建立所需关联；调用 lockdownd_client_new、lockdownd_query_type、free、lockdownd_get_value、plist_get_string_val，使用字符串 "ProductVersion"，并访问全局量 LAB_00019f70，根据条件分支处理。
 // 名称：lockdownd_client_new_with_handshake
 // 地址：0x19ed8
 // 组件：libimobiledevice-1.0.so.6.0.1

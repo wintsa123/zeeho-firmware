@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QString::fromLatin1_helper 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、__cxa_guard_acquire、QString::fromLatin1_helper、QFactoryLoader::QFactoryLoader、FUN_41ad6ade，使用字符串 "/platforminputcontexts"，并访问全局量 DAT_41bfa790，根据条件分支处理。
 // 名称：FUN_41ada6fc
 // 地址：0x41ada6fc
 // 组件：libQt5Gui.so.5.3.2

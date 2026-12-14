@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_sacktag_one、tcp_rate_skb_delivered 的调用。
+// 功能：SACK 合并时更新被移位 skb 的统计：调整 sacked 计数、丢失标记与内存记账，必要时释放空 skb。
 // 名称：tcp_shifted_skb
 // 地址：0xc0660020
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_mallocz、av_log、Theora、avpriv_set_pts_info、FUN_00077afc，使用字符串 "Unknown header type %X "，并访问全局量 LAB_000773a2，根据条件分支处理。
 // 名称：FUN_00077334
 // 地址：0x77334
 // 组件：libavformat.so.56.15.102

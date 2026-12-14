@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、FilePlayerCallback::FilePlayerCallback 的调用。
+// 功能：实现 establishCallback：处理相关业务逻辑；调用 spfileplayer::SPFilePlayerImpl::establishCallback、__android_log_print、operator_new、FilePlayerCallback::FilePlayerCallback、android::RefBase::incStrong，使用字符串 "FilePlayerClient"，根据条件分支处理，读写参数对象字段。
 // 名称：establishCallback
 // 地址：0x194cc
 // 组件：libspfileplayer.so

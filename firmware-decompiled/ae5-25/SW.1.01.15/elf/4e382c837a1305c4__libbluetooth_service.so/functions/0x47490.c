@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost 的调用。
+// 功能：实现 btSrv_getState：查询、读取或获取所需数据；调用 spbt::BlueToothCallBackHandle::btSrv_getState、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost::~BlueToothSemWaitAndPost，使用字符串 "BluetoothCallBackEventHandler/BlueToothCallba…"，读写参数对象字段，返回处理结果。
 // 名称：btSrv_getState
 // 地址：0x47490
 // 组件：libbluetooth_service.so

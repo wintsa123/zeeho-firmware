@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock、EC_EX_DATA_get_data 的调用。
+// 功能：实现 EC_KEY_insert_key_method_data：设置、写入或发送数据；调用 CRYPTO_lock、EC_EX_DATA_get_data、EC_EX_DATA_set_data，使用字符串 "ec_key.c"，根据条件分支处理。
 // 名称：EC_KEY_insert_key_method_data
 // 地址：0x1c8d98
 // 组件：libECSDK.so

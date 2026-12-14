@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathErr、xmlXPathBooleanFunction 的调用。
+// 功能：实现 xmlXPathNotFunction：处理相关业务逻辑；调用 xmlXPathErr、xmlXPathBooleanFunction，操作全局量 LAB_0006e05a，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathNotFunction
 // 地址：0x6e024
 // 组件：libxml2.so.2.9.4

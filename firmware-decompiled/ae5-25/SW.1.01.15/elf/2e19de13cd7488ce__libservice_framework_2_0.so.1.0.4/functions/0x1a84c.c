@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、operator_delete、FUN_000170c2，操作全局量 PTR_queryLocalInterface_0002e958、PTR_LAB_0001a970_1_0002e9c8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001a84c
 // 地址：0x1a84c
 // 组件：libservice_framework_2_0.so.1.0.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 [first,last) 区间内平凡析构的 Environment* 元素执行空操作。
 // 名称：_Destroy<testing::Environment**>
 // 地址：0xccad6
 // 组件：libtesting-resources.so

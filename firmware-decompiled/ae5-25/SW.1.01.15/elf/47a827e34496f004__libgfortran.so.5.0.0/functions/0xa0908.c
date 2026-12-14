@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_string_len_trim_char4、memcpy 的调用。
+// 功能：实现 _gfortran_string_trim_char4：处理相关业务逻辑；调用 _gfortran_string_len_trim_char4、FUN_000229a8、memcpy，操作全局量 DAT_000c4864，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_string_trim_char4
 // 地址：0xa0908
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_from_iter 的调用。
+// 功能：UDP-Lite 发送取数回调：通过 copy_from_iter 把用户数据拷贝到待发送缓冲区。
 // 名称：udplite_getfrag
 // 地址：0xc06ac5ac
 // 组件：Linux

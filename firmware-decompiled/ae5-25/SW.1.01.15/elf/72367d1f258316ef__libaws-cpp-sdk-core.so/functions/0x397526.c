@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：AttemptOneRequest 重载：为请求签名、调用 MakeHttpRequest 并捕获传输层错误，返回单次尝试的 Outcome。
 // 名称：AttemptOneRequest
 // 地址：0x397526
 // 组件：libaws-cpp-sdk-core.so

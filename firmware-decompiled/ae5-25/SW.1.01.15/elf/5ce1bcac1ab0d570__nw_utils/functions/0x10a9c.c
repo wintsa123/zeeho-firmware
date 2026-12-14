@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、__android_log_print 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 android::String8::String8、__android_log_print、gettimeofday、__assert_fail、AutoTrace::AutoTrace，使用字符串 "tag"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00010a9c
 // 地址：0x10a9c
 // 组件：nw_utils

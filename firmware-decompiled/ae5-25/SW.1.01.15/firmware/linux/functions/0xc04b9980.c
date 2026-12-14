@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、inotify_idr_find_locked 的调用。
+// 功能：从 inotify idr 移除 mark 的 wd 映射：wd 为 -1 时告警后结束；按 wd 查找并校验找回的正是该 mark，数条不一致时打印诊断/告警；匹配时在引用计数不足时 printk 警告并断言，随后 idr_remove 删除 wd 并 fsnotify_put_mark 释放查找引用；最后把 mark->wd 置为 -1
 // 名称：inotify_remove_from_idr
 // 地址：0xc04b9980
 // 组件：Linux

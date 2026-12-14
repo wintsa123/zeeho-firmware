@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的刷新路径（blk_mq_flush_plug_list），调用 list_sort、software_udf、blk_mq_insert_requests_constprop_0。
+// 功能：刷新 mq plug 请求列表：按 plug 条目所属 ctx/cpu 排序（list_sort 与 plug_ctx_cmp），然后分批调用 blk_mq_insert_requests 插入各 hctx。
 // 名称：blk_mq_flush_plug_list
 // 地址：0xc0522680
 // 组件：Linux

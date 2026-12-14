@@ -9,7 +9,7 @@
     "external": 255,
     "entries": 1414,
     "functions": 1159,
-    "unconfirmed": 226,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -5579,9 +5579,9 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::convert",
       "relative_path": "functions/0x2c8f0.c",
-      "sha256": "90eb2724392b7226704b3c9eb6b48ea9b631708ab9f32df7a02a6bf9528fa29a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df60101a97380d339be0b0be416eff148baf8e5be31f43c04aae380751b45c52",
+      "status": "written",
+      "analysis_evidence": "param_3 偏移 +0x14 至 +0x34 依次写入 sizeImpl/atImpl/moveToBeginImpl/moveToEndImpl/advance/getImpl/destroy/equal/assign；头部写 param_2 及容器类型常量 2、元素类型常量 7，末尾返回 1。"
     },
     {
       "address": "0x2c968",
@@ -5590,9 +5590,9 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::convert",
       "relative_path": "functions/0x2c968.c",
-      "sha256": "27ed2d1f812cd7983a6dc731b34754acd8fc40f74842189a715e1be28aeb5ffb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57dd19640d24faa63a0f753a9f585c4eac54c41eb41b91cd93163eae3c3b188d",
+      "status": "written",
+      "analysis_evidence": "写入 param_3+8 的值是 0x25；+0x14 至 +0x34 写入 vector<unsigned char> 的 sizeImpl/atImpl/moveTo*Impl/advance/getImpl/destroy/equal/assign，结构同 0x2c8f0 的 int 版本。"
     },
     {
       "address": "0x2c9e0",
@@ -5621,9 +5621,9 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<int,std::allocator<int>>>",
       "relative_path": "functions/0x2c9fa.c",
-      "sha256": "d075ac271ff120317adbacaae00757b0b73dd9d2c0705d530bde4bbfa8b0dbd2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b84217080e5540b39d3e89ae62a28f32a8ae62640038ff521d3ede9d570c7b7a",
+      "status": "written",
+      "analysis_evidence": "uVar1 = *(undefined4 *)*param_1（vector 首地址）；this+0 写 param_2，this+4 写 uVar1，this+8 写 param_3。"
     },
     {
       "address": "0x2ca08",
@@ -5652,9 +5652,9 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>",
       "relative_path": "functions/0x2ca20.c",
-      "sha256": "b1f8850058a482aff0f30bb35201581bddfc74970df52852447e6d3d746fce74",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4540b3626d5beb48b4ef124dce2754613e42fe68ab7d7662d1558719ba7e0148",
+      "status": "written",
+      "analysis_evidence": "与 0x2c9fa 同构：从 *param_1 取首字，依次写入 this+0=param_2、this+4=uVar1、this+8=param_3。"
     },
     {
       "address": "0x2ca2e",
@@ -5713,9 +5713,9 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::destroy",
       "relative_path": "functions/0x2ca86.c",
-      "sha256": "492f105050db692f0e77e32e3f5cb686d3bb8dacdcc41c75c9c4431fc30001b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a528864403edbf5a90b59fc539e0db75ba8c58e001c6eb9102c8779b3d51c7dc",
+      "status": "written",
+      "analysis_evidence": "if (*param_1 != 0) operator_delete(*param_1)；为空直接返回。"
     },
     {
       "address": "0x2ca90",
@@ -5724,9 +5724,9 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy",
       "relative_path": "functions/0x2ca90.c",
-      "sha256": "f70f36fea92e4614646ef0d4086e895d435856eaa76bdfcbaded08f94cb68462",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a16d58f3fa4294067e3e07359820d134684214473029d1828656bd1e85695e6a",
+      "status": "written",
+      "analysis_evidence": "与 0x2ca86 同构：*param_1 非空时调用 operator_delete(*param_1)。"
     },
     {
       "address": "0x2ca9a",
@@ -5739,8 +5739,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002caa2）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2ca9a ldr r0,[r0,#0xc]；0x2ca9c cbz r0,0x2caa4；0x2ca9e ldr r3,[r0]；0x2caa0 ldr r3,[r3,#0x10]；0x2caa2 bx r3；0x2caa4 bx lr。0x2caa2 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2ca9a ldr r0,[r0,#0xc]；0x2ca9c cbz r0,0x2caa4；0x2ca9e ldr r3,[r0]；0x2caa0 ldr r3,[r3,#0x10]；0x2caa2 bx r3；0x2caa4 bx lr。0x2caa2 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2ca9a ldr r0,[r0,#0xc]；0x2ca9c cbz r0,0x2caa4；0x2ca9e ldr r3,[r0]；0x2caa0 ldr r3,[r3,#0x10]；0x2caa2 bx r3；0x2caa4 bx lr。0x2caa2 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002caa2. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2caa6",
@@ -5753,8 +5761,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002caae）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2caa6 ldr r0,[r0,#0xc]；0x2caa8 cbz r0,0x2cab0；0x2caaa ldr r3,[r0]；0x2caac ldr r3,[r3,#0x10]；0x2caae bx r3；0x2cab0 bx lr。0x2caae 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2caa6 ldr r0,[r0,#0xc]；0x2caa8 cbz r0,0x2cab0；0x2caaa ldr r3,[r0]；0x2caac ldr r3,[r3,#0x10]；0x2caae bx r3；0x2cab0 bx lr。0x2caae 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2caa6 ldr r0,[r0,#0xc]；0x2caa8 cbz r0,0x2cab0；0x2caaa ldr r3,[r0]；0x2caac ldr r3,[r3,#0x10]；0x2caae bx r3；0x2cab0 bx lr。0x2caae 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002caae. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2cab2",
@@ -5782,9 +5798,9 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>",
       "relative_path": "functions/0x2cac2.c",
-      "sha256": "b37e4d832da2c1b0eb790b108725523ce6dab25382141abf869d02d97ac99d76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b7f0640bc076263dfc6bb82a1c6600e62fdc70f72e327e21dbc4f23f3f96507",
+      "status": "written",
+      "analysis_evidence": "local_c = *(void **)this（vector 起始指针）；调用 FUN_0002cab2 将其加 param_2*4 后返回 local_c。"
     },
     {
       "address": "0x2cad6",
@@ -5812,9 +5828,9 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>",
       "relative_path": "functions/0x2cae4.c",
-      "sha256": "7b62f21f186ccd217c4d1affec87c86babaed01a6931d1e5eeb70786ed716d17",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0e530f0c3ec28ca433bf9911b7f79c13080b3eccd9a49955e9485876bae0f75a",
+      "status": "written",
+      "analysis_evidence": "local_c = *(void **)this；调用 FUN_0002cad6 将指针加 param_2（元素宽 1 字节）后返回。"
     },
     {
       "address": "0x2caf8",
@@ -5883,9 +5899,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x2cbc2.c",
-      "sha256": "045d4c07d2ab4a78307c92be0bd26574b259ddc563ad7c52d8383735d645bc2a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f232a37f9f3f29fa9d606758baaafd390bcfd7e4256895d7982775a74317754b",
+      "status": "written",
+      "analysis_evidence": "调用 QTextStream::operator<<(int) 输出 param_1，随后调用 maybeSpace(this)。"
     },
     {
       "address": "0x2cbd8",
@@ -5984,9 +6000,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x2ccf2.c",
-      "sha256": "b4de67698d440c9efede4b97d14df10fe2f3bd68cf4d32e8f1f17028678091da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab7cbbd2f1369be9a86032d525635883fe5999b9a173feb6131ec6f027eef235",
+      "status": "written",
+      "analysis_evidence": "QString::fromUtf8_helper 以 param_1 与 strlen 结果构造 QString，QTextStream::operator<<(QString) 输出，析构 QString 后 maybeSpace(this)。"
     },
     {
       "address": "0x2cd38",
@@ -6015,9 +6031,9 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x2cde0.c",
-      "sha256": "fa2be715ed1e17f87ff270509be2f14af1375a0552a258731cab12bc4b19c340",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "368d556fcf64c84925d0c638cf7963d5bcec3526a43fadaa35167fcfebe831b6",
+      "status": "written",
+      "analysis_evidence": "取 param_1+0xc 指向的 QStringList，调用 QtPrivate::RefCount::deref；归零时按 QListData 头部的 size/begin 偏移遍历并调用 QString::~QString，随后 QListData::dispose，最后 operator_delete 外层指针。"
     },
     {
       "address": "0x2ce20",
@@ -6025,9 +6041,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2ce20.c",
-      "sha256": "831697d679f2cfbe201407b9c1920da9ec0ad45676b4a8b3cf73cd34f4578913",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "179304a1200fb258e53b78544de3e02a194ebc2a609552d6edc65ecd5c582925",
+      "status": "written",
+      "analysis_evidence": "对 param_1+4 调 QBasicAtomicOps<4>::deref<int>，为 false 时执行 *(param_1+8)（deleter 回调）；再对 param_1 调 deref，为 false 时 operator_delete(param_1)。"
     },
     {
       "address": "0x2ce46",
@@ -6046,9 +6062,9 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x2ce56.c",
-      "sha256": "6c16978da6fffca81698fdfc2e62d38f4167a1307fab133d9d78e751d84846dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8d0ba54bcf9243a768dbf9a76d8075036cf672ecc6b340ce9a17458cad867ddd",
+      "status": "written",
+      "analysis_evidence": "取 *(param_1+0xc) 为对象；依次调用 QSharedPointer<QStringList>::~QSharedPointer(this+0xc)、(this+4)、QString::~QString(this)，最后 operator_delete(this)。"
     },
     {
       "address": "0x2ce7c",
@@ -6176,9 +6192,9 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<std::vector<int,std::allocator<int>>>::qt_metatype_id",
       "relative_path": "functions/0x2d08c.c",
-      "sha256": "c3eaaf71232d96266e8938e658096f2a56c3b7263489e55ab1305baf08d6e16a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "faa728b1719473fb75989574119a99934d905fdc805a298aaa4a5329ff4a253e",
+      "status": "written",
+      "analysis_evidence": "静态 metatype_id 为 0 时取 QMetaType::typeName(2)，在 QByteArray 上 append 类型名并 qRegisterNormalizedMetaType<std::vector<int>>(…,-1,1)，DataMemoryBarrier 后写回静态缓存；非 0 直接返回缓存。"
     },
     {
       "address": "0x2d138",
@@ -6216,9 +6232,9 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<std::vector<unsigned_char,std::allocator<unsigned_char>>>::qt_metatype_id",
       "relative_path": "functions/0x2d25c.c",
-      "sha256": "b4969aba9c6487e1414a81e8f4e8c4cf012ff0c2702889b50af565bac9772c56",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3e76b992ef5799042665dd35b14192611ceba5257f0066f91341bce80615aa0",
+      "status": "written",
+      "analysis_evidence": "静态 metatype_id 为 0 时取 QMetaType::typeName(0x25)，拼装 QByteArray 后调用 qRegisterNormalizedMetaType<std::vector<unsigned char>>(…,-1,1) 并写回静态缓存。"
     },
     {
       "address": "0x2d308",
@@ -6237,9 +6253,9 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<VehicleSignalModule>::deref",
       "relative_path": "functions/0x2d322.c",
-      "sha256": "c51dd3c0d8a36e91647b91947c22e9834d04362d001406ce3852833f4ad6caa1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a02d62ebc9965c722d21b62efbea5c252228540b3b6d42b7f97a6c67b0a0f094",
+      "status": "written",
+      "analysis_evidence": "param_1 非空时调用 FUN_0002ce20；后者对控制块 +4 与 +0 两级计数做 QBasicAtomicOps<4>::deref，并执行 deleter/operator_delete。"
     },
     {
       "address": "0x2d32c",
@@ -6380,9 +6396,9 @@
       "mode": "Thumb",
       "qualified_name": "VehicleSignalModule::initial",
       "relative_path": "functions/0x2d88c.c",
-      "sha256": "05537ea576831da233fedb558d849cc541ee623bcefd847d186e7e9da333ce62",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6128fd9c3c63e4f9c304a5bd20f06c5aa50cfb20037788db1e2853d10c5c4422",
+      "status": "written",
+      "analysis_evidence": "日志位于 vehiclesignalmodule.cpp 行 0x125(293)，含 \"[QT]\"/\"VehicleSignalModule\"/\"initial\"/\"run\"；this+0x10 判空后 operator_new(0x28)+VehicleSignalModuleImpl::VehicleSignalModuleImpl，16 字节控制块为引用计数 1 与 ExternalRefCountWithCustomDeleter<VehicleSignalModuleImpl>::deleter，调 setQObjectShared 和 logctrl::getInstance；else 分支输出 \"AutolinkModuleImpl already exist\"。"
     },
     {
       "address": "0x2d9d4",
@@ -6391,9 +6407,9 @@
       "mode": "Thumb",
       "qualified_name": "VehicleSignalPlugin::startup",
       "relative_path": "functions/0x2d9d4.c",
-      "sha256": "5ef3fdf80806a51f5c98a075527236707f73ec1b4b98266b677f20fa704c4408",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb31c561fe6ca620658ed26bcb0b15c49623beb9b2ff49d29448a41a63f3ff7e",
+      "status": "written",
+      "analysis_evidence": "先读 *(this+0x10)，为 0 返回 0xffffffff；随后内联 vehiclesignalmodule.cpp:293 的日志与 this+0x10 判空、operator_new(0x28)+VehicleSignalModuleImpl 构造、16 字节 QSharedPointer 控制块、setQObjectShared、logctrl::getInstance 流程。"
     },
     {
       "address": "0x2d9e4",
@@ -6412,9 +6428,9 @@
       "mode": "Thumb",
       "qualified_name": "VehicleSignalModule::reverseGear",
       "relative_path": "functions/0x2daf8.c",
-      "sha256": "17d9535abd38b8735cdecfa2cd9a9f7396286c5ee6a214dc8f83a6a84d31aa9d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7ab3564dbbfd8ac51b03b8020652325053bc5df70973410c411dd9ca6e5b8da",
+      "status": "written",
+      "analysis_evidence": "vehiclesignalmodule.cpp 行 0x1a9(425) 的 QMessageLogger::debug，QDebug 依次输出 \"[QT]\"/\"VehicleSignalModule\"/\"reverseGear\"/\"line:\"/425/\"run\"；无分支或状态写入，返回 0。"
     },
     {
       "address": "0x2db8c",
@@ -6580,13 +6596,20 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::PutToPresignedUrl",
       "relative_path": "functions/0x30448.c",
-      "sha256": "10357c29934a4d0ab47fe5f4c534904c555740f58ba83d93136aad4ca6f3f65c",
-      "unconfirmed": true,
+      "sha256": "ca8dd7ef495a3841ec1196756f21506514722be9833db3a31a93fa60e8090f1f",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00030462）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x30448–0x30454 经对象虚表槽 +0x90 blx r3；0x3045c pop.w {r4,r5,r6,lr}；0x30460 ldr r3,[r3,#0x18]；0x30462 bx r3。0x30462 是经对象虚表槽 +0x18 的间接尾跳，目标由运行时对象类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x30448–0x30454 经对象虚表槽 +0x90 blx r3；0x3045c pop.w {r4,r5,r6,lr}；0x30460 ldr r3,[r3,#0x18]；0x30462 bx r3。0x30462 是经对象虚表槽 +0x18 的间接尾跳，目标由运行时对象类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "对 *(int *)this 指向的虚表取 +0x90 槽无参调用，再调用 *(int *)this 虚表 +0x18 槽 (this,param_1)；注释符号为 Aws::AmazonWebServiceRequest::PutToPresignedUrl(URI&) const。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00030462. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x30464",
@@ -6715,9 +6738,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::GetResponseChecksumAlgorithmNames[abi:cxx11]",
       "relative_path": "functions/0x30494.c",
-      "sha256": "3630ba49021028f55fa8244b6c4c96528fcdef170cd36f9fa5f484b865f52130",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "88e3c7b83b5cf27664b5f03201b8750377b23f1cc20bba60ca5c6c0d86076cd2",
+      "status": "written",
+      "analysis_evidence": "sret 上 this+0/+4/+8 全部写 0，无其他操作；符号为 Aws::AmazonWebServiceRequest::GetResponseChecksumAlgorithmNames() const。"
     },
     {
       "address": "0x3049e",
@@ -6726,9 +6749,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::GetChecksumAlgorithmName[abi:cxx11]",
       "relative_path": "functions/0x3049e.c",
-      "sha256": "0adca1da0602d69890610ab1f41656c0777c0ee2025678761ded9750642d1a2b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c489ea6a4a9cf0298ac242669adac1430b529123d3fc0f362a6564076d40ccd6",
+      "status": "written",
+      "analysis_evidence": "this+0 写指向 this+8 的缓冲指针，this+4 写长度 0，this+8 写 '\\0'，为 libstdc++ 短字符串空串布局。"
     },
     {
       "address": "0x304ac",
@@ -6787,9 +6810,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Function_base::_Base_manager<void(*)(unsigned_int,long_long,long_long,void*)>::_M_manager",
       "relative_path": "functions/0x30528.c",
-      "sha256": "d76efb10d0a87a7cf888567481443ce32c15fc9b0532a124ba6ef3a7dc9c768f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "050b24f860dcfb7172fcb80b960b6d136a75a1156d0e757fb492a362aba72cb6",
+      "status": "written",
+      "analysis_evidence": "param_3==0 将函数指针 typeinfo 写入 *param_1；==1 复制 *param_2；==2 取 *param_2 的目标指针；其他返回 0；无 operator_delete 分支，符合平凡函数指针存储。"
     },
     {
       "address": "0x30550",
@@ -6802,8 +6825,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0003055e）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x30554 ldr r3,[r0]；0x30556 mov r1,r2；0x30558 ldr r0,[r4]；0x3055a ldr r4,[sp],#4；0x3055e bx r3。0x3055e 是经 r0 所指对象首字保存的调用函数指针的间接尾跳，目标取决于注册的回调实现。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x30554 ldr r3,[r0]；0x30556 mov r1,r2；0x30558 ldr r0,[r4]；0x3055a ldr r4,[sp],#4；0x3055e bx r3。0x3055e 是经 r0 所指对象首字保存的调用函数指针的间接尾跳，目标取决于注册的回调实现。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x30554 ldr r3,[r0]；0x30556 mov r1,r2；0x30558 ldr r0,[r4]；0x3055a ldr r4,[sp],#4；0x3055e bx r3。0x3055e 是经 r0 所指对象首字保存的调用函数指针的间接尾跳，目标取决于注册的回调实现。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0003055e. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x30560",
@@ -6812,9 +6843,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Function_base::_Base_manager<void(*)(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&)>::_M_manager",
       "relative_path": "functions/0x30560.c",
-      "sha256": "aea0fb6fc6652e0fffa0ceab2d2d414df3bab6f1756f64fc9b8b5aa056c11ea7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30f4eb4dac94dcab8e985a6fd5ecdcf6d24337daf23ef49f0874835ac20750ce",
+      "status": "written",
+      "analysis_evidence": "param_3==0 写入该函数指针类型 typeinfo；==1 复制 *param_2；==2 取 *param_2 的指针；其他返回 0，无析构分支。"
     },
     {
       "address": "0x30588",
@@ -6997,8 +7028,16 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x0003076a）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3073e cmp r4,#1；0x30744 beq 0x30754；0x30754 ldrd r3,r1,[r1,#8]；0x30758 asrs r4,r1,#1；0x3075a add.w r0,r2,r1,asr #1；0x3075e lsls r1,r1,#0x1f；0x30762 ldrmi r2,[r2,r4]；0x30768 ldrmi r3,[r2,r3]；0x3076a bx r3。0x3076a 是经 Qt 槽对象保存的成员函数指针与对象指针的间接尾跳，目标由连接时注册的槽函数决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3073e cmp r4,#1；0x30744 beq 0x30754；0x30754 ldrd r3,r1,[r1,#8]；0x30758 asrs r4,r1,#1；0x3075a add.w r0,r2,r1,asr #1；0x3075e lsls r1,r1,#0x1f；0x30762 ldrmi r2,[r2,r4]；0x30768 ldrmi r3,[r2,r3]；0x3076a bx r3。0x3076a 是经 Qt 槽对象保存的成员函数指针与对象指针的间接尾跳，目标由连接时注册的槽函数决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3073e cmp r4,#1；0x30744 beq 0x30754；0x30754 ldrd r3,r1,[r1,#8]；0x30758 asrs r4,r1,#1；0x3075a add.w r0,r2,r1,asr #1；0x3075e lsls r1,r1,#0x1f；0x30762 ldrmi r2,[r2,r4]；0x30768 ldrmi r3,[r2,r3]；0x3076a bx r3。0x3076a 是经 Qt 槽对象保存的成员函数指针与对象指针的间接尾跳，目标由连接时注册的槽函数决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0003076a. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x30796",
@@ -7011,8 +7050,16 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x000307ca）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3079a cmp r4,#1；0x307a0 beq 0x307b0；0x307b0 ldrd r4,r1,[r1,#8]；0x307b4 ldr r3,[r3,#4]；0x307b6 asrs r5,r1,#1；0x307b8 add.w r0,r2,r1,asr #1；0x307bc lsls r1,r1,#0x1f；0x307be ldr r1,[r3]；0x307c2 ldrmi r2,[r2,r5]；0x307c4 ldrmi r4,[r2,r4]；0x307c6 mov r3,r4；0x307c8 pop {r4,r5}；0x307ca bx r3。0x307ca 是经槽对象成员函数指针及虚表 +4 取目标后的间接尾跳，目标取决于运行时对象类型与注册槽函数。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3079a cmp r4,#1；0x307a0 beq 0x307b0；0x307b0 ldrd r4,r1,[r1,#8]；0x307b4 ldr r3,[r3,#4]；0x307b6 asrs r5,r1,#1；0x307b8 add.w r0,r2,r1,asr #1；0x307bc lsls r1,r1,#0x1f；0x307be ldr r1,[r3]；0x307c2 ldrmi r2,[r2,r5]；0x307c4 ldrmi r4,[r2,r4]；0x307c6 mov r3,r4；0x307c8 pop {r4,r5}；0x307ca bx r3。0x307ca 是经槽对象成员函数指针及虚表 +4 取目标后的间接尾跳，目标取决于运行时对象类型与注册槽函数。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3079a cmp r4,#1；0x307a0 beq 0x307b0；0x307b0 ldrd r4,r1,[r1,#8]；0x307b4 ldr r3,[r3,#4]；0x307b6 asrs r5,r1,#1；0x307b8 add.w r0,r2,r1,asr #1；0x307bc lsls r1,r1,#0x1f；0x307be ldr r1,[r3]；0x307c2 ldrmi r2,[r2,r5]；0x307c4 ldrmi r4,[r2,r4]；0x307c6 mov r3,r4；0x307c8 pop {r4,r5}；0x307ca bx r3。0x307ca 是经槽对象成员函数指针及虚表 +4 取目标后的间接尾跳，目标取决于运行时对象类型与注册槽函数。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000307ca. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x307f6",
@@ -7025,8 +7072,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000307fc）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x307f6 ldr r3,[r0,0xc]；0x307f8 adds r0,0xc；0x307fa ldr r3,[r3]；0x307fc bx r3。0x307fc 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x307f6 ldr r3,[r0,0xc]；0x307f8 adds r0,0xc；0x307fa ldr r3,[r3]；0x307fc bx r3。0x307fc 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x307f6 ldr r3,[r0,0xc]；0x307f8 adds r0,0xc；0x307fa ldr r3,[r3]；0x307fc bx r3。0x307fc 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000307fc. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x307fe",
@@ -7039,8 +7094,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00030804）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x307fe ldr r3,[r0,0xc]；0x30800 adds r0,0xc；0x30802 ldr r3,[r3]；0x30804 bx r3。0x30804 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x307fe ldr r3,[r0,0xc]；0x30800 adds r0,0xc；0x30802 ldr r3,[r3]；0x30804 bx r3。0x30804 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x307fe ldr r3,[r0,0xc]；0x30800 adds r0,0xc；0x30802 ldr r3,[r3]；0x30804 bx r3。0x30804 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00030804. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x30806",
@@ -7053,8 +7116,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0003080c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0x10]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x30806 ldr r3,[r0,0x10]；0x30808 adds r0,0x10；0x3080a ldr r3,[r3]；0x3080c bx r3。0x3080c 是经控制块 +0x10 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x30806 ldr r3,[r0,0x10]；0x30808 adds r0,0x10；0x3080a ldr r3,[r3]；0x3080c bx r3。0x3080c 是经控制块 +0x10 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x30806 ldr r3,[r0,0x10]；0x30808 adds r0,0x10；0x3080a ldr r3,[r3]；0x3080c bx r3。0x3080c 是经控制块 +0x10 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0003080c. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x3080e",
@@ -7067,8 +7138,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00030814）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0x10]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3080e ldr r3,[r0,0x10]；0x30810 adds r0,0x10；0x30812 ldr r3,[r3]；0x30814 bx r3。0x30814 是经控制块 +0x10 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3080e ldr r3,[r0,0x10]；0x30810 adds r0,0x10；0x30812 ldr r3,[r3]；0x30814 bx r3。0x30814 是经控制块 +0x10 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3080e ldr r3,[r0,0x10]；0x30810 adds r0,0x10；0x30812 ldr r3,[r3]；0x30814 bx r3。0x30814 是经控制块 +0x10 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00030814. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x30816",
@@ -7077,9 +7156,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::S3::S3Request::GetRequestSpecificHeaders[abi:cxx11]",
       "relative_path": "functions/0x30816.c",
-      "sha256": "c833969ceaadfcba5b72d5e4e30a119a29465895fc35840e0c8512ef80aeeb49",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1fac23306751bd4e65c4439fb2ecbc620d708dbf7d6a5145a7ea9e76b9d912ee",
+      "status": "written",
+      "analysis_evidence": "sret 上 this+0 清零、this+4/+8/+0xc 清零，this+0xc 与 this+0x10 均指向 this+4（树 header 自指空树），无插入调用。"
     },
     {
       "address": "0x3082e",
@@ -7137,9 +7216,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::GetServiceSpecificParameters",
       "relative_path": "functions/0x30898.c",
-      "sha256": "d096b312eb4c307a9f837ca4d8ae30eb00a885f7f7312eaad0004a4910447ffe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc327ee72290bcc261981c4faa148c99378449e61f453839c857fa9c66272e9c",
+      "status": "written",
+      "analysis_evidence": "把 this+0x7c 的指针与 this+0x80 的控制块写入返回对象；控制块非空时对其 +4 用 ExclusiveAccess 原子加一，布局与 SetServiceSpecificParameters 的 0x7c/0x80 对应。"
     },
     {
       "address": "0x308d8",
@@ -7158,9 +7237,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x308fc.c",
-      "sha256": "e75abb91b42b195542097ebceda25f43d80e8b490d97afba379cda561b23c48e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a7711be09fbecfdb5c1dbfed0a53df126ba7e7f3eba395e09ec20d4717cd9e8",
+      "status": "written",
+      "analysis_evidence": "param_1 为真选择 \"true\" 否则 \"false\"，调用 QTextStream::operator<<(const char*)，随后 maybeSpace(this)。"
     },
     {
       "address": "0x30924",
@@ -7298,9 +7377,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x30cf4.c",
-      "sha256": "6cb05f4f495f92407b75262a3062d81c45be88f98cc69a031545b3945bd0da28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9abae719e8f2c8f3f442154c812b7b2189c4294681b0cde86b64c4170f8a1c6c",
+      "status": "written",
+      "analysis_evidence": "对 param_1+4 与 param_1 依次调用 QBasicAtomicOps<4>::deref<int>；前者返回 false 时执行 *(param_1+8)，后者返回 false 时 operator_delete(param_1)，与 0x2ce20 同构。"
     },
     {
       "address": "0x30d1a",
@@ -7323,8 +7402,18 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00030d88）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x6c]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x30d40–0x30d4c 对 [r0+4] 做原子减一；0x30d52 cmp r3,#1，相等时 0x30d56 ldr r3,[r4]；0x30d5a ldr r3,[r3,#8]；0x30d5c blx r3 调虚表槽 +8；随后 0x30d68–0x30d74 对 [r0+8] 原子减一，相等时 0x30d7e ldr r3,[r4]；0x30d86 ldr r3,[r3,#0xc]；0x30d88 bx r3。0x30d88 是经对象虚表槽 +0xc 的 _M_release 间接尾跳，目标由控制块/对象动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x30d40–0x30d4c 对 [r0+4] 做原子减一；0x30d52 cmp r3,#1，相等时 0x30d56 ldr r3,[r4]；0x30d5a ldr r3,[r3,#8]；0x30d5c blx r3 调虚表槽 +8；随后 0x30d68–0x30d74 对 [r0+8] 原子减一，相等时 0x30d7e ldr r3,[r4]；0x30d86 ldr r3,[r3,#0xc]；0x30d88 bx r3。0x30d88 是经对象虚表槽 +0xc 的 _M_release 间接尾跳，目标由控制块/对象动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x30d40–0x30d4c 对 [r0+4] 做原子减一；0x30d52 cmp r3,#1，相等时 0x30d56 ldr r3,[r4]；0x30d5a ldr r3,[r3,#8]；0x30d5c blx r3 调虚表槽 +8；随后 0x30d68–0x30d74 对 [r0+8] 原子减一，相等时 0x30d7e ldr r3,[r4]；0x30d86 ldr r3,[r3,#0xc]；0x30d88 bx r3。0x30d88 是经对象虚表槽 +0xc 的 _M_release 间接尾跳，目标由控制块/对象动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Removing unreachable block (ram,0x00030d8a) */",
+        "/* WARNING: Removing unreachable block (ram,0x00030d92) */",
+        "/* WARNING: Could not recover jumptable at 0x00030d88. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x30da4",
@@ -7423,9 +7512,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::SetServiceSpecificParameters",
       "relative_path": "functions/0x30f84.c",
-      "sha256": "72257bae04ff44cc7eeacb2fcd927825cb6d26fdbceead4e02f0f1e95bdd23b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fbb2fdbb01117a30e62ecc304ee8de78e70b78017dda13ef019813a9e4d08870",
+      "status": "written",
+      "analysis_evidence": "读 param_1（shared_ptr）的数据/控制块；新控制块非空时 ExclusiveAccess 对其 +4 原子加一；控制块变化时调用 std::_Sp_counted_base::_M_release 释放旧 this+0x80，再写入新值。"
     },
     {
       "address": "0x30fdc",
@@ -7434,9 +7523,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,AlibabaCloud::OSS::caseInsensitiveLess,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_erase",
       "relative_path": "functions/0x30fdc.c",
-      "sha256": "9e5a46ba81992403802be01927d99cbbc2bd1e2f06ba5e3530c784087a92a271",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43bbd87be7615bcdfb74ee4e9ad041073e6681969771a242d60f303ffafbdfca",
+      "status": "written",
+      "analysis_evidence": "递归 _M_erase(this,*(node+0xc))，取 *(node+8) 作为下一节点；调用两次 std::__cxx11::string::_M_dispose 析构键值后 operator_delete(node)，循环直至节点为空。"
     },
     {
       "address": "0x3100c",
@@ -7445,9 +7534,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_erase",
       "relative_path": "functions/0x3100c.c",
-      "sha256": "b1f728437ad10c181ae8963e812b514e5270e816b728ac203786710e477ea20e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "81c17fe05a08c4bde2ac8d50145922c44de2e4e0bf5baebe18e4445ae38766ed",
+      "status": "written",
+      "analysis_evidence": "与 0x30fdc 同构：递归遍历 node+0xc 子树，沿 node+8 循环，两次 std::string::_M_dispose 后 operator_delete(node)；模板比较器为 std::less<std::string>。"
     },
     {
       "address": "0x3103c",
@@ -7496,9 +7585,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_emplace_unique<std::pair<std::__cxx11::string,std::__cxx11::string>>",
       "relative_path": "functions/0x310f2.c",
-      "sha256": "c0e33566736c782137343dd97b9fd2f79b6ccdcbd8e2256de9b7a9b15270c59f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "69f32d6813404917d84c206e795ddb74115c01f3178d970c28c000755bb7cd87",
+      "status": "written",
+      "analysis_evidence": "operator_new(0x40)，节点 +0x10/+0x28 用 std::string 拷贝构造 key/value；沿树用 std::string::compare 下探，冲突时对两个 string 调 _M_dispose 并 operator_delete(node) 返回 false；插入时调 std::_Rb_tree_insert_and_rebalance，in_r1+0x14 计数加 1，param_1[4] 写 bool。"
     },
     {
       "address": "0x311bc",
@@ -7506,9 +7595,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x311bc.c",
-      "sha256": "3912d8d779bb815c919768d350fb143ed15d7bf8780c4112ee7179ed3e9338a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06eb1b693e462f52530b81b594340a36d1e5f6675525beacee4659e881b2861e",
+      "status": "written",
+      "analysis_evidence": "对 *in_r1 调用 __dynamic_cast(in_r1, Module::typeinfo, IpcModulePlugin::typeinfo, 0)，失败返回空；成功时对 in_r1[1] 控制块用 ExclusiveAccess 原子增引用并校验 QObjectShared，写入输出 QSharedPointer，最后对输出参数旧控制块调用 FUN_00030cf4。"
     },
     {
       "address": "0x31264",
@@ -7537,9 +7626,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::SetDataReceivedEventHandler",
       "relative_path": "functions/0x312a4.c",
-      "sha256": "8885829b65df3a5fb13483057e5cdc2ad7d5d5caf09420a5948f7c8266308dce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5144db4e2cb8391ca5800f413c1dd1b1dad39eee0df97fb60cf349f1252ac756",
+      "status": "written",
+      "analysis_evidence": "类型为 std::function<void(const Aws::Http::HttpRequest*, Aws::Http::HttpResponse*, long long)>；先将形参 param_1 与栈上空 function swap，再与 this+0x2c swap，最后 std::_Function_base::~_Function_base。"
     },
     {
       "address": "0x312cc",
@@ -7548,9 +7637,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::SetDataReceivedEventHandler",
       "relative_path": "functions/0x312cc.c",
-      "sha256": "7cb6c2b38d2ab7dbc3ca9c0440d8aca104fb839ff62eff623906a3187a87c7f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8db3efd4defb52ae32ac3949ee80e9565a5996174b526886918fdbf8df66360e",
+      "status": "written",
+      "analysis_evidence": "若形参管理器在 +8 非空则执行操作码 2 克隆到栈上 function，随后与 param_1+0x2c 的 function::swap，末尾 _Function_base 析构。"
     },
     {
       "address": "0x31308",
@@ -7569,9 +7658,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::SetDataSentEventHandler",
       "relative_path": "functions/0x31324.c",
-      "sha256": "a67f39f6d19b6d34c323fa590d0dec7458cea9ef3d90e8f96babfb3a24a90b8a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9f0b47e700b58b67524750d46718bd98c5cda8a96a1ef3b2f5908c302f119abe",
+      "status": "written",
+      "analysis_evidence": "类型为 std::function<void(const Aws::Http::HttpRequest*, long long)>；形参与栈上空 function swap，再与 this+0x3c swap，最后 _Function_base 析构。"
     },
     {
       "address": "0x3134c",
@@ -7580,9 +7669,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::SetDataSentEventHandler",
       "relative_path": "functions/0x3134c.c",
-      "sha256": "68aa3ac775ce8182f5868e2187be17a28c00a48bec2f8bad038d2d52111b9491",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06c0a2d380830482a556e4a04cfd982ef70c8a456216b72b90d78004a0c2991f",
+      "status": "written",
+      "analysis_evidence": "拷贝构造栈上 function（管理器操作码 2），与 param_1+0x3c 的 function::swap 交换，末尾 _Function_base 析构。"
     },
     {
       "address": "0x31388",
@@ -7601,9 +7690,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::SetContinueRequestHandler",
       "relative_path": "functions/0x313a4.c",
-      "sha256": "4769146ee5ba996f30a16f32c1d20da9647cf8c4120162f449abb01d42965aba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "355df31bdcf27dd7dcfbcb872f797c57e870d3a08412e6399bf268c556a3cfd5",
+      "status": "written",
+      "analysis_evidence": "类型为 std::function<bool(const Aws::Http::HttpRequest*)>；与栈上空 function 及 this+0x4c 依次 swap，最后 _Function_base 析构。"
     },
     {
       "address": "0x313cc",
@@ -7612,9 +7701,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::SetContinueRequestHandler",
       "relative_path": "functions/0x313cc.c",
-      "sha256": "49318789b4f5b6a5585c0e08fb746bc6dde5ad75d5f94177add13fef73d5f0ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a82fb6ab218e48d63dd6a2ab46cb75bbc8424db9b830897deb119c1e701c3df6",
+      "status": "written",
+      "analysis_evidence": "管理器操作码 2 克隆 param_1 到栈上 function，与 param_1+0x4c 的 function::swap 交换，末尾 _Function_base 析构。"
     },
     {
       "address": "0x31408",
@@ -7623,9 +7712,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::SetRequestSignedHandler",
       "relative_path": "functions/0x31408.c",
-      "sha256": "3941faaa7c420d42c702f6d98cd8af5d9d346727d65cc088ea4878c4837c5d66",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1247f167e6cf28d0cd446d217fc0a0978a585bb8cbab59ac5ab83d2701087fff",
+      "status": "written",
+      "analysis_evidence": "类型为 std::function<void(const Aws::Http::HttpRequest&)>；管理器操作码 2 拷贝到栈 _Any_data，std::swap<_Any_data>(…,this+0x5c)，再交换 this+0x64 与 this+0x68 的管理器/调用器指针，末尾 _Function_base 析构。"
     },
     {
       "address": "0x31458",
@@ -7644,9 +7733,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::SetRequestRetryHandler",
       "relative_path": "functions/0x31474.c",
-      "sha256": "e71cedee11e0d51daa48a8f61b3e44d32e831dcb4e78073d20e559ae322c2517",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc32a1e103a45b745e5b2179586b06317442c8b731e5eb90fe8248ee1350aef5",
+      "status": "written",
+      "analysis_evidence": "类型为 std::function<void(const Aws::AmazonWebServiceRequest&)>；与栈上空 function 及 this+0x6c 依次 swap，最后 _Function_base 析构。"
     },
     {
       "address": "0x3149c",
@@ -7655,9 +7744,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::AmazonWebServiceRequest::SetRequestRetryHandler",
       "relative_path": "functions/0x3149c.c",
-      "sha256": "de3a1fdcd5c556215549b54ede9b930d48231f48ed662b136427578c49264c4b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab926d0e20aa0ca432c3e0737afdfae035532072490ec9cc5a20ae0473ead194",
+      "status": "written",
+      "analysis_evidence": "管理器操作码 2 克隆 param_1 到栈上 function，与 param_1+0x6c 的 function::swap 交换，末尾 _Function_base 析构。"
     },
     {
       "address": "0x314d8",
@@ -7665,9 +7754,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x314d8.c",
-      "sha256": "0fd20c67d6772432dc9d9c1b7e7bb75ea75eb43c0d52bc092a72ed63d1404815",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5cd94e89d21ee8acfd55243526c0a08c073c3af8e422df3dd6a9218aec7f00b1",
+      "status": "written",
+      "analysis_evidence": "先写 *param_1 = param_1+2（短字符串缓冲）；param_2 非空时 strlen 求尾指针，否则尾指针取 (char*)-1；调用 std::__cxx11::string::_M_construct<char const*>。"
     },
     {
       "address": "0x31504",
@@ -7676,9 +7765,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::S3::S3Request::GetHeaders[abi:cxx11]",
       "relative_path": "functions/0x31504.c",
-      "sha256": "00e9a3659fd34887d5e0dd43f21338759f9695d1b531f29cd7c93ce120392d25",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61fd22bc3c7aa6a3e756a489ef4e7f53aaa6e8737b6bbed0f08e9053b9a2210d",
+      "status": "written",
+      "analysis_evidence": "经 *in_r1 虚表 +0x98 调用基类 GetHeaders；在返回映射（this+4 起）用 std::string::compare 查找 Http::CONTENT_TYPE_HEADER，缺失则 _M_emplace_unique 插入 Content-Type/application/xml；随后无条件插入 Http::API_VERSION_HEADER 与 \"2006-03-01\"。"
     },
     {
       "address": "0x315f8",
@@ -7687,9 +7776,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Alloc_node>",
       "relative_path": "functions/0x315f8.c",
-      "sha256": "e9975d26511578a332fc360ad25af70ae4920c0a76a08b30fec04f6219ca80e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e6d1e622999ccf32045be90f3e428542677bcc3eb37a4eed0d63ce255485185",
+      "status": "written",
+      "analysis_evidence": "对源节点调用 FUN_0003082e 克隆节点内容；递归复制源 +0xc 子树写入新节点 +0xc；沿源 +8 链迭代复制并更新新节点 +4 的 parent；返回新子树根。"
     },
     {
       "address": "0x31668",
@@ -7838,9 +7927,9 @@
       "mode": "Thumb",
       "qualified_name": "logctrl::demo_state_logcb",
       "relative_path": "functions/0x31c0c.c",
-      "sha256": "23fb86eb6384698ba67bf51e55d04e4b10695007b825b21d689b0110a9b987c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a686601f83a7c484e96f7ee17ace852f498eeadd83e297baee10d7ac575c60d4",
+      "status": "written",
+      "analysis_evidence": "比较 param_1 与 -0x40e(0xfffffbf2)，不等时以 logctrl/logctrl.cpp:0x33 的位置构造 QMessageLogger::debug，输出 \"[QT]\"/\"[logctrl]\"/\"message=\" 与 param_2；无其他分支。"
     },
     {
       "address": "0x31c90",
@@ -7859,9 +7948,9 @@
       "mode": "Thumb",
       "qualified_name": "logctrl::getconfigWordIsOverseas",
       "relative_path": "functions/0x32360.c",
-      "sha256": "cf654d8ebdaab7a6066566515368cca0a8edfa668fa3ae7db89ac04dadceec91",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b25e799219716772e5fd513144692c870e9b5a78e6f3cc615124e72fd552c4fe",
+      "status": "written",
+      "analysis_evidence": "调用 spappframework::ModuleManager::self 与虚表 +0x30 取 \"ipc\" 模块；qSharedPointerDynamicCast<IpcModulePlugin,Module> 后调 IpcModulePlugin::getIpcModule，读 *(byte*)(local_3c+0x197) 并输出 \"tbox_config_list.enactment:\"；以 (bVar1-2 < 2) 判 2/3，输出 \"cfword.sales_area\"，最后写 this[8]。"
     },
     {
       "address": "0x3262c",
@@ -7870,9 +7959,9 @@
       "mode": "Thumb",
       "qualified_name": "logctrl::uploadLog",
       "relative_path": "functions/0x3262c.c",
-      "sha256": "c3ba91c2462b488c40880f58fcd1e9ecbe3734ed6d294bbdbc5ff5b08b94bd32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77e5d399d46dcb842b3fc8bda7d8d260f682a04dbc22a1d2b7d061224ce711d2",
+      "status": "written",
+      "analysis_evidence": "this[8]==0 直接记录；this+0x2c==2 写 \"https://xjp-yf2bota.s3.ap-southeast-1.amazonaws.com\"/\"ap-southeast-1\"/\"xjp-yf2bota\"；==3 写 arl-yf2bota 与 eu-west-1；==4 写 fjny-yf2bota 与 us-east-1；其他把 this[8] 清 0；最后输出 \"isOverseas\" 并调 QThread::start(this,7)。"
     },
     {
       "address": "0x32720",
@@ -7911,9 +8000,9 @@
       "mode": "Thumb",
       "qualified_name": "logctrl::awsUpload",
       "relative_path": "functions/0x32b44.c",
-      "sha256": "d01c7e487be17e5dd664e4452518f08352b1170ef20ae89485111ad0c45cffdb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "134bf9f6672092f9c5d1c6928f54db6a09d0f399417f9e25c1e3f85193f1de7b",
+      "status": "written",
+      "analysis_evidence": "Aws::InitAPI、ClientConfiguration、S3Client 构造、Aws::Transfer::TransferManager::Create；UploadFile 参数为 \"/media/flash/userdata/log_service.tar\"、this+0x14、param_1、\"text/plain\"；WaitUntilFinished 后 GetStatus 为 5 则 uploadProgerss(this,0x66) 并日志 \"aws push log push success!\"，否则 uploadProgerss(this,0x65) 并读取 TransferHandle 错误码输出；结尾 Aws::ShutdownAPI。"
     },
     {
       "address": "0x33134",
@@ -7921,9 +8010,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x33134.c",
-      "sha256": "ea6a6cb160774603ef447b639bd1f6f096922c946779071c24e10a6075306f9a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7cf07f81da50fde89ca00288351786e71a991d6b713df2a404f6b3e20ce14569",
+      "status": "written",
+      "analysis_evidence": "由 *param_2 取 TransferHandle，ExclusiveAccess 读 +0x80/+0x90 并写入 QDebug；logctrl::getInstance 后调用 logctrl::sendProgress(handle+0x80, handle+0x90)；源注释符号为 void awsProgerssCallBack(const TransferManager*, const shared_ptr<const TransferHandle>&)。"
     },
     {
       "address": "0x331fc",
@@ -7932,9 +8021,9 @@
       "mode": "Thumb",
       "qualified_name": "logctrl::aliyunUpload",
       "relative_path": "functions/0x331fc.c",
-      "sha256": "253333ba4dc0ac70cdf113e29c749951ef446f395c93040abee754ece8251cb0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b48db8c596d8bff6166cbe3fecfe246d3dd44ab2693a19d0924acb06f7f674a",
+      "status": "written",
+      "analysis_evidence": "AlibabaCloud::OSS::InitializeSdk/ClientConfiguration、shared_ptr<fstream> 打开 \"/media/flash/userdata/log_service.tar\"、PutObjectRequest(bucket \"yf2bota\", key param_1, stream)；OssClient 构造实参含 \"https://oss-cn-hangzhou.aliyuncs.com\" 与硬编码凭证；setTransferProgress 注册 FUN_00033518；PutObject 后按 Outcome 分支 uploadProgerss(this,0x65)+失败码日志或 uploadProgerss(this,0x66)+\"push log push success!\"；结尾 ShutdownSdk。"
     },
     {
       "address": "0x33518",
@@ -7942,9 +8031,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x33518.c",
-      "sha256": "bbad951765007c5dbcb4a14460495b1289c08a03e940b6198afc306b998da212",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e119bf9c06efc740936943af3bf0b1f39e8ee2c1301a393840a91689acd5df6",
+      "status": "written",
+      "analysis_evidence": "QDebug 输出 \"progressCallback userData\"/\"increment\"/\"transfered\"/\"total\"，数值取 param_1、CONCAT44(param_4,param_3)、CONCAT44(param_6,param_5)；logctrl::getInstance 后调用 logctrl::sendProgress(param_3,param_5)；源注释符号为 void progerssCallBack(size_t,int64_t,int64_t,void*)。"
     },
     {
       "address": "0x3360c",
@@ -7953,9 +8042,9 @@
       "mode": "Thumb",
       "qualified_name": "logctrl::tarLog",
       "relative_path": "functions/0x3360c.c",
-      "sha256": "e318fc45270c3c75537f3d144703d33197c4ab46ee584d6769bb2633d8209766",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da9ace8c6d11e57bfa49c9e7d0e428a1c2b1e3716dbf5ea26ca696201c7f3f5f",
+      "status": "written",
+      "analysis_evidence": "fork()；子进程 execl(\"/bin/tar\",\"/bin/tar\",&DAT_00042a63,\"/media/flash/userdata/log_service.tar\",\"/media/flash/userdata/log_service\",\"/media/flash/userdata/MCULog\",\"/media/flash/userdata/readme.txt\",0)；fork 失败输出 \"can't fork process to execute unzip upgrade file\"；waitpid 返回 -1 输出 \"wait otaPid is error,pidStatus=\"。"
     },
     {
       "address": "0x33800",
@@ -7984,9 +8073,9 @@
       "mode": "Thumb",
       "qualified_name": "logctrl::run",
       "relative_path": "functions/0x33a78.c",
-      "sha256": "4197639e0656e8928e4dd44334f42b583ca64ba362464def85d22d3670acae65",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "75f3c006eb1a887d1882aa951548a059fec9aae1a8722d01ddf8bc25ad7a5049",
+      "status": "written",
+      "analysis_evidence": "调用 uploadProgerss(this,0)、property_get(\"persist.sys.ihuid\",...)、tarLog()，strcmp \"no\" 分别输出 \"no ihuid\"/\"no vin\"；成功路径用 QDateTime::toString(\"yyyyMMdd\") 得到日期串，并以 persist.sys.vin 与多次 std::string::append 拼键；this[8]==0 调 aliyunUpload(this,键)，否则调 awsUpload(this,键)；随后调用 removeLog。"
     },
     {
       "address": "0x33dc4",
@@ -8213,9 +8302,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34054.c",
-      "sha256": "ba645e8943624637c54147cad9069f7669dfae606568216fe51beaebec44d44b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44a859cd9359870d81c5810ecf3c0964bff385d3f5a8a27af40312adebef1c79",
+      "status": "written",
+      "analysis_evidence": "唯一逻辑 if (param_1 != 0) operator_delete(param_1)，典型为 std::function 克隆对象销毁回调。"
     },
     {
       "address": "0x3405c",
@@ -8223,9 +8312,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3405c.c",
-      "sha256": "b91a4e1063cf7e115baf1acc55e62aabb295c3aa93b61df1d72e889f99deb5ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73e1310c29b6424d19bd1baffc713dab947dc53e2d64f690b7c3840a195af6c7",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 vtable 指针 PTR_vtable_0005bbb4；1 写 *param_2；2 operator_new(0x18) 并以 std::string 拷贝构造；3 对 *param_1 调 std::string::_M_dispose 后 operator_delete。"
     },
     {
       "address": "0x340b0",
@@ -8233,9 +8322,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x340b0.c",
-      "sha256": "d1cffb03218f71a686eef099d796e6835bf99ce644e0c33f508d393c4bbb732e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b689fb6dc4e705f7f99c286a67e2c0d23d55fb6e503d33fecc9614b031724c2",
+      "status": "written",
+      "analysis_evidence": "param_1 > 0x1fffffff 走 std::__throw_bad_alloc；否则 operator_new(param_1<<2) 并 memset(...,0,param_1<<2) 后返回指针。"
     },
     {
       "address": "0x340d2",
@@ -8243,9 +8332,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x340d2.c",
-      "sha256": "b75de9a5265ffe5c7385eeec699519a603e15862fd62752b7a219b1d9fd04e6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49a253ed40a147f253dce7bc82f63f070f62401648a53e3d3f963ceff2c3bde0",
+      "status": "written",
+      "analysis_evidence": "调用 std::__cxx11::string::string(param_1+0x10,param_2) 与 (param_1+0x28,param_2+0x18)，偏移与 _Rb_tree 节点 key/value pair 布局一致。"
     },
     {
       "address": "0x34114",
@@ -8253,9 +8342,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34114.c",
-      "sha256": "b4bcd98e35ecb22a0658bb8b0c833d158d9ae50817472cfc78b2a633f618e1a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95f11497d8c87be001badea25f8b6916baecfb7b6dfcbdc9f5996e6a08854f1a",
+      "status": "written",
+      "analysis_evidence": "puVar2 = *(param_1 + param_2*4) 为桶链表头；循环比较 iVar4=*param_3 与 node[1]，并对 node[1] 调 __aeabi_uidivmod(…,param_1[1]) 检查余数等于 param_2；不匹配返回 0。"
     },
     {
       "address": "0x34152",
@@ -8268,8 +8357,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00034158）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x34152 ldr r3,[r0,#0xc]；0x34154 adds r0,#0xc；0x34156 ldr r3,[r3]；0x34158 bx r3。0x34158 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x34152 ldr r3,[r0,#0xc]；0x34154 adds r0,#0xc；0x34156 ldr r3,[r3]；0x34158 bx r3。0x34158 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x34152 ldr r3,[r0,#0xc]；0x34154 adds r0,#0xc；0x34156 ldr r3,[r3]；0x34158 bx r3。0x34158 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00034158. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x3415a",
@@ -8282,8 +8379,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00034160）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3415a ldr r3,[r0,#0xc]；0x3415c adds r0,#0xc；0x3415e ldr r3,[r3]；0x34160 bx r3。0x34160 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3415a ldr r3,[r0,#0xc]；0x3415c adds r0,#0xc；0x3415e ldr r3,[r3]；0x34160 bx r3。0x34160 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3415a ldr r3,[r0,#0xc]；0x3415c adds r0,#0xc；0x3415e ldr r3,[r3]；0x34160 bx r3。0x34160 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00034160. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x34162",
@@ -8296,8 +8401,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00034168）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x34162 ldr r3,[r0,#0xc]；0x34164 adds r0,#0xc；0x34166 ldr r3,[r3]；0x34168 bx r3。0x34168 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x34162 ldr r3,[r0,#0xc]；0x34164 adds r0,#0xc；0x34166 ldr r3,[r3]；0x34168 bx r3。0x34168 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x34162 ldr r3,[r0,#0xc]；0x34164 adds r0,#0xc；0x34166 ldr r3,[r3]；0x34168 bx r3。0x34168 是经控制块 +0xc 所指对象虚表首槽的 _M_dispose 间接尾跳，目标由对象动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00034168. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x3416c",
@@ -8323,9 +8436,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34210.c",
-      "sha256": "13610422bb979c35a780a614c3afbef0de279d0693e0af787df2d15456231810",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6439a76e6b084f20020d47b0f9ccdb4244df5f049265012c0487d0087028a8e3",
+      "status": "written",
+      "analysis_evidence": "operator_new(0x38)；控制块首字写 PTR___Sp_counted_ptr_inplace_0005b9e4，+4/+8 写 1；在 +0xc 调 Aws::Client::AsyncCallerContext::AsyncCallerContext 后写入 vtable PTR__TransferHandleAsyncContext_0005b954；param_1[0]=对象、param_1[1]=控制块。"
     },
     {
       "address": "0x34290",
@@ -8333,9 +8446,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34290.c",
-      "sha256": "7b9e167e814dae209ce8b2c2fa7c60b707929e2ec8ff9387dbf0dcf16e4d045e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2e4265af5f8315fe2f481b734467aaf6bcdb78b382e80201493d999a74b5b59",
+      "status": "written",
+      "analysis_evidence": "先写 *param_1=param_1+2 设置 SSO 缓冲；param_2==0 调用 std::__throw_logic_error(\"basic_string::_M_construct null not valid\")；strlen 后长度大于 0xf 调 _M_create，最后 _S_copy_chars 并写长度与 '\\0'。"
     },
     {
       "address": "0x342e4",
@@ -8384,9 +8497,9 @@
       "mode": "Thumb",
       "qualified_name": "std::mutex::lock",
       "relative_path": "functions/0x34304.c",
-      "sha256": "e00dbf9d91e37fd126b28311ed338d17518f2dd09ec1784b6cd7d6976b886ad7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2447cfbbf8346a8dd532815f57c36dd899992f1a51d6b95fe3627c72a789cc46",
+      "status": "written",
+      "analysis_evidence": "pthread_mutex_lock((pthread_mutex_t *)this)；返回值非 0 进入 std::__throw_system_error(iVar1)。"
     },
     {
       "address": "0x34324",
@@ -8409,8 +8522,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00034334）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x34330 ldr r3,[r0]；0x34332 ldr r3,[r3,#0xc]；0x34334 bx r3。0x34334 是经对象虚表槽 +0xc 的 Submit 间接尾跳，目标由运行时对象类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x34330 ldr r3,[r0]；0x34332 ldr r3,[r3,#0xc]；0x34334 bx r3。0x34334 是经对象虚表槽 +0xc 的 Submit 间接尾跳，目标由运行时对象类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x34330 ldr r3,[r0]；0x34332 ldr r3,[r3,#0xc]；0x34334 bx r3。0x34334 是经对象虚表槽 +0xc 的 Submit 间接尾跳，目标由运行时对象类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00034334. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x34336",
@@ -8438,9 +8559,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34378.c",
-      "sha256": "83cf82ac0b52f9fa2b6be1ecb12fb4c26df7981f9cab7030f5cf66d2a08c1f36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc5c0778a7d029cb77326db1d55fcb070be0063c1632a531d6eaeba24c6d27fd",
+      "status": "written",
+      "analysis_evidence": "从 param_1 到 param_2 以 0x94 步长循环，拷贝 5 组 std::string（偏移 0x0/0x1c/0x38/0x54/0x70）及对应布尔标志（0x18/0x34/0x50/0x6c/0x88）、int(0x8c)、char(0x90)，每项末尾调用 CompletedPart::~CompletedPart；返回 param_3 + 元素数*0x94。"
     },
     {
       "address": "0x3441c",
@@ -8459,9 +8580,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::IsWithinParentDirectory",
       "relative_path": "functions/0x344bc.c",
-      "sha256": "b3ee7fff1a9390e934fb7ed05c156d7f68440befca36e7c84de3fdb7c1879e41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf8f5d40c76998f35dd79caf457dda29a69fea2f5b12d1d0450d3c605ea0a176",
+      "status": "written",
+      "analysis_evidence": "两次调用 Aws::Utils::StringUtils::Replace 规范化分隔符；param_1 末尾为 '/' 时 std::string::resize；std::string::rfind 返回 0 时 substr 截去前缀，随后逐字符扫描 '/' 与 \".\"/\"..\" 段维护深度 iVar2，深度为 0 再遇 \"..\" 时走 LAB_00034572 返回 0，否则返回 1。"
     },
     {
       "address": "0x34580",
@@ -8470,9 +8591,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DetermineIfFailedOrCanceled",
       "relative_path": "functions/0x34580.c",
-      "sha256": "e9ba2eedba85e8e218f5bf83c3be965fcb164f6f17875b3b53b2f78c2c6effe5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04938becad6b2a0e1b86e77405e74f9a437f15cce65f50ecd82d1737547e79cb",
+      "status": "written",
+      "analysis_evidence": "调用 TransferHandle::ShouldContinue(param_1)，返回 0 时 uVar2=3，否则 uVar2=4；与 Aws TransferStatus 枚举 CANCELED=3、FAILED=4 对应。"
     },
     {
       "address": "0x34592",
@@ -8481,9 +8602,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::TriggerErrorCallback",
       "relative_path": "functions/0x34592.c",
-      "sha256": "fd62963c4a92c8d94ca0b1ad9477e4c00c917b770b5f05acc315f216e5bd57a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "650658d63122bff45cedf037a6c30106acaa336d45d625f9b0f353c5e2a2d8b3",
+      "status": "written",
+      "analysis_evidence": "检查 *(this+0xeb0)!=0 后调用 *(this+0xeb4)(this+0xea8,&local_c,param_1,param_2,this)，其中 local_c 保存 this。"
     },
     {
       "address": "0x345b0",
@@ -8492,13 +8613,20 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::MultipartUploadSupported",
       "relative_path": "functions/0x345b0.c",
-      "sha256": "5be57d287d2706648f5db6b21b888c17abdb9a516d768e89ee971938bde81d9f",
-      "unconfirmed": true,
+      "sha256": "e0fb80b0a97db4a61a5f1ef6d470978ef2c646089f630a9096b99297e0611133",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000345ce）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 add.w r1, r0, #0xe60。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x345b6 ldrd r4,r5,[r1]（r1=r0+0xe60）并比较阈值；0x345c2 ldr r0,[r0,#0x68]；0x345c4 cbz r0,0x345d0；0x345c6 ldr r3,[r0]；0x345ca ldr.w r3,[r3,#0x1ac]；0x345ce bx r3。0x345ce 是经 [r0+0x68] 对象虚表槽 +0x1ac 的间接尾跳，目标由运行时对象类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x345b6 ldrd r4,r5,[r1]（r1=r0+0xe60）并比较阈值；0x345c2 ldr r0,[r0,#0x68]；0x345c4 cbz r0,0x345d0；0x345c6 ldr r3,[r0]；0x345ca ldr.w r3,[r3,#0x1ac]；0x345ce bx r3。0x345ce 是经 [r0+0x68] 对象虚表槽 +0x1ac 的间接尾跳，目标由运行时对象类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "将 r2/r3 传入的 64 位长度与 *(this+0xe60)/*(this+0xe64) 比较，低于阈值返回 0；*(this+0x68) 为空也返回 0；否则调用 (**(int **)(this+0x68)+0x1ac)() 并返回其结果。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000345ce. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x345d6",
@@ -8507,9 +8635,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::SetChecksumForAlgorithm",
       "relative_path": "functions/0x345d6.c",
-      "sha256": "5ef703f4bb666a602dc5d4adee9d37ca580bdda87a6a86cd168f3b6bc65992e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45c1b8e0d8287edbbc97882c840bad779edce4875149c07b62c8aed422f437ed",
+      "status": "written",
+      "analysis_evidence": "读 *(this+0xed0)：1 写 param_3+0x1c 并置 +0x34 字节；2 写 +0x38 置 +0x50；3 写 +0x54 置 +0x6c；4 写 +0x70 置 +0x88；源串取自 *param_2+0x4c，经 std::string 临时拷贝赋值后 _M_dispose。"
     },
     {
       "address": "0x34668",
@@ -8528,9 +8656,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::SetContentType",
       "relative_path": "functions/0x34688.c",
-      "sha256": "2366af2b9ca22203245f8971624544a7bcc2e03f561db7d7a50070ba975a3123",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21b30f727096c1d96a538e354686d53a6be5e760d39ae3514ccdb4174eb003d1",
+      "status": "written",
+      "analysis_evidence": "local_14 = param_1+0x2a0，调用 std::mutex::lock；std::__cxx11::string::_M_assign(param_1+0xf8,param_2)；lock_guard 析构解锁。"
     },
     {
       "address": "0x346b8",
@@ -8539,9 +8667,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::GetMultiPartId[abi:cxx11]",
       "relative_path": "functions/0x346b8.c",
-      "sha256": "328a324b47b5ade4b295a9191bdd29ff42f2b2ce6b2c8a32f8ddaabbfdca3538",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d33342959dd1a8cec5a2dcc8cfc9b7fcf035d82c93c24c632ad3bc3b02f1a2b8",
+      "status": "written",
+      "analysis_evidence": "锁定 in_r1+0x2a0 的 mutex，std::string 构造输出（sret in_r0）自 in_r1+4，lock_guard 析构解锁。"
     },
     {
       "address": "0x346ea",
@@ -8550,9 +8678,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::GetContentType[abi:cxx11]",
       "relative_path": "functions/0x346ea.c",
-      "sha256": "1a61badff238452d42c7be000485e8b4d233eb6164a32755839db2b496d1f99b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b378caaccd72b1f39a584ba379702fea6220c96f75d98b32346a56fe5a1b7de",
+      "status": "written",
+      "analysis_evidence": "锁定 in_r1+0x2a0 的 mutex，std::string 构造输出（sret in_r0）自 in_r1+0xf8，lock_guard 析构解锁。"
     },
     {
       "address": "0x3471e",
@@ -8561,9 +8689,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::GetVersionId[abi:cxx11]",
       "relative_path": "functions/0x3471e.c",
-      "sha256": "a34559d69412edc9d9e5c10050eb883d5454c0db8ea7a4bcc817dcf3c2ab3e86",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "280429a492672ace5538fbe89128ff3e9f081e7f48bfe7556a87ebf9499b17bc",
+      "status": "written",
+      "analysis_evidence": "锁定 in_r1+0x2a0 的 mutex，std::string 构造输出（sret in_r0）自 in_r1+0x110，lock_guard 析构解锁。"
     },
     {
       "address": "0x34752",
@@ -8651,9 +8779,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34884.c",
-      "sha256": "25dee536c114e5f100cad79371d7fb7da9eb244e0a02f686050df70deee3798e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb6594fa9a5274663b3a4c792363979eb7cc153694beadd075cbcb0de4bf0127",
+      "status": "written",
+      "analysis_evidence": "std::stringstream 依次输出 \"bytes=\"、unsigned long long 起始值、\"-\"、结束值，最后 stringbuf::str() 写入 sret param_1。"
     },
     {
       "address": "0x348e0",
@@ -8662,9 +8790,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DetermineFilePath",
       "relative_path": "functions/0x348e0.c",
-      "sha256": "ea68f6591c631244efe56350283bced573ff92e8d40a0fe469e933c6acdaf609",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be628c2383c942b7f85fdd2b650df39ae8cf9e1903dd31f8e322e2424ab71290",
+      "status": "written",
+      "analysis_evidence": "std::string(param_3) 后 find(param_2) 非 npos 时 substr 截去前缀；对键与 param_1 调 Aws::Utils::StringUtils::Replace 规范分隔符；stringstream 写目录、必要时补 '/' 再写剩余键，Replace 转回分隔符并写入 sret this。"
     },
     {
       "address": "0x349e4",
@@ -8713,9 +8841,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Client::operator<<",
       "relative_path": "functions/0x34a38.c",
-      "sha256": "281796f3dcc7234bd56f365f373b609960ad9a4a50308b4d7a78be2eb12469d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3cd2fec632e92617b13eca39c4b88a38fa67658491cf97862239faeb4f0d324f",
+      "status": "written",
+      "analysis_evidence": "依次输出 \"HTTP response code: \" + *(param_2+0x7c)、\"Resolved remote IP address: \" + (+0x34)、\"Request ID: \" + (+0x4c)、\"Exception name: \" + (+4)、\"Error message: \" + (+0x1c)；随后遍历 +0x68 的 _Rb_tree（+0x70 起）以 \"name : value\" 输出响应头。"
     },
     {
       "address": "0x34b20",
@@ -8734,9 +8862,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Delete<Aws::Utils::Stream::PreallocatedStreamBuf>",
       "relative_path": "functions/0x34b30.c",
-      "sha256": "61bf7c7c0d05981932e6591e6e55e016574928d1ed31d46bc635e5f9728da4e1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8af9997ec119ed4507061cfd5232c9806eb582d8331163de19a3cc6cda4c9018",
+      "status": "written",
+      "analysis_evidence": "param_1 为空直接返回；取 (*(int **)param_1)[-2] 为偏移，调用 *(*(int **)param_1)（虚表首项析构），最后 Aws::Free(param_1 + iVar1)。"
     },
     {
       "address": "0x34b4c",
@@ -8744,9 +8872,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34b4c.c",
-      "sha256": "252a48831eb5c9c8bb868231a5a4e731d3f789e3e67b2a65ff88bffd3e716d52",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc7bbd5697bc0fe721226cde5524118f1ea8ac68b63482fad6759c05525731fa",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count((param_1+0xc)) 与 (param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34b60",
@@ -8754,9 +8882,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34b60.c",
-      "sha256": "e0b2f3888fa30a4fe5f1c40fa720f6e0b52f6e0d2dd1819d61489933f020e23b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3be0d591d57570f5dc47d40eaabb3bf4ed655ada393469dd80514704cd5f0fe",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0xc) 与 (param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34b74",
@@ -8764,9 +8892,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34b74.c",
-      "sha256": "c99ee51d3d19a8486682fedb126f678fa26a9ef6d3106e4364ec8feaa8696c49",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc108fe305c18a8997fccde449256acb38f5ed2e3505c0241714d19272342a95",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0xc) 与 (param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34b88",
@@ -8774,9 +8902,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34b88.c",
-      "sha256": "3c1e1e9b05acef439f744bcaba410ee8dc721c56c54db87473512add758ceec6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a15b4aa64253c841d7f7b21656c8e2075959f10eed6bbf5a4bd6eb457d748719",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0xc) 与 (param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34b9c",
@@ -8784,9 +8912,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34b9c.c",
-      "sha256": "76701d52466929a74cb1548af13ea0d10ee605dce07b6f8fbf679a007c8c9f59",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "494ddf20623f429053c2730be957cc11599871a9a0511101be6f0a1cd6bba898",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0x14)、(param_1+0xc)、(param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34bb8",
@@ -8794,9 +8922,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34bb8.c",
-      "sha256": "19d3989795c20d951875bab85faa2b92a354d63e8cc5b2dfd2d4019503c4cb06",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7f738b3da8430f98094b19ca5476462e8fa7ed5458478809c9f1f5fe1bf29a8",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0xc) 与 (param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34bcc",
@@ -8804,9 +8932,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34bcc.c",
-      "sha256": "fbdfd790a534327aadec741a60bf8b3cc5e11a11d0b3bdc3ae149a0591957ea4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54e285389da119aa97c048e643ca74042adcf376fa81ce768664c7c454c26101",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0xc) 与 (param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34be0",
@@ -8814,9 +8942,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34be0.c",
-      "sha256": "1d2a94c6b5d89f6b7141087acc6619e612267ee2869b88635e50f76a6b7e4b76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6576dd49c5246b2c8ee6e9be49bd10530fb7d372124bfa33c7900408eba51a96",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0x14)、(param_1+0xc)、(param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34bfc",
@@ -8824,9 +8952,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34bfc.c",
-      "sha256": "7e872dd29bca0242ff4f1fb210dd4d8411f5e15470b9fdfc75bd2a6d213c888f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "677b86f4be908d2a906395cf7f1c232f2130e58292bd3c19b01392d18ae6b9a5",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0x14)、(param_1+0xc)、(param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34c18",
@@ -8834,9 +8962,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34c18.c",
-      "sha256": "4a0f914aaf4fcbadfcb5d0d7e6e798d57b62a99c35aeca810bad5a01cff31edd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b4159c8e8f23540176d0b3f7209487b2dbd97839bd51bf21d532ad448348c6f",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0xc) 与 (param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34c2c",
@@ -8844,9 +8972,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34c2c.c",
-      "sha256": "3da4964b627dbbec01a55583c9abbe278526e49f8dbe3416810e69832c052f31",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "602dcf35c6de97705a3544dbd236fc36adccf32ab1c6d2e4c66aad936c964b0e",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0x14)、(param_1+0xc)、(param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34c48",
@@ -8854,9 +8982,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34c48.c",
-      "sha256": "ebf0228ad400e050d1701021b22a0aeb28cce2c57c8c819eb135d0cc25db7916",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "48213f20a33ccbf02a69b993f35ae67ad52f2affb7f4403342dc1becfcd5b1f1",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0x14)、(param_1+0xc)、(param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34c64",
@@ -8864,9 +8992,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34c64.c",
-      "sha256": "5e42512e3593ce812e371b134b8964c3f283254a29e1e35c52973534c6630dfa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cc49e1ed67d1214e3adb647391a719412d57f4de142ffc77e1b673efddf97cb",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0xc) 与 (param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34c78",
@@ -8874,9 +9002,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34c78.c",
-      "sha256": "f01b663fed1542e831cbb4ab322e44b5f0169fe54765f8eb89dc864a31737825",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01f523a16bed1624bca920918ec8ce562fb75614e674ab98251cd93a630242eb",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0xc) 与 (param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34c8c",
@@ -8884,9 +9012,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34c8c.c",
-      "sha256": "6cbb86ed6ea79786a36b6495479ed7b379d0647a7859624ea4a3b52342dc0708",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f1589e8e96cc57758229d7b9aec69af7f9dbe612bb56185a733f89d3d52154cd",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0x14)、(param_1+0xc)、(param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34ca8",
@@ -8894,9 +9022,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34ca8.c",
-      "sha256": "06ff1a8911c37723751edc2a314e1a3dfe07c9fd09f54facf14377b918f19a95",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf40736f35cdc121c3de98fcfcf790afca973373c034c0365f0d09febac5a7fd",
+      "status": "written",
+      "analysis_evidence": "依次调用 std::__shared_count 析构 (param_1+0x14)、(param_1+0xc)、(param_1+4)，返回 param_1。"
     },
     {
       "address": "0x34cc4",
@@ -8933,9 +9061,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34d1a.c",
-      "sha256": "5da080b548251506bee30295d450ab14995fe20087942fef68106b0253755927",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01088e453d3cd4c4ba7e886f4efc25d38a21e3490657dded1e52441641dbee0a",
+      "status": "written",
+      "analysis_evidence": "while (param_1 != 0) { param_1 = *param_1; FUN_00034d06(); }；FUN_00034d06 对 node+8 调 std::__shared_count::~__shared_count 后 operator_delete(node)。"
     },
     {
       "address": "0x34d2c",
@@ -8963,9 +9091,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34d5e.c",
-      "sha256": "b958b0ca86b64f48586c0cbcd9fac19f6c3ef982e693607f9e2f4c7043b317b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "81392c80765e1bf0d66804b7a488d8396274310a5362cd26508ce2a9fa35290a",
+      "status": "written",
+      "analysis_evidence": "std::__shared_count::~__shared_count(param_1+0x54)；std::_Rb_tree::~_Rb_tree(param_1+0x38)；两次 std::__cxx11::string::_M_dispose；std::__shared_count::~__shared_count(param_1+4)；返回 param_1。"
     },
     {
       "address": "0x34d8a",
@@ -8973,9 +9101,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x34d8a.c",
-      "sha256": "2c5eb085dfb45efb6ce1526d9784652d3663b83dd543f2a54ee22c1ae063db1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b05e19ebbad61ce4824524220c475b16ddd799a5cc326020fc895e98136c17a4",
+      "status": "written",
+      "analysis_evidence": "调用 std::__shared_count 析构 (param_1+0x7c) 与 (param_1+0x74)，调用 FUN_00034d5e(param_1+0x18)，std::__cxx11::string::_M_dispose，最后返回 param_1。"
     },
     {
       "address": "0x34dae",
@@ -9103,9 +9231,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35304.c",
-      "sha256": "d083e718fd1fddd1325f2ec705c9b18977c9013fe4cb4ab2af1ff76e39390827",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fdd7d63aa6f98e8960134f749c39f40bb6ff2ca1c87d5ae273c264c8d2e4d17a",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 typeinfo 指针 PTR_vtable_0005bbcc；1 复制 *param_2；2 operator_new(8) 并调 std::__shared_ptr<TransferHandle>::__shared_ptr 拷贝；3 对 *param_1+4 调 std::__shared_count 析构并 operator_delete。"
     },
     {
       "address": "0x35350",
@@ -9113,9 +9241,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35350.c",
-      "sha256": "159f95adc1857e856c9ce5011c92924bf386ec1d2aef69d46520c745312b950c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3f1e18c97f860c7524bc1d29deab5941e2c758bbe2290347a6b263434fdca89",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bbec；1 复制 *param_2；2 operator_new(8)+__shared_ptr<TransferHandle> 拷贝；3 析构 *param_1+4 的 shared_count 后 operator_delete。"
     },
     {
       "address": "0x3539c",
@@ -9123,9 +9251,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3539c.c",
-      "sha256": "ab1e85bb9fe7d23d89a82f0f28e3e3f2e8863b17e8f82d00661b35134561d139",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28040e3acf1b6cc6205db3ade8097006cf79656dd343966f4a19e287e06105a5",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bc24；1 复制 *param_2；2 operator_new(8)+__shared_ptr<TransferHandle> 拷贝；3 析构 *param_1+4 的 shared_count 后 operator_delete。"
     },
     {
       "address": "0x353e8",
@@ -9133,9 +9261,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x353e8.c",
-      "sha256": "45c6c01e71c2d7b2730e801c1bd6cc342a3899ab1e370aa9af17be6fe971b7c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3aaa6ae5a3b8462c415cfa95b2996291f2f0558346695def6e20ba1685470f1c",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bc0c；1 复制 *param_2；2 operator_new(8)+__shared_ptr<TransferHandle> 拷贝；3 析构 *param_1+4 的 shared_count 后 operator_delete。"
     },
     {
       "address": "0x35434",
@@ -9143,9 +9271,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35434.c",
-      "sha256": "411950b3f7f32a87294b84b2c0a8e981b0a5b557d0e150157b6f2a46da1c83dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3b6fa505820fd63b0a67dd28e73822992a38e96281c1d6527f0e03affbcb6890",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bb94；1 复制 *param_2；2 operator_new(8)+__shared_ptr<TransferHandle> 拷贝；3 析构 *param_1+4 的 shared_count 后 operator_delete。"
     },
     {
       "address": "0x35480",
@@ -9153,9 +9281,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35480.c",
-      "sha256": "b2dcdc0baf5fcc76c08f94cd169f5c1163440dedd07491f178f56b86b04a39f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f87789bf4ee3b82ab00d7ed5758bddd024a23c598c75e07c6fdf61549bf03ee",
+      "status": "written",
+      "analysis_evidence": "puVar1=*param_1；为空时 operator_new(0xc) 且 *puVar1=0；否则 *param_1=*puVar1、*puVar1=0，析构 puVar1+8 处的 shared_count，再调 std::__shared_ptr<TransferHandle>::__shared_ptr(puVar1+4,param_2)。"
     },
     {
       "address": "0x354b6",
@@ -9173,9 +9301,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x354cc.c",
-      "sha256": "8d9b95b0e403cc4068191e0f0db083a4d776070e54d1e6a2f5028f5c9a910924",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c07015768f4b6f5cbd640f60a24cb2341515ede7f8227cce8b20160ec3fea92",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bb38；1 复制 *param_2；2 operator_new(0x14) 并复制两个 shared_ptr（偏移 0、8）；3 调 FUN_00034b4c(*param_1) 后 operator_delete。"
     },
     {
       "address": "0x35524",
@@ -9183,9 +9311,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35524.c",
-      "sha256": "b1fa700fe9969ebf23fac1ff22c05389bcbb359b17cffed7a749b212ae869db2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f300ec282d18c6e309a87297d787e0e780a84ba8caa8c0dfe82064d9d04af4ce",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bb44；1 复制 *param_2；2 operator_new(0x14) 并复制两个 shared_ptr（偏移 0、8）；3 调 FUN_00034b60(*param_1) 后 operator_delete。"
     },
     {
       "address": "0x3557c",
@@ -9193,9 +9321,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3557c.c",
-      "sha256": "3a1d05ed02011a769c835fe411361361bfb6192bfd14ea4bd972fbe084b87032",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b0608da69aa1e382fe5b37ffe176069ce4299de2e315041f5370a91e512d86b9",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bb80；1 复制 *param_2；2 operator_new(0x14) 并复制两个 shared_ptr（偏移 0、8）；3 调 FUN_00034b74(*param_1) 后 operator_delete。"
     },
     {
       "address": "0x355d4",
@@ -9203,9 +9331,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x355d4.c",
-      "sha256": "00e65dafb178d99e7f5888541604bc2fc57c2e90c0958d8a8a74ce46408c10d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1cc6afdeddca03b6c057bd428611b0b4a907ca898cdd7d549819d82319444fb7",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bb68；1 复制 *param_2；2 operator_new(0x14) 并复制两个 shared_ptr（偏移 0、8）；3 调 FUN_00034c18(*param_1) 后 operator_delete。"
     },
     {
       "address": "0x3562c",
@@ -9213,9 +9341,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3562c.c",
-      "sha256": "145146b4570f3c87ee826b7f8a1780a7de09aee124204c10fe204a3815bbeaa1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf4f63bd492d86cfd5710fdaf4f89dadced7b85f154e9ba80d2cb19f55ab24b1",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bb5c；1 复制 *param_2；2 operator_new(0x1c) 并复制三个 shared_ptr（偏移 0、8、0x10）；3 调 FUN_00034c8c(*param_1) 后 operator_delete。"
     },
     {
       "address": "0x35690",
@@ -9223,9 +9351,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35690.c",
-      "sha256": "e1505d74b3fada0ad38ed7edd3d334029cc398609a252497f682521175003453",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a1400e29b627bfce9bd15adff4028680156836fe9ba3b800a0c5e627fedf9d4",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bb50；1 复制 *param_2；2 operator_new(0x1c) 并复制三个 shared_ptr（偏移 0、8、0x10）；3 调 FUN_00034ca8(*param_1) 后 operator_delete。"
     },
     {
       "address": "0x356f4",
@@ -9233,9 +9361,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x356f4.c",
-      "sha256": "93cba36e0d97f1222d6ec146426b1c247029ba18e2c0aa8020ea67168d5708d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0cbf140b99cdbcfc5adec26d6a146981ce048d5c090216bf2a8d03aeb4c78e69",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bc04；1 复制 *param_2；2 operator_new(0x10) 并复制两个 shared_ptr（偏移 0、8）；3 调 FUN_00034b88(*param_1) 后 operator_delete。"
     },
     {
       "address": "0x3574c",
@@ -9243,9 +9371,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3574c.c",
-      "sha256": "2ad9a6eb3325e6eff56e598406853c2dd3d4d3e55e511fa4c662f942576e46a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d007fa721fad49a60577a59e7223db587ff9ed139619bafa51bdceae141521e4",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bbc4；1 复制 *param_2；2 operator_new(0x10) 并复制两个 shared_ptr（偏移 0、8）；3 调 FUN_00034bb8(*param_1) 后 operator_delete。"
     },
     {
       "address": "0x357a4",
@@ -9253,9 +9381,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x357a4.c",
-      "sha256": "75e4637dd0a1d7d846b0744878ae19a8a132068eb326b08d904fa8b2d14b14a2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e07335fd76ff85a23d6a1255835eee5d24050b677ef10b14797ff509ba8311a1",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bbe4；1 复制 *param_2；2 operator_new(0x10) 并复制两个 shared_ptr（偏移 0、8）；3 调 FUN_00034bcc(*param_1) 后 operator_delete。"
     },
     {
       "address": "0x357fc",
@@ -9263,9 +9391,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x357fc.c",
-      "sha256": "c43b20329be81ce666b5dce8cd860a21024b7430a8278d37feac4f932ec138d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bbaadaceca7b502b027f6eb6dd02635a2ca061aeb2a929ecb56e8d1351f52d87",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bb8c；1 复制 *param_2；2 operator_new(0x10) 并复制两个 shared_ptr（偏移 0、8）；3 调 FUN_00034c64(*param_1) 后 operator_delete。"
     },
     {
       "address": "0x35854",
@@ -9273,9 +9401,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35854.c",
-      "sha256": "a9b6c837edbdad832dfdc7c8619dfa84066281d24ecce7caa8fa08194ac70b48",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7fade7220e954d5e42f8be59bd810c956646801d360d014425fe579c8a9009d6",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bc2c；1 复制 *param_2；2 operator_new(0x10) 并复制两个 shared_ptr（偏移 0、8）；3 调 FUN_00034c78(*param_1) 后 operator_delete。"
     },
     {
       "address": "0x358ac",
@@ -9293,9 +9421,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x358c0.c",
-      "sha256": "4f45229e6e8521ab2d14c50d253910a7876afa5fddfb162f5cad61560e669658",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d88221316a46f4fee0ec3017bd41eb39f693997b88170878dc7ae303abcb9013",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：0 写 PTR_vtable_0005bbd4；1 复制 *param_2；2 operator_new(0x18) 并复制三个 shared_ptr（偏移 0、8、0x10）；3 调 FUN_00034b9c(*param_1) 后 operator_delete。"
     },
     {
       "address": "0x35924",
@@ -9303,9 +9431,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35924.c",
-      "sha256": "935af6c9dd2933a6a4ecea6a069e930a9328432e5d973383b3e5b340339aff17",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca7dbf5fa5b16381506feef30c71bc6ad8a61ab8eebef052fb41a743d5c6df59",
+      "status": "written",
+      "analysis_evidence": "switch(param_3) 四个分支：0 写入 &PTR_vtable_0005bbdc；1 写入 *param_2；2 用 operator_new(8) 构造 std::__shared_ptr<PartState> 副本；3 对 *param_1 先析构 +4 处 __shared_count 再 operator_delete。"
     },
     {
       "address": "0x35970",
@@ -9313,9 +9441,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35970.c",
-      "sha256": "d3cb505c8920e654c3888dad7d9d44544305b8262be294e6850f4902bb60345b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "51e7ded731b8986679c6d8211b9041d3329b34dcb2811ae61243f0416953a4ba",
+      "status": "written",
+      "analysis_evidence": "case 0 赋 &PTR_vtable_0005bc14，case 2 为新 0x14 字节对象拷贝首字段与 +4/+0xc 两处 shared_ptr 并在 case 3 依次析构 +8,+0x10 的 __shared_count 后 operator_delete。"
     },
     {
       "address": "0x359d8",
@@ -9323,9 +9451,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x359d8.c",
-      "sha256": "f5142e88d828aba004365ba95df87c401199adc4bbdafde2e9cd9c6a670d7ad5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb3ed12c6c7ed3b589e5540e5e1e5f65dca444f08c7da172043af17d2db6cb16",
+      "status": "written",
+      "analysis_evidence": "case 0 赋 &PTR_vtable_0005bc1c，case 2 分配 0x14 字节并复制首字段及偏移 +4、+0xc 的 shared_ptr，case 3 调用 +8、+0x10 的 __shared_count 析构并 operator_delete。"
     },
     {
       "address": "0x35a40",
@@ -9333,9 +9461,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35a40.c",
-      "sha256": "36919f403a49a85ed04158ee91bd28feb9627355e089ee49c1622e6543f01641",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "507dfe14e1ad9feb7360c56de5e208264b10df20669a35ca6a15574c01443289",
+      "status": "written",
+      "analysis_evidence": "case 0 赋 &PTR_vtable_0005bbac，case 2 新建 0x20 字节对象并拷贝首部 shared_ptr 及 +8..+0x1c 的四个字段，case 3 析构偏移 +4 的 __shared_count 后 operator_delete。"
     },
     {
       "address": "0x35aa0",
@@ -9343,9 +9471,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35aa0.c",
-      "sha256": "9f220a2d43a5f875c6948dae7047064f660406b6c61bb0e1b1806aece0644576",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b44f25099a2c0daba589e32f4a026d8ae97e92b4710200e31c8cf62b3fc630ee",
+      "status": "written",
+      "analysis_evidence": "case 0 赋 &PTR_vtable_0005bb9c，case 2 分配 0x18 字节并依次拷贝 +0、+8、+0x10 的 shared_ptr，case 3 调 FUN_00034c2c(pvVar2) 再 operator_delete。"
     },
     {
       "address": "0x35b04",
@@ -9353,9 +9481,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35b04.c",
-      "sha256": "c29789b5632a400de2597d0bc98a3393b7fa5d7093aeda61812cf8d6475bfb05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4142c4af8d375532aa03835d2794cc596c9f924788b56ddffe1cfc535121cdca",
+      "status": "written",
+      "analysis_evidence": "case 0 赋 &PTR_vtable_0005bba4，case 2 分配 0x18 字节并拷贝 +0、+8、+0x10 的 shared_ptr，case 3 调 FUN_00034c48 后 operator_delete。"
     },
     {
       "address": "0x35b68",
@@ -9363,9 +9491,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35b68.c",
-      "sha256": "2e51a23e4aa6cf46930ca63c416446ea209c2eb6472c3b38666e52bc451a9473",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "efef02b23377575e49baf3290b68c3885dee34227d0b49f4812cc53991b646e3",
+      "status": "written",
+      "analysis_evidence": "case 0 赋 &PTR_vtable_0005bbfc，case 2 复制 +0、+8、+0x10 三处 shared_ptr 到新 0x18 字节对象，case 3 调 FUN_00034be0 后 operator_delete。"
     },
     {
       "address": "0x35bcc",
@@ -9373,9 +9501,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35bcc.c",
-      "sha256": "1aeed42377db23df5e2ca5e81f0d47c088eb01af1278cb915797b5327e0ae623",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b5f8a8bf00963bac998024128687d7333254ac2aa816f60398bfbc22425923c",
+      "status": "written",
+      "analysis_evidence": "case 0 赋 &PTR_vtable_0005bbf4，case 2 复制 +0、+8、+0x10 三处 shared_ptr 到新 0x18 字节对象，case 3 调 FUN_00034bfc 后 operator_delete。"
     },
     {
       "address": "0x35c30",
@@ -9383,9 +9511,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35c30.c",
-      "sha256": "6e7e6b8a0947654d0782d0ca5c6683aea6b7dcce07cbca5603eebd5356a5ebd0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bfabc4dcb657e5f62b45a31b49f590c4a6b3d56dc18845f311d61ff8d380780",
+      "status": "written",
+      "analysis_evidence": "若 *param_1 != param_2，则 param_2 非空时调 _Sp_counted_base::_M_add_ref_copy，旧值非空时调 _Sp_counted_base::_M_release，最后写 *param_1=param_2；被 TransferHandle::SetContext 用于 +0x1f8 处上下文控制块。"
     },
     {
       "address": "0x35c52",
@@ -9394,9 +9522,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::SetContext",
       "relative_path": "functions/0x35c52.c",
-      "sha256": "ffeca13799217ce356a94760a5fa41120518462efd8972cde70d5b83b9c103d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "50480d0ad1fa2b05ae00e68c9737063c2f070bb4cbc2a4f7d795eddc17b08123",
+      "status": "written",
+      "analysis_evidence": "对 this+0x2a0 的 std::mutex 加锁，将 in_r1[0] 写入 this+0x1f4（代码显示 +500），再用 FUN_00035c30 把 in_r1[1] 赋给 this+0x1f8 的 shared_ptr 控制块，最后析构 lock_guard。"
     },
     {
       "address": "0x35c7c",
@@ -9409,8 +9537,17 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00035caa）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x38]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x35c8e–0x35c9c 对 [r0+8] 做原子减一；0x35ca2 cmp r3,#1，相等时 0x35ca6 ldr r3,[r0]；0x35ca8 ldr r3,[r3,#0xc]；0x35caa bx r3。0x35caa 是经对象虚表槽 +0xc 的 _M_weak_release 间接尾跳，目标由对象动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x35c8e–0x35c9c 对 [r0+8] 做原子减一；0x35ca2 cmp r3,#1，相等时 0x35ca6 ldr r3,[r0]；0x35ca8 ldr r3,[r3,#0xc]；0x35caa bx r3。0x35caa 是经对象虚表槽 +0xc 的 _M_weak_release 间接尾跳，目标由对象动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x35c8e–0x35c9c 对 [r0+8] 做原子减一；0x35ca2 cmp r3,#1，相等时 0x35ca6 ldr r3,[r0]；0x35ca8 ldr r3,[r3,#0xc]；0x35caa bx r3。0x35caa 是经对象虚表槽 +0xc 的 _M_weak_release 间接尾跳，目标由对象动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Removing unreachable block (ram,0x00035cac) */",
+        "/* WARNING: Could not recover jumptable at 0x00035caa. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x35cc0",
@@ -9439,9 +9576,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::_M_deallocate_buckets",
       "relative_path": "functions/0x35cf2.c",
-      "sha256": "b3dd2f7699bb61284c34b9db5bdc62175fd3cd8df6f22f97c68045a11797a502",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4b170893f6f72d73eb6cf1c3882752f5f28bf46aaca75d7f71543b17d7fb2124",
+      "status": "written",
+      "analysis_evidence": "当桶指针 *(this) 不等于内嵌桶数组 this+0x18 时调用 operator_delete，内嵌情况直接返回。"
     },
     {
       "address": "0x35d02",
@@ -9460,9 +9597,9 @@
       "mode": "Thumb",
       "qualified_name": "std::unique_lock<std::mutex>::unlock",
       "relative_path": "functions/0x35d14.c",
-      "sha256": "2abfb006859919bd58d935f316776590303ebec7eb1c7fc7b292fe69224b3451",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0fae21e4bd3d1bcb53df8be911e86573f0c70701fff06f199295905c70db86f7",
+      "status": "written",
+      "analysis_evidence": "this[4]==0 时调用 std::__throw_system_error(1)；否则当 *(pthread_mutex_t**)this 非空时调用 pthread_mutex_unlock 并把 this[4] 置 0。"
     },
     {
       "address": "0x35d44",
@@ -9481,9 +9618,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::WaitUntilAllFinished",
       "relative_path": "functions/0x35d58.c",
-      "sha256": "f684eaef1c7468f8981846324b03f077b18d3f2c3e44f85617efb59e16f80692",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba77a02cebdfe33dfad348b03266b946d6bb204174aeff5479ab9d40a6927db5",
+      "status": "written",
+      "analysis_evidence": "对 this+0xf28 互斥量加锁；*(this+0xee4)==0 时返回 5；否则用 steady_clock/system_clock 计算超时并用 pthread_cond_timedwait 等待 this+0xef8 条件变量，超时退出循环返回 2。"
     },
     {
       "address": "0x35e74",
@@ -9492,9 +9629,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Utils::ExclusiveOwnershipResourceManager<unsigned_char*>::Acquire",
       "relative_path": "functions/0x35e74.c",
-      "sha256": "9da1686009f9043657899946460f671b2480ac39f1bf215ed384ad2e81fef482",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "19d414b1c2d95c6579ea8f9e2c47c8e5e2b718d86ba7289a2ce4ef4eb1faf9b4",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0xc 的互斥量，循环检查 +0x58 的关闭标志或 *this 与 *(this+4) 的队列头尾是否不等，空则 std::condition_variable::wait；非空时从尾端取指针、回退尾指针并返回。"
     },
     {
       "address": "0x35ed6",
@@ -9503,9 +9640,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::RemoveTask",
       "relative_path": "functions/0x35ed6.c",
-      "sha256": "20cc19c5209794d59ca8c7821d8bda60a4b590944790d70b36d7cf813320a9f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b6e63811b60a214461dcf7d5e02fb1fe921b4883ee74dbc0832b8500b2d3e62",
+      "status": "written",
+      "analysis_evidence": "锁 this+0xf28；用 TransferHandle 哈希在 this+0xed8 的桶数组中定位节点，按链表/桶关系摘除并调用 FUN_00034d06 释放节点，--*(this+0xee4)，随后 condition_variable::notify_all。"
     },
     {
       "address": "0x35f8e",
@@ -9533,9 +9670,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x35fb6.c",
-      "sha256": "5fb4ebbed77dbb1b8a416d478206f1b290a8c8fcb6233fd2108d7a5cd26993f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4bbcb4298851f7b2e395dd0e7f053ccc34a57d17de5aba7f256ce8f42fc14625",
+      "status": "written",
+      "analysis_evidence": "把 *param_1 指向对象 +0x10 的 PartState 与 param_3 传给 Aws::Transfer::PartState::OnDataTransferred，随后从 *(puVar1) 取 TransferManager 调 TriggerUploadProgressCallback，并析构临时 shared_ptr。"
     },
     {
       "address": "0x3614e",
@@ -9544,9 +9681,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_erase",
       "relative_path": "functions/0x3614e.c",
-      "sha256": "ae2276d6fb05d6674c1d16468d8bb8fca4c25879107539ed00f5af79bde3b02b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "41410cb9087d13d57f90a23da2a53e091d7f5bb74e3216cfd1668a0d37f7fc01",
+      "status": "written",
+      "analysis_evidence": "先递归 _M_erase(节点+0xc 右子树)，保存左子节点后析构节点+0x18 的 __shared_count，再 operator_delete 节点，循环继续左子树。"
     },
     {
       "address": "0x36174",
@@ -9635,9 +9772,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Utils::ExclusiveOwnershipResourceManager<unsigned_char*>::Release",
       "relative_path": "functions/0x36312.c",
-      "sha256": "85e334e4668f133f3883184ac3ee91597c94eb3589820e8814c778361bfa189a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8f47a01f0946453d531e688d402ca71519d9e2595280116b31def43f5202fc9",
+      "status": "written",
+      "analysis_evidence": "锁 this+0xc 后调用 vector<unsigned char*>::push_back 把 param_1 压入缓冲队列，unique_lock::unlock 后 condition_variable::notify_one。"
     },
     {
       "address": "0x36350",
@@ -9656,9 +9793,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::CancelAll",
       "relative_path": "functions/0x363f8.c",
-      "sha256": "be1efbc6e1519dae1c133243558d2116c4de7f3c9904a21a47916d07c76a1b4e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d75f23054c9c7158b7a4e8cfe89861a7dc6d273efed21f6485fea7a31d88cbf2",
+      "status": "written",
+      "analysis_evidence": "构造局部 _Hashtable 并以 operator= 复制 this+0xed8 的任务表，析构锁后遍历 local_3c 链表对每个节点 piVar1[1] 调 TransferHandle::Cancel，最后析构局部哈希表。"
     },
     {
       "address": "0x36514",
@@ -9677,9 +9814,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Delete<Aws::FileSystem::Directory>",
       "relative_path": "functions/0x3654a.c",
-      "sha256": "363536822cd91490beaec164d0b65b82d1335fd1804b864472b50c5bba766423",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9879e64f8627e0c1ddc3b43cbf06a7a2f3923c89ddd3942380ca1616fc473c4f",
+      "status": "written",
+      "analysis_evidence": "param_1 为空直接返回；从 **(param_1)[-2] 取析构入口调用，再用 Aws::Free(param_1 + iVar1) 释放，用于删除目录树遍历产生的 Directory。"
     },
     {
       "address": "0x36566",
@@ -9697,9 +9834,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x365f8.c",
-      "sha256": "ab4a0de57c23f0fdabe62ea878ef73f30119fc6c44219a6a58201e5216c6f6ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de4cafb29baed80a89730fd04c42602e28ca40f9ed27a041971a4daa60fa52ab",
+      "status": "written",
+      "analysis_evidence": "从 param_1[2]+偏移取结果对象，调用 param_1 的虚分发函数复制 ListObjectsV2Result，检查 param_1[0x61]==0 抛 std::__throw_bad_function_call，否则经 param_1[0x62] 调用回调；函数签名含 ListObjectsV2Result 与 AWSError 栈对象析构。"
     },
     {
       "address": "0x3666c",
@@ -9717,9 +9854,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x366b8.c",
-      "sha256": "1f780082c0720f45e15939d41d9325478bce0cdfd55b2059d662a2487043c1cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e2b56b706311bd1ce4d21bfad2eaf21d48c59cd0cb7efa163b00829776cc38a",
+      "status": "written",
+      "analysis_evidence": "按 param_1[1] 的 vtable 偏移调用分发函数填充 UploadPartResult，若 param_1[0x94]==0 则 std::__throw_bad_function_call，否则经 param_1[0x95] 调用回调；栈上显示 UploadPartResult 与 AWSError。"
     },
     {
       "address": "0x3672c",
@@ -9808,9 +9945,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::GetMetadata[abi:cxx11]",
       "relative_path": "functions/0x37648.c",
-      "sha256": "7bc324c16c3e2c0f636dad18969c939bee5f7de9507e45ea52b40c61f789a22d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac45e424731da04c4bf44e6e9ba70c4b0ba342d0669e12b192fd051dbe11227a",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x2a0 的 mutex，调用 _Rb_tree<string,string>::_Rb_tree 把 this+0x128 的 map 拷贝到返回值，再析构 lock_guard。"
     },
     {
       "address": "0x3767c",
@@ -9818,9 +9955,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3767c.c",
-      "sha256": "c9155f1c7e1b182d9712458b2f1d74bf3eaef8867717c85932971d1cc259febf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6889dc8a499cc11a252797f22fe2907be130f70dd160427382667038d3179038",
+      "status": "written",
+      "analysis_evidence": "依次调用 shared_ptr<TransferManager> 拷贝构造、string 拷贝构造（+8、+0x20）、_Rb_tree 拷贝构造（+0x38）和 shared_ptr<TransferHandle> 拷贝（+0x50）。"
     },
     {
       "address": "0x376dc",
@@ -9828,9 +9965,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x376dc.c",
-      "sha256": "b80fb3d83457b55929776b5dda35086777134cd40a6c7feb710a9a82a3d6fd25",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e824ddc29a6308d958963a5a2463197638a95720d44094469279dcd79c88cc1b",
+      "status": "written",
+      "analysis_evidence": "case 2 新分配 0x84 字节，拷贝首字符串后调用 FUN_0003767c 复制 +0x18 起的闭包成员以及 +0x70/+0x78 两处 shared_ptr；case 3 调用 FUN_00034d8a 析构后 operator_delete。"
     },
     {
       "address": "0x3775c",
@@ -9838,9 +9975,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3775c.c",
-      "sha256": "b7191daba28d48a93801d4b024b47b69285d981a05afd6bbddc32ee62752d8e9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1004186064ee13a18840d49cae8fb342f0ab831d01a3297da46e037933d847e4",
+      "status": "written",
+      "analysis_evidence": "case 0 写 &PTR_vtable_0005bbbc，case 2 operator_new(0x58) 后调用 FUN_0003767c(pvVar2,*param_2)，case 3 调 FUN_00034d5e 后 operator_delete。"
     },
     {
       "address": "0x377b0",
@@ -9848,9 +9985,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x377b0.c",
-      "sha256": "2a66fe3c5067e0c872e493e4e50614179f307ca8d6338bc64a674e8de68f7299",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b68a68cc185455a12b7456d7661b9ab0a1c50f9f30987dd34ff55caac6a72044",
+      "status": "written",
+      "analysis_evidence": "与 FUN_0003767c 相同，依次构造 +0 的 shared_ptr<TransferManager>、+8 与 +0x20 的 string、+0x38 的 _Rb_tree、+0x50 的 shared_ptr<TransferHandle>。"
     },
     {
       "address": "0x3780e",
@@ -9858,9 +9995,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3780e.c",
-      "sha256": "ef78e66dbbc96f2c8c70822b02a5b97db3b24efe6f55f0a83a242331accceb08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de294b23e9bba063a578b5c78f8dd169c2b67a023fdb464f1f84e6dac891e41b",
+      "status": "written",
+      "analysis_evidence": "构造首字符串后调 FUN_000377b0 复制 +0x18 起成员，再分别拷贝 +0x70 的 shared_ptr<TransferManager> 与 +0x78 的 shared_ptr<TransferHandle>。"
     },
     {
       "address": "0x3784c",
@@ -9868,9 +10005,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3784c.c",
-      "sha256": "bdad5799e3e38709d303eb6569044dab12a9f0065195b10fbde094dd1ea472d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b302f39703baf5c3b87a91888068e953243c572be144027f668c27695d44c16f",
+      "status": "written",
+      "analysis_evidence": "用 FUN_0003767c 构造闭包、FUN_000377b0 生成 0x58 字节遍历回调并调 Aws::FileSystem::DirectoryTree::TraverseDepthFirst；随后 FUN_00034d5e 清理闭包、TransferManager::RemoveTask 删除临时句柄，非空时 Aws::Delete<Directory> 释放 local_84。"
     },
     {
       "address": "0x378ec",
@@ -9889,9 +10026,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<Aws::S3::Model::CompletedPart*>",
       "relative_path": "functions/0x37a84.c",
-      "sha256": "c3e427c7273cd3663c0d644b7d6adc6a7b1df1909fc9fc627b61633b85569a43",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a4bf814f6e953465b83217faf079e2128a5b353a7cfe556ca73efe20ea522299",
+      "status": "written",
+      "analysis_evidence": "for 循环以步长 0x94 从 param_1 遍历到 param_2，每项调用 Aws::S3::Model::CompletedPart::~CompletedPart。"
     },
     {
       "address": "0x37a9a",
@@ -9940,9 +10077,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Delete<std::streambuf>",
       "relative_path": "functions/0x37bbc.c",
-      "sha256": "02ececd2569b5447366c685f950241406ba5dad0092a8d1890c4fc44fa01f68f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d9f7d2c362324d976345004cc1d8f7b074a71c67a6446324522fa0510534086",
+      "status": "written",
+      "analysis_evidence": "param_1 非空时取 (*(param_1))[-2] 作为析构入口调用，再用 Aws::Free(param_1+iVar1) 释放，用于销毁 PreallocatedStreamBuf。"
     },
     {
       "address": "0x37bd8",
@@ -9950,9 +10087,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x37bd8.c",
-      "sha256": "3f4a3b08acaee986ac7056bf2fa90a4066e692a031c392dda29bdb5f48f25189",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d517bdb507dc18d7197e0ae695a43b7a155eba7c5d5e2cef9efbe9b9954fe0c7",
+      "status": "written",
+      "analysis_evidence": "读取 *piVar7 的 +0x10/+0x14 偏移与 +0x18/+0x1c 长度，Aws::Malloc(\"TransferManager\",0x30) 构造 PreallocatedStreamBuf，再 Aws::Malloc(...,0x94) 构造 DefaultUnderlyingStream，带内存屏障写入 *piVar7+0x40 并返回。"
     },
     {
       "address": "0x37c54",
@@ -9971,9 +10108,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Reuse_or_alloc_node>",
       "relative_path": "functions/0x37cb6.c",
-      "sha256": "47e256d17e5c956810daffd14a3ed249af940cf8ef25579c9aa92c8b0e931831",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "78be6d98b214bed6d5ae6723fcf26ec33e64eb042f72ea01ef72acdf7a837d9a",
+      "status": "written",
+      "analysis_evidence": "调用 _Reuse_or_alloc_node::operator() 复制根值，递归 _M_copy 左子树（节点+0xc）与右子树（节点+8），并维护父指针与左右孩子。"
     },
     {
       "address": "0x37d42",
@@ -9992,9 +10129,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::SetError",
       "relative_path": "functions/0x37db4.c",
-      "sha256": "c8d4756bf5f53d73fb25e7c4881b973851f1d1034bb3303dfe475e9fc7dc20b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fae00f3af49484a201ba5305e1a8e13ee50c66b57ab7b3805297dbb1239211e0",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x2a0，写 this+0x144 响应码，对 +0x148/+0x160/+0x178/+0x190 调 string::_M_assign，复制 +0x1a8 的 map、+0x1c0/+0x1c4 字段，并赋值 +0x1c8 XmlDocument 与 +0x1cc JsonValue，最后写 +0x1ec。"
     },
     {
       "address": "0x37e4c",
@@ -10003,9 +10140,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::HandlePutObjectResponse",
       "relative_path": "functions/0x37e4c.c",
-      "sha256": "272f4c13ba64045301fe907e14d11fbc70619fc1ee5c53b8f01667da632c6b6a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5cdf2f85832332fd81bc1d7facbc1580d1f0a777bc454334d97363f33ef96c6f",
+      "status": "written",
+      "analysis_evidence": "读取 param_4 上下文中的 TransferHandle/PartState；Release 缓冲并 Delete PreallocatedStreamBuf；param_3[0x1d8]==0 时写日志 \"Failed to upload object to Bucket\"、ChangePartToFailed、SetError、UpdateStatus、TriggerErrorCallback，否则写成功日志、ChangePartToCompleted、UpdateStatus(5)；末尾 TriggerTransferStatusUpdatedCallback。"
     },
     {
       "address": "0x380b8",
@@ -10014,9 +10151,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::HandleGetObjectResponse",
       "relative_path": "functions/0x380b8.c",
-      "sha256": "851558528721ea66043dad42cc09f727a4a6a7692e4e9e46c0afe6e664fdcd1c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "20c3f9915f30c3c0613f72a39bdd210c771d2662f04f7165841a34226d6c7ffa",
+      "status": "written",
+      "analysis_evidence": "param_3[0x32c]==0 分支 SetError 并 TriggerErrorCallback；成功分支检查 ShouldContinue 后调 WritePartToDownloadStream，返回非零时构造 InternalFailure AWSError，否则 ChangePartToCompleted；随后把 PartState+0x44 缓冲区 Release 并清零，GetAllPartsTransactional 判断所有分片完成后 UpdateStatus(5)，触发状态回调。"
     },
     {
       "address": "0x384e2",
@@ -10025,9 +10162,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::SetMetadata",
       "relative_path": "functions/0x384e2.c",
-      "sha256": "ab77caa36498673756f0966fb39263c019242b2a3fe9b08f00ee7367a1041ef8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3efa5dc3449eddb5e6fe21f6df091bfa59e8966217451eda2c8dd928d432c42f",
+      "status": "written",
+      "analysis_evidence": "对 this+0x2a0 的 mutex 加锁，将 param_1 的 _Rb_tree<string,string> 通过 operator= 赋给 this+0x128，随后析构 lock_guard。"
     },
     {
       "address": "0x38512",
@@ -10056,9 +10193,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::_M_rehash",
       "relative_path": "functions/0x386c4.c",
-      "sha256": "40f21ec975e298df466805cf7f7c4658f18f0031298ed2fa352c575ae6030be1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7011eea57998d458157d35ce61a95c9fafc75acc5affd6ea0bae8ecda1b956b8",
+      "status": "written",
+      "analysis_evidence": "param_2==1 时使用内嵌桶 this+0x18，否则 FUN_000340b0 分配；遍历 this+8 的节点链表，用 __aeabi_uidivmod 按 buckets 数取模并重建桶链，最后 _M_deallocate_buckets 释放旧桶，写入新桶指针与桶数。"
     },
     {
       "address": "0x3874c",
@@ -10067,9 +10204,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::AddTask",
       "relative_path": "functions/0x3874c.c",
-      "sha256": "19514f6288a63c7261149c66bd6ee05d1e6296d3f5b344d8709581ab622c65d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab4252a7a54c4379410f02962b663781e5afc421899f9a1b087ac01d982ad4d2",
+      "status": "written",
+      "analysis_evidence": "锁 this+0xf28，operator_new(0xc) 保存句柄 shared_ptr；在 this+0xed8 的 hashtable 查重，空位时按 _M_need_rehash/_M_rehash 调整并插入链表，*this+0xee4 递增；若已存在则 FUN_00034d06 释放节点。"
     },
     {
       "address": "0x3884c",
@@ -10078,9 +10215,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::AbortMultipartUpload",
       "relative_path": "functions/0x3884c.c",
-      "sha256": "f90abfd2bd52b29c2f2e2e5481a1c60c293d6b894e044d3cbc2fa27ae7d9e0e4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eaef0aec15b0975f970597179e0eb990a6d37f6d60695b0e1b8a5309234f56ac",
+      "status": "written",
+      "analysis_evidence": "以日志 \"Attempting to abort multipart upload.\" 记录，调 TransferHandle::Cancel、AddTask，随后经 this+0x70 执行器（vtable+0xc）投递包含 shared_ptr<TransferManager>/<TransferHandle> 的函数对象，函数目标为 DAT_0003de29/0x3557d（中止逻辑）。"
     },
     {
       "address": "0x389b4",
@@ -10089,9 +10226,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::SubmitUpload",
       "relative_path": "functions/0x389b4.c",
-      "sha256": "0ef8707a95e916cafe6aac5fd9d1c59086bcf2ed665a6c72040bcaa4b20e3e76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a84b140a1d8dfbc820694897235a6711dbf326fe43acac28f55ce200bb1c1f1f",
+      "status": "written",
+      "analysis_evidence": "仅当 TransferHandle::GetStatus==1 时继续；用 MultipartUploadSupported 分支，日志分别为 \"Scheduling a single-part upload.\" 与 \"Scheduling a multi-part upload.\"；AddTask 后通过 this+0x70 执行器投递目标 0x35691/0x3562d 的函数对象（分别指向 0x3a3fd/0x3c359，即 DoSinglePartUpload/DoMultiPartUpload）。"
     },
     {
       "address": "0x38cbc",
@@ -10110,9 +10247,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DownloadFile",
       "relative_path": "functions/0x38ccc.c",
-      "sha256": "7aa9ec4927e3b82ba234576e7f9ac94dbb135a279d0c9a3a909e15c6964e4532",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09fd086bcce80693364c89a23c6cdf37a7d5a1713da052d41e47ae1730ef3e2d",
+      "status": "written",
+      "analysis_evidence": "operator_new(0x2c8) 带 PTR___Sp_counted_ptr_inplace_0005b974 控制块；TransferHandle::TransferHandle + ApplyDownloadConfiguration + SetContext；AddTask 后经 this+0x70 执行器投递含 manager/handle 的函数对象（目标 0x354cd，FUN_0003b298/0x3b2b4 调 DoDownload）。"
     },
     {
       "address": "0x38e3c",
@@ -10121,9 +10258,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DownloadFile",
       "relative_path": "functions/0x38e3c.c",
-      "sha256": "bf7aaf029b520474b27ba384047eef113627483ebfedf5c288be136a8f3ad304",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "20af6dfacf3fe4ca7d7651e7ba53de337bace4b9d8e69f69cda54b1ff0df44cc",
+      "status": "written",
+      "analysis_evidence": "构造临时 string 并把 operator_new(0x18) 的字符串捕获 lambda（LAB_00034000_1）填入 std::function，调用参数含工厂、配置和上下文的 DownloadFile。"
     },
     {
       "address": "0x38ee4",
@@ -10132,9 +10269,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::RetryDownload",
       "relative_path": "functions/0x38ee4.c",
-      "sha256": "ce4464dea690299cd19f54c23783f04a34180a981f37ec3921d88412fdd347d2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cabe137cb67cc7a871f937d7c51d272e1a12ea0d76ac3cf32ed28b5424ee777b",
+      "status": "written",
+      "analysis_evidence": "GetStatus()==6 分支取 VersionId 并调用 DownloadFile；否则 TransferHandle::UpdateStatus(1)、TransferHandle::Restart、TriggerTransferStatusUpdatedCallback、AddTask，并经 this+0x70 投递目标 0x355d5 的 DoDownload 函数对象。"
     },
     {
       "address": "0x3909c",
@@ -10143,9 +10280,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DownloadFile",
       "relative_path": "functions/0x3909c.c",
-      "sha256": "352eabee469cd98618ff53bcd0511a6b0be673c59bcd10083e9056f48ff8eb30",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ddb51d24f621ff166f5a6fd70cc4fab8c325bf08f40f576438c7789006c80d26",
+      "status": "written",
+      "analysis_evidence": "operator_new(0x2c8) 构造 in-place 对象；TransferHandle::TransferHandle 带范围与流工厂参数，随后 ApplyDownloadConfiguration、SetContext、AddTask，并经 this+0x70 执行器投递目标 0x35525 的函数对象。"
     },
     {
       "address": "0x3921c",
@@ -10153,9 +10290,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3921c.c",
-      "sha256": "f50b408131c9d54192b5ec4e70c84c19df9c828737d903ac9a2375e49df397fc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6315ee6151f7b11f0c6224bc945bb565db646ae3892c204ad2c0bbfa984f3905",
+      "status": "written",
+      "analysis_evidence": "operator_new(0x2c8)，写入 PTR___Sp_counted_ptr_inplace_0005b974 与引用计数 1，用 FUN_00034290 生成空字符串后调用 TransferHandle::TransferHandle，返回 param_1 中的 shared_ptr。"
     },
     {
       "address": "0x3929c",
@@ -10164,9 +10301,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::UploadDirectory",
       "relative_path": "functions/0x3929c.c",
-      "sha256": "e5418a835fe6ff7e9990774c88de8f0e340dbfc8284b0fb8999aab41831d2072",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d2c9af586032f80f814b25b976854e9ed8fe44e01c14f9ca9769c4dafedbd550",
+      "status": "written",
+      "analysis_evidence": "FUN_0003921c 构造临时句柄，AddTask；随后用 FUN_0003780e 在堆上复制包含字符串与 FUN_0003767c 子闭包的 0x84 字节任务状态，经 this+0x70 执行器（vtable+0xc）投递目标 0x376dd，其执行函数为 FUN_0003784c。"
     },
     {
       "address": "0x39408",
@@ -10175,9 +10312,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::CreateUploadFileHandle",
       "relative_path": "functions/0x39408.c",
-      "sha256": "d095e122fee1eeec1ba43945b0c141fd0674ea48c2852a2ab14f7075a490d1f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45340a77ad879d3b5d430109a5f841007899471735169623283881d3b41fe860",
+      "status": "written",
+      "analysis_evidence": "构造共享句柄后调 SetContentType、SetMetadata、SetContext；检查流 +0x14 状态，正常时 tellg/seekg 到末尾计算 local_f0-local_1a0 并在内存屏障下写 +0x90/+0x94；异常时日志 \"Failed to read from input stream to upload file to bucket\"，构造 \"NoSuchUpload\"/\"The requested file could not be opened.\" 错误，UpdateStatus(4) 并 TriggerTransferStatusUpdatedCallback。"
     },
     {
       "address": "0x396d8",
@@ -10186,9 +10323,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DoUploadFile",
       "relative_path": "functions/0x396d8.c",
-      "sha256": "6d5bdf1a2ec72a0adb8ab968007532c97e9452531600e43d94643829b5f775fc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "278f55606dd95e46bf455a70d1cc84017e2a3c6ec418a184e1fe3d663285a5eb",
+      "status": "written",
+      "analysis_evidence": "FUN_00034290 生成空字符串，调用 CreateUploadFileHandle，再调用 SubmitUpload(this,param_1) 并返回 this。"
     },
     {
       "address": "0x39754",
@@ -10197,9 +10334,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::UploadFile",
       "relative_path": "functions/0x39754.c",
-      "sha256": "9b61274d298e63bba0965112c69096304d004305614ff03475c5b669d130d16d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e6f1e138d78ff36e46f0bd002a70682d7f14adb7a0c797a76ae998cb7a171740",
+      "status": "written",
+      "analysis_evidence": "函数体仅调用 DoUploadFile(this,param_1,param_2,param_3,param_4,param_5,param_6) 并返回 this。"
     },
     {
       "address": "0x39774",
@@ -10208,9 +10345,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DoUploadFile",
       "relative_path": "functions/0x39774.c",
-      "sha256": "97824427eea1211b34a332967f8893568d2f1ea0b5feb4167fc70bd01eaeceb3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "915534bcc82a13128d0cfc14b79c9754895cc11768895dc6ca1c3cbfe3555bdd",
+      "status": "written",
+      "analysis_evidence": "通过 FUN_0003416c 按 mode 0xc（含二进制读）打开 param_2 指定文件，调用 CreateUploadFileHandle，再 SubmitUpload，析构临时流后返回 this。"
     },
     {
       "address": "0x39808",
@@ -10219,9 +10356,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::UploadFile",
       "relative_path": "functions/0x39808.c",
-      "sha256": "7fd00c08306ec75067a1f014917eb6d7cc215717a4b3eaee2cdfafce9ac93f7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "330d7f477821f9b88fba78ce6de2c2fc2643085fb4824f201372ea67b3014f7d",
+      "status": "written",
+      "analysis_evidence": "函数体仅调用 DoUploadFile(this,param_1,...) 并返回 this。"
     },
     {
       "address": "0x39828",
@@ -10230,9 +10367,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::RetryUpload",
       "relative_path": "functions/0x39828.c",
-      "sha256": "cbd8f74832b4954594989473d36e8198aad7f3aa9ee239c2bf956704cc5efb37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ac90b0fc7baae9f6b284f0074b25e657aa6d22a78c0d14f594dd6359c0954e4",
+      "status": "written",
+      "analysis_evidence": "GetStatus()==6 时若 *(handle+0xe4)==0 则取 ContentType/GetMetadata 后调 UploadFile 流重载，否则取句柄 +0xe0 文件路径调文件重载；否则 UpdateStatus(1)、Restart、TriggerTransferStatusUpdatedCallback，再按来源构造 shared_ptr 并 SubmitUpload。日志含 \"Retrying upload to Bucket\" 与 \"Uploading file: ... from disk\"。"
     },
     {
       "address": "0x39ba4",
@@ -10241,9 +10378,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::RetryUpload",
       "relative_path": "functions/0x39ba4.c",
-      "sha256": "345d5ad630e5c5817c5efac6c3c1ec8af1613bc2e4def51d5f84350a537c259e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9bf01adf3a8d121d954c7e9b6f8430c437774b58c203cc901bf0ddea1b246fab",
+      "status": "written",
+      "analysis_evidence": "FUN_0003416c 以 mode 0xc 打开文件生成流对象，拷贝 shared_count 后调用 RetryUpload(shared_ptr, shared_ptr) 并返回 this。"
     },
     {
       "address": "0x39c08",
@@ -10251,9 +10388,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x39c08.c",
-      "sha256": "aca84b76959f0a5f4dce3787dfdfaa8f244e7767e3c6154fa32a9f93f0ee0782",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "622e666a252f9a78b7762dbfb412d57a01057024300c69121391834dc711381a",
+      "status": "written",
+      "analysis_evidence": "若 TransferHandle 的 param_1[0x14] 为空或 ShouldContinue==0 返回 0；检查条目类型 ==1 后以 stringstream 拼接 baseKey + \"/\" + 文件名（将反斜杠替换为 \"/\"），日志 \"Uploading file: ... as part of directory upload\"，调用 UploadFile 并以 function::operator() 调用 this+0xe98 的上传回调，返回 ShouldContinue。"
     },
     {
       "address": "0x39ddc",
@@ -10281,9 +10418,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x39e00.c",
-      "sha256": "3cd01b5f5a9540419c554bd452b8946e7220733a0e40059dbf6a498d3f2beb15",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7896e7a9c43d93bf9ee3378e328e4405b006857f2b732683d3ab192a2bbb4678",
+      "status": "written",
+      "analysis_evidence": "operator_new(0x78) 写入 PTR___Sp_counted_ptr_inplace_0005b9ac 与引用计数，调用 PartState::PartState(*param_2, *param_3, *param_4, *(bool*)param_5)，返回 param_1 中共享指针。"
     },
     {
       "address": "0x39e74",
@@ -10302,9 +10439,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DoSinglePartUpload",
       "relative_path": "functions/0x39e88.c",
-      "sha256": "b240da48ed72e7453b6a63c4d14102a157158480a9caad5241aba093e44c4697",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bbc2d0afaa60574c0d92bb0ef72fb864009162194a4c58b38d55dd62d650105c",
+      "status": "written",
+      "analysis_evidence": "创建 PartState(1,0,total,true)，UpdateStatus(2)、写分片标志 0、AddPendingPart、触发状态回调；构造 PutObjectRequest 并填充长度/元数据/ContentType；用 Acquire 取缓冲、istream::read 读取 min(缓冲大小,总字节)，构造 PreallocatedStreamBuf；安装 ShouldContinue 与 PartState::OnDataTransferred 回调，AddTask 后调用 S3Client vtable+0x17c 发送 PutObject 并传 CompletionHandler。"
     },
     {
       "address": "0x3a39c",
@@ -10313,9 +10450,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DoSinglePartUpload",
       "relative_path": "functions/0x3a39c.c",
-      "sha256": "e2b3510ca12c32cd35407cd1bb2de016502443b7b9097c31d09e3b2c2d8acfb1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b4e98ddcbe74566b5965cf9f5add9bd95dc234f21a31cc7f7b7a6c50792711a6",
+      "status": "written",
+      "analysis_evidence": "取 *(handle+0xe0) 作为路径，FUN_0003416c 以 mode 0xc 打开流，调用 DoSinglePartUpload(this, stream, handle)。"
     },
     {
       "address": "0x3a428",
@@ -10324,9 +10461,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DoSinglePartDownload",
       "relative_path": "functions/0x3a428.c",
-      "sha256": "1fb17e3119dc4012220fc9bd7d5710cdced92770dd357beea1f7e18093d00ae0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49eaf85c6524e0e70bcb42788446500255893d71d07e6d7da8727614653bdda5",
+      "status": "written",
+      "analysis_evidence": "TransferHandle::GetQueuedParts 取首个 PartState；构造 GetObjectRequest，按总大小与句柄 +0xa8/+0xac 设置 Range，设置 stream factory 与进度/请求回调，然后调 S3Client vtable+0xcc；失败分支日志 \"Failed to download object to Bucket\"、ChangePartToFailed、SetError、TriggerErrorCallback；成功分支 SetMetadata/SetContentType、ChangePartToCompleted、flush 流、UpdateStatus(5)；末尾触发状态回调。"
     },
     {
       "address": "0x3a854",
@@ -10335,9 +10472,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::InitializePartsForDownload",
       "relative_path": "functions/0x3a854.c",
-      "sha256": "a6d04eeb68845971990e894b2ce05b46c564c06e263f2fce8f080fb5067116da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f49897e3bd8a5c3bf555c7f159f120fd1705c52264ecedf90f25ebf012083a7c",
+      "status": "written",
+      "analysis_evidence": "HasParts()==0 分支构造 HeadObjectRequest 调用 S3Client vtable+0xfc，失败时日志 \"Failed to get download parts information\"、UpdateStatus(4)/SetError/TriggerErrorCallback；成功写 content length+0x90、SetContentType/SetMetadata、按版本比较写 +0x110，按配置分片大小 uldivmod 计算分片数、置 +0x0 多分片标志，循环 FUN_00039e00 建 PartState 并 AddQueuedPart；否则遍历 GetFailedParts 结果逐个 AddQueuedPart。"
     },
     {
       "address": "0x3acc4",
@@ -10346,9 +10483,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DoDownload",
       "relative_path": "functions/0x3acc4.c",
-      "sha256": "ecada9c65092873ab8b530d9b4a5b436f21229197ea6e89ed62c2818624037a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b48468851ae160b8c7d191fbf58244dba032effe6ceea38af962fe0baaffbd8",
+      "status": "written",
+      "analysis_evidence": "InitializePartsForDownload 返回非零后 UpdateStatus(2) 并触发状态回调；若 **(param_1)==0 调 DoSinglePartDownload，否则 GetQueuedParts 循环：ShouldContinue 检查、按 PartState 索引与总大小计算 Range、Acquire 缓冲写入分片 +0x44、构造 GetObjectRequest、设置 ShouldContinue 与进度/请求回调、AddTask/AddPendingPart 后调 S3Client vtable+0xd4；循环结束把剩余分片 ChangePartToFailed，若 HasFailedParts 则 DetermineIfFailedOrCanceled 更新状态并触发回调。"
     },
     {
       "address": "0x3b298",
@@ -10356,9 +10493,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3b298.c",
-      "sha256": "6ff8e792bd5fc3c3e56bf435031806104ecbe4c5fe430f098be4778e957baac5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a9773dc0f18909ad17ce160f0b2de6d0efbc23690ae46446919cfc0f19c1fcf",
+      "status": "written",
+      "analysis_evidence": "从 *param_1 取 TransferManager 与句柄 shared_ptr，调用 Aws::Transfer::TransferManager::DoDownload，再调用 RemoveTask 清理。"
     },
     {
       "address": "0x3b2b4",
@@ -10366,9 +10503,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3b2b4.c",
-      "sha256": "3126edad90b4b2e86ef993c421c433b8ec2b0a1fefdc046a585afb0f025d9f19",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "205e36b436f95fc9d85857a25955fc90a9f309cb05bb4ba621c0307cd5a60dc7",
+      "status": "written",
+      "analysis_evidence": "从 *param_1 取 TransferManager 与句柄 shared_ptr，调用 Aws::Transfer::TransferManager::DoDownload，再调用 RemoveTask 清理。"
     },
     {
       "address": "0x3b2ec",
@@ -10397,9 +10534,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::Create",
       "relative_path": "functions/0x3b57c.c",
-      "sha256": "818976c2162d0672a391bc7cb0697caeafa11dc5aa8b711a182d7e09f217d301",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "358957082cd2bbfe4cfaf30b472e3de2cb5b178bf3c01c2b6bf330371aa09ac8",
+      "status": "written",
+      "analysis_evidence": "operator_new(0xf50) 写入 PTR_LAB_00033e22_1_0005b6d4 与引用计数 1，调用 TransferManager 构造函数；若 config 的 shared_ptr 为空或控制块为空，则用原子操作增持 puVar2+8 的引用计数、释放旧 weak 控制块并把 puVar2[5] 指向自身，最后把对象与控制块写入返回的 shared_ptr。"
     },
     {
       "address": "0x3b62c",
@@ -10417,9 +10554,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3b6f2.c",
-      "sha256": "2245fb01e3f21f9069ff8ac025c8db0487ed143b177ec12916b0b2e72b320ea7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c6b522ebacd53d2ccba7d0b7a26e4433fb5684f83fabc874d0ad844f3039a97e",
+      "status": "written",
+      "analysis_evidence": "对 param_1+0x25c 调 __shared_count 析构、param_1+0x248 调 _Function_base 析构、param_1+0x10 调 Aws::S3::Model::UploadPartRequest 析构，并返回 param_1。"
     },
     {
       "address": "0x3b714",
@@ -10428,9 +10565,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Function_base::_Base_manager<Aws::Client::MakeAsyncOperation<Aws::S3::S3Client,Aws::S3::Model::UploadPartRequest,std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::UploadPartRequest_const&,Aws::Utils::Outcome<Aws::S3::Model::UploadPartResult,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>,std::shared_ptr<Aws::Client::AsyncCallerContext_const>,Aws::Utils::Outcome<Aws::S3::Model::UploadPartResult,Aws::S3::S3Error>(Aws::S3::S3Client::*&)(Aws::S3::Model::UploadPartRequest_const&)const,Aws::Utils::Threading::Executor>(Aws::Utils::Outcome<Aws::S3::Model::UploadPartResult,Aws::S3::S3Error>(Aws::S3::S3Client::*&)(Aws::S3::Model::UploadPartRequest_const&)const,Aws::S3::S3Client_const*,Aws::S3::Model::UploadPartRequest_const&,std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::UploadPartRequest_const&,Aws::Utils::Outcome<Aws::S3::Model::UploadPartResult,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&,Aws::Utils::Threading::Executor*)::{lambda()#1}>::_M_manager",
       "relative_path": "functions/0x3b714.c",
-      "sha256": "a6df303a66928c202d13852cd404ff0b67502ba23d41b93a36a914d03096256f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d47e6a600473b05cdc9860ecf235ab57945c2e8590f116d3a4d0de16fb1c5485",
+      "status": "written",
+      "analysis_evidence": "case 0 赋 &PTR_vtable_0005b934；case 2 operator_new(0x260) 复制前三字段、用 UploadPartRequest 拷贝构造 +0x10、复制 +0x248 的 std::function 与 +0x25c 的 shared_count；case 3 调 FUN_0003b6f2 后 operator_delete。"
     },
     {
       "address": "0x3b7b0",
@@ -10439,9 +10576,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DoMultiPartUpload",
       "relative_path": "functions/0x3b7b0.c",
-      "sha256": "9d0f1e1f5c91f332f9079875facc14d7f191864c0043774dfd1d95c85bc0bf37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8643584bb9d3c6a5af1b927c12270fc1c7d760d18cdf0c039f82d92a3644b26",
+      "status": "written",
+      "analysis_evidence": "先写分片上传标志；无 UploadID 分支经 S3Client 调 CreateMultipartUpload 并在回调中按块构造 PartState 加入队列；重试分支重新入队 failed parts；循环对 queued 分片 seekg/read、构造 UploadPartRequest 与 PreallocatedStreamBuf，调用 AddTask/AddPendingPart 后经 Executor::Submit 提交 lambda，最后对剩余分片 ChangePartToFailed 并调用 DetermineIfFailedOrCanceled/UpdateStatus。"
     },
     {
       "address": "0x3c2f8",
@@ -10450,9 +10587,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DoMultiPartUpload",
       "relative_path": "functions/0x3c2f8.c",
-      "sha256": "ca3701f914592670727c2d1afe1e1d42274038ab9fea19af4f520548ae1e0a08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6658e09a291584bb4d499a2cd16ea29852ce49b6e729b126758fdf2577300c0a",
+      "status": "written",
+      "analysis_evidence": "读取 *(*(param_1)+0xe0) 作为路径、常量 0xc 作为 openmode，调用 FUN_0003416c（内部 operator_new(0x128) 并 std::fstream::fstream）构造共享 fstream，随后 DoMultiPartUpload(this, &local_20, param_1) 转调带流参数的重载。"
     },
     {
       "address": "0x3c384",
@@ -10470,9 +10607,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3c3e8.c",
-      "sha256": "4e0230ffc360f1f1f7e195b8acdb28430f72031398064c841de3ae1977001ad2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e9bfdd019981be4f7aada8b0e4cfbab1ca2d3c0867f14d0585fb8ca4e2c389a",
+      "status": "written",
+      "analysis_evidence": "函数返回 param_1 前调用 __shared_count::~__shared_count(param_1+400)、_Function_base::~_Function_base(param_1+0x17c) 与 ListObjectsV2Request::~ListObjectsV2Request(param_1+0xc)。"
     },
     {
       "address": "0x3c408",
@@ -10480,9 +10617,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3c408.c",
-      "sha256": "b7b1b3a3317fec5e8ef6b6aa5c7a7ce3981be86aa5f6e3317f9a8a41453417c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e24ea723f38170723936d984957a17f4f09b05da404e5d099345429122117f8",
+      "status": "written",
+      "analysis_evidence": "local_10/param_4 保存客户端与上下文，operator_new(0x194) 后把 ListObjectsV2Request 构造到 +0xc、std::function 构造到 +0x17c、shared_ptr 复制到 +0x190，写 _M_manager 为 &DAT_00036667，最后调用 Aws::Utils::Threading::Executor::Submit(param_6) 并用 FUN_0003c3e8 清理临时状态。"
     },
     {
       "address": "0x3c4f0",
@@ -10491,9 +10628,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::S3::S3Client::ListObjectsV2Async<Aws::S3::Model::ListObjectsV2Request>",
       "relative_path": "functions/0x3c4f0.c",
-      "sha256": "cbbdb1f9864f8b8138948a9e844b1beb535089a62175b43a6e04352a2d0d5cd4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec7d8a6c7e11b244e847af4e1e286cae5d67bc99a31abe35bd6798c52e1528a3",
+      "status": "written",
+      "analysis_evidence": "把 local_10 设为 0x124、uStack_c 设为 1 作为类型标识/大小信息，然后调用 FUN_0003c408(&local_10, this, param_1, param_2, param_3, *(this+0x33c))，其中 +0x33c 为 S3Client 的执行器指针。"
     },
     {
       "address": "0x3c514",
@@ -10502,9 +10639,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Function_base::_Base_manager<Aws::Client::MakeAsyncOperation<Aws::S3::S3Client,Aws::S3::Model::ListObjectsV2Request,std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::ListObjectsV2Request_const&,Aws::Utils::Outcome<Aws::S3::Model::ListObjectsV2Result,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>,std::shared_ptr<Aws::Client::AsyncCallerContext_const>,Aws::Utils::Outcome<Aws::S3::Model::ListObjectsV2Result,Aws::S3::S3Error>(Aws::S3::S3Client::*&)(Aws::S3::Model::ListObjectsV2Request_const&)const,Aws::Utils::Threading::Executor>(Aws::Utils::Outcome<Aws::S3::Model::ListObjectsV2Result,Aws::S3::S3Error>(Aws::S3::S3Client::*&)(Aws::S3::Model::ListObjectsV2Request_const&)const,Aws::S3::S3Client_const*,Aws::S3::Model::ListObjectsV2Request_const&,std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::ListObjectsV2Request_const&,Aws::Utils::Outcome<Aws::S3::Model::ListObjectsV2Result,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&,Aws::Utils::Threading::Executor*)::{lambda()#1}>::_M_manager",
       "relative_path": "functions/0x3c514.c",
-      "sha256": "f39d6972548064184017a54cba2d19a1b69bd88c4659bec3bce07f3f5f92f07b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "847636a6d0489b8e41f76bdb4d8036c7c079e68e2f4c50ed92dcb9a4793dd429",
+      "status": "written",
+      "analysis_evidence": "按 param_3 分支：0/1 写入 PTR_vtable_0005b908，2 用 operator_new(0x194) 分配并复制 ListObjectsV2Request、function 与 +0x190 shared_count，3 对 *param_1 调用 FUN_0003c3e8 后 operator_delete。"
     },
     {
       "address": "0x3c5b0",
@@ -10513,9 +10650,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::DownloadToDirectory",
       "relative_path": "functions/0x3c5b0.c",
-      "sha256": "b0c20cb142e5e3ce6e256232bb789971270b7130a4baaebf4dd2a308abd56389",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "145fc43efd0ba03970839948843b8a039201acbf8827b103da6a263c2b3a3bde",
+      "status": "written",
+      "analysis_evidence": "先调 Aws::FileSystem::CreateDirectoryIfNotExists(param_1,false)；FUN_0003921c 生成 TransferHandle 后 AddTask；随后构造 ListObjectsV2Request 并设置桶名/前缀，operator_new(0x58) 构造 vtable 为 PTR__DownloadDirectoryContext_0005b964 的上下文，经 S3::S3Client::ListObjectsV2Async 传入回调与 local_1d0 上下文。"
     },
     {
       "address": "0x3c7d4",
@@ -10524,9 +10661,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::HandleListObjectsResponse",
       "relative_path": "functions/0x3c7d4.c",
-      "sha256": "61f926e2f1235dda84ebbbdfe12745608e36b3a65312bb5ad44c32ba6ac65bf8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a0f5989696ca6ba655a47fed13456f03d1396ed58ef58cb23989f2df014862da",
+      "status": "written",
+      "analysis_evidence": "param_3[0x180]==0 分支记录 \"Listing objects failed...\" 并通过 this+0xeb0/this+0xeb4 调用失败回调；成功且 *param_3 非空时复制请求、经 FUN_0003921c 建句柄/AddTask 再次调用 ListObjectsV2Async；遍历 param_3+4..8 的键，调用 DetermineFilePath、IsWithinParentDirectory，越界记录 \"SKIPPING PREFIX...\"，否则 CreateDirectoryIfNotExists(local,true)、DownloadFile 并触发 this+0xe98 回调。"
     },
     {
       "address": "0x3ce18",
@@ -10555,9 +10692,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::HandleUploadPartResponse",
       "relative_path": "functions/0x3ceb8.c",
-      "sha256": "aaa139e82fccf87c8ed0ae6c518d40f6a6021934e1a4b4b125ff0fc0a51d874f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "287be7b3fa4f6261a8fb60240f878d1ae58d5cc57e4099fc7a80fd144bcf9c51",
+      "status": "written",
+      "analysis_evidence": "先对 this+8 调 ExclusiveOwnershipResourceManager::Release、Delete<PreallocatedStreamBuf>；param_3[400] 错误分支调用 ChangePartToFailed/SetError/TriggerErrorCallback；成功分支将响应 ETag 赋给 PartState+0x4c、ChangePartToCompleted、TriggerUploadProgressCallback；GetAllPartsTransactional 无 queued/pending 且字节数达到 GetBytesTotalSize 时构造 CompletedMultipartUpload/CompleteMultipartUploadRequest 并调 S3Client vtable+0x1c，最后 UpdateStatus 并 TriggerTransferStatusUpdatedCallback。"
     },
     {
       "address": "0x3d8a2",
@@ -10586,9 +10723,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferManager::WaitForCancellationAndAbortUpload",
       "relative_path": "functions/0x3d8fc.c",
-      "sha256": "7fa2de5ec89ba37d05306b11a443ddbad313cd26505bb7cd1446a3722b750091",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a1aa1ca1c64c9f1d05fef6223ddd866283b055d8f05830beeb66732f9c59e26c",
+      "status": "written",
+      "analysis_evidence": "调用 TransferHandle::WaitUntilFinished 后以 GetStatus()==3 判断取消状态，条件成立时构造 AbortMultipartUploadRequest 并调用 S3Client vtable+0x18，成功分支 UpdateStatus(...,6) 并 TriggerTransferStatusUpdatedCallback，失败分支 SetError 和 TriggerErrorCallback；日志字符串为 \"Waiting on handle to abort upload.\" 与 \"Successfully aborted multi-part upload.\"。"
     },
     {
       "address": "0x3de44",
@@ -10606,9 +10743,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3de56.c",
-      "sha256": "6987692b54485137274c59b2f33e66b6403b62ff3bd4dcc17a3d9595886e9e27",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9266027bc5fe0e6a7d93b8d54f41944bddf106007ab1735b8d6736ce3ee5048e",
+      "status": "written",
+      "analysis_evidence": "param_1 == 0 时返回 true，否则返回 (param_1 - 3U) < 4；该谓词被 WaitUntilFinished 与 UpdateStatus 用于判断是否可结束等待或允许状态迁移。"
     },
     {
       "address": "0x3de68",
@@ -10616,9 +10753,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3de68.c",
-      "sha256": "6f1ac541e2de3eb1c45d04eb7851e04da0165a697e340f2cfd174b4cfda1efa2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "641e89029d98b983dba3be78aadfc94f73679626dc8d4434da406758203d3514",
+      "status": "written",
+      "analysis_evidence": "先以 strlen(param_2) 求长度并把 *param_1 指向 param_1+2 的内联缓冲；长度 > 0xf 时调用 std::__cxx11::string::_M_create 分配、写容量到 param_1[2]；随后 _S_copy_chars 复制字符、param_1[1] 保存长度并在末尾写 NUL。"
     },
     {
       "address": "0x3deb0",
@@ -10667,9 +10804,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::operator<<",
       "relative_path": "functions/0x3df5c.c",
-      "sha256": "e687387074d70279592a617a512b7737b7216e63805d2ada6bd60527e0133aad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "23f4ae672ac84aeac279e9d3f9a1c3da81ab21c2bae7990c83412e681fc82a79",
+      "status": "written",
+      "analysis_evidence": "switch(param_2) 将 0..6 映射为 \"EXACT_OBJECT_ALREADY_EXISTS\"、\"NOT_STARTED\"、\"IN_PROGRESS\"、\"CANCELED\"、\"FAILED\"、\"COMPLETED\"、\"ABORTED\"，默认 \"UNKNOWN\"；经 FUN_0003de68 构造 string 后调用 std::operator<< 并释放临时字符串。"
     },
     {
       "address": "0x3dfe8",
@@ -10688,9 +10825,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::GetId[abi:cxx11]",
       "relative_path": "functions/0x3dffc.c",
-      "sha256": "a36071f394b3cd8548510f77c0cc65eb21dacc3f59c42cb812f3e3c1e0129554",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37bb6e2cc160d9f1f12bf6de18e90649090ae8799668471836126f3d38032ef4",
+      "status": "written",
+      "analysis_evidence": "函数体仅调用 Aws::Utils::UUID::operator_cast_to_string(this) 并返回 this，符号限定名为 Aws::Transfer::TransferHandle::GetId[abi:cxx11]() const。"
     },
     {
       "address": "0x3e00c",
@@ -10699,9 +10836,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::ApplyDownloadConfiguration",
       "relative_path": "functions/0x3e00c.c",
-      "sha256": "7bce983732f0e18c757756bc71f1372de7c6c111cb2573d56fc231d9b4cabd2a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "893d5f47ef14a25823934e919e04371563ed5971b407be00e2713c8027126d70",
+      "status": "written",
+      "analysis_evidence": "以 this+0x2a0 为 mutex 调用 std::mutex::lock，随后 std::__cxx11::string::_M_assign 写入 this+0x110，最后析构 lock_guard；对应符号为 TransferHandle::ApplyDownloadConfiguration。"
     },
     {
       "address": "0x3e03c",
@@ -10710,9 +10847,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::GetStatus",
       "relative_path": "functions/0x3e03c.c",
-      "sha256": "4739aff4a463b555e2b5986a90677b7c7d0a6028c6272a4adeb3fa4d65f83d24",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "24ff7f99aff067bd4ed380c9bd319c8d6c990cfb89a1042edba775a1d0110251",
+      "status": "written",
+      "analysis_evidence": "锁定 this+600（0x258）后读取 *(this+0x140)，经 lock_guard 解锁返回；对应符号 TransferHandle::GetStatus() const。"
     },
     {
       "address": "0x3e05a",
@@ -10721,9 +10858,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::CleanupDownloadStream",
       "relative_path": "functions/0x3e05a.c",
-      "sha256": "b83f3fb0f0964693de2267fbaac273aa6b57e101a5335751aedd6c2dbe841c56",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "016b983eff89836825bbff592b4fd6504673668a713ae8d0de0dc7fd531158bf",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x228 后检查 *(this+0x21c)，非空时调 std::ostream::flush、通过对象头部偏移取析构入口调用并 Aws::Free((int)piVar1+iVar2)，再把该字段写 0。"
     },
     {
       "address": "0x3e0aa",
@@ -10732,9 +10869,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::HasQueuedParts",
       "relative_path": "functions/0x3e0aa.c",
-      "sha256": "1a5a84be47a1c5f00323fd4cda51ac9629c9ec3abe278bfdeeb109f1cbcc9760",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "356f8e039a05699f5945906ddede765c0680ccba255bc104ce1fe87b37794570",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x240，读取 *(this+0x64)（queued map 位于 +0x50、其 size 字段在 +0x14）并返回其是否 != 0；对应 HasQueuedParts。"
     },
     {
       "address": "0x3e0cc",
@@ -10743,9 +10880,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::HasPendingParts",
       "relative_path": "functions/0x3e0cc.c",
-      "sha256": "ba125cbd50b6d721b0f79f6b0e0e7c7ded27f0ac54c7fb0b751115a49853ba2f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2a7e8eea7ba621f8f1adf643f1f75e603a4677cd40f68688c2dca8da9aecfd75",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x240，读取 *(this+0x4c)（pending map 位于 +0x38、其 size 字段在 +0x14）并返回 != 0；对应 HasPendingParts。"
     },
     {
       "address": "0x3e0ee",
@@ -10754,9 +10891,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::HasFailedParts",
       "relative_path": "functions/0x3e0ee.c",
-      "sha256": "84d959ddf76d7a4464db6842c9dd20a79d31c737bfe1c3b1158d1590c461ff04",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4fec262d6b357eceef9a8ed9cc0909b47ea2b0d26c4bb52e9e4a4d3bf87dd3b4",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x240，读取 *(this+0x7c)（failed map 位于 +0x68、其 size 字段在 +0x14）并返回 != 0；对应 HasFailedParts。"
     },
     {
       "address": "0x3e110",
@@ -10765,9 +10902,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::HasParts",
       "relative_path": "functions/0x3e110.c",
-      "sha256": "9f37521364a0a33dca91dceb746539747742c63c50cd25c6bc11b63ee825a5e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "649c6b10d524ba74c760f1454895055d157b929342a6eac1a0f5b3176dcbb2f3",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x240 后依次检查 *(this+100)=queued、*(this+0x4c)=pending、*(this+0x7c)=failed，均空时再检查 *(this+0x34)=completed（map 位于 +0x20、size 在 +0x14），非零则返回 1。"
     },
     {
       "address": "0x3e144",
@@ -10776,9 +10913,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::PartState::OnDataTransferred",
       "relative_path": "functions/0x3e144.c",
-      "sha256": "e5f06fb3f5a460b4ff4688dca28b0a99dbab0c3199b5a7a59c741711630fe944",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9971cae594ea125a29550c7968f4199bce923d962e67372ffdbf0164ecec4dda",
+      "status": "written",
+      "analysis_evidence": "将 param_2 与 PartState+0x20/+0x24 的 64 位累计值相加，与 +0x28/+0x2c 旧值比较；超过时对 TransferHandle+0x80 用 ExclusiveAccess 加锁累加 64 位字节差、更新 PartState+0x28/+0x2c，并调用日志系统输出 \"bytes transferred for part [\"] 信息。"
     },
     {
       "address": "0x3e238",
@@ -10787,9 +10924,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::Cancel",
       "relative_path": "functions/0x3e238.c",
-      "sha256": "d74abe5f5eb2c8db4e4e084512e6fc0893a8103ee85e43d9686609dd97932e3b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "466176da23ef94c1f7ad96d7e041124eec158e58a3fa89a7d61fe3ee02d27715",
+      "status": "written",
+      "analysis_evidence": "先经 Aws::Utils::Logging::GetLogSystem 输出 \"Cancelling transfer.\"，随后 DataMemoryBarrier(0x1b) 与 this[0x1f0]=1 写入取消标志，再执行一次内存屏障；对应 TransferHandle::Cancel。"
     },
     {
       "address": "0x3e2d0",
@@ -10798,9 +10935,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::Restart",
       "relative_path": "functions/0x3e2d0.c",
-      "sha256": "d800b859bb6e616c830de8325cc4f242416d6f3d9b27515c9e3bba770442f2e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5f2c31ff12b767f736323767b6c1deb0f819fa9c6279cf884c4fb0a843ed8c61",
+      "status": "written",
+      "analysis_evidence": "日志输出 \"Restarting transfer.\" 后，依次执行 DataMemoryBarrier 并写 this[0x1f0]=0、再次屏障，随后写 this[0x88]=0 并屏障；对应 TransferHandle::Restart。"
     },
     {
       "address": "0x3e374",
@@ -10809,9 +10946,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::WaitUntilFinished",
       "relative_path": "functions/0x3e374.c",
-      "sha256": "0e2944900b5067ed87848ea38d348ac1d86176f4693ee63345d1a4d91d8d755f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5e00ab9ed384c3d3724394033c76113d1f2b52f07cd7e009270dda05b03ee50",
+      "status": "written",
+      "analysis_evidence": "锁定 this+600(0x258) 后循环调用 FUN_0003de56(*(this+0x140)) 与 HasPendingParts(this)，条件为状态非终态或仍有 pending 分片时调用 std::condition_variable::wait(this+0x270)，对应 WaitUntilFinished。"
     },
     {
       "address": "0x3e3c8",
@@ -10820,9 +10957,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::UpdateStatus",
       "relative_path": "functions/0x3e3c8.c",
-      "sha256": "19b9da1130eb7680cc889ba209f64f782f683013ed9c1360a5dd7c3b18e07755",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f1cb8800d4c63c6aedbe4e2f2f3dcd8dccd74e3cde5242820de6006f883b50f6",
+      "status": "written",
+      "analysis_evidence": "锁定 this+600 后，仅当新旧状态相同、当前非终态、目标非终态或 CANCELED(3)→ABORTED(6) 时写入 +0x140；若 FUN_0003de56 判定新状态为终态则解锁并 std::condition_variable::notify_all，param_2==5 时先调 CleanupDownloadStream，否则输出 \"Transition is not allowed.\"；对应 UpdateStatus。"
     },
     {
       "address": "0x3e588",
@@ -10849,9 +10986,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3e670.c",
-      "sha256": "70a7ff48d63621c81dd5bfb2a59fa5c17513bec112e887d385244c159244ca13",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3cd2ded7e08c94d34fa8fe68b9b139099cd9b75713304bfcb6b77203ad5d22a2",
+      "status": "written",
+      "analysis_evidence": "operator_new(0x1c) 后把 *param_1 与 param_1[1] 写到 +0x10/+0x14，取 param_1[2] 控制块写到 +0x18 并在非空时调用 _Sp_counted_base::_M_add_ref_copy；被 0x3effa 的树拷贝调用。"
     },
     {
       "address": "0x3e692",
@@ -10940,9 +11077,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_insert_node",
       "relative_path": "functions/0x3edbe.c",
-      "sha256": "d1db660c202646ce5802ee770d2fe9f757479f4909c8af000299a36870272fba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bacec384bafa627db93b6d4637b9b7ea4a735862ddc47e18d2dc0bf504572c24",
+      "status": "written",
+      "analysis_evidence": "比较 param_3+0x10 的键与 param_2+0x10 决定重平衡方向（param_1 为空或 param_2 非空时按小于关系判断），调用 std::_Rb_tree_insert_and_rebalance 后把 this+0x14 计数加 1，返回 param_3。"
     },
     {
       "address": "0x3edec",
@@ -10951,9 +11088,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_get_insert_unique_pos",
       "relative_path": "functions/0x3edec.c",
-      "sha256": "6df1f6eacf5c6bcbeaa647b468a1d93514669955b04045daa4ad2edc1586d81a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2158f54db19aa01059ea73792efdf1a8859f225db9dd305cc2dd76979987c779",
+      "status": "written",
+      "analysis_evidence": "从 *(in_r1+8) 根节点开始按 std::operator< 比较节点 +0x10 的 string 键向左右下降；若未找到相等键则对父节点调用 std::_Rb_tree_decrement 检查前驱，并按比较结果写入 param_1 的节点指针或 +4 的父亲指针。"
     },
     {
       "address": "0x3ee4c",
@@ -10962,9 +11099,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::AddMetadataEntry",
       "relative_path": "functions/0x3ee4c.c",
-      "sha256": "8bd15ec5445885d6e88f6401c1a22052b6da730b94d9993190c8fa974e490172",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe58f01d8cb516fdacc18a65ba4de63d8a0f8abdbdfa91999c28935bae574e9c",
+      "status": "written",
+      "analysis_evidence": "锁定 param_1+0x2a0，按 Operator< 遍历 this+0x130 起的红黑树；未命中时 operator_new(0x40) 构造键（+0x10）和值（+0x28）并调用 std::_Rb_tree_insert_and_rebalance、递增 +0x13c；命中时 string::_M_assign 把 param_2 的值写到已有节点 +0x28；对应 TransferHandle::AddMetadataEntry。"
     },
     {
       "address": "0x3effa",
@@ -10973,9 +11110,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_copy<std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_Alloc_node>",
       "relative_path": "functions/0x3effa.c",
-      "sha256": "c1eb2b189dd57adada703052ceeaee194db487209e694602978935975a522af0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "86fdec0691b476762038529048455042923974dce9e7e90d07c6413ac051f1c5",
+      "status": "written",
+      "analysis_evidence": "对 (param_1)+0x10 调用 FUN_0003e670 分配节点并复制，设置父指针与颜色，然后递归 _M_copy 处理 +0xc 子树，并沿 +8 左子链迭代复制、递归处理每节点的 +0xc 右子树。"
     },
     {
       "address": "0x3f084",
@@ -10994,9 +11131,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::GetCompletedParts",
       "relative_path": "functions/0x3f0c6.c",
-      "sha256": "462d5640f2f97e0ae2c79fb6f6e710796d4793747b62e7d4a935279d91449a30",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c280d54d768f8deb69043f5d94fb0bde520009e53b8d9ce944ec38d1a458875",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x240 后调用 _Rb_tree 拷贝构造函数，以 this+0x20 为源构造输出 in_r0，随后析构 lock_guard；对应 TransferHandle::GetCompletedParts() const。"
     },
     {
       "address": "0x3f0fa",
@@ -11005,9 +11142,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::GetQueuedParts",
       "relative_path": "functions/0x3f0fa.c",
-      "sha256": "7abc1a2606d88b554eaec725c593cd2df94f01329ad15135bc666ad64ca1242c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "31268c26cabe73807cee0f74f19faed722f84e245fb32ae1cb81d4868abb3040",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x240 后调用 _Rb_tree 拷贝构造函数，以 this+0x50 为源构造输出 in_r0，随后解锁；对应 TransferHandle::GetQueuedParts() const。"
     },
     {
       "address": "0x3f12e",
@@ -11016,9 +11153,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::GetPendingParts",
       "relative_path": "functions/0x3f12e.c",
-      "sha256": "c614c4a68e7d6ba39890a100e4ea9af830b703b6b37c8a4105be10f134946f86",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ccee60b3f87c58780c780e364764575f950cde44d63236850f6e2b73f69d9663",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x240 后调用 _Rb_tree 拷贝构造函数，以 this+0x38 为源构造输出 in_r0，随后解锁；对应 TransferHandle::GetPendingParts() const。"
     },
     {
       "address": "0x3f162",
@@ -11027,9 +11164,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::GetFailedParts",
       "relative_path": "functions/0x3f162.c",
-      "sha256": "260ab73c8f2560ee38a3fe1e853323c206a4feb4330cb52e9fdbdb2530dd8684",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01ea1b652ae435038a3c86cfaca8eb0c3e6ef8a10206ce06e2e34147d83aaa0a",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x240 后调用 _Rb_tree 拷贝构造函数，以 this+0x68 为源构造输出 in_r0，随后解锁；对应 TransferHandle::GetFailedParts() const。"
     },
     {
       "address": "0x3f196",
@@ -11038,9 +11175,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_get_insert_unique_pos",
       "relative_path": "functions/0x3f196.c",
-      "sha256": "e30989e902849a96fa0bae16e343b3cd01172209debf6b49381e07b85017e170",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e2d3f4249671207dab0e5a73fdc4c7054ed5e7b601e160ae8ed4fc28b135a6b5",
+      "status": "written",
+      "analysis_evidence": "从 *(in_r1+8) 根开始以 *in_r2 与节点 +0x10 的 int 键比较向左右下降；指定方向未命中时对父节点调用 std::_Rb_tree_decrement，并最终把节点/父节点写回 param_1 与 param_1[1]。"
     },
     {
       "address": "0x3f1e6",
@@ -11049,9 +11186,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_get_insert_hint_unique_pos",
       "relative_path": "functions/0x3f1e6.c",
-      "sha256": "39582336b4796585cbf5742888218eed56ddfee3b4ff6a26c228ab4dc905e315",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e777dbfd01ab2ac3a9b8bd396a3aebd82fac54685fb53966e2b32bd578e39546",
+      "status": "written",
+      "analysis_evidence": "param_3 为 end（param_2+4）、小于或大于 param_3+0x10 键时分别检查右/左边界，必要时调用 std::_Rb_tree_decrement/increment 并比较相邻键；不满足提示插入条件时调用 0x3f196 的 _M_get_insert_unique_pos，结果写入 param_1 节点与 +4 父节点。"
     },
     {
       "address": "0x3f276",
@@ -11070,9 +11207,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::ChangePartToFailed",
       "relative_path": "functions/0x3f2e4.c",
-      "sha256": "fedb1c58f2ef8499eba0e91e734f635f18ecad66521fc0d969c0d2828ad50cac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "524a6cd88014f39976187f02653a4ee9e6a67caf9231c1ec526bb298cad35de1",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x240，调用 PartState::Reset；对 shared_ptr 指向分片的 int 键执行 _Rb_tree::erase(this+0x38) 与 erase(this+0x50)，再经 this+0x68 的 map::operator[] 写入 shared_ptr；日志输出 \"Setting part [%d] to [FAILED]\" 级别 5。"
     },
     {
       "address": "0x3f3e4",
@@ -11091,9 +11228,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::ChangePartToCompleted",
       "relative_path": "functions/0x3f450.c",
-      "sha256": "e8d3679b9771667811ecd8b30d1f4254c2d310d28c93c59a2f3689e4c62b3b17",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d51ff819e09d88d31e476c55167d2822c4ab6a8ae0a0f6d0ce40d231d8288d4c",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x240 后 erase(this+0x38)，返回 0 则再 erase(this+0x68)；把 *(param_2)+4 的字符串赋给分片状态；若 *(*(param_2)+0x48) 非零则以 DAT_00046405 为键调用 AddMetadataEntry；将 shared_ptr 写入 this+0x20 的 completed map；循环以 *(this+0xa0) 为键查 completed map，将其 +0x30/+0x34 的 64 位字节数经 ExclusiveAccess 累加到 this+0x98/+0x9c 并递增 +0xa0。"
     },
     {
       "address": "0x3f5e8",
@@ -11102,9 +11239,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::AddQueuedPart",
       "relative_path": "functions/0x3f5e8.c",
-      "sha256": "3b71398e23d8af0ce06f53eb58b825c4a0f110e412c1fc84c469e34449413ac6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e36671a8394b294ede0209a2f1837da9a009b225cd0eacfe87f122d6e0971e85",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x240，调用 PartState::Reset(*(in_r1))，用 _Rb_tree::erase 从 this+0x68 删除该分片键，再通过 this+0x50 的 map::operator[] 写入 shared_ptr；对应 TransferHandle::AddQueuedPart。"
     },
     {
       "address": "0x3f63c",
@@ -11113,9 +11250,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::AddPendingPart",
       "relative_path": "functions/0x3f63c.c",
-      "sha256": "b1221f4b755fd9e48586bd205a8ccc3811b0688a1caa0c6fcb26b12e5ae83d61",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f25471a2b55140b778fcbc255a1a3b76255f41cba2065b60b65f405f04b0b381",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x240，用 _Rb_tree::erase 从 this+0x50 删除分片键，再通过 this+0x38 的 map::operator[] 写入 shared_ptr；对应 TransferHandle::AddPendingPart。"
     },
     {
       "address": "0x3f68a",
@@ -11134,9 +11271,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_copy<std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_Reuse_or_alloc_node>",
       "relative_path": "functions/0x3f6ea.c",
-      "sha256": "ec2508f90b8dc87cdace9f54752b2e5196be051b0f35d77f750b5512f6093d95",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71172d0e7efcdf960fe68a696c5eaa7cb679e5830fbf21184f182493af35d420",
+      "status": "written",
+      "analysis_evidence": "对 param_1+0x10 调用 _Reuse_or_alloc_node::operator() 获取节点并设置父/颜色；递归 _M_copy 处理 +0xc 子树，沿 +8 左子链遍历调用分配器复制节点并递归处理各节点 +0xc 右子树。"
     },
     {
       "address": "0x3f776",
@@ -11155,9 +11292,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::GetAllPartsTransactional",
       "relative_path": "functions/0x3f7e8.c",
-      "sha256": "0d74d9c1c57deabed8b9348e2454db7deb6e2886717895fa31cec14e8b7e090e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9540872c8859f713a8db152a9ab3eeaf9ba151fc311e9c51de20e093d924ae3c",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x240 后依次调用 _Rb_tree::operator=：param_1←this+0x50(queued)、param_2←this+0x38(pending)、param_3←this+0x68(failed)、param_4←this+0x20(completed)，随后析构 lock_guard；对应 GetAllPartsTransactional。"
     },
     {
       "address": "0x3f8b0",
@@ -11196,9 +11333,9 @@
       "mode": "Thumb",
       "qualified_name": "Aws::Transfer::TransferHandle::WritePartToDownloadStream[abi:cxx11]",
       "relative_path": "functions/0x3f8d0.c",
-      "sha256": "2c2ed40da58d5a8fe98e603b6bdcb973b8243954e0745ace73caaa8d6fb19a72",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3cd6d4a3ac3a8c4f41b61af78a68b1874c18083328297f7faa073fb18425ecab",
+      "status": "written",
+      "analysis_evidence": "锁定 this+0x228；若 *(this+0x21c)==0 则检查 this+0x214 回调管理器非空（否则 throw_bad_function_call），调用 (**(this+0x218))(this+0x20c) 创建输出并保存 +0x21c 与 tellp 结果 +0x220；随后 seekg 输入流、seekp 到输出流 + 分片偏移，ostream::operator<< 复制 streambuf、flush，失败分支拼出 \"Failed to seek/write/flush...\" 经 SimpleStreamBuf::str 返回；对应 WritePartToDownloadStream。"
     },
     {
       "address": "0x3fc18",
@@ -11477,9 +11614,9 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::assign<QObject>",
       "relative_path": "functions/0x40422.c",
-      "sha256": "c7b797b613f78898a68236f4d7d9d4d578f3d797d175c3ebfc59ebb782ae3230",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "652757c1178967b80c1c212329a33a9c858ba7b7a43f598cbc83f8db020f4383",
+      "status": "written",
+      "analysis_evidence": "param_1 非空时调用 QtSharedPointer::ExternalRefCountData::getAndRef；若新计数与原 this 指针不同，以 ExclusiveAccess 循环原子递增新计数，调用 QBasicAtomicOps<4>::deref 处理旧计数并在归零时 operator_delete，然后写入 this 与 this+4。"
     },
     {
       "address": "0x40478",
@@ -11487,9 +11624,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x40478.c",
-      "sha256": "d3384e12634daf4c4f0707495442f2cf5c7630ab660980629c5d712432e07755",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f3a8ef8efdaa395f07ed5079a0ac844b3db46c5f251b9a49e66edd753b48f95",
+      "status": "written",
+      "analysis_evidence": "检查 DAT_0005cc58 guard 并用 __cxa_guard_acquire/release 初始化 DAT_0005cc8c/cc90，__aeabi_atexit 注册 QPointer<QObject>::~QPointer；若 *(DAT_0005cc8c+4)==0 则 operator_new(0x18) 调 VehicleSignalPlugin::VehicleSignalPlugin 再 QWeakPointer<QObject>::assign 保存；最后在弱引用非空且 +4 对象指针非零时返回 DAT_0005cc90。"
     },
     {
       "address": "0x40518",
@@ -11767,9 +11904,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x40c78.c",
-      "sha256": "a2f72b6f184b01642a7cd5ab70d2beefde822c02b3ff0df4f88292e2f34cb3a2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b147f260b8a3de29f01ff59f026d548647f05561d267d16369086236949bba5a",
+      "status": "written",
+      "analysis_evidence": "param_2==0 分支按 param_3 调 logctrl::createDialog(param_1)（1）、logctrl::createDialogWithCause（2，先从 param_4[1] 构造/递增 QString 并析构）或 logctrl::uploadProgerss(param_1, *(int *)param_4[1])（0）；param_2==10 且 *(code **)param_4[1]==logctrl::uploadProgerss 且 ((undefined4 *)param_4[1])[1]==0 时执行 *(undefined4 *)*param_4=0。"
     },
     {
       "address": "0x40d00",

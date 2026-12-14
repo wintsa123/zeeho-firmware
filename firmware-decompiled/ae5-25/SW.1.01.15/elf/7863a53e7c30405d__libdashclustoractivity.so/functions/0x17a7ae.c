@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRcode_free 的调用。
+// 功能：QRcode_List_free：遍历 QRcode 链表，逐节点调用 QRcode_free 释放编码结果并 free 链表节点。
 // 名称：QRcode_List_free
 // 地址：0x17a7ae
 // 组件：libdashclustoractivity.so

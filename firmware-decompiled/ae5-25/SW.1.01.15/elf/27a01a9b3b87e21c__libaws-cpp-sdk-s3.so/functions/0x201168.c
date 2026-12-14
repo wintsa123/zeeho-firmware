@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 GetNameForMFADelete[abi:cxx11]：清理、释放相关资源或注销对象；调用 Aws::S3::Model::MFADeleteMapper::GetNameForMFADelete_abi_cxx11_、allocator、std::__cxx11::string::string、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::RetrieveOverflow_abi_cxx11_，使用字符…
 // 名称：GetNameForMFADelete[abi:cxx11]
 // 地址：0x201168
 // 组件：libaws-cpp-sdk-s3.so

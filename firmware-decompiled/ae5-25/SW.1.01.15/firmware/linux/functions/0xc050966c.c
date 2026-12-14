@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy、nla_put 的调用。
+// 功能：向 netlink 上报 akcipher 类型：属性编号 9，内容为 0x40 字节的 "akcipher" 字符串。
 // 名称：crypto_akcipher_report
 // 地址：0xc050966c
 // 组件：Linux

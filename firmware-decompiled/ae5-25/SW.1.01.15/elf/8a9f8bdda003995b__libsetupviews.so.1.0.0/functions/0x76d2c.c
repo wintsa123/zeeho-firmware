@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv、QWidget::move 的调用。
+// 功能：BalanceAdjustArea::moveAdjustBtn(int,int)：把平衡/前后声场数值线性映射为坐标，经取整与范围校验后 QWidget::move 移动调整按钮。
 // 名称：moveAdjustBtn
 // 地址：0x76d2c
 // 组件：libsetupviews.so.1.0.0

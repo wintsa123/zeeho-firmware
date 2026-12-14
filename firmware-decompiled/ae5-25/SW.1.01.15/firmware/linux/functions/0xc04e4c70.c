@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的释放路径（fuse_file_free），调用 fuse_request_free。
+// 功能：释放 FUSE 文件对象：归还对象内嵌的初始请求并 kfree 文件结构本身。
 // 名称：fuse_file_free
 // 地址：0xc04e4c70
 // 组件：Linux

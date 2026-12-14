@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ObexUtilSetPathRequestEx 的调用。
+// 功能：实现 CsrBtPacSetRootFolderReqHandler：设置、写入或发送数据；调用 ObexUtilSetPathRequestEx、__stack_chk_fail，操作全局量 DAT_001517c5，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtPacSetRootFolderReqHandler
 // 地址：0x15235c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 8。
+// 功能：计算 kmem_cache 的对齐方式：考虑 SLAB_HWCACHE_ALIGN 与对象大小，返回对齐值。
 // 名称：calculate_alignment
 // 地址：0xc0476c50
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __distance<__gnu_cxx::__normal_iterator<unsigned_char*,std::vector<unsigned_char,std::allocator<u…：处理相关业务逻辑；调用 std::vector<unsigned char, std::allocator<unsigned char> > > >、std::vector<unsigned_char,std::allocator<unsigned_char>>>>。
 // 名称：__distance<__gnu_cxx::__normal_iterator<unsigned_char*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>
 // 地址：0x2ffae2
 // 组件：libaws-cpp-sdk-s3.so

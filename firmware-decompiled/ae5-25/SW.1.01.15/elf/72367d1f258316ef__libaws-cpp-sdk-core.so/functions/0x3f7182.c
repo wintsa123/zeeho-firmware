@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003f7294。
+// 功能：调用 allocator_traits 为 HttpClientStream 分配 n 个元素：返回指针与容量。
 // 名称：FUN_003f7182
 // 地址：0x3f7182
 // 组件：libaws-cpp-sdk-core.so

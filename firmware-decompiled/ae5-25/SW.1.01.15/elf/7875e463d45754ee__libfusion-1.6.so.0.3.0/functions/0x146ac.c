@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_shm_pool_destroy、direct_mutex_lock 的调用。
+// 功能：实现 fusion_exit：处理相关业务逻辑；调用 fusion_shm_pool_destroy、direct_mutex_lock、direct_mutex_unlock、pthread_cond_signal、__errno_location，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：fusion_exit
 // 地址：0x146ac
 // 组件：libfusion-1.6.so.0.3.0

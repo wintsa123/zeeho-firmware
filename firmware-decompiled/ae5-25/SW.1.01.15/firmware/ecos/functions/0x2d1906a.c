@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar1 + 0x5a0 处的函数指针间接调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e34840、FUN_ram_02d16bb0、FUN_ram_02e6869e、FUN_ram_02d1c35c、Hz，使用字符串 "can\'t found TCON API "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d1906a
 // 地址：0x2d1906a
 // 组件：eCos

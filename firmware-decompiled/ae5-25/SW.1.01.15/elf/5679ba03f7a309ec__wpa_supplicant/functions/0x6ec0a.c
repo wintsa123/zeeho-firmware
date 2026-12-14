@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、atoi 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0008549c、FUN_000204c8、key、FUN_000252ba、FUN_00085478，使用字符串 "EAP-GPSK: No key (password) configured"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0006ec0a
 // 地址：0x6ec0a
 // 组件：wpa_supplicant

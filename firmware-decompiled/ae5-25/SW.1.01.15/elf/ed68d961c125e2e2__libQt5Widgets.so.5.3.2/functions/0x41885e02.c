@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 createWinId、QWidgetPrivate::createWinId 的调用。
+// 功能：实现 create：初始化、分配或创建对象并建立所需关联；调用 QWidget::create、FUN_418739be、createWinId、QWidgetPrivate::createWinId、qgetenv，操作全局量 DAT_41a3a3f8，根据条件分支处理，读写参数对象字段。
 // 名称：create
 // 地址：0x41885e02
 // 组件：libQt5Widgets.so.5.3.2

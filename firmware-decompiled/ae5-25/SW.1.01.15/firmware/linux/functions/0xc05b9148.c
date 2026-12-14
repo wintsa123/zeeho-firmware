@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：在 USB 设备配置中按接口号与 altsetting 号查找对应接口备用设置，找不到时打印调试信息。
 // 名称：usb_find_alt_setting
 // 地址：0xc05b9148
 // 组件：Linux

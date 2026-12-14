@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::userType、QVariant::constData 的调用。
+// 功能：QtPrivate::QVariantValueHelper<QPixmap>::metaType：从 QVariant 提取 QPixmap，userType 为 0x41 时直接拷贝，否则尝试 convert 到 0x41 后返回转换值或空 QPixmap。
 // 名称：metaType
 // 地址：0x41fe8d6c
 // 组件：libcomwidgets.so.1.0.0

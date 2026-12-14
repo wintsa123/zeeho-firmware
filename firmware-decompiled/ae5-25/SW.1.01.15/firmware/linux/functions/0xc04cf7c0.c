@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__get_free_pages 的调用。
+// 功能：向 configfs 属性文件写入：mutex 锁定后按需分配一页缓冲，copy_from_user 复制用户数据并补 NUL，读锁下调用 attribute->store 回调，成功时推进 file 位置并返回写入量。
 // 名称：configfs_write_file
 // 地址：0xc04cf7c0
 // 组件：Linux

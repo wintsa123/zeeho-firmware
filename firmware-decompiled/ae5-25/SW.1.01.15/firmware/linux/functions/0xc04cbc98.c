@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfn_valid、stable_page_flags 的调用。
+// 功能：读取 /proc/kpageflags：按 8 字节对齐把 pos 解析为 PFN，逐页 pfn_valid 后取 struct page 调用 stable_page_flags，再 __put_user_8 写入 64 位标志；更新 *ppos，对齐错误返回 -EINVAL，用户拷贝失败返回 -EFAULT(-14)。
 // 名称：kpageflags_read
 // 地址：0xc04cbc98
 // 组件：Linux

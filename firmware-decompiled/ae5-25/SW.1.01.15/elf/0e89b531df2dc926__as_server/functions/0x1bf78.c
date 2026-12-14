@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__detail::_List_node_base::_M_hook 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、operator_new、std::__detail::_List_node_base::_M_hook、pthread_mutex_unlock，读写参数对象字段。
 // 名称：FUN_0001bf78
 // 地址：0x1bf78
 // 组件：as_server

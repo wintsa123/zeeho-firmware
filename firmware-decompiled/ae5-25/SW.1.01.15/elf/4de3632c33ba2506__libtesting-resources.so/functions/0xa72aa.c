@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、unordered_set 的调用。
+// 功能：构造过滤器对象：初始化正向 vector 与负向 unordered_set 成员。
 // 名称：FUN_000a72aa
 // 地址：0xa72aa
 // 组件：libtesting-resources.so

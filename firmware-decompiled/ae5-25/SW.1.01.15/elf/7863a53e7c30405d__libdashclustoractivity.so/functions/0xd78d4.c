@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：platformtheme::Animation_Setinit(SenceEnum)：场景切换总入口；打印日志，目标为 0 或 4 直接返回；若已在动画中(this+0x580!=0)则记录等待目标或先调用 Animation_Pstop_init 处理 P 挡退出；否则按当前场景 this+0x574 启动对应的 *end_init 退场动画并记录目标场景 this+0x578、置 this+0x580=1；若当前已在目标场景，目标为 2 时按 getHGearSta 切换 P.png/H.png 挡位图片与 showPgear 标志并可能触发 Animation_Pend_init，目标为 1 或 3 时调用 INFOobj_show(this,this+0x584)。
 // 名称：Animation_Setinit
 // 地址：0xd78d4
 // 组件：libdashclustoractivity.so

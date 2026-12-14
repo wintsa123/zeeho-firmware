@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的启用路径（usb_unlocked_enable_lpm），调用 mutex_lock、usb_enable_lpm、mutex_unlock。
+// 功能：加锁启用 USB 设备 LPM：在 HCD bandwidth_mutex 保护下调用 usb_enable_lpm，设备无 HCD 时直接返回。
 // 名称：usb_unlocked_enable_lpm
 // 地址：0xc05ba114
 // 组件：Linux

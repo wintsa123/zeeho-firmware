@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kmem_cache_alloc 的调用。
+// 功能：初始化 PID 分配器：把 pid_max 限制在 0x400 至 0x8000，设置 init_pid_ns 的位图指针与空闲计数，并创建名为 pid 的 kmem_cache。
 // 名称：pidmap_init
 // 地址：0xc07e2c38
 // 组件：Linux

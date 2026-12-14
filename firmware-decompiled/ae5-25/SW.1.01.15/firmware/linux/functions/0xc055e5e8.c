@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：反查控制台字形码：按 vc 的 unimap/翻译表把 glyph 转换为对应 Unicode 码点或 8 位字符。
 // 名称：inverse_translate
 // 地址：0xc055e5e8
 // 组件：Linux

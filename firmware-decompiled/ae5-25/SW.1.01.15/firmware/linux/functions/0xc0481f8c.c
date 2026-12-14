@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、find_mergeable_anon_vma 的调用。
+// 功能：为 VMA 准备 anon_vma：若尚无则分配 anon_vma_chain，尝试复用可合并的 anon_vma（find_mergeable_anon_vma），否则新建 anon_vma；设置 vma->anon_vma 并链入区间树，失败返回 -ENOMEM。
 // 名称：anon_vma_prepare
 // 地址：0xc0481f8c
 // 组件：Linux

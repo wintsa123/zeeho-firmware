@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem1 的调用。
+// 功能：语言设置页刷新：读取 IpcModule 的 setItem1 数据刷新语言项，并把选中行设为 0。
 // 名称：ReInit
 // 地址：0x14150c
 // 组件：libdashclustoractivity.so

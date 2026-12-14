@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：密钥交换框架：按连接配置初始化 KEM 密钥封装上下文；先检查 param_1、param_2 是否为空；主要调用 FUN_005174b4、FUN_0049fb44、FUN_004b3384、FUN_004b31be；失败返回 -1。
 // 名称：FUN_004b56a8
 // 地址：0x4b56a8
 // 组件：libaws-cpp-sdk-core.so

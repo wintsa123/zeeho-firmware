@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lrintf、cos 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 lrintf、cos、VectorSignedToFloat、FUN_003e7d00，操作全局量 DAT_008aea68、LAB_0028382e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00283198
 // 地址：0x283198
 // 组件：libavcodec.so.56.13.100

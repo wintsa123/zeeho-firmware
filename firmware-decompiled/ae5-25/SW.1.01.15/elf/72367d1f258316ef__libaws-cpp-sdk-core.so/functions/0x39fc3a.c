@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0039ec8c。
+// 功能：std::string 拷贝构造函数：由 param_2 构造临时字符串供 39fc5a 查询 EndpointParameter 使用。
 // 名称：FUN_0039fc3a
 // 地址：0x39fc3a
 // 组件：libaws-cpp-sdk-core.so

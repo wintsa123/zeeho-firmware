@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DoubleClickDelegate slot_oneClick 中可见停止定时器，间接调用目标待核。
+// 功能：DoubleClickDelegate::slot_oneClick：单击超时槽：清 this+0x1c 标志、停止 QTimer，并按 this+0x10 的成员函数指针与对象指针（含虚函数指针分支）调用回调。
 // 名称：slot_oneClick
 // 地址：0x1814c4
 // 组件：libdashclustoractivity.so

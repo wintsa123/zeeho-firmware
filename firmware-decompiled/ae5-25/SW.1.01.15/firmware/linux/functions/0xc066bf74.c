@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_filter_trim_cap 的调用。
+// 功能：执行 TCP 套接字附加 BPF 过滤：调用 sk_filter_trim_cap 裁决并裁剪 skb，返回过滤结果供接收路径决定丢弃与否。
 // 名称：tcp_filter
 // 地址：0xc066bf74
 // 组件：Linux

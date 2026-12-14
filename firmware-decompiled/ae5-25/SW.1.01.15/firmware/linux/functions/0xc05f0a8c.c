@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scnprintf 的调用。
+// 功能：生成受 policy 影响的 CPU 列表字符串：遍历 policy 的 CPU 位掩码并逐个用 scnprintf 输出 CPU 编号。
 // 名称：cpufreq_show_cpus
 // 地址：0xc05f0a8c
 // 组件：Linux

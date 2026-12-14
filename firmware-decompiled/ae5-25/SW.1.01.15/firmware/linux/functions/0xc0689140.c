@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 param_1 偏移 0x9a 处的操作。
+// 功能：初始化xfrm模板状态属性：设置family/address族、prefixlen、scope等初始值。
 // 名称：xfrm4_init_temprop
 // 地址：0xc0689140
 // 组件：Linux

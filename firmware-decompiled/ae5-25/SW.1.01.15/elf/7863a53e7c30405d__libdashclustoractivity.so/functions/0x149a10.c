@@ -1,4 +1,4 @@
-// 功能：功能未能确认；ProblemFeedback uploadLogProgessUpdate 中可见请求重绘。
+// 功能：上传日志进度更新：记录日志并计算进度百分比，更新页码后获取 SystemSet 页面调用 SetProblemFeedbask，刷新界面。
 // 名称：uploadLogProgessUpdate
 // 地址：0x149a10
 // 组件：libdashclustoractivity.so

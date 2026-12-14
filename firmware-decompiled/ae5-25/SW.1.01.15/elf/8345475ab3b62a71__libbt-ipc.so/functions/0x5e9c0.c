@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：处理 L2CAP 发送请求：对指定 CID 设可发送标记，必要时立即刷新发送队列或上报 MORE_SPACE 事件。
 // 名称：l2cap_request_can_send_now_event
 // 地址：0x5e9c0
 // 组件：libbt-ipc.so

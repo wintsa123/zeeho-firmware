@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_41dc3328、strcasecmp_l，使用字符串 "/usr/share/locale"，并访问全局量 DAT_41e62504，根据条件分支处理。
 // 名称：FUN_41d95558
 // 地址：0x41d95558
 // 组件：libc-2.30.so

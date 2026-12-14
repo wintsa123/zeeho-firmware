@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 blkid_known_pttype：处理相关业务逻辑；调用 strcmp，操作全局量 DAT_0004f434、PTR_DAT_0004f468，根据条件分支处理，包含循环遍历。
 // 名称：blkid_known_pttype
 // 地址：0x1fe3c
 // 组件：libblkid.so.1.1.0

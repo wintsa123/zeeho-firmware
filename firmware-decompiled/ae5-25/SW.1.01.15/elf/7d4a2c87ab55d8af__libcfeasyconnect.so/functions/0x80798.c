@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：QEvent 事件处理：对 FocusIn(8)/FocusOut(9) 事件打印日志，然后调用 QWidget::event 默认处理。
 // 名称：event
 // 地址：0x80798
 // 组件：libcfeasyconnect.so

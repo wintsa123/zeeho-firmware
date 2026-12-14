@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __printk_nmi_flush 的调用。
+// 功能：panic 时刷新所有 CPU 的 NMI printk 缓冲：调用 __printk_nmi_flush 强制输出尚未落盘的 NMI 日志。
 // 名称：printk_nmi_flush_on_panic
 // 地址：0xc043e564
 // 组件：Linux

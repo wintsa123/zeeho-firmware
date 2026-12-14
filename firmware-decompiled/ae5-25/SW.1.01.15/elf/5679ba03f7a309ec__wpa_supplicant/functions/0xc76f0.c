@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 memcmp、FUN_000204c8、FUN_00020888、FUN_000c76d8、frame，使用字符串 "Off-channel: Ignore Action TX status - no pen…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000c76f0
 // 地址：0xc76f0
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：哈希抽象层：复制哈希对象当前摘要状态；主要调用 FUN_005122a0、FUN_004fbab4；返回计算结果或状态码。
 // 名称：FUN_00512af8
 // 地址：0x512af8
 // 组件：libaws-cpp-sdk-core.so

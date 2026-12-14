@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DVD_IF_Set_UOPForcePermittedFlag、DVD_IF_CMD 的调用。
+// 功能：实现 DVD_ForceCMD：处理相关业务逻辑；调用 spdiscplayer::DiscPlayer::DVD_ForceCMD、DVD_IF_Set_UOPForcePermittedFlag、DVD_IF_CMD、__android_log_print、id，使用字符串 "DiscPlayerServer"，根据条件分支处理，返回处理结果。
 // 名称：DVD_ForceCMD
 // 地址：0x37948
 // 组件：libdiscplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：从全局 unix 套接字哈希表摘除已关闭 socket。
 // 名称：__unix_remove_socket.part.0
 // 地址：0xc0695f60
 // 组件：Linux

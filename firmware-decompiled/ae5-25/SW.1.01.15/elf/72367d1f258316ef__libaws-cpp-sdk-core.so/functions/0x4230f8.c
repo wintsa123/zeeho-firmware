@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_fatal_assert_library_initialized、aws_logger_get 的调用。
+// 功能：创建 HTTP 服务器：校验选项与分配器、bootstrap、socket options、回调等非空，分配并初始化服务器结构（含互斥量与连接哈希表），创建 socket listener 并绑定连接/关闭/销毁回调，失败清理返回空。
 // 名称：aws_http_server_new
 // 地址：0x4230f8
 // 组件：libaws-cpp-sdk-core.so

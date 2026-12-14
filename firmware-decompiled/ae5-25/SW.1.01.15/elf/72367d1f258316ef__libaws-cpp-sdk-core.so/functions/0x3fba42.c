@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_value、std::function::operator_cast_to_bool 的调用。
+// 功能：ClientBootstrap 关闭完成回调：调用 std::promise<void>::set_value 通知等待者，若注册了回调则调用之，最后 Delete<ClientBootstrapCallbackData>。
 // 名称：OnShutdownComplete
 // 地址：0x3fba42
 // 组件：libaws-cpp-sdk-core.so

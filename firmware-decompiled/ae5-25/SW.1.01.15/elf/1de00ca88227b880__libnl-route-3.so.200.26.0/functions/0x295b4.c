@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_class_alloc、rtnl_tc_set_parent 的调用。
+// 功能：实现 rtnl_class_foreach_child：处理相关业务逻辑；调用 rtnl_class_alloc、rtnl_tc_set_parent、rtnl_tc_set_ifindex、rtnl_tc_set_kind、nl_cache_foreach_filter，根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_class_foreach_child
 // 地址：0x295b4
 // 组件：libnl-route-3.so.200.26.0

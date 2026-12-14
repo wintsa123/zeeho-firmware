@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetHalDefVar、rtw_halmac_get_rx_desc_size 的调用。
+// 功能：实现 rtl8821c_gethaldefvar：处理相关业务逻辑；调用 GetHalDefVar、rtw_halmac_get_rx_desc_size、rtw_halmac_get_rx_drv_info_sz、rtl8821c_ra_info_dump、rtw_halmac_get_rsvd_drv_pg_bndy，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：rtl8821c_gethaldefvar
 // 地址：0xb360e
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：完成IPv6 GRO：设置网络头偏移并调用inet6_gro_complete/inet_gro_complete，重算校验和。
 // 名称：ipv6_gro_complete
 // 地址：0xc06bf064
 // 组件：Linux

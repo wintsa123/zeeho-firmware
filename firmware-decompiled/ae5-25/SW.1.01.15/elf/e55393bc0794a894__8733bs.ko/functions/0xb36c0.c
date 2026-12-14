@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_skb_alloc、printk 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _rtw_skb_alloc、printk，使用字符串 "%s%sRTW: WARN %s: alloc_skb fail! size=%d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b36c0
 // 地址：0xb36c0
 // 组件：8733bs.ko

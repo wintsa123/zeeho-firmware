@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcslen、std::__cxx11::stringstream::stringstream 的调用。
+// 功能：WideStringToUtf8：把宽字符串（长度 -1 时用 wcslen）转为 UTF-8，处理 UTF-16 代理对并跳过 NUL。
 // 名称：WideStringToUtf8[abi:cxx11]
 // 地址：0xa9f18
 // 组件：libtesting-resources.so

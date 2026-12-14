@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的更新路径（rtc_pie_update_irq），调用 __divsi3、hrtimer_forward、rtc_handle_legacy_irq。
+// 功能：周期中断 hrtimer 回调：按 irq_freq 计算下一个周期并前移 hrtimer，然后调用 rtc_handle_legacy_irq 上报周期中断。
 // 名称：rtc_pie_update_irq
 // 地址：0xc05ea528
 // 组件：Linux

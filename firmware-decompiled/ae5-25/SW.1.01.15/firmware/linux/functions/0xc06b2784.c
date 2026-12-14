@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、sock_alloc_send_skb 的调用。
+// 功能：发送MLD报文的核心流程：校验链路本地地址与组地址类型，sock_alloc_send_skb分配skb，填写ICMPv6 MLD首部与组地址，计算校验和并经icmp6_dst_alloc与ip6_xmit发出。
 // 名称：igmp6_send
 // 地址：0xc06b2784
 // 组件：Linux

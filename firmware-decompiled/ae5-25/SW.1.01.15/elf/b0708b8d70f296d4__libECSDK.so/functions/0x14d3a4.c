@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Lock_、DNSTypeName 的调用。
+// 功能：实现 LLQGotZoneData：处理相关业务逻辑；调用 mDNS_Lock_、DNSTypeName、LogMsgWithLevel、nta、zoneInfo，使用字符串 "LLQGotZoneData"，并访问全局量 LAB_0014d402，根据条件分支处理。
 // 名称：LLQGotZoneData
 // 地址：0x14d3a4
 // 组件：libECSDK.so

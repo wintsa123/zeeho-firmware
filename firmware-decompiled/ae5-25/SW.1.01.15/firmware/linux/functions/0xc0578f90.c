@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Allocate、__mutex_init 的调用。
+// 功能：构造 GCK MMU 对象：分配页表、互斥锁、页表数组和物理内存，按 GPU 特性建立两级页表并初始化 0x400 个条目。
 // 名称：_Construct
 // 地址：0xc0578f90
 // 组件：Linux

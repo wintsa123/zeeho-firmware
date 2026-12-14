@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：file 结构的 RCU 释放回调：递减并释放 f_cred 引用，然后 kmem_cache_free 归还 filp 缓存
 // 名称：file_free_rcu
 // 地址：0xc0493870
 // 组件：Linux

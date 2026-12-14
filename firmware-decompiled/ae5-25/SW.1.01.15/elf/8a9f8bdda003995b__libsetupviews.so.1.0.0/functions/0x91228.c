@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::setRgb、SpMaskBackground::setPainterColor 的调用。
+// 功能：SetupBongiovi::releaseOutput：取消 Output 区遮罩高亮（恢复黑色），并显示默认输出选项提示文本。
 // 名称：releaseOutput
 // 地址：0x91228
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的添加路径（usb_add_gadget_udc），调用 kmem_cache_alloc、device_initialize、dev_set_name。
+// 功能：注册新的 UDC 到 USB Gadget 核心：分配 udc 结构、初始化设备并命名、设置 gadget 指针与释放回调，加入全局 UDC 链表，并尝试绑定等待中的 Gadget 驱动。
 // 名称：usb_add_gadget_udc
 // 地址：0xc05d2cf4
 // 组件：Linux

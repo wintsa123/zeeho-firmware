@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_create、addError 的调用。
+// 功能：Json::Reader::decodeUnicodeEscapeSequence，解析 \u 后 4 位十六进制转义。
 // 名称：decodeUnicodeEscapeSequence
 // 地址：0x6d710
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、mutex_lock 的调用。
+// 功能：注销 generic netlink 家族：按 id 与名称匹配找到家族，清除其组播组上的所有订阅者（netlink_table_grab/__netlink_clear_multicast_users），摘链并等待引用计数归零，随后更新 ctrl 通知并释放 mcast 组名。
 // 名称：genl_unregister_family
 // 地址：0xc0649848
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000337a0、FUN_00063748、FUN_00075fac、FUN_000763b0、EVP_PKEY_free，使用字符串 "DPP: Build Reconfig Announcement frame"，并访问全局量 LAB_000674fe，根据条件分支处理。
 // 名称：FUN_000674c8
 // 地址：0x674c8
 // 组件：hostapd

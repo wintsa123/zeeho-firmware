@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、_find_first_bit_le 的调用。
+// 功能：把位置图中每个置位位折叠到模 nbits 的对应位置
 // 名称：bitmap_fold
 // 地址：0xc0537bf4
 // 组件：Linux

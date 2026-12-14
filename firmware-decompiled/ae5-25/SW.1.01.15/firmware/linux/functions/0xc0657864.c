@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：RCU 回调：释放被移除的 Router Alert 套接字链节点，依次释放其持有的 sock 引用和节点内存。
 // 名称：ip_ra_destroy_rcu
 // 地址：0xc0657864
 // 组件：Linux

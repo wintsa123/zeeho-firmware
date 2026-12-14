@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、_M_transform 的调用。
+// 功能：实现 do_transform：转换、编码或序列化数据；调用 FUN_00253b94、operator_new__、_M_transform、operator_delete__、__cxx11::string::_M_append，使用字符串 "basic_string::append"，根据条件分支处理，包含循环遍历。
 // 名称：do_transform
 // 地址：0x253e54
 // 组件：libECSDK.so

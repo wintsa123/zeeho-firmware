@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：布局底部栏保养提示文本：若父对象 +0xe4 的文本项存在则 addItem、setPos(415,546)、设 Alibaba PuHuiTi 0x1e 字体、文字颜色索引 3 并把顶部边距置 0。
 // 名称：NewMaintenceTxt
 // 地址：0x16cc24
 // 组件：libdashclustoractivity.so

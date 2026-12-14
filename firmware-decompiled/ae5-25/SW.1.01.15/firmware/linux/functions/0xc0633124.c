@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netdev_master_upper_dev_get、printk 的调用。
+// 功能：填充 RTM_NEWLINK 消息：写入 ifinfomsg（family/type/index/flags/change）并追加 IFLA_IFNAME、MTU、QDISC、OPERSTATE、LINK、ADDRESS、BROADCAST、MASTER、GROUP、ALIAS、STATS、LINKINFO、AF_SPEC、PHYS_PORT_ID 等属性。
 // 名称：rtnl_fill_ifinfo
 // 地址：0xc0633124
 // 组件：Linux

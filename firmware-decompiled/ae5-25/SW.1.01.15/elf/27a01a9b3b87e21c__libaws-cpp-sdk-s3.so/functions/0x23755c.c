@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 DeleteBucketMetricsConfiguration：清理、释放相关资源或注销对象；调用 Aws::S3::S3Client::DeleteBucketMetricsConfiguration、function<Aws::Utils::Outcome<Aws::NoResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICo…
 // 名称：DeleteBucketMetricsConfiguration
 // 地址：0x23755c
 // 组件：libaws-cpp-sdk-s3.so

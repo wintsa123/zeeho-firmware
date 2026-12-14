@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sincos、nmea_degree2radian 的调用。
+// 功能：实现 nmea_move_horz：复制、移动或整理数据；调用 sincos、nmea_degree2radian、asin、sin、atan2，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：nmea_move_horz
 // 地址：0x13530
 // 组件：libnmea.so.0.5.3

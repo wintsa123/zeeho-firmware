@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PasswordUL::slot_shortClick 的调用。
+// 功能：PasswordULAE4::clickModeAdd：AE4 变体的增加键处理；当 this[0x218] 非 0 且虚函数 +0x50c 返回 0 时调用 PasswordUL::slot_shortClick(this,4)，返回 1。
 // 名称：clickModeAdd
 // 地址：0xdc50e
 // 组件：libdashclustoractivity.so

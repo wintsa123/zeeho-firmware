@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：实现 WebRtcNs_ComputeSpectralDifference：处理相关业务逻辑；调用 VectorSignedToFloat，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcNs_ComputeSpectralDifference
 // 地址：0x34f9c
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：实现 forwardToPhone：处理相关业务逻辑；调用 CarbitECSDK::ECSDKImp::forwardToPhone、ecLog、pthread_mutex_lock、std::__throw_system_error、FUN_000ec05c，使用字符串 "ERROR"，并访问全局量 DAT_002a2388，根据条件分支处理。
 // 名称：forwardToPhone
 // 地址：0xf4744
 // 组件：libECSDK.so

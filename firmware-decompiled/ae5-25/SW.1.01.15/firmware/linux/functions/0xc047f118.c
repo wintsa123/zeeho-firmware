@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 munlock_vma_pages_range、lru_add_drain 的调用。
+// 功能：进程退出时销毁地址空间：解除所有 VMA 的文件反链，unmap_vmas 清 PTE，free_pgtables 释放页表，最后删除 VMA 并释放 mmlist/anon_vma 相关资源。
 // 名称：exit_mmap
 // 地址：0xc047f118
 // 组件：Linux

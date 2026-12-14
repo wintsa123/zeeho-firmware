@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串、移动可重叠的内存区间的操作。
+// 功能：实现 xmlDelEncodingAlias：处理相关业务逻辑；调用 strcmp、memmove，操作全局量 DAT_000f6ea4、DAT_000f6ea8，根据条件分支处理，包含循环遍历。
 // 名称：xmlDelEncodingAlias
 // 地址：0x31270
 // 组件：libxml2.so.2.9.4

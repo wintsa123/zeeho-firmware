@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_config_add_ticket_crypto_key。
+// 功能：对连接偏移 +0x50 的保存状态调用 FUN_004fcef4：检查返回值，成功返回 0，失败返回 -1。
 // 名称：FUN_004d2f54
 // 地址：0x4d2f54
 // 组件：libaws-cpp-sdk-core.so

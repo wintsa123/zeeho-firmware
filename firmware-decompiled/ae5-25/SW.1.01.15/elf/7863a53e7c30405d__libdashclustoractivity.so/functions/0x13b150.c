@@ -1,4 +1,4 @@
-// 功能：功能未能确认；AmbientLightSetting ReInit 中可见请求重绘。
+// 功能：AmbientLightSetting::ReInit：取 Menu 的 "AmbientLight" 当前选中项，把该项 item+0x1c 的配置值载入 this+0xac 并同步 this+0xb4；若值减 1 超过 0x17（不在 1..0x18 范围）则修正为 1，最后刷新控件。
 // 名称：ReInit
 // 地址：0x13b150
 // 组件：libdashclustoractivity.so

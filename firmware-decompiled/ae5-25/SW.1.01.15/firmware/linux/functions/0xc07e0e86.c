@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 early_alloc_aligned、create_mapping 的调用。
+// 功能：建立早期静态 IO 映射表(iotable_init)：参数为 io_desc 数组与数量 n，先用 early_alloc_aligned 分配 n*0x28 字节的静态 vm_struct 结构数组；逐项调用 create_mapping 建立物理映射，把虚拟地址对齐段填入 vm_struct(含 phys_addr、长度、flags 0x40000001、caller 标记)，调用 add_static_vm_early 登记到全局静态 VM 列表，直到处理完所有项。
 // 名称：iotable_init
 // 地址：0xc07e0e86
 // 组件：Linux

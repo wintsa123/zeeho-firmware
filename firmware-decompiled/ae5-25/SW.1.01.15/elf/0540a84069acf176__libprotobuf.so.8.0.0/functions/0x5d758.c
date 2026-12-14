@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 FastHexToBuffer：处理相关业务逻辑；调用 google::protobuf::FastHexToBuffer、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage，使用字符串 "google/protobuf/stubs/strutil.cc"，根据条件分支处理，包含循环遍历。
 // 名称：FastHexToBuffer
 // 地址：0x5d758
 // 组件：libprotobuf.so.8.0.0

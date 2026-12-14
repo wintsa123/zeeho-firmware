@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、release_sock 的调用。
+// 功能：实现 shutdown 系统调用：校验 how 参数，加锁后处理 TCP 连接状态转换，调用协议 shutdown 关闭发送/接收方向，设置 sk_shutdown 位并通知状态变化，释放锁返回错误码。
 // 名称：inet_shutdown
 // 地址：0xc067a00c
 // 组件：Linux

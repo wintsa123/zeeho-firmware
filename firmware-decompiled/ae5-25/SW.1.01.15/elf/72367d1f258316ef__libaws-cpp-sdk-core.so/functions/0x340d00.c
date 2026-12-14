@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Now、ConvertTimestampToGmtStruct 的调用。
+// 功能：DateTime::CalculateGmtTimeWithMsPrecision：取当前时间、转 UTC tm，以 '%Y-%m-%d %H:%M:%S' strftime 后追加 '.' 与 3 位毫秒，返回带毫秒的 GMT 时间串。
 // 名称：CalculateGmtTimeWithMsPrecision[abi:cxx11]
 // 地址：0x340d00
 // 组件：libaws-cpp-sdk-core.so

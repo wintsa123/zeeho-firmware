@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、socket 的调用。
+// 功能：实现 Network_setLocalAddrIpv4：设置、写入或发送数据；调用 FUN_000108b4、__android_log_print、socket、__errno_location、strerror，使用字符串 "local_address"，并访问全局量 LAB_00010a5e，根据条件分支处理。
 // 名称：Network_setLocalAddrIpv4
 // 地址：0x10a24
 // 组件：libnetwork_utils.so.1.0.1

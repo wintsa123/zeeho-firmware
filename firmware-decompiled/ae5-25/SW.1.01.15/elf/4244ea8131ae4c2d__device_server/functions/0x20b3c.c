@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、android::RefBase::incStrong 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、usb::UsbDetector::setNotifier、android::RefBase::incStrong、android::RefBase::decStrong，使用字符串 "detector"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00020b3c
 // 地址：0x20b3c
 // 组件：device_server

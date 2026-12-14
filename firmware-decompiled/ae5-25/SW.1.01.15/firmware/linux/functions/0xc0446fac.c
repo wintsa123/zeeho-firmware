@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：清理进程的 CPU timer 链表：将各 timer 移出队列并重置状态
 // 名称：cleanup_timers
 // 地址：0xc0446fac
 // 组件：Linux

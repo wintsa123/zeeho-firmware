@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 assign 的调用。
+// 功能：char_traits<char>::_S_assign(char*, len, ch)：执行底层字符赋值，把 len 个位置设为 ch（循环或 memset）。
 // 名称：_S_assign
 // 地址：0x3ecdce
 // 组件：libaws-cpp-sdk-core.so

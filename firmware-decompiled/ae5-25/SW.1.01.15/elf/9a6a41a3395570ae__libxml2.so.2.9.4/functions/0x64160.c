@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 xmlDebugDumpDocument：输出日志或调试信息；调用 FUN_00063db4，根据条件分支处理，包含循环遍历。
 // 名称：xmlDebugDumpDocument
 // 地址：0x64160
 // 组件：libxml2.so.2.9.4

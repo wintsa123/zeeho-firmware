@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、BIO_printf 的调用。
+// 功能：实现 X509V3_EXT_val_prn：处理相关业务逻辑；调用 sk_num、BIO_printf、BIO_puts、sk_value，使用字符串 "%*s"，根据条件分支处理，包含循环遍历。
 // 名称：X509V3_EXT_val_prn
 // 地址：0x215320
 // 组件：libECSDK.so

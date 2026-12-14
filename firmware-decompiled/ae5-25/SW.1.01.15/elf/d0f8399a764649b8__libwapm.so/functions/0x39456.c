@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、WebRtcAecm_get_error_code 的调用。
+// 功能：实现 GetHandleError：中止执行流程或报告断言失败；调用 webrtc::EchoControlMobileImpl::GetHandleError、__assert_fail、WebRtcAecm_get_error_code，使用字符串 "handle != NULL"，根据条件分支处理，返回处理结果。
 // 名称：GetHandleError
 // 地址：0x39456
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_pkey_ctx 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_CTX_pkey_ctx、FUN_000bb0dc，根据条件分支处理。
 // 名称：FUN_000f8528
 // 地址：0xf8528
 // 组件：libcrypto.so.1.1

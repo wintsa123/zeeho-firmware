@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把页的匿名 rmap 迁移到新 VMA：对 head 页写入 page->mapping = vma->anon_vma + 1（带 PAGE_MAPPING_ANON 标记），用于 VMA 合并/拆分时 anon_vma 变更。
 // 名称：page_move_anon_rmap
 // 地址：0xc048193c
 // 组件：Linux

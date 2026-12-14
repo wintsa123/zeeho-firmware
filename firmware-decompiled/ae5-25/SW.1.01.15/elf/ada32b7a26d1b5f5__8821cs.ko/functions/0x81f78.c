@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、_rtw_get_passing_time_ms 的调用。
+// 功能：实现 rtw_cfg80211_wait_scan_req_empty：检查条件或比较数据并返回判断结果；调用 _rtw_get_current_time、_rtw_get_passing_time_ms、ATOMIC_READ、rtw_msleep_os、printk，使用字符串 "%s%sRTW: %s(%s) pass_ms:%u, timeout "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_cfg80211_wait_scan_req_empty
 // 地址：0x81f78
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_SetupResourceRecord、SameDomainName 的调用。
+// 功能：实现 mDNS_RegisterService：初始化、分配或创建对象并建立所需关联；调用 mDNS_SetupResourceRecord、SameDomainName、mDNS_RegisterNoSuchService、ConstructServiceName、DomainNameLengthLimit，使用字符串 "\t_services"，并访问全局量 DAT_002c2b1c，根据条件分支处理。
 // 名称：mDNS_RegisterService
 // 地址：0x160b60
 // 组件：libECSDK.so

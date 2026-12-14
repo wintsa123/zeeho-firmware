@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _mxml_global 的调用。
+// 功能：实现 mxmlSetCustomHandlers：设置、写入或发送数据；调用 _mxml_global，读写参数对象字段。
 // 名称：mxmlSetCustomHandlers
 // 地址：0x14454
 // 组件：libmxml.so.1.6

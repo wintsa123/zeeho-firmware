@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 indic_shape_syllable、malloc、memcpy、FUN_4154a71c、memset，使用字符串 "bool indic_shape_syllable(HB_Bool, HB_ShaperI…"，并访问全局量 LAB_4154c0aa，根据条件分支处理。
 // 名称：FUN_4154c078
 // 地址：0x4154c078
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、pthread_cond_signal 的调用。
+// 功能：唤醒一个等待条件变量的线程：断言对象存在且已初始化，调用 pthread_cond_signal 并通过 FUN_0056aa40 映射 POSIX 错误，成功返回 0。
 // 名称：aws_condition_variable_notify_one
 // 地址：0x56ab24
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415997fc、FUN_414d5462。
+// 功能：实现 organizationName：处理相关业务逻辑；调用 QCoreApplication::organizationName、FUN_415997fc、FUN_414d5462，返回处理结果。
 // 名称：organizationName
 // 地址：0x41599fec
 // 组件：libQt5Core.so.5.3.2

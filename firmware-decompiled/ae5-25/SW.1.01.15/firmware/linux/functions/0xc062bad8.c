@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__do_once_start 的调用。
+// 功能：填充 RSS 哈希密钥：首次通过 get_random_bytes 生成 52 字节全局密钥（once 保护），再拷贝指定长度给调用者。
 // 名称：netdev_rss_key_fill
 // 地址：0xc062bad8
 // 组件：Linux

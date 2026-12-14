@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_next 的调用。
+// 功能：按时间顺序返回 timerqueue 中下一个定时器节点
 // 名称：timerqueue_iterate_next
 // 地址：0xc0533c68
 // 组件：Linux

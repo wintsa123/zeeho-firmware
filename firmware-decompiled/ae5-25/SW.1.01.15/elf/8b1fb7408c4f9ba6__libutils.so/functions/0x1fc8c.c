@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_backtrace_symbols、format_backtrace_line 的调用。
+// 功能：实现 print：输出日志或调试信息；调用 android::CallStack::print、get_backtrace_symbols、free_backtrace_symbols，包含循环遍历，返回处理结果。
 // 名称：print
 // 地址：0x1fc8c
 // 组件：libutils.so

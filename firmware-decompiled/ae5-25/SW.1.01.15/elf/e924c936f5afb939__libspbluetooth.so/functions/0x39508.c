@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btSrv_stopAutoConnection：清理、释放相关资源或注销对象；调用 spbt::BpBlueToothImpl::btSrv_stopAutoConnection、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
 // 名称：btSrv_stopAutoConnection
 // 地址：0x39508
 // 组件：libspbluetooth.so

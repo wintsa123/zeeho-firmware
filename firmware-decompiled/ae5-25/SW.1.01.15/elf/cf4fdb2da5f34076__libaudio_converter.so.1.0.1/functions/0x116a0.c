@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、__aeabi_uidiv 的调用。
+// 功能：实现 resample：处理相关业务逻辑；调用 audio_converter::AudioStreamResampler::resample、__android_log_print、__aeabi_uidiv、av_rescale_rnd、buffer，使用字符串 "ASResampler"，根据条件分支处理，返回处理结果。
 // 名称：resample
 // 地址：0x116a0
 // 组件：libaudio_converter.so.1.0.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CoreGraphicsStateClient_SetState 的调用。
+// 功能：实现 CoreGraphicsStateClient_Update：设置、写入或发送数据；调用 CoreGraphicsStateClient_SetState，根据条件分支处理，读写参数对象字段。
 // 名称：CoreGraphicsStateClient_Update
 // 地址：0x3c5d4
 // 组件：libdirectfb-1.6.so.0.3.0

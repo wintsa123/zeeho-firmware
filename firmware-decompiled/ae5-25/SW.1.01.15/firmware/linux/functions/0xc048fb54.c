@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、dmem_store_page 的调用。
+// 功能：cleancache put_page 回调：把 page 参数与 key/offset 打包成 dmem 键调用 dmem_store_page，成功递增 put 计数
 // 名称：gcma_cleancache_put_page
 // 地址：0xc048fb54
 // 组件：Linux

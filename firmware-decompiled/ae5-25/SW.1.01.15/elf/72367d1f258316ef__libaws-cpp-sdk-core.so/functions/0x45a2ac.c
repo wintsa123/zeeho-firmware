@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0045a220。
+// 功能：按值创建 future 实现对象，复制结果缓冲区并初始化为未完成
 // 名称：aws_future_impl_new_by_value
 // 地址：0x45a2ac
 // 组件：libaws-cpp-sdk-core.so

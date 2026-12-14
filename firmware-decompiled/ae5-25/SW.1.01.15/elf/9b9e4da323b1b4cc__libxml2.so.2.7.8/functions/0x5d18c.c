@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 xmlXPathObjectCopy：复制、移动或整理数据；调用 FUN_00059b1a、__xmlGenericError、__xmlGenericErrorContext、xmlXPathNodeSetMerge、xmlStrdup，使用字符串 "copying object "，按多分支选择处理路径，包含循环遍历。
 // 名称：xmlXPathObjectCopy
 // 地址：0x5d18c
 // 组件：libxml2.so.2.7.8

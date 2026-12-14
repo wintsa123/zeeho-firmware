@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nullSingleton、Value 的调用。
+// 功能：Json::Value::get(uint) const：按数组下标查找，命中返回该元素副本，否则返回 nullSingleton 副本。
 // 名称：get
 // 地址：0x76cfc
 // 组件：libECSDKFramework.so

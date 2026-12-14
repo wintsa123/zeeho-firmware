@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __bitmap_weight、bitmap_pos_to_ord 的调用。
+// 功能：按 remap 数组重映射单个位位置，越界时返回原位
 // 名称：bitmap_bitremap
 // 地址：0xc0537d14
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_uri_query_string_next_param、aws_uri_query_string_params 的调用。
+// 功能：构建规范化查询串：复制并解码原查询参数、剔除禁止授权参数、加入预签名参数、重编码排序后以 '&' 连接并追加换行。
 // 名称：FUN_0040def8
 // 地址：0x40def8
 // 组件：libaws-cpp-sdk-core.so

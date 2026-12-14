@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 vector<Aws::Endpoint::EndpointParameter> 的源区间 [first,last) 做 relocate（迁移式搬移）：在目标未初始化存储中移动构造每个 Aws::Endpoint::EndpointParameter 并销毁源对象，返回目标末指针；用于 vector 扩容搬移元素。
 // 名称：_S_do_relocate
 // 地址：0x3cdd8c
 // 组件：libaws-cpp-sdk-core.so

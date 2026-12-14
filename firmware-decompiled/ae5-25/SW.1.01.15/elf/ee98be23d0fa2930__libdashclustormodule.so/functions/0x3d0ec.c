@@ -1,4 +1,4 @@
-// 功能：功能未能确认；低功耗蓝牙 adapterFrontWheelDevice 中可见启动定时器，间接调用目标待核。
+// 功能：BleControl 前轮适配触发：BLE 可用时（this[0x75]!=0）若服务未启动则 startService，置位 this[0x71]，惰性创建绑定 slotAdapterTimeout 的 QTimer（this+0x44），清空 QMap<QString,AdapterPressure> 并启动定时器。
 // 名称：adapterFrontWheelDevice
 // 地址：0x3d0ec
 // 组件：libdashclustormodule.so

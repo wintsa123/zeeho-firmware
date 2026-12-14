@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0x2d3。
+// 功能：实现 EC_curve_nid2nist：处理相关业务逻辑；操作全局量 DAT_001c8b8c，根据条件分支处理，使用常量 0x2d3、0x2d7、0x2da，返回处理结果。
 // 名称：EC_curve_nid2nist
 // 地址：0xc8518
 // 组件：libcrypto.so.1.1

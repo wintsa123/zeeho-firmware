@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_hint_unique_pos、_Rb_tree_iterator 的调用。
+// 功能：实现 _M_insert_unique_<std::pair<std::__cxx11::string_const,std::__cxx11::string>&,std::_Rb_tree<std::…：查询、读取或获取所需数据；调用 operator、_M_get_insert_hint_unique_pos、_Rb_tree_iterator，根据条件分支处理。
 // 名称：_M_insert_unique_<std::pair<std::__cxx11::string_const,std::__cxx11::string>&,std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,AlibabaCloud::OSS::caseInsensitiveLess,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Alloc_node>
 // 地址：0x1dbbb4
 // 组件：libalibabacloud-oss-cpp-sdk.so

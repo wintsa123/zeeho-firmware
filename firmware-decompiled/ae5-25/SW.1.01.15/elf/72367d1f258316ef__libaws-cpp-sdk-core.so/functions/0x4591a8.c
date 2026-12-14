@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_event_loop_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：取消文件描述符的 IO 事件订阅
 // 名称：aws_event_loop_unsubscribe_from_io_events
 // 地址：0x4591a8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_msbc_is_init、__android_log_print 的调用。
+// 功能：实现 dm_sync_acl_ready：执行同步、等待或加解锁操作；调用 hfp_msbc_is_init、FUN_0025a048、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "%s"，并访问全局量 LAB_0025afdc，根据条件分支处理。
 // 名称：dm_sync_acl_ready
 // 地址：0x25af60
 // 组件：libGbtsTask.so

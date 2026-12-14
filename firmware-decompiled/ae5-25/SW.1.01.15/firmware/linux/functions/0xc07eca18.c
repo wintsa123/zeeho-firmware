@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、platform_device_register 的调用。
+// 功能：初始化 USB 设备控制器（UDC）平台层：注册平台设备、sysfs 属性与平台驱动，初始化两个定时器，并检测特定硬件版本后设置标志。
 // 名称：udc_init
 // 地址：0xc07eca18
 // 组件：Linux

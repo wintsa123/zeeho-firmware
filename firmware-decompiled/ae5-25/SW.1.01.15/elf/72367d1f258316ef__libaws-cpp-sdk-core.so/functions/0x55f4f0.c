@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：将32位数转换为大端序后写入字节缓冲区4字节。
 // 名称：aws_byte_buf_write_be32
 // 地址：0x55f4f0
 // 组件：libaws-cpp-sdk-core.so

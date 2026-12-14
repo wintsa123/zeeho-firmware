@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_byte_buf_reset 的调用。
+// 功能：检查 IMDS 缓存 token 是否有效：有效则复制 token 并返回 0；过期则清标志并触发 token 获取，同时把请求加入等待队列，返回 1/2 表示状态。
 // 名称：FUN_00409b50
 // 地址：0x409b50
 // 组件：libaws-cpp-sdk-core.so

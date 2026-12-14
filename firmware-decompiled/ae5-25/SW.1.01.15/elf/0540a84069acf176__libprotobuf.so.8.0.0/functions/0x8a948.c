@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SimpleItoa_abi_cxx11_、TextGenerator::Print 的调用。
+// 功能：实现 PrintUnknownFields：输出日志或调试信息；调用 google::protobuf::TextFormat::Printer::PrintUnknownFields、SimpleItoa_abi_cxx11_、TextGenerator::Print、memcpy、operator_delete，使用字符串 " "，并访问全局量 LAB_0008b0b6，按多分支选择处理路径。
 // 名称：PrintUnknownFields
 // 地址：0x8a948
 // 组件：libprotobuf.so.8.0.0

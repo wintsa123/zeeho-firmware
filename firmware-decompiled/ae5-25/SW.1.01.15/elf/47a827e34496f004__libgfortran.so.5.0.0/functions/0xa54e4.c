@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 _gfortran_specific__log10_r8：输出日志或调试信息；操作全局量 LAB_00021ad8。
 // 名称：_gfortran_specific__log10_r8
 // 地址：0xa54e4
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的启动路径（usb_start_wait_urb），调用 __init_waitqueue_head、usb_submit_urb、usb_kill_urb。
+// 功能：提交同步 URB 并等待完成：初始化栈上 completion、检测 HCD 掉电状态、按有无超时等待，超时或 -ENOENT 时 kill URB，最终返回传输长度并释放 URB。
 // 名称：usb_start_wait_urb
 // 地址：0xc05c1a70
 // 组件：Linux

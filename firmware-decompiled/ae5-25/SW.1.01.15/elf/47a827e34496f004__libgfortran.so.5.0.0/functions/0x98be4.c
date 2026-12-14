@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fxstat64、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000229f8、__fxstat64、__errno_location、FUN_0002298c，操作全局量 PTR_FUN_000988a4_1_000c3e8c、DAT_000c49f0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00098be4
 // 地址：0x98be4
 // 组件：libgfortran.so.5.0.0

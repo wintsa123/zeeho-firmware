@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：内部函数：构造异常对象并抛出异常；调用 CARRY4、__cxa_allocate_exception、__cxa_throw，操作全局量 PTR__bad_alloc_41d631f8，根据条件分支处理，返回处理结果。
 // 名称：FUN_41c9cffc
 // 地址：0x41c9cffc
 // 组件：libstdc++.so.6.0.28

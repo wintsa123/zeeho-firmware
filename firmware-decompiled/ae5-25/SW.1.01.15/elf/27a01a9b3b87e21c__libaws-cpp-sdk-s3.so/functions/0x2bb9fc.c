@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、operator_cast_to_function_pointer 的调用。
+// 功能：实现 operator.cast.to.function.pointer：处理相关业务逻辑；调用 lambda、call_once、operator_cast_to_function_pointer。
 // 名称：operator.cast.to.function.pointer
 // 地址：0x2bb9fc
 // 组件：libaws-cpp-sdk-s3.so

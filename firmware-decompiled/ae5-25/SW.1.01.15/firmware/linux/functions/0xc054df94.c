@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的获取路径（clk_core_get_phase），调用 clk_prepare_lock、clk_prepare_unlock。
+// 功能：获取时钟相位：持 prepare 锁，若 clk_hw_ops->get_phase（ops+0x40）存在则调用硬件读取新相位并写回 core+0x50 缓存，否则直接返回缓存值，最后解锁。
 // 名称：clk_core_get_phase
 // 地址：0xc054df94
 // 组件：Linux

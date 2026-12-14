@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dump_stack 的调用。
+// 功能：填充 RTM_NEWSTATS 统计消息：根据 stats 过滤掩码在消息中写入 ifinfomsg、IFLA_STATS_LINK_64 的 rtnl_link_stats64，以及 XSTATS/offload 等子属性。
 // 名称：rtnl_fill_statsinfo.constprop.0
 // 地址：0xc0634c2c
 // 组件：Linux

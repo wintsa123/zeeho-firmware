@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rbegin、rend 的调用。
+// 功能：按套件名（及类型参数）在 TestSuite 列表中查找已有套件，未找到则创建新 TestSuite 并加入。
 // 名称：GetTestSuite
 // 地址：0xb4d0c
 // 组件：libtesting-resources.so

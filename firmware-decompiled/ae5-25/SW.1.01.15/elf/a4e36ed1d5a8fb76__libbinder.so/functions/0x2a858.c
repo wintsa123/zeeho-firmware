@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 errorCheck、dataSize 的调用。
+// 功能：实现 print：输出日志或调试信息；调用 android::Parcel::print、Parcel、errorCheck、dataSize、data，使用字符串 "Parcel("，并访问全局量 LAB_0002a8ae，根据条件分支处理。
 // 名称：print
 // 地址：0x2a858
 // 组件：libbinder.so

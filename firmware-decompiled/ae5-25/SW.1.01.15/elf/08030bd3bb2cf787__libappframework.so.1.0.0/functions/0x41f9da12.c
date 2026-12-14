@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：QForeachContainer<QHash<QString,QSharedPointer<Activity>>>::condition：首次调用返回迭代器是否还有元素，后续返回 false。
 // 名称：condition
 // 地址：0x41f9da12
 // 组件：libappframework.so.1.0.0

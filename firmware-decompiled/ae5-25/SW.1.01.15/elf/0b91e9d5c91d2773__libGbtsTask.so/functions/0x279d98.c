@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_attr_match_uuid 的调用。
+// 功能：实现 att_attr_isgroup：处理相关业务逻辑；调用 block、att_attr_match_uuid、__stack_chk_fail，根据条件分支处理，包含循环遍历。
 // 名称：att_attr_isgroup
 // 地址：0x279d98
 // 组件：libGbtsTask.so

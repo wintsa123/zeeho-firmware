@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsSlcEstablished、cancelAtResponseTimer 的调用。
+// 功能：实现 CsrBtHfBlacklistedHandler：处理相关业务逻辑；调用 IsSlcEstablished、cancelAtResponseTimer、SendConfirmMessage、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtHfBlacklistedHandler
 // 地址：0x175868
 // 组件：libGbtsTask.so

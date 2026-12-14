@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kfifo_alloc 的调用。
+// 功能：打开 HID debug events 文件：分配 hid_debug_list 和 kfifo、初始化互斥锁，并挂入 hid 设备的调试链表。
 // 名称：hid_debug_events_open
 // 地址：0xc060c11c
 // 组件：Linux

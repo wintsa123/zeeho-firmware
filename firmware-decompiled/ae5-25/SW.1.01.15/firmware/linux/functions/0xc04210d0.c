@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：等待并终止指定 tasklet：置 SCHED 位，若正在运行则 yield 等待其完成，最后清 SCHED 位。
 // 名称：tasklet_kill
 // 地址：0xc04210d0
 // 组件：Linux

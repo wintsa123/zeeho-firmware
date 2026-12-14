@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、printk 的调用。
+// 功能：解析 clock= 启动参数：把兼容名 pmtmr 映射为 acpi_pm，否则直接使用传入名称，调用 boot_override_clocksource 并打印选时提示。
 // 名称：boot_override_clock
 // 地址：0xc07e3e34
 // 组件：Linux

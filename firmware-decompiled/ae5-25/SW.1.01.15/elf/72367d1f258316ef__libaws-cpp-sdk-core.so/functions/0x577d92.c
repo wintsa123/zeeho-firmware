@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_mutex_init 的调用。
+// 功能：初始化前台日志通道：分配并清零 0x1c 字节内部状态，初始化 pthread 互斥量并填写通道 vtable、allocator 和 writer，返回状态
 // 名称：aws_log_channel_init_foreground
 // 地址：0x577d92
 // 组件：libaws-cpp-sdk-core.so

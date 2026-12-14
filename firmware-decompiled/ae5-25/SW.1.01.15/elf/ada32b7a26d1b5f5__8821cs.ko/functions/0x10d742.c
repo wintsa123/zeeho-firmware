@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：实现 halbtc8821c2ant_table：处理相关业务逻辑；调用 snprintf、printk、FUN_0010b722，使用字符串 "[BTCoex], ********** Table-%d ********** "，按多分支选择处理路径，读写参数对象字段。
 // 名称：halbtc8821c2ant_table
 // 地址：0x10d742
 // 组件：8821cs.ko

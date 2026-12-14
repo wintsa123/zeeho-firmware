@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Get_Module_Interface、ft_module_get_service 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FT_Get_Module_Interface、ft_module_get_service、FT_Stream_Seek、ft_mem_alloc、memset，使用字符串 "postscript-cmaps"，并访问全局量 DAT_000509c0，根据条件分支处理。
 // 名称：FUN_0002dfb8
 // 地址：0x2dfb8
 // 组件：libfreetype.so.6.11.1

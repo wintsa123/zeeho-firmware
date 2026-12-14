@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevice::isOpen、SBORROW4 的调用。
+// 功能：实现 resize：处理相关业务逻辑；调用 QFileDevice::resize、FUN_415568ca、QIODevice::isOpen、SBORROW4、QAbstractFileEngine::errorString，根据条件分支处理，返回处理结果。
 // 名称：resize
 // 地址：0x41556164
 // 组件：libQt5Core.so.5.3.2

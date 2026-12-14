@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[2] == 0。
+// 功能：实现 __pthread_cleanup_routine：清理、释放相关资源或注销对象；根据条件分支处理，使用常量 0x420fee50。
 // 名称：__pthread_cleanup_routine
 // 地址：0x420fee48
 // 组件：libpthread-2.30.so

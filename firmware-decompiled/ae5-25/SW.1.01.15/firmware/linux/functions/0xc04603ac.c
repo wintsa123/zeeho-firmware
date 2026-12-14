@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、static_key_slow_dec 的调用。
+// 功能：禁用 static key：仅当计数为 1 时调用 static_key_slow_dec，计数异常时 WARN。
 // 名称：static_key_disable
 // 地址：0xc04603ac
 // 组件：Linux

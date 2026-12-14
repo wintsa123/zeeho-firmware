@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_input_stream_read 的调用。
+// 功能：从 body 输入流读取数据到输出缓冲并跟踪发送进度：若缓冲有空间调用 aws_input_stream_read，累计读取字节数，记录 progress 日志，按内容长度/结束状态判断是否到达流末尾并写 *param_7；查询流状态或计算超限时记录错误
 // 名称：FUN_00431000
 // 地址：0x431000
 // 组件：libaws-cpp-sdk-core.so

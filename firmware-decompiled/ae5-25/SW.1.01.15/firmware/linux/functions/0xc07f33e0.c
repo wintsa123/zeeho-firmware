@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setup_sysctl_set 的调用。
+// 功能：初始化网络命名空间的 sysctl 集合：调用 setup_sysctl_set 为该 netns 建立 sysctl 操作集合。
 // 名称：sysctl_net_init
 // 地址：0xc07f33e0
 // 组件：Linux

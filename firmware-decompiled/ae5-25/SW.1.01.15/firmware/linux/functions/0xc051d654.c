@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、software_udf 的调用。
+// 功能：flush 请求完成回调：设置 flush 完成序列位，推进序列状态机，将准备好的数据请求从 flush 队列转移并按回调结果完成原请求。
 // 名称：flush_end_io
 // 地址：0xc051d654
 // 组件：Linux

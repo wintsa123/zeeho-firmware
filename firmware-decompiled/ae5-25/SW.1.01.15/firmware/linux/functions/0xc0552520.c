@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：发送串口 break：检查 driver 的 break_ctl 回调，按标志决定是否持写锁，调用 break_ctl 控制 break 并等待 hold 时间后恢复
 // 名称：send_break
 // 地址：0xc0552520
 // 组件：Linux

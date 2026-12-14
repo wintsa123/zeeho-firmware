@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_get0_RecipientInfos、ERR_put_error 的调用。
+// 功能：实现 CMS_decrypt_set1_pkey：设置、写入或发送数据；调用 CMS_get0_RecipientInfos、FUN_0009c630、ERR_put_error、OPENSSL_sk_num、OPENSSL_sk_value，使用字符串 "crypto/cms/cms_smime.c"，并访问全局量 LAB_000a03c6，根据条件分支处理。
 // 名称：CMS_decrypt_set1_pkey
 // 地址：0xa031c
 // 组件：libcrypto.so.1.1

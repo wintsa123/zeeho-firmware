@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000204c8、wpa_sm_step、FUN_000a8544、FUN_000a713a、FUN_000a6d5c，使用字符串 "WPA: wpa_sm_step() called recursively"，并访问全局量 LAB_000a8e7c，按多分支选择处理路径。
 // 名称：FUN_000a8dde
 // 地址：0xa8dde
 // 组件：wpa_supplicant

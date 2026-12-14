@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、DataSynchronizationBarrier 的调用。
+// 功能：D-cache 清理汇编片段 loop2：执行 set 循环并处理 ways 递减、切换下一层级
 // 名称：loop2
 // 地址：0xc0414894
 // 组件：Linux

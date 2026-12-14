@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 _DAT_ram_9c000208 与掩码 1 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e325b8、FUN_ram_02e3239c、FUN_ram_02e33156、FUN_ram_02e323d6、FUN_ram_02e6869e，使用字符串 "[TCON][%s:%d] Can\'t get any PLL clock "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e332ac
 // 地址：0x2e332ac
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_getspecific、pthread_setspecific 的调用。
+// 功能：ThreadLocal<TestPartResultReporterInterface*>::GetOrCreateValue：读 pthread_getspecific，若无值则经工厂创建并 pthread_setspecific（失败 GTestLog 报错），再向下转型返回 ValueHolder::pointer。
 // 名称：GetOrCreateValue
 // 地址：0xca57c
 // 组件：libtesting-resources.so

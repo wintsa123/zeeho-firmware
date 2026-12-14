@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strerror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001fc60、FUN_000204c8、FUN_000e099c、strerror、d，使用字符串 "nl80211: Delete PMKSA for cache id %02x%02x S…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000e0a64
 // 地址：0xe0a64
 // 组件：wpa_supplicant

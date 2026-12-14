@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：按 max_active 与冻结状态调整 pwq 并发上限：关中断读取 workqueue 标志，必要时提升延迟工作或唤醒空闲 worker 执行队列。
 // 名称：pwq_adjust_max_active
 // 地址：0xc042a7d8
 // 组件：Linux

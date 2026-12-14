@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 parameq、strcmp 的调用。
+// 功能：处理早期启动参数(do_early_param)：遍历早期参数表(DAT_c07fcda0，每项3字含名字/处理函数/early标记)，对带 early 标记的条目用 parameq 比较参数名，或特殊匹配参数名 "console" 与表项 "earlycon"；命中后调用其处理函数，若返回非0用 printk 打印告警；返回0。
 // 名称：do_early_param
 // 地址：0xc07de3be
 // 组件：Linux

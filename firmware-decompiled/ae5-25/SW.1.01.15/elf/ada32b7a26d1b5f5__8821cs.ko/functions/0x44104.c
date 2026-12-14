@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_IsBtControlLps、rtw_mi_get_assoc_if_num 的调用。
+// 功能：实现 LPS_Enter：处理相关业务逻辑；调用 rtw_btcoex_IsBtControlLps、rtw_mi_get_assoc_if_num、PS_RDY_CHECK、sprintf、rtw_set_ps_mode，使用字符串 "WIFI-%s"，根据条件分支处理，读写参数对象字段。
 // 名称：LPS_Enter
 // 地址：0x44104
 // 组件：8821cs.ko

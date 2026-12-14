@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：tuple 索引 0 访问器（Directory* const）：经 _M_head 返回只读 Directory* 成员地址。
 // 名称：__get_helper<0u,Aws::FileSystem::Directory*,Aws::Deleter<Aws::FileSystem::Directory>>
 // 地址：0x34547a
 // 组件：libaws-cpp-sdk-core.so

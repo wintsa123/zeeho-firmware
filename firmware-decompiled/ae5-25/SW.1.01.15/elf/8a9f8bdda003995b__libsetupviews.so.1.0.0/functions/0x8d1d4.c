@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<int>::detach：引用计数大于 1 时脱离共享数据块，用 FUN_0008c6dc memcpy 搬移 int 元素并递减旧块引用计数，归零则 dispose。
 // 名称：detach
 // 地址：0x8d1d4
 // 组件：libsetupviews.so.1.0.0

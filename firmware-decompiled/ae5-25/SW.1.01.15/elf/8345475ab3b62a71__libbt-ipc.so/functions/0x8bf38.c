@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：创建实数 FFT C 实现句柄：校验阶数并分配保存 FFT 阶数的小结构。
 // 名称：WebRtcSpl_CreateRealFFTC
 // 地址：0x8bf38
 // 组件：libbt-ipc.so

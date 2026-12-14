@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf、strtoul 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 __isoc99_sscanf、strtoul，使用字符串 "M%hu.%hu.%hu%n"，并访问全局量 DAT_41e6307c，根据条件分支处理。
 // 名称：FUN_41dd98a4
 // 地址：0x41dd98a4
 // 组件：libc-2.30.so

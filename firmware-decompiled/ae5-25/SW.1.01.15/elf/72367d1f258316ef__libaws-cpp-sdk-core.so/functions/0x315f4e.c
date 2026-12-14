@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Rb_tree_iterator 的调用。
+// 功能：把 const 红黑树迭代器转换为非 const 迭代器，返回对应节点指针
 // 名称：_M_const_cast
 // 地址：0x315f4e
 // 组件：libaws-cpp-sdk-core.so

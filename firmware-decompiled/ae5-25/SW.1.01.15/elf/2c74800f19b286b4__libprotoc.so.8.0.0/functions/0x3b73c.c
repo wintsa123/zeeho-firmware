@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear 的调用。
+// 功能：实现 STLDeleteValues<google::protobuf::hash_map<std::__cxx11::string,google::protobuf::compiler::Comma…：清理、释放相关资源或注销对象；调用 std::equal_to<std::__cxx11::string > > >、google::protobuf::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>>>、clear，根据条件分支处…
 // 名称：STLDeleteValues<google::protobuf::hash_map<std::__cxx11::string,google::protobuf::compiler::CommandLineInterface::GeneratorContextImpl*,google::protobuf::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>>>
 // 地址：0x3b73c
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_get_link、readlink_copy 的调用。
+// 功能：基于页缓存的符号链接读取：调用 inode->i_op->get_link（page_get_link）取得页，经 page_address+kmap 拿到文本后 readlink_copy 给用户，最后释放页。
 // 名称：page_readlink
 // 地址：0xc049ce98
 // 组件：Linux

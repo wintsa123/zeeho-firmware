@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crc_t10dif_generic 的调用。
+// 功能：T10 DIF CRC digest：以初值 0 调用 crc_t10dif_generic 计算输入数据的校验和，并写入输出参数（缺失的源数据参数由调用约定寄存器传入）。
 // 名称：chksum_digest
 // 地址：0xc050fce4
 // 组件：Linux

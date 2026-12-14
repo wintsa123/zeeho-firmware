@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：StateStop::ReadErrorTime(bool)：读 persist.settings.pswd.errortime；值为 fail 时若 param_1 为真则取当前时间秒数写回并返回，否为则返回 -1；否则把字符串转 longlong 返回。
 // 名称：ReadErrorTime
 // 地址：0xdd974
 // 组件：libdashclustoractivity.so

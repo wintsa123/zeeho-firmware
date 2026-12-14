@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_tx_rate_bmp 的调用。
+// 功能：实现 proc_get_dump_tx_rate_bmp：输出日志或调试信息；调用 dump_tx_rate_bmp，读写参数对象字段。
 // 名称：proc_get_dump_tx_rate_bmp
 // 地址：0x88fb8
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：构造 SCSI sense 数据：fixed 格式写 0x70、key/asc/ascq；descriptor 格式写 0x72 对应字段。
 // 名称：scsi_build_sense_buffer
 // 地址：0xc059b408
 // 组件：Linux

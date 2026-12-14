@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlDictLookup 的调用。
+// 功能：实现 xmlCopyDocElementContent：复制、移动或整理数据；调用 FUN_0004bda8、xmlStrdup、xmlDictLookup，使用字符串 "malloc failed"，并访问全局量 LAB_0004cc00，根据条件分支处理。
 // 名称：xmlCopyDocElementContent
 // 地址：0x4cbd0
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、ps_pdread 的调用。
+// 功能：实现 td_thr_get_info：查询、读取或获取所需数据；调用 write、FUN_00012d4c、FUN_00013178、FUN_00013094、ps_pdread，使用字符串 "td_thr_get_info "，并访问全局量 DAT_00025190，根据条件分支处理。
 // 名称：td_thr_get_info
 // 地址：0x1186c
 // 组件：libthread_db-1.0.so

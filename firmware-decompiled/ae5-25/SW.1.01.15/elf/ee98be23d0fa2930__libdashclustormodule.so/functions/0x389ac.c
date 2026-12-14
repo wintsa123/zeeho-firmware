@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：playPauseSig，打印 UI 下发暂停命令日志并以 BtAddr 调用 BlueToothModule::btAudioPlayControl(…,1) 暂停播放。
 // 名称：playPauseSig
 // 地址：0x389ac
 // 组件：libdashclustormodule.so

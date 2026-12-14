@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 drbg_hmac_update、drbg_kcapi_hash 的调用。
+// 功能：DRBG HMAC 输出生成：按请求长度循环调用 drbg_kcapi_hash 产生输出字节并拷贝到目标缓冲，生成后通过 drbg_hmac_update 更新内部状态。
 // 名称：drbg_hmac_generate
 // 地址：0xc05110c8
 // 组件：Linux

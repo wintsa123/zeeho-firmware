@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::detach_helper、QtPrivate::RefCount::deref 的调用。
+// 功能：QHash<int,float>::detach：引用计数大于 1 时调用 QHashData::detach_helper 复制节点，递减旧块引用计数并在归零时释放。
 // 名称：detach
 // 地址：0x9263c
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 String::CaseInsensitiveCStringEquals、AssertionFailure 的调用。
+// 功能：CmpHelperSTRCASENE：忽略大小写比较两个 C 字符串是否不等，相等时生成 AssertionFailure。
 // 名称：CmpHelperSTRCASENE
 // 地址：0xa9af0
 // 组件：libtesting-resources.so

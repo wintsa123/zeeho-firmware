@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor 的调用。
+// 功能：实现 HWControllerPath：处理相关业务逻辑；调用 device::BpDeviceManager::HWControllerPath、android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
 // 名称：HWControllerPath
 // 地址：0x1d71c
 // 组件：libdevice_common.so.2.0.6

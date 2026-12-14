@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_free 的调用。
+// 功能：QRinput_Struct_free：遍历结构化输入链表，逐节点 QRinput_free 释放每个 QRinput 并 free 节点，最后释放容器本身。
 // 名称：QRinput_Struct_free
 // 地址：0x17b538
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、aws_byte_cursor_advance 的调用。
+// 功能：比较 profile 行前缀关键字：校验长度后用 strncmp 匹配 section/property 语法；入参 param_1、param_2、param_3，返回单字节标志/状态。
 // 名称：FUN_00549ffa
 // 地址：0x549ffa
 // 组件：libaws-cpp-sdk-core.so

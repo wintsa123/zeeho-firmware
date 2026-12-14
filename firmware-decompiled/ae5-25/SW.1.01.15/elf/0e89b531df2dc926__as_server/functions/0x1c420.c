@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__detail::_List_node_base::_M_unhook 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread_mutex_lock、std::__detail::_List_node_base::_M_unhook、operator_delete、free、pthread_mutex_unlock，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0001c420
 // 地址：0x1c420
 // 组件：as_server

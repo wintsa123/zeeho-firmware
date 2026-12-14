@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_can_send_command_packet_now、hci_reserve_packet_buffer 的调用。
+// 功能：发送由命令模板生成的 HCI 命令：确认命令通道可发送后预留包缓冲、填充命令并交给 hci_send_cmd_packet，失败时打印调试信息并释放缓冲。
 // 名称：hci_send_cmd
 // 地址：0x572b4
 // 组件：libbt-ipc.so

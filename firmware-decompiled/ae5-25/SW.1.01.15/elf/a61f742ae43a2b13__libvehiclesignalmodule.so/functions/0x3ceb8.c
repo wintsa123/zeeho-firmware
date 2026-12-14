@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count、Release 的调用。
+// 功能：处理单个上传分片的异步响应：释放分片缓冲，失败时标记分片失败并触发错误回调，成功时保存 ETag、标记完成并触发进度回调；全部分片完成后发起 CompleteMultipartUpload 并更新传输状态。
 // 名称：HandleUploadPartResponse
 // 地址：0x3ceb8
 // 组件：libvehiclesignalmodule.so

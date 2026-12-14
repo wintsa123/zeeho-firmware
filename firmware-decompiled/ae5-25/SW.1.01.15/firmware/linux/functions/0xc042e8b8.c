@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：执行任务上的 task_work 链表：在关中断下取走链表，循环调用每个节点的回调，处理回调重入与可睡眠路径，最后恢复通知标志。
 // 名称：task_work_run
 // 地址：0xc042e8b8
 // 组件：Linux

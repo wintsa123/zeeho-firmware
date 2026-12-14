@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的插入路径（blk_insert_cloned_request），调用 blk_recalc_rq_segments、blk_account_io_start、blk_mq_insert_request。
+// 功能：插入克隆请求：校验其数据长度、段数和最大扇区限制，重算物理段数并记录统计，然后根据队列类型送入 MQ 或调度器队列，失败返回错误码。
 // 名称：blk_insert_cloned_request
 // 地址：0xc051be7c
 // 组件：Linux

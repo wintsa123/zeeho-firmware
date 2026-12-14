@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：拒绝指定 CID 的 L2CAP 连接：规范化原因码码，写入原因字段、置状态 0x10 并触发信令发送。
 // 名称：l2cap_decline_connection
 // 地址：0x61140
 // 组件：libbt-ipc.so

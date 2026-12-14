@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、av_freep 的调用。
+// 功能：实现 av_frame_move_ref：复制、移动或整理数据；调用 memcpy、memset、av_freep、av_frame_set_best_effort_timestamp、av_frame_set_pkt_duration，根据条件分支处理，读写参数对象字段。
 // 名称：av_frame_move_ref
 // 地址：0x20b38
 // 组件：libavutil.so.54.15.100

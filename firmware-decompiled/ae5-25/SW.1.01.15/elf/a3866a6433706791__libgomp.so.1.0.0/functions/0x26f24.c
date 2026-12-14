@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、fopen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 free、sprintf、fopen、__getdelim、memset，使用字符串 "core"，并访问全局量 DAT_00042494，根据条件分支处理。
 // 名称：FUN_00026f24
 // 地址：0x26f24
 // 组件：libgomp.so.1.0.0

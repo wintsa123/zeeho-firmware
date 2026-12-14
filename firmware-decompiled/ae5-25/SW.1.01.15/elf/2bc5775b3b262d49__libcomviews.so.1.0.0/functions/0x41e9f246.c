@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SpDisLabel::setIcon、SpBackgroundImage::setPixmap 的调用。
+// 功能：加载动画逐帧刷新：切换图标与背景图并让帧计数在 1..10 间循环。
 // 名称：lightSlot
 // 地址：0x41e9f246
 // 组件：libcomviews.so.1.0.0

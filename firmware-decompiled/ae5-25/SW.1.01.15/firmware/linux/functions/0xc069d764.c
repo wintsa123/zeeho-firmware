@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec_minmax 的调用。
+// 功能：处理 IPv6 接口 mtu sysctl 的写入：通过 proc_dointvec_minmax 按设备 MTU 上下界校验新值后写回配置项。
 // 名称：addrconf_sysctl_mtu
 // 地址：0xc069d764
 // 组件：Linux

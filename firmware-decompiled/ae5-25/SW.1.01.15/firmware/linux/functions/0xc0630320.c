@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neigh_flush_dev、SBORROW4 的调用。
+// 功能：处理设备 ifdown：先调用 neigh_flush_dev 清理普通邻居，再遍历 proxy neighbour 哈希链删除绑定该设备的代理项，清空其队列并释放引用。
 // 名称：neigh_ifdown
 // 地址：0xc0630320
 // 组件：Linux

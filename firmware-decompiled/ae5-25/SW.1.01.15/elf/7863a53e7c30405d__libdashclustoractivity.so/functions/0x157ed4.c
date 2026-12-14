@@ -1,4 +1,4 @@
-// 功能：功能未能确认；无线设备 ReInit 中可见请求重绘，间接调用目标待核。
+// 功能：Wi-Fi 设备页刷新：获取 WifiControl 实例、连接信号、清空列表与缓存字符串，按当前 Wi-Fi 状态刷新保存网络列表并重绘。
 // 名称：ReInit
 // 地址：0x157ed4
 // 组件：libdashclustoractivity.so

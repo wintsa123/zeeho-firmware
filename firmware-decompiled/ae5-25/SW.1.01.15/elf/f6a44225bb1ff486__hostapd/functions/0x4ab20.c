@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put_u8、nlmsg_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000337a0、mode、FUN_0004a0bc、nla_put_u8、FUN_00057eb4，使用字符串 "Disable"，并访问全局量 LAB_0004ac12，根据条件分支处理。
 // 名称：FUN_0004ab20
 // 地址：0x4ab20
 // 组件：hostapd

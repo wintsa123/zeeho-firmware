@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_CTX_has_client_custom_ext、ERR_put_error 的调用。
+// 功能：实现 SSL_CTX_set_ct_validation_callback：设置、写入或发送数据；调用 SSL_CTX_has_client_custom_ext、ERR_put_error，使用字符串 "ssl/ssl_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：SSL_CTX_set_ct_validation_callback
 // 地址：0x36edc
 // 组件：libssl.so.1.1

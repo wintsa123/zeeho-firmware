@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、kfree_skb 的调用。
+// 功能：unix 流 sendpage：持锁检查对端，分配 skb、附加 page frag 并排队到对端接收队列。
 // 名称：unix_stream_sendpage
 // 地址：0xc06959ec
 // 组件：Linux

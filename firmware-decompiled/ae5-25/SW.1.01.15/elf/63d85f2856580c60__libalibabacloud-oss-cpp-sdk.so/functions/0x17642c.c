@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Sp_ebo_helper 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _Sp_ebo_helper。
 // 名称：FUN_0017642c
 // 地址：0x17642c
 // 组件：libalibabacloud-oss-cpp-sdk.so

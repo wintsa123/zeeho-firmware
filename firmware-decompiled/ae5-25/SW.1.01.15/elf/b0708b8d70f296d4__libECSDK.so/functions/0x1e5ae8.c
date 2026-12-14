@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_VERIFY_PARAM_free、X509_policy_tree_free 的调用。
+// 功能：实现 X509_STORE_CTX_cleanup：清理、释放相关资源或注销对象；调用 X509_VERIFY_PARAM_free、X509_policy_tree_free、sk_pop_free、CRYPTO_free_ex_data，根据条件分支处理。
 // 名称：X509_STORE_CTX_cleanup
 // 地址：0x1e5ae8
 // 组件：libECSDK.so

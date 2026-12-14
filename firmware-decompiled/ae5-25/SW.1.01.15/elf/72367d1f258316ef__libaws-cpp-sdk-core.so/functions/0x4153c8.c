@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_credentials_provider_acquire 的调用。
+// 功能：分配默认凭证链的回调上下文：记录分配器、provider 引用、回调与用户数据。
 // 名称：FUN_004153c8
 // 地址：0x4153c8
 // 组件：libaws-cpp-sdk-core.so

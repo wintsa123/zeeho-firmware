@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strcmp 的调用。
+// 功能：实现 gcoOS_LoadLibrary：查询、读取或获取所需数据；调用 strlen、strcmp、gcoOS_Allocate、strcpy、builtin_strncpy，使用字符串 ".so"，并访问全局量 LAB_0003642a，根据条件分支处理。
 // 名称：gcoOS_LoadLibrary
 // 地址：0x363e8
 // 组件：libGAL.so

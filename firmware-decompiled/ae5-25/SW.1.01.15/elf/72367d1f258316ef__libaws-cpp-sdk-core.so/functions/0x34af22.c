@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _List_iterator 的调用。
+// 功能：_List_const_iterator<Array<uchar>>::_M_const_cast：把 const 链表迭代器转换并返回可写 _List_iterator。
 // 名称：_M_const_cast
 // 地址：0x34af22
 // 组件：libaws-cpp-sdk-core.so

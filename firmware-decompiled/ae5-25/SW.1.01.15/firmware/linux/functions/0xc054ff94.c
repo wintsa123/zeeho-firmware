@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用数据同步屏障的操作。
+// 功能：重算倍频器输出速率：从寄存器按 shift/width 提取倍率，倍率为 0 时按 flags 取初值，返回 parent_rate * multiplier
 // 名称：clk_multiplier_recalc_rate
 // 地址：0xc054ff94
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：服务端 Finished 消息：计算并发送本端 Finished 消息校验数据；先检查 param_1 是否为空；主要调用 FUN_00483862；返回计算结果或状态码。
 // 名称：FUN_004d9a50
 // 地址：0x4d9a50
 // 组件：libaws-cpp-sdk-core.so

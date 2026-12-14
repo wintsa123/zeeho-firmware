@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[6] != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020f40、FUN_00020e90、FUN_00060e6e、FUN_00060da8、FUN_00020f7a，使用字符串 "WFD: WFD Session Info: %u descriptors"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000610fe
 // 地址：0x610fe
 // 组件：wpa_supplicant

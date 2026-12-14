@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_gets、__ctype_b_loc 的调用。
+// 功能：实现 OBJ_create_objects：初始化、分配或创建对象并建立所需关联；调用 BIO_gets、__ctype_b_loc、OBJ_create，操作全局量 LAB_001c08f4，根据条件分支处理，包含循环遍历。
 // 名称：OBJ_create_objects
 // 地址：0x1c0838
 // 组件：libECSDK.so

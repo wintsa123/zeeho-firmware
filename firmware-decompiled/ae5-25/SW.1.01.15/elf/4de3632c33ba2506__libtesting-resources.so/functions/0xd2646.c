@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：按元素字节数用 memmove 把 [first,last) 内 TestInfo* 元素按位重定位到目标并返回尾指针。
 // 名称：__relocate_a_1<testing::TestInfo*,testing::TestInfo*>
 // 地址：0xd2646
 // 组件：libtesting-resources.so

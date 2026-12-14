@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、snprintf 的调用。
+// 功能：实现 phydm_h2C_debug：输出日志或调试信息；调用 memset、sscanf、snprintf、H2C_ID、odm_fill_h2c_cmd，使用字符串 "%x"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_h2C_debug
 // 地址：0xd7af6
 // 组件：8821cs.ko

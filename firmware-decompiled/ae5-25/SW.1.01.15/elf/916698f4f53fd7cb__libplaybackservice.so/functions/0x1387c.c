@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parameter::Parameter、Parameter::readInt 的调用。
+// 功能：实现 transform：转换、编码或序列化数据；调用 block、ServerMetaData::transform、operator_new、Parameter::Parameter、Parameter::readInt，使用字符串 "<3>[xxxxxxxxxx][%s %s %s %d] ERR:"，并访问全局量 LAB_00013b6e，按多分支选择处理路径。
 // 名称：transform
 // 地址：0x1387c
 // 组件：libplaybackservice.so

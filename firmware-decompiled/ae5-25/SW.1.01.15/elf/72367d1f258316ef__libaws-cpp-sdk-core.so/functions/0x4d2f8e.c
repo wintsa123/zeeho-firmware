@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 会话恢复：设置配置对象初始会话票据数量；先检查 param_1 是否为空；主要调用 s2n_config_set_session_tickets_onoff；返回计算结果或状态码。
 // 名称：s2n_config_set_initial_ticket_count
 // 地址：0x4d2f8e
 // 组件：libaws-cpp-sdk-core.so

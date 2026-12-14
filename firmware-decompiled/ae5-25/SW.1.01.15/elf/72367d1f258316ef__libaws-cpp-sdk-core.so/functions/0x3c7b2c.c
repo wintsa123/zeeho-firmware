@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 const reference_wrapper<const vector<EndpointParameter>> 源区间复制构造到未初始化存储区。
 // 名称：__uninitialized_copy_a<std::reference_wrapper<std::vector<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>const>const*,std::reference_wrapper<std::vector<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>const>*,std::reference_wrapper<std::vector<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>const>>
 // 地址：0x3c7b2c
 // 组件：libaws-cpp-sdk-core.so

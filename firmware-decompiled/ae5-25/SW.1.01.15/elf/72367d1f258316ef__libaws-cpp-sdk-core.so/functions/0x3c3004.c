@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：计算 pair<string,shared_ptr<Hash>> 向量两个迭代器间的元素距离：取 base 指针相减并除以元素大小得到差值。
 // 名称：operator-
 // 地址：0x3c3004
 // 组件：libaws-cpp-sdk-core.so

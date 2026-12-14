@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、VectorAdd 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00094850、FUN_00098dc0、VectorShiftRight、VectorAdd，操作全局量 DAT_000c4830，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00094ef4
 // 地址：0x94ef4
 // 组件：libgfortran.so.5.0.0

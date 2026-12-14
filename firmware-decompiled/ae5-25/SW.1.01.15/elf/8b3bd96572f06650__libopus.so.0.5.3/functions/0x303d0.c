@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 *param_1 与掩码 8 按位与的结果是否为零。
+// 功能：实现 opus_packet_get_samples_per_frame：查询、读取或获取所需数据；根据条件分支处理，使用常量 0x51eb851f，返回处理结果。
 // 名称：opus_packet_get_samples_per_frame
 // 地址：0x303d0
 // 组件：libopus.so.0.5.3

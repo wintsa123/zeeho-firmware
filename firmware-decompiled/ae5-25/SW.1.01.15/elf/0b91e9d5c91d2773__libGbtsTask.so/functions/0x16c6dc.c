@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpDataInsertAvctpHeader、CsrBtAvrcpDataInsertAvcCommonHeader 的调用。
+// 功能：实现 CsrBtAvrcpDataVendorDataInsert：设置、写入或发送数据；调用 CsrBtAvrcpDataInsertAvctpHeader、CsrBtAvrcpDataInsertAvcCommonHeader、__stack_chk_fail、CsrBtAvrcpDataInsertAvcVendorHeader，根据条件分支处理。
 // 名称：CsrBtAvrcpDataVendorDataInsert
 // 地址：0x16c6dc
 // 组件：libGbtsTask.so

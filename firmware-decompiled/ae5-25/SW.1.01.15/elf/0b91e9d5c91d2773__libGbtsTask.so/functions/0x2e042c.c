@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattReadByUuidReq_struct、CsrBtGattNewReqHandler 的调用。
+// 功能：实现 CsrBtGattReadByUuidPrivateHandler：查询、读取或获取所需数据；调用 memset、CsrBtGattReadByUuidReq_struct、CsrBtGattNewReqHandler、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtGattReadByUuidPrivateHandler
 // 地址：0x2e042c
 // 组件：libGbtsTask.so

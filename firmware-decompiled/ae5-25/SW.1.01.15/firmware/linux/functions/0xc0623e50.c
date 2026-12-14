@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netdev_stats_to_stats64、__memzero 的调用。
+// 功能：获取网络设备统计：若驱动实现 ndo_get_stats64 则调用填充到 storage；否则调用旧式 ndo_get_stats 并用 netdev_stats_to_stats64 转换；返回 stats 指针。
 // 名称：dev_get_stats
 // 地址：0xc0623e50
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_update_iface_status、rtw_get_wps_ie 的调用。
+// 功能：实现 rtw_indicate_disconnect：清理、释放相关资源或注销对象；调用 rtw_mi_update_iface_status、rtw_get_wps_ie、rtw_get_wps_attr、rtw_os_indicate_disconnect、rtw_set_ips_deny，操作全局量 LAB_00027ba0，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_indicate_disconnect
 // 地址：0x27b06
 // 组件：8733bs.ko

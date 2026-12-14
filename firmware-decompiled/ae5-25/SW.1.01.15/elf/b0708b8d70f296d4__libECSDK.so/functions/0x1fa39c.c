@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、memcpy 的调用。
+// 功能：实现 SHA512_Update：设置、写入或发送数据；调用 CARRY4、FUN_001f6548、memcpy，操作全局量 LAB_001fa44e、LAB_001fa412，根据条件分支处理，包含循环遍历。
 // 名称：SHA512_Update
 // 地址：0x1fa39c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_M_erase 的调用。
+// 功能：从 JsonObject 的红黑树删除指定节点并重新平衡：处理单/双孩子分支，回收节点并更新根节点与节点计数。
 // 名称：_M_erase
 // 地址：0x3eb014
 // 组件：libaws-cpp-sdk-core.so

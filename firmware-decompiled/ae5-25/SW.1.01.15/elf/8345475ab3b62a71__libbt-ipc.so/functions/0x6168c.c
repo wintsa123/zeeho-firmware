@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_read_16、big_endian_store_16 的调用。
+// 功能：向 SDP 数据元素缓冲区追加指定类型和数值的数值型元素（按值大小选择紧凑编码）。
 // 名称：de_add_number
 // 地址：0x6168c
 // 组件：libbt-ipc.so

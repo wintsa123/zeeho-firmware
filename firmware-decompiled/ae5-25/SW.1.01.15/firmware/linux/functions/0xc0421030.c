@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化 tasklet_struct：设置 func/data 回调，清零 state 与 next 指针。
 // 名称：tasklet_init
 // 地址：0xc0421030
 // 组件：Linux

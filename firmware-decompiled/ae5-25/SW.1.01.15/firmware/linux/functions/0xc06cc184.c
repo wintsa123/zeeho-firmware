@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、rtnl_unlock 的调用。
+// 功能：默认设备退出处理：持 rtnl_lock 遍历该 net 的设备链表，跳过带 rtnl_link_ops 或处于 netns_local 状态的设备；对剩余设备生成 dev<ifindex> 名字(与 init_net 冲突时改用 dev%d 模板)，调用 dev_change_net_namespace 把设备迁到 init_net(DAT_c082e2c8)；迁移失败 printk 错误并 software_udf；遍历完 rtnl_unlock 返回。
 // 名称：default_device_exit
 // 地址：0xc06cc184
 // 组件：Linux

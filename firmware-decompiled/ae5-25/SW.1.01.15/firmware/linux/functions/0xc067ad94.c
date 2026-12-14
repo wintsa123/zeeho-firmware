@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__local_bh_enable_ip 的调用。
+// 功能：注销 inet 协议开关：永久协议（INET_PROTOSW_PERMANENT）打印警告并返回，否则将节点从协议链表摘除并调用 synchronize_net 等待网络路径退出使用。
 // 名称：inet_unregister_protosw
 // 地址：0xc067ad94
 // 组件：Linux

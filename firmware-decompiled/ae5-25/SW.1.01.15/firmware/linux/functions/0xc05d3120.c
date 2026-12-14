@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的探测路径（usb_gadget_probe_driver），调用 mutex_lock、mutex_unlock、udc_bind_to_driver。
+// 功能：探测并绑定 Gadget 驱动：校验 driver 参数，持全局锁按可选 UDC 名匹配空闲 UDC，调用 udc_bind_to_driver 启动绑定并记录驱动。
 // 名称：usb_gadget_probe_driver
 // 地址：0xc05d3120
 // 组件：Linux

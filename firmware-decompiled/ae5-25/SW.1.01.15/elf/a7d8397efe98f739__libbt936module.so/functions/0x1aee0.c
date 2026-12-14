@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：控制音频播放：DFU 期间拒绝，否则发送播放 AT 命令。
 // 名称：play
 // 地址：0x1aee0
 // 组件：libbt936module.so

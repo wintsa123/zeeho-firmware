@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0x40。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f57e40、FUN_00f58088、FUN_00f19ce4，使用字符串 "## ERROR: unsupported match method: 0x%02x "，根据条件分支处理，返回处理结果。
 // 名称：FUN_00f569bc
 // 地址：0xf569bc
 // 组件：U-Boot

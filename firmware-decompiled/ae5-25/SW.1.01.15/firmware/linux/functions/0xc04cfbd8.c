@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、configfs_make_dirent 的调用。
+// 功能：为 configfs 普通属性创建文件条目：写锁保护父目录，调用 configfs_make_dirent 建立 dirent 并绑定属性操作。
 // 名称：configfs_create_file
 // 地址：0xc04cfbd8
 // 组件：Linux

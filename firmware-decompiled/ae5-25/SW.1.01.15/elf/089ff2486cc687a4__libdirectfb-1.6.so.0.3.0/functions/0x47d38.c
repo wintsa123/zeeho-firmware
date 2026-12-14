@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：实现 dfb_font_decode_text：解析输入并执行相应处理流程；操作全局量 DAT_0009d09c、LAB_00047ec6，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dfb_font_decode_text
 // 地址：0x47d38
 // 组件：libdirectfb-1.6.so.0.3.0

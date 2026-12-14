@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cnv_to_sdio_bus_offset_87xx 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 cnv_to_sdio_bus_offset_87xx，使用字符串 "[ERR]sdio indirect CMD53 read "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000c3380
 // 地址：0xc3380
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、get_global_config 的调用。
+// 功能：AVRCP 控制器状态机切换：初始化和注册服务、更新 profile 状态、启停连接器，并在断开时清理 browsing/coverart 子模块。
 // 名称：avrcp_ct_set_state
 // 地址：0x47e18
 // 组件：libbt-ipc.so

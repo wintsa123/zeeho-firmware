@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc、shared_ptr 的调用。
+// 功能：用 Aws 分配器分配并构造 NoopTracerProvider，把 NoopTracer 的 unique_ptr 参数转换为 shared_ptr 后转发给构造函数。
 // 名称：New<smithy::components::tracing::NoopTracerProvider,std::unique_ptr<smithy::components::tracing::NoopTracer,Aws::Deleter<smithy::components::tracing::NoopTracer>>>
 // 地址：0x3b83fe
 // 组件：libaws-cpp-sdk-core.so

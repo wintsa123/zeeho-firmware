@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate_map、_M_deallocate_map 的调用。
+// 功能：deque<DirectoryEntry>::_M_reallocate_map：分配更大的节点指针数组，把原节点指针复制到中间位置，释放旧数组并更新 start/finish。
 // 名称：_M_reallocate_map
 // 地址：0x345a84
 // 组件：libaws-cpp-sdk-core.so

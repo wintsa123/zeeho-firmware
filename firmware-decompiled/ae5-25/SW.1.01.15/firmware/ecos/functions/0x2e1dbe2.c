@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 puVar8 偏移 7 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_ram_02e6869e、FUN_ram_02e21544、FUN_ram_02e21362、FUN_ram_02e215b6，使用字符串 "Error! %s failed due to NULL psi-monitor inst…"，并访问全局量 DAT_ram_02eab074，根据条件分支处理。
 // 名称：FUN_ram_02e1dbe2
 // 地址：0x2e1dbe2
 // 组件：eCos

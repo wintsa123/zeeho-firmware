@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime 的调用。
+// 功能：实现 systemTime：处理相关业务逻辑；调用 clock_gettime，操作全局量 DAT_0002092c，返回处理结果。
 // 名称：systemTime
 // 地址：0x1d70c
 // 组件：libutils.so

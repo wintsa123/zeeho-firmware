@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：编码流 DATA 帧：要求流处于 OPEN 或 HALF_CLOSED_LOCAL 且窗口大于 256 字节，取队首输入流调用帧编码器按流窗口和连接窗口发送；发送 END_STREAM 时弹出写项并转入 CLOSED 或 HALF_CLOSED_LOCAL，编码失败或窗口错误时发送 RST/关闭连接
 // 名称：aws_h2_stream_encode_data_frame
 // 地址：0x442264
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cpufreq_driver_target、printk 的调用。
+// 功能：cpufreq 通用挂起回调：若 policy 配置了 suspend_freq，则调用 __cpufreq_driver_target 切换到该频率。
 // 名称：cpufreq_generic_suspend
 // 地址：0xc05f1ef0
 // 组件：Linux

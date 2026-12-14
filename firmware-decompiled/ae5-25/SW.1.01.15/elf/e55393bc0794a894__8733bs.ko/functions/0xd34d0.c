@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_pause_func 的调用。
+// 功能：实现 odm_pause_dig：处理相关业务逻辑；调用 printk、phydm_pause_func，使用字符串 "%s%sRTW: [PHYDM] Wrong type "，并访问全局量 LAB_000d353a，根据条件分支处理。
 // 名称：odm_pause_dig
 // 地址：0xd34d0
 // 组件：8733bs.ko

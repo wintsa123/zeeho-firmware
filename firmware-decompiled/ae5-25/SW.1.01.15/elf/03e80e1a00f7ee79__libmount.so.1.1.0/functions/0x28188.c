@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 builtin_strncpy、__assert_fail、mnt_fs_get_fstype、mnt_context_is_nohelpers、strchr，使用字符串 "/sbin:/sbin/fs.d:/sbin/fs"，并访问全局量 LAB_000282aa，根据条件分支处理。
 // 名称：FUN_00028188
 // 地址：0x28188
 // 组件：libmount.so.1.1.0

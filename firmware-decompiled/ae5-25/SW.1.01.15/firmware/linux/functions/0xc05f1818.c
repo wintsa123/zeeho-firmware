@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_freq_transition_begin、cpufreq_freq_transition_end 的调用。
+// 功能：处理频率失步：构造旧/新频率对，依次触发 transition_begin 与 transition_end 通知修正驱动记录。
 // 名称：cpufreq_out_of_sync
 // 地址：0xc05f1818
 // 组件：Linux

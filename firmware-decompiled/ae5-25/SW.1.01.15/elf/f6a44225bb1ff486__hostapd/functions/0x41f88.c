@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、unlink 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00032478、close、FUN_0003f4be、unlink、free，使用字符串 "Control interface directory not empty - leavi…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00041f88
 // 地址：0x41f88
 // 组件：hostapd

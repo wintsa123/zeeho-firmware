@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：启动动画动作：+0x20 处动作存在且 isRunning() 返回 0 时，调用动作虚表 +0x3c 的 start(param_1)。
 // 名称：start
 // 地址：0x41fa594c
 // 组件：libappframework.so.1.0.0

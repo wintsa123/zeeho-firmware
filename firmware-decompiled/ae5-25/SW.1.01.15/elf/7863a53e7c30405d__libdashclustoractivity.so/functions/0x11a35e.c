@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList、PhoneBookListModel::addPhoneBookList 的调用。
+// 功能：FirstBaseWidget::SetCallBook：把传入的蓝牙电话簿记录列表拷贝一份后交给内部 PhoneBookListModel（this+0x78）写入。
 // 名称：SetCallBook
 // 地址：0x11a35e
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 double 毫秒 duration 做 duration_cast 到秒：从 __cast 取回 double 秒值并构造结果 duration。
 // 名称：duration_cast<std::chrono::duration<double,std::ratio<1ll,1ll>>,long_long,std::ratio<1ll,1000000000ll>>
 // 地址：0x3418aa
 // 组件：libaws-cpp-sdk-core.so

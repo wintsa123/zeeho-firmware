@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：删除函数实例项：持锁将 config_item 从 gadget 的函数链表摘除，解锁后 config_item_put 释放引用。
 // 名称：function_drop
 // 地址：0xc05d1198
 // 组件：Linux

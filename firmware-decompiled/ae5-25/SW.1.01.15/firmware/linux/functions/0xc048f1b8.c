@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、bitmap_find_next_zero_area_off 的调用。
+// 功能：从 CMA 区域分配连续内存：校验对齐与大小，互斥锁下用 bitmap_find_next_zero_area 查空闲区间，alloc_contig_range/gcma_alloc_contig 迁移占用并置位；失败打印信息
 // 名称：cma_alloc
 // 地址：0xc048f1b8
 // 组件：Linux

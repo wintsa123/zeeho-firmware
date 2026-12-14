@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __scsi_scan_target 的调用。
+// 功能：扫描指定 SCSI channel 下的 target 范围。
 // 名称：scsi_scan_channel
 // 地址：0xc059c968
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::IImageProvider_Requestor::RenderTo 的调用。
+// 功能：实现 ImageProvider_RenderTo：处理相关业务逻辑；调用 DirectFB::IImageProvider_Requestor::RenderTo，操作全局量 PTR_Dispose_000bde8c。
 // 名称：ImageProvider_RenderTo
 // 地址：0x6c314
 // 组件：libdirectfb-1.6.so.0.3.0

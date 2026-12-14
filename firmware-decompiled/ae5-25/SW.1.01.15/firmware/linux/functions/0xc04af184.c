@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：生成命名空间显示名：调用 ns_ops->get(param_3) 取得 ns，失败返回 -ENOENT；成功用 snprintf 输出 "%s:[%u]"(类型名+ns->inum，inum 取 offset+8)，再调 ns_ops->put 释放引用，返回字符串长度。
 // 名称：ns_get_name
 // 地址：0xc04af184
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、audio_track_impl_stop 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0001e62c、get_log_level、__android_log_print、pthread_mutex_lock、audio_track_impl_stop，使用字符串 "%s new audio rate %d, channel %d bit %d "，并访问全局量 DAT_00088cf8，根据条件分支处理。
 // 名称：FUN_00037960
 // 地址：0x37960
 // 组件：gocsdk

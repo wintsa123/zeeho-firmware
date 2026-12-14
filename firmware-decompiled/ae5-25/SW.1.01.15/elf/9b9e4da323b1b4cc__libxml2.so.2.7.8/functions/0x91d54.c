@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserInputBufferCreateIO、xmlTextReaderSetup 的调用。
+// 功能：实现 xmlReaderNewIO：初始化、分配或创建对象并建立所需关联；调用 xmlParserInputBufferCreateIO、xmlTextReaderSetup，根据条件分支处理。
 // 名称：xmlReaderNewIO
 // 地址：0x91d54
 // 组件：libxml2.so.2.7.8

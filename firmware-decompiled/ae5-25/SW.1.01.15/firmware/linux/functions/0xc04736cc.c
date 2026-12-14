@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cap_vm_enough_memory、__vm_enough_memory 的调用。
+// 功能：shmem 内存记账：分配前检查 vm_enough_memory 与配额，更新 sb_info 已用页数。
 // 名称：shmem_charge
 // 地址：0xc04736cc
 // 组件：Linux

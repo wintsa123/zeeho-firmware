@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、strcmp 的调用。
+// 功能：按名称与 revision 查找已注册 xt match：持协议族锁遍历 match 链表，strcmp 匹配名称且 rev 字段（+0x25）相等后 try_module_get，成功返回 match 指针，否则继续查找并最终返回 -ENOENT。
 // 名称：xt_find_match
 // 地址：0xc064d500
 // 组件：Linux

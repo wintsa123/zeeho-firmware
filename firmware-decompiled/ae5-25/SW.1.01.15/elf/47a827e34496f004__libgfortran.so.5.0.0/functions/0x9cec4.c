@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_init、pthread_create 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 block、FUN_0002298c、FUN_0009cbf4、pthread_mutex_init、pthread_mutex_lock，操作全局量 LAB_0009cc28_1，读写参数对象字段。
 // 名称：FUN_0009cec4
 // 地址：0x9cec4
 // 组件：libgfortran.so.5.0.0

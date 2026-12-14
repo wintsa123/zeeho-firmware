@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、BN_set_word 的调用。
+// 功能：实现 ec_GFp_simple_dbl：处理相关业务逻辑；调用 EC_POINT_is_at_infinity、BN_set_word、BN_CTX_new、BN_CTX_start、BN_CTX_get，操作全局量 LAB_00232d16，根据条件分支处理，读写参数对象字段。
 // 名称：ec_GFp_simple_dbl
 // 地址：0x232c8c
 // 组件：libECSDK.so

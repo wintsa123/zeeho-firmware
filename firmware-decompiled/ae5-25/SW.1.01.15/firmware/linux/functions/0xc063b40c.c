@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_trylock、speed_show_part_0 的调用。
+// 功能：sysfs 读取物理端口 ID phys_port_id：rtnl 锁保护下注册状态小于 2 时调用 dev_get_phys_port_id 获取定长 ID 并以 %*phN 输出十六进制串，否则返回 -EINVAL。
 // 名称：phys_port_id_show
 // 地址：0xc063b40c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取并返回全局上下文切换计数 nr_context_switches（两个 32 位字拼成 64 位返回），无副作用。
 // 名称：nr_context_switches
 // 地址：0xc0434568
 // 组件：Linux

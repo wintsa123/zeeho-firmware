@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、sysfs_add_file_mode_ns 的调用。
+// 功能：创建 sysfs 二进制属性文件：对 kobj、attr 及 kobj->sd 做非空断言（失败 software_udf），调用 sysfs_add_file_mode_ns(kobj->sd, attr, 1, attr->mode, NULL) 以二进制属性类型注册；返回值被忽略。
 // 名称：sysfs_create_bin_file
 // 地址：0xc04cea74
 // 组件：Linux

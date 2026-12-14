@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 rtw_mp_rx：处理相关业务逻辑；调用 CARRY4、arm_copy_from_user、strncmp、_rtw_memset、SetPacketRx，使用字符串 "stop"，按多分支选择处理路径，包含循环遍历。
 // 名称：rtw_mp_rx
 // 地址：0x904c4
 // 组件：8821cs.ko

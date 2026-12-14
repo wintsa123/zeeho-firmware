@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001f6f44。
+// 功能：实现 CompressionTypeInfo[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::InputFormat::CompressionTypeInfo_abi_cxx11_、FUN_001f6f44，返回处理结果。
 // 名称：CompressionTypeInfo[abi:cxx11]
 // 地址：0x1f7370
 // 组件：libalibabacloud-oss-cpp-sdk.so

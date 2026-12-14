@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtl8821cs_update_himr 的调用。
+// 功能：实现 rtl8821cs_update_interrupt_mask：设置、写入或发送数据；调用 rtl8821cs_update_himr，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8821cs_update_interrupt_mask
 // 地址：0xb64b0
 // 组件：8821cs.ko

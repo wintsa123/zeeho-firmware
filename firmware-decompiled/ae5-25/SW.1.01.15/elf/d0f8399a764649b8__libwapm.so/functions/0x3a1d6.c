@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、WebRtcSpl_MemSetW16 的调用。
+// 功能：实现 InitializeHandle：中止执行流程或报告断言失败；调用 webrtc::HighPassFilterImpl::InitializeHandle、__assert_fail、InitializeFilter、WebRtcSpl_MemSetW16，使用字符串 "hpf != NULL"，并访问全局量 DAT_00048630，根据条件分支处理。
 // 名称：InitializeHandle
 // 地址：0x3a1d6
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、disableIRQinterrupts 的调用。
+// 功能：逐个调用 IRQ action 链的处理函数，统计返回值与是否需要唤醒线程，处理期间开中断时打印调试告警
 // 名称：__handle_irq_event_percpu
 // 地址：0xc043ed80
 // 组件：Linux

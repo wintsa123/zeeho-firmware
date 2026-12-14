@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：为新任务初始化延迟统计结构：从 task_delay_info 缓存分配对象并挂到 task->delays（+0x448）。
 // 名称：__delayacct_tsk_init
 // 地址：0xc045d7c8
 // 组件：Linux

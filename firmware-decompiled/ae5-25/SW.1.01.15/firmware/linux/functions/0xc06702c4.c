@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：检查并标记应用受限：当未确认数据少于应用写入量或接收窗口紧张时，按队列字节与 snd_una 差值设置 lsndtime/app-limited 时间戳。
 // 名称：tcp_rate_check_app_limited
 // 地址：0xc06702c4
 // 组件：Linux

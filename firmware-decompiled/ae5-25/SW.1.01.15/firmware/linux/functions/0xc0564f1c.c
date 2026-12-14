@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的恢复路径（uart_resume_port），调用 mutex_lock、device_find_child、irq_set_irq_wake。
+// 功能：恢复串口：加锁恢复设备与 IRQ 唤醒，判断是否为控制台端口并启动控制台，重新应用 termios 或执行 startup。
 // 名称：uart_resume_port
 // 地址：0xc0564f1c
 // 组件：Linux

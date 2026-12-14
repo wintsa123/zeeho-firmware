@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、__nlmsg_put 的调用。
+// 功能：构造并发送 xfrm 报告 netlink 消息：分配 skb、填头部和属性，失败时释放。
 // 名称：xfrm_send_report
 // 地址：0xc0692e54
 // 组件：Linux

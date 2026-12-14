@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECStateMachineWorkItem::ECStateMachineWorkItem、OALWorkQueue::queueWork 的调用。
+// 功能：实现 switchTo：处理相关业务逻辑；调用 ECStateMachine::switchTo、operator_new、ECStateMachineWorkItem::ECStateMachineWorkItem、std::shared_ptr<OALWorkItem>::shared_ptr<ECStateMachineWorkItem,void>、OALWorkQueue::queueWork，返回处理结果。
 // 名称：switchTo
 // 地址：0x52f8e
 // 组件：libECSink.so

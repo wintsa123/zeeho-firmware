@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：清理 serio 驱动状态：持 drv_mutex 锁，若已绑定驱动且提供 cleanup 回调则调用，然后解锁。
 // 名称：serio_cleanup
 // 地址：0xc05e34fc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：QtPrivate::QMetaTypeFunctionHelper<QList<int>,true>::Construct：源为空时写入 QListData::shared_null，否则调用 QList<int>::QList 从源拷贝构造。
 // 名称：Construct
 // 地址：0x41fee820
 // 组件：libcomwidgets.so.1.0.0

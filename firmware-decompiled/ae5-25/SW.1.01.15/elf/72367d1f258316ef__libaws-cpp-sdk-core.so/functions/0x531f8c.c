@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nClientHello 获取 SNI 长度；入参 param_1、param_2，主要调用 FUN_0053026c、FUN_00481ea4、FUN_0051fa00、FUN_004fbab4，并写入 p1+0x10 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_client_hello_get_server_name_length
 // 地址：0x531f8c
 // 组件：libaws-cpp-sdk-core.so

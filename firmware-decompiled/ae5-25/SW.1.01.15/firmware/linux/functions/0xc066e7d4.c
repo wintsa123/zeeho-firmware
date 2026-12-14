@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put 的调用。
+// 功能：清理套接字拥塞控制：调用当前 ca 的 release 回调，module_put 释放模块引用并清除标志。
 // 名称：tcp_cleanup_congestion_control
 // 地址：0xc066e7d4
 // 组件：Linux

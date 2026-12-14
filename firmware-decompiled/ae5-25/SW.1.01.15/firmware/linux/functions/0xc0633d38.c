@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、netlink_rcv_skb 的调用。
+// 功能：rtnetlink 套接字的接收处理：获取 RTNL 锁后调用 netlink_rcv_skb 逐条分派消息到 rtnetlink_rcv_msg，随后执行 netdev_run_todo。
 // 名称：rtnetlink_rcv
 // 地址：0xc0633d38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::QColor、QString::QString 的调用。
+// 功能：蓝牙电话页删除设备状态样式：设置红色/白色前景色和字体并调用 MakeFont。
 // 名称：SetTitleStateDeleteDeviceStyle
 // 地址：0x150b40
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_visited、_M_opcode 的调用。
+// 功能：实现 _M_dfs：处理相关业务逻辑；调用 _M_visited、_M_opcode、_M_handle_alternative、_M_handle_repeat、_M_handle_backref，按多分支选择处理路径。
 // 名称：_M_dfs
 // 地址：0x23434c
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExtensionSet::AddDouble、operator_new__ 的调用。
+// 功能：实现 AddDouble：构造异常对象并抛出异常；调用 google::protobuf::internal::GeneratedMessageReflection::AddDouble、FUN_00083f14、FUN_00084040、ExtensionSet::AddDouble、__cxa_throw_bad_array_new_length，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：AddDouble
 // 地址：0x86624
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset 的调用。
+// 功能：返回 CLOCK_REALTIME 的 ktime 值，直接以偏移参数 0 转调 ktime_get_with_offset。
 // 名称：ktime_get_real
 // 地址：0xc044d780
 // 组件：Linux

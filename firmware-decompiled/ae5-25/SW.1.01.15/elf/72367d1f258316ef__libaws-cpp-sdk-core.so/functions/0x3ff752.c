@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios::eof、std::ios::operator_cast_to_bool 的调用。
+// 功能：读取流状态：根据 std::istream 的 eof/bad 标志与当前状态填充 aws_stream_status（is_end_of_stream/is_valid）。
 // 名称：GetStatusImpl
 // 地址：0x3ff752
 // 组件：libaws-cpp-sdk-core.so

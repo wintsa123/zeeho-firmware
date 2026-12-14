@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x564 处的操作。
+// 功能：设置连接的客户端认证类型
 // 名称：s2n_connection_set_client_auth_type
 // 地址：0x4a0c78
 // 组件：libaws-cpp-sdk-core.so

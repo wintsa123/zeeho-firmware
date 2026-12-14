@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFreePattern、xmlDictFree 的调用。
+// 功能：实现 xmlFreePattern：清理、释放相关资源或注销对象；调用 FUN_000a18c0、xmlDictFree、SUB168，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlFreePattern
 // 地址：0xa1c5a
 // 组件：libxml2.so.2.7.8

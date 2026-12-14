@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：QHash<AudioOutChannel,float>::duplicateNode：复制哈希节点，清空 next 指针并复制 hash 值、键与 float 值。
 // 名称：duplicateNode
 // 地址：0x8f6f8
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、printk 的调用。
+// 功能：解析 mitigations= 启动参数：off、auto、auto,nosmt 分别写入全局缓解级别 0/1/2，其他取值打印警告。
 // 名称：mitigations_parse_cmdline
 // 地址：0xc07e258a
 // 组件：Linux

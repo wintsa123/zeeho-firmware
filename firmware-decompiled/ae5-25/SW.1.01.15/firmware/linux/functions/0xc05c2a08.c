@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的禁用路径（usb_disable_endpoint），调用 usb_hcd_flush_endpoint、usb_hcd_disable_endpoint。
+// 功能：禁用指定端点：按方向清零端点数组指针、调用 usb_hcd_flush_endpoint 冲刷队列，disable_hcd 为真时再调用 usb_hcd_disable_endpoint。
 // 名称：usb_disable_endpoint
 // 地址：0xc05c2a08
 // 组件：Linux

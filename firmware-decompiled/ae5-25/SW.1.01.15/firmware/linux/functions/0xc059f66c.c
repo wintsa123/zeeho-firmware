@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_normalize_sense、kmem_cache_alloc 的调用。
+// 功能：打印 SCSI sense 信息：能归一化时调用头打印函数，否则把原始 sense 数据按每行 16 字节十六进制转储经 dev_printk 输出。
 // 名称：scsi_log_print_sense
 // 地址：0xc059f66c
 // 组件：Linux

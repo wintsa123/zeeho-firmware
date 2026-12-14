@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算 rt_mutex 持有者的有效优先级：比较 owner 自身优先级与其 pi_waiters 顶部 waiter 优先级，取更高者返回。
 // 名称：rt_mutex_get_effective_prio
 // 地址：0xc043b49c
 // 组件：Linux

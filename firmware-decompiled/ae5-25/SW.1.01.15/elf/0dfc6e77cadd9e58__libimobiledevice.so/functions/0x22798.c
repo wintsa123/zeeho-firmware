@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制字符串并分配存储空间的操作。
+// 功能：实现 debugserver_command_new：初始化、分配或创建对象并建立所需关联；调用 malloc、strdup，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：debugserver_command_new
 // 地址：0x22798
 // 组件：libimobiledevice.so

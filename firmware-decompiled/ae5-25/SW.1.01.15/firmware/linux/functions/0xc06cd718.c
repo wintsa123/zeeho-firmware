@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_common 的调用。
+// 功能：可被 SIGKILL 打断的 completion 等待：调用 wait_for_common(x, 0x7fffffff, 0x82(TASK_KILLABLE))；返回 -ERESTARTSYS(-512)则透传，否则返回0表示完成。
 // 名称：wait_for_completion_killable
 // 地址：0xc06cd718
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_init 的调用。
+// 功能：实现 core_sysdep_mutex_init：执行同步、等待或加解锁操作；调用 malloc、pthread_mutex_init、FUN_0001a44a、free，使用字符串 "create mutex failed "，根据条件分支处理，返回处理结果。
 // 名称：core_sysdep_mutex_init
 // 地址：0x1a578
 // 组件：libaiot.so

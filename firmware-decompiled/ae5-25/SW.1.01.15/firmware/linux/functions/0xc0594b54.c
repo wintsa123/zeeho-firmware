@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul、printk 的调用。
+// 功能：设置 als308 驱动调试打印开关，非法值打印提示。
 // 名称：debugEnable_store
 // 地址：0xc0594b54
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Threading::WriterLockGuard::WriterLockGuard、Auth::GetConfigProfileFilename_abi_cxx11_ 的调用。
+// 功能：ConfigAndCredentialsCacheManager 的 ReloadConfigFile 实现：重新加载共享配置文件中所有 profile 到配置缓存，返回加载状态。
 // 名称：ReloadConfigFile
 // 地址：0x381c9e
 // 组件：libaws-cpp-sdk-core.so

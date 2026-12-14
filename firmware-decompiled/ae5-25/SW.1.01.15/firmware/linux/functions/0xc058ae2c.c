@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：禁用设备 runtime PM：递增 disable_depth，必要时 resume/barrier 并取消挂起操作。
 // 名称：__pm_runtime_disable
 // 地址：0xc058ae2c
 // 组件：Linux

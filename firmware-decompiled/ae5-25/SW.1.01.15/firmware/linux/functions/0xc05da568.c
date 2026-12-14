@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：Android Gadget 配置绑定：遍历全局已启用函数链表，逐个调用函数的 bind_config 回调，失败时打印 android_bind_enabled_functions 并返回错误码。
 // 名称：android_bind_config
 // 地址：0xc05da568
 // 组件：Linux

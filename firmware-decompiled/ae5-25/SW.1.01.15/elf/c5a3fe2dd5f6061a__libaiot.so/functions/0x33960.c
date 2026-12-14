@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_sha256_init、core_sha256_starts 的调用。
+// 功能：实现 core_sha256：处理相关业务逻辑；调用 core_sha256_init、core_sha256_starts、core_sha256_update、core_sha256_finish、core_sha256_free。
 // 名称：core_sha256
 // 地址：0x33960
 // 组件：libaiot.so

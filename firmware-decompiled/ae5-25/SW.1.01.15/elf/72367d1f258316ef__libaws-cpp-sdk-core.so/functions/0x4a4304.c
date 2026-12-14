@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：从连接接收回调读取数据到输入 stuffer，处理 EAGAIN 和 EOF
 // 名称：FUN_004a4304
 // 地址：0x4a4304
 // 组件：libaws-cpp-sdk-core.so

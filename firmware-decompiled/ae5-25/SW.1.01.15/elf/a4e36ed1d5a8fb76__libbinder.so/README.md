@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,064 · 未确认 175 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 1,064 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/lib/libbinder.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · IInterface、\~IInterface。以下功能依据静态注释推断。
+共享库 · asBinder、queryLocalInterface。以下功能依据静态注释推断。
 
-- [0x28da4](functions/0x28da4.c) 构造 IInterface 对象。
-- [0x28db4](functions/0x28db4.c) 构造 IInterface 对象。
-- [0x28dd0](functions/0x28dd0.c) 析构 IInterface 对象。
+- [0x28e4a](functions/0x28e4a.c) 实现 asBinder：处理相关业务逻辑；调用 android::IInterface::asBinder、android::RefBase::incStrong，根据条件分支处理，返回处理结果。
+- [0x28e6c](functions/0x28e6c.c) 实现 asBinder：处理相关业务逻辑；调用 android::IInterface::asBinder、android::RefBase::incStrong，根据条件分支处理，返回处理结果。
+- [0x28e8e](functions/0x28e8e.c) 实现 queryLocalInterface：查询、读取或获取所需数据；调用 android::IBinder::queryLocalInterface，返回处理结果。
 
 ## 调用线索
 

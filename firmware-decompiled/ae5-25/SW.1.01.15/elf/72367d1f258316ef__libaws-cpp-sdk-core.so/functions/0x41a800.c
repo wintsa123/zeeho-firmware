@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_credentials_provider_acquire 的调用。
+// 功能：分配 STS Web Identity 请求上下文（0x60 字节）：calloc 后保存分配器/上游 provider（acquire）/用户回调与上下文，初始化 0x800 响应缓冲和 0x400 请求参数缓冲，失败回收。
 // 名称：FUN_0041a800
 // 地址：0x41a800
 // 组件：libaws-cpp-sdk-core.so

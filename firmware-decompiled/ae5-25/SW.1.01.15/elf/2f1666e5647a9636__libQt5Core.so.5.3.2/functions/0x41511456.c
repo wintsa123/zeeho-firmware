@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toLocal8Bit_helper、strcoll 的调用。
+// 功能：实现 localeAwareCompare_helper：检查条件或比较数据并返回判断结果；调用 QString::localeAwareCompare_helper、toLocal8Bit_helper、strcoll、FUN_414d7bbc、FUN_4150c89e，根据条件分支处理，返回处理结果。
 // 名称：localeAwareCompare_helper
 // 地址：0x41511456
 // 组件：libQt5Core.so.5.3.2

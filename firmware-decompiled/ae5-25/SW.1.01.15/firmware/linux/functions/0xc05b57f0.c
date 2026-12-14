@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_percpu_gfp 的调用。
+// 功能：初始化回环网卡统计：分配 per-CPU 统计结构并挂到 net_device。
 // 名称：loopback_dev_init
 // 地址：0xc05b57f0
 // 组件：Linux

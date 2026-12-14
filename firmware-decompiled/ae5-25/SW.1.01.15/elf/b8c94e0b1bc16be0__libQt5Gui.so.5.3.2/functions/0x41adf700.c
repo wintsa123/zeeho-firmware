@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::applicationName 的调用。
+// 功能：实现 applicationDisplayName：处理相关业务逻辑；调用 QGuiApplication::applicationDisplayName、QCoreApplication::applicationName、FUN_41ad6a76，根据条件分支处理，返回处理结果。
 // 名称：applicationDisplayName
 // 地址：0x41adf700
 // 组件：libQt5Gui.so.5.3.2

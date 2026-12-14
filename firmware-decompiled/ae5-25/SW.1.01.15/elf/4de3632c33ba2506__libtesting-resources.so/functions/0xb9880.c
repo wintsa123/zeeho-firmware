@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：向 ios_base 追加格式标志位并返回旧值。
 // 名称：setf
 // 地址：0xb9880
 // 组件：libtesting-resources.so

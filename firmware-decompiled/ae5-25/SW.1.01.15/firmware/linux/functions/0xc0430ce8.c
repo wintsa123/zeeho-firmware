@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_task_cred_part_0、call_rcu_sched 的调用。
+// 功能：释放凭据引用：递减 cred->usage，归零时清任务关联并通过 call_rcu_sched 调用 put_cred_rcu 延迟释放，异常计数触发陷阱。
 // 名称：__put_cred
 // 地址：0xc0430ce8
 // 组件：Linux

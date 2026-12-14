@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000d624c、FUN_000d6814。
+// 功能：实现 __sanitizer_ptr_cmp：处理相关业务逻辑；调用 FUN_000d624c、FUN_000d6814，操作全局量 DAT_0015ae98，根据条件分支处理。
 // 名称：__sanitizer_ptr_cmp
 // 地址：0xd7f30
 // 组件：libasan.so.5.0.0

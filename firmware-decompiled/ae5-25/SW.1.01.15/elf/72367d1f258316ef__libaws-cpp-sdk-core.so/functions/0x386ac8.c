@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf 的调用。
+// 功能：XMLUtil 的 ToInt 实现：将字符串解析为 int；非数字或越界时返回失败标志。
 // 名称：ToInt
 // 地址：0x386ac8
 // 组件：libaws-cpp-sdk-core.so

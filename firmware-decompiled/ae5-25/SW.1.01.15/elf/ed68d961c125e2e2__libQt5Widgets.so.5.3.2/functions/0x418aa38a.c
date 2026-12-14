@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPalette::QPalette、QWidget::setPalette 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418b6a34、QPalette::QPalette、QWidget::setPalette、FUN_418a9bba、FUN_418b6a78，操作全局量 DAT_41a3a5f8、LAB_418aa3f0，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418aa38a
 // 地址：0x418aa38a
 // 组件：libQt5Widgets.so.5.3.2

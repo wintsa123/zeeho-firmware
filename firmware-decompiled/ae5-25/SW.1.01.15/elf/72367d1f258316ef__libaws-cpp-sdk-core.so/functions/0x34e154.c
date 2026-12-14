@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::reserve 的调用。
+// 功能：UUID 转字符串：构造并预留结果串容量，按 4-2-2-2-6 字节分组调用 FUN_0034dfec 输出十六进制，组间插入连字符，生成 8-4-4-4-12 格式文本。
 // 名称：operator.cast.to.string
 // 地址：0x34e154
 // 组件：libaws-cpp-sdk-core.so

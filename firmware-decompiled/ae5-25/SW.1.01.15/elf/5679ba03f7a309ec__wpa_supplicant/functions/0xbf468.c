@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getsockopt、ioctl 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getsockopt、ioctl，根据条件分支处理，返回处理结果。
 // 名称：FUN_000bf468
 // 地址：0xbf468
 // 组件：wpa_supplicant

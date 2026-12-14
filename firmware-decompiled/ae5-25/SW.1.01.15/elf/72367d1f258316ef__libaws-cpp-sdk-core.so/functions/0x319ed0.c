@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::size、std::__cxx11::string::compare 的调用。
+// 功能：判断区域名是否带 fips- 前缀或 -fips 后缀
 // 名称：IsFipsRegion
 // 地址：0x319ed0
 // 组件：libaws-cpp-sdk-core.so

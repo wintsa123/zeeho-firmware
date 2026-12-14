@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、memmove 的调用。
+// 功能：实现 __insertion_sort<long_long*,__gnu_cxx::__ops::_Iter_less_iter>：复制、移动或整理数据；调用 std::__insertion_sort<long long*, __gnu_cxx::__ops::_Iter_less_iter>、std::__insertion_sort<long_long*,__gnu_cxx::__ops::_Iter_less_iter>、SBORROW4、FUN_0003c148、memmove，根据条件分支处理，包…
 // 名称：__insertion_sort<long_long*,__gnu_cxx::__ops::_Iter_less_iter>
 // 地址：0x3f58a
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_length_error、std::__cxx11::string::_M_append 的调用。
+// 功能：实现 Indent：处理相关业务逻辑；调用 google::protobuf::io::Printer::Indent、std::__throw_length_error、std::__cxx11::string::_M_append，使用字符串 "basic_string::append"，根据条件分支处理，返回处理结果。
 // 名称：Indent
 // 地址：0x94844
 // 组件：libprotobuf.so.8.0.0

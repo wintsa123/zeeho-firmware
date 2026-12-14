@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head、_M_tail 的调用。
+// 功能：把右值元组中保存的 string* 指针与 default_delete<string> 删除器移动赋值到当前 unique_ptr 元组。
 // 名称：_M_assign<std::__cxx11::string*,std::default_delete<std::__cxx11::string>>
 // 地址：0xcfb92
 // 组件：libtesting-resources.so

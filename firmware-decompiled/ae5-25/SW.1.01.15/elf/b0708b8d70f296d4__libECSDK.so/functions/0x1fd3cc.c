@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bn_sqr_comba4、bn_sqr_comba8 的调用。
+// 功能：实现 bn_sqr_recursive：处理相关业务逻辑；调用 bn_sqr_comba4、bn_sqr_comba8、bn_sqr_normal、bn_cmp_words、memset，操作全局量 LAB_001fd424，根据条件分支处理，包含循环遍历。
 // 名称：bn_sqr_recursive
 // 地址：0x1fd3cc
 // 组件：libECSDK.so

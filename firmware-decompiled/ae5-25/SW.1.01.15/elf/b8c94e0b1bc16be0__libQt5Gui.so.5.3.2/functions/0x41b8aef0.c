@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainterPath::isEmpty、QTransform::map 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QPainterPath::isEmpty、FUN_41b88cc2、FUN_41b8ae30、QTransform::map、QPainterPath::boundingRect，操作全局量 LAB_41b8b056、LAB_41b8b3f2，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b8aef0
 // 地址：0x41b8aef0
 // 组件：libQt5Gui.so.5.3.2

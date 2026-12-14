@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QString 的调用。
+// 功能：BaseWidget::appCallprogress：将通话进程的两个 QString 参数引用后，经仪表对象虚表 +0x120 槽转交通话状态信息。
 // 名称：appCallprogress
 // 地址：0x64d82
 // 组件：libcfeasyconnect.so

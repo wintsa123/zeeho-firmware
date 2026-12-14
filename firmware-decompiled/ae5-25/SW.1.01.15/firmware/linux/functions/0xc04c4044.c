@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、HintPreloadData 的调用。
+// 功能：pid_revalidate：/proc/pid dentry 有效性重新验证；带 0x40 标志返回 -EAGAIN，get_pid_task 取到任务后按 task 存活状态更新 inode 的 uid/gid 和 mode，取不到任务返回 0；最后释放 task 引用。
 // 名称：pid_revalidate
 // 地址：0xc04c4044
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ioctl、__errno_location、FUN_00013230、pthread_mutex_lock、pthread_mutex_unlock，使用字符串 "reap_for_handle"，并访问全局量 LAB_00018d6a，按多分支选择处理路径。
 // 名称：FUN_00018c80
 // 地址：0x18c80
 // 组件：libusb-1.0.so.0.1.0

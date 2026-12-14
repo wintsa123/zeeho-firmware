@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：__uninitialized_copy_a 处理 move_iterator<unique_ptr<MonitoringInterface>*> 到未初始化存储的移动构造。
 // 名称：__uninitialized_copy_a<std::move_iterator<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>*>,std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>*,std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>>
 // 地址：0x33bf1a
 // 组件：libaws-cpp-sdk-core.so

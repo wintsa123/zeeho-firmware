@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_request_context_add_boolean 的调用。
+// 功能：向端点解析 RequestContext 添加布尔参数：调用 aws_endpoints_request_context_add_boolean，返回是否成功。
 // 名称：AddBoolean
 // 地址：0x3f3162
 // 组件：libaws-cpp-sdk-core.so

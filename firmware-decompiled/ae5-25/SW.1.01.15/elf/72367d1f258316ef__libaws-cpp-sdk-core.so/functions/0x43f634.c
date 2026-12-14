@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_h2_validate_stream_id 的调用。
+// 功能：创建 PRIORITY 帧：校验流 ID 与依赖流 ID，分配 5 字节负载帧并写入独占位、流依赖与权重
 // 名称：aws_h2_frame_new_priority
 // 地址：0x43f634
 // 组件：libaws-cpp-sdk-core.so

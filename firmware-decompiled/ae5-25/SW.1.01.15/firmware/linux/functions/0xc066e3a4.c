@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar1 - uVar2。
+// 功能：TCP 慢启动：按已确认报文数增加 cwnd，达到 ssthresh 时截断并返回剩余可增长量。
 // 名称：tcp_slow_start
 // 地址：0xc066e3a4
 // 组件：Linux

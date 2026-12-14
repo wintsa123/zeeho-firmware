@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、ecLog 的调用。
+// 功能：构造 0x1400 GPS 信息事件并发送字符串载荷；未初始化返回 -1。
 // 名称：uploadGPSInfo
 // 地址：0x4f844
 // 组件：libECSDKFramework.so

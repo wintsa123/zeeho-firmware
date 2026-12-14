@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16、get_hfp_connection_context_for_sco_handle 的调用。
+// 功能：HFP 私有事件处理器：处理 SCO 音频连接/断开、RFCOMM 连接请求/响应及服务级连接建立事件，管理 HFP 连接上下文、SCO 语音设置和事件上报。
 // 名称：hfp_private_handle_event
 // 地址：0x681dc
 // 组件：libbt-ipc.so

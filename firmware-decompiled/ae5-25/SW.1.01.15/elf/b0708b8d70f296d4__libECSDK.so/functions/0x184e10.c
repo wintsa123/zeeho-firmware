@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 getKeyLogCache[abi:cxx11]：查询、读取或获取所需数据；调用 CarbitECSDK::getKeyLogCache_abi_cxx11_、pthread_mutex_lock、std::__throw_system_error、std::__cxx11::string::_M_assign、_M_pop_front_aux，操作全局量 DAT_0036f014、DAT_0036f034，根据条件分支处理，读写参数对象字段。
 // 名称：getKeyLogCache[abi:cxx11]
 // 地址：0x184e10
 // 组件：libECSDK.so

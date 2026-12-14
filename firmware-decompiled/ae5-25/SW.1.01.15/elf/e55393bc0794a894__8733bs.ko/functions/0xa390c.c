@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_get_current_tx_num、phy_get_capable_tx_num 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 phy_get_current_tx_num、phy_get_capable_tx_num、warn_slowpath_null、phy_get_txpwr_target、__aeabi_idiv，使用字符串 "../sdk/wifi/drivers/rtl8733bs/hal/hal_com_phy…"，并访问全局量 LAB_000a3a50，根据条件分支处理。
 // 名称：FUN_000a390c
 // 地址：0xa390c
 // 组件：8733bs.ko

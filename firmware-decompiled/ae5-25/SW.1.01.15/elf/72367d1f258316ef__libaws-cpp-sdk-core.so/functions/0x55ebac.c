@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：从字节游标读取8字节并转换为大端序 float64，返回是否成功。
 // 名称：aws_byte_cursor_read_float_be64
 // 地址：0x55ebac
 // 组件：libaws-cpp-sdk-core.so

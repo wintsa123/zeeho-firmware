@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach 的调用。
+// 功能：实现 replace：处理相关业务逻辑；调用 QSqlRecord::replace、FUN_00021c44、detach、FUN_00021fa8，根据条件分支处理，返回处理结果。
 // 名称：replace
 // 地址：0x21934
 // 组件：libQt5Sql.so.5.3.2

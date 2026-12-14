@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString 的调用。
+// 功能：QSharedPointer<ImplicitRule> 自定义删除器：析构对象内的两个 QString（+0 与 +0xc）后按 0x18 字节释放对象。
 // 名称：deleter
 // 地址：0x41fa2e66
 // 组件：libappframework.so.1.0.0

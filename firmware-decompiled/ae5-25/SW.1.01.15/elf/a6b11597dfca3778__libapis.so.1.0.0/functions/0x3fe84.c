@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、sprintf 的调用。
+// 功能：PlatformControlPrivate::getPlatformMacID()：通过内部对象虚函数（vtable+0x64）读取 6 字节 MAC 地址，成功时逐字节 sprintf("%02x") 拼成以冒号分隔的 QString 返回，失败打印 PFC_Get_MAC_Address fialed 并返回空串。
 // 名称：getPlatformMacID
 // 地址：0x3fe84
 // 组件：libapis.so.1.0.0

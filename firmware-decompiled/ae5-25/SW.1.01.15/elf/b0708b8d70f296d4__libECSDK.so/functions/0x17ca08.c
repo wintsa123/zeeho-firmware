@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Value::CZString::CZString、Json::Value::Value 的调用。
+// 功能：实现 _M_emplace_hint_unique<std::pair<Json::Value::CZString_const,Json::Value>&>：处理相关业务逻辑；调用 _M_emplace_hint_unique<std::pair<Json::Value::CZString const, Json::Value>&>、operator_new、Json::Value::CZString::CZString、Json::Value::Value、_M_get_insert_hint_unique…
 // 名称：_M_emplace_hint_unique<std::pair<Json::Value::CZString_const,Json::Value>&>
 // 地址：0x17ca08
 // 组件：libECSDK.so

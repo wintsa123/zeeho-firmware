@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mntget、__nd_alloc_stack 的调用。
+// 功能：把已解析的符号链接压入 nameidata 的 symlink 栈：用 mntget/__nd_alloc_stack 保存 link path 与 get_link 回调，legitimize_path 保引用，并累加链接长度、深度超限返回 -ELOOP。
 // 名称：pick_link
 // 地址：0xc049927c
 // 组件：Linux

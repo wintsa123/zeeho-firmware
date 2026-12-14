@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 BTRfcommCbkRecordProfileStatus：中止执行流程或报告断言失败；调用 spbt::ProfileConnectManager::BTRfcommCbkRecordProfileStatus、FUN_000442fc、FUN_00044704、__android_log_print、abort，使用字符串 "[%s][%s][line is %d] AssertEqual is not succe…"，并访问全局量 LAB_0004532c，根据条件分支处理。
 // 名称：BTRfcommCbkRecordProfileStatus
 // 地址：0x452dc
 // 组件：libbluetooth_service.so

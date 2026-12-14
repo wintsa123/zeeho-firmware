@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：proc_pid_schedstat：/proc/pid/schedstat 读取；若全局开关未启用则打印全零，否则 seq_printf 输出任务的两个 64 位调度统计与一个 32 位等待时间字段（task+0x58/0x5c/0x158/0x15c/0x150）。
 // 名称：proc_pid_schedstat
 // 地址：0xc04c4314
 // 组件：Linux

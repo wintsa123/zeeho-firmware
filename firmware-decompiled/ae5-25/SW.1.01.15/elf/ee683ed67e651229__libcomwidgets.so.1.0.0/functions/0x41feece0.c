@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、SpLockButton::btnPressed 的调用。
+// 功能：SpLockButton 的 moc 静态元调用分发器：action 0 按索引 0/1 复制 QString 后触发 btnPressed/btnReleased，action 10 将二者映射为索引 0/1。
 // 名称：FUN_41feece0
 // 地址：0x41feece0
 // 组件：libcomwidgets.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0xc 处的函数指针间接调用。
+// 功能：实现 volumeChanged：处理相关业务逻辑；调用 playback::ClientPlayer::volumeChanged，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：volumeChanged
 // 地址：0x152fc
 // 组件：libplayback.so

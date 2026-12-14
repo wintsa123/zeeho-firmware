@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭文件流、打开文件流的操作。
+// 功能：实现 gcoOS_SetDebugShaderFiles：输出日志或调试信息；调用 fclose、fopen，操作全局量 DAT_000556d4、DAT_000556d8，根据条件分支处理。
 // 名称：gcoOS_SetDebugShaderFiles
 // 地址：0x35234
 // 组件：libGAL.so

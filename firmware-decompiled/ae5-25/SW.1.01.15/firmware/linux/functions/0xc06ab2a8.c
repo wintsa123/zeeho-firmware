@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：更新 NDISC 邻居状态：调用 neigh_update 并触发 ndisc_ops 的 update 回调（如有）。
 // 名称：ndisc_update
 // 地址：0xc06ab2a8
 // 组件：Linux

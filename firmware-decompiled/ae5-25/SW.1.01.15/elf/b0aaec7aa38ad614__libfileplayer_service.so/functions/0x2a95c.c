@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 establishCallback：处理相关业务逻辑；调用 BpFilePlayer::establishCallback、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::IInterface::asBinder，使用字符串 "FilePlayerServer"，根据条件分支处理，读写参数对象字段。
 // 名称：establishCallback
 // 地址：0x2a95c
 // 组件：libfileplayer_service.so

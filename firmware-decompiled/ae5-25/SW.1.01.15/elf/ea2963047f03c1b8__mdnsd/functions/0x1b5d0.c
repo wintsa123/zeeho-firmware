@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0xb8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00018c1c、FUN_0002b1f4、FUN_000324dc、FUN_0003debc、FUN_000158a4，使用字符串 "QuestionHasLocalAnswers: Question %p %##s (%s…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_0001b5d0
 // 地址：0x1b5d0
 // 组件：mdnsd

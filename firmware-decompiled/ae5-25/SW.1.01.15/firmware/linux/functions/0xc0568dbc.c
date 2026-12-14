@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 extract_entropy、disableIRQinterrupts 的调用。
+// 功能：从输入池向 secondary pool 转移熵：按请求长度提取、重新混入并回写计数，必要时再次记账。
 // 名称：_xfer_secondary_pool
 // 地址：0xc0568dbc
 // 组件：Linux

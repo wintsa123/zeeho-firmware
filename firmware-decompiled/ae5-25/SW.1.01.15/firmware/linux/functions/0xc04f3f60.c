@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__udivsi3 的调用。
+// 功能：把文件缩短到指定大小：换算新大小所在 chunk，删除超出范围的 chunk 与 tnode 映射，若末尾存在部分页则读改写截断并清零尾部，更新对象大小/缓存大小并裁剪稀疏 tnode。
 // 名称：yaffs_resize_file_down
 // 地址：0xc04f3f60
 // 组件：Linux

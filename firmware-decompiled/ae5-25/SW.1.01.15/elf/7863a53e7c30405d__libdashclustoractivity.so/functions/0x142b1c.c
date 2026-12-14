@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem1 的调用。
+// 功能：时间设置参数写入：写 IPC setItem1 时间制式值，或调用 MCUCOM 设置在线时间开关。
 // 名称：VHAL_Timeset
 // 地址：0x142b1c
 // 组件：libdashclustoractivity.so

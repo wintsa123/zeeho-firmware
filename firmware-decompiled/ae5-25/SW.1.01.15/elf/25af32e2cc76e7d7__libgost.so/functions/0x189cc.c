@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DH_new、BN_dup 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 DH_new、memset、BN_dup、EVP_PKEY_get0、DH_compute_key，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_000189cc
 // 地址：0x189cc
 // 组件：libgost.so

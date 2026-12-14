@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000226a0、std::_Rb_tree_increment、FUN_00022854、FUN_000230e0、FUN_00022ab6，使用字符串 "SmHandler"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000239d8
 // 地址：0x239d8
 // 组件：resourcemanager

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ISettingSourceAdaptee::impl_configurePcmHwInterface 的调用。
+// 功能：实现 impl_configurePcmHwInterface：处理相关业务逻辑；调用 ISettingSourceAdaptor::impl_configurePcmHwInterface、ISettingSourceAdaptee::impl_configurePcmHwInterface，读写参数对象字段，返回处理结果。
 // 名称：impl_configurePcmHwInterface
 // 地址：0x15068
 // 组件：libbt_extra.so

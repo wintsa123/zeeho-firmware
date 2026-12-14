@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、printk 的调用。
+// 功能：进入 nohz 空闲的核心逻辑：记录空闲起始时刻，计算下一个定时器中断并推进 jiffies，结合广播或单次模式决定何时停止 tick 或设置唤醒定时器。
 // 名称：__tick_nohz_idle_enter.constprop.0
 // 地址：0xc044f314
 // 组件：Linux

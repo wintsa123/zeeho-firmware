@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、__pthread_mutex_unlock 的调用。
+// 功能：实现 _nss_db_setsgent：处理相关业务逻辑；调用 __pthread_mutex_lock、FUN_0001393c、__pthread_mutex_unlock，使用字符串 "/var/db/gshadow.db"，并访问全局量 DAT_000261c8，根据条件分支处理。
 // 名称：_nss_db_setsgent
 // 地址：0x12fbc
 // 组件：libnss_db-2.30.so

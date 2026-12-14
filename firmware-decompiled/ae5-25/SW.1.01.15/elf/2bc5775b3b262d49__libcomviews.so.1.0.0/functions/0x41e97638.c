@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createNode、QtPrivate::RefCount::ref 的调用。
+// 功能：QMapNode<QString,int> 深拷贝：新建节点复制 key 引用和 int 值，并递归复制左右红黑树子树后回写父指针。
 // 名称：copy
 // 地址：0x41e97638
 // 组件：libcomviews.so.1.0.0

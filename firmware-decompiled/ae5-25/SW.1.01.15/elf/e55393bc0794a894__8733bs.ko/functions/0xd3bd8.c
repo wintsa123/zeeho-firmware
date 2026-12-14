@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_new_igi_by_fa 的调用。
+// 功能：实现 phydm_get_new_igi：初始化、分配或创建对象并建立所需关联；调用 printk、phydm_new_igi_by_fa，使用字符串 "%s%sRTW: [PHYDM] pre_rssi_min <= rssi_min "，并访问全局量 LAB_000d3dbc，根据条件分支处理。
 // 名称：phydm_get_new_igi
 // 地址：0xd3bd8
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_grow 的调用。
+// 功能：实现 mbedtls_mpi_safe_cond_assign：设置、写入或发送数据；调用 mbedtls_mpi_grow，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mbedtls_mpi_safe_cond_assign
 // 地址：0x2f7ea
 // 组件：libaiot.so

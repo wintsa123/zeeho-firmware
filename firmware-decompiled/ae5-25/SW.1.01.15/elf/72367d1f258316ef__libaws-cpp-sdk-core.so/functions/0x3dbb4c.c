@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：取 __get_helper 模板中第 0 个元素（smithy::components::tracing::NoopTracerProvider*）的引用；该元组保存对象指针与删除器 Aws::Deleter<smithy::components::tracing::NoopTracerProvider>，用于 unique_ptr 的底层访问。
 // 名称：__get_helper<0u,smithy::components::tracing::NoopTracerProvider*,Aws::Deleter<smithy::components::tracing::NoopTracerProvider>>
 // 地址：0x3dbb4c
 // 组件：libaws-cpp-sdk-core.so

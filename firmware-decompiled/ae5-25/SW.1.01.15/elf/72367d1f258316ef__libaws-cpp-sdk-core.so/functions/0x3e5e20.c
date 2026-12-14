@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：返回 _Sp_counted_ptr_inplace<Aws::Utils::Crypto::CRC32C, allocator<Aws::Utils::Crypto::CRC32C>> 的 _Impl 中保存的 allocator<Aws::Utils::Crypto::CRC32C> 分配器引用，供控制块构造/销毁时按该分配器管理对象内存。
 // 名称：_M_alloc
 // 地址：0x3e5e20
 // 组件：libaws-cpp-sdk-core.so

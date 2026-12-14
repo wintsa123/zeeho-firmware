@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_isreserved_bbt 的调用。
+// 功能：判断块是否保留：调用芯片 BBT 的 isreserved 回调并返回其结果。
 // 名称：nand_block_isreserved
 // 地址：0xc05ae6a8
 // 组件：Linux

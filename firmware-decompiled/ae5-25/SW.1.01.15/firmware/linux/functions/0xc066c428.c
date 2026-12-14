@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_init_sock 的调用。
+// 功能：初始化 IPv4 TCP 套接字：直接调用 tcp_init_sock 完成通用 TCP 字段、队列与初始参数设置。
 // 名称：tcp_v4_init_sock
 // 地址：0xc066c428
 // 组件：Linux

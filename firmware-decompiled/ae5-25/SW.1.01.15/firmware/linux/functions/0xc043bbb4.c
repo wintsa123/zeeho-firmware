@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、pm_qos_add_request 的调用。
+// 功能：打开 PM QoS 字符设备：校验/分配请求对象（kmem_cache_alloc），调用 pm_qos_add_request 注册默认请求。
 // 名称：pm_qos_power_open
 // 地址：0xc043bbb4
 // 组件：Linux

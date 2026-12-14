@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、strchr 的调用。
+// 功能：实现 execvpe：处理相关业务逻辑；调用 coprocessor_movefromRt、strchr、execve、FUN_41de5198、getenv，使用字符串 "PATH"，根据条件分支处理，包含循环遍历。
 // 名称：execvpe
 // 地址：0x41de53dc
 // 组件：libc-2.30.so

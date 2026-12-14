@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 instance_lookup_get、strlen 的调用。
+// 功能：nfnetlink_log 的报文日志回调：按协议族与 hook 查找已配置的 nfulnl 实例，为该报文分配 skb 并填充 nlmsghdr、nfulnl_msg_packet_hdr 及 payload、hwinfo、timestamp、prefix 等属性，累积到实例的批量 skb；达到 qthreshold/超长时发送或刷新，并启动定时器做超时提交，最后递减实例引用。
 // 名称：nfulnl_log_packet
 // 地址：0xc064cb38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、cfg80211_validate_beacon_int 的调用。
+// 功能：实现 nl80211_start_ap：初始化、分配或创建对象并建立所需关联；调用 __memzero、FUN_0001ebd4、cfg80211_validate_beacon_int、FUN_00020a28、FUN_0001e034，操作全局量 LAB_00020d12，根据条件分支处理，包含循环遍历。
 // 名称：nl80211_start_ap
 // 地址：0x20b50
 // 组件：cfg80211.ko

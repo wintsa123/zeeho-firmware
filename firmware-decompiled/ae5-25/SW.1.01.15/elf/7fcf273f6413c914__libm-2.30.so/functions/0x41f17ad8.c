@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、feraiseexcept 的调用。
+// 功能：实现 y0l：处理相关业务逻辑；调用 feraiseexcept、FUN_41f185e0、__y0_finite，操作全局量 LAB_41f17b0c，根据条件分支处理，返回处理结果。
 // 名称：y0l
 // 地址：0x41f17ad8
 // 组件：libm-2.30.so

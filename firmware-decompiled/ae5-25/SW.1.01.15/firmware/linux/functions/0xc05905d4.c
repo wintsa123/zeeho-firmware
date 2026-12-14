@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_remove_recursive、mutex_lock 的调用。
+// 功能：移除该 regmap 的 debugfs 目录、释放转储缓存并释放名称缓冲；未建目录时从待建链表删除。
 // 名称：regmap_debugfs_exit
 // 地址：0xc05905d4
 // 组件：Linux

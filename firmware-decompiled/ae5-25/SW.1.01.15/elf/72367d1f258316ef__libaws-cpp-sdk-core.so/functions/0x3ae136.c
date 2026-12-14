@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda 的调用。
+// 功能：call_once 的一次性初始化包装 lambda：转发捕获的 function 并调用其 operator() 执行初始化体。
 // 名称：operator()
 // 地址：0x3ae136
 // 组件：libaws-cpp-sdk-core.so

@@ -9,7 +9,7 @@
     "external": 41,
     "entries": 299,
     "functions": 258,
-    "unconfirmed": 19,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -678,13 +678,14 @@
       "mode": "Thumb",
       "qualified_name": "sp_usb::SPUsbManagerImpl::startup",
       "relative_path": "functions/0x1697c.c",
-      "sha256": "fd7c3c47aad89fcabf48d7a1bcd9276b548df19b015c573a059d699dfd5a5945",
-      "unconfirmed": true,
+      "sha256": "28923a88c54a768dc649154e82223c305747880f8efb31ff2297020b8fa4735e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00016982）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_usb::SPUsbManagerImpl::startup；返回处理结果"
     },
     {
       "address": "0x16984",
@@ -1101,9 +1102,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_usb::SPUsbManagerImpl::requestHiCarNcmSwitch",
       "relative_path": "functions/0x16b46.c",
-      "sha256": "52e3a63e330f4493e965872c444ed0dee860b70ca16f517ebd1363c677937871",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8ff82e21c42a6f8680b5aa90d176263a1bf3575734a032053ab868e98c4e5bab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_usb::SPUsbManagerImpl::requestHiCarNcmSwitch；返回处理结果"
     },
     {
       "address": "0x16b58",
@@ -1112,9 +1114,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_usb::SPUsbManagerImpl::getUsbSerialNumber[abi:cxx11]",
       "relative_path": "functions/0x16b58.c",
-      "sha256": "4009c7b454e7faadcceccefd8b549d689eb436260c21611755e8f6938811d258",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c03508dbe1fcd72ac6151bab8d7ec1d81950ff7ba43dff47544a38a3acbdc365",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_usb::SPUsbManagerImpl::getUsbSerialNumber_abi_cxx11_；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x16b68",
@@ -1445,9 +1448,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_usb::SPUsbManagerImpl::getVersion",
       "relative_path": "functions/0x16cd4.c",
-      "sha256": "05eb415c5e54bde66e92de0448e3bb201302e8a23cad5ca7150f4f34bcc86c9e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "667ceb57e561b062233d936177fb36b9163bf464dfdca3e1237fc5e6ee014861",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_usb::SPUsbManagerImpl::getVersion、android::String8::~String8；使用字符串 \"2.9\"；返回处理结果"
     },
     {
       "address": "0x16d10",
@@ -1466,9 +1470,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_usb::SPUsbManagerImpl::freeUsbDevice",
       "relative_path": "functions/0x16d24.c",
-      "sha256": "d3f6e265128756737ddd99f2e0ff08a2db8ef280290cd5aa34e353e8808e8348",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7d1ca41ae35704368603fcdd995186ff949a24202f27f5f7e08027bf1b1b6e13",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_usb::SPUsbManagerImpl::freeUsbDevice、__assert_fail、__dynamic_cast、SPUsbDeviceImpl::~SPUsbDeviceImpl、operator_delete；使用字符串 \"device\"；根据条件分支处理"
     },
     {
       "address": "0x16d8c",
@@ -1487,9 +1492,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_usb::SPUsbManagerImpl::UnregisterCallback",
       "relative_path": "functions/0x16da0.c",
-      "sha256": "424b72a206783cbbebbb27179a1059b57215a0239cf55594221ed6928d582225",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a07e48fe014d6bd971cef3b13c6dcfd5fdc90f59b90b205b3f83a15bf6ed0c58",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_usb::SPUsbManagerImpl::UnregisterCallback、__assert_fail、SPUsbHostCallbackWapper::setCB、__android_log_print；使用字符串 \"cbObj\"；根据条件分支处理"
     },
     {
       "address": "0x16df0",
@@ -1508,9 +1514,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_usb::SPUsbManagerImpl::UnregisterCallback",
       "relative_path": "functions/0x16e04.c",
-      "sha256": "57c1772eba17b1d114570772687d5b5f00a2d6f8d80f2adef28342405e5a2d0c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d95d1090e8faea142b53b0c515559d057f1e6b15e9b3123ad1b19e5b4105d92f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_usb::SPUsbManagerImpl::UnregisterCallback、__assert_fail、SPUsbManagerCallbackWapper::setCB、__android_log_print；使用字符串 \"cbObj\"；根据条件分支处理"
     },
     {
       "address": "0x16e54",
@@ -1528,9 +1535,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16e68.c",
-      "sha256": "9bcad4137170fcfd1c2338c274cdda3db758a90cc9f0dd7293e9ea815df8855c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9920ef9524deee6bdc09515cf6731b11122bd702deb459c4243a7100c8c60d39",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__throw_logic_error、strlen、std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars；使用字符串 \"basic_string::_M_construct null not valid\"；并访问全局量 DAT_00029bbc"
     },
     {
       "address": "0x16ebc",
@@ -1599,13 +1607,14 @@
       "mode": "Thumb",
       "qualified_name": "sp_usb::SPUsbManager::ReleaseInstance",
       "relative_path": "functions/0x16f1c.c",
-      "sha256": "41c0ab1303fa77624bce004146952c24544fdbc95c1903916862de8b7a4d45e4",
-      "unconfirmed": true,
+      "sha256": "7f71ea994ef74561090f7de7e2dcefd68ae4ae360a874b7296e18d8050caf120",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00016f6c）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x50]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x50]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_usb::SPUsbManager::ReleaseInstance、__dynamic_cast、__assert_fail；使用字符串 \"instance\"；根据条件分支处理"
     },
     {
       "address": "0x16f94",
@@ -1624,9 +1633,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_usb::SPUsbManagerImpl::RegisterCallback",
       "relative_path": "functions/0x16fb0.c",
-      "sha256": "ac0223805b71f4aa4e5502d93ea732dd79b98591e8a4cce28e3a4af723087cc7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "340c51a381c1924c478934ee65be2949b45cc5eafba52d9198c767be09b3069d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_usb::SPUsbManagerImpl::RegisterCallback、__assert_fail、operator_new、SPUsbHostCallbackWapper::SPUsbHostCallbackWapper、android::RefBase::incStrong；使用字符串 \"cbObj\"；根据条件分支处理"
     },
     {
       "address": "0x17080",
@@ -1655,9 +1665,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_usb::SPUsbManagerImpl::RegisterCallback",
       "relative_path": "functions/0x170ac.c",
-      "sha256": "20e1406267dd0107c99c8c0b23775cd4fdd432353bc443bcb582c76396cc0909",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "805998f10783090771f8cd21d816e00ae3ac31a022465bfe0b22f318f32b400b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_usb::SPUsbManagerImpl::RegisterCallback、__assert_fail、operator_new、SPUsbManagerCallbackWapper::SPUsbManagerCallbackWapper、android::RefBase::incStrong；使用字符串 \"cbObj\"；根据条件分支处理"
     },
     {
       "address": "0x1717c",
@@ -1816,9 +1827,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_usb::SPUsbManager::create",
       "relative_path": "functions/0x17474.c",
-      "sha256": "d0e37c52fb1b0af98f6d8017cb3b941daf2161c4b1027a64d3f22b112f609bfb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4c8900c0493d0c4b548828abe123fad113d4530233212f1447980588fc61598",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_usb::SPUsbManager::create、operator_new、SPUsbManagerImpl::SPUsbManagerImpl、SPUsbManagerImpl::checkVersion、__android_log_print；使用字符串 \"SPUsbManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x174cc",
@@ -2067,9 +2079,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_splat",
       "relative_path": "functions/0x175bc.c",
-      "sha256": "f76c1ca9f97279b821fa755a7697382ef419c7919a43dda8771689ed02e3c06e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b8a975164b305e0899d2df101c33b67a2f848f1d03d98919e3f93c888ba37cb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x175ca",
@@ -2078,9 +2091,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_move_forward",
       "relative_path": "functions/0x175ca.c",
-      "sha256": "83e29a2fe49744c9d75847938b17c302a5d44bf2eb94d87107d38996142598fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1448fb2bc5d999f627d68b49cb2f025f8f1ad59fb651c099239c725cdb6729fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000167e0；返回处理结果"
     },
     {
       "address": "0x175d4",
@@ -2089,9 +2103,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_move_backward",
       "relative_path": "functions/0x175d4.c",
-      "sha256": "3fb1f7588780568c5b345aa066b88c8d8fcd80240c7c55f40dac8f7741cff3f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45076593105d25ba6e68086adaa3d85f6f890380fbdf3718c64c43cf2c4af685",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000167e0；返回处理结果"
     },
     {
       "address": "0x175de",
@@ -2100,9 +2115,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_copy",
       "relative_path": "functions/0x175de.c",
-      "sha256": "bb9296ed613bd5bc9b70b36b8142cf5251825296ffcfade25075ff52cef1d781",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e66df2934f8c54c43229e5121ddbdc5500a1904cafad7982926cfafc6a5706d7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000166d4；返回处理结果"
     },
     {
       "address": "0x175e8",
@@ -2151,9 +2167,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_compare",
       "relative_path": "functions/0x17654.c",
-      "sha256": "ec25582258cbba55dd84420629c0c5ec6cbbdb4225ec375b21ccb24f83475c1c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1da2ddbc0840113f8e7552607d483b8b087fc76f7cb191e339a7d85adafe0c04",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1766c",
@@ -2692,9 +2709,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_usb::SPUsbHostCallbackWapper::attach",
       "relative_path": "functions/0x17da0.c",
-      "sha256": "cae7de97fa984efaab9e9e987aabae25d78bc2f4aacacbdc5d418d053b4fbe28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0aed9e37faf6ef381f39c1f4a63e9145204c24820d73a94cd951103e8fa037c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_usb::SPUsbHostCallbackWapper::attach、SPUsbDeviceImpl::SPUsbDeviceImpl、android::Mutex::lock、android::Mutex::Autolock::~Autolock、SPUsbDeviceImpl::~SPUsbDeviceImpl；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x17de8",
@@ -2713,9 +2731,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_usb::SPUsbHostCallbackWapper::detach",
       "relative_path": "functions/0x17dfa.c",
-      "sha256": "f88d8d8b858d476fe48586ba410d4f56a79b528dbc8d736b595c298a7a966a06",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b5fb84b79e1aadc8bd4462569790b2af2a83ba8d5d43d884ce7953f758080b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_usb::SPUsbHostCallbackWapper::detach、SPUsbDeviceImpl::SPUsbDeviceImpl、android::Mutex::lock、android::Mutex::Autolock::~Autolock、SPUsbDeviceImpl::~SPUsbDeviceImpl；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x17e42",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid 的调用。
+// 功能：PhoneBookListModel::flags：索引有效时返回 3（可选|可用），无效返回 0。
 // 名称：flags
 // 地址：0x121ec0
 // 组件：libdashclustoractivity.so

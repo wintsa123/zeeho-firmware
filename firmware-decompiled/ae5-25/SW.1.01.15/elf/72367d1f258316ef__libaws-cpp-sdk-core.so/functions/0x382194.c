@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、ConfigAndCredentialsCacheManager::HasConfigProfile 的调用。
+// 功能：Config 的 HasCachedConfigProfile 实现：检查全局配置缓存中是否存在指定 profile。
 // 名称：HasCachedConfigProfile
 // 地址：0x382194
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_Delete 的调用。
+// 功能：限定长度解析 JSON：初始化局部钩子与缓冲区，检查 BOM/空白后解析值，处理尾部校验并返回根节点与结束位置
 // 名称：cJSON_AS4CPP_ParseWithLengthOpts
 // 地址：0x31b366
 // 组件：libaws-cpp-sdk-core.so

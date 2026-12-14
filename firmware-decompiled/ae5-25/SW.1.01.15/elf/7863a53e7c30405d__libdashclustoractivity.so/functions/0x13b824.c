@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::IsRowHidden 的调用。
+// 功能：RideSet::UpOperator：取当前行，为 0 时取模型总行数回绕到末行，再按隐藏行跳过循环（IsRowHidden 只传控件参数，逻辑可能失真），最后 SetSelectRow。
 // 名称：UpOperator
 // 地址：0x13b824
 // 组件：libdashclustoractivity.so

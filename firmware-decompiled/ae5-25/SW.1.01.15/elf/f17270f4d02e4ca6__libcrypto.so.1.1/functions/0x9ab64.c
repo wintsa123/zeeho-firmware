@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CMAC_CTX_get0_cipher_ctx：查询、读取或获取所需数据；返回处理结果。
 // 名称：CMAC_CTX_get0_cipher_ctx
 // 地址：0x9ab64
 // 组件：libcrypto.so.1.1

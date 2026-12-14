@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 db_attr_get_file_size。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB_00016b28。
 // 名称：FUN_0001b3ec
 // 地址：0x1b3ec
 // 组件：libmedialibrary.so.2.20.4

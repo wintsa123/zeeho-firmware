@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、path_get 的调用。
+// 功能：proc_cwd_link：读取 /proc/pid/cwd 对应的路径；get_pid_task 取任务，从 task->fs 取 pwd path（fs+0x18），path_get 后返回给调用者，任务不存在返回 -ENOENT。
 // 名称：proc_cwd_link
 // 地址：0xc04c4ca0
 // 组件：Linux

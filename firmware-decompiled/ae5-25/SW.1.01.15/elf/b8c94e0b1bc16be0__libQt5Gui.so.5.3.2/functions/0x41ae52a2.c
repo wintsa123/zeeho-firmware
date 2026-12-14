@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::singleShot 的调用。
+// 功能：实现 alert：处理相关业务逻辑；调用 QWindow::alert、QTimer::singleShot，使用字符串 "1_q_clearAlert()"，根据条件分支处理，返回处理结果。
 // 名称：alert
 // 地址：0x41ae52a2
 // 组件：libQt5Gui.so.5.3.2

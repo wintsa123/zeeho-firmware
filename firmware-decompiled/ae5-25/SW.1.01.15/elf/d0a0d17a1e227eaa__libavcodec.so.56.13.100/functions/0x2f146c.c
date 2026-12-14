@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log、small、FUN_00340694、FUN_002f0e10、FUN_002f105c，使用字符串 "Frame too small (%d bytes). Truncated file? "，并访问全局量 DAT_004ed860，根据条件分支处理。
 // 名称：FUN_002f146c
 // 地址：0x2f146c
 // 组件：libavcodec.so.56.13.100

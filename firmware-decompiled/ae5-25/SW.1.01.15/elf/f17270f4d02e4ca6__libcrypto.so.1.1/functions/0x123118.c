@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_i2d、BIO_printf 的调用。
+// 功能：实现 OCSP_REQ_CTX_i2d：处理相关业务逻辑；调用 ASN1_item_i2d、BIO_printf、ASN1_item_i2d_bio，使用字符串 "Content-Type: application/ocsp-request\r Cont…"，根据条件分支处理，读写参数对象字段。
 // 名称：OCSP_REQ_CTX_i2d
 // 地址：0x123118
 // 组件：libcrypto.so.1.1

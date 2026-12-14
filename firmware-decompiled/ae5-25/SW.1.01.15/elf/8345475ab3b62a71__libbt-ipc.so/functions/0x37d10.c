@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：停止 BLE 扫描：按 AT+SCAN 指令模板发送停止扫描命令并返回失败标志。
 // 名称：BleStopScan
 // 地址：0x37d10
 // 组件：libbt-ipc.so

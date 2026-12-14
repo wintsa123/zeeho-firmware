@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：I2C 设备与驱动匹配：用 strcmp 将 i2c_client 的 name 与 driver->id_table 中逐项 entry 的 name 比较，匹配时返回 1。
 // 名称：i2c_device_match
 // 地址：0xc05eb7d8
 // 组件：Linux

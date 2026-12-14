@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inflate、png_chunk_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001f9ce、FUN_00021308、FUN_0001f50c、FUN_0001f890、inflate，使用字符串 "Extra compressed data"，并访问全局量 LAB_00021aea，根据条件分支处理。
 // 名称：FUN_00021a08
 // 地址：0x21a08
 // 组件：libpng16.so.16.2.0

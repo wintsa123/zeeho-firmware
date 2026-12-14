@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 542 · 未确认 242 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 542 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/bin/networkmanager`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-用户态程序 · entry、\~sp、sp。以下功能依据静态注释推断。
+用户态程序 · entry、putRef、dec。以下功能依据静态注释推断。
 
 - [0x1762c](functions/0x1762c.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x17aa8](functions/0x17aa8.c) 析构 sp 对象。
-- [0x17ac2](functions/0x17ac2.c) 构造 sp 对象。
+- [0x1c86a](functions/0x1c86a.c) 实现 putRef：设置、写入或发送数据；调用 HierarchicalStateMachine::atomic::add、operator\_delete，根据条件分支处理，返回处理结果。
+- [0x1f4bc](functions/0x1f4bc.c) 实现 dec：处理相关业务逻辑；调用 HierarchicalStateMachine::reference\_count::dec、HierarchicalStateMachine::atomic::add，返回处理结果。
 
 ## 调用线索
 

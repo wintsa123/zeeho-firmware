@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、loop 的调用。
+// 功能：实现 run：解析输入并执行相应处理流程；调用 HierarchicalStateMachine::Looper::LooperThread::run、AutoTrace::AutoTrace、loop、AutoTrace::~AutoTrace，使用字符串 "LooperThread"，根据条件分支处理，包含循环遍历。
 // 名称：run
 // 地址：0x1c2ec
 // 组件：libHStateMachine.so.2.0.3

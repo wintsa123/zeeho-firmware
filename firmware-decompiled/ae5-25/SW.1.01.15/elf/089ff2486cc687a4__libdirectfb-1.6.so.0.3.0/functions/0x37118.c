@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 CreateImageProvider：初始化、分配或创建对象并建立所需关联；调用 DirectFB::ICore_Requestor::CreateImageProvider、fusion_call_execute3、direct_messages_derror、CoreDFB_Call，使用字符串 "%s: CoreDFB_Call( CoreDFB_CreateImageProvider…"，根据条件分支处理，读写参数对象字段。
 // 名称：CreateImageProvider
 // 地址：0x37118
 // 组件：libdirectfb-1.6.so.0.3.0

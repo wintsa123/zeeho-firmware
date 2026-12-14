@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：返回保存的二维码 URL 字符串（QString 共享引用拷贝）。
 // 名称：getQRCodeUrl
 // 地址：0x41eaadb4
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 - iVar2。
+// 功能：实现 bytesOfDataInBuffer：处理相关业务逻辑；调用 RingBuffer::bytesOfDataInBuffer，根据条件分支处理，返回处理结果。
 // 名称：bytesOfDataInBuffer
 // 地址：0x1a0ac
 // 组件：libqtaudio_magicsound.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPanic、dm_acl_client_locks 的调用。
+// 功能：实现 dm_acl_lock：执行同步、等待或加解锁操作；调用 CsrPanic、dm_acl_client_locks、__stack_chk_fail，使用字符串 "BLUESTACK_PANIC"，根据条件分支处理，读写参数对象字段。
 // 名称：dm_acl_lock
 // 地址：0x2643a8
 // 组件：libGbtsTask.so

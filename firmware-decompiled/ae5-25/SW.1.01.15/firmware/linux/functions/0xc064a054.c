@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncasecmp 的调用。
+// 功能：在指定协议族的 logger 表中按名称查找：先查主 logger 再查备选 logger，用 strncasecmp 与 logger 名称前缀比较，命中返回 logger 指针。
 // 名称：__find_logger
 // 地址：0xc064a054
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audioPrint、AUDIF_CmdProcess 的调用。
+// 功能：实现 read：查询、读取或获取所需数据；调用 SpAdcWithRt::read、audioPrint、AUDIF_CmdProcess、AUDIF_Get_DumpPtr、exit，使用字符串 "<2>[%s %s %s %d] WRN:"，并访问全局量 LAB_00019e10，根据条件分支处理。
 // 名称：read
 // 地址：0x19dfc
 // 组件：libadriver.so.2.14.4

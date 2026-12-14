@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRect::normalized、rects 的调用。
+// 功能：实现 intersects：处理相关业务逻辑；调用 QRegion::intersects、FUN_41b9ce14、QRect::normalized、FUN_41b9ff6a、rects，操作全局量 LAB_41b9d9ec，根据条件分支处理，包含循环遍历。
 // 名称：intersects
 // 地址：0x41b9d96c
 // 组件：libQt5Gui.so.5.3.2

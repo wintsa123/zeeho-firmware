@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、crypto_mod_get 的调用。
+// 功能：__crypto_alg_lookup 核心查找：遍历 crypto_alg_list，比较名称、类型与掩码（支持 driver name 匹配、最高优先级选择、TESTED/DEAD/LARVAL 过滤），通过 crypto_mod_get 取得引用并返回；替换引用时释放旧算法。
 // 名称：__crypto_alg_lookup
 // 地址：0xc0504fc8
 // 组件：Linux

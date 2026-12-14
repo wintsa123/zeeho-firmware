@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、strcmp 的调用。
+// 功能：实现 rtw_mpRateParseFunc：解析输入并执行相应处理流程；调用 memcpy、strcmp、printk、__aeabi_uidivmod，使用字符串 "%s%sRTW: %s , index = %d "，并访问全局量 PTR_DAT_00136f98，根据条件分支处理。
 // 名称：rtw_mpRateParseFunc
 // 地址：0x116e4c
 // 组件：8821cs.ko

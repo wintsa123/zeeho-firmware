@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcmp 的调用。
+// 功能：比较两段内存内容是否相等：断言非空，长度相等时对空长度直接返回真或调用 memcmp 判断。
 // 名称：aws_array_eq
 // 地址：0x55c714
 // 组件：libaws-cpp-sdk-core.so

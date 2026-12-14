@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的新建路径（yaffs_new_obj），调用 yaffs_get_tnode、yaffs_alloc_raw_obj、yaffs_free_raw_tnode。
+// 功能：创建新的 yaffs_obj：按请求对象号（负数时轮询哈希桶挑选空闲号）分配 raw 对象，type 1 额外分配 tnode，初始化链表头、名称时间、父目录与类型，并挂入对象哈希桶和根/已删目录链表。
 // 名称：yaffs_new_obj
 // 地址：0xc04f1880
 // 组件：Linux

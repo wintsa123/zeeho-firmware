@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：从哈希表移除 SA 并关闭状态：摘链、清零引用/标记、递减全局计数，引用归零时销毁。
 // 名称：__xfrm_state_delete
 // 地址：0xc068ded0
 // 组件：Linux

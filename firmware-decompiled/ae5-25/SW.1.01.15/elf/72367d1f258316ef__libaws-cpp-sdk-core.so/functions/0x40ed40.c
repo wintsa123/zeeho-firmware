@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init、aws_byte_cursor_from_buf 的调用。
+// 功能：计算分块签名用负载哈希：对状态缓冲 +0x38 的内容做 SHA256 并将十六进制结果追加到 +0x5c 缓冲。
 // 名称：FUN_0040ed40
 // 地址：0x40ed40
 // 组件：libaws-cpp-sdk-core.so

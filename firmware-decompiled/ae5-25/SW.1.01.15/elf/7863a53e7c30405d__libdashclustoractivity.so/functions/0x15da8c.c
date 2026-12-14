@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DownloadUpgrade RightOperator 中可见请求重绘。
+// 功能：升级页右操作：当状态码为 2 或 3 时调用 StartUpdate 并把状态置 1，同时显示下载进度、刷新界面。
 // 名称：RightOperator
 // 地址：0x15da8c
 // 组件：libdashclustoractivity.so

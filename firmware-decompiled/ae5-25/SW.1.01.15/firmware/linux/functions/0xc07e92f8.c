@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的初始化路径（blk_dev_init），调用 __alloc_workqueue_key、kmem_cache_create。
+// 功能：初始化块层基础资源：创建 kblockd 工作队列（失败 panic），并创建 blkdev_requests 与 request_queue 两个 slab 缓存。
 // 名称：blk_dev_init
 // 地址：0xc07e92f8
 // 组件：Linux

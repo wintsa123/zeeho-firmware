@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_destroy、__dst_free 的调用。
+// 功能：释放rt_fibinfo对象：销毁其关联的路由dst并释放该结构。
 // 名称：rt_fibinfo_free
 // 地址：0xc067de68
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、NAN 的调用。
+// 功能：实现 av_guess_frame_rate：处理相关业务逻辑；调用 VectorSignedToFloat、NAN、SBORROW4、av_div_q、ABS，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：av_guess_frame_rate
 // 地址：0xa47b0
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：复制 vector<CrtString> 的 _Vector_impl_data 三个指针（start、finish、end_of_storage）到当前对象，供 vector 拷贝/移动时设置存储区间。
 // 名称：_M_copy_data
 // 地址：0x3cdb46
 // 组件：libaws-cpp-sdk-core.so

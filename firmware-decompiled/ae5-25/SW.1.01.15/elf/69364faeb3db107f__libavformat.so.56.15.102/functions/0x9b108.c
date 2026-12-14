@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、getaddrinfo 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、getaddrinfo、gai_strerror、av_log，使用字符串 "%d"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0009b108
 // 地址：0x9b108
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、std::__cxx11::string::c_str 的调用。
+// 功能：JsonView::GetDouble：按 key 读取 double 值，缺失或类型不符时返回 fallback。
 // 名称：GetDouble
 // 地址：0x369510
 // 组件：libaws-cpp-sdk-core.so

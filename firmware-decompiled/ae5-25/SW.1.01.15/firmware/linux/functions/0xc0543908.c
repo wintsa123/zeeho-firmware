@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unmap_single_part_0、swiotlb_tbl_unmap_single 的调用。
+// 功能：解除单缓冲区 DMA 映射：若地址属于 SWIOTLB 反弹区间则按长度调用 swiotlb_tbl_unmap_single 释放槽位，否则走异常占位路径。
 // 名称：unmap_single
 // 地址：0xc0543908
 // 组件：Linux

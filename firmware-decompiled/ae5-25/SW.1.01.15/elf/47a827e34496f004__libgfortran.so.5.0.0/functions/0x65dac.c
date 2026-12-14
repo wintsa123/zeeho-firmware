@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00065928。
+// 功能：实现 _gfortran_eoshift1_8_char：处理相关业务逻辑；调用 FUN_00065928。
 // 名称：_gfortran_eoshift1_8_char
 // 地址：0x65dac
 // 组件：libgfortran.so.5.0.0

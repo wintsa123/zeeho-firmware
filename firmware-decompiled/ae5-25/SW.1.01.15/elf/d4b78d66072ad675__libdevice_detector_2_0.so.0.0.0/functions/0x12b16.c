@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase、UsbDevice 的调用。
+// 功能：实现 _M_erase：清理、释放相关资源或注销对象；调用 splus_detector::DeviceDetector::UsbDevice::~UsbDevice、operator_delete，包含循环遍历，读写参数对象字段。
 // 名称：_M_erase
 // 地址：0x12b16
 // 组件：libdevice_detector_2_0.so.0.0.0

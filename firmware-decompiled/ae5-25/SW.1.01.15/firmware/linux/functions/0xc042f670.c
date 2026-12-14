@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断当前内核线程是否被请求停止：读取 kthread 数据的 KTHREAD_SHOULD_STOP 标志并返回。
 // 名称：kthread_should_stop
 // 地址：0xc042f670
 // 组件：Linux

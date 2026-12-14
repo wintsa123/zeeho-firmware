@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_init 的调用。
+// 功能：IpcModule::initial：调用 ipc_init 初始化 IPC 模块并返回0。
 // 名称：initial
 // 地址：0x1a138
 // 组件：libnipcmodule.so

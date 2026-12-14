@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：在线时间开关更新槽：按标题行刷新对应条目状态并更新选中行。
 // 名称：slot_online_updata
 // 地址：0x142d80
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 software_udf、memset、FUN_00029080、warn_slowpath_null、cfg80211_mlme_auth，使用字符串 "net/wireless/sme.c"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_00029254
 // 地址：0x29254
 // 组件：cfg80211.ko

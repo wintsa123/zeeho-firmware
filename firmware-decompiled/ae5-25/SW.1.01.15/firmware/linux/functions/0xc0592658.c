@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__module_get 的调用。
+// 功能：loop 块设备 ioctl 主入口：处理 SET_FD/CLR_FD/SET_STATUS/GET_STATUS(64)/CHANGE_FD/SET_BLOCK_SIZE/SET_DIO 等，校验权限、状态与 backing file 并绑定或切换文件。
 // 名称：lo_ioctl
 // 地址：0xc0592658
 // 组件：Linux

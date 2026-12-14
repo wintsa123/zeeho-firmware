@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。
+// 功能：实现 heartBeatLoop：处理相关业务逻辑；调用 CarbitECSDK::C2PService::heartBeatLoop、ecLog、DataMemoryBarrier、ECContext::getTransportLoop、sendHeartbeat，使用字符串 "INFO"，并访问全局量 LAB_001073ec，根据条件分支处理。
 // 名称：heartBeatLoop
 // 地址：0x107304
 // 组件：libECSDK.so

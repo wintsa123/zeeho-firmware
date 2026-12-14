@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QMessageLogger::debug 的调用。
+// 功能：ATE LED 测试请求：构造 TestLED 字符串并打印调试日志。
 // 名称：ate_reqTestLED
 // 地址：0x2cfe0
 // 组件：libdashclustormodule.so

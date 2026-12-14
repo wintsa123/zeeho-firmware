@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_strcmp、try_module_get 的调用。
+// 功能：按 kind 属性查找分类器操作集：遍历全局 tcf_proto_ops 链表用 nla_strcmp 比较名称，命中后 try_module_get 增加模块引用并返回 ops，未命中或取引用失败返回 NULL。
 // 名称：tcf_proto_lookup_ops
 // 地址：0xc064074c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_bad_cast、wostream::put 的调用。
+// 功能：实现 endl<wchar_t,std::char_traits<wchar_t>>：处理相关业务逻辑；调用 std::endl<wchar_t, std::char_traits<wchar_t> >、std::endl<wchar_t,std::char_traits<wchar_t>>、__throw_bad_cast、wostream::put、wostream::flush，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：endl<wchar_t,std::char_traits<wchar_t>>
 // 地址：0x286adc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的变更路径（uart_change_speed），调用 __uart_start。
+// 功能：切换 UART 速率：取 tty termios，调用驱动 set_termios，并根据 CRTSCTS 设置自动 RTS 控制。
 // 名称：uart_change_speed
 // 地址：0xc0563f84
 // 组件：Linux

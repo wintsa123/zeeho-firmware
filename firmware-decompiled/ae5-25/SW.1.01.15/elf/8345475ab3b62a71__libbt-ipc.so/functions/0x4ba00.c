@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 le_server_uuid_for_handle、bw_debug 的调用。
+// 功能：GATT 外设写回调：把收到的数据写入 FIFO 槽0x11并上报 AT_INDICATE_GATT_INCOMING_DATA，处理 UUID 数据与客户端配置写。
 // 名称：FUN_0004ba00
 // 地址：0x4ba00
 // 组件：libbt-ipc.so

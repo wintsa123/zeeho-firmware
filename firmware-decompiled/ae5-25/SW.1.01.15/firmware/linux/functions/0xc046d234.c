@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pagevec_lookup_entries、disableIRQinterrupts 的调用。
+// 功能：使 mapping 中指定索引范围的可回收页失效，批量查找并处理无法释放的页。
 // 名称：invalidate_mapping_pages
 // 地址：0xc046d234
 // 组件：Linux

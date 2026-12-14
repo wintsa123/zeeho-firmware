@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_estimateBitsModeNum、QRinput_estimateBitsModeAn 的调用。
+// 功能：估算单个 QRinput 块在当前版本/微 QR 下的总编码位数（含模式与长度指示头）。
 // 名称：FUN_41ea8da4
 // 地址：0x41ea8da4
 // 组件：libcomviews.so.1.0.0

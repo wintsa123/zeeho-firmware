@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_get_configuration），调用 dev_err、dev_warn、__kmalloc。
+// 功能：读取并解析设备全部配置描述符：读取 9 字节头后按总长度重读，解析接口、altsetting、端点与 IAD 并校验长度/类型，构建 dev->config 数组。
 // 名称：usb_get_configuration
 // 地址：0xc05c49a0
 // 组件：Linux

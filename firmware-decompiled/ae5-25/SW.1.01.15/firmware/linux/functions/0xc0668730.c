@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_current_mss、tcp_mtu_to_mss 的调用。
+// 功能：TCP 发送主循环：在拥塞窗口和发送预算内从写队列取 skb，按 MSS 分段/TSO 发送，处理 Nagle、零窗口、TSQ 与丢失探测，最后安排定时器。
 // 名称：tcp_write_xmit
 // 地址：0xc0668730
 // 组件：Linux

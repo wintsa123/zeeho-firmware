@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、netlink_table_grab_part_0 的调用。
+// 功能：获取 netlink 协议表锁的快速路径：关中断后若锁空闲直接返回，否则调用 netlink_table_grab_part_0 睡眠等待。
 // 名称：netlink_table_grab
 // 地址：0xc0647e30
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：返回std::tuple 内部访问第 2 个元素（std::shared_ptr<std::ostream>）的引用，供 std::get<2> 从存储元组中取值。
 // 名称：__get_helper<2u,std::shared_ptr<std::ostream>,char_const*,bool>
 // 地址：0x3e7524
 // 组件：libaws-cpp-sdk-core.so

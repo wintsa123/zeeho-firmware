@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ProcessState::getStrongProxyForHandle、android::RefBase::decStrong 的调用。
+// 功能：实现 release_object：清理、释放相关资源或注销对象；调用 android::release_object、ProcessState::getStrongProxyForHandle、android::RefBase::decStrong、sp、close，使用字符串 "Parcel"，根据条件分支处理，读写参数对象字段。
 // 名称：release_object
 // 地址：0x2ac20
 // 组件：libbinder.so

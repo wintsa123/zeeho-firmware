@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_add_offload 的调用。
+// 功能：注册以太网协议 offload 处理器，使以太网帧可按 offload 路径处理。
 // 名称：eth_offload_init
 // 地址：0xc07ee4c4
 // 组件：Linux

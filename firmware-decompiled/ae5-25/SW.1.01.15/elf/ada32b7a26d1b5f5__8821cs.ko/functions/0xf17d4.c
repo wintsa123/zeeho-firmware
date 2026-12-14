@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_efuse_one_byte_read、printk 的调用。
+// 功能：实现 phydm_get_pa_bias_offset_8198f：查询、读取或获取所需数据；调用 odm_efuse_one_byte_read、printk、odm_set_rf_reg，使用字符串 "%s%sRTW: [RF] [kfree] 8198f efuse Tx PA Bias …"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_get_pa_bias_offset_8198f
 // 地址：0xf17d4
 // 组件：8821cs.ko

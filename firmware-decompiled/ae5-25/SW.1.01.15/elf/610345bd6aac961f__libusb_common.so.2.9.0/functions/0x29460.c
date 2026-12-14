@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。
+// 功能：实现 configAppleFunction：处理相关业务逻辑；调用 usb::BpUsbManager::configAppleFunction、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
 // 名称：configAppleFunction
 // 地址：0x29460
 // 组件：libusb_common.so.2.9.0

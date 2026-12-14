@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlListCopy、xmlListClear 的调用。
+// 功能：实现 xmlListMerge：复制、移动或整理数据；调用 xmlListCopy、xmlListClear。
 // 名称：xmlListMerge
 // 地址：0x47834
 // 组件：libxml2.so.2.7.8

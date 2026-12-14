@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_free_urb、kfree 的调用。
+// 功能：释放 usb_sg_request 中已分配的 URB 数组及其 URB，并清零请求计数和指针。
 // 名称：sg_clean
 // 地址：0xc05c1a3c
 // 组件：Linux

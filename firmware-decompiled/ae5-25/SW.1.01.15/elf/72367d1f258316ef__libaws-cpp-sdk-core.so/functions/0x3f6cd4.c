@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 c_str、aws_byte_cursor_from_c_str 的调用。
+// 功能：把 HttpClientConnectionProxyOptions 转成原始 aws_http_proxy_options：清零结构，拷贝 host/port、可选 TLS 连接句柄和代理策略，初始化代理策略和认证信息。
 // 名称：InitializeRawProxyOptions
 // 地址：0x3f6cd4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_aes_crypt_ecb、mbedtls_aes_setkey_enc 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 mbedtls_aes_crypt_ecb、mbedtls_aes_setkey_enc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00020d4c
 // 地址：0x20d4c
 // 组件：libaiot.so

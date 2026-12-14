@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 pvVar3 偏移 4 处的操作。
+// 功能：实现 AddVarint：设置、写入或发送数据；调用 google::protobuf::UnknownFieldSet::AddVarint、operator_new、_M_realloc_insert<google::protobuf::UnknownField_const&>，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：AddVarint
 // 地址：0x91840
 // 组件：libprotobuf.so.8.0.0

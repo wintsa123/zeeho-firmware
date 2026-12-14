@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::button_click_logo：logo 按钮点击处理；输出带时间戳日志 [BaseWidget] ... button_click_logo 后，调用 this+0x44 对象 vtable+0xdc 的点击处理接口。
 // 名称：button_click_logo
 // 地址：0xfe4ec
 // 组件：libdashclustoractivity.so

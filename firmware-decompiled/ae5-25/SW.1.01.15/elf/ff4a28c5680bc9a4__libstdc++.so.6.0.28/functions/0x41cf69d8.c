@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、SUB41 的调用。
+// 功能：实现 _M_extract_via_format：查询、读取或获取所需数据；调用 use_facet<std::__timepunct<char>>、use_facet<std::ctype<char>>、strlen、_M_extract_num、widen，使用字符串 "%H:%M:%S"，并访问全局量 DAT_41d3c7f4，按多分支选择处理路径。
 // 名称：_M_extract_via_format
 // 地址：0x41cf69d8
 // 组件：libstdc++.so.6.0.28

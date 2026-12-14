@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_server_bootstrap_release、aws_tls_connection_options_clean_up 的调用。
+// 功能：销毁服务器连接参数：调用回调、清理 TLS 选项并释放引导引用
 // 名称：FUN_00456800
 // 地址：0x456800
 // 组件：libaws-cpp-sdk-core.so

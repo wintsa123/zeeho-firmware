@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：设置 dentry 的 d_op 操作表并同步派生标志：按 d_op 是否提供 d_revalidate/d_weak_revalidate/d_hash/d_compare/d_delete/d_init 等设置 DCACHE_OP_* 位，并处理 DCACHE_OP_WEAK_REVALIDATE 的 WARN。
 // 名称：d_set_d_op
 // 地址：0xc049ff00
 // 组件：Linux

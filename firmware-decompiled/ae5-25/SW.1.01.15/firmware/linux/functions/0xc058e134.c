@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _regmap_write 的调用。
+// 功能：寄存器异步写入接口：加锁调用 _regmap_write 并允许异步完成。
 // 名称：regmap_write_async
 // 地址：0xc058e134
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___d_drop 的调用。
+// 功能：d_drop 入口：在 d_lock 下检查 dentry 是否 hashed，若在哈希中则调用 ___d_drop 摘除。
 // 名称：d_drop
 // 地址：0xc04a0564
 // 组件：Linux

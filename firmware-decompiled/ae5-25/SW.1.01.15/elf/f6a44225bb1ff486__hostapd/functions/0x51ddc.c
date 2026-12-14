@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_alloc、nlmsg_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 nlmsg_alloc、FUN_000497fc、nlmsg_free、FUN_0004971e，操作全局量 LAB_000517d8_1，根据条件分支处理，返回处理结果。
 // 名称：FUN_00051ddc
 // 地址：0x51ddc
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、device_destroy 的调用。
+// 功能：HID 设备节点管理：hidg 设备为空时打印 hidg_dev_handle 并返回；已有 hid 设备时打印 hid_unkown 并 device_destroy 销毁字符设备，否则用 class_create 创建 apple_hid 类并 device_create 建立 hidg 字符设备节点、保存 class/dev_t。
 // 名称：hidg_dev_handle
 // 地址：0xc05dd7d0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 layoutFinished、QBasicTimer::start 的调用。
+// 功能：实现 doLayout：处理相关业务逻辑；调用 QTextDocumentLayout::doLayout、FUN_41b2e3e4、FUN_41b388b0、FUN_41b367b0、FUN_41b3aa24，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：doLayout
 // 地址：0x41b3ab5c
 // 组件：libQt5Gui.so.5.3.2

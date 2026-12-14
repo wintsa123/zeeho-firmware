@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：实现 addresses_show：处理相关业务逻辑；调用 sprintf，使用字符串 "%pM "，根据条件分支处理，包含循环遍历。
 // 名称：addresses_show
 // 地址：0x11914
 // 组件：cfg80211.ko

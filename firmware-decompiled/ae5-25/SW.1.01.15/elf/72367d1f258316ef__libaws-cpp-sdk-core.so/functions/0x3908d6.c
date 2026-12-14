@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Memory::GetMemorySystem 的调用。
+// 功能：非空指针优先交由 MemorySystem 的虚释放接口回收；内存系统为空时回退 free，空指针直接忽略。
 // 名称：Free
 // 地址：0x3908d6
 // 组件：libaws-cpp-sdk-core.so

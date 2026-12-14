@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、fsnotify_recalc_mask 的调用。
+// 功能：销毁 inode mark：校验 mark 未处于 connector 计数状态，从 inode 的 mark 链表摘除并清空指针，再调用 fsnotify_recalc_mask 重算 inode 事件掩码
 // 名称：fsnotify_destroy_inode_mark
 // 地址：0xc04b8ea4
 // 组件：Linux

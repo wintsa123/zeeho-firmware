@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：清空数组列表元素并重置长度
 // 名称：FUN_0045ba24
 // 地址：0x45ba24
 // 组件：libaws-cpp-sdk-core.so

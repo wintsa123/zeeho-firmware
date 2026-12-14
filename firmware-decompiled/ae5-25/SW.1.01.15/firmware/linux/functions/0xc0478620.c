@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：VMA 区间树子树搜索：按 [start,end) 与节点 [vm_pgoff, vm_pgoff+length) 做重叠比较，结合子树上界选择分支，返回第一个重叠 VMA 或 NULL。
 // 名称：vma_interval_tree_subtree_search
 // 地址：0xc0478620
 // 组件：Linux

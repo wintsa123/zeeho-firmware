@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x298 处的操作。
+// 功能：延迟 compaction：递增 defer 计数，达到阈值则增加 defer_shift 直到上限。
 // 名称：defer_compaction
 // 地址：0xc047790c
 // 组件：Linux

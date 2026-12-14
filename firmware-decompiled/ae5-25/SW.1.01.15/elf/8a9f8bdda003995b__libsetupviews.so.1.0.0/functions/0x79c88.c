@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupEqView::exeFadeBalanceSetting：记录 fade/balance 数值后调用 AudioControl::setFadeBalance 设置前后声场与左右平衡，并保存该设置项。
 // 名称：exeFadeBalanceSetting
 // 地址：0x79c88
 // 组件：libsetupviews.so.1.0.0

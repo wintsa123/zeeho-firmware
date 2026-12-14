@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 class kobject：调用类自定义的 class_release 回调后释放 class_private 分配块。
 // 名称：class_release
 // 地址：0xc0585f58
 // 组件：Linux

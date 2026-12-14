@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：退出 nohz 空闲：清除 idle 标志，刷新 idle/iowait 统计，更新 jiffies，取消定时器空闲标记并重启 tick，最后按经过时间做 idle 计数补偿。
 // 名称：tick_nohz_idle_exit
 // 地址：0xc044f938
 // 组件：Linux

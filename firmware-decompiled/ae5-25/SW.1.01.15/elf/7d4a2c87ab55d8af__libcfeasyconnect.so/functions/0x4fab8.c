@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qRound 的调用。
+// 功能：QRectF::toRect：把浮点矩形四个分量分别 qRound 为整数矩形，宽高换算为右/下坐标减一。
 // 名称：toRect
 // 地址：0x4fab8
 // 组件：libcfeasyconnect.so

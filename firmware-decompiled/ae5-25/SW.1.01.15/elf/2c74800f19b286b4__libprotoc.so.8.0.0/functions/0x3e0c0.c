@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CodeGeneratorResponse_File::ByteSize 的调用。
+// 功能：实现 ByteSize：检查条件或比较数据并返回判断结果；调用 google::protobuf::compiler::CodeGeneratorResponse::ByteSize、google::protobuf::io::CodedOutputStream::VarintSize32Fallback、CodeGeneratorResponse_File::ByteSize、google::protobuf::internal::WireFormat::ComputeUnknownFieldsSize，根…
 // 名称：ByteSize
 // 地址：0x3e0c0
 // 组件：libprotoc.so.8.0.0

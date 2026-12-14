@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMatrix4x4::translate、QMatrix4x4::scale 的调用。
+// 功能：实现 applyTo：处理相关业务逻辑；调用 QGraphicsScale::applyTo、QMatrix4x4::translate、QMatrix4x4::scale，返回处理结果。
 // 名称：applyTo
 // 地址：0x419766d8
 // 组件：libQt5Widgets.so.5.3.2

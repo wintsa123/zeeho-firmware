@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrdup、strsep 的调用。
+// 功能：sysctl 设置允许的拥塞控制算法：kstrdup 后按空格 strsep 拆分校验算法名，构建 16 位允许位图，至少保留一个，失败恢复原值。
 // 名称：tcp_set_allowed_congestion_control
 // 地址：0xc066e964
 // 组件：Linux

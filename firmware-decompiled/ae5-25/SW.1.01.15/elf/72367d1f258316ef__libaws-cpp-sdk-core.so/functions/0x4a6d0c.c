@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：分配并初始化连接加密参数：绑定密码套件、哈希，清零密钥和序列号
 // 名称：FUN_004a6d0c
 // 地址：0x4a6d0c
 // 组件：libaws-cpp-sdk-core.so

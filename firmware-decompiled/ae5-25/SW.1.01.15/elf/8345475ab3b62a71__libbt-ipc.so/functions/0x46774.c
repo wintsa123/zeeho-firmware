@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageCancel、a2dp_sink_audio_disconnect 的调用。
+// 功能：停止 A2DP 音频：取消定时消息0x32、断开音频并调用 HAL 停止接口，输出调试日志。
 // 名称：a2dp_sink_audio_stop
 // 地址：0x46774
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_ie、dbg_rtw_malloc 的调用。
+// 功能：实现 rtw_remove_bcn_ie：清理、释放相关资源或注销对象；调用 rtw_get_ie、dbg_rtw_malloc、_rtw_memcpy、dbg_rtw_mfree，使用字符串 "rtw_remove_bcn_ie"，并访问全局量 LAB_0004f43a，根据条件分支处理。
 // 名称：rtw_remove_bcn_ie
 // 地址：0x4f400
 // 组件：8821cs.ko

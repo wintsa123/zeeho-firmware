@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、phydm_api_set_txagc 的调用。
+// 功能：实现 phydm_set_txagc：设置、写入或发送数据；调用 snprintf、phydm_api_set_txagc，使用字符串 "Write path-%d rate_idx-0x%x fail "，并访问全局量 LAB_000cd526，根据条件分支处理。
 // 名称：phydm_set_txagc
 // 地址：0xcd4ee
 // 组件：8821cs.ko

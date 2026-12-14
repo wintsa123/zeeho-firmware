@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 服务端 ccs 接收；入参 param_1，主要调用 FUN_00527c34、FUN_004f3c00、FUN_004f3dc8、FUN_004bd5e0，并写入 p1+0xb4、p1+0x244 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00527f04
 // 地址：0x527f04
 // 组件：libaws-cpp-sdk-core.so

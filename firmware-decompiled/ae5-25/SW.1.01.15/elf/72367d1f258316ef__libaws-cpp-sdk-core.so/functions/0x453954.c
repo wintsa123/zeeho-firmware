@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xc 处的操作。
+// 功能：在槽位右侧插入新槽位并维护双向链指针
 // 名称：aws_channel_slot_insert_right
 // 地址：0x453954
 // 组件：libaws-cpp-sdk-core.so

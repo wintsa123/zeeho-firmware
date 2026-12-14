@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access、__xstat 的调用。
+// 功能：实现 patch_qcom_get_addr_from_file：查询、读取或获取所需数据；调用 access、__xstat、driver_get_log_level、fprintf、open，使用字符串 "/tmp/nv/bluetooth_tmp_mac_addr"，根据条件分支处理，包含循环遍历。
 // 名称：patch_qcom_get_addr_from_file
 // 地址：0x2d9d8
 // 组件：libGbtsDriver.so

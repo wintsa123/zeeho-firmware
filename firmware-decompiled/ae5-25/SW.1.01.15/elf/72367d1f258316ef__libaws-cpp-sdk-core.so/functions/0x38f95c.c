@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、__assert_fail 的调用。
+// 功能：清理 CRT 日志重定向状态：取全局共享 CRT 日志实例，断言 p_impl==&s_sdkCrtLogger 后执行底层清理/关闭。
 // 名称：FUN_0038f95c
 // 地址：0x38f95c
 // 组件：libaws-cpp-sdk-core.so

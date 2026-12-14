@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_free、plist_dict_get_item 的调用。
+// 功能：实现 mobileactivation_create_activation_info_with_session：初始化、分配或创建对象并建立所需关联；调用 FUN_000210b4、FUN_000211a0、plist_free、plist_dict_get_item、plist_copy，使用字符串 "CreateTunnel1ActivationInfoRequest"，根据条件分支处理，读写参数对象字段。
 // 名称：mobileactivation_create_activation_info_with_session
 // 地址：0x21374
 // 组件：libimobiledevice-1.0.so.6.0.1

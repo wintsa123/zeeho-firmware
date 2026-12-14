@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 CsrBtCmReadEncryptionKeySizeReqHandler：查询、读取或获取所需数据；调用 CsrPmemAlloc、CsrSchedMessagePut、dm_hci_read_encryption_key_size、CsrBtCmCallbackSendSimpleBlock、__stack_chk_fail，操作全局量 DAT_0019a7a1，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmReadEncryptionKeySizeReqHandler
 // 地址：0x19a820
 // 组件：libGbtsTask.so

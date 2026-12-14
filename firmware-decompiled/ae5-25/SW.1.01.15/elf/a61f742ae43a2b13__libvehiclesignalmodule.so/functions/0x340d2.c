@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string 的调用。
+// 功能：在目标节点 +0x10 与 +0x28 处分别拷贝构造两个 std::string，即把 param_2 指向的键值对写入树节点。
 // 名称：FUN_000340d2
 // 地址：0x340d2
 // 组件：libvehiclesignalmodule.so

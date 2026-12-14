@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFBCreate、qgetenv 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 DirectFBCreate、qgetenv、QByteArray::toInt、DirectFBErrorFatal、FUN_0001c0f8，使用字符串 "QDirectFBConvenience: error creating DirectFB…"，并访问全局量 DAT_0003450c，根据条件分支处理。
 // 名称：FUN_0001b008
 // 地址：0x1b008
 // 组件：libqdirectfb.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_dir、kernfs_put 的调用。
+// 功能：移除 kobject 的 sysfs 目录并释放 kernfs 节点
 // 名称：kobject_del.part.0
 // 地址：0xc052fa94
 // 组件：Linux

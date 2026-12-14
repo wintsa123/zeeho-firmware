@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、builtin_strncpy 的调用。
+// 功能：上报驾驶状态事件（type 9），发送 ECDrivingStatus 枚举值。
 // 名称：uploadDrivingStatus
 // 地址：0x57ab0
 // 组件：libECSDKFramework.so

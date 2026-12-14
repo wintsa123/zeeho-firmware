@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_kmalloc、__memzero 的调用。
+// 功能：按新选项集合重分配IPv6套接字选项内存：计算总长度sock_kmalloc，__memzero清零后逐项ipv6_renew_option复制内容并释放旧缓冲。
 // 名称：ipv6_renew_options
 // 地址：0xc06b8258
 // 组件：Linux

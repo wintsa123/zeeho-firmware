@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 WebRtcSpl_AffineTransformVector：转换、编码或序列化数据；包含循环遍历，读写参数对象字段。
 // 名称：WebRtcSpl_AffineTransformVector
 // 地址：0x28088
 // 组件：libwapm.so

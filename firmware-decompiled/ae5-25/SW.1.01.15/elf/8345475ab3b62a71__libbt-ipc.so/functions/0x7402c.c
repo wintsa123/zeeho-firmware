@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：按 16 位服务 UUID 发起主服务发现：绑定连接并设置 30 秒超时，将短 UUID 扩展为蓝牙基 UUID 并置状态 3 驱动请求。
 // 名称：gatt_client_discover_primary_services_by_uuid16
 // 地址：0x7402c
 // 组件：libbt-ipc.so

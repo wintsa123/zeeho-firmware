@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jent_get_nstime、jent_fold_time 的调用。
+// 功能：Jitterentropy 熵源初始化与自检：多次读取纳秒时间并执行时间折叠/差分，测试时钟是否可用、是否存在卡滞或过短时延，根据检测结果返回 0 或错误码。
 // 名称：jent_entropy_init
 // 地址：0xc051214c
 // 组件：Linux

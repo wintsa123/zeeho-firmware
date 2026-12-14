@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::ServiceRequest::Flags、allocator 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001918cc、AlibabaCloud::OSS::ServiceRequest::Flags、allocator、std::__cxx11::string::string、AlibabaCloud::OSS::HttpResponse::request，使用字符串 "x-oss-hash-crc64ecma-by-client"，根据条件分支处理。
 // 名称：FUN_00189024
 // 地址：0x189024
 // 组件：libalibabacloud-oss-cpp-sdk.so

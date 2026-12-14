@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteVarint64 的调用。
+// 功能：实现 SerializeWithCachedSizes：转换、编码或序列化数据；调用 google::protobuf::SourceCodeInfo_Location::SerializeWithCachedSizes、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteVarint64、internal::WireFormatLite::WriteString、internal::WireFormat::SerializeUnk…
 // 名称：SerializeWithCachedSizes
 // 地址：0x722a8
 // 组件：libprotobuf.so.8.0.0

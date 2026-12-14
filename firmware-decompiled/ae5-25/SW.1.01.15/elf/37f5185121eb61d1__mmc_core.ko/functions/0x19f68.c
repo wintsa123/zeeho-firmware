@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mmc_get_card 的调用。
+// 功能：实现 mmc_ext_csd_open：初始化、分配或创建对象并建立所需关联；调用 kmem_cache_alloc、mmc_get_card、mmc_get_ext_csd、mmc_put_card、kfree，使用字符串 "%02x"，根据条件分支处理，包含循环遍历。
 // 名称：mmc_ext_csd_open
 // 地址：0x19f68
 // 组件：mmc_core.ko

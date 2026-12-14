@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GENERAL_NAME_new、X509_NAME_set 的调用。
+// 功能：实现 OCSP_request_set1_name：设置、写入或发送数据；调用 GENERAL_NAME_new、X509_NAME_set、GENERAL_NAME_free，根据条件分支处理，返回处理结果。
 // 名称：OCSP_request_set1_name
 // 地址：0x1226cc
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ApiAllocator、aws_json_value_new_array 的调用。
+// 功能：向当前 JSON 对象写入字符串数组（键 const char*）：用 ApiAllocator 创建 aws_json_value 数组，遍历 vector<CrtString> 逐个创建字符串元素并添加，最后 WithNewKeyValue 挂接。
 // 名称：WithArray
 // 地址：0x3e8fea
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 _FUN_00331ee0 + 0x331ed6。
+// 功能：返回基类 RetryStrategy 的静态策略名称字符串地址
 // 名称：GetStrategyName
 // 地址：0x331ec8
 // 组件：libaws-cpp-sdk-core.so

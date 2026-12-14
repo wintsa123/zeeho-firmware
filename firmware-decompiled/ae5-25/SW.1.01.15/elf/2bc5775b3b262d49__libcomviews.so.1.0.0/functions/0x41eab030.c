@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：打印 get_qrInfo 调试日志（当前无其他逻辑）。
 // 名称：get_qrInfo
 // 地址：0x41eab030
 // 组件：libcomviews.so.1.0.0

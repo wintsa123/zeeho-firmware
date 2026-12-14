@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_2 偏移 0x69 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DNSServiceRegister、FUN_0003345c、FUN_0003cd9c、FUN_00036cc8、FUN_00035cc8，使用字符串 "regservice_callback: srs is NULL %d"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_000398f8
 // 地址：0x398f8
 // 组件：mdnsd

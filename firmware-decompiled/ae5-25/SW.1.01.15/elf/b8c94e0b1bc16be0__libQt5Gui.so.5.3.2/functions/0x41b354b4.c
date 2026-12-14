@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b35824、FUN_41ae3b82。
+// 功能：实现 handlerForObject：处理相关业务逻辑；调用 QAbstractTextDocumentLayout::handlerForObject、FUN_41b35824、FUN_41ae3b82、FUN_41ad7864，根据条件分支处理，返回处理结果。
 // 名称：handlerForObject
 // 地址：0x41b354b4
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；InfoModuleImpl moduleInitialized 中可见建立信号连接，间接调用目标待核。
+// 功能：根据模块初始化事件把对应服务信号接到信息模块的处理槽上。
 // 名称：moduleInitialized
 // 地址：0x4209a610
 // 组件：libinfomodule.so

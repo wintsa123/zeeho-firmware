@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 26 · 未确认 4 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 26 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/logset`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-用户态程序 · entry、\~sp。以下功能依据静态注释推断。
+用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x109c8](functions/0x109c8.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x10c30](functions/0x10c30.c) 析构 sp 对象。
-- [0x10c64](functions/0x10c64.c) 析构 sp 对象。
+- [0x10874](functions/0x10874.c) 内部函数：作为内部辅助例程执行数据处理；调用 android::defaultServiceManager、android::String16::String16、android::RefBase::incStrong、android::RefBase::decStrong、sp，使用字符串 "LogService"，并访问全局量 LAB\_0001096a，根据条件分支处理。
+- [0x10a88](functions/0x10a88.c) 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 strcmp、fputs，使用字符串 "UART\_OUTPUT"，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 
-[0x107b8](functions/0x107b8.c) → [0x109f8](functions/0x109f8.c) · [0x10874](functions/0x10874.c) → [0x10c4a](functions/0x10c4a.c) · [0x10874](functions/0x10874.c) → [0x10a88](functions/0x10a88.c) · [0x10a6c](functions/0x10a6c.c) → [0x10a1c](functions/0x10a1c.c) · [0x10c80](functions/0x10c80.c) → [0x107b8](functions/0x107b8.c)
+[0x10874](functions/0x10874.c) → [0x10c4a](functions/0x10c4a.c) · [0x10874](functions/0x10874.c) → [0x10a88](functions/0x10a88.c) · [0x107b8](functions/0x107b8.c) → [0x109f8](functions/0x109f8.c) · [0x10a6c](functions/0x10a6c.c) → [0x10a1c](functions/0x10a1c.c) · [0x10c80](functions/0x10c80.c) → [0x107b8](functions/0x107b8.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 const 的调用。
+// 功能：实现 AddPathSegments<char_const(&)[24]>：设置、写入或发送数据；调用 char_const、Http::URI::AddPathSegments<char_const*>。
 // 名称：AddPathSegments<char_const(&)[24]>
 // 地址：0x2d1db4
 // 组件：libaws-cpp-sdk-s3.so

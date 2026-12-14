@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_file_ns、sysfs_remove_groups 的调用。
+// 功能：移除设备在 sysfs 下注册的全部属性：设备属性文件及 class/bus/dev 的 attribute groups。
 // 名称：device_remove_attrs
 // 地址：0xc0582d98
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_EncryptInit_ex、EVP_CIPHER_CTX_block_size 的调用。
+// 功能：实现 CMAC_Init：初始化、分配或创建对象并建立所需关联；调用 EVP_EncryptInit_ex、EVP_CIPHER_CTX_block_size、EVP_CIPHER_CTX_cipher、EVP_CIPHER_CTX_set_key_length、EVP_Cipher，操作全局量 DAT_00373fcc、LAB_0021bb62，根据条件分支处理，包含循环遍历。
 // 名称：CMAC_Init
 // 地址：0x21bacc
 // 组件：libECSDK.so

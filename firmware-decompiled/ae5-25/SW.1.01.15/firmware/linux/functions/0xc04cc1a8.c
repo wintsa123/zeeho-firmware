@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_iattrs 的调用。
+// 功能：把 iattr 修改应用到 kernfs 节点属性：按 iattr->ia_valid 的 ATTR_UID/ATTR_GID/ATTR_ATIME/ATTR_MTIME/ATTR_CTIME/ATTR_MODE 分别更新 kernfs_iattrs 中的 uid、gid、时间戳和 mode，并同步节点本身的 mode 字段；分配 iattr 失败返回 -ENOMEM(-12)。
 // 名称：__kernfs_setattr
 // 地址：0xc04cc1a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 _halrf_get_efuse_tssi_offset_8733b：查询、读取或获取所需数据；调用 printk、offset_index，使用字符串 "%s%sRTW: [RF] [RF]=====>%s channel=%d offset_…"，根据条件分支处理，读写参数对象字段。
 // 名称：_halrf_get_efuse_tssi_offset_8733b
 // 地址：0x104ae4
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_41dc3328、FUN_41d89724，操作全局量 DAT_41e644a0、LAB_41d8a088，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41d8a068
 // 地址：0x41d8a068
 // 组件：libc-2.30.so

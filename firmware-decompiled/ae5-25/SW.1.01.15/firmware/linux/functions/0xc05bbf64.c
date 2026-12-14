@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_disconnect、usb_kill_urb 的调用。
+// 功能：停止 hub 活动：取消延时工作、冲刷工作队列并在需要时断开端口子设备。
 // 名称：hub_quiesce
 // 地址：0xc05bbf64
 // 组件：Linux

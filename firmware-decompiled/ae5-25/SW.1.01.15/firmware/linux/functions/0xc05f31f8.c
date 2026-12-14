@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、get_cpu_idle_time_us 的调用。
+// 功能：ondemand 调速器每 policy 数据初始化：分配 dbs_data 并设置默认采样率、上阈值、io_is_busy、ignore_nice_load 等参数。
 // 名称：od_init
 // 地址：0xc05f31f8
 // 组件：Linux

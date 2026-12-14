@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_mallocz 的调用。
+// 功能：实现 av_audio_resample_init：初始化、分配或创建对象并建立所需关联；调用 av_log、av_mallocz、VectorSignedToFloat、av_get_bytes_per_sample、av_audio_convert_alloc，使用字符串 "s:"，并访问全局量 DAT_0050a007，根据条件分支处理。
 // 名称：av_audio_resample_init
 // 地址：0x2f576c
 // 组件：libavcodec.so.56.13.100

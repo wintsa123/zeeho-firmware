@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、kernel_sendmsg 的调用。
+// 功能：sendpage 的通用回退实现：把页内偏移转换为线性地址填入 iovec，然后调用 kernel_sendmsg 发送该页片段。
 // 名称：sock_no_sendpage
 // 地址：0xc0618b24
 // 组件：Linux

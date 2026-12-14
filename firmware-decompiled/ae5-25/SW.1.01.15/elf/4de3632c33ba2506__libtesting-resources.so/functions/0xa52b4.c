@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::setw 的调用。
+// 功能：PrintTo(char32_t,ostream*)：以大写十六进制输出 "U+XXXX" 形式的 Unicode 码点。
 // 名称：PrintTo
 // 地址：0xa52b4
 // 组件：libtesting-resources.so

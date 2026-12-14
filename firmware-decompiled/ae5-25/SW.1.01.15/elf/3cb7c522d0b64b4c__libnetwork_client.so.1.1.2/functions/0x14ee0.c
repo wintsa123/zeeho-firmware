@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NetworkManager::NetworkManager、android::RefBase::incStrong 的调用。
+// 功能：实现 self：处理相关业务逻辑；调用 network::NetworkManagerItf::self、operator_new、NetworkManager::NetworkManager、android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，返回处理结果。
 // 名称：self
 // 地址：0x14ee0
 // 组件：libnetwork_client.so.1.1.2

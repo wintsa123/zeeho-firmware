@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_skip、avio_rb32 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_skip、avio_rb32、avio_rb64、avformat_new_stream、avio_rl32，使用字符串 "IBAVCODEC_56"，并访问全局量 DAT_000b135c，根据条件分支处理。
 // 名称：FUN_00032608
 // 地址：0x32608
 // 组件：libavformat.so.56.15.102

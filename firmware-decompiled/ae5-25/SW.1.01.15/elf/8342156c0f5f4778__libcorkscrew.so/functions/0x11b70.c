@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、SBORROW4 的调用。
+// 功能：实现 acquire_my_map_info_list：查询、读取或获取所需数据；调用 pthread_mutex_lock、clock_gettime、SBORROW4、FUN_00011b0c、malloc，操作全局量 DAT_00023158、DAT_00023154，根据条件分支处理，读写参数对象字段。
 // 名称：acquire_my_map_info_list
 // 地址：0x11b70
 // 组件：libcorkscrew.so

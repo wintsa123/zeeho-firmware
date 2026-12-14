@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapping 的调用。
+// 功能：判断页是否可回收：检查 mapping 与 PG_mlocked/PG_unevictable 标志。
 // 名称：page_evictable
 // 地址：0xc046e160
 // 组件：Linux

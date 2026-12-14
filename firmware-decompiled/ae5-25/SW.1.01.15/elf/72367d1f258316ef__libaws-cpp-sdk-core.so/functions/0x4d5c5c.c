@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：校验后量子签名算法配置：统计签名方案列表中 scheme 0x390 的出现次数，仅允许 0 或 6，其他数量返回 -1。
 // 名称：FUN_004d5c5c
 // 地址：0x4d5c5c
 // 组件：libaws-cpp-sdk-core.so

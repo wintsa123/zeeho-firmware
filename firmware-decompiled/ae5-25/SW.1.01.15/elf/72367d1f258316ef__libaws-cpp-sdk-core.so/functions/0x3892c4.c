@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ClearError、XMLPrinter::XMLPrinter 的调用。
+// 功能：向给定 FILE 流输出 XMLWriter 生成的文档内容，处理写入及关闭错误并返回错误码。
 // 名称：SaveFile
 // 地址：0x3892c4
 // 组件：libaws-cpp-sdk-core.so

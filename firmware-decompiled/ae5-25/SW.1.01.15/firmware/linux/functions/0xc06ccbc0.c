@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfkey_exit_proc、software_udf 的调用。
+// 功能：退出 PF_KEY net 命名空间：调用 pfkey_exit_proc 删除 /proc/net/pfkey 条目；随后检查 per-net PF_KEY 套接字表指针，非空时 software_udf(2,...) 触发 BUG 检查，否则返回。
 // 名称：pfkey_net_exit
 // 地址：0xc06ccbc0
 // 组件：Linux

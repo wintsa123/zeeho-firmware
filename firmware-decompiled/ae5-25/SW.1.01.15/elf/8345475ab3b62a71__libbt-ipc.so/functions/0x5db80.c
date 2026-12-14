@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：统计当前处于建连阶段（状态 1~5）的连接记录数量。
 // 名称：lib_gap_get_connecting_nr
 // 地址：0x5db80
 // 组件：libbt-ipc.so

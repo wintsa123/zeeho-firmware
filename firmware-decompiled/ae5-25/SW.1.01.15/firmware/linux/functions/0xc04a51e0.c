@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sb_end_write 的调用。
+// 功能：mnt_drop_write_file：对 file->f_path.mnt 执行 mnt_drop_write 的语义：递减 mount 写计数并 __sb_end_write 释放超级块写权限。
 // 名称：mnt_drop_write_file
 // 地址：0xc04a51e0
 // 组件：Linux

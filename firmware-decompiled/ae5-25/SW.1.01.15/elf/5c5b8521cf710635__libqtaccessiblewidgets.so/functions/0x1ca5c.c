@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAccessibleWidget::widget、QWidget::isEnabled 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAccessibleWidget::widget、QWidget::isEnabled、QAccessibleActionInterface::toggleAction、QAccessibleActionInterface::showMenuAction、FUN_0001bd48，操作全局量 LAB_0001ca94、LAB_0001cabe，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001ca5c
 // 地址：0x1ca5c
 // 组件：libqtaccessiblewidgets.so

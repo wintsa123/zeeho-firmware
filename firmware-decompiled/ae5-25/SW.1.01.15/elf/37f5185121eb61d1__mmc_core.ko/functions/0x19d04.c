@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：实现 mmc_ios_show：处理相关业务逻辑；调用 seq_printf、u，使用字符串 "clock:\t\t%u Hz "，并访问全局量 PTR_s_don_t_care_0001acbc，按多分支选择处理路径。
 // 名称：mmc_ios_show
 // 地址：0x19d04
 // 组件：mmc_core.ko

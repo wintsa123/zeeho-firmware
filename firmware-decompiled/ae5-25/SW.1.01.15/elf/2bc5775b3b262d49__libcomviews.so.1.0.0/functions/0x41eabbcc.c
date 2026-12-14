@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qRegisterResourceData 的调用。
+// 功能：Qt 自动生成资源初始化：注册 dialogimages 资源包。
 // 名称：qInitResources_dialogimages
 // 地址：0x41eabbcc
 // 组件：libcomviews.so.1.0.0

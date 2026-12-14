@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_open_net、PDE_DATA 的调用。
+// 功能：打开 /proc/net/ip_tables_names：用 seq_open_net 以 xt_table_seq_ops 打开 seq 文件，并把 PDE_DATA 中的协议族号存入 seq 私有区首字节。
 // 名称：xt_table_open
 // 地址：0xc064df30
 // 组件：Linux

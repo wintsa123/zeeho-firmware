@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_vasprintf、g_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g_vasprintf、g_print、g_free，操作全局量 DAT_000193f4、DAT_0000faa8，根据条件分支处理。
 // 名称：FUN_0000a738
 // 地址：0xa738
 // 组件：gst-play-1.0

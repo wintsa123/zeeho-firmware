@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：实现 __fill_a<unsigned_char>：处理相关业务逻辑；调用 std::__fill_a<unsigned char>、std::__fill_a<unsigned_char>、memset，根据条件分支处理。
 // 名称：__fill_a<unsigned_char>
 // 地址：0x1a3eac
 // 组件：libalibabacloud-oss-cpp-sdk.so

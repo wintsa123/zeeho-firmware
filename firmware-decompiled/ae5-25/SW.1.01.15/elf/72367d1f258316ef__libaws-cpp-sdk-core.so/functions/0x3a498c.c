@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Profile::SetName：设置 profile 名称字符串。
 // 名称：SetName
 // 地址：0x3a498c
 // 组件：libaws-cpp-sdk-core.so

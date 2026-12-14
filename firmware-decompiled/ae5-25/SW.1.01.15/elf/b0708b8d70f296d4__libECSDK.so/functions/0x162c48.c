@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DNSTypeName、LogMsgWithLevel 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 DNSTypeName、LogMsgWithLevel、s、DomainNameHashValue、CacheGroupForName，使用字符串 "CacheRecordRmvEventsForQuestion: ERROR m->Cur…"，并访问全局量 LAB_00162c86，根据条件分支处理。
 // 名称：FUN_00162c48
 // 地址：0x162c48
 // 组件：libECSDK.so

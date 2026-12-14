@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、std::__cxx11::string::_M_assign 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00017c9c、__android_log_print、FUN_000225a6、std::__cxx11::string::_M_assign、FUN_00017d80，使用字符串 "WifiConfig"，并访问全局量 LAB_000227c8，根据条件分支处理。
 // 名称：FUN_0002276c
 // 地址：0x2276c
 // 组件：networkmanager

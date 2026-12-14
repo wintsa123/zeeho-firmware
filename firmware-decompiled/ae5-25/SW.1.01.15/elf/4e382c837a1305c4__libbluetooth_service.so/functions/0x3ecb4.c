@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTPhone_sm_deinit 的调用。
+// 功能：实现 BTPhone_destroy：清理、释放相关资源或注销对象；调用 __android_log_print、FUN_0003eb14、BTPhone_sm_deinit、BT_GL_MutexLock、BT_GL_Free，使用字符串 "%s "，根据条件分支处理，读写参数对象字段。
 // 名称：BTPhone_destroy
 // 地址：0x3ecb4
 // 组件：libbluetooth_service.so

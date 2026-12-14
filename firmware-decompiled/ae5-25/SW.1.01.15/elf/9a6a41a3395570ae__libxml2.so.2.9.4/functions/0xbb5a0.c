@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlListFront、xmlLinkGetData 的调用。
+// 功能：实现 xmlTextWriterEndDTDAttlist：处理相关业务逻辑；调用 xmlListFront、xmlLinkGetData、xmlOutputBufferWriteString、xmlListPopFront，使用字符串 " "，并访问全局量 DAT_000cf9e0，根据条件分支处理。
 // 名称：xmlTextWriterEndDTDAttlist
 // 地址：0xbb5a0
 // 组件：libxml2.so.2.9.4

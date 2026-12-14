@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、BN_usub 的调用。
+// 功能：实现 ec_GFp_simple_invert：处理相关业务逻辑；调用 EC_POINT_is_at_infinity、BN_usub，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ec_GFp_simple_invert
 // 地址：0x2338b0
 // 组件：libECSDK.so

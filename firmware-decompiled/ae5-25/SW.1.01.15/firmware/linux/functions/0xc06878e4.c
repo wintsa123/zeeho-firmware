@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_diag_save_cookie、__memzero 的调用。
+// 功能：填充inet_diag_msg公共字段：family、state、timer、cookie（sock_diag_save_cookie）及部分地址字段。
 // 名称：inet_diag_msg_common_fill
 // 地址：0xc06878e4
 // 组件：Linux

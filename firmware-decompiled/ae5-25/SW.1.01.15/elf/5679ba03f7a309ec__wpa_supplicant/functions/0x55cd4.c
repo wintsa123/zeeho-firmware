@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00024f92、FUN_00054d1c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00024f92、FUN_00054d1c、FUN_0005918a、FUN_00054846、c，使用字符串 "Unknown peer Listen channel: country=%c%c(0x%…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00055cd4
 // 地址：0x55cd4
 // 组件：wpa_supplicant

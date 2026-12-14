@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl::isValid 的调用。
+// 功能：实现 home：处理相关业务逻辑；调用 QTextBrowser::home、QUrl::isValid，根据条件分支处理，返回处理结果。
 // 名称：home
 // 地址：0x418fe996
 // 组件：libQt5Widgets.so.5.3.2

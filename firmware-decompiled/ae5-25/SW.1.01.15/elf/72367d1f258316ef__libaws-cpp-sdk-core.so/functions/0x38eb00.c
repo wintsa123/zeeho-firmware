@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回当前 AES-GCM 密钥位数。
 // 名称：GetKeyLengthBits
 // 地址：0x38eb00
 // 组件：libaws-cpp-sdk-core.so

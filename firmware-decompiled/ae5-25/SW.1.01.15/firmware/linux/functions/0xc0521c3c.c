@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的初始化路径（blk_mq_init_allocated_queue），调用 __alloc_percpu、blk_mq_sysfs_init、kmem_cache_alloc。
+// 功能：初始化已分配的 request_queue 的 mq 部分：设置 tag_set 共享、初始化 percpu 引用、sysfs、hctx 数组和软队列映射，并注册 make_request/softirq_done 钩子与超时。
 // 名称：blk_mq_init_allocated_queue
 // 地址：0xc0521c3c
 // 组件：Linux

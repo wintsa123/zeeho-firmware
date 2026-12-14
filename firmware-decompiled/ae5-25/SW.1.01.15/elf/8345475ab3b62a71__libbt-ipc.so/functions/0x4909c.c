@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcpy、strcat 的调用。
+// 功能：拉取 AVRCP 封面图片：检查文件存在与句柄，连接远端后调用 lib_bip_pull_cover_art 并记录状态。
 // 名称：coverart_pull_image
 // 地址：0x4909c
 // 组件：libbt-ipc.so

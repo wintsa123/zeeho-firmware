@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iov_iter_pipe_part_0、warn_slowpath_null 的调用。
+// 功能：初始化基于 pipe_inode_info 的 iov_iter：绑定 pipe 指针、起始页偏移与长度，设置零拷贝/页迭代类型。
 // 名称：iov_iter_pipe
 // 地址：0xc053b648
 // 组件：Linux

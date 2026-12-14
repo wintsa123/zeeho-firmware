@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextStream::QTextStream、QVariant::toPointF 的调用。
+// 功能：实现 commandDescription：处理相关业务逻辑；调用 QPaintBuffer::commandDescription、operator_new、QTextStream::QTextStream、FUN_41b25742、FUN_41ad6b32，使用字符串 "Cmd_Save"，并访问全局量 LAB_41ba923c，按多分支选择处理路径。
 // 名称：commandDescription
 // 地址：0x41ba9180
 // 组件：libQt5Gui.so.5.3.2

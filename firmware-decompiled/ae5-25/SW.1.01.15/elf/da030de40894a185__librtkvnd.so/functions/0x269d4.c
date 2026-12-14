@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、userial_vendor_usb_ioctl 的调用。
+// 功能：实现 hw_usb_config_cback：处理相关业务逻辑；调用 bw_debug、userial_vendor_usb_ioctl、free、FUN_00025d60、rtk_get_bt_firmware，使用字符串 "vendor lib fwcfg aborted!!!"，并访问全局量 LAB_00026a5a，按多分支选择处理路径。
 // 名称：hw_usb_config_cback
 // 地址：0x269d4
 // 组件：librtkvnd.so

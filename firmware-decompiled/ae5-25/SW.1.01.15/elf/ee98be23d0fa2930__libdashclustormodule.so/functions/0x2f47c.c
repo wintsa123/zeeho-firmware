@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList 指针元素释放器：逆序对每个非空元素调用 operator_delete(元素, 8) 后释放 QList 数据块。
 // 名称：FUN_0002f47c
 // 地址：0x2f47c
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：实现 av_get_sample_fmt_string：查询、读取或获取所需数据；调用 snprintf，使用字符串 "name depth"，并访问全局量 DAT_00045560，根据条件分支处理。
 // 名称：av_get_sample_fmt_string
 // 地址：0x2e6b0
 // 组件：libavutil.so.54.15.100

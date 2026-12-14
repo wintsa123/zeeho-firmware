@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ObexUtilServPutResponse 的调用。
+// 功能：实现 CsrBtOpsPutResHandler：设置、写入或发送数据；调用 __stack_chk_fail、ObexUtilServPutResponse，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtOpsPutResHandler
 // 地址：0x158024
 // 组件：libGbtsTask.so

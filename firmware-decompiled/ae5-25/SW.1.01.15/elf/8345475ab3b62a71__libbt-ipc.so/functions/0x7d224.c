@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 computeBitneed、oneChannelBitAllocation 的调用。
+// 功能：执行 SBC 单声道位分配：计算 bitneed 后调用 oneChannelBitAllocation 分配各子带位数。
 // 名称：monoBitAllocation
 // 地址：0x7d224
 // 组件：libbt-ipc.so

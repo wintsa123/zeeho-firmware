@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeleteBucketLoggingRequest::DeleteBucketLoggingRequest、DeleteBucketLoggingRequest 的调用。
+// 功能：实现 DeleteBucketLogging：清理、释放相关资源或注销对象；调用 AlibabaCloud::OSS::OssClient::DeleteBucketLogging、FUN_0017cf3a、DeleteBucketLoggingRequest::DeleteBucketLoggingRequest、FUN_00189ee2、DeleteBucketLoggingRequest::~DeleteBucketLoggingRequest，返回处理结果。
 // 名称：DeleteBucketLogging
 // 地址：0x16fa6c
 // 组件：libalibabacloud-oss-cpp-sdk.so

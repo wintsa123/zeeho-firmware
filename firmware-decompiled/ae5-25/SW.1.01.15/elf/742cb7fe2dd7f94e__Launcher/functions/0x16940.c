@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、QMessageLogger::QMessageLogger 的调用。
+// 功能：SIGSEGV 信号处理器：记录信号与故障信息、线程名和回溯栈，复位信号处理并以 -1 退出进程。
 // 名称：FUN_00016940
 // 地址：0x16940
 // 组件：Launcher

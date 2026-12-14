@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys、neigh_table_init 的调用。
+// 功能：初始化 IPv6 邻居发现子系统：注册 pernet 子系统、邻居表和邻居 sysctl 参数。
 // 名称：ndisc_init
 // 地址：0xc07f2818
 // 组件：Linux

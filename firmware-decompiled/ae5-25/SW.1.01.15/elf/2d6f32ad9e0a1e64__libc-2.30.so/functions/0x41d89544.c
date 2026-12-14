@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、_dl_mcount_wrapper_check 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、_dl_mcount_wrapper_check，使用字符串 "irreversible != NULL"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41d89544
 // 地址：0x41d89544
 // 组件：libc-2.30.so

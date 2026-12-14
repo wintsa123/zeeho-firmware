@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的挂起路径（usb_suspend），调用 usb_driver_release_interface、usb_suspend_both、__pm_runtime_resume。
+// 功能：设备 suspend 回调：先解绑禁止自动挂起的接口，再根据 suspend 类型调用 usb_suspend_both 挂起设备与接口，autosuspend 时处理运行时 PM 状态。
 // 名称：usb_suspend
 // 地址：0xc05c4510
 // 组件：Linux

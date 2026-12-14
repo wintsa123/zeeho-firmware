@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 2,519 · 未确认 154 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 2,519 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libECSink.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · ECIntegration、\~ECIntegration、start。以下功能依据静态注释推断。
+共享库 · stop、initialize、playCarTTS。以下功能依据静态注释推断。
 
-- [0x4e1f8](functions/0x4e1f8.c) 构造 ECIntegration 对象。
-- [0x4e634](functions/0x4e634.c) 析构 ECIntegration 对象。
-- [0x4e6c6](functions/0x4e6c6.c) 直接返回常量 1。
+- [0x4e6dc](functions/0x4e6dc.c) 实现 stop：清理、释放相关资源或注销对象；调用 ECIntegration::stop、ECStateMachine::isStopped，返回处理结果。
+- [0x4e6fa](functions/0x4e6fa.c) 实现 initialize：初始化、分配或创建对象并建立所需关联；调用 ECIntegration::initialize、get、fprintf、fputc，使用字符串 "failed to initialize ECSDK, rt=%d"，根据条件分支处理，返回处理结果。
+- [0x4ea66](functions/0x4ea66.c) 实现 playCarTTS：处理相关业务逻辑；调用 ECIntegration::playCarTTS，返回处理结果。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Blueware_RemoveProc、bt_disc_socket 的调用。
+// 功能：打开/重开 SPP 本地 socket /dev/bw_spp，关闭旧句柄并重置 FIFO 槽0xb/0xc后登记事件处理。
 // 名称：FUN_0004da64
 // 地址：0x4da64
 // 组件：libbt-ipc.so

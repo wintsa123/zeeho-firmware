@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、strtol 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strstr、FUN_000feea8、strtol、ap_is_log_enable、get_log_level，使用字符串 "handle"，并访问全局量 LAB_000ff1d2，按多分支选择处理路径。
 // 名称：FUN_000ff024
 // 地址：0xff024
 // 组件：libGbtsTask.so

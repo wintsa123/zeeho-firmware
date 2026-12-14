@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_slot_on_handler_shutdown_complete 的调用。
+// 功能：socket 处理程序关闭完成通知转发
 // 名称：FUN_0046c2d4
 // 地址：0x46c2d4
 // 组件：libaws-cpp-sdk-core.so

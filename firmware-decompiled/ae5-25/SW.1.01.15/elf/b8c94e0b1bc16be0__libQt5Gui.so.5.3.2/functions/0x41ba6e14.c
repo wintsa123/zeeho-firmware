@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QPaintBuffer::~QPaintBuffer。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41baaf68、FUN_41ba6d60、operator_delete、FUN_41adc368、FUN_41baa696，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41ba6e14
 // 地址：0x41ba6e14
 // 组件：libQt5Gui.so.5.3.2

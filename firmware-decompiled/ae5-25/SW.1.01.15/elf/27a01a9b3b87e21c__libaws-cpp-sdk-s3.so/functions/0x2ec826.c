@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_S_right 的调用。
+// 功能：实现 _M_lower_bound：处理相关业务逻辑；调用 _S_key、operator、_S_right、_S_left、_Rb_tree_const_iterator，根据条件分支处理，包含循环遍历。
 // 名称：_M_lower_bound
 // 地址：0x2ec826
 // 组件：libaws-cpp-sdk-s3.so

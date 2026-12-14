@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mem_calloc 的调用。
+// 功能：创建 IMDS 客户端：要求 bootstrap，分配并初始化互斥量、条件变量、响应缓冲区、重试策略，并用配置建立 HTTP 连接。
 // 名称：aws_imds_client_new
 // 地址：0x4085d6
 // 组件：libaws-cpp-sdk-core.so

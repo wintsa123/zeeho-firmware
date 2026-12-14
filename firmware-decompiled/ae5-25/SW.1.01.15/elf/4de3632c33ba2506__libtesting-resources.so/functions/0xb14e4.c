@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string、allocator 的调用。
+// 功能：输出仅包含测试结果级 testsuite 对象的 JSON 片段。
 // 名称：OutputJsonTestSuiteForTestResult
 // 地址：0xb14e4
 // 组件：libtesting-resources.so

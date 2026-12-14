@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cleancache_put_page、__cleancache_invalidate_page 的调用。
+// 功能：从页缓存删除页的内部实现：处理 shmem/cleancache 失效、检查页映射计数告警、radix tree 节点删除、LRU 计数与块设备脏页记账更新。
 // 名称：__delete_from_page_cache
 // 地址：0xc0462924
 // 组件：Linux

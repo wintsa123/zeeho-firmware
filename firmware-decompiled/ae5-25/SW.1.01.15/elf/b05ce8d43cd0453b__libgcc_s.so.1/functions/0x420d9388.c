@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_420d8adc。
+// 功能：实现 _Unwind_RaiseException：处理异常、断言或终止执行流程；调用 FUN_420d8adc。
 // 名称：_Unwind_RaiseException
 // 地址：0x420d9388
 // 组件：libgcc_s.so.1

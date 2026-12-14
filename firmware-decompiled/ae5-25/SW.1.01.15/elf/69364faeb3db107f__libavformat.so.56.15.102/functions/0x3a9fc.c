@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rl32、avio_rb32 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_rl32、avio_rb32、av_log、av_freep、avio_rb64，使用字符串 "Invalid packet size %d, expected size was %d "，并访问全局量 LAB_0003ae32，根据条件分支处理。
 // 名称：FUN_0003a9fc
 // 地址：0x3a9fc
 // 组件：libavformat.so.56.15.102

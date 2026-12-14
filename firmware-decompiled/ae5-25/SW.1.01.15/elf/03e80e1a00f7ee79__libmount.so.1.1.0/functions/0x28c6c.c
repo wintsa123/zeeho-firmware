@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_context_switch_target_ns、mnt_context_is_nocanonicalize 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 mnt_context_switch_target_ns、mnt_context_is_nocanonicalize、FUN_000249a0、mnt_context_get_cache、mnt_resolve_path，操作全局量 LAB_00026660_1，根据条件分支处理，返回处理结果。
 // 名称：FUN_00028c6c
 // 地址：0x28c6c
 // 组件：libmount.so.1.1.0

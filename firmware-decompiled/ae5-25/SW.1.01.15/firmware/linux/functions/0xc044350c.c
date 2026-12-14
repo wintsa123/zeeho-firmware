@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[1] == 0。
+// 功能：把秒+纳秒的 timespec64 换算为 jiffies，溢出时返回 MAX_JIFFY_OFFSET
 // 名称：timespec64_to_jiffies
 // 地址：0xc044350c
 // 组件：Linux

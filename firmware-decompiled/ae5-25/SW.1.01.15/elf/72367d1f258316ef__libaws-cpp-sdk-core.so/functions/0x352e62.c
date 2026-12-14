@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Outcome 的调用。
+// 功能：PrecalculatedHash::Calculate(string)：忽略输入字符串，直接复制对象偏移 0x1c 处保存的预计算 Outcome<Array<uchar>,bool> 返回。
 // 名称：Calculate
 // 地址：0x352e62
 // 组件：libaws-cpp-sdk-core.so

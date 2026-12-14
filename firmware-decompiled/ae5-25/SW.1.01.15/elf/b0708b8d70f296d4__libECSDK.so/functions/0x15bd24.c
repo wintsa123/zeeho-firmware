@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DomainNameHashValue、CacheGroupForName 的调用。
+// 功能：实现 mDNS_StopQuery_internal：查询、读取或获取所需数据；调用 DomainNameHashValue、CacheGroupForName、DNSTypeName、debugf_、s，使用字符串 "UpdateQuestionDuplicates transferred LocalSoc…"，并访问全局量 LAB_0015bdbe，根据条件分支处理。
 // 名称：mDNS_StopQuery_internal
 // 地址：0x15bd24
 // 组件：libECSDK.so

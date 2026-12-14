@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExitedWithCode::ExitedWithCode、ExitedWithCode::operator 的调用。
+// 功能：判断等待到的子进程是否以非零退出码结束。
 // 名称：ExitedUnsuccessfully
 // 地址：0xa07cc
 // 组件：libtesting-resources.so

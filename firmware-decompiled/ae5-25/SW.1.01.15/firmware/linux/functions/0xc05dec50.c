@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 misc_deregister、kfree 的调用。
+// 功能：ADB 功能清理：misc_deregister 注销 ADB misc 设备，kfree 全局 ADB 设备结构并清空指针，同时 kfree 传入的设备缓冲。
 // 名称：adb_function_cleanup
 // 地址：0xc05dec50
 // 组件：Linux

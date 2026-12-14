@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 rf_reg_dump：输出日志或调试信息；调用 printk、seq_printf、RF_Path、rtw_hal_read_rfreg，使用字符串 "%s%sRTW: ======= RF REG ======= "，并访问全局量 LAB_000179fe，根据条件分支处理。
 // 名称：rf_reg_dump
 // 地址：0x17948
 // 组件：8821cs.ko

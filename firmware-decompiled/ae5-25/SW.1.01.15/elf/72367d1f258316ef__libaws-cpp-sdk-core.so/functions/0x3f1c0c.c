@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ByteCursorFromString 的调用。
+// 功能：设置 SignedBodyValue：用 ByteCursorFromString 取得字符串游标并保存到签名配置的 signed_body_value，控制请求体签名方式。
 // 名称：SetSignedBodyValue
 // 地址：0x3f1c0c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __android_log_btwrite：输出日志或调试信息；操作全局量 DAT_421b410c。
 // 名称：__android_log_btwrite
 // 地址：0x421a1828
 // 组件：liblog.so

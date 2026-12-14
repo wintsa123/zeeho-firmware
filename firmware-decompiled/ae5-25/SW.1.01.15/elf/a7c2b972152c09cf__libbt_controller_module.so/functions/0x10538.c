@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level 的调用。
+// 功能：实现 controller_module_ioctl：处理相关业务逻辑；调用 logsystem_get_level、printf，使用字符串 "[Bt_Stack][BT_CONTROLLER_MODULE_ThirdParty]no…"，根据条件分支处理，读写参数对象字段。
 // 名称：controller_module_ioctl
 // 地址：0x10538
 // 组件：libbt_controller_module.so

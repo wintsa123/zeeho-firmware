@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的查找路径（blk_lookup_devt），调用 class_dev_iter_init、class_dev_iter_next、class_dev_iter_exit。
+// 功能：按名字与分区号查找块设备 dev_t：遍历 block class 设备比对名称，返回整盘或对应分区的 dev_t。
 // 名称：blk_lookup_devt
 // 地址：0xc0524924
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、ASN1_get_object 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ERR_put_error、ASN1_get_object、BUF_MEM_grow_clean、memcpy，使用字符串 "tasn_dec.c"，并访问全局量 LAB_001db160，根据条件分支处理。
 // 名称：FUN_001db120
 // 地址：0x1db120
 // 组件：libECSDK.so

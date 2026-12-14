@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：返回 HTTP 头集合中当前头条目的数量
 // 名称：aws_http_headers_count
 // 地址：0x44e548
 // 组件：libaws-cpp-sdk-core.so

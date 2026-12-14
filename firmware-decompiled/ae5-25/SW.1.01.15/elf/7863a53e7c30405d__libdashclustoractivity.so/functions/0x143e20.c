@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime::currentDateTime、QString::sprintf 的调用。
+// 功能：确认时间设置：把界面时分拼成时间字符串并解析为 QTime，构造当前日期时间后写入 MCU RTC，最后返回 TimeSet 菜单。
 // 名称：LeftOperator
 // 地址：0x143e20
 // 组件：libdashclustoractivity.so

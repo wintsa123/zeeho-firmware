@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Function_base::_Function_base 的调用。
+// 功能：为请求发送转发回调 397464构造 std::function 捕获对象：收集并保存捕获请求处理上下文指针，经初始化辅助 0x3a037c 写入 _Any_data，并安装调用器 0x3a03a0 与管理器 0x3a03be。
 // 名称：FUN_0039f310
 // 地址：0x39f310
 // 组件：libaws-cpp-sdk-core.so

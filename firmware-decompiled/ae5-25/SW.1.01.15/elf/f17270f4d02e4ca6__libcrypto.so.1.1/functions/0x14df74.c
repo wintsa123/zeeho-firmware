@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、CRYPTO_malloc 的调用。
+// 功能：实现 SRP_VBASE_get1_by_user：查询、读取或获取所需数据；调用 OPENSSL_sk_num、CRYPTO_malloc、RAND_priv_bytes、EVP_MD_CTX_new、EVP_sha1，使用字符串 "crypto/srp/srp_vfy.c"，并访问全局量 LAB_0014dff8，根据条件分支处理。
 // 名称：SRP_VBASE_get1_by_user
 // 地址：0x14df74
 // 组件：libcrypto.so.1.1

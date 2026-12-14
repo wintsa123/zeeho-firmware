@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、GetUnderlyingData 的调用。
+// 功能：实现 GetEventHeaderValueAsString[abi:cxx11]：中止执行流程或报告断言失败；调用 Aws::Utils::Event::EventHeaderValue::GetEventHeaderValueAsString_abi_cxx11_、__assert_fail、Aws::Utils::Event::EventHeaderValue::GetEventHeaderValueAsString、GetUnderlyingData、GetLength，使用字符串 "m_eventH…
 // 名称：GetEventHeaderValueAsString[abi:cxx11]
 // 地址：0x2b64bc
 // 组件：libaws-cpp-sdk-s3.so

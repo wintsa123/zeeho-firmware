@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：把 GPIO 描述符映射为中断号：desc 为空、IS_ERR 或 desc->chip 为空均返回 -EINVAL；调用 chip->to_irq 回调（+0x38），回调缺失或返回 0 时返回 -ENXIO，否则返回映射得到的中断号。
 // 名称：gpiod_to_irq
 // 地址：0xc0545e64
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：TcCalibrationCalc::SetTounchXY：把第 param_1 个标定点的触摸坐标按比例因子归一化后存入触摸坐标数组。
 // 名称：SetTounchXY
 // 地址：0x802b2
 // 组件：libsetupviews.so.1.0.0

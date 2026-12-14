@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 icmpv6_send、kfree_skb 的调用。
+// 功能：IPComp接收失败补救：向源发送ICMPv6参数问题并释放skb。
 // 名称：xfrm6_ipcomp_rcv.part.0
 // 地址：0xc06bbe34
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：runtime suspend 入口：若带 RPM_ASYNC 标志则递减 usage_count，计数归零时关中断调用 rpm_suspend。
 // 名称：__pm_runtime_suspend
 // 地址：0xc058b13c
 // 组件：Linux

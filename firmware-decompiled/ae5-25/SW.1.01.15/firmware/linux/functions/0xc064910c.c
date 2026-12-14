@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_notify、warn_slowpath_null 的调用。
+// 功能：发送 genetlink 通知：校验 group 小于 mcast_groups 数量，取该组 flags 的 NETLINK_GROUP_INTERNAL 标志后调用 nlmsg_notify 广播或单播通知。
 // 名称：genl_notify
 // 地址：0xc064910c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gco2D_FilterBlitEx、gcoOS_DebugStatus2Name 的调用。
+// 功能：实现 gco2D_FilterBlit：处理相关业务逻辑；调用 gco2D_FilterBlitEx、gcoOS_DebugStatus2Name，操作全局量 DAT_00055520，根据条件分支处理，返回处理结果。
 // 名称：gco2D_FilterBlit
 // 地址：0x1d1b8
 // 组件：libGAL.so

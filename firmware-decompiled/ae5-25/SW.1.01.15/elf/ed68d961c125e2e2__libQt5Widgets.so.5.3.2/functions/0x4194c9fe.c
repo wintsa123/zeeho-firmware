@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::model、QAbstractItemView::indexWidget 的调用。
+// 功能：实现 cellWidget：处理相关业务逻辑；调用 QTableWidget::cellWidget、QAbstractItemView::model、QAbstractItemView::indexWidget，返回处理结果。
 // 名称：cellWidget
 // 地址：0x4194c9fe
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、_iqk_reload_iqk_8821c 的调用。
+// 功能：实现 _phy_iq_calibrate_8821c：处理相关业务逻辑；调用 odm_get_bb_reg、_iqk_reload_iqk_8821c、printk、_iqk_indirect_read_reg、_iqk_backup_iqk_8821c，使用字符串 "%s%sRTW: [RF] [IQK]==========IQK strat!!!!!==…"，并访问全局量 LAB_00101294，根据条件分支处理。
 // 名称：_phy_iq_calibrate_8821c
 // 地址：0x100ef6
 // 组件：8821cs.ko

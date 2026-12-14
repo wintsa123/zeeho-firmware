@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x90 处的函数指针间接调用。
+// 功能：锁定用户保护寄存器区域封装：转发到 mtd->_lock_user_prot_reg 回调并返回结果。
 // 名称：mtd_lock_user_prot_reg
 // 地址：0xc05a7ce0
 // 组件：Linux

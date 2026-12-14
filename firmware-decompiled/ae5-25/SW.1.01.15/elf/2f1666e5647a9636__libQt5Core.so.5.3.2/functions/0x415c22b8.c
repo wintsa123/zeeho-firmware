@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractTransition::animations、QAbstractTransition::sourceState 的调用。
+// 功能：实现 selectAnimations：查询、读取或获取所需数据；调用 QStateMachinePrivate::selectAnimations、QAbstractTransition::animations、FUN_415c7080、FUN_414d5570、QAbstractTransition::sourceState，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：selectAnimations
 // 地址：0x415c22b8
 // 组件：libQt5Core.so.5.3.2

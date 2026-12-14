@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 leases_conflict 的调用。
+// 功能：检查 inode 上是否存在与指定锁冲突的租约：取 inode 的 file_lock_context（+0xc0）中 +0x10 的租约链表，遍历每个租约调用 leases_conflict，若存在冲突立即返回该非 0 结果，否则返回 0
 // 名称：any_leases_conflict
 // 地址：0xc04bef40
 // 组件：Linux

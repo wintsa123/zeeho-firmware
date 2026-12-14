@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：SARADC 模拟外设上下电：参数 4 置位 f0802f08 bit5 与 f0802f2c bit1；参数 8 清零这两位；其他参数打印寄存器返回 1。
 // 名称：psu_peripheral_analog_saradc
 // 地址：0xc041b770
 // 组件：Linux

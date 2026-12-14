@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、printk 的调用。
+// 功能：配置开源源极输出（open source）的当前值：value==0 时调用 chip 回调（+0x1c）并清除 desc 方向标志；value!=0 时调用 +0x20 回调并置位方向标志（输出态）；回调返回负值时用 printk 打印 GPIO 编号、标签、函数名与错误码。
 // 名称：_gpio_set_open_source_value
 // 地址：0xc0546058
 // 组件：Linux

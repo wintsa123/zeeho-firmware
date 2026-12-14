@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gen_pool_create、__alloc_remap_buffer 的调用。
+// 功能：初始化原子 DMA 内存池(atomic_pool_init)：gen_pool_create(12, -1) 创建通用分配器；按全局 DMA 配置选择 __alloc_remap_buffer 或 __alloc_from_contiguous 分配 DAT_c0805020 字节的物理连续内存，成功则 gen_pool_add_virt 把物理地址转为页框偏移加入 pool，并用 gen_pool_set_algo 设置分配算法(0xc0540555)，printk 输出池大小(KB)返回0；分配失败销毁 pool 返回 -ENOMEM(-12)。
 // 名称：atomic_pool_init
 // 地址：0xc07e01b0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_insert_color 的调用。
+// 功能：把 waiter 按优先级插入 owner 任务的 pi_waiters 红黑树，用于优先级继承计算。
 // 名称：rt_mutex_enqueue_pi
 // 地址：0xc043ae04
 // 组件：Linux

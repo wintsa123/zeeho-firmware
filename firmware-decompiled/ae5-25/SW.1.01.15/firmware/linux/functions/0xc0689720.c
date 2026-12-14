@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册IPv4 XFRM协议：mutex保护下把protocol handler与接收函数加入xfrm4协议表并调用inet_add_protocol。
 // 名称：xfrm4_protocol_register
 // 地址：0xc0689720
 // 组件：Linux

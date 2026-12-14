@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_type_new、ERR_put_error 的调用。
+// 功能：实现 v2i_ASN1_BIT_STRING：处理相关业务逻辑；调用 ASN1_STRING_type_new、ERR_put_error、sk_num、sk_value、ERR_add_error_data，使用字符串 "v3_bitst.c"，并访问全局量 LAB_002147d6，根据条件分支处理。
 // 名称：v2i_ASN1_BIT_STRING
 // 地址：0x214768
 // 组件：libECSDK.so

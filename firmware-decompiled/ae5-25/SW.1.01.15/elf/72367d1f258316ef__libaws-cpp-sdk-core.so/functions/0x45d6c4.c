@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mutex_lock 的调用。
+// 功能：将解析失败的地址记录移入坏记录列表并记录失败原因
 // 名称：FUN_0045d6c4
 // 地址：0x45d6c4
 // 组件：libaws-cpp-sdk-core.so

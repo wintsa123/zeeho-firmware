@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 category、value 的调用。
+// 功能：生成 std::error_code 的描述文本：按 category 的 message(value) 获取并返回 std::string。
 // 名称：message[abi:cxx11]
 // 地址：0x3fb286
 // 组件：libaws-cpp-sdk-core.so

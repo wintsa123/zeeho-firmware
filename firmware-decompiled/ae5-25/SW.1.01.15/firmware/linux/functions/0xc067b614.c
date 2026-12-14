@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：/proc/net/igmp_mcf序列遍历停止：释放RCU读锁（local_bh_enable）。
 // 名称：igmp_mcf_seq_stop
 // 地址：0xc067b614
 // 组件：Linux

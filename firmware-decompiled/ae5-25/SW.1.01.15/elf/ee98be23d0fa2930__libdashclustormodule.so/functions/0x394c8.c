@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙设备 api_device_bt960init 中可见建立信号连接，间接调用目标待核。
+// 功能：从 ModuleManager 获取"bt936"插件并初始化 Api_BtDevice：动态转换为 BT936Plugin、缓存 BT936Module 指针（this+0xc8/0xcc），连接 13 个 2bt936CallBack* 信号槽，随后调用 getPairedList/getAddr/getVersion/getName，this[0xd0]!=0 时调用 ScanDevice 扫描。
 // 名称：api_device_bt960init
 // 地址：0x394c8
 // 组件：libdashclustormodule.so

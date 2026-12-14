@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyle::proxy、QIcon::isNull 的调用。
+// 功能：实现 sizeFromContents：检查条件或比较数据并返回判断结果；调用 QCommonStyle::sizeFromContents、FUN_418a7fe6、QStyle::proxy、QIcon::isNull、FUN_418a7772，操作全局量 LAB_4189c77e、LAB_4189c75e，按多分支选择处理路径，读写参数对象字段。
 // 名称：sizeFromContents
 // 地址：0x4189c568
 // 组件：libQt5Widgets.so.5.3.2

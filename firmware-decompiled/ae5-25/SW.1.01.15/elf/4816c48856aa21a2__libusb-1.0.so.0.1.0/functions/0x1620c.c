@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_getspecific、pthread_setspecific 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 pthread_getspecific、pthread_setspecific、pthread_mutex_lock、FUN_00013230、free，使用字符串 "handle_events"，并访问全局量 LAB_000162ea，根据条件分支处理。
 // 名称：FUN_0001620c
 // 地址：0x1620c
 // 组件：libusb-1.0.so.0.1.0

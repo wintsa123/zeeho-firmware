@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_grab_spawn 的调用。
+// 功能：设置 spawn 的类型指针为 skcipher 类型（DAT_c06dd758），再调用 crypto_grab_spawn 抓取算法。
 // 名称：crypto_grab_skcipher
 // 地址：0xc05080c4
 // 组件：Linux

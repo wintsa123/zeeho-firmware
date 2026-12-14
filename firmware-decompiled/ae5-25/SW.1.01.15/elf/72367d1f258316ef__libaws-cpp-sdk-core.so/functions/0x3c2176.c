@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 std::function<void()> 常量引用中保存的目标可调用对象并忽略返回值，供线程或任务执行器执行无参任务。
 // 名称：__invoke_impl<void,std::function<void()>const&>
 // 地址：0x3c2176
 // 组件：libaws-cpp-sdk-core.so

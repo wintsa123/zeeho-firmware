@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorAdd、VectorSub 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000b6a28、VectorAdd、VectorSub、FUN_000b2b1c、FUN_000b1b84。
 // 名称：FUN_000bc424
 // 地址：0xbc424
 // 组件：libcrypto.so.1.1

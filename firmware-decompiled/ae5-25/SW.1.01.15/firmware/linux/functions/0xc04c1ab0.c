@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined2 *)(iVar3 + -8) 分派处理分支。
+// 功能：判断 POSIX ACL 是否等价于传统 9 位 mode 并合成 mode：遍历条目，USER_OBJ(1) 取 perm 低 3 位放 bits6-8，GROUP_OBJ(4) 放 bits3-5，OTHER(0x20) 放 bits0-2；MASK(0x10) 用其 perm 低 3 位覆盖 bits3-5 并置 equiv=1；NAMED_USER(2)/NAMED_GROUP(8) 置 equiv=1；遇到非法 tag 返回 -EINVAL(0xffffffea)；mode 指针非空时把结果写回（保留高位）；返回 equiv（1 表示 ACL 含扩展项不等价于纯 mode，0 表示等价）
 // 名称：posix_acl_equiv_mode
 // 地址：0xc04c1ab0
 // 组件：Linux

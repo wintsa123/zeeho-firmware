@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：获取 HTTP 服务器的监听端点：断言 server 非空后返回 server->socket_listener + 4 的端点字段地址。
 // 名称：aws_http_server_get_listener_endpoint
 // 地址：0x42356c
 // 组件：libaws-cpp-sdk-core.so

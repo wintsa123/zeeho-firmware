@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setup_mm_for_reboot、v7_flush_kern_cache_all 的调用。
+// 功能：软重启底层实现：关闭 MMU 前刷新 cache、切换页表，跳到重启入口并保留参数
 // 名称：__soft_restart
 // 地址：0xc040efe4
 // 组件：Linux

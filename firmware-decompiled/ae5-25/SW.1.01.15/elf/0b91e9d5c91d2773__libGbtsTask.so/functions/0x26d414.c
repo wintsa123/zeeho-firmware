@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CIDME_RegistrationContext 的调用。
+// 功能：实现 CH_AbortCfm：处理异常、断言或终止执行流程；调用 CsrPmemAlloc、memset、__stack_chk_fail、CIDME_RegistrationContext、L2CA_PutMessage，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CH_AbortCfm
 // 地址：0x26d414
 // 组件：libGbtsTask.so

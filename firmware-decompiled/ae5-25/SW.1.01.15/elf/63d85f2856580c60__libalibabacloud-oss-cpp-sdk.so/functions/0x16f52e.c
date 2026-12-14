@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018958c。
+// 功能：实现 CreateBucket：初始化、分配或创建对象并建立所需关联；调用 AlibabaCloud::OSS::OssClient::CreateBucket、FUN_0017cf3a、FUN_0018958c，返回处理结果。
 // 名称：CreateBucket
 // 地址：0x16f52e
 // 组件：libalibabacloud-oss-cpp-sdk.so

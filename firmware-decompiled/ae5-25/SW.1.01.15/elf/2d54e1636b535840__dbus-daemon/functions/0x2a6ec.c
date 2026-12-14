@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002a270、FUN_0002f488。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002a270、FUN_0002f488、path、FUN_0001ff30、FUN_0001f900，使用字符串 "Attempted to unregister path (path[0] = %s pa…"，并访问全局量 DAT_00045134，根据条件分支处理。
 // 名称：FUN_0002a6ec
 // 地址：0x2a6ec
 // 组件：dbus-daemon

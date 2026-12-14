@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取设备 proto_down 状态：设备注册状态小于 2 时用 %d 输出该字段并返回格式化长度，否则返回 -EINVAL。
 // 名称：proto_down_show
 // 地址：0xc063ad5c
 // 组件：Linux

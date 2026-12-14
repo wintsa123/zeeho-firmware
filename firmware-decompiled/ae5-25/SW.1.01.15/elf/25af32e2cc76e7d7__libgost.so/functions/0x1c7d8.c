@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_encryption_params、gost_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 get_encryption_params、gost_init、gost_key、EVP_CIPHER_CTX_iv_length、memcpy，根据条件分支处理，返回处理结果。
 // 名称：FUN_0001c7d8
 // 地址：0x1c7d8
 // 组件：libgost.so

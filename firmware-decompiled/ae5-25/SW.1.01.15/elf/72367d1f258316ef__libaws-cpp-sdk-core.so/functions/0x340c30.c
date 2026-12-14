@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetTimeStruct 的调用。
+// 功能：DateTime::IsDST：调用 GetTimeStruct 获取 tm，把 tm_isdst 字段非零判断为夏令时。
 // 名称：IsDST
 // 地址：0x340c30
 // 组件：libaws-cpp-sdk-core.so

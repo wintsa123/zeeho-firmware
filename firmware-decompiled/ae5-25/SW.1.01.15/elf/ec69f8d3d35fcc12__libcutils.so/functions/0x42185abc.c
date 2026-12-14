@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strlcpy 的调用。
+// 功能：实现 __system_property_set：设置、写入或发送数据；调用 strlen、memset、strlcpy、socket、connect，使用字符串 "/dev/socket/property_service"，并访问全局量 LAB_42185b58，根据条件分支处理。
 // 名称：__system_property_set
 // 地址：0x42185abc
 // 组件：libcutils.so

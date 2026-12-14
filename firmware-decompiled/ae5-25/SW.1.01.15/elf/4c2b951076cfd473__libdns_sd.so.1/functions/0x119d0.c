@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_string、syslog 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 get_string、syslog，使用字符串 "dnssd_clientstub handle_browse_response: erro…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000119d0
 // 地址：0x119d0
 // 组件：libdns_sd.so.1

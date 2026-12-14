@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、_rtw_memcpy 的调用。
+// 功能：实现 rtw_set_supported_rate：设置、写入或发送数据；调用 _rtw_memset、_rtw_memcpy，按多分支选择处理路径，读写参数对象字段。
 // 名称：rtw_set_supported_rate
 // 地址：0x238b0
 // 组件：8733bs.ko

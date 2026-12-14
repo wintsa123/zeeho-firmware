@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::sizePolicy、QSizePolicy::controlType 的调用。
+// 功能：实现 controlTypes：处理相关业务逻辑；调用 QWidgetItem::controlTypes、QWidget::sizePolicy、QSizePolicy::controlType，返回处理结果。
 // 名称：controlTypes
 // 地址：0x4187ede8
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、__android_log_print 的调用。
+// 功能：实现 MID_DISP_PQ_Tool_WRITE：设置、写入或发送数据；调用 open64、__android_log_print、ioctl、memcpy、IPC_FunctionCall，使用字符串 "/dev/chunkmem"，并访问全局量 LAB_00013c0a，根据条件分支处理。
 // 名称：MID_DISP_PQ_Tool_WRITE
 // 地址：0x13ba8
 // 组件：libmid_disp.so

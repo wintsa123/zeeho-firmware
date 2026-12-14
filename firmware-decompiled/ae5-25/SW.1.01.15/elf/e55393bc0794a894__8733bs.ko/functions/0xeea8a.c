@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_start_ofdm_cont_tx_jgr3、phydm_start_cck_cont_tx_jgr3 的调用。
+// 功能：实现 phydm_set_mode_jgr3：设置、写入或发送数据；调用 phydm_start_ofdm_cont_tx_jgr3、phydm_start_cck_cont_tx_jgr3，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_set_mode_jgr3
 // 地址：0xeea8a
 // 组件：8733bs.ko

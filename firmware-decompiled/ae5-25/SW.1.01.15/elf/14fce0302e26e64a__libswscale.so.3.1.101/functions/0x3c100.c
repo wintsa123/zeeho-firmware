@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_pix_fmt_desc_get、av_log、FUN_000357cc，使用字符串 "unsupported conversion to planar RGB %s -> %s…"，并访问全局量 LAB_0003c222，根据条件分支处理。
 // 名称：FUN_0003c100
 // 地址：0x3c100
 // 组件：libswscale.so.3.1.101

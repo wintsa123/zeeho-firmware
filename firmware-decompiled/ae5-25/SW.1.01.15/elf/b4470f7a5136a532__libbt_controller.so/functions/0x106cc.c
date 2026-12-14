@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 controller_module_init、logsystem_get_level 的调用。
+// 功能：实现 controller_init：初始化、分配或创建对象并建立所需关联；调用 controller_module_init、logsystem_get_level、puts，使用字符串 "[Bt_Stack][BT_CONTROLLER]controller_init succ…"，根据条件分支处理。
 // 名称：controller_init
 // 地址：0x106cc
 // 组件：libbt_controller.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_iflink、__local_bh_enable_ip 的调用。
+// 功能：按 RFC 2863 计算设备 operstate：根据 carrier、iflink、IFF_UP 等状态设置 IF_OPER_* 值并返回。
 // 名称：rfc2863_policy
 // 地址：0xc0636764
 // 组件：Linux

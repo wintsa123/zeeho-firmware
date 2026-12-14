@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QFileDevice::unsetError 的调用。
+// 功能：实现 remove：清理、释放相关资源或注销对象；调用 QFile::remove、QMessageLogger::warning、QFileDevice::unsetError、QFileDevice::error、QAbstractFileEngine::errorString，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，读写参数对象字段。
 // 名称：remove
 // 地址：0x41554a6e
 // 组件：libQt5Core.so.5.3.2

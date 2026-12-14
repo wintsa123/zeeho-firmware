@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 msbc_msg_clear。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、pthread_mutex_unlock、__stack_chk_fail，操作全局量 DAT_00489268、DAT_00478714，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_002efd14
 // 地址：0x2efd14
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_tc_data、rtnl_act_remove 的调用。
+// 功能：实现 rtnl_mall_del_action：处理相关业务逻辑；调用 rtnl_tc_data、rtnl_act_remove、rtnl_act_put，根据条件分支处理，返回处理结果。
 // 名称：rtnl_mall_del_action
 // 地址：0x2c028
 // 组件：libnl-route-3.so.200.26.0

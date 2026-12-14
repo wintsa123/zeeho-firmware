@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModelPrivate::staticEmptyModel 的调用。
+// 功能：实现 _q_sourceModelDestroyed：处理相关业务逻辑；调用 QAbstractProxyModelPrivate::_q_sourceModelDestroyed、FUN_4157fecc、QAbstractItemModelPrivate::staticEmptyModel，读写参数对象字段，返回处理结果。
 // 名称：_q_sourceModelDestroyed
 // 地址：0x41581462
 // 组件：libQt5Core.so.5.3.2

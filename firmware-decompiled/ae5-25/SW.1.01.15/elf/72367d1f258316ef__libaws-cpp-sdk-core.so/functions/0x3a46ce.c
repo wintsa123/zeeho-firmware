@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 ServiceSpecificParameters 共享指针（+0x110）。
 // 名称：SetServiceSpecificParameters
 // 地址：0x3a46ce
 // 组件：libaws-cpp-sdk-core.so

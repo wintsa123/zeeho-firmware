@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_remove 的调用。
+// 功能：从 ipc_ids 注销 IPC 对象：idr_remove 移除对应槽位并递减 in_use，供 IPC_RMID 使用。
 // 名称：ipc_rmid
 // 地址：0xc04fb2c4
 // 组件：Linux

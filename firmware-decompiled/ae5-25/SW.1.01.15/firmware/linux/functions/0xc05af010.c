@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的写入路径（nand_do_write_oob），调用 nand_check_wp_part_0、nand_fill_oob。
+// 功能：写 OOB 主流程：计算页内列偏移、校验写保护与参数、填充 OOB 缓冲并选择 raw/syndrome 写回调，更新状态。
 // 名称：nand_do_write_oob
 // 地址：0xc05af010
 // 组件：Linux

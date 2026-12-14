@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、get_random_bytes 的调用。
+// 功能：重置 RNG：若未给种子但指定了种子长度，则分配临时缓冲并由 get_random_bytes 填充随机种子；调用底层 reset 回调后 kzfree 临时缓冲并返回结果。
 // 名称：crypto_rng_reset
 // 地址：0xc0510ca0
 // 组件：Linux

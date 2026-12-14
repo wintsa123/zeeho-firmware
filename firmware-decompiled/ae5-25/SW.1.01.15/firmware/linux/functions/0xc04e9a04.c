@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 overlay dentry 的首个 lower dentry：层数非零时取 ovl_entry 层数组第一项，否则返回空指针。
 // 名称：ovl_dentry_lower
 // 地址：0xc04e9a04
 // 组件：Linux

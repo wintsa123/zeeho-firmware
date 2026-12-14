@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__asan_region_is_poisoned 的调用。
+// 功能：实现 __asan_memset：处理相关业务逻辑；调用 FUN_000e2a6c、CARRY4、FUN_000e833c、FUN_000dbd74、FUN_000e88fc，操作全局量 DAT_0015e9ec、DAT_0015ea00，根据条件分支处理，读写参数对象字段。
 // 名称：__asan_memset
 // 地址：0xd0534
 // 组件：libasan.so.5.0.0

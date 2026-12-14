@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtl8821c_gethaldefvar 的调用。
+// 功能：实现 gethaldefvar：处理相关业务逻辑；调用 printk、rtl8821c_gethaldefvar，使用字符串 "%s%sRTW: AMPDU FACTOR - 8K "，根据条件分支处理，读写参数对象字段。
 // 名称：gethaldefvar
 // 地址：0xb61e2
 // 组件：8821cs.ko

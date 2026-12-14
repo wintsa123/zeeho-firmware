@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clnt_sperrno、asprintf 的调用。
+// 功能：实现 clnt_sperror：处理相关业务逻辑；调用 clnt_sperrno、asprintf、strerror_r、dcgettext、FUN_41e25938，使用字符串 "%s: %s "，并访问全局量 LAB_41e2407e，按多分支选择处理路径。
 // 名称：clnt_sperror
 // 地址：0x41e23fa8
 // 组件：libc-2.30.so

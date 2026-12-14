@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ios_base::setf 的调用。
+// 功能：返回 ios_base 的 uppercase 格式标志掩码
 // 名称：uppercase
 // 地址：0x324c8a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_acl_clone、posix_acl_create_masq 的调用。
+// 功能：创建 inode 时为访问 ACL 生成副本并调整权限：posix_acl_clone 克隆 *acl，失败返回 -ENOMEM；posix_acl_create_masq 调整克隆 ACL 权限并写回 mode，失败则释放克隆置空，成功保留克隆到 *param_1；无论结果都原子释放原 ACL（计数归零 call_rcu_sched），并把 *param_1 替换为克隆；返回 masq 结果（0/1/负错误）
 // 名称：__posix_acl_create
 // 地址：0xc04c1e54
 // 组件：Linux

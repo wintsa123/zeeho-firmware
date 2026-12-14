@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_seconds 的调用。
+// 功能：处理 TIME_WAIT 套接字的度量保存：根据 tw 状态与时间计算是否把指标写回缓存并设置时间戳。
 // 名称：tcp_tw_remember_stamp
 // 地址：0xc066f890
 // 组件：Linux

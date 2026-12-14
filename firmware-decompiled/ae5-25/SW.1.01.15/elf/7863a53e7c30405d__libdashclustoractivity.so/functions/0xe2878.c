@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFont::setPixelSize、QFontMetrics::QFontMetrics 的调用。
+// 功能：ChargeWidget::calculateLines：按字体度量把文本折行（最多 2 行）；以 this+0x34 字体的像素大小建立 QFontMetrics，逐字符遍历 this+0x7c 的字符串追加到临时 QString，宽度超过 240(0xf0) 时把当前缓冲切段追加到 this+0x3c 的 QStringList 并以当前字符开始新行；列表各项数达 2 时中止，末尾缓冲非空且列表不足 2 项时再追加一行。
 // 名称：calculateLines
 // 地址：0xe2878
 // 组件：libdashclustoractivity.so

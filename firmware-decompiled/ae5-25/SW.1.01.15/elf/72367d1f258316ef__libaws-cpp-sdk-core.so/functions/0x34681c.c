@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Destroy、cJSON_AS4CPP_CreateNumber 的调用。
+// 功能：Document::AsDouble(double)：释放旧根，把 double 拆位后交 cJSON_CreateNumber 构造数值根。
 // 名称：AsDouble
 // 地址：0x34681c
 // 组件：libaws-cpp-sdk-core.so

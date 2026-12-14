@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 117 · 未确认 48 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 117 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_mpeg2.so`
 
@@ -16,9 +16,9 @@
 
 DirectFB 图像与媒体。以下功能依据静态注释推断。
 
-- [0x11d58](functions/0x11d58.c) 返回表达式 \*(uint \*)(param\_1 + 0xe98) &gt;&gt; (0x20U - param\_2 &amp; 0xff) 的值。
-- [0x11e44](functions/0x11e44.c) 将调用转交给 MPEG2\_Get\_Bits。
-- [0x1282c](functions/0x1282c.c) 将调用转交给 MPEG2\_Get\_Bits。
+- [0x11878](functions/0x11878.c) 实现 IDirectFBImageProvider\_MPEG2\_dtor：处理相关业务逻辑；操作全局量 LAB\_000116a8、PTR\_s\_HxDpG\_00028150。
+- [0x11884](functions/0x11884.c) 实现 IDirectFBImageProvider\_MPEG2\_ctor：处理相关业务逻辑；操作全局量 LAB\_000117a4、PTR\_s\_HxDpG\_00028150。
+- [0x11ce4](functions/0x11ce4.c) 实现 MPEG2\_Fill\_Buffer：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x674、0x684、0x800。
 
 ## 调用线索
 

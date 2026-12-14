@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 service_client_free、debug_info_real 的调用。
+// 功能：实现 syslog_relay_client_free：清理、释放相关资源或注销对象；调用 service_client_free、debug_info_real、thread_join、thread_free、free，使用字符串 "syslog_relay_client_free"，并访问全局量 DAT_0002847e，根据条件分支处理。
 // 名称：syslog_relay_client_free
 // 地址：0x222c8
 // 组件：libimobiledevice.so

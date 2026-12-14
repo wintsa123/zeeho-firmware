@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_capable、nla_parse 的调用。
+// 功能：处理 RTM_NEWACTION/DELACTION/GETACTION：校验 netlink 能力并解析属性，要求提供 kind；GET/DEL 交给 tca_action_gd 处理；NEW 时按 flags 调用 tcf_action_init 创建动作列表（遇到 -EAGAIN 最多重试 10 次），分配 skb 通过 tca_get_fill 构造应答并 rtnetlink_send 广播，返回结果。
 // 名称：tc_ctl_action
 // 地址：0xc0641fc4
 // 组件：Linux

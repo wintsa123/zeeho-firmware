@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0。
+// 功能：以指定初始缓冲大小格式化打印 cJSON 节点：创建临时 printbuffer，失败释放，成功截取结果字符串返回
 // 名称：cJSON_AS4CPP_PrintBuffered
 // 地址：0x31b61c
 // 组件：libaws-cpp-sdk-core.so

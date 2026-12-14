@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_status_by_ifbmp 的调用。
+// 功能：实现 rtw_mi_status_no_others：处理相关业务逻辑；调用 rtw_mi_status_by_ifbmp，读写参数对象字段。
 // 名称：rtw_mi_status_no_others
 // 地址：0x3c784
 // 组件：8733bs.ko

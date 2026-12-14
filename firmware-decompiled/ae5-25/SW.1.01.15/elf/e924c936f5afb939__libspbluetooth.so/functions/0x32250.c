@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTSrv_getBondedDeviceByIndex：查询、读取或获取所需数据；调用 spbt::SPBlueToothImpl::BTSrv_getBondedDeviceByIndex、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTSrv_getBondedDeviceByIndex"，根据条件分支处理，返回处理结果。
 // 名称：BTSrv_getBondedDeviceByIndex
 // 地址：0x32250
 // 组件：libspbluetooth.so

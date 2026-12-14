@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_md_data、OPENSSL_cleanse 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_CTX_md_data、memset、FUN_00080be8、OPENSSL_cleanse，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：FUN_00089480
 // 地址：0x89480
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_TLS__deinit、DirectResultTypeUnregister 的调用。
+// 功能：实现 __DFB_deinit_all：清理、释放相关资源或注销对象；调用 Core_TLS__deinit、DirectResultTypeUnregister。
 // 名称：__DFB_deinit_all
 // 地址：0x33c00
 // 组件：libdirectfb-1.6.so.0.3.0

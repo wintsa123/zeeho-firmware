@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::QColor、fill 的调用。
+// 功能：实现 fill：处理相关业务逻辑；调用 QImage::fill、QColor::QColor，返回处理结果。
 // 名称：fill
 // 地址：0x41af3190
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、bind 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 socket、bind、getsockname、time、getpagesize，操作全局量 LAB_41e1ab2a、LAB_41e1ab64，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41e1a918
 // 地址：0x41e1a918
 // 组件：libc-2.30.so

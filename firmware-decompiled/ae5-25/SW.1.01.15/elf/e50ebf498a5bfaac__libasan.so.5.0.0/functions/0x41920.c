@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0015af20 是否为空。
+// 功能：实现 __interceptor___cxa_throw：构造异常对象并抛出异常；调用 FUN_000ed6e4、__asan_handle_no_return，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_0015af20，根据条件分支处理。
 // 名称：__interceptor___cxa_throw
 // 地址：0x41920
 // 组件：libasan.so.5.0.0

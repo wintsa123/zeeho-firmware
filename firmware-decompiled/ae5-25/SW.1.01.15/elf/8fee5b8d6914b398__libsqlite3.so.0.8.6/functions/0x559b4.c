@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter 的调用。
+// 功能：实现 sqlite3_close_v2：清理、释放相关资源或注销对象；调用 block、FUN_000346c4、FUN_00031f9c、sqlite3_mutex_enter、FUN_0001f49c，操作全局量 LAB_000558f8，根据条件分支处理，包含循环遍历。
 // 名称：sqlite3_close_v2
 // 地址：0x559b4
 // 组件：libsqlite3.so.0.8.6

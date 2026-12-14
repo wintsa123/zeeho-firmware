@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Any_data::_M_access 的调用。
+// 功能：返回 const std::_Any_data 中保存的 void(*)() 函数指针的 const 引用，供 std::function 管理器只读访问可调用目标。
 // 名称：(*const&std::_Any_data::_M_access<void(*)()>()const)
 // 地址：0x35979c
 // 组件：libaws-cpp-sdk-core.so

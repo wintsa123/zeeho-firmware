@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetFileSize、operator_new__ 的调用。
+// 功能：读取整个文件内容到 std::string。
 // 名称：ReadEntireFile[abi:cxx11]
 // 地址：0xa48e6
 // 组件：libtesting-resources.so

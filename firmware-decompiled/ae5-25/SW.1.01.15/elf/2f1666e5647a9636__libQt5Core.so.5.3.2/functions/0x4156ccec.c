@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex、QDateTime 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_4156adc4、FUN_4156f3b4、QMutex::~QMutex、FUN_4156fdb0、FUN_4156fd56，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_4156ccec
 // 地址：0x4156ccec
 // 组件：libQt5Core.so.5.3.2

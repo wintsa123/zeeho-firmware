@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion::isEmpty、QTransform::type 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QRegion::isEmpty、QTransform::type、FUN_4187385a、QRegion::translate、QTransform::map，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4188aa28
 // 地址：0x4188aa28
 // 组件：libQt5Widgets.so.5.3.2

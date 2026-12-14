@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_symbol_name、SEQ_printf 的调用。
+// 功能：在定时器列表中输出符号名与偏移：调用 lookup_symbol_name 解析地址，成功打印 %s，失败则用 <%pK> 隐藏地址。
 // 名称：print_name_offset
 // 地址：0xc044c698
 // 组件：Linux

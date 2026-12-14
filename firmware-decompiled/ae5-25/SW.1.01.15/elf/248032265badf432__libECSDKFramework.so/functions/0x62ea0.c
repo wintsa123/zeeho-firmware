@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 9。
+// 功能：ECSDKHelper::transferTransportType，把内部传输类型枚举映射为对外值。
 // 名称：transferTransportType
 // 地址：0x62ea0
 // 组件：libECSDKFramework.so

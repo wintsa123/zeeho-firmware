@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_STORE_CTX_get_error 的调用。
+// 功能：s2nCRLossl 验证回调；入参 param_1、param_2，主要调用 X509_STORE_CTX_get_error，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_005366e8
 // 地址：0x5366e8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_from_array 的调用。
+// 功能：将数组包装为字节缓冲并读取待处理 TLS 数据
 // 名称：FUN_00468a60
 // 地址：0x468a60
 // 组件：libaws-cpp-sdk-core.so

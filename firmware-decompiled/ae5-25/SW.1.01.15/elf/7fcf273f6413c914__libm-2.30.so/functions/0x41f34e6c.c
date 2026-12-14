@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：实现 logf32：处理相关业务逻辑；调用 FUN_41f4025c、FUN_41f40280、VectorSignedToFloat，操作全局量 DAT_41f63a78、DAT_41f63a80，根据条件分支处理，返回处理结果。
 // 名称：logf32
 // 地址：0x41f34e6c
 // 组件：libm-2.30.so

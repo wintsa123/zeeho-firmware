@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000cb1bc、free、memcpy、FUN_000204c8、FUN_000d58fc，使用字符串 "scan"，并访问全局量 LAB_000b6fbe，根据条件分支处理。
 // 名称：FUN_000b6fa4
 // 地址：0xb6fa4
 // 组件：wpa_supplicant

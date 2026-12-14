@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar2 与掩码 0x8000 按位与的结果是否为零。
+// 功能：从设备的 features 位提取旧式 ethtool 私有 flags（GSO、TSO、SG、CSUM 等），供 ETHTOOL_GFLAGS 使用。
 // 名称：__ethtool_get_flags
 // 地址：0xc062a3c4
 // 组件：Linux

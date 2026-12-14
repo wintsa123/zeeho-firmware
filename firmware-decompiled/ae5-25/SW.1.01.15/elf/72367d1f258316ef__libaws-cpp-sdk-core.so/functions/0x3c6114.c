@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __type___ 的调用。
+// 功能：调用 Aws::Config::Profile 的“读取字符串属性”const 成员函数并返回其 const string& 结果，用于属性读取回调。
 // 名称：__invoke<std::__cxx11::string_const&(Aws::Config::Profile::*&)()const,Aws::Config::Profile_const&>
 // 地址：0x3c6114
 // 组件：libaws-cpp-sdk-core.so

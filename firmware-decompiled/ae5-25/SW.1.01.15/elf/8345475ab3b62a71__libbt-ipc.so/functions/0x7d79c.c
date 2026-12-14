@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OI_SBC_Dequant 的调用。
+// 功能：读取并反量化 SBC 帧的频域样本：按 blocks、声道、子带和 bit allocation 从位流提取码字并调用 OI_SBC_Dequant。
 // 名称：OI_SBC_ReadSamples
 // 地址：0x7d79c
 // 组件：libbt-ipc.so

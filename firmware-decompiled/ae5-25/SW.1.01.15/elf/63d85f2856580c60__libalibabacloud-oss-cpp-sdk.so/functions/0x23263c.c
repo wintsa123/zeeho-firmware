@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_deallocate_node 的调用。
+// 功能：实现 _M_destroy_nodes：清理、释放相关资源或注销对象；调用 _M_deallocate_node，包含循环遍历。
 // 名称：_M_destroy_nodes
 // 地址：0x23263c
 // 组件：libalibabacloud-oss-cpp-sdk.so

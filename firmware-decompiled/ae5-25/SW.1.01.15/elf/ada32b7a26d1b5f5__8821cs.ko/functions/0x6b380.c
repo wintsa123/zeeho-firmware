@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、_rtw_mutex_init 的调用。
+// 功能：实现 devobj_init：初始化、分配或创建对象并建立所需关联；调用 dbg_rtw_zmalloc、_rtw_mutex_init、ATOMIC_SET、rtw_macid_ctl_init、_rtw_spinlock_init，使用字符串 "devobj_init"，根据条件分支处理，读写参数对象字段。
 // 名称：devobj_init
 // 地址：0x6b380
 // 组件：8821cs.ko

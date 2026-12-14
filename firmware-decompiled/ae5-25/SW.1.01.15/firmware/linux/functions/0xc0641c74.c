@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、tcf_action_dump_1 的调用。
+// 功能：导出动作链表：遍历以 head 为头的动作列表，为每个动作写嵌套属性（类型取自动作 order 字段 piVar3[-1]）并调用 tcf_action_dump_1 输出内容，成功后回填属性长度；遇失败裁剪 skb 并返回错误码，遍历完返回 0。
 // 名称：tcf_action_dump
 // 地址：0xc0641c74
 // 组件：Linux

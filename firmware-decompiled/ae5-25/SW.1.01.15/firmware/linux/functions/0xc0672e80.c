@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sock_queue_rcv_skb、SCARRY4 的调用。
+// 功能：UDP 接收 skb 入队：调用 __sock_queue_rcv_skb 把 skb 放入接收队列，记录 socket 丢弃计数；返回 -ENOBUFS 时也计入丢弃并 kfree_skb，其余成功情况返回 0。
 // 名称：__udp_queue_rcv_skb
 // 地址：0xc0672e80
 // 组件：Linux

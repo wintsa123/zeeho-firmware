@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：StreamPrinter::PrintValue<unsigned int,void,ostream&>：调用 std::ostream::operator<< 输出 unsigned int 值。
 // 名称：PrintValue<unsigned_int,void,std::ostream&>
 // 地址：0x9f330
 // 组件：libtesting-resources.so

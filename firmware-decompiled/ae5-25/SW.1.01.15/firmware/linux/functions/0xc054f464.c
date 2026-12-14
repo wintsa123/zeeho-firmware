@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、clk_hw_register 的调用。
+// 功能：分配并初始化 clk_divider：按 flags 选择 power-of-two 或普通/表 ops，填 reg、shift、width、table、flags，调用 clk_register 注册并返回 hw
 // 名称：_register_divider
 // 地址：0xc054f464
 // 组件：Linux

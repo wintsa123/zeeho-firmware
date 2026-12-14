@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar1 偏移 0x254 处的操作。
+// 功能：实现 gco2D_EnableAlphaBlendAdvanced：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_00055520，读写参数对象字段，使用常量 0x2c0、0x254、0x25c。
 // 名称：gco2D_EnableAlphaBlendAdvanced
 // 地址：0x1d7a0
 // 组件：libGAL.so

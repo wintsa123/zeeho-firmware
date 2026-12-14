@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4198ed1c。
+// 功能：实现 invalidateParentGraphicsEffectsRecursively：处理相关业务逻辑；调用 QGraphicsItemPrivate::invalidateParentGraphicsEffectsRecursively、FUN_4198ed1c，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：invalidateParentGraphicsEffectsRecursively
 // 地址：0x419553a0
 // 组件：libQt5Widgets.so.5.3.2

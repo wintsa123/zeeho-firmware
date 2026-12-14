@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 properties：处理相关业务逻辑；调用 QUnicodeTables::properties，操作全局量 DAT_416216d0、UNK_4162febc，根据条件分支处理，返回处理结果。
 // 名称：properties
 // 地址：0x4150ca0e
 // 组件：libQt5Core.so.5.3.2

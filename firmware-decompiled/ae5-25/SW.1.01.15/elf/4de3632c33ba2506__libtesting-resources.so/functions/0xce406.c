@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：转发到 __uninitialized_default_n_1<true>::__uninit_default_n，对 n 个 double 默认初始化并返回尾指针。
 // 名称：__uninitialized_default_n<double*,unsigned_int>
 // 地址：0xce406
 // 组件：libtesting-resources.so

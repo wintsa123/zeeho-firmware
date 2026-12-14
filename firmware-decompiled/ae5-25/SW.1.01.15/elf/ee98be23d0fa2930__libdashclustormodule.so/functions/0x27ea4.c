@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出带双引号包裹的 QString。
 // 名称：operator<<
 // 地址：0x27ea4
 // 组件：libdashclustormodule.so

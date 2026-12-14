@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtoul、__ctype_b_loc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strtoul、__ctype_b_loc、strstr、atoi、FUN_00020e90，使用字符串 "nested="，并访问全局量 LAB_000b767a，根据条件分支处理。
 // 名称：FUN_000b75dc
 // 地址：0xb75dc
 // 组件：wpa_supplicant

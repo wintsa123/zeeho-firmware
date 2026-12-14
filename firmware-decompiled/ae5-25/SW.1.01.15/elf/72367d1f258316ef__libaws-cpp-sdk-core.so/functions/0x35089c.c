@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::streambuf::gptr、std::streambuf::egptr 的调用。
+// 功能：SymmetricCryptoBufSrc::underflow：读区耗尽时从底层 istream 读取下一块密文，经 SymmetricCipher 解密后设置 streambuf get 区并返回首个字符；结束或失败返回 eof。
 // 名称：underflow
 // 地址：0x35089c
 // 组件：libaws-cpp-sdk-core.so

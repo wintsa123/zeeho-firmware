@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 block、snprintf、s、printk、FUN_0010d8d6，使用字符串 "[BTCoex], %s(): reason = %d "，并访问全局量 LAB_001103e6，按多分支选择处理路径。
 // 名称：FUN_00110130
 // 地址：0x110130
 // 组件：8733bs.ko

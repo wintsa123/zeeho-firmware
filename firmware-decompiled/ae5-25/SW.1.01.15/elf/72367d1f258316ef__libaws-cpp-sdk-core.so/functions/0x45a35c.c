@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：创建指针结果 future 并登记销毁函数
 // 名称：aws_future_impl_new_pointer_with_destroy
 // 地址：0x45a35c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_get_active、kernfs_put_active 的调用。
+// 功能：kernfs 目录重命名回调：仅支持 flags==0，否则返回 -EINVAL；取父目录 root 的 sysfs_ops->rename 钩子，缺钩子返回 -EPERM(-1)；分别对旧、新父节点取 active 引用后调用 rename(old_dir,new_dir,new_name,dentry)，再释放引用；取引用失败返回 -ENODEV(-19)。
 // 名称：kernfs_iop_rename
 // 地址：0xc04cd1c0
 // 组件：Linux

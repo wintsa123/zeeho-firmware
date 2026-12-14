@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach_grow、FUN_0001459a、FUN_000146c0、FUN_000139e0，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00014b02
 // 地址：0x14b02
 // 组件：libibusplatforminputcontextplugin.so

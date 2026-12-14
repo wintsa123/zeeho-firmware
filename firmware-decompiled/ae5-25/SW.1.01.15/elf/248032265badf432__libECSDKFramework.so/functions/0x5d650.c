@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、_M_assign 的调用。
+// 功能：ECSDKFrameContext::getTransportInfo，加锁复制传输类型/信道等字段及哈希表信息。
 // 名称：getTransportInfo
 // 地址：0x5d650
 // 组件：libECSDKFramework.so

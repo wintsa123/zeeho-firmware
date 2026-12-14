@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的打开路径（irq_spurious_proc_open），调用 single_open。
+// 功能：打开 /proc/irq/<n>/spurious 文件，用 single_open 绑定私有数据
 // 名称：irq_spurious_proc_open
 // 地址：0xc0442560
 // 组件：Linux

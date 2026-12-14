@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_twsk_kill 的调用。
+// 功能：TIME_WAIT 定时器回调：定时到期后调用 inet_twsk_kill 回收对应 timewait 套接字。
 // 名称：tw_timer_handler
 // 地址：0xc065a54c
 // 组件：Linux

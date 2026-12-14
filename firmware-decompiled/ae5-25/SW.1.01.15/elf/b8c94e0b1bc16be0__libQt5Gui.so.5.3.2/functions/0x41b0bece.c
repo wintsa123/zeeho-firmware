@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontPrivate::QFontPrivate、QFontPrivate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、QFontPrivate::QFontPrivate、FUN_41aefe48、FUN_41ad7834、QFontPrivate::~QFontPrivate，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b0bece
 // 地址：0x41b0bece
 // 组件：libQt5Gui.so.5.3.2

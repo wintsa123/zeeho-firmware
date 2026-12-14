@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、xfrm6_beet_make_header 的调用。
+// 功能：IPv6 BEET输出封装：调整内层头、构造外层IPv6头并设置协议与长度。
 // 名称：xfrm6_beet_output
 // 地址：0xc06bca8c
 // 组件：Linux

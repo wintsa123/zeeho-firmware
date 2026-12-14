@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、qsort 的调用。
+// 功能：对数组列表元素排序：校验列表有效后，以 data、长度、元素大小和调用者提供的比较函数调用 qsort。
 // 名称：aws_array_list_sort
 // 地址：0x55acc4
 // 组件：libaws-cpp-sdk-core.so

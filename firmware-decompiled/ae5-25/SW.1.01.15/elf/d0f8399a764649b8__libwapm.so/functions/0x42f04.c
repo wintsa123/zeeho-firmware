@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 0x50 处的操作。
+// 功能：实现 StopTimer：清理、释放相关资源或注销对象；调用 webrtc::EventPosix::StopTimer，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：StopTimer
 // 地址：0x42f04
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、X509_get_subject_name 的调用。
+// 功能：实现 SSL_add_client_CA：设置、写入或发送数据；调用 OPENSSL_sk_new_null、X509_get_subject_name、X509_NAME_dup、OPENSSL_sk_push、X509_NAME_free，根据条件分支处理，返回处理结果。
 // 名称：SSL_add_client_CA
 // 地址：0x2e958
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、QMessageLogger::debug 的调用。
+// 功能：延迟提交超时：停止定时器并以当前密码调用 inputFinished。
 // 名称：delaySendFinished
 // 地址：0x41ea5498
 // 组件：libcomviews.so.1.0.0

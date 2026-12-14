@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ApiHandle::GetOrCreateStaticDefaultClientBootstrap、Io::ClientBootstrap::GetUnderlyingHandle 的调用。
+// 功能：创建 X509 凭证提供器：填充 bootstrap/TLS/连接选项及代理地址字符串，必要时初始化原始代理选项，调用 aws_credentials_provider_new_x509。
 // 名称：CreateCredentialsProviderX509
 // 地址：0x3ed7e0
 // 组件：libaws-cpp-sdk-core.so

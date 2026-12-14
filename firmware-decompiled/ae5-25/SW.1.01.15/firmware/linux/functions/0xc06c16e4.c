@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、__memzero 的调用。
+// 功能：AF_PACKET getsockopt：处理PACKET_STATISTICS、PACKET_VERSION、TX/RX_RING、FANOUT、QOS等选项并拷贝结果到用户。
 // 名称：packet_getsockopt
 // 地址：0xc06c16e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtGattReportIndSend 的调用。
+// 功能：实现 csrBtGattLeReportHandle：解析输入并执行相应处理流程；调用 CsrCmnListSearch、CsrBtGattReportIndSend、memcmp、tbdaddr_eq、CsrBtGattConnInstCentralFindAddressOwner，操作全局量 LAB_002d41a2、LAB_002d417a，根据条件分支处理，包含循环遍历。
 // 名称：csrBtGattLeReportHandle
 // 地址：0x2d40fc
 // 组件：libGbtsTask.so

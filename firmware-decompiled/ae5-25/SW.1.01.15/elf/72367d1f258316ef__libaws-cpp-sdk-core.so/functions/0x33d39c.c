@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnderlyingSocket、bind 的调用。
+// 功能：SimpleUDP::BindToLocalHost：构造本机回环地址（IPv6 为 ::1，IPv4 为 127.0.0.1）并 bind 到指定端口。
 // 名称：BindToLocalHost
 // 地址：0x33d39c
 // 组件：libaws-cpp-sdk-core.so

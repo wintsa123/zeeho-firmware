@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：获取 string→string 哈希节点的分配器（非 const 版本），通过 _S_get 从普通 allocator 重绑定得到节点分配器。
 // 名称：_M_node_allocator
 // 地址：0x3c751a
 // 组件：libaws-cpp-sdk-core.so

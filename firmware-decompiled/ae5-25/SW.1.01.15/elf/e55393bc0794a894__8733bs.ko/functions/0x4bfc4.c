@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_recv_llc_parse 的调用。
+// 功能：实现 amsdu_to_msdu：处理相关业务逻辑；调用 printk、rtw_recv_llc_parse、rtw_os_alloc_msdu_pkt、FUN_00049a2c、FUN_00049a6c，使用字符串 "%s%sRTW: nRemain_Length is %d and nSubframe_L…"，并访问全局量 LAB_0004c2c2，根据条件分支处理。
 // 名称：amsdu_to_msdu
 // 地址：0x4bfc4
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、call_rcu_sched 的调用。
+// 功能：从 IDR 删除指定 ID 并返回旧指针，释放空节点，未分配时告警
 // 名称：idr_remove
 // 地址：0xc052ec1c
 // 组件：Linux

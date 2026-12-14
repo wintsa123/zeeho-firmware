@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018f404。
+// 功能：实现 ResumableUploadObject：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::ResumableUploadObject、FUN_0017cf3a、FUN_0018f404，返回处理结果。
 // 名称：ResumableUploadObject
 // 地址：0x172944
 // 组件：libalibabacloud-oss-cpp-sdk.so

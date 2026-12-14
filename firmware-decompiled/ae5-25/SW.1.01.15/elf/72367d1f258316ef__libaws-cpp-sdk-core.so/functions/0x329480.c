@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Http::HttpClient::ContinueRequest、Aws::Http::HttpClient::IsRequestProcessingEnabled 的调用。
+// 功能：libcurl seek 回调：清空流错误状态后按 SEEK_SET/CUR/END 定位请求体流，返回 0 成功、2 失败或 1 非法参数
 // 名称：FUN_00329480
 // 地址：0x329480
 // 组件：libaws-cpp-sdk-core.so

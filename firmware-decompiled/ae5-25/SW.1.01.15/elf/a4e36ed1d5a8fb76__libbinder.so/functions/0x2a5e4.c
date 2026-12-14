@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、memcpy 的调用。
+// 功能：实现 read：查询、读取或获取所需数据；调用 android::Parcel::read、CARRY4、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：read
 // 地址：0x2a5e4
 // 组件：libbinder.so

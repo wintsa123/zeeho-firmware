@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getprotobyname、strtoul 的调用。
+// 功能：实现 nl_str2ip_proto：处理相关业务逻辑；调用 getprotobyname、strtoul，根据条件分支处理，返回处理结果。
 // 名称：nl_str2ip_proto
 // 地址：0x1f6b8
 // 组件：libnl-3.so.200.26.0

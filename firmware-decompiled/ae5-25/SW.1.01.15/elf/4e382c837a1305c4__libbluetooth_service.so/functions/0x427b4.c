@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、spbt::BtDenyListEventHadnlder::getInstance 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、spbt::BtDenyListEventHadnlder::getInstance、__cxa_guard_acquire、_M_erase、__cxa_guard_release，操作全局量 PTR_BTServiceCbk_0006851c、DAT_0006b7c0，根据条件分支处理。
 // 名称：FUN_000427b4
 // 地址：0x427b4
 // 组件：libbluetooth_service.so

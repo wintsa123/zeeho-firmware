@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、flush_cache_range 的调用。
+// 功能：修改 VMA [start,end) 的页保护：遍历页表并对每个 PTE 调用 change_pte_range，按 newprot/cp_flags 更新权限与写通知，处理迁移项/大页，返回变更页数并刷新 TLB/cache。
 // 名称：change_protection_range
 // 地址：0xc0480660
 // 组件：Linux

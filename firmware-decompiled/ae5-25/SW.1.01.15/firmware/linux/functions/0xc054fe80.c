@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_hw_register_gate），调用 kmem_cache_alloc、clk_hw_register。
+// 功能：注册 gate 时钟 hw：校验 bit_idx/width 不越界，分配结构填 reg/bit_idx/flags/gate_ops 或 flags ops，调用 clk_hw_register，失败释放
 // 名称：clk_hw_register_gate
 // 地址：0xc054fe80
 // 组件：Linux

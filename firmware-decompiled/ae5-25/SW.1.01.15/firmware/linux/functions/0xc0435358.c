@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、alloc_fair_sched_group 的调用。
+// 功能：创建任务组调度实体：kmem_cache_alloc 分配 task_group，调用 alloc_fair_sched_group 与 alloc_rt_sched_group 分配各 CPU 调度队列，任一步失败则 sched_free_group 回滚。
 // 名称：sched_create_group
 // 地址：0xc0435358
 // 组件：Linux

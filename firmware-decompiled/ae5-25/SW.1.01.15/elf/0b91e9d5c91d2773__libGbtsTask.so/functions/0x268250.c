@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、DM_SendBDADDRCommandComplete 的调用。
+// 功能：实现 dm_acl_clear_conn_cache：清理、释放相关资源或注销对象；调用 block、FUN_002681c0、CsrPmemFree、__stack_chk_fail、DM_SendBDADDRCommandComplete，根据条件分支处理，读写参数对象字段。
 // 名称：dm_acl_clear_conn_cache
 // 地址：0x268250
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_null 的调用。
+// 功能：释放 pid 结构：关中断回免费各层 pidmap、唤醒等待者，解除 pid 哈希并调用 call_rcu_sched 延迟释放。
 // 名称：free_pid
 // 地址：0xc042e304
 // 组件：Linux

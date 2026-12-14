@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mutex_init 的调用。
+// 功能：打开 mtdblock 设备：初始化该设备的缓存互斥锁并返回 0。
 // 名称：mtdblock_open
 // 地址：0xc05acccc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：复制返回默认签名器提供器持有的凭据提供器 shared_ptr。
 // 名称：GetCredentialsProvider
 // 地址：0x3a6668
 // 组件：libaws-cpp-sdk-core.so

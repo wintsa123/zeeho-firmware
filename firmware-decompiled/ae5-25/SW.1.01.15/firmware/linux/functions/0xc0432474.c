@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfree、kfree 的调用。
+// 功能：释放组信息：根据分配方式选择 vfree 或 kfree 归还内存，与 groups_alloc 的双路径对应。
 // 名称：groups_free
 // 地址：0xc0432474
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00162e90 是否为空。
+// 功能：SERIAL_SPP 服务事件处理器：处理 RFCOMM 连接请求/数据/信用与断开，接受或拒绝连接并上报 SERIAL_CONNECTING/CONNECTED/DISCONNECTED/MORE_SPACE 事件。
 // 名称：FUN_0006db28
 // 地址：0x6db28
 // 组件：libbt-ipc.so

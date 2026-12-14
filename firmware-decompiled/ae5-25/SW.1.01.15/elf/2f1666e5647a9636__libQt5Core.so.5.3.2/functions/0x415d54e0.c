@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextDecoder::hasFailure、QString::clear 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QTextDecoder::hasFailure、FUN_415d7994、FUN_415d16b0、FUN_414d7bdc、QString::clear，使用字符串 "Encountered incorrectly encoded content."，并访问全局量 LAB_415d57c8，按多分支选择处理路径。
 // 名称：FUN_415d54e0
 // 地址：0x415d54e0
 // 组件：libQt5Core.so.5.3.2

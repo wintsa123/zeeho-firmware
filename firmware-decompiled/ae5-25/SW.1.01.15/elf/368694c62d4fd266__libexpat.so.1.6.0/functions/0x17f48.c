@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000124b8。
+// 功能：实现 XML_DefaultCurrent：处理相关业务逻辑；调用 FUN_000124b8，根据条件分支处理，读写参数对象字段。
 // 名称：XML_DefaultCurrent
 // 地址：0x17f48
 // 组件：libexpat.so.1.6.0

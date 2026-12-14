@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、sscanf 的调用。
+// 功能：把启动参数中的设备名解析成 dev_t：支持 PARTUUID=、/dev/nfs、/dev/ram、major:minor、十六进制 dev_t 以及 /dev 块设备名查找
 // 名称：name_to_dev_t
 // 地址：0xc040957c
 // 组件：Linux

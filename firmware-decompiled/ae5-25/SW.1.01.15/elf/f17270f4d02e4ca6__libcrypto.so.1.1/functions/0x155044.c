@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_LH_retrieve、OPENSSL_LH_insert 的调用。
+// 功能：实现 TXT_DB_insert：设置、写入或发送数据；调用 OPENSSL_LH_retrieve、OPENSSL_LH_insert、OPENSSL_sk_push、OPENSSL_LH_delete，操作全局量 LAB_0015506e、LAB_001550a6，根据条件分支处理，包含循环遍历。
 // 名称：TXT_DB_insert
 // 地址：0x155044
 // 组件：libcrypto.so.1.1

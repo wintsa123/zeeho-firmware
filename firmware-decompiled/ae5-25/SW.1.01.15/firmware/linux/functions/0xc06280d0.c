@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：内核内部收包入队：检查接收设备状态及 backlog 队列是否过载，过载时递增 dropped 统计并 kfree_skb 返回 1；否则把 skb 挂入当前 CPU 的 input_pkt_queue 并递增 queued 计数，队列由空转非空时 raise NET_RX softirq。
 // 名称：netif_rx_internal
 // 地址：0xc06280d0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ListBucketsRequest::ListBucketsRequest、ListBucketsRequest 的调用。
+// 功能：实现 ListBuckets：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::ListBuckets、FUN_0017cf3a、ListBucketsRequest::ListBucketsRequest、FUN_001893d0、ListBucketsRequest::~ListBucketsRequest，返回处理结果。
 // 名称：ListBuckets
 // 地址：0x16f402
 // 组件：libalibabacloud-oss-cpp-sdk.so

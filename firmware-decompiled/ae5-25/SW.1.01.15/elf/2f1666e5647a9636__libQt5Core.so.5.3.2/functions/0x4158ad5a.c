@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractProxyModel::mapSelectionToSource 的调用。
+// 功能：实现 mapSelectionToSource：处理相关业务逻辑；调用 QSortFilterProxyModel::mapSelectionToSource、QAbstractProxyModel::mapSelectionToSource，返回处理结果。
 // 名称：mapSelectionToSource
 // 地址：0x4158ad5a
 // 组件：libQt5Core.so.5.3.2

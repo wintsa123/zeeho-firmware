@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCursor::QTextCursor、QTextCharFormat::QTextCharFormat 的调用。
+// 功能：实现 extraSelections：处理相关业务逻辑；调用 QWidgetTextControl::extraSelections、QTextCursor::QTextCursor、QTextCharFormat::QTextCharFormat、QListData::append、FUN_4190e630，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：extraSelections
 // 地址：0x4190c990
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、hfp_get_connection 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001e62c、get_log_level、__android_log_print、hfp_get_connection、is_hfp_connReqPending，使用字符串 "goc_app"，并访问全局量 LAB_00022396，根据条件分支处理。
 // 名称：FUN_00022368
 // 地址：0x22368
 // 组件：gocsdk

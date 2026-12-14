@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetRRDisplayString_rdb、LogMsgWithLevel 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 GetRRDisplayString_rdb、LogMsgWithLevel、SameRDataBody、SameDomainName、mDNS_Deregister_internal，使用字符串 "ClearIdenticalProxyRecords ERROR m->CurrentRe…"，并访问全局量 LAB_0015f776，根据条件分支处理。
 // 名称：FUN_0015f71c
 // 地址：0x15f71c
 // 组件：libECSDK.so

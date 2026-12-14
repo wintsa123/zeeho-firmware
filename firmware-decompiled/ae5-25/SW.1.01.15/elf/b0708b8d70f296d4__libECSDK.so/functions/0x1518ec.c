@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugf_ 的调用。
+// 功能：实现 SameDomainLabel：处理相关业务逻辑；调用 debugf_、label，使用字符串 "Malformed label (too long)"，根据条件分支处理，包含循环遍历。
 // 名称：SameDomainLabel
 // 地址：0x1518ec
 // 组件：libECSDK.so

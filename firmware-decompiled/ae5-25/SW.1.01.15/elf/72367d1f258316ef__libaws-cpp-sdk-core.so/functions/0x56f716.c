@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：把任务状态枚举转换为字符串：0 返回 "<Running>"，1 返回 "<Canceled>"，其他值返回 "<Unknown>"。
 // 名称：aws_task_status_to_c_str
 // 地址：0x56f716
 // 组件：libaws-cpp-sdk-core.so

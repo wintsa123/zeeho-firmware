@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DialogConnect LeftOperator_TimerSlot 中可见停止定时器。
+// 功能：DialogConnect::LeftOperator_TimerSlot：先取通话状态（BtPhone 对象为空则 -1，否则 Api_BtPhone::getBtPhoneState）；当 this+0x8c==1 时，若状态为 4 或 5：打印日志、清空 this+0x2c/0x28 两个 QSharedPointer、停止菜单定时器、清空 this+0x98 的 QList<QSharedPointer<OperatorWidget>> 并 signal_setMenu(this,1)；若状态为 3：打印日志并调用 getAndSetBtPhoneFlag 与 slot_callidle；最后把 this+0x8c 清零并停止自身定时器。
 // 名称：LeftOperator_TimerSlot
 // 地址：0x136748
 // 组件：libdashclustoractivity.so

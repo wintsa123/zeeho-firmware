@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_is_valid、aws_fatal_assert 的调用。
+// 功能：初始化哈希表迭代器：校验表有效，清零局部迭代器并设置表指针、槽数，调用定位函数从槽0开始查找首个条目，断言状态合法后把迭代器复制到输出参数。
 // 名称：aws_hash_iter_begin
 // 地址：0x56747c
 // 组件：libaws-cpp-sdk-core.so

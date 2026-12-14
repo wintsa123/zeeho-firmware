@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、cpu_v7_switch_mm 的调用。
+// 功能：切换地址空间前失效分支预测器：写 BPIALL 后调用 cpu_v7_switch_mm
 // 名称：cpu_v7_bpiall_switch_mm
 // 地址：0xc0414f5c
 // 组件：Linux

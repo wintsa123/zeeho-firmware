@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clockevents_switch_state 的调用。
+// 功能：把时钟事件设备切到 shutdown 状态，并将下次到期时间设为无效的最大 ktime。
 // 名称：clockevents_shutdown
 // 地址：0xc044e708
 // 组件：Linux

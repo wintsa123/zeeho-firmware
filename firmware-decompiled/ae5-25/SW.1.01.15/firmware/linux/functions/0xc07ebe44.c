@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 misc_register、LZCOUNT 的调用。
+// 功能：初始化 loop 块设备驱动：注册 loop 杂项设备，按 max_loop 计算设备数上限，注册主设备号 7 及区域后循环 loop_add 创建设备。
 // 名称：loop_init
 // 地址：0xc07ebe44
 // 组件：Linux

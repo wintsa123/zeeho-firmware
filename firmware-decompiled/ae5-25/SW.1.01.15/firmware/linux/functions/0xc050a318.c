@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、mmiocpy 的调用。
+// 功能：SHA-1 数据更新：以 64 位累加输入长度，处理未满块的余量，完整块交给 sha1_generic_block_fn 压缩。
 // 名称：crypto_sha1_update
 // 地址：0xc050a318
 // 组件：Linux

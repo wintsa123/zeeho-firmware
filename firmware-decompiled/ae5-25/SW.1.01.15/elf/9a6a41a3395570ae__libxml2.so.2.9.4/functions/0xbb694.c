@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlListFront、xmlLinkGetData 的调用。
+// 功能：实现 xmlTextWriterStartDTDEntity：初始化、分配或创建对象并建立所需关联；调用 xmlListFront、xmlLinkGetData、xmlOutputBufferWriteString、FUN_000b9558、xmlStrdup，使用字符串 " "，并访问全局量 DAT_000e040c，根据条件分支处理。
 // 名称：xmlTextWriterStartDTDEntity
 // 地址：0xbb694
 // 组件：libxml2.so.2.9.4

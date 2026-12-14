@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CriticalSectionScoped::CriticalSectionScoped、CriticalSectionScoped 的调用。
+// 功能：实现 ChangeUniqueId：处理相关业务逻辑；调用 webrtc::AudioProcessingImpl::ChangeUniqueId、CriticalSectionScoped::CriticalSectionScoped、CriticalSectionScoped::~CriticalSectionScoped，读写参数对象字段，返回处理结果。
 // 名称：ChangeUniqueId
 // 地址：0x38630
 // 组件：libwapm.so

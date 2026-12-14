@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_cond_destroy 的调用。
+// 功能：实现 CsrEventDestroy：清理、释放相关资源或注销对象；调用 block、pthread_cond_destroy，根据条件分支处理。
 // 名称：CsrEventDestroy
 // 地址：0x293ee4
 // 组件：libGbtsTask.so

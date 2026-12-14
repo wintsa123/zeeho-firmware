@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ieee80211_get_num_supported_channels、nla_parse 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 ieee80211_get_num_supported_channels、FUN_00017e54、nla_parse、__kmalloc、memcpy，使用字符串 "net/wireless/nl80211.c"，并访问全局量 DAT_0002deec，根据条件分支处理。
 // 名称：FUN_0001f5a4
 // 地址：0x1f5a4
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出 long long 整数：写入 QTextStream 后调用 maybeSpace 控制分隔。
 // 名称：operator<<
 // 地址：0xdb9da
 // 组件：libdashclustoractivity.so

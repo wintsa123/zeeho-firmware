@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::viewHidePairingReqDialog：记录日志；若配对对话框存在则隐藏并销毁该对话框对象，最后清空 this+0x1b8 指针。
 // 名称：viewHidePairingReqDialog
 // 地址：0x61324
 // 组件：libcfeasyconnect.so

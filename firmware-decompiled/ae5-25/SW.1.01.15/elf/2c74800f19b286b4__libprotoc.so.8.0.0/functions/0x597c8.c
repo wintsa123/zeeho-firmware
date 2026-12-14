@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetType 的调用。
+// 功能：实现 UnderscoresToCamelCase[abi:cxx11]：处理相关业务逻辑；调用 google::protobuf::compiler::java::UnderscoresToCamelCase_abi_cxx11_、GetType、FUN_000595e8，根据条件分支处理，返回处理结果。
 // 名称：UnderscoresToCamelCase[abi:cxx11]
 // 地址：0x597c8
 // 组件：libprotoc.so.8.0.0

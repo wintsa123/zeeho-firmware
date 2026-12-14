@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTPhoneMgr_getIncomingCallNum 的调用。
+// 功能：实现 btPhoneMgr_getIncomingCallNum：查询、读取或获取所需数据；调用 spbt::RG440_BlueTooth::btPhoneMgr_getIncomingCallNum、__android_log_print、pstBtAddr、BTPhoneMgr_getIncomingCallNum，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btPhoneMgr_getIncomingCallNum
 // 地址：0x1ffec
 // 组件：libmodule_bluetooth_service.so

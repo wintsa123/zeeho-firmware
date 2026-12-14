@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 ldsem 写锁：原子加 0xffff 恢复 count，若结果仍为负则调用 __ldsem_wake 唤醒等待者
 // 名称：ldsem_up_write
 // 地址：0xc0558fe8
 // 组件：Linux

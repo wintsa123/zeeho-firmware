@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btSrv_setLocalUuid：设置、写入或发送数据；调用 spbt::BpBlueToothImpl::btSrv_setLocalUuid、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，根据条件分支处理，返回处理结果。
 // 名称：btSrv_setLocalUuid
 // 地址：0x3be9c
 // 组件：libspbluetooth.so

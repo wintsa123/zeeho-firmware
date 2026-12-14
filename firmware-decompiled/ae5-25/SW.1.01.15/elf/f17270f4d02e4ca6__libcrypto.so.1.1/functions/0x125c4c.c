@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、ERR_put_error 的调用。
+// 功能：实现 PEM_X509_INFO_read_bio：查询、读取或获取所需数据；调用 OPENSSL_sk_new_null、ERR_put_error、X509_INFO_free、X509_INFO_new、PEM_read_bio，使用字符串 "crypto/pem/pem_info.c"，并访问全局量 LAB_00125ca4，根据条件分支处理。
 // 名称：PEM_X509_INFO_read_bio
 // 地址：0x125c4c
 // 组件：libcrypto.so.1.1

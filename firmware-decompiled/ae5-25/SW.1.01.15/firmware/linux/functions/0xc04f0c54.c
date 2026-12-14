@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的查找路径（yaffs_find_chunk_in_group），调用 __aeabi_uidivmod、yaffs_check_chunk_bit、yaffs_rd_chunk_tags_nand。
+// 功能：在指定块组内查找目标 chunk：从起始 chunk 遍历到组尾，用 yaffs_check_chunk_bit 检查分配位并用 yaffs_rd_chunk_tags_nand 读取标签，匹配对象号、序列号且 chunkId 为 0 时返回该 chunk 号，未找到返回 -1。
 // 名称：yaffs_find_chunk_in_group
 // 地址：0xc04f0c54
 // 组件：Linux

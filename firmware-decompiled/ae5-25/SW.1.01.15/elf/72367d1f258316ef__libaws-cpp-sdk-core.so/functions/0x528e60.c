@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：s2nwirecipherscontain；入参 param_1、param_2、param_3、param_4，主要调用 memcmp，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00528e60
 // 地址：0x528e60
 // 组件：libaws-cpp-sdk-core.so

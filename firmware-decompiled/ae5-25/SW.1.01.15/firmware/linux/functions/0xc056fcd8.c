@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、free_pages_exact 的调用。
+// 功能：释放默认分配器分配的页集合：清除页描述符的占用位、回收页或连续内存并更新统计。
 // 名称：_DefaultFree
 // 地址：0xc056fcd8
 // 组件：Linux

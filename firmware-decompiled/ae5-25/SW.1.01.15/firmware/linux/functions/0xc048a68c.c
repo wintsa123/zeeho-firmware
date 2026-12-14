@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_timer_key、__round_jiffies_relative 的调用。
+// 功能：CPU 上线时启动 SLUB 回收定时任务：初始化 delayed_work 与 timer 回调，按 round_jiffies_relative(100) 绑定到该 CPU 排队执行
 // 名称：slab_online_cpu
 // 地址：0xc048a68c
 // 组件：Linux

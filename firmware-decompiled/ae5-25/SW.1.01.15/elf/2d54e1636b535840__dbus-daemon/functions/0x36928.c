@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0003406c、FUN_0002410c。
+// 功能：实现 thunk_FUN_00036cbc：处理相关业务逻辑；调用 FUN_0003406c、FUN_0002410c、FUN_000342b4、FUN_00024214、FUN_0003407c，使用字符串 "org.freedesktop.DBus.Error.NoMemory"，并访问全局量 DAT_0005935c，根据条件分支处理。
 // 名称：thunk_FUN_00036cbc
 // 地址：0x36928
 // 组件：dbus-daemon

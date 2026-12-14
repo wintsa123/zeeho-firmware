@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_destroy、pthread_cond_destroy 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000367a0、operator_delete、pthread_mutex_destroy、pthread_cond_destroy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00036f18
 // 地址：0x36f18
 // 组件：as_server

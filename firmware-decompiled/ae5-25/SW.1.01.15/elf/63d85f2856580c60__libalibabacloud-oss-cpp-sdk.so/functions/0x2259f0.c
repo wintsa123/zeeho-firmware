@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::chrono::_V2::system_clock::now 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 std::__cxx11::stringstream::stringstream、std::chrono::_V2::system_clock::now、std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>、time_since_epoch、count，操作全局量 PTR_s__OFF__0027c32c，返回处理结果。
 // 名称：FUN_002259f0
 // 地址：0x2259f0
 // 组件：libalibabacloud-oss-cpp-sdk.so

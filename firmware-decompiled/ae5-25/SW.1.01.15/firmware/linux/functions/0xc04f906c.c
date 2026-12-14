@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__kmalloc 的调用。
+// 功能：YAFFS2 反向扫描：逐块查询块状态，收集带序列号的候选块（同时识别 checkpoint 块、空块和坏块），按序列号降序排序后依次扫描各块：优先用 summary 读取 chunk 标签，重建对象、类型、大小、链接与 chunk 位置，处理旧版本/重复 chunk、重命名和影子对象，最后做链接修正并返回是否成功。
 // 名称：yaffs2_scan_backwards
 // 地址：0xc04f906c
 // 组件：Linux

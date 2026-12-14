@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetErrorType、__assert_fail 的调用。
+// 功能：实现 GetModeledError<Aws::S3::Model::InvalidObjectState>：中止执行流程或报告断言失败；调用 Aws::S3::S3Error::GetModeledError<Aws::S3::Model::InvalidObjectState>、GetErrorType、__assert_fail、Aws::S3::S3Error::GetModeledError、GetXmlPayload，使用字符串 "this->GetErrorType() == S3Errors:…
 // 名称：GetModeledError<Aws::S3::Model::InvalidObjectState>
 // 地址：0x1c8f1c
 // 组件：libaws-cpp-sdk-s3.so

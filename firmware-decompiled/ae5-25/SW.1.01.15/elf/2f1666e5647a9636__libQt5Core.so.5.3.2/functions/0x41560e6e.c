@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41560d0e、FUN_414de02c。
+// 功能：实现 searchPaths：查询、读取或获取所需数据；调用 QResource::searchPaths、FUN_41560d0e、FUN_414de02c、FUN_41560c0e、FUN_414e5ca0，返回处理结果。
 // 名称：searchPaths
 // 地址：0x41560e6e
 // 组件：libQt5Core.so.5.3.2

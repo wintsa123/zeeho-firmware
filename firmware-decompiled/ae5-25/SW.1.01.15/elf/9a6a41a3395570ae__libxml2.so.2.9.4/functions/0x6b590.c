@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHashFree 的调用。
+// 功能：实现 xmlXPathRegisteredVariablesCleanup：清理、释放相关资源或注销对象；调用 xmlHashFree，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathRegisteredVariablesCleanup
 // 地址：0x6b590
 // 组件：libxml2.so.2.9.4

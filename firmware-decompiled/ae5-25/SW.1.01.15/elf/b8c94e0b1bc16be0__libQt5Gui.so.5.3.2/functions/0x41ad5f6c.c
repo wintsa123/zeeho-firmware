@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 + 0x14。
+// 功能：实现 toggleAction：处理相关业务逻辑；调用 QAccessibleActionInterface::toggleAction、FUN_41ad555a，返回处理结果。
 // 名称：toggleAction
 // 地址：0x41ad5f6c
 // 组件：libQt5Gui.so.5.3.2

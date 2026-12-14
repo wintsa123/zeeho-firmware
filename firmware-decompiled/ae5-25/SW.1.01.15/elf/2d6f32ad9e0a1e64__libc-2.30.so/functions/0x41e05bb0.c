@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、syslog 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 coprocessor_movefromRt、syslog、open_memstream、builtin_strncpy、getpid，使用字符串 "syslog: unknown facility/priority: %x"，并访问全局量 DAT_41e61780，根据条件分支处理。
 // 名称：FUN_41e05bb0
 // 地址：0x41e05bb0
 // 组件：libc-2.30.so

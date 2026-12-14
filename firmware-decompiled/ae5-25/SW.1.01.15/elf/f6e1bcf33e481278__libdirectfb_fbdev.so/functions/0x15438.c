@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、getenv 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 builtin_strncpy、getenv、strncmp、snprintf、readlink，使用字符串 "fb0"，并访问全局量 LAB_000155f6，根据条件分支处理。
 // 名称：FUN_00015438
 // 地址：0x15438
 // 组件：libdirectfb_fbdev.so

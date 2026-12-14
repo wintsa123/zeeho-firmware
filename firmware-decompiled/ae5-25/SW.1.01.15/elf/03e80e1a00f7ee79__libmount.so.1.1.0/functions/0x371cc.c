@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、dcgettext 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、FUN_000371c0、dcgettext、warnx，使用字符串 "%4ld-%.2d-%.2d"，并访问全局量 LAB_00037276，根据条件分支处理。
 // 名称：FUN_000371cc
 // 地址：0x371cc
 // 组件：libmount.so.1.1.0

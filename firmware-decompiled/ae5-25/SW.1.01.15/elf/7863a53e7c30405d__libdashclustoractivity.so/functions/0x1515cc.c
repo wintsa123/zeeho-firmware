@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、DeviceListItemData::DeviceListItemData 的调用。
+// 功能：在指定行插入“删除设备”项：构造 DeviceListItemData 并调用 InsertRow。
 // 名称：InsertDeleteDeviceItem
 // 地址：0x1515cc
 // 组件：libdashclustoractivity.so

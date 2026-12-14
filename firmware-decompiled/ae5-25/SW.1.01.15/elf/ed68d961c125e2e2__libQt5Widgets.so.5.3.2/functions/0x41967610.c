@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 items、QGraphicsItem::sceneBoundingRect 的调用。
+// 功能：实现 itemsBoundingRect：处理相关业务逻辑；调用 QGraphicsScene::itemsBoundingRect、items、FUN_419602ea、FUN_4195fe68、FUN_4195fff8，包含循环遍历，返回处理结果。
 // 名称：itemsBoundingRect
 // 地址：0x41967610
 // 组件：libQt5Widgets.so.5.3.2

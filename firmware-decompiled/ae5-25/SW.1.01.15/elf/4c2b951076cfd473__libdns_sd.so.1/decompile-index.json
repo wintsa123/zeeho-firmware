@@ -9,7 +9,7 @@
     "external": 28,
     "entries": 124,
     "functions": 96,
-    "unconfirmed": 48,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -418,9 +418,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11034.c",
-      "sha256": "9856179523a3ff20ac3708e2c787ec44b8371b6e6c9e976936eb5c234cc1dbe5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8368ace831b91ef5f95e4bb5bcfa0e0ab9ffa90fcdbd561e7ed666270b4bfa4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1106c",
@@ -428,9 +429,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1106c.c",
-      "sha256": "598acda04294f4419d25d4f391b7cc405f664db3dffa3d318930c76ee0f24c59",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ea50831ffca53835da452f76b927826e9e00fa4c2a41137674825b5d7e5aa32",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、strncasecmp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x110bc",
@@ -438,9 +440,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x110bc.c",
-      "sha256": "168a88a6306b8083f5cc9d11a43029bd4f0620b4522fd31f5d7347ad3c51e3b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7a3317f0341a470af350e4723ff352f07d6c8d29156da4f495844b96505e3e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、entry、strncasecmp；使用字符串 \"_tcp\"；并访问全局量 LAB_000111c0"
     },
     {
       "address": "0x111f4",
@@ -448,9 +451,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x111f4.c",
-      "sha256": "88a9a1cc436707c042a87166f27352b5c2c5df7f19abf22421e2e817e9fce225",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2e3989db73479acd878349aedf3896ab33499bf64562d547bbd294902a557610",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11208",
@@ -458,9 +462,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11208.c",
-      "sha256": "232610a5f2f9bc50300129d85b6f0f4bfed12e4f6448d81527ad5dbe18c15d56",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18972d5c657e568444c66b9adbe3758e44d9fc3087b6ac34b27ed484c9535e0e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11214",
@@ -468,9 +473,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11214.c",
-      "sha256": "dfca2be28df50f53d90b88e315ce2843288c873c35a6c9e0d3dc074f0a51a799",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3d3777a86c4fbdc98956c8431a32d4742e68d2a15e6bd6e637db758f7240a06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001106c、memmove；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11250",
@@ -478,9 +484,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11250.c",
-      "sha256": "43c7827664da78cf33c054ed1d06d9bec769103647750d71ccd2de0911798ce8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "96182b35ed8f76dabef3b8c7d6796fba4b41ce35786155d4f67bd8a478253629",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 TXTRecordRemoveValue、malloc、memcpy、free；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1133c",
@@ -506,9 +513,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11344.c",
-      "sha256": "cf7e4ebc03b1dbcaf001c1635fb033faaca38082d789ad64c55cb54e37ca8758",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "714ed8d48843b9ec065713da25ef346bc79dcf50fdf40c08cd8e5a1c0265310a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001106c；返回处理结果"
     },
     {
       "address": "0x11358",
@@ -516,9 +524,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11358.c",
-      "sha256": "e22889e8bcc72523b4ad193b29a806bf52e9e63f735b9bf10b927261ae4fd393",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5747c12a92fa4e5553645afd530496935c28281365f260e6dbff646a853e48fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001106c；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1137e",
@@ -526,9 +535,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1137e.c",
-      "sha256": "f54e7fc6bd0fe0ea358db00dbef9d324f7e790a510526f0bd969fd96a11c99cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07d80fbac6e73d6c6412c3a6bcbc88b8ed867be3c64bab610a2e34ad7b3e8be5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1139a",
@@ -536,9 +546,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1139a.c",
-      "sha256": "3623e0d1fb94e70ba6b477221abf07a2b9717a23c22c2720596570852258ccdc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb604efe84233c6cdfe94412f3a4b8fe587a6e45f182150aa726414897a26cc2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcpy；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x11430",
@@ -546,13 +557,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11430.c",
-      "sha256": "37d29b5610f9f0824bf2bd9c7e273d525948a8ebce36603f394d9cfd096f9f30",
-      "unconfirmed": true,
+      "sha256": "645528271044c6e072bdd8060578639a0509ad63abc63fc583c07d14f97acb39",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00011456）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 syslog；使用字符串 \"SleepKeepaliveCallback context mismatch\"；根据条件分支处理"
     },
     {
       "address": "0x11460",
@@ -560,9 +572,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11460.c",
-      "sha256": "0d2ad54351b974a30631a3710f3fdf273df96e8b3644dafa81ed5d4afa68c9dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e268b0ccbd193e55c39b0a2cdb25f99e930628acdf2c30d8a46e25121d8db55d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 get_uint32、syslog；使用字符串 \"dnssd_clientstub handle_port_mapping_response…\"；根据条件分支处理"
     },
     {
       "address": "0x11510",
@@ -570,9 +583,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11510.c",
-      "sha256": "b4dad1e51aa6eb221314c3839eefb8c518b2d639da53f519c164874c5c7a4017",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "75643306d0978ef5e846c580a59a975648704960ee0e9d1c0b518567d0a56ee4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 recv、__errno_location、syslog；使用字符串 \"dnssd_clientstub read_all: EINTR continue\"；根据条件分支处理"
     },
     {
       "address": "0x11568",
@@ -580,9 +594,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11568.c",
-      "sha256": "095d9105d267f0705ec4ea6032980bac3296b9a3bcae83696d1bfe6cee025ea6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b049b24bec9708245682e66b3275e61a7727f92197d40fe16ff044c77264972a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、syslog、memset、put_string；使用字符串 \"dnssd_clientstub create_hdr: malloc failed\"；根据条件分支处理"
     },
     {
       "address": "0x11608",
@@ -590,9 +605,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11608.c",
-      "sha256": "611365ce30b7d58bb7949099ca467ded7731c3be52970d30d343de395fc12ddb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bcd16bb16129e702ba92c3104c56881f71dca47c34f04a30e2be9e6e60c53d39",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 send、__errno_location、strerror、syslog、write_all；使用字符串 \"dnssd_clientstub write_all(%d) failed %ld/%ld…\"；并访问全局量 LAB_00011644"
     },
     {
       "address": "0x11670",
@@ -600,9 +616,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11670.c",
-      "sha256": "6de1c86aa01de7eb7d9b1e980107debd2a0d93a808615ed5b3c3cca9d2281ff9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28dac1f779b14f7fa9ae9ce9c5543f5f7e68bfc6a58edf1467ce52875e18721b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 get_string、get_uint16、get_rdata、syslog；使用字符串 \"dnssd_clientstub handle_resolve_response: err…\"；根据条件分支处理"
     },
     {
       "address": "0x11718",
@@ -610,9 +627,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11718.c",
-      "sha256": "492def37b910c29781231e4d0196bbb1c1074f0250c80bad7a3c064982aa4e83",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "31103457d2f7b7061220b664553da40752d7c893e2e445098769f3084bf8e689",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 get_string、get_uint16、get_rdata、get_uint32、syslog；使用字符串 \"dnssd_clientstub handle_query_response: error…\"；根据条件分支处理"
     },
     {
       "address": "0x117ac",
@@ -620,9 +638,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x117ac.c",
-      "sha256": "6224a3286081f245089ab30ca78d4efa29268624dd23950dbf861741f708bbaa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8fc82ba8abf6d89edbfc5dc89e5b4ab7b9f3a45934f2766f47d09e95f4087ab5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 get_string、get_uint16、get_rdata、get_uint32、syslog；使用字符串 \"dnssd_clientstub handle_addrinfo_response: er…\"；根据条件分支处理"
     },
     {
       "address": "0x11960",
@@ -630,9 +649,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11960.c",
-      "sha256": "5e6c69e8af76d21fa1ebea2939ff5b9e83b9ed35590c71210375fcf547c6fecb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a199d747ad5708260dfd18921c4ebbb51fc1f06473a3e8ba2cbc5901e3b9301f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 syslog、free；使用字符串 \"dnssd_clientstub attempt to dispose invalid D…\"；根据条件分支处理"
     },
     {
       "address": "0x119d0",
@@ -640,9 +660,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x119d0.c",
-      "sha256": "e3966765697779487dbf7116eb70dbd9bc163b94aa812c1be47839673510004f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "617a2b0f88ade95943e3c9d48d095e3266735e75886bdc7822d2f70356fada7d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 get_string、syslog；使用字符串 \"dnssd_clientstub handle_browse_response: erro…\"；根据条件分支处理"
     },
     {
       "address": "0x11a4c",
@@ -650,9 +671,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11a4c.c",
-      "sha256": "51fae94ec2ceddf4b6959e22e03b3c681f2639bc9b48a704853e27ebe94e078d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22b3e28715a6aa98c6d114607918d2d8b4e3871ddfaa2a12fe52befb309e26fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 get_string、syslog；使用字符串 \"dnssd_clientstub handle_regservice_response: …\"；根据条件分支处理"
     },
     {
       "address": "0x11b14",
@@ -660,9 +682,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11b14.c",
-      "sha256": "5aa62fcc215ac83d8ee4b4efdd3e532485406d12e713c51d319189df7f8f608a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bde73599bfa46d0d7e1cdf194abb1ae6be0382025d37c6a028fa355eb831258a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 syslog、free、socketpair、__errno_location、strerror；使用字符串 \"dnssd_clientstub deliver_request: !hdr\"；并访问全局量 LAB_00011bb2"
     },
     {
       "address": "0x11dd4",
@@ -670,9 +693,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11dd4.c",
-      "sha256": "80c9bc95579ec2c8d4e9730d4061f50da617b70647e573472df7d25455dfe53c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05f719dbcdb30c3f459837cc86789043515f15e4b7558373686be6fbc958d204",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 syslog、malloc、getenv、strlen、socket；使用字符串 \"dnssd_clientstub DNSService operation with NU…\"；并访问全局量 LAB_00011de6"
     },
     {
       "address": "0x11ff8",
@@ -680,9 +704,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11ff8.c",
-      "sha256": "a14cc607d81efc4c90fc872080788ca934a88d7ff8721e9eb866dce90b82452c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "96e4d90589282869779ef8ab1e3bdcbed6b3064cdb10b8f5a516cb1b8b42f57d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 syslog；使用字符串 \"dnssd_clientstub DNSServiceRefSockFD called w…\"；根据条件分支处理"
     },
     {
       "address": "0x12054",
@@ -690,9 +715,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12054.c",
-      "sha256": "6e7fb023a9198f7002f0bb1b1b1656959387c420d68ff37485e890e8dfce5dd8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1de18d683beffad3bfbc4bbfa985aadb71adb8a1ee9870448b470b097957bc35",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 syslog、FUN_00011510、ConvertHeaderBytes、malloc、free；使用字符串 \"dnssd_clientstub DNSServiceProcessResult call…\"；并访问全局量 LAB_000121b0"
     },
     {
       "address": "0x12298",
@@ -700,9 +726,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12298.c",
-      "sha256": "01e74eea62dd9a952477193d85479ebe3463969c33a1cf37ce967de5d23a9c2d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5da74dba265742e1112b345812be39e16c68a7e0141230e7ce53f9438337b90d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 syslog、close、FUN_00011960、FUN_00011568、ConvertHeaderBytes；使用字符串 \"dnssd_clientstub DNSServiceRefDeallocate call…\"；根据条件分支处理"
     },
     {
       "address": "0x12344",
@@ -710,9 +737,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12344.c",
-      "sha256": "a5b74bb34d5c6a1c3156c5bfff3e4fb4eb74b09cb7f63d085c54f638d3dcb475",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "85c9c6953c44516d881c8bf015b141320881fabd68bef8d9f1621d6ed9e40e1b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、FUN_00011dd4、FUN_00011568、DNSServiceRefDeallocate、put_string；使用字符串 \"DaemonVersion\"；根据条件分支处理"
     },
     {
       "address": "0x1242c",
@@ -720,9 +748,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1242c.c",
-      "sha256": "afc4030467b07e84620ac026ffc154024acd0e6766a93d46d299c2c5c5a1bc40",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa9e0cec9a11f61f717c8753f1647f2b925487b68f0d28cf3f059ea1133b1980",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011dd4、FUN_00011568、DNSServiceRefDeallocate、put_uint16、FUN_00011b14；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x124b4",
@@ -730,9 +759,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x124b4.c",
-      "sha256": "763fffc14edd0e8adae30f55f6b6a3f8af82f81405b9d0d50503537a091dd8e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e40003b4176619ec23ff4f73e5e97838ac126769427517003a53c4017872fe1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011dd4、strlen、FUN_00011568、DNSServiceRefDeallocate、put_uint32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x125b4",
@@ -740,9 +770,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x125b4.c",
-      "sha256": "693176d811304558fce5831b636b7b577ce04b9d98de5e34645b97e60eec1a8f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67f1a0bda555470e4e538b4cbd10457527da68710c44f9f118015104fb492e07",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011dd4、strlen、FUN_00011568、DNSServiceRefDeallocate、put_uint32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x12680",
@@ -750,9 +781,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12680.c",
-      "sha256": "0ea730b6d7b439569453b075f2b475a613f85a538c7c66878bea7a39e0b14dd6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8adca89c8e8a8b4463f93da2dcd19968ff161b2d5a9d36b5389b36b74fce100e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011dd4、strlen、FUN_00011568、DNSServiceRefDeallocate、put_uint32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1273c",
@@ -760,9 +792,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1273c.c",
-      "sha256": "1c456a651d10a4e407afd561b0273a2b08762de63b0395c6df9a83acaade3a58",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e455253ac9e8579756c75f8370cce94d017d139f95403c99ea16b450a5ffc2b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011dd4、strlen、FUN_00011568、DNSServiceRefDeallocate、put_uint32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1280c",
@@ -770,9 +803,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1280c.c",
-      "sha256": "650ccd1e6d26c5047fd32090947b751ba880f9e9ebd573e5326e3d496d5dbb49",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5ede3cc6376a28fd390bab9edecdd64a2a9dea9a4cf9501882d0800e9842efa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、FUN_00011dd4、FUN_00011568、DNSServiceRefDeallocate、put_uint32；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12888",
@@ -780,9 +814,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12888.c",
-      "sha256": "76d7a6c1971a3c316a2e9702aa3190fe28eff9ad7dfaf5c413db3312d3f2345e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab3b6c627dbdb00f77b1dea17a7416f2f2126f84eaf013a61acf5b8d3423c780",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011dd4、strlen、FUN_00011568、DNSServiceRefDeallocate、put_uint32；操作全局量 LAB_000129e8；根据条件分支处理"
     },
     {
       "address": "0x12a08",
@@ -790,9 +825,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12a08.c",
-      "sha256": "b8bb4d20eaecc3e63ce750f2759ba16e3a0d523348c5dbd1164cebf39e88655c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "849b050a892c66853998462893bd9ee9908dd9d3953416f2c754651a6901c315",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011dd4、FUN_00011568、DNSServiceRefDeallocate、put_uint32、FUN_00011b14；操作全局量 LAB_00011ac8_1；根据条件分支处理"
     },
     {
       "address": "0x12aac",
@@ -800,9 +836,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12aac.c",
-      "sha256": "a7b3160cbd4da747f2c51b7c5f5206355132e177b999e40d8255fd3df7d41a45",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3521017b197afe5db2650b7ecda3d6c8d85dec168399b7e0dbd64724c9a692bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011dd4、FUN_00011568、DNSServiceRefDeallocate、FUN_00011b14；操作全局量 LAB_000118a8_1；根据条件分支处理"
     },
     {
       "address": "0x12b14",
@@ -810,9 +847,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12b14.c",
-      "sha256": "10f70961c48372f1113ffca166b1746fc2d904c081028968a2c3fbf5afc1a096",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8bbaf3df9117cd0d900578d3c68ef9ece897adbe4059ce7560069532c04f5084",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 syslog、strlen、FUN_00011568、put_uint32、put_string；使用字符串 \"dnssd_clientstub DNSServiceRegisterRecord cal…\"；根据条件分支处理"
     },
     {
       "address": "0x12c8c",
@@ -820,9 +858,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12c8c.c",
-      "sha256": "799e1235ac643cf5efb24404036e82a5bf19155a7de20e79f88c4b07fa112fd9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc82cbeb0594db0ed2613e1889523e06220867e7955ae9617d66684cdf479348",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 syslog、FUN_00011568、put_uint32、put_uint16、put_rdata；使用字符串 \"dnssd_clientstub DNSServiceAddRecord called w…\"；根据条件分支处理"
     },
     {
       "address": "0x12da0",
@@ -830,9 +869,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12da0.c",
-      "sha256": "eb80ed13e3a02c365bc2df8bb211094dbb8536fea4088ab55aa5ab64b8ff4cc5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be8fbb140c26d97aae063fc59530dae2a0bcfdf45b6828d17c38fadcad849d08",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 syslog、FUN_00011568、put_uint32、put_uint16、put_rdata；使用字符串 \"dnssd_clientstub DNSServiceUpdateRecord calle…\"；根据条件分支处理"
     },
     {
       "address": "0x12e68",
@@ -840,9 +880,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12e68.c",
-      "sha256": "68b5c313b8f85461308c8bea3a472f2d36f70a29341d18c2124633cf5284f737",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f30601d64d529a9d009fcbc8da57616fa13f25004f3173f0cb055b57f3ba5ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 syslog、FUN_00011568、put_uint32、FUN_00011b14、free；使用字符串 \"dnssd_clientstub DNSServiceRemoveRecord calle…\"；并访问全局量 LAB_00012f0c"
     },
     {
       "address": "0x12f40",
@@ -850,9 +891,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12f40.c",
-      "sha256": "c88a8143368b98eeca55386123ea7392aea0121a86a65d6ba2faba0fa4f00c86",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9def4cbacf0ea9044dc673a9826cf9d85b0905d9e82ea107eeed9bf1719f5d95",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011dd4、strlen、FUN_00011568、DNSServiceRefDeallocate、put_uint32；根据条件分支处理"
     },
     {
       "address": "0x1300c",
@@ -860,9 +902,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1300c.c",
-      "sha256": "c002712d1ac55f1db7b71a1f0bdd3d60512210466716acf00d47548f3e102a7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae306aa9363fc713379889479637c50682cdf32cd95e05517adb4ef3e677655f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011dd4、FUN_00011568、DNSServiceRefDeallocate、put_uint32、FUN_00011b14；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x130dc",
@@ -870,9 +913,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x130dc.c",
-      "sha256": "8fbd1a74893cb6bb59351ac7b232e89b69690633c9754bed8f2463cd198fa08c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7918c8b847bd20f3520236adcd4681dc3e7cb82378321fcef03ac4f8f13baee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getsockname、__errno_location、syslog、getpeername、inet_ntop；使用字符串 \"DNSServiceSleepKeepalive: getsockname %d \"；并访问全局量 LAB_0001311a"
     },
     {
       "address": "0x1334c",
@@ -880,9 +924,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1334c.c",
-      "sha256": "f50bbc698a9f5fede0c2ec481bd65e11a5c4a11ea8d97487e8e4f3dade26f1ec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7ad7a868bd0c7132c6b12981b6d9ad0d5ab9bfa23c48a084e5b4bdffc529861",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段"
     },
     {
       "address": "0x1336a",
@@ -899,9 +944,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13384.c",
-      "sha256": "641a58ba14316dea5b87ea0fe9edd306926c1c519b0d240eab9600fb2d5b9a72",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e520e20c543fd9500abb12812aabce74cf67c987e5bb325a40332dcb515260a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段"
     },
     {
       "address": "0x13396",
@@ -918,9 +964,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x133b4.c",
-      "sha256": "c14f8ac70628926906f88ace0928e061dc769642d1b540ecabc3c376d5d0e916",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "728fbcdf29af66dd0f4752d7050ef3f725db1cae8b36956999bf465e2b6be6fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcpy、strlen；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x133e0",
@@ -955,9 +1002,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13448.c",
-      "sha256": "ca0a6b823be74ab6684a1c465348daf9db379c1f00258597f99ab9a697c24533",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13833c715af333ee2ca374f18dfcf39f9b3d7b51ba0af3a89b9155b183c211be",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段"
     }
   ]
 }

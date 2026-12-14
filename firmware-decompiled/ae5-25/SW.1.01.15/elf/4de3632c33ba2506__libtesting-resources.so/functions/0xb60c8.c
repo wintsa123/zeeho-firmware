@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回当前测试结果：优先当前测试结果，其次当前套件结果，否则返回 ad-hoc 结果。
 // 名称：current_test_result
 // 地址：0xb60c8
 // 组件：libtesting-resources.so

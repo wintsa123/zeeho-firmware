@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_virt_alloc_try_nid_nopanic 的调用。
+// 功能：为节点分配 mem_map 页框数组：若节点存在内存且尚未建立 mem_map，则按节点页框范围(对齐到1KB边界)计算所需 struct page 数量，用 memblock_virt_alloc_try_nid_nopanic 预留内存，把基址加上起始 pfn 对应的偏移写入全局 mem_map 指针(_DAT_c08424f8)，并在节点起始 pfn 非0时校正数组起点；用于建立线性映射的 struct page 表。
 // 名称：alloc_node_mem_map.constprop.0
 // 地址：0xc06cbe4c
 // 组件：Linux

@@ -9,7 +9,7 @@
     "external": 81,
     "entries": 408,
     "functions": 327,
-    "unconfirmed": 189,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -820,9 +820,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x124e0.c",
-      "sha256": "bb93f3c805cac9014582f6aae709e18f6e912030841b49aebc6ab7bf7823e0dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7457d5b7ce747c227ac5d23015afaa60243e196042cca9c043f67e4128f21d9",
+      "status": "written",
+      "analysis_evidence": "入口由 __libc_start_main 指向 0x124e1；getopt_long(argc,argv,\"hb:d:\",...) 解析选项，随后对 SIGSEGV/SIGINT/SIGQUIT/SIGABRT/SIGBUS/SIGILL/SIGFPE 调用 sigaction；日志输出 \"version<2.3.16> starting ...\" 后 operator_new(0x1b4)+FUN_00013a38 构造外层服务，std::string 赋值为 \"Binder\"、\"easyconnect.manager\"，再取 service_framework::Announcer::self() 虚函数并经 FUN_000173e4 传参发布，最后递减引用计数并返回 0。"
     },
     {
       "address": "0x12848",
@@ -886,9 +886,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12c24.c",
-      "sha256": "d9333563df559752d764672cae3b5742967fd25a91375b44e629601c96671f5d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8773a7341814d1c61fce3974141dedb7664b6a84485468ef224d4b733e68252f",
+      "status": "written",
+      "analysis_evidence": "对 *param_1 控制块调用 HierarchicalStateMachine::atomic::add(&local_10,*param_1,0,*param_1+4) 递减弱计数；local_10==0 且 local_c==0 时 operator_delete(*param_1,8) 并置 *param_1=0；不调用 param_1[1] 的虚析构。在 0x1305c 中用于释放消息 +0x24/+0x2c 两个弱引用。"
     },
     {
       "address": "0x12c56",
@@ -896,9 +896,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12c56.c",
-      "sha256": "3c6e8291fdfefdc64e8aa4e815a7664dbe6a076f32de3c80a446b3b02b2fd07c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6fa5df9b2d6886c2e5b72d2a529deda7b99bda480fe6b7498dc35af47bb83542",
+      "status": "written",
+      "analysis_evidence": "先 strlen(param_2)，长度>0xf 时调用 std::__cxx11::string::_M_create 并写分配容量；随后 std::__cxx11::string::_S_copy_chars 拷贝字符，写长度 param_1[1] 与结尾 NUL；被 0x12c9c 传入 \"ShutdownState\" 调用。"
     },
     {
       "address": "0x12c9c",
@@ -906,9 +906,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12c9c.c",
-      "sha256": "0f368b38c5e0175335537e77243b3eefcb44389dc7340a49112431f821f8d141",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6dc945c2812a8581230e2af89315be65066672297ffbead7740a409cd1689071",
+      "status": "written",
+      "analysis_evidence": "仅调用 FUN_00012c56(param_1,\"ShutdownState\")（字符串在 rodata 0x184d7）后返回 param_1；该函数同时出现在 ShutdownState 状态对象虚表中。"
     },
     {
       "address": "0x12d00",
@@ -968,9 +968,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12f06.c",
-      "sha256": "3dfd8a30dd9511c9e73c5880b6cad35e0c1545257c5123513bd3860104b03793",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "531c9f5976d60f3907780cce91f1bed65c86780347b8ea849514dd9f5fe06702",
+      "status": "written",
+      "analysis_evidence": "ldr.w r0,[r0,#0x188] 取状态机指针，movs r1,#0 后调用 HierarchicalStateMachine::StateMachine::sendMessage；被 Startup 动作处理器 FUN_00013dbe 以 param_5+0xc（服务本体）调用。"
     },
     {
       "address": "0x12f16",
@@ -978,9 +978,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12f16.c",
-      "sha256": "8e68ac0dad90351003298e4290cfe31c8c4cf98468ff84d7d106162888273c92",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99fda34f520916478e65870c7981c35a68dbe44ceb11ca8f71db108dab27fc1d",
+      "status": "written",
+      "analysis_evidence": "ldr.w r0,[r0,#0x184]；movs r1,#0；ldr r3,[r0]；ldr r3,[r3,#0xc]；blx r3；被 Shutdown 动作处理器 FUN_00013dd8 以 param_5+0xc 调用。"
     },
     {
       "address": "0x12f28",
@@ -988,9 +988,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12f28.c",
-      "sha256": "87548506fc9cf910890063ccee5949d28c160efa7e175376fab5190e1f87778e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c74c0890254e5d7e9b9cb964d85bc12def6734cb3f7a2a95a6c793a31e8b76a",
+      "status": "written",
+      "analysis_evidence": "依次 ldr r3,[r1]、[r1,#4]、[r1,#8] 后 str 到 [r0,#0x194]、[r0,#0x198]、[r0,#0x19c]；返回值 movs r0,#0。"
     },
     {
       "address": "0x12f3e",
@@ -998,9 +998,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12f3e.c",
-      "sha256": "a391029c39e6f7a686a77e06f863ad8a256e643ead48c1312a9e4385ee4dfa2e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c330910ca8632b87bb2b5e6e9461d735912b9d98f8ccb71ea85b03376143e3e2",
+      "status": "written",
+      "analysis_evidence": "mov r1,r2；adds r0,#0xa0；调用 0x12174（std::string::operator=）；由 SetConfigFile 动作处理器 FUN_00013df2 以 action+8 处字符串调用。"
     },
     {
       "address": "0x12f4c",
@@ -1008,9 +1008,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12f4c.c",
-      "sha256": "f462795c5bb784c3165c6169146930cb2338df6bda63e67e765456d479a0856f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf310604c05f28855165edadd5a66c2fa3fa594b7c40580205429e6e79d1ab8c",
+      "status": "written",
+      "analysis_evidence": "strd r2,r3,[r0,#0x174]；ldr r3,[sp]；str.w r3,[r0,#0x17c]；movs r0,#0。"
     },
     {
       "address": "0x12f5a",
@@ -1018,9 +1018,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12f5a.c",
-      "sha256": "3a9a9f46499daa70ec4885a895a01eed51e55bd5d932e136584a0a2d1ef9a826",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "160488c4f68de1230c5ee33efd41433bd51198903534c3b7f686bf5d16ead01e",
+      "status": "written",
+      "analysis_evidence": "mov r1,r2；add.w r0,r0,#0x118；调用 std::string::operator=；由 SetCertificateTime 动作处理器 FUN_00013e0e 以 action+8 字符串调用。"
     },
     {
       "address": "0x12f6a",
@@ -1028,9 +1028,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12f6a.c",
-      "sha256": "a936022b50e2e5ac20e67791e2aae328fed8395989d2451d753afd5df29e3839",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c0a361fd01503df86b49792da2d164ce3a8633c15f8ba9c64fc376ec445c8b89",
+      "status": "written",
+      "analysis_evidence": "mov r1,r2；add.w r0,r0,#0x100；调用 std::string::operator=；由 SetVehicleId 动作处理器 FUN_00013e2a 以 action+8 字符串调用。"
     },
     {
       "address": "0x12f7a",
@@ -1038,9 +1038,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12f7a.c",
-      "sha256": "c9ff49ceeef2edae97955b40505ccd7fc923716f3b4d59fb768aa95fa85cfdde",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0aa5cb104629e5e9a43a3e5e0b52e92ae7f5c4d6fc30f015e1c53f392d8d36be",
+      "status": "written",
+      "analysis_evidence": "ldr.w r0,[r0,#0x188]；movs r1,#4；调用 HierarchicalStateMachine::StateMachine::sendMessage；被 Activate 动作处理器 FUN_00013e60 以 param_5+0xc 调用。"
     },
     {
       "address": "0x12fa8",
@@ -1048,9 +1048,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12fa8.c",
-      "sha256": "2dd62ad10f3995af3857a2f62f0343f5cca3520ef9fa09a929aa3d30a2f02a22",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b2e6e90bc1308610191439d8c81b5a54eb44af1281997963f1df9d56726b339c",
+      "status": "written",
+      "analysis_evidence": "iVar2=*(param_2+0x188)；FUN_00017fe4(&iStack_1c,iVar2+0x68,param_3,param_4,param_1) 与 FUN_00017ff4 配对保护；遍历 iVar2+0x44 链表，operator_new(0x44) 后复制 +8/+0x20 处 string 与 +0x38/+0x3c/+0x40 三个 int，经 std::__detail::_List_node_base::_M_hook 挂链并递增 param_1+8 计数。"
     },
     {
       "address": "0x1301c",
@@ -1058,9 +1058,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1301c.c",
-      "sha256": "41aab153810b8cdbccf6cc209e3ccfca07944bc9aeb9fe1ff37e096975a833d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4dfb229701424c8a25eb6608c370f1d73a569040bc6deca91bfc5813ba3ce0b5",
+      "status": "written",
+      "analysis_evidence": "调用 HierarchicalStateMachine::atomic::add(&local_10,*param_1,0xffffffff,*param_1+4) 将强计数减 1；结果为 0 时若弱计数结果 local_c 为 0 则 operator_delete(*param_1,8) 并置空，随后调用 param_1[1] 虚表 +4 并置空。"
     },
     {
       "address": "0x1305c",
@@ -1068,9 +1068,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1305c.c",
-      "sha256": "9ab5f5a94f9a30bc8bc1e541782fd8b1db37629fbd9f6b284a4281e155e11e31",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf5e7ed5742a95bebc623b18f61738ac83af3d24bf5e92dd929a249fe5cdc04d",
+      "status": "written",
+      "analysis_evidence": "依次调用 FUN_0001301c(param_1+0xd)、FUN_00012c24(param_1+0xb)、FUN_00012c24(param_1+9)；再从 *param_1 到 param_1[1] 按步长 0x18 循环 std::string::_M_dispose，最后 operator_delete(*param_1)；由 0x13094/0x130bc/0x135b0 对 obtainMessage 所得消息调用。"
     },
     {
       "address": "0x13094",
@@ -1078,9 +1078,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13094.c",
-      "sha256": "81542f231cf2c88338f840fb2d2b14ceb953a18e0b5fc84f62cd85ab93c8054a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43f0b5f06056686766d06b6596be7bd0f3e7e303900c88796bc583e3dbcb4006",
+      "status": "written",
+      "analysis_evidence": "obtainMessage(&msg,*(service+0x188),9)（movs r2,#9），sendMessage(*(service+0x188),&msg)，再 FUN_0001305c(&msg)；由 AccWakeSuccessNotice 动作执行器 FUN_00013ec6 以 param_4+0xc 为参数调用。"
     },
     {
       "address": "0x130bc",
@@ -1088,9 +1088,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x130bc.c",
-      "sha256": "bc41130c7cd083588be4f2aa489bf6971965ab526071885d9c152e10f2e8296a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b648bfe2ae389d59c9609b5d7160bb56faa19fd6ffbd7c7e9560f4fc2c31423",
+      "status": "written",
+      "analysis_evidence": "obtainMessage(&msg,*(service+0x188),10)（movs r2,#0xa），sendMessage(*(service+0x188),&msg)，再 FUN_0001305c(&msg)；由 AccWakeFailedNotice 动作执行器 FUN_00013ede 以 param_4+0xc 为参数调用。"
     },
     {
       "address": "0x130e4",
@@ -1098,9 +1098,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x130e4.c",
-      "sha256": "01e5e01206fa5608702c0891c6455c7866ed362260bdd8b8368e73476a8309b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a5f5e0319ab4e390167da9bc2a59faecf8785100bf7e7cc3c8107f4a02d68e8",
+      "status": "written",
+      "analysis_evidence": "调用 HierarchicalStateMachine::atomic::add(&local_10,*param_1,0xffffffff,*param_1+4)；结果为 0 时 operator_delete(控制块,8) 并调用 param_1[1] 虚表 +4；被 FUN_00013196 用于替换旧状态句柄、FUN_00013358 用于释放五个状态句柄。"
     },
     {
       "address": "0x13196",
@@ -1108,9 +1108,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13196.c",
-      "sha256": "281fd5c669ca3e100ff523f4416d1ca44c7880477929b55959ffd7acc1d52e1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d53dafebbf5fc1b93df788107cd82c5a5c6bef7b490347fd43c2103c839595e",
+      "status": "written",
+      "analysis_evidence": "先 FUN_000130e4(param_1) 释放旧句柄；param_1[1]=param_2；param_2!=0 时 operator_new(8) 并写入 *puVar1=1、puVar1[1]=0、*param_1=puVar1，否则 *param_1=0；被 0x131bc 构造五个状态句柄使用。"
     },
     {
       "address": "0x131bc",
@@ -1118,9 +1118,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x131bc.c",
-      "sha256": "e10a44e56d8994fb1d74e95e7db02ee112545baba4b5e2577f7bd14001812a61",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "869be900c52e83d81d05e06159917d216a33ef529c0f9ff4d727e6eded2ea667",
+      "status": "written",
+      "analysis_evidence": "基类 StateMachine 构造时名称为 \"ECManagerStateMachine\"（rodata 0x18514）；+0x14=param_2(管理器)；对 +0x18/+0x20/+0x28/+0x30/+0x38 依次调 FUN_00013196 包装 DefaultState/StartupState/ShutdownState/ActivatingState/WiredActivatingState；addState 挂接（+0x20、+0x28 父为 +0x18，+0x30 父为 +0x20，+0x38 父为 +0x30）后 setInitialState(+0x28)；vptr 为 0x2abf8。"
     },
     {
       "address": "0x13320",
@@ -1128,9 +1128,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13320.c",
-      "sha256": "d75bad76aabe3c74c471c1d740e17240d36102edb5c393de51a8b27e4d2a3158",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61595ad3ef0ac786a1e0a0f0a61ec34d6c5a1d041a42c472dbadca403db94361",
+      "status": "written",
+      "analysis_evidence": "while(param_2!=NULL){ FUN_00013320(param_1,*(param_2+0xc)); next=*(param_2+8); 对 +0x4c、+0x28、+0x10 调用 std::string::_M_dispose；operator_delete(param_2)；param_2=next; }；被 FUN_00013358 以 FUN_00013320(param_1+0x50,*(param_1+0x58)) 调用。"
     },
     {
       "address": "0x13358",
@@ -1138,9 +1138,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13358.c",
-      "sha256": "7b1542b1fe7635430360f74672368e420cb76e544426cf853d6ace4687aea273",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f7dfc0493f0d7a3dcdf2639afe526c18ddb1a76407210309fdb8a595793cacd7",
+      "status": "written",
+      "analysis_evidence": "vptr 置 0x2abf8；FUN_00017fd0(param_1+0x68)；FUN_00013320(param_1+0x50,*(param_1+0x58))；遍历以 param_1+0x44 为哨兵的循环链表，节点 +8/+0x20 两个 std::string 调 _M_dispose 后 operator_delete；对 +0x38/+0x30/+0x28/+0x20/+0x18 调用 FUN_000130e4；最后对 +0xc 与 +0x4 调用 FUN_0001301c。"
     },
     {
       "address": "0x133f4",
@@ -1157,9 +1157,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13500.c",
-      "sha256": "e2dea1d2e5593d5a44f218ab48d54ed08f74d400d8f7974e1b3566584329fde4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "79488a6672ea4fe329bf1d046cbc6a2a8b0d6063cc5143c05a80e9a124e2ac49",
+      "status": "written",
+      "analysis_evidence": "检查现有长度与容量上限 0x5555555，超限调用 __throw_length_error(\"vector::_M_realloc_insert\")；operator_new(新容量*0x18) 后逐个拷贝/移动已有 string、_M_dispose 旧元素并 operator_delete 旧 begin；被 0x135b0 三次调用来填充消息的字符串数组。"
     },
     {
       "address": "0x135b0",
@@ -1167,9 +1167,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x135b0.c",
-      "sha256": "2242b46d204dc0c5a1658a1ed3c821d231f085df10a2e26ac56f4bfc2946a68d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d65c9ccf7a86076cb9b2acb55abeca71b8a4f0bfe332ae7ab6f2385cd9874a1",
+      "status": "written",
+      "analysis_evidence": "std::string::find(param_3,\"aoa\"(0x18544))；命中后 append(param_2+0x18)、\" \"(0x18548)、param_2+0x30 生成前缀；obtainMessage(&msg,*(*(param_1+4)+0x188),2)；FUN_00013500 依次压入前缀、param_2、param_3 三个 string；msg+0x28=2、msg+0x2c=*(param_2+0x48)；sendMessage(*(*(param_1+4)+0x188),&msg) 后 FUN_0001305c 与 string 清理。"
     },
     {
       "address": "0x13696",
@@ -1177,9 +1177,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13696.c",
-      "sha256": "a7fef68aa7a22835383f35ce0291253e02917b1fadfc4285521d0ea5baa97e2d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4a38bf2848406dd3f2398f6b25c4cfec5412eb5ace63a92a83128e3fb408289d",
+      "status": "written",
+      "analysis_evidence": "对 *param_1（8 字节控制块）用 ExclusiveAccess/hasExclusiveAccess 循环将强计数减 1 并读弱计数 +4；强计数为 0 且弱计数为 0 时 operator_delete(控制块,8) 并清 *param_1；调用 param_1[1] 虚表 +0xc 后清空；被 FUN_000136e2 和 FUN_00013744 使用。"
     },
     {
       "address": "0x136e2",
@@ -1187,9 +1187,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x136e2.c",
-      "sha256": "3c297d52c0e5269c715a2312307177a1ab8db131e104f4d1038a84b28ab0c35a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1a13fb18a1bf8036fc234fad5d77cec539d2f7da29d24974d68039dbf17ef0e",
+      "status": "written",
+      "analysis_evidence": "splus_detector::DeviceDetector::self() 取虚表 +0xc；以 param_1[99]/param_1[100]（+0x18c/+0x190）句柄先增计数后调用注销，再 FUN_00013696 释放本地副本；调 HierarchicalStateMachine::StateMachine::quitNow；对 param_1[0x62] 的非空状态机调虚表 +4 删除；FUN_00013696(param_1+99) 释放已存通知句柄；FUN_00012e4c(param_1) 析构基记录。"
     },
     {
       "address": "0x13744",
@@ -1197,9 +1197,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13744.c",
-      "sha256": "485bb43d5d4ff468ce435a7d9d005a980377101f520c9804ec1f2785fa7b9014",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "805bb2f4fa4d82939845591c04c7787505f3e21beb427e26c121d357098f7607",
+      "status": "written",
+      "analysis_evidence": "operator_new(0x80)+FUN_000131bc(pvVar2,param_1) 存入 +0x188；operator_new(8) 创建 {vtable 0x2a5f4,param_1} 回调存 +0x190，并配引用计数控制块存 +0x18c；通过 DeviceDetector::self() 虚表 +8 注册通知；+0x180=param_2（ECManagerNotifier*）、+0x184=param_3（ECManagerAccControlHandle*）；+0xa0 赋 \"/usr/local/etc/EasyConnect/EasyConnect_config.xml\"（rodata 0x1854a），末尾 StateMachine::start()。"
     },
     {
       "address": "0x138b6",
@@ -1207,9 +1207,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x138b6.c",
-      "sha256": "f219253bed2c84d007f6b730baea73c601ad6b1332e2d1ed1a43870c32954d7e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ebbed5feddd61d6e115a37cbdf8b3d0f84750f46566c60a5b6c767eb11e9ff0",
+      "status": "written",
+      "analysis_evidence": "iVar1=(*(param_1+8)-*(param_1+4))>>3 计算元素数；(**(code**)(*param_2+0xc))(param_2,iVar1,param_3,param_4)；循环 iVar2<iVar1，取 *(*(param_1+4)+iVar2*8) 作为对象并对虚表 +8 调用 (obj,param_2)。"
     },
     {
       "address": "0x138ea",
@@ -1217,9 +1217,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x138ea.c",
-      "sha256": "a4311dba8533434934c0dd8a313f1a4acdd83a5fa27f463e09562cc49eaf2710",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a97dbf9f7e3ce7d92b86a7d957c3d5a1053d4ab343fe523d21a9613c826fe4f6",
+      "status": "written",
+      "analysis_evidence": "r0=[param_1]；while(r0!=param_1){ next=*r0; operator_delete(r0); r0=next; } 返回 param_1；在 0x13fe8 中通过 __aeabi_atexit(&DAT_0002b2ac,FUN_000138ea+1,&DAT_0002b21c) 注册。"
     },
     {
       "address": "0x13902",
@@ -1227,9 +1227,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13902.c",
-      "sha256": "c5ac3e90c720d1341cc86b9b552a7bd14d149e47f62c10d1b1279ace333e3582",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42f439803952c5caec18580e68c47537cd243a8a9e28f1cbebddfd8966f3186f",
+      "status": "written",
+      "analysis_evidence": "与 0x138ea 相同的遍历/operator_delete 循环；在 0x1419c 中经 __aeabi_atexit(&DAT_0002b29c,FUN_00013902+1,&DAT_0002b21c) 注册，对应 0x2b29c 链表。"
     },
     {
       "address": "0x1391a",
@@ -1255,9 +1255,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13938.c",
-      "sha256": "a6c7b607c758c6b28d61866e06802ee47755c7bc1744441959c87899634eb79a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "443b637649737b8c5122698c525a8c03caab80964eb82dc0df070a56a2d89e12",
+      "status": "written",
+      "analysis_evidence": "str.w r2,[r4,#0x1b0]；调用 std::string::compare(param_2,\"easyconnect.accessory\"(rodata 0x187f3))，返回 0 时 add r0,#0xc 后尾跳 0x12f94，0x12f94 对 [r0+0x188] 调 StateMachine::sendMessage(*,7)（movs r1,#7）。"
     },
     {
       "address": "0x13964",
@@ -1265,9 +1265,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13964.c",
-      "sha256": "6f8a9d914fb33e70d88e4a5d8a127e2404b1f0eda979c52c47fe67f4640f9405",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "02d66414ece4fe6e369a7f34e93f2414a5ae1f10d24d08a983b3d4d66479c7fc",
+      "status": "written",
+      "analysis_evidence": "vptr 置 0x2a71c；param_1[1]、param_1[2] 非空时分别调用其虚表 +4；随后 FUN_000136e2(param_1+3) 析构位于 +0xc 的服务本体。"
     },
     {
       "address": "0x13994",
@@ -1284,9 +1284,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x139c4.c",
-      "sha256": "833ad0c29723563f9ea2cf93f1a1318006b71e4aa7699983f464f9f22554c4ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04d12041915f7af829963dbbefe43897bb4e943f661cdcab64d8944c86f47736",
+      "status": "written",
+      "analysis_evidence": "str.w r3,[r4,#0x1b0]（r3=0）；std::string::compare(param_2,\"easyconnect.accessory\"(0x187f3))==0 时 add r0,#0xc 后尾跳 0x12f9e，0x12f9e 对 [r0+0x188] 调 sendMessage(*,8)（movs r1,#8）。"
     },
     {
       "address": "0x139ec",
@@ -1294,9 +1294,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x139ec.c",
-      "sha256": "3a54465289c762523540396acb4151ec1eb69017f124cec599cd5e4ce215724b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "755a9a83000f9d6aa8699a6043082b47c819602c466f5e530a89d83101fab1b4",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_000139ec_1_0002a60c；puVar1=param_1[1]、puVar2=param_1[2]，按 8 字节步进循环 (**(code**)puVar1)(puVar1)；最后 operator_delete(param_1[1])；其 RTTI 为 service_framework::IPCVector<service_framework::IPCInt32>。"
     },
     {
       "address": "0x13a24",
@@ -1313,9 +1313,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13a38.c",
-      "sha256": "23a5789093f5d90ddf8f3bd846a3801b39870aa4814122627a626c8f66af4827",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "24bdbbdceff93996d61d1133495863f4140df05aa1f62fb804af755d298b18a3",
+      "status": "written",
+      "analysis_evidence": "vptr=0x2a71c；两次 operator_new(8) 分别写入 vtable(0x2a6e4/0x2a704)+outer 指针并存到 outer[1]/outer[2]；FUN_00013744(outer+0xc,outer[1],outer[2])；末尾 strd 0,0 到 [outer+0x1ac]；被 main 通过 operator_new(0x1b4)+调用。"
     },
     {
       "address": "0x13a94",
@@ -1323,9 +1323,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13a94.c",
-      "sha256": "5d4030a00a87ee7b0ebde7cd7441744b86e13a7382b4e9cc2da1ada4723c2baa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7413e84417836ceb3dee5c301a4c0fdf3675017cc3eb890b936c2b81c3143444",
+      "status": "written",
+      "analysis_evidence": "if((void*)*param_1!=0) operator_delete(*param_1)；返回 param_1；被 0x13aa4/0x13ae4 在消息转发后调用以清理堆上的临时对象。"
     },
     {
       "address": "0x13aa4",
@@ -1333,9 +1333,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13aa4.c",
-      "sha256": "ae4bb9ec9415256150e05d11844453f032d04b6e2014691c6a99922a6f354ed7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "934ac6ae2764734ebde37e8732c096e054247d8aa42d481b053eaf45d09d4bf8",
+      "status": "written",
+      "analysis_evidence": "FUN_00016d98(&local_28) 构造临时参数对象；piVar1=*(*(param_1+4)+0x1ac)（param_1+4 为外层对象指针）；调用 (**(void**)(*piVar1+8))(piVar1,&local_28,param_2)；随后置 local_28 的 vtable 并通过 FUN_00013a94 释放堆对象。"
     },
     {
       "address": "0x13ae4",
@@ -1343,9 +1343,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13ae4.c",
-      "sha256": "5e03090929b1dd6251f5ef730f23fae720661ca1f452bf5cca235588e3563c1e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4c0b3fa3356fefa2e823e722f80b2723cb7997bf03c88fb9b5b41c341d31a713",
+      "status": "written",
+      "analysis_evidence": "FUN_0001798c(local_30)；local_28=param_3；piVar1=*(*(param_1+4)+0x1ac)；(**(void**)(*piVar1+8))(piVar1,local_30,param_2)；随后置 vtable 0x2aa54 并经 FUN_00013a94 释放对象。"
     },
     {
       "address": "0x13b2c",
@@ -1353,9 +1353,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13b2c.c",
-      "sha256": "e37b8b27cc877e53ef2bafdd45e53b67b6cd1c55940449c107d9a9cc8f4b9a1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52ca91f19c52269b129de24d43e05b086bcfd34a0a57cbae10766c138718544b",
+      "status": "written",
+      "analysis_evidence": "__n=param_1[1]；若 __n==param_2[1]：__n==0 直接返回 true，否则返回 memcmp((void*)*param_1,(void*)*param_2,__n)==0；长度不等返回 false。"
     },
     {
       "address": "0x13b50",
@@ -1363,9 +1363,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13b50.c",
-      "sha256": "25e1205889a5900e4d50423d2c3d248c6141a1944d2d065e640ea9aea8d7c856",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "93cd7a730f1f3a903cecf192454d8ef83dce5e3d107643d2d474df01b99ba5d4",
+      "status": "written",
+      "analysis_evidence": "(**(code**)(*param_2+0x10))(auStack_40) 取动作名，FUN_00016b74(auStack_28) 生成 \"Startup\"，FUN_00013b2c 比较后返回结果，临时字符串用 _M_dispose 释放。"
     },
     {
       "address": "0x13b82",
@@ -1373,9 +1373,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13b82.c",
-      "sha256": "246052ddba2db9f751f3b58c87fb130901e3b8e402590bd260e652866726114f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27fd962456d64c14631f81460b95a4e2c6d5f9b2091bcb88a53399d5163c5b6a",
+      "status": "written",
+      "analysis_evidence": "(**(code**)(*param_2+0x10))(auStack_40) 取动作名，FUN_00016bb8(auStack_28) 生成 \"Shutdown\"，FUN_00013b2c 比较后返回结果，临时字符串用 _M_dispose 释放。"
     },
     {
       "address": "0x13bb4",
@@ -1383,9 +1383,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13bb4.c",
-      "sha256": "218782e4834e3a4e10430f7eb553db0c8cfa0eee796f066c4de39eb4deaf45d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de2575791a6a0b2cc461be85e3f3b2b0cbb47d3decad206087baf0d54e1cca4f",
+      "status": "written",
+      "analysis_evidence": "(**(code**)(*param_2+0x10))(auStack_40) 取动作名，FUN_00016c10(auStack_28) 生成 \"SetConfigFile\"，FUN_00013b2c 比较后返回结果，临时字符串用 _M_dispose 释放。"
     },
     {
       "address": "0x13be6",
@@ -1393,9 +1393,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13be6.c",
-      "sha256": "e569fb220c6bfea0c6b7ba0f10657bf71dddb1280e31deec9f23e92f66903f6f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dedfded95c2dd42b38dd34903ff4991df9ff2939693e48283befdddbc696a786",
+      "status": "written",
+      "analysis_evidence": "(**(code**)(*param_2+0x10))(auStack_40) 取动作名，FUN_00016c38(auStack_28) 生成 \"SetCertificateTime\"，FUN_00013b2c 比较后返回结果，临时字符串用 _M_dispose 释放。"
     },
     {
       "address": "0x13c18",
@@ -1403,9 +1403,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13c18.c",
-      "sha256": "35f5ac1ffce591db938dd6bc8b8471c2372716f3f6b815812067576897652182",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2cf71e446fa36837555b38f1743b5d00d15795ae092f1217d8a5dced9888e9c2",
+      "status": "written",
+      "analysis_evidence": "(**(code**)(*param_2+0x10))(auStack_40) 取动作名，FUN_00016c4c(auStack_28) 生成 \"SetVehicleId\"，FUN_00013b2c 比较后返回结果，临时字符串用 _M_dispose 释放。"
     },
     {
       "address": "0x13c4a",
@@ -1413,9 +1413,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13c4a.c",
-      "sha256": "ba0a686770b4decd437f39bb5d54cab784ca05a0b5ede894ef7d2400128b3dad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c6d1b5aec7eeb83cf1d0faa29f4722e4459538d85c1e165a09e76d7108fbd19",
+      "status": "written",
+      "analysis_evidence": "(**(code**)(*param_2+0x10))(auStack_40) 取动作名，FUN_00016bfc(auStack_28) 生成 \"SetCallback\"，FUN_00013b2c 比较后返回结果，临时字符串用 _M_dispose 释放。"
     },
     {
       "address": "0x13c7c",
@@ -1423,9 +1423,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13c7c.c",
-      "sha256": "c40325d76534180f443177ab321a6300037eee858cf743c6393585b3837cea8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d216ff6ff86a0fe10363f55fef40cd03d1d5bfb90c7291fc628bf633dd76d85",
+      "status": "written",
+      "analysis_evidence": "(**(code**)(*param_2+0x10))(auStack_40) 取动作名，FUN_00016cb8(auStack_28) 生成 \"Activate\"，FUN_00013b2c 比较后返回结果，临时字符串用 _M_dispose 释放。"
     },
     {
       "address": "0x13cae",
@@ -1433,9 +1433,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13cae.c",
-      "sha256": "241fdce29370fe0e1f2a36a42cfd76015a43119a0d52167aee3fb8b37f702e39",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3bcb2f613a4d5dbd66ad19fc1978ac2a47d79bcd57eae30dd39ee21e9a44876",
+      "status": "written",
+      "analysis_evidence": "(**(code**)(*param_2+0x10))(auStack_40) 取动作名，FUN_00016d40(auStack_28) 生成 \"GetDeviceList\"，FUN_00013b2c 比较后返回结果，临时字符串用 _M_dispose 释放。"
     },
     {
       "address": "0x13ce0",
@@ -1443,9 +1443,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13ce0.c",
-      "sha256": "dc22d24ddccadf9d21bb0f0c0771d90dfa0d47e4328f74995680ab75f9ba19ae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd714e485ed100fdb462b507848e2817b9ccef276999922ac1b403a70aabdf17",
+      "status": "written",
+      "analysis_evidence": "(**(code**)(*param_2+0x10))(auStack_40) 取动作名，FUN_00016d84(auStack_28) 生成 \"GetServerVersion\"，FUN_00013b2c 比较后返回结果，临时字符串用 _M_dispose 释放。"
     },
     {
       "address": "0x13d12",
@@ -1453,9 +1453,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13d12.c",
-      "sha256": "4321311824581936949b2befa9a1ddfd074657ad154dbd1862013cdf69b6cca6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33e0252ee1940d93a0a22394ce3d974c419050ca9077c0eed217af893fd19342",
+      "status": "written",
+      "analysis_evidence": "(**(code**)(*param_2+0x10))(auStack_40) 取动作名，FUN_00016c24(auStack_28) 生成 \"SetLogInfoAction\"，FUN_00013b2c 比较后返回结果，临时字符串用 _M_dispose 释放。"
     },
     {
       "address": "0x13d44",
@@ -1463,9 +1463,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13d44.c",
-      "sha256": "3ba529d304a1df27fb63532d5fe1a3571a6038b7e807e559dd3c4380a6bb9204",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c20366a531d9e35287d8d4c1fc6cdf3ea584303e5b383c54423969f396d90239",
+      "status": "written",
+      "analysis_evidence": "(**(code**)(*param_2+0x10))(auStack_40) 取动作名，FUN_00015c64(auStack_28) 生成 \"AccWakeFailedNotice\"，FUN_00013b2c 比较后返回结果，临时字符串用 _M_dispose 释放。"
     },
     {
       "address": "0x13d76",
@@ -1473,9 +1473,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13d76.c",
-      "sha256": "5dbd4477d92bd52cedf59977ba44fbcabe4bf6f8cd9deedb313a1bd78f80dadd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ab0765050cc765f143bd431a04663016dfe67b8c997dce30dc06bceec8601e2",
+      "status": "written",
+      "analysis_evidence": "(**(code**)(*param_2+0x10))(auStack_40) 取动作名，FUN_00015c20(auStack_28) 生成 \"AccWakeSuccessNotice\"，FUN_00013b2c 比较后返回结果，临时字符串用 _M_dispose 释放。"
     },
     {
       "address": "0x13da8",
@@ -1492,9 +1492,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13dbe.c",
-      "sha256": "c89dcfa4a9611cd84377ea0804ea57c9c585844e8c389161953d86eb752f5ed7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37b89e961463f6f70142579cb5de9d32d1f919a2165ad8d6fd473691c0f9e4bd",
+      "status": "written",
+      "analysis_evidence": "ldr r0,[sp,#8] 取 param_5，adds r0,#0xc，r1=r3 后调用 FUN_00012f06（内部 sendMessage(*(service+0x188),0)）；随后 FUN_00013da8(param_1,0) 返回空句柄。"
     },
     {
       "address": "0x13dd8",
@@ -1502,9 +1502,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13dd8.c",
-      "sha256": "a04e36973ef21bafa6ef78e4195e0bc31d19ca390a3af2157e643e53094ac752",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8003aca4db0d4757ec954d2c04e47a7d94e7f57eb8f7a9f1a973c14ecfd89421",
+      "status": "written",
+      "analysis_evidence": "ldr r0,[sp,#8] 取 param_5，adds r0,#0xc，r1=r3 后调用 FUN_00012f16（内部 ldr.w r0,[r0,#0x184]；movs r1,#0；调虚表 +0xc）；随后 FUN_00013da8(param_1,0)。"
     },
     {
       "address": "0x13df2",
@@ -1512,9 +1512,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13df2.c",
-      "sha256": "fde43ca714e1f0fbc005f98bfa259a4c9ef25330bd54cb2c273566c4d758bf56",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc1bb237c5c0d5c9b40a66049cfa8b0a6d573916200c6a642bbf31fa3d15968d",
+      "status": "written",
+      "analysis_evidence": "FUN_00012f3e(param_5+0xc,param_4,*(param_3+8)) 内部调 std::string::operator=(service+0xa0,...)；随后 FUN_00013da8(param_1,0)。"
     },
     {
       "address": "0x13e0e",
@@ -1522,9 +1522,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13e0e.c",
-      "sha256": "a85eddb4cb56c862684c93f4b059753bb0b2113efb67d95810e1ec8040b1f7e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "81c1e5e80ac8acd5d9769a9cd2e5dba91bab50f1be5ef9535eb55c68706c17f8",
+      "status": "written",
+      "analysis_evidence": "FUN_00012f5a(param_5+0xc,param_4,*(param_3+8)) 内部调 std::string::operator=(service+0x118,...)；随后 FUN_00013da8(param_1,0)。"
     },
     {
       "address": "0x13e2a",
@@ -1532,9 +1532,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13e2a.c",
-      "sha256": "f6ff9040f2f1848e935890fea1dc22aacc1dc6284d0590709e34b67864a8f039",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "346db829fd27449107e709915f8cc769cab526600204443e6b0762818401fa60",
+      "status": "written",
+      "analysis_evidence": "FUN_00012f6a(param_5+0xc,param_4,*(param_3+8)) 内部调 std::string::operator=(service+0x100,...)；随后 FUN_00013da8(param_1,0)。"
     },
     {
       "address": "0x13e60",
@@ -1542,9 +1542,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13e60.c",
-      "sha256": "161726dae661dbdd623a1fb4db25491b1cd7a56193a3cdb11c0ff693d5bb9505",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7367b26b6941833252b652a3f61e63782f30f956d5674cac7370da7b0503335",
+      "status": "written",
+      "analysis_evidence": "FUN_00012f7a(param_5+0xc,param_4) 内部对 *(service+0x188) 调 sendMessage(*,4)；随后 FUN_00013da8(param_1,0)。"
     },
     {
       "address": "0x13e7a",
@@ -1561,9 +1561,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13ec6.c",
-      "sha256": "a18ecbe6b36f6c0121f93ca4c00d06dda3f19be69be25bfac4361eec9a1e04a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0602f752ff8c427dfdadecab358013ca98d7153a15df4272f7d41e3a44282259",
+      "status": "written",
+      "analysis_evidence": "FUN_00013094(param_4+0xc) 内部 obtainMessage(...,9)+sendMessage；随后 FUN_00013da8(param_1,0)；由 0x1419c 的处理器表在匹配 AccWakeSuccessNotice 后调用（param_4 为外层服务对象）。"
     },
     {
       "address": "0x13ede",
@@ -1571,9 +1571,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13ede.c",
-      "sha256": "0edb974dd1258656d05fb7fb4a8b30b7a8c1100fe346c783ec60689b49e914fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d8cd49dcc223fb71436b6cdb54572c7702a5641e135bdf5355b2cb81ddbb2f31",
+      "status": "written",
+      "analysis_evidence": "FUN_000130bc(param_4+0xc) 内部 obtainMessage(...,10)+sendMessage；随后 FUN_00013da8(param_1,0)；由 0x1419c 的处理器表在匹配 AccWakeFailedNotice 后调用（param_4 为外层服务对象）。"
     },
     {
       "address": "0x13ef6",
@@ -1581,9 +1581,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13ef6.c",
-      "sha256": "d004fb3376faa2b1a38087757f55a6ea0903213917cc03640653efe206fad9e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa39e4c42e197fd3f1a188d44cbd618d26b32ac38ae0d3b680781be73799c57c",
+      "status": "written",
+      "analysis_evidence": "函数体仅 FUN_00013da8(param_1,0)；0x13da8 用 operator_new(4) 写入计数 1 并令句柄的 +4 字段为 0，返回 param_1。"
     },
     {
       "address": "0x13f04",
@@ -1600,9 +1600,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13f24.c",
-      "sha256": "628793d30898b4908f06e56e4f3ad2d4561498a39ba6b36e5b96cf60874baf3a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c17fdafc7ce3c0d12543ccceeb393dd5b8aababae62a8ce80834318ad392c60",
+      "status": "written",
+      "analysis_evidence": "依次将 &DAT_0002b290、0x2b28c、0x2b284、0x2b27c、0x2b278、0x2b288、0x2b274、0x2b270、0x2b26c、0x2b280 作为局部指针传给 FUN_00013f04(param_1,&local_14,...)；由 0x13fe8 的首次调用初始化路径执行。"
     },
     {
       "address": "0x13fe8",
@@ -1610,9 +1610,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13fe8.c",
-      "sha256": "233dd4c3486b2c0ee86580d00d4947c6b95cdef55f3b16a8a310dfec72d696a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4c05dcef0a4c841e09c8b64e1c95f3f6760370b88fd58b84209145f852d6475",
+      "status": "written",
+      "analysis_evidence": "__cxa_guard_acquire(&DAT_0002b2a8) 后初始化 DAT_0002b2ac..b2b4 并调用 FUN_00013f24；循环 puVar3 遍历 DAT_0002b2ac 链表，调用 (*(**puVar3[2]))(puVar3[2],param_3) 匹配，命中调用 vtable+4(param_1,handler,param_3,param_4,param_2)；失败分支 fprintf(stderr,\"%s[Error]\",\"[ECS][EasyConnectManagerService]\") 及 \"process error:%s,action name:%s\",\"not handdle action\"，再用虚表 +0x10 取动作名，FUN_00013da8(param_1,0) 返回空句柄；用 __aeabi_atexit 注册 FUN_000138ea。"
     },
     {
       "address": "0x140ec",
@@ -1620,9 +1620,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x140ec.c",
-      "sha256": "b640d2113e71fadb5e53759105c79741386e84881099d80686b5e2ed35caac2a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "48db03603615d59e3806f8446bf76d1840bfa2d0d214ed46c87c56d00b58dcda",
+      "status": "written",
+      "analysis_evidence": "读 *param_1 控制块，ExclusiveAccess/hasExclusiveAccess 循环使计数减 1（前后 DataMemoryBarrier）；计数归零时若 param_1[1]!=0 调其虚表 +4 并清 param_1[1]，operator_delete(*param_1,4) 并清 *param_1；与 0x13da8 创建的控制块（operator_new(4) 写 1）配对。"
     },
     {
       "address": "0x14128",
@@ -1630,9 +1630,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14128.c",
-      "sha256": "c18b5075782ede84298630c1542671c97f331a6e56195826041f25ca4d4bd230",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b001dc2b77552a98eebf219467da484577dd16044f644290a7186e344f5f4282",
+      "status": "written",
+      "analysis_evidence": "先 FUN_160b4(local_30) 构造含 vtable 0x2a80c、+4 字段与 +0xc 指针列表的临时对象并写 local_28=param_2；取 *(*(param_1+4)+0x1b0) 为 piVar1，非空时调用 *(*(*piVar1)+8)(local_38,piVar1,local_30)；local_38[0]!=0 时调用 FUN_140ec(local_38)；末尾以 vtable 0x2a80c 与 FUN_13a94 析构临时对象。"
     },
     {
       "address": "0x1417c",
@@ -1649,9 +1649,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1419c.c",
-      "sha256": "c72f6444836e78ef06a0c2d5c6e1de31804ed009f7bf5e8a6313d4fcbb29ef9c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5aa6c33b1163b134747522a766559560f5ae463a6f520f4bbdde6523b07aed3c",
+      "status": "written",
+      "analysis_evidence": "__cxa_guard_acquire(&DAT_2b298) 后用 FUN_1417c 向 DAT_2b29c 链表登记 DAT_2b268 与 DAT_2b264；循环调用处理器虚表 +0 方法判断，返回非零则调用虚表 +4 写 param_1 结果；无匹配分支 fprintf(stderr,\"process error:%s,action name:%s\",\"not handdle action\",...) 后 FUN_13da8(param_1,0) 返回；链表以 FUN_13902 注册退栈清理。"
     },
     {
       "address": "0x142c0",
@@ -1659,9 +1659,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x142c0.c",
-      "sha256": "92091a8bccaf1ced6cec7b52d89790edce574ed5f2ba9018cb46bbefe104e26e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d871b356a113d68c3a32bcf375cbd88ef422f32134c5311690687a38feac8196",
+      "status": "written",
+      "analysis_evidence": "以 (end-begin)/0x60 计算元素数，满时调用 std::__throw_length_error(\"vector::_M_realloc_insert\")；operator_new(uVar8*0x60)，用 0x14e28 构造记录并搬移前后元素，最后对旧元素调用虚表析构函数并 operator_delete(puVar9)。"
     },
     {
       "address": "0x143c4",
@@ -1689,9 +1689,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x143fc.c",
-      "sha256": "59d670d8a7605b0c828bf5024077f7a633cefd0cd0b6ebb18f2188560cb9feb0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3140fce76ca9e60601d981d08a9ab42ac03df6a6bd80afab3e1c83f6ef993739",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_000143fc_1_0002a7ac；FUN_13a94(param_1+0x15) 释放 *(void**)(this+0x54)；随后对 param_1+0xc 与 param_1+5 调用 service_framework::IPCString::~IPCString；0x144cc 以 operator_delete(param_1,0x60) 释放本对象。"
     },
     {
       "address": "0x14430",
@@ -1699,9 +1699,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14430.c",
-      "sha256": "0055f7c6b5f2b3ca95222d0c1ba8b7534aae2fd6435c60f9f71eaa5ff714b350",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d0a19b1404992def684c899358b503c5cd83935fee209b0893c814aed86c7983",
+      "status": "written",
+      "analysis_evidence": "FUN_12fa8(local_8c, in_stack_00000000+0xc) 复制链表；operator_new(0x20)+FUN_17b3c 建对象；逐节点用 FUN_14db4/FUN_14bb6 构造记录、满时 FUN_142c0 插入、FUN_143fc 析构临时记录；末尾 FUN_13da8(param_1,pvVar1) 封装，并遍历临时链表调用 string::_M_dispose 两次与 operator_delete。"
     },
     {
       "address": "0x144cc",
@@ -1718,9 +1718,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x144e0.c",
-      "sha256": "5448879486d45a261423051885e5ce356dad032b632e73ddeb1b5786e15132b0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca5d58b7a97a6150db181e2913e8b95b82e2286ab85d093d5bfdeee62d06ca2d",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_000144e0_1_0002a74c；依次 FUN_13a94(param_1+0x1c) 释放 +0x70、FUN_139ec(param_1+0x18) 析构 +0x60 对象、对 param_1+0xf/+8/+1 调用 IPCString::~IPCString；0x14520 以 operator_delete(param_1,0x7c) 释放对象。"
     },
     {
       "address": "0x14520",
@@ -1737,9 +1737,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14534.c",
-      "sha256": "d00c4d5fb90ea171c53fd51b0eb16e26963cc34e1436707225181c3ac24bf3a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "626b5eb8c51684ddb243e01e218b85d9d5fc67913e698b65bc792e75600dd4a8",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00014534_1_0002a76c；FUN_13a94(param_1+0x8a) 释放向量首址；依次对 param_1+0x73/+0x6c/+0x65/+0x5e/+0x57/+0x50/+0x49/+0x42 调用 IPCString::~IPCString；再 FUN_144e0(param_1+0x23)、FUN_143fc(param_1+0xb)，写 param_1[1]=&PTR_FUN_00014b14_1_0002a7cc 并 FUN_13a94(param_1+8)；0x145bc 删除 0x234 字节。"
     },
     {
       "address": "0x145bc",
@@ -1756,9 +1756,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x145d4.c",
-      "sha256": "68ad8859e133572a88e792cab49562a5373f3ea31f37bac2d5cef9386642a6dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "969b526ccbeb8bf91480bb4e573df0620309f9fbb705149125e34d1aeaf103e3",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_000145d4_1_0002a82c；FUN_13a94(param_1+0x8e) 释放 +0x238；随后 FUN_14534(param_1+1)；0x1464e 以 operator_delete(param_1,0x244) 释放本对象。"
     },
     {
       "address": "0x1464e",
@@ -1775,9 +1775,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14664.c",
-      "sha256": "d935171f88c8bb1ea8570eff6d72303c300189c097e6f34c92a2835ee19036ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ba14d3dc87282ccdbb6cc02ecc1943220b994d0d4750a1e3e3fa77f3a1e6320",
+      "status": "written",
+      "analysis_evidence": "以 (end-begin)>>3 计算元素数，满时调用 std::__throw_length_error(\"vector::_M_realloc_insert\")；新元素 *dst=&optarg、dst[1]=*(param_3+4)；搬移旧元素时对每项调用 (**(code**)*puVar9)(puVar9)，最后 operator_delete(puVar11)。"
     },
     {
       "address": "0x147cc",
@@ -1785,9 +1785,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x147cc.c",
-      "sha256": "4b3ae00cf2d36dd5b9be97a8dff4188d6e9355fbd4a85553eb324a4a83916e8c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52c7c9bfdb5dcf534cf593b64f0cf88c698f10bdc60044a29261e50e1b7a3cdb",
+      "status": "written",
+      "analysis_evidence": "if (*param_1 < 1) 调用 fork() 并写回 *param_1；_Var1<0 时置 *param_1=0；_Var1==0 分支执行 execl(\"/usr/local/bin/ec_accessory_service\",\"\",0) 后返回。"
     },
     {
       "address": "0x14804",
@@ -1795,9 +1795,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14804.c",
-      "sha256": "7ea819f9245ed22f9a920316eadb92b68392303ebeafa11a60340a7550dea2aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a4ed8b3c6e998a5dc09441d10d29a617028c019fbe089baeb11f67e996fb559",
+      "status": "written",
+      "analysis_evidence": "if (0 < *param_1) 调用 kill(*param_1,0xf)；循环 waitpid(*param_1,0,1)，param3 递增到 0xfb 后执行 kill(*param_1,9)、waitpid(*param_1,0,0)，并打印 \"[EasyConnectSubServiceController]\"、\"wait %d exit,number j = %d\"、\"kill -9 %d\"；末尾 *param_1=0。"
     },
     {
       "address": "0x148b8",
@@ -1823,9 +1823,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x148ca.c",
-      "sha256": "5b590fed70af1de3d16350e8a8e0d97782acf41f6347dc3588b576a623dca2d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f67c126b78611f09a25ab03b719bab1eecd6dd362138cc14e4c99ba9282ca64f",
+      "status": "written",
+      "analysis_evidence": "iVar4=*(param_1+0x1c)、iVar2=*(param_1+0x20)，循环 (iVar2-iVar4)>>2 次取 piVar1=*(base+i*4)，调用 *(*(*piVar1)+8)(piVar1,param_2,param_3,param_4)。"
     },
     {
       "address": "0x148f2",
@@ -1833,9 +1833,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x148f2.c",
-      "sha256": "10838e748101d9e18e82215ce33068784ad9484d4bc0602bd62609b5979f95d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "70692fcb1550fce2d91720e6486de33c015479566a33303630c46bc551d5486b",
+      "status": "written",
+      "analysis_evidence": "与 0x148ca 同样的 +0x1c/+0x20 数组遍历，但调用 *(*(*piVar1)+0xc)(piVar1,param_2,param_3,param_4)。"
     },
     {
       "address": "0x1491a",
@@ -1843,9 +1843,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1491a.c",
-      "sha256": "812ff45c7f4e8a1b30c9a6e8c2c809ebe8e2b50e2976a1ad1d4236a76dff1df0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c12198a1644ac11c51d927b028ff55c985c8c0d55b38311dc2b782abb1e561fa",
+      "status": "written",
+      "analysis_evidence": "iVar4=*(param_1+0x54)、iVar2=*(param_1+0x58)，循环 (iVar2-iVar4)>>2 次取 piVar1=*(base+i*4)，调用 *(*(*piVar1)+8)(piVar1,param_2,param_3,param_4)。"
     },
     {
       "address": "0x14942",
@@ -1853,9 +1853,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14942.c",
-      "sha256": "5b23379f372b2532085db8adf6c49fe19d42506b0050308bdd779637a406938b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc49f465971637b9aa0356d7a2663df9a3691020825b2dadc821151dde878c88",
+      "status": "written",
+      "analysis_evidence": "与 0x1491a 同样的 +0x54/+0x58 数组遍历，但调用 *(*(*piVar1)+0xc)(piVar1,param_2,param_3,param_4)。"
     },
     {
       "address": "0x14a62",
@@ -1863,9 +1863,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14a62.c",
-      "sha256": "e78ed6e3d51a55f443b767d8700dbbafac056b04959789cdcf5a40efdc0371a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c75334cee24775571262796c7a57eafa54bafb1f8ac15c54b9b938ba3fbd117a",
+      "status": "written",
+      "analysis_evidence": "函数体仅在 param_1 != (void*)0 时执行 operator_delete(param_1)；被 0x14b14、0x14be4、0x158d4 用作成员指针释放辅助。"
     },
     {
       "address": "0x14a6a",
@@ -1873,9 +1873,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14a6a.c",
-      "sha256": "7eb96d99192c1c16a752a6bfd71befd6035ca11635d933569ef7d9c47e11e139",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "568b48d30046aa5ed96b98b3563e30beedd5795e990c4eaec5b61279b07ad9ee",
+      "status": "written",
+      "analysis_evidence": "strlen(param_2) 后若长度 > 0xf 调用 std::__cxx11::string::_M_create 并写 param_1[2]=容量；随后 std::string::_S_copy_chars(*param_1,param_2,end)、param_1[1]=长度、(*param_1)[长度]='\\0'；0x14ab0 用它构造 \"IPCManagerVersion\"。"
     },
     {
       "address": "0x14ab0",
@@ -1883,9 +1883,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14ab0.c",
-      "sha256": "24147773601161e510a2ce7de578fed8f54260a6b1b92a5bea06919bc5168271",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d97a02ab3ca45808238b146d3ac4d3cca1316bca4b28725419358baa3e0b5437",
+      "status": "written",
+      "analysis_evidence": "直接调用 FUN_14a6a(param_1,\"IPCManagerVersion\") 后返回 param_1。"
     },
     {
       "address": "0x14b14",
@@ -1893,9 +1893,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14b14.c",
-      "sha256": "f02be1cd3067ce761a04684a252afa078a21a6dd26d7ff23d64fa75d5fb63a86",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e7172f6667c7991d98268e343a5cf24d60bbf14e07a58e80579b3ab0a890bffe",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00014b14_1_0002a7cc；FUN_14a62(param_1[7]) 释放偏移 +0x1c 的动态指针（0x14cd4 构造的字段指针向量首址）；0x14b30 以 operator_delete(param_1,0x28) 释放对象。"
     },
     {
       "address": "0x14b30",
@@ -1912,9 +1912,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14bb6.c",
-      "sha256": "f2f60824330803bf263e427e14edca1c1fd16152734923f1daa7fe80d809d42e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8de58ecb0a886bd7f4a999150739d3ee0e22bab6e8d34ff6be97dd4188929084",
+      "status": "written",
+      "analysis_evidence": "*(param_1+8)=*(param_2+0x34)；*(param_1+0x10)=*(param_2+0x30)；对 param_1+0x18 与 +0x34 两处 string 调用 _M_assign；*(param_1+0x50)=*(param_2+0x38)；被 0x14430 用于把链表节点数据复制进记录。"
     },
     {
       "address": "0x14be4",
@@ -1922,9 +1922,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14be4.c",
-      "sha256": "eed1ae31e0ddac081591a3c6642f343d4a02bff0093bd6e737d94501f1d08bc7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08fbb18ba3e67f81d1afe1268176fd464bb5958fe32f385e7cba6d4502936efd",
+      "status": "written",
+      "analysis_evidence": "以 (end-begin)>>2 计算元素数，满时抛 std::__throw_length_error(\"vector::_M_realloc_insert\")；operator_new(uVar5<<2)，新缓冲区写入 *param_3，memmove 前段、memcpy 后段，FUN_14a62(__src) 释放旧区并更新 param_1[0..2]。"
     },
     {
       "address": "0x14c7c",
@@ -1932,9 +1932,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14c7c.c",
-      "sha256": "38064580b4578dfceb817ea66cf6927523c387b1a517acb30b51fa4c745c737b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd8cffef7d511366b626db3a03cf1227296faa888bd42ba8cd4741a4ca45a45b",
+      "status": "written",
+      "analysis_evidence": "puVar1=*(undefined4**)(param_1+4) 与 *(param_1+8) 比较；满时调用 FUN_14be4；否则 *puVar1=*param_2 且 *(param_1+4)=puVar1+1。"
     },
     {
       "address": "0x14c9e",
@@ -1942,9 +1942,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14c9e.c",
-      "sha256": "f48facf2e0fb6e14493db568370ac613631571576be65d762d00619efafce0f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9a5efdf785e8913ab906c60b82bcf1b006d8a0c6ee6c74383f91149a56a3c17",
+      "status": "written",
+      "analysis_evidence": "iVar1=param_1+0x1c；三次把 local_14 设为 param_1+4、+0xc、+0x14 后调用 FUN_14c7c(iVar1,&local_14)。"
     },
     {
       "address": "0x14cd4",
@@ -1952,9 +1952,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14cd4.c",
-      "sha256": "a2cd093fb86c2f970ccd3f58799b9af1ee54d66dc0f6dd8d560c3707e6002707",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6391ce36de39182a07b721392017625b975bed19eca81eeef1eb38cbc906dc78",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00014b14_1_0002a7cc；param_1[1]/[3]/[5]=&optarg、param_1[7]=param_1[8]=param_1[9]=0；随后调用 FUN_14c9e 把成员地址登记进向量；0x14b30 显示该类型对象大小 0x28。"
     },
     {
       "address": "0x14d64",
@@ -1962,9 +1962,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14d64.c",
-      "sha256": "94db82db7845d361a896c431973ddab9d713cc30fda9d518101f76af429c1968",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9aef9d369bdc78550a8e840ade4fd501d68a1926a7297678b3e3241ad1e5b0a2",
+      "status": "written",
+      "analysis_evidence": "iVar1=param_1+0x54；local_14 依次赋值为 param_1+4、+0xc、+0x14、+0x30、+0x4c 并逐个调用 FUN_14c7c(iVar1,&local_14)。"
     },
     {
       "address": "0x14db4",
@@ -1972,9 +1972,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14db4.c",
-      "sha256": "61f0d53f9c8671ddc52d8e3e4f42a9c9af56f04d6f5b6cd7078f5aa84f4d7391",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1eef52e4112246919c7c20da88f6ba72c7542479be27c88f87498d2daac0e02",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_000143fc_1_0002a7ac；param_1[5]=IPCInt32::vtable、param_1[0xc]=IPCInt32::vtable 形成两个 IPCString（其 std::string 在 +0x18/+0x34）；param_1[0x13]=&optarg、param_1[0x15..0x17]=0；末尾调用 FUN_14d64()；0x144cc 显示该类型对象大小 0x60。"
     },
     {
       "address": "0x14e28",
@@ -1982,9 +1982,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14e28.c",
-      "sha256": "12ea26f66a5d961b3f5318f888af3e0ee8b3362b67021d247b030ce3edbecdf6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dfd38b634a68bb350669604e9a88689a045c069bb0b3a1c8cf9377e2d19668d8",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_000143fc_1_0002a7ac；param_1[2]=*(param_2+8)、param_1[4]=*(param_2+0x10)、param_1[0x14]=*(param_2+0x50)；对 param_1+6 与 param_1+0xd 两处 string 调用 _M_assign；末尾调用 FUN_14d64(param_1)。"
     },
     {
       "address": "0x14eb4",
@@ -1992,9 +1992,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14eb4.c",
-      "sha256": "f567c2163c74ae54a850b6301123e896e72d71292be2550ca39870d21cc107ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ef56de6175f96e3169e0f6c691214a28671b2e59b09f737ba965bfddb874cb3",
+      "status": "written",
+      "analysis_evidence": "iVar1=param_1+0x70；local_14 依次为 param_1+4、+0x20、+0x3c、+0x58、+0x60 并调用 FUN_14c7c(iVar1,&local_14)。"
     },
     {
       "address": "0x14f04",
@@ -2002,9 +2002,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14f04.c",
-      "sha256": "7713c9cc41e163683b10b576a242e86c6c899ee06e6ab36fa0ca5ab846b75494",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c1f04ba2872a488e85caa12bb03b98ec27185199cb987b6dcc34178ed566b70",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_000144e0_1_0002a74c；param_1[1]/[8]/[0xf]=IPCInt32::vtable 构成三个 IPCString（std::string 分别从 +8/+0x24/+0x40 开始）；param_1[0x10]=param_1+0x12 初始化 +0x40 的 string；param_1[0x18]=&PTR_FUN_000139ec_1_0002a60c；末尾调用 FUN_14eb4()；0x14520 显示对象大小 0x7c。"
     },
     {
       "address": "0x14f8e",
@@ -2012,9 +2012,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14f8e.c",
-      "sha256": "8ea2f37fb0043ad7ed5ff161fb7e07c5f1b0cf0fce48566249790d51a02c237c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b3beac49c81d716aed28111093fc943b4373d91e599ad22b139e31165b663bf",
+      "status": "written",
+      "analysis_evidence": "iVar1=param_1+0x228；函数内 19 次把 local_14 设为上述成员地址并调用 FUN_14c7c(iVar1,&local_14)。"
     },
     {
       "address": "0x150a4",
@@ -2022,9 +2022,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x150a4.c",
-      "sha256": "f42cd153c8fd18c2104af7e946d7a53d0fa4a070800883f48c3fff2dd8cfd52c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07c79afff8474fe65a317f4f777eb82f72d5aebffa75db12a3f780ad5625cf6c",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00014534_1_0002a76c；调用 FUN_14cd4(param_1+1)、FUN_14db4(param_1+0xb)、FUN_14f04(param_1+0x23)；param_1[0x42]/[0x49]/[0x50]/[0x57]/[0x5e]/[0x65]/[0x6c]/[0x73] 依次设 IPCInt32::vtable 形成 8 个 IPCString；param_1[0x7a..0x88] 赋 &optarg 等初值，param_1[0x8a..0x8c]=0 后调用 FUN_14f8e(param_1)；0x145bc 显示对象大小 0x234。"
     },
     {
       "address": "0x1537c",
@@ -2032,9 +2032,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1537c.c",
-      "sha256": "07ed48255456ae1ae5c6a1bd0c8d6b46ee4516ae6eee8150b0f234ab0b604303",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cedfad4e1345cdb941ff64cebacb5484c2899d3099652431cf8d9de785edc57c",
+      "status": "written",
+      "analysis_evidence": "puVar2=*(param_1+4)，与 *(param_1+8) 相等时调用 FUN_14664；否则 *puVar2=&optarg、puVar2[1]=*(param_2+4)，并写回 *(param_1+4)=puVar2+2。"
     },
     {
       "address": "0x153b0",
@@ -2042,9 +2042,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x153b0.c",
-      "sha256": "1f6ead0d6383cdd78748eabbba1960b35ba18b88b490e422d07f093be75081bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a14e955e35f74216135b990d5c3126283f6cd06d19644950a7e66ea106ab4aff",
+      "status": "written",
+      "analysis_evidence": "对 param_1+2/+9/+0x10 的 string 调用 _M_assign；param_1[0x17]=*(param_2+0x48)；循环 i<(*(param_2+0x50)-*(param_2+0x4c))>>2，取 *(*(param_2+0x4c)+i*4) 放入 local_24、首字 &optarg 后调用 FUN_1537c(param_1+0x19,&local_28)。"
     },
     {
       "address": "0x1541c",
@@ -2052,9 +2052,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1541c.c",
-      "sha256": "d26525f53cf4c075f5e48733131a44c38bf0e794320ae2a506ca5bc3ded13c5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05ae92141725a278deab8f7797038a4c7343f16d3df936a867e89e46a515405d",
+      "status": "written",
+      "analysis_evidence": "*(param_1+0xc)=param_2[0]、+0x14=param_2[1]、+0x1c=param_2[2]；调用 FUN_14bb6() 与 FUN_153b0(param_1+0x8c,param_2+0x12)；对 param_1+0x10c/+0x128/+0x144/+0x160/+0x17c/+0x198/+0x1b4/+0x1d0 调用 string::_M_assign；写 +0x1ec=param_2[0x58]、字节 +0x1f4=源字节 +0x164、+0x1fc=param_2[0x5a]、+0x204=param_2[0x5c]、+0x20c=param_2[0x5b]、+0x214=param_2[0x5d]、+0x21c=param_2[0x5e]、+0x224=param_2[0x5f]。"
     },
     {
       "address": "0x158d4",
@@ -2062,9 +2062,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x158d4.c",
-      "sha256": "5bff161562249e92f7b54b1bfc680b95d7db1e7b5dbbdfd44126e4cf83d4ae2d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cdd64a3911b1afd3a6fd095942e31143d0c9cd54f133a0dacff7618028bb1f6d",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_000158d4_1_0002a78c；FUN_14a62(param_1[0x21]) 释放 +0x84；随后对 param_1+0x1a/+0x11/+10/+3 调用 service_framework::IPCString::~IPCString；0x15910 以 operator_delete(param_1,0x90) 释放对象。"
     },
     {
       "address": "0x15910",
@@ -2081,9 +2081,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15926.c",
-      "sha256": "49ddf563899a537b48b44a70569b18c4dc331267e6f4db55216261c77af98579",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7247a7698ff9e20f3bd62bf3209734d7053ad80d6cdbf73edb71f547368dd65f",
+      "status": "written",
+      "analysis_evidence": "iVar4=*(param_1+0x238)、iVar2=*(param_1+0x23c)，循环 (iVar2-iVar4)>>2 次取 piVar1=*(base+i*4)，调用 *(*(*piVar1)+8)(piVar1,param_2,param_3,param_4)。"
     },
     {
       "address": "0x15950",
@@ -2091,9 +2091,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15950.c",
-      "sha256": "abfa2bfc386a36f02f885daa61645d50da4772186dc767d52575a5f2e00812a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9fd45c35512d5c2fe7ee6289bfc3700e8bf83a220c2afbb07b7bbd49eb4db88f",
+      "status": "written",
+      "analysis_evidence": "与 0x15926 同样的 +0x238/+0x23c 数组遍历，但调用 *(*(*piVar1)+0xc)(piVar1,param_2,param_3,param_4)。"
     },
     {
       "address": "0x1597a",
@@ -2101,9 +2101,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1597a.c",
-      "sha256": "b21e76f25d8948305f8d2db0a4aac65b548b8b349c73c7a55baa25e568b22349",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c52ca3d03f8898189d0cdbd464a5f4d290156d4ebea5971f754bab2f807b4e73",
+      "status": "written",
+      "analysis_evidence": "iVar4=*(param_1+0xc)、iVar2=*(param_1+0x10)，循环 (iVar2-iVar4)>>2 次取 piVar1=*(base+i*4)，调用 *(*(*piVar1)+8)(piVar1,param_2,param_3,param_4)。"
     },
     {
       "address": "0x15b1c",
@@ -2111,9 +2111,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15b1c.c",
-      "sha256": "4026af84a943ea3f66e48cf488492ed79590af709880421150a2e12d38a2da82",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4468be60b70df857029c914dd21cc736bd21237f0f2297af7157c5f632c38bbe",
+      "status": "written",
+      "analysis_evidence": "strlen(param_2) 后长度 > 0xf 时调用 std::__cxx11::string::_M_create 并写 param_1[2]=容量；_S_copy_chars 复制到 *param_1、param_1[1]=长度、末尾写 '\\0'；0x15b64/0x15c20/0x15c64 用它构造事件名字符串。"
     },
     {
       "address": "0x15b64",
@@ -2121,9 +2121,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15b64.c",
-      "sha256": "0a1f9cad1fbaf2b1275bbb55dd6d1fe88be427673cf94d040c713c6cf7ae5ce2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4ace18e609811467b3fba30f37e243c23602fb2d9987237be51de06c9c32ab3",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_15b1c(param_1,\"ControlWake\") 后返回 param_1；同名字符串在 0x15ef4 注册 ControlWake 处理函数时再次使用。"
     },
     {
       "address": "0x15c20",
@@ -2131,9 +2131,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15c20.c",
-      "sha256": "9114ef047baf6702e69bb7e65368427e35ad256d9fcf40748b2650e58915328e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b81950dd7061fb1357467b8e7802a136272e3b4af67806ba27f84c7a04c1614",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_15b1c(param_1,\"AccWakeSuccessNotice\") 后返回 param_1；0x15ef4 用同名事件注册处理函数。"
     },
     {
       "address": "0x15c64",
@@ -2141,9 +2141,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15c64.c",
-      "sha256": "3db791c942bb1dd77ca2af98f6fb55865b91c112d85835b0194cfa3e8e929f3d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a66feece8895bb05a174ff7fc6f9d765d5cac464ecc7738801836239c39ae8e5",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_15b1c(param_1,\"AccWakeFailedNotice\") 后返回 param_1；0x15ef4 用同名事件注册处理函数。"
     },
     {
       "address": "0x15cbc",
@@ -2151,9 +2151,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15cbc.c",
-      "sha256": "7b8d330ae21445a4a0a92e77283f10ed80840c5b15423664ec2b2bfc49b465dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c247ae0e035bb461660e566786655e0b25716d9d6e37d9d2c7aac1ce745d96f6",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00015e04_1_0002a7fc；param_1[2]=0、param_1[3]=0、param_1[6]=0；param_1[4]=param_1+2 且 param_1[5]=param_1+2 对应 _Rb_tree 头节点自引用；后续 0x15e38 在该对象 +4 的树中插入。"
     },
     {
       "address": "0x15ce4",
@@ -2161,9 +2161,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15ce4.c",
-      "sha256": "d06c87a89ef04ddf458807550431bfcfa076bc209e0a4ee496138efa88cf7ddf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e99ed78caac8374d2bb3462c5c69e65f59ba529939c2fc27045cd0993a7c9fa",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00015ce4_1_0002a84c；调用 FUN_13a94(param_1+1)，该函数检查 *(param_1+1) 非空后 operator_delete；0x15d00 随后 operator_delete(param_1,0x10)。"
     },
     {
       "address": "0x15d00",
@@ -2180,9 +2180,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15d14.c",
-      "sha256": "cbc7660f021c0bf6029bad9bc58d01a11969d5dfce73cce13d32f1e88b812a14",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4acd27c2d80e97b0d6ee722a00a50ac7c28d6c6ee10a4c9bf5d6aa638b5bf73e",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00015d14_1_0002a86c；调用 FUN_13a94(param_1+1)；0x15d30 随后 operator_delete(param_1,0x10)。"
     },
     {
       "address": "0x15d30",
@@ -2199,9 +2199,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15d44.c",
-      "sha256": "0b69c7d60ce62e42a6181a07744e2e0ea721c6ba79a3894715a5d95db116448d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f47440ab5413c0961e6a0e26b54c8b497279f0835c211cfbc7b475d37c39e2ce",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00015d44_1_0002a88c；调用 FUN_13a94(param_1+1)；0x15d60 随后 operator_delete(param_1,0x10)。"
     },
     {
       "address": "0x15d60",
@@ -2218,9 +2218,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15d74.c",
-      "sha256": "e91469db096600f016dd2051dca0dd985fa8785b19cdc09f1fb756d664fddb33",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77b4931b3d05b49499fda89c21670f1fcfdb31faa599f1fb77c1d632b2fa864e",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00015d74_1_0002a80c；调用 FUN_13a94(param_1+3) 释放 +0xc；0x15d90 随后 operator_delete(param_1,0x18)；0x160b4 构造该对象并通过 0x160a0 在 +0xc 建立指针列表。"
     },
     {
       "address": "0x15d90",
@@ -2238,9 +2238,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,void*(*)()>,std::_Select1st<std::pair<std::__cxx11::string_const,void*(*)()>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,void*(*)()>>>::_M_erase",
       "relative_path": "functions/0x15da4.c",
-      "sha256": "5f9cf88525f72a87dbd287bf22bca8fc632cabd34371abc6fcf2ece830df9498",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "17bd79d7db93c1cf9c10f957414cafb6bee7a19adbb4a98e9fa25a1b283cb47a",
+      "status": "written",
+      "analysis_evidence": "函数体 while(param_1!=0) 先调用 _M_erase(this,*(node+0xc)) 递归右子，取 p_Var1=*(node+8) 为左子，调用 string::_M_dispose(node+0x10) 后 operator_delete(node)，再令 param_1=p_Var1。"
     },
     {
       "address": "0x15dcc",
@@ -2248,9 +2248,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15dcc.c",
-      "sha256": "5e604540265bcb4ea1e4a6006a9d7c539af350a4c17fc2c6798dcebd3ef674e9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3fc44fdc7890e2b0e6220b422a79096a81b3cce16e359a3c8f94919040f47226",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00015dcc_1_0002a7ec；调用 _Rb_tree<...>::_M_erase((_Rb_tree*)(param_1+1), node=param_1[3])；0x15df0 随后 operator_delete(param_1,0x1c)，0x170a8 将其作为基类析构调用。"
     },
     {
       "address": "0x15df0",
@@ -2267,9 +2267,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15e04.c",
-      "sha256": "64f9f0049cf7a0521f598be108209f1e39f335b203945463d0153822795fef94",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "845974cfc295a6a0d1f21cc3a5de50002d7f62327c0af8f9d11f9261001ef739",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00015e04_1_0002a7fc；函数体调用 FUN_15dcc()；0x15e24 随后 operator_delete(param_1,0x1c)。"
     },
     {
       "address": "0x15e24",
@@ -2286,9 +2286,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15e38.c",
-      "sha256": "696a2d5bf9b82dd80eb89ae573676ea0cc44ac59222d8975b581b8ecef1ad946",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5b592e1315e91fc38eccf2dc5cc2a94feb78314f70c78015c9983eb8b6e067f",
+      "status": "written",
+      "analysis_evidence": "operator_new(0x2c) 后 std::string::string(node+0x10,param_3) 并写 *(node+0x28)=*(param_3+0x18)；string::compare 循环定位插入点，重复分支调用 string::_M_dispose 与 operator_delete 后返回 0，否则 _Rb_tree_insert_and_rebalance、递增 param_2+0x14 节点计数并返回 1。"
     },
     {
       "address": "0x15ef4",
@@ -2296,9 +2296,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15ef4.c",
-      "sha256": "519abeb3aab70f9f3ce1ea7290a624bdb2e72e17f24a03f763ab8596e2015a8c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d2f85c1700529dd954e8a9b1b83a36f9ad292abf091b6ea3a55ee553fed5b81d",
+      "status": "written",
+      "analysis_evidence": "函数内五次调用 0x15b1c 构造上述字符串，把 local_14 设为 LAB_0001608c_1、LAB_000160e8_1、LAB_00015abc_1、LAB_00015adc_1、LAB_00015afc_1 后调用 0x15e38(auStack_34,param_1+4,auStack_2c)，随后 string::_M_dispose。"
     },
     {
       "address": "0x16048",
@@ -2306,9 +2306,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16048.c",
-      "sha256": "0ff6869d8c158f850f9c478e2e4c6ec16dacdfc012b6c08ba933110b2a7f7b8a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4639b1721bfd946b197308274513bceeb913a082fd6b37f50cd8538ef5ccd59b",
+      "status": "written",
+      "analysis_evidence": "local_c=param_1+4、uStack_8=param_3；调用 FUN_14c7c(param_1+0x238,&local_c)。"
     },
     {
       "address": "0x16060",
@@ -2316,9 +2316,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16060.c",
-      "sha256": "e40d86ba90fb30454ba593849dd9eed80d002f2cc75813a713edde7a1a9061df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "16adc4d64d471aa28355bd72bc79f3a63b76e31a082af041dafd7d775af38c95",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_000145d4_1_0002a82c；FUN_150a4(param_1+1)；param_1[0x8e]=param_1[0x8f]=param_1[0x90]=0 对应 +0x238/+0x23c/+0x240；末尾调用 FUN_16048(param_1)；0x1464e 删除大小 0x244。"
     },
     {
       "address": "0x160a0",
@@ -2326,9 +2326,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x160a0.c",
-      "sha256": "a7f2396716a75bd4f371cbe9ed4d35c198c1b3a4069b7879dffbb9764fcd1b3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f85d0b8937af2ef4f5b6b6bd4185f5d6f329a33e0dd7034ca8fa75f1338fd414",
+      "status": "written",
+      "analysis_evidence": "local_c=param_1+4、uStack_8=param_3；调用 FUN_14c7c(param_1+0xc,&local_c)。"
     },
     {
       "address": "0x160b4",
@@ -2336,9 +2336,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x160b4.c",
-      "sha256": "8dfb42d2c8387ee5aa2ad1e92dee0795257efec6856fa9ee69284f72bb893e3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "642e021b3f518157b0af331f2668c59995875216439050bb51a08390fda2b5ab",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00015d74_1_0002a80c；param_1[1]=&optarg、param_1[3..5]=0，末尾调用 FUN_160a0()；0x15d90 显示本类型对象大小 0x18；0x14128 使用该构造函数。"
     },
     {
       "address": "0x16980",
@@ -2346,9 +2346,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16980.c",
-      "sha256": "ff15e1f1d1cb3322c9f19afe50e4f7d5186f42711041f43acaee48b678996515",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82d4d73896e0457198b0c27c24159778ef801a481fb3754b91517ac28cf902fb",
+      "status": "written",
+      "analysis_evidence": "strlen(param_2) 后长度 > 0xf 时调用 std::__cxx11::string::_M_create 并写 param_1[2]=容量；随后 _S_copy_chars、param_1[1]=长度、末尾写 '\\0'；0x169c8/0x16b74/0x16bb8/0x16bfc/0x16c10/0x16c24 用它构造动作名。"
     },
     {
       "address": "0x169c8",
@@ -2356,9 +2356,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x169c8.c",
-      "sha256": "a142468ea3ea97141edf3a7e640d9f897996c4b3041fca8dc4a65aaf3969f2fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ffb1abd6053b44bb126b3a5666c446a99e357eff036cda00031545189d218325",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_16980(param_1,\"Startup\") 后返回 param_1；0x170dc 注册 Startup 动作处理函数时使用同名键。"
     },
     {
       "address": "0x16b74",
@@ -2366,9 +2366,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16b74.c",
-      "sha256": "bae312df488af48a4f009c2fc1e02fc573eac9cd553aee9132402aa4d2267545",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "51547d431b633dcfb0ae1d781a4d0093dc2109953b80021d763e43264c6a7693",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_16980(param_1,\"Startup\") 后返回 param_1，与 0x169c8 构造同一字符串。"
     },
     {
       "address": "0x16bb8",
@@ -2376,9 +2376,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16bb8.c",
-      "sha256": "661ba768da857d9275f4d032dd6576af17c76e0f63763a518863dc9932695be4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "518d0af03ec313b8cdacb346771a4ce8c499311c1090e4eb98a86f74c0f6b8c4",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_16980(param_1,\"Shutdown\") 后返回 param_1；0x170dc 注册 Shutdown 动作处理函数时使用同名键。"
     },
     {
       "address": "0x16bfc",
@@ -2386,9 +2386,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16bfc.c",
-      "sha256": "29a5fb3059e8a0a01780325b02e3417616abab543e63269742145bfead1b3fe5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a87e4c0b55034e57b20493d742b8d1255c22afa68b3dbf86044962f226d7b091",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_16980(param_1,\"SetCallback\") 后返回 param_1；0x170dc 注册 SetCallback 动作处理函数时使用同名键。"
     },
     {
       "address": "0x16c10",
@@ -2396,9 +2396,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16c10.c",
-      "sha256": "c00c5d3a61398934d513ca161c93b22d57febd27a7cfbfcee30d75ca6f66fd38",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7adf8aba8bb7ba7797cf2bb5693e5f94c3c44f2b8f3ea8d68e0da5a5d594c9d",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_16980(param_1,\"SetConfigFile\") 后返回 param_1；0x170dc 注册 SetConfigFile 动作处理函数时使用同名键。"
     },
     {
       "address": "0x16c24",
@@ -2406,9 +2406,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16c24.c",
-      "sha256": "6610136f38d625db1fbeff4a624412295aa0a25c682e980e27162115f799170a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ffb2175b717e949d3a6055e073bc1cf97de64812c98ae9b78da8c0e22fea9f63",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_16980(param_1,\"SetLogInfoAction\") 后返回 param_1；0x170dc 注册 SetLogInfoAction 动作处理函数时使用同名键。"
     },
     {
       "address": "0x16c38",
@@ -2416,9 +2416,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16c38.c",
-      "sha256": "6939ff4311a8e1192b1a628aa19eb414ea5ef2973a8dfc319d1ef1b4558a88f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a52cc452022bf1c914502581561ba3a5d125dfdff125876685d31a3eb5b67a85",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_00016980(param_1,\"SetCertificateTime\")，该函数按 strlen 长度决定是否调用 std::__cxx11::string::_M_create，并用 _S_copy_chars 写入字面量；调用方 0x13be6 将结果交给 FUN_00013b2c 与请求动作名做长度+memcmp 比较。"
     },
     {
       "address": "0x16c4c",
@@ -2426,9 +2426,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16c4c.c",
-      "sha256": "7195c79785d9ee2b6abc3a8c56c86950bd9f8678715cd1d065753a7aa3ff78ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2a0a6f29955a5203e45a8eae0ac6bdf77080cc4c6629a473fd1a8d7c2a4abd7d",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_00016980(param_1,\"SetVehicleId\")，该函数用 strlen/_M_create/_S_copy_chars 构造字符串；调用方 0x13c18 将结果交给 FUN_00013b2c 与请求动作名比较。"
     },
     {
       "address": "0x16cb8",
@@ -2436,9 +2436,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16cb8.c",
-      "sha256": "93fd92b842b8084591b3489ac70bdc662f4d9c3de9e0f2c376deced508d2dc68",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "922320d52d4e4507e5f192de90bbcf121e458084296b0923a534e28e57fd1a5f",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_00016980(param_1,\"Activate\")，该函数用 strlen/_M_create/_S_copy_chars 构造字符串；调用方 0x13c7c 将结果交给 FUN_00013b2c 与请求动作名比较。"
     },
     {
       "address": "0x16ccc",
@@ -2446,9 +2446,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16ccc.c",
-      "sha256": "7a1ddeeb834e3077a1d9563a99a6597c8e73582970bfa2a9538dedb1e377b70e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eba68d63ba6e7a6ed4d3cbad8d727acb9d90893e782fe93654607118f2bc1354",
+      "status": "written",
+      "analysis_evidence": "函数体直接拷贝 dword 偏移 +8/+0x10/+0x50，两次调用 std::__cxx11::string::_M_assign 处理 +0x18 与 +0x34 的 string；被 0x17924、0x17a5c 的拷贝构造函数用于从源对象 +4 复制记录到目的对象 +4。"
     },
     {
       "address": "0x16cfc",
@@ -2456,9 +2456,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16cfc.c",
-      "sha256": "4a47f9887ae71d695584723d4821c9182b45dc11100dbcab90c208ac0cb32740",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f21f75331ebc06ef907fe9f8e01ab5abe0bcc42e0b84d20966d07c3cf392c685",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_00016980(param_1,\"StartResponse\")，该函数用 strlen/_M_create/_S_copy_chars 构造字符串；该名字也出现在 0x170dc 方法表的 19 个键中（StartResponse→LAB_00017910_1）。"
     },
     {
       "address": "0x16d40",
@@ -2466,9 +2466,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16d40.c",
-      "sha256": "9226a7649840e90a622d9f9599b16d2fcf4ba57bcb268474b74a269d15bd8c9f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9de0522de8d5fce1ab3844ba22070c1fe7dd3a55cd0f4f4a39dacb3591beba89",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_00016980(param_1,\"GetDeviceList\")，该函数用 strlen/_M_create/_S_copy_chars 构造字符串；调用方 0x13cae 将结果交给 FUN_00013b2c 与请求动作名比较。"
     },
     {
       "address": "0x16d84",
@@ -2476,9 +2476,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16d84.c",
-      "sha256": "6bdd273869d1376f931a064adafd8354bfda0d30c9dd5d7c67c5fd55707c235a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a358d763eddf8b489cc6e21bdbdfb5ab90ada5b3783bbdc86f23255e4b1ae612",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_00016980(param_1,\"GetServerVersion\")，该函数用 strlen/_M_create/_S_copy_chars 构造字符串；调用方 0x13ce0 将结果交给 FUN_00013b2c 与请求动作名比较。"
     },
     {
       "address": "0x16d98",
@@ -2486,9 +2486,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16d98.c",
-      "sha256": "0cd9af932859b08d2753f52474a32f1ab9224b73e7aa8d5ea824f91cfdbcca20",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6ef2e18f0151d084c825129d52f7a83fb83459e8ca202fa02e5eb268e113877",
+      "status": "written",
+      "analysis_evidence": "首条语句写 vtable 地址 PTR_FUN_00016e68_1_0002aa74（对应析构 FUN_00016e68），随后 param_1[1..3]=0；析构 FUN_00016e68 调用 FUN_00013a94 释放 +4 指针，删除析构 FUN_00016e84 以 operator_delete(...,0x10) 释放 0x10 字节；0x13aa4 局部构造该对象后传给虚方法 +8。"
     },
     {
       "address": "0x16e40",
@@ -2496,9 +2496,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16e40.c",
-      "sha256": "983a5ef8e474bbeaac87676f6de9f40084110673accc16bce511835dcebdf5a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b186a64e44a3dbb1a914141a0c7eca2d5ab46980302d9a9b27e7f9254bd185e",
+      "status": "written",
+      "analysis_evidence": "*param_1 = &PTR_FUN_000170a8_1_0002a8c4；param_1[2..3]=0、param_1[4]=param_1[5]=param_1+2、param_1[6]=0 初始化空树；其析构 FUN_000170a8 调用 FUN_00015dcc 执行 std::_Rb_tree<std::__cxx11::string,pair<const string,void*(*)()>,...>::_M_erase；0x173e4 用它构造全局服务方法表。"
     },
     {
       "address": "0x16e68",
@@ -2506,9 +2506,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16e68.c",
-      "sha256": "c4c12f8b1d7786161bbe00ccc2f0b3aa89b85d3274553f71bfc9cf59bb6f19dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0fdde9927ab116af422bd8dab71f7022d6a0d61f1b685526461bbbd56f6cfa43",
+      "status": "written",
+      "analysis_evidence": "执行 *param_1=&PTR_FUN_00016e68_1_0002aa74，再调用 FUN_00013a94(param_1+1)（内部仅当指针非空才调 operator_delete）；0x13aa4 清理局部对象，删除析构 FUN_00016e84 再以 operator_delete(param_1,0x10) 释放 0x10 字节对象。"
     },
     {
       "address": "0x16e84",
@@ -2525,9 +2525,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16e98.c",
-      "sha256": "ef6c409f9675931ea9fb0c122f3bba2e5b702d9c9d73fe3e8c4d871e8b6208ec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba402320299853cda987503ba4686425e0655336369ba434d20407cf63b90355",
+      "status": "written",
+      "analysis_evidence": "执行 *param_1=&PTR_FUN_00016e98_1_0002a994，再调用 FUN_00013a94(param_1+1) 释放 +4 指针；配套删除析构 FUN_00016eb4 以 operator_delete(param_1,0x10) 释放 0x10 字节对象。"
     },
     {
       "address": "0x16eb4",
@@ -2544,9 +2544,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16ec8.c",
-      "sha256": "96c8eeba826fefa8ebbd1fd1b0762c36767757c43554ca4739c953c37ed933b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e52ab1e29f074232000f540437f50f1d2b829eca98a63ff99a14421ed42c9f6",
+      "status": "written",
+      "analysis_evidence": "执行 *param_1=&PTR_FUN_00016ec8_1_0002a914，再调用 FUN_00013a94(param_1+1) 释放 +4 指针；配套删除析构 FUN_00016ee4 以 operator_delete(param_1,0x10) 释放 0x10 字节对象。"
     },
     {
       "address": "0x16ee4",
@@ -2563,9 +2563,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16ef8.c",
-      "sha256": "a9a6968fff26f018de19e68df41baaf7f32c908cae5547670341ba5909a7dbe4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1e7a36fe9a72021104eaf9ecb00ed3e67448b480aef77f5aafe00e5003c52e8",
+      "status": "written",
+      "analysis_evidence": "执行 *param_1=&PTR_FUN_00016ef8_1_0002aaf4，再调用 FUN_00013a94(param_1+1) 释放 +4 指针；配套删除析构 FUN_00016f14 以 operator_delete(param_1,0x10) 释放 0x10 字节对象。"
     },
     {
       "address": "0x16f14",
@@ -2582,9 +2582,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16f28.c",
-      "sha256": "2ca5e52531a5d49244890ae55d0bca5b19fb94ec02e190318766b23c309a01a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53c65ef97758abe9ca3a0c42ee7d7074757774af7a61086511ba5e017465672a",
+      "status": "written",
+      "analysis_evidence": "执行 *param_1=&PTR_FUN_00016f28_1_0002a8d4，再调用 FUN_00013a94(param_1+1) 释放 +4 指针；配套删除析构 FUN_00016f44 以 operator_delete(param_1,0x10) 释放 0x10 字节对象。"
     },
     {
       "address": "0x16f44",
@@ -2601,9 +2601,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16f58.c",
-      "sha256": "f4756856d140b818f43c7703675c220740e29547bb090c7b75cd203c8b000407",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "598a96fb4c834ad51d80dc3477d645e6c861a590576a667b1a8918019bf4ccf2",
+      "status": "written",
+      "analysis_evidence": "执行 *param_1=&PTR_FUN_00016f58_1_0002ab14，再调用 FUN_00013a94(param_1+1) 释放 +4 指针；配套删除析构 FUN_00016f74 以 operator_delete(param_1,0x10) 释放 0x10 字节对象。"
     },
     {
       "address": "0x16f74",
@@ -2620,9 +2620,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16f88.c",
-      "sha256": "2384b17b81722455459e0b42ed14833ad0c7c4825104331d95ee26d1d3d0bc63",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d9b103a805c7a086c900df2452aac32ba99dd84c15aafe561500f0cd30d482b",
+      "status": "written",
+      "analysis_evidence": "执行 *param_1=&PTR_FUN_00016f88_1_0002aad4，再调用 FUN_00013a94(param_1+1) 释放 +4 指针；配套删除析构 FUN_00016fa4 以 operator_delete(param_1,0x10) 释放 0x10 字节对象。"
     },
     {
       "address": "0x16fa4",
@@ -2639,9 +2639,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16fb8.c",
-      "sha256": "459c8b8c70c5dd9e0120dd4e4dab26a239beadc4507e7f020f7bc4ac4d608415",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3029332b6590066a5a83c67849260aea3c4099b6c0910c9e77945cdbcda6773",
+      "status": "written",
+      "analysis_evidence": "写入 *param_1=&PTR_FUN_00016fb8_1_0002a9d4 后调用 FUN_00013a94(param_1+7) 释放 +0x1c 指针（装字段指针的 vector 起始存储，由 FUN_00014c7c 追加）；配套删除析构 FUN_00016fd4 以 operator_delete(param_1,0x28) 释放 0x28 字节；0x17bc0 构造的 3 字段消息采用同一布局。"
     },
     {
       "address": "0x16fd4",
@@ -2658,9 +2658,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16fe8.c",
-      "sha256": "83accff87204c6508e8dbdee4fd07e317223f17ca7a300595598bdbbb0ac6740",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "963e82fd6cf49d1ce26e9afdbf33004c053523a420cca799d793d87fef12acbc",
+      "status": "written",
+      "analysis_evidence": "写入 *param_1=&PTR_FUN_00016fe8_1_0002aab4 后调用 FUN_00013a94(param_1+3) 释放 +0xc 指针（vector 存储）；配套删除析构 FUN_00017004 以 operator_delete(param_1,0x18) 释放 0x18 字节；0x17aa8 构造的 1 字段消息共用该布局。"
     },
     {
       "address": "0x17004",
@@ -2677,9 +2677,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17018.c",
-      "sha256": "44c402eea13fd7fe47696f836bd203c438183ff20ed92292012736315aca3cf1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87181abac9e388a1a25dc24b91c0d517da6ff4b2fa17264d9d9ffb295785859d",
+      "status": "written",
+      "analysis_evidence": "写入 *param_1=&PTR_FUN_00017018_1_0002aa54 后调用 FUN_00013a94(param_1+3) 释放 +0xc 指针；配套删除析构 FUN_00017034 以 operator_delete(param_1,0x18) 释放 0x18 字节；0x1798c 构造函数设置同一虚表，0x13ae4 构造该对象传给服务虚方法 +8。"
     },
     {
       "address": "0x17034",
@@ -2696,9 +2696,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17048.c",
-      "sha256": "5ac3f9a454e295bcb4d01b232aabcc81ccd25d7d37ce58dcea14867f68e9166c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb192faef4bd3b2fe5c6cdfa62df5406e29c45049d5050cd6520933b0cec5249",
+      "status": "written",
+      "analysis_evidence": "写入 *param_1=&PTR_FUN_00017048_1_0002aa94 后调用 FUN_00013a94(param_1+3) 释放 +0xc 指针；配套删除析构 FUN_00017064 以 operator_delete(param_1,0x18) 释放 0x18 字节；0x17748 构造函数设置同一虚表。"
     },
     {
       "address": "0x17064",
@@ -2715,9 +2715,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17078.c",
-      "sha256": "4ed7ee72706045a50b59bd35dbb6338f3c956e56956ad1ac44343c5dc2540e82",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e67b45183a49015d4a5160fac8181375db09e9c4786adc880d33c9f796d62f94",
+      "status": "written",
+      "analysis_evidence": "写入 *param_1=&PTR_FUN_00017078_1_0002a9b4 后调用 FUN_00013a94(param_1+7) 释放 +0x1c 指针（vector 存储）；配套删除析构 FUN_00017094 以 operator_delete(param_1,0x28) 释放 0x28 字节；0x17544 构造函数设置同一虚表。"
     },
     {
       "address": "0x17094",
@@ -2734,9 +2734,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x170a8.c",
-      "sha256": "81503301fe98dbc3e6ec9935429b7f272e2eed9920588297d6683e5c42ab82a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37db7b6daf0a436f0213165205524dab69b1ba4d96b52d9eec59158777886660",
+      "status": "written",
+      "analysis_evidence": "写入 *param_1=&PTR_FUN_000170a8_1_0002a8c4 后调用 FUN_00015dcc()，其函数体执行 std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,void*(*)()>,...>::_M_erase((tree*)(param_1+1),param_1[3]) 释放节点；配套删除析构 FUN_000170c8 调用 operator_delete(param_1,0x1c)，0x16e40 负责构造空树。"
     },
     {
       "address": "0x170c8",
@@ -2753,9 +2753,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x170dc.c",
-      "sha256": "a27bfa160e5cf61f75869fb18e4064fb16e7d472b076ab1382bf5973050f182d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0860a5d1650519315ed233a57a5f9a53299183373f6d4b18b367ff48b99ffaa3",
+      "status": "written",
+      "analysis_evidence": "对每个名字先调用 FUN_00016980 在栈上构造 std::string，再把映射表地址 param_1+4 与栈上 {string, handler_label} 传给 FUN_00015e38（内部用 std::__cxx11::string::compare 定位并调用 std::_Rb_tree_insert_and_rebalance 插入，节点 +0x28 存 *(param_3+0x18) 即处理函数指针）；例如 Startup→LAB_000168a0_1、MReply→LAB_00017adc_1、ServerVersionReply→LAB_00017bf8_1；每轮调用 std::string::_M_dispose 清理名字。"
     },
     {
       "address": "0x173e4",
@@ -2763,9 +2763,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x173e4.c",
-      "sha256": "0d56a23526e8fa9ee2cdb14b9ef7659265bfd7722be80d52e6819f07ee267fdf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f12379b4a30fc2478e402f5e62cde837b7a4191196e6e08f5276dae07d126c4d",
+      "status": "written",
+      "analysis_evidence": "检查 guard 变量 DAT_0002b2dc 并用 __cxa_guard_acquire/release 保护 FUN_00016e40(&DAT_0002b2e4)，再用 __aeabi_atexit(&DAT_0002b2e4,FUN_000170a8+1,...) 注册析构；DAT_0002b2e0 标志为 0 时置 1 并执行 FUN_000170dc(&DAT_0002b2e4)，返回 &DAT_0002b2e4；调用方 0x124e0 把结果作为服务方法表传给 service_framework::Announcer::self() 的注册调用。"
     },
     {
       "address": "0x17460",
@@ -2773,9 +2773,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17460.c",
-      "sha256": "08e41984610a6aaffaa84640978d5f38f9b3c88ffaea4b8ce7761b7273e43be9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "78c4083f33bebb293b377f37d562d74287f667efd90ed50f675a664bb43e51d2",
+      "status": "written",
+      "analysis_evidence": "local_c=param_1+4 后调用 FUN_00014c7c(param_1+0x20,&local_c)；FUN_00014c7c 读取 +4/+8 存储的 end/cap 指针，满时调用 FUN_00014be4 扩容，否则把元素写入 *end 并将 end 前进 4 字节。"
     },
     {
       "address": "0x17474",
@@ -2783,9 +2783,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17474.c",
-      "sha256": "4479438eb65e2517e3d95b24ba1fa3002ab226c8dd4338f3ec24420a6c5d298a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "843a72274a84fcc0d4603dd803b6a1f177b18ccffeeabee07b0fc3710211308d",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00017e94_1_0002a934；+4 写 service_framework::IPCInt32::vtable、+8 指向内联缓冲 +0x10、+0xc 清零、+0x10 首字节清零；+0x20/+0x24/+0x28 清零后 FUN_00017460 把 +4 追加进向量；析构 FUN_00017e94 释放 +0x20 向量并调用 service_framework::IPCString::~IPCString(+4)。"
     },
     {
       "address": "0x17510",
@@ -2793,9 +2793,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17510.c",
-      "sha256": "1f35398da38cd046652a1ed454c9fe00985a0a6b1d858e3de52c88a1a6e564b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d05cda8c5443672af392a2482bf95daba66b8e77c3fcfea9c0362c0bfba28586",
+      "status": "written",
+      "analysis_evidence": "iVar1=param_1+0x1c，三次调用 FUN_00014c7c(iVar1, &local_14) 依次追加 param_1+4、param_1+0xc、param_1+0x14；0x17544 构造的 3 字段消息据此登记字段。"
     },
     {
       "address": "0x17544",
@@ -2803,9 +2803,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17544.c",
-      "sha256": "368200f5f08e759cda9c0b98d54246987990bb0676f76e7c5cb2da18cfbad5e4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "feae73a8c8810fcb96463a804ea215089f8cf00e337e3164621e49cb37e9c24d",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00017078_1_0002a9b4；+4/+0xc/+0x14 写入 &optarg（标量值字段虚表），+0x1c/+0x20/+0x24 清零后调用 FUN_00017510；析构 FUN_00017078 释放 +0x1c 向量，删除析构 FUN_00017094 释放 0x28 字节。"
     },
     {
       "address": "0x175d4",
@@ -2813,9 +2813,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x175d4.c",
-      "sha256": "3a49fd8198cb650698cd169698c8e93ed29d999195f7378393403abefe5cc6d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f972d7a7c7dd750a8c9966b96e1d273afe6c1689c7011b2be171d08051b88b71",
+      "status": "written",
+      "analysis_evidence": "local_c=param_1+4 后调用 FUN_00014c7c(param_1+0x20,&local_c)，由 FUN_00014c7c 将字段指针写入向量；0x175e8 构造的 1 字符串字段消息调用本函数登记字段。"
     },
     {
       "address": "0x175e8",
@@ -2823,9 +2823,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x175e8.c",
-      "sha256": "7415609fa2bb384bc340329afa2705638b3e528c640c0674ec411596ccb6cc10",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d92482e69a91a50ceb0004630ccd4f7c213166e0ed513fdb6be759fc3cac4da9",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00017e60_1_0002aa14；+4 写 service_framework::IPCInt32::vtable、+8 指向内联缓冲 +0x10、+0xc=0、+0x10 首字节=0；+0x20/+0x24/+0x28 清零后调用 FUN_000175d4；析构 FUN_00017e60 释放 +0x20 向量并析构 +4 的 IPCString。"
     },
     {
       "address": "0x17684",
@@ -2833,9 +2833,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17684.c",
-      "sha256": "9620aa6f2ff85be3c46105a6efc5661885faf1d5d29ecd3d49f0cf4aeb508a29",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "449c74fdcafcfa22800fc441b29c88354198ccbfdf7a6d19d35219c9d5d3f3f9",
+      "status": "written",
+      "analysis_evidence": "local_c=param_1+4 后调用 FUN_00014c7c(param_1+0x20,&local_c)，由 FUN_00014c7c 将字段指针写入向量；0x17698 构造的 1 字符串字段消息调用本函数登记字段。"
     },
     {
       "address": "0x17698",
@@ -2843,9 +2843,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17698.c",
-      "sha256": "9d8cd2d983e7aace74b28444e86b8c35563113d27add1d4ce6657bac090e02ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5eb491cfc440aa86ec93b5aef7fa82b8eca5a229cb6d47dc35ec8a275e5766d",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00017e2c_1_0002a8f4；+4 写 service_framework::IPCInt32::vtable、+8 指向内联缓冲 +0x10、+0xc=0、+0x10 首字节=0；+0x20/+0x24/+0x28 清零后调用 FUN_00017684；析构 FUN_00017e2c 释放 +0x20 向量并析构 +4 的 IPCString。"
     },
     {
       "address": "0x17734",
@@ -2853,9 +2853,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17734.c",
-      "sha256": "8925c23296b3c4ca1744a7f995cbbb5a6a81a335772252219dbac95a97195d74",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3cb18f65c51ac70bb351096ac9e539108a5e4ac3ff14509f8ed27a366958a203",
+      "status": "written",
+      "analysis_evidence": "local_c=param_1+4 后调用 FUN_00014c7c(param_1+0xc,&local_c)，由 FUN_00014c7c 将字段指针写入向量；0x17748 构造的 1 字段消息调用本函数登记字段。"
     },
     {
       "address": "0x17748",
@@ -2863,9 +2863,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17748.c",
-      "sha256": "ca63fdd47fa185883a16fb6f6539b6fc5a423cb0af8738ba78e4d70ba00dd464",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "89e1498027941a8b018ac0437ec15dd0216416a8abbd1e08962229751b95ff1b",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00017048_1_0002aa94；+4 写 &optarg（标量虚表），+0xc/+0x10/+0x14 清零后调用 FUN_00017734；析构 FUN_00017048 释放 +0xc 向量，删除析构 FUN_00017064 释放 0x18 字节。"
     },
     {
       "address": "0x177c8",
@@ -2873,9 +2873,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x177c8.c",
-      "sha256": "ad50b7933ba63a80f0064d810fd3e92ddcd62b3260fe421c51eb4b4352999354",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63b7eafc1a6c7629818b568b5fd55ad25d7472f97aadd4a40fcb25001d4b2543",
+      "status": "written",
+      "analysis_evidence": "两次调用 FUN_00014c7c(param_1+0x28,&local_14)，第一次传 param_1+4、第二次传 param_1+0x20；0x177f0 与 0x17850 构造的 1 字符串字段+1 标量字段消息据此登记两个字段。"
     },
     {
       "address": "0x177f0",
@@ -2883,9 +2883,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x177f0.c",
-      "sha256": "075032ce633e9cc88377a5dd9fd129299fba903e1f4c94875c87fc7a03be4167",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "79a86e12ff931e2df2c47ad51c747d6309c1b0f4d7fb729e0e27f4494a44dc79",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00017ec8_1_0002a9f4；+4 写 service_framework::IPCInt32::vtable、+8 指向内联缓冲 +0x10；+0x20 写 &optarg（标量虚表），+0x28/+0x2c/+0x30 清零后调用 FUN_000177c8；析构 FUN_00017ec8 释放 +0x28 向量并析构 +4 的 IPCString。"
     },
     {
       "address": "0x17850",
@@ -2893,9 +2893,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17850.c",
-      "sha256": "9b9651f76a23b4b91fd70566c532716780ed32fc4e241f06da6ef285d5d74f8f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "11484202f903aaaffc60339917019cb65e57097564b32d5d177a23b8b05d0de5",
+      "status": "written",
+      "analysis_evidence": "初值化同 0x177f0；随后 std::__cxx11::string::_M_assign((string*)(param_1+2)) 即目的对象 +8 的 string，param_1[9]=*(undefined4*)(param_2+0x24) 复制源标量值；再调用 FUN_000177c8 把 +4 与 +0x20 字段地址追加到 +0x28 向量。"
     },
     {
       "address": "0x178ac",
@@ -2903,9 +2903,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x178ac.c",
-      "sha256": "21335a7ddaccf89d112fc5173bea0cbeee940ccebecaa7c04eb7dbbddd04682e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63a0d31601c31c20888bc09293955a2fd075ab2d2d8c65bed00ff5b48936a74e",
+      "status": "written",
+      "analysis_evidence": "两次调用 FUN_00014c7c(param_1+0x6c,&local_14)，第一次传 param_1+4、第二次传 param_1+0x64；0x178d4 与 0x17924 构造的记录+标量消息据此登记两个字段。"
     },
     {
       "address": "0x178d4",
@@ -2913,9 +2913,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x178d4.c",
-      "sha256": "7211090bf0d8604966c804e6dccefc9f3382e016abad6c5870b3cab4fe85e79f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6be1b3149eb088a620ad902e626aa1f09def8c075daaf92257b1416e344d456b",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00017f30_1_0002a954；FUN_00014db4(param_1+1) 初始化 +4..+0x64 的记录（含两个 IPCString 和 +0x54 指针向量），+0x64 写标量虚表 &_ITM_registerTMCloneTable，+0x6c/+0x70/+0x74 清零后 FUN_000178ac；析构 FUN_00017f30 释放 +0x6c 向量并调用 FUN_000143fc 析构记录。"
     },
     {
       "address": "0x17924",
@@ -2923,9 +2923,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17924.c",
-      "sha256": "1f61250898fe9bba0d18e2c31d7054117af81e0933a379492461c90fdc1ea8c8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "80996877d1b765748b37459f45a6694c01e81d3adc53bb4fb5b9b45b3b68917f",
+      "status": "written",
+      "analysis_evidence": "调用 FUN_00016ccc(param_1+1,param_2+4) 复制记录（该函数复制 +8/+0x10/+0x50 并 _M_assign 两个字符串），*(undefined1*)(param_1+0x1a)=*(undefined1*)(param_2+0x68) 复制 +0x68 字节，最后 FUN_000178ac；虚表为 PTR_FUN_00017f30_1_0002a954。"
     },
     {
       "address": "0x17978",
@@ -2933,9 +2933,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17978.c",
-      "sha256": "e0c5713767fabf053d08afca5cbcf0a9d2ab79de94a65ef2abcd39c535456481",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9b0bedf1374c274233d84b1ef51d37c32eb99a879da619c12c2174a53ab79250",
+      "status": "written",
+      "analysis_evidence": "local_c=param_1+4 后调用 FUN_00014c7c(param_1+0xc,&local_c)，由 FUN_00014c7c 将字段指针写入向量；0x1798c 构造的 1 字段消息调用本函数登记字段。"
     },
     {
       "address": "0x1798c",
@@ -2943,9 +2943,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1798c.c",
-      "sha256": "8db69d023e62b27951c1545f4dd17d704fb0d455b231e63baa660bba3c4b1976",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7bbd66e8051d80188f4b94ca7aa84081e49f92f0956c0ce0a0e716e5d0c9bb1e",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00017018_1_0002aa54；+4 写 &optarg，+0xc/+0x10/+0x14 清零后调用 FUN_00017978；0x13ae4 构造该对象并把 +4 字段值填入后传给服务虚方法 +8；配套析构 FUN_00017018 释放 +0xc 向量，删除析构 FUN_00017034 释放 0x18 字节。"
     },
     {
       "address": "0x17a0c",
@@ -2953,9 +2953,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17a0c.c",
-      "sha256": "dd327e1a78ea60fa29a0e38683c153319d49cd9a5b05637a1c59cdd0325b6c5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f29ac277d0dbf66168006c1e47bb079ededc0f2d8ff0ee1441085ba0ed658bda",
+      "status": "written",
+      "analysis_evidence": "local_c=param_1+4 后调用 FUN_00014c7c(param_1+0x64,&local_c)，由 FUN_00014c7c 将字段指针写入向量；0x17a20 与 0x17a5c 构造的记录消息调用本函数登记字段。"
     },
     {
       "address": "0x17a20",
@@ -2963,9 +2963,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17a20.c",
-      "sha256": "1406a0f2d8eca272a02ca8ec43e04e3ac297b504ff43b47aeb5ca2e57330ed51",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b757aa2fd629d74d79bd3b54457e5a4047bf9f81f4daf233678689c17771286b",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00017efc_1_0002aa34；FUN_00014db4(param_1+1) 初始化 +4 起的 0x60 字节记录（两个 IPCString 与 +0x54 指针向量），+0x64/+0x68/+0x6c 清零后调用 FUN_00017a0c；析构 FUN_00017efc 释放 +0x64 向量并调用 FUN_000143fc 析构记录。"
     },
     {
       "address": "0x17a5c",
@@ -2973,9 +2973,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17a5c.c",
-      "sha256": "4322f9a9798323eff98127f8254b868d76693ccc96838b72aac4ee59cd27066c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a20552a27ff3d3f6093d65e052bf87dc45309215510c298dd352e177b2e6a8d1",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00017efc_1_0002aa34；FUN_00014db4(param_1+1) 初始化记录，FUN_00016ccc(param_1+1,param_2+4) 从源对象 +4 复制 +8/+0x10/+0x50 字段与两个字符串，随后 FUN_00017a0c 登记 +4 字段地址。"
     },
     {
       "address": "0x17a94",
@@ -2983,9 +2983,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17a94.c",
-      "sha256": "d724518aadf6017f35ce4197b43f907af797b06bee5cbbdf2410c34aaddafa62",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d78b5c362cac8187d69d3e77d5fd312d20a62cea610b09ef17e3712e6589eff",
+      "status": "written",
+      "analysis_evidence": "local_c=param_1+4 后调用 FUN_00014c7c(param_1+0xc,&local_c)，由 FUN_00014c7c 将字段指针写入向量；0x17aa8 构造的 1 字段消息调用本函数登记字段。"
     },
     {
       "address": "0x17aa8",
@@ -2993,9 +2993,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17aa8.c",
-      "sha256": "1c8a850d8064a36519210af26d78ac5d507e164039bb25cdee6d2411503d6dba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d86643a5cc03364e93907593aba98f9a608c625110d3abb5775dc7be2a490880",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00016fe8_1_0002aab4；+4 写 &optarg，+0xc/+0x10/+0x14 清零后调用 FUN_00017a94；析构 FUN_00016fe8 释放 +0xc 向量，删除析构 FUN_00017004 释放 0x18 字节。"
     },
     {
       "address": "0x17b28",
@@ -3003,9 +3003,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17b28.c",
-      "sha256": "8ce0282a2674a1be3dc7b2e855e093f153483feb9b5a1c420e02347b73ab2645",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6e50b6e1b96380ab08d224be73c6f4535cb4717899b7e178718d3822a8629d4",
+      "status": "written",
+      "analysis_evidence": "local_c=param_1+4 后调用 FUN_00014c7c(param_1+0x14,&local_c)，由 FUN_00014c7c 将字段指针写入向量；0x17b3c 构造的记录数组消息调用本函数登记字段。"
     },
     {
       "address": "0x17b3c",
@@ -3013,9 +3013,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17b3c.c",
-      "sha256": "98fffb13f167955f494f7b248ec99472a5ffa06e821881d2af04dd87f27c8676",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9393217371b26793c9214e7837b57231c0cac0b84c0f3f80a8fbb2d4e14f2ea6",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00017df8_1_0002a974；param_1[1]=&PTR_FUN_00017dac_1_0002a8ac，param_1[2..7]=0（+4 成员内部 begin/end/cap 与 +0x14 向量），再调用 FUN_00017b28；0x17dac 按 0x60 步长遍历并释放数组元素、释放 +4 存储；析构 FUN_00017df8 释放 +0x14 向量并调用 FUN_00017dac。"
     },
     {
       "address": "0x17b8a",
@@ -3023,9 +3023,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17b8a.c",
-      "sha256": "b3f33617b1e705e12cb605b575bc456a4d92adc0f9fcfa5a305370e19d10a372",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3205e2d8c319b859222df402ff3c1f6fece156a0adeeb06dd9211786bb0c85e6",
+      "status": "written",
+      "analysis_evidence": "iVar1=param_1+0x1c，三次调用 FUN_00014c7c(iVar1, &local_14) 依次追加 param_1+4、param_1+0xc、param_1+0x14；0x17bc0 构造的 3 字段消息据此登记字段。"
     },
     {
       "address": "0x17bc0",
@@ -3033,9 +3033,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17bc0.c",
-      "sha256": "7493f9638900a8e173e0b0ed3b88d7803aabbb66c3bd1a842acdee0fb9700976",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42a12baff3c2f51fc1c42ed2e4fcc310aaec0f999e1a68249c6bcf508263b79a",
+      "status": "written",
+      "analysis_evidence": "*param_1=&PTR_FUN_00016fb8_1_0002a9d4；+4/+0xc/+0x14 写入 &optarg（标量虚表），+0x1c/+0x20/+0x24 清零后调用 FUN_00017b8a；0x13e7a 分配 0x28 字节并调用本函数后向字段值写入 +8=2、+0x10=3、+0x18=0x10；析构 FUN_00016fb8 释放 +0x1c 向量。"
     },
     {
       "address": "0x17c50",
@@ -3043,13 +3043,20 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17c50.c",
-      "sha256": "0501bc2c2b8542024570a7756e2628bb41c8b078826830ae36760de70dd86db7",
-      "unconfirmed": true,
+      "sha256": "970a7f84c66e475bee5f3c5a4605c277b679d8c77f4888a15b589413a525e1a6",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00017c54）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF Thumb（vaddr=索引地址-0x10000）：0x7c50 ldr r3,[r0]；0x7c52 ldr r3,[r3]；0x7c54 bx r3；0x7c56 movs r0,r0 为对齐填充。0x17c54 是经对象首字段虚表首槽的间接尾跳，目标取决于运行时对象类型，不是缺失跳转表。",
+      "reason": "Capstone 反汇编原始 ELF Thumb（vaddr=索引地址-0x10000）：0x7c50 ldr r3,[r0]；0x7c52 ldr r3,[r3]；0x7c54 bx r3；0x7c56 movs r0,r0 为对齐填充。0x17c54 是经对象首字段虚表首槽的间接尾跳，目标取决于运行时对象类型，不是缺失跳转表。",
+      "reviewed": true,
+      "analysis_evidence": "(**(code **)*param_1)()；调用方 0x17dac 在遍历步长 0x60 的记录数组时对每个元素调用本函数（虚表首槽位为析构函数）。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00017c54. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x17dac",
@@ -3057,9 +3064,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17dac.c",
-      "sha256": "db88113fae9af9fde6167c1af4c01951684df6c6720c6efe8b356a00a77ae8b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3eecd1e28a102b9cc2f08e90491ad6bbeb0572f8625ff4a3c8cb3abe4ba4d9a4",
+      "status": "written",
+      "analysis_evidence": "iVar1=param_1[1]、iVar2=param_1[2]，for (; iVar2!=iVar1; iVar1+=0x60) 调 FUN_00017c50(iVar1)；循环后若 param_1[1] 非空则 operator_delete(param_1[1])；删除析构 FUN_00017de4 以 operator_delete(param_1,0x10) 释放 0x10 字节对象。"
     },
     {
       "address": "0x17de4",
@@ -3076,9 +3083,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17df8.c",
-      "sha256": "d88623a368fa539e83d8e6bd0d27c7df71efb6d4fdc911ad3ac79e9b2e9ecaee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa95c1ce74cfc35ac6b03272bd39e937b7442e893cf1cc724a1836337e6c7791",
+      "status": "written",
+      "analysis_evidence": "写入 *param_1=&PTR_FUN_00017df8_1_0002a974；FUN_00013a94(param_1+5) 释放 +0x14 指针，FUN_00017dac(param_1+1) 处理 +4 的记录数组包装；配套删除析构 FUN_00017e18 以 operator_delete(param_1,0x20) 释放 0x20 字节。"
     },
     {
       "address": "0x17e18",
@@ -3095,9 +3102,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17e2c.c",
-      "sha256": "eea91d706b336410b8dd2008d2bf6fc287759890e84e6f0f4ee91b050045d254",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "93ec1a39900fad64b98c0c87042fa49d442ba0329249362d9e0d3c1572ae1119",
+      "status": "written",
+      "analysis_evidence": "先写 *param_1=&PTR_FUN_00017e2c_1_0002a8f4；FUN_00013a94(param_1+8) 释放 +0x20 向量，service_framework::IPCString::~IPCString((IPCString*)(param_1+1)) 析构 +4 字段；配套删除析构 FUN_00017e4c 以 operator_delete(param_1,0x2c) 释放 0x2c 字节。"
     },
     {
       "address": "0x17e4c",
@@ -3114,9 +3121,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17e60.c",
-      "sha256": "38b9ddd5d9573fb2e4eaee3b8ed94466100993d0670512648cac1754557994a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d639ceea803ee58a8b152f4bc9f4663f9734c9cd20be7ff1f1e37f3e43f7076d",
+      "status": "written",
+      "analysis_evidence": "先写 *param_1=&PTR_FUN_00017e60_1_0002aa14；FUN_00013a94(param_1+8) 释放 +0x20 向量，service_framework::IPCString::~IPCString((IPCString*)(param_1+1)) 析构 +4 字段；配套删除析构 FUN_00017e80 以 operator_delete(param_1,0x2c) 释放 0x2c 字节。"
     },
     {
       "address": "0x17e80",
@@ -3133,9 +3140,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17e94.c",
-      "sha256": "863f030ca24ed5956a06466cd6b8b3cb7d9fa30f16ee1d4f0fc87a224ad575d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ac0e68d7087e95e0b66be9e75230d8c732dfb91a1345a057153bf2229a5ab67",
+      "status": "written",
+      "analysis_evidence": "先写 *param_1=&PTR_FUN_00017e94_1_0002a934；FUN_00013a94(param_1+8) 释放 +0x20 向量，service_framework::IPCString::~IPCString((IPCString*)(param_1+1)) 析构 +4 字段；配套删除析构 FUN_00017eb4 以 operator_delete(param_1,0x2c) 释放 0x2c 字节。"
     },
     {
       "address": "0x17eb4",
@@ -3152,9 +3159,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17ec8.c",
-      "sha256": "bee3cffa6eb792d81fc746b49a800ecf6cf0586ab8692114d740a46a5e3b46c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6591bd13767d774462440a4138a212df5160b94a951d8bd24ba16be02f28e8ea",
+      "status": "written",
+      "analysis_evidence": "先写 *param_1=&PTR_FUN_00017ec8_1_0002a9f4；FUN_00013a94(param_1+0xa) 释放 +0x28 指针，service_framework::IPCString::~IPCString((IPCString*)(param_1+1)) 析构 +4 字段；+0x20 标量字段无动态资源；配套删除析构 FUN_00017ee8 以 operator_delete(param_1,0x34) 释放 0x34 字节。"
     },
     {
       "address": "0x17ee8",
@@ -3171,9 +3178,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17efc.c",
-      "sha256": "df4d86ad3a73e125dbf3f50c0dd7c1ced9f0928dbaba770a6e7a202824fbc9cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8064b60444ec32854be2c502da4654fdac6cb0274031701add19f8af4d5e9b74",
+      "status": "written",
+      "analysis_evidence": "先写 *param_1=&PTR_FUN_00017efc_1_0002aa34；FUN_00013a94(param_1+0x19) 释放 +0x64 指针，FUN_000143fc(param_1+1) 析构 +4 的记录（该函数释放 +0x54 向量并析构 +0x14、+0x30 两个 IPCString）；配套删除析构 FUN_00017f1c 以 operator_delete(param_1,0x70) 释放 0x70 字节。"
     },
     {
       "address": "0x17f1c",
@@ -3190,9 +3197,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17f30.c",
-      "sha256": "764deb73f395473e62c9b36ba3be4ed227fc4276033236044d08ef3d8063c819",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "62194622ce973f65ab59b1bf794098909fd60ae805c4cbf31bb109a474e6df97",
+      "status": "written",
+      "analysis_evidence": "先写 *param_1=&PTR_FUN_00017f30_1_0002a954；FUN_00013a94(param_1+0x1b) 释放 +0x6c 指针，FUN_000143fc(param_1+1) 析构 +4 的记录；配套删除析构 FUN_00017f50 以 operator_delete(param_1,0x78) 释放 0x78 字节。"
     },
     {
       "address": "0x17f50",
@@ -3209,9 +3216,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17fc2.c",
-      "sha256": "993ddff5ec99a61a4de6bd308e05b68666eea2806223174671654491afac677c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "561b6d051cf0e751273e8095936c2306b8174a4bfcf4cd8a49f94bc6e1b3067d",
+      "status": "written",
+      "analysis_evidence": "函数体仅调用 pthread_mutex_init(param_1,(pthread_mutexattr_t*)0x0)；调用方 0x131bc（ECManagerStateMachine 构造函数）对对象 +0x68 处的锁调用它。"
     },
     {
       "address": "0x17fd0",
@@ -3219,9 +3226,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17fd0.c",
-      "sha256": "1babee698f01cae6d626479f569f06260cfc431b84928b9889c0e9bf92b9bf48",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "734b16bac694f87010cbae6652f23695d327983d37cdebee3f0113e7bd9b5de0",
+      "status": "written",
+      "analysis_evidence": "函数体仅调用 pthread_mutex_destroy(param_1)；调用方 0x13358（ECManagerStateMachine 析构）对对象 +0x68 处的锁调用它，与 0x17fc2 的初始化配对。"
     },
     {
       "address": "0x17fe4",
@@ -3247,9 +3254,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18004.c",
-      "sha256": "2c17141c6cc685e49eec73e33090a47e7060f7ff2a2daae958f657227197c11d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "917c431f88a938f3077b9e9e586e10d05843505f7ebc353b2833a9330fc0f6e5",
+      "status": "written",
+      "analysis_evidence": "先调用 _DT_INIT()；puVar2 从 0x2a540 起，循环体先 puVar2+=1（指向 0x2a544）、iVar1+=1，再执行 (*(code*)*puVar2)(...)，直到 iVar1==1 退出，因此只调用 0x2a544 中存放的一个初始化函数。"
     },
     {
       "address": "0x18048",

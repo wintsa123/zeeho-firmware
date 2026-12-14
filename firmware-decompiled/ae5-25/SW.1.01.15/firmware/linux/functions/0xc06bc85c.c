@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_dst_hoplimit 的调用。
+// 功能：IPv6隧道模式封装：构造外层IPv6头（源目的地址、hoplimit取自路由），压入skb并设置协议。
 // 名称：xfrm6_mode_tunnel_output
 // 地址：0xc06bc85c
 // 组件：Linux

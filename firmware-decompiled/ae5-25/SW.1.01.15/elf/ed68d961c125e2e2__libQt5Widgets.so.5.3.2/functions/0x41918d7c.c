@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLabel::pixmap、QPixmap::QPixmap 的调用。
+// 功能：实现 iconPixmap：处理相关业务逻辑；调用 QMessageBox::iconPixmap、QLabel::pixmap、QPixmap::QPixmap，根据条件分支处理，返回处理结果。
 // 名称：iconPixmap
 // 地址：0x41918d7c
 // 组件：libQt5Widgets.so.5.3.2

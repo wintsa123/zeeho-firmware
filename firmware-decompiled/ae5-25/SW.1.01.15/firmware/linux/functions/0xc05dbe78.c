@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、usb_ep_disable 的调用。
+// 功能：禁用 ADB 功能时打印日志，清发送状态、置禁用标志，禁用 IN/OUT 两端点并唤醒等待队列。
 // 名称：adb_function_disable
 // 地址：0xc05dbe78
 // 组件：Linux

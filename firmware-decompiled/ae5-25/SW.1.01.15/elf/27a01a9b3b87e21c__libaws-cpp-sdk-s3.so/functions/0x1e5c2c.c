@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、allocator 的调用。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 vector、allocator、std::__cxx11::string::string、std::__cxx11::string::~string、Aws::S3::Model::GetBucketOwnershipControlsRequest::BucketHasBeenSet，使用字符串 "UseS3ExpressControlEndpoint"，根据条件分支处理。
 // 名称：FUN_001e5c2c
 // 地址：0x1e5c2c
 // 组件：libaws-cpp-sdk-s3.so

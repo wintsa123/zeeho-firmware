@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：设备关闭或注销时清理 IPv6 配置：停止定时器与工作项、删除地址并通知、退出组播、清理路由与 SNMP，最后释放 inet6_dev。
 // 名称：addrconf_ifdown
 // 地址：0xc06a09d4
 // 组件：Linux

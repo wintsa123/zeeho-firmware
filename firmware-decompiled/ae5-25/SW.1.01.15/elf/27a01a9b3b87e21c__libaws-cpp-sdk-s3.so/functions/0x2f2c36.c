@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<std::move_iterator<Aws::S3::Model::Object*>,Aws::S3::Model::Object*,Aws::S…：复制、移动或整理数据；调用 std::move_iterator<Aws::S3::Model::Object*>,Aws::S3::Model::Object*>。
 // 名称：__uninitialized_copy_a<std::move_iterator<Aws::S3::Model::Object*>,Aws::S3::Model::Object*,Aws::S3::Model::Object>
 // 地址：0x2f2c36
 // 组件：libaws-cpp-sdk-s3.so

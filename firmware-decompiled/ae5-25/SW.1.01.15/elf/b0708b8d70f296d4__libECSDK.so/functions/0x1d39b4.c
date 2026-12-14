@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DH_up_ref、ERR_put_error 的调用。
+// 功能：实现 EVP_PKEY_get1_DH：查询、读取或获取所需数据；调用 DH_up_ref、ERR_put_error，使用字符串 "p_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：EVP_PKEY_get1_DH
 // 地址：0x1d39b4
 // 组件：libECSDK.so

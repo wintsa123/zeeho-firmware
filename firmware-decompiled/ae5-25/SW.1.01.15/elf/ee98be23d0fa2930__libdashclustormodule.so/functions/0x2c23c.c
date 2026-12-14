@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表服务 dashclustor_getMCUComModule_init 中可见建立信号连接，间接调用目标待核。
+// 功能：取 MCUComModule 存到 this+0x4ec/+0x4f0，注册 vector<int>/vector<uint8_t> 元类型并双向连接 MCU 信号与模块槽，模块无效时打日志。
 // 名称：dashclustor_getMCUComModule_init
 // 地址：0x2c23c
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：固定返回错误的发送回调，阻止该扩展被发送
 // 名称：FUN_004ace10
 // 地址：0x4ace10
 // 组件：libaws-cpp-sdk-core.so

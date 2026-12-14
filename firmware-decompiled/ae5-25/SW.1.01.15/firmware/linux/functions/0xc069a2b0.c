@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_realloc_headroom、__local_bh_enable_ip 的调用。
+// 功能：IPv6 发送单个 skb：补 IPv6 头/扩展选项、计算 hoplimit/流标签并交给 dst_output。
 // 名称：ip6_xmit
 // 地址：0xc069a2b0
 // 组件：Linux

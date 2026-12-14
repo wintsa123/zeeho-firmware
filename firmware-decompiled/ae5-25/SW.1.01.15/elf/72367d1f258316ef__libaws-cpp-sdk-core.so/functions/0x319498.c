@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把传入共享指针赋值给全局默认 ClientBootstrap（DAT_0068824c）
 // 名称：SetDefaultClientBootstrap
 // 地址：0x319498
 // 组件：libaws-cpp-sdk-core.so

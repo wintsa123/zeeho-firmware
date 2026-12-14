@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_hwreg、rtw_mi_status_no_self 的调用。
+// 功能：实现 rtw_hal_rcr_set_chk_bssid：设置、写入或发送数据；调用 rtw_hal_get_hwreg、rtw_mi_status_no_self、rtw_mi_status_no_others、warn_slowpath_null、rtw_mi_status_merge，使用字符串 "../sdk/wifi/drivers/rtl8821cs/hal/hal_com.c"，并访问全局量 LAB_0009684a，按多分支选择处理路径。
 // 名称：rtw_hal_rcr_set_chk_bssid
 // 地址：0x966b0
 // 组件：8821cs.ko

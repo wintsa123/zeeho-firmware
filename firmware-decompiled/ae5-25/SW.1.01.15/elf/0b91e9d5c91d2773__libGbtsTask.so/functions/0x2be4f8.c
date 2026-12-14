@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_Delete 的调用。
+// 功能：实现 default_setting_deinit：清理、释放相关资源或注销对象；调用 cJSON_Delete、__stack_chk_fail，根据条件分支处理。
 // 名称：default_setting_deinit
 // 地址：0x2be4f8
 // 组件：libGbtsTask.so

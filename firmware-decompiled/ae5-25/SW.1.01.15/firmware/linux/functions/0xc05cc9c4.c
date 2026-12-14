@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的复位路径（usb_stor_report_bus_reset），调用 scsi_report_bus_reset。
+// 功能：在关中断环境下向 SCSI 层报告总线复位。
 // 名称：usb_stor_report_bus_reset
 // 地址：0xc05cc9c4
 // 组件：Linux

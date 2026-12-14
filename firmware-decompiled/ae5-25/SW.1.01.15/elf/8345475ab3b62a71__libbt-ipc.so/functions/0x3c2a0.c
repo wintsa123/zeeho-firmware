@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 str2hex、cmdGetSubParameter 的调用。
+// 功能：解析目标蓝牙地址与 16 位 UUID（4 个十六进制字符）并调用 lib_sdp_client_query_uuid16 发起 SDP UUID 查询。
 // 名称：FUN_0003c2a0
 // 地址：0x3c2a0
 // 组件：libbt-ipc.so

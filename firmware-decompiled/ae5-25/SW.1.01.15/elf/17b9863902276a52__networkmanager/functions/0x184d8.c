@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、android::RefBase::incStrong 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00017c9c、__android_log_print、operator_new、FUN_00018138、android::RefBase::incStrong，使用字符串 "NetworkServiceImpl"，并访问全局量 DAT_000270b6，根据条件分支处理。
 // 名称：FUN_000184d8
 // 地址：0x184d8
 // 组件：networkmanager

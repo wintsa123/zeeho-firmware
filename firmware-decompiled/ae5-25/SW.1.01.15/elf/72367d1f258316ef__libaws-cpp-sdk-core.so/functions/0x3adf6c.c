@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::insert、std::__cxx11::string::string 的调用。
+// 功能：实现 const char* 与 std::string 的拼接：复制字符串并在前端插入 C 字符串后返回结果。
 // 名称：operator+
 // 地址：0x3adf6c
 // 组件：libaws-cpp-sdk-core.so

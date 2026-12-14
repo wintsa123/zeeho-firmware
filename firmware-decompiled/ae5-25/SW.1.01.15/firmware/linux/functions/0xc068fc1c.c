@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_look_at_constprop_0、xfrm_state_alloc 的调用。
+// 功能：查找可用的 SA 或创建新 SA：按流查哈希桶、匹配策略/地址，必要时分配并初始化状态、启动 acquire 定时器。
 // 名称：xfrm_state_find
 // 地址：0xc068fc1c
 // 组件：Linux

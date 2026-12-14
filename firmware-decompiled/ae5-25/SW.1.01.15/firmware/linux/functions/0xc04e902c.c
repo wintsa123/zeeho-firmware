@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_mount_dir_noesc、vfs_statfs 的调用。
+// 功能：解析 overlayfs lower 目录：调用 ovl_mount_dir_noesc 挂载，vfs_statfs 读取文件系统信息并更新层块大小/最大文件相关上限，对带 0x4000804 标志的层设置特殊标记，失败打印并释放路径。
 // 名称：ovl_lower_dir
 // 地址：0xc04e902c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_register_fixed_rate），调用 clk_hw_register_fixed_rate_with_accuracy。
+// 功能：传统固定速率注册接口：调用带精度变体（精度为 0）并返回 clk 句柄
 // 名称：clk_register_fixed_rate
 // 地址：0xc054fd98
 // 组件：Linux

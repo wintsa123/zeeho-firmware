@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_device 的调用。
+// 功能：按分区号获取分区的 block_device：在 RCU 下查表并对命中的分区 get_device，返回分区设备指针。
 // 名称：disk_get_part
 // 地址：0xc05242b8
 // 组件：Linux

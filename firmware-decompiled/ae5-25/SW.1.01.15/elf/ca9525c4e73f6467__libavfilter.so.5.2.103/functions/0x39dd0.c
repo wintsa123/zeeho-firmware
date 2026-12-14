@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_strerror、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_strerror、av_log、FUN_0003ff4c、FUN_000402b8、FUN_0003fff4，使用字符串 "Query format failed for \'%s\': %s "，并访问全局量 LAB_00039e1c，根据条件分支处理。
 // 名称：FUN_00039dd0
 // 地址：0x39dd0
 // 组件：libavfilter.so.5.2.103

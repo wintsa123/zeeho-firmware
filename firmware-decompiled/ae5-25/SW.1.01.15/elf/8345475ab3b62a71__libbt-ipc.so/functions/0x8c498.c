@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：对 32 位向量做移位并饱和转换为 16 位输出。
 // 名称：WebRtcSpl_VectorBitShiftW32ToW16
 // 地址：0x8c498
 // 组件：libbt-ipc.so

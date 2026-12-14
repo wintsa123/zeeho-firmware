@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_ratelimit、printk 的调用。
+// 功能：运行 tc 过滤器分类：遍历 tcf_proto 链表，按 skb 协议（0x300 表示匹配全部）筛选并调用 classify 回调获取判决；遇到 TC_ACT_RECLASSIFY 时重新从链头分类（最多 4 次，超限限速告警并返回 2），其他负值继续/返回，无匹配返回 -1。
 // 名称：tc_classify
 // 地址：0xc063eaa0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTPhoneMgr_getOutgoingCallPhone 的调用。
+// 功能：实现 btPhoneMgr_getOutgoingCallPhone：查询、读取或获取所需数据；调用 spbt::RG440_BlueTooth::btPhoneMgr_getOutgoingCallPhone、__android_log_print、BTPhoneMgr_getOutgoingCallPhone，使用字符串 "RG440_BlueTooth"，根据条件分支处理，返回处理结果。
 // 名称：btPhoneMgr_getOutgoingCallPhone
 // 地址：0x217e0
 // 组件：libmodule_bluetooth_service.so

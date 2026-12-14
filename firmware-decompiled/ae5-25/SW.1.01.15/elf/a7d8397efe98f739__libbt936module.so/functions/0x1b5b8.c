@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：切换 SCO 通道开关状态并向控制器发送对应 AT 命令。
 // 名称：SCOChange
 // 地址：0x1b5b8
 // 组件：libbt936module.so

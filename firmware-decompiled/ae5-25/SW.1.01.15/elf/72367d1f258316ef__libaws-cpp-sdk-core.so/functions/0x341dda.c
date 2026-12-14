@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：Directory::Descend：断言目录项不是普通文件，调用 OpenDirectory 打开子目录并返回其 UniquePtr<Directory>。
 // 名称：DeepDeleteDirectory
 // 地址：0x341dda
 // 组件：libaws-cpp-sdk-core.so

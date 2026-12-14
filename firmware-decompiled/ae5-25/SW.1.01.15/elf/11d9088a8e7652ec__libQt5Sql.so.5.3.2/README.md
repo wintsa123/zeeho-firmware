@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,014 · 未确认 415 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 26 · 已解释 0 · 剩余疑点 26
+正文 1,014 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 26 · 已解释 0 · 剩余疑点 26
 
 原件路径 `filesystems/spsdk/qt/lib/libQt5Sql.so.5.3.2`
 
@@ -16,9 +16,9 @@
 
 Qt 框架。以下功能依据静态注释推断。
 
-- [0x1e330](functions/0x1e330.c) QSqlQuery：判断是否为 Null。
-- [0x1e35e](functions/0x1e35e.c) 将调用转交给 QSqlResult::at。
-- [0x1e376](functions/0x1e376.c) 将调用转交给 QSqlResult::driver。
+- [0x1e366](functions/0x1e366.c) 实现 lastQuery：查询、读取或获取所需数据；调用 QSqlQuery::lastQuery、QSqlResult::lastQuery，返回处理结果。
+- [0x1e384](functions/0x1e384.c) 实现 lastError：输出日志或调试信息；调用 QSqlQuery::lastError、QSqlResult::lastError，返回处理结果。
+- [0x1e3a4](functions/0x1e3a4.c) 实现 value：处理相关业务逻辑；调用 QSqlQuery::value、isActive、isValid、QMessageLogger::warning，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 

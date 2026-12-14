@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion::QRegion、QWidget::window 的调用。
+// 功能：实现 invalidateBuffer_resizeHelper：处理相关业务逻辑；调用 QWidgetPrivate::invalidateBuffer_resizeHelper、FUN_418739be、QRegion::QRegion、QWidget::window、FUN_41874f5c，操作全局量 LAB_4187684e、LAB_41876822，根据条件分支处理，读写参数对象字段。
 // 名称：invalidateBuffer_resizeHelper
 // 地址：0x418766b8
 // 组件：libQt5Widgets.so.5.3.2

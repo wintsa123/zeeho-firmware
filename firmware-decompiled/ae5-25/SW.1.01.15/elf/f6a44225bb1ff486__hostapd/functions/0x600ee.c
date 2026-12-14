@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000337a0、FUN_0005bba0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、FUN_0005bba0、FUN_0005c114、FUN_0005b934，使用字符串 "DPP: Build Presence Announcement frame"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000600ee
 // 地址：0x600ee
 // 组件：hostapd

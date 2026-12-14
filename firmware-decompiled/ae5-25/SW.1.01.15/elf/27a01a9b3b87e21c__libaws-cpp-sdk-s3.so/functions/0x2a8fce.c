@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_002a9bca。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::forward_as_tuple<>、FUN_002a9bca。
 // 名称：FUN_002a8fce
 // 地址：0x2a8fce
 // 组件：libaws-cpp-sdk-s3.so

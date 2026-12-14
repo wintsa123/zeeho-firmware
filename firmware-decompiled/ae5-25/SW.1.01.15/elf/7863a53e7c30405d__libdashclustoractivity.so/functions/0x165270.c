@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 CommonMessageBox::keyReleaseEvent。
+// 功能：时间戳比较辅助：两组秒/纳秒（含 -1 无效判断）比较，按秒差与 600ms/600 阈值返回 0/1/2 分类结果。
 // 名称：FUN_00165270
 // 地址：0x165270
 // 组件：libdashclustoractivity.so

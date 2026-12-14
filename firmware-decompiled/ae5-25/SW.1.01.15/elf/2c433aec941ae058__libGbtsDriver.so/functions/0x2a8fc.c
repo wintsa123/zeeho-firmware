@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、driver_CsrUartDrvStop 的调用。
+// 功能：实现 CsrTransportH4Stop：清理、释放相关资源或注销对象；调用 driver_get_log_level、fprintf、driver_CsrUartDrvStop、CsrH4Deinitialize，使用字符串 "[GOC-E] TransportH4Stop%s"，根据条件分支处理，返回处理结果。
 // 名称：CsrTransportH4Stop
 // 地址：0x2a8fc
 // 组件：libGbtsDriver.so

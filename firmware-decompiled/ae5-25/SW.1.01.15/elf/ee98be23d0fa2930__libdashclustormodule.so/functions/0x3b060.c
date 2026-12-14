@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、std::__cxx11::string::string 的调用。
+// 功能：处理 BT936 固件版本回调：把版本字符串保存到 this+0x50，并发出 m_signal_getbt960_version 信号。
 // 名称：rec_device_bt960vesion
 // 地址：0x3b060
 // 组件：libdashclustormodule.so

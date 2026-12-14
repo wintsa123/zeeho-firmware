@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiProxy::exeFinished、QtPrivate::RefCount::ref 的调用。
+// 功能：WifiProxy 信号分发器：信号 0 调用 exeFinished()，信号 1 取 QString+QVariant 参数调用 exeFunc(QString,QVariant)；并处理元方法指针清理。
 // 名称：FUN_000a4cac
 // 地址：0xa4cac
 // 组件：libsetupviews.so.1.0.0

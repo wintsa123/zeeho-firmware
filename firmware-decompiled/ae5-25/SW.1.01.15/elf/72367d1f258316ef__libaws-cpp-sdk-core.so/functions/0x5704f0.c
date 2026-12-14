@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_mutex_unlock 的调用。
+// 功能：等待并 join 所有托管线程：读取全局超时值，非零时基于 aws_sys_clock_get_ticks 计算截止时间；循环在互斥锁下等待条件变量（无超时则无限等待，有超时则等待至截止），检查未 join 计数为零，并用时钟判断是否超时；每轮将全局待加入包装器链表 DAT_00692b04 取出到临时链表，解锁后调用 aws_thread_join_and_free_wrapper_list 处理；全部结束返回0，超时返回-1。
 // 名称：aws_thread_join_all_managed
 // 地址：0x5704f0
 // 组件：libaws-cpp-sdk-core.so

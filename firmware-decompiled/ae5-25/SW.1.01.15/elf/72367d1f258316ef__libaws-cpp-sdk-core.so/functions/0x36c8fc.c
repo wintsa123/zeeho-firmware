@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::append 的调用。
+// 功能：Auth 的 GetCredentialsFromProcess 实现：执行 external_process 配置的命令，通过管道读取其 JSON 输出并解析出 AccessKeyId/SecretAccessKey/SessionToken/Expiration。
 // 名称：GetCredentialsFromProcess
 // 地址：0x36c8fc
 // 组件：libaws-cpp-sdk-core.so

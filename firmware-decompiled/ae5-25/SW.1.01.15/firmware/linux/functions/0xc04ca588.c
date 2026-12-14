@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_erase 的调用。
+// 功能：从 ctl_dir 红黑树中删除一个 sysctl header 的全部表项节点：若 header 的首个表项名非空，则遍历 ctl_table 数组（每项 0x24 字节，procname 为 0 时结束），按表项在父目录中的枚举偏移计算节点位置，调用 rb_erase 从 ctl_dir+0x2c 的树中逐个摘除节点。
 // 名称：erase_header
 // 地址：0xc04ca588
 // 组件：Linux

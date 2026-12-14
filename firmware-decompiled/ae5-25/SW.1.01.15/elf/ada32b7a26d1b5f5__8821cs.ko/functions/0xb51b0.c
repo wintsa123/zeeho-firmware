@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_down_sema、printk 的调用。
+// 功能：实现 rtl8821cs_xmit_buf_handler：处理相关业务逻辑；调用 _rtw_down_sema、printk、ATOMIC_READ、s、bDriverStopped，使用字符串 "%s%sRTW: ERROR %s: down SdioXmitBufSema fail!…"，根据条件分支处理，包含循环遍历。
 // 名称：rtl8821cs_xmit_buf_handler
 // 地址：0xb51b0
 // 组件：8821cs.ko

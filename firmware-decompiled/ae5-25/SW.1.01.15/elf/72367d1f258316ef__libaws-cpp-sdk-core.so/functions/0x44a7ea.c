@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：经隧道代理创建原始协议套接字通道：断言通道选项与代理选项存在，要求代理类型为 2 且目标启用 TLS，创建上下文快照并调用 0x449b10 发起隧道连接，失败释放上下文并返回 -1
 // 名称：aws_http_proxy_new_socket_channel
 // 地址：0x44a7ea
 // 组件：libaws-cpp-sdk-core.so

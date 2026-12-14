@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_copy_props、av_frame_get_buffer 的调用。
+// 功能：实现 av_frame_ref：处理相关业务逻辑；调用 av_frame_copy_props、av_frame_get_buffer、av_frame_copy、av_buffer_ref、FUN_0003e158，操作全局量 LAB_00021296、LAB_00021292，根据条件分支处理，包含循环遍历。
 // 名称：av_frame_ref
 // 地址：0x21144
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Config::ConfigFileProfileFSM::FlushSection、lambda 的调用。
+// 功能：在 char const* 键数组中按 ConfigFileProfileFSM::FlushSection 的 lambda 谓词查找字符串所属配置字段类别，返回匹配指针或末尾。
 // 名称：__find_if<char_const**,__gnu_cxx::__ops::_Iter_pred<Aws::Config::ConfigFileProfileFSM::FlushSection(Aws::Config::ConfigFileProfileFSM::State,std::__cxx11::string_const&,std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>&)::{lambda(char_const*)#1}>>
 // 地址：0x3c6b30
 // 组件：libaws-cpp-sdk-core.so

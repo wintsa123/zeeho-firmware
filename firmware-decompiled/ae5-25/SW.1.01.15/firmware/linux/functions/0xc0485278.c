@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、memmove 的调用。
+// 功能：在 memblock_type 指定下标插入 region：边界检查后 memmove 腾出槽位，写入 base/size/flags 并递增 cnt/total_size，空间不足由调用者 memblock_double_array 处理。
 // 名称：memblock_insert_region.constprop.0
 // 地址：0xc0485278
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示 i2c-dev 对应适配器名称：在 i2c_dev 链表中按适配器编号查找，使用 sprintf 输出 name 字段；找不到返回 -ENODEV。
 // 名称：name_show
 // 地址：0xc05ed9d4
 // 组件：Linux

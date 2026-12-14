@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_find_and_get_ns、sysfs_add_file 的调用。
+// 功能：把属性组合并进已存在的 sysfs 目录：查找组目录后遍历属性逐个 sysfs_add_file，失败时回滚已添加属性。
 // 名称：sysfs_merge_group
 // 地址：0xc04cf0ec
 // 组件：Linux

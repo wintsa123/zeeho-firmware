@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_printk 的调用。
+// 功能：处理 NCM 接口的 SET_INTERFACE：控制接口 alt0 时禁用/按速度配置通知端点，数据接口 alt1 时配置 IN/OUT 端点、调用 gether_connect 激活网络并设置通知状态。
 // 名称：ncm_set_alt
 // 地址：0xc0615db4
 // 组件：Linux

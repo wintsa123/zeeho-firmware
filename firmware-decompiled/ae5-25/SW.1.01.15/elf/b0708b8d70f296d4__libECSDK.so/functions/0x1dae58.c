@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_get_object、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ASN1_get_object、ERR_put_error，使用字符串 "tasn_dec.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001dae58
 // 地址：0x1dae58
 // 组件：libECSDK.so

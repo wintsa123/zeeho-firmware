@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cnv_efuse_state_88xx 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 cnv_efuse_state_88xx、FUN_000bfc90、FUN_000bfd8e，使用字符串 "[ERR]dump efsue drv/fw "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000c00c6
 // 地址：0xc00c6
 // 组件：8821cs.ko

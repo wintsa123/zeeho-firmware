@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：把 VMA 从文件 address_space 的共享映射结构删除：在 i_mmap_lock 保护下 vma_interval_tree_remove，VM_SHARED 时递减 i_mmap_writable，并回退 VM_DENYWRITE 的 inode 写计数。
 // 名称：__remove_shared_vm_struct
 // 地址：0xc047dce8
 // 组件：Linux

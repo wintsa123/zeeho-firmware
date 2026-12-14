@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 700 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00033476、FUN_0003cd9c、s、FUN_000336f0、FUN_00031e4a，使用字符串 "AnswerAllLocalQuestionsWithLocalAuthRecord ER…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001d4a8
 // 地址：0x1d4a8
 // 组件：mdnsd

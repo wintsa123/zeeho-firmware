@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 xmlSchemaGetBuiltInType：查询、读取或获取所需数据；调用 FUN_000a2390，操作全局量 DAT_000f7c68、DAT_000f7bb8，按多分支选择处理路径，返回处理结果。
 // 名称：xmlSchemaGetBuiltInType
 // 地址：0xa297c
 // 组件：libxml2.so.2.9.4

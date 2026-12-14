@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec_minmax、LZCOUNT 的调用。
+// 功能：管道大小 sysctl 处理：调用 proc_dointvec_minmax 读写参数，写入成功时将值向上取整为不小于 4096 的 2 的幂并存入 DAT_c081987c（失败返回 -EINVAL）。
 // 名称：pipe_proc_fn
 // 地址：0xc04983d8
 // 组件：Linux

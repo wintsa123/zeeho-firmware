@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、down_write 的调用。
+// 功能：注销 configfs 子系统：打印提示，写锁下分离默认组、删除根 dirent 并 dput，unlink_group，最后 configfs_release_fs 释放 pin。
 // 名称：configfs_unregister_subsystem
 // 地址：0xc04d0854
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xf8c 处的操作。
+// 功能：实现 rtw_iface_disable_tsf_update：清理、释放相关资源或注销对象；调用 FUN_000944b0，读写参数对象字段。
 // 名称：rtw_iface_disable_tsf_update
 // 地址：0x965ec
 // 组件：8821cs.ko

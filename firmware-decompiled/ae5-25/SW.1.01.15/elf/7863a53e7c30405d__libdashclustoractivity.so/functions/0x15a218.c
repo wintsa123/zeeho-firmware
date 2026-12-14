@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 WifiConnect::RightOperator。
+// 功能：构造空 std::string 辅助：将对象指向内部缓冲区并用给定常量区间初始化空串。
 // 名称：FUN_0015a218
 // 地址：0x15a218
 // 组件：libdashclustoractivity.so

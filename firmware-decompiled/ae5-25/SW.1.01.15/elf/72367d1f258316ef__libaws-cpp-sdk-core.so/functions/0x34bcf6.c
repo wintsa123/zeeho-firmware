@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、strlen 的调用。
+// 功能：StringUtils::ToLower(const char*)：以输入 C 字符串构造结果 string，按 strlen 调整长度后用 FUN_0034c914 逐字符转小写。
 // 名称：ToLower[abi:cxx11]
 // 地址：0x34bcf6
 // 组件：libaws-cpp-sdk-core.so

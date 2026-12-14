@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_io_list_del、inode_wait_for_writeback 的调用。
+// 功能：淘汰 inode：移出 IO 链表、等待回写完成、truncate_inode_pages_final 截断页缓存、clear_inode 清 inode、释放 buffer/blockdev 相关结构，最后 wake_up I_FREEING 等待者并 destroy_inode。
 // 名称：evict
 // 地址：0xc04a2e60
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_get_builtin_optmap、mnt_optstr_next_option 的调用。
+// 功能：实现 mnt_split_optstr：复制、移动或整理数据；调用 mnt_get_builtin_optmap、mnt_optstr_next_option、FUN_0001c4a0、FUN_0001c7b0、strchr，操作全局量 LAB_0001ce58、LAB_0001cf3c，根据条件分支处理，包含循环遍历。
 // 名称：mnt_split_optstr
 // 地址：0x1ce00
 // 组件：libmount.so.1.1.0

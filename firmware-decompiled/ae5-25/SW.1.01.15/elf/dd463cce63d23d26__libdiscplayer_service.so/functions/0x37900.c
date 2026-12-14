@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DVD_IF_Initialize 的调用。
+// 功能：实现 DVD_Initialize：初始化、分配或创建对象并建立所需关联；调用 spdiscplayer::DiscPlayer::DVD_Initialize、DVD_IF_Initialize，操作全局量 UNK_00038591，根据条件分支处理，返回处理结果。
 // 名称：DVD_Initialize
 // 地址：0x37900
 // 组件：libdiscplayer_service.so

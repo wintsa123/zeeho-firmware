@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：QSharedPointer 控制块释放/删除器：强引用计数归零时调用自定义 deleter，弱引用计数归零时 operator_delete 控制块。
 // 名称：FUN_0018606e
 // 地址：0x18606e
 // 组件：libdashclustoractivity.so

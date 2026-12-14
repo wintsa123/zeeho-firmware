@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_get_body_stream、aws_http_message_get_header_count 的调用。
+// 功能：编码前校验 HTTP 消息头并提取分帧信息：遍历所有头验证名称 token 与字段值，解析 Content-Length 与 Transfer-Encoding，拒绝二者并存、TE 非 chunked、chunked 与 body stream 并存、无体响应携带分帧头等组合，同时把需要的头字段名值复制到编码器内存并记录 CL/分块标志
 // 名称：FUN_0042f944
 // 地址：0x42f944
 // 组件：libaws-cpp-sdk-core.so

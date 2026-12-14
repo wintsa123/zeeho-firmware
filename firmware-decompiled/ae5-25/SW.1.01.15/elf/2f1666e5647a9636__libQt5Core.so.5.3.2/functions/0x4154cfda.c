@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memcpy、__assert_fail、HB_TibetanShape、FUN_4154b918、FUN_4154a334，使用字符串 "item->item.script == HB_Script_Tibetan"，并访问全局量 DAT_416637a8，根据条件分支处理。
 // 名称：FUN_4154cfda
 // 地址：0x4154cfda
 // 组件：libQt5Core.so.5.3.2

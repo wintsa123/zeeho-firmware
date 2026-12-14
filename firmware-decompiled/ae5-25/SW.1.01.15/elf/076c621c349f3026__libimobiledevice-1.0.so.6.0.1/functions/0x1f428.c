@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_new_dict 的调用。
+// 功能：实现 misagent_install：处理相关业务逻辑；调用 plist_get_node_type、plist_new_dict、plist_new_string、plist_dict_set_item、plist_copy，使用字符串 "Install"，根据条件分支处理，读写参数对象字段。
 // 名称：misagent_install
 // 地址：0x1f428
 // 组件：libimobiledevice-1.0.so.6.0.1

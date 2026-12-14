@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：在 /proc/crypto 输出 ablkcipher 算法属性：类型、async 标志、blocksize、ivsize、min/max keysize。
 // 名称：crypto_ablkcipher_show
 // 地址：0xc0507484
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 adler32、crc32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 adler32、crc32、FUN_42057d90、FUN_42056d84，使用字符串 "out-of-date sRGB profile with no signature"，并访问全局量 DAT_4206bbb4，根据条件分支处理。
 // 名称：FUN_42056e94
 // 地址：0x42056e94
 // 组件：libpng16.so.16.37.0

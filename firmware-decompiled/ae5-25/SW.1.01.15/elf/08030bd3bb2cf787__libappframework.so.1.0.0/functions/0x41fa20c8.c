@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：按名停止活动：名称为空则记录日志返回 0；否则查找到活动后调用虚表 +0x14 的停止函数，未找到返回 -1。
 // 名称：activityOnStop
 // 地址：0x41fa20c8
 // 组件：libappframework.so.1.0.0

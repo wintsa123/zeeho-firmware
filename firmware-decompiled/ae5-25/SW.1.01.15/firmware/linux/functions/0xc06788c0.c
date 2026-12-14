@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、__dev_get_by_index 的调用。
+// 功能：处理 RTM_GETNETCONF 查询：解析 netlink 属性和目标接口索引（-1 表示 default、-2 表示 all），查找对应配置，分配 skb 用 inet_netconf_fill_devconf 填充后单播回复，失败返回 -EINVAL/-ENOMEM。
 // 名称：inet_netconf_get_devconf
 // 地址：0xc06788c0
 // 组件：Linux

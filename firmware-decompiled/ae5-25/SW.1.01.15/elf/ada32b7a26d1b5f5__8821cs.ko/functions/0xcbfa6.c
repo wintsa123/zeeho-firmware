@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_print_rate_2_buff 的调用。
+// 功能：实现 phydm_basic_dbg_msg_linked：处理相关业务逻辑；调用 memset、printk、phydm_print_rate_2_buff、s、phydm_get_phy_statistic，使用字符串 "%s%sRTW: [PHYDM] [CCK AGC Idx] {LNA,VGA}={0x%…"，并访问全局量 LAB_000cbfe8，根据条件分支处理。
 // 名称：phydm_basic_dbg_msg_linked
 // 地址：0xcbfa6
 // 组件：8821cs.ko

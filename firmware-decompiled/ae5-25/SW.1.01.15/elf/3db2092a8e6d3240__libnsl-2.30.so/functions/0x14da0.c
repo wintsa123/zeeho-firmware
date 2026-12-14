@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs 的调用。
+// 功能：实现 nis_print_rights：输出日志或调试信息；调用 fputs，根据条件分支处理，包含循环遍历。
 // 名称：nis_print_rights
 // 地址：0x14da0
 // 组件：libnsl-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 显示磁盘扩展分区范围：支持扩展设备号（GENHD_FL_EXT_DEVT）时输出 256，否则输出磁盘的 minors 数。
 // 名称：disk_ext_range_show
 // 地址：0xc0524828
 // 组件：Linux

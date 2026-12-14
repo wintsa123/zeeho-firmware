@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gethostname、strncpy 的调用。
+// 功能：实现 host2netname：处理相关业务逻辑；调用 gethostname、strncpy、strchr、getdomainname、strlen，使用字符串 "%s.%s@%s"，根据条件分支处理，读写参数对象字段。
 // 名称：host2netname
 // 地址：0x41e25568
 // 组件：libc-2.30.so

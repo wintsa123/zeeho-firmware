@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 xmlShellPrintXPathError：输出日志或调试信息；调用 __xmlGenericError、__xmlGenericErrorContext，使用字符串 "Result"，按多分支选择处理路径，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：xmlShellPrintXPathError
 // 地址：0x57dc8
 // 组件：libxml2.so.2.7.8

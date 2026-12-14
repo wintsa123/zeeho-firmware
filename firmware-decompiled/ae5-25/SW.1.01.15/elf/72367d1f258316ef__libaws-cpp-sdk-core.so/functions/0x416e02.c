@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_imds_client_release 的调用。
+// 功能：销毁 IMDS 提供者实现：存在 IMDS 客户端时释放，否则走默认清理路径。
 // 名称：FUN_00416e02
 // 地址：0x416e02
 // 组件：libaws-cpp-sdk-core.so

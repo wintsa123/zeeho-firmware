@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valuePop、xmlXPathErr 的调用。
+// 功能：实现 xmlXPathAddValues：设置、写入或发送数据；调用 valuePop、xmlXPathErr、xmlXPathCastToNumber、FUN_0006ab20、xmlXPathNumberFunction，操作全局量 LAB_0006e6f2，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathAddValues
 // 地址：0x6e6a4
 // 组件：libxml2.so.2.9.4

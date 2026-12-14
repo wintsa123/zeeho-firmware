@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_since_epoch、count 的调用。
+// 功能：DateTime::SecondsWithMSPrecision：把内部 time_point 的 epoch 纳秒时长转换为 double 秒（保留小数毫秒精度）返回。
 // 名称：SecondsWithMSPrecision
 // 地址：0x340a54
 // 组件：libaws-cpp-sdk-core.so

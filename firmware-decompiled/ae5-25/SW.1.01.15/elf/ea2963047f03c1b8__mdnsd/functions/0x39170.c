@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 malloc、FUN_00011e5e、FUN_000310a8、memcpy、FUN_00036ac4，使用字符串 "%3d: DNSServiceBrowse(%##s) START PID[%d](%s)"，并访问全局量 DAT_0007ad20，根据条件分支处理。
 // 名称：FUN_00039170
 // 地址：0x39170
 // 组件：mdnsd

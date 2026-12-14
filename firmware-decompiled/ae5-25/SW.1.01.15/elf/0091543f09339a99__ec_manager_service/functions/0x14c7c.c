@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00014be4。
+// 功能：向 param_1 指定的向量追加一个 4 字节元素：begin 与 end 相等时调用 0x14be4 扩容，否则把 *param_2 写入 end 并递增 end。
 // 名称：FUN_00014c7c
 // 地址：0x14c7c
 // 组件：ec_manager_service

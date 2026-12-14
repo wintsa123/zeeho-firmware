@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：天气报告槽：参数0时调用隐藏/清空分支 +0x44c，否则先设置值 +0x450 再调用刷新 +0x448。
 // 名称：slots_weather_report
 // 地址：0x731f4
 // 组件：libcfeasyconnect.so

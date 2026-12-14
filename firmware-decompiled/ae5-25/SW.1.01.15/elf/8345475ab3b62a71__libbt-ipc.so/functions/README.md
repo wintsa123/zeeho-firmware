@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 3,030 · 未确认 1,483 · 截断正文 0 · 无正文 0 · 候选 274 · 原始警告 24 · 已解释 0 · 剩余疑点 24
+正文 3,030 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 274 · 原始警告 24 · 已解释 0 · 剩余疑点 24
 
-建议从 0x30e28 → 0x30e34 → 0x30e68 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x30e38 → 0x30eac → 0x30ed8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -1093,354 +1093,354 @@
 | [0x30e24](0x30e24.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x30e28](0x30e28.c) | `HAL_Delay_Ms` | 将调用转交给 usleep。 | 已注释 | — |
 | [0x30e34](0x30e34.c) | `HAL_Delay_Us` | 调用 usleep 并返回其结果。 | 已注释 | — |
-| [0x30e38](0x30e38.c) | `HAL_System_Reset` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
+| [0x30e38](0x30e38.c) | `HAL_System_Reset` | 记录系统复位原因到全局变量 bt\_thread\_dead 并输出调试日志的 HAL 复位接口。 | 已确认（静态）、重点复核 | — |
 | [0x30e68](0x30e68.c) | `HAL_Console_SendBytes` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030e74） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x30e80](0x30e80.c) | `HAL_Console_SendString` | 调用 strlen 计算字符串长度。 | 已注释 | — |
-| [0x30eac](0x30eac.c) | `HAL_HUART_Init` | 功能未能确认；可见对 get\_host\_control\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00030ecc） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
-| [0x30ed8](0x30ed8.c) | `HAL_BTCHIP_Enable` | 功能未能确认；可见对 HAL\_Delay\_Ms、bt\_chipset\_detect 的调用。 | 待确认 | — |
-| [0x30f10](0x30f10.c) | `HAL_Init` | 功能未能确认；可见对 hal\_get\_nvm\_instance、HAL\_Delay\_Ms 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00030f58） .text Thumb，入口 ldr r3, \[pc, #0x48\]。核对间接跳转目标及返回寄存器 |
-| [0x31030](0x31030.c) | `FUN_00031030` | 功能未能确认；可见对 tcgetattr、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x31264](0x31264.c) | `FUN_00031264` | 功能未能确认；可见对 get\_fifo\_instance、bw\_debug 的调用。 | 待确认 | — |
-| [0x31428](0x31428.c) | `FUN_00031428` | 功能未能确认；可见对 clock\_gettime、bw\_debug 的调用。 | 待确认 | — |
-| [0x31494](0x31494.c) | `FUN_00031494` | 功能未能确认；可见对 get\_global\_config、bw\_debug 的调用。 | 待确认 | — |
-| [0x31680](0x31680.c) | `uart_xfer_recv` | 功能未能确认；可见对 write、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x317bc](0x317bc.c) | `host_control_uart_open_prepare` | 功能未能确认；可见对 open、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x31a10](0x31a10.c) | `bt_chipset_detect` | 功能未能确认；可见对 HAL\_Delay\_Ms、get\_global\_config 的调用。 | 待确认 | — |
+| [0x30eac](0x30eac.c) | `HAL_HUART_Init` | 获取 host control 实例并调用其虚表初始化/启动回调完成 HUART 初始化。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00030ecc） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x30ed8](0x30ed8.c) | `HAL_BTCHIP_Enable` | 按开关参数控制蓝牙芯片使能：关闭时调用底层回调并延时，开启时轮询芯片检测直到就绪。 | 已确认（静态）、重点复核 | — |
+| [0x30f10](0x30f10.c) | `HAL_Init` | 初始化 HAL 全局实例，注册 NVM、BPIO、音频控制对象并调用各自初始化入口。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00030f58） .text Thumb，入口 ldr r3, \[pc, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0x31030](0x31030.c) | `FUN_00031030` | 将常用波特率数值映射为 termios 速率常量并设置串口输入/输出波特率。 | 已确认（静态）、重点复核 | — |
+| [0x31264](0x31264.c) | `FUN_00031264` | 向 host control FIFO 写入数据，余量不足时记录溢出并清空队列，随后使能发送处理流程。 | 已确认（静态）、重点复核 | — |
+| [0x31428](0x31428.c) | `FUN_00031428` | 设置蓝牙芯片串口波特率并用 clock\_gettime 统计耗时。 | 已确认（静态）、重点复核 | — |
+| [0x31494](0x31494.c) | `FUN_00031494` | 打开配置的蓝牙芯片串口，配置 raw 模式、波特率和流控后注册到 Blueware 轮询。 | 已确认（静态）、重点复核 | — |
+| [0x31680](0x31680.c) | `uart_xfer_recv` | 向串口写入请求帧后 poll 等待响应并读取，支持超时重试与 POLLERR/POLLHUP 检查。 | 已确认（静态）、重点复核 | — |
+| [0x317bc](0x317bc.c) | `host_control_uart_open_prepare` | 创建 PTY 主设备并把 /dev/bw\_serial 符号链接指向其从端，作为 host control 串口通道。 | 已确认（静态）、重点复核 | — |
+| [0x31a10](0x31a10.c) | `bt_chipset_detect` | 通过翻转 BPIO、打开配置串口并发送 8 字节探测帧来检测蓝牙芯片是否存在并返回检测值。 | 已确认（静态）、重点复核 | — |
 | [0x31bdc](0x31bdc.c) | `get_host_control_instance` | 读取 host\_control\_instance。 | 已注释 | — |
 | [0x31be8](0x31be8.c) | `get_bt_chipset_uart_instance` | 读取 bt\_chipset\_uart\_instance。 | 已注释 | — |
-| [0x31bf4](0x31bf4.c) | `FUN_00031bf4` | 功能未能确认；可见对 bw\_debug、bt\_gpio\_ctl 的调用。 | 待确认 | — |
-| [0x31c24](0x31c24.c) | `FUN_00031c24` | 功能未能确认；可见对 bw\_debug、bt\_gpio\_ctl 的调用。 | 待确认 | — |
-| [0x31c54](0x31c54.c) | `FUN_00031c54` | 功能未能确认；可见对 get\_global\_config、strcmp 的调用。 | 待确认 | — |
-| [0x321ac](0x321ac.c) | `hal_get_bpio_instance` | 功能未能确认；可见对 get\_global\_config 的调用。 | 待确认 | — |
-| [0x321c4](0x321c4.c) | `FUN_000321c4` | 功能未能确认；可见对 access、fopen 的调用。 | 待确认 | — |
-| [0x322b4](0x322b4.c) | `FUN_000322b4` | 功能未能确认；可见对 fopen、bw\_debug 的调用。 | 待确认 | — |
-| [0x32350](0x32350.c) | `FUN_00032350` | 功能未能确认；可见对 bw\_debug、mem\_is\_zero 的调用。 | 待确认 | — |
-| [0x32508](0x32508.c) | `FUN_00032508` | 功能未能确认；可见对 crc16\_ccitt\_false、fopen 的调用。 | 待确认 | — |
-| [0x325b0](0x325b0.c) | `FUN_000325b0` | 功能未能确认；可见对 get\_global\_config、strcpy 的调用。 | 待确认 | — |
-| [0x32abc](0x32abc.c) | `nvm_update_bd_addr` | 功能未能确认；可见对 mem\_is\_zero、memcmp 的调用。 | 待确认 | — |
-| [0x32b20](0x32b20.c) | `hal_get_nvm_instance` | 功能未能确认。 | 待确认 | — |
-| [0x32b58](0x32b58.c) | `FUN_00032b58` | 功能未能确认；可见对 pthread\_self、bw\_debug 的调用。 | 待确认 | — |
-| [0x32c48](0x32c48.c) | `FUN_00032c48` | 功能未能确认；可见对 pthread\_self、bw\_debug 的调用。 | 待确认 | — |
-| [0x32ea4](0x32ea4.c) | `FUN_00032ea4` | 功能未能确认；可见对 get\_fifo\_instance、bw\_debug 的调用。 | 待确认 | — |
-| [0x32f6c](0x32f6c.c) | `FUN_00032f6c` | 功能未能确认；可见对 pthread\_self、bw\_debug 的调用。 | 待确认 | — |
-| [0x33150](0x33150.c) | `FUN_00033150` | 功能未能确认；可见对 bw\_debug、get\_global\_config 的调用。 | 待确认 | — |
-| [0x33300](0x33300.c) | `FUN_00033300` | 功能未能确认；可见对 pthread\_self、bw\_debug 的调用。 | 待确认 | — |
-| [0x33630](0x33630.c) | `FUN_00033630` | 功能未能确认；可见对 bw\_debug、pthread\_attr\_init 的调用。 | 待确认 | — |
-| [0x33a14](0x33a14.c) | `FUN_00033a14` | 功能未能确认；可见对 pthread\_self、bw\_debug 的调用。 | 待确认 | — |
-| [0x34290](0x34290.c) | `aud_sco_push_pcm_data` | 功能未能确认；可见对 get\_fifo\_instance、little\_endian\_read\_16 的调用。 | 待确认 | — |
-| [0x3437c](0x3437c.c) | `aud_sco_pop_pcm_data` | 功能未能确认；可见对 get\_fifo\_instance、little\_endian\_store\_16 的调用。 | 待确认 | — |
+| [0x31bf4](0x31bf4.c) | `FUN_00031bf4` | 将配置的 BPIO 引脚拉低以复位连接的外设。 | 已确认（静态）、重点复核 | — |
+| [0x31c24](0x31c24.c) | `FUN_00031c24` | 将配置的 BPIO 引脚拉高以使能/置位外设。 | 已确认（静态）、重点复核 | — |
+| [0x31c54](0x31c54.c) | `FUN_00031c54` | 按全局配置初始化 BPIO/GPIO 引脚：支持 gpio sysfs 导出、rfkill state 文件、sp\_gpio 和 GPIO ioctl 四种模式并保存引脚号与文件描述符。 | 已确认（静态）、重点复核 | — |
+| [0x321ac](0x321ac.c) | `hal_get_bpio_instance` | 根据全局配置第 7 项是否为空返回 BPIO 实例虚表指针或 NULL。 | 已确认（静态）、重点复核 | — |
+| [0x321c4](0x321c4.c) | `FUN_000321c4` | 从 NVM 文件读取 0x290 字节数据库块并用 CRC16-CCITT-FALSE 校验其完整性。 | 已确认（静态）、重点复核 | — |
+| [0x322b4](0x322b4.c) | `FUN_000322b4` | 将内存中的 NVM 数据库块（0x290 字节）写回对应文件并刷盘。 | 已确认（静态）、重点复核 | — |
+| [0x32350](0x32350.c) | `FUN_00032350` | 把 NVM 数据库重置为出厂默认内容（版本号、日期、FSC-CARKIT 配置项、支持的 profiles 等）并回写两个数据库页。 | 已确认（静态）、重点复核 | — |
+| [0x32508](0x32508.c) | `FUN_00032508` | 重新计算 NVM 数据库 CRC16 并写入第二页数据库文件、fsync 后再写第一页，实现双页冗余落盘。 | 已确认（静态）、重点复核 | — |
+| [0x325b0](0x325b0.c) | `FUN_000325b0` | 初始化 NVM 配置数据库：生成 bw\_conf0/1.db 路径、校验并修复双页、按软件版本决定是否恢复默认、解析外部配置，并加载或生成蓝牙 MAC 地址。 | 已确认（静态）、重点复核 | — |
+| [0x32abc](0x32abc.c) | `nvm_update_bd_addr` | 更新 NVM 中的蓝牙 MAC 地址并触发数据库保存，跳过全零及与预置值或当前值相同的地址。 | 已确认（静态）、重点复核 | — |
+| [0x32b20](0x32b20.c) | `hal_get_nvm_instance` | 返回 NVM 管理模块的实例虚表指针。 | 已确认（静态）、重点复核 | — |
+| [0x32b58](0x32b58.c) | `FUN_00032b58` | 音频播放线程：在播放缓冲有数据时取 4KB PCM 块写入 audio track 并处理写失败日志。 | 已确认（静态）、重点复核 | — |
+| [0x32c48](0x32c48.c) | `FUN_00032c48` | 音频 UART PCM 线程：在 FIFO 8/9 与 12 槽环形缓冲之间按 320 字节块收发 PCM，静音时把麦克风数据清零。 | 已确认（静态）、重点复核 | — |
+| [0x32ea4](0x32ea4.c) | `FUN_00032ea4` | 打印音频播放/录音缓存计数及 FIFO 8/9 可读量，并返回音频模块状态码（未打开 -3、损坏 -10、正常 0）。 | 已确认（静态）、重点复核 | — |
+| [0x32f6c](0x32f6c.c) | `FUN_00032f6c` | 铃声播放线程：从配置打开的铃声文件按 4KB 读取 PCM 写入 ringtone audio track，读到文件尾后回卷到 0x2c 循环播放。 | 已确认（静态）、重点复核 | — |
+| [0x33150](0x33150.c) | `FUN_00033150` | 打开指定音频通道：通道 1 为普通播放、通道 2 读取配置的铃声文件头并选择采样率、通道 3 为 44.1/48kHz 的 PCM FIFO 录音；同一时刻只允许一个通道。 | 已确认（静态）、重点复核 | — |
+| [0x33300](0x33300.c) | `FUN_00033300` | SBC 解码播放主线程：初始化 SBC 解码器、audio track 与播放子线程，持续从 FIFO 7 读取 SBC 帧解码到双缓冲，并在退出时回收资源。 | 已确认（静态）、重点复核 | — |
+| [0x33630](0x33630.c) | `FUN_00033630` | 按当前音频通道模式启动或停止播放：通道 2（铃声）、3（A2DP SBC 解码）、1（SCO）分别创建对应播放线程或配置/使能 PCM 通路。 | 已确认（静态）、重点复核 | — |
+| [0x33a14](0x33a14.c) | `FUN_00033a14` | SCO 语音收发主线程：初始化 WebRTC/重采样/CVSD 与 HFP 音频轨、上行录音器，循环把 12 槽环形缓冲中的 320 字节 PCM 块送入音频轨和录音器，并启停 UART PCM 线程。 | 已确认（静态）、重点复核 | — |
+| [0x34290](0x34290.c) | `aud_sco_push_pcm_data` | SCO 上行 PCM 推入 FIFO 8：8kHz 时对输入帧做 CVSD PLC 解码后写入，16kHz 的 0x3f 帧写入 0 字节占位。 | 已确认（静态）、重点复核 | — |
+| [0x3437c](0x3437c.c) | `aud_sco_pop_pcm_data` | 从音频 FIFO 9 弹出 SCO PCM 数据并输出到调用方缓冲，16kHz 时固定取 0xf0 字节，数据不足时计数并返回失败。 | 已确认（静态）、重点复核 | — |
 | [0x34430](0x34430.c) | `get_audio_control_instance` | 读取 audio\_control\_instance。 | 已注释 | — |
-| [0x34478](0x34478.c) | `BTSrv_regBTServiceCallback` | 功能未能确认；可见对 init\_global\_config、bw\_debug 的调用。 | 待确认 | — |
-| [0x344b8](0x344b8.c) | `BTSrv_regBTConnectionCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x344f0](0x344f0.c) | `BTSrv_unregBTServiceCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x34524](0x34524.c) | `BTSrv_unregBTConnectionCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x34558](0x34558.c) | `BTSrv_initBTService` | 功能未能确认；可见对 bw\_debug、start\_main 的调用。 | 待确认 | — |
-| [0x3465c](0x3465c.c) | `BTSrv_deinitBTService` | 功能未能确认；可见对 bw\_debug、stop\_main 的调用。 | 待确认 | — |
-| [0x34698](0x34698.c) | `BTSrv_enable` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x346f4](0x346f4.c) | `BTSrv_enable_ex` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x34718](0x34718.c) | `BTSrv_disable` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x34750](0x34750.c) | `BTSrv_isEnabled` | 功能未能确认；可见对 app\_get\_pwr\_schedule、app\_is\_powered\_on 的调用。 | 待确认 | — |
-| [0x347d8](0x347d8.c) | `BTSrv_startAutoConnection` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x34810](0x34810.c) | `BTSrv_startAutoConnectionAddr` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x34834](0x34834.c) | `BTSrv_stopAutoConnection` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x3486c](0x3486c.c) | `BTSrv_setDropAutoConnectionSwitch` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x34890](0x34890.c) | `BTSrv_setScanMode` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x348b4](0x348b4.c) | `BTSrv_getScanMode` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x34914](0x34914.c) | `BTSrv_isDiscovering` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x34950](0x34950.c) | `BTSrv_cancelDiscovery` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x34988](0x34988.c) | `BTSrv_startDiscovery` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x349c0](0x349c0.c) | `BTSrv_getState` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x34a24](0x34a24.c) | `BTSrv_getRemoteDevicesNum` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x34a60](0x34a60.c) | `BTSrv_getRemoteDevice` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x34c5c](0x34c5c.c) | `BTSrv_getRemoteDeviceByIndex` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x34cd0](0x34cd0.c) | `BTSrv_createBond` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x34d18](0x34d18.c) | `BTSrv_getBondedDevicesNum` | 功能未能确认；可见对 app\_count\_paired\_device、bw\_debug 的调用。 | 待确认 | — |
-| [0x34d44](0x34d44.c) | `BTSrv_getBondedDeviceByIndex` | 功能未能确认；可见对 bw\_debug、app\_count\_paired\_device 的调用。 | 待确认 | — |
-| [0x34e54](0x34e54.c) | `BTSrv_setBondedDeviceSortByIndex` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x34e78](0x34e78.c) | `BTSrv_setBondedDevice` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x34e9c](0x34e9c.c) | `BTSrv_getDeviceState` | 功能未能确认；可见对 app\_check\_paired\_device\_of\_addr、lib\_gap\_get\_connection\_state 的调用。 | 待确认 | — |
-| [0x34f68](0x34f68.c) | `BTSrv_getLocalBtName` | 功能未能确认；可见对 bw\_debug、app\_get\_database 的调用。 | 待确认 | — |
+| [0x34478](0x34478.c) | `BTSrv_regBTServiceCallback` | 初始化全局配置并注册蓝牙服务回调函数指针。 | 已确认（静态）、重点复核 | — |
+| [0x344b8](0x344b8.c) | `BTSrv_regBTConnectionCallback` | 注册蓝牙连接状态回调函数指针。 | 已确认（静态）、重点复核 | — |
+| [0x344f0](0x344f0.c) | `BTSrv_unregBTServiceCallback` | 注销蓝牙服务回调（置空 mBTSrv\_ServiceCBK）。 | 已确认（静态）、重点复核 | — |
+| [0x34524](0x34524.c) | `BTSrv_unregBTConnectionCallback` | 注销蓝牙连接回调（置空 mBTSrv\_ConnectionCBK）。 | 已确认（静态）、重点复核 | — |
+| [0x34558](0x34558.c) | `BTSrv_initBTService` | 初始化蓝牙服务：打印配置、启动主流程，并最多重试 10 次经 host control 例程打开 BT 串口直到成功。 | 已确认（静态）、重点复核 | — |
+| [0x3465c](0x3465c.c) | `BTSrv_deinitBTService` | 停止蓝牙服务：关闭主流程并清除初始化标志。 | 已确认（静态）、重点复核 | — |
+| [0x34698](0x34698.c) | `BTSrv_enable` | 启用蓝牙服务：按需登记服务/连接回调并发送 AT+BTEN 命令，返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x346f4](0x346f4.c) | `BTSrv_enable_ex` | 蓝牙服务扩展启用接口的占位实现，仅打印接口日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x34718](0x34718.c) | `BTSrv_disable` | 关闭蓝牙服务：发送 AT+BTEN 关机命令并返回结果符号位。 | 已确认（静态）、重点复核 | — |
+| [0x34750](0x34750.c) | `BTSrv_isEnabled` | 综合电源调度、上电状态、忙状态和消息队列判断蓝牙服务是否处于使能状态并输出布尔结果。 | 已确认（静态）、重点复核 | — |
+| [0x347d8](0x347d8.c) | `BTSrv_startAutoConnection` | 启动蓝牙自动回连：发送 AT+HFPCFG 开启命令并返回结果符号位。 | 已确认（静态）、重点复核 | — |
+| [0x34810](0x34810.c) | `BTSrv_startAutoConnectionAddr` | 按地址启动自动回连的接口占位实现，仅打印日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x34834](0x34834.c) | `BTSrv_stopAutoConnection` | 停止蓝牙自动回连：发送 AT+HFPCFG 关闭命令并返回结果符号位。 | 已确认（静态）、重点复核 | — |
+| [0x3486c](0x3486c.c) | `BTSrv_setDropAutoConnectionSwitch` | 设置回连切换开关的接口占位实现，仅打印日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x34890](0x34890.c) | `BTSrv_setScanMode` | 设置蓝牙扫描模式的接口占位实现，仅记录入参日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x348b4](0x348b4.c) | `BTSrv_getScanMode` | 读取服务初始化标志和状态位，向调用方输出当前扫描模式（0/1/2）。 | 已确认（静态）、重点复核 | — |
+| [0x34914](0x34914.c) | `BTSrv_isDiscovering` | 根据状态字低位计算是否正在发现设备并输出布尔值。 | 已确认（静态）、重点复核 | — |
+| [0x34950](0x34950.c) | `BTSrv_cancelDiscovery` | 取消蓝牙设备发现：发送 AT+SCAN 停止扫描命令并返回结果符号位。 | 已确认（静态）、重点复核 | — |
+| [0x34988](0x34988.c) | `BTSrv_startDiscovery` | 启动蓝牙设备发现：发送带扫描参数（%s=1,20,,,,000400）的 AT+SCAN 命令。 | 已确认（静态）、重点复核 | — |
+| [0x349c0](0x349c0.c) | `BTSrv_getState` | 结合服务初始化标志与状态位计算蓝牙服务状态码（0/1/2/3）并输出。 | 已确认（静态）、重点复核 | — |
+| [0x34a24](0x34a24.c) | `BTSrv_getRemoteDevicesNum` | 返回 inquiry 扫描发现的远程设备数量。 | 已确认（静态）、重点复核 | — |
+| [0x34a60](0x34a60.c) | `BTSrv_getRemoteDevice` | 按 MAC 地址在已配对设备或 inquiry 发现列表（16 项、跨度 0x30）中查找远程设备并填充输出结构。 | 已确认（静态）、重点复核 | — |
+| [0x34c5c](0x34c5c.c) | `BTSrv_getRemoteDeviceByIndex` | 按 1 起始序号从 inquiry 发现设备表（16 项、每项 0x30 字节）拷贝远程设备信息，越界返回 3。 | 已确认（静态）、重点复核 | — |
+| [0x34cd0](0x34cd0.c) | `BTSrv_createBond` | 对指定蓝牙地址发起 HFP 配对/连接，发送 AT+HFPCONN 命令并返回失败标志位。 | 已确认（静态）、重点复核 | — |
+| [0x34d18](0x34d18.c) | `BTSrv_getBondedDevicesNum` | 查询已配对设备数量并输出。 | 已确认（静态）、重点复核 | — |
+| [0x34d44](0x34d44.c) | `BTSrv_getBondedDeviceByIndex` | 按序号读取已配对设备信息：校验数量、取地址/名称、COD，并综合 GAP 与 HFP/A2DP/IAP/SPP/AAP 状态填充连接状态字段。 | 已确认（静态）、重点复核 | — |
+| [0x34e54](0x34e54.c) | `BTSrv_setBondedDeviceSortByIndex` | 按序号排序已配对设备的接口占位实现，仅打印日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x34e78](0x34e78.c) | `BTSrv_setBondedDevice` | 设置已配对设备信息的接口占位实现，仅打印日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x34e9c](0x34e9c.c) | `BTSrv_getDeviceState` | 查询指定地址设备的状态：未配对为 0，已配对未建立 GAP 连接为 1，存在活动 profile 时为 2，并输出各 profile 状态日志。 | 已确认（静态）、重点复核 | — |
+| [0x34f68](0x34f68.c) | `BTSrv_getLocalBtName` | 读取本地蓝牙名称（NVM 数据库偏移 0x24 的字符串）并复制到调用方缓冲，按缓冲长度截断并补 NUL。 | 已确认（静态）、重点复核 | — |
 | [0x34fbc](0x34fbc.c) | `BTSrv_setLocalBtName` | 调用 strcpy 复制字符串。 | 已注释 | — |
-| [0x35010](0x35010.c) | `BTSrv_getLocalBtAddr` | 功能未能确认；可见对 app\_get\_database、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x3504c](0x3504c.c) | `BTSrv_setLocalBtAddr` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
+| [0x35010](0x35010.c) | `BTSrv_getLocalBtAddr` | 读取本地蓝牙地址（数据库偏移 0x18）并以反序字节写入输出缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x3504c](0x3504c.c) | `BTSrv_setLocalBtAddr` | 设置本地蓝牙地址的接口占位实现，仅打印日志并返回 0。 | 已确认（静态）、重点复核 | — |
 | [0x35070](0x35070.c) | `BTSrv_setLocalPin` | 调用 strcpy 复制字符串。 | 已注释 | — |
-| [0x350a4](0x350a4.c) | `BTSrv_getLocalPin` | 功能未能确认；可见对 bw\_debug、app\_get\_database 的调用。 | 待确认 | — |
-| [0x350f8](0x350f8.c) | `BTSrv_getDiscoverableTimeout` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35120](0x35120.c) | `BTSrv_setDiscoverableTimeout` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35144](0x35144.c) | `BTSrv_isScoAudioOn` | 功能未能确认；可见对 bw\_debug、hfp\_sink\_get\_aud\_state 的调用。 | 待确认 | — |
-| [0x35178](0x35178.c) | `BTSrv_isA2dpInOn` | 功能未能确认；可见对 bw\_debug、a2dp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x351b0](0x351b0.c) | `BTSrv_isA2dpOutOn` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x351d8](0x351d8.c) | `BTSrv_removeBond` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x35220](0x35220.c) | `BTSrv_setPinReply` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x35268](0x35268.c) | `BTSrv_setPairingConfirmation` | 功能未能确认；可见对 bw\_debug、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x352b8](0x352b8.c) | `BTSrv_setPairMode` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x352dc](0x352dc.c) | `BTSrv_connect` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x3538c](0x3538c.c) | `BTSrv_disconnect` | 功能未能确认；可见对 iap\_get\_state、spp\_get\_state 的调用。 | 待确认 | — |
-| [0x35510](0x35510.c) | `BTSrv_getConnectionState` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x35614](0x35614.c) | `BTSrv_setDenyConnection` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x35644](0x35644.c) | `BTSrv_clearDenyConnection` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x3566c](0x3566c.c) | `BTSrv_userReset` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x356a0](0x356a0.c) | `BTSrv_factoryReset` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x356d4](0x356d4.c) | `BTSrv_setDutMode` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x356f8](0x356f8.c) | `BTSrv_setLocalUuid` | 功能未能确认；可见对 bw\_debug、hexdump 的调用。 | 待确认 | — |
-| [0x35730](0x35730.c) | `BTSrv_getDeviceUuid` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x35964](0x35964.c) | `BTSrv_getVersion` | 功能未能确认；可见对 bw\_debug、get\_global\_config 的调用。 | 待确认 | — |
-| [0x359d4](0x359d4.c) | `BTSrv_regSdpRfcommUuid` | 功能未能确认；可见对 bw\_debug、hexdump 的调用。 | 待确认 | — |
-| [0x35a30](0x35a30.c) | `BTSrv_unregSdpRfcommUuid` | 功能未能确认；可见对 bw\_debug、hexdump 的调用。 | 待确认 | — |
-| [0x35a8c](0x35a8c.c) | `BTSrv_GattregGattUuid` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35ab0](0x35ab0.c) | `BTSrv_GattunregGattUuid` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35ad4](0x35ad4.c) | `BTSrv_GattaddPrimaryService` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35af8](0x35af8.c) | `BTSrv_GattaddCharacService` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35b1c](0x35b1c.c) | `BTSrv_GattaddDescripService` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35b40](0x35b40.c) | `BTSrv_GattaddAllService` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35b64](0x35b64.c) | `BTSrv_GattWriteData` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35b88](0x35b88.c) | `BTSrv_GattDisconnect` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35bac](0x35bac.c) | `BTSrv_GattSetEventMask` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35bd0](0x35bd0.c) | `BTModeMgr_setHop` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35bf4](0x35bf4.c) | `BTModeMgr_setEdrMode` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35c18](0x35c18.c) | `BTModeMgr_setTransMode` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35c3c](0x35c3c.c) | `BTModeMgr_sendPackagedCmd` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35c60](0x35c60.c) | `BTModeMgr_txInit` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35c84](0x35c84.c) | `BTModeMgr_rxInit` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35ca8](0x35ca8.c) | `BTModeMgr_setDataPattern` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35ccc](0x35ccc.c) | `BTModeMgr_setTxPackageType` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35cf0](0x35cf0.c) | `BTModeMgr_reset` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35d14](0x35d14.c) | `BTModeMgr_vcoInit` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35d38](0x35d38.c) | `BTModeMgr_vcoSwitchHop` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35d5c](0x35d5c.c) | `BTModeMgr_setTxPowerLeavel` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35d80](0x35d80.c) | `BTModeMgr_pcInit` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35da4](0x35da4.c) | `BTModeMgr_outTest` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35dc8](0x35dc8.c) | `BTModeMgr_setPowerLevel` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35dec](0x35dec.c) | `BTModeMgr_micLoopback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35e10](0x35e10.c) | `BTSrv_getLocalOobData` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35e34](0x35e34.c) | `BTSrv_GetPhoneCurrentTime` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35e58](0x35e58.c) | `BTSrv_GetPhoneRssiValue` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x35e7c](0x35e7c.c) | `FUN_00035e7c` | 功能未能确认；可见对 select、read 的调用。 | 待确认 | — |
-| [0x35f24](0x35f24.c) | `bt_serial_write` | 功能未能确认；可见对 strlen、write 的调用。 | 待确认 | — |
+| [0x350a4](0x350a4.c) | `BTSrv_getLocalPin` | 读取本地配对 PIN 码（数据库偏移 0x62 的字符串）到调用方缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x350f8](0x350f8.c) | `BTSrv_getDiscoverableTimeout` | 返回可发现超时时间固定值 120 秒。 | 已确认（静态）、重点复核 | — |
+| [0x35120](0x35120.c) | `BTSrv_setDiscoverableTimeout` | 设置可发现超时的接口占位实现，仅记录参数日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35144](0x35144.c) | `BTSrv_isScoAudioOn` | 查询 SCO 音频是否已开启并输出布尔值。 | 已确认（静态）、重点复核 | — |
+| [0x35178](0x35178.c) | `BTSrv_isA2dpInOn` | 查询 A2DP 接收（sink）状态是否为 5，输出布尔值。 | 已确认（静态）、重点复核 | — |
+| [0x351b0](0x351b0.c) | `BTSrv_isA2dpOutOn` | 查询 A2DP 发送（source）是否开启，当前固定输出 0。 | 已确认（静态）、重点复核 | — |
+| [0x351d8](0x351d8.c) | `BTSrv_removeBond` | 通过 AT+PLIST 命令删除指定蓝牙地址的配对记录并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x35220](0x35220.c) | `BTSrv_setPinReply` | 向指定设备回复 PIN 码，发送 AT+PIN 命令并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x35268](0x35268.c) | `BTSrv_setPairingConfirmation` | 发送配对确认结果：把地址与 param\_2==1 的布尔值经 AT+CFM 发给蓝牙芯片。 | 已确认（静态）、重点复核 | — |
+| [0x352b8](0x352b8.c) | `BTSrv_setPairMode` | 设置配对模式的接口占位实现，仅打印日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x352dc](0x352dc.c) | `BTSrv_connect` | 按 profile 类型向指定地址发起连接：0/6 发 AT+HFPCONN、2 发 AT+A2DPCONN、3 发 AT+IAPCONN，类型 1 直接成功，未知类型返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x3538c](0x3538c.c) | `BTSrv_disconnect` | 断开指定设备的 profile 连接：按当前状态与类型发送 AT+HFPDISC/AT+A2DPDISC/AT+IAPDISC，HFP 与 A2DP 同时需要断开时改发 AT+DSCA。 | 已确认（静态）、重点复核 | — |
+| [0x35510](0x35510.c) | `BTSrv_getConnectionState` | 查询指定设备在指定 profile 下的连接状态，输出 2 表示已连接、1 表示连接中/活动、0 表示未连接。 | 已确认（静态）、重点复核 | — |
+| [0x35614](0x35614.c) | `BTSrv_setDenyConnection` | 设置拒绝指定地址连接的接口占位实现，仅打印日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35644](0x35644.c) | `BTSrv_clearDenyConnection` | 清除拒绝连接设置的接口占位实现，仅打印日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x3566c](0x3566c.c) | `BTSrv_userReset` | 用户复位：发送 AT+REBOOT 命令重启蓝牙芯片并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x356a0](0x356a0.c) | `BTSrv_factoryReset` | 恢复出厂设置：发送 AT+RESTORE 命令并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x356d4](0x356d4.c) | `BTSrv_setDutMode` | 设置 DUT 测试模式的接口占位实现，仅打印日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x356f8](0x356f8.c) | `BTSrv_setLocalUuid` | 设置本地 UUID 的接口：记录日志并对 UUID 数据做 hexdump，未写入状态。 | 已确认（静态）、重点复核 | — |
+| [0x35730](0x35730.c) | `BTSrv_getDeviceUuid` | 按蓝牙地址查询设备 UUID：已配对设备按 COD 位填充固定 16/32 字节 UUID，否则在 inquiry 发现表中定位并复制对应 UUID，未找到返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x35964](0x35964.c) | `BTSrv_getVersion` | 生成蓝牙版本字符串（"&lt;config2&gt;,V6.2.8"）并复制到调用方缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x359d4](0x359d4.c) | `BTSrv_regSdpRfcommUuid` | 注册 SDP RFCOMM UUID：把 UUID 转十六进制字符串后发送 AT+REGUUID=&lt;uuid&gt;,1 并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x35a30](0x35a30.c) | `BTSrv_unregSdpRfcommUuid` | 注销 SDP RFCOMM UUID：转十六进制字符串后发送 AT+REGUUID=&lt;uuid&gt;,0 并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x35a8c](0x35a8c.c) | `BTSrv_GattregGattUuid` | GATT 注册 UUID 的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35ab0](0x35ab0.c) | `BTSrv_GattunregGattUuid` | GATT 注销 UUID 的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35ad4](0x35ad4.c) | `BTSrv_GattaddPrimaryService` | GATT 添加 Primary Service 的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35af8](0x35af8.c) | `BTSrv_GattaddCharacService` | GATT 添加 Characteristic Service 的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35b1c](0x35b1c.c) | `BTSrv_GattaddDescripService` | GATT 添加 Descriptor Service 的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35b40](0x35b40.c) | `BTSrv_GattaddAllService` | GATT 添加全部服务的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35b64](0x35b64.c) | `BTSrv_GattWriteData` | GATT 写数据的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35b88](0x35b88.c) | `BTSrv_GattDisconnect` | GATT 断开连接的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35bac](0x35bac.c) | `BTSrv_GattSetEventMask` | 设置 GATT 事件掩码的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35bd0](0x35bd0.c) | `BTModeMgr_setHop` | 蓝牙模式管理跳频设置的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35bf4](0x35bf4.c) | `BTModeMgr_setEdrMode` | 蓝牙模式管理 EDR 模式设置的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35c18](0x35c18.c) | `BTModeMgr_setTransMode` | 蓝牙模式管理传输模式设置的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35c3c](0x35c3c.c) | `BTModeMgr_sendPackagedCmd` | 蓝牙模式管理下发打包命令的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35c60](0x35c60.c) | `BTModeMgr_txInit` | 蓝牙模式管理发送初始化的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35c84](0x35c84.c) | `BTModeMgr_rxInit` | 蓝牙模式管理接收初始化的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35ca8](0x35ca8.c) | `BTModeMgr_setDataPattern` | 蓝牙模式管理测试数据模式设置的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35ccc](0x35ccc.c) | `BTModeMgr_setTxPackageType` | 蓝牙模式管理发送包类型设置的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35cf0](0x35cf0.c) | `BTModeMgr_reset` | 蓝牙模式管理复位的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35d14](0x35d14.c) | `BTModeMgr_vcoInit` | 蓝牙模式管理 VCO 初始化的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35d38](0x35d38.c) | `BTModeMgr_vcoSwitchHop` | 蓝牙模式管理 VCO 跳频切换的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35d5c](0x35d5c.c) | `BTModeMgr_setTxPowerLeavel` | 蓝牙模式管理发射功率等级设置的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35d80](0x35d80.c) | `BTModeMgr_pcInit` | 蓝牙模式管理 PC 初始化的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35da4](0x35da4.c) | `BTModeMgr_outTest` | 蓝牙模式管理输出测试的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35dc8](0x35dc8.c) | `BTModeMgr_setPowerLevel` | 蓝牙模式管理功率等级设置的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35dec](0x35dec.c) | `BTModeMgr_micLoopback` | 蓝牙模式管理麦克风环回的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35e10](0x35e10.c) | `BTSrv_getLocalOobData` | 获取本地 OOB 配对数据的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35e34](0x35e34.c) | `BTSrv_GetPhoneCurrentTime` | 获取手机当前时间的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35e58](0x35e58.c) | `BTSrv_GetPhoneRssiValue` | 获取手机 RSSI 值的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x35e7c](0x35e7c.c) | `FUN_00035e7c` | 串口读循环：用 select 等待 DAT\_000d7630 描述符可读后 read 0x800 字节并丢弃，持续排空串口接收数据。 | 已确认（静态）、重点复核 | — |
+| [0x35f24](0x35f24.c) | `bt_serial_write` | 向串口描述符 DAT\_000d7630 写入 C 字符串；串口未打开返回 -2，写入长度不符时记录错误。 | 已确认（静态）、重点复核 | — |
 | [0x35f74](0x35f74.c) | `send_at_cmd` | 发送 at\_cmd。 | 已注释 | — |
-| [0x36020](0x36020.c) | `bt_serial_close` | 功能未能确认；可见对 close 的调用。 | 待确认 | — |
-| [0x36040](0x36040.c) | `bt_serial_open` | 功能未能确认；可见对 open、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x36230](0x36230.c) | `BTHidMgr_regDesc` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36254](0x36254.c) | `BTHidMgr_unregDesc` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36278](0x36278.c) | `BTHidMgr_regHidDataCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x3629c](0x3629c.c) | `BTHidMgr_unregHidDataCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x362c0](0x362c0.c) | `BTHidMgr_sendHidData` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36400](0x36400.c) | `BTPhoneMgr_BTPhone_regPhoneCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36468](0x36468.c) | `BTPhoneMgr_BTPhone_regPhoneDataCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x364d0](0x364d0.c) | `BTPhoneMgr_BTPhone_unregPhoneCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36538](0x36538.c) | `BTPhoneMgr_BTPhone_unregPhoneDataCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x365a0](0x365a0.c) | `BTPhoneMgr_dumpPhone` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x365c4](0x365c4.c) | `BTPhoneMgr_isCallProgressing` | 功能未能确认；可见对 bw\_debug、hfp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x365fc](0x365fc.c) | `BTPhoneMgr_isPhonebookDownloading` | 功能未能确认；可见对 pbapc\_is\_phonebook\_downloading、bw\_debug 的调用。 | 待确认 | — |
-| [0x3662c](0x3662c.c) | `BTPhoneMgr_isHistoryDownloading` | 功能未能确认；可见对 pbapc\_is\_callhistory\_downloading、bw\_debug 的调用。 | 待确认 | — |
-| [0x3665c](0x3665c.c) | `BTPhoneMgr_getIncomingCallPhone` | 功能未能确认；可见对 bw\_debug、hfp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x366a8](0x366a8.c) | `BTPhoneMgr_getOutgoingCallPhone` | 功能未能确认；可见对 bw\_debug、hfp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x366f4](0x366f4.c) | `BTPhoneMgr_getProgressCallPhone` | 功能未能确认；可见对 bw\_debug、hfp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x36740](0x36740.c) | `BTPhoneMgr_getIncomingCallNum` | 功能未能确认；可见对 bw\_debug、hfp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x36798](0x36798.c) | `BTPhoneMgr_getOutgoingCallNum` | 功能未能确认；可见对 bw\_debug、hfp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x367f0](0x367f0.c) | `BTPhoneMgr_BTPhone_getScoSamplingRate` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x3681c](0x3681c.c) | `BTPhoneMgr_BTPhone_getVRStatus` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36848](0x36848.c) | `BTPhoneMgr_BTPhone_dial` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x36884](0x36884.c) | `BTPhoneMgr_BTPhone_PressDtmf` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x368c4](0x368c4.c) | `BTPhoneMgr_BTPhone_acceptCall` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x368f8](0x368f8.c) | `BTPhoneMgr_BTPhone_rejectCall` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x3692c](0x3692c.c) | `BTPhoneMgr_BTPhone_hangupCall` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x36960](0x36960.c) | `BTPhoneMgr_BTPhone_holdCall` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x36998](0x36998.c) | `BTPhoneMgr_BTPhone_activateVoiceRecognition` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x369d0](0x369d0.c) | `BTPhoneMgr_BTPhone_deactivateVoiceRecognition` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x36a08](0x36a08.c) | `BTPhoneMgr_BTPhone_toggleHandsfree` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x36a40](0x36a40.c) | `BTPhoneMgr_allowHfpAudio` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x36a78](0x36a78.c) | `BTPhoneMgr_disallowHfpAudio` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x36ab0](0x36ab0.c) | `BTPhoneMgr_BTPhone_getProgressingCall` | 功能未能确认；可见对 bw\_debug、hfp\_sink\_get\_clcc\_info 的调用。 | 待确认 | — |
-| [0x36abc](0x36abc.c) | `BTPhoneMgr_BTPhone_getHoldCall` | 功能未能确认；可见对 bw\_debug、hfp\_sink\_get\_clcc\_info 的调用。 | 待确认 | — |
-| [0x36ac8](0x36ac8.c) | `BTPhoneMgr_BTPhone_getIncomingCall` | 功能未能确认；可见对 bw\_debug、hfp\_sink\_get\_clcc\_info 的调用。 | 待确认 | — |
-| [0x36ad4](0x36ad4.c) | `BTPhoneMgr_BTPhone_getOutgoingCall` | 功能未能确认；可见对 bw\_debug、hfp\_sink\_get\_clcc\_info 的调用。 | 待确认 | — |
-| [0x36ae0](0x36ae0.c) | `BTPhoneMgr_muteMic` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x36b20](0x36b20.c) | `BTPhoneMgr_isMicMute` | 功能未能确认；可见对 hfp\_sink\_mic\_is\_muted、bw\_debug 的调用。 | 待确认 | — |
-| [0x36b50](0x36b50.c) | `BTPhoneMgr_setRingtonePath` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36b74](0x36b74.c) | `BTPhoneMgr_clearRingtone` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36b98](0x36b98.c) | `BTPhoneMgr_setPlayRingtoneMode` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36bbc](0x36bbc.c) | `BTPhoneMgr_setSpkVol` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x36c18](0x36c18.c) | `BTPhoneMgr_getPhoneLocalNumber` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36c3c](0x36c3c.c) | `BTPhoneMgr_SendATCmd_ClCC` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36c60](0x36c60.c) | `BTPhoneMgr_SendATCmd_ATA` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36c84](0x36c84.c) | `BTPhoneMgr_SendATCmd_CHUP` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36ca8](0x36ca8.c) | `BTPhoneMgr_SendATCmd_CHLD` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36ccc](0x36ccc.c) | `BTPhoneMgr_SendATCmd_ATD` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36cf0](0x36cf0.c) | `BTPhoneMgr_SendATCmd_BLDN` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36d14](0x36d14.c) | `BTPhoneMgr_SendATCmd_VTS` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36d38](0x36d38.c) | `BTPhoneMgr_SendATCmd_BVRA` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36d5c](0x36d5c.c) | `BTPhoneMgr_BTPhone_AG_connectHF` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36d80](0x36d80.c) | `BTPhoneMgr_BTPhone_AG_disconnectHF` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36da4](0x36da4.c) | `BTPhoneMgr_BTPhone_AG_setupScoConnection` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36dc8](0x36dc8.c) | `BTPhoneMgr_BTPhone_AG_releaseScoConnection` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36dec](0x36dec.c) | `BTPhoneMgr_BTPhonebook_regPhonebookCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36e54](0x36e54.c) | `BTPhoneMgr_BTPhonebook_unregPhonebookCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x36ebc](0x36ebc.c) | `BTPhoneMgr_BTPhonebook_loadHistoryLogData` | 功能未能确认；可见对 bd\_addr\_reverse\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x36f7c](0x36f7c.c) | `BTPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x36fbc](0x36fbc.c) | `BTPhoneMgr_BTPhonebook_cancelReloadPhonebook` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x36ff0](0x36ff0.c) | `BTPhoneMgr_BTPhonebook_PullVcardList` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37014](0x37014.c) | `BTPhoneMgr_pbap_test_init` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37038](0x37038.c) | `BTPhoneMgr_pbap_test_deinit` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x3705c](0x3705c.c) | `BTPhoneMgr_pbap_test_connect` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37080](0x37080.c) | `BTPhoneMgr_pbap_test_disconnect` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x370a4](0x370a4.c) | `BTPhoneMgr_pbap_test_getPhoneBook` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x370c8](0x370c8.c) | `BTPhoneMgr_pbap_test_setFeature` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x370ec](0x370ec.c) | `BTRfcommMgr_regRfcommCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37124](0x37124.c) | `BTRfcommMgr_unregRfcommCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37160](0x37160.c) | `BTRfcommMgr_regService` | 功能未能确认；可见对 bw\_debug、hexdump 的调用。 | 待确认 | — |
-| [0x37194](0x37194.c) | `BTRfcommMgr_unregService` | 功能未能确认；可见对 bw\_debug、hexdump 的调用。 | 待确认 | — |
-| [0x371c8](0x371c8.c) | `BTRfcommMgr_sendData` | 功能未能确认；可见对 bw\_debug、get\_fifo\_instance 的调用。 | 待确认 | — |
-| [0x372b0](0x372b0.c) | `BTRfcommMgr_connect` | 功能未能确认；可见对 bw\_debug、hexdump 的调用。 | 待确认 | — |
-| [0x37334](0x37334.c) | `BTRfcommMgr_disconnect` | 功能未能确认；可见对 bw\_debug、hfp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x373e4](0x373e4.c) | `BTRfcommMgr_connectService` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37408](0x37408.c) | `BTRfcommMgr_disconnectService` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x3742c](0x3742c.c) | `BTAudioMgr_regAudioCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37480](0x37480.c) | `BTAudioMgr_unregAudioCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x374b4](0x374b4.c) | `BTAudioMgr_enableA2DPFeature` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x374d8](0x374d8.c) | `BTAudioMgr_allowAudioIn` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x3751c](0x3751c.c) | `BTAudioMgr_disallowAudioIn` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x37560](0x37560.c) | `BTAudioMgr_getAudioStatus` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x37594](0x37594.c) | `BTAudioMgr_isDeviceAudioOccupied` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x375c8](0x375c8.c) | `BTAudioMgr_getA2dpSampleRate` | 功能未能确认；可见对 bw\_debug、a2dp\_sink\_get\_samplerate 的调用。 | 待确认 | — |
-| [0x37614](0x37614.c) | `BTAudioMgr_isAvrcp14BrowsingChanelSupported` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x3763c](0x3763c.c) | `BTAudioMgr_getAvrcpVersion` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37668](0x37668.c) | `BTAudioMgr_listPlayerSettingValidValues` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x3768c](0x3768c.c) | `BTAudioMgr_SetAVRCPCoverPath` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x376b0](0x376b0.c) | `BTAudioMgr_enableAudioCodecAAC` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x376d4](0x376d4.c) | `BTAudioMgr_SendCmd_sendAvrcpPassThroughCommand` | 功能未能确认；可见对 bw\_debug、hid\_kbd\_get\_state 的调用。 | 待确认 | — |
-| [0x3785c](0x3785c.c) | `BTAudioMgr_SendCmd_getAvrcpPlayStatus` | 功能未能确认；可见对 avrcp\_ct\_get\_playback\_state、bw\_debug 的调用。 | 待确认 | — |
-| [0x37884](0x37884.c) | `BTAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x378a8](0x378a8.c) | `BTAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x378cc](0x378cc.c) | `BTAudioMgr_SendCmd_getAvrcpMusicInfo` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x37900](0x37900.c) | `BTAudioMgr_SendCmd_doNextGroup` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37924](0x37924.c) | `BTAudioMgr_SendCmd_doPreviousGroup` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37948](0x37948.c) | `BTAudioMgr_SendCmd_getPlayerInfo` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x3796c](0x3796c.c) | `BTAudioMgr_SendCmd_setCurrentPlayer` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37990](0x37990.c) | `BTAudioMgr_SendCmd_doFolderUp` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x379b4](0x379b4.c) | `BTAudioMgr_SendCmd_doFolderDown` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x379d8](0x379d8.c) | `BTAudioMgr_SendCmd_getFolderInfo` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x379fc](0x379fc.c) | `BTAudioMgr_SendCmd_doPlayMedia` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37a20](0x37a20.c) | `BTAudioMgr_SendCmd_doAddMediaToNowPlayingList` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37a44](0x37a44.c) | `BTAudioMgr_SendCmd_doSearchSong` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37a68](0x37a68.c) | `BTAudioMgr_SendCmd_getNowPlayingInfo` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37a8c](0x37a8c.c) | `BTAudioMgr_SendCmd_setAbsoluteVolume` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37ab0](0x37ab0.c) | `BTAudioMgr_SendRsp_notifyAbsoluteVolumeChanged` | 功能未能确认；可见对 bw\_debug、hid\_kbd\_get\_state 的调用。 | 待确认 | — |
-| [0x37b44](0x37b44.c) | `BtExtra_SetAudioOutputSource` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37b68](0x37b68.c) | `BTAudioMgr_AvdtpOutput` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37b8c](0x37b8c.c) | `BTAudioMgr_ServiceSearch` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37bb0](0x37bb0.c) | `BTSppMgr_regSppCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37be8](0x37be8.c) | `BTSppMgr_unregSppCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37c24](0x37c24.c) | `BTSppMgr_sendData` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37c48](0x37c48.c) | `BleMgr_regScanCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37c80](0x37c80.c) | `BleMgr_unregScanCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37cbc](0x37cbc.c) | `BleStartScan` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x37d10](0x37d10.c) | `BleStopScan` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x37d48](0x37d48.c) | `BleGattMgr_regGattCallback` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37d80](0x37d80.c) | `BleGattMgr_regGattUuid` | 功能未能确认；可见对 hex2str、bw\_debug 的调用。 | 待确认 | — |
-| [0x37e00](0x37e00.c) | `BleGattMgr_unregGattUuid` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x37e24](0x37e24.c) | `BleGattMgr_StartDiscovery` | 功能未能确认；可见对 bw\_debug、app\_get\_state 的调用。 | 待确认 | — |
-| [0x37ebc](0x37ebc.c) | `BleGattMgr_CancelDiscovery` | 功能未能确认；可见对 bw\_debug、app\_get\_state 的调用。 | 待确认 | — |
-| [0x37f34](0x37f34.c) | `BleGattMgr_Connect` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x37f88](0x37f88.c) | `BleGattMgr_Disconnect` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x37fd0](0x37fd0.c) | `BleGattMgr_getConnectionState` | 功能未能确认；可见对 le\_central\_get\_state、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x38024](0x38024.c) | `BleGattMgr_WriteData` | 功能未能确认；可见对 bw\_debug、get\_fifo\_instance 的调用。 | 待确认 | — |
-| [0x38174](0x38174.c) | `BleGattMgr_addPrimaryService` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x381cc](0x381cc.c) | `BleGattMgr_addCharacService` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x38254](0x38254.c) | `BleGattMgr_addDescripService` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x382dc](0x382dc.c) | `BleGattMgr_addAllService` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x38300](0x38300.c) | `BleGattMgr_SetEventMask` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x3832c](0x3832c.c) | `BleGattMgr_SetAdvertiseData` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x38350](0x38350.c) | `BleGattMgr_SetAdvertiseParam` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x38374](0x38374.c) | `BleGattMgr_SetAdvertiseStart` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x38398](0x38398.c) | `BleGattMgr_SetAdvertiseStop` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x383bc](0x383bc.c) | `BleGattMgr_server_send_response` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
+| [0x36020](0x36020.c) | `bt_serial_close` | 关闭已打开的蓝牙串口描述符并复位为 -1。 | 已确认（静态）、重点复核 | — |
+| [0x36040](0x36040.c) | `bt_serial_open` | 打开蓝牙串口设备并配置 raw 模式与波特率，随后启动串口读线程持续排空接收数据。 | 已确认（静态）、重点复核 | — |
+| [0x36230](0x36230.c) | `BTHidMgr_regDesc` | HID Manager 注册 HID 描述符的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36254](0x36254.c) | `BTHidMgr_unregDesc` | HID Manager 注销 HID 描述符的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36278](0x36278.c) | `BTHidMgr_regHidDataCallback` | HID Manager 注册 HID 数据回调的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x3629c](0x3629c.c) | `BTHidMgr_unregHidDataCallback` | HID Manager 注销 HID 数据回调的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x362c0](0x362c0.c) | `BTHidMgr_sendHidData` | HID Manager 发送 HID 数据的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36400](0x36400.c) | `BTPhoneMgr_BTPhone_regPhoneCallback` | 注册电话管理回调：参数非空时保存到全局 mBTPhoneCBK，否则仅记录 null。 | 已确认（静态）、重点复核 | — |
+| [0x36468](0x36468.c) | `BTPhoneMgr_BTPhone_regPhoneDataCallback` | 注册电话数据回调：参数非空时保存到全局 mBTPhoneDataCBK，否则仅记录 null。 | 已确认（静态）、重点复核 | — |
+| [0x364d0](0x364d0.c) | `BTPhoneMgr_BTPhone_unregPhoneCallback` | 注销电话管理回调：参数非空时把 mBTPhoneCBK 清零，否则仅记录 null。 | 已确认（静态）、重点复核 | — |
+| [0x36538](0x36538.c) | `BTPhoneMgr_BTPhone_unregPhoneDataCallback` | 注销电话数据回调：参数非空时把 mBTPhoneDataCBK 清零，否则仅记录 null。 | 已确认（静态）、重点复核 | — |
+| [0x365a0](0x365a0.c) | `BTPhoneMgr_dumpPhone` | 电话管理状态打印的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x365c4](0x365c4.c) | `BTPhoneMgr_isCallProgressing` | 查询当前 HFP 通话是否处于进行中，并将布尔结果写入输出参数。 | 已确认（静态）、重点复核 | — |
+| [0x365fc](0x365fc.c) | `BTPhoneMgr_isPhonebookDownloading` | 查询电话本是否正在下载，并将布尔结果写入输出参数。 | 已确认（静态）、重点复核 | — |
+| [0x3662c](0x3662c.c) | `BTPhoneMgr_isHistoryDownloading` | 查询通话记录是否正在下载，并将布尔结果写入输出参数。 | 已确认（静态）、重点复核 | — |
+| [0x3665c](0x3665c.c) | `BTPhoneMgr_getIncomingCallPhone` | 获取来电号码：仅当 HFP 状态为 5 时读取当前连接设备信息并填充输出，否则返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x366a8](0x366a8.c) | `BTPhoneMgr_getOutgoingCallPhone` | 获取去电号码：仅当 HFP 状态为 4 时读取当前连接设备信息并填充输出，否则返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x366f4](0x366f4.c) | `BTPhoneMgr_getProgressCallPhone` | 获取通话中号码：仅当 HFP 状态为 6 时读取当前连接设备信息并填充输出，否则返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x36740](0x36740.c) | `BTPhoneMgr_getIncomingCallNum` | 获取来电的 CLCC 号码字符串：状态为 5 且号码非空时按缓冲长度截断复制并补 NUL。 | 已确认（静态）、重点复核 | — |
+| [0x36798](0x36798.c) | `BTPhoneMgr_getOutgoingCallNum` | 获取去电的 CLCC 号码字符串：状态为 4 且号码非空时按缓冲长度截断复制并补 NUL。 | 已确认（静态）、重点复核 | — |
+| [0x367f0](0x367f0.c) | `BTPhoneMgr_BTPhone_getScoSamplingRate` | 获取 SCO 采样率：向输出参数写入固定值 0x4001。 | 已确认（静态）、重点复核 | — |
+| [0x3681c](0x3681c.c) | `BTPhoneMgr_BTPhone_getVRStatus` | 获取语音识别状态：向输出参数写入固定值 0x2002。 | 已确认（静态）、重点复核 | — |
+| [0x36848](0x36848.c) | `BTPhoneMgr_BTPhone_dial` | 通过 AT 命令 AT+HFPDIAL=&lt;号码&gt; 发起蓝牙 HFP 拨号并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x36884](0x36884.c) | `BTPhoneMgr_BTPhone_PressDtmf` | 通过 AT 命令 AT+HFPDTMF=&lt;字符&gt; 发送 DTMF 按键并返回命令结果标志。 | 已确认（静态）、重点复核 | — |
+| [0x368c4](0x368c4.c) | `BTPhoneMgr_BTPhone_acceptCall` | 通过 AT+HFPSW 应答来电（HFP 接听）并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x368f8](0x368f8.c) | `BTPhoneMgr_BTPhone_rejectCall` | 通过 AT+HFPCHUP 拒接来电并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x3692c](0x3692c.c) | `BTPhoneMgr_BTPhone_hangupCall` | 通过 AT+HFPCHUP 挂断当前通话并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x36960](0x36960.c) | `BTPhoneMgr_BTPhone_holdCall` | 通过 AT+HFPMCAL=2 保持当前通话并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x36998](0x36998.c) | `BTPhoneMgr_BTPhone_activateVoiceRecognition` | 通过 AT+HFPVR=1 激活语音识别并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x369d0](0x369d0.c) | `BTPhoneMgr_BTPhone_deactivateVoiceRecognition` | 通过 AT+HFPVR=0 关闭语音识别并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x36a08](0x36a08.c) | `BTPhoneMgr_BTPhone_toggleHandsfree` | 通过 AT+HFPADTS 翻转免提音频开关并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x36a40](0x36a40.c) | `BTPhoneMgr_allowHfpAudio` | 通过 AT+HFPMUTE=0 允许 HFP 音频（取消静音）并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x36a78](0x36a78.c) | `BTPhoneMgr_disallowHfpAudio` | 通过 AT+HFPMUTE=1 禁止 HFP 音频（静音）并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x36ab0](0x36ab0.c) | `BTPhoneMgr_BTPhone_getProgressingCall` | 遍历 HFP 的 CLCC 呼叫列表，查找状态为 active/hold/incoming/outgoing 的呼叫并将类型、方向、角色、号码、索引填充到输出结构。 | 已确认（静态）、重点复核 | — |
+| [0x36abc](0x36abc.c) | `BTPhoneMgr_BTPhone_getHoldCall` | 获取保持状态呼叫：遍历 HFP CLCC 列表查找状态为 hold 的呼叫并填充类型、方向、角色、号码和索引。 | 已确认（静态）、重点复核 | — |
+| [0x36ac8](0x36ac8.c) | `BTPhoneMgr_BTPhone_getIncomingCall` | 获取来电呼叫：遍历 HFP CLCC 列表查找状态为 incoming 的呼叫并填充呼叫信息输出结构。 | 已确认（静态）、重点复核 | — |
+| [0x36ad4](0x36ad4.c) | `BTPhoneMgr_BTPhone_getOutgoingCall` | 获取去电呼叫：遍历 HFP CLCC 列表查找状态为 outgoing 的呼叫并填充呼叫信息输出结构。 | 已确认（静态）、重点复核 | — |
+| [0x36ae0](0x36ae0.c) | `BTPhoneMgr_muteMic` | 发送 AT+MICMUTE=&lt;0/1&gt; 控制麦克风静音并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x36b20](0x36b20.c) | `BTPhoneMgr_isMicMute` | 查询麦克风是否处于静音状态，并将布尔结果写入输出参数。 | 已确认（静态）、重点复核 | — |
+| [0x36b50](0x36b50.c) | `BTPhoneMgr_setRingtonePath` | 设置铃声路径的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36b74](0x36b74.c) | `BTPhoneMgr_clearRingtone` | 清除铃声的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36b98](0x36b98.c) | `BTPhoneMgr_setPlayRingtoneMode` | 设置铃声播放模式的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36bbc](0x36bbc.c) | `BTPhoneMgr_setSpkVol` | 设置扬声器音量：音量为 0 时通过 AT+HIDCMD=00EA，否则发 AT+HIDCMD=00E9，并返回命令结果非零标志。 | 已确认（静态）、重点复核 | — |
+| [0x36c18](0x36c18.c) | `BTPhoneMgr_getPhoneLocalNumber` | 获取本机号码接口的占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36c3c](0x36c3c.c) | `BTPhoneMgr_SendATCmd_ClCC` | 发送 HFP CLCC 查询 AT 命令的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36c60](0x36c60.c) | `BTPhoneMgr_SendATCmd_ATA` | 发送 HFP ATA 接听 AT 命令的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36c84](0x36c84.c) | `BTPhoneMgr_SendATCmd_CHUP` | 发送 HFP CHUP 挂断 AT 命令的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36ca8](0x36ca8.c) | `BTPhoneMgr_SendATCmd_CHLD` | 发送 HFP CHLD 呼叫转移 AT 命令的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36ccc](0x36ccc.c) | `BTPhoneMgr_SendATCmd_ATD` | 发送 ATD 拨号 AT 命令的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36cf0](0x36cf0.c) | `BTPhoneMgr_SendATCmd_BLDN` | 发送 BLDN 重拨 AT 命令的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36d14](0x36d14.c) | `BTPhoneMgr_SendATCmd_VTS` | 发送 VTS DTMF AT 命令的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36d38](0x36d38.c) | `BTPhoneMgr_SendATCmd_BVRA` | 发送 BVRA 语音识别 AT 命令的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36d5c](0x36d5c.c) | `BTPhoneMgr_BTPhone_AG_connectHF` | AG 连接 HF 的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36d80](0x36d80.c) | `BTPhoneMgr_BTPhone_AG_disconnectHF` | AG 断开 HF 的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36da4](0x36da4.c) | `BTPhoneMgr_BTPhone_AG_setupScoConnection` | AG 建立 SCO 连接的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36dc8](0x36dc8.c) | `BTPhoneMgr_BTPhone_AG_releaseScoConnection` | AG 释放 SCO 连接的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x36dec](0x36dec.c) | `BTPhoneMgr_BTPhonebook_regPhonebookCallback` | 注册电话本回调：参数非空时保存到全局 mBTPhonebookCBK，否则仅记录 null。 | 已确认（静态）、重点复核 | — |
+| [0x36e54](0x36e54.c) | `BTPhoneMgr_BTPhonebook_unregPhonebookCallback` | 注销电话本回调：参数非空时把 mBTPhonebookCBK 清零，否则仅记录 null。 | 已确认（静态）、重点复核 | — |
+| [0x36ebc](0x36ebc.c) | `BTPhoneMgr_BTPhonebook_loadHistoryLogData` | 按类型与记录区间分配通话记录缓冲（每记录 0x144 字节）并发送 AT+PBDOWN=&lt;类型+1&gt;,&lt;条数&gt; 请求下载历史记录。 | 已确认（静态）、重点复核 | — |
+| [0x36f7c](0x36f7c.c) | `BTPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly` | 直接重新下载电话本并固定条数上限 500：发送 AT+PBDOWN=&lt;0/1&gt;,500 并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x36fbc](0x36fbc.c) | `BTPhoneMgr_BTPhonebook_cancelReloadPhonebook` | 取消正在进行的电话本下载：发送 AT+PBDISC 并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x36ff0](0x36ff0.c) | `BTPhoneMgr_BTPhonebook_PullVcardList` | 拉取 vCard 列表的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x37014](0x37014.c) | `BTPhoneMgr_pbap_test_init` | PBAP 测试初始化的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x37038](0x37038.c) | `BTPhoneMgr_pbap_test_deinit` | PBAP 测试去初始化的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x3705c](0x3705c.c) | `BTPhoneMgr_pbap_test_connect` | PBAP 测试连接的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x37080](0x37080.c) | `BTPhoneMgr_pbap_test_disconnect` | PBAP 测试断开的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x370a4](0x370a4.c) | `BTPhoneMgr_pbap_test_getPhoneBook` | PBAP 测试获取电话本的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x370c8](0x370c8.c) | `BTPhoneMgr_pbap_test_setFeature` | PBAP 测试设置特性的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x370ec](0x370ec.c) | `BTRfcommMgr_regRfcommCallback` | 注册 RFCOMM 回调：参数非空时保存到全局 mBTRfcommCbk。 | 已确认（静态）、重点复核 | — |
+| [0x37124](0x37124.c) | `BTRfcommMgr_unregRfcommCallback` | 注销 RFCOMM 回调：参数非空时把 mBTRfcommCbk 清零。 | 已确认（静态）、重点复核 | — |
+| [0x37160](0x37160.c) | `BTRfcommMgr_regService` | 注册 RFCOMM 服务：打印日志并十六进制转储服务结构体（长度取结构偏移 0x10 的 ushort 字段）。 | 已确认（静态）、重点复核 | — |
+| [0x37194](0x37194.c) | `BTRfcommMgr_unregService` | 注销 RFCOMM 服务：打印日志并十六进制转储服务结构体（长度取结构偏移 0x10 的 ushort 字段）。 | 已确认（静态）、重点复核 | — |
+| [0x371c8](0x371c8.c) | `BTRfcommMgr_sendData` | 按 IAP/AAP 状态位选择 FIFO 通道（0xe/0x10）写入待发数据并发送 AT+IAPSEND 或 AT+AAPSEND，容量不足或状态无效时返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x372b0](0x372b0.c) | `BTRfcommMgr_connect` | 校验 16 字节 UUID 后建立 RFCOMM/IAP 连接：匹配 IAP UUID 时发送 AT+IAPCONN=&lt;地址&gt;，与已连接 UUID 相同直接返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x37334](0x37334.c) | `BTRfcommMgr_disconnect` | 依据 HFP/A2DP 连接状态与 IAP/AAP 标志位发送对应 RFCOMM 断开命令（AT+DSCA/IAPDISC/AAPDISC）。 | 已确认（静态）、重点复核 | — |
+| [0x373e4](0x373e4.c) | `BTRfcommMgr_connectService` | 连接 RFCOMM 服务的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x37408](0x37408.c) | `BTRfcommMgr_disconnectService` | 断开 RFCOMM 服务的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x3742c](0x3742c.c) | `BTAudioMgr_regAudioCallback` | 注册蓝牙音频回调：把回调指针保存到全局 mBTAudioCbk 并记录地址日志。 | 已确认（静态）、重点复核 | — |
+| [0x37480](0x37480.c) | `BTAudioMgr_unregAudioCallback` | 注销蓝牙音频回调：打印日志并把 mBTAudioCbk 置空。 | 已确认（静态）、重点复核 | — |
+| [0x374b4](0x374b4.c) | `BTAudioMgr_enableA2DPFeature` | 启用 A2DP 特性的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x374d8](0x374d8.c) | `BTAudioMgr_allowAudioIn` | 允许音频输入：置音频占用标志 DAT\_000fc5dc=1 并发送 AT+A2DPMUTE=0。 | 已确认（静态）、重点复核 | — |
+| [0x3751c](0x3751c.c) | `BTAudioMgr_disallowAudioIn` | 禁止音频输入：清音频占用标志 DAT\_000fc5dc=0 并发送 AT+A2DPMUTE=1。 | 已确认（静态）、重点复核 | — |
+| [0x37560](0x37560.c) | `BTAudioMgr_getAudioStatus` | 查询音频播放状态：把地址转字符串写日志并读取 AVRCP 播放状态写入输出参数。 | 已确认（静态）、重点复核 | — |
+| [0x37594](0x37594.c) | `BTAudioMgr_isDeviceAudioOccupied` | 查询设备音频是否被占用：输出全局标志 DAT\_000fc5dc 的值。 | 已确认（静态）、重点复核 | — |
+| [0x375c8](0x375c8.c) | `BTAudioMgr_getA2dpSampleRate` | 获取 A2DP 采样率编码：44100Hz 返回 2、48000Hz 返回 3、其他返回 0xff。 | 已确认（静态）、重点复核 | — |
+| [0x37614](0x37614.c) | `BTAudioMgr_isAvrcp14BrowsingChanelSupported` | 查询是否支持 AVRCP 1.4 浏览通道：固定输出 0（不支持）。 | 已确认（静态）、重点复核 | — |
+| [0x3763c](0x3763c.c) | `BTAudioMgr_getAvrcpVersion` | 获取 AVRCP 版本号：向输出参数写入 0x104（1.4）。 | 已确认（静态）、重点复核 | — |
+| [0x37668](0x37668.c) | `BTAudioMgr_listPlayerSettingValidValues` | 列出播放器设置有效值的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x3768c](0x3768c.c) | `BTAudioMgr_SetAVRCPCoverPath` | 设置 AVRCP 封面路径的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x376b0](0x376b0.c) | `BTAudioMgr_enableAudioCodecAAC` | 启用 AAC 音频编解码的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x376d4](0x376d4.c) | `BTAudioMgr_SendCmd_sendAvrcpPassThroughCommand` | 发送 AVRCP 透传命令：仅处理按下状态（param\_3==0）的播放/停止/暂停/快进/快退键，优先走 HID 键盘命令，否则发送对应 AT+ 播放控制命令。 | 已确认（静态）、重点复核 | — |
+| [0x3785c](0x3785c.c) | `BTAudioMgr_SendCmd_getAvrcpPlayStatus` | 查询 AVRCP 播放状态并打印日志，固定返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x37884](0x37884.c) | `BTAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue` | 查询 AVRCP 播放器应用设置值的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x378a8](0x378a8.c) | `BTAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue` | 设置 AVRCP 播放器应用设置值的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x378cc](0x378cc.c) | `BTAudioMgr_SendCmd_getAvrcpMusicInfo` | 获取 AVRCP 音乐信息：发送 AT+TRACKINFO 并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x37900](0x37900.c) | `BTAudioMgr_SendCmd_doNextGroup` | 切换到下一分组的接口占位实现，仅打印 \[IF\] 日志并返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x37924](0x37924.c) | `BTAudioMgr_SendCmd_doPreviousGroup` | 切换到上一分组的接口占位实现，仅打印 \[IF\] 日志并返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x37948](0x37948.c) | `BTAudioMgr_SendCmd_getPlayerInfo` | 获取播放器信息的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x3796c](0x3796c.c) | `BTAudioMgr_SendCmd_setCurrentPlayer` | 设置当前播放器的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x37990](0x37990.c) | `BTAudioMgr_SendCmd_doFolderUp` | 返回上级文件夹的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x379b4](0x379b4.c) | `BTAudioMgr_SendCmd_doFolderDown` | 进入下级文件夹的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x379d8](0x379d8.c) | `BTAudioMgr_SendCmd_getFolderInfo` | 获取文件夹信息的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x379fc](0x379fc.c) | `BTAudioMgr_SendCmd_doPlayMedia` | 播放媒体的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x37a20](0x37a20.c) | `BTAudioMgr_SendCmd_doAddMediaToNowPlayingList` | 将媒体加入当前播放列表的接口占位实现，仅打印 \[IF\] 日志并返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x37a44](0x37a44.c) | `BTAudioMgr_SendCmd_doSearchSong` | 搜索歌曲的接口占位实现，仅打印 \[IF\] 日志并返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x37a68](0x37a68.c) | `BTAudioMgr_SendCmd_getNowPlayingInfo` | 获取当前播放信息的接口占位实现，仅打印 \[IF\] 日志并返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x37a8c](0x37a8c.c) | `BTAudioMgr_SendCmd_setAbsoluteVolume` | 设置绝对音量的接口占位实现：打印音量值日志后返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x37ab0](0x37ab0.c) | `BTAudioMgr_SendRsp_notifyAbsoluteVolumeChanged` | 发送绝对音量变化通知：按音量值正负选择 AT+VOLUP/VOLDOWN，HID 键盘模式时发送 AT+HIDCMD=00E9/00EA，固定返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x37b44](0x37b44.c) | `BtExtra_SetAudioOutputSource` | 设置蓝牙音频输出源的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x37b68](0x37b68.c) | `BTAudioMgr_AvdtpOutput` | AVDTP 输出接口的占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x37b8c](0x37b8c.c) | `BTAudioMgr_ServiceSearch` | 服务搜索接口的占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x37bb0](0x37bb0.c) | `BTSppMgr_regSppCallback` | 注册 SPP 回调：参数非空时保存到全局 mBTSppCbk。 | 已确认（静态）、重点复核 | — |
+| [0x37be8](0x37be8.c) | `BTSppMgr_unregSppCallback` | 注销 SPP 回调：参数非空时把 mBTSppCbk 清零。 | 已确认（静态）、重点复核 | — |
+| [0x37c24](0x37c24.c) | `BTSppMgr_sendData` | SPP 数据发送占位实现：仅打印 \[IF\] 数据长度日志并返回 0，未实际发送数据。 | 已确认（静态）、重点复核 | — |
+| [0x37c48](0x37c48.c) | `BleMgr_regScanCallback` | 注册 BLE 扫描回调：参数非空时保存到全局 mBleScanCbk。 | 已确认（静态）、重点复核 | — |
+| [0x37c80](0x37c80.c) | `BleMgr_unregScanCallback` | 注销 BLE 扫描回调：参数非空时清空全局回调（伪代码中写入 mBTSppCbk）。 | 已确认（静态）、重点复核 | — |
+| [0x37cbc](0x37cbc.c) | `BleStartScan` | 启动 BLE 扫描：参数为 0 时取默认值 100/50，发送 AT+SCAN=2,&lt;interval&gt;,&lt;window&gt; 并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x37d10](0x37d10.c) | `BleStopScan` | 停止 BLE 扫描：按 AT+SCAN 指令模板发送停止扫描命令并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x37d48](0x37d48.c) | `BleGattMgr_regGattCallback` | 注册 BLE GATT 回调：参数非空时保存到全局 mBTGattCbk。 | 已确认（静态）、重点复核 | — |
+| [0x37d80](0x37d80.c) | `BleGattMgr_regGattUuid` | 注册 BLE GATT UUID：把 UUID 字节打印并按 hex2str 转字符串后发送 AT+GATTUUID=&lt;uuidstr&gt;。 | 已确认（静态）、重点复核 | — |
+| [0x37e00](0x37e00.c) | `BleGattMgr_unregGattUuid` | 注销 GATT UUID 的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x37e24](0x37e24.c) | `BleGattMgr_StartDiscovery` | 启动 BLE GATT 发现：蓝牙未上电（app\_get\_state(1)==0）时记录待启动标志并返回，否则发送 AT+SCAN=2,100,50,&lt;param&gt;。 | 已确认（静态）、重点复核 | — |
+| [0x37ebc](0x37ebc.c) | `BleGattMgr_CancelDiscovery` | 取消 BLE GATT 发现：蓝牙未上电时置待停止标志并返回，否则发送 AT+SCAN 停止扫描命令。 | 已确认（静态）、重点复核 | — |
+| [0x37f34](0x37f34.c) | `BleGattMgr_Connect` | 建立 BLE GATT 连接：将目标蓝牙地址转字符串并发送 AT+LECONN=&lt;地址&gt;,0。 | 已确认（静态）、重点复核 | — |
+| [0x37f88](0x37f88.c) | `BleGattMgr_Disconnect` | 断开 BLE GATT 连接：记录地址与服务参数后发送 AT+LEDISC 并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x37fd0](0x37fd0.c) | `BleGattMgr_getConnectionState` | 获取 BLE GATT 连接状态：把 le\_central 状态映射为 0/1/2 写入输出参数并记录地址日志。 | 已确认（静态）、重点复核 | — |
+| [0x38024](0x38024.c) | `BleGattMgr_WriteData` | 向 BLE GATT 写数据：依据 APP 状态位走 FIFO(0x12)+AT+GATTSEND，或拼装 AT+LESEND=&lt;长度+2&gt;&lt;句柄&gt;&lt;hex数据&gt; 发送。 | 已确认（静态）、重点复核 | — |
+| [0x38174](0x38174.c) | `BleGattMgr_addPrimaryService` | 添加 BLE GATT Primary Service：记录 gattId 与 UUID 长度，十六进制打印 UUID 字节后返回 0（无实际注册动作）。 | 已确认（静态）、重点复核 | — |
+| [0x381cc](0x381cc.c) | `BleGattMgr_addCharacService` | 添加 BLE GATT Characteristic Service：记录 gattId/UUID 长度/属性，十六进制打印 UUID 与值字节后返回 0（仅日志占位）。 | 已确认（静态）、重点复核 | — |
+| [0x38254](0x38254.c) | `BleGattMgr_addDescripService` | 添加 BLE GATT Descriptor Service：记录 gattId/UUID 长度/属性，十六进制打印 UUID 与值字节后返回 0（仅日志占位）。 | 已确认（静态）、重点复核 | — |
+| [0x382dc](0x382dc.c) | `BleGattMgr_addAllService` | 添加全部 BLE 服务的接口占位实现：记录 gattId 日志后返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x38300](0x38300.c) | `BleGattMgr_SetEventMask` | 设置 BLE GATT 事件掩码的占位实现：记录 gattId 与掩码日志后返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x3832c](0x3832c.c) | `BleGattMgr_SetAdvertiseData` | 设置 BLE 广播数据的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x38350](0x38350.c) | `BleGattMgr_SetAdvertiseParam` | 设置 BLE 广播参数的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x38374](0x38374.c) | `BleGattMgr_SetAdvertiseStart` | 启动 BLE 广播的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x38398](0x38398.c) | `BleGattMgr_SetAdvertiseStop` | 停止 BLE 广播的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x383bc](0x383bc.c) | `BleGattMgr_server_send_response` | BLE GATT 服务端发送响应的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
 | [0x383e0](0x383e0.c) | `BleInit` | 将调用转交给 bw\_debug。 | 已注释 | — |
-| [0x383fc](0x383fc.c) | `BleDeinit` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x38420](0x38420.c) | `BleSetParam` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x38444](0x38444.c) | `BleGetAdvPower` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x38468](0x38468.c) | `process_data` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x3850c](0x3850c.c) | `BleStartAdv` | 功能未能确认；可见对 bw\_debug、process\_data 的调用。 | 待确认 | — |
-| [0x385c8](0x385c8.c) | `BleStartAdvEx` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x385ec](0x385ec.c) | `BleStopAdv` | 功能未能确认；可见对 bw\_debug、send\_at\_cmd 的调用。 | 待确认 | — |
-| [0x38748](0x38748.c) | `app_set_state` | 功能未能确认；可见对 app\_is\_profile\_enabled、app\_start\_watchdog 的调用。 | 待确认 | — |
-| [0x388a8](0x388a8.c) | `app_reset_state` | 功能未能确认；可见对 app\_is\_profile\_enabled、app\_stop\_watchdog 的调用。 | 待确认 | — |
-| [0x389c0](0x389c0.c) | `app_update_profile_state` | 功能未能确认；可见对 app\_get\_profile\_indicate\_id、AT\_INDICATE\_STAT 的调用。 | 待确认 | — |
+| [0x383fc](0x383fc.c) | `BleDeinit` | BLE 去初始化接口的占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x38420](0x38420.c) | `BleSetParam` | 设置 BLE 参数的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x38444](0x38444.c) | `BleGetAdvPower` | 获取 BLE 广播功率的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x38468](0x38468.c) | `process_data` | 解析 BLE 广播 TLV 数据：按记录长度与类型字段遍历，类型 9 复制设备名到 DAT\_000fc5f8，类型 0xff 复制厂商数据到 DAT\_000fc618。 | 已确认（静态）、重点复核 | — |
+| [0x3850c](0x3850c.c) | `BleStartAdv` | 启动 BLE 广播：先清空广播名称/厂商数据全局区并用 process\_data 解析传入数据，名称非空时发送 AT+LENAME=&lt;名称&gt;，随后将原始数据 hex 化发送 AT+ADVSTR=&lt;hex&gt;。 | 已确认（静态）、重点复核 | — |
+| [0x385c8](0x385c8.c) | `BleStartAdvEx` | 扩展启动 BLE 广播的接口占位实现，仅打印 \[IF\] 日志并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x385ec](0x385ec.c) | `BleStopAdv` | 停止 BLE 广播：发送 AT+ADVEN 指令并返回失败标志。 | 已确认（静态）、重点复核 | — |
+| [0x38748](0x38748.c) | `app_set_state` | 按位掩码启用 APP 状态：置位时执行上电/可发现/可连接/查询/LE 广播/LE 扫描等控制、启动看门狗并发送延迟消息及状态指示。 | 已确认（静态）、重点复核 | — |
+| [0x388a8](0x388a8.c) | `app_reset_state` | 按位掩码清除 APP 状态：逐位执行停止看门狗、断开/通知消息、HAL\_BTCHIP\_Enable 及关闭可发现/可连接/查询/LE 广播/LE 扫描控制并上报状态变化。 | 已确认（静态）、重点复核 | — |
+| [0x389c0](0x389c0.c) | `app_update_profile_state` | 更新配置文件状态并按当前 APP 位与消息队列情况联动启停状态（调用 app\_set\_state(0x8002/4) 或 app\_reset\_state(0x8002/4)），同时用 AT\_INDICATE\_STAT 上报。 | 已确认（静态）、重点复核 | — |
 | [0x38a7c](0x38a7c.c) | `app_get_state` | 返回表达式 param\_1 &amp; theAPP.\_4\_2\_ 的值。 | 已注释 | — |
 | [0x38a94](0x38a94.c) | `get_bt_nvm_database` | 将调用转交给 app\_get\_database，不传入参数。 | 已注释 | — |
-| [0x38a98](0x38a98.c) | `FUN_00038a98` | 功能未能确认；可见对 hfp\_sink\_evt\_callback、a2dp\_sink\_evt\_callback 的调用。 | 待确认 | — |
+| [0x38a98](0x38a98.c) | `FUN_00038a98` | Blueware HCI 事件分发主回调：按事件类型分派 HFP/A2DP/AVRCP/SPP/IAP/AAP/HID/PBAP 回调，并处理 HCI 状态变化、地址更新、ACL 连接、配对/加密、查询结果、PIN 码和测试结果等子事件。 | 已确认（静态）、重点复核 | — |
 | [0x392b0](0x392b0.c) | `start_main` | 启动 main。 | 已注释 | — |
 | [0x39328](0x39328.c) | `stop_main` | 停止 main。 | 已注释 | — |
-| [0x39354](0x39354.c) | `cmdPatternValid` | 功能未能确认。 | 待确认 | — |
-| [0x3938c](0x3938c.c) | `cmdGetParameterLen` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
-| [0x393b4](0x393b4.c) | `cmdGetSubParameter` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x39354](0x39354.c) | `cmdPatternValid` | 校验 AT 命令参数段格式：计数为 0 返回 1、为 1 返回 0，否则要求参数串以 '=' 开头并消费该字符后返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x3938c](0x3938c.c) | `cmdGetParameterLen` | 计算参数长度：从给定字符串起顺序扫描至多为 param\_2 个字符，遇到逗号或到达上限即返回已扫描长度。 | 已确认（静态）、重点复核 | — |
+| [0x393b4](0x393b4.c) | `cmdGetSubParameter` | 在逗号分隔的参数串中定位指定序号的子参数，输出其起始指针及到下一个逗号/串尾的长度。 | 已确认（静态）、重点复核 | — |
 | [0x3944c](0x3944c.c) | `parseAirCommandLine` | 解析 AirCommandLine。 | 已注释 | — |
 | [0x3950c](0x3950c.c) | `parseUartCommandLine` | 解析 UartCommandLine。 | 已注释 | — |
-| [0x3963c](0x3963c.c) | `CommandLine_Process` | 功能未能确认；可见对 get\_fifo\_instance、btMalloc 的调用。 | 待确认 | — |
-| [0x397e4](0x397e4.c) | `command_line_init` | 功能未能确认；可见对 strlen、bw\_debug 的调用。 | 待确认 | — |
-| [0x3997c](0x3997c.c) | `console_init` | 功能未能确认；可见对 get\_global\_config、strtol 的调用。 | 待确认 | — |
-| [0x39a10](0x39a10.c) | `bt_disc_socket` | 功能未能确认；可见对 bw\_debug、close 的调用。 | 待确认 | — |
-| [0x39a3c](0x39a3c.c) | `bt_accpet_socket` | 功能未能确认；可见对 accept、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x39aa0](0x39aa0.c) | `bt_create_socket` | 功能未能确认；可见对 socket、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x39d34](0x39d34.c) | `cmdA2dpQueryStatus` | 功能未能确认；可见对 a2dp\_sink\_get\_state、UPRINT 的调用。 | 待确认 | — |
-| [0x39e4c](0x39e4c.c) | `cmdMACAddressSetting` | 功能未能确认；可见对 app\_get\_database、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x39ec4](0x39ec4.c) | `cmdLocalNameSetting` | 功能未能确认；可见对 app\_get\_database、UPRINT 的调用。 | 待确认 | — |
-| [0x3a078](0x3a078.c) | `cmdHidQueryStatus` | 功能未能确认；可见对 hid\_kbd\_get\_state、UPRINT 的调用。 | 待确认 | — |
-| [0x3a108](0x3a108.c) | `FUN_0003a108` | 功能未能确认；可见对 cmdGetSubParameter、str2dec 的调用。 | 待确认 | — |
-| [0x3a570](0x3a570.c) | `FUN_0003a570` | 功能未能确认；可见对 str2hex、le\_peripheral\_set\_uuid 的调用。 | 待确认 | — |
-| [0x3a8ec](0x3a8ec.c) | `cmdHFPConfigSetting` | 功能未能确认；可见对 UPRINT、str2dec 的调用。 | 待确认 | — |
-| [0x3a954](0x3a954.c) | `FUN_0003a954` | 功能未能确认；可见对 UPRINT、str2dec 的调用。 | 待确认 | — |
-| [0x3aab0](0x3aab0.c) | `cmdLocalPinSetting` | 功能未能确认；可见对 app\_get\_database、UPRINT 的调用。 | 待确认 | — |
-| [0x3ab1c](0x3ab1c.c) | `FUN_0003ab1c` | 功能未能确认；可见对 bw\_debug、str2hex 的调用。 | 待确认 | — |
-| [0x3b0c4](0x3b0c4.c) | `FUN_0003b0c4` | 功能未能确认；可见对 cmdGetParameterLen、cmdGetSubParameter 的调用。 | 待确认 | — |
-| [0x3b1d4](0x3b1d4.c) | `FUN_0003b1d4` | 功能未能确认；可见对 str2hex、btAPI\_AVRCP\_CT\_BROWSING\_PlayItem 的调用。 | 待确认 | — |
-| [0x3b27c](0x3b27c.c) | `FUN_0003b27c` | 功能未能确认；可见对 str2hex、app\_start\_connector 的调用。 | 待确认 | — |
-| [0x3b578](0x3b578.c) | `FUN_0003b578` | 功能未能确认；可见对 is\_digital\_string、AT\_INDICATE\_HFP\_AT\_ACK 的调用。 | 待确认 | — |
-| [0x3b5e0](0x3b5e0.c) | `FUN_0003b5e0` | 功能未能确认；可见对 btAPI\_HFP\_SNK\_Call\_Dial、memcpy 的调用。 | 待确认 | — |
-| [0x3b6d8](0x3b6d8.c) | `FUN_0003b6d8` | 功能未能确认；可见对 str2hex、btAPI\_HID\_SendCommand 的调用。 | 待确认 | — |
-| [0x3b6fc](0x3b6fc.c) | `FUN_0003b6fc` | 功能未能确认；可见对 cmdGetParameterLen、is\_digital\_string 的调用。 | 待确认 | — |
-| [0x3b770](0x3b770.c) | `FUN_0003b770` | 功能未能确认；可见对 le\_central\_get\_remote\_addr、le\_central\_get\_state 的调用。 | 待确认 | — |
-| [0x3b7ec](0x3b7ec.c) | `FUN_0003b7ec` | 功能未能确认；可见对 is\_hex\_string、nibble\_for\_char 的调用。 | 待确认 | — |
-| [0x3b8e0](0x3b8e0.c) | `FUN_0003b8e0` | 功能未能确认；可见对 str2hex、cmdGetSubParameter 的调用。 | 待确认 | — |
-| [0x3b92c](0x3b92c.c) | `FUN_0003b92c` | 功能未能确认；可见对 le\_peripheral\_send\_packet、is\_hex\_string 的调用。 | 待确认 | — |
-| [0x3ba88](0x3ba88.c) | `FUN_0003ba88` | 功能未能确认；可见对 iap\_send\_data\_packet、cmdGetParameterLen 的调用。 | 待确认 | — |
-| [0x3bb44](0x3bb44.c) | `FUN_0003bb44` | 功能未能确认；可见对 cmdGetParameterLen、is\_digital\_string 的调用。 | 待确认 | — |
-| [0x3c12c](0x3c12c.c) | `FUN_0003c12c` | 功能未能确认；可见对 str2hex、cmdGetSubParameter 的调用。 | 待确认 | — |
-| [0x3c178](0x3c178.c) | `FUN_0003c178` | 功能未能确认；可见对 app\_is\_powered\_on、app\_get\_state 的调用。 | 待确认 | — |
-| [0x3c2a0](0x3c2a0.c) | `FUN_0003c2a0` | 功能未能确认；可见对 str2hex、cmdGetSubParameter 的调用。 | 待确认 | — |
-| [0x3c5bc](0x3c5bc.c) | `AT_INDICATE` | 功能未能确认；可见对 strlen、memcpy 的调用。 | 待确认 | — |
-| [0x3c97c](0x3c97c.c) | `cmdQuerySWVer` | 功能未能确认；可见对 get\_global\_config、AT\_INDICATE 的调用。 | 待确认 | — |
-| [0x3c9a8](0x3c9a8.c) | `cmdHFPQueryStatus` | 功能未能确认；可见对 UPRINT、hfp\_sink\_get\_state 的调用。 | 待确认 | — |
+| [0x3963c](0x3963c.c) | `CommandLine_Process` | AT 命令行接收处理：从 FIFO 通道 1 读取字节流，按 "AT\\r\\n" 状态机切分完整命令行，调用 parseUartCommandLine 解析并释放/消费缓冲区。 | 已确认（静态）、重点复核 | — |
+| [0x397e4](0x397e4.c) | `command_line_init` | 初始化命令行解析状态并校验 AT 命令表中每条命令字符串长度与其声明长度一致，不一致时打印 \[assert\] 并停止。 | 已确认（静态）、重点复核 | — |
+| [0x3997c](0x3997c.c) | `console_init` | 按配置决定是否创建控制台串口：读取全局配置 0x14 为 "1" 时打开 /dev/bw\_serial 并以 detached 线程 LAB\_0003984c\_1 启动控制台读写。 | 已确认（静态）、重点复核 | — |
+| [0x39a10](0x39a10.c) | `bt_disc_socket` | 关闭蓝牙通信套接字：描述符非负时打印日志并 close。 | 已确认（静态）、重点复核 | — |
+| [0x39a3c](0x39a3c.c) | `bt_accpet_socket` | 接受蓝牙套接字连接：在监听描述符上 accept 新连接并记录错误日志，返回新 fd 或 -1。 | 已确认（静态）、重点复核 | — |
+| [0x39aa0](0x39aa0.c) | `bt_create_socket` | 创建或连接本地 UNIX 域流式套接字：mode=1 创建服务端（fchmod 0666、O\_NONBLOCK、unlink/bind/listen 5），mode=0 创建非阻塞客户端并 connect。 | 已确认（静态）、重点复核 | — |
+| [0x39d34](0x39d34.c) | `cmdA2dpQueryStatus` | A2DP 状态查询命令：若 A2DP profile 位（theAPP+0xb8 的 0x20）启用则取 a2dp\_sink\_get\_state()，否则为 0，并通过 UPRINT 输出 "命令名=值"。 | 已确认（静态）、重点复核 | — |
+| [0x39e4c](0x39e4c.c) | `cmdMACAddressSetting` | 查询本机 MAC 地址命令：读取 app\_get\_database()+0x18 的 BD 地址转字符串并按 "命令名=值" 输出。 | 已确认（静态）、重点复核 | — |
+| [0x39ec4](0x39ec4.c) | `cmdLocalNameSetting` | 查询或设置本机蓝牙名称命令：按标志位选择经典名（database+0x24）或 LE 名（database+0x43），校验长度（25/30 字节）后写入数据库并刷新 GAP 名称或 LE 广播/扫描响应数据、发送通知消息。 | 已确认（静态）、重点复核 | — |
+| [0x3a078](0x3a078.c) | `cmdHidQueryStatus` | HID 状态查询命令：读取 hid\_kbd\_get\_state() 并通过 UPRINT 输出 "命令名=值"。 | 已确认（静态）、重点复核 | — |
+| [0x3a108](0x3a108.c) | `FUN_0003a108` | 解析两个十进制参数（起始索引与数量/结束索引），范围校验后调用 btAPI\_AVRCP\_CT\_BROWSING\_NowPlayingList 请求当前播放列表。 | 已确认（静态）、重点复核 | — |
+| [0x3a570](0x3a570.c) | `FUN_0003a570` | 把命令中的十六进制字符串解析为字节并设置 LE peripheral 的 UUID 列表，解析失败返回 0x52。 | 已确认（静态）、重点复核 | — |
+| [0x3a8ec](0x3a8ec.c) | `cmdHFPConfigSetting` | 读取或设置 HFP 配置：输出或修改 theAPP+0xbc 低 5 位，修改后发送延迟通知消息 0xd。 | 已确认（静态）、重点复核 | — |
+| [0x3a954](0x3a954.c) | `FUN_0003a954` | 读取或设置 APP 配置结构偏移 0xbc 处的 6 位字段（值 0-63），修改后发送延迟通知消息 0xd。 | 已确认（静态）、重点复核 | — |
+| [0x3aab0](0x3aab0.c) | `cmdLocalPinSetting` | 查询或设置本地 PIN 码：读取时输出 database+0x62 的字符串，设置时校验可打印字符串、清空后最多复制 4 字节并发送延迟通知。 | 已确认（静态）、重点复核 | — |
+| [0x3ab1c](0x3ab1c.c) | `FUN_0003ab1c` | 解析 SDP UUID 命令（34 字符）：把 32 位十六进制 UUID 转字节并与 Android Auto/iAP2/SPP 已知 128 位 UUID 比较，按首个参数 1/0 调用 RFCOMM 回调注册或注销该 UUID。 | 已确认（静态）、重点复核 | — |
+| [0x3b0c4](0x3b0c4.c) | `FUN_0003b0c4` | 解析 PBAP 电话本下载命令参数（类型、条数、两个选项），按全局最大下载条数修正条数后调用 btAPI\_PBAPC\_Download 发起下载，非法参数返回 0x52。 | 已确认（静态）、重点复核 | — |
+| [0x3b1d4](0x3b1d4.c) | `FUN_0003b1d4` | 解析十六进制媒体项 UID 并调用 btAPI\_AVRCP\_CT\_BROWSING\_PlayItem 播放指定项。 | 已确认（静态）、重点复核 | — |
+| [0x3b27c](0x3b27c.c) | `FUN_0003b27c` | 解析十六进制蓝牙地址并调用 app\_start\_connector(addr,1,500) 发起连接。 | 已确认（静态）、重点复核 | — |
+| [0x3b578](0x3b578.c) | `FUN_0003b578` | 向 HFP 发送 DTMF 按键字符：校验输入为数字或 #、\*、A-D，按 DAT\_00126e68 条件选择返回 0x53 或调用 lib\_hfp\_hf\_general\_operations(10,...) 发送。 | 已确认（静态）、重点复核 | — |
+| [0x3b5e0](0x3b5e0.c) | `FUN_0003b5e0` | HFP 拨号命令：号码为空时发起空拨号，否则截断至最多 32 字节写入局部结构并在 HFP 功能位开启时调用 btAPI\_HFP\_SNK\_Call\_Dial，未开启返回 0x56。 | 已确认（静态）、重点复核 | — |
+| [0x3b6d8](0x3b6d8.c) | `FUN_0003b6d8` | 解析十六进制 HID 命令并调用 btAPI\_HID\_SendCommand(data,2) 发送。 | 已确认（静态）、重点复核 | — |
+| [0x3b6fc](0x3b6fc.c) | `FUN_0003b6fc` | HID 发送报告命令：校验 HID 使能位与数字报告 ID（1..0xfec），解析后续数据指针后调用 btAPI\_HID\_SendReport。 | 已确认（静态）、重点复核 | — |
+| [0x3b770](0x3b770.c) | `FUN_0003b770` | 查询 LE central 连接状态：连接状态为 3 时附加输出远端蓝牙地址字符串，否则仅输出状态值，返回 0x50。 | 已确认（静态）、重点复核 | — |
+| [0x3b7ec](0x3b7ec.c) | `FUN_0003b7ec` | 解析并发送 LE central 数据包：前 4 个十六进制字符为数据长度，随后 4 位为句柄，余下为十六进制数据，长度校验通过后调用 le\_central\_send\_packet。 | 已确认（静态）、重点复核 | — |
+| [0x3b8e0](0x3b8e0.c) | `FUN_0003b8e0` | 解析 6 字节蓝牙地址与连接选项参数（单字符 0/1）后调用 btAPI\_Central\_Connect 发起 LE 连接。 | 已确认（静态）、重点复核 | — |
+| [0x3b92c](0x3b92c.c) | `FUN_0003b92c` | 解析并发送 LE peripheral 数据包：首 4 个十六进制字符表示长度，校验总长度后将剩余数据解码并调用 le\_peripheral\_send\_packet；无参数时发送空包。 | 已确认（静态）、重点复核 | — |
+| [0x3ba88](0x3ba88.c) | `FUN_0003ba88` | iAP 发送数据命令：校验 iAP 使能位，解析十进制长度（1..0xfec）与数据指针后调用 iap\_send\_data\_packet；无参数时发送空包。 | 已确认（静态）、重点复核 | — |
+| [0x3bb44](0x3bb44.c) | `FUN_0003bb44` | AAP 发送数据命令：校验 AAP 使能位，解析十进制长度（1..0xfec）与数据指针后调用 app\_send\_data\_packet。 | 已确认（静态）、重点复核 | — |
+| [0x3c12c](0x3c12c.c) | `FUN_0003c12c` | 解析蓝牙地址与角色参数（0/1）后调用 lib\_gap\_switch\_role 请求切换 GAP 角色。 | 已确认（静态）、重点复核 | — |
+| [0x3c178](0x3c178.c) | `FUN_0003c178` | 蓝牙开关控制命令：查询时输出上电状态；参数为 0/1 时设置 theAPP\[0x32\] 并调用 app\_reset\_state(0x8000) 或 app\_set\_state 开关蓝牙，未上电查询返回 0x53。 | 已确认（静态）、重点复核 | — |
+| [0x3c2a0](0x3c2a0.c) | `FUN_0003c2a0` | 解析目标蓝牙地址与 16 位 UUID（4 个十六进制字符）并调用 lib\_sdp\_client\_query\_uuid16 发起 SDP UUID 查询。 | 已确认（静态）、重点复核 | — |
+| [0x3c5bc](0x3c5bc.c) | `AT_INDICATE` | AT 响应输出与事件分发：按编号查表输出 AT 文本到控制台，并按编号触发蓝牙服务状态回调（开/关 0x102/0x103）及电话本大小、历史记录下载、电话本重载完成等电话本回调事件。 | 已确认（静态）、重点复核 | — |
+| [0x3c97c](0x3c97c.c) | `cmdQuerySWVer` | 查询软件版本命令：把全局配置中的版本字符串按 "&lt;版本&gt;,V6.2.8" 格式经 AT\_INDICATE(3) 输出。 | 已确认（静态）、重点复核 | — |
+| [0x3c9a8](0x3c9a8.c) | `cmdHFPQueryStatus` | HFP 状态查询命令：profile 未启用时输出 +HFPSTAT=0，否则查询 HFP sink 状态并输出，通话中通过 CLCC 号码生成 AT 指示。 | 已确认（静态）、重点复核 | — |
 | [0x3cb8c](0x3cb8c.c) | `AT_INDICATE_INIT_COMPLETE` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x3cb90](0x3cb90.c) | `AT_INDICATE_THREAD_DEAD` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003cbe4） .text Thumb，入口 ldr r3, \[pc, #0x7c\]。核对间接跳转目标及返回寄存器 |
-| [0x3cc50](0x3cc50.c) | `AT_INDICATE_STAT` | 功能未能确认；可见对 bw\_debug、reverse\_bd\_addr 的调用。 | 待确认 | — |
-| [0x3da28](0x3da28.c) | `FUN_0003da28` | 功能未能确认；可见对 bw\_debug、AT\_INDICATE 的调用。 | 待确认 | — |
-| [0x3e324](0x3e324.c) | `AT_INDICATE_CONN_NR` | 功能未能确认；可见对 MessageCancel、MessageSendLater 的调用。 | 待确认 | — |
-| [0x3e338](0x3e338.c) | `AT_INDICATE_ACL_STATUS` | 功能未能确认；可见对 reverse\_bd\_addr、bw\_debug 的调用。 | 待确认 | — |
+| [0x3cb90](0x3cb90.c) | `AT_INDICATE_THREAD_DEAD` | 蓝牙线程异常终止时通过 mBTSrv\_ServiceCBK 通知服务层 BT\_ERROR(0x105) 与 RESET\_FINISHED(0x112) 两个事件。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0003cbe4） .text Thumb，入口 ldr r3, \[pc, #0x7c\]。核对间接跳转目标及返回寄存器 |
+| [0x3cc50](0x3cc50.c) | `AT_INDICATE_STAT` | 蓝牙状态指示总入口：按指示编号把底层状态变化转换为配对的 AT 输出，并分发给服务层、GATT、RFCOMM、电话、音频等回调。 | 已确认（静态）、重点复核 | — |
+| [0x3da28](0x3da28.c) | `FUN_0003da28` | AT\_INDICATE\_STAT 的 LE GATT 断连分支：构造 0xf 类事件结构并经 mBTGattCbk 上报 GATT 断连后再调用 AT\_INDICATE 输出。 | 已确认（静态）、重点复核 | — |
+| [0x3e324](0x3e324.c) | `AT_INDICATE_CONN_NR` | 连接号指示定时器控制：param\_1 为 0 时取消 9 号消息，否则延迟 1000ms 重新投递 9 号消息。 | 已确认（静态）、重点复核 | — |
+| [0x3e338](0x3e338.c) | `AT_INDICATE_ACL_STATUS` | ACL 连接状态指示：反转蓝牙地址后通过 mBTSrv\_ServiceCBK 上报 ACL 连接(0x114)或断连(0x115)事件。 | 已确认（静态）、重点复核 | — |
 | [0x3e404](0x3e404.c) | `AT_INDICATE_TEST_RESULT` | 将调用转交给 AT\_INDICATE。 | 已注释 | — |
-| [0x3e414](0x3e414.c) | `AT_INDICATE_DEVICE_PAIRING` | 功能未能确认；可见对 lib\_gap\_get\_remote\_device\_name、builtin\_strncpy 的调用。 | 待确认 | — |
-| [0x3e574](0x3e574.c) | `AT_INDICATE_INQUIRY_RESULT` | 功能未能确认；可见对 reverse\_bd\_addr、snprintf 的调用。 | 待确认 | — |
-| [0x3e76c](0x3e76c.c) | `FUN_0003e76c` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x3e834](0x3e834.c) | `AT_INDICATE_LE_SERVICE` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x3e91c](0x3e91c.c) | `AT_INDICATE_LE_CHARACTERISTIC` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x3eb18](0x3eb18.c) | `AT_INDICATE_LE_DATA` | 功能未能确认；可见对 builtin\_strncpy、snprintf 的调用。 | 待确认 | — |
-| [0x3ec74](0x3ec74.c) | `AT_INDICATE_LE_SCAN_RESULT` | 功能未能确认；可见对 snprintf、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x3eee0](0x3eee0.c) | `AT_INDICATE_DEVICE_NAME` | 功能未能确认；可见对 hfp\_sink\_get\_state、hfp\_sink\_get\_connected\_device 的调用。 | 待确认 | — |
-| [0x3efbc](0x3efbc.c) | `AT_INDICATE_HFP_AUDIO` | 功能未能确认；可见对 bw\_debug、AT\_INDICATE 的调用。 | 待确认 | — |
+| [0x3e414](0x3e414.c) | `AT_INDICATE_DEVICE_PAIRING` | 设备配对请求指示：读取远端设备名，输出配对 AT 文本，并通过 mBTSrv\_ServiceCBK 上报配对请求，另起 0x20/0x1f 消息的超时重试定时。 | 已确认（静态）、重点复核 | — |
+| [0x3e574](0x3e574.c) | `AT_INDICATE_INQUIRY_RESULT` | 经典蓝牙扫描结果指示：格式化 +SCAN 输出含编号、RSSI、地址、名称、COD 的条目，写入 inquiry\_found\_devices 环形缓存并回调服务层 EVENT\_SRV\_DEVICE\_FOUND。 | 已确认（静态）、重点复核 | — |
+| [0x3e76c](0x3e76c.c) | `FUN_0003e76c` | inquiry 结果处理的末尾共享片段：把设备记录写入缓存、填充 CarPlay UUID、上报 EVENT\_SRV\_DEVICE\_FOUND 并递增环形计数。 | 已确认（静态）、重点复核 | — |
+| [0x3e834](0x3e834.c) | `AT_INDICATE_LE_SERVICE` | LE 服务发现指示：把参数整理为 GATT 服务事件结构，经 mBTGattCbk 以事件类型 4 上报 EVENT\_GATT\_SERVICE\_IND。 | 已确认（静态）、重点复核 | — |
+| [0x3e91c](0x3e91c.c) | `AT_INDICATE_LE_CHARACTERISTIC` | LE 特征值发现指示：把服务/特征参数整理为嵌套 GATT 数据库元素结构，经 mBTGattCbk 事件类型 4 上报 EVENT\_GATT\_SERVICE\_IND。 | 已确认（静态）、重点复核 | — |
+| [0x3eb18](0x3eb18.c) | `AT_INDICATE_LE_DATA` | LE 数据接收指示：把句柄与载荷格式化为十六进制 +LEDATA 文本输出，并经 mBTGattCbk 事件类型 5 上报 EVENT\_GATT\_DATA\_IND。 | 已确认（静态）、重点复核 | — |
+| [0x3ec74](0x3ec74.c) | `AT_INDICATE_LE_SCAN_RESULT` | LE 扫描结果指示：格式化 +SCAN=1 文本输出设备地址、名称与广播数据，分别经 mBleScanCbk(EVENT\_BLE\_SCAN\_DATA) 与 mBTGattCbk(事件 8) 上报。 | 已确认（静态）、重点复核 | — |
+| [0x3eee0](0x3eee0.c) | `AT_INDICATE_DEVICE_NAME` | 设备名称指示：HFP sink 处于连接状态时，按连接设备地址向控制台输出 +FPFDEV=&lt;地址&gt;\\x00&lt;名称&gt; 格式文本或单独输出设备地址。 | 已确认（静态）、重点复核 | — |
+| [0x3efbc](0x3efbc.c) | `AT_INDICATE_HFP_AUDIO` | HFP 音频状态指示：配置位允许时先向 mBTPhoneCBK 上报 SCO 采样率(0x4000)与音频状态(0x8000)事件，再输出 0x25 号 AT 指示。 | 已确认（静态）、重点复核 | — |
 | [0x3f0f4](0x3f0f4.c) | `AT_INDICATE_HFP_MIC_MUTE` | 将调用转交给 AT\_INDICATE。 | 已注释 | — |
-| [0x3f104](0x3f104.c) | `AT_INDICATE_HFP_CALL_ID` | 功能未能确认。 | 待确认 | — |
+| [0x3f104](0x3f104.c) | `AT_INDICATE_HFP_CALL_ID` | HFP 通话 ID 指示桩函数：不做任何输出，仅把前两个字节参数打包为 16 位返回值返回。 | 已确认（静态）、重点复核 | — |
 | [0x3f108](0x3f108.c) | `AT_INDICATE_HFP_AT_ACK` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x3f10c](0x3f10c.c) | `AT_INDICATE_HFP_VOICE_RECOGNITION_STATE` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x3f1a4](0x3f1a4.c) | `AT_INDICATE_PHONEBOOK` | 功能未能确认；可见对 get\_fifo\_instance、sprintf 的调用。 | 待确认 | — |
-| [0x3f39c](0x3f39c.c) | `AT_INDICATE_CALLLOG` | 功能未能确认；可见对 get\_fifo\_instance、sprintf 的调用。 | 待确认 | — |
+| [0x3f10c](0x3f10c.c) | `AT_INDICATE_HFP_VOICE_RECOGNITION_STATE` | HFP 语音识别状态指示：通过 mBTPhoneCBK 以 0x2000 事件上报 VR 状态（param\_2 非 0 为 0x2001，否则 0x2002）。 | 已确认（静态）、重点复核 | — |
+| [0x3f1a4](0x3f1a4.c) | `AT_INDICATE_PHONEBOOK` | 电话本条目指示：格式化 +PBDATA=&lt;序号&gt;\|名称\|号码\[\|标志\] 输出到控制台，并把号码、名称、记录类型写入回调结构通知 mBTPhonebookCBK。 | 已确认（静态）、重点复核 | — |
+| [0x3f39c](0x3f39c.c) | `AT_INDICATE_CALLLOG` | 通话记录指示：格式化 +PBDATA 文本输出，并把记录写入 BTPhoneHistoryRecord 数组及更新 calllog\_index 与类型字段。 | 已确认（静态）、重点复核 | — |
 | [0x3f5d0](0x3f5d0.c) | `AT_INDICATE_A2DP_CODEC_INFO` | 将调用转交给 AT\_INDICATE。 | 已注释 | — |
-| [0x3f5e0](0x3f5e0.c) | `AT_INDICATE_AVRC_PLAYBACK_STAT` | 功能未能确认；可见对 AT\_INDICATE、avrcp\_ct\_get\_connected\_device 的调用。 | 待确认 | — |
-| [0x3f79c](0x3f79c.c) | `AT_INDICATE_AVRC_TRACK_STATE` | 功能未能确认；可见对 AT\_INDICATE、avrcp\_ct\_get\_connected\_device 的调用。 | 待确认 | — |
-| [0x3f9c8](0x3f9c8.c) | `AT_INDICATE_AVRC_TRACK_INFO` | 功能未能确认；可见对 builtin\_strncpy、strlen 的调用。 | 待确认 | — |
-| [0x3fb64](0x3fb64.c) | `AT_INDICATE_AVRC_COVERART_HANDLE` | 功能未能确认；可见对 strlen、str2dec 的调用。 | 待确认 | — |
-| [0x3fc7c](0x3fc7c.c) | `AT_INDICATE_BOND_RESULT` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x3fd3c](0x3fd3c.c) | `AT_INDICATE_DEVICE_PAIRED` | 功能未能确认；可见对 lib\_gap\_get\_remote\_device\_name、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x3fde4](0x3fde4.c) | `cmdQueryDeletePairedList` | 功能未能确认；可见对 app\_get\_paired\_device、app\_delete\_paired\_device\_of\_index 的调用。 | 待确认 | — |
+| [0x3f5e0](0x3f5e0.c) | `AT_INDICATE_AVRC_PLAYBACK_STAT` | AVRCP 播放状态指示：输出 0x35 号 AT 文本并记录播放状态，按 profile 开关与当前 a2dp/播放状态过滤后通过 mBTAudioCbk 上报 EVENT\_AUDIO\_PLAY\_STATUS\_IND。 | 已确认（静态）、重点复核 | — |
+| [0x3f79c](0x3f79c.c) | `AT_INDICATE_AVRC_TRACK_STATE` | AVRCP 播放进度指示：输出 0x36 号 AT 文本（当前/总时长的秒值），并在播放状态变化时通过 mBTAudioCbk 上报播放状态(事件 1)或进度(事件 4)。 | 已确认（静态）、重点复核 | — |
+| [0x3f9c8](0x3f9c8.c) | `AT_INDICATE_AVRC_TRACK_INFO` | AVRCP 曲目信息指示：格式化 +TRACKINFO=标题\|艺术家\|专辑 输出，并通过 mBTAudioCbk 上报 EVENT\_AUDIO\_MUSIC\_INFO\_IND。 | 已确认（静态）、重点复核 | — |
+| [0x3fb64](0x3fb64.c) | `AT_INDICATE_AVRC_COVERART_HANDLE` | AVRCP 封面图句柄指示：将十进制句柄输出为 0x3a 号 AT，拼出 "&lt;路径&gt;&lt;句柄&gt;.jpg" 文件路径并通过 mBTAudioCbk 上报 EVENT\_AUDIO\_AVRCP\_COVER\_IND。 | 已确认（静态）、重点复核 | — |
+| [0x3fc7c](0x3fc7c.c) | `AT_INDICATE_BOND_RESULT` | 绑定结果指示：按结果码通过 mBTSrv\_ServiceCBK 上报未绑定(0x109)或已绑定(0x108)事件。 | 已确认（静态）、重点复核 | — |
+| [0x3fd3c](0x3fd3c.c) | `AT_INDICATE_DEVICE_PAIRED` | 设备配对完成指示：输出 0x17 号配对 AT 文本（含地址与设备名），上报绑定结果并按需启动 0x20/0x1f 延时消息。 | 已确认（静态）、重点复核 | — |
+| [0x3fde4](0x3fde4.c) | `cmdQueryDeletePairedList` | 查询/删除已配对设备列表命令：带参数时按序号、全 F 地址或指定地址删除配对设备并上报绑定结果，无参数时输出 +PLIST 列表与结束标记 +PLIST=E。 | 已确认（静态）、重点复核 | — |
 | [0x3ffe0](0x3ffe0.c) | `AT_INDICATE_HFP_RFC_CONNECTING` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x3ffe4](0x3ffe4.c) | `AT_INDICATE_HFP_RFC_CONNECTED` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x3ffe8](0x3ffe8.c) | `AT_INDICATE_HFP_SLC_CONNECTED` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -1453,1334 +1453,1334 @@
 | [0x40004](0x40004.c) | `AT_INDICATE_HFP_BTRH` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x40008](0x40008.c) | `AT_INDICATE_HFP_RING` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x4000c](0x4000c.c) | `AT_INDICATE_HFP_IBR` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x40010](0x40010.c) | `AT_INDICATE_HFP_SIG` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x4009c](0x4009c.c) | `AT_INDICATE_HFP_BATT` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
+| [0x40010](0x40010.c) | `AT_INDICATE_HFP_SIG` | HFP 信号强度指示：经 mBTPhoneCBK 以 0x6000 事件上报信号强度值。 | 已确认（静态）、重点复核 | — |
+| [0x4009c](0x4009c.c) | `AT_INDICATE_HFP_BATT` | HFP 电量指示：经 mBTPhoneCBK 以 0x7000 事件上报手机剩余电量。 | 已确认（静态）、重点复核 | — |
 | [0x40128](0x40128.c) | `AT_INDICATE_HFP_VOLUME` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x4012c](0x4012c.c) | `AT_INDICATE_HFP_DEV_MANU` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x40130](0x40130.c) | `AT_INDICATE_AVRC_REMOTE_FEATURE` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x40134](0x40134.c) | `AT_INDICATE_PBAPC_CHAN_NR` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x40138](0x40138.c) | `AT_INDICATE_PBAPC_SOCK_CONNECT` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x4013c](0x4013c.c) | `AT_INDICATE_GATT_REG_UUID` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x401dc](0x401dc.c) | `AT_INDICATE_GATT_INCOMING_DATA` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x40288](0x40288.c) | `AT_INDICATE_IAP_INCOMING_DATA` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x4031c](0x4031c.c) | `AT_INDICATE_AAP_INCOMING_DATA` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x403b0](0x403b0.c) | `bw_tick_get` | 功能未能确认；可见对 clock\_gettime 的调用。 | 待确认 | — |
-| [0x403e0](0x403e0.c) | `bw_debug` | 功能未能确认；可见对 get\_global\_config、strtol 的调用。 | 待确认 | — |
-| [0x40570](0x40570.c) | `UPRINT` | 功能未能确认；可见对 vsnprintf、HAL\_Console\_SendBytes 的调用。 | 待确认 | — |
+| [0x4013c](0x4013c.c) | `AT_INDICATE_GATT_REG_UUID` | GATT UUID 注册指示：构造地址与 UUID/句柄结构，经 mBTGattCbk 事件 0 上报 EVENT\_GATT\_REGISTER\_UUID。 | 已确认（静态）、重点复核 | — |
+| [0x401dc](0x401dc.c) | `AT_INDICATE_GATT_INCOMING_DATA` | GATT 数据到达指示：整理地址、句柄、长度、数据指针并经 mBTGattCbk 事件 5 上报 EVENT\_GATT\_DATA\_IND。 | 已确认（静态）、重点复核 | — |
+| [0x40288](0x40288.c) | `AT_INDICATE_IAP_INCOMING_DATA` | iAP 数据到达指示：按 RFCOMM 数据事件格式填充地址、数据指针和长度，经 mBTRfcommCbk 事件 4 上报 EVENT\_RFCOMM\_DATA\_IND。 | 已确认（静态）、重点复核 | — |
+| [0x4031c](0x4031c.c) | `AT_INDICATE_AAP_INCOMING_DATA` | AAP 数据到达指示：与 iAP 相同的处理，经 mBTRfcommCbk 事件 4 上报 EVENT\_RFCOMM\_DATA\_IND。 | 已确认（静态）、重点复核 | — |
+| [0x403b0](0x403b0.c) | `bw_tick_get` | 取当前单调时间戳：用 clock\_gettime(CLOCK\_MONOTONIC) 返回自启动起的毫秒数。 | 已确认（静态）、重点复核 | — |
+| [0x403e0](0x403e0.c) | `bw_debug` | 蓝牙协议栈调试日志输出函数：读取全局日志配置，加锁格式化带时间戳与前缀的消息，按配置位输出到栈日志、stdout 和日志文件。 | 已确认（静态）、重点复核 | — |
+| [0x40570](0x40570.c) | `UPRINT` | 用户/AT 控制台打印函数：按 printf 格式格式化文本，既发送到 HAL 控制台又记录到调试日志。 | 已确认（静态）、重点复核 | — |
 | [0x405c4](0x405c4.c) | `app_decrypt_ciphertext` | 直接返回常量 1。 | 已注释 | — |
 | [0x405c8](0x405c8.c) | `app_handle_air_auth_request` | 直接返回常量 0。 | 已注释 | — |
-| [0x405cc](0x405cc.c) | `app_get_profile_indicate_id` | 功能未能确认；根据 param\_1 分派处理分支。 | 待确认 | — |
+| [0x405cc](0x405cc.c) | `app_get_profile_indicate_id` | profile 位掩码到位指示编号的映射：把单一 profile 位（1..0x8000）转换为对应的 AT 指示编号。 | 已确认（静态）、重点复核 | — |
 | [0x40670](0x40670.c) | `app_is_profile_enabled` | 返回表达式 param\_1 &amp; \*(ushort \*)(theAPP.\_0\_4\_ + 0xb8) 的值。 | 已注释 | — |
-| [0x4068c](0x4068c.c) | `app_is_powered_on` | 功能未能确认。 | 待确认 | — |
-| [0x406a4](0x406a4.c) | `app_is_pwr_busy` | 功能未能确认。 | 待确认 | — |
-| [0x406bc](0x406bc.c) | `app_get_pwr_schedule` | 功能未能确认。 | 待确认 | — |
-| [0x406d4](0x406d4.c) | `app_get_database` | 功能未能确认。 | 待确认 | — |
+| [0x4068c](0x4068c.c) | `app_is_powered_on` | 查询蓝牙是否已上电：返回全局应用状态 theAPP 首字节的 bit0。 | 已确认（静态）、重点复核 | — |
+| [0x406a4](0x406a4.c) | `app_is_pwr_busy` | 查询上电流程是否忙：返回 theAPP\[0x30\] 标志。 | 已确认（静态）、重点复核 | — |
+| [0x406bc](0x406bc.c) | `app_get_pwr_schedule` | 查询上电调度标志：返回 theAPP\[0x31\]。 | 已确认（静态）、重点复核 | — |
+| [0x406d4](0x406d4.c) | `app_get_database` | 取应用程序数据库上下文结构指针（全局 theAPP 的前 4 字节）。 | 已确认（静态）、重点复核 | — |
 | [0x406e8](0x406e8.c) | `app_get_supported_profiles` | 直接返回常量 0x6af。 | 已注释 | — |
-| [0x406f0](0x406f0.c) | `app_disable_mutual_exclusion_profiles` | 功能未能确认。 | 待确认 | — |
-| [0x40718](0x40718.c) | `app_set_transport_mode` | 功能未能确认；通过 theHAL.\_8\_4\_ + 0x2c 处的函数指针间接调用。 | 待确认 | — |
-| [0x40770](0x40770.c) | `app_get_transport_mode` | 功能未能确认。 | 待确认 | — |
-| [0x40784](0x40784.c) | `app_count_paired_device` | 功能未能确认；可见对 app\_get\_database 的调用。 | 待确认 | — |
-| [0x407ac](0x407ac.c) | `app_get_paired_device` | 功能未能确认；可见对 app\_get\_database、strlen 的调用。 | 待确认 | — |
-| [0x40894](0x40894.c) | `app_get_paired_device_cod` | 功能未能确认；可见对 app\_get\_database 的调用。 | 待确认 | — |
-| [0x408c4](0x408c4.c) | `app_get_paired_device_supported_profile` | 功能未能确认；可见对 app\_get\_database 的调用。 | 待确认 | — |
-| [0x408f4](0x408f4.c) | `app_check_paired_device_of_addr` | 功能未能确认；可见对 app\_get\_database、memcmp 的调用。 | 待确认 | — |
-| [0x40974](0x40974.c) | `app_next_paired_device_after_addr` | 功能未能确认；可见对 app\_check\_paired\_device\_of\_addr、app\_get\_paired\_device 的调用。 | 待确认 | — |
-| [0x409f0](0x409f0.c) | `app_refresh_paired_list` | 功能未能确认；可见对 get\_bt\_tdl\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00040a06） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x40a08](0x40a08.c) | `app_start_connector` | 功能未能确认；可见对 mem\_is\_zero、memcmp 的调用。 | 待确认 | — |
-| [0x40ac8](0x40ac8.c) | `app_poweron_reconnet_start` | 功能未能确认；可见对 app\_is\_profile\_enabled、app\_get\_paired\_device 的调用。 | 待确认 | — |
-| [0x40b5c](0x40b5c.c) | `app_stop_connector` | 功能未能确认；可见对 MessageCancel、bw\_debug 的调用。 | 待确认 | — |
-| [0x40c1c](0x40c1c.c) | `app_start_linker` | 功能未能确认；可见对 app\_is\_powered\_on、MessageInQueue 的调用。 | 待确认 | — |
-| [0x40d48](0x40d48.c) | `app_stop_linker` | 功能未能确认；可见对 MessageCancel 的调用。 | 待确认 | — |
-| [0x40d7c](0x40d7c.c) | `app_disconnect_all_profiles` | 功能未能确认；可见对 bw\_debug、app\_stop\_linker 的调用。 | 待确认 | — |
-| [0x40da0](0x40da0.c) | `app_delete_paired_device_of_index` | 功能未能确认；可见对 get\_bt\_tdl\_instance、app\_disconnect\_all\_profiles 的调用。 | 待确认 | — |
-| [0x40e20](0x40e20.c) | `app_delete_paired_device_of_addr` | 功能未能确认；可见对 app\_get\_database、memcmp 的调用。 | 待确认 | — |
-| [0x40e94](0x40e94.c) | `app_send_data_packet` | 功能未能确认；可见对 get\_fifo\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00040eb8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x40ebc](0x40ebc.c) | `app_handle_air_cmd_request` | 功能未能确认；可见对 memcmp、app\_send\_data\_packet 的调用。 | 待确认 | — |
-| [0x40ef4](0x40ef4.c) | `le_advertise_report_handle` | 功能未能确认；可见对 little\_endian\_read\_16、reverse\_bd\_addr 的调用。 | 待确认 | — |
-| [0x412b4](0x412b4.c) | `app_handle_inquiry_scan_result` | 功能未能确认；可见对 AT\_INDICATE\_INQUIRY\_RESULT、reverse\_bd\_addr 的调用。 | 待确认 | — |
-| [0x41314](0x41314.c) | `app_handle_inquiry_scan_complete` | 功能未能确认；可见对 AT\_INDICATE、app\_reset\_state 的调用。 | 待确认 | — |
-| [0x413f8](0x413f8.c) | `app_start_watchdog` | 功能未能确认；可见对 bw\_debug、MessageSendLater 的调用。 | 待确认 | — |
-| [0x41434](0x41434.c) | `app_stop_watchdog` | 功能未能确认；可见对 bw\_debug、MessageCancel 的调用。 | 待确认 | — |
-| [0x4146c](0x4146c.c) | `app_user_message_cb` | 功能未能确认；可见对 app\_disconnect\_all\_profiles、bw\_debug 的调用。 | 待确认 | — |
-| [0x41ba8](0x41ba8.c) | `MMU_Info` | 功能未能确认。 | 待确认 | — |
-| [0x41bec](0x41bec.c) | `btMalloc` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x41d40](0x41d40.c) | `btFree` | 功能未能确认。 | 待确认 | — |
-| [0x41ddc](0x41ddc.c) | `MMU_Init` | 功能未能确认；可见将 1 写入 \_DAT\_00105f28 的操作。 | 待确认 | — |
-| [0x41e10](0x41e10.c) | `FUN_00041e10` | 功能未能确认。 | 待确认 | — |
-| [0x41ed0](0x41ed0.c) | `FUN_00041ed0` | 功能未能确认；可见将 param\_3 写入 DAT\_00125f28 的操作。 | 待确认 | — |
-| [0x420f8](0x420f8.c) | `FUN_000420f8` | 功能未能确认；可见对 strchr、sprintf 的调用。 | 待确认 | — |
-| [0x4222c](0x4222c.c) | `FUN_0004222c` | 功能未能确认；可见对 builtin\_strncpy、VectorSignedToFloat 的调用。 | 待确认 | — |
+| [0x406f0](0x406f0.c) | `app_disable_mutual_exclusion_profiles` | 清除 profile 集合中的互斥 profile 位：根据高位置位条件屏蔽 0x400/0x10/0x100 等位。 | 已确认（静态）、重点复核 | — |
+| [0x40718](0x40718.c) | `app_set_transport_mode` | 设置蓝牙传输模式：当新值与当前 theAPP.\_16\_4\_ 不同时，按模式 1-4 的类别调用 HAL 传输模式切换回调并更新全局模式字段。 | 已确认（静态）、重点复核 | — |
+| [0x40770](0x40770.c) | `app_get_transport_mode` | 读取当前蓝牙传输模式：直接返回 theAPP.\_16\_4\_。 | 已确认（静态）、重点复核 | — |
+| [0x40784](0x40784.c) | `app_count_paired_device` | 统计已配对设备数量：读取数据库中的 3 个配对槽位映射字节，返回 0-3 个有效配对。 | 已确认（静态）、重点复核 | — |
+| [0x407ac](0x407ac.c) | `app_get_paired_device` | 获取指定序号的已配对设备信息：param\_1 为 0-3 的槽位号，按 supported\_profile 掩码过滤，输出地址与设备名。 | 已确认（静态）、重点复核 | — |
+| [0x40894](0x40894.c) | `app_get_paired_device_cod` | 获取指定配对设备的 COD（设备类型）：查槽位映射后返回记录 +0xb8 的 32 位 COD。 | 已确认（静态）、重点复核 | — |
+| [0x408c4](0x408c4.c) | `app_get_paired_device_supported_profile` | 获取指定配对设备支持的 profile 掩码：查槽位映射后返回记录 +0xb4 的 16 位掩码。 | 已确认（静态）、重点复核 | — |
+| [0x408f4](0x408f4.c) | `app_check_paired_device_of_addr` | 按蓝牙地址查找已配对设备：顺序匹配 3 个配对槽位，返回 1-3 的序号并可选输出 profile 掩码。 | 已确认（静态）、重点复核 | — |
+| [0x40974](0x40974.c) | `app_next_paired_device_after_addr` | 按地址查找下一个可用配对设备：以给定地址为起点在 3 个槽位中轮转，找到支持指定 profile 的下一个配对项并更新地址。 | 已确认（静态）、重点复核 | — |
+| [0x409f0](0x409f0.c) | `app_refresh_paired_list` | 刷新配对列表：把参数转发给 BT TDL 单例实例的第 0x14 号方法（刷新配对列表回调）。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00040a06） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x40a08](0x40a08.c) | `app_start_connector` | 启动连接器：若已有其他地址的连接器忙则拒绝，否则记录目标地址与要连接 profile 掩码并延迟发送 0x18 号消息。 | 已确认（静态）、重点复核 | — |
+| [0x40ac8](0x40ac8.c) | `app_poweron_reconnet_start` | 开机自动重连：蓝牙 profile(8) 启用时优先用配对设备发起连接，否则尝试 profile 0x20，未发起时若仍有挂起连接则延迟 3 秒重试。 | 已确认（静态）、重点复核 | — |
+| [0x40b5c](0x40b5c.c) | `app_stop_connector` | 停止连接器：清除指定 profile 掩码并取消相关 0x20/0x1f/0x18 消息，若仍有其他 profile 待连接则重新发起连接器。 | 已确认（静态）、重点复核 | — |
+| [0x40c1c](0x40c1c.c) | `app_start_linker` | 启动链路连接流程：检查上电状态与 3 号消息队列，按目标 profile 选取配对设备地址，冲突地址不同则先起连接器，否则延迟发送 0x19 号消息。 | 已确认（静态）、重点复核 | — |
+| [0x40d48](0x40d48.c) | `app_stop_linker` | 停止链路连接流程：取消 0x19 号消息并清除当前连接的 profile 与地址状态。 | 已确认（静态）、重点复核 | — |
+| [0x40d7c](0x40d7c.c) | `app_disconnect_all_profiles` | 断开所有 profile 连接：停止连接器/链路，遍历已连接链表会话，对活动连接发起断开并在开启 removebond 时记录时间戳。 | 已确认（静态）、重点复核 | — |
+| [0x40da0](0x40da0.c) | `app_delete_paired_device_of_index` | 按序号删除配对设备：调用 BT TDL 删除对应槽位，必要时触发断开全部连接，并在 HFP 条件满足时延迟发送 0x14 号消息。 | 已确认（静态）、重点复核 | — |
+| [0x40e20](0x40e20.c) | `app_delete_paired_device_of_addr` | 按蓝牙地址删除配对设备：在 3 个配对槽位中匹配地址，找到后按其序号调用 app\_delete\_paired\_device\_of\_index。 | 已确认（静态）、重点复核 | — |
+| [0x40e94](0x40e94.c) | `app_send_data_packet` | 发送应用数据包：检查 3 号 FIFO 是否有数据/可写，然后写入待发送数据块。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00040eb8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x40ebc](0x40ebc.c) | `app_handle_air_cmd_request` | 处理空中 AT 引擎命令请求：识别 "$OpenFscAtEngine$" 并回送 "$OK,Opened$"。 | 已确认（静态）、重点复核 | — |
+| [0x40ef4](0x40ef4.c) | `le_advertise_report_handle` | 处理 LE 广播报告：解析传统/扩展广播包的地址、事件类型、RSSI 与厂商数据，按地址过滤缓存匹配，再调用 AT\_INDICATE\_LE\_SCAN\_RESULT 上报扫描结果。 | 已确认（静态）、重点复核 | — |
+| [0x412b4](0x412b4.c) | `app_handle_inquiry_scan_result` | 处理 inquiry 扫描结果：应用处于可发现/正在扫描状态时，若未在连接流程则上报经典扫描结果，否则记录 RSSI 最强的候选设备地址。 | 已确认（静态）、重点复核 | — |
+| [0x41314](0x41314.c) | `app_handle_inquiry_scan_complete` | 处理 inquiry 扫描完成：输出 0x1a 号 AT，复位状态 8，按配置延迟 0x14 消息，并在存在待连接 profile 时用最强设备地址发起连接或回退到配对设备/链路启动。 | 已确认（静态）、重点复核 | — |
+| [0x413f8](0x413f8.c) | `app_start_watchdog` | 启动蓝牙看门狗：清零心跳计数并立即投递 6 号看门狗消息。 | 已确认（静态）、重点复核 | — |
+| [0x41434](0x41434.c) | `app_stop_watchdog` | 停止蓝牙看门狗：取消 6 号看门狗消息并清零相关计数。 | 已确认（静态）、重点复核 | — |
+| [0x4146c](0x4146c.c) | `app_user_message_cb` | 蓝牙应用层用户消息分发回调：按消息号执行开关机、重启、看门狗、重连、连接器/链路控制以及 HFP/A2DP/AVRCP/PBAP/HID 等协议操作和状态查询。 | 已确认（静态）、重点复核 | — |
+| [0x41ba8](0x41ba8.c) | `MMU_Info` | 查询蓝牙 MMU 内存池信息：初始化标志有效且参数非 0 时返回已分配字数换算的字节数，并遍历块链（循环体被反编译优化为空）。 | 已确认（静态）、重点复核 | — |
+| [0x41bec](0x41bec.c) | `btMalloc` | 从蓝牙自定义 MMU 内存池分配内存：按请求大小在空闲块链中查找合适块，必要时拆分块并更新使用统计，返回清零后的块数据区指针，失败时打印警告并返回 NULL。 | 已确认（静态）、重点复核 | — |
+| [0x41d40](0x41d40.c) | `btFree` | 自定义堆内存释放函数：校验块头范围和空闲标记后回收内存块，并在相邻块空闲时合并长度。 | 已确认（静态）、重点复核 | — |
+| [0x41ddc](0x41ddc.c) | `MMU_Init` | 初始化自定义堆管理器全局状态，建立堆起止边界和空闲哨兵标记。 | 已确认（静态）、重点复核 | — |
+| [0x41e10](0x41e10.c) | `FUN_00041e10` | 把输入的前四个十六进制字符解析为16位整数，遇到非0-9/A-F/a-f字符返回0。 | 已确认（静态）、重点复核 | — |
+| [0x41ed0](0x41ed0.c) | `FUN_00041ed0` | 解析 JSON 字符串字面量：统计并分配结果缓冲，处理反斜杠转义及 \\uXXXX 代理对，返回结束引号后的位置。 | 已确认（静态）、重点复核 | — |
+| [0x420f8](0x420f8.c) | `FUN_000420f8` | 把 C 字符串转义为 JSON 字符串内容：处理引号、反斜杠、控制字符和 \\u 编码，按长度分配输出缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x4222c](0x4222c.c) | `FUN_0004222c` | 将 cJSON 节点按类型序列化为文本，支持布尔、数字、字符串、数组和对象的递归格式化输出。 | 已确认（静态）、重点复核 | — |
 | [0x42a70](0x42a70.c) | `cJSON_GetErrorPtr` | 返回全局数据 DAT\_00125f28。 | 已注释 | — |
-| [0x42a7c](0x42a7c.c) | `cJSON_InitHooks` | 功能未能确认；检查函数指针 DAT\_000d7644 是否为空。 | 待确认 | — |
-| [0x42ad0](0x42ad0.c) | `cJSON_Delete` | 功能未能确认；可见对 cJSON\_Delete 的调用。 | 待确认 | — |
+| [0x42a7c](0x42a7c.c) | `cJSON_InitHooks` | 配置 cJSON 的内存分配钩子：为 NULL 时恢复 malloc/free，否则分别采用传入函数并回退默认值。 | 已确认（静态）、重点复核 | — |
+| [0x42ad0](0x42ad0.c) | `cJSON_Delete` | 递归删除 cJSON 节点及其子节点、键名和值字符串，再释放节点本身。 | 已确认（静态）、重点复核 | — |
 | [0x42b38](0x42b38.c) | `parse_number` | 解析 number。 | 已注释 | — |
-| [0x42c7c](0x42c7c.c) | `FUN_00042c7c` | 功能未能确认；可见对 strncmp、VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x42fd4](0x42fd4.c) | `cJSON_ParseWithOpts` | 功能未能确认；可见对 cJSON\_Delete 的调用。 | 待确认 | — |
-| [0x43078](0x43078.c) | `cJSON_Parse` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x43080](0x43080.c) | `cJSON_Print` | 功能未能确认；可见对 builtin\_strncpy、VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x43400](0x43400.c) | `cJSON_PrintUnformatted` | 功能未能确认；可见对 builtin\_strncpy、VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x43768](0x43768.c) | `cJSON_GetArraySize` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x4377c](0x4377c.c) | `cJSON_GetArrayItem` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x43794](0x43794.c) | `cJSON_GetObjectItem` | 功能未能确认；可见对 tolower 的调用。 | 待确认 | — |
-| [0x437e4](0x437e4.c) | `cJSON_AddItemToArray` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 8 处的操作。 | 待确认 | — |
-| [0x437fc](0x437fc.c) | `cJSON_AddItemToObject` | 功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x4384c](0x4384c.c) | `cJSON_AddItemReferenceToArray` | 功能未能确认；可见将 0 写入 puVar2 偏移 2 处的操作。 | 待确认 | — |
-| [0x438cc](0x438cc.c) | `cJSON_AddItemReferenceToObject` | 功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x43958](0x43958.c) | `cJSON_DetachItemFromArray` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x4399c](0x4399c.c) | `cJSON_DeleteItemFromArray` | 功能未能确认；可见对 cJSON\_DetachItemFromArray、cJSON\_Delete 的调用。 | 待确认 | — |
-| [0x439ac](0x439ac.c) | `cJSON_DetachItemFromObject` | 功能未能确认；可见对 cJSON\_DetachItemFromArray、tolower 的调用。 | 待确认 | — |
-| [0x43a0c](0x43a0c.c) | `cJSON_DeleteItemFromObject` | 功能未能确认；可见对 cJSON\_DetachItemFromObject、cJSON\_Delete 的调用。 | 待确认 | — |
-| [0x43a1c](0x43a1c.c) | `cJSON_ReplaceItemInArray` | 功能未能确认；可见对 cJSON\_Delete 的调用。 | 待确认 | — |
-| [0x43a6c](0x43a6c.c) | `cJSON_ReplaceItemInObject` | 功能未能确认；可见对 strlen、memcpy 的调用。 | 待确认 | — |
-| [0x43b10](0x43b10.c) | `cJSON_CreateNull` | 功能未能确认。 | 待确认 | — |
-| [0x43b3c](0x43b3c.c) | `cJSON_CreateTrue` | 功能未能确认。 | 待确认 | — |
-| [0x43b68](0x43b68.c) | `cJSON_CreateFalse` | 功能未能确认。 | 待确认 | — |
-| [0x43b94](0x43b94.c) | `cJSON_CreateBool` | 功能未能确认。 | 待确认 | — |
-| [0x43bc4](0x43bc4.c) | `cJSON_CreateNumber` | 功能未能确认。 | 待确认 | — |
-| [0x43c08](0x43c08.c) | `cJSON_CreateString` | 功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x43c54](0x43c54.c) | `cJSON_CreateArray` | 功能未能确认。 | 待确认 | — |
-| [0x43c80](0x43c80.c) | `cJSON_CreateObject` | 功能未能确认。 | 待确认 | — |
-| [0x43cac](0x43cac.c) | `cJSON_CreateIntArray` | 功能未能确认；可见对 cJSON\_CreateArray、VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x43d00](0x43d00.c) | `cJSON_CreateFloatArray` | 功能未能确认；可见对 cJSON\_CreateArray、cJSON\_CreateNumber 的调用。 | 待确认 | — |
-| [0x43d5c](0x43d5c.c) | `cJSON_CreateDoubleArray` | 功能未能确认；可见对 cJSON\_CreateArray、cJSON\_CreateNumber 的调用。 | 待确认 | — |
-| [0x43db0](0x43db0.c) | `cJSON_CreateStringArray` | 功能未能确认；可见对 cJSON\_CreateArray、cJSON\_CreateString 的调用。 | 待确认 | — |
-| [0x43e08](0x43e08.c) | `cJSON_Duplicate` | 功能未能确认；可见对 strlen、cJSON\_Delete 的调用。 | 待确认 | — |
-| [0x43f10](0x43f10.c) | `cJSON_Minify` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x440c4](0x440c4.c) | `FUN_000440c4` | 功能未能确认；可见对 memcmp、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x443b8](0x443b8.c) | `FUN_000443b8` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
+| [0x42c7c](0x42c7c.c) | `FUN_00042c7c` | 解析 JSON 值：识别 null/true/false、字符串、数字（含指数与小数）、数组和对象，并递归构建 cJSON 节点。 | 已确认（静态）、重点复核 | — |
+| [0x42fd4](0x42fd4.c) | `cJSON_ParseWithOpts` | 分配 cJSON 根节点并解析输入文本，可选要求末尾无多余字符，失败时释放节点并返回空。 | 已确认（静态）、重点复核 | — |
+| [0x43078](0x43078.c) | `cJSON_Parse` | cJSON 解析入口：以允许尾部多余字符模式调用 cJSON\_ParseWithOpts。 | 已确认（静态）、重点复核 | — |
+| [0x43080](0x43080.c) | `cJSON_Print` | 以缩进格式打印 cJSON 节点：按类型输出文本，数组/对象递归生成子项并用逗号换行拼接。 | 已确认（静态）、重点复核 | — |
+| [0x43400](0x43400.c) | `cJSON_PrintUnformatted` | 以无缩进紧凑格式打印 cJSON 节点，逻辑同 cJSON\_Print 但去除换行与缩进。 | 已确认（静态）、重点复核 | — |
+| [0x43768](0x43768.c) | `cJSON_GetArraySize` | 统计 cJSON 数组的链表长度，返回元素个数。 | 已确认（静态）、重点复核 | — |
+| [0x4377c](0x4377c.c) | `cJSON_GetArrayItem` | 按索引查找 cJSON 数组元素，越界时返回空指针。 | 已确认（静态）、重点复核 | — |
+| [0x43794](0x43794.c) | `cJSON_GetObjectItem` | 在 cJSON 对象中按名称查找子项，比较键名时使用 tolower 不区分大小写。 | 已确认（静态）、重点复核 | — |
+| [0x437e4](0x437e4.c) | `cJSON_AddItemToArray` | 把已有 cJSON 节点追加到目标数组的子节点链表末尾。 | 已确认（静态）、重点复核 | — |
+| [0x437fc](0x437fc.c) | `cJSON_AddItemToObject` | 把子节点以指定键名加入 cJSON 对象：先释放旧键并复制新键字符串，再挂到子链表末尾。 | 已确认（静态）、重点复核 | — |
+| [0x4384c](0x4384c.c) | `cJSON_AddItemReferenceToArray` | 把参数节点的副本作为引用节点加入 cJSON 数组，复制结构而不复制其内容。 | 已确认（静态）、重点复核 | — |
+| [0x438cc](0x438cc.c) | `cJSON_AddItemReferenceToObject` | 把参数节点的副本作为引用节点加入指定键名的 cJSON 对象，并为节点复制键字符串。 | 已确认（静态）、重点复核 | — |
+| [0x43958](0x43958.c) | `cJSON_DetachItemFromArray` | 从 cJSON 数组中按索引摘除元素，更新前后相邻节点指针并返回被摘除节点。 | 已确认（静态）、重点复核 | — |
+| [0x4399c](0x4399c.c) | `cJSON_DeleteItemFromArray` | 删除 cJSON 数组中指定索引的元素：先摘除再调用 cJSON\_Delete 释放。 | 已确认（静态）、重点复核 | — |
+| [0x439ac](0x439ac.c) | `cJSON_DetachItemFromObject` | 从 cJSON 对象中按不区分大小写的键名摘除子项并返回该节点。 | 已确认（静态）、重点复核 | — |
+| [0x43a0c](0x43a0c.c) | `cJSON_DeleteItemFromObject` | 删除 cJSON 对象中指定键名的子项：摘除后释放该节点。 | 已确认（静态）、重点复核 | — |
+| [0x43a1c](0x43a1c.c) | `cJSON_ReplaceItemInArray` | 替换 cJSON 数组中指定索引的元素：更新链表指针、摘除旧节点并释放。 | 已确认（静态）、重点复核 | — |
+| [0x43a6c](0x43a6c.c) | `cJSON_ReplaceItemInObject` | 替换 cJSON 对象中指定键名的子项：复制新键名、替换链表中节点并删除旧节点。 | 已确认（静态）、重点复核 | — |
+| [0x43b10](0x43b10.c) | `cJSON_CreateNull` | 创建 cJSON null 类型节点并初始化链表指针。 | 已确认（静态）、重点复核 | — |
+| [0x43b3c](0x43b3c.c) | `cJSON_CreateTrue` | 创建 cJSON true 类型节点并初始化链表指针。 | 已确认（静态）、重点复核 | — |
+| [0x43b68](0x43b68.c) | `cJSON_CreateFalse` | 创建 cJSON false 类型节点并初始化链表指针。 | 已确认（静态）、重点复核 | — |
+| [0x43b94](0x43b94.c) | `cJSON_CreateBool` | 创建 cJSON 布尔类型节点，按参数非零与否设置 true/false 类型。 | 已确认（静态）、重点复核 | — |
+| [0x43bc4](0x43bc4.c) | `cJSON_CreateNumber` | 创建 cJSON 数字节点：分配节点、设类型为3并把 double 参数写入值字段。 | 已确认（静态）、重点复核 | — |
+| [0x43c08](0x43c08.c) | `cJSON_CreateString` | 创建 cJSON 字符串节点：分配节点并复制输入字符串到键字段。 | 已确认（静态）、重点复核 | — |
+| [0x43c54](0x43c54.c) | `cJSON_CreateArray` | 创建 cJSON 数组类型节点并初始化子链表。 | 已确认（静态）、重点复核 | — |
+| [0x43c80](0x43c80.c) | `cJSON_CreateObject` | 创建 cJSON 对象类型节点并初始化子链表。 | 已确认（静态）、重点复核 | — |
+| [0x43cac](0x43cac.c) | `cJSON_CreateIntArray` | 创建 cJSON 整数数组：创建数组节点并把输入整型数组逐项转换为 number 节点挂链。 | 已确认（静态）、重点复核 | — |
+| [0x43d00](0x43d00.c) | `cJSON_CreateFloatArray` | 创建 cJSON 浮点数组：把 float 数组逐项转换为 number 节点并链接到新数组。 | 已确认（静态）、重点复核 | — |
+| [0x43d5c](0x43d5c.c) | `cJSON_CreateDoubleArray` | 创建 cJSON 双精度数组：把 double 数组逐项转换为 number 节点并链接。 | 已确认（静态）、重点复核 | — |
+| [0x43db0](0x43db0.c) | `cJSON_CreateStringArray` | 创建 cJSON 字符串数组：把字符串指针数组逐项复制为字符串节点并链接。 | 已确认（静态）、重点复核 | — |
+| [0x43e08](0x43e08.c) | `cJSON_Duplicate` | 复制 cJSON 节点树：递归复制类型、值、键名及子节点链表，失败时释放已复制部分。 | 已确认（静态）、重点复核 | — |
+| [0x43f10](0x43f10.c) | `cJSON_Minify` | 压缩 JSON 文本：去除空白、单行/多行注释，并保留字符串字面量内容。 | 已确认（静态）、重点复核 | — |
+| [0x440c4](0x440c4.c) | `FUN_000440c4` | 在 TDL 三槽位链路密钥表中写入或覆盖指定设备的密钥，维护最近使用顺序并记录调试日志。 | 已确认（静态）、重点复核 | — |
+| [0x443b8](0x443b8.c) | `FUN_000443b8` | 按蓝牙地址从 TDL 三槽位表中查询链路密钥，找到且非全零时复制16字节密钥并返回1。 | 已确认（静态）、重点复核 | — |
 | [0x445dc](0x445dc.c) | `get_bt_tdl_instance` | 读取 bt\_tdl\_instance。 | 已注释 | — |
-| [0x445e8](0x445e8.c) | `FUN_000445e8` | 功能未能确认；可见对 app\_get\_database、get\_bt\_tdl\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000446c4） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x445e8](0x445e8.c) | `FUN_000445e8` | 从应用数据库定位 TDL 存储区并清理无效或全零的绑定记录，压缩索引数组。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000446c4） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x446d8](0x446d8.c) | `parse_config_file` | 解析 config\_file。 | 已注释 | — |
-| [0x4538c](0x4538c.c) | `FUN_0004538c` | 功能未能确认；可见对 strlen、memcpy 的调用。 | 待确认 | — |
+| [0x4538c](0x4538c.c) | `FUN_0004538c` | 加载蓝牙默认配置与外部 btDefSetting.json：解析键值对并校验型号、串口、HFP/A2DP/AVRCP/SPP 等开关后写入全局配置。 | 已确认（静态）、重点复核 | — |
 | [0x45c9c](0x45c9c.c) | `get_global_config` | 读取 global\_config。 | 已注释 | — |
 | [0x45cb8](0x45cb8.c) | `init_global_config` | 初始化 global\_config。 | 已注释 | — |
-| [0x45e80](0x45e80.c) | `a2dp_sink_audio_suspend` | 功能未能确认；可见对 a2dp\_sink\_audio\_stop、bw\_debug 的调用。 | 待确认 | — |
-| [0x45ea8](0x45ea8.c) | `a2dp_sink_audio_resume` | 功能未能确认；可见对 bw\_debug、memcmp 的调用。 | 待确认 | — |
-| [0x45edc](0x45edc.c) | `btAPI_A2DP_SNK_Disconnect` | 功能未能确认；可见对 lib\_avdtp\_disconnect 的调用。 | 待确认 | — |
+| [0x45e80](0x45e80.c) | `a2dp_sink_audio_suspend` | 挂起 A2DP 音频：调用 a2dp\_sink\_audio\_stop 停止音频，并在状态为5时输出调试日志。 | 已确认（静态）、重点复核 | — |
+| [0x45ea8](0x45ea8.c) | `a2dp_sink_audio_resume` | 恢复 A2DP 音频：校验挂起标志与编解码状态/远端地址后，将解码状态置10并恢复输出。 | 已确认（静态）、重点复核 | — |
+| [0x45edc](0x45edc.c) | `btAPI_A2DP_SNK_Disconnect` | A2DP Sink 断开接口：状态≥3时调用 lib\_avdtp\_disconnect，返回0x50，否则返回0x53。 | 已确认（静态）、重点复核 | — |
 | [0x45efc](0x45efc.c) | `a2dp_sink_get_samplerate` | 返回全局数据 DAT\_0012650a。 | 已注释 | — |
-| [0x45f08](0x45f08.c) | `a2dp_sink_link_lost` | 功能未能确认。 | 待确认 | — |
+| [0x45f08](0x45f08.c) | `a2dp_sink_link_lost` | 判断 A2DP 链路是否因远端断链丢失（状态字段等于8）。 | 已确认（静态）、重点复核 | — |
 | [0x45f20](0x45f20.c) | `a2dp_sink_get_state` | 返回表达式 (undefined1)DAT\_00126500 的值。 | 已注释 | — |
-| [0x45f2c](0x45f2c.c) | `a2dp_sink_get_connecting_device` | 功能未能确认；可见对 a2dp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x45f58](0x45f58.c) | `a2dp_sink_get_connected_device` | 功能未能确认；可见对 a2dp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x45f84](0x45f84.c) | `a2dp_sink_service_regiser` | 功能未能确认；可见对 bw\_debug、lib\_avdtp\_unregister\_service 的调用。 | 待确认 | — |
-| [0x45fe4](0x45fe4.c) | `a2dp_sink_set_state` | 功能未能确认；可见对 app\_is\_profile\_enabled、get\_global\_config 的调用。 | 待确认 | — |
-| [0x46424](0x46424.c) | `a2dp_sink_evt_callback` | 功能未能确认；检查函数指针 DAT\_00126510 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046498） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x46574](0x46574.c) | `btAPI_A2DP_SNK_Connect` | 功能未能确认；可见对 hfp\_sink\_get\_connected\_device、app\_get\_paired\_device 的调用。 | 待确认 | — |
-| [0x465ec](0x465ec.c) | `a2dp_sink_init` | 功能未能确认；可见对 app\_is\_profile\_enabled、a2dp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x46614](0x46614.c) | `a2dp_sink_audio_start` | 功能未能确认；可见对 a2dp\_sink\_get\_state、bw\_debug 的调用。 | 待确认 | — |
-| [0x466bc](0x466bc.c) | `a2dp_decoder_frames_put` | 功能未能确认。 | 待确认 | — |
-| [0x466cc](0x466cc.c) | `a2dp_decoder_frames_get` | 功能未能确认。 | 待确认 | — |
-| [0x466e4](0x466e4.c) | `a2dp_decoder_frames_reset` | 功能未能确认；可见对 get\_fifo\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00046716） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
-| [0x4671c](0x4671c.c) | `a2dp_sink_audio_disconnect` | 功能未能确认；可见对 get\_fifo\_instance、bw\_debug 的调用。 | 待确认 | — |
-| [0x46774](0x46774.c) | `a2dp_sink_audio_stop` | 功能未能确认；可见对 MessageCancel、a2dp\_sink\_audio\_disconnect 的调用。 | 待确认 | — |
+| [0x45f2c](0x45f2c.c) | `a2dp_sink_get_connecting_device` | 查询 A2DP 是否正在连接并返回标志。 | 已确认（静态）、重点复核 | — |
+| [0x45f58](0x45f58.c) | `a2dp_sink_get_connected_device` | 查询 A2DP 是否已连接（状态&gt;2）。 | 已确认（静态）、重点复核 | — |
+| [0x45f84](0x45f84.c) | `a2dp_sink_service_regiser` | 注册/注销 A2DP AVDTP 服务：参数非零时注册服务并保存句柄，为零时注销。 | 已确认（静态）、重点复核 | — |
+| [0x45fe4](0x45fe4.c) | `a2dp_sink_set_state` | 推进 A2DP Sink 状态机：登记/注销服务和事件通知、更新 profile 状态，并在各状态启动连接器或 AVRCP/HFP 联动。 | 已确认（静态）、重点复核 | — |
+| [0x46424](0x46424.c) | `a2dp_sink_evt_callback` | 处理 A2DP 事件回调：按 OPEN/OPENING/START/SUSPEND/CLOSED/CAP\_INFO 事件更新状态并记录日志。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00046498） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x46574](0x46574.c) | `btAPI_A2DP_SNK_Connect` | A2DP Sink 连接接口：IDLE 时取已连接 HFP 地址或配对设备地址，调用 lib\_avdtp\_connect 并进入连接中状态。 | 已确认（静态）、重点复核 | — |
+| [0x465ec](0x465ec.c) | `a2dp_sink_init` | 初始化 A2DP Sink 实例：按 profile 使能状态清零状态区并投递初始消息。 | 已确认（静态）、重点复核 | — |
+| [0x46614](0x46614.c) | `a2dp_sink_audio_start` | 启动 A2DP 音频播放：检查状态并发起音频/解码流程，失败或繁忙时记录日志并投递重试消息。 | 已确认（静态）、重点复核 | — |
+| [0x466bc](0x466bc.c) | `a2dp_decoder_frames_put` | A2DP 解码帧计数累加：把已接收帧计数加1（用于缓冲/丢帧统计）。 | 已确认（静态）、重点复核 | — |
+| [0x466cc](0x466cc.c) | `a2dp_decoder_frames_get` | A2DP 解码帧计数读取：当已用计数大于读取计数时递增读取指针。 | 已确认（静态）、重点复核 | — |
+| [0x466e4](0x466e4.c) | `a2dp_decoder_frames_reset` | 重置 A2DP 解码帧计数并清空/重开 FIFO 通道7。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00046716） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x4671c](0x4671c.c) | `a2dp_sink_audio_disconnect` | 断开 A2DP 音频链路：关闭 FIFO 通道、回调 HAL 停止音频并重置解码帧计数。 | 已确认（静态）、重点复核 | — |
+| [0x46774](0x46774.c) | `a2dp_sink_audio_stop` | 停止 A2DP 音频：取消定时消息0x32、断开音频并调用 HAL 停止接口，输出调试日志。 | 已确认（静态）、重点复核 | — |
 | [0x467b0](0x467b0.c) | `a2dp_decoder_frames_count` | 返回表达式 (int)DAT\_0012656c - DAT\_0012656c.\_4\_4\_ 的值。 | 已注释 | — |
-| [0x467c0](0x467c0.c) | `a2dp_sink_audio_connect` | 功能未能确认；可见对 MessageCancel、get\_fifo\_instance 的调用。 | 待确认 | — |
-| [0x46838](0x46838.c) | `a2dp_codec_handle_audio_data` | 功能未能确认；可见对 get\_fifo\_instance、bw\_debug 的调用。 | 待确认 | — |
-| [0x46d88](0x46d88.c) | `a2dp_codec_handle_cap` | 功能未能确认；可见对 bw\_debug、AT\_INDICATE\_A2DP\_CODEC\_INFO 的调用。 | 待确认 | — |
-| [0x47098](0x47098.c) | `btAPI_A2DP_Mute_Speaker` | 功能未能确认；可见对 a2dp\_sink\_get\_state、MessageSendLater 的调用。 | 待确认 | — |
-| [0x4710c](0x4710c.c) | `a2dp_codec_init` | 功能未能确认；可见将 0 写入 \_DAT\_00126560 的操作。 | 待确认 | — |
-| [0x47158](0x47158.c) | `FUN_00047158` | 功能未能确认；可见对 MessageSendLater、MessageInQueue 的调用。 | 待确认 | — |
-| [0x47470](0x47470.c) | `avrcp_ct_perform_operation` | 功能未能确认；可见对 lib\_avctp\_controller\_can\_perform\_operation、lib\_avctp\_controller\_disconnect 的调用。 | 待确认 | — |
-| [0x47958](0x47958.c) | `avrcp_ct_refresh_playback_status` | 功能未能确认；可见对 AT\_INDICATE\_AVRC\_PLAYBACK\_STAT、app\_is\_profile\_enabled 的调用。 | 待确认 | — |
-| [0x47a44](0x47a44.c) | `avrcp_ct_set_busy` | 功能未能确认；可见对 MessageSendLater 的调用。 | 待确认 | — |
+| [0x467c0](0x467c0.c) | `a2dp_sink_audio_connect` | 连接 A2DP 音频：取消重连定时器、统计 FIFO 余量并启动 HAL 音频后置连接标志。 | 已确认（静态）、重点复核 | — |
+| [0x46838](0x46838.c) | `a2dp_codec_handle_audio_data` | 处理 A2DP 音频数据包：按 RTP 序号/时间戳判断乱序与溢出，抽取 SBC 帧送入 FIFO 并统计欠载/过载。 | 已确认（静态）、重点复核 | — |
+| [0x46d88](0x46d88.c) | `a2dp_codec_handle_cap` | 解析 A2DP 对端能力信息：判断 SBC/AAC 编码参数并上报 AT\_INDICATE\_A2DP\_CODEC\_INFO。 | 已确认（静态）、重点复核 | — |
+| [0x47098](0x47098.c) | `btAPI_A2DP_Mute_Speaker` | A2DP 扬声器静音接口：在已连接状态下切换静音标志并投递消息/上报事件。 | 已确认（静态）、重点复核 | — |
+| [0x4710c](0x4710c.c) | `a2dp_codec_init` | 初始化 A2DP 编解码全局状态，清零计数器并从应用配置填充参数。 | 已确认（静态）、重点复核 | — |
+| [0x47158](0x47158.c) | `FUN_00047158` | 处理 AVRCP 跟踪状态刷新定时消息：按事件号分别取消或投递0x39/0x3a消息并检查 A2DP 状态。 | 已确认（静态）、重点复核 | — |
+| [0x47470](0x47470.c) | `avrcp_ct_perform_operation` | 执行 AVRCP 控制器操作：按操作码分派播放/暂停/停止/切歌/音量/查询播放状态/设置随机与重复模式等 AVCTP 控制器调用。 | 已确认（静态）、重点复核 | — |
+| [0x47958](0x47958.c) | `avrcp_ct_refresh_playback_status` | 刷新 AVRCP 播放状态：根据过滤条件上报 AT\_INDICATE\_AVRC\_PLAYBACK\_STAT，安排重试/刷新消息并在未连接时启动连接器。 | 已确认（静态）、重点复核 | — |
+| [0x47a44](0x47a44.c) | `avrcp_ct_set_busy` | 设置 AVRCP 控制器忙标志并投递500ms超时消息0x38，已有忙标志时返回0。 | 已确认（静态）、重点复核 | — |
 | [0x47a74](0x47a74.c) | `btAPI_AVRCP_CT_Get_Track_Info` | 将调用转交给 avrcp\_ct\_perform\_operation。 | 已注释 | — |
-| [0x47a7c](0x47a7c.c) | `btAPI_AVRCP_CT_Get_TRACK_Status` | 功能未能确认；可见对 app\_is\_profile\_enabled、MessageInQueue 的调用。 | 待确认 | — |
-| [0x47ae8](0x47ae8.c) | `btAPI_AVRCP_CT_Play` | 功能未能确认；可见对 hfp\_sink\_get\_state、avrcp\_ct\_set\_busy 的调用。 | 待确认 | — |
-| [0x47b50](0x47b50.c) | `btAPI_AVRCP_CT_Pause` | 功能未能确认；可见对 MessageCancel、avrcp\_ct\_set\_busy 的调用。 | 待确认 | — |
-| [0x47b84](0x47b84.c) | `btAPI_AVRCP_CT_Play_Pause` | 功能未能确认；可见对 hfp\_sink\_get\_state、btAPI\_AVRCP\_CT\_Play 的调用。 | 待确认 | — |
-| [0x47c00](0x47c00.c) | `btAPI_AVRCP_CT_Stop` | 功能未能确认；可见对 MessageCancel、avrcp\_ct\_perform\_operation 的调用。 | 待确认 | — |
-| [0x47c24](0x47c24.c) | `btAPI_AVRCP_CT_Backward` | 功能未能确认；可见对 avrcp\_ct\_set\_busy、avrcp\_ct\_perform\_operation 的调用。 | 待确认 | — |
-| [0x47c50](0x47c50.c) | `btAPI_AVRCP_CT_Forward` | 功能未能确认；可见对 avrcp\_ct\_set\_busy、avrcp\_ct\_perform\_operation 的调用。 | 待确认 | — |
-| [0x47c7c](0x47c7c.c) | `btAPI_AVRCP_CT_Volume_Up` | 功能未能确认；可见对 avrcp\_ct\_set\_busy、avrcp\_ct\_perform\_operation 的调用。 | 待确认 | — |
-| [0x47cac](0x47cac.c) | `btAPI_AVRCP_CT_Volume_Down` | 功能未能确认；可见对 avrcp\_ct\_set\_busy、avrcp\_ct\_perform\_operation 的调用。 | 待确认 | — |
-| [0x47cdc](0x47cdc.c) | `btAPI_AVRCP_CT_Player_Config` | 功能未能确认；可见对 avrcp\_ct\_perform\_operation 的调用。 | 待确认 | — |
-| [0x47d3c](0x47d3c.c) | `btAPI_AVRCP_CT_Disconnect` | 功能未能确认；可见对 avrcp\_ct\_perform\_operation 的调用。 | 待确认 | — |
+| [0x47a7c](0x47a7c.c) | `btAPI_AVRCP_CT_Get_TRACK_Status` | 获取 AVRCP 曲目状态接口：检查 profile/连接状态并按配置排队周期刷新，调用 avrcp\_ct\_perform\_operation(0x20)。 | 已确认（静态）、重点复核 | — |
+| [0x47ae8](0x47ae8.c) | `btAPI_AVRCP_CT_Play` | AVRCP 播放接口：检查 HFP/AVRCP 状态并设置忙标志后调用 avrcp\_ct\_perform\_operation(1)，未连接时触发 A2DP 连接器。 | 已确认（静态）、重点复核 | — |
+| [0x47b50](0x47b50.c) | `btAPI_AVRCP_CT_Pause` | AVRCP 暂停接口：取消0x36消息、设置忙标志并调用 avrcp\_ct\_perform\_operation(2)，状态不匹配返回0x53。 | 已确认（静态）、重点复核 | — |
+| [0x47b84](0x47b84.c) | `btAPI_AVRCP_CT_Play_Pause` | AVRCP 播放/暂停切换接口：按当前播放标志决定调用 Play 或 Pause，并在成功切换后翻转状态。 | 已确认（静态）、重点复核 | — |
+| [0x47c00](0x47c00.c) | `btAPI_AVRCP_CT_Stop` | AVRCP 停止接口：取消0x36消息并在已连接时调用 avrcp\_ct\_perform\_operation(4)。 | 已确认（静态）、重点复核 | — |
+| [0x47c24](0x47c24.c) | `btAPI_AVRCP_CT_Backward` | AVRCP 上一曲接口：设置忙标志并在已连接时调用 avrcp\_ct\_perform\_operation(0x10)。 | 已确认（静态）、重点复核 | — |
+| [0x47c50](0x47c50.c) | `btAPI_AVRCP_CT_Forward` | AVRCP 下一曲接口：设置忙标志并在已连接时调用 avrcp\_ct\_perform\_operation(8)。 | 已确认（静态）、重点复核 | — |
+| [0x47c7c](0x47c7c.c) | `btAPI_AVRCP_CT_Volume_Up` | AVRCP 音量加接口：设置忙标志并在已连接时调用 avrcp\_ct\_perform\_operation(0x1000)。 | 已确认（静态）、重点复核 | — |
+| [0x47cac](0x47cac.c) | `btAPI_AVRCP_CT_Volume_Down` | AVRCP 音量减接口：设置忙标志并在已连接时调用 avrcp\_ct\_perform\_operation(0x2000)。 | 已确认（静态）、重点复核 | — |
+| [0x47cdc](0x47cdc.c) | `btAPI_AVRCP_CT_Player_Config` | 配置 AVRCP 播放器参数：校验连接与参数范围，选择随机/重复模式操作码并调用 avrcp\_ct\_perform\_operation。 | 已确认（静态）、重点复核 | — |
+| [0x47d3c](0x47d3c.c) | `btAPI_AVRCP_CT_Disconnect` | AVRCP 控制器断开接口：已连接时调用 avrcp\_ct\_perform\_operation(0x800)。 | 已确认（静态）、重点复核 | — |
 | [0x47d58](0x47d58.c) | `avrcp_ct_get_cid` | 返回全局数据 DAT\_001265a4。 | 已注释 | — |
 | [0x47d64](0x47d64.c) | `avrcp_ct_get_state` | 返回表达式 (undefined1)DAT\_00126598 的值。 | 已注释 | — |
 | [0x47d70](0x47d70.c) | `avrcp_ct_get_playback_state` | 返回表达式 (undefined1)DAT\_001265a8 的值。 | 已注释 | — |
 | [0x47d7c](0x47d7c.c) | `avrcp_ct_get_coverart_psm` | 返回全局数据 DAT\_001265ae。 | 已注释 | — |
-| [0x47d88](0x47d88.c) | `avrcp_ct_get_connected_device` | 功能未能确认。 | 待确认 | — |
-| [0x47dac](0x47dac.c) | `avrcp_ct_notification_trackchanged` | 功能未能确认；可见对 bw\_debug、lib\_avctp\_controller\_enable\_notification 的调用。 | 待确认 | — |
-| [0x47dd0](0x47dd0.c) | `avrcp_ct_service_regiser` | 功能未能确认；可见对 lib\_avctp\_controller\_unregister\_service、lib\_avctp\_controller\_register\_service 的调用。 | 待确认 | — |
-| [0x47e18](0x47e18.c) | `avrcp_ct_set_state` | 功能未能确认；可见对 app\_is\_profile\_enabled、get\_global\_config 的调用。 | 待确认 | — |
-| [0x48038](0x48038.c) | `avrcp_ct_evt_callback` | 功能未能确认；可见对 reverse\_bd\_addr、avrcp\_ct\_set\_state 的调用。 | 待确认 | — |
-| [0x485d0](0x485d0.c) | `btAPI_AVRCP_CT_Connect` | 功能未能确认；可见对 a2dp\_sink\_get\_connected\_device、lib\_avctp\_controller\_connect 的调用。 | 待确认 | — |
-| [0x48620](0x48620.c) | `avrcp_ct_init` | 功能未能确认；可见对 app\_is\_profile\_enabled、browsing\_init 的调用。 | 待确认 | — |
-| [0x4864c](0x4864c.c) | `FUN_0004864c` | 功能未能确认；可见对 big\_endian\_read\_16、memcpy 的调用。 | 待确认 | — |
-| [0x487f0](0x487f0.c) | `btAPI_AVRCP_CT_BROWSING_PlayItem` | 功能未能确认；可见对 lib\_avrcp\_controller\_play\_item\_for\_scope、bw\_debug 的调用。 | 待确认 | — |
+| [0x47d88](0x47d88.c) | `avrcp_ct_get_connected_device` | 查询 AVRCP 控制器是否已连接（状态==3）。 | 已确认（静态）、重点复核 | — |
+| [0x47dac](0x47dac.c) | `avrcp_ct_notification_trackchanged` | 启用 AVRCP 曲目切换通知：记录日志并调用 lib\_avctp\_controller\_enable\_notification(cid,2)。 | 已确认（静态）、重点复核 | — |
+| [0x47dd0](0x47dd0.c) | `avrcp_ct_service_regiser` | 注册/注销 AVRCP 控制器 AVCTP 服务：按参数登记服务并保存句柄。 | 已确认（静态）、重点复核 | — |
+| [0x47e18](0x47e18.c) | `avrcp_ct_set_state` | AVRCP 控制器状态机切换：初始化和注册服务、更新 profile 状态、启停连接器，并在断开时清理 browsing/coverart 子模块。 | 已确认（静态）、重点复核 | — |
+| [0x48038](0x48038.c) | `avrcp_ct_evt_callback` | 处理 AVRCP 事件回调：按连接/断开/SDP 特性/播放状态/曲目变化等事件更新状态并同步 browsing/coverart 子模块。 | 已确认（静态）、重点复核 | — |
+| [0x485d0](0x485d0.c) | `btAPI_AVRCP_CT_Connect` | AVRCP 控制器连接接口：空闲状态时选择已连接 A2DP 地址或入参地址，调用 lib\_avctp\_controller\_connect 并进入连接中状态。 | 已确认（静态）、重点复核 | — |
+| [0x48620](0x48620.c) | `avrcp_ct_init` | 初始化 AVRCP 控制器：按 profile 开关清零状态、读取封面路径/浏览配置，注册 browsing 与 coverart 子模块。 | 已确认（静态）、重点复核 | — |
+| [0x4864c](0x4864c.c) | `FUN_0004864c` | 格式化 AVRCP 浏览列表项事件：把 Folder/Media/Player 项及名称通过 AT\_INDICATE(0x39) 以 F/M/P/R 行上报。 | 已确认（静态）、重点复核 | — |
+| [0x487f0](0x487f0.c) | `btAPI_AVRCP_CT_BROWSING_PlayItem` | AVRCP 浏览播放曲目接口：已连接浏览服务时调用 lib\_avrcp\_controller\_play\_item\_for\_scope 播放指定项。 | 已确认（静态）、重点复核 | — |
 | [0x48834](0x48834.c) | `browsing_fresh_list` | 将调用转交给 lib\_avbp\_ct\_browse\_now\_playing\_list。 | 已注释 | — |
-| [0x48848](0x48848.c) | `browsing_disconnect_remote` | 功能未能确认；可见对 l2cap\_disconnect 的调用。 | 待确认 | — |
-| [0x48860](0x48860.c) | `browsing_set_state` | 功能未能确认；可见对 lib\_avbp\_ct\_init、MessageSendLater 的调用。 | 待确认 | — |
-| [0x488f0](0x488f0.c) | `browsing_evt_callback` | 功能未能确认；可见对 avrcp\_ct\_get\_cid、lib\_avctp\_controller\_enable\_notification 的调用。 | 待确认 | — |
-| [0x48aa0](0x48aa0.c) | `btAPI_AVRCP_CT_BROWSING_GetPlayer` | 功能未能确认；可见对 lib\_avbp\_ct\_get\_media\_players、bw\_debug 的调用。 | 待确认 | — |
-| [0x48aec](0x48aec.c) | `btAPI_AVRCP_CT_BROWSING_SetPlayer` | 功能未能确认；可见对 lib\_avbp\_ct\_set\_browsed\_player、bw\_debug 的调用。 | 待确认 | — |
-| [0x48b34](0x48b34.c) | `btAPI_AVRCP_CT_BROWSING_GetFolder` | 功能未能确认；可见对 lib\_avbp\_ct\_browse\_file\_system、bw\_debug 的调用。 | 待确认 | — |
-| [0x48b80](0x48b80.c) | `btAPI_AVRCP_CT_BROWSING_SetFolder` | 功能未能确认；可见对 mem\_is\_zero、lib\_avbp\_ct\_change\_path 的调用。 | 待确认 | — |
-| [0x48be4](0x48be4.c) | `btAPI_AVRCP_CT_BROWSING_NowPlayingList` | 功能未能确认；可见对 lib\_avbp\_ct\_browse\_now\_playing\_list、bw\_debug 的调用。 | 待确认 | — |
-| [0x48c30](0x48c30.c) | `browsing_connect_remote` | 功能未能确认；可见对 avrcp\_ct\_get\_connected\_device、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x48c8c](0x48c8c.c) | `browsing_init` | 功能未能确认；可见将 0 写入 \_DAT\_00126c2c 的操作。 | 待确认 | — |
-| [0x48cbc](0x48cbc.c) | `FUN_00048cbc` | 功能未能确认；可见对 strcpy、strcat 的调用。 | 待确认 | — |
-| [0x48da8](0x48da8.c) | `coverart_disconnect_remote` | 功能未能确认；可见对 goep\_client\_disconnect 的调用。 | 待确认 | — |
-| [0x48dbc](0x48dbc.c) | `btAPI_AVRCP_CT_COVERART_SetPath` | 功能未能确认；可见对 memcpy、bw\_debug 的调用。 | 待确认 | — |
-| [0x48e10](0x48e10.c) | `coverart_set_state` | 功能未能确认；可见对 lib\_bip\_client\_init、remove\_path 的调用。 | 待确认 | — |
-| [0x48ea8](0x48ea8.c) | `coverart_evt_callback` | 功能未能确认；可见对 reverse\_bd\_addr、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x49034](0x49034.c) | `coverart_connect_remote` | 功能未能确认；可见对 avrcp\_ct\_get\_coverart\_psm、avrcp\_ct\_get\_connected\_device 的调用。 | 待确认 | — |
-| [0x4909c](0x4909c.c) | `coverart_pull_image` | 功能未能确认；可见对 strcpy、strcat 的调用。 | 待确认 | — |
-| [0x49190](0x49190.c) | `coverart_init` | 功能未能确认；可见对 get\_global\_config、strcpy 的调用。 | 待确认 | — |
-| [0x49228](0x49228.c) | `FUN_00049228` | 功能未能确认；可见对 bw\_debug、get\_bt\_nvm\_database 的调用。 | 待确认 | — |
-| [0x492ac](0x492ac.c) | `hfp_sink_send_sco` | 功能未能确认；可见对 get\_bt\_nvm\_database、get\_fifo\_instance 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00049326） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x49340](0x49340.c) | `hfp_sink_audio_stop` | 功能未能确认；可见对 MessageCancel、bw\_debug 的调用。 | 待确认 | — |
-| [0x49380](0x49380.c) | `hfp_sink_terminate_ringtone` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x493b0](0x493b0.c) | `hfp_sink_audio_start` | 功能未能确认；可见对 hfp\_sink\_terminate\_ringtone、bw\_debug 的调用。 | 待确认 | — |
-| [0x49478](0x49478.c) | `hfp_sink_audio_resume` | 功能未能确认；可见对 bw\_debug、hfp\_sink\_audio\_stop 的调用。 | 待确认 | — |
-| [0x494dc](0x494dc.c) | `hfp_sink_set_call_name` | 功能未能确认；可见对 memcpy、AT\_INDICATE 的调用。 | 待确认 | — |
-| [0x49554](0x49554.c) | `hfp_sink_check_audio_route` | 功能未能确认；可见对 AT\_INDICATE\_HFP\_AUDIO 的调用。 | 待确认 | — |
+| [0x48848](0x48848.c) | `browsing_disconnect_remote` | 断开 AVRCP 浏览远端 L2CAP 通道：浏览已连接时调用 l2cap\_disconnect。 | 已确认（静态）、重点复核 | — |
+| [0x48860](0x48860.c) | `browsing_set_state` | 切换 AVRCP 浏览状态：更新状态字段、取消/投递超时消息并调用 lib\_avbp\_ct\_init。 | 已确认（静态）、重点复核 | — |
+| [0x488f0](0x488f0.c) | `browsing_evt_callback` | 处理 AVRCP 浏览事件回调：按连接/断开/操作完成事件更新状态并通知 AT\_INDICATE。 | 已确认（静态）、重点复核 | — |
+| [0x48aa0](0x48aa0.c) | `btAPI_AVRCP_CT_BROWSING_GetPlayer` | 获取 AVRCP 浏览播放器列表接口：已连接时调用 lib\_avbp\_ct\_get\_media\_players 并切换浏览状态。 | 已确认（静态）、重点复核 | — |
+| [0x48aec](0x48aec.c) | `btAPI_AVRCP_CT_BROWSING_SetPlayer` | 设置 AVRCP 浏览播放器接口：调用 lib\_avbp\_ct\_set\_browsed\_player 并切换浏览状态。 | 已确认（静态）、重点复核 | — |
+| [0x48b34](0x48b34.c) | `btAPI_AVRCP_CT_BROWSING_GetFolder` | 获取 AVRCP 浏览目录接口：调用 lib\_avbp\_ct\_browse\_file\_system 浏览指定文件夹内容。 | 已确认（静态）、重点复核 | — |
+| [0x48b80](0x48b80.c) | `btAPI_AVRCP_CT_BROWSING_SetFolder` | 设置 AVRCP 浏览当前文件夹接口：校验 UID 后调用 lib\_avbp\_ct\_change\_path 切换目录。 | 已确认（静态）、重点复核 | — |
+| [0x48be4](0x48be4.c) | `btAPI_AVRCP_CT_BROWSING_NowPlayingList` | 获取 AVRCP 当前播放列表接口：调用 lib\_avbp\_ct\_browse\_now\_playing\_list 读取列表。 | 已确认（静态）、重点复核 | — |
+| [0x48c30](0x48c30.c) | `browsing_connect_remote` | 连接 AVRCP 浏览远端通道：获取已连接 AVRCP 设备地址并调用 lib\_avbp\_ct\_connect。 | 已确认（静态）、重点复核 | — |
+| [0x48c8c](0x48c8c.c) | `browsing_init` | 初始化 AVRCP 浏览模块：按 profile 配置位保存初始状态/地址缓冲区并清零句柄。 | 已确认（静态）、重点复核 | — |
+| [0x48cbc](0x48cbc.c) | `FUN_00048cbc` | 把接收到的封面图片数据追加写入配置路径下的文件并赋予权限。 | 已确认（静态）、重点复核 | — |
+| [0x48da8](0x48da8.c) | `coverart_disconnect_remote` | 断开 AVRCP 封面传输远端连接：已连接时调用 goep\_client\_disconnect。 | 已确认（静态）、重点复核 | — |
+| [0x48dbc](0x48dbc.c) | `btAPI_AVRCP_CT_COVERART_SetPath` | 设置 AVRCP 封面保存路径：复制传入路径并按需补 '/'，记录日志。 | 已确认（静态）、重点复核 | — |
+| [0x48e10](0x48e10.c) | `coverart_set_state` | 切换 AVRCP 封面传输状态：初始化 BIP 客户端、创建/删除目录并在状态变化时上报 AT\_INDICATE\_STAT。 | 已确认（静态）、重点复核 | — |
+| [0x48ea8](0x48ea8.c) | `coverart_evt_callback` | 处理 AVRCP 封面事件：通道打开/关闭/下载完成事件，完成时校验 JPEG 并保存或删除无效图片。 | 已确认（静态）、重点复核 | — |
+| [0x49034](0x49034.c) | `coverart_connect_remote` | 连接 AVRCP 封面远端通道：读取封面 PSM 与已连接设备地址，调用 lib\_bip\_client\_connect。 | 已确认（静态）、重点复核 | — |
+| [0x4909c](0x4909c.c) | `coverart_pull_image` | 拉取 AVRCP 封面图片：检查文件存在与句柄，连接远端后调用 lib\_bip\_pull\_cover\_art 并记录状态。 | 已确认（静态）、重点复核 | — |
+| [0x49190](0x49190.c) | `coverart_init` | 初始化 AVRCP 封面模块：按 profile 位清零状态并从全局配置确定封面目录（默认追加 cover/）。 | 已确认（静态）、重点复核 | — |
+| [0x49228](0x49228.c) | `FUN_00049228` | 处理 SCO 下行音频包：根据包长与配置从 FIFO 取数据送入 PCM 并请求发送，包长变化时调整。 | 已确认（静态）、重点复核 | — |
+| [0x492ac](0x492ac.c) | `hfp_sink_send_sco` | 从 FIFO 槽9发送 HFP SCO 音频数据：读取 PCM、写入 HFP HF 的 SCO 包缓冲并调用 lib\_hfp\_hf\_send\_sco\_data。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00049326） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x49340](0x49340.c) | `hfp_sink_audio_stop` | 停止 HFP 音频：取消0x21/0x23定时消息并调用 HAL 音频停止接口。 | 已确认（静态）、重点复核 | — |
+| [0x49380](0x49380.c) | `hfp_sink_terminate_ringtone` | 终止 HFP 铃声播放：调用 HAL 音频停止接口(参数2)并记录日志。 | 已确认（静态）、重点复核 | — |
+| [0x493b0](0x493b0.c) | `hfp_sink_audio_start` | 启动 HFP 音频：检查状态并打开 HAL 音频通道，失败时停止并投递重试消息。 | 已确认（静态）、重点复核 | — |
+| [0x49478](0x49478.c) | `hfp_sink_audio_resume` | 恢复 HFP 音频：校验 SCO 句柄与静音标志，调用 HAL 恢复接口，返回-10时重启音频否则安排0x23消息。 | 已确认（静态）、重点复核 | — |
+| [0x494dc](0x494dc.c) | `hfp_sink_set_call_name` | 保存并上报 HFP 来电联系人姓名：限制长度后复制名称，并通过 AT\_INDICATE/AT\_INDICATE\_PHONEBOOK 上报。 | 已确认（静态）、重点复核 | — |
+| [0x49554](0x49554.c) | `hfp_sink_check_audio_route` | 检查 HFP 音频路由状态：已连接且无 SCO 句柄时上报 AT\_INDICATE\_HFP\_AUDIO。 | 已确认（静态）、重点复核 | — |
 | [0x49570](0x49570.c) | `hfp_sink_update_jni_call_status` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x49574](0x49574.c) | `hfp_sink_release_sco` | 功能未能确认；可见对 bw\_debug、lib\_hfp\_hf\_general\_operations 的调用。 | 待确认 | — |
-| [0x495a4](0x495a4.c) | `btAPI_HFP_SNK_Disconnect` | 功能未能确认；可见对 lib\_hfp\_hf\_general\_operations 的调用。 | 待确认 | — |
-| [0x495c8](0x495c8.c) | `btAPI_HFP_SNK_Call_Dial` | 功能未能确认；可见对 MessageSendLater、AT\_INDICATE\_HFP\_AT\_ACK 的调用。 | 待确认 | — |
-| [0x49620](0x49620.c) | `btAPI_HFP_SNK_Call_Send_DTMF` | 功能未能确认；可见对 AT\_INDICATE\_HFP\_AT\_ACK、lib\_hfp\_hf\_general\_operations 的调用。 | 待确认 | — |
-| [0x49660](0x49660.c) | `btAPI_HFP_SNK_Call_Answer` | 功能未能确认；可见对 MessageSendLater、lib\_hfp\_hf\_general\_operations 的调用。 | 待确认 | — |
-| [0x496a0](0x496a0.c) | `btAPI_HFP_SNK_Multi_Call_Control` | 功能未能确认；可见对 bw\_debug、lib\_hfp\_hf\_general\_operations 的调用。 | 待确认 | — |
-| [0x4979c](0x4979c.c) | `hfp_sink_audio_transfer` | 功能未能确认；可见对 lib\_hfp\_hf\_general\_operations 的调用。 | 待确认 | — |
-| [0x497ec](0x497ec.c) | `btAPI_HFP_SNK_Audio_Transfer` | 功能未能确认；可见对 MessageSendLater 的调用。 | 待确认 | — |
-| [0x4980c](0x4980c.c) | `btAPI_HFP_SNK_Voice_Recognition` | 功能未能确认；可见对 bw\_debug、lib\_hfp\_hf\_general\_operations 的调用。 | 待确认 | — |
-| [0x49864](0x49864.c) | `btAPI_HFP_SNK_Call_Terminate` | 功能未能确认；可见对 MessageSendLater、lib\_hfp\_hf\_general\_operations 的调用。 | 待确认 | — |
-| [0x49938](0x49938.c) | `btAPI_HFP_SNK_Toggle_MicMute` | 功能未能确认；可见对 AT\_INDICATE\_HFP\_MIC\_MUTE 的调用。 | 待确认 | — |
-| [0x49974](0x49974.c) | `btAPI_HFP_SNK_Mute_Speaker` | 功能未能确认；可见对 get\_global\_config、strtol 的调用。 | 待确认 | — |
-| [0x49a18](0x49a18.c) | `btAPI_HFP_SNK_Set_Remote_Gain` | 功能未能确认；可见对 bw\_debug、lib\_hfp\_hf\_general\_operations 的调用。 | 待确认 | — |
+| [0x49574](0x49574.c) | `hfp_sink_release_sco` | 释放 HFP SCO 通道：存在句柄时调用 lib\_hfp\_hf\_general\_operations(2) 释放连接。 | 已确认（静态）、重点复核 | — |
+| [0x495a4](0x495a4.c) | `btAPI_HFP_SNK_Disconnect` | HFP Sink 断开接口：状态≥3时调用 lib\_hfp\_hf\_general\_operations(4) 断开连接。 | 已确认（静态）、重点复核 | — |
+| [0x495c8](0x495c8.c) | `btAPI_HFP_SNK_Call_Dial` | HFP 拨号接口：记录拨号状态并投递超时消息，按号码是否为空调用通话建立或重拨操作。 | 已确认（静态）、重点复核 | — |
+| [0x49620](0x49620.c) | `btAPI_HFP_SNK_Call_Send_DTMF` | HFP 发送 DTMF 接口：已连接通话时把字符通过 lib\_hfp\_hf\_general\_operations(10) 发送。 | 已确认（静态）、重点复核 | — |
+| [0x49660](0x49660.c) | `btAPI_HFP_SNK_Call_Answer` | HFP 接听来电接口：通话状态为5时调用 lib\_hfp\_hf\_general\_operations(5) 接听，否则返回0x53。 | 已确认（静态）、重点复核 | — |
+| [0x496a0](0x496a0.c) | `btAPI_HFP_SNK_Multi_Call_Control` | HFP 三方通话控制接口：按操作码0..3调用 general\_operations(0xe) 发送对应 AT 指令，并校验状态与能力位。 | 已确认（静态）、重点复核 | — |
+| [0x4979c](0x4979c.c) | `hfp_sink_audio_transfer` | 处理 HFP 音频转移：根据转移方向标志与 SCO 句柄状态调用 general\_operations(1/2) 切换音频通路。 | 已确认（静态）、重点复核 | — |
+| [0x497ec](0x497ec.c) | `btAPI_HFP_SNK_Audio_Transfer` | HFP 音频转移接口：保存方向标志到 DAT\_001270e6 并投递500ms消息0x24 异步执行。 | 已确认（静态）、重点复核 | — |
+| [0x4980c](0x4980c.c) | `btAPI_HFP_SNK_Voice_Recognition` | HFP 语音识别接口：根据能力标志与当前状态，调用 general\_operations(0x10/0x11) 启停语音识别。 | 已确认（静态）、重点复核 | — |
+| [0x49864](0x49864.c) | `btAPI_HFP_SNK_Call_Terminate` | HFP 挂断通话接口：按通话状态分派挂断/拒接/释放/三方通话操作，必要时启动语音识别或延迟音频停止。 | 已确认（静态）、重点复核 | — |
+| [0x49938](0x49938.c) | `btAPI_HFP_SNK_Toggle_MicMute` | HFP 麦克风静音切换接口：已连接通话时保存静音状态并上报 AT\_INDICATE\_HFP\_MIC\_MUTE。 | 已确认（静态）、重点复核 | — |
+| [0x49974](0x49974.c) | `btAPI_HFP_SNK_Mute_Speaker` | HFP 扬声器静音接口：切换静音标志，并投递0x21/0x22消息按配置延迟恢复/上报。 | 已确认（静态）、重点复核 | — |
+| [0x49a18](0x49a18.c) | `btAPI_HFP_SNK_Set_Remote_Gain` | HFP 设置远端增益接口：已连接时通过 general\_operations(0xc/0xb) 下发音量/增益值。 | 已确认（静态）、重点复核 | — |
 | [0x49a68](0x49a68.c) | `hfp_sink_mic_is_muted` | 返回全局数据 DAT\_001270df。 | 已注释 | — |
 | [0x49a78](0x49a78.c) | `hfp_sink_get_remote_feature` | 返回全局数据 DAT\_00126ea0。 | 已注释 | — |
 | [0x49a84](0x49a84.c) | `hfp_sink_band_ringtone_supported` | 返回全局数据 DAT\_001270da。 | 已注释 | — |
 | [0x49a94](0x49a94.c) | `hfp_sink_remote_battery_level` | 返回全局数据 DAT\_001270e7。 | 已注释 | — |
 | [0x49aa4](0x49aa4.c) | `hfp_sink_remote_signal_strength` | 返回全局数据 DAT\_001270e8。 | 已注释 | — |
-| [0x49ab4](0x49ab4.c) | `hfp_sink_get_clcc_str` | 功能未能确认。 | 待确认 | — |
-| [0x49ac8](0x49ac8.c) | `btAPI_HFP_SNK_Get_Info` | 功能未能确认；可见对 AT\_INDICATE、hfp\_sink\_get\_clcc\_str 的调用。 | 待确认 | — |
-| [0x49b74](0x49b74.c) | `hfp_sink_get_clcc_info` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x49bb8](0x49bb8.c) | `hfp_sink_get_subs_num` | 功能未能确认；可见对 lib\_hfp\_hf\_general\_operations 的调用。 | 待确认 | — |
-| [0x49be0](0x49be0.c) | `hfp_sink_link_lost` | 功能未能确认。 | 待确认 | — |
-| [0x49bf8](0x49bf8.c) | `hfp_sink_key_lost` | 功能未能确认。 | 待确认 | — |
-| [0x49c10](0x49c10.c) | `hfp_sink_get_aud_state` | 功能未能确认。 | 待确认 | — |
+| [0x49ab4](0x49ab4.c) | `hfp_sink_get_clcc_str` | 获取 HFP CLCC 通话状态字符串缓冲区指针（未连接时返回空）。 | 已确认（静态）、重点复核 | — |
+| [0x49ac8](0x49ac8.c) | `btAPI_HFP_SNK_Get_Info` | HFP 获取设备信息接口：上报通话列表字符串、远端电量/信号、设备名等 AT 事件。 | 已确认（静态）、重点复核 | — |
+| [0x49b74](0x49b74.c) | `hfp_sink_get_clcc_info` | 按索引获取 HFP CLCC 通话信息条目（共 DAT\_00126ff5 条，每条0x25字节）。 | 已确认（静态）、重点复核 | — |
+| [0x49bb8](0x49bb8.c) | `hfp_sink_get_subs_num` | 获取 HFP 用户号码信息：已有数据时返回，否则在需要时调用 general\_operations(0xf) 查询。 | 已确认（静态）、重点复核 | — |
+| [0x49be0](0x49be0.c) | `hfp_sink_link_lost` | 判断 HFP 链路是否已丢失（状态字段等于8）。 | 已确认（静态）、重点复核 | — |
+| [0x49bf8](0x49bf8.c) | `hfp_sink_key_lost` | 判断 HFP 是否因链路密钥问题丢失（状态字段等于6）。 | 已确认（静态）、重点复核 | — |
+| [0x49c10](0x49c10.c) | `hfp_sink_get_aud_state` | 查询 HFP 当前是否有活动音频（SCO 句柄非0）。 | 已确认（静态）、重点复核 | — |
 | [0x49c24](0x49c24.c) | `hfp_sink_get_state` | 返回表达式 (undefined1)DAT\_00126e68 的值。 | 已注释 | — |
-| [0x49c30](0x49c30.c) | `hfp_sink_get_connected_device` | 功能未能确认；可见对 hfp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x49c58](0x49c58.c) | `hfp_sink_get_connecting_device` | 功能未能确认；可见对 hfp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x49c84](0x49c84.c) | `hfp_sink_abort_connecting` | 功能未能确认；可见对 hfp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x49cac](0x49cac.c) | `hfp_sink_set_state` | 功能未能确认；可见对 MessageCancel、app\_is\_profile\_enabled 的调用。 | 待确认 | — |
-| [0x4a41c](0x4a41c.c) | `hfp_sink_update_call_state` | 功能未能确认；可见对 memcpy、bw\_debug 的调用。 | 待确认 | — |
-| [0x4a5b8](0x4a5b8.c) | `hfp_sink_get_clcc` | 功能未能确认；可见对 MessageSendLater、MessageCancel 的调用。 | 待确认 | — |
-| [0x4a694](0x4a694.c) | `btAPI_HFP_SNK_Connect` | 功能未能确认；可见对 lib\_gap\_get\_connection\_nr、bw\_debug 的调用。 | 待确认 | — |
-| [0x4a738](0x4a738.c) | `hfp_sink_local_conn_timeout` | 功能未能确认；可见对 hfp\_sink\_get\_state、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x4a78c](0x4a78c.c) | `hfp_sink_user_conn_timeout` | 功能未能确认；可见对 hfp\_sink\_get\_state、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x4a800](0x4a800.c) | `hfp_sink_evt_callback` | 功能未能确认；可见对 bw\_debug、reverse\_bd\_addr 的调用。 | 待确认 | — |
-| [0x4b804](0x4b804.c) | `hfp_sink_init` | 功能未能确认；可见对 app\_is\_profile\_enabled、hci\_add\_event\_handler 的调用。 | 待确认 | — |
-| [0x4b858](0x4b858.c) | `FUN_0004b858` | 功能未能确认；可见对 le\_server\_uuid\_for\_handle、bw\_debug 的调用。 | 待确认 | — |
-| [0x4ba00](0x4ba00.c) | `FUN_0004ba00` | 功能未能确认；可见对 le\_server\_uuid\_for\_handle、bw\_debug 的调用。 | 待确认 | — |
-| [0x4bb44](0x4bb44.c) | `le_peripheral_set_adv_data` | 功能未能确认；可见对 app\_get\_database、memcpy 的调用。 | 待确认 | — |
-| [0x4bbec](0x4bbec.c) | `le_peripheral_set_scan_resp_data` | 功能未能确认；可见对 app\_get\_database、memcpy 的调用。 | 待确认 | — |
-| [0x4bd9c](0x4bd9c.c) | `le_peripheral_get_mtu` | 功能未能确认。 | 待确认 | — |
-| [0x4bec4](0x4bec4.c) | `le_peripheral_send_packet` | 功能未能确认；可见对 get\_fifo\_instance、lib\_gatt\_server\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x4c018](0x4c018.c) | `le_peripheral_send_uuid_packet` | 功能未能确认；可见对 le\_peripheral\_send\_packet、bw\_debug 的调用。 | 待确认 | — |
-| [0x4c15c](0x4c15c.c) | `le_peripheral_get_state` | 功能未能确认。 | 待确认 | — |
+| [0x49c30](0x49c30.c) | `hfp_sink_get_connected_device` | 查询 HFP 是否已连接（状态&gt;2）。 | 已确认（静态）、重点复核 | — |
+| [0x49c58](0x49c58.c) | `hfp_sink_get_connecting_device` | 查询 HFP 是否正在连接（状态==2）。 | 已确认（静态）、重点复核 | — |
+| [0x49c84](0x49c84.c) | `hfp_sink_abort_connecting` | 记录待中止连接的 HFP 设备地址（仅在连接中状态时保存）。 | 已确认（静态）、重点复核 | — |
+| [0x49cac](0x49cac.c) | `hfp_sink_set_state` | 推进 HFP Sink 状态机：注册/注销服务、更新 profile 状态、启动连接器，并处理链路丢失重连、音频停止与 PBAP 联动。 | 已确认（静态）、重点复核 | — |
+| [0x4a41c](0x4a41c.c) | `hfp_sink_update_call_state` | 同步 HFP 通话状态：比较 CLCC 记录并上报通话/呼叫设置状态变化，更新本地通话列表。 | 已确认（静态）、重点复核 | — |
+| [0x4a5b8](0x4a5b8.c) | `hfp_sink_get_clcc` | 请求 HFP CLCC 通话列表：发送 AT+CLCC 并安排超时/周期查询，必要时切换通话状态。 | 已确认（静态）、重点复核 | — |
+| [0x4a694](0x4a694.c) | `btAPI_HFP_SNK_Connect` | HFP Sink 连接接口：必要时重置状态，按已连接设备或配对设备地址调用 general\_operations(3) 发起连接。 | 已确认（静态）、重点复核 | — |
+| [0x4a738](0x4a738.c) | `hfp_sink_local_conn_timeout` | 检查本地 HFP 连接超时：遍历连接列表，超时则断开并更新状态/记录日志。 | 已确认（静态）、重点复核 | — |
+| [0x4a78c](0x4a78c.c) | `hfp_sink_user_conn_timeout` | 处理 HFP 用户侧连接超时：连接中状态超时则中止连接、停止连接器并断开所有 profile。 | 已确认（静态）、重点复核 | — |
+| [0x4a800](0x4a800.c) | `hfp_sink_evt_callback` | 处理 HFP 事件回调：按来电/通话状态/音频连接/CLCC/电量/信号/厂商信息等事件更新状态并上报 AT 事件。 | 已确认（静态）、重点复核 | — |
+| [0x4b804](0x4b804.c) | `hfp_sink_init` | 初始化 HFP Sink：按 profile 开关清空状态、注册 RFCOMM 服务与 HCI 事件处理器。 | 已确认（静态）、重点复核 | — |
+| [0x4b858](0x4b858.c) | `FUN_0004b858` | GATT 外设读回调：按16位 UUID 返回设备名称、固件版本、序列号、厂商名或客户端配置值。 | 已确认（静态）、重点复核 | — |
+| [0x4ba00](0x4ba00.c) | `FUN_0004ba00` | GATT 外设写回调：把收到的数据写入 FIFO 槽0x11并上报 AT\_INDICATE\_GATT\_INCOMING\_DATA，处理 UUID 数据与客户端配置写。 | 已确认（静态）、重点复核 | — |
+| [0x4bb44](0x4bb44.c) | `le_peripheral_set_adv_data` | 构造并设置 BLE 外设广播数据：从应用数据库读取名称与地址，写入广播字段并打印十六进制。 | 已确认（静态）、重点复核 | — |
+| [0x4bbec](0x4bbec.c) | `le_peripheral_set_scan_resp_data` | 构造 BLE 扫描响应数据：从数据库名称生成设备名字段并设置扫描响应载荷。 | 已确认（静态）、重点复核 | — |
+| [0x4bd9c](0x4bd9c.c) | `le_peripheral_get_mtu` | 返回 BLE 外设当前 MTU 减3（扣除 ATT 头开销）。 | 已确认（静态）、重点复核 | — |
+| [0x4bec4](0x4bec4.c) | `le_peripheral_send_packet` | 通过 BLE 外设发送数据包：检查 GATT 可发送状态、按 MTU 分片从 FIFO 取数并调用 le\_server\_notify。 | 已确认（静态）、重点复核 | — |
+| [0x4c018](0x4c018.c) | `le_peripheral_send_uuid_packet` | 按指定 UUID 通过 BLE 外设发送数据：查询 UUID 对应句柄、分片发送并处理未知 UUID。 | 已确认（静态）、重点复核 | — |
+| [0x4c15c](0x4c15c.c) | `le_peripheral_get_state` | 返回 BLE 外设当前连接状态字节。 | 已确认（静态）、重点复核 | — |
 | [0x4c170](0x4c170.c) | `le_peripheral_socket_reconnect` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x4c174](0x4c174.c) | `le_peripheral_set_state` | 功能未能确认；可见对 app\_is\_profile\_enabled、app\_set\_transport\_mode 的调用。 | 待确认 | — |
-| [0x4c320](0x4c320.c) | `btAPI_Peripheral_Disconnect` | 功能未能确认；可见对 lib\_gap\_disconnect\_by\_handle 的调用。 | 待确认 | — |
-| [0x4c348](0x4c348.c) | `le_peripheral_set_uuid` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
+| [0x4c174](0x4c174.c) | `le_peripheral_set_state` | 切换 BLE 外设状态：更新 profile 状态与传输模式并启用/停用 FIFO 事件。 | 已确认（静态）、重点复核 | — |
+| [0x4c320](0x4c320.c) | `btAPI_Peripheral_Disconnect` | 断开 BLE 外设连接：状态≥3时调用 lib\_gap\_disconnect\_by\_handle，返回0x50。 | 已确认（静态）、重点复核 | — |
+| [0x4c348](0x4c348.c) | `le_peripheral_set_uuid` | 向 GATT 回调注册 UUID 服务结构，未设置回调时仅记录日志。 | 已确认（静态）、重点复核 | — |
 | [0x4c390](0x4c390.c) | `le_peripheral_set_primary_service` | 将调用转交给 bw\_debug。 | 已注释 | — |
 | [0x4c3a8](0x4c3a8.c) | `le_peripheral_set_charac_service` | 将调用转交给 bw\_debug。 | 已注释 | — |
 | [0x4c3c0](0x4c3c0.c) | `le_peripheral_set_descrip_service` | 将调用转交给 bw\_debug。 | 已注释 | — |
-| [0x4c3d8](0x4c3d8.c) | `le_peripheral_init` | 功能未能确认；可见对 app\_is\_profile\_enabled、lib\_le\_server\_init 的调用。 | 待确认 | — |
-| [0x4c458](0x4c458.c) | `FUN_0004c458` | 功能未能确认；可见对 config\_read\_tag、mem\_is\_zero 的调用。 | 待确认 | — |
-| [0x4c594](0x4c594.c) | `FUN_0004c594` | 功能未能确认；可见对 bt\_create\_socket、bw\_debug 的调用。 | 待确认 | — |
-| [0x4c634](0x4c634.c) | `FUN_0004c634` | 功能未能确认；可见对 get\_fifo\_instance、bw\_debug 的调用。 | 待确认 | — |
+| [0x4c3d8](0x4c3d8.c) | `le_peripheral_init` | 初始化 BLE 外设：使能 profile 后清零状态、设置默认 MTU/句柄并注册 GATT 数据库，加载广播与扫描响应数据。 | 已确认（静态）、重点复核 | — |
+| [0x4c458](0x4c458.c) | `FUN_0004c458` | 保存 BLE 扫描发现的设备记录到0x400槽位表，解析广播标签中的名称并记录地址/随机类型/名称。 | 已确认（静态）、重点复核 | — |
+| [0x4c594](0x4c594.c) | `FUN_0004c594` | 创建并登记 bw\_gatt 本地 socket，重置 FIFO 槽0x18/0x19并加入主循环事件处理。 | 已确认（静态）、重点复核 | — |
+| [0x4c634](0x4c634.c) | `FUN_0004c634` | 向 bw\_gatt socket 发送 BLE 数据：检查 FIFO 槽0x18容量，超容丢弃并写入数据后启用写事件。 | 已确认（静态）、重点复核 | — |
 | [0x4c924](0x4c924.c) | `le_advertise_reset_cache` | 调用 memset 按字节填充内存。 | 已注释 | — |
-| [0x4c94c](0x4c94c.c) | `le_central_send_packet` | 功能未能确认；可见对 lib\_gatt\_client\_is\_ready、get\_fifo\_instance 的调用。 | 待确认 | — |
-| [0x4cacc](0x4cacc.c) | `btAPI_Central_Send_Data` | 功能未能确认；可见对 lib\_gatt\_client\_write\_without\_response 的调用。 | 待确认 | — |
-| [0x4cb00](0x4cb00.c) | `btAPI_Central_Disconnect` | 功能未能确认；可见对 bw\_debug、lib\_gap\_disconnect\_by\_handle 的调用。 | 待确认 | — |
+| [0x4c94c](0x4c94c.c) | `le_central_send_packet` | BLE Central 发送数据包：检查 GATT 客户端就绪与可发送状态，按 MTU 分片并从 FIFO 写入远端句柄。 | 已确认（静态）、重点复核 | — |
+| [0x4cacc](0x4cacc.c) | `btAPI_Central_Send_Data` | BLE Central 发送接口：校验连接状态与写句柄，限制长度后调用 lib\_gatt\_client\_write\_without\_response。 | 已确认（静态）、重点复核 | — |
+| [0x4cb00](0x4cb00.c) | `btAPI_Central_Disconnect` | 断开 BLE Central 连接：状态≥3时调用 lib\_gap\_disconnect\_by\_handle。 | 已确认（静态）、重点复核 | — |
 | [0x4cb38](0x4cb38.c) | `le_central_conn_update_response` | 将调用转交给 bw\_debug。 | 已注释 | — |
 | [0x4cb64](0x4cb64.c) | `le_central_found_device` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x4cb68](0x4cb68.c) | `le_central_connect_hids` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x4cb6c](0x4cb6c.c) | `le_central_indicate_encryption` | 功能未能确认；可见对 bw\_debug、MessageSendLater 的调用。 | 待确认 | — |
-| [0x4cba0](0x4cba0.c) | `le_central_get_dev_type` | 功能未能确认。 | 待确认 | — |
-| [0x4cbc0](0x4cbc0.c) | `le_central_get_remote_addr` | 功能未能确认；可见返回表达式 \_FUN\_0004cbc8 + 0x4cbd6。 | 待确认 | — |
-| [0x4cbc8](0x4cbc8.c) | `FUN_0004cbc8` | 功能未能确认。 | 待确认 | — |
-| [0x4cbcc](0x4cbcc.c) | `le_central_get_state` | 功能未能确认。 | 待确认 | — |
-| [0x4cbd4](0x4cbd4.c) | `FUN_0004cbd4` | 功能未能确认；可见对 app\_is\_profile\_enabled、bw\_debug 的调用。 | 待确认 | — |
-| [0x4cbd8](0x4cbd8.c) | `le_central_set_state` | 功能未能确认；可见对 app\_is\_profile\_enabled、bw\_debug 的调用。 | 待确认 | — |
-| [0x4cd60](0x4cd60.c) | `btAPI_Central_Connect` | 功能未能确认；可见对 bw\_debug、app\_reset\_state 的调用。 | 待确认 | — |
-| [0x4ce34](0x4ce34.c) | `le_advertise_event_report` | 功能未能确认；可见对 reverse\_bd\_addr、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x4d21c](0x4d21c.c) | `le_central_socket_reconnect` | 功能未能确认；可见对 app\_is\_profile\_enabled、get\_fifo\_instance 的调用。 | 待确认 | — |
-| [0x4d40c](0x4d40c.c) | `le_central_connect_terminate` | 功能未能确认；可见对 bw\_debug、lib\_gap\_le\_connect\_cancel 的调用。 | 待确认 | — |
-| [0x4d43c](0x4d43c.c) | `FUN_0004d43c` | 功能未能确认；可见对 le\_central\_set\_state、AT\_INDICATE\_LE\_CHARACTERISTIC 的调用。 | 待确认 | — |
-| [0x4d5a4](0x4d5a4.c) | `FUN_0004d5a4` | 功能未能确认；可见对 gatt\_client\_deserialize\_service、uuid128\_to\_str 的调用。 | 待确认 | — |
-| [0x4da28](0x4da28.c) | `le_central_init` | 功能未能确认；可见对 app\_is\_profile\_enabled、bw\_debug 的调用。 | 待确认 | — |
-| [0x4da64](0x4da64.c) | `FUN_0004da64` | 功能未能确认；可见对 Blueware\_RemoveProc、bt\_disc\_socket 的调用。 | 待确认 | — |
-| [0x4dae4](0x4dae4.c) | `FUN_0004dae4` | 功能未能确认；可见对 bt\_create\_socket、Blueware\_AddProc 的调用。 | 待确认 | — |
+| [0x4cb6c](0x4cb6c.c) | `le_central_indicate_encryption` | 处理 BLE Central 加密完成指示：句柄匹配时记录日志并投递0x4d延时消息。 | 已确认（静态）、重点复核 | — |
+| [0x4cba0](0x4cba0.c) | `le_central_get_dev_type` | 返回 BLE Central 当前设备类型（已连接时按 DAT\_001281b8 标志返回1或2）。 | 已确认（静态）、重点复核 | — |
+| [0x4cbc0](0x4cbc0.c) | `le_central_get_remote_addr` | 返回 BLE Central 远端设备地址缓冲区指针的访问器（反编译为地址常量表达式）。 | 已确认（静态）、重点复核 | — |
+| [0x4cbc8](0x4cbc8.c) | `FUN_0004cbc8` | BLE Central 状态读取相关的跳板函数，反编译为对 le\_central\_set\_state 地址区的引用。 | 已确认（静态）、重点复核 | — |
+| [0x4cbcc](0x4cbcc.c) | `le_central_get_state` | BLE Central 状态读取相关的跳板函数，反编译为对 le\_central\_set\_state 地址区的引用。 | 已确认（静态）、重点复核 | — |
+| [0x4cbd4](0x4cbd4.c) | `FUN_0004cbd4` | BLE Central 状态机切换（与 le\_central\_set\_state 同实现副本）：更新 profile 状态、启停 socket/扫描并管理超时消息。 | 已确认（静态）、重点复核 | — |
+| [0x4cbd8](0x4cbd8.c) | `le_central_set_state` | BLE Central 状态机切换：更新 profile 状态、关闭/重建 socket、启停扫描并安排连接超时消息。 | 已确认（静态）、重点复核 | — |
+| [0x4cd60](0x4cd60.c) | `btAPI_Central_Connect` | BLE Central 连接接口：根据地址类型调用 lib\_gap\_le\_connect 并发起连接，校验地址类型。 | 已确认（静态）、重点复核 | — |
+| [0x4ce34](0x4ce34.c) | `le_advertise_event_report` | 解析 BLE 广播/扫描报告：提取地址、随机类型、RSSI、名称和厂商字段并上报，支持按配置触发连接。 | 已确认（静态）、重点复核 | — |
+| [0x4d21c](0x4d21c.c) | `le_central_socket_reconnect` | BLE Central socket 重连/扫描恢复：检查电源与 profile 状态，连接 socket、恢复扫描或发起连接。 | 已确认（静态）、重点复核 | — |
+| [0x4d40c](0x4d40c.c) | `le_central_connect_terminate` | 取消正在进行的 BLE 连接：状态为2时调用 lib\_gap\_le\_connect\_cancel 并回到空闲状态。 | 已确认（静态）、重点复核 | — |
+| [0x4d43c](0x4d43c.c) | `FUN_0004d43c` | BLE Central 使能通知：按 client\_cfg\_mask 依次写入 CCC 句柄，全部成功后进入发现服务状态。 | 已确认（静态）、重点复核 | — |
+| [0x4d5a4](0x4d5a4.c) | `FUN_0004d5a4` | 处理 GATT 客户端事件：解析服务/特征/描述符查询结果与通知数据，按状态推进服务发现、写 CCC、收发数据或断开。 | 已确认（静态）、重点复核 | — |
+| [0x4da28](0x4da28.c) | `le_central_init` | 初始化 BLE Central 状态区：使能 profile 后清空上下文并设置默认状态与 socket 句柄。 | 已确认（静态）、重点复核 | — |
+| [0x4da64](0x4da64.c) | `FUN_0004da64` | 打开/重开 SPP 本地 socket /dev/bw\_spp，关闭旧句柄并重置 FIFO 槽0xb/0xc后登记事件处理。 | 已确认（静态）、重点复核 | — |
+| [0x4dae4](0x4dae4.c) | `FUN_0004dae4` | SPP 数据接收处理：把数据写入 FIFO 槽0xb（必要时创建 socket），并监控溢出后启用写事件。 | 已确认（静态）、重点复核 | — |
 | [0x4db94](0x4db94.c) | `spp_send_bytes` | 将调用转交给 lib\_serial\_port\_send\_data。 | 已注释 | — |
-| [0x4dba8](0x4dba8.c) | `spp_can_send` | 功能未能确认；可见对 lib\_serial\_port\_can\_send 的调用。 | 待确认 | — |
-| [0x4dbcc](0x4dbcc.c) | `spp_socket_reconnect` | 功能未能确认；函数体调用了 FUN\_0004da64。 | 待确认 | — |
+| [0x4dba8](0x4dba8.c) | `spp_can_send` | 查询 SPP 当前是否可发送数据（已连接且串口允许发送）。 | 已确认（静态）、重点复核 | — |
+| [0x4dbcc](0x4dbcc.c) | `spp_socket_reconnect` | 在 SPP 已连接而 socket 无效时重新打开 /dev/bw\_spp。 | 已确认（静态）、重点复核 | — |
 | [0x4dbe4](0x4dbe4.c) | `spp_get_mtu` | 返回全局数据 DAT\_00135262。 | 已注释 | — |
-| [0x4dcd0](0x4dcd0.c) | `spp_send_data_packet` | 功能未能确认；可见对 get\_fifo\_instance、lib\_serial\_port\_can\_send 的调用。 | 待确认 | — |
-| [0x4de14](0x4de14.c) | `btAPI_SPP_Connect` | 功能未能确认；可见对 hfp\_sink\_get\_connected\_device、lib\_serial\_port\_connect 的调用。 | 待确认 | — |
-| [0x4de8c](0x4de8c.c) | `btAPI_SPP_Disconnect` | 功能未能确认；可见对 lib\_serial\_port\_disconnect 的调用。 | 待确认 | — |
-| [0x4deac](0x4deac.c) | `spp_get_connected_device` | 功能未能确认。 | 待确认 | — |
+| [0x4dcd0](0x4dcd0.c) | `spp_send_data_packet` | 从 FIFO 槽0xc取 SPP 发送数据，按 MTU 分片调用 lib\_serial\_port\_send\_data 并在必要时请求发送。 | 已确认（静态）、重点复核 | — |
+| [0x4de14](0x4de14.c) | `btAPI_SPP_Connect` | SPP 连接接口：确定目标地址（默认使用 HFP 已连接设备），调用 lib\_serial\_port\_connect 并记录返回值。 | 已确认（静态）、重点复核 | — |
+| [0x4de8c](0x4de8c.c) | `btAPI_SPP_Disconnect` | SPP 断开接口：已连接时调用 lib\_serial\_port\_disconnect 并返回0x50。 | 已确认（静态）、重点复核 | — |
+| [0x4deac](0x4deac.c) | `spp_get_connected_device` | 查询 SPP 是否已连接（状态==3）。 | 已确认（静态）、重点复核 | — |
 | [0x4ded0](0x4ded0.c) | `spp_get_state` | 返回表达式 (undefined1)DAT\_00135258 的值。 | 已注释 | — |
-| [0x4dedc](0x4dedc.c) | `spp_set_state` | 功能未能确认；可见对 app\_is\_profile\_enabled、Blueware\_RemoveProc 的调用。 | 待确认 | — |
-| [0x4e024](0x4e024.c) | `spp_evt_callback` | 功能未能确认；可见对 bw\_debug、reverse\_bd\_addr 的调用。 | 待确认 | — |
-| [0x4e10c](0x4e10c.c) | `spp_init` | 功能未能确认；可见对 app\_is\_profile\_enabled、bw\_debug 的调用。 | 待确认 | — |
+| [0x4dedc](0x4dedc.c) | `spp_set_state` | SPP 状态机切换：登记/注销串口服务、清理 socket 与 profile 状态，并在连接后刷新配对列表。 | 已确认（静态）、重点复核 | — |
+| [0x4e024](0x4e024.c) | `spp_evt_callback` | 处理 SPP 串口事件：连接/断开/连接中事件更新状态、读取 MTU 并触发数据发送。 | 已确认（静态）、重点复核 | — |
+| [0x4e10c](0x4e10c.c) | `spp_init` | 初始化 SPP 串口实例：检查 profile 使能并清零上下文、注册服务槽位。 | 已确认（静态）、重点复核 | — |
 | [0x4e174](0x4e174.c) | `iap_socket_reconnect` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x4e178](0x4e178.c) | `iap_send_bytes` | 将调用转交给 lib\_serial\_port\_send\_data。 | 已注释 | — |
-| [0x4e18c](0x4e18c.c) | `iap_can_send` | 功能未能确认；可见对 lib\_serial\_port\_can\_send 的调用。 | 待确认 | — |
+| [0x4e18c](0x4e18c.c) | `iap_can_send` | 查询 IAP 当前是否可发送数据（已连接且串口允许发送）。 | 已确认（静态）、重点复核 | — |
 | [0x4e1b0](0x4e1b0.c) | `iap_get_mtu` | 返回全局数据 DAT\_001372c2。 | 已注释 | — |
-| [0x4e2b8](0x4e2b8.c) | `iap_send_data_packet` | 功能未能确认；可见对 get\_fifo\_instance、lib\_serial\_port\_can\_send 的调用。 | 待确认 | — |
-| [0x4e2cc](0x4e2cc.c) | `btAPI_IAP_Connect` | 功能未能确认；可见对 hfp\_sink\_get\_connected\_device、lib\_serial\_port\_connect 的调用。 | 待确认 | — |
-| [0x4e344](0x4e344.c) | `btAPI_IAP_Disconnect` | 功能未能确认；可见对 lib\_serial\_port\_disconnect 的调用。 | 待确认 | — |
-| [0x4e364](0x4e364.c) | `iap_get_connected_dev` | 功能未能确认。 | 待确认 | — |
+| [0x4e2b8](0x4e2b8.c) | `iap_send_data_packet` | 从 FIFO 槽0xc取 IAP 发送数据，按 MTU 分片调用 lib\_serial\_port\_send\_data 并请求发送。 | 已确认（静态）、重点复核 | — |
+| [0x4e2cc](0x4e2cc.c) | `btAPI_IAP_Connect` | IAP 连接接口：确定目标地址（默认使用 HFP 已连接设备），调用 lib\_serial\_port\_connect 并记录返回值。 | 已确认（静态）、重点复核 | — |
+| [0x4e344](0x4e344.c) | `btAPI_IAP_Disconnect` | IAP 断开接口：已连接时调用 lib\_serial\_port\_disconnect 并返回0x50。 | 已确认（静态）、重点复核 | — |
+| [0x4e364](0x4e364.c) | `iap_get_connected_dev` | 查询 IAP 是否已连接（状态&gt;2）。 | 已确认（静态）、重点复核 | — |
 | [0x4e388](0x4e388.c) | `iap_get_state` | 返回表达式 (undefined1)DAT\_001372b8 的值。 | 已注释 | — |
-| [0x4e394](0x4e394.c) | `iap_set_state` | 功能未能确认；可见对 app\_is\_profile\_enabled、app\_set\_transport\_mode 的调用。 | 待确认 | — |
-| [0x4e4d0](0x4e4d0.c) | `iap_evt_callback` | 功能未能确认；可见对 bw\_debug、reverse\_bd\_addr 的调用。 | 待确认 | — |
-| [0x4e5bc](0x4e5bc.c) | `iap_init` | 功能未能确认；可见对 app\_is\_profile\_enabled、bw\_debug 的调用。 | 待确认 | — |
+| [0x4e394](0x4e394.c) | `iap_set_state` | IAP 状态机切换：登记串口服务、更新 profile 状态并启停连接器，处理配对列表刷新。 | 已确认（静态）、重点复核 | — |
+| [0x4e4d0](0x4e4d0.c) | `iap_evt_callback` | 处理 IAP 串口事件：连接/断开/连接中事件更新状态、读取 MTU 并触发数据发送。 | 已确认（静态）、重点复核 | — |
+| [0x4e5bc](0x4e5bc.c) | `iap_init` | 初始化 IAP 串口实例：检查 profile 使能并清零上下文、注册服务槽位。 | 已确认（静态）、重点复核 | — |
 | [0x4e628](0x4e628.c) | `aap_socket_reconnect` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x4e62c](0x4e62c.c) | `aap_send_bytes` | 将调用转交给 lib\_serial\_port\_send\_data。 | 已注释 | — |
-| [0x4e640](0x4e640.c) | `aap_can_send` | 功能未能确认；可见对 lib\_serial\_port\_can\_send 的调用。 | 待确认 | — |
+| [0x4e640](0x4e640.c) | `aap_can_send` | 查询 AAP 当前是否可发送数据（已连接且串口允许发送）。 | 已确认（静态）、重点复核 | — |
 | [0x4e664](0x4e664.c) | `aap_get_mtu` | 返回全局数据 DAT\_00138332。 | 已注释 | — |
-| [0x4e76c](0x4e76c.c) | `aap_send_data_packet` | 功能未能确认；可见对 get\_fifo\_instance、lib\_serial\_port\_can\_send 的调用。 | 待确认 | — |
-| [0x4e780](0x4e780.c) | `btAPI_AAP_Connect` | 功能未能确认；可见对 hfp\_sink\_get\_connected\_device、lib\_serial\_port\_connect 的调用。 | 待确认 | — |
-| [0x4e7f8](0x4e7f8.c) | `btAPI_AAP_Disconnect` | 功能未能确认；可见对 lib\_serial\_port\_disconnect 的调用。 | 待确认 | — |
+| [0x4e76c](0x4e76c.c) | `aap_send_data_packet` | 从 FIFO 槽0xc取 AAP 发送数据，按 MTU 分片调用 lib\_serial\_port\_send\_data 并请求发送。 | 已确认（静态）、重点复核 | — |
+| [0x4e780](0x4e780.c) | `btAPI_AAP_Connect` | AAP 连接接口：确定目标地址（默认使用 HFP 已连接设备），调用 lib\_serial\_port\_connect 并记录返回值。 | 已确认（静态）、重点复核 | — |
+| [0x4e7f8](0x4e7f8.c) | `btAPI_AAP_Disconnect` | AAP 断开接口：已连接时调用 lib\_serial\_port\_disconnect 并返回0x50。 | 已确认（静态）、重点复核 | — |
 | [0x4e818](0x4e818.c) | `aap_get_state` | 返回表达式 (undefined1)DAT\_00138328 的值。 | 已注释 | — |
-| [0x4e824](0x4e824.c) | `aap_set_state` | 功能未能确认；可见对 app\_is\_profile\_enabled、app\_set\_transport\_mode 的调用。 | 待确认 | — |
-| [0x4e938](0x4e938.c) | `aap_evt_callback` | 功能未能确认；可见对 bw\_debug、reverse\_bd\_addr 的调用。 | 待确认 | — |
-| [0x4ea24](0x4ea24.c) | `aap_init` | 功能未能确认；可见对 app\_is\_profile\_enabled、bw\_debug 的调用。 | 待确认 | — |
-| [0x4ea68](0x4ea68.c) | `FUN_0004ea68` | 功能未能确认；可见对 yxml\_init、yxml\_parse 的调用。 | 待确认 | — |
-| [0x4eb54](0x4eb54.c) | `FUN_0004eb54` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x4ebd0](0x4ebd0.c) | `FUN_0004ebd0` | 功能未能确认；可见对 get\_fifo\_instance、bw\_debug 的调用。 | 待确认 | — |
-| [0x4eff4](0x4eff4.c) | `pbapc_pull_first_packet` | 功能未能确认；可见对 lib\_pbap\_pull\_phonebook\_first、bw\_debug 的调用。 | 待确认 | — |
-| [0x4f034](0x4f034.c) | `pbapc_pull_next_packet` | 功能未能确认；可见对 get\_fifo\_instance、MessageSendLater 的调用。 | 待确认 | — |
-| [0x4f070](0x4f070.c) | `pbapc_get_phonebook_size` | 功能未能确认；可见对 lib\_pbap\_pull\_phonebook\_size、bw\_debug 的调用。 | 待确认 | — |
+| [0x4e824](0x4e824.c) | `aap_set_state` | AAP 状态机切换：登记串口服务、更新 profile 状态并停止连接器/链路，刷新配对列表。 | 已确认（静态）、重点复核 | — |
+| [0x4e938](0x4e938.c) | `aap_evt_callback` | 处理 AAP 串口事件：连接/断开/连接中事件更新状态并直接执行串口数据发送流程。 | 已确认（静态）、重点复核 | — |
+| [0x4ea24](0x4ea24.c) | `aap_init` | 初始化 AAP 串口实例：检查 profile 使能并清零上下文、注册服务槽位。 | 已确认（静态）、重点复核 | — |
+| [0x4ea68](0x4ea68.c) | `FUN_0004ea68` | 用 yxml 解析联系人 XML，在 card/name 元素中提取姓名并通过 hfp\_sink\_set\_call\_name 上报。 | 已确认（静态）、重点复核 | — |
+| [0x4eb54](0x4eb54.c) | `FUN_0004eb54` | 按分号拆分 vCard 字段：返回第 param\_1 个分号分隔段的起始指针和长度。 | 已确认（静态）、重点复核 | — |
+| [0x4ebd0](0x4ebd0.c) | `FUN_0004ebd0` | 处理 PBAP 下载的 vCard 条目：拆分 N/FN 字段、拼接姓名并按名称保存联系人，必要时保存照片。 | 已确认（静态）、重点复核 | — |
+| [0x4eff4](0x4eff4.c) | `pbapc_pull_first_packet` | PBAP 客户端拉取电话本首包：已连接时调用 lib\_pbap\_pull\_phonebook\_first 并记录参数。 | 已确认（静态）、重点复核 | — |
+| [0x4f034](0x4f034.c) | `pbapc_pull_next_packet` | PBAP 拉取下一包：FIFO 余量不足时延时重试，否则请求 GOEP 发送窗口。 | 已确认（静态）、重点复核 | — |
+| [0x4f070](0x4f070.c) | `pbapc_get_phonebook_size` | 请求电话本大小：重置计数并调用 lib\_pbap\_pull\_phonebook\_size，成功后延时0x46消息。 | 已确认（静态）、重点复核 | — |
 | [0x4f0c4](0x4f0c4.c) | `pbapc_prepare_phonebook` | 将 1 写入 DAT\_00139408。 | 已注释 | — |
-| [0x4f0d4](0x4f0d4.c) | `pbapc_save_photo` | 功能未能确认；可见对 bw\_debug、strcpy 的调用。 | 待确认 | — |
-| [0x4f160](0x4f160.c) | `btAPI_PBAPC_Get_Number` | 功能未能确认；可见对 hfp\_sink\_get\_state、bw\_debug 的调用。 | 待确认 | — |
-| [0x4f1a4](0x4f1a4.c) | `btAPI_PBAPC_SDP_Search` | 功能未能确认；可见对 hfp\_sink\_get\_connected\_device、app\_get\_paired\_device 的调用。 | 待确认 | — |
-| [0x4f21c](0x4f21c.c) | `btAPI_PBAPC_Abort` | 功能未能确认；可见对 bw\_debug、MessageCancel 的调用。 | 待确认 | — |
-| [0x4f28c](0x4f28c.c) | `btAPI_PBAPC_Pause` | 功能未能确认；可见对 MessageCancel、MessageSendLater 的调用。 | 待确认 | — |
-| [0x4f2d0](0x4f2d0.c) | `btAPI_PBAPC_Disconnect` | 功能未能确认；可见对 bw\_debug、MessageCancel 的调用。 | 待确认 | — |
-| [0x4f344](0x4f344.c) | `btAPI_PBAPC_Add_Name_Seperator` | 功能未能确认；可见将 param\_1 写入 DAT\_00139401 的操作。 | 待确认 | — |
+| [0x4f0d4](0x4f0d4.c) | `pbapc_save_photo` | 把 PBAP 收到的联系人照片数据追加写入配置目录下的 cover 文件。 | 已确认（静态）、重点复核 | — |
+| [0x4f160](0x4f160.c) | `btAPI_PBAPC_Get_Number` | 按号码查询联系人姓名接口：校验 PBAP 与 HFP 状态后调用 lib\_pbap\_lookup\_by\_number。 | 已确认（静态）、重点复核 | — |
+| [0x4f1a4](0x4f1a4.c) | `btAPI_PBAPC_SDP_Search` | 发起 PBAP 客户端 SDP 搜索：根据已连接设备地址调用 lib\_pbap\_client\_sdp\_search 并记录结果。 | 已确认（静态）、重点复核 | — |
+| [0x4f21c](0x4f21c.c) | `btAPI_PBAPC_Abort` | 中止 PBAP 下载：取消相关定时器/上报状态并调用 lib\_pbap\_client\_abort。 | 已确认（静态）、重点复核 | — |
+| [0x4f28c](0x4f28c.c) | `btAPI_PBAPC_Pause` | 暂停/恢复 PBAP 下载：取消定时器、保存暂停标志并在恢复时重发0x42消息。 | 已确认（静态）、重点复核 | — |
+| [0x4f2d0](0x4f2d0.c) | `btAPI_PBAPC_Disconnect` | 断开 PBAP 连接：取消定时器并调用 lib\_pbap\_client\_disconnect，异常状态记录日志。 | 已确认（静态）、重点复核 | — |
+| [0x4f344](0x4f344.c) | `btAPI_PBAPC_Add_Name_Seperator` | 设置电话本姓名分隔符（保存到全局 DAT\_00139401）。 | 已确认（静态）、重点复核 | — |
 | [0x4f358](0x4f358.c) | `pbapc_is_phonebook_downloading` | 返回表达式 DAT\_001393d8 == 4 &amp;&amp; DAT\_001393f4 == 1 的值。 | 已注释 | — |
-| [0x4f378](0x4f378.c) | `pbapc_is_callhistory_downloading` | 功能未能确认。 | 待确认 | — |
+| [0x4f378](0x4f378.c) | `pbapc_is_callhistory_downloading` | 判断当前是否正在下载电话本/通话记录（状态4且类型在2..6之间）。 | 已确认（静态）、重点复核 | — |
 | [0x4f398](0x4f398.c) | `pbapc_get_state` | 返回表达式 (undefined1)DAT\_001393d8 的值。 | 已注释 | — |
-| [0x4f3a4](0x4f3a4.c) | `pbapc_set_state` | 功能未能确认；可见对 app\_is\_profile\_enabled、bw\_debug 的调用。 | 待确认 | — |
-| [0x4f53c](0x4f53c.c) | `pbapc_evt_callback` | 功能未能确认；可见对 reverse\_bd\_addr、little\_endian\_read\_16 的调用。 | 待确认 | — |
-| [0x4f8ec](0x4f8ec.c) | `btAPI_PBAPC_Download` | 功能未能确认；可见对 MessageCancel、hfp\_sink\_get\_state 的调用。 | 待确认 | — |
-| [0x4fa90](0x4fa90.c) | `FUN_0004fa90` | 功能未能确认；可见对 bw\_debug、clock\_gettime 的调用。 | 待确认 | — |
-| [0x4ff30](0x4ff30.c) | `pbapc_init` | 功能未能确认；可见对 app\_is\_profile\_enabled、lib\_pbap\_client\_init 的调用。 | 待确认 | — |
-| [0x50014](0x50014.c) | `FUN_00050014` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x500a0](0x500a0.c) | `FUN_000500a0` | 功能未能确认；可见对 bw\_debug、pbapc\_save\_photo 的调用。 | 待确认 | — |
-| [0x501e4](0x501e4.c) | `FUN_000501e4` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
+| [0x4f3a4](0x4f3a4.c) | `pbapc_set_state` | PBAP 状态机切换：更新 profile 状态、启动/关闭下载流程、创建目录并安排超时消息。 | 已确认（静态）、重点复核 | — |
+| [0x4f53c](0x4f53c.c) | `pbapc_evt_callback` | 处理 PBAP 事件：GEOP/通道打开关闭、SDP、电话本大小、下载开始/完成，并写入电话本文件及上报 AT 事件。 | 已确认（静态）、重点复核 | — |
+| [0x4f8ec](0x4f8ec.c) | `btAPI_PBAPC_Download` | PBAP 下载接口：校验连接并创建电话本解码线程，按需先做 SDP 搜索。 | 已确认（静态）、重点复核 | — |
+| [0x4fa90](0x4fa90.c) | `FUN_0004fa90` | 电话本解码线程：从 FIFO 读取 vCard 流，逐条解析并写入本地电话本数据库、上报联系人事件。 | 已确认（静态）、重点复核 | — |
+| [0x4ff30](0x4ff30.c) | `pbapc_init` | 初始化 PBAP 客户端：使能 profile 后清空状态、初始化 lib\_pbap\_client 和电话本数据库并恢复配置路径。 | 已确认（静态）、重点复核 | — |
+| [0x50014](0x50014.c) | `FUN_00050014` | 解析 vCard 参数中的 ENCODING 字段，识别8BIT 与 QUOTED-PRINTABLE 并返回编码类型。 | 已确认（静态）、重点复核 | — |
+| [0x500a0](0x500a0.c) | `FUN_000500a0` | 解码 QUOTED-PRINTABLE/Base64 编码的 vCard 数据并累计写入照片文件，处理非法字符。 | 已确认（静态）、重点复核 | — |
+| [0x501e4](0x501e4.c) | `FUN_000501e4` | 规整 vCard 字段值：将转义分号替换为空格，去除前导空格与尾部连续分号。 | 已确认（静态）、重点复核 | — |
 | [0x50288](0x50288.c) | `parse_vcard` | 解析 vcard。 | 已注释 | — |
-| [0x5121c](0x5121c.c) | `vcard_parser_deinit` | 功能未能确认；可见对 memset 的调用。 | 待确认 | — |
-| [0x51234](0x51234.c) | `vcard_parser_init` | 功能未能确认；可见对 vcard\_parser\_deinit 的调用。 | 待确认 | — |
+| [0x5121c](0x5121c.c) | `vcard_parser_deinit` | 反初始化 vCard 解析器状态区（清零0x278字节），未初始化时直接跳过。 | 已确认（静态）、重点复核 | — |
+| [0x51234](0x51234.c) | `vcard_parser_init` | 初始化 vCard 解析器：先反初始化旧状态，再清零上下文并记录回调参数。 | 已确认（静态）、重点复核 | — |
 | [0x51494](0x51494.c) | `yxml_init` | 调用 memset 按字节填充内存。 | 已注释 | — |
-| [0x514c8](0x514c8.c) | `yxml_parse` | 功能未能确认；根据 param\_1\[0xb\] 分派处理分支。 | 待确认 | — |
-| [0x52584](0x52584.c) | `yxml_eof` | 功能未能确认。 | 待确认 | — |
-| [0x52594](0x52594.c) | `hid_kbd_data_process` | 功能未能确认；可见对 get\_fifo\_instance、lib\_hid\_device\_report\_can\_send 的调用。 | 待确认 | — |
-| [0x52778](0x52778.c) | `hid_kbd_clr_busy` | 功能未能确认；可见对 Blueware\_Active\_Thread、get\_fifo\_instance 的调用。 | 待确认 | — |
-| [0x5279c](0x5279c.c) | `btAPI_HID_SendReport` | 功能未能确认；可见对 get\_fifo\_instance、lib\_hid\_device\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x52800](0x52800.c) | `btAPI_HID_SendCommand` | 功能未能确认；可见对 lib\_hid\_device\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x52838](0x52838.c) | `btAPI_HID_Disconnect` | 功能未能确认；可见对 bw\_debug、app\_stop\_connector 的调用。 | 待确认 | — |
+| [0x514c8](0x514c8.c) | `yxml_parse` | 增量解析 XML 输入字节：维护标签/属性/文本状态机，返回事件码并解析 CDATA、DOCTYPE、XML 声明等结构。 | 已确认（静态）、重点复核 | — |
+| [0x52584](0x52584.c) | `yxml_eof` | 检查 XML 解析器是否到达文档结束状态，正常结束返回0否则返回-5。 | 已确认（静态）、重点复核 | — |
+| [0x52594](0x52594.c) | `hid_kbd_data_process` | 处理 HID 键盘输入报告：将字符/消费键码转换为 HID 报告并通过中断通道发送，受发送忙状态与重试消息控制。 | 已确认（静态）、重点复核 | — |
+| [0x52778](0x52778.c) | `hid_kbd_clr_busy` | 清除 HID 键盘发送忙状态并触发排队的报文发送，同时处理消费键/字符映射。 | 已确认（静态）、重点复核 | — |
+| [0x5279c](0x5279c.c) | `btAPI_HID_SendReport` | HID 发送报告接口：校验连接与长度，将数据写入 FIFO 槽0x17并触发 can-send-now 事件。 | 已确认（静态）、重点复核 | — |
+| [0x52800](0x52800.c) | `btAPI_HID_SendCommand` | HID 发送命令接口：仅接受2字节命令，填充0xa1头/命令字段并请求中断发送。 | 已确认（静态）、重点复核 | — |
+| [0x52838](0x52838.c) | `btAPI_HID_Disconnect` | HID 断开接口：停止连接器，已连接时调用 lib\_hid\_device\_disconnect。 | 已确认（静态）、重点复核 | — |
 | [0x52874](0x52874.c) | `hid_kbd_get_state` | 返回表达式 (undefined1)DAT\_00159704 的值。 | 已注释 | — |
-| [0x52880](0x52880.c) | `hid_kbd_get_connected_device` | 功能未能确认；可见对 hid\_kbd\_get\_state 的调用。 | 待确认 | — |
-| [0x528ac](0x528ac.c) | `hid_kbd_set_state` | 功能未能确认；可见对 app\_is\_profile\_enabled、lib\_hid\_device\_unregister\_service 的调用。 | 待确认 | — |
-| [0x52a48](0x52a48.c) | `hid_kbd_evt_callback` | 功能未能确认；可见对 bw\_debug、hid\_kbd\_set\_state 的调用。 | 待确认 | — |
-| [0x52adc](0x52adc.c) | `btAPI_HID_Connect` | 功能未能确认；可见对 lib\_hid\_device\_connect、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x52b38](0x52b38.c) | `hid_kbd_init` | 功能未能确认；可见对 app\_is\_profile\_enabled 的调用。 | 待确认 | — |
-| [0x52b70](0x52b70.c) | `FUN_00052b70` | 功能未能确认；可见对 get\_global\_config、strcpy 的调用。 | 待确认 | — |
-| [0x52bf0](0x52bf0.c) | `phonebook_db_item_get` | 功能未能确认；可见对 fread、checksum\_calc 的调用。 | 待确认 | — |
-| [0x52cd4](0x52cd4.c) | `phonebook_db_save_contact` | 功能未能确认；可见对 fopen、fseek 的调用。 | 待确认 | — |
+| [0x52880](0x52880.c) | `hid_kbd_get_connected_device` | 查询 HID 键盘设备是否已连接（状态==3）。 | 已确认（静态）、重点复核 | — |
+| [0x528ac](0x528ac.c) | `hid_kbd_set_state` | HID 键盘状态机切换：注册/注销 HID 服务、更新 profile 状态并同步连接地址。 | 已确认（静态）、重点复核 | — |
+| [0x52a48](0x52a48.c) | `hid_kbd_evt_callback` | 处理 HID 设备事件：连接/断开/更多空间事件触发状态切换、字符队列发送与报告拼接。 | 已确认（静态）、重点复核 | — |
+| [0x52adc](0x52adc.c) | `btAPI_HID_Connect` | HID 连接接口：空闲时调用 lib\_hid\_device\_connect 并按地址进入连接中状态。 | 已确认（静态）、重点复核 | — |
+| [0x52b38](0x52b38.c) | `hid_kbd_init` | 初始化 HID 键盘模块：使能 profile 后清零实例状态并登记为 HID 设备角色。 | 已确认（静态）、重点复核 | — |
+| [0x52b70](0x52b70.c) | `FUN_00052b70` | 构造电话本数据库文件路径：以配置目录加设备地址建目录，并拼出 phonebook.db 文件路径。 | 已确认（静态）、重点复核 | — |
+| [0x52bf0](0x52bf0.c) | `phonebook_db_item_get` | 从电话本数据库文件读取一条联系人记录：读取名称/号码长度及内容并校验校验和。 | 已确认（静态）、重点复核 | — |
+| [0x52cd4](0x52cd4.c) | `phonebook_db_save_contact` | 把单个联系人写入电话本数据库文件：构造路径、计算校验和并追加写入。 | 已确认（静态）、重点复核 | — |
 | [0x52dcc](0x52dcc.c) | `phonebook_db_save_call` | 直接返回常量 0。 | 已注释 | — |
-| [0x52dd0](0x52dd0.c) | `phonebook_db_delete` | 功能未能确认；可见对 fclose、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x52e34](0x52e34.c) | `phonebook_db_save_entries` | 功能未能确认；可见对 phonebook\_db\_delete、fopen 的调用。 | 待确认 | — |
-| [0x52ea8](0x52ea8.c) | `phonebook_db_close` | 功能未能确认；可见对 bw\_debug、fseek 的调用。 | 待确认 | — |
-| [0x52f38](0x52f38.c) | `phonebook_db_open` | 功能未能确认；可见对 access、fopen 的调用。 | 待确认 | — |
-| [0x53004](0x53004.c) | `phonebook_db_init` | 功能未能确认；可见对 get\_global\_config、access 的调用。 | 待确认 | — |
-| [0x531ac](0x531ac.c) | `RFCOMM_EVENT_DEBUG` | 功能未能确认；可见对 reverse\_bd\_addr、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x53284](0x53284.c) | `L2CAP_EVENT_DEBUG` | 功能未能确认；可见对 reverse\_bd\_addr、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x53398](0x53398.c) | `Blueware_Core_Init` | 功能未能确认；可见对 run\_loop\_init、hci\_init 的调用。 | 待确认 | — |
+| [0x52dd0](0x52dd0.c) | `phonebook_db_delete` | 删除指定设备的电话本数据库文件（关闭当前文件并 unlink）。 | 已确认（静态）、重点复核 | — |
+| [0x52e34](0x52e34.c) | `phonebook_db_save_entries` | 重建电话本数据库并写入总条目数：删除旧库后以 wb+ 打开并写2字节条目计数。 | 已确认（静态）、重点复核 | — |
+| [0x52ea8](0x52ea8.c) | `phonebook_db_close` | 关闭电话本数据库：按需把条目计数写回文件尾并 fsync/fflush 后关闭。 | 已确认（静态）、重点复核 | — |
+| [0x52f38](0x52f38.c) | `phonebook_db_open` | 打开电话本数据库：读取头部条目数/索引并返回数据库信息。 | 已确认（静态）、重点复核 | — |
+| [0x53004](0x53004.c) | `phonebook_db_init` | 初始化电话本数据库目录：扫描/创建 PB- 前缀目录，清理无效旧文件并恢复有效路径。 | 已确认（静态）、重点复核 | — |
+| [0x531ac](0x531ac.c) | `RFCOMM_EVENT_DEBUG` | 记录 RFCOMM 通道事件调试日志：按事件码格式化通道打开/关闭/连接请求的地址、CID、handle、dlci 等字段。 | 已确认（静态）、重点复核 | — |
+| [0x53284](0x53284.c) | `L2CAP_EVENT_DEBUG` | 记录 L2CAP 通道事件调试日志：按事件码格式化连接/打开/关闭/未处理事件的地址与通道参数。 | 已确认（静态）、重点复核 | — |
+| [0x53398](0x53398.c) | `Blueware_Core_Init` | 初始化蓝牙协议栈核心：运行循环、HCI 初始化及事件/ACL 包处理注册、GAP 可连接控制。 | 已确认（静态）、重点复核 | — |
 | [0x533d8](0x533d8.c) | `Blueware_Revision` | 直接返回常量 0x72。 | 已注释 | — |
-| [0x53490](0x53490.c) | `FUN_00053490` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x534e8](0x534e8.c) | `FUN_000534e8` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x53560](0x53560.c) | `FUN_00053560` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
+| [0x53490](0x53490.c) | `FUN_00053490` | FIFO 环形缓冲区读取函数（不推进读指针）：按索引从环中复制最多 param\_3 字节到输出缓冲，返回实际长度。 | 已确认（静态）、重点复核 | — |
+| [0x534e8](0x534e8.c) | `FUN_000534e8` | FIFO 环形缓冲区读取并推进读指针：从指定通道复制数据到缓冲并更新读偏移。 | 已确认（静态）、重点复核 | — |
+| [0x53560](0x53560.c) | `FUN_00053560` | FIFO 环形缓冲区写入函数：将输入缓冲数据写入指定通道并推进写指针。 | 已确认（静态）、重点复核 | — |
 | [0x53768](0x53768.c) | `get_fifo_instance` | 读取 fifo\_instance。 | 已注释 | — |
-| [0x53774](0x53774.c) | `MessageCancel` | 功能未能确认；可见对 linked\_list\_remove、btFree 的调用。 | 待确认 | — |
-| [0x537fc](0x537fc.c) | `MessageCancel2` | 功能未能确认；可见对 memcmp、linked\_list\_remove 的调用。 | 待确认 | — |
-| [0x538a4](0x538a4.c) | `MessageInQueue` | 功能未能确认；可见对 pthread\_mutex\_lock、pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x538f0](0x538f0.c) | `libMessageCancel` | 功能未能确认；可见对 linked\_list\_remove、btFree 的调用。 | 待确认 | — |
-| [0x539f8](0x539f8.c) | `libMessageInQueue` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x53a5c](0x53a5c.c) | `Blueware_EnableProc` | 功能未能确认。 | 待确认 | — |
-| [0x53a8c](0x53a8c.c) | `Blueware_DisableProc` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x53acc](0x53acc.c) | `Blueware_AddProc` | 功能未能确认；可见对 btMalloc、linked\_list\_add 的调用。 | 待确认 | — |
-| [0x53b14](0x53b14.c) | `Blueware_RemoveProc` | 功能未能确认；可见对 linked\_list\_remove、btFree 的调用。 | 待确认 | — |
+| [0x53774](0x53774.c) | `MessageCancel` | 取消运行循环中指定消息码的所有队列消息并释放。 | 已确认（静态）、重点复核 | — |
+| [0x537fc](0x537fc.c) | `MessageCancel2` | 按消息码和附加数据指针精确匹配取消队列消息（memcmp 比较参数）。 | 已确认（静态）、重点复核 | — |
+| [0x538a4](0x538a4.c) | `MessageInQueue` | 查询指定消息码是否已在运行循环消息队列中。 | 已确认（静态）、重点复核 | — |
+| [0x538f0](0x538f0.c) | `libMessageCancel` | 取消指定回调/消息及参数匹配的定时消息。 | 已确认（静态）、重点复核 | — |
+| [0x539f8](0x539f8.c) | `libMessageInQueue` | 查询指定回调与参数组合是否已存在于消息队列。 | 已确认（静态）、重点复核 | — |
+| [0x53a5c](0x53a5c.c) | `Blueware_EnableProc` | 启用 Blueware 处理项的事件源：置位其事件掩码。 | 已确认（静态）、重点复核 | — |
+| [0x53a8c](0x53a8c.c) | `Blueware_DisableProc` | 禁用 Blueware 处理项的事件源：清除对应事件掩码位。 | 已确认（静态）、重点复核 | — |
+| [0x53acc](0x53acc.c) | `Blueware_AddProc` | 向 Blueware 主循环注册处理项：已存在同句柄时不重复添加，否则分配0x10节点插入链表。 | 已确认（静态）、重点复核 | — |
+| [0x53b14](0x53b14.c) | `Blueware_RemoveProc` | 从 Blueware 主循环移除指定处理项并释放其节点。 | 已确认（静态）、重点复核 | — |
 | [0x53b54](0x53b54.c) | `Blueware_Active_Thread` | 将 1 写入 DAT\_00159ab8。 | 已注释 | — |
-| [0x53b64](0x53b64.c) | `run_loop_get_time_stamp` | 功能未能确认；可见对 clock\_gettime 的调用。 | 待确认 | — |
-| [0x53ba0](0x53ba0.c) | `libMessageSendLater` | 功能未能确认；可见对 libMessageCancel、btMalloc 的调用。 | 待确认 | — |
-| [0x53c00](0x53c00.c) | `MessageSendLater` | 功能未能确认；可见对 MessageCancel、MessageCancel2 的调用。 | 待确认 | — |
-| [0x53c6c](0x53c6c.c) | `Blueware_Main_Thread` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
+| [0x53b64](0x53b64.c) | `run_loop_get_time_stamp` | 返回自运行循环初始化以来的毫秒时间戳。 | 已确认（静态）、重点复核 | — |
+| [0x53ba0](0x53ba0.c) | `libMessageSendLater` | 投递带回调与参数的延时消息到运行循环，并记录到期时间戳。 | 已确认（静态）、重点复核 | — |
+| [0x53c00](0x53c00.c) | `MessageSendLater` | 投递指定消息码/参数的延时消息，若已有相同消息则先取消。 | 已确认（静态）、重点复核 | — |
+| [0x53c6c](0x53c6c.c) | `Blueware_Main_Thread` | Blueware 主事件循环线程：select 等待 socket/定时器，处理到期的队列消息与事件处理器并回收失效项。 | 已确认（静态）、重点复核 | — |
 | [0x53eec](0x53eec.c) | `Blueware_GetTimestamp` | 将调用转交给 run\_loop\_get\_time\_stamp，不传入参数。 | 已注释 | — |
-| [0x53ef0](0x53ef0.c) | `run_loop_init` | 功能未能确认；可见对 clock\_gettime 的调用。 | 待确认 | — |
+| [0x53ef0](0x53ef0.c) | `run_loop_init` | 初始化 Blueware 运行循环：清零处理项链表、保存消息队列头和回调参数并记录起始时间。 | 已确认（静态）、重点复核 | — |
 | [0x53f24](0x53f24.c) | `linked_list_empty` | 返回表达式 \*param\_1 == 0 的值。 | 已注释 | — |
-| [0x53f30](0x53f30.c) | `linked_list_get_last_item` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x53f44](0x53f44.c) | `linked_list_add` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x53f60](0x53f60.c) | `linked_list_add_tail` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x53f74](0x53f74.c) | `linked_list_remove` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x53f94](0x53f94.c) | `linked_list_count` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x53fa8](0x53fa8.c) | `linked_list_iterator_init` | 功能未能确认。 | 待确认 | — |
-| [0x53fb4](0x53fb4.c) | `linked_list_iterator_has_next` | 功能未能确认；检查条件 \*param\_1 == 0。 | 待确认 | — |
-| [0x53fd8](0x53fd8.c) | `linked_list_iterator_next` | 功能未能确认；检查条件 \*param\_1 == 0。 | 待确认 | — |
-| [0x53ff8](0x53ff8.c) | `linked_list_iterator_remove` | 功能未能确认。 | 待确认 | — |
-| [0x54008](0x54008.c) | `crc8_check` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
-| [0x54044](0x54044.c) | `crc8_calc` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
-| [0x54074](0x54074.c) | `crc16_calc_ext` | 功能未能确认；检查条件 param\_3 &lt; 1。 | 待确认 | — |
-| [0x540a8](0x540a8.c) | `crc16_calc` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x540b4](0x540b4.c) | `crc16_ccitt_false` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
-| [0x54178](0x54178.c) | `checksum_calc` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
-| [0x5419c](0x5419c.c) | `little_endian_read_16` | 功能未能确认。 | 待确认 | — |
-| [0x541a8](0x541a8.c) | `little_endian_read_24` | 功能未能确认。 | 待确认 | — |
-| [0x541bc](0x541bc.c) | `little_endian_read_32` | 功能未能确认。 | 待确认 | — |
-| [0x541dc](0x541dc.c) | `little_endian_store_16` | 功能未能确认。 | 待确认 | — |
-| [0x541f0](0x541f0.c) | `little_endian_store_32` | 功能未能确认。 | 待确认 | — |
-| [0x54210](0x54210.c) | `FUN_00054210` | 功能未能确认；可见对 fwrite、little\_endian\_store\_32 的调用。 | 待确认 | — |
-| [0x54344](0x54344.c) | `big_endian_read_16` | 功能未能确认。 | 待确认 | — |
-| [0x54350](0x54350.c) | `big_endian_read_24` | 功能未能确认。 | 待确认 | — |
-| [0x54364](0x54364.c) | `big_endian_read_32` | 功能未能确认。 | 待确认 | — |
-| [0x54384](0x54384.c) | `big_endian_store_16` | 功能未能确认。 | 待确认 | — |
-| [0x54398](0x54398.c) | `big_endian_store_24` | 功能未能确认。 | 待确认 | — |
-| [0x543b0](0x543b0.c) | `big_endian_store_32` | 功能未能确认。 | 待确认 | — |
-| [0x543d0](0x543d0.c) | `big_endian_store_32_to_16` | 功能未能确认。 | 待确认 | — |
-| [0x543e8](0x543e8.c) | `reverse_bytes` | 功能未能确认；可见对 VectorTableLookup 的调用。 | 待确认 | — |
-| [0x54530](0x54530.c) | `reverse_24` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x54538](0x54538.c) | `reverse_32` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x54540](0x54540.c) | `reverse_48` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x54548](0x54548.c) | `reverse_56` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x54550](0x54550.c) | `reverse_64` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x54558](0x54558.c) | `reverse_128` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x54560](0x54560.c) | `reverse_256` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x54568](0x54568.c) | `reverse_bd_addr` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x53f30](0x53f30.c) | `linked_list_get_last_item` | 返回单向链表尾节点，空链表返回 NULL。 | 已确认（静态）、重点复核 | — |
+| [0x53f44](0x53f44.c) | `linked_list_add` | 把节点加入单向链表头部（若节点已在链表中则跳过）。 | 已确认（静态）、重点复核 | — |
+| [0x53f60](0x53f60.c) | `linked_list_add_tail` | 把节点追加到单向链表尾部，若已在链表中则跳过。 | 已确认（静态）、重点复核 | — |
+| [0x53f74](0x53f74.c) | `linked_list_remove` | 从单向链表中移除指定节点并返回0（未找到返回-1）。 | 已确认（静态）、重点复核 | — |
+| [0x53f94](0x53f94.c) | `linked_list_count` | 统计单向链表节点数量。 | 已确认（静态）、重点复核 | — |
+| [0x53fa8](0x53fa8.c) | `linked_list_iterator_init` | 初始化链表迭代器：保存链表头、当前节点及其前驱。 | 已确认（静态）、重点复核 | — |
+| [0x53fb4](0x53fb4.c) | `linked_list_iterator_has_next` | 判断链表迭代器是否还有下一个节点。 | 已确认（静态）、重点复核 | — |
+| [0x53fd8](0x53fd8.c) | `linked_list_iterator_next` | 推进链表迭代器并返回当前节点。 | 已确认（静态）、重点复核 | — |
+| [0x53ff8](0x53ff8.c) | `linked_list_iterator_remove` | 从链表中移除迭代器当前指向的节点。 | 已确认（静态）、重点复核 | — |
+| [0x54008](0x54008.c) | `crc8_check` | 校验数据块的 CRC8（查表 0x9ec08），比较传入校验字节与计算结果。 | 已确认（静态）、重点复核 | — |
+| [0x54044](0x54044.c) | `crc8_calc` | 计算数据块的 CRC8 校验值（查表法，初值0xff，结果取反）。 | 已确认（静态）、重点复核 | — |
+| [0x54074](0x54074.c) | `crc16_calc_ext` | 遍历缓冲区并执行 CRC16 扩展累加（反编译仅保留循环骨架，具体更新逻辑未还原）。 | 已确认（静态）、重点复核 | — |
+| [0x540a8](0x540a8.c) | `crc16_calc` | 调用底层 CRC16 计算实现（LAB\_0002f5bc，初值0）处理输入缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x540b4](0x540b4.c) | `crc16_ccitt_false` | 按 CRC-16/CCITT-FALSE 多项式 0x1021 计算缓冲的16位校验值（初值0xffff）。 | 已确认（静态）、重点复核 | — |
+| [0x54178](0x54178.c) | `checksum_calc` | 计算缓冲字节和的补码校验和（返回负累加和）。 | 已确认（静态）、重点复核 | — |
+| [0x5419c](0x5419c.c) | `little_endian_read_16` | 从缓冲区指定偏移读取小端16位无符号整数。 | 已确认（静态）、重点复核 | — |
+| [0x541a8](0x541a8.c) | `little_endian_read_24` | 从缓冲区指定偏移读取小端24位无符号整数。 | 已确认（静态）、重点复核 | — |
+| [0x541bc](0x541bc.c) | `little_endian_read_32` | 从缓冲区指定偏移读取小端32位无符号整数。 | 已确认（静态）、重点复核 | — |
+| [0x541dc](0x541dc.c) | `little_endian_store_16` | 向缓冲区指定偏移写入小端16位整数。 | 已确认（静态）、重点复核 | — |
+| [0x541f0](0x541f0.c) | `little_endian_store_32` | 向缓冲区指定偏移写入小端32位整数。 | 已确认（静态）、重点复核 | — |
+| [0x54210](0x54210.c) | `FUN_00054210` | 写 WAV 文件头：向文件写入 RIFF/WAVE/fmt/data 块及采样率、声道、位宽等小端字段。 | 已确认（静态）、重点复核 | — |
+| [0x54344](0x54344.c) | `big_endian_read_16` | 从缓冲区指定偏移读取大端16位无符号整数。 | 已确认（静态）、重点复核 | — |
+| [0x54350](0x54350.c) | `big_endian_read_24` | 从缓冲区指定偏移读取大端24位无符号整数。 | 已确认（静态）、重点复核 | — |
+| [0x54364](0x54364.c) | `big_endian_read_32` | 从缓冲区指定偏移读取大端32位无符号整数。 | 已确认（静态）、重点复核 | — |
+| [0x54384](0x54384.c) | `big_endian_store_16` | 向缓冲区指定偏移写入大端16位整数。 | 已确认（静态）、重点复核 | — |
+| [0x54398](0x54398.c) | `big_endian_store_24` | 向缓冲区指定偏移写入大端24位整数。 | 已确认（静态）、重点复核 | — |
+| [0x543b0](0x543b0.c) | `big_endian_store_32` | 向缓冲区指定偏移写入大端32位整数。 | 已确认（静态）、重点复核 | — |
+| [0x543d0](0x543d0.c) | `big_endian_store_32_to_16` | 将32位整数按大端拆成两个16位值写入缓冲区（用于地址/半字参数）。 | 已确认（静态）、重点复核 | — |
+| [0x543e8](0x543e8.c) | `reverse_bytes` | 反转字节数组：将 src 的 n 字节按逆序写入 dst，支持原地/大块向量化路径。 | 已确认（静态）、重点复核 | — |
+| [0x54530](0x54530.c) | `reverse_24` | 反转3字节缓冲区内容（调用通用字节反转实现）。 | 已确认（静态）、重点复核 | — |
+| [0x54538](0x54538.c) | `reverse_32` | 反转4字节缓冲区内容。 | 已确认（静态）、重点复核 | — |
+| [0x54540](0x54540.c) | `reverse_48` | 反转6字节缓冲区内容。 | 已确认（静态）、重点复核 | — |
+| [0x54548](0x54548.c) | `reverse_56` | 反转7字节缓冲区内容。 | 已确认（静态）、重点复核 | — |
+| [0x54550](0x54550.c) | `reverse_64` | 反转8字节缓冲区内容。 | 已确认（静态）、重点复核 | — |
+| [0x54558](0x54558.c) | `reverse_128` | 反转16字节缓冲区内容。 | 已确认（静态）、重点复核 | — |
+| [0x54560](0x54560.c) | `reverse_256` | 反转32字节缓冲区内容。 | 已确认（静态）、重点复核 | — |
+| [0x54568](0x54568.c) | `reverse_bd_addr` | 反转6字节蓝牙地址（大端/小端表示互转）。 | 已确认（静态）、重点复核 | — |
 | [0x54570](0x54570.c) | `get_bit` | 读取 bit。 | 已注释 | — |
-| [0x54578](0x54578.c) | `store_bit` | 功能未能确认；检查条件 param\_3 == 0。 | 待确认 | — |
-| [0x5458c](0x5458c.c) | `bt_join` | 功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。 | 待确认 | — |
-| [0x54604](0x54604.c) | `bt_join_bitmap` | 功能未能确认；可见对 get\_bit、snprintf 的调用。 | 待确认 | — |
-| [0x54694](0x54694.c) | `char_for_nibble` | 功能未能确认；检查条件 param\_1 &lt; 10。 | 待确认 | — |
-| [0x546b0](0x546b0.c) | `nibble_for_char` | 功能未能确认。 | 待确认 | — |
-| [0x546dc](0x546dc.c) | `uuid_add_bluetooth_prefix` | 功能未能确认；可见对 big\_endian\_store\_32 的调用。 | 待确认 | — |
+| [0x54578](0x54578.c) | `store_bit` | 按位设置/清除：根据参数设置或清除指定位。 | 已确认（静态）、重点复核 | — |
+| [0x5458c](0x5458c.c) | `bt_join` | 用逗号拼接整数为字符串（最多 param\_4 字节）并返回写入长度。 | 已确认（静态）、重点复核 | — |
+| [0x54604](0x54604.c) | `bt_join_bitmap` | 从位图按位取值并用逗号拼接为字符串，返回长度。 | 已确认（静态）、重点复核 | — |
+| [0x54694](0x54694.c) | `char_for_nibble` | 把0-15半字节转换为十六进制 ASCII 字符，非法时返回 '?'。 | 已确认（静态）、重点复核 | — |
+| [0x546b0](0x546b0.c) | `nibble_for_char` | 把十六进制 ASCII 字符转换为半字节数值，非法返回0xff。 | 已确认（静态）、重点复核 | — |
+| [0x546dc](0x546dc.c) | `uuid_add_bluetooth_prefix` | 为32位 UUID 补全蓝牙基础 UUID 前缀，生成128位 UUID 的字节表示。 | 已确认（静态）、重点复核 | — |
 | [0x54704](0x54704.c) | `uuid_has_bluetooth_prefix` | 调用 memcmp 逐字节比较两段内存。 | 已注释 | — |
 | [0x54724](0x54724.c) | `count_set_bits_uint32` | 直接返回常量 6。 | 已注释 | — |
-| [0x54728](0x54728.c) | `utf8_sanity_check` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
-| [0x5476c](0x5476c.c) | `mem_is_zero` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | — |
-| [0x5478c](0x5478c.c) | `mem_is_value` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | — |
-| [0x547ac](0x547ac.c) | `hexdump` | 功能未能确认；可见对 bw\_debug、snprintf 的调用。 | 待确认 | — |
-| [0x548a4](0x548a4.c) | `strdump` | 功能未能确认；可见对 bw\_debug、memcpy 的调用。 | 待确认 | — |
-| [0x548f0](0x548f0.c) | `bd_addr_to_str` | 功能未能确认；可见对 char\_for\_nibble 的调用。 | 待确认 | — |
-| [0x54930](0x54930.c) | `bd_addr_to_colon_str` | 功能未能确认；可见对 char\_for\_nibble 的调用。 | 待确认 | — |
-| [0x54994](0x54994.c) | `bd_addr_reverse_to_str` | 功能未能确认；可见对 char\_for\_nibble 的调用。 | 待确认 | — |
-| [0x549d4](0x549d4.c) | `uuid128_to_str` | 功能未能确认；可见对 char\_for\_nibble 的调用。 | 待确认 | — |
-| [0x54a64](0x54a64.c) | `str2hex` | 功能未能确认；可见对 nibble\_for\_char 的调用。 | 待确认 | — |
-| [0x54ab4](0x54ab4.c) | `colon_str_to_bd_addr` | 功能未能确认；可见对 str2hex 的调用。 | 待确认 | — |
-| [0x54ad8](0x54ad8.c) | `str2dec` | 功能未能确认；检查条件 \*param\_1 == 0x2d。 | 待确认 | — |
-| [0x54b2c](0x54b2c.c) | `hex2str` | 功能未能确认；可见对 char\_for\_nibble 的调用。 | 待确认 | — |
+| [0x54728](0x54728.c) | `utf8_sanity_check` | 校验 UTF-8 字符串合法性：用状态表逐字节检查序列，非法时返回已检查长度。 | 已确认（静态）、重点复核 | — |
+| [0x5476c](0x5476c.c) | `mem_is_zero` | 判断一段内存是否全为0，是返回1否则返回0。 | 已确认（静态）、重点复核 | — |
+| [0x5478c](0x5478c.c) | `mem_is_value` | 判断一段内存是否全部等于指定字节值，是返回1否则0。 | 已确认（静态）、重点复核 | — |
+| [0x547ac](0x547ac.c) | `hexdump` | 把二进制数据格式化为十六进制字符串并通过 bw\_debug 输出（含长度）。 | 已确认（静态）、重点复核 | — |
+| [0x548a4](0x548a4.c) | `strdump` | 把字符串/缓冲通过 bw\_debug 打印（最多截断到0x7ff字节）。 | 已确认（静态）、重点复核 | — |
+| [0x548f0](0x548f0.c) | `bd_addr_to_str` | 把6字节蓝牙地址格式化为12位十六进制字符串（无分隔符）。 | 已确认（静态）、重点复核 | — |
+| [0x54930](0x54930.c) | `bd_addr_to_colon_str` | 把6字节蓝牙地址格式化为以冒号分隔的17字符字符串。 | 已确认（静态）、重点复核 | — |
+| [0x54994](0x54994.c) | `bd_addr_reverse_to_str` | 把6字节蓝牙地址按逆序格式化为12位十六进制字符串。 | 已确认（静态）、重点复核 | — |
+| [0x549d4](0x549d4.c) | `uuid128_to_str` | 把16字节 UUID 格式化为带连字符的标准 UUID 字符串（8-4-4-4-12）。 | 已确认（静态）、重点复核 | — |
+| [0x54a64](0x54a64.c) | `str2hex` | 把十六进制字符串解析为字节数组，要求偶数长度，返回解析出的字节数。 | 已确认（静态）、重点复核 | — |
+| [0x54ab4](0x54ab4.c) | `colon_str_to_bd_addr` | 把带冒号的蓝牙地址字符串解析为6字节地址，成功返回1失败0。 | 已确认（静态）、重点复核 | — |
+| [0x54ad8](0x54ad8.c) | `str2dec` | 把十进制字符串解析为整数，支持前导负号，按长度处理。 | 已确认（静态）、重点复核 | — |
+| [0x54b2c](0x54b2c.c) | `hex2str` | 把字节数组转换为十六进制字符串并补 NUL，返回字符数。 | 已确认（静态）、重点复核 | — |
 | [0x54b70](0x54b70.c) | `is_printable_string` | 判断是否为 printable\_string。 | 已注释 | — |
 | [0x54bb4](0x54bb4.c) | `is_letter_string` | 判断是否为 letter\_string。 | 已注释 | — |
 | [0x54bdc](0x54bdc.c) | `is_digital_string` | 判断是否为 digital\_string。 | 已注释 | — |
 | [0x54c00](0x54c00.c) | `is_hex_string` | 判断是否为 hex\_string。 | 已注释 | — |
-| [0x54c2c](0x54c2c.c) | `str_remove_char` | 功能未能确认；可见对 btMalloc、memcpy 的调用。 | 待确认 | — |
+| [0x54c2c](0x54c2c.c) | `str_remove_char` | 从字符串/缓冲中删除指定字符并返回删除后的长度（反编译显示临时缓冲未填充，疑似实现残缺）。 | 已确认（静态）、重点复核 | — |
 | [0x54c8c](0x54c8c.c) | `find_param_num_from_payload` | 查找 param\_num\_from\_payload。 | 已注释 | — |
 | [0x54df4](0x54df4.c) | `find_parameter_from_payload` | 查找 parameter\_from\_payload。 | 已注释 | — |
 | [0x54eb4](0x54eb4.c) | `log_info_hexdump` | 将调用转交给 UPRINT。 | 已注释 | — |
-| [0x54ec0](0x54ec0.c) | `log_info_key` | 功能未能确认；可见对 UPRINT 的调用。 | 待确认 | — |
-| [0x54f00](0x54f00.c) | `config_read_tag` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | — |
+| [0x54ec0](0x54ec0.c) | `log_info_key` | 以固定格式打印日志键名及16字节密钥十六进制内容。 | 已确认（静态）、重点复核 | — |
+| [0x54f00](0x54f00.c) | `config_read_tag` | 在 TLV 配置缓冲中查找指定标签：返回1并输出值长度/偏移，未找到0。 | 已确认（静态）、重点复核 | — |
 | [0x54f54](0x54f54.c) | `read_folder` | 读取 folder。 | 已注释 | — |
 | [0x55038](0x55038.c) | `remove_path` | 移除 path。 | 已注释 | — |
-| [0x55148](0x55148.c) | `jpeg_sanity_check` | 功能未能确认；可见对 access、fopen 的调用。 | 待确认 | — |
-| [0x551e8](0x551e8.c) | `wav_writer_open` | 功能未能确认；可见打开文件流的操作。 | 待确认 | — |
-| [0x5522c](0x5522c.c) | `wav_writer_close` | 功能未能确认；可见对 rewind、fclose 的调用。 | 待确认 | — |
-| [0x55254](0x55254.c) | `wav_writer_write_int8` | 功能未能确认；可见向文件流写入数据的操作。 | 待确认 | — |
-| [0x552c4](0x552c4.c) | `wav_writer_write_le_int16` | 功能未能确认；可见向文件流写入数据的操作。 | 待确认 | — |
+| [0x55148](0x55148.c) | `jpeg_sanity_check` | 检查 JPEG 文件有效性：打开文件读取头部并检查 SOI/尺寸标记等，合法返回1。 | 已确认（静态）、重点复核 | — |
+| [0x551e8](0x551e8.c) | `wav_writer_open` | 以写方式打开 WAV 文件并写入初始文件头，保存采样参数与全局 FILE 句柄。 | 已确认（静态）、重点复核 | — |
+| [0x5522c](0x5522c.c) | `wav_writer_close` | 关闭 WAV 写入器：回卷文件以更新头部长度字段，然后 fclose。 | 已确认（静态）、重点复核 | — |
+| [0x55254](0x55254.c) | `wav_writer_write_int8` | 向 WAV 写入8位采样：把每个字节转换为16位小端（零扩展）逐样本写出并累计计数。 | 已确认（静态）、重点复核 | — |
+| [0x552c4](0x552c4.c) | `wav_writer_write_le_int16` | 向 WAV 写入16位小端 PCM 采样数据并累计样本计数。 | 已确认（静态）、重点复核 | — |
 | [0x552f4](0x552f4.c) | `wav_writer_write_int16` | 将调用转交给 wav\_writer\_write\_le\_int16，不传入参数。 | 已注释 | — |
-| [0x552f8](0x552f8.c) | `wav_reader_open` | 功能未能确认；可见对 open、read 的调用。 | 待确认 | — |
-| [0x55378](0x55378.c) | `wav_reader_close` | 功能未能确认；可见对 close 的调用。 | 待确认 | — |
-| [0x5538c](0x5538c.c) | `wav_reader_read_int8` | 功能未能确认；可见对 read 的调用。 | 待确认 | — |
-| [0x5545c](0x5545c.c) | `wav_reader_read_int16` | 功能未能确认；可见对 read、little\_endian\_read\_16 的调用。 | 待确认 | — |
-| [0x554e8](0x554e8.c) | `log_file_write` | 功能未能确认；可见对 get\_global\_config、strcpy 的调用。 | 待确认 | — |
-| [0x55684](0x55684.c) | `config_read_element` | 功能未能确认；可见对 fopen、fseek 的调用。 | 待确认 | — |
-| [0x557a4](0x557a4.c) | `config_add_element` | 功能未能确认；可见对 fopen、fseek 的调用。 | 待确认 | — |
-| [0x55944](0x55944.c) | `config_delete_element` | 功能未能确认；可见对 fopen、fseek 的调用。 | 待确认 | — |
+| [0x552f8](0x552f8.c) | `wav_reader_open` | 打开 WAV 文件并解析 RIFF 头，读取采样率/声道/位宽/数据块并保存读取状态。 | 已确认（静态）、重点复核 | — |
+| [0x55378](0x55378.c) | `wav_reader_close` | 关闭 WAV 读取文件描述符。 | 已确认（静态）、重点复核 | — |
+| [0x5538c](0x5538c.c) | `wav_reader_read_int8` | 从 WAV 读取并转换8位采样到调用方缓冲，按位深/声道处理。 | 已确认（静态）、重点复核 | — |
+| [0x5545c](0x5545c.c) | `wav_reader_read_int16` | 从 WAV 读取16位采样并做小端转换写入输出缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x554e8](0x554e8.c) | `log_file_write` | 把日志数据追加写入按日期命名的日志文件：构造路径、打开/创建文件并写入带时间戳内容。 | 已确认（静态）、重点复核 | — |
+| [0x55684](0x55684.c) | `config_read_element` | 从配置文件中读取指定节/键的值到输出缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x557a4](0x557a4.c) | `config_add_element` | 向配置文件新增/修改键值项：重写临时文件并替换原文件。 | 已确认（静态）、重点复核 | — |
+| [0x55944](0x55944.c) | `config_delete_element` | 从配置文件中删除指定键/节项并回写文件。 | 已确认（静态）、重点复核 | — |
 | [0x55a74](0x55a74.c) | `createThreadLock` | 创建 ThreadLock。 | 已注释 | — |
 | [0x55ac0](0x55ac0.c) | `waitThreadLock` | 在互斥锁保护下等待条件变量通知。 | 已注释 | — |
 | [0x55af8](0x55af8.c) | `notifyThreadLock` | 通知 ThreadLock。 | 已注释 | — |
 | [0x55b1c](0x55b1c.c) | `destroyThreadLock` | 销毁 ThreadLock。 | 已注释 | — |
 | [0x55b40](0x55b40.c) | `create_directory` | 创建 directory。 | 已注释 | — |
-| [0x55ba0](0x55ba0.c) | `hci_cmd_create_from_template` | 功能未能确认；可见复制指定字节数的内存、计算字符串长度的操作。 | 待确认 | — |
+| [0x55ba0](0x55ba0.c) | `hci_cmd_create_from_template` | 按模板字符串把参数编码为 HCI 命令包（带操作码），支持1/2/4字节、地址、UUID、字符串等字段类型。 | 已确认（静态）、重点复核 | — |
 | [0x55d6c](0x55d6c.c) | `hci_add_event_handler` | 将调用转交给 linked\_list\_add\_tail。 | 已注释 | — |
-| [0x55d7c](0x55d7c.c) | `hci_emit_event` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x55dc0](0x55dc0.c) | `blueware_create_event` | 功能未能确认；可见对 big\_endian\_store\_16、memcpy 的调用。 | 待确认 | — |
-| [0x55f20](0x55f20.c) | `FUN_00055f20` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x55f90](0x55f90.c) | `FUN_00055f90` | 功能未能确认；可见对 memcmp、mem\_is\_zero 的调用。 | 待确认 | — |
-| [0x56238](0x56238.c) | `FUN_00056238` | 功能未能确认；可见对 bw\_debug、libMessageCancel 的调用。 | 待确认 | — |
-| [0x56298](0x56298.c) | `FUN_00056298` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x5632c](0x5632c.c) | `FUN_0005632c` | 功能未能确认；可见对 run\_loop\_get\_time\_stamp、blueware\_create\_event 的调用。 | 待确认 | — |
+| [0x55d7c](0x55d7c.c) | `hci_emit_event` | 向所有已注册的 HCI 事件处理器分发事件。 | 已确认（静态）、重点复核 | — |
+| [0x55dc0](0x55dc0.c) | `blueware_create_event` | 按事件结构模板打包事件字节流：写入事件码与各类型字段，计算长度并返回1。 | 已确认（静态）、重点复核 | — |
+| [0x55f20](0x55f20.c) | `FUN_00055f20` | 广播 HCI 连接数量变化事件：统计连接链表节点数，创建并派发 BLUEWARE\_HCI\_CONN\_NR\_CHANGED\_IND。 | 已确认（静态）、重点复核 | — |
+| [0x55f90](0x55f90.c) | `FUN_00055f90` | 在 HCI 连接记录表中按蓝牙地址查找/分配槽位并更新连接状态字段。 | 已确认（静态）、重点复核 | — |
+| [0x56238](0x56238.c) | `FUN_00056238` | 关闭 HCI 电源：回调传输层关闭钩子、清空 HCI 连接与状态区并取消运行循环消息。 | 已确认（静态）、重点复核 | — |
+| [0x56298](0x56298.c) | `FUN_00056298` | 释放 HCI 连接记录：如连接句柄为0xff则发出 ACL 连接变化事件，取消关联消息并移除链表节点。 | 已确认（静态）、重点复核 | — |
+| [0x5632c](0x5632c.c) | `FUN_0005632c` | 检查连接超时并发出 L2CAP 连接超时事件：当前时间超过记录+10000ms时组装事件并派发。 | 已确认（静态）、重点复核 | — |
 | [0x56378](0x56378.c) | `hci_connections_get_iterator` | 将调用转交给 linked\_list\_iterator\_init。 | 已注释 | — |
-| [0x56388](0x56388.c) | `hci_connection_for_handle` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x563c4](0x563c4.c) | `hci_connection_get_handle` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x563f4](0x563f4.c) | `hci_connection_for_bd_addr_and_type` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x56440](0x56440.c) | `hci_le_connecting_connection` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x56478](0x56478.c) | `hci_get_primary_connection` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x564a4](0x564a4.c) | `hci_authentication_active_for_handle` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x564bc](0x564bc.c) | `hci_drop_link_key_for_bd_addr` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000564c8） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x564d0](0x564d0.c) | `FUN_000564d0` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
+| [0x56388](0x56388.c) | `hci_connection_for_handle` | 按连接句柄在 HCI 连接链表中查找连接记录。 | 已确认（静态）、重点复核 | — |
+| [0x563c4](0x563c4.c) | `hci_connection_get_handle` | 返回 HCI 连接链表中首个连接的句柄。 | 已确认（静态）、重点复核 | — |
+| [0x563f4](0x563f4.c) | `hci_connection_for_bd_addr_and_type` | 按蓝牙地址与连接类型在 HCI 连接链表中查找连接记录。 | 已确认（静态）、重点复核 | — |
+| [0x56440](0x56440.c) | `hci_le_connecting_connection` | 查找处于连接中状态的 LE 连接记录。 | 已确认（静态）、重点复核 | — |
+| [0x56478](0x56478.c) | `hci_get_primary_connection` | 返回 HCI 连接链表的首节点（主连接）。 | 已确认（静态）、重点复核 | — |
+| [0x564a4](0x564a4.c) | `hci_authentication_active_for_handle` | 检查指定连接句柄是否正在进行认证（认证标志位0x6000）。 | 已确认（静态）、重点复核 | — |
+| [0x564bc](0x564bc.c) | `hci_drop_link_key_for_bd_addr` | 请求删除指定蓝牙地址的链路密钥（调用 HCI 存储回调 +0x10）。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000564c8） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x564d0](0x564d0.c) | `FUN_000564d0` | 处理 HCI 连接失败：移除并释放连接记录，按标志上报 BOND\_RESULT，连接原因5时删除链路密钥。 | 已确认（静态）、重点复核 | — |
 | [0x56588](0x56588.c) | `hci_is_le_connection` | 返回表达式 \*(uint \*)(param\_1 + 0xc) &lt; 2 的值。 | 已注释 | — |
-| [0x56594](0x56594.c) | `hci_number_outgoing_packets` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x565a0](0x565a0.c) | `hci_number_free_acl_slots_for_handle` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x5660c](0x5660c.c) | `hci_can_send_prepared_acl_packet_now` | 功能未能确认；可见对 hci\_number\_free\_acl\_slots\_for\_handle 的调用。 | 待确认 | — |
-| [0x56638](0x56638.c) | `hci_can_send_prepared_sco_packet_now` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x56594](0x56594.c) | `hci_number_outgoing_packets` | 返回指定连接当前未完成出包数（句柄不存在返回0）。 | 已确认（静态）、重点复核 | — |
+| [0x565a0](0x565a0.c) | `hci_number_free_acl_slots_for_handle` | 计算指定连接可用的 ACL 空闲槽位数：根据全局配额减去各连接的待发包数。 | 已确认（静态）、重点复核 | — |
+| [0x5660c](0x5660c.c) | `hci_can_send_prepared_acl_packet_now` | 判断当前是否可发送已准备的 ACL 包：检查传输层就绪并计算该连接可用 ACL 槽位。 | 已确认（静态）、重点复核 | — |
+| [0x56638](0x56638.c) | `hci_can_send_prepared_sco_packet_now` | 判断当前是否可发送已准备的 SCO 包：检查传输层就绪、全局 SCO 使能与剩余槽位。 | 已确认（静态）、重点复核 | — |
 | [0x56684](0x56684.c) | `hci_is_packet_buffer_reserved` | 返回表达式 \*(undefined1 \*)(DAT\_00159b68 + 0x329) 的值。 | 已注释 | — |
-| [0x56694](0x56694.c) | `hci_can_send_command_packet_now` | 功能未能确认；可见对 hci\_is\_packet\_buffer\_reserved、bw\_debug 的调用。 | 待确认 | — |
-| [0x5671c](0x5671c.c) | `hci_can_send_acl_classic_packet_now` | 功能未能确认；可见对 hci\_is\_packet\_buffer\_reserved 的调用。 | 待确认 | — |
-| [0x56794](0x56794.c) | `hci_can_send_acl_le_packet_now` | 功能未能确认；可见对 hci\_is\_packet\_buffer\_reserved 的调用。 | 待确认 | — |
-| [0x5680c](0x5680c.c) | `hci_can_send_acl_packet_now` | 功能未能确认；可见对 hci\_is\_packet\_buffer\_reserved、hci\_can\_send\_prepared\_acl\_packet\_now 的调用。 | 待确认 | — |
-| [0x56824](0x56824.c) | `hci_can_send_sco_packet_now` | 功能未能确认；可见对 hci\_is\_packet\_buffer\_reserved、hci\_can\_send\_prepared\_sco\_packet\_now 的调用。 | 待确认 | — |
-| [0x56838](0x56838.c) | `FUN_00056838` | 功能未能确认；可见对 get\_bt\_nvm\_database、hci\_can\_send\_sco\_packet\_now 的调用。 | 待确认 | — |
-| [0x568b8](0x568b8.c) | `lib_sco_send_request` | 功能未能确认；可见对 get\_bt\_nvm\_database、hci\_can\_send\_sco\_packet\_now 的调用。 | 待确认 | — |
-| [0x56940](0x56940.c) | `hci_reserve_packet_buffer` | 功能未能确认。 | 待确认 | — |
-| [0x56954](0x56954.c) | `hci_release_packet_buffer` | 功能未能确认。 | 待确认 | — |
-| [0x56a98](0x56a98.c) | `lib_hci_get_transport_status` | 功能未能确认；可见对 hci\_is\_packet\_buffer\_reserved、hci\_can\_send\_command\_packet\_now 的调用。 | 待确认 | — |
-| [0x56b0c](0x56b0c.c) | `hci_max_acl_le_data_packet_length` | 功能未能确认。 | 待确认 | — |
-| [0x56b24](0x56b24.c) | `hci_send_acl_packet` | 功能未能确认；可见对 little\_endian\_read\_16、hci\_can\_send\_prepared\_acl\_packet\_now 的调用。 | 待确认 | — |
-| [0x56b7c](0x56b7c.c) | `hci_send_sco_packet` | 功能未能确认；可见对 get\_bt\_nvm\_database、hci\_is\_packet\_buffer\_reserved 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056bce） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x56694](0x56694.c) | `hci_can_send_command_packet_now` | 判断当前是否可发送 HCI 命令：检查包缓冲保留、传输层就绪并在队列空闲时安排延迟唤醒消息。 | 已确认（静态）、重点复核 | — |
+| [0x5671c](0x5671c.c) | `hci_can_send_acl_classic_packet_now` | 判断经典蓝牙 ACL 包当前是否可发送：检查包缓冲/传输层，并按连接类型统计空闲槽位。 | 已确认（静态）、重点复核 | — |
+| [0x56794](0x56794.c) | `hci_can_send_acl_le_packet_now` | 判断 LE ACL 包当前是否可发送：同经典路径，检查缓冲与传输层并统计各连接待发包数。 | 已确认（静态）、重点复核 | — |
+| [0x5680c](0x5680c.c) | `hci_can_send_acl_packet_now` | ACL 包发送条件判断：包缓冲未被保留时进一步检查已准备 ACL 包是否可发送。 | 已确认（静态）、重点复核 | — |
+| [0x56824](0x56824.c) | `hci_can_send_sco_packet_now` | SCO 包发送条件判断：包缓冲未被保留时进一步检查已准备 SCO 包是否可发送。 | 已确认（静态）、重点复核 | — |
+| [0x56838](0x56838.c) | `FUN_00056838` | 在有 SCO 连接且允许发送时广播 HCI SCO MORE\_SPACE 事件。 | 已确认（静态）、重点复核 | — |
+| [0x568b8](0x568b8.c) | `lib_sco_send_request` | 请求发送 SCO 数据：条件满足时创建并派发 HCI SCO MORE\_SPACE 事件（与 FUN\_00056838 逻辑相同）。 | 已确认（静态）、重点复核 | — |
+| [0x56940](0x56940.c) | `hci_reserve_packet_buffer` | 占用 HCI 包缓冲标志，阻止其他发送路径占用。 | 已确认（静态）、重点复核 | — |
+| [0x56954](0x56954.c) | `hci_release_packet_buffer` | 释放 HCI 包缓冲占用标志。 | 已确认（静态）、重点复核 | — |
+| [0x56a98](0x56a98.c) | `lib_hci_get_transport_status` | 汇总 HCI 传输层状态位图：组合传输层就绪、包缓冲保留、命令可发、主连接 ACL/SCO 可发等状态位。 | 已确认（静态）、重点复核 | — |
+| [0x56b0c](0x56b0c.c) | `hci_max_acl_le_data_packet_length` | 返回当前控制器可用的 ACL 单包最大负载长度，优先取 LE ACL 长度，未配置 LE 长度时回退到 BR/EDR ACL 长度。 | 已确认（静态）、重点复核 | — |
+| [0x56b24](0x56b24.c) | `hci_send_acl_packet` | 发送已预留的 ACL 数据包：按句柄校验发送窗口与连接记录，依据 BR/EDR 或 LE 单包上限逐片写入 ACL 头并经传输层发送，全部发完时上报 ACL 完成事件。 | 已确认（静态）、重点复核 | — |
+| [0x56b7c](0x56b7c.c) | `hci_send_sco_packet` | 在 NVM 启用且包缓冲已预留时发送 SCO 数据包，校验 SCO 发送窗口并定位连接后经传输层类型 3 发出，条件不满足释放缓冲并返回 0x59。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00056bce） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x56be4](0x56be4.c) | `hci_usable_acl_packet_types` | 返回表达式 \*(undefined2 \*)(DAT\_00159b68 + 0x336) 的值。 | 已注释 | — |
 | [0x56bf4](0x56bf4.c) | `hci_get_outgoing_packet_buffer` | 返回表达式 DAT\_00159b68 + 0x81 的值。 | 已注释 | — |
 | [0x56c04](0x56c04.c) | `hci_extended_sco_link_supported` | 返回表达式 (uint)(int)\*(char \*)(DAT\_00159b68 + 0xf) &gt;&gt; 0x1f 的值。 | 已注释 | — |
 | [0x56c18](0x56c18.c) | `hci_max_acl_data_packet_length` | 返回表达式 \*(undefined2 \*)(DAT\_00159b68 + 0x330) 的值。 | 已注释 | — |
-| [0x56c28](0x56c28.c) | `hci_non_flushable_packet_boundary_flag_supported` | 功能未能确认；可见对 get\_bt\_nvm\_database 的调用。 | 待确认 | — |
-| [0x56c80](0x56c80.c) | `hci_register_acl_packet_handler` | 功能未能确认。 | 待确认 | — |
-| [0x56c90](0x56c90.c) | `hci_register_sco_packet_handler` | 功能未能确认。 | 待确认 | — |
-| [0x56ca0](0x56ca0.c) | `lib_gap_inquiry_set_parameter` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x56cec](0x56cec.c) | `lib_gap_inquiry_set_exclude_parameter` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x56d1c](0x56d1c.c) | `lib_gap_inquiry_set_cod_exclude_parameter` | 功能未能确认。 | 待确认 | — |
-| [0x56d2c](0x56d2c.c) | `lib_gap_le_set_advertising_data` | 功能未能确认。 | 待确认 | — |
-| [0x56d3c](0x56d3c.c) | `lib_gap_le_set_scan_response_data` | 功能未能确认。 | 待确认 | — |
-| [0x56d4c](0x56d4c.c) | `lib_gap_le_get_own_advertisements_address` | 功能未能确认。 | 待确认 | — |
-| [0x56d88](0x56d88.c) | `lib_gap_le_get_own_connection_address` | 功能未能确认。 | 待确认 | — |
-| [0x56dc4](0x56dc4.c) | `lib_gap_le_set_own_address` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x56e14](0x56e14.c) | `lib_gap_le_get_own_address` | 功能未能确认。 | 待确认 | — |
-| [0x56e4c](0x56e4c.c) | `lib_gap_local_bd_addr` | 功能未能确认。 | 待确认 | — |
-| [0x56e64](0x56e64.c) | `hci_send_blocked_acl_fragment` | 功能未能确认；可见对 little\_endian\_read\_16、hci\_can\_send\_prepared\_acl\_packet\_now 的调用。 | 待确认 | — |
-| [0x56eb0](0x56eb0.c) | `hci_send_cmd_packet` | 功能未能确认；可见对 little\_endian\_read\_16、reverse\_bd\_addr 的调用。 | 待确认 | — |
-| [0x57280](0x57280.c) | `hci_disconnect_security_block` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x57298](0x57298.c) | `hci_local_ssp_activated` | 功能未能确认。 | 待确认 | — |
-| [0x572b4](0x572b4.c) | `hci_send_cmd` | 功能未能确认；可见对 hci\_can\_send\_command\_packet\_now、hci\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
-| [0x57324](0x57324.c) | `FUN_00057324` | 功能未能确认；可见对 mem\_is\_zero、memcmp 的调用。 | 待确认 | — |
-| [0x5790c](0x5790c.c) | `hci_send_bccmd_packet` | 功能未能确认；可见对 get\_bt\_nvm\_database、hci\_reserve\_packet\_buffer 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00057960） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x57970](0x57970.c) | `hci_remote_esco_supported` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x57980](0x57980.c) | `hci_remote_ssp_supported` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x57994](0x57994.c) | `hci_ssp_supported_on_both_sides` | 功能未能确认；可见对 hci\_local\_ssp\_activated、hci\_remote\_ssp\_supported 的调用。 | 待确认 | — |
-| [0x579b0](0x579b0.c) | `gap_security_level_for_link_key_type` | 功能未能确认；检查条件 param\_1 == 5。 | 待确认 | — |
+| [0x56c28](0x56c28.c) | `hci_non_flushable_packet_boundary_flag_supported` | 依据芯片类型配置判断非可冲刷包边界标志是否受支持，不支持时返回 0，否则返回 HCI 特性字节的 bit6。 | 已确认（静态）、重点复核 | — |
+| [0x56c80](0x56c80.c) | `hci_register_acl_packet_handler` | 注册 ACL 数据包接收处理回调，把传入函数指针保存到 HCI 栈上下文的 +0x338 槽位。 | 已确认（静态）、重点复核 | — |
+| [0x56c90](0x56c90.c) | `hci_register_sco_packet_handler` | 注册 SCO 数据包接收处理回调，把传入函数指针保存到 HCI 栈上下文的 +0x6b0 槽位。 | 已确认（静态）、重点复核 | — |
+| [0x56ca0](0x56ca0.c) | `lib_gap_inquiry_set_parameter` | 配置经典蓝牙查询参数，保存查询时长与两组过滤块，并在过滤串非空时按首字节长度复制到 HCI 栈上下文。 | 已确认（静态）、重点复核 | — |
+| [0x56cec](0x56cec.c) | `lib_gap_inquiry_set_exclude_parameter` | 配置查询排除过滤参数，清零两个过滤缓冲区后按首字节长度复制传入的排除串。 | 已确认（静态）、重点复核 | — |
+| [0x56d1c](0x56d1c.c) | `lib_gap_inquiry_set_cod_exclude_parameter` | 保存查询时按设备类排除的过滤值，供查询过滤逻辑使用。 | 已确认（静态）、重点复核 | — |
+| [0x56d2c](0x56d2c.c) | `lib_gap_le_set_advertising_data` | 保存 LE 广播数据指针到 HCI 栈上下文，供 LE 广播参数/数据配置流程使用。 | 已确认（静态）、重点复核 | — |
+| [0x56d3c](0x56d3c.c) | `lib_gap_le_set_scan_response_data` | 保存 LE 扫描响应数据指针到 HCI 栈上下文，供扫描响应数据配置流程使用。 | 已确认（静态）、重点复核 | — |
+| [0x56d4c](0x56d4c.c) | `lib_gap_le_get_own_advertisements_address` | 读取 LE 广播使用的本地地址与地址类型，地址类型取自状态字节 bit2 起的 2 位，随机地址时取 +0x36 私有地址。 | 已确认（静态）、重点复核 | — |
+| [0x56d88](0x56d88.c) | `lib_gap_le_get_own_connection_address` | 读取 LE 连接建立时使用的本地地址与地址类型，按随机地址标志在 +0x36 与 +0x30 之间选择。 | 已确认（静态）、重点复核 | — |
+| [0x56dc4](0x56dc4.c) | `lib_gap_le_set_own_address` | 设置 LE 私有地址：与当前值比较不同时写入 +0x36，并根据其是否等于公共地址 +0x30 更新随机地址标志位。 | 已确认（静态）、重点复核 | — |
+| [0x56e14](0x56e14.c) | `lib_gap_le_get_own_address` | 读取 AFH/连接建立所用的本地 LE 地址：返回 +0x36 的 6 字节地址，并在输出非空时给出地址类型。 | 已确认（静态）、重点复核 | — |
+| [0x56e4c](0x56e4c.c) | `lib_gap_local_bd_addr` | 读取模块当前公共蓝牙地址（BD\_ADDR），复制 HCI 栈上下文 +0x30 的 6 字节。 | 已确认（静态）、重点复核 | — |
+| [0x56e64](0x56e64.c) | `hci_send_blocked_acl_fragment` | 恢复发送被流控中断的 ACL 分片：在控制器处于运行态且存在未发完分片时，按上次偏移继续分片发送并在完成后上报 ACL 完成。 | 已确认（静态）、重点复核 | — |
+| [0x56eb0](0x56eb0.c) | `hci_send_cmd_packet` | 发送 HCI 命令包并维护相关连接状态：为建立连接/认证/加密/SSP 等特定 opcode 预建或更新连接记录，然后经传输层类型 1 发出并维护待发命令计数。 | 已确认（静态）、重点复核 | — |
+| [0x57280](0x57280.c) | `hci_disconnect_security_block` | 标记指定连接进入安全阻断状态，在连接记录的标志字段 +0x5c 置位 bit3。 | 已确认（静态）、重点复核 | — |
+| [0x57298](0x57298.c) | `hci_local_ssp_activated` | 判断本地 SSP 是否激活：控制器支持 SSP 特性且栈内使能位为 1 时返回真，否则返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x572b4](0x572b4.c) | `hci_send_cmd` | 发送由命令模板生成的 HCI 命令：确认命令通道可发送后预留包缓冲、填充命令并交给 hci\_send\_cmd\_packet，失败时打印调试信息并释放缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x57324](0x57324.c) | `FUN_00057324` | 轮询并集中处理挂起的 HCI 控制请求，按 hci\_stack+0xd3 标志位依次发送取消远端名称/取消建连、厂商自定义命令、进入 DUT、读本地地址、写扫描使能、写扩展查询响应、写本地名、查询/取消查询、查询远端名与 PIN 回复等命令。 | 已确认（静态）、重点复核 | — |
+| [0x5790c](0x5790c.c) | `hci_send_bccmd_packet` | 在 NVM 启用 BCCMD 时预留包缓冲，调用厂商回调构造 BCCMD 请求并通过传输层类型 1 发送。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00057960） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x57970](0x57970.c) | `hci_remote_esco_supported` | 读取指定连接的对端 eSCO 支持标志（连接结构 +0x60），无连接时返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x57980](0x57980.c) | `hci_remote_ssp_supported` | 读取指定连接的对端 SSP 支持标志，取自连接标志 +0x5c 的 bit2。 | 已确认（静态）、重点复核 | — |
+| [0x57994](0x57994.c) | `hci_ssp_supported_on_both_sides` | 判断本端与对端是否同时支持 SSP。 | 已确认（静态）、重点复核 | — |
+| [0x579b0](0x579b0.c) | `gap_security_level_for_link_key_type` | 把 Link Key 类型映射为 GAP 安全等级：类型 5 映射为 3、类型 8 映射为 4、类型 0 映射为 3、其它类型映射为 2。 | 已确认（静态）、重点复核 | — |
 | [0x579cc](0x579cc.c) | `gap_mitm_protection_required_for_security_level` | 返回表达式 2 &lt; param\_1 的值。 | 已注释 | — |
-| [0x579d8](0x579d8.c) | `gap_security_level_for_handle` | 功能未能确认；可见对 hci\_connection\_for\_handle、gap\_security\_level\_for\_link\_key\_type 的调用。 | 待确认 | — |
-| [0x579f8](0x579f8.c) | `gap_get_connection_type` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x57a24](0x57a24.c) | `gap_le_get_connection_parameter_range` | 功能未能确认。 | 待确认 | — |
+| [0x579d8](0x579d8.c) | `gap_security_level_for_handle` | 按连接句柄查询当前 GAP 安全等级：无连接或未保存认证 link key 时返回 0，否则按连接中的 link key 类型映射。 | 已确认（静态）、重点复核 | — |
+| [0x579f8](0x579f8.c) | `gap_get_connection_type` | 查询指定连接的链路类型：LE 连接返回 2、ACL 返回 1、SCO 返回 0、连接建立中返回 3，无连接返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x57a24](0x57a24.c) | `gap_le_get_connection_parameter_range` | 读取 LE 连接参数允许范围（连接间隔/延迟/超时上下限），从 HCI 栈上下文 +0x60 起复制 12 字节。 | 已确认（静态）、重点复核 | — |
 | [0x57a44](0x57a44.c) | `hci_get_bt_chipset_infomation` | 返回表达式 DAT\_00159b68 + 0xc 的值。 | 已注释 | — |
-| [0x57a54](0x57a54.c) | `hci_set_voice_setting` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
+| [0x57a54](0x57a54.c) | `hci_set_voice_setting` | 设置 HCI 默认语音设置值，非零参数写入 HCI 栈上下文 +0x6a4 的 16 位字段。 | 已确认（静态）、重点复核 | — |
 | [0x57a68](0x57a68.c) | `hci_get_voice_setting` | 返回表达式 \*(undefined2 \*)(DAT\_00159b68 + 0x6a4) 的值。 | 已注释 | — |
 | [0x57a78](0x57a78.c) | `hci_is_sco_pcm_mono` | 返回表达式 \*(undefined1 \*)(DAT\_00159b68 + 0x6a8) 的值。 | 已注释 | — |
 | [0x57a88](0x57a88.c) | `hci_get_sco_voice_setting` | 返回表达式 \*(undefined2 \*)(DAT\_00159b68 + 0x6a4) 的值。 | 已注释 | — |
-| [0x57a98](0x57a98.c) | `hci_set_sco_voice_setting` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
-| [0x57aac](0x57aac.c) | `lib_gap_get_remote_rssi` | 功能未能确认；可见对 hci\_connection\_for\_bd\_addr\_and\_type、memcmp 的调用。 | 待确认 | — |
-| [0x57c14](0x57c14.c) | `lib_gap_get_remote_cod` | 功能未能确认；可见对 hci\_connection\_for\_bd\_addr\_and\_type、memcmp 的调用。 | 待确认 | — |
-| [0x57d78](0x57d78.c) | `hci_get_remote_repetition_mode` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x57ec4](0x57ec4.c) | `hci_get_remote_clock_offset` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x58010](0x58010.c) | `FUN_00058010` | 功能未能确认；可见对 hci\_send\_blocked\_acl\_fragment、bw\_debug 的调用。 | 待确认 | — |
-| [0x59170](0x59170.c) | `lib_gap_discoverable_control` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
-| [0x592e8](0x592e8.c) | `lib_gap_connectable_control` | 功能未能确认；函数体调用了 FUN\_00058010。 | 待确认 | — |
-| [0x59320](0x59320.c) | `lib_gap_pin_code_response` | 功能未能确认；函数体调用了 FUN\_00058010。 | 待确认 | — |
-| [0x59350](0x59350.c) | `lib_gap_ssp_pair_reply` | 功能未能确认；可见对 hci\_connection\_for\_bd\_addr\_and\_type、bw\_debug 的调用。 | 待确认 | — |
-| [0x593d0](0x593d0.c) | `lib_gap_inquiry_name_stop` | 功能未能确认；可见对 mem\_is\_zero、memcmp 的调用。 | 待确认 | — |
-| [0x59420](0x59420.c) | `lib_gap_inquiry_control` | 功能未能确认；可见对 lib\_gap\_inquiry\_name\_stop 的调用。 | 待确认 | — |
-| [0x59478](0x59478.c) | `lib_gap_le_advertising_control` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x594f4](0x594f4.c) | `lib_gap_le_scan_control` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x59548](0x59548.c) | `lib_gap_le_scan_set_parameters` | 功能未能确认；可见将 param\_1 写入 iVar1 偏移 0x353 处的操作。 | 待确认 | — |
-| [0x59580](0x59580.c) | `lib_gap_update_connection_parameters` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x595c8](0x595c8.c) | `lib_gap_request_connection_parameter_update` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x59610](0x59610.c) | `lib_gap_read_piconet_clock` | 功能未能确认；可见对 hci\_connection\_for\_bd\_addr\_and\_type 的调用。 | 待确认 | — |
-| [0x59640](0x59640.c) | `lib_gap_discovery_role` | 功能未能确认；可见对 hci\_connection\_for\_bd\_addr\_and\_type 的调用。 | 待确认 | — |
-| [0x59660](0x59660.c) | `lib_gap_dedicated_bonding` | 功能未能确认；可见对 hci\_connection\_for\_bd\_addr\_and\_type、btMalloc 的调用。 | 待确认 | — |
-| [0x596e8](0x596e8.c) | `lib_gap_switch_role` | 功能未能确认；可见对 hci\_connection\_for\_bd\_addr\_and\_type 的调用。 | 待确认 | — |
-| [0x59720](0x59720.c) | `lib_hci_flow_control` | 功能未能确认；可见对 hci\_connection\_for\_bd\_addr\_and\_type、memcmp 的调用。 | 待确认 | — |
-| [0x59768](0x59768.c) | `lib_gap_get_remote_device_name` | 功能未能确认；可见对 hci\_connection\_for\_bd\_addr\_and\_type 的调用。 | 待确认 | — |
-| [0x597bc](0x597bc.c) | `lib_gap_refresh_local_device_name` | 功能未能确认；函数体调用了 FUN\_00058010。 | 待确认 | — |
-| [0x597dc](0x597dc.c) | `gap_request_security_level` | 功能未能确认；可见对 hci\_connection\_for\_handle、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x59860](0x59860.c) | `lib_gap_le_connect_cancel` | 功能未能确认；可见对 hci\_is\_le\_connection、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x598fc](0x598fc.c) | `lib_gap_le_connect` | 功能未能确认；可见对 hci\_is\_le\_connection、bw\_debug 的调用。 | 待确认 | — |
-| [0x59a90](0x59a90.c) | `FUN_00059a90` | 功能未能确认；可见对 bw\_debug、mem\_is\_zero 的调用。 | 待确认 | — |
-| [0x59bd0](0x59bd0.c) | `FUN_00059bd0` | 功能未能确认；可见对 libMessageCancel、get\_bt\_nvm\_database 的调用。 | 待确认 | — |
-| [0x5a484](0x5a484.c) | `FUN_0005a484` | 功能未能确认；可见对 le\_advertise\_report\_handle、bw\_debug 的调用。 | 待确认 | — |
+| [0x57a98](0x57a98.c) | `hci_set_sco_voice_setting` | 设置 SCO 语音设置值，非零参数写入 HCI 栈上下文 +0x6a4 的语音参数槽位。 | 已确认（静态）、重点复核 | — |
+| [0x57aac](0x57aac.c) | `lib_gap_get_remote_rssi` | 获取远端设备的 RSSI：优先返回连接记录中已缓存的 RSSI，否则在 16 个查询结果缓存条目中按地址匹配并返回 RSSI 字节。 | 已确认（静态）、重点复核 | — |
+| [0x57c14](0x57c14.c) | `lib_gap_get_remote_cod` | 获取远端设备的 Class of Device：优先返回连接记录 +0x44 缓存值，否则在 16 项查询缓存中按地址匹配并返回其设备类字段。 | 已确认（静态）、重点复核 | — |
+| [0x57d78](0x57d78.c) | `hci_get_remote_repetition_mode` | 获取远端设备重复模式，按查询缓存条目的 +0xc 字段返回，未匹配时返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x57ec4](0x57ec4.c) | `hci_get_remote_clock_offset` | 获取远端设备时钟偏移，按查询缓存条目的 +0x6 字段返回，未匹配时返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x58010](0x58010.c) | `FUN_00058010` | HCI 栈主状态机：按状态位推进控制器初始化命令序列、ACL/SCO/LE 连接建立与参数更新、扫描/广播/发现/名称查询、安全配对应答与断开清理，并生成 Blueware 状态与协议事件。 | 已确认（静态）、重点复核 | — |
+| [0x59170](0x59170.c) | `lib_gap_discoverable_control` | 设置或清除可发现模式：更新 hci\_stack+0x350 的 bit0 并在变化时置位待处理标志 0x10 后运行 HCI 状态机。 | 已确认（静态）、重点复核 | — |
+| [0x592e8](0x592e8.c) | `lib_gap_connectable_control` | 设置或清除可连接模式：更新 hci\_stack+0x350 的 bit1 并在变化时置位待处理标志后运行 HCI 状态机。 | 已确认（静态）、重点复核 | — |
+| [0x59320](0x59320.c) | `lib_gap_pin_code_response` | 提交 PIN 码应答：保存 PIN 码长度和对端地址到 HCI 栈上下文，置位待发送标志 0x80000 后运行状态机。 | 已确认（静态）、重点复核 | — |
+| [0x59350](0x59350.c) | `lib_gap_ssp_pair_reply` | 处理 SSP 配对应答：定位对端连接并校验配对状态，按接受/拒绝与是否带 passkey 设置连接标志（0x800/0x400/0x200）或保存 passkey，再触发状态机。 | 已确认（静态）、重点复核 | — |
+| [0x593d0](0x593d0.c) | `lib_gap_inquiry_name_stop` | 停止为查询结果获取远端名称：清除 +0x34c 的 bit8，若已记录待查地址则置位 bit9 由状态机发送取消/停止请求。 | 已确认（静态）、重点复核 | — |
+| [0x59420](0x59420.c) | `lib_gap_inquiry_control` | 启动或停止设备查询：更新查询使能标志与计数，停止名称查询、置位 0x40 待处理标志，启动时清空 16 项查询缓存并驱动状态机。 | 已确认（静态）、重点复核 | — |
+| [0x59478](0x59478.c) | `lib_gap_le_advertising_control` | 启动或停止 LE 广播：更新广播使能标志并通过 HCI 栈标志位 0xe800/0x1000 通知状态机配置或关闭广播，同时打印 start/stop advertising 调试信息。 | 已确认（静态）、重点复核 | — |
+| [0x594f4](0x594f4.c) | `lib_gap_le_scan_control` | 启动或停止 LE 扫描：更新扫描使能标志并通过 0x20000/0x40000 待处理位驱动状态机执行扫描参数配置与开关。 | 已确认（静态）、重点复核 | — |
+| [0x59548](0x59548.c) | `lib_gap_le_scan_set_parameters` | 设置 LE 扫描参数：保存扫描类型/间隔/窗口到 HCI 栈上下文，若尚未有待处理请求则置位 0x10000 并运行状态机。 | 已确认（静态）、重点复核 | — |
+| [0x59580](0x59580.c) | `lib_gap_update_connection_parameters` | 请求更新指定连接的 LE 连接参数：按句柄定位连接，保存四个参数并将该连接的动作模式设为 3，随后触发状态机；无连接返回 2。 | 已确认（静态）、重点复核 | — |
+| [0x595c8](0x595c8.c) | `lib_gap_request_connection_parameter_update` | 由本地发起指定连接的 LE 连接参数更新：按句柄保存四个参数并将连接动作模式设为 1，随后触发状态机；无连接返回 2。 | 已确认（静态）、重点复核 | — |
+| [0x59610](0x59610.c) | `lib_gap_read_piconet_clock` | 读取指定 BD\_ADDR 连接的 piconet 时钟：记录角色/参数位并置位连接待处理位 0x20，由状态机发送读时钟命令。 | 已确认（静态）、重点复核 | — |
+| [0x59640](0x59640.c) | `lib_gap_discovery_role` | 执行指定连接的角色发现：设置连接待处理位 0x01 后由状态机发送角色查询命令。 | 已确认（静态）、重点复核 | — |
+| [0x59660](0x59660.c) | `lib_gap_dedicated_bonding` | 发起专用绑定流程：若地址已有连接返回 0x55，否则分配并初始化 HCI 连接记录加入链表、删除旧 link key，按参数设置绑定状态并触发状态机。 | 已确认（静态）、重点复核 | — |
+| [0x596e8](0x596e8.c) | `lib_gap_switch_role` | 请求切换指定连接的主从角色：更新连接角色期望位并置位待处理标志 0x02，由状态机发出角色切换命令。 | 已确认（静态）、重点复核 | — |
+| [0x59720](0x59720.c) | `lib_hci_flow_control` | 应用指定连接的 ACL 流控参数：若连接存在且 20 字节流规范发生变化则复制到连接记录，并在需要时置位待处理标志 0x200 驱动状态机。 | 已确认（静态）、重点复核 | — |
+| [0x59768](0x59768.c) | `lib_gap_get_remote_device_name` | 获取远端设备名：找到连接后若已缓存名称则返回名称指针并通知名称回调，未缓存则置位连接请求位 0x40 并返回 0 以异步查询。 | 已确认（静态）、重点复核 | — |
+| [0x597bc](0x597bc.c) | `lib_gap_refresh_local_device_name` | 刷新本地设备名并触发名称写入流程：在未挂起时置位 hci\_stack+0x34c 的 bit5 并运行状态机。 | 已确认（静态）、重点复核 | — |
+| [0x597dc](0x597dc.c) | `gap_request_security_level` | 请求指定连接的安全等级：已满足时上报当前安全等级事件，不足时记录目标等级并置位连接安全请求标志 0x20，无连接则上报等级 0。 | 已确认（静态）、重点复核 | — |
+| [0x59860](0x59860.c) | `lib_gap_le_connect_cancel` | 取消正在进行的 LE 连接：扫描连接链表定位 LE 且状态小于 2 的记录，建立中则改为状态 2 由状态机取消，否则上报 LE 连接完成失败事件并删除该记录。 | 已确认（静态）、重点复核 | — |
+| [0x598fc](0x598fc.c) | `lib_gap_le_connect` | 发起 LE 连接：在无其它 LE 连接进行中的前提下按地址查找或分配连接记录（0x344 字节）并加入链表，初始化状态为 0 后运行状态机。 | 已确认（静态）、重点复核 | — |
+| [0x59a90](0x59a90.c) | `FUN_00059a90` | 处理查询完成事件：若仍在查询且打开了名称查询，则在缓存中查找待查名称的目标并切换到名称查询阶段，否则结束查询并上报 BLUEWARE\_INQURIY\_SCAN\_COMPLETE\_IND。 | 已确认（静态）、重点复核 | — |
+| [0x59bd0](0x59bd0.c) | `FUN_00059bd0` | 处理 HCI 命令完成/厂商事件：保存命令状态、取消等待定时器，识别读缓冲区大小（0x1005/0x2002）、查询完成（0x0402）、建连取消（0x0408）、DUT 测试结果（0x1803）等命令并更新栈状态或上报事件。 | 已确认（静态）、重点复核 | — |
+| [0x5a484](0x5a484.c) | `FUN_0005a484` | 处理经典查询结果/LE 广播报告：解析地址、RSSI 与 EIR 数据，按排除类和名称过滤条件筛选后维护 16 项查询缓存并生成查询结果或 LE 广播事件。 | 已确认（静态）、重点复核 | — |
 | [0x5a9c8](0x5a9c8.c) | `hci_get_state` | 返回表达式 \*(undefined4 \*)(DAT\_00159b68 + 0x70) 的值。 | 已注释 | — |
 
 <a id="range-2000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x5a9d8](0x5a9d8.c) | `hci_init` | 功能未能确认；可见对 get\_bt\_nvm\_database、hci\_get\_btchipset\_csr\_instance 的调用。 | 待确认 | — |
-| [0x5accc](0x5accc.c) | `lib_vendor_hci_initialized` | 功能未能确认；可见对 bw\_debug、get\_bt\_chipset\_uart\_instance 的调用。 | 待确认 | — |
-| [0x5ad80](0x5ad80.c) | `Blueware_HCI_Power_Control` | 功能未能确认；可见对 bw\_debug、hci\_get\_btchipset\_vnd\_instance 的调用。 | 待确认 | — |
-| [0x5aeb8](0x5aeb8.c) | `lib_gap_get_addr_by_handle` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x5aed4](0x5aed4.c) | `lib_gap_disconnect_by_handle` | 功能未能确认；可见对 hci\_connection\_for\_handle、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x5af34](0x5af34.c) | `lib_gap_disconnect_by_address` | 功能未能确认；可见对 hci\_connection\_for\_bd\_addr\_and\_type 的调用。 | 待确认 | — |
-| [0x5af64](0x5af64.c) | `FUN_0005af64` | 功能未能确认；可见对 little\_endian\_read\_16、hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x5d8c8](0x5d8c8.c) | `lib_gap_disconnect_except_address` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5d934](0x5d934.c) | `lib_gap_disconnect_all` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5da24](0x5da24.c) | `lib_gap_disconnect_connecting_link` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5db80](0x5db80.c) | `lib_gap_get_connecting_nr` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5dbc0](0x5dbc0.c) | `lib_gap_get_connection_nr` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5dc04](0x5dc04.c) | `lib_gap_get_connection_state` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
+| [0x5a9d8](0x5a9d8.c) | `hci_init` | 初始化 HCI 栈：清零全局栈结构 0x750 字节，根据 NVM 中的芯片类型/接口类型选择 CSR、QCA、RTL 或通用芯片实例及 H5/H4 传输实例，并保存配置和初始化参数。 | 已确认（静态）、重点复核 | — |
+| [0x5accc](0x5accc.c) | `lib_vendor_hci_initialized` | 厂商 HCI 初始化完成回调：调用芯片/传输层初始化钩子，标记 HCI 已初始化并置运行状态，发出 HCI 状态变更事件后运行状态机。 | 已确认（静态）、重点复核 | — |
+| [0x5ad80](0x5ad80.c) | `Blueware_HCI_Power_Control` | Blueware HCI 电源控制：关闭时置状态 3 并调用关闭清理，开启时初始化芯片与传输层并置状态 1，发出 HCI 状态变更事件后驱动状态机。 | 已确认（静态）、重点复核 | — |
+| [0x5aeb8](0x5aeb8.c) | `lib_gap_get_addr_by_handle` | 按连接句柄查询对端地址：在连接链表中找到对应记录后把 6 字节 BD\_ADDR 和地址类型写入输出参数。 | 已确认（静态）、重点复核 | — |
+| [0x5aed4](0x5aed4.c) | `lib_gap_disconnect_by_handle` | 按句柄断开连接：找到连接后若处于连接中则直接关闭，否则置状态 8 交给状态机断开；找不到连接则上报断开完成事件（原因 0）。 | 已确认（静态）、重点复核 | — |
+| [0x5af34](0x5af34.c) | `lib_gap_disconnect_by_address` | 按蓝牙地址和类型断开连接：定位连接记录后连接中直接关闭或置状态 8 驱动状态机断开。 | 已确认（静态）、重点复核 | — |
+| [0x5af64](0x5af64.c) | `FUN_0005af64` | HCI 事件总处理器：解析事件码并对连接完成/请求、断开、认证、远端名称、加密变化、命令完成/状态、角色切换、LE 元事件、SSP 数值确认/通行码请求及简单配对完成等分支更新连接状态、回发命令并上报 Blueware 事件。 | 已确认（静态）、重点复核 | — |
+| [0x5d8c8](0x5d8c8.c) | `lib_gap_disconnect_except_address` | 断开除指定地址外的全部非 LE/非连接中链路：遍历连接链表跳过匹配地址和特定状态，将可断开记录置状态 8 或直接关闭，然后驱动状态机。 | 已确认（静态）、重点复核 | — |
+| [0x5d934](0x5d934.c) | `lib_gap_disconnect_all` | 断开全部连接：遍历连接链表跳过 LE/已断开记录，按状态关闭或置 8，并在有正在建立的连接时置位取消标志 0x400，最后驱动状态机；日志打印时间戳。 | 已确认（静态）、重点复核 | — |
+| [0x5da24](0x5da24.c) | `lib_gap_disconnect_connecting_link` | 断开正在建立的连接：给定地址时匹配该地址或全局待连地址并取消对应连接，地址为空时取消所有处于建立阶段（状态≤6）的记录；返回是否有动作并驱动状态机。 | 已确认（静态）、重点复核 | — |
+| [0x5db80](0x5db80.c) | `lib_gap_get_connecting_nr` | 统计当前处于建连阶段（状态 1\~5）的连接记录数量。 | 已确认（静态）、重点复核 | — |
+| [0x5dbc0](0x5dbc0.c) | `lib_gap_get_connection_nr` | 统计 HCI 连接链表中的连接记录总数。 | 已确认（静态）、重点复核 | — |
+| [0x5dc04](0x5dc04.c) | `lib_gap_get_connection_state` | 判断指定蓝牙地址是否存在已连接的 BR/EDR 连接：链表中存在地址匹配、类型 0xff 且状态 7 的记录返回 1，否则返回 0。 | 已确认（静态）、重点复核 | — |
 | [0x5dc54](0x5dc54.c) | `lib_br_le_mode_select` | 将 param\_1 写入 DAT\_00159b6c。 | 已注释 | — |
-| [0x5dc60](0x5dc60.c) | `lib_gap_get_disconnect_reason` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x5dc9c](0x5dc9c.c) | `lib_hci_request_send_vendor_cmd` | 功能未能确认；函数体调用了 FUN\_00058010。 | 待确认 | — |
-| [0x5dcb8](0x5dcb8.c) | `lib_gap_get_local_addr` | 功能未能确认。 | 待确认 | — |
-| [0x5dcd0](0x5dcd0.c) | `lib_gap_retrieve_local_addr` | 功能未能确认；函数体调用了 FUN\_00058010。 | 待确认 | — |
-| [0x5dcec](0x5dcec.c) | `lib_gap_retrieve_remote_ver_info` | 功能未能确认；可见对 hci\_connection\_for\_bd\_addr\_and\_type 的调用。 | 待确认 | — |
-| [0x5dd0c](0x5dd0c.c) | `lib_gap_retrieve_remote_rssi` | 功能未能确认；可见对 hci\_connection\_for\_bd\_addr\_and\_type、linked\_list\_iterator\_init 的调用。 | 待确认 | — |
-| [0x5dda4](0x5dda4.c) | `lib_bt_enter_dut_mode` | 功能未能确认；函数体调用了 FUN\_00058010。 | 待确认 | — |
-| [0x5ddc0](0x5ddc0.c) | `FUN_0005ddc0` | 功能未能确认；可见对 \_\_aeabi\_uidiv 的调用。 | 待确认 | — |
-| [0x5de54](0x5de54.c) | `FUN_0005de54` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x5dee0](0x5dee0.c) | `FUN_0005dee0` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x5df48](0x5df48.c) | `FUN_0005df48` | 功能未能确认；可见对 hci\_can\_send\_acl\_packet\_now、hci\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
-| [0x5df8c](0x5df8c.c) | `FUN_0005df8c` | 功能未能确认；可见对 hci\_can\_send\_acl\_packet\_now、hci\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
-| [0x5dfd0](0x5dfd0.c) | `FUN_0005dfd0` | 功能未能确认；可见对 little\_endian\_read\_16、memcpy 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0005e048） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x5e08c](0x5e08c.c) | `FUN_0005e08c` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x5e0f8](0x5e0f8.c) | `FUN_0005e0f8` | 功能未能确认；可见对 hci\_connection\_for\_handle、little\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x5e19c](0x5e19c.c) | `FUN_0005e19c` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5e238](0x5e238.c) | `FUN_0005e238` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5e324](0x5e324.c) | `FUN_0005e324` | 功能未能确认；可见对 btMalloc、linked\_list\_iterator\_init 的调用。 | 待确认 | — |
-| [0x5e3ec](0x5e3ec.c) | `FUN_0005e3ec` | 功能未能确认；可见对 libMessageCancel、\_\_aeabi\_idiv 的调用。 | 待确认 | — |
-| [0x5e50c](0x5e50c.c) | `l2cap_can_send_packet_now` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5e5a4](0x5e5a4.c) | `l2cap_can_send_prepared_packet_now` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
+| [0x5dc60](0x5dc60.c) | `lib_gap_get_disconnect_reason` | 按蓝牙地址查询最近一次的断开原因：在 15 条断开原因表（+0x6cc 起每条 8 字节）中匹配地址返回原因字节，未找到返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x5dc9c](0x5dc9c.c) | `lib_hci_request_send_vendor_cmd` | 请求发送厂商自定义 HCI 命令，置位 HCI 栈待处理标志 0x02 后运行状态机。 | 已确认（静态）、重点复核 | — |
+| [0x5dcb8](0x5dcb8.c) | `lib_gap_get_local_addr` | 读取本地公共蓝牙地址，复制 HCI 栈上下文 +0x30 的 6 字节到输出。 | 已确认（静态）、重点复核 | — |
+| [0x5dcd0](0x5dcd0.c) | `lib_gap_retrieve_local_addr` | 请求读取本地蓝牙地址，置位 HCI 栈待处理标志 0x04 后运行状态机。 | 已确认（静态）、重点复核 | — |
+| [0x5dcec](0x5dcec.c) | `lib_gap_retrieve_remote_ver_info` | 请求读取指定对端设备的版本信息，置位连接标志 0x100 后由状态机发送读远端版本命令。 | 已确认（静态）、重点复核 | — |
+| [0x5dd0c](0x5dd0c.c) | `lib_gap_retrieve_remote_rssi` | 请求读取远端 RSSI：地址非空时定位连接并置位 0x80 待处理位；地址为空时对链表中所有已连接 BR/EDR 记录置位该标志并运行状态机。 | 已确认（静态）、重点复核 | — |
+| [0x5dda4](0x5dda4.c) | `lib_bt_enter_dut_mode` | 请求进入蓝牙 DUT 测试模式，置位 HCI 栈待处理标志 0x01 后运行状态机。 | 已确认（静态）、重点复核 | — |
+| [0x5ddc0](0x5ddc0.c) | `FUN_0005ddc0` | 初始化 ERTM 发送侧参数：把配置中的窗口大小、MPS、最大重传次数和监视超时等写入信道扩展字段并计算单帧传输次数上限。 | 已确认（静态）、重点复核 | — |
+| [0x5de54](0x5de54.c) | `FUN_0005de54` | 构造并上报 L2CAP 打开信道的 Blueware 指示事件，携带状态与通道参数。 | 已确认（静态）、重点复核 | — |
+| [0x5dee0](0x5dee0.c) | `FUN_0005dee0` | 构造并上报 L2CAP 通道关闭指示事件，把断开原因传给注册回调。 | 已确认（静态）、重点复核 | — |
+| [0x5df48](0x5df48.c) | `FUN_0005df48` | 在可发送并预留 ACL 缓冲后，经经典 L2CAP 信令构造器生成信令帧并通过 hci\_send\_acl\_packet 发出。 | 已确认（静态）、重点复核 | — |
+| [0x5df8c](0x5df8c.c) | `FUN_0005df8c` | 在可发送并预留 ACL 缓冲后，经 LE 信令构造器生成 L2CAP 信令帧并通过 hci\_send\_acl\_packet 发出。 | 已确认（静态）、重点复核 | — |
+| [0x5dfd0](0x5dfd0.c) | `FUN_0005dfd0` | 按参数分派 L2CAP 数据分段：完整包校验长度后回调、首片缓存并累计、续片拼接并在收齐后上报。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0005e048） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x5e08c](0x5e08c.c) | `FUN_0005e08c` | 构造并上报 L2CAP 连接请求指示事件，携带对端地址、PSM 与 MTU 等信息。 | 已确认（静态）、重点复核 | — |
+| [0x5e0f8](0x5e0f8.c) | `FUN_0005e0f8` | 生成 L2CAP 配置响应内容：非 ERTM 时写 MTU 配置项，双方均为 ERTM 时写模式、窗口和最大帧数配置项。 | 已确认（静态）、重点复核 | — |
+| [0x5e19c](0x5e19c.c) | `FUN_0005e19c` | L2CAP ERTM 重传定时器回调：查找目标信道、上报关闭指示、从链表移除并取消关联定时器和释放信道。 | 已确认（静态）、重点复核 | — |
+| [0x5e238](0x5e238.c) | `FUN_0005e238` | 按远端地址关闭处于配置阶段的 L2CAP 信道：先把状态 2/3 的信道置为 0x18，再统一上报关闭并释放资源。 | 已确认（静态）、重点复核 | — |
+| [0x5e324](0x5e324.c) | `FUN_0005e324` | 分配并初始化 L2CAP 信道记录：保存回调、地址、PSM、本地/远端 MTU 和参数，并在低 CID 范围查找未占用本地 CID。 | 已确认（静态）、重点复核 | — |
+| [0x5e3ec](0x5e3ec.c) | `FUN_0005e3ec` | ERTM 发送空间评估与通知：当信道发送窗口满足条件时清除等待标记并向上层发送 MORE\_SPACE 指示，同时取消对应监视定时器。 | 已确认（静态）、重点复核 | — |
+| [0x5e50c](0x5e50c.c) | `l2cap_can_send_packet_now` | 判断指定 CID 的 L2CAP 通道当前是否可发送数据：按信道模式、MTU 和发送窗口/信用计算是否允许发送。 | 已确认（静态）、重点复核 | — |
+| [0x5e5a4](0x5e5a4.c) | `l2cap_can_send_prepared_packet_now` | 判断已预留缓冲的 L2CAP 通道能否立即发送：检查预备 ACL 缓冲可用性及 ERTM 发送窗口。 | 已确认（静态）、重点复核 | — |
 | [0x5e5f8](0x5e5f8.c) | `l2cap_can_send_fixed_channel_packet_now` | 将调用转交给 hci\_can\_send\_acl\_packet\_now，不传入参数。 | 已注释 | — |
-| [0x5e5fc](0x5e5fc.c) | `l2cap_get_remote_mtu_for_local_cid` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5e644](0x5e644.c) | `l2cap_get_outgoing_buffer` | 功能未能确认；可见对 hci\_get\_outgoing\_packet\_buffer 的调用。 | 待确认 | — |
+| [0x5e5fc](0x5e5fc.c) | `l2cap_get_remote_mtu_for_local_cid` | 按本地 CID 查询对应 L2CAP 通道的远端 MTU。 | 已确认（静态）、重点复核 | — |
+| [0x5e644](0x5e644.c) | `l2cap_get_outgoing_buffer` | 返回当前 HCI 出站包缓冲指针，供 L2CAP 发送路径直接填充。 | 已确认（静态）、重点复核 | — |
 | [0x5e650](0x5e650.c) | `l2cap_reserve_packet_buffer` | 将调用转交给 hci\_reserve\_packet\_buffer，不传入参数。 | 已注释 | — |
 | [0x5e654](0x5e654.c) | `l2cap_release_packet_buffer` | 将调用转交给 hci\_release\_packet\_buffer，不传入参数。 | 已注释 | — |
-| [0x5e658](0x5e658.c) | `l2cap_send_prepared` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5e7d8](0x5e7d8.c) | `FUN_0005e7d8` | 功能未能确认；可见对 hci\_reserve\_packet\_buffer、hci\_get\_outgoing\_packet\_buffer 的调用。 | 待确认 | — |
-| [0x5e860](0x5e860.c) | `FUN_0005e860` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5e9c0](0x5e9c0.c) | `l2cap_request_can_send_now_event` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5ea8c](0x5ea8c.c) | `l2cap_request_can_send_fix_channel_now_event` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5ead4](0x5ead4.c) | `FUN_0005ead4` | 功能未能确认；可见对 hci\_can\_send\_acl\_packet\_now、hci\_disconnect\_security\_block 的调用。 | 待确认 | — |
-| [0x5f554](0x5f554.c) | `l2cap_create_ertm_channel` | 功能未能确认；可见对 linked\_list\_add、hci\_connection\_for\_bd\_addr\_and\_type 的调用。 | 待确认 | — |
-| [0x5f658](0x5f658.c) | `FUN_0005f658` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5f6e8](0x5f6e8.c) | `FUN_0005f6e8` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5f788](0x5f788.c) | `l2cap_accept_ertm_connection` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5f850](0x5f850.c) | `l2cap_ertm_set_busy` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5f8b4](0x5f8b4.c) | `l2cap_ertm_set_ready` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5f914](0x5f914.c) | `FUN_0005f914` | 功能未能确认；可见对 little\_endian\_read\_16、gap\_get\_connection\_type 的调用。 | 待确认 | — |
-| [0x5fcfc](0x5fcfc.c) | `l2cap_send_prepared_connectionless` | 功能未能确认；可见对 hci\_is\_packet\_buffer\_reserved、hci\_can\_send\_prepared\_acl\_packet\_now 的调用。 | 待确认 | — |
-| [0x5fd60](0x5fd60.c) | `l2cap_send` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x5ffd4](0x5ffd4.c) | `l2cap_send_with_header` | 功能未能确认；可见对 software\_udf、linked\_list\_iterator\_init 的调用。 | 待确认 | — |
-| [0x6007c](0x6007c.c) | `l2cap_send_connectionless` | 功能未能确认；可见对 hci\_can\_send\_acl\_packet\_now、hci\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
+| [0x5e658](0x5e658.c) | `l2cap_send_prepared` | 发送已填好负载的 L2CAP 包：必要时补 ERTM 监视定时器并发送 ACL 帧，失败时释放预留缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x5e7d8](0x5e7d8.c) | `FUN_0005e7d8` | 发送指定 ERTM 发送队列项：预留 ACL 缓冲、写含 SAR/ReqSeq 的增强控制头、启动重传定时器后调用 l2cap\_send\_prepared。 | 已确认（静态）、重点复核 | — |
+| [0x5e860](0x5e860.c) | `FUN_0005e860` | 轮询所有 L2CAP 信道并推进可发送工作：为 ERTM 队列调度发送、检查 ACL 可用性、移动链表项并通知上层。 | 已确认（静态）、重点复核 | — |
+| [0x5e9c0](0x5e9c0.c) | `l2cap_request_can_send_now_event` | 处理 L2CAP 发送请求：对指定 CID 设可发送标记，必要时立即刷新发送队列或上报 MORE\_SPACE 事件。 | 已确认（静态）、重点复核 | — |
+| [0x5ea8c](0x5ea8c.c) | `l2cap_request_can_send_fix_channel_now_event` | 针对固定信道 CID 请求发送机会：设置可发送标记并调用 L2CAP 调度器尝试发送。 | 已确认（静态）、重点复核 | — |
+| [0x5ead4](0x5ead4.c) | `FUN_0005ead4` | L2CAP 主状态机：针对各连接/信道推进建连、配置协商、ERTM 重传、信用更新、断开及安全请求等发送步骤。 | 已确认（静态）、重点复核 | — |
+| [0x5f554](0x5f554.c) | `l2cap_create_ertm_channel` | 创建 ERTM 模式 L2CAP 信道：分配并初始化信道、加入链表、按连接状态决定安全配对请求或 ACL 建连状态。 | 已确认（静态）、重点复核 | — |
+| [0x5f658](0x5f658.c) | `FUN_0005f658` | ERTM 重传定时器回调：在目标信道置重传标志、重置发送记录并重新安排重传定时器。 | 已确认（静态）、重点复核 | — |
+| [0x5f6e8](0x5f6e8.c) | `FUN_0005f6e8` | ERTM 监视定时器回调：检查当前帧重传次数是否达到上限，未超限时重设发送状态与定时器，超限时标记信道异常并触发状态机。 | 已确认（静态）、重点复核 | — |
+| [0x5f788](0x5f788.c) | `l2cap_accept_ertm_connection` | 接受 ERTM 连接并应用协商参数：校验 MTU/窗口/帧数等合法性，初始化发送窗口并根据连接状态推进配置流程。 | 已确认（静态）、重点复核 | — |
+| [0x5f850](0x5f850.c) | `l2cap_ertm_set_busy` | 将指定 CID 的 ERTM 信道标记为忙，并触发 L2CAP 调度器检查发送状态。 | 已确认（静态）、重点复核 | — |
+| [0x5f8b4](0x5f8b4.c) | `l2cap_ertm_set_ready` | 将指定 CID 的 ERTM 信道由忙恢复为就绪：清忙标记、置重传/发送标志并驱动状态机。 | 已确认（静态）、重点复核 | — |
+| [0x5f914](0x5f914.c) | `FUN_0005f914` | 处理 L2CAP 信令与连接请求/响应类消息：分发连接、配置、断开和 LE 信用信令，查/建信道、发送命令并上报事件。 | 已确认（静态）、重点复核 | — |
+| [0x5fcfc](0x5fcfc.c) | `l2cap_send_prepared_connectionless` | 发送连接无关 L2CAP 数据：在预留并可用 ACL 缓冲下写入 CID、长度和信道字段后经 hci\_send\_acl\_packet 发出，失败释放缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x5fd60](0x5fd60.c) | `l2cap_send` | 发送 L2CAP 数据：查找 CID、执行 ERTM 信用/窗口及 MTU 检查，分片或整包写入出站缓冲并调用 l2cap\_send\_prepared。 | 已确认（静态）、重点复核 | — |
+| [0x5ffd4](0x5ffd4.c) | `l2cap_send_with_header` | 按 MTU 检查后发送带额外头部的 L2CAP 数据：把主负载与头部分别复制到出站缓冲并调用 l2cap\_send\_prepared。 | 已确认（静态）、重点复核 | — |
+| [0x6007c](0x6007c.c) | `l2cap_send_connectionless` | 发送连接无关 L2CAP 包：检查 ACL 可发送性、预留缓冲、复制负载并调用 l2cap\_send\_prepared\_connectionless。 | 已确认（静态）、重点复核 | — |
 | [0x600b0](0x600b0.c) | `l2cap_max_mtu` | 直接返回常量 0x2a0。 | 已注释 | — |
-| [0x600b8](0x600b8.c) | `FUN_000600b8` | 功能未能确认；可见对 little\_endian\_read\_16、linked\_list\_remove 的调用。 | 待确认 | — |
-| [0x60616](0x60616.c) | `FUN_00060616` | 功能未能确认；可见对 little\_endian\_read\_16、hci\_connection\_for\_handle 的调用。 | 待确认 | — |
+| [0x600b8](0x600b8.c) | `FUN_000600b8` | 处理 L2CAP 连接/断开相关的清理与状态推进：移除信道、取消消息、发送断开事件或链路密钥删除并触发调度。 | 已确认（静态）、重点复核 | — |
+| [0x60616](0x60616.c) | `FUN_00060616` | L2CAP 信令入口解析器：读取信令码/标识/长度并分发连接、配置、断开、信用和 LE 连接参数更新等请求，完成信道查找或分配及应答。 | 已确认（静态）、重点复核 | — |
 | [0x60f28](0x60f28.c) | `l2cap_max_le_mtu` | 直接返回常量 0x100。 | 已注释 | — |
-| [0x60f30](0x60f30.c) | `l2cap_can_create_channel` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x60fa8](0x60fa8.c) | `l2cap_create_channel` | 功能未能确认；可见对 l2cap\_max\_mtu、linked\_list\_add 的调用。 | 待确认 | — |
-| [0x610a0](0x610a0.c) | `l2cap_disconnect` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x610f4](0x610f4.c) | `l2cap_accept_connection` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x61140](0x61140.c) | `l2cap_decline_connection` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x61198](0x61198.c) | `l2cap_register_fixed_channel` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x611dc](0x611dc.c) | `l2cap_register_service` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x61250](0x61250.c) | `l2cap_unregister_service` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x612ac](0x612ac.c) | `l2cap_init` | 功能未能确认；可见对 linked\_list\_add、hci\_add\_event\_handler 的调用。 | 待确认 | — |
-| [0x6132c](0x6132c.c) | `FUN_0006132c` | 功能未能确认；可见对 hci\_non\_flushable\_packet\_boundary\_flag\_supported、little\_endian\_store\_16 的调用。 | 待确认 | — |
+| [0x60f30](0x60f30.c) | `l2cap_can_create_channel` | 检查向指定地址和 PSM 创建 L2CAP 信道是否已有进行中的请求，若忙碌记录日志并返回 0x55，否则返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x60fa8](0x60fa8.c) | `l2cap_create_channel` | 创建经典 L2CAP 信道：分配记录、加入链表，按连接/安全状态设置阶段并请求配对或建立 ACL 连接。 | 已确认（静态）、重点复核 | — |
+| [0x610a0](0x610a0.c) | `l2cap_disconnect` | 请求断开指定 CID 的 L2CAP 信道：写入断开原因、置状态 0x12 并触发状态机发送断开流程。 | 已确认（静态）、重点复核 | — |
+| [0x610f4](0x610f4.c) | `l2cap_accept_connection` | 接受指定 CID 的 L2CAP 连接请求：清连接标志、置状态 0x11 并驱动状态机发送配置。 | 已确认（静态）、重点复核 | — |
+| [0x61140](0x61140.c) | `l2cap_decline_connection` | 拒绝指定 CID 的 L2CAP 连接：规范化原因码码，写入原因字段、置状态 0x10 并触发信令发送。 | 已确认（静态）、重点复核 | — |
+| [0x61198](0x61198.c) | `l2cap_register_fixed_channel` | 为固定 CID 注册 L2CAP 信道回调，将函数指针写入对应信道记录 +0xc。 | 已确认（静态）、重点复核 | — |
+| [0x611dc](0x611dc.c) | `l2cap_register_service` | 注册 L2CAP 服务：检查 PSM 是否重复，分配 0x14 字节记录保存 PSM、MTU、回调与上下文并加入服务链表。 | 已确认（静态）、重点复核 | — |
+| [0x61250](0x61250.c) | `l2cap_unregister_service` | 注销指定 PSM 的 L2CAP 服务并释放其服务记录。 | 已确认（静态）、重点复核 | — |
+| [0x612ac](0x612ac.c) | `l2cap_init` | 初始化 L2CAP 协议层：清零全局状态，预置固定信道/服务链表项，注册 HCI 事件与 ACL 数据回调并关闭可连接模式控制。 | 已确认（静态）、重点复核 | — |
+| [0x6132c](0x6132c.c) | `FUN_0006132c` | 按 PDU 类型模板构造 L2CAP/ERTM 帧头（长度、CID、控制字段、SAR/ReqSeq），并设置非可冲刷包边界标志位。 | 已确认（静态）、重点复核 | — |
 | [0x61424](0x61424.c) | `l2cap_debug_incoming_signal` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x61428](0x61428.c) | `l2cap_create_signaling_classic` | 将调用转交给 FUN\_0006132c。 | 已注释 | — |
 | [0x61440](0x61440.c) | `l2cap_create_signaling_le` | 将调用转交给 FUN\_0006132c。 | 已注释 | — |
 | [0x61458](0x61458.c) | `de_get_size_type` | 返回表达式 \*param\_1 &amp; 7 的值。 | 已注释 | — |
 | [0x61460](0x61460.c) | `de_get_element_type` | 返回表达式 \*param\_1 &gt;&gt; 3 的值。 | 已注释 | — |
-| [0x61468](0x61468.c) | `de_get_header_size` | 功能未能确认；可见对 de\_get\_size\_type 的调用。 | 待确认 | — |
-| [0x61484](0x61484.c) | `de_get_data_size` | 功能未能确认；可见对 de\_get\_element\_type、de\_get\_size\_type 的调用。 | 待确认 | — |
-| [0x614cc](0x614cc.c) | `de_get_len` | 功能未能确认；可见对 de\_get\_header\_size、de\_get\_data\_size 的调用。 | 待确认 | — |
-| [0x614e0](0x614e0.c) | `de_get_len_safe` | 功能未能确认；可见对 de\_get\_header\_size、de\_get\_data\_size 的调用。 | 待确认 | — |
-| [0x6150c](0x6150c.c) | `de_element_get_uint8` | 功能未能确认；可见对 de\_get\_size\_type、de\_get\_header\_size 的调用。 | 待确认 | — |
-| [0x6152c](0x6152c.c) | `de_element_get_uint16` | 功能未能确认；可见对 de\_get\_size\_type、de\_get\_header\_size 的调用。 | 待确认 | — |
-| [0x61558](0x61558.c) | `de_element_get_uint32` | 功能未能确认；可见对 de\_get\_size\_type、de\_get\_header\_size 的调用。 | 待确认 | — |
-| [0x61584](0x61584.c) | `de_get_normalized_uuid` | 功能未能确认；可见对 de\_get\_element\_type、de\_get\_size\_type 的调用。 | 待确认 | — |
-| [0x615e4](0x615e4.c) | `de_get_uuid32` | 功能未能确认；可见对 de\_get\_normalized\_uuid、uuid\_has\_bluetooth\_prefix 的调用。 | 待确认 | — |
-| [0x61610](0x61610.c) | `de_store_descriptor_with_len` | 功能未能确认；可见对 big\_endian\_store\_16、big\_endian\_store\_32 的调用。 | 待确认 | — |
+| [0x61468](0x61468.c) | `de_get_header_size` | 根据数据元素首字节中的类型与长度编码返回 SDP 数据元素头部长度（1\~5 字节）。 | 已确认（静态）、重点复核 | — |
+| [0x61484](0x61484.c) | `de_get_data_size` | 计算 SDP 数据元素的数据区长度：按头类型和长度编码解析 1/2/4 字节长度字段。 | 已确认（静态）、重点复核 | — |
+| [0x614cc](0x614cc.c) | `de_get_len` | 返回一个 SDP 数据元素的完整长度（头部加数据区）。 | 已确认（静态）、重点复核 | — |
+| [0x614e0](0x614e0.c) | `de_get_len_safe` | 在给定剩余缓冲长度限制下安全计算 SDP 数据元素总长度，越界时返回安全上限值。 | 已确认（静态）、重点复核 | — |
+| [0x6150c](0x6150c.c) | `de_element_get_uint8` | 从 SDP 数据元素中读取无符号 8 位整数值并写回输出参数。 | 已确认（静态）、重点复核 | — |
+| [0x6152c](0x6152c.c) | `de_element_get_uint16` | 从 SDP 数据元素中按大端序读取 16 位无符号整数。 | 已确认（静态）、重点复核 | — |
+| [0x61558](0x61558.c) | `de_element_get_uint32` | 从 SDP 数据元素中按大端序读取 32 位无符号整数。 | 已确认（静态）、重点复核 | — |
+| [0x61584](0x61584.c) | `de_get_normalized_uuid` | 解析 SDP UUID 数据元素为规范化 16 字节 UUID（识别短 UUID 并补蓝牙基 UUID 前缀）。 | 已确认（静态）、重点复核 | — |
+| [0x615e4](0x615e4.c) | `de_get_uuid32` | 读取 SDP 数据元素中的 32 位/短 UUID，并在带蓝牙前缀时提取为 16 位 UUID。 | 已确认（静态）、重点复核 | — |
+| [0x61610](0x61610.c) | `de_store_descriptor_with_len` | 写入指定类型与长度的 SDP 元素头：按长度选择 1/2/4 字节大端编码。 | 已确认（静态）、重点复核 | — |
 | [0x61640](0x61640.c) | `de_create_sequence` | 将调用转交给 de\_store\_descriptor\_with\_len。 | 已注释 | — |
-| [0x6164c](0x6164c.c) | `de_push_sequence` | 功能未能确认；可见对 de\_get\_len、de\_store\_descriptor\_with\_len 的调用。 | 待确认 | — |
-| [0x61668](0x61668.c) | `de_pop_sequence` | 功能未能确认；可见对 de\_get\_len、big\_endian\_read\_16 的调用。 | 待确认 | — |
-| [0x6168c](0x6168c.c) | `de_add_number` | 功能未能确认；可见对 big\_endian\_read\_16、big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x616f4](0x616f4.c) | `de_add_data` | 功能未能确认；可见对 big\_endian\_read\_16、de\_store\_descriptor\_with\_len 的调用。 | 待确认 | — |
-| [0x61748](0x61748.c) | `de_add_uuid128` | 功能未能确认；可见对 big\_endian\_read\_16、big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x61780](0x61780.c) | `des_iterator_init` | 功能未能确认；可见对 de\_get\_element\_type、de\_get\_header\_size 的调用。 | 待确认 | — |
+| [0x6164c](0x6164c.c) | `de_push_sequence` | 在缓冲区头部为 SDP 序列插入容器描述符：计算已有长度并把后续元素缩短头部后下移，返回新数据起点。 | 已确认（静态）、重点复核 | — |
+| [0x61668](0x61668.c) | `de_pop_sequence` | 闭合 SDP 序列：计算序列内容长度并回填序列头长度字段。 | 已确认（静态）、重点复核 | — |
+| [0x6168c](0x6168c.c) | `de_add_number` | 向 SDP 数据元素缓冲区追加指定类型和数值的数值型元素（按值大小选择紧凑编码）。 | 已确认（静态）、重点复核 | — |
+| [0x616f4](0x616f4.c) | `de_add_data` | 向 SDP 数据元素缓冲区追加指定类型的原始字节数据元素，并更新父序列长度。 | 已确认（静态）、重点复核 | — |
+| [0x61748](0x61748.c) | `de_add_uuid128` | 向 SDP 缓冲区追加 128 位 UUID 元素并更新外围序列长度。 | 已确认（静态）、重点复核 | — |
+| [0x61780](0x61780.c) | `des_iterator_init` | 初始化 SDP 数据元素序列迭代器：校验容器类型后记录当前位置与结束地址。 | 已确认（静态）、重点复核 | — |
 | [0x617b0](0x617b0.c) | `des_iterator_get_type` | 将调用转交给 de\_get\_element\_type。 | 已注释 | — |
-| [0x617bc](0x617bc.c) | `des_iterator_get_size` | 功能未能确认；可见对 de\_get\_len、de\_get\_header\_size 的调用。 | 待确认 | — |
+| [0x617bc](0x617bc.c) | `des_iterator_get_size` | 返回 SDP 序列迭代器当前元素的元素数据长度。 | 已确认（静态）、重点复核 | — |
 | [0x617dc](0x617dc.c) | `des_iterator_has_more` | 返回表达式 \*(ushort \*)(param\_1 + 4) &lt; \*(ushort \*)(param\_1 + 6) 的值。 | 已注释 | — |
-| [0x617ec](0x617ec.c) | `des_iterator_get_element` | 功能未能确认；可见对 des\_iterator\_has\_more 的调用。 | 待确认 | — |
-| [0x61800](0x61800.c) | `des_iterator_next` | 功能未能确认；可见对 de\_get\_len 的调用。 | 待确认 | — |
-| [0x61818](0x61818.c) | `sdp_attribute_list_constains_id` | 功能未能确认；可见对 de\_get\_element\_type、de\_get\_header\_size 的调用。 | 待确认 | — |
-| [0x6189c](0x6189c.c) | `sdp_append_attributes_in_attributeIDList` | 功能未能确认；可见对 de\_get\_element\_type、de\_get\_header\_size 的调用。 | 待确认 | — |
-| [0x61980](0x61980.c) | `sdp_filter_attributes_in_attributeIDList` | 功能未能确认；可见对 de\_get\_element\_type、de\_get\_header\_size 的调用。 | 待确认 | — |
-| [0x61adc](0x61adc.c) | `sdp_get_filtered_size` | 功能未能确认；可见对 de\_get\_element\_type、de\_get\_header\_size 的调用。 | 待确认 | — |
-| [0x61b8c](0x61b8c.c) | `sdp_get_attribute_value_for_attribute_id` | 功能未能确认；可见对 de\_get\_element\_type、de\_get\_header\_size 的调用。 | 待确认 | — |
-| [0x61c14](0x61c14.c) | `sdp_set_attribute_value_for_attribute_id` | 功能未能确认；可见对 de\_get\_element\_type、de\_get\_header\_size 的调用。 | 待确认 | — |
-| [0x61ce4](0x61ce4.c) | `sdp_record_contains_UUID128` | 功能未能确认；可见对 de\_get\_element\_type、de\_get\_header\_size 的调用。 | 待确认 | — |
-| [0x61d80](0x61d80.c) | `sdp_traversal_match_pattern` | 功能未能确认；可见对 de\_get\_normalized\_uuid、sdp\_record\_contains\_UUID128 的调用。 | 待确认 | — |
-| [0x61db4](0x61db4.c) | `sdp_record_matches_service_search_pattern` | 功能未能确认；可见对 de\_get\_element\_type、de\_get\_header\_size 的调用。 | 待确认 | — |
-| [0x61e24](0x61e24.c) | `sdp_service_search_pattern_for_uuid16` | 功能未能确认；可见对 big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x61e3c](0x61e3c.c) | `sdp_service_search_pattern_for_uuid128` | 功能未能确认。 | 待确认 | — |
-| [0x61e68](0x61e68.c) | `sdp_attribute_search_pattern_for_uuid16` | 功能未能确认；可见对 big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x61e84](0x61e84.c) | `FUN_00061e84` | 功能未能确认；可见对 sdp\_get\_attribute\_value\_for\_attribute\_id、de\_get\_element\_type 的调用。 | 待确认 | — |
-| [0x61efc](0x61efc.c) | `sdp_handle_service_search_request` | 功能未能确认；可见对 big\_endian\_read\_16、de\_get\_len\_safe 的调用。 | 待确认 | — |
-| [0x620e0](0x620e0.c) | `sdp_handle_service_attribute_request` | 功能未能确认；可见对 big\_endian\_read\_16、big\_endian\_read\_32 的调用。 | 待确认 | — |
-| [0x6224c](0x6224c.c) | `sdp_handle_service_search_attribute_request` | 功能未能确认；可见对 big\_endian\_read\_16、de\_get\_len 的调用。 | 待确认 | — |
-| [0x62678](0x62678.c) | `sdp_decreate_service` | 功能未能确认；可见对 linked\_list\_remove、btFree 的调用。 | 待确认 | — |
-| [0x626b0](0x626b0.c) | `sdp_create_service` | 功能未能确认；可见对 memcpy、big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x6273c](0x6273c.c) | `sdp_create_rfcomm_service` | 功能未能确认；可见对 memcpy、big\_endian\_store\_16 的调用。 | 待确认 | — |
+| [0x617ec](0x617ec.c) | `des_iterator_get_element` | 返回 SDP 序列迭代器当前元素指针（无更多元素时返回 0）。 | 已确认（静态）、重点复核 | — |
+| [0x61800](0x61800.c) | `des_iterator_next` | 将 SDP 序列迭代器推进到下一个数据元素。 | 已确认（静态）、重点复核 | — |
+| [0x61818](0x61818.c) | `sdp_attribute_list_constains_id` | 判断 SDP 属性 ID 列表中是否包含指定属性 ID，支持单个 16 位范围和连续范围列表。 | 已确认（静态）、重点复核 | — |
+| [0x6189c](0x6189c.c) | `sdp_append_attributes_in_attributeIDList` | 按属性 ID 列表从 SDP 记录中筛选属性，计算过滤后长度并追加到响应缓冲区。 | 已确认（静态）、重点复核 | — |
+| [0x61980](0x61980.c) | `sdp_filter_attributes_in_attributeIDList` | 将 SDP 记录中符合 AttributeIDList 的属性筛选复制到输出缓冲区，返回输出长度。 | 已确认（静态）、重点复核 | — |
+| [0x61adc](0x61adc.c) | `sdp_get_filtered_size` | 计算按属性 ID 列表过滤 SDP 记录后的响应长度，用于预先分配缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x61b8c](0x61b8c.c) | `sdp_get_attribute_value_for_attribute_id` | 在 SDP 记录中按属性 ID 查找并返回对应数据元素指针。 | 已确认（静态）、重点复核 | — |
+| [0x61c14](0x61c14.c) | `sdp_set_attribute_value_for_attribute_id` | 在 SDP 记录中按属性 ID 设置/替换属性值，并更新所属序列的头部长度。 | 已确认（静态）、重点复核 | — |
+| [0x61ce4](0x61ce4.c) | `sdp_record_contains_UUID128` | 判断 SDP 记录中是否包含指定 128 位 UUID：遍历属性值中的 UUID 元素并与目标 UUID 比较。 | 已确认（静态）、重点复核 | — |
+| [0x61d80](0x61d80.c) | `sdp_traversal_match_pattern` | 在 SDP UUID 数据元素或序列中匹配目标 UUID，供服务搜索模式匹配使用。 | 已确认（静态）、重点复核 | — |
+| [0x61db4](0x61db4.c) | `sdp_record_matches_service_search_pattern` | 判断一条 SDP 记录是否匹配服务搜索模式中的任一 UUID。 | 已确认（静态）、重点复核 | — |
+| [0x61e24](0x61e24.c) | `sdp_service_search_pattern_for_uuid16` | 生成 16 位 UUID 的服务搜索模式模板（序列包裹 UUID 元素）。 | 已确认（静态）、重点复核 | — |
+| [0x61e3c](0x61e3c.c) | `sdp_service_search_pattern_for_uuid128` | 生成 128 位 UUID 的服务搜索模式模板。 | 已确认（静态）、重点复核 | — |
+| [0x61e68](0x61e68.c) | `sdp_attribute_search_pattern_for_uuid16` | 生成 16 位 UUID 的属性搜索模式模板。 | 已确认（静态）、重点复核 | — |
+| [0x61e84](0x61e84.c) | `FUN_00061e84` | 注册 SDP 服务记录：从属性 0 取 ServiceRecordHandle，校验其类型/大小/范围及唯一性后分配记录项加入服务链表。 | 已确认（静态）、重点复核 | — |
+| [0x61efc](0x61efc.c) | `sdp_handle_service_search_request` | 处理 SDP ServiceSearchRequest：筛选匹配服务搜索模式的记录，生成含句柄数量、句柄列表和续读计数的事务响应。 | 已确认（静态）、重点复核 | — |
+| [0x620e0](0x620e0.c) | `sdp_handle_service_attribute_request` | 处理 SDP ServiceAttributeRequest：按记录句柄和属性 ID 列表过滤属性并写回 SDP 响应缓冲区。 | 已确认（静态）、重点复核 | — |
+| [0x6224c](0x6224c.c) | `sdp_handle_service_search_attribute_request` | 处理 SDP ServiceSearchAttributeRequest：结合服务搜索模式与属性 ID 列表生成匹配记录及其筛选属性响应。 | 已确认（静态）、重点复核 | — |
+| [0x62678](0x62678.c) | `sdp_decreate_service` | 注销并释放指定的 SDP 服务记录。 | 已确认（静态）、重点复核 | — |
+| [0x626b0](0x626b0.c) | `sdp_create_service` | 创建自定义 SDP 服务记录：分配唯一记录句柄、填充服务记录描述头、复制原始属性数据并注册到服务链表。 | 已确认（静态）、重点复核 | — |
+| [0x6273c](0x6273c.c) | `sdp_create_rfcomm_service` | 创建 RFCOMM 服务记录：校验通道与服务器号，生成带唯一句柄、RFCOMM 通道属性及通道号字符串的记录并注册。 | 已确认（静态）、重点复核 | — |
 | [0x62800](0x62800.c) | `Blueware_Sdp_DeInit` | 将调用转交给 l2cap\_unregister\_service。 | 已注释 | — |
-| [0x62808](0x62808.c) | `Blueware_Sdp_Init` | 功能未能确认；可见对 get\_bt\_nvm\_database、l2cap\_register\_service 的调用。 | 待确认 | — |
-| [0x62850](0x62850.c) | `FUN_00062850` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x628fc](0x628fc.c) | `de_state_init` | 功能未能确认；可见将 0 写入 param\_1 偏移 4 处的操作。 | 待确认 | — |
-| [0x62914](0x62914.c) | `de_state_size` | 功能未能确认；可见对 de\_get\_header\_size、de\_get\_data\_size 的调用。 | 待确认 | — |
-| [0x62968](0x62968.c) | `sdp_parser_handle_attribute` | 功能未能确认；可见对 de\_element\_get\_uint16、btMalloc 的调用。 | 待确认 | — |
-| [0x62dd4](0x62dd4.c) | `sdp_parser_handle_done` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x62e9c](0x62e9c.c) | `sdp_parser_handle_chunk` | 功能未能确认；可见对 de\_state\_size、de\_state\_init 的调用。 | 待确认 | — |
-| [0x63010](0x63010.c) | `sdp_parser_init` | 功能未能确认；可见对 de\_state\_init、bw\_debug 的调用。 | 待确认 | — |
-| [0x63098](0x63098.c) | `sdp_client_packet_handler` | 功能未能确认；可见对 bw\_debug、big\_endian\_read\_16 的调用。 | 待确认 | unresolved 间接跳转按调用表示 .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0x637e4](0x637e4.c) | `lib_sdp_client_clean_queue` | 功能未能确认；可见对 bd\_addr\_to\_str、bw\_debug 的调用。 | 待确认 | — |
-| [0x638cc](0x638cc.c) | `sdp_client_query` | 功能未能确认；可见对 bw\_debug、memcmp 的调用。 | 待确认 | — |
-| [0x63cb4](0x63cb4.c) | `lib_sdp_client_query_uuid16` | 功能未能确认；可见对 sdp\_service\_search\_pattern\_for\_uuid16、sdp\_client\_query 的调用。 | 待确认 | — |
-| [0x63cd8](0x63cd8.c) | `FUN_00063cd8` | 功能未能确认；可见对 little\_endian\_read\_16、btMalloc 的调用。 | 待确认 | — |
-| [0x63d7c](0x63d7c.c) | `avrcp_cmd_opcode` | 功能未能确认；检查条件 param\_2 &lt; 5。 | 待确认 | — |
-| [0x63d88](0x63d88.c) | `avrcp_request_can_send_now` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x63d94](0x63d94.c) | `avrcp_get_next_cid` | 功能未能确认；可见将 1 写入 DAT\_0015ac74 的操作。 | 待确认 | — |
-| [0x63db0](0x63db0.c) | `avrcp_packet_handler` | 功能未能确认；可见对 L2CAP\_EVENT\_DEBUG、reverse\_bd\_addr 的调用。 | 待确认 | — |
-| [0x6401c](0x6401c.c) | `avrcp_query_remote_sdp` | 功能未能确认；可见对 sdp\_client\_query 的调用。 | 待确认 | — |
-| [0x64044](0x64044.c) | `avrcp_connect` | 功能未能确认；可见对 avrcp\_get\_next\_cid、l2cap\_max\_mtu 的调用。 | 待确认 | — |
-| [0x640a8](0x640a8.c) | `FUN_000640a8` | 功能未能确认；可见对 avrcp\_cmd\_opcode、btMalloc 的调用。 | 待确认 | — |
-| [0x64850](0x64850.c) | `FUN_00064850` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x64c38](0x64c38.c) | `avrcp_controller_connection_for_bd_addr` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x64c5c](0x64c5c.c) | `lib_avrcp_controller_set_addressed_player` | 功能未能确认；可见对 big\_endian\_store\_24、big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x64ce4](0x64ce4.c) | `lib_avrcp_controller_play_item_for_scope` | 功能未能确认；可见对 big\_endian\_store\_24、big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x64d98](0x64d98.c) | `lib_avrcp_controller_query_shuffle_and_repeat_modes` | 功能未能确认；可见对 big\_endian\_store\_24、big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x64e24](0x64e24.c) | `lib_avrcp_controller_set_shuffle_mode` | 功能未能确认；可见对 big\_endian\_store\_24、big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x64ebc](0x64ebc.c) | `lib_avrcp_controller_set_repeat_mode` | 功能未能确认；可见对 big\_endian\_store\_24、big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x64f54](0x64f54.c) | `lib_avctp_controller_enable_notification` | 功能未能确认；可见对 avrcp\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x64f9c](0x64f9c.c) | `lib_avctp_controller_disable_notification` | 功能未能确认。 | 待确认 | — |
-| [0x64fb8](0x64fb8.c) | `lib_avctp_controller_get_supported_events` | 功能未能确认；可见对 big\_endian\_store\_24、big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x65034](0x65034.c) | `lib_avctp_controller_get_play_status` | 功能未能确认；可见对 big\_endian\_store\_24、big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x650ac](0x650ac.c) | `lib_avctp_controller_get_now_playing_info` | 功能未能确认；可见对 big\_endian\_store\_24、big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x65174](0x65174.c) | `lib_avctp_controller_play` | 功能未能确认；可见对 avrcp\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x651cc](0x651cc.c) | `lib_avctp_controller_stop` | 功能未能确认；可见对 avrcp\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x65224](0x65224.c) | `lib_avctp_controller_pause` | 功能未能确认；可见对 avrcp\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x6527c](0x6527c.c) | `lib_avctp_controller_forward` | 功能未能确认；可见对 avrcp\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x652d4](0x652d4.c) | `lib_avctp_controller_backward` | 功能未能确认；可见对 avrcp\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x6532c](0x6532c.c) | `lib_avctp_controller_volume_up` | 功能未能确认；可见对 avrcp\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x65384](0x65384.c) | `lib_avctp_controller_volume_down` | 功能未能确认；可见对 avrcp\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x653dc](0x653dc.c) | `lib_avctp_controller_mute` | 功能未能确认；可见对 avrcp\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x65434](0x65434.c) | `lib_avctp_controller_skip` | 功能未能确认；可见对 avrcp\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x6548c](0x6548c.c) | `lib_avctp_controller_disconnect` | 功能未能确认；可见对 l2cap\_disconnect 的调用。 | 待确认 | — |
-| [0x654ac](0x654ac.c) | `lib_avctp_controller_connect` | 功能未能确认；可见对 avrcp\_get\_next\_cid、l2cap\_max\_mtu 的调用。 | 待确认 | — |
-| [0x654c4](0x654c4.c) | `lib_avctp_controller_can_perform_operation` | 功能未能确认。 | 待确认 | — |
-| [0x654e0](0x654e0.c) | `lib_avctp_controller_query_remote_sdp` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x654e8](0x654e8.c) | `lib_avctp_controller_register_service` | 功能未能确认；可见对 l2cap\_register\_service、memcpy 的调用。 | 待确认 | — |
-| [0x65514](0x65514.c) | `lib_avctp_controller_unregister_service` | 功能未能确认；可见对 sdp\_decreate\_service、l2cap\_unregister\_service 的调用。 | 待确认 | — |
-| [0x65530](0x65530.c) | `lib_avctp_controller_init` | 功能未能确认；可见将 1 写入 DAT\_0015b06c 的操作。 | 待确认 | — |
-| [0x6554c](0x6554c.c) | `FUN_0006554c` | 功能未能确认；可见对 big\_endian\_read\_16 的调用。 | 待确认 | — |
-| [0x6563c](0x6563c.c) | `avrcp_browsing_controller_configure_incoming_connection` | 功能未能确认；可见对 l2cap\_accept\_ertm\_connection 的调用。 | 待确认 | — |
-| [0x65660](0x65660.c) | `FUN_00065660` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x65d60](0x65d60.c) | `lib_avbp_ct_get_media_players` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x65d90](0x65d90.c) | `lib_avbp_ct_set_browsed_player` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x65db8](0x65db8.c) | `lib_avbp_ct_browse_file_system` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x65de8](0x65de8.c) | `lib_avbp_ct_browse_now_playing_list` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x65e18](0x65e18.c) | `lib_avbp_ct_browse_now_playing_nr` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x65e44](0x65e44.c) | `lib_avbp_ct_change_path` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x65e90](0x65e90.c) | `lib_avbp_ct_connect` | 功能未能确认；可见对 avrcp\_controller\_connection\_for\_bd\_addr、avrcp\_get\_next\_cid 的调用。 | 待确认 | — |
-| [0x65eec](0x65eec.c) | `lib_avbp_ct_disconnect` | 功能未能确认；可见对 l2cap\_disconnect 的调用。 | 待确认 | — |
+| [0x62808](0x62808.c) | `Blueware_Sdp_Init` | 初始化 SDP 服务器：清零 SDP 全局状态、设置初始记录句柄范围，并按 NVM 配置以 PSM 1(0x200 MTU) 注册 L2CAP 服务。 | 已确认（静态）、重点复核 | — |
+| [0x62850](0x62850.c) | `FUN_00062850` | 结束并清理 SDP 客户端会话：释放查询队列中所有节点，清空会话结构和待处理计数并输出调试日志。 | 已确认（静态）、重点复核 | — |
+| [0x628fc](0x628fc.c) | `de_state_init` | 初始化 SDP 数据元素解析状态机：置状态 1 并清零长度/剩余缓冲字段。 | 已确认（静态）、重点复核 | — |
+| [0x62914](0x62914.c) | `de_state_size` | 按当前数据元素格式计算 SDP 解析器所需缓冲长度，并对超过剩余缓冲的情况给出截断/等待标志。 | 已确认（静态）、重点复核 | — |
+| [0x62968](0x62968.c) | `sdp_parser_handle_attribute` | 解析一条完整 SDP 属性并上报结果事件：读取属性 ID/值，遍历列表中的 UUID/数值子元素，构造搜索完成或属性指示。 | 已确认（静态）、重点复核 | — |
+| [0x62dd4](0x62dd4.c) | `sdp_parser_handle_done` | 结束当前 SDP 查询并向上层发送 SDP\_SEARCH\_COMPLETE 指示，逐个通知会话队列中的等待查询节点。 | 已确认（静态）、重点复核 | — |
+| [0x62e9c](0x62e9c.c) | `sdp_parser_handle_chunk` | 向 SDP 流式解析器喂入新数据块：推进元素状态、定位完整属性并调用属性处理，剩余不完整数据保留。 | 已确认（静态）、重点复核 | — |
+| [0x63010](0x63010.c) | `sdp_parser_init` | 初始化 SDP 客户端解析会话：清零会话、设初始状态、记录待发送查询/地址并打印状态调试信息。 | 已确认（静态）、重点复核 | — |
+| [0x63098](0x63098.c) | `sdp_client_packet_handler` | SDP 客户端 L2CAP 事件处理：管理连接建立、发送查询 PDU、接收并流式解析响应、完成/断开及重试调度。 | 已确认（静态）、重点复核 | unresolved 间接跳转按调用表示 .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x637e4](0x637e4.c) | `lib_sdp_client_clean_queue` | 清理指定对端地址的 SDP 客户端查询队列：取消并释放该地址所有排队查询，输出队列/会话状态。 | 已确认（静态）、重点复核 | — |
+| [0x638cc](0x638cc.c) | `sdp_client_query` | 发起 SDP 客户端查询：初始化会话/解析器、分配并加入查询队列，创建 L2CAP PSM 1 信道发送服务搜索请求。 | 已确认（静态）、重点复核 | — |
+| [0x63cb4](0x63cb4.c) | `lib_sdp_client_query_uuid16` | 按 16 位服务 UUID 发起 SDP 查询的便捷包装。 | 已确认（静态）、重点复核 | — |
+| [0x63cd8](0x63cd8.c) | `FUN_00063cd8` | 解析 SDP 属性回调：识别属性 0x0d 下 UUID 0x001b/0x0311 并分别上报封面艺术通道 PSM 或 AVCP 功能指示事件。 | 已确认（静态）、重点复核 | — |
+| [0x63d7c](0x63d7c.c) | `avrcp_cmd_opcode` | 从 AVCTP 包中提取 AV/C 命令操作码：负载不足 5 字节时返回 0xff，否则返回第 5 字节。 | 已确认（静态）、重点复核 | — |
+| [0x63d88](0x63d88.c) | `avrcp_request_can_send_now` | 请求指定 AVCTP 信道的 L2CAP 立即发送机会。 | 已确认（静态）、重点复核 | — |
+| [0x63d94](0x63d94.c) | `avrcp_get_next_cid` | 分配并返回下一个 AVRCP 事务标识/CID 计数器值。 | 已确认（静态）、重点复核 | — |
+| [0x63db0](0x63db0.c) | `avrcp_packet_handler` | AVCTP 连接事件回调：处理 L2CAP 事件/连接请求，解析连接确认与配置，生成连接指示并查询远端 SDP。 | 已确认（静态）、重点复核 | — |
+| [0x6401c](0x6401c.c) | `avrcp_query_remote_sdp` | 按服务类型发起远端 SDP 查询：仅接受 UUID 0x110c(AVRCP)，调用 SDP 客户端查询并传入解析回调。 | 已确认（静态）、重点复核 | — |
+| [0x64044](0x64044.c) | `avrcp_connect` | 建立经典 AVRCP L2CAP 信道：初始化控制块、分配本地 CID，向 PSM 0x17 创建 L2CAP 连接并保存连接参数。 | 已确认（静态）、重点复核 | — |
+| [0x640a8](0x640a8.c) | `FUN_000640a8` | AVCTP/AVRCP 数据包处理器：解析 AV/C 命令与响应操作码，维护事务状态并生成操作完成/状态/通知事件或回复。 | 已确认（静态）、重点复核 | — |
+| [0x64850](0x64850.c) | `FUN_00064850` | 构造并发送 AVRCP/AVCTP 通用事件（含操作码与参数字节）给 Blueware 事件回调。 | 已确认（静态）、重点复核 | — |
+| [0x64c38](0x64c38.c) | `avrcp_controller_connection_for_bd_addr` | 查询当前 AVRCP 控制器是否已与指定蓝牙地址建立连接（状态&gt;3）。 | 已确认（静态）、重点复核 | — |
+| [0x64c5c](0x64c5c.c) | `lib_avrcp_controller_set_addressed_player` | 向已连接的播放器发送 SetAddressedPlayer 命令并更新事务计数与待发送状态。 | 已确认（静态）、重点复核 | — |
+| [0x64ce4](0x64ce4.c) | `lib_avrcp_controller_play_item_for_scope` | 向当前 AVRCP 播放器发送 PlayItem（按 scope 与 UID）命令并请求 L2CAP 发送。 | 已确认（静态）、重点复核 | — |
+| [0x64d98](0x64d98.c) | `lib_avrcp_controller_query_shuffle_and_repeat_modes` | 查询 AVRCP 播放器的 Shuffle 与 Repeat 模式状态，构造查询命令并请求发送。 | 已确认（静态）、重点复核 | — |
+| [0x64e24](0x64e24.c) | `lib_avrcp_controller_set_shuffle_mode` | 设置 AVRCP 播放器的随机播放模式：校验参数范围 1\~3，构造带模式值的命令并请求发送。 | 已确认（静态）、重点复核 | — |
+| [0x64ebc](0x64ebc.c) | `lib_avrcp_controller_set_repeat_mode` | 设置 AVRCP 播放器的重复播放模式：校验参数范围 1\~4，构造带模式值的命令并请求发送。 | 已确认（静态）、重点复核 | — |
+| [0x64f54](0x64f54.c) | `lib_avctp_controller_enable_notification` | 启用 AVRCP 事件通知：检查该事件尚未挂起/已启用后置位通知位并请求发送注册命令。 | 已确认（静态）、重点复核 | — |
+| [0x64f9c](0x64f9c.c) | `lib_avctp_controller_disable_notification` | 禁用 AVRCP 事件通知：在待取消通知位图中置位对应事件位。 | 已确认（静态）、重点复核 | — |
+| [0x64fb8](0x64fb8.c) | `lib_avctp_controller_get_supported_events` | 查询 AVRCP 目标支持的播放器事件集合，构造 GetSupportedEvents 命令并请求发送。 | 已确认（静态）、重点复核 | — |
+| [0x65034](0x65034.c) | `lib_avctp_controller_get_play_status` | 查询 AVRCP 播放器当前播放状态，构造 GetPlayStatus 命令并请求发送。 | 已确认（静态）、重点复核 | — |
+| [0x650ac](0x650ac.c) | `lib_avctp_controller_get_now_playing_info` | 查询当前播放媒体信息，构造 GetNowPlayingInfo 命令及请求的媒体属性列表并发送。 | 已确认（静态）、重点复核 | — |
+| [0x65174](0x65174.c) | `lib_avctp_controller_play` | 发送 AVRCP Play 控制命令（操作码 0x44），设置事务状态与命令帧。 | 已确认（静态）、重点复核 | — |
+| [0x651cc](0x651cc.c) | `lib_avctp_controller_stop` | 发送 AVRCP Stop 控制命令。 | 已确认（静态）、重点复核 | — |
+| [0x65224](0x65224.c) | `lib_avctp_controller_pause` | 发送 AVRCP Pause 控制命令。 | 已确认（静态）、重点复核 | — |
+| [0x6527c](0x6527c.c) | `lib_avctp_controller_forward` | 发送 AVRCP Forward 快进控制命令。 | 已确认（静态）、重点复核 | — |
+| [0x652d4](0x652d4.c) | `lib_avctp_controller_backward` | 发送 AVRCP Backward 快退控制命令。 | 已确认（静态）、重点复核 | — |
+| [0x6532c](0x6532c.c) | `lib_avctp_controller_volume_up` | 发送 AVRCP VolumeUp 音量增大命令。 | 已确认（静态）、重点复核 | — |
+| [0x65384](0x65384.c) | `lib_avctp_controller_volume_down` | 发送 AVRCP VolumeDown 音量减小命令。 | 已确认（静态）、重点复核 | — |
+| [0x653dc](0x653dc.c) | `lib_avctp_controller_mute` | 发送 AVRCP Mute 静音命令。 | 已确认（静态）、重点复核 | — |
+| [0x65434](0x65434.c) | `lib_avctp_controller_skip` | 发送 AVRCP Skip 跳曲命令。 | 已确认（静态）、重点复核 | — |
+| [0x6548c](0x6548c.c) | `lib_avctp_controller_disconnect` | 断开 AVRCP/AVCTP 控制信道：仅当连接状态建立后调用 l2cap\_disconnect。 | 已确认（静态）、重点复核 | — |
+| [0x654ac](0x654ac.c) | `lib_avctp_controller_connect` | 建立 AVRCP/AVCTP 控制信道：初始化控制块、分配 CID、向 PSM 0x17 发起 L2CAP 连接并返回结果。 | 已确认（静态）、重点复核 | — |
+| [0x654c4](0x654c4.c) | `lib_avctp_controller_can_perform_operation` | 检查 AVRCP 控制器是否可执行操作：已连接返回 0，连接中/未连接返回相应状态。 | 已确认（静态）、重点复核 | — |
+| [0x654e0](0x654e0.c) | `lib_avctp_controller_query_remote_sdp` | 按 UUID 0x110c 查询远端 AVRCP SDP 记录。 | 已确认（静态）、重点复核 | — |
+| [0x654e8](0x654e8.c) | `lib_avctp_controller_register_service` | 注册 AVRCP 服务：注册 PSM 0x17 L2CAP 服务并创建、注册携带自定义属性的 SDP 服务记录。 | 已确认（静态）、重点复核 | — |
+| [0x65514](0x65514.c) | `lib_avctp_controller_unregister_service` | 注销 AVRCP/AVCTP 服务：删除 SDP 服务记录并注销 PSM 0x17 与 0x1b 的 L2CAP 服务。 | 已确认（静态）、重点复核 | — |
+| [0x65530](0x65530.c) | `lib_avctp_controller_init` | 初始化 AVCTP 控制器：置启用标志、保存事件回调并注册 AVCTP 数据包处理函数。 | 已确认（静态）、重点复核 | — |
+| [0x6554c](0x6554c.c) | `FUN_0006554c` | AVBP/AVCTP 浏览信道分片重组状态机：按 3 字节头累积长度和负载，收齐后回调上层并推进轮转索引。 | 已确认（静态）、重点复核 | — |
+| [0x6563c](0x6563c.c) | `avrcp_browsing_controller_configure_incoming_connection` | 配置 AVBP 浏览信道为 ERTM 模式并接受传入的 ERTM 连接参数。 | 已确认（静态）、重点复核 | — |
+| [0x65660](0x65660.c) | `FUN_00065660` | AVBP 浏览信道事件/数据处理器：处理 L2CAP 连接、配置和数据到达，解析浏览命令/响应并构造应答、事件或断开流程。 | 已确认（静态）、重点复核 | — |
+| [0x65d60](0x65d60.c) | `lib_avbp_ct_get_media_players` | 请求 AVRCP 浏览控制器获取媒体播放器列表，保存回调/上下文并触发待发送。 | 已确认（静态）、重点复核 | — |
+| [0x65d90](0x65d90.c) | `lib_avbp_ct_set_browsed_player` | 设置 AVBP 浏览的浏览播放器 ID。 | 已确认（静态）、重点复核 | — |
+| [0x65db8](0x65db8.c) | `lib_avbp_ct_browse_file_system` | 请求 AVBP 浏览文件系统目录内容。 | 已确认（静态）、重点复核 | — |
+| [0x65de8](0x65de8.c) | `lib_avbp_ct_browse_now_playing_list` | 请求 AVBP 浏览“正在播放”列表内容。 | 已确认（静态）、重点复核 | — |
+| [0x65e18](0x65e18.c) | `lib_avbp_ct_browse_now_playing_nr` | 请求 AVBP 浏览“正在播放”项目数量。 | 已确认（静态）、重点复核 | — |
+| [0x65e44](0x65e44.c) | `lib_avbp_ct_change_path` | 请求 AVBP 更改浏览路径：保存目标 UID 与方向标志并触发发送。 | 已确认（静态）、重点复核 | — |
+| [0x65e90](0x65e90.c) | `lib_avbp_ct_connect` | 建立 AVBP 浏览信道：完成地址检查后分配 CID，以 ERTM 模式连接 PSM 0x1b 并置连接状态。 | 已确认（静态）、重点复核 | — |
+| [0x65eec](0x65eec.c) | `lib_avbp_ct_disconnect` | 断开 AVBP 浏览信道。 | 已确认（静态）、重点复核 | — |
 | [0x65f10](0x65f10.c) | `lib_avbp_ct_init` | 调用 memset 按字节填充内存。 | 已注释 | — |
-| [0x65f60](0x65f60.c) | `FUN_00065f60` | 功能未能确认；可见对 libMessageCancel、btMalloc 的调用。 | 待确认 | — |
-| [0x6609c](0x6609c.c) | `FUN_0006609c` | 功能未能确认；可见对 l2cap\_disconnect 的调用。 | 待确认 | — |
-| [0x660c4](0x660c4.c) | `FUN_000660c4` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x661fc](0x661fc.c) | `FUN_000661fc` | 功能未能确认；可见对 l2cap\_disconnect、btMalloc 的调用。 | 待确认 | — |
-| [0x662b8](0x662b8.c) | `FUN_000662b8` | 功能未能确认；可见对 l2cap\_send、l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x66388](0x66388.c) | `FUN_00066388` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x66818](0x66818.c) | `FUN_00066818` | 功能未能确认；可见对 l2cap\_disconnect、btMalloc 的调用。 | 待确认 | — |
-| [0x668dc](0x668dc.c) | `FUN_000668dc` | 功能未能确认；检查函数指针 DAT\_00162e14 是否为空。 | 待确认 | — |
-| [0x679e4](0x679e4.c) | `lib_avdtp_start` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x67a30](0x67a30.c) | `lib_avdtp_suspend` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x67a7c](0x67a7c.c) | `lib_avdtp_connect` | 功能未能确认；可见对 l2cap\_create\_channel、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x67b4c](0x67b4c.c) | `lib_avdtp_disconnect` | 功能未能确认；可见对 memcmp、l2cap\_disconnect 的调用。 | 待确认 | — |
-| [0x67b78](0x67b78.c) | `lib_avdtp_register_service` | 功能未能确认；可见对 l2cap\_register\_service、memcpy 的调用。 | 待确认 | — |
-| [0x67ba4](0x67ba4.c) | `lib_avdtp_unregister_service` | 功能未能确认；可见对 sdp\_decreate\_service、l2cap\_unregister\_service 的调用。 | 待确认 | — |
-| [0x67bbc](0x67bbc.c) | `lib_avdtp_set_max_bitpool` | 功能未能确认；可见将 param\_1 写入 DAT\_00162c9f 的操作。 | 待确认 | — |
-| [0x67bd4](0x67bd4.c) | `lib_avdtp_init` | 功能未能确认；可见将 1 写入 piVar1 偏移 2 处的操作。 | 待确认 | — |
-| [0x67c3c](0x67c3c.c) | `FUN_00067c3c` | 功能未能确认；可见将 0 写入 DAT\_00162e18 的操作。 | 待确认 | — |
+| [0x65f60](0x65f60.c) | `FUN_00065f60` | 管理 A2DP 打开/关闭指示：连接打开时启动超时定时器并上报 OPENING 指示，关闭时取消定时器、清理上下文并上报 CLOSED 指示。 | 已确认（静态）、重点复核 | — |
+| [0x6609c](0x6609c.c) | `FUN_0006609c` | A2DP 打开超时回调：若仍处于打开流程则断开 L2CAP 连接（错误码 0x13）并上报关闭状态。 | 已确认（静态）、重点复核 | — |
+| [0x660c4](0x660c4.c) | `FUN_000660c4` | 更新 A2DP 流状态并上报相应 Blueware 事件：处理打开完成、挂起、关闭等状态迁移。 | 已确认（静态）、重点复核 | — |
+| [0x661fc](0x661fc.c) | `FUN_000661fc` | 关闭当前 A2DP/AVDTP 流与信道：断开活动 L2CAP 信道、清状态并上报 A2DP\_CLOSED 指示。 | 已确认（静态）、重点复核 | — |
+| [0x662b8](0x662b8.c) | `FUN_000662b8` | 构造并发送 AVDTP/A2DP 命令或响应包：分配事务标签、写信令头与可选参数，经 l2cap\_send 发送并请求发送机会。 | 已确认（静态）、重点复核 | — |
+| [0x66388](0x66388.c) | `FUN_00066388` | A2DP/AVDTP 信令响应解析器：校验事务标签和命令类型，分发能力/配置/打开/启动/挂起/关闭响应及厂商命令确认并发送事件。 | 已确认（静态）、重点复核 | — |
+| [0x66818](0x66818.c) | `FUN_00066818` | A2DP/AVDTP 关闭清理：根据错误状态断开 L2CAP 连接或清空状态，并上报 A2DP\_CLOSED 指示。 | 已确认（静态）、重点复核 | — |
+| [0x668dc](0x668dc.c) | `FUN_000668dc` | A2DP/AVDTP 总事件处理器：处理 L2CAP 连接/配置与信令数据，推进 SEP/流状态机，分发命令与响应并上报 Blueware A2DP/AVDTP 事件。 | 已确认（静态）、重点复核 | — |
+| [0x679e4](0x679e4.c) | `lib_avdtp_start` | 向指定 AVDTP 流端点发起 Start 命令，校验端点/连接后调用命令发送器。 | 已确认（静态）、重点复核 | — |
+| [0x67a30](0x67a30.c) | `lib_avdtp_suspend` | 向指定 AVDTP 流端点发起 Suspend 命令。 | 已确认（静态）、重点复核 | — |
+| [0x67a7c](0x67a7c.c) | `lib_avdtp_connect` | 建立 A2DP/AVDTP 信令信道：分配控制块、注册打开超时，向对端 PSM 创建 L2CAP 连接并上报打开中事件。 | 已确认（静态）、重点复核 | — |
+| [0x67b4c](0x67b4c.c) | `lib_avdtp_disconnect` | 断开指定 A2DP/AVDTP 连接：按流端点匹配后调用 l2cap\_disconnect 释放信令信道。 | 已确认（静态）、重点复核 | — |
+| [0x67b78](0x67b78.c) | `lib_avdtp_register_service` | 注册 A2DP/AVDTP 服务：注册 PSM 0x1b 的 L2CAP 服务并生成/注册带自定义属性的 SDP 服务记录。 | 已确认（静态）、重点复核 | — |
+| [0x67ba4](0x67ba4.c) | `lib_avdtp_unregister_service` | 注销 A2DP/AVDTP 服务：删除 SDP 服务记录并注销 PSM 0x1b 的 L2CAP 服务。 | 已确认（静态）、重点复核 | — |
+| [0x67bbc](0x67bbc.c) | `lib_avdtp_set_max_bitpool` | 设置 AVDTP 最大 bitpool：仅在 SBC 编解码配置状态（1）下保存新值。 | 已确认（静态）、重点复核 | — |
+| [0x67bd4](0x67bd4.c) | `lib_avdtp_init` | 初始化 A2DP/AVDTP 实例：清零全局控制块，记录接收回调与角色，设置默认/自定义流参数。 | 已确认（静态）、重点复核 | — |
+| [0x67c3c](0x67c3c.c) | `FUN_00067c3c` | HFP 连接流程的收尾状态推进辅助：事件 0x11/0x1f 到达时按会话状态槽递减/推进，最终置完成位并清除全局会话指针（具体所属协议仅能由调用上下文推定）。 | 已确认（静态）、重点复核 | — |
 | [0x67cb4](0x67cb4.c) | `hfp_get_connections` | 返回表达式 &amp;DAT\_00162e1c 的值。 | 已注释 | — |
-| [0x67cc0](0x67cc0.c) | `FUN_00067cc0` | 功能未能确认；可见对 hfp\_get\_connections、linked\_list\_iterator\_init 的调用。 | 待确认 | — |
+| [0x67cc0](0x67cc0.c) | `FUN_00067cc0` | 处理 CSR DSP 管理器状态事件：按 HFP 连接句柄查找上下文，状态 0 上报 DSP ON（含状态参数），状态 1 清除 SCO 句柄并上报 DSP OFF。 | 已确认（静态）、重点复核 | — |
 | [0x67db4](0x67db4.c) | `get_hfp_connection_context_for_bd_addr` | 读取 hfp\_connection\_context\_for\_bd\_addr。 | 已注释 | — |
 | [0x67df4](0x67df4.c) | `get_hfp_connection_context_for_rfcomm_cid` | 读取 hfp\_connection\_context\_for\_rfcomm\_cid。 | 已注释 | — |
-| [0x67e28](0x67e28.c) | `FUN_00067e28` | 功能未能确认；可见对 get\_hfp\_connection\_context\_for\_rfcomm\_cid、rfcomm\_create\_channel 的调用。 | 待确认 | — |
+| [0x67e28](0x67e28.c) | `FUN_00067e28` | 处理 HFP 的 RFCOMM 连接信息事件：根据状态查找连接上下文，在指定服务器通道上创建 RFCOMM 信道，失败时清理上下文并上报连接中指示。 | 已确认（静态）、重点复核 | — |
 | [0x67f30](0x67f30.c) | `get_hfp_connection_context_for_acl_handle` | 读取 hfp\_connection\_context\_for\_acl\_handle。 | 已注释 | — |
 | [0x67f64](0x67f64.c) | `get_hfp_connection_context_for_sco_handle` | 读取 hfp\_connection\_context\_for\_sco\_handle。 | 已注释 | — |
-| [0x67f98](0x67f98.c) | `hfp_send_at_command` | 功能未能确认；可见对 rfcomm\_can\_send\_packet\_now、builtin\_strncpy 的调用。 | 待确认 | — |
-| [0x6805c](0x6805c.c) | `hfp_parameter_type` | 功能未能确认；检查条件 param\_2 &lt; 2。 | 待确认 | — |
-| [0x680a8](0x680a8.c) | `hfp_get_indicator_pos` | 功能未能确认；可见计算字符串长度、逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x680f4](0x680f4.c) | `hfp_sort_indicator_index` | 功能未能确认。 | 待确认 | — |
-| [0x681dc](0x681dc.c) | `hfp_private_handle_event` | 功能未能确认；可见对 little\_endian\_read\_16、get\_hfp\_connection\_context\_for\_sco\_handle 的调用。 | 待确认 | — |
-| [0x685f0](0x685f0.c) | `hfp_parse` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x34 处的操作。 | 待确认 | — |
-| [0x68668](0x68668.c) | `hfp_release_audio_connection` | 功能未能确认；可见将 1 写入 param\_1 偏移 600 处的操作。 | 待确认 | — |
-| [0x68678](0x68678.c) | `hfp_release_service_level_connection` | 功能未能确认；可见对 hfp\_release\_audio\_connection 的调用。 | 待确认 | — |
-| [0x686a0](0x686a0.c) | `hfp_establish_service_level_connection` | 功能未能确认；可见对 get\_hfp\_connection\_context\_for\_bd\_addr、btMalloc 的调用。 | 待确认 | — |
-| [0x6879c](0x6879c.c) | `hfp_setup_synchronous_connection` | 功能未能确认；可见对 hci\_get\_sco\_voice\_setting、hci\_send\_cmd 的调用。 | 待确认 | — |
-| [0x68800](0x68800.c) | `hfp_init_link_settings` | 功能未能确认；可见对 libMessageCancel、hci\_extended\_sco\_link\_supported 的调用。 | 待确认 | — |
-| [0x6885c](0x6885c.c) | `FUN_0006885c` | 功能未能确认；可见对 hfp\_get\_connections、linked\_list\_iterator\_init 的调用。 | 待确认 | — |
-| [0x68958](0x68958.c) | `FUN_00068958` | 功能未能确认；可见对 store\_bit、libMessageCancel 的调用。 | 待确认 | — |
-| [0x68a78](0x68a78.c) | `FUN_00068a78` | 功能未能确认；可见对 rfcomm\_can\_send\_packet\_now、sprintf 的调用。 | 待确认 | — |
-| [0x692d0](0x692d0.c) | `FUN_000692d0` | 功能未能确认；可见对 get\_hfp\_connection\_context\_for\_rfcomm\_cid、bw\_debug 的调用。 | 待确认 | — |
-| [0x6a558](0x6a558.c) | `hfp_hf_packet_handler` | 功能未能确认；可见对 get\_hfp\_connection\_context\_for\_rfcomm\_cid、hfp\_private\_handle\_event 的调用。 | 待确认 | — |
-| [0x6a5c4](0x6a5c4.c) | `lib_hfp_hf_general_operations` | 功能未能确认；可见对 mem\_is\_zero、memcmp 的调用。 | 待确认 | — |
+| [0x67f98](0x67f98.c) | `hfp_send_at_command` | 在 RFCOMM 可发送时发送 HFP AT 命令：记录带转义换行的命令日志并调用 rfcomm\_send 发送原始命令。 | 已确认（静态）、重点复核 | — |
+| [0x6805c](0x6805c.c) | `hfp_parameter_type` | 判定 HFP AT 参数类型：空返回 100(未提供)，双引号包裹返回 0x73(字符串)，全数字返回 100(数值)，其他非法返回 0x2a。 | 已确认（静态）、重点复核 | — |
+| [0x680a8](0x680a8.c) | `hfp_get_indicator_pos` | 在 HFP 响应串中查找子串位置（返回 1 起始位置，找不到返回 0）。 | 已确认（静态）、重点复核 | — |
+| [0x680f4](0x680f4.c) | `hfp_sort_indicator_index` | 对 HFP 的 AG 指示器索引/优先级数组做重排：按非零元素大小计算并列排序并填回索引表。 | 已确认（静态）、重点复核 | — |
+| [0x681dc](0x681dc.c) | `hfp_private_handle_event` | HFP 私有事件处理器：处理 SCO 音频连接/断开、RFCOMM 连接请求/响应及服务级连接建立事件，管理 HFP 连接上下文、SCO 语音设置和事件上报。 | 已确认（静态）、重点复核 | — |
+| [0x685f0](0x685f0.c) | `hfp_parse` | 按字节拼接 HFP AT 响应行：遇到 CR/LF 标记一行完成，缓冲超 0xfe 时复位，特殊处理 "ATD" 后自动补等号。 | 已确认（静态）、重点复核 | — |
+| [0x68668](0x68668.c) | `hfp_release_audio_connection` | 请求释放 HFP 音频连接：在连接状态未达到 0x18 时置延迟释放标志 +600。 | 已确认（静态）、重点复核 | — |
+| [0x68678](0x68678.c) | `hfp_release_service_level_connection` | 请求释放 HFP 服务级连接：先请求释放音频，再按当前状态把状态置为 0/0x1a/0x18 以进入断开流程。 | 已确认（静态）、重点复核 | — |
+| [0x686a0](0x686a0.c) | `hfp_establish_service_level_connection` | 建立 HFP 服务级连接：按地址查找或创建 0x260 字节连接上下文、加入连接链表，并调用 SDP 查询 RFCOMM 服务记录。 | 已确认（静态）、重点复核 | — |
+| [0x6879c](0x6879c.c) | `hfp_setup_synchronous_connection` | 发起 HFP SCO 同步连接：保存当前上下文并发送 Setup Synchronous Connection HCI 命令，按链路类型选择语音设置和参数表。 | 已确认（静态）、重点复核 | — |
+| [0x68800](0x68800.c) | `hfp_init_link_settings` | 设置 HFP 链路音频参数状态：取消链路定时器，按 eSCO 支持情况与连接标志选择序号 1/4/5/7 的链路配置。 | 已确认（静态）、重点复核 | — |
+| [0x6885c](0x6885c.c) | `FUN_0006885c` | HFP AT 命令超时回调：在目标连接上下文清除待应答位、清状态，并上报状态 2 的 AT\_CMD\_ACK 指示（携带超时命令文本）。 | 已确认（静态）、重点复核 | — |
+| [0x68958](0x68958.c) | `FUN_00068958` | HFP 服务级连接建立完成：取消定时器、初始化链路设置、置 SLC/功能位并上报 HFP\_SLC\_CONNECTED 指示。 | 已确认（静态）、重点复核 | — |
+| [0x68a78](0x68a78.c) | `FUN_00068a78` | HFP HF 服务级连接状态机：在 RFCOMM 可发送时按状态发送 AT+BRSF/BAC/CIND/CMER/BIND 及后续能力查询、通话控制命令，并推进 SLC 或断开流程。 | 已确认（静态）、重点复核 | — |
+| [0x692d0](0x692d0.c) | `FUN_000692d0` | HFP HF 的 AT 响应/指示解析器：按 RFCOMM CID 定位连接上下文，逐行解析 BRSF/指示器/服务状态等键值并更新连接能力位与回调事件。 | 已确认（静态）、重点复核 | — |
+| [0x6a558](0x6a558.c) | `hfp_hf_packet_handler` | HFP HF 的 RFCOMM 事件处理入口：数据事件交给 AT 解析器，连接建立事件驱动 SLC 状态机，其他 RFCOMM 事件交给 HFP 私有事件处理并轮询所有连接。 | 已确认（静态）、重点复核 | — |
+| [0x6a5c4](0x6a5c4.c) | `lib_hfp_hf_general_operations` | HFP HF 通用操作分发器：按操作码建立/释放服务级连接、控制音频连接、发送 AT 指令或关闭流程，并调度对应连接状态机。 | 已确认（静态）、重点复核 | — |
 | [0x6a894](0x6a894.c) | `lib_hfp_hf_get_sco_packet_buf` | 将调用转交给 hci\_get\_outgoing\_packet\_buffer，不传入参数。 | 已注释 | — |
-| [0x6a898](0x6a898.c) | `lib_hfp_hf_send_sco_data` | 功能未能确认；可见对 hci\_reserve\_packet\_buffer、get\_bt\_nvm\_database 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00056bce） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x6a898](0x6a898.c) | `lib_hfp_hf_send_sco_data` | 发送 HFP SCO 音频数据：在 SCO 缓冲预留且允许发送时校验 NVM 选项与连接句柄，经传输层类型 3 发出数据。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00056bce） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
 | [0x6a8ac](0x6a8ac.c) | `lib_hfp_hf_register_service` | 将调用转交给 sdp\_create\_rfcomm\_service。 | 已注释 | — |
-| [0x6a8c0](0x6a8c0.c) | `lib_hfp_hf_unregister_service` | 功能未能确认；可见对 sdp\_decreate\_service、rfcomm\_unregister\_service 的调用。 | 待确认 | — |
-| [0x6a8f0](0x6a8f0.c) | `lib_hfp_hf_init` | 功能未能确认；可见对 hci\_add\_event\_handler、rfcomm\_register\_service 的调用。 | 待确认 | — |
-| [0x6a9c4](0x6a9c4.c) | `FUN_0006a9c4` | 功能未能确认；可见对 btMalloc、linked\_list\_add 的调用。 | 待确认 | — |
-| [0x6aac0](0x6aac0.c) | `FUN_0006aac0` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x6aba8](0x6aba8.c) | `FUN_0006aba8` | 功能未能确认；可见对 l2cap\_can\_send\_packet\_now、l2cap\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
-| [0x6ac0c](0x6ac0c.c) | `FUN_0006ac0c` | 功能未能确认；可见对 memcmp、btMalloc 的调用。 | 待确认 | — |
-| [0x6ad7c](0x6ad7c.c) | `FUN_0006ad7c` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6ae3c](0x6ae3c.c) | `FUN_0006ae3c` | 功能未能确认；可见对 libMessageCancel、linked\_list\_remove 的调用。 | 待确认 | — |
-| [0x6af32](0x6af32.c) | `FUN_0006af32` | 功能未能确认；可见对 l2cap\_disconnect 的调用。 | 待确认 | — |
-| [0x6af4c](0x6af4c.c) | `FUN_0006af4c` | 功能未能确认；可见对 btMalloc、blueware\_create\_event 的调用。 | 待确认 | — |
-| [0x6badc](0x6badc.c) | `FUN_0006badc` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x6bc1c](0x6bc1c.c) | `FUN_0006bc1c` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event、libMessageCancel 的调用。 | 待确认 | — |
-| [0x6bd40](0x6bd40.c) | `FUN_0006bd40` | 功能未能确认；可见对 reverse\_bd\_addr、little\_endian\_read\_16 的调用。 | 待确认 | — |
+| [0x6a8c0](0x6a8c0.c) | `lib_hfp_hf_unregister_service` | 注销 HFP HF 服务：删除 SDP 记录并注销 RFCOMM 服务，清零注册标志。 | 已确认（静态）、重点复核 | — |
+| [0x6a8f0](0x6a8f0.c) | `lib_hfp_hf_init` | 初始化 HFP HF：保存配置与能力参数，注册 HCI 事件处理器、RFCOMM 服务通道及 SCO 数据处理回调。 | 已确认（静态）、重点复核 | — |
+| [0x6a9c4](0x6a9c4.c) | `FUN_0006a9c4` | 分配并初始化一个 RFCOMM DLC 记录：设置上下行帧类型/流控/优先级/信用与通道参数，并加入 DLC 链表。 | 已确认（静态）、重点复核 | — |
+| [0x6aac0](0x6aac0.c) | `FUN_0006aac0` | 发送 RFCOMM 通道打开结果指示，并在通道可发送且还有信用时补发 MORE\_SPACE 指示。 | 已确认（静态）、重点复核 | — |
+| [0x6aba8](0x6aba8.c) | `FUN_0006aba8` | 发送 RFCOMM 信用控制帧：更新发送信用计数并构造带 FCS 的短 UIH 帧经 l2cap\_send\_prepared 发送。 | 已确认（静态）、重点复核 | — |
+| [0x6ac0c](0x6ac0c.c) | `FUN_0006ac0c` | 按远端地址创建或查找 RFCOMM 会话/信道：初始化 0x44 字节会话结构、加入会话链表、调用 DLC 创建并在需要时发起 L2CAP PSM 3 连接。 | 已确认（静态）、重点复核 | — |
+| [0x6ad7c](0x6ad7c.c) | `FUN_0006ad7c` | 轮询所有 RFCOMM 信道，在 L2CAP 可发送且存在待发数据/信用时向回调发送 MORE\_SPACE 指示。 | 已确认（静态）、重点复核 | — |
+| [0x6ae3c](0x6ae3c.c) | `FUN_0006ae3c` | 释放 RFCOMM 信道/会话：取消定时器、遍历链表解除关联并上报通道关闭，最后释放会话结构。 | 已确认（静态）、重点复核 | — |
+| [0x6af32](0x6af32.c) | `FUN_0006af32` | 关闭指定 RFCOMM 信道：先释放信道结构，再对其 L2CAP 信道调用 l2cap\_disconnect(0x13)。 | 已确认（静态）、重点复核 | — |
+| [0x6af4c](0x6af4c.c) | `FUN_0006af4c` | RFCOMM 数据发送与流控状态机：根据信道类型/信用/分段条件生成头帧与负载、申请 L2CAP 发送机会并推进分段/关闭流程。 | 已确认（静态）、重点复核 | — |
+| [0x6badc](0x6badc.c) | `FUN_0006badc` | 通过 RFCOMM DLC 发送用户数据：按通道号找到会话/信道，尝试装载并发送数据，更新发送信用后触发 L2CAP 发送。 | 已确认（静态）、重点复核 | — |
+| [0x6bc1c](0x6bc1c.c) | `FUN_0006bc1c` | RFCOMM 发送轮询：为指定会话检查各 DLC 的可发送条件，处理信用流控并请求 L2CAP 发送机会或发送延迟。 | 已确认（静态）、重点复核 | — |
+| [0x6bd40](0x6bd40.c) | `FUN_0006bd40` | RFCOMM 多路复用控制/数据包处理器：接收 L2CAP PSM 3 事件与数据，解析地址/控制域/Length/信用并处理 SABM/UA/DM/DISC/UA 及 UIH 帧，管理 DLC 状态、连接打开、分段重组与上层回调。 | 已确认（静态）、重点复核 | — |
 | [0x6c984](0x6c984.c) | `rfcomm_set_required_security_level` | 将 param\_1 写入 DAT\_00162e60。 | 已注释 | — |
-| [0x6c990](0x6c990.c) | `rfcomm_can_send_packet_now` | 功能未能确认；可见对 l2cap\_can\_send\_packet\_now 的调用。 | 待确认 | — |
-| [0x6c9c0](0x6c9c0.c) | `rfcomm_request_can_send_now_event` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x6c9ec](0x6c9ec.c) | `rfcomm_get_max_frame_size` | 功能未能确认。 | 待确认 | — |
+| [0x6c990](0x6c990.c) | `rfcomm_can_send_packet_now` | 查询指定 L2CAP CID 的 RFCOMM 信道当前是否可发送：要求通道打开、流控未暂停且 L2CAP 可立即发送。 | 已确认（静态）、重点复核 | — |
+| [0x6c9c0](0x6c9c0.c) | `rfcomm_request_can_send_now_event` | 为指定 RFCOMM 信道底层 L2CAP 链路申请立即发送机会。 | 已确认（静态）、重点复核 | — |
+| [0x6c9ec](0x6c9ec.c) | `rfcomm_get_max_frame_size` | 返回指定 RFCOMM 信道的最大帧负载长度。 | 已确认（静态）、重点复核 | — |
 | [0x6ca0c](0x6ca0c.c) | `rfcomm_reserve_packet_buffer` | 将调用转交给 l2cap\_reserve\_packet\_buffer，不传入参数。 | 已注释 | — |
 | [0x6ca10](0x6ca10.c) | `rfcomm_release_packet_buffer` | 将调用转交给 l2cap\_release\_packet\_buffer，不传入参数。 | 已注释 | — |
-| [0x6ca14](0x6ca14.c) | `rfcomm_get_outgoing_buffer` | 功能未能确认；可见对 l2cap\_get\_outgoing\_buffer 的调用。 | 待确认 | — |
-| [0x6ca20](0x6ca20.c) | `rfcomm_send_prepared` | 功能未能确认；可见对 l2cap\_can\_send\_prepared\_packet\_now、l2cap\_get\_outgoing\_buffer 的调用。 | 待确认 | — |
-| [0x6cad0](0x6cad0.c) | `rfcomm_send` | 功能未能确认；可见对 l2cap\_can\_send\_packet\_now、rfcomm\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
-| [0x6cb54](0x6cb54.c) | `rfcomm_send_local_line_status` | 功能未能确认；可见对 l2cap\_can\_send\_packet\_now、l2cap\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
-| [0x6cbe0](0x6cbe0.c) | `rfcomm_send_modem_status` | 功能未能确认；可见对 l2cap\_can\_send\_packet\_now、l2cap\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
-| [0x6cc6c](0x6cc6c.c) | `rfcomm_send_port_configuration` | 功能未能确认；可见对 l2cap\_can\_send\_packet\_now、l2cap\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
-| [0x6cd2c](0x6cd2c.c) | `rfcomm_query_port_configuration` | 功能未能确认；可见对 l2cap\_can\_send\_packet\_now、l2cap\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
+| [0x6ca14](0x6ca14.c) | `rfcomm_get_outgoing_buffer` | 获取当前 RFCOMM 底层 L2CAP 出向缓冲区指针。 | 已确认（静态）、重点复核 | — |
+| [0x6ca20](0x6ca20.c) | `rfcomm_send_prepared` | 发送预置的 RFCOMM UIH 数据帧：按 CID 查信道、校验信用与长度、写地址/控制/长度与 FCS 后调用 l2cap\_send\_prepared 并扣减信用。 | 已确认（静态）、重点复核 | — |
+| [0x6cad0](0x6cad0.c) | `rfcomm_send` | 在 RFCOMM 信道上发送数据：检查可发送性、预留 L2CAP 缓冲、复制负载并封装 UIH 头经 rfcomm\_send\_prepared 发送。 | 已确认（静态）、重点复核 | — |
+| [0x6cb54](0x6cb54.c) | `rfcomm_send_local_line_status` | 发送 RFCOMM 本地线路状态控制帧（类型 0x1 的 UIH 短帧），携带 line status 字节与 FCS。 | 已确认（静态）、重点复核 | — |
+| [0x6cbe0](0x6cbe0.c) | `rfcomm_send_modem_status` | 发送 RFCOMM 调制解调器状态控制帧（类型 0x3 的短帧），携带 modem status 字节与 FCS。 | 已确认（静态）、重点复核 | — |
+| [0x6cc6c](0x6cc6c.c) | `rfcomm_send_port_configuration` | 发送 RFCOMM 端口配置命令帧（PN）：设置波特率相关参数、数据位/校验/流控/停止位等字段并带 FCS 发送。 | 已确认（静态）、重点复核 | — |
+| [0x6cd2c](0x6cd2c.c) | `rfcomm_query_port_configuration` | 发送 RFCOMM 端口配置查询帧（PN 请求），请求对端当前端口参数。 | 已确认（静态）、重点复核 | — |
 | [0x6cdb8](0x6cdb8.c) | `rfcomm_create_channel_with_initial_credits` | 将调用转交给 FUN\_0006ac0c，不传入参数。 | 已注释 | — |
 | [0x6cdcc](0x6cdcc.c) | `rfcomm_create_channel` | 将调用转交给 FUN\_0006ac0c，不传入参数。 | 已注释 | — |
-| [0x6cde0](0x6cde0.c) | `rfcomm_disconnect` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x6ce08](0x6ce08.c) | `rfcomm_register_service_with_initial_credits` | 功能未能确认；可见对 btMalloc、linked\_list\_empty 的调用。 | 待确认 | — |
-| [0x6ce90](0x6ce90.c) | `rfcomm_register_service` | 功能未能确认；可见对 btMalloc、linked\_list\_empty 的调用。 | 待确认 | — |
-| [0x6cf14](0x6cf14.c) | `rfcomm_unregister_service` | 功能未能确认；可见对 linked\_list\_remove、btFree 的调用。 | 待确认 | — |
-| [0x6cf5c](0x6cf5c.c) | `rfcomm_accept_connection` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x6cfb4](0x6cfb4.c) | `rfcomm_decline_connection` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x6cfe4](0x6cfe4.c) | `rfcomm_grant_credits` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x6d014](0x6d014.c) | `Blueware_Rfcomm_Init` | 功能未能确认；可见将 2 写入 DAT\_00162e60 的操作。 | 待确认 | — |
-| [0x6d034](0x6d034.c) | `FUN_0006d034` | 功能未能确认；可见对 reverse\_bd\_addr、bd\_addr\_to\_str 的调用。 | 待确认 | — |
-| [0x6d2bc](0x6d2bc.c) | `FUN_0006d2bc` | 功能未能确认；检查函数指针 DAT\_00162ef8 是否为空。 | 待确认 | — |
-| [0x6d6f8](0x6d6f8.c) | `FUN_0006d6f8` | 功能未能确认；检查函数指针 DAT\_00162ec4 是否为空。 | 待确认 | — |
-| [0x6db28](0x6db28.c) | `FUN_0006db28` | 功能未能确认；检查函数指针 DAT\_00162e90 是否为空。 | 待确认 | — |
-| [0x6df3c](0x6df3c.c) | `lib_serial_port_can_send` | 功能未能确认；可见对 rfcomm\_can\_send\_packet\_now 的调用。 | 待确认 | — |
-| [0x6df44](0x6df44.c) | `lib_serial_port_send_data` | 功能未能确认；可见对 rfcomm\_send 的调用。 | 待确认 | — |
-| [0x6df50](0x6df50.c) | `lib_serial_port_send_request` | 功能未能确认；可见对 rfcomm\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x6df58](0x6df58.c) | `lib_serial_port_connect` | 功能未能确认；可见对 sdp\_client\_query 的调用。 | 待确认 | — |
+| [0x6cde0](0x6cde0.c) | `rfcomm_disconnect` | 请求断开指定 RFCOMM 信道：标记信道进入断开流程并触发底层 L2CAP 发送机会。 | 已确认（静态）、重点复核 | — |
+| [0x6ce08](0x6ce08.c) | `rfcomm_register_service_with_initial_credits` | 注册带初始信用的 RFCOMM 服务：分配服务节点、加入服务链表并注册 PSM 3 的 L2CAP 服务及初始信用。 | 已确认（静态）、重点复核 | — |
+| [0x6ce90](0x6ce90.c) | `rfcomm_register_service` | 注册 RFCOMM 服务（默认初始信用），供上层按服务器通道号接收连接。 | 已确认（静态）、重点复核 | — |
+| [0x6cf14](0x6cf14.c) | `rfcomm_unregister_service` | 注销指定 RFCOMM 服务节点并清理对应 L2CAP 注册。 | 已确认（静态）、重点复核 | — |
+| [0x6cf5c](0x6cf5c.c) | `rfcomm_accept_connection` | 接受指定信道的 RFCOMM 连接请求：设置接受状态并触发发送机会以发送 UA 应答。 | 已确认（静态）、重点复核 | — |
+| [0x6cfb4](0x6cfb4.c) | `rfcomm_decline_connection` | 拒绝指定信道的 RFCOMM 连接请求：设置拒绝标志并触发发送机会以发送 DMN。 | 已确认（静态）、重点复核 | — |
+| [0x6cfe4](0x6cfe4.c) | `rfcomm_grant_credits` | 为指定 RFCOMM 信道增加对端信用（credit），并触发发送机会以便回送信用帧。 | 已确认（静态）、重点复核 | — |
+| [0x6d014](0x6d014.c) | `Blueware_Rfcomm_Init` | 初始化 RFCOMM 模块：清空会话/信道/服务链表与全局会话计数、安装 L2CAP 与 CRC 相关全局状态。 | 已确认（静态）、重点复核 | — |
+| [0x6d034](0x6d034.c) | `FUN_0006d034` | 串口服务 SDP 查询结果处理器：按目标蓝牙地址和 UUID（SPP/iAP2/AAP 三类）找到对应配置，创建 RFCOMM 信道或带初始信用信道并上报 SDP 结果/连接中事件。 | 已确认（静态）、重点复核 | — |
+| [0x6d2bc](0x6d2bc.c) | `FUN_0006d2bc` | SERIAL\_AAP 服务事件处理器：处理 RFCOMM 连接请求、数据发送/信用与断开事件，接受或拒绝连接、更新 AAP 会话状态并上报 SERIAL\_CONNECTING/CONNECTED/DISCONNECTED/MORE\_SPACE 事件。 | 已确认（静态）、重点复核 | — |
+| [0x6d6f8](0x6d6f8.c) | `FUN_0006d6f8` | SERIAL\_iAP2 服务事件处理器：处理 RFCOMM 连接/数据/断开事件，接受或拒绝连接、管理 iAP2 会话并上报 SERIAL\_\* 指示事件。 | 已确认（静态）、重点复核 | — |
+| [0x6db28](0x6db28.c) | `FUN_0006db28` | SERIAL\_SPP 服务事件处理器：处理 RFCOMM 连接请求/数据/信用与断开，接受或拒绝连接并上报 SERIAL\_CONNECTING/CONNECTED/DISCONNECTED/MORE\_SPACE 事件。 | 已确认（静态）、重点复核 | — |
+| [0x6df3c](0x6df3c.c) | `lib_serial_port_can_send` | 查询串口实例当前是否可发送 RFCOMM 数据（空实例返回，非空转调底层按信道发送能力检查）。 | 已确认（静态）、重点复核 | — |
+| [0x6df44](0x6df44.c) | `lib_serial_port_send_data` | 通过串口实例发送数据：空实例返回 0x77，否则转调 rfcomm\_send 发送。 | 已确认（静态）、重点复核 | — |
+| [0x6df50](0x6df50.c) | `lib_serial_port_send_request` | 为串口实例请求 RFCOMM 立即发送机会。 | 已确认（静态）、重点复核 | — |
+| [0x6df58](0x6df58.c) | `lib_serial_port_connect` | 发起串口服务连接：在实例槽中找到空闲项，保存对方地址/通道并调用 SDP 查询端口服务记录。 | 已确认（静态）、重点复核 | — |
 | [0x6dfcc](0x6dfcc.c) | `lib_serial_port_disconnect` | 将调用转交给 rfcomm\_disconnect，不传入参数。 | 已注释 | — |
-| [0x6dfd0](0x6dfd0.c) | `lib_serial_port_send_credits` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x6dff0](0x6dff0.c) | `lib_serial_port_register_service` | 功能未能确认；可见对 sdp\_create\_rfcomm\_service、bw\_debug 的调用。 | 待确认 | — |
-| [0x6e0c8](0x6e0c8.c) | `lib_serial_port_unregister_service` | 功能未能确认；可见对 bw\_debug、rfcomm\_unregister\_service 的调用。 | 待确认 | — |
-| [0x6e16c](0x6e16c.c) | `lib_serial_port_init` | 功能未能确认；可见对 bw\_debug 的调用。 | 待确认 | — |
-| [0x6e22c](0x6e22c.c) | `FUN_0006e22c` | 功能未能确认；可见对 goep\_client\_get\_request\_opcode、obex\_iterator\_init\_with\_response\_packet 的调用。 | 待确认 | — |
-| [0x6e65c](0x6e65c.c) | `lib_bip_pull_cover_art` | 功能未能确认；可见对 strlen、goep\_client\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x6e6dc](0x6e6dc.c) | `lib_bip_client_disconnect` | 功能未能确认；可见对 goep\_client\_disconnect 的调用。 | 待确认 | — |
-| [0x6e6fc](0x6e6fc.c) | `lib_bip_client_connect` | 功能未能确认；可见对 goep\_client\_create\_connection 的调用。 | 待确认 | — |
-| [0x6e754](0x6e754.c) | `lib_bip_client_abort` | 功能未能确认；可见对 goep\_client\_request\_can\_send\_now 的调用。 | 待确认 | — |
+| [0x6dfd0](0x6dfd0.c) | `lib_serial_port_send_credits` | 为已连接的串口增加 RFCOMM 信用并请求底层发送以回送信用帧。 | 已确认（静态）、重点复核 | — |
+| [0x6dff0](0x6dff0.c) | `lib_serial_port_register_service` | 在串口实例上注册服务：分配槽位、创建 RFCOMM SDP 记录并按信用模式调用 rfcomm\_register\_service(\_with\_initial\_credits)，记录服务句柄。 | 已确认（静态）、重点复核 | — |
+| [0x6e0c8](0x6e0c8.c) | `lib_serial_port_unregister_service` | 注销串口实例的所有已注册服务：删除各槽的 SDP 记录并调用 rfcomm\_unregister\_service，清空实例状态。 | 已确认（静态）、重点复核 | — |
+| [0x6e16c](0x6e16c.c) | `lib_serial_port_init` | 按实例号和槽数初始化串口模块：清空状态/地址/信道/注册信息，保存实例配置并重置每个槽为未连接。 | 已确认（静态）、重点复核 | — |
+| [0x6e22c](0x6e22c.c) | `FUN_0006e22c` | OBEX GOEP 客户端事件处理器（BIP 图片传输）：处理 GOEP 事件，解析响应包 opcode/头字段，按状态保存 ImageHandle/ImageDescriptor，发送 CONNECT/GET/PUT/ABORT 请求并上报 Blueware 事件。 | 已确认（静态）、重点复核 | — |
+| [0x6e65c](0x6e65c.c) | `lib_bip_pull_cover_art` | BIP 客户端拉取封面艺术：在客户端状态==5 时保存 ImageHandle/ImageDescriptor，进入请求状态并把图像句柄字符串写入 OBEX 头缓冲，随后请求 GOEP 发送。 | 已确认（静态）、重点复核 | — |
+| [0x6e6dc](0x6e6dc.c) | `lib_bip_client_disconnect` | BIP 客户端断开：在已连接状态调用 GOEP 客户端断开流程并重置本地状态。 | 已确认（静态）、重点复核 | — |
+| [0x6e6fc](0x6e6fc.c) | `lib_bip_client_connect` | BIP 客户端建立连接：保存远端地址与服务参数，按 PSM/通道创建 GOEP 客户端连接并记录连接 ID 与状态。 | 已确认（静态）、重点复核 | — |
+| [0x6e754](0x6e754.c) | `lib_bip_client_abort` | BIP 客户端中止当前传输：请求 GOEP 发送 ABORT/断开流程并清状态。 | 已确认（静态）、重点复核 | — |
 | [0x6e768](0x6e768.c) | `lib_bip_client_init` | 调用 memset 按字节填充内存。 | 已注释 | — |
-| [0x6e784](0x6e784.c) | `FUN_0006e784` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6e9e0](0x6e9e0.c) | `goep_client_disconnect` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6ea34](0x6ea34.c) | `goep_client_set_connection_id` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6ea68](0x6ea68.c) | `goep_client_get_request_opcode` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6eaa0](0x6eaa0.c) | `goep_client_can_send` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6eaec](0x6eaec.c) | `goep_client_request_can_send_now` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6eb30](0x6eb30.c) | `goep_client_request_create_get` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6ebc0](0x6ebc0.c) | `goep_client_request_create_put` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6ec50](0x6ec50.c) | `goep_client_request_create_set_path` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6ece8](0x6ece8.c) | `goep_client_request_create_abort` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6ed78](0x6ed78.c) | `goep_client_request_create_disconnect` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6ee08](0x6ee08.c) | `goep_client_header_add_byte` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6ee70](0x6ee70.c) | `goep_client_header_add_word` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6eed8](0x6eed8.c) | `goep_client_header_add_variable` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6ef44](0x6ef44.c) | `goep_client_header_add_srm_enable` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6ef9c](0x6ef9c.c) | `goep_client_header_add_target` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6f004](0x6f004.c) | `goep_client_header_add_application_parameters` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6f06c](0x6f06c.c) | `goep_client_header_add_challenge_response` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6f0d4](0x6f0d4.c) | `goep_client_body_add_static` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6f13c](0x6f13c.c) | `goep_client_header_add_name` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6f198](0x6f198.c) | `goep_client_header_add_type` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6f1f4](0x6f1f4.c) | `goep_client_execute` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6f260](0x6f260.c) | `goep_client_packet_send` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6f308](0x6f308.c) | `goep_client_request_create_connect` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x6f3ac](0x6f3ac.c) | `goep_get_next_cid` | 功能未能确认。 | 待确认 | — |
-| [0x6f3c4](0x6f3c4.c) | `FUN_0006f3c4` | 功能未能确认；可见对 btMalloc、rfcomm\_create\_channel 的调用。 | 待确认 | — |
-| [0x6f3c8](0x6f3c8.c) | `goep_client_create_connection` | 功能未能确认；可见对 btMalloc、rfcomm\_create\_channel 的调用。 | 待确认 | — |
+| [0x6e784](0x6e784.c) | `FUN_0006e784` | GOEP 客户端事件处理器：按 CID 查找连接上下文，处理底层连接建立/配置/断开与数据事件，完成连接参数保存、状态迁移并上报 GEOP\_CHAN\_CLOSED\_IND 或调用上层回调。 | 已确认（静态）、重点复核 | — |
+| [0x6e9e0](0x6e9e0.c) | `goep_client_disconnect` | 断开指定 GOEP 客户端连接：按 CID 查连接，视传输类型调用 RFCOMM 或 L2CAP 断开。 | 已确认（静态）、重点复核 | — |
+| [0x6ea34](0x6ea34.c) | `goep_client_set_connection_id` | 设置 GOEP 客户端连接的 OBEX Connection ID。 | 已确认（静态）、重点复核 | — |
+| [0x6ea68](0x6ea68.c) | `goep_client_get_request_opcode` | 读取 GOEP 客户端连接当前请求操作码（如 GET/PUT/CONNECT）。 | 已确认（静态）、重点复核 | — |
+| [0x6eaa0](0x6eaa0.c) | `goep_client_can_send` | 查询 GOEP 客户端连接是否可发送：按 CID 查连接并检查其 RFCOMM/L2CAP 底层能否立即发送。 | 已确认（静态）、重点复核 | — |
+| [0x6eaec](0x6eaec.c) | `goep_client_request_can_send_now` | 为 GOEP 客户端连接请求底层立即发送机会。 | 已确认（静态）、重点复核 | — |
+| [0x6eb30](0x6eb30.c) | `goep_client_request_create_get` | 构造 GOEP/OBEX GET 请求：按 CID 找到连接并预留 RFCOMM 出向缓冲，调用 obex\_message\_builder\_request\_create\_get 写入请求头。 | 已确认（静态）、重点复核 | — |
+| [0x6ebc0](0x6ebc0.c) | `goep_client_request_create_put` | 构造 GOEP/OBEX PUT 请求。 | 已确认（静态）、重点复核 | — |
+| [0x6ec50](0x6ec50.c) | `goep_client_request_create_set_path` | 构造 GOEP/OBEX SETPATH 请求并写入目标路径。 | 已确认（静态）、重点复核 | — |
+| [0x6ece8](0x6ece8.c) | `goep_client_request_create_abort` | 构造 GOEP/OBEX ABORT 请求。 | 已确认（静态）、重点复核 | — |
+| [0x6ed78](0x6ed78.c) | `goep_client_request_create_disconnect` | 构造 GOEP/OBEX DISCONNECT 请求。 | 已确认（静态）、重点复核 | — |
+| [0x6ee08](0x6ee08.c) | `goep_client_header_add_byte` | 向 GOEP/OBEX 当前请求添加 1 字节头字段（如 0x00/0x01）。 | 已确认（静态）、重点复核 | — |
+| [0x6ee70](0x6ee70.c) | `goep_client_header_add_word` | 向 GOEP/OBEX 当前请求添加 4 字节整型头字段。 | 已确认（静态）、重点复核 | — |
+| [0x6eed8](0x6eed8.c) | `goep_client_header_add_variable` | 向 GOEP/OBEX 当前请求添加可变长度头字段（Name/Type/Target 等通用形式）。 | 已确认（静态）、重点复核 | — |
+| [0x6ef44](0x6ef44.c) | `goep_client_header_add_srm_enable` | 为 GOEP/OBEX 请求启用 SRM（Single Response Mode）头字段。 | 已确认（静态）、重点复核 | — |
+| [0x6ef9c](0x6ef9c.c) | `goep_client_header_add_target` | 向 GOEP/OBEX 请求添加 TARGET 头（指定目标 UUID/服务）。 | 已确认（静态）、重点复核 | — |
+| [0x6f004](0x6f004.c) | `goep_client_header_add_application_parameters` | 向 GOEP/OBEX 请求添加 APPLICATION\_PARAMETERS 头字段。 | 已确认（静态）、重点复核 | — |
+| [0x6f06c](0x6f06c.c) | `goep_client_header_add_challenge_response` | 向 GOEP/OBEX 请求添加 CHALLENGE\_RESPONSE（认证摘要）头字段。 | 已确认（静态）、重点复核 | — |
+| [0x6f0d4](0x6f0d4.c) | `goep_client_body_add_static` | 向 GOEP/OBEX 请求体追加静态数据。 | 已确认（静态）、重点复核 | — |
+| [0x6f13c](0x6f13c.c) | `goep_client_header_add_name` | 向 GOEP/OBEX 请求添加 NAME 头字段（param\_2 为名称字符串）。 | 已确认（静态）、重点复核 | — |
+| [0x6f198](0x6f198.c) | `goep_client_header_add_type` | 向 GOEP/OBEX 请求添加 TYPE 头字段（MIME/对象类型）。 | 已确认（静态）、重点复核 | — |
+| [0x6f1f4](0x6f1f4.c) | `goep_client_execute` | 发送已构造的 GOEP/OBEX 请求：从出向缓冲读大端长度，按连接类型经 rfcomm\_send\_prepared 或 l2cap\_send 发出并返回发送结果。 | 已确认（静态）、重点复核 | — |
+| [0x6f260](0x6f260.c) | `goep_client_packet_send` | 发送 GOEP/OBEX 原始数据包：为连接预留 RFCOMM 缓冲（或使用 L2CAP），写入 OBEX 头长度与载荷后经对应底层发送。 | 已确认（静态）、重点复核 | — |
+| [0x6f308](0x6f308.c) | `goep_client_request_create_connect` | 构造 GOEP/OBEX CONNECT 请求并设置目标与最大包长参数。 | 已确认（静态）、重点复核 | — |
+| [0x6f3ac](0x6f3ac.c) | `goep_get_next_cid` | 分配下一个 GOEP 连接 ID（循环计数器）。 | 已确认（静态）、重点复核 | — |
+| [0x6f3c4](0x6f3c4.c) | `FUN_0006f3c4` | GOEP 客户端连接创建内部公共函数：分配 0x2d0 字节连接上下文，注册事件回调，按参数建立 L2CAP ERTM（PSM）或 RFCOMM 信道并加入连接链表。 | 已确认（静态）、重点复核 | — |
+| [0x6f3c8](0x6f3c8.c) | `goep_client_create_connection` | 建立 GOEP 客户端连接：校验 PSM/RFCOMM 参数，分配连接上下文并按 Transport 类型创建 L2CAP ERTM 或 RFCOMM 信道，保存回调/连接 ID 并加入链表。 | 已确认（静态）、重点复核 | — |
 | [0x6f49c](0x6f49c.c) | `obex_iterator_has_more` | 返回表达式 \*(ushort \*)(param\_1 + 4) &lt; \*(ushort \*)(param\_1 + 6) 的值。 | 已注释 | — |
-| [0x6f4ac](0x6f4ac.c) | `obex_iterator_next` | 功能未能确认；可见对 big\_endian\_read\_16 的调用。 | 待确认 | — |
+| [0x6f4ac](0x6f4ac.c) | `obex_iterator_next` | 推进 OBEX 头字段迭代器到下一个头：按首字节高 2 位判断 Byte/Word（2 字节长度）或 Variable（2 字节大端长度）并累加偏移。 | 已确认（静态）、重点复核 | — |
 | [0x6f4d8](0x6f4d8.c) | `obex_iterator_get_hi` | 返回表达式 \*(undefined1 \*)(\*param\_1 + (uint)\*(ushort \*)(param\_1 + 1)) 的值。 | 已注释 | — |
 | [0x6f4e0](0x6f4e0.c) | `obex_iterator_get_data_8` | 返回表达式 \*(undefined1 \*)(\*param\_1 + (uint)\*(ushort \*)(param\_1 + 1) + 1) 的值。 | 已注释 | — |
 | [0x6f4ec](0x6f4ec.c) | `obex_iterator_get_data_32` | 将调用转交给 big\_endian\_read\_32。 | 已注释 | — |
-| [0x6f4f8](0x6f4f8.c) | `obex_iterator_get_data_len` | 功能未能确认；可见对 big\_endian\_read\_16 的调用。 | 待确认 | — |
-| [0x6f520](0x6f520.c) | `obex_iterator_get_data` | 功能未能确认。 | 待确认 | — |
+| [0x6f4f8](0x6f4f8.c) | `obex_iterator_get_data_len` | 返回当前 OBEX 头字段的数据长度（Byte=1、Word=4、Variable=Length-3）。 | 已确认（静态）、重点复核 | — |
+| [0x6f520](0x6f520.c) | `obex_iterator_get_data` | 返回当前 OBEX 头字段数据负载指针（Var 跳 3 字节、单字节头跳 1 字节）。 | 已确认（静态）、重点复核 | — |
 | [0x6f534](0x6f534.c) | `obex_dump_packet` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x6f538](0x6f538.c) | `obex_iterator_init_with_request_packet` | 功能未能确认。 | 待确认 | — |
-| [0x6f568](0x6f568.c) | `obex_iterator_init_with_response_packet` | 功能未能确认；检查条件 param\_2 == 0x80。 | 待确认 | — |
-| [0x6f584](0x6f584.c) | `obex_message_builder_header_add_byte` | 功能未能确认；可见对 big\_endian\_read\_16、big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x6f5c0](0x6f5c0.c) | `obex_message_builder_header_add_word` | 功能未能确认；可见对 big\_endian\_store\_32、big\_endian\_read\_16 的调用。 | 待确认 | — |
-| [0x6f60c](0x6f60c.c) | `obex_message_builder_header_add_variable` | 功能未能确认；可见对 big\_endian\_store\_16、big\_endian\_read\_16 的调用。 | 待确认 | — |
-| [0x6f698](0x6f698.c) | `obex_message_builder_request_create_connect` | 功能未能确认；可见对 big\_endian\_store\_16、big\_endian\_read\_16 的调用。 | 待确认 | — |
-| [0x6f6fc](0x6f6fc.c) | `obex_message_builder_request_create_get` | 功能未能确认；可见对 big\_endian\_store\_16、obex\_message\_builder\_header\_add\_word 的调用。 | 待确认 | — |
-| [0x6f730](0x6f730.c) | `obex_message_builder_request_create_put` | 功能未能确认；可见对 big\_endian\_store\_16、obex\_message\_builder\_header\_add\_word 的调用。 | 待确认 | — |
-| [0x6f764](0x6f764.c) | `obex_message_builder_request_create_set_path` | 功能未能确认；可见对 big\_endian\_store\_16、big\_endian\_read\_16 的调用。 | 待确认 | — |
-| [0x6f7d0](0x6f7d0.c) | `obex_message_builder_request_create_abort` | 功能未能确认；可见对 big\_endian\_store\_16、obex\_message\_builder\_header\_add\_word 的调用。 | 待确认 | — |
-| [0x6f804](0x6f804.c) | `obex_message_builder_request_create_disconnect` | 功能未能确认；可见对 big\_endian\_store\_16、obex\_message\_builder\_header\_add\_word 的调用。 | 待确认 | — |
+| [0x6f538](0x6f538.c) | `obex_iterator_init_with_request_packet` | 用 OBEX 请求包初始化头迭代器：按 opcode 判断固定头长度（CONNECT 0x80 为 7、SETPATH 0x85 为 5、默认 3）并定位到首个头。 | 已确认（静态）、重点复核 | — |
+| [0x6f568](0x6f568.c) | `obex_iterator_init_with_response_packet` | 用 OBEX 响应包初始化头迭代器：CONNECT 响应 0x80 跳过 7 字节，其余跳过 3 字节固定头。 | 已确认（静态）、重点复核 | — |
+| [0x6f584](0x6f584.c) | `obex_message_builder_header_add_byte` | 向 OBEX 消息追加 1 字节头字段（type + value）并更新消息长度。 | 已确认（静态）、重点复核 | — |
+| [0x6f5c0](0x6f5c0.c) | `obex_message_builder_header_add_word` | 向 OBEX 消息追加 4 字节整型头字段（type + 大端 32 位值）并更新消息长度。 | 已确认（静态）、重点复核 | — |
+| [0x6f60c](0x6f60c.c) | `obex_message_builder_header_add_variable` | 向 OBEX 消息追加可变长度头字段（type + 大端长度 + 数据），容量不足返回 7。 | 已确认（静态）、重点复核 | — |
+| [0x6f698](0x6f698.c) | `obex_message_builder_request_create_connect` | 初始化 OBEX CONNECT 请求消息：写 opcode 0x80、版本/标志/最大包长固定头，返回构造结果。 | 已确认（静态）、重点复核 | — |
+| [0x6f6fc](0x6f6fc.c) | `obex_message_builder_request_create_get` | 初始化 OBEX GET 请求（opcode 0x83），并按 Connection ID 追加 0xCB Word 头；param\_3=-1 返回 0x30。 | 已确认（静态）、重点复核 | — |
+| [0x6f730](0x6f730.c) | `obex_message_builder_request_create_put` | 初始化 OBEX PUT 请求（opcode 0x82）并追加 0xCB Connection ID 头。 | 已确认（静态）、重点复核 | — |
+| [0x6f764](0x6f764.c) | `obex_message_builder_request_create_set_path` | 初始化 OBEX SETPATH 请求（opcode 0x85），写 flags 字节并按需追加 Connection ID 头。 | 已确认（静态）、重点复核 | — |
+| [0x6f7d0](0x6f7d0.c) | `obex_message_builder_request_create_abort` | 初始化 OBEX ABORT 请求（opcode 0xff）并追加 Connection ID 头。 | 已确认（静态）、重点复核 | — |
+| [0x6f804](0x6f804.c) | `obex_message_builder_request_create_disconnect` | 初始化 OBEX DISCONNECT 请求（opcode 0x81）并追加 Connection ID 头。 | 已确认（静态）、重点复核 | — |
 | [0x6f838](0x6f838.c) | `obex_message_builder_header_add_srm_enable` | 将调用转交给 obex\_message\_builder\_header\_add\_byte。 | 已注释 | — |
 | [0x6f840](0x6f840.c) | `obex_message_builder_header_add_target` | 将调用转交给 obex\_message\_builder\_header\_add\_variable。 | 已注释 | — |
 | [0x6f854](0x6f854.c) | `obex_message_builder_header_add_application_parameters` | 将调用转交给 obex\_message\_builder\_header\_add\_variable。 | 已注释 | — |
 | [0x6f868](0x6f868.c) | `obex_message_builder_header_add_challenge_response` | 将调用转交给 obex\_message\_builder\_header\_add\_variable。 | 已注释 | — |
 | [0x6f87c](0x6f87c.c) | `obex_message_builder_body_add_static` | 将调用转交给 obex\_message\_builder\_header\_add\_variable。 | 已注释 | — |
-| [0x6f894](0x6f894.c) | `obex_message_builder_header_add_name` | 功能未能确认；可见对 strlen、big\_endian\_read\_16 的调用。 | 待确认 | — |
-| [0x6f908](0x6f908.c) | `obex_message_builder_header_add_type` | 功能未能确认；可见对 strlen、big\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x6f9a4](0x6f9a4.c) | `FUN_0006f9a4` | 功能未能确认；可见对 little\_endian\_read\_16、btMalloc 的调用。 | 待确认 | — |
-| [0x6fa68](0x6fa68.c) | `lib_pbap_pull_phonebook_size` | 功能未能确认；可见对 goep\_client\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x6fa90](0x6fa90.c) | `lib_pbap_pull_phonebook_first` | 功能未能确认；可见对 goep\_client\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x6facc](0x6facc.c) | `lib_pbap_pull_phonebook_continue` | 功能未能确认；可见对 goep\_client\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x6fae4](0x6fae4.c) | `lib_pbap_lookup_by_number` | 功能未能确认；可见对 goep\_client\_request\_can\_send\_now、bw\_debug 的调用。 | 待确认 | — |
-| [0x6fb30](0x6fb30.c) | `lib_pbap_lookup_by_number_continue` | 功能未能确认；可见对 goep\_client\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x6fb44](0x6fb44.c) | `lib_pbap_get_phonebook_data` | 功能未能确认。 | 待确认 | — |
-| [0x6fb58](0x6fb58.c) | `lib_pbap_client_socket_send` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x6fb6c](0x6fb6c.c) | `lib_pbap_client_socket_can_send` | 功能未能确认；可见对 goep\_client\_can\_send、goep\_client\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x6fb90](0x6fb90.c) | `lib_pbap_client_disconnect` | 功能未能确认；可见对 goep\_client\_disconnect 的调用。 | 待确认 | — |
-| [0x6fbb0](0x6fbb0.c) | `FUN_0006fbb0` | 功能未能确认；检查函数指针 DAT\_001722cc 是否为空。 | 待确认 | — |
-| [0x706ac](0x706ac.c) | `lib_pbap_client_sdp_search` | 功能未能确认；可见对 sdp\_client\_query 的调用。 | 待确认 | — |
-| [0x706fc](0x706fc.c) | `lib_pbap_client_connect` | 功能未能确认；可见对 goep\_client\_create\_connection 的调用。 | 待确认 | — |
-| [0x70774](0x70774.c) | `lib_pbap_client_abort` | 功能未能确认；可见对 goep\_client\_request\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x70788](0x70788.c) | `lib_pbap_client_register_service` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x6f894](0x6f894.c) | `obex_message_builder_header_add_name` | 向 OBEX 消息追加 NAME 头：将名称转为 UTF-16BE（含 2 字节终止符）并按可变头格式写入。 | 已确认（静态）、重点复核 | — |
+| [0x6f908](0x6f908.c) | `obex_message_builder_header_add_type` | 向 OBEX 消息追加 TYPE 头（0x42，ASCII MIME 类型含终止符）。 | 已确认（静态）、重点复核 | — |
+| [0x6f9a4](0x6f9a4.c) | `FUN_0006f9a4` | PBAP 客户端 SDP 查询结果处理器：解析事件 0xd 的状态与 SDP 属性，保存对端 PBAP 版本/仓库信息并上报 BLUEWARE\_PBAPC\_PEER\_SDP\_IND。 | 已确认（静态）、重点复核 | — |
+| [0x6fa68](0x6fa68.c) | `lib_pbap_pull_phonebook_size` | PBAP 请求拉取电话簿大小：在已连接空闲状态保存目标电话簿对象与回调，置状态 7 并触发 GOEP 发送流程。 | 已确认（静态）、重点复核 | — |
+| [0x6fa90](0x6fa90.c) | `lib_pbap_pull_phonebook_first` | PBAP 请求拉取电话簿首条/首页：在空闲状态保存对象/回调/列表参数，清空本地电话簿缓存并触发发送。 | 已确认（静态）、重点复核 | — |
+| [0x6facc](0x6facc.c) | `lib_pbap_pull_phonebook_continue` | PBAP 继续拉取电话簿：清空缓存计数，把状态置为 10 并触发 GOEP 发送下一段请求。 | 已确认（静态）、重点复核 | — |
+| [0x6fae4](0x6fae4.c) | `lib_pbap_lookup_by_number` | PBAP 按号码查询联系人：在空闲状态保存号码/回调/过滤参数，清空缓存、置状态 0x10 并触发发送；非空闲时打印状态并拒绝。 | 已确认（静态）、重点复核 | — |
+| [0x6fb30](0x6fb30.c) | `lib_pbap_lookup_by_number_continue` | PBAP 继续按号码查询：置状态 0x11 并触发 GOEP 发送。 | 已确认（静态）、重点复核 | — |
+| [0x6fb44](0x6fb44.c) | `lib_pbap_get_phonebook_data` | PBAP 获取已接收电话簿数据的长度/指针信息：若接收缓存标志非零则把长度写出。 | 已确认（静态）、重点复核 | — |
+| [0x6fb58](0x6fb58.c) | `lib_pbap_client_socket_send` | PBAP 客户端套接字发送：把缓冲区与长度交给已注册的 PBAP/GOEP 发送函数指针。 | 已确认（静态）、重点复核 | — |
+| [0x6fb6c](0x6fb6c.c) | `lib_pbap_client_socket_can_send` | PBAP 客户端查询当前是否可发送：不可发送时主动请求 GOEP 发送机会并返回 0，可发送返回非零。 | 已确认（静态）、重点复核 | — |
+| [0x6fb90](0x6fb90.c) | `lib_pbap_client_disconnect` | PBAP 客户端断开：处于已连接状态（&gt;=3）时调用 goep\_client\_disconnect。 | 已确认（静态）、重点复核 | — |
+| [0x6fbb0](0x6fbb0.c) | `FUN_0006fbb0` | PBAP 客户端 471 行事件/协议处理器：处理 GOEP 连接与 OBEX 响应，解析电话簿数据、查询结果与分页，构造 CONNECT/GET/SETPATH/ABORT 请求并回调事件。 | 已确认（静态）、重点复核 | — |
+| [0x706ac](0x706ac.c) | `lib_pbap_client_sdp_search` | PBAP 客户端发起 SDP 服务查询：空闲时查询目标地址的 PBAP 服务记录，记录对方地址并进入 SDP 状态。 | 已确认（静态）、重点复核 | — |
+| [0x706fc](0x706fc.c) | `lib_pbap_client_connect` | PBAP 客户端建立连接：按 PSM（L2CAP ERTM）或 RFCOMM 通道参数调用 GOEP 建连，保存应用参数并置状态 2。 | 已确认（静态）、重点复核 | — |
+| [0x70774](0x70774.c) | `lib_pbap_client_abort` | PBAP 客户端中止当前传输：置状态 0x13 并触发 GOEP 发送/关闭流程。 | 已确认（静态）、重点复核 | — |
+| [0x70788](0x70788.c) | `lib_pbap_client_register_service` | PBAP 客户端服务注册薄封装：把参数转交给已注册的 PBAP OBEX 服务注册函数指针。 | 已确认（静态）、重点复核 | — |
 | [0x7079c](0x7079c.c) | `lib_pbap_client_init` | 按字节填充内存（memset）。 | 已注释 | — |
-| [0x708d4](0x708d4.c) | `att_dispatch_register_client` | 功能未能确认；可见将 param\_1 写入 DAT\_00174ae0 的操作。 | 待确认 | — |
-| [0x708f0](0x708f0.c) | `att_dispatch_register_server` | 功能未能确认；可见将 param\_1 写入 DAT\_00174ad8 的操作。 | 待确认 | — |
-| [0x7090c](0x7090c.c) | `lib_gatt_client_can_send_now` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x70914](0x70914.c) | `lib_gatt_server_can_send_now` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x7091c](0x7091c.c) | `lib_gatt_client_send_request` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x70938](0x70938.c) | `lib_gatt_server_send_request` | 功能未能确认；可见对 linked\_list\_iterator\_init、linked\_list\_iterator\_has\_next 的调用。 | 待确认 | — |
-| [0x70954](0x70954.c) | `FUN_00070954` | 功能未能确认；检查函数指针 DAT\_00174b00 是否为空。 | 待确认 | — |
-| [0x71b14](0x71b14.c) | `le_server_uuid_for_handle` | 功能未能确认；可见对 little\_endian\_read\_16 的调用。 | 待确认 | — |
-| [0x71b64](0x71b64.c) | `le_server_notify` | 功能未能确认；可见对 lib\_gatt\_server\_can\_send\_now、l2cap\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
-| [0x71bcc](0x71bcc.c) | `lib_le_server_init` | 功能未能确认；可见对 hci\_add\_event\_handler、att\_dispatch\_register\_server 的调用。 | 待确认 | — |
-| [0x71c08](0x71c08.c) | `FUN_00071c08` | 功能未能确认；可见对 l2cap\_max\_le\_mtu、l2cap\_reserve\_packet\_buffer 的调用。 | 待确认 | — |
-| [0x71cac](0x71cac.c) | `FUN_00071cac` | 功能未能确认；检查函数指针 DAT\_00174d2c 是否为空。 | 待确认 | — |
-| [0x71d08](0x71d08.c) | `FUN_00071d08` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00071d74） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x71d80](0x71d80.c) | `FUN_00071d80` | 功能未能确认；检查函数指针 DAT\_00174d2c 是否为空。 | 待确认 | — |
-| [0x71de4](0x71de4.c) | `FUN_00071de4` | 功能未能确认；检查函数指针 DAT\_00174d2c 是否为空。 | 待确认 | — |
-| [0x71e7c](0x71e7c.c) | `FUN_00071e7c` | 功能未能确认；可见对 little\_endian\_read\_16、uuid\_add\_bluetooth\_prefix 的调用。 | 待确认 | — |
-| [0x71f58](0x71f58.c) | `FUN_00071f58` | 功能未能确认；检查函数指针 DAT\_00174d2c 是否为空。 | 待确认 | — |
-| [0x72064](0x72064.c) | `FUN_00072064` | 功能未能确认；检查函数指针 DAT\_00174d2c 是否为空。 | 待确认 | — |
-| [0x72108](0x72108.c) | `FUN_00072108` | 功能未能确认；检查函数指针 DAT\_00174d2c 是否为空。 | 待确认 | — |
-| [0x72898](0x72898.c) | `FUN_00072898` | 功能未能确认；检查函数指针 DAT\_00174d2c 是否为空。 | 待确认 | — |
-| [0x72bb4](0x72bb4.c) | `FUN_00072bb4` | 功能未能确认；检查函数指针 DAT\_00174d2c 是否为空。 | 待确认 | — |
-| [0x73f0c](0x73f0c.c) | `gatt_client_gatt_client_ready` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x73f48](0x73f48.c) | `gatt_client_get_mtu` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x73f90](0x73f90.c) | `gatt_client_listen_for_characteristic_value_updates` | 功能未能确认；可见对 linked\_list\_add 的调用。 | 待确认 | — |
+| [0x708d4](0x708d4.c) | `att_dispatch_register_client` | 注册 ATT/GATT 客户端事件处理回调并触发协议栈注册。 | 已确认（静态）、重点复核 | — |
+| [0x708f0](0x708f0.c) | `att_dispatch_register_server` | 注册 ATT/GATT 服务器端事件处理回调并触发协议栈注册。 | 已确认（静态）、重点复核 | — |
+| [0x7090c](0x7090c.c) | `lib_gatt_client_can_send_now` | GATT 客户端发送机会通知薄封装：将参数转交底层通知函数。 | 已确认（静态）、重点复核 | — |
+| [0x70914](0x70914.c) | `lib_gatt_server_can_send_now` | GATT 服务器端发送机会通知薄封装：将参数转交底层通知函数。 | 已确认（静态）、重点复核 | — |
+| [0x7091c](0x7091c.c) | `lib_gatt_client_send_request` | 触发 GATT 客户端发送待处理请求：置请求标志，若未在处理则遍历 L2CAP 信道找到固定 CID 4（ATT），标记该信道并调用发送处理。 | 已确认（静态）、重点复核 | — |
+| [0x70938](0x70938.c) | `lib_gatt_server_send_request` | GATT 服务端发送调度入口：置位服务端待发标志，遍历连接链表查找状态为 4 的 LE 连接，将其请求标志置 1 并触发底层发送处理。 | 已确认（静态）、重点复核 | — |
+| [0x70954](0x70954.c) | `FUN_00070954` | GATT 连接事件解析器：处理 LE 断开、连接建立和连接参数更新报文，维护本地连接状态并经 blueware 回调上报对应 GATT 事件。 | 已确认（静态）、重点复核 | — |
+| [0x71b14](0x71b14.c) | `le_server_uuid_for_handle` | 按连接句柄查询 LE 服务端注册表，返回匹配服务项的 16 位 UUID；未找到或服务项带 0x200 标志时返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x71b64](0x71b64.c) | `le_server_notify` | LE 服务端发送 ATT Notification(0x1b)：检查可发送状态后分配 L2CAP 出包缓冲，写入属性句柄和值并按连接 MTU 截断负载。 | 已确认（静态）、重点复核 | — |
+| [0x71bcc](0x71bcc.c) | `lib_le_server_init` | 初始化 LE GATT 服务端：注册 HCI 事件处理器和 ATT 服务端分发回调，保存服务表、MTU 与上层回调参数。 | 已确认（静态）、重点复核 | — |
+| [0x71c08](0x71c08.c) | `FUN_00071c08` | 构造并发送 GATT Prepare Write(0x16) 请求：写入目标句柄、偏移和分片值，按 L2CAP LE MTU 限制数据长度。 | 已确认（静态）、重点复核 | — |
+| [0x71cac](0x71cac.c) | `FUN_00071cac` | 结束当前 GATT 客户端操作：清空活动状态、取消 0x71d81 超时定时器，并通过 0x3a0 报文通知上层完成。 | 已确认（静态）、重点复核 | — |
+| [0x71d08](0x71d08.c) | `FUN_00071d08` | 封装 0xa5 开头的 GATT 客户端内部发现事件（含类型、句柄范围和负载长度）并调用注册回调分发。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00071d74） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x71d80](0x71d80.c) | `FUN_00071d80` | 取消挂起的 GATT 服务发现并发送 0x3a0 完成/失败事件，状态字节置 0x7f。 | 已确认（静态）、重点复核 | — |
+| [0x71de4](0x71de4.c) | `FUN_00071de4` | 上报 GATT 特征发现结果事件(0x1aa2)：携带连接句柄、声明/值句柄、属性字节和 128 位 UUID，并清除待上报句柄。 | 已确认（静态）、重点复核 | — |
+| [0x71e7c](0x71e7c.c) | `FUN_00071e7c` | 解析 GATT 特征列表响应：逐项读取声明句柄、属性、值句柄和 UUID，按当前过滤 UUID 匹配并保存，匹配项调用 FUN\_00071de4 上报。 | 已确认（静态）、重点复核 | — |
+| [0x71f58](0x71f58.c) | `FUN_00071f58` | 推进或结束 GATT 特征发现：仍有待处理条目时继续设置起始句柄和状态 5，否则上报 0x3a0 完成事件并清理定时器。 | 已确认（静态）、重点复核 | — |
+| [0x72064](0x72064.c) | `FUN_00072064` | 处理 GATT 长读/长写响应分片：计算最大 blob 长度、校验分片长度、更新累计偏移，异常或完成时发送 0x3a0 事件。 | 已确认（静态）、重点复核 | — |
+| [0x72108](0x72108.c) | `FUN_00072108` | GATT 客户端请求状态机：按状态号(1..0x32)构造并发送 ATT 发现、读、写和 MTU 交换请求，管理发送队列与超时。 | 已确认（静态）、重点复核 | — |
+| [0x72898](0x72898.c) | `FUN_00072898` | 处理 GATT 客户端连接/MTU/操作应答事件：更新连接 MTU、状态和结果，上报 Blueware GATT 事件并继续驱动请求状态机。 | 已确认（静态）、重点复核 | — |
+| [0x72bb4](0x72bb4.c) | `FUN_00072bb4` | GATT 客户端应答分发器：解析 ATT 错误、MTU 交换、服务/特征/描述符发现、读写与通知报文，更新发现状态并通过 Blueware 事件上报。 | 已确认（静态）、重点复核 | — |
+| [0x73f0c](0x73f0c.c) | `gatt_client_gatt_client_ready` | 检查指定 LE 连接上的 GATT 客户端是否可用：连接已跟踪且无进行中操作时返回 true，否则尝试绑定该连接并初始化为默认 MTU 0x17。 | 已确认（静态）、重点复核 | — |
+| [0x73f48](0x73f48.c) | `gatt_client_get_mtu` | 读取指定连接上 GATT 客户端当前 MTU：连接已跟踪时通过输出参数返回 MTU，否则尝试绑定连接并返回错误码 0x6c 或 0x57。 | 已确认（静态）、重点复核 | — |
+| [0x73f90](0x73f90.c) | `gatt_client_listen_for_characteristic_value_updates` | 注册特征值更新监听器：记录回调函数、特征句柄和可选 CCCD 句柄，并挂入全局监听链表。 | 已确认（静态）、重点复核 | — |
 | [0x73fac](0x73fac.c) | `gatt_client_stop_listening_for_characteristic_value_updates` | 将调用转交给 linked\_list\_remove。 | 已注释 | — |
-| [0x73fc0](0x73fc0.c) | `gatt_client_discover_primary_services` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x7402c](0x7402c.c) | `gatt_client_discover_primary_services_by_uuid16` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x740bc](0x740bc.c) | `gatt_client_discover_primary_services_by_uuid128` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x74158](0x74158.c) | `gatt_client_discover_characteristics_for_service` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x741e0](0x741e0.c) | `gatt_client_find_included_services_for_service` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x74260](0x74260.c) | `gatt_client_discover_characteristics_for_handle_range_by_uuid16` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x742fc](0x742fc.c) | `gatt_client_discover_characteristics_for_handle_range_by_uuid128` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x743ac](0x743ac.c) | `gatt_client_discover_characteristics_for_service_by_uuid16` | 功能未能确认。 | 待确认 | — |
-| [0x743c0](0x743c0.c) | `gatt_client_discover_characteristics_for_service_by_uuid128` | 功能未能确认。 | 待确认 | — |
-| [0x743d4](0x743d4.c) | `gatt_client_discover_characteristic_descriptors` | 功能未能确认；检查函数指针 DAT\_00174d2c 是否为空。 | 待确认 | — |
-| [0x744a4](0x744a4.c) | `gatt_client_read_value_of_characteristics_by_uuid16` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x74554](0x74554.c) | `gatt_client_read_value_of_characteristics_by_uuid128` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x7461c](0x7461c.c) | `gatt_client_read_long_value_of_characteristic_using_value_handle_with_offset` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x7469c](0x7469c.c) | `gatt_client_read_long_value_of_characteristic_using_value_handle` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x746a4](0x746a4.c) | `gatt_client_read_long_value_of_characteristic` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x746ac](0x746ac.c) | `gatt_client_read_multiple_characteristic_values` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x7472c](0x7472c.c) | `gatt_client_write_value_of_characteristic_without_response` | 功能未能确认；可见对 hci\_connection\_for\_handle、lib\_gatt\_client\_can\_send\_now 的调用。 | 待确认 | — |
-| [0x747d4](0x747d4.c) | `gatt_client_read_value_of_characteristic_using_value_handle` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
+| [0x73fc0](0x73fc0.c) | `gatt_client_discover_primary_services` | 发起主服务发现：校验/绑定目标连接，设置 30 秒超时定时器，保存回调与句柄范围并置状态 1 驱动 GATT 请求状态机。 | 已确认（静态）、重点复核 | — |
+| [0x7402c](0x7402c.c) | `gatt_client_discover_primary_services_by_uuid16` | 按 16 位服务 UUID 发起主服务发现：绑定连接并设置 30 秒超时，将短 UUID 扩展为蓝牙基 UUID 并置状态 3 驱动请求。 | 已确认（静态）、重点复核 | — |
+| [0x740bc](0x740bc.c) | `gatt_client_discover_primary_services_by_uuid128` | 按 128 位服务 UUID 发起主服务发现：绑定连接、设置 30 秒超时，复制 16 字节 UUID 并置状态 3 驱动请求。 | 已确认（静态）、重点复核 | — |
+| [0x74158](0x74158.c) | `gatt_client_discover_characteristics_for_service` | 按服务句柄范围发起特征发现：绑定连接并设置 30 秒超时，保存起始/结束句柄及回调，置状态 5 并驱动请求。 | 已确认（静态）、重点复核 | — |
+| [0x741e0](0x741e0.c) | `gatt_client_find_included_services_for_service` | 查找指定服务的包含服务：绑定连接并设置超时，保存服务起止句柄，置状态 0xb 后驱动 ATT 读/发现请求。 | 已确认（静态）、重点复核 | — |
+| [0x74260](0x74260.c) | `gatt_client_discover_characteristics_for_handle_range_by_uuid16` | 在指定句柄范围内按 16 位 UUID 发现特征：记录范围、UUID 前缀和过滤标志，置状态 7 并驱动请求。 | 已确认（静态）、重点复核 | — |
+| [0x742fc](0x742fc.c) | `gatt_client_discover_characteristics_for_handle_range_by_uuid128` | 在指定句柄范围内按 128 位 UUID 发现特征：记录范围并复制 UUID，置状态 7 并驱动请求。 | 已确认（静态）、重点复核 | — |
+| [0x743ac](0x743ac.c) | `gatt_client_discover_characteristics_for_service_by_uuid16` | 按 16 位 UUID 发现服务的特征：取服务结构中的起始/结束句柄，转调 gatt\_client\_discover\_characteristics\_for\_handle\_range\_by\_uuid16。 | 已确认（静态）、重点复核 | — |
+| [0x743c0](0x743c0.c) | `gatt_client_discover_characteristics_for_service_by_uuid128` | 按 128 位 UUID 发现服务的特征：取服务起止句柄后转调 handle\_range 版本。 | 已确认（静态）、重点复核 | — |
+| [0x743d4](0x743d4.c) | `gatt_client_discover_characteristic_descriptors` | 发现指定特征的特征描述符：若特征的结束句柄大于声明句柄，则从声明句柄+1 到结束句柄发起发现并置状态 9；范围为空时立即上报完成。 | 已确认（静态）、重点复核 | — |
+| [0x744a4](0x744a4.c) | `gatt_client_read_value_of_characteristics_by_uuid16` | 按 16 位 UUID 和句柄范围读取多个特征值：保存范围/类型并置状态 0x13，驱动 ATT 读多特征值流程。 | 已确认（静态）、重点复核 | — |
+| [0x74554](0x74554.c) | `gatt_client_read_value_of_characteristics_by_uuid128` | 按 128 位 UUID 和句柄范围读取多个特征值：保存范围并复制 UUID，置状态 0x13 驱动请求。 | 已确认（静态）、重点复核 | — |
+| [0x7461c](0x7461c.c) | `gatt_client_read_long_value_of_characteristic_using_value_handle_with_offset` | 按值句柄和偏移读取长特征值：绑定连接并设置超时，保存句柄与偏移，置状态 0x11 并驱动 Read Blob 请求。 | 已确认（静态）、重点复核 | — |
+| [0x7469c](0x7469c.c) | `gatt_client_read_long_value_of_characteristic_using_value_handle` | 按值句柄读取长特征值的接口包装：伪代码仅保留对共享实现 LAB\_0002f634 的间接尾调用，参数未恢复，具体偏移/回调约定需结合调用方确认。 | 已确认（静态）、重点复核 | — |
+| [0x746a4](0x746a4.c) | `gatt_client_read_long_value_of_characteristic` | 长特征值读取包装：取特征结构偏移 +2 的值句柄，转调共享长读实现 LAB\_0002e420。 | 已确认（静态）、重点复核 | — |
+| [0x746ac](0x746ac.c) | `gatt_client_read_multiple_characteristic_values` | 读取多个特征值（原始句柄列表）：绑定连接并设置 30 秒超时，保存列表指针与长度，置状态 0x15 驱动 ATT Read Multiple 请求。 | 已确认（静态）、重点复核 | — |
+| [0x7472c](0x7472c.c) | `gatt_client_write_value_of_characteristic_without_response` | 发送 ATT Write Without Response(0x52)：校验目标连接与 MTU/长度限制，在 L2CAP 可发送时直接构造句柄+值报文并经 CID 4 发送。 | 已确认（静态）、重点复核 | — |
+| [0x747d4](0x747d4.c) | `gatt_client_read_value_of_characteristic_using_value_handle` | 按值句柄发起特征值读取：绑定连接、设置 30 秒超时，保存句柄，置状态 0xf 并驱动 ATT Read Request。 | 已确认（静态）、重点复核 | — |
 | [0x74848](0x74848.c) | `lib_gatt_client_read_value_of_characteristic` | 将调用转交给 gatt\_client\_read\_value\_of\_characteristic\_using\_value\_handle，不传入参数。 | 已注释 | — |
-| [0x74850](0x74850.c) | `lib_gatt_client_exchange_mtu` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x74890](0x74890.c) | `lib_gatt_client_is_ready` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x748cc](0x748cc.c) | `lib_gatt_client_write_without_response` | 功能未能确认；可见对 l2cap\_max\_le\_mtu、hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x74994](0x74994.c) | `gatt_client_write_value_of_characteristic` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x74a18](0x74a18.c) | `gatt_client_write_long_value_of_characteristic_with_offset` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
+| [0x74850](0x74850.c) | `lib_gatt_client_exchange_mtu` | 主动发起 ATT MTU 交换：绑定目标 LE 连接、记录请求 MTU，置状态 0 驱动请求状态机，返回 0x50 表示已提交。 | 已确认（静态）、重点复核 | — |
+| [0x74890](0x74890.c) | `lib_gatt_client_is_ready` | 检查指定 LE 连接上的 GATT 客户端是否就绪：已跟踪且无活动请求返回 true，否则在空闲时绑定连接并设置默认 MTU 0x17。 | 已确认（静态）、重点复核 | — |
+| [0x748cc](0x748cc.c) | `lib_gatt_client_write_without_response` | 向指定句柄发送无响应 GATT 写：在连接已绑定且发送窗口可用时，按 MTU 限制构造 0x52 ATT 报文提交；忙或超长则返回错误码。 | 已确认（静态）、重点复核 | — |
+| [0x74994](0x74994.c) | `gatt_client_write_value_of_characteristic` | 发起带响应特征值写：保存值句柄、数据长度和数据指针，设置 30 秒超时，置状态 0x17 并驱动 ATT Write Request。 | 已确认（静态）、重点复核 | — |
+| [0x74a18](0x74a18.c) | `gatt_client_write_long_value_of_characteristic_with_offset` | 发起带偏移的长特征值写：保存值句柄、偏移、长度和数据指针，设置超时，置状态 0x19 并驱动 Prepare Write 流程。 | 已确认（静态）、重点复核 | — |
 | [0x74aa4](0x74aa4.c) | `gatt_client_write_long_value_of_characteristic` | 将调用转交给 gatt\_client\_write\_long\_value\_of\_characteristic\_with\_offset，不传入参数。 | 已注释 | — |
-| [0x74ab8](0x74ab8.c) | `gatt_client_reliable_write_long_value_of_characteristic` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x74b40](0x74b40.c) | `gatt_client_write_client_characteristic_configuration` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x74bf8](0x74bf8.c) | `gatt_client_read_characteristic_descriptor_using_descriptor_handle` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x74c68](0x74c68.c) | `lib_gatt_client_read_value_of_characteristic_for_descriptor` | 功能未能确认。 | 待确认 | — |
-| [0x74c70](0x74c70.c) | `gatt_client_read_characteristic_descriptor` | 功能未能确认。 | 待确认 | — |
-| [0x74c78](0x74c78.c) | `gatt_client_read_long_characteristic_descriptor_using_descriptor_handle_with_offset` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x74cf8](0x74cf8.c) | `gatt_client_read_long_characteristic_descriptor_using_descriptor_handle` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x74d00](0x74d00.c) | `gatt_client_read_long_characteristic_descriptor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x74d08](0x74d08.c) | `lib_gatt_client_write_using_handle` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
+| [0x74ab8](0x74ab8.c) | `gatt_client_reliable_write_long_value_of_characteristic` | 发起可靠长特征值写：从偏移 0 保存值句柄、长度和数据，置状态 0x1b 并驱动 Prepare/Execute Write 流程。 | 已确认（静态）、重点复核 | — |
+| [0x74b40](0x74b40.c) | `gatt_client_write_client_characteristic_configuration` | 写特征客户端配置描述符(CCC)：校验特征属性是否支持通知/指示，保存描述符起止句柄并写入 16 位配置值，置状态 0x23 驱动写请求。 | 已确认（静态）、重点复核 | — |
+| [0x74bf8](0x74bf8.c) | `gatt_client_read_characteristic_descriptor_using_descriptor_handle` | 按描述符句柄读取特征描述符：绑定连接并设置 30 秒超时，保存描述符句柄，置状态 0x27 并驱动 ATT Read Request。 | 已确认（静态）、重点复核 | — |
+| [0x74c68](0x74c68.c) | `lib_gatt_client_read_value_of_characteristic_for_descriptor` | 按描述符读取特征值的接口包装：直接转调 gatt\_client\_read\_characteristic\_descriptor\_using\_descriptor\_handle。 | 已确认（静态）、重点复核 | — |
+| [0x74c70](0x74c70.c) | `gatt_client_read_characteristic_descriptor` | 读取特征描述符的包装：从描述符结构偏移 +2 取值句柄，转调按句柄读取接口。 | 已确认（静态）、重点复核 | — |
+| [0x74c78](0x74c78.c) | `gatt_client_read_long_characteristic_descriptor_using_descriptor_handle_with_offset` | 按描述符句柄和偏移长读特征描述符：保存句柄与偏移，置状态 0x29 并驱动 Read Blob 请求。 | 已确认（静态）、重点复核 | — |
+| [0x74cf8](0x74cf8.c) | `gatt_client_read_long_characteristic_descriptor_using_descriptor_handle` | 按描述符句柄读取长特征描述符的接口包装：伪代码仅显示对共享实现 LAB\_000305f0 的间接尾调用，参数未恢复，具体偏移约定需结合调用方确认。 | 已确认（静态）、重点复核 | — |
+| [0x74d00](0x74d00.c) | `gatt_client_read_long_characteristic_descriptor` | 长读特征描述符包装：取描述符结构偏移 +2 的句柄，转调共享实现 LAB\_0002fc94。 | 已确认（静态）、重点复核 | — |
+| [0x74d08](0x74d08.c) | `lib_gatt_client_write_using_handle` | 按句柄发起长写：保存目标句柄、长度和数据，置状态 0x2b 并驱动 Prepare Write/Execute Write 流程。 | 已确认（静态）、重点复核 | — |
 | [0x74d94](0x74d94.c) | `gatt_client_write_characteristic_descriptor` | 调用 lib\_gatt\_client\_write\_using\_handle 并返回其结果。 | 已注释 | — |
-| [0x74da8](0x74da8.c) | `gatt_client_write_long_characteristic_descriptor_using_descriptor_handle_with_offset` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x74e34](0x74e34.c) | `gatt_client_write_long_characteristic_descriptor_using_descriptor_handle` | 功能未能确认。 | 待确认 | — |
-| [0x74e48](0x74e48.c) | `gatt_client_write_long_characteristic_descriptor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x74e50](0x74e50.c) | `gatt_client_prepare_write` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x74edc](0x74edc.c) | `gatt_client_execute_write` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x74f3c](0x74f3c.c) | `gatt_client_cancel_write` | 功能未能确认；可见对 hci\_connection\_for\_handle、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x74f9c](0x74f9c.c) | `gatt_client_deserialize_service` | 功能未能确认；可见对 little\_endian\_read\_16、uuid\_has\_bluetooth\_prefix 的调用。 | 待确认 | — |
-| [0x74fd8](0x74fd8.c) | `gatt_client_deserialize_characteristic` | 功能未能确认；可见对 little\_endian\_read\_16、uuid\_has\_bluetooth\_prefix 的调用。 | 待确认 | — |
-| [0x7502c](0x7502c.c) | `gatt_client_deserialize_characteristic_descriptor` | 功能未能确认；可见对 little\_endian\_read\_16、uuid\_has\_bluetooth\_prefix 的调用。 | 待确认 | — |
-| [0x75064](0x75064.c) | `gatt_client_send_mtu_negotiation` | 功能未能确认；可见对 hci\_connection\_for\_handle 的调用。 | 待确认 | — |
-| [0x750a4](0x750a4.c) | `gatt_client_request_can_write_without_response_event` | 功能未能确认；可见对 hci\_connection\_for\_handle、lib\_gatt\_client\_send\_request 的调用。 | 待确认 | — |
-| [0x750f0](0x750f0.c) | `lib_le_central_init` | 功能未能确认；可见对 hci\_add\_event\_handler、linked\_list\_iterator\_init 的调用。 | 待确认 | — |
-| [0x75130](0x75130.c) | `transport_dump_raw` | 功能未能确认；可见对 hci\_get\_state、get\_global\_config 的调用。 | 待确认 | — |
-| [0x75580](0x75580.c) | `FUN_00075580` | 功能未能确认；可见对 get\_fifo\_instance、bw\_debug 的调用。 | 待确认 | — |
-| [0x755c8](0x755c8.c) | `FUN_000755c8` | 功能未能确认；检查函数指针 DAT\_00174dfc 是否为空。 | 待确认 | — |
-| [0x7580c](0x7580c.c) | `hci_get_h4_transport_instance` | 功能未能确认。 | 待确认 | — |
-| [0x75a00](0x75a00.c) | `FUN_00075a00` | 功能未能确认；可见对 Blueware\_Active\_Thread 的调用。 | 待确认 | — |
-| [0x75a3c](0x75a3c.c) | `FUN_00075a3c` | 功能未能确认；可见对 get\_fifo\_instance、bw\_debug 的调用。 | 待确认 | — |
-| [0x75a84](0x75a84.c) | `FUN_00075a84` | 功能未能确认；可见对 bw\_debug、libMessageCancel 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00075ae8） .text Thumb，入口 ldr r1, \[pc, #0x64\]。核对间接跳转目标及返回寄存器 |
-| [0x75afc](0x75afc.c) | `FUN_00075afc` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00076014） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0x76538](0x76538.c) | `FUN_00076538` | 功能未能确认；可见对 get\_bt\_nvm\_database、transport\_dump\_raw 的调用。 | 待确认 | — |
-| [0x76694](0x76694.c) | `FUN_00076694` | 功能未能确认；可见对 get\_fifo\_instance、bw\_debug 的调用。 | 待确认 | — |
-| [0x77258](0x77258.c) | `hci_get_h5_transport_instance` | 功能未能确认。 | 待确认 | — |
+| [0x74da8](0x74da8.c) | `gatt_client_write_long_characteristic_descriptor_using_descriptor_handle_with_offset` | 按句柄和偏移长写特征描述符：保存描述符句柄、偏移、长度和数据，置状态 0x2d 并驱动 Prepare Write 流程。 | 已确认（静态）、重点复核 | — |
+| [0x74e34](0x74e34.c) | `gatt_client_write_long_characteristic_descriptor_using_descriptor_handle` | 按描述符句柄长写特征描述符的包装：转调带偏移版本（默认偏移 0）。 | 已确认（静态）、重点复核 | — |
+| [0x74e48](0x74e48.c) | `gatt_client_write_long_characteristic_descriptor` | 长写特征描述符包装：取描述符结构偏移 +2 的句柄，转调共享实现 LAB\_00030750。 | 已确认（静态）、重点复核 | — |
+| [0x74e50](0x74e50.c) | `gatt_client_prepare_write` | 提交 ATT Prepare Write 请求参数：保存句柄、偏移、长度和数据指针，设置超时，置状态 0x31 并驱动写队列。 | 已确认（静态）、重点复核 | — |
+| [0x74edc](0x74edc.c) | `gatt_client_execute_write` | 发起 ATT Execute Write(0x18) 请求：设置回调并置状态 0x1d，由 GATT 状态机提交或取消挂起的长写队列。 | 已确认（静态）、重点复核 | — |
+| [0x74f3c](0x74f3c.c) | `gatt_client_cancel_write` | 发起 ATT Execute Write 取消流程：设置回调并置状态 0x1f，由 GATT 状态机取消待执行的长写队列。 | 已确认（静态）、重点复核 | — |
+| [0x74f9c](0x74f9c.c) | `gatt_client_deserialize_service` | 反序列化 GATT 服务发现结果：解析起止句柄和 UUID，将 128 位 UUID 反序并在带蓝牙基 UUID 前缀时抽取为 16 位短 UUID。 | 已确认（静态）、重点复核 | — |
+| [0x74fd8](0x74fd8.c) | `gatt_client_deserialize_characteristic` | 反序列化 GATT 特征发现结果：解析声明句柄、值句柄、属性字节和 128 位 UUID，并提取短 UUID。 | 已确认（静态）、重点复核 | — |
+| [0x7502c](0x7502c.c) | `gatt_client_deserialize_characteristic_descriptor` | 反序列化 GATT 描述符发现结果：解析描述符句柄和 UUID，并在带蓝牙基 UUID 时抽取短 UUID。 | 已确认（静态）、重点复核 | — |
+| [0x75064](0x75064.c) | `gatt_client_send_mtu_negotiation` | 在 GATT 客户端空闲且状态为 3 时复位状态，重新触发 FUN\_00072108 的 MTU 协商/请求流程。 | 已确认（静态）、重点复核 | — |
+| [0x750a4](0x750a4.c) | `gatt_client_request_can_write_without_response_event` | 登记无响应写的可发送回调，并在 L2CAP 发送窗口可用时请求通知；已有挂起请求时返回 0x6c。 | 已确认（静态）、重点复核 | — |
+| [0x750f0](0x750f0.c) | `lib_le_central_init` | 初始化 LE 中央侧 GATT 客户端：清零全局状态、设置默认 MTU/处理回调并注册 HCI 事件与连接发送钩子。 | 已确认（静态）、重点复核 | — |
+| [0x75130](0x75130.c) | `transport_dump_raw` | 将原始 HCI 数据包写入 btsnoop 抓包文件：按全局配置解析日志开关/路径，生成文件头并按时间戳写入记录。 | 已确认（静态）、重点复核 | — |
+| [0x75580](0x75580.c) | `FUN_00075580` | 向 H4 接收 FIFO 写入单字节，FIFO 满时记录 "h4 rx fifo overflow" 并复位接收队列。 | 已确认（静态）、重点复核 | — |
+| [0x755c8](0x755c8.c) | `FUN_000755c8` | H4 接收状态机：从接收 FIFO 取数据解析包类型/头部/长度，完成包后回调给上层并转储原始数据，处理波特率切换失败重启。 | 已确认（静态）、重点复核 | — |
+| [0x7580c](0x7580c.c) | `hci_get_h4_transport_instance` | 返回 H4 传输层操作接口/虚表指针。 | 已确认（静态）、重点复核 | — |
+| [0x75a00](0x75a00.c) | `FUN_00075a00` | H5 链路发送完成/回调处理：清除事件标志，激活上层线程，并在仍有挂起缓冲时发送 2 字节 0x60 通知。 | 已确认（静态）、重点复核 | — |
+| [0x75a3c](0x75a3c.c) | `FUN_00075a3c` | 向 H5 接收 FIFO 写入单字节，空间不足时记录 "h5 rx fifo overflow" 并清空 FIFO。 | 已确认（静态）、重点复核 | — |
+| [0x75a84](0x75a84.c) | `FUN_00075a84` | 复位 H5 链路状态：取消两个链路定时器，清理序列号、ACK/重传位图与状态字段，并调用传输层重置回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00075ae8） .text Thumb，入口 ldr r1, \[pc, #0x64\]。核对间接跳转目标及返回寄存器 |
+| [0x75afc](0x75afc.c) | `FUN_00075afc` | H5 链路控制帧发送/状态机：根据 SYNC/CONF/CONF\_RESP 帧与链路状态构造并发送控制报文，处理重传/确认。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00076014） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x76538](0x76538.c) | `FUN_00076538` | H5 发送入口：检查链路就绪并按包类型（1/2/3）映射 H5 帧类型，保存发送缓冲与长度、调用状态机发送，链路忙时返回 0x5b/0x5c。 | 已确认（静态）、重点复核 | — |
+| [0x76694](0x76694.c) | `FUN_00076694` | H5 接收/解帧状态机：从 FIFO 收取字节，执行 SLIP 反转义、长度/校验和/CRC 校验，处理 SYNC/CONF/LINK\_ACTIVE 及 ACK/序号，分发有效载荷。 | 已确认（静态）、重点复核 | — |
+| [0x77258](0x77258.c) | `hci_get_h5_transport_instance` | 返回 H5 传输层操作接口/虚表指针。 | 已确认（静态）、重点复核 | — |
 | [0x77264](0x77264.c) | `FUN_00077264` | 直接返回常量 0xffffffff。 | 已注释 | — |
-| [0x77274](0x77274.c) | `FUN_00077274` | 功能未能确认；可见对 btstack\_hid\_report\_id\_declared、btstack\_hid\_get\_report\_size\_for\_id 的调用。 | 待确认 | — |
-| [0x77314](0x77314.c) | `lib_hid_device_report_can_send` | 功能未能确认；可见对 l2cap\_can\_send\_packet\_now 的调用。 | 待确认 | — |
-| [0x77328](0x77328.c) | `lib_hid_device_request_can_send_now_event` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x77340](0x77340.c) | `lib_hid_device_send_interrupt_message` | 功能未能确认；可见对 l2cap\_send、l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x77364](0x77364.c) | `lib_hid_device_send_control_message` | 功能未能确认；可见对 l2cap\_send、l2cap\_request\_can\_send\_now\_event 的调用。 | 待确认 | — |
-| [0x7738c](0x7738c.c) | `lib_hid_device_connect` | 功能未能确认；可见对 l2cap\_max\_mtu、l2cap\_create\_channel 的调用。 | 待确认 | — |
-| [0x773e0](0x773e0.c) | `lib_hid_device_disconnect` | 功能未能确认；可见对 l2cap\_disconnect 的调用。 | 待确认 | — |
-| [0x77424](0x77424.c) | `FUN_00077424` | 功能未能确认；可见对 l2cap\_request\_can\_send\_now\_event、btstack\_hid\_report\_id\_declared 的调用。 | 待确认 | — |
-| [0x77c24](0x77c24.c) | `lib_hid_device_register_service` | 功能未能确认；可见对 l2cap\_register\_service、memcpy 的调用。 | 待确认 | — |
-| [0x77c68](0x77c68.c) | `lib_hid_device_unregister_service` | 功能未能确认；可见对 sdp\_decreate\_service、l2cap\_unregister\_service 的调用。 | 待确认 | — |
-| [0x77c84](0x77c84.c) | `lib_hid_device_init` | 功能未能确认。 | 待确认 | — |
-| [0x77cc0](0x77cc0.c) | `btstack_hid_parse_descriptor_item` | 功能未能确认；检查条件 param\_3 != 0。 | 待确认 | — |
-| [0x77d98](0x77d98.c) | `FUN_00077d98` | 功能未能确认；可见对 btstack\_hid\_parse\_descriptor\_item 的调用。 | 待确认 | — |
-| [0x77f98](0x77f98.c) | `btstack_hid_parser_init` | 功能未能确认；可见对 btstack\_hid\_parse\_descriptor\_item 的调用。 | 待确认 | — |
+| [0x77274](0x77274.c) | `FUN_00077274` | 校验 HID 报告 ID/长度是否匹配：根据描述符是否声明 Report ID、给定报告类型和缓冲，检查 ID 有效性和报告长度。 | 已确认（静态）、重点复核 | — |
+| [0x77314](0x77314.c) | `lib_hid_device_report_can_send` | 检查 HID 报告通道当前是否可发送数据：未连接时不动作，否则查询 L2CAP 发送窗口。 | 已确认（静态）、重点复核 | — |
+| [0x77328](0x77328.c) | `lib_hid_device_request_can_send_now_event` | 请求 HID 报告通道在 L2CAP 可发送时产生回调：设置待发送标志并注册 can-send-now 事件。 | 已确认（静态）、重点复核 | — |
+| [0x77340](0x77340.c) | `lib_hid_device_send_interrupt_message` | 通过 HID 中断通道发送报告：已连接时调用 l2cap\_send 发送报文并再次请求可发送事件，未连接返回 0x53。 | 已确认（静态）、重点复核 | — |
+| [0x77364](0x77364.c) | `lib_hid_device_send_control_message` | 通过 HID 控制通道发送报文：在控制通道句柄有效时调用 l2cap\_send，并按待发送标志请求 can-send-now 事件。 | 已确认（静态）、重点复核 | — |
+| [0x7738c](0x7738c.c) | `lib_hid_device_connect` | 建立 HID 设备连接：保存远端地址/参数，创建 PSM 0x11 的 L2CAP 控制通道并置连接状态为 1。 | 已确认（静态）、重点复核 | — |
+| [0x773e0](0x773e0.c) | `lib_hid_device_disconnect` | 断开 HID 设备：将状态置为断开并清除发送标志，分别关闭中断和控制 L2CAP 通道。 | 已确认（静态）、重点复核 | — |
+| [0x77424](0x77424.c) | `FUN_00077424` | HID L2CAP 通道事件处理器：处理通道打开/关闭/连接请求及输入报告，校验报告 ID/长度并上报 Blueware HID 连接/输入事件。 | 已确认（静态）、重点复核 | — |
+| [0x77c24](0x77c24.c) | `lib_hid_device_register_service` | 注册 HID 设备的 L2CAP 与 SDP 服务：注册 PSM 0x11/0x13，构造含服务名的 SDP 记录并提交。 | 已确认（静态）、重点复核 | — |
+| [0x77c68](0x77c68.c) | `lib_hid_device_unregister_service` | 注销 HID 服务：若传入了 SDP 服务句柄则删除 SDP 记录，并注销 L2CAP PSM 0x13 与 0x11。 | 已确认（静态）、重点复核 | — |
+| [0x77c84](0x77c84.c) | `lib_hid_device_init` | 初始化 HID 设备模块：清零状态/标志并保存配置回调、MTU 和通道信息，置为未连接状态。 | 已确认（静态）、重点复核 | — |
+| [0x77cc0](0x77cc0.c) | `btstack_hid_parse_descriptor_item` | 解析单条 HID 报告描述符项：解码大小/类型/标签字段和短项或长项数据，对无符号值做符号扩展并写回解析结果。 | 已确认（静态）、重点复核 | — |
+| [0x77d98](0x77d98.c) | `FUN_00077d98` | 预扫描 HID 报告描述符：逐项解析并累计 Report Size/Count 等字段，更新解析器上下文中的报告 ID/位宽/字段状态。 | 已确认（静态）、重点复核 | — |
+| [0x77f98](0x77f98.c) | `btstack_hid_parser_init` | 初始化 HID 解析器上下文：清零状态，保存描述符指针/长度、报告类型和 ID 等参数，并调用 FUN\_00077d98 预扫描。 | 已确认（静态）、重点复核 | — |
 | [0x77fcc](0x77fcc.c) | `btstack_hid_parser_has_more` | 返回表达式 \*(int \*)(param\_1 + 0x14) == 1 的值。 | 已注释 | — |
-| [0x77fdc](0x77fdc.c) | `btstack_hid_parser_get_field` | 功能未能确认；可见对 SUB168、VectorAdd 的调用。 | 待确认 | — |
-| [0x78338](0x78338.c) | `btstack_hid_get_report_size_for_id` | 功能未能确认；可见对 btstack\_hid\_parse\_descriptor\_item 的调用。 | 待确认 | — |
-| [0x78404](0x78404.c) | `btstack_hid_id_valid` | 功能未能确认；可见对 btstack\_hid\_parse\_descriptor\_item 的调用。 | 待确认 | — |
-| [0x78468](0x78468.c) | `btstack_hid_report_id_declared` | 功能未能确认；可见对 btstack\_hid\_parse\_descriptor\_item 的调用。 | 待确认 | — |
-| [0x784b0](0x784b0.c) | `FUN_000784b0` | 功能未能确认；可见对 little\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x785fc](0x785fc.c) | `csr_btchipset_test_mode` | 功能未能确认；可见对 hci\_can\_send\_command\_packet\_now、hci\_send\_bccmd\_packet 的调用。 | 待确认 | — |
-| [0x786d4](0x786d4.c) | `FUN_000786d4` | 功能未能确认；可见对 little\_endian\_read\_16、bw\_debug 的调用。 | 待确认 | — |
-| [0x7897c](0x7897c.c) | `csr_pskey_read` | 功能未能确认；可见对 btMalloc、hci\_send\_bccmd\_packet 的调用。 | 待确认 | — |
-| [0x789ec](0x789ec.c) | `csr_pskey_write` | 功能未能确认；可见对 btMalloc、hci\_send\_bccmd\_packet 的调用。 | 待确认 | — |
-| [0x78e50](0x78e50.c) | `hci_get_btchipset_csr_instance` | 功能未能确认。 | 待确认 | — |
-| [0x78e5c](0x78e5c.c) | `csr8x11_dsp_manager_run` | 功能未能确认；可见对 hci\_can\_send\_command\_packet\_now、little\_endian\_store\_16 的调用。 | 待确认 | — |
-| [0x79764](0x79764.c) | `csr8x11_dsp_manager_packet_handler` | 功能未能确认；检查函数指针 DAT\_00179c0c 是否为空。 | 待确认 | — |
-| [0x79c4c](0x79c4c.c) | `csr8x11_dsp_manager_stop` | 功能未能确认；可见对 libMessageCancel、csr8x11\_dsp\_manager\_run 的调用。 | 待确认 | — |
-| [0x79c80](0x79c80.c) | `csr8x11_dsp_manager_start` | 功能未能确认；可见对 libMessageCancel、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x79d04](0x79d04.c) | `FUN_00079d04` | 功能未能确认；可见对 csr8x11\_dsp\_manager\_start、libMessageSendLater 的调用。 | 待确认 | — |
-| [0x79ee8](0x79ee8.c) | `FUN_00079ee8` | 功能未能确认；可见对 bw\_debug、get\_global\_config 的调用。 | 待确认 | — |
-| [0x7a380](0x7a380.c) | `hci_get_btchipset_qca_instance` | 功能未能确认。 | 待确认 | — |
-| [0x7a38c](0x7a38c.c) | `FUN_0007a38c` | 功能未能确认；可见对 little\_endian\_read\_16、bw\_debug 的调用。 | 待确认 | — |
-| [0x7a40c](0x7a40c.c) | `FUN_0007a40c` | 功能未能确认；可见对 get\_global\_config、strtol 的调用。 | 待确认 | — |
+| [0x77fdc](0x77fdc.c) | `btstack_hid_parser_get_field` | 从 HID 解析器当前位置读取一个报告字段：推进描述符项、累计位偏移并返回字段位宽、报告 ID 和值，支持长字段/多字节数据。 | 已确认（静态）、重点复核 | — |
+| [0x78338](0x78338.c) | `btstack_hid_get_report_size_for_id` | 计算指定 Report ID 和报告类型对应的 HID 报告长度：扫描描述符中的 Report Size/Count 与 Report ID 项并汇总位数。 | 已确认（静态）、重点复核 | — |
+| [0x78404](0x78404.c) | `btstack_hid_id_valid` | 检查给定 Report ID 是否有效：在描述符中查找匹配的 Report ID 全局项；找到返回 1，未声明任何 ID 时返回 0/2 区分。 | 已确认（静态）、重点复核 | — |
+| [0x78468](0x78468.c) | `btstack_hid_report_id_declared` | 判断 HID 报告描述符是否声明了 Report ID 项。 | 已确认（静态）、重点复核 | — |
+| [0x784b0](0x784b0.c) | `FUN_000784b0` | 构造/填充一段 HID 报告描述符：按参数生成包含 0xfc 厂商前缀、长度、逻辑范围及 16 位数据表的描述符字节。 | 已确认（静态）、重点复核 | — |
+| [0x785fc](0x785fc.c) | `csr_btchipset_test_mode` | CSR 芯片测试模式控制：在 HCI 命令可发送时按模式号发送对应 BCCMD 测试/复位命令，0x40 启动、0x41 停止 DSP 管理器。 | 已确认（静态）、重点复核 | — |
+| [0x786d4](0x786d4.c) | `FUN_000786d4` | 处理 CSR BCCMD/PSKey 响应：解析返回码和长度，记录警告，更新 PSKey 结果并在完成时上报 BLUEWARE\_CSR\_PSKEY\_OPERATION\_RESULT\_IND\_STRUCT。 | 已确认（静态）、重点复核 | — |
+| [0x7897c](0x7897c.c) | `csr_pskey_read` | 发起 CSR PSKey 读取：分配并填充 key id/长度/零值缓冲，调用 BCCMD 0x7003 读命令并记录待处理 key id。 | 已确认（静态）、重点复核 | — |
+| [0x789ec](0x789ec.c) | `csr_pskey_write` | 发起 CSR PSKey 写入：分配并填充 key id/长度/数据，调用 BCCMD 0x7003 写命令并记录待处理 key id。 | 已确认（静态）、重点复核 | — |
+| [0x78e50](0x78e50.c) | `hci_get_btchipset_csr_instance` | 返回 CSR 芯片专用操作接口/虚表指针。 | 已确认（静态）、重点复核 | — |
+| [0x78e5c](0x78e5c.c) | `csr8x11_dsp_manager_run` | CSR8x11 DSP 管理器状态机：检查 HCI 可发送状态，按阶段发送 BCCMD 命令以装载/启动/停止 DSP 补丁并推进状态。 | 已确认（静态）、重点复核 | — |
+| [0x79764](0x79764.c) | `csr8x11_dsp_manager_packet_handler` | 处理 CSR DSP 管理器的 BCCMD 响应：校验包长/类型/序号，更新管理器状态，必要时回调上层并继续调用 csr8x11\_dsp\_manager\_run。 | 已确认（静态）、重点复核 | — |
+| [0x79c4c](0x79c4c.c) | `csr8x11_dsp_manager_stop` | 停止 CSR8x11 DSP 管理器：取消 0x79d05 定时器，若状态为 0x17 则转 0x18 并运行状态机，否则设置停止标志。 | 已确认（静态）、重点复核 | — |
+| [0x79c80](0x79c80.c) | `csr8x11_dsp_manager_start` | 启动 CSR8x11 DSP 管理器：保存 DSP 参数/补丁信息、读取配置标签并解析 hex 配置，必要时延迟 100ms 后运行状态机。 | 已确认（静态）、重点复核 | — |
+| [0x79d04](0x79d04.c) | `FUN_00079d04` | DSP 管理器定时重试处理：若尚未启动则用暂存的参数调用 csr8x11\_dsp\_manager\_start 并清空暂存，否则每 100ms 继续重试。 | 已确认（静态）、重点复核 | — |
+| [0x79ee8](0x79ee8.c) | `FUN_00079ee8` | 解析并装载 CSR DSP 补丁/配置：校验补丁头并记录版本/长度/TLV 信息，读取全局配置，遍历各段并保存补丁与配置数据。 | 已确认（静态）、重点复核 | — |
+| [0x7a380](0x7a380.c) | `hci_get_btchipset_qca_instance` | 返回 QCA 芯片专用操作接口/虚表指针。 | 已确认（静态）、重点复核 | — |
+| [0x7a38c](0x7a38c.c) | `FUN_0007a38c` | 校验 RTL 配置 TLV：核对总长度字段与参数长度，逐项打印 TAG/OFFSET/SIZE 并检查结束偏移一致性。 | 已确认（静态）、重点复核 | — |
+| [0x7a40c](0x7a40c.c) | `FUN_0007a40c` | 按全局配置设置 RTL 配置缓冲区的芯片类型与功能位：将配置数值映射为 0..5 写入结构，并按另一配置设置 bit2。 | 已确认（静态）、重点复核 | — |
 | [0x7a73c](0x7a73c.c) | `get_patch_entry` | 读取 patch\_entry。 | 已注释 | — |
-| [0x7a790](0x7a790.c) | `FUN_0007a790` | 功能未能确认；可见对 builtin\_strncpy、get\_bt\_nvm\_database 的调用。 | 待确认 | — |
-| [0x7ac80](0x7ac80.c) | `rtl_override_vendor_setting` | 功能未能确认；可见对 get\_global\_config、strcpy 的调用。 | 待确认 | — |
-| [0x7b0dc](0x7b0dc.c) | `hci_get_btchipset_rtl_instance` | 功能未能确认。 | 待确认 | — |
-| [0x7b0e8](0x7b0e8.c) | `FUN_0007b0e8` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x7b22c](0x7b22c.c) | `FUN_0007b22c` | 功能未能确认；可见对 libMessageCancel 的调用。 | 待确认 | — |
-| [0x7b304](0x7b304.c) | `FUN_0007b304` | 功能未能确认；可见对 libMessageSendLater 的调用。 | 待确认 | — |
+| [0x7a790](0x7a790.c) | `FUN_0007a790` | 解析并校验 RTL 蓝牙补丁/配置文件：检查签名、项目 ID、长度与 coexistence 扩展，提取 FW 版本/补丁条目并记录日志。 | 已确认（静态）、重点复核 | — |
+| [0x7ac80](0x7ac80.c) | `rtl_override_vendor_setting` | 生成/覆盖 RTL 厂商配置文件：读取当前配置和全局参数，拼接 UART、H5、日志与芯片选项并写入文件，同时校验配置。 | 已确认（静态）、重点复核 | — |
+| [0x7b0dc](0x7b0dc.c) | `hci_get_btchipset_rtl_instance` | 返回 RTL 芯片专用操作接口/虚表指针。 | 已确认（静态）、重点复核 | — |
+| [0x7b0e8](0x7b0e8.c) | `FUN_0007b0e8` | 发送 RTL 共存模块排空的一条事件：从链表头取节点并构造 0xfc19 厂商事件（带长度和数据），通过注册回调下发后释放节点/缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x7b22c](0x7b22c.c) | `FUN_0007b22c` | 递减 RTL 共存指定类型事务的引用计数：计数归零时清除位标志/取消定时器，并触发队列发送。 | 已确认（静态）、重点复核 | — |
+| [0x7b304](0x7b304.c) | `FUN_0007b304` | 登记 RTL 共存指定类型事务：递增引用计数并置位掩码，类型 2/3 启动 1000ms 定时器，并触发队列发送。 | 已确认（静态）、重点复核 | — |
 | [0x7b488](0x7b488.c) | `print_sbc_header` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x7b48c](0x7b48c.c) | `rtl_coex_hci_process_evt` | 功能未能确认；可见将 2 写入 piVar14 偏移 2 处的操作。 | 待确认 | — |
-| [0x7b960](0x7b960.c) | `l2_process_frame` | 功能未能确认；可见对 print\_sbc\_header 的调用。 | 待确认 | — |
-| [0x7beac](0x7beac.c) | `rtl_coex_hci_process_acl` | 功能未能确认；可见对 print\_sbc\_header 的调用。 | 待确认 | — |
-| [0x7bedc](0x7bedc.c) | `rtl_coex_hci_process_txacl` | 功能未能确认；可见对 print\_sbc\_header 的调用。 | 待确认 | — |
-| [0x7bf0c](0x7bf0c.c) | `coext_init` | 功能未能确认；可见对 libMessageSendLater 的调用。 | 待确认 | — |
-| [0x7bf50](0x7bf50.c) | `FUN_0007bf50` | 功能未能确认；可见对 func\_0xffd6ff5e、func\_0xffcebf62 的调用。 | 待确认 | — |
-| [0x7bf64](0x7bf64.c) | `coext_deinit` | 功能未能确认；可见对 libMessageCancel 的调用。 | 待确认 | — |
-| [0x7c3f8](0x7c3f8.c) | `FUN_0007c3f8` | 功能未能确认；可见对 read\_folder、bw\_debug 的调用。 | 待确认 | — |
-| [0x7cad2](0x7cad2.c) | `FUN_0007cad2` | 功能未能确认；检查函数指针 DAT\_000d80ac 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x0007cb1e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x7cb50](0x7cb50.c) | `FUN_0007cb50` | 功能未能确认；可见对 bw\_debug、memcpy 的调用。 | 待确认 | — |
+| [0x7b48c](0x7b48c.c) | `rtl_coex_hci_process_evt` | 处理 RTL 共存相关的 HCI 事件：读取事件码和连接句柄，匹配跟踪的流记录并更新 ACK/状态位，必要时释放节点并刷新队列。 | 已确认（静态）、重点复核 | — |
+| [0x7b960](0x7b960.c) | `l2_process_frame` | 处理 RTL 共存 L2CAP 帧：识别 SBC 帧头和方向，创建/查找流节点、登记事务并排队等待发送/完成。 | 已确认（静态）、重点复核 | — |
+| [0x7beac](0x7beac.c) | `rtl_coex_hci_process_acl` | 处理 RTL 共存接收方向 HCI ACL 包：解析 ACL 头和 L2CAP 负载，匹配流节点并登记/完成对应事务，随后释放临时缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x7bedc](0x7bedc.c) | `rtl_coex_hci_process_txacl` | 处理 RTL 共存发送方向 HCI ACL 包：解析 ACL 负载并更新对应流节点的事务状态，完成后释放临时缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x7bf0c](0x7bf0c.c) | `coext_init` | 初始化 RTL 共存扩展：建立空队列头、保存参数并启动两个 1000ms 周期定时器。 | 已确认（静态）、重点复核 | — |
+| [0x7bf50](0x7bf50.c) | `FUN_0007bf50` | RTL 共存周期定时器超时处理：释放队列中节点、重置队列头并取消定时器，清空共存启用状态。 | 已确认（静态）、重点复核 | — |
+| [0x7bf64](0x7bf64.c) | `coext_deinit` | 反初始化 RTL 共存扩展：释放队列中全部节点、取消两个定时器并清除启用标志。 | 已确认（静态）、重点复核 | — |
+| [0x7c3f8](0x7c3f8.c) | `FUN_0007c3f8` | 加载并初始化蓝牙厂商私有库：根据模块类型选择芯片/配置，读取固件配置和串口信息，dlopen 厂商库、解析 bt\_chipset\_vnd\_init 并创建初始化线程。 | 已确认（静态）、重点复核 | — |
+| [0x7cad2](0x7cad2.c) | `FUN_0007cad2` | 处理厂商库响应：校验响应操作码与状态机状态为 2 后，将长度和负载复制到全局缓冲并回调上层处理函数。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0007cb1e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x7cb50](0x7cb50.c) | `FUN_0007cb50` | 取回待发送的厂商库请求：状态为 1 且操作码非零时，把全局缓冲区的负载复制给调用方并将状态置为 2。 | 已确认（静态）、重点复核 | — |
 | [0x7cca0](0x7cca0.c) | `hci_get_btchipset_vnd_fd` | 返回全局数据 DAT\_000d8094。 | 已注释 | — |
 | [0x7ccac](0x7ccac.c) | `hci_get_btchipset_vnd_instance` | 返回表达式 &amp;DAT\_000d58e0 的值。 | 已注释 | — |
-| [0x7ccb8](0x7ccb8.c) | `OI_CODEC_SBC_Alloc` | 功能未能确认；可见对 \_\_aeabi\_uidiv 的调用。 | 待确认 | — |
-| [0x7cd30](0x7cd30.c) | `OI_SBC_MaxBitpool` | 功能未能确认。 | 待确认 | — |
-| [0x7cd4c](0x7cd4c.c) | `internal_CalculateFramelen` | 功能未能确认。 | 待确认 | — |
-| [0x7cd8c](0x7cd8c.c) | `internal_CalculateBitrate` | 功能未能确认；可见对 internal\_CalculateFramelen、\_\_aeabi\_uidiv 的调用。 | 待确认 | — |
-| [0x7cdac](0x7cdac.c) | `OI_SBC_CalculateFrameAndHeaderlen` | 功能未能确认；可见对 internal\_CalculateFramelen 的调用。 | 待确认 | — |
-| [0x7cdd0](0x7cdd0.c) | `computeBitneed` | 功能未能确认；检查条件 param\_3 == 0。 | 待确认 | — |
-| [0x7ced0](0x7ced0.c) | `adjustToFitBitpool` | 功能未能确认；可见对 SUB168、VectorTableLookup 的调用。 | 待确认 | — |
-| [0x7d0d0](0x7d0d0.c) | `allocAdjustedBits` | 功能未能确认；检查条件 param\_2 &lt; 0x10。 | 待确认 | — |
-| [0x7d108](0x7d108.c) | `allocExcessBits` | 功能未能确认；检查条件 \*param\_1 &lt; 0x10。 | 待确认 | — |
-| [0x7d11c](0x7d11c.c) | `oneChannelBitAllocation` | 功能未能确认；可见对 adjustToFitBitpool、allocAdjustedBits 的调用。 | 待确认 | — |
-| [0x7d224](0x7d224.c) | `monoBitAllocation` | 功能未能确认；可见对 computeBitneed、oneChannelBitAllocation 的调用。 | 待确认 | — |
-| [0x7d344](0x7d344.c) | `OI_SBC_ComputeBitAllocation` | 功能未能确认；可见对 computeBitneed、oneChannelBitAllocation 的调用。 | 待确认 | — |
+| [0x7ccb8](0x7ccb8.c) | `OI_CODEC_SBC_Alloc` | 分配并校验 SBC 编解码器工作缓冲区：验证声道/子带配置，按 8 子带与位池计算 PCM/合成缓冲偏移并写入上下文。 | 已确认（静态）、重点复核 | — |
+| [0x7cd30](0x7cd30.c) | `OI_SBC_MaxBitpool` | 计算 SBC 帧允许的最大 bitpool：根据声道数返回 blocks\*16（单声道）或 blocks\*32（双声道），非法时返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x7cd4c](0x7cd4c.c) | `internal_CalculateFramelen` | 计算 SBC 帧总长度：根据声道模式、blocks、subbands、bitpool 计算净荷位数并加 4 字节头后向上取整。 | 已确认（静态）、重点复核 | — |
+| [0x7cd8c](0x7cd8c.c) | `internal_CalculateBitrate` | 计算 SBC 流比特率：由帧长、采样率与声道/块参数调用 \_\_aeabi\_uidiv 得到结果，伪代码未显示返回值写回。 | 已确认（静态）、重点复核 | — |
+| [0x7cdac](0x7cdac.c) | `OI_SBC_CalculateFrameAndHeaderlen` | 计算 SBC 帧的头部/辅助长度并调用 internal\_CalculateFramelen 获知完整帧长。 | 已确认（静态）、重点复核 | — |
+| [0x7cdd0](0x7cdd0.c) | `computeBitneed` | 计算 SBC 各子带的 bitneed：按 scale factor、频率/声道表生成位需求数组，累计总 bitneed 并更新最大 bitneed。 | 已确认（静态）、重点复核 | — |
+| [0x7ced0](0x7ced0.c) | `adjustToFitBitpool` | 调整 SBC bitneed 以适配 bitpool：按优先级削减/重分配各子带位数，使总分配不超过 bitpool 并返回剩余位数。 | 已确认（静态）、重点复核 | — |
+| [0x7d0d0](0x7d0d0.c) | `allocAdjustedBits` | 在 SBC 子带位分配中截断单子带位数到 16：若需求小于 16 则按剩余 bitpool 增加 1，否则记为 0，返回剩余位数。 | 已确认（静态）、重点复核 | — |
+| [0x7d108](0x7d108.c) | `allocExcessBits` | 分配 SBC 剩余 bitpool 位：若当前子带位数小于 16，则加 1 并减少 1 位剩余预算。 | 已确认（静态）、重点复核 | — |
+| [0x7d11c](0x7d11c.c) | `oneChannelBitAllocation` | 执行单声道 SBC 子带位分配：先按 bitpool 调整位需求，再逐子带调用 allocAdjustedBits，最后把剩余位用 allocExcessBits 分配。 | 已确认（静态）、重点复核 | — |
+| [0x7d224](0x7d224.c) | `monoBitAllocation` | 执行 SBC 单声道位分配：计算 bitneed 后调用 oneChannelBitAllocation 分配各子带位数。 | 已确认（静态）、重点复核 | — |
+| [0x7d344](0x7d344.c) | `OI_SBC_ComputeBitAllocation` | SBC 位分配总入口：按声道模式（单声道/双声道/联合立体声）计算 bitneed 并进行逐声道分配与剩位分配。 | 已确认（静态）、重点复核 | — |
 | [0x7d354](0x7d354.c) | `OI_CODEC_SBC_CalculateBitrate` | 将调用转交给 internal\_CalculateBitrate，不传入参数。 | 已注释 | — |
-| [0x7d358](0x7d358.c) | `OI_CODEC_SBC_CalculateBitpool` | 功能未能确认；可见对 \_\_aeabi\_uidiv 的调用。 | 待确认 | — |
-| [0x7d390](0x7d390.c) | `OI_CODEC_SBC_CalculatePcmBytes` | 功能未能确认。 | 待确认 | — |
+| [0x7d358](0x7d358.c) | `OI_CODEC_SBC_CalculateBitpool` | 由帧长反推 SBC bitpool：从给定帧长度减去头部和 scale factor 字节数，按子带/块数除以声道相关因子。 | 已确认（静态）、重点复核 | — |
+| [0x7d390](0x7d390.c) | `OI_CODEC_SBC_CalculatePcmBytes` | 根据声道数、子带数、blocks 计算一帧 SBC 解码后 PCM 字节数（16 位样本×2）。 | 已确认（静态）、重点复核 | — |
 | [0x7d3a8](0x7d3a8.c) | `OI_CODEC_SBC_CalculateFramelen` | 将调用转交给 internal\_CalculateFramelen，不传入参数。 | 已注释 | — |
-| [0x7d3ac](0x7d3ac.c) | `OI_BITSTREAM_ReadInit` | 功能未能确认；可见将 8 写入 param\_1 偏移 8 处的操作。 | 待确认 | — |
-| [0x7d3cc](0x7d3cc.c) | `OI_BITSTREAM_ReadUINT` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x7d404](0x7d404.c) | `OI_BITSTREAM_ReadUINT4Aligned` | 功能未能确认；可见将 0xc 写入 param\_1 偏移 8 处的操作。 | 待确认 | — |
-| [0x7d438](0x7d438.c) | `OI_BITSTREAM_ReadUINT8Aligned` | 功能未能确认。 | 待确认 | — |
-| [0x7d450](0x7d450.c) | `internal_DecoderReset` | 功能未能确认；可见对 OI\_CODEC\_SBC\_Alloc、OI\_SBC\_ExpandFrameFields 的调用。 | 待确认 | — |
-| [0x7d4b0](0x7d4b0.c) | `OI_SBC_ReadHeader_mSBC` | 功能未能确认；可见将 16000 写入 param\_1 偏移 4 处的操作。 | 待确认 | — |
-| [0x7d4e8](0x7d4e8.c) | `OI_SBC_ReadHeader` | 功能未能确认。 | 待确认 | — |
-| [0x7d568](0x7d568.c) | `OI_SBC_ReadScalefactors` | 功能未能确认；可见对 OI\_BITSTREAM\_ReadInit、OI\_BITSTREAM\_ReadUINT4Aligned 的调用。 | 待确认 | — |
-| [0x7d79c](0x7d79c.c) | `OI_SBC_ReadSamples` | 功能未能确认；可见对 OI\_SBC\_Dequant 的调用。 | 待确认 | — |
-| [0x7da70](0x7da70.c) | `OI_CODEC_SBC_DecoderReset` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x7da80](0x7da80.c) | `OI_CODEC_mSBC_DecoderReset` | 功能未能确认；可见对 OI\_CODEC\_SBC\_DecoderReset 的调用。 | 待确认 | — |
-| [0x7da9c](0x7da9c.c) | `OI_CODEC_SBC_SkipFrame` | 功能未能确认；可见对 OI\_SBC\_ReadHeader、OI\_SBC\_CalculateFrameAndHeaderlen 的调用。 | 待确认 | — |
-| [0x7db4c](0x7db4c.c) | `OI_CODEC_SBC_FrameCount` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
-| [0x7dbdc](0x7dbdc.c) | `OI_SBC_ReadSamplesJoint` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x000be4de） .text Thumb，入口 ldrb r2, \[r0, #9\]。核对非连续块和共享尾段 |
-| [0x7dbf0](0x7dbf0.c) | `internal_DecodeRaw` | 功能未能确认；可见对 OI\_CODEC\_SBC\_CalculateFramelen、OI\_SBC\_ReadScalefactors 的调用。 | 待确认 | — |
-| [0x7dd38](0x7dd38.c) | `OI_CODEC_SBC_DecodeFrame` | 功能未能确认；可见对 OI\_SBC\_ReadHeader、OI\_SBC\_ReadHeader\_mSBC 的调用。 | 待确认 | — |
-| [0x7df00](0x7df00.c) | `lib_sbc_decode_frame` | 功能未能确认；可见对 OI\_CODEC\_SBC\_DecodeFrame 的调用。 | 待确认 | — |
-| [0x7df34](0x7df34.c) | `lib_sbc_decoder_finish` | 功能未能确认；可见对 btFree 的调用。 | 待确认 | — |
-| [0x7df74](0x7df74.c) | `lib_sbc_decoder_init` | 功能未能确认；可见对 lib\_sbc\_decoder\_finish、btMalloc 的调用。 | 待确认 | — |
-| [0x7dff0](0x7dff0.c) | `OI_SBC_Dequant` | 功能未能确认；检查条件 param\_3 &lt; 2。 | 待确认 | — |
-| [0x7e02c](0x7e02c.c) | `OI_SBC_CalculateChecksum_mSBC` | 功能未能确认。 | 待确认 | — |
-| [0x7e0f4](0x7e0f4.c) | `OI_SBC_CalculateChecksum` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x7e190](0x7e190.c) | `OI_SBC_ExpandFrameFields` | 功能未能确认。 | 待确认 | — |
-| [0x7e1c4](0x7e1c4.c) | `shift_buffer` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x7e1e0](0x7e1e0.c) | `SynthWindow80_generated` | 功能未能确认。 | 待确认 | — |
-| [0x7e83c](0x7e83c.c) | `default_mul_32s_32s_hi` | 功能未能确认。 | 待确认 | — |
-| [0x7e868](0x7e868.c) | `dct2_8` | 功能未能确认；可见对 default\_mul\_32s\_32s\_hi 的调用。 | 待确认 | — |
-| [0x7e998](0x7e998.c) | `OI_SBC_SynthFrame_80` | 功能未能确认；可见对 shift\_buffer、dct2\_8 的调用。 | 待确认 | — |
-| [0x7ea74](0x7ea74.c) | `default_mul_16s_32s_hi` | 功能未能确认。 | 待确认 | — |
-| [0x7ea88](0x7ea88.c) | `OI_SBC_SynthFrame` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 间接跳转按调用表示 .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
-| [0x7eab8](0x7eab8.c) | `SynthWindow40_int32_int32_symmetry_with_sum` | 功能未能确认。 | 待确认 | — |
-| [0x7ecac](0x7ecac.c) | `cosineModulateSynth4` | 功能未能确认；可见对 default\_mul\_16s\_32s\_hi 的调用。 | 待确认 | — |
-| [0x7ed44](0x7ed44.c) | `OI_SBC_SynthFrame_4SB` | 功能未能确认；可见对 shift\_buffer、cosineModulateSynth4 的调用。 | 待确认 | — |
-| [0x7ee20](0x7ee20.c) | `WebRtcAec_Free` | 功能未能确认；可见对 WebRtc\_FreeBuffer、WebRtcAec\_FreeAec 的调用。 | 待确认 | — |
-| [0x7ee48](0x7ee48.c) | `WebRtcAec_Create` | 功能未能确认；可见对 WebRtcAec\_CreateAec、WebRtcAec\_CreateResampler 的调用。 | 待确认 | — |
-| [0x7eea8](0x7eea8.c) | `WebRtcAec_BufferFarend` | 功能未能确认；可见对 WebRtcAec\_ResampleLinear、WebRtcAec\_system\_delay 的调用。 | 待确认 | — |
-| [0x7f080](0x7f080.c) | `WebRtcAec_Process` | 功能未能确认；可见对 WebRtcAec\_delay\_correction\_enabled、memcpy 的调用。 | 待确认 | — |
-| [0x7f760](0x7f760.c) | `WebRtcAec_set_config` | 功能未能确认；可见对 WebRtcAec\_SetConfigCore 的调用。 | 待确认 | — |
-| [0x7f7c4](0x7f7c4.c) | `WebRtcAec_Init` | 功能未能确认；可见对 WebRtcAec\_InitAec、WebRtcAec\_InitResampler 的调用。 | 待确认 | — |
-| [0x7f8fc](0x7f8fc.c) | `WebRtcAec_get_echo_status` | 功能未能确认；可见对 WebRtcAec\_echo\_state 的调用。 | 待确认 | — |
-| [0x7f934](0x7f934.c) | `WebRtcAec_GetMetrics` | 功能未能确认；可见对 WebRtcAec\_GetEchoStats 的调用。 | 待确认 | — |
-| [0x7fb20](0x7fb20.c) | `WebRtcAec_GetDelayMetrics` | 功能未能确认；可见对 WebRtcAec\_GetDelayMetricsCore 的调用。 | 待确认 | — |
+| [0x7d3ac](0x7d3ac.c) | `OI_BITSTREAM_ReadInit` | 初始化 SBC 位流读取器：跳过 3 字节头同步字，缓存前 3 字节到位缓冲，并设置当前位偏移为 8。 | 已确认（静态）、重点复核 | — |
+| [0x7d3cc](0x7d3cc.c) | `OI_BITSTREAM_ReadUINT` | 从 SBC 位流读取指定数量的位：支持跨字节补充，按当前位偏移移位并返回大端位域值。 | 已确认（静态）、重点复核 | — |
+| [0x7d404](0x7d404.c) | `OI_BITSTREAM_ReadUINT4Aligned` | 从 SBC 位流读取 4 位对齐字段：位偏移为 8 时走快速路径，否则补读 1 字节并提取 4 位。 | 已确认（静态）、重点复核 | — |
+| [0x7d438](0x7d438.c) | `OI_BITSTREAM_ReadUINT8Aligned` | 从 SBC 位流读取 8 位对齐字段：从当前字节指针取一字节并更新位缓冲，返回上一字节保留下来的 8 位。 | 已确认（静态）、重点复核 | — |
+| [0x7d450](0x7d450.c) | `internal_DecoderReset` | 重置 SBC 解码器上下文：清零 0x58 结构、按声道/子带分配缓冲、展开帧参数并初始化位流状态。 | 已确认（静态）、重点复核 | — |
+| [0x7d4b0](0x7d4b0.c) | `OI_SBC_ReadHeader_mSBC` | 解析 mSBC 固定帧头：设置 16kHz 单声道、8 子带/15 blocks 等字段，并写入帧序号和 bitpool。 | 已确认（静态）、重点复核 | — |
+| [0x7d4e8](0x7d4e8.c) | `OI_SBC_ReadHeader` | 解析标准 SBC 4 字节帧头：解码采样率、块数、声道模式、分配方式和子带数，缓存头部并写入帧长度/bitpool。 | 已确认（静态）、重点复核 | — |
+| [0x7d568](0x7d568.c) | `OI_SBC_ReadScalefactors` | 读取 SBC 帧的 scale factor：按声道模式、联合立体声和 blocks×subbands 从位流读取 4/2/1 位缩放因子并存入上下文。 | 已确认（静态）、重点复核 | — |
+| [0x7d79c](0x7d79c.c) | `OI_SBC_ReadSamples` | 读取并反量化 SBC 帧的频域样本：按 blocks、声道、子带和 bit allocation 从位流提取码字并调用 OI\_SBC\_Dequant。 | 已确认（静态）、重点复核 | — |
+| [0x7da70](0x7da70.c) | `OI_CODEC_SBC_DecoderReset` | SBC 解码器重置接口包装：伪代码只保留对共享实现 LAB\_0002e990 的间接尾调用，参数列表未恢复，需要结合调用方确认签名。 | 已确认（静态）、重点复核 | — |
+| [0x7da80](0x7da80.c) | `OI_CODEC_mSBC_DecoderReset` | 重置 mSBC 解码器：调用 SBC 解码器重置后将上下文 +0x16 置 1 以标记 mSBC 模式。 | 已确认（静态）、重点复核 | — |
+| [0x7da9c](0x7da9c.c) | `OI_CODEC_SBC_SkipFrame` | 跳过输入缓冲中的一个 SBC/mSBC 帧：搜索同步字节、解析头部与帧长、校验校验和并推进指针/剩余长度。 | 已确认（静态）、重点复核 | — |
+| [0x7db4c](0x7db4c.c) | `OI_CODEC_SBC_FrameCount` | 统计缓冲中完整 SBC 帧数：按同步字节和帧头计算每帧长度并逐帧前进。 | 已确认（静态）、重点复核 | — |
+| [0x7dbdc](0x7dbdc.c) | `OI_SBC_ReadSamplesJoint` | 联合立体声 SBC 样本读取：按 bits/scale factors 对 mid/side 通道码字做反量化并恢复左右声道频域样本。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000be4de） .text Thumb，入口 ldrb r2, \[r0, #9\]。核对非连续块和共享尾段 |
+| [0x7dbf0](0x7dbf0.c) | `internal_DecodeRaw` | 内部 SBC 原始帧解码：从位流读取 scale factor、计算位分配、读取（联合）立体声样本并执行合成，输出 PCM 并更新输入指针/长度。 | 已确认（静态）、重点复核 | — |
+| [0x7dd38](0x7dd38.c) | `OI_CODEC_SBC_DecodeFrame` | SBC 解码一帧：定位同步字节、解析标准/mSBC 头、校验 CRC、读取 scale factor/位分配/样本并合成为 PCM，处理多帧与错误码。 | 已确认（静态）、重点复核 | — |
+| [0x7df00](0x7df00.c) | `lib_sbc_decode_frame` | SBC 解码帧接口：解码器已初始化时把输入/输出缓冲交给 OI\_CODEC\_SBC\_DecodeFrame 并返回其状态。 | 已确认（静态）、重点复核 | — |
+| [0x7df34](0x7df34.c) | `lib_sbc_decoder_finish` | 释放 SBC 解码器资源：释放解码上下文和工作缓冲，清零初始化状态与指针。 | 已确认（静态）、重点复核 | — |
+| [0x7df74](0x7df74.c) | `lib_sbc_decoder_init` | 初始化 SBC 解码器：释放旧实例，分配 0x760 工作缓冲和 0x58 上下文，按双声道/8 子带参数重置并标记已初始化。 | 已确认（静态）、重点复核 | — |
+| [0x7dff0](0x7dff0.c) | `OI_SBC_Dequant` | 反量化单个 SBC 码字：按分配位数从 dequant 表取值，结合 scale factor 移位并四舍五入得到频域样本。 | 已确认（静态）、重点复核 | — |
+| [0x7e02c](0x7e02c.c) | `OI_SBC_CalculateChecksum_mSBC` | 计算 mSBC 帧的 CRC：按查找表 DAT\_000be0a0 对头部扩展字段及帧内指定字节做逐字节 CRC 更新。 | 已确认（静态）、重点复核 | — |
+| [0x7e0f4](0x7e0f4.c) | `OI_SBC_CalculateChecksum` | 计算标准 SBC 帧 CRC：从帧偏移 1 开始对帧头/scale factor 区域逐字节查表计算 CRC-8，跳过部分特殊位置。 | 已确认（静态）、重点复核 | — |
+| [0x7e190](0x7e190.c) | `OI_SBC_ExpandFrameFields` | 展开 SBC 帧头字段：通过查找表把压缩的采样率/块数/声道/子带编码展开为实际数值。 | 已确认（静态）、重点复核 | — |
+| [0x7e1c4](0x7e1c4.c) | `shift_buffer` | 按 16 位样本平移 PCM 历史缓冲：将 param\_2 起始的 param\_3 个样本复制到 param\_1 并向前移动，按 8 字节块倒序复制。 | 已确认（静态）、重点复核 | — |
+| [0x7e1e0](0x7e1e0.c) | `SynthWindow80_generated` | 计算 80 点 SBC 合成窗的一个输出样本：对 9 个历史频域系数做加权求和、舍入并饱和到 int16。 | 已确认（静态）、重点复核 | — |
+| [0x7e83c](0x7e83c.c) | `default_mul_32s_32s_hi` | 实现 32×32 有符号乘法的高 32 位结果：拆分高低 16 位进行部分积计算。 | 已确认（静态）、重点复核 | — |
+| [0x7e868](0x7e868.c) | `dct2_8` | 执行 8 点子带 DCT：对 8 个输入频域样本做蝶形变换，使用高 32 位乘法常量并舍入为 int16 输出。 | 已确认（静态）、重点复核 | — |
+| [0x7e998](0x7e998.c) | `OI_SBC_SynthFrame_80` | 8 子带 SBC 合成：按块遍历，移位历史缓冲、执行 8 点 DCT 和 80 点合成窗，输出 PCM 样本。 | 已确认（静态）、重点复核 | — |
+| [0x7ea74](0x7ea74.c) | `default_mul_16s_32s_hi` | 实现 16×32 有符号乘法的高 32 位结果：按高低 16 位分解部分积并返回。 | 已确认（静态）、重点复核 | — |
+| [0x7ea88](0x7ea88.c) | `OI_SBC_SynthFrame` | SBC 合成分发入口：根据子带数（4/8）和声道模式选择对应合成函数跳转。 | 已确认（静态）、重点复核 | unresolved 间接跳转按调用表示 .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0x7eab8](0x7eab8.c) | `SynthWindow40_int32_int32_symmetry_with_sum` | 计算 40 点 SBC 合成窗的两个对称输出样本：对参数 2 指向的历史系数做加权求和、舍入和饱和。 | 已确认（静态）、重点复核 | — |
+| [0x7ecac](0x7ecac.c) | `cosineModulateSynth4` | 执行 4 子带余弦调制：对 4 个输入样本做蝶形和常数乘法，生成 8 点输出。 | 已确认（静态）、重点复核 | — |
+| [0x7ed44](0x7ed44.c) | `OI_SBC_SynthFrame_4SB` | 4 子带 SBC 合成：按块移位历史缓冲、执行余弦调制与 40 点合成窗，输出 PCM 样本。 | 已确认（静态）、重点复核 | — |
+| [0x7ee20](0x7ee20.c) | `WebRtcAec_Free` | 释放 WebRTC AEC 实例：校验指针后依次释放远端环形缓冲、AEC 核心、重采样器和主结构。 | 已确认（静态）、重点复核 | — |
+| [0x7ee48](0x7ee48.c) | `WebRtcAec_Create` | 创建 WebRTC AEC 实例：分配 0x68 字节主结构并初始化 AEC 核心、重采样器及 0x1c0×4 远端环形缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x7eea8](0x7eea8.c) | `WebRtcAec_BufferFarend` | 缓存远端参考音频：校验输入后按采样率线性重采样并写入环形缓冲，再按 0x40 点分块送入远端谱处理。 | 已确认（静态）、重点复核 | — |
+| [0x7f080](0x7f080.c) | `WebRtcAec_Process` | 执行 AEC 一帧处理：处理延迟校正与重采样，调度远端/近端帧处理并把残余回声结果写回输出。 | 已确认（静态）、重点复核 | — |
+| [0x7f760](0x7f760.c) | `WebRtcAec_set_config` | 设置 AEC 运行参数：校验实例状态及模式/延迟校正/非线性处理参数范围后写入配置核心。 | 已确认（静态）、重点复核 | — |
+| [0x7f7c4](0x7f7c4.c) | `WebRtcAec_Init` | 初始化 AEC 实例：校验采样率与频率并初始化 AEC 核心、重采样器、环形缓冲及配置。 | 已确认（静态）、重点复核 | — |
+| [0x7f8fc](0x7f8fc.c) | `WebRtcAec_get_echo_status` | 读取 AEC 残留回声状态：实例就绪时查询核心回声状态并写入输出指针。 | 已确认（静态）、重点复核 | — |
+| [0x7f934](0x7f934.c) | `WebRtcAec_GetMetrics` | 获取 AEC 统计指标：从核心回声统计结果换算并填充 ERL/ERLE/非线性处理等指标结构。 | 已确认（静态）、重点复核 | — |
+| [0x7fb20](0x7fb20.c) | `WebRtcAec_GetDelayMetrics` | 获取 AEC 延迟指标：校验输出指针和实例状态后调用核心计算延迟中位数与标准差。 | 已确认（静态）、重点复核 | — |
 | [0x7fb5c](0x7fb5c.c) | `WebRtcAec_get_error_code` | 读取并返回 param\_1 偏移 0x5c 处的字段。 | 已注释 | — |
-| [0x7fb60](0x7fb60.c) | `WebRtcAec_aec_core` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
+| [0x7fb60](0x7fb60.c) | `WebRtcAec_aec_core` | 返回 AEC 实例内部 AEC 核心指针供上层直接访问。 | 已确认（静态）、重点复核 | — |
 | [0x7fb68](0x7fb68.c) | `WebRtcAec_CreateResampler` | 调用 malloc 分配堆内存。 | 已注释 | — |
 | [0x7fb80](0x7fb80.c) | `WebRtcAec_InitResampler` | 调用 memset 按字节填充内存。 | 已注释 | — |
 | [0x7fbb8](0x7fbb8.c) | `WebRtcAec_FreeResampler` | 调用 free 释放堆内存。 | 已注释 | — |
-| [0x7fbc4](0x7fbc4.c) | `WebRtcAec_ResampleLinear` | 功能未能确认；可见对 \_\_assert\_fail、memcpy 的调用。 | 待确认 | — |
-| [0x7fd88](0x7fd88.c) | `WebRtcAec_GetSkew` | 功能未能确认；可见对 VectorSignedToFloat、NAN 的调用。 | 待确认 | — |
-| [0x7ff78](0x7ff78.c) | `FUN_0007ff78` | 功能未能确认；可见调用方 aec\_rdft\_forward\_128。 | 待确认 | — |
-| [0x80f68](0x80f68.c) | `aec_rdft_forward_128` | 功能未能确认；函数体调用了 FUN\_0007ff78。 | 待确认 | — |
-| [0x81048](0x81048.c) | `aec_rdft_inverse_128` | 功能未能确认；函数体调用了 FUN\_0007ff78。 | 待确认 | — |
-| [0x81138](0x81138.c) | `aec_rdft_init` | 功能未能确认；可见对 VectorTranspose 的调用。 | 待确认 | — |
-| [0x817a0](0x817a0.c) | `FUN_000817a0` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x8186c](0x8186c.c) | `FUN_0008186c` | 功能未能确认；可见对 powf 的调用。 | 待确认 | — |
-| [0x818f8](0x818f8.c) | `FUN_000818f8` | 功能未能确认；可见对 aec\_rdft\_inverse\_128、aec\_rdft\_forward\_128 的调用。 | 待确认 | — |
-| [0x81b60](0x81b60.c) | `FUN_00081b60` | 功能未能确认；可见对 WebRtc\_ReadBuffer、VectorCopyLong 的调用。 | 待确认 | — |
-| [0x83ee4](0x83ee4.c) | `WebRtcAec_FreeAec` | 功能未能确认；可见对 WebRtc\_FreeBuffer、WebRtc\_FreeDelayEstimator 的调用。 | 待确认 | — |
-| [0x83f3c](0x83f3c.c) | `WebRtcAec_CreateAec` | 功能未能确认；可见对 WebRtc\_CreateBuffer、WebRtc\_CreateDelayEstimatorFarend 的调用。 | 待确认 | — |
-| [0x83fd8](0x83fd8.c) | `WebRtcAec_InitAec` | 功能未能确认；可见对 WebRtc\_InitBuffer、WebRtc\_InitDelayEstimatorFarend 的调用。 | 待确认 | — |
-| [0x84608](0x84608.c) | `WebRtcAec_MoveFarReadPtr` | 功能未能确认；可见对 WebRtc\_MoveReadPtr 的调用。 | 待确认 | — |
-| [0x84638](0x84638.c) | `WebRtcAec_BufferFarendPartition` | 功能未能确认；可见对 WebRtc\_available\_write、WebRtcAec\_MoveFarReadPtr 的调用。 | 待确认 | — |
-| [0x84a78](0x84a78.c) | `WebRtcAec_ProcessFrame` | 功能未能确认；可见对 WebRtc\_WriteBuffer、WebRtcAec\_MoveFarReadPtr 的调用。 | 待确认 | — |
-| [0x84b64](0x84b64.c) | `WebRtcAec_GetDelayMetricsCore` | 功能未能确认；可见对 \_\_assert\_fail、VectorAdd 的调用。 | 待确认 | — |
+| [0x7fbc4](0x7fbc4.c) | `WebRtcAec_ResampleLinear` | 对 AEC 远端信号做线性插值重采样：按相位对输入样本加权生成输出，并维护历史样本与相位累加值。 | 已确认（静态）、重点复核 | — |
+| [0x7fd88](0x7fd88.c) | `WebRtcAec_GetSkew` | 估计 AEC 时钟偏移：根据延迟估计历史统计计算 skew 并更新快速/慢速缓冲状态。 | 已确认（静态）、重点复核 | — |
+| [0x7ff78](0x7ff78.c) | `FUN_0007ff78` | 实现 128 点 RDFT 的位反转置换：按固定索引表交换输入浮点样本的位置。 | 已确认（静态）、重点复核 | — |
+| [0x80f68](0x80f68.c) | `aec_rdft_forward_128` | 对 128 点浮点实数序列执行正向 RDFT：先位反转，再执行一阶和分组蝶形及正弦后处理。 | 已确认（静态）、重点复核 | — |
+| [0x81048](0x81048.c) | `aec_rdft_inverse_128` | 对 128 点浮点实数谱执行逆向 RDFT：执行反向旋转因子处理、位反转和分组蝶形合成。 | 已确认（静态）、重点复核 | — |
+| [0x81138](0x81138.c) | `aec_rdft_init` | 初始化 128 点实数 DFT 的旋转因子与数学常量表。 | 已确认（静态）、重点复核 | — |
+| [0x817a0](0x817a0.c) | `FUN_000817a0` | 累计 AEC 谱能量统计：按帧计算平均谱功率并每 5 帧跟踪峰值、每 50 帧更新平滑最小值与过载指标。 | 已确认（静态）、重点复核 | — |
+| [0x8186c](0x8186c.c) | `FUN_0008186c` | 根据谱幅度计算 AEC 非线性过载抑制增益：逐频点平滑幅度并查表求幂、更新前后谱增益。 | 已确认（静态）、重点复核 | — |
+| [0x818f8](0x818f8.c) | `FUN_000818f8` | 执行 AEC 自适应滤波器更新：在频域与误差谱相乘、逆变换截尾缩放后再正变换，将结果累加到滤波器系数。 | 已确认（静态）、重点复核 | — |
+| [0x81b60](0x81b60.c) | `FUN_00081b60` | 执行 AEC 单帧核心处理：从环形缓冲取近端/远端谱，完成延迟估计、回声谱分析、非线性抑制与输出回写。 | 已确认（静态）、重点复核 | — |
+| [0x83ee4](0x83ee4.c) | `WebRtcAec_FreeAec` | 释放 AEC 核心及其所有内部环形缓冲和延迟估计器。 | 已确认（静态）、重点复核 | — |
+| [0x83f3c](0x83f3c.c) | `WebRtcAec_CreateAec` | 创建 AEC 核心：分配 0xd904 字节结构并建立 6 个环形缓冲及双向延迟估计器。 | 已确认（静态）、重点复核 | — |
+| [0x83fd8](0x83fd8.c) | `WebRtcAec_InitAec` | 初始化 AEC 核心参数与状态：设置采样相关门限、初始化全部缓冲/延迟估计器、清零滤波器状态并挂接算法函数指针。 | 已确认（静态）、重点复核 | — |
+| [0x84608](0x84608.c) | `WebRtcAec_MoveFarReadPtr` | 移动远端参考缓冲读指针：同步移动已加窗/未加窗缓冲并更新系统延迟计数。 | 已确认（静态）、重点复核 | — |
+| [0x84638](0x84638.c) | `WebRtcAec_BufferFarendPartition` | 将远端参考帧分区并变换到频域：按 0x208 长度分块、执行窗函数与 128 点实数变换，写入远端谱环形缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x84a78](0x84a78.c) | `WebRtcAec_ProcessFrame` | 处理 AEC 帧队列：把近端/远端样本写入环形缓冲，按延迟调整读指针并循环消费 0x40 点块，再读出处理后的近端及 32k 参考输出。 | 已确认（静态）、重点复核 | — |
+| [0x84b64](0x84b64.c) | `WebRtcAec_GetDelayMetricsCore` | 计算 AEC 延迟指标：从延迟直方图求中位数和标准差并清零统计直方图。 | 已确认（静态）、重点复核 | — |
 | [0x84cd0](0x84cd0.c) | `WebRtcAec_echo_state` | 读取并返回 param\_1 偏移 0xd682 处的字段。 | 已注释 | — |
-| [0x84cd8](0x84cd8.c) | `WebRtcAec_GetEchoStats` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x84d94](0x84d94.c) | `WebRtcAec_SetConfigCore` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x84ef4](0x84ef4.c) | `WebRtcAec_enable_delay_correction` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0xd8fc 处的操作。 | 待确认 | — |
+| [0x84cd8](0x84cd8.c) | `WebRtcAec_GetEchoStats` | 读取 AEC 回声统计快照：把核心中的 ERL、ERLE、NLP 统计结构逐字段复制到三个输出对象。 | 已确认（静态）、重点复核 | — |
+| [0x84d94](0x84d94.c) | `WebRtcAec_SetConfigCore` | 设置 AEC 核心配置：保存 NLP 模式和延迟校正开关，启用延迟校正时初始化回声估计器状态及直方图。 | 已确认（静态）、重点复核 | — |
+| [0x84ef4](0x84ef4.c) | `WebRtcAec_enable_delay_correction` | 启用或禁用 AEC 延迟校正并设置对应滤波器通道数。 | 已确认（静态）、重点复核 | — |
 | [0x84f0c](0x84f0c.c) | `WebRtcAec_delay_correction_enabled` | 读取并返回 param\_1 偏移 0xd8fc 处的字段。 | 已注释 | — |
 | [0x84f14](0x84f14.c) | `WebRtcAec_system_delay` | 读取并返回 param\_1 偏移 0xd694 处的字段。 | 已注释 | — |
-| [0x84f1c](0x84f1c.c) | `WebRtcAec_SetSystemDelay` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x84f50](0x84f50.c) | `WebRtcAgc_CalculateGainTable` | 功能未能确认；可见对 WebRtcSpl\_DivW32W16ResW16、\_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x852e0](0x852e0.c) | `WebRtcAgc_InitVad` | 功能未能确认；可见将 0x3c00000000030000 写入 param\_1 偏移 0x20 处的操作。 | 待确认 | — |
-| [0x85320](0x85320.c) | `WebRtcAgc_InitDigital` | 功能未能确认；可见对 WebRtcAgc\_InitVad 的调用。 | 待确认 | — |
-| [0x85354](0x85354.c) | `WebRtcAgc_ProcessVad` | 功能未能确认；可见对 VectorUnzip、VectorCopyLong 的调用。 | 待确认 | — |
-| [0x85590](0x85590.c) | `WebRtcAgc_AddFarendToDigital` | 功能未能确认；可见对 WebRtcAgc\_ProcessVad 的调用。 | 待确认 | — |
-| [0x8559c](0x8559c.c) | `WebRtcAgc_ProcessDigital` | 功能未能确认；可见对 memcpy、WebRtcAgc\_ProcessVad 的调用。 | 待确认 | — |
-| [0x863d0](0x863d0.c) | `WebRtcAgc_AddMic` | 功能未能确认；可见对 \_\_assert\_fail、\_\_aeabi\_idiv 的调用。 | 待确认 | — |
-| [0x86730](0x86730.c) | `WebRtcAgc_AddFarend` | 功能未能确认；可见对 WebRtcAgc\_AddFarendToDigital 的调用。 | 待确认 | — |
-| [0x867a8](0x867a8.c) | `WebRtcAgc_VirtualMic` | 功能未能确认；可见对 WebRtcAgc\_AddMic 的调用。 | 待确认 | — |
-| [0x86a9c](0x86a9c.c) | `WebRtcAgc_UpdateAgcThresholds` | 功能未能确认；可见对 WebRtcSpl\_DivW32W16ResW16 的调用。 | 待确认 | — |
-| [0x86b28](0x86b28.c) | `WebRtcAgc_SaturationCtrl` | 功能未能确认。 | 待确认 | — |
-| [0x86c14](0x86c14.c) | `WebRtcAgc_ZeroCtrl` | 功能未能确认；可见对 VectorAdd、VectorPairwiseAdd 的调用。 | 待确认 | — |
-| [0x86cc8](0x86cc8.c) | `WebRtcAgc_SpeakerInactiveCtrl` | 功能未能确认；可见将 0x5dc 写入 param\_1 偏移 0x118 处的操作。 | 待确认 | — |
-| [0x86d10](0x86d10.c) | `WebRtcAgc_ExpCurve` | 功能未能确认；检查条件 param\_1 &lt; 0x147c。 | 待确认 | — |
-| [0x86d68](0x86d68.c) | `WebRtcAgc_ProcessAnalog` | 功能未能确认；可见对 WebRtcAgc\_SaturationCtrl、WebRtcAgc\_ZeroCtrl 的调用。 | 待确认 | — |
-| [0x87238](0x87238.c) | `WebRtcAgc_Process` | 功能未能确认；可见对 memcpy、WebRtcAgc\_ProcessDigital 的调用。 | 待确认 | — |
-| [0x8741c](0x8741c.c) | `WebRtcAgc_set_config` | 功能未能确认；可见对 WebRtcAgc\_UpdateAgcThresholds、WebRtcAgc\_CalculateGainTable 的调用。 | 待确认 | — |
-| [0x874a8](0x874a8.c) | `WebRtcAgc_get_config` | 功能未能确认；可见将 0x4653 写入 param\_1 偏移 0x1a 处的操作。 | 待确认 | — |
-| [0x874e8](0x874e8.c) | `WebRtcAgc_Create` | 功能未能确认；可见对 malloc 的调用。 | 待确认 | — |
+| [0x84f1c](0x84f1c.c) | `WebRtcAec_SetSystemDelay` | 设置 AEC 系统延迟值并断言非负。 | 已确认（静态）、重点复核 | — |
+| [0x84f50](0x84f50.c) | `WebRtcAgc_CalculateGainTable` | 生成数字 AGC 增益表：根据最小/最大增益、模式和门限计算 0x20 个定点增益步进值。 | 已确认（静态）、重点复核 | — |
+| [0x852e0](0x852e0.c) | `WebRtcAgc_InitVad` | 初始化 AGC 语音活动检测状态：清零检测计数并设置初始门限/平滑状态和占位字符串指针。 | 已确认（静态）、重点复核 | — |
+| [0x85320](0x85320.c) | `WebRtcAgc_InitDigital` | 初始化数字 AGC 状态：设置模式、初始增益、VAD 参数并初始化两路 VAD 上下文。 | 已确认（静态）、重点复核 | — |
+| [0x85354](0x85354.c) | `WebRtcAgc_ProcessVad` | 执行 AGC 语音活动检测：计算短时能量、抽取子带能量并平滑更新语音概率/门限状态。 | 已确认（静态）、重点复核 | — |
+| [0x85590](0x85590.c) | `WebRtcAgc_AddFarendToDigital` | 把远端的短时 AGC VAD 处理结果加入数字 AGC 状态。 | 已确认（静态）、重点复核 | — |
+| [0x8559c](0x8559c.c) | `WebRtcAgc_ProcessDigital` | 执行数字 AGC 处理：在 8/16/32 kHz 下处理近端和远端帧，更新 VAD/增益状态并输出压缩后的语音。 | 已确认（静态）、重点复核 | — |
+| [0x863d0](0x863d0.c) | `WebRtcAgc_AddMic` | 向模拟 AGC 加入麦克风采样：按采样率降采样/计算能量并把输入帧送入 VAD 与幅度统计。 | 已确认（静态）、重点复核 | — |
+| [0x86730](0x86730.c) | `WebRtcAgc_AddFarend` | 把远端语音分帧送入 AGC 的数字 VAD：按采样率选择 0x50 或 0xa0 样本块循环处理。 | 已确认（静态）、重点复核 | — |
+| [0x867a8](0x867a8.c) | `WebRtcAgc_VirtualMic` | 模拟麦克风增益接口：把输入幅度换算到 AGC 满量程、调用 WebRtcAgc\_AddMic 并返回处理后的虚拟输入。 | 已确认（静态）、重点复核 | — |
+| [0x86a9c](0x86a9c.c) | `WebRtcAgc_UpdateAgcThresholds` | 更新模拟 AGC 的门限配置：由模式/最大增益推导门限和扩张参数。 | 已确认（静态）、重点复核 | — |
+| [0x86b28](0x86b28.c) | `WebRtcAgc_SaturationCtrl` | AGC 饱和控制：统计超过阈值的段数并衰减饱和计数器，超限时置饱和标志。 | 已确认（静态）、重点复核 | — |
+| [0x86c14](0x86c14.c) | `WebRtcAgc_ZeroCtrl` | AGC 静音/近零信号控制：根据输入能量累计计数并执行迟滞衰减、增益封顶和状态复位。 | 已确认（静态）、重点复核 | — |
+| [0x86cc8](0x86cc8.c) | `WebRtcAgc_SpeakerInactiveCtrl` | AGC 远端不活跃控制：根据远端活动计数平滑更新 +0x118 的增益/等待值。 | 已确认（静态）、重点复核 | — |
+| [0x86d10](0x86d10.c) | `WebRtcAgc_ExpCurve` | 把 AGC 线性指数值映射为 0–7 的曲线区间索引。 | 已确认（静态）、重点复核 | — |
+| [0x86d68](0x86d68.c) | `WebRtcAgc_ProcessAnalog` | 执行模拟 AGC 处理：根据输入电平与门限更新模拟增益、饱和/静音控制状态并输出压缩增益。 | 已确认（静态）、重点复核 | — |
+| [0x87238](0x87238.c) | `WebRtcAgc_Process` | 执行 AGC 顶层处理：校验采样率/帧长与缓冲，复制输出缓冲并在模拟或数字模式下处理压缩信号。 | 已确认（静态）、重点复核 | — |
+| [0x8741c](0x8741c.c) | `WebRtcAgc_set_config` | 设置模拟 AGC 配置：校验状态与模式、范围，更新门限并重算数字增益表。 | 已确认（静态）、重点复核 | — |
+| [0x874a8](0x874a8.c) | `WebRtcAgc_get_config` | 读取模拟 AGC 当前配置：校验句柄与输出指针后返回目标/最大增益和模式。 | 已确认（静态）、重点复核 | — |
+| [0x874e8](0x874e8.c) | `WebRtcAgc_Create` | 创建模拟 AGC 对象：分配 0x298 字节实例并清零状态字。 | 已确认（静态）、重点复核 | — |
 | [0x87510](0x87510.c) | `WebRtcAgc_Free` | 调用 free 释放堆内存。 | 已注释 | — |
-| [0x8751c](0x8751c.c) | `WebRtcAgc_Init` | 功能未能确认；可见对 WebRtcAgc\_InitDigital、WebRtcAgc\_InitVad 的调用。 | 待确认 | — |
-| [0x876c8](0x876c8.c) | `WebRtcNs_Create` | 功能未能确认；可见对 malloc 的调用。 | 待确认 | — |
+| [0x8751c](0x8751c.c) | `WebRtcAgc_Init` | 初始化模拟 AGC 实例：校验模式、初始化数字/VAD 结构和增益状态并调用 set\_config 完成默认配置。 | 已确认（静态）、重点复核 | — |
+| [0x876c8](0x876c8.c) | `WebRtcNs_Create` | 创建 WebRTC 噪声抑制实例：分配 0x6390 字节上下文并清零初始化标记。 | 已确认（静态）、重点复核 | — |
 | [0x876e8](0x876e8.c) | `WebRtcNs_Free` | 调用 free 释放堆内存。 | 已注释 | — |
 | [0x876f4](0x876f4.c) | `WebRtcNs_Init` | 将调用转交给 WebRtcNs\_InitCore，不传入参数。 | 已注释 | — |
 | [0x876f8](0x876f8.c) | `WebRtcNs_set_policy` | 将调用转交给 WebRtcNs\_set\_policy\_core，不传入参数。 | 已注释 | — |
 | [0x876fc](0x876fc.c) | `WebRtcNs_Process` | 将调用转交给 WebRtcNs\_ProcessCore，不传入参数。 | 已注释 | — |
-| [0x87700](0x87700.c) | `WebRtcNs_prior_speech_probability` | 功能未能确认。 | 待确认 | — |
-| [0x87718](0x87718.c) | `WebRtcNs_set_feature_extraction_parameters` | 功能未能确认；可见对 VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x877f0](0x877f0.c) | `WebRtcNs_set_policy_core` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x1c 处的操作。 | 待确认 | — |
-| [0x87870](0x87870.c) | `WebRtcNs_InitCore` | 功能未能确认；可见对 WebRtc\_rdft、SUB168 的调用。 | 待确认 | — |
-| [0x87ba4](0x87ba4.c) | `WebRtcNs_NoiseEstimation` | 功能未能确认；可见对 logf、VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x87e08](0x87e08.c) | `WebRtcNs_FeatureParameterExtraction` | 功能未能确认；可见对 VectorSignedToFloat、NAN 的调用。 | 待确认 | — |
-| [0x882ac](0x882ac.c) | `WebRtcNs_ComputeSpectralFlatness` | 功能未能确认；可见对 NAN、logf 的调用。 | 待确认 | — |
-| [0x8834c](0x8834c.c) | `WebRtcNs_ComputeSpectralDifference` | 功能未能确认；可见对 VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x88434](0x88434.c) | `WebRtcNs_SpeechNoiseProb` | 功能未能确认；可见对 logf、VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x88678](0x88678.c) | `WebRtcNs_ProcessCore` | 功能未能确认；可见对 VectorCopyLong、FixedToFP 的调用。 | 待确认 | — |
-| [0x89818](0x89818.c) | `FUN_00089818` | 功能未能确认；可见对 VectorAdd 的调用。 | 待确认 | — |
-| [0x89a40](0x89a40.c) | `FUN_00089a40` | 功能未能确认；可见调用方 WebRtc\_cdft。 | 待确认 | — |
-| [0x89d3c](0x89d3c.c) | `FUN_00089d3c` | 功能未能确认；可见调用方 WebRtc\_cdft。 | 待确认 | — |
-| [0x8a2a4](0x8a2a4.c) | `FUN_0008a2a4` | 功能未能确认；检查条件 param\_1 &lt; 9。 | 待确认 | — |
-| [0x8a400](0x8a400.c) | `FUN_0008a400` | 功能未能确认；可见对 VectorSignedToFloat、cosf 的调用。 | 待确认 | — |
-| [0x8a4ac](0x8a4ac.c) | `WebRtc_cdft` | 功能未能确认；可见对 VectorAdd 的调用。 | 待确认 | — |
-| [0x8a89c](0x8a89c.c) | `WebRtc_rdft` | 功能未能确认；可见对 VectorSignedToFloat、cosf 的调用。 | 待确认 | — |
-| [0x8ac38](0x8ac38.c) | `FUN_0008ac38` | 功能未能确认；可见对 \_\_assert\_fail、WebRtc\_MeanEstimatorFix 的调用。 | 待确认 | — |
-| [0x8acd8](0x8acd8.c) | `WebRtc_FreeDelayEstimatorFarend` | 功能未能确认；可见对 WebRtc\_FreeBinaryDelayEstimatorFarend 的调用。 | 待确认 | — |
-| [0x8acfc](0x8acfc.c) | `WebRtc_CreateDelayEstimatorFarend` | 功能未能确认；可见对 WebRtc\_CreateBinaryDelayEstimatorFarend、WebRtc\_FreeDelayEstimatorFarend 的调用。 | 待确认 | — |
-| [0x8ad40](0x8ad40.c) | `WebRtc_InitDelayEstimatorFarend` | 功能未能确认；可见对 WebRtc\_InitBinaryDelayEstimatorFarend 的调用。 | 待确认 | — |
-| [0x8ad68](0x8ad68.c) | `WebRtc_AddFarSpectrumFix` | 功能未能确认；可见对 WebRtc\_AddBinaryFarSpectrum 的调用。 | 待确认 | — |
-| [0x8ada8](0x8ada8.c) | `WebRtc_AddFarSpectrumFloat` | 功能未能确认；可见对 WebRtc\_AddBinaryFarSpectrum 的调用。 | 待确认 | — |
-| [0x8ae48](0x8ae48.c) | `WebRtc_FreeDelayEstimator` | 功能未能确认；可见对 WebRtc\_FreeBinaryDelayEstimator 的调用。 | 待确认 | — |
-| [0x8ae6c](0x8ae6c.c) | `WebRtc_CreateDelayEstimator` | 功能未能确认；可见对 WebRtc\_CreateBinaryDelayEstimator、WebRtc\_FreeDelayEstimator 的调用。 | 待确认 | — |
-| [0x8aeb4](0x8aeb4.c) | `WebRtc_InitDelayEstimator` | 功能未能确认；可见对 WebRtc\_InitBinaryDelayEstimator 的调用。 | 待确认 | — |
-| [0x8aedc](0x8aedc.c) | `WebRtc_enable_robust_validation` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x8af14](0x8af14.c) | `WebRtc_is_robust_validation_enabled` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x8af48](0x8af48.c) | `WebRtc_DelayEstimatorProcessFix` | 功能未能确认；可见对 \_\_assert\_fail、memmove 的调用。 | 待确认 | — |
-| [0x8af80](0x8af80.c) | `WebRtc_DelayEstimatorProcessFloat` | 功能未能确认；可见对 NAN、\_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x8b01c](0x8b01c.c) | `WebRtc_last_delay` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x8b02c](0x8b02c.c) | `WebRtc_last_delay_quality` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x8b03c](0x8b03c.c) | `WebRtc_CreateBuffer` | 功能未能确认；可见对 malloc、free 的调用。 | 待确认 | — |
-| [0x8b07c](0x8b07c.c) | `WebRtc_InitBuffer` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x10 处的操作。 | 待确认 | — |
-| [0x8b0a8](0x8b0a8.c) | `WebRtc_FreeBuffer` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x8b0c0](0x8b0c0.c) | `WebRtc_available_read` | 功能未能确认。 | 待确认 | — |
-| [0x8b0dc](0x8b0dc.c) | `WebRtc_available_write` | 功能未能确认；可见对 WebRtc\_available\_read 的调用。 | 待确认 | — |
-| [0x8b0ec](0x8b0ec.c) | `WebRtc_WriteBuffer` | 功能未能确认；可见对 WebRtc\_available\_write、memcpy 的调用。 | 待确认 | — |
-| [0x8b168](0x8b168.c) | `WebRtc_MoveReadPtr` | 功能未能确认；可见对 WebRtc\_available\_write、WebRtc\_available\_read 的调用。 | 待确认 | — |
-| [0x8b1ac](0x8b1ac.c) | `WebRtc_ReadBuffer` | 功能未能确认；可见对 WebRtc\_available\_read、memcpy 的调用。 | 待确认 | — |
-| [0x8b238](0x8b238.c) | `WebRtc_FreeBinaryDelayEstimatorFarend` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x8b258](0x8b258.c) | `WebRtc_CreateBinaryDelayEstimatorFarend` | 功能未能确认；可见对 WebRtc\_FreeBinaryDelayEstimatorFarend 的调用。 | 待确认 | — |
-| [0x8b29c](0x8b29c.c) | `WebRtc_InitBinaryDelayEstimatorFarend` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x8b2e0](0x8b2e0.c) | `WebRtc_AddBinaryFarSpectrum` | 功能未能确认；可见对 \_\_assert\_fail、memmove 的调用。 | 待确认 | — |
-| [0x8b368](0x8b368.c) | `WebRtc_FreeBinaryDelayEstimator` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x8b394](0x8b394.c) | `WebRtc_CreateBinaryDelayEstimator` | 功能未能确认；可见对 WebRtc\_FreeBinaryDelayEstimator 的调用。 | 待确认 | — |
-| [0x8b41c](0x8b41c.c) | `WebRtc_InitBinaryDelayEstimator` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x8b4b4](0x8b4b4.c) | `WebRtc_binary_last_delay` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x8b4dc](0x8b4dc.c) | `WebRtc_binary_last_delay_quality` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x8b50c](0x8b50c.c) | `WebRtc_MeanEstimatorFix` | 功能未能确认。 | 待确认 | — |
-| [0x8b52c](0x8b52c.c) | `WebRtc_ProcessBinarySpectrum` | 功能未能确认；可见对 \_\_assert\_fail、memmove 的调用。 | 待确认 | — |
-| [0x8bb90](0x8bb90.c) | `WebRtcSpl_Resample48khzTo16khz` | 功能未能确认；可见对 WebRtcSpl\_LPBy2ShortToInt、WebRtcSpl\_Resample48khzTo32khz 的调用。 | 待确认 | — |
-| [0x8bc30](0x8bc30.c) | `WebRtcSpl_ResetResample48khzTo16khz` | 功能未能确认。 | 待确认 | — |
-| [0x8bc6c](0x8bc6c.c) | `WebRtcSpl_Resample16khzTo48khz` | 功能未能确认；可见对 WebRtcSpl\_UpBy2ShortToInt、WebRtcSpl\_Resample32khzTo24khz 的调用。 | 待确认 | — |
-| [0x8bd08](0x8bd08.c) | `WebRtcSpl_ResetResample16khzTo48khz` | 功能未能确认。 | 待确认 | — |
-| [0x8bd3c](0x8bd3c.c) | `WebRtcSpl_Resample48khzTo8khz` | 功能未能确认；可见对 WebRtcSpl\_DownBy2ShortToInt、WebRtcSpl\_LPBy2IntToInt 的调用。 | 待确认 | — |
-| [0x8bdec](0x8bdec.c) | `WebRtcSpl_ResetResample48khzTo8khz` | 功能未能确认。 | 待确认 | — |
-| [0x8be40](0x8be40.c) | `WebRtcSpl_Resample8khzTo48khz` | 功能未能确认；可见对 WebRtcSpl\_UpBy2ShortToInt、WebRtcSpl\_Resample32khzTo24khz 的调用。 | 待确认 | — |
-| [0x8bef4](0x8bef4.c) | `WebRtcSpl_ResetResample8khzTo48khz` | 功能未能确认。 | 待确认 | — |
-| [0x8bf38](0x8bf38.c) | `WebRtcSpl_CreateRealFFTC` | 功能未能确认；可见对 malloc 的调用。 | 待确认 | — |
-| [0x8bf50](0x8bf50.c) | `WebRtcSpl_FreeRealFFTC` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x8bf58](0x8bf58.c) | `WebRtcSpl_RealForwardFFTC` | 功能未能确认；可见对 WebRtcSpl\_ComplexBitReverse、WebRtcSpl\_ComplexFFT 的调用。 | 待确认 | — |
-| [0x8c090](0x8c090.c) | `WebRtcSpl_RealInverseFFTC` | 功能未能确认；可见对 memcpy、WebRtcSpl\_ComplexBitReverse 的调用。 | 待确认 | — |
-| [0x8c1c4](0x8c1c4.c) | `WebRtcSpl_VectorBitShiftW16` | 功能未能确认；可见对 VectorCopyLong、VectorShiftLeft 的调用。 | 待确认 | — |
-| [0x8c380](0x8c380.c) | `WebRtcSpl_VectorBitShiftW32` | 功能未能确认；可见对 VectorShiftLeft、FloatVectorNeg 的调用。 | 待确认 | — |
-| [0x8c498](0x8c498.c) | `WebRtcSpl_VectorBitShiftW32ToW16` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x8c514](0x8c514.c) | `WebRtcSpl_ScaleVector` | 功能未能确认；可见对 FloatVectorNeg、VectorMultiply 的调用。 | 待确认 | — |
-| [0x8c618](0x8c618.c) | `WebRtcSpl_ScaleVectorWithSat` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x8c65c](0x8c65c.c) | `WebRtcSpl_ScaleAndAddVectors` | 功能未能确认；可见对 FloatVectorNeg、VectorMultiply 的调用。 | 待确认 | — |
-| [0x8c838](0x8c838.c) | `WebRtcSpl_ScaleAndAddVectorsWithRoundC` | 功能未能确认；可见对 FloatVectorNeg、VectorMultiply 的调用。 | 待确认 | — |
-| [0x8ca54](0x8ca54.c) | `WebRtcSpl_ComplexFFT` | 功能未能确认；检查条件 param\_3 == 0。 | 待确认 | — |
-| [0x8cc08](0x8cc08.c) | `WebRtcSpl_ComplexIFFT` | 功能未能确认；检查条件 param\_3 == 0。 | 待确认 | — |
-| [0x8ce20](0x8ce20.c) | `WebRtcSpl_Resample48khzTo32khz` | 功能未能确认；可见对 SUB168、VectorMultiplyAccumulate 的调用。 | 待确认 | — |
-| [0x8d2e0](0x8d2e0.c) | `WebRtcSpl_Resample32khzTo24khz` | 功能未能确认；可见对 SUB168、VectorMultiplyAccumulate 的调用。 | 待确认 | — |
-| [0x8d738](0x8d738.c) | `WebRtcSpl_Resample44khzTo32khz` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x8da70](0x8da70.c) | `WebRtcSpl_DownsampleFastC` | 功能未能确认；可见对 VectorTableLookup、VectorMultiply 的调用。 | 待确认 | — |
-| [0x8dc30](0x8dc30.c) | `WebRtcSpl_DownBy2IntToShort` | 功能未能确认；可见对 SUB168、VectorAdd 的调用。 | 待确认 | — |
-| [0x8dfa8](0x8dfa8.c) | `WebRtcSpl_DownBy2ShortToInt` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x8e078](0x8e078.c) | `WebRtcSpl_UpBy2ShortToInt` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x8e144](0x8e144.c) | `WebRtcSpl_UpBy2IntToInt` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x8e228](0x8e228.c) | `WebRtcSpl_UpBy2IntToShort` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x8e350](0x8e350.c) | `WebRtcSpl_LPBy2ShortToInt` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x8e504](0x8e504.c) | `WebRtcSpl_LPBy2IntToInt` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x8e6e0](0x8e6e0.c) | `WebRtcSpl_MemSetW16` | 功能未能确认；检查条件 param\_3 != 6。 | 待确认 | — |
-| [0x8e73c](0x8e73c.c) | `WebRtcSpl_MemSetW32` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 1 处的操作。 | 待确认 | — |
-| [0x8e780](0x8e780.c) | `WebRtcSpl_MemCpyReversedOrder` | 功能未能确认；可见对 VectorTableLookup 的调用。 | 待确认 | — |
+| [0x87700](0x87700.c) | `WebRtcNs_prior_speech_probability` | 读取噪声抑制器的先验语音概率，未初始化或空实例时返回 -1.0。 | 已确认（静态）、重点复核 | — |
+| [0x87718](0x87718.c) | `WebRtcNs_set_feature_extraction_parameters` | 按频谱分辨率设置噪声抑制特征提取阈值和最小统计参数。 | 已确认（静态）、重点复核 | — |
+| [0x877f0](0x877f0.c) | `WebRtcNs_set_policy_core` | 设置噪声抑制策略等级并写入对应平滑/增益常量。 | 已确认（静态）、重点复核 | — |
+| [0x87870](0x87870.c) | `WebRtcNs_InitCore` | 初始化噪声抑制核心：按 8/16 kHz 配置频点数与窗表，初始化 DFT、特征参数、策略及状态。 | 已确认（静态）、重点复核 | — |
+| [0x87ba4](0x87ba4.c) | `WebRtcNs_NoiseEstimation` | 估计噪声功率谱：对每频点计算对数比并按语音存在概率平滑更新噪声估计，输出到 param\_3。 | 已确认（静态）、重点复核 | — |
+| [0x87e08](0x87e08.c) | `WebRtcNs_FeatureParameterExtraction` | 提取噪声抑制的特征参数：计算谱起伏、对数能量等统计量并清零保留的特征队列。 | 已确认（静态）、重点复核 | — |
+| [0x882ac](0x882ac.c) | `WebRtcNs_ComputeSpectralFlatness` | 计算噪声抑制频谱平坦度：求谱几何均值与算术均值之比并平滑更新平坦度特征。 | 已确认（静态）、重点复核 | — |
+| [0x8834c](0x8834c.c) | `WebRtcNs_ComputeSpectralDifference` | 计算噪声抑制谱差异：求谱均值、方差与协方差并平滑更新谱差异指标。 | 已确认（静态）、重点复核 | — |
+| [0x88434](0x88434.c) | `WebRtcNs_SpeechNoiseProb` | 计算各频点的语音/噪声后验概率：基于似然比取对数并做逻辑斯蒂和 tanh 压缩。 | 已确认（静态）、重点复核 | — |
+| [0x88678](0x88678.c) | `WebRtcNs_ProcessCore` | 执行噪声抑制核心处理：对近端/参考帧做加窗、实数 DFT、噪声估计、语音概率计算、谱增益抑制与逆 DFT 输出。 | 已确认（静态）、重点复核 | — |
+| [0x89818](0x89818.c) | `FUN_00089818` | 对 FFT 工作数组做索引置换（位反转/旋转表重排），为重排后的蝶形运算准备数据。 | 已确认（静态）、重点复核 | — |
+| [0x89a40](0x89a40.c) | `FUN_00089a40` | 执行复数 FFT 首级基数-4 蝶形：对 4 组复数做加减和旋转因子乘法。 | 已确认（静态）、重点复核 | — |
+| [0x89d3c](0x89d3c.c) | `FUN_00089d3c` | 执行复数 FFT 的基数-4 合并级：组合四路蝶形结果并按旋转因子 table 交叉加权。 | 已确认（静态）、重点复核 | — |
+| [0x8a2a4](0x8a2a4.c) | `FUN_0008a2a4` | 按 FFT 长度调度并完成最后级蝶形：先执行首级/合并级，再对残余级做两点蝶形合并。 | 已确认（静态）、重点复核 | — |
+| [0x8a400](0x8a400.c) | `FUN_0008a400` | 生成实数 FFT 所需的余弦/正弦旋转因子表，并触发配套重排例程。 | 已确认（静态）、重点复核 | — |
+| [0x8a4ac](0x8a4ac.c) | `WebRtc_cdft` | 执行复数 DFT：根据长度和方向选择旋转因子与各级蝶形，并在完成后做逆序/缩放整理。 | 已确认（静态）、重点复核 | — |
+| [0x8a89c](0x8a89c.c) | `WebRtc_rdft` | 执行实数 DFT：按长度生成旋转表、调用复 FFT 子程序并把结果整理为共轭对称实数谱。 | 已确认（静态）、重点复核 | — |
+| [0x8ac38](0x8ac38.c) | `FUN_0008ac38` | 把定点远频谱量化为二元频谱：按 q15 缩放更新均值估计器并打包 32 位谱掩码。 | 已确认（静态）、重点复核 | — |
+| [0x8acd8](0x8acd8.c) | `WebRtc_FreeDelayEstimatorFarend` | 释放延迟估计远端句柄及其二元谱历史缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x8acfc](0x8acfc.c) | `WebRtc_CreateDelayEstimatorFarend` | 创建延迟估计远端句柄：分配历史谱数组和二元延迟估计远端子句柄。 | 已确认（静态）、重点复核 | — |
+| [0x8ad40](0x8ad40.c) | `WebRtc_InitDelayEstimatorFarend` | 初始化延迟估计远端状态：清零谱历史、二元历史计数与状态。 | 已确认（静态）、重点复核 | — |
+| [0x8ad68](0x8ad68.c) | `WebRtc_AddFarSpectrumFix` | 向延迟估计器加入定点远频谱：校验长度与 q 域后量化为 32 位二元谱并写入历史。 | 已确认（静态）、重点复核 | — |
+| [0x8ada8](0x8ada8.c) | `WebRtc_AddFarSpectrumFloat` | 向延迟估计器加入浮点远频谱：平滑更新各频点均值并生成二元谱掩码。 | 已确认（静态）、重点复核 | — |
+| [0x8ae48](0x8ae48.c) | `WebRtc_FreeDelayEstimator` | 释放延迟估计句柄及其近端谱历史缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x8ae6c](0x8ae6c.c) | `WebRtc_CreateDelayEstimator` | 创建延迟估计近端句柄：绑定远端句柄并分配历史数组和二元延迟估计器。 | 已确认（静态）、重点复核 | — |
+| [0x8aeb4](0x8aeb4.c) | `WebRtc_InitDelayEstimator` | 初始化延迟估计近端状态：清零边带历史并初始化二元估计器。 | 已确认（静态）、重点复核 | — |
+| [0x8aedc](0x8aedc.c) | `WebRtc_enable_robust_validation` | 启用或关闭延迟估计的鲁棒验证功能。 | 已确认（静态）、重点复核 | — |
+| [0x8af14](0x8af14.c) | `WebRtc_is_robust_validation_enabled` | 查询延迟估计器是否启用鲁棒验证。 | 已确认（静态）、重点复核 | — |
+| [0x8af48](0x8af48.c) | `WebRtc_DelayEstimatorProcessFix` | 处理定点近/远频谱的延迟估计：量化二元谱、维护延迟直方图并做鲁棒验证后返回延迟值。 | 已确认（静态）、重点复核 | — |
+| [0x8af80](0x8af80.c) | `WebRtc_DelayEstimatorProcessFloat` | 处理浮点近/远频谱的延迟估计：平滑谱均值、生成二元掩码并估计有效延迟。 | 已确认（静态）、重点复核 | — |
+| [0x8b01c](0x8b01c.c) | `WebRtc_last_delay` | 返回延迟估计器最近一次估计的延迟值。 | 已确认（静态）、重点复核 | — |
+| [0x8b02c](0x8b02c.c) | `WebRtc_last_delay_quality` | 返回最近延迟估计的质量评分（以 0x4000 为上限的归一化值）。 | 已确认（静态）、重点复核 | — |
+| [0x8b03c](0x8b03c.c) | `WebRtc_CreateBuffer` | 创建环形缓冲：分配元数据结构和元素数组，记录元素数与元素字节宽。 | 已确认（静态）、重点复核 | — |
+| [0x8b07c](0x8b07c.c) | `WebRtc_InitBuffer` | 初始化环形缓冲：清除读写指针/回绕标记并清零数据区。 | 已确认（静态）、重点复核 | — |
+| [0x8b0a8](0x8b0a8.c) | `WebRtc_FreeBuffer` | 释放环形缓冲的数据数组和元数据结构。 | 已确认（静态）、重点复核 | — |
+| [0x8b0c0](0x8b0c0.c) | `WebRtc_available_read` | 查询环形缓冲当前可读元素数，考虑回绕标志。 | 已确认（静态）、重点复核 | — |
+| [0x8b0dc](0x8b0dc.c) | `WebRtc_available_write` | 查询环形缓冲当前可写元素数。 | 已确认（静态）、重点复核 | — |
+| [0x8b0ec](0x8b0ec.c) | `WebRtc_WriteBuffer` | 向环形缓冲写入样本：按可写空间截断并分两段拷贝处理环绕。 | 已确认（静态）、重点复核 | — |
+| [0x8b168](0x8b168.c) | `WebRtc_MoveReadPtr` | 移动环形缓冲读指针：按可用读写量夹紧偏移并处理跨越边界时的回绕标志。 | 已确认（静态）、重点复核 | — |
+| [0x8b1ac](0x8b1ac.c) | `WebRtc_ReadBuffer` | 从环形缓冲读取样本：按可读量截断并支持跨尾部分段拷贝或返回内部指针。 | 已确认（静态）、重点复核 | — |
+| [0x8b238](0x8b238.c) | `WebRtc_FreeBinaryDelayEstimatorFarend` | 释放二元延迟估计远端句柄的两个历史数组和对象。 | 已确认（静态）、重点复核 | — |
+| [0x8b258](0x8b258.c) | `WebRtc_CreateBinaryDelayEstimatorFarend` | 创建二元延迟估计远端状态：分配 0xc 字节结构和两套历史长度数组。 | 已确认（静态）、重点复核 | — |
+| [0x8b29c](0x8b29c.c) | `WebRtc_InitBinaryDelayEstimatorFarend` | 初始化二元延迟估计远端历史：将两套数组全部清零并断言句柄非空。 | 已确认（静态）、重点复核 | — |
+| [0x8b2e0](0x8b2e0.c) | `WebRtc_AddBinaryFarSpectrum` | 加入一帧二元远频谱：平移历史数组、写入当前掩码并计算其 popcount。 | 已确认（静态）、重点复核 | — |
+| [0x8b368](0x8b368.c) | `WebRtc_FreeBinaryDelayEstimator` | 释放二元延迟估计近端对象及其 4 个历史/直方图数组。 | 已确认（静态）、重点复核 | — |
+| [0x8b394](0x8b394.c) | `WebRtc_CreateBinaryDelayEstimator` | 创建二元延迟估计器：基于远端历史长度分配近端谱、延迟候选、直方图及质量数组。 | 已确认（静态）、重点复核 | — |
+| [0x8b41c](0x8b41c.c) | `WebRtc_InitBinaryDelayEstimator` | 初始化二元延迟估计器：清零历史数组，把延迟值和状态置为初始哨兵值。 | 已确认（静态）、重点复核 | — |
+| [0x8b4b4](0x8b4b4.c) | `WebRtc_binary_last_delay` | 返回二元延迟估计器最近一次延迟值。 | 已确认（静态）、重点复核 | — |
+| [0x8b4dc](0x8b4dc.c) | `WebRtc_binary_last_delay_quality` | 返回二元延迟估计质量，按 0x4000 减去质量累计值并钳位非负。 | 已确认（静态）、重点复核 | — |
+| [0x8b50c](0x8b50c.c) | `WebRtc_MeanEstimatorFix` | 定点均值估计器更新：按右移步长把估计值向目标值逼近。 | 已确认（静态）、重点复核 | — |
+| [0x8b52c](0x8b52c.c) | `WebRtc_ProcessBinarySpectrum` | 处理二元频谱输入并估计延迟：维护历史统计、执行鲁棒验证/滞回选择并返回延迟值。 | 已确认（静态）、重点复核 | — |
+| [0x8bb90](0x8bb90.c) | `WebRtcSpl_Resample48khzTo16khz` | 把 48 kHz PCM 重采样到 16 kHz：先低通半带抽取到 24 kHz，再经 48→32 与半带抽取得到 16 kHz。 | 已确认（静态）、重点复核 | — |
+| [0x8bc30](0x8bc30.c) | `WebRtcSpl_ResetResample48khzTo16khz` | 重置 48 kHz 到 16 kHz 重采样器的 0x20 个状态单元。 | 已确认（静态）、重点复核 | — |
+| [0x8bc6c](0x8bc6c.c) | `WebRtcSpl_Resample16khzTo48khz` | 把 16 kHz PCM 重采样到 48 kHz：先 2 倍上采样，再经 32→24 与 2 倍上采样输出。 | 已确认（静态）、重点复核 | — |
+| [0x8bd08](0x8bd08.c) | `WebRtcSpl_ResetResample16khzTo48khz` | 重置 16 kHz 到 48 kHz 重采样器的 0x18 个状态单元。 | 已确认（静态）、重点复核 | — |
+| [0x8bd3c](0x8bd3c.c) | `WebRtcSpl_Resample48khzTo8khz` | 把 48 kHz PCM 重采样到 8 kHz：先半带抽取，再低通半带抽取、48→32 重采样和最终半带抽取。 | 已确认（静态）、重点复核 | — |
+| [0x8bdec](0x8bdec.c) | `WebRtcSpl_ResetResample48khzTo8khz` | 重置 48 kHz 到 8 kHz 重采样器的 0x28 个状态单元。 | 已确认（静态）、重点复核 | — |
+| [0x8be40](0x8be40.c) | `WebRtcSpl_Resample8khzTo48khz` | 把 8 kHz PCM 重采样到 48 kHz：2 倍上采样后经 32→24、2 倍整数上采样和 2 倍转短上采样。 | 已确认（静态）、重点复核 | — |
+| [0x8bef4](0x8bef4.c) | `WebRtcSpl_ResetResample8khzTo48khz` | 重置 8 kHz 到 48 kHz 重采样器的 0x20 个状态单元。 | 已确认（静态）、重点复核 | — |
+| [0x8bf38](0x8bf38.c) | `WebRtcSpl_CreateRealFFTC` | 创建实数 FFT C 实现句柄：校验阶数并分配保存 FFT 阶数的小结构。 | 已确认（静态）、重点复核 | — |
+| [0x8bf50](0x8bf50.c) | `WebRtcSpl_FreeRealFFTC` | 释放实数 FFT C 实现句柄。 | 已确认（静态）、重点复核 | — |
+| [0x8bf58](0x8bf58.c) | `WebRtcSpl_RealForwardFFTC` | 执行实数正向 FFT：把实数输入装成复数数组，位反转后调用复数 FFT 并输出 N+2 个 16 位谱值。 | 已确认（静态）、重点复核 | — |
+| [0x8c090](0x8c090.c) | `WebRtcSpl_RealInverseFFTC` | 执行实数逆 FFT：从实数谱恢复复数谱，做位反转和复数 IFFT 后输出实数样本。 | 已确认（静态）、重点复核 | — |
+| [0x8c1c4](0x8c1c4.c) | `WebRtcSpl_VectorBitShiftW16` | 对 16 位向量做位右移或左移：按 param\_4 正负选择方向并逐元素写入目标。 | 已确认（静态）、重点复核 | — |
+| [0x8c380](0x8c380.c) | `WebRtcSpl_VectorBitShiftW32` | 对 32 位向量做位右移或左移。 | 已确认（静态）、重点复核 | — |
+| [0x8c498](0x8c498.c) | `WebRtcSpl_VectorBitShiftW32ToW16` | 对 32 位向量做移位并饱和转换为 16 位输出。 | 已确认（静态）、重点复核 | — |
+| [0x8c514](0x8c514.c) | `WebRtcSpl_ScaleVector` | 按定点增益缩放 16 位向量并右移，结果写入目标缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x8c618](0x8c618.c) | `WebRtcSpl_ScaleVectorWithSat` | 按定点增益缩放 16 位向量并在结果越界时饱和。 | 已确认（静态）、重点复核 | — |
+| [0x8c65c](0x8c65c.c) | `WebRtcSpl_ScaleAndAddVectors` | 计算两个 16 位向量的定点缩放和：对每元素分别乘积移位后相加。 | 已确认（静态）、重点复核 | — |
+| [0x8c838](0x8c838.c) | `WebRtcSpl_ScaleAndAddVectorsWithRoundC` | 带舍入地计算两路定点缩放向量之和并输出 16 位结果。 | 已确认（静态）、重点复核 | — |
+| [0x8ca54](0x8ca54.c) | `WebRtcSpl_ComplexFFT` | 执行定点复数 FFT：对 2^order 个复数点做位反转、旋转因子蝶形和可选归一化。 | 已确认（静态）、重点复核 | — |
+| [0x8cc08](0x8cc08.c) | `WebRtcSpl_ComplexIFFT` | 执行定点复数逆 FFT：按阶数做旋转因子蝶形并处理归一化。 | 已确认（静态）、重点复核 | — |
+| [0x8ce20](0x8ce20.c) | `WebRtcSpl_Resample48khzTo32khz` | 执行 48 kHz 到 32 kHz 的 3:2 多相 FIR 重采样。 | 已确认（静态）、重点复核 | — |
+| [0x8d2e0](0x8d2e0.c) | `WebRtcSpl_Resample32khzTo24khz` | 执行 32 kHz 到 24 kHz 的 4:3 多相 FIR 重采样。 | 已确认（静态）、重点复核 | — |
+| [0x8d738](0x8d738.c) | `WebRtcSpl_Resample44khzTo32khz` | 执行 44.1 kHz 到 32 kHz 的分数倍重采样：对每 11 点输入块生成 8 点输出。 | 已确认（静态）、重点复核 | — |
+| [0x8da70](0x8da70.c) | `WebRtcSpl_DownsampleFastC` | 定点抽取滤波：按步长抽取输入并与滤波器系数做乘加后饱和输出 16 位样本。 | 已确认（静态）、重点复核 | — |
+| [0x8dc30](0x8dc30.c) | `WebRtcSpl_DownBy2IntToShort` | 二倍抽取并转换为 16 位：用四条全通支路滤波、相加后输出半长带饱和样本。 | 已确认（静态）、重点复核 | — |
+| [0x8dfa8](0x8dfa8.c) | `WebRtcSpl_DownBy2ShortToInt` | 二倍抽取 16 位到 32 位整数：对奇偶样本分别经过两条全通支路后合并输出。 | 已确认（静态）、重点复核 | — |
+| [0x8e078](0x8e078.c) | `WebRtcSpl_UpBy2ShortToInt` | 二倍插值 16 位到 32 位整数：每输入样本通过两条全通支路产生两个输出点。 | 已确认（静态）、重点复核 | — |
+| [0x8e144](0x8e144.c) | `WebRtcSpl_UpBy2IntToInt` | 二倍插值 32 位整数到 32 位整数：用全通支路从每输入点产生两个输出点。 | 已确认（静态）、重点复核 | — |
+| [0x8e228](0x8e228.c) | `WebRtcSpl_UpBy2IntToShort` | 二倍插值 32 位整数并饱和转换为 16 位：每输入样本输出两个 short。 | 已确认（静态）、重点复核 | — |
+| [0x8e350](0x8e350.c) | `WebRtcSpl_LPBy2ShortToInt` | 低通并二倍抽取 16 位到 32 位整数：利用全通 QMF 支路滤波后降采样。 | 已确认（静态）、重点复核 | — |
+| [0x8e504](0x8e504.c) | `WebRtcSpl_LPBy2IntToInt` | 低通并二倍抽取 32 位整数到 32 位整数。 | 已确认（静态）、重点复核 | — |
+| [0x8e6e0](0x8e6e0.c) | `WebRtcSpl_MemSetW16` | 把 16 位数组填充为指定值，支持 SIMD 8 元素块和尾部处理。 | 已确认（静态）、重点复核 | — |
+| [0x8e73c](0x8e73c.c) | `WebRtcSpl_MemSetW32` | 把 32 位数组填充为指定值，支持 4 元素块和尾部处理。 | 已确认（静态）、重点复核 | — |
+| [0x8e780](0x8e780.c) | `WebRtcSpl_MemCpyReversedOrder` | 把 16 位样本按逆序复制到目标数组。 | 已确认（静态）、重点复核 | — |
 | [0x8e878](0x8e878.c) | `WebRtcSpl_CopyFromEndW16` | 调用 memcpy 复制指定字节数的内存。 | 已注释 | — |
-| [0x8e890](0x8e890.c) | `WebRtcSpl_ZerosArrayW16` | 功能未能确认；可见对 WebRtcSpl\_MemSetW16 的调用。 | 待确认 | — |
-| [0x8e8a0](0x8e8a0.c) | `WebRtcSpl_ZerosArrayW32` | 功能未能确认；可见对 WebRtcSpl\_MemSetW32 的调用。 | 待确认 | — |
-| [0x8e8b0](0x8e8b0.c) | `WebRtcSpl_OnesArrayW16` | 功能未能确认；可见对 SUB168 的调用。 | 待确认 | — |
-| [0x8e930](0x8e930.c) | `WebRtcSpl_OnesArrayW32` | 功能未能确认；可见对 SUB168 的调用。 | 待确认 | — |
-| [0x8e988](0x8e988.c) | `WebRtcSpl_ReflCoefToLpc` | 功能未能确认；可见对 VectorTableLookup、VectorMultiply 的调用。 | 待确认 | — |
-| [0x8eb28](0x8eb28.c) | `WebRtcSpl_DivU32U16` | 功能未能确认；可见对 \_\_aeabi\_uidiv 的调用。 | 待确认 | — |
-| [0x8eb38](0x8eb38.c) | `WebRtcSpl_DivW32W16` | 功能未能确认；可见对 \_\_aeabi\_idiv 的调用。 | 待确认 | — |
-| [0x8eb48](0x8eb48.c) | `WebRtcSpl_DivW32W16ResW16` | 功能未能确认；可见对 \_\_aeabi\_idiv 的调用。 | 待确认 | — |
-| [0x8eb5c](0x8eb5c.c) | `WebRtcSpl_DivResultInQ31` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x8eba0](0x8eba0.c) | `WebRtcSpl_DivW32HiLow` | 功能未能确认；可见对 WebRtcSpl\_DivW32W16 的调用。 | 待确认 | — |
+| [0x8e890](0x8e890.c) | `WebRtcSpl_ZerosArrayW16` | 清零 16 位数组并返回元素个数。 | 已确认（静态）、重点复核 | — |
+| [0x8e8a0](0x8e8a0.c) | `WebRtcSpl_ZerosArrayW32` | 清零 32 位数组并返回元素个数。 | 已确认（静态）、重点复核 | — |
+| [0x8e8b0](0x8e8b0.c) | `WebRtcSpl_OnesArrayW16` | 把 16 位数组全部置为 1。 | 已确认（静态）、重点复核 | — |
+| [0x8e930](0x8e930.c) | `WebRtcSpl_OnesArrayW32` | 把 32 位数组全部置为 1。 | 已确认（静态）、重点复核 | — |
+| [0x8e988](0x8e988.c) | `WebRtcSpl_ReflCoefToLpc` | 把反射系数转换为线性预测系数：递推更新 LPC 多项式的各阶系数并写输出。 | 已确认（静态）、重点复核 | — |
+| [0x8eb28](0x8eb28.c) | `WebRtcSpl_DivU32U16` | 执行无符号 32 位除以无符号 16 位，除数为零返回 0xffffffff。 | 已确认（静态）、重点复核 | — |
+| [0x8eb38](0x8eb38.c) | `WebRtcSpl_DivW32W16` | 执行有符号 32 位除以有符号 16 位，除数为零返回 INT\_MAX。 | 已确认（静态）、重点复核 | — |
+| [0x8eb48](0x8eb48.c) | `WebRtcSpl_DivW32W16ResW16` | 执行有符号 32 位除以有符号 16 位并把结果截断为 16 位。 | 已确认（静态）、重点复核 | — |
+| [0x8eb5c](0x8eb5c.c) | `WebRtcSpl_DivResultInQ31` | 计算两数比值的 Q31 定点结果：以 31 次恢复除法迭代逐位确定商并处理符号。 | 已确认（静态）、重点复核 | — |
+| [0x8eba0](0x8eba0.c) | `WebRtcSpl_DivW32HiLow` | 用 32 位高/低半字比值计算定点商：基于乘法迭代近似后返回 Q 格式结果。 | 已确认（静态）、重点复核 | — |
 | [0x8ebfc](0x8ebfc.c) | `WebRtcSpl_IncreaseSeed` | 将 \*param\_1 \* 0x10dcd + 1 &amp; 0x7fffffff 写入 \*param\_1。 | 已注释 | — |
-| [0x8ec18](0x8ec18.c) | `WebRtcSpl_RandU` | 功能未能确认；可见对 WebRtcSpl\_IncreaseSeed 的调用。 | 待确认 | — |
-| [0x8ec24](0x8ec24.c) | `WebRtcSpl_RandN` | 功能未能确认；可见对 WebRtcSpl\_IncreaseSeed 的调用。 | 待确认 | — |
-| [0x8ec3c](0x8ec3c.c) | `WebRtcSpl_RandUArray` | 功能未能确认；可见对 WebRtcSpl\_RandU 的调用。 | 待确认 | — |
-| [0x8ec5c](0x8ec5c.c) | `WebRtcSpl_AllPassQMF` | 功能未能确认；检查条件 \*param\_1 &lt; 0。 | 待确认 | — |
-| [0x8eef4](0x8eef4.c) | `WebRtcSpl_AnalysisQMF` | 功能未能确认；可见对 VectorShiftLongLeft、WebRtcSpl\_AllPassQMF 的调用。 | 待确认 | — |
-| [0x8efe4](0x8efe4.c) | `WebRtcSpl_SynthesisQMF` | 功能未能确认；可见对 VectorCopyLong、VectorAdd 的调用。 | 待确认 | — |
-| [0x8f0f0](0x8f0f0.c) | `WebRtcSpl_Energy` | 功能未能确认；可见对 WebRtcSpl\_GetScalingSquare、FloatVectorNeg 的调用。 | 待确认 | — |
-| [0x8f1ec](0x8f1ec.c) | `WebRtcSpl_CrossCorrelationC` | 功能未能确认；可见对 FloatVectorNeg、VectorMultiply 的调用。 | 待确认 | — |
-| [0x8f364](0x8f364.c) | `WebRtcSpl_DotProductWithScale` | 功能未能确认；可见对 FloatVectorNeg、VectorMultiply 的调用。 | 待确认 | — |
-| [0x8f4a8](0x8f4a8.c) | `FUN_0008f4a8` | 功能未能确认；可见调用方 WebRtcSpl\_32khzTo22khzIntToInt。 | 待确认 | — |
-| [0x8f568](0x8f568.c) | `FUN_0008f568` | 功能未能确认；可见调用方 WebRtcSpl\_Resample16khzTo22khz。 | 待确认 | — |
-| [0x8f668](0x8f668.c) | `WebRtcSpl_Resample22khzTo16khz` | 功能未能确认；可见对 WebRtcSpl\_UpBy2ShortToInt、WebRtcSpl\_Resample44khzTo32khz 的调用。 | 待确认 | — |
+| [0x8ec18](0x8ec18.c) | `WebRtcSpl_RandU` | 生成 16 位均匀伪随机数：推进种子并取高 16 位。 | 已确认（静态）、重点复核 | — |
+| [0x8ec24](0x8ec24.c) | `WebRtcSpl_RandN` | 生成 16 位近似高斯伪随机数：推进种子并按高 9 位索引查找 DAT\_000bff48 表。 | 已确认（静态）、重点复核 | — |
+| [0x8ec3c](0x8ec3c.c) | `WebRtcSpl_RandUArray` | 用均匀随机数填充 16 位数组并返回长度。 | 已确认（静态）、重点复核 | — |
+| [0x8ec5c](0x8ec5c.c) | `WebRtcSpl_AllPassQMF` | 执行全通 QMF 滤波：对子带样本做状态更新、系数乘加和饱和处理。 | 已确认（静态）、重点复核 | — |
+| [0x8eef4](0x8eef4.c) | `WebRtcSpl_AnalysisQMF` | 执行 QMF 分析滤波：把宽带 PCM 分为两个半采样率子带并输出。 | 已确认（静态）、重点复核 | — |
+| [0x8efe4](0x8efe4.c) | `WebRtcSpl_SynthesisQMF` | 执行 QMF 合成滤波：把两个子带样本经全通滤波和加减组合还原为宽带 PCM。 | 已确认（静态）、重点复核 | — |
+| [0x8f0f0](0x8f0f0.c) | `WebRtcSpl_Energy` | 计算 16 位向量的能量：先确定移位量再累加平方并按该移位缩放。 | 已确认（静态）、重点复核 | — |
+| [0x8f1ec](0x8f1ec.c) | `WebRtcSpl_CrossCorrelationC` | 计算 16 位向量的互相关：对每个滞后位置做乘加并按 scale 移位输出。 | 已确认（静态）、重点复核 | — |
+| [0x8f364](0x8f364.c) | `WebRtcSpl_DotProductWithScale` | 计算两段 16 位向量的点积并按指定右移量缩放结果。 | 已确认（静态）、重点复核 | — |
+| [0x8f4a8](0x8f4a8.c) | `FUN_0008f4a8` | 对两组 9 抽头样本与滤波器系数做乘加并加 0x4000 舍入，产生两个 32 位滤波中间值。 | 已确认（静态）、重点复核 | — |
+| [0x8f568](0x8f568.c) | `FUN_0008f568` | 对两组 9 抽头样本做定点 FIR 乘加，右移 15 位并饱和为 16 位输出。 | 已确认（静态）、重点复核 | — |
+| [0x8f668](0x8f668.c) | `WebRtcSpl_Resample22khzTo16khz` | 把 22 kHz PCM 重采样到 16 kHz：先 2 倍上采样，经 44→32 kHz 重采样后再 2 倍抽取输出。 | 已确认（静态）、重点复核 | — |
 | [0x8f704](0x8f704.c) | `WebRtcSpl_ResetResample22khzTo16khz` | 按字节填充内存（memset）。 | 已注释 | — |
-| [0x8f70c](0x8f70c.c) | `WebRtcSpl_Resample16khzTo22khz` | 功能未能确认；可见对 WebRtcSpl\_UpBy2ShortToInt 的调用。 | 待确认 | — |
-| [0x8f954](0x8f954.c) | `WebRtcSpl_ResetResample16khzTo22khz` | 功能未能确认。 | 待确认 | — |
-| [0x8f96c](0x8f96c.c) | `WebRtcSpl_Resample22khzTo8khz` | 功能未能确认；可见对 WebRtcSpl\_LPBy2ShortToInt、WebRtcSpl\_Resample44khzTo32khz 的调用。 | 待确认 | — |
+| [0x8f70c](0x8f70c.c) | `WebRtcSpl_Resample16khzTo22khz` | 把 16 kHz PCM 重采样到 22 kHz：每 0x28 点经 2 倍上采样和 9 抽头滤波生成 0x6e 点输出。 | 已确认（静态）、重点复核 | — |
+| [0x8f954](0x8f954.c) | `WebRtcSpl_ResetResample16khzTo22khz` | 重置 16 kHz 到 22 kHz 重采样器的 16 个状态字。 | 已确认（静态）、重点复核 | — |
+| [0x8f96c](0x8f96c.c) | `WebRtcSpl_Resample22khzTo8khz` | 把 22 kHz PCM 重采样到 8 kHz：低通半带抽取、44→32 kHz 重采样后再抽取输出。 | 已确认（静态）、重点复核 | — |
 | [0x8fa08](0x8fa08.c) | `WebRtcSpl_ResetResample22khzTo8khz` | 按字节填充内存（memset）。 | 已注释 | — |
 | [0x8fa10](0x8fa10.c) | `WebRtcSpl_ResetResample8khzTo22khz` | 按字节填充内存（memset）。 | 已注释 | — |
-| [0x8fa18](0x8fa18.c) | `WebRtcSpl_32khzTo22khzIntToInt` | 功能未能确认；函数体调用了 FUN\_0008f4a8。 | 待确认 | — |
-| [0x8fc50](0x8fc50.c) | `WebRtcSpl_Resample8khzTo22khz` | 功能未能确认；可见对 WebRtcSpl\_UpBy2ShortToInt、WebRtcSpl\_32khzTo22khzIntToInt 的调用。 | 待确认 | — |
-| [0x8fcec](0x8fcec.c) | `WebRtcSpl_ComplexBitReverse` | 功能未能确认；检查条件 param\_2 == 8。 | 待确认 | — |
-| [0x8fd7c](0x8fd7c.c) | `WebRtcSpl_SqrtLocal` | 功能未能确认。 | 待确认 | — |
-| [0x8fdd0](0x8fdd0.c) | `WebRtcSpl_Sqrt` | 功能未能确认；可见对 WebRtcSpl\_SqrtLocal 的调用。 | 待确认 | — |
-| [0x8fe78](0x8fe78.c) | `WebRtcSpl_Init` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x8fe8c](0x8fe8c.c) | `WebRtcSpl_DownsampleBy2` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x90008](0x90008.c) | `WebRtcSpl_UpsampleBy2` | 功能未能确认。 | 待确认 | — |
-| [0x90188](0x90188.c) | `WebRtcSpl_GetScalingSquare` | 功能未能确认；可见对 SUB168、VectorCompareGreaterThanOrEqual 的调用。 | 待确认 | — |
-| [0x903e8](0x903e8.c) | `WebRtcSpl_SqrtFloor` | 功能未能确认；检查条件 param\_1 &lt; 0x40000000。 | 待确认 | — |
-| [0x9053c](0x9053c.c) | `FUN_0009053c` | 功能未能确认；可见对 VectorSub、VectorAdd 的调用。 | 待确认 | — |
-| [0x906d8](0x906d8.c) | `FUN_000906d8` | 功能未能确认；可见对 \_\_assert\_fail、WebRtcSpl\_Energy 的调用。 | 待确认 | — |
-| [0x907b0](0x907b0.c) | `WebRtcVad_CalculateFeatures` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x90c48](0x90c48.c) | `WebRtcVad_GaussianProbability` | 功能未能确认；可见对 WebRtcSpl\_DivW32W16 的调用。 | 待确认 | — |
-| [0x90cb4](0x90cb4.c) | `WebRtcVad_Create` | 功能未能确认；可见对 WebRtcSpl\_Init 的调用。 | 待确认 | — |
-| [0x90ce4](0x90ce4.c) | `WebRtcVad_Free` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
+| [0x8fa18](0x8fa18.c) | `WebRtcSpl_32khzTo22khzIntToInt` | 把 32 kHz 整数样本重采样到 22 kHz 整数样本，每 16 点输入产生 11 点输出。 | 已确认（静态）、重点复核 | — |
+| [0x8fc50](0x8fc50.c) | `WebRtcSpl_Resample8khzTo22khz` | 把 8 kHz PCM 重采样到 22 kHz：每 0x28 点经 2 倍上采样、32→22 kHz 转换和 2 倍插值输出 0x6e 点。 | 已确认（静态）、重点复核 | — |
+| [0x8fcec](0x8fcec.c) | `WebRtcSpl_ComplexBitReverse` | 对复数 FFT 数组执行位反转置换：小阶查表交换，大阶用位逆序算法交换。 | 已确认（静态）、重点复核 | — |
+| [0x8fd7c](0x8fd7c.c) | `WebRtcSpl_SqrtLocal` | 计算定点平方根的局部修正项：以高 16 位乘加迭代逼近 sqrt 结果。 | 已确认（静态）、重点复核 | — |
+| [0x8fdd0](0x8fdd0.c) | `WebRtcSpl_Sqrt` | 计算 32 位整数的定点平方根：按前导零缩放输入，调用局部平方根近似后还原规格。 | 已确认（静态）、重点复核 | — |
+| [0x8fe78](0x8fe78.c) | `WebRtcSpl_Init` | 执行 WebRtcSpl 模块的一次性初始化调用。 | 已确认（静态）、重点复核 | — |
+| [0x8fe8c](0x8fe8c.c) | `WebRtcSpl_DownsampleBy2` | 对 16 位样本做二倍抽取：用 8 个滤波状态做全通低通滤波后输出半长样本。 | 已确认（静态）、重点复核 | — |
+| [0x90008](0x90008.c) | `WebRtcSpl_UpsampleBy2` | 对 16 位样本做二倍插值：用 8 个滤波状态产生两倍长度样本。 | 已确认（静态）、重点复核 | — |
+| [0x90188](0x90188.c) | `WebRtcSpl_GetScalingSquare` | 为向量平方和计算选择防溢出的缩放移位量。 | 已确认（静态）、重点复核 | — |
+| [0x903e8](0x903e8.c) | `WebRtcSpl_SqrtFloor` | 整数平方根向下取整：按数值大小分段并用结果增量比较逼近 floor(sqrt)。 | 已确认（静态）、重点复核 | — |
+| [0x9053c](0x9053c.c) | `FUN_0009053c` | 对隔点抽取的语音样本做两级全通滤波并计算和差，输出 QMF 子带样本。 | 已确认（静态）、重点复核 | — |
+| [0x906d8](0x906d8.c) | `FUN_000906d8` | 计算一段 16 位帧的对数能量并更新两组 VAD 特征输出。 | 已确认（静态）、重点复核 | — |
+| [0x907b0](0x907b0.c) | `WebRtcVad_CalculateFeatures` | 计算 VAD 的 6 个子带对数能量特征：分帧滤波后逐带汇总。 | 已确认（静态）、重点复核 | — |
+| [0x90c48](0x90c48.c) | `WebRtcVad_GaussianProbability` | 在给定均值和方差下计算高斯概率并更新 VAD 特征统计量。 | 已确认（静态）、重点复核 | — |
+| [0x90cb4](0x90cb4.c) | `WebRtcVad_Create` | 创建并初始化 WebRTC VAD 实例。 | 已确认（静态）、重点复核 | — |
+| [0x90ce4](0x90ce4.c) | `WebRtcVad_Free` | 释放 WebRTC VAD 实例。 | 已确认（静态）、重点复核 | — |
 | [0x90cf8](0x90cf8.c) | `WebRtcVad_Init` | 将调用转交给 WebRtcVad\_InitCore。 | 已注释 | — |
-| [0x90cfc](0x90cfc.c) | `WebRtcVad_set_mode` | 功能未能确认；可见对 WebRtcVad\_set\_mode\_core 的调用。 | 待确认 | — |
-| [0x90d10](0x90d10.c) | `WebRtcVad_ValidRateAndFrameLength` | 功能未能确认；检查条件 param\_1 == 8000。 | 待确认 | — |
-| [0x90d68](0x90d68.c) | `WebRtcVad_Process` | 功能未能确认；可见对 WebRtcVad\_ValidRateAndFrameLength、WebRtcVad\_CalcVad48khz 的调用。 | 待确认 | — |
-| [0x90df8](0x90df8.c) | `WebRtcVad_set_mode_core` | 功能未能确认；根据 param\_2 分派处理分支。 | 待确认 | — |
-| [0x90f20](0x90f20.c) | `WebRtcVad_InitCore` | 功能未能确认；可见对 WebRtcSpl\_ResetResample48khzTo8khz、WebRtcVad\_set\_mode\_core 的调用。 | 待确认 | — |
-| [0x910c4](0x910c4.c) | `WebRtcVad_CalcVad8khz` | 功能未能确认；可见对 WebRtcVad\_CalculateFeatures、WebRtcVad\_GaussianProbability 的调用。 | 待确认 | — |
-| [0x91788](0x91788.c) | `WebRtcVad_CalcVad48khz` | 功能未能确认；可见对 WebRtcSpl\_Resample48khzTo8khz、WebRtcVad\_CalcVad8khz 的调用。 | 待确认 | — |
-| [0x9180c](0x9180c.c) | `WebRtcVad_CalcVad32khz` | 功能未能确认；可见对 WebRtcVad\_Downsampling、WebRtcVad\_CalcVad8khz 的调用。 | 待确认 | — |
-| [0x91844](0x91844.c) | `WebRtcVad_CalcVad16khz` | 功能未能确认；可见对 WebRtcVad\_Downsampling、WebRtcVad\_CalcVad8khz 的调用。 | 待确认 | — |
-| [0x91868](0x91868.c) | `WebRtcVad_Downsampling` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x918d8](0x918d8.c) | `WebRtcVad_FindMinimum` | 功能未能确认；可见对 \_\_assert\_fail、memmove 的调用。 | 待确认 | — |
-| [0x91b34](0x91b34.c) | `lib_webrtc_process` | 功能未能确认；可见对 WebRtcAec\_Process、WebRtcNs\_Process 的调用。 | 待确认 | — |
-| [0x91c14](0x91c14.c) | `lib_webrtc_buffer_farend` | 功能未能确认；可见对 WebRtcAec\_BufferFarend 的调用。 | 待确认 | — |
-| [0x91c4c](0x91c4c.c) | `lib_resample_pcm_48_to_8` | 功能未能确认；可见对 WebRtcSpl\_Resample48khzTo8khz 的调用。 | 待确认 | — |
-| [0x91c90](0x91c90.c) | `lib_resample_pcm_8_to_48` | 功能未能确认；可见对 WebRtcSpl\_Resample8khzTo48khz 的调用。 | 待确认 | — |
+| [0x90cfc](0x90cfc.c) | `WebRtcVad_set_mode` | 设置 VAD 检测模式并校验实例魔数。 | 已确认（静态）、重点复核 | — |
+| [0x90d10](0x90d10.c) | `WebRtcVad_ValidRateAndFrameLength` | 校验 VAD 支持的采样率及 10/20/30 ms 帧长组合。 | 已确认（静态）、重点复核 | — |
+| [0x90d68](0x90d68.c) | `WebRtcVad_Process` | 执行 VAD 检测：校验采样率和帧长后按 8/16/32/48 kHz 路径判决并归一化为 0/1/-1。 | 已确认（静态）、重点复核 | — |
+| [0x90df8](0x90df8.c) | `WebRtcVad_set_mode_core` | 配置 VAD 各模式下的检测阈值、噪声/语音概率参数和最小统计参数。 | 已确认（静态）、重点复核 | — |
+| [0x90f20](0x90f20.c) | `WebRtcVad_InitCore` | 初始化 VAD 实例内部状态：清除特征/历史缓存、重置重采样器、写入默认阈值并设为 mode 0。 | 已确认（静态）、重点复核 | — |
+| [0x910c4](0x910c4.c) | `WebRtcVad_CalcVad8khz` | 执行 8 kHz VAD 判决：提取子带特征、更新自适应噪声模型和最小统计并输出语音/非语音状态。 | 已确认（静态）、重点复核 | — |
+| [0x91788](0x91788.c) | `WebRtcVad_CalcVad48khz` | 将 48 kHz 输入分块重采样到 8 kHz 后执行 VAD 判决。 | 已确认（静态）、重点复核 | — |
+| [0x9180c](0x9180c.c) | `WebRtcVad_CalcVad32khz` | 将 32 kHz 输入经两级 2:1 抽取降到 8 kHz 后执行 VAD 判决。 | 已确认（静态）、重点复核 | — |
+| [0x91844](0x91844.c) | `WebRtcVad_CalcVad16khz` | 将 16 kHz 输入做 2:1 抽取到 8 kHz 后执行 VAD 判决。 | 已确认（静态）、重点复核 | — |
+| [0x91868](0x91868.c) | `WebRtcVad_Downsampling` | 执行二倍抽取滤波：用两路全通状态和系数 0x147b/0x570 将输入降采样一半。 | 已确认（静态）、重点复核 | — |
+| [0x918d8](0x918d8.c) | `WebRtcVad_FindMinimum` | 更新 VAD 各通道的最小能量统计：保存当前值、滑动历史窗口并递推最小跟踪值。 | 已确认（静态）、重点复核 | — |
+| [0x91b34](0x91b34.c) | `lib_webrtc_process` | 执行 WebRTC 语音增强处理链：加锁后依次运行 AEC、NS 和 AGC，并更新 AGC 状态。 | 已确认（静态）、重点复核 | — |
+| [0x91c14](0x91c14.c) | `lib_webrtc_buffer_farend` | 向 AEC 远端参考缓冲写入一帧远端语音数据。 | 已确认（静态）、重点复核 | — |
+| [0x91c4c](0x91c4c.c) | `lib_resample_pcm_48_to_8` | 把 48 kHz 下行 PCM 重采样为 8 kHz，并在 30 ms（0x3c0 样本）时处理第二段。 | 已确认（静态）、重点复核 | — |
+| [0x91c90](0x91c90.c) | `lib_resample_pcm_8_to_48` | 把 8 kHz 语音重采样为 48 kHz，并在 20 ms（0xa0 样本）时处理第二段。 | 已确认（静态）、重点复核 | — |
 | [0x91cdc](0x91cdc.c) | `lib_resampler_init` | 调用 memset 按字节填充内存。 | 已注释 | — |
 | [0x91d20](0x91d20.c) | `lib_resampler_finish` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x91d24](0x91d24.c) | `lib_webrtc_finish` | 功能未能确认；可见对 WebRtcAec\_Free、WebRtcNs\_Free 的调用。 | 待确认 | — |
-| [0x91d84](0x91d84.c) | `lib_webrtc_init` | 功能未能确认；可见对 lib\_webrtc\_finish、WebRtcAec\_Create 的调用。 | 待确认 | — |
-| [0x91e88](0x91e88.c) | `cvsd_plc_rcos` | 功能未能确认；检查条件 param\_1 &lt; 9。 | 待确认 | — |
-| [0x91ea8](0x91ea8.c) | `cvsd_plc_pattern_match` | 功能未能确认；可见对 VectorSignedToFloat、NAN 的调用。 | 待确认 | — |
-| [0x91f4c](0x91f4c.c) | `cvsd_plc_amplitude_match` | 功能未能确认；可见对 VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x91fe8](0x91fe8.c) | `cvsd_plc_crop_sample` | 功能未能确认。 | 待确认 | — |
+| [0x91d24](0x91d24.c) | `lib_webrtc_finish` | 释放 WebRTC 语音增强链并清空全局实例与状态。 | 已确认（静态）、重点复核 | — |
+| [0x91d84](0x91d84.c) | `lib_webrtc_init` | 按选项位初始化 WebRTC 语音增强模块：创建并配置 AEC、AGC、NS 实例。 | 已确认（静态）、重点复核 | — |
+| [0x91e88](0x91e88.c) | `cvsd_plc_rcos` | 查询 CVSD PLC 余弦窗系数表，越界返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x91ea8](0x91ea8.c) | `cvsd_plc_pattern_match` | 在 256 个候选偏移上对 32 点历史/模板片段做归一化互相关，返回最佳匹配位置。 | 已确认（静态）、重点复核 | — |
+| [0x91f4c](0x91f4c.c) | `cvsd_plc_amplitude_match` | 估计 CVSD PLC 幅度匹配增益：将两段样本转浮点后供丢失帧幅度缩放使用。 | 已确认（静态）、重点复核 | — |
+| [0x91fe8](0x91fe8.c) | `cvsd_plc_crop_sample` | 将浮点补偿样本钳位到 16 位 PCM 范围并取整返回。 | 已确认（静态）、重点复核 | — |
 | [0x92028](0x92028.c) | `lib_cvsd_plc_init` | 按字节填充内存（memset）。 | 已注释 | — |
-| [0x9203c](0x9203c.c) | `lib_cvsd_plc_process_data` | 功能未能确认；可见对 VectorSignedToFloat、cvsd\_plc\_crop\_sample 的调用。 | 待确认 | — |
+| [0x9203c](0x9203c.c) | `lib_cvsd_plc_process_data` | 执行 CVSD 丢包隐藏处理：正常帧复制并更新历史，丢包帧利用历史做模式匹配、幅度匹配和余弦窗淡入淡出生成长度匹配的补偿 PCM。 | 已确认（静态）、重点复核 | — |
 | [0x92b1c](0x92b1c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xa227c](0xa227c.c) | `FUN_000a227c` | BW2231 内嵌 QCA 补丁 0x19b08，调用多个安装函数，按顺序把补丁内的 Thumb 指针写入回调表。 | 内层指令已复核、重点复核、只读候选 | — |
 | [0xa246c](0xa246c.c) | `<EXTERNAL>::thunk_EXT_FUN_10097e8a` | BW2231 内嵌 QCA 补丁 0x19cf8 保存并恢复 r0，以栈中改写的 PC 尾跳至 Thumb 地址 0x10097e8a，透传其余参数寄存器。 | 内层指令已复核、重点复核、只读候选 | — |

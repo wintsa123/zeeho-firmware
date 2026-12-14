@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、__isoc99_sscanf 的调用。
+// 功能：判断字符串是否为合法 IPv4 地址；入参 param_1、param_2，主要调用 __isoc99_sscanf，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_is_ipv4
 // 地址：0x554980
 // 组件：libaws-cpp-sdk-core.so

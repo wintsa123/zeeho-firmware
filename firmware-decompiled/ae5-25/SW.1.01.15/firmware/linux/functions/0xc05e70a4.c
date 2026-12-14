@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar2 偏移 0x3c 处的操作。
+// 功能：按按键值查找或分配 MT 槽位：遍历已有槽位 key 匹配，未命中时选空闲槽位并记录 key。
 // 名称：input_mt_get_slot_by_key
 // 地址：0xc05e70a4
 // 组件：Linux

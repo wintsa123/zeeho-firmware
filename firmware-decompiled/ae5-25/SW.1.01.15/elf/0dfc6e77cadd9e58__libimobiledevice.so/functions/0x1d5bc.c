@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、plist_new_dict 的调用。
+// 功能：实现 mobile_image_mounter_upload_image：处理相关业务逻辑；调用 mutex_lock、plist_new_dict、plist_new_string、plist_dict_set_item、plist_new_data，使用字符串 "ReceiveBytes"，并访问全局量 LAB_0001d6e4，根据条件分支处理。
 // 名称：mobile_image_mounter_upload_image
 // 地址：0x1d5bc
 // 组件：libimobiledevice.so

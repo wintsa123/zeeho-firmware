@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_override_creds、ovl_path_type 的调用。
+// 功能：确保 overlay dentry 完成 copy-up：在覆盖凭证下检查路径类型，已在 upper 直接返回；否则向上寻找已有 upper 的祖先，从该层起逐级对下层对象调用 ovl_copy_up_one 复制副本，最后重估状态并还原凭证。
 // 名称：ovl_copy_up
 // 地址：0xc04ec784
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __request_resource、warn_slowpath_null 的调用。
+// 功能：将新资源插入资源树，处理与现有资源的包含或冲突关系，必要时调整父子关系。
 // 名称：__insert_resource
 // 地址：0xc0421b14
 // 组件：Linux

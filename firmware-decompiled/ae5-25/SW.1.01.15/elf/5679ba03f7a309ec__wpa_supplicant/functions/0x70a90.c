@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN_000b17d0、FUN_000b17b6、FUN_000b17a2、FUN_000b13c6，使用字符串 "EAP-pwd: unable to malloc space for prf buffe…"，并访问全局量 LAB_00070b04，根据条件分支处理。
 // 名称：FUN_00070a90
 // 地址：0x70a90
 // 组件：wpa_supplicant

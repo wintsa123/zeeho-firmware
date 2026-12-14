@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：处理 DVD_AUTH：按 DVD 认证子命令拷贝用户参数、构造并执行 SCSI/SEND KEY 类命令，把认证结果复制给用户。
 // 名称：mmc_ioctl_dvd_auth
 // 地址：0xc05b6334
 // 组件：Linux

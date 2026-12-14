@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QJsonObject::QJsonObject 的调用。
+// 功能：实现 metaData：处理相关业务逻辑；调用 QPluginLoader::metaData、QJsonObject::QJsonObject，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：metaData
 // 地址：0x41593126
 // 组件：libQt5Core.so.5.3.2

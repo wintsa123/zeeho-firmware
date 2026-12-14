@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0xe 处的操作。
+// 功能：准备复合页：写 compound_order 与 compound_dtor，置 PG_head 标志，并初始化所有尾页的 refcount、mapping 与 compound_head 指针。
 // 名称：prep_compound_page
 // 地址：0xc04661e4
 // 组件：Linux

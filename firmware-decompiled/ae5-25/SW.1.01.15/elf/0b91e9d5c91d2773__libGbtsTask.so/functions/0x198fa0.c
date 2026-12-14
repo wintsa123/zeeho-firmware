@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0xbe 处的操作。
+// 功能：实现 CsrBtCmDmStoreCacheParams：设置、写入或发送数据；调用 FUN_00198c58、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmStoreCacheParams
 // 地址：0x198fa0
 // 组件：libGbtsTask.so

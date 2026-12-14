@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_strnequal、time 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 curl_strnequal、FUN_00046dd0、FUN_00020dc4、FUN_0001e740、FUN_00020e30，使用字符串 "Content-Length:"，并访问全局量 DAT_00075874，根据条件分支处理。
 // 名称：FUN_00030348
 // 地址：0x30348
 // 组件：libcurl.so

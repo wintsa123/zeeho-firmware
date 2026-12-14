@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_acl_alloc、HintPreloadData 的调用。
+// 功能：从 xattr 数据反序列化 POSIX ACL：value 为空返回 NULL；size<4 返回 -EINVAL；版本字段不为 2 返回 -EOPNOTSUPP(0xffffffa1)；剩余数据须 8 字节对齐，条目数=剩余/8，为 0 返回 NULL；posix_acl_alloc 分配（失败 -ENOMEM）；逐条读取 e_tag/e_perm/e_id，仅允许 USER_OBJ/USER/GROUP_OBJ/GROUP/MASK/OTHER，NAMED_USER/NAMED_GROUP 要求 e_id 非 -1，否则释放已分配 ACL 并返回 -EINVAL；全部读完返回 ACL
 // 名称：posix_acl_from_xattr
 // 地址：0xc04c1d74
 // 组件：Linux

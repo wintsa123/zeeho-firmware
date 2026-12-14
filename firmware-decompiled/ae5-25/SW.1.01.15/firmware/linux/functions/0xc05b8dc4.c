@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var 的调用。
+// 功能：生成 USB 设备 uevent 变量：输出 BUSNUM 与 DEVNUM 环境字段。
 // 名称：usb_dev_uevent
 // 地址：0xc05b8dc4
 // 组件：Linux

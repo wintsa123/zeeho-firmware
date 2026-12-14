@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、fib_get_table 的调用。
+// 功能：在指定设备与表号的FIB表中查询地址类型，用于策略路由场景的地址分类。
 // 名称：inet_addr_type_dev_table
 // 地址：0xc067d1ac
 // 组件：Linux

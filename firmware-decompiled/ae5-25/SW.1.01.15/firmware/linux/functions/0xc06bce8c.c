@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipip6_tunnel_unlink、synchronize_net 的调用。
+// 功能：更新SIT隧道参数：先unlink旧桶并synchronize_net，赋值新的local/remote/tos/ttl后relink，重新bind_dev并netdev_state_change。
 // 名称：ipip6_tunnel_update
 // 地址：0xc06bce8c
 // 组件：Linux

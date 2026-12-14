@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opendir、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00013aac、opendir、__errno_location、fprintf、strerror，使用字符串 "%s: error!: cannot open "%s" "，并访问全局量 LAB_00012024，根据条件分支处理。
 // 名称：FUN_000123a0
 // 地址：0x123a0
 // 组件：flash_erase

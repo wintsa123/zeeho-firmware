@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：销毁 QString 类型 QList 模板实例的元素区：从元素末尾逆序调用 QString::~QString，再释放 QListData。
 // 名称：FUN_000502ea
 // 地址：0x502ea
 // 组件：libapis.so.1.0.0

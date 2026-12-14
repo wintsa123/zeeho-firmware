@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、posix::GetEnv 的调用。
+// 功能：从 gtest 环境变量读取布尔开关：变量不存在用默认值，存在时按是否等于 "0" 判定，其余值为真。
 // 名称：BoolFromGTestEnv
 // 地址：0xa4d38
 // 组件：libtesting-resources.so

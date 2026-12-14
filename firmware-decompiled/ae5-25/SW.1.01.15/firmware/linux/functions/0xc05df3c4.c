@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf 的调用。
+// 功能：设备描述符 bDeviceSubClass sysfs 写入：用 sscanf %d 解析十进制子类号，成功写入全局 DAT_c082ab49，解析失败返回 -EINVAL。
 // 名称：bDeviceSubClass_store
 // 地址：0xc05df3c4
 // 组件：Linux

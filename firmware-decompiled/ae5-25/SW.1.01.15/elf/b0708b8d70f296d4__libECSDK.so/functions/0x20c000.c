@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 DSO_set_method：设置、写入或发送数据；返回处理结果。
 // 名称：DSO_set_method
 // 地址：0x20c000
 // 组件：libECSDK.so

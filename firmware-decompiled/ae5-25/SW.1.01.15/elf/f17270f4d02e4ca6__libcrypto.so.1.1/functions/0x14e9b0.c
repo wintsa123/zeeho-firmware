@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_free 的调用。
+// 功能：实现 OPENSSL_sk_pop_free：清理、释放相关资源或注销对象；调用 OPENSSL_sk_free，操作全局量 LAB_0014e9e4，根据条件分支处理，包含循环遍历。
 // 名称：OPENSSL_sk_pop_free
 // 地址：0x14e9b0
 // 组件：libcrypto.so.1.1

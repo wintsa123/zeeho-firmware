@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getFormatInfo 的调用。
+// 功能：写入 Micro QR 格式信息：用 MQRspec_getFormatInfo 取值，先沿列写 8 位、再沿行写 7 位到矩阵保留位置。
 // 名称：FUN_00179d34
 // 地址：0x179d34
 // 组件：libdashclustoractivity.so

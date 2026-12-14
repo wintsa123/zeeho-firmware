@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parcel::dataPosition、Parcel::dataSize 的调用。
+// 功能：实现 talkWithDriver：处理相关业务逻辑；调用 android::IPCThreadState::talkWithDriver、Parcel::dataPosition、Parcel::dataSize、Parcel::data、Parcel::dataCapacity，操作全局量 LAB_0002d27a，根据条件分支处理，包含循环遍历。
 // 名称：talkWithDriver
 // 地址：0x2d268
 // 组件：libbinder.so

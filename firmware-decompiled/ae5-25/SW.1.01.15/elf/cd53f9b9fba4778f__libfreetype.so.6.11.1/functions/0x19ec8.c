@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Outline_Get_CBox、FT_MSB 的调用。
+// 功能：实现 FT_Outline_Get_Orientation：查询、读取或获取所需数据；调用 FT_Outline_Get_CBox、FT_MSB，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FT_Outline_Get_Orientation
 // 地址：0x19ec8
 // 组件：libfreetype.so.6.11.1

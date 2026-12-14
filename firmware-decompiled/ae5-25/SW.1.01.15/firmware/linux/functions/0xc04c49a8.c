@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、CARRY4 的调用。
+// 功能：oom_adj_write：写 /proc/pid/oom_adj；解析至多 12 字节整数，限制取值 -16..15（-17 特例），按 val*1000/17 换算成 oom_score_adj，val==15 特例映射为 1000，最后调用 __set_oom_adj 更新。
 // 名称：oom_adj_write
 // 地址：0xc04c49a8
 // 组件：Linux

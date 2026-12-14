@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_check_len、begin 的调用。
+// 功能：实现 _M_fill_insert：设置、写入或发送数据；调用 _M_check_len、begin、_M_allocate、_M_get_Tp_allocator、__uninitialized_fill_n_a<unsigned_char*,unsigned_int,unsigned_char,unsigned_char>，使用字符串 "vector::_M_fill_insert"，根据条件分支处理，读写参数对象字段。
 // 名称：_M_fill_insert
 // 地址：0x1a5374
 // 组件：libalibabacloud-oss-cpp-sdk.so

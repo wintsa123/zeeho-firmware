@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DAT_000d077d 执行掩码为 1 的按位异或操作。
+// 功能：BaseWidget::show4HzBlinkLight：4Hz 闪烁灯刷新槽——根据 this+0xd4 的闪烁对象模式调用 on/off 虚函数（模式 3/模式 2/其他），并翻转全局闪烁相位 DAT_000d077d。
 // 名称：show4HzBlinkLight
 // 地址：0x63374
 // 组件：libcfeasyconnect.so

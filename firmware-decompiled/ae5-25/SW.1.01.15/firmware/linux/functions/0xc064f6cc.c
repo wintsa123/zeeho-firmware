@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prandom_u32、HintPreloadData 的调用。
+// 功能：xt statistic 匹配器：按模式（随机概率或 nth）更新计数器状态，随机模式用 prandom_u32 与阈值比较决定是否匹配，返回 0/1 并处理取反。
 // 名称：statistic_mt
 // 地址：0xc064f6cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。
+// 功能：实现 borrow：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::borrow、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel，使用字符串 "borrow"，根据条件分支处理，返回处理结果。
 // 名称：borrow
 // 地址：0x21064
 // 组件：libresourcemanager_client.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、VectorSignedToFloat 的调用。
+// 功能：实现 av_pkt_dump_log2：输出日志或调试信息；调用 av_log、VectorSignedToFloat、FUN_000ad8a4、av_hex_dump，使用字符串 "stream #%d: "，并访问全局量 DAT_000b2380，根据条件分支处理。
 // 名称：av_pkt_dump_log2
 // 地址：0x37454
 // 组件：libavformat.so.56.15.102

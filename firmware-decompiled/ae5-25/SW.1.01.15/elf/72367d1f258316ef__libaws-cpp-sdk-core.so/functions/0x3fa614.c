@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release 的调用。
+// 功能：通过虚析构释放 StdIOStreamInputStream：调用对象虚表首项析构，再 aws_mem_release 归还 wrapper 内存。
 // 名称：Delete<Aws::Crt::Io::StdIOStreamInputStream>
 // 地址：0x3fa614
 // 组件：libaws-cpp-sdk-core.so

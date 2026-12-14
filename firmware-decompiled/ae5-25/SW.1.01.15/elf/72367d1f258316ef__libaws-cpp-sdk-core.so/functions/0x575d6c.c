@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_CreateNull、cJSON_Delete 的调用。
+// 功能：向 cJSON 对象添加 null 成员：创建 null 节点并加入，失败时删除新节点并返回空
 // 名称：cJSON_AddNullToObject
 // 地址：0x575d6c
 // 组件：libaws-cpp-sdk-core.so

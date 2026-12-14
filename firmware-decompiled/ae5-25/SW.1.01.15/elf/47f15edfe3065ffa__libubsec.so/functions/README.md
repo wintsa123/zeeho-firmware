@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 60 · 未确认 12 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 60 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10dfc → 0x11050 → 0x12fd0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12d40 → 0x12d50 → 0x11168 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -63,16 +63,16 @@
 | [0x1102c](0x1102c.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x11050](0x11050.c) | `FUN_00011050` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11100](0x11100.c) | `_FINI_0` | ELF 退出清理，0x1b75c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11020 调用 \_\_cxa\_finalize，再调用 0x11050 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
-| [0x11168](0x11168.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | — |
-| [0x111b0](0x111b0.c) | `FUN_000111b0` | 功能未能确认；可见对 CRYPTO\_free、ERR\_unload\_strings 的调用。 | 待确认 | — |
-| [0x11238](0x11238.c) | `FUN_00011238` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x114a0](0x114a0.c) | `FUN_000114a0` | 功能未能确认；可见对 BN\_num\_bits、ERR\_get\_next\_error\_library 的调用。 | 待确认 | — |
-| [0x11634](0x11634.c) | `FUN_00011634` | 功能未能确认；可见对 BN\_new、BN\_num\_bits 的调用。 | 待确认 | — |
-| [0x11bbc](0x11bbc.c) | `FUN_00011bbc` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x11e8c](0x11e8c.c) | `FUN_00011e8c` | 功能未能确认；可见对 DSO\_load、ERR\_get\_next\_error\_library 的调用。 | 待确认 | — |
-| [0x1228c](0x1228c.c) | `FUN_0001228c` | 功能未能确认；可见对 BN\_init、BN\_new 的调用。 | 待确认 | — |
-| [0x12658](0x12658.c) | `FUN_00012658` | 功能未能确认；可见对 BN\_num\_bits、RSA\_PKCS1\_SSLeay 的调用。 | 待确认 | — |
-| [0x12974](0x12974.c) | `FUN_00012974` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x12d40](0x12d40.c) | `v_check` | 功能未能确认；检查条件 param\_1 &lt; 0x20000。 | 待确认 | — |
-| [0x12d50](0x12d50.c) | `bind_engine` | 功能未能确认；可见对 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions 的调用。 | 待确认 | — |
+| [0x11168](0x11168.c) | `_INIT_0` | 实现 \_INIT\_0：初始化、分配或创建对象并建立所需关联；调用 block、\_Jv\_RegisterClasses，操作全局量 DAT\_0001b400，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x111b0](0x111b0.c) | `FUN_000111b0` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO\_free、ERR\_unload\_strings，操作全局量 DAT\_0001b760、DAT\_0001b600，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11238](0x11238.c) | `FUN_00011238` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、CRYPTO\_free、BUF\_strdup，使用字符串 "e\_ubsec.c"，并访问全局量 DAT\_0001b764，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x114a0](0x114a0.c) | `FUN_000114a0` | 内部函数：作为内部辅助例程执行数据处理；调用 BN\_num\_bits、ERR\_get\_next\_error\_library、ERR\_put\_error、DH\_OpenSSL，使用字符串 "/dev/ubskey"，并访问全局量 DAT\_0001b774，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11634](0x11634.c) | `FUN_00011634` | 内部函数：作为内部辅助例程执行数据处理；调用 BN\_new、BN\_num\_bits、bn\_expand2、BN\_rand\_range、ERR\_get\_next\_error\_library，使用字符串 "/dev/ubskey"，并访问全局量 LAB\_000118b4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11bbc](0x11bbc.c) | `FUN_00011bbc` | 内部函数：作为内部辅助例程执行数据处理；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、BN\_num\_bits、bn\_expand2、BN\_mod\_exp，使用字符串 "e\_ubsec.c"，并访问全局量 DAT\_0001b768，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11e8c](0x11e8c.c) | `FUN_00011e8c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 DSO\_load、ERR\_get\_next\_error\_library、ERR\_put\_error、DSO\_bind\_func、DSO\_free，使用字符串 "ubsec"，并访问全局量 DAT\_0001b768，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1228c](0x1228c.c) | `FUN_0001228c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 BN\_init、BN\_new、BN\_free、bn\_expand2、ERR\_get\_next\_error\_library，使用字符串 "e\_ubsec.c"，并访问全局量 LAB\_00012528，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12658](0x12658.c) | `FUN_00012658` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN\_num\_bits、RSA\_PKCS1\_SSLeay、ERR\_get\_next\_error\_library、ERR\_put\_error、bn\_expand2，使用字符串 "e\_ubsec.c"，并访问全局量 DAT\_0001b604，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12974](0x12974.c) | `FUN_00012974` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、BN\_num\_bits、bn\_expand2、RSA\_PKCS1\_SSLeay，使用字符串 "e\_ubsec.c"，并访问全局量 DAT\_0001b764，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12d40](0x12d40.c) | `v_check` | 实现 v\_check：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0x20000，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12d50](0x12d50.c) | `bind_engine` | 实现 bind\_engine：初始化、分配或创建对象并建立所需关联；调用 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions、CRYPTO\_set\_locking\_callback、CRYPTO\_set\_add\_lock\_callback、CRYPTO\_set\_dynlock\_create\_callback，使用字符串 "ubsec"，并访问全局量 DAT\_0001b6d0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x12fd0](0x12fd0.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

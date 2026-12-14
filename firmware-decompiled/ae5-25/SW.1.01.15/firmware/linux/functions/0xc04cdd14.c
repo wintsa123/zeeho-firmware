@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：kernfs 文件 open 实现：取节点 kn 与 kernfs_ops，校验打开模式与 ops 的 read/write 能力及 seq_file 标志；分配 kernfs_open_file、初始化 of->mutex，按 ops 需要分配 4KB 预分配缓冲或 seq_file；把 of 挂入 kn->open_node 打开文件链表并递增 open_count，初始化或复用 open_node 的 poll 等待队列；失败清理 seq_release 并释放内存，返回 -EACCES(-13)、-ENOMEM(-12)、-EINVAL(-22) 等。
 // 名称：kernfs_fop_open
 // 地址：0xc04cdd14
 // 组件：Linux

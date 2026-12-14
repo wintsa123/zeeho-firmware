@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset、ns_to_timespec 的调用。
+// 功能：填充接收时间戳控制消息：在 skb 无时间戳时取当前时间，按 SO_TIMESTAMPING/SO_TIMESTAMP 选择 ns_to_timespec 或 ns_to_timeval，并通过 put_cmsg 上报 SCM_TIMESTAMPING/SCM_TIMESTAMP。
 // 名称：__sock_recv_timestamp
 // 地址：0xc06167f0
 // 组件：Linux

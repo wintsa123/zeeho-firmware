@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的设置路径（rtc_irq_set_state），调用 rtc_update_hrtimer。
+// 功能：切换 RTC 周期中断状态：持锁检查已注册的 irq_task，开启时更新 hrtimer 并置 irq_data 的启用标志，关闭时取消定时器并清标志。
 // 名称：rtc_irq_set_state
 // 地址：0xc05e9c60
 // 组件：Linux

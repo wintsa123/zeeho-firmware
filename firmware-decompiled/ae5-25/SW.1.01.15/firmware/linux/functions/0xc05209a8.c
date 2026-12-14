@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的释放路径（blk_mq_free_hctx_request），调用 __blk_mq_free_request。
+// 功能：按请求所属 hw_ctx 与 tags 调用 __blk_mq_free_request 释放请求，作为 mq 请求释放的 hctx 包装路径。
 // 名称：blk_mq_free_hctx_request
 // 地址：0xc05209a8
 // 组件：Linux

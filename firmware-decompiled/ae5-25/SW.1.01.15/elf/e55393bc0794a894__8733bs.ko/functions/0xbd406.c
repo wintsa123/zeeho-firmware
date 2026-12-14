@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x216 处的操作。
+// 功能：实现 cfg_efuse_auto_check_87xx：检查条件或比较数据并返回判断结果；使用字符串 "[TRACE]%s ===> "，读写参数对象字段，返回处理结果。
 // 名称：cfg_efuse_auto_check_87xx
 // 地址：0xbd406
 // 组件：8733bs.ko

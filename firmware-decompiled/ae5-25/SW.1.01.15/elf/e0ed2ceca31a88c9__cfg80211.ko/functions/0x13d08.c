@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kmem_cache_alloc 的调用。
+// 功能：实现 regulatory_hint：处理相关业务逻辑；调用 warn_slowpath_null、kmem_cache_alloc、get_wiphy_idx、FUN_00013c0c，使用字符串 "net/wireless/reg.c"，并访问全局量 DAT_00038910，根据条件分支处理。
 // 名称：regulatory_hint
 // 地址：0x13d08
 // 组件：cfg80211.ko

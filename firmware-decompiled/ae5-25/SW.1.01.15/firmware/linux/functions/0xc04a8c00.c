@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_bad_inode 的调用。
+// 功能：按名称解析 xattr 处理器：遍历 inode->i_op->xattr_handlers 数组，匹配前缀（带或不带 '.' 后缀的特例）后调整名字指针并返回对应 handler；优先走前缀匹配，否则检查坏 inode，未匹配返回 -EOPNOTSUPP
 // 名称：xattr_resolve_name
 // 地址：0xc04a8c00
 // 组件：Linux

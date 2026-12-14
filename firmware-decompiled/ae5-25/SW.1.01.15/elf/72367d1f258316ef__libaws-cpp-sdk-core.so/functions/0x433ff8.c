@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、__aeabi_uldivmod 的调用。
+// 功能：64 位乘除 a*c/b 的防溢出计算：用 __aeabi_uldivmod 求 a/b 的商和余数，分别计算 q*c 与 (a%b)*c/b 后用检查乘法/加法合并，避免直接 a*c 溢出；out 参数为可选余数辅助输出
 // 名称：FUN_00433ff8
 // 地址：0x433ff8
 // 组件：libaws-cpp-sdk-core.so

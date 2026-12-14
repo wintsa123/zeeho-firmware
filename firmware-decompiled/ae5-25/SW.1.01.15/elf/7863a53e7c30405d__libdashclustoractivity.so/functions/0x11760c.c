@@ -1,4 +1,4 @@
-// 功能：功能未能确认；菜单 slot_keyRight 中可见启动定时器，间接调用目标待核。
+// 功能：Menu::slot_keyRight：记录带标志位的调试日志；操作标志开启时重启定时器并调用内部控件虚函数（偏移 0xdc）处理右键。
 // 名称：slot_keyRight
 // 地址：0x11760c
 // 组件：libdashclustoractivity.so

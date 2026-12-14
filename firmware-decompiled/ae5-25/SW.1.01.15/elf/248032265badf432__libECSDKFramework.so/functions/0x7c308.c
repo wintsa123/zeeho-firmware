@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::Value、builtin_strncpy 的调用。
+// 功能：Json::StreamWriterBuilder::validate：检查设置对象成员名是否属于合法键集合（indentation、commentStyle、enableYAMLCompatibility、dropNullPlaceholders、useSpecialFloats、emitUTF8、precision、precisionType），把未知键连同默认值写入 invalid，并返回 invalid 是否为空（校验是否通过）。
 // 名称：validate
 // 地址：0x7c308
 // 组件：libECSDKFramework.so

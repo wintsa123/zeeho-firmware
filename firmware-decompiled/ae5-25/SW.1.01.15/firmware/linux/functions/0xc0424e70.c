@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：内核内设置信号处理函数：写 sighand->action，若为 SIG_IGN 则清空该信号在共享与私有队列中的挂起项并重新计算 pending。
 // 名称：kernel_sigaction
 // 地址：0xc0424e70
 // 组件：Linux

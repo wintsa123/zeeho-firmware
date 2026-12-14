@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable 的调用。
+// 功能：校验 timex 结构：检查 mode 权限（CAP_SYS_TIME）、字段取值范围以及 PPS/频率相关组合，返回 -EINVAL 或 -EPERM。
 // 名称：ntp_validate_timex
 // 地址：0xc044b7b8
 // 组件：Linux

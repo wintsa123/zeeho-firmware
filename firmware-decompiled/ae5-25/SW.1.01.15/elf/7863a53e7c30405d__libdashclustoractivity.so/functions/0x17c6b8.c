@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：qt_plugin_instance：Qt 插件单例实例函数，使用 __cxa_guard 保护一次性初始化 DAT_021370f8/fc，若 QPointer 失效则 new DashClustorActivity 并 assign 给全局弱指针，返回活动实例指针。
 // 名称：qt_plugin_instance
 // 地址：0x17c6b8
 // 组件：libdashclustoractivity.so

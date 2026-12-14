@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fileno、__errno_location 的调用。
+// 功能：实现 pclose_ext：处理相关业务逻辑；调用 fileno、__errno_location、pclose、pclose_ext_tmp，操作全局量 DAT_00133130，根据条件分支处理，读写参数对象字段。
 // 名称：pclose_ext
 // 地址：0x23e5c
 // 组件：libGbtsDriver.so

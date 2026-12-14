@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setlocale、textdomain 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 setlocale、textdomain、bindtextdomain、bind_textdomain_codeset、FUN_0000a7e8，使用字符串 "glib20"，并访问全局量 DAT_000157f0，根据条件分支处理。
 // 名称：FUN_0000adb8
 // 地址：0xadb8
 // 组件：gsettings

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_rcu_alloc、get_seconds 的调用。
+// 功能：创建新的消息队列：分配 msg_queue（带 RCU 头），初始化 q_perm 的 key/uid/gid/mode，设置 q_stime/q_cbytes/q_qnum 等，调用 ipc_addid 注册。
 // 名称：newque
 // 地址：0xc04fb908
 // 组件：Linux

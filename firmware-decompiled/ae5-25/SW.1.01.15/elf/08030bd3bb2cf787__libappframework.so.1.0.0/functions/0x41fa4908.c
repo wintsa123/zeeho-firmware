@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：返回 ImplicitRule 的目标名称 QString（+0xc 处的拷贝并增加引用计数）。
 // 名称：getTarget
 // 地址：0x41fa4908
 // 组件：libappframework.so.1.0.0

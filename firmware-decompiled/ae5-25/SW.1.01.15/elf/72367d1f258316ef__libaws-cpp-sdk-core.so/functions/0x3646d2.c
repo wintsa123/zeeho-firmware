@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
+// 功能：把 vector<unsigned char> 的 end 指针缩减到新位置并返回，不负责释放容量，用于末尾区间逻辑删除。
 // 名称：_M_erase_at_end
 // 地址：0x3646d2
 // 组件：libaws-cpp-sdk-core.so

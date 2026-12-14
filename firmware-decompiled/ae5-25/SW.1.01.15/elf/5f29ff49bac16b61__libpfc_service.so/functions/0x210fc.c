@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、ioctl 的调用。
+// 功能：实现 pfc_gpio_mode：处理相关业务逻辑；调用 spplfctrl::PlatformControl::pfc_gpio_mode、open64、ioctl、__android_log_print、close，使用字符串 "/dev/sp_gpio"，并访问全局量 LAB_00021130，按多分支选择处理路径。
 // 名称：pfc_gpio_mode
 // 地址：0x210fc
 // 组件：libpfc_service.so

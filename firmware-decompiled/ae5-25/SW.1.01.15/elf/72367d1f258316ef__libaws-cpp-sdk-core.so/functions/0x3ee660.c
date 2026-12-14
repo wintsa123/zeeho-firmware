@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get 的调用。
+// 功能：把 shared_ptr<CredentialsProvider> 向下转换为 shared_ptr<ICredentialsProvider>：用同一控制块和外层接口指针构造别名 shared_ptr。
 // 名称：static_pointer_cast<Aws::Crt::Auth::ICredentialsProvider,Aws::Crt::Auth::CredentialsProvider>
 // 地址：0x3ee660
 // 组件：libaws-cpp-sdk-core.so

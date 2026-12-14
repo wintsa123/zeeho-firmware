@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal_create_group、sysfs_remove_group 的调用。
+// 功能：遍历属性组数组，对每个组调用 internal_create_group 建立；中途失败时逆序删除已创建的组。
 // 名称：sysfs_create_groups
 // 地址：0xc04cf288
 // 组件：Linux

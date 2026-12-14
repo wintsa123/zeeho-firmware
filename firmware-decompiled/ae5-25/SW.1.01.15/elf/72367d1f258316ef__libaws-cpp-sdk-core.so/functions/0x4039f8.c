@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_buf 的调用。
+// 功能：读取消息 CRC：按 total_len 定位尾部 4 字节并用 aws_byte_cursor_read_be32 取出 message_crc。
 // 名称：aws_event_stream_message_message_crc
 // 地址：0x4039f8
 // 组件：libaws-cpp-sdk-core.so

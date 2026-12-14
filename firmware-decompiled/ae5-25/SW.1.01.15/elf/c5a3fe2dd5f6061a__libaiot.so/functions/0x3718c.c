@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_http_setopt、core_http_connect 的调用。
+// 功能：实现 aiot_http_auth：处理相关业务逻辑；调用 FUN_00036ef4、core_http_setopt、core_http_connect、core_auth_http_body、core_sprintf，使用字符串 "sdk-c-4.2.0"，并访问全局量 LAB_00036fec_1，根据条件分支处理。
 // 名称：aiot_http_auth
 // 地址：0x3718c
 // 组件：libaiot.so

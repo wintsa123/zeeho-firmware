@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xc 处的操作。
+// 功能：实现 index：处理相关业务逻辑；调用 QFileSystemModel::index、FUN_4191c288、FUN_4191c8d0、FUN_41920af4、FUN_4186dff2，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：index
 // 地址：0x4191deb4
 // 组件：libQt5Widgets.so.5.3.2

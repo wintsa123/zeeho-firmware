@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的初始化路径（blk_mq_init），调用 __cpuhp_setup_state。
+// 功能：初始化 blk-mq 的 CPU 热插拔状态：注册 block/mq:dead 与 block/mq:prepare 两个 cpuhp 状态，用于管理每 CPU 软件队列在 CPU 下线/准备时的处理。
 // 名称：blk_mq_init
 // 地址：0xc07e9400
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UTF8GenericScan 的调用。
+// 功能：实现 UTF8GenericScanFastAscii：解析输入并执行相应处理流程；调用 google::protobuf::internal::UTF8GenericScanFastAscii、UTF8GenericScan，操作全局量 LAB_0005ec6e，根据条件分支处理，包含循环遍历。
 // 名称：UTF8GenericScanFastAscii
 // 地址：0x5ec4c
 // 组件：libprotobuf.so.8.0.0

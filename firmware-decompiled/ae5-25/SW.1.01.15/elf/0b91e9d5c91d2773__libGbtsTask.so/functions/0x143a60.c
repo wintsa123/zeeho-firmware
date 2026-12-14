@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、CsrBtSppAppStartActivate 的调用。
+// 功能：实现 spp_activate_callback：处理相关业务逻辑；调用 memcmp、CsrBtSppAppStartActivate、spp_get_server_connection_by_uuid、ap_is_log_enable、get_log_level，使用字符串 "hicar uuid1 already reg"，并访问全局量 LAB_00143aea，根据条件分支处理。
 // 名称：spp_activate_callback
 // 地址：0x143a60
 // 组件：libGbtsTask.so

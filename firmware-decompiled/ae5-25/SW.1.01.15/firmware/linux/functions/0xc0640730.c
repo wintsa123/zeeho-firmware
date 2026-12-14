@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcf_action_copy_stats 的调用。
+// 功能：导出 tcf_exts 首个动作的统计信息：存在动作时调用 tcf_action_copy_stats 把统计写入 skb，返回结果符号位（0 或 -1）。
 // 名称：tcf_exts_dump_stats
 // 地址：0xc0640730
 // 组件：Linux

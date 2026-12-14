@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_attrdata、nlmsg_attrlen 的调用。
+// 功能：实现 nlmsg_find_attr：查询、读取或获取所需数据；调用 nlmsg_attrdata、nlmsg_attrlen、nla_ok、nla_type、nla_next，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：nlmsg_find_attr
 // 地址：0x1b874
 // 组件：libnl-3.so.200.26.0

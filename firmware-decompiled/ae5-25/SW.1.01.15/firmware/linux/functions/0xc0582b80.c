@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、devres_add 的调用。
+// 功能：向 component 匹配表追加一项：必要时通过 devres 分配匹配容器、扩容数组并写入 comparator/release/data。
 // 名称：component_match_add_release
 // 地址：0xc0582b80
 // 组件：Linux

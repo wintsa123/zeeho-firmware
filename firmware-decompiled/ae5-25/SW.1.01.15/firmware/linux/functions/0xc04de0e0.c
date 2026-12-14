@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 msdos_format_name、fat_scan 的调用。
+// 功能：MSDOS 查找：msdos_format_name 格式化名称，fat_scan 扫描目录返回匹配位置。
 // 名称：msdos_find
 // 地址：0xc04de0e0
 // 组件：Linux

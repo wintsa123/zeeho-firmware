@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_realloc 的调用。
+// 功能：实现 avfilter_graph_alloc_filter：初始化、分配或创建对象并建立所需关联；调用 FUN_00042704、av_log、FUN_00039410、av_realloc、avfilter_free，使用字符串 "Error initializing threading. "，根据条件分支处理，读写参数对象字段。
 // 名称：avfilter_graph_alloc_filter
 // 地址：0x3a198
 // 组件：libavfilter.so.5.2.103

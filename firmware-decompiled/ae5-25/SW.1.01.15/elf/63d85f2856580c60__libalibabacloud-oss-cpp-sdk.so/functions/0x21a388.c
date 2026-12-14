@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 lock_guard、FUN_0021e2e0、FUN_0021e316、FUN_0021e33c、FUN_0021e35c，使用字符串 "x-oss-hash-crc64ecma-by-client"，并访问全局量 DAT_0025db34，根据条件分支处理。
 // 名称：FUN_0021a388
 // 地址：0x21a388
 // 组件：libalibabacloud-oss-cpp-sdk.so

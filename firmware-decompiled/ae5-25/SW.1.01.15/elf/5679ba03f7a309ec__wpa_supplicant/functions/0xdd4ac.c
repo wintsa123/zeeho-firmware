@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put_flag、nla_put_u16 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0001faa0、FUN_000c42f8、FUN_000204c8、x、FUN_000dd230，使用字符串 "nl80211: Register frame type=0x%x (%s) nl_han…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000dd4ac
 // 地址：0xdd4ac
 // 组件：wpa_supplicant

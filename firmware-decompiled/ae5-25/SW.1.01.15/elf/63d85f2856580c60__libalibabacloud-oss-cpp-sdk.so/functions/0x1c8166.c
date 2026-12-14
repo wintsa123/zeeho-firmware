@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__deque_buf_size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__deque_buf_size、FUN_001cab00。
 // 名称：FUN_001c8166
 // 地址：0x1c8166
 // 组件：libalibabacloud-oss-cpp-sdk.so

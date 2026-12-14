@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：按 MVA 清理 D-cache 区间：按 cache line 循环执行 DCCMVAC
 // 名称：cpu_v7_dcache_clean_area
 // 地址：0xc0414f28
 // 组件：Linux

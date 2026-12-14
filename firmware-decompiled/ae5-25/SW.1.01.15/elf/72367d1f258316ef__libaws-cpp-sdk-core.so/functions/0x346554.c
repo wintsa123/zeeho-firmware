@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateObject、std::__cxx11::string::c_str 的调用。
+// 功能：Document::WithString(char const*, const string&)：根为空时先创建 cJSON 对象，用 cJSON_CreateString 复制值并通过插入辅助写入键，返回 this。
 // 名称：WithString
 // 地址：0x346554
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write_killable、do_brk 的调用。
+// 功能：brk 调用包装：获取 mmap_sem 写锁，检查新 brk 不越界，调用 do_brk 调整堆 VMA，返回新地址或错误码并释放锁。
 // 名称：vm_brk
 // 地址：0xc047fac4
 // 组件：Linux

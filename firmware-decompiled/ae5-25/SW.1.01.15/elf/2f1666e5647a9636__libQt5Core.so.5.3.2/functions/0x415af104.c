@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove 的调用。
+// 功能：实现 objectDestroyed：处理相关业务逻辑；调用 QObjectCleanupHandler::objectDestroyed、remove，返回处理结果。
 // 名称：objectDestroyed
 // 地址：0x415af104
 // 组件：libQt5Core.so.5.3.2

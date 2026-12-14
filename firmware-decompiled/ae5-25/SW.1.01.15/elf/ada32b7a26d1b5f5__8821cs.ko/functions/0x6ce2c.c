@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、printk 的调用。
+// 功能：实现 dump_sdio_card_info：输出日志或调试信息；调用 seq_printf、unknown、printk、warn_slowpath_null，使用字符串 "== SDIO Card Info == "，并访问全局量 LAB_0006cf8a，按多分支选择处理路径。
 // 名称：dump_sdio_card_info
 // 地址：0x6ce2c
 // 组件：8821cs.ko

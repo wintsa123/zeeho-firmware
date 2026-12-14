@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dma_alloc_buffer_constprop_0、dma_common_contiguous_remap 的调用。
+// 功能：分配 remap 型 DMA 缓冲：先分配物理页，必要时建立连续内核映射，失败时释放已分配页
 // 名称：__alloc_remap_buffer
 // 地址：0xc0412828
 // 组件：Linux

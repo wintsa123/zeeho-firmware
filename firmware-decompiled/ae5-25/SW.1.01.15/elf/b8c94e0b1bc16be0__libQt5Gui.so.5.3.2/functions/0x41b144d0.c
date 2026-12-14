@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::append、QString::fromUtf8_helper 的调用。
+// 功能：实现 writingSystemSample：处理相关业务逻辑；调用 QFontDatabase::writingSystemSample、FUN_41ae827e、FUN_41ae346c、FUN_41ad6ade、FUN_41b172be，使用字符串 "AaBbzZ"，并访问全局量 LAB_41b1454a，按多分支选择处理路径。
 // 名称：writingSystemSample
 // 地址：0x41b144d0
 // 组件：libQt5Gui.so.5.3.2

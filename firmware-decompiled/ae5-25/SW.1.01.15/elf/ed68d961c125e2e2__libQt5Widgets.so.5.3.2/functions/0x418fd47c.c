@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractSlider::value、VectorSignedToFloat 的调用。
+// 功能：实现 cursorForPosition：处理相关业务逻辑；调用 QTextEdit::cursorForPosition、FUN_418fe722、QAbstractSlider::value、VectorSignedToFloat、QWidgetTextControl::cursorForPosition，返回处理结果。
 // 名称：cursorForPosition
 // 地址：0x418fd47c
 // 组件：libQt5Widgets.so.5.3.2

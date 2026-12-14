@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreTake、GL_SemaphoreGive 的调用。
+// 功能：实现 STRM_BUF_GetReadPtr：查询、读取或获取所需数据；调用 GL_SemaphoreTake、GL_SemaphoreGive，根据条件分支处理，返回处理结果。
 // 名称：STRM_BUF_GetReadPtr
 // 地址：0x17a00
 // 组件：libpregine.so

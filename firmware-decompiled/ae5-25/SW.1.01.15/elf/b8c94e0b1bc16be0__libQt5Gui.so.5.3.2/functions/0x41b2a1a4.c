@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegExp::QRegExp、QRegExp::setPatternSyntax 的调用。
+// 功能：实现 find：查询、读取或获取所需数据；调用 QTextDocument::find、QRegExp::QRegExp、QRegExp::setPatternSyntax、QRegExp::setCaseSensitivity、QRegExp::~QRegExp，返回处理结果。
 // 名称：find
 // 地址：0x41b2a1a4
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 modf、round 的调用。
+// 功能：以浮点纪元秒初始化日期时间对象：用 modf 拆出整数秒和小数部分，小数乘1000并四舍五入为毫秒，再生成 UTC/本地分解时间。
 // 名称：aws_date_time_init_epoch_secs
 // 地址：0x560a92
 // 组件：libaws-cpp-sdk-core.so

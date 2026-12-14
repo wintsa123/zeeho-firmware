@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_logger_set 的调用。
+// 功能：配置 ApiHandle 的标准 logger：若当前全局 logger 正是 this 则解绑并 cleanup，选项首字段为 0 时清零 0xc 字节返回，否则用 ApiAllocator 初始化标准 logger 并在成功时注册全局。
 // 名称：InitializeLoggingCommon
 // 地址：0x3e791c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：std::_Rb_tree::_M_emplace_unique，向 map<unsigned,ICustomDataResponse*> 插入唯一键节点。
 // 名称：_M_emplace_unique<std::pair<unsigned_int,ECSDKFrameWork::ECCustomProtocol::ICustomDataResponse*>>
 // 地址：0x6b038
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、_IO_setb 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 malloc、memcpy、free、_IO_setb、SBORROW4，使用字符串 "offset >= oldend"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41dc28c0
 // 地址：0x41dc28c0
 // 组件：libc-2.30.so

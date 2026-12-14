@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtdev_get_abs_maximum、mtdev_has_mt_event 的调用。
+// 功能：实现 mtdev_set_slots：设置、写入或发送数据；调用 mtdev_get_abs_maximum、mtdev_has_mt_event、ioctl、__errno_location，操作全局量 DAT_00012860，根据条件分支处理，包含循环遍历。
 // 名称：mtdev_set_slots
 // 地址：0x10d8c
 // 组件：libmtdev.so

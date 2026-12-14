@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_4 与掩码 0xb 按位与的结果是否为零。
+// 功能：实现 png_set_unknown_chunk_location：设置、写入或发送数据；调用 FUN_42057d44、FUN_42064914，使用字符串 "invalid unknown chunk location"，根据条件分支处理，读写参数对象字段。
 // 名称：png_set_unknown_chunk_location
 // 地址：0x420659ec
 // 组件：libpng16.so.16.37.0

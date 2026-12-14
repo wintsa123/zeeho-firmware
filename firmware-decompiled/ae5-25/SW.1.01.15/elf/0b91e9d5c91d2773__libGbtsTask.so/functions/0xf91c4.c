@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、__tls_get_addr 的调用。
+// 功能：实现 mapc_get_folder_items_offset：查询、读取或获取所需数据；调用 ap_is_log_enable、get_log_level、__android_log_print、__tls_get_addr、builtin_strncpy，使用字符串 "null"，并访问全局量 LAB_000f91ee，根据条件分支处理。
 // 名称：mapc_get_folder_items_offset
 // 地址：0xf91c4
 // 组件：libGbtsTask.so

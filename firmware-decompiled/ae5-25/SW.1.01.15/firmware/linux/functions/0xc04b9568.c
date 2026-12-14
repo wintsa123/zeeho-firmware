@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 synchronize_srcu、fsnotify_put_mark 的调用。
+// 功能：批量销毁延迟释放的 marks：把全局销毁链表 DAT_c0819b2c 接到本地栈链表，synchronize_srcu 等待读侧宽限期后逐个摘链并 fsnotify_put_mark 释放
 // 名称：fsnotify_mark_destroy_list
 // 地址：0xc04b9568
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __prandom_reseed、add_timer 的调用。
+// 功能：为伪随机数生成器安排周期重播种：调用 __prandom_reseed 更新种子并调用 add_timer 加入后续重播种定时器。
 // 名称：prandom_reseed
 // 地址：0xc07e9a18
 // 组件：Linux

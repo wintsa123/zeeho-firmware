@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：实现 nl_socket_alloc_cb：中止执行流程或报告断言失败；调用 fprintf、__assert_fail、FUN_0001dd9c，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理。
 // 名称：nl_socket_alloc_cb
 // 地址：0x1e070
 // 组件：libnl-3.so.200.26.0

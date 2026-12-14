@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、mempcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、FUN_41dd9f68、mempcpy、memcpy、VectorShiftRight，使用字符串 "posixrules"，并访问全局量 DAT_41e646b8，根据条件分支处理。
 // 名称：FUN_41dda89c
 // 地址：0x41dda89c
 // 组件：libc-2.30.so

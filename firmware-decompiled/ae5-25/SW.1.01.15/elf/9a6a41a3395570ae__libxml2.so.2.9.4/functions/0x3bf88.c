@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParseName、xmlSkipBlankChars 的调用。
+// 功能：实现 xmlParseAttribute：解析输入并执行相应处理流程；调用 FUN_00037af0、xmlParseName、FUN_00036bac、xmlSkipBlankChars、FUN_00036b28，使用字符串 "error parsing attribute name "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlParseAttribute
 // 地址：0x3bf88
 // 组件：libxml2.so.2.9.4

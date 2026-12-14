@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：proc_douintvec 的读写转换回调：写模式取无符号值入临时变量并回写，读模式取回原值。
 // 名称：do_proc_douintvec_conv
 // 地址：0xc0422560
 // 组件：Linux

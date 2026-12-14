@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。
+// 功能：设置 alarmtimer_freeze 状态：根据传入的目标状态用 IRQ 关中断保护并更新 alarmtimer 全局冻结标志。
 // 名称：alarmtimer_freezerset
 // 地址：0xc044d7ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 ComVolumeView::ComVolumeView。
+// 功能：Qt 共享指针控制块释放：弱计数归零调用销毁回调，强计数归零释放控制块内存。
 // 名称：FUN_41e9a8d2
 // 地址：0x41e9a8d2
 // 组件：libcomviews.so.1.0.0

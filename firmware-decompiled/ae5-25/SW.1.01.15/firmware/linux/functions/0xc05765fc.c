@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：尝试将 GPU 置为空闲：检查命令队列无挂起项后获取互斥锁，查询硬件空闲状态并在空闲时广播电源事件。
 // 名称：_TryToIdleGPU
 // 地址：0xc05765fc
 // 组件：Linux

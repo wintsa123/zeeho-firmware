@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_update_pmtu、ip6_datagram_dst_update 的调用。
+// 功能：按 socket 的路由更新 PMTU，并刷新 datagram 目的缓存中的相关状态。
 // 名称：ip6_sk_update_pmtu
 // 地址：0xc06a60b0
 // 组件：Linux

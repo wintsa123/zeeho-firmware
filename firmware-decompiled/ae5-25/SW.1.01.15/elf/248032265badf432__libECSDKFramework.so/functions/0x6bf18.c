@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Json::OurReader::currentValue，返回当前解析栈顶的 Value 引用。
 // 名称：currentValue
 // 地址：0x6bf18
 // 组件：libECSDKFramework.so

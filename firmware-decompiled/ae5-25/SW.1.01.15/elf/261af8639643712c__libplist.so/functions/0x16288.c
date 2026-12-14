@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 byte_array_new、byte_array_append 的调用。
+// 功能：实现 plist_to_xml：处理相关业务逻辑；调用 byte_array_new、byte_array_append、FUN_00015918、byte_array_free，使用字符串 "<?xml version="1.0" encoding="UTF-8"?> <!DOCT…"，读写参数对象字段。
 // 名称：plist_to_xml
 // 地址：0x16288
 // 组件：libplist.so

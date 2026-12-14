@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：释放 netfilter 队列条目持有的引用：递减入/出网络设备引用计数，递减关联 socket 的 sk_refcnt，归零时 sk_free。
 // 名称：nf_queue_entry_release_refs
 // 地址：0xc064a640
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugf_、SameDomainLabel 的调用。
+// 功能：实现 SameDomainName：处理相关业务逻辑；调用 debugf_、name、SameDomainLabel，使用字符串 "Malformed domain name (more than 256 characte…"，根据条件分支处理，包含循环遍历。
 // 名称：SameDomainName
 // 地址：0x15194c
 // 组件：libECSDK.so

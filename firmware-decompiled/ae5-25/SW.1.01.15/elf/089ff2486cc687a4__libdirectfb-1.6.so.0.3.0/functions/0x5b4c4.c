@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 dfb_surface_pools_lookup：查询、读取或获取所需数据；操作全局量 DAT_000c0d18、DAT_000c0cd8，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dfb_surface_pools_lookup
 // 地址：0x5b4c4
 // 组件：libdirectfb-1.6.so.0.3.0

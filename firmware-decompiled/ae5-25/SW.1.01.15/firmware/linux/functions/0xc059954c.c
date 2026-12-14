@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：解除 scsi_kmap_atomic_sg 建立的高端内存原子映射。
 // 名称：scsi_kunmap_atomic_sg
 // 地址：0xc059954c
 // 组件：Linux

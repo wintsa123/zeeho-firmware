@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、_atomic_dec_and_lock 的调用。
+// 功能：释放 user_struct：原子递减引用并在归零时从 uid 哈希桶摘除、释放进程与会话 key 和缓存。
 // 名称：free_uid
 // 地址：0xc04249ac
 // 组件：Linux

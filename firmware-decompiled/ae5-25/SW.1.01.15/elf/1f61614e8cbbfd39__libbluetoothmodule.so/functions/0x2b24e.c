@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList 指针元素清理：倒序释放区间内非空元素（operator_delete），再调用 QListData::dispose。
 // 名称：FUN_0002b24e
 // 地址：0x2b24e
 // 组件：libbluetoothmodule.so

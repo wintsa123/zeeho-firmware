@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_sig_cmp、png_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00018420、png_sig_cmp、png_error、png_get_uint_31、FUN_00014c58，使用字符串 "Not a PNG file"，并访问全局量 LAB_00018fcc，按多分支选择处理路径。
 // 名称：FUN_00019114
 // 地址：0x19114
 // 组件：libpng16.so.16.2.0

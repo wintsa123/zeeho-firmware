@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、HintPreloadData 的调用。
+// 功能：m_start：maps 序列迭代起始；按 file 私有的上次位置恢复遍历，get_pid_task 获取目标任务并增加 mm 引用、down_read mmap_sem，返回指定位置的 vma 或 gate vma，取不到则返回错误/空。
 // 名称：m_start
 // 地址：0xc04c29c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_append_dynamic 的调用。
+// 功能：内部辅助逻辑：调用 aws_byte_buf_append_dynamic，读取字段并返回状态；入参 param_1、param_2、param_3、param_4、param_5，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00555230
 // 地址：0x555230
 // 组件：libaws-cpp-sdk-core.so

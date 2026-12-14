@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_get_response_status、Optional 的调用。
+// 功能：读取响应状态码：调用 aws_http_message_get_response_status 并包装成 Optional<int>。
 // 名称：GetResponseCode
 // 地址：0x3fa0a0
 // 组件：libaws-cpp-sdk-core.so

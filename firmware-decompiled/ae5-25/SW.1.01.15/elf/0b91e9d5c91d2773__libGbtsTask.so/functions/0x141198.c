@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、sprintf 的调用。
+// 功能：实现 hex_to_addr：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、sprintf、str_to_addr，使用字符串 "hex_to_addr:hex_addr==NULL "，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：hex_to_addr
 // 地址：0x141198
 // 组件：libGbtsTask.so

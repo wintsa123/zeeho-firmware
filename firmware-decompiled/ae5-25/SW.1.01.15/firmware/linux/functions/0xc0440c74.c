@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（__irq_do_set_handler），调用 warn_slowpath_null、__irq_set_trigger、irq_startup。
+// 功能：设置 IRQ 处理函数的核心：处理级联、线程化、per-CPU 等特殊流控 handler 的选择，安装芯片回调并在需要时启动中断
 // 名称：__irq_do_set_handler
 // 地址：0xc0440c74
 // 组件：Linux

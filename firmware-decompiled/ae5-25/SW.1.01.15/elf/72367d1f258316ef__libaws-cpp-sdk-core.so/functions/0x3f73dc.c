@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003f741c、FUN_003f7452。
+// 功能：按 type_info 取控制块的 deleter：若传入 type_info 匹配 HttpClientStream 则返回匿名 deleter 指针。
 // 名称：FUN_003f73dc
 // 地址：0x3f73dc
 // 组件：libaws-cpp-sdk-core.so

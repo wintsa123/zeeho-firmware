@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0035415c。
+// 功能：SetSha256HMACFactory：调用 FUN_0035415c 获取全局 HMAC 工厂槽位并赋值传入的 shared_ptr<HMACFactory>。
 // 名称：SetSha256HMACFactory
 // 地址：0x354e40
 // 组件：libaws-cpp-sdk-core.so

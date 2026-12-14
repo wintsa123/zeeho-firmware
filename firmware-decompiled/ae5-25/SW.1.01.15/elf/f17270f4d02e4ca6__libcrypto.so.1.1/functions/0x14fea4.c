@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_atexit 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_0015098c、OPENSSL_atexit，操作全局量 DAT_001dc1a4、DAT_0014ea95，返回处理结果。
 // 名称：FUN_0014fea4
 // 地址：0x14fea4
 // 组件：libcrypto.so.1.1

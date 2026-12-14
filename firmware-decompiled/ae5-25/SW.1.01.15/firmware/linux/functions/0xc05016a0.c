@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_user_key、key_get_instantiation_authkey 的调用。
+// 功能：KEYCTL_DESCRIBE 实现：查找密钥并按需获取 request_key_auth 授权，用 kasprintf 生成“类型;uid;gid;权限;描述”格式字符串，arm_copy_to_user 拷贝给用户并 kfree 临时缓冲。
 // 名称：keyctl_describe_key
 // 地址：0xc05016a0
 // 组件：Linux

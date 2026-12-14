@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、L2CA_FreePrimitive 的调用。
+// 功能：实现 sdp_l2cap_deinit：清理、释放相关资源或注销对象；调用 CsrSchedMessageGet、L2CA_FreePrimitive、CsrPmemFree、__stack_chk_fail，根据条件分支处理，包含循环遍历。
 // 名称：sdp_l2cap_deinit
 // 地址：0x2574ac
 // 组件：libGbtsTask.so

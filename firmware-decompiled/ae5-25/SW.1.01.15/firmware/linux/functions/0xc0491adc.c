@@ -1,4 +1,4 @@
-// 功能：功能未能确认；虚拟文件系统的写入路径（vfs_iter_write），调用 software_udf、__fsnotify_parent。
+// 功能：通用迭代写 vfs_iter_write：校验 write_iter 回调与模式标志，构造 kiocb/iov_iter 调用 f_op->write_iter，处理 O_APPEND 并触发 fsnotify 写事件
 // 名称：vfs_iter_write
 // 地址：0xc0491adc
 // 组件：Linux

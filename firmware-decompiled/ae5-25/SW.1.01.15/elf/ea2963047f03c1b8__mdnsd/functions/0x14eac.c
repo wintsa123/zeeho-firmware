@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00030fde、FUN_0003cd9c，使用字符串 "SameResourceRecordSignature ERROR: r1 is NULL"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00014eac
 // 地址：0x14eac
 // 组件：mdnsd

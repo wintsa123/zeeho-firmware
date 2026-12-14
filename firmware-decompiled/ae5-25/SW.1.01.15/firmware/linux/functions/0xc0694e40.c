@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：把 unix 套接字插入全局哈希表：按地址哈希并记录到 net 的 unix socket 表。
 // 名称：__unix_insert_socket
 // 地址：0xc0694e40
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NAN、__xmlGenericError 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 NAN、__xmlGenericError、__xmlGenericErrorContext、valuePush、xmlXPathNumberFunction，使用字符串 "Unimplemented block at %s:%d "，并访问全局量 LAB_0006d4dc，按多分支选择处理路径。
 // 名称：FUN_0006d32c
 // 地址：0x6d32c
 // 组件：libxml2.so.2.9.4

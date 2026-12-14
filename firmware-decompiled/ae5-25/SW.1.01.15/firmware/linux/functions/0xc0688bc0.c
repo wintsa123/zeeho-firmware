@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：CUBIC窗口事件处理：对CA_EVENT_TX_START/COMPLETE等事件重置epoch/CWND相关字段。
 // 名称：bictcp_cwnd_event
 // 地址：0xc0688bc0
 // 组件：Linux

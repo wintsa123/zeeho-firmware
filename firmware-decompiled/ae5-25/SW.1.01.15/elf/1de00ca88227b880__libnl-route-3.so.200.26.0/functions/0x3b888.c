@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、nl_addr_put 的调用。
+// 功能：实现 rtnl_link_vf_free：清理、释放相关资源或注销对象；调用 __errno_location、fprintf、nl_addr_put、rtnl_link_vf_vlan_put、free，使用字符串 "DBG<1>%20s:%-4u %s: Warning: Freeing SRIOV VF…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_link_vf_free
 // 地址：0x3b888
 // 组件：libnl-route-3.so.200.26.0

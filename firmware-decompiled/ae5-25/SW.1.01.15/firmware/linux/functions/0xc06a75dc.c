@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_walk 的调用。
+// 功能：FIB6 清理回调：修剪指向已失效路由的克隆缓存项，经 fib6_walk 遍历触发。
 // 名称：fib6_prune_clones
 // 地址：0xc06a75dc
 // 组件：Linux

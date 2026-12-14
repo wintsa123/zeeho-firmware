@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_host_address_copy 的调用。
+// 功能：从地址列表中取最后一个地址并复制给调用者
 // 名称：FUN_0045d22a
 // 地址：0x45d22a
 // 组件：libaws-cpp-sdk-core.so

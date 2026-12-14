@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isEnumType、QMetaType::type 的调用。
+// 功能：实现 type：处理相关业务逻辑；调用 QMetaProperty::type、FUN_4159c856、isEnumType、FUN_4159eb00、QMetaType::type，使用字符串 "qreal"，根据条件分支处理，返回处理结果。
 // 名称：type
 // 地址：0x4159eb58
 // 组件：libQt5Core.so.5.3.2

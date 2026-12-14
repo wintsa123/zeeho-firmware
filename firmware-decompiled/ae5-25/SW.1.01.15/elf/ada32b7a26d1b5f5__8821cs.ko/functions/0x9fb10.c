@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_get_txpwr_lmt、phy_get_target_txpwr 的调用。
+// 功能：实现 phy_get_txpwr_lmt_diff：查询、读取或获取所需数据；调用 phy_get_txpwr_lmt、phy_get_target_txpwr，根据条件分支处理，读写参数对象字段。
 // 名称：phy_get_txpwr_lmt_diff
 // 地址：0x9fb10
 // 组件：8821cs.ko

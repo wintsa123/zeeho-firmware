@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将可发现模式整数状态回调给上层。
 // 名称：responseDiscoverMode
 // 地址：0x18170
 // 组件：libbt936module.so

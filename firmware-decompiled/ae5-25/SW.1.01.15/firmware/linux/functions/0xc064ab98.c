@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __request_module 的调用。
+// 功能：nfnetlink 组播绑定的按需模块加载：把组号映射为子系统 id，若对应子系统未注册则 request_module('nfnetlink-subsys-%d') 触发加载，始终返回 0。
 // 名称：nfnetlink_bind
 // 地址：0xc064ab98
 // 组件：Linux

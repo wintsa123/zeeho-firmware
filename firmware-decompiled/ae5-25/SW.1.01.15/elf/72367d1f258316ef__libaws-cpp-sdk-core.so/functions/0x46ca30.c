@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_error_str 的调用。
+// 功能：重试令牌获取结果回调：保存嵌套令牌并调用等待方回调
 // 名称：FUN_0046ca30
 // 地址：0x46ca30
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sd_pr_command 的调用。
+// 功能：持久预留请求封装：仅当参数 6 为零时按 1..6 类型查表得到 scope/type，调用 sd_pr_command 发送 RESERVE，否则返回 -EINVAL。
 // 名称：sd_pr_reserve
 // 地址：0xc05a0694
 // 组件：Linux

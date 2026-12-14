@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_gso_transport_seglen 的调用。
+// 功能：按链路层长度校验 GSO 分段：将传输段长与 mac_len/network_header 差值组合，检查单段或 frag_list 中各段是否满足给定上限。
 // 名称：skb_gso_validate_mac_len
 // 地址：0xc061b308
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_reserve_packet_buffer、get_bt_nvm_database 的调用。
+// 功能：发送 HFP SCO 音频数据：在 SCO 缓冲预留且允许发送时校验 NVM 选项与连接句柄，经传输层类型 3 发出数据。
 // 名称：lib_hfp_hf_send_sco_data
 // 地址：0x6a898
 // 组件：libbt-ipc.so

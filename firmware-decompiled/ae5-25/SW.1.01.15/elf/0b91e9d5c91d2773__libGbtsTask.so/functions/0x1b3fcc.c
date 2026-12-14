@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 CsrBtCmDmScoConnectCfmMsgSend：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、__stack_chk_fail、CsrSchedMessagePut，操作全局量 LAB_001b4034，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmScoConnectCfmMsgSend
 // 地址：0x1b3fcc
 // 组件：libGbtsTask.so

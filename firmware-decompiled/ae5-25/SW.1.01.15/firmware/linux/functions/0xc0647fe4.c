@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netlink_sendskb、HintPreloadData 的调用。
+// 功能：把 skb 发送到目标 socket 并释放临时引用：调用 __netlink_sendskb，然后递减 sk_refcnt，归零时 sk_free。
 // 名称：netlink_sendskb
 // 地址：0xc0647fe4
 // 组件：Linux

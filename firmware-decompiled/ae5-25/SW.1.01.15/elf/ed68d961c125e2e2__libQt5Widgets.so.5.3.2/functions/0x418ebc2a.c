@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::pos、exec 的调用。
+// 功能：实现 exec：处理相关业务逻辑；调用 QMenu::exec、QWidget::pos，返回处理结果。
 // 名称：exec
 // 地址：0x418ebc2a
 // 组件：libQt5Widgets.so.5.3.2

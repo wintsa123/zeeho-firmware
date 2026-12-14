@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 puVar8[2] 与掩码 0x800 按位与的结果是否为零。
+// 功能：对一个 sem_queue 执行原子 semop：遍历 sembuf 数组，按 semval+sop 计算并检查下溢/超过 SEMVMX、SEM_UNDO 标志，需等待时返回 -EAGAIN，否则写回 semval 并累计 undo 调整。
 // 名称：perform_atomic_semop
 // 地址：0xc04fc594
 // 组件：Linux

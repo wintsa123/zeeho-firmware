@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 list_iterator_new、list_iterator_next 的调用。
+// 功能：实现 list_at：处理相关业务逻辑；调用 list_iterator_new、list_iterator_next、list_iterator_destroy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：list_at
 // 地址：0x16f76c
 // 组件：libECSDK.so

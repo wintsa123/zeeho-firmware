@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、ODM_delay_ms 的调用。
+// 功能：实现 phydm_mp_set_single_carrier_jgr3：设置、写入或发送数据；调用 odm_set_bb_reg、ODM_delay_ms、odm_get_bb_reg，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_mp_set_single_carrier_jgr3
 // 地址：0xef456
 // 组件：8733bs.ko

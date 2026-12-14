@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、remove_proc_entry 的调用。
+// 功能：减少主机驱动 /proc/scsi 目录引用计数，计数归零时删除该目录。
 // 名称：scsi_proc_hostdir_rm
 // 地址：0xc059ee2c
 // 组件：Linux

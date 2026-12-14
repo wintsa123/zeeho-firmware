@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 early_print 的调用。
+// 功能：打印支持的机器列表并停机(dump_machine_table)：early_print 输出表头 "Available machine support:\n\nID (hex)\tNAME\n"，遍历机器描述表 DAT_c07f4890(每项0x1a字)用 early_print 输出每项 ID(十六进制)与名称，最后输出 "\nPlease check your kernel config and/or bootloader.\n" 并进入空死循环(无法启动)。
 // 名称：dump_machine_table
 // 地址：0xc07df30c
 // 组件：Linux

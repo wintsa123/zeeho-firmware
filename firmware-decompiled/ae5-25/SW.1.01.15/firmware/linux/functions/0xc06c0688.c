@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 run_filter、skb_pull 的调用。
+// 功能：AF_PACKET接收主处理：run_filter过滤、按pkt_type与snaplen裁剪或扩容skb，构造TPACKET帧或拷贝并sock_queue_rcv_skb，失败计入丢弃统计。
 // 名称：packet_rcv
 // 地址：0xc06c0688
 // 组件：Linux

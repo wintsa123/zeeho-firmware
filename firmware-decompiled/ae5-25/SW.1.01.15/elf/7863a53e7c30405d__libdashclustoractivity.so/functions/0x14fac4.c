@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：连接页数据初始化：读取 Api_BtPhone::getBtPhoneState，按连接状态调用 slot_btphone_both_connect 或 slot_btphone_both_disconnect。
 // 名称：InitData
 // 地址：0x14fac4
 // 组件：libdashclustoractivity.so

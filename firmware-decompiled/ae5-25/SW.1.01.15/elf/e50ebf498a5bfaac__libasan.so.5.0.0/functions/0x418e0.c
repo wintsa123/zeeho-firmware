@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_handle_no_return 的调用。
+// 功能：实现 __interceptor___longjmp_chk：处理相关业务逻辑；调用 __asan_handle_no_return，操作全局量 DAT_0015af18。
 // 名称：__interceptor___longjmp_chk
 // 地址：0x418e0
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b931b0。
+// 功能：实现 translate：转换、编码或序列化数据；调用 QPolygonF::translate、FUN_41b931b0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：translate
 // 地址：0x41b9a346
 // 组件：libQt5Gui.so.5.3.2

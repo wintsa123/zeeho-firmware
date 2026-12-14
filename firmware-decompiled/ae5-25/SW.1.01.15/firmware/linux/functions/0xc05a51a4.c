@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、scsi_autopm_put_device 的调用。
+// 功能：关闭 sg 文件：持锁自动 PM 释放设备引用，唤醒等待队列并调用 sg_remove_sfp 释放文件私有结构。
 // 名称：sg_release
 // 地址：0xc05a51a4
 // 组件：Linux

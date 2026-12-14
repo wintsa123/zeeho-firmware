@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 objectFormatIndex：转换、编码或序列化数据；调用 QTextFormatCollection::objectFormatIndex，根据条件分支处理，返回处理结果。
 // 名称：objectFormatIndex
 // 地址：0x41b23166
 // 组件：libQt5Gui.so.5.3.2

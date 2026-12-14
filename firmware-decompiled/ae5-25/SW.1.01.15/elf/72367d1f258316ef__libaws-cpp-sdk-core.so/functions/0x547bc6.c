@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release 的调用。
+// 功能：释放 OpenSSL 摘要上下文与对象：清零并归还分配器内存；入参 param_1，返回无返回值。
 // 名称：FUN_00547bc6
 // 地址：0x547bc6
 // 组件：libaws-cpp-sdk-core.so

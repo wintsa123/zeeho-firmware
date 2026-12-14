@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、d_alloc_name 的调用。
+// 功能：初始化 /proc/self 符号链接：down_write 锁定根 dentry 的 inode 锁，d_alloc_name 分配名为 "self" 的 dentry，new_inode_pseudo 创建 inode，设置 inode 号（_DAT_c0844bc8）、三组时间戳、inode_operations（DAT_c06d6200）、模式 0xa1ff（S_IFLNK|0777）和 uid/gid=0，d_add 挂接；成功时把 dentry 保存到传入命名空间结构（+600 指向对象）的 +0x30，失败 printk 并返回 -ENOMEM。
 // 名称：proc_setup_self
 // 地址：0xc04ca0ec
 // 组件：Linux

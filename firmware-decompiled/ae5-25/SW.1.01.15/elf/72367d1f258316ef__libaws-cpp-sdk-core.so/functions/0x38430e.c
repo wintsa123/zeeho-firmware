@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、EndpointParameter::EndpointParameter 的调用。
+// 功能：BuiltInParameters 的 SetBooleanParameter 实现：创建布尔型 EndpointParameter 并写入参数表。
 // 名称：SetBooleanParameter
 // 地址：0x38430e
 // 组件：libaws-cpp-sdk-core.so

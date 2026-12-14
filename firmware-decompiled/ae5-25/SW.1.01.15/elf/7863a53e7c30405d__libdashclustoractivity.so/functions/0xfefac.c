@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::button_long_click_down：下键长按动作；打日志后置 this[0x1ba]=1，调用 this+0x44 对象 vtable+0xec 返回 0 且 this[0x1b9] 非 0 时，调用 IpcModule::ipc_set_camera((uchar)*(this+0x50))。
 // 名称：button_long_click_down
 // 地址：0xfefac
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、InitializeCrt 的调用。
+// 功能：SDK 初始化主流程：加锁递增全局引用计数，首次初始化时建立 CRT、日志、Crypto、HTTP、网络与各类工厂，并按 SDKOptions 安装自定义组件
 // 名称：InitAPI
 // 地址：0x3161c8
 // 组件：libaws-cpp-sdk-core.so

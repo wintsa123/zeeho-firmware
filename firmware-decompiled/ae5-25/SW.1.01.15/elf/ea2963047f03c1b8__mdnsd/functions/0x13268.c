@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、ioctl 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_0001303c、socket、malloc、ioctl、__errno_location，使用字符串 "junk == 0"，并访问全局量 LAB_000132c6，根据条件分支处理。
 // 名称：FUN_00013268
 // 地址：0x13268
 // 组件：mdnsd

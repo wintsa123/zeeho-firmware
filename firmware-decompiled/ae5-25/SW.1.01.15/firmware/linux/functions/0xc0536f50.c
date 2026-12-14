@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、__kmalloc_track_caller 的调用。
+// 功能：按 printf 格式分配并格式化字符串，返回新缓冲区
 // 名称：kvasprintf
 // 地址：0xc0536f50
 // 组件：Linux

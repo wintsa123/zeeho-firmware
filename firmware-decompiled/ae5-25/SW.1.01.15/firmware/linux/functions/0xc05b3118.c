@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：SPI NAND 硬件配置 sysfs 读取：设备未就绪时输出提示文本，否则依次格式化 rio、wio、rts、clkdiv、adjust、psu_enable 配置值。
 // 名称：hwcfg_get
 // 地址：0xc05b3118
 // 组件：Linux

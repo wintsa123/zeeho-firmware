@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_Scene_Select 的调用。
+// 功能：实现 Scene_Select：查询、读取或获取所需数据；调用 dispctrl::DispControl::Scene_Select、MID_DISP_Scene_Select，返回处理结果。
 // 名称：Scene_Select
 // 地址：0x204e6
 // 组件：libdisp_service.so

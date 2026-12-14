@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InitListModel、InitListView 的调用。
+// 功能：连接页部件初始化：初始化列表模型与视图，选中第 0 行，连接信号、加载数据并连接菜单信号。
 // 名称：InitWidget
 // 地址：0x150270
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、HintPreloadData 的调用。
+// 功能：释放 kobject 引用，计数归零时发送 uevent、移除 sysfs 并调用 release 回调
 // 名称：kobject_put
 // 地址：0xc052fae0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 os_get_time 的调用。
+// 功能：实现 wpa_debug_print_timestamp：输出日志或调试信息；调用 os_get_time、fprintf、printf，使用字符串 "%ld.%06u:"，并访问全局量 DAT_000342d8，根据条件分支处理。
 // 名称：wpa_debug_print_timestamp
 // 地址：0x1905c
 // 组件：libwpa_cli.so

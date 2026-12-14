@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_1[1] 与掩码 4 按位与的结果是否为零。
+// 功能：根据 inode 类型与操作表计算 dentry 的 DCACHE_* 标志：目录置目录类型位（并区分 autodir）、符号链接置 SYMLINK 位，inode 为空则清零相应标志，返回 flags。
 // 名称：d_flags_for_inode
 // 地址：0xc049fd20
 // 组件：Linux

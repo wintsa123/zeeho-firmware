@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002cf84、FUN_000194b0、software_udf、FUN_00025ebc，操作全局量 LAB_0002d98a、LAB_0002d8ec，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002d7cc
 // 地址：0x2d7cc
 // 组件：libsqlite3.so.0.8.6

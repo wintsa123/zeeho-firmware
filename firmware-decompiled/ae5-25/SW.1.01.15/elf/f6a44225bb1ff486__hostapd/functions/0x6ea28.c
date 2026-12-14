@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存、逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000337a0、FUN_0006f8f0、FUN_000337d8、FUN_0006fa10、FUN_00033848，使用字符串 "EAP: EAP entering state INITIATE_RECEIVED"，并访问全局量 LAB_0006ea5c，根据条件分支处理。
 // 名称：FUN_0006ea28
 // 地址：0x6ea28
 // 组件：hostapd

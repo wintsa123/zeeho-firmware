@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、nand_set_defaults 的调用。
+// 功能：NAND 芯片识别过程：复位芯片、读取厂商/设备 ID、解析 ONFI 参数与页/块/OOB 几何、确定 ECC 与总线宽度，并打印检测信息。
 // 名称：nand_scan_ident
 // 地址：0xc05b063c
 // 组件：Linux

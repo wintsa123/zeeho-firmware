@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_mq_freeze_queue_start），调用 percpu_ref_kill_and_confirm、blk_mq_run_hw_queues。
+// 功能：开始冻结 mq 队列：递增 mq_freeze_depth，调用 percpu_ref_kill_and_confirm 停止队列引用并触发所有 hw 队列运行以清空在途请求。
 // 名称：blk_mq_freeze_queue_start
 // 地址：0xc0521b7c
 // 组件：Linux

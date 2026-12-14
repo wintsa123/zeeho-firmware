@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_gso_transport_seglen 的调用。
+// 功能：按 MTU 校验 GSO 分段是否可发送：用 skb_gso_transport_seglen 得到段长并加上头部长度，若存在 frag_list 则遍历各段按 truesize 判断是否超出 MTU。
 // 名称：skb_gso_validate_mtu
 // 地址：0xc061b2b4
 // 组件：Linux

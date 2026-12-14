@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_malloc 的调用。
+// 功能：实现 cfg80211_rtw_add_key：设置、写入或发送数据；调用 printk、s、FUN_0007e1fa、_rtw_malloc、_rtw_memset，使用字符串 "%s%sRTW: %s(%s) cipher=0x%x "，并访问全局量 LAB_0007e40a，按多分支选择处理路径。
 // 名称：cfg80211_rtw_add_key
 // 地址：0x7e3a4
 // 组件：8733bs.ko

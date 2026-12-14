@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、fwrite 的调用。
+// 功能：批量申请多块内存：累加各块按8字节对齐后的大小，一次申请连续内存，再按块切分并把地址写入调用者提供的指针数组。
 // 名称：aws_mem_acquire_many
 // 地址：0x559c74
 // 组件：libaws-cpp-sdk-core.so

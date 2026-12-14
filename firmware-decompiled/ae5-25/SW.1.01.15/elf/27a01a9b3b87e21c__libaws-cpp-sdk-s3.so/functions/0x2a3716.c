@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_002a36c2、operator_delete，根据条件分支处理。
 // 名称：FUN_002a3716
 // 地址：0x2a3716
 // 组件：libaws-cpp-sdk-s3.so

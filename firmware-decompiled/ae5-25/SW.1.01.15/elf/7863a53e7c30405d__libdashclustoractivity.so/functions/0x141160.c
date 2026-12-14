@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：音量设置下操作：按通道下调音量并刷新列表项与选中行。
 // 名称：DownOperator
 // 地址：0x141160
 // 组件：libdashclustoractivity.so

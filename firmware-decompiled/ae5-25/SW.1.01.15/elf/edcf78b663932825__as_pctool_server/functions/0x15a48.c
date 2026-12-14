@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、audioPrint 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 sprintf、audioPrint、open、tcgetattr、databits，使用字符串 "/dev/ttyS%d"，并访问全局量 LAB_00015b6c，按多分支选择处理路径。
 // 名称：FUN_00015a48
 // 地址：0x15a48
 // 组件：as_pctool_server

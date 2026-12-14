@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：保证 tinyxml2 DynArray<char,20> 容纳至少指定数量字符：容量不足时用 NewArray 分配更大缓冲，memcpy 旧数据并释放旧缓冲。
 // 名称：EnsureCapacity
 // 地址：0x3bf398
 // 组件：libaws-cpp-sdk-core.so

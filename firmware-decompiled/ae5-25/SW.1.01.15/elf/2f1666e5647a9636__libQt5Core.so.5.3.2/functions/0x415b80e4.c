@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isAttached 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 QSharedMemory::detach、isAttached、FUN_414dabe4、FUN_414f8bc8、FUN_415b836c，使用字符串 "QSharedMemory::detach"，并访问全局量 LAB_415b813a，根据条件分支处理。
 // 名称：detach
 // 地址：0x415b80e4
 // 组件：libQt5Core.so.5.3.2

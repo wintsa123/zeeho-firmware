@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_error_is_set、dbus_set_error_const 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_4202d824、dbus_error_is_set、dbus_set_error_const、dbus_set_error、FUN_4202d504，使用字符串 "org.freedesktop.DBus.Error.NoMemory"，并访问全局量 LAB_42015ee8，根据条件分支处理。
 // 名称：FUN_42015ec4
 // 地址：0x42015ec4
 // 组件：libdbus-1.so.3.8.12

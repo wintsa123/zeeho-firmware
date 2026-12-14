@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、std::condition_variable::notify_one 的调用。
+// 功能：Semaphore::Release：增加信号量计数并 notify_one 唤醒一个等待线程。
 // 名称：Release
 // 地址：0x3934e8
 // 组件：libaws-cpp-sdk-core.so

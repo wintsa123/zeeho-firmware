@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_handle、dm_sm_current_link_key_acceptable 的调用。
+// 功能：实现 dm_sm_hci_auth_success：处理相关业务逻辑；调用 dm_acl_find_by_handle、dm_sm_current_link_key_acceptable、FUN_00264e04、__stack_chk_fail，根据条件分支处理。
 // 名称：dm_sm_hci_auth_success
 // 地址：0x26560c
 // 组件：libGbtsTask.so

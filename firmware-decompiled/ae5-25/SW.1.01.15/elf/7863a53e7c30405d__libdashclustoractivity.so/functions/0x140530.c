@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DisplayControl::getInstance、QMessageLogger::debug 的调用。
+// 功能：设置屏幕背光亮度：DisplayControl 单例存在时以参数调用 setBlackLightLv 并记录日志。
 // 名称：SetBlackLight
 // 地址：0x140530
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 DAT_000536f0 的操作。
+// 功能：实现 core_log_set_timestamp：设置、写入或发送数据；操作全局量 DAT_000536f0、DAT_000536f4，读写参数对象字段。
 // 名称：core_log_set_timestamp
 // 地址：0x32b48
 // 组件：libaiot.so

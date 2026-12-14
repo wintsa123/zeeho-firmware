@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_policy_walk_done 的调用。
+// 功能：结束策略 dump：释放策略遍历器。
 // 名称：xfrm_dump_policy_done
 // 地址：0xc0692680
 // 组件：Linux

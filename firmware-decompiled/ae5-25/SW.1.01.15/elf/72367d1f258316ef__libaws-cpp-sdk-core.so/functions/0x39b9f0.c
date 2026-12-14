@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Json::JsonValue::JsonValue、GetResult 的调用。
+// 功能：空 JSON 响应构造：消费 HTTP Outcome 的状态/错误并生成带空 JsonValue 的 AmazonWebServiceResult<JsonValue> 结果。
 // 名称：FUN_0039b9f0
 // 地址：0x39b9f0
 // 组件：libaws-cpp-sdk-core.so

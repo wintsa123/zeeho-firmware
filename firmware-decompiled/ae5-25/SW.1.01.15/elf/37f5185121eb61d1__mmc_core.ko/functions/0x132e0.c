@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：实现 mmc_ffu_capable_show：处理相关业务逻辑；调用 sprintf，使用字符串 "%d "，读写参数对象字段，返回处理结果。
 // 名称：mmc_ffu_capable_show
 // 地址：0x132e0
 // 组件：mmc_core.ko

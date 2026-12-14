@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 EC_KEY_get_enc_flags：查询、读取或获取所需数据；返回处理结果。
 // 名称：EC_KEY_get_enc_flags
 // 地址：0x1c8d38
 // 组件：libECSDK.so

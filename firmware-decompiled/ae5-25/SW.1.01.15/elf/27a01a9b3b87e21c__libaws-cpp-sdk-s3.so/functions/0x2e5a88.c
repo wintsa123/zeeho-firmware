@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：实现 _M_get_insert_unique_pos：设置、写入或发送数据；调用 _M_begin、_M_end、_S_key、operator、_S_right，根据条件分支处理，包含循环遍历。
 // 名称：_M_get_insert_unique_pos
 // 地址：0x2e5a88
 // 组件：libaws-cpp-sdk-s3.so

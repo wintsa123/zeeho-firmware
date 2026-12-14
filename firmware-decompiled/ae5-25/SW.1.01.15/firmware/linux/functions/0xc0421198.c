@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tasklet_hi_action_part_0 的调用。
+// 功能：将新 tasklet 插入高优先级 tasklet 链表头部并排队（此处为对 tasklet_hi_action.part.0 的尾调用占位）。
 // 名称：__tasklet_hi_schedule_first
 // 地址：0xc0421198
 // 组件：Linux

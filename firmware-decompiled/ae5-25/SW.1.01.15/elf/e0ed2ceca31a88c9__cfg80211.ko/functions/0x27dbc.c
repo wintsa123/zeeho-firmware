@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_cac_event：处理相关业务逻辑；调用 software_udf、warn_slowpath_null、__msecs_to_jiffies、cfg80211_set_dfs_state、nl80211_radar_notify，使用字符串 "net/wireless/mlme.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_cac_event
 // 地址：0x27dbc
 // 组件：cfg80211.ko

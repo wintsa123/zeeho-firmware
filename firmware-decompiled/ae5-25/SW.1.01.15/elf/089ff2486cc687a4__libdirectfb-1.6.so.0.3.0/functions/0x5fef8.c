@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 dfb_wm_enum_windows：处理相关业务逻辑；操作全局量 DAT_000c0f20，读写参数对象字段。
 // 名称：dfb_wm_enum_windows
 // 地址：0x5fef8
 // 组件：libdirectfb-1.6.so.0.3.0

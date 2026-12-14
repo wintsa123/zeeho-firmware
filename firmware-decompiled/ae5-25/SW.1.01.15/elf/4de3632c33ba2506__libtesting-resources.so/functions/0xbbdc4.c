@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：遍历所有测试套件并清空各自的测试结果。
 // 名称：ClearNonAdHocTestResult
 // 地址：0xbbdc4
 // 组件：libtesting-resources.so

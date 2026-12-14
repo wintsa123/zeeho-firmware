@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 btAudioMgr_getAvrcpVersion：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btAudioMgr_getAvrcpVersion、__android_log_print，使用字符串 "IBlueTooth"，返回处理结果。
 // 名称：btAudioMgr_getAvrcpVersion
 // 地址：0x488a8
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、ovl_path_next 的调用。
+// 功能：读取并合并各层目录内容：按 ovl_path_next 顺序打开 upper 与各 lower 目录，用 iterate_dir 把条目填入合并缓存（ovl_fill_merge），检查 whiteout，并补入 . 与 .. 条目，返回错误或完成。
 // 名称：ovl_dir_read_merged
 // 地址：0xc04eb970
 // 组件：Linux

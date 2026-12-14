@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001a4fc、strlen、strcmp、__ctype_b_loc、__ctype_tolower_loc，操作全局量 LAB_0001cb20、LAB_0001cbbc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001cb14
 // 地址：0x1cb14
 // 组件：unzip

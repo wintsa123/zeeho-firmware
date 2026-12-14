@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::lock、ObjectManager::detach 的调用。
+// 功能：实现 detachObject：清理、释放相关资源或注销对象；调用 android::BpBinder::detachObject、Mutex::lock、ObjectManager::detach、Mutex::Autolock::~Autolock，读写参数对象字段，返回处理结果。
 // 名称：detachObject
 // 地址：0x29ad6
 // 组件：libbinder.so

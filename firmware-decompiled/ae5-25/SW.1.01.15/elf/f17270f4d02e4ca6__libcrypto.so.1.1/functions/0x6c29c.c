@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、CRYPTO_strdup 的调用。
+// 功能：实现 EVP_PKEY_asn1_new：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_zalloc、CRYPTO_strdup、EVP_PKEY_asn1_free，使用字符串 "crypto/asn1/ameth_lib.c"，并访问全局量 LAB_0006c2fa，根据条件分支处理。
 // 名称：EVP_PKEY_asn1_new
 // 地址：0x6c29c
 // 组件：libcrypto.so.1.1

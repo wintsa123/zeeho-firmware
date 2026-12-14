@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、std::__detail::_List_node_base::_M_hook 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、operator_new、strdup、FUN_00038a1c、std::__detail::_List_node_base::_M_hook，使用字符串 "<1>[%s %s %s %d] INF:"，并访问全局量 DAT_0003e11c，根据条件分支处理。
 // 名称：FUN_00038b54
 // 地址：0x38b54
 // 组件：as_server

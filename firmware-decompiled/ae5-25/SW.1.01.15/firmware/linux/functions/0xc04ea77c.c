@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_acl_to_xattr、__kmalloc 的调用。
+// 功能：把 POSIX ACL 写入 upper 的 xattr：先用 posix_acl_to_xattr 计算大小并分配缓冲，序列化 ACL 后调用 vfs_setxattr（XATTR_CREATE 标志）写入指定名称。
 // 名称：ovl_set_upper_acl.part.0
 // 地址：0xc04ea77c
 // 组件：Linux

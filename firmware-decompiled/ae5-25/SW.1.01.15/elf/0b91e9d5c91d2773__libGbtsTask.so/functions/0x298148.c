@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAmFindStreamByAppConnId、CsrAmAudioPathConfigCfmSend 的调用。
+// 功能：实现 CsrAmAudioPathConfigReqHandler：处理相关业务逻辑；调用 CsrAmFindStreamByAppConnId、CsrAmAudioPathConfigCfmSend、CsrAmFreeOperationMessage、CsrAmChangeState、CsrPmemAlloc，使用字符串 "/media/soldier/work/LOCAL_CODE/GBTS/GBTS_Prof…"，按多分支选择处理路径，包含循环遍历。
 // 名称：CsrAmAudioPathConfigReqHandler
 // 地址：0x298148
 // 组件：libGbtsTask.so

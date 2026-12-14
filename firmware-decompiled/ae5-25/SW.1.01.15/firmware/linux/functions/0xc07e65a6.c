@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_create_dir、debugfs_create_file 的调用。
+// 功能：初始化 memblock debugfs 接口：创建 memblock 目录及 memory、reserved 两个调试文件，供导出物理内存区域与保留区信息。
 // 名称：memblock_init_debugfs
 // 地址：0xc07e65a6
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xff 写入 this 偏移 0x6c 处的操作。
+// 功能：Api_VeData::api_logic_temperature：按温度类型把原始值换算/过滤后写入 this+0x6c，并更新低温标志 this[0xdd]。
 // 名称：api_logic_temperature
 // 地址：0x1f2c4
 // 组件：libnipcmodule.so

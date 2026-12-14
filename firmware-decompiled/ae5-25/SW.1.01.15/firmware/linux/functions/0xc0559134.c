@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：同步 pty 两端 termios：根据输入/输出两侧 termios 差异（如 ICANON、packet 模式）设置 pty 标志位，并调用 tty_set_termios 应用
 // 名称：pty_set_termios
 // 地址：0xc0559134
 // 组件：Linux

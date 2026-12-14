@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018dc68。
+// 功能：实现 SelectObject：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::SelectObject、FUN_0017cf3a、FUN_0018dc68，返回处理结果。
 // 名称：SelectObject
 // 地址：0x170df4
 // 组件：libalibabacloud-oss-cpp-sdk.so

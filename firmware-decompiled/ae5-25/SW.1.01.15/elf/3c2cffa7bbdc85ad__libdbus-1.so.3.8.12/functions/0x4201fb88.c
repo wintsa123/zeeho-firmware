@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4201fb64、FUN_4202d0dc、FUN_4202cdb8、FUN_4202c04c、FUN_4201f600，使用字符串 "Writing an element of type %s, but no value i…"，并访问全局量 LAB_4201fc9e，按多分支选择处理路径。
 // 名称：FUN_4201fb88
 // 地址：0x4201fb88
 // 组件：libdbus-1.so.3.8.12

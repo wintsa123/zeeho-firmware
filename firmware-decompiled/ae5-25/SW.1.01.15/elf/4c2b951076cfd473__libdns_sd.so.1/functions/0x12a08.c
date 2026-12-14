@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DNSServiceRefDeallocate、put_uint32 的调用。
+// 功能：实现 DNSServiceEnumerateDomains：处理相关业务逻辑；调用 FUN_00011dd4、FUN_00011568、DNSServiceRefDeallocate、put_uint32、FUN_00011b14，操作全局量 LAB_00011ac8_1，根据条件分支处理，读写参数对象字段。
 // 名称：DNSServiceEnumerateDomains
 // 地址：0x12a08
 // 组件：libdns_sd.so.1

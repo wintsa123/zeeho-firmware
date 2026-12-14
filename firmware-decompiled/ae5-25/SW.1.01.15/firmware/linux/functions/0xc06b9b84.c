@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_open_net、task_active_pid_ns 的调用。
+// 功能：打开/proc/net/ip6_flowlabel：seq_open_net绑定flowlabel序列操作与当前pid命名空间。
 // 名称：ip6fl_seq_open
 // 地址：0xc06b9b84
 // 组件：Linux

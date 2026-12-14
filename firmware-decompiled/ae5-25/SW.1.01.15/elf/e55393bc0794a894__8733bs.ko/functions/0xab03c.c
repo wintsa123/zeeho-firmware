@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mpt_to_mgnt_rate、hal_mpt_SwitchRfSetting 的调用。
+// 功能：实现 hal_mpt_SetDataRate：设置、写入或发送数据；调用 mpt_to_mgnt_rate、hal_mpt_SwitchRfSetting、hal_mpt_CCKTxPowerAdjust，读写参数对象字段。
 // 名称：hal_mpt_SetDataRate
 // 地址：0xab03c
 // 组件：8733bs.ko

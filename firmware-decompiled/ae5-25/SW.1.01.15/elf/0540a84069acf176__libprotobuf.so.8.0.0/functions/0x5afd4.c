@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::PushLimit 的调用。
+// 功能：实现 ReadPackedEnumNoInline：构造异常对象并抛出异常；调用 google::protobuf::internal::WireFormatLite::ReadPackedEnumNoInline、io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::PushLimit、io::CodedInputStream::BytesUntilLimit、io::CodedInputStream::PopLimit，根据条件分…
 // 名称：ReadPackedEnumNoInline
 // 地址：0x5afd4
 // 组件：libprotobuf.so.8.0.0

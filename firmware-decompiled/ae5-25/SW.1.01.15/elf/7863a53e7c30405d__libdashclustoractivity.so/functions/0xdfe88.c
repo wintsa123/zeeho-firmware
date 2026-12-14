@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::QTimer、Connection 的调用。
+// 功能：KeyDelegate::UpdateSignals：按键计时器动态同步；对两组各 5 项（this+0x58+i 与 this+0x5d+i 使能标志、对应 this+0x30+i*4 与 this+0x44+i*4 计时器指针），标志为 0 且计时器存在时经 vtable+0x10 释放并置空，标志非 0 且计时器为空时 new QTimer(this) 并把 timeout 连接到槽表 this+0x6c+i*8 或 this+0x94+i*8。
 // 名称：UpdateSignals
 // 地址：0xdfe88
 // 组件：libdashclustoractivity.so

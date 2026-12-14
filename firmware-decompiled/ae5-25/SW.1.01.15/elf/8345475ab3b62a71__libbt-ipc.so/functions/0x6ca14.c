@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_get_outgoing_buffer 的调用。
+// 功能：获取当前 RFCOMM 底层 L2CAP 出向缓冲区指针。
 // 名称：rfcomm_get_outgoing_buffer
 // 地址：0x6ca14
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bdget_disk、fsync_bdev 的调用。
+// 功能：使指定分区的缓冲失效：bdget_disk 获取 bdev，fsync_bdev、__invalidate_device 后 bdput 释放。
 // 名称：invalidate_partition
 // 地址：0xc0524b3c
 // 组件：Linux

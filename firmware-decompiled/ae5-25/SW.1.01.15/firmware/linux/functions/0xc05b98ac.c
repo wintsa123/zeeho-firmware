@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、usb_control_msg 的调用。
+// 功能：读取 hub 主状态：发送 GET_HUB_STATUS 控制请求并解析状态/变化位。
 // 名称：hub_hub_status
 // 地址：0xc05b98ac
 // 组件：Linux

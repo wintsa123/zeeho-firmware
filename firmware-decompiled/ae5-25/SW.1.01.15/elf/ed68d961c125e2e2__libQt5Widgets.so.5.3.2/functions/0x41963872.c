@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 geometry 的调用。
+// 功能：实现 contentsRect：处理相关业务逻辑；调用 QGraphicsLayoutItem::contentsRect、geometry，返回处理结果。
 // 名称：contentsRect
 // 地址：0x41963872
 // 组件：libQt5Widgets.so.5.3.2

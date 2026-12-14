@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar2 + 0x34 处的函数指针间接调用。
+// 功能：composite 时钟的 set_rate 回调：组装 rate hw 后调用 rate_ops->set_rate 设置速率
 // 名称：clk_composite_set_rate
 // 地址：0xc0550410
 // 组件：Linux

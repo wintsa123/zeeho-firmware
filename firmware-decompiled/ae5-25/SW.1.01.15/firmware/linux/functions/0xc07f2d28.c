@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_add_protocol、inet6_del_protocol 的调用。
+// 功能：注册 IPv6 扩展头协议处理：登记 Routing(0x2b)、Destination Options(0x3c) 与 No Next Header(0x3b) 的处理函数，失败时回滚已注册项。
 // 名称：ipv6_exthdrs_init
 // 地址：0xc07f2d28
 // 组件：Linux

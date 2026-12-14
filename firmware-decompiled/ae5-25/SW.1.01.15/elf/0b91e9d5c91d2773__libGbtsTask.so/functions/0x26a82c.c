@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_own_addrt_get、tbdaddr_is_static 的调用。
+// 功能：实现 sm_l2cap_send_identity_address：设置、写入或发送数据；调用 dm_own_addrt_get、tbdaddr_is_static、sm_l2cap_datawrite_req、__stack_chk_fail，根据条件分支处理。
 // 名称：sm_l2cap_send_identity_address
 // 地址：0x26a82c
 // 组件：libGbtsTask.so

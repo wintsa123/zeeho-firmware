@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_walk_done 的调用。
+// 功能：结束 SA dump：调用 xfrm_state_walk_done 清理遍历器。
 // 名称：xfrm_dump_sa_done
 // 地址：0xc06926dc
 // 组件：Linux

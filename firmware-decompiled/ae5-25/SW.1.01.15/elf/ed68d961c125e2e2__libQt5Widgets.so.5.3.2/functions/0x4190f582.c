@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCharFormat::QTextCharFormat、QPalette::brush 的调用。
+// 功能：实现 draw：处理相关业务逻辑；调用 QWidgetLineControl::draw、QTextCharFormat::QTextCharFormat、QPalette::brush、FUN_418c8100、FUN_418c8124，操作全局量 LAB_4190f5f0、LAB_4190f5d2，根据条件分支处理，读写参数对象字段。
 // 名称：draw
 // 地址：0x4190f582
 // 组件：libQt5Widgets.so.5.3.2

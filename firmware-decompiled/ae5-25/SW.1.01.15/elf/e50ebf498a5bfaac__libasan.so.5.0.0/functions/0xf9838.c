@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_cplus_demangle_type、software_udf 的调用。
+// 功能：实现 __asan_cplus_demangle_type：处理相关业务逻辑；调用 FUN_000f4d94、FUN_000fae90、FUN_000fa478、FUN_000fb0c8、FUN_000f953c，使用字符串 "decltype(auto)"，并访问全局量 LAB_000f99e0，按多分支选择处理路径。
 // 名称：__asan_cplus_demangle_type
 // 地址：0xf9838
 // 组件：libasan.so.5.0.0

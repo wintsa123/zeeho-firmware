@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neigh_lookup、__neigh_create 的调用。
+// 功能：处理邻居子系统收到本网段报文事件：查找目标邻居，不存在时创建，若提供 lladdr 则调用 neigh_update 把状态更新为 NUD_STALE，返回带引用的邻居或 NULL。
 // 名称：neigh_event_ns
 // 地址：0xc06313cc
 // 组件：Linux

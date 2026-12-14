@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：发送已切换协议的排队消息：在下游读窗口允许范围内取出读缓冲首条消息，按窗口大小复制部分或整条数据到通道消息并发送，更新待发字节与 copy_mark，全部发完则摘链释放
 // 名称：FUN_0042c8f4
 // 地址：0x42c8f4
 // 组件：libaws-cpp-sdk-core.so

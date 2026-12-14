@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：实现 WebRtcSpl_ComplexFFT：处理相关业务逻辑；操作全局量 DAT_00043e60，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcSpl_ComplexFFT
 // 地址：0x27678
 // 组件：libwapm.so

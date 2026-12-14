@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gic_cpu_config、DataSynchronizationBarrier 的调用。
+// 功能：初始化 GIC CPU 接口：对主 GIC 扫描 ITARGETSR（+0x800..+0x81f）生成可用 CPU 位图保存到 DAT_c0800b50；随后调用 gic_cpu_config 配置分发器/接口、设 GICC_CTLR 为 0xf0、执行数据同步屏障，并向 CPU 接口控制寄存器写入（主 GIC 额外置位 0x200）返回 0。
 // 名称：gic_cpu_init
 // 地址：0xc0545380
 // 组件：Linux

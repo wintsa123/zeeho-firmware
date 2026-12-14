@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkMallocCreate、CsrPanic 的调用。
+// 功能：实现 rfc_send_fc_cmdrsp：设置、写入或发送数据；调用 CsrMblkMallocCreate、CsrPanic、rfc_create_uih_header、rfc_calc_crbit、write_uint8，使用字符串 "BLUESTACK_PANIC"，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_send_fc_cmdrsp
 // 地址：0x282170
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置证书链与私钥对象的 SCT 列表并复制数据
 // 名称：s2n_cert_chain_and_key_set_sct_list
 // 地址：0x475570
 // 组件：libaws-cpp-sdk-core.so

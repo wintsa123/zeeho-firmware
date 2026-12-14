@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__memzero 的调用。
+// 功能：块 IO 结束位置保护：比较 bio 扇区范围与块设备 inode 的 i_size，越界时截短 bio 长度和末段 bvec，读操作下清零越界页部分并刷新 dcache
 // 名称：guard_bio_eod
 // 地址：0xc04b0a18
 // 组件：Linux

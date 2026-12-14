@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wmemcpy 的调用。
+// 功能：实现 xsputn：处理相关业务逻辑；调用 std::wstreambuf::xsputn、wmemcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xsputn
 // 地址：0x28a7e0
 // 组件：libECSDK.so

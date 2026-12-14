@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_ptr、std::__cxx11::string::string 的调用。
+// 功能：TransferManager::UploadDirectory：创建目录上传临时句柄并加入任务表，再向执行器投递携带目录、bucket/key、元数据与句柄的目录遍历任务。
 // 名称：UploadDirectory
 // 地址：0x3929c
 // 组件：libvehiclesignalmodule.so

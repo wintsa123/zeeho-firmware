@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、_rtw_write8 的调用。
+// 功能：实现 hal_read_mac_hidden_rpt：查询、读取或获取所需数据；调用 _rtw_get_current_time、_rtw_write8、rtw_hal_fw_dl、_rtw_read8、c2h_mac_hidden_rpt_hdl，使用字符串 "%s%sRTW: %s %s! (%u, %dms), fwdl:%d, id:0x%02…"，并访问全局量 LAB_00095f8c，根据条件分支处理。
 // 名称：hal_read_mac_hidden_rpt
 // 地址：0x95e10
 // 组件：8821cs.ko

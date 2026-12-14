@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 resize 的调用。
+// 功能：实现 _M_resize：处理相关业务逻辑；调用 resize，读写参数对象字段。
 // 名称：_M_resize
 // 地址：0x230ca4
 // 组件：libalibabacloud-oss-cpp-sdk.so

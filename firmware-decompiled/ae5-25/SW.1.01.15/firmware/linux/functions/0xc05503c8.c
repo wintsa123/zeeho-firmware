@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar2 + 0x2c 处的函数指针间接调用。
+// 功能：composite 时钟的 set_parent 回调：组装 mux hw 后调用 mux_ops->set_parent 转发父时钟切换
 // 名称：clk_composite_set_parent
 // 地址：0xc05503c8
 // 组件：Linux

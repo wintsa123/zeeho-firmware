@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、X509_get_ext_d2i 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strlen、X509_get_ext_d2i、OPENSSL_sk_num、OPENSSL_sk_value、memcmp，使用字符串 "crypto/x509v3/v3_utl.c"，并访问全局量 LAB_00170490_1，根据条件分支处理。
 // 名称：FUN_001701cc
 // 地址：0x1701cc
 // 组件：libcrypto.so.1.1

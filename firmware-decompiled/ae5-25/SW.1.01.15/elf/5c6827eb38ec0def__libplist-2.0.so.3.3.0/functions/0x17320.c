@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_array_get_item 的调用。
+// 功能：实现 plist_array_set_item：中止执行流程或报告断言失败；调用 plist_get_node_type、plist_array_get_item、FUN_00016ea8、__assert_fail、FUN_000182c0，使用字符串 "idx >= 0"，根据条件分支处理，读写参数对象字段。
 // 名称：plist_array_set_item
 // 地址：0x17320
 // 组件：libplist-2.0.so.3.3.0

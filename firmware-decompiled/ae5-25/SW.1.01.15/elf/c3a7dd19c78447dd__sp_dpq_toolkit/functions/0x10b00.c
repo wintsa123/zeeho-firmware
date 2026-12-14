@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcgetattr、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 tcgetattr、__android_log_print、cfmakeraw、cfsetispeed、cfsetospeed，使用字符串 "DPQToolkit"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00010b00
 // 地址：0x10b00
 // 组件：sp_dpq_toolkit

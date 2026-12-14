@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、PrintXmlUnitTest 的调用。
+// 功能：将当前测试运行结果序列化为 XML 并通过 PrintXmlUnitTest 写到配置的输出目标或 stdout。
 // 名称：OnTestIterationEnd
 // 地址：0xade64
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_hash_remove、direct_free 的调用。
+// 功能：实现 dfb_font_cache_row_deinit：清理、释放相关资源或注销对象；调用 direct_hash_remove、direct_free、fusion_ref_down，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dfb_font_cache_row_deinit
 // 地址：0x47518
 // 组件：libdirectfb-1.6.so.0.3.0

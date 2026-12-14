@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回红黑树节点中保存的 std::pair<键,值> 值对象的地址（含非 const 重载）
 // 名称：_M_valptr
 // 地址：0x32229c
 // 组件：libaws-cpp-sdk-core.so

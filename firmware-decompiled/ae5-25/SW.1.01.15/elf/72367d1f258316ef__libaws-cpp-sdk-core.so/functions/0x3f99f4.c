@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：从 UnmanagedConnection 的 inplace 控制块取分配器：_M_alloc 返回 _Sp_ebo_helper<1,StlAllocator<UnmanagedConnection>>::_S_get。
 // 名称：_M_alloc
 // 地址：0x3f99f4
 // 组件：libaws-cpp-sdk-core.so

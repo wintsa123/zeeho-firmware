@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _rtw_camctl_set_flags：设置、写入或发送数据；读写参数对象字段，使用常量 0x354。
 // 名称：_rtw_camctl_set_flags
 // 地址：0x3e0b4
 // 组件：8821cs.ko

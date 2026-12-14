@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0033e904。
+// 功能：find_if 的 const/non-const 迭代器转换辅助：保存区间首尾与谓词并转入实际查找。
 // 名称：FUN_0033e91a
 // 地址：0x33e91a
 // 组件：libaws-cpp-sdk-core.so

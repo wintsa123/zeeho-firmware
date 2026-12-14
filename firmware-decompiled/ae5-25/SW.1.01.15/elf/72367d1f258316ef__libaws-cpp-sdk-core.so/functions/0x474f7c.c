@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_cert_chain_and_key_load_public_pem_bytes。
+// 功能：从只读字符串初始化 stuffer，解析证书数据并校验结果
 // 名称：FUN_00474f7c
 // 地址：0x474f7c
 // 组件：libaws-cpp-sdk-core.so

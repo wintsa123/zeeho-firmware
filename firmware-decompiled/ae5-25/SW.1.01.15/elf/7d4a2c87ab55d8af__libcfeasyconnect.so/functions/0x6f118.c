@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：充电时间显示：0x3ff 视为无数据(0小时0分)，否则按60进制拆分分钟数，调用 UI 槽 +0x1c0(小时,分钟)。
 // 名称：slots_charging_time
 // 地址：0x6f118
 // 组件：libcfeasyconnect.so

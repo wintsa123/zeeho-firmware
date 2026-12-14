@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vmalloc_node_range 的调用。
+// 功能：__vmalloc_node 的常量传播版本：按给定 size/node/gfp，调用 __vmalloc_node_range 并传入范围对齐与 PAGE_KERNEL，返回地址或 NULL。
 // 名称：__vmalloc_node.constprop.0
 // 地址：0xc04841e8
 // 组件：Linux

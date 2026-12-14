@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取哈希映射当前条目数：参数非空时把 map 偏移 +4 的计数字段写入 *param_2 并返回 0。
 // 名称：FUN_004f60a6
 // 地址：0x4f60a6
 // 组件：libaws-cpp-sdk-core.so

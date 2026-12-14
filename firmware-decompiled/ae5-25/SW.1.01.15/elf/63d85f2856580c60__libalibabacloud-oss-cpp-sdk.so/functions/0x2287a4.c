@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_get_previous_node：查询、读取或获取所需数据；包含循环遍历，返回处理结果。
 // 名称：_M_get_previous_node
 // 地址：0x2287a4
 // 组件：libalibabacloud-oss-cpp-sdk.so

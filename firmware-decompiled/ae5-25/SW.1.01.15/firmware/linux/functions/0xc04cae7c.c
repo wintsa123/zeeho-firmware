@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 grab_header、rb_first 的调用。
+// 功能：读取 sysctl 目录：grab_header 取得当前 header，先输出 . 与 ..，然后用 rb_first/first_usable_entry 在 ctl_dir 红黑树中遍历表项，按 dir_context pos 跳过已读项；符号链接项通过 sysctl_follow_link 解析目标后再 proc_sys_fill_cache 输出，普通项直接 proc_sys_fill_cache，逐步递增位置并释放表头引用，最后 sysctl_head_finish 返回 0。
 // 名称：proc_sys_readdir
 // 地址：0xc04cae7c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：实现 _M_construct_node<unsigned_long_long>：处理相关业务逻辑；调用 _M_construct_node<unsigned long long>、std::allocator<unsigned_long_long>> ::_M_construct_node<unsigned_long_long>、operator_new、_M_get_Node_allocator、_M_valptr。
 // 名称：_M_construct_node<unsigned_long_long>
 // 地址：0x219f00
 // 组件：libalibabacloud-oss-cpp-sdk.so

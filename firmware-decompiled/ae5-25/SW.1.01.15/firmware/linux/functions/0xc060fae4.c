@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、printk 的调用。
+// 功能：向失败事务的发起线程发送失败回复：沿事务链查找来源线程，标记待处理回复状态并唤醒其等待队列。
 // 名称：binder_send_failed_reply
 // 地址：0xc060fae4
 // 组件：Linux

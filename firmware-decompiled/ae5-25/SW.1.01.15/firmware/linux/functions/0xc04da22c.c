@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__init_rwsem 的调用。
+// 功能：从 FAT inode 缓存分配 inode_info：kmem_cache_alloc 后初始化 truncate_lock rwsem 等字段。
 // 名称：fat_alloc_inode
 // 地址：0xc04da22c
 // 组件：Linux

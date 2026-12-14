@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、memcmp 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_001bbf30、__assert_fail、memcmp、FUN_001c505e、FUN_001c5098，使用字符串 "this_str && other_str"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_001bce60
 // 地址：0x1bce60
 // 组件：libalibabacloud-oss-cpp-sdk.so

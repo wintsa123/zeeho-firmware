@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegExp::isEmpty、QVariant::toString 的调用。
+// 功能：实现 filterAcceptsRow：处理相关业务逻辑；调用 QSortFilterProxyModel::filterAcceptsRow、QRegExp::isEmpty、QVariant::toString、QVariant::~QVariant、QString::indexOf，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：filterAcceptsRow
 // 地址：0x415873ee
 // 组件：libQt5Core.so.5.3.2

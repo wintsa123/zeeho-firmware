@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放模块自动加载参数数组：遍历 modprobe argv 的每个字符串执行 kfree，再释放数组本体。
 // 名称：free_modprobe_argv
 // 地址：0xc0429ccc
 // 组件：Linux

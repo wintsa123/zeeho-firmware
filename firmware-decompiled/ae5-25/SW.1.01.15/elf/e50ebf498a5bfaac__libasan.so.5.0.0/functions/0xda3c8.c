@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 __sanitizer_get_current_allocated_bytes。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000da378、FUN_000da9e0、FUN_000e39e4、FUN_000edd28、FUN_000e3a54，操作全局量 LAB_000da34c_1、DAT_0015ea18，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000da3c8
 // 地址：0xda3c8
 // 组件：libasan.so.5.0.0

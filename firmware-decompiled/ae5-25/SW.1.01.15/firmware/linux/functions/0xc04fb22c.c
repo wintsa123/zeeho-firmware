@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_preload、idr_alloc 的调用。
+// 功能：向 ipc_ids 注册 IPC 对象：idr_preload 预分配后 idr_alloc 分配 id，超过 limit 时回收，初始化 kern_ipc_perm 的 id/seq/key 并增加 in_use。
 // 名称：ipc_addid
 // 地址：0xc04fb22c
 // 组件：Linux

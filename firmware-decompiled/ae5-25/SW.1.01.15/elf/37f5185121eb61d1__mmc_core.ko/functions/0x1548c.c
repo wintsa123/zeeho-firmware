@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mmc_wait_for_cmd 的调用。
+// 功能：实现 mmc_send_op_cond：设置、写入或发送数据；调用 memset、software_udf、mmc_wait_for_cmd、msleep，操作全局量 LAB_000154f6、LAB_00015504，根据条件分支处理，包含循环遍历。
 // 名称：mmc_send_op_cond
 // 地址：0x1548c
 // 组件：mmc_core.ko

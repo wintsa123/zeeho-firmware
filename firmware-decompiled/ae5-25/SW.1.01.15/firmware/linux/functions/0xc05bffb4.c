@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的关闭路径（usb_hcd_platform_shutdown），调用 __pm_runtime_resume，控制流仍需复核。
+// 功能：平台 USB HCD 关闭回调：恢复运行时 PM 后调用控制器 shutdown 回调，停止 HCD。
 // 名称：usb_hcd_platform_shutdown
 // 地址：0xc05bffb4
 // 组件：Linux

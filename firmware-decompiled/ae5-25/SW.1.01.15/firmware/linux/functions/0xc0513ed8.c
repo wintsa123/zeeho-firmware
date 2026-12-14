@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、crypto_get_session_by_sid 的调用。
+// 功能：执行通用密码请求：校验操作码并按会话号取上下文，支持散列状态导入/导出，普通加解密时复位摘要、判断对齐与零拷贝条件、通过 get_userbuf 构造用户页 scatterlist 或使用标准分块路径，执行 hash_n_crypt 后回写结果并释放页。
 // 名称：crypto_run
 // 地址：0xc0513ed8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、__android_log_print 的调用。
+// 功能：实现 CsrBtRsccAppHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、ap_is_log_enable、get_log_level、__android_log_print、CsrGeneralExceptionWithInfo，使用字符串 "BT_GAP_APP_PRIM"，并访问全局量 LAB_002cf03c，根据条件分支处理。
 // 名称：CsrBtRsccAppHandler
 // 地址：0x2cf018
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：拷贝返回成员 +0x7c 中保存的 ServiceSpecificParameters 共享指针
 // 名称：GetServiceSpecificParameters
 // 地址：0x31308a
 // 组件：libaws-cpp-sdk-core.so

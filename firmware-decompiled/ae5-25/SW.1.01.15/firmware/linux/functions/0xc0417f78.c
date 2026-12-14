@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：把 RPC 请求写入硬件 IPC 通道：为大消息分配序列号与共享缓冲并写尾部 seq，锁定硬件后 rpc_copy 并调用 ipc_trace_event
 // 名称：rpc_write_hw
 // 地址：0xc0417f78
 // 组件：Linux

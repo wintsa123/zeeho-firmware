@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：write_cache_pages 的回调：调用 mapping->a_ops->writepage 写单页，并在写回结果上记录 errseq 错误。
 // 名称：__writepage
 // 地址：0xc04698a4
 // 组件：Linux

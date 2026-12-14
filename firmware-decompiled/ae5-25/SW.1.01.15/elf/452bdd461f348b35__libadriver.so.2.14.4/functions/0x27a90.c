@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetFileSize 的调用。
+// 功能：实现 IPC_FS_GetFileSizeHandler：检查条件或比较数据并返回判断结果；调用 printf、GetFileSize，使用字符串 "[%s] "，根据条件分支处理，读写参数对象字段。
 // 名称：IPC_FS_GetFileSizeHandler
 // 地址：0x27a90
 // 组件：libadriver.so.2.14.4

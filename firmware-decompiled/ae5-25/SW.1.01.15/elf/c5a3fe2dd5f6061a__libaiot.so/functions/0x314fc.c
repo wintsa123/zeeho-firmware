@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xf3bcc908 写入 param_1 偏移 2 处的操作。
+// 功能：实现 mbedtls_sha512_starts_ret：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xf3bcc908、0x6a09e667、0x84caa73b，返回处理结果。
 // 名称：mbedtls_sha512_starts_ret
 // 地址：0x314fc
 // 组件：libaiot.so

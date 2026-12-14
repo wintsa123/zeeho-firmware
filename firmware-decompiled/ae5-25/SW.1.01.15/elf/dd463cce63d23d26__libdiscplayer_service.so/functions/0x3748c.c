@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 CDDA_Get_CurrentTrkElapsedTime：查询、读取或获取所需数据；调用 spdiscplayer::DiscPlayer::CDDA_Get_CurrentTrkElapsedTime，操作全局量 LAB_00029210，返回处理结果。
 // 名称：CDDA_Get_CurrentTrkElapsedTime
 // 地址：0x3748c
 // 组件：libdiscplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_cget 的调用。
+// 功能：返回 std::thread::id→std::thread 的const 键提取器（_Select1st）引用，用于从哈希节点值 pair<std::thread::id const,std::thread> 中取出键。
 // 名称：_M_extract
 // 地址：0x3daaae
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_get_ciphers、OPENSSL_sk_num 的调用。
+// 功能：实现 SSL_get_cipher_list：查询、读取或获取所需数据；调用 SSL_get_ciphers、OPENSSL_sk_num、OPENSSL_sk_value，根据条件分支处理，返回处理结果。
 // 名称：SSL_get_cipher_list
 // 地址：0x34a58
 // 组件：libssl.so.1.1

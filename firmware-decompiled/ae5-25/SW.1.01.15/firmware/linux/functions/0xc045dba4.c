@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、disableIRQinterrupts 的调用。
+// 功能：准备 taskstats/cgroupstats 的 netlink 回复 skb：分配 skb 后用 genlmsg_put 填写 generic netlink 头，区分主动请求与通知序号。
 // 名称：prepare_reply
 // 地址：0xc045dba4
 // 组件：Linux

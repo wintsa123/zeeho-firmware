@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、Environment::GetEnv_abi_cxx11_ 的调用。
+// 功能：仅当请求存在且不含 X-Amzn-Trace-Id 头、同时 AWS_LAMBDA_FUNCTION_NAME 与 _X_AMZN_TRACE_ID 非空时，把跟踪 ID 复制并追加为 X-Amzn-Trace-Id。
 // 名称：AppendRecursionDetectionHeader
 // 地址：0x39b396
 // 组件：libaws-cpp-sdk-core.so

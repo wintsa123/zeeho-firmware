@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ApiAllocator、aws_json_value_new_array 的调用。
+// 功能：把 vector<JsonObject,StlAllocator<JsonObject>> 移动转换成 aws_json_value 数组：创建 JSON 数组并逐个添加各对象，返回 aws_json_value*。
 // 名称：NewArray
 // 地址：0x3e9136
 // 组件：libaws-cpp-sdk-core.so

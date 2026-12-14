@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的写入路径（fuse_write_end），调用 __memzero、warn_slowpath_null、flush_dcache_page。
+// 功能：FUSE 写结束回调：处理部分写和短写，把页内未写满的尾部清零，标记页面 uptodate，更新 inode 大小及属性版本，并释放页引用和页锁。
 // 名称：fuse_write_end
 // 地址：0xc04e3834
 // 组件：Linux

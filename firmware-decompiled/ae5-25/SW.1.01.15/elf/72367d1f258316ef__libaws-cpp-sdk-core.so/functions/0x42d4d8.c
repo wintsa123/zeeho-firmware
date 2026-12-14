@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_slot_send_message、aws_logger_get 的调用。
+// 功能：向下游转发写方向消息：仅在未关闭且未切换协议时调用 aws_channel_slot_send_message；否则记录错误、回调消息完成通知、释放消息并关闭连接
 // 名称：FUN_0042d4d8
 // 地址：0x42d4d8
 // 组件：libaws-cpp-sdk-core.so

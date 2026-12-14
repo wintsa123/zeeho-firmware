@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、mmiocpy 的调用。
+// 功能：处理 UTS 命名空间字符串类 sysctl 的读写：读时 down_read 并经 mmiocpy 从 utsname 拷贝，写时 down_write 调 proc_dostring 更新并 poll notify。
 // 名称：proc_do_uts_string
 // 地址：0xc045d67c
 // 组件：Linux

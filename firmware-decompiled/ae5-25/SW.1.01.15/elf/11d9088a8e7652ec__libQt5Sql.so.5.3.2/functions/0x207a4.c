@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QReadWriteLock::lockForRead、QSqlDatabase::QSqlDatabase 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001f770、QReadWriteLock::lockForRead、FUN_00020b32、QSqlDatabase::QSqlDatabase、QReadWriteLock::unlock，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB_000207ce，根据条件分支处理。
 // 名称：FUN_000207a4
 // 地址：0x207a4
 // 组件：libQt5Sql.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：task_statm：填充 /proc/pid/statm 的六项统计；根据 mm_struct 中 total_vm、resident、shared、text、data 等字段（0x144/0x150/0x60/0x68/0x70/0x74）计算并写入输出参数，返回 0x54 字段作为最后一项。
 // 名称：task_statm
 // 地址：0xc04c34fc
 // 组件：Linux

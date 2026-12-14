@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、LZCOUNT 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat、FUN_000a46ec、FUN_000a4688、FUN_000a4904、LZCOUNT，操作全局量 LAB_00030926、LAB_0003096e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003089c
 // 地址：0x3089c
 // 组件：libfdk-aac.so.2.0.1

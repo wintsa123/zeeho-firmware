@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a2af6。
+// 功能：把捕获的 tuple 转交 3a2af6 解包执行其中的 std::function<void()>。
 // 名称：FUN_003a1af6
 // 地址：0x3a1af6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObjectPrivate::moveToThread_helper、QObjectPrivate::setThreadData_helper 的调用。
+// 功能：实现 moveToThread：复制、移动或整理数据；调用 QObject::moveToThread、FUN_414e1770、operator_new、FUN_414dfa82、QObjectPrivate::moveToThread_helper，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，读写参数对象字段。
 // 名称：moveToThread
 // 地址：0x415ad52a
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node 的调用。
+// 功能：为 string→string 红黑树创建节点，并使用 piecewise_construct 以 tuple<const string&> 作为键、空 tuple 作为值构造 pair<const string,string> 元素。
 // 名称：_M_create_node<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>
 // 地址：0x3c48b8
 // 组件：libaws-cpp-sdk-core.so

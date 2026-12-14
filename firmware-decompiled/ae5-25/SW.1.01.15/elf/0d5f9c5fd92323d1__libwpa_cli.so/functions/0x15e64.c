@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 os_zalloc、wpa_printf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 os_zalloc、wpa_printf、cli_txt_list_flush、wpa_ctrl_request、strchr，使用字符串 "Func[%s][%d] Malloc fail,Break!"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00015e64
 // 地址：0x15e64
 // 组件：libwpa_cli.so

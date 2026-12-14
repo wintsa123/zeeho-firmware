@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_curr、CARRY4 的调用。
+// 功能：把 CFS 实体入队 cfs_rq：先 update_curr、按当前负载调整 vruntime 与统计，更新 shares 和 min_vruntime，最后 __enqueue_entity 插入红黑树。
 // 名称：enqueue_entity
 // 地址：0xc04376d8
 // 组件：Linux

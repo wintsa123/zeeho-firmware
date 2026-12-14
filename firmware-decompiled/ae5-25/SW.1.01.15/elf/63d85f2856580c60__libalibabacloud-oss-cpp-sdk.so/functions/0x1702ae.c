@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018c59c。
+// 功能：实现 AbortBucketWorm：处理异常、断言或终止执行流程；调用 AlibabaCloud::OSS::OssClient::AbortBucketWorm、FUN_0017cf3a、FUN_0018c59c，返回处理结果。
 // 名称：AbortBucketWorm
 // 地址：0x1702ae
 // 组件：libalibabacloud-oss-cpp-sdk.so

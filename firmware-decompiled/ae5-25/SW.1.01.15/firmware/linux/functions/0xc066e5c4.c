@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy 的调用。
+// 功能：按算法 key 查询名称：在注册表中找到 ca 后用 strncpy 将名称写入缓冲，返回 0 或错误码。
 // 名称：tcp_ca_get_name_by_key
 // 地址：0xc066e5c4
 // 组件：Linux

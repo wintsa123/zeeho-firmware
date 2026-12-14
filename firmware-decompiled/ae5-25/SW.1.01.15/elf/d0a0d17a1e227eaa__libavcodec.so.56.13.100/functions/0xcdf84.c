@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000cc3d8、av_log、FUN_000cbea0、FUN_0033fa10、FUN_0033fb58，使用字符串 "could not find dv frame profile "，并访问全局量 DAT_0042cbc0，根据条件分支处理。
 // 名称：FUN_000cdf84
 // 地址：0xcdf84
 // 组件：libavcodec.so.56.13.100

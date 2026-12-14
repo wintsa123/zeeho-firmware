@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 munmap、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 munmap、__errno_location、direct_messages_perror、p，使用字符串 "DirectFB/FBDev: Could not unmap MMIO region a…"，根据条件分支处理。
 // 名称：FUN_000136e8
 // 地址：0x136e8
 // 组件：libdirectfb_fbdev.so

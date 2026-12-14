@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：实现 hal_btcoex_set_policy_control：设置、写入或发送数据；根据条件分支处理。
 // 名称：hal_btcoex_set_policy_control
 // 地址：0xa967e
 // 组件：8733bs.ko

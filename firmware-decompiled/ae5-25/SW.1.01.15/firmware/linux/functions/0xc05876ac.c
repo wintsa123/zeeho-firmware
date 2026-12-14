@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、devres_free_part_0 的调用。
+// 功能：关闭指定 devres 组：关中断遍历组内节点，把匹配组的节点交给 release_nodes 释放，最后清理组节点。
 // 名称：devres_close_group
 // 地址：0xc05876ac
 // 组件：Linux

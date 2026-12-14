@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPlatformWindow::setWindowState 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QPlatformWindow::setWindowState、FUN_0001c028，读写参数对象字段。
 // 名称：FUN_0001c1c6
 // 地址：0x1c1c6
 // 组件：libqlinuxfb.so

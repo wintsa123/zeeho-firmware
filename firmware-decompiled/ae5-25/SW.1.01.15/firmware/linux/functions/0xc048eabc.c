@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_zspage、get_zspage_mapping_part_0 的调用。
+// 功能：异步释放 zspage 的工作回调：遍历各 size class 的隔离 zspage 队列，对无对象且可锁定的 zspage 调用 __free_zspage 释放
 // 名称：async_free_zspage
 // 地址：0xc048eabc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined1 *)(param_1 + 0x12) 分派处理分支。
+// 功能：实现 halbtc8733b_cfg_rfe_type：处理相关业务逻辑；按多分支选择处理路径，读写参数对象字段，使用常量 0x2eb、0x2ed、0x2e8。
 // 名称：halbtc8733b_cfg_rfe_type
 // 地址：0x1169e2
 // 组件：8733bs.ko

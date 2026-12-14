@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00342c4e、FUN_00343066。
+// 功能：std::function 管理器的类型擦除操作：管理 DirectoryTree diff 对比回调对象的生命周期。
 // 名称：FUN_00342c64
 // 地址：0x342c64
 // 组件：libaws-cpp-sdk-core.so

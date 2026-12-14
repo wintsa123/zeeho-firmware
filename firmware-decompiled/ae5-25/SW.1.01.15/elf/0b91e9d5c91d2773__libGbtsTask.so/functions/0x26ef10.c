@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_RegisterCfm 的调用。
+// 功能：实现 MCB_DeviceReady：处理相关业务逻辑；调用 L2CA_RegisterCfm、__stack_chk_fail，根据条件分支处理，包含循环遍历。
 // 名称：MCB_DeviceReady
 // 地址：0x26ef10
 // 组件：libGbtsTask.so

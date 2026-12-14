@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、cpufreq_cpu_get 的调用。
+// 功能：快速读取指定 CPU 当前频率：取得 policy 后调用驱动的 get 回调或直接返回 policy->cur，随后释放引用。
 // 名称：cpufreq_quick_get
 // 地址：0xc05f0894
 // 组件：Linux

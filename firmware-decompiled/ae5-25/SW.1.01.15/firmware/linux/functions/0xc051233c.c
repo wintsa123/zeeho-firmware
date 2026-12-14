@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jent_entropy_collector_alloc 的调用。
+// 功能：Jitterentropy CAPI 初始化：调用 jent_entropy_collector_alloc(1,0) 分配熵收集器保存到上下文 +0x40，失败返回 -ENOMEM，成功返回 0。
 // 名称：jent_kcapi_init
 // 地址：0xc051233c
 // 组件：Linux

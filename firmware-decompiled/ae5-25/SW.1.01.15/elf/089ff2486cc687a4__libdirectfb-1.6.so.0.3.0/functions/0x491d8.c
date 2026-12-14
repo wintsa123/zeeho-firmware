@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 dfb_gfxcard_stop_drawing：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0x000491e4。
 // 名称：dfb_gfxcard_stop_drawing
 // 地址：0x491d8
 // 组件：libdirectfb-1.6.so.0.3.0

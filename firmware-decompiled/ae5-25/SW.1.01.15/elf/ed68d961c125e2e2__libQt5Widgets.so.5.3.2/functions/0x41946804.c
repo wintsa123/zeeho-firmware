@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QFileInfo::QFileInfo 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::fromLatin1_helper、FUN_41898f30、FUN_4186e0ca、QFileInfo::QFileInfo、QFileInfo::~QFileInfo，操作全局量 DAT_419b5210、DAT_419b522c，读写参数对象字段。
 // 名称：FUN_41946804
 // 地址：0x41946804
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用标准分配器构造 profile 配置文件凭据提供器共享对象，返回 shared_ptr。
 // 名称：allocate_shared<Aws::Auth::ProfileConfigFileAWSCredentialsProvider,std::allocator<Aws::Auth::ProfileConfigFileAWSCredentialsProvider>>
 // 地址：0x3b94f0
 // 组件：libaws-cpp-sdk-core.so

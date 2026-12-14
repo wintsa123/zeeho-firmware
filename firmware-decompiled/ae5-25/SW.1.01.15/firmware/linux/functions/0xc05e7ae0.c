@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、__kmalloc 的调用。
+// 功能：打开 evdev 设备：分配客户端缓冲与结构，关联输入设备并 open，失败时释放资源。
 // 名称：evdev_open
 // 地址：0xc05e7ae0
 // 组件：Linux

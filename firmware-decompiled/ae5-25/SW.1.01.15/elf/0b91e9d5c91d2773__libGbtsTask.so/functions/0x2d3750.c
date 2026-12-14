@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、attlib_handle_value_rsp 的调用。
+// 功能：实现 CsrBtGattAttHandleValueIndHandler：解析输入并执行相应处理流程；调用 CsrCmnListSearch、attlib_handle_value_rsp、CsrCmnListIterate、CsrBtGattEventSendReq_struct、attlib_free，使用字符串 "CsrBtGattAttHandleValueIndHandler 6"，并访问全局量 LAB_002d37e8，根据条件分支处理。
 // 名称：CsrBtGattAttHandleValueIndHandler
 // 地址：0x2d3750
 // 组件：libGbtsTask.so

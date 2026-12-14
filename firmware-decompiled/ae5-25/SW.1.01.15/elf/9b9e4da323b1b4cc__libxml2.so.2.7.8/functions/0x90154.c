@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual 的调用。
+// 功能：实现 xmlTextReaderMoveToAttributeNs：复制、移动或整理数据；调用 xmlStrEqual，使用字符串 "http://www.w3.org/2000/xmlns/"，并访问全局量 LAB_000901a4，根据条件分支处理。
 // 名称：xmlTextReaderMoveToAttributeNs
 // 地址：0x90154
 // 组件：libxml2.so.2.7.8

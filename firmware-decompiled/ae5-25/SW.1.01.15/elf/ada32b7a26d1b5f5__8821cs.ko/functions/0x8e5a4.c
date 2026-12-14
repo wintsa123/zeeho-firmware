@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 rtw_mp_phypara：处理相关业务逻辑；调用 CARRY4、arm_copy_from_user、printk、strncmp、sscanf，使用字符串 "%s%sRTW: %s:priv in=%s "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_mp_phypara
 // 地址：0x8e5a4
 // 组件：8821cs.ko

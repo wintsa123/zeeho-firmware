@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libMessageCancel、btMalloc 的调用。
+// 功能：管理 A2DP 打开/关闭指示：连接打开时启动超时定时器并上报 OPENING 指示，关闭时取消定时器、清理上下文并上报 CLOSED 指示。
 // 名称：FUN_00065f60
 // 地址：0x65f60
 // 组件：libbt-ipc.so

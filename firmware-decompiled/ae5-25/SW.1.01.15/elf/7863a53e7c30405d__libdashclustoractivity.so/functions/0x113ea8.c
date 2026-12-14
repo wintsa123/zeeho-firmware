@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：流量单位换算：升/小时转美制加仑/小时，乘以 0.2641 后截断取整。
 // 名称：conversion_Lh_to_galh_US
 // 地址：0x113ea8
 // 组件：libdashclustoractivity.so

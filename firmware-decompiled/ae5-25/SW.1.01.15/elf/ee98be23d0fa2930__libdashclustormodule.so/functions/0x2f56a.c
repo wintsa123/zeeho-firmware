@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙电话接口 api_bt_SetState 通过 LAB_00026a54 间接转交，实际处理方法待核。
+// 功能：蓝牙状态设置接口 api_bt_SetState：经跳板 LAB_00026a54 转发，取对象 +0x4d0 的蓝牙服务指针。
 // 名称：api_bt_SetState
 // 地址：0x2f56a
 // 组件：libdashclustormodule.so

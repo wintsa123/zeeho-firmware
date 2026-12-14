@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、_Vector_base 的调用。
+// 功能：实现 KeySort：构造异常对象并抛出异常；调用 webrtc::KeySort、operator_new__、FUN_0003cd04、FUN_0003d1f6、operator_delete，操作全局量 LAB_0003e486、LAB_0003e89e，按多分支选择处理路径，包含循环遍历。
 // 名称：KeySort
 // 地址：0x3e3fc
 // 组件：libwapm.so

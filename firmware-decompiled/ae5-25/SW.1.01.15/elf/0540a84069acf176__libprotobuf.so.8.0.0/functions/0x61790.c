@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：实现 AddExtension：设置、写入或发送数据；调用 google::protobuf::DescriptorPool::Tables::AddExtension、std::_Rb_tree_decrement、operator_new、std::_Rb_tree_insert_and_rebalance、_M_realloc_insert<std::pair<google::protobuf::Descriptor_const*,int>const&>，操作全局量 LAB_00061854、LAB_0…
 // 名称：AddExtension
 // 地址：0x61790
 // 组件：libprotobuf.so.8.0.0

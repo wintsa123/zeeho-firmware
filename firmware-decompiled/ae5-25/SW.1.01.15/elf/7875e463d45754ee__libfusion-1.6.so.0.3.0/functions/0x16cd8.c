@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 fusion_shm_pool_detach：清理、释放相关资源或注销对象；读写参数对象字段，返回处理结果。
 // 名称：fusion_shm_pool_detach
 // 地址：0x16cd8
 // 组件：libfusion-1.6.so.0.3.0

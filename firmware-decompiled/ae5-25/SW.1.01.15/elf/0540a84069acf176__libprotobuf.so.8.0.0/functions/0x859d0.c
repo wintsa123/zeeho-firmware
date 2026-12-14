@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 GetRepeatedInt64：查询、读取或获取所需数据；调用 google::protobuf::internal::GeneratedMessageReflection::GetRepeatedInt64、FUN_00083f14、FUN_00084040、LogMessage::LogMessage、end，使用字符串 "GetRepeatedInt64"，并访问全局量 LAB_00055f1c，根据条件分支处理。
 // 名称：GetRepeatedInt64
 // 地址：0x859d0
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_allocator、vector 的调用。
+// 功能：在分配器兼容时通过交换内部指针完成 vector<string> 移动赋值，否则接管/移动元素并释放旧缓冲，防止自赋值破坏。
 // 名称：_M_move_assign
 // 地址：0x3be714
 // 组件：libaws-cpp-sdk-core.so

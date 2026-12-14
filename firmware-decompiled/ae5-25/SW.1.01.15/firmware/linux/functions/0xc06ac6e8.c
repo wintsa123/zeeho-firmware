@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp6_portaddr_hash、udp_lib_get_port 的调用。
+// 功能：为 IPv6 UDP socket 选择本地端口：先计算点对点或通配地址的哈希，再调用 udp_lib_get_port 分配端口。
 // 名称：udp_v6_get_port
 // 地址：0xc06ac6e8
 // 组件：Linux

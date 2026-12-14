@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 512 · 未确认 188 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 12 · 已解释 0 · 剩余疑点 12
+正文 512 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 12 · 已解释 0 · 剩余疑点 12
 
 原件路径 `filesystems/spsdk/qt/plugins/platforms/libqdirectfb.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · qt\_plugin\_query\_metadata、thunk\_FUN\_0001cde4、setDefaultHintStyle。以下功能依据静态注释推断。
+共享库 · qt\_plugin\_instance、emSquareSize、synthesized。以下功能依据静态注释推断。
 
-- [0x19c68](functions/0x19c68.c) 返回表达式 &amp;DAT\_00022cd4 的值。
-- [0x1b216](functions/0x1b216.c) 读取并返回 param\_1 偏移 0x28 处的字段。
-- [0x1dd1c](functions/0x1dd1c.c) QFontEngineFT：设置 DefaultHintStyle。
+- [0x19c74](functions/0x19c74.c) 实现 qt\_plugin\_instance：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、\_\_cxa\_guard\_release、\_\_aeabi\_atexit、operator\_new，操作全局量 DAT\_000344fc、DAT\_00034500，根据条件分支处理，读写参数对象字段。
+- [0x1dd22](functions/0x1dd22.c) 实现 emSquareSize：检查条件或比较数据并返回判断结果；调用 QFontEngineFT::emSquareSize，根据条件分支处理，返回处理结果。
+- [0x1dd3a](functions/0x1dd3a.c) 实现 synthesized：处理相关业务逻辑；调用 QFontEngineFT::synthesized，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 
-[0x18d24](functions/0x18d24.c) → [0x19b4c](functions/0x19b4c.c) · [0x19bd0](functions/0x19bd0.c) → [0x19b70](functions/0x19b70.c) · [0x19c74](functions/0x19c74.c) → [0x19dae](functions/0x19dae.c) · [0x19d5c](functions/0x19d5c.c) → [0x19d44](functions/0x19d44.c) · [0x19d88](functions/0x19d88.c) → [0x19d6e](functions/0x19d6e.c)
+[0x19c74](functions/0x19c74.c) → [0x19dae](functions/0x19dae.c) · [0x18d24](functions/0x18d24.c) → [0x19b4c](functions/0x19b4c.c) · [0x19bd0](functions/0x19bd0.c) → [0x19b70](functions/0x19b70.c) · [0x19d5c](functions/0x19d5c.c) → [0x19d44](functions/0x19d44.c) · [0x19d88](functions/0x19d88.c) → [0x19d6e](functions/0x19d6e.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

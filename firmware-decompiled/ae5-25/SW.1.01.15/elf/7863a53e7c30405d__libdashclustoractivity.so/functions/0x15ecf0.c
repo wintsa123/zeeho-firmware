@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SystemUpgradeBaseView otaCancelOtaReq 中可见停止定时器。
+// 功能：取消 OTA 请求：打印日志、停止定时器并调用 BaseWidget::slots_theme_chage 刷新主题。
 // 名称：otaCancelOtaReq
 // 地址：0x15ecf0
 // 组件：libdashclustoractivity.so

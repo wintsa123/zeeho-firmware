@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down、sp_udc_enable_constprop_0 的调用。
+// 功能：启动 USB 设备控制器检测流程：按需递减信号量/唤醒，调用 sp_udc_enable 使能 UDC，配置控制器寄存器（中断屏蔽、端点状态、控制位），启动定时器并打印状态。
 // 名称：detech_start
 // 地址：0xc05d4310
 // 组件：Linux

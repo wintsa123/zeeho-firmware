@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、__xmlErrEncoding 的调用。
+// 功能：实现 xmlStringCurrentChar：处理相关业务逻辑；调用 snprintf、__xmlErrEncoding、FUN_00031060，使用字符串 "Bytes: 0x%02X 0x%02X 0x%02X 0x%02X "，并访问全局量 LAB_0003198c，根据条件分支处理。
 // 名称：xmlStringCurrentChar
 // 地址：0x3183c
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：发动机机油不足警告灯：param_1==1 调用虚表 +0x374，否则调用 +0x378。
 // 名称：slots_lamp_low_engline_oil
 // 地址：0x70660
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlError::QSqlError、QSqlError 的调用。
+// 功能：实现 selectStatement：查询、读取或获取所需数据；调用 QSqlTableModel::selectStatement、FUN_00022d2e、FUN_000285e4、QSqlError::QSqlError、QSqlError::~QSqlError，使用字符串 "No table name given"，根据条件分支处理，读写参数对象字段。
 // 名称：selectStatement
 // 地址：0x2717c
 // 组件：libQt5Sql.so.5.3.2

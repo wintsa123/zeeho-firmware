@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevice::read、strncmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QIODevice::read、FUN_00012ef4、strncmp、FUN_00012e32，使用字符串 "NETSCAPE"，并访问全局量 LAB_00011f26，按多分支选择处理路径。
 // 名称：FUN_00011da0
 // 地址：0x11da0
 // 组件：libqgif.so

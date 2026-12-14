@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_h2_stream_encode_data_frame。
+// 功能：返回待写队列队首项的输入流指针（写项偏移 8）
 // 名称：FUN_00441f0c
 // 地址：0x441f0c
 // 组件：libaws-cpp-sdk-core.so

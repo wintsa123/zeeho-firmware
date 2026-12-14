@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41bb514c。
+// 功能：实现 itemAt：处理相关业务逻辑；调用 QGridLayoutEngine::itemAt、FUN_41bb514c，返回处理结果。
 // 名称：itemAt
 // 地址：0x41bb2cc4
 // 组件：libQt5Gui.so.5.3.2

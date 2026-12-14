@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_slot_downstream_read_window、aws_logger_get 的调用。
+// 功能：socket 处理程序读取循环：按读窗口申请消息并读取 socket
 // 名称：FUN_0046bea0
 // 地址：0x46bea0
 // 组件：libaws-cpp-sdk-core.so

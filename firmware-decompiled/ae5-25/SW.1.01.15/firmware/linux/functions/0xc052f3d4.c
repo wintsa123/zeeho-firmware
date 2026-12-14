@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_alloc 的调用。
+// 功能：循环分配 IDR 中的下一个 ID，到达 idr_next 后回绕到 0 重新搜索
 // 名称：idr_alloc_cyclic
 // 地址：0xc052f3d4
 // 组件：Linux

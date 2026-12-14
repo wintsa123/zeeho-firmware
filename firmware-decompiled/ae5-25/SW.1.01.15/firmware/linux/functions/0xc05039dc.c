@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable 的调用。
+// 功能：能力检查回调：判断目标任务所属 user namespace 是否具备 CAP_SYS_NICE，用于限制非特权进程调整其他任务的调度/Nice 属性，返回 0 或错误。
 // 名称：cap_safe_nice
 // 地址：0xc05039dc
 // 组件：Linux

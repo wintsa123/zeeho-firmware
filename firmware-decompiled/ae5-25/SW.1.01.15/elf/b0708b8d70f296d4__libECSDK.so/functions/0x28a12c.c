@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 invalid_argument、_ITM_memcpyRnWt 的调用。
+// 功能：实现 string_const&)：处理相关业务逻辑；调用 std::invalid_argument::invalid_argument、std::__cxx11::string_const__、invalid_argument、_ITM_memcpyRnWt、_txnal_logic_error_get_msg。
 // 名称：string_const&)
 // 地址：0x28a12c
 // 组件：libECSDK.so

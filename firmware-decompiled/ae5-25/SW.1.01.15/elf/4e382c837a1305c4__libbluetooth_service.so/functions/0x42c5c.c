@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 cleanDenyConnection：中止执行流程或报告断言失败；调用 spbt::BtDenyListEventHadnlder::cleanDenyConnection、__android_log_print、abort、std::allocator<unsigned_char>>::_M_range_insert<unsigned_char*>、_M_create_storage，使用字符串 "BtDenyListEventHadnlder"，并访问全局量 DAT_00051bcb，根据条件分支处理。
 // 名称：cleanDenyConnection
 // 地址：0x42c5c
 // 组件：libbluetooth_service.so

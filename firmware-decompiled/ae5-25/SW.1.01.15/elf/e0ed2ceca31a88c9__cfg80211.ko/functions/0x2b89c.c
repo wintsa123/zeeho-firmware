@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__memzero 的调用。
+// 功能：实现 cfg80211_wext_siwrate：处理相关业务逻辑；调用 software_udf、__memzero，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：cfg80211_wext_siwrate
 // 地址：0x2b89c
 // 组件：cfg80211.ko

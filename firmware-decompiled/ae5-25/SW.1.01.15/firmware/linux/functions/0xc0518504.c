@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_page_dirty_lock、HintPreloadData 的调用。
+// 功能：解除用户映射 bio：遍历 bvec，写方向调用 set_page_dirty_lock 标记页脏，递减并释放每个用户页引用，最后释放 bio 的引用和结构。
 // 名称：bio_unmap_user
 // 地址：0xc0518504
 // 组件：Linux

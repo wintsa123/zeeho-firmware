@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、mutex_lock 的调用。
+// 功能：__set_oom_adj：写 /proc/pid/oom_adj 或 oom_score_adj；get_pid_task 取任务并持有 oom_lock，按 CAP_SYS_RESOURCE(capable(0x18)) 权限校验后更新 signal->oom_adj/oom_score_adj，并遍历共享 mm 的进程同步新值，最后释放 task 引用。
 // 名称：__set_oom_adj
 // 地址：0xc04c46a4
 // 组件：Linux

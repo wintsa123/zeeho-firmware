@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 6。
+// 功能：实现 debug_level_str：输出日志或调试信息；操作全局量 PTR_s_EXCESSIVE_00021cd0、DAT_00021c72，根据条件分支处理，返回处理结果。
 // 名称：debug_level_str
 // 地址：0x19a0c
 // 组件：libwpa_cli.so

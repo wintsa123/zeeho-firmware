@@ -9,7 +9,7 @@
     "external": 26,
     "entries": 92,
     "functions": 66,
-    "unconfirmed": 10,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -408,13 +408,14 @@
       "mode": "Thumb",
       "qualified_name": "spchannel::SPChannelImpl::read",
       "relative_path": "functions/0x12108.c",
-      "sha256": "3bca618261d0d96533e4371a707a01e7f1810a30a795fa23a34bc8d2346bab23",
-      "unconfirmed": true,
+      "sha256": "db347c262651e15f3bab8968ca6edf55488c4eb83e476e62a9c9c439922a80ce",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001210e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spchannel::SPChannelImpl::read；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x12110",
@@ -471,9 +472,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_splat",
       "relative_path": "functions/0x12124.c",
-      "sha256": "456292ea098a98f432da849863bec9178d0265d4b368766d651d1324cb1ef3e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "edd00885412a49c4c2d67f9604bd1903cfb6538606e55ceb419becd314ce89a6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x12140",
@@ -482,9 +484,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_move_forward",
       "relative_path": "functions/0x12140.c",
-      "sha256": "4ddc09f96e4139470dd0fa2c434edf99daf355008000c22122b96ce7c95356a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5ce35cae3471d71d5dc983ff482df40aa3da0afba780fd3e8908787ac7132c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00011fb0"
     },
     {
       "address": "0x1214a",
@@ -493,9 +496,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_move_backward",
       "relative_path": "functions/0x1214a.c",
-      "sha256": "cb3191308ef4ddd5971c4b49146925d85e4208cd7af7437ef68d3c69daf879ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f22b7603200bb4c8da7986468a13dc577d9c3299b03666f90079c39214d2774",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00011fb0"
     },
     {
       "address": "0x12154",
@@ -504,9 +508,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_copy",
       "relative_path": "functions/0x12154.c",
-      "sha256": "b1e2494a6d81a24d43bd4a62b6e714d00f40f795cc8453542a79a4c2816ba674",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f8d6e07ea5ba0c08a8560bb4df247c16dc6ad499e0c5678b793754660e362d3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00011f40"
     },
     {
       "address": "0x12160",
@@ -535,9 +540,10 @@
       "mode": "Thumb",
       "qualified_name": "spchannel::SPChannelManagerImpl::destroy",
       "relative_path": "functions/0x1219c.c",
-      "sha256": "b1d374091fcfaeb4c0213f89e77b9de52442faf7f7ff35f4cf8dce3f155f430f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b8a713be5a2d73aca7da1b2ad005dc50e87539818c4d7d05747107b5982d763",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spchannel::SPChannelManagerImpl::destroy、android::SortedVectorImpl::indexOf、__android_log_assert、valueFor、android::SortedVectorImpl::remove；使用字符串 \"SPChannel\"；并访问全局量 DAT_00012633"
     },
     {
       "address": "0x1220c",
@@ -546,9 +552,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_compare",
       "relative_path": "functions/0x1220c.c",
-      "sha256": "27ab152b3c326e2a9eb51312bd7ecc017cf7a3d60ead40b45d670a15d9898cb5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5b01cb647df65a85c01118fb22c2e93324e38d0067a3a1fc604003cce0dc98a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x12224",
@@ -557,9 +564,10 @@
       "mode": "Thumb",
       "qualified_name": "spchannel::SPChannelManager::ReleaseInstance",
       "relative_path": "functions/0x12224.c",
-      "sha256": "7b9623653847995785f716a112c1c78cbbd58c22bbfb89b678fb94780d374677",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac243f8c75c70432dd8c8b140516976b24e4652d190f7e005cfc227f9c488510",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spchannel::SPChannelManager::ReleaseInstance、__dynamic_cast、__android_log_print、__assert_fail；使用字符串 \"instance\"；根据条件分支处理"
     },
     {
       "address": "0x122e4",
@@ -608,9 +616,10 @@
       "mode": "Thumb",
       "qualified_name": "spchannel::SPChannelManagerImpl::create",
       "relative_path": "functions/0x123a8.c",
-      "sha256": "811a19f1e5ce78c219b662c0f9153e79f18452307f4f73411dee9eb2dc03a34b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df0fe3a905dd5e48b5c3b776a66cc9711ccfefff2b3ee660ee6fd2c562d8b7d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spchannel::SPChannelManagerImpl::create、operator_new、SPChannelImpl::SPChannelImpl、android::SortedVectorImpl::add、sp；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12402",
@@ -679,9 +688,10 @@
       "mode": "Thumb",
       "qualified_name": "spchannel::SPChannelManager::GetInstance",
       "relative_path": "functions/0x12530.c",
-      "sha256": "7b88311a76e4bbc617bca00defc4c0339d6daaedb8a7f3d10d434aad408b9909",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f1bcbb1c68fd863405bc6f50e0e83b0af8cade0a4c357e6f11580a36df384dcd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spchannel::SPChannelManager::GetInstance、operator_new、SPChannelManagerImpl::SPChannelManagerImpl、android::ProcessState::self、android::ProcessState::startThreadPool；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12588",

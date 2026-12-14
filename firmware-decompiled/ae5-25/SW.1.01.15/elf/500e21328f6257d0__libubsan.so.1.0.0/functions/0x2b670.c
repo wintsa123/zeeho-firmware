@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Unwind_VRS_Get 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _Unwind_VRS_Get、FUN_0002a528，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0002b670
 // 地址：0x2b670
 // 组件：libubsan.so.1.0.0

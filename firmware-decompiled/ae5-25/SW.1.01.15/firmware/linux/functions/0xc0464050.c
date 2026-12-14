@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 mempool 的页型元素：递减复合页引用计数，归零时按 cold 参数选择 free_hot_cold_page 或 __free_pages_ok 归还页。
 // 名称：mempool_free_pages
 // 地址：0xc0464050
 // 组件：Linux

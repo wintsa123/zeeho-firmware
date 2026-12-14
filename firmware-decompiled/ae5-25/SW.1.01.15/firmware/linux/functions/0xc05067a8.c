@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scatterwalk_ffwd、scatterwalk_copychunks 的调用。
+// 功能：按偏移和长度在 scatterlist 与线性缓冲区之间复制数据，内部先推进游标再按块拷贝，写回时刷新 dcache。
 // 名称：scatterwalk_map_and_copy
 // 地址：0xc05067a8
 // 组件：Linux

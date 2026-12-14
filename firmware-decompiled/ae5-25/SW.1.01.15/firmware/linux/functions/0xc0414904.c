@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：维护用户地址范围 cache 一致性：按 cache line 大小清理 D-cache、失效 D-cache 并失效 I-cache
 // 名称：v7_coherent_user_range
 // 地址：0xc0414904
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined4 *)(param_1 + 0x14) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6ac52、FUN_ram_02d1e910、FUN_ram_02d1e976、FUN_ram_02d1ebb4、FUN_ram_02e6a0cc，使用字符串 "IPC_UT_TriggerCallbackFunction_Handler"，并访问全局量 DAT_ram_02e7a2ac，按多分支选择处理路径。
 // 名称：FUN_ram_02d1ed94
 // 地址：0x2d1ed94
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 signalOffset 的调用。
+// 功能：实现 signal：执行同步、等待或加解锁操作；调用 QMetaObjectPrivate::signal、signalOffset，操作全局量 LAB_4159d24e、LAB_4159d264，根据条件分支处理，包含循环遍历。
 // 名称：signal
 // 地址：0x4159d23e
 // 组件：libQt5Core.so.5.3.2

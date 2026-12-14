@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：为文件系统初始化 cleancache 池：若已注册 cleancache 后端则调用 init_fs 获取池号（无后端置 -1），保存到 super_block 的 cleancache_poolid 字段
 // 名称：__cleancache_init_fs
 // 地址：0xc048d034
 // 组件：Linux

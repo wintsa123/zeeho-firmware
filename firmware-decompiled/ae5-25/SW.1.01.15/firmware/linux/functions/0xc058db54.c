@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__udivsi3 的调用。
+// 功能：raw 写主实现：校验可写、处理分页、按格式缓存转换并调用 bus raw_write，处理异步与缓存错误。
 // 名称：_regmap_raw_write
 // 地址：0xc058db54
 // 组件：Linux

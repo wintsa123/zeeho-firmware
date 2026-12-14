@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：从 unique_ptr<testing::internal::DeathTestFactory> 的内部元组第 0 项取出 DeathTestFactory* 指针并返回可修改引用。
 // 名称：__get_helper<0u,testing::internal::DeathTestFactory*,std::default_delete<testing::internal::DeathTestFactory>>
 // 地址：0xcf80c
 // 组件：libtesting-resources.so

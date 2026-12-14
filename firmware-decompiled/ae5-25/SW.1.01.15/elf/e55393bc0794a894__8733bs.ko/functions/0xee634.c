@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、ODM_delay_ms 的调用。
+// 功能：实现 phydm_stop_ofdm_cont_tx_jgr3：清理、释放相关资源或注销对象；调用 odm_set_bb_reg、ODM_delay_ms，读写参数对象字段。
 // 名称：phydm_stop_ofdm_cont_tx_jgr3
 // 地址：0xee634
 // 组件：8733bs.ko

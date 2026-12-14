@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。
+// 功能：实现 InternalAddGeneratedFile：设置、写入或发送数据；调用 google::protobuf::DescriptorPool::InternalAddGeneratedFile、GoogleOnceInitImpl、internal::FunctionClosure0::~FunctionClosure0、EncodedDescriptorDatabase::Add、internal::LogMessage::LogMessage，使用字符串 "google/protobuf/desc…
 // 名称：InternalAddGeneratedFile
 // 地址：0x5fe1c
 // 组件：libprotobuf.so.8.0.0

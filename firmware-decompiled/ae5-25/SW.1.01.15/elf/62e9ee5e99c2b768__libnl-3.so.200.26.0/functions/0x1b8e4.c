@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_alloc 的调用。
+// 功能：实现 nlmsg_inherit：处理相关业务逻辑；调用 nlmsg_alloc，根据条件分支处理，读写参数对象字段。
 // 名称：nlmsg_inherit
 // 地址：0x1b8e4
 // 组件：libnl-3.so.200.26.0

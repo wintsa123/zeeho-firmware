@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hash_table_is_valid 的调用。
+// 功能：清理哈希表：断言指针非空及状态有效，调用 clear 释放所有键值，再用状态内分配器释放内部状态结构并把表的状态指针置空，最后断言为空。
 // 名称：aws_hash_table_clean_up
 // 地址：0x566508
 // 组件：libaws-cpp-sdk-core.so

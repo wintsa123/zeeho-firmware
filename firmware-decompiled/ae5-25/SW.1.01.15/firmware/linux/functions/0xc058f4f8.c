@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regcache_rbtree_lookup、__udivsi3 的调用。
+// 功能：从 rbtree 缓存读取寄存器值：查找块节点后提取对应索引值。
 // 名称：regcache_rbtree_read
 // 地址：0xc058f4f8
 // 组件：Linux

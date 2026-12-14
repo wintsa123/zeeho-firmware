@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：按字节字典序比较两个字节游标：断言数据指针非空，用 memcmp 比较公共长度后按长度差决定大小关系。
 // 名称：aws_byte_cursor_compare_lexical
 // 地址：0x55dc84
 // 组件：libaws-cpp-sdk-core.so

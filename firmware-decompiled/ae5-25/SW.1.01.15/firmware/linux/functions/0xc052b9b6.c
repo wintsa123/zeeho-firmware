@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：尝试解锁磁盘原生容量：若磁盘 fops 提供 unlock_native_capacity 则打印提示并调用，返回是否支持。
 // 名称：disk_unlock_native_capacity
 // 地址：0xc052b9b6
 // 组件：Linux

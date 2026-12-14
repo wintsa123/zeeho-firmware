@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：为磁盘随机化分配种子对象：kmem_cache_alloc 分配并初始化为空，挂到 block_device 的私有字段。
 // 名称：rand_initialize_disk
 // 地址：0xc056963c
 // 组件：Linux

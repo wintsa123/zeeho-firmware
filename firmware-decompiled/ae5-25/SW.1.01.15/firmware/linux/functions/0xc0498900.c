@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mntget、lockref_get 的调用。
+// 功能：处理挂载根上的“..”：若当前 mount 的 mnt_parent 为自身（真根）直接返回 0；否则取父 mount 与 mountpoint dentry 的引用，dput 旧 dentry、mntput 旧 mount 并切换 path，返回 1。
 // 名称：follow_up
 // 地址：0xc0498900
 // 组件：Linux

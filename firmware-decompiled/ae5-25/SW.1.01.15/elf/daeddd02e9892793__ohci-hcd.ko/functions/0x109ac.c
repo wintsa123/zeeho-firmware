@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_pages、kfree 的调用。
+// 功能：实现 debug_close：清理、释放相关资源或注销对象；调用 free_pages、kfree，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：debug_close
 // 地址：0x109ac
 // 组件：ohci-hcd.ko

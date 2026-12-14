@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_acquire_spin_lock、odm_release_spin_lock 的调用。
+// 功能：实现 halrf_dpk_enable_disable：清理、释放相关资源或注销对象；调用 odm_acquire_spin_lock、odm_release_spin_lock、printk，使用字符串 "%s%sRTW: [RF] == Return the DPK CMD, because …"，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_dpk_enable_disable
 // 地址：0xebe3a
 // 组件：8821cs.ko

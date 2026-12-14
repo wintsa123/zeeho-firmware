@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、linked_list_empty 的调用。
+// 功能：注册带初始信用的 RFCOMM 服务：分配服务节点、加入服务链表并注册 PSM 3 的 L2CAP 服务及初始信用。
 // 名称：rfcomm_register_service_with_initial_credits
 // 地址：0x6ce08
 // 组件：libbt-ipc.so

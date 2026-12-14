@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 dump_halmac_adapter：输出日志或调试信息；调用 printk，使用字符串 "u32 size %lu \r "，读写参数对象字段。
 // 名称：dump_halmac_adapter
 // 地址：0x117772
 // 组件：8733bs.ko

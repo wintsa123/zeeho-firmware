@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、builtin_strncpy 的调用。
+// 功能：实现 slip_delete_photo_image：清理、释放相关资源或注销对象；调用 memset、__tls_get_addr、builtin_strncpy、snprintf、CsrBtStat，使用字符串 "null"，并访问全局量 PTR_0046c7b8，根据条件分支处理。
 // 名称：slip_delete_photo_image
 // 地址：0x13bb5c
 // 组件：libGbtsTask.so

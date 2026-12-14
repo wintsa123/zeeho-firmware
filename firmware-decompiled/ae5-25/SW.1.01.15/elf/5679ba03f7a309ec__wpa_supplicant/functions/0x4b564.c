@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000ce238、FUN_0005911e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ce238、FUN_0005911e、FUN_0005912a、FUN_000c47a8、FUN_000204c8，使用字符串 "P2P: Allow connection on 6 GHz channels"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004b564
 // 地址：0x4b564
 // 组件：wpa_supplicant

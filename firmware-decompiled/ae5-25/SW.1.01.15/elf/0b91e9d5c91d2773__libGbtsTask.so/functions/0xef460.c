@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、strstr 的调用。
+// 功能：实现 config_read：查询、读取或获取所需数据；调用 pthread_mutex_lock、ap_is_log_enable、get_log_level、__android_log_print、pthread_mutex_unlock，操作全局量 DAT_00478808、DAT_004787f0，根据条件分支处理，包含循环遍历。
 // 名称：config_read
 // 地址：0xef460
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：整体重定位凭证提供器指针区间：对可平凡搬移的指针调用 _S_relocate 复制到新存储并返回末端。
 // 名称：_S_do_relocate
 // 地址：0x3efbf6
 // 组件：libaws-cpp-sdk-core.so

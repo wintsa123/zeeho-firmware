@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar1 分派处理分支。
+// 功能：实现 mbedtls_ssl_get_ciphersuite_sig_pk_alg：查询、读取或获取所需数据；按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：mbedtls_ssl_get_ciphersuite_sig_pk_alg
 // 地址：0x25f6c
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPNetworkMsgListenerImpl::unregistNetDevMsgListener 的调用。
+// 功能：实现 unregistNetDevMsgListener：处理相关业务逻辑；调用 spnetwork::SPNetworkManagerImpl::unregistNetDevMsgListener、FUN_000131f4、SPNetworkMsgListenerImpl::unregistNetDevMsgListener、FUN_000132d8，使用字符串 "SPNetworkManagerImpl"，返回处理结果。
 // 名称：unregistNetDevMsgListener
 // 地址：0x13e8c
 // 组件：libspnetwork_manager.so.1.1.2

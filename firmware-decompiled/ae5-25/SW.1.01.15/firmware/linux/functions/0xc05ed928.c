@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memdup_user、i2c_master_send 的调用。
+// 功能：i2c-dev 写操作：把用户数据复制到内核缓冲（上限 8KB）后调用 i2c_master_send 发送并释放缓冲。
 // 名称：i2cdev_write
 // 地址：0xc05ed928
 // 组件：Linux

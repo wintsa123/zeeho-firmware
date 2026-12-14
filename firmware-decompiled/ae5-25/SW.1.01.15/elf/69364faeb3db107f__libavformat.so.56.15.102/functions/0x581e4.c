@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rb32、avio_rl32 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_rb32、avio_rl32、avio_seek、FUN_00057da4、av_freep，使用字符串 "ignoring multiple glbl "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000581e4
 // 地址：0x581e4
 // 组件：libavformat.so.56.15.102

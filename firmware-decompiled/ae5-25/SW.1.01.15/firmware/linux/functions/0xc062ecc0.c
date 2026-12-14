@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：邻居统计 seq_file 的 start 回调：pos 为 0 时返回表头标记 1，pos 为 1 时把位置设为 1 并返回每 CPU 统计区指针，其他位置返回 NULL。
 // 名称：neigh_stat_seq_start
 // 地址：0xc062ecc0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_test_flags、OPENSSL_cleanse 的调用。
+// 功能：实现 EVP_MD_CTX_cleanup：清理、释放相关资源或注销对象；调用 EVP_MD_CTX_test_flags、OPENSSL_cleanse、CRYPTO_free、EVP_PKEY_CTX_free、ENGINE_finish，操作全局量 LAB_001d2258，根据条件分支处理，返回处理结果。
 // 名称：EVP_MD_CTX_cleanup
 // 地址：0x1d2234
 // 组件：libECSDK.so

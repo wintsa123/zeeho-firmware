@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：另一模板实例的 QSharedPointer 控制块释放例程。
 // 名称：FUN_42098948
 // 地址：0x42098948
 // 组件：libinfomodule.so

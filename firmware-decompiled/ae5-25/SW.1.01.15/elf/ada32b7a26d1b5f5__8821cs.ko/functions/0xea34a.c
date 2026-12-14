@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 halrf_iqk_xym_show：处理相关业务逻辑；调用 printk，使用字符串 "PATH A RXK1-XYM"，按多分支选择处理路径，包含循环遍历。
 // 名称：halrf_iqk_xym_show
 // 地址：0xea34a
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::SortedVectorImpl、pthread_mutex_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::SortedVectorImpl::SortedVectorImpl、pthread_mutex_init，操作全局量 PTR_FUN_00019334_1_0003df8c、PTR_FUN_00019370_1_0003dfb8，读写参数对象字段，返回处理结果。
 // 名称：FUN_000193ac
 // 地址：0x193ac
 // 组件：resourcemanager

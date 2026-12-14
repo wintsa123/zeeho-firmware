@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_internal_strcmp、__asan_cplus_demangle_fill_dtor 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000f9568、FUN_000fa08c、__asan_internal_strcmp、FUN_000f4a28、__asan_cplus_demangle_fill_dtor，操作全局量 LAB_000fa266、DAT_001162b4，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_000fa1a4
 // 地址：0xfa1a4
 // 组件：libasan.so.5.0.0

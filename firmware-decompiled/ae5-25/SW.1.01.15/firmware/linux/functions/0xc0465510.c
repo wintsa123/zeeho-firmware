@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 first_online_pgdat、__udivsi3 的调用。
+// 功能：设置每个 zone 的 lowmem_reserve 比例：遍历在线 pgdat，将 lowmem_reserve_ratio 写入 zone 的数组字段，随后调用 calculate_totalreserve_pages。
 // 名称：setup_per_zone_lowmem_reserve
 // 地址：0xc0465510
 // 组件：Linux

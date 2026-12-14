@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flow_entry_valid_part_0、flow_cache_queue_garbage_part_0 的调用。
+// 功能：flow cache 刷新 tasklet：遍历所有哈希桶检查表项有效性，把失效项摘除并交给垃圾回收流程，同时递减待刷新 CPU 计数，归零时 complete 唤醒等待者。
 // 名称：flow_cache_flush_tasklet
 // 地址：0xc063a83c
 // 组件：Linux

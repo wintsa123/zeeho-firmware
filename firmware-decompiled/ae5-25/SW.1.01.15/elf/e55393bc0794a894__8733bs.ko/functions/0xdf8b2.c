@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、snprintf 的调用。
+// 功能：实现 phydm_dfs_debug：输出日志或调试信息；调用 strcmp、snprintf、sscanf，使用字符串 "{0} dbg_mode = %d "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_dfs_debug
 // 地址：0xdf8b2
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：ipc_get_fuel：打印油量调试日志，把油量写入 Api_VeData 并发出 m_signal_fuel 信号。
 // 名称：ipc_get_fuel
 // 地址：0x1a240
 // 组件：libnipcmodule.so

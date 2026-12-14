@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pointer 的调用。
+// 功能：ThreadLocal<TestPartResultReporterInterface*>::set：取得线程局部存储指针并写入新的报告器指针。
 // 名称：set
 // 地址：0xc0864
 // 组件：libtesting-resources.so

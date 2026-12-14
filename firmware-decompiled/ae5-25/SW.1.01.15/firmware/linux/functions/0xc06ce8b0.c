@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 schedule_timeout 的调用。
+// 功能：可中断超时睡眠(schedule_timeout_interruptible)：把当前任务状态置为 TASK_INTERRUPTIBLE(1)，然后调用 schedule_timeout 等待指定 jiffies 后返回剩余时间；被信号唤醒可提前返回。
 // 名称：schedule_timeout_interruptible
 // 地址：0xc06ce8b0
 // 组件：Linux

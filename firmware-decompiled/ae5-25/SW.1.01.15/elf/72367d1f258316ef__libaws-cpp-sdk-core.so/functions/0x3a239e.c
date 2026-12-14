@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a2d94、FUN_003a2dac。
+// 功能：从 JSON Outcome 转换回调（39c174）捕获区取上下文指针，经 3a2dbc/3a2dd4 两段访问。
 // 名称：FUN_003a239e
 // 地址：0x3a239e
 // 组件：libaws-cpp-sdk-core.so

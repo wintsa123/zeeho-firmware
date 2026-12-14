@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：task_mem：输出 /proc/pid/status 的内存统计；按 mm_struct 与 sig 字段计算并 seq_printf 打印 VmPeak、VmSize、VmLck、VmPin、VmHWM、VmRSS、RssAnon/RssFile/RssShmem、VmData、VmStk、VmExe、VmLib、VmPTE、VmPMD、VmSwap 等。
 // 名称：task_mem
 // 地址：0xc04c342c
 // 组件：Linux

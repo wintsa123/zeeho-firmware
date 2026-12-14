@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 asInt64 的调用。
+// 功能：Json::Value::asLargestInt：转发到 asInt64 取 64 位有符号值。
 // 名称：asLargestInt
 // 地址：0x74a8c
 // 组件：libECSDKFramework.so

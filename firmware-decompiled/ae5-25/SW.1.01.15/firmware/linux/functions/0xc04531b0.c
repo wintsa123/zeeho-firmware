@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、sysfs_remove_link 的调用。
+// 功能：卸载模块的清理主流程：移除 sysfs 链接和属性、释放参数与 notes、销毁 kobject、清理架构/依赖/符号资源并释放模块内存。
 // 名称：free_module
 // 地址：0xc04531b0
 // 组件：Linux

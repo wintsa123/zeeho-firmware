@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：DisplayControlPrivate::rectFromDisplayToQt()：把显示驱动矩形（x,y,w,h）转换为 Qt 矩形（left、top、right=x+w-1、bottom=y+h-1）。
 // 名称：rectFromDisplayToQt
 // 地址：0x3a670
 // 组件：libapis.so.1.0.0

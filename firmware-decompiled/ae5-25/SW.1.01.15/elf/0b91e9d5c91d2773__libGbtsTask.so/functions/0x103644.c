@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 hiddControlIndHandler：处理相关业务逻辑；调用 CsrPmemAlloc、memset、CsrSchedMessagePut、ap_is_log_enable、get_log_level，使用字符串 "GOC_BT_HIDD_GET_PROTOCOL"，并访问全局量 LAB_001036c6，按多分支选择处理路径。
 // 名称：hiddControlIndHandler
 // 地址：0x103644
 // 组件：libGbtsTask.so

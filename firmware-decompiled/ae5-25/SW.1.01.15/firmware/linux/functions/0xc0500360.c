@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 assoc_array_destroy 的调用。
+// 功能：销毁 keyring：调用 assoc_array_destroy 释放其 assoc_array 索引树，并释放 keyring 结构的内存。
 // 名称：keyring_destroy
 // 地址：0xc0500360
 // 组件：Linux

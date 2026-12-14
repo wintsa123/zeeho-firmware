@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_rules_lookup 的调用。
+// 功能：IPv4规则查找入口：调用fib_rules_lookup按规则匹配表并返回fib_lookup结果。
 // 名称：__fib_lookup
 // 地址：0xc0685a54
 // 组件：Linux

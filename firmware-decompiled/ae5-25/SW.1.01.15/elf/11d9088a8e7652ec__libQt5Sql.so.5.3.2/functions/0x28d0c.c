@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlDatabase::QSqlDatabase、QSqlTableModel::QSqlTableModel 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QSqlDatabase::QSqlDatabase、QSqlTableModel::QSqlTableModel、QSqlDatabase::~QSqlDatabase，操作全局量 PTR_metaObject_0003c980，读写参数对象字段。
 // 名称：FUN_00028d0c
 // 地址：0x28d0c
 // 组件：libQt5Sql.so.5.3.2

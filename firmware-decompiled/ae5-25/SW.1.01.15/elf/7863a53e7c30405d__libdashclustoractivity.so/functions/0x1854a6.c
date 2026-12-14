@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：DownloadUpgrade 元调用跳板：调用类型 param_2==0 时转调 FUN_0018546c(param_1,param_3,param_4)。
 // 名称：FUN_001854a6
 // 地址：0x1854a6
 // 组件：libdashclustoractivity.so

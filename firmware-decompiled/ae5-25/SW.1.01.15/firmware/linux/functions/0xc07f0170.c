@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_net_sysctl、register_pernet_subsys 的调用。
+// 功能：全局注册 net/ipv4 sysctl 表并注册 IPv4 pernet 子系统来为命名空间建立参数表，失败时注销 sysctl。
 // 名称：sysctl_ipv4_init
 // 地址：0xc07f0170
 // 组件：Linux

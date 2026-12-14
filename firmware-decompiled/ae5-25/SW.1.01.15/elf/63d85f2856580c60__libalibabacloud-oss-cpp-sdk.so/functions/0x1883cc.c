@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::Credentials::SessionToken_abi_cxx11_、std::__cxx11::string::empty 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::Credentials::SessionToken_abi_cxx11_、std::__cxx11::string::empty、allocator、std::__cxx11::string::string、AlibabaCloud::OSS::HttpMessage::addHeader，使用字符串 "x-oss-security-token"，并访问全局量 DAT_0027c084，根据条件分支处理。
 // 名称：FUN_001883cc
 // 地址：0x1883cc
 // 组件：libalibabacloud-oss-cpp-sdk.so

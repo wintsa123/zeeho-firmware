@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、android::BBinder::BBinder 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::RefBase、android::BBinder::BBinder、FUN_0001983c、FUN_0001ba7c、_Rb_tree，使用字符串 "[ServiceFramework]"，并访问全局量 DAT_0002e824，根据条件分支处理。
 // 名称：FUN_0001a6a0
 // 地址：0x1a6a0
 // 组件：libservice_framework_2_0.so.1.0.4

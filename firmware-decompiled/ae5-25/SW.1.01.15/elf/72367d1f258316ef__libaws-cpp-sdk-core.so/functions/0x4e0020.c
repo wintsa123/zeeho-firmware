@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：服务端 NewSessionTicket 消息：把 TLS 1.3 新会话票据字段写入输出缓冲；先检查 param_1、param_2 是否为空；主要调用 FUN_00484bca、FUN_00484e7a、FUN_004df868、FUN_004fbab4；返回计算结果或状态码。
 // 名称：FUN_004e0020
 // 地址：0x4e0020
 // 组件：libaws-cpp-sdk-core.so

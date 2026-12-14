@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 up_write、group_pin_kill 的调用。
+// 功能：重新挂载超级块 do_remount_sb：拒绝冻结状态，处理 SB_RDONLY 变更与 group_pin_kill、invalidate_bdev、shrink_dcache_sb，调用 s_op->remount_fs，失败恢复状态并打印错误
 // 名称：do_remount_sb
 // 地址：0xc0494bc0
 // 组件：Linux

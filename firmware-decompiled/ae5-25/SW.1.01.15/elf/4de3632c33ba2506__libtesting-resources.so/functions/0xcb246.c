@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 [first,last) 区间内的平凡析构元素执行空操作（unsigned int 无需逐个析构）。
 // 名称：_Destroy<unsigned_int*>
 // 地址：0xcb246
 // 组件：libtesting-resources.so

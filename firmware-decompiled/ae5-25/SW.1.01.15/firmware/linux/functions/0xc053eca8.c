@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：沿 assoc_array 向下查找键对应的叶子：逐层提取键位索引、跳过 shortcut 并比较，输出查找状态（命中/需插入/冲突）和路径记录。
 // 名称：assoc_array_walk
 // 地址：0xc053eca8
 // 组件：Linux

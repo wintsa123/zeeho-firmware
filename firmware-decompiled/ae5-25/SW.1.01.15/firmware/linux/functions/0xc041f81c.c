@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：返回任务停止状态对应的退出码指针：按 ptrace 与 group stop 标志区分读取 sighand 或 thread 字段。
 // 名称：task_stopped_code
 // 地址：0xc041f81c
 // 组件：Linux

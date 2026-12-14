@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将配对列表数量整数回调给上层。
 // 名称：responsePairListCount
 // 地址：0x18cd0
 // 组件：libbt936module.so

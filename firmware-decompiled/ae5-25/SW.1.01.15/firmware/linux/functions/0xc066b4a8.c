@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、established_get_first 的调用。
+// 功能：已建立连接哈希遍历的续查片段：保存 seq 状态并递增计数，在当前桶链表按协议匹配套接字；未命中时恢复 bh 并调用 established_get_first 继续查找。
 // 名称：FUN_c066b4a8
 // 地址：0xc066b4a8
 // 组件：Linux

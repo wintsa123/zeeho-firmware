@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTime::start、QPixmap::isNull 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTime::start、FUN_41afe148、QPixmap::isNull、QImageReader::scaledSize、QPixmap::size，操作全局量 LAB_41afe4d0、LAB_41afe612，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41afe4a6
 // 地址：0x41afe4a6
 // 组件：libQt5Gui.so.5.3.2

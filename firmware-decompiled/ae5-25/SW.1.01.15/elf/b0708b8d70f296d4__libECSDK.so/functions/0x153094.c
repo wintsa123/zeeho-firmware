@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugf_、mDNSPlatformMemCopy 的调用。
+// 功能：实现 putRData：设置、写入或发送数据；调用 debugf_、mDNSPlatformMemCopy、putDomainNameAsLabels、LogMsgWithLevel，使用字符串 "putRData: Illegal length %d for kDNSType_AAAA"，并访问全局量 LAB_00153422，根据条件分支处理。
 // 名称：putRData
 // 地址：0x153094
 // 组件：libECSDK.so

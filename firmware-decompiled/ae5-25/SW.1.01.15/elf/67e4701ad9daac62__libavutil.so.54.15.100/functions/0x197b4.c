@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_samples_get_buffer_size、av_fifo_realloc2 的调用。
+// 功能：实现 av_audio_fifo_realloc：处理相关业务逻辑；调用 av_samples_get_buffer_size、av_fifo_realloc2，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：av_audio_fifo_realloc
 // 地址：0x197b4
 // 组件：libavutil.so.54.15.100

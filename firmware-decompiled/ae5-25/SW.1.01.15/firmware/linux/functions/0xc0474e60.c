@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtouint、bdi_set_min_ratio 的调用。
+// 功能：写 bdi 的 min_ratio：kstrtouint 解析十进制后调用 bdi_set_min_ratio。
 // 名称：min_ratio_store
 // 地址：0xc0474e60
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：设置 framebuffer 显示分页：校验 yoffset/xoffset 在虚拟屏幕范围内且可被字符宽高（ymove/xmove）整除，调用 fbops->fb_pan_display 回调（+0x28）；成功后更新 info 的 var xoffset/yoffset 并按参数设置状态位 0x100。
 // 名称：fb_pan_display
 // 地址：0xc0549ef0
 // 组件：Linux

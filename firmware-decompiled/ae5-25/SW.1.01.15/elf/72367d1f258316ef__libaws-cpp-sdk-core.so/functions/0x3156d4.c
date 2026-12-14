@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_init_functor 的调用。
+// 功能：管理 std::function 中存储的 iostream*(*)() 函数指针：拷贝构造函数目标或处理销毁
 // 名称：_M_init_functor
 // 地址：0x3156d4
 // 组件：libaws-cpp-sdk-core.so

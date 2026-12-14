@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、syslog 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 malloc、snprintf、FUN_00033698、FUN_000337a0、syslog，使用字符串 "DRIVER"，并访问全局量 LAB_000192d6，按多分支选择处理路径。
 // 名称：FUN_000190bc
 // 地址：0x190bc
 // 组件：hostapd

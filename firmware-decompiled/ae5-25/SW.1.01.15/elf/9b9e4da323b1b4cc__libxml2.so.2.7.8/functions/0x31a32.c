@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlErrEncoding、xmlGetCharEncodingHandler 的调用。
+// 功能：实现 xmlSwitchEncoding：处理相关业务逻辑；调用 __xmlErrEncoding、xmlGetCharEncodingHandler、FUN_00030eb0、FUN_00030f08、xmlStrdup，使用字符串 "encoding unknown "，并访问全局量 LAB_00031a6e，按多分支选择处理路径。
 // 名称：xmlSwitchEncoding
 // 地址：0x31a32
 // 组件：libxml2.so.2.7.8

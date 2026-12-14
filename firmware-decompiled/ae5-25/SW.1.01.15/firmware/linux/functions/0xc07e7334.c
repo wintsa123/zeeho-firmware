@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、warn_slowpath_null 的调用。
+// 功能：解除早期内存映射：复用 early_iounmap 的解除流程释放物理内存映射并清空槽位，异常路径输出地址、长度与槽位告警。
 // 名称：early_memunmap
 // 地址：0xc07e7334
 // 组件：Linux

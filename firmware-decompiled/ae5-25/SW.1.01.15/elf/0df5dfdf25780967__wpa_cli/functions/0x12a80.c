@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strchr、strlen、strncasecmp，操作全局量 DAT_0001efd0、DAT_0001efdc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00012a80
 // 地址：0x12a80
 // 组件：wpa_cli

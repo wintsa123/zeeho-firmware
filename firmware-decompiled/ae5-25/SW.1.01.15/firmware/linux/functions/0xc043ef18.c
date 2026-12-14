@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_to_desc、disableIRQinterrupts 的调用。
+// 功能：同步等待指定 IRQ：硬中断退出后若仍有活动线程处理器，则在描述符等待队列上睡眠直到计数清零
 // 名称：synchronize_irq
 // 地址：0xc043ef18
 // 组件：Linux

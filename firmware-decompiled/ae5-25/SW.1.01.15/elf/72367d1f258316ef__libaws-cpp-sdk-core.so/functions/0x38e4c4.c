@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OpenSSLCipher::Reset、InitCipher 的调用。
+// 功能：重置 AES-CTR 的 EVP 上下文并清除已处理计数状态。
 // 名称：Reset
 // 地址：0x38e4c4
 // 组件：libaws-cpp-sdk-core.so

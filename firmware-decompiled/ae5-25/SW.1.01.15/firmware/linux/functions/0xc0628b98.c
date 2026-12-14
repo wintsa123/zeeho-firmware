@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_tstamp_tx、skb_copy_bits 的调用。
+// 功能：skb 发送核心路径：定位设备队列、选择发送队列、按 qdisc 状态走直发或入队，经 validate_xmit_skb 后由 dev_hard_start_xmit 交给驱动，并处理时间戳、NET_TX 抓包与错误回收。
 // 名称：__dev_queue_xmit
 // 地址：0xc0628b98
 // 组件：Linux

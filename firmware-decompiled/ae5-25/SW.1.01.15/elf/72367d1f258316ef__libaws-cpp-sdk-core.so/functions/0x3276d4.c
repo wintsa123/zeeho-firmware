@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、size 的调用。
+// 功能：置关闭标志并在条件变量上等待可用资源数达到目标，最后移出并返回剩余资源向量
 // 名称：ShutdownAndWait
 // 地址：0x3276d4
 // 组件：libaws-cpp-sdk-core.so

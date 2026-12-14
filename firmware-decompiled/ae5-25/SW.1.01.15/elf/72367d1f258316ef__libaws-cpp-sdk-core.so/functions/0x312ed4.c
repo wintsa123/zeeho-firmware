@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以移动语义把数据发送回调设置到成员 +0x3c
 // 名称：SetDataSentEventHandler
 // 地址：0x312ed4
 // 组件：libaws-cpp-sdk-core.so

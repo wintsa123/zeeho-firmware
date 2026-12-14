@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exitListSig、SUB41 的调用。
+// 功能：列表超时槽：发出 exitListSig、停止刷新定时器并延迟销毁自身。
 // 名称：timeOutSlot
 // 地址：0x41ea6afc
 // 组件：libcomviews.so.1.0.0

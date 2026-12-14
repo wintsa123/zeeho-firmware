@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetBits、GetElementList 的调用。
+// 功能：实现 GetProgramConfigElement：查询、读取或获取所需数据；调用 GetBits、GetElementList、DoByteAlign、__stack_chk_fail、ap_is_log_enable，使用字符串 " ============================================…"，并访问全局量 DAT_0047b220，根据条件分支处理。
 // 名称：GetProgramConfigElement
 // 地址：0x1143d0
 // 组件：libGbtsTask.so

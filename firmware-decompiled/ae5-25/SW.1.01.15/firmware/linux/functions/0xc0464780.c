@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：标记任务为 OOM 受害者：置位 TIF_MEMDIE 相关任务标志，递增全局 oom_victims 计数，并在任务被冻结时将其解冻以尽快退出。
 // 名称：mark_oom_victim
 // 地址：0xc0464780
 // 组件：Linux

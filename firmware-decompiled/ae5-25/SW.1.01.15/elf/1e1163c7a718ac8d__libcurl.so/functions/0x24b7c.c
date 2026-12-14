@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：实现 curl_easy_option_by_id：处理相关业务逻辑；操作全局量 DAT_00075884，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：curl_easy_option_by_id
 // 地址：0x24b7c
 // 组件：libcurl.so

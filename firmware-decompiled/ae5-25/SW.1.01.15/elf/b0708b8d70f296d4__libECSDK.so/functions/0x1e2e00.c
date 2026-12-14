@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PEM_read_bio、ERR_peek_error 的调用。
+// 功能：实现 PEM_bytes_read_bio：查询、读取或获取所需数据；调用 PEM_read_bio、ERR_peek_error、ERR_add_error_data、strcmp、pem_check_suffix，使用字符串 "Expecting:"，并访问全局量 LAB_001e2e8c，根据条件分支处理。
 // 名称：PEM_bytes_read_bio
 // 地址：0x1e2e00
 // 组件：libECSDK.so

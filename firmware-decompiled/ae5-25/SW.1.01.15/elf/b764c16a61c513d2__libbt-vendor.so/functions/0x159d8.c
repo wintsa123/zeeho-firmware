@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 poll、__errno_location 的调用。
+// 功能：实现 Skt_Read：查询、读取或获取所需数据；调用 poll、__errno_location、recv，操作全局量 LAB_00015a64，根据条件分支处理，包含循环遍历。
 // 名称：Skt_Read
 // 地址：0x159d8
 // 组件：libbt-vendor.so

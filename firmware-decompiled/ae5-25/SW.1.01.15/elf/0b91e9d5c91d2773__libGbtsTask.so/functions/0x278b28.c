@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_uint8、att_dm_sm_data_sign_req 的调用。
+// 功能：实现 get_pkt：查询、读取或获取所需数据；调用 read_uint8、att_dm_sm_data_sign_req、__stack_chk_fail，操作全局量 LAB_00278ba8、LAB_00278b9c，根据条件分支处理，读写参数对象字段。
 // 名称：get_pkt
 // 地址：0x278b28
 // 组件：libGbtsTask.so

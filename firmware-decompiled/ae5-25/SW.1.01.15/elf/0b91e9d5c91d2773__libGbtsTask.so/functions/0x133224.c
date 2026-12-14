@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrMessageQueuePop 的调用。
+// 功能：实现 CsrBtGapHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrMessageQueuePop、CsrBtSdAppEventHandler、CsrBtScAppEventHandler、handleGapReadRemoteNamecfm，使用字符串 "gocgap"，并访问全局量 LAB_00133288，根据条件分支处理。
 // 名称：CsrBtGapHandler
 // 地址：0x133224
 // 组件：libGbtsTask.so

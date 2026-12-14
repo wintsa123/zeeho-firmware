@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、snprintf 的调用。
+// 功能：实现 phydm_pause_func_console：处理相关业务逻辑；调用 memset、strcmp、snprintf、sscanf、phydm_pause_func，使用字符串 "{Func} {1:pause,2:pause no set 3:Resume} {lv:…"，并访问全局量 LAB_000d41ac，根据条件分支处理。
 // 名称：phydm_pause_func_console
 // 地址：0xd40a8
 // 组件：8821cs.ko

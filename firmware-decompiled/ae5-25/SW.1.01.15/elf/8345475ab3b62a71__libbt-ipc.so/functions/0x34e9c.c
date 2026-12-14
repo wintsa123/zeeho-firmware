@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_check_paired_device_of_addr、lib_gap_get_connection_state 的调用。
+// 功能：查询指定地址设备的状态：未配对为 0，已配对未建立 GAP 连接为 1，存在活动 profile 时为 2，并输出各 profile 状态日志。
 // 名称：BTSrv_getDeviceState
 // 地址：0x34e9c
 // 组件：libbt-ipc.so

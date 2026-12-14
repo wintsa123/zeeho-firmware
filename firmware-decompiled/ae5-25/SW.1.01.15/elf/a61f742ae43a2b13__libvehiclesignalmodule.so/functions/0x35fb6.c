@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Transfer::PartState::OnDataTransferred、__shared_count 的调用。
+// 功能：上传数据进度处理：调用 PartState::OnDataTransferred 更新已传字节，再触发 TransferManager 的进度回调。
 // 名称：FUN_00035fb6
 // 地址：0x35fb6
 // 组件：libvehiclesignalmodule.so

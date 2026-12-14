@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：__key_link：提交链接编辑：把编辑对象中的指针设置为待链接 key，调用 assoc_array_apply_edit 完成插入。
 // 名称：__key_link
 // 地址：0xc0500d88
 // 组件：Linux

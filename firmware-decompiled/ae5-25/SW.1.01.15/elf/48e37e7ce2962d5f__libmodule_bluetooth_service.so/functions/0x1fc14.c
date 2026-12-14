@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTSrv_unregSdpRfcommUuid 的调用。
+// 功能：实现 btSrv_unregSdpRfcommUuid：清理、释放相关资源或注销对象；调用 spbt::RG440_BlueTooth::btSrv_unregSdpRfcommUuid、__android_log_print、BTSrv_unregSdpRfcommUuid，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btSrv_unregSdpRfcommUuid
 // 地址：0x1fc14
 // 组件：libmodule_bluetooth_service.so

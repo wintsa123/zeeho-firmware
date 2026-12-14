@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_next_ino、warn_slowpath_fmt 的调用。
+// 功能：初始化 overlay inode 基本字段与操作表：赋 mode、新 inode 号及默认属性，按目录/符号链接/普通文件/特殊文件设置各自的 inode 操作表，非法类型打印告警。
 // 名称：ovl_fill_inode
 // 地址：0xc04ea1bc
 // 组件：Linux

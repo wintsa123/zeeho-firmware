@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、queue_work_on 的调用。
+// 功能：实现 cfg80211_sme_auth_timeout：执行同步、等待或加解锁操作；调用 software_udf、queue_work_on，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_sme_auth_timeout
 // 地址：0x298b4
 // 组件：cfg80211.ko

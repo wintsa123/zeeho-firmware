@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isValid、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：实现 userInfo[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::Url::userInfo_abi_cxx11_、isValid、std::__cxx11::ostringstream::ostringstream、std::__cxx11::string::empty、std::__cxx11::ostringstream::str，根据条件分支处理，返回处理结果。
 // 名称：userInfo[abi:cxx11]
 // 地址：0x1daf18
 // 组件：libalibabacloud-oss-cpp-sdk.so

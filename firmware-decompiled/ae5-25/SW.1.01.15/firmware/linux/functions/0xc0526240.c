@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_free_devt、kfree 的调用。
+// 功能：释放分区设备：释放分区 dev_t、percpu_ref_exit，并 kfree 分区结构。
 // 名称：part_release
 // 地址：0xc0526240
 // 组件：Linux

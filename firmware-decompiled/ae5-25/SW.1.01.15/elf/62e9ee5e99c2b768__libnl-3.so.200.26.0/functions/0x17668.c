@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_len、nla_data 的调用。
+// 功能：实现 nla_memcmp：处理相关业务逻辑；调用 nla_len、nla_data、memcmp，根据条件分支处理。
 // 名称：nla_memcmp
 // 地址：0x17668
 // 组件：libnl-3.so.200.26.0

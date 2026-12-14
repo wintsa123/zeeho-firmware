@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00027d9a、FUN_000337a0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00027d9a、FUN_000337a0、FUN_00032538、FUN_00033cfc、FUN_0003176c，使用字符串 "Request LCI: Destination address is not conne…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00031c54
 // 地址：0x31c54
 // 组件：hostapd

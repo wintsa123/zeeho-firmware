@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、rtw_free_cmd_obj 的调用。
+// 功能：实现 rtw_setstaKey_cmdrsp_callback：处理相关业务逻辑；调用 rtw_get_stainfo、rtw_free_cmd_obj，读写参数对象字段。
 // 名称：rtw_setstaKey_cmdrsp_callback
 // 地址：0x10818
 // 组件：8733bs.ko

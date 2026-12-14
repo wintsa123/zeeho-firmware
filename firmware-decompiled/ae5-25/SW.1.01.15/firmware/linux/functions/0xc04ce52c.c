@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：sysfs 二进制属性 read 包装：count==0 直接返回 0；从 attr 的 bin_attribute 读取 size 64 位字段，若 size 非零则检查 offset/count 是否越过 size，超出部分截断为剩余长度，若 offset 已超过则返回 0；取 bin_attr->read 回调，缺失返回 -EIO(-5)，否则调用 read(kobj,attr,buf,off,count) 并返回结果。
 // 名称：sysfs_kf_bin_read
 // 地址：0xc04ce52c
 // 组件：Linux

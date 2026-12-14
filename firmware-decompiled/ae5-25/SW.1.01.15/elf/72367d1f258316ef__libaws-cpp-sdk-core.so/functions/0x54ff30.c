@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_json_value_is_string 的调用。
+// 功能：按 JSON 值类型构建端点表达式：处理字符串/数字/布尔/数组，并递归构造引用和函数调用；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054ff30
 // 地址：0x54ff30
 // 组件：libaws-cpp-sdk-core.so

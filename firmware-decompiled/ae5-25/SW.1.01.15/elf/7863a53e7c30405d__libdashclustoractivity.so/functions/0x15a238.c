@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、detach 的调用。
+// 功能：按名称移除 Wi-Fi 连接失败项：遍历 WifiStaInfo 列表比较名称，匹配则 detach 并释放、移除。
 // 名称：RemoveFailedByName
 // 地址：0x15a238
 // 组件：libdashclustoractivity.so

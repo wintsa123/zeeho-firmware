@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBlittable::QBlittable、QImage::QImage 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QBlittable::QBlittable、QImage::QImage、FUN_0001a7b8、FUN_0001b008、FUN_0001a5ae，操作全局量 PTR_FUN_0001acc4_1_000338a4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001a7f8
 // 地址：0x1a7f8
 // 组件：libqdirectfb.so

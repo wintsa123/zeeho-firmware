@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_3 分派处理分支。
+// 功能：std::function 管理器的类型擦除操作：管理 GetAllFilePathsInDirectory 收集回调对象的生命周期。
 // 名称：FUN_00342ac2
 // 地址：0x342ac2
 // 组件：libaws-cpp-sdk-core.so

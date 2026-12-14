@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：cgroup.procs/tasks 的 seq_file start 回调：按 pid namespace 定位 cgroup，遍历任务收集 pid 到 pidlist 数组（必要时调整数组大小并排序），返回对应位置的 pid。
 // 名称：cgroup_pidlist_start
 // 地址：0xc045a8c0
 // 组件：Linux

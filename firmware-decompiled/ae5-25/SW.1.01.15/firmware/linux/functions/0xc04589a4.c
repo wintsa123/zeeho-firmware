@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、css_next_descendant_post_part_0 的调用。
+// 功能：锁定 cgroup_mutex 并排空离线 css：加锁后后序遍历 cgroup 的后代 css，对 dying（flags 含 CSS_DYING）css 的 refcnt 自旋等待其归零后才返回。
 // 名称：cgroup_lock_and_drain_offline
 // 地址：0xc04589a4
 // 组件：Linux

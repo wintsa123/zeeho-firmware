@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_prune_worker、yaffs_free_raw_tnode 的调用。
+// 功能：递归裁剪 tnode：按层级检查 8 路子节点，全部为空时调用 yaffs_free_raw_tnode 释放当前 tnode、清空父槽位并递减 tnode 计数，返回清理后的指针。
 // 名称：yaffs_prune_worker
 // 地址：0xc04f0b98
 // 组件：Linux

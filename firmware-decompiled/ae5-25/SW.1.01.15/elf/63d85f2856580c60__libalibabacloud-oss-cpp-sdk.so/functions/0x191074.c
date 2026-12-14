@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 AlibabaCloud::OSS::OssClient::EnableRequest。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001a04e2、FUN_00225d3c、FUN_00225d24、FUN_00225bd0、client，使用字符串 "client(%p) EnableRequest"，并访问全局量 DAT_0027c084，根据条件分支处理。
 // 名称：FUN_00191074
 // 地址：0x191074
 // 组件：libalibabacloud-oss-cpp-sdk.so

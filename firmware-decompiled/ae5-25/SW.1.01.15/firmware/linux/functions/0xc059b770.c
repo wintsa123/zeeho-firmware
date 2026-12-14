@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的销毁路径（scsi_target_destroy），调用 scsi_is_host_device、software_udf、transport_destroy_device。
+// 功能：销毁 SCSI target：置删除态、移除 transport 设备、调用 host 的 target_destroy 回调、摘链并释放引用。
 // 名称：scsi_target_destroy
 // 地址：0xc059b770
 // 组件：Linux

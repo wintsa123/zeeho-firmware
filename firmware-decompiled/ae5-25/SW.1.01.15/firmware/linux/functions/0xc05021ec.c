@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 install_thread_keyring_to_cred_part_0 的调用。
+// 功能：安装线程 keyring 的对外接口：直接调用 install_thread_keyring_to_cred.part.0 执行凭据线程 keyring 的创建与赋值。
 // 名称：install_thread_keyring_to_cred
 // 地址：0xc05021ec
 // 组件：Linux

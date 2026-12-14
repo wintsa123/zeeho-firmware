@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：循环调用 _Construct<string,const char* const&> 把 C 字符串逐个构造为未初始化 string，返回尾指针。
 // 名称：__uninit_copy<char_const*const*,std::__cxx11::string*>
 // 地址：0xd2538
 // 组件：libtesting-resources.so

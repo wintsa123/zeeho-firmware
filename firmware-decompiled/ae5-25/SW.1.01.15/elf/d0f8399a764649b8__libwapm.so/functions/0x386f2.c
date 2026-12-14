@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CriticalSectionScoped::CriticalSectionScoped、AudioBuffer::DeinterleaveFrom 的调用。
+// 功能：实现 ProcessStream：解析输入并执行相应处理流程；调用 webrtc::AudioProcessingImpl::ProcessStream、CriticalSectionScoped::CriticalSectionScoped、AudioBuffer::DeinterleaveFrom、AudioBuffer::Mix、stream_data_changed，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ProcessStream
 // 地址：0x386f2
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setAttribute、QWidgetPrivate::resolveLocale 的调用。
+// 功能：实现 unsetLocale：处理相关业务逻辑；调用 QWidget::unsetLocale、setAttribute、QWidgetPrivate::resolveLocale，返回处理结果。
 // 名称：unsetLocale
 // 地址：0x41884f10
 // 组件：libQt5Widgets.so.5.3.2

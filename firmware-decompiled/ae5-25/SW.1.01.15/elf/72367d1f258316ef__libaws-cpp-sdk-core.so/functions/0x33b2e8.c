@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
+// 功能：vector<unique_ptr<MonitoringInterface>> 的 _M_allocate_and_copy：按元素数分配原始空间并用 move_iterator 区间逐个移动构造。
 // 名称：_M_allocate_and_copy<std::move_iterator<void**>>
 // 地址：0x33b2e8
 // 组件：libaws-cpp-sdk-core.so

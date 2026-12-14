@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 DataSynchronizationBarrier、msleep、__memzero、disableIRQinterrupts、enableIRQinterrupts，使用字符串 "USB HC reset timed out! "，并访问全局量 LAB_000133be，根据条件分支处理。
 // 名称：FUN_00013120
 // 地址：0x13120
 // 组件：ohci-hcd.ko

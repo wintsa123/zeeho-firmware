@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 attributes、getClusterLength 的调用。
+// 功能：实现 positionInLigature：处理相关业务逻辑；调用 QTextEngine::positionInLigature、attributes、getClusterLength、FUN_41b18242、FUN_41b1d8d4，操作全局量 LAB_41b1c1b4，根据条件分支处理，包含循环遍历。
 // 名称：positionInLigature
 // 地址：0x41b1c0a2
 // 组件：libQt5Gui.so.5.3.2

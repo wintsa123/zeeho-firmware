@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 list_lru_walk_one、dispose_list 的调用。
+// 功能：按超级块回收 inode 缓存：list_lru_walk_one 遍历 sb->s_inode_lru 并用 inode_lru_isolate 隔离，收集到 dispose 链表后批量 evict。
 // 名称：prune_icache_sb
 // 地址：0xc04a376c
 // 组件：Linux

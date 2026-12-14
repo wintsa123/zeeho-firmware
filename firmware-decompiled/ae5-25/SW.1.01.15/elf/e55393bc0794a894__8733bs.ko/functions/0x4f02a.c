@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、_rtw_malloc 的调用。
+// 功能：实现 rtw_add_bcn_ie：设置、写入或发送数据；调用 _rtw_memcpy、_rtw_malloc、_rtw_mfree，操作全局量 LAB_0004f07a、LAB_0004f0ea，根据条件分支处理，包含循环遍历。
 // 名称：rtw_add_bcn_ie
 // 地址：0x4f02a
 // 组件：8733bs.ko

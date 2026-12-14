@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::deleteLater、QMessageLogger::debug 的调用。
+// 功能：SetupDisplayView::reutrnBtnClicked：调用 QObject::deleteLater 关闭显示设置视图并打印退出日志。
 // 名称：reutrnBtnClicked
 // 地址：0x8459c
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec 的调用。
+// 功能：dirty_writeback_centisecs 的 sysctl 处理器，直接调用 proc_dointvec 写入回写线程轮询周期。
 // 名称：dirty_writeback_centisecs_handler
 // 地址：0xc046a52c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListView::mouseMoveEvent、QPointF::toPoint 的调用。
+// 功能：SetupListView::mouseMoveEvent：先调用基类处理，再按鼠标纵坐标相对上次位置的位移（6 像素阈值）调整垂直滚动条值，实现列表拖动滚动并记录鼠标位置。
 // 名称：mouseMoveEvent
 // 地址：0x68204
 // 组件：libsetupviews.so.1.0.0

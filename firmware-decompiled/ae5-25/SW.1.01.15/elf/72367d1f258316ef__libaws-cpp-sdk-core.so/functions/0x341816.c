@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count 的调用。
+// 功能：nanoseconds 到 milliseconds 的 duration_cast 本体：取纳秒计数除以 1,000,000 得到毫秒数。
 // 名称：operator+=
 // 地址：0x341816
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、panic 的调用。
+// 功能：创建 /proc/keys 与 /proc/key-users 文件展示内核密钥和用户密钥配额，创建失败时 panic。
 // 名称：key_proc_init
 // 地址：0xc07e8e50
 // 组件：Linux

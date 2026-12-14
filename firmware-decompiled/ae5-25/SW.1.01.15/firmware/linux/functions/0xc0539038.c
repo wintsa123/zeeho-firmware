@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：推进 iov_iter 的已消费字节数：按 iovec/kvec/bvec/pipe 各类型分别减少 count 并推进数组索引或偏移，超出末尾时 warn_slowpath_fmt 打印 bvec 越界信息。
 // 名称：iov_iter_advance
 // 地址：0xc0539038
 // 组件：Linux

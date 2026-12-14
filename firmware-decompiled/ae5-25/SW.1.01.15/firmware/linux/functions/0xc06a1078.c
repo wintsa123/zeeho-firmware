@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addrconf_del_dad_work、ipv6_ifa_notify 的调用。
+// 功能：DAD 完成后的处理：更新地址状态并通知、完成组播加入、启动 RS 与临时地址管理，并安排后续地址校验。
 // 名称：addrconf_dad_completed
 // 地址：0xc06a1078
 // 组件：Linux

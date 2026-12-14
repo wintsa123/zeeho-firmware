@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsSdkInitialized 的调用。
+// 功能：实现 InitializeSdk：初始化、分配或创建对象并建立所需关联；调用 AlibabaCloud::OSS::InitializeSdk、IsSdkInitialized、FUN_00225d9c、FUN_001d51ea，操作全局量 DAT_0027c625，根据条件分支处理，返回处理结果。
 // 名称：InitializeSdk
 // 地址：0x16f184
 // 组件：libalibabacloud-oss-cpp-sdk.so

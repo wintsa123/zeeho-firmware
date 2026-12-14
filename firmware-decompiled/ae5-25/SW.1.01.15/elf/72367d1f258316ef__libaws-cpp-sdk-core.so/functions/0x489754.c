@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：从扩展输入读取 32 位服务器最大 early data 大小并写回连接配置
 // 名称：FUN_00489754
 // 地址：0x489754
 // 组件：libaws-cpp-sdk-core.so

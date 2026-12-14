@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Comments::get_abi_cxx11_ 的调用。
+// 功能：Json::Value::getComment[abi:cxx11]：把 Value 的 Comments 子对象（this+0xc）传入 Comments::get，返回指定槽位注释。
 // 名称：getComment[abi:cxx11]
 // 地址：0x75c9c
 // 组件：libECSDKFramework.so

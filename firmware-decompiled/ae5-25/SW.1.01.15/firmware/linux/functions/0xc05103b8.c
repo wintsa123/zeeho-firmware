@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar3 + 4 处的函数指针间接调用。
+// 功能：ESN 辅助变换：在 0x40 对齐的栈区组装携带 cryptlen、src/dst scatterlist 和底层 tfm 上下文（+0x4c 指向对象 +0x40）的 skcipher 请求结构，并调用其操作回调完成序列号区域的拷贝/加密转换。
 // 名称：crypto_authenc_esn_copy
 // 地址：0xc05103b8
 // 组件：Linux

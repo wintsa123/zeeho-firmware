@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00083f14、FUN_00084040。
+// 功能：实现 GetUInt32：查询、读取或获取所需数据；调用 google::protobuf::internal::GeneratedMessageReflection::GetUInt32、FUN_00083f14、FUN_00084040，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：GetUInt32
 // 地址：0x84c24
 // 组件：libprotobuf.so.8.0.0

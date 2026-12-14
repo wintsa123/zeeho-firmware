@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：原子摘除无锁单链表的头节点：在 cmpxchg 循环中重试，返回被删除的节点指针。
 // 名称：llist_del_first
 // 地址：0xc053b7e8
 // 组件：Linux

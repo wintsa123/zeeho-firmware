@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、snprintf 的调用。
+// 功能：设置 HTTP/2 响应状态码：校验范围 0–999，否则抛出错误 0x22；格式化为三位字符串写入 :status 伪首部
 // 名称：aws_http2_headers_set_response_status
 // 地址：0x44ea58
 // 组件：libaws-cpp-sdk-core.so

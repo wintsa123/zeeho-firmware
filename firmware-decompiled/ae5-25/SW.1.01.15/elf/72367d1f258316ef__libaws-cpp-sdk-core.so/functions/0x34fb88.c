@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GenerateXRandomBytes、GetLength 的调用。
+// 功能：GenerateKey：调用 GenerateXRandomBytes(length,false) 生成密钥，结果为空时按日志级别记录 'Unable to generate key of length N'，返回该 CryptoBuffer。
 // 名称：GenerateKey
 // 地址：0x34fb88
 // 组件：libaws-cpp-sdk-core.so

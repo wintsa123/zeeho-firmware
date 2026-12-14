@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ksize、kmem_cache_alloc 的调用。
+// 功能：用外部已有缓冲区构造 skb：分配 skb 头结构，令 data=head=外部 buffer，计算并设置 end、frag_size 与 truesize，失败返回 NULL。
 // 名称：__build_skb
 // 地址：0xc061fa6c
 // 组件：Linux

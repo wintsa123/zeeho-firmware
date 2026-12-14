@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swapPayload、Comments::Comments 的调用。
+// 功能：Json::Value::swap：交换两个 Value 的负载（swapPayload）、注释元数据与偏移字段，并释放临时注释对象。
 // 名称：swap
 // 地址：0x75274
 // 组件：libECSDKFramework.so

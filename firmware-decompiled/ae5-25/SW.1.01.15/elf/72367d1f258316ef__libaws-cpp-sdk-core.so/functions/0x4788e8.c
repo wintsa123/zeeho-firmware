@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：提取证书扩展并输出 UTF-8 字符串
 // 名称：s2n_cert_get_utf8_string_from_extension_data
 // 地址：0x4788e8
 // 组件：libaws-cpp-sdk-core.so

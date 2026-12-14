@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access、__errno_location 的调用。
+// 功能：实现 _gfortran_access_func：处理相关业务逻辑；调用 FUN_00022ab8、access、__errno_location、free，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：_gfortran_access_func
 // 地址：0xa2c14
 // 组件：libgfortran.so.5.0.0

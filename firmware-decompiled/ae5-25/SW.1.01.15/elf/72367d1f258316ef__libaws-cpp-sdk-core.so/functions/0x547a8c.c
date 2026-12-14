@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xc 处的操作。
+// 功能：OpenSSL 哈希初始化包装：检查 EVP_MD 并初始化 EVP_MD_CTX，失败置错误；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00547a8c
 // 地址：0x547a8c
 // 组件：libaws-cpp-sdk-core.so

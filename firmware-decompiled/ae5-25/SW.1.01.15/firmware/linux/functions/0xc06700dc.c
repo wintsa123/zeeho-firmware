@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：记录发送 skb 的速率采样信息：若当前无首个发送时间则初始化，并把 skb 的 txstamp/delivered 时间、当前发送时间、app-limited 标记写入 skb 控制块与 TCP 统计。
 // 名称：tcp_rate_skb_sent
 // 地址：0xc06700dc
 // 组件：Linux

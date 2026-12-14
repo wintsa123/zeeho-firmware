@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 HCD 端点队列中摘除 urb：加锁删除队列链表并清除状态。
 // 名称：usb_hcd_unlink_urb_from_ep
 // 地址：0xc05bebf4
 // 组件：Linux

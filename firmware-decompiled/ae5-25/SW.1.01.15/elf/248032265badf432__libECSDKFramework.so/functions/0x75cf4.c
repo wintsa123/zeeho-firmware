@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、ValueConstIterator::ValueConstIterator 的调用。
+// 功能：Json::Value::end() const：对数组/对象以树头结点（*(this)+4）构造 ValueConstIterator 尾迭代器，其他类型返回空迭代器。
 // 名称：end
 // 地址：0x75cf4
 // 组件：libECSDKFramework.so

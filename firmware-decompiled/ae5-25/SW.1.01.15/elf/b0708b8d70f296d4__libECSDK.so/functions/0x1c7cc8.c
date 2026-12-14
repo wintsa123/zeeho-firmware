@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_ECPKPARAMETERS、OBJ_obj2nid 的调用。
+// 功能：实现 d2i_ECPKParameters：处理相关业务逻辑；调用 d2i_ECPKPARAMETERS、OBJ_obj2nid、EC_GROUP_new_by_curve_name、EC_GROUP_set_asn1_flag、EC_GROUP_free，使用字符串 "ec_asn1.c"，并访问全局量 LAB_001c7d36，根据条件分支处理。
 // 名称：d2i_ECPKParameters
 // 地址：0x1c7cc8
 // 组件：libECSDK.so

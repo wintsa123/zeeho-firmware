@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：填充默认主机解析配置（超时与重试参数）
 // 名称：aws_host_resolver_init_default_resolution_config
 // 地址：0x45f0ce
 // 组件：libaws-cpp-sdk-core.so

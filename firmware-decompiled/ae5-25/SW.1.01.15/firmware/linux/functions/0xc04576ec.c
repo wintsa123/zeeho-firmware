@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kernfs_walk_and_get_ns 的调用。
+// 功能：按路径在当前 cgroup namespace 下查找 kernfs 节点，确认是 cgroup 目录后获取 cgroup 引用，最后释放 kernfs 节点引用。
 // 名称：cgroup_get_from_path
 // 地址：0xc04576ec
 // 组件：Linux

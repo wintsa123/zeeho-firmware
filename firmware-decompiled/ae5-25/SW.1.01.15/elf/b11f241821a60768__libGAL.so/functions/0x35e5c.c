@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_addr、gethostbyname 的调用。
+// 功能：实现 gcoOS_Connect：初始化、分配或创建对象并建立所需关联；调用 inet_addr、gethostbyname、connect、__errno_location、gcoOS_WaitForSend，根据条件分支处理，返回处理结果。
 // 名称：gcoOS_Connect
 // 地址：0x35e5c
 // 组件：libGAL.so

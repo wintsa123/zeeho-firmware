@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、remove_vm_area 的调用。
+// 功能：解除 vmalloc/vmap 区域：校验地址页对齐并查找 vm_struct，删除 vmap_area，unmap_kernel_range 清页表，按 flags 释放页面或 vmap_block、kfree(vm_struct)；非法地址打印警告。
 // 名称：__vunmap
 // 地址：0xc0483960
 // 组件：Linux

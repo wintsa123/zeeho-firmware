@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：Qt 元类型 SvcControl::ExeStage 的销毁回调：对非空指针调用 operator_delete(ptr,4)。
 // 名称：Delete
 // 地址：0x421e4f54
 // 组件：libexesvc.so.1.0.0

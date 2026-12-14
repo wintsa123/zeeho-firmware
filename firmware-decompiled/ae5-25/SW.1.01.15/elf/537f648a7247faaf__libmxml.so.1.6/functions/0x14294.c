@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _mxml_global 的调用。
+// 功能：实现 mxmlSaveFd：设置、写入或发送数据；调用 _mxml_global、FUN_00013e54、FUN_00012ef2、FUN_00012ebc，根据条件分支处理，返回处理结果。
 // 名称：mxmlSaveFd
 // 地址：0x14294
 // 组件：libmxml.so.1.6

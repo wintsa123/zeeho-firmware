@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gmtime、png_convert_from_struct_tm 的调用。
+// 功能：实现 png_convert_from_time_t：转换、编码或序列化数据；调用 gmtime、png_convert_from_struct_tm。
 // 名称：png_convert_from_time_t
 // 地址：0x23e84
 // 组件：libpng16.so.16.2.0

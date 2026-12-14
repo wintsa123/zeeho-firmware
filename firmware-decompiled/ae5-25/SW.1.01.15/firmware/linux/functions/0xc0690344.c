@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flush_work、xfrm_state_flush 的调用。
+// 功能：xfrm_state 子系统退出：等待工作队列、刷新所有 SA、释放哈希表并告警残留。
 // 名称：xfrm_state_fini
 // 地址：0xc0690344
 // 组件：Linux

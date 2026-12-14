@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：把扩展 IANA 编号映射为内部 ID，按 ID×0x18 定位扩展处理器并调用 process_impl
 // 名称：FUN_00487574
 // 地址：0x487574
 // 组件：libaws-cpp-sdk-core.so

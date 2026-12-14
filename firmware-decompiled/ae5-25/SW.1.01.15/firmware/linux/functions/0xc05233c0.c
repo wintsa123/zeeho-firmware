@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的注销路径（blk_mq_unregister_dev），调用 blk_mq_disable_hotplug、__blk_mq_unregister_dev、blk_mq_enable_hotplug。
+// 功能：带热插拔保护的 mq 设备 sysfs 注销封装：调用 __blk_mq_unregister_dev 后重新启用热插拔。
 // 名称：blk_mq_unregister_dev
 // 地址：0xc05233c0
 // 组件：Linux

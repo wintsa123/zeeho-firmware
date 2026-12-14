@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier 的调用。
+// 功能：实现 audio_track_control_aec：中止执行流程或报告断言失败；调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf，使用字符串 "[%s][line is %d] AssertEqual is not successfu…"，并访问全局量 LAB_00016e96，根据条件分支处理。
 // 名称：audio_track_control_aec
 // 地址：0x16df0
 // 组件：libbt_extra.so

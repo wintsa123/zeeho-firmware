@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：计算 vector<testing::internal::TraceInfo> 两个迭代器之间的元素个数（底层指针差除以 sizeof(testing::internal::TraceInfo)）。
 // 名称：operator-
 // 地址：0xcc85e
 // 组件：libtesting-resources.so

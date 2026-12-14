@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pseudoElement 的调用。
+// 功能：实现 pseudoClass：处理相关业务逻辑；调用 QCss::Selector::pseudoClass、pseudoElement、FUN_41ad6ade，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：pseudoClass
 // 地址：0x41b47fc0
 // 组件：libQt5Gui.so.5.3.2

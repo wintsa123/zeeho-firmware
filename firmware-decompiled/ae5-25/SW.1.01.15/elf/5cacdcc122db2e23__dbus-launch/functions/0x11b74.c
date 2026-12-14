@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、exit 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、fprintf、exit、FUN_00011b50，使用字符串 "machine ID \'%s\' looks like it\'s the wrong …"，并访问全局量 DAT_000230d8，根据条件分支处理。
 // 名称：FUN_00011b74
 // 地址：0x11b74
 // 组件：dbus-launch

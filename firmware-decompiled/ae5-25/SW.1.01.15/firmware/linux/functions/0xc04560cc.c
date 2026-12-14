@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 task_active_pid_ns、HintPreloadData 的调用。
+// 功能：遍历当前进程的 pid namespace 层级，逐层原子获取各 acct 对象引用并持锁调用 do_acct_process 写入记录。
 // 名称：acct_process
 // 地址：0xc04560cc
 // 组件：Linux

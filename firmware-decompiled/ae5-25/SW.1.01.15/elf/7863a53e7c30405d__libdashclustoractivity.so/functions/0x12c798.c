@@ -1,4 +1,4 @@
-// 功能：功能未能确认；RideDataInfo UpOperator 中可见请求重绘。
+// 功能：RideDataInfo::UpOperator：当 param_1[0xda]==0 或配置位允许（ConfigWord 字节 0x19 bit1 为 0）且骑行记录列表（this+0x88）多于 1 条时，打印日志并把索引 this+0xbc 减一（小于 0 时回绕加列表长度），将对应 RideInfo_t 复制到显示字段 this+0x90 后刷新界面。
 // 名称：UpOperator
 // 地址：0x12c798
 // 组件：libdashclustoractivity.so

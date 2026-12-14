@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBuildQName、xmlAutomataNewTransition 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0004bf50、xmlBuildQName、FUN_0004bda8、xmlAutomataNewTransition、xmlAutomataNewEpsilon，使用字符串 "Found NULL content in content model of %s "，并访问全局量 LAB_0004bfde，按多分支选择处理路径。
 // 名称：FUN_0004bfbc
 // 地址：0x4bfbc
 // 组件：libxml2.so.2.7.8

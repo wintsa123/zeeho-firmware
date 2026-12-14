@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、android::RefBase::weakref_type::attemptIncStrong 的调用。
+// 功能：实现 binderDied：处理相关业务逻辑；调用 spbt::BlueToothDataReceiverDeath::binderDied、__android_log_print、android::RefBase::weakref_type::attemptIncStrong、android::RefBase::incStrong、android::RefBase::decStrong，使用字符串 "BlueToothDataReceiverClient"，根据条件分支处理，读写参数对象字段。
 // 名称：binderDied
 // 地址：0x4ea24
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __free_pages、kfree 的调用。
+// 功能：释放 sg 请求散射表：遍历页数组释放各内存页，释放页指针数组并清零结构。
 // 名称：sg_remove_scat.constprop.0
 // 地址：0xc05a5f54
 // 组件：Linux

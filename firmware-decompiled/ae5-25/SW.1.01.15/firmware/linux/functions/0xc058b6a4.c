@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：向 pm_clk 列表添加时钟：分配节点、kstrdup 连接 ID、clk_get、clk_prepare 并插入链表。
 // 名称：__pm_clk_add
 // 地址：0xc058b6a4
 // 组件：Linux

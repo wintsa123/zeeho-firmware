@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get 的调用。
+// 功能：Json::Value::get(std::string const&) const：把 std::string 参数转发给区间键 get(char*,char*) 重载。
 // 名称：get
 // 地址：0x76da0
 // 组件：libECSDKFramework.so

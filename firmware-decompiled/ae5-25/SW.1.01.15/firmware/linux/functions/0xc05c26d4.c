@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的复位路径（usb_reset_endpoint），调用 usb_hcd_reset_endpoint。
+// 功能：若指定端点在设备端点表中存在，则调用 usb_hcd_reset_endpoint 让 HCD 重置该端点状态；按 IN/OUT 方向选择端点数组。
 // 名称：usb_reset_endpoint
 // 地址：0xc05c26d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41 的调用。
+// 功能：api_logic_setItem2：把8字节 setItem2 位域解包到 Api_VeData 的 this+0x129..0x138，并对 0xF/3 保留码归一为0xFF。
 // 名称：api_logic_setItem2
 // 地址：0x1f6a6
 // 组件：libnipcmodule.so

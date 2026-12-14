@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 equal<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator…：检查条件或比较数据并返回判断结果；调用 __gnu_cxx::__normal_iterator<char const*, std::__cxx11::string > >、__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>、__ni…
 // 名称：equal<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>
 // 地址：0x23f6ec
 // 组件：libalibabacloud-oss-cpp-sdk.so

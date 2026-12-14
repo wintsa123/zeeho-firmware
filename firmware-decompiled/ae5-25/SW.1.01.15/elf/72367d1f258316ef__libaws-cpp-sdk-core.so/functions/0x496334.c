@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_config_set_session_tickets_onoff。
+// 功能：清理 config 的域名证书映射与名称映射两项数据结构
 // 名称：FUN_00496334
 // 地址：0x496334
 // 组件：libaws-cpp-sdk-core.so

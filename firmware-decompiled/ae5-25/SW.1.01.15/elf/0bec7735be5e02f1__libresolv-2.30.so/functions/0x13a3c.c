@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__res_iclose 的调用。
+// 功能：实现 __res_close：清理、释放相关资源或注销对象；调用 coprocessor_movefromRt、__res_iclose，根据条件分支处理。
 // 名称：__res_close
 // 地址：0x13a3c
 // 组件：libresolv-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_alternative、_M_match_token 的调用。
+// 功能：实现 _M_disjunction：处理相关业务逻辑；调用 _M_alternative、_M_match_token、_M_pop、_M_insert_dummy、_M_append，包含循环遍历，返回处理结果。
 // 名称：_M_disjunction
 // 地址：0x23130a
 // 组件：libalibabacloud-oss-cpp-sdk.so

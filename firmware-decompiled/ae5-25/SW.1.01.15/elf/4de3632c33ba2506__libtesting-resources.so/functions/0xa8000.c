@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::system_clock::now、std::chrono::_V2::system_clock::from_time_t 的调用。
+// 功能：取得当前系统时间对应的毫秒数。
 // 名称：GetTimeInMillis
 // 地址：0xa8000
 // 组件：libtesting-resources.so

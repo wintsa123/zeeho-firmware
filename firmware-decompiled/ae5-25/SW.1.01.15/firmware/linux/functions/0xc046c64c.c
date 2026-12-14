@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、queue_work_on 的调用。
+// 功能：对所有 CPU 排空 LRU pagevec：用 work_on_cpu/queue_work_on 调度并 flush_work 等待完成。
 // 名称：lru_add_drain_all
 // 地址：0xc046c64c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__netif_schedule 的调用。
+// 功能：唤醒发送队列：校验队列索引后清除队列的停止标志，关中断修改状态并调用 __netif_schedule 触发发送软中断恢复流量。
 // 名称：netif_tx_wake_queue
 // 地址：0xc0627064
 // 组件：Linux

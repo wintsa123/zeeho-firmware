@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_strdup、core_mqtt_setopt 的调用。
+// 功能：实现 aiot_bootstrap_setopt：处理相关业务逻辑；调用 FUN_0001b200、core_strdup、FUN_0001b246、core_mqtt_setopt、FUN_0001b21e，使用字符串 "Bootstrap"，并访问全局量 LAB_0001b5b6，按多分支选择处理路径。
 // 名称：aiot_bootstrap_setopt
 // 地址：0x1b53c
 // 组件：libaiot.so

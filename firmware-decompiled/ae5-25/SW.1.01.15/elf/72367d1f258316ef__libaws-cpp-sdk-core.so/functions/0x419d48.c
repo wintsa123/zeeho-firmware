@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mem_acquire_many 的调用。
+// 功能：创建 STS 凭证提供者：校验 bootstrap 与 TLS 上下文，分配 provider/实现对象，克隆 role_arn 与 session_name，duration 下限设为 900 秒并保存时钟函数、上游提供者，初始化 TLS server_name，创建连接管理器与标准重试策略，并把上游提供者回调挂钩到 shim；失败清理返回空。
 // 名称：aws_credentials_provider_new_sts
 // 地址：0x419d48
 // 组件：libaws-cpp-sdk-core.so

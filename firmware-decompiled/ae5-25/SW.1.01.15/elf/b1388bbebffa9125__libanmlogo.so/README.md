@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 11 · 未确认 1 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 11 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libanmlogo.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · anm\_logo\_stop\_pe。以下功能依据静态注释推断。
 
+- [0x1046c](functions/0x1046c.c) 实现 anm\_logo\_stop\_pe：清理、释放相关资源或注销对象；调用 \_\_android\_log\_print、IPC\_FunctionCall，使用字符串 "PFC\_ANMLOGO"，返回处理结果。
 - [0x103c8](functions/0x103c8.c) 直接返回，伪代码中未见其他操作。
 - [0x103f4](functions/0x103f4.c) 直接返回，伪代码中未见其他操作。
-- [0x10468](functions/0x10468.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 

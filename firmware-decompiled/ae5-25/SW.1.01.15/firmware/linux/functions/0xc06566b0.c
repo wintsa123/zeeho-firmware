@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_local_out 的调用。
+// 功能：本地输出封装：调用 __ip_local_out，若网络层过滤放行则回到 dst_output 发送。
 // 名称：ip_local_out
 // 地址：0xc06566b0
 // 组件：Linux

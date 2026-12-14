@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_net_sysctl 的调用。
+// 功能：为网络命名空间注册 net/ipv4/route sysctl 表。
 // 名称：sysctl_route_net_init
 // 地址：0xc07eef5c
 // 组件：Linux

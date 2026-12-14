@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：按选项初始化流式解码器：断言 decoder/options.allocator 非空，清零 0x?? 状态并调用 aws_event_stream_streaming_decoder_init_from_options 注册 on_message/on_error 回调。
 // 名称：aws_event_stream_streaming_decoder_init_from_options
 // 地址：0x405ae4
 // 组件：libaws-cpp-sdk-core.so

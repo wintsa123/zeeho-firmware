@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pbapc_is_callhistory_downloading、bw_debug 的调用。
+// 功能：查询通话记录是否正在下载，并将布尔结果写入输出参数。
 // 名称：BTPhoneMgr_isHistoryDownloading
 // 地址：0x3662c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 htmlFreeParserCtxt：清理、释放相关资源或注销对象；调用 FUN_00034e5c，根据条件分支处理。
 // 名称：htmlFreeParserCtxt
 // 地址：0x5fa40
 // 组件：libxml2.so.2.9.4

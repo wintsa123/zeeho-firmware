@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextDocumentFragment::isEmpty、QTextCursorPrivate::remove 的调用。
+// 功能：实现 insertFragment：设置、写入或发送数据；调用 QTextCursor::insertFragment、FUN_41b3fa9a、QTextDocumentFragment::isEmpty、FUN_41b2ff10、QTextCursorPrivate::remove，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：insertFragment
 // 地址：0x41b3e63e
 // 组件：libQt5Gui.so.5.3.2

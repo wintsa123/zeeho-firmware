@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 10 写入 param_1 偏移 0x228 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1adfc、FUN_ram_02e6869e、FUN_ram_02dc507e、FUN_ram_02d7ce9c、FUN_ram_02d8174a，使用字符串 "[PE]: Send PE Pause before SendProgramEnd, In…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02db7a08
 // 地址：0x2db7a08
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset 的调用。
+// 功能：实现 hal_btcoex_wifionly_initlizevariables：处理相关业务逻辑；调用 _rtw_memset，操作全局量 DAT_001cad80、DAT_001cad78。
 // 名称：hal_btcoex_wifionly_initlizevariables
 // 地址：0xa64cc
 // 组件：8733bs.ko

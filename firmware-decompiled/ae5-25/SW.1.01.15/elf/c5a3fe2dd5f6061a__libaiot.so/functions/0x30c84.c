@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_init、mbedtls_mpi_copy 的调用。
+// 功能：实现 mbedtls_mpi_gcd：处理相关业务逻辑；调用 mbedtls_mpi_init、mbedtls_mpi_copy、mbedtls_mpi_lsb、mbedtls_mpi_shift_r、mbedtls_mpi_cmp_int，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：mbedtls_mpi_gcd
 // 地址：0x30c84
 // 组件：libaiot.so

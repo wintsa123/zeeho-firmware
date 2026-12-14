@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：返回当前密码套件的两字节 IANA 标识
 // 名称：s2n_connection_get_cipher_iana_value
 // 地址：0x4a184c
 // 组件：libaws-cpp-sdk-core.so

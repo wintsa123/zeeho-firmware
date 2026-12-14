@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：为当前握手阶段构造并初始化所需的哈希对象集合
 // 名称：FUN_004ac5f0
 // 地址：0x4ac5f0
 // 组件：libaws-cpp-sdk-core.so

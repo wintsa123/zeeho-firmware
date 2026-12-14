@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：清空并释放全局监控实例与工厂列表，重置监控状态
 // 名称：CleanupMonitoring
 // 地址：0x33ac28
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、ASN1_GENERALIZEDTIME_check 的调用。
+// 功能：实现 OCSP_check_validity：检查条件或比较数据并返回判断结果；调用 time、ASN1_GENERALIZEDTIME_check、ERR_put_error、X509_cmp_time、ASN1_STRING_cmp，使用字符串 "crypto/ocsp/ocsp_cl.c"，根据条件分支处理，返回处理结果。
 // 名称：OCSP_check_validity
 // 地址：0x1229f4
 // 组件：libcrypto.so.1.1

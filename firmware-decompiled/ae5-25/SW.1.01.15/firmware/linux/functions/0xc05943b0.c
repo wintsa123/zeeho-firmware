@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：块设备页级读写入口：校验页偏移，调用 zram_bvec_rw 完成读写并用 page_endio 结束页面。
 // 名称：zram_rw_page
 // 地址：0xc05943b0
 // 组件：Linux

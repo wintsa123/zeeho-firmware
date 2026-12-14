@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count_subheaders_part_0、kmem_cache_alloc 的调用。
+// 功能：按路径数组注册 sysctl 子树：kmem_cache_alloc 分配路径缓冲，拼接 param_2 路径字符串和 param_3 中带 procname 的层级；单表走 __register_sysctl_table，多表用 register_leaf_sysctl_tables 批量注册，任一失败回滚已注册表并返回 NULL。
 // 名称：__register_sysctl_paths
 // 地址：0xc04cb744
 // 组件：Linux

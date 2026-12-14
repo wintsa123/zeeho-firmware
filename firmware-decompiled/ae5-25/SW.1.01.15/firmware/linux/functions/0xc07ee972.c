@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys、netfilter_log_init 的调用。
+// 功能：初始化 netfilter 核心：注册 pernet 子系统并初始化 netfilter 日志支持，失败时注销。
 // 名称：netfilter_init
 // 地址：0xc07ee972
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::Tokenizer::Next、std::__cxx11::string::compare 的调用。
+// 功能：实现 SkipFieldValue：处理相关业务逻辑；调用 google::protobuf::TextFormat::Parser::ParserImpl::SkipFieldValue、io::Tokenizer::Next、operator_delete、std::__cxx11::string::_M_construct<char*>、std::__cxx11::string::compare，使用字符串 "Invalid float number:"，根据条件分支处理，包含循环遍历。
 // 名称：SkipFieldValue
 // 地址：0x8fab4
 // 组件：libprotobuf.so.8.0.0

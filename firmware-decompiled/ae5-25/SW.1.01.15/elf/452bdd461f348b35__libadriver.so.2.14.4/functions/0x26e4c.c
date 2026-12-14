@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AUDTrkMgr_Track_Destroy、ShareMemory 的调用。
+// 功能：实现 unInit：清理、释放相关资源或注销对象；调用 SpSnd::unInit、AUDTrkMgr_Track_Destroy、ShareMemory::~ShareMemory、operator_delete、audioPrint，使用字符串 "<3>[%s %s %s %d] ERR:"，根据条件分支处理，返回处理结果。
 // 名称：unInit
 // 地址：0x26e4c
 // 组件：libadriver.so.2.14.4

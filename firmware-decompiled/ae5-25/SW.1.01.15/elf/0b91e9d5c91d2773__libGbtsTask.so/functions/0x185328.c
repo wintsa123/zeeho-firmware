@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、ScSetHciStatusIfUnset 的调用。
+// 功能：实现 CsrBtScDmSimplePairingCompleteIndRemoteBondingS：处理相关业务逻辑；调用 block、CsrBtBdAddrEq、ScSetHciStatusIfUnset、CsrBtScBondReqCancelHandlerAllowReset、CsrBtScLeSspComplete，操作全局量 LAB_000de5d0，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtScDmSimplePairingCompleteIndRemoteBondingS
 // 地址：0x185328
 // 组件：libGbtsTask.so

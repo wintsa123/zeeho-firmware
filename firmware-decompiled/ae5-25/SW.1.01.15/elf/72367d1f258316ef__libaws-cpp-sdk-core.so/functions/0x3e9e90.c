@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str、aws_json_value_get_from_object 的调用。
+// 功能：按 C 字符串键检查 JSON 对象是否包含成员：用 aws_json_value_get_from_object 查询，返回是否找到对应 aws_json_value。
 // 名称：KeyExists
 // 地址：0x3e9e90
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncmp 的调用。
+// 功能：实现 X509V3_EXT_nconf：处理相关业务逻辑；调用 strlen、strncmp、__ctype_b_loc、OBJ_sn2nid、FUN_002149ac，使用字符串 "critical,"，并访问全局量 LAB_00214c22，根据条件分支处理。
 // 名称：X509V3_EXT_nconf
 // 地址：0x214bd8
 // 组件：libECSDK.so

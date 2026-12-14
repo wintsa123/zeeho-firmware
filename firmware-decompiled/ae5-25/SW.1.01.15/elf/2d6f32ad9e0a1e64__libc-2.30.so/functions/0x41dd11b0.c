@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 __wcstoll_internal：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_41dd18b4。
 // 名称：__wcstoll_internal
 // 地址：0x41dd11b0
 // 组件：libc-2.30.so

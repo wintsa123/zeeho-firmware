@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::endsWith、QString::reallocData 的调用。
+// 功能：实现 text：处理相关业务逻辑；调用 QSqlError::text、FUN_0001f3dc、QString::endsWith、QString::reallocData、QString::append，操作全局量 DAT_0002b764，根据条件分支处理，读写参数对象字段。
 // 名称：text
 // 地址：0x230e4
 // 组件：libQt5Sql.so.5.3.2

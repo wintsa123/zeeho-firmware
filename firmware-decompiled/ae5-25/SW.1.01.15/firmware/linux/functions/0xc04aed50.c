@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：解除一个 mount pin 的所有链表挂接：分别从 mount 链表(pin+0x14/0x18)与组链表(pin+0xc/0x10)把节点摘除并置空，随后在关中断下把 killed 标志(pin+8)置 1，并 __wake_up_locked 唤醒等待该 pin 消失的进程。
 // 名称：pin_remove
 // 地址：0xc04aed50
 // 组件：Linux

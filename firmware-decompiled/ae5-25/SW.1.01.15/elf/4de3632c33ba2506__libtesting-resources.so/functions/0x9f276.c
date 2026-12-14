@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：UniversalPrinter<unsigned long long>::Print：调用 PrintTo<unsigned long long> 输出无符号长整型。
 // 名称：Print
 // 地址：0x9f276
 // 组件：libtesting-resources.so

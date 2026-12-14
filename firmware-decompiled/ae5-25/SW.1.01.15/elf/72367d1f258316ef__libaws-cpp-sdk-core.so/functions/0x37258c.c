@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：AWSAuthSignerProvider 的 GetCredentialsProvider 实现：获取签名器使用的 AWSCredentialsProvider 智能指针副本。
 // 名称：GetCredentialsProvider
 // 地址：0x37258c
 // 组件：libaws-cpp-sdk-core.so

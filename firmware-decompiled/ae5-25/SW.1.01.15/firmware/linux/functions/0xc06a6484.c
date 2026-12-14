@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_alloc、dst_release 的调用。
+// 功能：构造 IPv6 黑洞路由目的项：不实际转发，保留设备与源地址信息并设置黑洞输出处理。
 // 名称：ip6_blackhole_route
 // 地址：0xc06a6484
 // 组件：Linux

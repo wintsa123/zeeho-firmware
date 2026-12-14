@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qIsNaN 的调用。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 QScroller::stop、FUN_4198bb84、FUN_41989bcc、qIsNaN、FUN_4198ae18，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：stop
 // 地址：0x4198af16
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：向随机池写数据：分批从用户态拷贝到临时页，调用 _mix_pool_bytes 混入池，条件调度并在结束清零缓冲。
 // 名称：write_pool.constprop.0
 // 地址：0xc0568838
 // 组件：Linux

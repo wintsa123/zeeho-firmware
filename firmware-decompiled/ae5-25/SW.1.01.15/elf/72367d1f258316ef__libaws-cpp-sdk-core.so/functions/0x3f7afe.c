@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConnectionCallbackData、aws_mem_release 的调用。
+// 功能：释放 ConnectionCallbackData：调用其析构清理连接回调上下文，再用 aws_mem_release 归还对象内存。
 // 名称：Delete<Aws::Crt::Http::ConnectionCallbackData>
 // 地址：0x3f7afe
 // 组件：libaws-cpp-sdk-core.so

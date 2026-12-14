@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy、nla_put 的调用。
+// 功能：构造 rng 类型的 netlink 报告属性（编号 7，含 rng 类型名和 seedsize 字段），nla_put 失败返回 -EMSGSIZE。
 // 名称：crypto_rng_report
 // 地址：0xc0510d04
 // 组件：Linux

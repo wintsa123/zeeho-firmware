@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_linux_log_enable、vsnprintf 的调用。
+// 功能：实现 __android_log_vprint：输出日志或调试信息；调用 is_linux_log_enable、memset、vsnprintf、getTimeStamp、fprintf，使用字符串 "[GOC-E]"，根据条件分支处理。
 // 名称：__android_log_vprint
 // 地址：0x12ae4
 // 组件：libgocdfu.so

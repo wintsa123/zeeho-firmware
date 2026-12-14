@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFile::QFile、QFile::open 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QFile::QFile、QFile::open、QEvdevKeyboardHandler::loadKeymap、FUN_00012938、FUN_00014098，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB_00013aea，根据条件分支处理。
 // 名称：FUN_00013a7a
 // 地址：0x13a7a
 // 组件：libqevdevkeyboardplugin.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now、count 的调用。
+// 功能：实现 MakeCallWithTiming<Aws::Utils::Outcome<Aws::NoResult,Aws::S3::S3Error>>：处理相关业务逻辑；调用 smithy::components::tracing::TracingUtils::MakeCallWithTiming<Aws::Utils::Outcome<Aws::NoResult, Aws::S3::S3Error> >、std::function<Aws::Utils::Outcome<Aws::NoResult, Aws:…
 // 名称：MakeCallWithTiming<Aws::Utils::Outcome<Aws::NoResult,Aws::S3::S3Error>>
 // 地址：0x2c4228
 // 组件：libaws-cpp-sdk-s3.so

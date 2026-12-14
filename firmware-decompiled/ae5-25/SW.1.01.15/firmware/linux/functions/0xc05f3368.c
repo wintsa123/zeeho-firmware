@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf 的调用。
+// 功能：sysfs 的 powersave_bias 写接口：解析 0-1000 的偏置值写入 dbs_data 并遍历相关 CPU 重置频率请求计数。
 // 名称：store_powersave_bias
 // 地址：0xc05f3368
 // 组件：Linux

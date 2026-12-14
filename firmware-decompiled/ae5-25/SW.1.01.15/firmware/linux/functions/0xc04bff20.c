@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lease_alloc、warn_slowpath_null 的调用。
+// 功能：触发文件租约破坏并等待：用 lease_alloc(0, 写标记) 分配 breaker 锁并设置 flags；取 inode->i_flc_ctx（+0xc0），无租约上下文时 warn_slowpath_null("fs/locks.c",0x5b3) 返回 0；time_out_leases 先清理过期租约；any_leases_conflict 判断是否有冲突，若有则遍历 inode 租约链表查找冲突租约并用 __locks_insert_block 挂起等待（可中断睡眠 schedule_timeout，处理信号），等到租约被解除或超时后重新检查直到无冲突；结束释放临时租约（locks_unlink_lock_ctx/locks_dispose_list/locks_free_lock），返回冲突锁指针或 0
 // 名称：__break_lease
 // 地址：0xc04bff20
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ApiAllocator、aws_json_value_new_object 的调用。
+// 功能：向当前 JSON 对象写入子对象（键 const char*，移动语义）：源 JsonObject 为空时用 ApiAllocator 新建空 JSON 对象，非空时直接接管其内部 aws_json_value*；随后把源句柄清零，再经 WithNewKeyValue 把该值挂到键下。
 // 名称：WithObject
 // 地址：0x3e9306
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cma_declare_contiguous、cma_get_base 的调用。
+// 功能：为设备预留一块连续 DMA 内存区：调用 cma_declare_contiguous 分配 CMA 区域，成功后取回基址和大小并登记 early fixup。
 // 名称：dma_contiguous_reserve_area
 // 地址：0xc07ebda4
 // 组件：Linux

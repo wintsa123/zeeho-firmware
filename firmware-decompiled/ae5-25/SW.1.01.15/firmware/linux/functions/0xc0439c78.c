@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_rq_clock、update_curr_dl 的调用。
+// 功能：DL 任务主动让出：update_rq_clock 更新时钟并用 update_curr_dl 结算当前运行时间，然后重新入队调整位置。
 // 名称：yield_task_dl
 // 地址：0xc0439c78
 // 组件：Linux

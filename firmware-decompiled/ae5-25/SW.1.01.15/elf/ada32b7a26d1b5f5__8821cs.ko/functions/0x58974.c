@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mstat_update、_rtw_open_pktfile 的调用。
+// 功能：实现 rtw_monitor_xmit_entry：处理相关业务逻辑；调用 rtw_mstat_update、_rtw_open_pktfile、_rtw_pktfile_read、alloc_mgtxmitframe、rtw_udelay_os，使用字符串 "%s%sRTW: radiotap len (should be 14): %d "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_monitor_xmit_entry
 // 地址：0x58974
 // 组件：8821cs.ko

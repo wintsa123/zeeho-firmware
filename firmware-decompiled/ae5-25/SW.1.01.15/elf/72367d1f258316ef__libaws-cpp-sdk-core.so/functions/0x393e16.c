@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：断言 m_doc 为空后，用 New 分配 tinyxml2::XMLDocument（Whitespace 参数）并保存到成员。
 // 名称：InitDoc
 // 地址：0x393e16
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_gap_get_remote_device_name、builtin_strncpy 的调用。
+// 功能：设备配对请求指示：读取远端设备名，输出配对 AT 文本，并通过 mBTSrv_ServiceCBK 上报配对请求，另起 0x20/0x1f 消息的超时重试定时。
 // 名称：AT_INDICATE_DEVICE_PAIRING
 // 地址：0x3e414
 // 组件：libbt-ipc.so

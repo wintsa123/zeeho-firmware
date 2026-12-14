@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor 的调用。
+// 功能：实现 takeSnapshot：处理相关业务逻辑；调用 videoin::BpVideoIn::takeSnapshot、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，使用字符串 "[%s %d] Already take, can\'t re-take. "，并访问全局量 DAT_0001dbfe，根据条件分支处理。
 // 名称：takeSnapshot
 // 地址：0x1a6d4
 // 组件：libvideoin_service.so

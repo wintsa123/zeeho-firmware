@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、nf_reinject 的调用。
+// 功能：处理 NFQNL_MSG_VERDICT_BATCH 批量裁决：解析 nfgenmsg 的队列号并查找实例，遍历消息中连续的 verdict 结构，按 packet_id 从实例队列摘除对应条目，校验裁决码后调用 nf_reinject 注入，并释放 skb。
 // 名称：nfqnl_recv_verdict_batch
 // 地址：0xc064b360
 // 组件：Linux

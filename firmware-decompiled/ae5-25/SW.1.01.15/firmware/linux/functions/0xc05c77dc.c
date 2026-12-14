@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、CARRY4 的调用。
+// 功能：usbfs read：按偏移读取设备描述符与配置描述符数据到用户缓冲，处理部分读取和 EFAULT。
 // 名称：usbdev_read
 // 地址：0xc05c77dc
 // 组件：Linux

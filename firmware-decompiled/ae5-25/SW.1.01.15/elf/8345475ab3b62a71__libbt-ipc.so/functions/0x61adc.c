@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_element_type、de_get_header_size 的调用。
+// 功能：计算按属性 ID 列表过滤 SDP 记录后的响应长度，用于预先分配缓冲。
 // 名称：sdp_get_filtered_size
 // 地址：0x61adc
 // 组件：libbt-ipc.so

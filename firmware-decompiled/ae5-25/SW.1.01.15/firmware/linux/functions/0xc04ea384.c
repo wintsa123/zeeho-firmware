@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_find_any_alias、ovl_path_upper 的调用。
+// 功能：处理 atime 更新：当属性请求带 atime 更新标志时，找底层 dentry 的别名并取 upper 路径，对真实 inode 调用 touch_atime，再把 atime 回写到 overlay inode。
 // 名称：ovl_update_time
 // 地址：0xc04ea384
 // 组件：Linux

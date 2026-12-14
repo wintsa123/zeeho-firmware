@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的解绑路径（usb_unbind_interface），调用 usb_autoresume_device、usb_unlocked_disable_lpm、usb_disable_interface。
+// 功能：接口解绑处理：自动恢复设备、关闭 LPM、调用驱动 disconnect、释放 streams、恢复默认 altsetting/端点并清理接口绑定标记。
 // 名称：usb_unbind_interface
 // 地址：0xc05c41d8
 // 组件：Linux

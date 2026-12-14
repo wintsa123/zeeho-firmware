@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_realloc_array 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、av_realloc_array、memset、FUN_0004f404、avio_r8，使用字符串 "Unknown entry 0x%X "，并访问全局量 LAB_00050866，按多分支选择处理路径。
 // 名称：FUN_00050840
 // 地址：0x50840
 // 组件：libavformat.so.56.15.102

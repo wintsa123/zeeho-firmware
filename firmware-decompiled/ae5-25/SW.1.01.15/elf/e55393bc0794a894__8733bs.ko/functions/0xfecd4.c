@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、config_phydm_read_rf_reg_8733b 的调用。
+// 功能：实现 config_phydm_switch_band_8733b：处理相关业务逻辑；调用 printk、config_phydm_read_rf_reg_8733b、phydm_dis_cck_trx_8733b、odm_set_mac_reg、odm_set_bb_reg，使用字符串 "%s%sRTW: [PHYDM] %s ======> "，并访问全局量 LAB_000fed06，根据条件分支处理。
 // 名称：config_phydm_switch_band_8733b
 // 地址：0xfecd4
 // 组件：8733bs.ko

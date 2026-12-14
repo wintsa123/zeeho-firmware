@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fcntl64、fcntl 的调用。
+// 功能：实现 lockf64：处理相关业务逻辑；调用 fcntl64、fcntl、getpid、coprocessor_movefromRt，按多分支选择处理路径，返回处理结果。
 // 名称：lockf64
 // 地址：0x41dfdc28
 // 组件：libc-2.30.so

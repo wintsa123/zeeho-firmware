@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：串口接收节流：在支持流控且启用时发送 XOFF，并通知驱动 throttle。
 // 名称：uart_throttle
 // 地址：0xc0564a48
 // 组件：Linux

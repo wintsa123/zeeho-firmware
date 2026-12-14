@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 _gfortran_specific__abs_c8：处理相关业务逻辑；操作全局量 LAB_00021300，使用常量 0x000212fc。
 // 名称：_gfortran_specific__abs_c8
 // 地址：0xa5430
 // 组件：libgfortran.so.5.0.0

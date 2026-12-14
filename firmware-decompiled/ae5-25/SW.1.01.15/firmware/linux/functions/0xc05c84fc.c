@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、HintPreloadData 的调用。
+// 功能：usbfs 异步 URB 完成回调：把请求从异步链表移到完成链表、记录 status/actual_length，向用户发送通知并唤醒 poll。
 // 名称：async_completed
 // 地址：0xc05c84fc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTSrv_isRemoteDeviceAclConnected：检查条件或比较数据并返回判断结果；调用 spbt::SPBlueToothImpl::BTSrv_isRemoteDeviceAclConnected、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTSrv_isRemoteDeviceAclConnected"，根据条件分支处理，返回处理结果。
 // 名称：BTSrv_isRemoteDeviceAclConnected
 // 地址：0x31dd4
 // 组件：libspbluetooth.so

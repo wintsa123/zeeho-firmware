@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfcp_create_mempools、printk 的调用。
+// 功能：实现 cfcp_transmission_init：初始化、分配或创建对象并建立所需关联；调用 cfcp_create_mempools、printk、cfcp_frame_queue_init、cfcp_protocol_init、__mutex_init，使用字符串 "cfcp_transmission_init"，根据条件分支处理，读写参数对象字段。
 // 名称：cfcp_transmission_init
 // 地址：0x12270
 // 组件：rcar-taurus-cfcp.ko

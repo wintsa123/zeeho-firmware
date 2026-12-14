@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：校验 RTM_NEWLINK/SETLINK 的链接属性：检查 IFLA_ADDRESS、IFLA_BROADCAST 长度不超过设备地址长度，逐项解析 IFLA_VFINFO_LIST 并验证 VF 属性合法性。
 // 名称：validate_linkmsg
 // 地址：0xc06326a0
 // 组件：Linux

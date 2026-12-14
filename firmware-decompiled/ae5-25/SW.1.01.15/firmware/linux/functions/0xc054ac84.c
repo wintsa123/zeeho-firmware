@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递减 fb_info 引用计数并支持销毁：用原子比较交换循环（ldrex/strex 语义）把引用计数减 1，减到 0 且 fbops->fb_destroy（+0x50）存在时调用该回调释放帧缓冲；否则仅完成计数递减返回。
 // 名称：put_fb_info
 // 地址：0xc054ac84
 // 组件：Linux

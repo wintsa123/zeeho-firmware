@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_kernel、file_open_name 的调用。
+// 功能：内核路径打开文件封装：getname_kernel 复制路径，file_open_name 打开，最后 putname 释放名称
 // 名称：filp_open
 // 地址：0xc049170c
 // 组件：Linux

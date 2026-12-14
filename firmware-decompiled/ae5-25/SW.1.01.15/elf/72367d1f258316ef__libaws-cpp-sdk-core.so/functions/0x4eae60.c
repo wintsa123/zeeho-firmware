@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 1.3 密钥与导出器：按 TLS 导出器接口从导出主密钥派生请求数据；先检查 param_1、param_6、param_2、param_4 是否为空；主要调用 FUN_004a4ae4、FUN_004acf80、FUN_004f4544、FUN_004f3c00；返回计算结果或状态码。
 // 名称：s2n_connection_tls_exporter
 // 地址：0x4eae60
 // 组件：libaws-cpp-sdk-core.so

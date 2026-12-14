@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 dentry 名字快照：若快照指向外置 external_name 则 release_dentry_name 递减引用计数并在归零时 call_rcu_sched 延迟释放，内联名字无需操作。
 // 名称：release_dentry_name_snapshot
 // 地址：0xc049fed4
 // 组件：Linux

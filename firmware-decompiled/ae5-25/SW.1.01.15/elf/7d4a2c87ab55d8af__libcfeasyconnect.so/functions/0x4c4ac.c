@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DashTheme01 callIdle 中可见停止定时器。
+// 功能：DashTheme01::callIdle：停止计时器并调用 HidePhone 隐藏通话界面。
 // 名称：callIdle
 // 地址：0x4c4ac
 // 组件：libcfeasyconnect.so

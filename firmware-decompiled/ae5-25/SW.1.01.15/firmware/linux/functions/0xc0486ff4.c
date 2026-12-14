@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：由 swap entry 取 swap_info：校验 type<nr_swapfiles、offset<max 等条件，检查 SWP_WRITEOK/引用计数等状态，有效返回 swap_info_struct 指针否则 NULL。
 // 名称：swap_info_get
 // 地址：0xc0486ff4
 // 组件：Linux

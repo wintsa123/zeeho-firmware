@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、blk_stop_queue 的调用。
+// 功能：内部设备阻塞：把 sdev 置 SDEV_BLOCK 状态并停止其请求队列。
 // 名称：scsi_internal_device_block
 // 地址：0xc059971c
 // 组件：Linux

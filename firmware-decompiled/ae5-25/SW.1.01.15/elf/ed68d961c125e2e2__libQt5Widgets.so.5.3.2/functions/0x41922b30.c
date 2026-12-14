@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 widget、QWidget::hasFocus 的调用。
+// 功能：实现 focusChild：处理相关业务逻辑；调用 QAccessibleWidget::focusChild、widget、QWidget::hasFocus、QAccessible::queryAccessibleInterface、QWidget::focusWidget，操作全局量 LAB_41922b46，根据条件分支处理，包含循环遍历。
 // 名称：focusChild
 // 地址：0x41922b30
 // 组件：libQt5Widgets.so.5.3.2

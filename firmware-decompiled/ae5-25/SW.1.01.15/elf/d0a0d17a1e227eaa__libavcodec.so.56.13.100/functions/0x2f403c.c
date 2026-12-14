@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、SQRT 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_002f345c、VectorSignedToFloat、FUN_003e82cc、SQRT、FUN_003e8698，使用字符串 "picture_number >= 0"，并访问全局量 LAB_002f4438，根据条件分支处理。
 // 名称：FUN_002f403c
 // 地址：0x2f403c
 // 组件：libavcodec.so.56.13.100

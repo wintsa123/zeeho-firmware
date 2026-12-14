@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 CsrBtGattDbAllocReqExHandler。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_002dce8c
 // 地址：0x2dce8c
 // 组件：libGbtsTask.so

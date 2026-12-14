@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、QList 的调用。
+// 功能：ExeSvcControl::_checkServiceState：遍历待检查服务名列表，用 property_get(<服务名>,“stopped”) 读取属性并与 “running” 比较，运行中的服务输出日志并从列表中删除，最后返回列表是否已空(所有服务均已运行)。反编译中循环列表与参数列表的别名关系不够清晰。
 // 名称：_checkServiceState
 // 地址：0x421e77e0
 // 组件：libexesvc.so.1.0.0

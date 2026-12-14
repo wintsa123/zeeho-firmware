@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：构造 __shared_count：用 __allocate_guarded/__allocated_ptr 异常安全地分配 0x18 字节控制块，调用 FUN_003f70c8 初始化并返回。
 // 名称：FUN_003f6f42
 // 地址：0x3f6f42
 // 组件：libaws-cpp-sdk-core.so

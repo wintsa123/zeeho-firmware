@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：debugfs u8 属性写回调：把用户传入的 8 位值保存到 i_private 指向的存储位置并返回 0。
 // 名称：debugfs_u8_set
 // 地址：0xc04ed0cc
 // 组件：Linux

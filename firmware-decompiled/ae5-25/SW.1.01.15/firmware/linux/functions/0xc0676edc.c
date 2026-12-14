@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__ip_route_output_key_hash 的调用。
+// 功能：为 ICMP 差错报文查找路由：初始化 flowi4，查正向路由与 xfrm 策略，必要时反向解码原始报文会话并重查，处理源地址类型、输入反向路由，返回 dst 或负错误码。
 // 名称：icmp_route_lookup.constprop.0
 // 地址：0xc0676edc
 // 组件：Linux

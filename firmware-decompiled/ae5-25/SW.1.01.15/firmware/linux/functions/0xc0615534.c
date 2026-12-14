@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、init_wait_entry 的调用。
+// 功能：从 accessory 批量 IN 端点读取数据：检查设备打开状态，等待可读并用 16KB 上限的 request 提交给 USB 端点，等待完成回调后 copy_to_user 返回字节数。
 // 名称：acc_read
 // 地址：0xc0615534
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vunmap 的调用。
+// 功能：解除默认分配器建立的内核虚拟地址映射，直接调用 vunmap 后返回成功。
 // 名称：_DefaultUnmapKernel
 // 地址：0xc056f7ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CID_DisconnectCleanup、L2CA_DisconnectInd 的调用。
+// 功能：实现 CID_FsmDisconnectInd：清理、释放相关资源或注销对象；调用 CID_DisconnectCleanup、L2CA_DisconnectInd、__stack_chk_fail，根据条件分支处理。
 // 名称：CID_FsmDisconnectInd
 // 地址：0x2736d0
 // 组件：libGbtsTask.so

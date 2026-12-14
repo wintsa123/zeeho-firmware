@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsUTF8Continuation、isspace 的调用。
+// 功能：判断字符是否为 XML 空白：UTF-8 续字节返回假，其余用 isspace 判断。
 // 名称：IsWhiteSpace
 // 地址：0x3ab224
 // 组件：libaws-cpp-sdk-core.so

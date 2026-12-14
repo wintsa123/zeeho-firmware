@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valid_mmap_phys_addr_range、phys_mem_access_prot_allowed 的调用。
+// 功能：/dev/mem 的 mmap：校验物理地址范围与访问权限，调用 remap_pfn_range 映射物理内存到用户空间。
 // 名称：mmap_mem
 // 地址：0xc05682a4
 // 组件：Linux

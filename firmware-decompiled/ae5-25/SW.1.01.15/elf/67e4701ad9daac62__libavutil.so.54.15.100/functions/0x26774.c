@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_find2、av_log 的调用。
+// 功能：实现 av_opt_get_pixel_fmt：查询、读取或获取所需数据；调用 av_opt_find2、av_log，使用字符串 "The value for option \'%s\' is not a %s forma…"，根据条件分支处理，读写参数对象字段。
 // 名称：av_opt_get_pixel_fmt
 // 地址：0x26774
 // 组件：libavutil.so.54.15.100

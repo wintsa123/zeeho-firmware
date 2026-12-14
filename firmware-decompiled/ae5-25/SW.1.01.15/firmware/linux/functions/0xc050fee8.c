@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_authenc_extractkeys、crypto_ahash_setkey 的调用。
+// 功能：authenc 密钥设置：提取复合密钥，分别调用认证算法与加密算法的 setkey 回调，错误时用 memzero_explicit 清除栈上密钥副本并返回错误码。
 // 名称：crypto_authenc_setkey
 // 地址：0xc050fee8
 // 组件：Linux

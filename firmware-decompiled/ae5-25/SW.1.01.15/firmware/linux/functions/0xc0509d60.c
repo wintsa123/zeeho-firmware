@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_shash_finup 的调用。
+// 功能：HMAC finup：对输入数据做内层 finup 得到内层摘要，再用 opad 初始化外层 shash 并输出最终摘要。
 // 名称：hmac_finup
 // 地址：0xc0509d60
 // 组件：Linux

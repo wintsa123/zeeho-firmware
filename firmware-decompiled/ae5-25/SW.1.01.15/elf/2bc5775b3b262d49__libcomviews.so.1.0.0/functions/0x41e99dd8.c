@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：旋钮改变音量处理：把项 QString 与 int 值封装为 EventPrivateData，发送 setupmodule 用户事件(0x17)。
 // 名称：volumeChangedByRotary
 // 地址：0x41e99dd8
 // 组件：libcomviews.so.1.0.0

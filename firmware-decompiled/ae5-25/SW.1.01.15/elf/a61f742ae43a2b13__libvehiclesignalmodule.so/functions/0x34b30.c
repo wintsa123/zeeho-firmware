@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Free 的调用。
+// 功能：删除 Aws::Utils::Stream::PreallocatedStreamBuf 多态对象：经虚表调用析构，再按 vtable 前置 offset-to-top 调整基址并用 Aws::Free 释放。
 // 名称：Delete<Aws::Utils::Stream::PreallocatedStreamBuf>
 // 地址：0x34b30
 // 组件：libvehiclesignalmodule.so

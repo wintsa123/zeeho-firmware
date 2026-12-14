@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、Menu::slot_keyPressUp 的调用。
+// 功能：上键按下：取 Menu 单例并调用 slot_keyPressUp。
 // 名称：keyPressUp
 // 地址：0x16b028
 // 组件：libdashclustoractivity.so

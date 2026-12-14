@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、down_read 的调用。
+// 功能：输出 zram 内存上限（mem_limit，页数换算字节）。
 // 名称：mem_limit_show
 // 地址：0xc0593660
 // 组件：Linux

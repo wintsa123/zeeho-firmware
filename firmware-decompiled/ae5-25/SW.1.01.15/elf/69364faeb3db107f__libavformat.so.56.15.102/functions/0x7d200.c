@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rb16、avio_seek 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_rb16、avio_seek、avio_skip、avio_r8、av_dict_set，使用字符串 "BC_2.27"，并访问全局量 PTR_s_title_000e2590，按多分支选择处理路径。
 // 名称：FUN_0007d200
 // 地址：0x7d200
 // 组件：libavformat.so.56.15.102

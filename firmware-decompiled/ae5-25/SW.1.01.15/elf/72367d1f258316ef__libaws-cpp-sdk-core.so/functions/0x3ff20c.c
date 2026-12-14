@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：就地重定位单个 aws_host_address：move 构造到目标后析构源对象，返回目标指针。
 // 名称：__relocate_object_a<aws_host_address,aws_host_address,Aws::Crt::StlAllocator<aws_host_address>>
 // 地址：0x3ff20c
 // 组件：libaws-cpp-sdk-core.so

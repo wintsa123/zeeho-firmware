@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count 的调用。
+// 功能：析构内嵌对象销毁辅助：销毁对象偏移 +4、+0xc、+0x14 处的三个 std::shared_ptr 引用计数控制块，并返回对象地址。
 // 名称：FUN_00034be0
 // 地址：0x34be0
 // 组件：libvehiclesignalmodule.so

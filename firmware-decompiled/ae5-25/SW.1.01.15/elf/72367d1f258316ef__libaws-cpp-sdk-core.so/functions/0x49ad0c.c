@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：启用旧式 DSA 证书请求兼容开关
 // 名称：s2n_config_enable_cert_req_dss_legacy_compat
 // 地址：0x49ad0c
 // 组件：libaws-cpp-sdk-core.so

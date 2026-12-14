@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、ovl_dir_cache 的调用。
+// 功能：递减目录缓存引用：计数减到 0 时若该缓存正是 inode 当前缓存则清除指针，释放其中条目链表并 kfree 缓存对象。
 // 名称：ovl_cache_put
 // 地址：0xc04ebbfc
 // 组件：Linux

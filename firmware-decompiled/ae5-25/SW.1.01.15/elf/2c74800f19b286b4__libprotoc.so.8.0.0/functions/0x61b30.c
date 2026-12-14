@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateSerializedSizeCode：检查条件或比较数据并返回判断结果；调用 google::protobuf::compiler::java::RepeatedPrimitiveFieldGenerator::GenerateSerializedSizeCode、google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent、GetType、FUN_000614c0，根据条件分支处理，返回处理结果。
 // 名称：GenerateSerializedSizeCode
 // 地址：0x61b30
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::CodedOutputStream::WriteRaw、CodedOutputStream 的调用。
+// 功能：实现 WriteDirectory：设置、写入或发送数据；调用 google::protobuf::compiler::ZipWriter::WriteDirectory、google::protobuf::io::CodedOutputStream::CodedOutputStream、google::protobuf::io::CodedOutputStream::WriteLittleEndian32、google::protobuf::io::CodedOutputStream::WriteRaw、g…
 // 名称：WriteDirectory
 // 地址：0x40158
 // 组件：libprotoc.so.8.0.0

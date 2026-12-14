@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debug_locks_off、do_oops_enter_exit_part_0 的调用。
+// 功能：进入 oops 流程：关闭调试锁，若有 die_chain 则获取 die_lock 防止并发。
 // 名称：oops_enter
 // 地址：0xc041f134
 // 组件：Linux

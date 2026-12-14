@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::QPainter、render 的调用。
+// 功能：实现 render：处理相关业务逻辑；调用 QWidget::render、QPainter::QPainter、QPainter::~QPainter，返回处理结果。
 // 名称：render
 // 地址：0x41888808
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tty_insert_flip_char、tty_schedule_flip 的调用。
+// 功能：向指定 tty 写入应答字符串：逐字符放入 flip 缓冲（满时回退插入接口）并调度翻转。
 // 名称：respond_string
 // 地址：0xc055fa94
 // 组件：Linux

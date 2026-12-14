@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的检查路径（nand_check_erased_buf），调用 __sw_hweight8、__sw_hweight32。
+// 功能：检查缓冲区是否全为擦除态：按 32 位字比较并统计非 0xFF 位数，用位计数判断是否低于 ECC 可纠正阈值。
 // 名称：nand_check_erased_buf
 // 地址：0xc05ad948
 // 组件：Linux

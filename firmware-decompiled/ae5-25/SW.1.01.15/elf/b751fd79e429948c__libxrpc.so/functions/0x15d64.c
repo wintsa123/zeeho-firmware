@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XOSAL::Mutex::lock、LogPrint 的调用。
+// 功能：实现 notify：处理相关业务逻辑；调用 TransNotifier::notify、XOSAL::Mutex::lock、LogPrint、XOSAL::Listener::notify、client，使用字符串 "<2>[xrpc-serve][%s %s %s %d] WRN:"，根据条件分支处理，读写参数对象字段。
 // 名称：notify
 // 地址：0x15d64
 // 组件：libxrpc.so

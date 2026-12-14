@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018f248。
+// 功能：实现 ListParts：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::ListParts、FUN_0017cf3a、FUN_0018f248，返回处理结果。
 // 名称：ListParts
 // 地址：0x171406
 // 组件：libalibabacloud-oss-cpp-sdk.so

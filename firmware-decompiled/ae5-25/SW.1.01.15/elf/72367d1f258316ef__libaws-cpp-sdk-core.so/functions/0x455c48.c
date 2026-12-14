@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、aws_socket_init 的调用。
+// 功能：初始化 socket 并发起异步连接，失败时记录主机解析失败
 // 名称：FUN_00455c48
 // 地址：0x455c48
 // 组件：libaws-cpp-sdk-core.so

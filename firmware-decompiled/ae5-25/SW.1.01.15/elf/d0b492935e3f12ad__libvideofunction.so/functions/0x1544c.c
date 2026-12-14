@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、IPC_FunctionCall 的调用。
+// 功能：实现 PE_ES_Open：初始化、分配或创建对象并建立所需关联；调用 malloc、memcpy、printf、IPC_FunctionCall、free，使用字符串 "instid:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：PE_ES_Open
 // 地址：0x1544c
 // 组件：libvideofunction.so

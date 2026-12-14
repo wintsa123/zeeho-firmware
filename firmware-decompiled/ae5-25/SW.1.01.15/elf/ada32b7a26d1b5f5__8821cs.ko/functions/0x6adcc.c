@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_cfg80211_ndev_res_unregister、unregister_netdev 的调用。
+// 功能：实现 rtw_os_ndev_unregister：清理、释放相关资源或注销对象；调用 rtw_cfg80211_ndev_res_unregister、unregister_netdev、unregister_netdevice_queue、napi_disable、netif_napi_del，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_os_ndev_unregister
 // 地址：0x6adcc
 // 组件：8821cs.ko

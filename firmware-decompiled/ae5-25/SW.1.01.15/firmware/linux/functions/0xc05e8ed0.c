@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_allocate_device、printk 的调用。
+// 功能：CFCP 键盘驱动探测：分配名为 cfcp-keypad 的 input_dev，清零键位图并置位 EV_SYN/EV_KEY/EV_ABS 能力，配置 ABS_X/ABS_Y 轴范围，注册输入设备并创建 sysfs 属性组，失败时打印错误并释放。
 // 名称：cfcp_keypad_probe
 // 地址：0xc05e8ed0
 // 组件：Linux

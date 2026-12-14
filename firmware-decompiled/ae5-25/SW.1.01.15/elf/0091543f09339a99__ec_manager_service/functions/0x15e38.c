@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::compare 的调用。
+// 功能：以字符串为键向 std::map 插入函数指针：分配 0x2c 节点、复制 key 并保存回调指针，查找重复后插入红黑树；重复则释放新节点并返回 false。
 // 名称：FUN_00015e38
 // 地址：0x15e38
 // 组件：ec_manager_service

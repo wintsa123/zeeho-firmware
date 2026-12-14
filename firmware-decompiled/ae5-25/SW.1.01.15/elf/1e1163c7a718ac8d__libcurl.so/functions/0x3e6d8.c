@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00049440、FUN_000494ec、SBORROW4、FUN_00057c60、CARRY4，使用字符串 "Callback aborted"，并访问全局量 LAB_0003e978，根据条件分支处理。
 // 名称：FUN_0003e6d8
 // 地址：0x3e6d8
 // 组件：libcurl.so

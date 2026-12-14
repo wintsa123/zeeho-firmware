@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec、_set_bit 的调用。
+// 功能：处理 /proc/sys/net/ipv4/conf 配置项写入：proc_dointvec 后更新设备的配置位图，同步默认/全设备配置，对转发、proxy_arp、accept_redirects 等变化刷新路由缓存并发送 devconf netlink 通知。
 // 名称：devinet_conf_proc
 // 地址：0xc0679b04
 // 组件：Linux

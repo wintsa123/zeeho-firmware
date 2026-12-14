@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_select_default、inet_select_addr 的调用。
+// 功能：完成路由路径选择：在fib_lookup结果基础上调用fib_select_default选择默认网关，并在需要时用inet_select_addr确定首选源地址。
 // 名称：fib_select_path
 // 地址：0xc067ef70
 // 组件：Linux

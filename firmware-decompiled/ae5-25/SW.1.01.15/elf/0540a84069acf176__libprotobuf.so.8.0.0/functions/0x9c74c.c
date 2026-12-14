@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Consume、std::__throw_logic_error 的调用。
+// 功能：实现 ParseExtend：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseExtend、Consume、std::__throw_logic_error、std::__cxx11::string::_M_create、memcpy，使用字符串 "extend"，并访问全局量 LAB_0009c9ea，根据条件分支处理。
 // 名称：ParseExtend
 // 地址：0x9c74c
 // 组件：libprotobuf.so.8.0.0

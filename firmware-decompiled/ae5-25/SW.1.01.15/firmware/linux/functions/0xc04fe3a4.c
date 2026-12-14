@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shm_open、shm_close 的调用。
+// 功能：共享内存文件 mmap 回调：调用 __shm_open 增加附加计数，随后映射底层 shmem 文件；失败时调用 shm_close 回滚计数。
 // 名称：shm_mmap
 // 地址：0xc04fe3a4
 // 组件：Linux

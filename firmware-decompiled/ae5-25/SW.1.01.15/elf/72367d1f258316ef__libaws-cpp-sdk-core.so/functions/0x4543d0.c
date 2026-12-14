@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：调用处理程序虚表处理读消息，返回结果或错误码
 // 名称：aws_channel_handler_process_read_message
 // 地址：0x4543d0
 // 组件：libaws-cpp-sdk-core.so

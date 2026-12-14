@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __niter_wrap<__gnu_cxx::__normal_iterator<unsigned_char*,std::vector<unsigned_char,std::allocator…：处理相关业务逻辑；调用 std::allocator<unsigned char> > >, unsigned char*>、std::vector<unsigned_char,std::allocator<unsigned_char>>>,unsigned_char*>、std::vector<unsign…
 // 名称：__niter_wrap<__gnu_cxx::__normal_iterator<unsigned_char*,std::vector<unsigned_char,std::allocator<unsigned_char>>>,unsigned_char*>
 // 地址：0x1a9362
 // 组件：libalibabacloud-oss-cpp-sdk.so

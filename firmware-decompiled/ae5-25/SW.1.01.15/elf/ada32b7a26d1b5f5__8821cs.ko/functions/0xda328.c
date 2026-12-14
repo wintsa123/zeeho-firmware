@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 4。
+// 功能：实现 phydm_get_ofdm_qam_order：查询、读取或获取所需数据；根据条件分支处理，返回处理结果。
 // 名称：phydm_get_ofdm_qam_order
 // 地址：0xda328
 // 组件：8821cs.ko

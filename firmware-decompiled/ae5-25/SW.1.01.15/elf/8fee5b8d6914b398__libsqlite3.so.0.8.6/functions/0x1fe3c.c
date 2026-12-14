@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_value_type 的调用。
+// 功能：实现 sqlite3_value_numeric_type：处理相关业务逻辑；调用 sqlite3_value_type、FUN_000184d4，根据条件分支处理。
 // 名称：sqlite3_value_numeric_type
 // 地址：0x1fe3c
 // 组件：libsqlite3.so.0.8.6

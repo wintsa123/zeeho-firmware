@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：Qt 元类型 ModuleState 的删除回调：目标非空时按 4 字节释放。
 // 名称：Delete
 // 地址：0x41f98424
 // 组件：libappframework.so.1.0.0

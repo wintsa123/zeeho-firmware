@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：idle 调度类 pick_next_task：直接返回当前 rq 的 idle 任务（rq->idle）。
 // 名称：pick_next_task_idle
 // 地址：0xc04367d8
 // 组件：Linux

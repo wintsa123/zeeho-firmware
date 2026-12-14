@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::reallocData 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::reallocData，根据条件分支处理。
 // 名称：FUN_41b172fc
 // 地址：0x41b172fc
 // 组件：libQt5Gui.so.5.3.2

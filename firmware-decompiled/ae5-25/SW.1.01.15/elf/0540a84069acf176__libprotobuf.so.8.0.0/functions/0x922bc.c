@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::WriteVarint32FallbackToArray、UnknownField::SerializeLengthDelimitedNoTagToArray 的调用。
+// 功能：实现 SerializeUnknownMessageSetItemsToArray：转换、编码或序列化数据；调用 google::protobuf::internal::WireFormat::SerializeUnknownMessageSetItemsToArray、io::CodedOutputStream::WriteVarint32FallbackToArray、UnknownField::SerializeLengthDelimitedNoTagToArray，根据条件分支处理，包含循环遍历，读写…
 // 名称：SerializeUnknownMessageSetItemsToArray
 // 地址：0x922bc
 // 组件：libprotobuf.so.8.0.0

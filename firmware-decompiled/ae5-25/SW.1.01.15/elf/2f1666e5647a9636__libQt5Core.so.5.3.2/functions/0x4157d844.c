@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModelPrivate::Persistent::insertMultiAtEnd 的调用。
+// 功能：实现 changePersistentIndexList：处理相关业务逻辑；调用 QAbstractItemModel::changePersistentIndexList、FUN_415803b8、FUN_4157fc28、FUN_4157ffec、FUN_4157fddc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：changePersistentIndexList
 // 地址：0x4157d844
 // 组件：libQt5Core.so.5.3.2

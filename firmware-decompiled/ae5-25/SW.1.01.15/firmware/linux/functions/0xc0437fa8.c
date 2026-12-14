@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 distribute_cfs_runtime 的调用。
+// 功能：CFS slack 定时器回调：检查当前带宽 slack 与周期剩余时间，将周期末未用完的配额通过 distribute_cfs_runtime 分发给各任务组。
 // 名称：sched_cfs_slack_timer
 // 地址：0xc0437fa8
 // 组件：Linux

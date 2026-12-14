@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：32 位无符号取大：param_1 小于 param_2 时返回 param_2，否则返回 param_1
 // 名称：FUN_00428c0c
 // 地址：0x428c0c
 // 组件：libaws-cpp-sdk-core.so

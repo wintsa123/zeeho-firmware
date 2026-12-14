@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、printk 的调用。
+// 功能：自定义 GPIO 字符驱动 ioctl 主分发：按命令索引（基址对应 cmd 0xc0045390 起）处理 pin first 设置、复用切换与 master/oe/输出电平控制、读取输入与 OE（回写 4 字节）、8 字节参数的 pin 复用选择、上下拉(0x21-0x24)、驱动强度(0x25-0x2c)、压摆率(0x2d-0x2e)、输入反相/开漏(0x2f-0x34)、中断申请与释放(0x40-0x47)；用户拷贝失败返回 -EFAULT，未知命令返回 -EINVAL，调试开关开启时 printk 命令名。
 // 名称：gpio_ioctl
 // 地址：0xc05498d8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_bug 的调用。
+// 功能：实现 gal_get_native_format：转换、编码或序列化数据；调用 direct_messages_bug，使用字符串 "gal_get_native_format"，并访问全局量 LAB_00016654，按多分支选择处理路径。
 // 名称：gal_get_native_format
 // 地址：0x16610
 // 组件：libdirectfb_gal.so

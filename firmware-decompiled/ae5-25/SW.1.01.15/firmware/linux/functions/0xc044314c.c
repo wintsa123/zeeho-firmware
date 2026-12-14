@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rcu_sched_qs、rcu_bh_qs 的调用。
+// 功能：时钟节拍中检查 RCU 静默态：根据是否处于用户态/空闲态调用 rcu_sched_qs 与 rcu_bh_qs
 // 名称：rcu_check_callbacks
 // 地址：0xc044314c
 // 组件：Linux

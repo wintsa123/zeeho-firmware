@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ProcessingComponent::is_component_enabled、ProcessingComponent::handle 的调用。
+// 功能：实现 ProcessStream：中止执行流程或报告断言失败；调用 webrtc::LevelEstimatorImpl::ProcessStream、ProcessingComponent::is_component_enabled、ProcessingComponent::handle、AudioBuffer::is_muted、AudioBuffer::data，使用字符串 "void webrtc::{anonymous}::Level::Process(int1…"，并访问全局量 LAB_0003a…
 // 名称：ProcessStream
 // 地址：0x3a670
 // 组件：libwapm.so

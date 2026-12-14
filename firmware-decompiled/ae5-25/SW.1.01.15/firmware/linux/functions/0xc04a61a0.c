@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在全局挂载哈希链表中按父 vfsmount 与 dentry 查找挂载：遍历 DAT_c08009e4 指向的冲突链，比较 mnt_parent 的 vfsmount 和 mnt_mountpoint 是否匹配，命中返回 mount 结构（调用者持 namespace_sem）
 // 名称：__lookup_mnt
 // 地址：0xc04a61a0
 // 组件：Linux

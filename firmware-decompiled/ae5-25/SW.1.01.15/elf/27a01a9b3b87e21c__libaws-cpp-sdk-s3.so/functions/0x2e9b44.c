@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
+// 功能：实现 _M_insert_<std::__cxx11::string_const&,std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,st…：设置、写入或发送数据；调用 std::allocator<std::__cxx11::string > >::_Alloc_node>、std::allocator<std::__cxx11::string>>::_Alloc_node>、_M_end、operator、_S_key，操作全局量 LAB_00…
 // 名称：_M_insert_<std::__cxx11::string_const&,std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_Alloc_node>
 // 地址：0x2e9b44
 // 组件：libaws-cpp-sdk-s3.so

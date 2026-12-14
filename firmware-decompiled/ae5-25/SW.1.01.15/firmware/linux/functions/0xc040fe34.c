@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 force_sig_info、die 的调用。
+// 功能：异常通知分发：用户态异常补充 fault 信息后 force_sig_info，内核态异常调用 die
 // 名称：arm_notify_die
 // 地址：0xc040fe34
 // 组件：Linux

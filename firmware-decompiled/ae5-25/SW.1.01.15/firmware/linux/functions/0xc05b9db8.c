@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的禁用路径（usb_disable_link_state），调用 usb_set_lpm_timeout、usb_set_device_initiated_lpm、dev_warn。
+// 功能：禁用指定 USB3 链路电源状态：设置 LPM 超时为 0 并关闭设备发起的该状态，失败时告警。
 // 名称：usb_disable_link_state
 // 地址：0xc05b9db8
 // 组件：Linux

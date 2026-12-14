@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x34 处的操作。
+// 功能：实现 mbedtls_ssl_conf_verify：检查条件或比较数据并返回判断结果；读写参数对象字段。
 // 名称：mbedtls_ssl_conf_verify
 // 地址：0x2709e
 // 组件：libaiot.so

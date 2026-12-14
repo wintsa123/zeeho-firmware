@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_remove 的调用。
+// 功能：cleanup_group_ids：沿 mount 的父链回收传播组 id：对 mnt_group_id 非零的 mount 调用 ida_remove(&mnt_group_ida) 并清零，直到根或已无组号。
 // 名称：cleanup_group_ids
 // 地址：0xc04a5154
 // 组件：Linux

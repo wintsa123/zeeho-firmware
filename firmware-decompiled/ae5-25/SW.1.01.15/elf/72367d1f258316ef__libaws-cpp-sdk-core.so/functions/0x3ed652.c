@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、size 的调用。
+// 功能：创建凭证提供器链：把 config.providers 中的 shared_ptr 逐个转成 aws_credentials_provider* 并放入临时 vector，填写 options 后调用 aws_credentials_provider_new_chain。
 // 名称：CreateCredentialsProviderChain
 // 地址：0x3ed652
 // 组件：libaws-cpp-sdk-core.so

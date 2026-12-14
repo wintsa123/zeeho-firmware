@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cnv_efuse_state_88xx 的调用。
+// 功能：实现 switch_efuse_bank_88xx：处理相关业务逻辑；调用 cnv_efuse_state_88xx，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：switch_efuse_bank_88xx
 // 地址：0xc0144
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put、free_pages 的调用。
+// 功能：释放 configfs 文件私有数据：递减模块引用，释放缓冲页和 configfs 属性缓冲区。
 // 名称：configfs_release
 // 地址：0xc04cf664
 // 组件：Linux

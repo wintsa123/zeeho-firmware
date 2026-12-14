@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_message_pool_acquire、aws_logger_get 的调用。
+// 功能：从通道消息池申请指定类型和最小容量的消息缓冲区
 // 名称：aws_channel_acquire_message_from_pool
 // 地址：0x453256
 // 组件：libaws-cpp-sdk-core.so

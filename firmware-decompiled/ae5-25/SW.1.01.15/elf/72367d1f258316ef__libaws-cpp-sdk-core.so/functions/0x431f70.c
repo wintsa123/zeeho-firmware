@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h1_connection_lock_synced_data 的调用。
+// 功能：锁定 H1 连接同步数据：先由 FUN_00431f58 从编码器上下文取连接对象，再调用 aws_h1_connection_lock_synced_data
 // 名称：FUN_00431f70
 // 地址：0x431f70
 // 组件：libaws-cpp-sdk-core.so

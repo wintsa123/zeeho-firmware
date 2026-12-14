@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存、移动可重叠的内存区间的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0004f620、memcmp、FUN_0004b1e8、memmove、FUN_00020a34，使用字符串 "P2P: Remove stale persistent group id=%d"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004feec
 // 地址：0x4feec
 // 组件：wpa_supplicant

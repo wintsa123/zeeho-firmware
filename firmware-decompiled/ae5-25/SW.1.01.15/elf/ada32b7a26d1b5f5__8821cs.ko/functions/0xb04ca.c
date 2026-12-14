@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_read32、_rtw_write32 的调用。
+// 功能：实现 rtl8821c_write_bb_reg：设置、写入或发送数据；调用 _rtw_read32、_rtw_write32，根据条件分支处理，包含循环遍历。
 // 名称：rtl8821c_write_bb_reg
 // 地址：0xb04ca
 // 组件：8821cs.ko

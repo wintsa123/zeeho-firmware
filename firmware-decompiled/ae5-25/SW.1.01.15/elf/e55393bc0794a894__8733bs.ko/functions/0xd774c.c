@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_rftype2rateid_ac40、phydm_rftype2rateid_ac80 的调用。
+// 功能：实现 phydm_rate_id_mapping：处理相关业务逻辑；调用 phydm_rftype2rateid_ac40、phydm_rftype2rateid_ac80、printk、phydm_rftype2rateid_2g_n40、phydm_rftype2rateid_2g_n20，使用字符串 "%s%sRTW: [PHYDM] wireless_mode= (( 0x%x )), r…"，并访问全局量 LAB_000d785e，按多分支选择处理路径。
 // 名称：phydm_rate_id_mapping
 // 地址：0xd774c
 // 组件：8733bs.ko

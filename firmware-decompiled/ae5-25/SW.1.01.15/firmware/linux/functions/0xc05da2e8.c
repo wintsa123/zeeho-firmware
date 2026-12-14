@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x488 处的操作。
+// 功能：设置 gether 的 Gadget 指针：保存 gadget 到私有结构偏移 0x488，并记录 gadget->dev 指针到偏移 0x2c8。
 // 名称：gether_set_gadget
 // 地址：0xc05da2e8
 // 组件：Linux

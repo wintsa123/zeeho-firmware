@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libMessageCancel、libMessageSendLater 的调用。
+// 功能：启动 CSR8x11 DSP 管理器：保存 DSP 参数/补丁信息、读取配置标签并解析 hex 配置，必要时延迟 100ms 后运行状态机。
 // 名称：csr8x11_dsp_manager_start
 // 地址：0x79c80
 // 组件：libbt-ipc.so

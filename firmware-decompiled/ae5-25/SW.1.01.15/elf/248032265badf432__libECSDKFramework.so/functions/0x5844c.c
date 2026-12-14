@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、std::__cxx11::string::_M_create 的调用。
+// 功能：上报陀螺仪状态事件（type 15），携带三个浮点分量。
 // 名称：uploadGyroscopeStatus
 // 地址：0x5844c
 // 组件：libECSDKFramework.so

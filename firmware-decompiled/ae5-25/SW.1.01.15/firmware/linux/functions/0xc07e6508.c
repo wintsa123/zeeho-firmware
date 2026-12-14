@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slab_is_available、warn_slowpath_null 的调用。
+// 功能：在指定节点的低端内存范围分配启动内存：slab 可用时 kmalloc，否则走 ___alloc_bootmem_node_nopanic，失败打印 Out of memory 并 panic。
 // 名称：__alloc_bootmem_low_node
 // 地址：0xc07e6508
 // 组件：Linux

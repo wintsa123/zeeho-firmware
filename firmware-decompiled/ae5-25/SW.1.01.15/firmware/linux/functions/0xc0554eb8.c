@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vzalloc、__mutex_init 的调用。
+// 功能：打开 n_tty 线路规程：vzalloc 分配 n_tty_data，初始化 atomic_read_lock 与 output_lock，绑定 tty->disc_data 并调用 n_tty_set_termios 初始化
 // 名称：n_tty_open
 // 地址：0xc0554eb8
 // 组件：Linux

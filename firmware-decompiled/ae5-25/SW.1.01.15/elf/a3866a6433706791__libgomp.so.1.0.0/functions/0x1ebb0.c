@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、GOMP_parallel_end 的调用。
+// 功能：实现 GOMP_parallel_sections：处理相关业务逻辑；调用 FUN_0001e4f4、FUN_000242b4、coprocessor_movefromRt、FUN_000243c0、GOMP_parallel_end，根据条件分支处理，读写参数对象字段。
 // 名称：GOMP_parallel_sections
 // 地址：0x1ebb0
 // 组件：libgomp.so.1.0.0

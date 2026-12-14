@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 of_css、ExclusiveAccess 的调用。
+// 功能：输出 pids.events 文件：取 css 的 max 事件计数字段并 seq_printf 打印为 max %lld。
 // 名称：pids_events_show
 // 地址：0xc045b9dc
 // 组件：Linux

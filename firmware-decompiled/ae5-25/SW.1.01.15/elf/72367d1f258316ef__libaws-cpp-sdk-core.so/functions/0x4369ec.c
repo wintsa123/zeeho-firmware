@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_h2_frame_new_settings 的调用。
+// 功能：结束对端 SETTINGS 处理：发送空中 SETTINGS ACK（new_settings flag=1）并入队，申请临时设置变更表（param_3*8）并逐项应用到本地编码器/流窗口，逐项调用编码器设置函数并调整初始窗口；ACK 创建失败时返回错误
 // 名称：FUN_004369ec
 // 地址：0x4369ec
 // 组件：libaws-cpp-sdk-core.so

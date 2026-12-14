@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：注销电话管理回调：参数非空时把 mBTPhoneCBK 清零，否则仅记录 null。
 // 名称：BTPhoneMgr_BTPhone_unregPhoneCallback
 // 地址：0x364d0
 // 组件：libbt-ipc.so

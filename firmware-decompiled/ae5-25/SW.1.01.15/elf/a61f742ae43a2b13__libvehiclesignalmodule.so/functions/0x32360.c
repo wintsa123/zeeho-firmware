@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：查询 IPC 模块配置字判断是否海外版：通过 ModuleManager 取 "ipc" 模块并动态转为 IpcModulePlugin，读取 IpcModule 偏移 +0x197 的字节，将是否为 2 或 3 的结果写入 this+8 并返回。
 // 名称：getconfigWordIsOverseas
 // 地址：0x32360
 // 组件：libvehiclesignalmodule.so

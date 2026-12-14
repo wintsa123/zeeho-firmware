@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00449f5c、FUN_00449d98。
+// 功能：经代理发起 HTTP 客户端连接的入口：未显式配置代理但启用了环境代理模式时调用环境代理流程，否则按显式代理配置发起连接
 // 名称：aws_http_client_connect_via_proxy
 // 地址：0x44a13c
 // 组件：libaws-cpp-sdk-core.so

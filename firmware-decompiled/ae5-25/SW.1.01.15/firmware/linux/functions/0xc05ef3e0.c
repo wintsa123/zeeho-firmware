@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用数据同步屏障的操作。
+// 功能：配置 I2CM 模块 1 的中断使能与接收阈值。
 // 名称：hal_i2cm_int_en0_with_thershold_set
 // 地址：0xc05ef3e0
 // 组件：Linux

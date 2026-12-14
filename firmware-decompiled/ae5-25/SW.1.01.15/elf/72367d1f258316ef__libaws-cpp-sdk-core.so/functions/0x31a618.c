@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、cJSON_AS4CPP_free 的调用。
+// 功能：将字符串复制到节点：先释放旧 valuestring（若非引用），按长度分配并拷贝新内容并更新值指针
 // 名称：cJSON_AS4CPP_SetValuestring
 // 地址：0x31a618
 // 组件：libaws-cpp-sdk-core.so

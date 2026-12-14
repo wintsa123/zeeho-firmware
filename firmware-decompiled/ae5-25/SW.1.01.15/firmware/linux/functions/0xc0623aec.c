@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：RCU 下遍历设备的上层邻接列表：返回 iter 当前位置之后的下一个 net_device（跳过自身项并处理 master 邻接），到达链表尾部返回 NULL。
 // 名称：netdev_upper_get_next_dev_rcu
 // 地址：0xc0623aec
 // 组件：Linux

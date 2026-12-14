@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::layoutDirection 的调用。
+// 功能：实现 displayFormat：转换、编码或序列化数据；调用 QDateTimeEdit::displayFormat、QWidget::layoutDirection、FUN_4186dff2，根据条件分支处理，返回处理结果。
 // 名称：displayFormat
 // 地址：0x418cf9a4
 // 组件：libQt5Widgets.so.5.3.2

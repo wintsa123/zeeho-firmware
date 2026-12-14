@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 CDDA_Set_PlaybackMode：设置、写入或发送数据；调用 spdiscplayer::DiscPlayer::CDDA_Set_PlaybackMode，操作全局量 LAB_000297f8，返回处理结果。
 // 名称：CDDA_Set_PlaybackMode
 // 地址：0x374be
 // 组件：libdiscplayer_service.so

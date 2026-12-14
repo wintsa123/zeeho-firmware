@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、CsrBtScStopBondTimer 的调用。
+// 功能：实现 CsrBtScPasskeyResLocalBondingS：处理相关业务逻辑；调用 CsrBtBdAddrEq、CsrBtScStopBondTimer、CsrBtCmScDmPinRequestNegRes、CsrBtScBondReqCancelHandlerAllowReset、CsrBtCmScDmPinRequestRes，操作全局量 LAB_001848f6，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScPasskeyResLocalBondingS
 // 地址：0x18488c
 // 组件：libGbtsTask.so

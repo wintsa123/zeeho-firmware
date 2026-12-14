@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __request_module、nla_parse 的调用。
+// 功能：解析并分发 nfnetlink 子系统消息：从 nlmsghdr 取 nfgenmsg 的 8 位子系统 id，查找或请求加载子系统，nla_parse 解析属性后按消息类型调用子系统回调（doit/dump 或 batch 回调），持锁执行并返回错误码。
 // 名称：nfnetlink_rcv_msg
 // 地址：0xc064abe4
 // 组件：Linux

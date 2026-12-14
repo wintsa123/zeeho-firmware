@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_init、OBJ_nid2sn 的调用。
+// 功能：实现 EVP_add_digest：设置、写入或发送数据；调用 OPENSSL_init、OBJ_nid2sn、OBJ_NAME_add、check_defer、OBJ_nid2ln，根据条件分支处理，返回处理结果。
 // 名称：EVP_add_digest
 // 地址：0x1d3168
 // 组件：libECSDK.so

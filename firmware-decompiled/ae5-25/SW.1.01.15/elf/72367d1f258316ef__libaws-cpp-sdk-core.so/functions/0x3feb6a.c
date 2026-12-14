@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以 const aws_host_address 参数在原始存储拷贝构造主机地址结构，用于解析结果 vector。
 // 名称：_S_construct<aws_host_address,aws_host_address_const&>
 // 地址：0x3feb6a
 // 组件：libaws-cpp-sdk-core.so

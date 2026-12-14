@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_uses_single_bucket、_M_deallocate_buckets 的调用。
+// 功能：释放 string→reference_wrapper<const SsoSession> 哈希表桶数组，内嵌单桶时跳过，否则归还桶指针存储。
 // 名称：_M_deallocate_buckets
 // 地址：0x3c716e
 // 组件：libaws-cpp-sdk-core.so

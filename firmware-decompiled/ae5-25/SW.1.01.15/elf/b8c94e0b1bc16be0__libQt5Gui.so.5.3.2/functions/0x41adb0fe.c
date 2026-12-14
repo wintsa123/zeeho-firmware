@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QPixmap::QPixmap 的调用。
+// 功能：实现 defaultPixmap：初始化全局对象并登记析构回调；调用 QPlatformDrag::defaultPixmap、DataMemoryBarrier、__cxa_guard_acquire、QPixmap::QPixmap、__cxa_guard_release，操作全局量 DAT_41bfa7c4、DAT_41bfa7c8，根据条件分支处理，返回处理结果。
 // 名称：defaultPixmap
 // 地址：0x41adb0fe
 // 组件：libQt5Gui.so.5.3.2

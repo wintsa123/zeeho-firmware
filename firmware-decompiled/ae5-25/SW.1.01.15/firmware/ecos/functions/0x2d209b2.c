@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d1adfc、FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1adfc、FUN_ram_02e6869e、FUN_ram_02d1adb8、FUN_ram_02d2b4d2、FUN_ram_02d2b4b2，使用字符串 "[drv_vin][%s:%d] ERROR Error. "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d209b2
 // 地址：0x2d209b2
 // 组件：eCos

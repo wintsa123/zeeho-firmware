@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、copy 的调用。
+// 功能：对 QMap<QString,QStringList> 做写时复制分离，重建节点树并释放旧数据。
 // 名称：detach
 // 地址：0x42098cc2
 // 组件：libinfomodule.so

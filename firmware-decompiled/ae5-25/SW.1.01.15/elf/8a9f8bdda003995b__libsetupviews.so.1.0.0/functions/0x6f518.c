@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SysLanguage::getLanguageCodec、QByteArray 的调用。
+// 功能：SetupSystemPage::changeLang：读取当前语言 codec，非空时调用 SysLanguage::exeLanguage 切换语言，取 setupSysLang 设置值、打印日志，并保存语言数据。
 // 名称：changeLang
 // 地址：0x6f518
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs、fputc 的调用。
+// 功能：实现 xmlLsOneNode：处理相关业务逻辑；调用 fputs、fputc、xmlLsCountNode、fprintf、xmlDebugDumpString，使用字符串 "NULL "，按多分支选择处理路径，读写参数对象字段。
 // 名称：xmlLsOneNode
 // 地址：0x57c86
 // 组件：libxml2.so.2.7.8

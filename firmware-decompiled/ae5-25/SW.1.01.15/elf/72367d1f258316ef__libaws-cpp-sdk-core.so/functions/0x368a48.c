@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateObject、cJSON_AS4CPP_CreateBool 的调用。
+// 功能：JsonValue::WithBool：向 JSON 对象以指定键写入布尔值，返回当前 JsonValue。（参数：char const*, bool）
 // 名称：WithBool
 // 地址：0x368a48
 // 组件：libaws-cpp-sdk-core.so

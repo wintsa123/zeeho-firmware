@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_country_chplan_map 的调用。
+// 功能：实现 proc_get_country_chplan_map：查询、读取或获取所需数据；调用 dump_country_chplan_map。
 // 名称：proc_get_country_chplan_map
 // 地址：0x8801a
 // 组件：8821cs.ko

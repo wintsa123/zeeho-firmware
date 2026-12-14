@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 xmlSchemaFreeWildcard：清理、释放相关资源或注销对象；调用 FUN_00076cc8、FUN_00075ba0，根据条件分支处理，读写参数对象字段。
 // 名称：xmlSchemaFreeWildcard
 // 地址：0x7e0d4
 // 组件：libxml2.so.2.7.8

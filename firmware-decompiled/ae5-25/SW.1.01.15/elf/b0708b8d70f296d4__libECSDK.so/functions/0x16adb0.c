@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、mDNS_DeregisterService_drt 的调用。
+// 功能：实现 mDNSCoreBeSleepProxyServer_internal：执行同步、等待或加解锁操作；调用 LogMsgWithLevel、mDNS_busy、mDNS_reentrancy、mDNS_DeregisterService_drt、mDNSPlatformUDPSocket，使用字符串 "%s: Locking Failure! mDNS_busy (%ld) != mDNS_…"，并访问全局量 LAB_0016ae26，根据条件分支处理。
 // 名称：mDNSCoreBeSleepProxyServer_internal
 // 地址：0x16adb0
 // 组件：libECSDK.so

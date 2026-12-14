@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 truncate_inode_pages_final、invalidate_inode_buffers 的调用。
+// 功能：块设备 inode 驱逐：截断并释放 inode 页缓存与缓冲区，clear_inode 后把该 inode 从 bdev 的 inode 链表摘除
 // 名称：bdev_evict_inode
 // 地址：0xc04b2bc4
 // 组件：Linux

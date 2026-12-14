@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、CARRY4 的调用。
+// 功能：构造并发送 TCP 纯 ACK：从入包解析序号、选项与时间戳，生成 ACK 段并通过 ip_send_unicast_reply 发出，构造失败时释放 skb。
 // 名称：tcp_v4_send_ack.constprop.0
 // 地址：0xc066c784
 // 组件：Linux

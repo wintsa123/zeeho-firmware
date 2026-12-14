@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_push、rb_next 的调用。
+// 功能：IP分片重组收尾：把rbtree中各片段skb串接成完整报文，更新skb长度/校验和标记，清理队列。
 // 名称：inet_frag_reasm_finish
 // 地址：0xc06817cc
 // 组件：Linux

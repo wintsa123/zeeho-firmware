@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的归还路径（irq_chip_pm_put），调用 __pm_runtime_idle。
+// 功能：释放 irq_chip 关联设备的运行时电源管理引用
 // 名称：irq_chip_pm_put
 // 地址：0xc044114c
 // 组件：Linux

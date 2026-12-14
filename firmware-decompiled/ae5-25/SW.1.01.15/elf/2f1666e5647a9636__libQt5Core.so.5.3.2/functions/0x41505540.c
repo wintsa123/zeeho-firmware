@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageAuthenticationCode、setKey 的调用。
+// 功能：实现 hash：处理相关业务逻辑；调用 QMessageAuthenticationCode::hash、QMessageAuthenticationCode、FUN_414d7bbc、setKey、addData，返回处理结果。
 // 名称：hash
 // 地址：0x41505540
 // 组件：libQt5Core.so.5.3.2

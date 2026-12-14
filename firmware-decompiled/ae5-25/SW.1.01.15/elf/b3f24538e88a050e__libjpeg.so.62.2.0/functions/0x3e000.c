@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 jpeg_open_backing_store：设置、写入或发送数据；使用常量 0x0003e008。
 // 名称：jpeg_open_backing_store
 // 地址：0x3e000
 // 组件：libjpeg.so.62.2.0

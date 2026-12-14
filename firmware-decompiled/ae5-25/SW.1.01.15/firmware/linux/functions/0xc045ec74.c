@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bpf_int_jit_compile 的调用。
+// 功能：为 BPF 程序选择运行引擎：设置默认解释器入口，调用 bpf_int_jit_compile 尝试 JIT，并校验程序数组内各程序的类型/attach 类型一致。
 // 名称：bpf_prog_select_runtime
 // 地址：0xc045ec74
 // 组件：Linux

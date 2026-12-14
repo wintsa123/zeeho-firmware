@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 __isoc99_sscanf、av_log、frames，使用字符串 "DivX%dBuild%d%c"，并访问全局量 LAB_00268cb2，根据条件分支处理。
 // 名称：FUN_00268bf8
 // 地址：0x268bf8
 // 组件：libavcodec.so.56.13.100

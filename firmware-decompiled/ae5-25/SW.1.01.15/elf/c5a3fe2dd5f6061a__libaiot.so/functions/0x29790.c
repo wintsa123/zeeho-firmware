@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 1。
+// 功能：实现 mbedtls_ssl_read_version：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x101、0x100。
 // 名称：mbedtls_ssl_read_version
 // 地址：0x29790
 // 组件：libaiot.so

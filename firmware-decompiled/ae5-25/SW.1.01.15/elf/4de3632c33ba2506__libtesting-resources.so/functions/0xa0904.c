@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::GetUnitTestImpl、std::__cxx11::string::c_str 的调用。
+// 功能：死亡测试内部失败出口：无内部运行标志时把消息写 stderr 并 abort，否则向 write_fd 写 'I'+消息后 _exit(1)。
 // 名称：FUN_000a0904
 // 地址：0xa0904
 // 组件：libtesting-resources.so

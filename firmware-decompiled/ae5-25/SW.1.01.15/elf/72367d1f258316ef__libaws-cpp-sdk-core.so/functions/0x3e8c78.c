@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_is_object、ApiAllocator 的调用。
+// 功能：向 JsonObject 添加新键值：若当前值不存在或不是对象则先用 ApiAllocator 创建空 JSON 对象，再移除同名旧键并插入给定 aws_json_value*。
 // 名称：WithNewKeyValue
 // 地址：0x3e8c78
 // 组件：libaws-cpp-sdk-core.so

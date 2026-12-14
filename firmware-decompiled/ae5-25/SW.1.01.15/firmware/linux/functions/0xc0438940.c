@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 resched_curr 的调用。
+// 功能：RT 调度类优先级变化回调：当任务仍可运行时调用 resched_curr 触发重新调度以体现新优先级。
 // 名称：prio_changed_rt
 // 地址：0xc0438940
 // 组件：Linux

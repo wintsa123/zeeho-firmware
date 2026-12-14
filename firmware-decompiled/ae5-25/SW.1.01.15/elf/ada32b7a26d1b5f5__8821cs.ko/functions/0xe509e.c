@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_fahm_check_rdy、printk 的调用。
+// 功能：实现 phydm_fahm_get_result：查询、读取或获取所需数据；调用 phydm_fahm_check_rdy、printk、phydm_fahm_racing_release、odm_get_bb_reg，使用字符串 "%s%sRTW: [PHYDM] Get FAHM report Fail "，并访问全局量 LAB_000e5142，根据条件分支处理。
 // 名称：phydm_fahm_get_result
 // 地址：0xe509e
 // 组件：8821cs.ko

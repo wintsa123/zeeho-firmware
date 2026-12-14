@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 3,159 · 未确认 437 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 1 · 剩余疑点 4
+正文 3,159 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 1 · 剩余疑点 4
 
 原件路径 `filesystems/spapp/lib/libsetupviews.so.1.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · setupSetFunc、setupGetFunc、getOffStr。以下功能依据静态注释推断。
+共享库 · getItemStr、ref&lt;int&gt;、getStringId。以下功能依据静态注释推断。
 
-- [0x6499c](functions/0x6499c.c) 直接返回常量 1。
-- [0x649a0](functions/0x649a0.c) 直接返回常量 1。
-- [0x649a4](functions/0x649a4.c) SetupOnoffItem：读取 OffStr。
+- [0x64988](functions/0x64988.c) SetupItem::getItemStr 默认实现：返回指向 QArrayData::shared\_null 的空 QString。
+- [0x64a78](functions/0x64a78.c) QBasicAtomicOps&lt;4&gt;::ref&lt;int&gt;：以独占加载/存储循环对 4 字节原子整数加 1，返回新值是否非零。
+- [0x64aa8](functions/0x64aa8.c) SetupItem::getStringId：返回字符串 ID（QString 共享数据指针）并递增其引用计数。
 
 ## 调用线索
 

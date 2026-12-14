@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、cpu_architecture 的调用。
+// 功能：显示 /proc/cpu/alignment 统计：输出 User/System/Skipped/Half/Word/Double/Multi/User faults 各项计数
 // 名称：alignment_proc_show
 // 地址：0xc04140a4
 // 组件：Linux

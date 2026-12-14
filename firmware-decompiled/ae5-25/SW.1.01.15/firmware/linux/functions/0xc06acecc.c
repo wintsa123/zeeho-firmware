@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp6_portaddr_hash、udp_lib_rehash 的调用。
+// 功能：UDPv6 socket 绑定变化后重新计算端口地址哈希并调用 udp_lib_rehash 迁移到新哈希链。
 // 名称：udp_v6_rehash
 // 地址：0xc06acecc
 // 组件：Linux

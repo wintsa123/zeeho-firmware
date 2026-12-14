@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_get_connection、avrcp_play 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avrcp_get_connection、FUN_00020ef8、avrcp_play、FUN_0002ab10、memset，使用字符串 "state"，并访问全局量 DAT_000c051c，根据条件分支处理。
 // 名称：FUN_0002aba4
 // 地址：0x2aba4
 // 组件：gocsdk

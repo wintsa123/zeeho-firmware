@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 geometry：处理相关业务逻辑；调用 QScreen::geometry，返回处理结果。
 // 名称：geometry
 // 地址：0x41aee450
 // 组件：libQt5Gui.so.5.3.2

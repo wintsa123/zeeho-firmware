@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aspectFromDisplayToQt、QMessageLogger::debug 的调用。
+// 功能：DisplayControlPrivate::aspectRatioMode()：调用底层虚函数（vtable+0xd0）读取宽高比模式，成功时经 aspectFromDisplayToQt 转换，失败打印日志返回 0。
 // 名称：aspectRatioMode
 // 地址：0x3b0e8
 // 组件：libapis.so.1.0.0

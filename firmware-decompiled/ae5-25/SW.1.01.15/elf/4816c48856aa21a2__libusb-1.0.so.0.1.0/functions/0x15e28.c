@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、libusb_ref_device 的调用。
+// 功能：实现 libusb_submit_transfer：设置、写入或发送数据；调用 FUN_00013230、pthread_mutex_lock、pthread_mutex_unlock、FUN_00018c60、__errno_location，使用字符串 "libusb_submit_transfer"，并访问全局量 LAB_00015fba，根据条件分支处理。
 // 名称：libusb_submit_transfer
 // 地址：0x15e28
 // 组件：libusb-1.0.so.0.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、printk 的调用。
+// 功能：切换 boost 开关：状态变化时更新 boost_enabled 并调用驱动的 boost_enable 回调，失败时回滚并打印错误。
 // 名称：cpufreq_boost_trigger_state
 // 地址：0xc05f28e0
 // 组件：Linux

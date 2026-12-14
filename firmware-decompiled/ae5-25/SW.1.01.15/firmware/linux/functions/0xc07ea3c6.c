@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的初始化路径（clk_debug_init），调用 debugfs_create_dir、debugfs_create_file、mutex_lock。
+// 功能：初始化时钟框架调试接口：在 debugfs 创建 clk 目录及 clk_summary、clk_dump、clk_orphan_summary、clk_orphan_dump 文件，随后持锁遍历时钟链表并调用 clk_debug_create_one 为每个时钟建立调试节点。
 // 名称：clk_debug_init
 // 地址：0xc07ea3c6
 // 组件：Linux

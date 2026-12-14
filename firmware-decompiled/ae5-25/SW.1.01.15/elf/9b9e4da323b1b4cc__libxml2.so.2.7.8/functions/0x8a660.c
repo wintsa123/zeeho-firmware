@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaInitTypes 的调用。
+// 功能：实现 xmlSchemaGetBuiltInType：查询、读取或获取所需数据；调用 xmlSchemaInitTypes，操作全局量 DAT_000d7b18、DAT_000d7b24，按多分支选择处理路径，返回处理结果。
 // 名称：xmlSchemaGetBuiltInType
 // 地址：0x8a660
 // 组件：libxml2.so.2.7.8

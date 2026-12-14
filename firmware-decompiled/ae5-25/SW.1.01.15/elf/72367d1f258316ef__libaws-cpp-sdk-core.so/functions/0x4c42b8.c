@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：预共享密钥（PSK）管理：设置 PSK 使用的 HMAC 算法；先检查 param_1、param_2 是否为空；失败返回 -1。
 // 名称：s2n_psk_set_hmac
 // 地址：0x4c42b8
 // 组件：libaws-cpp-sdk-core.so

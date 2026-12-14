@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QFileSystemModel::myComputer。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4191fc6c，使用字符串 "Computer"，返回处理结果。
 // 名称：FUN_4191fd94
 // 地址：0x4191fd94
 // 组件：libQt5Widgets.so.5.3.2

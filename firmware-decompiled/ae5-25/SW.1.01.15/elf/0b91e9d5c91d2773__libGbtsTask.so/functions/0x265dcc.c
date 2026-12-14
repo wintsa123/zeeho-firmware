@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar3 与掩码 0xc000 按位与的结果是否为零。
+// 功能：实现 sm_af_access_encrypt：转换、编码或序列化数据；调用 FUN_00264c98、FUN_00264d38、FUN_00264bc4、__stack_chk_fail，操作全局量 DAT_0047f392、LAB_00265dfc，根据条件分支处理，读写参数对象字段。
 // 名称：sm_af_access_encrypt
 // 地址：0x265dcc
 // 组件：libGbtsTask.so

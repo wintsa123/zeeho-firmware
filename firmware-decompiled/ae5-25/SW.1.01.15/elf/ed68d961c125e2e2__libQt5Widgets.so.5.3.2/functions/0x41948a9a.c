@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 write：设置、写入或发送数据；调用 QListWidgetItem::write，包含循环遍历，返回处理结果。
 // 名称：write
 // 地址：0x41948a9a
 // 组件：libQt5Widgets.so.5.3.2

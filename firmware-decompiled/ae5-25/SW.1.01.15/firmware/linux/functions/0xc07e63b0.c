@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_memory_core_early 的调用。
+// 功能：在指定 NUMA 节点分配启动内存（无 panic）：调用 __alloc_memory_core_early 并传入目标节点与对齐/上限参数。
 // 名称：___alloc_bootmem_node_nopanic
 // 地址：0xc07e63b0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：返回指定 ethtool 字符串/统计集合的数量：测试类固定 48/2/3，PHY 统计走 phy_get_sset_count，其他调用驱动 get_sset_count。
 // 名称：__ethtool_get_sset_count
 // 地址：0xc062bb38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_time_s、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 get_time_s、FUN_0001e62c、get_log_level、FUN_00087bc0、__android_log_print，使用字符串 "%s %ld B/s len:%d"，并访问全局量 DAT_000c0888，根据条件分支处理。
 // 名称：FUN_00038c5c
 // 地址：0x38c5c
 // 组件：gocsdk

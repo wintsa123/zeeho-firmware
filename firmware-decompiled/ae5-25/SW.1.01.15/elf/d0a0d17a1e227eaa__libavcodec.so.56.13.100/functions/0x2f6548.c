@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x20 处的操作。
+// 功能：实现 av_resample_compensate：处理相关业务逻辑；调用 FUN_003e8544，读写参数对象字段。
 // 名称：av_resample_compensate
 // 地址：0x2f6548
 // 组件：libavcodec.so.56.13.100

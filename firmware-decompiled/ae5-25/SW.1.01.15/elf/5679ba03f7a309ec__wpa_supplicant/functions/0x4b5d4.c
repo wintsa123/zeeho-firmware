@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0x98 处的操作。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_0004b308、FUN_000257a0、FUN_00055594、FUN_000204c8，使用字符串 "P2P: Do not consider the scan results after s…"，并访问全局量 LAB_0004893c_1，根据条件分支处理。
 // 名称：FUN_0004b5d4
 // 地址：0x4b5d4
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDebug::maybeSpace、count 的调用。
+// 功能：QDebug 流式输出 QList<QString>：按 "(a, b, …)" 形式遍历列表并以逗号空格分隔。
 // 名称：operator<<
 // 地址：0x41f986f4
 // 组件：libappframework.so.1.0.0

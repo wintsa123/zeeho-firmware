@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_shfree、direct_free 的调用。
+// 功能：实现 fusion_hash_destroy：清理、释放相关资源或注销对象；调用 FUN_000160d8、fusion_shfree、direct_free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：fusion_hash_destroy
 // 地址：0x16250
 // 组件：libfusion-1.6.so.0.3.0

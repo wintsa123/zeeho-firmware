@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_symlink_alias），调用 yaffs_check_obj_details_loaded、yaffs_clone_str。
+// 功能：获取符号链接别名并复制：若为硬链接取等价对象并加载详情，符号链接则 yaffs_clone_str 复制别名，否则返回空串副本。
 // 名称：yaffs_get_symlink_alias
 // 地址：0xc04f4d24
 // 组件：Linux

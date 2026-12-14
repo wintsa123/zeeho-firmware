@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_iget、ilookup 的调用。
+// 功能：NFS 获取 FAT inode：根据文件句柄中的目录项位置读取目录块，fat_iget 命中或 fat_build_inode 构建，失败打印错误。
 // 名称：__fat_nfs_get_inode
 // 地址：0xc04dbdfc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_fragment、mutex_lock 的调用。
+// 功能：注册 config_group：new_fragment、link_group 挂接项与子组，写锁下 create_default_group 并 configfs_dir_set_ready 标记就绪，失败回滚。
 // 名称：configfs_register_group
 // 地址：0xc04d0e00
 // 组件：Linux

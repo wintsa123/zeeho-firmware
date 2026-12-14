@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、snprintf 的调用。
+// 功能：实现 getExePath[abi:cxx11]：查询、读取或获取所需数据；调用 CarbitECSDK::Util::getExePath_abi_cxx11_、getpid、snprintf、readlink、strlen，使用字符串 "/proc/%d/exe"，并访问全局量 LAB_00144430，根据条件分支处理。
 // 名称：getExePath[abi:cxx11]
 // 地址：0x1443a8
 // 组件：libECSDK.so

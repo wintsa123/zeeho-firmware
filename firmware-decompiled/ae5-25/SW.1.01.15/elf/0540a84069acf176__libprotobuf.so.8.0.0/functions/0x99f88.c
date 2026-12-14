@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Consume、std::__cxx11::string::compare 的调用。
+// 功能：实现 ParseUninterpretedBlock：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseUninterpretedBlock、Consume、std::__cxx11::string::compare、io::Tokenizer::Next、std::__cxx11::string::_M_mutate，使用字符串 "Unexpected end of stream while parsing aggreg…"，根据条件分支处理…
 // 名称：ParseUninterpretedBlock
 // 地址：0x99f88
 // 组件：libprotobuf.so.8.0.0

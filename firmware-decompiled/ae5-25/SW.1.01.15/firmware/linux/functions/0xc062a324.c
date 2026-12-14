@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、dql_init 的调用。
+// 功能：为设备创建 ingress 队列：从 slab 缓存分配队列表项并初始化 DQL 调度参数，挂到该网络设备的 ingress_queue。
 // 名称：dev_ingress_queue_create
 // 地址：0xc062a324
 // 组件：Linux

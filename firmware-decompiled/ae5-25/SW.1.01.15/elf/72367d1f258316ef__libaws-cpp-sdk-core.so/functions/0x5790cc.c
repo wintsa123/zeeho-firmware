@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、__aeabi_uidiv 的调用。
+// 功能：计算优先队列容器数组列表可容纳元素数：断言 item_size 非零且列表合法，返回 current_size/item_size
 // 名称：FUN_005790cc
 // 地址：0x5790cc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMenu::actionEvent、QWidget::setFixedSize 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMenu::actionEvent、QWidget::setFixedSize，读写参数对象字段。
 // 名称：FUN_418ed034
 // 地址：0x418ed034
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、QListData::append 的调用。
+// 功能：实现 tabifiedDockWidgets：处理相关业务逻辑；调用 QMainWindow::tabifiedDockWidgets、FUN_418d7216、QMetaObject::cast、QListData::append、FUN_418e490e，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：tabifiedDockWidgets
 // 地址：0x418e45d8
 // 组件：libQt5Widgets.so.5.3.2

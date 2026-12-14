@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：在已分配的红黑树节点上以长度 18 的字符串字面量（char const[&][18]）构造 std::string→std::pair<std::string const, Aws::Client::AWSError<Aws::Client::CoreErrors> > 值对，失败时由调用方回收节点。
 // 名称：_M_construct_node<char_const(&)[18],Aws::Client::AWSError<Aws::Client::CoreErrors>>
 // 地址：0x3cc8e0
 // 组件：libaws-cpp-sdk-core.so

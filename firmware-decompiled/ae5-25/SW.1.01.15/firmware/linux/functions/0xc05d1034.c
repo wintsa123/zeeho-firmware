@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：将配置的 OS 描述符项链接到复合设备：持锁校验该 config_item 在 gadget 的配置链表中且 os_desc 槽位为空，成功则记录指针，已被占用返回 -EBUSY。
 // 名称：os_desc_link
 // 地址：0xc05d1034
 // 组件：Linux

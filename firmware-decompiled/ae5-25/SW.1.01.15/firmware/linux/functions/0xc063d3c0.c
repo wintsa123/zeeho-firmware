@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gro_find_complete_by_type 的调用。
+// 功能：以太网 GRO 完成处理：取以太网头协议号，调用 gro_find_complete_by_type 找到对应协议完成回调并以偏移 14 调用，更新 mac_len/network_header；无回调返回 -ENOSYS。
 // 名称：eth_gro_complete
 // 地址：0xc063d3c0
 // 组件：Linux

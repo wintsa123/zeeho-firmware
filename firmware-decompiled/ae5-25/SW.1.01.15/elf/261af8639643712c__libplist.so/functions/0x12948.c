@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、plist_array_get_size 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CARRY4、plist_array_get_size、plist_new_uint、plist_array_append_item、plist_array_set_item，操作全局量 LAB_00012998、LAB_000129a8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00012948
 // 地址：0x12948
 // 组件：libplist.so

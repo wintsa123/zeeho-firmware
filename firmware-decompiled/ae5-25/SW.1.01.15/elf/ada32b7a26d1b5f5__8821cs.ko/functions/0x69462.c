@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、__do_div64 的调用。
+// 功能：实现 rtw_modular64：处理相关业务逻辑；调用 __aeabi_uidivmod、__do_div64，根据条件分支处理，返回处理结果。
 // 名称：rtw_modular64
 // 地址：0x69462
 // 组件：8821cs.ko

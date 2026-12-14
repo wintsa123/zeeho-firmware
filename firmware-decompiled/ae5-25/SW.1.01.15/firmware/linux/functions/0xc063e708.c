@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x100 写入 param_2 偏移 4 处的操作。
+// 功能：从 qdisc 类散列表移除类节点：通过节点的 pprev/next 指针摘链并修正后继的 pprev，清空节点链接并把散列表元素计数减一。
 // 名称：qdisc_class_hash_remove
 // 地址：0xc063e708
 // 组件：Linux

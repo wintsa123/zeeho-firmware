@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：读取符号链接目标：确认 inode 类型为符号链接后调用 inode->i_op->get_link 获取链接内容，类型不符返回 -EINVAL(0xffffffea)。
 // 名称：vfs_get_link
 // 地址：0xc049866c
 // 组件：Linux

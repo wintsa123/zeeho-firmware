@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar2 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02d6cba2、FUN_ram_02e6869e、FUN_ram_02d63a4c、FUN_ram_02d63c1c、FUN_ram_02d63b80，使用字符串 "pVRNav get NAV handle fail!! "，并访问全局量 LAB_ram_02d71f84，根据条件分支处理。
 // 名称：FUN_ram_02d71898
 // 地址：0x2d71898
 // 组件：eCos

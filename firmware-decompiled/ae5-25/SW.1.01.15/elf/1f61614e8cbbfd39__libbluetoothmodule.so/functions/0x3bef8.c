@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：读取本机蓝牙 MAC 地址，成功返回 0 并打印 6 字节地址，失败或入参为空返回 1。
 // 名称：BTIMPL_GetLocalAddr
 // 地址：0x3bef8
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_pop_free、OPENSSL_sk_free 的调用。
+// 功能：实现 SRP_VBASE_free：清理、释放相关资源或注销对象；调用 OPENSSL_sk_pop_free、OPENSSL_sk_free、CRYPTO_free，根据条件分支处理。
 // 名称：SRP_VBASE_free
 // 地址：0x14dc4c
 // 组件：libcrypto.so.1.1

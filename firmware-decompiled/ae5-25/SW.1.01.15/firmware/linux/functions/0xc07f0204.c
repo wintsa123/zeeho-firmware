@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、remove_proc_entry 的调用。
+// 功能：在网络命名空间的 /proc/net 下创建 sockstat、netstat 及额外统计文件，失败时回滚已创建的 proc 节点。
 // 名称：ip_proc_init_net
 // 地址：0xc07f0204
 // 组件：Linux

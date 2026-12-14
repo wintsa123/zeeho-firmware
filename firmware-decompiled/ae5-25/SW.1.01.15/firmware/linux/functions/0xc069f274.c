@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec、rtnl_trylock 的调用。
+// 功能：处理 ignore_routes_with_linkdown sysctl 写入：更新 devconf 字段，变化时发送 netconf 通知并在 RTNL 锁下同步相关设备状态。
 // 名称：addrconf_sysctl_ignore_routes_with_linkdown
 // 地址：0xc069f274
 // 组件：Linux

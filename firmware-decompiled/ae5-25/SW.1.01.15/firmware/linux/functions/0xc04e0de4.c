@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的入队路径（fuse_queue_forget），调用 __wake_up_locked、kill_fasync。
+// 功能：将 FORGET 报文挂入连接 forget 队列，唤醒等待的守护进程并发送 SIGIO；连接已中止时直接释放节点。
 // 名称：fuse_queue_forget
 // 地址：0xc04e0de4
 // 组件：Linux

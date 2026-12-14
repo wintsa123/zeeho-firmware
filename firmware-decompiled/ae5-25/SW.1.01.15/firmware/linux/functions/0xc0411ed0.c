@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、gen_pool_alloc 的调用。
+// 功能：一致性 DMA 池分配：从 gen_pool 分配内存并把物理地址转换为 page 指针返回
 // 名称：pool_allocator_alloc
 // 地址：0xc0411ed0
 // 组件：Linux

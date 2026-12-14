@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList、FirstBaseWidget::SetStateData 的调用。
+// 功能：语言列表 IPC 更新槽：按 setItem1 数据中的语言索引刷新各行选中状态并更新选中行。
 // 名称：slot_setItem1_updata
 // 地址：0x1414b4
 // 组件：libdashclustoractivity.so

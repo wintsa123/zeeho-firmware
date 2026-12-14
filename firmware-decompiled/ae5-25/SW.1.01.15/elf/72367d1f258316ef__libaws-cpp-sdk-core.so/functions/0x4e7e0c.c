@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 1.3 密钥与导出器：从 PSK 或零值提取 TLS 1.3 早期密钥；先检查 param_1 是否为空；主要调用 FUN_004e6c04、FUN_004f7a94、FUN_004e6f94、FUN_004fbab4；返回计算结果或状态码。
 // 名称：FUN_004e7e0c
 // 地址：0x4e7e0c
 // 组件：libaws-cpp-sdk-core.so

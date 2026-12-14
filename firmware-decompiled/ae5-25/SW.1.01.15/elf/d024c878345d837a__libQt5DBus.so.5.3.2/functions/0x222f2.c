@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QDBusError::QDBusError 的调用。
+// 功能：实现 call：处理相关业务逻辑；调用 QDBusConnection::call、QString::fromLatin1_helper、QDBusError::QDBusError、FUN_00022f08、QDBusError::name，使用字符串 "Not connected to D-Bus server"，根据条件分支处理，读写参数对象字段。
 // 名称：call
 // 地址：0x222f2
 // 组件：libQt5DBus.so.5.3.2

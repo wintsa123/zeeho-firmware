@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda 的调用。
+// 功能：FlushSection 内部的比较 lambda：当被比较的 C 字符串非空且与捕获的字符串相等时返回真。
 // 名称：operator()
 // 地址：0x3a9520
 // 组件：libaws-cpp-sdk-core.so

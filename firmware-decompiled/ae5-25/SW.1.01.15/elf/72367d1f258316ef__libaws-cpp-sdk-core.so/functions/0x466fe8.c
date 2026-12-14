@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：增加重试策略对象引用计数
 // 名称：aws_retry_strategy_acquire
 // 地址：0x466fe8
 // 组件：libaws-cpp-sdk-core.so

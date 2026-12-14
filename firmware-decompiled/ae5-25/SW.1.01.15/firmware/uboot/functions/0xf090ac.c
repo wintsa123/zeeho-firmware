@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coproc_movefrom_Control、coproc_moveto_Control 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coproc_movefrom_Control、FUN_00f09064、coproc_moveto_Control。
 // 名称：FUN_00f090ac
 // 地址：0xf090ac
 // 组件：U-Boot

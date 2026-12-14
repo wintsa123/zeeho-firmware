@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_mutate、std::__cxx11::string::reserve 的调用。
+// 功能：实现 FieldConstantName[abi:cxx11]：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::FieldConstantName_abi_cxx11_、std::__cxx11::string::_M_mutate、std::__cxx11::string::reserve、std::__cxx11::string::_M_append、operator_delete，使用字符串 "basic_string::append"，并访问全局量 LAB_0…
 // 名称：FieldConstantName[abi:cxx11]
 // 地址：0x47230
 // 组件：libprotoc.so.8.0.0

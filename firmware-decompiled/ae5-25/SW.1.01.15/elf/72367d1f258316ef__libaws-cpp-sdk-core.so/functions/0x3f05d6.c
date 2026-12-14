@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 provider 指针区间异常安全搬入未初始化存储，使用 move_if_noexcept 并返回尾指针。
 // 名称：__uninitialized_move_if_noexcept_a<aws_credentials_provider**,aws_credentials_provider**,Aws::Crt::StlAllocator<aws_credentials_provider*>>
 // 地址：0x3f05d6
 // 组件：libaws-cpp-sdk-core.so

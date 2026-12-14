@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_get0_content、BIO_s_null 的调用。
+// 功能：实现 cms_content_bio：处理相关业务逻辑；调用 CMS_get0_content、BIO_s_null、BIO_new_mem_buf、BIO_s_mem、BIO_new，根据条件分支处理。
 // 名称：cms_content_bio
 // 地址：0x2263c4
 // 组件：libECSDK.so

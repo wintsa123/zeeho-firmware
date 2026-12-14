@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、rtw_chset_search_ch 的调用。
+// 功能：实现 rtw_select_and_join_from_scanned_queue：查询、读取或获取所需数据；调用 rtw_end_of_queue_search、rtw_chset_search_ch、_rtw_memcmp、rtw_is_desired_network、_rtw_get_passing_time_ms，使用字符串 "%s%sRTW: [by_bssid:%u][assoc_ssid:%s][to_roam…"，并访问全局量 LAB_00028b2e，根据条件分支处理。
 // 名称：rtw_select_and_join_from_scanned_queue
 // 地址：0x28ae8
 // 组件：8733bs.ko

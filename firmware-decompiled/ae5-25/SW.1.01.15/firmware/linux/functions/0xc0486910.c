@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：把页加入 swap cache：按 entry 选 swapper_space，radix-tree 插入 page->index；若同 index 页已存在则返回 -EEXIST 并回滚，否则设置 PageSwapCache/PageSwapBacked，更新 address_space nrpages 与 swapcache 统计。
 // 名称：__add_to_swap_cache
 // 地址：0xc0486910
 // 组件：Linux

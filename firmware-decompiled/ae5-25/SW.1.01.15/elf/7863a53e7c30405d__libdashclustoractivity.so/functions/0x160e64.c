@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Upgrade slot_transferDataProgress 中可见请求重绘。
+// 功能：数据传输进度槽：界面可见时调用 transferProgress 更新进度并刷新界面。
 // 名称：slot_transferDataProgress
 // 地址：0x160e64
 // 组件：libdashclustoractivity.so

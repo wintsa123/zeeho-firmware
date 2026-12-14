@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ServiceManager::self、QMessageLogger::debug 的调用。
+// 功能：EasyConnectPlugin::initial：查询/启动 ecserver 服务，再惰性创建并托管 this+0x10 的 EasyConnectModule，返回是否创建成功。
 // 名称：initial
 // 地址：0x267f0
 // 组件：libeasyconnectmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFreeEnumeration、xmlHashLookup3 的调用。
+// 功能：实现 xmlAddAttributeDecl：设置、写入或发送数据；调用 xmlFreeEnumeration、FUN_0005544c、FUN_00056280、FUN_000554e8、xmlHashLookup3，使用字符串 "Internal: ATTRIBUTE struct corrupted invalid …"，并访问全局量 LAB_00057bf6，根据条件分支处理。
 // 名称：xmlAddAttributeDecl
 // 地址：0x5795c
 // 组件：libxml2.so.2.9.4

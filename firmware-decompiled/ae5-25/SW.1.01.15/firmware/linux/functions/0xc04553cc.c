@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kallsyms_expand_symbol_constprop_0、strcmp 的调用。
+// 功能：线性扫描内核压缩 kallsyms 表并按名称匹配，命中返回内核地址；未命中再查询模块 kallsyms。
 // 名称：kallsyms_lookup_name
 // 地址：0xc04553cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort、av_realloc_f 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 abort、av_realloc_f、memset、av_log，使用字符串 "incorrect codes "，并访问全局量 LAB_0009f4c8，根据条件分支处理。
 // 名称：FUN_0009f354
 // 地址：0x9f354
 // 组件：libavcodec.so.56.13.100

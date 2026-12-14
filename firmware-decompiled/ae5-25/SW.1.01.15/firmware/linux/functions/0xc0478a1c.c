@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rb_erase_color 的调用。
+// 功能：从 anon_vma 区间树删除 anon_vma_chain 节点：红黑树删除重平衡并重算子树的 rb_subtree_last。
 // 名称：anon_vma_interval_tree_remove
 // 地址：0xc0478a1c
 // 组件：Linux

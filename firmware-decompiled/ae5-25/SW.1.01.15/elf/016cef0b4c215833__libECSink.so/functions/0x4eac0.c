@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 configSEParam：处理相关业务逻辑；调用 ECIntegration::configSEParam，返回处理结果。
 // 名称：configSEParam
 // 地址：0x4eac0
 // 组件：libECSink.so

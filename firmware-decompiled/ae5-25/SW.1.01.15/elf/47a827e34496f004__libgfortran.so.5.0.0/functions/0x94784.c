@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0009792c、FUN_0009d3e8。
+// 功能：实现 _gfortran_st_wait_async：执行同步、等待或加解锁操作；调用 FUN_0009792c、FUN_0009d3e8、FUN_00097cbc、FUN_0009d2b8，根据条件分支处理。
 // 名称：_gfortran_st_wait_async
 // 地址：0x94784
 // 组件：libgfortran.so.5.0.0

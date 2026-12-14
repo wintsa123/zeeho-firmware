@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：_Rb_tree<int,string>::_M_construct_node(piecewise)：在已分配节点值区构造存放 int 键与 string 值的 pair。
 // 名称：_M_construct_node<std::piecewise_construct_t_const&,std::tuple<int_const&>,std::tuple<>>
 // 地址：0x349754
 // 组件：libaws-cpp-sdk-core.so

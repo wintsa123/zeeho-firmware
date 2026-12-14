@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModel::beginRemoveColumns 的调用。
+// 功能：实现 beginRemoveColumns：清理、释放相关资源或注销对象；调用 QSqlQueryModel::beginRemoveColumns、QAbstractItemModel::beginRemoveColumns，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：beginRemoveColumns
 // 地址：0x253e0
 // 组件：libQt5Sql.so.5.3.2

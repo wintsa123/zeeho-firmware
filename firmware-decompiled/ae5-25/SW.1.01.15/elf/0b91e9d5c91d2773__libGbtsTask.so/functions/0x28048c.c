@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_is_timer_running、rfc_timer_cancel 的调用。
+// 功能：实现 rfc_af_msc_complete：处理相关业务逻辑；调用 rfc_is_timer_running、rfc_timer_cancel、FUN_0027f2f8、CsrPmemFree、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_af_msc_complete
 // 地址：0x28048c
 // 组件：libGbtsTask.so

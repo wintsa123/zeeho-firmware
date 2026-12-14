@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextBlock::blockFormat、QTextFormat::intProperty 的调用。
+// 功能：实现 itemText：处理相关业务逻辑；调用 QTextList::itemText、FUN_41b4552e、QTextBlock::blockFormat、FUN_41b2c71e、QTextFormat::intProperty，使用字符串 "iiivixxxlxcccdcmmmm"，并访问全局量 LAB_41b4535e，根据条件分支处理。
 // 名称：itemText
 // 地址：0x41b45232
 // 组件：libQt5Gui.so.5.3.2

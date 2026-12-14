@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、memcpy 的调用。
+// 功能：实现 gatt_command_callback_cmd：处理相关业务逻辑；调用 strchr、memcpy、strtol、gatt_command_callback_register、gatt_command_callback_connected，按多分支选择处理路径，返回处理结果。
 // 名称：gatt_command_callback_cmd
 // 地址：0x293b4
 // 组件：libbt-ipc.so

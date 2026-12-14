@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::weakref_type::decWeak、RefBase 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、android::RefBase::weakref_type::decWeak、FUN_00018bd8、android::RefBase::~RefBase，操作全局量 PTR_LAB_00019312_1_00040f64、PTR_LAB_00018d64_1_00040f90，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00018d5c
 // 地址：0x18d5c
 // 组件：device_server

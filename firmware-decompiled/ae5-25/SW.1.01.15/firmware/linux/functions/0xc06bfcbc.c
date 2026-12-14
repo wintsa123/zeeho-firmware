@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_ehashfn、reuseport_select_sock 的调用。
+// 功能：查找IPv6 TCP监听套接字：按本地地址端口哈希遍历，比较地址与设备并支持reuseport组选择。
 // 名称：inet6_lookup_listener
 // 地址：0xc06bfcbc
 // 组件：Linux

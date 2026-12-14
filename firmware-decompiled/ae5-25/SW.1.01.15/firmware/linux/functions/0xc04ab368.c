@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、inode_io_list_move_locked 的调用。
+// 功能：从一个 super_block 的写回队列批量写回 inode：初始化 writeback_control（older_than_this、sync_mode 等），遍历 sb->s_wb 链表：跳过属于其他 sb 的项并 redirty_tail；对每项设置 I_SYNC 位，按配额计算 nr_to_write 后调用 __writeback_single_inode；累计写回 inode 数与字节数；必要时 blk_flush_plug_list 刷 plug 并 _cond_resched；根据脏标志结果将 inode 重脏、移入 io 链表或清理；最后清 I_SYNC、inode_add_lru、wake_up_bit(bit7)；满足数量/时间条件时提前返回。
 // 名称：writeback_sb_inodes
 // 地址：0xc04ab368
 // 组件：Linux

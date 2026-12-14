@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_ref_device、realloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 libusb_ref_device、FUN_00013230、realloc、libusb_unref_device、free，使用字符串 "discovered_devs_append"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00013484
 // 地址：0x13484
 // 组件：libusb-1.0.so.0.1.0

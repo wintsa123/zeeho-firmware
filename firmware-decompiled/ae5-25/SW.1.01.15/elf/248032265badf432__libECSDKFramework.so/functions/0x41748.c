@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement 的调用。
+// 功能：查找 ECAudioType 到 unsigned int 映射的唯一插入位置。
 // 名称：_M_get_insert_unique_pos
 // 地址：0x41748
 // 组件：libECSDKFramework.so

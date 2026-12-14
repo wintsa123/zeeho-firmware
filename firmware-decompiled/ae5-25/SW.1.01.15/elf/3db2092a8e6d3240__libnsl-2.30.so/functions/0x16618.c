@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、strlen 的调用。
+// 功能：实现 nis_lookup：查询、读取或获取所需数据；调用 calloc、strlen、nis_getnames、__prepare_niscall、nis_freenames，使用字符串 "zotypes"，并访问全局量 DAT_0001b014，根据条件分支处理。
 // 名称：nis_lookup
 // 地址：0x16618
 // 组件：libnsl-2.30.so

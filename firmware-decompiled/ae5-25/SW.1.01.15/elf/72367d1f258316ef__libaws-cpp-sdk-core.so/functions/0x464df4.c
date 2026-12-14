@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、accept 的调用。
+// 功能：解析主机名生成 sockaddr 并用于绑定或连接
 // 名称：FUN_00464df4
 // 地址：0x464df4
 // 组件：libaws-cpp-sdk-core.so

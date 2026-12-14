@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memparse 的调用。
+// 功能：解析 initrd= 启动参数(early_initrd)：用 memparse 解析 initrd 起始地址，若其后以逗号分隔则继续 memparse 解析 initrd 大小；参数解析完成返回0。
 // 名称：early_initrd
 // 地址：0xc07e046a
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：取 unique_ptr<string> 内部 tuple 第 0 项，返回 string 裸指针成员地址（另一内联副本）。
 // 名称：__get_helper<0u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>
 // 地址：0x9eeb4
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 has_ns_capability、has_ns_capability_noaudit 的调用。
+// 功能：按 ptrace 模式检查当前进程 capability：区分审计模式调用 has_ns_capability 或 noaudit，检查 CAP_SYS_PTRACE。
 // 名称：ptrace_has_cap
 // 地址：0xc0423c90
 // 组件：Linux

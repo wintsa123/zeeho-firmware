@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：返回 Aws::Crt::basic_string_view<char >→std::vector<Aws::Crt::basic_string_view<char >, Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char > > > 的节点分配器（将 value 分配器 rebind 到 _Hash_node<pair<Aws::Crt::basic_string_view<char > const, std::vector<Aws::Crt::basic_string_view<char >, Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char > > >>, false> 后的副本）。
 // 名称：_M_node_allocator
 // 地址：0x3d9f34
 // 组件：libaws-cpp-sdk-core.so

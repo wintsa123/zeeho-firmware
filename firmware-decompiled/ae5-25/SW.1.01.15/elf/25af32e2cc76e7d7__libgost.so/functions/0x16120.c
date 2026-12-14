@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、EC_KEY_get0_group 的调用。
+// 功能：实现 gost2001_do_verify：检查条件或比较数据并返回判断结果；调用 BN_CTX_new、EC_KEY_get0_group、ERR_GOST_error、BN_CTX_start、BN_CTX_get，使用字符串 "gost2001.c"，并访问全局量 LAB_00016170，根据条件分支处理。
 // 名称：gost2001_do_verify
 // 地址：0x16120
 // 组件：libgost.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_420216b8、FUN_4202c04c。
+// 功能：实现 dbus_message_iter_close_container：输出日志或调试信息；调用 FUN_420216b8、FUN_4202c04c、_dbus_message_iter_append_check、FUN_4201ff58、FUN_4202177c，使用字符串 "dbus_message_iter_close_container"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_message_iter_close_container
 // 地址：0x420231fc
 // 组件：libdbus-1.so.3.8.12

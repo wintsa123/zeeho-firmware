@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_ipc_dointvec_minmax、shm_destroy_orphaned 的调用。
+// 功能：处理 /proc/sys/kernel/shm_rmid_forced：用 proc_dointvec_minmax 校验写入，值发生切换时调用 shm_destroy_orphaned 回收已删除且无人使用的段。
 // 名称：proc_ipc_dointvec_minmax_orphans
 // 地址：0xc04ff0ec
 // 组件：Linux

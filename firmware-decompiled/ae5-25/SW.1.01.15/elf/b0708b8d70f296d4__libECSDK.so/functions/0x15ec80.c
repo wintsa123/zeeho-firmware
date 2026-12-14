@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、mDNS_Lock_ 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 block、LogMsgWithLevel、FUN_001584fc、mDNS_Lock_、GetRRDisplayString_rdb，使用字符串 "Ignoring"，并访问全局量 LAB_0015ee7a，根据条件分支处理。
 // 名称：FUN_0015ec80
 // 地址：0x15ec80
 // 组件：libECSDK.so

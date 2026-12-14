@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、std::__throw_bad_alloc 的调用。
+// 功能：OurReader 版 deque<ErrorInfo>::_M_push_back_aux：在满块时扩展错误队列的新节点并构造拷贝传入的 ErrorInfo，异常路径释放已分配资源。
 // 名称：_M_push_back_aux<Json::OurReader::ErrorInfo_const&>
 // 地址：0x723d8
 // 组件：libECSDKFramework.so

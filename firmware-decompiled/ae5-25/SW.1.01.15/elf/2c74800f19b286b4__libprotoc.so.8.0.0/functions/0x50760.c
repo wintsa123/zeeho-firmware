@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、GenerateInterface 的调用。
+// 功能：实现 GenerateDeclarations：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::ServiceGenerator::GenerateDeclarations、google::protobuf::io::Printer::Print、GenerateInterface、google::protobuf::io::Printer::Indent、GenerateMethodSignatures，返回处理结果。
 // 名称：GenerateDeclarations
 // 地址：0x50760
 // 组件：libprotoc.so.8.0.0

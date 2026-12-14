@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedFixedToFloat 的调用。
+// 功能：实现 horizontalAdvance：处理相关业务逻辑；调用 QTextLine::horizontalAdvance、FUN_41b22946、VectorSignedFixedToFloat，返回处理结果。
 // 名称：horizontalAdvance
 // 地址：0x41b1f19a
 // 组件：libQt5Gui.so.5.3.2

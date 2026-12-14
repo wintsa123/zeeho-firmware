@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_free 的调用。
+// 功能：实现 X509_LOOKUP_meth_free：查询、读取或获取所需数据；调用 CRYPTO_free，根据条件分支处理。
 // 名称：X509_LOOKUP_meth_free
 // 地址：0x15c094
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、DataMemoryBarrier 的调用。
+// 功能：实现 GOMP_parallel_end：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_00025010、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 DAT_000421e0，根据条件分支处理，包含循环遍历。
 // 名称：GOMP_parallel_end
 // 地址：0x1e610
 // 组件：libgomp.so.1.0.0

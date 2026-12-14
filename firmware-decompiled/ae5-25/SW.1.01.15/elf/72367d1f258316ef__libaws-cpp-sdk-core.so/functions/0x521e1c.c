@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nAEADAAD 初始化；入参 param_1、param_2、param_3、param_4、param_5，并写入 p1+0xac 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00521e1c
 // 地址：0x521e1c
 // 组件：libaws-cpp-sdk-core.so

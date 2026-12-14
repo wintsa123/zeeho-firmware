@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_get_session_token 的调用。
+// 功能：获取凭证的 Session Token：调用 aws_credentials_get_session_token 返回临时会话令牌游标。
 // 名称：GetSessionToken
 // 地址：0x3ed182
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsSuccess、GetError 的调用。
+// 功能：收集一次请求尝试的 CSM 数据：组装 ApiCall、Service、请求头与结果状态、指标和异常后记录/上报
 // 名称：CollectAndSendAttemptData
 // 地址：0x3362ac
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::current_test_suite 的调用。
+// 功能：检查当前测试套件内所有 TestInfo 的夹具类是否一致，不一致时记录“Attempted redefinition of test suite”断言错误并返回 false。
 // 名称：HasSameFixtureClass
 // 地址：0xab0b4
 // 组件：libtesting-resources.so

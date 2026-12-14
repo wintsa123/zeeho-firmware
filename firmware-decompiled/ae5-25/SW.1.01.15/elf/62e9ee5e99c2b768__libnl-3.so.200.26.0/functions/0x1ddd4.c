@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、pthread_rwlock_wrlock 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 getpid、pthread_rwlock_wrlock、time、pthread_rwlock_unlock，操作全局量 DAT_0003540c、DAT_0003542c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001ddd4
 // 地址：0x1ddd4
 // 组件：libnl-3.so.200.26.0

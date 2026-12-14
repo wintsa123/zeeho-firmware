@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avformat_new_stream、avpriv_set_pts_info 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 avformat_new_stream、FUN_000a4dfc、avpriv_set_pts_info、av_rescale、av_log，使用字符串 "BC_2.7"，并访问全局量 LAB_000a5016，根据条件分支处理。
 // 名称：FUN_000a4fb4
 // 地址：0xa4fb4
 // 组件：libavformat.so.56.15.102

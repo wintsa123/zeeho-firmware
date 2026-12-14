@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusArgument::QDBusArgument、QDBusArgument 的调用。
+// 功能：实现 demarshall：处理相关业务逻辑；调用 QDBusMetaType::demarshall、FUN_0003af38、FUN_0003ad0c、FUN_0003a9d8、FUN_0003aa2a，根据条件分支处理，返回处理结果。
 // 名称：demarshall
 // 地址：0x3b412
 // 组件：libQt5DBus.so.5.3.2

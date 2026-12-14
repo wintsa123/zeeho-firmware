@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Model::GetObjectRequest::GetObjectRequest、shared_ptr 的调用。
+// 功能：实现 GetObjectCallable：查询、读取或获取所需数据；调用 Aws::S3::S3Client::GetObjectCallable、Aws::Utils::Outcome<Aws::S3::Model::GetObjectResult,Aws::S3::S3Error>、Model::GetObjectRequest::GetObjectRequest、FUN_0028d800、FUN_00255dbc，使用字符串 "S3Client"，返回处理结果。
 // 名称：GetObjectCallable
 // 地址：0x255e32
 // 组件：libaws-cpp-sdk-s3.so

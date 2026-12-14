@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、strlen 的调用。
+// 功能：注册 TCP 拥塞控制算法：校验名称长度、能力标志与重复注册，失败打印错误；成功则加锁把 ca 挂入 tcp_cong_list。
 // 名称：tcp_register_congestion_control
 // 地址：0xc066e4a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _xfer_secondary_pool 的调用。
+// 功能：secondary pool 转移包装：当输出池低于阈值且可转移时调用 _xfer_secondary_pool。
 // 名称：xfer_secondary_pool
 // 地址：0xc0568e50
 // 组件：Linux

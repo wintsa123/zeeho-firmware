@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___ratelimit、printk 的调用。
+// 功能：文件描述符一致性检查：当文件路径 dentry 的 inode 与传入对象对应 inode 相同时，限速打印告警上下文信息，随后返回成功。
 // 名称：ovl_check_fd
 // 地址：0xc04ec224
 // 组件：Linux

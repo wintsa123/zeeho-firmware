@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：整数安全运算：把数值向上对齐到指定对齐边界；先检查 param_3、param_2、param_1 是否为空；把结果写入输出参数 *param_3；主要调用 __aeabi_uldivmod；返回计算结果或状态码。
 // 名称：FUN_004fc24c
 // 地址：0x4fc24c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Crt::Http::HttpMessage::GetUnderlyingMessage、aws_apply_signing_result_to_http_request 的调用。
+// 功能：签名完成回调：result==0 时把签名结果应用到 HttpRequest 的 C 消息，再调用用户 std::function(request,result)，最后 Delete<HttpSignerCallbackData>。
 // 名称：FUN_003f1db8
 // 地址：0x3f1db8
 // 组件：libaws-cpp-sdk-core.so

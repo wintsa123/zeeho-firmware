@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、driver_send_register 的调用。
+// 功能：实现 transport_start_inter_auth：初始化、分配或创建对象并建立所需关联；调用 driver_get_log_level、fprintf、driver_send_register、driver_get_customer_id、set_cusetom_id，使用字符串 "[GOC-E] transport start i....%s"，并访问全局量 DAT_001315b4，根据条件分支处理。
 // 名称：transport_start_inter_auth
 // 地址：0x207ac
 // 组件：libGbtsDriver.so

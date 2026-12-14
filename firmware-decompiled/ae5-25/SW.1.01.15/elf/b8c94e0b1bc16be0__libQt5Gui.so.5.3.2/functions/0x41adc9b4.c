@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFactoryLoader::indexOf、QFactoryLoader::instance 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 block、QFactoryLoader::indexOf、QFactoryLoader::instance、QMetaObject::cast，根据条件分支处理，返回处理结果。
 // 名称：FUN_41adc9b4
 // 地址：0x41adc9b4
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netdev_adjacent_sysfs_del、netdev_adjacent_sysfs_add 的调用。
+// 功能：设备改名后维护邻接关系：遍历 dev->adj_list，先删除旧名称的 sysfs 邻接链接，再用新名称重建上下层链接。
 // 名称：netdev_adjacent_rename_links
 // 地址：0xc0628f6c
 // 组件：Linux

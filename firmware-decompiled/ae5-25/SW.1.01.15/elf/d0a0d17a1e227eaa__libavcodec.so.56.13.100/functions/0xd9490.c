@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、av_malloc 的调用。
+// 功能：实现 avpriv_init_elbg：初始化、分配或创建对象并建立所需关联；调用 FUN_003e8544、memcpy、FUN_003e7a88、av_malloc、VectorShiftRight，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：avpriv_init_elbg
 // 地址：0xd9490
 // 组件：libavcodec.so.56.13.100

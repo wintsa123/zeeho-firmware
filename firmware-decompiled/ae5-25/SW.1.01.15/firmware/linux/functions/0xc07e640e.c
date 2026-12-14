@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slab_is_available、___alloc_bootmem_node_nopanic 的调用。
+// 功能：在指定节点分配启动内存的无 panic 调用：slab 可用时走 kmalloc，否则调用 ___alloc_bootmem_node_nopanic，并处理不应发生的 slab 状态告警。
 // 名称：__alloc_bootmem_node_nopanic
 // 地址：0xc07e640e
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_nhm_mntr_result、phydm_clm_mntr_result 的调用。
+// 功能：实现 phydm_env_mntr_result_watchdog：处理相关业务逻辑；调用 phydm_nhm_mntr_result、phydm_clm_mntr_result、printk、phydm_fahm_mntr_result、phydm_ifs_clm_mntr_result，使用字符串 "%s%sRTW: [PHYDM] Summary: nhm_ratio=((%d)) nh…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_env_mntr_result_watchdog
 // 地址：0xe84b4
 // 组件：8733bs.ko

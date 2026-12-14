@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createNode、QtPrivate::RefCount::ref 的调用。
+// 功能：QMapNode<QString,_ModulePriority>::copy：拷贝模块优先级映射节点（键引用、优先级值、颜色位及左右子树）。
 // 名称：copy
 // 地址：0x41f99790
 // 组件：libappframework.so.1.0.0

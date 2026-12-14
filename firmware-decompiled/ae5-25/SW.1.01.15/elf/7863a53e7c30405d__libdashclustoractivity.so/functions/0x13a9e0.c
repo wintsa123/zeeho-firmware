@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：AmbientLight::RightOperator：取当前行；对 type 2 项，在配置字节 0x19 bit1 为 0 或 this+0x60!=0 时，按需新建 MenuPicInfo 单例，用 GetNextState(标题, item+0x1c, this+0x60) 得到下一状态并调用 VHAL_AmbientLight(标题, 状态) 下发，随后打印调试日志；对 type 8 子页项且 this+0x60>=0 时，按需通过 ReflectFactory::newInstance(标题, Menu::GetWidget("MainMenu")) 创建 AmbientLightSetting 页面、设几何 0x3ff×0x257、存 item+0x24、调其虚函数 +0x128、RegisetWidget 注册并回写列表；最后对该项控件调用 Menu::SetCurrentWidget。
 // 名称：RightOperator
 // 地址：0x13a9e0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __next_zones_zonelist、mmioset 的调用。
+// 功能：同步压缩入口：按分配上下文在 zonelist 各 zone 上调用 compact_zone 尝试迁移/整理空闲页，按优先级重试并在必要时更新延迟压缩与统计，返回 COMPACT_* 重试结论。
 // 名称：try_to_compact_pages
 // 地址：0xc04781f0
 // 组件：Linux

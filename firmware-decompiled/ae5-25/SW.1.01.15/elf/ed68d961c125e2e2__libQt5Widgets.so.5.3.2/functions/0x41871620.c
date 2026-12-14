@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 closeAllWindows、topLevelWidgets 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QApplication::event、closeAllWindows、topLevelWidgets、FUN_41873a28、FUN_41873a32，操作全局量 LAB_418716f2、LAB_4187177e，根据条件分支处理，包含循环遍历。
 // 名称：event
 // 地址：0x41871620
 // 组件：libQt5Widgets.so.5.3.2

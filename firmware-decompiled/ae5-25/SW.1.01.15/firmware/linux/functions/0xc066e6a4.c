@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、__memzero 的调用。
+// 功能：为套接字分配默认拥塞控制算法：取默认 ca 并引用模块，清零 icsk_ca_priv 后记录 ops 与 key。
 // 名称：tcp_assign_congestion_control
 // 地址：0xc066e6a4
 // 组件：Linux

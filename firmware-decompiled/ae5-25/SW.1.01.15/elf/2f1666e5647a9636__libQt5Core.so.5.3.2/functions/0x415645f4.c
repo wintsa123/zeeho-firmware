@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::arg、QString::append 的调用。
+// 功能：实现 errorString：输出日志或调试信息；调用 QUrl::errorString、FUN_415668ac、FUN_41563d30、QString::arg、FUN_414d7bdc，使用字符串 "; source was ""，并访问全局量 LAB_41564634，按多分支选择处理路径。
 // 名称：errorString
 // 地址：0x415645f4
 // 组件：libQt5Core.so.5.3.2

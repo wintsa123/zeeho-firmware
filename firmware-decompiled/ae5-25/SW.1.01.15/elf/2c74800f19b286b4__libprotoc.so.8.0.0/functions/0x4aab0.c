@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateSharedDestructorCode：清理、释放相关资源或注销对象；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateSharedDestructorCode、google::protobuf::io::Printer::Print、$classname$::SharedDtor、google::protobuf::io::Printer::Indent、FieldGeneratorMap::get，使用字符串…
 // 名称：GenerateSharedDestructorCode
 // 地址：0x4aab0
 // 组件：libprotoc.so.8.0.0

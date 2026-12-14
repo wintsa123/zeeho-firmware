@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_ct_perform_operation 的调用。
+// 功能：配置 AVRCP 播放器参数：校验连接与参数范围，选择随机/重复模式操作码并调用 avrcp_ct_perform_operation。
 // 名称：btAPI_AVRCP_CT_Player_Config
 // 地址：0x47cdc
 // 组件：libbt-ipc.so

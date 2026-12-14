@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod、dfb_core_get_part 的调用。
+// 功能：实现 ClipboardSet：设置、写入或发送数据；调用 DirectFB::ICore_Real::ClipboardSet、__aeabi_uldivmod、dfb_core_get_part、dfb_clipboard_set，读写参数对象字段，返回处理结果。
 // 名称：ClipboardSet
 // 地址：0x383d0
 // 组件：libdirectfb-1.6.so.0.3.0

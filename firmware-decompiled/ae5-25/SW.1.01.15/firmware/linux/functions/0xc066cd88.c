@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、__inet_lookup_established 的调用。
+// 功能：TCP early demux：确认网络头已就绪后解析 TCP 头，用四元组在 ehash 中查找已建立套接字，命中则把 sk 与 dst 挂到 skb，供后续免路由接收。
 // 名称：tcp_v4_early_demux
 // 地址：0xc066cd88
 // 组件：Linux

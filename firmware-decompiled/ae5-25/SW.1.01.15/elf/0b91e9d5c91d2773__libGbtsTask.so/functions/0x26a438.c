@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_acl_from_pairing、sm_aes_pack_pairing 的调用。
+// 功能：实现 sm_l2cap_pairing_reqrsp：处理相关业务逻辑；调用 sm_acl_from_pairing、sm_aes_pack_pairing、sm_process_pairing_information、sm_l2cap_datawrite_req、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：sm_l2cap_pairing_reqrsp
 // 地址：0x26a438
 // 组件：libGbtsTask.so

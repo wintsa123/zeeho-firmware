@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConverterState 的调用。
+// 功能：实现 canEncode：转换、编码或序列化数据；调用 QTextCodec::canEncode、FUN_414d7bbc、ConverterState::~ConverterState，返回处理结果。
 // 名称：canEncode
 // 地址：0x415bbac4
 // 组件：libQt5Core.so.5.3.2

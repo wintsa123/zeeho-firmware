@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：QList<QPoint>→QSequentialIterableImpl 转换函子：将点列表数据指针与长度写入 Qt 顺序迭代器结构。
 // 名称：convert
 // 地址：0xa5db8
 // 组件：libsetupviews.so.1.0.0

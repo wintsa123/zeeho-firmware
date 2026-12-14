@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_h2c_pkt_hdr_88xx、send_h2c_pkt_88xx 的调用。
+// 功能：实现 drop_scan_packet_88xx：解析输入并执行相应处理流程；调用 event、set_h2c_pkt_hdr_88xx、send_h2c_pkt_88xx、reset_ofld_feature_88xx，使用字符串 "[TRACE]%s ===> "，根据条件分支处理，读写参数对象字段。
 // 名称：drop_scan_packet_88xx
 // 地址：0xbdd88
 // 组件：8821cs.ko

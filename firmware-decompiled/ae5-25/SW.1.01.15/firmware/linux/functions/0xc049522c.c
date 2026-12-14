@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobj_unmap、kobject_put 的调用。
+// 功能：从字符设备映射表注销 cdev：kobj_unmap 移除 dev 范围并 kobject_put 释放引用
 // 名称：cdev_del
 // 地址：0xc049522c
 // 组件：Linux

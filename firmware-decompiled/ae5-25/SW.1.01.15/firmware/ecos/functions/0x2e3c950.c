@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 puVar24[3] 分派处理分支。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_ram_02d10b6c、FUN_ram_02e6869e、ID、FUN_ram_02e3c916、FUN_ram_02e3a952，使用字符串 "[Disp][%s:%d] Invalid module ID(%d)! "，并访问全局量 UNK_ram_02eb1dcb，按多分支选择处理路径。
 // 名称：FUN_ram_02e3c950
 // 地址：0x2e3c950
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：serport 底层写函数：将 serio 命令字节写入 tty 串口设备并返回传输结果。
 // 名称：serport_serio_write
 // 地址：0xc05e40b4
 // 组件：Linux

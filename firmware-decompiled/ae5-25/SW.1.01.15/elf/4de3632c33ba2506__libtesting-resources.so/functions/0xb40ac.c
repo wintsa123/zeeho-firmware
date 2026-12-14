@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::ad_hoc_test_result 的调用。
+// 功能：返回 ad-hoc 测试结果对象（委托给 UnitTestImpl）。
 // 名称：ad_hoc_test_result
 // 地址：0xb40ac
 // 组件：libtesting-resources.so

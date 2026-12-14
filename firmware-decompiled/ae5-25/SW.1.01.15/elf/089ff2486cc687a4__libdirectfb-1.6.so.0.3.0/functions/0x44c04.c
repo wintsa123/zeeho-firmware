@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_PushIdentity、IWindowStack_Real::RepaintAll 的调用。
+// 功能：实现 CoreWindowStackDispatch__Dispatch：解析输入并执行相应处理流程；调用 DirectFB::CoreWindowStackDispatch__Dispatch、Core_PushIdentity、IWindowStack_Real::RepaintAll、IWindowStack_Real::CursorEnable、dfb_core_get_surface，使用字符串 "%s: Looking up shape by ID %u failed! "，并访问全局量 PTR_…
 // 名称：CoreWindowStackDispatch__Dispatch
 // 地址：0x44c04
 // 组件：libdirectfb-1.6.so.0.3.0

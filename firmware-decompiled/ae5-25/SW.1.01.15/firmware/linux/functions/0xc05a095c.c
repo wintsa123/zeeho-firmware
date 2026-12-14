@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x178 处的操作。
+// 功能：判断 sense 是否表示介质不存在（NOT READY/MEDIUM NOT PRESENT），命中时更新设备可移动/无介质标志、清零磁盘容量并返回 1。
 // 名称：media_not_present
 // 地址：0xc05a095c
 // 组件：Linux

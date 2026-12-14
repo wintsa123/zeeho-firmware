@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的更新路径（blk_update_bidi_request），调用 blk_update_request、add_disk_randomness。
+// 功能：更新双向请求：先推进数据方向请求的完成字节，再处理可选的 bidi 请求，二者全部完成后调用块层完成流程并补充磁盘随机性。
 // 名称：blk_update_bidi_request
 // 地址：0xc051b938
 // 组件：Linux

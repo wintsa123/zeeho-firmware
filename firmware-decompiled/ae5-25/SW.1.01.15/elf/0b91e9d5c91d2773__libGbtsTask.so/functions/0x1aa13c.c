@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmReturnNumOfConnectionsToPeerDevice、returnAclConnectionElement 的调用。
+// 功能：实现 CsrBtCmL2caCheckLegacyDetach：清理、释放相关资源或注销对象；调用 CsrBtCmReturnNumOfConnectionsToPeerDevice、CsrBtCmCheckSavedIncomingConnectMessages、dm_acl_close_req、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmL2caCheckLegacyDetach
 // 地址：0x1aa13c
 // 组件：libGbtsTask.so

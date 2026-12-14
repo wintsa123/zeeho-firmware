@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000c5700、FUN_000204c8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000c5700、FUN_000204c8，使用字符串 "EAP-IKEV2: Failed to allocate memory for frag…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0007c1f8
 // 地址：0x7c1f8
 // 组件：wpa_supplicant

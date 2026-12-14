@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 total_part_count、GetTestPartResult 的调用。
+// 功能：TestResult::Failed：检查结果数组中是否存在任意失败项。
 // 名称：Failed
 // 地址：0xaadc0
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的传输路径（nand_transfer_oob），调用 mtd_ooblayout_get_databytes、software_udf。
+// 功能：从芯片 OOB 缓冲按布局提取数据到用户提供的 oob 结构，补齐未被读取的区域。
 // 名称：nand_transfer_oob
 // 地址：0xc05af600
 // 组件：Linux

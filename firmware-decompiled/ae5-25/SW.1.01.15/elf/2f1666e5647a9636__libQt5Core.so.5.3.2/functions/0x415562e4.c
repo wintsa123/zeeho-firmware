@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevice::isOpen、flush 的调用。
+// 功能：实现 close：清理、释放相关资源或注销对象；调用 QFileDevice::close、QIODevice::isOpen、flush、QIODevice::close、FUN_415566b8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：close
 // 地址：0x415562e4
 // 组件：libQt5Core.so.5.3.2

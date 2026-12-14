@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、ProcessState::self 的调用。
+// 功能：实现 continueWrite：设置、写入或发送数据；调用 android::Parcel::continueWrite、malloc、__android_log_print、ProcessState::self、release_object，使用字符串 "Parcel"，并访问全局量 LAB_0002afb0，根据条件分支处理。
 // 名称：continueWrite
 // 地址：0x2af60
 // 组件：libbinder.so

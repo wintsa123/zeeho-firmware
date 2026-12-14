@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：作废 checkpoint：若存在旧 checkpoint 状态(dev+0xec)或已用 checkpoint 块(dev+0x118)，则清除状态标志并调用 yaffs2_checkpt_invalidate_stream 擦除；最后调用 dev+0x58 的回调。
 // 名称：yaffs2_checkpt_invalidate
 // 地址：0xc04f864c
 // 组件：Linux

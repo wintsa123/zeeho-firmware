@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：覆盖默认信任库（PEM 路径/内容重载）：断言选项已初始化，调用 aws_tls_ctx_options_override_default_trust_store_from_path。
 // 名称：OverrideDefaultTrustStore
 // 地址：0x4001a4
 // 组件：libaws-cpp-sdk-core.so

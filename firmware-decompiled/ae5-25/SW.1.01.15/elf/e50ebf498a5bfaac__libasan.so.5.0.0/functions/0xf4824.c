@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x14 处的函数指针间接调用。
+// 功能：实现 __asan_backtrace_syminfo：处理相关业务逻辑；调用 FUN_000f46c0，根据条件分支处理，读写参数对象字段，反编译提示：通过 param_1 + 0x14 处的函数指针间接调用。
 // 名称：__asan_backtrace_syminfo
 // 地址：0xf4824
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv、__aeabi_idivmod 的调用。
+// 功能：实现 CsrIntToBase10：处理相关业务逻辑；调用 __aeabi_idiv、__aeabi_idivmod、strncpy、__stack_chk_fail，操作全局量 LAB_002914e8，根据条件分支处理，包含循环遍历。
 // 名称：CsrIntToBase10
 // 地址：0x29144c
 // 组件：libGbtsTask.so

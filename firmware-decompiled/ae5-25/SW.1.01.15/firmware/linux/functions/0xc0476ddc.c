@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x18 处的操作。
+// 功能：compaction 释放回调：统计被释放的页面到 migratepages 计数并归还页。
 // 名称：compaction_free
 // 地址：0xc0476ddc
 // 组件：Linux

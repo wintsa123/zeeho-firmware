@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、VectorSignedToFloat 的调用。
+// 功能：Document::WithInteger(const string&, int)：键取 c_str 后委托 char* 键的 WithInteger 实现。
 // 名称：WithInteger
 // 地址：0x3466b2
 // 组件：libaws-cpp-sdk-core.so

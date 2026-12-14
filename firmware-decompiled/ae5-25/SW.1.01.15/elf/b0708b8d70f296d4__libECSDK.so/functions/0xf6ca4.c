@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、CtrlService::sendStart 的调用。
+// 功能：实现 resume：处理相关业务逻辑；调用 CarbitECSDK::Mirror::resume、ecLog、CtrlService::sendStart、DataMemoryBarrier、std::condition_variable::notify_one，使用字符串 "ERROR"，并访问全局量 DAT_0029ecec，根据条件分支处理。
 // 名称：resume
 // 地址：0xf6ca4
 // 组件：libECSDK.so

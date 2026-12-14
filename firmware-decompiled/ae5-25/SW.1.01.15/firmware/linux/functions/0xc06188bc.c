@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：读取 socket 的 inode 号：在 RCU 保护下从 sk_socket->file->f_inode 取 i_ino，安全返回给调用者。
 // 名称：sock_i_ino
 // 地址：0xc06188bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathNodeSetCreate、xmlXPathNodeSetContains 的调用。
+// 功能：实现 xmlXPathDifference：处理相关业务逻辑；调用 xmlXPathNodeSetCreate、xmlXPathNodeSetContains、xmlXPathNodeSetAddUnique，操作全局量 LAB_0006b226，根据条件分支处理，包含循环遍历。
 // 名称：xmlXPathDifference
 // 地址：0x6b1c0
 // 组件：libxml2.so.2.9.4

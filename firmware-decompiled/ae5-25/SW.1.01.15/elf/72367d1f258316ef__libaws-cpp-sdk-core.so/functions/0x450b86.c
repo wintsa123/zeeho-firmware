@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00450ae8。
+// 功能：裁剪 HTTP 空白字符：用 HTTP 空白分类表调用通用裁剪函数，返回新的字节游标
 // 名称：aws_strutil_trim_http_whitespace
 // 地址：0x450b86
 // 组件：libaws-cpp-sdk-core.so

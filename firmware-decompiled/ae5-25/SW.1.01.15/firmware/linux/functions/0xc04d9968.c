@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：FAT 直接 IO：处理块对齐扩展/截断后调用 __blockdev_direct_IO，失败时 fat_write_failed 回滚。
 // 名称：fat_direct_IO
 // 地址：0xc04d9968
 // 组件：Linux

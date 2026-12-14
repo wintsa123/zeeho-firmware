@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QFileSystemModel::setRootPath。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4191d778、FUN_4191c8f4，返回处理结果。
 // 名称：FUN_419206da
 // 地址：0x419206da
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qgetenv、QByteArray::isNull 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 qgetenv、QByteArray::isNull、QByteArray::indexOf、QByteArray::mid、QByteArray::trimmed，使用字符串 "unicode-0.9"，并访问全局量 PTR_LAB_415bf65c_1_41785954，按多分支选择处理路径。
 // 名称：FUN_415bf1c6
 // 地址：0x415bf1c6
 // 组件：libQt5Core.so.5.3.2

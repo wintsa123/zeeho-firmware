@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_get_tx_rate、printk 的调用。
+// 功能：实现 _halrf_tssi_set_tmeter_tbl_8733b：设置、写入或发送数据；调用 phydm_get_tx_rate、memset、printk、odm_set_bb_reg、odm_get_bb_reg，使用字符串 "%s%sRTW: [RF] [RF][TSSI] ======>%s "，根据条件分支处理，包含循环遍历。
 // 名称：_halrf_tssi_set_tmeter_tbl_8733b
 // 地址：0x1067f8
 // 组件：8733bs.ko

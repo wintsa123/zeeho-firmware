@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、nla_parse 的调用。
+// 功能：处理 RTM_GETNEIGH 转储请求：解析 ndmsg 过滤条件与请求标志，遍历指定 family 的邻居表（及 proxy 表），对匹配项调用 neigh_fill_info 生成多条消息回复。
 // 名称：neigh_dump_info
 // 地址：0xc0631738
 // 组件：Linux

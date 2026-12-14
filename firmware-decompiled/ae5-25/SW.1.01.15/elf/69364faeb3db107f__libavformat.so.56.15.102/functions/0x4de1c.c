@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rb16、avio_rb32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_rb16、avio_rb32、av_get_packet、avio_skip、av_log，使用字符串 "packet size %d is invalid "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004de1c
 // 地址：0x4de1c
 // 组件：libavformat.so.56.15.102

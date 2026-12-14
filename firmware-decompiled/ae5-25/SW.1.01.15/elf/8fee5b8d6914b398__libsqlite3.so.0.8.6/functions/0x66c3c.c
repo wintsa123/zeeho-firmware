@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_free、sqlite3_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 sqlite3_free、sqlite3_malloc、memcpy、FUN_00056ce8、SBORROW4，操作全局量 LAB_00066c52、LAB_00066c5a，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00066c3c
 // 地址：0x66c3c
 // 组件：libsqlite3.so.0.8.6

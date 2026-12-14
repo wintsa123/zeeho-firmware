@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、__errno_location 的调用。
+// 功能：实现 __system_property_area_init：中止执行流程或报告断言失败；调用 open64、__errno_location、abort、fcntl64、ftruncate64，操作全局量 DAT_421982dc，根据条件分支处理。
 // 名称：__system_property_area_init
 // 地址：0x42185808
 // 组件：libcutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_find_chan_by_id、CsrPmemAlloc 的调用。
+// 功能：实现 rfc_handle_portneg_rsp：解析输入并执行相应处理流程；调用 rfc_find_chan_by_id、CsrPmemAlloc、FUN_0028103c、CsrPmemFree、crank_channel_fsm，操作全局量 LAB_0028244c，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_handle_portneg_rsp
 // 地址：0x2823c4
 // 组件：libGbtsTask.so

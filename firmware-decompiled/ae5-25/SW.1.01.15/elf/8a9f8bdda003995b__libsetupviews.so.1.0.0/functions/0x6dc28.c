@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::data、QVariant::toString 的调用。
+// 功能：SetupView::setupItemClicked：把点击项的文本与新值交给 setChangedSetting 记录变更，并按项类型 4/5（开关、滑块）在模型项中写回 0x104 数据。
 // 名称：setupItemClicked
 // 地址：0x6dc28
 // 组件：libsetupviews.so.1.0.0

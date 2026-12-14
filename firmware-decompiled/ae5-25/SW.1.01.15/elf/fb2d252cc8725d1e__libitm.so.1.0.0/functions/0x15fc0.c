@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort 的调用。
+// 功能：实现 _ITM_getTMCloneSafe：中止执行流程或报告断言失败；调用 FUN_00015f24、abort，根据条件分支处理。
 // 名称：_ITM_getTMCloneSafe
 // 地址：0x15fc0
 // 组件：libitm.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：向动态字节缓冲区追加设备随机数据：校验缓冲区有效并一次性初始化 urandom 句柄，容量不足或参数过大上报错误 4；循环从文件读取随机字节写入缓冲区并推进长度，读失败时回滚原长度并上报错误 0x23，成功返回 0。
 // 名称：aws_device_random_buffer_append
 // 地址：0x56ae24
 // 组件：libaws-cpp-sdk-core.so

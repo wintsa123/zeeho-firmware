@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、namespace_unlock 的调用。
+// 功能：设置 mount 的过期链表项：持 namespace_sem 写锁，把 mount->mnt_expire 从原链表摘除并挂到给定 expire 链表尾部，再 namespace_unlock 释放锁。
 // 名称：mnt_set_expiry
 // 地址：0xc04a57ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fflush、std::stringbuf::str 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 block、fflush、std::endl<char,std::char_traits<char>>、std::stringbuf::str、FUN_000720dc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00072144
 // 地址：0x72144
 // 组件：gocsdk

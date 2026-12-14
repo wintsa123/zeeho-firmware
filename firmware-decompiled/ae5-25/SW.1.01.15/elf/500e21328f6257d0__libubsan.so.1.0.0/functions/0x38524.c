@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __asan_backtrace_vector_finish：处理相关业务逻辑；读写参数对象字段。
 // 名称：__asan_backtrace_vector_finish
 // 地址：0x38524
 // 组件：libubsan.so.1.0.0

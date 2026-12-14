@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QListData::dispose 的调用。
+// 功能：QList<OperatorWidget*> 节点释放器：对每个元素先析构 QSharedPointer<OperatorWidget> 再 operator_delete 8 字节包装，最后 QListData::dispose。
 // 名称：FUN_001672f6
 // 地址：0x1672f6
 // 组件：libdashclustoractivity.so

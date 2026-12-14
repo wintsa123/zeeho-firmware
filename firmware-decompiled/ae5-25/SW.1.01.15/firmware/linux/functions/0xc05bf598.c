@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的归还路径（usb_put_hcd），调用 mutex_lock、mutex_unlock。
+// 功能：释放 HCD 引用：最后一个引用时清理总线/驱动数据并释放 HCD 结构。
 // 名称：usb_put_hcd
 // 地址：0xc05bf598
 // 组件：Linux

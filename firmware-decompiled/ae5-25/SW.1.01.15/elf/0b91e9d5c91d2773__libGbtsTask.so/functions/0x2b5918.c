@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存、释放内存的操作。
+// 功能：实现 CsrMblkPmallocNew：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、CsrPmemFree、__stack_chk_fail，操作全局量 LAB_002b5972、PTR_LAB_002b5890_1_00465bd8，根据条件分支处理，读写参数对象字段。
 // 名称：CsrMblkPmallocNew
 // 地址：0x2b5918
 // 组件：libGbtsTask.so

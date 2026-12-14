@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkGetLength、CsrPmemAlloc 的调用。
+// 功能：实现 CsrMblkCopy：复制、移动或整理数据；调用 CsrMblkGetLength、CsrPmemAlloc、CsrMblkCopyToMemory、CsrMblkDataCreate、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrMblkCopy
 // 地址：0x2b5558
 // 组件：libGbtsTask.so

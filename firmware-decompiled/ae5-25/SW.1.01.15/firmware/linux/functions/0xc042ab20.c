@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：等待单个 work 执行结束：查找其 pool，设置本任务的 flush 标记并向工作队列插入 barrier work，最后 wait_for_completion 睡眠等待。
 // 名称：flush_work
 // 地址：0xc042ab20
 // 组件：Linux

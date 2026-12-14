@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::Mutex::Lock、google::protobuf::StripString 的调用。
+// 功能：实现 Generate：处理相关业务逻辑；调用 google::protobuf::compiler::python::Generator::Generate、google::protobuf::internal::Mutex::Lock、FUN_00068cb0、std::__cxx11::string::_M_construct<char*>、google::protobuf::StripString，使用字符串 "basic_string::append"，根据条件分支处理，读写参数对象字段。
 // 名称：Generate
 // 地址：0x6e890
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：实现 core_mqtt_get_port：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：core_mqtt_get_port
 // 地址：0x36eae
 // 组件：libaiot.so

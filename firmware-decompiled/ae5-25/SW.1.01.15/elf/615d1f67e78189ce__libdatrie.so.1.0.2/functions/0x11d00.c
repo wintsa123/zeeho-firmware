@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：实现 trie_state_clone：复制、移动或整理数据；调用 malloc，根据条件分支处理。
 // 名称：trie_state_clone
 // 地址：0x11d00
 // 组件：libdatrie.so.1.0.2

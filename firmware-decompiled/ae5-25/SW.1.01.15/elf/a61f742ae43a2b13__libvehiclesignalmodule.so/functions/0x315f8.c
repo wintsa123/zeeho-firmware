@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 p_Var1 偏移 4 处的操作。
+// 功能：深拷贝 std::_Rb_tree<string,pair<string,string>,std::less> 的子树：为每个源节点分配新节点并递归复制左右孩子、维护 parent 指针。
 // 名称：_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Alloc_node>
 // 地址：0x315f8
 // 组件：libvehiclesignalmodule.so

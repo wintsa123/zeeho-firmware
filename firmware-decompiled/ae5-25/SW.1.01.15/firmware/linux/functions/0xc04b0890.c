@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、SBORROW4 的调用。
+// 功能：无 buffer_head 模式的写结束：页已带 buffer 时回退 generic_write_end；否则设置页脏、更新 i_size、解锁并释放页，再逐个释放调用方持有的临时 buffer_head
 // 名称：nobh_write_end
 // 地址：0xc04b0890
 // 组件：Linux

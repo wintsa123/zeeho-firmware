@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：处理 TCP backlog 预排队队列：把积压 skb 从预队列转交给协议处理函数并清理队列指针。
 // 名称：tcp_prequeue_process
 // 地址：0xc065c5dc
 // 组件：Linux

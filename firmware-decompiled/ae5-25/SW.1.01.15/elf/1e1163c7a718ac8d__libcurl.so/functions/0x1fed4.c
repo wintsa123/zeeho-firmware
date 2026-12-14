@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、curl_strequal 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001ef58、FUN_0001ec04、FUN_0002c138、strlen、FUN_0001ed50，使用字符串 "Included max number of cookies (%zu) in reque…"，并访问全局量 LAB_0001ffb6，根据条件分支处理。
 // 名称：FUN_0001fed4
 // 地址：0x1fed4
 // 组件：libcurl.so

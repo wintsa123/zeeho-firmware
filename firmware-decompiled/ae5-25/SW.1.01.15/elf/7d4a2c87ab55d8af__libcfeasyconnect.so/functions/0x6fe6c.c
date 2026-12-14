@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：瞬时电耗显示：把原始值直接转交 UI 槽 +0x1d4 处理。
 // 名称：slots_instant_power_consum
 // 地址：0x6fe6c
 // 组件：libcfeasyconnect.so

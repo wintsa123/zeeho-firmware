@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 dentry 反查 kernfs_node：仅当 dentry->d_sb->s_op 等于 kernfs_sops(DAT_c06d6800) 时返回 dentry->d_fsdata(inode 私有数据，即 kernfs 节点)，否则返回 NULL。
 // 名称：kernfs_node_from_dentry
 // 地址：0xc04cd2b4
 // 组件：Linux

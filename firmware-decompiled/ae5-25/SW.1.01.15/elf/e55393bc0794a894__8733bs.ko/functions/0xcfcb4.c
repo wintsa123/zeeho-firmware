@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_and_config_mp_8733b_phy_reg、odm_read_and_config_mp_8733b_phy_reg_pg 的调用。
+// 功能：实现 odm_config_bb_with_header_file：处理相关业务逻辑；调用 odm_read_and_config_mp_8733b_phy_reg、odm_read_and_config_mp_8733b_phy_reg_pg、odm_read_and_config_mp_8733b_agc_tab、phydm_set_reg_by_fw、printk，使用字符串 "%s%sRTW: [PHYDM] phy param offload end!result…"，根据条件分支处理，读写参数对象字段。
 // 名称：odm_config_bb_with_header_file
 // 地址：0xcfcb4
 // 组件：8733bs.ko

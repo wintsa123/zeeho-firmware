@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 private_AES_set_encrypt_key：转换、编码或序列化数据；操作全局量 LAB_001b4542、DAT_002d259c，根据条件分支处理，包含循环遍历，使用常量 0x100、0xff00、0x1000000。
 // 名称：private_AES_set_encrypt_key
 // 地址：0x1b4510
 // 组件：libECSDK.so

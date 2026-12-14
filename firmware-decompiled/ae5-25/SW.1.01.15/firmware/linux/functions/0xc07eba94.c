@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_create_and_add 的调用。
+// 功能：创建 /sys/firmware kobject，供固件接口与设备树节点挂接。
 // 名称：firmware_init
 // 地址：0xc07eba94
 // 组件：Linux

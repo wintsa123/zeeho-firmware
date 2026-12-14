@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：Qt 元类型 ModuleState 的创建回调：分配 4 字节并按源值初始化，源为空时写 0。
 // 名称：Create
 // 地址：0x41f9840a
 // 组件：libappframework.so.1.0.0

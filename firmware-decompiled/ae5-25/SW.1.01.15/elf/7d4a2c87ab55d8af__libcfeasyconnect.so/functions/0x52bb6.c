@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::arg 的调用。
+// 功能：QString::arg(int, int, int, QChar) const：转发到 ::QString::arg 完成整数占位符格式化替换，返回结果串。
 // 名称：arg
 // 地址：0x52bb6
 // 组件：libcfeasyconnect.so

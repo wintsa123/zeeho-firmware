@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::FirstChild、XMLNode::NextSibling 的调用。
+// 功能：XMLDocument::Accept 调用 Visitor 的文档访问虚方法，若返回真则沿 FirstChild/NextSibling 遍历所有子节点并逐个调用 Accept，最后调用 Visitor 的结束访问方法并返回其结果。
 // 名称：Accept
 // 地址：0x386e28
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 OtaRegistrationGuidance::~OtaRegistrationGuidance。
+// 功能：QSharedPointer 控制块释放的实例：先递减弱引用并在归零时调用 deleter，再递减强引用，归零时 operator_delete 控制块。
 // 名称：FUN_00052746
 // 地址：0x52746
 // 组件：libcfeasyconnect.so

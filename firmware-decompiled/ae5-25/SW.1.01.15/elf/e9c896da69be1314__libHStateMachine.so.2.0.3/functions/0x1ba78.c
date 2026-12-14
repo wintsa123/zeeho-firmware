@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atomic::add 的调用。
+// 功能：实现 promote：处理相关业务逻辑；调用 atomic::add，根据条件分支处理，返回处理结果。
 // 名称：promote
 // 地址：0x1ba78
 // 组件：libHStateMachine.so.2.0.3

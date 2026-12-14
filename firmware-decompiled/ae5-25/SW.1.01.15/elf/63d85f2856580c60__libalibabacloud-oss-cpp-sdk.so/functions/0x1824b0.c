@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ObjectSummary 的调用。
+// 功能：实现 _Destroy<AlibabaCloud::OSS::ObjectSummary>：清理、释放相关资源或注销对象；调用 std::_Destroy<AlibabaCloud::OSS::ObjectSummary>、AlibabaCloud::OSS::ObjectSummary::~ObjectSummary，返回处理结果。
 // 名称：_Destroy<AlibabaCloud::OSS::ObjectSummary>
 // 地址：0x1824b0
 // 组件：libalibabacloud-oss-cpp-sdk.so

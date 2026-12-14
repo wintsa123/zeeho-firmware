@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、sdev_format_header_constprop_0 的调用。
+// 功能：解析并打印 sense 头：调用 scsi_normalize_sense 解析缓冲，在设备头上输出 Sense Key、追加 current/deferred/descriptor 标记及 ASC/ASCQ 等字段。
 // 名称：scsi_log_print_sense_hdr
 // 地址：0xc059f4c4
 // 组件：Linux

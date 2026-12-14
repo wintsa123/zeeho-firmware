@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、gmtime 的调用。
+// 功能：实现 nmea_time_now：处理相关业务逻辑；调用 time、gmtime，读写参数对象字段。
 // 名称：nmea_time_now
 // 地址：0x149a8
 // 组件：libnmea.so.0.5.3

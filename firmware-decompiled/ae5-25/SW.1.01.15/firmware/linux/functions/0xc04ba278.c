@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_wait_queue、kmem_cache_free 的调用。
+// 功能：注销 epitem 的全部 poll 等待项：遍历 epi->pwqlist 链表，逐个摘链、给 wait_queue 节点填毒值 0x100/0x200，若已加入等待队列则 remove_wait_queue，最后 kmem_cache_free(DAT_c0800a18) 释放 eppoll_entry，直到链表为空
 // 名称：ep_unregister_pollwait.constprop.0
 // 地址：0xc04ba278
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScStopBondTimer、CsrBtScAclPresent 的调用。
+// 功能：实现 CsrBtScDmSmLinkKeyIndRemoteAuthRespBondingS：处理相关业务逻辑；调用 CsrBtScStopBondTimer、CsrBtScAclPresent、CsrBtScBondReqCancelHandlerAllowReset、CsrBtScNotifyUpperBondIndSimple、CsrBtScPairingSuccessUpdateDeviceReset，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScDmSmLinkKeyIndRemoteAuthRespBondingS
 // 地址：0x185410
 // 组件：libGbtsTask.so

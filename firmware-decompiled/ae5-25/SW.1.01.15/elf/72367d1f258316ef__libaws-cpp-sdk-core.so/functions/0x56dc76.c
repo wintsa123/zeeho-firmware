@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：增加引用计数并获取对象：对计数原子加 1，若旧值为 0 触发引用计数已失效的致命断言，否则返回对象偏移 4 保存的指针。
 // 名称：aws_ref_count_acquire
 // 地址：0x56dc76
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kobject_init 的调用。
+// 功能：分配并基础初始化 elevator_queue：从专用 slab 取对象，绑定 elevator_type，初始化 kobject 和 sysfs 互斥锁，并清空内嵌哈希表槽位。
 // 名称：elevator_alloc
 // 地址：0xc0518dd0
 // 组件：Linux

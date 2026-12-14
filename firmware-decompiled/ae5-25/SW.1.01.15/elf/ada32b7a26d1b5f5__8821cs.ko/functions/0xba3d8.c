@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_adapter_param_88xx、mount_api_88xx 的调用。
+// 功能：实现 halmac_init_adapter：初始化、分配或创建对象并建立所需关联；调用 FUN_000ba304、FUN_000ba33e、init_adapter_param_88xx、mount_api_88xx，使用字符串 "[ERR]sdio-r "，并访问全局量 LAB_000ba4c4，根据条件分支处理。
 // 名称：halmac_init_adapter
 // 地址：0xba3d8
 // 组件：8821cs.ko

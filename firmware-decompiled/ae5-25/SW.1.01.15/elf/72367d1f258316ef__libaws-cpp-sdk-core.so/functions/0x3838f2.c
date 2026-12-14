@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：AWSEndpoint 的 SetAttributes 实现：设置 AWSEndpoint 的端点属性映射并复制/移动属性内容。
 // 名称：SetAttributes
 // 地址：0x3838f2
 // 组件：libaws-cpp-sdk-core.so

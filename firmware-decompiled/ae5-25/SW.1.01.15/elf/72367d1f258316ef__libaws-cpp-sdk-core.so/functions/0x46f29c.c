@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、__aeabi_uldivmod 的调用。
+// 功能：将旧时钟频率下的时间量换算到新频率单位，校验两个频率均非零并调用溢出检查
 // 名称：FUN_0046f29c
 // 地址：0x46f29c
 // 组件：libaws-cpp-sdk-core.so

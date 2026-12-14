@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放一个 dst 引用：原子递减 dst->__refcnt，计数归零时调用 dst_destroy 释放，出现负计数时用 net_ratelimit 限制打印告警。
 // 名称：dst_release
 // 地址：0xc062e470
 // 组件：Linux

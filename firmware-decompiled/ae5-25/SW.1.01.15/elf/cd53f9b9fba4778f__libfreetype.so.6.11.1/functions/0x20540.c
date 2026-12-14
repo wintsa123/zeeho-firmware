@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stroker_LineTo、FT_Angle_Diff 的调用。
+// 功能：实现 FT_Stroker_EndSubPath：处理相关业务逻辑；调用 FT_Stroker_LineTo、FT_Angle_Diff、FUN_0001f248、FUN_0001f4e4、FUN_0001efcc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FT_Stroker_EndSubPath
 // 地址：0x20540
 // 组件：libfreetype.so.6.11.1

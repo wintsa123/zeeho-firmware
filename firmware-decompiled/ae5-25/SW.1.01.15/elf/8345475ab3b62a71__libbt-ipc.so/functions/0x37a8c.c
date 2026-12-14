@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：设置绝对音量的接口占位实现：打印音量值日志后返回 1。
 // 名称：BTAudioMgr_SendCmd_setAbsoluteVolume
 // 地址：0x37a8c
 // 组件：libbt-ipc.so

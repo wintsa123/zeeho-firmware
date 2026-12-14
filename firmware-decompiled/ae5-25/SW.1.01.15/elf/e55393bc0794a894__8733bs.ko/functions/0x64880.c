@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_malloc、rijndaelKeySetupEnc 的调用。
+// 功能：实现 aes_encrypt_init：转换、编码或序列化数据；调用 _rtw_malloc、rijndaelKeySetupEnc、_rtw_mfree，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：aes_encrypt_init
 // 地址：0x64880
 // 组件：8733bs.ko

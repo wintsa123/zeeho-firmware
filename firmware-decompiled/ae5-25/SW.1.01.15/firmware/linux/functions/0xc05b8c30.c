@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[2] == 0。
+// 功能：在 USB 接口的备用设置数组中按 altsetting number 查找并返回对应项。
 // 名称：usb_altnum_to_altsetting
 // 地址：0xc05b8c30
 // 组件：Linux

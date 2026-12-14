@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QFontEngineMulti::stringToCMap。
+// 功能：内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0xfc00、0xd800、0xdc00。
 // 名称：FUN_41b0f92c
 // 地址：0x41b0f92c
 // 组件：libQt5Gui.so.5.3.2

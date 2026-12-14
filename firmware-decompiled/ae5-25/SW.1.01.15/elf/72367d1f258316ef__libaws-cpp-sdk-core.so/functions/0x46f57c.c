@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：清零 io_tracing 全局域及四个跟踪器指针
 // 名称：aws_io_tracing_init
 // 地址：0x46f57c
 // 组件：libaws-cpp-sdk-core.so

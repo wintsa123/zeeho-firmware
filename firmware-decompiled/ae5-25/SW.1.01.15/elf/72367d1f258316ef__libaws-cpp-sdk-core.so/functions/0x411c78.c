@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_query_clean_up、aws_mem_release 的调用。
+// 功能：清空待处理凭证查询链表：逐个取出节点、调用其回调（含结果/错误参数）、清理查询并释放内存。
 // 名称：FUN_00411c78
 // 地址：0x411c78
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、dlopen 的调用。
+// 功能：动态加载系统 libcrypto 1.0.2 并解析符号：dlopen 指定库名、解析 HMAC/MD 符号后关闭句柄；入参 无显式参数，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00546868
 // 地址：0x546868
 // 组件：libaws-cpp-sdk-core.so

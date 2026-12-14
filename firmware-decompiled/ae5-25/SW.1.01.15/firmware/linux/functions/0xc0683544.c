@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 napi_complete_done、napi_gro_receive 的调用。
+// 功能：GRO cell的NAPI poll：从每cpu队列取报文交napi_gro_receive，完成后napi_complete_done。
 // 名称：gro_cell_poll
 // 地址：0xc0683544
 // 组件：Linux

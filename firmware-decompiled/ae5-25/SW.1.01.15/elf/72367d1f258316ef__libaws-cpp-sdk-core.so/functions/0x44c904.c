@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_proxy_negotiator_get_retry_directive 的调用。
+// 功能：查询顺序代理策略的重试指令：若当前还有步骤，获取当前策略的重试指令，值为 2 时返回 2，否则返回 1；无当前步骤返回 0
 // 名称：FUN_0044c904
 // 地址：0x44c904
 // 组件：libaws-cpp-sdk-core.so

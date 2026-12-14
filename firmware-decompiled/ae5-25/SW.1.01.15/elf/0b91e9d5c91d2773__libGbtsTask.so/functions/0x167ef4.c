@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedTimerSet 的调用。
+// 功能：实现 CsrBtAvSuspendReqHandler：处理相关业务逻辑；调用 FUN_0016556c、CsrPmemAlloc、FUN_001668ac、CsrSchedTimerSet、CsrPmemFree，操作全局量 DAT_002dc6c0、LAB_00168044，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvSuspendReqHandler
 // 地址：0x167ef4
 // 组件：libGbtsTask.so

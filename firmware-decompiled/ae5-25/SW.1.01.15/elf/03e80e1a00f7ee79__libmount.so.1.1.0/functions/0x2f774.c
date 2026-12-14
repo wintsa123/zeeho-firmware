@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、mnt_context_switch_target_ns 的调用。
+// 功能：实现 mnt_context_do_umount：中止执行流程或报告断言失败；调用 __assert_fail、mnt_context_switch_target_ns、mnt_fs_get_srcpath、mnt_fs_get_target、getpid，使用字符串 "cxt"，并访问全局量 LAB_0002fa9a，根据条件分支处理。
 // 名称：mnt_context_do_umount
 // 地址：0x2f774
 // 组件：libmount.so.1.1.0

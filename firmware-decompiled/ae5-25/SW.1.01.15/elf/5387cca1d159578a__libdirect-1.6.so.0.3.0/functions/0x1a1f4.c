@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_vsnprintf、direct_malloc 的调用。
+// 功能：实现 direct_print：输出日志或调试信息；调用 direct_vsnprintf、direct_malloc、direct_free，根据条件分支处理，读写参数对象字段。
 // 名称：direct_print
 // 地址：0x1a1f4
 // 组件：libdirect-1.6.so.0.3.0

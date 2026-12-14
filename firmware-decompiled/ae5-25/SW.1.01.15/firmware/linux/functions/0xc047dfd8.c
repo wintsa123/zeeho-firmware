@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：检查旧 VMA 的 anon_vma 是否可供合并后的 VMA 复用：相邻 VMA 的 anon_vma 兼容且旧 VMA 的 anon_vma_chain 仅一个节点时返回旧 anon_vma，否则 NULL。
 // 名称：reusable_anon_vma
 // 地址：0xc047dfd8
 // 组件：Linux

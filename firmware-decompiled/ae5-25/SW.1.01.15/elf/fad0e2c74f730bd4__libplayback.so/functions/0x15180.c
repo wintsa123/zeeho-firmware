@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 durationChanged 的调用。
+// 功能：实现 durationChanged：处理相关业务逻辑；调用 playback::ClientPlayer::durationChanged，返回处理结果。
 // 名称：durationChanged
 // 地址：0x15180
 // 组件：libplayback.so

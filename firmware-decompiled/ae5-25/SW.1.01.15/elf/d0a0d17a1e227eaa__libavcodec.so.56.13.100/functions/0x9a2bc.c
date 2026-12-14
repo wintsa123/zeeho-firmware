@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、av_dict_set 的调用。
+// 功能：实现 av_packet_unpack_dictionary：处理相关业务逻辑；调用 strlen、av_dict_set，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：av_packet_unpack_dictionary
 // 地址：0x9a2bc
 // 组件：libavcodec.so.56.13.100

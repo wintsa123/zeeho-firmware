@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、CARRY4 的调用。
+// 功能：执行 IPv4 GRO 聚合：拉取 IP 头并校验 IPv4 头与校验和，比对地址、协议、TOS、IP ID 等匹配同流 skb，合并长度并更新校验和与 ID，返回聚合结果、-EINPROGRESS 或 -EPROTO。
 // 名称：inet_gro_receive
 // 地址：0xc067aad0
 // 组件：Linux

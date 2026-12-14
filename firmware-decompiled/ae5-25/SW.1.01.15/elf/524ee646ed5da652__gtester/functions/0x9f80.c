@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_unix_open_pipe、g_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g_unix_open_pipe、g_log、g_clear_error、g_malloc、g_strdup_printf，使用字符串 "Failed to open pipe for test binary: %s: %s"，并访问全局量 DAT_0001522c，根据条件分支处理。
 // 名称：FUN_00009f80
 // 地址：0x9f80
 // 组件：gtester

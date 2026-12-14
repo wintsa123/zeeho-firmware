@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_region_is_poisoned 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __asan_region_is_poisoned，返回处理结果。
 // 名称：FUN_000d60b8
 // 地址：0xd60b8
 // 组件：libasan.so.5.0.0

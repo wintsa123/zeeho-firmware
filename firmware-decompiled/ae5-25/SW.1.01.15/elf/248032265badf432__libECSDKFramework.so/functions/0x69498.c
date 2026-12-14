@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：ECSDKToolKitImpl::generateQRCodeUrl，构造二维码生成事件并投递。
 // 名称：generateQRCodeUrl
 // 地址：0x69498
 // 组件：libECSDKFramework.so

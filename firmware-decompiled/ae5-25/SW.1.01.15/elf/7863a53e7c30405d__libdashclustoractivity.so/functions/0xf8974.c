@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QString 的调用。
+// 功能：BaseWidget::appCallComing(_BTAddr,QString,QString)：来电事件通知；取 this+0x44 的界面对象，经其 vtable+0x118 的接口转发两个 QString 参数（调用前后对 QString 引用计数 ref/析构）。
 // 名称：appCallComing
 // 地址：0xf8974
 // 组件：libdashclustoractivity.so

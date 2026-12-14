@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_freezable、kthread_should_stop 的调用。
+// 功能：kcompactd 内核线程：循环等待 kthread_should_stop/冻结，按需对 zone 执行 compaction。
 // 名称：kcompactd
 // 地址：0xc0477f94
 // 组件：Linux

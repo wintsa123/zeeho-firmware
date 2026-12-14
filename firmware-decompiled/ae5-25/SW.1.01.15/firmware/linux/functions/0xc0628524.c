@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pskb_expand_head、skb_mac_gso_segment 的调用。
+// 功能：对单个 skb 执行 GSO 分段：按标志位校验 GSO 类型与封装状态，必要时展开数据区，计算传输层负载长度并调用 skb_mac_gso_segment 生成分段，异常时发出 offload 告警。
 // 名称：__skb_gso_segment
 // 地址：0xc0628524
 // 组件：Linux

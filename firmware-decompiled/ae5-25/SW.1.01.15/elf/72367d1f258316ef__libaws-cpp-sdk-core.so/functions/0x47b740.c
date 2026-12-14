@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_free 的调用。
+// 功能：执行可选清理回调，释放 EVP_PKEY 并清空对应指针
 // 名称：FUN_0047b740
 // 地址：0x47b740
 // 组件：libaws-cpp-sdk-core.so

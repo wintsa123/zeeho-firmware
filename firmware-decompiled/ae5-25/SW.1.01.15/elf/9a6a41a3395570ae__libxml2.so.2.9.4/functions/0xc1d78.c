@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFindCharEncodingHandler、xmlOutputBufferCreateFilename 的调用。
+// 功能：实现 xmlSaveFormatFileEnc：转换、编码或序列化数据；调用 xmlFindCharEncodingHandler、xmlOutputBufferCreateFilename、memset、FUN_000bf6a8、FUN_000c1434，操作全局量 LAB_000c1d96，根据条件分支处理，读写参数对象字段。
 // 名称：xmlSaveFormatFileEnc
 // 地址：0xc1d78
 // 组件：libxml2.so.2.9.4

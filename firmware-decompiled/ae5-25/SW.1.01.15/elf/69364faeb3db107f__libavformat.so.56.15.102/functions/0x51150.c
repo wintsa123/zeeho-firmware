@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_seek、CARRY4、FUN_0004f404、FUN_00050840、av_log，使用字符串 "Max EBML element depth (%d) reached, cannot p…"，并访问全局量 LAB_000511d2，根据条件分支处理。
 // 名称：FUN_00051150
 // 地址：0x51150
 // 组件：libavformat.so.56.15.102

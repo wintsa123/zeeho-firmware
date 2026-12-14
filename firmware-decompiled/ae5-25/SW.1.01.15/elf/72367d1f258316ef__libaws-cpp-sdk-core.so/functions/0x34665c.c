@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Destroy、cJSON_AS4CPP_CreateBool 的调用。
+// 功能：Document::AsBool(bool)：释放旧根，用 cJSON_CreateBool 创建对应布尔值 JSON 并设为当前文档根。
 // 名称：AsBool
 // 地址：0x34665c
 // 组件：libaws-cpp-sdk-core.so

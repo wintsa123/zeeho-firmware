@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按 scsi_device_state 枚举值遍历状态表，返回对应的可读状态名字符串，未知状态返回 NULL。
 // 名称：scsi_device_state_name
 // 地址：0xc059dcfc
 // 组件：Linux

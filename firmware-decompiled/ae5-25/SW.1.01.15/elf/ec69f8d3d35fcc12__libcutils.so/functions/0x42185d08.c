@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4218563a。
+// 功能：实现 __system_property_foreach：处理相关业务逻辑；调用 FUN_4218563a，操作全局量 DAT_421982dc，根据条件分支处理，包含循环遍历。
 // 名称：__system_property_foreach
 // 地址：0x42185d08
 // 组件：libcutils.so

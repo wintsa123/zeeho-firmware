@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、Message::GetString_abi_cxx11_ 的调用。
+// 功能：通过 testing::Message 流式格式化 long long 并返回得到的字符串。
 // 名称：StreamableToString<long_long>
 // 地址：0xbed2e
 // 组件：libtesting-resources.so

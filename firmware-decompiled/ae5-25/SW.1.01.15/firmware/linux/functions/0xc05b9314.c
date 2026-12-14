@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 recursively_mark_NOTATTACHED 的调用。
+// 功能：递归把 USB 设备及其子设备标记为 NOTATTACHED，用于断开清理。
 // 名称：recursively_mark_NOTATTACHED
 // 地址：0xc05b9314
 // 组件：Linux

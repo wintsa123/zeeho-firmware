@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__memzero 的调用。
+// 功能：查询 RSS 哈希/流分类规则：拷贝命令结构，调用驱动 get_rxnfc，按规则类型分配缓冲并回写结果和规则数组。
 // 名称：ethtool_get_rxnfc
 // 地址：0xc062acd4
 // 组件：Linux

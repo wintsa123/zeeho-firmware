@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：读取 socket 对应文件的 UID：在 RCU 保护下取 sk_socket->file->f_cred->uid，避免文件被并发释放。
 // 名称：sock_i_uid
 // 地址：0xc061888c
 // 组件：Linux

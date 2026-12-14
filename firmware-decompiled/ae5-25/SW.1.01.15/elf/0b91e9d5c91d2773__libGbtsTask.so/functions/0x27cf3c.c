@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_conn_find、att_pkt_create 的调用。
+// 功能：实现 att_execute_write_req：解析输入并执行相应处理流程；调用 att_conn_find、att_pkt_create、write_uint8、att_pkt_send、att_execute_write_cfm，操作全局量 LAB_0027cfac，根据条件分支处理，读写参数对象字段。
 // 名称：att_execute_write_req
 // 地址：0x27cf3c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getopt_long、signal 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 getopt_long、signal、__android_log_print、memset、sigaction，使用字符串 "hb:d:"，并访问全局量 DAT_000230b4，根据条件分支处理。
 // 名称：FUN_00011350
 // 地址：0x11350
 // 组件：bluetooth_server

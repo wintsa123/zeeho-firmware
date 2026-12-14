@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_read32 的调用。
+// 功能：实现 rtw_halmac_read_mem：查询、读取或获取所需数据；调用 printk、_rtw_read32、_rtw_memcpy、_rtw_read8、_rtw_read16，使用字符串 "%s%sRTW: ERROR pmem is NULL "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_halmac_read_mem
 // 地址：0xb5228
 // 组件：8733bs.ko

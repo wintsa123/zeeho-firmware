@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_netdevice_notifier、unregister_pernet_subsys 的调用。
+// 功能：IPv6 路由子系统退出清理：注销 pernet 子系统与设备通知，执行 xfrm 终结、GC 清理并销毁缓存。
 // 名称：ip6_route_cleanup
 // 地址：0xc06a6f18
 // 组件：Linux

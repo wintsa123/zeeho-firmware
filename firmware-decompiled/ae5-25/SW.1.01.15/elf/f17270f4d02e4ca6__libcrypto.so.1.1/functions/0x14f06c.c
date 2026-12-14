@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_pop_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OPENSSL_sk_pop_free，读写参数对象字段。
 // 名称：FUN_0014f06c
 // 地址：0x14f06c
 // 组件：libcrypto.so.1.1

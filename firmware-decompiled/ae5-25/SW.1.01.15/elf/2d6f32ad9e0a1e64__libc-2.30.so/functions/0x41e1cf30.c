@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_41e1cb20、__assert_fail、FUN_41e1cba4、FUN_41e1cc54、FUN_41e1cecc，使用字符串 "conf->__refcount > 0"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41e1cf30
 // 地址：0x41e1cf30
 // 组件：libc-2.30.so

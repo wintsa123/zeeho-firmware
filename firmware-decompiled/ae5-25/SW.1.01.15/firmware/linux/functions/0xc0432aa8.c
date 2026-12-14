@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_group_set_shares 的调用。
+// 功能：写入 CPU cgroup shares：把 u64 参数传给 sched_group_set_shares 更新组权重，失败返回错误码。
 // 名称：cpu_shares_write_u64
 // 地址：0xc0432aa8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vma_compute_subtree_gap 的调用。
+// 功能：VMA gap 红黑树旋转回调：旋转后调用 vma_compute_subtree_gap 重算新旧节点的子树最大间隙并写回。
 // 名称：vma_gap_callbacks_rotate
 // 地址：0xc047dc40
 // 组件：Linux

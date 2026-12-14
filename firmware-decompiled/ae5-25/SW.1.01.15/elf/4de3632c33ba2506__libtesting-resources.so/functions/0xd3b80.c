@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：从描述器二元组中取出第 0 项 MatcherBase<string> const* 指针并返回其引用。
 // 名称：__get_helper<0u,testing::internal::MatcherBase<std::__cxx11::string>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>
 // 地址：0xd3b80
 // 组件：libtesting-resources.so

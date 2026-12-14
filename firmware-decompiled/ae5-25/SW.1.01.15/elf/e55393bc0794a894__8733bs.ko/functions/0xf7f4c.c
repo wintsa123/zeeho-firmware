@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_efuse_one_byte_read、phydm_set_power_trim_offset_8822c 的调用。
+// 功能：实现 phydm_get_set_power_trim_offset_8822c：查询、读取或获取所需数据；调用 odm_efuse_one_byte_read、phydm_set_power_trim_offset_8822c、printk，使用字符串 "%s%sRTW: [RF] [kfree] 8822c power trim flag:0…"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_get_set_power_trim_offset_8822c
 // 地址：0xf7f4c
 // 组件：8733bs.ko

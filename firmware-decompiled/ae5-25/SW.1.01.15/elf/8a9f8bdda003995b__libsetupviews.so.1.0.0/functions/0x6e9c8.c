@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 4 处的操作。
+// 功能：QSharedPointer<QList<QSharedPointer<SetupItem>>>::clear：清零共享指针并在原控制块非空时释放其引用。
 // 名称：clear
 // 地址：0x6e9c8
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __libc_clntudp_bufcreate 的调用。
+// 功能：实现 clntudp_create：初始化、分配或创建对象并建立所需关联；调用 __libc_clntudp_bufcreate，返回处理结果。
 // 名称：clntudp_create
 // 地址：0x41e24ef8
 // 组件：libc-2.30.so

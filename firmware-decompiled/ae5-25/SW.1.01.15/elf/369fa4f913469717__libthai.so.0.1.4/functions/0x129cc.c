@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、th_brk 的调用。
+// 功能：实现 th_brk_line：处理相关业务逻辑；调用 strlen、malloc、th_brk、strcpy、free，操作全局量 LAB_00012a40，根据条件分支处理，包含循环遍历。
 // 名称：th_brk_line
 // 地址：0x129cc
 // 组件：libthai.so.0.1.4

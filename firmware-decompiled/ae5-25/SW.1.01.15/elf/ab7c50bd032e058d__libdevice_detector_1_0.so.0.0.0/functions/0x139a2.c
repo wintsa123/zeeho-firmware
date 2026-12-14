@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 do_move_backward：复制、移动或整理数据；操作全局量 LAB_0001366c。
 // 名称：do_move_backward
 // 地址：0x139a2
 // 组件：libdevice_detector_1_0.so.0.0.0

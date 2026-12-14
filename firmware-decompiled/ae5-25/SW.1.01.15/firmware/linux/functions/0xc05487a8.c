@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、DataSynchronizationBarrier 的调用。
+// 功能：GPIO 控制器恢复：把挂起时保存的寄存器快照写回硬件——向 0x340/800/0x300 各 6 个寄存器写入快照值|0xffff0000，写回 0x32e4/0x32e8/0x32ec 三个寄存器，并对 0x80 起 12 个寄存器仅在值不同时写回（同样|0xffff0000），最后 kfree 快照缓冲。
 // 名称：gpio_resume
 // 地址：0xc05487a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：inode 释放时截断其全部页缓存，按 mapping 状态调用 truncate_inode_pages_range。
 // 名称：truncate_inode_pages_final
 // 地址：0xc046d074
 // 组件：Linux

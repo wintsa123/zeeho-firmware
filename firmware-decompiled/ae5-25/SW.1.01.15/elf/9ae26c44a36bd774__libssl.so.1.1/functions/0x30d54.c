@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
+// 功能：实现 SSL_CIPHER_description：处理相关业务逻辑；调用 CRYPTO_malloc、ERR_put_error、FUN_00035578、SEED、AESCCM8，使用字符串 "ssl/ssl_ciph.c"，并访问全局量 LAB_00030ed2，按多分支选择处理路径。
 // 名称：SSL_CIPHER_description
 // 地址：0x30d54
 // 组件：libssl.so.1.1

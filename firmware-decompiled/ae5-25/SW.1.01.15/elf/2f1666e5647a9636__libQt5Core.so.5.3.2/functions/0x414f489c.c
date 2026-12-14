@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime、detach 的调用。
+// 功能：实现 fromMSecsSinceEpoch：处理相关业务逻辑；调用 QDateTime::fromMSecsSinceEpoch、QDateTime、detach、FUN_414f20e4、setMSecsSinceEpoch，返回处理结果。
 // 名称：fromMSecsSinceEpoch
 // 地址：0x414f489c
 // 组件：libQt5Core.so.5.3.2

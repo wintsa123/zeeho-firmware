@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 ex_halbtc8821c2ant_ips_notify：处理相关业务逻辑；调用 printk、FUN_0010b7aa、FUN_0010ca70、FUN_0010db8c、FUN_0010d972，使用字符串 "%s%sRTW: %s"，根据条件分支处理，读写参数对象字段。
 // 名称：ex_halbtc8821c2ant_ips_notify
 // 地址：0x111f04
 // 组件：8821cs.ko

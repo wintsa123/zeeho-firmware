@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NCONF_get_section、OPENSSL_sk_num 的调用。
+// 功能：实现 X509V3_EXT_add_nconf_sk：设置、写入或发送数据；调用 NCONF_get_section、OPENSSL_sk_num、OPENSSL_sk_value、X509V3_EXT_nconf、X509_EXTENSION_get_object，操作全局量 LAB_0016a338，根据条件分支处理，包含循环遍历。
 // 名称：X509V3_EXT_add_nconf_sk
 // 地址：0x16a31c
 // 组件：libcrypto.so.1.1

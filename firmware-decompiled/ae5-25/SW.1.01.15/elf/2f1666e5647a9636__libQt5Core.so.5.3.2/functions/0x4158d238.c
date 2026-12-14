@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：实现 __rotate_adaptive<int*,int*,int>：处理相关业务逻辑；调用 std::__rotate_adaptive<int*, int*, int>、std::__rotate_adaptive<int*,int*,int>、__copy_move<true,true,std::random_access_iterator_tag>::__copy_m<int>、move_backward<int*,int*>、_V2::__rotate<int*>，根据条件分支处理。
 // 名称：__rotate_adaptive<int*,int*,int>
 // 地址：0x4158d238
 // 组件：libQt5Core.so.5.3.2

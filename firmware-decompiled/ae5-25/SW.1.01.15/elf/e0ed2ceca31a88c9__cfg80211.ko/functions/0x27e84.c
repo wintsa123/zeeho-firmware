@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl80211_send_auth_timeout、cfg80211_sme_auth_timeout 的调用。
+// 功能：实现 cfg80211_auth_timeout：执行同步、等待或加解锁操作；调用 nl80211_send_auth_timeout、cfg80211_sme_auth_timeout、func_0x00027e80、nl80211_send_assoc_timeout、cfg80211_sme_assoc_timeout，使用字符串 "net/wireless/core.h"，并访问全局量 LAB_00027ef0，根据条件分支处理。
 // 名称：cfg80211_auth_timeout
 // 地址：0x27e84
 // 组件：cfg80211.ko

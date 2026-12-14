@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、std::chrono::_V2::system_clock::now 的调用。
+// 功能：实现 wait_async：执行同步、等待或加解锁操作；调用 CarbitECSDK::SignalEvent::wait_async、pthread_mutex_lock、std::__throw_system_error、std::chrono::_V2::system_clock::now、__aeabi_ldivmod，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：wait_async
 // 地址：0x187a94
 // 组件：libECSDK.so

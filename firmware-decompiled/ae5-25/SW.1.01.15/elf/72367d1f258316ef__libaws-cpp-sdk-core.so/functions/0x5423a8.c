@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_set_padding、EVP_DecryptInit_ex 的调用。
+// 功能：s2n 复合密码 aes256SHA256 设置加密密钥；入参 param_1、param_2，主要调用 EVP_CIPHER_CTX_set_padding、FUN_0054136a、EVP_DecryptInit_ex，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_005423a8
 // 地址：0x5423a8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_item_set_name 的调用。
+// 功能：初始化 config_group 的项与类型名：建立默认组链表并调用 config_item_set_name 设置名称。
 // 名称：config_group_init_type_name
 // 地址：0xc04d18ec
 // 组件：Linux

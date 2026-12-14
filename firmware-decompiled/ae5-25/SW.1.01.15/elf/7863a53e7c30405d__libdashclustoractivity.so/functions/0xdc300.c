@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slot_shortClick 的调用。
+// 功能：PasswordUL::clickDown：下键点击处理；条件同 clickUp 时调用 slot_shortClick(this,2)，始终返回 1。
 // 名称：clickDown
 // 地址：0xdc300
 // 组件：libdashclustoractivity.so

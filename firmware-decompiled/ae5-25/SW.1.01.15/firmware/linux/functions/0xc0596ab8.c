@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_bios_ptable、scsi_partsize_part_0 的调用。
+// 功能：为 SCSI 磁盘提供 BIOS 兼容几何参数（C/H/S），从分区表和容量推导。
 // 名称：scsicam_bios_param
 // 地址：0xc0596ab8
 // 组件：Linux

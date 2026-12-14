@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：拉起 tty_port 的 DTR/RTS 调制解调控制线：调用 port->ops->dtr_rts(port,1)
 // 名称：tty_port_raise_dtr_rts
 // 地址：0xc055855c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 evict、_cond_resched 的调用。
+// 功能：处理待销毁 inode 链表：逐个调用 evict，循环中 _cond_resched 让出 CPU。
 // 名称：dispose_list
 // 地址：0xc04a2f38
 // 组件：Linux

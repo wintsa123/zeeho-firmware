@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyleOptionButton::QStyleOptionButton、initStyleOption 的调用。
+// 功能：实现 hitButton：处理相关业务逻辑；调用 QRadioButton::hitButton、QStyleOptionButton::QStyleOptionButton、initStyleOption、QWidget::style、QRect::contains，返回处理结果。
 // 名称：hitButton
 // 地址：0x418f142a
 // 组件：libQt5Widgets.so.5.3.2

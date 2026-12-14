@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_release、aws_credentials_provider_invoke_shutdown_callback 的调用。
+// 功能：销毁静态凭证提供者：释放上下文保存的 credentials，调用关停回调并释放提供者内存。
 // 名称：FUN_00418890
 // 地址：0x418890
 // 组件：libaws-cpp-sdk-core.so

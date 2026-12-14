@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_get_entry_count、aws_hash_table_init 的调用。
+// 功能：解析端点规则的响应头表：遍历源头部表达式，求值并插入结果哈希表；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054e8c8
 // 地址：0x54e8c8
 // 组件：libaws-cpp-sdk-core.so

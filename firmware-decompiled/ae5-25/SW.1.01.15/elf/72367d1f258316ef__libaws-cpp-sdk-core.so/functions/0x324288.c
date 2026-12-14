@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::size、__assert_fail 的调用。
+// 功能：按 scheme、authority、path、query 顺序拼出完整 URI 字符串，路径编码方式由布尔参数选择
 // 名称：GetURIString[abi:cxx11]
 // 地址：0x324288
 // 组件：libaws-cpp-sdk-core.so

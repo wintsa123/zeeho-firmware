@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_reserved_area 的调用。
+// 功能：释放 init 段内存：把 unused kernel 区域填入 0xe7fddef0 作为 poison，再调用 free_reserved_area 归还
 // 名称：free_initmem
 // 地址：0xc0412d28
 // 组件：Linux

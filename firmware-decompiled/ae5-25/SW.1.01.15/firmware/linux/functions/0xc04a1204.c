@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、warn_slowpath_null 的调用。
+// 功能：umount 时的 d_walk 回调：若 dentry 仍有 inode 引用（未释放），printk 打印 BUG 信息并触发 WARN，提示仍有 dentry 在挂载树中。
 // 名称：umount_check
 // 地址：0xc04a1204
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now、ShutdownSdkClient 的调用。
+// 功能：实现 wait_for<long_long,std::ratio<1ll,1000ll>,Aws::Client::ClientWithAsyncTemplateMethods<Aws::S3::S3…：清理、释放相关资源或注销对象；调用 ShutdownSdkClient、lambda、_lambda、std::ratio<1ll,1000000000ll>>,long_long,std::ratio<1ll,1000ll>>、std::chrono::_V2::steady_clock::now，根据条件…
 // 名称：wait_for<long_long,std::ratio<1ll,1000ll>,Aws::Client::ClientWithAsyncTemplateMethods<Aws::S3::S3Client>::ShutdownSdkClient(void*,long_long)::{lambda()#1}>
 // 地址：0x2dc892
 // 组件：libaws-cpp-sdk-s3.so

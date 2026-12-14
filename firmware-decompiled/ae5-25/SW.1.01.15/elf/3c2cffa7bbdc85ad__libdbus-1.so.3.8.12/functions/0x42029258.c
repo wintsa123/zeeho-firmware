@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_set_error 的调用。
+// 功能：实现 dbus_signature_validate：检查条件或比较数据并返回判断结果；调用 FUN_4202d504、FUN_42020658、FUN_42020cb0、dbus_set_error，使用字符串 "org.freedesktop.DBus.Error.InvalidSignature"，根据条件分支处理，返回处理结果。
 // 名称：dbus_signature_validate
 // 地址：0x42029258
 // 组件：libdbus-1.so.3.8.12

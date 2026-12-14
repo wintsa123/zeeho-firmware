@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scnprintf 的调用。
+// 功能：sysfs uniq 属性读取：通过 scnprintf 返回输入设备唯一标识字符串（缺省为空）。
 // 名称：input_dev_show_uniq
 // 地址：0xc05e51b0
 // 组件：Linux

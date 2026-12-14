@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 of_css、strim 的调用。
+// 功能：写 pids.max：解析 max 或不超过 0x8001 的数值，加锁更新 pids css 的 max 字段，超限或非法输入返回 -EINVAL。
 // 名称：pids_max_write
 // 地址：0xc045ba00
 // 组件：Linux

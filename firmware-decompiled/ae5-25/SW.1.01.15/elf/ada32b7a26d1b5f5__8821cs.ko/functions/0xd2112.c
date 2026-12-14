@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_avg_phystatus_init 的调用。
+// 功能：实现 phydm_rx_phy_status_init：初始化、分配或创建对象并建立所需关联；调用 phydm_avg_phystatus_init，读写参数对象字段。
 // 名称：phydm_rx_phy_status_init
 // 地址：0xd2112
 // 组件：8821cs.ko

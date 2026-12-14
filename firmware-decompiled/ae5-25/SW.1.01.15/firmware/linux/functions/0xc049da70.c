@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、CARRY4 的调用。
+// 功能：处理预留空间的 ioctl（FS_IOC_RESVSP/RESVSP64 等）：从用户复制 space_resv 参数，检查文件是否支持 fallocate，调用 vfs_fallocate(FALLOC_FL_KEEP_SIZE) 在指定 offset/len 预留空间。
 // 名称：ioctl_preallocate
 // 地址：0xc049da70
 // 组件：Linux

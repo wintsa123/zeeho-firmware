@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、aws_fatal_assert 的调用。
+// 功能：为 C 接口登记 ChannelHandler：断言 this 等于传入 shared_ptr 的裸指针，把该 shared_ptr 保存到对象成员并返回 C 侧句柄（this+4）。
 // 名称：SeatForCInterop
 // 地址：0x40182c
 // 组件：libaws-cpp-sdk-core.so

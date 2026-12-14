@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strerror 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000204c8、FUN_000a0a1e、FUN_000a1bcc、memset、FUN_0009165c，使用字符串 "DPP: No chirp response received"，并访问全局量 LAB_000a3606，根据条件分支处理。
 // 名称：FUN_000a364c
 // 地址：0xa364c
 // 组件：wpa_supplicant

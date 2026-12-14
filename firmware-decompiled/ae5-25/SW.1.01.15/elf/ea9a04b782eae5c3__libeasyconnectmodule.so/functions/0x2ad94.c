@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、easyconnect_service::ECIntegration::sendTouchEvent 的调用。
+// 功能：EasyConnectModuleImpl::pointDispatch：打包触点参数并调用 gettimeofday，按事件码映射（0→1、1→2、2→0）后经 ECIntegration::sendTouchEvent 发送单点触摸事件，最后释放临时结构。
 // 名称：pointDispatch
 // 地址：0x2ad94
 // 组件：libeasyconnectmodule.so

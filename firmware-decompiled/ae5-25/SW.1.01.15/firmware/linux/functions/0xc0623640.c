@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：计算对称流哈希：flow dissect 后用 memcmp 比较两端地址/端口，将较小者置于前做规范化，再以 siphash 计算，使正反向流得到相同哈希。
 // 名称：__skb_get_hash_symmetric
 // 地址：0xc0623640
 // 组件：Linux

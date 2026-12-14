@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_find_type、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_find_type、ERR_put_error、BIO_ctrl、EVP_MD_CTX_md、EVP_MD_type，使用字符串 "crypto/pkcs7/pk7_doit.c"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0012c890
 // 地址：0x12c890
 // 组件：libcrypto.so.1.1

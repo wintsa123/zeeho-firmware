@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：清空普通 QR 帧缓存：释放 40 个缓存槽并置空。
 // 名称：QRspec_clearCache
 // 地址：0x41ea9ee4
 // 组件：libcomviews.so.1.0.0

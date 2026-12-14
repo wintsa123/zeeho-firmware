@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 png_get_io_ptr、QImageIOHandler::device、QIODevice::read、png_error，使用字符串 "Read Error"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b07886
 // 地址：0x41b07886
 // 组件：libQt5Gui.so.5.3.2

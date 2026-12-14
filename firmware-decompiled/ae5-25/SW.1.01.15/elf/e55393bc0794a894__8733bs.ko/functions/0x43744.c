@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、rtw_yield_os 的调用。
+// 功能：实现 LPS_Leave_check：检查条件或比较数据并返回判断结果；调用 _rtw_get_current_time、rtw_yield_os、_rtw_down_sema、ATOMIC_READ、_rtw_up_sema，使用字符串 "%s%sRTW: ERROR Wait for cpwm event than 100 …"，根据条件分支处理，包含循环遍历。
 // 名称：LPS_Leave_check
 // 地址：0x43744
 // 组件：8733bs.ko

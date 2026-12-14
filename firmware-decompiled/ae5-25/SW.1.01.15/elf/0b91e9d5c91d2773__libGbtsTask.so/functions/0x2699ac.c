@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_find_by_cid、sm_pairing_complete 的调用。
+// 功能：实现 sm_datawrite_cfm：处理相关业务逻辑；调用 sm_find_by_cid、sm_pairing_complete、sm_pdu_from_air、__stack_chk_fail，操作全局量 LAB_002699d6、LAB_00269a1c，根据条件分支处理。
 // 名称：sm_datawrite_cfm
 // 地址：0x2699ac
 // 组件：libGbtsTask.so

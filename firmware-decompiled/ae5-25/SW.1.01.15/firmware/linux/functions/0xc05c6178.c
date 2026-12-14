@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断设备字符串 sysfs 属性是否可见：manufacturer/product/serial 属性仅当对应字符串缓存存在时显示其权限位。
 // 名称：dev_string_attrs_are_visible
 // 地址：0xc05c6178
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf 的调用。
+// 功能：实现 gcoOS_HexStrToInt：处理相关业务逻辑；调用 __isoc99_sscanf，操作全局量 DAT_0003a0d0。
 // 名称：gcoOS_HexStrToInt
 // 地址：0x36288
 // 组件：libGAL.so

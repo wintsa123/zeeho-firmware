@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：将单条测试开始事件转发给所有已注册监听器。
 // 名称：OnTestStart
 // 地址：0xad984
 // 组件：libtesting-resources.so

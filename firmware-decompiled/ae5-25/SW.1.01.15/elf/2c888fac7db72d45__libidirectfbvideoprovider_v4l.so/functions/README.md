@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 56 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 56 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x10fc8 → 0x10fec → 0x11018 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10fb0 → 0x10fbc → 0x11214 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -56,19 +56,19 @@
 | [0x10f88](0x10f88.c) | `<EXTERNAL>::direct_messages_info` | 通过过程链接表转发对 direct\_messages\_info 的调用。 | 已注释 | — |
 | [0x10f94](0x10f94.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
 | [0x10fa0](0x10fa0.c) | `<EXTERNAL>::direct_free` | 通过过程链接表转发对 direct\_free 的调用。 | 已注释 | — |
-| [0x10fb0](0x10fb0.c) | `IDirectFBVideoProvider_V4L_dtor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x10fbc](0x10fbc.c) | `IDirectFBVideoProvider_V4L_ctor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x10fb0](0x10fb0.c) | `IDirectFBVideoProvider_V4L_dtor` | 实现 IDirectFBVideoProvider\_V4L\_dtor：处理相关业务逻辑；操作全局量 LAB\_00010e54、PTR\_s\_HxDpG\_000230d4。 | 已确认（静态）、重点复核 | — |
+| [0x10fbc](0x10fbc.c) | `IDirectFBVideoProvider_V4L_ctor` | 实现 IDirectFBVideoProvider\_V4L\_ctor：处理相关业务逻辑；操作全局量 LAB\_00010f58、PTR\_s\_HxDpG\_000230d4。 | 已确认（静态）、重点复核 | — |
 | [0x10fc8](0x10fc8.c) | `FUN_00010fc8` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x10fec](0x10fec.c) | `FUN_00010fec` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11018](0x11018.c) | `FUN_00011018` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1104c](0x1104c.c) | `_FINI_0` | ELF 退出清理，0x230ec 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10f94 调用 \_\_cxa\_finalize，再调用 0x10fec 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1108c](0x1108c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11214](0x11214.c) | `FUN_00011214` | 功能未能确认；可见对 direct\_free 的调用。 | 待确认 | — |
-| [0x11230](0x11230.c) | `FUN_00011230` | 功能未能确认；可见对 ioctl、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x11540](0x11540.c) | `FUN_00011540` | 功能未能确认；可见对 direct\_thread\_join、direct\_thread\_destroy 的调用。 | 待确认 | — |
-| [0x11648](0x11648.c) | `FUN_00011648` | 功能未能确认；可见对 ioctl、fusion\_ref\_up 的调用。 | 待确认 | — |
-| [0x119f8](0x119f8.c) | `FUN_000119f8` | 功能未能确认；可见在给定长度内比较字符串的操作。 | 待确认 | — |
-| [0x11a3c](0x11a3c.c) | `FUN_00011a3c` | 功能未能确认；可见对 munmap、close 的调用。 | 待确认 | — |
-| [0x11b08](0x11b08.c) | `FUN_00011b08` | 功能未能确认；可见对 dfb\_rectangle\_intersect、getenv 的调用。 | 待确认 | — |
-| [0x12160](0x12160.c) | `FUN_00012160` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012190） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x11214](0x11214.c) | `FUN_00011214` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct\_free，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11230](0x11230.c) | `FUN_00011230` | 内部函数：作为内部辅助例程执行数据处理；调用 ioctl、\_\_errno\_location、errno2result、direct\_messages\_perror，使用字符串 "DirectFB/Video4Linux: VIDIOCGPICT failed! "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11540](0x11540.c) | `FUN_00011540` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_mutex\_lock、pthread\_mutex\_unlock、direct\_thread\_join、direct\_thread\_destroy、ioctl，使用字符串 "DirectFB/Video4Linux: Could not stop capturin…"，并访问全局量 LAB\_000115ac，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11648](0x11648.c) | `FUN_00011648` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ioctl、fusion\_ref\_up、dfb\_surface\_lock\_buffer、dfb\_surface\_unlock\_buffer、dfb\_surface\_set\_field，使用字符串 "DirectFB/Video4Linux: dfb\_surface\_ref() faile…"，并访问全局量 LAB\_000117b4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x119f8](0x119f8.c) | `FUN_000119f8` | 内部函数：作为内部辅助例程执行数据处理；调用 strncmp，使用字符串 "/dev/video"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11a3c](0x11a3c.c) | `FUN_00011a3c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00011540、munmap、close、direct\_messages\_bug，使用字符串 "v4l\_deinit"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11b08](0x11b08.c) | `FUN_00011b08` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 dfb\_rectangle\_intersect、FUN\_00011540、pthread\_mutex\_lock、getenv、dfb\_surface\_lock\_buffer，使用字符串 "DFB\_V4L\_GRAB"，并访问全局量 LAB\_00011cca，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12160](0x12160.c) | `FUN_00012160` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00012198，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00012190） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x123e4](0x123e4.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

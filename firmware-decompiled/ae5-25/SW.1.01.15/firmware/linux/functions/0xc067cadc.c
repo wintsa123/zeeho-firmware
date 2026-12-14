@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_new_table、fib_trie_table 的调用。
+// 功能：为网络命名空间创建指定id的FIB表：在fib_table_hash对应桶位置分配fib_table（fib_trie_table），设置table id后返回。
 // 名称：fib_new_table
 // 地址：0xc067cadc
 // 组件：Linux

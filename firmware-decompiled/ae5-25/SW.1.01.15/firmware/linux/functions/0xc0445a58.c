@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：处理 getitimer 系统调用：按类型读取 real 或 CPU itimer 并转换为 timeval 输出
 // 名称：do_getitimer
 // 地址：0xc0445a58
 // 组件：Linux

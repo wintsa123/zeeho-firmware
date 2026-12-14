@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dev_info、print_hex_dump 的调用。
+// 功能：usbfs 传输跟踪日志：根据 setup/完成阶段、端点地址与方向，用 dev_info 打印端点号、传输类型、长度/状态，并可选转储数据。
 // 名称：snoop_urb.part.0
 // 地址：0xc05c8168
 // 组件：Linux

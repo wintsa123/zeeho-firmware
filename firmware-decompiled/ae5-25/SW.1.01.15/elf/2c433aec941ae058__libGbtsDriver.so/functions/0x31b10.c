@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAbcspEvent、driver_get_module 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrAbcspEvent、FUN_00031740、driver_get_module，操作全局量 LAB_00031da2、LAB_00031dc2，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_00031b10
 // 地址：0x31b10
 // 组件：libGbtsDriver.so

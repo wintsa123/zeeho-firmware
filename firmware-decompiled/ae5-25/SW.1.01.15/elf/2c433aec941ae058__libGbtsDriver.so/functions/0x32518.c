@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、CsrTransportBcspStop 的调用。
+// 功能：实现 CsrTransportBcspRestart：处理相关业务逻辑；调用 driver_get_log_level、fprintf、CsrTransportBcspStop、CsrAbcspDeinit、CsrAbcspInit，使用字符串 "[GOC-E] /* GocTransportBcspRestart …"，根据条件分支处理。
 // 名称：CsrTransportBcspRestart
 // 地址：0x32518
 // 组件：libGbtsDriver.so

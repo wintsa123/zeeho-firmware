@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003caec、FUN_00020dc4、FUN_0001ce28、FUN_0003ff0c、__errno_location，使用字符串 "FTP response timeout"，并访问全局量 LAB_00027f5c，根据条件分支处理。
 // 名称：FUN_00027ec4
 // 地址：0x27ec4
 // 组件：libcurl.so

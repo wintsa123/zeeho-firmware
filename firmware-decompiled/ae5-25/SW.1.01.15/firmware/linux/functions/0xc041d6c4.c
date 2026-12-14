@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递减 mm_users，归零时释放 AIO、内存映射、exe_file、模块引用，递减 mm_count 并在归零时 __mmdrop。
 // 名称：mmput
 // 地址：0xc041d6c4
 // 组件：Linux

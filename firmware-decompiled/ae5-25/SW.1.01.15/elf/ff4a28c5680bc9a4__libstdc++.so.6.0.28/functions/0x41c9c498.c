@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_unexpected、__cxxabiv1::__unexpected 的调用。
+// 功能：实现 unexpected：处理相关业务逻辑；调用 std::unexpected、get_unexpected、__cxxabiv1::__unexpected，返回处理结果。
 // 名称：unexpected
 // 地址：0x41c9c498
 // 组件：libstdc++.so.6.0.28

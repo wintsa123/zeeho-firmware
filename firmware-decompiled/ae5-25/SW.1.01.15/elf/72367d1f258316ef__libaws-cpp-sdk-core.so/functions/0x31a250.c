@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 cJSON_AS4CPP_ParseWithLengthOpts。
+// 功能：通过分配钩子申请 0x28 字节 cJSON 节点并把整块内存清零，供解析器构造新节点
 // 名称：FUN_0031a250
 // 地址：0x31a250
 // 组件：libaws-cpp-sdk-core.so

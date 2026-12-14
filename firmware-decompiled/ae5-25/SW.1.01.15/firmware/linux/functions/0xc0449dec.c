@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __getnstimeofday64、warn_slowpath_null 的调用。
+// 功能：读取当前墙上时间并填充 timespec64，实际计算委托给 __getnstimeofday64，并保留 timekeeping 挂起期间的告警检查。
 // 名称：getnstimeofday64
 // 地址：0xc0449dec
 // 组件：Linux

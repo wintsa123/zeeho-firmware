@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：比对已收扩展与扩展处理器的 IANA 编号，对缺少 recv 回调的扩展走缺失判定，否则建立载荷 stuffer 并调用 recv
 // 名称：FUN_004872b2
 // 地址：0x4872b2
 // 组件：libaws-cpp-sdk-core.so

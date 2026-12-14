@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、dm_free_downstream_primitive 的调用。
+// 功能：实现 CsrBtDmDeinit：清理、释放相关资源或注销对象；调用 CsrSchedMessageGet、dm_free_downstream_primitive、CsrPmemFree、dm_acl_deinit、dm_sm_deinit，操作全局量 LAB_002615da，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtDmDeinit
 // 地址：0x26159c
 // 组件：libGbtsTask.so

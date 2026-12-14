@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：实现 spsdc_drv_suspend：处理相关业务逻辑；调用 mutex_lock、mutex_unlock，读写参数对象字段，返回处理结果。
 // 名称：spsdc_drv_suspend
 // 地址：0x10650
 // 组件：spsdc.ko

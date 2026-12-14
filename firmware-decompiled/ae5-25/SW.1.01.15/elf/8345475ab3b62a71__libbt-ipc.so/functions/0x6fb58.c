@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：PBAP 客户端套接字发送：把缓冲区与长度交给已注册的 PBAP/GOEP 发送函数指针。
 // 名称：lib_pbap_client_socket_send
 // 地址：0x6fb58
 // 组件：libbt-ipc.so

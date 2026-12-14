@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QItemSelection::indexes 的调用。
+// 功能：实现 mapSelectionToSource：处理相关业务逻辑；调用 QAbstractProxyModel::mapSelectionToSource、QItemSelection::indexes、FUN_415819f8、FUN_41581ca8、FUN_41581a32，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mapSelectionToSource
 // 地址：0x415816cc
 // 组件：libQt5Core.so.5.3.2

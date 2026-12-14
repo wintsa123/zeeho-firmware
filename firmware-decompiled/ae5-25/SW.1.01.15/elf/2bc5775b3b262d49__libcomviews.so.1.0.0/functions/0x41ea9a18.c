@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：设置 FNC1 第一位置标志（仅普通 QR）。
 // 名称：QRinput_setFNC1First
 // 地址：0x41ea9a18
 // 组件：libcomviews.so.1.0.0

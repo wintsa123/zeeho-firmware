@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_event_loop_current_clock_time 的调用。
+// 功能：校验重试次数是否超限并计算下次重试延迟
 // 名称：FUN_00459c72
 // 地址：0x459c72
 // 组件：libaws-cpp-sdk-core.so

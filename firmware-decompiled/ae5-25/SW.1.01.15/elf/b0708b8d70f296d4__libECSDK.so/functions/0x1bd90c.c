@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_new_null、sk_num 的调用。
+// 功能：实现 PKCS7_add_attribute：设置、写入或发送数据；调用 sk_new_null、sk_num、sk_value、OBJ_obj2nid、X509_ATTRIBUTE_free，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：PKCS7_add_attribute
 // 地址：0x1bd90c
 // 组件：libECSDK.so

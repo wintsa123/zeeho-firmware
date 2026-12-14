@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_config_init、strcat 的调用。
+// 功能：实现 sp_config_get_string：查询、读取或获取所需数据；调用 memset、sp_config_init、strcat、strstr、strchr，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sp_config_get_string
 // 地址：0x22f38
 // 组件：libpfc_service.so

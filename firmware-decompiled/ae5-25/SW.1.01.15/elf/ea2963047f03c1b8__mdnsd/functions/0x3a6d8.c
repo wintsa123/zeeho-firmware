@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、close 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00036348、FUN_0003cd9c、FUN_00036bf4、FUN_00036314、FUN_00011df8，使用字符串 "request_callback: req->ts %d != t_complete PI…"，并访问全局量 LAB_0003a6fc，按多分支选择处理路径。
 // 名称：FUN_0003a6d8
 // 地址：0x3a6d8
 // 组件：mdnsd

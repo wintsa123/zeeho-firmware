@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Function_base::_Function_base 的调用。
+// 功能：为 GetAllFilePathsInDirectory 的文件收集回调构造 std::function 包装并登记管理函数。
 // 名称：FUN_003427d4
 // 地址：0x3427d4
 // 组件：libaws-cpp-sdk-core.so

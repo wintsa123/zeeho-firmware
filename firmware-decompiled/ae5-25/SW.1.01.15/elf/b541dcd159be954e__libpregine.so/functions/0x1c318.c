@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreTake、calloc 的调用。
+// 功能：实现 SOBJ_Initialization：处理相关业务逻辑；调用 GL_SemaphoreTake、calloc、__android_log_print、GL_SemaphoreGive、_SOBJ_FILE_Initialization，使用字符串 "StreamObject"，并访问全局量 LAB_0001c5ec，按多分支选择处理路径。
 // 名称：SOBJ_Initialization
 // 地址：0x1c318
 // 组件：libpregine.so

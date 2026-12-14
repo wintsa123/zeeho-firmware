@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map 的调用。
+// 功能：实现 Parameters[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::PutObjectByUrlRequest::Parameters_abi_cxx11_、map，读写参数对象字段，返回处理结果。
 // 名称：Parameters[abi:cxx11]
 // 地址：0x2080fc
 // 组件：libalibabacloud-oss-cpp-sdk.so

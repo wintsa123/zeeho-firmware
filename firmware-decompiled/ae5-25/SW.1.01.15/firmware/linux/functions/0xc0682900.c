@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、HintPreloadData 的调用。
+// 功能：根据收到的ICMP报文源/目的地址与identifier查找匹配的ping socket：查哈希表并校验端口，返回socket。
 // 名称：ping_lookup.constprop.0
 // 地址：0xc0682900
 // 组件：Linux

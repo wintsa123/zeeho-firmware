@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、page_mapping 的调用。
+// 功能：无 buffer 的页标脏实现：设置 PG_dirty、在 radix 树置脏标签、记账并调 __mark_inode_dirty 通知 inode。
 // 名称：__set_page_dirty_nobuffers
 // 地址：0xc046992c
 // 组件：Linux

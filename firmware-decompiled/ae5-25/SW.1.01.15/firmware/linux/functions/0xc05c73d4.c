@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、usb_free_coherent 的调用。
+// 功能：释放 usbfs mmap 内存对象：递减引用计数，归零时从全局链表摘除、usb_free_coherent 释放内存并扣减内存统计和对象内存。
 // 名称：dec_usb_memory_use_count
 // 地址：0xc05c73d4
 // 组件：Linux

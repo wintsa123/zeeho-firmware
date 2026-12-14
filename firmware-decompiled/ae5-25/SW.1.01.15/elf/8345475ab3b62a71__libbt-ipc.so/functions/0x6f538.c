@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用 OBEX 请求包初始化头迭代器：按 opcode 判断固定头长度（CONNECT 0x80 为 7、SETPATH 0x85 为 5、默认 3）并定位到首个头。
 // 名称：obex_iterator_init_with_request_packet
 // 地址：0x6f538
 // 组件：libbt-ipc.so

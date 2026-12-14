@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：读取整个文件到内存：校验普通文件与 offset/大小限制，vmalloc 分配缓冲，循环 kernel_read 读入并按需减小上限，失败 vfree 并返回错误
 // 名称：kernel_read_file
 // 地址：0xc0496468
 // 组件：Linux

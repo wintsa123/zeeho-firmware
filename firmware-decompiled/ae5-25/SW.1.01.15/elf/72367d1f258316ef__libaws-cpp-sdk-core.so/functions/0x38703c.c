@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeleteChild 的调用。
+// 功能：XMLNode 的 DeleteChildren 实现：删除当前 XML 节点的全部子节点并释放它们。
 // 名称：DeleteChildren
 // 地址：0x38703c
 // 组件：libaws-cpp-sdk-core.so

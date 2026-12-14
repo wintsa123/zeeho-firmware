@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageCancel、bw_debug 的调用。
+// 功能：停止 HFP 音频：取消0x21/0x23定时消息并调用 HAL 音频停止接口。
 // 名称：hfp_sink_audio_stop
 // 地址：0x49340
 // 组件：libbt-ipc.so

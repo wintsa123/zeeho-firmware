@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：在 AVL 树中按目的地址查找 inet_peer，未命中则分配新节点并插入树，随后递增引用计数，同时受 peer 总数配额与锁保护。
 // 名称：inet_getpeer.part.0
 // 地址：0xc0652a04
 // 组件：Linux

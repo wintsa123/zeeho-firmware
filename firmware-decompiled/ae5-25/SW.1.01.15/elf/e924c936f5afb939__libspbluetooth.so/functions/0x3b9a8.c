@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 btSrv_setPairingConfirmation：设置、写入或发送数据；调用 spbt::BpBlueToothImpl::btSrv_setPairingConfirmation、android::Parcel::Parcel、__android_log_print、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IBlueTooth"，根据条件分支处理，读写参数对象字段。
 // 名称：btSrv_setPairingConfirmation
 // 地址：0x3b9a8
 // 组件：libspbluetooth.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRectF::normalized、QRectF::toAlignedRect 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QRectF::normalized、QRectF::toAlignedRect、FUN_41b7f652。
 // 名称：FUN_41b851c2
 // 地址：0x41b851c2
 // 组件：libQt5Gui.so.5.3.2

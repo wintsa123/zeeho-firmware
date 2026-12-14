@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar3 + 8 处的函数指针间接调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_00070f74、__cxa_guard_acquire、FUN_000716e8、__cxa_guard_release，操作全局量 DAT_000cda60、DAT_000cda64，根据条件分支处理，返回处理结果。
 // 名称：FUN_0007112c
 // 地址：0x7112c
 // 组件：gocsdk

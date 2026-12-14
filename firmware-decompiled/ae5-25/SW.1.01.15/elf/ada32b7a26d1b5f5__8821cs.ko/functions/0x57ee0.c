@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、rtw_free_xmitframe 的调用。
+// 功能：实现 rtw_free_xmitframe_queue：清理、释放相关资源或注销对象；调用 rtw_end_of_queue_search、rtw_free_xmitframe、__local_bh_enable_ip，包含循环遍历。
 // 名称：rtw_free_xmitframe_queue
 // 地址：0x57ee0
 // 组件：8821cs.ko

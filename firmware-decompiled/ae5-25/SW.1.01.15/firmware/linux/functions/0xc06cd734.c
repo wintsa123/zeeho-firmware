@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：completion 的 IO 等待例程(单一超时参数常量化版本)：禁用中断检查 done 计数，为0时把栈上 waiter 挂入等待链表，循环 enableIRQ 后 io_schedule_timeout(timeout) 睡眠、disableIRQ 检查 done；完成则递减 done，超时返回剩余时间(0→1)，最后 enableIRQinterrupts 返回。
 // 名称：wait_for_common_io.constprop.0
 // 地址：0xc06cd734
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_mutex_leave 的调用。
+// 功能：实现 sqlite3_update_hook：设置、写入或发送数据；调用 sqlite3_mutex_enter、sqlite3_mutex_leave，读写参数对象字段，返回处理结果。
 // 名称：sqlite3_update_hook
 // 地址：0x1988c
 // 组件：libsqlite3.so.0.8.6

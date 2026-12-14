@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __bitmap_weight 的调用。
+// 功能：统计 sbitmap 中已置位数量：调用 __bitmap_weight 计算位图 popcount。
 // 名称：sbitmap_weight
 // 地址：0xc0544ed8
 // 组件：Linux

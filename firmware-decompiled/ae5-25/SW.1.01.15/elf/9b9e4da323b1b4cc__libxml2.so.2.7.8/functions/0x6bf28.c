@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrncmp、__xmlGenericError 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlStrncmp、FUN_0006a620、__xmlGenericError、__xmlGenericErrorContext、FUN_0006bd94，使用字符串 "urn:publicid:"，并访问全局量 DAT_000d7244，按多分支选择处理路径。
 // 名称：FUN_0006bf28
 // 地址：0x6bf28
 // 组件：libxml2.so.2.7.8

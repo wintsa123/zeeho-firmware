@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_drop_spawn、kfree 的调用。
+// 功能：释放 authencesn 实例：丢弃内嵌两个 spawn（偏移 0x1d8 与 0x1c0）后 kfree 实例内存。
 // 名称：crypto_authenc_esn_free
 // 地址：0xc0510928
 // 组件：Linux

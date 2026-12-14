@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::ref 的调用。
+// 功能：QList<QString>::detach_helper_grow：写时复制扩容，调用 detach_grow 后复制前后两段元素并对每个元素 RefCount::ref，最后释放旧列表数据。
 // 名称：detach_helper_grow
 // 地址：0x2c1ec
 // 组件：libbluetoothmodule.so

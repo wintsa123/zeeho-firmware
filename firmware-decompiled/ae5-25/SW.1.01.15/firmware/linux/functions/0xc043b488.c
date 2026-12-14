@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回任务 pi_waiters 树中最高优先级 waiter 对应的 task 指针，无 waiter 时返回 NULL。
 // 名称：rt_mutex_get_top_task
 // 地址：0xc043b488
 // 组件：Linux

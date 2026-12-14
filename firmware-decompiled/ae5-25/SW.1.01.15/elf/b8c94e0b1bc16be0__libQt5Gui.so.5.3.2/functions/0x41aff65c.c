@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *in_r0 + 0x58 处的函数指针间接调用。
+// 功能：实现 blittable：处理相关业务逻辑；调用 QBlittablePlatformPixmap::blittable、FUN_41aff91e，根据条件分支处理，返回处理结果，反编译提示：通过 *in_r0 + 0x58 处的函数指针间接调用。
 // 名称：blittable
 // 地址：0x41aff65c
 // 组件：libQt5Gui.so.5.3.2

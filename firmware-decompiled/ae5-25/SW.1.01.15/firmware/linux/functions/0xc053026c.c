@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 1。
+// 功能：释放 kobject namespace 引用
 // 名称：kobj_ns_drop
 // 地址：0xc053026c
 // 组件：Linux

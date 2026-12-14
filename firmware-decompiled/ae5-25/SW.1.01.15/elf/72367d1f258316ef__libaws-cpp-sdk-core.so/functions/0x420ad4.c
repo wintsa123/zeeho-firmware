@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_clean_up 的调用。
+// 功能：清理签名结果：销毁普通属性哈希表与属性列表哈希表。
 // 名称：aws_signing_result_clean_up
 // 地址：0x420ad4
 // 组件：libaws-cpp-sdk-core.so

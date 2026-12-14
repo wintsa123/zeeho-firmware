@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、max_size 的调用。
+// 功能：实现 _M_push_back_aux<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>const&>：设置、写入或发送数据；调用 std::__detail::_StateSeq<std::__cxx11::regex_traits<char> > const&>、std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>const&>、size、max_size、std::__th…
 // 名称：_M_push_back_aux<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>const&>
 // 地址：0x2385b8
 // 组件：libalibabacloud-oss-cpp-sdk.so

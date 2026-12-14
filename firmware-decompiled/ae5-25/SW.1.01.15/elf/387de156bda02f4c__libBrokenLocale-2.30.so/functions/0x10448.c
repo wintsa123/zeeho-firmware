@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_langinfo 的调用。
+// 功能：实现 __ctype_get_mb_cur_max：查询、读取或获取所需数据；调用 nl_langinfo，返回处理结果。
 // 名称：__ctype_get_mb_cur_max
 // 地址：0x10448
 // 组件：libBrokenLocale-2.30.so

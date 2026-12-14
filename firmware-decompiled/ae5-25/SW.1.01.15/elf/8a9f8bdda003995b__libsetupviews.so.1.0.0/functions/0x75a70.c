@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UsbControl::getInstance、UsbControl::setUsbCertification 的调用。
+// 功能：SetupFactoryPage::exeTESTMode：按选项将 USB 认证模式设为 Normal、TID 或 MFI（调用 UsbControl::setUsbCertification）并记录日志。
 // 名称：exeTESTMode
 // 地址：0x75a70
 // 组件：libsetupviews.so.1.0.0

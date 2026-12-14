@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setrlimit、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 setrlimit、__errno_location、FUN_000e6f10、FUN_000ed68c，使用字符串 "__rlimit_resource"，并访问全局量 DAT_00189a22，根据条件分支处理。
 // 名称：FUN_000e5e28
 // 地址：0xe5e28
 // 组件：libasan.so.5.0.0

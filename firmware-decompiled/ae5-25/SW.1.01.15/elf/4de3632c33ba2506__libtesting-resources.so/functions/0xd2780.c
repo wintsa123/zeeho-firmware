@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：转发到 __uninitialized_copy<true>::__uninit_copy，把源迭代器区间搬到未初始化 int 存储并返回尾指针。
 // 名称：uninitialized_copy<std::move_iterator<int*>,int*>
 // 地址：0xd2780
 // 组件：libtesting-resources.so

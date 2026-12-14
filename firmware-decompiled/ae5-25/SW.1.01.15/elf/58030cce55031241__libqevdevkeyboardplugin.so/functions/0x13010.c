@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDir::QDir、QDir::setFilter 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDir::QDir、FUN_000129f2、QDir::setFilter、FUN_00013210、QDir::setPath，使用字符串 "/dev/input/"，并访问全局量 DAT_000143fa，根据条件分支处理。
 // 名称：FUN_00013010
 // 地址：0x13010
 // 组件：libqevdevkeyboardplugin.so

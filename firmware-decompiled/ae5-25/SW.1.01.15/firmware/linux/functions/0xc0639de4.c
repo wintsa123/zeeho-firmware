@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：按 TSO 状态构造单个分段头部：从 skb 线性区拷贝 L2/L3/L4 头，IPv4 时写 IP 总长与自增 ID、IPv6 时写 payload 长度，写入当前 TCP 序号并在非末段时清除 PSH 标志。
 // 名称：tso_build_hdr
 // 地址：0xc0639de4
 // 组件：Linux

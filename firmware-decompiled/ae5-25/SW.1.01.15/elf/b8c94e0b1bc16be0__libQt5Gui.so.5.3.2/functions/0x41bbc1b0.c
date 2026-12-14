@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 itemFromIndex 的调用。
+// 功能：实现 insertRows：设置、写入或发送数据；调用 QStandardItemModel::insertRows、FUN_41bbd9b6、itemFromIndex、FUN_41bbb756、FUN_41bbda8e，根据条件分支处理，返回处理结果。
 // 名称：insertRows
 // 地址：0x41bbc1b0
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 param_1 偏移 0x20 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d10b6c、FUN_ram_02e6c0e8、FUN_ram_02e6c0a2、FUN_ram_02e6e7e8、FUN_ram_02e6ec88，使用字符串 "/VCD/INFO.VCD"，并访问全局量 LAB_ram_02d4a016，根据条件分支处理。
 // 名称：FUN_ram_02d49e70
 // 地址：0x2d49e70
 // 组件：eCos

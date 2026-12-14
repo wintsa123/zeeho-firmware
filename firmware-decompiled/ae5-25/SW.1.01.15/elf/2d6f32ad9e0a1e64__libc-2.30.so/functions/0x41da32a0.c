@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_5 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 uVar15 << uVar4 | uVar10 >>，使用字符串 "0123456789abcdefghijklmnopqrstuvwxyz"，并访问全局量 DAT_41e3eabc，根据条件分支处理。
 // 名称：FUN_41da32a0
 // 地址：0x41da32a0
 // 组件：libc-2.30.so

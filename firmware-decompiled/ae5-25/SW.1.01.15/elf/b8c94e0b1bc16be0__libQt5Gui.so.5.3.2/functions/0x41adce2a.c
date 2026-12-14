@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 window、QWindowSystemInterfacePrivate::handleWindowSystemEvent 的调用。
+// 功能：实现 requestActivateWindow：处理相关业务逻辑；调用 QPlatformWindow::requestActivateWindow、window、operator_new、FUN_41ad9d5a、QWindowSystemInterfacePrivate::handleWindowSystemEvent，操作全局量 PTR_FUN_41ad9f50_1_41bf0b0c，读写参数对象字段，返回处理结果。
 // 名称：requestActivateWindow
 // 地址：0x41adce2a
 // 组件：libQt5Gui.so.5.3.2

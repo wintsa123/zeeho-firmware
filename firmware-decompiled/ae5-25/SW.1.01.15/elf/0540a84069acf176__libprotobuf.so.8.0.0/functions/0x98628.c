@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::SplitStringUsing、std::__cxx11::string::compare 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 google::protobuf::SplitStringUsing、std::__cxx11::string::compare、_M_realloc_insert<std::__cxx11::string_const&>、std::__cxx11::string::_M_construct<char*>、google::protobuf::JoinStrings，操作全局量 LAB_000986e0、LAB_000987de，根据条件分支处理，包…
 // 名称：FUN_00098628
 // 地址：0x98628
 // 组件：libprotobuf.so.8.0.0

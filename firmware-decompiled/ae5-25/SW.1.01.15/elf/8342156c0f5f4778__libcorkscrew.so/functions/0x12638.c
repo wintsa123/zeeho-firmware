@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_memory 的调用。
+// 功能：实现 unwind_backtrace_signal_arch：执行同步、等待或加解锁操作；调用 init_memory、FUN_000121f6，读写参数对象字段。
 // 名称：unwind_backtrace_signal_arch
 // 地址：0x12638
 // 组件：libcorkscrew.so

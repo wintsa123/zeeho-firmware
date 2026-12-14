@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 halbtcoutsrc_SetAtomic：设置、写入或发送数据；读写参数对象字段，返回处理结果。
 // 名称：halbtcoutsrc_SetAtomic
 // 地址：0xa65a6
 // 组件：8733bs.ko

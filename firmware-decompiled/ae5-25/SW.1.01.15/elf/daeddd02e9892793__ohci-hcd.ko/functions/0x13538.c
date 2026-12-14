@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 DataSynchronizationBarrier、enableIRQinterrupts、ohci_restart、usb_root_hub_lost_power、disableIRQinterrupts，使用字符串 "controller won\'t resume "，并访问全局量 LAB_0001356a，根据条件分支处理。
 // 名称：FUN_00013538
 // 地址：0x13538
 // 组件：ohci-hcd.ko

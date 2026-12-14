@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、kzfree 的调用。
+// 功能：恢复 ahash 保存的原始请求：把结果拷贝回调用者缓冲、还原请求指针与 flags，并 kzfree 释放保存结构。
 // 名称：ahash_restore_req
 // 地址：0xc050890c
 // 组件：Linux

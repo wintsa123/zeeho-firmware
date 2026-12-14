@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halbtcoutsrc_getwifilinkinfo、snprintf 的调用。
+// 功能：实现 halbtcoutsrc_DisplayWifiStatus：处理相关业务逻辑；调用 halbtcoutsrc_getwifilinkinfo、snprintf、DBG_BT_INFO、halbtcoutsrc_GetWifiLinkStatus、halbtcoutsrc_UnderIps，使用字符串 "\r %-35s = %s/ %d/ %d/ %d"，按多分支选择处理路径，读写参数对象字段。
 // 名称：halbtcoutsrc_DisplayWifiStatus
 // 地址：0xaa6da
 // 组件：8821cs.ko

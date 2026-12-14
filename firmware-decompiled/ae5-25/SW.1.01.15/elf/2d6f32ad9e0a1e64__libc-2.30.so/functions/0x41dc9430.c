@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、coprocessor_movefromRt 的调用。
+// 功能：实现 __libc_scratch_buffer_grow_preserve：处理相关业务逻辑；调用 malloc、memcpy、coprocessor_movefromRt、realloc、free，操作全局量 LAB_41dc945a，根据条件分支处理，读写参数对象字段。
 // 名称：__libc_scratch_buffer_grow_preserve
 // 地址：0x41dc9430
 // 组件：libc-2.30.so

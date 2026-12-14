@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StlAllocator、basic_string 的调用。
+// 功能：GetAllObjects 的迭代回调：用 aws_byte_cursor 指向的键构造 basic_string，封装 JsonView 并把键值对 emplace 进 map<string,JsonView>，返回 0 继续遍历。
 // 名称：FUN_003e9cdc
 // 地址：0x3e9cdc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_const、kmem_cache_free 的调用。
+// 功能：free_vfsmnt：释放 vfsmount 结构：kfree_const 归还 devname 字符串，kmem_cache_free 把 mount 归还 mnt_cache。
 // 名称：free_vfsmnt
 // 地址：0xc04a53a0
 // 组件：Linux

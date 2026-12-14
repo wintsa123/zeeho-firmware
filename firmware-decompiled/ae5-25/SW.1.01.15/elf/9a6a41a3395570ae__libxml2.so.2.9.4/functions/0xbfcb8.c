@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferCreate、xmlDumpElementDecl 的调用。
+// 功能：实现 xmlBufDumpElementDecl：输出日志或调试信息；调用 xmlBufferCreate、xmlDumpElementDecl、xmlBufferFree、xmlBufAdd，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlBufDumpElementDecl
 // 地址：0xbfcb8
 // 组件：libxml2.so.2.9.4

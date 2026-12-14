@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qsort、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 qsort、CARRY4、av_log、FUN_0020ede8，使用字符串 "Too high symbol frequencies. Tree constructio…"，并访问全局量 LAB_0020f38e，根据条件分支处理。
 // 名称：FUN_0020f2d0
 // 地址：0x20f2d0
 // 组件：libavcodec.so.56.13.100

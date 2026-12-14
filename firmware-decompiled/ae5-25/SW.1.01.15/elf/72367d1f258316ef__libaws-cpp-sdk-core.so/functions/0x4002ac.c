@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 PKCS#11 用户 PIN：把字符串存入 TlsContextPkcs11Options 的 user pin 字段。
 // 名称：SetUserPin
 // 地址：0x4002ac
 // 组件：libaws-cpp-sdk-core.so

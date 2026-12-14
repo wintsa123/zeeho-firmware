@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 attribute_container_remove_attrs、device_del 的调用。
+// 功能：注销容器 class device：移除其 sysfs 属性后调用 device_del 从设备模型删除。
 // 名称：attribute_container_class_device_del
 // 地址：0xc0587e48
 // 组件：Linux

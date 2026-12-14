@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_free_part_0、kfree 的调用。
+// 功能：释放 devres 节点结构本身：检查节点链表标记后调用 kfree 归还内存，不执行资源回调。
 // 名称：devres_free
 // 地址：0xc0587728
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的配置路径（usb_composite_setup_continue），调用 warn_slowpath_fmt、composite_ep0_queue_constprop_0、composite_setup_complete。
+// 功能：继续被延迟的复合设备 setup 流程：递减 setup 挂起计数，归零时把延迟请求重新排入 ep0 队列，入队失败则清零状态并调用完成回调。
 // 名称：usb_composite_setup_continue
 // 地址：0xc05cf5e0
 // 组件：Linux

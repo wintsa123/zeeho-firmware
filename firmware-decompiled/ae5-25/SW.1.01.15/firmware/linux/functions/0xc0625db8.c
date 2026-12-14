@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、sysfs_create_link 的调用。
+// 功能：在 sysfs 中为设备邻接关系创建符号链接：按方向选择 upper_%s 或 lower_%s 链接名，在设备 sysfs 目录下调用 sysfs_create_link 指向相邻设备。
 // 名称：netdev_adjacent_sysfs_add
 // 地址：0xc0625db8
 // 组件：Linux

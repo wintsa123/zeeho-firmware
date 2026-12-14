@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsObject、cJSON_AS4CPP_IsNull 的调用。
+// 功能：JsonView::AsObject：返回当前 JsonView 的对象子视图。
 // 名称：AsObject
 // 地址：0x369648
 // 组件：libaws-cpp-sdk-core.so

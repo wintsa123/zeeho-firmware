@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_finish_rem_req、sg_remove_request 的调用。
+// 功能：sg 请求完成的用户态收尾：调用 sg_finish_rem_req 和 sg_remove_request 清理请求，并释放文件私有结构引用。
 // 名称：sg_rq_end_io_usercontext
 // 地址：0xc05a63a8
 // 组件：Linux

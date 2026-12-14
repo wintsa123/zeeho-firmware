@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __libc_longjmp、coprocessor_movefromRt 的调用。
+// 功能：实现 longjmp：处理相关业务逻辑；调用 __libc_longjmp、coprocessor_movefromRt，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：longjmp
 // 地址：0x420fd96c
 // 组件：libpthread-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomText 的调用。
+// 功能：实现 splitText：复制、移动或整理数据；调用 QDomText::splitText、QDomText、FUN_0001e3f0，根据条件分支处理，返回处理结果。
 // 名称：splitText
 // 地址：0x1e4a4
 // 组件：libQt5Xml.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：确保 tinyxml2 的 char const* 指针数组容量满足需求，不足时 NewArray 重新分配、memcpy 拷贝旧指针并 DeleteArray 旧数组。
 // 名称：EnsureCapacity
 // 地址：0x3bfa5c
 // 组件：libaws-cpp-sdk-core.so

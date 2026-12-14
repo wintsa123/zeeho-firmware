@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_3 与掩码 0xff 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000974c8、FUN_000976be、FUN_0009d99a、FUN_00097786、FUN_0008603c，使用字符串 "input file: bad length or unsupported font ty…"，并访问全局量 LAB_00035398，根据条件分支处理。
 // 名称：FUN_000352f4
 // 地址：0x352f4
 // 组件：busybox

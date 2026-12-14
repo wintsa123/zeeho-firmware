@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：判断节点是否为 true 类型（type==2）
 // 名称：cJSON_AS4CPP_IsTrue
 // 地址：0x31d74e
 // 组件：libaws-cpp-sdk-core.so

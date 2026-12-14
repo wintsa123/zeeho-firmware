@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_p2p_ie、rtw_get_p2p_attr_content 的调用。
+// 功能：实现 process_p2p_group_negotation_confirm：解析输入并执行相应处理流程；调用 rtw_get_p2p_ie、memset、rtw_get_p2p_attr_content、printk、_rtw_p2p_set_role，使用字符串 "%s%sRTW: [%s] Status = %d "，根据条件分支处理，包含循环遍历。
 // 名称：process_p2p_group_negotation_confirm
 // 地址：0x5e818
 // 组件：8821cs.ko

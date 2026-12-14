@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThread::QThread 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator_new、FUN_414dfae0、QThread::QThread、FUN_414e1830，操作全局量 PTR_metaObject_41786aac，读写参数对象字段，返回处理结果。
 // 名称：FUN_414dfb68
 // 地址：0x414dfb68
 // 组件：libQt5Core.so.5.3.2

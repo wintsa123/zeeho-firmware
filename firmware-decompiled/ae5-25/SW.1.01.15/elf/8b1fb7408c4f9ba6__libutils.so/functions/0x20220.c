@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 String8::String8、String8Printer::String8Printer 的调用。
+// 功能：实现 toString：处理相关业务逻辑；调用 android::ProcessCallStack::toString、String8::String8、String8Printer::String8Printer、print、Printer::~Printer，操作全局量 PTR_printLine_00032a90，返回处理结果。
 // 名称：toString
 // 地址：0x20220
 // 组件：libutils.so

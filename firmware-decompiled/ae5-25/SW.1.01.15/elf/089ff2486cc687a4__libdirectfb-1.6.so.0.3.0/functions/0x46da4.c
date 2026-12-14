@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_shmpool、direct_messages_bug 的调用。
+// 功能：实现 dfb_core_part_initialize：初始化、分配或创建对象并建立所需关联；调用 dfb_core_shmpool、direct_messages_bug、direct_calloc、DirectFBErrorString、direct_messages_error，使用字符串 "dfb_core_part_initialize"，并访问全局量 LAB_00046e1c，根据条件分支处理。
 // 名称：dfb_core_part_initialize
 // 地址：0x46da4
 // 组件：libdirectfb-1.6.so.0.3.0

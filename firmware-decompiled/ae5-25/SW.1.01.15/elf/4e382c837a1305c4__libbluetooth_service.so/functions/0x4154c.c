@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 push_back、_Vector_base 的调用。
+// 功能：实现 btRfcommMgr_unbondCallBack：处理相关业务逻辑；调用 spbt::RfcommFilterEventHandler::btRfcommMgr_unbondCallBack、push_back、_Vector_base、vector、std::__equal<true>::equal<unsigned_char>，操作全局量 LAB_000415ac，根据条件分支处理，包含循环遍历。
 // 名称：btRfcommMgr_unbondCallBack
 // 地址：0x4154c
 // 组件：libbluetooth_service.so

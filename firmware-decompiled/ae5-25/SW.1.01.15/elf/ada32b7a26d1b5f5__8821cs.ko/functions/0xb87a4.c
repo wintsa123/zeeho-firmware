@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、rtw_retrieve_from_file 的调用。
+// 功能：实现 rtw_halmac_dlfw_mem_from_file：处理相关业务逻辑；调用 FUN_000b6698、dbg_rtw_zmalloc、rtw_retrieve_from_file、rtw_halmac_dlfw_mem、dbg_rtw_mfree，使用字符串 "rtw_halmac_dlfw_mem_from_file"，根据条件分支处理，返回处理结果。
 // 名称：rtw_halmac_dlfw_mem_from_file
 // 地址：0xb87a4
 // 组件：8821cs.ko

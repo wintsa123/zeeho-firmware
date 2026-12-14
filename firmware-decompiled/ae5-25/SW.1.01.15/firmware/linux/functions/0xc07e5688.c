@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_workqueue_key、bdi_init 的调用。
+// 功能：初始化默认回写设备：分配名为 writeback 的工作队列并调用 bdi_init 建立 noop 回写设备的 sysfs 属性，失败时返回错误。
 // 名称：default_bdi_init
 // 地址：0xc07e5688
 // 组件：Linux

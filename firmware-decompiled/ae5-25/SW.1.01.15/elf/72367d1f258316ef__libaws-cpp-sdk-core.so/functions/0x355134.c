@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CryptoBuffer::CryptoBuffer、CryptoBuffer 的调用。
+// 功能：CreateAES_CTRImplementation(key,iv)：调用 AES-CTR 工厂 FUN_0035426c 的虚表偏移 0x10 重载，传入 key 与 iv 两个 CryptoBuffer 参数创建 CTR 实现。
 // 名称：CreateAES_CTRImplementation
 // 地址：0x355134
 // 组件：libaws-cpp-sdk-core.so

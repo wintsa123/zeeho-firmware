@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_MulDiv 的调用。
+// 功能：实现 ft_gray_for_premultiplied_srgb_bgra：处理相关业务逻辑；调用 FT_MulDiv，根据条件分支处理。
 // 名称：ft_gray_for_premultiplied_srgb_bgra
 // 地址：0x1daf4
 // 组件：libfreetype.so.6.11.1

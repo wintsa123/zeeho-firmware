@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unmap_single_part_0、swiotlb_tbl_sync_single 的调用。
+// 功能：同步单缓冲区 DMA 数据：地址属于 SWIOTLB 池时调用 swiotlb_tbl_sync_single 在原始与反弹缓冲区之间复制数据。
 // 名称：swiotlb_sync_single
 // 地址：0xc0543994
 // 组件：Linux

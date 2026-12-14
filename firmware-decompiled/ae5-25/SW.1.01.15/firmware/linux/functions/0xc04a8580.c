@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、seq_open 的调用。
+// 功能：打开 seq_file 并附带私有数据：__kmalloc 分配 size 字节私有区，seq_open 成功后存到 seq->private；分配或打开失败时释放私有区并返回 NULL
 // 名称：__seq_open_private
 // 地址：0xc04a8580
 // 组件：Linux

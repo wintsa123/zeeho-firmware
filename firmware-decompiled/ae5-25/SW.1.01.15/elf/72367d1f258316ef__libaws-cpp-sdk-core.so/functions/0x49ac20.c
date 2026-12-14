@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：返回配置默认证书数量
 // 名称：FUN_0049ac20
 // 地址：0x49ac20
 // 组件：libaws-cpp-sdk-core.so

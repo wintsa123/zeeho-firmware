@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_bdev_part_0、blkdev_get 的调用。
+// 功能：按路径打开块设备：校验路径非空后 lookup_bdev_part_0 解析得到 bdev，调用 blkdev_get 打开；若请求写访问但设备只读则 blkdev_put 并返回 -EROFS；路径为空返回 -EINVAL
 // 名称：blkdev_get_by_path
 // 地址：0xc04b3f98
 // 组件：Linux

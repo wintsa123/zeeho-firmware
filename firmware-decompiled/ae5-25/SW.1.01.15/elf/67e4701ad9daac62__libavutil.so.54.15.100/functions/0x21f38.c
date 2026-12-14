@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：实现 av_image_check_size：检查条件或比较数据并返回判断结果；调用 av_log，使用字符串 "Picture size %ux%u is invalid "，并访问全局量 DAT_00059ea8，根据条件分支处理。
 // 名称：av_image_check_size
 // 地址：0x21f38
 // 组件：libavutil.so.54.15.100

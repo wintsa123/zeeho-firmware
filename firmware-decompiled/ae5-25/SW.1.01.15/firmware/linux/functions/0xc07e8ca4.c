@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_init_ids、ipc_init_proc_interface 的调用。
+// 功能：初始化 System V 消息队列：调用 ipc_init_ids 建立消息队列 ID 分配器，并创建 /proc/sysvipc/msg 展示文件。
 // 名称：msg_init
 // 地址：0xc07e8ca4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、assoc_array_walk 的调用。
+// 功能：从 assoc_array 删除指定键的对象：walk 定位目标并构造删除/折叠编辑，通过 subtree_iterate 取出剩余对象，未找到返回 NULL，成功返回编辑对象。
 // 名称：assoc_array_delete
 // 地址：0xc053f720
 // 组件：Linux

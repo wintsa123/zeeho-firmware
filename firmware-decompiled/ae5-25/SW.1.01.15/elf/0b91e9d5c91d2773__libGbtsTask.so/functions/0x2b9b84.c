@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 goc_socket_control_write 的调用。
+// 功能：实现 goc_socket_av_vol_half：处理相关业务逻辑；调用 goc_socket_control_write、__stack_chk_fail，使用字符串 "vol half "，根据条件分支处理。
 // 名称：goc_socket_av_vol_half
 // 地址：0x2b9b84
 // 组件：libGbtsTask.so

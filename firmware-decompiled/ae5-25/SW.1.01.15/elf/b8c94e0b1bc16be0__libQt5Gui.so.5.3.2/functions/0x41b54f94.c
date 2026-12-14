@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSupportedWritingSystems::QSupportedWritingSystems、qgetenv 的调用。
+// 功能：实现 writingSystemsFromTrueTypeBits：处理相关业务逻辑；调用 QPlatformFontDatabase::writingSystemsFromTrueTypeBits、QSupportedWritingSystems::QSupportedWritingSystems、qgetenv、FUN_41b55534、FUN_41adc2cc，操作全局量 LAB_41b54fc6、DAT_41bcf3dc，根据条件分支处理，包含循环遍历。
 // 名称：writingSystemsFromTrueTypeBits
 // 地址：0x41b54f94
 // 组件：libQt5Gui.so.5.3.2

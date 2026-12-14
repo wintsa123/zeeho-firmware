@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul、dev_err 的调用。
+// 功能：写入最大延迟：校验不超过 class 的 max_delay、不小于当前 delay 或为 0，调用 max_latency 回调并保存到 class+0x4c。
 // 名称：sensors_max_latency_store
 // 地址：0xc0613658
 // 组件：Linux

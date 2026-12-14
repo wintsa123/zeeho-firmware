@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、ERR_put_error 的调用。
+// 功能：实现 PKCS7_signatureVerify：检查条件或比较数据并返回判断结果；调用 EVP_MD_CTX_new、ERR_put_error、EVP_MD_CTX_free、OBJ_obj2nid、BIO_find_type，使用字符串 "crypto/pkcs7/pk7_doit.c"，并访问全局量 LAB_0012da68，根据条件分支处理。
 // 名称：PKCS7_signatureVerify
 // 地址：0x12d9b4
 // 组件：libcrypto.so.1.1

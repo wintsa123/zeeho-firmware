@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取接口组的 sub-compatible ID：从 interface_group 结构偏移 8 复制两个 32 位字（8 字节）到输出缓冲并返回 8。
 // 名称：interf_grp_sub_compatible_id_show
 // 地址：0xc05d0f0c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：绑定结果指示：按结果码通过 mBTSrv_ServiceCBK 上报未绑定(0x109)或已绑定(0x108)事件。
 // 名称：AT_INDICATE_BOND_RESULT
 // 地址：0x3fc7c
 // 组件：libbt-ipc.so

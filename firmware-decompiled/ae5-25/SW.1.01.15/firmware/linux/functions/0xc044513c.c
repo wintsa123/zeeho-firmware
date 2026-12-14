@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_update_offsets_now、hrtimer_force_reprogram 的调用。
+// 功能：根据当前时间偏移重设定时事件并强制重编程，用于时钟设置后的校正
 // 名称：retrigger_next_event.part.0
 // 地址：0xc044513c
 // 组件：Linux

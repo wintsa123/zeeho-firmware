@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_isSplittableMode 的调用。
+// 功能：返回普通 QR 指定模式/版本的最大字符数（2^指示位-1，汉字乘 2）。
 // 名称：QRspec_maximumWords
 // 地址：0x41ea9b7c
 // 组件：libcomviews.so.1.0.0

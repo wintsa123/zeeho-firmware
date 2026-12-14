@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_gattId_by_connid、CsrBtGattExchangeMtuReq_struct 的调用。
+// 功能：实现 gattClientChangeMtu：处理相关业务逻辑；调用 get_gattId_by_connid、CsrBtGattExchangeMtuReq_struct、__stack_chk_fail、CsrSchedMessagePut，根据条件分支处理。
 // 名称：gattClientChangeMtu
 // 地址：0x2cb548
 // 组件：libGbtsTask.so

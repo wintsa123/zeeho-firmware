@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的写入路径（i2c_smbus_write_word_data），调用 i2c_smbus_xfer。
+// 功能：向指定命令寄存器写入 16 位字数据（SMBus WORD_DATA）。
 // 名称：i2c_smbus_write_word_data
 // 地址：0xc05ec8dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、cdrom_get_random_writable 的调用。
+// 功能：以随机可写模式打开 CD-RAM：查询随机可写能力并设置驱动器写参数。
 // 名称：cdrom_ram_open_write
 // 地址：0xc05b5bec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：批量销毁 JsonView 向量 [first,last) 区间：逐元素调用 StlAllocator<JsonView> 的 destroy，随后返回结束指针；用于 vector 析构/清空。
 // 名称：_Destroy<Aws::Crt::JsonView*,Aws::Crt::StlAllocator<Aws::Crt::JsonView>>
 // 地址：0x3eac2c
 // 组件：libaws-cpp-sdk-core.so

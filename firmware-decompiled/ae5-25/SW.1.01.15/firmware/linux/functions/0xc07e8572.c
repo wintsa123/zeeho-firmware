@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/uptime 表项，输出系统启动时间与空闲时间。
 // 名称：proc_uptime_init
 // 地址：0xc07e8572
 // 组件：Linux

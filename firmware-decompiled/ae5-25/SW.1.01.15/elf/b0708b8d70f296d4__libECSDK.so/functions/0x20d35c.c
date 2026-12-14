@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 evp_pkey_set_cb_translate：转换、编码或序列化数据；操作全局量 LAB_0020d178_1，读写参数对象字段。
 // 名称：evp_pkey_set_cb_translate
 // 地址：0x20d35c
 // 组件：libECSDK.so

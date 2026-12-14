@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btc_set_gnt_wl_bt_8733b、odm_set_bb_reg 的调用。
+// 功能：实现 _txgapk_enablek_one_shot_8733b：处理相关业务逻辑；调用 btc_set_gnt_wl_bt_8733b、odm_set_bb_reg、ODM_delay_us。
 // 名称：_txgapk_enablek_one_shot_8733b
 // 地址：0x10b7ce
 // 组件：8733bs.ko

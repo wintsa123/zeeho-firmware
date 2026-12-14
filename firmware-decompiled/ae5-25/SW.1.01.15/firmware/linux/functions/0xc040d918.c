@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpu_architecture 的调用。
+// 功能：判断旧式 ARM 可执行文件是否需要 READ_IMPLIES_EXEC：可执行栈标志为 1 时仅 ARMv8 以下为真，其他情况为真
 // 名称：arm_elf_read_implies_exec
 // 地址：0xc040d918
 // 组件：Linux

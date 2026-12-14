@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的同步路径（input_mt_sync_frame），调用 __input_mt_drop_unused、input_mt_report_pointer_emulation。
+// 功能：同步 MT 帧：丢弃未使用槽位并按配置执行单点指针模拟，完成一帧触控上报。
 // 名称：input_mt_sync_frame
 // 地址：0xc05e7300
 // 组件：Linux

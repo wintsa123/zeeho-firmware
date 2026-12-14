@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_id、EVP_PKEY_get0_DSA 的调用。
+// 功能：实现 i2d_PublicKey：处理相关业务逻辑；调用 EVP_PKEY_id、EVP_PKEY_get0_DSA、i2d_DSAPublicKey、EVP_PKEY_get0_EC_KEY、i2o_ECPublicKey，使用字符串 "crypto/asn1/i2d_pu.c"，根据条件分支处理，返回处理结果。
 // 名称：i2d_PublicKey
 // 地址：0x70c80
 // 组件：libcrypto.so.1.1

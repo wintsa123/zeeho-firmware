@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_get1_EC_KEY、EC_KEY_get_enc_flags 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_PKEY_get1_EC_KEY、EC_KEY_get_enc_flags、EC_KEY_set_enc_flags、EC_KEY_set_conv_form、i2d_ECPrivateKey，根据条件分支处理，返回处理结果。
 // 名称：FUN_000b22ac
 // 地址：0xb22ac
 // 组件：wpa_supplicant

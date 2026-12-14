@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_find_and_get_ns、kernfs_setattr 的调用。
+// 功能：修改 sysfs 文件权限：在 kobject 的 sd 目录下按 attr->name 查找 kernfs_node；找到则构造 iattr：ia_valid=ATTR_MODE，ia_mode 保留原 S_IFMT(0xf000) 并替换 0xfff 权限位，调用 kernfs_setattr 应用，最后 kernfs_put；属性不存在返回 -ENOENT(-2)。
 // 名称：sysfs_chmod_file
 // 地址：0xc04ce7b0
 // 组件：Linux

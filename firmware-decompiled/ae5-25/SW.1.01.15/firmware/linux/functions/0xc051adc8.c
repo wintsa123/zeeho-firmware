@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的获取路径（blk_get_request），调用 blk_mq_alloc_request、software_udf、create_task_io_context。
+// 功能：为 legacy 或 MQ 队列申请请求：MQ 路径转给 blk_mq_alloc_request，legacy 路径校验读写方向、绑定当前 io_context，在关中断下等待请求槽位并初始化请求标志和队列。
 // 名称：blk_get_request
 // 地址：0xc051adc8
 // 组件：Linux

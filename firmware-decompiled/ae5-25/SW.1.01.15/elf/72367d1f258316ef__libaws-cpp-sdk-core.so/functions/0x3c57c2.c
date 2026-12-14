@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr 的调用。
+// 功能：返回 CoreErrors 错误映射红黑树节点中 pair<const string,AWSError<CoreErrors>> 键值对的地址。
 // 名称：_S_key
 // 地址：0x3c57c2
 // 组件：libaws-cpp-sdk-core.so

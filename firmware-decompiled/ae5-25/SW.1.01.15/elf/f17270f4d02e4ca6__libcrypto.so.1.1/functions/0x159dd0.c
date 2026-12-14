@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、X509_get_subject_name 的调用。
+// 功能：实现 X509_ocspid_print：输出日志或调试信息；调用 BIO_printf、X509_get_subject_name、i2d_X509_NAME、CRYPTO_malloc、EVP_sha1，使用字符串 "Subject OCSP hash:"，并访问全局量 LAB_00159e9c，根据条件分支处理。
 // 名称：X509_ocspid_print
 // 地址：0x159dd0
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pointer_to、_M_node_allocator 的调用。
+// 功能：实现 _M_deallocate_buckets：处理相关业务逻辑；调用 pointer_to、_M_node_allocator、std::__detail::_Hash_node<std::pair<std::thread::id_const,std::thread>,false>>、deallocate、allocator，返回处理结果。
 // 名称：_M_deallocate_buckets
 // 地址：0x228706
 // 组件：libalibabacloud-oss-cpp-sdk.so

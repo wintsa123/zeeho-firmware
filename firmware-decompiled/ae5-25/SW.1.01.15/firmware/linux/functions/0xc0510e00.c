@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、crypto_destroy_tfm 的调用。
+// 功能：删除默认 RNG：加锁检查引用计数为 0 时销毁全局 tfm 并清空，否则返回 -EBUSY。
 // 名称：crypto_del_default_rng
 // 地址：0xc0510e00
 // 组件：Linux

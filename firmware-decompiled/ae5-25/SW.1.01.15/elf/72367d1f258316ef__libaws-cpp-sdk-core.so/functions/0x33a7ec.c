@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、__assert_fail 的调用。
+// 功能：全局监控事件分发：遍历监控实例调用 OnRequestFailed，传递请求、错误结果、指标与上下文
 // 名称：OnRequestFailed
 // 地址：0x33a7ec
 // 组件：libaws-cpp-sdk-core.so

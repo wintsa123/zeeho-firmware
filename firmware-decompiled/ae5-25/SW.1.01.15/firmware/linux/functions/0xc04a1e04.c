@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__d_move 的调用。
+// 功能：交换两个 dentry 的名字：要求父目录相同、非同一 dentry，用 __d_move 连续搬移双方实现名字互换，并用 WARN 校验前置条件。
 // 名称：d_exchange
 // 地址：0xc04a1e04
 // 组件：Linux

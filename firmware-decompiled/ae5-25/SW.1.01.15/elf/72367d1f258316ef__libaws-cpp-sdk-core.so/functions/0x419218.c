@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_credentials_provider_compute_retry_error_type 的调用。
+// 功能：STS AssumeRole HTTP 响应处理：读取状态码，非 200 记 0x180b；根据错误类型调用 retry_strategy_schedule_retry（完成回调 0x419199）；成功时记录 token 成功、读取时钟得到过期时间并 XML 解析响应创建凭证，解析失败记 0x180a；最终清理上下文。
 // 名称：FUN_00419218
 // 地址：0x419218
 // 组件：libaws-cpp-sdk-core.so

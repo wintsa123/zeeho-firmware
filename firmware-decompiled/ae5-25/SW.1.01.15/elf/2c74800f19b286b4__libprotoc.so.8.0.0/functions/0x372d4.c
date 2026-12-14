@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetTransitiveDependencies、google::protobuf::internal::RepeatedPtrFieldBase::Reserve 的调用。
+// 功能：实现 GetTransitiveDependencies：查询、读取或获取所需数据；调用 google::protobuf::compiler::CommandLineInterface::GetTransitiveDependencies、_M_insert_unique<google::protobuf::FileDescriptor_const*const&>、google::protobuf::internal::RepeatedPtrFieldBase::Reserve、operator_new、g…
 // 名称：GetTransitiveDependencies
 // 地址：0x372d4
 // 组件：libprotoc.so.8.0.0

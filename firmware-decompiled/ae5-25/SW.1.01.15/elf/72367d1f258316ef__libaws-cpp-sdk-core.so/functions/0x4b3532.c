@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：根据密码套件中的 KEM 组标识取得对应 KEM 实现
 // 名称：FUN_004b3532
 // 地址：0x4b3532
 // 组件：libaws-cpp-sdk-core.so

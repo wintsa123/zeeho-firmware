@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、BtUart_devDeInit 的调用。
+// 功能：实现 BtTransport_close：清理、释放相关资源或注销对象；调用 FUN_00010d68、logsystem_get_level、printf、BtUart_devDeInit、puts，使用字符串 "[Bt_Stack][bt_transport]%s:%d handle=%d "，并访问全局量 DAT_00022084，根据条件分支处理。
 // 名称：BtTransport_close
 // 地址：0x11040
 // 组件：libbt_transport.so

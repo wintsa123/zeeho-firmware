@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_ps_deny、LeaveAllPowerSaveModeDirect 的调用。
+// 功能：实现 rtw_hal_set_hw_macaddr：设置、写入或发送数据；调用 rtw_ps_deny、LeaveAllPowerSaveModeDirect、rtw_hal_set_hwreg、rtw_mi_hal_dump_macaddr、rtw_ps_deny_cancel。
 // 名称：rtw_hal_set_hw_macaddr
 // 地址：0x935b0
 // 组件：8733bs.ko

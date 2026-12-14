@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 poll_select_set_timeout、sockfd_lookup_light 的调用。
+// 功能：系统调用 recvmmsg：解析可选超时，查 socket 后循环接收最多 vlen 条消息，支持 MSG_WAITFORONE 与相对超时递减，逐条回写长度并返回接收条数或错误。
 // 名称：__sys_recvmmsg
 // 地址：0xc0617c8c
 // 组件：Linux

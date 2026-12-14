@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_rsa_rsaes_oaep_encrypt、memcpy 的调用。
+// 功能：实现 mbedtls_rsa_pkcs1_encrypt：转换、编码或序列化数据；调用 mbedtls_rsa_rsaes_oaep_encrypt、memcpy、mbedtls_rsa_public、mbedtls_rsa_private，操作全局量 LAB_00022046，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_rsa_pkcs1_encrypt
 // 地址：0x22094
 // 组件：libaiot.so

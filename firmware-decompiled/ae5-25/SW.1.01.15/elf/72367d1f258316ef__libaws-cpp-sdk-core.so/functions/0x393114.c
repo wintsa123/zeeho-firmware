@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Semaphore::WaitOne 的调用。
+// 功能：LockReader：获取读锁，使多个读线程可并发进入；写者等待/计数。
 // 名称：LockReader
 // 地址：0x393114
 // 组件：libaws-cpp-sdk-core.so

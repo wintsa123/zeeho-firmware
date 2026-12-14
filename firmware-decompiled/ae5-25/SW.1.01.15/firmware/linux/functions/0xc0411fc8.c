@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 apply_to_page_range、v7wbi_flush_kern_tlb_range 的调用。
+// 功能：重映射 DMA 缓冲：用 apply_to_page_range 修改页表属性，并刷新内核 TLB
 // 名称：__dma_remap
 // 地址：0xc0411fc8
 // 组件：Linux

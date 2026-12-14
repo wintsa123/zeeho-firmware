@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tg_set_rt_bandwidth 的调用。
+// 功能：写入 CPU cgroup RT runtime：把新值传给 tg_set_rt_bandwidth 更新实时任务组带宽限制，返回错误码。
 // 名称：cpu_rt_runtime_write
 // 地址：0xc0433f0c
 // 组件：Linux

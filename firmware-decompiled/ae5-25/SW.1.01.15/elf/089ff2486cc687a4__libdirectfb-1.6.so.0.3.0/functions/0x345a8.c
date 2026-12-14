@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_screen_id_translated、dfb_screen_get_info 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_screen_id_translated、dfb_screen_get_info，根据条件分支处理，返回处理结果。
 // 名称：FUN_000345a8
 // 地址：0x345a8
 // 组件：libdirectfb-1.6.so.0.3.0

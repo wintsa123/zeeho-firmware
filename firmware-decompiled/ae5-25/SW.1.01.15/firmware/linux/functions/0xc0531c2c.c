@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __radix_tree_create、software_udf 的调用。
+// 功能：向 radix 树插入条目，必要时创建节点链
 // 名称：__radix_tree_insert
 // 地址：0xc0531c2c
 // 组件：Linux

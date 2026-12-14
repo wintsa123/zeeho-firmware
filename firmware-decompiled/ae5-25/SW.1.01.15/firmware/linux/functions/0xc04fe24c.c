@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_rmid、shmem_lock 的调用。
+// 功能：销毁共享内存段：从 shm_ids 移除 id，解除 shmem 内存锁定（shmem_lock），fput 关闭 shm 文件，并用 ipc_rcu_putref 释放段结构。
 // 名称：shm_destroy
 // 地址：0xc04fe24c
 // 组件：Linux

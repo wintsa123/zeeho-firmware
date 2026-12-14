@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 omac1_aes_128、printk 的调用。
+// 功能：实现 _bip_ccmp_protect：处理相关业务逻辑；调用 omac1_aes_128、printk、omac1_aes_256，使用字符串 "%s%sRTW: ERROR %s : omac1_aes_128 fail!"，根据条件分支处理。
 // 名称：_bip_ccmp_protect
 // 地址：0x6790c
 // 组件：8821cs.ko

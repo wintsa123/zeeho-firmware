@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::setParent、reparentChildWidgets 的调用。
+// 功能：实现 reparentChildWidgets：处理相关业务逻辑；调用 QLayoutPrivate::reparentChildWidgets、QWidget::setParent、FUN_418739be、QMetaObject::invokeMethod，使用字符串 "_q_showIfNotHidden"，并访问全局量 LAB_4187d4c6，根据条件分支处理。
 // 名称：reparentChildWidgets
 // 地址：0x4187d416
 // 组件：libQt5Widgets.so.5.3.2

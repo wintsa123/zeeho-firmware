@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ref 的调用。
+// 功能：返回 OTAModulePlugin 属性对象的 QSharedPointer（对象指针与控制块两字），并增加共享引用计数。
 // 名称：getProperty
 // 地址：0x17268
 // 组件：libotamodule.so

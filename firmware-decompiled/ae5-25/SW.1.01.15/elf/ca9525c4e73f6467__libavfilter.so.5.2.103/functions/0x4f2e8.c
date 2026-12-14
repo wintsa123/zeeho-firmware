@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_clone、av_frame_copy_props 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_frame_clone、FUN_0007a260、av_frame_copy_props、FUN_0004f258、av_log，使用字符串 "Assertion %s failed at %s:%d "，按多分支选择处理路径，返回处理结果。
 // 名称：FUN_0004f2e8
 // 地址：0x4f2e8
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_deallocate_nodes 的调用。
+// 功能：对 string→string 哈希表执行移动赋值：释放当前节点与桶，根据分配器状态接管源表缓冲或逐个迁移节点后重置源表。
 // 名称：_M_move_assign
 // 地址：0x3be7bc
 // 组件：libaws-cpp-sdk-core.so

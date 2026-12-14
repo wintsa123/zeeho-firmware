@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_wps_ie、printk 的调用。
+// 功能：实现 process_p2p_group_negotation_req：解析输入并执行相应处理流程；调用 rtw_get_wps_ie、printk、_rtw_memcmp、rtw_get_wps_attr_content、_rtw_memcpy，使用字符串 "%s%sRTW: [%s] WPS IE not Found!! "，根据条件分支处理，包含循环遍历。
 // 名称：process_p2p_group_negotation_req
 // 地址：0x5d7ee
 // 组件：8733bs.ko

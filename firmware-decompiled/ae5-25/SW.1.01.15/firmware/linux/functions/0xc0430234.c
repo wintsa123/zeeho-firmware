@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的入队路径（kthread_queue_delayed_work），调用 __kthread_queue_delayed_work。
+// 功能：延迟工作入队的公开入口：关中断调用 __kthread_queue_delayed_work，返回是否成功排入。
 // 名称：kthread_queue_delayed_work
 // 地址：0xc0430234
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_Print 的调用。
+// 功能：实现 gcoOS_StackPop：处理相关业务逻辑；调用 FUN_00034d78、gcoOS_Print、ERROR、mismatch、memset，使用字符串 "ERROR(%s): Trace stack underflow."，根据条件分支处理，包含循环遍历。
 // 名称：gcoOS_StackPop
 // 地址：0x35718
 // 组件：libGAL.so

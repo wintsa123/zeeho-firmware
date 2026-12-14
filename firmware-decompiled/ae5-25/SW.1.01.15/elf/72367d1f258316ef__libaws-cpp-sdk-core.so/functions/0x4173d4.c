@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy_secure、aws_credentials_provider_invoke_shutdown_callback 的调用。
+// 功能：销毁进程凭证提供者：若上下文中存有命令字符串则安全销毁，调用关停回调后释放自身内存。
 // 名称：FUN_004173d4
 // 地址：0x4173d4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 proc_get_all_sta_info：查询、读取或获取所需数据；调用 printk、seq_printf、rtw_end_of_queue_search、rtw_desc_rate_to_bitrate、sta_rx_reorder_ctl_dump，使用字符串 "%s%sRTW:"，并访问全局量 LAB_0001fef2，根据条件分支处理。
 // 名称：proc_get_all_sta_info
 // 地址：0x1f0dc
 // 组件：8733bs.ko

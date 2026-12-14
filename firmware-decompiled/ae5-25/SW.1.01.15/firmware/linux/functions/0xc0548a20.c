@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：配置/查询 GPIO 驱动强度寄存器：pin<54 时按编号选择 _DAT_c084815c 或 _DAT_c0848158 寄存器组，按 mode 1-4 分别清除/置位目标引脚的两位字段并写回两个寄存器；pin 为 0x36/0x37 时写入特殊寄存器值 (mode-1)*0x400|(mode-1)*0x80|0x1f800000；非法 pin 或 mode 返回 -EINVAL，调试开关开启时打印寄存器值。
 // 名称：gpio_ds.part.0
 // 地址：0xc0548a20
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 FixContainingTypeInDescriptor<google::protobuf::Descriptor>：处理相关业务逻辑；调用 google::protobuf::compiler::python::Generator::FixContainingTypeInDescriptor<google::protobuf::Descriptor>、ModuleLevelDescriptorName<google::protobuf::Descriptor>、google::protobuf::i…
 // 名称：FixContainingTypeInDescriptor<google::protobuf::Descriptor>
 // 地址：0x6f6b4
 // 组件：libprotoc.so.8.0.0

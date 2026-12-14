@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、mutex_lock_interruptible 的调用。
+// 功能：解析用户输入写入 avoid_reset_quirk 标志（dev->quirks 的 0x10 位），仅接受 0/1。
 // 名称：avoid_reset_quirk_store
 // 地址：0xc05c68f0
 // 组件：Linux

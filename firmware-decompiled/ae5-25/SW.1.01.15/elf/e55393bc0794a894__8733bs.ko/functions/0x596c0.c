@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_list_insert_head、__local_bh_enable_ip 的调用。
+// 功能：实现 enqueue_pending_xmitbuf_to_head：设置、写入或发送数据；调用 rtw_list_insert_head、__local_bh_enable_ip，读写参数对象字段。
 // 名称：enqueue_pending_xmitbuf_to_head
 // 地址：0x596c0
 // 组件：8733bs.ko

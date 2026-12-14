@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_xml_node_get_name、aws_byte_cursor_eq_c_str_ignore_case 的调用。
+// 功能：STS XML 回调：节点名为 Credentials 时遍历子节点并调用 0x419041 回调解析凭证字段。
 // 名称：FUN_00418ff0
 // 地址：0x418ff0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、kfree 的调用。
+// 功能：向设备访问规则链表添加异常项：kmemdup 复制 0x1c 字节异常结构；若已存在相同 type/major/minor 则合并访问位并释放新副本，否则头插/尾插到链表 +0x68。
 // 名称：dev_exception_add
 // 地址：0xc0504760
 // 组件：Linux

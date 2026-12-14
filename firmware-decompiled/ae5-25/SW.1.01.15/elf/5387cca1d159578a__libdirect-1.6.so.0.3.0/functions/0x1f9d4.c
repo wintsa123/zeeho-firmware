@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 popen、__errno_location 的调用。
+// 功能：实现 direct_popen：处理相关业务逻辑；调用 popen、__errno_location、errno2result、fileno，使用字符串 "rw"，根据条件分支处理，读写参数对象字段。
 // 名称：direct_popen
 // 地址：0x1f9d4
 // 组件：libdirect-1.6.so.0.3.0

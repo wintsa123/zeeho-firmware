@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_S_left 的调用。
+// 功能：使用 _Reuse_or_alloc_node 深拷贝 string→string 红黑树：递归复制键值节点并复用源节点释放链表，构造独立副本。
 // 名称：_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Reuse_or_alloc_node>
 // 地址：0x3c30f8
 // 组件：libaws-cpp-sdk-core.so

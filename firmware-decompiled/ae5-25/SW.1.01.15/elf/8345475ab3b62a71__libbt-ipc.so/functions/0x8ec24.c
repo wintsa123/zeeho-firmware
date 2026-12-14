@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_IncreaseSeed 的调用。
+// 功能：生成 16 位近似高斯伪随机数：推进种子并按高 9 位索引查找 DAT_000bff48 表。
 // 名称：WebRtcSpl_RandN
 // 地址：0x8ec24
 // 组件：libbt-ipc.so

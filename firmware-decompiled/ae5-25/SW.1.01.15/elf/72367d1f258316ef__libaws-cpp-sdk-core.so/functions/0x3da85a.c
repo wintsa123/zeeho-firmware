@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 unsigned_char*,unsigned_int,unsigned_char 数组区间按值填充（fill_n 的 std::fill 家族实现），逐元素写入给定字节/值。
 // 名称：fill_n<unsigned_char*,unsigned_int,unsigned_char>
 // 地址：0x3da85a
 // 组件：libaws-cpp-sdk-core.so

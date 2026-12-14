@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetupUsbTest::exitEqSig、QMessageLogger::debug 的调用。
+// 功能：SetupUsbTest 合并槽/信号分发（编译器内联副本）：处理返回（exitEqSig+deleteLater）、modeChange(int) 切换读写模式与 Set Test Mode/Write 文本、readBtnClicked/writeBtnClicked、uphyAdd/Dec、TEST_EYE/J/K/SE0 设置 UsbControl 测试模式 4/1/2/3、speed 切换（写 ehci-platform.1/2 usb_speed_switch 0/1）、refreshMode/refreshUphy、readParameter/openIICDebug 等。
 // 名称：FUN_000a65dc
 // 地址：0xa65dc
 // 组件：libsetupviews.so.1.0.0

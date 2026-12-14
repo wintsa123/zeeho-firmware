@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：释放 gserial 端口：先 tasklet_kill 终止端口 tasklet，再等待端口发送计数与关闭标志就绪（可睡眠等待队列），最后销毁 tty_port 并释放端口内存。
 // 名称：gserial_free_port
 // 地址：0xc05da7b8
 // 组件：Linux

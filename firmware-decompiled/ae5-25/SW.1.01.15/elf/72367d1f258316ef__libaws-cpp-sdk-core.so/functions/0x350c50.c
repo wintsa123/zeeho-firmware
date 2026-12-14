@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::istream::seekg、std::istream::tellg 的调用。
+// 功能：ComputeAbsSeekPosition：按 seekdir 计算绝对位置（begin=offset；current=当前流位置减未消费缓冲长度加 offset；end=先 seek 流尾取长度再加 offset），seekdir 大于 2 时断言。
 // 名称：ComputeAbsSeekPosition
 // 地址：0x350c50
 // 组件：libaws-cpp-sdk-core.so

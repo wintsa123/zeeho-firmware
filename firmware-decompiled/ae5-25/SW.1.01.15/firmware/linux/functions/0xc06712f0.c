@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_recv_error、skb_recv_datagram 的调用。
+// 功能：原始套接字接收消息：处理缓存错误后 skb_recv_datagram 取包，复制到用户迭代器并填充地址、时间戳与 IP 控制消息，最后释放 skb。
 // 名称：raw_recvmsg
 // 地址：0xc06712f0
 // 组件：Linux

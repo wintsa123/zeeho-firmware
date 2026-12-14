@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、strlen 的调用。
+// 功能：QString 拼接辅助：以现有 QString 共享数据为初值并增加引用，再追加以 UTF-8 编码的 C 字符串后缀，返回新 QString。
 // 名称：FUN_001116c2
 // 地址：0x1116c2
 // 组件：libdashclustoractivity.so

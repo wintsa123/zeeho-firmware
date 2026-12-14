@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：处理解码器 HEADERS 片段：校验伪首部顺序与必需字段、拒绝不合规或重复头块，解析并保存 method、scheme、path、authority、content-length 等伪首部，出错时向流发送 RST_STREAM
 // 名称：aws_h2_stream_on_decoder_headers_i
 // 地址：0x4426d8
 // 组件：libaws-cpp-sdk-core.so

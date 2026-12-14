@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __android_log_print、strlen、strncmp，使用字符串 "parameter error!!! "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003d160
 // 地址：0x3d160
 // 组件：libbluetooth_service.so

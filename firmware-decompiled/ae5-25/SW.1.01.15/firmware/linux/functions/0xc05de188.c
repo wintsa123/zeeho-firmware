@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_ether_addr 的调用。
+// 功能：设置 USB Ethernet 主机侧 MAC 地址：调用 get_ether_addr 解析字符串，成功时写入私有结构偏移 0x4d2 的 6 字节地址并返回 0，格式非法返回 -EINVAL。
 // 名称：gether_set_host_addr
 // 地址：0xc05de188
 // 组件：Linux

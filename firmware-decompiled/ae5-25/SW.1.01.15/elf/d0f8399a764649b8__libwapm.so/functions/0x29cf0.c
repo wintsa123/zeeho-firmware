@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 WebRtcSpl_SqrtLocal：处理相关业务逻辑；使用常量 0x40000000、0xe000、0xa000，返回处理结果。
 // 名称：WebRtcSpl_SqrtLocal
 // 地址：0x29cf0
 // 组件：libwapm.so

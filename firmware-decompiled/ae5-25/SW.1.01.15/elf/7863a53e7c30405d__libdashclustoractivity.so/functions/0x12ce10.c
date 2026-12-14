@@ -1,4 +1,4 @@
-// 功能：功能未能确认；RideDataInfo slot_MCUCOM_SIGNAL_APP_BONDING_STATUS 中可见请求重绘。
+// 功能：RideDataInfo::slot_MCUCOM_SIGNAL_APP_BONDING_STATUS：界面可见时打印信号参数，再调用 CurrentDataInfo::getNoBindFlag() 重新计算未绑定标志并刷新界面。
 // 名称：slot_MCUCOM_SIGNAL_APP_BONDING_STATUS
 // 地址：0x12ce10
 // 组件：libdashclustoractivity.so

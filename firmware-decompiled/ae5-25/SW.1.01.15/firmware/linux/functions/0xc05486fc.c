@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：设置引脚复用选择：解析入参中的寄存器组号（<=12）、移位量与字段宽度，校验待写值 param_2 不超过字段宽度后，把 (param_2 | (param_1>>24)<<16) 左移移位量写入 regs[0x20+组]，返回 0；参数越界输出 printk 并返回 -EINVAL。
 // 名称：gpio_pin_mux_sel
 // 地址：0xc05486fc
 // 组件：Linux

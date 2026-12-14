@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CriticalSectionScoped::CriticalSectionScoped、AudioBuffer::DeinterleaveFrom 的调用。
+// 功能：实现 AnalyzeReverseStream：解析输入并执行相应处理流程；调用 webrtc::AudioProcessingImpl::AnalyzeReverseStream、CriticalSectionScoped::CriticalSectionScoped、AudioBuffer::DeinterleaveFrom、AudioBuffer::data、AudioBuffer::low_pass_split_data，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：AnalyzeReverseStream
 // 地址：0x3850a
 // 组件：libwapm.so

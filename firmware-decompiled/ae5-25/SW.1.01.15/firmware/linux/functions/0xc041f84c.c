@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 default_wake_function 的调用。
+// 功能：do_wait 的等待队列回调：确认唤醒的是目标子进程且匹配 pgrp/session/退出状态，满足条件时调用 default_wake_function 唤醒等待者。
 // 名称：child_wait_callback
 // 地址：0xc041f84c
 // 组件：Linux

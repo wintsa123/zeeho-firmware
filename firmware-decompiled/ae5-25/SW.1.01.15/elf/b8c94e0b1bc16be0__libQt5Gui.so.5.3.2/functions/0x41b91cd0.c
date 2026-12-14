@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isEmpty、QPathClipper::QPathClipper 的调用。
+// 功能：实现 intersected：处理相关业务逻辑；调用 QPainterPath::intersected、isEmpty、QPathClipper::QPathClipper、QPathClipper::clip、FUN_41b9319c，根据条件分支处理，返回处理结果。
 // 名称：intersected
 // 地址：0x41b91cd0
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_alg_mod_lookup、__crypto_alloc_tfm 的调用。
+// 功能：分配可由名称查找的基础 TFM：循环 crypto_alg_mod_lookup 与 __crypto_alloc_tfm，若返回 -EAGAIN 且进程可接收信号则转为 -EINTR，失败时释放 alg 引用并返回错误。
 // 名称：crypto_alloc_base
 // 地址：0xc05053e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断驱动是否允许异步探测：读取所属模块的 async_probe 标志位。
 // 名称：driver_allows_async_probing.part.0
 // 地址：0xc05856ec
 // 组件：Linux

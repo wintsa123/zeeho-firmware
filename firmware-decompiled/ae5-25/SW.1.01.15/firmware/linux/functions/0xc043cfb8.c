@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、scnprintf 的调用。
+// 功能：格式化 /dev/kmsg 扩展头：通过 scnprintf 输出 priority、seq、时间戳与 continuation 标记（%u,%llu,%llu,%c）。
 // 名称：msg_print_ext_header.constprop.0
 // 地址：0xc043cfb8
 // 组件：Linux

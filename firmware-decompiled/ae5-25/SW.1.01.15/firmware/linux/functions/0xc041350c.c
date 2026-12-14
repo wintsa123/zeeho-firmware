@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vma、unmapped_area 的调用。
+// 功能：自底向上查找未映射地址区：校验长度与 hint，尝试在 hint 附近找空洞，否则从 mmap_base 向上调用 unmapped_area
 // 名称：arch_get_unmapped_area
 // 地址：0xc041350c
 // 组件：Linux

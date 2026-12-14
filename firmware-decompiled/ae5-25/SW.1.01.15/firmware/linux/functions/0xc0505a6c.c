@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：crypto_remove_final：遍历参数链表中的所有 spawn，逐一从各自算法的 users 链表摘除并重置 spawn 链表项；原子递减算法引用计数，归零时调用 destroy 回调。
 // 名称：crypto_remove_final
 // 地址：0xc0505a6c
 // 组件：Linux

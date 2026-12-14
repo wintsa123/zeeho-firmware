@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDocGetRootElement 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlDocGetRootElement、FUN_000abf44、FUN_000af320，使用字符串 "xmlRelaxNGParse: %s is empty "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000af2e0
 // 地址：0xaf2e0
 // 组件：libxml2.so.2.9.4

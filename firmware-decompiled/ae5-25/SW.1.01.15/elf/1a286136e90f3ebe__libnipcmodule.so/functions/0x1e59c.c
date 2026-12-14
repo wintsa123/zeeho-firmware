@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：get_ipc_indLight：把 this+0x10c 起16字节指示灯字段整体拷入返回结构并打印日志。
 // 名称：get_ipc_indLight
 // 地址：0x1e59c
 // 组件：libnipcmodule.so

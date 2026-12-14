@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、calibrate_delay_is_known 的调用。
+// 功能：校准 BogoMIPS：读取 timer 或已知频率，计算 loops_per_jiffy 并打印校准结果
 // 名称：calibrate_delay
 // 地址：0xc0409814
 // 组件：Linux

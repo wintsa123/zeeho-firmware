@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_def_value_init、ATOMIC_READ 的调用。
+// 功能：实现 rtw_reset_drv_sw：清理、释放相关资源或注销对象；调用 rtw_hal_def_value_init、ATOMIC_READ、ATOMIC_SET、rtw_mi_update_iface_status、rtw_hal_sreset_reset_value，读写参数对象字段，返回处理结果。
 // 名称：rtw_reset_drv_sw
 // 地址：0x69d66
 // 组件：8733bs.ko

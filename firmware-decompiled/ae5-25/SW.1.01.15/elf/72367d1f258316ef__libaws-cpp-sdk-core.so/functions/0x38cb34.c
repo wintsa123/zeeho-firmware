@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_md5、EVP_MD_size 的调用。
+// 功能：获取当前 MD5 摘要器已计算结果的字节数组拷贝。
 // 名称：GetHash
 // 地址：0x38cb34
 // 组件：libaws-cpp-sdk-core.so

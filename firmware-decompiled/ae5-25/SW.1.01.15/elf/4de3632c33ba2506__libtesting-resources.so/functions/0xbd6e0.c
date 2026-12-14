@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now、count 的调用。
+// 功能：返回 Timer 从记录起点（或构造时刻）到当前 steady_clock 的毫秒耗时。
 // 名称：Elapsed
 // 地址：0xbd6e0
 // 组件：libtesting-resources.so

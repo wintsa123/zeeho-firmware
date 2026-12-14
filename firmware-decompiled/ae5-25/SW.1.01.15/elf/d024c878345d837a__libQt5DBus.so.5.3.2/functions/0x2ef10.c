@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusConnection、QObjectPrivate 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00022f22、FUN_00022f08、QDBusConnection::~QDBusConnection、QObjectPrivate::~QObjectPrivate，操作全局量 DAT_000579d4，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002ef10
 // 地址：0x2ef10
 // 组件：libQt5DBus.so.5.3.2

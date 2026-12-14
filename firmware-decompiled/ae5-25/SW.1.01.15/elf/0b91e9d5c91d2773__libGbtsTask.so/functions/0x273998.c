@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCB_CidIsAvailable、CsrPmemAlloc 的调用。
+// 功能：实现 CIDME_NewCidcb：初始化、分配或创建对象并建立所需关联；调用 MCB_CidIsAvailable、CsrPmemAlloc、memset、__stack_chk_fail，根据条件分支处理，包含循环遍历。
 // 名称：CIDME_NewCidcb
 // 地址：0x273998
 // 组件：libGbtsTask.so

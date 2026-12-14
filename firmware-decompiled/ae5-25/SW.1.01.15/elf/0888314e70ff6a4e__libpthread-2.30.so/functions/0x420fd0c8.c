@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_testcancel、ExclusiveAccess 的调用。
+// 功能：实现 sem_wait：执行同步、等待或加解锁操作；调用 pthread_testcancel、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、_pthread_cleanup_push，操作全局量 LAB_420fd0ee、LAB_420fd02a，根据条件分支处理，包含循环遍历。
 // 名称：sem_wait
 // 地址：0x420fd0c8
 // 组件：libpthread-2.30.so

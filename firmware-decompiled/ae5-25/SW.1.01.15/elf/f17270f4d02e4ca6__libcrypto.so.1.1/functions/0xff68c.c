@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000fea6c。
+// 功能：实现 ENGINE_set_default_RAND：设置、写入或发送数据；调用 FUN_000fea6c，操作全局量 DAT_001dca98、LAB_000ff618_1，根据条件分支处理，读写参数对象字段。
 // 名称：ENGINE_set_default_RAND
 // 地址：0xff68c
 // 组件：libcrypto.so.1.1

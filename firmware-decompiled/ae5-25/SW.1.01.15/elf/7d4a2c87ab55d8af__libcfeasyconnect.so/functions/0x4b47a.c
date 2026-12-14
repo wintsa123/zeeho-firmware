@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<CCallbacllAdapter<DashTheme01,void>>::detach_helper_grow：分离扩容回调列表并分两段 node_copy 原有元素，释放旧数据。
 // 名称：detach_helper_grow
 // 地址：0x4b47a
 // 组件：libcfeasyconnect.so

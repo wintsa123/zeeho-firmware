@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：app_btphone_historydown，打印历史下载标志与列表长度；当历史下载标记 param_1[0x45] 已置位或 this[0x48]==0 时调用 sendBookHistoryData 下发历史。
 // 名称：app_btphone_historydown
 // 地址：0x36544
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node 的调用。
+// 功能：实现 _M_create_node<unsigned_long_long>：初始化、分配或创建对象并建立所需关联；调用 std::allocator<unsigned long long> >::_M_create_node<unsigned long long>、std::allocator<unsigned_long_long>> ::_M_create_node<unsigned_long_long>、_M_get_node、_M_construct_node<unsigned_long_long>。
 // 名称：_M_create_node<unsigned_long_long>
 // 地址：0x219b82
 // 组件：libalibabacloud-oss-cpp-sdk.so

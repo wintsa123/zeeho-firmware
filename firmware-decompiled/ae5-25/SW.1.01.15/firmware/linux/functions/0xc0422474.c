@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、next_resource_part_0 的调用。
+// 功能：检查 iomem 资源映射合法性：检测重叠或冲突的 busy 资源并打印告警。
 // 名称：iomem_map_sanity_check
 // 地址：0xc0422474
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：调整 TCP 报文计数：根据 skb 的 gso 分段数修改 pcount 与数据段统计。
 // 名称：tcp_adjust_pcount
 // 地址：0xc0666ad0
 // 组件：Linux

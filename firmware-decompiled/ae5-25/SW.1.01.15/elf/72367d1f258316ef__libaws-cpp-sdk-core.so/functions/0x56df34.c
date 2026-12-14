@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_string_new_from_array 的调用。
+// 功能：从已有 aws_string 复制创建新字符串：断言分配器有效且源字符串有效，以源对象偏移 8 的数据指针和偏移 4 的长度调用数组构造函数复制。
 // 名称：aws_string_new_from_string
 // 地址：0x56df34
 // 组件：libaws-cpp-sdk-core.so

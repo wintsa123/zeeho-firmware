@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ValidateMapKey、AddError 的调用。
+// 功能：实现 ValidateFieldOptions：检查条件或比较数据并返回判断结果；调用 google::protobuf::DescriptorBuilder::ValidateFieldOptions、ValidateMapKey、std::__cxx11::string::_M_construct<char_const*>、AddError、operator_delete，使用字符串 "[lazy = true] can only be specified for subme…"，并访问全局量 LAB_0…
 // 名称：ValidateFieldOptions
 // 地址：0x6c0cc
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_write_rfreg、rtw_hal_write_bbreg 的调用。
+// 功能：实现 mpt_SetSingleTone_8814A：设置、写入或发送数据；调用 rtw_hal_write_rfreg、rtw_hal_write_bbreg、phydm_stop_ofdm_cont_tx、hal_mpt_SetContinuousTx、rtw_hal_read_bbreg，操作全局量 DAT_001cb910、DAT_001cb914，按多分支选择处理路径，包含循环遍历。
 // 名称：mpt_SetSingleTone_8814A
 // 地址：0xabe6e
 // 组件：8733bs.ko

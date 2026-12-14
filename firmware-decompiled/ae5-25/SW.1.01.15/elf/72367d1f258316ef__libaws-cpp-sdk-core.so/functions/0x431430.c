@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：状态 3：从待发 chunk 链表取首块设为当前块并递增块序号，记录 "Begin sending chunk" 日志后进入状态 4；链表为空时继续等待返回 0
 // 名称：FUN_00431430
 // 地址：0x431430
 // 组件：libaws-cpp-sdk-core.so

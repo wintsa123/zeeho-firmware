@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_get_data_length、skb_get_pkt_type 的调用。
+// 功能：实现 h5_enqueue：设置、写入或发送数据；调用 skb_get_data_length、skb_get_pkt_type、RtbQueueTail、skb_free，操作全局量 DAT_0003d2a4、DAT_0003d2a0，按多分支选择处理路径，返回处理结果。
 // 名称：h5_enqueue
 // 地址：0x19644
 // 组件：libbt-vendor.so

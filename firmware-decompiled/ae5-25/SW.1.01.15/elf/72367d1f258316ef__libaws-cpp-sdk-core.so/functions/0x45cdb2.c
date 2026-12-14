@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_iter_begin、aws_hash_iter_done 的调用。
+// 功能：遍历主机解析器缓存哈希表，通知各条目取消并清空缓存表
 // 名称：FUN_0045cdb2
 // 地址：0x45cdb2
 // 组件：libaws-cpp-sdk-core.so

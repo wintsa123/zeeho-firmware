@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、little_endian_store_32 的调用。
+// 功能：写 WAV 文件头：向文件写入 RIFF/WAVE/fmt/data 块及采样率、声道、位宽等小端字段。
 // 名称：FUN_00054210
 // 地址：0x54210
 // 组件：libbt-ipc.so

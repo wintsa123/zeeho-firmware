@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 (param_1 & 0x1fff) >> 8 分派处理分支。
+// 功能：实现 CodDecodeDeviceClass：解析输入并执行相应处理流程；调用 block，按多分支选择处理路径。
 // 名称：CodDecodeDeviceClass
 // 地址：0x13cbe8
 // 组件：libGbtsTask.so

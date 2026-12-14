@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isig、tty_driver_name 的调用。
+// 功能：接收带状态标志的字符：按 flag 类型处理奇偶校验/break 错误，依据 IGNPAR、PARMRK、INPCK 决定丢弃、插入 0xff 0x00 标记或写入读缓冲
 // 名称：n_tty_receive_char_flagged
 // 地址：0xc0554990
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：Qt 元类型创建辅助（QSequentialIterableImpl）：在给定地址构造顺序迭代器对象。
 // 名称：Create
 // 地址：0xa512a
 // 组件：libsetupviews.so.1.0.0

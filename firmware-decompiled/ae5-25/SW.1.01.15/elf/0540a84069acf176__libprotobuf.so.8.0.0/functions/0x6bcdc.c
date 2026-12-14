@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AddError、std::__throw_length_error 的调用。
+// 功能：实现 ValidateMapKey：检查条件或比较数据并返回判断结果；调用 google::protobuf::DescriptorBuilder::ValidateMapKey、std::__cxx11::string::_M_construct<char_const*>、AddError、std::__cxx11::string::_M_construct<char*>、std::__throw_length_error，使用字符串 "Could not find field type."，并访问全局量 …
 // 名称：ValidateMapKey
 // 地址：0x6bcdc
 // 组件：libprotobuf.so.8.0.0

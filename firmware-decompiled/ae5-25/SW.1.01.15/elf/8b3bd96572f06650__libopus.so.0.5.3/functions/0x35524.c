@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opus_encoder_get_size、opus_encoder_ctl 的调用。
+// 功能：实现 opus_multistream_encoder_ctl：处理相关业务逻辑；调用 opus_encoder_get_size、opus_encoder_ctl、SCARRY4、SBORROW4、FUN_000343c0，操作全局量 LAB_000355d2，按多分支选择处理路径，包含循环遍历。
 // 名称：opus_multistream_encoder_ctl
 // 地址：0x35524
 // 组件：libopus.so.0.5.3

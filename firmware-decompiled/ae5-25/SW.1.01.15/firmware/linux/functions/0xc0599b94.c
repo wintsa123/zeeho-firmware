@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的申请路径（scsi_end_request），调用 blk_update_request、add_disk_randomness、sg_free_table_chained。
+// 功能：结束（或部分结束）一个 SCSI 请求：用 blk_update_request 统计已完成字节，完成后释放命令/缓冲并运行队列。
 // 名称：scsi_end_request
 // 地址：0xc0599b94
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、HintPreloadData 的调用。
+// 功能：proc_tid_comm_permission：/proc/pid/task/tid/comm 的 inode permission；get_pid_task 取任务，比较目标任务与当前线程的 signal 指针是否相同，同线程组且为读操作（param_2 无写位）直接允许，否则回退 generic_permission。
 // 名称：proc_tid_comm_permission
 // 地址：0xc04c5808
 // 组件：Linux

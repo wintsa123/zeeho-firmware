@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnderscoresToCamelCase_abi_cxx11_、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateRegistrationCode：处理相关业务逻辑；调用 google::protobuf::compiler::java::ExtensionGenerator::GenerateRegistrationCode、UnderscoresToCamelCase_abi_cxx11_、google::protobuf::io::Printer::Print、add、operator_delete，使用字符串 "registry.add($scope$.$name$); "，根据条件分支处理…
 // 名称：GenerateRegistrationCode
 // 地址：0x56058
 // 组件：libprotoc.so.8.0.0

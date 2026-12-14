@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 this 偏移 8 处的操作。
+// 功能：实现 _M_remove_bucket_begin：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_M_remove_bucket_begin
 // 地址：0x228c4a
 // 组件：libalibabacloud-oss-cpp-sdk.so

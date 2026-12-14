@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：把 SquashFS 页 actor 当前可读数据拷贝到目标缓冲：按页边界拆分多次 mmiocpy，直到复制完指定长度或 actor 耗尽。
 // 名称：squashfs_copy_data.part.0
 // 地址：0xc04d25f4
 // 组件：Linux

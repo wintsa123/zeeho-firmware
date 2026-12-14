@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：分区解析器默认清理回调：参数过小时直接返回；否则定位并释放该分区解析结果关联的 slab 缓存对象。
 // 名称：mtd_part_parser_cleanup_default
 // 地址：0xc05a9d54
 // 组件：Linux

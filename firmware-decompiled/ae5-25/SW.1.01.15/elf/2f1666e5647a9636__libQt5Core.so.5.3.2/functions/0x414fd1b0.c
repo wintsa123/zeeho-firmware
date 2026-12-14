@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414dabfa。
+// 功能：实现 scriptToCode：处理相关业务逻辑；调用 QLocalePrivate::scriptToCode、FUN_414dabfa，使用字符串 "ZzzzArabCyrlDsrtGuruHansHantLatnMongTfngArmnB…"，根据条件分支处理，返回处理结果。
 // 名称：scriptToCode
 // 地址：0x414fd1b0
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_event_stream_message_total_length 的调用。
+// 功能：计算 payload 长度：total_len 减去 prelude（16 字节）与 headers_len 再减 4 字节 message_crc。
 // 名称：aws_event_stream_message_payload_len
 // 地址：0x4039b0
 // 组件：libaws-cpp-sdk-core.so

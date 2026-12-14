@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 attlib_remove_req、CsrBtGattStopAdvertiseProcedure 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 attlib_remove_req、CsrBtGattStopAdvertiseProcedure、CsrBtGattStopScanProcedure、CsrBtGattUnregisterCfmHandler、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_002dedf4
 // 地址：0x2dedf4
 // 组件：libGbtsTask.so

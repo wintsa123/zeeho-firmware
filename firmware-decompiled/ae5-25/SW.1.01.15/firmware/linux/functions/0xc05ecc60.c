@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的新建路径（i2c_new_probed_device），调用 i2c_check_addr_busy、i2c_new_device、dev_warn。
+// 功能：在给定地址列表中探测并实例化 I2C 设备：跳过被占用或非法地址，按探测函数判断存在性，命中后调用 i2c_new_device。
 // 名称：i2c_new_probed_device
 // 地址：0xc05ecc60
 // 组件：Linux

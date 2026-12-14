@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、get_enc_pwdtype 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcmp、get_enc_pwdtype、driver_get_log_level、fprintf，使用字符串 "pwdserver.goodocom.com"，并访问全局量 DAT_00131244，根据条件分支处理。
 // 名称：FUN_0001998c
 // 地址：0x1998c
 // 组件：libGbtsDriver.so

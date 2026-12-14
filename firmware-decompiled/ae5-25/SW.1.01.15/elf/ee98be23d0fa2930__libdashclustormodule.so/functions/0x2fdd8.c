@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：QSharedPointer 引用计数释放辅助（析构路径）：递减弱引用计数，归零时调用自定义 deleter，再递减强引用计数归零时释放控制块。
 // 名称：FUN_0002fdd8
 // 地址：0x2fdd8
 // 组件：libdashclustormodule.so

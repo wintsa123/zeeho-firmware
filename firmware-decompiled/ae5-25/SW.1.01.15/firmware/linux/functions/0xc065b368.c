@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、warn_slowpath_null 的调用。
+// 功能：停止监听并清理全部请求队列：摘除监听哈希、释放 SYN 队列与 accept 队列中的请求套接字，等待进行中的连接结束。
 // 名称：inet_csk_listen_stop
 // 地址：0xc065b368
 // 组件：Linux

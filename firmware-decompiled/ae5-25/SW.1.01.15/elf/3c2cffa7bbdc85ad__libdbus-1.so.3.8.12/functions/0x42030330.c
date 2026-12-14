@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getresuid、getresgid 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getresuid、getresgid、getuid、getgid、geteuid，操作全局量 DAT_420494c4、DAT_420494c8，根据条件分支处理，返回处理结果。
 // 名称：FUN_42030330
 // 地址：0x42030330
 // 组件：libdbus-1.so.3.8.12

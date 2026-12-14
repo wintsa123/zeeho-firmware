@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：调度器 sysfs 属性的读入口：属性缺少 show 回调返回 -EIO，持有 sysfs 互斥锁，在调度器对象存在时调用 show 回调并解锁。
 // 名称：elv_attr_show
 // 地址：0xc0518cc0
 // 组件：Linux

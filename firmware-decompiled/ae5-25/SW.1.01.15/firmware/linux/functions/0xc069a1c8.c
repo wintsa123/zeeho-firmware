@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_setup_cork、__ip6_append_data 的调用。
+// 功能：IPv6 追加数据入口：首次调用时建立 cork 状态，然后转 __ip6_append_data。
 // 名称：ip6_append_data
 // 地址：0xc069a1c8
 // 组件：Linux

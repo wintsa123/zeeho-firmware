@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::GetInstance、MCUCOMModule::MCUCOM_SIGNAL_ODO_AVERAGE_POWER_CONSUM 的调用。
+// 功能：PkwhDataInfo::slot_test：取 MCUCOMModule 单例，调用 MCUCOM_SIGNAL_ODO_AVERAGE_POWER_CONSUM 与 MCUCOM_SIGNAL_TRIP1_AVERAGE_POWER_CONSUM 触发两路平均功耗信号（测试用）。
 // 名称：slot_test
 // 地址：0x130914
 // 组件：libdashclustoractivity.so

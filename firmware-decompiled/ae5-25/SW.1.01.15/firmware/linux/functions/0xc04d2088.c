@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：获取 devpts inode 的私有数据：仅当 inode 所属文件系统类型魔数为 0x1cd1 时返回 inode->private（pty 结构），否则返回 NULL。
 // 名称：devpts_get_priv
 // 地址：0xc04d2088
 // 组件：Linux

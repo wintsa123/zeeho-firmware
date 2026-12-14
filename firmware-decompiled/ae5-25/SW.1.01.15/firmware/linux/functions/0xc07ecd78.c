@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、rtc_class_open 的调用。
+// 功能：从 RTC 读取当前时间并设置系统时钟：打开 RTC 类设备、读取时间、转换并调用 do_settimeofday64，失败时关闭设备并记录错误。
 // 名称：rtc_hctosys
 // 地址：0xc07ecd78
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageSendLater 的调用。
+// 功能：HFP 音频转移接口：保存方向标志到 DAT_001270e6 并投递500ms消息0x24 异步执行。
 // 名称：btAPI_HFP_SNK_Audio_Transfer
 // 地址：0x497ec
 // 组件：libbt-ipc.so

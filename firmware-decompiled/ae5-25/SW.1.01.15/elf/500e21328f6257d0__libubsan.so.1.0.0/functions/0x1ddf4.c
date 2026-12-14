@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002a528、FUN_00020938。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0002a528、atomic_load、FUN_00020938、thunk_FUN_000204b4、FUN_0001b26c，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_000c2a7c，根据条件分支处理。
 // 名称：FUN_0001ddf4
 // 地址：0x1ddf4
 // 组件：libubsan.so.1.0.0

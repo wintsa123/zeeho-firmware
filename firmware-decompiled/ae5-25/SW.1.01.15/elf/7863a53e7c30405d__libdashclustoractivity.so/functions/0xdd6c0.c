@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PassNumberSeclect::UpdateState、QString::number 的调用。
+// 功能：StateInputMid::RightOpt：中间位输入状态右移；状态 this+0x1f4(500) 为 1..2 时当前数字控件 UpdateState(3)、状态+1 后新项 UpdateState(1)；为 3 时用 QString::number 拼接 4 位数字，打日志 RightOpt 后经 vtable+0x508 回调上层校验组合密码。
 // 名称：RightOpt
 // 地址：0xdd6c0
 // 组件：libdashclustoractivity.so

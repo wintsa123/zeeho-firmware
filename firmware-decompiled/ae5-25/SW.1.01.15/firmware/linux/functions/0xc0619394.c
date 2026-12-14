@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：决定多播数据是否回环：无 socket 返回 1；IPv4 按 inet mc_loop 位返回，IPv6 则查 netns 或 ipv6 选项中的回环配置。
 // 名称：sk_mc_loop
 // 地址：0xc0619394
 // 组件：Linux

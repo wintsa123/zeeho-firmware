@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、AutoConnectDevice::getInstance 的调用。
+// 功能：实现 btSrv_getAutoConnConfig：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv_getAutoConnConfig、__android_log_print、AutoConnectDevice::getInstance、AutoConnectDevice::btSrv_getAutoConnConfig，使用字符串 "BlueToothImpl"，返回处理结果。
 // 名称：btSrv_getAutoConnConfig
 // 地址：0x3b394
 // 组件：libbluetooth_service.so

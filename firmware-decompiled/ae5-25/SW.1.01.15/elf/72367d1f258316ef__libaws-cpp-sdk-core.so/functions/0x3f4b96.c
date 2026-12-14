@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 string_view 区间异常安全搬到未初始化存储：以 move_if_noexcept 迭代器逐个构造并返回目标尾。
 // 名称：__uninitialized_move_if_noexcept_a<Aws::Crt::basic_string_view<char,std::char_traits<char>>*,Aws::Crt::basic_string_view<char,std::char_traits<char>>*,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>
 // 地址：0x3f4b96
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_free 的调用。
+// 功能：实现 FT_Done_Glyph：处理相关业务逻辑；调用 ft_mem_free，根据条件分支处理。
 // 名称：FT_Done_Glyph
 // 地址：0x1e730
 // 组件：libfreetype.so.6.11.1

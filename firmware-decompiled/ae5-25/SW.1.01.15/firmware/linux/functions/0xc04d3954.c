@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的读取路径（squashfs_read_inode），调用 squashfs_read_metadata、squashfs_get_id、set_nlink。
+// 功能：读取 SquashFS inode：解析基础 inode 头和扩展字段，按类型设置目录/普通/符号链接/设备/管道等 inode，填写权限、uid/gid、时间、大小、起始块和操作表。
 // 名称：squashfs_read_inode
 // 地址：0xc04d3954
 // 组件：Linux

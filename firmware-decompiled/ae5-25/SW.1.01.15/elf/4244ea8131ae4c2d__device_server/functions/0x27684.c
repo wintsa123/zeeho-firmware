@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、android::SortedVectorImpl::indexOf 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、ObserverThread::handleEvent、android::SortedVectorImpl::indexOf、FUN_000274ca、__android_log_assert，使用字符串 "event"，并访问全局量 DAT_0002c9ef，根据条件分支处理。
 // 名称：FUN_00027684
 // 地址：0x27684
 // 组件：device_server

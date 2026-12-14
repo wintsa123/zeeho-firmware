@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Unwind_GetDataRelBase、_Unwind_GetTextRelBase 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 _Unwind_GetDataRelBase、_Unwind_GetTextRelBase、_Unwind_GetRegionStart、abort，根据条件分支处理，返回处理结果。
 // 名称：FUN_41c9bbdc
 // 地址：0x41c9bbdc
 // 组件：libstdc++.so.6.0.28

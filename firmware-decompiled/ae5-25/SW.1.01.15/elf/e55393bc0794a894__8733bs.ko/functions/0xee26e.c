@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、config_phydm_write_txagc_ref_8733b 的调用。
+// 功能：实现 phydm_api_shift_txagc：处理相关业务逻辑；调用 odm_get_bb_reg、config_phydm_write_txagc_ref_8733b、printk、path，使用字符串 "%s%sRTW: [PHYDM] %s: path-%d txagc_cck_ref=%x…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_api_shift_txagc
 // 地址：0xee26e
 // 组件：8733bs.ko

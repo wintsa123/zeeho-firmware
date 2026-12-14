@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_vlan_pop 的调用。
+// 功能：基于 skb 协议类型剥离外层 VLAN 标签：若报文为 802.1Q 则调用 __skb_vlan_pop，返回处理结果。
 // 名称：skb_vlan_pop
 // 地址：0xc061e0e4
 // 组件：Linux

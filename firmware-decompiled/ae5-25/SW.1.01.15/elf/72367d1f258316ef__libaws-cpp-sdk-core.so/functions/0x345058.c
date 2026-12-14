@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_rebalance_for_erase、_M_drop_node 的调用。
+// 功能：_Rb_tree 的 _M_erase_aux(const_iterator)：对迭代器指向节点执行红黑树重平衡删除并 drop_node 释放。
 // 名称：_M_erase_aux
 // 地址：0x345058
 // 组件：libaws-cpp-sdk-core.so

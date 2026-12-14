@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::compare_helper、initSetting 的调用。
+// 功能：模块状态变化槽：当模块名等于目标字符串且状态为2（已加载）时，调用 initSetting 初始化设置界面。
 // 名称：moduleStateChanged
 // 地址：0x7b06c
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_sync_one、__hw_addr_unsync_one 的调用。
+// 功能：把源硬件地址表批量同步到多个目标列表，逐条调用 __hw_addr_sync_one 并维护多个同步计数，失败时返回错误。
 // 名称：__hw_addr_sync_multiple
 // 地址：0xc062e240
 // 组件：Linux

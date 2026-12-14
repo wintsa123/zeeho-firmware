@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：打印 binder 统计项：遍历统计名称表，输出现有计数，并以 active/total 形式输出对象与事务统计。
 // 名称：print_binder_stats
 // 地址：0xc060f7bc
 // 组件：Linux

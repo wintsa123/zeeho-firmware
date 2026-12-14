@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error 的调用。
+// 功能：实现 BN_mod_inverse：处理相关业务逻辑；调用 FUN_0008e0fc、ERR_put_error，使用字符串 "crypto/bn/bn_gcd.c"，根据条件分支处理，返回处理结果。
 // 名称：BN_mod_inverse
 // 地址：0x8e76c
 // 组件：libcrypto.so.1.1

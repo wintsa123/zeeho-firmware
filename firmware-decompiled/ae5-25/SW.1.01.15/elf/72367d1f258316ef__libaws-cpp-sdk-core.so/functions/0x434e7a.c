@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire_many、memcpy 的调用。
+// 功能：分配并复制字节描述对象：申请 0x18 字节结构加游标长度缓冲，复制 param_4 指向的字节内容，保存类型 param_3、标识 param_2、长度和复制后的数据指针
 // 名称：FUN_00434e7a
 // 地址：0x434e7a
 // 组件：libaws-cpp-sdk-core.so

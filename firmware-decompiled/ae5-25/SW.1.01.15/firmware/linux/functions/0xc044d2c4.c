@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_posix_clock、up_read 的调用。
+// 功能：posix_clock 字符设备的 fasync 入口：获取时钟对象引用，调用驱动的 fasync 回调，随后释放读锁并返回。
 // 名称：posix_clock_fasync
 // 地址：0xc044d2c4
 // 组件：Linux

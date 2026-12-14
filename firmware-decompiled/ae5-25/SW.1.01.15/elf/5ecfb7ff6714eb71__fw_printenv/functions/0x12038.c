@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __errno_location、FUN_000119f4、FUN_00012880、FUN_000117d8、free，使用字符串 "Cannot malloc %zu bytes: %s "，并访问全局量 LAB_000120be，根据条件分支处理。
 // 名称：FUN_00012038
 // 地址：0x12038
 // 组件：fw_printenv

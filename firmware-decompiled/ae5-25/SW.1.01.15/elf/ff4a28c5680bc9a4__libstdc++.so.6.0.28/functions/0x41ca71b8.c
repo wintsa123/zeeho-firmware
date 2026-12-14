@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_concurrence_lock_error、pthread_key_create 的调用。
+// 功能：实现 _M_initialize：构造异常对象并抛出异常；调用 block、operator_new、FUN_41ca6794、FUN_41ca67e0、pthread_mutex_lock，操作全局量 PTR____concurrence_unlock_error_41d632f0，根据条件分支处理，包含循环遍历。
 // 名称：_M_initialize
 // 地址：0x41ca71b8
 // 组件：libstdc++.so.6.0.28

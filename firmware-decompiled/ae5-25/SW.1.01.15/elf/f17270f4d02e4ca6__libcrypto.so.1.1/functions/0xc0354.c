@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_cleanse、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 undefined1、FUN_000bccb8、FUN_000c1e6c、FUN_000c2070、FUN_000bcaa0，操作全局量 DAT_0018ad80、DAT_0018ae40，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000c0354
 // 地址：0xc0354
 // 组件：libcrypto.so.1.1

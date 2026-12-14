@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var 的调用。
+// 功能：生成 HID 设备 uevent 环境变量：添加 HID_ID、HID_NAME、HID_PHYS、HID_UNIQ 等属性。
 // 名称：hid_uevent
 // 地址：0xc0605e74
 // 组件：Linux

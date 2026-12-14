@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 touch_atime 的调用。
+// 功能：shmem mmap：设置 vma 的操作表与私有标记，并调用 touch_atime 更新访问时间。
 // 名称：shmem_mmap
 // 地址：0xc0470bb4
 // 组件：Linux

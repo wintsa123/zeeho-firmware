@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontEngineFT、initFromFontEngine 的调用。
+// 功能：实现 cloneWithSize：复制、移动或整理数据；调用 QFontEngineFT::cloneWithSize、FUN_0001dac2、FUN_000216ac、operator_new、QFontEngineFT，根据条件分支处理，返回处理结果。
 // 名称：cloneWithSize
 // 地址：0x20e74
 // 组件：libqdirectfb.so

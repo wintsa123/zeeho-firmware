@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTSrv_setScanMode：解析输入并执行相应处理流程；调用 spbt::SPBlueToothImpl::BTSrv_setScanMode、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTSrv_setScanMode"，根据条件分支处理，返回处理结果。
 // 名称：BTSrv_setScanMode
 // 地址：0x31c10
 // 组件：libspbluetooth.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：销毁 blkg：从 blkcg 的 radix tree 删除并断开队列链表，清空关联字段后通过 call_rcu_sched 延迟释放。
 // 名称：blkg_destroy
 // 地址：0xc052a29c
 // 组件：Linux

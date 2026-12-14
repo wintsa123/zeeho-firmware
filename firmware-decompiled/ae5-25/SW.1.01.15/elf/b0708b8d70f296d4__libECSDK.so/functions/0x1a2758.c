@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 strchr、memcpy、strtoul、strlen、FUN_001b12a4，使用字符串 "Resolve address \'%s\' found illegal! "，并访问全局量 LAB_001a27b4，根据条件分支处理。
 // 名称：FUN_001a2758
 // 地址：0x1a2758
 // 组件：libECSDK.so

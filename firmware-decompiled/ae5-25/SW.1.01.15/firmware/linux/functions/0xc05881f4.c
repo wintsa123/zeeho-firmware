@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_primary_fwnode、set_secondary_fwnode 的调用。
+// 功能：移除设备附加的 property set：识别 primary/secondary fwnode 类型并清除对应指针，再调用 pset_free_set 释放集合。
 // 名称：device_remove_properties
 // 地址：0xc05881f4
 // 组件：Linux

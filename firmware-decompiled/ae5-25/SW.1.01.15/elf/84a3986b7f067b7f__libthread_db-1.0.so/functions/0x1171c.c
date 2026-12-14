@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、ps_pdread 的调用。
+// 功能：实现 td_ta_tsd_iter：处理相关业务逻辑；调用 write、FUN_000130e4、FUN_00012d4c、ps_pdread、FUN_00013280，使用字符串 "td_ta_tsd_iter "，并访问全局量 DAT_00025190，根据条件分支处理。
 // 名称：td_ta_tsd_iter
 // 地址：0x1171c
 // 组件：libthread_db-1.0.so

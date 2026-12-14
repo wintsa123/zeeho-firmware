@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFindCharEncodingHandler、__xmlSimpleError 的调用。
+// 功能：实现 xmlDocDumpFormatMemoryEnc：转换、编码或序列化数据；调用 xmlFindCharEncodingHandler、__xmlSimpleError、xmlAllocOutputBuffer、memset、FUN_000a29c4，使用字符串 "unknown encoding %s "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlDocDumpFormatMemoryEnc
 // 地址：0xa480c
 // 组件：libxml2.so.2.7.8

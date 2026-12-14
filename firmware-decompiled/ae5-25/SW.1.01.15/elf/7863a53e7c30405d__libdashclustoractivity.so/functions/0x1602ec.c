@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级页返回：记录日志并调用 QObject::deleteLater 释放当前页面。
 // 名称：LeftOperator
 // 地址：0x1602ec
 // 组件：libdashclustoractivity.so

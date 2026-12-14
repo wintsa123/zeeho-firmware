@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：ActivityManagerImpl 的元调用分发辅助：索引 0 时从参数数组复制 QString 并调用 animationFinished 信号（转发 activityOnDestory），索引 1 时调用 runDefaultTimeout 槽。
 // 名称：FUN_41fa65a8
 // 地址：0x41fa65a8
 // 组件：libappframework.so.1.0.0

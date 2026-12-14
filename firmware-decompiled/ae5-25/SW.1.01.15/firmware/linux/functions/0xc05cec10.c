@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：为 gadget 函数分配接口号：检查 bNumInterfaces 小于 16，记录接口指针并递增计数，超限返回 -EBUSY。
 // 名称：usb_interface_id
 // 地址：0xc05cec10
 // 组件：Linux

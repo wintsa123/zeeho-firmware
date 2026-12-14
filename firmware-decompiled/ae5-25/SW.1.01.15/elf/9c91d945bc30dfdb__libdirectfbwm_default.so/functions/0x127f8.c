@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_bug、dfb_surface_read_buffer 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 direct_messages_bug、dfb_surface_read_buffer、direct_messages_once，使用字符串 "transform_window_to_stack"，并访问全局量 LAB_000128f6，根据条件分支处理。
 // 名称：FUN_000127f8
 // 地址：0x127f8
 // 组件：libdirectfbwm_default.so

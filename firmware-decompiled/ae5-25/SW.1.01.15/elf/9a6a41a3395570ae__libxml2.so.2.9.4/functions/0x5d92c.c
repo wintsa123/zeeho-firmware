@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual 的调用。
+// 功能：实现 htmlIsScriptAttribute：检查条件或比较数据并返回判断结果；调用 xmlStrEqual，使用字符串 "onclick"，并访问全局量 PTR_s_ondblclick_000f3bfc，根据条件分支处理。
 // 名称：htmlIsScriptAttribute
 // 地址：0x5d92c
 // 组件：libxml2.so.2.9.4

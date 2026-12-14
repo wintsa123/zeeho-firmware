@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：OTAControl::demo_mqtt_event_handler()：MQTT 事件回调，按事件类型输出日志：0 连接、1 重连、2 断开（区分网络断开与心跳断开）。
 // 名称：demo_mqtt_event_handler
 // 地址：0x353d8
 // 组件：libapis.so.1.0.0

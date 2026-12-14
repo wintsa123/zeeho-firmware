@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 unsigned char 源区间逐元素移动构造到未初始化目标存储，使用分配器构造并返回目标末尾指针。
 // 名称：__uninitialized_move_a<unsigned_char*,unsigned_char*,std::allocator<unsigned_char>>
 // 地址：0x36808c
 // 组件：libaws-cpp-sdk-core.so

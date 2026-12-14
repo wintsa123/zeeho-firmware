@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 horizontalSpacing、verticalSpacing 的调用。
+// 功能：实现 minimumSize：检查条件或比较数据并返回判断结果；调用 QGridLayout::minimumSize、horizontalSpacing、verticalSpacing、FUN_4187b7d2，返回处理结果。
 // 名称：minimumSize
 // 地址：0x4187b7e6
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnknownFieldSet::SpaceUsedExcludingSelf、ExtensionSet::SpaceUsedExcludingSelf 的调用。
+// 功能：实现 SpaceUsed：处理相关业务逻辑；调用 google::protobuf::internal::GeneratedMessageReflection::SpaceUsed、UnknownFieldSet::SpaceUsedExcludingSelf、ExtensionSet::SpaceUsedExcludingSelf、StringSpaceUsedExcludingSelf，操作全局量 LAB_00087c02、LAB_00087d76，按多分支选择处理路径，包含循环遍历。
 // 名称：SpaceUsed
 // 地址：0x87b64
 // 组件：libprotobuf.so.8.0.0

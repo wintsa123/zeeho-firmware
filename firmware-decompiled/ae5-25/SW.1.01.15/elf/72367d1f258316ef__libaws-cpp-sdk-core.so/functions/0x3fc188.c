@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire 的调用。
+// 功能：分配并构造 ClientBootstrapCallbackData：aws_mem_acquire 申请内存后 operator_new 构造，失败时断言。
 // 名称：New<Aws::Crt::Io::ClientBootstrapCallbackData,aws_allocator*&>
 // 地址：0x3fc188
 // 组件：libaws-cpp-sdk-core.so

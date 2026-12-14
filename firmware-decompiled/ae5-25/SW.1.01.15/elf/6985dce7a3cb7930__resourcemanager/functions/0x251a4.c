@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000250aa、FUN_000250d4、FUN_00024f0c、__android_log_print、FUN_0001ab9c，使用字符串 "sendMessageAtFrontOfQueue fail,looper is null"，并访问全局量 LAB_000251ce，根据条件分支处理。
 // 名称：FUN_000251a4
 // 地址：0x251a4
 // 组件：resourcemanager

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；GPIO 引脚的释放路径（gpio_free_array），调用 gpio_to_desc、gpiod_free。
+// 功能：批量释放 GPIO 数组：输入为 {gpio编号, flags, label} 三元组数组（每项 3 字），循环对每个元素的 gpio 调用 gpio_to_desc + gpiod_free，直到 count 递减为 0。
 // 名称：gpio_free_array
 // 地址：0xc05483ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put、clockevents_switch_state 的调用。
+// 功能：新旧时钟事件设备交换：旧设备切到 shutdown 并移入非活动链表；新设备切到 oneshot 模式，并把到期时间置为无效值。
 // 名称：clockevents_exchange_device
 // 地址：0xc044e8d0
 // 组件：Linux

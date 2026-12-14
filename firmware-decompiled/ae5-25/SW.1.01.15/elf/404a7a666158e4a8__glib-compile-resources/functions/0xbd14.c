@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、g_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strcmp、g_free、g_build_path、g_hash_table_lookup、g_markup_error_quark，使用字符串 "gresource"，并访问全局量 DAT_0000e7b8，根据条件分支处理。
 // 名称：FUN_0000bd14
 // 地址：0xbd14
 // 组件：glib-compile-resources

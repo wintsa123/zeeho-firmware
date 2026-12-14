@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、EVP_PKEY_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_CTX_new、FUN_00023ce8、FUN_00042048、FUN_0002c8dc、FUN_00051c04，使用字符串 "ssl/statem/statem_srvr.c"，并访问全局量 LAB_0004ad94，根据条件分支处理。
 // 名称：FUN_0004aa80
 // 地址：0x4aa80
 // 组件：libssl.so.1.1

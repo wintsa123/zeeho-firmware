@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、android::String16::String16 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001631c、android::Parcel::Parcel、android::String16::String16、android::defaultServiceManager、android::RefBase::incStrong，使用字符串 "[ServiceFramework]"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001aa50
 // 地址：0x1aa50
 // 组件：libservice_framework_2_0.so.1.0.4

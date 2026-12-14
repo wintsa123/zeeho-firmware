@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x28 处的函数指针间接调用。
+// 功能：实现 globPatterns：处理相关业务逻辑；调用 QMimeType::globPatterns、FUN_415ca3f8、FUN_415ca486、FUN_414e5ca0，返回处理结果，反编译提示：通过 *piVar1 + 0x28 处的函数指针间接调用。
 // 名称：globPatterns
 // 地址：0x415cb6a2
 // 组件：libQt5Core.so.5.3.2

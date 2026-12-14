@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::layout、QDockWidgetLayout::widgetForRole 的调用。
+// 功能：实现 titleBarWidget：处理相关业务逻辑；调用 QDockWidget::titleBarWidget、QWidget::layout、FUN_418d6be0、QDockWidgetLayout::widgetForRole，返回处理结果。
 // 名称：titleBarWidget
 // 地址：0x418d583e
 // 组件：libQt5Widgets.so.5.3.2

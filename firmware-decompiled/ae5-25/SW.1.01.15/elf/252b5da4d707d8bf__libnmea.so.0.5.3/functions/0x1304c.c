@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sincos、cos 的调用。
+// 功能：实现 nmea_distance：处理相关业务逻辑；调用 sincos、cos、acos，返回处理结果。
 // 名称：nmea_distance
 // 地址：0x1304c
 // 组件：libnmea.so.0.5.3

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr 的调用。
+// 功能：实现 __asan_get_current_fake_stack：查询、读取或获取所需数据；调用 __tls_get_addr、FUN_000dbd74、FUN_000dac10，操作全局量 PTR_0012e314，根据条件分支处理，返回处理结果。
 // 名称：__asan_get_current_fake_stack
 // 地址：0x3ec24
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetupMenu 的调用。
+// 功能：SetupMenu 的 QSharedPointer 删除器：析构 SetupMenu 并释放 16 字节对象。
 // 名称：deleter
 // 地址：0x65f7c
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：CPU 上线回调：加锁遍历各 worker_pool，唤醒尚未绑定到该 CPU 的 worker 并启用 per-cpu pwq，使工作队列使用新上线 CPU。
 // 名称：workqueue_online_cpu
 // 地址：0xc042d6f4
 // 组件：Linux

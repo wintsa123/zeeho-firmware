@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：实现 ehci_bus_suspend：处理相关业务逻辑；调用 msleep、FUN_00011df8、disableIRQinterrupts、enableIRQinterrupts、DataSynchronizationBarrier，使用字符串 "drivers/usb/host/ehci-q.c"，并访问全局量 LAB_00015ee2，根据条件分支处理。
 // 名称：ehci_bus_suspend
 // 地址：0x15d94
 // 组件：ehci-hcd.ko

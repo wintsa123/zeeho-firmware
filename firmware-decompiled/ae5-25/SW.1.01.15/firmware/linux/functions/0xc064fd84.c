@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_random_bytes、siphash_3u32 的调用。
+// 功能：为 IPv4 报文填写 IP ID：若 net->ipv4.ip_idents 哈希密钥未初始化则 get_random_bytes 生成 16 字节密钥，对源/目的地址与协议做 siphash_3u32，再 ip_idents_reserve 预留 ID 并写入 IP 头 id 字段（网络字节序）。
 // 名称：__ip_select_ident
 // 地址：0xc064fd84
 // 组件：Linux

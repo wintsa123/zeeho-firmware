@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Descriptor::FindFieldByName、internal::LogMessage::LogMessage 的调用。
+// 功能：实现 AddWithoutInterpreting：设置、写入或发送数据；调用 google::protobuf::DescriptorBuilder::OptionInterpreter::AddWithoutInterpreting、std::__cxx11::string::_M_construct<char_const*>、Descriptor::FindFieldByName、operator_delete、internal::LogMessage::LogMessage，使用字符串 "uninte…
 // 名称：AddWithoutInterpreting
 // 地址：0x626e8
 // 组件：libprotobuf.so.8.0.0

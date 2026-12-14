@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、pagevec_lookup_tag 的调用。
+// 功能：等待 address_space 指定区间内所有回写页完成：循环 pagevec_lookup_tag 批量查 WRITEBACK 页并 wait_on_page_bit(PG_writeback)，累加错误，最后释放 pagevec 并 cond_resched。
 // 名称：__filemap_fdatawait_range
 // 地址：0xc0461620
 // 组件：Linux

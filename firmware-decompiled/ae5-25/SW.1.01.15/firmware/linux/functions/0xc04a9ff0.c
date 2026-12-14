@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setattr_prepare、truncate_setsize 的调用。
+// 功能：简单 setattr 实现：先调用 setattr_prepare 校验属性变更；成功后若 ia_valid 含 ATTR_SIZE 位则 truncate_setsize 截断 inode 大小；随后 setattr_copy 复制属性到 inode，__mark_inode_dirty 将 inode 标脏(flags=7)，返回 setattr_prepare 的结果。
 // 名称：simple_setattr
 // 地址：0xc04a9ff0
 // 组件：Linux

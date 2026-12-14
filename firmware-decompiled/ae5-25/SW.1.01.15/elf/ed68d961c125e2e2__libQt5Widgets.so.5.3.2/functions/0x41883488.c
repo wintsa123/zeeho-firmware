@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isEnabled、isVisible 的调用。
+// 功能：实现 palette：处理相关业务逻辑；调用 QWidget::palette、isEnabled、isVisible、isActiveWindow，操作全局量 LAB_418834b2，根据条件分支处理，读写参数对象字段。
 // 名称：palette
 // 地址：0x41883488
 // 组件：libQt5Widgets.so.5.3.2

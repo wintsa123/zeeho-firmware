@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debug 的调用。
+// 功能：实现 debug：输出日志或调试信息；调用 QMessageLogger::debug，返回处理结果。
 // 名称：debug
 // 地址：0x414db760
 // 组件：libQt5Core.so.5.3.2

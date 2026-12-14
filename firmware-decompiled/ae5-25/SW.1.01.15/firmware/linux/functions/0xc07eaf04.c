@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __register_chrdev、printk 的调用。
+// 功能：初始化字符内存设备：注册主设备号 1 的 mem 字符设备区和 mem 类，设置 devnode 回调，为表中已登记的设备（mem、null、zero 等）创建节点，最后调用 tty_init 初始化终端。
 // 名称：chr_dev_init
 // 地址：0xc07eaf04
 // 组件：Linux

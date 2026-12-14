@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 poll、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 poll、__errno_location、FUN_0003fe04，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0003fe60
 // 地址：0x3fe60
 // 组件：libcurl.so

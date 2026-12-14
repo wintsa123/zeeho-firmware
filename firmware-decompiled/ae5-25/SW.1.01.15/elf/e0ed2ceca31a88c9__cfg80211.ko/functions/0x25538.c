@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、rtnl_unlock 的调用。
+// 功能：实现 nl80211_pre_doit：处理相关业务逻辑；调用 rtnl_lock、FUN_000241b0、rtnl_unlock、rtnl_is_locked、printk，使用字符串 "net/wireless/nl80211.c"，并访问全局量 LAB_000255bc，根据条件分支处理。
 // 名称：nl80211_pre_doit
 // 地址：0x25538
 // 组件：cfg80211.ko

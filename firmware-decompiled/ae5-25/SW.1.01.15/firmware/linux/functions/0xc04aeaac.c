@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_to_user 的调用。
+// 功能：把内核 statfs 组装成 statfs64 结构(0x54 字节)并拷给用户：逐字段复制 17 个 32 位值(含 64 位计数的高低字)，校验用户缓冲范围后用 arm_copy_to_user 写出，拷贝出错返回 -EFAULT。
 // 名称：do_statfs64
 // 地址：0xc04aeaac
 // 组件：Linux

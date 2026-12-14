@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_connection_get_session_length、s2n_connection_get_session 的调用。
+// 功能：服务端 NewSessionTicket 消息：接收并处理会话票据消息；主要调用 s2n_connection_get_session_length、s2n_connection_get_session、s2n_connection_get_session_ticket_lifetime_hint；失败返回 -1。
 // 名称：FUN_004df0d8
 // 地址：0x4df0d8
 // 组件：libaws-cpp-sdk-core.so

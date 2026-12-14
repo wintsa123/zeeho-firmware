@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnknownFieldSet::ClearFallback 的调用。
+// 功能：实现 DiscardUnknownFields：处理相关业务逻辑；调用 google::protobuf::internal::ReflectionOps::DiscardUnknownFields、UnknownFieldSet::ClearFallback、operator_delete，操作全局量 LAB_00089e96，根据条件分支处理，包含循环遍历。
 // 名称：DiscardUnknownFields
 // 地址：0x89df0
 // 组件：libprotobuf.so.8.0.0

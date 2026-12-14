@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate、__allocated_ptr 的调用。
+// 功能：在分配前保护分配器状态并分配 shared_ptr 控制块存储（std::allocator<std::_Sp_counted_ptr_inplace<Aws::Http::Standard::StandardHttpResponse,(...）
 // 名称：__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Http::Standard::StandardHttpResponse,std::allocator<Aws::Http::Standard::StandardHttpResponse>,(__gnu_cxx::_Lock_policy)2>>>
 // 地址：0x32ce0e
 // 组件：libaws-cpp-sdk-core.so

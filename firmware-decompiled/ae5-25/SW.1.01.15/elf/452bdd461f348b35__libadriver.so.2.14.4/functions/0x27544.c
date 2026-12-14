@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 puts 的调用。
+// 功能：实现 IPC_FS_EndHandler：处理相关业务逻辑；调用 puts，使用字符串 "Impossible Error"，返回处理结果。
 // 名称：IPC_FS_EndHandler
 // 地址：0x27544
 // 组件：libadriver.so.2.14.4

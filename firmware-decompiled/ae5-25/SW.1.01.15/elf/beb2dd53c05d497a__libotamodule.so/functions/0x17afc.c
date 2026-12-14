@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理模块连接状态槽：打印调试日志，当模块名为 easyconnect 且状态值为 2 时调用 ecModuleInit 初始化 EC 模块。
 // 名称：slot_MoudleEConnect
 // 地址：0x17afc
 // 组件：libotamodule.so

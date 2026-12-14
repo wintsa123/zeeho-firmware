@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 signalFrontWheelInfo、signalRearWheelInfo 的调用。
+// 功能：BleControl 初始化时补发状态：根据 this+0x18/0x1c/0x20 发送前轮信号、this+0x2c/0x30/0x34 发送后轮信号，并在 this[0x29] 非0时发前轮丢失信号、this[0x3d] 非0时发后轮丢失信号。
 // 名称：bleInit
 // 地址：0x3b9bc
 // 组件：libdashclustormodule.so

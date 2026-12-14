@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取设备 dormant 状态：netif_running 为真时输出 state 字段 bit4（dormant）并以 %d 返回 2，否则返回 -EINVAL。
 // 名称：dormant_show
 // 地址：0xc063aec4
 // 组件：Linux

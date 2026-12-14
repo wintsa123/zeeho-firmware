@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、usb_control_msg 的调用。
+// 功能：处理 hub TT 清理工作：加锁向 hub 发送 CLEAR_TT_BUFFER 请求，失败打印错误，最后释放工作对象。
 // 名称：hub_tt_work
 // 地址：0xc05b995c
 // 组件：Linux

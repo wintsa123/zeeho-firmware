@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验连接管理器系统 vtable 有效性：4 个函数指针均非空返回 1，否则 0。
 // 名称：aws_http_connection_manager_system_vtable_is_valid
 // 地址：0x425a24
 // 组件：libaws-cpp-sdk-core.so

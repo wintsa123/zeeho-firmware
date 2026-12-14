@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、disableIRQinterrupts 的调用。
+// 功能：关闭 watchdog 字符设备：关中断清除打开标志、停止看门狗或按 nowayout 发送 ping，取消延迟工作、释放模块引用并唤醒等待者。
 // 名称：watchdog_release
 // 地址：0xc05f01f0
 // 组件：Linux

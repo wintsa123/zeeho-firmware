@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_connection_ref、dbus_connection_pop_message 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dbus_connection_ref、FUN_4201b660、dbus_connection_pop_message、dbus_message_unref、dbus_connection_unref，包含循环遍历。
 // 名称：FUN_4201bb3c
 // 地址：0x4201bb3c
 // 组件：libdbus-1.so.3.8.12

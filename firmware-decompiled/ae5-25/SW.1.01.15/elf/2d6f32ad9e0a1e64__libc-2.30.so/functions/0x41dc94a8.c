@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 __libc_scratch_buffer_set_array_size：检查条件或比较数据并返回判断结果；调用 FUN_41e2ee08、free、coprocessor_movefromRt、malloc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__libc_scratch_buffer_set_array_size
 // 地址：0x41dc94a8
 // 组件：libc-2.30.so

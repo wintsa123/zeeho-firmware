@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、strftime 的调用。
+// 功能：实现 printInternal：输出日志或调试信息；调用 android::ProcessCallStack::printInternal、getpid、strftime、String8::String8、FUN_0001fe4c，使用字符串 "%F %T"，并访问全局量 DAT_00020664，包含循环遍历。
 // 名称：printInternal
 // 地址：0x20028
 // 组件：libutils.so

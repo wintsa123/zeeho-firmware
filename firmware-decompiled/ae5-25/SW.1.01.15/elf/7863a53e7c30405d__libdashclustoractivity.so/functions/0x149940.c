@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、QString::QString 的调用。
+// 功能：问题反馈结束处理：获取 SystemSet 页面部件，调用 SystemSet::SetProblemFeedbask 复位反馈状态、logctrl::stopUpload 停止上传并切回 SystemSet。
 // 名称：FUN_00149940
 // 地址：0x149940
 // 组件：libdashclustoractivity.so

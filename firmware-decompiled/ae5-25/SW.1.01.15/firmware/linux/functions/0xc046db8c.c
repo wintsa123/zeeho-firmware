@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shrink_slab_part_0 的调用。
+// 功能：丢弃全部节点的 slab 缓存，调用 shrink_slab 释放可回收 slab 对象。
 // 名称：drop_slab
 // 地址：0xc046db8c
 // 组件：Linux

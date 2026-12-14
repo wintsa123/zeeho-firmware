@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_check_status、halbtcoutsrc_getwifilinkinfo 的调用。
+// 功能：实现 halbtcoutsrc_Get：查询、读取或获取所需数据；调用 FUN_000a651c、rtw_mi_check_status、halbtcoutsrc_getwifilinkinfo、halbtcoutsrc_IsWifiBusy、rtw_dm_get_min_rssi，使用字符串 "%s%sRTW: [BTCOEX] unknown bandwidth(%d) "，并访问全局量 DAT_001cb425，按多分支选择处理路径。
 // 名称：halbtcoutsrc_Get
 // 地址：0xa7578
 // 组件：8733bs.ko

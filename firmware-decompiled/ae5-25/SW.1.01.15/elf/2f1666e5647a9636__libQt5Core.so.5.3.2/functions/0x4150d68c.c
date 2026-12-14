@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 1。
+// 功能：实现 compare：检查条件或比较数据并返回判断结果；调用 QString::compare、FUN_4150c89e、FUN_4150c692，根据条件分支处理，返回处理结果。
 // 名称：compare
 // 地址：0x4150d68c
 // 组件：libQt5Core.so.5.3.2

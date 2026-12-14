@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mod_delayed_work_on、__local_bh_enable_ip 的调用。
+// 功能：触发 wb 的后台写回线程：若 wb->dwork 所属工作项有 pending 标志(*(wb+4) 的 bit31? shift 0x1f)，调用 mod_delayed_work_on 在 CPU1 的 _DAT_c0842468 写回队列上以 0 延迟排入 &wb->dwork(0x8c)；最后__local_bh_enable_ip 恢复软中断并处理每 CPU BH 计数(0x200)。
 // 名称：wb_start_background_writeback
 // 地址：0xc04abbf4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_proc_task_net、proc_lookup_de 的调用。
+// 功能：/proc/<pid>/net 目录的 lookup：取目标任务关联的 net 命名空间，任务退出/为空返回 -ENOENT(-2)；否则在 net->proc_net 目录项下调用 proc_lookup_de 查找子项。
 // 名称：proc_tgid_net_lookup
 // 地址：0xc04cb960
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip4_string、number 的调用。
+// 功能：把 struct sockaddr_in 的 IPv4 地址与端口格式化为点分十进制加端口
 // 名称：ip4_addr_string_sa
 // 地址：0xc0534f6c
 // 组件：Linux

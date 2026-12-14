@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、nf_unregister_net_hook 的调用。
+// 功能：退出 netfilter net 命名空间：rtnl_lock 下遍历全局 netfilter 注册链表 DAT_c082fab4，对每个注册项调用 nf_unregister_net_hook(net, reg) 注销该 net 上的钩子；解锁后删除 /proc/net/netfilter 条目。
 // 名称：netfilter_net_exit
 // 地址：0xc06cc3d4
 // 组件：Linux

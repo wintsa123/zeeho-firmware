@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_wipe。
+// 功能：检查连接托管 I/O 状态，清理读写缓冲并关闭相关资源
 // 名称：FUN_0049ca6a
 // 地址：0x49ca6a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnderlyingData、aws_byte_buf_from_array 的调用。
+// 功能：EventStreamDecoder::Pump：把输入字节数组送入事件流解析器，驱动解码并派发完整事件消息。（参数：Aws::Utils::Array<unsigned char> const&, unsigned int）
 // 名称：Pump
 // 地址：0x365d82
 // 组件：libaws-cpp-sdk-core.so

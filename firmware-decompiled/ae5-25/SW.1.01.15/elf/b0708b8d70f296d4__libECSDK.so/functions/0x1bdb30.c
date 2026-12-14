@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_gmtime_adj、ERR_put_error 的调用。
+// 功能：实现 PKCS7_add0_attrib_signing_time：设置、写入或发送数据；调用 X509_gmtime_adj、ERR_put_error、PKCS7_add_signed_attribute，使用字符串 "pk7_attr.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS7_add0_attrib_signing_time
 // 地址：0x1bdb30
 // 组件：libECSDK.so

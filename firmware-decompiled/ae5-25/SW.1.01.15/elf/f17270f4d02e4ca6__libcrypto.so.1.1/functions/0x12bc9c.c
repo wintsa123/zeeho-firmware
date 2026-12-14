@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CRYPTO_malloc 的调用。
+// 功能：实现 OPENSSL_utf82uni：处理相关业务逻辑；调用 strlen、CRYPTO_malloc、UTF8_getc、OPENSSL_asc2uni、ERR_put_error，使用字符串 "crypto/pkcs12/p12_utl.c"，并访问全局量 LAB_0012bdd2，根据条件分支处理。
 // 名称：OPENSSL_utf82uni
 // 地址：0x12bc9c
 // 组件：libcrypto.so.1.1

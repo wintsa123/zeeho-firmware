@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nf_ip6_checksum、skb_checksum 的调用。
+// 功能：部分校验和版本：对带部分校验和的GSO IPv6报文结合nf_ip6_checksum与skb_checksum计算。
 // 名称：nf_ip6_checksum_partial
 // 地址：0xc06bc260
 // 组件：Linux

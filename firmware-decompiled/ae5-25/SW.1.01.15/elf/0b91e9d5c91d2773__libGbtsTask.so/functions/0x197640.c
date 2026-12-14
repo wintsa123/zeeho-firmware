@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEqZero、returnAclConnectionElement 的调用。
+// 功能：实现 CsrBtCmAclDetachReqHandler：清理、释放相关资源或注销对象；调用 CsrBtBdAddrEqZero、CsrBtCmReturnNumOfConnectionToPeerDeviceFlags、dm_acl_close_req、FUN_001975b0、__stack_chk_fail，操作全局量 LAB_001976ca、LAB_001976a6，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtCmAclDetachReqHandler
 // 地址：0x197640
 // 组件：libGbtsTask.so

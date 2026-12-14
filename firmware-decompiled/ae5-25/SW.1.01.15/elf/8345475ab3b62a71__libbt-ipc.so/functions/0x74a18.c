@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：发起带偏移的长特征值写：保存值句柄、偏移、长度和数据指针，设置超时，置状态 0x19 并驱动 Prepare Write 流程。
 // 名称：gatt_client_write_long_value_of_characteristic_with_offset
 // 地址：0x74a18
 // 组件：libbt-ipc.so

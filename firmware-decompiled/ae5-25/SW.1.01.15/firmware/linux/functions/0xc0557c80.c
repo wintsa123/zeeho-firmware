@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_ldisc_get_part_0、tty_ldisc_close 的调用。
+// 功能：把线路规程重新初始化为指定编号：获取新 ldisc，关闭并释放旧 ldisc，更新 tty->disc_data 与 ldisc，写 termios 行规程号并 open，失败回滚清空
 // 名称：tty_ldisc_reinit
 // 地址：0xc0557c80
 // 组件：Linux

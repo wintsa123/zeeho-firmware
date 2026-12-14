@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：读取任务 cputime：先复制 utime/stime 源字段，再用序号锁读 vtime 快照并把尚未计入的运行时间（vtime_snap 换算值）补到用户或系统时间输出，最终写回 param_6/param_7。
 // 名称：fetch_task_cputime
 // 地址：0xc0435c34
 // 组件：Linux

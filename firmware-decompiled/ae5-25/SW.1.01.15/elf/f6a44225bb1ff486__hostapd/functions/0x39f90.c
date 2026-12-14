@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x21 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、FUN_000394f4，使用字符串 "EAPOL: External reauthentication trigger for …"，读写参数对象字段。
 // 名称：FUN_00039f90
 // 地址：0x39f90
 // 组件：hostapd

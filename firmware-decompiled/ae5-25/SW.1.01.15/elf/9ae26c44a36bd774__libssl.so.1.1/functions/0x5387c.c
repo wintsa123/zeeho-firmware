@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SRP_Verify_A_mod_N、SRP_Calc_u 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SRP_Verify_A_mod_N、SRP_Calc_u、SRP_Calc_server_key、BN_num_bits、CRYPTO_malloc，使用字符串 "ssl/tls_srp.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0005387c
 // 地址：0x5387c
 // 组件：libssl.so.1.1

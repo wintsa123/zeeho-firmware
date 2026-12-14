@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitParser、xmlOutputBufferCreateFile 的调用。
+// 功能：实现 xmlElemDump：输出日志或调试信息；调用 xmlInitParser、xmlOutputBufferCreateFile、xmlNodeDumpOutput、htmlNodeDumpOutput、xmlOutputBufferClose，根据条件分支处理，读写参数对象字段。
 // 名称：xmlElemDump
 // 地址：0xc1a80
 // 组件：libxml2.so.2.9.4

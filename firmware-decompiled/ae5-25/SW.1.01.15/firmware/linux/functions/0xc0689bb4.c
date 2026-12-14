@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 0x1f 按位与的结果是否为零。
+// 功能：按xfrm selector计算策略哈希：组合地址族、saddr/daddr、端口、协议与方向生成哈希值，用于SPD查找。
 // 名称：policy_hash_bysel
 // 地址：0xc0689bb4
 // 组件：Linux

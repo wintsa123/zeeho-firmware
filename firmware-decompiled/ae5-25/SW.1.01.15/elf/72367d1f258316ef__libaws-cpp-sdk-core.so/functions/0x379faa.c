@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CoreErrorsMapper::GetErrorForHttpResponseCode 的调用。
+// 功能：AWSErrorMarshaller 的 FindErrorByHttpResponseCode 实现：按 HTTP 状态码在映射表中查找错误枚举。
 // 名称：FindErrorByHttpResponseCode
 // 地址：0x379faa
 // 组件：libaws-cpp-sdk-core.so

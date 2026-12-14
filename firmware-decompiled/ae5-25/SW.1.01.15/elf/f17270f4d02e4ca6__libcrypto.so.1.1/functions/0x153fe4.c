@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_get_subject_name、X509_NAME_cmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_get_subject_name、X509_NAME_cmp、X509_get_ext_d2i、GENERAL_NAMES_free、OPENSSL_sk_num，操作全局量 LAB_00154034，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00153fe4
 // 地址：0x153fe4
 // 组件：libcrypto.so.1.1

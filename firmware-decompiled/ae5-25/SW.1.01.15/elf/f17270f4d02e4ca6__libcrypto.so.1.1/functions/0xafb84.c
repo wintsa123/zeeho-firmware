@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 4 处的操作。
+// 功能：实现 DSA_meth_set_sign：转换、编码或序列化数据；读写参数对象字段，返回处理结果。
 // 名称：DSA_meth_set_sign
 // 地址：0xafb84
 // 组件：libcrypto.so.1.1

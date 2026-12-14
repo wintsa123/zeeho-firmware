@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 4 写入 param_1 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02d1adfc、FUN_ram_02d7c984、FUN_ram_02d1adb8、FUN_ram_02d7c9e0、FUN_ram_02d824b4，使用字符串 "[AVD] DataSrcMutex delete fail! "，并访问全局量 DAT_ram_02e9b290，根据条件分支处理。
 // 名称：FUN_ram_02d82534
 // 地址：0x2d82534
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断字符是否为目录分隔符：反斜杠或正斜杠返回1，其余返回0。
 // 名称：aws_is_any_directory_separator
 // 地址：0x5643ea
 // 组件：libaws-cpp-sdk-core.so

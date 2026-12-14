@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：分配并初始化 s2n_cert_chain_and_key 对象
 // 名称：s2n_cert_chain_and_key_new
 // 地址：0x475740
 // 组件：libaws-cpp-sdk-core.so

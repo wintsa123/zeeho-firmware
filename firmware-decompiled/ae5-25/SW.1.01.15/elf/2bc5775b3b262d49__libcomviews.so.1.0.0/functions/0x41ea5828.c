@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：重设 Toast 提示界面文案：窗口标题 "Form" 及两个标签 "TextLabel"、"No Message"。
 // 名称：retranslateUi
 // 地址：0x41ea5828
 // 组件：libcomviews.so.1.0.0

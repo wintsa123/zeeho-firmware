@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateRaw、cJSON_AS4CPP_Delete 的调用。
+// 功能：在对象中创建 raw 节点保存原始 JSON 片段并以给定名称插入
 // 名称：cJSON_AS4CPP_AddRawToObject
 // 地址：0x31c840
 // 组件：libaws-cpp-sdk-core.so

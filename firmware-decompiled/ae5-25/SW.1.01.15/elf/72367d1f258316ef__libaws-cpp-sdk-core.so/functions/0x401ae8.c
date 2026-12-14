@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_task_init、GetSlot 的调用。
+// 功能：立即调度任务：分配并初始化 TaskWrapper（保存用户回调），调用 aws_channel_schedule_task_now 在当前通道线程执行。
 // 名称：ScheduleTask
 // 地址：0x401ae8
 // 组件：libaws-cpp-sdk-core.so

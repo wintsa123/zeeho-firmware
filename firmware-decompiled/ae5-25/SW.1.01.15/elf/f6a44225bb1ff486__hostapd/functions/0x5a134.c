@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_get_session、SSL_CTX_remove_session 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000337a0、SSL_get_session、SSL_CTX_remove_session，使用字符串 "Unknown?!"，并访问全局量 DAT_000a8034，根据条件分支处理。
 // 名称：FUN_0005a134
 // 地址：0x5a134
 // 组件：hostapd

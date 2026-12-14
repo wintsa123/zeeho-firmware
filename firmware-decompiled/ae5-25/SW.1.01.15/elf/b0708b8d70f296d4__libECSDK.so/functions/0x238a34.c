@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 istream::sentry::sentry、locale::locale 的调用。
+// 功能：实现 operator>>：处理相关业务逻辑；调用 std::TEMPNAMEPLACEHOLDERVALUE、istream::sentry::sentry、locale::locale、use_facet<std::ctype<char>>、locale::~locale，使用字符串 "basic_string::append"，并访问全局量 LAB_00238a54，根据条件分支处理。
 // 名称：operator>>
 // 地址：0x238a34
 // 组件：libECSDK.so

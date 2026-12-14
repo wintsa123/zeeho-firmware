@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FileDescriptorProto::FileDescriptorProto、FileDescriptorProto 的调用。
+// 功能：实现 FindFileContainingExtension：查询、读取或获取所需数据；调用 google::protobuf::MergedDescriptorDatabase::FindFileContainingExtension、FileDescriptorProto::FileDescriptorProto、FileDescriptorProto::~FileDescriptorProto，操作全局量 LAB_0007fb7e、LAB_0007fb66，根据条件分支处理，包含循环遍历。
 // 名称：FindFileContainingExtension
 // 地址：0x7fb14
 // 组件：libprotobuf.so.8.0.0

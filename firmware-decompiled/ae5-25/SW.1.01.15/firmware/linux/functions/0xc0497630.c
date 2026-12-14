@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：通用 pipe 缓冲区释放：原子递减 buf->page 引用计数，计数归零时调用 __put_page 归还页面。
 // 名称：generic_pipe_buf_release
 // 地址：0xc0497630
 // 组件：Linux

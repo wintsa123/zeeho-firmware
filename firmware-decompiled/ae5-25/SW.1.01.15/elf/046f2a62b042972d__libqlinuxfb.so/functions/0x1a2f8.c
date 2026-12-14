@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 munmap、close 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 munmap、close、ioctl、write、__errno_location，操作全局量 PTR_LAB_0001a3cc_1_000338e4、PTR_LAB_0001af64_1_00033878，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001a2f8
 // 地址：0x1a2f8
 // 组件：libqlinuxfb.so

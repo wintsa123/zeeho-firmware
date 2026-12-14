@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_context_is_nomtab、mnt_new_lock 的调用。
+// 功能：实现 mnt_context_get_lock：执行同步、等待或加解锁操作；调用 mnt_context_is_nomtab、FUN_000286d4、mnt_new_lock、mnt_lock_block_signals，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mnt_context_get_lock
 // 地址：0x28710
 // 组件：libmount.so.1.1.0

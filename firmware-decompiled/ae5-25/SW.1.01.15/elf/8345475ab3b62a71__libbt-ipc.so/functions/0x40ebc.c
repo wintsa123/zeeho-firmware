@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、app_send_data_packet 的调用。
+// 功能：处理空中 AT 引擎命令请求：识别 "$OpenFscAtEngine$" 并回送 "$OK,Opened$"。
 // 名称：app_handle_air_cmd_request
 // 地址：0x40ebc
 // 组件：libbt-ipc.so

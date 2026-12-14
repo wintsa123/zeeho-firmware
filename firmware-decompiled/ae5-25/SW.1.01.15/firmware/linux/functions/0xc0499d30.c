@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：在目录中创建 whiteout 占位节点：检查目标 dentry 尚无 inode（-EEXIST）、父目录未死亡（-ENOENT）、当前 fsuid 有效（-EOVERFLOW），通过 inode_permission 后调用 dir->i_op->mknod 创建 S_IFCHR 特殊节点。
 // 名称：vfs_whiteout
 // 地址：0xc0499d30
 // 组件：Linux

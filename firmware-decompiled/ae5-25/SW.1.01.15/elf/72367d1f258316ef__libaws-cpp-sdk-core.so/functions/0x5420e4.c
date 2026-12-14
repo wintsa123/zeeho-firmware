@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_set_padding、EVP_EncryptInit_ex 的调用。
+// 功能：复合 AES-SHA 算法加密初始化：关闭填充并调用 EVP_EncryptInit_ex 绑定密钥和 IV；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_005420e4
 // 地址：0x5420e4
 // 组件：libaws-cpp-sdk-core.so

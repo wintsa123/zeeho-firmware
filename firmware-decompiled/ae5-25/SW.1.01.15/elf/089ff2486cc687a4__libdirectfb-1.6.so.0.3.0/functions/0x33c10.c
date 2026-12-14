@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DFBResult__init、pthread_key_create 的调用。
+// 功能：实现 __DFB_init_all：初始化、分配或创建对象并建立所需关联；调用 DFBResult__init、pthread_key_create、__errno_location、errno2result，操作全局量 DAT_000c0c44、DAT_00045349，根据条件分支处理。
 // 名称：__DFB_init_all
 // 地址：0x33c10
 // 组件：libdirectfb-1.6.so.0.3.0

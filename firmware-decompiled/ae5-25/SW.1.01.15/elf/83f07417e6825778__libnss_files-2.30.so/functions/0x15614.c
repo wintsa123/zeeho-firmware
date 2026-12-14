@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串、关闭文件流的操作。
+// 功能：实现 _nss_files_getrpcbyname_r：处理相关业务逻辑；调用 FUN_00015234、FUN_00015400、strcmp、fclose，操作全局量 LAB_00015678，根据条件分支处理，包含循环遍历。
 // 名称：_nss_files_getrpcbyname_r
 // 地址：0x15614
 // 组件：libnss_files-2.30.so

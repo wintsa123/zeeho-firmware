@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __deque_buf_size、deallocate 的调用。
+// 功能：_Deque_base 的 _M_deallocate_node：按 __deque_buf_size 计算元素块大小并 deallocate 单个节点缓冲区。
 // 名称：_M_deallocate_node
 // 地址：0x345264
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：实现 hexDump：输出日志或调试信息；调用 printf、puts，使用字符串 "%s: "，根据条件分支处理，包含循环遍历。
 // 名称：hexDump
 // 地址：0x109f8
 // 组件：libcmaipchandler.so

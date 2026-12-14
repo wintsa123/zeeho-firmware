@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 visualIndex 的调用。
+// 功能：实现 sectionResizeMode：处理相关业务逻辑；调用 QHeaderView::sectionResizeMode、visualIndex、FUN_4192ae26，根据条件分支处理，返回处理结果。
 // 名称：sectionResizeMode
 // 地址：0x4192ae4a
 // 组件：libQt5Widgets.so.5.3.2

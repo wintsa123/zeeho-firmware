@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcgetattr、tcsetattr 的调用。
+// 功能：实现 userial_vendor_set_hw_fctrl：设置、写入或发送数据；调用 tcgetattr、tcsetattr，操作全局量 DAT_0003b418，根据条件分支处理。
 // 名称：userial_vendor_set_hw_fctrl
 // 地址：0x17d5c
 // 组件：libbt-vendor.so

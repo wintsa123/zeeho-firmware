@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_backup_bb_registers_8733b 的调用。
+// 功能：实现 _halrf_set_power_base_8733b：设置、写入或发送数据；调用 printk、_backup_bb_registers_8733b、odm_set_bb_reg、odm_get_rf_reg、odm_get_bb_reg，使用字符串 "%s%sRTW: [RF] [RF][TSSI] ======>%s "，根据条件分支处理，包含循环遍历。
 // 名称：_halrf_set_power_base_8733b
 // 地址：0x1075c0
 // 组件：8733bs.ko

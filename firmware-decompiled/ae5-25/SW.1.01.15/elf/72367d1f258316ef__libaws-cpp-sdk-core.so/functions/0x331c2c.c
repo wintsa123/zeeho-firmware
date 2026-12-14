@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 SessionToken 保存到 AWSCredentials 成员 this+0x30
 // 名称：SetSessionToken
 // 地址：0x331c2c
 // 组件：libaws-cpp-sdk-core.so

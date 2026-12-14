@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNSRandom、__aeabi_idiv 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 mDNSRandom、__aeabi_idiv、GetRRDisplayString_rdb、verbosedebugf_、DomainNameHashValue，使用字符串 "SetNextCacheCheckTimeForRecord: NextRequiredQ…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0015ad5c
 // 地址：0x15ad5c
 // 组件：libECSDK.so

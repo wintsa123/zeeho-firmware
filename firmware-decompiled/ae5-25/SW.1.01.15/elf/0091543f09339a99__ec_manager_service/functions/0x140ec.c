@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：释放 IPC 结果句柄：原子递减控制块计数，归零时通过虚表 +4 销毁所指对象并释放 4 字节控制块。
 // 名称：FUN_000140ec
 // 地址：0x140ec
 // 组件：ec_manager_service

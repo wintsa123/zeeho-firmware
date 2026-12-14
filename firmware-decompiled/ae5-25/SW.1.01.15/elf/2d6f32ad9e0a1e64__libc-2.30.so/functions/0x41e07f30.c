@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __open_nocancel、__read_nocancel 的调用。
+// 功能：实现 getloadavg：处理相关业务逻辑；调用 __open_nocancel、__read_nocancel、__close_nocancel、strtod_l，使用字符串 "/proc/loadavg"，并访问全局量 DAT_41e612d4，根据条件分支处理。
 // 名称：getloadavg
 // 地址：0x41e07f30
 // 组件：libc-2.30.so

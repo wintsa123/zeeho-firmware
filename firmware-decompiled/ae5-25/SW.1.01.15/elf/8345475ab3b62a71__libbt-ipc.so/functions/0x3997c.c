@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_global_config、strtol 的调用。
+// 功能：按配置决定是否创建控制台串口：读取全局配置 0x14 为 "1" 时打开 /dev/bw_serial 并以 detached 线程 LAB_0003984c_1 启动控制台读写。
 // 名称：console_init
 // 地址：0x3997c
 // 组件：libbt-ipc.so

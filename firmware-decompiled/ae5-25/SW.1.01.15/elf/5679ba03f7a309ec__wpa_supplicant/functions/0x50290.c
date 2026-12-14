@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar2 偏移 0x68 处的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 p2p_go_configured、FUN_000204c8、FUN_0001ff6c、free、FUN_00048b34，使用字符串 "P2P: p2p_go_configured() called with wpa_s->g…"，并访问全局量 LAB_000502b2，根据条件分支处理。
 // 名称：FUN_00050290
 // 地址：0x50290
 // 组件：wpa_supplicant

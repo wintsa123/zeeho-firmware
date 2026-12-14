@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的分配路径（scsi_alloc_sdev），调用 scsi_is_host_device、__kmalloc、__mutex_init。
+// 功能：为 target/lun 分配并初始化 scsi_device：初始化锁/工作队列/字段，分配请求队列、sysfs 设备并调用 slave_configure。
 // 名称：scsi_alloc_sdev
 // 地址：0xc059b9e4
 // 组件：Linux

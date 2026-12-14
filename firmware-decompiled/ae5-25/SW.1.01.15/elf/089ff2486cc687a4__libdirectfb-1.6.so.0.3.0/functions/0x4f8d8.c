@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 dfb_input_event_type_name：处理相关业务逻辑；使用字符串 "UNKNOWN"，按多分支选择处理路径，返回处理结果。
 // 名称：dfb_input_event_type_name
 // 地址：0x4f8d8
 // 组件：libdirectfb-1.6.so.0.3.0

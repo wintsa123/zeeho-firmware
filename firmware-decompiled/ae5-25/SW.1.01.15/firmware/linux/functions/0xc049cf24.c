@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vpid、f_modown 的调用。
+// 功能：设置文件异步 IO 的属主进程：把有符号 who 转为 pid（负值取 TGID 类型，INT_MIN 忽略），find_vpid 后调用 f_modown 写入 file->f_owner。
 // 名称：f_setown
 // 地址：0xc049cf24
 // 组件：Linux

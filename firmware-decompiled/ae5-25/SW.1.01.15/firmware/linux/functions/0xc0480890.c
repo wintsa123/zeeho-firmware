@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 may_expand_vm、cap_vm_enough_memory 的调用。
+// 功能：对单个 VMA 执行 mprotect：处理相邻 VMA 拆分/合并、VM_SHARED/VM_ACCOUNT 变化记账，调用 change_protection 设置新保护，更新 vm_flags 与统计，失败回退。
 // 名称：mprotect_fixup
 // 地址：0xc0480890
 // 组件：Linux

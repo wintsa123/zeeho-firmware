@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_rq_clock、update_curr 的调用。
+// 功能：新任务 fork 时初始化 CFS 实体：更新 rq 时钟与当前实体 vruntime，依据父任务 vruntime 与 sched_slice 计算新实体基准并设置 se->vruntime，必要时触发抢占。
 // 名称：task_fork_fair
 // 地址：0xc04379e4
 // 组件：Linux

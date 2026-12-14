@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、wait_spi_idle 的调用。
+// 功能：写入 SPI NAND 特性寄存器：下发 SET_FEATURES 命令、寄存器地址与值，等待控制器完成。
 // 名称：spi_nand_setfeatures
 // 地址：0xc05b3ae0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SystemInfo slot_VERSION_TBOX 中可见请求重绘，间接调用目标待核。
+// 功能：TBOX 版本信号槽：版本数据条件满足时调用虚表 0x100 更新显示并刷新界面。
 // 名称：slot_VERSION_TBOX
 // 地址：0x14bfa4
 // 组件：libdashclustoractivity.so

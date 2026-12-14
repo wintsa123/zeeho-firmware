@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_cfgwordfun、initCfmotoRide 的调用。
+// 功能：BaseWidget::slots_get_fun_config_word：从 IPC 获取功能配置字并保存到 this+0x19d，按 this[0x1a0] 位域解析 this+0x120 与 this+0x124，随后初始化 CFmoto 骑行信息并更新车速数据。
 // 名称：slots_get_fun_config_word
 // 地址：0x100c7c
 // 组件：libdashclustoractivity.so

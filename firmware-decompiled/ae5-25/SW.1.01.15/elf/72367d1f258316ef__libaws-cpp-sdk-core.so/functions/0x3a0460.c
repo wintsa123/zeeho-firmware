@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a044a、FUN_003a1e2a。
+// 功能：初始化HTTP 请求执行回调 39748c的 std::function 捕获体：将捕获 HTTP 请求执行上下文指针从源复制/构造到目标 _Any_data，供调用器 0x3a0484 使用。
 // 名称：FUN_003a0460
 // 地址：0x3a0460
 // 组件：libaws-cpp-sdk-core.so

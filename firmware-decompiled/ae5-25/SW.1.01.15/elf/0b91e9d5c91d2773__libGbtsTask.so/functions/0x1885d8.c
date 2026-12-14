@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_eq、CsrPmemFree 的调用。
+// 功能：实现 CsrBtScCmLeEventConnectionIndHandler：处理相关业务逻辑；调用 tbdaddr_eq、CsrPmemFree、__stack_chk_fail，操作全局量 LAB_00188632，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtScCmLeEventConnectionIndHandler
 // 地址：0x1885d8
 // 组件：libGbtsTask.so

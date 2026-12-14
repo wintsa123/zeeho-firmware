@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_EC_PRIVATEKEY、ERR_put_error 的调用。
+// 功能：实现 d2i_ECPrivateKey：处理相关业务逻辑；调用 d2i_EC_PRIVATEKEY、ERR_put_error、EC_KEY_new、BN_bin2bn、EC_POINT_clear_free，使用字符串 "ec_asn1.c"，并访问全局量 LAB_001c7eee，根据条件分支处理。
 // 名称：d2i_ECPrivateKey
 // 地址：0x1c7e70
 // 组件：libECSDK.so

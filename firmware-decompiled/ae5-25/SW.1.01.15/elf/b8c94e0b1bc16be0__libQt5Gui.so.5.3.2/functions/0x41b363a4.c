@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat::brushProperty、QTextFormat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b2c6bc、QTextFormat::brushProperty、QTextFormat::~QTextFormat、QBrush::QBrush、QBrush::~QBrush，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b363a4
 // 地址：0x41b363a4
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_destroy、RefBase 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 block、FUN_00020d04、FUN_00020cc8、pthread_mutex_destroy、FUN_00015e36，操作全局量 PTR_FUN_0002157c_1_0003f574、PTR_LAB_00021584_1_0003f5a0，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002157c
 // 地址：0x2157c
 // 组件：resourcemanager

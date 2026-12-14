@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：切换当前内存 bank：地址等于 bank0/bank1 基址时更新当前 bank 指针，否则打印 dlRebase 错误
 // 名称：dlRebase
 // 地址：0xc041567c
 // 组件：Linux

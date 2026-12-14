@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、socket 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、socket、dcgettext、warnx、setsockopt，使用字符串 "cannot open UNIX socket"，并访问全局量 DAT_0003cad4，根据条件分支处理。
 // 名称：FUN_0003395c
 // 地址：0x3395c
 // 组件：libblkid.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat::QTextFormat、QTextFormat::clearProperty 的调用。
+// 功能：实现 insertBlock：设置、写入或发送数据；调用 QTextCursor::insertBlock、FUN_41b3fa9a、QTextFormat::QTextFormat、QTextFormat::clearProperty、FUN_41b2ff10，根据条件分支处理，返回处理结果。
 // 名称：insertBlock
 // 地址：0x41b3e3ac
 // 组件：libQt5Gui.so.5.3.2

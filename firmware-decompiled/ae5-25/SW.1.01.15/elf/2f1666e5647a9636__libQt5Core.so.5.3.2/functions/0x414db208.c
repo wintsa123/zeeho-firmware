@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::uncaught_exception、QString::vsprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 std::uncaught_exception、QString::vsprintf、FUN_414d7bdc、FUN_414db11c、FUN_414db098，根据条件分支处理。
 // 名称：FUN_414db208
 // 地址：0x414db208
 // 组件：libQt5Core.so.5.3.2

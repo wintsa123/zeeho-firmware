@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x87 处的操作。
+// 功能：实现 ScSetHciStatusIfUnset：设置、写入或发送数据；调用 block，根据条件分支处理，读写参数对象字段。
 // 名称：ScSetHciStatusIfUnset
 // 地址：0x18bbcc
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：实现 nl80211_update_connect_params：初始化、分配或创建对象并建立所需关联；调用 memset、mutex_lock、mutex_unlock，操作全局量 LAB_0001dc2c，根据条件分支处理，包含循环遍历。
 // 名称：nl80211_update_connect_params
 // 地址：0x1dbcc
 // 组件：cfg80211.ko

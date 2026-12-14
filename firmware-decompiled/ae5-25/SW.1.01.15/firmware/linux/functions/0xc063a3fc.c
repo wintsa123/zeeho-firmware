@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把一批过期 flow 表项挂到待回收链表并通知 GC 工作项：更新 netns 计数，将临时链表拼接到 net 的垃圾链表，最后 queue_work_on 调度回收工作。
 // 名称：flow_cache_queue_garbage.part.0
 // 地址：0xc063a3fc
 // 组件：Linux

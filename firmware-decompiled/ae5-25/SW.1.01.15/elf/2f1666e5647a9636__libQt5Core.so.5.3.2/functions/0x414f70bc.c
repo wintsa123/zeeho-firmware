@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sectionNode、sectionType 的调用。
+// 功能：实现 maxChange：处理相关业务逻辑；调用 QDateTimeParser::maxChange、sectionNode、sectionType、sectionName、FUN_414d7b6e，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，返回处理结果。
 // 名称：maxChange
 // 地址：0x414f70bc
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的入队路径（__scsi_queue_insert），调用 scsi_device_unbusy、blk_requeue_request、kblockd_schedule_work。
+// 功能：重新插入命令/请求到队列，根据原因调整 host 计数并恢复设备引用。
 // 名称：__scsi_queue_insert
 // 地址：0xc059a654
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41989af8、FUN_41989b22。
+// 功能：实现 finalPosition：处理相关业务逻辑；调用 QScroller::finalPosition、FUN_41989af8、FUN_41989b22，返回处理结果。
 // 名称：finalPosition
 // 地址：0x41989b56
 // 组件：libQt5Widgets.so.5.3.2

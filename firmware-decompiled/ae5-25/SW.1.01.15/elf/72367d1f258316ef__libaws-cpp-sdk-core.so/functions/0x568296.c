@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_cursor、cJSON_IsObject 的调用。
+// 功能：向 JSON 对象添加键值成员：把键游标转为临时 aws_string，确认目标为对象且值非无效类型、键尚不存在，调用 cJSON_AddItemToObject 挂载，销毁临时键字符串并返回0/-1。
 // 名称：aws_json_value_add_to_object
 // 地址：0x568296
 // 组件：libaws-cpp-sdk-core.so

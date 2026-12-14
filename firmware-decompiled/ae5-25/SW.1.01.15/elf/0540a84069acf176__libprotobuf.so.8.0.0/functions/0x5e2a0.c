@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::find_first_not_of 的调用。
+// 功能：实现 SplitStringUsing：复制、移动或整理数据；调用 google::protobuf::SplitStringUsing、strlen、std::__cxx11::string::find_first_not_of、std::__cxx11::string::find_first_of、std::__cxx11::string::_M_construct<char_const*>，使用字符串 "%s: __pos (which is %zu) > this->size() (whic…"，并访…
 // 名称：SplitStringUsing
 // 地址：0x5e2a0
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的处理路径（scsi_handle_queue_ramp_up），调用 __scsi_iterate_devices、scsi_change_queue_depth。
+// 功能：队列深度爬升：遍历 host 设备，若当前深度低于默认值且设备未阻塞则提高 queue_depth。
 // 名称：scsi_handle_queue_ramp_up
 // 地址：0xc0596fc8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00077f5c、FUN_0002a50e、Handshake、FUN_0002b114，使用字符串 "sending 1/4 msg of 4-Way Handshake (TESTING)"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002d38a
 // 地址：0x2d38a
 // 组件：hostapd

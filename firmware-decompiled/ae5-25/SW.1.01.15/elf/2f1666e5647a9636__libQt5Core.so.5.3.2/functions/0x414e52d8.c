@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QByteArrayMatcher::QByteArrayMatcher。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset，根据条件分支处理，包含循环遍历。
 // 名称：FUN_414e52d8
 // 地址：0x414e52d8
 // 组件：libQt5Core.so.5.3.2

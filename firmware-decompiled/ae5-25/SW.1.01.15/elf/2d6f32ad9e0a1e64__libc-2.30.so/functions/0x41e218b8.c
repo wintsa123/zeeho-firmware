@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xdr_opaque、xdr_string 的调用。
+// 功能：实现 xdr_key_netstarg：处理相关业务逻辑；调用 xdr_opaque、xdr_string，根据条件分支处理，返回处理结果。
 // 名称：xdr_key_netstarg
 // 地址：0x41e218b8
 // 组件：libc-2.30.so

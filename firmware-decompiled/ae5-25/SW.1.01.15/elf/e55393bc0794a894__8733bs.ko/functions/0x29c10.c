@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、hal_chk_bw_cap 的调用。
+// 功能：实现 rtw_restructure_ht_ie：处理相关业务逻辑；调用 _rtw_memset、hal_chk_bw_cap、rtw_get_ie、rtw_get_offset_by_chbw、printk，使用字符串 "%s%sRTW: %s(%s): secondary channel offset is …"，并访问全局量 LAB_00029dce，按多分支选择处理路径。
 // 名称：rtw_restructure_ht_ie
 // 地址：0x29c10
 // 组件：8733bs.ko

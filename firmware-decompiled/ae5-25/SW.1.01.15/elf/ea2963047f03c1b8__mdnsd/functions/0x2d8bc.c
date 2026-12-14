@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 puVar15 偏移 0x56 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_0003cd9c、FUN_0002b1f4、FUN_0002b7ec、FUN_0003492a、FUN_00030ea2，使用字符串 "uDNS_ReceiveMsg: TCP DNS response had TC bit …"，并访问全局量 DAT_0006414c，根据条件分支处理。
 // 名称：FUN_0002d8bc
 // 地址：0x2d8bc
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gnu_mcount_nc、fputs 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __gnu_mcount_nc、fprintf、Configuration、fputs、fputc，使用字符串 " DirectFB Screen Configuration (version %s) "，并访问全局量 DAT_00011d58，包含循环遍历。
 // 名称：FUN_000110b0
 // 地址：0x110b0
 // 组件：dfbscreen

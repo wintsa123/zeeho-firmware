@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、__local_bh_enable_ip 的调用。
+// 功能：处理IPv6路由头：校验类型与段数，按地址列表交换目的地址并记录路由信息，非法头部回ICMPv6参数问题并释放skb。
 // 名称：ipv6_rthdr_rcv
 // 地址：0xc06b7b18
 // 组件：Linux

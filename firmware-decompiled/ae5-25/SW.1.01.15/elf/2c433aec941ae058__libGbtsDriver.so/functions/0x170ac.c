@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module、onHciEvtBrcm 的调用。
+// 功能：实现 driver_onHciEvt：处理相关业务逻辑；调用 driver_get_module、onHciEvtBrcm、driver_onHciEvtBtVendor、onHciEvtQcom、onHciEvtRtl，操作全局量 LAB_00017236、LAB_00017256，根据条件分支处理。
 // 名称：driver_onHciEvt
 // 地址：0x170ac
 // 组件：libGbtsDriver.so

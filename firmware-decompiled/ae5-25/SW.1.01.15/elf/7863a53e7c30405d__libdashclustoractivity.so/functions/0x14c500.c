@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：读取 VIN 属性：property_get("persist.sys.vin") 读入缓冲区，失败时返回空串并记日志，成功返回 QString。
 // 名称：GetPERSIST_SYS_PROP_VIN_MENU
 // 地址：0x14c500
 // 组件：libdashclustoractivity.so

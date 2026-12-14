@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：以原子比较交换把一批节点（new_first→new_last）挂到无锁单链表头部，返回加入前链表是否为空。
 // 名称：llist_add_batch
 // 地址：0xc053b7b8
 // 组件：Linux

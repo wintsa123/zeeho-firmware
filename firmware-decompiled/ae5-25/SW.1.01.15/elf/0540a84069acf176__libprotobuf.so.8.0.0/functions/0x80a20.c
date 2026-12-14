@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_unique_pos 的调用。
+// 功能：实现 _M_insert_unique<std::pair<std::__cxx11::string_const,google::protobuf::FileDescriptorProto_const*>>：设置、写入或发送数据；调用 _M_get_insert_unique_pos，根据条件分支处理。
 // 名称：_M_insert_unique<std::pair<std::__cxx11::string_const,google::protobuf::FileDescriptorProto_const*>>
 // 地址：0x80a20
 // 组件：libprotobuf.so.8.0.0

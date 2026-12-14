@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select、__errno_location 的调用。
+// 功能：实现 qt_safe_select：查询、读取或获取所需数据；调用 select、__errno_location、FUN_415181ea、pselect、FUN_415b87e8，操作全局量 LAB_415b8716，根据条件分支处理，包含循环遍历。
 // 名称：qt_safe_select
 // 地址：0x415b86e8
 // 组件：libQt5Core.so.5.3.2

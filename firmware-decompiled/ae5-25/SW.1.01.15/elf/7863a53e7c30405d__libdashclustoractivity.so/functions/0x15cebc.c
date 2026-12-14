@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DownloadUpgrade slot_startUnZIP 中可见请求重绘，间接调用目标待核。
+// 功能：开始解压槽：设置状态码 4，调用虚表 0x508 更新页面，并显示解压进度条区域（345,290,738,299,0）。
 // 名称：slot_startUnZIP
 // 地址：0x15cebc
 // 组件：libdashclustoractivity.so

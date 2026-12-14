@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar7 偏移 0x2cc 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 cwMin、cwMax、FUN_000337a0、FUN_00035c08、configuration，使用字符串 "Invalid TX queue cwMin/cwMax values. cwMin(%d…"，并访问全局量 LAB_00026df0，根据条件分支处理。
 // 名称：FUN_00026d98
 // 地址：0x26d98
 // 组件：hostapd

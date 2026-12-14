@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_can_send_packet_now、l2cap_reserve_packet_buffer 的调用。
+// 功能：发送 RFCOMM 信用控制帧：更新发送信用计数并构造带 FCS 的短 UIH 帧经 l2cap_send_prepared 发送。
 // 名称：FUN_0006aba8
 // 地址：0x6aba8
 // 组件：libbt-ipc.so

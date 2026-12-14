@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的添加路径（usb_add_function），调用 usb_function_deactivate。
+// 功能：把函数加入配置：校验 bind/unbind 回调非空，挂入配置函数链表，必要时 usb_function_deactivate，然后调用函数的 bind 回调。
 // 名称：usb_add_function
 // 地址：0xc05ceef8
 // 组件：Linux

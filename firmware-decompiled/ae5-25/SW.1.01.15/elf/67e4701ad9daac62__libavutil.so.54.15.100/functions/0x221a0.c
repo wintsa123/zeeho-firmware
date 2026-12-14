@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_image_copy_plane 的调用。
+// 功能：实现 av_image_copy：复制、移动或整理数据；调用 av_pix_fmt_desc_get、av_image_copy_plane、memcpy、av_image_get_linesize、av_log，使用字符串 "av_image_get_linesize failed "，根据条件分支处理，包含循环遍历。
 // 名称：av_image_copy
 // 地址：0x221a0
 // 组件：libavutil.so.54.15.100

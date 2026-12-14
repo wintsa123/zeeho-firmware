@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、software_udf 的调用。
+// 功能：GRO 合并核心：条件满足时把后到 skb 的线性数据或分片并入 head 的 frag 列表，复用页面并更新总长度。
 // 名称：skb_gro_receive
 // 地址：0xc061c068
 // 组件：Linux

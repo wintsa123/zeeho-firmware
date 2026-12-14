@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_depend_prep 的调用。
+// 功能：依赖登记准备成功后将目标 dirent 的依赖计数加一，记录对 item 的依赖。
 // 名称：configfs_do_depend_item
 // 地址：0xc04cff54
 // 组件：Linux

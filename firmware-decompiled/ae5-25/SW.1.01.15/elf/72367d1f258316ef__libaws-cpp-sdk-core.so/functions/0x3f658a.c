@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::function::operator_cast_to_bool、aws_fatal_assert 的调用。
+// 功能：创建客户端 HTTP 流：校验 onIncomingHeaders/onStreamComplete 等回调，填充 aws_http_make_request_options 并调用 aws_http_stream_new_client_request，把 HttpRequest 与连接封装进 HttpClientStream。
 // 名称：NewClientStream
 // 地址：0x3f658a
 // 组件：libaws-cpp-sdk-core.so

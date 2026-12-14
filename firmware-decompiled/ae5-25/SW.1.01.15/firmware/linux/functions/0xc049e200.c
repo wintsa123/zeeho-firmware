@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memchr、__put_user_4 的调用。
+// 功能：getdents 的填充回调（32 位格式）：检查目录项名字长度、把 d_ino/offset/d_type/name 按 linux_dirent 布局通过 __put_user 和 arm_copy_to_user 写入用户缓冲，空间不足返回 -EINVAL。
 // 名称：filldir
 // 地址：0xc049e200
 // 组件：Linux

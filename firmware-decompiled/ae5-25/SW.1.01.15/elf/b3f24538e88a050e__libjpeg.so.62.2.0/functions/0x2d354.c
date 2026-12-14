@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar1 偏移 0x1c 处的操作。
+// 功能：实现 jpeg_resync_to_restart：处理相关业务逻辑；调用 FUN_0002c328，操作全局量 LAB_0002d3aa，根据条件分支处理，包含循环遍历。
 // 名称：jpeg_resync_to_restart
 // 地址：0x2d354
 // 组件：libjpeg.so.62.2.0

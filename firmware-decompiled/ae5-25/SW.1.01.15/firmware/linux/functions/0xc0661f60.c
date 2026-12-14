@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tcp_oow_rate_limited、prandom_u32 的调用。
+// 功能：向对端发送 challenge ACK：先受乱序限速保护并随机决定是否发送，然后调用 tcp_send_ack。
 // 名称：tcp_send_challenge_ack.constprop.0
 // 地址：0xc0661f60
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 div_s64_rem 的调用。
+// 功能：ns_to_timespec 的 32 位拆分实现：以 div_s64_rem 把纳秒分为秒和余数
 // 名称：ns_to_timespec.part.0
 // 地址：0xc04437c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_init_ids 的调用。
+// 功能：初始化共享内存 IPC 命名空间：设置 shm 参数上限并调用 ipc_init_ids 初始化 shm_ids。
 // 名称：shm_init_ns
 // 地址：0xc04fe9d0
 // 组件：Linux

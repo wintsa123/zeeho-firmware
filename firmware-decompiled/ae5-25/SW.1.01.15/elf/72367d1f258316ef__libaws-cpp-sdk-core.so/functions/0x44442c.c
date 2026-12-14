@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hpack_decode_integer 的调用。
+// 功能：解码一条 HPACK 头：根据首字节区分索引头、带/不带增量索引的字面量头及动态表大小更新，解析名称/值并插入动态表或调整表大小，按状态机推进并返回是否仍需更多输入
 // 名称：aws_hpack_decode
 // 地址：0x44442c
 // 组件：libaws-cpp-sdk-core.so

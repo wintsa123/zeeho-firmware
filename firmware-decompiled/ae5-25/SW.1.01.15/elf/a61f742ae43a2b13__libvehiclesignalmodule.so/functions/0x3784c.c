@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::FileSystem::DirectoryTree::DirectoryTree、Aws::FileSystem::DirectoryTree::TraverseDepthFirst 的调用。
+// 功能：UploadDirectory 的实际执行体：构造 DirectoryTree 深度优先遍历目录，为每个文件挂接上传闭包，最后移除临时任务并释放目录树。
 // 名称：FUN_0003784c
 // 地址：0x3784c
 // 组件：libvehiclesignalmodule.so

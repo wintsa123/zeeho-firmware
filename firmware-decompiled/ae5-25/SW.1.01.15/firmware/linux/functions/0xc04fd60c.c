@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_init_ids 的调用。
+// 功能：初始化信号量 IPC 命名空间：设置 sem 系统参数上限并调用 ipc_init_ids 初始化 sem_ids。
 // 名称：sem_init_ns
 // 地址：0xc04fd60c
 // 组件：Linux

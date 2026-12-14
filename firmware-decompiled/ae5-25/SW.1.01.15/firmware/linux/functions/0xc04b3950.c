@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkdev_ioctl 的调用。
+// 功能：块设备 ioctl 入口：根据文件是否以独占方式打开（FMODE_EXCL）调整标志，取 file->private_data 的 bdev 后交给 blkdev_ioctl 处理命令
 // 名称：block_ioctl
 // 地址：0xc04b3950
 // 组件：Linux

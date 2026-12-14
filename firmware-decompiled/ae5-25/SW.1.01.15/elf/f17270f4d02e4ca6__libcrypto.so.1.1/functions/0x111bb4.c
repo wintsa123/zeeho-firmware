@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、EVP_PKEY_CTX_str2ctrl 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strcmp、EVP_PKEY_CTX_str2ctrl、EVP_PKEY_CTX_hex2ctrl，使用字符串 "key"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00111bb4
 // 地址：0x111bb4
 // 组件：libcrypto.so.1.1

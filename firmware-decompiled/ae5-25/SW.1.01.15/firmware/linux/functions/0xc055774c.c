@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：n_tty 公共 ioctl 辅助：TCXONC(0x540a) 处理软流控启停，TCFLSH(0x540b) 校验权限后调用 __tty_perform_flush，其余交给 tty_mode_ioctl
 // 名称：n_tty_ioctl_helper
 // 地址：0xc055774c
 // 组件：Linux

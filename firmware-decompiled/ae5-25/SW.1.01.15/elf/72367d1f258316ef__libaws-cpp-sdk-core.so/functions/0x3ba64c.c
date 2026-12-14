@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用标准分配器构造空签名器共享对象，返回 shared_ptr。
 // 名称：allocate_shared<Aws::Client::AWSNullSigner,std::allocator<Aws::Client::AWSNullSigner>>
 // 地址：0x3ba64c
 // 组件：libaws-cpp-sdk-core.so

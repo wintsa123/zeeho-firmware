@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 failed_test_suite_count、ad_hoc_test_result 的调用。
+// 功能：判断整体测试运行是否失败（存在失败套件或 ad-hoc 失败）。
 // 名称：Failed
 // 地址：0xbbb42
 // 组件：libtesting-resources.so

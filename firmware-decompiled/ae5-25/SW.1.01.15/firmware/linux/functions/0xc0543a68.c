@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map_single、printk 的调用。
+// 功能：把 scatterlist 批量映射为 DMA 地址：对每个 sg 条目调用 map_single 并维护 nents 与物理地址字段，失败时调用 swiotlb_unmap_sg_attrs 回滚已完成条目并打印错误。
 // 名称：swiotlb_map_sg_attrs.part.0
 // 地址：0xc0543a68
 // 组件：Linux

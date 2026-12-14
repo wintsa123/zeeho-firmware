@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_free、CRYPTO_malloc 的调用。
+// 功能：实现 CRYPTO_remalloc：处理相关业务逻辑；调用 CRYPTO_free、CRYPTO_malloc，使用字符串 "mem.c"，根据条件分支处理，返回处理结果。
 // 名称：CRYPTO_remalloc
 // 地址：0x1be7c4
 // 组件：libECSDK.so

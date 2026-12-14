@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、BUF_strdup 的调用。
+// 功能：实现 EVP_PKEY_asn1_new：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_malloc、memset、BUF_strdup、EVP_PKEY_asn1_free，使用字符串 "ameth_lib.c"，并访问全局量 LAB_001e057c，根据条件分支处理。
 // 名称：EVP_PKEY_asn1_new
 // 地址：0x1e0538
 // 组件：libECSDK.so

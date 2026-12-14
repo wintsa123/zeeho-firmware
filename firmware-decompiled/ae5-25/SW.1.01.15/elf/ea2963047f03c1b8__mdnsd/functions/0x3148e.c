@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、builtin_strncpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 software_udf、builtin_strncpy、FUN_00030fde、FUN_0003cd9c、FUN_000312c0，使用字符串 "\x04_sub"，并访问全局量 DAT_0004c427，根据条件分支处理。
 // 名称：FUN_0003148e
 // 地址：0x3148e
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_p2p_ie、_rtw_memmove 的调用。
+// 功能：实现 rtw_del_p2p_ie：处理相关业务逻辑；调用 rtw_get_p2p_ie、_rtw_memmove、_rtw_memset，包含循环遍历，返回处理结果。
 // 名称：rtw_del_p2p_ie
 // 地址：0x2594e
 // 组件：8733bs.ko

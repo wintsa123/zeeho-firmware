@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_3 与掩码 1 按位与的结果是否为零。
+// 功能：把寄存器中的 divider 编码换算为实际分频：普通模式 val+1，power-of-two 为 2^val，table 模式查表匹配，0 值按 ALLOW_ZERO 特判
 // 名称：_get_div
 // 地址：0xc054f66c
 // 组件：Linux

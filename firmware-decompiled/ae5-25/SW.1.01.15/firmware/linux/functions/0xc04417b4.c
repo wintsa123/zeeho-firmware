@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：兼容单 cell 或双 cell 的旧式中断解析：按 cells 数决定是否读取触发类型 cell
 // 名称：irq_domain_xlate_onetwocell
 // 地址：0xc04417b4
 // 组件：Linux

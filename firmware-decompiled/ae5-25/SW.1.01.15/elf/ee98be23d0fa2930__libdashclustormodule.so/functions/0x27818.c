@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：库加载入口(processEntry)，初始化全局 std::ios_base::Init 对象并注册其退出析构。
 // 名称：entry
 // 地址：0x27818
 // 组件：libdashclustormodule.so

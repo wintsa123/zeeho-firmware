@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_addr_type、fib6_rule_lookup 的调用。
+// 功能：为接收报文查找输入路由：依据 skb 的源/目的地址与入接口类型生成 flowi6，并调用 fib6_rule_lookup。
 // 名称：ip6_route_input_lookup
 // 地址：0xc06a4048
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exeCommand、trimString 的调用。
+// 功能：实现 adbCheckStatus：检查条件或比较数据并返回判断结果；调用 CarbitECSDK::DeviceManager::adbCheckStatus、FUN_00117ea4、exeCommand、operator_delete、trimString，使用字符串 "devices"，并访问全局量 DAT_002adb7c，根据条件分支处理。
 // 名称：adbCheckStatus
 // 地址：0x119140
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、unlock_page 的调用。
+// 功能：尝试无阻塞锁定 zspage 的全部页：逐页 trylock，遇到已锁或异常则解锁已获得页并返回 0，全部成功返回 1
 // 名称：trylock_zspage
 // 地址：0xc048eb74
 // 组件：Linux

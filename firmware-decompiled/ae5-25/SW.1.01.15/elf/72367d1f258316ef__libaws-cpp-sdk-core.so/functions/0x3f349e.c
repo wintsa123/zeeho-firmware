@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_resolved_endpoint_get_error、ByteCursorToStringView 的调用。
+// 功能：读取端点解析结果中的错误信息：取 error 游标转 string_view，包装为 Optional 返回。
 // 名称：GetError
 // 地址：0x3f349e
 // 组件：libaws-cpp-sdk-core.so

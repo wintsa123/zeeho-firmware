@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 xmlXIncludeFreeContext：清理、释放相关资源或注销对象；调用 FUN_00065a08、FUN_00065b00，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlXIncludeFreeContext
 // 地址：0x66558
 // 组件：libxml2.so.2.7.8

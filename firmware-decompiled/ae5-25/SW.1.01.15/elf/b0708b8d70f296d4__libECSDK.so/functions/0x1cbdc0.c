@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DH_new、BN_dup 的调用。
+// 功能：实现 DSA_dup_DH：处理相关业务逻辑；调用 DH_new、BN_dup、BN_num_bits、DH_free，操作全局量 LAB_001cbe16，根据条件分支处理，返回处理结果。
 // 名称：DSA_dup_DH
 // 地址：0x1cbdc0
 // 组件：libECSDK.so

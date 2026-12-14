@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_DataWriteCfm、CH_EmptyAbortQueue 的调用。
+// 功能：实现 FLOW_FlushQueue：复制、移动或整理数据；调用 L2CA_DataWriteCfm、CH_EmptyAbortQueue、CsrMblkDestroy、CsrPmemFree、__stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FLOW_FlushQueue
 // 地址：0x276cf8
 // 组件：libGbtsTask.so

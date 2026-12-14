@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shash_finup_unaligned 的调用。
+// 功能：shash finup：若数据与输出缓冲都满足对齐要求直接调用底层 finup 回调，否则走 shash_finup_unaligned 先 update 再 final。
 // 名称：crypto_shash_finup
 // 地址：0xc0509180
 // 组件：Linux

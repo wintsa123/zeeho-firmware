@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 compare_exchange_strong、find 的调用。
+// 功能：将执行器状态置为 Stopped 并 join/清理线程表中的工作线程。
 // 名称：Detach
 // 地址：0x392b34
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_addr_to_str、bw_debug 的调用。
+// 功能：设置拒绝指定地址连接的接口占位实现，仅打印日志并返回 0。
 // 名称：BTSrv_setDenyConnection
 // 地址：0x35614
 // 组件：libbt-ipc.so

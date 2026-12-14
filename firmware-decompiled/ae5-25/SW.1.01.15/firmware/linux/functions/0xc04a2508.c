@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_has_buffers、software_udf 的调用。
+// 功能：销毁 inode 的附属资源：检查 inode 是否仍有 buffers（WARN）、调用 __fsnotify_inode_delete、locks_free_lock_context、释放 i_security 等，最后按 RCU 方式释放 inode 内存。
 // 名称：__destroy_inode
 // 地址：0xc04a2508
 // 组件：Linux

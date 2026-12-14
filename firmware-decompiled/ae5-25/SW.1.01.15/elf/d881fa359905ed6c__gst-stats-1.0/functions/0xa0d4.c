@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_buffer_flags_get_type、gst_structure_get 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gst_buffer_flags_get_type、gst_structure_get、FUN_00009828、gst_debug_log、FUN_000097bc，使用字符串 "pad-ix"，并访问全局量 DAT_00016428，根据条件分支处理。
 // 名称：FUN_0000a0d4
 // 地址：0xa0d4
 // 组件：gst-stats-1.0

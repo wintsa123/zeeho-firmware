@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete、operator_new 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4195010a、operator_delete、operator_new、FUN_41950460，操作全局量 LAB_41950538，根据条件分支处理，包含循环遍历。
 // 名称：FUN_419504dc
 // 地址：0x419504dc
 // 组件：libQt5Widgets.so.5.3.2

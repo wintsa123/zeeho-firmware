@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：注册 line discipline：校验编号 < 30，关中断写入全局 tty_ldiscs[disc]，清 ops->refcount，返回 0，非法编号返回 -EINVAL
 // 名称：tty_register_ldisc
 // 地址：0xc05578c4
 // 组件：Linux

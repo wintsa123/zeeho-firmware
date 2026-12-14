@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_clock、CARRY4 的调用。
+// 功能：推进 RACK 最近交付时间：当传入 skb 比当前 rack.mstamp 更新时，采样其交付速率/时间（满足重传与 RTT 条件时重新计算），更新 rack.mstamp 与 reo_wnd_steps。
 // 名称：tcp_rack_advance
 // 地址：0xc0670444
 // 组件：Linux

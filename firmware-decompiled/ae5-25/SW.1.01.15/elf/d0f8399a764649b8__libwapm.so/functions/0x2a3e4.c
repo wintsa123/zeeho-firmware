@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcVad_set_mode_core 的调用。
+// 功能：实现 WebRtcVad_set_mode：设置、写入或发送数据；调用 WebRtcVad_set_mode_core，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：WebRtcVad_set_mode
 // 地址：0x2a3e4
 // 组件：libwapm.so

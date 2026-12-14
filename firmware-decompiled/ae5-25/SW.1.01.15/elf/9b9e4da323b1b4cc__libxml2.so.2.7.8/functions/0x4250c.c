@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFreeProp 的调用。
+// 功能：实现 xmlFreePropList：清理、释放相关资源或注销对象；调用 xmlFreeProp，包含循环遍历，读写参数对象字段。
 // 名称：xmlFreePropList
 // 地址：0x4250c
 // 组件：libxml2.so.2.7.8

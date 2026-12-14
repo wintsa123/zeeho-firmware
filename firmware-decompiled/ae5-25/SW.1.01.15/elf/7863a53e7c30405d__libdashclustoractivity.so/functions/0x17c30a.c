@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strdup 的调用。
+// 功能：Split_splitStringToQRinput：字符串转 QRinput 入口：若指定 8bit 模式(param_4!=0) 直接传原串；否则 strdup 复制后先按双字节 Kanji 步进扫描，再调用 FUN_0017c1f8 分段编码，最后释放副本。
 // 名称：Split_splitStringToQRinput
 // 地址：0x17c30a
 // 组件：libdashclustoractivity.so

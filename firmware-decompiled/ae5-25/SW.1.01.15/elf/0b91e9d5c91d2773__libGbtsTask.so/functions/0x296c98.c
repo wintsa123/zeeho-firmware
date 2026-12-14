@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、memcpy 的调用。
+// 功能：实现 CsrBccmdPsKeyCommandBuild：处理相关业务逻辑；调用 CsrPmemAlloc、memset、memcpy、CsrPmemFree、CsrBccmdBccmdCommandBuild，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBccmdPsKeyCommandBuild
 // 地址：0x296c98
 // 组件：libGbtsTask.so

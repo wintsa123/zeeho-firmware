@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_bb_reg 的调用。
+// 功能：实现 config_phydm_direct_write_rf_reg_8733b：设置、写入或发送数据；调用 printk、odm_set_bb_reg、ODM_delay_us，使用字符串 "%s%sRTW: [PHYDM] %s ======> "，根据条件分支处理，读写参数对象字段。
 // 名称：config_phydm_direct_write_rf_reg_8733b
 // 地址：0xfddf4
 // 组件：8733bs.ko

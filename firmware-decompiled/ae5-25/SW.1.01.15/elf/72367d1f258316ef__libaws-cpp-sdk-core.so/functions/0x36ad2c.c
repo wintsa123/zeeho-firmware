@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：销毁 JsonView 红黑树节点的值对象但保留节点内存。
 // 名称：_M_destroy_node
 // 地址：0x36ad2c
 // 组件：libaws-cpp-sdk-core.so

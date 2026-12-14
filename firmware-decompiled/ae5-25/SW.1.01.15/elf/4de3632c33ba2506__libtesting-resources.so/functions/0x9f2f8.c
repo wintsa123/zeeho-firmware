@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：PrintWithFallback<unsigned int>：以流插入运算符作为回退方式打印无符号整型。
 // 名称：PrintWithFallback<unsigned_int>
 // 地址：0x9f2f8
 // 组件：libtesting-resources.so

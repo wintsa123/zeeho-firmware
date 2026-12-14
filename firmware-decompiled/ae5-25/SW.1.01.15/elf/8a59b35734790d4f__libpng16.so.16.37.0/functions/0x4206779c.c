@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_set_benign_errors、png_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_set_benign_errors、FUN_4206abc8、png_error、png_set_IHDR、FUN_42066664，使用字符串 "image row stride too large"，并访问全局量 LAB_420677d8，根据条件分支处理。
 // 名称：FUN_4206779c
 // 地址：0x4206779c
 // 组件：libpng16.so.16.37.0

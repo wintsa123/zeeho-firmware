@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy_pack128、CsrPmemFree 的调用。
+// 功能：实现 sm_aes_handle_encrypt_result：转换、编码或序列化数据；调用 memcpy_pack128、CsrPmemFree、__stack_chk_fail，操作全局量 PTR_LAB_0026c4ac_1_00465a78，根据条件分支处理。
 // 名称：sm_aes_handle_encrypt_result
 // 地址：0x26c704
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_file_llseek_size、down_write 的调用。
+// 功能：shmem 文件 llseek：处理 SEEK_DATA/SEEK_HOLE 时调用 shmem_seek_hole_data，否则走通用定位。
 // 名称：shmem_file_llseek
 // 地址：0xc0470bd8
 // 组件：Linux

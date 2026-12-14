@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hwaddr_aton、snprintf 的调用。
+// 功能：实现 cli_txt_list_del_addr：处理相关业务逻辑；调用 hwaddr_aton、snprintf、cli_txt_list_del，使用字符串 "%02x:%02x:%02x:%02x:%02x:%02x"，根据条件分支处理。
 // 名称：cli_txt_list_del_addr
 // 地址：0x1a6e8
 // 组件：libwpa_cli.so

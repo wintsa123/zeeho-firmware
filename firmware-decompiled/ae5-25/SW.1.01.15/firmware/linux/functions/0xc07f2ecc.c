@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_policy_register_afinfo、xfrm6_state_init 的调用。
+// 功能：初始化 IPv6 xfrm：登记 IPv6 xfrm 地址族信息，初始化状态与协议处理并注册 pernet 子系统，失败时回滚。
 // 名称：xfrm6_init
 // 地址：0xc07f2ecc
 // 组件：Linux

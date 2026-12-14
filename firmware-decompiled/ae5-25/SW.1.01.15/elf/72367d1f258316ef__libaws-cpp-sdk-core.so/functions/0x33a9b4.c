@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、__assert_fail 的调用。
+// 功能：全局监控事件分发：遍历监控实例调用 OnFinish 并清理上下文
 // 名称：OnFinish
 // 地址：0x33a9b4
 // 组件：libaws-cpp-sdk-core.so

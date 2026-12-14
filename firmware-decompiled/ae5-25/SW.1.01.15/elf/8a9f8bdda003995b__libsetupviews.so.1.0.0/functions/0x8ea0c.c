@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_MicrophoneTestForm::setupUi：构建麦克风测试界面，1024x600，背景 06_bg.png、返回按钮、开始按钮、SpMaskBackground、标签和多个弹簧，设置 RTL 布局方向与字体。
 // 名称：setupUi
 // 地址：0x8ea0c
 // 组件：libsetupviews.so.1.0.0

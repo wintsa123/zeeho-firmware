@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aiot_mqtt_setopt、core_mqtt_setopt 的调用。
+// 功能：实现 aiot_ota_setopt：处理相关业务逻辑；调用 aiot_mqtt_setopt、core_mqtt_setopt，操作全局量 DAT_0005369c、DAT_00053698，按多分支选择处理路径，包含循环遍历。
 // 名称：aiot_ota_setopt
 // 地址：0x1c3bc
 // 组件：libaiot.so

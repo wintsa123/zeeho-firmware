@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。
+// 功能：QMapData<QString,QVariant>::destroy：若根节点存在则先递归析构整棵 QMap 节点树并 freeTree 释放节点，再 freeData 释放 QMapData 自身。
 // 名称：destroy
 // 地址：0x4212b574
 // 组件：libsysset.so.1.0.0

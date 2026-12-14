@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat、FUN_0007d5ac、FUN_0007d59c、SBORROW4、FUN_0007d930，操作全局量 LAB_0004e4fe、LAB_0004e45c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004e3e8
 // 地址：0x4e3e8
 // 组件：libavfilter.so.5.2.103

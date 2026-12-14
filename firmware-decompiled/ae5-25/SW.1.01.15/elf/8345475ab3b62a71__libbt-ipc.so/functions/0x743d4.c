@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00174d2c 是否为空。
+// 功能：发现指定特征的特征描述符：若特征的结束句柄大于声明句柄，则从声明句柄+1 到结束句柄发起发现并置状态 9；范围为空时立即上报完成。
 // 名称：gatt_client_discover_characteristic_descriptors
 // 地址：0x743d4
 // 组件：libbt-ipc.so

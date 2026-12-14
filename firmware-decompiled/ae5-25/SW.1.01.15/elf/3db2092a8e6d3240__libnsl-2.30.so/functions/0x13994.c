@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yp_get_default_domain、yp_bind 的调用。
+// 功能：实现 __yp_check：检查条件或比较数据并返回判断结果；调用 yp_get_default_domain、yp_bind，操作全局量 DAT_0002c220，根据条件分支处理，读写参数对象字段。
 // 名称：__yp_check
 // 地址：0x13994
 // 组件：libnsl-2.30.so

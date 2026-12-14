@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str、aws_json_value_get_from_object 的调用。
+// 功能：按键（const char*）在 JsonView 对象中查找子对象，找到非空 aws_json_value 时返回包装该节点的 JsonView，否则返回空 JsonView。
 // 名称：GetJsonObject
 // 地址：0x3e9a46
 // 组件：libaws-cpp-sdk-core.so

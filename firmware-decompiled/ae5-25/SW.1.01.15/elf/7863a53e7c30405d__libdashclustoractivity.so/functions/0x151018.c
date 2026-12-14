@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach、QListData::remove 的调用。
+// 功能：取下指定位置设备项：先 detach 列表，取出元素后调用 QListData::remove 删除该位置。
 // 名称：takeAt
 // 地址：0x151018
 // 组件：libdashclustoractivity.so

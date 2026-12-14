@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ParseGeneratorParameter、std::__cxx11::string::compare 的调用。
+// 功能：实现 Generate：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::CppGenerator::Generate、ParseGeneratorParameter、std::__cxx11::string::compare、std::__cxx11::string::_M_assign、std::__cxx11::string::reserve，使用字符串 "basic_string::append"，并访问全局量 LAB_000470e2，根据条件分支处理。
 // 名称：Generate
 // 地址：0x46d80
 // 组件：libprotoc.so.8.0.0

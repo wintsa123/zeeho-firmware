@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::RepeatedPtrFieldBase::Reserve、std::__cxx11::string::compare 的调用。
+// 功能：实现 ParseOptionNamePart：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseOptionNamePart、internal::RepeatedPtrFieldBase::Reserve、operator_new、UninterpretedOption_NamePart::UninterpretedOption_NamePart、std::__cxx11::string::compare，使用字符串 "Expected ide…
 // 名称：ParseOptionNamePart
 // 地址：0x9a4a0
 // 组件：libprotobuf.so.8.0.0

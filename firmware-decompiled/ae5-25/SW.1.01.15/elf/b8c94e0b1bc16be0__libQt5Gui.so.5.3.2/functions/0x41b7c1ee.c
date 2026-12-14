@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPen::joinStyle、QStroker::joinModeForJoin 的调用。
+// 功能：实现 stroke：处理相关业务逻辑；调用 QPaintEngineEx::stroke、operator_new、malloc、QPen::joinStyle、QStroker::joinModeForJoin，操作全局量 LAB_41b7c862、LAB_41b7c7e8，根据条件分支处理，包含循环遍历。
 // 名称：stroke
 // 地址：0x41b7c1ee
 // 组件：libQt5Gui.so.5.3.2

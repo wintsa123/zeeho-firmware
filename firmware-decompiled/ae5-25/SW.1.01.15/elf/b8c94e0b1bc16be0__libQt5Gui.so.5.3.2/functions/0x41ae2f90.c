@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 processGeometryChangeEvent、QMessageLogger::warning 的调用。
+// 功能：实现 processWindowSystemEvent：解析输入并执行相应处理流程；调用 QGuiApplicationPrivate::processWindowSystemEvent、processGeometryChangeEvent、QMessageLogger::warning、FUN_41ad6b32、FUN_41ad6b0a，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，按多分支选择处理路径，读写参数对象字段。
 // 名称：processWindowSystemEvent
 // 地址：0x41ae2f90
 // 组件：libQt5Gui.so.5.3.2

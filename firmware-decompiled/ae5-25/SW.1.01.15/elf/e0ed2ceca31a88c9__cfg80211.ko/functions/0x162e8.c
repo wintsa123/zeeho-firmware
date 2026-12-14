@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfg80211_find_ie_match、ieee80211_channel_to_frequency 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 cfg80211_find_ie_match、ieee80211_channel_to_frequency、__ieee80211_get_channel，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000162e8
 // 地址：0x162e8
 // 组件：cfg80211.ko

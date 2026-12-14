@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、string 的调用。
+// 功能：把 flags 位图按名称表转换为可读标志字符串，遇到未知修饰时告警
 // 名称：flags_string
 // 地址：0xc053526c
 // 组件：Linux

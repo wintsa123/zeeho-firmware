@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的释放路径（yaffs_free_obj），调用 software_udf、yaffs_free_raw_obj。
+// 功能：释放 yaffs_obj：校验对象已脱离目录且无 inode 反向引用；若仍有 inode 挂接则置延迟释放标志返回；否则从对象哈希桶摘链、更新桶计数，yaffs_free_raw_obj 归还原始对象并递减对象计数。
 // 名称：yaffs_free_obj
 // 地址：0xc04f0d08
 // 组件：Linux

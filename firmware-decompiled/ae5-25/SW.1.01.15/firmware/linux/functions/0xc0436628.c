@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 task_sched_runtime、task_cputime 的调用。
+// 功能：统计线程组 cputime：读取 signal 中的汇总值，遍历线程链表用 task_cputime 累加 utime/stime、用 task_rq_lock 取 sum_exec_runtime，并用 seqlock 校验稳定性后必要时重试。
 // 名称：thread_group_cputime
 // 地址：0xc0436628
 // 组件：Linux

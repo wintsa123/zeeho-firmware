@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：判断节点是否为数值类型（type==8）
 // 名称：cJSON_AS4CPP_IsNumber
 // 地址：0x31d7da
 // 组件：libaws-cpp-sdk-core.so

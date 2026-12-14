@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02e688b8、FUN_ram_02e6869e、FUN_ram_02e68904、FUN_ram_02e688fa、signs，使用字符串 "Error: %s can\'t find the current thread entr…"，并访问全局量 LAB_ram_02d1b2e2，根据条件分支处理。
 // 名称：FUN_ram_02d1b262
 // 地址：0x2d1b262
 // 组件：eCos

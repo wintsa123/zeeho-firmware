@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atan2f 的调用。
+// 功能：实现 angle：处理相关业务逻辑；调用 QLineF::angle、atan2f、FUN_414fc2e8，根据条件分支处理，返回处理结果。
 // 名称：angle
 // 地址：0x414fc3dc
 // 组件：libQt5Core.so.5.3.2

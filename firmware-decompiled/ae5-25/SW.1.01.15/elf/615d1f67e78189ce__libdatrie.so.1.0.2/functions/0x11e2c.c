@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 alpha_map_free：清理、释放相关资源或注销对象；调用 free，包含循环遍历。
 // 名称：alpha_map_free
 // 地址：0x11e2c
 // 组件：libdatrie.so.1.0.2

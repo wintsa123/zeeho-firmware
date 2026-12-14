@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、HintPreloadData 的调用。
+// 功能：注册 IPv4 传输层协议处理结构到 inet_protos 数组，已占用时调用 printk 报告并返回错误。
 // 名称：inet_add_protocol
 // 地址：0xc0652df8
 // 组件：Linux

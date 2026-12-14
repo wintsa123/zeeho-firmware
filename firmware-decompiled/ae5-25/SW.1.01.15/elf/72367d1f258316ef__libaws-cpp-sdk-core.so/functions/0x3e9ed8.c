@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_is_object 的调用。
+// 功能：判断当前 JsonView 底层值是否为 JSON 对象：委托 aws_json_value_is_object 返回布尔结果。
 // 名称：IsObject
 // 地址：0x3e9ed8
 // 组件：libaws-cpp-sdk-core.so

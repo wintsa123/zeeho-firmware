@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、dump_one_state 的调用。
+// 功能：为单个 SA 构造 netlink 消息并返回 skb，失败时释放。
 // 名称：xfrm_state_netlink
 // 地址：0xc0692624
 // 组件：Linux

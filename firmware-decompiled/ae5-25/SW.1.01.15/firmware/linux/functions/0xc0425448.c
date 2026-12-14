@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断信号是否未被处理且不处于 ptrace 追踪状态：检查任务是否为线程组 leader 及 sighand 动作。
 // 名称：unhandled_signal
 // 地址：0xc0425448
 // 组件：Linux

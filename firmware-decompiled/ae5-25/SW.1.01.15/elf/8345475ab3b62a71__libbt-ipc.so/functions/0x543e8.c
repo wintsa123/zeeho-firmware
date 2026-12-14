@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorTableLookup 的调用。
+// 功能：反转字节数组：将 src 的 n 字节按逆序写入 dst，支持原地/大块向量化路径。
 // 名称：reverse_bytes
 // 地址：0x543e8
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：在通道线程采集 HTTP/2 连接统计：读取当前时钟，按待处理流队列是否为空更新对应时间戳与空闲标志，并把统计结构交给统计回调
 // 名称：FUN_00439724
 // 地址：0x439724
 // 组件：libaws-cpp-sdk-core.so

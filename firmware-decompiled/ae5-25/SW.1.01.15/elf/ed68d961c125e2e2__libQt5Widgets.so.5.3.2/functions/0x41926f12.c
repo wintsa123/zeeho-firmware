@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBasicTimer::stop、QHashData::firstNode 的调用。
+// 功能：实现 reset：清理、释放相关资源或注销对象；调用 QAbstractItemView::reset、QBasicTimer::stop、FUN_41929bd0、QHashData::firstNode、FUN_4186e0fe，操作全局量 PTR_LAB_41929560_1_41a2ce2c，根据条件分支处理，包含循环遍历。
 // 名称：reset
 // 地址：0x41926f12
 // 组件：libQt5Widgets.so.5.3.2

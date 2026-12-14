@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_rfctl_is_tx_blocked_by_ch_waiting、_alloc_mgtxmitframe 的调用。
+// 功能：实现 _issue_probereq：处理相关业务逻辑；调用 rtw_rfctl_is_tx_blocked_by_ch_waiting、_alloc_mgtxmitframe、update_mgntframe_attrib、_rtw_memset、_rtw_memcpy，使用字符串 "%s%sRTW: %s pno_scan_seq_num: %d "，根据条件分支处理，读写参数对象字段。
 // 名称：_issue_probereq
 // 地址：0x32478
 // 组件：8733bs.ko

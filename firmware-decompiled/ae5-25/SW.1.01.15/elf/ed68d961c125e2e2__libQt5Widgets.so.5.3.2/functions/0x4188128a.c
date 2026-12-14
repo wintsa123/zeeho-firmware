@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isVisible、window 的调用。
+// 功能：实现 update：设置、写入或发送数据；调用 QWidget::update、isVisible、FUN_41876afe、FUN_41876a38、FUN_418739be，操作全局量 DAT_41a271a8，根据条件分支处理，返回处理结果。
 // 名称：update
 // 地址：0x4188128a
 // 组件：libQt5Widgets.so.5.3.2

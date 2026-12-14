@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、strlcpy 的调用。
+// 功能：分配一个 larval（占位）算法结构：从缓存分配，设置类型/掩码（带 CRYPTO_ALG_LARVAL 标志）、名称拷贝、初始化等待队列与完成量等字段，失败返回 -ENOMEM。
 // 名称：crypto_larval_alloc
 // 地址：0xc0504f58
 // 组件：Linux

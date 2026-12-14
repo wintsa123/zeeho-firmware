@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00054846、FUN_000555e4、strlen、FUN_00020e90、FUN_0005a710，使用字符串 "No Listen/Operating frequency known for the p…"，并访问全局量 LAB_0005deca，根据条件分支处理。
 // 名称：FUN_0005de82
 // 地址：0x5de82
 // 组件：wpa_supplicant

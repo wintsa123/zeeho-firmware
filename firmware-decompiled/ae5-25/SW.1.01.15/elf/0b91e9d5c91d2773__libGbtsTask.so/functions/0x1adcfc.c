@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmReturnNumOfConnectionToPeerDeviceFlags 的调用。
+// 功能：实现 CsrBtCmReturnNumOfConnectionsToPeerDevice：处理相关业务逻辑；调用 CsrBtCmReturnNumOfConnectionToPeerDeviceFlags、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtCmReturnNumOfConnectionsToPeerDevice
 // 地址：0x1adcfc
 // 组件：libGbtsTask.so

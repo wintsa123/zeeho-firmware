@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：按握手角色和消息类型决定并更新当前阶段所需握手哈希
 // 名称：FUN_004b11f8
 // 地址：0x4b11f8
 // 组件：libaws-cpp-sdk-core.so

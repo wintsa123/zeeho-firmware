@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：u32 数组 debugfs 文件的 release 回调：释放打开时为格式化输出分配的文本缓冲。
 // 名称：u32_array_release
 // 地址：0xc04ed374
 // 组件：Linux

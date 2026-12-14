@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::QImage、allocate 的调用。
+// 功能：packImage：根据资源头创建 QImage，宽高取 param_1[0]/param_1[1]、像素数据为 param_2、格式 3(Indexed8)，并按 param_1[4] 的条目数从 param_1+5 拷贝调色板构造 QVector<uint> 后 setColorTable，返回堆分配的 QImage 指针。
 // 名称：packImage
 // 地址：0x4103162c
 // 组件：liblut8res.so.1.0.0

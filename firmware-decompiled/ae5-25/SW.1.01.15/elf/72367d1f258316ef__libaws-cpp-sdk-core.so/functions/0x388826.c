@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLAttribute::Name、XMLUtil::StringEqual 的调用。
+// 功能：先查找指定名称的属性；未命中时新建 XMLAttribute、设置名称并插入元素属性链表后返回。
 // 名称：FindOrCreateAttribute
 // 地址：0x388826
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、random 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00021aaa、FUN_00020f40、FUN_000204c8、free、memset，使用字符串 "RRM: Truncated element"，并访问全局量 LAB_000224f0，按多分支选择处理路径。
 // 名称：FUN_0002245c
 // 地址：0x2245c
 // 组件：wpa_supplicant

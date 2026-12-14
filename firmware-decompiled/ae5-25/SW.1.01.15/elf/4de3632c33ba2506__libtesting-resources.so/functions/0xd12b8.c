@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：返回 vector<testing::internal::TraceInfo> 的最大元素数：取 allocator max_size 与 PTRDIFF_MAX/sizeof(testing::internal::TraceInfo) 的较小值。
 // 名称：_S_max_size
 // 地址：0xd12b8
 // 组件：libtesting-resources.so

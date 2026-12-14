@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_interruptible、gckKERNEL_Notify 的调用。
+// 功能：galcore 主（3D）工作线程：等待主信号量并调用 gckKERNEL_Notify 处理事件，停止后延时轮询 kthread_should_stop 退出。
 // 名称：threadRoutine
 // 地址：0xc056a010
 // 组件：Linux

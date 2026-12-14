@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count 的调用。
+// 功能：实现 __cast<long_long,std::ratio<1ll,1ll>>：处理相关业务逻辑；调用 __cast<long long, std::ratio<1ll, 1ll> >、count、std::ratio<1ll,1000000000ll>>::duration<long_long,void>。
 // 名称：__cast<long_long,std::ratio<1ll,1ll>>
 // 地址：0x1d8d30
 // 组件：libalibabacloud-oss-cpp-sdk.so

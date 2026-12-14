@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::Message::Message、testing::Message::GetString_abi_cxx11_ 的调用。
+// 功能：构造死亡测试多线程告警文本：提示 fork 在线程环境不安全并给出检测到的线程数与文档链接。
 // 名称：FUN_000a07fc
 // 地址：0xa07fc
 // 组件：libtesting-resources.so

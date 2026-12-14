@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：共享指针动态转换：将 spappframework::Module 共享指针转换为 IpcModulePlugin，并维护 QObject 引用计数。
 // 名称：qSharedPointerDynamicCast<IpcModulePlugin,spappframework::Module>
 // 地址：0x7c458
 // 组件：libcfeasyconnect.so

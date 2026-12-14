@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_get_current_cipher、SSL_CIPHER_get_name 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_get_current_cipher、SSL_CIPHER_get_name、FUN_000252c2，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000af30a
 // 地址：0xaf30a
 // 组件：wpa_supplicant

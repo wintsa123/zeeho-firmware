@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 proc_get_survey_info：查询、读取或获取所需数据；调用 printk、seq_printf、rtw_end_of_queue_search、is_same_network、rtw_acs_get_rsni，使用字符串 "%s%sRTW: %5s %-17s %3s %-3s %-4s %-4s %…"，并访问全局量 LAB_0001ae48，根据条件分支处理。
 // 名称：proc_get_survey_info
 // 地址：0x1acc6
 // 组件：8821cs.ko

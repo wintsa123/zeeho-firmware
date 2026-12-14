@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_Notify、up 的调用。
+// 功能：galcore GPU 中断处理：调用 gckKERNEL_Notify(...,0,1) 通知硬件事件，成功则 up 唤醒信号量并返回 IRQ_HANDLED，否则返回未处理。
 // 名称：isrRoutine
 // 地址：0xc0569ec8
 // 组件：Linux

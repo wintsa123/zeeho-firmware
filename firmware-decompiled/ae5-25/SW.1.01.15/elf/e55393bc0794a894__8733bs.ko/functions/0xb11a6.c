@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetHalDefVar、rtl8733b_get_rx_desc_size 的调用。
+// 功能：实现 rtl8733b_gethaldefvar：处理相关业务逻辑；调用 GetHalDefVar、rtl8733b_get_rx_desc_size、rtl8733b_get_rx_drv_info_size、rtl8733b_ra_info_dump，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：rtl8733b_gethaldefvar
 // 地址：0xb11a6
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：socket 层 IPv6 组播成员配置：确认 RTNL 锁后持 socket 锁，按开关参数调用 ipv6_sock_mc_join 加入或 ipv6_sock_mc_drop 退出指定组播组。
 // 名称：ipv6_mc_config
 // 地址：0xc069d8f4
 // 组件：Linux

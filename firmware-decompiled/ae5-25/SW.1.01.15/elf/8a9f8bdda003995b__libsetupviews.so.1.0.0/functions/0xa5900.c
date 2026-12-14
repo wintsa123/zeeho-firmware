@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::deleteLater、QMessageLogger::debug 的调用。
+// 功能：SetupDisplayView 信号分发器：case0 退出并 deleteLater；case1/2 对当前调节项数值加/减并刷新进度条；case3/4 切换调节项并在标签/进度条范围上刷新（reflashData）；其余情况按源类型(0 Panel/1 CVBS)与类型(亮度/对比度/色相×0x1e/饱和度×1.99/12)调用 DisplayControl 对应设置，保存 SetupControl::saveItemSetting 与 saveVendorData。
 // 名称：FUN_000a5900
 // 地址：0xa5900
 // 组件：libsetupviews.so.1.0.0

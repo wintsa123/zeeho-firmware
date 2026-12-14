@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 this 偏移 0x6c 处的操作。
+// 功能：实现 Reset：清理、释放相关资源或注销对象；调用 webrtc::EventPosix::Reset、pthread_mutex_lock、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Reset
 // 地址：0x42fa0
 // 组件：libwapm.so

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 492 · 未确认 227 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+正文 492 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
 原件路径 `filesystems/spsdk/lib/libprotobuf-lite.so.8.0.0`
 
@@ -16,9 +16,9 @@
 
 Protobuf 消息编解码。以下功能依据静态注释推断。
 
-- [0x1b98c](functions/0x1b98c.c) 直接返回，伪代码中未见其他操作。
-- [0x1b990](functions/0x1b990.c) 读取并返回 this 偏移 0xc 处的字段。
-- [0x1b994](functions/0x1b994.c) 调用 fprintf 向文件流写入格式化内容；调用 fflush 刷新流缓冲区。
+- [0x1ba24](functions/0x1ba24.c) 实现 VersionString\[abi:cxx11\]：处理相关业务逻辑；调用 google::protobuf::internal::VersionString\_abi\_cxx11\_、snprintf、strlen、std::\_\_cxx11::string::\_M\_create、memcpy，使用字符串 "%d.%d.%d"，并访问全局量 LAB\_0001ba9c，根据条件分支处理。
+- [0x1bad8](functions/0x1bad8.c) 实现 operator&lt;&lt;：处理相关业务逻辑；调用 google::protobuf::internal::LogMessage::TEMPNAMEPLACEHOLDERVALUE、std::\_\_cxx11::string::\_M\_append。
+- [0x1baec](functions/0x1baec.c) 实现 operator&lt;&lt;：处理相关业务逻辑；调用 google::protobuf::internal::LogMessage::TEMPNAMEPLACEHOLDERVALUE、strlen、std::\_\_throw\_length\_error、std::\_\_cxx11::string::\_M\_append，使用字符串 "basic\_string::append"，根据条件分支处理。
 
 ## 调用线索
 

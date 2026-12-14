@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __copy_m<AlibabaCloud::OSS::Json::PathArgument_const*>，返回处理结果。
 // 名称：FUN_001ce640
 // 地址：0x1ce640
 // 组件：libalibabacloud-oss-cpp-sdk.so

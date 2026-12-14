@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：libcurl 调试回调：对 SSL/DataIn/DataOut 类型在对应日志级别格式化输出类型名与字节数，其余类型按阈值过滤
 // 名称：CurlDebugCallback
 // 地址：0x329bc8
 // 组件：libaws-cpp-sdk-core.so

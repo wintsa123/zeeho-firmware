@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 grab_header、test_perm 的调用。
+// 功能：sysctl 文件的 read/write 分发：从 inode 取 header 并 grab_header；按 param_5 选择读（4）或写（2）权限掩码，优先用表项 permissions 回调（header 内 +0x3c）计算 mode，否则用 table->mode，再经 test_perm 检查当前进程权限；通过后调用 table->proc_handler（table+0x14），把 param_5、file、缓冲区写入计数指针和大小传入，返回处理结果（成功返回写入/读取字节数），失败返回 -EIO/-EPERM，最后 sysctl_head_finish。
 // 名称：proc_sys_call_handler
 // 地址：0xc04cb0f4
 // 组件：Linux

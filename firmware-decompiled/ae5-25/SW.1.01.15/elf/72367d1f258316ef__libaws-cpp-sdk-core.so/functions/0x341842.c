@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count 的调用。
+// 功能：将 long long nanoseconds duration 的 count 除以 1,000,000，封装为 milliseconds duration 返回。
 // 名称：operator-=
 // 地址：0x341842
 // 组件：libaws-cpp-sdk-core.so

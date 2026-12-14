@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_release、HintPreloadData 的调用。
+// 功能：执行 IPv6 策略路由规则查找：遍历规则表并按规则动作解析路由目的项，失败时释放。
 // 名称：fib6_rule_lookup
 // 地址：0xc06a7a3c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btc_set_gnt_wl_bt_8733b、odm_write_1byte 的调用。
+// 功能：实现 _dpk_one_shot_8733b：处理相关业务逻辑；调用 btc_set_gnt_wl_bt_8733b、odm_write_1byte、odm_write_2byte、odm_read_2byte、printk，使用字符串 "%s%sRTW: [RF] [DPK] one-shot = %x "，并访问全局量 LAB_001096c8，按多分支选择处理路径。
 // 名称：_dpk_one_shot_8733b
 // 地址：0x1095f2
 // 组件：8733bs.ko

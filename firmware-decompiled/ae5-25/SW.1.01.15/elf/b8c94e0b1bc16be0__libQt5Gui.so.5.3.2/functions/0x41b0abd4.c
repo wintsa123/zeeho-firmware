@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFont、detach 的调用。
+// 功能：实现 resolve：解析输入并执行相应处理流程；调用 QFont::resolve、QFont、detach、QFontPrivate::resolve，根据条件分支处理，返回处理结果。
 // 名称：resolve
 // 地址：0x41b0abd4
 // 组件：libQt5Gui.so.5.3.2

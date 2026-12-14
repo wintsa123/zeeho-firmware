@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_M_erase 的调用。
+// 功能：递归销毁子树中的 EventHeaderValue 红黑树节点并归还节点存储。
 // 名称：_M_erase
 // 地址：0x364938
 // 组件：libaws-cpp-sdk-core.so

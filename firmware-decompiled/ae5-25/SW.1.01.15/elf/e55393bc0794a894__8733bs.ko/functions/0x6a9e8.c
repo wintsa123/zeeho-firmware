@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ATOMIC_SET 的调用。
+// 功能：实现 rtw_dev_unload：清理、释放相关资源或注销对象；调用 printk、s、ATOMIC_SET、rtw_ack_tx_done、rtw_intf_stop，使用字符串 "%s%sRTW: ==> %s(%s) "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_dev_unload
 // 地址：0x6a9e8
 // 组件：8733bs.ko

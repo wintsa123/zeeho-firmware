@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 avfilter_add_matrix：设置、写入或发送数据；读写参数对象字段。
 // 名称：avfilter_add_matrix
 // 地址：0x435d8
 // 组件：libavfilter.so.5.2.103

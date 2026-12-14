@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaIsBuiltInTypeFacet、xmlSchemaNewValidCtxt 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00084ec0、FUN_00075cda、FUN_00076430、FUN_0007925c、FUN_00075ccc，使用字符串 "missing baseType"，并访问全局量 LAB_000830c2，按多分支选择处理路径。
 // 名称：FUN_0008307a
 // 地址：0x8307a
 // 组件：libxml2.so.2.7.8

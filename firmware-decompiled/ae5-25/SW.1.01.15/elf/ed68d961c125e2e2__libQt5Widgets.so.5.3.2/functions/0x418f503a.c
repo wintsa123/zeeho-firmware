@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::ensurePolished 的调用。
+// 功能：实现 sizes：处理相关业务逻辑；调用 QSplitter::sizes、QWidget::ensurePolished、FUN_418f6090、FUN_418f609a、FUN_41876a52，包含循环遍历，返回处理结果。
 // 名称：sizes
 // 地址：0x418f503a
 // 组件：libQt5Widgets.so.5.3.2

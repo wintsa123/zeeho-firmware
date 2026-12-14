@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_config_add_ticket_crypto_key。
+// 功能：重置并重写字节块：先调用 FUN_004fc9a0 校验 param_1，再调用 FUN_004fca84 取得缓冲段，最后用 FUN_004f2bb4 写入 param_2，失败返回 -1，成功返回 0。
 // 名称：FUN_004fcef4
 // 地址：0x4fcef4
 // 组件：libaws-cpp-sdk-core.so

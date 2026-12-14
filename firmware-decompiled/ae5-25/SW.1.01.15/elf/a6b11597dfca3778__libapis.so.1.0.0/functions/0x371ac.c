@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiControl::getInstance、QMessageLogger::debug 的调用。
+// 功能：OTAControl::demo_mqtt_recv_thread()：MQTT 接收线程，运行标志非零时循环 aiot_mqtt_recv、检查 wlan0 的 WiFi 状态（非 station 则 stopOTA）、sleep(1)，并在 -0x204 网络关闭且 WiFi 为 station 时累计重连计数，超过 60 次 stopOTA；退出时 deinit mqtt/ota。
 // 名称：demo_mqtt_recv_thread
 // 地址：0x371ac
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：计算 vector<JsonView> 的最大容量：用分配器 max_size 与元素大小上限取较小值，防止扩容长度越界。
 // 名称：_S_max_size
 // 地址：0x3ebeb2
 // 组件：libaws-cpp-sdk-core.so

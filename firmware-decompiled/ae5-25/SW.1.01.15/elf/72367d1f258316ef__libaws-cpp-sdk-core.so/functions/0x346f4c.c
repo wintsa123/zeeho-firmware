@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsNumber、__assert_fail 的调用。
+// 功能：DocumentView::AsInteger() const：断言当前节点 cJSON_IsNumber，返回节点 valueint 字段表示的整数。
 // 名称：AsInteger
 // 地址：0x346f4c
 // 组件：libaws-cpp-sdk-core.so

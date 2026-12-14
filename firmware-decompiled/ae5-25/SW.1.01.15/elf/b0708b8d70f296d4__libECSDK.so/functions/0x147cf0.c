@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday 的调用。
+// 功能：实现 mDNSPlatformRandomSeed：处理相关业务逻辑；调用 gettimeofday，返回处理结果。
 // 名称：mDNSPlatformRandomSeed
 // 地址：0x147cf0
 // 组件：libECSDK.so

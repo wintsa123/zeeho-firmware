@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册 netfilter 日志记录器：校验协议族号，持锁在全局 logger 表中登记；pf=0 时写入全部 13 个协议族的对应槽且任一已占用则失败，pf 非 0 时检查单槽，冲突返回 -EBUSY，越界返回 -EINVAL。
 // 名称：nf_log_register
 // 地址：0xc0649fd4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、ip6_route_add 的调用。
+// 功能：为设备添加默认 IPv6 路由器路由：设置网关、优先级与标志后调用 ip6_route_add。
 // 名称：rt6_add_dflt_router
 // 地址：0xc06a6938
 // 组件：Linux

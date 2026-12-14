@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：实现 detach_helper：清理、释放相关资源或注销对象；调用 QPainterPath::detach_helper、operator_new、FUN_41b931ec、FUN_41b9316c、FUN_41b904d4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：detach_helper
 // 地址：0x41b90586
 // 组件：libQt5Gui.so.5.3.2

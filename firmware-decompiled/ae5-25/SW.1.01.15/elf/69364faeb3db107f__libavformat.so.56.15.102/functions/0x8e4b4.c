@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ffurl_open、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 memset、FUN_00070240、ffurl_open、FUN_0002d894、av_log，使用字符串 "Received too short packet "，并访问全局量 LAB_0008e668，根据条件分支处理。
 // 名称：FUN_0008e4b4
 // 地址：0x8e4b4
 // 组件：libavformat.so.56.15.102

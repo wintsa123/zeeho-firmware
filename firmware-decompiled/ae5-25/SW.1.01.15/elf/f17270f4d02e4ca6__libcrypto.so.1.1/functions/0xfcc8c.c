@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_get_ex_new_index、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_get_ex_new_index、ERR_put_error、CRYPTO_THREAD_write_lock、CRYPTO_THREAD_unlock、ENGINE_get_ex_data，使用字符串 "crypto/engine/eng_dyn.c"，并访问全局量 DAT_001dbd1c，按多分支选择处理路径。
 // 名称：FUN_000fcc8c
 // 地址：0xfcc8c
 // 组件：libcrypto.so.1.1

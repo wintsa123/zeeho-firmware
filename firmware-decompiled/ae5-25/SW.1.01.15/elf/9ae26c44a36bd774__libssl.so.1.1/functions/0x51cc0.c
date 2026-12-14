@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_get0_pubkey、EVP_PKEY_security_bits 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_get0_pubkey、EVP_PKEY_security_bits、FUN_0002efe8、FUN_0002efc0、X509_get_extension_flags，根据条件分支处理，返回处理结果。
 // 名称：FUN_00051cc0
 // 地址：0x51cc0
 // 组件：libssl.so.1.1

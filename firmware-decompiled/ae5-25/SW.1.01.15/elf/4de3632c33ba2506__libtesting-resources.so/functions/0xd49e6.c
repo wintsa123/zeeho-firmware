@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_find_before_node 的调用。
+// 功能：在 unordered_set<string> 中按哈希码与桶索引查找目标键结点：调用 _M_find_before_node 找到前驱后返回其后继结点。
 // 名称：_M_find_node
 // 地址：0xd49e6
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::clear、QString::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_415d163e、FUN_415d7950、QString::clear、FUN_415d7994、QString::append，使用字符串 "Unexpected \'"，并访问全局量 DAT_417864cc，根据条件分支处理。
 // 名称：FUN_415d1d88
 // 地址：0x415d1d88
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 warn_slowpath_null，使用字符串 "net/wireless/chan.c"，并访问全局量 DAT_00035681，返回处理结果。
 // 名称：FUN_0002aa5c
 // 地址：0x2aa5c
 // 组件：cfg80211.ko

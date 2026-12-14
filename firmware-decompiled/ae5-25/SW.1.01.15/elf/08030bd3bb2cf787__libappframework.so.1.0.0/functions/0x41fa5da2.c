@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::show、QWidget::hide 的调用。
+// 功能：执行非动画动作：+0x18 处窗口存在则 show、+0x1c 处窗口存在则 hide，随后调用 AnimationAction::finished 触发结束回调。
 // 名称：start
 // 地址：0x41fa5da2
 // 组件：libappframework.so.1.0.0

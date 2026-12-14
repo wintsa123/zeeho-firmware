@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locks_lock_inode_wait、fuse_setlk 的调用。
+// 功能：FUSE flock 加锁：若内核关闭远程 flock 则退回本地 locks_lock_inode_wait，否则标记 flock 标志并交给 fuse_setlk 发送锁请求。
 // 名称：fuse_file_flock
 // 地址：0xc04e4f50
 // 组件：Linux

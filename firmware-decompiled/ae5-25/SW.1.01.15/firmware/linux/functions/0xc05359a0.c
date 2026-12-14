@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string、__clk_get_name 的调用。
+// 功能：时钟名称转换：输出 struct clk 的名称（%pC 系列）
 // 名称：clock.constprop.0
 // 地址：0xc05359a0
 // 组件：Linux

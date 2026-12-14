@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AmbientLight::slot_setItem3_updata、FirstBaseWidget::SetSelectRow 的调用。
+// 功能：AmbientLight 元调用分派：调用类型0、索引0 时以 5 个参数调用 AmbientLight::slot_setItem3_updata；索引1 时调 FirstBaseWidget::SetSelectRow(this,0)。
 // 名称：FUN_00183430
 // 地址：0x183430
 // 组件：libdashclustoractivity.so

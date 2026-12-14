@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_register_alg、crypto_unregister_alg 的调用。
+// 功能：批量注册步长 0x100 的算法数组，任一项失败时逆序注销此前已注册的全部算法并返回该错误码。
 // 名称：crypto_register_algs
 // 地址：0xc0506558
 // 组件：Linux

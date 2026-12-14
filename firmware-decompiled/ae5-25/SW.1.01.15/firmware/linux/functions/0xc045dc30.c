@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、prepare_reply 的调用。
+// 功能：处理 CGROUPSTATS_CMD_GET：从 netlink 属性取 cgroup fd，用 prepare_reply 构建回复，nla_reserve 预留统计块，cgroupstats_build 填充后 send_reply 发送，最后 fput。
 // 名称：cgroupstats_user_cmd
 // 地址：0xc045dc30
 // 组件：Linux

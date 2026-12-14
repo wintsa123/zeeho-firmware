@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_match_token、empty 的调用。
+// 功能：实现 _M_quantifier：处理相关业务逻辑；调用 _M_match_token、empty、__throw_regex_error、_M_pop、_M_insert_dummy，使用字符串 "Nothing to repeat before a quantifier."，根据条件分支处理，包含循环遍历。
 // 名称：_M_quantifier
 // 地址：0x234f44
 // 组件：libalibabacloud-oss-cpp-sdk.so

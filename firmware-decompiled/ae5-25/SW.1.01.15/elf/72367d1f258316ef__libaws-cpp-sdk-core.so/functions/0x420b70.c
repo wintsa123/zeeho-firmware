@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_find 的调用。
+// 功能：读取签名结果普通属性：在属性哈希表查找名称，找到则输出值字符串指针，否则输出 0。
 // 名称：aws_signing_result_get_property
 // 地址：0x420b70
 // 组件：libaws-cpp-sdk-core.so

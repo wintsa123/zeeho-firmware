@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qgetenv、QLibraryInfo::location 的调用。
+// 功能：实现 fontDir：处理相关业务逻辑；调用 QPlatformFontDatabase::fontDir、qgetenv、FUN_41b55534、FUN_41adc2cc、QLibraryInfo::location，使用字符串 "/fonts"，根据条件分支处理，读写参数对象字段。
 // 名称：fontDir
 // 地址：0x41b54d7c
 // 组件：libQt5Gui.so.5.3.2

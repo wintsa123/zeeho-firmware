@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s_get_active_stream_for_incoming_frame、aws_h2err_failed 的调用。
+// 功能：处理入站 RST_STREAM：按 stream id 用帧类型 3 查找活动流，调用 aws_h2_stream_on_decoder_rst_stream 传递错误码并向上返回 H2 错误
 // 名称：FUN_004365e6
 // 地址：0x4365e6
 // 组件：libaws-cpp-sdk-core.so

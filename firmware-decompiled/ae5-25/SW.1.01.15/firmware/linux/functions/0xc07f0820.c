@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、dev_change_flags 的调用。
+// 功能：自动配置结束后恢复临时设备：持有 rtnl 锁遍历自动配置设备链表，对非最终保留设备用 dev_change_flags 恢复原 flags 并释放节点。
 // 名称：ic_close_devs
 // 地址：0xc07f0820
 // 组件：Linux

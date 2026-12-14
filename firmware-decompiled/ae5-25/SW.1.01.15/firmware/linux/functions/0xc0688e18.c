@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__pskb_pull_tail 的调用。
+// 功能：解码IPv4会话：解析IP头与传输层（TCP/UDP/ICMP）端口/类型到flowi4，供xfrm策略匹配（含分片处理）。
 // 名称：_decode_session4
 // 地址：0xc0688e18
 // 组件：Linux

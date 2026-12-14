@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _nf_unregister_hook 的调用。
+// 功能：批量注销旧式钩子数组：从末项向前逐个调用 _nf_unregister_hook。
 // 名称：_nf_unregister_hooks
 // 地址：0xc0649db0
 // 组件：Linux

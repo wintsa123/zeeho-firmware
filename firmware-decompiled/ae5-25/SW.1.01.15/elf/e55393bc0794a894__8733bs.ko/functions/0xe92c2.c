@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0x80。
+// 功能：实现 phydm_get_psd_result_table：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x62bc，返回处理结果。
 // 名称：phydm_get_psd_result_table
 // 地址：0xe92c2
 // 组件：8733bs.ko

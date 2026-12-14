@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、kmem_cache_alloc 的调用。
+// 功能：执行 FUSE ioctl：分配 FUSE 请求和参数/输出缓冲，按 ioctl 命令与参数编码输入数据，依据 unrestricted 模式选择传参方式，发送后回写结果并释放临时内存。
 // 名称：fuse_do_ioctl
 // 地址：0xc04e41c4
 // 组件：Linux

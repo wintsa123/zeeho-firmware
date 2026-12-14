@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkCopyToMemory 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrMblkCopyToMemory、__stack_chk_fail，操作全局量 DAT_0031d61c、DAT_0031d624，根据条件分支处理，包含循环遍历。
 // 名称：FUN_002553b4
 // 地址：0x2553b4
 // 组件：libGbtsTask.so

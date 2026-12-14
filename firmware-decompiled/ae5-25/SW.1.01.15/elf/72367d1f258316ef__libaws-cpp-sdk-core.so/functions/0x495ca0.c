@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_config_load_system_certs 的调用。
+// 功能：为全局默认配置重新加载系统 CA 证书
 // 名称：FUN_00495ca0
 // 地址：0x495ca0
 // 组件：libaws-cpp-sdk-core.so

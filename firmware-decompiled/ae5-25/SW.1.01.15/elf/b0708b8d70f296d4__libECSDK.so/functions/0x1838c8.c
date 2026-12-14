@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Rb_tree_decrement、_Rb_tree_insert_and_rebalance 的调用。
+// 功能：实现 _M_insert_unique<CarbitECSDK::ECDelayEvent*const&>：设置、写入或发送数据；调用 _M_insert_unique<CarbitECSDK::ECDelayEvent* const&>、_Rb_tree_decrement、operator_new、_Rb_tree_insert_and_rebalance，操作全局量 LAB_0018390c、LAB_00183924，根据条件分支处理，包含循环遍历。
 // 名称：_M_insert_unique<CarbitECSDK::ECDelayEvent*const&>
 // 地址：0x1838c8
 // 组件：libECSDK.so

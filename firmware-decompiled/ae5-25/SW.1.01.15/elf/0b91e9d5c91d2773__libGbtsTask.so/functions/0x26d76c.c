@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CH_DataSendQueued 的调用。
+// 功能：实现 CH_DataTxSignalCallback：执行同步、等待或加解锁操作；调用 CsrPmemAlloc、memset、__stack_chk_fail、CH_DataSendQueued，根据条件分支处理，读写参数对象字段。
 // 名称：CH_DataTxSignalCallback
 // 地址：0x26d76c
 // 组件：libGbtsTask.so

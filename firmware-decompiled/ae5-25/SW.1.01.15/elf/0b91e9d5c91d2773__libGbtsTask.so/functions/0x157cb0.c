@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUtf82Ucs2ByteString、ObexUtilServConnectResponseEx 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrUtf82Ucs2ByteString、ObexUtilServConnectResponseEx、CsrPmemAlloc、CsrSchedMessagePut、CsrPmemFree，使用字符串 "INVALID CSRMAX packet length"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00157cb0
 // 地址：0x157cb0
 // 组件：libGbtsTask.so

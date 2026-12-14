@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioControl::getMicrophoneTest、detach 的调用。
+// 功能：SetupMicrophoneTest::timerOut：定时读取麦克风测试数据，将采样值限幅到 150 并在相邻峰值间做 4 段线性插值、追加 4 个保持值和目标值，补足柱状数量后按高度列表设置各柱固定高度。
 // 名称：timerOut
 // 地址：0x8d220
 // 组件：libsetupviews.so.1.0.0

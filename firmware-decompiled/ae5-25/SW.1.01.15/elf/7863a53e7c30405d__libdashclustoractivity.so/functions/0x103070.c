@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_average_power_consum：平均电耗显示槽；param 为 0 显示 "0.0"，否则换算 param×0.1 并上限 99.9，this+0x11c==1 时除以 0.621，经 vtable+0x420 更新。
 // 名称：slots_average_power_consum
 // 地址：0x103070
 // 组件：libdashclustoractivity.so

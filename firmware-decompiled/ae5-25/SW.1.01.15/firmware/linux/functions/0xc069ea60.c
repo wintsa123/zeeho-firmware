@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、__dev_get_by_index 的调用。
+// 功能：处理 RTM_GETNETCONF 单条请求：解析属性、按 ifindex 找设备，构造并单播回复该设备的 IPv6 devconf 配置。
 // 名称：inet6_netconf_get_devconf
 // 地址：0xc069ea60
 // 组件：Linux

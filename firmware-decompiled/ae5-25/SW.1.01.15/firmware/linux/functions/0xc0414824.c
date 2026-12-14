@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto 的调用。
+// 功能：刷新全部 I-cache：向 CP15 c7 写入 ICIALLU 操作
 // 名称：v7_flush_icache_all
 // 地址：0xc0414824
 // 组件：Linux

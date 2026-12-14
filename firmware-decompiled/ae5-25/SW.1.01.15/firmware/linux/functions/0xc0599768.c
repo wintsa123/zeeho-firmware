@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、blk_stop_queue 的调用。
+// 功能：设备层 block 回调：把 SCSI 设备切到阻塞态并停队列。
 // 名称：device_block
 // 地址：0xc0599768
 // 组件：Linux

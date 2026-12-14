@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 MutableRawRepeatedField：处理相关业务逻辑；调用 google::protobuf::internal::GeneratedMessageReflection::MutableRawRepeatedField、FUN_00083f14、FUN_00084040、LogMessage::LogMessage、options，使用字符串 ""MutableRawRepeatedField""，根据条件分支处理，读写参数对象字段。
 // 名称：MutableRawRepeatedField
 // 地址：0x8410c
 // 组件：libprotobuf.so.8.0.0

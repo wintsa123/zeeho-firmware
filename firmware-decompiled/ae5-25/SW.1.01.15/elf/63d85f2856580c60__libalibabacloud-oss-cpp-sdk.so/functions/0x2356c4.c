@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：实现 __make_move_if_noexcept_iterator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*…：复制、移动或整理数据；调用 __gnu_cxx::__normal_iterator<char const*, std::__cxx11::string > >*> >、__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>*>>、mov…
 // 名称：__make_move_if_noexcept_iterator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>,std::move_iterator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>*>>
 // 地址：0x2356c4
 // 组件：libalibabacloud-oss-cpp-sdk.so

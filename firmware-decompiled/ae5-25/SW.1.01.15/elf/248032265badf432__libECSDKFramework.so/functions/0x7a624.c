@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 writeValue、std::__cxx11::string::_M_mutate 的调用。
+// 功能：Json::FastWriter::write：调用 writeValue 把 Value 序列化到内部缓冲，按设置追加结尾换行，再返回 std::string 副本。
 // 名称：write[abi:cxx11]
 // 地址：0x7a624
 // 组件：libECSDKFramework.so

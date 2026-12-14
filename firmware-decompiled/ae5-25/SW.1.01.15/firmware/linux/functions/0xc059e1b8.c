@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的添加路径（scsi_sysfs_add_host），调用 device_create_file、transport_setup_device、transport_add_device。
+// 功能：为 Scsi_Host 创建 sysfs 属性文件（按主机模板的属性组数组），并依次执行 transport 层 setup/add/configure。
 // 名称：scsi_sysfs_add_host
 // 地址：0xc059e1b8
 // 组件：Linux

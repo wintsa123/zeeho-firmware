@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 4 写入 param_3 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000204c8、malloc、FUN_000687b8、FUN_0008451a、FUN_00020f5e，使用字符串 "EAP-TTLS: empty data in beginning of Phase 2 …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00068e8c
 // 地址：0x68e8c
 // 组件：wpa_supplicant

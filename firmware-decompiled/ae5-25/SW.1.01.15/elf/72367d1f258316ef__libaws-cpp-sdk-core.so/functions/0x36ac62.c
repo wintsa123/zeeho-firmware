@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：使用 ArrayDeleter<JsonView> 的释放路径 delete[] 一个连续 JsonView 数组，先按元素调用析构再释放存储。
 // 名称：DeleteArray<Aws::Utils::Json::JsonView>
 // 地址：0x36ac62
 // 组件：libaws-cpp-sdk-core.so

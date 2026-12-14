@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_read、avformat_new_stream 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004e7cc、avio_read、avformat_new_stream、FUN_0009f228、av_log，使用字符串 "record: %x = %i-%02i-%02i "，并访问全局量 DAT_000b8f04，根据条件分支处理。
 // 名称：FUN_0004eb44
 // 地址：0x4eb44
 // 组件：libavformat.so.56.15.102

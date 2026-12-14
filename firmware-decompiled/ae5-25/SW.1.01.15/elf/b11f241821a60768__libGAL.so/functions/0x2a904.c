@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 gco2D_GetMaximumRectCount：检查条件或比较数据并返回判断结果；操作全局量 DAT_00055548，返回处理结果。
 // 名称：gco2D_GetMaximumRectCount
 // 地址：0x2a904
 // 组件：libGAL.so

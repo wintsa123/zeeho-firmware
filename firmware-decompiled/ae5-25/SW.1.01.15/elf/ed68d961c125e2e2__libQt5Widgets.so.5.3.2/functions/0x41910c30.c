@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isRedoAvailable、QString::insert 的调用。
+// 功能：实现 internalRedo：处理相关业务逻辑；调用 QWidgetLineControl::internalRedo、isRedoAvailable、FUN_41910d7e、FUN_419110d4、QString::insert，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：internalRedo
 // 地址：0x41910c30
 // 组件：libQt5Widgets.so.5.3.2

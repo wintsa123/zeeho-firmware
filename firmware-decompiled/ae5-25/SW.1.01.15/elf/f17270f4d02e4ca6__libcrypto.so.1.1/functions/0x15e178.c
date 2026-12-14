@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、X509_CRL_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OPENSSL_sk_num、X509_CRL_free、X509_CRL_up_ref、OPENSSL_sk_value、X509_CRL_get_issuer，操作全局量 LAB_0015e2c4、LAB_0015e1b2，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0015e178
 // 地址：0x15e178
 // 组件：libcrypto.so.1.1

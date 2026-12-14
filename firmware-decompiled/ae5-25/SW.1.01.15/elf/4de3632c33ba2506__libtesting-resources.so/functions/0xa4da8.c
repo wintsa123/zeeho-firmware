@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、posix::GetEnv 的调用。
+// 功能：从 gtest 环境变量读取 32 位整数开关：解析失败时打印默认值提示并回退默认值。
 // 名称：Int32FromGTestEnv
 // 地址：0xa4da8
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear、std::__cxx11::string::string 的调用。
+// 功能：清空路径段 vector 后调用 AddPathSegments 解析并设置新路径
 // 名称：SetPath
 // 地址：0x323c90
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_array_get_size 的调用。
+// 功能：实现 GetSize：检查条件或比较数据并返回判断结果；调用 PList::Structure::GetSize、plist_get_node_type、plist_array_get_size、plist_dict_get_size，根据条件分支处理，返回处理结果。
 // 名称：GetSize
 // 地址：0x160e0
 // 组件：libplist++-2.0.so.3.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 1 处的操作。
+// 功能：实现 phydm_reset_phy_info_jgr3：清理、释放相关资源或注销对象；包含循环遍历，读写参数对象字段。
 // 名称：phydm_reset_phy_info_jgr3
 // 地址：0xcf08e
 // 组件：8733bs.ko

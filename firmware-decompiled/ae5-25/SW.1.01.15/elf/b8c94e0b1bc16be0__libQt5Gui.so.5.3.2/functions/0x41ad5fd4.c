@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qAddPostRoutine、QListData::append 的调用。
+// 功能：实现 installFactory：处理相关业务逻辑；调用 QAccessible::installFactory、qAddPostRoutine、FUN_41ad545a、QListData::append、FUN_41ad6d36，操作全局量 DAT_41bfa714、LAB_41ad5f98_1，根据条件分支处理，包含循环遍历。
 // 名称：installFactory
 // 地址：0x41ad5fd4
 // 组件：libQt5Gui.so.5.3.2

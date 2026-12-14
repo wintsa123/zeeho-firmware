@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002c9fc、FUN_0002cba0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002c9fc、FUN_0002cba0、FUN_0002f4dc、dbus_type_is_container、dbus_signature_iter_get_current_type，使用字符串 "dbus_signature_iter_recurse"，并访问全局量 DAT_00059358，根据条件分支处理。
 // 名称：FUN_0002cc10
 // 地址：0x2cc10
 // 组件：dbus-daemon

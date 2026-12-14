@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::TestEventRepeater::Release 的调用。
+// 功能：释放 TestEventListeners 默认监听器与默认事件转发器持有的资源。
 // 名称：Release
 // 地址：0xb3c1c
 // 组件：libtesting-resources.so

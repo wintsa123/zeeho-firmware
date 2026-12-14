@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_stats、sprintf 的调用。
+// 功能：sysfs 显示设备网络统计项 netstat：注册状态检查通过后调用 dev_get_stats 获取统计快照，再按属性传入的字段偏移以 %llu 输出对应计数，否则返回 -EINVAL。
 // 名称：netstat_show.constprop.0
 // 地址：0xc063b660
 // 组件：Linux

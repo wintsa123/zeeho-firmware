@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、fsnotify_add_mark_list 的调用。
+// 功能：向 inode 添加 fsnotify mark：标记 mark 为 inode mark（标志位 1），记录目标 inode 并调用 fsnotify_add_mark_list 挂入 inode 的 mark 链表，随后重算 inode 事件掩码并写回
 // 名称：fsnotify_add_inode_mark
 // 地址：0xc04b8f14
 // 组件：Linux

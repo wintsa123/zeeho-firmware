@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prctl、AccWorkQueue::dequeueWork 的调用。
+// 功能：实现 run：解析输入并执行相应处理流程；调用 service_utils::AccWorkQueueThread::run、prctl、AccWorkQueue::dequeueWork、AccThread::yield、sp，使用字符串 "AccWorkQueue"，根据条件分支处理，包含循环遍历。
 // 名称：run
 // 地址：0x121d8
 // 组件：libwork_queue.so.2.0.0

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 41 · 未确认 9 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 41 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10c60 → 0x10cc0 → 0x10d44 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x109dc → 0x10a64 → 0x10aec 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -44,16 +44,16 @@
 | [0x10964](0x10964.c) | `FUN_00010964` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10998](0x10998.c) | `_FINI_0` | ELF 退出清理，0x22084 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x108fc 调用 \_\_cxa\_finalize，再调用 0x10938 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x109d8](0x109d8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x109dc](0x109dc.c) | `UsbDisc_Upgrade_Data` | 功能未能确认；可见对 atapiInitRequest、getODDdrv\_fd 的调用。 | 待确认 | — |
-| [0x10a64](0x10a64.c) | `UsbDisc_Upgrade_Start` | 功能未能确认；可见对 atapiInitRequest、getODDdrv\_fd 的调用。 | 待确认 | — |
-| [0x10aec](0x10aec.c) | `UsbDisc_Upgrade_Status` | 功能未能确认；可见对 atapiInitRequest、getODDdrv\_fd 的调用。 | 待确认 | — |
-| [0x10b6c](0x10b6c.c) | `UsbDisc_Upgrade_CheckSum` | 功能未能确认；可见对 atapiInitRequest、getODDdrv\_fd 的调用。 | 待确认 | — |
-| [0x10bf4](0x10bf4.c) | `UsbDisc_Upgrade_Memory_Init` | 功能未能确认；可见对 atapiInitRequest、getODDdrv\_fd 的调用。 | 待确认 | — |
+| [0x109dc](0x109dc.c) | `UsbDisc_Upgrade_Data` | 实现 UsbDisc\_Upgrade\_Data：处理相关业务逻辑；调用 atapiInitRequest、getODDdrv\_fd、puts、ioctl、printf，使用字符串 "open ODD drv fail."，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10a64](0x10a64.c) | `UsbDisc_Upgrade_Start` | 实现 UsbDisc\_Upgrade\_Start：初始化、分配或创建对象并建立所需关联；调用 atapiInitRequest、printf、getODDdrv\_fd、puts、ioctl，使用字符串 "Size= 0x %lx "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10aec](0x10aec.c) | `UsbDisc_Upgrade_Status` | 实现 UsbDisc\_Upgrade\_Status：处理相关业务逻辑；调用 atapiInitRequest、getODDdrv\_fd、puts、ioctl，使用字符串 "open ODD drv fail."，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10b6c](0x10b6c.c) | `UsbDisc_Upgrade_CheckSum` | 实现 UsbDisc\_Upgrade\_CheckSum：检查条件或比较数据并返回判断结果；调用 atapiInitRequest、printf、getODDdrv\_fd、puts、ioctl，使用字符串 "Sectors= 0x %lx "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10bf4](0x10bf4.c) | `UsbDisc_Upgrade_Memory_Init` | 实现 UsbDisc\_Upgrade\_Memory\_Init：初始化、分配或创建对象并建立所需关联；调用 atapiInitRequest、getODDdrv\_fd、puts、ioctl、printf，使用字符串 "open ODD drv fail."，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x10c60](0x10c60.c) | `open_seek` | 打开 seek。 | 已注释 | — |
 | [0x10cc0](0x10cc0.c) | `checkCARDPort` | 检查 CARDPort。 | 已注释 | — |
 | [0x10d44](0x10d44.c) | `checkUSBPort` | 检查 USBPort。 | 已注释 | — |
-| [0x10de0](0x10de0.c) | `UsbDisc_fsize` | 功能未能确认；可见对 fseek、ftell 的调用。 | 待确认 | — |
-| [0x10e38](0x10e38.c) | `UsbDisc_get_FileSize` | 功能未能确认。 | 待确认 | — |
-| [0x10e4c](0x10e4c.c) | `UsbDisc_Get_Percent` | 功能未能确认。 | 待确认 | — |
-| [0x10e60](0x10e60.c) | `UsbDisc_Upgrade` | 功能未能确认；可见对 checkUSBPort、checkCARDPort 的调用。 | 待确认 | — |
+| [0x10de0](0x10de0.c) | `UsbDisc_fsize` | 实现 UsbDisc\_fsize：处理相关业务逻辑；调用 fseek、ftell、printf，使用字符串 "%s ,fseek failed "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10e38](0x10e38.c) | `UsbDisc_get_FileSize` | 实现 UsbDisc\_get\_FileSize：检查条件或比较数据并返回判断结果；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10e4c](0x10e4c.c) | `UsbDisc_Get_Percent` | 实现 UsbDisc\_Get\_Percent：查询、读取或获取所需数据；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10e60](0x10e60.c) | `UsbDisc_Upgrade` | 实现 UsbDisc\_Upgrade：处理相关业务逻辑；调用 malloc、puts、checkUSBPort、checkCARDPort、printf，使用字符串 "malloc failed"，并访问全局量 DAT\_0001107c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11074](0x11074.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

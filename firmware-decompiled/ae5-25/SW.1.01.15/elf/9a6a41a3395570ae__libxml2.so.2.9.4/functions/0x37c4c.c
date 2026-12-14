@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlStrndup 的调用。
+// 功能：实现 xmlSplitQName：复制、移动或整理数据；调用 xmlStrdup、xmlStrndup、memcpy、xmlErrMemory、xmlStringCurrentChar，使用字符串 "Name %s is not XML Namespace compliant "，并访问全局量 LAB_00037cba，根据条件分支处理。
 // 名称：xmlSplitQName
 // 地址：0x37c4c
 // 组件：libxml2.so.2.9.4

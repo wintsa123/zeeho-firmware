@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_new_inode、current_time 的调用。
+// 功能：为 configfs 条目创建 inode 和 dentry：dentry 已有 inode 时返回 -EEXIST；configfs_new_inode 创建后按传入回调初始化，目录/符号链接走 d_instantiate，其余类型走 d_add。
 // 名称：configfs_create
 // 地址：0xc04cf4bc
 // 组件：Linux

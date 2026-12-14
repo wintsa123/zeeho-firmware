@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kfree 的调用。
+// 功能：EAP 函数清理：打印清理日志，kfree 函数实例偏移 4 的缓冲区并置空。
 // 名称：eap_function_cleanup
 // 地址：0xc05da784
 // 组件：Linux

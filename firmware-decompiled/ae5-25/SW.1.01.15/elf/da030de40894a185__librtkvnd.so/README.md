@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 525 · 未确认 195 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
+正文 525 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
 
 原件路径 `filesystems/spsdk/lib/BW2231/librtkvnd.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · getmacaddr、get\_heartbeat\_from\_hardware、userial\_vendor\_ioctl。以下功能依据静态注释推断。
+共享库 · Skt\_Read、Skt\_Read\_noblock、Skt\_Send。以下功能依据静态注释推断。
 
-- [0x18314](functions/0x18314.c) 直接返回常量 0xffffffff。
-- [0x18698](functions/0x18698.c) 读取 heartbeat\_from\_hardware。
-- [0x1a324](functions/0x1a324.c) 直接返回，伪代码中未见其他操作。
+- [0x16878](functions/0x16878.c) 实现 Skt\_Read：查询、读取或获取所需数据；调用 poll、\_\_errno\_location、strerror、bw\_debug、s，使用字符串 "%s(): poll() failed: return %d errno %d (%s)"，并访问全局量 LAB\_0001695a，根据条件分支处理。
+- [0x1699c](functions/0x1699c.c) 实现 Skt\_Read\_noblock：查询、读取或获取所需数据；调用 bw\_debug、poll、recv，使用字符串 "UIPC\_Read\_noblock closed"，根据条件分支处理，返回处理结果。
+- [0x16a14](functions/0x16a14.c) 实现 Skt\_Send：设置、写入或发送数据；调用 write、\_\_errno\_location、strerror、bw\_debug，使用字符串 "failed to write (%s)"，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 

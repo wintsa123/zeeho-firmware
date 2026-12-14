@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的探测路径（usb_probe_interface），调用 usb_device_is_owned、dev_err、usb_match_dynamic_id。
+// 功能：接口 probe 处理：检查设备/接口授权与 ID 匹配，自动恢复设备，设置 PM 与 LPM 状态，按需选择 altsetting，调用驱动 probe 并在失败时回滚。
 // 名称：usb_probe_interface
 // 地址：0xc05c4604
 // 组件：Linux

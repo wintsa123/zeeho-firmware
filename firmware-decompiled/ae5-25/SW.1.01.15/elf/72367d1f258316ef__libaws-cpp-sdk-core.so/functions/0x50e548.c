@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_md5、EVP_sha1 的调用。
+// 功能：把摘要算法编号映射到 OpenSSL EVP_MD：1→EVP_md5、2→EVP_sha1、3→EVP_sha224、4→EVP_sha256、5→EVP_sha384、6→EVP_sha512、7→EVP_md5_sha1，其他返回空。
 // 名称：FUN_0050e548
 // 地址：0x50e548
 // 组件：libaws-cpp-sdk-core.so

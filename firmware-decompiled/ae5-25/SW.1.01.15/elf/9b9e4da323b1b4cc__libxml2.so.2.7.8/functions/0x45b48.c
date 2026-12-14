@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlDictOwns 的调用。
+// 功能：实现 xmlDOMWrapCloneNode：复制、移动或整理数据；调用 FUN_00040268、memset、xmlStrdup、xmlDictOwns、xmlDictLookup，使用字符串 "xmlDOMWrapCloneNode(): allocating a node"，并访问全局量 LAB_00045b8a，按多分支选择处理路径。
 // 名称：xmlDOMWrapCloneNode
 // 地址：0x45b48
 // 组件：libxml2.so.2.7.8

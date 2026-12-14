@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：尝试获取 runtime PM 使用计数：设备未禁用、处于 active 且 usage_count 非零时原子递增并返回 1，禁用时返回 -EINVAL。
 // 名称：pm_runtime_get_if_in_use
 // 地址：0xc058a1a8
 // 组件：Linux

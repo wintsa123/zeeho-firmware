@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockFace、loadGlyph 的调用。
+// 功能：实现 boundingBox：处理相关业务逻辑；调用 QFontEngineFT::boundingBox、FUN_0001ea56、lockFace、loadGlyph、Glyph::~Glyph，操作全局量 LAB_0001d6bc，根据条件分支处理，读写参数对象字段。
 // 名称：boundingBox
 // 地址：0x1d5e0
 // 组件：libqoffscreen.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的设置路径（usb_driver_set_configuration），调用 kmem_cache_alloc、usb_get_dev、queue_work_on。
+// 功能：为驱动异步切换设备配置：分配 usb_driver_set_config 工作项并加入全局链表，调度 driver_set_config_work 在设备锁下执行 usb_set_configuration。
 // 名称：usb_driver_set_configuration
 // 地址：0xc05c28dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetResult、Aws::Utils::Json::JsonValue::JsonValue 的调用。
+// 功能：JSON 响应解析：从 HTTP 响应流读取并解析 JsonValue，成功时装入 AmazonWebServiceResult，失败时构造解析错误结果。
 // 名称：FUN_0039b932
 // 地址：0x39b932
 // 组件：libaws-cpp-sdk-core.so

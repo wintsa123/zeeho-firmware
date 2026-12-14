@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_dict_get、strdup 的调用。
+// 功能：实现 travmeta：处理相关业务逻辑；调用 playback::FFmpegMetaData::travmeta、av_dict_get、strdup，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：travmeta
 // 地址：0x13fb0
 // 组件：libplaybackfunction.so

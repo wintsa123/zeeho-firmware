@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、strlen 的调用。
+// 功能：查找 /proc/pid/ns 下的命名空间项：get_pid_task 获取 task，遍历 ns_entries 数组，将 dentry 名长度与 strcmp 式 strlen+memcmp 比较，命中后调用 proc_ns_instantiate；未命中返回 -ENOENT，最后释放 task。
 // 名称：proc_ns_dir_lookup
 // 地址：0xc04c9f84
 // 组件：Linux

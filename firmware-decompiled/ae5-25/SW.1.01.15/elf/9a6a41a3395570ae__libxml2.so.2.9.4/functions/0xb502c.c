@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRelaxNGInitTypes、xmlReadMemory 的调用。
+// 功能：实现 xmlRelaxNGParse：解析输入并执行相应处理流程；调用 xmlRelaxNGInitTypes、FUN_000abf44、xmlReadMemory、xmlStrdup、xmlReadFile，使用字符串 "xmlRelaxNGParse: nothing to parse "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlRelaxNGParse
 // 地址：0xb502c
 // 组件：libxml2.so.2.9.4

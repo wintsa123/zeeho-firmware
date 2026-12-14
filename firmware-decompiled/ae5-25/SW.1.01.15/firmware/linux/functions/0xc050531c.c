@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、crypto_init_cipher_ops 的调用。
+// 功能：__crypto_alloc_tfm：按算法大小与对齐要求分配 TFM，调用算法 frontend 的 create 或内置 crypto_init_cipher_ops/compress_ops 初始化，设置 crt_alg，并调用 alg->cra_init 等可选初始化，失败时记录 CRYPTO_ALG_DEAD 标志（当返回 -EAGAIN）、清理并返回错误。
 // 名称：__crypto_alloc_tfm
 // 地址：0xc050531c
 // 组件：Linux

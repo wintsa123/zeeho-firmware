@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_freep、av_buffer_pool_uninit 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_freep、av_buffer_pool_uninit、FUN_0013a4e4、memset，操作全局量 DAT_0002afb0、DAT_00030708，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00111744
 // 地址：0x111744
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::GTestMutexLock::GTestMutexLock、internal::UnitTestImpl::current_test_suite 的调用。
+// 功能：返回当前测试套件（current_test_case 兼容接口，加锁后委托 UnitTestImpl）。
 // 名称：current_test_case
 // 地址：0xb44c8
 // 组件：libtesting-resources.so

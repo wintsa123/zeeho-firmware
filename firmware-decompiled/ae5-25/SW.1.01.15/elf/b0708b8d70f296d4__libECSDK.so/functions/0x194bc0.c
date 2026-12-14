@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0019edfc、strlen、FUN_0019b3d8，使用字符串 "application/octet-stream"，并访问全局量 DAT_003624ec，按多分支选择处理路径。
 // 名称：FUN_00194bc0
 // 地址：0x194bc0
 // 组件：libECSDK.so

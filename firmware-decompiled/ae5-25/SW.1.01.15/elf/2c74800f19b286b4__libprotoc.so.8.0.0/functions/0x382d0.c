@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、memcmp 的调用。
+// 功能：实现 RegisterGenerator：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::compiler::CommandLineInterface::RegisterGenerator、std::__cxx11::string::_M_assign、memcmp、std::tuple<std::__cxx11::string_const&>,std::tuple<>>、operator_delete，操作全局量 LAB_0003838a、DAT_00071158，根据条件分…
 // 名称：RegisterGenerator
 // 地址：0x382d0
 // 组件：libprotoc.so.8.0.0

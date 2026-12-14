@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_open、__errno_location 的调用。
+// 功能：实现 sys_open：初始化、分配或创建对象并建立所需关联；调用 is_open、__errno_location、fflush，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：sys_open
 // 地址：0x41cb4cd8
 // 组件：libstdc++.so.6.0.28

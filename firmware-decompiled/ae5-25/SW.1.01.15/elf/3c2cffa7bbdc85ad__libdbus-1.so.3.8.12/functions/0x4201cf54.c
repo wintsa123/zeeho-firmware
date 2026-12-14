@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 dbus_connection_set_max_message_unix_fds：输出日志或调试信息；调用 FUN_4202c04c、FUN_42029b3c、FUN_4202a4bc、FUN_42019184，使用字符串 "dbus_connection_set_max_message_unix_fds"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_connection_set_max_message_unix_fds
 // 地址：0x4201cf54
 // 组件：libdbus-1.so.3.8.12

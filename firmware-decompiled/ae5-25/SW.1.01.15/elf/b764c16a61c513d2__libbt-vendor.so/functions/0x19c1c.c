@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_settime 的调用。
+// 功能：实现 h5_stop_data_retrans_timer：清理、释放相关资源或注销对象；调用 timer_settime，操作全局量 DAT_0003d2d0，返回处理结果。
 // 名称：h5_stop_data_retrans_timer
 // 地址：0x19c1c
 // 组件：libbt-vendor.so

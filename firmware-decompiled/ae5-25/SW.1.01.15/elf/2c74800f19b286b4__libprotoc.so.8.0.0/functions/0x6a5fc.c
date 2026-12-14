@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::MessageLite::SerializeToString、memcmp 的调用。
+// 功能：实现 PrintEnumValueDescriptor：输出日志或调试信息；调用 block、google::protobuf::compiler::python::Generator::PrintEnumValueDescriptor、google::protobuf::MessageLite::SerializeToString、std::__cxx11::string::_M_construct<char_const*>、std::tuple<std::__cxx11::string&&>,std::t…
 // 名称：PrintEnumValueDescriptor
 // 地址：0x6a5fc
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_inode_pseudo、get_next_ino 的调用。
+// 功能：分配 socket 专用 inode：new_inode_pseudo、取递增 inode 号、设置 S_IFSOCK 模式与 f_op，继承当前 fsuid/fsgid 并累加 sock_inuse 计数。
 // 名称：sock_alloc
 // 地址：0xc06165f8
 // 组件：Linux

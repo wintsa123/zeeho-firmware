@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorRoundDoubleMultiplyHighHalf 的调用。
+// 功能：实现 WebRtcNsx_NoiseEstimationNeon：处理相关业务逻辑；调用 undefined1、SUB168、VectorRoundDoubleMultiplyHighHalf、SatQ、VectorMultiply，操作全局量 LAB_0006edc0，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcNsx_NoiseEstimationNeon
 // 地址：0x6e8b0
 // 组件：gocsdk

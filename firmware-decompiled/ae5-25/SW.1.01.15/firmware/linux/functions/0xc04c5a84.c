@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_killable、ptrace_may_access 的调用。
+// 功能：proc_pid_syscall：输出 /proc/pid/syscall；mutex_lock_killable 后 ptrace_may_access(task,10) 权限检查，task_current_syscall 获取当前系统调用号与 6 个参数，已被跟踪时 seq_printf 输出 "%ld 0x%lx..." 全 9 项、未跟踪只输出 3 项，运行中打印 running。
 // 名称：proc_pid_syscall
 // 地址：0xc04c5a84
 // 组件：Linux

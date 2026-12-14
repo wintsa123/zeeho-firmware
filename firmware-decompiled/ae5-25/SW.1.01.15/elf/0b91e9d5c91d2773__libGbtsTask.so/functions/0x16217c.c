@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 ObexUtilGetInstIdentifierFromCmUpstreamMessage：输出日志或调试信息；调用 __stack_chk_fail，操作全局量 PTR_LAB_0015a458_1_00465710、LAB_001621b4，根据条件分支处理，读写参数对象字段。
 // 名称：ObexUtilGetInstIdentifierFromCmUpstreamMessage
 // 地址：0x16217c
 // 组件：libGbtsTask.so

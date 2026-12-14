@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：获取 HTTP/2 流已发送的 RST_STREAM 错误码：存在专属虚表槽时转调，否则记录日志并返回错误 0x26
 // 名称：aws_http2_stream_get_sent_reset_error_code
 // 地址：0x450954
 // 组件：libaws-cpp-sdk-core.so

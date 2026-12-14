@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrCmnListSearch、ap_is_log_enable、get_log_level、__android_log_print、fsm_32bit_run，使用字符串 "%s conn:%p timerId:%d btConnId:0x%x gattId:0x…"，并访问全局量 LAB_002db350，根据条件分支处理。
 // 名称：FUN_002db328
 // 地址：0x2db328
 // 组件：libGbtsTask.so

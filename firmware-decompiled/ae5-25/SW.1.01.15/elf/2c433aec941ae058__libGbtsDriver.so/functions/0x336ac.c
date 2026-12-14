@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAbcspReqPumpTxMsgs 的调用。
+// 功能：实现 CsrAbcspBcspTimedEvent：处理相关业务逻辑；调用 CsrAbcspReqPumpTxMsgs、FUN_00032884，根据条件分支处理。
 // 名称：CsrAbcspBcspTimedEvent
 // 地址：0x336ac
 // 组件：libGbtsDriver.so

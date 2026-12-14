@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：在发送完成路径克隆 skb，把时间戳写入错误扩展后通过 sock_queue_err_skb 上报，并释放原 skb 与 socket 引用。
 // 名称：skb_complete_tx_timestamp
 // 地址：0xc061d4cc
 // 组件：Linux

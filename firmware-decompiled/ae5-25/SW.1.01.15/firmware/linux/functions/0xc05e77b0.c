@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的创建路径（input_ff_create），调用 dev_err、__kmalloc、__mutex_init。
+// 功能：创建力反馈设备：按 max_effects 分配并初始化 ff 结构、互斥锁和效果位图，失败时打印错误并释放。
 // 名称：input_ff_create
 // 地址：0xc05e77b0
 // 组件：Linux

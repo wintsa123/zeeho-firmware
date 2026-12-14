@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：按谓词从左侧裁剪字节游标：从头部向后跳过所有满足谓词的字符，输出剩余游标副本。
 // 名称：aws_byte_cursor_left_trim_pred
 // 地址：0x55da2c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、set_freezable 的调用。
+// 功能：YAFFS 后台线程主循环：设为可冻结，周期性 yaffs_update_dirty_dirs 刷新脏目录、按 yaffs_bg_gc_urgency 调用 yaffs_bg_gc 回收块，响应冻结与停止请求并用定时器加 schedule 休眠。
 // 名称：yaffs_bg_thread_fn
 // 地址：0xc04ef9d8
 // 组件：Linux

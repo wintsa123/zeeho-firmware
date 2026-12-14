@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、aws_ref_count_init 的调用。
+// 功能：解析整个 profile 文本：初始化集合、按行切分并逐行调用分派器，异常时清理并返回空；入参 param_1、param_2、param_3、param_4，返回处理结果。
 // 名称：FUN_0054ba78
 // 地址：0x54ba78
 // 组件：libaws-cpp-sdk-core.so

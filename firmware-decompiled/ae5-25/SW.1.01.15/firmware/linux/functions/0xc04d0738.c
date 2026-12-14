@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockref_get、down_write 的调用。
+// 功能：分离 config_group 的全部子组：遍历子组链表递归 configfs_detach_group，删除对应 dirent 并 dput。
 // 名称：detach_groups
 // 地址：0xc04d0738
 // 组件：Linux

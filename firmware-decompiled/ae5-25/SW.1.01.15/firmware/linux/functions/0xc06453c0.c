@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x100 写入 param_1 偏移 0x1c 处的操作。
+// 功能：注销 ematch 匹配器：从全局链表中摘除 ops->list 节点，并把链表指针置为 LIST_POISON1/LIST_POISON2（0x100/0x200）。
 // 名称：tcf_em_unregister
 // 地址：0xc06453c0
 // 组件：Linux

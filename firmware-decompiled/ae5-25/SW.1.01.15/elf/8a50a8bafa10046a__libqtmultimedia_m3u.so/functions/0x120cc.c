@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl::QUrl、QMediaContent::QMediaContent 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QUrl::QUrl、QMediaContent::QMediaContent、QUrl::toLocalFile、operator_new、QFile::QFile，操作全局量 PTR_FUN_00011c40_1_00022df8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000120cc
 // 地址：0x120cc
 // 组件：libqtmultimedia_m3u.so

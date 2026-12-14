@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mapFromScene 的调用。
+// 功能：实现 mapFromScene：处理相关业务逻辑；调用 QGraphicsView::mapFromScene、FUN_41873b42、FUN_418a7f48、FUN_418a841c，操作全局量 LAB_4197a0b6，根据条件分支处理，包含循环遍历。
 // 名称：mapFromScene
 // 地址：0x4197a018
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、gpiod_get_value_cansleep 的调用。
+// 功能：line event ioctl 处理：仅支持 GPIO 获取 lineevent 配置命令（0xC040B408）；清零 64 字节结构后调用 gpiod_get_value_cansleep 读当前电平填入首字节，再 arm_copy_to_user 回写用户缓冲区；读取失败返回 -EINVAL，拷贝失败返回 -EFAULT，未知命令返回 -EINVAL。
 // 名称：lineevent_ioctl
 // 地址：0xc05468c4
 // 组件：Linux

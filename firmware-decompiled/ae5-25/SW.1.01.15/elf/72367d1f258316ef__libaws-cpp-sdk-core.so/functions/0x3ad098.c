@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 AES KeyWrap 密码实现的块大小字节数。
 // 名称：GetBlockSizeBytes
 // 地址：0x3ad098
 // 组件：libaws-cpp-sdk-core.so

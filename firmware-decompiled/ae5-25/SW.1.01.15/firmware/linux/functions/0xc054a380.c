@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：实现帧缓冲的 mmap：由 file->private_data 取 fb_info 并校验 fbops 存在；加 fb_info->lock（+0x18）后若 fbops->fb_mmap（+0x48）存在则调用它并返回；否则校验映射大小与 smem_len（超限返回 -EINVAL），按需扣除偏移，设置 vma 保护为 uncached（vm_get_page_prot & ~0x3c | 4）后调用 vm_iomap_memory 映射 smem 物理区域。
 // 名称：fb_mmap
 // 地址：0xc054a380
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 emplace<std::pair<std::__cxx11::string,std::__cxx11::string>>：处理相关业务逻辑；调用 emplace<std::pair<std::__cxx11::string, std::__cxx11::string > >、_M_emplace_unique<std::pair<std::__cxx11::string,std::__cxx11::string>>。
 // 名称：emplace<std::pair<std::__cxx11::string,std::__cxx11::string>>
 // 地址：0x2bc704
 // 组件：libaws-cpp-sdk-s3.so

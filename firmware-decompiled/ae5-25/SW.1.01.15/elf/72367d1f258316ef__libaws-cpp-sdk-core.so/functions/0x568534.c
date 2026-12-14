@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsArray、cJSON_IsInvalid 的调用。
+// 功能：向 JSON 数组追加元素：确认目标为数组且待添加节点不是无效类型否则上报错误0x22，调用 cJSON_AddItemToArray 挂载并返回0。
 // 名称：aws_json_value_add_array_element
 // 地址：0x568534
 // 组件：libaws-cpp-sdk-core.so

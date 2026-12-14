@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、CARRY4 的调用。
+// 功能：socket 写完成回调：调用应用回调、更新写统计并处理错误
 // 名称：FUN_0046bd10
 // 地址：0x46bd10
 // 组件：libaws-cpp-sdk-core.so

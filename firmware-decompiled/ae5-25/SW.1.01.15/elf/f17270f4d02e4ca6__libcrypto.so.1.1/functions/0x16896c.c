@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、OPENSSL_sk_new_reserve 的调用。
+// 功能：实现 v2i_GENERAL_NAMES：处理相关业务逻辑；调用 OPENSSL_sk_num、OPENSSL_sk_new_reserve、ERR_put_error、OPENSSL_sk_free、OPENSSL_sk_value，使用字符串 "crypto/x509v3/v3_alt.c"，根据条件分支处理，包含循环遍历。
 // 名称：v2i_GENERAL_NAMES
 // 地址：0x16896c
 // 组件：libcrypto.so.1.1

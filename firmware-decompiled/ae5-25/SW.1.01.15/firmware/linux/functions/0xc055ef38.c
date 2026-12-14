@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 con_do_clear_unimap、con_insert_unipair 的调用。
+// 功能：恢复控制台默认 Unicode 映射：清空旧表，按默认字体翻译表重新插入映射并构建反查表。
 // 名称：con_set_default_unimap
 // 地址：0xc055ef38
 // 组件：Linux

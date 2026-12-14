@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getBtPhoneState、QMessageLogger::debug 的调用。
+// 功能：CallInfo::PhoneHistoryDown：保存的地址指针 this+0xac 非空且蓝牙电话状态 >1 时，日志打印本地连接地址 HEX 并调用 Api_BtPhone::app_btphone_historydown 下发通话记录下载请求。
 // 名称：PhoneHistoryDown
 // 地址：0x124494
 // 组件：libdashclustoractivity.so

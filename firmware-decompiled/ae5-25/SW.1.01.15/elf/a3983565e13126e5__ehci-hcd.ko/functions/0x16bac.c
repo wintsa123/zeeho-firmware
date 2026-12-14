@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_pool_free 的调用。
+// 功能：实现 Ehci_unInit_var：清理、释放相关资源或注销对象；调用 dma_pool_free、FUN_000131f0，读写参数对象字段。
 // 名称：Ehci_unInit_var
 // 地址：0x16bac
 // 组件：ehci-hcd.ko

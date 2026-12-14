@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 TCON_GET_PWM_Duty：查询、读取或获取所需数据；调用 BpPlatformControl::TCON_GET_PWM_Duty、android::Parcel::Parcel、__android_log_print、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "[%s:%d] Warning!! Invalid input parameter t…
 // 名称：TCON_GET_PWM_Duty
 // 地址：0x1eb10
 // 组件：libpfc_service.so

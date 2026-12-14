@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_bprint_init、av_bprintf 的调用。
+// 功能：实现 av_log_format_line：转换、编码或序列化数据；调用 av_bprint_init、av_bprintf、av_vbprintf、snprintf、av_bprint_finalize，使用字符串 "[%s @ %p]"，并访问全局量 DAT_000693f0，按多分支选择处理路径。
 // 名称：av_log_format_line
 // 地址：0x22fc8
 // 组件：libavutil.so.54.15.100

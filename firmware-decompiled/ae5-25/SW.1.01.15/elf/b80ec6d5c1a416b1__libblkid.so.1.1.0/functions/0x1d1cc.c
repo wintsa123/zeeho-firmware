@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 blkid_dev_has_tag：检查条件或比较数据并返回判断结果；调用 FUN_0001d1a0、strcmp，根据条件分支处理，返回处理结果。
 // 名称：blkid_dev_has_tag
 // 地址：0x1d1cc
 // 组件：libblkid.so.1.1.0

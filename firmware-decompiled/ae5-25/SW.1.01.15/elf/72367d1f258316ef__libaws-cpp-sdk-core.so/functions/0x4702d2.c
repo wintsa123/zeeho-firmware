@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_eq 的调用。
+// 功能：把 PEM 类型字符串转换为内部 PEM 类型枚举
 // 名称：s_map_type_cur_to_type
 // 地址：0x4702d2
 // 组件：libaws-cpp-sdk-core.so

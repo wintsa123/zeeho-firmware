@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_copy_to_bd_addr、CsrBtCmSmLeSecurityReq_struct 的调用。
+// 功能：实现 CsrBtScLeSecurityReqHandler：处理相关业务逻辑；调用 tbdaddr_copy_to_bd_addr、CsrBtCmSmLeSecurityReq_struct、CsrBtCmPutMessageDownstream、CsrBtScDbRead、CsrPmemAlloc，操作全局量 LAB_00187a92、LAB_00187b18，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScLeSecurityReqHandler
 // 地址：0x187a74
 // 组件：libGbtsTask.so

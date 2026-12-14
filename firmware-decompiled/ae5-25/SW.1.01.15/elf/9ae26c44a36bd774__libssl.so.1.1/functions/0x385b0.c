@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、X509_get0_pubkey 的调用。
+// 功能：实现 SSL_use_certificate：处理相关业务逻辑；调用 ERR_put_error、FUN_00051cc0、X509_get0_pubkey、FUN_0002f074、EVP_PKEY_get0_EC_KEY，使用字符串 "ssl/ssl_rsa.c"，并访问全局量 LAB_00037fec，根据条件分支处理。
 // 名称：SSL_use_certificate
 // 地址：0x385b0
 // 组件：libssl.so.1.1

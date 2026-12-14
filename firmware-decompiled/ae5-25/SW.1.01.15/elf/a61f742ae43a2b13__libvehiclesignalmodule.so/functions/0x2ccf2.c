@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromUtf8_helper 的调用。
+// 功能：把 UTF-8 C 字符串转成 QString 后写入 QDebug 输出流并追加分隔空格。
 // 名称：operator<<
 // 地址：0x2ccf2
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、d、FUN_002c2c7c、memcpy、FUN_00102ca4，使用字符串 "Packet is too short "，并访问全局量 LAB_0010322a，按多分支选择处理路径。
 // 名称：FUN_00102f7c
 // 地址：0x102f7c
 // 组件：libavcodec.so.56.13.100

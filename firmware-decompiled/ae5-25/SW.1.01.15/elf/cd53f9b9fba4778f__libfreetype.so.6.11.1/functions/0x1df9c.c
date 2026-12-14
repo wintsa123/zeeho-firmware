@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Bitmap_New、FT_Bitmap_Convert 的调用。
+// 功能：实现 FT_Bitmap_Embolden：处理相关业务逻辑；调用 FT_Bitmap_New、FT_Bitmap_Convert、FT_Bitmap_Done、memset、ft_mem_qrealloc，操作全局量 LAB_0001e20e，按多分支选择处理路径，包含循环遍历。
 // 名称：FT_Bitmap_Embolden
 // 地址：0x1df9c
 // 组件：libfreetype.so.6.11.1

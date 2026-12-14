@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NCONF_get_string、ERR_put_error 的调用。
+// 功能：实现 TS_CONF_get_tsa_section：查询、读取或获取所需数据；调用 NCONF_get_string、ERR_put_error、ERR_add_error_data，使用字符串 "tsa"，并访问全局量 DAT_001ac050，根据条件分支处理。
 // 名称：TS_CONF_get_tsa_section
 // 地址：0x151654
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memzero_explicit、sha_transform 的调用。
+// 功能：SHA-1 通用块处理：对每个 64 字节输入块调用 sha_transform 更新摘要状态，结束时清零栈上临时块。
 // 名称：sha1_generic_block_fn
 // 地址：0xc050a2dc
 // 组件：Linux

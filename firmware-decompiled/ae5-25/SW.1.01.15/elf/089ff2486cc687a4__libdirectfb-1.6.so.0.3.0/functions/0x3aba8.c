@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_PushIdentity、IGraphicsState_Real::SetDrawingFlags 的调用。
+// 功能：实现 CoreGraphicsStateDispatch__Dispatch：解析输入并执行相应处理流程；调用 DirectFB::CoreGraphicsStateDispatch__Dispatch、Core_PushIdentity、IGraphicsState_Real::SetDrawingFlags、IGraphicsState_Real::SetBlittingFlags、IGraphicsState_Real::SetClip，使用字符串 "%s: Looking up surface by …
 // 名称：CoreGraphicsStateDispatch__Dispatch
 // 地址：0x3aba8
 // 组件：libdirectfb-1.6.so.0.3.0

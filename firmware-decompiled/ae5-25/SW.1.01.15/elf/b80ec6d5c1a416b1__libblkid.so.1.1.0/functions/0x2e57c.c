@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、dcgettext 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、FUN_0002e570、dcgettext、warnx，使用字符串 "%4ld-%.2d-%.2d"，并访问全局量 LAB_0002e626，根据条件分支处理。
 // 名称：FUN_0002e57c
 // 地址：0x2e57c
 // 组件：libblkid.so.1.1.0

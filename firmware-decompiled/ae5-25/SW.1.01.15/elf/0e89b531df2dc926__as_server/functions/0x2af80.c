@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00020af8、FUN_000386cc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020af8、FUN_000386cc、FUN_000386ec，使用字符串 "src/ServerVolumeProperty.cpp"，返回处理结果。
 // 名称：FUN_0002af80
 // 地址：0x2af80
 // 组件：as_server

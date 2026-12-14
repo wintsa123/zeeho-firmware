@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：自动熄屏选项：参数1..3 时启用并保存值，否则关闭复选框状态。
 // 名称：auto_power_off
 // 地址：0x73fdc
 // 组件：libcfeasyconnect.so

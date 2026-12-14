@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_pwm_get_duty、hal_pwm_set_duty 的调用。
+// 功能：背光渐变工作：读取当前 PWM 值并向目标占空比逐级步进调整，每级延时 8-10ms。
 // 名称：backlight_gradual_func
 // 地址：0xc0594d00
 // 组件：Linux

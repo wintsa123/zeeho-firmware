@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018ee20。
+// 功能：实现 CompleteMultipartUpload：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::CompleteMultipartUpload、FUN_0017cf3a、FUN_0018ee20，返回处理结果。
 // 名称：CompleteMultipartUpload
 // 地址：0x171388
 // 组件：libalibabacloud-oss-cpp-sdk.so

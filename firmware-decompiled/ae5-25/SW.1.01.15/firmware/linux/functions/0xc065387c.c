@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、software_udf 的调用。
+// 功能：IPv4 分片重组核心：按五元组查找/创建分片队列，把片放入 rbtree，更新首片与总长度，收齐后用 inet_frag_reasm_prepare/finish 拼成完整 skb 并返回，超时或溢出则清理。
 // 名称：ip_defrag
 // 地址：0xc065387c
 // 组件：Linux

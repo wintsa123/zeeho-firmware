@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、clk_disable 的调用。
+// 功能：挂起设备所有 PM clock：遍历链表依次 clk_disable。
 // 名称：pm_clk_suspend
 // 地址：0xc058b780
 // 组件：Linux

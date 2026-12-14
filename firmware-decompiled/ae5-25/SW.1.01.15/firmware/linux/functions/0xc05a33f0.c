@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_init_io、sg_next 的调用。
+// 功能：初始化光盘读命令：调用 scsi_init_io 建立请求映射，对块大小不匹配或非对齐传输调用 sr_set_blocklength 调整块长，处理中断上下文与非法块大小错误并打印告警。
 // 名称：sr_init_command
 // 地址：0xc05a33f0
 // 组件：Linux

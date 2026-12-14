@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _BracketMatcher 的调用。
+// 功能：实现 _M_clone：复制、移动或整理数据；调用 std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,false,true>const*>、operator_new、_BracketMatcher、std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,false,true>*>，返回处理结果。
 // 名称：_M_clone
 // 地址：0x2416a2
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_larval_alloc、crypto_mod_get 的调用。
+// 功能：__crypto_register_alg 核心注册：检查算法标志，遍历链表做名称/类型冲突检测并选择插入位置，必要时分配 larval 通知探测；把算法加入全局算法链表、分配模块引用，发生冲突返回 -EEXIST。
 // 名称：__crypto_register_alg
 // 地址：0xc0505b20
 // 组件：Linux

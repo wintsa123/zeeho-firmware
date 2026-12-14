@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_fill_ifla6_attrs 的调用。
+// 功能：为 RTM_GETLINK 的 AF_INET6 属性部分填充接口 IPv6 链路属性，转调 inet6_fill_ifla6_attrs 完成实际写入。
 // 名称：inet6_fill_link_af
 // 地址：0xc069e62c
 // 组件：Linux

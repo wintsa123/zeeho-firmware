@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_goc_dir、sprintf 的调用。
+// 功能：实现 rechange_nvm_qcom：处理相关业务逻辑；调用 memset、driver_get_goc_dir、sprintf、access、driver_get_log_level，使用字符串 "qcom"，并访问全局量 DAT_00143bb8，根据条件分支处理。
 // 名称：rechange_nvm_qcom
 // 地址：0x2ded4
 // 组件：libGbtsDriver.so

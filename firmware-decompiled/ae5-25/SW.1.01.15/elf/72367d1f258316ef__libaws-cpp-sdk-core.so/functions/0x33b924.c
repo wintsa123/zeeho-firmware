@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以 allocator 参数构造 shared_ptr<DefaultMonitoringFactory>（_Sp_counted_ptr_inplace 快速路径），返回该 shared_ptr 对象。
 // 名称：allocate_shared<Aws::Monitoring::DefaultMonitoringFactory,std::allocator<Aws::Monitoring::DefaultMonitoringFactory>>
 // 地址：0x33b924
 // 组件：libaws-cpp-sdk-core.so

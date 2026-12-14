@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的设置路径（yaffs_set_chunk_bit），调用 software_udf、yaffs_verify_chunk_bit_id。
+// 功能：设置指定 chunk 的占用位：校验后用块位图对应字节置位（chunkIndex&7），标记该 chunk 已分配使用。
 // 名称：yaffs_set_chunk_bit
 // 地址：0xc04f9c04
 // 组件：Linux

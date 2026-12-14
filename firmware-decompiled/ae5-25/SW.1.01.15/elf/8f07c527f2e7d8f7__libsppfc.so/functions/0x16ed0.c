@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPPlatformControlImpl::getCallbackObject、__dynamic_cast 的调用。
+// 功能：实现 DataCallback：处理相关业务逻辑；调用 spplfctrl::PlfCtrlCallback::DataCallback、SPPlatformControlImpl::getCallbackObject、__dynamic_cast、__android_log_print，使用字符串 "PlfCtrlCallbackImpl"，根据条件分支处理，返回处理结果。
 // 名称：DataCallback
 // 地址：0x16ed0
 // 组件：libsppfc.so

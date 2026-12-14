@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_route_output_flow 的调用。
+// 功能：netfilter路由辅助：按skb与fl参数调用ip_route_output_flow查路由，返回dst。
 // 名称：nf_ip_route
 // 地址：0xc0686f60
 // 组件：Linux

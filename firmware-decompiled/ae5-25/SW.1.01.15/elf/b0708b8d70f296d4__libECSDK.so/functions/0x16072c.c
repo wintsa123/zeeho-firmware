@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Lock_、debugf_ 的调用。
+// 功能：实现 mDNS_RemoveRecordFromService：清理、释放相关资源或注销对象；调用 mDNS_Lock_、debugf_、mDNS_Deregister_internal、mDNS_Unlock_，使用字符串 "mDNS_RemoveRecordFromService"，并访问全局量 LAB_00160784，根据条件分支处理。
 // 名称：mDNS_RemoveRecordFromService
 // 地址：0x16072c
 // 组件：libECSDK.so

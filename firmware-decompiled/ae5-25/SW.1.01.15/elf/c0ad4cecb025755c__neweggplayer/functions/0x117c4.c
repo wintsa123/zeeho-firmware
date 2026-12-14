@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 video::SPVideoUiRender::destroy 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 puts、video::SPVideoUiRender::destroy，使用字符串 "taked"，读写参数对象字段。
 // 名称：FUN_000117c4
 // 地址：0x117c4
 // 组件：neweggplayer

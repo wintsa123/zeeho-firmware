@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：结束xfrm策略遍历：若游标非空则从walker链表摘除并重置walk状态。
 // 名称：xfrm_policy_walk_done
 // 地址：0xc068a1ac
 // 组件：Linux

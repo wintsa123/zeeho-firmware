@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gnu_Unwind_Find_exidx 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、__gnu_Unwind_Find_exidx、FUN_00013d80、FUN_00013d6c、FUN_00013de0，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00013e14
 // 地址：0x13e14
 // 组件：libnss_db-2.30.so

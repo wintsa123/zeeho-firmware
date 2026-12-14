@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY2PKCS8、i2d_PKCS8_PRIV_KEY_INFO 的调用。
+// 功能：实现 i2d_PrivateKey：处理相关业务逻辑；调用 EVP_PKEY2PKCS8、i2d_PKCS8_PRIV_KEY_INFO、PKCS8_PRIV_KEY_INFO_free、ERR_put_error，使用字符串 "i2d_pr.c"，根据条件分支处理，返回处理结果。
 // 名称：i2d_PrivateKey
 // 地址：0x1d97c0
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WriteEnumDocComment、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 Generate：处理相关业务逻辑；调用 google::protobuf::compiler::java::EnumGenerator::Generate、WriteEnumDocComment、google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent、std::tuple<std::__cxx11::string&&>,std::tuple<>>，使用字符串 "public enum $classname$ …
 // 名称：Generate
 // 地址：0x52bc0
 // 组件：libprotoc.so.8.0.0

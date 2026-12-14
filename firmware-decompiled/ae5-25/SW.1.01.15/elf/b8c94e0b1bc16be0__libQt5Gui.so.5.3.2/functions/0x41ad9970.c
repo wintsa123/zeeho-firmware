@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QThread::currentThread 的调用。
+// 功能：实现 flushWindowSystemEvents：复制、移动或整理数据；调用 QWindowSystemInterface::flushWindowSystemEvents、FUN_41ad9c54、QMessageLogger::warning、FUN_41ad6b32、FUN_41ad6b1e，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 PTR_LAB_41ad9be8_1_41bf0b4c，根据条件分支处理。
 // 名称：flushWindowSystemEvents
 // 地址：0x41ad9970
 // 组件：libQt5Gui.so.5.3.2

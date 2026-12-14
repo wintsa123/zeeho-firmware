@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：检查缓存凭据是否为空或已过期，必要时升级为写锁并调用 Reload 重新拉取实例元数据凭据，返回最新 AWSCredentials。
 // 名称：RefreshIfExpired
 // 地址：0x36c344
 // 组件：libaws-cpp-sdk-core.so

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 420 · 未确认 115 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 420 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libpfc_service.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
+共享库 · DataCallback、asInterface、Stop\_Animation\_Logo。以下功能依据静态注释推断。
 
-- [0x1ce64](functions/0x1ce64.c) IPlfCtrlCallback：读取 InterfaceDescriptor。
-- [0x1ce80](functions/0x1ce80.c) BpInterface：处理 AsBinder 事件。
-- [0x1ce84](functions/0x1ce84.c) BnInterface：处理 AsBinder 事件。
+- [0x1cf00](functions/0x1cf00.c) 实现 DataCallback：处理相关业务逻辑；调用 BpPlfCtrlCallback::DataCallback、android::Parcel::Parcel、spplfctrl::IPlfCtrlCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
+- [0x1d33c](functions/0x1d33c.c) 实现 asInterface：处理相关业务逻辑；调用 spplfctrl::IPlfCtrlCallback::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。
+- [0x1d5e2](functions/0x1d5e2.c) 实现 Stop\_Animation\_Logo：清理、释放相关资源或注销对象；调用 BpPlatformControl::Stop\_Animation\_Logo、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECPKPARAMETERS_new、ERR_put_error 的调用。
+// 功能：实现 EC_GROUP_get_ecpkparameters：查询、读取或获取所需数据；调用 ECPKPARAMETERS_new、ERR_put_error、EC_GROUP_get_asn1_flag、EC_GROUP_get_ecparameters、ASN1_OBJECT_free，使用字符串 "crypto/ec/ec_asn1.c"，并访问全局量 LAB_000c719c，根据条件分支处理。
 // 名称：EC_GROUP_get_ecpkparameters
 // 地址：0xc7188
 // 组件：libcrypto.so.1.1

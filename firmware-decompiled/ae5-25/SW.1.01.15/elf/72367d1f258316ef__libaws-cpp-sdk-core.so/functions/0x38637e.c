@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLUtil::SkipWhiteSpace、XMLUtil::IsWhiteSpace 的调用。
+// 功能：StrPair 的 CollapseWhitespace 实现：折叠 StrPair 文本中的连续 XML 空白为单个空格并去除首尾空白。
 // 名称：CollapseWhitespace
 // 地址：0x38637e
 // 组件：libaws-cpp-sdk-core.so

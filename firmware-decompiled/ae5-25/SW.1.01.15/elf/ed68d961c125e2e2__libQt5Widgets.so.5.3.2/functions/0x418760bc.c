@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、QWidget::window 的调用。
+// 功能：实现 moveRect：复制、移动或整理数据；调用 QWidgetPrivate::moveRect、QWidget::isVisible、QWidget::window、createTLExtra、qgetenv，操作全局量 DAT_41a3a3f0、LAB_4187626c，根据条件分支处理，读写参数对象字段。
 // 名称：moveRect
 // 地址：0x418760bc
 // 组件：libQt5Widgets.so.5.3.2

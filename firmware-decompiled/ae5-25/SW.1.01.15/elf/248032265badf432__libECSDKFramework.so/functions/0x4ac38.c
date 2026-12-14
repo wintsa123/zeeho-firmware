@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存、移动可重叠的内存区间的操作。
+// 功能：将字节区间赋值给 vector<unsigned char>，复用容量或重新分配后复制。
 // 名称：_M_assign_aux<unsigned_char*>
 // 地址：0x4ac38
 // 组件：libECSDKFramework.so

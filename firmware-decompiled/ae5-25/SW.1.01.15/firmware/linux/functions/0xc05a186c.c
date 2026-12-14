@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdev_prefix_printk、sd_sync_cache 的调用。
+// 功能：关机时刷新并停转 sd 磁盘：根据写缓存与 manage_start_stop 设置调用 sd_sync_cache 和 sd_start_stop_device，打印对应操作提示。
 // 名称：sd_shutdown
 // 地址：0xc05a186c
 // 组件：Linux

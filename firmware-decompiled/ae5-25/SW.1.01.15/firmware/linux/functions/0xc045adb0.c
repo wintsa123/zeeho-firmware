@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：/proc/PID/cgroup 输出函数：分配路径缓冲区，持 cgroup_mutex 并关中断遍历各 cgroup_root，打印层级号、控制器名称与当前任务对应 cgroup 的路径。
 // 名称：proc_cgroup_show
 // 地址：0xc045adb0
 // 组件：Linux

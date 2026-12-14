@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_in_before、ERR_put_error 的调用。
+// 功能：实现 SSL_write_early_data：设置、写入或发送数据；调用 SSL_in_before、ERR_put_error、SSL_write_ex、BIO_ctrl、SSL_connect，使用字符串 "ssl/ssl_lib.c"，并访问全局量 LAB_00036262，按多分支选择处理路径。
 // 名称：SSL_write_early_data
 // 地址：0x361a0
 // 组件：libssl.so.1.1

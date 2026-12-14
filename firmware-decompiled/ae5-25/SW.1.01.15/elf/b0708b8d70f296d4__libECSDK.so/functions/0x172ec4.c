@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 readToken 的调用。
+// 功能：实现 skipCommentTokens：处理相关业务逻辑；调用 Json::OurReader::skipCommentTokens、readToken，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：skipCommentTokens
 // 地址：0x172ec4
 // 组件：libECSDK.so

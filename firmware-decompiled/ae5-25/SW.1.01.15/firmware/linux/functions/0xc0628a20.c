@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 validate_xmit_skb 的调用。
+// 功能：逐个处理 skb 链表：对每个 skb 调 validate_xmit_skb，把返回的非空 skb 继续串成发送链，直到链尾。
 // 名称：validate_xmit_skb_list
 // 地址：0xc0628a20
 // 组件：Linux

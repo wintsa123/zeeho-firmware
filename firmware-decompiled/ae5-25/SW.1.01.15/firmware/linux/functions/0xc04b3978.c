@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、InstructionSynchronizationBarrier 的调用。
+// 功能：内核内直接对块设备执行 ioctl：临时将当前线程的 addr_limit 设为内核地址空间（set_fs(KERNEL_DS)），调用 blkdev_ioctl 后恢复原值，并插入 DSB/ISB 保证地址空间切换生效
 // 名称：ioctl_by_bdev
 // 地址：0xc04b3978
 // 组件：Linux

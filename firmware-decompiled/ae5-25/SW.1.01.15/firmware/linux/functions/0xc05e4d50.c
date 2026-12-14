@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的注册路径（input_register_handle），调用 mutex_lock_interruptible、mutex_unlock。
+// 功能：注册 input handle：锁保护下检查重复，把 handle 挂入设备与 handler 的链表。
 // 名称：input_register_handle
 // 地址：0xc05e4d50
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、kmem_cache_alloc 的调用。
+// 功能：TCP Fast Open密钥sysctl：读取时按%08x-...格式输出4段密钥，写入时sscanf解析并tcp_fastopen_reset_cipher更新。
 // 名称：proc_tcp_fastopen_key
 // 地址：0xc0685178
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_internal_memset、__asan_backtrace_alloc 的调用。
+// 功能：实现 __asan_backtrace_create_state：初始化、分配或创建对象并建立所需关联；调用 __asan_internal_memset、__asan_backtrace_alloc，根据条件分支处理。
 // 名称：__asan_backtrace_create_state
 // 地址：0x2e760
 // 组件：libubsan.so.1.0.0

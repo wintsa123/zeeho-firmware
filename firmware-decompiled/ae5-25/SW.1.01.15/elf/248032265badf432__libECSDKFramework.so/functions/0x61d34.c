@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：ECSDKFrameworkImpl::stop，停止事件线程并释放底层 SDK 与连接状态。
 // 名称：stop
 // 地址：0x61d34
 // 组件：libECSDKFramework.so

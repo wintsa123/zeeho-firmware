@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valueToString_abi_cxx11_ 的调用。
+// 功能：实现 valueToString[abi:cxx11]：处理相关业务逻辑；调用 Json::valueToString_abi_cxx11_、valueToString_abi_cxx11_，返回处理结果。
 // 名称：valueToString[abi:cxx11]
 // 地址：0x17ce3c
 // 组件：libECSDK.so

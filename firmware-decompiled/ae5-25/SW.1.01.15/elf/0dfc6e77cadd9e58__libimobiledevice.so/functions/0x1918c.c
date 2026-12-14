@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_client_free、debug_info_real 的调用。
+// 功能：实现 instproxy_client_free：清理、释放相关资源或注销对象；调用 property_list_service_client_free、debug_info_real、thread_join、thread_free、mutex_destroy，使用字符串 "instproxy_client_free"，根据条件分支处理，读写参数对象字段。
 // 名称：instproxy_client_free
 // 地址：0x1918c
 // 组件：libimobiledevice.so

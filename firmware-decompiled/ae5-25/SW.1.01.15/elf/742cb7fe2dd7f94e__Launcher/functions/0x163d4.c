@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isNull 的调用。
+// 功能：QSharedPointer 的成员指针转换运算符：空指针转换为空成员指针（0），非空转换为 -1 哨兵。
 // 名称：operator.cast.to.*
 // 地址：0x163d4
 // 组件：Launcher

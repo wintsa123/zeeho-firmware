@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncasecmp、mutex_lock 的调用。
+// 功能：解析调速器名称：对 performance/powersave 直接映射为对应模式，否则加锁在调速器链表中查找，必要时 request_module 加载模块。
 // 名称：cpufreq_parse_governor
 // 地址：0xc05f1534
 // 组件：Linux

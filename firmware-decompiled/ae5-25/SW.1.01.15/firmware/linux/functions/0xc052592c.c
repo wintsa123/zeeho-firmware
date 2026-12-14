@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、__get_user_1 的调用。
+// 功能：实现旧式 SCSI ioctl：解析 sg_scsi_ioctl 参数结构，校验命令与方向，分配请求并用 blk_rq_map_kern 映射数据，执行后回拷结果。
 // 名称：sg_scsi_ioctl
 // 地址：0xc052592c
 // 组件：Linux

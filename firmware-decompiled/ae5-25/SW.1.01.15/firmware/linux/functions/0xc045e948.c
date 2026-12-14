@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vmalloc、__kmalloc 的调用。
+// 功能：为 BPF 程序分配内存：按页对齐用 __vmalloc 分配可执行映像，再分配 bpf_prog_aux 元数据并回填 prog->aux/prog->pages。
 // 名称：bpf_prog_alloc
 // 地址：0xc045e948
 // 组件：Linux

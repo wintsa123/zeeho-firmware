@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的分配路径（__blk_mq_alloc_request），调用 blk_mq_get_tag、__blk_mq_tag_busy、warn_slowpath_null。
+// 功能：从 mq tag 集合获取标签并初始化新请求：调用 blk_mq_get_tag 获取 tag，处理队列忙/标签忙状态，填充请求字段（q、tag、cmd_flags、deadline 等）。
 // 名称：__blk_mq_alloc_request
 // 地址：0xc05207a4
 // 组件：Linux

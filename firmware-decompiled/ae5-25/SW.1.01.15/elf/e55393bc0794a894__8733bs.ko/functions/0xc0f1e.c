@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：实现 pinmux_sdio_int_polarity_87xx：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x104。
 // 名称：pinmux_sdio_int_polarity_87xx
 // 地址：0xc0f1e
 // 组件：8733bs.ko

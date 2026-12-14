@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：自定义按键模式减操作：操作码置 -1 后调用虚函数并恢复为 0。
 // 名称：ModesubOperator
 // 地址：0x144d74
 // 组件：libdashclustoractivity.so

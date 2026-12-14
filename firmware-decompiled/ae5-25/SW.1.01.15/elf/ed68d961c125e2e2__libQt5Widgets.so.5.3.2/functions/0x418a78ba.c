@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBrush::QBrush、QPalette::setBrush 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QBrush::QBrush、QPalette::setBrush、QBrush::~QBrush。
 // 名称：FUN_418a78ba
 // 地址：0x418a78ba
 // 组件：libQt5Widgets.so.5.3.2

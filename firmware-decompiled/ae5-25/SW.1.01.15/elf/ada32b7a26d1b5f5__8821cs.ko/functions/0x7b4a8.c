@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dbg_rtw_mfree 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 printk、dbg_rtw_mfree、dbg_rtw_malloc、s、rtw_malloc，使用字符串 "%s%sRTW: %s, ielen=%d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007b4a8
 // 地址：0x7b4a8
 // 组件：8821cs.ko

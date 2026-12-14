@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CFmoto_Ride::get_sys_CFmoto_Ride、QWidget::show 的调用。
+// 功能：CFmoto Ride 界面信号处理：按信号索引读取系统开关并显示/隐藏控件，或切换/查询 CFmoto Ride 功能状态。
 // 名称：FUN_00083ca8
 // 地址：0x83ca8
 // 组件：libcfeasyconnect.so

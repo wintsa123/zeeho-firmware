@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ptrace、init_memory_ptrace 的调用。
+// 功能：实现 unwind_backtrace_ptrace_arch：处理相关业务逻辑；调用 ptrace、init_memory_ptrace、FUN_000121f6，根据条件分支处理，包含循环遍历。
 // 名称：unwind_backtrace_ptrace_arch
 // 地址：0x126a2
 // 组件：libcorkscrew.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、of_css 的调用。
+// 功能：devcgroup.access 写处理：解析 “a|b|c 主:次 权限” 形式的设备访问规则，校验 CAP_SYS_ADMIN 后按 a 行为切换或对自身及子孙 cgroup 增删/合并异常规则，解析失败返回 -EINVAL。
 // 名称：devcgroup_access_write
 // 地址：0xc05049c8
 // 组件：Linux

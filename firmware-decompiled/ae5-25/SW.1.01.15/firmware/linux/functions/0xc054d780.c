@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的启用路径（clk_core_enable），调用 warn_slowpath_null、clk_core_disable。
+// 功能：在时钟已 prepare 前提下递增启用计数：prepare_count（+0x40）为 0 时告警并返回 -0x6c；enable_count 为 0 时先递归 clk_core_enable(parent)，再调用 clk_hw_ops->enable（ops+0x10），失败则回滚 clk_core_disable(parent) 并返回错误码；成功递增 enable_count。
 // 名称：clk_core_enable
 // 地址：0xc054d780
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCodec::QTextCodec 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_415b78b8、operator_new、QTextCodec::QTextCodec、FUN_415bdd50、FUN_415be718，操作全局量 PTR_LAB_415bca7a_1_41787d40、PTR_FUN_415bb0f6_1_41787ccc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_415bbd48
 // 地址：0x415bbd48
 // 组件：libQt5Core.so.5.3.2

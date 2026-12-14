@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 c_str、strrchr 的调用。
+// 功能：查找路径中最后一个 '/' 的位置。
 // 名称：FindLastPathSeparator
 // 地址：0xa3828
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000db078、FUN_000da9e0、FUN_000ee244、DataMemoryBarrier、FUN_000e5f44，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_001899f5，根据条件分支处理。
 // 名称：FUN_000db440
 // 地址：0xdb440
 // 组件：libasan.so.5.0.0

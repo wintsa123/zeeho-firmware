@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaSAXUnplug、xmlSchemaFreeValidCtxt 的调用。
+// 功能：实现 xmlTextReaderSetSchema：设置、写入或发送数据；调用 xmlSchemaSAXUnplug、xmlSchemaFreeValidCtxt、xmlSchemaFree、xmlSchemaNewValidCtxt、xmlSchemaSAXPlug，操作全局量 LAB_000a893c_1、LAB_000a87d0_1，根据条件分支处理，读写参数对象字段。
 // 名称：xmlTextReaderSetSchema
 // 地址：0xaac2c
 // 组件：libxml2.so.2.9.4

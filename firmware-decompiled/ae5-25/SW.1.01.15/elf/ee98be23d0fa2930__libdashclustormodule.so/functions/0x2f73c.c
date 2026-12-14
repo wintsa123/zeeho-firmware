@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QList<QString> 元素区间拷贝辅助：把源数组的 QString 数据指针逐个拷到目标并递增引用计数。
 // 名称：FUN_0002f73c
 // 地址：0x2f73c
 // 组件：libdashclustormodule.so

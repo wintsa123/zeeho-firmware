@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toBool、closeWifi 的调用。
+// 功能：WifiProxy::exeFunc：按 key 执行 WiFi 操作：SetupWifiSwitch 按布尔值 openWifi/closeWifi；SetupWifiPassword 调 WifiControl::setWifiPassword（拼接 "wlan0" 前缀）并发 exeFinished；Frequency 按 2.4GHz/5GHz 调 setWifiChannel。
 // 名称：exeFunc
 // 地址：0x763e4
 // 组件：libsetupviews.so.1.0.0

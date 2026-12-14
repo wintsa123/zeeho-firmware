@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 each_symbol_section、symbol_put_addr_part_0 的调用。
+// 功能：在内核与模块导出符号中查找名称，确认模块可获取后调用 try_module_get 并返回符号地址，否则返回 NULL。
 // 名称：__symbol_get
 // 地址：0xc0452c40
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、sched_clock 的调用。
+// 功能：发送 TCP 零窗口探测报文：构造带序号探针的 skb，设置探测标记并通过 __tcp_transmit_skb 发送。
 // 名称：tcp_xmit_probe_skb
 // 地址：0xc06684b8
 // 组件：Linux

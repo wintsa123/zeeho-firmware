@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_system_error 的调用。
+// 功能：实现 test_and_set：检查条件或比较数据并返回判断结果；调用 std::__atomic0::atomic_flag::test_and_set、pthread_mutex_lock、__throw_system_error、pthread_mutex_unlock，操作全局量 DAT_41d6918c，根据条件分支处理，读写参数对象字段。
 // 名称：test_and_set
 // 地址：0x41c9ae14
 // 组件：libstdc++.so.6.0.28

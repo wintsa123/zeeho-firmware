@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_qalloc、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0004e618、FUN_0004e5c0、ft_mem_qalloc、memcpy、FUN_0004db98，使用字符串 "true"，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0004e660
 // 地址：0x4e660
 // 组件：libfreetype.so.6.11.1

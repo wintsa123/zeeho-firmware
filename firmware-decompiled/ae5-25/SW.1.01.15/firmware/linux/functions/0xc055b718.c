@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_free_pages、console_lock 的调用。
+// 功能：向 /dev/vcs 或 /dev/vcsa 写屏：申请临时页从用户态分批拷贝，console_lock 下定位 VC 与屏幕位置，用 vcs_scr_writew 写字符/属性并处理回绕，最后释放页。
 // 名称：vcs_write
 // 地址：0xc055b718
 // 组件：Linux

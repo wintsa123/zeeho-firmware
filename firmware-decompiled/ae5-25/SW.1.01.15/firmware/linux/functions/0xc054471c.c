@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_put、mmiocpy 的调用。
+// 功能：直接向 skb 尾部追加原始字节（不构造属性头）：用 skb_put 扩展并 mmiocpy 复制，空间不足返回 -ENOSPC。
 // 名称：nla_append
 // 地址：0xc054471c
 // 组件：Linux

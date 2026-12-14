@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 __isoc99_sscanf、FUN_0003caa0、FUN_0002cb5c、FUN_0002c9d8、SBORROW4，使用字符串 "%256s "%64[^"]""，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002ce48
 // 地址：0x2ce48
 // 组件：libcurl.so

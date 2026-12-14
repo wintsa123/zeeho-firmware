@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、ncm_do_notify 的调用。
+// 功能：NCM 设备关闭：打印 ncm_close 日志，清除连接标志 +0xc0，把通知状态置为 2，并调用 ncm_do_notify 发送断开连接通知。
 // 名称：ncm_close
 // 地址：0xc05dcb54
 // 组件：Linux

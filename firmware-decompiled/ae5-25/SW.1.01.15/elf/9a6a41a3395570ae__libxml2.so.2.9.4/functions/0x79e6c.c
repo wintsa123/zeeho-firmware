@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select、__xmlIOErr 的调用。
+// 功能：实现 xmlNanoFTPCheckResponse：检查条件或比较数据并返回判断结果；调用 select、__xmlIOErr、FUN_0007987c，使用字符串 "select"，根据条件分支处理，包含循环遍历。
 // 名称：xmlNanoFTPCheckResponse
 // 地址：0x79e6c
 // 组件：libxml2.so.2.9.4

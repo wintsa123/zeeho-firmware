@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 utils_md5_starts：处理相关业务逻辑；读写参数对象字段，使用常量 0x67452301、0xefcdab89、0x98badcfe。
 // 名称：utils_md5_starts
 // 地址：0x1d4f0
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 block、CarbitECSDK::EventManager::start、ecLog、DataMemoryBarrier、pthread_mutex_lock，使用字符串 "INFO"，并访问全局量 LAB_0012a070，根据条件分支处理。
 // 名称：start
 // 地址：0x129f3c
 // 组件：libECSDK.so

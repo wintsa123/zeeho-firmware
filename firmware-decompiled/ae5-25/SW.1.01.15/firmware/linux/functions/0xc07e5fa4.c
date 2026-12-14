@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__insert_vmap_area 的调用。
+// 功能：初始化 vmalloc 子系统：置空 vmap_area 根链表并建立红黑树根、设置地址搜索起点为 0xff800000，随后把早期登记的静态 vmap_area 复制进缓存并插入全局结构。
 // 名称：vmalloc_init
 // 地址：0xc07e5fa4
 // 组件：Linux

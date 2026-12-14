@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的发送路径（uart_send_xchar），调用 __wake_up。
+// 功能：发送高优先级字符：加锁调用驱动 send_xchar 或直接写端口寄存器发送指定字符。
 // 名称：uart_send_xchar
 // 地址：0xc05649b8
 // 组件：Linux

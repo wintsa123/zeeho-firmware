@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mtdchar_ioctl 的调用。
+// 功能：MTD 字符设备 ioctl 加锁封装：获取 mtdchar 互斥锁，调用 mtdchar_ioctl 处理命令后解锁。
 // 名称：mtdchar_unlocked_ioctl
 // 地址：0xc05ab914
 // 组件：Linux

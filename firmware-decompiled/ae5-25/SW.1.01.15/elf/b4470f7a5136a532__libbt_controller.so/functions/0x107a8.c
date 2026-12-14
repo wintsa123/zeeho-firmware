@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 controller_module_deinit、logsystem_get_level 的调用。
+// 功能：实现 controller_deinit：清理、释放相关资源或注销对象；调用 controller_module_deinit、logsystem_get_level、puts，使用字符串 "[Bt_Stack][BT_CONTROLLER]controller_deinit su…"，根据条件分支处理，返回处理结果。
 // 名称：controller_deinit
 // 地址：0x107a8
 // 组件：libbt_controller.so

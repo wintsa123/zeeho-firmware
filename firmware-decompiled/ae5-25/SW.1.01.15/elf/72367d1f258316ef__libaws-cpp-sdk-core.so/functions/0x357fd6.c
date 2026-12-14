@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 std::allocate_shared 在共享控制块内为 DefaultMD5Factory 就地默认构造实例并返回 shared_ptr。
 // 名称：allocate_shared<DefaultMD5Factory,std::allocator<DefaultMD5Factory>>
 // 地址：0x357fd6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02dc938a、FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02dc938a、FUN_ram_02e6869e、SOBJ_Start、s、FUN_ram_02d808fa，使用字符串 "[PE FILE ERR] Call SOBJ_Start() Fail at %d of…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02dba668
 // 地址：0x2dba668
 // 组件：eCos

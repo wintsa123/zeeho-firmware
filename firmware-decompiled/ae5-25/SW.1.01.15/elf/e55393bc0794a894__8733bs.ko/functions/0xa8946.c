@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btc_ex_power_on_setting 的调用。
+// 功能：实现 EXhalbtcoutsrc_PowerOnSetting：处理相关业务逻辑；调用 FUN_000a651c、rtw_btc_ex_power_on_setting，根据条件分支处理。
 // 名称：EXhalbtcoutsrc_PowerOnSetting
 // 地址：0xa8946
 // 组件：8733bs.ko

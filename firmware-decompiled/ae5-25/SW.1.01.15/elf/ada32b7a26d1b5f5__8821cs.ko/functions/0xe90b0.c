@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_1byte、printk 的调用。
+// 功能：实现 phydm_set_csi_mask：设置、写入或发送数据；调用 odm_read_1byte、printk、odm_write_1byte，使用字符串 "%s%sRTW: [PHYDM] Pre Mask tone idx[%d]: Reg0…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_set_csi_mask
 // 地址：0xe90b0
 // 组件：8821cs.ko

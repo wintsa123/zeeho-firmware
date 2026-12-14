@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、keyClickRight 的调用。
+// 功能：DashTheme01::clickModeAdd：界面可见且页面状态 this+0x748 等于 10 时调用 keyClickRight 切下一曲，返回可见性结果。
 // 名称：clickModeAdd
 // 地址：0xca4c0
 // 组件：libdashclustoractivity.so

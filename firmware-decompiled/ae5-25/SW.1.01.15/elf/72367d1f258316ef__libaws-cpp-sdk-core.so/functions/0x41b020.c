@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_byte_buf_append_dynamic 的调用。
+// 功能：STS Web Identity 响应流回调：累计响应不超过 0x2710 字节时追加到响应缓冲，追加失败或超限则关闭连接并上报（超限错误 4）返回 -1。
 // 名称：FUN_0041b020
 // 地址：0x41b020
 // 组件：libaws-cpp-sdk-core.so

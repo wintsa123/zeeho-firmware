@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_free_pages、HintPreloadData 的调用。
+// 功能：mem_rw：/proc/pid/mem 读写实现；按最大 4KB 分块，读模式用 access_remote_vm 读目标内存后 arm_copy_to_user 拷贝到用户；写模式先 arm_copy_from_user 取用户数据再 access_remote_vm 写入目标，更新 file 位置参数，失败返回 -EIO/-EFAULT/-ENOMEM。
 // 名称：mem_rw
 // 地址：0xc04c4d64
 // 组件：Linux

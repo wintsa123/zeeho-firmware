@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、__errno_location 的调用。
+// 功能：实现 direct_clock_get_time：查询、读取或获取所需数据；调用 clock_gettime、__errno_location、direct_messages_perror、direct_messages_bug、direct_messages_warn，使用字符串 "Direct/Clock: Could not get even real time cl…"，并访问全局量 LAB_0001f392，按多分支选择处理路径。
 // 名称：direct_clock_get_time
 // 地址：0x1f290
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串、查找子串的操作。
+// 功能：实现 gal_config_set：设置、写入或发送数据；调用 strcmp、strstr，使用字符串 "none"，根据条件分支处理，包含循环遍历。
 // 名称：gal_config_set
 // 地址：0x17614
 // 组件：libdirectfb_gal.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：StlAllocator<token_pair>::allocate：断言 m_allocator 非空后调用 aws_mem_acquire 申请 n 个 token_pair 的存储。
 // 名称：allocate
 // 地址：0x3f0ac4
 // 组件：libaws-cpp-sdk-core.so

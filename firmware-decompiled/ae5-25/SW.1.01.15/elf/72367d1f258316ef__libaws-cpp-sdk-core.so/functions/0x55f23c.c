@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：按目标缓冲区剩余容量写入游标内容：取剩余容量与游标长度的较小值，推进游标切出该段写入，并输出实际消费的游标。
 // 名称：aws_byte_buf_write_to_capacity
 // 地址：0x55f23c
 // 组件：libaws-cpp-sdk-core.so

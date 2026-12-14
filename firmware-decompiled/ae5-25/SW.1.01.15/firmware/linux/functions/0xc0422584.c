@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、strlen 的调用。
+// 功能：向用户缓冲区写出一个带符号的长整数：sprintf 格式化后 arm_copy_to_user，更新已写计数，失败返回 -EFAULT。
 // 名称：proc_put_long
 // 地址：0xc0422584
 // 组件：Linux

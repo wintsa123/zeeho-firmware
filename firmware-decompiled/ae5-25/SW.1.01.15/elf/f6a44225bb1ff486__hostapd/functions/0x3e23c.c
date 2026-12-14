@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、atoi 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、memcmp、FUN_0003e0f8、atoi，使用字符串 "CTRL_IFACE LEVEL %s"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003e23c
 // 地址：0x3e23c
 // 组件：hostapd

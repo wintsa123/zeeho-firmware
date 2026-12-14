@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 dump_cur_spt_op_class_ch：输出日志或调试信息；调用 FUN_00044c72、FUN_00044ce4、printk、seq_printf，使用字符串 "%s%sRTW: op_class number:%d "，根据条件分支处理，包含循环遍历。
 // 名称：dump_cur_spt_op_class_ch
 // 地址：0x46408
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegExp::QRegExp、QMetaObject::cast 的调用。
+// 功能：实现 qt_qFindChildren_helper：查询、读取或获取所需数据；调用 QRegExp::QRegExp、FUN_415ae42c、FUN_415ae436、QMetaObject::cast、QObject::objectName，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：qt_qFindChildren_helper
 // 地址：0x415ac1e4
 // 组件：libQt5Core.so.5.3.2

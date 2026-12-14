@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_StrNCmp 的调用。
+// 功能：实现 x_FindElem：查询、读取或获取所需数据；调用 ECSDK_MARKUP::CMarkup::x_FindElem、x_StrNCmp，使用字符串 "[ECTimerManager]run: end"，并访问全局量 LAB_0018b88c，根据条件分支处理。
 // 名称：x_FindElem
 // 地址：0x18b7bc
 // 组件：libECSDK.so

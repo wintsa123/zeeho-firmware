@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41 的调用。
+// 功能：实现 pbackfail：处理相关业务逻辑；调用 std::filebuf::pbackfail，操作全局量 LAB_41ce3eb4，根据条件分支处理，读写参数对象字段。
 // 名称：pbackfail
 // 地址：0x41ce3e88
 // 组件：libstdc++.so.6.0.28

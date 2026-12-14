@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02da4146。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、id、FUN_ram_02da4146，使用字符串 "instance id (%d) exceed PIP_INSTANCE_NUM "，并访问全局量 PTR_DAT_ram_02fbe9cc_ram_02e9d7bc，根据条件分支处理。
 // 名称：FUN_ram_02da43e0
 // 地址：0x2da43e0
 // 组件：eCos

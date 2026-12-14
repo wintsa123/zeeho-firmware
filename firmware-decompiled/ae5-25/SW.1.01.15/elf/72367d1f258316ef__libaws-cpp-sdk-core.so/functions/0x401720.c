@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：ChannelHandler C 回调 s_MessageOverhead：取虚表 message_overhead（偏移 0x1c）返回消息开销字节数。
 // 名称：s_MessageOverhead
 // 地址：0x401720
 // 组件：libaws-cpp-sdk-core.so

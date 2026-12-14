@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、submit_bio 的调用。
+// 功能：同步提交一个 bio 并等待完成：在栈上初始化完成量，设置 BIO_SYNC 标志、完成回调与私有完成量指针，调用 submit_bio 后以 wait_for_completion_io 等待，返回 bio 状态。
 // 名称：submit_bio_wait
 // 地址：0xc0517104
 // 组件：Linux

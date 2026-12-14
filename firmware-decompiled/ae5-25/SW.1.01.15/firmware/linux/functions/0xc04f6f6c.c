@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的检查路径（yaffs_mtd_check_bad），调用 mtd_block_isbad。
+// 功能：MTD 坏块检查回调：计算块字节偏移后调用 mtd_block_isbad 判断块是否坏，返回是否良好（返回值 0 表示非坏块）。
 // 名称：yaffs_mtd_check_bad
 // 地址：0xc04f6f6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 getServerVersion：查询、读取或获取所需数据；调用 device::BnDeviceManager::getServerVersion，返回处理结果。
 // 名称：getServerVersion
 // 地址：0x1d4a4
 // 组件：libdevice_common.so.2.0.6

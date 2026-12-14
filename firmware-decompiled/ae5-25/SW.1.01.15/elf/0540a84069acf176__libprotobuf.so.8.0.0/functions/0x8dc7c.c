@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parser::Parser、Parser::ParseFieldValueFromString 的调用。
+// 功能：实现 ParseFieldValueFromString：解析输入并执行相应处理流程；调用 google::protobuf::TextFormat::ParseFieldValueFromString、Parser::Parser、Parser::ParseFieldValueFromString、Parser::~Parser，返回处理结果。
 // 名称：ParseFieldValueFromString
 // 地址：0x8dc7c
 // 组件：libprotobuf.so.8.0.0

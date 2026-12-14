@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、sysfs_remove_groups 的调用。
+// 功能：注销驱动：移除其属性组并调用 bus_remove_driver 清理总线/设备绑定。
 // 名称：driver_unregister
 // 地址：0xc0585ea0
 // 组件：Linux

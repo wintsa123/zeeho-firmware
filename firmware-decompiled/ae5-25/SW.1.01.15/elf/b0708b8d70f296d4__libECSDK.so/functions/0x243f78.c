@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::string::reserve、_M_extract_float 的调用。
+// 功能：实现 do_get：查询、读取或获取所需数据；调用 std::string::reserve、_M_extract_float、locale::facet::_S_get_c_locale、__convert_to_v<long_double>、FUN_0023d44c，操作全局量 LAB_0024407c、LAB_00244014，根据条件分支处理，读写参数对象字段。
 // 名称：do_get
 // 地址：0x243f78
 // 组件：libECSDK.so

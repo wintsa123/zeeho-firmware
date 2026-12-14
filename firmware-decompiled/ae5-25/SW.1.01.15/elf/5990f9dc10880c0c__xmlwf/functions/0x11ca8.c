@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 putc、strrchr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 putc、strrchr、fputs、fwrite，操作全局量 DAT_00012aac，根据条件分支处理。
 // 名称：FUN_00011ca8
 // 地址：0x11ca8
 // 组件：xmlwf

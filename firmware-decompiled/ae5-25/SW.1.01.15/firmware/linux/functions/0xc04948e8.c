@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、sget_userns 的调用。
+// 功能：挂载命名空间文件系统：权限检查后 sget_userns 按 namespace 匹配，首次调用 fill_super 初始化并设置 SB_BORN，返回根 dentry
 // 名称：mount_ns
 // 地址：0xc04948e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_smbus_read_i2c_block_data 的调用。
+// 功能：用 I2C block read 一次读多个寄存器：要求单字节寄存器地址且长度不超过 31，校验实际读取数。
 // 名称：regmap_i2c_smbus_i2c_read
 // 地址：0xc05907b0
 // 组件：Linux

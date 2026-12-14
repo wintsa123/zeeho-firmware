@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc 的调用。
+// 功能：分配 posix_acl 对象：__kmalloc((count+2)*8) 分配头部 0x10 字节加 count 个 8 字节条目；成功则设置引用计数为 1、a_count（+0xc）=count；返回分配地址（失败为 NULL）
 // 名称：posix_acl_alloc
 // 地址：0xc04c1d28
 // 组件：Linux

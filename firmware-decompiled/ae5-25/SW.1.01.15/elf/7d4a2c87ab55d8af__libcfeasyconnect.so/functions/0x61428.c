@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::acceptPairingReq：接受蓝牙配对请求——若 this+0x170 的配对地址对象非空，则读取配对请求信息并调用 api_btphone_confirm_btPair 确认配对，随后调用本对象虚表 +0x4fc 的界面回调；为空则仅打印空指针警告日志。
 // 名称：acceptPairingReq
 // 地址：0x61428
 // 组件：libcfeasyconnect.so

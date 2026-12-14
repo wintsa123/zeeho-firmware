@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_priority_queue_is_valid、aws_fatal_assert 的调用。
+// 功能：交换优先队列两个堆位置：校验队列与下标，交换容器元素并同步交换 backpointers 中的反向索引指针，更新节点 index
 // 名称：FUN_005795ac
 // 地址：0x5795ac
 // 组件：libaws-cpp-sdk-core.so

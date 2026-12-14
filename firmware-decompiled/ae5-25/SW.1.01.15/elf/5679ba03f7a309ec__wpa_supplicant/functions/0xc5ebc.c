@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x10 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000c5e3c、FUN_000c5e88，使用字符串 "GAS: Response @%p timeout for %02x:%02x:%02x:…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000c5ebc
 // 地址：0xc5ebc
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_dentry_real、__check_sticky 的调用。
+// 功能：overlayfs rename 实现：校验 flags 仅允许合法重命名模式、检查 sticky 权限与源目标类型，复制上层必要目录/对象、处理 lower 白板与 opaque，锁定父目录后执行底层 vfs_rename 并清理旧项。
 // 名称：ovl_rename2
 // 地址：0xc04eaad4
 // 组件：Linux

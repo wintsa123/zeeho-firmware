@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_get0_SignerInfos、OPENSSL_sk_num 的调用。
+// 功能：实现 CMS_get0_signers：查询、读取或获取所需数据；调用 CMS_get0_SignerInfos、OPENSSL_sk_num、OPENSSL_sk_value、OPENSSL_sk_new_null、OPENSSL_sk_push，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：CMS_get0_signers
 // 地址：0x9e8d4
 // 组件：libcrypto.so.1.1

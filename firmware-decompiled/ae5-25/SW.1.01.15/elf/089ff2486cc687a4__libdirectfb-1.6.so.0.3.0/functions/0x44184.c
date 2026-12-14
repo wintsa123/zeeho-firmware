@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_window_destroy 的调用。
+// 功能：实现 Destroy：清理、释放相关资源或注销对象；调用 DirectFB::IWindow_Real::Destroy、dfb_window_destroy，返回处理结果。
 // 名称：Destroy
 // 地址：0x44184
 // 组件：libdirectfb-1.6.so.0.3.0

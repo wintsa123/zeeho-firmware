@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、QGraphicsView::dragMode 的调用。
+// 功能：实现 canStartScrollingAt：初始化、分配或创建对象并建立所需关联；调用 QAbstractScrollAreaPrivate::canStartScrollingAt、QMetaObject::cast、QGraphicsView::dragMode、QGraphicsView::itemAt、QGraphicsItem::flags，根据条件分支处理，返回处理结果。
 // 名称：canStartScrollingAt
 // 地址：0x4190587c
 // 组件：libQt5Widgets.so.5.3.2

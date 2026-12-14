@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 weakly_canonical、path::lexically_proximate 的调用。
+// 功能：实现 proximate：处理相关业务逻辑；调用 block、std::filesystem::proximate、weakly_canonical、path::lexically_proximate、path::_List::_Impl_deleter::operator，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：proximate
 // 地址：0x41d34424
 // 组件：libstdc++.so.6.0.28

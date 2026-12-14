@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_r8、avio_rb16 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00061f54、avio_r8、avio_rb16、avio_read、avio_seek，使用字符串 "LIBAVCODEC_56"，并访问全局量 LAB_00062852，根据条件分支处理。
 // 名称：FUN_000627dc
 // 地址：0x627dc
 // 组件：libavformat.so.56.15.102

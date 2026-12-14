@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 class_find_device、kobject_put 的调用。
+// 功能：按 class 和 dev_t 查找并销毁设备：找到后 device_del 并释放 class 查找引用和设备引用。
 // 名称：device_destroy
 // 地址：0xc0583588
 // 组件：Linux

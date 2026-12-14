@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理 BT936 电量状态回调：把电量值换算为整数，按地址字符串匹配设备1/设备2，写入 this+0x8c/this+0x90 并发出 m_signal_bt960Device1Battery 或 m_signal_bt960Device2Battery。
 // 名称：rec_device_bt960BatteryStatus
 // 地址：0x39d34
 // 组件：libdashclustormodule.so

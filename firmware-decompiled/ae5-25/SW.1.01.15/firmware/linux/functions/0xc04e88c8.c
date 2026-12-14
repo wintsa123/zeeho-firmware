@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的获取路径（fuse_get_acl），调用 kmem_cache_alloc、fuse_getxattr、posix_acl_from_xattr。
+// 功能：获取 POSIX ACL：仅在启用 default_permissions 且支持 xattr 时工作，按类型选择 system.posix_acl_access/default 名称，读入最多 4KB 并解析为 posix_acl；空值或 ENOENT 返回空 ACL。
 // 名称：fuse_get_acl
 // 地址：0xc04e88c8
 // 组件：Linux

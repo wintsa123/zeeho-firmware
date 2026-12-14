@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：初始化 UDP 流哈希随机数：用 do_once 保护，仅执行一次 get_random_bytes 填充全局种子，函数本身固定返回 0。
 // 名称：udp_flow_hashrnd
 // 地址：0xc06722d4
 // 组件：Linux

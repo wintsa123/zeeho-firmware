@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：实现 SOL_NETLINK 的 setsockopt：处理 ADD/DROP_MEMBERSHIP、PKTINFO、NO_ENOBUFS、DUMP_INTR、NO_RECV_PKTINFO、BROADCAST_ERROR、LISTEN_ALL_NSID、CAP_ACK、RX_RING 等选项，按需重分配组位图并更新订阅。
 // 名称：netlink_setsockopt
 // 地址：0xc06466b8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf、memchr 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 free、__isoc99_sscanf、fprintf、memchr、memcpy，使用字符串 "mtd%d: %llx %x"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000140c4
 // 地址：0x140c4
 // 组件：nandwrite

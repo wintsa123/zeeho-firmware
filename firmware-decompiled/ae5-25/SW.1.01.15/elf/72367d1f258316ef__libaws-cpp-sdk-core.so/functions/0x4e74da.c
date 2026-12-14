@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 1.3 密钥与导出器：用空上下文从父密钥派生 TLS 1.3 子密钥；先检查 param_1、param_3 是否为空；主要调用 FUN_004e6c04、FUN_004e6c30、FUN_004e701c、FUN_004fbab4；返回计算结果或状态码。
 // 名称：FUN_004e74da
 // 地址：0x4e74da
 // 组件：libaws-cpp-sdk-core.so

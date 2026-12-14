@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CONF_set_nconf、X509V3_EXT_nconf 的调用。
+// 功能：实现 X509V3_EXT_conf：处理相关业务逻辑；调用 CONF_set_nconf、X509V3_EXT_nconf，返回处理结果。
 // 名称：X509V3_EXT_conf
 // 地址：0x16a4ec
 // 组件：libcrypto.so.1.1

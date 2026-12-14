@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QSharedPointer 的调用。
+// 功能：SetupRearFilter::clickType：切换当前滤波器的滤波器类型（0→1→2→0），更新类型标签、通知滤波区域并重新应用滤波。
 // 名称：clickType
 // 地址：0x91bac
 // 组件：libsetupviews.so.1.0.0

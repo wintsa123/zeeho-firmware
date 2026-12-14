@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 0x2a0 处的函数指针间接调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00033258、FUN_0001878c、FUN_000324dc、FUN_0003debc、FUN_00015ad8，使用字符串 "mDNS_StopQueryWithRemoves"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_0001b80c
 // 地址：0x1b80c
 // 组件：mdnsd

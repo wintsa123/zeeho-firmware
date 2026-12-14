@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、__assert_fail 的调用。
+// 功能：读取全局共享 CRTLogSystemInterface（0x689214）并返回当前日志级别；实例为空返回 0，非空时断言 p_impl 指向 s_sdkCrtLogger 后调用级别查询接口。
 // 名称：FUN_0038f8f4
 // 地址：0x38f8f4
 // 组件：libaws-cpp-sdk-core.so

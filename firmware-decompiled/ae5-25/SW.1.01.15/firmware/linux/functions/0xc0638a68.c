@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_by_index_rcu、kfree_skb 的调用。
+// 功能：执行 skb 重定向：按 ifindex 在 RCU 下查设备，调用 __bpf_redirect 转发 skb，失败或设备不存在时释放 skb，返回 0/错误码。
 // 名称：skb_do_redirect
 // 地址：0xc0638a68
 // 组件：Linux

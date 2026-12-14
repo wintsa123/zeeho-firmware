@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_register、serio_queue_event 的调用。
+// 功能：注册 serio 驱动：driver_register 注册到总线并投递重扫事件，失败时清理并打印错误。
 // 名称：__serio_register_driver
 // 地址：0xc05e3b8c
 // 组件：Linux

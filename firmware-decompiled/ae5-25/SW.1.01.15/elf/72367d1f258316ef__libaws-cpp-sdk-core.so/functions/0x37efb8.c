@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：DefaultRetryStrategy 的 CalculateDelayBeforeNextRetry 实现：根据错误类型、重试次数和退避参数计算下一次重试前延迟毫秒数。
 // 名称：CalculateDelayBeforeNextRetry
 // 地址：0x37efb8
 // 组件：libaws-cpp-sdk-core.so

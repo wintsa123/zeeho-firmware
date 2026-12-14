@@ -1,4 +1,4 @@
-// 功能：功能未能确认；虚拟文件系统的加锁路径（vfs_lock_file），调用 posix_lock_inode，控制流仍需复核。
+// 功能：对文件加/解锁的 VFS 调用入口：若 file->f_op->lock(+0x44) 为空或 inode 未置 0x08000000 强制锁标志位，则调用本地 posix_lock_inode(inode, fl, wait) 处理 POSIX 锁；否则调用 f_op->lock(file, cmd, fl, pid) 交由文件系统实现
 // 名称：vfs_lock_file
 // 地址：0xc04bfd3c
 // 组件：Linux

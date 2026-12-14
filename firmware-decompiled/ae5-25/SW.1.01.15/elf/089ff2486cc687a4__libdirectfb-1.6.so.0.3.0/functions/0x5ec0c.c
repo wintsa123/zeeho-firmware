@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_ref_down 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0005eba0、fusion_ref_down，读写参数对象字段。
 // 名称：FUN_0005ec0c
 // 地址：0x5ec0c
 // 组件：libdirectfb-1.6.so.0.3.0

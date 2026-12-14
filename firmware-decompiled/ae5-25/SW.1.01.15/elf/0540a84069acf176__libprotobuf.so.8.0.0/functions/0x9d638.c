@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TryConsumeEndOfDeclaration、std::__cxx11::string::compare 的调用。
+// 功能：实现 ParseTopLevelStatement：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseTopLevelStatement、TryConsumeEndOfDeclaration、std::__cxx11::string::compare、LocationRecorder::LocationRecorder、internal::RepeatedPtrFieldBase::Reserve，使用字符串 "Expected top-lev…
 // 名称：ParseTopLevelStatement
 // 地址：0x9d638
 // 组件：libprotobuf.so.8.0.0

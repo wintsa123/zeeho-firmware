@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ASN1_TYPE_unpack_sequence 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OBJ_obj2nid、ASN1_TYPE_unpack_sequence、RSA_PSS_PARAMS_free、FUN_0013747c、EVP_MD_type，操作全局量 LAB_001375f2，根据条件分支处理，返回处理结果。
 // 名称：FUN_0013758c
 // 地址：0x13758c
 // 组件：libcrypto.so.1.1

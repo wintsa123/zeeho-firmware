@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0x100。
+// 功能：递增当前 CPU 上指定 IRQ 的中断统计，同时累加全局 irq 统计与描述符计数
 // 名称：kstat_incr_irq_this_cpu
 // 地址：0xc043eab8
 // 组件：Linux

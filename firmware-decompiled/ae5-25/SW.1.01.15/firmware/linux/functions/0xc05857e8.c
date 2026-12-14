@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_node_attached、printk 的调用。
+// 功能：标记驱动已绑定设备：把设备加入驱动的设备链表，移出延迟探测队列并触发后续探测，通知总线 BOUND。
 // 名称：driver_bound
 // 地址：0xc05857e8
 // 组件：Linux

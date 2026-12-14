@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、binder_update_page_range 的调用。
+// 功能：从 binder proc 的空闲缓冲区链表移除指定 buffer，并按页边界释放其不再使用的映射页，保留 buffer 结构用于回收。
 // 名称：binder_delete_free_buffer
 // 地址：0xc0610538
 // 组件：Linux

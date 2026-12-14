@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_PutMessage、CsrPmemFree 的调用。
+// 功能：实现 CH_EmptyAbortQueue：处理异常、断言或终止执行流程；调用 L2CA_PutMessage、CsrPmemFree、__stack_chk_fail，操作全局量 LAB_0026d526，根据条件分支处理，包含循环遍历。
 // 名称：CH_EmptyAbortQueue
 // 地址：0x26d4f4
 // 组件：libGbtsTask.so

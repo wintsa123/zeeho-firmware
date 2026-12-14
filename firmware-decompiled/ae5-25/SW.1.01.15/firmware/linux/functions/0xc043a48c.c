@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：简单等待内部清理：从 swait 队列摘除节点并恢复任务状态，供 __prepare_to_swait/__finish_swait 复用。
 // 名称：__finish_swait
 // 地址：0xc043a48c
 // 组件：Linux

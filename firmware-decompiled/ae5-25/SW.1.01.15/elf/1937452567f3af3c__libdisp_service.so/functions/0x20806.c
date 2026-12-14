@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_TVD_SetBrightness 的调用。
+// 功能：实现 Set_TVD_Brightness：设置、写入或发送数据；调用 dispctrl::DispControl::Set_TVD_Brightness、MID_TVD_SetBrightness，返回处理结果。
 // 名称：Set_TVD_Brightness
 // 地址：0x20806
 // 组件：libdisp_service.so

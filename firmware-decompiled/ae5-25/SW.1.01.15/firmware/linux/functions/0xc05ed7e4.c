@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies、i2cdev_check_mux_parents 的调用。
+// 功能：i2c-dev ioctl 分发：处理 I2C_SLAVE/I2C_TENBIT 设置、I2C_FUNCS 查询、I2C_RDWR 与 I2C_SMBUS 转发，并对强制访问时的 mux 父子设备做地址冲突检查。
 // 名称：i2cdev_ioctl
 // 地址：0xc05ed7e4
 // 组件：Linux

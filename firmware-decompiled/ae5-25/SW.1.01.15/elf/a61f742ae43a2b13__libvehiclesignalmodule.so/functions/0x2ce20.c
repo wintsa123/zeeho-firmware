@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：释放 Qt 共享引用计数控制块：先递减强引用计数，归零时调用自定义 deleter；再递减弱引用计数，归零时释放控制块内存。
 // 名称：FUN_0002ce20
 // 地址：0x2ce20
 // 组件：libvehiclesignalmodule.so

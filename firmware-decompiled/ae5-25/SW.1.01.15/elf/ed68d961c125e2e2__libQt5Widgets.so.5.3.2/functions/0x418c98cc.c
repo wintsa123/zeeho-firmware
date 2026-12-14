@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::removeEventFilter、QAbstractScrollArea::viewport 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::removeEventFilter、QAbstractScrollArea::viewport、QAbstractScrollArea::verticalScrollBar、QObject::disconnect、QWidget::setParent，使用字符串 "2valueChanged(int)"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418c98cc
 // 地址：0x418c98cc
 // 组件：libQt5Widgets.so.5.3.2

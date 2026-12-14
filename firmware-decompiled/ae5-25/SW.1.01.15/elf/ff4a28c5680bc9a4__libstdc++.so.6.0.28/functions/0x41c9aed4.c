@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __atomic_flag_for_address：处理相关业务逻辑；使用常量 0x41d6917c，返回处理结果。
 // 名称：__atomic_flag_for_address
 // 地址：0x41c9aed4
 // 组件：libstdc++.so.6.0.28

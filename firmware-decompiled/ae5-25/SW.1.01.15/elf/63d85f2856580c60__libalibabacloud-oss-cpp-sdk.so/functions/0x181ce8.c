@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string 的调用。
+// 功能：实现 _Destroy<std::__cxx11::string>：清理、释放相关资源或注销对象；调用 std::_Destroy<std::__cxx11::string >、std::_Destroy<std::__cxx11::string>、std::__cxx11::string::~string。
 // 名称：_Destroy<std::__cxx11::string>
 // 地址：0x181ce8
 // 组件：libalibabacloud-oss-cpp-sdk.so

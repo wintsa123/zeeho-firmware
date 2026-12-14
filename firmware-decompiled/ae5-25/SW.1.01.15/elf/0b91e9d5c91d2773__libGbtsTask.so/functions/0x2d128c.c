@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gatt_advertisdatahandle、update_pairlist_name_by_addr 的调用。
+// 功能：实现 le_search_resault：查询、读取或获取所需数据；调用 gatt_advertisdatahandle、update_pairlist_name_by_addr、decode_cod、add_search_count、ap_send_search_result，使用字符串 "_servicelist %d %p"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：le_search_resault
 // 地址：0x2d128c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 effectiveBoundingRect、QGraphicsItem::sceneTransform 的调用。
+// 功能：实现 sceneEffectiveBoundingRect：处理相关业务逻辑；调用 QGraphicsItemPrivate::sceneEffectiveBoundingRect、effectiveBoundingRect、FUN_4195f6f8、QGraphicsItem::sceneTransform、QTransform::mapRect，操作全局量 LAB_4195a49c，根据条件分支处理，包含循环遍历。
 // 名称：sceneEffectiveBoundingRect
 // 地址：0x4195a474
 // 组件：libQt5Widgets.so.5.3.2

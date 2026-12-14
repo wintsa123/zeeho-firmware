@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_random_ready_callback、cancel_work_sync 的调用。
+// 功能：DRBG 解除实例化：若已实例化则删除随机就绪回调、取消异步播种工作并销毁内部 tfm；清空回调、释放上下文指针并复位实例化标志与相关状态。
 // 名称：drbg_uninstantiate
 // 地址：0xc0511548
 // 组件：Linux

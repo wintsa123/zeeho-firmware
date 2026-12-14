@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__pm_runtime_resume 的调用。
+// 功能：实现 mmc_sdio_detect：处理相关业务逻辑；调用 software_udf、__pm_runtime_resume、HintPreloadData、ExclusiveAccess、hasExclusiveAccess，操作全局量 LAB_00017e2e，根据条件分支处理，包含循环遍历。
 // 名称：mmc_sdio_detect
 // 地址：0x17da8
 // 组件：mmc_core.ko

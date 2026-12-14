@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmDisconnectReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtHfDeactivateStateCmScoDisconnectIndHandler：清理、释放相关资源或注销对象；调用 CsrBtCmDisconnectReq_struct、__stack_chk_fail、CsrBtCmPutMessageDownstream，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfDeactivateStateCmScoDisconnectIndHandler
 // 地址：0x17a468
 // 组件：libGbtsTask.so

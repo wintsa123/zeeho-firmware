@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：_Rb_tree_node<pair<const string,DocumentView>>::_M_valptr（非 const 访问路径）：返回节点值区地址供修改。
 // 名称：_M_valptr
 // 地址：0x348b66
 // 组件：libaws-cpp-sdk-core.so

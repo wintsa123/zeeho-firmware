@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr、get_deleter 的调用。
+// 功能：重置 unique_ptr 所管理的 SSO 凭据客户端：传入指针与当前不同则交换并释放旧对象，否则不改动。
 // 名称：reset
 // 地址：0x3b9c50
 // 组件：libaws-cpp-sdk-core.so

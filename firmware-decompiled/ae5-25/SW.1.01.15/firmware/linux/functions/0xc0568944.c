@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_std_data、_extract_entropy_constprop_0 的调用。
+// 功能：初始化随机子系统：初始化输入/输出随机池，写入 ChaCha20 常量并对 CRNG 提取 0x30 字节熵，再混入当前定时器值。
 // 名称：rand_initialize
 // 地址：0xc0568944
 // 组件：Linux

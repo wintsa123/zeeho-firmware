@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_alloc_urb、usb_start_wait_urb 的调用。
+// 功能：中断传输同步接口，编译后与 usb_bulk_msg 共用同一套 URB 构造、端点查找与等待逻辑，按端点描述符设置 interval。
 // 名称：usb_interrupt_msg
 // 地址：0xc05c1ee0
 // 组件：Linux

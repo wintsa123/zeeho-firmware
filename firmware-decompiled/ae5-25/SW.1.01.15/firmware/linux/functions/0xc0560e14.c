@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、is_console_locked 的调用。
+// 功能：解绑 console 驱动：尝试模块引用后换回默认 console 驱动并重新绑定，失败时释放模块引用。
 // 名称：do_unbind_con_driver
 // 地址：0xc0560e14
 // 组件：Linux

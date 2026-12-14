@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrdup、ovl_mount_dir_noesc 的调用。
+// 功能：overlayfs 挂载目录解析：kstrdup 复制路径并去掉反斜杠转义，调用 ovl_mount_dir_noesc；遇到含 0x4000804 标志的路径则报错，失败时释放 path 和字符串。
 // 名称：ovl_mount_dir
 // 地址：0xc04e8fbc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：移除 sg 设备：处理打开计数与 detaching 标记、唤醒等待队列、关闭异步通知、移除 sysfs 链接与字符设备节点，最后释放磁盘并销毁 sg_device。
 // 名称：sg_remove_device
 // 地址：0xc05a4f58
 // 组件：Linux

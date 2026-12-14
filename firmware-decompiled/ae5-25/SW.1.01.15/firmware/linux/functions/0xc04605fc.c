@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __module_text_address、warn_slowpath_null 的调用。
+// 功能：判断文本区间是否与 jump_label 位点冲突：先查内核 jump_label 表，再查模块表，若 [start,end] 覆盖某条目地址则返回真，防止模块加载覆盖跳转指令。
 // 名称：jump_label_text_reserved
 // 地址：0xc04605fc
 // 组件：Linux

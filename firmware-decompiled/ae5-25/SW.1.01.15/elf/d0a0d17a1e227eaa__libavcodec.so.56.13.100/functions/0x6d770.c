@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_ac3_parse_header2 的调用。
+// 功能：实现 avpriv_ac3_parse_header：解析输入并执行相应处理流程；调用 avpriv_ac3_parse_header2，包含循环遍历。
 // 名称：avpriv_ac3_parse_header
 // 地址：0x6d770
 // 组件：libavcodec.so.56.13.100

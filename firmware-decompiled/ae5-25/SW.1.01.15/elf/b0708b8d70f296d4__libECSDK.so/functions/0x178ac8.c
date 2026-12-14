@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_reallocate_map 的调用。
+// 功能：实现 _M_push_back_aux<Json::OurReader::ErrorInfo_const&>：设置、写入或发送数据；调用 _M_push_back_aux<Json::OurReader::ErrorInfo const&>、_M_reallocate_map、operator_new、FUN_001722a0，根据条件分支处理，读写参数对象字段。
 // 名称：_M_push_back_aux<Json::OurReader::ErrorInfo_const&>
 // 地址：0x178ac8
 // 组件：libECSDK.so

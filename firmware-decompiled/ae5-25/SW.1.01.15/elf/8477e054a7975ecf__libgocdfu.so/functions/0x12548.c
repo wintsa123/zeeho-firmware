@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strcpy 的调用。
+// 功能：实现 smSetUpgradeFilePath：设置、写入或发送数据；调用 strlen、malloc、strcpy、__log_print、access，使用字符串 "%s path:%s"，并访问全局量 DAT_000235cc，根据条件分支处理。
 // 名称：smSetUpgradeFilePath
 // 地址：0x12548
 // 组件：libgocdfu.so

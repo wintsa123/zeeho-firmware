@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：调用块设备驱动 fops->ioctl 回调处理 ioctl，回调为空时返回 -ENOTTY（0xffffffe7），跳转表未完全还原。
 // 名称：__blkdev_driver_ioctl
 // 地址：0xc052351c
 // 组件：Linux

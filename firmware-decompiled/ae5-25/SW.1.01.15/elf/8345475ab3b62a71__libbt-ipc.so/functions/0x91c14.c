@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAec_BufferFarend 的调用。
+// 功能：向 AEC 远端参考缓冲写入一帧远端语音数据。
 // 名称：lib_webrtc_buffer_farend
 // 地址：0x91c14
 // 组件：libbt-ipc.so

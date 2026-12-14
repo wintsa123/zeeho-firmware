@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 os_stack_trace_getter 的调用。
+// 功能：UnitTestImpl::CurrentOsStackTraceExceptTop：通过栈跟踪获取器生成当前调用栈文本（跳过顶部若干帧）。
 // 名称：CurrentOsStackTraceExceptTop[abi:cxx11]
 // 地址：0xa7fc4
 // 组件：libtesting-resources.so

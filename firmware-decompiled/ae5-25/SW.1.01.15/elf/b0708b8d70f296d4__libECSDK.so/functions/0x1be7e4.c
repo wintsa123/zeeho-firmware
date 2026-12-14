@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00372730 是否为空。
+// 功能：实现 CRYPTO_set_mem_debug_options：输出日志或调试信息；操作全局量 DAT_00372730，根据条件分支处理，使用常量 0x001be7ec。
 // 名称：CRYPTO_set_mem_debug_options
 // 地址：0x1be7e4
 // 组件：libECSDK.so

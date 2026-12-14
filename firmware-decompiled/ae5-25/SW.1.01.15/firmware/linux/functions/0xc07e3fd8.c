@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 subsys_system_register、device_register 的调用。
+// 功能：初始化 clockevents 的 sysfs 接口：注册 clockevents 子系统、创建设备属性文件，失败时打印错误并返回。
 // 名称：clockevents_init_sysfs
 // 地址：0xc07e3fd8
 // 组件：Linux

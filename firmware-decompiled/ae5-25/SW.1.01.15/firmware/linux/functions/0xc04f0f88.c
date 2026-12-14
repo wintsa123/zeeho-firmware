@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_deinit_blocks、yaffs_deinit_raw_tnodes_and_objs 的调用。
+// 功能：YAFFS dev 反初始化：依次释放块数组、tnode/对象池、summary、chunk 缓存表及其缓冲数组、临时缓冲与名称表等，最后调用 yaffs_deinit_nand。
 // 名称：yaffs_deinitialise.part.0
 // 地址：0xc04f0f88
 // 组件：Linux

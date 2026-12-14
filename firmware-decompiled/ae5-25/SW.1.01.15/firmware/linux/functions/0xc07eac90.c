@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_init、cdev_add 的调用。
+// 功能：初始化虚拟终端驱动：注册 /dev/tty0 字符设备（4:0）与 console tty 驱动，设置 tty 操作并创建设备节点，初始化键盘与控制台映射，分配或注册失败时 panic。
 // 名称：vty_init
 // 地址：0xc07eac90
 // 组件：Linux

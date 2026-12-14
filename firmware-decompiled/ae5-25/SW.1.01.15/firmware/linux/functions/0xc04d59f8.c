@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_cache_merge、kmem_cache_alloc 的调用。
+// 功能：为 inode 添加簇链缓存：先尝试 fat_cache_merge，未命中则分配新 fat_cache 并插入链表，失败返回错误。
 // 名称：fat_cache_add
 // 地址：0xc04d59f8
 // 组件：Linux

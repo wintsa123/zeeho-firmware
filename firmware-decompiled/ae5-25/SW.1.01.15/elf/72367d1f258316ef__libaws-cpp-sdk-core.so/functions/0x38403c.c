@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：BuiltInParameters 的 GetParameter 实现：按参数名从参数表中查找并复制返回 EndpointParameter；不存在时返回默认参数。
 // 名称：GetParameter
 // 地址：0x38403c
 // 组件：libaws-cpp-sdk-core.so

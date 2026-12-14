@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __cxa_current_exception_type：处理相关业务逻辑；调用 __cxa_get_globals，根据条件分支处理，返回处理结果。
 // 名称：__cxa_current_exception_type
 // 地址：0x294ca0
 // 组件：libECSDK.so

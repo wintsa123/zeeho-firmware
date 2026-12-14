@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、inet_frags_init 的调用。
+// 功能：初始化 IPv6 分片核心：初始化 ip6-frags 分片管理器、注册协议号 0x2c 的 IPv6 分片头处理、sysctl 表和 pernet 子系统，失败时回滚。
 // 名称：ipv6_frag_init
 // 地址：0xc07f2b84
 // 组件：Linux

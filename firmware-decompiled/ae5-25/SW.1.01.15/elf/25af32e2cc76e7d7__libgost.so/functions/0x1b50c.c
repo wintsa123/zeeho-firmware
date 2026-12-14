@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GOST_CIPHER_PARAMS_new、ERR_GOST_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 GOST_CIPHER_PARAMS_new、ERR_GOST_error、ASN1_OCTET_STRING_set、GOST_CIPHER_PARAMS_free、ASN1_OBJECT_free，使用字符串 "gost_crypt.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001b50c
 // 地址：0x1b50c
 // 组件：libgost.so

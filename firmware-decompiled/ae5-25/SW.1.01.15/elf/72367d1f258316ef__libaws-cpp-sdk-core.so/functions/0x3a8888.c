@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::length、allocator 的调用。
+// 功能：解析配置项标识符：要求首字符属于允许字符集并逐字符扫描到分隔符，标识符缺失或空白/右括号位置异常时记录错误并返回失败。
 // 名称：ParseIdentifier
 // 地址：0x3a8888
 // 组件：libaws-cpp-sdk-core.so

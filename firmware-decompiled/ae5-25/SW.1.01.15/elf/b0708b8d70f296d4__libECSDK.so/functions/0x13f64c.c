@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__cxx11::string::assign 的调用。
+// 功能：实现 downloadFtpFile：处理相关业务逻辑；调用 CarbitECSDK::OTAManager::downloadFtpFile、ecLog、std::__cxx11::string::assign、sendFtpCommand、std::__cxx11::string::append，使用字符串 "INFO"，并访问全局量 LAB_0013fa68，根据条件分支处理。
 // 名称：downloadFtpFile
 // 地址：0x13f64c
 // 组件：libECSDK.so

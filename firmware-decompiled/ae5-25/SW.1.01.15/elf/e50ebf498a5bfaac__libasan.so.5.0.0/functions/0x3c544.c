@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 __sanitizer_start_switch_fiber。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000d39f0、FUN_000e44b8、FUN_000e0fd4、IsPowerOfTwo、FUN_000ed68c，使用字符串 "IsPowerOfTwo(boundary)"，并访问全局量 DAT_00189984，根据条件分支处理。
 // 名称：FUN_0003c544
 // 地址：0x3c544
 // 组件：libasan.so.5.0.0

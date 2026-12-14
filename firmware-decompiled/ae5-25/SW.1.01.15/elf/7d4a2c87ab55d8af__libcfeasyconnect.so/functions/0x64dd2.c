@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QString 的调用。
+// 功能：BaseWidget::appOutGoing：将去电的两个 QString 参数引用后，经仪表对象虚表 +0x11c 槽转交去电信息。
 // 名称：appOutGoing
 // 地址：0x64dd2
 // 组件：libcfeasyconnect.so

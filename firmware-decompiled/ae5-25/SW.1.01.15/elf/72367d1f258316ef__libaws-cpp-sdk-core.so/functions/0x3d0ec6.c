@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 std::shared_ptr<Aws::Auth::AWSCredentialsProvider> 源区间迁移到目标存储（__relocate_a）：按元素类型分派 __relocate_a_1 或 __builtin_memmove，返回目标末指针。
 // 名称：__relocate_a<std::shared_ptr<Aws::Auth::AWSCredentialsProvider>*,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>*,std::allocator<std::shared_ptr<Aws::Auth::AWSCredentialsProvider>>>
 // 地址：0x3d0ec6
 // 组件：libaws-cpp-sdk-core.so

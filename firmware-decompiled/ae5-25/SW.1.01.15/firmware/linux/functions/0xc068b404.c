@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb、HintPreloadData 的调用。
+// 功能：bundle 输出排队：把暂缓发送的 skb 放入策略队列，设置队列数量/字节上限与定时器并唤醒工作。
 // 名称：xdst_queue_output
 // 地址：0xc068b404
 // 组件：Linux

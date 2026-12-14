@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：读取 /proc/version：从当前任务所属 uts_ns 的内核版本字符串结构取版本信息，用固定格式输出内核 release、"version" 字段、编译主机 root@b543642127df 与 gcc 9.2.1 工具链版本以及编译时间；返回 0。
 // 名称：version_proc_show
 // 地址：0xc04c9c30
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_list_deep_clean_up 的调用。
+// 功能：按表达式类型释放端点 AST 节点；入参 param_1，主要调用 aws_array_list_deep_clean_up、aws_endpoints_function_clean_up，返回无返回值。
 // 名称：aws_endpoints_expr_clean_up
 // 地址：0x5540a4
 // 组件：libaws-cpp-sdk-core.so

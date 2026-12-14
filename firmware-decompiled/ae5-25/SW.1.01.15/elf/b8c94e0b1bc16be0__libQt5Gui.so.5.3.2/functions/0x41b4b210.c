@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant、QVariant::QVariant 的调用。
+// 功能：实现 colorValues：处理相关业务逻辑；调用 QCss::Declaration::colorValues、FUN_41b4ca50、FUN_41b4a8d4、QVariant::~QVariant、QVariant::QVariant，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：colorValues
 // 地址：0x41b4b210
 // 组件：libQt5Gui.so.5.3.2

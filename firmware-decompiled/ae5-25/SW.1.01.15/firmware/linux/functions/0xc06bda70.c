@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iptunnel_handle_offloads、ip_tunnel_xmit 的调用。
+// 功能：SIT隧道报文发送：按目的地址查IPv6路由与邻居，处理封装参数，调用iptunnel_handle_offloads与iptunnel_xmit/ip_tunnel_xmit，失败释放skb并回ICMP。
 // 名称：sit_tunnel_xmit
 // 地址：0xc06bda70
 // 组件：Linux

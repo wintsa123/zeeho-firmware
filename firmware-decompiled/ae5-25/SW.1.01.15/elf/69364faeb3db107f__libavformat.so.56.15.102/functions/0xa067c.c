@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_init_packet、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 av_init_packet、FUN_0009fed4、FUN_0009e14c、SBORROW4、snprintf，使用字符串 "%lld"，并访问全局量 LAB_000a06ae，根据条件分支处理。
 // 名称：FUN_000a067c
 // 地址：0xa067c
 // 组件：libavformat.so.56.15.102

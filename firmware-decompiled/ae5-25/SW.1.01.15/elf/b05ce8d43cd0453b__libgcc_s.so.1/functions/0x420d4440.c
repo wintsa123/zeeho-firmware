@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod 的调用。
+// 功能：实现 __gnu_usdivusq3：处理相关业务逻辑；调用 block、__aeabi_uldivmod、FUN_420d3c20，返回处理结果。
 // 名称：__gnu_usdivusq3
 // 地址：0x420d4440
 // 组件：libgcc_s.so.1

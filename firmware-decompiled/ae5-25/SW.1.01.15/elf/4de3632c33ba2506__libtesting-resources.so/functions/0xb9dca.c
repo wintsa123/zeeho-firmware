@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::end、std::__cxx11::string::begin 的调用。
+// 功能：去除字符串尾部的空格字符并返回修改后的字符串。
 // 名称：StripTrailingSpaces
 // 地址：0xb9dca
 // 组件：libtesting-resources.so

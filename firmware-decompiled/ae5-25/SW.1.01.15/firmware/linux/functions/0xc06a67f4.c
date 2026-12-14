@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_route_info_create、ip6_convert_metrics 的调用。
+// 功能：IPv6 路由添加入口：创建路由项、转换 metrics 并插入 FIB，失败时释放。
 // 名称：ip6_route_add
 // 地址：0xc06a67f4
 // 组件：Linux

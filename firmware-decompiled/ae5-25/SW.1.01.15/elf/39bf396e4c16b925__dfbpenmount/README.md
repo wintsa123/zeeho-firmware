@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 31 · 未确认 4 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 31 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/dfbpenmount`
 
@@ -17,8 +17,8 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x10d70](functions/0x10d70.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x10d60](functions/0x10d60.c) 直接返回，伪代码中未见其他操作。
-- [0x10e1c](functions/0x10e1c.c) 直接返回，伪代码中未见其他操作。
+- [0x108d0](functions/0x108d0.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_gnu\_mcount\_nc、memset、getenv、strcpy、sprintf，使用字符串 "HOME"，并访问全局量 LAB\_0001091a，根据条件分支处理。
+- [0x10db8](functions/0x10db8.c) 实现 \_\_gmon\_start\_\_：初始化全局对象并登记析构回调；调用 \_\_monstartup、\_\_cxa\_atexit，使用字符串 "/dev/ttyS0"，并访问全局量 DAT\_0002207c，根据条件分支处理。
 
 ## 调用线索
 

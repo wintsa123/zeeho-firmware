@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、mDNSPlatformClose 的调用。
+// 功能：实现 mDNS_FinalExit：处理相关业务逻辑；调用 LogMsgWithLevel、mDNSPlatformClose、FUN_00158710、FUN_00158740、debugf_，使用字符串 "mDNS_FinalExit: mDNSPlatformClose"，根据条件分支处理，包含循环遍历。
 // 名称：mDNS_FinalExit
 // 地址：0x16c41c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string、aws_last_error 的调用。
+// 功能：转发身份代理的 CONNECT 请求转换回调：状态机防止重复使用，调用凭证提供者 vtable+4 获取访问令牌并添加认证头，成功或按错误码调用继续/失败回调，最后释放令牌字符串
 // 名称：FUN_0044bb3c
 // 地址：0x44bb3c
 // 组件：libaws-cpp-sdk-core.so

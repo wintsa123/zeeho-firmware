@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 4 处的函数指针间接调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6ac52，使用字符串 "data chunk offset = 0x%x, align offset = 0x%x…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e0eba4
 // 地址：0x2e0eba4
 // 组件：eCos

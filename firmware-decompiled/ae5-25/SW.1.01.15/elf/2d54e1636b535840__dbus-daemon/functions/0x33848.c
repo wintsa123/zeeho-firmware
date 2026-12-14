@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getsockname、inet_ntop 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getsockname、inet_ntop、FUN_00030c6c、FUN_00030994、FUN_00037f7c，使用字符串 "tcp:family=ipv4,host=%s,port=%u"，并访问全局量 LAB_000338be，根据条件分支处理。
 // 名称：FUN_00033848
 // 地址：0x33848
 // 组件：dbus-daemon

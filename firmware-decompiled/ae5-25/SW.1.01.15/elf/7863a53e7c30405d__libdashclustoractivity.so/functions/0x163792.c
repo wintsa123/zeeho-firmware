@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid、metaType 的调用。
+// 功能：设备项绘制尺寸计算：有效 index 时取出 DeviceListItemData 的尺寸字段计算宽高（+1），无效时返回 -1。
 // 名称：sizeHint
 // 地址：0x163792
 // 组件：libdashclustoractivity.so

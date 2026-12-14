@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、__aeabi_idiv 的调用。
+// 功能：InstanceElecConsume::GetYValue：取油量曲线参数列表中第 param_3 个点的 Y 坐标换算为显示值；param_4 为 0 时按 y*50/30 换算，否则先把英里制值除以 0.621 换算后再按 *50/48 计算，并输出调试日志。
 // 名称：GetYValue
 // 地址：0xbb560
 // 组件：libdashclustoractivity.so

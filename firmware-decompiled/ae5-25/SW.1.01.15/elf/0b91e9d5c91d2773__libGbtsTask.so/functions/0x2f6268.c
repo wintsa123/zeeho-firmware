@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、memcpy 的调用。
+// 功能：实现 mindtree_msbc_dec：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、memcpy、sbc_decoder，使用字符串 "Invalide SCO packet "，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：mindtree_msbc_dec
 // 地址：0x2f6268
 // 组件：libGbtsTask.so

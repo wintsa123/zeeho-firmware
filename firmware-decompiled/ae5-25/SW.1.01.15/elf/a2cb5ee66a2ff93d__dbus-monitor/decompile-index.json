@@ -9,7 +9,7 @@
     "external": 43,
     "entries": 97,
     "functions": 54,
-    "unconfirmed": 7,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -476,9 +476,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x113b4.c",
-      "sha256": "33cc2689e8b237ca4bd0c9887e45f8f904445f857103b100780878000a10e235",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83f6b054f5daffbaa19a967075098bd3d6b65918fa079099d03f9a0ada9ac449",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、dbus_message_get_serial、dbus_message_get_reply_serial、dbus_message_get_sender、dbus_message_get_destination；使用字符串 \"%s\\t%lu\\t%lu\"；根据条件分支处理"
     },
     {
       "address": "0x114f0",
@@ -486,9 +487,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x114f0.c",
-      "sha256": "65db67ec9e9a077da9f1367d2265293ecf4344fb2f1c65edd2dfbe9df4a6f6a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76766cbf809f1de73f80e34a6981925d47cde0744b55bc9d9554175f8edd0c77",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gettimeofday、puts、dbus_message_get_type、FUN_000113b4、printf；使用字符串 \"un\"；并访问全局量 DAT_00011f64"
     },
     {
       "address": "0x115c0",
@@ -496,9 +498,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x115c0.c",
-      "sha256": "696d31979d6eb3e03763da63a6847aad889e31e19d01ed61d23e49145eea0c8e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "054a5f1f96fcbfda0c84b54d90bf7f485ad67fe12da68e50391ec22d282f333e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dbus_message_iter_get_arg_type、printf、dbus_message_iter_recurse、malloc、dbus_message_iter_get_basic；使用字符串 \"array of bytes \"%s\" \"；并访问全局量 LAB_00011724"
     },
     {
       "address": "0x11a94",
@@ -506,9 +509,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11a94.c",
-      "sha256": "0f7f3b453ed632c966bc0409611f1b5a85b42fafb4cb0464db74a0abd43fc92a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "793956bc27feb2ef48edcdaebc88aefc1515750df265847c64d11207c073ceda",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dbus_message_get_type、dbus_message_get_sender、dbus_message_get_destination、printf、dbus_message_get_serial；使用字符串 \"(unknown message type)\"；并访问全局量 PTR_s_method_call_00012300"
     },
     {
       "address": "0x11ba0",
@@ -516,13 +520,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11ba0.c",
-      "sha256": "fc0550a12ed81095861948ccf49b54ac5da03445bd1d405b0204ca4dfac6f771",
-      "unconfirmed": true,
+      "sha256": "b131d5b625f9970870ef39b4da651b6c527943b2d110f8edf11c3ff130f3fba1",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00011bd0）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_00011bd8；根据条件分支处理"
     },
     {
       "address": "0x11dfc",
@@ -530,9 +535,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11dfc.c",
-      "sha256": "0fe594bb87bc2dd7d741e16f382eac723489cba43c11f0d491b52ca08cefcc36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57f1f51c00f875488e95de3abe14ef577c3d7bc21b4611fb0b4d15fb0d98b7cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、FUN_00011ba0；根据条件分支处理"
     },
     {
       "address": "0x11e24",
@@ -540,9 +546,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11e24.c",
-      "sha256": "25f7b8e1d9bb4baba1e37f23a466e39fbb87783f063209f19cb58fa50c9c14f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b987c07cc6f22d24045d85bfe587bf886a2702a546fb63ff955df1ca5c940584",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x11e68",

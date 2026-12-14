@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mmiocpy 的调用。
+// 功能：拆分 VMA 内部实现：分配新 VMA 并复制字段，按 addr 调整两段 vm_start/vm_end/vm_pgoff，处理 anon_vma_clone、文件 i_mmap 链接与 mm 统计，返回 0 或 -ENOMEM。
 // 名称：__split_vma.constprop.0
 // 地址：0xc047e734
 // 组件：Linux

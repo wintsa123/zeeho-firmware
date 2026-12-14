@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parameter::Parameter、Parameter::readInt 的调用。
+// 功能：实现 transform：转换、编码或序列化数据；调用 block、video::ServerDecoder::transform、operator_new、Parameter::Parameter、Parameter::readInt，使用字符串 "<3>[video][%s %s %s %d] ERR:"，按多分支选择处理路径，返回处理结果。
 // 名称：transform
 // 地址：0x12f88
 // 组件：libvideoservice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的读取路径（fuse_dev_read），调用 __memzero、fuse_dev_do_read_constprop_0。
+// 功能：FUSE 设备 read 入口：校验 iov 方向与设备绑定，初始化复制状态并调用 fuse_dev_do_read 读取一条待处理请求。
 // 名称：fuse_dev_read
 // 地址：0xc04e0b80
 // 组件：Linux

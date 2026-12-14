@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的获取路径（scsi_get_sense_info_fld），调用 scsi_sense_desc_find。
+// 功能：从 sense 描述符中读取 INFORMATION 字段并返回其有效位与 64 位值。
 // 名称：scsi_get_sense_info_fld
 // 地址：0xc0597a6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 complete 的调用。
+// 功能：sysctl 表头等待唤醒：若表项 / header 的等待完成量指针（+0x10）非空，调用 complete() 唤醒正在等待注销完成的线程。
 // 名称：unuse_table.part.0
 // 地址：0xc04caa48
 // 组件：Linux

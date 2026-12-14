@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_free 的调用。
+// 功能：实现 sqlite3_free_table：清理、释放相关资源或注销对象；调用 sqlite3_free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：sqlite3_free_table
 // 地址：0x1c8e4
 // 组件：libsqlite3.so.0.8.6

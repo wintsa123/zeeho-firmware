@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_read_bbreg、rtw_reset_phy_trx_ok_counters 的调用。
+// 功能：实现 hal_mpt_query_phytxok：查询、读取或获取所需数据；调用 rtw_hal_read_bbreg、rtw_reset_phy_trx_ok_counters，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：hal_mpt_query_phytxok
 // 地址：0xae92c
 // 组件：8821cs.ko

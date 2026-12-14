@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、vfs_clone_file_range 的调用。
+// 功能：VFS ioctl 通用分发：处理 FIONREAD/TIOCINQ、FIBMAP/FIGETBSZ、FICLONE/FICLONERANGE/FIDEDUPERANGE（vfs_clone_file_range/vfs_dedupe_file_range）、FS_IOC_GETFLAGS/SETFLAGS/FITRIM、FIONBIO/FIOASYNC、FIOQSIZE、FIFREEZE/FITHAW（freeze_super/thaw_super）等，最后调用 vfs_ioctl。
 // 名称：do_vfs_ioctl
 // 地址：0xc049db10
 // 组件：Linux

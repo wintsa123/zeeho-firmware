@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 btPhoneMgr_BTPhonebook_cancelReloadPhonebook：处理相关业务逻辑；调用 spbt::BpBlueToothImpl::btPhoneMgr_BTPhonebook_cancelReloadPhonebook、android::Parcel::Parcel、__android_log_print、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IBlueT…
 // 名称：btPhoneMgr_BTPhonebook_cancelReloadPhonebook
 // 地址：0x3cd98
 // 组件：libspbluetooth.so

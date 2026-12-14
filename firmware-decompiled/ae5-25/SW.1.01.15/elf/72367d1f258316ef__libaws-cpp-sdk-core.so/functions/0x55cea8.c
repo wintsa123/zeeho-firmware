@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：忽略大小写判断字节游标是否以指定前缀开头：长度不足返回0，否则构造等长游标用 aws_byte_cursor_eq_ignore_case 比较。
 // 名称：aws_byte_cursor_starts_with_ignore_case
 // 地址：0x55cea8
 // 组件：libaws-cpp-sdk-core.so

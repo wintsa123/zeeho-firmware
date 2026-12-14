@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：从 C 字符串构造 std::string 的辅助函数：空指针时结束指针取 -1，否则按 strlen 求末尾，再交给 __cxx11::string::_M_construct 构造（SSO/堆分配）。
 // 名称：FUN_00029808
 // 地址：0x29808
 // 组件：libeasyconnectmodule.so

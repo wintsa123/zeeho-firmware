@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 5。
+// 功能：ECSDKHelper::transferBtnEventType，把按钮事件类型枚举映射为对外值。
 // 名称：transferBtnEventType
 // 地址：0x62eb8
 // 组件：libECSDKFramework.so

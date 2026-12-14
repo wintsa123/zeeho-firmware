@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 CsrBtCmDmHciWriteInquiryScanActivityCompleteHandler：设置、写入或发送数据；调用 block、CsrPmemAlloc、CsrSchedMessagePut、CsrBtCmDmLocalQueueHandler、__stack_chk_fail，操作全局量 LAB_001a5b48，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtCmDmHciWriteInquiryScanActivityCompleteHandler
 // 地址：0x1a5a84
 // 组件：libGbtsTask.so

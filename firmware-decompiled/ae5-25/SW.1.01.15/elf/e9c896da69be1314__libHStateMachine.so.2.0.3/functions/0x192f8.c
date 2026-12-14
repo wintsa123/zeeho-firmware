@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、AutoTrace 的调用。
+// 功能：实现 transitionTo：处理相关业务逻辑；调用 HierarchicalStateMachine::SmHandler::transitionTo、AutoTrace::AutoTrace、AutoTrace::~AutoTrace，使用字符串 "SmHandler"，返回处理结果。
 // 名称：transitionTo
 // 地址：0x192f8
 // 组件：libHStateMachine.so.2.0.3

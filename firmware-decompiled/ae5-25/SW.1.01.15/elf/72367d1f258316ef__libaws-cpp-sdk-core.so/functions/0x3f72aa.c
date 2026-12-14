@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：StlAllocator<HttpClientStream> 的释放：断言 m_allocator 后调用 aws_mem_release。
 // 名称：FUN_003f72aa
 // 地址：0x3f72aa
 // 组件：libaws-cpp-sdk-core.so

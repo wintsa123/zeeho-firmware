@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFont::QFont、QFont::setFamily 的调用。
+// 功能：设置 QPainter 字体模板：构造 QFont，设置字体族、像素大小与字重后调用 QPainter::setFont。
 // 名称：SetFontPixSize<QPainter>
 // 地址：0x15ce70
 // 组件：libdashclustoractivity.so

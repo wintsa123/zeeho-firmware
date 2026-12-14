@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 trampoline：处理相关业务逻辑；调用 thread_data_t::trampoline、operator_delete、setpriority、set_sched_policy、androidSetThreadName，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：trampoline
 // 地址：0x1d0f4
 // 组件：libutils.so

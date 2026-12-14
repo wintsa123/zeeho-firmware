@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_next 的调用。
+// 功能：将 unordered_set<string> 的结点迭代器前进到当前结点的下一个结点（更新结点指针）。
 // 名称：_M_incr
 // 地址：0xd3268
 // 组件：libtesting-resources.so

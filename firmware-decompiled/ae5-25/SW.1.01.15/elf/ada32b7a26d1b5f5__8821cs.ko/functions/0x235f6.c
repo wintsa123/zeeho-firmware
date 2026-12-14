@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_ie、dbg_rtw_malloc 的调用。
+// 功能：实现 rtw_ies_update_ie：设置、写入或发送数据；调用 rtw_get_ie、dbg_rtw_malloc、_rtw_memcpy、dbg_rtw_mfree，使用字符串 "rtw_ies_update_ie"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_ies_update_ie
 // 地址：0x235f6
 // 组件：8821cs.ko

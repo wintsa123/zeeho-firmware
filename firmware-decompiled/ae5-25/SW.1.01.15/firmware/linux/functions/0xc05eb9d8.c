@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、dev_err 的调用。
+// 功能：i2c sysfs delete_device 写入口：解析用户输入的 "总线号 地址" 字符串，校验总线号与适配器匹配、地址无驱动绑定后打印删除信息，并 device_unregister 指定 i2c client。
 // 名称：i2c_sysfs_delete_device
 // 地址：0xc05eb9d8
 // 组件：Linux

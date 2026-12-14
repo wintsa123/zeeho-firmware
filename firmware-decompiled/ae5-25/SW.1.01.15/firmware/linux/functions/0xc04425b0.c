@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、sprintf 的调用。
+// 功能：为指定 IRQ 创建 /proc/irq/<n> 目录及 spurious 文件，已注册时跳过
 // 名称：register_irq_proc.part.0
 // 地址：0xc04425b0
 // 组件：Linux

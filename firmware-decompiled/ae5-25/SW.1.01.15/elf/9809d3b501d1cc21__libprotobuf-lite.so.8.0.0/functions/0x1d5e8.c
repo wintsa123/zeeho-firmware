@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 GetMessage：输出日志或调试信息；调用 google::protobuf::internal::ExtensionSet::GetMessage，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：GetMessage
 // 地址：0x1d5e8
 // 组件：libprotobuf-lite.so.8.0.0

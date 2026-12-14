@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、read_pair_list 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001e62c、get_log_level、__android_log_print、FUN_000233b0、read_pair_list，使用字符串 "goc_app"，根据条件分支处理。
 // 名称：FUN_0002a948
 // 地址：0x2a948
 // 组件：gocsdk

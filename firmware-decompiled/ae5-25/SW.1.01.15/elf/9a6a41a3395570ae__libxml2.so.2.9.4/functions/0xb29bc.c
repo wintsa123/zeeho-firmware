@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __xmlGenericError、__xmlGenericErrorContext、FUN_000ad928、FUN_000abda0、FUN_000b16e8，使用字符串 "Unimplemented block at %s:%d "，并访问全局量 LAB_000b2b8a，根据条件分支处理。
 // 名称：FUN_000b29bc
 // 地址：0xb29bc
 // 组件：libxml2.so.2.9.4

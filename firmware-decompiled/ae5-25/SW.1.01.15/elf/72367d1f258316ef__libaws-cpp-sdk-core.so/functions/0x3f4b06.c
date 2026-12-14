@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：计算两个 string_view* 迭代器的元素距离，返回指针差。
 // 名称：operator-
 // 地址：0x3f4b06
 // 组件：libaws-cpp-sdk-core.so

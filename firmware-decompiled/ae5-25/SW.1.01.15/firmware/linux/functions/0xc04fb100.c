@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysvipc_find_ipc 的调用。
+// 功能：seq_file next 回调：用当前 pos 调用 sysvipc_find_ipc 查找下一个 IPC 对象并更新位置。
 // 名称：sysvipc_proc_next
 // 地址：0xc04fb100
 // 组件：Linux

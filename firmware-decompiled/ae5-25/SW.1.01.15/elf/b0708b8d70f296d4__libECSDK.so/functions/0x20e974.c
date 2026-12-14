@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_init、EVP_DigestSignInit 的调用。
+// 功能：实现 ASN1_item_sign：转换、编码或序列化数据；调用 EVP_MD_CTX_init、EVP_DigestSignInit、EVP_MD_CTX_cleanup、ASN1_item_sign_ctx，根据条件分支处理，返回处理结果。
 // 名称：ASN1_item_sign
 // 地址：0x20e974
 // 组件：libECSDK.so

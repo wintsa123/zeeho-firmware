@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：销毁 [first,last) 区间内 TestProperty 元素的 std::_Destroy 包装。
 // 名称：_Destroy<testing::TestProperty*,testing::TestProperty>
 // 地址：0xc67cc
 // 组件：libtesting-resources.so

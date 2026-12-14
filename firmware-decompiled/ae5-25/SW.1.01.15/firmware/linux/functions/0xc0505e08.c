@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、crypto_inst_setname 的调用。
+// 功能：按算法大小加 0x158 用 __kmalloc 分配实例结构，成功后调用 crypto_inst_setname 设置名称，命名失败则 kfree 并返回错误码。
 // 名称：crypto_alloc_instance2
 // 地址：0xc0505e08
 // 组件：Linux

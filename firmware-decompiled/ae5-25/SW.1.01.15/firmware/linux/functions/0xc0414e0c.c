@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、coprocessor_moveto 的调用。
+// 功能：刷新用户态 TLB 范围：按页循环写 ITLB/DTLB 的 MVA 操作直到结束地址
 // 名称：v7wbi_flush_user_tlb_range
 // 地址：0xc0414e0c
 // 组件：Linux

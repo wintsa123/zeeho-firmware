@@ -1,4 +1,4 @@
-// 功能：功能未能确认；无线设备 slot_testConnect 中可见停止定时器。
+// 功能：Wi-Fi 连接测试槽：用 "liule"/"12345678"/"cfmoto"/"WELCCOME!" 等凭据调用 WifiControl::staConnect 尝试连接，失败时停止定时器并断开。
 // 名称：slot_testConnect
 // 地址：0x156238
 // 组件：libdashclustoractivity.so

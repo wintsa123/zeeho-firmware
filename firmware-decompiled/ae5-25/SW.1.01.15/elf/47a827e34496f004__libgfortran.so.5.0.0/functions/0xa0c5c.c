@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod 的调用。
+// 功能：实现 _gfortran_irand：处理相关业务逻辑；调用 block、pthread_mutex_lock、__aeabi_uldivmod、pthread_mutex_unlock，操作全局量 DAT_000c4868、DAT_000c46d8，根据条件分支处理，返回处理结果。
 // 名称：_gfortran_irand
 // 地址：0xa0c5c
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 task_active_pid_ns、__task_pid_nr_ns 的调用。
+// 功能：子进程停止时向父进程发送 SIGCHLD：构造 siginfo（含 code/status、utime/stime），写入父进程信号队列并唤醒父进程等待队列。
 // 名称：do_notify_parent_cldstop
 // 地址：0xc0425b18
 // 组件：Linux

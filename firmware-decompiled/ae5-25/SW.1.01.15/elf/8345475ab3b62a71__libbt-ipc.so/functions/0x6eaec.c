@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：为 GOEP 客户端连接请求底层立即发送机会。
 // 名称：goep_client_request_can_send_now
 // 地址：0x6eaec
 // 组件：libbt-ipc.so

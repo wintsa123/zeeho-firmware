@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __und_fault、do_fpe 的调用。
+// 功能：Thumb 状态未定义指令处理：按 16 位指令查表分派 FPE/VFP 处理函数
 // 名称：__und_usr_thumb
 // 地址：0xc041068a
 // 组件：Linux

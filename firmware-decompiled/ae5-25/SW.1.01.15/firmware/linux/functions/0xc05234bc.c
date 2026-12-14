@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：查询 hw 队列所属 NUMA 节点：在 hctx 的 cpu mask 中取首个可用 CPU 的节点，无 CPU 返回 NUMA_NO_NODE。
 // 名称：blk_mq_hw_queue_to_node
 // 地址：0xc05234bc
 // 组件：Linux

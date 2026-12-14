@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询 AVRCP 当前播放状态是否有效。
 // 名称：BTAudioIMPL_getAvrcpPlayStatus
 // 地址：0x3f430
 // 组件：libbluetoothmodule.so

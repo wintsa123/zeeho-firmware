@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update、QObject::event 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QGraphicsScene::event、FUN_4195fe68、update、QObject::event、QGraphicsSceneMouseEvent::scenePos，操作全局量 LAB_4196fab2、LAB_4196fab4，按多分支选择处理路径，包含循环遍历。
 // 名称：event
 // 地址：0x4196fa94
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AssertionSuccess 的调用。
+// 功能：CmpHelperGE<unsigned long long,unsigned int>：比较 unsigned long long >= unsigned int，成功返回 AssertionSuccess，否则生成 ">=" 失败断言。
 // 名称：CmpHelperGE<unsigned_long_long,unsigned_int>
 // 地址：0x9e798
 // 组件：libtesting-resources.so

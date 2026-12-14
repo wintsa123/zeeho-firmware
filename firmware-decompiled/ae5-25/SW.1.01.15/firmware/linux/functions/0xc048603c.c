@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar3 == 0。
+// 功能：判断 [base,size) 是否与 memblock.reserved 任一区域重叠：调用 memblock_overlaps_region(&memblock.reserved, base, size) 返回结果。
 // 名称：memblock_is_region_reserved
 // 地址：0xc048603c
 // 组件：Linux

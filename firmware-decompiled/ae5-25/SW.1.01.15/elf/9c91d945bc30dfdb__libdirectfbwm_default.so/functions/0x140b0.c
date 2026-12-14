@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_bug、dfb_unsafe_region_intersect 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000168c0、direct_messages_bug、dfb_unsafe_region_intersect、FUN_000125ac、dfb_updates_add，使用字符串 "dfb_region_from_rotated"，并访问全局量 LAB_00014132，根据条件分支处理。
 // 名称：FUN_000140b0
 // 地址：0x140b0
 // 组件：libdirectfbwm_default.so

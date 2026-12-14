@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_hdr、genlmsg_parse 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nlmsg_hdr、genlmsg_parse、nla_get_u16、genl_family_set_id、FUN_00011c24，操作全局量 DAT_00024198，根据条件分支处理，返回处理结果。
 // 名称：FUN_00011e48
 // 地址：0x11e48
 // 组件：libnl-genl-3.so.200.26.0

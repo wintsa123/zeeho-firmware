@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QVariant::toBool 的调用。
+// 功能：SetupSystemPage::setupSetFunc：处理系统设置页的 setupSysLang（调用 changeLang 切换语言）与 setupRightDrive（调用 UIManager::setRightDrive 设置右舵），其他 key 返回 1。
 // 名称：setupSetFunc
 // 地址：0x6f67c
 // 组件：libsetupviews.so.1.0.0

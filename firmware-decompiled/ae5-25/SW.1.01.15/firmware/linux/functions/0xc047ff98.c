@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_noexec、CARRY4 的调用。
+// 功能：mmap 系统调用核心：校验 len/offset 对齐与溢出、文件权限，调用 get_unmapped_area 选地址，检查 MAP_FIXED 冲突与 may_expand_vm，最后 mmap_region 建立映射，返回地址或错误。
 // 名称：do_mmap
 // 地址：0xc047ff98
 // 组件：Linux

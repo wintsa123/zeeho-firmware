@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：BaseWidget::speedFourWheel：将四轮车速值换算为显示值：<351 时乘 1.1 取整，否则直接加 4。
 // 名称：speedFourWheel
 // 地址：0x17c7e0
 // 组件：libdashclustoractivity.so

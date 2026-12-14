@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的发送路径（fuse_async_req_send），调用 warn_slowpath_null、__fuse_get_request、fuse_request_send_background。
+// 功能：异步发送写请求：递增 fuse_file 引用计数与写计数，绑定完成回调 fuse_aio_complete_req，获取请求引用后通过 background 路径发送，失败回调处理错误。
 // 名称：fuse_async_req_send
 // 地址：0xc04e3520
 // 组件：Linux

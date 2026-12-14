@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<SPhoneType>::detach_helper：列表被共享时调用 QListData::detach 分配独立块并搬移元素，递减旧块引用计数，归零时由 FUN_000a00c0 释放。
 // 名称：detach_helper
 // 地址：0xa1398
 // 组件：libsetupviews.so.1.0.0

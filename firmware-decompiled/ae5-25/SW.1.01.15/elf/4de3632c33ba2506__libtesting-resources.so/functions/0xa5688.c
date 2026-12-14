@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::data、std::__cxx11::string::size 的调用。
+// 功能：PrintStringTo(std::string const&,ostream*)：输出转义后的字符串，并可能附加其可读正文。
 // 名称：PrintStringTo
 // 地址：0xa5688
 // 组件：libtesting-resources.so

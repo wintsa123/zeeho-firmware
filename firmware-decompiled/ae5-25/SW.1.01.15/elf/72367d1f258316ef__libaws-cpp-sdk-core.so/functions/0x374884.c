@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：AWSAuthEventStreamV4Signer 的 ComputeHash 实现：计算给定载荷的摘要；按配置选择 SHA256 或使用 UNSIGNED-PAYLOAD 等预计算值。
 // 名称：ComputeHash
 // 地址：0x374884
 // 组件：libaws-cpp-sdk-core.so

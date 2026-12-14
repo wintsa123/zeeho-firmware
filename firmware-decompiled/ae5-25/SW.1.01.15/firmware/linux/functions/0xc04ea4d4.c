@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_dentry_real、ovl_override_creds 的调用。
+// 功能：读取 overlay 扩展属性：取真实 dentry，在覆盖凭证下调用 vfs_getxattr 并将结果/错误返回。
 // 名称：ovl_xattr_get
 // 地址：0xc04ea4d4
 // 组件：Linux

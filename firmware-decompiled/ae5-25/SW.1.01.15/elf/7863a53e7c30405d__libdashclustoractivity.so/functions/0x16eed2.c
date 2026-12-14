@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：QList<QString> 私有节点析构辅助：从末端反向调用 QString::~QString 释放元素，再调用 QListData::dispose 释放节点内存，被 BatteryItem::paint 使用。
 // 名称：FUN_0016eed2
 // 地址：0x16eed2
 // 组件：libdashclustoractivity.so

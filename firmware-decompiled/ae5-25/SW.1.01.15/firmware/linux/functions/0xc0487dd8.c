@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __page_mapcount、page_swapcount 的调用。
+// 功能：判断匿名页能否独占复用并释放 swap cache：mapcount<=1、PageSwapCache、page_swapcount==1 且非 writeback 时删除 swap cache 并返回 1，否则 0。
 // 名称：reuse_swap_page
 // 地址：0xc0487dd8
 // 组件：Linux

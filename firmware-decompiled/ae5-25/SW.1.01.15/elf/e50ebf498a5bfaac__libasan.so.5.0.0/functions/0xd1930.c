@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar2 偏移 0x6d90 处的操作。
+// 功能：实现 malloc_usable_size：初始化、分配或创建对象并建立所需关联；调用 FUN_000e833c、FUN_0003367c、FUN_000dbd74、FUN_000e88fc、FUN_000dab68，操作全局量 DAT_00132240、DAT_001899b9，根据条件分支处理，读写参数对象字段。
 // 名称：malloc_usable_size
 // 地址：0xd1930
 // 组件：libasan.so.5.0.0

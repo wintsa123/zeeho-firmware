@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_cwnd_restart 的调用。
+// 功能：将 skb 追加到 TCP 发送写的队尾并更新写队列计数；当窗口/拥塞状态变化时重启 cwnd。
 // 名称：skb_entail
 // 地址：0xc065c01c
 // 组件：Linux

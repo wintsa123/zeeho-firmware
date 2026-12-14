@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_init、X509_NAME_oneline 的调用。
+// 功能：实现 X509_issuer_and_serial_hash：处理相关业务逻辑；调用 EVP_MD_CTX_init、X509_NAME_oneline、EVP_md5、EVP_DigestInit_ex、strlen，操作全局量 LAB_001e371a，根据条件分支处理，返回处理结果。
 // 名称：X509_issuer_and_serial_hash
 // 地址：0x1e36ec
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xf4 处的操作。
+// 功能：实现 _gfortran_st_iolength_done：处理相关业务逻辑；调用 free，操作全局量 LAB_00091ad6，根据条件分支处理，包含循环遍历。
 // 名称：_gfortran_st_iolength_done
 // 地址：0x9477c
 // 组件：libgfortran.so.5.0.0

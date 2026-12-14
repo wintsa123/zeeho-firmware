@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::ILayerContext_Real::FindWindow、DirectFB::ILayerContext_Requestor::FindWindow 的调用。
+// 功能：实现 CoreLayerContext_FindWindow：查询、读取或获取所需数据；调用 DirectFB::ILayerContext_Real::FindWindow、DirectFB::ILayerContext_Requestor::FindWindow，操作全局量 PTR_GetPrimaryRegion_000bd958、PTR_GetPrimaryRegion_000bd8fc，根据条件分支处理，读写参数对象字段。
 // 名称：CoreLayerContext_FindWindow
 // 地址：0x3e7d4
 // 组件：libdirectfb-1.6.so.0.3.0

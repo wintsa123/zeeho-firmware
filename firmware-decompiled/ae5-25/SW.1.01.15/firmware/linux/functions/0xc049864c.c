@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname、filename_create 的调用。
+// 功能：用户态路径创建入口：先用 getname 把用户路径串拷贝到内核，再调用 filename_create 查找/创建父目录并返回 nameidata，供 mkdir/mknod 等系统调用使用。
 // 名称：user_path_create
 // 地址：0xc049864c
 // 组件：Linux

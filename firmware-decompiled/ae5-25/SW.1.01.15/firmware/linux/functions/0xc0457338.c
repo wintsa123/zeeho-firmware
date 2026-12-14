@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_print_ss_mask 的调用。
+// 功能：读取 cgroup 的 controllers 掩码，并格式化为控制器名称列表输出。
 // 名称：cgroup_controllers_show
 // 地址：0xc0457338
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 up_read、wait_on_page_bit_killable 的调用。
+// 功能：缺页路径的页锁或重试处理：按 FAULT_FLAG 检查是否需要释放 mmap_sem 重试，处理 killable 与 retry 标志，等待/获取页锁并返回是否需重试。
 // 名称：__lock_page_or_retry
 // 地址：0xc04639b8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 CsrBtAvrcpFreeUpstreamMessageContents：输出日志或调试信息；调用 CsrPmemFree、__stack_chk_fail，操作全局量 LAB_0017252c、LAB_00172614，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpFreeUpstreamMessageContents
 // 地址：0x172514
 // 组件：libGbtsTask.so

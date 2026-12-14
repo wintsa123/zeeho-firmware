@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLPrinter::XMLPrinter、XMLPrinter 的调用。
+// 功能：调用 XMLPrinter::Print 的文档访问入口，把整棵文档树序列化到给定打印器。
 // 名称：Print
 // 地址：0x3893dc
 // 组件：libaws-cpp-sdk-core.so

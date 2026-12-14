@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __instance_destroy、__local_bh_enable_ip 的调用。
+// 功能：netlink 释放事件处理：收到 NETLINK_URELEASE 时遍历 16 个哈希桶的 nfulnl 实例，找到 peer_portid 与事件端口号一致的实例并调用 __instance_destroy 销毁。
 // 名称：nfulnl_rcv_nl_event
 // 地址：0xc064ca30
 // 组件：Linux

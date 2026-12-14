@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_large_system_hash 的调用。
+// 功能：初始化 UDP 哈希表：按指定大小分配两套 UDP hash 表并清零桶，用于四元组到 socket 的查找。
 // 名称：udp_table_init
 // 地址：0xc07ef754
 // 组件：Linux

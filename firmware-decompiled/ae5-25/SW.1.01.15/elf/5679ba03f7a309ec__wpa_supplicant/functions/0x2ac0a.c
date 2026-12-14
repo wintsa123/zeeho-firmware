@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_000252ba。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000252ba、FUN_000b16fc、FUN_000b3bfc、FUN_0002a718，使用字符串 "SAE: Derive PT - group %d"，并访问全局量 LAB_0002acb8，根据条件分支处理。
 // 名称：FUN_0002ac0a
 // 地址：0x2ac0a
 // 组件：wpa_supplicant

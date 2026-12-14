@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：ipc_set_camera：打印入参并翻转摄像头开关标志 this[0x2a]。
 // 名称：ipc_set_camera
 // 地址：0x1dc08
 // 组件：libnipcmodule.so

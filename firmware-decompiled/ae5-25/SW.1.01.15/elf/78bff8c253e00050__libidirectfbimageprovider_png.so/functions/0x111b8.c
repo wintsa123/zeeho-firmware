@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_get_progressive_ptr、direct_calloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_get_progressive_ptr、direct_calloc、direct_messages_error、png_get_tRNS、direct_messages_once，使用字符串 "DirectFB/ImageProvider_PNG: Could not allocat…"，并访问全局量 DAT_00012738，根据条件分支处理。
 // 名称：FUN_000111b8
 // 地址：0x111b8
 // 组件：libidirectfbimageprovider_png.so

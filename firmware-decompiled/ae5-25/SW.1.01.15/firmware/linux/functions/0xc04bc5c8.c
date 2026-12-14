@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：内核阻塞读取 eventfd 上下文：关中断检查 64 位计数，为 0 时非阻塞返回 -EAGAIN，否则将当前任务等待项挂入 ctx->wqh 并设为可中断睡眠循环等待，遇信号返回 -ERESTARTSYS；有计数时按 EFD_SEMAPHORE 标志取 1 或取走全部计数并从计数扣除，唤醒其他等待者（key 4），输出值到 param_3，返回 0
 // 名称：eventfd_ctx_read
 // 地址：0xc04bc5c8
 // 组件：Linux

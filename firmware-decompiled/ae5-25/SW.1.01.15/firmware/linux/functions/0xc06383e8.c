@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：报告非法 XDP 返回值：用 warn_slowpath_fmt 打印 Illegal XDP return value %u, expect packet loss，并将该值交给调用者。
 // 名称：bpf_warn_invalid_xdp_action
 // 地址：0xc06383e8
 // 组件：Linux

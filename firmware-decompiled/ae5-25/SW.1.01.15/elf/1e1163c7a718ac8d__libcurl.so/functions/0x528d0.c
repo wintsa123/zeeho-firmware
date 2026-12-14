@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_get_data、BIO_get_shutdown 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_get_data、BIO_get_shutdown、BIO_set_shutdown，按多分支选择处理路径，返回处理结果。
 // 名称：FUN_000528d0
 // 地址：0x528d0
 // 组件：libcurl.so

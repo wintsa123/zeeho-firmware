@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc、BN_new 的调用。
+// 功能：实现 BN_hex2bn：处理相关业务逻辑；调用 __ctype_b_loc、BN_new、BN_set_word、bn_expand2、HintPreloadData，操作全局量 LAB_001c3608、LAB_001c35da，根据条件分支处理，包含循环遍历。
 // 名称：BN_hex2bn
 // 地址：0x1c3360
 // 组件：libECSDK.so

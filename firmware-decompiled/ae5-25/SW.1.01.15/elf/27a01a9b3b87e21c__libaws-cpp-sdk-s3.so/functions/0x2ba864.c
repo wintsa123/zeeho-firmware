@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 store：设置、写入或发送数据；调用 __addressof<std::chrono::duration<long_long,std::ratio<1ll,1000ll>>>、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，包含循环遍历。
 // 名称：store
 // 地址：0x2ba864
 // 组件：libaws-cpp-sdk-s3.so

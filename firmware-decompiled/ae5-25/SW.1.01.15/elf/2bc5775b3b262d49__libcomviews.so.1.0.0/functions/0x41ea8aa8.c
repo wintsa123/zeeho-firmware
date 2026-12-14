@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strlen 的调用。
+// 功能：结构化编码 8 位字符串接口。
 // 名称：QRcode_encodeString8bitStructured
 // 地址：0x41ea8aa8
 // 组件：libcomviews.so.1.0.0

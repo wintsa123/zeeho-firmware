@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、writeback_inodes_sb 的调用。
+// 功能：同步整个文件系统：若 sb->s_root 为空触发 warn_slowpath_null("fs/sync.c",0x37)；sb 非只读时先 writeback_inodes_sb(sb,WB_SYNC_ALL) 写回脏 inode，调用 s_op->sync_fs(sb,0)，再对主块设备 __sync_blockdev(sb->s_bdev,0)；随后 sync_inodes_sb、s_op->sync_fs(sb,1)、__sync_blockdev(...,1)，返回块设备同步结果。
 // 名称：sync_filesystem
 // 地址：0xc04ae13c
 // 组件：Linux

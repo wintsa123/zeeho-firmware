@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取接口组的 compatible ID：从 interface_group 结构起始处复制 8 字节 ID 到读出缓冲并返回长度 8。
 // 名称：interf_grp_compatible_id_show
 // 地址：0xc05d0f28
 // 组件：Linux

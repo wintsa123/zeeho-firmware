@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000204c8、FUN_000c7970、TX、FUN_000cb1bc、FUN_000252ba，使用字符串 "P2P: Schedule new radio work for Action frame…"，并访问全局量 DAT_00107107，根据条件分支处理。
 // 名称：FUN_00049ed4
 // 地址：0x49ed4
 // 组件：wpa_supplicant

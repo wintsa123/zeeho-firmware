@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 usbmuxd_get_device_list。
+// 功能：内部函数：作为内部辅助例程执行数据处理；使用字符串 "/var/run/usbmuxd"，并访问全局量 LAB_00011588。
 // 名称：FUN_00011994
 // 地址：0x11994
 // 组件：libusbmuxd.so

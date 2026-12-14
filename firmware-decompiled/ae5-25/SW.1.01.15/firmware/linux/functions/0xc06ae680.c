@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：UDP 协议族的 hash 方法槽（UDP-Lite 模块内的副本），反编译体同样为 software_udf 陷阱桩，无有效实现。
 // 名称：udp_lib_hash
 // 地址：0xc06ae680
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtmsg_ifinfo_part_0 的调用。
+// 功能：rtmsg_ifinfo 的入口：转发参数到 rtmsg_ifinfo_part_0 发送接口变更 netlink 通知。
 // 名称：rtmsg_ifinfo
 // 地址：0xc06361d4
 // 组件：Linux

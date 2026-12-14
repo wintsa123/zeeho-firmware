@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、force_sig_info 的调用。
+// 功能：强制向当前任务发送段错误信号：关中断后调用 force_sig_info 投递 SIGSEGV 及私有信号信息，用于异常处理失败时终止任务。
 // 名称：force_sigsegv
 // 地址：0xc04263a8
 // 组件：Linux

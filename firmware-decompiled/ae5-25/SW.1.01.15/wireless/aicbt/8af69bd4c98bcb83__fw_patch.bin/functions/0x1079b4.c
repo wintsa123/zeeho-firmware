@@ -1,4 +1,4 @@
-// 功能：功能未能确认。在临界区对连接时点做 28 位回绕计算和 625 周期换算，比较多个调度窗口，退出时恢复原中断状态。
+// 功能：实现 entry_001079b4：处理相关业务逻辑；调用 isCurrentModePrivileged、isIRQinterruptsEnabled、disableIRQinterrupts、func_0x00081804、func_0x000d8254，操作全局量 LAB_001079fc、LAB_00107a08，根据条件分支处理，包含循环遍历。
 // 名称：entry_001079b4
 // 地址：0x1079b4
 // 组件：fw_patch.bin

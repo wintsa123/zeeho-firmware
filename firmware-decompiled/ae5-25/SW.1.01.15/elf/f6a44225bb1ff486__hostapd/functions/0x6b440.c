@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x910 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、completed、FUN_00032538、FUN_00069e9e、FUN_000338a0，使用字符串 "DPP: Configuration exchange completed (ok=%d)"，并访问全局量 LAB_00069f30_1，根据条件分支处理。
 // 名称：FUN_0006b440
 // 地址：0x6b440
 // 组件：hostapd

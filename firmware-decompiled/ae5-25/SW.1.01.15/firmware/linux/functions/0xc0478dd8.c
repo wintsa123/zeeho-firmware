@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：从指定 node 遍历 list_lru：选择对应 list_lru_one 并调用 __list_lru_walk_one 处理至多 nr_to_walk 个对象，返回处理数量。
 // 名称：list_lru_walk_node
 // 地址：0xc0478dd8
 // 组件：Linux

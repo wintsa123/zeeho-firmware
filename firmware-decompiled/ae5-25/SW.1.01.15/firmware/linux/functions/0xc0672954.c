@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_recv_error、__skb_recv_datagram 的调用。
+// 功能：UDP 接收主流程：MSGPEEK 时读取错误队列，skb_recv_datagram 取包，按 peek 偏移与截断标志复制数据并校验 skb 校验和，填充来源地址、时间戳与控制消息，最后释放 skb 并处理重试计数。
 // 名称：udp_recvmsg
 // 地址：0xc0672954
 // 组件：Linux

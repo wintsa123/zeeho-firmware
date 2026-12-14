@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_warn、memdup_user 的调用。
+// 功能：通过 hidraw 发送报告：校验长度 2..8192，复制用户缓冲，再调用驱动的 raw_request 或 output_report。
 // 名称：hidraw_send_report
 // 地址：0xc060c80c
 // 组件：Linux

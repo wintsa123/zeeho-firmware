@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、PrintXmlTestsList 的调用。
+// 功能：生成匹配过滤器测试列表的 XML 文档并通过 PrintXmlTestsList 输出。
 // 名称：ListTestsMatchingFilter
 // 地址：0xadee2
 // 组件：libtesting-resources.so

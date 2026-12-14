@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear、_M_root 的调用。
+// 功能：实现 _M_move_assign：设置、写入或发送数据；调用 clear、_M_root、_M_move_data、_M_get_Node_allocator、std::_Rb_tree_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>>，根据条件分支处理。
 // 名称：_M_move_assign
 // 地址：0x198bbc
 // 组件：libalibabacloud-oss-cpp-sdk.so

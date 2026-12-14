@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xdr_opaque 的调用。
+// 功能：实现 xdr_authdes_verf：处理相关业务逻辑；调用 xdr_opaque，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xdr_authdes_verf
 // 地址：0x41e20f64
 // 组件：libc-2.30.so

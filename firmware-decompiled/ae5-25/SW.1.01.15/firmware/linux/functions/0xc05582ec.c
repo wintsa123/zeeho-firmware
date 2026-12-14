@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_ldisc_ref、mutex_lock 的调用。
+// 功能：flip buffer 工作函数：取 ldisc 引用，持 buf lock 遍历 tty_buffer 链表，把数据经 tty_ldisc_receive_buf 交付线路规程，消费完的节点释放，最后释放引用
 // 名称：flush_to_ldisc
 // 地址：0xc05582ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rindex 的调用。
+// 功能：实现 basename：处理相关业务逻辑；调用 rindex，根据条件分支处理，返回处理结果。
 // 名称：basename
 // 地址：0x41dccbbc
 // 组件：libc-2.30.so

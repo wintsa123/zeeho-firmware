@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0002eec8、avio_seek、SBORROW4、avio_read、avio_r8，使用字符串 "Unknown string %s / %s "，并访问全局量 LAB_00072290，根据条件分支处理。
 // 名称：FUN_000720a4
 // 地址：0x720a4
 // 组件：libavformat.so.56.15.102

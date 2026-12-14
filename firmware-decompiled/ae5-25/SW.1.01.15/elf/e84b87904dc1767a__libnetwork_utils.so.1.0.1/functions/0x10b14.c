@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、getifaddrs 的调用。
+// 功能：实现 Network_getLocalAddrIpv4：查询、读取或获取所需数据；调用 FUN_000108b4、__android_log_print、getifaddrs、X、strcmp，使用字符串 "local_address"，并访问全局量 LAB_00010c3a，根据条件分支处理。
 // 名称：Network_getLocalAddrIpv4
 // 地址：0x10b14
 // 组件：libnetwork_utils.so.1.0.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：共享指针动态向下转型：把 Module 共享指针转为 InfoModulePlugin 并处理 QObject 弱引用计数。
 // 名称：qSharedPointerDynamicCast<InfoModulePlugin,spappframework::Module>
 // 地址：0x41e94f4c
 // 组件：libcomviews.so.1.0.0

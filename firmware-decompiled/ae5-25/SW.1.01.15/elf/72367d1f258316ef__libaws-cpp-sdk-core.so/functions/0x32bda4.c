@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：以 content-type 为键调用响应头写入虚方法设置内容类型
 // 名称：SetContentType
 // 地址：0x32bda4
 // 组件：libaws-cpp-sdk-core.so

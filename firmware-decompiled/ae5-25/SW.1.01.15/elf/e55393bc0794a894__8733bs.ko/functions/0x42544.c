@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_READ、printk 的调用。
+// 功能：实现 pwr_rpwm_timeout_handler：执行同步、等待或加解锁操作；调用 ATOMIC_READ、printk、queue_work_on，使用字符串 "%s%sRTW: +%s: rpwm=0x%02X cpwm=0x%02X "，根据条件分支处理，读写参数对象字段。
 // 名称：pwr_rpwm_timeout_handler
 // 地址：0x42544
 // 组件：8733bs.ko

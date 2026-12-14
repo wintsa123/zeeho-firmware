@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 DAT_0015ac74 的操作。
+// 功能：分配并返回下一个 AVRCP 事务标识/CID 计数器值。
 // 名称：avrcp_get_next_cid
 // 地址：0x63d94
 // 组件：libbt-ipc.so

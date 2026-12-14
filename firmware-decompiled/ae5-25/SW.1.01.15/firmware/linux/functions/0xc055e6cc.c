@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放控制台 unimap 的所有页表、行表与描述结构。
 // 名称：con_release_unimap
 // 地址：0xc055e6cc
 // 组件：Linux

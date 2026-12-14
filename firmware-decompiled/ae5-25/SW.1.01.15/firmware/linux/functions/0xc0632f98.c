@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：解析 FDB 条目的 NDA_VLAN 属性：要求属性类型为 NDA_VLAN，VID 取值 1..4094，输出解析后的 VLAN ID，非法时打印错误并返回 -EINVAL。
 // 名称：fdb_vid_parse
 // 地址：0xc0632f98
 // 组件：Linux

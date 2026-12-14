@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h1_connection_lock_synced_data、aws_http_connection_get_next_stream_id 的调用。
+// 功能：激活 H1 流：加锁检查连接无错误且流未分配 id 后申请下一个流 id，把流挂入新建流链表，设置调度标志并在需要时用 aws_channel_schedule_task_now 调度连接跨线程任务
 // 名称：aws_h1_stream_activate
 // 地址：0x42a2d4
 // 组件：libaws-cpp-sdk-core.so

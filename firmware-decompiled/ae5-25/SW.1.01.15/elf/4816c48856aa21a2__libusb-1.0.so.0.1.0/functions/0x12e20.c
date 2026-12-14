@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x28 处的操作。
+// 功能：实现 libusb_set_auto_detach_kernel_driver：清理、释放相关资源或注销对象；调用 block，读写参数对象字段，返回处理结果。
 // 名称：libusb_set_auto_detach_kernel_driver
 // 地址：0x12e20
 // 组件：libusb-1.0.so.0.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear、allocator 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 clear、allocator、std::__cxx11::string::string、insert、std::__cxx11::string::~string，使用字符串 "indentation"。
 // 名称：FUN_001c3680
 // 地址：0x1c3680
 // 组件：libalibabacloud-oss-cpp-sdk.so

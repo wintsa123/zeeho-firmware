@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_signal、__sigqueue_alloc 的调用。
+// 功能：向任务或进程发送信号：准备信号、检查 pending 位、分配 sigqueue、填充 siginfo、更新 pending 位图、调用 complete_signal 并唤醒等待者。
 // 名称：__send_signal.constprop.0
 // 地址：0xc0425960
 // 组件：Linux

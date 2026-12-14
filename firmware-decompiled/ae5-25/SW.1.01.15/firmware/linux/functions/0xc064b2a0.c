@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nf_reinject、__local_bh_enable_ip 的调用。
+// 功能：清理 nfqnetlink 实例队列中的排队报文：遍历实例的 queue_list，按回调（单包 id 或设备）筛选条目，摘除后调用 nf_reinject 以指定裁决码回收，若过滤不匹配则放回继续。
 // 名称：nfqnl_flush
 // 地址：0xc064b2a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的解析路径（uart_parse_earlycon），调用 simple_strtoull。
+// 功能：解析 earlycon 参数：识别 mmio/mmio16/mmio32/mmio32be/mmio32native/io 前缀，解析 MMIO 地址与寄存器宽度，并返回剩余选项字符串。
 // 名称：uart_parse_earlycon
 // 地址：0xc0564164
 // 组件：Linux

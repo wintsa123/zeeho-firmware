@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdrom_get_disc_info、cdrom_get_track_info_constprop_0 的调用。
+// 功能：处理 CDROMNEXTLWRITABLE：读取 disc 与 track 信息并调用最后写入地址计算，得到下一可写地址回传用户。
 // 名称：mmc_ioctl_cdrom_next_writable
 // 地址：0xc05b73d8
 // 组件：Linux

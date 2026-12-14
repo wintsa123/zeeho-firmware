@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __irq_get_desc_lock、irq_disable 的调用。
+// 功能：递增 IRQ 描述符的 disable_depth，首次禁用时立即调用 irq_disable 屏蔽中断且不等待处理完成
 // 名称：__disable_irq_nosync
 // 地址：0xc043f0a4
 // 组件：Linux

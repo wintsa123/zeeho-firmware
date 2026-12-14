@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙电话 slot_local_bt_name 中可见请求重绘。
+// 功能：本地蓝牙名称槽：把收到的名称保存到 this+0xe0 并触发界面刷新。
 // 名称：slot_local_bt_name
 // 地址：0x1503c0
 // 组件：libdashclustoractivity.so

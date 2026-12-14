@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 xmlXPtrNewCollapsedRange：初始化、分配或创建对象并建立所需关联；调用 FUN_00063bbe，使用字符串 "allocating range"，根据条件分支处理，返回处理结果。
 // 名称：xmlXPtrNewCollapsedRange
 // 地址：0x64068
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、snprintf 的调用。
+// 功能：分页转储寄存器内容：逐寄存器判断 readable/cached 后读取并格式化十六进制值，拷贝到用户缓冲并更新文件偏移。
 // 名称：regmap_read_debugfs
 // 地址：0xc058ffc8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_rf_reg、odm_get_rf_reg 的调用。
+// 功能：实现 phydm_clear_kfree_to_rf_8821c：清理、释放相关资源或注销对象；调用 odm_set_rf_reg、odm_get_rf_reg、printk，使用字符串 "%s%sRTW: [RF] [kfree] 8821c 0x55[19:14]=0x%X …"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_clear_kfree_to_rf_8821c
 // 地址：0xf6232
 // 组件：8733bs.ko

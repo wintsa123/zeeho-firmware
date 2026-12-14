@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_00018690、FUN_0001f8b0，操作全局量 DAT_00097f48、DAT_00097f44，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00018efc
 // 地址：0x18efc
 // 组件：libubsan.so.1.0.0

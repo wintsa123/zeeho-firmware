@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close 的调用。
+// 功能：关闭套接字文件描述符：param_1 非空且 *param_1 不等于 -1 时调用 close 关闭，最终返回 0。
 // 名称：FUN_004f8d98
 // 地址：0x4f8d98
 // 组件：libaws-cpp-sdk-core.so

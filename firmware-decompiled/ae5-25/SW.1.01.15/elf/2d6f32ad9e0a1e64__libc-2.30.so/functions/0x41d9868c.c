@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、unsetenv 的调用。
+// 功能：实现 putenv：处理相关业务逻辑；调用 strchr、unsetenv、__libc_alloca_cutoff、strndup、FUN_41d98724，根据条件分支处理，返回处理结果。
 // 名称：putenv
 // 地址：0x41d9868c
 // 组件：libc-2.30.so

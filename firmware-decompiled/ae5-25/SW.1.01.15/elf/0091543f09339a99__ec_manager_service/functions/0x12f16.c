@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：调用 ECManagerService 的 +0x184 回调对象（ECManagerAccControlHandle）虚表 +0xc 方法，传入参数 0 并返回 0。
 // 名称：FUN_00012f16
 // 地址：0x12f16
 // 组件：ec_manager_service

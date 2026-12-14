@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ASN1_OBJECT_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OBJ_obj2nid、ASN1_OBJECT_new、CRYPTO_free、CRYPTO_malloc、ERR_put_error，使用字符串 "crypto/asn1/a_object.c"，并访问全局量 LAB_00068bbe，根据条件分支处理。
 // 名称：FUN_00068ad0
 // 地址：0x68ad0
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_strequal、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000495b4、thunk_FUN_00023ad8、FUN_00023c48、curl_strequal、strcmp，使用字符串 "Cookie"，并访问全局量 LAB_0002f7f4，根据条件分支处理。
 // 名称：FUN_0002f7b8
 // 地址：0x2f7b8
 // 组件：libcurl.so

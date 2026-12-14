@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000955f8。
+// 功能：实现 rtw_hal_get_rsvd_page_num：查询、读取或获取所需数据；调用 FUN_000955f8，返回处理结果。
 // 名称：rtw_hal_get_rsvd_page_num
 // 地址：0x95d24
 // 组件：8733bs.ko

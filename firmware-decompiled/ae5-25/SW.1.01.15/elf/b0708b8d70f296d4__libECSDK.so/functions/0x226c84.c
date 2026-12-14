@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_check_purpose、ASN1_OCTET_STRING_cmp 的调用。
+// 功能：实现 cms_keyid_cert_cmp：处理相关业务逻辑；调用 X509_check_purpose、ASN1_OCTET_STRING_cmp，根据条件分支处理，返回处理结果。
 // 名称：cms_keyid_cert_cmp
 // 地址：0x226c84
 // 组件：libECSDK.so

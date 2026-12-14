@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xdr_u_long、xdr_enum 的调用。
+// 功能：实现 xdr_replymsg：处理相关业务逻辑；调用 xdr_u_long、xdr_enum、xdr_union，操作全局量 DAT_41e61018，根据条件分支处理，返回处理结果。
 // 名称：xdr_replymsg
 // 地址：0x41e1ff8c
 // 组件：libc-2.30.so

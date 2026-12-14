@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：从 PEM 文本提取 BEGIN/END 之间的数据并 Base64 解码为 DER 字节缓冲
 // 名称：FUN_004858f8
 // 地址：0x4858f8
 // 组件：libaws-cpp-sdk-core.so

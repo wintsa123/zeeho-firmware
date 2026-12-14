@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 up_write、mutex_unlock 的调用。
+// 功能：解除 lock_rename 的加锁：对返回的父目录释放 mutex_unlock，并对两个目录分别 up_write 释放 i_rwsem 写锁。
 // 名称：unlock_rename
 // 地址：0xc049aef4
 // 组件：Linux

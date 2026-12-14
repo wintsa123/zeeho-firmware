@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::RepeatedPtrFieldBase::Reserve、CodeGeneratorResponse_File::CodeGeneratorResponse_File 的调用。
+// 功能：实现 Open：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::compiler::GeneratorResponseContext::Open、google::protobuf::internal::RepeatedPtrFieldBase::Reserve、operator_new、CodeGeneratorResponse_File::CodeGeneratorResponse_File、std::__cxx11::string::_M_assign，根据条件分支处理，读…
 // 名称：Open
 // 地址：0x3d808
 // 组件：libprotoc.so.8.0.0

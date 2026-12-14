@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_InitBuffer、WebRtc_InitDelayEstimator 的调用。
+// 功能：实现 WebRtcAecm_InitCore：初始化、分配或创建对象并建立所需关联；调用 WebRtc_InitBuffer、memset、WebRtc_InitDelayEstimator、WebRtcAecm_InitEchoPathCore、nControlImpl::ProcessCaptureAudio，使用字符串 "nControlImpl::ProcessCaptureAudio(webrtc::Aud…"，并访问全局量 DAT_00045288，根据条件分支处理。
 // 名称：WebRtcAecm_InitCore
 // 地址：0x2f832
 // 组件：libwapm.so

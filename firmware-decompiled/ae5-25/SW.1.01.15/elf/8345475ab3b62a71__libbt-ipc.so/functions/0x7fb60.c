@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：返回 AEC 实例内部 AEC 核心指针供上层直接访问。
 // 名称：WebRtcAec_aec_core
 // 地址：0x7fb60
 // 组件：libbt-ipc.so

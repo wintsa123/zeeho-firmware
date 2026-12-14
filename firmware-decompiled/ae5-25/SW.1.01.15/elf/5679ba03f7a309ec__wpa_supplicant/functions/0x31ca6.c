@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_00020e90。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_00020e90、FUN_00020f40、FUN_00020f7a、FUN_000250fc，使用字符串 "DPP: No Configurator instance selected for th…"，并访问全局量 LAB_00031cb6，按多分支选择处理路径。
 // 名称：FUN_00031ca6
 // 地址：0x31ca6
 // 组件：wpa_supplicant

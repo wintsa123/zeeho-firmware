@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 keyctl_instantiate_key_common、import_single_range 的调用。
+// 功能：KEYCTL_INSTANTIATE 入口：用 import_single_range 把用户态负载缓冲区包装为 iov_iter，然后调用 keyctl_instantiate_key_common 完成实例化流程。
 // 名称：keyctl_instantiate_key
 // 地址：0xc0501aac
 // 组件：Linux

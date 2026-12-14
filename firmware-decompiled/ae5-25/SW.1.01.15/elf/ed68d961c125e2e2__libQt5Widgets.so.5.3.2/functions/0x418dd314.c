@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::deleteLater、QCoreApplication::sendPostedEvents 的调用。
+// 功能：实现 qFadeEffect：处理相关业务逻辑；调用 QObject::deleteLater、QCoreApplication::sendPostedEvents、operator_new、FUN_418dcbc0、FUN_4186e0fe，使用字符串 "2timeout()"，并访问全局量 DAT_41a3a624，根据条件分支处理。
 // 名称：qFadeEffect
 // 地址：0x418dd314
 // 组件：libQt5Widgets.so.5.3.2

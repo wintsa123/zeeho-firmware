@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 end、QtPrivate::RefCount::ref 的调用。
+// 功能：QVector<QString>::takeLast：取出末尾活动名的副本并从队列移除，共享数据时分离后处理。
 // 名称：takeLast
 // 地址：0x41f9ed76
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 signal：执行同步、等待或加解锁操作；调用 QSignalTransition::signal、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：signal
 // 地址：0x415c9f66
 // 组件：libQt5Core.so.5.3.2

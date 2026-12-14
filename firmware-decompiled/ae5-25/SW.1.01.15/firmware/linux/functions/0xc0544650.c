@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nla_reserve、mmiocpy 的调用。
+// 功能：向 skb 写入普通 netlink 属性负载：用 __nla_reserve 预留并 mmiocpy 复制数据，不检查空间。
 // 名称：__nla_put
 // 地址：0xc0544650
 // 组件：Linux

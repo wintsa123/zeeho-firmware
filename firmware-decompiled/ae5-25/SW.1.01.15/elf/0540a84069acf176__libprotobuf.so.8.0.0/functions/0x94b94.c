@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：实现 Print：初始化全局对象并登记析构回调；调用 google::protobuf::io::Printer::Print、DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release、__aeabi_atexit，操作全局量 DAT_000c1520、DAT_000c1530，根据条件分支处理，返回处理结果。
 // 名称：Print
 // 地址：0x94b94
 // 组件：libprotobuf.so.8.0.0

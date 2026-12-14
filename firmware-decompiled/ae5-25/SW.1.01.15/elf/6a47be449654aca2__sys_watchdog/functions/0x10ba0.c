@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fprintf、memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、memset、FUN_00010f24、FUN_00010f78，使用字符串 "raw[%s] "。
 // 名称：FUN_00010ba0
 // 地址：0x10ba0
 // 组件：sys_watchdog

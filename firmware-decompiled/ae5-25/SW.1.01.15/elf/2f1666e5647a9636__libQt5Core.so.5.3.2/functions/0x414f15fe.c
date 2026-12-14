@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 year 的调用。
+// 功能：实现 dayOfYear：处理相关业务逻辑；调用 QDate::dayOfYear、FUN_414f5570、year、FUN_414f1170，根据条件分支处理，返回处理结果。
 // 名称：dayOfYear
 // 地址：0x414f15fe
 // 组件：libQt5Core.so.5.3.2

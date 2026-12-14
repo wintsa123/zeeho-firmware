@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS7_new、ERR_put_error 的调用。
+// 功能：实现 PKCS7_sign：转换、编码或序列化数据；调用 PKCS7_new、ERR_put_error、PKCS7_set_type、PKCS7_content_new、PKCS7_sign_add_signer，使用字符串 "crypto/pkcs7/pk7_smime.c"，根据条件分支处理，包含循环遍历。
 // 名称：PKCS7_sign
 // 地址：0x12eb90
 // 组件：libcrypto.so.1.1

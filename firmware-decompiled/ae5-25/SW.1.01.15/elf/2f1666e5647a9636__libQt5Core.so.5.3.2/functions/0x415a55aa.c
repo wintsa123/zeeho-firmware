@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x10 处的操作。
+// 功能：实现 fromRelocatableData：处理相关业务逻辑；调用 QMetaObjectBuilder::fromRelocatableData，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：fromRelocatableData
 // 地址：0x415a55aa
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EndpointParameter 的调用。
+// 功能：销毁 ClientContextParameters 设置阶段的临时 EndpointParameter 对象并返回地址。
 // 名称：FUN_0038455a
 // 地址：0x38455a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、proc_doulongvec_minmax 的调用。
+// 功能：mmap_min_addr 的 sysctl 写处理：写操作且不具备 CAP_SYS_RAWIO 时返回 -EPERM，否则调用 proc_doulongvec_minmax 处理数值并更新全局 mmap_min_addr（重置为默认 0x1000 的阈值处理）。
 // 名称：mmap_min_addr_handler
 // 地址：0xc0504580
 // 组件：Linux

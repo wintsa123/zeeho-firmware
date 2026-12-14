@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __filemap_fdatawait_range、filemap_check_errors 的调用。
+// 功能：等待指定范围的回写页完成，并合并 filemap_check_errors 返回的错误码。
 // 名称：filemap_fdatawait_range
 // 地址：0xc04616dc
 // 组件：Linux

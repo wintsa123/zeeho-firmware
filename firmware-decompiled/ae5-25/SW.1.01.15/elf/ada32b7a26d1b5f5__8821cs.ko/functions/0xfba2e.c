@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_4byte、odm_read_1byte 的调用。
+// 功能：实现 _iqk_indirect_write_reg：设置、写入或发送数据；调用 odm_write_4byte、odm_read_1byte、_iqk_indirect_read_reg，操作全局量 LAB_000fba5e，根据条件分支处理，包含循环遍历。
 // 名称：_iqk_indirect_write_reg
 // 地址：0xfba2e
 // 组件：8821cs.ko

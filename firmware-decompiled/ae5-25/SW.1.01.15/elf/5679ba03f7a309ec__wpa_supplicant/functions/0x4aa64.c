@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x40 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000204c8、memset、FUN_00048c60、FUN_000c47ec、FUN_000ce238，使用字符串 "P2P: Driver did not support fetching of all s…"，并访问全局量 DAT_00149fcc，根据条件分支处理。
 // 名称：FUN_0004aa64
 // 地址：0x4aa64
 // 组件：wpa_supplicant

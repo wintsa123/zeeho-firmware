@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 back_insert_iterator 的调用。
+// 功能：构造绑定到 vector<unsigned char> 的 std::back_insert_iterator，通过 push_back 向末尾追加后续写入元素。
 // 名称：back_inserter<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // 地址：0x3644fa
 // 组件：libaws-cpp-sdk-core.so

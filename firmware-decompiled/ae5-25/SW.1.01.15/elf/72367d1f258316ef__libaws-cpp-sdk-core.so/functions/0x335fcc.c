@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：请求结束处理：输出完成日志、汇总上下文和指标并发送 CSM 尝试数据，然后释放上下文
 // 名称：OnFinish
 // 地址：0x335fcc
 // 组件：libaws-cpp-sdk-core.so

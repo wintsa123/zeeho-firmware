@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_socket_set_buffer_size、nl_geterror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nl_socket_set_buffer_size、nl_geterror、FUN_000337a0、nl_socket_set_nonblocking、nl_socket_get_fd，使用字符串 "nl80211: Could not set nl_socket RX buffer si…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00047b44
 // 地址：0x47b44
 // 组件：hostapd

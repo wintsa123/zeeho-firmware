@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_find_alg、crypto_mod_put 的调用。
+// 功能：查询指定名称与类型/掩码的加密算法是否存在：调用 crypto_find_alg 查找，成功则 crypto_mod_put 并返回 1，失败返回 0。
 // 名称：crypto_type_has_alg
 // 地址：0xc0505d0c
 // 组件：Linux

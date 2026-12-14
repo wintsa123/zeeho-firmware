@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、__aeabi_uidiv 的调用。
+// 功能：实现 natTraversalHandlePortMapReply：解析输入并执行相应处理流程；调用 LogMsgWithLevel、__aeabi_uidiv，使用字符串 "UDP"，并访问全局量 LAB_0014a6aa，根据条件分支处理。
 // 名称：natTraversalHandlePortMapReply
 // 地址：0x14a5d0
 // 组件：libECSDK.so

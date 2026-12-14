@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验链表结构有效性：检查 head.next 非空、head.prev 为空、tail.next 为空、tail.prev 非空。
 // 名称：FUN_00424dfc
 // 地址：0x424dfc
 // 组件：libaws-cpp-sdk-core.so

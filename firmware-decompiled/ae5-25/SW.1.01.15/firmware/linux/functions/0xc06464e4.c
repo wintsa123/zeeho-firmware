@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：判断指定 netlink 协议表某组播组是否有订阅者：校验调用者为内核 socket，读取 table->listeners 位图中 group-1 对应的位并返回 0/1。
 // 名称：netlink_has_listeners
 // 地址：0xc06464e4
 // 组件：Linux

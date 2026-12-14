@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextDecoder、QByteArray::clear 的调用。
+// 功能：实现 fromRawData：处理相关业务逻辑；调用 QXmlInputSource::fromRawData、QTextDecoder::~QTextDecoder、operator_delete、QByteArray::clear、QString::clear，使用字符串 "encoding"，并访问全局量 LAB_00022f42，根据条件分支处理。
 // 名称：fromRawData
 // 地址：0x22ea8
 // 组件：libQt5Xml.so.5.3.2

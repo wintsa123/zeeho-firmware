@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：发送 HFP ATA 接听 AT 命令的接口占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BTPhoneMgr_SendATCmd_ATA
 // 地址：0x36c60
 // 组件：libbt-ipc.so

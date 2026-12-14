@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __alloc_on_copy<std::allocator<AlibabaCloud::OSS::InventoryOptionalField>>：初始化、分配或创建对象并建立所需关联；调用 std::allocator<AlibabaCloud::OSS::InventoryOptionalField> >、std::__alloc_on_copy<std::allocator<AlibabaCloud::OSS::InventoryOptionalField>>、__do_alloc_on_cop…
 // 名称：__alloc_on_copy<std::allocator<AlibabaCloud::OSS::InventoryOptionalField>>
 // 地址：0x1e98d2
 // 组件：libalibabacloud-oss-cpp-sdk.so

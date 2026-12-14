@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sws_allocVec、memcpy 的调用。
+// 功能：实现 sws_cloneVec：复制、移动或整理数据；调用 sws_allocVec、memcpy，根据条件分支处理，返回处理结果。
 // 名称：sws_cloneVec
 // 地址：0x408b4
 // 组件：libswscale.so.3.1.101

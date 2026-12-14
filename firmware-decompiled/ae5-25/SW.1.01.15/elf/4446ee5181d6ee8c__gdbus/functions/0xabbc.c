@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_option_group_new、g_option_group_set_translation_domain 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_option_group_new、g_option_group_set_translation_domain、g_option_group_add_entries，使用字符串 "connection"，并访问全局量 DAT_0001033c，返回处理结果。
 // 名称：FUN_0000abbc
 // 地址：0xabbc
 // 组件：gdbus

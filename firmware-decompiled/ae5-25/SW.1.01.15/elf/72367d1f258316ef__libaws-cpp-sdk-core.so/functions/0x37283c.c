@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、__assert_fail 的调用。
+// 功能：BearerTokenAuthSignerProvider 的 AddSigner 实现：把认证方案名与签名器工厂/实例注册到签名器映射表，并处理同名覆盖。
 // 名称：AddSigner
 // 地址：0x37283c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count、DoSinglePartUpload 的调用。
+// 功能：TransferManager::DoSinglePartUpload（文件重载）：根据句柄记录的文件路径打开输入流并转调流版单分片上传。
 // 名称：DoSinglePartUpload
 // 地址：0x3a39c
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、arm_copy_from_user 的调用。
+// 功能：实现 proc_set_tx_deauth：设置、写入或发送数据；调用 printk、arm_copy_from_user、sscanf、__memzero、get_my_bssid，使用字符串 "%s%sRTW: argument size is more than 2 "，并访问全局量 LAB_00021adc，根据条件分支处理。
 // 名称：proc_set_tx_deauth
 // 地址：0x21a64
 // 组件：8733bs.ko

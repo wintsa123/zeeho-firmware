@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_5 < 1。
+// 功能：实现 MPEG2_Dual_Prime_Arithmetic：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x5f0、0x5f4。
 // 名称：MPEG2_Dual_Prime_Arithmetic
 // 地址：0x14520
 // 组件：libidirectfbimageprovider_mpeg2.so

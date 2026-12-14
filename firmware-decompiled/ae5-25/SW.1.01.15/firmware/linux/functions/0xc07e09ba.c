@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：初始化早期 ioremap 固定槽位表(early_ioremap_init)：检查 7 个槽位指针数组(&DAT_c07fb614 起)是否已被占用，若已占用调用 warn_slowpath_null("mm/early_ioremap.c",0x48) 告警；随后把 7 个固定虚拟地址槽写入表(DAT_c07fb634..DAT_c07fb64c，地址 0xffe1f000 起以 0x20000 递增)。
 // 名称：early_ioremap_init
 // 地址：0xc07e09ba
 // 组件：Linux

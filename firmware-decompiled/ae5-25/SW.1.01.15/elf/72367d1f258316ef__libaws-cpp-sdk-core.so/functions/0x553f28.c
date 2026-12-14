@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_endpoints_expr_clean_up 的调用。
+// 功能：清理端点规则中的 URL/属性/头部结果数据；入参 param_1，主要调用 aws_endpoints_expr_clean_up、aws_byte_buf_clean_up、aws_hash_table_clean_up，返回无返回值。
 // 名称：aws_endpoints_rule_data_endpoint_clean_up
 // 地址：0x553f28
 // 组件：libaws-cpp-sdk-core.so

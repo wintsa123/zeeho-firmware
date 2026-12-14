@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_target_tx_power 的调用。
+// 功能：实现 proc_get_target_tx_power：查询、读取或获取所需数据；调用 dump_target_tx_power，读写参数对象字段。
 // 名称：proc_get_target_tx_power
 // 地址：0x89cb4
 // 组件：8821cs.ko

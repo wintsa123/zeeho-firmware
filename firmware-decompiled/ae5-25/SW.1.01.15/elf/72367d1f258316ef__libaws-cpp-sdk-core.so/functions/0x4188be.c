@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、aws_credentials_new 的调用。
+// 功能：创建静态凭证提供者：分配 0x18 字节 provider，用传入的访问密钥/会话令牌/过期参数创建 aws_credentials，初始化基类（vtable DAT_0067271c）并保存配置字段，失败释放返回空。
 // 名称：aws_credentials_provider_new_static
 // 地址：0x4188be
 // 组件：libaws-cpp-sdk-core.so

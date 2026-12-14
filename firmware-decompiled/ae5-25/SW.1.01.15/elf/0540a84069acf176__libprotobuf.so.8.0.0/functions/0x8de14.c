@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DebugString_abi_cxx11_ 的调用。
+// 功能：实现 PrintDebugString：输出日志或调试信息；调用 google::protobuf::Message::PrintDebugString、DebugString_abi_cxx11_、printf、operator_delete，使用字符串 "%s"，根据条件分支处理，返回处理结果。
 // 名称：PrintDebugString
 // 地址：0x8de14
 // 组件：libprotobuf.so.8.0.0

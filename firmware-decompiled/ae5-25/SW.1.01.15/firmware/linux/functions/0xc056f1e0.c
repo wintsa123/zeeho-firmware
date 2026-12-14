@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、_PrintCounter 的调用。
+// 功能：输出 vidMem 统计：按 surface type 与 pool 打印 Current/Maximum/Total 表，并调用 _PrintCounter 输出 nonPaged、contiguous、mapUserMemory、mapMemory 四类计数。
 // 名称：_ShowCounters
 // 地址：0xc056f1e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattDisconnectReq_struct、CsrSchedMessagePut 的调用。
+// 功能：实现 CsrBtHogdAppDisconnect：清理、释放相关资源或注销对象；调用 CsrBtGattDisconnectReq_struct、__stack_chk_fail、CsrSchedMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHogdAppDisconnect
 // 地址：0x2c30dc
 // 组件：libGbtsTask.so

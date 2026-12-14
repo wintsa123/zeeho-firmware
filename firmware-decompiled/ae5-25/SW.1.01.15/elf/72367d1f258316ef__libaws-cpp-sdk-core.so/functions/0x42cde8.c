@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_thread_is_callers_thread 的调用。
+// 功能：调用连接的入站请求处理器：确认在通道线程且处于读状态，置位回调进行标志后调用 *(conn+0x3c)(conn,user_data)，结束后清位并返回结果
 // 名称：FUN_0042cde8
 // 地址：0x42cde8
 // 组件：libaws-cpp-sdk-core.so

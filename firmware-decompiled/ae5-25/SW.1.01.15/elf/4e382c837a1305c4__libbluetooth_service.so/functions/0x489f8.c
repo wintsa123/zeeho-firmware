@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 btAudioMgr_allowAudioIn：处理相关业务逻辑；调用 spbt::BpBlueTooth::btAudioMgr_allowAudioIn、__android_log_print，使用字符串 "IBlueTooth"，返回处理结果。
 // 名称：btAudioMgr_allowAudioIn
 // 地址：0x489f8
 // 组件：libbluetooth_service.so

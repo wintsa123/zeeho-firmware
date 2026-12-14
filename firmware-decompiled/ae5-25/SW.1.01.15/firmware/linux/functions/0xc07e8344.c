@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_init_inodecache、register_filesystem 的调用。
+// 功能：初始化 proc 根目录：创建 proc inode 缓存并注册 proc 文件系统，建立 self、thread-self、mounts 链接以及 net、fs、driver、sysvipc、tty、sys 等目录和 nfsd 挂载点。
 // 名称：proc_root_init
 // 地址：0xc07e8344
 // 组件：Linux

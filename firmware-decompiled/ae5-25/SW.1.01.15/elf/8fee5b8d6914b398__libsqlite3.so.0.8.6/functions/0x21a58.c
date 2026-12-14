@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_busy_handler 的调用。
+// 功能：实现 sqlite3_busy_timeout：执行同步、等待或加解锁操作；调用 sqlite3_busy_handler，操作全局量 LAB_000196fc_1，根据条件分支处理，读写参数对象字段。
 // 名称：sqlite3_busy_timeout
 // 地址：0x21a58
 // 组件：libsqlite3.so.0.8.6

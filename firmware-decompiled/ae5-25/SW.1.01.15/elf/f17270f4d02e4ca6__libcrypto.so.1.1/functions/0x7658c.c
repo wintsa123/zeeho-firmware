@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_secure_new、BN_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 BN_secure_new、BN_new、BN_bin2bn、BN_clear_free、BN_free，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007658c
 // 地址：0x7658c
 // 组件：libcrypto.so.1.1

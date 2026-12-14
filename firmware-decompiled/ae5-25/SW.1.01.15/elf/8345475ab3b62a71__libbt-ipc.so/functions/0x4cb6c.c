@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、MessageSendLater 的调用。
+// 功能：处理 BLE Central 加密完成指示：句柄匹配时记录日志并投递0x4d延时消息。
 // 名称：le_central_indicate_encryption
 // 地址：0x4cb6c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DES_encrypt3 的调用。
+// 功能：实现 DES_ede3_ofb64_encrypt：转换、编码或序列化数据；调用 DES_encrypt3，操作全局量 LAB_00227c66，根据条件分支处理，包含循环遍历。
 // 名称：DES_ede3_ofb64_encrypt
 // 地址：0x227b64
 // 组件：libECSDK.so

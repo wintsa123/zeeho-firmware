@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLatin1String::QLatin1String、QString::fromLatin1_helper 的调用。
+// 功能：PlatformControlPrivate::getSDKBranch()：通过内部对象虚函数（vtable+0x38）取 SDK 分支 C 串并转换为 QString 返回。
 // 名称：getSDKBranch
 // 地址：0x3f440
 // 组件：libapis.so.1.0.0

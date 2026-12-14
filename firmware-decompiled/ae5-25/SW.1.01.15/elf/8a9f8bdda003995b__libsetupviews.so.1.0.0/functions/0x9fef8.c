@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupServoVer::clickedSlot：打印退出舵机版本信息日志并关闭界面。
 // 名称：clickedSlot
 // 地址：0x9fef8
 // 组件：libsetupviews.so.1.0.0

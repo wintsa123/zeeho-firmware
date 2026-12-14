@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::Parent、XMLElement::Name 的调用。
+// 功能：以父节点深度计算缩进后打开当前元素，遍历其属性链表逐个 PushAttribute，返回 true 继续遍历子节点。
 // 名称：VisitEnter
 // 地址：0x38a032
 // 组件：libaws-cpp-sdk-core.so

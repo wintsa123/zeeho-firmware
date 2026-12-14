@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：按实际输入长度校验后解析 X.509 证书 DER，返回 OpenSSL X509 句柄
 // 名称：FUN_0047a1b4
 // 地址：0x47a1b4
 // 组件：libaws-cpp-sdk-core.so

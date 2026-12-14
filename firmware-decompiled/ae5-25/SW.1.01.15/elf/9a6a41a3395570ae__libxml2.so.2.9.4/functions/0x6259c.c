@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitParser、htmlSetMetaEncoding 的调用。
+// 功能：实现 htmlSaveFileFormat：转换、编码或序列化数据；调用 xmlInitParser、htmlSetMetaEncoding、xmlParseCharEncoding、xmlFindCharEncodingHandler、__xmlSimpleError，使用字符串 "UTF-8"，并访问全局量 LAB_000625da，根据条件分支处理。
 // 名称：htmlSaveFileFormat
 // 地址：0x6259c
 // 组件：libxml2.so.2.9.4

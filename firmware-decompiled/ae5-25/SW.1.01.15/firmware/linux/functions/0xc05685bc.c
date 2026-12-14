@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、module_put 的调用。
+// 功能：删除已注册的 random_ready 回调：加锁从回调链表移除并释放模块引用。
 // 名称：del_random_ready_callback
 // 地址：0xc05685bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 DAT_00097f40 的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00023d54、FUN_0002a4d0，使用字符串 "FATAL: %s: internal allocator is out of memor…"，并访问全局量 DAT_00097f40。
 // 名称：FUN_00018ec8
 // 地址：0x18ec8
 // 组件：libubsan.so.1.0.0

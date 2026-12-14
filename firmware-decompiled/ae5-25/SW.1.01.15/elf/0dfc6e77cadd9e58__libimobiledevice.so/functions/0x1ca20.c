@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_receive_plist、strcmp 的调用。
+// 功能：实现 device_link_service_version_exchange：处理相关业务逻辑；调用 property_list_service_receive_plist、FUN_0001c940、strcmp、free、plist_array_get_size，使用字符串 "Did not receive initial message from device!"，并访问全局量 LAB_0001ca58，根据条件分支处理。
 // 名称：device_link_service_version_exchange
 // 地址：0x1ca20
 // 组件：libimobiledevice.so

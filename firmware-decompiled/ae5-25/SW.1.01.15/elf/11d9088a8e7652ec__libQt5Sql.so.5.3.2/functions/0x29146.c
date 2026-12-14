@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlRecord::QSqlRecord、QSqlTableModel::insertRowIntoTable 的调用。
+// 功能：实现 insertRowIntoTable：设置、写入或发送数据；调用 QSqlRelationalTableModel::insertRowIntoTable、QSqlRecord::QSqlRecord、FUN_00029084、QSqlTableModel::insertRowIntoTable、QSqlRecord::~QSqlRecord，返回处理结果。
 // 名称：insertRowIntoTable
 // 地址：0x29146
 // 组件：libQt5Sql.so.5.3.2

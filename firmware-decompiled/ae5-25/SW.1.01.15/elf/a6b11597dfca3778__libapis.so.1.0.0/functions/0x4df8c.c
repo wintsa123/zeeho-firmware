@@ -1,4 +1,4 @@
-// 功能：功能未能确认；apis otaEndMessage 中可见启动定时器。
+// 功能：处理 OTA 结束请求：按 this[0xb1] 完成标志回包；完整接收时校验 update.zip 的 MD5，解压并调用 verifyUpdateFile 校验升级包，检查车辆条件后发送校验结果并启动重发定时器。
 // 名称：otaEndMessage
 // 地址：0x4df8c
 // 组件：libapis.so.1.0.0

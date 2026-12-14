@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _atomic_dec_and_lock、rb_erase 的调用。
+// 功能：释放 key_user 引用：通过 _atomic_dec_and_lock 递减内部计数，归零时从 key_user_tree 摘除并 kfree。
 // 名称：key_user_put
 // 地址：0xc04ffcac
 // 组件：Linux

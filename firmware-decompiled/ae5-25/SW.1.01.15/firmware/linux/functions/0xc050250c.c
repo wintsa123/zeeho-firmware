@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、HintPreloadData 的调用。
+// 功能：按键 id 查找用户密钥：处理 KEY_SPEC_THREAD/PROCESS/SESSION/USER 等特殊 id（按需安装或创建 keyring、加入会话），调用 key_lookup 获取 key 后校验权限、有效性并返回带引用的 key。
 // 名称：lookup_user_key
 // 地址：0xc050250c
 // 组件：Linux

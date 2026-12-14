@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：创建 unix 套接字对象：分配 sock、初始化锁/队列/等待项并插入全局表。
 // 名称：unix_create1
 // 地址：0xc0695cbc
 // 组件：Linux

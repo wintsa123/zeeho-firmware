@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shash_prepare_alg、crypto_register_instance 的调用。
+// 功能：注册 shash 实例：调用 shash_prepare_alg 准备实例参数后调用 crypto_register_instance。
 // 名称：shash_register_instance
 // 地址：0xc0509394
 // 组件：Linux

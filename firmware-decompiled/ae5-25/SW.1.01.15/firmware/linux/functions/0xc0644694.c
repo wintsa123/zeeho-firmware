@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：清空 u32 哈希节点内所有 knode：遍历桶链表，逐个通知硬件卸载删除、解链并通过 call_rcu_sched 延迟释放节点，最后清空桶数组。
 // 名称：u32_clear_hnode
 // 地址：0xc0644694
 // 组件：Linux

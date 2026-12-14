@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、qt_metatype_id 的调用。
+// 功能：QMetaTypeId<QSequentialIterableImpl>::qt_metatype_id：动态注册 QtMetaTypePrivate::QSequentialIterableImpl 元类型并返回类型 ID。
 // 名称：qt_metatype_id
 // 地址：0xa5178
 // 组件：libsetupviews.so.1.0.0

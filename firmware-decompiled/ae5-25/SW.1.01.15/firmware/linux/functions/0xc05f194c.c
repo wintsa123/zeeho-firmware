@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_update_current_freq 的调用。
+// 功能：启动 policy 的调速器：先更新当前频率，再调用 governor->start 回调。
 // 名称：cpufreq_start_governor
 // 地址：0xc05f194c
 // 组件：Linux

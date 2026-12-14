@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 194 · 未确认 34 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 194 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/gst-inspect-1.0`
 
@@ -17,8 +17,8 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0xae64](functions/0xae64.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0xa718](functions/0xa718.c) 调用 FUN\_0000aea0 并返回其结果。
-- [0xaea0](functions/0xaea0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0xaf98](functions/0xaf98.c) 内部函数：作为内部辅助例程执行数据处理；调用 g\_string\_insert\_c，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0xb058](functions/0xb058.c) 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_version\_string、g\_get\_prgname、g\_print、g\_free、exit，使用字符串 "%s version %d.%d.%d "，并访问全局量 DAT\_00019664，根据条件分支处理。
 
 ## 调用线索
 

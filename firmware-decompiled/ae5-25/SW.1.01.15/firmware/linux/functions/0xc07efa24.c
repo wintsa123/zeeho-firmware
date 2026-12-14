@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys、register_gifconf 的调用。
+// 功能：初始化 IPv4 网络设备配置子系统：清空 in_dev 哈希、注册 pernet 子系统和 netdevice/inetaddr 通知器、注册 gifconf 与 rtnl 消息处理器，并调度地址检查工作。
 // 名称：devinet_init
 // 地址：0xc07efa24
 // 组件：Linux

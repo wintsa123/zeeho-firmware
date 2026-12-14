@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__init_waitqueue_head 的调用。
+// 功能：初始化 rcu_sync 结构：清零并将 gp_state 置为 GP_IDLE，初始化等待队列
 // 名称：rcu_sync_init
 // 地址：0xc0442b18
 // 组件：Linux

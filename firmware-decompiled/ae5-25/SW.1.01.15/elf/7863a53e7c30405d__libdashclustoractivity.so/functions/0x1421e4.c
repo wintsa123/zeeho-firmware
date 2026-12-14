@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、QString::QString 的调用。
+// 功能：返回上级菜单：切换到 "SystemSet" 页面。
 // 名称：LeftOperator
 // 地址：0x1421e4
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算算法扩展大小：返回 alg->cra_ctxsize（+0x18）加上对齐掩码按 64 字节对齐后的偏移（alignmask & ~63），用于 TFM 上下文对齐分配。
 // 名称：crypto_alg_extsize
 // 地址：0xc05058a8
 // 组件：Linux

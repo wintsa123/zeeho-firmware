@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：解冻进程：恢复 oom_killer 与 usermodehelper、thaw_workqueues，唤醒冻结的 workqueue，遍历任务调用 __thaw_task 并用 schedule 等待全部恢复。
 // 名称：thaw_processes
 // 地址：0xc043bef4
 // 组件：Linux

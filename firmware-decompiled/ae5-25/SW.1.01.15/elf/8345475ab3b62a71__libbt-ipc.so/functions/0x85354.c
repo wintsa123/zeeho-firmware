@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorUnzip、VectorCopyLong 的调用。
+// 功能：执行 AGC 语音活动检测：计算短时能量、抽取子带能量并平滑更新语音概率/门限状态。
 // 名称：WebRtcAgc_ProcessVad
 // 地址：0x85354
 // 组件：libbt-ipc.so

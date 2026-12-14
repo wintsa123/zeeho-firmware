@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的恢复路径（usb_port_resume），调用 _test_and_set_bit、__pm_runtime_resume、mutex_lock。
+// 功能：恢复 USB 端口：清除挂起/读取端口状态，处理远程唤醒与复位需求，重新启用 LPM 并更新设备状态。
 // 名称：usb_port_resume
 // 地址：0xc05bc86c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、dmem_invalidate_entry 的调用。
+// 功能：cleancache 页失效回调：按 pool/key/offset 调用 dmem_invalidate_entry 删除条目，成功递增统计
 // 名称：gcma_cleancache_invalidate_page
 // 地址：0xc048fe80
 // 组件：Linux

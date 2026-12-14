@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：从字节游标读取两个十六进制字符解析为1字节：长度不足或字符不在十六进制查找表中返回0且不消费，成功写入目标并前移2字节。
 // 名称：aws_byte_cursor_read_hex_u8
 // 地址：0x55ed44
 // 组件：libaws-cpp-sdk-core.so

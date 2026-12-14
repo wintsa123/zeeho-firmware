@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_reactor_detach_global、dfb_surface_deallocate_buffers 的调用。
+// 功能：实现 dfb_layer_context_deallocate_surface：处理相关业务逻辑；调用 fusion_reactor_detach_global、dfb_surface_deallocate_buffers、fusion_ref_down，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dfb_layer_context_deallocate_surface
 // 地址：0x522c0
 // 组件：libdirectfb-1.6.so.0.3.0

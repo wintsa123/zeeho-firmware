@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCharEncOutFunc、xmlBufferShrink 的调用。
+// 功能：实现 xmlOutputBufferFlush：复制、移动或整理数据；调用 xmlCharEncOutFunc、FUN_00047c90、xmlBufferShrink，操作全局量 LAB_00048ea4、LAB_00048ec6，根据条件分支处理。
 // 名称：xmlOutputBufferFlush
 // 地址：0x48e52
 // 组件：libxml2.so.2.7.8

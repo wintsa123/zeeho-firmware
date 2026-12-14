@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、AutoTrace 的调用。
+// 功能：实现 requestStop：清理、释放相关资源或注销对象；调用 HierarchicalStateMachine::Looper::requestStop、AutoTrace::AutoTrace、FUN_0001bc70、AutoTrace::~AutoTrace，使用字符串 "Looper"，根据条件分支处理，返回处理结果。
 // 名称：requestStop
 // 地址：0x1bddc
 // 组件：libHStateMachine.so.2.0.3

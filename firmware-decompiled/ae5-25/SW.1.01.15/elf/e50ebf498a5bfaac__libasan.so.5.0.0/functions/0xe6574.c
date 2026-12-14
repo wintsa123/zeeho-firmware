@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysconf、execv 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e3b3c、FUN_000e3604、FUN_000e6f10、FUN_000e3670、FUN_000e3744，使用字符串 "WARNING: failed to fork (errno %d) "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000e6574
 // 地址：0xe6574
 // 组件：libasan.so.5.0.0

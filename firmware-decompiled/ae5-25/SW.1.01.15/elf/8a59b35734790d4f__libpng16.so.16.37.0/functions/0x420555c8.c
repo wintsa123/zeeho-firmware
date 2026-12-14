@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inflateReset 的调用。
+// 功能：实现 png_reset_zstream：清理、释放相关资源或注销对象；调用 inflateReset，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：png_reset_zstream
 // 地址：0x420555c8
 // 组件：libpng16.so.16.37.0

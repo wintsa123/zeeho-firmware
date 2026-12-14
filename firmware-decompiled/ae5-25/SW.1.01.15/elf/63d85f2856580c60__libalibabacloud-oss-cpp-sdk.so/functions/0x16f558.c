@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetBucketAclRequest::SetBucketAclRequest、SetBucketAclRequest 的调用。
+// 功能：实现 SetBucketAcl：设置、写入或发送数据；调用 AlibabaCloud::OSS::OssClient::SetBucketAcl、FUN_0017cf3a、SetBucketAclRequest::SetBucketAclRequest、FUN_00189636、SetBucketAclRequest::~SetBucketAclRequest，读写参数对象字段，返回处理结果。
 // 名称：SetBucketAcl
 // 地址：0x16f558
 // 组件：libalibabacloud-oss-cpp-sdk.so

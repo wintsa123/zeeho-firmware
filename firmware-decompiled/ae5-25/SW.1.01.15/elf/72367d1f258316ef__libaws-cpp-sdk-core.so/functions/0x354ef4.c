@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：CreateMD5Implementation：调用 FUN_00353eb4 确保 MD5 工厂已初始化，取工厂 operator-> 后经虚表偏移 8 创建 Hash 实现并以 shared_ptr 返回。
 // 名称：CreateMD5Implementation
 // 地址：0x354ef4
 // 组件：libaws-cpp-sdk-core.so

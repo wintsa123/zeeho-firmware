@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::AssertionResult::operator_cast_to_bool、std::__cxx11::string::c_str 的调用。
+// 功能：扩展精确内存跟踪器的空闲池：按块数 malloc(count*0x10+4) 新池并断言 block 指针非空。
 // 名称：GrowFreePool
 // 地址：0x9dec4
 // 组件：libtesting-resources.so

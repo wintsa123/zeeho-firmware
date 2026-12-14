@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的保存路径（blk_mq_hw_sysfs_store），调用 mutex_lock、mutex_unlock。
+// 功能：hctx sysfs 属性写入口：持有队列 sysfs_lock 期间调用属性 store 回调并返回写入结果。
 // 名称：blk_mq_hw_sysfs_store
 // 地址：0xc05230f8
 // 组件：Linux

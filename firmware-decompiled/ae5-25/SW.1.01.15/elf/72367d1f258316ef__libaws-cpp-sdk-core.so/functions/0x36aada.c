@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr 的调用。
+// 功能：从节点值 pair 中取出 const string 键指针供红黑树比较器使用。
 // 名称：_S_key
 // 地址：0x36aada
 // 组件：libaws-cpp-sdk-core.so

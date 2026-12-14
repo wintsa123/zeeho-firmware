@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 JsonObject::JsonObject 的调用。
+// 功能：物化 JsonView：用其底层 aws_json_value 构造一个拥有独立引用的 JsonObject 并返回，供调用方安全持有 JSON 值。
 // 名称：Materialize
 // 地址：0x3ea244
 // 组件：libaws-cpp-sdk-core.so

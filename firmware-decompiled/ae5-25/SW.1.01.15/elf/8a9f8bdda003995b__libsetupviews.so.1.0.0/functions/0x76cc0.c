@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出单个 char 字符。
 // 名称：operator<<
 // 地址：0x76cc0
 // 组件：libsetupviews.so.1.0.0

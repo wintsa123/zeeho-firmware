@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_func_error_string、ERR_load_strings_const 的调用。
+// 功能：实现 ERR_load_OSSL_STORE_strings：设置、写入或发送数据；调用 ERR_func_error_string、ERR_load_strings_const，操作全局量 DAT_001d486c、DAT_001d49a4，根据条件分支处理，返回处理结果。
 // 名称：ERR_load_OSSL_STORE_strings
 // 地址：0x14fec4
 // 组件：libcrypto.so.1.1

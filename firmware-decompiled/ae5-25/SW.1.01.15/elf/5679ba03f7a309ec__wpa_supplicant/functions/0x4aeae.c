@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_000208cc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000208cc、FUN_00085f74、FUN_0004ae80、FUN_0007235a，使用字符串 "P2P: Start WPS Enrollee for peer %02x:%02x:%0…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004aeae
 // 地址：0x4aeae
 // 组件：wpa_supplicant

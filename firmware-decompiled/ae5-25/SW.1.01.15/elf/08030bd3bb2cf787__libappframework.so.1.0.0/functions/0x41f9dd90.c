@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QArrayData::deallocate 的调用。
+// 功能：析构 QString 数组数据：按 begin/end 范围逆序析构 QString 元素后释放 QArrayData 内存。
 // 名称：FUN_41f9dd90
 // 地址：0x41f9dd90
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wpa_printf、os_zalloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 wpa_printf、FUN_000169cc、os_zalloc、wpa_ctrl_pending、free，使用字符串 "Func:[%s]-Invalid parameter, Break!"，并访问全局量 LAB_00016a28，根据条件分支处理。
 // 名称：FUN_00016a0c
 // 地址：0x16a0c
 // 组件：libwpa_cli.so

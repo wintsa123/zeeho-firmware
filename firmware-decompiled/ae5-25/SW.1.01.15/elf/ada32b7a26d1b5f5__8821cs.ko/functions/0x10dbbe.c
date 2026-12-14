@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halbtc8821c2ant_table 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 halbtc8821c2ant_table、FUN_0010c330。
 // 名称：FUN_0010dbbe
 // 地址：0x10dbbe
 // 组件：8821cs.ko

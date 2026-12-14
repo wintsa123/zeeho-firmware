@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_get_config_file_path、aws_logger_get 的调用。
+// 功能：解析 AWS 配置文件路径并加载为 profile collection（类型 1），记录路径解析/加载失败或成功日志，销毁路径字符串后返回集合或空。
 // 名称：FUN_0041740c
 // 地址：0x41740c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：把等待锁插入阻塞它的锁链并登记到全局等待哈希：先检查 waiter 的阻塞链节点（+0x14）为空（否则 software_udf BUG 陷阱）；设 waiter 的 fl_next（偏移 0）=blocker，把 waiter+0x14 节点链入 blocker+0x14 链表，并同步维护双向链接；若该锁满足 POSIX 阻塞入哈希条件，则按 fl_pid 或 lm_ops 的 +4 回调结果做哈希（乘 0x61c88647 右移 25 位）写入全局哈希桶指针（全局哈希表），并把 hlist 节点（waiter+0x0c/+0x10）插入对应桶
 // 名称：__locks_insert_block
 // 地址：0xc04bf558
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUtf8StrNCpyZero、handleGapSspJustworksInd 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrUtf8StrNCpyZero、handleGapSspJustworksInd、__stack_chk_fail、CsrPmemFree，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00131c58
 // 地址：0x131c58
 // 组件：libGbtsTask.so

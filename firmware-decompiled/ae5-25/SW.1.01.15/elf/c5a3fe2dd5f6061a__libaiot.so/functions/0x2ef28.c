@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：实现 mbedtls_aes_crypt_ecb：处理相关业务逻辑；操作全局量 DAT_000549a0、DAT_000555a0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mbedtls_aes_crypt_ecb
 // 地址：0x2ef28
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send_version_date、smSetUpgradeFilePath 的调用。
+// 功能：实现 BtDFU：处理相关业务逻辑；调用 send_version_date、smSetUpgradeFilePath、sleep、bt_serial_open、UpgradeHostSetSerialHandle，操作全局量 DAT_00023578、DAT_0002351c，根据条件分支处理，返回处理结果。
 // 名称：BtDFU
 // 地址：0x12124
 // 组件：libgocdfu.so

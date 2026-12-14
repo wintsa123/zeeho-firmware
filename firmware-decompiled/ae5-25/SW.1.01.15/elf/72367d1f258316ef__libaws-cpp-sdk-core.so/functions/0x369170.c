@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、std::__cxx11::string::c_str 的调用。
+// 功能：JsonView::GetString：按 key 从 JSON 对象读取字符串，缺失或类型不符时复制返回 fallback。
 // 名称：GetString
 // 地址：0x369170
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_kn_lock_live、strim 的调用。
+// 功能：写 cgroup.release_agent 的 kernfs 回调：锁住目标 cgroup，将用户输入 strim 后 strlcpy 到 cgroup->release_agent 字段（长度 0x1000），最后解锁。
 // 名称：cgroup_release_agent_write
 // 地址：0xc0458b38
 // 组件：Linux

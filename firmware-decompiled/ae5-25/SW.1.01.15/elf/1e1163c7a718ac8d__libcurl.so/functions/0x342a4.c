@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00021ee0、FUN_00021ef8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00021ee0、FUN_00021ef8、FUN_00020e30、FUN_0003414c，使用字符串 "No known authentication mechanisms supported"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000342a4
 // 地址：0x342a4
 // 组件：libcurl.so

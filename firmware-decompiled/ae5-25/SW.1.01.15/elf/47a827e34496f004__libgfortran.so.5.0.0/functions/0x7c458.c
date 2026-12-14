@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：实现 _gfortran_mminloc2_8_s4：处理相关业务逻辑；调用 FUN_00023b80、FUN_000a0344，使用字符串 "Funny sized logical array"，根据条件分支处理，包含循环遍历。
 // 名称：_gfortran_mminloc2_8_s4
 // 地址：0x7c458
 // 组件：libgfortran.so.5.0.0

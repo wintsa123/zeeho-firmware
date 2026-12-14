@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_cget 的调用。
+// 功能：返回键的原始哈希代码：_Hash_code_base::_M_h1 调用保存的 std::hash<string_view> 求值。
 // 名称：_M_h1
 // 地址：0x3f4fc2
 // 组件：libaws-cpp-sdk-core.so

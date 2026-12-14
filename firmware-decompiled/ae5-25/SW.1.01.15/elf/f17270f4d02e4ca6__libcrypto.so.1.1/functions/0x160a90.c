@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_dup、ASN1_TIME_free 的调用。
+// 功能：实现 X509_CRL_set1_nextUpdate：设置、写入或发送数据；调用 ASN1_STRING_dup、ASN1_TIME_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：X509_CRL_set1_nextUpdate
 // 地址：0x160a90
 // 组件：libcrypto.so.1.1

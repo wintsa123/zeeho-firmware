@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_free 的调用。
+// 功能：X509_free 包装，释放解析后的 X509 证书
 // 名称：FUN_0047abe0
 // 地址：0x47abe0
 // 组件：libaws-cpp-sdk-core.so

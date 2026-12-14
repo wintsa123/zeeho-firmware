@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：获取链表头节点：断言链表有效且非空后返回 head.next，并校验该节点 prev/next 指针有效。
 // 名称：FUN_004255a0
 // 地址：0x4255a0
 // 组件：libaws-cpp-sdk-core.so

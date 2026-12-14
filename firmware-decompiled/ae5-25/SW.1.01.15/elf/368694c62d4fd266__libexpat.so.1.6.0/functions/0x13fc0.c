@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XmlInitEncoding、XmlInitEncodingNS 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 XmlInitEncoding、XmlInitEncodingNS、FUN_00012cb8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00013fc0
 // 地址：0x13fc0
 // 组件：libexpat.so.1.6.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：销毁 [first,last) 区间内 std::string 对象的 std::_Destroy 包装。
 // 名称：_Destroy<std::__cxx11::string*,std::__cxx11::string>
 // 地址：0xc426a
 // 组件：libtesting-resources.so

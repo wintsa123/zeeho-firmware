@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul、cfcp_key_value_report 的调用。
+// 功能：CFCP sysfs 写回调：用 kstrtoul 解析用户输入的十进制键码，调用 cfcp_key_value_report 以 0xff 状态注入按键事件，成功时返回写入长度。
 // 名称：cfcp_keypad_store
 // 地址：0xc05e90ac
 // 组件：Linux

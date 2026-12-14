@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_softirq_part_0 的调用。
+// 功能：检查当前不在中断上下文后调用 do_softirq.part.0 处理挂起软中断。
 // 名称：do_softirq
 // 地址：0xc0421514
 // 组件：Linux

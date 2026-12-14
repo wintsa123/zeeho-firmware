@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：将引用计数原子减一，若减到零则获取指定自旋锁并返回真
 // 名称：_atomic_dec_and_lock
 // 地址：0xc052e5b8
 // 组件：Linux

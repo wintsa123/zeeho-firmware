@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、operator_delete__ 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00012998、fprintf、FUN_00011fe0、FUN_00012224、operator_new__，使用字符串 "[AST][ERR]Failed to read:%d. "，并访问全局量 PTR_FUN_00011fac_1_00027da0，根据条件分支处理。
 // 名称：FUN_00012734
 // 地址：0x12734
 // 组件：as_spaudiotrack

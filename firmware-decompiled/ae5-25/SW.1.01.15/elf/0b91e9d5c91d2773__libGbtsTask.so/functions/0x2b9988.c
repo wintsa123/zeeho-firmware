@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、strlen 的调用。
+// 功能：实现 goc_socket_pcm_open：初始化、分配或创建对象并建立所需关联；调用 sprintf、strlen、goc_socket_control_write、__stack_chk_fail，使用字符串 "open%08x%08x%08x "，根据条件分支处理。
 // 名称：goc_socket_pcm_open
 // 地址：0x2b9988
 // 组件：libGbtsTask.so

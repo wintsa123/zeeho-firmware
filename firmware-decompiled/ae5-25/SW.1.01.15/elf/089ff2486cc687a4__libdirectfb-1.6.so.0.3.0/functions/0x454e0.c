@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_bug 的调用。
+// 功能：实现 dfb_core_get_part：查询、读取或获取所需数据；调用 direct_messages_bug，使用字符串 "dfb_core_get_part"，按多分支选择处理路径，返回处理结果。
 // 名称：dfb_core_get_part
 // 地址：0x454e0
 // 组件：libdirectfb-1.6.so.0.3.0

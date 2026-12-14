@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 2,592 · 未确认 2,427 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 20 · 已解释 1 · 剩余疑点 19
+正文 2,592 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 20 · 已解释 1 · 剩余疑点 19
 
 原件路径 `filesystems/rootfs/bin/busybox`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-用户态程序 · entry。以下功能依据静态注释推断。
+用户态程序 · entry、thunk\_FUN\_0008f50c、thunk\_FUN\_00081710。以下功能依据静态注释推断。
 
 - [0x18f90](functions/0x18f90.c) 保存初始栈指针，将栈向下对齐到 16 字节，向启动包装函数传入参数栈。
-- [0x100e0](functions/0x100e0.c) 保存退出状态，依次完成三项清理后转到不返回的退出调用。
-- [0x100f8](functions/0x100f8.c) 处理 bootchartd，按参数停止采样或读取配置后收集进程、CPU、磁盘和内存统计。
+- [0x9721e](functions/0x9721e.c) 实现 thunk\_FUN\_0008f50c：处理相关业务逻辑；调用 FUN\_0009f498，操作全局量 DAT\_000d9170、DAT\_000d9134，根据条件分支处理，返回处理结果。
+- [0x97a58](functions/0x97a58.c) 实现 thunk\_FUN\_00081710：处理相关业务逻辑；调用 FUN\_0008a740、FUN\_0009c684、FUN\_0009ce70、FUN\_0008b864、FUN\_0008b934，使用字符串 "/etc/bindresvport.blacklist"，并访问全局量 DAT\_000d9c04，根据条件分支处理。
 
 ## 调用线索
 
-[0x100e0](functions/0x100e0.c) → [0x986c8](functions/0x986c8.c) · [0x100e0](functions/0x100e0.c) → [0x85050](functions/0x85050.c) · [0x100e0](functions/0x100e0.c) → [0x8f2f4](functions/0x8f2f4.c) · [0x100e0](functions/0x100e0.c) → [0x9f18a](functions/0x9f18a.c) · [0x100f8](functions/0x100f8.c) → [0x9ecdc](functions/0x9ecdc.c)
+[0x18f90](functions/0x18f90.c) → [0x18fac](functions/0x18fac.c) · [0x9721e](functions/0x9721e.c) → [0x9f498](functions/0x9f498.c) · [0x97a58](functions/0x97a58.c) → [0x8a740](functions/0x8a740.c) · [0x97a58](functions/0x97a58.c) → [0x9c684](functions/0x9c684.c) · [0x97a58](functions/0x97a58.c) → [0x9ce70](functions/0x9ce70.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

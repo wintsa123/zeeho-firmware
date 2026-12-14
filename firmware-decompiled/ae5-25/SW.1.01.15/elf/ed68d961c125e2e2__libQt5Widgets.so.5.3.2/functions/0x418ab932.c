@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::isNull、QBrush::QBrush 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418b7eac、FUN_418b7e5a、QPixmap::isNull、FUN_418b7db4、FUN_418b6b78，操作全局量 LAB_418ab9f2，根据条件分支处理，包含循环遍历。
 // 名称：FUN_418ab932
 // 地址：0x418ab932
 // 组件：libQt5Widgets.so.5.3.2

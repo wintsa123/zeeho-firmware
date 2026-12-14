@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的禁用路径（usb_unlocked_disable_lpm），调用 mutex_lock、usb_disable_lpm、mutex_unlock。
+// 功能：加锁禁用 USB 设备 LPM：无 HCD 返回 -EINVAL，否则在 bandwidth_mutex 下调用 usb_disable_lpm。
 // 名称：usb_unlocked_disable_lpm
 // 地址：0xc05ba1a8
 // 组件：Linux

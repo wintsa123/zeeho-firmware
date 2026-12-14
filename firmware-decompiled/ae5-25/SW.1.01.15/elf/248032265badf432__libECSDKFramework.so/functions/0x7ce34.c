@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 2。
+// 功能：__cxxabiv1::__pointer_type_info::__pointer_catch：C++ ABI 指针类型异常捕获匹配，目标为 void 时对 pointee 做类型检查，否则通过被指类型的 type_info 虚表递归处理 cv/指针层级。
 // 名称：__pointer_catch
 // 地址：0x7ce34
 // 组件：libECSDKFramework.so

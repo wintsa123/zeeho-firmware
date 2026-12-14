@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的初始化路径（scsi_init_cmd_errh），调用 __memzero。
+// 功能：初始化 SCSI 命令的错误处理相关字段（结果、sense、阶段、回调、请求指针）。
 // 名称：scsi_init_cmd_errh
 // 地址：0xc0599aec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_memcpy 的调用。
+// 功能：解析 netlink 地址属性：按属性类型拷贝 IPv4/IPv6 地址，组装 tcp_metrics 键结构。
 // 名称：__parse_nl_addr
 // 地址：0xc066eb9c
 // 组件：Linux

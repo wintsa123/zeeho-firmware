@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::connect、Connection 的调用。
+// 功能：实现 insertItem：设置、写入或发送数据；调用 QToolBox::insertItem、QObject::connect、QMetaObject::Connection::~Connection、operator_new、QAbstractButton::QAbstractButton，使用字符串 "2destroyed(QObject*)"，并访问全局量 PTR_LAB_4190311c_1_41a2ba84，根据条件分支处理。
 // 名称：insertItem
 // 地址：0x41903a24
 // 组件：libQt5Widgets.so.5.3.2

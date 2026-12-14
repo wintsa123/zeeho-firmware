@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、nl_socket_get_fd 的调用。
+// 功能：实现 nl_cache_mngr_data_ready：处理相关业务逻辑；调用 __errno_location、nl_socket_get_fd、fprintf、nl_cb_clone、nl_cb_set，使用字符串 "DBG<2>%20s:%-4u %s: Cache manager %p, reading…"，并访问全局量 LAB_00019aaa，根据条件分支处理。
 // 名称：nl_cache_mngr_data_ready
 // 地址：0x199dc
 // 组件：libnl-3.so.200.26.0

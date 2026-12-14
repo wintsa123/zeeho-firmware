@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、strlen 的调用。
+// 功能：实现 idnWhitelist：处理相关业务逻辑；调用 block、QUrl::idnWhitelist、QListData::detach、FUN_41567944、FUN_414d5546，操作全局量 DAT_4178d65c、DAT_41782eb0，根据条件分支处理，包含循环遍历。
 // 名称：idnWhitelist
 // 地址：0x4156941c
 // 组件：libQt5Core.so.5.3.2

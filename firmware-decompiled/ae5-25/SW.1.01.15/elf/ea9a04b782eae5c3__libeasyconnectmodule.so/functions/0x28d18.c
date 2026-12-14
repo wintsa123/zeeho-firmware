@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug 的调用。
+// 功能：ECIntegration::uploadNightModeStatus：通过 *(this+0xc) 虚表 +0x58 的接口上传夜间模式状态，并输出成功/失败日志。
 // 名称：uploadNightModeStatus
 // 地址：0x28d18
 // 组件：libeasyconnectmodule.so

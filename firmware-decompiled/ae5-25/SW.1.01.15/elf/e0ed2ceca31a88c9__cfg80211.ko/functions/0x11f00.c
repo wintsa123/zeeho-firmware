@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：实现 ieee80211_mandatory_rates：处理相关业务逻辑；调用 warn_slowpath_null，使用字符串 "net/wireless/util.c"，根据条件分支处理，包含循环遍历。
 // 名称：ieee80211_mandatory_rates
 // 地址：0x11f00
 // 组件：cfg80211.ko

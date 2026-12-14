@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_messages_warn 的调用。
+// 功能：实现 direct_signal_handler_add：执行同步、等待或加解锁操作；调用 direct_calloc、direct_messages_warn、direct_mutex_lock、direct_mutex_unlock，使用字符串 "direct_signal_handler_add"，并访问全局量 DAT_00036440，根据条件分支处理。
 // 名称：direct_signal_handler_add
 // 地址：0x1b060
 // 组件：libdirect-1.6.so.0.3.0

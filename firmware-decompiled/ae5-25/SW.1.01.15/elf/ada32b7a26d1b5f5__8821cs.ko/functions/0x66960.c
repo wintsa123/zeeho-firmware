@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_malloc、_rtw_memset 的调用。
+// 功能：实现 gcmp_decrypt：处理相关业务逻辑；调用 dbg_rtw_malloc、_rtw_memset、FUN_00066850、wpa_hexdump、aes_gcm_ad，使用字符串 "gcmp_decrypt"，根据条件分支处理，读写参数对象字段。
 // 名称：gcmp_decrypt
 // 地址：0x66960
 // 组件：8821cs.ko

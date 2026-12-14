@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestResult::total_part_count、TestResult::GetTestPartResult 的调用。
+// 功能：输出测试结果的 JSON failure/skipped 数组及结果汇总计数。
 // 名称：OutputJsonTestResult
 // 地址：0xb27f4
 // 组件：libtesting-resources.so

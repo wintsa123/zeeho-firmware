@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：StlAllocator<_Sp_counted_ptr_inplace<UnmanagedConnection>>::allocate：断言 m_allocator 后按 n 个控制块大小调用 aws_mem_acquire。
 // 名称：allocate
 // 地址：0x3f9748
 // 组件：libaws-cpp-sdk-core.so

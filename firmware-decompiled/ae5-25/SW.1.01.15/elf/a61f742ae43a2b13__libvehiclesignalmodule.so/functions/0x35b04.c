@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_ptr 的调用。
+// 功能：按操作类型克隆或销毁包含 TransferManager、PartState、TransferHandle 三个共享指针的 0x18 字节回调包装，析构调用 0x34c48 后释放内存。
 // 名称：FUN_00035b04
 // 地址：0x35b04
 // 组件：libvehiclesignalmodule.so

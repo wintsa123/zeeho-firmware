@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、__android_log_print 的调用。
+// 功能：实现 logStorageDataParse：解析输入并执行相应处理流程；调用 splog::LogService::logStorageDataParse、memset、FUN_0001bbd4、calloc、__android_log_print，使用字符串 "[logStorageDataParse] fail to calloc cfg buf!…"，并访问全局量 DAT_0001bc28，根据条件分支处理。
 // 名称：logStorageDataParse
 // 地址：0x17b0c
 // 组件：libsplog.so

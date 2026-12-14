@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_string_destroy 的调用。
+// 功能：清理 TLS 上下文选项中的证书、私钥、ALPN 缓冲区与自定义密钥操作处理器
 // 名称：aws_tls_ctx_options_clean_up
 // 地址：0x46e25c
 // 组件：libaws-cpp-sdk-core.so

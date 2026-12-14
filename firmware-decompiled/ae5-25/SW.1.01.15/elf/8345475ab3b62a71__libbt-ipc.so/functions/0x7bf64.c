@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libMessageCancel 的调用。
+// 功能：反初始化 RTL 共存扩展：释放队列中全部节点、取消两个定时器并清除启用标志。
 // 名称：coext_deinit
 // 地址：0x7bf64
 // 组件：libbt-ipc.so

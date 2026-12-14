@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2d_int_dhx 的调用。
+// 功能：实现 i2d_DHxparams：处理相关业务逻辑；调用 i2d_int_dhx，操作全局量 LAB_001cc8c4，根据条件分支处理，读写参数对象字段。
 // 名称：i2d_DHxparams
 // 地址：0x1cc890
 // 组件：libECSDK.so

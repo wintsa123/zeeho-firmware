@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_get_bos_descriptor），调用 kmem_cache_alloc、usb_get_descriptor、dev_err。
+// 功能：读取并解析 BOS 描述符：先读 5 字节头，再按总长度读取，遍历 Device Capability/Container ID/USB2 扩展等描述符填充 dev->bos。
 // 名称：usb_get_bos_descriptor
 // 地址：0xc05c5a18
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __page_mapcount 的调用。
+// 功能：判断页的总映射计数是否为零：compound 页取 head 的 compound_mapcount，普通页取 _mapcount，返回是否等于 0。
 // 名称：page_mapcount_is_zero
 // 地址：0xc0481554
 // 组件：Linux

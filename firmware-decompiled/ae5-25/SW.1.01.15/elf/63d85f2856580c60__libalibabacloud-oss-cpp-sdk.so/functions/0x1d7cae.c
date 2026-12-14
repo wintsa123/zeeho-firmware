@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：实现 __make_move_if_noexcept_iterator<void*,std::move_iterator<void**>>：复制、移动或整理数据；调用 std::__make_move_if_noexcept_iterator<void*, std::move_iterator<void**> >、std::__make_move_if_noexcept_iterator<void*,std::move_iterator<void**>>、move_iterator，返回处理结果。
 // 名称：__make_move_if_noexcept_iterator<void*,std::move_iterator<void**>>
 // 地址：0x1d7cae
 // 组件：libalibabacloud-oss-cpp-sdk.so

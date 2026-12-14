@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usbmuxd_send、strerror 的调用。
+// 功能：实现 idevice_connection_send：设置、写入或发送数据；调用 usbmuxd_send、strerror、debug_info_real、d、SSL_write，使用字符串 "internal_connection_send"，根据条件分支处理，读写参数对象字段。
 // 名称：idevice_connection_send
 // 地址：0x1fe90
 // 组件：libimobiledevice.so

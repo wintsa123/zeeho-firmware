@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、usb_get_urb 的调用。
+// 功能：把 URB 挂到 USB anchor 链表尾部：关中断插入链表、增加 URB 引用，若 URB 带 anchor 待唤醒标记则递增 anchor 唤醒计数。
 // 名称：usb_anchor_urb
 // 地址：0xc05c17ac
 // 组件：Linux

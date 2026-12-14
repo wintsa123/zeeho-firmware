@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：向 cJSON 数组添加引用项：创建节点的浅引用副本并追加到数组
 // 名称：cJSON_AddItemReferenceToArray
 // 地址：0x575ce8
 // 组件：libaws-cpp-sdk-core.so

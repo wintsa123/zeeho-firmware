@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_DigestSignFinal、__tls_get_addr 的调用。
+// 功能：TLS 伪随机函数与密钥派生：完成 P_hash 内部摘要并输出结果；主要调用 EVP_DigestSignFinal；返回计算结果或状态码。
 // 名称：FUN_004ba7ec
 // 地址：0x4ba7ec
 // 组件：libaws-cpp-sdk-core.so

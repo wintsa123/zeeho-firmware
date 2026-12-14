@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注销 nfnetlink 子系统：持锁清空对应 subsys_id 的槽位，随后 synchronize_sched 等待并发读者退出。
 // 名称：nfnetlink_subsys_unregister
 // 地址：0xc064ab34
 // 组件：Linux

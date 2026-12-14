@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用数据同步屏障的操作。
+// 功能：关闭 I2CM 模块 1 的 DMA 模式。
 // 名称：hal_i2cm_dma_mode_disable
 // 地址：0xc05ef2c8
 // 组件：Linux

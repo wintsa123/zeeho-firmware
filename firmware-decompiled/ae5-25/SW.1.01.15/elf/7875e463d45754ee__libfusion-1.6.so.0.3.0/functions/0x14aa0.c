@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、fusion_hash_lookup 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fusion_skirmish_prevail、fusion_hash_lookup、direct_messages_bug、fusion_ref_zero_trylock、direct_messages_error，使用字符串 "object_reference_watcher"，并访问全局量 LAB_00014b02，根据条件分支处理。
 // 名称：FUN_00014aa0
 // 地址：0x14aa0
 // 组件：libfusion-1.6.so.0.3.0

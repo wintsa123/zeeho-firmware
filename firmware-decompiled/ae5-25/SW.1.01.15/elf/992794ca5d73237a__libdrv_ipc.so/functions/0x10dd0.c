@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcpy、sprintf 的调用。
+// 功能：实现 ipc_print_block：输出日志或调试信息；调用 malloc、printf、strcpy、puts、sprintf，使用字符串 "buf=%p len:%6d "，并访问全局量 DAT_000228c4，根据条件分支处理。
 // 名称：ipc_print_block
 // 地址：0x10dd0
 // 组件：libdrv_ipc.so

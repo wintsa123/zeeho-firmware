@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_detect、i2c_do_add_adapter_part_0 的调用。
+// 功能：新驱动登记时回调：若总线类型为 i2c_bus_type 则对适配器执行 i2c_detect，并在驱动提供 attach_adapter 时调用旧式回调。
 // 名称：__process_new_driver
 // 地址：0xc05ed314
 // 组件：Linux

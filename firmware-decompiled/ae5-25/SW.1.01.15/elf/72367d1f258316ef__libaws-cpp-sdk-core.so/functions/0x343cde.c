@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lower_bound 的调用。
+// 功能：map<string, DirectoryEntry>::lower_bound：转发到内部 _Rb_tree 的 lower_bound，找到首个键不小于给定字符串的节点。
 // 名称：lower_bound
 // 地址：0x343cde
 // 组件：libaws-cpp-sdk-core.so

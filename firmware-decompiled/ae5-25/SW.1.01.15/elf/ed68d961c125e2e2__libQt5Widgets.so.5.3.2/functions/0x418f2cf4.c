@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractSlider::event 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QSlider::event、FUN_4187399e、FUN_418f268c、FUN_418f2446、QAbstractSlider::event，操作全局量 LAB_418f2d0a，根据条件分支处理，读写参数对象字段。
 // 名称：event
 // 地址：0x418f2cf4
 // 组件：libQt5Widgets.so.5.3.2

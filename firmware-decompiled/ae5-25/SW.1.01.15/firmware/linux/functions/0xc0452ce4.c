@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 symbol_put_addr_part_0、module_flags_taint 的调用。
+// 功能：生成模块状态串：先拼接 taint 标记，再为 Loading/Unloading 状态附加 + 或 -，最后用方括号闭合。
 // 名称：module_flags
 // 地址：0xc0452ce4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：Json::Value::append(Value const&)：向数组尾部追加元素；null 自动转数组，非数组抛 LogicError；为末尾索引构造 CZString 与 Value 拷贝，新建节点并插入红黑树。
 // 名称：append
 // 地址：0x7600c
 // 组件：libECSDKFramework.so

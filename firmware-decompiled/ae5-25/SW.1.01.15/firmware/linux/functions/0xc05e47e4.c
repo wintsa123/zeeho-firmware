@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__ps2_command 的调用。
+// 功能：加锁执行 PS/2 命令：持 ps2dev->cmd_mutex 调用 __ps2_command，完成后解锁。
 // 名称：ps2_command
 // 地址：0xc05e47e4
 // 组件：Linux

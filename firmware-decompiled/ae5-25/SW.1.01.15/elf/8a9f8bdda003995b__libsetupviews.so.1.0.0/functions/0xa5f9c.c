@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000a5f8c。
+// 功能：QSequentialIterableImpl::atImpl<QList<QPoint>>：按索引读取 QList<QPoint> 元素并封装为 QVariant 返回。
 // 名称：atImpl<QList<QPoint>>
 // 地址：0xa5f9c
 // 组件：libsetupviews.so.1.0.0

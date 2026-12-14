@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、fib4_rules_init 的调用。
+// 功能：初始化网络命名空间的 IPv4 FIB 表：分配 fib 表结构、注册 fib4 规则、创建 NETLINK_ROUTE 内核 socket 并建立 fib proc 文件，失败时回滚。
 // 名称：fib_net_init
 // 地址：0xc07eff1c
 // 组件：Linux

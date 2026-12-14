@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、llrint 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003e99c、VectorSignedToFloat、llrint、av_log、av_d2q，使用字符串 "Value %f for parameter \'%s\' is not a valid …"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_00025368
 // 地址：0x25368
 // 组件：libavutil.so.54.15.100

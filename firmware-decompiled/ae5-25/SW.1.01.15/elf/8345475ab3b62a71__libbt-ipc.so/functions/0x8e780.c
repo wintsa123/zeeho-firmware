@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorTableLookup 的调用。
+// 功能：把 16 位样本按逆序复制到目标数组。
 // 名称：WebRtcSpl_MemCpyReversedOrder
 // 地址：0x8e780
 // 组件：libbt-ipc.so

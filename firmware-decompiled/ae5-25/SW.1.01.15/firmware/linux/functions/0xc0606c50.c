@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_interruptible、hid_match_device 的调用。
+// 功能：HID 设备探测：加锁确认设备未连接，匹配驱动后打开报告描述符并调用 hid_connect，失败回滚并释放锁。
 // 名称：hid_device_probe
 // 地址：0xc0606c50
 // 组件：Linux

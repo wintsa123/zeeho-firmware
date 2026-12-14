@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtouint、disableIRQinterrupts 的调用。
+// 功能：实现 store_uframe_periodic_max：设置、写入或发送数据；调用 kstrtouint、disableIRQinterrupts、_dev_info、allocated、dev_warn，使用字符串 "cannot decrease uframe_periodic_max because p…"，根据条件分支处理，包含循环遍历。
 // 名称：store_uframe_periodic_max
 // 地址：0x10dd8
 // 组件：ehci-hcd.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_sha256_hmac_new、aws_hmac_update 的调用。
+// 功能：一次性计算 SHA256 HMAC：新建上下文、更新数据、输出并释放；入参 param_1、param_2、param_3、param_4、param_5，主要调用 aws_sha256_hmac_new、aws_hmac_update、aws_hmac_finalize、aws_hmac_destroy，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_sha256_hmac_compute
 // 地址：0x545cd0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHiddModeChangeIndSend、CsrBtCml2caModeChangeReq_struct 的调用。
+// 功能：实现 CsrBtHiddCmModeChangeHandler：处理相关业务逻辑；调用 CsrBtHiddModeChangeIndSend、CsrBtCml2caModeChangeReq_struct、CsrBtCmPutMessageDownstream、__stack_chk_fail，操作全局量 LAB_0014d498，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHiddCmModeChangeHandler
 // 地址：0x14d424
 // 组件：libGbtsTask.so

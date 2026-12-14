@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul、down_read 的调用。
+// 功能：写 mem_used_max：仅接受 0，用于把峰值统计重置为当前 zsmalloc 总页数。
 // 名称：mem_used_max_store
 // 地址：0xc0593910
 // 组件：Linux

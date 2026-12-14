@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_pkt_create、read_uint16 的调用。
+// 功能：实现 att_handle_read_common_req：解析输入并执行相应处理流程；调用 att_pkt_create、read_uint16、att_attr_find、ap_is_log_enable、get_log_level，使用字符串 "att_handle_read_common_req"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：att_handle_read_common_req
 // 地址：0x27a96c
 // 组件：libGbtsTask.so

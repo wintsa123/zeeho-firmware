@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locks_wake_up_blocks、lease_modify 的调用。
+// 功能：处理已超时的租约：遍历 inode->i_flc_ctx（+0xc0）+0x10 的租约链表；若租约的破锁等待时间（+0x54）非 0 且已超时（+30000 判定），清其类型字节(+0x20)并清 fl_flags 的 0x100 位，调用 locks_wake_up_blocks 唤醒等待者；若租约自身超时（+0x50 非 0 且 +30000 判定）则调用 lease_modify(fl, F_UNLCK(2), list) 将其移除
 // 名称：time_out_leases
 // 地址：0xc04bf1bc
 // 组件：Linux

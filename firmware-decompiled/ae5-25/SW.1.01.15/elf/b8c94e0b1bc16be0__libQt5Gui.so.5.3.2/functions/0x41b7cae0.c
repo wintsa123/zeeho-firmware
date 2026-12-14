@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QPaintEngineEx::stroke。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b7ca2a，读写参数对象字段。
 // 名称：FUN_41b7cae0
 // 地址：0x41b7cae0
 // 组件：libQt5Gui.so.5.3.2

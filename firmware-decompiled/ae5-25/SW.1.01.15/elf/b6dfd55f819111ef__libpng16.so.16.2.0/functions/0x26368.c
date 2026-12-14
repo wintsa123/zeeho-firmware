@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning、png_save_int_32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_warning、png_save_int_32、FUN_0002580a，使用字符串 "Unrecognized unit type for oFFs chunk"，根据条件分支处理。
 // 名称：FUN_00026368
 // 地址：0x26368
 // 组件：libpng16.so.16.2.0

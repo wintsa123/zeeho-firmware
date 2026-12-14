@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontEngine::getTrueTypeGlyphIndex 的调用。
+// 功能：实现 stringToCMap：处理相关业务逻辑；调用 QFontEngineQPA::stringToCMap、FUN_41b0f95c、QFontEngine::getTrueTypeGlyphIndex，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：stringToCMap
 // 地址：0x41b53826
 // 组件：libQt5Gui.so.5.3.2

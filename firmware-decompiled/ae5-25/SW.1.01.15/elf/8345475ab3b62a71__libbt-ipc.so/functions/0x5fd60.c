@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：发送 L2CAP 数据：查找 CID、执行 ERTM 信用/窗口及 MTU 检查，分片或整包写入出站缓冲并调用 l2cap_send_prepared。
 // 名称：l2cap_send
 // 地址：0x5fd60
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的添加路径（usb_add_hcd），调用 _dev_info、hcd_buffer_create、mutex_lock。
+// 功能：注册 USB HCD：申请总线号与根 hub 设备、初始化根 hub 描述符、申请 IRQ 与任务队列、注册总线并启动状态轮询。
 // 名称：usb_add_hcd
 // 地址：0xc05bf988
 // 组件：Linux

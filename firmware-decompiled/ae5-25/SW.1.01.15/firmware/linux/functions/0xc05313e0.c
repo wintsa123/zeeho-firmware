@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：给 radix 树中指定索引设置 tag，并沿路径逐层向上设置祖先 tag
 // 名称：radix_tree_tag_set
 // 地址：0xc05313e0
 // 组件：Linux

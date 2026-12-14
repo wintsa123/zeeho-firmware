@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、sk_stream_kill_queues 的调用。
+// 功能：销毁连接套接字：检查状态与排队请求，杀死发送队列、释放 xfrm 策略与 dst 资源，最后释放 sock 内存。
 // 名称：inet_csk_destroy_sock
 // 地址：0xc065b118
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_raise_error_private 的调用。
+// 功能：错误上报桩：调用 aws_raise_error_private(param_1) 并返回 -1，供 MQTT 校验与事件流接口复用。
 // 名称：FUN_00402330
 // 地址：0x402330
 // 组件：libaws-cpp-sdk-core.so

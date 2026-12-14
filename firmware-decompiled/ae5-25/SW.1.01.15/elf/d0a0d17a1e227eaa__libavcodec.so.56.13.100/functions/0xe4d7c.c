@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000e4a6c、FUN_000e46ec。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000e4a6c、FUN_000e46ec、FUN_000e44dc、FUN_000e39c0、FUN_000e43fc，使用字符串 "av_get_pix_fmt_name"，并访问全局量 DAT_00a6aa40，读写参数对象字段。
 // 名称：FUN_000e4d7c
 // 地址：0xe4d7c
 // 组件：libavcodec.so.56.13.100

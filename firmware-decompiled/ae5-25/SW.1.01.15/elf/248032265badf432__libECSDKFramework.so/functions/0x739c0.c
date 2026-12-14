@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Json::Value::CZString::swap：交换两个 CZString 内部的数据指针与长度字段。
 // 名称：swap
 // 地址：0x739c0
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：密钥交换框架：检查混合 ECDHE+KEM 密钥交换是否受支持；先检查 param_1、param_2、param_3 是否为空；把结果写入输出参数 *param_3；主要调用 FUN_004b501c、FUN_004fbab4、FUN_004b5250；返回计算结果或状态码。
 // 名称：FUN_004b5a08
 // 地址：0x4b5a08
 // 组件：libaws-cpp-sdk-core.so

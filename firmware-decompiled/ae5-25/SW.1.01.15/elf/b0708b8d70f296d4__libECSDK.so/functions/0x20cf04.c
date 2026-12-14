@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UI_new、UI_add_input_string 的调用。
+// 功能：实现 EVP_read_pw_string_min：查询、读取或获取所需数据；调用 UI_new、UI_add_input_string、UI_add_verify_string、UI_process、OPENSSL_cleanse，操作全局量 DAT_00372d60，根据条件分支处理，返回处理结果。
 // 名称：EVP_read_pw_string_min
 // 地址：0x20cf04
 // 组件：libECSDK.so

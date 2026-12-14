@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、printk 的调用。
+// 功能：校验用户下发的 xt match 描述：按名称与协议族匹配 match，核对 matchsize/revision 与 hooks 掩码，调用 match 的 checkentry 回调验证参数，失败打印原因并返回 -EINVAL/-ENOENT，hook 不匹配时用 textify_hooks 输出。
 // 名称：xt_check_match
 // 地址：0xc064e21c
 // 组件：Linux

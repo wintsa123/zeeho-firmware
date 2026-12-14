@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、get_tag_name 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 driver_get_log_level、fprintf、get_tag_name、patch_qcom_get_addr_from_file、driver_get_baudrate，使用字符串 "[GOC-D] nvm patch,type:0x%x,length:%d%s"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002dbc8
 // 地址：0x2dbc8
 // 组件：libGbtsDriver.so

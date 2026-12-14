@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_eq、_M_extract 的调用。
+// 功能：在 void*→Aws::Utils::ComponentRegistry::ComponentDescriptor 中比较候选键与给定节点：先比较缓存的哈希码，再调用 std::equal_to<void*> 比较键，供桶内查找使用。
 // 名称：_M_equals
 // 地址：0x3d4540
 // 组件：libaws-cpp-sdk-core.so

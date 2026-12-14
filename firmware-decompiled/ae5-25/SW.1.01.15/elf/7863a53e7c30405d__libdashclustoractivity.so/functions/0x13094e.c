@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：QList<QString> 私有节点析构：逆序析构节点区间中的 QString，随后释放 QList 数据块。
 // 名称：FUN_0013094e
 // 地址：0x13094e
 // 组件：libdashclustoractivity.so

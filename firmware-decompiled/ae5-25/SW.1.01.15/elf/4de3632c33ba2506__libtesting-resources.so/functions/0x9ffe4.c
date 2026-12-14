@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 move_iterator<pair*> 区间执行未初始化复制构造。
 // 名称：__uninitialized_copy_a<std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>,std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>>
 // 地址：0x9ffe4
 // 组件：libtesting-resources.so

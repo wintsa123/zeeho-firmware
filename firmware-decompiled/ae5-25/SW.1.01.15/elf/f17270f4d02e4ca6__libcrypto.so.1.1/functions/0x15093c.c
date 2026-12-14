@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 8 处的操作。
+// 功能：实现 OSSL_STORE_LOADER_set_open：设置、写入或发送数据；读写参数对象字段，返回处理结果。
 // 名称：OSSL_STORE_LOADER_set_open
 // 地址：0x15093c
 // 组件：libcrypto.so.1.1

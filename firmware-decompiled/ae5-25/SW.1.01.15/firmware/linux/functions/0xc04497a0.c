@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：把 timekeeper 从上次 cycle_last 到现在经过的时钟周期折算为纳秒并累加到当前时间，处理秒进位后更新 cycle_last，供时间调整前同步使用。
 // 名称：timekeeping_forward_now.constprop.0
 // 地址：0xc04497a0
 // 组件：Linux

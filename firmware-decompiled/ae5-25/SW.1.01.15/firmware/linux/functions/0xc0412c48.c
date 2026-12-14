@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_user_fault_constprop_0、fixup_exception 的调用。
+// 功能：错误地址区域处理：用户态发送 SIGSEGV，内核态尝试异常表修复，否则报告内核页错误
 // 名称：do_bad_area
 // 地址：0xc0412c48
 // 组件：Linux

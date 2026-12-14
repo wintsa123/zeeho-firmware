@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_platform_zeroize 的调用。
+// 功能：实现 mbedtls_sha512_free：清理、释放相关资源或注销对象；调用 mbedtls_platform_zeroize，根据条件分支处理。
 // 名称：mbedtls_sha512_free
 // 地址：0x314e8
 // 组件：libaiot.so

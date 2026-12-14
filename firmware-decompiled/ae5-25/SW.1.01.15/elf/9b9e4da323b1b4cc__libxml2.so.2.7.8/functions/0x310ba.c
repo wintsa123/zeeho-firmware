@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 xmlCheckVersion：检查条件或比较数据并返回判断结果；调用 xmlInitParser、__xmlGenericError、__xmlGenericErrorContext、fprintf，使用字符串 "Fatal: program compiled against libxml %d usi…"，根据条件分支处理，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：xmlCheckVersion
 // 地址：0x310ba
 // 组件：libxml2.so.2.7.8

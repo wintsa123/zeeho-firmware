@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 deflateSetHeader：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0xfffffffe、0x401001、0x29a，返回处理结果。
 // 名称：deflateSetHeader
 // 地址：0x42153d60
 // 组件：libz.so.1.2.11

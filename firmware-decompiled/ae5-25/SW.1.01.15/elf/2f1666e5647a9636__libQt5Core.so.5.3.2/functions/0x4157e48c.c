@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rowsAboutToBeRemoved、QAbstractItemModelPrivate::rowsAboutToBeRemoved 的调用。
+// 功能：实现 beginRemoveRows：清理、释放相关资源或注销对象；调用 QAbstractItemModel::beginRemoveRows、FUN_41580dfc、rowsAboutToBeRemoved、QAbstractItemModelPrivate::rowsAboutToBeRemoved，读写参数对象字段，返回处理结果。
 // 名称：beginRemoveRows
 // 地址：0x4157e48c
 // 组件：libQt5Core.so.5.3.2

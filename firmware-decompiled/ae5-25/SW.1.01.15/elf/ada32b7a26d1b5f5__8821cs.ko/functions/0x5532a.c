@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_open_pktfile、_rtw_pktfile_read 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _rtw_open_pktfile、_rtw_pktfile_read，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0005532a
 // 地址：0x5532a
 // 组件：8821cs.ko

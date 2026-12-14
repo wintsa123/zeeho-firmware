@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_signal_error、strcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 _dl_signal_error、FUN_421c0f5c、strcpy、_dl_rtld_di_serinfo，使用字符串 "unsupported dlinfo request"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_421c1170
 // 地址：0x421c1170
 // 组件：libdl-2.30.so

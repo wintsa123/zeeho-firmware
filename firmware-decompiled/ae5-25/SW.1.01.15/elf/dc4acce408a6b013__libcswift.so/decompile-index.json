@@ -9,7 +9,7 @@
     "external": 55,
     "entries": 122,
     "functions": 67,
-    "unconfirmed": 12,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -559,9 +559,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11424.c",
-      "sha256": "d72ad7c58661a26692e48145aa5235b30d724c5263318f32786aa5b5568a4590",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "177f4d04590bfe266a41d90f71ea6fdc3cd864e5d3db9ed9e48c2e5431fa322e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_Jv_RegisterClasses；操作全局量 DAT_0001c05c；根据条件分支处理"
     },
     {
       "address": "0x11474",
@@ -569,9 +570,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11474.c",
-      "sha256": "c46fccc64cfc166d5b3b0f889910721c80090cccc3365b41428b96a80c98914e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7e2c6720b3b8ddbc7e2ddc6a60d40d22a8074e810ffda66ed85875aa7cf9882",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 CRYPTO_free、ERR_unload_strings；操作全局量 DAT_0001c3e4、DAT_0001c288；根据条件分支处理"
     },
     {
       "address": "0x114fc",
@@ -579,9 +581,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x114fc.c",
-      "sha256": "44ee4b440723cab649a4f6e3ce3a9f97b27aa5cd98e1542cadd2191c3c75676a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e776f0daf217c0e4c26b4027806bfd4bfd0337a7c1956d6983df4426e20cbe6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error；使用字符串 \"e_cswift.c\"；并访问全局量 DAT_0001c3e8"
     },
     {
       "address": "0x1155c",
@@ -589,9 +592,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1155c.c",
-      "sha256": "b185aa570f9d3705f14cad1043b8ffc4da82a257967d2bf69e77d2d2c61cdcc1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd5a957f6e9babfabe76d816e6b13613241238275f432868d702b83240d861ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、CRYPTO_free、BUF_strdup；使用字符串 \"e_cswift.c\"；并访问全局量 DAT_0001c3e8"
     },
     {
       "address": "0x117e0",
@@ -599,9 +603,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x117e0.c",
-      "sha256": "031cde709c00f1be5ac240dfc4c5bd675806169fc2f0cf405d48e09633ec2c12",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "adbb5f60c20bad676e3c62b52277fd8922d314718da9f260e577eeb8a91dd90f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DSO_load、ERR_get_next_error_library、DSO_bind_func、ERR_put_error、DSO_free；使用字符串 \"swift\"；并访问全局量 DAT_0001c3ec"
     },
     {
       "address": "0x11a78",
@@ -609,9 +614,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11a78.c",
-      "sha256": "869fb9aa558bdabe992377850e6096d2ad2e09ba2f13df6b0a1d633f00ad110c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6af3e4d20864d5c9c84217798c9a207aadc6b74c38db24b4e8414d1fce122e11",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、BN_CTX_start、BN_CTX_get、bn_expand2；使用字符串 \"e_cswift.c\"；并访问全局量 DAT_0001c3e8"
     },
     {
       "address": "0x11f14",
@@ -619,9 +625,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11f14.c",
-      "sha256": "99d44a326917d91ad394420ca47507be728955cefd432743cb307a7a6ebd3498",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f0da909cb7901221ad5462418f6ca8f9a73f194f647ab3263c8caa28455fdd58",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_num_bits、RSA_PKCS1_SSLeay、BN_CTX_start、BN_CTX_get、ERR_get_next_error_library；使用字符串 \"e_cswift.c\"；并访问全局量 DAT_0001c3e8"
     },
     {
       "address": "0x12408",
@@ -629,9 +636,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x12408.c",
-      "sha256": "b75575e27e64ca83869f24dcc69e48f5dc6d47b1262403268ec73a62987bfa2d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77b82d108be391229532f4c678e5db0c35dc36da1a24b353638bec2b2472fe6b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_CTX_new、ERR_get_next_error_library、ERR_put_error、BN_CTX_start、BN_CTX_get；使用字符串 \"e_cswift.c\"；并访问全局量 DAT_0001c3e8"
     },
     {
       "address": "0x12e90",
@@ -639,9 +647,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x12e90.c",
-      "sha256": "7b25205454f20d2de953ce1d39a45d1cdb7057b570430dcbdecf70973c025f85",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "149df4654cb2bf24f5ca1392b20239eb19f7daa83f9697dbf8a136f4d3ef1d1d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、memcpy、sprintf、ERR_add_error_data；使用字符串 \"e_cswift.c\"；并访问全局量 DAT_0001c3e8"
     },
     {
       "address": "0x13128",
@@ -649,9 +658,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x13128.c",
-      "sha256": "b7984545095954ee6ccc43590dae93a88c49958a08e828d6390402b2f8b0736f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d20339544d9314b87a65b59cc2fb5f4bbce5297f20ebdf6e11be4ac9247b70fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、BN_num_bits、RSA_PKCS1_SSLeay、BN_new；使用字符串 \"e_cswift.c\"；并访问全局量 DAT_0001c3e8"
     },
     {
       "address": "0x13a64",
@@ -659,9 +669,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x13a64.c",
-      "sha256": "3dc6af3497510527fc5fbd7bfb7821a3ab7e921280fa17437f3524ddbac7cbe7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d2414a2e28e5253a68d16daf4695fae0fd29de533efffc89a19862341a4eb46",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x20000；返回处理结果"
     },
     {
       "address": "0x13a74",
@@ -669,9 +680,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x13a74.c",
-      "sha256": "631ccaaab7b8ab0fd01e01d5bf31cc99c141ac0278b76a97fca9ae66cfac6d8c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d3c837aefa8f46216b6b0802e6eca572656ac5b86b51a8cd6078576003b9bdf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ENGINE_get_static_state、CRYPTO_set_mem_functions、CRYPTO_set_locking_callback、CRYPTO_set_add_lock_callback、CRYPTO_set_dynlock_create_callback；使用字符串 \"cswift\"；并访问全局量 DAT_0001c33c"
     },
     {
       "address": "0x13d08",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_setopmode_cmd、rtw_hal_set_hwreg 的调用。
+// 功能：实现 sreset_restore_network_station：处理相关业务逻辑；调用 rtw_setopmode_cmd、rtw_hal_set_hwreg、set_channel_bwmode、rtw_hal_rcr_set_chk_bssid、rtw_btcoex_connect_notify，读写参数对象字段。
 // 名称：sreset_restore_network_station
 // 地址：0x6016e
 // 组件：8733bs.ko

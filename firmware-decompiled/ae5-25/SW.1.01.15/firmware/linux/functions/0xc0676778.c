@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、inet_addr_type_dev_table 的调用。
+// 功能：ARP 邻居构造函数：设置目标地址类型，调整邻居 net 引用，按设备类型和标志选择组播或单播/广播映射，初始化输出函数与邻居标志（如 NUD_NOARP），失败返回 -EINVAL。
 // 名称：arp_constructor
 // 地址：0xc0676778
 // 组件：Linux

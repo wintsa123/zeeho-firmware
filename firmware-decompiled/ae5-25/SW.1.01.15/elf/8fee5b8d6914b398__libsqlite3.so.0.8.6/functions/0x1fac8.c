@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar1 与掩码 0x12 按位与的结果是否为零。
+// 功能：实现 sqlite3_value_double：处理相关业务逻辑；调用 FUN_0007db7c、FUN_00016e70，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sqlite3_value_double
 // 地址：0x1fac8
 // 组件：libsqlite3.so.0.8.6

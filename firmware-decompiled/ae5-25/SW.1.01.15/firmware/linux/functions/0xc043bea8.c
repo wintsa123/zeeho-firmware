@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul 的调用。
+// 功能：写 sysfs 的 /sys/power/pm_freeze_timeout：用 _kstrtoul 解析输入的毫秒超时时间并保存到全局参数。
 // 名称：pm_freeze_timeout_store
 // 地址：0xc043bea8
 // 组件：Linux

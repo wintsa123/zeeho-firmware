@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、std::__cxx11::string::find 的调用。
+// 功能：解析 --gtest_stream_result_to 目标地址，非空时创建 StreamingListener 并注册为监听器。
 // 名称：ConfigureStreamingOutput
 // 地址：0xb4b88
 // 组件：libtesting-resources.so

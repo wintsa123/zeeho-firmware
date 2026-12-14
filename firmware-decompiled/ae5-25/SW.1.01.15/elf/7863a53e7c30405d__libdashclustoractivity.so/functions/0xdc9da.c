@@ -1,4 +1,4 @@
-// 功能：功能未能确认；StateInputMid UpOpt 中可见请求重绘。
+// 功能：StateInputMid::UpOpt：中间位输入状态的上键处理；取 this+0x1e8 的数字控件首项，将其数字字段 +0x54 加 11 后对 10 取模并重绘。
 // 名称：UpOpt
 // 地址：0xdc9da
 // 组件：libdashclustoractivity.so

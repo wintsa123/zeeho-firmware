@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_txpowertracking_check_ce 的调用。
+// 功能：实现 odm_txpowertracking_check：检查条件或比较数据并返回判断结果；调用 odm_txpowertracking_check_ce，根据条件分支处理，读写参数对象字段。
 // 名称：odm_txpowertracking_check
 // 地址：0xf5a46
 // 组件：8733bs.ko

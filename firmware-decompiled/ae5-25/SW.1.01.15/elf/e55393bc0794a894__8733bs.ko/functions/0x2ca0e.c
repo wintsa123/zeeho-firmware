@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见在给定长度内比较字符串的操作。
+// 功能：实现 rtw_rfctl_reg_allow_beacon_hint：处理相关业务逻辑；调用 strncmp，使用字符串 "00"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_rfctl_reg_allow_beacon_hint
 // 地址：0x2ca0e
 // 组件：8733bs.ko

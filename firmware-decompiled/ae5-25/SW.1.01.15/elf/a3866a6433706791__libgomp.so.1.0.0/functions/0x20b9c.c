@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、DataMemoryBarrier 的调用。
+// 功能：实现 GOMP_taskwait：处理相关业务逻辑；调用 coprocessor_movefromRt、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_000258e4，操作全局量 LAB_00020c0c、LAB_00020c1c，根据条件分支处理，包含循环遍历。
 // 名称：GOMP_taskwait
 // 地址：0x20b9c
 // 组件：libgomp.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::property、QVariant::userType 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::property、FUN_0002ae1c、QVariant::userType、QVariant::constData、FUN_0002c16e，使用字符串 "_qdbus_slotCache"，并访问全局量 LAB_000289e4，根据条件分支处理。
 // 名称：FUN_0002893a
 // 地址：0x2893a
 // 组件：libQt5DBus.so.5.3.2

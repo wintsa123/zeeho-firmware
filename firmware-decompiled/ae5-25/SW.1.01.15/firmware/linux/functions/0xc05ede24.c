@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的加锁路径（i2c_mux_lock_bus），调用 rt_mutex_lock。
+// 功能：mux 总线加锁：先 rt_mutex_lock 父适配器互斥锁，若带分离段标志再调用父适配器的 lock_bus 回调。
 // 名称：i2c_mux_lock_bus
 // 地址：0xc05ede24
 // 组件：Linux

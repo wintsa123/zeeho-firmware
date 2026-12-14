@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、allocator 的调用。
+// 功能：把 JsonView 以紧凑 JSON 格式序列化为字符串返回。
 // 名称：WriteCompact[abi:cxx11]
 // 地址：0x369c5a
 // 组件：libaws-cpp-sdk-core.so

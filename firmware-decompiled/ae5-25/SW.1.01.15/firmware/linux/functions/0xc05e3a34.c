@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见在给定长度内比较字符串的操作。
+// 功能：设置 serio 绑定模式：将输入与 "manual"/"auto" 比较，成功时更新 manual_bind 标志并返回 0。
 // 名称：serio_set_bind_mode
 // 地址：0xc05e3a34
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：HID Manager 注销 HID 数据回调的接口占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BTHidMgr_unregHidDataCallback
 // 地址：0x3629c
 // 组件：libbt-ipc.so

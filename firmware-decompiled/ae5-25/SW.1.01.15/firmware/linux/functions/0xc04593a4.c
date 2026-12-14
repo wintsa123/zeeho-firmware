@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：应用 cgroup 子树控制变更：先传播控制位、使能新 css，再在 percpu_rwsem 下把受影响 cgroup 中的任务迁移到新 css_set，最后释放旧 css 资源。
 // 名称：cgroup_apply_control
 // 地址：0xc04593a4
 // 组件：Linux

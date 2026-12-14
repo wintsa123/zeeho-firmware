@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_tag_wakeup_all、__wake_up 的调用。
+// 功能：队列退出时唤醒所有等待 tag 的进程：对 hctx 调用 blk_mq_tag_wakeup_all，并唤醒 mq_freeze_wq 等待队列。
 // 名称：blk_mq_wake_waiters
 // 地址：0xc05217d4
 // 组件：Linux

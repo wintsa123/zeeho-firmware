@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_reset、__tls_get_addr 的调用。
+// 功能：哈希抽象层：重置 EVP 摘要上下文；主要调用 EVP_MD_CTX_reset；返回计算结果或状态码。
 // 名称：FUN_00511e88
 // 地址：0x511e88
 // 组件：libaws-cpp-sdk-core.so

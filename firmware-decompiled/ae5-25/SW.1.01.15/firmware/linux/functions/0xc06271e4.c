@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 napi_gro_complete 的调用。
+// 功能：刷新 NAPI 的 GRO 流表：按条件遍历 gro_hash 桶中的 skb 链表，对满足 flush 条件的流调用 napi_gro_complete 提交上送并清空链表。
 // 名称：napi_gro_flush
 // 地址：0xc06271e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error、strlen 的调用。
+// 功能：实现 _gfortran_get_command_argument_i4：查询、读取或获取所需数据；调用 _gfortran_runtime_error、FUN_0002419c、strlen、memset、memcpy，使用字符串 "Missing argument to get_command_argument"，并访问全局量 LAB_0009d6de，根据条件分支处理。
 // 名称：_gfortran_get_command_argument_i4
 // 地址：0x9d688
 // 组件：libgfortran.so.5.0.0

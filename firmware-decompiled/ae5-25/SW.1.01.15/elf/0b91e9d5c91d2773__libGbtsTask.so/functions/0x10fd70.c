@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、avrcp_get_connection 的调用。
+// 功能：实现 avrcp_get_current_pas_key_cb：查询、读取或获取所需数据；调用 ap_is_log_enable、get_log_level、__android_log_print、avrcp_get_connection、__tls_get_addr，使用字符串 "%s avrcp stack not start"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：avrcp_get_current_pas_key_cb
 // 地址：0x10fd70
 // 组件：libGbtsTask.so

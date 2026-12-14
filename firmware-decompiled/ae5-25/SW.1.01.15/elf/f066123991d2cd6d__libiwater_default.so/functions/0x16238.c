@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_debug_at_always、TEST_Transform_XY 的调用。
+// 功能：实现 TEST_Transform_Points：转换、编码或序列化数据；调用 direct_debug_at_always、TEST_Transform_XY、s、direct_messages_bug、direct_messages_unimplemented，使用字符串 "-> MATRIX "，并访问全局量 LAB_00016262，根据条件分支处理。
 // 名称：TEST_Transform_Points
 // 地址：0x16238
 // 组件：libiwater_default.so

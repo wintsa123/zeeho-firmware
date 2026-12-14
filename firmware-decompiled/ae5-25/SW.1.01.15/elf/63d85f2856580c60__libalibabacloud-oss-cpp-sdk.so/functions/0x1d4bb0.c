@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_easy_getinfo、AlibabaCloud::OSS::HttpRequest::ResponseStreamFactory 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 function<std::shared_ptr<std::iostream>、curl_easy_getinfo、AlibabaCloud::OSS::HttpRequest::ResponseStreamFactory、std::function<std::shared_ptr<std::iostream>、operator，使用字符串 "request(%p) setResponseBody, recvBodyPos:%lld"，并访问全局量 DAT_002…
 // 名称：FUN_001d4bb0
 // 地址：0x1d4bb0
 // 组件：libalibabacloud-oss-cpp-sdk.so

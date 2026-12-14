@@ -1,4 +1,4 @@
-// 功能：功能未能确认；虚拟文件系统的打开路径（vfs_open），调用 do_dentry_open_constprop_0。
+// 功能：按 dentry 打开：若 dentry 尚未绑定 inode 则调用 i_op->lookup/d_instantiate 获取 inode，设置 file 路径后调用 do_dentry_open
 // 名称：vfs_open
 // 地址：0xc049155c
 // 组件：Linux

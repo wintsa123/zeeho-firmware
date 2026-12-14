@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00018e90。
+// 功能：实现 mobilesync_send：设置、写入或发送数据；调用 FUN_00018e90，根据条件分支处理，返回处理结果。
 // 名称：mobilesync_send
 // 地址：0x1dbf8
 // 组件：libimobiledevice-1.0.so.6.0.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、_rtw_memcpy 的调用。
+// 功能：实现 portctrl：处理相关业务逻辑；调用 rtw_get_stainfo、_rtw_memcpy、rtw_free_recvframe，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：portctrl
 // 地址：0x4a2cc
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_set、updateOptionalinformation2View 的调用。
+// 功能：BaseWidget::button_click_down：可选信息 2 选择键；宿主 vtable+0xd0 返回 0 时把 this+0x40 列表中当前项（this+0x24 基址）属性置 no，循环前移索引并把新项置 yes，刷新 updateOptionalinformation2View。
 // 名称：button_click_down
 // 地址：0x100854
 // 组件：libdashclustoractivity.so

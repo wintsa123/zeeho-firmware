@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QPainter::worldTransform 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QGraphicsItemEffectSourcePrivate::pixmap、QMessageLogger::warning、FUN_4195655a、QPainter::worldTransform、QTransform::type，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB_4195e91e，根据条件分支处理。
 // 名称：FUN_4195e8e4
 // 地址：0x4195e8e4
 // 组件：libQt5Widgets.so.5.3.2

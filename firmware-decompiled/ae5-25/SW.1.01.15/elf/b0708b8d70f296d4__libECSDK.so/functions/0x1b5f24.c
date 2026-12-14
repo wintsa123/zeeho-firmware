@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock、engine_free_util 的调用。
+// 功能：实现 engine_unlocked_finish：处理相关业务逻辑；调用 CRYPTO_lock、engine_free_util、ERR_put_error，使用字符串 "eng_init.c"，根据条件分支处理，读写参数对象字段。
 // 名称：engine_unlocked_finish
 // 地址：0x1b5f24
 // 组件：libECSDK.so

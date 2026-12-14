@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valuePop、VectorSignedToFloat 的调用。
+// 功能：实现 xmlXPathCountFunction：检查条件或比较数据并返回判断结果；调用 valuePop、VectorSignedToFloat、FUN_0005cb40、valuePush、FUN_0005c024，操作全局量 LAB_0005cc20，根据条件分支处理，包含循环遍历。
 // 名称：xmlXPathCountFunction
 // 地址：0x5cbe4
 // 组件：libxml2.so.2.7.8

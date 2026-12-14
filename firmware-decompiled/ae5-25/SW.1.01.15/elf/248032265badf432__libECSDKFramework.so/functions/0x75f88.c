@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、_M_erase 的调用。
+// 功能：Json::Value::releasePayload：按类型释放动态负载——字符串 free，数组/对象递归 _M_erase 红黑树后 operator_delete，随后把类型复位为空。
 // 名称：releasePayload
 // 地址：0x75f88
 // 组件：libECSDKFramework.so

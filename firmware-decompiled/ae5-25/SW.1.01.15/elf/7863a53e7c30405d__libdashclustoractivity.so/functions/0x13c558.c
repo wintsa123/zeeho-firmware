@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem4 的调用。
+// 功能：RideSet::VHAL_Rideset：IpcModule 存在时读取 setItem4/setItem3 报文，按功能名把 param_3 写入对应字节字段并下发："BSD" 写 setItem4 第 2 字节（字段后雷达 BSD）、"RCW" 写 setItem4 第 1 字节、"FCW" 写 setItem3 第 1 字节（fcw_level）、DAT_0019f05f 写 setItem3 第 4 字节（后视镜亮度调节）、DAT_0019f075 写 setItem3 第 2 字节、DAT_0019f082 写 setItem3 第 3 字节、DAT_0019f09e 写 setItem4 第 4 字节；前四类分支附带时间戳与字段值的 QDebug 日志，未匹配名称直接返回。
 // 名称：VHAL_Rideset
 // 地址：0x13c558
 // 组件：libdashclustoractivity.so

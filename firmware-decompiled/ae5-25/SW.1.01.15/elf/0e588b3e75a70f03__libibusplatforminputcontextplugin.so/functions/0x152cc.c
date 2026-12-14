@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；操作全局量 PTR_FUN_0001512a_1_00028cd8、PTR_FUN_000150ee_1_00028cc4，读写参数对象字段。
 // 名称：FUN_000152cc
 // 地址：0x152cc
 // 组件：libibusplatforminputcontextplugin.so

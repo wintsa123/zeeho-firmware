@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nf_log_bind_pf、nf_log_unbind_pf 的调用。
+// 功能：处理 NFULNL_MSG_CONFIG 配置消息：解析队列号与属性（GROUP、COPY_RANGE、FLAGS、COPY_MODE、QTHRESHOLD、TIMEOUT），查找或创建 nfulnl 实例，调用 nf_log_bind_pf/nf_log_unbind_pf 管理日志器绑定，配置定时器、peer_portid 与拷贝模式等参数。
 // 名称：nfulnl_recv_config
 // 地址：0xc064c678
 // 组件：Linux

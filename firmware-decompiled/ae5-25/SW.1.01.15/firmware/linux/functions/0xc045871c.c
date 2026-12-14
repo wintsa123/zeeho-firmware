@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 css_next_descendant_pre、warn_slowpath_null 的调用。
+// 功能：使能 cgroup 控制器：遍历 cgroup 子树，对将被使能的子系统调用 init_and_link_css、percpu_ref_init、分配 ID、online_css 与创建目录文件，任一失败则回滚。
 // 名称：cgroup_apply_control_enable
 // 地址：0xc045871c
 // 组件：Linux

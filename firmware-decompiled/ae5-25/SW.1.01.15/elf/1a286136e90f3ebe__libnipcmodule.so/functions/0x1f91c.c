@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：api_logic_getVehLight：把 this+0xd0 起的0x3c 字节灯光数据复制到调用方输出。
 // 名称：api_logic_getVehLight
 // 地址：0x1f91c
 // 组件：libnipcmodule.so

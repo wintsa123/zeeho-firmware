@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_Impl::_M_del 的调用。
+// 功能：从 StdIOStreamInputStream 控制块取出 lambda 删除器：_M_del 通过 _Sp_ebo_helper<0,lambda>::_S_get 返回删除器。
 // 名称：_M_del
 // 地址：0x3faea0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的创建路径（yaffs_create），调用 yaffs_mknod。
+// 功能：普通文件创建回调：以 mode|0x8000 调用 yaffs_mknod 创建 YAFFS 文件对象。
 // 名称：yaffs_create
 // 地址：0xc04f0380
 // 组件：Linux

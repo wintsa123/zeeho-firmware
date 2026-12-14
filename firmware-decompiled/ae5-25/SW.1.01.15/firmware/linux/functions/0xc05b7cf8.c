@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__kmalloc 的调用。
+// 功能：旧版 CDDA 音轨读取：分配缓冲、按扇区读取音频帧并复制到用户态。
 // 名称：cdrom_read_cdda_old
 // 地址：0xc05b7cf8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strtof 的调用。
+// 功能：实现 safe_strtof：处理相关业务逻辑；调用 google::protobuf::safe_strtof、__errno_location、strtof，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：safe_strtof
 // 地址：0x5dca8
 // 组件：libprotobuf.so.8.0.0

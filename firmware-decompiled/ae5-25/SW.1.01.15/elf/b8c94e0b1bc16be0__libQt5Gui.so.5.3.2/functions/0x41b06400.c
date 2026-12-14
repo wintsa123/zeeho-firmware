@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QByteArray::QByteArray、FUN_41b063e0、__isoc99_sscanf、FUN_41adc2cc，使用字符串 "%d %d %d %d"，根据条件分支处理。
 // 名称：FUN_41b06400
 // 地址：0x41b06400
 // 组件：libQt5Gui.so.5.3.2

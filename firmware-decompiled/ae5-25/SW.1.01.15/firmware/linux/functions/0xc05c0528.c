@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的移除路径（usb_remove_hcd），调用 _dev_info、usb_get_dev、sysfs_remove_group。
+// 功能：注销并拆除 USB HCD：打印状态、移除 sysfs 属性组、清总线状态位、停止根 hub 工作与定时器、释放 IRQ 和设备、注销总线并销毁缓冲池。
 // 名称：usb_remove_hcd
 // 地址：0xc05c0528
 // 组件：Linux

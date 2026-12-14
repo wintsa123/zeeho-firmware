@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：定速巡航设定速度显示：仅在 ACC 关闭时更新，读取 MCU 指示灯状态、按车型配置限幅、支持 mph 换算后送 UI 槽 +0x434。
 // 名称：slots_lamp_css_speed
 // 地址：0x72390
 // 组件：libcfeasyconnect.so

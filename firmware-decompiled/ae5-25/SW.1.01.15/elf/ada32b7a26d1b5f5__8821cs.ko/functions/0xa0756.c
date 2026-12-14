@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MGN_RATE_STR、printk 的调用。
+// 功能：实现 dump_tx_power_index_inline：输出日志或调试信息；调用 MGN_RATE_STR、printk、u、base、min，使用字符串 "CHANNEL_WIDTH_MAX"，根据条件分支处理，读写参数对象字段。
 // 名称：dump_tx_power_index_inline
 // 地址：0xa0756
 // 组件：8821cs.ko

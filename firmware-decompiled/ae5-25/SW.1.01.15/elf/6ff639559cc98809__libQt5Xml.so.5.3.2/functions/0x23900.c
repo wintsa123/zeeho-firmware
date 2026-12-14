@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00029aca、FUN_00021d28。
+// 功能：实现 value：处理相关业务逻辑；调用 QXmlAttributes::value、FUN_00029aca、FUN_00021d28，返回处理结果。
 // 名称：value
 // 地址：0x23900
 // 组件：libQt5Xml.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：坡道辅助/促进辅助(ACC)指示灯：把参数透传到 UI 槽 +0x454。
 // 名称：slots_lamp_promotion_assist
 // 地址：0x71f98
 // 组件：libcfeasyconnect.so

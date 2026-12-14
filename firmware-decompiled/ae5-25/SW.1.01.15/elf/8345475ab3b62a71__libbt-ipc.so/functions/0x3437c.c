@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、little_endian_store_16 的调用。
+// 功能：从音频 FIFO 9 弹出 SCO PCM 数据并输出到调用方缓冲，16kHz 时固定取 0xf0 字节，数据不足时计数并返回失败。
 // 名称：aud_sco_pop_pcm_data
 // 地址：0x3437c
 // 组件：libbt-ipc.so

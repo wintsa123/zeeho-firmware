@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::find 的调用。
+// 功能：StringUtils::Replace：在 from/to 均非空时循环查找 from 子串位置，erase 后 insert to，直到字符串中不再出现 from。
 // 名称：Replace
 // 地址：0x34bc6c
 // 组件：libaws-cpp-sdk-core.so

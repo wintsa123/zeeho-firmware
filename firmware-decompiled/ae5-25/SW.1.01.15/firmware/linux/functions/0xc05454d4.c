@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gic_irq_domain_map 的调用。
+// 功能：分配并映射 GIC 中断域：校验参数类型为 5 且个数为 2，否则返回 -EINVAL；循环 count 次调用 gic_irq_domain_map 把连续 hwirq 映射到连续 virq，返回 0。
 // 名称：gic_irq_domain_alloc
 // 地址：0xc05454d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_4byte、odm_read_4byte 的调用。
+// 功能：实现 halrf_iqk_xym_read：查询、读取或获取所需数据；调用 odm_write_4byte、odm_read_4byte、_iqk_page_switch，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：halrf_iqk_xym_read
 // 地址：0xea0e2
 // 组件：8821cs.ko

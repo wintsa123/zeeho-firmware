@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调整已分配内存的大小、移动可重叠的内存区间的操作。
+// 功能：实现 prepend：处理相关业务逻辑；调用 QListData::prepend、FUN_414fc9e4、realloc、memmove，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：prepend
 // 地址：0x414fcb3a
 // 组件：libQt5Core.so.5.3.2

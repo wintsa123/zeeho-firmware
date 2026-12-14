@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_tab_all_widgets、QWidget::isEnabled 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4186e0fe、qt_tab_all_widgets、QWidget::isEnabled、QWidget::isVisibleTo、QWidget::focusPolicy，操作全局量 LAB_419645ee，根据条件分支处理，包含循环遍历。
 // 名称：FUN_419645c6
 // 地址：0x419645c6
 // 组件：libQt5Widgets.so.5.3.2

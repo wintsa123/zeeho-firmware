@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_SetDmixPlane 的调用。
+// 功能：实现 SetDmixPlane：设置、写入或发送数据；调用 dispctrl::DispControl::SetDmixPlane、MID_DISP_SetDmixPlane，读写参数对象字段，返回处理结果。
 // 名称：SetDmixPlane
 // 地址：0x201ca
 // 组件：libdisp_service.so

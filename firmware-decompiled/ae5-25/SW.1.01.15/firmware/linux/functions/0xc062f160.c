@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、memcmp 的调用。
+// 功能：只在邻居表中按目的地址查找邻居（不校验设备绑定）：遍历哈希桶比较地址，命中后递增引用计数返回，否则返回 NULL。
 // 名称：neigh_lookup_nodev
 // 地址：0xc062f160
 // 组件：Linux

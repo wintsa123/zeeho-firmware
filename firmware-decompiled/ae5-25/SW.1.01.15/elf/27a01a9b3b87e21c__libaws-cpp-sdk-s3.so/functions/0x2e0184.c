@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Free 的调用。
+// 功能：实现 DeleteArray<unsigned_char>：清理、释放相关资源或注销对象；调用 Aws::DeleteArray<unsigned char>、Aws::DeleteArray<unsigned_char>、ShouldDestroyArrayMembers<unsigned_char>、std::max<unsigned_int>、Aws::Free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：DeleteArray<unsigned_char>
 // 地址：0x2e0184
 // 组件：libaws-cpp-sdk-s3.so

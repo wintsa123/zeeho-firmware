@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_samename、ns_samedomain 的调用。
+// 功能：实现 ns_subdomain：处理相关业务逻辑；调用 ns_samename、ns_samedomain，根据条件分支处理，返回处理结果。
 // 名称：ns_subdomain
 // 地址：0x18d54
 // 组件：libresolv-2.30.so

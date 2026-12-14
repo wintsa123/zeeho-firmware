@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：将 LRU 缓存的最久未使用条目标记为最近使用：断言缓存及其实现指针非空，然后调用实现 vtable 首个回调，由回调在链表中移动对应节点。
 // 名称：aws_lru_cache_use_lru_element
 // 地址：0x56a582
 // 组件：libaws-cpp-sdk-core.so

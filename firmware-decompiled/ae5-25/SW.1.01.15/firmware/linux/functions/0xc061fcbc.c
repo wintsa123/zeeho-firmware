@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_release_all、kmem_cache_free_bulk 的调用。
+// 功能：延迟释放 skb 头：先 skb_release_all 释放数据区，再把 skb 指针放入每 CPU 延迟数组，累计到 64 个时用 kmem_cache_free_bulk 批量归还并清空数组。
 // 名称：__kfree_skb_defer
 // 地址：0xc061fcbc
 // 组件：Linux

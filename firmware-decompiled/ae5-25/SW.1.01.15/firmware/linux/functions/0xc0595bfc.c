@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：设置 host 状态，校验 created/running/recovering/cancelling/deleted 间合法迁移。
 // 名称：scsi_host_set_state
 // 地址：0xc0595bfc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：带限额的 socket 内存分配：检查单项不超过 0x2800 且 sk_omem_alloc 累计不超限，先加记账再 __kmalloc，失败时回滚记账并返回空。
 // 名称：sock_kmalloc
 // 地址：0xc0618768
 // 组件：Linux

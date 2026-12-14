@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：合并最后一个 usage page：遍历 HID 设备的报告与字段 usage，把记录的上层 usage page 写入 usage 的高 16 位，使主/应用 usage 完整。
 // 名称：hid_concatenate_last_usage_page
 // 地址：0xc0604bc4
 // 组件：Linux

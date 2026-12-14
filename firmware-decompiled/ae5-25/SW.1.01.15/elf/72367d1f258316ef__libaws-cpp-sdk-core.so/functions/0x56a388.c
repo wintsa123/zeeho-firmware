@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire_many 的调用。
+// 功能：创建 LRU 缓存对象：断言分配器和最大条目数非零，一次分配 0x30 字节缓存结构与 8 字节回调封装，填写分配器、默认销毁 vtable、容量上限并初始化内嵌链式哈希表（键哈希、比较与销毁回调）；任一分配失败返回空。
 // 名称：aws_cache_new_lru
 // 地址：0x56a388
 // 组件：libaws-cpp-sdk-core.so

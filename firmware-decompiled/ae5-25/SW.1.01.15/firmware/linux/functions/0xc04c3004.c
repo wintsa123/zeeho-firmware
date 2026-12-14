@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vm_normal_page、__page_mapcount 的调用。
+// 功能：smaps_pte_range：smaps 的 PTE 区间统计；逐页按 present/swap 及 PageAnon/PageKsm/PageSwapBacked 等属性累加 Rss/Pss/Shared/Private/Referenced/Anonymous/Swap 字段，PSS 按映射计数折算，swap 项调用 swp_swapcount。
 // 名称：smaps_pte_range
 // 地址：0xc04c3004
 // 组件：Linux

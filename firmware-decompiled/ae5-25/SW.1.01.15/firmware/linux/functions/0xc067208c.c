@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_from_iter 的调用。
+// 功能：UDP-Lite 发送取片：从用户迭代器复制数据到缓冲，长度不符时返回 -EFAULT。
 // 名称：udplite_getfrag
 // 地址：0xc067208c
 // 组件：Linux

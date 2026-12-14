@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、std::ios::setstate 的调用。
+// 功能：关闭流：加锁置 +0x91 关闭标志、传播流状态并 notify_all 唤醒等待者。
 // 名称：CloseStream
 // 地址：0x390fe4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv、debugf_ 的调用。
+// 功能：实现 uDNS_ReceiveNATPMPPacket：查询、读取或获取所需数据；调用 d、__aeabi_idiv、debugf_、LogMsgWithLevel、RecreateNATMappings，使用字符串 "NAT Traversal message too short (%d bytes)"，并访问全局量 LAB_000e41f8，根据条件分支处理。
 // 名称：uDNS_ReceiveNATPMPPacket
 // 地址：0x14dfdc
 // 组件：libECSDK.so

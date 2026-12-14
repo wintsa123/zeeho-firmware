@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
+// 功能：分配新存储并用 move_iterator 将 unsigned char 旧区间搬移构造到新分配区，返回新缓冲区起始地址。
 // 名称：_M_allocate_and_copy<std::move_iterator<unsigned_char*>>
 // 地址：0x367b7e
 // 组件：libaws-cpp-sdk-core.so

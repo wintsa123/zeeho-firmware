@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、app_reset_state 的调用。
+// 功能：BLE Central 连接接口：根据地址类型调用 lib_gap_le_connect 并发起连接，校验地址类型。
 // 名称：btAPI_Central_Connect
 // 地址：0x4cd60
 // 组件：libbt-ipc.so

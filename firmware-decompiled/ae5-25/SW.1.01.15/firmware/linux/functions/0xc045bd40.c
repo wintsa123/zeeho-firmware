@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pids_cancel_constprop_0 的调用。
+// 功能：任务释放时的 pids 清理：沿任务所属 cgroup 的 pids 层级父链撤销之前为任务占用的 pids 计数。
 // 名称：pids_free
 // 地址：0xc045bd40
 // 组件：Linux

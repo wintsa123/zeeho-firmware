@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setattr_prepare、setattr_copy 的调用。
+// 功能：proc_setattr：proc inode 属性修改；禁止设置 ATTR_SIZE（返回 -1），否则 setattr_prepare 校验后 setattr_copy 应用到 inode 并 __mark_inode_dirty 标脏。
 // 名称：proc_setattr
 // 地址：0xc04c4014
 // 组件：Linux

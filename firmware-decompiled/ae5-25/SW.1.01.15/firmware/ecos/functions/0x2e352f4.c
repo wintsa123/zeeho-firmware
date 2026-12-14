@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar1 与掩码 0x4000000 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d10b6c、FUN_ram_02ddc4a2、FUN_ram_02e352d6、FUN_ram_02ddc56c、FUN_ram_02e6869e，使用字符串 "UI_width"，并访问全局量 LAB_ram_02e354e2，根据条件分支处理。
 // 名称：FUN_ram_02e352f4
 // 地址：0x2e352f4
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_aggregate_context、sqlite3_value_type 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sqlite3_aggregate_context、sqlite3_value_type、sqlite3_context_db_handle、FUN_0002cd5c、sqlite3_user_data，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000313f8
 // 地址：0x313f8
 // 组件：libsqlite3.so.0.8.6

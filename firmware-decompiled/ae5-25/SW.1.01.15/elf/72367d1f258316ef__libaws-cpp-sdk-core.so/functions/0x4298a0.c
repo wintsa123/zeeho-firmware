@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：把节点追加到链表尾部：校验链表后在哨兵（param_1+8）前调用 FUN_004296c8 插入，并断言成为 tail.prev
 // 名称：FUN_004298a0
 // 地址：0x4298a0
 // 组件：libaws-cpp-sdk-core.so

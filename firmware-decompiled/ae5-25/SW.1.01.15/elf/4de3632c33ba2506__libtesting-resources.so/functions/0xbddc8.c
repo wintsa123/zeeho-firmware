@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EscapeXml 的调用。
+// 功能：将输入字符串按 XML 属性规则转义并返回结果字符串对象。
 // 名称：EscapeXmlAttribute
 // 地址：0xbddc8
 // 组件：libtesting-resources.so

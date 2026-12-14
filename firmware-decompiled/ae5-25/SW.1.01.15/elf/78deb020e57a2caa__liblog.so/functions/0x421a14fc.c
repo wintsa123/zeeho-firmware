@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串、在给定长度内比较字符串的操作。
+// 功能：实现 __android_log_write：设置、写入或发送数据；调用 strcmp、strncmp、snprintf、strlen，使用字符串 "GSM"，并访问全局量 LAB_421a153e，根据条件分支处理。
 // 名称：__android_log_write
 // 地址：0x421a14fc
 // 组件：liblog.so

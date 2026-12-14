@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0018998c 是否为空。
+// 功能：实现 __sanitizer_sandbox_on_notify：处理相关业务逻辑；调用 thunk_FUN_000e70ac，操作全局量 DAT_0018998c，根据条件分支处理。
 // 名称：__sanitizer_sandbox_on_notify
 // 地址：0xdeb24
 // 组件：libasan.so.5.0.0

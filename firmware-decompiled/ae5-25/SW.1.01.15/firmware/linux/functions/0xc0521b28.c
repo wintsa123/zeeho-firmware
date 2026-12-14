@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sbitmap_any_bit_set、blk_mq_run_hw_queue 的调用。
+// 功能：运行队列的所有硬件队列：遍历 hctx，若 sbitmap 仍有待处理位则调用 blk_mq_run_hw_queue 派发。
 // 名称：blk_mq_run_hw_queues
 // 地址：0xc0521b28
 // 组件：Linux

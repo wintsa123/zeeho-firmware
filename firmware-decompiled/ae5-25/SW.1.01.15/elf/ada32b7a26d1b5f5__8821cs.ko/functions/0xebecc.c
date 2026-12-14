@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_dpk_enable_disable、halrf_dpk_trigger 的调用。
+// 功能：实现 halrf_dpk_switch：处理相关业务逻辑；调用 halrf_dpk_enable_disable、halrf_dpk_trigger，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_dpk_switch
 // 地址：0xebecc
 // 组件：8821cs.ko

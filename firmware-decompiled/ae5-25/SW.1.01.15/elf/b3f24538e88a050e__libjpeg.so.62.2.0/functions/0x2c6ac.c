@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、jpeg_alloc_quant_table 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002bed0、FUN_0002c410、SUB168、jpeg_alloc_quant_table、FUN_0002c2a4，操作全局量 LAB_0002c770、LAB_0002c6c4，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0002c6ac
 // 地址：0x2c6ac
 // 组件：libjpeg.so.62.2.0

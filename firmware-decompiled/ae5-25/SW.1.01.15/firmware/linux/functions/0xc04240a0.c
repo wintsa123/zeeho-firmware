@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：通过 PTRACE_WRITEDATA 向被追踪任务写入内存：从用户缓冲分块拷贝（最多 0x80 字节）后经 ptrace_access_vm 写入，处理部分拷贝与错误。
 // 名称：ptrace_writedata
 // 地址：0xc04240a0
 // 组件：Linux

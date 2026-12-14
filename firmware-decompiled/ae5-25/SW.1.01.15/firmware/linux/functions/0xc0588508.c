@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fwnode_property_read_string 的调用。
+// 功能：通用 fwnode 单字符串属性读取接口，分派到 __fwnode_property_read_string。
 // 名称：fwnode_property_read_string
 // 地址：0xc0588508
 // 组件：Linux

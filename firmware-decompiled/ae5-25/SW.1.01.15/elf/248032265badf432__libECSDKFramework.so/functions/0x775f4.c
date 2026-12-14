@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、resolveReference 的调用。
+// 功能：Json::Value::demand(char const*, char const*)：对象为 null 或 object 时调用 resolveReference(begin,end) 获取/创建成员；其他类型抛 LogicError。
 // 名称：demand
 // 地址：0x775f4
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmLeAdvertiseReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrBtCmLeAdvertiseReq_struct、CsrBtCmPutMessageDownstream、CsrCmnListSearch、CsrBtBdAddrEqZero、tbdaddr_eq，使用字符串 "GATT FSM invalid state"，并访问全局量 LAB_002d648c，根据条件分支处理。
 // 名称：FUN_002d62e4
 // 地址：0x2d62e4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 6 处的操作。
+// 功能：释放端点自动分配结果：清空 ep_autoconfig 结构中的使能标志与已分配端点指针。
 // 名称：usb_ep_autoconfig_release
 // 地址：0xc05da14c
 // 组件：Linux

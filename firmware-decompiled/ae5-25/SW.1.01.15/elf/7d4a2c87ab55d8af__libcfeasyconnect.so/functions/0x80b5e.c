@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::arg 的调用。
+// 功能：DashTheme01 动作分发：按参数处理演示初始化、音量加减/显示、通话时长显示与档位刷新。
 // 名称：FUN_00080b5e
 // 地址：0x80b5e
 // 组件：libcfeasyconnect.so

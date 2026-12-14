@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfree、kfree 的调用。
+// 功能：释放可能来自 vmalloc 或 kmalloc 的内存：按地址范围选择 vfree 或 kfree。
 // 名称：kvfree
 // 地址：0xc047403c
 // 组件：Linux

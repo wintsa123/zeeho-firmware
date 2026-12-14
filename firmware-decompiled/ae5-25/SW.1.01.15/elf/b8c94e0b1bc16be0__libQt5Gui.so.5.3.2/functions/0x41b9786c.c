@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、handleCrossingEdges 的调用。
+// 功能：实现 doClip：处理相关业务逻辑；调用 QPathClipper::doClip、FUN_41b93700、FUN_41b97ef8、FUN_41b981c2、FUN_41b981e8，操作全局量 LAB_41b978f6、LAB_41b97be0，根据条件分支处理，包含循环遍历。
 // 名称：doClip
 // 地址：0x41b9786c
 // 组件：libQt5Gui.so.5.3.2

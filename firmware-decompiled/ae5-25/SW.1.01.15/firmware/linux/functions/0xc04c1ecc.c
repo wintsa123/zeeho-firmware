@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_acl_clone、HintPreloadData 的调用。
+// 功能：chmod 时更新 ACL 权限：克隆 *param_1（失败返回 -ENOMEM），遍历副本条目，用新 mode（param_3）更新 USER_OBJ(1) 的 perm 为 (mode&0x1ff)>>6、OTHER(0x20) 为 mode&7，记录 MASK(0x10) 与 GROUP_OBJ(4) 条目位置，最后把 (mode&0x3f)>>3 写入 MASK（存在时）否则 GROUP_OBJ；遇到非法 tag 释放克隆返回 -EINVAL(0xfffffffb)；原子释放旧 ACL（归零 call_rcu_sched）并把 *param_1 设为副本；返回 0 或错误
 // 名称：__posix_acl_chmod
 // 地址：0xc04c1ecc
 // 组件：Linux

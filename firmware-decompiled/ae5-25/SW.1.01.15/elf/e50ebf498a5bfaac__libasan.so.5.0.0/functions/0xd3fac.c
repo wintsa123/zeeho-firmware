@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 madvise 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e44b8、FUN_000e0fd4、IsPowerOfTwo、FUN_000ed68c、madvise，使用字符串 "IsPowerOfTwo(boundary)"，并访问全局量 DAT_0015e9f4，根据条件分支处理。
 // 名称：FUN_000d3fac
 // 地址：0xd3fac
 // 组件：libasan.so.5.0.0

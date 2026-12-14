@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kernfs_remove 的调用。
+// 功能：删除 kobject 的 sysfs 目录：先对 kobj->sd 为空做 WARN 检查，再调用 kernfs_remove 移除目录节点。
 // 名称：sysfs_remove_dir
 // 地址：0xc04cebdc
 // 组件：Linux

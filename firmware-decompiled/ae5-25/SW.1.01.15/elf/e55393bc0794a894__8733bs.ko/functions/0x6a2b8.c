@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、unregister_inetaddr_notifier 的调用。
+// 功能：实现 rtw_inetaddr_notifier_unregister：清理、释放相关资源或注销对象；调用 printk、unregister_inetaddr_notifier、unregister_inet6addr_notifier，使用字符串 "%s%sRTW: %s "，并访问全局量 DAT_00178214，根据条件分支处理。
 // 名称：rtw_inetaddr_notifier_unregister
 // 地址：0x6a2b8
 // 组件：8733bs.ko

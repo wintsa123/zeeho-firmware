@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、cgroup_kn_lock_live 的调用。
+// 功能：cgroup 目录 mkdir 回调：校验名字，锁定父 cgroup，分配并初始化 cgroup（ID、percpu_ref、housekeeping）、创建 kernfs 目录与 css，应用控制后激活；失败回滚销毁。
 // 名称：cgroup_mkdir
 // 地址：0xc045a5a0
 // 组件：Linux

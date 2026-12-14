@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、nla_put_u8 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000204c8、FUN_000dd230、nla_put、nla_put_u8、FUN_000da8b4，使用字符串 "nl80211: Enable TDLS channel switch %02x:%02x…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000dde7c
 // 地址：0xdde7c
 // 组件：wpa_supplicant

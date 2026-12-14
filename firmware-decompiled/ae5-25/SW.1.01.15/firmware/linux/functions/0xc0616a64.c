@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sock_create 的调用。
+// 功能：按当前网络命名空间创建 socket：取 current->nsproxy->net_ns 并调用 __sock_create，封装 socket_create 的内核接口。
 // 名称：sock_create
 // 地址：0xc0616a64
 // 组件：Linux

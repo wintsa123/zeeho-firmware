@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_decreate_service、l2cap_unregister_service 的调用。
+// 功能：注销 HID 服务：若传入了 SDP 服务句柄则删除 SDP 记录，并注销 L2CAP PSM 0x13 与 0x11。
 // 名称：lib_hid_device_unregister_service
 // 地址：0x77c68
 // 组件：libbt-ipc.so

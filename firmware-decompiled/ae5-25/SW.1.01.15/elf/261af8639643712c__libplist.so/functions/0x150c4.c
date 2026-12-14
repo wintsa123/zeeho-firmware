@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_array_get_item 的调用。
+// 功能：实现 plist_access_pathv：处理相关业务逻辑；调用 plist_get_node_type、plist_array_get_item、plist_dict_get_item，操作全局量 LAB_000150ea，根据条件分支处理，包含循环遍历。
 // 名称：plist_access_pathv
 // 地址：0x150c4
 // 组件：libplist.so

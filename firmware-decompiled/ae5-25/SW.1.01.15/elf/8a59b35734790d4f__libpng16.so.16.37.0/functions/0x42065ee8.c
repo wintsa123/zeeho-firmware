@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x2a2 处的操作。
+// 功能：实现 png_set_filler：设置、写入或发送数据；调用 FUN_42057d44，使用字符串 "png_set_filler is invalid for low bit depth g…"，根据条件分支处理，读写参数对象字段。
 // 名称：png_set_filler
 // 地址：0x42065ee8
 // 组件：libpng16.so.16.37.0

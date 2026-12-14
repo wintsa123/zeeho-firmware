@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_json_const_iterate_array 的调用。
+// 功能：解析端点规则 JSON 数组：遍历每个元素并调用返回值回调（用于 values/argv）；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054fbd4
 // 地址：0x54fbd4
 // 组件：libaws-cpp-sdk-core.so

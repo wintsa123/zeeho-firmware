@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_net_sysctl_table、kfree 的调用。
+// 功能：退出 IPv6 sysctl net 命名空间：取 net+0x2c8、+0x2cc、+0x2d0 三个 sysctl 头的表参数，分别 unregister_net_sysctl_table 注销，随后 kfree 释放三个表参数。
 // 名称：ipv6_sysctl_net_exit
 // 地址：0xc06cca80
 // 组件：Linux

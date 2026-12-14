@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：创建 OpenSSL 1.1+ HMAC_CTX：检查 vtable 非空并用 aws_mem_calloc 分配上下文；入参 无显式参数，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00545dcc
 // 地址：0x545dcc
 // 组件：libaws-cpp-sdk-core.so

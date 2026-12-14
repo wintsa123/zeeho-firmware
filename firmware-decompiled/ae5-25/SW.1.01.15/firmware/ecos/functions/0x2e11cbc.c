@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xff 写入 puVar1 偏移 0x50 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02d1b476、FUN_ram_02e6869e、FUN_ram_02d10b6c、FUN_ram_02e25f36、CMA_MemAlloc，使用字符串 "[%s], malloc fail "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02e11cbc
 // 地址：0x2e11cbc
 // 组件：eCos

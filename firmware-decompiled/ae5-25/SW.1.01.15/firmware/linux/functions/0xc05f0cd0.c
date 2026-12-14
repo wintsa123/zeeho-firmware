@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、find_governor 的调用。
+// 功能：注册调频调速器：加锁检查同名调速器是否已存在，不存在则加入全局调速器链表。
 // 名称：cpufreq_register_governor
 // 地址：0xc05f0cd0
 // 组件：Linux

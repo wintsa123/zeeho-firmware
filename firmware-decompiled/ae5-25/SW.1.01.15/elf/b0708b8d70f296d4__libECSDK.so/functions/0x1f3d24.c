@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_NAME_init、CRYPTO_malloc 的调用。
+// 功能：实现 OBJ_NAME_add：设置、写入或发送数据；调用 OBJ_NAME_init、CRYPTO_malloc、lh_insert、sk_num、sk_value，使用字符串 "o_names.c"，并访问全局量 DAT_00372c58，根据条件分支处理。
 // 名称：OBJ_NAME_add
 // 地址：0x1f3d24
 // 组件：libECSDK.so

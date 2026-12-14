@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sys_mount、printk 的调用。
+// 功能：在指定路径挂载 devtmpfs 文件系统，成功或失败均 printk 记录并返回错误码。
 // 名称：devtmpfs_mount
 // 地址：0xc0589080
 // 组件：Linux

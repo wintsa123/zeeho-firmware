@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的申请路径（devm_request_any_context_irq），调用 devres_alloc_node、request_any_context_irq、devres_free。
+// 功能：设备管理版任意上下文 IRQ 请求：封装 request_any_context_irq 并登记 devres 自动释放
 // 名称：devm_request_any_context_irq
 // 地址：0xc04413c8
 // 组件：Linux

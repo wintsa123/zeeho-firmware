@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 protobuf_AddDesc_google_2fprotobuf_2fdescriptor_2eproto、DescriptorPool::generated_pool 的调用。
+// 功能：实现 protobuf_AssignDesc_google_2fprotobuf_2fdescriptor_2eproto：设置、写入或发送数据；调用 google::protobuf::protobuf_AssignDesc_google_2fprotobuf_2fdescriptor_2eproto、protobuf_AddDesc_google_2fprotobuf_2fdescriptor_2eproto、DescriptorPool::generated_pool、std::__cxx11::str…
 // 名称：protobuf_AssignDesc_google_2fprotobuf_2fdescriptor_2eproto
 // 地址：0x7c810
 // 组件：libprotobuf.so.8.0.0

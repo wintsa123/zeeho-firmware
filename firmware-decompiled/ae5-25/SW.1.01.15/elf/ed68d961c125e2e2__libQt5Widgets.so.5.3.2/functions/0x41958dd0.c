@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isClipped、clipPath 的调用。
+// 功能：实现 contains：处理相关业务逻辑；调用 QGraphicsItem::contains、isClipped、clipPath、QPainterPath::contains、QPainterPath::~QPainterPath，根据条件分支处理，返回处理结果。
 // 名称：contains
 // 地址：0x41958dd0
 // 组件：libQt5Widgets.so.5.3.2

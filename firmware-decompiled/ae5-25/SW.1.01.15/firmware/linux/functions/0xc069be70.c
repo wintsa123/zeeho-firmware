@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_local_out、__local_bh_enable_ip 的调用。
+// 功能：发送已构造的 IPv6 skb：关 BH 调 ip6_local_out 并返回结果。
 // 名称：ip6_send_skb
 // 地址：0xc069be70
 // 组件：Linux

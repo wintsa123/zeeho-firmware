@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x140 写入 iVar1 偏移 0xc 处的操作。
+// 功能：创建引用已有子链的对象节点（type=0x40，带引用标志）
 // 名称：cJSON_AS4CPP_CreateObjectReference
 // 地址：0x31cf6c
 // 组件：libaws-cpp-sdk-core.so

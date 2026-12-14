@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockref_get、vfs_rmdir 的调用。
+// 功能：清理底层目录项：给 dentry 增加引用，按其类型调用 vfs_rmdir 或 vfs_unlink 删除，dput 后在失败时打印告警。
 // 名称：ovl_cleanup
 // 地址：0xc04ea7e0
 // 组件：Linux

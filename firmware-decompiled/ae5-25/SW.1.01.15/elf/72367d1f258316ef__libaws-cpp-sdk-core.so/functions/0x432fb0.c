@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：32 位原子加：校验内存序后加数据内存屏障，通过 ExclusiveAccess/hasExclusiveAccess 循环读取旧值并写回旧值加 param_2，返回旧值
 // 名称：FUN_00432fb0
 // 地址：0x432fb0
 // 组件：libaws-cpp-sdk-core.so

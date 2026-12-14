@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 readToken、_M_destroy_data_aux 的调用。
+// 功能：实现 recoverFromError：输出日志或调试信息；调用 Json::OurReader::recoverFromError、readToken、FUN_00176af8、_M_destroy_data_aux、operator_delete，操作全局量 LAB_00176c58、LAB_00176d24，根据条件分支处理，包含循环遍历。
 // 名称：recoverFromError
 // 地址：0x176be4
 // 组件：libECSDK.so

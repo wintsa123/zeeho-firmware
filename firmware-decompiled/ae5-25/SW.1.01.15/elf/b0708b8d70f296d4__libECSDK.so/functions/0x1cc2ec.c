@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、BN_CTX_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 BN_new、BN_CTX_new、BN_CTX_get、DSA_sign_setup、BN_num_bits，使用字符串 "dsa_ossl.c"，并访问全局量 LAB_001cc3b8，根据条件分支处理。
 // 名称：FUN_001cc2ec
 // 地址：0x1cc2ec
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 DAT_00189a04、DAT_00187944，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000de3ec
 // 地址：0xde3ec
 // 组件：libasan.so.5.0.0

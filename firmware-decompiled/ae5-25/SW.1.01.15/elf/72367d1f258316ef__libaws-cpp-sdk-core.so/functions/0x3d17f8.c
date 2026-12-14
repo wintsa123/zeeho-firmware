@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：返回容器可容纳的 std::shared_ptr<Aws::Auth::AWSBearerTokenProviderBase> 元素数量上限：取分配器 max_size() 并与 size_type 最大值/容器 limit 对齐。
 // 名称：_S_max_size
 // 地址：0x3d17f8
 // 组件：libaws-cpp-sdk-core.so

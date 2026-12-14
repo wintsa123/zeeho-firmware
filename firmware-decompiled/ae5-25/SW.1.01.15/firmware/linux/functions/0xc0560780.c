@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_origin、reset_vc 的调用。
+// 功能：初始化虚拟控制台：设置原点、复位终端状态、初始化 paste_wait 等待队列并调用 reset_terminal。
 // 名称：vc_init
 // 地址：0xc0560780
 // 组件：Linux

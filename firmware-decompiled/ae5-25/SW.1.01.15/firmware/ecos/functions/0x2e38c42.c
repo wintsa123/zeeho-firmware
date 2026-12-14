@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d1b4fc、FUN_ram_02d10b6c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1b4fc、FUN_ram_02d10b6c、FUN_ram_02e38790、FUN_ram_02e6869e、FUN_ram_02e387de，使用字符串 "[Disp][%s:%d] Input Buffer size too small! In…"，并访问全局量 LAB_ram_02e38df6，根据条件分支处理。
 // 名称：FUN_ram_02e38c42
 // 地址：0x2e38c42
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_connection_by_handle、update_profile_connection 的调用。
+// 功能：实现 rtk_add_le_profile：设置、写入或发送数据；调用 FUN_0001b100、find_connection_by_handle、update_profile_connection，使用字符串 "rtk_add_le_profile, handle is %x, profile_map…"，根据条件分支处理。
 // 名称：rtk_add_le_profile
 // 地址：0x1c0f8
 // 组件：libbt-vendor.so

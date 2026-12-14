@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、mmiocpy 的调用。
+// 功能：初始化 DRBG 随机数生成器：填充 hmac_sha1 等算法名称并构造 drbg 模板，调用 crypto_register_rngs 注册算法集合，失败时清理注册。
 // 名称：drbg_init
 // 地址：0xc07e900c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：vector<pair<char const*,string>> 的 __relocate_a_1：逐元素移动构造并析构旧对象。
 // 名称：__relocate_a_1<std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>*,std::allocator<std::pair<char_const*,std::__cxx11::string>>>
 // 地址：0xa01d8
 // 组件：libtesting-resources.so

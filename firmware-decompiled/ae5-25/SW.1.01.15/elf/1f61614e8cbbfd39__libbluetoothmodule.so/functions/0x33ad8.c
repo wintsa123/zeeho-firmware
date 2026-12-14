@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：触发 A2DP 断开隐式规则：构造名称 bluetooth、类型 3、值 2 的 ImplicitSource 并经 ImplicitRuleTrigger 触发，返回 0。
 // 名称：ruleTriggerA2dpDisConnect
 // 地址：0x33ad8
 // 组件：libbluetoothmodule.so

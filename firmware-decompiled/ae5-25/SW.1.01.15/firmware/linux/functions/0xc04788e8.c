@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vma_interval_tree_subtree_search 的调用。
+// 功能：求 interval tree 中第一个与 [start,last] 区间相交的节点：从根按 vm_pgoff/vm_pgoff+pages 与子树上界下降，返回对应 VMA 或 NULL。
 // 名称：vma_interval_tree_iter_first
 // 地址：0xc04788e8
 // 组件：Linux

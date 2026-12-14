@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 密码套件从 IANA；入参 param_1、param_2、param_3，主要调用 memcmp，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_005283f8
 // 地址：0x5283f8
 // 组件：libaws-cpp-sdk-core.so

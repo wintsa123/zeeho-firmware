@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的设置路径（usb_specific_test_set_write），调用 __memzero、arm_copy_from_user。
+// 功能：处理 USB 测试模式设置命令：比较输入前缀，ORI 时置 0，TID 或 MFI 时置 1，并打印相应日志。
 // 名称：usb_specific_test_set_write
 // 地址：0xc0614cb4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_skiprr、__dn_expand 的调用。
+// 功能：实现 ns_parserr：处理相关业务逻辑；调用 ns_skiprr、__dn_expand、coprocessor_movefromRt，使用字符串 "__ns_sect"，并访问全局量 LAB_000169d4，根据条件分支处理。
 // 名称：ns_parserr
 // 地址：0x16910
 // 组件：libresolv-2.30.so

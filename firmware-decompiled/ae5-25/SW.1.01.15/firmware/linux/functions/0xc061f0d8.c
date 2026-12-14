@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_network_protocol、__udivsi3 的调用。
+// 功能：软件 GSO 分段：当发送设备不支持 GSO 时，按 gso_size 将大 skb 拆成多个不超过 MSS 的段，复制/共享分片页、调整校验和与头部偏移并链接成段链；无法分段时返回 ERR_PTR。
 // 名称：skb_segment
 // 地址：0xc061f0d8
 // 组件：Linux

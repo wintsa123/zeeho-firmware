@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::shear、setTransform 的调用。
+// 功能：实现 shear：处理相关业务逻辑；调用 QGraphicsView::shear、FUN_4188a994、QTransform::shear、setTransform，返回处理结果。
 // 名称：shear
 // 地址：0x4197b060
 // 组件：libQt5Widgets.so.5.3.2

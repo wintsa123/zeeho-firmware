@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：QSharedPointer 控制块释放例程：弱计数归零调用删除器、强计数归零释放内存。
 // 名称：FUN_00016a52
 // 地址：0x16a52
 // 组件：libbt936module.so

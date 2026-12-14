@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙电话 api_btphone_getlocalName 中可见停止定时器。
+// 功能：api_btphone_getlocalName，读取并过滤（仅以 ZEEHO 开头）本机蓝牙名称后停止定时器、缓存到 this+0x3c 并发出 m_signal_local_bt_name 信号。
 // 名称：api_btphone_getlocalName
 // 地址：0x31658
 // 组件：libdashclustormodule.so

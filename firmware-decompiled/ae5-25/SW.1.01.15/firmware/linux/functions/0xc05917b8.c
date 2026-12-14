@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 loop_get_status、arm_copy_to_user 的调用。
+// 功能：获取当前 loop 状态并通过 copy_to_user 返回 64 位 loop_config 结构。
 // 名称：loop_get_status64
 // 地址：0xc05917b8
 // 组件：Linux

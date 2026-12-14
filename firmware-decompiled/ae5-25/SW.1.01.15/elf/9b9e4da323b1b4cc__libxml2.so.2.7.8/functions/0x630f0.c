@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathNodeSetSort、valuePop 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0006183c、xmlXPathNodeSetSort、valuePop、xmlXPathNodeSetMerge、valuePush，操作全局量 LAB_00063292，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_000630f0
 // 地址：0x630f0
 // 组件：libxml2.so.2.7.8

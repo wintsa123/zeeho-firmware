@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::UIManager::getDeskTopRect、spappframework::UIManager::getUIHerarchy 的调用。
+// 功能：creatSysVersion：以 UIManager 桌面矩形和 UI 层级(1) 构造并返回 SetupSystemVer 页面对象。
 // 名称：creatSysVersion
 // 地址：0x6e4a4
 // 组件：libsetupviews.so.1.0.0

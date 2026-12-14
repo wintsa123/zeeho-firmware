@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_cdrom_command 的调用。
+// 功能：查询指定轨道的信息：构造 READ TRACK INFORMATION 命令并解析轨道起始地址、长度与控制字段。
 // 名称：cdrom_get_track_info.constprop.0
 // 地址：0xc05b7240
 // 组件：Linux

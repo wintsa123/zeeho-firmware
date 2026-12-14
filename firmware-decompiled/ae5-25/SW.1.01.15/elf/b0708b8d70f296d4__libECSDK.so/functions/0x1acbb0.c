@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen64、fgets 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fopen64、fgets、strtok_r、FUN_001af000、strcmp，使用字符串 "\t "，并访问全局量 LAB_001accf6，根据条件分支处理。
 // 名称：FUN_001acbb0
 // 地址：0x1acbb0
 // 组件：libECSDK.so

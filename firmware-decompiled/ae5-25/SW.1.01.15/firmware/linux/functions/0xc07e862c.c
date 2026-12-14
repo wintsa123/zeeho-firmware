@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、proc_set_user 的调用。
+// 功能：为网络命名空间创建 /proc/net 目录项：分配 proc_dir_entry，设置属主，初始化 stat 文件并挂载为目录，失败时释放所分配项。
 // 名称：proc_net_ns_init
 // 地址：0xc07e862c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vtime_account_user 的调用。
+// 功能：退出 context tracking 的内部实现：若状态变化且从用户态退出，则调用 vtime_account_user 统计用户态时间，更新 per-cpu 状态与嵌套计数。
 // 名称：__context_tracking_exit.part.0
 // 地址：0xc0460754
 // 组件：Linux

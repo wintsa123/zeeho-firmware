@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_get_tx_rate、printk 的调用。
+// 功能：实现 _halrf_tssi_get_targetpower_8733b：查询、读取或获取所需数据；调用 phydm_get_tx_rate、printk、odm_get_bb_reg、d，使用字符串 "%s%sRTW: [RF] [RF][TSSI] ======>%s "，按多分支选择处理路径，读写参数对象字段。
 // 名称：_halrf_tssi_get_targetpower_8733b
 // 地址：0x104e60
 // 组件：8733bs.ko

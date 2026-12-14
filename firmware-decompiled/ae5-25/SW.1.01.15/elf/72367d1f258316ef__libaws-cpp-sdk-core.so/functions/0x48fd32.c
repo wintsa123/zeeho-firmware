@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：收到空 server_name 扩展时置位连接 SNI 已用标志，连接为空时报错
 // 名称：FUN_0048fd32
 // 地址：0x48fd32
 // 组件：libaws-cpp-sdk-core.so

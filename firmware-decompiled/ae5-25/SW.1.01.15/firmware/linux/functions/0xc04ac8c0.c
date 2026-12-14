@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__lock_page 的调用。
+// 功能：尝试窃取 page cache 页给 pipe 独占：加锁目标页并等待回写完成；若页有 mapping，则在需要时 try_to_release_page(page,0x24000c0) 释放私有数据并 remove_mapping 从地址空间摘除，成功则给 pipe_buffer flags 置 1 并返回 0；若页无 mapping 或摘除失败，解锁页并返回 1。
 // 名称：page_cache_pipe_buf_steal
 // 地址：0xc04ac8c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__assert_fail 的调用。
+// 功能：实现 aio_suspend64：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、pthread_mutex_lock、FUN_42201b50、pthread_mutex_unlock、FUN_422023d0，使用字符串 "requestlist[cnt] != NULL"，并访问全局量 DAT_42215174，根据条件分支处理。
 // 名称：aio_suspend64
 // 地址：0x42202450
 // 组件：librt-2.30.so

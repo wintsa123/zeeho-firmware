@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rtnl_register、panic 的调用。
+// 功能：rtnl_register 的封装：调用 __rtnl_register 注册消息处理回调，失败时 panic 并打印协议号和消息类型。
 // 名称：rtnl_register
 // 地址：0xc0632a68
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::invokeMethod、qDeleteInEventHandler 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QObject::event、FUN_415ae414、operator_new、FUN_415ae9d0、QMetaObject::invokeMethod，使用字符串 "void*"，并访问全局量 LAB_415abfe2，根据条件分支处理。
 // 名称：event
 // 地址：0x415abfa0
 // 组件：libQt5Core.so.5.3.2

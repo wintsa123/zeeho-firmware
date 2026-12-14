@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsNull 的调用。
+// 功能：DocumentView::IsNull() const：调用 cJSON_IsNull 判断当前节点是否为 JSON null。
 // 名称：IsNull
 // 地址：0x34762e
 // 组件：libaws-cpp-sdk-core.so

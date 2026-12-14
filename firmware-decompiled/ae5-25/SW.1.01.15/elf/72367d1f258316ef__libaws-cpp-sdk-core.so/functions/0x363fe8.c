@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、HashingUtils::HashString 的调用。
+// 功能：按消息类型名（event/error/exception）查找并返回 MessageType 枚举。
 // 名称：GetMessageTypeForName
 // 地址：0x363fe8
 // 组件：libaws-cpp-sdk-core.so

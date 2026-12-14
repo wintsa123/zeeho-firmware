@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::indexOf、android::SortedVectorImpl::add 的调用。
+// 功能：实现 attach：处理相关业务逻辑；调用 android::BpBinder::ObjectManager::attach、android::SortedVectorImpl::indexOf、android::SortedVectorImpl::add、__android_log_print，使用字符串 "BpBinder"，根据条件分支处理，返回处理结果。
 // 名称：attach
 // 地址：0x299e0
 // 组件：libbinder.so

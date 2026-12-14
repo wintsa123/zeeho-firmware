@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CID_DisconnectCleanup、SIG_SignalCreateDisconnectReq 的调用。
+// 功能：实现 CID_FsmDisconnectReqInternal：清理、释放相关资源或注销对象；调用 CID_DisconnectCleanup、SIG_SignalCreateDisconnectReq、SIGH_SignalSend、L2CA_DisconnectInd、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CID_FsmDisconnectReqInternal
 // 地址：0x2735c0
 // 组件：libGbtsTask.so

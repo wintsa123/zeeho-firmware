@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_logic_error 的调用。
+// 功能：实现 __money_put<wchar_t>：设置、写入或发送数据；调用 std::char_traits<wchar_t> > std::__facet_shims::__money_put<wchar_t>、std::__facet_shims::__money_put<wchar_t>、__throw_logic_error、__cxx11::wstring::_M_construct<wchar_t_const*>、operator_delete，使用字符串 "uninitialized __any…
 // 名称：__money_put<wchar_t>
 // 地址：0x41cc2db4
 // 组件：libstdc++.so.6.0.28

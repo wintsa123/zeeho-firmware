@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _List::_List、std::__cxx11::string::_M_replace_aux 的调用。
+// 功能：实现 root_path：处理相关业务逻辑；调用 std::filesystem::__cxx11::path::root_path、_List::_List、std::__cxx11::string::_M_replace_aux、_List::begin、_List::end，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：root_path
 // 地址：0x41d26c3c
 // 组件：libstdc++.so.6.0.28

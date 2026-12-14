@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_vlog、av_log 的调用。
+// 功能：实现 avpriv_report_missing_feature：处理相关业务逻辑；调用 av_vlog、av_log，使用字符串 "is not implemented. Update your FFmpeg versio…"。
 // 名称：avpriv_report_missing_feature
 // 地址：0x232e0
 // 组件：libavutil.so.54.15.100

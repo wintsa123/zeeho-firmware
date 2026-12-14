@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000370d8、FUN_0002f488、FUN_00023fb4、read、__errno_location，使用字符串 "Failed to read data from fd %d: %s "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00037154
 // 地址：0x37154
 // 组件：dbus-daemon

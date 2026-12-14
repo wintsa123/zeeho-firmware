@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：保存连接上下文指针 +0x5a0 并返回成功
 // 名称：s2n_connection_set_ctx
 // 地址：0x49d5e8
 // 组件：libaws-cpp-sdk-core.so

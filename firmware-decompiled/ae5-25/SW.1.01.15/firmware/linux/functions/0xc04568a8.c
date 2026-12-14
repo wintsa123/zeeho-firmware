@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：向 seq_file 输出 cgroup pid 列表迭代器的当前 pid 项，并返回 0。
 // 名称：cgroup_pidlist_show
 // 地址：0xc04568a8
 // 组件：Linux

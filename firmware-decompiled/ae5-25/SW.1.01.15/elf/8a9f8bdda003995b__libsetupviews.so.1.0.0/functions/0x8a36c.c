@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractButton::setChecked、SUB41 的调用。
+// 功能：SetupUsbTest::switchToDeviceMode：取消复选框选中、隐藏控件，向 0x9c000018c 写 0x70004 并向 0x9c102900 写 0 切回 Device 模式。
 // 名称：switchToDeviceMode
 // 地址：0x8a36c
 // 组件：libsetupviews.so.1.0.0

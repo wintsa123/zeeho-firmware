@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、disableIRQinterrupts 的调用。
+// 功能：注册模块 unwind 表：分配描述节点，二分查找表项起始地址，记录 core/init 地址范围与索引范围，并挂入全局链表
 // 名称：unwind_table_add
 // 地址：0xc0411664
 // 组件：Linux

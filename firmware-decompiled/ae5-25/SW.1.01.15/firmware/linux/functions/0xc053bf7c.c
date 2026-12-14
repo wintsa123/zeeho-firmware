@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setup_sgl_buf_part_0 的调用。
+// 功能：为内核缓冲区建立 scatterlist 描述并返回条目数：缓冲区落在单页内时走内联路径，否则调用 setup_sgl_buf 逐页拆分。
 // 名称：setup_sgl
 // 地址：0xc053bf7c
 // 组件：Linux

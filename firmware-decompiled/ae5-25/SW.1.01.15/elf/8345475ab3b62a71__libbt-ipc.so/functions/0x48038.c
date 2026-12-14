@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_bd_addr、avrcp_ct_set_state 的调用。
+// 功能：处理 AVRCP 事件回调：按连接/断开/SDP 特性/播放状态/曲目变化等事件更新状态并同步 browsing/coverart 子模块。
 // 名称：avrcp_ct_evt_callback
 // 地址：0x48038
 // 组件：libbt-ipc.so

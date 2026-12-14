@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__task_pid_nr_ns 的调用。
+// 功能：构造 ptrace 事件 siginfo 并调用 ptrace_stop，使任务进入 ptrace 停止等待 tracer。
 // 名称：ptrace_do_notify
 // 地址：0xc0425e08
 // 组件：Linux

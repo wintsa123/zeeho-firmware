@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_4byte、odm_write_4byte 的调用。
+// 功能：实现 _dpk_set_gain_scaling：设置、写入或发送数据；调用 odm_read_4byte、odm_write_4byte、__aeabi_uidiv、odm_set_bb_reg、printk，使用字符串 "%s%sRTW: [RF] [IQK] reg_1bfc =0x%x, lut_pw =0…"，根据条件分支处理，读写参数对象字段。
 // 名称：_dpk_set_gain_scaling
 // 地址：0xfee82
 // 组件：8821cs.ko

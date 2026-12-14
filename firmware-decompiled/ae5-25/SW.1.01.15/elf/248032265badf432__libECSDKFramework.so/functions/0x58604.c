@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、std::__cxx11::string::_M_create 的调用。
+// 功能：上报 GPS 卫星状态事件（type 16），发送两个整型状态及五组卫星/信号向量。
 // 名称：uploadGpsSatelliteStatus
 // 地址：0x58604
 // 组件：libECSDKFramework.so

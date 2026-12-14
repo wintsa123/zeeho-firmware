@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__watchdog_ping 的调用。
+// 功能：喂狗延迟工作回调：加锁后调用 __watchdog_ping 执行定时喂狗。
 // 名称：watchdog_ping_work
 // 地址：0xc05efbc8
 // 组件：Linux

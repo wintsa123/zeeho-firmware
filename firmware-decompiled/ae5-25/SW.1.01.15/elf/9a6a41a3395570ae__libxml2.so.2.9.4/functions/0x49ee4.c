@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFreeDoc、__xmlDeregisterNodeDefaultValue 的调用。
+// 功能：实现 xmlFreeNodeList：清理、释放相关资源或注销对象；调用 FUN_00048ad0、xmlFreeDoc、__xmlDeregisterNodeDefaultValue、xmlFreePropList、xmlDictOwns，操作全局量 LAB_00049f2a、LAB_00049f9c，根据条件分支处理，包含循环遍历。
 // 名称：xmlFreeNodeList
 // 地址：0x49ee4
 // 组件：libxml2.so.2.9.4

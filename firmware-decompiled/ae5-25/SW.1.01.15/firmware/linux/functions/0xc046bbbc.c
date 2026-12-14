@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapped、HintPreloadData 的调用。
+// 功能：pagevec 回调：将文件页降级为非活动页，清零 PG_referenced，处理 mapped 与 unevictable 情况。
 // 名称：lru_deactivate_file_fn
 // 地址：0xc046bbbc
 // 组件：Linux

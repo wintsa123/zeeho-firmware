@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_bitlen、mbedtls_mpi_get_bit 的调用。
+// 功能：实现 mbedtls_rsa_check_pubkey：检查条件或比较数据并返回判断结果；调用 FUN_000213a4、mbedtls_mpi_bitlen、mbedtls_mpi_get_bit、mbedtls_mpi_cmp_mpi，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mbedtls_rsa_check_pubkey
 // 地址：0x21968
 // 组件：libaiot.so

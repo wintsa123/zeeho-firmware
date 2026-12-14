@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_S_right 的调用。
+// 功能：在 string→Profile::SsoSession 红黑树中执行非 const lower_bound，返回首个键不小于目标字符串的节点迭代器。
 // 名称：_M_lower_bound
 // 地址：0x3c6566
 // 组件：libaws-cpp-sdk-core.so

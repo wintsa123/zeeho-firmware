@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BleGattMgr_SetAdvertiseStart 的调用。
+// 功能：实现 bleGattMgr_SetAdvertiseStart：初始化、分配或创建对象并建立所需关联；调用 spbt::RG440_BlueTooth::bleGattMgr_SetAdvertiseStart、__android_log_print、BleGattMgr_SetAdvertiseStart，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：bleGattMgr_SetAdvertiseStart
 // 地址：0x2156c
 // 组件：libmodule_bluetooth_service.so

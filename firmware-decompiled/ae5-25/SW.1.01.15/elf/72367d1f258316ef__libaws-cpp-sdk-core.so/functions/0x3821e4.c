@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、ConfigAndCredentialsCacheManager::GetConfigProfile 的调用。
+// 功能：Config 的 GetCachedConfigProfile 实现：从全局配置缓存返回指定 profile 的拷贝。
 // 名称：GetCachedConfigProfile
 // 地址：0x3821e4
 // 组件：libaws-cpp-sdk-core.so

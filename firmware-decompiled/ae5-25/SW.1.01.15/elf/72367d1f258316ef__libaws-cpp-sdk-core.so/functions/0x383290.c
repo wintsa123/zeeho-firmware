@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：Defaults::SetMobileClientConfiguration 为客户端应用 mobile 模式默认配置：写入固定配置值 30000，并使用 "standard" 重试策略。
 // 名称：SetMobileClientConfiguration
 // 地址：0x383290
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_destroy、watchdog_cdev_unregister 的调用。
+// 功能：注销 watchdog 设备节点：删除 device 节点并调用 watchdog_cdev_unregister 清理字符设备与工作队列。
 // 名称：watchdog_dev_unregister
 // 地址：0xc05f0514
 // 组件：Linux

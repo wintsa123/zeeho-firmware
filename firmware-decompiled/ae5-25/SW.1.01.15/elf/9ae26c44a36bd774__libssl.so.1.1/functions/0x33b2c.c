@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 SSL_get_verify_depth：检查条件或比较数据并返回判断结果；操作全局量 LAB_00021b64，返回处理结果。
 // 名称：SSL_get_verify_depth
 // 地址：0x33b2c
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_send_error_rsp、read_uint16 的调用。
+// 功能：实现 att_handle_exchange_mtu_req：解析输入并执行相应处理流程；调用 att_send_error_rsp、read_uint16、att_exchange_mtu_ind、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：att_handle_exchange_mtu_req
 // 地址：0x27a3cc
 // 组件：libGbtsTask.so

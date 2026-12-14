@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rl24、avio_r8 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_rl24、avio_r8、avio_rl32、avformat_new_stream、FUN_0009f3ec，使用字符串 "Zero FPS specified, defaulting to 1 FPS "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a4cfc
 // 地址：0xa4cfc
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_threads_init_default、dbus_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dbus_threads_init_default、dbus_malloc、pthread_condattr_init、pthread_condattr_setclock、pthread_cond_init，操作全局量 DAT_420494cc，根据条件分支处理，返回处理结果。
 // 名称：FUN_42029c80
 // 地址：0x42029c80
 // 组件：libdbus-1.so.3.8.12

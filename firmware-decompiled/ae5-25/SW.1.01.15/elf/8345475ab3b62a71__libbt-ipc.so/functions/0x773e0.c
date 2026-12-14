@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_disconnect 的调用。
+// 功能：断开 HID 设备：将状态置为断开并清除发送标志，分别关闭中断和控制 L2CAP 通道。
 // 名称：lib_hid_device_disconnect
 // 地址：0x773e0
 // 组件：libbt-ipc.so

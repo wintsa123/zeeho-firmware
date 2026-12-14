@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment、Extension::SerializeFieldWithCachedSizesToArray 的调用。
+// 功能：实现 SerializeWithCachedSizesToArray：转换、编码或序列化数据；调用 google::protobuf::internal::ExtensionSet::SerializeWithCachedSizesToArray、std::_Rb_tree_increment、Extension::SerializeFieldWithCachedSizesToArray，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：SerializeWithCachedSizesToArray
 // 地址：0x83630
 // 组件：libprotobuf.so.8.0.0

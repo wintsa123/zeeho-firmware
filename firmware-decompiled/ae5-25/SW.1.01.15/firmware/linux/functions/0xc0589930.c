@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、dev_pm_qos_constraints_allocate 的调用。
+// 功能：添加 PM QoS 请求：校验重复和约束存在，按类型插入 latency/flags 链表并 apply_constraint 生效。
 // 名称：__dev_pm_qos_add_request
 // 地址：0xc0589930
 // 组件：Linux

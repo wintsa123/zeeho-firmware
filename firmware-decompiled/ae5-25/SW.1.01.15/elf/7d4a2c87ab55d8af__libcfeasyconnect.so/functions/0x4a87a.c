@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：AbstractDoubleClickDelegate<DashTheme01>::clickEvent：双击检测状态机——首次点击调用原处理并启动定时器，定时器到期前再次点击则停止定时器并触发绑定回调。
 // 名称：clickEvent
 // 地址：0x4a87a
 // 组件：libcfeasyconnect.so

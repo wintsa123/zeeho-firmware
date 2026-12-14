@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CriticalSectionScoped::CriticalSectionScoped、CreateFileName 的调用。
+// 功能：实现 SetTraceFileImpl：输出日志或调试信息；调用 webrtc::TraceImpl::SetTraceFileImpl、CriticalSectionScoped::CriticalSectionScoped、CreateFileName、CriticalSectionScoped::~CriticalSectionScoped，操作全局量 LAB_000427b6，根据条件分支处理，读写参数对象字段。
 // 名称：SetTraceFileImpl
 // 地址：0x42748
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __percpu_up_read、HintPreloadData 的调用。
+// 功能：percpu 读锁慢路径：先递增当前 CPU 读者计数，若写者活跃则调用 rwsem_down_read_failed 等待，成功后用 __percpu_up_read 归还临时持有的计数。
 // 名称：__percpu_down_read
 // 地址：0xc043ac54
 // 组件：Linux

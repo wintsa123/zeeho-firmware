@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfg80211_chandef_valid、warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_set_dfs_state：设置、写入或发送数据；调用 cfg80211_chandef_valid、warn_slowpath_null、FUN_0002aa5c、FUN_0002a5a0，使用字符串 "net/wireless/chan.c"，并访问全局量 DAT_00035681，根据条件分支处理。
 // 名称：cfg80211_set_dfs_state
 // 地址：0x2ac78
 // 组件：cfg80211.ko

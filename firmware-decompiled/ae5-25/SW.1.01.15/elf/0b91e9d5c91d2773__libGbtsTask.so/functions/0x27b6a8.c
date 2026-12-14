@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_conn_find、att_conn_add 的调用。
+// 功能：实现 att_register_req：初始化、分配或创建对象并建立所需关联；调用 block、att_conn_find、att_conn_add、__stack_chk_fail、CsrPmemAlloc，根据条件分支处理，读写参数对象字段。
 // 名称：att_register_req
 // 地址：0x27b6a8
 // 组件：libGbtsTask.so

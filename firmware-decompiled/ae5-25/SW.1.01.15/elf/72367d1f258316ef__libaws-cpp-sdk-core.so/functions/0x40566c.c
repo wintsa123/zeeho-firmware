@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存、向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：读取并校验 message CRC：累积 4 字节后大端解码，与累计 CRC 比较；失配构造 "CRC Mismatch. message_crc was ..." 并报 0x1004，成功调用 on_message_complete 并重置状态。
 // 名称：FUN_0040566c
 // 地址：0x40566c
 // 组件：libaws-cpp-sdk-core.so

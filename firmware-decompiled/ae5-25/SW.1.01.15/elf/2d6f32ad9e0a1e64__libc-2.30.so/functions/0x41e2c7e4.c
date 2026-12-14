@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、_dl_exception_create 的调用。
+// 功能：实现 _dl_signal_exception：执行同步、等待或加解锁操作；调用 coprocessor_movefromRt、FUN_41d972e0、FUN_41e2c74c、_dl_exception_create、__sigsetjmp，使用字符串 "DYNAMIC LINKER BUG!!!"，并访问全局量 LAB_41e2c842，根据条件分支处理。
 // 名称：_dl_signal_exception
 // 地址：0x41e2c7e4
 // 组件：libc-2.30.so

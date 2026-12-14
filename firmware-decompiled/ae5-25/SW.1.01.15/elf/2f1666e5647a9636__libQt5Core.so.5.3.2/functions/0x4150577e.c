@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 4 处的操作。
+// 功能：实现 operator&：处理相关业务逻辑；调用 QRect::TEMPNAMEPLACEHOLDERVALUE、FUN_41506098，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：operator&
 // 地址：0x4150577e
 // 组件：libQt5Core.so.5.3.2

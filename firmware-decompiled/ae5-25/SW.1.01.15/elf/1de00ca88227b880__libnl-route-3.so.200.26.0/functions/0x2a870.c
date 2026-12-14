@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcasecmp 的调用。
+// 功能：实现 rtnl_ematch_lookup_ops_by_name：查询、读取或获取所需数据；调用 strcasecmp，操作全局量 DAT_00070d90，根据条件分支处理，包含循环遍历。
 // 名称：rtnl_ematch_lookup_ops_by_name
 // 地址：0x2a870
 // 组件：libnl-route-3.so.200.26.0

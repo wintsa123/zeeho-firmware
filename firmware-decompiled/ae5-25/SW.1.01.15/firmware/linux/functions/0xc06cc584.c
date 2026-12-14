@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched、__local_bh_enable_ip 的调用。
+// 功能：清理 TCP 指标(metrics)缓存：计算 per-cpu 槽数(1<<DAT_c0802d3c)，逐个 CPU 遍历每个哈希桶链表，把节点摘链并用 call_rcu_sched 延迟回收(回调地址被截断为 0x6c)，循环中手动增加并恢复 BH 禁用计数(__local_bh_enable_ip(bh,0x200))。
 // 名称：tcp_net_metrics_exit
 // 地址：0xc06cc584
 // 组件：Linux

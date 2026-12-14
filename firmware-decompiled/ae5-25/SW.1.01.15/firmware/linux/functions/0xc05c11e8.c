@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：解除锚点内所有 urb 的阻断状态：关中断遍历 anchor 的 urb 链表，逐个递减原子计数，最后清除 anchor 的 poisoned 标志位。
 // 名称：usb_unpoison_anchored_urbs
 // 地址：0xc05c11e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_thread_current_thread_id、aws_thread_thread_id_equal 的调用。
+// 功能：判断当前线程是否为 epoll 事件循环线程
 // 名称：FUN_00460a10
 // 地址：0x460a10
 // 组件：libaws-cpp-sdk-core.so

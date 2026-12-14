@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：ChannelHandler C 回调 s_InitialWindowSize：取虚表 initial_window_size（偏移 0x18）返回初始读窗口大小。
 // 名称：s_InitialWindowSize
 // 地址：0x4016fc
 // 组件：libaws-cpp-sdk-core.so

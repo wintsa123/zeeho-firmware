@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<std::move_iterator<std::shared_ptr<Aws::Client::AWSAuthSigner>*>,std::shar…：复制、移动或整理数据；调用 std::shared_ptr<Aws::Client::AWSAuthSigner> >、std::shared_ptr<Aws::Client::AWSAuthSigner>>、std::shared_ptr<Aws::Client::AWSAuthSigner>*>。
 // 名称：__uninitialized_copy_a<std::move_iterator<std::shared_ptr<Aws::Client::AWSAuthSigner>*>,std::shared_ptr<Aws::Client::AWSAuthSigner>*,std::shared_ptr<Aws::Client::AWSAuthSigner>>
 // 地址：0x2f3ca0
 // 组件：libaws-cpp-sdk-s3.so

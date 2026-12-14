@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPtrAdvanceNode、xmlStrlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlXPtrAdvanceNode、FUN_00063b94、xmlStrlen、__xmlGenericError、__xmlGenericErrorContext，使用字符串 "Internal error at %s:%d "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000650b8
 // 地址：0x650b8
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：把 inode 从 super_block 的写回链表移除：若 inode+0x98 未入链则直接返回；否则关中断，从双链表摘除该节点并把 inode+0x98/0x9c 重置为自环。
 // 名称：sb_clear_inode_writeback
 // 地址：0xc04abc5c
 // 组件：Linux

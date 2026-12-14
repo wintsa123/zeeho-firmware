@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：IPv6设备组播组引用递减入口：RTNL锁断言后转调__ipv6_dev_mc_dec。
 // 名称：ipv6_dev_mc_dec
 // 地址：0xc06b3c18
 // 组件：Linux

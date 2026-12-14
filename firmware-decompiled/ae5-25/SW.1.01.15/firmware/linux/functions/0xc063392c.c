@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_mc_del 的调用。
+// 功能：默认 FDB 删除回调：按目的 MAC 类型调用 dev_uc_del 或 dev_mc_del 从设备地址列表移除地址。
 // 名称：ndo_dflt_fdb_del
 // 地址：0xc063392c
 // 组件：Linux

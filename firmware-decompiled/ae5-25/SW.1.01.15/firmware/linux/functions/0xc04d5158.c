@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的获取路径（squashfs_xattr_handler_get），调用 __kmalloc、squashfs_read_metadata。
+// 功能：读取 SquashFS xattr 值：按名称定位 xattr 条目，分配缓冲并读取值返回给调用者。
 // 名称：squashfs_xattr_handler_get
 // 地址：0xc04d5158
 // 组件：Linux

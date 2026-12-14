@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：ECVariant::Content<ECLogConfig>::clone 克隆函数，复制日志配置对象。
 // 名称：clone
 // 地址：0x62914
 // 组件：libECSDKFramework.so

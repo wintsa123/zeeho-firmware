@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取日期的分钟数：按参数选择 UTC 或本地 tm，返回 tm_min 的低8位。
 // 名称：aws_date_time_minute
 // 地址：0x5619f6
 // 组件：libaws-cpp-sdk-core.so

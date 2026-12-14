@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_chk_band_cap、map_read8 的调用。
+// 功能：实现 hal_load_pg_txpwr_info_path_2g：查询、读取或获取所需数据；调用 hal_chk_band_cap、map_read8、printk、warn_slowpath_null，使用字符串 "UNKNOWN"，并访问全局量 LAB_0009b534，根据条件分支处理。
 // 名称：hal_load_pg_txpwr_info_path_2g
 // 地址：0x9b2f0
 // 组件：8821cs.ko

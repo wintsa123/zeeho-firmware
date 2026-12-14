@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_tc_handle2str、nl_dump 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_tc_handle2str、nl_dump，使用字符串 "default-class %s"。
 // 名称：FUN_00044b5a
 // 地址：0x44b5a
 // 组件：libnl-route-3.so.200.26.0

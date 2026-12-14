@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 playPauseSig、playStartSig 的调用。
+// 功能：bt936CallBackMusicProcess，蓝牙 936 音乐回调：把 0/1/2/3 分别映射为 playPauseSig/playStartSig/playPrevSig/playNextSig，传入 this+0x504 的地址，未知值打印日志。
 // 名称：bt936CallBackMusicProcess
 // 地址：0x38f74
 // 组件：libdashclustormodule.so

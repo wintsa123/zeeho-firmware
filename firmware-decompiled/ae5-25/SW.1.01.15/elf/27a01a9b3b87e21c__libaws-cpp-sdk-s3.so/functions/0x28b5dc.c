@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap、function 的调用。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 FUN_002902e8、FUN_002902fe、swap、function，返回处理结果。
 // 名称：FUN_0028b5dc
 // 地址：0x28b5dc
 // 组件：libaws-cpp-sdk-s3.so

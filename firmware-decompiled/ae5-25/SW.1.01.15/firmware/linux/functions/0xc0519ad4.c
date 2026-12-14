@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：在恢复队列运行时状态前，若队列绑定设备则把 rpm_status 置为 RESUMING，通知电源管理流程正在恢复。
 // 名称：blk_pre_runtime_resume
 // 地址：0xc0519ad4
 // 组件：Linux

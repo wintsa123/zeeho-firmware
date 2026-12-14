@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_alloc、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_frame_alloc、FUN_00030044、FUN_00039910、FUN_0003a544、FUN_0003a480，使用字符串 "using external huffman table "，并访问全局量 DAT_0045d448，根据条件分支处理。
 // 名称：FUN_0003e674
 // 地址：0x3e674
 // 组件：libavcodec.so.56.13.100

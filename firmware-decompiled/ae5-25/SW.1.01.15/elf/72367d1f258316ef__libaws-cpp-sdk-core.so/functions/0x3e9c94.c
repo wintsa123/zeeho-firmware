@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、aws_json_const_iterate_array 的调用。
+// 功能：把 JsonView 当前节点视为 JSON 数组：创建空 vector<JsonView,StlAllocator<JsonView>>，若节点存在则调用 aws_json_const_iterate_array 逐元素构造 JsonView 并追加，返回该向量。
 // 名称：AsArray
 // 地址：0x3e9c94
 // 组件：libaws-cpp-sdk-core.so

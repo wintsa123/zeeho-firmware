@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read、close 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 read、close、strlen、memset、driver_get_log_level，使用字符串 "[GOC-E] hw id too long%s"，并访问全局量 DAT_00132b38，根据条件分支处理。
 // 名称：FUN_0001e51c
 // 地址：0x1e51c
 // 组件：libGbtsDriver.so

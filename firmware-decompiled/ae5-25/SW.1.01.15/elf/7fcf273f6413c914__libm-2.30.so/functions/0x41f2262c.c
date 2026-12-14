@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、__y0_finite 的调用。
+// 功能：实现 __yn_finite：处理相关业务逻辑；调用 __y0_finite、VectorSignedToFloat、__y1_finite、SCARRY4、SBORROW4，操作全局量 LAB_41f22716，根据条件分支处理，包含循环遍历。
 // 名称：__yn_finite
 // 地址：0x41f2262c
 // 组件：libm-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __detail::_Prime_rehash_policy::_M_reset 的调用。
+// 功能：将 string→string 哈希表重置为空：桶数组指针与元素计数清零，并调用 _Prime_rehash_policy::_M_reset 复位再哈希策略。
 // 名称：_M_reset
 // 地址：0x3bf256
 // 组件：libaws-cpp-sdk-core.so

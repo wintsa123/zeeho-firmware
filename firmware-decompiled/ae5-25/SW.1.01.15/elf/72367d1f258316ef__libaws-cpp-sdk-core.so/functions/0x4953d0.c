@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_config_set_cipher_preferences 的调用。
+// 功能：给 s2n_config 加载 "default_tls13" TLS1.3 密码套件偏好
 // 名称：FUN_004953d0
 // 地址：0x4953d0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、mutex_lock 的调用。
+// 功能：sysfs 的 sampling_down_factor 写接口：解析并校验 1-100000 范围内的降采样因子，写入 dbs_data 并重置各 CPU 的 dbs 状态。
 // 名称：store_sampling_down_factor
 // 地址：0xc05f34e4
 // 组件：Linux

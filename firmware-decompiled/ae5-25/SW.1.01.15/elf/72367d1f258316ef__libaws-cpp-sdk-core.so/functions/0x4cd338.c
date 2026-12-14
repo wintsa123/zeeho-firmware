@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 会话恢复：判断连接是否允许写入会话缓存；主要调用 FUN_004a49ec；返回计算结果或状态码。
 // 名称：FUN_004cd338
 // 地址：0x4cd338
 // 组件：libaws-cpp-sdk-core.so

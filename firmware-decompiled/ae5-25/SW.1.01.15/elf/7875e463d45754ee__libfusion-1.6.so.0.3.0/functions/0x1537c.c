@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_ref_up、fusion_ref_catch 的调用。
+// 功能：实现 fusion_object_catch：处理相关业务逻辑；调用 fusion_ref_up、fusion_ref_catch、direct_messages_derror、fusion_ref_down，使用字符串 "Fusion/Object: Failed to catch reference 0x%0…"，根据条件分支处理，读写参数对象字段。
 // 名称：fusion_object_catch
 // 地址：0x1537c
 // 组件：libfusion-1.6.so.0.3.0

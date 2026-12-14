@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_SetupResourceRecord、DomainNameLengthLimit 的调用。
+// 功能：实现 mDNS_AddRecordToService：设置、写入或发送数据；调用 mDNS_SetupResourceRecord、DomainNameLengthLimit、mDNSPlatformMemCopy、mDNS_Lock_、DNSTypeName，使用字符串 "mDNS_AddRecordToService"，根据条件分支处理，包含循环遍历。
 // 名称：mDNS_AddRecordToService
 // 地址：0x160610
 // 组件：libECSDK.so

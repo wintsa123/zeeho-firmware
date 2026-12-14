@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vunmap_page_range_part_0、__vunmap 的调用。
+// 功能：解除 vmap 映射的入口：同样按上下文选择延迟 work 或直接 __vunmap(addr, 0)，只解除虚拟映射不释放页面。
 // 名称：vunmap
 // 地址：0xc0483a94
 // 组件：Linux

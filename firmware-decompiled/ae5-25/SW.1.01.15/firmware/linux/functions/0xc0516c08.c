@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 panic 的调用。
+// 功能：Jitterentropy 致命错误回调：把调用方给出的错误信息字符串交给 panic 打印并终止内核。
 // 名称：jent_panic
 // 地址：0xc0516c08
 // 组件：Linux

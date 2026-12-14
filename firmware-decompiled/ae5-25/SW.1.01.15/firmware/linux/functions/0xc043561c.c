@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、proc_dointvec 的调用。
+// 功能：处理 RT 带宽 sysctl：加锁调用 proc_dointvec 读写 rt_period_us/rt_runtime_us，校验 runtime<=period，to_ratio 计算带宽比例并用 walk_tg_tree_from 更新各任务组的 rt_bandwidth 与全局值。
 // 名称：sched_rt_handler
 // 地址：0xc043561c
 // 组件：Linux

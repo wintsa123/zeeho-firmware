@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_free、av_frame_copy_props 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0007a260、av_frame_free、av_frame_copy_props、FUN_0007d5ac、VectorSignedToFloat，使用字符串 "n:%f time:%f angle:%f/PI "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0006bf80
 // 地址：0x6bf80
 // 组件：libavfilter.so.5.2.103

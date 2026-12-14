@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：带引用计数的 dst 缓存校验：先增加 dst 引用，再调用 dst->ops->check 验证，若失效则清除缓存并释放两个引用，返回有效 dst 或空。
 // 名称：sk_dst_check
 // 地址：0xc0618534
 // 组件：Linux

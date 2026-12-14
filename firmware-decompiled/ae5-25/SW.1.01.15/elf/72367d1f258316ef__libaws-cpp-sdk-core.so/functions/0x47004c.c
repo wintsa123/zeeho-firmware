@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init、aws_byte_cursor_from_buf 的调用。
+// 功能：清理 PEM 文本中的注释/空白并规范化为可解析的 PEM 缓冲
 // 名称：aws_sanitize_pem
 // 地址：0x47004c
 // 组件：libaws-cpp-sdk-core.so

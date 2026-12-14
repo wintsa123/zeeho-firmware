@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：按索引复制 XML 数组元素：param_3 小于长度时 memcpy 到输出，否则返回错误码 10
 // 名称：FUN_005726d4
 // 地址：0x5726d4
 // 组件：libaws-cpp-sdk-core.so

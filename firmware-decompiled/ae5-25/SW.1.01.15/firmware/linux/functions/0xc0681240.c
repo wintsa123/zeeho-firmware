@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、warn_slowpath_null 的调用。
+// 功能：销毁分片队列：停止定时器并清理统计，purge剩余skb，释放首片段，通过call_rcu_sched安排inet_frag_destroy_rcu。
 // 名称：inet_frag_destroy
 // 地址：0xc0681240
 // 组件：Linux

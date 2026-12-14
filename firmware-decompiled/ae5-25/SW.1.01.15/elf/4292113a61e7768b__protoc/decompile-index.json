@@ -9,7 +9,7 @@
     "external": 22,
     "entries": 53,
     "functions": 31,
-    "unconfirmed": 3,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -230,9 +230,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c0c.c",
-      "sha256": "99451802465f6c0bd8aa73422c63bf91d691c20fb84725ab077d15d88d40e6cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f7f8a1eabd84edceea161d0e930969091abc355a49feb69e51a62151179bed83",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::compiler::CommandLineInterface::CommandLineInterface、FUN_00010ea0、google::protobuf::compiler::CommandLineInterface::AllowPlugins、operator_delete、google::protobuf::compiler::cpp::CppGenerator::CppGenerator；使用字符串 \"protoc-\"；根据条件分支处理"
     },
     {
       "address": "0x10de0",
@@ -296,9 +297,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ea0.c",
-      "sha256": "81f571d8c0daa3ed7b035ebafd1d8659b191077bfb44ab5908a3207a5014d531",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e6bdd9e786ce34ab90843166f7805fef3e278ec4ba5965a3904566168850ab73",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、std::__cxx11::string::_M_create、memcpy；操作全局量 LAB_00010ec6；根据条件分支处理"
     },
     {
       "address": "0x10efc",
@@ -306,9 +308,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10efc.c",
-      "sha256": "32bccb0f6f5560d38c1f5056a1d181beede8cede2c7b0ce3da9e14f374896f24",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a0e35b8296d1eb852a13c78d32111172a2408b3027c89e2fea71dc2bf6a836e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x10f40",

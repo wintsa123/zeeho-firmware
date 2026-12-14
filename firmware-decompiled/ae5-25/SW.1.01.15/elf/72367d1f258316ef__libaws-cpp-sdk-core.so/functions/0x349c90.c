@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Crypto::Sha256HMAC::Sha256HMAC、Crypto::Sha256HMAC::Calculate 的调用。
+// 功能：HashingUtils::CalculateSHA256HMAC(const Array<uchar>& key, const Array<uchar>& data)：构造 Sha256HMAC，调用 Calculate 后经 GetResult 返回 HMAC 字节数组。
 // 名称：CalculateSHA256HMAC
 // 地址：0x349c90
 // 组件：libaws-cpp-sdk-core.so

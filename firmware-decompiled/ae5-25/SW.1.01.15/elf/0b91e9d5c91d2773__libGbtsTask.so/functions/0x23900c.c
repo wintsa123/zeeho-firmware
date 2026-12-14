@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrConverterUcs2ByteStrLen、CsrUtf8StringSerLen 的调用。
+// 功能：实现 CsrBtMapsGetMessageListingHeaderIndSizeof：输出日志或调试信息；调用 CsrConverterUcs2ByteStrLen、CsrUtf8StringSerLen、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtMapsGetMessageListingHeaderIndSizeof
 // 地址：0x23900c
 // 组件：libGbtsTask.so

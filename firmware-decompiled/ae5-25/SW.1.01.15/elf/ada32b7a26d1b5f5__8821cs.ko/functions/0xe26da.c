@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_nhm_cal_wgt 的调用。
+// 功能：实现 phydm_nhm_get_utility：查询、读取或获取所需数据；调用 printk、phydm_nhm_cal_wgt、phydm_nhm_cal_nhm_env、__aeabi_uidiv、phydm_nhm_cal_wgt_avg，使用字符串 "%s%sRTW: [PHYDM] [warning] nhm_rpt_sum invali…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_nhm_get_utility
 // 地址：0xe26da
 // 组件：8821cs.ko

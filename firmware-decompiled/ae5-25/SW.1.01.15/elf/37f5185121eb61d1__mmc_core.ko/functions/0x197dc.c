@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：实现 sdio_release_irq：清理、释放相关资源或注销对象；调用 software_udf、warn_slowpath_null、kthread_stop、FUN_00019680、mmc_io_rw_direct，使用字符串 "drivers/mmc/core/sdio_irq.c"，根据条件分支处理，读写参数对象字段。
 // 名称：sdio_release_irq
 // 地址：0x197dc
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[7] != 0。
+// 功能：实现 np_set_notify_callback：设置、写入或发送数据；调用 pthread_mutex_lock、FUN_00022bbc、FUN_00022bb8、malloc、FUN_00022ba8，操作全局量 LAB_0001b6f4_1、LAB_0001ba9a，根据条件分支处理，读写参数对象字段。
 // 名称：np_set_notify_callback
 // 地址：0x1ba60
 // 组件：libimobiledevice-1.0.so.6.0.0

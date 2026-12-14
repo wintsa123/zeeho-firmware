@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QVariant::QVariant 的调用。
+// 功能：更新蓝牙信号强度系统状态并向 InfoModule 发出变更信号。
 // 名称：btSignalChangedSlot
 // 地址：0x420999c4
 // 组件：libinfomodule.so

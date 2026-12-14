@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_4 写入 iVar1 偏移 4 处的操作。
+// 功能：实现 _gfortran_st_set_nml_var_dim：设置、写入或发送数据；包含循环遍历，读写参数对象字段。
 // 名称：_gfortran_st_set_nml_var_dim
 // 地址：0x9482c
 // 组件：libgfortran.so.5.0.0

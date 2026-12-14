@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00022d74、operator_delete，包含循环遍历。
 // 名称：FUN_0002490c
 // 地址：0x2490c
 // 组件：resourcemanager

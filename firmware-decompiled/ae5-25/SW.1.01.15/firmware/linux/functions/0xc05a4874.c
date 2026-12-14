@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：检测 XA 光盘：发送 READ CD（0xbe）命令读取扇区子头，解析并判断 XA 格式；驱动不支持 READ CD 时打印提示，必要时调整块长度后返回结果。
 // 名称：sr_is_xa
 // 地址：0xc05a4874
 // 组件：Linux

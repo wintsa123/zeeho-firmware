@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wios::clear、strlen 的调用。
+// 功能：实现 operator<<：构造异常对象并抛出异常；调用 std::TEMPNAMEPLACEHOLDERVALUE、wios::clear、strlen、__cxa_throw_bad_array_new_length、operator_new__，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：operator<<
 // 地址：0x286e60
 // 组件：libECSDK.so

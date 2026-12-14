@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：循环构造：从 vector<string> 的 const_iterator 区间逐个用 _Construct 拷贝构造未初始化 string，返回尾指针。
 // 名称：__uninit_copy<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*>
 // 地址：0xcd940
 // 组件：libtesting-resources.so

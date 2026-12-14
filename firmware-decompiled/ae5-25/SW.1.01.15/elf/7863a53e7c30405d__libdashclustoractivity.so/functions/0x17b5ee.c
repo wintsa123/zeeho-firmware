@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_Struct_new、QRinput_dup 的调用。
+// 功能：QRinput_splitQRinputToStruct：将超长输入拆分为最多 16 个 QRinput 段并组成结构化输入容器：复制输入，按剩余位计算每段可容纳字符数，二分大段，逐段编码，最后插入结构化追加头。
 // 名称：QRinput_splitQRinputToStruct
 // 地址：0x17b5ee
 // 组件：libdashclustoractivity.so

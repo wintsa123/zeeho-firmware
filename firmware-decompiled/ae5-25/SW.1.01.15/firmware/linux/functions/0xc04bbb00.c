@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alarm_expires_remaining 的调用。
+// 功能：计算 timerfd 距下次到期的剩余时间并以 timespec 返回：clockid 为 alarm 时钟（8/9）时调用 alarm_expires_remaining，否则调用 hrtimer 到期时间回调并减去当前时间；结果小于 0 时钳制为 0
 // 名称：timerfd_get_remaining
 // 地址：0xc04bbb00
 // 组件：Linux

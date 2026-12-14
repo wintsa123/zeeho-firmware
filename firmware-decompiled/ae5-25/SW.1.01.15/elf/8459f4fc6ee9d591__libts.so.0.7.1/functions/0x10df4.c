@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dlclose、ts_config 的调用。
+// 功能：实现 ts_reconfig：处理相关业务逻辑；调用 dlclose、ts_config，操作全局量 LAB_00010e18，根据条件分支处理，包含循环遍历。
 // 名称：ts_reconfig
 // 地址：0x10df4
 // 组件：libts.so.0.7.1

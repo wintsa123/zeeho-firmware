@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、__tls_get_addr 的调用。
+// 功能：实现 pbap_connect：初始化、分配或创建对象并建立所需关联；调用 ap_is_log_enable、get_log_level、__android_log_print、__tls_get_addr、snprintf，使用字符串 "%s addr==NULL"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：pbap_connect
 // 地址：0x138a4c
 // 组件：libGbtsTask.so

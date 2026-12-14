@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_GetTLS、gcoHAL_QuerySeparated2D 的调用。
+// 功能：实现 gcoHAL_GetHardware：查询、读取或获取所需数据；调用 gcoOS_GetTLS、gcoHAL_QuerySeparated2D、FUN_0001f6e0、FUN_0002700c、FUN_00029c94，操作全局量 DAT_00055504、LAB_0001ad9c，根据条件分支处理，读写参数对象字段。
 // 名称：gcoHAL_GetHardware
 // 地址：0x1ad38
 // 组件：libGAL.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、NAN 的调用。
+// 功能：在 256 个候选偏移上对 32 点历史/模板片段做归一化互相关，返回最佳匹配位置。
 // 名称：cvsd_plc_pattern_match
 // 地址：0x91ea8
 // 组件：libbt-ipc.so

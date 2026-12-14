@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EFUSE_GetEfuseDefinition、RTW_BUF_DUMP_SEL 的调用。
+// 功能：实现 rtw_dump_cur_efuse：输出日志或调试信息；调用 EFUSE_GetEfuseDefinition、RTW_BUF_DUMP_SEL、rtw_mp_mode_check、printk，使用字符串 "EFUSE FILE"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_dump_cur_efuse
 // 地址：0x96cea
 // 组件：8733bs.ko

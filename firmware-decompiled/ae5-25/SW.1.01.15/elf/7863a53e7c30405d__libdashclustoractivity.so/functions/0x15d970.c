@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：启动升级：从 ModuleManager 取 "ota" 插件并转换为 OTAModulePlugin，调用 OTAModule::startUpdate 启动升级。
 // 名称：StartUpdate
 // 地址：0x15d970
 // 组件：libdashclustoractivity.so

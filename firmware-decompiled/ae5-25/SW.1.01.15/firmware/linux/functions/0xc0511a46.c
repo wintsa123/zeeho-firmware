@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jent_loop_shuffle、__aeabi_uidivmod 的调用。
+// 功能：Jitterentropy 访存干扰：按随机化顺序与步长对上下文提供的 0x800 字节内存区进行读写访问，改变缓存/访存时延以增强抖动来源。
 // 名称：jent_memaccess
 // 地址：0xc0511a46
 // 组件：Linux

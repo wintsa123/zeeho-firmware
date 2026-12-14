@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_allow_current_process_part_0 的调用。
+// 功能：对外判断当前进程访问权限：连接开启 allow_other 时直接返回 true，否则调用 part 版本比较当前进程凭据与挂载 user_id/group_id。
 // 名称：fuse_allow_current_process
 // 地址：0xc04e2980
 // 组件：Linux

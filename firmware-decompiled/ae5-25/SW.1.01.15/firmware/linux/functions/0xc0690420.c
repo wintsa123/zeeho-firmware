@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__get_free_pages 的调用。
+// 功能：为 xfrm 哈希表分配桶数组：按大小选择 kmalloc 或 get_free_pages。
 // 名称：xfrm_hash_alloc
 // 地址：0xc0690420
 // 组件：Linux

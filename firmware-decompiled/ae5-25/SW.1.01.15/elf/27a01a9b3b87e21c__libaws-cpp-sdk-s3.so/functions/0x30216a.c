@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_object_a<Aws::S3::Model::OwnershipControlsRule,Aws::S3::Model::OwnershipControlsRule,s…：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::OwnershipControlsRule> >、std::allocator<Aws::S3::Model::OwnershipControlsRule>>、move<Aws::S3::Model::OwnershipCo…
 // 名称：__relocate_object_a<Aws::S3::Model::OwnershipControlsRule,Aws::S3::Model::OwnershipControlsRule,std::allocator<Aws::S3::Model::OwnershipControlsRule>>
 // 地址：0x30216a
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_open 的调用。
+// 功能：打开 /proc/ioports 的 seq_file：绑定资源遍历操作，私有数据指向 ioport 资源树根。
 // 名称：ioports_open
 // 地址：0xc0421a24
 // 组件：Linux

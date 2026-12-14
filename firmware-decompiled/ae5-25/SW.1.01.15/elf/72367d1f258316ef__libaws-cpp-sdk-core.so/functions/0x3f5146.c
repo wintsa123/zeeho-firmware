@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：把 string_view* 包装为 move_iterator，用于 string_view 向量扩容时的移动遍历。
 // 名称：__make_move_if_noexcept_iterator<Aws::Crt::basic_string_view<char,std::char_traits<char>>,std::move_iterator<Aws::Crt::basic_string_view<char,std::char_traits<char>>*>>
 // 地址：0x3f5146
 // 组件：libaws-cpp-sdk-core.so

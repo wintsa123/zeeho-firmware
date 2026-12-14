@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、memblock_dump 的调用。
+// 功能：打印全部 memblock 内存布局：先输出 memory 总量提示，再分别 dump 可用 memory 与 reserved 区域
 // 名称：__memblock_dump_all
 // 地址：0xc04905f8
 // 组件：Linux

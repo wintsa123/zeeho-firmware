@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 phydm_get_rate_from_rssi_lv：查询、读取或获取所需数据；调用 printk，使用字符串 "[Warning] %s: invalid STA "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_get_rate_from_rssi_lv
 // 地址：0xd95c4
 // 组件：8821cs.ko

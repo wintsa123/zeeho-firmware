@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 attlib_read_by_type_req：查询、读取或获取所需数据；调用 CsrPmemAlloc、memset、CsrSchedMessagePut、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：attlib_read_by_type_req
 // 地址：0x285dcc
 // 组件：libGbtsTask.so

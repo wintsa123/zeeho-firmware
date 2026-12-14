@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：释放连接托管的发送缓冲区并清零对应 send IO 状态
 // 名称：FUN_0049c846
 // 地址：0x49c846
 // 组件：libaws-cpp-sdk-core.so

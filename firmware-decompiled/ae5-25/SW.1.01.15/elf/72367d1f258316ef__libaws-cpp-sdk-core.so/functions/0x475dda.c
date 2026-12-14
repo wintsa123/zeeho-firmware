@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_free 的调用。
+// 功能：CRYPTO_free 包装，释放 OpenSSL 分配的内存
 // 名称：FUN_00475dda
 // 地址：0x475dda
 // 组件：libaws-cpp-sdk-core.so

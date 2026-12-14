@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::OssError::OssError 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::forward<AlibabaCloud::OSS::OssError>、AlibabaCloud::OSS::OssError::OssError、AlibabaCloud::OSS::GetBucketWormResult::GetBucketWormResult，读写参数对象字段，返回处理结果。
 // 名称：FUN_0019500a
 // 地址：0x19500a
 // 组件：libalibabacloud-oss-cpp-sdk.so

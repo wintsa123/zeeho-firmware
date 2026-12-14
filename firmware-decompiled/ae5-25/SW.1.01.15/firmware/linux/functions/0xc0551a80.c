@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：格式化 tty 行名：driver 无动态行名标志时写入 "%s%d"（名+index），否则只写驱动名
 // 名称：tty_line_name
 // 地址：0xc0551a80
 // 组件：Linux

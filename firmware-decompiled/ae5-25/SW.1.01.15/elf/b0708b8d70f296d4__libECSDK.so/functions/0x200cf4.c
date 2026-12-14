@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 ec_GF2m_simple_points_make_affine：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ec_GF2m_simple_points_make_affine
 // 地址：0x200cf4
 // 组件：libECSDK.so

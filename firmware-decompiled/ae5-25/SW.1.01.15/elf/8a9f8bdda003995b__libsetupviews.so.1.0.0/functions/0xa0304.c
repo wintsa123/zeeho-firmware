@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、QObject::deleteLater 的调用。
+// 功能：SmartPhoneListView::exitHelpViewForDisableButton：在按钮未禁用时关闭禁用帮助视图 this+0x60，并清空 this+0x60 与 this+0x58 指针。
 // 名称：exitHelpViewForDisableButton
 // 地址：0xa0304
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_bug、dfb_palette_search 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 direct_messages_bug、FUN_00013360、dfb_palette_search、dfb_gfxcard_fillrectangles、dfb_gfxcard_stretchblit，使用字符串 "transform_window_to_stack"，并访问全局量 LAB_00013a56，按多分支选择处理路径。
 // 名称：FUN_000138c8
 // 地址：0x138c8
 // 组件：libdirectfbwm_default.so

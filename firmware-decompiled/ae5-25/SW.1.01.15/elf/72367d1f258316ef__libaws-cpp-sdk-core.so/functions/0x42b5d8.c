@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：启动出站流发送：断言在通道线程执行，若发送任务标志 +0x168 的 0x10 位未置位则置位并调用 FUN_0042b644(连接,1)
 // 名称：aws_h1_connection_try_write_outgoing_stream
 // 地址：0x42b5d8
 // 组件：libaws-cpp-sdk-core.so

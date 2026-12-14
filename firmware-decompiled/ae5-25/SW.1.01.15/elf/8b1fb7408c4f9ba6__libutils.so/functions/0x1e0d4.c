@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 sort：复制、移动或整理数据；调用 android::VectorImpl::sort，操作全局量 LAB_0001b1f4、UNK_0001dda1，返回处理结果。
 // 名称：sort
 // 地址：0x1e0d4
 // 组件：libutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、kmem_cache_alloc 的调用。
+// 功能：把内核态路径字符串复制进 nameidata 文件名缓冲：strlen 校验长度，短名放入 name->iname，长名 kmem_cache_alloc 分配外部缓冲并 mmiocpy，超长返回 -ENAMETOOLONG。
 // 名称：getname_kernel
 // 地址：0xc049bc98
 // 组件：Linux

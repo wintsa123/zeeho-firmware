@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：blkcipher 版本的 setkey：校验密钥长度范围与地址对齐，必要时分配对齐缓冲拷贝密钥后调用底层 setkey，最后清零并释放。
 // 名称：setkey
 // 地址：0xc0507f08
 // 组件：Linux

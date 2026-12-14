@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectWidget::activeStateChanged：状态变化时更新成员 +0x20，并按新状态刷新界面（4→视图 5，6→刷新为 0 并退出活动，2→视图 4，其余→视图 0）。
 // 名称：activeStateChanged
 // 地址：0x5144c
 // 组件：libcfeasyconnect.so

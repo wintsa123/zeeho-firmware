@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：ACC 跟车距离灯：配置字 +0x12 位2 未启用时隐藏，否则显示并把参数传给 UI 槽 +0x4e4。
 // 名称：slots_lamp_acc_follow_car_distance
 // 地址：0x7620c
 // 组件：libcfeasyconnect.so

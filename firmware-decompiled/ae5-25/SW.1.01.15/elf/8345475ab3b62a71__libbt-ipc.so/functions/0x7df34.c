@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btFree 的调用。
+// 功能：释放 SBC 解码器资源：释放解码上下文和工作缓冲，清零初始化状态与指针。
 // 名称：lib_sbc_decoder_finish
 // 地址：0x7df34
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__detail::_Prime_rehash_policy::_M_need_rehash、_M_rehash 的调用。
+// 功能：std::_Hashtable<int,ECSDKAccessDevice*>::_M_insert_unique_node，插入设备映射节点。
 // 名称：_M_insert_unique_node
 // 地址：0x62c5c
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、testing::internal::SplitString 的调用。
+// 功能：解析测试过滤器：按 '-' 拆分出正向与负向模式串，为负向部分把后续项用 '@' 拼接成完整模式。
 // 名称：FUN_000a7324
 // 地址：0xa7324
 // 组件：libtesting-resources.so

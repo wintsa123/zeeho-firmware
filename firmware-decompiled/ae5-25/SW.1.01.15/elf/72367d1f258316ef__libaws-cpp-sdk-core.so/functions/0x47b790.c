@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_AutoPrivateKey、d2i_PrivateKey 的调用。
+// 功能：把 ASN.1 DER 私钥解析为 s2n_pkey
 // 名称：FUN_0047b790
 // 地址：0x47b790
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、BTCallbackThread::BTCallbackThread 的调用。
+// 功能：实现 prepareBTCallbackThread：处理相关业务逻辑；调用 spbt::SPBlueToothImpl::prepareBTCallbackThread、AutoCheckApiTime::AutoCheckApiTime、operator_new、BTCallbackThread::BTCallbackThread、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "prepareBTCallbackThread"，根据条件分支处理，返回处理结果。
 // 名称：prepareBTCallbackThread
 // 地址：0x379b0
 // 组件：libspbluetooth.so

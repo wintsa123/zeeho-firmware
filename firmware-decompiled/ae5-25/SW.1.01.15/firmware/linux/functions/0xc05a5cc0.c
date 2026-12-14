@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、kstrtoul_from_user 的调用。
+// 功能：/proc/scsi/sg/def_reserved_size 写处理：需 CAP_SYS_ADMIN，解析用户写入的数值并校验上限后更新 sg 默认保留缓冲大小。
 // 名称：sg_proc_write_dressz
 // 地址：0xc05a5cc0
 // 组件：Linux

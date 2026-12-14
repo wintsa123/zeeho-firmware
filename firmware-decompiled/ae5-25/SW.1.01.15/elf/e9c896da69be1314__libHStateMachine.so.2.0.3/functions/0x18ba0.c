@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atomic::add 的调用。
+// 功能：实现 dec：处理相关业务逻辑；调用 HierarchicalStateMachine::reference_count::dec、atomic::add，返回处理结果。
 // 名称：dec
 // 地址：0x18ba0
 // 组件：libHStateMachine.so.2.0.3

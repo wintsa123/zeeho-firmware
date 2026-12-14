@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_cmd_arg_num、os_zalloc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 get_cmd_arg_num、os_zalloc、strdup，使用字符串 "eap"，并访问全局量 DAT_0001b7e7，根据条件分支处理。
 // 名称：FUN_00016cb8
 // 地址：0x16cb8
 // 组件：libwpa_cli.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、connection_setup_match 的调用。
+// 功能：实现 dm_sm_handle_authorise_rsp：解析输入并执行相应处理流程；调用 dm_acl_find_by_tbdaddr_acl_type、connection_setup_match、FUN_00264e04、FUN_0025dd60、CsrPmemAlloc，操作全局量 LAB_00265406，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_handle_authorise_rsp
 // 地址：0x26538c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_delete_ptr 的调用。
+// 功能：实现 EVP_PKEY_meth_remove：清理、释放相关资源或注销对象；调用 OPENSSL_sk_delete_ptr，操作全局量 DAT_001ddffc。
 // 名称：EVP_PKEY_meth_remove
 // 地址：0x110a9c
 // 组件：libcrypto.so.1.1

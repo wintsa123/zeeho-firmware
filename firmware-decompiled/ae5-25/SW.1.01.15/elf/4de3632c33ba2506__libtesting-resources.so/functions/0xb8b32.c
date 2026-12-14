@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::find 的调用。
+// 功能：判断 std::string 中是否包含指定字符串（find 结果与 npos 比较）。
 // 名称：FUN_000b8b32
 // 地址：0xb8b32
 // 组件：libtesting-resources.so

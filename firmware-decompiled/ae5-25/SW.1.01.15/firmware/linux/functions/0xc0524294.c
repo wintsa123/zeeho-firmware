@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + -0x3c 处的函数指针间接调用。
+// 功能：块设备 class 的 devnode 回调：调用 disk->fops->devnode 生成设备节点名，回调为空返回 NULL。
 // 名称：block_devnode
 // 地址：0xc0524294
 // 组件：Linux

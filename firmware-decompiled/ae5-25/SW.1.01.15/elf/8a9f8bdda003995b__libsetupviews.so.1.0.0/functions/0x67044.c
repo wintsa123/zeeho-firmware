@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getSetupMenu、QMessageLogger::debug 的调用。
+// 功能：SetupControl::defaultAllSetting：取设置菜单哈希，逐项跳过禁用项，用该 key 的默认值调用 exeItemSetting 恢复全部默认设置。
 // 名称：defaultAllSetting
 // 地址：0x67044
 // 组件：libsetupviews.so.1.0.0

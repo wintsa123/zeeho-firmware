@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 combine：处理相关业务逻辑；调用 QGridLayoutBox::combine，操作全局量 LAB_41bb2372，根据条件分支处理，读写参数对象字段。
 // 名称：combine
 // 地址：0x41bb22e0
 // 组件：libQt5Gui.so.5.3.2

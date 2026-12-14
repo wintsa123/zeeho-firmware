@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、Pkcs11Lib::GetNativeHandle 的调用。
+// 功能：导出 PKCS#11 选项的 C 结构：清零 aws_tls_pkcs11_options，按需填入 Pkcs11Lib 句柄、槽位号、令牌/私钥标签、证书路径与内容。
 // 名称：GetUnderlyingHandle
 // 地址：0x400364
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：btServiceEventComing，服务事件入口：收到 0xd（ACL 断开）事件时若 HFP 已连接则调用 disConnectedSuc，并在存在待连目标地址 this+0x4f4 时重新发起连接。
 // 名称：btServiceEventComing
 // 地址：0x3564c
 // 组件：libdashclustormodule.so

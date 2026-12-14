@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_OBJECT_new、ERR_put_error 的调用。
+// 功能：实现 OBJ_dup：处理相关业务逻辑；调用 ASN1_OBJECT_new、ERR_put_error、CRYPTO_memdup、CRYPTO_strdup、ASN1_OBJECT_free，使用字符串 "crypto/objects/obj_lib.c"，并访问全局量 LAB_00121ed2，根据条件分支处理。
 // 名称：OBJ_dup
 // 地址：0x121e74
 // 组件：libcrypto.so.1.1

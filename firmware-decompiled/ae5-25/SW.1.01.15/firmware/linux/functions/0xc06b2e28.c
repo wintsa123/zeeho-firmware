@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prandom_u32、__aeabi_uidivmod 的调用。
+// 功能：启动DAD完成后的初始报告定时器：prandom_u32取随机延迟后mod_timer安排idev的mc_dad_timer。
 // 名称：mld_dad_start_timer
 // 地址：0xc06b2e28
 // 组件：Linux

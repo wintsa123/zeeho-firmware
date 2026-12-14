@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getDeviceIdFromBdAddr、CsrBtCml2caDisconnectReq_struct 的调用。
+// 功能：实现 CsrBtHidhCmL2caConnectAcceptCfm：初始化、分配或创建对象并建立所需关联；调用 getDeviceIdFromBdAddr、CsrBtCml2caDisconnectReq_struct、CsrBtCmPutMessageDownstream、getDeviceIdFromState、CsrBtHidhCsrBtCml2caConnectAcceptReqSend，使用字符串 "D:/PROJECT/CFMOTO_RG450_J_P/Q23015_8368U_RG45…"，并…
 // 名称：CsrBtHidhCmL2caConnectAcceptCfm
 // 地址：0x148af4
 // 组件：libGbtsTask.so

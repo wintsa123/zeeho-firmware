@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parcel::writeInt32、Parcel::writePointer 的调用。
+// 功能：实现 requestDeathNotification：处理相关业务逻辑；调用 android::IPCThreadState::requestDeathNotification、Parcel::writeInt32、Parcel::writePointer，读写参数对象字段，返回处理结果。
 // 名称：requestDeathNotification
 // 地址：0x2d210
 // 组件：libbinder.so

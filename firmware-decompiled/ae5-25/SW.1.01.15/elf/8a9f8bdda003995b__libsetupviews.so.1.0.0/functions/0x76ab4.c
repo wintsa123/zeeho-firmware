@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：拷贝一段 QString 数组：逐个复制数据指针并递增引用计数。
 // 名称：FUN_00076ab4
 // 地址：0x76ab4
 // 组件：libsetupviews.so.1.0.0

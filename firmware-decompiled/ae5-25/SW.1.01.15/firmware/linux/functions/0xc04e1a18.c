@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的获取属性路径（fuse_perm_getattr），调用 forget_all_cached_acls、fuse_do_getattr。
+// 功能：RCU 模式权限检查的属性刷新辅助：mask 含 MAY_NOT_BLOCK(0x80) 时返回 -ECHILD 让调用者退回普通路径，否则清 ACL 缓存并调用 fuse_do_getattr 获取最新属性。
 // 名称：fuse_perm_getattr
 // 地址：0xc04e1a18
 // 组件：Linux

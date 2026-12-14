@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mincore_page 的调用。
+// 功能：mincore 空洞处理：把 [addr,end) 对应的 vec 区间按页数清零，限定不越过 VMA 边界，表示该范围无内存驻留。
 // 名称：__mincore_unmapped_range
 // 地址：0xc047cc18
 // 组件：Linux

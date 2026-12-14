@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontMetrics::QFontMetrics、QString::fromAscii_helper 的调用。
+// 功能：StringWheelWidget::minimumSizeHint：按字体度量计算最小尺寸，宽为 m 宽×3+6，高为单项高×3+6。
 // 名称：minimumSizeHint
 // 地址：0x86d68
 // 组件：libsetupviews.so.1.0.0

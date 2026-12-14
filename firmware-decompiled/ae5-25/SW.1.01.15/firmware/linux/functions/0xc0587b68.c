@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、klist_iter_init 的调用。
+// 功能：对匹配容器中的所有 class device 触发回调：遍历全局容器，命中 match 后按 flags 逐个调用回调。
 // 名称：attribute_container_device_trigger
 // 地址：0xc0587b68
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractTransitionPrivate::QAbstractTransitionPrivate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QAbstractTransitionPrivate::QAbstractTransitionPrivate，操作全局量 PTR_FUN_4198ea10_1_41a2fc00，读写参数对象字段，返回处理结果。
 // 名称：FUN_4198e89c
 // 地址：0x4198e89c
 // 组件：libQt5Widgets.so.5.3.2

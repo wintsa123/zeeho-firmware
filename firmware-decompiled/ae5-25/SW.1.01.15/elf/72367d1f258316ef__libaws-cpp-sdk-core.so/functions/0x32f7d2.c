@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string 的调用。
+// 功能：拷贝返回成员 this+0x48 中保存的 EC2 元数据服务端点字符串
 // 名称：GetEndpoint[abi:cxx11]
 // 地址：0x32f7d2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RC2_decrypt、RC2_encrypt 的调用。
+// 功能：实现 RC2_cbc_encrypt：转换、编码或序列化数据；调用 RC2_decrypt、RC2_encrypt、CONCAT17、CONCAT16、CONCAT15，操作全局量 LAB_001345b2、LAB_001345a0，按多分支选择处理路径，包含循环遍历。
 // 名称：RC2_cbc_encrypt
 // 地址：0x1343a0
 // 组件：libcrypto.so.1.1

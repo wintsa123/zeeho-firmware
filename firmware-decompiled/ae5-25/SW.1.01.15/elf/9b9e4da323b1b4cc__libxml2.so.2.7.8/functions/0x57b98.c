@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs 的调用。
+// 功能：实现 xmlDebugDumpDTD：输出日志或调试信息；调用 FUN_0005672c、FUN_00056fbc、FUN_000570a4、fputs，使用字符串 "DTD is NULL "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlDebugDumpDTD
 // 地址：0x57b98
 // 组件：libxml2.so.2.7.8

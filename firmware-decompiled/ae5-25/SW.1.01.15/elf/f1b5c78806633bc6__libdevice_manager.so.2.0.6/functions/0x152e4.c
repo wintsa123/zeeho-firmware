@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、android::SortedVectorImpl::indexOf 的调用。
+// 功能：实现 param：处理相关业务逻辑；调用 sp_device::SPDeviceImpl::param、android::String8::String8、android::SortedVectorImpl::indexOf、key_value_pair_t、android::String8::~String8，使用字符串 "SPDeviceManagerCallbackWapper"，并访问全局量 DAT_000158e9，根据条件分支处理。
 // 名称：param
 // 地址：0x152e4
 // 组件：libdevice_manager.so.2.0.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 0x40 按位与的结果是否为零。
+// 功能：把一批早期平台设备加入全局待探测链表：逐个初始化设备 devres 链表头、设置早期标志与 id 并链入 early_platform_device_list。
 // 名称：early_platform_add_devices
 // 地址：0xc07eb7e0
 // 组件：Linux

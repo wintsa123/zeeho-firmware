@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：实现 ashmem mmap：校验映射范围与保护位，首次映射时用 shmem_file_setup 建立后备文件，设置共享映射属性并把 shmem 文件挂到 vma。
 // 名称：ashmem_mmap
 // 地址：0xc060d0a8
 // 组件：Linux

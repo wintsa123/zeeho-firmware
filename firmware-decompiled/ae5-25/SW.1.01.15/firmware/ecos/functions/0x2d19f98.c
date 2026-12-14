@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syscall 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e6c108、FUN_ram_02e6c11e、syscall、FUN_ram_02d1aee0，使用字符串 "[TASKPOOL] Cannot find handle for task name \…"，并访问全局量 LAB_ram_02d1a020，根据条件分支处理。
 // 名称：FUN_ram_02d19f98
 // 地址：0x2d19f98
 // 组件：eCos

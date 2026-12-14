@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FileOptions::FileOptions、MessageLite::SerializeAsString_abi_cxx11_ 的调用。
+// 功能：实现 AllocateOptionsImpl<google::protobuf::FileDescriptor>：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::DescriptorBuilder::AllocateOptionsImpl<google::protobuf::FileDescriptor>、operator_new、FileOptions::FileOptions、emplace_back<google::protobuf::Message*>、MessageL…
 // 名称：AllocateOptionsImpl<google::protobuf::FileDescriptor>
 // 地址：0x6e8e4
 // 组件：libprotobuf.so.8.0.0

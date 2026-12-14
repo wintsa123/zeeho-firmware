@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：沿 irq_data 的父链向上查找并调用 irq_retrigger 回调重发中断，直至根级
 // 名称：irq_chip_retrigger_hierarchy
 // 地址：0xc044108c
 // 组件：Linux

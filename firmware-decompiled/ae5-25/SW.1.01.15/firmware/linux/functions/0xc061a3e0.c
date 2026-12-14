@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __release_sock、__local_bh_enable_ip 的调用。
+// 功能：刷新 socket backlog：调用 __release_sock 处理队列后恢复 BH 软中断。
 // 名称：__sk_flush_backlog
 // 地址：0xc061a3e0
 // 组件：Linux

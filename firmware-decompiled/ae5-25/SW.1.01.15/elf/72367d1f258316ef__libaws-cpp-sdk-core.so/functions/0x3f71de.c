@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Sp_ebo_helper 的调用。
+// 功能：存放控制块内嵌的 HttpClientStream 指针与分配器：调用 FUN_003f72ec 复制 allocator 并构造 _Sp_ebo_helper。
 // 名称：FUN_003f71de
 // 地址：0x3f71de
 // 组件：libaws-cpp-sdk-core.so

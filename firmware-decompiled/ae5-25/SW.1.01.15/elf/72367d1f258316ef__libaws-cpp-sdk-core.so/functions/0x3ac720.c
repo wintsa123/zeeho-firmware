@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now、count 的调用。
+// 功能：在 steady_clock 起止时间之间执行回调并记录微秒级耗时直方图，创建直方图失败时输出 TracingUtil 日志。
 // 名称：MakeCallWithTiming
 // 地址：0x3ac720
 // 组件：libaws-cpp-sdk-core.so

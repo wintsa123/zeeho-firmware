@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_byte_cursor_advance 的调用。
+// 功能：读取消息总长度：从消息缓冲第 4 字节起用 aws_byte_cursor_read_be32 取 prelude.total_len。
 // 名称：aws_event_stream_message_total_length
 // 地址：0x403842
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 leading：处理相关业务逻辑；调用 QFontEngineFT::leading，返回处理结果。
 // 名称：leading
 // 地址：0x1d400
 // 组件：libqlinuxfb.so

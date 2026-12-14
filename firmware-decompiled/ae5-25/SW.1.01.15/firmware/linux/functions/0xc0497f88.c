@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_pipe_info、free_pipe_info 的调用。
+// 功能：FIFO 打开流程：首次打开时调用 alloc_pipe_info 创建管道，按 O_RDONLY/O_WRONLY/O_RDWR 增减对应端计数，阻塞模式且缺配对端时调用 wait_for_partner 等待，处理 O_NONBLOCK 与错误回滚。
 // 名称：fifo_open
 // 地址：0xc0497f88
 // 组件：Linux

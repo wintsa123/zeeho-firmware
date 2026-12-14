@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：实现 GetCredentialsProvider：查询、读取或获取所需数据；调用 Aws::Client::AWSClient::GetCredentialsProvider，返回处理结果，反编译提示：通过 *piVar1 + 8 处的函数指针间接调用。
 // 名称：GetCredentialsProvider
 // 地址：0x2b1182
 // 组件：libaws-cpp-sdk-s3.so

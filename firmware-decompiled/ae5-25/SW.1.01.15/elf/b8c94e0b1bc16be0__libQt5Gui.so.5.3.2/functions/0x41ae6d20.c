@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41ae6cea。
+// 功能：实现 shape：处理相关业务逻辑；调用 QCursor::shape、FUN_41ae6cea，操作全局量 DAT_41bfa920，根据条件分支处理，返回处理结果。
 // 名称：shape
 // 地址：0x41ae6d20
 // 组件：libQt5Gui.so.5.3.2

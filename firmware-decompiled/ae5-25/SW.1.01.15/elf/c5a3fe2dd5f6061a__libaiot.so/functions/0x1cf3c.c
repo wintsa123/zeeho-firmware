@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_sprintf、core_mqtt_get_product_key 的调用。
+// 功能：实现 aiot_ota_query_firmware：查询、读取或获取所需数据；调用 core_sprintf、core_mqtt_get_product_key、core_mqtt_get_device_name、_ota_publish_base，使用字符串 "{}"，并访问全局量 DAT_000392c2，根据条件分支处理。
 // 名称：aiot_ota_query_firmware
 // 地址：0x1cf3c
 // 组件：libaiot.so

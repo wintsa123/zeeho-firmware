@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vtime_account_system 的调用。
+// 功能：进入用户态：先结算此前积累的系统虚拟时间（__vtime_account_system），再把 vtime_snap_whence 切到用户态基准(1)并结束序号锁。
 // 名称：vtime_user_enter
 // 地址：0xc0436420
 // 组件：Linux

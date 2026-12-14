@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 translate：转换、编码或序列化数据；调用 QMatrix4x4::translate，操作全局量 LAB_41bb6a8c，根据条件分支处理，读写参数对象字段。
 // 名称：translate
 // 地址：0x41bb6a70
 // 组件：libQt5Gui.so.5.3.2

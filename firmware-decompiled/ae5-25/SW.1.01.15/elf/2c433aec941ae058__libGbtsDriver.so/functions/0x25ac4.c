@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_is_uart_logcat、sprintf 的调用。
+// 功能：实现 log_uart：输出日志或调试信息；调用 driver_is_uart_logcat、sprintf、driver_get_log_level、fprintf，使用字符串 "TX:"，并访问全局量 DAT_001336bc，根据条件分支处理。
 // 名称：log_uart
 // 地址：0x25ac4
 // 组件：libGbtsDriver.so

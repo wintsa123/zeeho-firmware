@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NAN、QPixmap::height 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 NAN、QPixmap::height、VectorSignedToFloat、QPixmap::width，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41b7a234
 // 地址：0x41b7a234
 // 组件：libQt5Gui.so.5.3.2

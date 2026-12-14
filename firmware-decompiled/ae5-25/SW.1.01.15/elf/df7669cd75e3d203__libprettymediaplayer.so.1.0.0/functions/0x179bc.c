@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QFunnyPlayerSession::metadataInvoke 的调用。
+// 功能：实现 metadataInvoke：解析输入并执行相应处理流程；调用 QFunnyPlayerControl::metadataInvoke、QVariant::QVariant、QFunnyPlayerSession::metadataInvoke、QVariant::~QVariant，读写参数对象字段，返回处理结果。
 // 名称：metadataInvoke
 // 地址：0x179bc
 // 组件：libprettymediaplayer.so.1.0.0

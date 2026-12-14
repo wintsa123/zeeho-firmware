@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE，读写参数对象字段。
 // 名称：operator<<
 // 地址：0x418983d0
 // 组件：libQt5Widgets.so.5.3.2

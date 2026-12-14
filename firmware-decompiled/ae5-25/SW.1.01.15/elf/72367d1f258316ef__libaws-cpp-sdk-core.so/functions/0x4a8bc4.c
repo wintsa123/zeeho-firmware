@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：根据 PSK/early data 配置返回服务器允许的最大 early data 大小
 // 名称：FUN_004a8bc4
 // 地址：0x4a8bc4
 // 组件：libaws-cpp-sdk-core.so

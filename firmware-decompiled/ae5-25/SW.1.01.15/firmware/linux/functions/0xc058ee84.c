@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、regcache_default_sync 的调用。
+// 功能：同步指定寄存器范围的缓存到硬件。
 // 名称：regcache_sync_region
 // 地址：0xc058ee84
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsyslog、vfprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 vsyslog、FUN_000153c8、vfprintf、fputc、vprintf，操作全局量 DAT_000321b4、DAT_00032228，根据条件分支处理。
 // 名称：FUN_00015438
 // 地址：0x15438
 // 组件：wpa_cli

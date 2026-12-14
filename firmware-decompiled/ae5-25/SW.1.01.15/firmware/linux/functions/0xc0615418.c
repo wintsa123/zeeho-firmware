@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、usb_add_function 的调用。
+// 功能：绑定 ADB gadget function：设置 function 名称与接口/字符串/操作回调，然后调用 usb_add_function 注册到 USB 配置。
 // 名称：adb_function_bind_config
 // 地址：0xc0615418
 // 组件：Linux

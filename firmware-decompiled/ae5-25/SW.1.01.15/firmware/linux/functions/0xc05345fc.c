@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprint_backtrace、sprint_symbol_no_offset 的调用。
+// 功能：输出符号/回溯地址：按格式选择 symbol_string 或 sprint_backtrace
 // 名称：symbol_string
 // 地址：0xc05345fc
 // 组件：Linux

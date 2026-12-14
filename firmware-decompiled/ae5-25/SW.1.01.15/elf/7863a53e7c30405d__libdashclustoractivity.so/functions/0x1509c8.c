@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：蓝牙电话页标题箭头样式：设置选中/未选中箭头图标（arrow_right_sel/nor.png）并调用 SetFirstBaseStyle。
 // 名称：SetTitleArrowStyle
 // 地址：0x1509c8
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + iVar2 * 4 + 0x10 处的函数指针间接调用。
+// 功能：实现 executeImageHooks：解析输入并执行相应处理流程；调用 QImagePixmapCleanupHooks::executeImageHooks、FUN_41aff998、FUN_41affd8c，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：executeImageHooks
 // 地址：0x41affb64
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_vt_join、direct_calloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb_vt_join、direct_calloc、direct_messages_warn、core_arena_get_shared_field、FUN_00014028，使用字符串 "system_join"，并访问全局量 DAT_0002a230，根据条件分支处理。
 // 名称：FUN_000141a8
 // 地址：0x141a8
 // 组件：libdirectfb_fbdev.so

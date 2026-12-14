@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __system_property_foreach_compat：处理相关业务逻辑；包含循环遍历，使用常量 0xffffff，返回处理结果。
 // 名称：__system_property_foreach_compat
 // 地址：0x42185dfc
 // 组件：libcutils.so

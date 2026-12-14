@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、queue_delayed_work_on 的调用。
+// 功能：安排 linkwatch 工作：根据紧急标志决定延迟时间，使用 queue_delayed_work_on/mod_delayed_work_on 把事件工作排到系统工作队列。
 // 名称：linkwatch_schedule_work
 // 地址：0xc063681c
 // 组件：Linux

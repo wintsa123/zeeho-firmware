@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtou16 的调用。
+// 功能：configfs 写 MaxPower 属性：解析 u16，校验 MaxPower+7 小于 2048（不超过 USB 供电上限）后写入 gadget 配置描述符对应字段。
 // 名称：gadget_config_desc_MaxPower_store
 // 地址：0xc05d0dd0
 // 组件：Linux

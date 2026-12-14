@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：获取第一个指定名称头的值：返回其值游标；未找到时抛出错误 0x801
 // 名称：aws_http_headers_get
 // 地址：0x44e734
 // 组件：libaws-cpp-sdk-core.so

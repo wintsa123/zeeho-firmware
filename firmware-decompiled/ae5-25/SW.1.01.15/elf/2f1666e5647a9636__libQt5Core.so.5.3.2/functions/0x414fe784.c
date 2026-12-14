@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414fe754。
+// 功能：实现 toString：处理相关业务逻辑；调用 QLocale::toString、FUN_414fe754，根据条件分支处理，返回处理结果。
 // 名称：toString
 // 地址：0x414fe784
 // 组件：libQt5Core.so.5.3.2

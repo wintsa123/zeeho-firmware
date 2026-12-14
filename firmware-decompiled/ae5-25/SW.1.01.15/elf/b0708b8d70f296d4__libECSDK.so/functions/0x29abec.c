@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fd、ioctl 的调用。
+// 功能：实现 showmanyc：处理相关业务逻辑；调用 fd、ioctl、poll、__fxstat64、lseek64，根据条件分支处理，返回处理结果。
 // 名称：showmanyc
 // 地址：0x29abec
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_fatal_assert 的调用。
+// 功能：退避令牌就绪回调：加锁清空回调槽并取出用户回调后执行
 // 名称：FUN_00459788
 // 地址：0x459788
 // 组件：libaws-cpp-sdk-core.so

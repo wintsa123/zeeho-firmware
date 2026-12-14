@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDebug::maybeSpace、QDebug::QDebug 的调用。
+// 功能：QDebug 输出 QList<int>：保存并临时关闭引号模式，以括号和逗号空格格式逐项输出整数，最后恢复模式并调用 maybeSpace。
 // 名称：operator<<
 // 地址：0x1158c8
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error 的调用。
+// 功能：实现 png_chunk_error：输出日志或调试信息；调用 FUN_0001718c、png_error，根据条件分支处理，读写参数对象字段。
 // 名称：png_chunk_error
 // 地址：0x175ac
 // 组件：libpng16.so.16.2.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_persistent_clock64、clockevents_resume 的调用。
+// 功能：系统唤醒时恢复计时：读取持久时钟并核算休眠时长，更新墙上/单调时间与 TAI，恢复时钟源、clockevent、hrtimer 和 tick 状态。
 // 名称：timekeeping_resume
 // 地址：0xc0449fbc
 // 组件：Linux

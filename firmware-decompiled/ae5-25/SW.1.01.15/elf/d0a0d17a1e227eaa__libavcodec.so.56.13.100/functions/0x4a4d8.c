@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_buffer_unref、av_frame_unref 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_buffer_unref、av_frame_unref，读写参数对象字段。
 // 名称：FUN_0004a4d8
 // 地址：0x4a4d8
 // 组件：libavcodec.so.56.13.100

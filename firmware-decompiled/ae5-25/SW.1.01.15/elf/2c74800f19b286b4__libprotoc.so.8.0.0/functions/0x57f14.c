@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::compiler::java::GetJavaType 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 _M_realloc_insert<google::protobuf::FieldDescriptor_const*const&>、google::protobuf::compiler::java::GetJavaType、operator_delete，操作全局量 LAB_00057fd2、LAB_00057fd4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00057f14
 // 地址：0x57f14
 // 组件：libprotoc.so.8.0.0

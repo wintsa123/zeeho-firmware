@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::userType、QVariant::toStringList 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::userType、FUN_0002a90c、QVariant::toStringList、FUN_00024264、FUN_0002421c，使用字符串 "false"，并访问全局量 DAT_00043ab6，根据条件分支处理。
 // 名称：FUN_000319e4
 // 地址：0x319e4
 // 组件：libQt5DBus.so.5.3.2

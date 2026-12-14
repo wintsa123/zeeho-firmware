@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x23 写入 param_1 偏移 0x3dcb 处的操作。
+// 功能：实现 phydm_rate_adaptive_mask_init：初始化、分配或创建对象并建立所需关联；读写参数对象字段，使用常量 0x3dcb、0x3dbb、0x3dbc。
 // 名称：phydm_rate_adaptive_mask_init
 // 地址：0xd8d72
 // 组件：8821cs.ko

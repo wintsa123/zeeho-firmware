@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、linked_list_remove 的调用。
+// 功能：按消息码和附加数据指针精确匹配取消队列消息（memcmp 比较参数）。
 // 名称：MessageCancel2
 // 地址：0x537fc
 // 组件：libbt-ipc.so

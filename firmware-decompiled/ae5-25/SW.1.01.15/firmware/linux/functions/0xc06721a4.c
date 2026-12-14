@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp_get_first、udp_get_next 的调用。
+// 功能：按序号定位 UDP 列表项：先取首条，再循环 udp_get_next 前进 idx 次，返回目标套接字或 NULL。
 // 名称：udp_get_idx
 // 地址：0xc06721a4
 // 组件：Linux

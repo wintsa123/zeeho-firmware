@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、usb_ep_disable 的调用。
+// 功能：禁用配件功能时打印禁用日志，置功能状态为禁用，调用 usb_ep_disable 停用 IN/OUT 端点并唤醒等待队列。
 // 名称：acc_function_disable
 // 地址：0xc05dbe14
 // 组件：Linux

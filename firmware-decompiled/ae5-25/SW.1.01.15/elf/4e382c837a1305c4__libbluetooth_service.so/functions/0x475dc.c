@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、btAddrIsExistInVec 的调用。
+// 功能：实现 BTServiceCbkHandle：解析输入并执行相应处理流程；调用 spbt::BlueToothCallBackHandle::BTServiceCbkHandle、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、btAddrIsExistInVec、_M_realloc_insert<spbt::_BTAddr_const&>、deleteVecElementByBTAddr，使用字符串 "BluetoothCallBackEventHandle…
 // 名称：BTServiceCbkHandle
 // 地址：0x475dc
 // 组件：libbluetooth_service.so

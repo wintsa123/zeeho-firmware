@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTSrv_GattaddDescripService 的调用。
+// 功能：实现 btSrv_GattaddDescripService：处理相关业务逻辑；调用 spbt::RG440_BlueTooth::btSrv_GattaddDescripService、__android_log_print、BTSrv_GattaddDescripService，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btSrv_GattaddDescripService
 // 地址：0x1fe0c
 // 组件：libmodule_bluetooth_service.so

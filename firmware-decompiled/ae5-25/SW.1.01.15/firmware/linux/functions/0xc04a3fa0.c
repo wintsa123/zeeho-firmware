@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x30 处的操作。
+// 功能：回收一个未使用的 fd 号：清除对应 open_fds/close_on_exec 位，若 fd 小于 files->next_fd 则把 next_fd 回退到该位置以便下次复用。
 // 名称：__put_unused_fd
 // 地址：0xc04a3fa0
 // 组件：Linux

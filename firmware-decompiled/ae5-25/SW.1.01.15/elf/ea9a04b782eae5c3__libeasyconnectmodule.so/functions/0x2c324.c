@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModuleImpl::unsetVideoSrc：记录日志；显示控制器（this+0xc）为空时告警，否则调用 DisplayControl::startMainDisplay(ctrl,6) 并把主屏视频恢复为黑屏。
 // 名称：unsetVideoSrc
 // 地址：0x2c324
 // 组件：libeasyconnectmodule.so

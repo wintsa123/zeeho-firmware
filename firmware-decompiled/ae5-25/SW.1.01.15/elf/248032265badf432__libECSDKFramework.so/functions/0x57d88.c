@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、builtin_strncpy 的调用。
+// 功能：上报车门状态事件（type 11），发送两个布尔标志和字节状态数组。
 // 名称：uploadDoorStatus
 // 地址：0x57d88
 // 组件：libECSDKFramework.so

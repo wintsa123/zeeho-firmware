@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：计算 vector<string_view> 最大容量：取 StlAllocator<string_view>::max_size 与元素数上限较小值。
 // 名称：_S_max_size
 // 地址：0x3f5578
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_cur_chset 的调用。
+// 功能：实现 proc_get_chan_plan：查询、读取或获取所需数据；调用 dump_cur_chset，读写参数对象字段，返回处理结果。
 // 名称：proc_get_chan_plan
 // 地址：0x8a1b8
 // 组件：8821cs.ko

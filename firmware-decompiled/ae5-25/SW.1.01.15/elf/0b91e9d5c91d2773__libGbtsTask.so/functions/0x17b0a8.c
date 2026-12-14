@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfSetCurrentConnIndexFromConnId、CsrBtHfSendHfAudioDisconnectCfm 的调用。
+// 功能：实现 CsrBtHfActivatedStateAudioDisconnectReqHandler：清理、释放相关资源或注销对象；调用 CsrBtHfSetCurrentConnIndexFromConnId、CsrBtHfSendHfAudioDisconnectCfm、CsrBtCmScoDisconnectReq_struct、CsrBtCmPutMessageDownstream、sendCkpd，操作全局量 LAB_0017b19e，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfActivatedStateAudioDisconnectReqHandler
 // 地址：0x17b0a8
 // 组件：libGbtsTask.so

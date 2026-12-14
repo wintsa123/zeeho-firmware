@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：释放 per-CPU IRQ 的入口：验证描述符后调用 __free_percpu_irq 并释放每个 CPU 上的 action 链表
 // 名称：free_percpu_irq
 // 地址：0xc043f594
 // 组件：Linux

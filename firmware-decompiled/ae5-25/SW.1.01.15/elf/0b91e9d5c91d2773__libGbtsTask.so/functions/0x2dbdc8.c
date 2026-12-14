@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrStateEventExceptionWithInfo 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrCmnListSearch、CsrStateEventExceptionWithInfo、CsrPmemAlloc、memset、CsrCmnListIterate，使用字符串 "appElement not found"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_002dbdc8
 // 地址：0x2dbdc8
 // 组件：libGbtsTask.so

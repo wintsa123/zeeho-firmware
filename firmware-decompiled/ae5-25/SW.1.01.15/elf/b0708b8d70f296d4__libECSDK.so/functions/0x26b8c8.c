@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_open、_M_get_ext_pos 的调用。
+// 功能：实现 seekoff：处理相关业务逻辑；调用 std::filebuf::seekoff、is_open、_M_get_ext_pos、CARRY4、_M_seek，操作全局量 LAB_0026ba36、LAB_0026ba56，根据条件分支处理，读写参数对象字段。
 // 名称：seekoff
 // 地址：0x26b8c8
 // 组件：libECSDK.so

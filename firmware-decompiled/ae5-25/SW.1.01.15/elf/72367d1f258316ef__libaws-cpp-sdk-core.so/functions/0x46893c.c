@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：判断指定 TLS 密码套件首选项是否受 s2n 支持
 // 名称：aws_tls_is_cipher_pref_supported
 // 地址：0x46893c
 // 组件：libaws-cpp-sdk-core.so

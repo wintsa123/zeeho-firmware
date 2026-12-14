@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_hw_register_fixed_rate_with_accuracy），调用 kmem_cache_alloc、clk_hw_register。
+// 功能：注册带精度固定速率时钟 hw：分配结构，填 rate/accuracy 与 fixed_rate_ops（按名称/精度选择），调用 clk_hw_register，失败释放
 // 名称：clk_hw_register_fixed_rate_with_accuracy
 // 地址：0xc054fce8
 // 组件：Linux

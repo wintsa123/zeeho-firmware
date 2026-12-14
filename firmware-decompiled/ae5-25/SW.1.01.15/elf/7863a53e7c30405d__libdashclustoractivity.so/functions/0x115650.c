@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug::operator<<(char)：把字符写入内层 QTextStream，并调用 maybeSpace 维持输出分隔。
 // 名称：operator<<
 // 地址：0x115650
 // 组件：libdashclustoractivity.so

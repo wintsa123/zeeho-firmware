@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注销路径（clk_hw_unregister_fixed_rate），调用 clk_hw_unregister。
+// 功能：注销 fixed rate clk_hw：clk_hw_unregister 后 kfree
 // 名称：clk_hw_unregister_fixed_rate
 // 地址：0xc054fdd4
 // 组件：Linux

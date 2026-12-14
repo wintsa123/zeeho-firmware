@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_prot_alloc_constprop_0、__init_waitqueue_head 的调用。
+// 功能：分配并初始化 socket 对象：调用 sk_prot_alloc，设置 family、sk_prot、sk_lock 等待队列、引用计数和 zerocopy 标志，返回 sk 指针。
 // 名称：sk_alloc
 // 地址：0xc0619938
 // 组件：Linux

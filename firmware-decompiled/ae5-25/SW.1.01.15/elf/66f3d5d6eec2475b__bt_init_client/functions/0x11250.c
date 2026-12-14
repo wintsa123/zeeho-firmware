@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort、sem_post 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_000113e4、printf、abort、puts、sem_post，使用字符串 "[BT-INIT-CLIENT] %s,%s "，并访问全局量 DAT_000230fc，根据条件分支处理。
 // 名称：FUN_00011250
 // 地址：0x11250
 // 组件：bt_init_client

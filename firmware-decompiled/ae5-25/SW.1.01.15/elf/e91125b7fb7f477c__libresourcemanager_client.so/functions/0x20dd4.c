@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RMTLogError 的调用。
+// 功能：实现 action：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::action、RMTLogError，使用字符串 "resource holder invaild"，根据条件分支处理，读写参数对象字段。
 // 名称：action
 // 地址：0x20dd4
 // 组件：libresourcemanager_client.so

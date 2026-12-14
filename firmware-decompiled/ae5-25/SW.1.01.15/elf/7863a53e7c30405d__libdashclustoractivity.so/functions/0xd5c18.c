@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台主题 slots_FestivalEggsFree 中可见停止定时器。
+// 功能：platformtheme::slots_FestivalEggsFree：节日彩蛋释放槽，停止定时器，向 MCUCOM 写入 "exitnotice" 消息，调用 slot_startAnimation_finish(this) 收尾并输出日志。
 // 名称：slots_FestivalEggsFree
 // 地址：0xd5c18
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_reserve_relative 的调用。
+// 功能：URI 编码遍历：检查输出缓冲大小并预留最多 3 倍输入长度，逐字节调用传入的编码回调
 // 名称：FUN_005719fc
 // 地址：0x5719fc
 // 组件：libaws-cpp-sdk-core.so

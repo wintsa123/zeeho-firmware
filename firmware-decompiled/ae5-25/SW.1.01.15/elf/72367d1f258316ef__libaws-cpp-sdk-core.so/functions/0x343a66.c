@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 push_back 的调用。
+// 功能：std::queue<DirectoryEntry>::push：把元素转发给底层 std::deque 的 push_back，追加到队列尾部。
 // 名称：push
 // 地址：0x343a66
 // 组件：libaws-cpp-sdk-core.so

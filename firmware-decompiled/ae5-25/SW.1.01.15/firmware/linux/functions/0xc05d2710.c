@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：将 Gadget 设为自供电：调用 gadget->ops 的 set_selfpowered(gadget,1)，未实现返回 -ENOTSUPP。
 // 名称：usb_gadget_set_selfpowered
 // 地址：0xc05d2710
 // 组件：Linux

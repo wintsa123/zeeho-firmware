@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 start_creating、debugfs_get_inode 的调用。
+// 功能：创建带自动挂载能力的 debugfs 目录项：分配 inode 并设为自动挂载 inode(S_AUTOMOUNT)，保存 mount 回调与私有数据后实例化 dentry。
 // 名称：debugfs_create_automount
 // 地址：0xc04ecc04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string、aws_uri_init_parse 的调用。
+// 功能：从环境变量查找并解析代理 URI：根据是否配置 TLS 选择对应的 HTTPS/HTTP 代理变量名依次尝试，找到后解析为 aws_uri 并置标志；解析失败记录日志并返回 -1
 // 名称：FUN_00449c8c
 // 地址：0x449c8c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAgc_InitVad 的调用。
+// 功能：初始化数字 AGC 状态：设置模式、初始增益、VAD 参数并初始化两路 VAD 上下文。
 // 名称：WebRtcAgc_InitDigital
 // 地址：0x85320
 // 组件：libbt-ipc.so

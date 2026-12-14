@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00027d9a、FUN_000337a0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00027d9a、FUN_000337a0、FUN_000288a4、FUN_00027e78、FUN_00027e3c，使用字符串 "ANQP: Add a temporary STA entry for GAS query"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00081b6c
 // 地址：0x81b6c
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、std::__cxx11::string::string 的调用。
+// 功能：处理 BT936 蓝牙地址回调：把地址字符串保存到 this+0x38，并发出 m_signal_getbt960_address 信号。
 // 名称：rec_device_bt960address
 // 地址：0x3b174
 // 组件：libdashclustormodule.so

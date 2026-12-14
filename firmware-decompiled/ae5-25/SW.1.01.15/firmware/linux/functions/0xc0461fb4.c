@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iov_iter_fault_in_readable、flush_dcache_page 的调用。
+// 功能：通用 buffered 写循环：按页计算剩余空间，fault-in 用户 iov、把数据拷入页缓存（iov_iter_copy_from_user_atomic）、置脏并平衡回写，推进 iov 与文件位置，返回写入字节数或错误。
 // 名称：generic_perform_write
 // 地址：0xc0461fb4
 // 组件：Linux

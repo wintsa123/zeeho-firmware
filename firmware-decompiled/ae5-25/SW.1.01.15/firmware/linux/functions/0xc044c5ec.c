@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核定时器的启动路径（timer_list_start），调用 ktime_get。
+// 功能：启动 timer_list 序列输出：首次调用时用 ktime_get 记录基准时间，复位私有游标，并按请求的 64 位偏移跳过前面的条目。
 // 名称：timer_list_start
 // 地址：0xc044c5ec
 // 组件：Linux

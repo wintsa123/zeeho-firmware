@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取设备分组 group：注册状态检查通过后以 %d 输出 netdev->group（param_1-0x204），否则返回 -EINVAL。
 // 名称：group_show
 // 地址：0xc063b054
 // 组件：Linux

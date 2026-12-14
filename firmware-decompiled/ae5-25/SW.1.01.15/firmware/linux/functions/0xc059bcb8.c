@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的探测路径（scsi_probe_and_add_lun），调用 scsi_is_host_device、scsi_device_lookup_by_target、scsi_alloc_sdev。
+// 功能：探测并添加指定 LUN：发送 INQUIRY 获取设备类型、厂商、型号、版本，应用黑名单与队列配置，创建 sysfs 设备并加入 host。
 // 名称：scsi_probe_and_add_lun
 // 地址：0xc059bcb8
 // 组件：Linux

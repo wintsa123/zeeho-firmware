@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_get_info 的调用。
+// 功能：TCP diag信息获取：调用tcp_get_info把TCP状态、rtt、拥塞窗口、序列号等填入tcp_info。
 // 名称：tcp_diag_get_info
 // 地址：0xc0688418
 // 组件：Linux

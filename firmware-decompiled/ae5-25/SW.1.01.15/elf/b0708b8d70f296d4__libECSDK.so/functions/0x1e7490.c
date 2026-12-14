@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_OBJECT_idx_by_subject、sk_value 的调用。
+// 功能：实现 X509_OBJECT_retrieve_by_subject：处理相关业务逻辑；调用 X509_OBJECT_idx_by_subject、sk_value，根据条件分支处理，返回处理结果。
 // 名称：X509_OBJECT_retrieve_by_subject
 // 地址：0x1e7490
 // 组件：libECSDK.so

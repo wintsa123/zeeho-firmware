@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、png_benign_error 的调用。
+// 功能：实现 png_write_end：设置、写入或发送数据；调用 png_error、png_benign_error、FUN_42069ac4、FUN_42069688、FUN_420695cc，使用字符串 "No IDATs written into file"，并访问全局量 LAB_42066dea，根据条件分支处理。
 // 名称：png_write_end
 // 地址：0x42066d54
 // 组件：libpng16.so.16.37.0

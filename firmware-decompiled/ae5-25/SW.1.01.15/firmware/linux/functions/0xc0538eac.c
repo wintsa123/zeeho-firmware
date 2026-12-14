@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、warn_slowpath_null 的调用。
+// 功能：从指定页面的页内偏移处拷贝数据到内核缓冲区：调用 mmiocpy，跨页越界时通过 warn_slowpath_null 告警。
 // 名称：memcpy_from_page
 // 地址：0xc0538eac
 // 组件：Linux

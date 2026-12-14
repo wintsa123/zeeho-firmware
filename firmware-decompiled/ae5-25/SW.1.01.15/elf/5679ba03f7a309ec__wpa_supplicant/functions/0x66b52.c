@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xfe 写入 iVar2 偏移 0x44 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0008451a、FUN_000252ba、FUN_000abe82、FUN_000204c8、FUN_00066b28，使用字符串 "EAP-TLS: Failed to initialize SSL."，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00066b52
 // 地址：0x66b52
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递增 FUSE 连接引用计数：对 fc 首字段原子加一。
 // 名称：fuse_conn_get
 // 地址：0xc04e6ec0
 // 组件：Linux

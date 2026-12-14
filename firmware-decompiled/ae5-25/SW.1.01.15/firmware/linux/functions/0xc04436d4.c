@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 64 位 jiffies 按每 tick 纳秒数换算为纳秒时间
 // 名称：jiffies64_to_nsecs
 // 地址：0xc04436d4
 // 组件：Linux

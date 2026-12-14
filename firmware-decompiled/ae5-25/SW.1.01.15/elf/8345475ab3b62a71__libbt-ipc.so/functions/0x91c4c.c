@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_Resample48khzTo8khz 的调用。
+// 功能：把 48 kHz 下行 PCM 重采样为 8 kHz，并在 30 ms（0x3c0 样本）时处理第二段。
 // 名称：lib_resample_pcm_48_to_8
 // 地址：0x91c4c
 // 组件：libbt-ipc.so

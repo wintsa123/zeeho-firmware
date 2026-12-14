@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftLeft、FloatVectorNeg 的调用。
+// 功能：对 32 位向量做位右移或左移。
 // 名称：WebRtcSpl_VectorBitShiftW32
 // 地址：0x8c380
 // 组件：libbt-ipc.so

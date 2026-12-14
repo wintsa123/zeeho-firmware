@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_SET 的调用。
+// 功能：实现 _rtw_init_evt_priv：初始化、分配或创建对象并建立所需关联；调用 ATOMIC_SET，读写参数对象字段，返回处理结果。
 // 名称：_rtw_init_evt_priv
 // 地址：0x101e8
 // 组件：8733bs.ko

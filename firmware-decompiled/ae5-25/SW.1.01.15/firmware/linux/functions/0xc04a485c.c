@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_fd 的调用。
+// 功能：get_unused_fd_flags：把 flags 中的 O_CLOEXEC 转成 CLOSE_ON_EXEC 位，在当前 task 的 files 中调用 __alloc_fd 分配 fd。
 // 名称：get_unused_fd_flags
 // 地址：0xc04a485c
 // 组件：Linux

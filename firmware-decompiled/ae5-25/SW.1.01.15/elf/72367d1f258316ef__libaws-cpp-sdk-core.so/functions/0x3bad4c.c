@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用标准分配器构造事件流 V4 签名器，转发凭据提供器、服务名和区域给构造函数。
 // 名称：allocate_shared<Aws::Client::AWSAuthEventStreamV4Signer,std::allocator<Aws::Client::AWSAuthEventStreamV4Signer>,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>const&,char_const*,std::__cxx11::string_const&>
 // 地址：0x3bad4c
 // 组件：libaws-cpp-sdk-core.so

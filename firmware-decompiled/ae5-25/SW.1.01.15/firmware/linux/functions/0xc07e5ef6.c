@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul 的调用。
+// 功能：解析 stack_guard_gap= 启动参数：用 simple_strtoul 读取数值并设置栈向扩展时保持的地址间隙（以页计）。
 // 名称：cmdline_parse_stack_guard_gap
 // 地址：0xc07e5ef6
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：执行待处理的 linkwatch 队列：循环取设备条目、清 pending 标志并调用 linkwatch_do_dev 处理，处理超时数后重新安排工作。
 // 名称：__linkwatch_run_queue
 // 地址：0xc0636958
 // 组件：Linux

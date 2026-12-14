@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_update_subscriptions、netlink_update_listeners 的调用。
+// 功能：更新 socket 的组播组成员位：按组号在 socket+0x1e0 位图中置位或清位，重算订阅计数后调用 netlink_update_subscriptions 与 netlink_update_listeners 同步全局状态。
 // 名称：netlink_update_socket_mc
 // 地址：0xc0645abc
 // 组件：Linux

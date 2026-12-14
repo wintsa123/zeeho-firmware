@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_check_oom、tcp_send_active_reset 的调用。
+// 功能：资源不足时清理连接：根据孤儿连接和 FIN_WAIT2 超时等状态调用 tcp_check_oom 判定，条件成立时发送 RST、tcp_done 并递增异常统计。
 // 名称：tcp_out_of_resources
 // 地址：0xc066a7a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMap、QMapNodeBase::nextNode 的调用。
+// 功能：IconGrid 批量改变图标状态：遍历 QMap 逐项 setState，任一变则刷新网格。
 // 名称：changeStates
 // 地址：0x41e9dd74
 // 组件：libcomviews.so.1.0.0

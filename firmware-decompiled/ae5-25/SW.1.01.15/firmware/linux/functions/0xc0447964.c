@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__lock_task_sighand 的调用。
+// 功能：设置 CPU timer：校验 clockid/pid、计算新到期值、停止或重启 timer 并触发已过期的 timer
 // 名称：posix_cpu_timer_set
 // 地址：0xc0447964
 // 组件：Linux

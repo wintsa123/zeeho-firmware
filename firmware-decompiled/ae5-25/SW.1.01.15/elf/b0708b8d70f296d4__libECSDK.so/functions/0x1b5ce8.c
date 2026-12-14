@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_BLINDING_free 的调用。
+// 功能：实现 RSA_blinding_off：处理相关业务逻辑；调用 BN_BLINDING_free，根据条件分支处理。
 // 名称：RSA_blinding_off
 // 地址：0x1b5ce8
 // 组件：libECSDK.so

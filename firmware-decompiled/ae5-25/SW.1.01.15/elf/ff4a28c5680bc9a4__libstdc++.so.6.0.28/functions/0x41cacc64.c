@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、operator_new__ 的调用。
+// 功能：实现 _M_replace_categories：处理相关业务逻辑；调用 std::locale::_Impl::_M_replace_categories、strlen、operator_new__、memcpy、_M_replace_category，操作全局量 PTR_typeinfo_41d63b5c，根据条件分支处理，包含循环遍历。
 // 名称：_M_replace_categories
 // 地址：0x41cacc64
 // 组件：libstdc++.so.6.0.28

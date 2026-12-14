@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：shmem inode 哈希匹配函数：比较 inode 的 ino 与 file handle 提供的标识。
 // 名称：shmem_match
 // 地址：0xc04704f8
 // 组件：Linux

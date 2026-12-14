@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、sem_post 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 pthread_mutex_lock、printf、memcpy、pthread_mutex_unlock、sem_post，使用字符串 "eipc or ds is null "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00014c2c
 // 地址：0x14c2c
 // 组件：libvideofunction.so

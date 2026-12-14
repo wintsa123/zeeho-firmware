@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出 bool：按值选 true/false 文本写入 QTextStream，再补空格。
 // 名称：operator<<
 // 地址：0x2b3ac
 // 组件：libbluetoothmodule.so

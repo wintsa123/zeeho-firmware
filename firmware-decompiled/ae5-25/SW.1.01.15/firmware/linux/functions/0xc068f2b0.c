@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_start_range_ns、mod_timer 的调用。
+// 功能：把 SA 插入增/删/地址三类哈希表，设置定时器并更新哈希增长条件。
 // 名称：__xfrm_state_insert
 // 地址：0xc068f2b0
 // 组件：Linux

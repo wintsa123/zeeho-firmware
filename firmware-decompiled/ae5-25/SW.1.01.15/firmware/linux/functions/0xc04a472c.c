@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_files_struct 的调用。
+// 功能：exit_files：进程退出时把 files 指针从 task 上取下（置空），调用 put_files_struct 释放引用。
 // 名称：exit_files
 // 地址：0xc04a472c
 // 组件：Linux

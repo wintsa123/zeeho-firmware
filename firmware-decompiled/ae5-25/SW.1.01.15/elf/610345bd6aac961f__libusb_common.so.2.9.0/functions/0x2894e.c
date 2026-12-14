@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 shutdown：清理、释放相关资源或注销对象；调用 usb::BnUsbManager::shutdown，返回处理结果。
 // 名称：shutdown
 // 地址：0x2894e
 // 组件：libusb_common.so.2.9.0

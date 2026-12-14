@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、WebRtc_MeanEstimatorFix 的调用。
+// 功能：把定点远频谱量化为二元频谱：按 q15 缩放更新均值估计器并打包 32 位谱掩码。
 // 名称：FUN_0008ac38
 // 地址：0x8ac38
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0022df04、FUN_0024572e。
+// 功能：实现 binary_search<__gnu_cxx::__normal_iterator<char_const*,std::vector<char,std::allocator<char>>>,char>：查询、读取或获取所需数据；调用 std::vector<char, std::allocator<char> > >, char>、__gnu_cxx::__normal_iterator<char_const*,std::vector<char,std::allocator<char>>>,char>、…
 // 名称：binary_search<__gnu_cxx::__normal_iterator<char_const*,std::vector<char,std::allocator<char>>>,char>
 // 地址：0x243eb2
 // 组件：libalibabacloud-oss-cpp-sdk.so

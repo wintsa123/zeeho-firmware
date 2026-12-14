@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018a00a。
+// 功能：实现 DeleteBucketLifecycle：清理、释放相关资源或注销对象；调用 AlibabaCloud::OSS::OssClient::DeleteBucketLifecycle、FUN_0017cf3a、FUN_0018a00a，返回处理结果。
 // 名称：DeleteBucketLifecycle
 // 地址：0x16fb92
 // 组件：libalibabacloud-oss-cpp-sdk.so

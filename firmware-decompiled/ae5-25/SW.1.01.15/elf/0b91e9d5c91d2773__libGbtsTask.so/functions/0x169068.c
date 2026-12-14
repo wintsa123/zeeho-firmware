@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存、复制指定字节数的内存的操作。
+// 功能：实现 CsrBtAvSecurityResHandler：处理相关业务逻辑；调用 CsrPmemAlloc、memcpy、CsrPmemFree、__stack_chk_fail、FUN_001668ac，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvSecurityResHandler
 // 地址：0x169068
 // 组件：libGbtsTask.so

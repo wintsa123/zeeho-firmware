@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_cleanup_queue、put_disk 的调用。
+// 功能：释放 blktrans_dev：清理请求队列、释放磁盘对象并 kfree 结构。
 // 名称：blktrans_dev_release
 // 地址：0xc05ac658
 // 组件：Linux

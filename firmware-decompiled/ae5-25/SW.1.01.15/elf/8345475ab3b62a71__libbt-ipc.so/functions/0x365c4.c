@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、hfp_sink_get_state 的调用。
+// 功能：查询当前 HFP 通话是否处于进行中，并将布尔结果写入输出参数。
 // 名称：BTPhoneMgr_isCallProgressing
 // 地址：0x365c4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、kfree_skb 的调用。
+// 功能：清空 IPv6 待发帧：关 BH 释放排队 skb 并释放 cork 资源。
 // 名称：__ip6_flush_pending_frames.constprop.0
 // 地址：0xc069a6dc
 // 组件：Linux

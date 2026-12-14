@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、filemap_write_and_wait_range 的调用。
+// 功能：通用文件读迭代器：处理 O_DIRECT 分支与 buffered 分支；buffered 路径 touch_atime、调用 page_cache_sync_readahead 预读、锁页等待 uptodate、copy_page_to_iter，推进 iov 与位置。
 // 名称：generic_file_read_iter
 // 地址：0xc0463374
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_token、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_get_token、av_log、Bad、av_freep、strcmp，使用字符串 "Bad (empty?) label found in the following: "%…"，并访问全局量 DAT_00085be0，根据条件分支处理。
 // 名称：FUN_00041ac8
 // 地址：0x41ac8
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_total_size、nla_attr_size 的调用。
+// 功能：实现 nla_padlen：处理相关业务逻辑；调用 nla_total_size、nla_attr_size，返回处理结果。
 // 名称：nla_padlen
 // 地址：0x17300
 // 组件：libnl-3.so.200.26.0

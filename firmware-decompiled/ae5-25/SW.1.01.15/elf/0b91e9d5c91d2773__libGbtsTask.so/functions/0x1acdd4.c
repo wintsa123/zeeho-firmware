@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存的操作。
+// 功能：实现 CsrBtCmReadLocalNameReq_struct：查询、读取或获取所需数据；调用 CsrPmemAlloc、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtCmReadLocalNameReq_struct
 // 地址：0x1acdd4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Client::AsyncCallerContext::AsyncCallerContext 的调用。
+// 功能：构造 Aws::Transfer::TransferHandleAsyncContext 的共享指针控制块：new 0x38 字节并放置 AsyncCallerContext 子对象，初始化引用计数为 1，返回 shared_ptr。
 // 名称：FUN_00034210
 // 地址：0x34210
 // 组件：libvehiclesignalmodule.so

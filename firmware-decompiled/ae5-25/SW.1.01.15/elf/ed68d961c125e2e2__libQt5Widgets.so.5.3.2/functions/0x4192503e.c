@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、QRect::contains 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4187399e、QRect::contains、FUN_418cd85a、QPersistentModelIndex::operator_cast_to_QModelIndex_、FUN_41929622，操作全局量 LAB_419250e6、LAB_41925142，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4192503e
 // 地址：0x4192503e
 // 组件：libQt5Widgets.so.5.3.2

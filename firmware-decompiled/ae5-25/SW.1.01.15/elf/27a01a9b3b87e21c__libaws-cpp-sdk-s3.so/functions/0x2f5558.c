@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __do_alloc_on_move<std::allocator<unsigned_char>>：初始化、分配或创建对象并建立所需关联；调用 std::__do_alloc_on_move<std::allocator<unsigned char> >、std::__do_alloc_on_move<std::allocator<unsigned_char>>、move<std::allocator<unsigned_char>&>。
 // 名称：__do_alloc_on_move<std::allocator<unsigned_char>>
 // 地址：0x2f5558
 // 组件：libaws-cpp-sdk-s3.so

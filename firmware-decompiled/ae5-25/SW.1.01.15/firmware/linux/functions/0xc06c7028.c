@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfkey_xfrm_policy2msg_prep、pfkey_xfrm_policy2msg 的调用。
+// 功能：策略 dump 的单条产出回调：当发送内存占用超过接收内存的2/3时返回-ENOBUFS 让上层暂停；否则把当前 xfrm_policy 转成 SADB_X_SPDDUMP 消息，序号置 param_3+1、类型取套接字保存的 dump 类型并填消息头，存入挂起槽(已有旧消息先广播)，返回0。
 // 名称：dump_sp
 // 地址：0xc06c7028
 // 组件：Linux

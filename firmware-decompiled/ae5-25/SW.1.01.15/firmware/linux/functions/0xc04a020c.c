@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_walk 的调用。
+// 功能：判断 dentry 下是否有子挂载：调用 d_walk 以回调检查是否有 DCACHE_MOUNTED 的子 dentry，找到即停止，返回非零表示存在挂载。
 // 名称：have_submounts
 // 地址：0xc04a020c
 // 组件：Linux

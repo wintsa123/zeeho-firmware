@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SealElementIfJustOpened、Push 的调用。
+// 功能：先封装尚处于打开状态的父标签，把元素名压入标签栈，按紧凑/换行选项写入缩进和 '<name'，并递增深度。
 // 名称：OpenElement
 // 地址：0x3899f8
 // 组件：libaws-cpp-sdk-core.so

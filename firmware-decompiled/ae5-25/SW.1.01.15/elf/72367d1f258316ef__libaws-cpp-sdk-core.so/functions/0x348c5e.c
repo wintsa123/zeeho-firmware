@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：tuple 索引 1 访问器（DocumentView）：经 _M_head 返回 Aws::ArrayDeleter<DocumentView> 删除器成员。
 // 名称：__get_helper<1u,Aws::ArrayDeleter<Aws::Utils::DocumentView>>
 // 地址：0x348c5e
 // 组件：libaws-cpp-sdk-core.so

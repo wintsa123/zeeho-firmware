@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：Qt 元类型删除辅助（QList<QPoint>）：析构并释放 QList<QPoint> 对象。
 // 名称：Delete
 // 地址：0xa62fe
 // 组件：libsetupviews.so.1.0.0

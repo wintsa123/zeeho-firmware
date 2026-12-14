@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：计算 vector<pair<string,shared_ptr<Hash>>> 扩容时的新长度：取 size 与追加数量的最大值，检查 max_size 与长度溢出，超限抛 length_error。
 // 名称：_M_check_len
 // 地址：0x3c2f56
 // 组件：libaws-cpp-sdk-core.so

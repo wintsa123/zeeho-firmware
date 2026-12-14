@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAgc_InitDigital、WebRtcAgc_InitVad 的调用。
+// 功能：初始化模拟 AGC 实例：校验模式、初始化数字/VAD 结构和增益状态并调用 set_config 完成默认配置。
 // 名称：WebRtcAgc_Init
 // 地址：0x8751c
 // 组件：libbt-ipc.so

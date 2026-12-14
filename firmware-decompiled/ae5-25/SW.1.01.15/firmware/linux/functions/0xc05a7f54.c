@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x74 处的函数指针间接调用。
+// 功能：MTD OOB 读封装：清零 oob 统计并调用 _read_oob 回调，成功时检查 mtd 的 ECC 统计并处理返回值（达到阈值返回 -EBADMSG，否则归一化为 0）。
 // 名称：mtd_read_oob
 // 地址：0xc05a7f54
 // 组件：Linux

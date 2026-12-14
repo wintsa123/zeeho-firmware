@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：proc_show_options：输出 proc 文件系统挂载选项；从 sb->s_fs_info 的 pid_namespace 取 gid 与 hidepid 字段，非零时 seq_printf 输出 ,gid=%u 与 ,hidepid=%u。
 // 名称：proc_show_options
 // 地址：0xc04c3afc
 // 组件：Linux

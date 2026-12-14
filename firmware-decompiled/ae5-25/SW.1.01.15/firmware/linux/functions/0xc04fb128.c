@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、sysvipc_find_ipc 的调用。
+// 功能：seq_file start 回调：对 ipc_ids 读锁 down_read 后从 pos 起调用 sysvipc_find_ipc 定位 IPC 对象，供后续 show 使用。
 // 名称：sysvipc_proc_start
 // 地址：0xc04fb128
 // 组件：Linux

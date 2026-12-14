@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、kmem_cache_alloc 的调用。
+// 功能：将 MTD 设备注册为 blockrom 块设备：要求设备名以点结尾且擦除块大小非零，分配映射结构、按块大小算出块数并扫描坏块建立好块表，最后调用 add_mtd_blktrans_dev 注册；失败时释放映射。
 // 名称：blockrom_add_mtd
 // 地址：0xc05acf08
 // 组件：Linux

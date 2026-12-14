@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：HostResolver 回调捕获清理：取出上下文指针，非空时 operator delete，并清空槽位。
 // 名称：FUN_003a1354
 // 地址：0x3a1354
 // 组件：libaws-cpp-sdk-core.so

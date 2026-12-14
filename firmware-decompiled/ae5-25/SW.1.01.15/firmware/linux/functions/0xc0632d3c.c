@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jiffies_to_clock_t、nla_put 的调用。
+// 功能：填充 RTA_CACHEINFO 路由缓存信息：写入 clntref、lastuse、expires（jiffies_to_clock_t 转换）、error、used、id、ts、tsage 等字段，失败时修正 skb 长度。
 // 名称：rtnl_put_cacheinfo
 // 地址：0xc0632d3c
 // 组件：Linux

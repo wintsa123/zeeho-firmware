@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、QtPrivate::RefCount::ref 的调用。
+// 功能：按设备 ID 查行号：遍历 DeviceListModel 列表逐项比较 QString，找到返回行号，未找到返回 -1。
 // 名称：GetRowById
 // 地址：0x150fbe
 // 组件：libdashclustoractivity.so

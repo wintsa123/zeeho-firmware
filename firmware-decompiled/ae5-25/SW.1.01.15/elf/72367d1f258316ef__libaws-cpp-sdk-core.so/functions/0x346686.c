@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、WithDouble 的调用。
+// 功能：Document::WithInteger(char const*, int)：对整数值做范围处理并转换为 double，再走 WithDouble 路径写入指定键。
 // 名称：WithInteger
 // 地址：0x346686
 // 组件：libaws-cpp-sdk-core.so

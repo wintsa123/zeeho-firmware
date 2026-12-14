@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 issue_deauth_ex、flush_all_cam_entry 的调用。
+// 功能：实现 join_cmd_hdl：处理相关业务逻辑；调用 issue_deauth_ex、flush_all_cam_entry、del_timer、Set_MSR、rtw_hal_set_hwreg，使用字符串 "%s%sRTW: ERROR %s: get beacon keys failed "，根据条件分支处理，包含循环遍历。
 // 名称：join_cmd_hdl
 // 地址：0x3b284
 // 组件：8733bs.ko

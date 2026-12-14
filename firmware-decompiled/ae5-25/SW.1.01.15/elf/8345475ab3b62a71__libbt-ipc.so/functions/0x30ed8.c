@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HAL_Delay_Ms、bt_chipset_detect 的调用。
+// 功能：按开关参数控制蓝牙芯片使能：关闭时调用底层回调并延时，开启时轮询芯片检测直到就绪。
 // 名称：HAL_BTCHIP_Enable
 // 地址：0x30ed8
 // 组件：libbt-ipc.so

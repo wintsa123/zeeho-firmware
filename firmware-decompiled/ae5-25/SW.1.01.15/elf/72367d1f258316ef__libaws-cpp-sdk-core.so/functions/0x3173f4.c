@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：移动构造 TlsConnectionOptions 并返回其共享指针
 // 名称：MakeShared<Aws::Crt::Io::TlsConnectionOptions,Aws::Crt::Io::TlsConnectionOptions>
 // 地址：0x3173f4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::viewHideACCFollowCarDistance：输出带时间戳的 "===|viewHideACCFollowDistanceBg" 调试日志（基类默认空实现）。
 // 名称：viewHideACCFollowCarDistance
 // 地址：0x62224
 // 组件：libcfeasyconnect.so

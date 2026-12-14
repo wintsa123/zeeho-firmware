@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ObjectMetaData::toHeaderCollection_abi_cxx11_、allocator 的调用。
+// 功能：实现 specialHeaders[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::PutObjectRequest::specialHeaders_abi_cxx11_、ObjectMetaData::toHeaderCollection_abi_cxx11_、allocator、std::__cxx11::string::string、find，根据条件分支处理，返回处理结果。
 // 名称：specialHeaders[abi:cxx11]
 // 地址：0x208716
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：把 pair 指针包装为 move_iterator 的移动哨兵。
 // 名称：__make_move_if_noexcept_iterator<std::pair<char_const*,std::__cxx11::string>,std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>>
 // 地址：0x9ffc6
 // 组件：libtesting-resources.so

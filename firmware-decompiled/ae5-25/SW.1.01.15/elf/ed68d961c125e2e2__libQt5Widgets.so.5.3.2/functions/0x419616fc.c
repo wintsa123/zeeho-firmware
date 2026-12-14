@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QGraphicsItemPrivate::ensureSequentialSiblingIndex。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_419547a0、FUN_419612fe、FUN_4196166a、FUN_419615ac，操作全局量 LAB_4196170e、LAB_419617cc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_419616fc
 // 地址：0x419616fc
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iunique、configfs_get_name 的调用。
+// 功能：读取 configfs 目录：先返回 "." 和 ".."，再遍历 dirent 链表，跳过未就绪项，用 configfs_get_name 取名并填写 dir_context，必要时 iunique 分配 inode 号。
 // 名称：configfs_readdir
 // 地址：0xc04d01bc
 // 组件：Linux

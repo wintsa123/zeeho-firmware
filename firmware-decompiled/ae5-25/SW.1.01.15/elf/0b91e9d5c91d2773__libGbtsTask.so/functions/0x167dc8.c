@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedTimerSet 的调用。
+// 功能：实现 CsrBtAvCloseReqHandler：清理、释放相关资源或注销对象；调用 FUN_0016556c、CsrPmemAlloc、FUN_001668ac、CsrSchedTimerSet、CsrBtAvCloseCfmSend，操作全局量 DAT_002dc6c0、LAB_00167e28，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvCloseReqHandler
 // 地址：0x167dc8
 // 组件：libGbtsTask.so

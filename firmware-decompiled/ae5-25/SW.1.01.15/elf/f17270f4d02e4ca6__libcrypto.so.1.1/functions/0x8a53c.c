@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error 的调用。
+// 功能：实现 BN_usub：处理相关业务逻辑；调用 ERR_put_error、FUN_00090cb4、FUN_0008aa6c，使用字符串 "crypto/bn/bn_add.c"，根据条件分支处理，包含循环遍历。
 // 名称：BN_usub
 // 地址：0x8a53c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 float 的符号-幅值编码转换为偏置补码表示（负数取二进制负值，非负设置最高位），用于浮点距离比较。
 // 名称：SignAndMagnitudeToBiased
 // 地址：0xcee18
 // 组件：libtesting-resources.so

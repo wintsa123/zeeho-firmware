@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41ba04a2、FUN_41ba0428。
+// 功能：实现 rects：处理相关业务逻辑；调用 QRegion::rects、FUN_41ba04a2、FUN_41ba0428、FUN_41ba03f8、FUN_41ba020c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rects
 // 地址：0x41b9d48e
 // 组件：libQt5Gui.so.5.3.2

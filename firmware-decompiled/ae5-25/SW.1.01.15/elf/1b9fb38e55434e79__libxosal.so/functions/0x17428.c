@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::lock、Mutex::unlock 的调用。
+// 功能：实现 exitPending：处理相关业务逻辑；调用 XOSAL::Thread::exitPending、Mutex::lock、Mutex::unlock，返回处理结果。
 // 名称：exitPending
 // 地址：0x17428
 // 组件：libxosal.so

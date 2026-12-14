@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 testing::internal::PrintStringTo。
+// 功能：如果字符串含有控制字符但整体是合法 UTF-8 文本，则向输出流追加 \n    As Text: "正文" 形式。
 // 名称：FUN_000a561c
 // 地址：0xa561c
 // 组件：libtesting-resources.so

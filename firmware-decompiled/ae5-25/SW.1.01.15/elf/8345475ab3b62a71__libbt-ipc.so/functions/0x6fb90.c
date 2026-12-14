@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 goep_client_disconnect 的调用。
+// 功能：PBAP 客户端断开：处于已连接状态（>=3）时调用 goep_client_disconnect。
 // 名称：lib_pbap_client_disconnect
 // 地址：0x6fb90
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_element_type、de_get_header_size 的调用。
+// 功能：判断一条 SDP 记录是否匹配服务搜索模式中的任一 UUID。
 // 名称：sdp_record_matches_service_search_pattern
 // 地址：0x61db4
 // 组件：libbt-ipc.so

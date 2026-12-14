@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询指定设备的音频通道是否被占用。
 // 名称：BTAudioIMPL_isDeviceAudioOccupied
 // 地址：0x3ff50
 // 组件：libbluetoothmodule.so

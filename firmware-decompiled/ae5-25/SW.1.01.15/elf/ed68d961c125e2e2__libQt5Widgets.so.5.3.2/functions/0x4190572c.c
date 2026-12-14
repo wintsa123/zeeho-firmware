@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 viewport、QWidget::update 的调用。
+// 功能：实现 scrollContentsBy：处理相关业务逻辑；调用 QAbstractScrollArea::scrollContentsBy、viewport、QWidget::update，返回处理结果。
 // 名称：scrollContentsBy
 // 地址：0x4190572c
 // 组件：libQt5Widgets.so.5.3.2

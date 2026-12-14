@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_tunnel_find、register_netdevice 的调用。
+// 功能：新建隧道netlink设备：重名检查、注册设备、生成随机参数、绑定设备并ip_tunnel_add加入hash。
 // 名称：ip_tunnel_newlink
 // 地址：0xc0684c58
 // 组件：Linux

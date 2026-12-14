@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_bool 的调用。
+// 功能：实现 lockdownd_pair：处理相关业务逻辑；调用 plist_new_dict、plist_new_bool、plist_dict_set_item、FUN_0001ec60、plist_free，使用字符串 "ExtendedPairingErrors"，返回处理结果。
 // 名称：lockdownd_pair
 // 地址：0x1f410
 // 组件：libimobiledevice.so

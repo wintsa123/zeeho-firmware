@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、__errno_location 的调用。
+// 功能：实现 vendor_data_get_lock：执行同步、等待或加解锁操作；调用 open64、__errno_location、strerror、__android_log_print、vendor_data_lock，使用字符串 "/tmp/sp_vendordata_lock"，并访问全局量 DAT_000271f0，根据条件分支处理。
 // 名称：vendor_data_get_lock
 // 地址：0x139cc
 // 组件：libspvendordata.so

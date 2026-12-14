@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 X509_STORE_CTX_set_time：设置、写入或发送数据；操作全局量 LAB_000dfbe0。
 // 名称：X509_STORE_CTX_set_time
 // 地址：0x1e5de4
 // 组件：libECSDK.so

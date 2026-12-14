@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpiod_find_lookup_table、strcmp 的调用。
+// 功能：按索引获取 GPIO 描述符：查 lookup 表按 con_id 与索引匹配表项，定位芯片并校验 offset 范围，gpiod_request 申请后通过 gpiod_configure_flags_constprop.0 应用获取标志，无匹配返回 -ENOENT。
 // 名称：gpiod_get_index
 // 地址：0xc0547d00
 // 组件：Linux

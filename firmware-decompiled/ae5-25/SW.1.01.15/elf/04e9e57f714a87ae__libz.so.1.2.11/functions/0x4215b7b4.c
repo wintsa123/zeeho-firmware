@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inflateInit_、inflate 的调用。
+// 功能：实现 uncompress2：处理相关业务逻辑；调用 inflateInit_、inflate、inflateEnd，使用字符串 "1.2.11"，并访问全局量 LAB_4215b88a，根据条件分支处理。
 // 名称：uncompress2
 // 地址：0x4215b7b4
 // 组件：libz.so.1.2.11

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 a2dp_sink_get_connected_device、lib_avctp_controller_connect 的调用。
+// 功能：AVRCP 控制器连接接口：空闲状态时选择已连接 A2DP 地址或入参地址，调用 lib_avctp_controller_connect 并进入连接中状态。
 // 名称：btAPI_AVRCP_CT_Connect
 // 地址：0x485d0
 // 组件：libbt-ipc.so

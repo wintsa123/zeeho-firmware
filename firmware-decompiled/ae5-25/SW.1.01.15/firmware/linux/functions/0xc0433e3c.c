@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：设置任务组 RT 带宽：加锁更新 rt_runtime/rt_period，遍历任务树更新 RT 调度实体并重新计算可运行时间，最后解锁。
 // 名称：tg_set_rt_bandwidth
 // 地址：0xc0433e3c
 // 组件：Linux

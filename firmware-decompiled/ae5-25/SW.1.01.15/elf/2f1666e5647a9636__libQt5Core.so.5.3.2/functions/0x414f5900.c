@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDate::QDate、QTime::QTime 的调用。
+// 功能：实现 getMaximum：查询、读取或获取所需数据；调用 QDateTimeParser::getMaximum、QDate::QDate、QTime::QTime、QDateTime::QDateTime，返回处理结果。
 // 名称：getMaximum
 // 地址：0x414f5900
 // 组件：libQt5Core.so.5.3.2

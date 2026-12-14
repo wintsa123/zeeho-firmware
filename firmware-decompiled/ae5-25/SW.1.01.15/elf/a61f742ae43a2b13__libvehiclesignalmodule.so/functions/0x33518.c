@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。
+// 功能：阿里云 OSS 上传进度回调：打印 userData、本次增量、已传输字节、总字节，并以已传输/总字节调用 logctrl::sendProgress。
 // 名称：FUN_00033518
 // 地址：0x33518
 // 组件：libvehiclesignalmodule.so

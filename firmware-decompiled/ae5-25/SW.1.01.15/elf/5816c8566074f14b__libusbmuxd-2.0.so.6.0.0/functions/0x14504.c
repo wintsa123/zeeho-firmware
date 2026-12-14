@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 usbmuxd_save_pair_record：设置、写入或发送数据；操作全局量 LAB_00011854。
 // 名称：usbmuxd_save_pair_record
 // 地址：0x14504
 // 组件：libusbmuxd-2.0.so.6.0.0

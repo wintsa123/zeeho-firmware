@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_scan_ident、nand_scan_tail 的调用。
+// 功能：NAND 扫描入口：先调用 nand_scan_ident 完成识别，再调用 nand_scan_tail 完成 ECC/回调配置，失败时清理。
 // 名称：nand_scan
 // 地址：0xc05b1418
 // 组件：Linux

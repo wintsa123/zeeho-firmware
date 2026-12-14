@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_cplus_demangle_v3_callback 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __asan_cplus_demangle_v3_callback、FUN_00019314、FUN_0001f954，操作全局量 LAB_000289e4_1，根据条件分支处理，返回处理结果。
 // 名称：FUN_00028a50
 // 地址：0x28a50
 // 组件：libubsan.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、mmiocpy 的调用。
+// 功能：ESN 重放通知：维护本地/远端序列号快照，满足条件时 km_state_notify 并更新定时器。
 // 名称：xfrm_replay_notify_esn
 // 地址：0xc0691434
 // 组件：Linux

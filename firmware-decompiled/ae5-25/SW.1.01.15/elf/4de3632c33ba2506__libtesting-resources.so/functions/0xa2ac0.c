@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::internal_run_death_test_flag 的调用。
+// 功能：ExecDeathTest::AssumeRole：为 exec 风格死亡测试建立管道与监视子进程，设置读写 fd 并构造内部运行标志参数。
 // 名称：AssumeRole
 // 地址：0xa2ac0
 // 组件：libtesting-resources.so

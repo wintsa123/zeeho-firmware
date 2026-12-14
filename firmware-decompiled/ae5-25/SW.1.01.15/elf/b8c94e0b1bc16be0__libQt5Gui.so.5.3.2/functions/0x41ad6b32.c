@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 strlen、QString::fromUtf8_helper、FUN_41ad6ade、FUN_41ad6b0a，根据条件分支处理。
 // 名称：FUN_41ad6b32
 // 地址：0x41ad6b32
 // 组件：libQt5Gui.so.5.3.2

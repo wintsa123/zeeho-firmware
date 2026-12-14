@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configListItem 的调用。
+// 功能：configListItem 指针区间释放：逆序遍历，非空项调用 configListItem 析构并按 0x2c 字节 operator_delete。
 // 名称：FUN_00139d88
 // 地址：0x139d88
 // 组件：libdashclustoractivity.so

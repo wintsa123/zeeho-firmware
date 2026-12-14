@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_sub、BN_nnmod 的调用。
+// 功能：实现 BN_mod_sub：处理相关业务逻辑；调用 BN_sub、BN_nnmod，根据条件分支处理，返回处理结果。
 // 名称：BN_mod_sub
 // 地址：0x1fc5dc
 // 组件：libECSDK.so

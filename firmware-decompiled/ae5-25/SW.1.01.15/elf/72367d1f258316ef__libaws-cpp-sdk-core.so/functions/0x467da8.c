@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：初始化链表哨兵节点
 // 名称：FUN_00467da8
 // 地址：0x467da8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios::eof、EventStreamDecoder::operator_cast_to_bool 的调用。
+// 功能：读缓冲耗尽时从下层流补充数据，返回当前可读字符或 EOF。
 // 名称：underflow
 // 地址：0x365a0c
 // 组件：libaws-cpp-sdk-core.so

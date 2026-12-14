@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort、strcmp 的调用。
+// 功能：实现 create：中止执行流程或报告断言失败；调用 ImplAudioPlayerAdapter::create、printf、abort、strcmp，使用字符串 "[%s][%s][line is %d] CHECK_API is not success…"，根据条件分支处理，读写参数对象字段。
 // 名称：create
 // 地址：0x19014
 // 组件：libbt_extra.so

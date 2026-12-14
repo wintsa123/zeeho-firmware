@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_iterator 的调用。
+// 功能：反转区间 find_if 入口：在栈上复制 reverse_iterator 首尾与谓词类别，转调 FUN_0034ce50 按逆序查找首个满足条件的字符并返回迭代器。
 // 名称：FUN_0034cb06
 // 地址：0x34cb06
 // 组件：libaws-cpp-sdk-core.so

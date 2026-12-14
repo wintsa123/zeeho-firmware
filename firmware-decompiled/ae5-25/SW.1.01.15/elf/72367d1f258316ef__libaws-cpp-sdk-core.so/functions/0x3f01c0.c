@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 token_pair 区间异常安全搬到未初始化目标：使用 move_if_noexcept 迭代器构造元素并返回末尾。
 // 名称：__uninitialized_move_if_noexcept_a<aws_cognito_identity_provider_token_pair*,aws_cognito_identity_provider_token_pair*,Aws::Crt::StlAllocator<aws_cognito_identity_provider_token_pair>>
 // 地址：0x3f01c0
 // 组件：libaws-cpp-sdk-core.so

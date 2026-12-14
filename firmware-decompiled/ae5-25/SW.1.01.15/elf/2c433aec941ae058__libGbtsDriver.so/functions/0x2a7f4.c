@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrH4RxMsgPut 的调用。
+// 功能：实现 processReassembledPacket：解析输入并执行相应处理流程；调用 FUN_0002a5e8、CsrH4RxMsgPut。
 // 名称：processReassembledPacket
 // 地址：0x2a7f4
 // 组件：libGbtsDriver.so

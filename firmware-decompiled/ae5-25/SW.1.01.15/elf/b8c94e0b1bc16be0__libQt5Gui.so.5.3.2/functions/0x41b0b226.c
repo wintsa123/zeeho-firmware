@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLower 的调用。
+// 功能：实现 substitutes：处理相关业务逻辑；调用 QFont::substitutes、FUN_41b0939a、QString::toLower、FUN_41b0bf0c、FUN_41ada9fe，操作全局量 LAB_41b0b256，根据条件分支处理，返回处理结果。
 // 名称：substitutes
 // 地址：0x41b0b226
 // 组件：libQt5Gui.so.5.3.2

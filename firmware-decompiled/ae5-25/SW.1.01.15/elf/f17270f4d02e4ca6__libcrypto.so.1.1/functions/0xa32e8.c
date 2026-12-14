@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort 的调用。
+// 功能：实现 OPENSSL_die：中止执行流程或报告断言失败；调用 FUN_000a32b4、abort，使用字符串 "%s:%d: OpenSSL internal error: %s "。
 // 名称：OPENSSL_die
 // 地址：0xa32e8
 // 组件：libcrypto.so.1.1

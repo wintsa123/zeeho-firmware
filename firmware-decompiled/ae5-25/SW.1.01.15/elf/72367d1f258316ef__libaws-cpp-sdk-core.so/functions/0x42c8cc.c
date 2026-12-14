@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_acquire_hold 的调用。
+// 功能：连接安装到通道槽：保存槽脚部指针到连接 +0x14 并调用 aws_channel_acquire_hold 增加通道引用
 // 名称：FUN_0042c8cc
 // 地址：0x42c8cc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、driver_get_log_level 的调用。
+// 功能：实现 psk_auth_elf：处理相关业务逻辑；调用 FUN_0002571c、FUN_000256ec、memcmp、driver_get_log_level、fprintf，使用字符串 "[GOC-E] [stack security]current ic ok %s"，并访问全局量 DAT_0013369c，根据条件分支处理。
 // 名称：psk_auth_elf
 // 地址：0x25748
 // 组件：libGbtsDriver.so

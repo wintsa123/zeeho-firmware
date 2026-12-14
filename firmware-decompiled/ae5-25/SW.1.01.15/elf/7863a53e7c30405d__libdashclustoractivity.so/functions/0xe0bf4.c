@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 bVar1 ^ 1。
+// 功能：operator!=(QString const&,QString const&)：QString 不等比较；调用 operator==(param_1,param_2) 后按位异或 1 返回相反结果。
 // 名称：operator!=
 // 地址：0xe0bf4
 // 组件：libdashclustoractivity.so

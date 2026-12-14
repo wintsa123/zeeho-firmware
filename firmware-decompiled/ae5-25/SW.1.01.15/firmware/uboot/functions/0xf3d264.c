@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar7 & 4 | (int)uVar10 >> 2 & 3U 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f3bdac、FUN_00f3be70、FUN_00f592b4、FUN_00f19ce4，使用字符串 "NAND device: Manufacturer ID: 0x%02x, Chip ID…"，并访问全局量 LAB_00f3a204，按多分支选择处理路径。
 // 名称：FUN_00f3d264
 // 地址：0xf3d264
 // 组件：U-Boot

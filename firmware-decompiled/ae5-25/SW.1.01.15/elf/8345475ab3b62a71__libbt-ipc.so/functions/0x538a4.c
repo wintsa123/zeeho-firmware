@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock、pthread_mutex_unlock 的调用。
+// 功能：查询指定消息码是否已在运行循环消息队列中。
 // 名称：MessageInQueue
 // 地址：0x538a4
 // 组件：libbt-ipc.so

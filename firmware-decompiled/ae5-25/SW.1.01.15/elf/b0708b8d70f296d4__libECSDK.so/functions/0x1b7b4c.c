@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_lib_error_string、ERR_func_error_string 的调用。
+// 功能：实现 ERR_error_string_n：输出日志或调试信息；调用 ERR_lib_error_string、ERR_func_error_string、ERR_reason_error_string、BIO_snprintf、lib，使用字符串 "lib(%lu)"，根据条件分支处理。
 // 名称：ERR_error_string_n
 // 地址：0x1b7b4c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、down_write 的调用。
+// 功能：进程 fsuid 变化时同步密钥权限信息：取 cred 的线程 keyring，在写锁下把其 uid 字段更新为新的 fsuid，保持密钥属主判断一致。
 // 名称：key_fsuid_changed
 // 地址：0xc0502264
 // 组件：Linux

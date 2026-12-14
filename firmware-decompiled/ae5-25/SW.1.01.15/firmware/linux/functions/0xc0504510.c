@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cap_capable 的调用。
+// 功能：cap_vm_enough_memory 回调：判断内存记账时是否拥有越过限额的权限，调用 cap_capable(cred, init_user_ns, CAP_SYS_ADMIN) 并返回是否成功。
 // 名称：cap_vm_enough_memory
 // 地址：0xc0504510
 // 组件：Linux

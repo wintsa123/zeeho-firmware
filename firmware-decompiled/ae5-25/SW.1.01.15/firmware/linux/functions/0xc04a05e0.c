@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、HintPreloadData 的调用。
+// 功能：移动/改名 dentry 的内部实现：调整 d_parent 与名字（短名内联、长名外置），在 dcache 中重挂哈希链，处理 d_op->d_move 回调与 rename_lock/seqcount，RCU 释放旧 external_name，必要时 printk 告警。
 // 名称：__d_move
 // 地址：0xc04a05e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__wake_up 的调用。
+// 功能：发送缓冲区可写时唤醒写等待者：检查流控与发送空间（sk_stream_is_writeable），用 __wake_up 唤醒 sk_sleep 等待队列，并通过 sock_wake_async 发出异步 I/O 通知。
 // 名称：sk_stream_write_space
 // 地址：0xc06210d4
 // 组件：Linux

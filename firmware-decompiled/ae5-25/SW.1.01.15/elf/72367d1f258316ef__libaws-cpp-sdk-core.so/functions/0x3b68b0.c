@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetResponseCode、GetRemoteHostIpAddress_abi_cxx11_ 的调用。
+// 功能：格式化输出 AWSError：依次打印 HTTP 响应码、消息、远端主机 IP、请求 ID、异常名以及响应头键值对。
 // 名称：operator<<
 // 地址：0x3b68b0
 // 组件：libaws-cpp-sdk-core.so

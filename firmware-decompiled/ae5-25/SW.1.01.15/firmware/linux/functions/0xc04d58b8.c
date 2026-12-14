@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 save_mount_options、kmem_cache_alloc 的调用。
+// 功能：挂载 ramfs：分配 ramfs_fs_info，保存并解析 mount options（mode），创建根目录 inode 和 dentry。
 // 名称：ramfs_fill_super
 // 地址：0xc04d58b8
 // 组件：Linux

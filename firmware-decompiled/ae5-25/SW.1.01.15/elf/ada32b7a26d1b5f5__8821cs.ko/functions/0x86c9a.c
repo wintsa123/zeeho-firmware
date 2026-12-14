@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_chplan_ver 的调用。
+// 功能：实现 proc_get_chplan_ver：查询、读取或获取所需数据；调用 dump_chplan_ver，返回处理结果。
 // 名称：proc_get_chplan_ver
 // 地址：0x86c9a
 // 组件：8821cs.ko

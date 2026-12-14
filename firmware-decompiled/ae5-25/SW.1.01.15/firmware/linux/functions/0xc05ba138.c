@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的禁用路径（usb_disable_lpm），调用 usb_disable_link_state、usb_enable_lpm。
+// 功能：禁用 USB 设备链路电源管理：检查 USB3 与 LPM 支持条件，递增禁用计数并关闭 U1/U2 链路状态，失败时回滚并返回错误。
 // 名称：usb_disable_lpm
 // 地址：0xc05ba138
 // 组件：Linux

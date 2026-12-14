@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 delayacct_end 的调用。
+// 功能：结束释放页面延迟统计：调用 delayacct_end 将 freepages_start 起的时间差累加到 freepages 延迟字段（+0x30/+0x38）。
 // 名称：__delayacct_freepages_end
 // 地址：0xc045daa8
 // 组件：Linux

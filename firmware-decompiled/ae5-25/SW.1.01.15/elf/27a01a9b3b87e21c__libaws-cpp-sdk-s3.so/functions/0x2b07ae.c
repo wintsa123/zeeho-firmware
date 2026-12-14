@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 InitBuiltInParameters：初始化、分配或创建对象并建立所需关联；调用 S3::Endpoint::S3BuiltInParameters::SetFromClientConfiguration。
 // 名称：InitBuiltInParameters
 // 地址：0x2b07ae
 // 组件：libaws-cpp-sdk-s3.so

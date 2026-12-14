@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00033bd0、FUN_0002d8e4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00033bd0、indication、FUN_0002d8e4、FUN_00028b0c，使用字符串 "MLME-REASSOCIATE.indication(%02x:%02x:%02x:%0…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002da54
 // 地址：0x2da54
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_unmerge、fib_get_table 的调用。
+// 功能：配置/新增fib4规则：解析FRA属性并校验，按需fib_new_table建表，解除表共享并call_fib_notifiers通知规则变化。
 // 名称：fib4_rule_configure
 // 地址：0xc0685b50
 // 组件：Linux

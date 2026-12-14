@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：释放 RSA 密钥对象并清空其函数表
 // 名称：FUN_0047cdfc
 // 地址：0x47cdfc
 // 组件：libaws-cpp-sdk-core.so

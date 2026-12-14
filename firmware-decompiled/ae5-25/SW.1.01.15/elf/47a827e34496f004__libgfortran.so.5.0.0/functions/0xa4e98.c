@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fegetenv、feclearexcept 的调用。
+// 功能：实现 _gfortran_ieee_procedure_entry：处理相关业务逻辑；调用 block、fegetenv、feclearexcept、feraiseexcept。
 // 名称：_gfortran_ieee_procedure_entry
 // 地址：0xa4e98
 // 组件：libgfortran.so.5.0.0

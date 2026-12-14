@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ep_call_nested_constprop_0 的调用。
+// 功能：对 epoll 文件执行 poll：取 ep；若提供 poll_table，则先调用其 qproc 把 ep->poll_wait（+0x14）加入等待队列；然后在 ep_call_nested 嵌套保护下扫描 ready list，返回 0x41（有就绪事件）或 0
 // 名称：ep_eventpoll_poll
 // 地址：0xc04ba820
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：通知 tty 驱动清空输出缓冲：若驱动提供 flush_buffer 回调则调用
 // 名称：tty_driver_flush_buffer
 // 地址：0xc05569e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的获取路径（scsi_get_device_flags_keyed），调用 scsi_dev_info_list_find。
+// 功能：查询设备标志：先按键在 devinfo 列表查找厂商/型号对应标志，未命中且使用默认键时回退到设备自带 flags 或全局默认标志。
 // 名称：scsi_get_device_flags_keyed
 // 地址：0xc059e910
 // 组件：Linux

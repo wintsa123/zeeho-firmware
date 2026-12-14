@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModel::beginRemoveRows、size 的调用。
+// 功能：从设备列表模型删除行区间：beginRemoveRows 后循环 takeAt 取出并删除 DeviceListItemData，endRemoveRows。
 // 名称：RemoveRows
 // 地址：0x1531cc
 // 组件：libdashclustoractivity.so

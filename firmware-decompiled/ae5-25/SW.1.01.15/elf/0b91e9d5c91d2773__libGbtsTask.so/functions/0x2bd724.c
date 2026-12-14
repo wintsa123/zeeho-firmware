@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_004784ec 是否为空。
+// 功能：实现 cJSON_InitHooks：初始化、分配或创建对象并建立所需关联；调用 block，操作全局量 DAT_004784ec、DAT_004784f0，根据条件分支处理。
 // 名称：cJSON_InitHooks
 // 地址：0x2bd724
 // 组件：libGbtsTask.so

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 90 · 未确认 6 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 90 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libvideoservice.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · \~ServerDecoder。以下功能依据静态注释推断。
+共享库 · transform。以下功能依据静态注释推断。
 
-- [0x12f38](functions/0x12f38.c) 析构 ServerDecoder 对象。
-- [0x12f64](functions/0x12f64.c) 析构 ServerDecoder 对象。
-- [0x12f6c](functions/0x12f6c.c) 析构 ServerDecoder 对象。
+- [0x12f88](functions/0x12f88.c) 实现 transform：转换、编码或序列化数据；调用 block、video::ServerDecoder::transform、operator\_new、Parameter::Parameter、Parameter::readInt，使用字符串 "&lt;3&gt;\[video\]\[%s %s %s %d\] ERR:"，按多分支选择处理路径，返回处理结果。
+- [0x13300](functions/0x13300.c) 实现 transform：转换、编码或序列化数据；调用 block、video::ServerRender::transform、operator\_new、Parameter::Parameter、Parameter::readInt，使用字符串 "&lt;3&gt;\[xxxxxxxxxx\]\[%s %s %s %d\] ERR:"，并访问全局量 LAB\_000133d2，按多分支选择处理路径。
+- [0x139a4](functions/0x139a4.c) 实现 transform：转换、编码或序列化数据；调用 block、video::ServerUiRender::transform、operator\_new、Parameter::Parameter、Parameter::readInt，使用字符串 "&lt;3&gt;\[video\]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

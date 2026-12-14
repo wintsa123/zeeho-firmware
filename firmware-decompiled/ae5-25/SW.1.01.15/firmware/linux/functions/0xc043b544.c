@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：释放代理 rt_mutex：清除 owner 并唤醒等待者，用于 futex PI 代理解锁路径。
 // 名称：rt_mutex_proxy_unlock
 // 地址：0xc043b544
 // 组件：Linux

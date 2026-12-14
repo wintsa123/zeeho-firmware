@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 omp_set_nest_lock：执行同步、等待或加解锁操作；调用 coprocessor_movefromRt、FUN_00025344、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 LAB_0002583a，根据条件分支处理，包含循环遍历。
 // 名称：omp_set_nest_lock
 // 地址：0x25808
 // 组件：libgomp.so.1.0.0

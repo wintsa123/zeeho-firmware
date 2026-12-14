@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__mutex_init 的调用。
+// 功能：cryptodev 打开：从缓存分配文件私有上下文，初始化互斥锁与等待队列（fcrypt/free/todo），建立会话/异步队列初始状态，失败释放并返回 -ENOMEM。
 // 名称：cryptodev_open
 // 地址：0xc0512998
 // 组件：Linux

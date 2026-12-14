@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0008bfc0、FUN_0008dc04、FUN_0008fd38、xmlStrEqual、FUN_000908ac，使用字符串 "annotation"，并访问全局量 LAB_00090bd0，根据条件分支处理。
 // 名称：FUN_00090b68
 // 地址：0x90b68
 // 组件：libxml2.so.2.9.4

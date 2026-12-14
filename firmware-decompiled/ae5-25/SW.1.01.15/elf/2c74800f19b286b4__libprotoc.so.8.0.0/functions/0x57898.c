@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InitTemplateVars、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 Generate：处理相关业务逻辑；调用 google::protobuf::compiler::java::ExtensionGenerator::Generate、InitTemplateVars、google::protobuf::io::Printer::Print、WriteFieldDocComment、_M_erase，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Generate
 // 地址：0x57898
 // 组件：libprotoc.so.8.0.0

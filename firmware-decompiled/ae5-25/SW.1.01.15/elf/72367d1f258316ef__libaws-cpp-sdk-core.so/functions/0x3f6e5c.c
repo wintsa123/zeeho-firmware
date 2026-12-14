@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StlAllocator 的调用。
+// 功能：构造 shared_ptr<HttpClientStream> 的辅助入口：取分配器参数并转发到 _Sp_counted_ptr_inplace 分配/构造流程。
 // 名称：FUN_003f6e5c
 // 地址：0x3f6e5c
 // 组件：libaws-cpp-sdk-core.so

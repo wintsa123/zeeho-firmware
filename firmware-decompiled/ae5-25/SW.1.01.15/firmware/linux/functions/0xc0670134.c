@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jiffies_to_usecs 的调用。
+// 功能：记录已交付 skb 的速率信息：当 skb 带有效交付时间且更新时，写入 first_tx/delivered 时间戳与交付耗时，并清除已完成分片的时间信息。
 // 名称：tcp_rate_skb_delivered
 // 地址：0xc0670134
 // 组件：Linux

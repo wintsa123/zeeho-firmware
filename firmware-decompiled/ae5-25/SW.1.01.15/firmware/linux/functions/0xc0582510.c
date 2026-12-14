@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 devm 托管的 component 匹配项：逐个调用匹配项的 release 回调并释放匹配数组。
 // 名称：devm_component_match_release
 // 地址：0xc0582510
 // 组件：Linux

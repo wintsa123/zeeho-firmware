@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、android::RefBase::incStrong 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、android::RefBase::RefBase、android::RefBase::incStrong、FUN_00021828、android::RefBase::decStrong，使用字符串 "ResourceManager"，并访问全局量 DAT_0003db3c，根据条件分支处理。
 // 名称：FUN_000160b0
 // 地址：0x160b0
 // 组件：resourcemanager

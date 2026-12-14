@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、DownloadFile 的调用。
+// 功能：TransferManager::DownloadFile（字符串目标重载）：把目标路径封装成返回输入流的 lambda，再转调带 std::function 工厂的 DownloadFile 重载。
 // 名称：DownloadFile
 // 地址：0x38e3c
 // 组件：libvehiclesignalmodule.so

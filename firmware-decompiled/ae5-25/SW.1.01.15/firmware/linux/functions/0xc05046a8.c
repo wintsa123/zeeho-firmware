@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 match_exception、match_exception_partial 的调用。
+// 功能：校验新规则是否需经父 cgroup 检查：行为为 1（allow-list）时仅在 param_3==1 时允许、否则按部分匹配取反；其他行为直接 match_exception 返回匹配结果。
 // 名称：verify_new_ex
 // 地址：0xc05046a8
 // 组件：Linux

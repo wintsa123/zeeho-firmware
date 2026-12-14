@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SavedPosMapArray::GetMap、strlen 的调用。
+// 功能：实现 SavePos：设置、写入或发送数据；调用 ECSDK_MARKUP::CMarkup::SavePos、SavedPosMapArray::GetMap、strlen、std::__cxx11::string::_M_replace、x_Hash，操作全局量 LAB_0018b45e、LAB_0018b474，根据条件分支处理，包含循环遍历。
 // 名称：SavePos
 // 地址：0x18b3ac
 // 组件：libECSDK.so

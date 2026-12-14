@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str 的调用。
+// 功能：实现 resize：处理相关业务逻辑；调用 Json::Value::resize、std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str、throwLogicError、operator_delete，使用字符串 "in Json::Value::resize(): requires arrayValue"，并访问全局量 LAB_0017ba28，根据条件分支处理。
 // 名称：resize
 // 地址：0x17b9d8
 // 组件：libECSDK.so

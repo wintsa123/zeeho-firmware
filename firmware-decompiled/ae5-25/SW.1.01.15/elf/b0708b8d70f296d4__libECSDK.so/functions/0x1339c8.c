@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Util::getTimestamp、snprintf 的调用。
+// 功能：实现 getTimestamp[abi:cxx11]：查询、读取或获取所需数据；调用 CarbitECSDK::NetworkOTA::getTimestamp_abi_cxx11_、Util::getTimestamp、memset、snprintf、strlen，使用字符串 "%lld"，返回处理结果。
 // 名称：getTimestamp[abi:cxx11]
 // 地址：0x1339c8
 // 组件：libECSDK.so

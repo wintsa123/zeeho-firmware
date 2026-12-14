@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hex2byte 的调用。
+// 功能：实现 printf_decode：解析输入并执行相应处理流程；调用 hex2byte、FUN_00019b04，操作全局量 LAB_00019ef0、LAB_00019f78，按多分支选择处理路径，包含循环遍历。
 // 名称：printf_decode
 // 地址：0x19edc
 // 组件：libwpa_cli.so

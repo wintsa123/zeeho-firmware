@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<CCallbacllAdapter<BoardTopBar,void>> 节点释放器：释放 0xc 字节回调节点并 QListData::dispose。
 // 名称：FUN_00169eb2
 // 地址：0x169eb2
 // 组件：libdashclustoractivity.so

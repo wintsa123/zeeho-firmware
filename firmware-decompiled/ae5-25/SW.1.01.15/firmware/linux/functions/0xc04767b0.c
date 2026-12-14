@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_putc 的调用。
+// 功能：输出 /proc/slabinfo：打印版本、表头并逐缓存输出对象数、大小、每 slab 对象数与统计。
 // 名称：slab_show
 // 地址：0xc04767b0
 // 组件：Linux

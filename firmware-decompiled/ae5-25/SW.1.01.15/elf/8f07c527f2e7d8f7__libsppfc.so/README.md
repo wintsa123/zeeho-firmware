@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 181 · 未确认 40 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 48 · 已解释 0 · 剩余疑点 48
+正文 181 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 48 · 已解释 0 · 剩余疑点 48
 
 原件路径 `filesystems/spsdk/lib/libsppfc.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · PFC\_Get\_SDK\_Version、PFC\_Get\_CUST\_Version、PFC\_Get\_SDK\_Branch。以下功能依据静态注释推断。
+共享库 · PFC\_Audio\_Set\_Mic、PFC\_Audio\_Select\_Source、NVM\_Initialize。以下功能依据静态注释推断。
 
-- [0x15904](functions/0x15904.c) 通过表中偏移 0x40 处的函数指针转发调用。
-- [0x1590c](functions/0x1590c.c) 通过表中偏移 0x48 处的函数指针转发调用。
-- [0x15914](functions/0x15914.c) 通过表中偏移 0x50 处的函数指针转发调用。
+- [0x15964](functions/0x15964.c) 实现 PFC\_Audio\_Set\_Mic：设置、写入或发送数据；调用 spplfctrl::SPPlatformControlImpl::PFC\_Audio\_Set\_Mic，返回处理结果。
+- [0x159ac](functions/0x159ac.c) 实现 PFC\_Audio\_Select\_Source：查询、读取或获取所需数据；调用 spplfctrl::SPPlatformControlImpl::PFC\_Audio\_Select\_Source、\_\_android\_log\_print，使用字符串 "SPPlatformControl"，返回处理结果。
+- [0x159e8](functions/0x159e8.c) 实现 NVM\_Initialize：初始化、分配或创建对象并建立所需关联；调用 spplfctrl::SPPlatformControlImpl::NVM\_Initialize、\_\_android\_log\_print，使用字符串 "SPPlatformControl"，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 

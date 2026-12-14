@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
+// 功能：从 vector<Aws::Utils::Threading::ThreadTask*> 中删除 [pos,end) 尾部元素：销毁这些指针元素并把结束指针移动到 pos，用于移除已执行完成的任务记录。
 // 名称：_M_erase_at_end
 // 地址：0x3c1122
 // 组件：libaws-cpp-sdk-core.so

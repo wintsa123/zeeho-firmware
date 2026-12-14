@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：释放 QList<WifiApP2pInfo*> 的全部元素并销毁 QListData：先调用 0x503c2 释放 [begin,end) 区间元素，再 QListData::dispose。
 // 名称：FUN_000503e4
 // 地址：0x503e4
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、fat_dir_empty 的调用。
+// 功能：MSDOS 删除目录：加锁、fat_dir_empty 检查为空，msdos_find 定位，fat_remove_entries 删除，调整链接数并 detach。
 // 名称：msdos_rmdir
 // 地址：0xc04de13c
 // 组件：Linux

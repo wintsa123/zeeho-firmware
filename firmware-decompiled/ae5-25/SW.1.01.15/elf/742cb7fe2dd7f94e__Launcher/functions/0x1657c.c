@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_assert、qt_noop 的调用。
+// 功能：返回 QArrayData 的数据区指针，并在调试构建中检查 offset 的合法性。
 // 名称：data
 // 地址：0x1657c
 // 组件：Launcher

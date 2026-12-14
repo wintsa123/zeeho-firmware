@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的初始化路径（i2c_init），调用 down_write、up_write、bus_register。
+// 功能：初始化 I2C 子系统：登记 i2c 总线、i2c-adapter 类兼容对象并注册 i2c 设备驱动，失败时回滚总线注册。
 // 名称：i2c_init
 // 地址：0xc07eceb8
 // 组件：Linux

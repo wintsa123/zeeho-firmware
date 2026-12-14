@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：检查并清除 address_space 的错误标志：针对 AS_EIO/AS_ENOSPC 位分别返回 -EIO/-ENOSPC 或 0，原子地清除已报告位。
 // 名称：filemap_check_errors
 // 地址：0xc04613c8
 // 组件：Linux

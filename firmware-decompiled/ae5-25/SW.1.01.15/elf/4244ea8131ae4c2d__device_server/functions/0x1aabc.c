@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen64、strlen 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 fopen64、strlen、fwrite、__android_log_print、data，使用字符串 "file"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0001aabc
 // 地址：0x1aabc
 // 组件：device_server

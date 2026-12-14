@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ReadInputFile 的调用。
+// 功能：实现 GetShort：查询、读取或获取所需数据；调用 ReadInputFile、__stack_chk_fail，操作全局量 DAT_0047b21c，根据条件分支处理。
 // 名称：GetShort
 // 地址：0x113bf8
 // 组件：libGbtsTask.so

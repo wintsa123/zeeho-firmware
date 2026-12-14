@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、getopt_long 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memcpy、getopt_long、libusbmuxd_set_debug_level、FUN_00011af8、fwrite，使用字符串 "dhu:lns:v"，并访问全局量 DAT_00012f48，按多分支选择处理路径。
 // 名称：FUN_00011004
 // 地址：0x11004
 // 组件：iproxy

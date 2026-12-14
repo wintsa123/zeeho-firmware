@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::VectorImpl::clear、PropertyClose 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::VectorImpl::clear、PropertyClose、FUN_00023718、android::String8::~String8、FUN_000267c0，操作全局量 DAT_00042900，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000267dc
 // 地址：0x267dc
 // 组件：device_server

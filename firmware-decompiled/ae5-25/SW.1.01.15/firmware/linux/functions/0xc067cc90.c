@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、fib_table_dump 的调用。
+// 功能：rtnetlink导出FIB表：解析请求参数，遍历指定或全部fib表并调用fib_table_dump填充消息。
 // 名称：inet_dump_fib
 // 地址：0xc067cc90
 // 组件：Linux

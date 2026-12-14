@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_smbus_write_word_data 的调用。
+// 功能：通过 SMBus 接口写入 16 位寄存器值，限制地址 8 位、数据 16 位。
 // 名称：regmap_smbus_word_reg_write
 // 地址：0xc0590794
 // 组件：Linux

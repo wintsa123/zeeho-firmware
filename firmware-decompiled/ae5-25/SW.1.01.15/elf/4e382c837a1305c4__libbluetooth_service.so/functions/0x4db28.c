@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、__android_log_print 的调用。
+// 功能：实现 processRfcommDisconnect：清理、释放相关资源或注销对象；调用 spbt::BlueToothRfcommDataReceiver::processRfcommDisconnect、__dynamic_cast、__android_log_print，使用字符串 "[%s,%d] param err,data process fail "，并访问全局量 LAB_0004db5e，根据条件分支处理。
 // 名称：processRfcommDisconnect
 // 地址：0x4db28
 // 组件：libbluetooth_service.so

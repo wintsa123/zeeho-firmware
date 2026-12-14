@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_match_list、avio_seek 的调用。
+// 功能：实现 av_demuxer_open：初始化、分配或创建对象并建立所需关联；调用 av_match_list、avio_seek、av_log，使用字符串 "Format not on whitelist "，根据条件分支处理，读写参数对象字段。
 // 名称：av_demuxer_open
 // 地址：0x9d2f8
 // 组件：libavformat.so.56.15.102

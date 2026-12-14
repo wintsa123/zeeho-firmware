@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_target_device、device_for_each_child 的调用。
+// 功能：阻塞 target 下所有 SCSI 设备（遍历子设备执行 block）。
 // 名称：scsi_target_block
 // 地址：0xc059a590
 // 组件：Linux

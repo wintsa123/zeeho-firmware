@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、mark_buffer_dirty_inode 的调用。
+// 功能：写回 FAT32 表项：写入 32 位簇值（保留高位）并标记 buffer 脏。
 // 名称：fat32_ent_put
 // 地址：0xc04d823c
 // 组件：Linux

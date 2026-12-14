@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：重置任务信号处理函数表：按模式保留 SIG_IGN 或全部清零，并清空各信号的 handler、flags、mask 字段。
 // 名称：flush_signal_handlers
 // 地址：0xc0425418
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_handle、dm_sync_find_by_handle 的调用。
+// 功能：实现 dm_sync_hci_connect_failed：初始化、分配或创建对象并建立所需关联；调用 dm_acl_find_by_handle、dm_sync_find_by_handle、FUN_00259e34、dm_acl_clear_active_mode、FUN_00259b64，操作全局量 LAB_0025abae、LAB_0025abba，根据条件分支处理，包含循环遍历。
 // 名称：dm_sync_hci_connect_failed
 // 地址：0x25ab6c
 // 组件：libGbtsTask.so

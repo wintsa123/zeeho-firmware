@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：复制调色板并裁剪区间：计算源 cmap(*param_1) 与目标 cmap(*param_2) 在起始索引和长度上的重叠范围，不相交（含长度 0）返回 -EINVAL；否则按重叠长度用 mmiocpy 复制 red、green、blue 三通道，若源和目标都提供 transp 数组也一并复制，返回 0。
 // 名称：fb_copy_cmap
 // 地址：0xc054b4c4
 // 组件：Linux

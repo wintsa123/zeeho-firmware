@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_feof、avio_r8 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_feof、avio_r8、av_log、av_get_packet、avio_seek，使用字符串 "Data chunk is too small. "，并访问全局量 LAB_0007a854，根据条件分支处理。
 // 名称：FUN_0007a830
 // 地址：0x7a830
 // 组件：libavformat.so.56.15.102

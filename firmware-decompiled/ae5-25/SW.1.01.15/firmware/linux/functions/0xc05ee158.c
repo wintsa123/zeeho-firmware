@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、sysfs_remove_link 的调用。
+// 功能：删除 mux 的全部子适配器：从最后一个通道开始，移除 channel-%u 与 mux_device sysfs 链接、调用 i2c_del_adapter 并释放适配器私有结构。
 // 名称：i2c_mux_del_adapters
 // 地址：0xc05ee158
 // 组件：Linux

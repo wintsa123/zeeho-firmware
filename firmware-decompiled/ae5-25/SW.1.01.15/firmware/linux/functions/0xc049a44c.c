@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_init、link_path_walk 的调用。
+// 功能：解析路径到父目录：path_init 初始化后 link_path_walk 逐段走完，complete_walk 收尾，输出 parent path 与最后一段名字类型；失败时 terminate_walk 清理。
 // 名称：path_parentat
 // 地址：0xc049a44c
 // 组件：Linux

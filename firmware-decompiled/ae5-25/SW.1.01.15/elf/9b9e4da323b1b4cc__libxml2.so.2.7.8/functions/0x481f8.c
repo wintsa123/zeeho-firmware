@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRegisterInputCallbacks 的调用。
+// 功能：实现 xmlRegisterDefaultInputCallbacks：初始化、分配或创建对象并建立所需关联；调用 xmlRegisterInputCallbacks，操作全局量 DAT_000d6e1c，根据条件分支处理。
 // 名称：xmlRegisterDefaultInputCallbacks
 // 地址：0x481f8
 // 组件：libxml2.so.2.7.8

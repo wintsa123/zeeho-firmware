@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hpack_encoder_init 的调用。
+// 功能：初始化 HTTP/2 帧编码器：清零 100 字节结构，保存分配器与参数，初始化内嵌 HPACK 编码器并设置默认最大帧尺寸 0x4000
 // 名称：aws_h2_frame_encoder_init
 // 地址：0x43e794
 // 组件：libaws-cpp-sdk-core.so

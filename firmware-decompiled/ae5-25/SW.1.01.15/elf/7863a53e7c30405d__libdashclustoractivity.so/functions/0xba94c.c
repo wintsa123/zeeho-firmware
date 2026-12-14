@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<QPoint>::detach_helper_grow：调用 detach_grow 分离扩容，用 node_copy 把前后两段 QPoint 节点搬到新位置，旧共享块引用计数归零时调用 FUN_000ba26e 释放，返回插入点。
 // 名称：detach_helper_grow
 // 地址：0xba94c
 // 组件：libdashclustoractivity.so

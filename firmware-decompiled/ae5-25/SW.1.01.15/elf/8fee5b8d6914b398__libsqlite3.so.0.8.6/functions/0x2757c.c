@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 sqlite3_value_free：清理、释放相关资源或注销对象；调用 FUN_00026f04、FUN_0001cfe0，根据条件分支处理，读写参数对象字段。
 // 名称：sqlite3_value_free
 // 地址：0x2757c
 // 组件：libsqlite3.so.0.8.6

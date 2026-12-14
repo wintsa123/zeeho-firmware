@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 iVar2 分派处理分支。
+// 功能：实现 jinit_color_converter：处理相关业务逻辑；调用 FUN_00040404、FUN_000403e0，操作全局量 DAT_00016459、LAB_000164b2，按多分支选择处理路径，读写参数对象字段。
 // 名称：jinit_color_converter
 // 地址：0x1645c
 // 组件：libjpeg.so.62.2.0

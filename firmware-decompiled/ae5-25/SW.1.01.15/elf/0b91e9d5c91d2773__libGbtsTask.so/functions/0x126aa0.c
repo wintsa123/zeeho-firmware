@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、hfp_get_connection 的调用。
+// 功能：实现 hfp_dial：处理相关业务逻辑；调用 strcmp、hfp_get_connection、profile_driver_version、gbts_version、sprintf，使用字符串 "*#29663177#*"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：hfp_dial
 // 地址：0x126aa0
 // 组件：libGbtsTask.so

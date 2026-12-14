@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_TRUST_get_by_id、X509_TRUST_get0 的调用。
+// 功能：实现 X509_check_trust：检查条件或比较数据并返回判断结果；调用 X509_TRUST_get_by_id、X509_TRUST_get0、OPENSSL_sk_num、OPENSSL_sk_value、OBJ_obj2nid，操作全局量 DAT_001dc2e8，根据条件分支处理，包含循环遍历。
 // 名称：X509_check_trust
 // 地址：0x15cc14
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmSdsUnRegisterExtReqSend 的调用。
+// 功能：实现 CsrBtSppIdleOrConnectedStateSdsUnregisterCfmHandler：清理、释放相关资源或注销对象；调用 CsrBtCmSdsUnRegisterExtReqSend、__stack_chk_fail、FUN_0018018c，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSppIdleOrConnectedStateSdsUnregisterCfmHandler
 // 地址：0x182118
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWindow::QWindow、QPixmap::QPixmap 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QWindow::QWindow、QPixmap::QPixmap、QSurfaceFormat::QSurfaceFormat、QSurfaceFormat::setAlphaBufferSize、QWindow::setFormat，操作全局量 PTR_LAB_41bbfe46_1_41bf3564、PTR_LAB_41bbfeb4_1_41bf35f4，读写参数对象字段，返回处理结果。
 // 名称：FUN_41addc48
 // 地址：0x41addc48
 // 组件：libQt5Gui.so.5.3.2

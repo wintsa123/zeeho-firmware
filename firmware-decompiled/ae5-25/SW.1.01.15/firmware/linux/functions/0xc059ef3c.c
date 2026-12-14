@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scnprintf、warn_slowpath_null 的调用。
+// 功能：格式化 SCSI 操作码名称：处理 0x7f 变长命令、带 service action 的操作码，输出 opcode/sa 十六进制值，并对保留或厂商自定义操作码追加说明。
 // 名称：scsi_format_opcode_name
 // 地址：0xc059ef3c
 // 组件：Linux

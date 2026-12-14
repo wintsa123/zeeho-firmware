@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、mmiocpy 的调用。
+// 功能：加入任播组：按前缀长度裁剪地址后调用 __ipv6_dev_ac_inc 增加设备任播地址。
 // 名称：addrconf_join_anycast
 // 地址：0xc069d41c
 // 组件：Linux

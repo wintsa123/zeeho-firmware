@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：取 unique_ptr<StlAllocator 字符串> 内部保存的裸指针引用：__get_helper<0u> 返回 tuple 首元素的地址。
 // 名称：__get_helper<0u,std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>*,std::default_delete<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>>>
 // 地址：0x3eb9e2
 // 组件：libaws-cpp-sdk-core.so

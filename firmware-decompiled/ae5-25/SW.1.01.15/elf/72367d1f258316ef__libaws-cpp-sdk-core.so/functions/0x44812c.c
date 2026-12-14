@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_clean_up、aws_http_connection_release 的调用。
+// 功能：销毁 HTTP 代理用户数据：清理哈希表，按代理类型释放连接，销毁字符串、代理配置、TLS 选项、协商器与 bootstrap 引用，最后释放结构内存
 // 名称：aws_http_proxy_user_data_destroy
 // 地址：0x44812c
 // 组件：libaws-cpp-sdk-core.so

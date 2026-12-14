@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 boost::detail::get_log_divisor、resize 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003b638、boost::detail::get_log_divisor、resize、_M_default_append、boost::detail::get_max_count，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0003d632
 // 地址：0x3d632
 // 组件：libwapm.so

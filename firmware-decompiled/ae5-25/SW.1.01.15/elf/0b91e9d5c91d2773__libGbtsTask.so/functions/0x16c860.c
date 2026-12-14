@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpUtilDataFragRxFree、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtAvrcpUtilDataFragRxHandle：解析输入并执行相应处理流程；调用 CsrBtAvrcpUtilDataFragRxFree、CsrPmemAlloc、CsrBtAvrcpDataInsertAvctpHeader、memcpy、CsrPmemFree，操作全局量 LAB_0016c8a0、LAB_0016c8f6，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpUtilDataFragRxHandle
 // 地址：0x16c860
 // 组件：libGbtsTask.so

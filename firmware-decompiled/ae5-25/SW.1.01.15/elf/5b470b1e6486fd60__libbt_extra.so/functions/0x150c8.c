@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ISettingVolumeAdaptee::impl_setUpLinkGain 的调用。
+// 功能：实现 impl_setUpLinkGain：设置、写入或发送数据；调用 ISettingVolumeAdaptor::impl_setUpLinkGain、ISettingVolumeAdaptee::impl_setUpLinkGain，返回处理结果。
 // 名称：impl_setUpLinkGain
 // 地址：0x150c8
 // 组件：libbt_extra.so

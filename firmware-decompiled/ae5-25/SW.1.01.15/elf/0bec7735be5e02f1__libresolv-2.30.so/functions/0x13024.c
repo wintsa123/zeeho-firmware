@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dn_expand、putc 的调用。
+// 功能：实现 __p_cdnname：处理相关业务逻辑；调用 __dn_expand、putc、fputs，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__p_cdnname
 // 地址：0x13024
 // 组件：libresolv-2.30.so

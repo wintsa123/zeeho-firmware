@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sscanf 的调用。
+// 功能：实现 qmi8658_setreg：处理相关业务逻辑；调用 printk、sscanf、qmi8658_write_reg，使用字符串 "qmi8658%s L%d store_setreg buf=%s count=%d "，并访问全局量 DAT_0001368a，根据条件分支处理。
 // 名称：qmi8658_setreg
 // 地址：0x107bc
 // 组件：qmi8658.ko

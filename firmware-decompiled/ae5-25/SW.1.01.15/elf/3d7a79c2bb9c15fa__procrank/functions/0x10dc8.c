@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 open、__errno_location、strerror、printf、read，使用字符串 "/proc/meminfo"，并访问全局量 PTR_s_MemTotal__00023edc，根据条件分支处理。
 // 名称：FUN_00010dc8
 // 地址：0x10dc8
 // 组件：procrank

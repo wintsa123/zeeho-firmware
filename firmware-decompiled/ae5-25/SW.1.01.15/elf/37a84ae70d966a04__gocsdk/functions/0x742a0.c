@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00074250。
+// 功能：实现 StartThread：初始化、分配或创建对象并建立所需关联；调用 rtc::PlatformThread::StartThread、FUN_00074250，返回处理结果。
 // 名称：StartThread
 // 地址：0x742a0
 // 组件：gocsdk

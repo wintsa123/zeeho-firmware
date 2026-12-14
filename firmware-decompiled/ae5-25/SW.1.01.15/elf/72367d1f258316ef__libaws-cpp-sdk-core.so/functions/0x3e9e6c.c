@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 c_str、KeyExists 的调用。
+// 功能：字符串键版本的 KeyExists：取 basic_string 的 c_str 后转调 char const* 重载，仅判断对象中是否存在该键。
 // 名称：KeyExists
 // 地址：0x3e9e6c
 // 组件：libaws-cpp-sdk-core.so

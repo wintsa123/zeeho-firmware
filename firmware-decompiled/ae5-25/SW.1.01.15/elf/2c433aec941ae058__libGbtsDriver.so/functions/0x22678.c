@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level 的调用。
+// 功能：实现 config_destroy：清理、释放相关资源或注销对象；调用 driver_get_log_level、fprintf、free，使用字符串 "[GOC-E] config d is null%s"，并访问全局量 DAT_00132e3c，根据条件分支处理。
 // 名称：config_destroy
 // 地址：0x22678
 // 组件：libGbtsDriver.so

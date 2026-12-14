@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、fopen 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 malloc、strncmp、FUN_00085674、fopen、FUN_0006c570，使用字符串 "blob://"，并访问全局量 LAB_0006c9e6，根据条件分支处理。
 // 名称：FUN_0006c97a
 // 地址：0x6c97a
 // 组件：wpa_supplicant

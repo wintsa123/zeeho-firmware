@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::model、QMetaObject::cast 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAbstractItemView::model、QMetaObject::cast、QTableView::moveCursor、QAbstractItemView::currentIndex、FUN_418c4530，操作全局量 PTR_staticMetaObject_41a293e0、LAB_418c75ce，按多分支选择处理路径。
 // 名称：FUN_418c7590
 // 地址：0x418c7590
 // 组件：libQt5Widgets.so.5.3.2

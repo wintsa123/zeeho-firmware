@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 I_BDEV、blk_get_backing_dev_info 的调用。
+// 功能：写前等待：若页所属块设备要求稳定写且 PG_writeback 置位，则等待写回完成后再返回。
 // 名称：wait_for_stable_page
 // 地址：0xc04698e0
 // 组件：Linux

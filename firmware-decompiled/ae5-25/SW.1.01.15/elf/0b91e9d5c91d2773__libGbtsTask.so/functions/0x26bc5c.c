@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sm_get_diversifier、sm_send_csrk_div_request 的调用。
+// 功能：实现 sm_data_sign_stage1：转换、编码或序列化数据；调用 dm_sm_get_diversifier、FUN_0026ba70、sm_send_csrk_div_request、write_uint32、sm_send_csrk_counter_change_ind，操作全局量 LAB_0026bc96，根据条件分支处理，读写参数对象字段。
 // 名称：sm_data_sign_stage1
 // 地址：0x26bc5c
 // 组件：libGbtsTask.so

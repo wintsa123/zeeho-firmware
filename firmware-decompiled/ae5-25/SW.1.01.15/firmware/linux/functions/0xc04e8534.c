@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_fill_super、mutex_lock 的调用。
+// 功能：填充 fuse 控制文件系统超级块：用 simple_fill_super 建根目录并设置魔数，注册全局控制超级块，然后在全局锁下遍历现有连接逐一调用 fuse_ctl_add_conn。
 // 名称：fuse_ctl_fill_super
 // 地址：0xc04e8534
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 phy_is_txpwr_user_mbm_valid：检查条件或比较数据并返回判断结果；读写参数对象字段，使用常量 0x44f0、0x123f0，返回处理结果。
 // 名称：phy_is_txpwr_user_mbm_valid
 // 地址：0xa2c3e
 // 组件：8733bs.ko

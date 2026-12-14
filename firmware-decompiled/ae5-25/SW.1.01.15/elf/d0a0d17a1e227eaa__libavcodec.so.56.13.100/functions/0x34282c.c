@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_media_type_string、avcodec_get_name 的调用。
+// 功能：实现 avcodec_string：处理相关业务逻辑；调用 av_get_media_type_string、avcodec_get_name、avcodec_find_decoder、avcodec_find_encoder、av_get_profile_name，使用字符串 "unknown"，并访问全局量 LAB_003428e0，按多分支选择处理路径。
 // 名称：avcodec_string
 // 地址：0x34282c
 // 组件：libavcodec.so.56.13.100

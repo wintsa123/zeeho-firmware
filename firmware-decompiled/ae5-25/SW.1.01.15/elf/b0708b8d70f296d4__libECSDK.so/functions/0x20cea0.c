@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RAND_query_egd_bytes、RAND_status 的调用。
+// 功能：实现 RAND_egd_bytes：处理相关业务逻辑；调用 RAND_query_egd_bytes、RAND_status，根据条件分支处理，返回处理结果。
 // 名称：RAND_egd_bytes
 // 地址：0x20cea0
 // 组件：libECSDK.so

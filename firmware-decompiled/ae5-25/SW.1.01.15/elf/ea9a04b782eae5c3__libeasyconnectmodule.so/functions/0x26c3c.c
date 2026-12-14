@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error 的调用。
+// 功能：std::mutex::lock：调用 pthread_mutex_lock 加锁，失败时以错误码调用 std::__throw_system_error 抛出异常。
 // 名称：lock
 // 地址：0x26c3c
 // 组件：libeasyconnectmodule.so

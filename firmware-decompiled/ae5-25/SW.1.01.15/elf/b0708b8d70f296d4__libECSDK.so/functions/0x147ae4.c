@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、socket 的调用。
+// 功能：实现 mDNSPlatformInit：中止执行流程或报告断言失败；调用 __assert_fail、socket、bind、close、debugf_，使用字符串 "m != NULL"，根据条件分支处理，读写参数对象字段。
 // 名称：mDNSPlatformInit
 // 地址：0x147ae4
 // 组件：libECSDK.so

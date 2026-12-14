@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、phydm_api_get_txagc 的调用。
+// 功能：实现 phydm_shift_txagc：处理相关业务逻辑；调用 snprintf、phydm_api_get_txagc、phydm_api_set_txagc、phydm_api_shift_txagc、d，使用字符串 "Write path-%d fail "，并访问全局量 LAB_000ca498，根据条件分支处理。
 // 名称：phydm_shift_txagc
 // 地址：0xca2fc
 // 组件：8733bs.ko

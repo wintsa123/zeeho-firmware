@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、DataSynchronizationBarrier 的调用。
+// 功能：实现 cfcp_device_uart_open：初始化、分配或创建对象并建立所需关联；调用 printk、DataSynchronizationBarrier、InstructionSynchronizationBarrier、filp_open，使用字符串 "cfcp_device_uart_open"，根据条件分支处理，返回处理结果。
 // 名称：cfcp_device_uart_open
 // 地址：0x133b0
 // 组件：rcar-taurus-cfcp.ko

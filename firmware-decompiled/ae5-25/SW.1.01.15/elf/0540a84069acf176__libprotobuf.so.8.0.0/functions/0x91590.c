@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnknownFieldSet 的调用。
+// 功能：实现 Delete：清理、释放相关资源或注销对象；调用 google::protobuf::UnknownField::Delete、operator_delete、UnknownFieldSet::~UnknownFieldSet，根据条件分支处理，返回处理结果。
 // 名称：Delete
 // 地址：0x91590
 // 组件：libprotobuf.so.8.0.0

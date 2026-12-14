@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wake_up_process 的调用。
+// 功能：睡眠超时回调：唤醒 hrtimer_sleeper 关联的任务
 // 名称：hrtimer_wakeup
 // 地址：0xc0444de8
 // 组件：Linux

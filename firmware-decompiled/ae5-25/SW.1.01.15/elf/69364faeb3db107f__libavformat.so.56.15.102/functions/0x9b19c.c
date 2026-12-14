@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getaddrinfo、gai_strerror 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 getaddrinfo、gai_strerror、av_log、memcpy、freeaddrinfo，使用字符串 "udp_resolve_host: %s "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0009b19c
 // 地址：0x9b19c
 // 组件：libavformat.so.56.15.102

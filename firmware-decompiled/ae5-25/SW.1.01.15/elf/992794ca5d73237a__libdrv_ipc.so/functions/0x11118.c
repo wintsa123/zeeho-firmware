@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl 的调用。
+// 功能：实现 rpc_unreg_srv：清理、释放相关资源或注销对象；调用 FUN_00010d0c、ioctl，根据条件分支处理。
 // 名称：rpc_unreg_srv
 // 地址：0x11118
 // 组件：libdrv_ipc.so

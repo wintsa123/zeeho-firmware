@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：解析 "--flag=value"/"--flag" 形式的命令行参数并返回标志名或值部分的指针。
 // 名称：FUN_000b62a4
 // 地址：0xb62a4
 // 组件：libtesting-resources.so

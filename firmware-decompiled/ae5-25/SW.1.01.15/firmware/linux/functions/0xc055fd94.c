@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：根据字符颜色、bold、inverse、blink 等属性构造 console 硬件显示属性字。
 // 名称：build_attr
 // 地址：0xc055fd94
 // 组件：Linux

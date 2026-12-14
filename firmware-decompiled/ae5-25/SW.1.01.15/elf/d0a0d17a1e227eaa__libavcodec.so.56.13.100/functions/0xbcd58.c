@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、LZCOUNT 的调用。
+// 功能：实现 avpriv_dirac_parse_sequence_header：解析输入并执行相应处理流程；调用 av_log、LZCOUNT、avcodec_get_chroma_sub_sample、FUN_0033fa10、FUN_0033fb58，使用字符串 "Stream is old and may not work "，并访问全局量 DAT_0043f8b8，根据条件分支处理。
 // 名称：avpriv_dirac_parse_sequence_header
 // 地址：0xbcd58
 // 组件：libavcodec.so.56.13.100

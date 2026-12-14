@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 phydm_get_igi_for_target_pin_scan：解析输入并执行相应处理流程；根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：phydm_get_igi_for_target_pin_scan
 // 地址：0xd6bee
 // 组件：8821cs.ko

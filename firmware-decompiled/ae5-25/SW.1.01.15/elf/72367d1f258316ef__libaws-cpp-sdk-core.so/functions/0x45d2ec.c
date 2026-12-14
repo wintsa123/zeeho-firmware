@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_cache_get_element_count、aws_lru_cache_use_lru_element 的调用。
+// 功能：逐出 LRU 缓存中已过期的 DNS 记录
 // 名称：FUN_0045d2ec
 // 地址：0x45d2ec
 // 组件：libaws-cpp-sdk-core.so

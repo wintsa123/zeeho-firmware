@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generate_random_uuid、sprintf 的调用。
+// 功能：随机 UUID sysctl 读写处理：无缓存值时调用 generate_random_uuid 生成，再按 %pU 格式化为字符串并通过 proc_dostring 输出。
 // 名称：proc_do_uuid
 // 地址：0xc05686ac
 // 组件：Linux

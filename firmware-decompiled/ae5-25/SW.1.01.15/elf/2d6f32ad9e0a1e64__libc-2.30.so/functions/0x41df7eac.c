@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __inet_aton_exact、__idna_to_dns_encoding 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_41df77c0、__inet_aton_exact、__idna_to_dns_encoding、strchr、inet_pton，使用字符串 "hosts"，并访问全局量 DAT_41e3fec8，根据条件分支处理。
 // 名称：FUN_41df7eac
 // 地址：0x41df7eac
 // 组件：libc-2.30.so

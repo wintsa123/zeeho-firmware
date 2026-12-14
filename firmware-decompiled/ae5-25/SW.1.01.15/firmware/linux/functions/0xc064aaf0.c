@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册 nfnetlink 子系统：按 subsys_id 取对应锁，检查槽位是否空闲，空闲则写入全局子系统表并返回 0，已占用返回 -EBUSY。
 // 名称：nfnetlink_subsys_register
 // 地址：0xc064aaf0
 // 组件：Linux

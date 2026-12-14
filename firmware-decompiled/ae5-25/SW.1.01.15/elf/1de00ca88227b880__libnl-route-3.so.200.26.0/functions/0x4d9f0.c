@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004d998、CARRY4、strlen，使用字符串 "syntax error"，并访问全局量 DAT_0006fcf0，按多分支选择处理路径。
 // 名称：FUN_0004d9f0
 // 地址：0x4d9f0
 // 组件：libnl-route-3.so.200.26.0

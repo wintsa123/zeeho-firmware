@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 SelectObjectContent：查询、读取或获取所需数据；调用 Aws::S3::S3Client::SelectObjectContent、function<Aws::Utils::Outcome<Aws::NoResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICounter，使用字符串 "U…
 // 名称：SelectObjectContent
 // 地址：0x286620
 // 组件：libaws-cpp-sdk-s3.so

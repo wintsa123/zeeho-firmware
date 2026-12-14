@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调整已分配内存的大小的操作。
+// 功能：实现 int_array_add_unique：设置、写入或发送数据；调用 realloc、free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：int_array_add_unique
 // 地址：0x1a394
 // 组件：libwpa_cli.so

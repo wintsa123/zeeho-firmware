@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_string_new_from_string 的调用。
+// 功能：合并两个 profile 属性：遍历源属性哈希表，把同名属性/子属性覆盖或插入目标；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054a43c
 // 地址：0x54a43c
 // 组件：libaws-cpp-sdk-core.so

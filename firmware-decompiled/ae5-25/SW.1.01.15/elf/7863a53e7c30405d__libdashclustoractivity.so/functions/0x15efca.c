@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractScrollArea::verticalScrollBar、QAbstractSlider::triggerAction 的调用。
+// 功能：系统升级页上操作：取垂直滚动条并触发 QAbstractSlider::triggerAction(2) 向上滚动。
 // 名称：UpOperator
 // 地址：0x15efca
 // 组件：libdashclustoractivity.so

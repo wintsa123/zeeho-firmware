@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPropertyAnimation::QPropertyAnimation、QArrayData::deallocate 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator_new、QPropertyAnimation::QPropertyAnimation、FUN_4186e0b6、QArrayData::deallocate、QVariantAnimation::setDuration，操作全局量 DAT_419a7350，根据条件分支处理。
 // 名称：FUN_418e0b24
 // 地址：0x418e0b24
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、ieee80211_mandatory_rates 的调用。
+// 功能：实现 __cfg80211_join_mesh：处理相关业务逻辑；调用 LZCOUNT、ieee80211_mandatory_rates、cfg80211_reg_can_beacon、memcpy，操作全局量 LAB_0002b0b6、LAB_0002b140，根据条件分支处理，包含循环遍历。
 // 名称：__cfg80211_join_mesh
 // 地址：0x2b048
 // 组件：cfg80211.ko

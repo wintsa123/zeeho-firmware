@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__memzero 的调用。
+// 功能：批量设置 GPIO 数组电平：遍历 gpio_desc 数组并检测非睡眠上下文下遇到可睡眠芯片（warn_slowpath_null，gpiolib.c:0xa15）；连续同芯片的普通线按 active-low 标志归一化目标值，组装 set/clear 位图，组末若芯片提供 set_multiple 回调(+0x2c) 则整组提交，否则逐线调用 chip->set 回调(+0x28)；开漏/开源描述符直接调用对应 value 设置函数并跳到位图外。
 // 名称：gpiod_set_array_value_complex
 // 地址：0xc0547f18
 // 组件：Linux

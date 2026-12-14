@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hash_table_state_required_bytes、aws_mem_calloc 的调用。
+// 功能：克隆哈希表内部状态：计算所需状态字节数后用参数中分配器 calloc 新状态，复制原状态前12个 dword 的配置字段，分配失败返回空。
 // 名称：FUN_0056630a
 // 地址：0x56630a
 // 组件：libaws-cpp-sdk-core.so

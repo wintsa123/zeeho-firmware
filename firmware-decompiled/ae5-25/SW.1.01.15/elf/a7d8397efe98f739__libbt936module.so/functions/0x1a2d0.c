@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：向指定地址设备发起配对请求并发送配对 AT 命令。
 // 名称：pairedRequest
 // 地址：0x1a2d0
 // 组件：libbt936module.so

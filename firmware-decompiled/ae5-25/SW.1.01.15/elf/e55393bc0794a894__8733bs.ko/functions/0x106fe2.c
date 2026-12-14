@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_halrf_tssi_set_tssi_track_8733b 的调用。
+// 功能：实现 halrf_enable_tssi_8733b：初始化、分配或创建对象并建立所需关联；调用 printk、_halrf_tssi_set_tssi_track_8733b、odm_set_bb_reg，使用字符串 "%s%sRTW: [RF] [RF][TSSI] ======>%s "，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_enable_tssi_8733b
 // 地址：0x106fe2
 // 组件：8733bs.ko

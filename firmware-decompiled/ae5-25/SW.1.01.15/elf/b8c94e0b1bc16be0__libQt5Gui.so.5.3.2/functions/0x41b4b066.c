@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 extractFont、lengthValue 的调用。
+// 功能：实现 extractBox：查询、读取或获取所需数据；调用 QCss::ValueExtractor::extractBox、extractFont、lengthValue、lengthValues，操作全局量 LAB_41b4b0cc、LAB_41b4b0f0，按多分支选择处理路径，包含循环遍历。
 // 名称：extractBox
 // 地址：0x41b4b066
 // 组件：libQt5Gui.so.5.3.2

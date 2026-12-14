@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、internal::GTestMutexLock::GTestMutexLock 的调用。
+// 功能：记录一条测试部分结果：加锁后调用 UnitTestImpl::AddTestPartResult 处理失败消息。
 // 名称：AddTestPartResult
 // 地址：0xb4144
 // 组件：libtesting-resources.so

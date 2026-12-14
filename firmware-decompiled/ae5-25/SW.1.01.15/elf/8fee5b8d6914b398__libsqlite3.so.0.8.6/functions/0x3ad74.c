@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、VectorShiftLeft 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 software_udf、FUN_00039b0c、FUN_000396cc、VectorShiftLeft、FUN_00024944，操作全局量 LAB_0003b3c8、LAB_0003ae72，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003ad74
 // 地址：0x3ad74
 // 组件：libsqlite3.so.0.8.6

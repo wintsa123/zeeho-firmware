@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 DAT_00059380 的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002f4dc、dbus_shutdown、FUN_000305a8，使用字符串 "dbus_shutdown() called but connections were s…"，并访问全局量 DAT_000598ac，根据条件分支处理。
 // 名称：FUN_00039c64
 // 地址：0x39c64
 // 组件：dbus-daemon

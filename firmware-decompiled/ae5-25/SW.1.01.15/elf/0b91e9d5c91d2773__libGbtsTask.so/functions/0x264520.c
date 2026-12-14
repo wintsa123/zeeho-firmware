@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_eq、dm_acl_find_physical_transport_by_flags 的调用。
+// 功能：实现 dm_acl_find_by_tbdaddr_acl_type：查询、读取或获取所需数据；调用 tbdaddr_eq、dm_acl_find_physical_transport_by_flags、__stack_chk_fail，操作全局量 LAB_0026455a，根据条件分支处理，包含循环遍历。
 // 名称：dm_acl_find_by_tbdaddr_acl_type
 // 地址：0x264520
 // 组件：libGbtsTask.so

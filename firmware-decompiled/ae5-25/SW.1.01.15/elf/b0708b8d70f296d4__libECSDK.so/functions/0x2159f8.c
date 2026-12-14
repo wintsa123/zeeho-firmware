@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_new_file、ERR_put_error 的调用。
+// 功能：实现 CONF_load：查询、读取或获取所需数据；调用 BIO_new_file、ERR_put_error、CONF_load_bio、BIO_free，使用字符串 "rb"，根据条件分支处理，返回处理结果。
 // 名称：CONF_load
 // 地址：0x2159f8
 // 组件：libECSDK.so

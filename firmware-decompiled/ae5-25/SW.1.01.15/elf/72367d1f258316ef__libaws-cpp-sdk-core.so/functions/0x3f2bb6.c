@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取 unique_ptr<aws_signable, std::function<void(aws_signable*)>> 的删除器：_M_deleter 返回 tuple 中 std::function 子对象引用。
 // 名称：_M_deleter
 // 地址：0x3f2bb6
 // 组件：libaws-cpp-sdk-core.so

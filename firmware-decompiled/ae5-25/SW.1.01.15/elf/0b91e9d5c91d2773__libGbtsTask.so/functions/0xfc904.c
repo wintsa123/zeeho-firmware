@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存、复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrPmemAlloc、memset、memcpy、CsrPmemFree、FUN_000fc454，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000fc904
 // 地址：0xfc904
 // 组件：libGbtsTask.so

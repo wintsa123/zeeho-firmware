@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：用户态程序执行线程：重置信号处理并设置 nice，切换内核凭据，解析可执行文件路径后调用 do_execve，失败时释放凭据并 do_exit。
 // 名称：call_usermodehelper_exec_async
 // 地址：0xc042a198
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::ios_base::unsetf：清除指定格式标志位并返回旧标志。
 // 名称：unsetf
 // 地址：0x3a4198
 // 组件：libaws-cpp-sdk-core.so

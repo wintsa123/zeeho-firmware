@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Xml::XmlDocument::XmlDocument、GetResult 的调用。
+// 功能：空 XML 响应构造：消费 HTTP Outcome 并生成带默认 XmlDocument 的 AmazonWebServiceResult<XmlDocument>。
 // 名称：FUN_0039dfaa
 // 地址：0x39dfaa
 // 组件：libaws-cpp-sdk-core.so

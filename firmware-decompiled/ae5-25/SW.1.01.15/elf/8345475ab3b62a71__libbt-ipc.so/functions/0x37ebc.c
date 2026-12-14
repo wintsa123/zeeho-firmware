@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、app_get_state 的调用。
+// 功能：取消 BLE GATT 发现：蓝牙未上电时置待停止标志并返回，否则发送 AT+SCAN 停止扫描命令。
 // 名称：BleGattMgr_CancelDiscovery
 // 地址：0x37ebc
 // 组件：libbt-ipc.so

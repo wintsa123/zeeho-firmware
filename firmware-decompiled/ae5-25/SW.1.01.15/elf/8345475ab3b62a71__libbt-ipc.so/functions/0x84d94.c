@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：设置 AEC 核心配置：保存 NLP 模式和延迟校正开关，启用延迟校正时初始化回声估计器状态及直方图。
 // 名称：WebRtcAec_SetConfigCore
 // 地址：0x84d94
 // 组件：libbt-ipc.so

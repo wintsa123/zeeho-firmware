@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_ratelimit、printk 的调用。
+// 功能：为 skb 设置部分校验和状态：写入 csum_start/csum_offset 并标记 CHECKSUM_PARTIAL，同时校验偏移是否落在头部线性区。
 // 名称：skb_partial_csum_set
 // 地址：0xc061d404
 // 组件：Linux

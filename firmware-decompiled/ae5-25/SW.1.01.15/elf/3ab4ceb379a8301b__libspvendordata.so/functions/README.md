@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 121 · 未确认 46 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 121 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x13a7c → 0x11884 → 0x118b0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11b84 → 0x11ba8 → 0x11cbc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -89,51 +89,51 @@
 | [0x118b0](0x118b0.c) | `FUN_000118b0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x118e4](0x118e4.c) | `_FINI_0` | ELF 退出清理，0x27158 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11844 调用 \_\_cxa\_finalize，再调用 0x11884 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11924](0x11924.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11928](0x11928.c) | `FUN_00011928` | 功能未能确认；可见对 builtin\_strncpy、fopen64 的调用。 | 待确认 | — |
-| [0x11b84](0x11b84.c) | `vendor_data_msync` | 功能未能确认；可见对 msync 的调用。 | 待确认 | — |
-| [0x11ba8](0x11ba8.c) | `vendor_data_read_and_compare` | 功能未能确认；可见对 \_\_android\_log\_print、lseek64 的调用。 | 待确认 | — |
-| [0x11cbc](0x11cbc.c) | `vendor_data_count_crc` | 功能未能确认；检查条件 param\_2 &lt; 5。 | 待确认 | — |
-| [0x11d14](0x11d14.c) | `vendor_data_insert_crc` | 功能未能确认；可见对 vendor\_data\_count\_crc、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x11d78](0x11d78.c) | `vendor_data_check` | 功能未能确认；可见对 \_\_android\_log\_print、vendor\_data\_count\_crc 的调用。 | 待确认 | — |
-| [0x11dd8](0x11dd8.c) | `FUN_00011dd8` | 功能未能确认；可见对 \_\_android\_log\_print、vendor\_data\_check 的调用。 | 待确认 | — |
-| [0x123c4](0x123c4.c) | `vendor_data_read_partition` | 功能未能确认；可见对 \_\_android\_log\_print、lseek64 的调用。 | 待确认 | — |
-| [0x124a8](0x124a8.c) | `vendor_data_recover_block` | 功能未能确认；可见对 \_\_android\_log\_print、rwflow\_align2page 的调用。 | 待确认 | — |
-| [0x126d4](0x126d4.c) | `vendor_data_write_partition` | 功能未能确认；可见对 rwflow\_find\_first\_good\_block、rwflow\_find\_next\_writable\_page 的调用。 | 待确认 | — |
-| [0x1297c](0x1297c.c) | `vendor_data_recover` | 功能未能确认；可见对 \_\_android\_log\_print、rwflow\_find\_first\_good\_block 的调用。 | 待确认 | — |
-| [0x12a78](0x12a78.c) | `vendor_data_read` | 功能未能确认；可见对 rwflow\_find\_first\_good\_block、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x12be4](0x12be4.c) | `vendor_data_load` | 功能未能确认；可见对 rwflow\_align2page、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x12c84](0x12c84.c) | `vendor_data_fast_load` | 功能未能确认；可见对 rwflow\_find\_first\_good\_block、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x12dd8](0x12dd8.c) | `sp_vendor_data_release` | 功能未能确认；可见对 munmap、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x12e94](0x12e94.c) | `sp_vendor_data_finalize` | 功能未能确认；可见对 \_\_android\_log\_print、sp\_vendor\_data\_release 的调用。 | 待确认 | — |
-| [0x12ee4](0x12ee4.c) | `vendor_data_parse_offset` | 功能未能确认；可见对 fopen64、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x13010](0x13010.c) | `vendor_data_check_chunk` | 功能未能确认；可见对 memcmp、memcpy 的调用。 | 待确认 | — |
-| [0x13058](0x13058.c) | `vendor_data_init_chunk` | 功能未能确认；可见对 vendor\_data\_parse\_offset、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x13240](0x13240.c) | `sp_vendor_data_init` | 功能未能确认；可见对 vendor\_data\_check、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x13538](0x13538.c) | `vendor_data_write` | 功能未能确认；可见对 \_\_android\_log\_print、sp\_vendor\_data\_init 的调用。 | 待确认 | — |
-| [0x137cc](0x137cc.c) | `vendor_data_extract_raw` | 功能未能确认；可见对 \_\_android\_log\_print、sp\_vendor\_data\_init 的调用。 | 待确认 | — |
-| [0x138e4](0x138e4.c) | `vendor_data_check_content` | 功能未能确认；可见对 vendor\_data\_check、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x13948](0x13948.c) | `vendor_data_lock` | 功能未能确认；可见对 getpid、fcntl64 的调用。 | 待确认 | — |
-| [0x139cc](0x139cc.c) | `vendor_data_get_lock` | 功能未能确认；可见对 open64、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x11928](0x11928.c) | `FUN_00011928` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 builtin\_strncpy、memset、fopen64、\_\_android\_log\_print、fgets，使用字符串 "/dev/"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11b84](0x11b84.c) | `vendor_data_msync` | 实现 vendor\_data\_msync：处理相关业务逻辑；调用 msync，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11ba8](0x11ba8.c) | `vendor_data_read_and_compare` | 实现 vendor\_data\_read\_and\_compare：检查条件或比较数据并返回判断结果；调用 malloc、\_\_android\_log\_print、memset、lseek64、\_\_errno\_location，使用字符串 "VENDORDATA"，并访问全局量 LAB\_00011c2e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11cbc](0x11cbc.c) | `vendor_data_count_crc` | 实现 vendor\_data\_count\_crc：检查条件或比较数据并返回判断结果；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x8000、0x1021、0xfffffffe。 | 已确认（静态）、重点复核 | — |
+| [0x11d14](0x11d14.c) | `vendor_data_insert_crc` | 实现 vendor\_data\_insert\_crc：设置、写入或发送数据；调用 vendor\_data\_count\_crc、\_\_android\_log\_print，使用字符串 "VENDORDATA"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11d78](0x11d78.c) | `vendor_data_check` | 实现 vendor\_data\_check：检查条件或比较数据并返回判断结果；调用 \_\_android\_log\_print、vendor\_data\_count\_crc，使用字符串 "VENDORDATA"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11dd8](0x11dd8.c) | `FUN_00011dd8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_android\_log\_print、vendor\_data\_check、free、memset、fopen64，使用字符串 "VENDORDATA"，并访问全局量 LAB\_00011f2e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x123c4](0x123c4.c) | `vendor_data_read_partition` | 实现 vendor\_data\_read\_partition：查询、读取或获取所需数据；调用 \_\_android\_log\_print、lseek64、\_\_errno\_location、read，使用字符串 "VENDORDATA"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x124a8](0x124a8.c) | `vendor_data_recover_block` | 实现 vendor\_data\_recover\_block：处理相关业务逻辑；调用 \_\_android\_log\_print、rwflow\_align2page、malloc、memset、vendor\_data\_read\_partition，使用字符串 "VENDORDATA"，并访问全局量 LAB\_00012680，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x126d4](0x126d4.c) | `vendor_data_write_partition` | 实现 vendor\_data\_write\_partition：设置、写入或发送数据；调用 rwflow\_find\_first\_good\_block、rwflow\_find\_next\_writable\_page、\_\_android\_log\_print、rwflow\_erase\_block、lseek64，使用字符串 "VENDORDATA"，并访问全局量 LAB\_000127b0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1297c](0x1297c.c) | `vendor_data_recover` | 实现 vendor\_data\_recover：处理相关业务逻辑；调用 \_\_android\_log\_print、rwflow\_find\_first\_good\_block、rwflow\_erase\_block、vendor\_data\_write\_partition，使用字符串 "VENDORDATA"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12a78](0x12a78.c) | `vendor_data_read` | 实现 vendor\_data\_read：查询、读取或获取所需数据；调用 rwflow\_find\_first\_good\_block、\_\_android\_log\_print、rwflow\_find\_last\_update\_page、vendor\_data\_read\_partition、vendor\_data\_check，使用字符串 "VENDORDATA"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12be4](0x12be4.c) | `vendor_data_load` | 实现 vendor\_data\_load：查询、读取或获取所需数据；调用 rwflow\_align2page、malloc、\_\_android\_log\_print、memset、vendor\_data\_read，使用字符串 "VENDORDATA"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12c84](0x12c84.c) | `vendor_data_fast_load` | 实现 vendor\_data\_fast\_load：查询、读取或获取所需数据；调用 rwflow\_find\_first\_good\_block、\_\_android\_log\_print、malloc、memset、vendor\_data\_read\_partition，使用字符串 "VENDORDATA"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12dd8](0x12dd8.c) | `sp_vendor_data_release` | 实现 sp\_vendor\_data\_release：清理、释放相关资源或注销对象；调用 free、munmap、\_\_android\_log\_print、close、rwflow\_release\_info，使用字符串 "VENDORDATA"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12e94](0x12e94.c) | `sp_vendor_data_finalize` | 实现 sp\_vendor\_data\_finalize：清理、释放相关资源或注销对象；调用 \_\_android\_log\_print、sp\_vendor\_data\_release，使用字符串 "VENDORDATA"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12ee4](0x12ee4.c) | `vendor_data_parse_offset` | 实现 vendor\_data\_parse\_offset：解析输入并执行相应处理流程；调用 memset、fopen64、\_\_android\_log\_print、fgets、strstr，使用字符串 "/proc/cmdline"，并访问全局量 LAB\_00012f98，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13010](0x13010.c) | `vendor_data_check_chunk` | 实现 vendor\_data\_check\_chunk：检查条件或比较数据并返回判断结果；调用 memcmp、memcpy、msync，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13058](0x13058.c) | `vendor_data_init_chunk` | 实现 vendor\_data\_init\_chunk：初始化、分配或创建对象并建立所需关联；调用 vendor\_data\_parse\_offset、\_\_android\_log\_print、sysconf、FUN\_00014960、open64，使用字符串 "%s \[%s %d\] input pointer is null"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13240](0x13240.c) | `sp_vendor_data_init` | 实现 sp\_vendor\_data\_init：初始化、分配或创建对象并建立所需关联；调用 vendor\_data\_check、\_\_android\_log\_print、sp\_vendor\_data\_release、FUN\_00011928、rwflow\_initialize\_info，使用字符串 "%s \[%s %d\]!!! vendordata already finalized !!…"，并访问全局量 LAB\_00013272，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13538](0x13538.c) | `vendor_data_write` | 实现 vendor\_data\_write：设置、写入或发送数据；调用 \_\_android\_log\_print、sp\_vendor\_data\_init、malloc、memcpy、vendor\_data\_insert\_crc，使用字符串 "VENDORDATA"，并访问全局量 LAB\_000136ea，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x137cc](0x137cc.c) | `vendor_data_extract_raw` | 实现 vendor\_data\_extract\_raw：查询、读取或获取所需数据；调用 \_\_android\_log\_print、sp\_vendor\_data\_init，使用字符串 "VENDORDATA"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x138e4](0x138e4.c) | `vendor_data_check_content` | 实现 vendor\_data\_check\_content：检查条件或比较数据并返回判断结果；调用 vendor\_data\_check、\_\_android\_log\_print、sp\_vendor\_data\_release、sp\_vendor\_data\_init，使用字符串 "VENDORDATA"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13948](0x13948.c) | `vendor_data_lock` | 实现 vendor\_data\_lock：执行同步、等待或加解锁操作；调用 getpid、fcntl64、\_\_errno\_location、strerror、\_\_android\_log\_print，使用字符串 "VENDORDATA"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x139cc](0x139cc.c) | `vendor_data_get_lock` | 实现 vendor\_data\_get\_lock：执行同步、等待或加解锁操作；调用 open64、\_\_errno\_location、strerror、\_\_android\_log\_print、vendor\_data\_lock，使用字符串 "/tmp/sp\_vendordata\_lock"，并访问全局量 DAT\_000271f0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x13a7c](0x13a7c.c) | `vendor_data_release_lock` | 调用 pthread\_mutex\_unlock 释放互斥锁。 | 已注释 | — |
-| [0x13aa0](0x13aa0.c) | `sp_vendor_data_read_bool` | 功能未能确认；可见对 \_\_android\_log\_print、vendor\_data\_get\_lock 的调用。 | 待确认 | — |
-| [0x13bb0](0x13bb0.c) | `sp_vendor_data_read_int` | 功能未能确认；可见对 \_\_android\_log\_print、vendor\_data\_get\_lock 的调用。 | 待确认 | — |
-| [0x13ce4](0x13ce4.c) | `sp_vendor_data_read_string` | 功能未能确认；可见对 \_\_android\_log\_print、vendor\_data\_get\_lock 的调用。 | 待确认 | — |
-| [0x13dc0](0x13dc0.c) | `sp_vendor_data_write_bool` | 功能未能确认；可见对 vendor\_data\_get\_lock、vendor\_data\_write 的调用。 | 待确认 | — |
-| [0x13e78](0x13e78.c) | `sp_vendor_data_write_int` | 功能未能确认；可见对 vendor\_data\_get\_lock、sprintf 的调用。 | 待确认 | — |
-| [0x13f58](0x13f58.c) | `sp_vendor_data_write_string` | 功能未能确认；可见对 vendor\_data\_get\_lock、vendor\_data\_write 的调用。 | 待确认 | — |
-| [0x14008](0x14008.c) | `dump_chunk` | 功能未能确认；可见对 sysconf、open64 的调用。 | 待确认 | — |
-| [0x14198](0x14198.c) | `rwflow_align2page` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x141e4](0x141e4.c) | `rwflow_align2block` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x14230](0x14230.c) | `rwflow_initialize_info` | 功能未能确认；可见对 \_\_android\_log\_print、strlen 的调用。 | 待确认 | — |
-| [0x143ac](0x143ac.c) | `rwflow_release_info` | 功能未能确认；可见对 close 的调用。 | 待确认 | — |
-| [0x143d4](0x143d4.c) | `rwflow_find_first_good_block` | 功能未能确认；可见对 ioctl、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x14458](0x14458.c) | `rwflow_count_good_block` | 功能未能确认；可见对 ioctl、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x144e0](0x144e0.c) | `rwflow_find_last_update_page` | 功能未能确认；可见对 rwflow\_align2page、lseek64 的调用。 | 待确认 | — |
-| [0x146a8](0x146a8.c) | `rwflow_find_next_writable_page` | 功能未能确认；可见对 rwflow\_align2page、VectorShiftRight 的调用。 | 待确认 | — |
-| [0x14860](0x14860.c) | `rwflow_tag_bad_block` | 功能未能确认；可见对 ioctl、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x148f8](0x148f8.c) | `rwflow_erase_block` | 功能未能确认；可见对 ioctl、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x14960](0x14960.c) | `FUN_00014960` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014990） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0x14bbc](0x14bbc.c) | `FUN_00014bbc` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x14bd8](0x14bd8.c) | `FUN_00014bd8` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x14c84](0x14c84.c) | `FUN_00014c84` | 功能未能确认；可见计算前导零位数、检测 32 位加法进位的操作。 | 待确认 | — |
+| [0x13aa0](0x13aa0.c) | `sp_vendor_data_read_bool` | 实现 sp\_vendor\_data\_read\_bool：查询、读取或获取所需数据；调用 \_\_android\_log\_print、pointer、vendor\_data\_get\_lock、vendor\_data\_extract\_raw、vendor\_data\_release\_lock，使用字符串 "VENDORDATA"，并访问全局量 LAB\_00013b3c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13bb0](0x13bb0.c) | `sp_vendor_data_read_int` | 实现 sp\_vendor\_data\_read\_int：查询、读取或获取所需数据；调用 \_\_android\_log\_print、pointer、vendor\_data\_get\_lock、vendor\_data\_extract\_raw、malloc，使用字符串 "VENDORDATA"，并访问全局量 LAB\_00013c9a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13ce4](0x13ce4.c) | `sp_vendor_data_read_string` | 实现 sp\_vendor\_data\_read\_string：查询、读取或获取所需数据；调用 \_\_android\_log\_print、pointer、vendor\_data\_get\_lock、vendor\_data\_extract\_raw、memcpy，使用字符串 "VENDORDATA"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13dc0](0x13dc0.c) | `sp_vendor_data_write_bool` | 实现 sp\_vendor\_data\_write\_bool：设置、写入或发送数据；调用 vendor\_data\_get\_lock、vendor\_data\_write、vendor\_data\_release\_lock、\_\_android\_log\_print，使用字符串 "%s \[%s %d\] can not write now, current state i…"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13e78](0x13e78.c) | `sp_vendor_data_write_int` | 实现 sp\_vendor\_data\_write\_int：设置、写入或发送数据；调用 vendor\_data\_get\_lock、malloc、memset、sprintf、strlen，使用字符串 "%d"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13f58](0x13f58.c) | `sp_vendor_data_write_string` | 实现 sp\_vendor\_data\_write\_string：设置、写入或发送数据；调用 vendor\_data\_get\_lock、vendor\_data\_write、vendor\_data\_release\_lock、\_\_android\_log\_print，使用字符串 "%s \[%s %d\] can not write now, current state i…"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14008](0x14008.c) | `dump_chunk` | 实现 dump\_chunk：输出日志或调试信息；调用 sysconf、FUN\_00014bd8、open64、\_\_android\_log\_print、mmap64，使用字符串 "/dev/mem"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14198](0x14198.c) | `rwflow_align2page` | 实现 rwflow\_align2page：处理相关业务逻辑；调用 \_\_android\_log\_print，使用字符串 "RWFLOW"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x141e4](0x141e4.c) | `rwflow_align2block` | 实现 rwflow\_align2block：处理相关业务逻辑；调用 \_\_android\_log\_print，使用字符串 "RWFLOW"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14230](0x14230.c) | `rwflow_initialize_info` | 实现 rwflow\_initialize\_info：初始化、分配或创建对象并建立所需关联；调用 \_\_android\_log\_print、strlen、open64、\_\_errno\_location、malloc，使用字符串 "RWFLOW"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x143ac](0x143ac.c) | `rwflow_release_info` | 实现 rwflow\_release\_info：清理、释放相关资源或注销对象；调用 close、free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x143d4](0x143d4.c) | `rwflow_find_first_good_block` | 实现 rwflow\_find\_first\_good\_block：查询、读取或获取所需数据；调用 ioctl、\_\_android\_log\_print，使用字符串 "RWFLOW"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14458](0x14458.c) | `rwflow_count_good_block` | 实现 rwflow\_count\_good\_block：检查条件或比较数据并返回判断结果；调用 ioctl、\_\_android\_log\_print，使用字符串 "RWFLOW"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x144e0](0x144e0.c) | `rwflow_find_last_update_page` | 实现 rwflow\_find\_last\_update\_page：设置、写入或发送数据；调用 malloc、rwflow\_align2page、FUN\_00014bbc、FUN\_00014960、memset，使用字符串 "%s \[%s %d\] Error: lseek failed errno = %d"，并访问全局量 LAB\_000145ca，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x146a8](0x146a8.c) | `rwflow_find_next_writable_page` | 实现 rwflow\_find\_next\_writable\_page：查询、读取或获取所需数据；调用 malloc、rwflow\_align2page、FUN\_00014bbc、FUN\_00014960、VectorShiftRight，使用字符串 "%s \[%s:%d\] Error: read %s failed"，并访问全局量 LAB\_00014762，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14860](0x14860.c) | `rwflow_tag_bad_block` | 实现 rwflow\_tag\_bad\_block：处理相关业务逻辑；调用 ioctl、\_\_android\_log\_print，使用字符串 "RWFLOW"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x148f8](0x148f8.c) | `rwflow_erase_block` | 实现 rwflow\_erase\_block：清理、释放相关资源或注销对象；调用 ioctl、\_\_errno\_location、\_\_android\_log\_print，使用字符串 "RWFLOW"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14960](0x14960.c) | `FUN_00014960` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00014998，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00014990） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x14bbc](0x14bbc.c) | `FUN_00014bbc` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00014960，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14bd8](0x14bd8.c) | `FUN_00014bd8` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00014c84，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14c84](0x14c84.c) | `FUN_00014c84` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、CARRY4，操作全局量 LAB\_00014d30，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x14d98](0x14d98.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

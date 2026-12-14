@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_005494e8、FUN_005495d0。
+// 功能：将当前 TLV 解析为无符号整数输出；入参 param_1、param_2，主要调用 FUN_005494e8、FUN_005495d0、FUN_00547e18，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_der_decoder_tlv_unsigned_integer
 // 地址：0x549668
 // 组件：libaws-cpp-sdk-core.so

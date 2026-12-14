@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_size、EVP_MD_CTX_init 的调用。
+// 功能：实现 DH_KDF_X9_42：处理相关业务逻辑；调用 EVP_MD_size、EVP_MD_CTX_init、CMS_SharedInfo_encode、ASN1_get_object、CRYPTO_memcmp，操作全局量 DAT_00362d80、LAB_0020bd76，根据条件分支处理，包含循环遍历。
 // 名称：DH_KDF_X9_42
 // 地址：0x20bcc0
 // 组件：libECSDK.so

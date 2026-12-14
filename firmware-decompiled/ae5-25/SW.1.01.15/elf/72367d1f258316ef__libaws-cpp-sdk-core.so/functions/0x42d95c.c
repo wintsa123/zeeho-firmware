@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x134 处的操作。
+// 功能：导出 H1 连接窗口统计并复位部分计数：把连接 offset 0x110..0x134 的多项收发计数写入 8 字段输出结构，读取下游通道槽的读窗口大小和存在标志，并把 offset 0x134 清零
 // 名称：aws_h1_connection_window_stats
 // 地址：0x42d95c
 // 组件：libaws-cpp-sdk-core.so

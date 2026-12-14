@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、getpid 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00038ff8、FUN_0003de48、FUN_00039a74、strdup、getpid，使用字符串 "loop/backing_file"，并访问全局量 DAT_00058af4，根据条件分支处理。
 // 名称：FUN_00039ba0
 // 地址：0x39ba0
 // 组件：libmount.so.1.1.0

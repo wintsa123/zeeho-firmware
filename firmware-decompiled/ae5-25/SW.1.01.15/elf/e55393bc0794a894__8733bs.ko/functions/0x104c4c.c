@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_efuse_logical_map_read 的调用。
+// 功能：实现 halrf_tssi_get_efuse_8733b：查询、读取或获取所需数据；调用 printk、odm_efuse_logical_map_read，使用字符串 "%s%sRTW: [RF] [RF][TSSI]===>%s "，根据条件分支处理，包含循环遍历。
 // 名称：halrf_tssi_get_efuse_8733b
 // 地址：0x104c4c
 // 组件：8733bs.ko

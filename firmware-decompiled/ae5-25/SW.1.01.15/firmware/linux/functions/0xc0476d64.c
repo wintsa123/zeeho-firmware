@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、warn_slowpath_null 的调用。
+// 功能：按大小选择 kmalloc slab 缓存：小对象查 kmalloc_caches 表，超大对象告警。
 // 名称：kmalloc_slab
 // 地址：0xc0476d64
 // 组件：Linux

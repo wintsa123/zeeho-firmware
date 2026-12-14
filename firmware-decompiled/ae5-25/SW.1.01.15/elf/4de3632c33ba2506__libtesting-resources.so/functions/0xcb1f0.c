@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_destroy_node、_M_put_node 的调用。
+// 功能：销毁并归还 map<string,unsigned int> 红黑树结点，先析构结点值再释放存储。
 // 名称：_M_drop_node
 // 地址：0xcb1f0
 // 组件：libtesting-resources.so

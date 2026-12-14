@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 eof、empty 的调用。
+// 功能：uflow：调用 underflow 取下一字节后推进 get 指针，EOF 时直接返回。
 // 名称：uflow
 // 地址：0x39164e
 // 组件：libaws-cpp-sdk-core.so

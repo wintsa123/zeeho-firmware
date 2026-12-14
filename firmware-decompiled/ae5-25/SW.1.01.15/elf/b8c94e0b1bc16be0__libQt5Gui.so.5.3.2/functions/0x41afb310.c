@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hasAlphaChannel、QBitmap::QBitmap 的调用。
+// 功能：实现 mask：处理相关业务逻辑；调用 QPixmap::mask、hasAlphaChannel、QBitmap::QBitmap、toImage、QImage::depth，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mask
 // 地址：0x41afb310
 // 组件：libQt5Gui.so.5.3.2

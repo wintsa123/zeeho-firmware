@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、mutex_lock 的调用。
+// 功能：解除帧缓冲与虚拟控制台的绑定：校验 minor 与 registered_fb[minor]，在 console_lock 与 fb_info->lock（+0xc）保护下，fbops 为空返回 -ENODEV；否则调用 fb_notifier_call_chain(0xe, &fb_info)（FB_EVENT_FB_UNBIND）广播解绑事件并返回通知链结果。
 // 名称：unbind_console
 // 地址：0xc054a308
 // 组件：Linux

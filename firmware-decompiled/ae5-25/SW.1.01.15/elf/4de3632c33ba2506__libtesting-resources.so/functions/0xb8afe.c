@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b8bdc。
+// 功能：在字符串向量区间中查找指定字符串并返回是否找到。
 // 名称：FUN_000b8afe
 // 地址：0xb8afe
 // 组件：libtesting-resources.so

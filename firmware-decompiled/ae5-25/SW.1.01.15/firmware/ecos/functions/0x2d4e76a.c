@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0xd4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d4e55e、FUN_ram_02db3870、FUN_ram_02db399c、FUN_ram_02db3744，使用字符串 "[PGC] Start Playback. PG[%d] Cell[%d]. "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d4e76a
 // 地址：0x2d4e76a
 // 组件：eCos

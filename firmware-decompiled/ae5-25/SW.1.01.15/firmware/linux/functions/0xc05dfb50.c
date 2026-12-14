@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_interface_id、printk 的调用。
+// 功能：HID 功能绑定：usb_interface_id 申请接口号并写入 hidg 接口描述符，usb_ep_autoconfig_ss 自动配置 IN 端点并挂到 gadget 私有数据；usb_copy_descriptors 复制端点描述符（高速与全速两套），失败时 kfree 已分配描述符并返回错误码。
 // 名称：hidg_bind
 // 地址：0xc05dfb50
 // 组件：Linux

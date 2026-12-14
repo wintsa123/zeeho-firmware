@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CipherUpdate、EVP_CipherInit_ex 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_CipherUpdate、FUN_00130938、memset、FUN_0013061c、EVP_CipherInit_ex，操作全局量 DAT_001dc0cc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00130d2c
 // 地址：0x130d2c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpCtUtilMsgGetTLabel、CsrBtAvrcpUtilDataCheckVendor 的调用。
+// 功能：实现 CsrBtAvrcpCtRxControlHandler：处理相关业务逻辑；调用 CsrBtAvrcpCtUtilMsgGetTLabel、FUN_0016fe98、CsrBtAvrcpUtilDataCheckVendor、CsrPmemAlloc、CsrSchedMessagePut，操作全局量 LAB_001715c8、LAB_000e9710，按多分支选择处理路径，包含循环遍历。
 // 名称：CsrBtAvrcpCtRxControlHandler
 // 地址：0x171518
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：进度条界面 Ui_VerProcessBar::setupUi：设置对象名、窗口大小 400x300 与标题，并调用 connectSlotsByName 连接槽。
 // 名称：setupUi
 // 地址：0x14ba2c
 // 组件：libdashclustoractivity.so

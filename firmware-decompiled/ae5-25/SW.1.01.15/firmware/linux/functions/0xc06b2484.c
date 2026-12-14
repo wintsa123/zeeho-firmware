@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mld_send_report、HintPreloadData 的调用。
+// 功能：MLD一般查询定时器到期：取idev引用后调用mld_send_report上报全部组，末尾递减引用并在归零时释放。
 // 名称：mld_gq_timer_expire
 // 地址：0xc06b2484
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::firstNode、QHashData::nextNode 的调用。
+// 功能：实现 restorablesToPropertyList：处理相关业务逻辑；调用 QStateMachinePrivate::restorablesToPropertyList、QHashData::firstNode、QHashData::nextNode、FUN_414d7c6a、FUN_415c5f26，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：restorablesToPropertyList
 // 地址：0x415c2a7c
 // 组件：libQt5Core.so.5.3.2

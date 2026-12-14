@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getrlimit64、aws_fatal_assert 的调用。
+// 功能：获取文件描述符硬限制：调用 getrlimit64(RLIMIT_NOFILE) 读取上限，失败触发致命断言，返回 rlim_max 值。
 // 名称：aws_get_hard_limit_io_handles
 // 地址：0x56bc1c
 // 组件：libaws-cpp-sdk-core.so

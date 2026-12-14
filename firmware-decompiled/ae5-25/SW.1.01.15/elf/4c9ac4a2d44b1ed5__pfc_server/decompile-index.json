@@ -9,7 +9,7 @@
     "external": 28,
     "entries": 66,
     "functions": 38,
-    "unconfirmed": 2,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -280,9 +280,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d90.c",
-      "sha256": "2afd05fa7abe53c133f92fbde428359c6e4cbaf0a78bbcf7e25c41bd74b0b936",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e2e32bf4e2423285e57055528f5e53264eee10b1f49d92e91c9f33b1c3722a8e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_CMA_Initialize、IPC_RegFunc、pthread_create、__android_log_print、perror；使用字符串 \"PfcDispServer\"；并访问全局量 LAB_0001114c_1"
     },
     {
       "address": "0x1108c",
@@ -376,9 +377,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x111a4.c",
-      "sha256": "d946ba507c74cff2689095ede2bc55f3f6a66c211728671fa44ce6485f21029a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "68d06b3fd35018253a956d965bcc7590727a2f0ddeeba8ae77eaa0f0e4bfb452",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x111e8",

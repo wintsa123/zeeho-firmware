@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：用 C 字符串构造 std::__cxx11::string（SSO 布局），param_2 为空时按长度 -1 处理。
 // 名称：FUN_000314d8
 // 地址：0x314d8
 // 组件：libvehiclesignalmodule.so

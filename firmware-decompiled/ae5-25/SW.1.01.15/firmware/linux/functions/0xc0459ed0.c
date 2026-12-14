@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：挂载 cgroup 文件系统：检查 cgroup namespace 权限，解析挂载选项并查找/复用 cgroup_root，必要时初始化并 setup 根，最后 kernfs_mount_ns 挂载，失败时回滚释放资源。
 // 名称：cgroup_mount
 // 地址：0xc0459ed0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neigh_rand_reach_time_part_0、__alloc_percpu 的调用。
+// 功能：初始化邻居表：清零统计、注册 proc 项、初始化哈希表、创建 neighbour slab 缓存并启动周期 GC 延迟工作，失败时打印错误并 panic。
 // 名称：neigh_table_init
 // 地址：0xc062fb98
 // 组件：Linux

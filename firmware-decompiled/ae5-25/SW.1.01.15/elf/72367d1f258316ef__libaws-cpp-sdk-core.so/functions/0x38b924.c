@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、Utils::DateTime::Now 的调用。
+// 功能：用当前 UTC 时间（含毫秒）与随机 UUID 拼出唯一临时文件路径并返回，同时写日志。
 // 名称：CreateTempFilePath[abi:cxx11]
 // 地址：0x38b924
 // 组件：libaws-cpp-sdk-core.so

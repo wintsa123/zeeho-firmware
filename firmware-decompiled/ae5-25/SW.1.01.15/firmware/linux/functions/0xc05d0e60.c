@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtou16 的调用。
+// 功能：configfs 写设备描述符 bcdDevice：解析 u16 并按 BCD 位校验，合法后写入 gadget 描述符偏移 0x285。
 // 名称：gadget_dev_desc_bcdDevice_store
 // 地址：0xc05d0e60
 // 组件：Linux

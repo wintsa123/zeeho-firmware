@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __inet_hash、__local_bh_enable_ip 的调用。
+// 功能：将套接字加入监听哈希的外层入口：禁用 BH 后调用 __inet_hash，返回其结果。
 // 名称：inet_hash
 // 地址：0xc0659f64
 // 组件：Linux

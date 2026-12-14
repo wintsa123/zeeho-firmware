@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、rtw_cfg80211_get_is_mgmt_tx 的调用。
+// 功能：实现 rtw_mi_status_by_ifbmp：处理相关业务逻辑；调用 _rtw_memset、rtw_cfg80211_get_is_mgmt_tx、rtw_cfg80211_get_is_roch，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_mi_status_by_ifbmp
 // 地址：0x3c57c
 // 组件：8821cs.ko

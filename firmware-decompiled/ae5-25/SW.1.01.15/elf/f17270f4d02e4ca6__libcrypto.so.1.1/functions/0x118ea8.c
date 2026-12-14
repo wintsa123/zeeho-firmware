@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4 的调用。
+// 功能：实现 CRYPTO_ccm128_encrypt_ccm64：转换、编码或序列化数据；调用 CARRY4、memset，操作全局量 LAB_001190e6、LAB_00119134，根据条件分支处理，读写参数对象字段。
 // 名称：CRYPTO_ccm128_encrypt_ccm64
 // 地址：0x118ea8
 // 组件：libcrypto.so.1.1

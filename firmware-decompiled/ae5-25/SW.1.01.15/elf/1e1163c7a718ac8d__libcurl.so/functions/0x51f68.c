@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_getenv、fopen64 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 curl_getenv、fopen64、setvbuf、fclose，使用字符串 "SSLKEYLOGFILE"，并访问全局量 DAT_00076f7c，根据条件分支处理。
 // 名称：FUN_00051f68
 // 地址：0x51f68
 // 组件：libcurl.so

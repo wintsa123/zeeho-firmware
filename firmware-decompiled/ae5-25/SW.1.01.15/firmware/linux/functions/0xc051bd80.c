@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ll_front_merge_fn、blk_rq_set_mixed_merge 的调用。
+// 功能：尝试把 bio 合并到请求头部：检查前向合并限制，成功后把 bio 接在请求首部、更新起始扇区与长度、标记混合合并并记录请求。
 // 名称：bio_attempt_front_merge
 // 地址：0xc051bd80
 // 组件：Linux

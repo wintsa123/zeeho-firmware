@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtdev_empty、mtdev_fetch_event 的调用。
+// 功能：实现 mtdev_get：查询、读取或获取所需数据；调用 mtdev_empty、mtdev_fetch_event、mtdev_put_event、mtdev_get_event，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mtdev_get
 // 地址：0x11c90
 // 组件：libmtdev.so

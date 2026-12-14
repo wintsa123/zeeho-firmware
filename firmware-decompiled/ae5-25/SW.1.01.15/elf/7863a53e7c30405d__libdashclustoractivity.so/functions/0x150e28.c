@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QList 的调用。
+// 功能：蓝牙电话页状态图标样式：设置连接/未连接多种状态图标（connection_sel/nor、disconnection.png）并调用 SetFirstBaseStyle。
 // 名称：SetTitleStateStyle
 // 地址：0x150e28
 // 组件：libdashclustoractivity.so

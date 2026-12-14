@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、ConfigWord::getUnlockStatus 的调用。
+// 功能：BaseTheme::getUnlockNotify：获取解锁检测对象；调用 ConfigWord::GetInstance() 取配置单例并调用 ConfigWord::getUnlockStatus(this)。
 // 名称：getUnlockNotify
 // 地址：0xedca2
 // 组件：libdashclustoractivity.so

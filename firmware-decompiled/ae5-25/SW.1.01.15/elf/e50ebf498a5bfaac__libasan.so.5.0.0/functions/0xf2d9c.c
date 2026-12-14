@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_backtrace_alloc、__asan_internal_memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000f2190、FUN_000f1efc、__asan_backtrace_alloc、__asan_internal_memset、FUN_000f2424，使用字符串 "invalid file number in DW_AT_call_file attrib…"，并访问全局量 LAB_000f3198，按多分支选择处理路径。
 // 名称：FUN_000f2d9c
 // 地址：0xf2d9c
 // 组件：libasan.so.5.0.0

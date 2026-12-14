@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_attr_remove、CsrPmemAlloc 的调用。
+// 功能：实现 att_remove_req：清理、释放相关资源或注销对象；调用 block、att_attr_remove、__stack_chk_fail、CsrPmemAlloc、CsrSchedMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：att_remove_req
 // 地址：0x27b7d0
 // 组件：libGbtsTask.so

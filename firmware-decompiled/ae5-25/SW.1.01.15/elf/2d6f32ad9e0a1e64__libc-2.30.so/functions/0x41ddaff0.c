@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 timegm：处理相关业务逻辑；调用 FUN_41dd8d20、coprocessor_movefromRt，操作全局量 DAT_41dd8a31、DAT_41e63114，根据条件分支处理，返回处理结果。
 // 名称：timegm
 // 地址：0x41ddaff0
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 bus 的 kobject 容器：kfree 所属分配块并把 bus_private 的 subsystem 指针清空。
 // 名称：bus_release
 // 地址：0xc0584b88
 // 组件：Linux

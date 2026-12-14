@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_connection_send_with_reply_and_block、dbus_message_unref 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dbus_connection_send_with_reply_and_block、dbus_message_unref、dbus_message_set_no_reply、FUN_4202c04c、FUN_42029b3c，使用字符串 "dbus_connection_send"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：FUN_42017e38
 // 地址：0x42017e38
 // 组件：libdbus-1.so.3.8.12

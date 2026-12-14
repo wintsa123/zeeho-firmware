@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffdd 写入 param_2 偏移 0x30 处的操作。
+// 功能：keyring 环检测迭代器：遍历 keyring 中的 key，若遇到等于搜索上下文中待检测 keyring 的项，则把上下文错误码写为 -EDEADLK 并返回真终止搜索。
 // 名称：keyring_detect_cycle_iterator
 // 地址：0xc05002e0
 // 组件：Linux

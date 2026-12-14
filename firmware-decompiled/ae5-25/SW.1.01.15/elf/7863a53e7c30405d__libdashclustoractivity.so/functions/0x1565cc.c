@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：刷新 Wi-Fi 设备列表：按保存网络与模型行比对，移除失效项、添加新设备、插入“删除设备”项并选中第 0 行。
 // 名称：UpdateDeviceList
 // 地址：0x1565cc
 // 组件：libdashclustoractivity.so

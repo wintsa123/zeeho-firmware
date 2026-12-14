@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeleteBucketRequest::DeleteBucketRequest、DeleteBucketRequest 的调用。
+// 功能：实现 DeleteBucket：清理、释放相关资源或注销对象；调用 AlibabaCloud::OSS::OssClient::DeleteBucket、FUN_0017cf3a、DeleteBucketRequest::DeleteBucketRequest、FUN_00189e4e、DeleteBucketRequest::~DeleteBucketRequest，返回处理结果。
 // 名称：DeleteBucket
 // 地址：0x16f9fc
 // 组件：libalibabacloud-oss-cpp-sdk.so

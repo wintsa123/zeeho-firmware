@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
+// 功能：实现 X509V3_get_d2i：查询、读取或获取所需数据；调用 sk_num、sk_value、OBJ_obj2nid、X509_EXTENSION_get_critical、X509V3_EXT_get，操作全局量 LAB_001e971a、LAB_001e96ca，根据条件分支处理，包含循环遍历。
 // 名称：X509V3_get_d2i
 // 地址：0x1e968c
 // 组件：libECSDK.so

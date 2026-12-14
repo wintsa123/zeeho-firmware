@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：实现 heartLoop：处理相关业务逻辑；调用 CarbitECSDK::CtrlService::heartLoop、ecLog、pthread_mutex_lock、std::__throw_system_error、DataMemoryBarrier，使用字符串 "DEBUG"，并访问全局量 LAB_000fa19c，根据条件分支处理。
 // 名称：heartLoop
 // 地址：0xfa14c
 // 组件：libECSDK.so

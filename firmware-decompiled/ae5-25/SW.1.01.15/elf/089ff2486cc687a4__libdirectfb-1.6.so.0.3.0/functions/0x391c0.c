@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 Flush：复制、移动或整理数据；调用 DirectFB::IGraphicsState_Requestor::Flush、fusion_call_execute3、direct_messages_derror、CoreGraphicsState_Call，使用字符串 "%s: CoreGraphicsState_Call( CoreGraphicsState…"，根据条件分支处理，返回处理结果。
 // 名称：Flush
 // 地址：0x391c0
 // 组件：libdirectfb-1.6.so.0.3.0

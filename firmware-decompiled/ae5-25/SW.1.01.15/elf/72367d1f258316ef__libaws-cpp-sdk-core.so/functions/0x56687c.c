@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_is_valid、aws_fatal_assert 的调用。
+// 功能：在哈希表中按键查找元素：校验表有效并确保元素输出参数非空，计算键哈希后定位槽位，命中时把槽地址写入输出参数，未命中写空，最后再次校验并返回0。
 // 名称：aws_hash_table_find
 // 地址：0x56687c
 // 组件：libaws-cpp-sdk-core.so

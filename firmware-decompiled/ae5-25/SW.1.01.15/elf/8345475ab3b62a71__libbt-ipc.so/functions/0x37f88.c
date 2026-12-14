@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_addr_to_str、bw_debug 的调用。
+// 功能：断开 BLE GATT 连接：记录地址与服务参数后发送 AT+LEDISC 并返回失败标志。
 // 名称：BleGattMgr_Disconnect
 // 地址：0x37f88
 // 组件：libbt-ipc.so

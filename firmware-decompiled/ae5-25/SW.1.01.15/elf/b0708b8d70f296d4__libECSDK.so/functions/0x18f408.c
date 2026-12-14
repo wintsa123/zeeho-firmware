@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、TokenPos::ParseNode 的调用。
+// 功能：实现 x_ParseElem：解析输入并执行相应处理流程；调用 ECSDK_MARKUP::CMarkup::x_ParseElem、operator_new__、memset、TokenPos::ParseNode、x_GetFreePos，使用字符串 "unended_start_tag"，并访问全局量 LAB_0018f4ee，根据条件分支处理。
 // 名称：x_ParseElem
 // 地址：0x18f408
 // 组件：libECSDK.so

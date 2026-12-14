@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 NVM_Write_Section：设置、写入或发送数据；调用 spplfctrl::SPPlatformControlImpl::NVM_Write_Section、__android_log_print，使用字符串 "SPPlatformControl"，根据条件分支处理，读写参数对象字段。
 // 名称：NVM_Write_Section
 // 地址：0x15aa8
 // 组件：libsppfc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str 的调用。
+// 功能：实现 resolveReference：解析输入并执行相应处理流程；调用 Json::Value::resolveReference、std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str、throwLogicError、operator_delete，使用字符串 "in Json::Value::resolveReference(): requires …"，并访问全局量 LAB_0017be12，根据条件分支处理。
 // 名称：resolveReference
 // 地址：0x17bdb4
 // 组件：libECSDK.so

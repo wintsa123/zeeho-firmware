@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl 的调用。
+// 功能：实现 chunkmem_mmap：处理相关业务逻辑；调用 printf、ioctl、mem，使用字符串 "invalid fd:%d. "，根据条件分支处理，返回处理结果。
 // 名称：chunkmem_mmap
 // 地址：0x17c6c
 // 组件：libxosal.so

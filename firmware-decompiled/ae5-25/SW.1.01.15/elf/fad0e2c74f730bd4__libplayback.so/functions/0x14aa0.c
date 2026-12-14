@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XOSAL::RemoteCall::allocParameter、Parameter::writeInt 的调用。
+// 功能：实现 duration：处理相关业务逻辑；调用 playback::ClientPlayer::duration、XOSAL::RemoteCall::allocParameter、Parameter::writeInt、XOSAL::RemoteCall::trigger、Parameter::readLongLong，根据条件分支处理，返回处理结果。
 // 名称：duration
 // 地址：0x14aa0
 // 组件：libplayback.so

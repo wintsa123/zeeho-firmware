@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、find 的调用。
+// 功能：实现 threadSafeKeyHas：检查条件或比较数据并返回判断结果；调用 Aws::S3::DefaultAsyncS3ExpressIdentityProvider::threadSafeKeyHas、lock_guard、find、end，返回处理结果。
 // 名称：threadSafeKeyHas
 // 地址：0x1ca4b2
 // 组件：libaws-cpp-sdk-s3.so

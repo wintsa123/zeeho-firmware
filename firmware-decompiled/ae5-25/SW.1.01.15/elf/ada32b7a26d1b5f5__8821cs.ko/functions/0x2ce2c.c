@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_chplan_cmd、printk 的调用。
+// 功能：实现 dump_cur_country：输出日志或调试信息；调用 rtw_get_chplan_cmd、printk、seq_printf、dbg_rtw_vmfree，使用字符串 "%s%sRTW: %c%c "，根据条件分支处理，读写参数对象字段。
 // 名称：dump_cur_country
 // 地址：0x2ce2c
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的申请路径（devm_gpio_request），调用 devres_alloc_node、gpio_request、devres_free。
+// 功能：设备资源管理版 GPIO 申请：分配 devres 记录（失败返回 -ENOMEM），调用 gpio_request 以给定标签申请编号 GPIO，失败时释放记录并返回错误码，成功保存 GPIO 编号并 devres_add，返回 0。
 // 名称：devm_gpio_request
 // 地址：0xc054598c
 // 组件：Linux

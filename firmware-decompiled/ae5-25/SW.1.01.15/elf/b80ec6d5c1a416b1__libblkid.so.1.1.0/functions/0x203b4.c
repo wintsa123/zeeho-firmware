@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_partlist_numof_partitions、blkid_partlist_get_partition 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 blkid_partlist_numof_partitions、blkid_partlist_get_partition、blkid_partition_get_start，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_000203b4
 // 地址：0x203b4
 // 组件：libblkid.so.1.1.0

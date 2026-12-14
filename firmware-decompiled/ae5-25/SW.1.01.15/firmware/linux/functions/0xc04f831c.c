@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 checkpoint 对象头结构的 8 个 32 位字段做字节序交换（32 字节结构）。
 // 名称：yaffs2_do_endian_checkpt_obj.part.0
 // 地址：0xc04f831c
 // 组件：Linux

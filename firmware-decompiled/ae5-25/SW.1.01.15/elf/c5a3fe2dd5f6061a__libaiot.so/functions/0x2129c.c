@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_md_info_from_type、mbedtls_oid_get_oid_by_md 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 mbedtls_md_info_from_type、mbedtls_oid_get_oid_by_md、mbedtls_md_get_size、memset、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002129c
 // 地址：0x2129c
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 puVar3[0x11] 与掩码 0xffff00 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000493f0、FUN_00023674、FUN_0001d574、FUN_000355e4，使用字符串 "unable to open a temporary database file for …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00049d58
 // 地址：0x49d58
 // 组件：libsqlite3.so.0.8.6

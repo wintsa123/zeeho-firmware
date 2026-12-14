@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strrchr、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00030acc、strrchr、__isoc99_sscanf、open64、getpid，使用字符串 "/loop%d"，并访问全局量 LAB_00032f34，根据条件分支处理。
 // 名称：FUN_00032ea8
 // 地址：0x32ea8
 // 组件：libblkid.so.1.1.0

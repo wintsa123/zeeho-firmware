@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_type_check_value_holds、gst_value_serialize 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g_type_check_value_holds、gst_value_serialize、g_value_get_uint、g_strdup_printf、u，使用字符串 "%u (0x%08x)"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00009778
 // 地址：0x9778
 // 组件：gst-device-monitor-1.0

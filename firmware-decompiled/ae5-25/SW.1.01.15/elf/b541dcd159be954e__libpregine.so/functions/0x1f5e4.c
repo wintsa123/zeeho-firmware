@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl 的调用。
+// 功能：实现 IPC_FS_ioctlHandler：处理相关业务逻辑；调用 ioctl，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：IPC_FS_ioctlHandler
 // 地址：0x1f5e4
 // 组件：libpregine.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：设置服务器引导的 ALPN 协议选择回调
 // 名称：aws_server_bootstrap_set_alpn_callback
 // 地址：0x45749c
 // 组件：libaws-cpp-sdk-core.so

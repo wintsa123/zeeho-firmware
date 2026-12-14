@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：新建端点规则请求上下文，初始化引用计数与变量表；入参 param_1，主要调用 aws_mem_calloc、aws_ref_count_init、aws_hash_table_init、aws_logger_get，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_request_context_new
 // 地址：0x54e0d2
 // 组件：libaws-cpp-sdk-core.so

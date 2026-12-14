@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_try_coalesce 的调用。
+// 功能：尝试把乱序 skb 与乱序队列相邻 skb 合并，减少碎片与内存占用。
 // 名称：tcp_ooo_try_coalesce
 // 地址：0xc0661cb8
 // 组件：Linux

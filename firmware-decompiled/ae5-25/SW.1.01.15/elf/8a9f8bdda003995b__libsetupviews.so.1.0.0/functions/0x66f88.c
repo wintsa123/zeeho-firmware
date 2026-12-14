@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、getSetupPage 的调用。
+// 功能：SetupControl::exeItemSetting：按 key 取对应 SetupPage，经虚表 +8 的虚函数执行单项设置，成功（返回值>0）则保存该项设置；无页面返回 -1。
 // 名称：exeItemSetting
 // 地址：0x66f88
 // 组件：libsetupviews.so.1.0.0

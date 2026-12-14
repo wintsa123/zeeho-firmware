@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a_1<AlibabaCloud::OSS::DeletedObject*,AlibabaCloud::OSS::DeletedObject*,std::allocator…：处理相关业务逻辑；调用 std::allocator<AlibabaCloud::OSS::DeletedObject> >、std::allocator<AlibabaCloud::OSS::DeletedObject>>、__addressof<AlibabaCloud::OSS::DeletedObje…
 // 名称：__relocate_a_1<AlibabaCloud::OSS::DeletedObject*,AlibabaCloud::OSS::DeletedObject*,std::allocator<AlibabaCloud::OSS::DeletedObject>>
 // 地址：0x1e462a
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock 的调用。
+// 功能：实现 ERR_release_err_state_table：清理、释放相关资源或注销对象；调用 CRYPTO_lock，使用字符串 "err.c"，并访问全局量 DAT_00371218，根据条件分支处理。
 // 名称：ERR_release_err_state_table
 // 地址：0x1b797c
 // 组件：libECSDK.so

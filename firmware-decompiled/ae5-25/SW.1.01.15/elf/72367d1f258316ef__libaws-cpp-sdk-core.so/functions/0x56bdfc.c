@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_system_info_processor_count 的调用。
+// 功能：填充指定 CPU 组的处理器编号数组：断言数组非空，先把每个条目的 CPU 编号置 -1、附加标志置 0；无 NUMA 查询函数时按顺序填写编号并按阈值设置标志，否则遍历全部在线处理器，把归属该组的 CPU 编号写入数组并按前一条目标志或编号是否连续设置附加标志。
 // 名称：aws_get_cpu_ids_for_group
 // 地址：0x56bdfc
 // 组件：libaws-cpp-sdk-core.so

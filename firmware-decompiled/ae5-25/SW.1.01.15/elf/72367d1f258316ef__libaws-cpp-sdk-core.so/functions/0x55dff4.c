@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、aws_byte_buf_is_valid 的调用。
+// 功能：从 C 字符串构造字节缓冲区视图：用 strlen 计算长度，空字符串时数据指针置0，填充长度/容量但不设置分配器、不复制数据。
 // 名称：aws_byte_buf_from_c_str
 // 地址：0x55dff4
 // 组件：libaws-cpp-sdk-core.so

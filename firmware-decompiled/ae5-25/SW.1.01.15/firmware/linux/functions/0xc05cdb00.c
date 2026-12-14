@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dev_info、scsi_host_alloc 的调用。
+// 功能：usb-storage 探测第一阶段：分配 scsi_host 与 us 结构，初始化互斥锁/等待队列/定时器，分配 URB 与传输缓冲、应用 quirks 并检查忽略设备。
 // 名称：usb_stor_probe1
 // 地址：0xc05cdb00
 // 组件：Linux

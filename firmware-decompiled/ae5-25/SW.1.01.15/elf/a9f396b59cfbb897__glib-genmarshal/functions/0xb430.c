@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_scanner_get_next_token、g_strdup_printf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 g_scanner_get_next_token、FUN_0000b3e4、g_strdup_printf、FUN_0000b398、g_list_append，使用字符串 "%s:%u"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0000b430
 // 地址：0xb430
 // 组件：glib-genmarshal

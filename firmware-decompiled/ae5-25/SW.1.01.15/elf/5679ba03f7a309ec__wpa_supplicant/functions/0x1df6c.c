@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 9。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004edf8、FUN_0004eea4、FUN_000c29f0、FUN_0001fc60、FUN_00020ae4，使用字符串 "CTRL-EVENT-STATE-CHANGE id=%d state=%d BSSID=…"，并访问全局量 DAT_00157976，根据条件分支处理。
 // 名称：FUN_0001df6c
 // 地址：0x1df6c
 // 组件：wpa_supplicant

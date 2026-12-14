@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr、std::__future_base::_State_baseV2::_M_set_retrieved_flag 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 shared_ptr、std::__future_base::_State_baseV2::_S_check<std::__future_base::_State_baseV2>、std::__future_base::_State_baseV2::_M_set_retrieved_flag。
 // 名称：FUN_001804d8
 // 地址：0x1804d8
 // 组件：libalibabacloud-oss-cpp-sdk.so

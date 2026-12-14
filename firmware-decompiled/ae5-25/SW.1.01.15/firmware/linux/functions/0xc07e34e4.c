@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：处理 keep_bootcon 启动参数：置位 keep_bootcon 开关并打印提示，保留启动控制台。
 // 名称：keep_bootcon_setup
 // 地址：0xc07e34e4
 // 组件：Linux

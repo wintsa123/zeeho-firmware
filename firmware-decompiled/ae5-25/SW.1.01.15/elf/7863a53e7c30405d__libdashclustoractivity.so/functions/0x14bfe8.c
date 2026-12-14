@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、types 的调用。
+// 功能：获取 Qt 元类型 ID 缓存：对 std::vector<unsigned char> 做线程安全的 QMetaTypeId 注册并返回静态存储。
 // 名称：types
 // 地址：0x14bfe8
 // 组件：libdashclustoractivity.so

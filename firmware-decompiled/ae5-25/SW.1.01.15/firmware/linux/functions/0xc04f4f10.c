@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_guts_ll_init、yaffs_query_init_block_state 的调用。
+// 功能：格式化 YAFFS 设备：调用 yaffs_guts_ll_init 完成底层初始化后遍历所有块，查询块状态并对非空闲(非 9)块执行擦除，返回是否成功。
 // 名称：yaffs_guts_format_dev
 // 地址：0xc04f4f10
 // 组件：Linux

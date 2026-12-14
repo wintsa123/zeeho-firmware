@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stream_Pos、FT_Stream_Seek 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FT_Stream_Pos、FUN_000226d4、FT_Stream_Seek，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002272c
 // 地址：0x2272c
 // 组件：libfreetype.so.6.11.1

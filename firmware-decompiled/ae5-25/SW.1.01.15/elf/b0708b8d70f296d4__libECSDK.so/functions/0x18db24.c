@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_AddResult、operator_new__ 的调用。
+// 功能：实现 FileReadText：构造异常对象并抛出异常；调用 ECSDK_MARKUP::FilePos::FileReadText、x_AddResult、__cxa_throw_bad_array_new_length、operator_new__、FileRead，使用字符串 "read"，并访问全局量 LAB_0018dc7e，根据条件分支处理。
 // 名称：FileReadText
 // 地址：0x18db24
 // 组件：libECSDK.so

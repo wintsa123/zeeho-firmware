@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_NAME_cleanup、EVP_PBE_cleanup 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OBJ_NAME_cleanup、EVP_PBE_cleanup、OBJ_sigid_free、OPENSSL_sk_pop_free，操作全局量 DAT_001ddffc，根据条件分支处理。
 // 名称：FUN_0010d798
 // 地址：0x10d798
 // 组件：libcrypto.so.1.1

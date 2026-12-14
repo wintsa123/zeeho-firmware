@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 显示 serio 绑定模式：manual_bind 标志为真输出 "manual"，否则输出 "auto"。
 // 名称：serio_show_bind_mode
 // 地址：0xc05e3904
 // 组件：Linux

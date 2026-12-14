@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_find_by_tbdaddr、sm_find_by_tbdaddr_and_trans 的调用。
+// 功能：实现 sm_handle_user_confirmation_request_neg_rsp：解析输入并执行相应处理流程；调用 block、sm_find_by_tbdaddr、sm_find_by_tbdaddr_and_trans、sm_acl_from_pairing、sm_pairing_complete，操作全局量 LAB_00269c42、LAB_00269c84，根据条件分支处理，读写参数对象字段。
 // 名称：sm_handle_user_confirmation_request_neg_rsp
 // 地址：0x26b080
 // 组件：libGbtsTask.so

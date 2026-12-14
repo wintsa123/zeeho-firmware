@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、userpref_read_pair_record 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strcmp、userpref_read_pair_record、lockdownd_get_value、plist_get_data_val、plist_free，使用字符串 "Pair"，并访问全局量 LAB_00019640，根据条件分支处理。
 // 名称：FUN_00019560
 // 地址：0x19560
 // 组件：libimobiledevice-1.0.so.6.0.1

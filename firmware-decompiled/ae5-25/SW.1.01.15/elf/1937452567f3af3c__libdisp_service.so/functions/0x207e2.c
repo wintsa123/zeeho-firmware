@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_SDBG_CMD_WRITE 的调用。
+// 功能：实现 SDBG_CMD_WRITE：设置、写入或发送数据；调用 dispctrl::DispControl::SDBG_CMD_WRITE、MID_DISP_SDBG_CMD_WRITE，返回处理结果。
 // 名称：SDBG_CMD_WRITE
 // 地址：0x207e2
 // 组件：libdisp_service.so

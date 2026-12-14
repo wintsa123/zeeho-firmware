@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCursor::selectionStart、QTextCursor::hasComplexSelection 的调用。
+// 功能：实现 selectionRect：处理相关业务逻辑；调用 QWidgetTextControl::selectionRect、QTextCursor::selectionStart、FUN_4190a1b4、QTextCursor::hasComplexSelection、QTextCursor::currentTable，操作全局量 LAB_4190b862，根据条件分支处理，包含循环遍历。
 // 名称：selectionRect
 // 地址：0x4190b4de
 // 组件：libQt5Widgets.so.5.3.2

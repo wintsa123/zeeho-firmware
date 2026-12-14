@@ -9,7 +9,7 @@
     "external": 13,
     "entries": 31,
     "functions": 18,
-    "unconfirmed": 2,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -157,9 +157,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10654.c",
-      "sha256": "b6a98d9b752e2985f061c355e1811563c1fd386fdba674b15e52c302c72876e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7fa7af00e54caee68e2dd28b2ce479b1a6f6f5e26b613623bc90e5f582f9ecdd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00021044；返回处理结果"
     },
     {
       "address": "0x10664",
@@ -176,9 +177,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10670.c",
-      "sha256": "371127669e3d2dec3876e12452f3557c4e8cf4323c99d6d3ce49dfe71c951fb5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0abe864f0bca0800adb24f2a0841e7f247ab9958662eef783aee2214fbb3ebc4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、memset、vsnprintf、strstr、__android_log_print；使用字符串 \"vsnprintf return fail,ret:%d\"；并访问全局量 DAT_00021044"
     },
     {
       "address": "0x10760",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、_rtw_mfree 的调用。
+// 功能：实现 rtw_ap_set_sta_key：设置、写入或发送数据；调用 _rtw_zmalloc、_rtw_mfree、_rtw_init_listhead、_rtw_memcpy、rtw_enqueue_cmd，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_ap_set_sta_key
 // 地址：0x5068c
 // 组件：8733bs.ko

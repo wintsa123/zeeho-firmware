@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：汇总时钟及其父链的频率上下界：初始化 min_rate=core->min_rate（+0x44）、max_rate=core->max_rate（+0x48），沿 core+0x60 起始、每项以 +0x14 连接的父链向上遍历，min_rate 取所有祖先下限的最大值，max_rate 取所有祖先上限的最小值，通过输出指针返回。
 // 名称：clk_core_get_boundaries
 // 地址：0xc054d2a4
 // 组件：Linux

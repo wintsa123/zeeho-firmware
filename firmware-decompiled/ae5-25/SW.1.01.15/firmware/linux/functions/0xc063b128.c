@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_change_flags、__dev_notify_flags 的调用。
+// 功能：修改网络设备标志：保存旧 flags/priv_flags，调用 __dev_change_flags 应用新标志，成功后用 __dev_notify_flags 通知发生变化的标志位。
 // 名称：change_flags
 // 地址：0xc063b128
 // 组件：Linux

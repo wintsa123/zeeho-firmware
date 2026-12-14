@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_future_impl_set_result_by_move 的调用。
+// 功能：设置 size 类型 future 的结果值
 // 名称：aws_future_size_set_result
 // 地址：0x45ae98
 // 组件：libaws-cpp-sdk-core.so

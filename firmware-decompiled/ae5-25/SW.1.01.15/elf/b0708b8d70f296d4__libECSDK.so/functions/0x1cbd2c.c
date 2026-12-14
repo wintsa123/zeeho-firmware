@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_add_lock 的调用。
+// 功能：实现 DSA_up_ref：处理相关业务逻辑；调用 CRYPTO_add_lock，使用字符串 "dsa_lib.c"，返回处理结果。
 // 名称：DSA_up_ref
 // 地址：0x1cbd2c
 // 组件：libECSDK.so

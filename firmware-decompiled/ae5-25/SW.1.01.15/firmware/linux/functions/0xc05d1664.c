@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：读取设备描述符 bcdUSB：按 0x%04x 输出 gadget 偏移 0x27b 的 16 位字段，返回 7 字节。
 // 名称：gadget_dev_desc_bcdUSB_show
 // 地址：0xc05d1664
 // 组件：Linux

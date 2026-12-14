@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usbfs_increase_memory_usage、kmem_cache_alloc 的调用。
+// 功能：usbfs mmap：统计内存、分配 coherent 缓冲区并建立缓存对象、remap_pfn_range 映射给用户态，失败时回滚释放。
 // 名称：usbdev_mmap
 // 地址：0xc05c76c4
 // 组件：Linux

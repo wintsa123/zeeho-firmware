@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、kfree_skb 的调用。
+// 功能：实现 cfg80211_cqm_txe_notify：处理相关业务逻辑；调用 FUN_0001885c、nla_put、FUN_00018a60、kfree_skb，根据条件分支处理。
 // 名称：cfg80211_cqm_txe_notify
 // 地址：0x18b2c
 // 组件：cfg80211.ko

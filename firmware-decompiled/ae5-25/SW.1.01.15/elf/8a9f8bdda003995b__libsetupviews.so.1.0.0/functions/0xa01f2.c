@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、settingChanged 的调用。
+// 功能：OnoffHelpWidget::onoffStateChanged：把 bool 参数封装为 QVariant，与当前项 this+0x1c 一起调用 settingChanged 发出设置变更。
 // 名称：onoffStateChanged
 // 地址：0xa01f2
 // 组件：libsetupviews.so.1.0.0

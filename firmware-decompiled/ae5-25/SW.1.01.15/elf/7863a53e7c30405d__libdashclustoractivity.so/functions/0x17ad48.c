@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_append、__errno_location 的调用。
+// 功能：QRinput_appendECIheader：ECI 值<1000000 时以模式 5 追加 4 字节大端 ECI 数据段，非法值设 errno=22 返回 -1。
 // 名称：QRinput_appendECIheader
 // 地址：0x17ad48
 // 组件：libdashclustoractivity.so

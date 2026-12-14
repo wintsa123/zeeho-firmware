@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、__ubsan_default_options 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001e71c、FUN_0001e7f8、getenv、FUN_0001f78c、FUN_0001e9a0，使用字符串 "UBSAN_SYMBOLIZER_PATH"，并访问全局量 DAT_000c2aa8，根据条件分支处理。
 // 名称：FUN_000159cc
 // 地址：0x159cc
 // 组件：libubsan.so.1.0.0

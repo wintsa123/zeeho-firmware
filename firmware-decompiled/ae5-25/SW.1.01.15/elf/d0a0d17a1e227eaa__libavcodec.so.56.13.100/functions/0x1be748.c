@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN_001bc2f8、VectorShiftRight、SBORROW4、av_log，使用字符串 "CABAC_MAX_BIN : %d "，并访问全局量 UNK_00447544，根据条件分支处理。
 // 名称：FUN_001be748
 // 地址：0x1be748
 // 组件：libavcodec.so.56.13.100

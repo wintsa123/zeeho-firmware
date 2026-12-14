@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QSharedPointer 的调用。
+// 功能：SetupRearFilter::clickPhase：在 0 与 180 度之间切换当前滤波器的相位，更新标签并重新应用滤波。
 // 名称：clickPhase
 // 地址：0x91c28
 // 组件：libsetupviews.so.1.0.0

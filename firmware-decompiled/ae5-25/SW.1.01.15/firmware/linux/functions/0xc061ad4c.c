@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、HintPreloadData 的调用。
+// 功能：从监听套接字的 Fast Open 队列移除请求：递减 fastopen 计数并清除请求的 listener 标记，若请求已关联子套接字则直接解锁返回，否则按复位标志和监听状态把请求挂到重置队列，或递减请求引用并在归零时调用析构、释放监听套接字引用和请求内存。
 // 名称：reqsk_fastopen_remove
 // 地址：0xc061ad4c
 // 组件：Linux

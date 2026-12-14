@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FS_Fstat 的调用。
+// 功能：实现 IPC_FS_GetFileStatSizeHandler：检查条件或比较数据并返回判断结果；调用 printf、FS_Fstat，使用字符串 "[%s] "，根据条件分支处理，读写参数对象字段。
 // 名称：IPC_FS_GetFileStatSizeHandler
 // 地址：0x279b8
 // 组件：libadriver.so.2.14.4

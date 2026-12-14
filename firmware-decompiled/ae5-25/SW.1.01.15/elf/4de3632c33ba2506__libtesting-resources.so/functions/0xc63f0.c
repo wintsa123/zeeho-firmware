@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 empty、_M_check_equal_allocators 的调用。
+// 功能：list<pair<char,const char*>>::splice：源非空时校验分配器相等，把源 begin..end 经 _M_transfer 挂到目标位置，并累加 size、清零源 size。
 // 名称：splice
 // 地址：0xc63f0
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、ptrace_may_access 的调用。
+// 功能：读取 /proc/pid/map_files 目录：先输出 . 与 ..，ptrace_may_access 权限检查；用 get_task_mm 获取 mm 并遍历 vma 链表，为每个 vm_file 非空的 vma 用 flex_array 收集 [file, 起止地址, "%lx-%lx"]，再用 proc_fill_cache 以 proc_map_files_instantiate 回调和 vma 信息生成目录项；失败返回 -EACCES/-ENOMEM，结束释放 mm 与 task。
 // 名称：proc_map_files_readdir
 // 地址：0xc04c6214
 // 组件：Linux

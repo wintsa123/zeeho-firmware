@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfSetCurrentConnIndexFromConnId、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtHfActivatedStateMapScoPcmResHandler：处理相关业务逻辑；调用 CsrBtHfSetCurrentConnIndexFromConnId、CsrPmemAlloc、ap_get_module、CsrPmemFree、CsrBtCmMapScoPcmRes_struct，操作全局量 LAB_0017b3fa，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtHfActivatedStateMapScoPcmResHandler
 // 地址：0x17b2b4
 // 组件：libGbtsTask.so

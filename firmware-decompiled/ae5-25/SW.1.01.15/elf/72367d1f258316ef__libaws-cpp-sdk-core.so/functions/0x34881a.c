@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：DeleteArray<DocumentView>：非空时逐元素调用 DocumentView 析构（无资源动作）后按数组头定位并 Aws::Free 整块内存。
 // 名称：DeleteArray<Aws::Utils::DocumentView>
 // 地址：0x34881a
 // 组件：libaws-cpp-sdk-core.so

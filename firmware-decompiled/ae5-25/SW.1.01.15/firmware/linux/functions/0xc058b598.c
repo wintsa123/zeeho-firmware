@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、dev_pm_attach_wake_irq_constprop_0 的调用。
+// 功能：为设备设置共享唤醒中断：分配 wakeirq 记录 irq 并挂接设备。
 // 名称：dev_pm_set_wake_irq
 // 地址：0xc058b598
 // 组件：Linux

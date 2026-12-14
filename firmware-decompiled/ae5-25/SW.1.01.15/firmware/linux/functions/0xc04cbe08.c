@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、lockref_get 的调用。
+// 功能：根据 kernfs 节点获取对应 dentry：校验 superblock 属于 kernfs；从根向上缓存根 dentry，沿节点父链逐级用 lookup_one_len_unlocked 查找路径分量并 dput 旧 dentry；节点与父链不一致时 warn_slowpath_null 返回 -EINVAL(-22)，成功返回 dentry 或错误指针。
 // 名称：kernfs_node_dentry
 // 地址：0xc04cbe08
 // 组件：Linux

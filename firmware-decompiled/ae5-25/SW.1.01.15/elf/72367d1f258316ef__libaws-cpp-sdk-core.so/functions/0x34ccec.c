@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0034d020。
+// 功能：字符区间 find_if 实现（谓词版）：按 normal_iterator 距离循环调用 FUN_0034d020 判断字符，命中即返回首个满足条件的位置。
 // 名称：FUN_0034ccec
 // 地址：0x34ccec
 // 组件：libaws-cpp-sdk-core.so

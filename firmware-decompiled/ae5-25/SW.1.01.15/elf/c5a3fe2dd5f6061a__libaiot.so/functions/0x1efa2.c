@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：实现 mbedtls_asn1_find_named_data：查询、读取或获取所需数据；调用 memcmp，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：mbedtls_asn1_find_named_data
 // 地址：0x1efa2
 // 组件：libaiot.so

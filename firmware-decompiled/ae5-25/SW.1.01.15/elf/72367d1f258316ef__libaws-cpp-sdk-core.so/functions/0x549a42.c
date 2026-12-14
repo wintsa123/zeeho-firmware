@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：清理第二组 aws_array_list：释放数据并把描述符清零；入参 param_1，返回无返回值。
 // 名称：FUN_00549a42
 // 地址：0x549a42
 // 组件：libaws-cpp-sdk-core.so

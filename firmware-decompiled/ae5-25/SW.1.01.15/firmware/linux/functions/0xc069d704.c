@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_net_sysctl_table、kfree 的调用。
+// 功能：注销指定接口的 IPv6 sysctl 表，释放复制出来的 ctl_table 数组并移除 net/ipv6/conf/<dev> 对应的 sysctl 注册。
 // 名称：__addrconf_sysctl_unregister
 // 地址：0xc069d704
 // 组件：Linux

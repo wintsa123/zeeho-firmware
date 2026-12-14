@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、std::__cxx11::string::c_str 的调用。
+// 功能：DocumentView::GetObject(const string&) const：断言 m_json 非空，按键取子项后构造并返回包装该子对象的 DocumentView。
 // 名称：GetObject
 // 地址：0x347542
 // 组件：libaws-cpp-sdk-core.so

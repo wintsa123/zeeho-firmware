@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __inet_lookup_established、inet_twsk_put 的调用。
+// 功能：处理 TCP 收到的 ICMP 错误：校验 ICMP 头与 TCP 序号落在发送窗口，查找并锁定对应套接字；对 SYN_SENT 处理连接拒绝、PMTU 缩减、重传定时器调整与错误上报，必要时唤醒/销毁套接字。
 // 名称：tcp_v4_err
 // 地址：0xc066c914
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_net_capable、__netlink_dump_start 的调用。
+// 功能：xfrm netlink 消息入口：校验发送者权限、解析属性并根据消息类型分发 dump 或处理函数。
 // 名称：xfrm_user_rcv_msg
 // 地址：0xc06926f8
 // 组件：Linux

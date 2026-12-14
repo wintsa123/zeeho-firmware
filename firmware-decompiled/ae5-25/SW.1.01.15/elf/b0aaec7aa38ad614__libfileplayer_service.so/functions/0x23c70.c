@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor 的调用。
+// 功能：实现 FPNavQueueCbk：处理相关业务逻辑；调用 BpFilePlayerCallback::FPNavQueueCbk、android::Parcel::Parcel、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "FilePlayerServer"，根据条件分支处理，读写参数对象字段。
 // 名称：FPNavQueueCbk
 // 地址：0x23c70
 // 组件：libfileplayer_service.so

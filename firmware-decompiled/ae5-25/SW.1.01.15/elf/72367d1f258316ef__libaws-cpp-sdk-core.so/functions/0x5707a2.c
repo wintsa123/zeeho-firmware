@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv 的调用。
+// 功能：带溢出检查的无符号乘法：param_1*param_2 不超过 UINT_MAX 时写入 *param_3 并返回 0，否则上报错误码 5 并返回 -1
 // 名称：FUN_005707a2
 // 地址：0x5707a2
 // 组件：libaws-cpp-sdk-core.so

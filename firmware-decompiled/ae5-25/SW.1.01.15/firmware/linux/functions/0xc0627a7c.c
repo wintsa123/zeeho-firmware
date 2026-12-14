@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：backlog 接收处理：在每 CPU 的 input_pkt_queue 与 process_queue 间批量搬运 skb，调用 __netif_receive_skb 逐个送入协议栈，维护 queued 计数并受 process_queue 权重限制，返回本轮处理数量。
 // 名称：process_backlog
 // 地址：0xc0627a7c
 // 组件：Linux

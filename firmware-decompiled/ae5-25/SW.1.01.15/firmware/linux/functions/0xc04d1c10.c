@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、ida_init 的调用。
+// 功能：初始化 devpts 超级块：分配 devpts_sb_info、ida_init 索引分配器、解析挂载选项，创建根目录与 ptmx 字符设备 inode/dentry 并按需创建 pts 目录。
 // 名称：devpts_fill_super
 // 地址：0xc04d1c10
 // 组件：Linux

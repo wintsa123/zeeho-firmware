@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HalSetBrateCfg、printk 的调用。
+// 功能：实现 rtw_var_set_basic_rate：设置、写入或发送数据；调用 HalSetBrateCfg、printk、_rtw_read32、rtw_phydm_set_rrsr、_rtw_read8，使用字符串 "%s%sRTW: HW_VAR_BASIC_RATE: %#x->%#x->%#x "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_var_set_basic_rate
 // 地址：0x982c4
 // 组件：8821cs.ko

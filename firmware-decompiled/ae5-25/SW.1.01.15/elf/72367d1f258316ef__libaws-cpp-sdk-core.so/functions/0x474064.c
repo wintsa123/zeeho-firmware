@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init、aws_byte_buf_clean_up 的调用。
+// 功能：调用 C_SignInit/C_Sign 执行签名，用 aws_byte_buf 接收结果并按需复制返回
 // 名称：FUN_00474064
 // 地址：0x474064
 // 组件：libaws-cpp-sdk-core.so

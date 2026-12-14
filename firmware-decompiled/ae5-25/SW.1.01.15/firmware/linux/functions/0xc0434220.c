@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_to_wake_up、HintPreloadData 的调用。
+// 功能：遍历 wake_q 链表逐个 try_to_wake_up 唤醒任务，并原子递减 task_struct 引用计数，归零时 __put_task_struct 释放；链表头为 1 表示结束。
 // 名称：wake_up_q
 // 地址：0xc0434220
 // 组件：Linux

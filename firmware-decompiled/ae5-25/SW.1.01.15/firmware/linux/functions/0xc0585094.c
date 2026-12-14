@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_get、device_create_file 的调用。
+// 功能：把设备挂入总线：创建总线提供的设备属性文件与属性组，建立设备<->总线 sysfs 链接和 subsystem 链接，并把设备加入总线 klist。
 // 名称：bus_add_device
 // 地址：0xc0585094
 // 组件：Linux

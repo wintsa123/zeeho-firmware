@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 1。
+// 功能：检查指定 kobject namespace 类型是否已注册
 // 名称：kobj_ns_type_registered
 // 地址：0xc05301b8
 // 组件：Linux

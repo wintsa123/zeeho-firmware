@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_mem_release 的调用。
+// 功能：销毁目录条目迭代器：循环弹出剩余条目，清理条目内两个字节缓冲区并释放条目内存，最后释放迭代器本身。
 // 名称：aws_directory_entry_iterator_destroy
 // 地址：0x56466e
 // 组件：libaws-cpp-sdk-core.so

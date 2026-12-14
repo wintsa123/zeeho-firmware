@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_lru_shrink_move 的调用。
+// 功能：收缩模式下的 dentry LRU 隔离回调：对加入 shrink 列表的 dentry 统一调用 d_lru_shrink_move 完成列表迁移。
 // 名称：dentry_lru_isolate_shrink
 // 地址：0xc04a0338
 // 组件：Linux

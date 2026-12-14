@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gethostname、__errno_location 的调用。
+// 功能：实现 _gfortran_hostnm：处理相关业务逻辑；调用 memset、gethostname、__errno_location，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_gfortran_hostnm
 // 地址：0xa4418
 // 组件：libgfortran.so.5.0.0

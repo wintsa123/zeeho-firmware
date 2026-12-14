@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、exit 的调用。
+// 功能：实现 transform：转换、编码或序列化数据；调用 Callee::transform、malloc、LogPrint、exit，使用字符串 "<4>[xxxxxxxxxx][%s %s %s %d] BUG:"，根据条件分支处理，返回处理结果。
 // 名称：transform
 // 地址：0x135b0
 // 组件：libxrpc.so

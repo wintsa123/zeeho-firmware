@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的检查路径（__tty_check_change.part.0），调用 is_current_pgrp_orphaned、kill_pgrp。
+// 功能：检查 tty 前台进程组与当前进程权限：比较当前 pgrp 与 tty->pgrp，非前台时根据信号是否忽略/阻塞及命令类型决定返回 0 或错误
 // 名称：__tty_check_change.part.0
 // 地址：0xc0552824
 // 组件：Linux

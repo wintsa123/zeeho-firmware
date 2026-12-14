@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：用 RSA-PSS 对摘要签名并写入输出缓冲
 // 名称：FUN_0047ded6
 // 地址：0x47ded6
 // 组件：libaws-cpp-sdk-core.so

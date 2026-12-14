@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 *param_1 与掩码 3 按位与的结果是否为零。
+// 功能：实现 _gfortran_transfer_complex：处理相关业务逻辑；调用 FUN_0008a104、FUN_00094150，根据条件分支处理。
 // 名称：_gfortran_transfer_complex
 // 地址：0x94474
 // 组件：libgfortran.so.5.0.0

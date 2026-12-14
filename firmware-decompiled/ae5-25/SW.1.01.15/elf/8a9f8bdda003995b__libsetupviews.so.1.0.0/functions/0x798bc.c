@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupEqView::exeEqSetting：打印 EQ 列表并校验长度；长度等于 16 时把均衡器数值下发 AudioControl::setEqValue 并保存 EQ 设置，否则打印 "list count err " 和 "!=8" 报错。
 // 名称：exeEqSetting
 // 地址：0x798bc
 // 组件：libsetupviews.so.1.0.0

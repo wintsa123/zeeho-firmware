@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：红黑树内部操作（键 std::string_const，值 std::string）
 // 名称：equal_range
 // 地址：0x3256b8
 // 组件：libaws-cpp-sdk-core.so

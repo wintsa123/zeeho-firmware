@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、VectorUnsignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34、memcmp、FUN_000cf2f8、FUN_0001f5c2、FUN_000d61a2，使用字符串 "Considering within-ESS reassociation"，并访问全局量 LAB_000d1918，根据条件分支处理。
 // 名称：FUN_000d1874
 // 地址：0xd1874
 // 组件：wpa_supplicant

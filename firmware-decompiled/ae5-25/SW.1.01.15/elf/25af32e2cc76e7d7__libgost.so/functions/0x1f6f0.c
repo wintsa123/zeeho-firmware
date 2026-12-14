@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_GOST_error、BN_CTX_new 的调用。
+// 功能：实现 gost94_compute_public：处理相关业务逻辑；调用 ERR_GOST_error、BN_CTX_new、BN_new、BN_CTX_free、BN_mod_exp，使用字符串 "gost_sign.c"，根据条件分支处理，读写参数对象字段。
 // 名称：gost94_compute_public
 // 地址：0x1f6f0
 // 组件：libgost.so

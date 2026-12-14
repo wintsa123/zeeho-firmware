@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inotify_init1、inotify_init 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001a380、inotify_init1、inotify_init、FUN_0001509c、FUN_000353b0，使用字符串 "Cannot initialize inotify "，并访问全局量 DAT_000592e8，根据条件分支处理。
 // 名称：FUN_0001a630
 // 地址：0x1a630
 // 组件：dbus-daemon

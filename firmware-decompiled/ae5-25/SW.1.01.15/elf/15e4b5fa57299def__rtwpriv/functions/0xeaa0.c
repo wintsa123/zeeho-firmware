@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00009c18、FUN_0000a884。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00009c18、s、FUN_0000a884，使用字符串 "%s(3) is not implemented on Android "，并访问全局量 DAT_00031bfe。
 // 名称：FUN_0000eaa0
 // 地址：0xeaa0
 // 组件：rtwpriv

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_check_file_access、sg_write_part_0 的调用。
+// 功能：sg 字符设备写入口封装：校验文件访问权限后调用内部写实现 sg_write.part.0。
 // 名称：sg_write
 // 地址：0xc05a7958
 // 组件：Linux

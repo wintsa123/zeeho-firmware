@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_gadget_vbus_draw 的调用。
+// 功能：composite 挂起通知：清除 suspend 标志后依次调用各函数 suspend 回调与 gadget 驱动 suspend 回调，并降低 VBUS 电流。
 // 名称：composite_suspend
 // 地址：0xc05cf234
 // 组件：Linux

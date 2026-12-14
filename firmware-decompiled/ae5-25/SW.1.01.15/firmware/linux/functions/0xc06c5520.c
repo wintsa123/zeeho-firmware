@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_flush、unicast_flush_resp 的调用。
+// 功能：处理 SADB_FLUSH：按消息 satype 查表得到协议族，xfrm_state_flush 清空该协议的安全关联；向请求者发 unicast_flush_resp 单播响应，成功后构造 km_state_notify(含消息序号/net)广播；合并两路错误码返回，非法 satype 返回-EINVAL。
 // 名称：pfkey_flush
 // 地址：0xc06c5520
 // 组件：Linux

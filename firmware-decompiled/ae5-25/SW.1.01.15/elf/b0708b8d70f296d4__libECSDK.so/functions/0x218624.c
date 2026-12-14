@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_i2d 的调用。
+// 功能：实现 CMS_SharedInfo_encode：转换、编码或序列化数据；调用 ASN1_item_i2d。
 // 名称：CMS_SharedInfo_encode
 // 地址：0x218624
 // 组件：libECSDK.so

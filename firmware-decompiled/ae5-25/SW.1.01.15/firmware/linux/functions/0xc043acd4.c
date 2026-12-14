@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rcu_sync_enter、down_write 的调用。
+// 功能：获取 percpu 写锁：rcu_sync_enter 进入同步、down_write 获取内部写锁、置 writer 标志为 1，若仍有读者则用 prepare_to_wait_event/schedule 等待读者计数归零。
 // 名称：percpu_down_write
 // 地址：0xc043acd4
 // 组件：Linux

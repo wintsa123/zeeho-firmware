@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_alloc_instance2、crypto_init_spawn 的调用。
+// 功能：调用 crypto_alloc_instance2 分配实例，成功后用 crypto_init_spawn 按掩码 0x8f 初始化内嵌 spawn，初始化失败则 kfree 并返回错误码。
 // 名称：crypto_alloc_instance
 // 地址：0xc0505e48
 // 组件：Linux

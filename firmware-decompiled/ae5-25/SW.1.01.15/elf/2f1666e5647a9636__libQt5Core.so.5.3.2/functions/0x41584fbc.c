@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::operator_cast_to_QModelIndex_ 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_414d7c6a、QPersistentModelIndex::operator_cast_to_QModelIndex_、FUN_41585790、FUN_415856c4、FUN_41581ca8，操作全局量 LAB_415850d4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41584fbc
 // 地址：0x41584fbc
 // 组件：libQt5Core.so.5.3.2

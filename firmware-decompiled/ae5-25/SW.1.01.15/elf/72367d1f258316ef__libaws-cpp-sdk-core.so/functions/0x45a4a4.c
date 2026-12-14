@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取 future 保存的错误码
 // 名称：aws_future_impl_get_error
 // 地址：0x45a4a4
 // 组件：libaws-cpp-sdk-core.so

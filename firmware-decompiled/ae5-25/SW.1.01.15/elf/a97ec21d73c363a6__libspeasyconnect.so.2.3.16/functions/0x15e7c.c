@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase、std::__cxx11::string::_M_dispose 的调用。
+// 功能：实现 _M_erase：清理、释放相关资源或注销对象；调用 std::__cxx11::string::_M_dispose、operator_delete，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：_M_erase
 // 地址：0x15e7c
 // 组件：libspeasyconnect.so.2.3.16

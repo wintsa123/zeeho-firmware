@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：原子增加通道保持计数，避免使用期间被提前销毁
 // 名称：aws_channel_acquire_hold
 // 地址：0x452f04
 // 组件：libaws-cpp-sdk-core.so

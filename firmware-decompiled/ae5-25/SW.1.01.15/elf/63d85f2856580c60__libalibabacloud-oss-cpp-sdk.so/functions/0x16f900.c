@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_00189b6a。
+// 功能：实现 SetBucketEncryption：设置、写入或发送数据；调用 AlibabaCloud::OSS::OssClient::SetBucketEncryption、FUN_0017cf3a、FUN_00189b6a，返回处理结果。
 // 名称：SetBucketEncryption
 // 地址：0x16f900
 // 组件：libalibabacloud-oss-cpp-sdk.so

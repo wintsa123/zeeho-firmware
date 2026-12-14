@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_create_root、register_filesystem 的调用。
+// 功能：初始化 sysfs：调用 kernfs_create_root 创建根节点并注册 sysfs 文件系统，失败时销毁根节点并返回错误。
 // 名称：sysfs_init
 // 地址：0xc07e8768
 // 组件：Linux

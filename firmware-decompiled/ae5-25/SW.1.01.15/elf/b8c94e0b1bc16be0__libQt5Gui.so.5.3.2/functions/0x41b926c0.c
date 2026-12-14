@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::QTransform、toSubpathPolygons 的调用。
+// 功能：实现 toSubpathPolygons：处理相关业务逻辑；调用 QPainterPath::toSubpathPolygons、QTransform::QTransform，返回处理结果。
 // 名称：toSubpathPolygons
 // 地址：0x41b926c0
 // 组件：libQt5Gui.so.5.3.2

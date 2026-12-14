@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_eq_c_str、aws_json_value_duplicate 的调用。
+// 功能：内部辅助逻辑：调用 aws_byte_cursor_eq_c_str、aws_json_value_duplicate、aws_json_value_has_key、aws_json_value_remove_from_object，读取字段并返回状态；入参 param_1、param_2、param_3、param_4，返回处理结果。
 // 名称：FUN_00555cd4
 // 地址：0x555cd4
 // 组件：libaws-cpp-sdk-core.so

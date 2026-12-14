@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase 的调用。
+// 功能：std::set<std::string> 的红黑树 _M_erase：递归释放子树的所有节点及其 string 键后 operator_delete 节点，用于 validate 结束时清理键名白名单集合。
 // 名称：_M_erase
 // 地址：0x72904
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_since_epoch、count 的调用。
+// 功能：将时间点转换为系统时钟/绝对时间后调用 pthread_cond_timedwait 完成底层等待
 // 名称：__wait_until_impl<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>
 // 地址：0x31e79a
 // 组件：libaws-cpp-sdk-core.so

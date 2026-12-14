@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0005ceae、FUN_00054846。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0005ceae、FUN_00054846、FUN_0005cf7c，使用字符串 "Cancel pending SD query %p"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0005dcb6
 // 地址：0x5dcb6
 // 组件：wpa_supplicant

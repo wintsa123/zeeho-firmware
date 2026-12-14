@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strrchr 的调用。
+// 功能：实现 tokenize_cmd：处理相关业务逻辑；调用 strrchr，操作全局量 LAB_0001a922，根据条件分支处理，包含循环遍历。
 // 名称：tokenize_cmd
 // 地址：0x1a918
 // 组件：libwpa_cli.so

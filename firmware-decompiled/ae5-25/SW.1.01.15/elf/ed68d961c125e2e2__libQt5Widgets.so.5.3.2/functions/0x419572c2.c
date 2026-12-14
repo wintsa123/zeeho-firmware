@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::mapRect、QGraphicsScene::update 的调用。
+// 功能：实现 prepareGeometryChange：处理相关业务逻辑；调用 QGraphicsItem::prepareGeometryChange、FUN_4196816c、FUN_4195ff9a、QTransform::mapRect、QGraphicsScene::update，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：prepareGeometryChange
 // 地址：0x419572c2
 // 组件：libQt5Widgets.so.5.3.2

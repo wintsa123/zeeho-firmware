@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_1 与掩码 0x1f 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02e6869e、FUN_ram_02e6aab0、FUN_ram_02e6a352、FUN_ram_02ddb924，使用字符串 "[%s], [line]: %d, invalid input null ptr. "，根据条件分支处理，返回处理结果。
 // 名称：FUN_ram_02e25fa2
 // 地址：0x2e25fa2
 // 组件：eCos

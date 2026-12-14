@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：按根/命名空间标识查找并固定一个已挂载的 kernfs super_block：加锁遍历 kernfs_supers 链表，匹配 fs_info 字段后用 lockref 增加 sb->s_active 引用计数并返回该 sb；未找到返回 0，正在销毁返回 -EINVAL(-22)。
 // 名称：kernfs_pin_sb
 // 地址：0xc04cc090
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的通知路径（fuse_notify_poll_wakeup），调用 __wake_up_sync。
+// 功能：处理 FUSE 通知的 poll 唤醒：在连接通知链表里按 nodeid 与 generation 查找订阅节点，命中后 __wake_up_sync 唤醒对应 poll 等待队列。
 // 名称：fuse_notify_poll_wakeup
 // 地址：0xc04e6cec
 // 组件：Linux

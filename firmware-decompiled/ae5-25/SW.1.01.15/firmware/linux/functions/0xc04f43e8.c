@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_flush_file_cache、yaffs_check_gc 的调用。
+// 功能：调整对象大小：先刷出并失效该对象的 chunk 缓存，运行 GC；文件类型才允许缩放，比较新旧大小选择向缩短/扩展分支，缩短走 yaffs_resize_file_down、扩展走 yaffs2_handle_hole 并更新大小与对象头。
 // 名称：yaffs_resize_file
 // 地址：0xc04f43e8
 // 组件：Linux

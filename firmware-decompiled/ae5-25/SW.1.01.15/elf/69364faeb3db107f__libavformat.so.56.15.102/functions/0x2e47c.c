@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、av_free 的调用。
+// 功能：实现 ffio_set_buf_size：检查条件或比较数据并返回判断结果；调用 av_malloc、av_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ffio_set_buf_size
 // 地址：0x2e47c
 // 组件：libavformat.so.56.15.102

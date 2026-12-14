@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002f4dc、FUN_000260d0、_dbus_check_is_valid_path、FUN_000260f0、_dbus_check_is_valid_interface，使用字符串 "dbus_message_new_signal"，并访问全局量 DAT_00059358，根据条件分支处理。
 // 名称：FUN_0002865c
 // 地址：0x2865c
 // 组件：dbus-daemon

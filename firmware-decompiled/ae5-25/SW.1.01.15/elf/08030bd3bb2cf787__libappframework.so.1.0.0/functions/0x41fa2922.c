@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：返回 ActivityDispInfo 的名称字符串（+4 处 QString 的拷贝并增加引用计数）。
 // 名称：getName
 // 地址：0x41fa2922
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：返回配置当前使用的时间源/墙钟值
 // 名称：FUN_0049b7f0
 // 地址：0x49b7f0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_route_get_nnexthops、rtnl_route_nexthop_n 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 rtnl_route_get_nnexthops、rtnl_route_nexthop_n、rtnl_route_nh_get_gateway、rtnl_route_nh_clone、rtnl_route_add_nexthop，使用字符串 "DBG<2>%20s:%-4u %s: Route obj %p updated. Add…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00049a3c
 // 地址：0x49a3c
 // 组件：libnl-route-3.so.200.26.0

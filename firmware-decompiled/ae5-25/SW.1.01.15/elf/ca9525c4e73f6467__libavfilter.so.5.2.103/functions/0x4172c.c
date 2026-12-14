@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_bprint_init、av_bprint_finalize 的调用。
+// 功能：实现 avfilter_graph_dump：输出日志或调试信息；调用 av_bprint_init、FUN_00041308、av_bprint_finalize，读写参数对象字段，返回处理结果。
 // 名称：avfilter_graph_dump
 // 地址：0x4172c
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：接受证书验证：校验验证信息指针非空且尚未 finished，置 finished=true、accepted=true 后返回 0，参数为空或已结束返回 -1。
 // 名称：s2n_cert_validation_accept
 // 地址：0x4f1d56
 // 组件：libaws-cpp-sdk-core.so

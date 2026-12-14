@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的初始化路径（blk_init_queue_node），调用 blk_alloc_queue_node、blk_init_allocated_queue、blk_cleanup_queue。
+// 功能：分配并初始化 legacy 请求队列：调用 blk_alloc_queue_node 创建队列，初始化 spinlock 与 request_fn 并运行 blk_init_allocated_queue，失败时释放队列。
 // 名称：blk_init_queue_node
 // 地址：0xc051b1bc
 // 组件：Linux

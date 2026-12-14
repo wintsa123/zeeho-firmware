@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、RSA_size 的调用。
+// 功能：实现 encryptData：转换、编码或序列化数据；调用 CarbitECSDK::LicenseManager::encryptData、ecLog、RSA_size、RSA_public_encrypt，使用字符串 "ERROR"，根据条件分支处理，包含循环遍历。
 // 名称：encryptData
 // 地址：0x12b6fc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：Qt 插件实例入口：线程安全地首次创建 BT936Plugin 并返回其指针。
 // 名称：qt_plugin_instance
 // 地址：0x1cbb8
 // 组件：libbt936module.so

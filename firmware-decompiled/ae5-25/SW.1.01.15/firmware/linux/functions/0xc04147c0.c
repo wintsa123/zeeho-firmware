@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、do_PrefetchAbort 的调用。
+// 功能：v7 预取中止入口：读取 IFSR 与 IFAR 后调用 do_PrefetchAbort
 // 名称：v7_pabort
 // 地址：0xc04147c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android_atomic_dec 的调用。
+// 功能：实现 decWeak：处理相关业务逻辑；调用 android::RefBase::weakref_type::decWeak、android_atomic_dec、operator_delete，根据条件分支处理，返回处理结果。
 // 名称：decWeak
 // 地址：0x1be9e
 // 组件：libutils.so

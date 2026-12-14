@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：DashTheme01::clickBack：调用成员 +0x23c 所指界面对象的 +0x30 虚函数（返回键动作），返回 1。
 // 名称：clickBack
 // 地址：0x4ab8e
 // 组件：libcfeasyconnect.so

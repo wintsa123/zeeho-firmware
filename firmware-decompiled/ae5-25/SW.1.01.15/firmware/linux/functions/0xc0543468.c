@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swiotlb_bounce、software_udf 的调用。
+// 功能：同步已映射到 SWIOTLB 的单缓冲区：根据 DMA 同步方向在原始缓冲区与反弹缓冲区之间复制数据，非法方向用 software_udf 报错。
 // 名称：swiotlb_tbl_sync_single
 // 地址：0xc0543468
 // 组件：Linux

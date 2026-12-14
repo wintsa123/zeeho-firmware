@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QElapsedTimer::start、waitForStarted 的调用。
+// 功能：实现 waitForFinished：执行同步、等待或加解锁操作；调用 QProcess::waitForFinished、QElapsedTimer::start、waitForStarted、QElapsedTimer::elapsed、FUN_41578f5c，根据条件分支处理，返回处理结果。
 // 名称：waitForFinished
 // 地址：0x4155abde
 // 组件：libQt5Core.so.5.3.2

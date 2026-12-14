@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_killable、printk 的调用。
+// 功能：chunkmem 释放操作：查找当前线程的登记项并递减引用，计数为 0 时从表中删除并调用 sp_chunk_free_all 释放全部 chunk
 // 名称：chunkmem_release
 // 地址：0xc0416688
 // 组件：Linux

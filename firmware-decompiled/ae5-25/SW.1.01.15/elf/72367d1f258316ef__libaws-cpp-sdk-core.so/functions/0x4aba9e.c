@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__tls_get_addr 的调用。
+// 功能：在配置的证书链集合中按 SNI 主机名查找匹配证书
 // 名称：FUN_004aba9e
 // 地址：0x4aba9e
 // 组件：libaws-cpp-sdk-core.so

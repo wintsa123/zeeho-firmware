@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：哈希映射表：计算键在哈希映射表中的桶槽位；先检查 param_1 是否为空；把结果写入输出参数 *param_1、*param_3；主要调用 __aeabi_uidivmod、FUN_00512104、FUN_005124f0、FUN_00512778；返回计算结果或状态码。
 // 名称：FUN_004f5020
 // 地址：0x4f5020
 // 组件：libaws-cpp-sdk-core.so

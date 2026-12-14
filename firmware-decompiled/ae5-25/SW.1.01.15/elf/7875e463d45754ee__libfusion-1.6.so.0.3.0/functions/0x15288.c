@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_hash_remove、fusion_hash_should_resize 的调用。
+// 功能：实现 fusion_object_remove_property：清理、释放相关资源或注销对象；调用 fusion_hash_remove、fusion_hash_should_resize、fusion_hash_resize，根据条件分支处理，读写参数对象字段。
 // 名称：fusion_object_remove_property
 // 地址：0x15288
 // 组件：libfusion-1.6.so.0.3.0

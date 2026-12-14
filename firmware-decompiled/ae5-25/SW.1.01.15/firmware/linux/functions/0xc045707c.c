@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts 的调用。
+// 功能：向 seq_file 输出 sane_behavior 的固定值文本并返回 0。
 // 名称：cgroup_sane_behavior_show
 // 地址：0xc045707c
 // 组件：Linux

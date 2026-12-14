@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16、btMalloc 的调用。
+// 功能：PBAP 客户端 SDP 查询结果处理器：解析事件 0xd 的状态与 SDP 属性，保存对端 PBAP 版本/仓库信息并上报 BLUEWARE_PBAPC_PEER_SDP_IND。
 // 名称：FUN_0006f9a4
 // 地址：0x6f9a4
 // 组件：libbt-ipc.so

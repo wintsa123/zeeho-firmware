@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[6] == 0xb。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000a713a、FUN_000a8dde，使用字符串 "GUpdateStationKeys was already set when marki…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a9568
 // 地址：0xa9568
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_get_assoc_if_num、LPS_Leave 的调用。
+// 功能：实现 traffic_status_watchdog：处理相关业务逻辑；调用 rtw_mi_get_assoc_if_num、LPS_Leave、LPS_Enter、rtw_lps_ctrl_wk_cmd、session_tracker_cmd，使用字符串 "NON_LINKED"，并访问全局量 LAB_00013a82，根据条件分支处理。
 // 名称：traffic_status_watchdog
 // 地址：0x13a4a
 // 组件：8733bs.ko

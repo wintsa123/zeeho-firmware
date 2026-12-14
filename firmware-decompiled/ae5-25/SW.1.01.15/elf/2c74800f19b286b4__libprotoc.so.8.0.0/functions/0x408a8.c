@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 GenerateSymbolImports：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::EnumGenerator::GenerateSymbolImports、builtin_strncpy、std::tuple<std::__cxx11::string&&>,std::tuple<>>、std::__cxx11::string::_M_assign、operator_delete，使用字符串 "ed_n"，并访问全局量 DAT_00072560，根据条件…
 // 名称：GenerateSymbolImports
 // 地址：0x408a8
 // 组件：libprotoc.so.8.0.0

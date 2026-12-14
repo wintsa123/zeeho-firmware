@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：普通线程化 IRQ 的线程处理函数：调用 action 的 thread_fn 并按返回值与 oneshot 标志完成中断收尾
 // 名称：irq_thread_fn
 // 地址：0xc043f6d4
 // 组件：Linux

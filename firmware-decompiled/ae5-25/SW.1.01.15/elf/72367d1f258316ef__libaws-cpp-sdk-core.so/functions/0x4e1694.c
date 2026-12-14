@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004e12e4、FUN_004fbab4。
+// 功能：调用 FUN_004e12e4 对两个参数执行处理，并用 FUN_004fbab4 把返回码归一化为 S2N_RESULT 结果。
 // 名称：FUN_004e1694
 // 地址：0x4e1694
 // 组件：libaws-cpp-sdk-core.so

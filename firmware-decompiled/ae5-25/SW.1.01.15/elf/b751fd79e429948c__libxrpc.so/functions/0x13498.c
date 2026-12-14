@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XOSAL::Mutex::lock、std::__detail::_List_node_base::_M_unhook 的调用。
+// 功能：实现 dequeue：处理相关业务逻辑；调用 ASyncTransformor::dequeue、XOSAL::Mutex::lock、std::__detail::_List_node_base::_M_unhook、operator_delete、XOSAL::Mutex::unlock，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dequeue
 // 地址：0x13498
 // 组件：libxrpc.so

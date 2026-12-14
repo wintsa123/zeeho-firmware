@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrStateEventExceptionWithInfo 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrStateEventExceptionWithInfo、__stack_chk_fail，使用字符串 "D:/PROJECT/CFMOTO_RG450_J_P/Q23015_8368U_RG45…"，并访问全局量 DAT_003157dc，根据条件分支处理。
 // 名称：FUN_001a20e8
 // 地址：0x1a20e8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusUtil::isValidBusName、QString::arg 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDBusUtil::isValidBusName、FUN_0002a962、QString::arg、QDBusError::QDBusError、FUN_00022f22，使用字符串 "Invalid service name: %1"，并访问全局量 LAB_0002c87e，按多分支选择处理路径。
 // 名称：FUN_0002c702
 // 地址：0x2c702
 // 组件：libQt5DBus.so.5.3.2

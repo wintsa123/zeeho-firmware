@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 ImplicitSource 关联的 SysEvent 共享指针（+0xc/+0x10），并递增数据对象和控制块的引用计数。
 // 名称：getSysEventInfo
 // 地址：0x41fa48a8
 // 组件：libappframework.so.1.0.0

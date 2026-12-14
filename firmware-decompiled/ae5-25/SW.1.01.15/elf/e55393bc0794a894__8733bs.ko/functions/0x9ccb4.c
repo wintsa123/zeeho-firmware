@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HAL_IsLegalChannel、printk 的调用。
+// 功能：实现 phy_get_pg_txpwr_idx：查询、读取或获取所需数据；调用 HAL_IsLegalChannel、printk、phy_get_ch_idx、rtw_mp_mode_check、warn_slowpath_null，使用字符串 "%s%sRTW: Illegal channel!! "，根据条件分支处理，包含循环遍历。
 // 名称：phy_get_pg_txpwr_idx
 // 地址：0x9ccb4
 // 组件：8733bs.ko

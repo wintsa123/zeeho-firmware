@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_context_is_restricted、getpid 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 mnt_context_is_restricted、getpid、fprintf、FUN_000264f4、mnt_fs_print_debug，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：FUN_00027058
 // 地址：0x27058
 // 组件：libmount.so.1.1.0

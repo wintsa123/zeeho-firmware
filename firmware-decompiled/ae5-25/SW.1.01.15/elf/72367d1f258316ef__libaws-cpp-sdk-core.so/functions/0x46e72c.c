@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：设置 TLS 选项的 macOS keychain 路径
 // 名称：aws_tls_ctx_options_set_keychain_path
 // 地址：0x46e72c
 // 组件：libaws-cpp-sdk-core.so

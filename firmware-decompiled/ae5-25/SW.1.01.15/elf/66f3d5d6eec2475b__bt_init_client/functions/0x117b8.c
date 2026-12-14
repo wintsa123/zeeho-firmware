@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spbt::BTSrvCBK_Connection::BTSrvCBK_Connection 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 spbt::BTSrvCBK_Connection::BTSrvCBK_Connection，操作全局量 PTR_FUN_000117dc_1_0001232c，返回处理结果。
 // 名称：FUN_000117b8
 // 地址：0x117b8
 // 组件：bt_init_client

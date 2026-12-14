@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理 BT936 ATE 测试模式回调：把 param_1 透传给 m_signal_bt960AteMode 并记录日志。
 // 名称：rec_device_bt960AteMode
 // 地址：0x3b52c
 // 组件：libdashclustormodule.so

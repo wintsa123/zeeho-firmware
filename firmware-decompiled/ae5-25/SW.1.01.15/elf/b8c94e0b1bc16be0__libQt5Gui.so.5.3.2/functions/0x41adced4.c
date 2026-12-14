@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 window、QWindow::screen 的调用。
+// 功能：实现 screen：处理相关业务逻辑；调用 QPlatformWindow::screen、window、QWindow::screen、QScreen::handle，返回处理结果。
 // 名称：screen
 // 地址：0x41adced4
 // 组件：libQt5Gui.so.5.3.2

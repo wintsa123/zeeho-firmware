@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 elv_rqhash_reposition 的调用。
+// 功能：通知调度器请求已吸收 bio：调用调度器的 merged_request 回调，若合并类型为哈希合并则重定位请求哈希并更新 last_merge，否则只更新 last_merge。
 // 名称：elv_merged_request
 // 地址：0xc051951c
 // 组件：Linux

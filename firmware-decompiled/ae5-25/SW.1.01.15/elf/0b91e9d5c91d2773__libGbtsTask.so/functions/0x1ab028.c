@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ap_get_dual_mode、has_other_connection 的调用。
+// 功能：实现 CsrBtCmL2caAutoConnectCfmHandler：初始化、分配或创建对象并建立所需关联；调用 FUN_001a9cc0、ap_get_dual_mode、has_other_connection、ap_is_log_enable、get_log_level，使用字符串 "signal connect mode,other addr is connected"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtCmL2caAutoConnectCfmHandler
 // 地址：0x1ab028
 // 组件：libGbtsTask.so

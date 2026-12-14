@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CIDME_GetCidcb、__android_log_print 的调用。
+// 功能：实现 L2CA_GetTpBdAddrFromCid：查询、读取或获取所需数据；调用 CIDME_GetCidcb、ap_is_log_enable、get_log_level、__android_log_print、tbdaddr_copy，使用字符串 "%s"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：L2CA_GetTpBdAddrFromCid
 // 地址：0x2848d4
 // 组件：libGbtsTask.so

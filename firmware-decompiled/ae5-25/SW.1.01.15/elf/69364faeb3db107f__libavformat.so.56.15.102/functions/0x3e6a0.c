@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_opt_get 的调用。
+// 功能：实现 av_probe_input_buffer2：处理相关业务逻辑；调用 av_log、av_opt_get、av_reallocp、FUN_0002f314、avio_read，使用字符串 "Specified probe size value %u cannot be < %u "，并访问全局量 DAT_000b1968，根据条件分支处理。
 // 名称：av_probe_input_buffer2
 // 地址：0x3e6a0
 // 组件：libavformat.so.56.15.102

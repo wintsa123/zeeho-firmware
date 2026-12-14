@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_clear_free、OPENSSL_cleanse 的调用。
+// 功能：实现 CRYPTO_ocb128_cleanup：清理、释放相关资源或注销对象；调用 CRYPTO_clear_free、OPENSSL_cleanse，使用字符串 "crypto/modes/ocb128.c"，根据条件分支处理，读写参数对象字段。
 // 名称：CRYPTO_ocb128_cleanup
 // 地址：0x11f494
 // 组件：libcrypto.so.1.1

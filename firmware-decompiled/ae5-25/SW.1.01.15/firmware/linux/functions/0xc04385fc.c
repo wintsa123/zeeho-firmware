@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、disableIRQinterrupts 的调用。
+// 功能：设置任务组 CPU 权重 shares：加锁后关中断遍历各 CPU 的 cfs_rq，更新 load.weight 并按 shares 重算调度实体权重，最后解锁。
 // 名称：sched_group_set_shares
 // 地址：0xc04385fc
 // 组件：Linux

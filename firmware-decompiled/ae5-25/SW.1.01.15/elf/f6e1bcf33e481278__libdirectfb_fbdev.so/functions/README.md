@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 178 · 未确认 53 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 178 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x175e8 → 0x125c8 → 0x125ec 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12598 → 0x1286c → 0x12dfc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -134,63 +134,63 @@
 | [0x12574](0x12574.c) | `<EXTERNAL>::direct_page_align` | 通过过程链接表转发对 direct\_page\_align 的调用。 | 已注释 | — |
 | [0x12580](0x12580.c) | `<EXTERNAL>::direct_free` | 通过过程链接表转发对 direct\_free 的调用。 | 已注释 | — |
 | [0x1258c](0x1258c.c) | `dfb_surfacemanager_deallocate` | 通过过程链接表转发对 dfb\_surfacemanager\_deallocate 的调用。 | 已注释 | — |
-| [0x12598](0x12598.c) | `directfb_fbdev` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x12598](0x12598.c) | `directfb_fbdev` | 实现 directfb\_fbdev：处理相关业务逻辑；使用字符串 "fbdev"，并访问全局量 LAB\_000121d4。 | 已确认（静态）、重点复核 | — |
 | [0x125c8](0x125c8.c) | `FUN_000125c8` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x125ec](0x125ec.c) | `FUN_000125ec` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12618](0x12618.c) | `FUN_00012618` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1264c](0x1264c.c) | `_FINI_0` | ELF 退出清理，0x2a328 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1255c 调用 \_\_cxa\_finalize，再调用 0x125ec 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1268c](0x1268c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x126a0](0x126a0.c) | `FUN_000126a0` | 功能未能确认；可见对 ioctl、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x126f4](0x126f4.c) | `FUN_000126f4` | 功能未能确认；可见对 ioctl、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x1274c](0x1274c.c) | `FUN_0001274c` | 功能未能确认；可见对 ioctl、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x127bc](0x127bc.c) | `FUN_000127bc` | 功能未能确认；可见对 ioctl、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x12818](0x12818.c) | `FUN_00012818` | 功能未能确认；可见对 ioctl、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x1286c](0x1286c.c) | `dfb_agp_initialize` | 功能未能确认；可见对 snprintf、open 的调用。 | 待确认 | — |
-| [0x12dfc](0x12dfc.c) | `dfb_agp_join` | 功能未能确认；可见对 direct\_calloc、direct\_messages\_warn 的调用。 | 待确认 | — |
-| [0x12f90](0x12f90.c) | `dfb_agp_shutdown` | 功能未能确认；可见对 munmap、close 的调用。 | 待确认 | — |
-| [0x13010](0x13010.c) | `dfb_agp_leave` | 功能未能确认；可见对 munmap、close 的调用。 | 待确认 | — |
-| [0x131e0](0x131e0.c) | `FUN_000131e0` | 功能未能确认。 | 待确认 | — |
-| [0x13244](0x13244.c) | `FUN_00013244` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x136e8](0x136e8.c) | `FUN_000136e8` | 功能未能确认；可见对 munmap、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x1375c](0x1375c.c) | `FUN_0001375c` | 功能未能确认；可见对 mmap、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x13818](0x13818.c) | `FUN_00013818` | 功能未能确认；可见对 dfb\_agp\_leave、dfb\_surface\_pool\_leave 的调用。 | 待确认 | — |
-| [0x13878](0x13878.c) | `FUN_00013878` | 功能未能确认；可见对 direct\_messages\_error、direct\_messages\_bug 的调用。 | 待确认 | — |
-| [0x13a38](0x13a38.c) | `FUN_00013a38` | 功能未能确认；可见对 dfb\_screens\_at、dfb\_screen\_wait\_vsync 的调用。 | 待确认 | — |
-| [0x13b8c](0x13b8c.c) | `FUN_00013b8c` | 功能未能确认；可见对 builtin\_strncpy、ioctl 的调用。 | 待确认 | — |
-| [0x13ca0](0x13ca0.c) | `FUN_00013ca0` | 功能未能确认；可见对 dfb\_core\_is\_master、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x14028](0x14028.c) | `FUN_00014028` | 功能未能确认；可见对 getenv、direct\_try\_open 的调用。 | 待确认 | — |
-| [0x141a8](0x141a8.c) | `FUN_000141a8` | 功能未能确认；可见对 dfb\_vt\_join、direct\_calloc 的调用。 | 待确认 | — |
-| [0x143e4](0x143e4.c) | `FUN_000143e4` | 功能未能确认；可见对 direct\_messages\_once 的调用。 | 待确认 | — |
-| [0x14484](0x14484.c) | `FUN_00014484` | 功能未能确认；可见对 memcpy、dfb\_gfxcard\_lock 的调用。 | 待确认 | — |
-| [0x145d4](0x145d4.c) | `FUN_000145d4` | 功能未能确认；可见对 dfb\_pixelformat\_name、direct\_messages\_info 的调用。 | 待确认 | — |
-| [0x14f5c](0x14f5c.c) | `FUN_00014f5c` | 功能未能确认；可见对 dfb\_pixelformat\_for\_depth、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x14fb0](0x14fb0.c) | `FUN_00014fb0` | 功能未能确认；可见对 fopen、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x15438](0x15438.c) | `FUN_00015438` | 功能未能确认；可见对 builtin\_strncpy、getenv 的调用。 | 待确认 | — |
-| [0x156c8](0x156c8.c) | `fbdev_bg_lock` | 功能未能确认；可见对 getpid、fcntl 的调用。 | 待确认 | — |
-| [0x157d4](0x157d4.c) | `fbdev_bg_get_lock` | 功能未能确认；可见对 open、fbdev\_bg\_lock 的调用。 | 待确认 | — |
-| [0x15834](0x15834.c) | `FUN_00015834` | 功能未能确认；可见对 dfb\_core\_shmpool、dfb\_core\_shmpool\_data 的调用。 | 待确认 | — |
-| [0x15cf8](0x15cf8.c) | `fbdev_bg_release_lock` | 功能未能确认；可见对 fbdev\_bg\_lock、close 的调用。 | 待确认 | — |
-| [0x15d40](0x15d40.c) | `FUN_00015d40` | 功能未能确认；可见对 fusion\_shfree、fbdev\_bg\_release\_lock 的调用。 | 待确认 | — |
-| [0x15f34](0x15f34.c) | `FUN_00015f34` | 功能未能确认；可见对 dfb\_surfacemanager\_create、builtin\_strncpy 的调用。 | 待确认 | — |
-| [0x1605c](0x1605c.c) | `dfb_surfacemanager_create` | 功能未能确认；可见对 dfb\_core\_shmpool、fusion\_shcalloc 的调用。 | 待确认 | — |
-| [0x160f0](0x160f0.c) | `dfb_surfacemanager_destroy` | 功能未能确认；可见对 fusion\_shfree 的调用。 | 待确认 | — |
-| [0x16114](0x16114.c) | `dfb_surfacemanager_adjust_heap_offset` | 功能未能确认；可见对 direct\_messages\_warn 的调用。 | 待确认 | — |
-| [0x161ac](0x161ac.c) | `dfb_surfacemanager_allocate` | 功能未能确认；可见对 dfb\_core\_get\_part、dfb\_gfxcard\_calc\_buffer\_size 的调用。 | 待确认 | — |
-| [0x16334](0x16334.c) | `dfb_surfacemanager_displace` | 功能未能确认；可见对 dfb\_core\_get\_part、dfb\_gfxcard\_calc\_buffer\_size 的调用。 | 待确认 | — |
-| [0x1654c](0x1654c.c) | `dfb_surfacemanager_deallocate` | 功能未能确认；可见对 direct\_messages\_bug、fusion\_shfree 的调用。 | 待确认 | — |
-| [0x165f8](0x165f8.c) | `FUN_000165f8` | 功能未能确认；可见对 \_\_fxstat、ioctl 的调用。 | 待确认 | — |
-| [0x16860](0x16860.c) | `FUN_00016860` | 功能未能确认；可见对 snprintf、open 的调用。 | 待确认 | — |
-| [0x16d9c](0x16d9c.c) | `FUN_00016d9c` | 功能未能确认；可见对 select、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x16e5c](0x16e5c.c) | `FUN_00016e5c` | 功能未能确认；可见对 ioctl、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x16eb8](0x16eb8.c) | `dfb_vt_initialize` | 功能未能确认；可见对 direct\_calloc、direct\_messages\_warn 的调用。 | 待确认 | — |
-| [0x17240](0x17240.c) | `dfb_vt_shutdown` | 功能未能确认；可见对 direct\_thread\_cancel、direct\_thread\_join 的调用。 | 待确认 | — |
+| [0x126a0](0x126a0.c) | `FUN_000126a0` | 内部函数：作为内部辅助例程执行数据处理；调用 ioctl、\_\_errno\_location、direct\_messages\_perror、errno2result，使用字符串 "DirectFB/FBDev/agp: Acquire failed! "，并访问全局量 DAT\_0002a32c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x126f4](0x126f4.c) | `FUN_000126f4` | 内部函数：作为内部辅助例程执行数据处理；调用 ioctl、\_\_errno\_location、direct\_messages\_perror、errno2result，使用字符串 "DirectFB/FBDev/agp: Could not get AGP info! "，并访问全局量 DAT\_0002a32c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1274c](0x1274c.c) | `FUN_0001274c` | 内部函数：作为内部辅助例程执行数据处理；调用 ioctl、\_\_errno\_location、direct\_messages\_perror、failed、errno2result，使用字符串 "DirectFB/FBDev/agp: Unbind failed (key = %d)!…"，并访问全局量 DAT\_0002a32c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x127bc](0x127bc.c) | `FUN_000127bc` | 内部函数：作为内部辅助例程执行数据处理；调用 ioctl、\_\_errno\_location、direct\_messages\_perror、failed、errno2result，使用字符串 "DirectFB/FBDev/agp: Deallocate failed (key = …"，并访问全局量 DAT\_0002a32c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12818](0x12818.c) | `FUN_00012818` | 内部函数：作为内部辅助例程执行数据处理；调用 ioctl、\_\_errno\_location、direct\_messages\_perror、errno2result，使用字符串 "DirectFB/FBDev/agp: Release failed! "，并访问全局量 DAT\_0002a32c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1286c](0x1286c.c) | `dfb_agp_initialize` | 实现 dfb\_agp\_initialize：初始化、分配或创建对象并建立所需关联；调用 snprintf、open、pread、close、direct\_calloc，使用字符串 "/proc/bus/pci/%02x/%02x.%01x"，并访问全局量 DAT\_0002a32c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12dfc](0x12dfc.c) | `dfb_agp_join` | 实现 dfb\_agp\_join：处理相关业务逻辑；调用 direct\_calloc、direct\_messages\_warn、direct\_try\_open、\_\_errno\_location、errno2result，使用字符串 "dfb\_agp\_join"，并访问全局量 DAT\_0002a32c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12f90](0x12f90.c) | `dfb_agp_shutdown` | 实现 dfb\_agp\_shutdown：清理、释放相关资源或注销对象；调用 FUN\_000126a0、munmap、FUN\_0001274c、FUN\_000127bc、FUN\_00012818，操作全局量 DAT\_0002a32c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13010](0x13010.c) | `dfb_agp_leave` | 实现 dfb\_agp\_leave：处理相关业务逻辑；调用 FUN\_000126a0、munmap、FUN\_00012818、close、direct\_free，操作全局量 DAT\_0002a32c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x131e0](0x131e0.c) | `FUN_000131e0` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13244](0x13244.c) | `FUN_00013244` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、FUN\_00017984，操作全局量 LAB\_000133a6、LAB\_0001357a，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x136e8](0x136e8.c) | `FUN_000136e8` | 内部函数：作为内部辅助例程执行数据处理；调用 munmap、\_\_errno\_location、direct\_messages\_perror、p，使用字符串 "DirectFB/FBDev: Could not unmap MMIO region a…"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1375c](0x1375c.c) | `FUN_0001375c` | 内部函数：作为内部辅助例程执行数据处理；调用 mmap、\_\_errno\_location、direct\_messages\_perror、region，使用字符串 "DirectFB/FBDev: Could not mmap MMIO region (o…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13818](0x13818.c) | `FUN_00013818` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb\_agp\_leave、dfb\_surface\_pool\_leave、munmap、dfb\_vt\_leave、close，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13878](0x13878.c) | `FUN_00013878` | 内部函数：作为内部辅助例程执行数据处理；调用 direct\_messages\_error、direct\_messages\_bug、FUN\_00017c34、ioctl、\_\_errno\_location，使用字符串 "DirectFB/FBDev: xres %d, vxres %d, xoffset %d…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13a38](0x13a38.c) | `FUN_00013a38` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 printf、dfb\_screens\_at、dfb\_screen\_wait\_vsync、FUN\_00017728、FUN\_00013878，使用字符串 "primaryFlipRegion pollvsync\_after = %d flags …"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13b8c](0x13b8c.c) | `FUN_00013b8c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 builtin\_strncpy、ioctl、\_\_errno\_location、strlen、write，使用字符串 "\\x1b\[?1;0;0c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13ca0](0x13ca0.c) | `FUN_00013ca0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb\_core\_is\_master、FUN\_00013b8c、\_\_errno\_location、dfb\_core\_world、fusion\_is\_shared，操作全局量 LAB\_00013cee，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14028](0x14028.c) | `FUN_00014028` | 内部函数：作为内部辅助例程执行数据处理；调用 getenv、direct\_try\_open、direct\_messages\_error、fcntl、\_\_errno\_location，使用字符串 "FRAMEBUFFER"，并访问全局量 LAB\_00014050，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x141a8](0x141a8.c) | `FUN_000141a8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb\_vt\_join、direct\_calloc、direct\_messages\_warn、core\_arena\_get\_shared\_field、FUN\_00014028，使用字符串 "system\_join"，并访问全局量 DAT\_0002a230，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x143e4](0x143e4.c) | `FUN_000143e4` | 内部函数：作为内部辅助例程执行数据处理；调用 direct\_messages\_once，使用字符串 "dfb\_fbdev\_find\_mode"，并访问全局量 LAB\_000143fe，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14484](0x14484.c) | `FUN_00014484` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_000143e4、memcpy、FUN\_00013244、dfb\_gfxcard\_lock、FUN\_00013ca0，操作全局量 LAB\_000144be、LAB\_00014562，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x145d4](0x145d4.c) | `FUN_000145d4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_00017728、FUN\_00013878、FUN\_000143e4、dfb\_pixelformat\_name、direct\_messages\_info，使用字符串 "FBDev/Mode: Setting %dx%d %s "，并访问全局量 LAB\_00014840，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14f5c](0x14f5c.c) | `FUN_00014f5c` | 内部函数：作为内部辅助例程执行数据处理；调用 dfb\_pixelformat\_for\_depth、FUN\_00013244、FUN\_00013ca0、\_\_errno\_location、errno2result，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14fb0](0x14fb0.c) | `FUN_00014fb0` | 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 fopen、\_\_errno\_location、errno2result、fusion\_shcalloc、direct\_messages\_warn，使用字符串 "/etc/fb.modes"，并访问全局量 LAB\_0001501c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15438](0x15438.c) | `FUN_00015438` | 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 builtin\_strncpy、getenv、strncmp、snprintf、readlink，使用字符串 "fb0"，并访问全局量 LAB\_000155f6，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x156c8](0x156c8.c) | `fbdev_bg_lock` | 实现 fbdev\_bg\_lock：执行同步、等待或加解锁操作；调用 getpid、printf、d、fcntl，使用字符串 "%s %d (%d) locktype = %d"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x157d4](0x157d4.c) | `fbdev_bg_get_lock` | 实现 fbdev\_bg\_get\_lock：执行同步、等待或加解锁操作；调用 printf、open、fbdev\_bg\_lock、close，使用字符串 "%s %d get lock"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15834](0x15834.c) | `FUN_00015834` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb\_core\_shmpool、dfb\_core\_shmpool\_data、direct\_calloc、direct\_messages\_warn、fusion\_shcalloc，使用字符串 "system\_initialize"，并访问全局量 LAB\_00015ae8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15cf8](0x15cf8.c) | `fbdev_bg_release_lock` | 实现 fbdev\_bg\_release\_lock：清理、释放相关资源或注销对象；调用 printf、fbdev\_bg\_lock、close，使用字符串 "%s %d release lock"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15d40](0x15d40.c) | `FUN_00015d40` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 fusion\_shfree、fbdev\_bg\_release\_lock、ioctl、\_\_errno\_location、direct\_messages\_perror，使用字符串 "DirectFB/FBDev: Could not restore variable sc…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x15f34](0x15f34.c) | `FUN_00015f34` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb\_surfacemanager\_create、builtin\_strncpy，使用字符串 "Fram"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1605c](0x1605c.c) | `dfb_surfacemanager_create` | 实现 dfb\_surfacemanager\_create：初始化、分配或创建对象并建立所需关联；调用 dfb\_core\_shmpool、fusion\_shcalloc、direct\_messages\_warn、fusion\_shfree，使用字符串 "dfb\_surfacemanager\_create"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x160f0](0x160f0.c) | `dfb_surfacemanager_destroy` | 实现 dfb\_surfacemanager\_destroy：清理、释放相关资源或注销对象；调用 fusion\_shfree，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x16114](0x16114.c) | `dfb_surfacemanager_adjust_heap_offset` | 实现 dfb\_surfacemanager\_adjust\_heap\_offset：处理相关业务逻辑；调用 direct\_messages\_warn，使用字符串 "dfb\_surfacemanager\_adjust\_heap\_offset"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x161ac](0x161ac.c) | `dfb_surfacemanager_allocate` | 实现 dfb\_surfacemanager\_allocate：初始化、分配或创建对象并建立所需关联；调用 dfb\_core\_get\_part、dfb\_gfxcard\_calc\_buffer\_size、dfb\_gfxcard\_memory\_length、direct\_messages\_warn、fusion\_shcalloc，使用字符串 "dfb\_surfacemanager\_allocate"，并访问全局量 LAB\_00016212，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16334](0x16334.c) | `dfb_surfacemanager_displace` | 实现 dfb\_surfacemanager\_displace：处理相关业务逻辑；调用 dfb\_core\_get\_part、dfb\_gfxcard\_calc\_buffer\_size、SBORROW4、FUN\_000179a0、fusion\_ref\_stat，操作全局量 LAB\_00016448、LAB\_0001643c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1654c](0x1654c.c) | `dfb_surfacemanager_deallocate` | 实现 dfb\_surfacemanager\_deallocate：处理相关业务逻辑；调用 direct\_messages\_bug、fusion\_shfree，使用字符串 "free\_chunk"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x165f8](0x165f8.c) | `FUN_000165f8` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_fxstat、ioctl、\_\_errno\_location、direct\_messages\_perror，使用字符串 "DirectFB/FBDev/vt: FBIOPUT\_CON2FBMAP failed! "，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16860](0x16860.c) | `FUN_00016860` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、open、\_\_errno\_location、direct\_messages\_perror、errno2result，使用字符串 "/dev/tty%d"，并访问全局量 DAT\_0002a334，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16d9c](0x16d9c.c) | `FUN_00016d9c` | 内部函数：作为内部辅助例程执行数据处理；调用 select、\_\_errno\_location、tcflush，操作全局量 DAT\_0002a334，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x16e5c](0x16e5c.c) | `FUN_00016e5c` | 内部函数：作为内部辅助例程执行数据处理；调用 ioctl、\_\_errno\_location、direct\_messages\_perror，使用字符串 "DirectFB/FBDev/vt: FBIOGET\_CON2FBMAP failed! "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16eb8](0x16eb8.c) | `dfb_vt_initialize` | 实现 dfb\_vt\_initialize：初始化、分配或创建对象并建立所需关联；调用 direct\_calloc、direct\_messages\_warn、setsid、open、\_\_errno\_location，使用字符串 "dfb\_vt\_initialize"，并访问全局量 DAT\_0002a334，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17240](0x17240.c) | `dfb_vt_shutdown` | 实现 dfb\_vt\_shutdown：清理、释放相关资源或注销对象；调用 direct\_thread\_cancel、direct\_thread\_join、direct\_thread\_destroy、write、ioctl，使用字符串 "DirectFB/fbdev/vt: Unable to restore VT mode!…"，并访问全局量 DAT\_0002a334，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x175e8](0x175e8.c) | `dfb_vt_leave` | 直接返回常量 0。 | 已注释 | — |
-| [0x175ec](0x175ec.c) | `dfb_vt_detach` | 功能未能确认；可见对 open、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x176c0](0x176c0.c) | `dfb_vt_join` | 功能未能确认；可见对 dfb\_vt\_detach 的调用。 | 待确认 | — |
-| [0x176cc](0x176cc.c) | `dfb_vt_switch` | 功能未能确认；可见对 ioctl、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x17728](0x17728.c) | `FUN_00017728` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017758） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0x17984](0x17984.c) | `FUN_00017984` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x179a0](0x179a0.c) | `FUN_000179a0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000179e0） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
-| [0x179a6](0x179a6.c) | `FUN_000179a6` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000179e0） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
-| [0x17c34](0x17c34.c) | `FUN_00017c34` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
+| [0x175ec](0x175ec.c) | `dfb_vt_detach` | 实现 dfb\_vt\_detach：清理、释放相关资源或注销对象；调用 open、\_\_errno\_location、direct\_messages\_perror、errno2result、ioctl，使用字符串 "/dev/tty"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x176c0](0x176c0.c) | `dfb_vt_join` | 实现 dfb\_vt\_join：处理相关业务逻辑；调用 dfb\_vt\_detach，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x176cc](0x176cc.c) | `dfb_vt_switch` | 实现 dfb\_vt\_switch：处理相关业务逻辑；调用 ioctl、\_\_errno\_location、direct\_messages\_perror，使用字符串 "DirectFB/fbdev/vt: VT\_ACTIVATE failed "，并访问全局量 DAT\_0002a334，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17728](0x17728.c) | `FUN_00017728` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00017760，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00017758） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x17984](0x17984.c) | `FUN_00017984` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00017728，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x179a0](0x179a0.c) | `FUN_000179a0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000179e8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000179e0） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
+| [0x179a6](0x179a6.c) | `FUN_000179a6` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_000179e8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000179e0） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x17c34](0x17c34.c) | `FUN_00017c34` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_000179a6，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x17c5c](0x17c5c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

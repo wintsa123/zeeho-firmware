@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、getifaddrs 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fwrite、FUN_00022068、getifaddrs、memcmp、perror，使用字符串 "ERROR: Unsupported address family"，并访问全局量 LAB_000225a2，根据条件分支处理。
 // 名称：FUN_00022490
 // 地址：0x22490
 // 组件：libimobiledevice-1.0.so.6.0.1

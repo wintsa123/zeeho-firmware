@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__detail::_Prime_rehash_policy::_M_need_rehash、_M_rehash 的调用。
+// 功能：std::_Hashtable<int,pair<int,int>>::_M_insert_unique_node，插入唯一节点并必要时扩容。
 // 名称：_M_insert_unique_node
 // 地址：0x5d954
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取 unique_ptr<ClientBootstrapCallbackData> 的删除器：返回 __uniq_ptr_impl 中的 default_delete。
 // 名称：_M_deleter
 // 地址：0x3fcefe
 // 组件：libaws-cpp-sdk-core.so

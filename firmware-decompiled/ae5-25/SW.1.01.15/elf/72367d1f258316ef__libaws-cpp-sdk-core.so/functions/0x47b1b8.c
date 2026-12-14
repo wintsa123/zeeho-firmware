@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：调用公私钥签名回调对摘要签名
 // 名称：FUN_0047b1b8
 // 地址：0x47b1b8
 // 组件：libaws-cpp-sdk-core.so

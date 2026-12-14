@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 LZCOUNT、FUN_00077958、VectorShiftRight、SBORROW4、FUN_003e8544，操作全局量 LAB_0010a5ae、DAT_0043f3a0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0010a53c
 // 地址：0x10a53c
 // 组件：libavcodec.so.56.13.100

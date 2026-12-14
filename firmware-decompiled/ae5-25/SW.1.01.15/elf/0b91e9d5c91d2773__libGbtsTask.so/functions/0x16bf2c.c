@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetUint32、CsrSchedTimerCancel 的调用。
+// 功能：实现 CsrBtAvrcpCmModeChangeIndHandler：处理相关业务逻辑；调用 CsrCmnListSearchOffsetUint32、CsrSchedTimerCancel、CsrBtCml2caModeChangeReq_struct、CsrBtCmPutMessageDownstream、CsrSchedTimerSet，操作全局量 DAT_002dc6c0，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpCmModeChangeIndHandler
 // 地址：0x16bf2c
 // 组件：libGbtsTask.so

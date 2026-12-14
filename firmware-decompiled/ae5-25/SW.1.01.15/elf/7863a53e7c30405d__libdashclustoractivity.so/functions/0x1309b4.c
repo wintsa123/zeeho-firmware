@@ -1,4 +1,4 @@
-// 功能：功能未能确认；PkwhDataInfo RightOperator 中可见请求重绘，间接调用目标待核。
+// 功能：PkwhDataInfo::RightOperator：读取配置字 0x19，local_18=(byte&3)>>1 为默认模式值；当该字节 bit1 为 0 时把 this+0x1ac 的当前模式加一（超过 2 则回绕到默认模式值），写回后以该模式值构造 QSharedPointer 调用虚函数 +0x100 应用模式并刷新界面。
 // 名称：RightOperator
 // 地址：0x1309b4
 // 组件：libdashclustoractivity.so

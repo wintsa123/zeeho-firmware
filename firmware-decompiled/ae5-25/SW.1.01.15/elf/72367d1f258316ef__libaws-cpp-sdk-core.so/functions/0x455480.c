@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_channel_shutdown 的调用。
+// 功能：TLS 协商结果回调：成功后执行连接设置，否则关闭通道
 // 名称：FUN_00455480
 // 地址：0x455480
 // 组件：libaws-cpp-sdk-core.so

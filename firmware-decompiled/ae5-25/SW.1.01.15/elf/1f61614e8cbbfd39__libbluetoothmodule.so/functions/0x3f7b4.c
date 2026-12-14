@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询播放器信息（设备地址及两个索引/参数）。
 // 名称：BTAudioIMPL_getPlayerInfo
 // 地址：0x3f7b4
 // 组件：libbluetoothmodule.so

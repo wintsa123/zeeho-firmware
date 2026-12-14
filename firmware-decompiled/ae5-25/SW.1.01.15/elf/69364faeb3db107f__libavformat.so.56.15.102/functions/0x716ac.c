@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_tree_node_alloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_mallocz、av_tree_node_alloc、av_freep、av_tree_insert、av_free，操作全局量 LAB_000715a8_1，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000716ac
 // 地址：0x716ac
 // 组件：libavformat.so.56.15.102

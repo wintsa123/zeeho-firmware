@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：一次性初始化 Fast Open 全局密钥：用 __do_once 保证仅执行一次，get_random_bytes 生成初始密钥并调用 tcp_fastopen_reset_cipher 安装。
 // 名称：tcp_fastopen_init_key_once
 // 地址：0xc066fd10
 // 组件：Linux

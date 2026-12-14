@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验链表节点的 next 反向链接是否一致，即 node.next->prev == node。
 // 名称：FUN_00407b68
 // 地址：0x407b68
 // 组件：libaws-cpp-sdk-core.so

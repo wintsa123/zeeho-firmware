@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsSceneEvent::widget、QMatrix::map 的调用。
+// 功能：实现 processEvent：解析输入并执行相应处理流程；调用 QWidgetTextControl::processEvent、FUN_4186e10c、FUN_4186e0fe、QGraphicsSceneEvent::widget、FUN_4190cd5a，操作全局量 LAB_4190d058、LAB_4190d1b8，按多分支选择处理路径，读写参数对象字段。
 // 名称：processEvent
 // 地址：0x4190d040
 // 组件：libQt5Widgets.so.5.3.2

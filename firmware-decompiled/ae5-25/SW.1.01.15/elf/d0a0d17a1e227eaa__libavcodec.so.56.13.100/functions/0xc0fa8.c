@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorShiftRight、FUN_003e8544、av_log，使用字符串 "Invalid quant "，并访问全局量 LAB_000c1108，根据条件分支处理。
 // 名称：FUN_000c0fa8
 // 地址：0xc0fa8
 // 组件：libavcodec.so.56.13.100

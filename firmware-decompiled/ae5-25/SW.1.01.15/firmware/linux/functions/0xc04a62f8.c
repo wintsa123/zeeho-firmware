@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockref_get 的调用。
+// 功能：建立 mountpoint 与子挂载的关联：递增 mountpoint 和父 mount 引用计数、对 mountpoint 的 dentry 取引用，写入子挂载的 mnt_mountpoint/mnt_parent/mnt_mp 并把子挂载挂入 mountpoint 的挂载链表
 // 名称：mnt_set_mountpoint
 // 地址：0xc04a62f8
 // 组件：Linux

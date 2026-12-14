@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdcGetAttribute 的调用。
+// 功能：实现 CsrBtSdcGetUint32Direct：查询、读取或获取所需数据；调用 CsrBtSdcGetAttribute、__stack_chk_fail，操作全局量 LAB_0028fe58，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSdcGetUint32Direct
 // 地址：0x28fe20
 // 组件：libGbtsTask.so

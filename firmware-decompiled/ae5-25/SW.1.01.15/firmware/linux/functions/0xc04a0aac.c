@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_lru_del、warn_slowpath_null 的调用。
+// 功能：shrink_dentry_list 的 d_walk 回调：遇到 DCACHE_SHRINK_LIST 的 dentry 则计数；未标记的尝试 d_lru_del 后加入 dispose 链表，遇到被引用节点则跳过。
 // 名称：select_collect
 // 地址：0xc04a0aac
 // 组件：Linux

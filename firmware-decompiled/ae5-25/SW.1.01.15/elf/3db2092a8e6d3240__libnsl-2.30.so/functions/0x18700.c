@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、nis_leaf_of_r 的调用。
+// 功能：实现 nis_print_group_entry：输出日志或调试信息；调用 strlen、nis_leaf_of_r、__stpcpy、builtin_strncpy、nis_domain_of_r，使用字符串 "zotypes"，并访问全局量 LAB_000188ee，根据条件分支处理。
 // 名称：nis_print_group_entry
 // 地址：0x18700
 // 组件：libnsl-2.30.so

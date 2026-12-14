@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、snprintf 的调用。
+// 功能：实现 phydm_dig_debug：输出日志或调试信息；调用 memset、strcmp、snprintf、sscanf、phydm_fw_dm_ctrl_en，使用字符串 "{0} {en} fa_th[0] fa_th[1] fa_th[2] "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_dig_debug
 // 地址：0xd5052
 // 组件：8733bs.ko

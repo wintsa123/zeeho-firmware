@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：确定性随机位生成器（DRBG）：创建并实例化 DRBG 内部加密上下文；先检查 param_1、param_2、param_3 是否为空；主要调用 EVP_CIPHER_CTX_new、EVP_CIPHER_CTX_reset、EVP_aes_128_ecb、EVP_EncryptInit_ex；失败返回 -1。
 // 名称：FUN_00505ee4
 // 地址：0x505ee4
 // 组件：libaws-cpp-sdk-core.so

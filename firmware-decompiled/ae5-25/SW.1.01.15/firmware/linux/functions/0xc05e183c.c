@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、gether_disconnect 的调用。
+// 功能：NCM 功能禁用：打印 ncm deactivated 日志；若 gether 端口已连接则置断开标志 +0x10c、清发送计数 +0xd0 并调用 gether_disconnect 断开网络链路；若通知端点已启用则 usb_ep_disable 并清端点 private_data 与请求计数；最后调用 iap_disc 清理 IAP 断开状态。
 // 名称：ncm_disable
 // 地址：0xc05e183c
 // 组件：Linux

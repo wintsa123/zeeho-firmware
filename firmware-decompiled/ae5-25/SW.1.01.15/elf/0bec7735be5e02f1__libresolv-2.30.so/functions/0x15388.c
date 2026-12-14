@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、malloc、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，使用字符串 "anscp != NULL || ansp2 == NULL"，并访问全局量 LAB_0001569c，根据条件分支处理。
 // 名称：FUN_00015388
 // 地址：0x15388
 // 组件：libresolv-2.30.so

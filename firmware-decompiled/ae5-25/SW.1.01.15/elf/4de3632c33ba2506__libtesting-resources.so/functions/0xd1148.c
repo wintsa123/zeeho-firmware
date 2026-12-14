@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：通过 __normal_iterator<TestEventListener**>::base 取出 vector<TestEventListener*> 迭代器的底层裸指针。
 // 名称：__niter_base<testing::TestEventListener**,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>
 // 地址：0xd1148
 // 组件：libtesting-resources.so

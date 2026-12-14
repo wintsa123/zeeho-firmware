@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedTaskQueueGet 的调用。
+// 功能：实现 CsrBtSppInit：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、CsrSchedTaskQueueGet、ap_get_module、CsrBtScSetSecInLevel，使用字符串 "%s serverChannel:%d,myAppHandle:%d"，并访问全局量 DAT_0047f270，根据条件分支处理。
 // 名称：CsrBtSppInit
 // 地址：0x17fa24
 // 组件：libGbtsTask.so

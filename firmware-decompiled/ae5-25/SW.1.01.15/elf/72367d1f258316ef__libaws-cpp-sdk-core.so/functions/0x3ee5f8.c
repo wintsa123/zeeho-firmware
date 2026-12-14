@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、shared_ptr 的调用。
+// 功能：构造 CredentialsProvider 包装对象的 shared_ptr：aws_mem_acquire 0x14 字节，placement 构造 CredentialsProvider(aws_credentials_provider*,aws_allocator*)，配 lambda 删除器。
 // 名称：MakeShared<Aws::Crt::Auth::CredentialsProvider,aws_credentials_provider*&,aws_allocator*&>
 // 地址：0x3ee5f8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；工作队列的准备路径（workqueue_prepare_cpu），调用 create_worker。
+// 功能：CPU 上线准备回调：为该 CPU 关联的池创建初始 worker，确保迁移后的工作队列有可运行的执行线程。
 // 名称：workqueue_prepare_cpu
 // 地址：0xc042d6c0
 // 组件：Linux

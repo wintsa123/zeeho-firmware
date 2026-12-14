@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_0007ac92 的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_0003cd9c、FUN_00030da4、FUN_00011e66、FUN_00030dca，使用字符串 "uDNS_SendNATMsg called unexpectedly with NULL…"，并访问全局量 DAT_0007ac92，根据条件分支处理。
 // 名称：FUN_00029abc
 // 地址：0x29abc
 // 组件：mdnsd

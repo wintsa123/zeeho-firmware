@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、QMessageLogger::debug 的调用。
+// 功能：CfcpControl::write(vector const&)：通过 ioctl(fd, 0x4512, vector.data()) 向 CFCP 设备写入数据；成功返回 vector 字节长度，失败打印 errno 并返回 ioctl 返回值。
 // 名称：write
 // 地址：0x3e52c
 // 组件：libapis.so.1.0.0

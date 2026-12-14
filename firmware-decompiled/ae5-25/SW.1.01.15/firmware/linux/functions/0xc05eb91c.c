@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_for_each_child 的调用。
+// 功能：向 I2C 适配器下的所有 client 发送 command 回调：通过 device_for_each_child 遍历，回调中调用 i2c_cmd。
 // 名称：i2c_clients_command
 // 地址：0xc05eb91c
 // 组件：Linux

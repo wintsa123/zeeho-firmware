@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_getsockopt、__get_user_4 的调用。
+// 功能：原始套接字 getsockopt：非 IPPROTO_RAW 转交 ip_getsockopt；IP_HDRINCL 选项从 inet 私有区复制头部模板并回写长度与数据。
 // 名称：raw_getsockopt
 // 地址：0xc06715d0
 // 组件：Linux

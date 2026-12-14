@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::indexOf 的调用。
+// 功能：SetupSpekTest::changeSource：根据按钮文本是否包含 Add 切换扬声器声源索引（0–2 循环），并调用 setSourceType 应用。
 // 名称：changeSource
 // 地址：0x8d01c
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp 的调用。
+// 功能：实现 do_move_forward：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段。
 // 名称：do_move_forward
 // 地址：0x2d994
 // 组件：libfileplayer_service.so

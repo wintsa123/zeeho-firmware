@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lower_bound 的调用。
+// 功能：map<int,string>::lower_bound：转调内部红黑树的 lower_bound，返回首个键不小于给定 int 的条目。
 // 名称：lower_bound
 // 地址：0x34940a
 // 组件：libaws-cpp-sdk-core.so

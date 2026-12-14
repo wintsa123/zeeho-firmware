@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 & 0x1c 分派处理分支。
+// 功能：实现 dm_acl_find_physical_transport_by_flags：查询、读取或获取所需数据；调用 block，按多分支选择处理路径。
 // 名称：dm_acl_find_physical_transport_by_flags
 // 地址：0x2644c0
 // 组件：libGbtsTask.so

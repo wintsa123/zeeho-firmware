@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_send、l2cap_request_can_send_now_event 的调用。
+// 功能：构造并发送 AVDTP/A2DP 命令或响应包：分配事务标签、写信令头与可选参数，经 l2cap_send 发送并请求发送机会。
 // 名称：FUN_000662b8
 // 地址：0x662b8
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、_rtw_free_network 的调用。
+// 功能：实现 _rtw_free_network_queue：清理、释放相关资源或注销对象；调用 rtw_end_of_queue_search、_rtw_free_network、__local_bh_enable_ip，包含循环遍历，读写参数对象字段。
 // 名称：_rtw_free_network_queue
 // 地址：0x26ebc
 // 组件：8733bs.ko

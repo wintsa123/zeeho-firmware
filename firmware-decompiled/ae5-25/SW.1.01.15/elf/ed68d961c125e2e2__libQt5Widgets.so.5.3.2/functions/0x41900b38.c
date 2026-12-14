@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar2 + 0x4c 处的函数指针间接调用。
+// 功能：实现 widgetForAction：处理相关业务逻辑；调用 QToolBar::widgetForAction、FUN_41901b2e，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：widgetForAction
 // 地址：0x41900b38
 // 组件：libQt5Widgets.so.5.3.2

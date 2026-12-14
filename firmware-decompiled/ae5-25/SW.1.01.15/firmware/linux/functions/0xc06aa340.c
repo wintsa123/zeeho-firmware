@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_dev_mc_inc 的调用。
+// 功能：创建代理 NDISC 邻居项时按目标地址加入代理组播组。
 // 名称：pndisc_constructor
 // 地址：0xc06aa340
 // 组件：Linux

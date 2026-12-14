@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_4 写入 iVar3 偏移 0x20 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ed6e4、FUN_000eb6a0、FUN_000eb66c、FUN_000ebc0c、FUN_000e2b10，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000ebc7c
 // 地址：0xebc7c
 // 组件：libasan.so.5.0.0

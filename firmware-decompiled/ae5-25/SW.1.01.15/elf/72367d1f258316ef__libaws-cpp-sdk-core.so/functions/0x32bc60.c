@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回响应对象中保存的发起请求 shared_ptr<const HttpRequest> 的解引用结果
 // 名称：GetOriginatingRequest
 // 地址：0x32bc60
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupNcmTest::clickedServer：先重置服务端按钮状态，再按按钮文本 S_UDP/S_TCP/S_STOP 分发调用 NCM 控制对象虚方法（vtable+0x9c/+0x98/+0xa0），成功时读取 /var/ipt.log 显示结果，失败打印 UDP/TCP Server ok/faile 提示；TCP 启动时提示 Please wait a moment then press <stop> button。
 // 名称：clickedServer
 // 地址：0x9f914
 // 组件：libsetupviews.so.1.0.0

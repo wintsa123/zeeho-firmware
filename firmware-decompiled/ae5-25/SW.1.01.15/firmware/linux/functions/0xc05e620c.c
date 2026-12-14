@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的注销路径（__input_unregister_device），调用 mutex_lock、mutex_unlock、input_dev_release_keys_part_0。
+// 功能：注销输入设备内部实现：锁保护摘除设备并清理按键状态，停定时器、唤醒等待者、device_del 后释放。
 // 名称：__input_unregister_device
 // 地址：0xc05e620c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios::eof、std::istream::peek 的调用。
+// 功能：检查请求体流是否到 EOF，未到末尾时先 peek 再解除 curl 暂停，始终返回 0
 // 名称：FUN_0032957a
 // 地址：0x32957a
 // 组件：libaws-cpp-sdk-core.so

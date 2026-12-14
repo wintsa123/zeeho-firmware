@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 renameat、coprocessor_movefromRt 的调用。
+// 功能：实现 renameat2：处理相关业务逻辑；调用 renameat、FUN_41d88d10、coprocessor_movefromRt，根据条件分支处理，返回处理结果。
 // 名称：renameat2
 // 地址：0x41da7614
 // 组件：libc-2.30.so

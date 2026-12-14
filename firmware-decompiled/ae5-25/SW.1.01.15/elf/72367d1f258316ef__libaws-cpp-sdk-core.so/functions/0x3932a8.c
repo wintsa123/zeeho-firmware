@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__atomic_base::operator_cast_to_long_long、__assert_fail 的调用。
+// 功能：UnlockWriter：释放独占写锁并唤醒等待的读者/写者。
 // 名称：UnlockWriter
 // 地址：0x3932a8
 // 组件：libaws-cpp-sdk-core.so

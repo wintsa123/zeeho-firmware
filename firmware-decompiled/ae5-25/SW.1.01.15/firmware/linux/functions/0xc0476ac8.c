@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、kmem_cache_free 的调用。
+// 功能：批量释放 slab 对象：遍历指针数组逐个 kmem_cache_free/kfree 并对失败项计数。
 // 名称：__kmem_cache_free_bulk
 // 地址：0xc0476ac8
 // 组件：Linux

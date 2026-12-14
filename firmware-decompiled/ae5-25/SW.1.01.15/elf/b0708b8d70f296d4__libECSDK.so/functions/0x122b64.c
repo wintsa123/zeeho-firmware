@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。
+// 功能：实现 eventLoop：构造异常对象并抛出异常；调用 block、CarbitECSDK::EventManager::eventLoop、ecLog、DataMemoryBarrier、ECContext::getGlobalLoop，使用字符串 "DEBUG"，并访问全局量 LAB_00122b9a，按多分支选择处理路径。
 // 名称：eventLoop
 // 地址：0x122b64
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qUnregisterResourceData 的调用。
+// 功能：qCleanupResources_images：Qt 静态资源清理函数（images 资源），调用 qUnregisterResourceData(1,"","","") 并返回 1。
 // 名称：qCleanupResources_images
 // 地址：0x17c4d8
 // 组件：libdashclustoractivity.so

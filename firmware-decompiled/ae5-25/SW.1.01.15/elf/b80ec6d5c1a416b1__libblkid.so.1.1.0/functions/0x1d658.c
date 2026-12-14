@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、blkid_probe_all 的调用。
+// 功能：实现 blkid_find_dev_with_tag：查询、读取或获取所需数据；调用 FUN_0001be48、getpid、fprintf、FUN_0001cfc8、FUN_0001d000，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_0004f5b4，根据条件分支处理。
 // 名称：blkid_find_dev_with_tag
 // 地址：0x1d658
 // 组件：libblkid.so.1.1.0

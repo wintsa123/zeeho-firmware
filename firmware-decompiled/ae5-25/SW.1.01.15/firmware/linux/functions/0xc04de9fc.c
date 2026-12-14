@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的复制路径（fuse_copy_do），调用 warn_slowpath_null。
+// 功能：在请求页与用户 iovec 之间搬运一段数据：按页内偏移计算内核地址并用 mmiocpy 拷贝，方向由拷贝状态决定，完成后扣减剩余长度。
 // 名称：fuse_copy_do
 // 地址：0xc04de9fc
 // 组件：Linux

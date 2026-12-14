@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QByteArray::QByteArray 的调用。
+// 功能：实现 assignProperty：设置、写入或发送数据；调用 QState::assignProperty、QMessageLogger::warning、FUN_415c832e、QByteArray::QByteArray、memcmp，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 LAB_415c938c，根据条件分支处理。
 // 名称：assignProperty
 // 地址：0x415c92e2
 // 组件：libQt5Core.so.5.3.2

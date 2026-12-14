@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、LogMsgWithLevel 的调用。
+// 功能：实现 mDNSPlatformSendUDP：中止执行流程或报告断言失败；调用 __assert_fail、LogMsgWithLevel、sendto、__errno_location、strerror，使用字符串 "m != NULL"，并访问全局量 LAB_00147724，根据条件分支处理。
 // 名称：mDNSPlatformSendUDP
 // 地址：0x147698
 // 组件：libECSDK.so

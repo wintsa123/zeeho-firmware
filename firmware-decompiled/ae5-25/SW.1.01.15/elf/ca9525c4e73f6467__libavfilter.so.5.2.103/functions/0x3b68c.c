@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、av_mallocz 的调用。
+// 功能：实现 avfilter_graph_queue_command：处理相关业务逻辑；调用 strcmp、av_mallocz、av_strdup，使用字符串 "all"，根据条件分支处理，包含循环遍历。
 // 名称：avfilter_graph_queue_command
 // 地址：0x3b68c
 // 组件：libavfilter.so.5.2.103

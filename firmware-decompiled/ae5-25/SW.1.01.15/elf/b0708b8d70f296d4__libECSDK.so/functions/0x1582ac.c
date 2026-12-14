@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、__errno_location 的调用。
+// 功能：实现 ReadDDNSSettingsFromConfFile：查询、读取或获取所需数据；调用 memset、fopen、__errno_location、LogMsgWithLevel、FUN_00158100，使用字符串 "ERROR: Config file exists, but cannot be open…"，并访问全局量 LAB_00158370，根据条件分支处理。
 // 名称：ReadDDNSSettingsFromConfFile
 // 地址：0x1582ac
 // 组件：libECSDK.so

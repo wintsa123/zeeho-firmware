@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 _pthread_cleanup_push：清理、释放相关资源或注销对象；调用 coprocessor_movefromRt，读写参数对象字段。
 // 名称：_pthread_cleanup_push
 // 地址：0x420fd758
 // 组件：libpthread-2.30.so

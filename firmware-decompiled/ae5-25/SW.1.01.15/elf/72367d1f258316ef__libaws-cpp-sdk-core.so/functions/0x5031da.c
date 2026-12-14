@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：Diffie-Hellman 密钥交换：解析 PKCS#3 DER 编码并生成 DH 参数；先检查 param_1 是否为空；把结果写入输出参数 *param_2、*param_1；主要调用 DH_size；失败返回 -1。
 // 名称：FUN_005031da
 // 地址：0x5031da
 // 组件：libaws-cpp-sdk-core.so

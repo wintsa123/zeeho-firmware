@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QPersistentModelIndex::operator_cast_to_QModelIndex_ 的调用。
+// 功能：实现 moveCursor：复制、移动或整理数据；调用 QListView::moveCursor、QAbstractItemView::currentIndex、FUN_418cd85a、QPersistentModelIndex::operator_cast_to_QModelIndex_、FUN_419353d4，操作全局量 LAB_41933328，按多分支选择处理路径，包含循环遍历。
 // 名称：moveCursor
 // 地址：0x41932fb0
 // 组件：libQt5Widgets.so.5.3.2

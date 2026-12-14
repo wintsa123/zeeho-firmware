@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000ab0dc、FUN_000ab184、VectorShiftRight、memset、FUN_000a8fe0，使用字符串 "ELF section name out of range"，并访问全局量 LAB_000a9f56，根据条件分支处理。
 // 名称：FUN_000a9f0c
 // 地址：0xa9f0c
 // 组件：libgfortran.so.5.0.0

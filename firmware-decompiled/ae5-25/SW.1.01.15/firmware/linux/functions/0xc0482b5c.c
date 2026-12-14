@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 v7_flush_kern_cache_all、vunmap_page_range 的调用。
+// 功能：解除内核虚拟区间 [addr,addr+size) 映射：按配置先 v7_flush_kern_cache_all，再 vunmap_page_range 清页表，最后 v7wbi_flush_kern_tlb_range 刷内核 TLB。
 // 名称：unmap_kernel_range
 // 地址：0xc0482b5c
 // 组件：Linux

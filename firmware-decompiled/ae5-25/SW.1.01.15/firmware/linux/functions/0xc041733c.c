@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断设备是否属于无需 memset 的 coherent 池：匹配三个固定设备描述指针
 // 名称：skip_dma_clear_buffer
 // 地址：0xc041733c
 // 组件：Linux

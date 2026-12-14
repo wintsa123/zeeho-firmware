@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的打开路径（fuse_open_common），调用 generic_file_open、down_write、fuse_set_nowrite。
+// 功能：FUSE 通用打开流程：先做 generic_file_open；对带原子截断标志的打开在 inode 写锁与 nowrite 保护下执行 fuse_do_open，成功后调用 fuse_finish_open。
 // 名称：fuse_open_common
 // 地址：0xc04e4d64
 // 组件：Linux

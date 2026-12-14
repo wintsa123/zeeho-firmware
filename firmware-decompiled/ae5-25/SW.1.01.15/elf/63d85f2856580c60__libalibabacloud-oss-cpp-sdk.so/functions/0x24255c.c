@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_regex_error、_M_transform 的调用。
+// 功能：实现 _M_make_range：处理相关业务逻辑；调用 __throw_regex_error、_M_transform、make_pair<std::__cxx11::string,std::__cxx11::string>、push_back、pair，使用字符串 "Invalid range in bracket expression."，根据条件分支处理，返回处理结果。
 // 名称：_M_make_range
 // 地址：0x24255c
 // 组件：libalibabacloud-oss-cpp-sdk.so

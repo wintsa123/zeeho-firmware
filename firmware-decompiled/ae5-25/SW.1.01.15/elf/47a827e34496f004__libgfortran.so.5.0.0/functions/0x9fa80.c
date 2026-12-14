@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error、__aeabi_idiv 的调用。
+// 功能：实现 _gfortran_pack：转换、编码或序列化数据；调用 _gfortran_runtime_error、FUN_0002262c、FUN_000229a8、__aeabi_idiv、FUN_0009f608，使用字符串 "Funny sized logical array"，并访问全局量 DAT_000c49cc，按多分支选择处理路径。
 // 名称：_gfortran_pack
 // 地址：0x9fa80
 // 组件：libgfortran.so.5.0.0

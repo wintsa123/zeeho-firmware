@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 ActivateContext：处理相关业务逻辑；调用 DirectFB::ILayer_Requestor::ActivateContext、fusion_call_execute3、direct_messages_derror、CoreLayer_Call，使用字符串 "%s: CoreLayer_Call( CoreLayer_ActivateContext…"，根据条件分支处理，读写参数对象字段。
 // 名称：ActivateContext
 // 地址：0x3cf74
 // 组件：libdirectfb-1.6.so.0.3.0

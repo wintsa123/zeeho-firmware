@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_alloc_and_init、h5_enqueue 的调用。
+// 功能：实现 hci_h5_send_cmd：设置、写入或发送数据；调用 skb_alloc_and_init、h5_enqueue、FUN_00019070、opcode、h5_stop_hw_init_ready_timer，使用字符串 "HCI Command opcode(0x%04X)"，根据条件分支处理，返回处理结果。
 // 名称：hci_h5_send_cmd
 // 地址：0x1b080
 // 组件：libbt-vendor.so

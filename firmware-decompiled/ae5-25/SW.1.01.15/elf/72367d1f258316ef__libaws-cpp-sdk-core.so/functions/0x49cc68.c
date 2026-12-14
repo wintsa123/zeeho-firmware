@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0049c748、FUN_004c14e0。
+// 功能：释放连接持有的全部子资源，清理 I/O 并释放连接对象
 // 名称：s2n_connection_free
 // 地址：0x49cc68
 // 组件：libaws-cpp-sdk-core.so

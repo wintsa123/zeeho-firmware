@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的移除路径（__scsi_remove_device），调用 scsi_device_set_state、bsg_unregister_queue、device_unregister。
+// 功能：SCSI 设备注销主体：跳过已关闭设备，将设备状态依次置为取消/离线并注销 bsg 队列、从设备和 transport 层删除，随后清理请求队列、取消工作项、调用主机模板销毁回调并释放 target 引用。
 // 名称：__scsi_remove_device
 // 地址：0xc059df54
 // 组件：Linux

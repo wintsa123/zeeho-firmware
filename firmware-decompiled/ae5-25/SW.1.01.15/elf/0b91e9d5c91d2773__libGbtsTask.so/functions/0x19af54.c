@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、memcpy 的调用。
+// 功能：实现 CsrBtCmEirAddServiceRecord：设置、写入或发送数据；调用 CsrPmemAlloc、memcpy、CsrPmemFree、CsrBtCmEirUpdateManufacturerDataReqSend、__stack_chk_fail，操作全局量 LAB_0019affc、LAB_0019af8e，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmEirAddServiceRecord
 // 地址：0x19af54
 // 组件：libGbtsTask.so

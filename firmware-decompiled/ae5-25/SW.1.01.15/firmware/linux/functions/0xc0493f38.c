@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_genocide、generic_shutdown_super 的调用。
+// 功能：销毁 litter 超级块：若超级块活跃则 d_genocide 清除全部 dentry，再通用卸载并释放匿名设备号
 // 名称：kill_litter_super
 // 地址：0xc0493f38
 // 组件：Linux

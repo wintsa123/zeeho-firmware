@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见查找子串的操作。
+// 功能：判断 C 字符串 needle 是否为 haystack 的子串，空指针按相等语义处理。
 // 名称：FUN_000a9bd4
 // 地址：0xa9bd4
 // 组件：libtesting-resources.so

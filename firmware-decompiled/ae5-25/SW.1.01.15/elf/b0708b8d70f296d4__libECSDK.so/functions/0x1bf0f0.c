@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_mem_ctrl、BIO_s_file 的调用。
+// 功能：实现 CRYPTO_mem_leaks_fp：处理相关业务逻辑；调用 CRYPTO_mem_ctrl、BIO_s_file、BIO_new、BIO_ctrl、CRYPTO_mem_leaks，操作全局量 DAT_00372750，根据条件分支处理。
 // 名称：CRYPTO_mem_leaks_fp
 // 地址：0x1bf0f0
 // 组件：libECSDK.so

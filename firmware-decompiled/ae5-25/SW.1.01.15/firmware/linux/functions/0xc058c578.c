@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_debugfs_init、devres_alloc_node 的调用。
+// 功能：把 regmap 绑定到设备：分配 devres 节点、设置 dev 指针并初始化 debugfs。
 // 名称：regmap_attach_dev
 // 地址：0xc058c578
 // 组件：Linux

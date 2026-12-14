@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、SBORROW4 的调用。
+// 功能：ftruncate 系统调用：__fdget 取得 file，校验可写与文件类型，加 sb 写锁调用 do_truncate 更新长度
 // 名称：do_sys_ftruncate
 // 地址：0xc0490f20
 // 组件：Linux

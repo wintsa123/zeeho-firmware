@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fseek 的调用。
+// 功能：实现 gcoOS_SetPos：设置、写入或发送数据；调用 fseek，返回处理结果。
 // 名称：gcoOS_SetPos
 // 地址：0x36068
 // 组件：libGAL.so

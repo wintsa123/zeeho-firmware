@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OCSP_SERVICELOC_new、X509_NAME_dup 的调用。
+// 功能：实现 OCSP_url_svcloc_new：初始化、分配或创建对象并建立所需关联；调用 OCSP_SERVICELOC_new、X509_NAME_dup、X509V3_EXT_i2d、OPENSSL_sk_new_null、ACCESS_DESCRIPTION_new，操作全局量 LAB_00123030、LAB_00123042，根据条件分支处理，包含循环遍历。
 // 名称：OCSP_url_svcloc_new
 // 地址：0x122fb0
 // 组件：libcrypto.so.1.1

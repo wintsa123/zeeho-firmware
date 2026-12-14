@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_should_stop、init_wait_entry 的调用。
+// 功能：IAP 内核线程：循环检查 kthread_should_stop 正常退出，事件标志 DAT_c084a854 为 0 时在等待队列 0xc084a848 上睡眠；醒来打印状态，处理 IAP 读请求（iap_nuke_read）、usb_ep_queue 发送响应以及通过 class_create/device_create 或 class_destroy/device_destroy 创建或销毁 apple 类下的 mfi_iap_unkown 字符设备节点，必要时调用 ncm_disable 处理断开，最后清事件标志。
 // 名称：iap_task_handle
 // 地址：0xc05e1898
 // 组件：Linux

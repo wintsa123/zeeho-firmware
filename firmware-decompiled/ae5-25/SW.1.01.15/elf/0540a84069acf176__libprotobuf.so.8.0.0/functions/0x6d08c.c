@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FileDescriptorProto::FileDescriptorProto、find 的调用。
+// 功能：实现 TryFindExtensionInFallbackDatabase：查询、读取或获取所需数据；调用 google::protobuf::DescriptorPool::TryFindExtensionInFallbackDatabase、FileDescriptorProto::FileDescriptorProto、find、BuildFileFromDatabase、FileDescriptorProto::~FileDescriptorProto，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：TryFindExtensionInFallbackDatabase
 // 地址：0x6d08c
 // 组件：libprotobuf.so.8.0.0

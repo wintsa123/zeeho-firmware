@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsInvalid、cJSON_Duplicate 的调用。
+// 功能：深拷贝 JSON 值：先排除无效节点（否则上报错误 0x22），再调用 cJSON_Duplicate 递归复制节点及其子节点，分配失败同样上报 0x22 并返回空。
 // 名称：aws_json_value_duplicate
 // 地址：0x568722
 // 组件：libaws-cpp-sdk-core.so

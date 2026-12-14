@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_execute_req_flags、sdev_prefix_printk 的调用。
+// 功能：发送内部 SCSI 命令（如 TUR/MEDIA REMOVAL）并检查 sense，遇到 ILLEGAL REQUEST 时打印 sense 信息。
 // 名称：ioctl_internal_command.constprop.0
 // 地址：0xc0596564
 // 组件：Linux

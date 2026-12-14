@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、ASN1_object_size 的调用。
+// 功能：实现 i2d_ASN1_SET：设置、写入或发送数据；调用 sk_num、ASN1_object_size、ASN1_put_object、sk_value、CRYPTO_malloc，使用字符串 "a_set.c"，并访问全局量 LAB_002239ee，根据条件分支处理。
 // 名称：i2d_ASN1_SET
 // 地址：0x223988
 // 组件：libECSDK.so

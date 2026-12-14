@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_page_dirty_lock 的调用。
+// 功能：把 bio 关联的用户页标记为脏：遍历 bvec，跳过空页、复合页及具有 PG_reserved 等标记的页，其余调用 set_page_dirty_lock。
 // 名称：bio_set_pages_dirty
 // 地址：0xc0517cf4
 // 组件：Linux

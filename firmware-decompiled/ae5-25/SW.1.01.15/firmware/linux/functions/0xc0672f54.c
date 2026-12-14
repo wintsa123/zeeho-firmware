@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、lock_sock_nested 的调用。
+// 功能：通用 UDP 选项设置：解析用户整数，支持 UDP_CORK、UDP_ENCAP、UDP_NO_CHECK6_TX/RX、UDP_SEGMENT 与 UDP_GRO；处理 cork 标志切换时的冲刷回调、封装类型范围校验并激活封装键。
 // 名称：udp_lib_setsockopt
 // 地址：0xc0672f54
 // 组件：Linux

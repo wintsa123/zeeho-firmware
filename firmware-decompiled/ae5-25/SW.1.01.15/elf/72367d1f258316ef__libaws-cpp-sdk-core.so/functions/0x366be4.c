@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、aws_event_stream_message_buffer 的调用。
+// 功能：初始化事件签名结构：准备签名上下文、头部字段和待签名数据。
 // 名称：InitSignedStruct
 // 地址：0x366be4
 // 组件：libaws-cpp-sdk-core.so

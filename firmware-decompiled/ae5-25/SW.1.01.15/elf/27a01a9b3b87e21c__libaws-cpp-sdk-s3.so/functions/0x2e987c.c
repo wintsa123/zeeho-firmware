@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now、std::chrono::_V2::system_clock::now 的调用。
+// 功能：实现 wait_until<std::chrono::_V2::steady_clock,std::chrono::duration<long_long,std::ratio<1ll,10000000…：执行同步、等待或加解锁操作；调用 std::chrono::duration<long long, std::ratio<1ll, 1000000000ll> > >、std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>、std::chr…
 // 名称：wait_until<std::chrono::_V2::steady_clock,std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>
 // 地址：0x2e987c
 // 组件：libaws-cpp-sdk-s3.so

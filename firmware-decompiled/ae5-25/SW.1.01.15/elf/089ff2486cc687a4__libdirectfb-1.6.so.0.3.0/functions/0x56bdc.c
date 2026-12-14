@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_warn 的调用。
+// 功能：实现 dfb_state_update：设置、写入或发送数据；调用 direct_messages_warn，使用字符串 "validate_clip"，并访问全局量 LAB_00056c00，根据条件分支处理。
 // 名称：dfb_state_update
 // 地址：0x56bdc
 // 组件：libdirectfb-1.6.so.0.3.0

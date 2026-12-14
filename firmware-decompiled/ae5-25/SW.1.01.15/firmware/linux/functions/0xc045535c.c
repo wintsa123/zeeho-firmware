@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kallsyms_expand_symbol_constprop_0、module_kallsyms_on_each_symbol 的调用。
+// 功能：遍历内核 kallsyms 表，逐个展开名称并调用回调传入索引地址和内核数据地址，完成后继续遍历模块符号。
 // 名称：kallsyms_on_each_symbol
 // 地址：0xc045535c
 // 组件：Linux

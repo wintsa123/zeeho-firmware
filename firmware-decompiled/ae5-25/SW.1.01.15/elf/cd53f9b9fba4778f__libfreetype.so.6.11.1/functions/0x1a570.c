@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_DivFix 的调用。
+// 功能：实现 FT_Tan：处理相关业务逻辑；调用 FUN_000183dc、FT_DivFix。
 // 名称：FT_Tan
 // 地址：0x1a570
 // 组件：libfreetype.so.6.11.1

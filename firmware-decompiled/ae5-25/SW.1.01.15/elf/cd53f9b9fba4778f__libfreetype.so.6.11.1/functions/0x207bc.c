@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stroker_ExportBorder 的调用。
+// 功能：实现 FT_Stroker_Export：处理相关业务逻辑；调用 FT_Stroker_ExportBorder。
 // 名称：FT_Stroker_Export
 // 地址：0x207bc
 // 组件：libfreetype.so.6.11.1

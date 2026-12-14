@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 _ITM_memcpyRtaWWt：处理相关业务逻辑；调用 coprocessor_movefromRt。
 // 名称：_ITM_memcpyRtaWWt
 // 地址：0x152cc
 // 组件：libitm.so.1.0.0

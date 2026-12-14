@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、hrtimer_init 的调用。
+// 功能：分配 RT 任务组：为每个 CPU 分配 rt_rq 数组，hrtimer_init 初始化带宽定时器并调用 init_rt_rq 初始化优先级数组与统计。
 // 名称：alloc_rt_sched_group
 // 地址：0xc043925c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::streambuf::egptr、std::streambuf::pptr 的调用。
+// 功能：underflow：若无未读数据则反置 get 区并返回首字节，否则返回 EOF。
 // 名称：underflow
 // 地址：0x39292a
 // 组件：libaws-cpp-sdk-core.so

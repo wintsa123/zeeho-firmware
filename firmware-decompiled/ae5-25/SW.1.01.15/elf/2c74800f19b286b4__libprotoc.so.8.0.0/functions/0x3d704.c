@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::RepeatedPtrFieldBase::Reserve、CodeGeneratorResponse_File::CodeGeneratorResponse_File 的调用。
+// 功能：实现 OpenForInsert：设置、写入或发送数据；调用 google::protobuf::compiler::GeneratorResponseContext::OpenForInsert、google::protobuf::internal::RepeatedPtrFieldBase::Reserve、operator_new、CodeGeneratorResponse_File::CodeGeneratorResponse_File、std::__cxx11::string::_M_assign，…
 // 名称：OpenForInsert
 // 地址：0x3d704
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的打开路径（uart_open），调用 tty_port_open。
+// 功能：串口 tty 打开入口：调用 tty_port_open 启动端口激活流程。
 // 名称：uart_open
 // 地址：0xc0565ac4
 // 组件：Linux

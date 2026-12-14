@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、CsrPmemAlloc 的调用。
+// 功能：实现 MCB_UnregisterProtocol：清理、释放相关资源或注销对象；调用 CsrPmemFree、__stack_chk_fail、CsrPmemAlloc、L2CA_PutMessage，操作全局量 LAB_0026f0b4、LAB_0026f092，根据条件分支处理，包含循环遍历。
 // 名称：MCB_UnregisterProtocol
 // 地址：0x26f058
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：实现 _INIT_2：初始化全局对象并登记析构回调；调用 std::ios_base::Init::Init、__aeabi_atexit，操作全局量 DAT_0005855c、DAT_00058474。
 // 名称：_INIT_2
 // 地址：0x13c24
 // 组件：as_server

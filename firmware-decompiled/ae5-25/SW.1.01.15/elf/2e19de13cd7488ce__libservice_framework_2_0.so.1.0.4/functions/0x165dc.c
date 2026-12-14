@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::_M_dispose 的调用。
+// 功能：实现 bindTo：初始化、分配或创建对象并建立所需关联；调用 service_framework::Discoverer::bindTo、FUN_0001631c、FUN_000170f4、std::__cxx11::string::string、FUN_000172e0，使用字符串 "[ServiceFramework]"，根据条件分支处理，读写参数对象字段。
 // 名称：bindTo
 // 地址：0x165dc
 // 组件：libservice_framework_2_0.so.1.0.4

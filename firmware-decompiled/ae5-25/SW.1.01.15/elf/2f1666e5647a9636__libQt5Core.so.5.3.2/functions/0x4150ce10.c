@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4150c068。
+// 功能：实现 toCaseFolded：处理相关业务逻辑；调用 QChar::toCaseFolded、FUN_4150c068，操作全局量 DAT_416216e4、DAT_416216e6，根据条件分支处理，读写参数对象字段。
 // 名称：toCaseFolded
 // 地址：0x4150ce10
 // 组件：libQt5Core.so.5.3.2

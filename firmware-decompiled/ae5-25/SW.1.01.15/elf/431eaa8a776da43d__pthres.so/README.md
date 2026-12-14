@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 20 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 20 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/ts/pthres.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · pthres\_mod\_init。以下功能依据静态注释推断。
 
-- [0x10530](functions/0x10530.c) 直接返回，伪代码中未见其他操作。
-- [0x1055c](functions/0x1055c.c) 直接返回，伪代码中未见其他操作。
-- [0x105d0](functions/0x105d0.c) 直接返回，伪代码中未见其他操作。
+- [0x105d4](functions/0x105d4.c) 实现 pthres\_mod\_init：初始化、分配或创建对象并建立所需关联；调用 malloc、tslib\_parse\_vars、free，操作全局量 PTR\_FUN\_0001079c\_1\_00020ed4、DAT\_00020ee0，根据条件分支处理，返回处理结果。
+- [0x10624](functions/0x10624.c) 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 free，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x1064c](functions/0x1064c.c) 内部函数：作为内部辅助例程执行数据处理；调用 \_\_errno\_location、strtoul，根据条件分支处理，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

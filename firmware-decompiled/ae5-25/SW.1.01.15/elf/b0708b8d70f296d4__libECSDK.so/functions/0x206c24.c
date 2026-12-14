@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR_put_error、strcmp、EVP_PKEY_CTX_ctrl、strtol、BN_asc2bn，使用字符串 "rsa_pmeth.c"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00206c24
 // 地址：0x206c24
 // 组件：libECSDK.so

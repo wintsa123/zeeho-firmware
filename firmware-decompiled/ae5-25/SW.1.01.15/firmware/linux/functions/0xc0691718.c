@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：统计 PF_KEY 可用的认证算法数量：遍历 auth 算法表检查名称并计数。
 // 名称：xfrm_count_pfkey_auth_supported
 // 地址：0xc0691718
 // 组件：Linux

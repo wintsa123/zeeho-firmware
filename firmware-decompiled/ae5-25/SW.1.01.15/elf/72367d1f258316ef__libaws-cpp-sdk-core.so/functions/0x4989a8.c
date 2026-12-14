@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__tls_get_addr 的调用。
+// 功能：向配置添加并校验 DH 参数
 // 名称：s2n_config_add_dhparams
 // 地址：0x4989a8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ndisc_parse_options_part_0、ipv6_get_ifaddr 的调用。
+// 功能：处理收到的 NDP 邻居请求：校验目标地址，判断本机是否应回复 NA、更新邻居表并处理代理/转发路径。
 // 名称：ndisc_recv_ns
 // 地址：0xc06ab2e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、driver_get_log_level 的调用。
+// 功能：实现 CsrUartDrvRtsSet：设置、写入或发送数据；调用 ioctl、driver_get_log_level、fprintf、GocUartDrvRtsSet，使用字符串 "[GOC-E] GocUartDrvRtsSet(): ioctl failed%s"，并访问全局量 DAT_0013131c，根据条件分支处理。
 // 名称：CsrUartDrvRtsSet
 // 地址：0x2802c
 // 组件：libGbtsDriver.so

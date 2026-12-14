@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、DataSaveControl::saveResumeData 的调用。
+// 功能：ExeSvcControl::resumeFileClear：以活动恢复组键 ResumeStrIdConst::activityGroup 和活动名键 activityName 及空 QVariant 调用 DataSaveControl::saveResumeData，清除/覆盖当前活动恢复记录，随后析构局部 QString/QVariant。
 // 名称：resumeFileClear
 // 地址：0x421e5540
 // 组件：libexesvc.so.1.0.0

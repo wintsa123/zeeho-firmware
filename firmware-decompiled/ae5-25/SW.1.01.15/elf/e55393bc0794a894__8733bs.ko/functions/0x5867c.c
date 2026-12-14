@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、queue_work_on 的调用。
+// 功能：实现 rtw_xmit_queue_clear：清理、释放相关资源或注销对象；调用 printk、s、queue_work_on、__local_bh_enable_ip，使用字符串 "%s%sRTW: WARN %s(%s): tx queue for macid=%d n…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_xmit_queue_clear
 // 地址：0x5867c
 // 组件：8733bs.ko

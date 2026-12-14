@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：把最近处理的握手消息类型编号转换为可读名称
 // 名称：s2n_connection_get_last_message_name
 // 地址：0x4ae238
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_get_by_name、dev_change_flags 的调用。
+// 功能：处理设备级旧式 ioctl（SIOCSIFFLAGS/SIOCSIFMTU/SIOCSIFNAME/SIOCSIFHWADDR 等）：按命令码分派改标志、改 MTU/名字/MAC、增减组播地址、设置别名、ethtool 私有回调等操作，并做长度与权限检查。
 // 名称：dev_ifsioc
 // 地址：0xc06395cc
 // 组件：Linux

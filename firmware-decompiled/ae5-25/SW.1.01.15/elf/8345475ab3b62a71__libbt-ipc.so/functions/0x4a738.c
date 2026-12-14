@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_sink_get_state、bd_addr_to_str 的调用。
+// 功能：检查本地 HFP 连接超时：遍历连接列表，超时则断开并更新状态/记录日志。
 // 名称：hfp_sink_local_conn_timeout
 // 地址：0x4a738
 // 组件：libbt-ipc.so

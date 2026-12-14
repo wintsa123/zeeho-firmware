@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把源迭代器区间（元素 Aws::Endpoint::EndpointParameter）逐元素拷贝构造到 Aws::Endpoint::EndpointParameter* 指向的未初始化目标存储（uninitialized_copy），返回目标末指针。
 // 名称：uninitialized_copy<std::move_iterator<Aws::Endpoint::EndpointParameter*>,Aws::Endpoint::EndpointParameter*>
 // 地址：0x3d39ce
 // 组件：libaws-cpp-sdk-core.so

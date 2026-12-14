@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StatisticsTool::StatisticsTool、StatisticsTool::getInfo_abi_cxx11_ 的调用。
+// 功能：实现 bindTransportDevice：初始化、分配或创建对象并建立所需关联；调用 CarbitECSDK::ECSDKImp::bindTransportDevice、FUN_000ec05c、StatisticsTool::StatisticsTool、operator_delete、StatisticsTool::getInfo_abi_cxx11_，使用字符串 "bindTransportDevice"，根据条件分支处理，返回处理结果。
 // 名称：bindTransportDevice
 // 地址：0xf3354
 // 组件：libECSDK.so

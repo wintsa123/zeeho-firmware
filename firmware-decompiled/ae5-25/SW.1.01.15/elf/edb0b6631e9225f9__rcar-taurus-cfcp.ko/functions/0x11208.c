@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fields_length、memcpy 的调用。
+// 功能：实现 cfcp_queue_ack_clean：清理、释放相关资源或注销对象；调用 get_fields_length、memset、memcpy、printk、swap_Direction，使用字符串 "cfcp_queue_ack_clean"，根据条件分支处理，读写参数对象字段。
 // 名称：cfcp_queue_ack_clean
 // 地址：0x11208
 // 组件：rcar-taurus-cfcp.ko

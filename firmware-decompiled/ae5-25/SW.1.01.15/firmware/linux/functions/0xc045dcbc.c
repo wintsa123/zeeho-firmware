@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、nla_strlcpy 的调用。
+// 功能：解析任务统计监听器的 CPU 掩码字符串属性：按 nla 长度分配缓冲、复制属性字符串并用 bitmap_parselist 解析成位图，返回错误码。
 // 名称：parse
 // 地址：0xc045dcbc
 // 组件：Linux

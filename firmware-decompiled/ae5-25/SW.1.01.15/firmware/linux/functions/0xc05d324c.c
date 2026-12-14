@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x19 处的操作。
+// 功能：使能 USB 端点：已使能直接返回 0，校验端点描述符 wMaxPacketSize 非零后调用端点驱动 enable 回调并置使能标志。
 // 名称：usb_ep_enable
 // 地址：0xc05d324c
 // 组件：Linux

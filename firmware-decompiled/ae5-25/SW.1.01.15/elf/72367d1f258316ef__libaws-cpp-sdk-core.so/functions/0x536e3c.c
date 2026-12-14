@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004acf80。
+// 功能：设置 early data 状态与相关字段：把标志写入连接偏移 0xc7c/+0x68；入参 param_1、param_2，返回单字节标志/状态。
 // 名称：FUN_00536e3c
 // 地址：0x536e3c
 // 组件：libaws-cpp-sdk-core.so

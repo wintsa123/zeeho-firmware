@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、__local_bh_enable_ip 的调用。
+// 功能：实现 associated_clients_update：设置、写入或发送数据；调用 rtw_end_of_queue_search、FUN_0004ecc4、__local_bh_enable_ip，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：associated_clients_update
 // 地址：0x51680
 // 组件：8733bs.ko

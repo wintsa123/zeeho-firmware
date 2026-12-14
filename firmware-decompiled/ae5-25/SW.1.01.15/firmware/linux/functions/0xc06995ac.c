@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_dst_lookup_tail 的调用。
+// 功能：IPv6 路由查找包装：调用 ip6_dst_lookup_tail 获取 dst。
 // 名称：ip6_dst_lookup
 // 地址：0xc06995ac
 // 组件：Linux

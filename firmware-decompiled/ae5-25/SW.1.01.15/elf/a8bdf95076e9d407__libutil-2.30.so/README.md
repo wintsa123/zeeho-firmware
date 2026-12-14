@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 47 · 未确认 8 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 47 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/rootfs/lib/libutil-2.30.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · login、login\_tty、logout。以下功能依据静态注释推断。
 
-- [0x109e8](functions/0x109e8.c) 直接返回，伪代码中未见其他操作。
-- [0x10a14](functions/0x10a14.c) 直接返回，伪代码中未见其他操作。
-- [0x10a88](functions/0x10a88.c) 直接返回，伪代码中未见其他操作。
+- [0x10b10](functions/0x10b10.c) 实现 login：处理相关业务逻辑；调用 memcpy、getpid、FUN\_00010a8c、strncpy、strncmp，使用字符串 "???"，根据条件分支处理。
+- [0x10be8](functions/0x10be8.c) 实现 login\_tty：处理相关业务逻辑；调用 setsid、ioctl、coprocessor\_movefromRt、dup2、close，根据条件分支处理，包含循环遍历，返回处理结果。
+- [0x10c7c](functions/0x10c7c.c) 实现 logout：处理相关业务逻辑；调用 utmpname、setutent、strncpy、getutline\_r、memset，使用字符串 "/var/run/utmp"，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 
-[0x10818](functions/0x10818.c) → [0x109c4](functions/0x109c4.c) · [0x10a48](functions/0x10a48.c) → [0x109e8](functions/0x109e8.c) · [0x10b10](functions/0x10b10.c) → [0x10a8c](functions/0x10a8c.c) · [0x10e08](functions/0x10e08.c) → [0x10d84](functions/0x10d84.c) · [0x10f1c](functions/0x10f1c.c) → [0x10e08](functions/0x10e08.c)
+[0x10b10](functions/0x10b10.c) → [0x10a8c](functions/0x10a8c.c) · [0x10818](functions/0x10818.c) → [0x109c4](functions/0x109c4.c) · [0x10a48](functions/0x10a48.c) → [0x109e8](functions/0x109e8.c) · [0x10e08](functions/0x10e08.c) → [0x10d84](functions/0x10d84.c) · [0x10f1c](functions/0x10f1c.c) → [0x10e08](functions/0x10e08.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

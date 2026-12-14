@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QString 的调用。
+// 功能：BaseWidget::appCallprogress(_BTAddr,QString,QString)：通话进行中事件通知；取 this+0x44 的界面对象，经其 vtable+0x120 的接口转发两个 QString 参数。
 // 名称：appCallprogress
 // 地址：0xf89c4
 // 组件：libdashclustoractivity.so

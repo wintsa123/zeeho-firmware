@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串、在给定长度内比较字符串的操作。
+// 功能：实现 whitespace_cb：处理相关业务逻辑；调用 strcmp、strncmp，使用字符串 "html"，并访问全局量 DAT_0001188f，根据条件分支处理。
 // 名称：whitespace_cb
 // 地址：0x10be8
 // 组件：libproperty.so.2.1.0

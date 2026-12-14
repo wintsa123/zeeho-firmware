@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、addrconf_verify_rtnl 的调用。
+// 功能：地址校验延迟工作的入口：获取 RTNL 锁后调用 addrconf_verify_rtnl 执行校验并释放锁。
 // 名称：addrconf_verify_work
 // 地址：0xc06a05e4
 // 组件：Linux

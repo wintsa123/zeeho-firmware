@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arp_create、HintPreloadData 的调用。
+// 功能：发送带目的地址信息的 ARP：调用 arp_create 构造报文，若提供 dst 则递增其引用并挂到 skb，随后执行 arp_xmit 发送。
 // 名称：arp_send_dst.part.0
 // 地址：0xc0675ea0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、exit 的调用。
+// 功能：实现 stall：处理相关业务逻辑；调用 XOSAL::Listener::stall、LogPrint、exit、shutdown、close，使用字符串 "<3>[ xosal ][%s %s %s %d] ERR:"，并访问全局量 PTR__ListenerSktWorker_00029ea0，根据条件分支处理。
 // 名称：stall
 // 地址：0x15590
 // 组件：libxosal.so

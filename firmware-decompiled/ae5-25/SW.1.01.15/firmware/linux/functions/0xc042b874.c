@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kthread_data 的调用。
+// 功能：工作入队核心实现：校验目标 CPU 与池状态，按 CPU 或 unbound 选择 pwq，插入队列并唤醒 worker，处理 CPU 离线回退与错误告警。
 // 名称：__queue_work
 // 地址：0xc042b874
 // 组件：Linux

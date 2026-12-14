@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_deinit_hal 的调用。
+// 功能：实现 rtl8733b_deinit：清理、释放相关资源或注销对象；调用 rtw_halmac_deinit_hal，读写参数对象字段，返回处理结果。
 // 名称：rtl8733b_deinit
 // 地址：0xacf6c
 // 组件：8733bs.ko

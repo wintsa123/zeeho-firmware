@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_framebuffer、printk 的调用。
+// 功能：卸载 fbdss 帧缓冲：注销每个 framebuffer、解除映射、释放显存块并释放 fb_info。
 // 名称：fbdss_exit
 // 地址：0xc0580efc
 // 组件：Linux

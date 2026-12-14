@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制字符串并分配存储空间、在给定长度内比较字符串的操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strdup、strncmp、strstr、strlen、malloc，使用字符串 "DIR="，并访问全局量 LAB_000bf5aa，根据条件分支处理。
 // 名称：FUN_000bf59c
 // 地址：0xbf59c
 // 组件：wpa_supplicant

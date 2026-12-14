@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fromUtf8 的调用。
+// 功能：实现 fromUtf8：处理相关业务逻辑；调用 QString::fromUtf8，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：fromUtf8
 // 地址：0x1e380
 // 组件：libfunnyutil.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 EXhalbtcoutsrc_SetAntNum：设置、写入或发送数据；根据条件分支处理。
 // 名称：EXhalbtcoutsrc_SetAntNum
 // 地址：0xaba4c
 // 组件：8821cs.ko

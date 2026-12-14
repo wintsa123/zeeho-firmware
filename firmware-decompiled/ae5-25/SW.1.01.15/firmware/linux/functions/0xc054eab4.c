@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注销路径（clk_unregister），调用 warn_slowpath_null、mutex_lock、debugfs_remove_recursive。
+// 功能：注销 clk 时钟：校验有效性，持全局链表锁把 clk_core 从 clk_root_list 摘除，删除 debugfs 节点，持 clk_prepare_lock 清理父关系和消费者并释放 core
 // 名称：clk_unregister
 // 地址：0xc054eab4
 // 组件：Linux

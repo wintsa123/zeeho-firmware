@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qgetenv、QByteArray::isNull 的调用。
+// 功能：实现 detach_helper：构造异常对象并抛出异常；调用 QHashData::detach_helper、qgetenv、QByteArray::isNull、QByteArray::toUInt、FUN_414fbd48，使用字符串 "/dev/urandom"，并访问全局量 LAB_414fbf2a，根据条件分支处理。
 // 名称：detach_helper
 // 地址：0x414fbee2
 // 组件：libQt5Core.so.5.3.2

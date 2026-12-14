@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_DivW32W16ResW16、__assert_fail 的调用。
+// 功能：实现 WebRtcAgc_CalculateGainTable：中止执行流程或报告断言失败；调用 WebRtcSpl_DivW32W16ResW16、__assert_fail、WebRtcSpl_DivW32W16、FUN_00031abe、FUN_00031a78，使用字符串 "src/modules/audio_processing/agc/digital_agc.…"，并访问全局量 DAT_00045d16，根据条件分支处理。
 // 名称：WebRtcAgc_CalculateGainTable
 // 地址：0x31af8
 // 组件：libwapm.so

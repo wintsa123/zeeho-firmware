@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、isUInt 的调用。
+// 功能：Json::Value::asUInt：转换并校验为无符号 int，越界分别报告 LargestInt/LargestUInt/double out of UInt range，布尔按 0/1 处理。
 // 名称：asUInt
 // 地址：0x747c8
 // 组件：libECSDKFramework.so

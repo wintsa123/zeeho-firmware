@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414de02c、FUN_415ca59c。
+// 功能：实现 mimeTypeForData：处理相关业务逻辑；调用 QMimeDatabase::mimeTypeForData、FUN_414de02c、FUN_415ca59c、FUN_415ca284，返回处理结果。
 // 名称：mimeTypeForData
 // 地址：0x415ca6d4
 // 组件：libQt5Core.so.5.3.2

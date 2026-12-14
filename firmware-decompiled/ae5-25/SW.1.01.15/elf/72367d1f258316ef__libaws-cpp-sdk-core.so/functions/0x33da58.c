@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnderlyingData、GetLength 的调用。
+// 功能：CryptoBuffer::Zero：若底层数据指针非空，则按其长度调用 Security::SecureMemClear 将缓冲区内容安全清零。
 // 名称：Zero
 // 地址：0x33da58
 // 组件：libaws-cpp-sdk-core.so

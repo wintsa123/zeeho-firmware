@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_ScanNotify、LPS_Leave 的调用。
+// 功能：实现 lps_ctrl_wk_hdl：处理相关业务逻辑；调用 rtw_btcoex_ScanNotify、LPS_Leave、rtw_hal_set_hwreg、rtw_btcoex_MediaStatusNotify、rtw_set_lps_deny，使用字符串 "LPS_CTRL_SCAN"，按多分支选择处理路径，读写参数对象字段。
 // 名称：lps_ctrl_wk_hdl
 // 地址：0x12204
 // 组件：8821cs.ko

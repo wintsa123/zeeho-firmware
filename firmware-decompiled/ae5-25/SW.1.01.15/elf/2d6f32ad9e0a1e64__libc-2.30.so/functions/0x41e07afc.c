@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memchr、memmove 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memchr、memmove、__read_nocancel、__assert_fail，使用字符串 "*cp <= *re"，并访问全局量 LAB_41e07b1e，根据条件分支处理。
 // 名称：FUN_41e07afc
 // 地址：0x41e07afc
 // 组件：libc-2.30.so

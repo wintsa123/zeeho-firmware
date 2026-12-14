@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper 的调用。
+// 功能：实现 scriptToString：处理相关业务逻辑；调用 QLocale::scriptToString、FUN_414dabe4、QString::fromLatin1_helper，使用字符串 " Default"，根据条件分支处理，返回处理结果。
 // 名称：scriptToString
 // 地址：0x414fd60c
 // 组件：libQt5Core.so.5.3.2

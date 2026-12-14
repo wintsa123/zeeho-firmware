@@ -9,7 +9,7 @@
     "external": 180,
     "entries": 1311,
     "functions": 1131,
-    "unconfirmed": 216,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -5379,9 +5379,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f978e0.c",
-      "sha256": "abfa501b2cc1148c9afcf3f0adc5f525665bcd62c40722203ce19c64ffe2762a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc979f778fb430c4ec64170e68892047bccc0bbf10fd42031f677ea1035d7839",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "入口函数 entry 依次调用 QEvent::registerEventType(0x3e9～0x3ed) 并把结果写入 5 个全局事件类型变量。"
     },
     {
       "address": "0x41f97948",
@@ -5389,9 +5390,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f97948.c",
-      "sha256": "b248fc17e9f2e3616e5bbc2950337c176ffce7946834258660539047f6a554bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e843da2679c15d8f0b4dc8f3c35db2e8fec6f515b6002ddb0a06ff6f72432a3c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "清零 gModuleManager 的两个字，调用 __aeabi_atexit(&gModuleManager, QSharedPointer<ModuleManagerImpl>::~QSharedPointer, ...)。"
     },
     {
       "address": "0x41f9797c",
@@ -5399,9 +5401,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f9797c.c",
-      "sha256": "7b8a7a0d31025755b6479d94ce5e46ec4fe861189cb1ff111aeb3e00e5bfc097",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ecf9e8187074c7c00d81f39bf9c94b7350eaacac92535a03c8637278f37bbda",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QString::QString(&DAT_41fbe23c, \"\")，两次 __aeabi_atexit，并清零 gActivityManagerImpl。"
     },
     {
       "address": "0x41f979e0",
@@ -5409,9 +5412,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f979e0.c",
-      "sha256": "bc455c37f32cf07fe4dcf4cc2be82b1d6099d17e3380d32a75529eea123767ed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4de7d961e36a6815556963b090d9faaed8ab12493dd4c90fb9b5a03680b5d6b9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "清零 gServiceManager，调用 __aeabi_atexit(&gServiceManager, QSharedPointer<ServiceManagerImpl>::~QSharedPointer, ...)。"
     },
     {
       "address": "0x41f97a14",
@@ -5419,9 +5423,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f97a14.c",
-      "sha256": "6eee3979a92b0840512a1514613ae5d4abb07b167a60814b696fd1a17def61d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "189d2f4aea58b1e9e5bf0cf2dc2c02d4e0ae05d9edb2be473688e621149f784e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "清零 gImplicitRuleManagerImpl，调用 __aeabi_atexit(... QSharedPointer<ImplicitRuleManagerImpl>::~QSharedPointer ...)。"
     },
     {
       "address": "0x41f97a48",
@@ -5429,9 +5434,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f97a48.c",
-      "sha256": "22cefea8b41917bc072c3ea8dfbe28fffc9278fe3f7a524782a1ace558489452",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d557f91426eeade95ea845eba1706f4e531b113936bed32b82710f7f95091c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "清零 gImplicitRuleTrigger，调用 __aeabi_atexit(... QSharedPointer<ImplicitRuleTrigger>::~QSharedPointer ...)。"
     },
     {
       "address": "0x41f97a7c",
@@ -5439,9 +5445,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f97a7c.c",
-      "sha256": "aba46424e9115033e8eeb82e5e5d99d171f0a6d2062c2a5c10917c142f0935d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2a00d9b898c65d49e13efe85f55341faec7b763967243c18b804596b562bbb7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "清零 gImplicitUIManagerImpl，调用 __aeabi_atexit(... QSharedPointer<UIManagerIpml>::~QSharedPointer ...)。"
     },
     {
       "address": "0x41f97ab0",
@@ -5557,9 +5564,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::Thread::callback",
       "relative_path": "functions/0x41f97bb8.c",
-      "sha256": "aeb0c573c4c8765c1be6698621095167c658dd6659bba70c50eb8c04e3bcbfee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d15690a1a16bdf0648bcf79c9f8107a6e3bffd18e6a8b60a5c6deef44191a728",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "spappframework::Thread::callback 对 param_1 执行 (**(code **)(*param_1 + 8))() 后 return 0；在 Thread::start 中作为 pthread_create 入口。"
     },
     {
       "address": "0x41f97bc4",
@@ -5588,9 +5596,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::Thread::start",
       "relative_path": "functions/0x41f97bdc.c",
-      "sha256": "c40f547b316aa75c642c57296486ae3295c04d816b9243754561302673531edc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "643c7c91b868f59bbff204e34ee30ab560ee41b9dbc6ba7ffe21ac69588072ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Thread::start 调 pthread_attr_init、优先级 != -1 时 pthread_attr_setschedparam、pthread_attr_setschedpolicy(&attr,1)、pthread_create(this+4, &attr, callback, this)，this[8]=(ret==0)。"
     },
     {
       "address": "0x41f97c2c",
@@ -5599,9 +5608,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::Thread::join",
       "relative_path": "functions/0x41f97c2c.c",
-      "sha256": "3ff3658e0bbb0924bcd6bb7849290bb8a1bdf29f8f50114a3a693c39f9713114",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd100c94c8b8e1c39bf124d03133f61ebf087987671ee032160f3925bb179aad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Thread::join 检查 this[8] 与 pthread_join(*(this+4),0)，成功后 this[8]=0。"
     },
     {
       "address": "0x41f97c4a",
@@ -5660,13 +5670,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::WorkItem,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41f97ca8.c",
-      "sha256": "303724ab03f20452db137265f980b6e01dff4604c546a413ee9fb4f71ec5a7d9",
-      "unconfirmed": true,
+      "sha256": "13c2fd30d56d8ce786973bcf33532b7c89256309963469236ec1d3e065a89b89",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41f97cb0）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f97cb0，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f97cb2；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f97cb0，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f97cb2；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41f97cb0，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f97cb2；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41f97cb0. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41f97cb4",
@@ -5675,9 +5692,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::WorkQueue::start",
       "relative_path": "functions/0x41f97cb4.c",
-      "sha256": "447bb4ca7e2ff61ac026c07c8c2042d0fb13e00d36eec2a3329781e00a17d661",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb3f21e4bffa215393b1d530f4a2c2f9a0e7c5df028519fd9a39eab6a03d3f8e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "WorkQueue::start 按 0x14*count+8 计算并 operator_new 数组，初始化各 WorkQueueThread 的 vtable，写回 this+0x44，循环调用 Thread::setPriority、Thread::start 并合并返回值。"
     },
     {
       "address": "0x41f97d48",
@@ -5686,9 +5704,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::WorkQueue::shutdown",
       "relative_path": "functions/0x41f97d48.c",
-      "sha256": "da46d78705bb6c7d66be07e90e1cc3dae751abfc44bac4035c9e088ad3b69dc9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1dbc0eb9a83aee7cba26c91deae68e07d3b16ba2925a2e4a5bc908abedd604a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "WorkQueue::shutdown 写 this[0x50]=1，循环 QSemaphore::release，调用 Thread::join，再按 vtable 析构 WorkQueueThread 并 operator_delete。"
     },
     {
       "address": "0x41f97dbc",
@@ -5697,9 +5716,10 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::ref<int>",
       "relative_path": "functions/0x41f97dbc.c",
-      "sha256": "43c0053a6b590a2c272a91aae7fa020c483f9b71940151b04bd3baa070d9e3ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "476f18857ad99d2878bbbc1b3d8fa8490a4cec3db72c1fcab7f07fbd99591648",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QBasicAtomicOps<4>::ref<int> 以 ExclusiveAccess/hasExclusiveAccess 循环，最后 *param_1 = iVar2 + 1。"
     },
     {
       "address": "0x41f97dd6",
@@ -5707,9 +5727,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f97dd6.c",
-      "sha256": "d438eb2e0b91450a1be590a64851290f691ec8a7ce9a15178331890c195c9ca2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9dedcad905d04a885804bcfb1edf69770414dd24edc794efea49eabef26a35fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41f97dd6 对 *param_1 及其 +4 分别调用 QBasicAtomicOps<4>::ref<int>；被 WorkQueue::queueWork/dequeueWork 用作 QSharedPointer 拷贝。"
     },
     {
       "address": "0x41f97dec",
@@ -5718,9 +5739,10 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x41f97dec.c",
-      "sha256": "5c195e20d767338c028fe8a033cb0620e6e9cb4cbed9b095f41c17dafe993a48",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d2dac4c376236c4a33cce44332ca766fe734d289024ae91fbd8f98265d981f1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QBasicAtomicOps<4>::deref<int> 以 ExclusiveAccess 循环后 *param_1 = iVar2 - 1。"
     },
     {
       "address": "0x41f97e06",
@@ -5749,9 +5771,10 @@
       "mode": "Thumb",
       "qualified_name": "std::operator-",
       "relative_path": "functions/0x41f97e54.c",
-      "sha256": "c4ab8b7afdfd58b44a9d7ee94f867c9a9c101b60f92b908256f31a09ac0ac288",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c56b95d3c96765a37dc02d7c2de3a37f67e6426c6dd2d06dc650ffb878489e95",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "std::operator-(_Deque_iterator,_Deque_iterator) 按块大小 0x40 与节点指针差值换算元素距离；dequeueWork/queueWork 用于判空和容量判断。"
     },
     {
       "address": "0x41f97e76",
@@ -5760,9 +5783,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::WorkQueue::dequeueWork",
       "relative_path": "functions/0x41f97e76.c",
-      "sha256": "7ba21ef03c7132462ee9218429b3ec4af86514742ab9aef1cf7504e48447a7ed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b3c1a267ce652a389ab4811e65dfece46c9a30da1f944f052fb1a66930d3819b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "WorkQueue::dequeueWork 调 QSemaphore::acquire、Autolock 与 std::operator- 判空；读取 front QSharedPointer 经 FUN_41f97dd6 增引用，并析构/释放 deque 首块。"
     },
     {
       "address": "0x41f97f14",
@@ -5771,9 +5795,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::WorkQueueThread::run",
       "relative_path": "functions/0x41f97f14.c",
-      "sha256": "fe56d58aef4c65dac645f94a9a6fc0fd44c3edbea4e5f4ce828aebc19e7f1a56",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "858e84489380cf2e342576fd9d219a580354805c5ef604d802da9ea30050438f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "WorkQueueThread::run 检查 this[4]+0x50 停止标志，调用 WorkQueue::dequeueWork，以虚表 +8 槽执行 (**(code **)(*item+8))()，再 Thread::yield 与 QSharedPointer::~QSharedPointer。"
     },
     {
       "address": "0x41f97f5c",
@@ -5782,9 +5807,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::WorkQueue::queueWork",
       "relative_path": "functions/0x41f97f5c.c",
-      "sha256": "fa0748a18b18b623abc58cd3ce13918260845a8c6a1422aebcce7c6306f50bb3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73888b66f506a4d2965f055e6a22b819f401fa112a79f555416b8759f707d1e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "WorkQueue::queueWork 使用 Autolock，deque 尾部写入并调用 FUN_41f97dd6 增引用；容量不足时 operator_new(0x200) 新块或扩容，最后 QSemaphore::release。"
     },
     {
       "address": "0x41f980b8",
@@ -5793,9 +5819,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<QSharedPointer<spappframework::WorkItem>*>",
       "relative_path": "functions/0x41f980b8.c",
-      "sha256": "45e4fa2ac30a72d8eeeecebd52c3581ff3cb71c6b0b7ab44877a7492d04d9e2f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5915f9262701443b96c2e5697345f83345fa7630b97c891806b756d2cd6fddc2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "std::_Destroy_aux<false>::__destroy 循环调用 QSharedPointer<spappframework::WorkItem>::~QSharedPointer。"
     },
     {
       "address": "0x41f980ce",
@@ -5824,9 +5851,10 @@
       "mode": "Thumb",
       "qualified_name": "EventPrivateData::getEventData",
       "relative_path": "functions/0x41f9816a.c",
-      "sha256": "fb5b30846278d0e095670a0c5429aaa59a0425d7249a624bfbdb1674f3eb7fbe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d128c2f94d09dd05f1f3d8a241c5894535e99af6e90ba4d0c88fe5b5557ec821",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "经隐藏返回指针调用 QVariant::QVariant(r0, this+8) 进行拷贝构造。"
     },
     {
       "address": "0x41f98178",
@@ -5855,9 +5883,10 @@
       "mode": "Thumb",
       "qualified_name": "SysEvent::getParameterData",
       "relative_path": "functions/0x41f98182.c",
-      "sha256": "5007f44c67de16852443595cc6f06f35c849645b5e935e90df2b99b4447100ba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47c7313dc5282532703bd7b7fdaacf1ecefb87b257bcb8ee0ea3cef045991be9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QVariant::QVariant(r0, in_r1+0x10) 拷贝构造返回。"
     },
     {
       "address": "0x41f98190",
@@ -5896,9 +5925,10 @@
       "mode": "Thumb",
       "qualified_name": "EventPrivateData::getEventName",
       "relative_path": "functions/0x41f981ae.c",
-      "sha256": "383ab4de6177b6915dd0e48eb780d6e2290bf2f1a8b90f77e2920c2a54fba3ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "842a8f24e353285fc64431e597ba64325e42a4bc8006c2b9aeffeb0e089afb03",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从 this+4 取出 QString 数据指针写入返回槽并调用 QtPrivate::RefCount::ref。"
     },
     {
       "address": "0x41f981c0",
@@ -5917,9 +5947,10 @@
       "mode": "Thumb",
       "qualified_name": "SysEvent::getPriData",
       "relative_path": "functions/0x41f98220.c",
-      "sha256": "ebc465c7895e8539dfa80c0a81d45d12594ccd65c101856f9f677773ee9ea9d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb9124c07a3a6d735e53b9d1debd28cea1be2dcc7cae0ec77405c64650e662c8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 this+0x24/0x28 到返回槽；引用数据非空时对指针及其 +4 调用 QBasicAtomicOps<4>::ref。"
     },
     {
       "address": "0x41f9823e",
@@ -6038,9 +6069,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Construct",
       "relative_path": "functions/0x41f98402.c",
-      "sha256": "0115e642a3f1860419b67de311c814adc8d19771eee3c3b6e808b219e05ba818",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e0127c5bc5dfe60331faf8aeee37b799af193349537762ef514d58fc7c00844",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaTypeFunctionHelper<ModuleManager::ModuleState,true>::Construct 在 param_2 非空时执行 *(param_1)=*(param_2)。"
     },
     {
       "address": "0x41f9840a",
@@ -6049,9 +6081,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Create",
       "relative_path": "functions/0x41f9840a.c",
-      "sha256": "eb525974fa385c7826191147eaaa57e669546ab70775aac5dda6406df32b4114",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fff9c79ace6bdb6b2e7ca48e0e55667b0e33212f90ec206ac5bbfed5089b3a2a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaTypeFunctionHelper<ModuleState,true>::Create 调用 operator_new(4)，param_1 为空写 0，否则复制 *param_1。"
     },
     {
       "address": "0x41f98424",
@@ -6060,9 +6093,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Delete",
       "relative_path": "functions/0x41f98424.c",
-      "sha256": "28f2dc2ae349f8744c98338796f4a192a47fc287bcc38c0b3bc93bba5ae5d4ba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da9d2e60dba83075499238a032465bb4e86522d94ea4283d598538117b7b48df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaTypeFunctionHelper<ModuleState,true>::Delete 调用 operator_delete(param_1,4)。"
     },
     {
       "address": "0x41f9842e",
@@ -6070,9 +6104,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f9842e.c",
-      "sha256": "281bb16958f03b849f74dfdc59bded7521460f131e104de11f7c030287f95068",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3bd4855880afc68b58ce37a497e6b6cbaaa6a471e3b46ff6280afcd5df9924a0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41f9842e 用 *param_1 | 1 或 *param_1 & 0xfffffffe 更新；QMapNode::copy 用 *(uint*)this & 1 传入以复制红黑标记。"
     },
     {
       "address": "0x41f98440",
@@ -6081,13 +6116,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleManagerImpl,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41f98440.c",
-      "sha256": "7f124155b29f3c402b9d2ba3d7f3d23e57e55ad170a56e6321cb741f2dc5297d",
-      "unconfirmed": true,
+      "sha256": "f8bfa37b291889c9c06a7ffcbd43612269e0f76d0e052e2693d5e010aac0e197",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41f98448）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f98448，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9844a；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f98448，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9844a；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41f98448，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9844a；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41f98448. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41f9844c",
@@ -6096,13 +6138,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Module,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41f9844c.c",
-      "sha256": "5b73e4d635f5c0aeb52f119c3d9d5e266c4da7c757eff4f1c985442547d3930b",
-      "unconfirmed": true,
+      "sha256": "df0130cf83f47cb612470be3ae34333dc426cd845a67586f05055537fd1aa85f",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41f98454）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f98454，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f98456；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f98454，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f98456；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41f98454，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f98456；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41f98454. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41f98458",
@@ -6111,13 +6160,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QPluginLoader,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41f98458.c",
-      "sha256": "2e53108ccbf7963c142b919135fa570785fdfd102fb82cfa1e66f53e2a93b62b",
-      "unconfirmed": true,
+      "sha256": "1f6ef76e849820c63657b2ed7b6d05e572df3a9e79a4f9adfdf5b954f8d73fa5",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41f98460）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f98460，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f98462；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f98460，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f98462；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41f98460，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f98462；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41f98460. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41f98464",
@@ -6126,13 +6182,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QTimer,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41f98464.c",
-      "sha256": "e0b4bdcd2a663f9648d1b272f85975e5f67d0ccc86b94bba993748dfcfde2b05",
-      "unconfirmed": true,
+      "sha256": "c8d6f587e31998670a7641f0c1e8ac35008655c42bbc66a5e9a2b9ab2cafdadb",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41f9846c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9846c，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9846e；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9846c，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9846e；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9846c，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9846e；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41f9846c. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41f98470",
@@ -6141,9 +6204,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::toLocal8Bit",
       "relative_path": "functions/0x41f98470.c",
-      "sha256": "b3ddd2e18e48e04986db218e2bade0ebe4c1fc510a0e9e8d227fc571de4fcff0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d97672cbc94b93e1a7f7869bfcf2b0e2d198614153959b604b570cf4194cd981",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 toLocal8Bit_helper(r0, *in_r1 + 0xc 偏移后的 QString 数据地址)。"
     },
     {
       "address": "0x41f98484",
@@ -6152,9 +6216,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromUtf8",
       "relative_path": "functions/0x41f98484.c",
-      "sha256": "327a9913430b724288f79114fb2159ac7e89e5022a18157b62d17cdfaad2f8b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff6d5ccff6ea6dd7ce01f2656a8408643780a6b37aa70596c5519624c568ab37",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1 非空且 param_2==-1 时调用 strlen(param_1)，随后调用 QString::fromUtf8_helper(this,param_1)。"
     },
     {
       "address": "0x41f984a4",
@@ -6203,9 +6268,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x41f98520.c",
-      "sha256": "1d3fe60fa73f4e0fed75d924c971fb1fc86ab49e81979ec16a73eaad4ecbf1bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8406e098a414552939d167693df7be5ef3271d7282e95ca615517181bff36814",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "按 param_1 选取 \"moduleonoff is true\"/\"moduleonoff is false\" 后加 0xf 偏移得到 \"true\"/\"false\"，调用 QTextStream::operator<< 与 maybeSpace。"
     },
     {
       "address": "0x41f98548",
@@ -6214,9 +6280,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x41f98548.c",
-      "sha256": "01e56dfeec7310dbb120a3d6179f9df7d46ca1d480bfd35f85ef4c90a5d4cdc7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22dc86c56707f9c38821a769d537da4ef2d8ec50b17607d6c7e17e2ae3533f6f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QDebug::operator<<(int) 调 QTextStream::operator<< 后调用 maybeSpace。"
     },
     {
       "address": "0x41f9855c",
@@ -6225,9 +6292,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x41f9855c.c",
-      "sha256": "dda99f96c27f37c88fb5bf190160fcbc8d5e0d4ff8f9ba4e5b22acdac1a680d2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a354ca4e9d3a33ed3c984e8caf08e220306bc9e2ecc31f885d277b6a467cf519",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依次 QTextStream::operator<<(this,')、输出 param_1、再输出 '，最后 maybeSpace。"
     },
     {
       "address": "0x41f98580",
@@ -6256,9 +6324,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::indexOf",
       "relative_path": "functions/0x41f9859a.c",
-      "sha256": "5bbdb33cd64f820b8736af87184d316feeb5f00d6e35d972337b023168faf06a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "abf9f51d7abcca9dc71d0af48cd1ddf6254808df7de0410909f40b3eb4395208",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环用 operator== 比较 QString，下标 <0 时先计算 count+param_2 并截断为非负，未命中返回 -1。"
     },
     {
       "address": "0x41f985f0",
@@ -6266,9 +6335,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f985f0.c",
-      "sha256": "9c351bed188a3107eb18bfa0b68bc1d3e46de8dc69aa7f37459a9edbd99f4171",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "197344291a218d3bca0e09e82999962979f7bcccb1c91a24957525b488ccb741",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对 *param_1 和 *param_1+4 分别调用 QBasicAtomicOps<4>::ref；被 QSharedPointer 拷贝构造使用。"
     },
     {
       "address": "0x41f98606",
@@ -6296,9 +6366,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f98636.c",
-      "sha256": "9b6f6c129fff72c84de49cec161ec0f4a0055a9723d8684e55ff8b907b9bced1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "809c204293533b705f896903087da5a4e2d30789cc19b76c1b0aa3b247e1c317",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41f98636 从 param_3 起顺序读取源 QString 指针写入 [param_1,param_2)，每项调用 RefCount::ref；供 QList<QString>::detach_helper(_grow) 使用。"
     },
     {
       "address": "0x41f98652",
@@ -6337,9 +6408,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x41f986c0.c",
-      "sha256": "b4e1927e1459f672e340dff30b33c9fcd2ada0b3c4cd0d35cf470939daac3651",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c0f8ff77f8953438ba168fb1c53414138ddb8b93fbb7781a797b9d366eb903d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QDebug::operator<<(char const*) 调用 QString::fromUtf8、QTextStream::operator<<、QString::~QString、maybeSpace。"
     },
     {
       "address": "0x41f986f4",
@@ -6347,9 +6419,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f986f4.c",
-      "sha256": "8fdaf567ea108248bd6cedd52eb5e69c78b8fef6970b7b62357f210a263a5b28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f515533c2c1f0c74be0348e26c786a1e854cdee8e1defae5f660ce91fe8d3286",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "输出 '(' 与 maybeSpace，循环 QList<QString>::count/at 并在元素间输出 \", \"，最后输出 ')' 并恢复流状态。"
     },
     {
       "address": "0x41f98770",
@@ -6367,9 +6440,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f987a4.c",
-      "sha256": "29651570dcc2932be301dfb53172c37f1948847f2156998bcaa28ddacc56474b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ccf39c1798db24835745e94c25ffa1c4984f88b78da98290fcfdcf79d609399",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "写返回 QString 并对 param_2 调 QtPrivate::RefCount::ref，QString::fromUtf8 构造 param_3 临时值，调用 QString::append，最后析构临时 QString。"
     },
     {
       "address": "0x41f987e8",
@@ -6387,9 +6461,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f9880c.c",
-      "sha256": "ac885f904b87efcaa5ed16e9e3ea404106de2ef80aed607bc92538a134284cc6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "69c24c78f74d8c621d09d15869d56bb723ab07dd712eff591e32141c07ef19bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41f9880c 按 begin/end 下标逆序遍历并调用 QString::~QString，最后 QListData::dispose。"
     },
     {
       "address": "0x41f98838",
@@ -6417,9 +6492,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f98870.c",
-      "sha256": "496f2ce353ffa151d67bbdd942ed3e8082f5bc68c7f6470688e83885ea4b6ac3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5b7ddea9bf63a7ab9f614d5a538995192f92988a143fc9589f42e867f44b8a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41f98870 遍历 [param_1,param_2)，对非空指针调用 _ModuleInfo::~_ModuleInfo 与 operator_delete(this,0x14)。"
     },
     {
       "address": "0x41f98894",
@@ -6437,9 +6513,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f988ae.c",
-      "sha256": "e3f6a6941763d06a12ed5416cc98644edecbe8081af4eae3bb39bae0863c4553",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4bc78db801057c104e4592ff4dceb0e1cf1c53d35d8ff63cfdd23ae8b6036c66",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41f988ae 调用 QBasicAtomicOps<4>::deref(param_1+1)，为 0 时调用 *(code*)param_1[2]；再 deref(param_1)，为 0 时 operator_delete。"
     },
     {
       "address": "0x41f988d4",
@@ -6508,9 +6585,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper_grow",
       "relative_path": "functions/0x41f9894c.c",
-      "sha256": "38d2f8efe0b820d896ecbd4292b99a5b4ce5891a876c309e4831e5bb0224d477",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04a068a666658dd24aed70f0cb8ee992f1b819fa43fd367cfbb2e8b9493f14dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QListData::detach_grow 分离，两次 FUN_41f98636 复制区间，QtPrivate::RefCount::deref，旧数据归零时 FUN_41f9880c。"
     },
     {
       "address": "0x41f989c4",
@@ -6619,9 +6697,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,QVariant>::copy",
       "relative_path": "functions/0x41f98c4c.c",
-      "sha256": "db4549f5762909db109da69101abddd80c6472eed70ceb7bb435a240b526d986",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4abc24978c2c01f85416353f4d15f30f5928356096e4857561722e07555edad9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调 QMapData<QString,QVariant>::createNode，FUN_41f9842e 复制颜色位，递归 copy 左右子树并回写链接指针。"
     },
     {
       "address": "0x41f98caa",
@@ -6679,9 +6758,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QString,QVariant>::destroy",
       "relative_path": "functions/0x41f98dec.c",
-      "sha256": "f977b42ed418d3492a9550814e599e6d15732ee3c0bf5d8a1bc896be0d37553d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "473c28f670c6933f19474d940e8a46a2060a1b78569a5f79a44eeb9097b32441",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "根非空时调用 QMapNode::destroySubTree、QMapDataBase::freeTree，最后 QMapDataBase::freeData。"
     },
     {
       "address": "0x41f98e0c",
@@ -6700,9 +6780,10 @@
       "mode": "Thumb",
       "qualified_name": "QMap<QString,QVariant>::detach",
       "relative_path": "functions/0x41f98e22.c",
-      "sha256": "5ab7fe6b271393e7ff4b8ad8bf51d633b9066410828aba445aed060ab104b658",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f17e9fd7a2e5504374fda960d56c1daf47b7016d82e031ede5f555d35fd70694",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查共享引用数，调用 QMapDataBase::createData、QMapNode::copy、RefCount::deref、QMapData::destroy、recalcMostLeftNode。"
     },
     {
       "address": "0x41f98e6c",
@@ -6731,9 +6812,10 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<spappframework::ModuleProperty>::internalSet",
       "relative_path": "functions/0x41f98f28.c",
-      "sha256": "4797e3c395a22eb1b81c2e12f7ce8cdda46cc047a40720232f35c009897c3a80",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d150bc8219505117023279bad7105ab685bba947f9f4e71bc2a6daf08f408515",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环原子递增强计数后调用 QBasicAtomicOps<4>::ref(param_1)，写回 this 两字；旧引用数据非空时调用 FUN_41f988ae。"
     },
     {
       "address": "0x41f98f7a",
@@ -6752,9 +6834,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper",
       "relative_path": "functions/0x41f98f90.c",
-      "sha256": "d9d7c0aefc10ad6a686c06f993888a9d3d6fb1df4a4e02610d4b85816e15a0c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f6175e04292f2a20ceb1631f84a18059b850153ddbe48881d5e44cecd616ba7c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QListData::detach，FUN_41f98636 复制 [begin,end) 区间，RefCount::deref，归零时 FUN_41f9880c。"
     },
     {
       "address": "0x41f98fd4",
@@ -6763,9 +6846,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach",
       "relative_path": "functions/0x41f98fd4.c",
-      "sha256": "69477466ef2eda84d1dcff495c9263671146f873c15523eafc25391bcbf86c37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "23e4a5eccf9cfad12da8b7b66a824307dd524030ae64624893e9704f1e6ae5f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 **(uint**)this < 2 直接返回；否则 QListData::detach、FUN_41f98636 复制元素、RefCount::deref 及 FUN_41f9880c。"
     },
     {
       "address": "0x41f98fe2",
@@ -6814,9 +6898,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QString,spappframework::_ModulePriority>::destroy",
       "relative_path": "functions/0x41f990a6.c",
-      "sha256": "75755cc26433b3beed0b36357ef4e2c58458ebbefeb739ae859aae87e1a7828f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5040c689fbfb800194be25277d23c934be077e63b995a228f5c24cf024ded92",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QMapNode<QString,_ModulePriority>::destroySubTree、QMapDataBase::freeTree、QMapDataBase::freeData。"
     },
     {
       "address": "0x41f990c6",
@@ -6845,9 +6930,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QString,QSharedPointer<QStringList>>::destroy",
       "relative_path": "functions/0x41f99100.c",
-      "sha256": "de2cb24aebcc8688ce1d32658ca36466873a742b089998b26a3018dd97ac03a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "999436cd1b4c5a7c9a649014eb3162c499fb9ed0a43048ebb46015c8e587a01f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QMapNode<QString,QSharedPointer<QStringList>>::destroySubTree、QMapDataBase::freeTree、freeData。"
     },
     {
       "address": "0x41f99120",
@@ -6876,9 +6962,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QString,QSharedPointer<spappframework::Module>>::destroy",
       "relative_path": "functions/0x41f9915a.c",
-      "sha256": "65d67548d3c27126d0ffda214b3d0fdfd25c959a8a175f0aefc6561abf315103",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6dfa32f4bdf9b1bef33181b9b12ab322598fe7fdb2f62556ae2c2111d3c3e8f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QMapNode<QString,QSharedPointer<Module>>::destroySubTree、QMapDataBase::freeTree、freeData。"
     },
     {
       "address": "0x41f9917a",
@@ -6897,9 +6984,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,QMap<QString,QVariant>>::copy",
       "relative_path": "functions/0x41f99190.c",
-      "sha256": "0868f45f8c93aad895c7066e4a26268a1fbe32dbeb86466db7b13483f1c39d74",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5633eb6fcc311b3c5769b9a92160eb05ba95613e485b5d4dcb23ff34acfaef04",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QMapData<QString,QMap<QString,QVariant>>::createNode，FUN_41f9842e 复制颜色位，递归 copy 左右子节点。"
     },
     {
       "address": "0x41f991ee",
@@ -6938,9 +7026,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QString,QMap<QString,QVariant>>::destroy",
       "relative_path": "functions/0x41f99278.c",
-      "sha256": "11a83421e6a38f29a417f556d1419b443e5f9f3b637384e1101dff58a91ccf19",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a0353f776f15ec3a32e2473899a6657ebd5fc8b8c420740b8ab077da3c93f76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QMapNode<QString,QMap<QString,QVariant>>::destroySubTree、QMapDataBase::freeTree、freeData。"
     },
     {
       "address": "0x41f99298",
@@ -6949,9 +7038,10 @@
       "mode": "Thumb",
       "qualified_name": "QMap<QString,QMap<QString,QVariant>>::detach",
       "relative_path": "functions/0x41f99298.c",
-      "sha256": "d3fff5da691eab4cd8c2e66c4e5a4e43b31f586b83dd779c0527197d5f2503d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca8de01a6b3b3acca1364307af8b9ac81a4dc568905b44ce6cc5f9869b0b6411",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 createData、QMapNode<QString,QMap<QString,QVariant>>::copy、RefCount::deref、QMapData<...>::destroy、recalcMostLeftNode。"
     },
     {
       "address": "0x41f992e2",
@@ -7000,9 +7090,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<spappframework::_ModuleInfo>::detach_helper_grow",
       "relative_path": "functions/0x41f9943e.c",
-      "sha256": "6fb08560a1a5a987f5314a61eea54d5c795b448418d4ea40b7c9bab1fa916632",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d2952878602c3f2e3a4bb1c84f3e5cf15eb96e08f4878ceba9b0b8bf4c87cfda",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QListData::detach_grow、两次 node_copy 复制区间、RefCount::deref；旧数据归零时调用 FUN_41f98870 与 QListData::dispose。"
     },
     {
       "address": "0x41f99514",
@@ -7031,9 +7122,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QString,QSharedPointer<QPluginLoader>>::destroy",
       "relative_path": "functions/0x41f99594.c",
-      "sha256": "7523b00531f1589fd11d495f9c6340a254776d5387471dc88dbb2a01b7d38b63",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af2aee9966e6de6bc9a5e3d3a8d026f3a27be48ccaf5ba3534bd9530854b5195",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QMapNode<QString,QSharedPointer<QPluginLoader>>::destroySubTree、QMapDataBase::freeTree、freeData。"
     },
     {
       "address": "0x41f995b4",
@@ -7052,9 +7144,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,QSharedPointer<spappframework::Module>>::copy",
       "relative_path": "functions/0x41f995ca.c",
-      "sha256": "998218023ace2c5ae2a9440aa577d576074960c494883fc87e66e65329d6402f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d52d389a6cc00d0e7a8ab7ebbd43153eca2acdca2bb7a2c0f18db8a396284a9e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QMapDataBase::createNode(0x18)、RefCount::ref 复制键、QSharedPointer<Module> 拷贝构造、FUN_41f9842e 复制颜色位、递归 copy。"
     },
     {
       "address": "0x41f9963a",
@@ -7073,9 +7166,10 @@
       "mode": "Thumb",
       "qualified_name": "QMap<QString,QSharedPointer<spappframework::Module>>::detach",
       "relative_path": "functions/0x41f99680.c",
-      "sha256": "881df1af1d6f762af356897292bcda6995538a5967ff530e22a94629de9cd327",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "100a9c9b45f6b9c8e9789369ee99315c116b177e5127171f59f868ba67345997",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 createData、QMapNode<QString,QSharedPointer<Module>>::copy、RefCount::deref、QMapData<...>::destroy、recalcMostLeftNode。"
     },
     {
       "address": "0x41f996ca",
@@ -7084,9 +7178,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleManagerImpl::finalModule",
       "relative_path": "functions/0x41f996ca.c",
-      "sha256": "fe72a0022d9a8afc2e3907f211554ee170ebbdc3582a7a8a4e2b80982ea20e9e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8858bd4a95343f115f3265860519c13068ba371108a6720b02b8d3c606d7ac0a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QMap<QString,QSharedPointer<Module>>::detach，取最左节点；循环调用 (**(code **)(*module+0x3c))() 并 QMapNodeBase::nextNode。"
     },
     {
       "address": "0x41f99708",
@@ -7115,9 +7210,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,spappframework::_ModulePriority>::copy",
       "relative_path": "functions/0x41f99790.c",
-      "sha256": "d58eee1ba489e4570c73ab7f39ad1ff72e97274a119035811182bd07e35bdaff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bbda40cb57b8f96fedb493c1e1964732b0e0104dafdd0df2e3d4f6c9252050b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 createNode(0x14)、RefCount::ref、复制 +0x10 优先级值，FUN_41f9842e、递归 copy。"
     },
     {
       "address": "0x41f997f8",
@@ -7126,9 +7222,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,QSharedPointer<QStringList>>::copy",
       "relative_path": "functions/0x41f997f8.c",
-      "sha256": "9b64f6317a5e0a22cf9cb92ef1c2f83630ede1e2f7ea8a4a07c24999886efeae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e0fbe47601b23000f5d160dad17d2a76693684c0de28f63260def4f68bac3d00",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 createNode(0x18)、RefCount::ref、FUN_41f985f0 递增 QStringList 共享引用、FUN_41f9842e、递归 copy。"
     },
     {
       "address": "0x41f9986e",
@@ -7137,9 +7234,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,QSharedPointer<QPluginLoader>>::copy",
       "relative_path": "functions/0x41f9986e.c",
-      "sha256": "8ff977c937b41f1a708dc51173d5ba6db9a74ba4f7713963464779877aecec94",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee84cc81ac24e7b0388fedfc7463c1876451f386b3b353ffe12592f20cded0c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 createNode(0x18)、RefCount::ref、QSharedPointer<QPluginLoader> 拷贝构造、FUN_41f9842e、递归 copy。"
     },
     {
       "address": "0x41f998de",
@@ -7148,9 +7246,10 @@
       "mode": "Thumb",
       "qualified_name": "QMap<QString,QSharedPointer<QPluginLoader>>::detach",
       "relative_path": "functions/0x41f998de.c",
-      "sha256": "6f2cb70bc43f090a9f7fbddb5c4e9fd5f9678a72b5309c7c0c03690727931dda",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a930c0b013c47713017f20f1456e7d67a1ea1d25d015651e30886ed6a4090c4c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 createData、QMapNode<QString,QSharedPointer<QPluginLoader>>::copy、RefCount::deref、QMapData<...>::destroy、recalcMostLeftNode。"
     },
     {
       "address": "0x41f99928",
@@ -7199,9 +7298,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleManagerImpl::finalAllModules4PowerOff",
       "relative_path": "functions/0x41f99cfc.c",
-      "sha256": "88ef72a2317349eb32fa35f11fd3946cf7a3c562a8c00aea99eb9ad7365ad30c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d4f07603dda9c413f59111a00febe8690d13c81d7987a6546d8e3b13f544045",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 moduleFinalBegin，倒序遍历 QList<QString>；经虚表 +0x30 取模块并调用 (**(code **)(*module+0x3c))()，失败时输出 \"final() failed\" 并调用 moduleStateChanged(...,0)。"
     },
     {
       "address": "0x41f99e78",
@@ -7210,9 +7310,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleManagerImpl::powerOff",
       "relative_path": "functions/0x41f99e78.c",
-      "sha256": "0946a7f4119a1dff2babd2c8aecdc93f7a1cda9bccaefde1ef71a0f0ce1c963f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b28f602cf1023533b431fb5900e972ea714581167d3ce95834767dbf097df660",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体仅以 this 调用 finalAllModules4PowerOff(in_r0)。"
     },
     {
       "address": "0x41f99e7c",
@@ -7221,9 +7322,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleManagerImpl::reorderbyDependency",
       "relative_path": "functions/0x41f99e7c.c",
-      "sha256": "da9495a7035344d328ebbbddf417f8dfeb6300e4f7802f7355cfe56ffa8ee65e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2a0427a2022eef6da78196054a8a742992d465e796273efbaa4ecba01fa50d55",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "在依赖 QMap 中查模块的 QStringList，QList::indexOf 判断先后，必要时 QListData::move 并递归；深度超过映射大小时输出 \"module depends error\"。"
     },
     {
       "address": "0x41f9a12c",
@@ -7232,9 +7334,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleManagerImpl::prepareInitList",
       "relative_path": "functions/0x41f9a12c.c",
-      "sha256": "08bddabd325bac031053c2a67a11eca12f9ccc269973eda63961fefff54192f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e9662a4af535016ff734c853b92fd2799125cbf40fe007e870788482edfc28d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "置空 this+0x18，遍历 this+0xc 模块映射，调用 ModuleProperty::getPriority/getDependName 建 map，通过 QList<QString>::insert/append 排序，并调用 reorderbyDependency。"
     },
     {
       "address": "0x41f9a6a8",
@@ -7253,9 +7356,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleManagerImpl::unloadPlugin",
       "relative_path": "functions/0x41f9a8f0.c",
-      "sha256": "499cf626b7cdaa7aa467aa5f6e1f569a9e239b1a314642cdcf216c8b2ea3ccdd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "019d36f261be1364cd6528c24d78cb5e1f8868bedfbd657a671dbacbd7e75442",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QPluginLoader::isLoaded/unload，QMessageLogger::debug 输出模块名与 isLoaded 状态，param_1 非空时执行 (**(code **)(*param_1+0x10))(param_1)。"
     },
     {
       "address": "0x41f9a9b0",
@@ -7304,9 +7408,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleManagerImpl::unloadModuleByName",
       "relative_path": "functions/0x41f9acf4.c",
-      "sha256": "d9e484a538a743c0c4aa1d34861409eeb1527d2855f207fb1acc71e34d655537",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0de38fd37ec6ffd9886683d3e186752e4f34afaabdd43fe40434cb9971489f01",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMap::findNode 检查 this+0xc/this+8/this+0x10，读取 \"ModuleOnOff\" 与 true 比较；存在 loader 时 detach 两映射、freeNodeAndRebalance、QPluginLoader::unload 并返回 0，否则输出 \"loaders not exist\" 返回 1。"
     },
     {
       "address": "0x41f9b170",
@@ -7365,9 +7470,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleManagerImpl::moduleStartup",
       "relative_path": "functions/0x41f9ca2c.c",
-      "sha256": "71725923c7b5ca2295d5e78f51dc3a4708dc70d7721908a0a0202b0e26b5d518",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2de3cdf8d37c1ebef765aa047613d283793acbd02c81f949e2ab6b3c2d8bf242",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "经虚表 +0x30 取模块、+0x38 调用启动虚方法，QtPrivate::QStringList_contains 检查 this+0x14，QMutex::lock 后 removeOne/append，moduleStateChanged(...,2)，返回 0 或 -1。"
     },
     {
       "address": "0x41f9cc20",
@@ -7376,9 +7482,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleManagerImpl::initialModule",
       "relative_path": "functions/0x41f9cc20.c",
-      "sha256": "6270e0a113a4245001d4db5ff3bad31a8ffd4d070f21d1f55f73728f9d144c66",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73e59f26096ae9a913ebc00945126c834959fd14e591d6fb2afa8829b07f9fc6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 prepareInitList、initAllModules，循环 QList<QString>::begin/removeFirst 与 moduleStartup。"
     },
     {
       "address": "0x41f9cc5c",
@@ -7387,9 +7494,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleManagerImpl::autoQueueInit",
       "relative_path": "functions/0x41f9cc5c.c",
-      "sha256": "04baec7eb32b442d9871178452017dd09ec43d49924adefa3d6727e952ce474d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ddfbe059a95da8c6e73b146c4931a34396f73027374ec4ed6f32b63f510a7c21",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 prepareInitList/initAllModules，operator_new QTimer，QObject::connect(...,\"2timeout()\",this,\"1startupNextModule()\")，QTimer::start；否则 initialModule。"
     },
     {
       "address": "0x41f9ccf8",
@@ -7408,9 +7516,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleManager::self",
       "relative_path": "functions/0x41f9ccfc.c",
-      "sha256": "da18574b0658bb49dfc780a099c3cb6b0446f9d9651267e1fa6f8f9c13c3207e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aabcb2e2de56e1c47a6425ee68624b25eff6ddb5e804400c0dd533d2ebfc23fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QMetaObject::normalizedType/QMetaType::registerNormalizedType，operator_new(0x2c) ModuleManagerImpl，ExternalRefCountWithCustomDeleter<ModuleManagerImpl>::deleter，赋值 gModuleManager，ModuleManagerImpl::initial，QSharedPointer 复制。"
     },
     {
       "address": "0x41f9ce08",
@@ -7429,9 +7538,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleManagerImpl::startupNextModule",
       "relative_path": "functions/0x41f9ce24.c",
-      "sha256": "fcf081c009aa2729d53c8c7e5c4b2c6fb26b281c3a00725e6daeaf423f1351fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5f51792c673aa78d956d7fa2ab5bf3cb8a2fbbf132d29c90ec0eea6d9130a4b1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QTimer::stop/start，循环 QList<QString>::begin/removeFirst 与 moduleStartup；列表为空时清零 this+0x24/0x28 并调用 FUN_41f988ae 释放 QTimer 共享数据。"
     },
     {
       "address": "0x41f9ceac",
@@ -7470,9 +7580,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleProperty::getName",
       "relative_path": "functions/0x41f9d82c.c",
-      "sha256": "328f0969c645ac737295f46d508db2c5c28b50837d55d6f59925e11a66cc7ae2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "541e7a0e3d30de03965a2372a15cbd82e9e50685b198a956a37ae9ad298d4ba7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从 this 取 QString 数据指针写入返回槽，若引用计数 >0 调用 QBasicAtomicOps<4>::ref。"
     },
     {
       "address": "0x41f9d844",
@@ -7480,9 +7591,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f9d844.c",
-      "sha256": "a9946931c787ecd823b2848858f40ee53eee2c79da84dfafe996df04267bd111",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f8fe08c671042ee515bc9157e3aea0df1ec565aea5f95e98dc5189e2e8ab013",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41f9d844 对 *param_1 与 *param_1+4 调用 QBasicAtomicOps<4>::ref；被 getDependName/getDependServices 使用。"
     },
     {
       "address": "0x41f9d85a",
@@ -7491,9 +7603,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleProperty::getDependName",
       "relative_path": "functions/0x41f9d85a.c",
-      "sha256": "ca6435563e7dc1d72086a25cf59de95daddccdc80d2e0686bbc225d783f18661",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3218f49f7493e0fde7b937d6b80fc4994ceffa4db4b68e0d9c147040db133f8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 this+4/+8，非空时调用 FUN_41f9d844 增加共享引用。"
     },
     {
       "address": "0x41f9d872",
@@ -7502,9 +7615,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ModuleProperty::getDependServices",
       "relative_path": "functions/0x41f9d872.c",
-      "sha256": "67b7c06e1b6bd9c68e9b6f1856ecc768a8787cea9966001e41955f9a1d1606a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc485dc020758313c3877eb043bdad003d739603a0b995bb4438d48f5e834f57",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 this+0xc/+0x10，非空时调用 FUN_41f9d844。"
     },
     {
       "address": "0x41f9d88a",
@@ -7512,9 +7626,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f9d88a.c",
-      "sha256": "975ffdec84dbeee7d5ad6e48f67960c859ff2a24339659beafd34bb64b4c74c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4069a7757ee2fb8b89a4a8914838d87e8209a1f8c3736f58861a5c85075a4cb1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41f9d88a 对 param_1[1] 调 QBasicAtomicOps::deref，为 0 时调用 (*(code *)param_1[2])；再对 param_1[0] deref，为 0 时 operator_delete。"
     },
     {
       "address": "0x41f9d8b0",
@@ -7553,9 +7668,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ACTIVITY_STATE,true>::Construct",
       "relative_path": "functions/0x41f9d962.c",
-      "sha256": "04c5edca132803f3d02c91d1581fd2c34c14cbff271874796613c2df2779dae8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "29e518f13e3c50e0c1e7d0f899c7f36fdd3fcec4ba0eb3e6c08d64ebca61b66e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaTypeFunctionHelper<ACTIVITY_STATE,true>::Construct 在 param_2 非空时执行 *(param_1)=*(param_2)。"
     },
     {
       "address": "0x41f9d96a",
@@ -7564,9 +7680,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ACTIVITY_STATE,true>::Delete",
       "relative_path": "functions/0x41f9d96a.c",
-      "sha256": "e5d5f426bb03814dd969579fa622d01402912474a9a956b704e9e070d092be14",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4fdfab262b582ed5606d0ffcd864ddb63c37d70b0861f184deecf3ce2d9aea6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaTypeFunctionHelper<ACTIVITY_STATE,true>::Delete 调用 operator_delete(param_1,4)。"
     },
     {
       "address": "0x41f9d974",
@@ -7575,9 +7692,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ACTIVITY_STATE,true>::Create",
       "relative_path": "functions/0x41f9d974.c",
-      "sha256": "6fdf6626ef698335a712ba7da1307598f617a284c25c58483b0594a7ce86441b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e4d9fda3fc353669303eed175dc6ec21d77ba601f68d3501ae2a65e8e2850b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaTypeFunctionHelper<ACTIVITY_STATE,true>::Create 调用 operator_new(4)，按 param_1 是否为空初始化。"
     },
     {
       "address": "0x41f9d98e",
@@ -7595,13 +7713,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<EventPrivateData,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41f9d99a.c",
-      "sha256": "1cc09c24689aa325907485f701f81043498950b9c7b97e53a68c4bab6b4ba7e9",
-      "unconfirmed": true,
+      "sha256": "e321fd53a06c44d000c92af2d528f996a9f198cfec1d1f8ab7072e26f9744e90",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41f9d9a2）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9a2，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9a4；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9a2，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9a4；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9a2，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9a4；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41f9d9a2. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41f9d9a6",
@@ -7610,13 +7735,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Activity,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41f9d9a6.c",
-      "sha256": "2234efefdc2c16b57843d7d0d3eaa548c3a2130d0e641bc33008fd23022b59e7",
-      "unconfirmed": true,
+      "sha256": "8841fad4bb870dd3671be375ee939f970eb6e5b25c78213e5384ce2e9373455c",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41f9d9ae）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9ae，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9b0；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9ae，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9b0；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9ae，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9b0；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41f9d9ae. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41f9d9b2",
@@ -7625,13 +7757,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ActivityManagerImpl,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41f9d9b2.c",
-      "sha256": "72efe38bce979f00538e2dc0172cca28776f6610cff4946f935b41bda6dbde00",
-      "unconfirmed": true,
+      "sha256": "6c990c708bfc8734a8d3e5b7b18a129429096f9ed0c7b57c831868087f076108",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41f9d9ba）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9ba，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9bc；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9ba，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9bc；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9ba，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9bc；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41f9d9ba. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41f9d9be",
@@ -7640,13 +7779,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Animation,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41f9d9be.c",
-      "sha256": "0b8adf3ca58cc1f4fce43cf33ec9130d6280352d01b5faf27e01727c5f9f2f57",
-      "unconfirmed": true,
+      "sha256": "4ec7b92223c12d4d8a6f1ae597eb69968dad85c57aa832cf0692aec707b09c59",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41f9d9c6）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9c6，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9c8；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9c6，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9c8；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9c6，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9c8；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41f9d9c6. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41f9d9ca",
@@ -7655,13 +7801,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::activityRuningInfo,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41f9d9ca.c",
-      "sha256": "1501b80f441a9c0dc860a742f38b3ec25c0751e1a0fa58fa390c4c8ab283b556",
-      "unconfirmed": true,
+      "sha256": "ddb2388979b41069d02a2f46057e4aa0ac336e0892ffea58df3f4b5cefe1bb7d",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41f9d9d2）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9d2，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9d4；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9d2，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9d4；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41f9d9d2，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41f9d9d4；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41f9d9d2. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41f9d9d6",
@@ -7724,8 +7877,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41fa597c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, lr}。核对非连续块和共享尾段"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 0x41f9d9fa: push {r4,lr}; mov r4,r0; ldr r0,[r0,#0x34]; blx #0x41f97504(Animation::isRunning); cbz r0,0x41f9da10; ldr r0,[r4,#0x34]; pop.w {r4,lr}; b.w #0x41f96c8c(Thumb→ARM veneer)；经对象虚表槽 +0x40 间接尾跳（警告 0x41fa597c 为 Animation::stop 中 ldr r3,[r3,#0x40]; bx r3），目标由运行时动画对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 0x41f9d9fa: push {r4,lr}; mov r4,r0; ldr r0,[r0,#0x34]; blx #0x41f97504(Animation::isRunning); cbz r0,0x41f9da10; ldr r0,[r4,#0x34]; pop.w {r4,lr}; b.w #0x41f96c8c(Thumb→ARM veneer)；经对象虚表槽 +0x40 间接尾跳（警告 0x41fa597c 为 Animation::stop 中 ldr r3,[r3,#0x40]; bx r3），目标由运行时动画对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 0x41f9d9fa: push {r4,lr}; mov r4,r0; ldr r0,[r0,#0x34]; blx #0x41f97504(Animation::isRunning); cbz r0,0x41f9da10; ldr r0,[r4,#0x34]; pop.w {r4,lr}; b.w #0x41f96c8c(Thumb→ARM veneer)；经对象虚表槽 +0x40 间接尾跳（警告 0x41fa597c 为 Animation::stop 中 ldr r3,[r3,#0x40]; bx r3），目标由运行时动画对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41fa597c. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41f9da12",
@@ -7734,9 +7895,10 @@
       "mode": "Thumb",
       "qualified_name": "QForeachContainer<QHash<QString,QSharedPointer<spappframework::Activity>>>::condition",
       "relative_path": "functions/0x41f9da12.c",
-      "sha256": "caad8b461790fafbf41be9d44fd4860311fd8832bfcddc30981fbfb4a3460366",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1de6680bccab62c256fb185abccf5968d907f86909e2c3d333ef951f53b2b9e6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "递增 this+4 计数器，首次时比较 this+8 与 this+0xc 的迭代游标。"
     },
     {
       "address": "0x41f9da2a",
@@ -7745,9 +7907,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::getMainActivity",
       "relative_path": "functions/0x41f9da2a.c",
-      "sha256": "3454cd4e67be467a324d2450f9f257c487f242026228dd8a79a6b3964a9f9df6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b789587ccb48a96d8ab5236fe655dc29377c1324fc5fc546c0e3a2185099f34",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 *(*(this+0x20)+4)==0 时以 QString::operator= 从 this+0x1c 拷贝，随后输出 QString 数据并调用 QtPrivate::RefCount::ref。"
     },
     {
       "address": "0x41f9da4c",
@@ -7755,9 +7918,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f9da4c.c",
-      "sha256": "30c4b8cdb2ffe5420b3b189315e208221ae96447d8ca255316035d11362ed0ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af9b2fec4e945971d5b71bfc0089e29b8034f6007fb07616974782441961b1df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41f9da4c 从 param_3 起复制 QString 指针到 [param_1,param_2)，并对每项调用 QtPrivate::RefCount::ref；供 QList<QString> 分离使用。"
     },
     {
       "address": "0x41f9da68",
@@ -7765,9 +7929,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f9da68.c",
-      "sha256": "b7a577738c69e7d00f942d459676f6a53d831f444cc037da3da70d736765e130",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f40d456cab880ff0b16fb538c32dde01c27387a7da4c9228d4fe110e48a8f42",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41f9da68 对 *param_1 及 +4 分别调用 QBasicAtomicOps<4>::ref；用于 QHash 节点复制。"
     },
     {
       "address": "0x41f9da7e",
@@ -7786,9 +7951,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,QSharedPointer<spappframework::Activity>>::duplicateNode",
       "relative_path": "functions/0x41f9da96.c",
-      "sha256": "8cd59ee732ec7977e41f228c0419974b6e6d5ec3f108891cc6cd0848f7288ba2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "209f6c55a9e27a00f1eafb36f6deb16fd93872baa7a8ec4d182ca0aa4fb53355",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "写入哈希标志、键指针并调用 QtPrivate::RefCount::ref，随后调用 QSharedPointer<Activity> 拷贝构造到 param_2+0xc。"
     },
     {
       "address": "0x41f9dabc",
@@ -7836,9 +8002,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f9dbec.c",
-      "sha256": "da89ddc08929372d7cbbb654837f94d350941aadac92d1ee0e0aea10f1c5d36a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ae934980048f30e41c9dabfe27d63d61ad1e2f7e05533fe8e044320e1ec441c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "返回对象写入 param_2 并调用 RefCount::ref，QString::fromUtf8 构造临时值，QString::append 拼接，最后析构临时值。"
     },
     {
       "address": "0x41f9dc30",
@@ -7847,9 +8014,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::activityResumeSave",
       "relative_path": "functions/0x41f9dc30.c",
-      "sha256": "e9aa6dc4cb1a8126f2cac02088d003543e78ce8eb8747cdf618f0a1312cc0dfc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3fc2ab8b783a07cc92af87dc4342ee55a8e53bda20b7ef5d27f906a54a490e47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "获取 ResumeStrIdConst::activityGroup/activityName 并 RefCount::ref，构造 QVariant(param_1)，调用 DataSaveControl::saveResumeData，最后析构临时对象。"
     },
     {
       "address": "0x41f9dca4",
@@ -7868,9 +8036,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::activityResumeRead",
       "relative_path": "functions/0x41f9dcd8.c",
-      "sha256": "035fa496dd5cc406816a5538c7e001c42c90c38d86fb8722b136e368b0ab8c32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6aa61afcecb6c6bee6aafb81e01a03fcbb36a1a5d04a6aba3fcc8c943527c4d9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 DataSaveControl::readResumeData 读取，检查 local_20&0x3fffffff 非零，QVariant::toString 并替换 *param_1。"
     },
     {
       "address": "0x41f9dd90",
@@ -7878,9 +8047,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f9dd90.c",
-      "sha256": "d4d23631d80e06cd06840aabea1b20d4f3c74d3b7588e0dbea58fa089dc7bf98",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6161c062c08c942bb81f2bfd3ee8895ab597698d890e1446573d5330cde0e969",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 FUN_41f9d98e 取得区间边界，循环 QString::~QString，最后 QArrayData::deallocate(param_1,4,4)。"
     },
     {
       "address": "0x41f9ddbc",
@@ -7908,9 +8078,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f9de06.c",
-      "sha256": "d8faa765a2826e43b0fac26fe9a4360d2c0ad416165bc91fd7e60c4e6037a3a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "431e135c28c16b0fa25d41c58a0c836925e15775c4a943bd9317edba56aa0f5e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41f9de06 遍历 [param_1,param_2)，调用 ActivityInfo_::~ActivityInfo_ 与 operator_delete(this,0xc)。"
     },
     {
       "address": "0x41f9de2a",
@@ -7928,9 +8099,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f9de40.c",
-      "sha256": "68cf8e47f5ba71c52be3ada49d72e4fe5b953e8b36fd8150326f80722c2e887a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c84f63d137aa12189748906a5ad49595bc90f1e5d2dd52e4f9241ffdb0006984",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41f9de40 调 QBasicAtomicOps<4>::deref(param_1+1)，为 0 时调用 *(code *)param_1[2]；再 deref(param_1)，为 0 时 operator_delete。"
     },
     {
       "address": "0x41f9de66",
@@ -8018,9 +8190,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f9df62.c",
-      "sha256": "586098d024635d8cbdd606912befe10a01a5dbbf0049f0d65bd3af7fce14a539",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5e3aa14b9c646c5be0e4247a007d7fd43615a1a4766fa3c41f81819b8410f0f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41f9df62 每次指针加 8，检查 +4 字段非空则调用 FUN_41f9de40。"
     },
     {
       "address": "0x41f9df7c",
@@ -8028,9 +8201,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41f9df7c.c",
-      "sha256": "94465292f93d23b445a0c9784a2997148c08fe91ea81659d3d8378a4e75a5009",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83d6a0f9e922fc125885ca72417c43969d9060ba1b13b85ebf54bce442a67345",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 FUN_41f9df62(begin, begin+count*8) 后调用 QArrayData::deallocate(param_1,8,4)。"
     },
     {
       "address": "0x41f9df9e",
@@ -8049,9 +8223,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::stop",
       "relative_path": "functions/0x41f9dfb0.c",
-      "sha256": "296597092208adfd0fb3eeb7200e11b833bd66a3b747faafed15389dfa957efb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "801e144a4ff9be4b8fde3ee340c074559c0d190a3527f89bedb798b462d76b1b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "构造 QVariant(aQStack_28,param_1)，operator_new(0x30) SysEvent(UserType,2,aQStack_28,0xffffffff,...)，调用 QCoreApplication::postEvent(this,event,1)。"
     },
     {
       "address": "0x41f9e030",
@@ -8090,9 +8265,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,QSharedPointer<spappframework::Activity>>::contains",
       "relative_path": "functions/0x41f9e10e.c",
-      "sha256": "9d76f52749fa95180c7c69e3bc4d0f3593bcc11908c97b5084a6947a177b64b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "716bdb50992f182e29b0b6f37a1ac004c67497f75edf84182a20e0ab032707ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 findNode(this,param_1,0)，返回节点指针与该哈希根指针比较，不等则返回真。"
     },
     {
       "address": "0x41f9e124",
@@ -8101,9 +8277,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,QSharedPointer<spappframework::Activity>>::detach",
       "relative_path": "functions/0x41f9e124.c",
-      "sha256": "21f6af6cb806c7d542f7be4a168612e583ba31bebeb9872e6285c9eadff8cb98",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "221148a52916ec5dbf7fe81aecc9d8477408a2f886a13c91b79ec5ac7ddb4fd0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数名 detach；检查 QHashData 引用计数后调用 QHashData::detach_helper(this,duplicateNode,deleteNode2,0x14)，末尾 QHashData::free_helper。"
     },
     {
       "address": "0x41f9e174",
@@ -8112,9 +8289,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,QSharedPointer<spappframework::Activity>>::remove",
       "relative_path": "functions/0x41f9e174.c",
-      "sha256": "cc3c0eee961cd7598109e8c183ffbc0a23e23e767dbbfa234568c4cd22d009b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b06d1dba8faae49a05ab8bc0d51771185f2ba9a6d434c5c7b8e6b86e5c4c24d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 detach、findNode、QString::operator==；命中后 QSharedPointer<Activity>::~QSharedPointer、QString::~QString、QHashData::freeNode，最后 QHashData::rehash。"
     },
     {
       "address": "0x41f9e226",
@@ -8143,9 +8321,10 @@
       "mode": "Thumb",
       "qualified_name": "QVector<QSharedPointer<spappframework::ActivityDispInfo>>::reallocData",
       "relative_path": "functions/0x41f9e2f0.c",
-      "sha256": "52ea81052881557c7da564f25798518bcad34560341e31745a2e0c0ebaf235c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4086557cdbd999c6c6d06593367f1cb9e604ef695f083fcbc62169a6dd1d4499",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QArrayData::allocate(8,4,...)、memcpy、共享指针拷贝辅助，末尾 QtPrivate::RefCount::deref 与 QArrayData::deallocate。"
     },
     {
       "address": "0x41f9e468",
@@ -8164,9 +8343,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::getDsplInfo",
       "relative_path": "functions/0x41f9e4e8.c",
-      "sha256": "15b0ccf69089c6eca29045cab737e7f90a89811096a3d6744227eed8751ca6aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "00188a4c74eea0a6137b3a8c7cc8566555b4a2845d5c20166be7e7135e6ae949",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QForeachContainer 遍历 this+0xc，虚调 vtable+0x18 取 ActivityProperty，调 ActivityProperty::getActivityType 判断 1 和 0，QVector<QSharedPointer<ActivityDispInfo>>::append。"
     },
     {
       "address": "0x41f9e670",
@@ -8244,9 +8424,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<spappframework::ActivityInfo_>::detach_helper_grow",
       "relative_path": "functions/0x41f9e7e0.c",
-      "sha256": "381894fe43077806ce7387773158062589f56bf6e4648096aadd24f65173752a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30af2ca1b1b69c866f938c39319e105a55b9a4965de69f67ec21b54910f9f8da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QListData::detach_grow、node_copy、RefCount::deref、FUN_41f9de06 与 QListData::dispose。"
     },
     {
       "address": "0x41f9e8b6",
@@ -8265,9 +8446,10 @@
       "mode": "Thumb",
       "qualified_name": "QVector<QString>::reallocData",
       "relative_path": "functions/0x41f9e914.c",
-      "sha256": "11d8e24247129f4c8e811e3ebf2dbe6ce891755e5eee0bb8fdf3f700e20a1322",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1adaddf9f791e6532b6ba1013c367f482abd7ae829339ef4b57be851c7f022b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QArrayData::allocate(4,4,...)、memcpy、QString::~QString、QtPrivate::RefCount::ref，末尾 QArrayData::deallocate。"
     },
     {
       "address": "0x41f9eaa4",
@@ -8276,9 +8458,10 @@
       "mode": "Thumb",
       "qualified_name": "QVector<QString>::detach",
       "relative_path": "functions/0x41f9eaa4.c",
-      "sha256": "be4db58fd12f6dab3d8a6c06c982ef2ccd5172ae87c95cbf2eb4cf7cdbfac055",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d7cb3620e8f043919985894ef732adba80c8b0a7b358b21b493a3c99accf600f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断共享计数后调用 reallocData(this,size,capacity,0)，否则 QArrayData::allocate(4,4,0,2)。"
     },
     {
       "address": "0x41f9ead6",
@@ -8297,9 +8480,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::activityRunNameQueClear",
       "relative_path": "functions/0x41f9eb46.c",
-      "sha256": "9693138d7c1194aec7270612583611138d667577f69da8bc3d2afadb432ef9da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd42e9f6685322f6b37082b0a3a69a8483d1ac096006eaba241cf26393e229c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "遍历 QVector<QString>，QString::operator== 匹配后调用 QVector<QString>::erase 删除单项。"
     },
     {
       "address": "0x41f9eb96",
@@ -8308,9 +8492,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::entryChanged",
       "relative_path": "functions/0x41f9eb96.c",
-      "sha256": "cb00437e63baa02e0980db0f00d21a730b8f7caf463e989d139061f208d28066",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae92f6336b52316f6d3114510c530284a7f663b0a907940e8e0105d1ed750252",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_3==0 调用 activityRunNameQueClear；遍历 this+0xc，虚调 vtable+0x18 取属性、虚调 vtable+0x28 取回调，非空时以名称与状态调用其虚函数。"
     },
     {
       "address": "0x41f9eca2",
@@ -8329,9 +8514,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::getActivityRunNameQueLast",
       "relative_path": "functions/0x41f9ecb4.c",
-      "sha256": "b33ff848b8209b5c3b2a469e553c9b865fc028480e59c7107a75593794ee141a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f687f4c40ac7f3c6bb79e05ac3b4f9186669d510f598425d17d44d8680ec8c5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 QVector 长度，非空取 end()-1 处 QString，否则取 this+0x1c，经 QString::operator= 赋值返回。"
     },
     {
       "address": "0x41f9ecf4",
@@ -8350,9 +8536,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::activityRunNameQuePush",
       "relative_path": "functions/0x41f9ed5e.c",
-      "sha256": "10fee3101f46945439c8986e239a6259bd3ab83faf2af257b4f293a2fcf7a84c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8679e04000423e27fca179922cd4cf3f08c3a342f6f1a1457bb5ed18542daa33",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 activityRunNameQueClear、RefCount::ref、QVector<QString>::reallocData/end，写入末尾槽并增加长度。"
     },
     {
       "address": "0x41f9ed76",
@@ -8361,9 +8548,10 @@
       "mode": "Thumb",
       "qualified_name": "QVector<QString>::takeLast",
       "relative_path": "functions/0x41f9ed76.c",
-      "sha256": "503aa0a24a3c16b68a7ed3c4a4daa7b6138436746de085394f3e591b379bc28e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4646ee221f9aa551e423ec8f14baee171e78c90a73229da1ae1a8e70a6e816cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "非共享时直接递减长度并调用 QString::~QString 末尾元素，共享时调用 reallocData 重新分配。"
     },
     {
       "address": "0x41f9edc8",
@@ -8372,9 +8560,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::activityRunNameQuePop",
       "relative_path": "functions/0x41f9edc8.c",
-      "sha256": "6343ccb0871bdec411a891839cb4f245de1660483c61115fd3ac3bfb9fce9844",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "816018c47f31051f870ff235f22de7521adef7531012125f5728d7b3cf0f9a49",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QVector<QString>::takeLast、detach、erase，空分支读取 this+0x1c 的 QString。"
     },
     {
       "address": "0x41f9ee48",
@@ -8403,9 +8592,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::start",
       "relative_path": "functions/0x41f9ef14.c",
-      "sha256": "63eabb4dc2955e5277a8a36a50ba3527303d282b65a9b81d29d66e09f3cbe005",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1831c98bb1c20dd8db85414775c871fc7db491f788078d9d4ff58700c4369b80",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "operator_new(0x20) 构造 activityRuningInfo(name,period)，经 QVariant/QSharedPointer 写入 SysEvent(UserType,1)，调用 QCoreApplication::postEvent(this,pEvent,1)。"
     },
     {
       "address": "0x41f9f060",
@@ -8424,9 +8614,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::unloadPlugin",
       "relative_path": "functions/0x41f9f068.c",
-      "sha256": "71c2b925f88facdcc4278901ffd15f5b585c9fbc6583f51fddbc48ab5d39a135",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "507ef8791e8524fd7cb44584ddb9014aeadd678ae2cb58016da8ae5228d5e1ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QPluginLoader::isLoaded、unload，QDebug 输出加载状态，最后 *(vtable+0x10)(loader)。"
     },
     {
       "address": "0x41f9f128",
@@ -8475,9 +8666,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::unloadActivityInstanceByName",
       "relative_path": "functions/0x41f9f6e4.c",
-      "sha256": "cfc42971be1d04f6630acba1ebbe441fffe3cc1878c6b28eb739b4bb656d80a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "803e379ea4b6f7c4a8d4ba6d16b58b786d1423e40c1e3aae1a6d61418a3f7a50",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QHash::contains、QMapData::findNode、QMap::operator[] 取 ActivityOnOff 并 QVariant::cmp(true)，命中后 QHash::remove、QMapData::freeNodeAndRebalance、QPluginLoader::unload，日志 [ActivityManagerImpl]。"
     },
     {
       "address": "0x41f9fbac",
@@ -8596,9 +8788,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::activityOnCreat",
       "relative_path": "functions/0x41fa0ea0.c",
-      "sha256": "0e08e71d229458b15cb27827fb5102083cbf3485cdcec595a792fb395918d3ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "466228ec690309dce4ccff9c600b80a6eead0b287b1c828ab108026490b9f7d3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "getActivityByName、*(vtable+8)()，成功分支 RefCount::ref 后调用 setCurActivityInfo(this,name,period)。"
     },
     {
       "address": "0x41fa0f04",
@@ -8617,9 +8810,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManager::runDefaultActivty",
       "relative_path": "functions/0x41fa0f10.c",
-      "sha256": "206fe56ec37ad33adba094155c2447a1022eba75f547095ff5c4754c5ac5a96b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "352fbe59cc7853802756d0086bd0daaac0c1b739343ae5fb13a2589ce42bdda7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 gActivityManagerImpl，调用 ActivityManagerImpl::activityOnCreat(gActivityManagerImpl, gActivityManagerImpl+0x1c, 0)。"
     },
     {
       "address": "0x41fa0f2c",
@@ -8628,9 +8822,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::activityOnDestory",
       "relative_path": "functions/0x41fa0f2c.c",
-      "sha256": "cd2469cd50b8acf354c30fee5c18e81eb13b5815b58e6f2491f89fc7e77977f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47a0c33fedb01923b0f5c0852ef79ffd05559fca048c9a4850ae4bb751a295c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "getActivityByName 取共享指针，非空后调用 *(*(int*)obj+0xc)()。"
     },
     {
       "address": "0x41fa0f62",
@@ -8649,9 +8844,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::activityOnStart",
       "relative_path": "functions/0x41fa0f66.c",
-      "sha256": "818584eaa0027434478ab46634b7fbfe818789aad408fb2749df7228746de161",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bfdd2b5b1d48c06f9ffb7dcf6f539ed8483c6c8d46cadaf6038e48f80aa6524f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "getActivityByName 后对活动对象虚调 +0x10。"
     },
     {
       "address": "0x41fa0f9c",
@@ -8700,9 +8896,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::self",
       "relative_path": "functions/0x41fa1784.c",
-      "sha256": "717571e29c729cca4728c3a379f7b6fe9effd98ebf491af976849c704b2be20c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "968a2ebbbe844a1b4d2fd415911739c96bf1b7375e0ba6ece8972ea3ff14fff2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaType::registerNormalizedType(normalizedType(spappframework::ACTIVITY_STATE),...)、operator_new(0x4c)、ExternalRefCountWithCustomDeleter<ActivityManagerImpl>::deleter、写 gActivityManagerImpl。"
     },
     {
       "address": "0x41fa186c",
@@ -8711,9 +8908,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManager::self",
       "relative_path": "functions/0x41fa186c.c",
-      "sha256": "36fd676b24b2a6cdabb58335fcb5893d6d439641b15b7a7b6457cbbc0e755ad8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "90e9b4547e07d048e3f3a9f33caccd201fc59f21604af269840ae82dc50dfcbf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 ActivityManagerImpl::self(&local_18)，数据指针非空时 +2 字（8 字节），写入返回的 QSharedPointer<ActivityManager>。"
     },
     {
       "address": "0x41fa1898",
@@ -8772,9 +8970,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::noifytActivityGetFocus",
       "relative_path": "functions/0x41fa1af6.c",
-      "sha256": "4d2081848393d36cf376be6a375d0c2dea9075407ad22b4a123cd64176b68c2f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d94e0fe8fb1a88264913f98f9a7a80f6018b2ef359dd57ae3f5d5ca04df3418",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "getCurUiObj 返回值判空后调用 QWidget::setFocus(obj,7)。"
     },
     {
       "address": "0x41fa1b0a",
@@ -8803,9 +9002,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::runDefaultTimeout",
       "relative_path": "functions/0x41fa1b68.c",
-      "sha256": "f352fdb501d9b5534db07e3934b845a0181ecf95aeb4c34e6e5f1a5eb759cf92",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca6f11b3b80f449e720ee828ebdf2d2b46b08783ebd3af6ef420f1cd84e194cb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this+0x40 非空时 QTimer::stop 与虚调 +0x10 释放；getCurActivityName 判断空串后调用 *(vtable+0x4c)(this,0)，日志含 current Activity is null,run default.。"
     },
     {
       "address": "0x41fa1cdc",
@@ -8814,9 +9014,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::postEvent",
       "relative_path": "functions/0x41fa1cdc.c",
-      "sha256": "5bd3a20385c4d04314670ae378603fe761f03ad20ba63a7b980ac2882081d270",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27708b07b6d17c554cc836e9022e06827f40c8d9359a374ece8d9ebcf3906152",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "SysEvent 构造、QCoreApplication::postEvent；BaseType 分支与 getActivityByName→ActivityProperty 虚调 +0x14 取 QObject；日志 cur obj is Null。"
     },
     {
       "address": "0x41fa1eb4",
@@ -8845,9 +9046,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::pushCurActivityInRunQue",
       "relative_path": "functions/0x41fa1ff4.c",
-      "sha256": "1830b545c34644770ec68aa8dd655b582215fb205f684cb58830a0d15dd1d0b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6bb55e23c0e3cc78ae84661951a041fcc3a95fb3684c6cec90bf4068b3e95728",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "getCurActivityPeriod 判 0 后 QVector<QString>::detach/erase 清空 this+0x18，再 getCurActivityName 并调用 activityRunNameQuePush。"
     },
     {
       "address": "0x41fa2030",
@@ -8866,9 +9068,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::activityOnStop",
       "relative_path": "functions/0x41fa20c8.c",
-      "sha256": "75615765a89f7e4b58298a2a68c122e19d06f06d39f2ad67906ef070a5ab96dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8698e828e28fbc104f3a195b046a594e0f53d2db40d125e7df2fb40ebfd797ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 QString 长度为 0，getActivityByName 后虚调 +0x14，日志 activityName is null。"
     },
     {
       "address": "0x41fa2188",
@@ -8887,9 +9090,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::runActivity",
       "relative_path": "functions/0x41fa2424.c",
-      "sha256": "d63c86416b3db1d19d6bc4e4d8a54d003d3a935a94657028b9250613f213e4c0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1bfe896602d0ce4f62bc7da4ef13b472d1dda2b103f9f340b79ff2d6674f00b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "activityResumeRead(this,&name)，QString 为空时 QString::operator=(this+0x1c)，调用 startActivity(this,name,0)。"
     },
     {
       "address": "0x41fa25cc",
@@ -8918,9 +9122,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityManagerImpl::customEvent",
       "relative_path": "functions/0x41fa2844.c",
-      "sha256": "fdc8a0c1e011365f38b1251a404e8afa2f0ead1b88f8686929244942ecb42c39",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76a2575a6b9a84ee5cb7c5c586d77b09d5731b51e5b6fbbd9639f90d2b86e1e9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "SysEvent::getEventIdx 判断 1/2，SysEvent::getPriData、QVariant::toString、SysEvent::setRetVal，调用 startActivity/stopActivity。"
     },
     {
       "address": "0x41fa28fa",
@@ -8989,9 +9194,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityProperty::getActivitySpecialInfo",
       "relative_path": "functions/0x41fa2912.c",
-      "sha256": "4fee3b55ad5d9bc0086e604b3ae652f82af8f7055ba9fa73246cd6ded60e77d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4e1244bae76124f7283b97a29d3741f6e29f1b90256c5887e83121a4debe1bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体只执行 param_1[0]=0、param_1[2]=0x80000000。"
     },
     {
       "address": "0x41fa291e",
@@ -9010,9 +9216,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityDispInfo::getName",
       "relative_path": "functions/0x41fa2922.c",
-      "sha256": "469ac237c10a881866d06db7f59b864eb23a4e16c7a52bd027c483c41aecdc43",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "289ca2513c7568ba3127a0f5c6fb87a9ad6d7e2c64c7848260c582faf2fdd7d3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 *(in_r1+4) 写入返回值并调用 QtPrivate::RefCount::ref。"
     },
     {
       "address": "0x41fa2932",
@@ -9031,9 +9238,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ActivityProperty::getCbk",
       "relative_path": "functions/0x41fa2940.c",
-      "sha256": "043cbde08393835e0fd6da0c327083d30227fdfb0f80cb1001b822dfeee62fe4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b370e517e84c288a312fe8eeb6fe1f0b40dd2b4bb3f88752700bcfeb5d1e92da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "复制对象 +0x10/+0x14 两字段，非空时调用 QBasicAtomicOps<4>::ref。"
     },
     {
       "address": "0x41fa2960",
@@ -9102,13 +9310,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ServiceManagerImpl,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41fa2b3c.c",
-      "sha256": "6b3b799a9b7deb363b8e65323faee1a9aa0984add507f0a6f230a094af8379b5",
-      "unconfirmed": true,
+      "sha256": "57671c98ead2f3eb2bf7b4e5ba75757d35a9fa3ff4b27c0a32b1e076d6f9bb82",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41fa2b44）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa2b44，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41fa2b46；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa2b44，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41fa2b46；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "*(param_1+0xc) 判空后调用 *(*(obj)+0x10)()。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41fa2b44. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41fa2b48",
@@ -9187,9 +9402,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ServiceManagerImpl::initial",
       "relative_path": "functions/0x41fa2c90.c",
-      "sha256": "30dd2ba0a47869ca9b169bc1b031841faefc28e2a10fe65e29f2d59062a52f86",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "555ef2110dbd1879af588f93cc3a6c3c4d5783d2fac4f7afa38c57592a1cbc46",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 __system_properties_init()，非 0 时 QMessageLogger 输出 __system_properties_init] failed!!!。"
     },
     {
       "address": "0x41fa2d44",
@@ -9198,9 +9414,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ServiceManager::self",
       "relative_path": "functions/0x41fa2d44.c",
-      "sha256": "2a603d25c333d82445ba1f491f24f4713ce7ad61e038238112b09925cf78d156",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf764d8377797e7a44be3a631729b6aea4512ed526e61dbb7d1b8a7577a825df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "operator_new(8)、ServiceManagerImpl 构造、ExternalRefCountWithCustomDeleter<ServiceManagerImpl>::deleter、setQObjectShared、写 gServiceManager、调用 initial()。"
     },
     {
       "address": "0x41fa2df8",
@@ -9209,9 +9426,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ImplicitRuleManagerImpl::generateSourceKey",
       "relative_path": "functions/0x41fa2df8.c",
-      "sha256": "0b1d4939b4cad91d9817c91f6b2d3ae299e30764bd1f1d01ee6dd96840cba0d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "700e684381d98ee5f414def76db0362a9d1c5af3346122d8fee48f45ffb1c8f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(param_1&0xff)<<16 | (param_2&0xff)<<8 | param_3。"
     },
     {
       "address": "0x41fa2e08",
@@ -9250,9 +9468,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ImplicitRuleManagerImpl::allocSourceIndex",
       "relative_path": "functions/0x41fa2e18.c",
-      "sha256": "323313123a17c9eac301ffcd11df949f3978f7de6dc9c4d0068318b4a2008629",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ea21e565fdf0c72a1b4ec818deb92964f57b55895a35adb130e8b2af779af54",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对 PC 相对的全局计数器执行 *(int *)(...) = *(int *)(...) + 1；调用方 0x41fa36ec 使用其返回值。"
     },
     {
       "address": "0x41fa2e24",
@@ -9279,9 +9498,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fa2e38.c",
-      "sha256": "f226c6fae93863de31f14a4e623c98bc800530f28f0bfc548a37affe4e458654",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a771b97e26f6fee889f6bbcc47c92acaa839b7c76b338153ca61485dfab2f348",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QBasicAtomicOps<4>::ref<int>，分别作用于 *param_1 与 *param_1+4。"
     },
     {
       "address": "0x41fa2e4e",
@@ -9300,9 +9520,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ImplicitRule,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41fa2e66.c",
-      "sha256": "cc82b9d397bb0b9cd120ee13d33796ed21d3213a404627731e5dc9962c0a2c58",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4168fba269ed3a53daecaefaa188b25278f8afc3b4551ec79aafc10bd1c7adfb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString::~QString(obj+0xc) 与 QString::~QString(obj)，最后 operator_delete(obj,0x18)。"
     },
     {
       "address": "0x41fa2e88",
@@ -9320,9 +9541,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fa2f3c.c",
-      "sha256": "fd7c95733a7679f2d3032e453391b2bfe3829a805fe9bdd3146f1a29e64da859",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13d1bfbacf55c93c4500a324bee6acf590762166600fb8295f3074d1007824f2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QBasicAtomicOps<4>::deref(param_1+1) 为 0 时调用 *(param_1[2])(param_1)，deref(param_1) 为 0 时 operator_delete。"
     },
     {
       "address": "0x41fa2f64",
@@ -9381,9 +9603,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ImplicitRuleManagerImpl::trigger",
       "relative_path": "functions/0x41fa3028.c",
-      "sha256": "3e7ea0d3691767759b35cb21d2b249b094bc1f8f5e4375431594e30ba292cdd0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67f830fc8f7c78900a51f725936c20f46872aa131240077dfd8a4d1969e144bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "operator_new(0x14) 写 vtable 及源/管理器的 QSharedPointer，调用 WorkQueue::queueWork，末尾 FUN_41fa2f3c 释放临时共享指针。"
     },
     {
       "address": "0x41fa30b0",
@@ -9412,9 +9635,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<int,QSharedPointer<spappframework::ImplicitRule>>::copy",
       "relative_path": "functions/0x41fa30e6.c",
-      "sha256": "c28846fce3bf20fe46adf94c6997a33fe093e2f7dd304bf589e71644598dd5d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bed98899dec956315f5e5f058dab7f62656888a7661ced02609e672920916cb3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapDataBase::createNode(param_1,0x18,4,false)，写入 key 与 QSharedPointer<ImplicitRule> 拷贝，递归 copy 并设置 *_left/*_right 及父链接。"
     },
     {
       "address": "0x41fa3158",
@@ -9432,9 +9656,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fa319e.c",
-      "sha256": "471d4419b89d82996ccca893ef9322bcfaaa5e139c89d56b173f65199cd1e54b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca4b2dae9499d9afd8e8264a089b64a06f9404d1a19d660f66bb105d698ddd7a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapData<...>::findNode(param_2,param_3)，命中时取 node+0x10 作为内层 QMap，再调用 QMap 拷贝构造函数。"
     },
     {
       "address": "0x41fa31be",
@@ -9483,9 +9708,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<int,QSharedPointer<spappframework::ImplicitRule>>::destroy",
       "relative_path": "functions/0x41fa3290.c",
-      "sha256": "9ddcc986fd5d4d53c1c696662a62f6b0dc4c86dc4257bc098cdf7238f704c0be",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a27e59c49a3ab57024add0f41fdb6394aa3f3951dc53ccb51a541e97049764cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapNode<...>::destroySubTree、QMapDataBase::freeTree、QMapDataBase::freeData。"
     },
     {
       "address": "0x41fa32b0",
@@ -9504,9 +9730,10 @@
       "mode": "Thumb",
       "qualified_name": "QMap<int,QSharedPointer<spappframework::ImplicitRule>>::detach",
       "relative_path": "functions/0x41fa32c6.c",
-      "sha256": "6d42d7b5a7e0d1c4d69fc68ed7aab5292cc13f0088fc2553a59fa48db97e6fec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4e1d9236b9e544193b05f020fdf6968552be1a427fd607beb39e5e6aa322338",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapDataBase::createData、递归 copy、RefCount::deref 为 0 时调用 destroy、QMapDataBase::recalcMostLeftNode。"
     },
     {
       "address": "0x41fa3310",
@@ -9545,9 +9772,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QString,int>::destroy",
       "relative_path": "functions/0x41fa33c2.c",
-      "sha256": "8121c4316f27773b452bcbaab5a2ce91fc5f7a596560d87eb597b2cf233d18be",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db2a10bc4911fdb2670e8f7286ae51c94afc1ed8ae508717ad32d7f478815fb8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapNode<QString,int>::destroySubTree、QMapDataBase::freeTree、QMapDataBase::freeData。"
     },
     {
       "address": "0x41fa33e2",
@@ -9576,9 +9804,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::destroy",
       "relative_path": "functions/0x41fa3414.c",
-      "sha256": "3c624e0507c8f1834fbed1863bdc12f3552f5fef25fb6fcaa8e78e19ae6b9073",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8dda9e29162f5f303318969572028c6665fca8309d6e32f29aa18154bbe50543",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapNode<...>::destroySubTree、QMapDataBase::freeTree、QMapDataBase::freeData。"
     },
     {
       "address": "0x41fa3434",
@@ -9607,9 +9836,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ImplicitRuleManagerImpl,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41fa3498.c",
-      "sha256": "6817477fe991ea1aadc13bf472bae866cc7418a009bf06f383f9f78c07746d2e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d7091fb466f8af4b74011829485d24c5d2a29283ef5d8ef31b582ea57932d68",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "析构 *(param_1+0xc) 后 operator_delete(obj,0x7c)。"
     },
     {
       "address": "0x41fa34b2",
@@ -9618,9 +9848,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::copy",
       "relative_path": "functions/0x41fa34b2.c",
-      "sha256": "3876bad59a441fdeb3217c2c93583f9a744c7ba9d81b867d7184a713043c0782",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e047b33fa93930ae3c70e120d64ed0548fe180e530273897c04ea5b67afb5f7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapData<...>::createNode(param_1,this+0xc,this+0x10,false)，按 *(uint*)this&1 设置颜色位，递归 copy 设置子节点与父指针。"
     },
     {
       "address": "0x41fa351a",
@@ -9639,9 +9870,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,int>::copy",
       "relative_path": "functions/0x41fa35c8.c",
-      "sha256": "6145040b7ae693369dd6c3676ae12a4379a099c5ffd29f014bc6e951f35f1dcc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25bb7cc67ff6162d4e7fe8fc36490200fd5d486201c9085286d3aacff3d8faf7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapDataBase::createNode(param_1,0x14,4,false)，复制 QString 数据指针并 RefCount::ref，写入 int 值，递归 copy。"
     },
     {
       "address": "0x41fa3638",
@@ -9690,9 +9922,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ImplicitRuleManagerImpl::self",
       "relative_path": "functions/0x41fa3888.c",
-      "sha256": "b73456f770b2b6b73f0374315a528b263c16fb7a72cad95d0b0046da1af6db11",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de5de63f1c6fdbc2576f47856ce5f921dc6c506db76299a393f091737fcbed6a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "operator_new(0x7c)、ImplicitRuleManagerImpl 构造、ExternalRefCountWithCustomDeleter<ImplicitRuleManagerImpl>::deleter、写 gImplicitRuleManagerImpl、FUN_41fa2e38 增引用。"
     },
     {
       "address": "0x41fa38fc",
@@ -9701,9 +9934,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ImplicitRuleManager::self",
       "relative_path": "functions/0x41fa38fc.c",
-      "sha256": "c87120b6e6f11e7bd0b77507a1ae26510dd46c311e781fa5789c5c451b9f406c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "75c470baa732f83c0bee5f209bfb5b6c961ab42ca2d6ab9831f3a781062069be",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 ImplicitRuleManagerImpl::self()，非空时 FUN_41fa2e38 增加引用后写入返回结构。"
     },
     {
       "address": "0x41fa3924",
@@ -9732,9 +9966,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ImplicitRuleManagerImpl::changeImplicitRule",
       "relative_path": "functions/0x41fa3ce0.c",
-      "sha256": "aaddd675702aef7a04c063a1e78dcf0dab88e92949e8c20035802bf79cb5cbc2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "93bc25087d9a107fb1f944825d40fa6032b3c93ec79a8f7d44890d3b3d9c6315",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Autolock(mutex=this+0x58)，getSourceKey/getTargetIndex，findNode(this+0x78,&sourceKey)，FUN_41fa319e 取内层 QMap，命中后 copyRule 与 QMap::insert；告警含 invaild rule key(source key error)、target index error。"
     },
     {
       "address": "0x41fa3eb0",
@@ -9753,9 +9988,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ImplicitRuleTrigger,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41fa4734.c",
-      "sha256": "c191af19ea665f87955ec36eca8fa487469edcfbce67cb9923237354be6c833c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d68eb3e2f8ba41abf0dbf1fdeff417370383f7f378739f8ba4028769502e7448",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(param_1+0xc) 非空时 operator_delete(*(void**)(param_1+0xc),4)。"
     },
     {
       "address": "0x41fa4740",
@@ -9783,9 +10019,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fa475a.c",
-      "sha256": "80078646e53a1484b41fb30910b7de14536adf9dc25f350410fa6f42bf946d60",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "97fbdd754009aadaa191266c1bdaf1135ae17deaffffa23cdcdef6565b3614c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "deref(param_1+1) 为 0 时调用 *(param_1[2])(param_1)，deref(param_1) 为 0 时 operator_delete。"
     },
     {
       "address": "0x41fa4780",
@@ -9794,9 +10031,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ImplicitRuleTriggerImpl::trigger",
       "relative_path": "functions/0x41fa4780.c",
-      "sha256": "fbdb0fcade9f928c32600c8318d1d09b69cf7f0810fc2286ed717d7d493de780",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e0c41a231b9a2473fc6d114a9d5af8abcb7f3853d19664cd27e19ea1fbb352f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 ImplicitRuleManagerImpl::self()，判空后调用 ImplicitRuleManagerImpl::trigger，末尾 FUN_41fa475a 释放参数共享指针。"
     },
     {
       "address": "0x41fa47b6",
@@ -9815,9 +10053,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ImplicitRuleTrigger::self",
       "relative_path": "functions/0x41fa47c8.c",
-      "sha256": "df66f2d9fafe1904e07a50ddd808d3287aa528f5b468507697de00bd7ef0f4e1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf470c42734874cea34d35f0e66bd947b691612e540f8dc70c33f50e0328f717",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "operator_new(4)、ExternalRefCountWithCustomDeleter<ImplicitRuleTrigger>::deleter 控制块、写 gImplicitRuleTrigger。"
     },
     {
       "address": "0x41fa4860",
@@ -9846,9 +10085,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ImplicitSource::getSource",
       "relative_path": "functions/0x41fa4868.c",
-      "sha256": "a3e5216b2ebfd873542b759b54ed14aed115fd8567ee408aa001436de765b228",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "606c7212977120f5bf487960a5a919239902ff20e41e5eccbe636e74ce79ed93",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 *in_r1 写入返回值并调用 QtPrivate::RefCount::ref。"
     },
     {
       "address": "0x41fa4878",
@@ -9867,9 +10107,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ImplicitSource::getSysEventInfo",
       "relative_path": "functions/0x41fa48a8.c",
-      "sha256": "325b7e40ffbabbe11200a56b995b877aeba00867af740200c60709a51739fbe3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb8292d5e256f607c78530b6f3dda0d098a7999e61949aeb40d32cf9ac94b61c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "复制 in_r1+0xc/+0x10，非空时两次 QBasicAtomicOps<4>::ref。"
     },
     {
       "address": "0x41fa48c6",
@@ -9888,9 +10129,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ImplicitRule::getSource",
       "relative_path": "functions/0x41fa48f0.c",
-      "sha256": "24ff127330a51f8ee6d642adcdf5462b0c9751461d7182a9efb23a763b60e5d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6642f681776e00b2991541f49176d683bae2d2f12128e5251722c46ee8212dcd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 *in_r1 写入返回值并调用 QtPrivate::RefCount::ref。"
     },
     {
       "address": "0x41fa4900",
@@ -9919,9 +10161,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::ImplicitRule::getTarget",
       "relative_path": "functions/0x41fa4908.c",
-      "sha256": "f79133d00216e358667c4083e0dd41fed69d6ebe2212f35648c68b08f4bfd110",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e6383e84e7151dec039f9a2d1675683f24db76d358679bbaeb5b42c1ed15c521",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 *(in_r1+0xc) 写入返回值并调用 QtPrivate::RefCount::ref。"
     },
     {
       "address": "0x41fa4918",
@@ -9950,13 +10193,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QWidget,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41fa4920.c",
-      "sha256": "0dbc028bd7e78171ed11b8b7b6fb58d91629b7d89f5074e946321ffdeb3824f7",
-      "unconfirmed": true,
+      "sha256": "2c4fb9ceb637cfeea90ffac1a1fa6f7228b3a3877f7c49500d5ea7e1fbd135fb",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41fa4928）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa4928，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41fa492a；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa4928，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41fa492a；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "*(param_1+0xc) 判空后调用 *(*(obj)+0x10)()。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41fa4928. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41fa492c",
@@ -9965,13 +10215,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QObject,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41fa492c.c",
-      "sha256": "ac548d9b7ff884a6c0588898410095b86d4ec3e5f158599ace5a4056c9d28de4",
-      "unconfirmed": true,
+      "sha256": "d2ea1d3261dba93f555fd04da232a7798eaf4d11f0de9f8648601b872dcbf7d2",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41fa4934）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa4934，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41fa4936；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa4934，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41fa4936；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "*(param_1+0xc) 判空后调用 *(*(obj)+0x10)()。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41fa4934. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41fa4938",
@@ -10000,9 +10257,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::UIManagerIpml::getDesktopRect",
       "relative_path": "functions/0x41fa496c.c",
-      "sha256": "fd8879cd901b6271adacccb87d7e72f185ed87c02c9323ac54e2c1bc2bc30d70",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d198b3e15f6519315485f6fa06bf71282cd4ad16001e537f0ca8e717a7c8e32b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 in_r1+0x14/+0x18/+0x1c/+0x20 依次写入返回结构。"
     },
     {
       "address": "0x41fa497c",
@@ -10011,9 +10269,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::UIManagerIpml::getSystemBarRect",
       "relative_path": "functions/0x41fa497c.c",
-      "sha256": "65b260e773c7e1b4346040d5cb55e51a39bf56ff44ac91920bcd24244b45fa6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "69a17744452f5f863fdaf077fa63a5bfda8c8b4e64a999aa71ea75f0c57d0031",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 in_r1+0x24～+0x30 四个 int 写入返回结构。"
     },
     {
       "address": "0x41fa498c",
@@ -10022,9 +10281,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::UIManagerIpml::getSystemViewRect",
       "relative_path": "functions/0x41fa498c.c",
-      "sha256": "6040ed739a1442c188b7d18f138945a7da08e4422ee998eac53db7a871b2a80c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "386b0801fa5e4c9c2e421fc685889aee87c4f54783ba470d87fc852913a443d3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 in_r1+0x34～+0x40 四个 int 写入返回结构。"
     },
     {
       "address": "0x41fa499c",
@@ -10033,9 +10293,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::UIManagerIpml::getMainAreaRect",
       "relative_path": "functions/0x41fa499c.c",
-      "sha256": "0457f9bdd1b5ae81909c1f299fe60ee763f60fe5baff4e12e22855219f8c8eac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d35013e6ef5314475798c5a64864c24f1dd8924d179cb2b3fd6217c3973725db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 in_r1+0x44～+0x50 四个 int 写入返回结构。"
     },
     {
       "address": "0x41fa49ac",
@@ -10063,9 +10324,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fa4a0c.c",
-      "sha256": "2ed2e667a208cc8057945a191fda2da88f6f31065c1ef5405b83312b8aee7e41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5edf379c23c1518807ac9cb1b693c10f0961ade22c82c18d54d51041ddab0da5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "deref(param_1+1) 为 0 时调用 *(param_1[2])(param_1)，deref(param_1) 为 0 时 operator_delete。"
     },
     {
       "address": "0x41fa4a34",
@@ -10094,9 +10356,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::UIManagerIpml,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41fa4b60.c",
-      "sha256": "1ea67a6fdcb24a4d3db517559e3b838d78e4179a4283af1ab9bbdbf8de9ae6cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e14ee0bedeb2d896a817936fe520f8d8a583319670a567cf3a9bc5cce77b88e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "析构 *(param_1+0xc) 后 operator_delete(obj,0x5c)。"
     },
     {
       "address": "0x41fa4b7c",
@@ -10135,9 +10398,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::UIManagerIpml::self",
       "relative_path": "functions/0x41fa4c74.c",
-      "sha256": "77d96121d7f24a94abe52295df05253fcbf3f2800ce31f5164d52b9ff3acb887",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da6fd0f21a6f609f251aa73235324fa412d975676fa83b8f3b04a72dbeff8318",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "operator_new(0x5c)、UIManagerIpml 构造、ExternalRefCountWithCustomDeleter<UIManagerIpml>::deleter、写 gImplicitUIManagerImpl。"
     },
     {
       "address": "0x41fa4cf0",
@@ -10156,9 +10420,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::UIManager::getDeskTopRect",
       "relative_path": "functions/0x41fa4d20.c",
-      "sha256": "dee2c481e9ae48bb0772f186efc786a041ff088775d5ae1003ad7a6ab93ad670",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9a32e07a58220421ff2b30932f178a3494108d0f270033704616a8b1ecd7b9f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 UIManagerIpml::self()，数据指针判空后调用 UIManagerIpml::getDesktopRect。"
     },
     {
       "address": "0x41fa4d5a",
@@ -10167,9 +10432,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::UIManager::getSystemBarRect",
       "relative_path": "functions/0x41fa4d5a.c",
-      "sha256": "11f417fc309631ce183b05b14fb3326504c9db9eefa979a104d97c85c397c7aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0371c43c4b208b8e4c4851351034e5c3705b28bc6b568b620e643c56c42c921d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 UIManagerIpml::self()，判空后调用 UIManagerIpml::getSystemBarRect。"
     },
     {
       "address": "0x41fa4d94",
@@ -10178,9 +10444,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::UIManager::getSystemViewRect",
       "relative_path": "functions/0x41fa4d94.c",
-      "sha256": "b5479f16fd0bdf3fa214324e62996c690b049a11cd348db39660ca9fedc1b4db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2615270717ab7e6f4c9eb8e4a2988acc62994744d19db7647feb027256b15ca0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 UIManagerIpml::self()，判空后调用 UIManagerIpml::getSystemViewRect。"
     },
     {
       "address": "0x41fa4dd0",
@@ -10199,9 +10466,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::UIManager::getMainAreaRect",
       "relative_path": "functions/0x41fa4e14.c",
-      "sha256": "bc2405e3de05ebe7c4b2d1945ce7d3db7f55c52c5ae9ea03b7a26593e11c8be6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "02607b29d232d023a54770c125d5a30ffc08933963e7f11e43c059f0f1498a60",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 UIManagerIpml::self()，判空后调用 UIManagerIpml::getMainAreaRect。"
     },
     {
       "address": "0x41fa4e4e",
@@ -10220,13 +10488,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Notify,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41fa4e7a.c",
-      "sha256": "ba3191b3f1c45c9882d455e099a5a7178e16af3f227d5e7bde87cb83f07d191e",
-      "unconfirmed": true,
+      "sha256": "1feb478837f02a0ce74e1c4e49550d5eec8218cbbb98e608e6134693956b4be3",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41fa4e82）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa4e82，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41fa4e84；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa4e82，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41fa4e84；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "*(param_1+0xc) 判空后调用 *(*(obj)+0x10)()。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41fa4e82. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41fa4e86",
@@ -10305,9 +10580,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::NotifyEventInfo::getUIObj",
       "relative_path": "functions/0x41fa4ee6.c",
-      "sha256": "e7ac4e9bee6f5a93d148347733d31368bd0a9346057504fc660e28bf52125b7a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "24f84b42b59db638ee940f9beca4ce2dfd5536824c67677c054874ee4b3be85f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "复制 in_r1+0x24/+0x28，非空时 QBasicAtomicOps<4>::ref。"
     },
     {
       "address": "0x41fa4efc",
@@ -10355,9 +10631,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fa4fe0.c",
-      "sha256": "0933d0d731bfae3bcd16208bae25cea655211fe5d9bb46200cb441f44b67814f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e5e2cd2a5156135e9801d35e1a368c6e70762f8c98f957731327a1b55cc8ab5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "deref(param_1+1) 为 0 时调用 *(param_1[2])(param_1)，deref(param_1) 为 0 时 operator_delete。"
     },
     {
       "address": "0x41fa5006",
@@ -10376,9 +10653,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::NotifyManagerPrivate,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41fa5016.c",
-      "sha256": "96fb523e9e72bd0a76cbcbb58c38a7cdb0105ec41eb38ba5f259ff138ee49017",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0e2745ff97bdd1aea5d92bbff0f33760dd2388e3883adfc9de9ebd57496ca549",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "析构 *(param_1+0xc) 后 operator_delete(obj,8)。"
     },
     {
       "address": "0x41fa5030",
@@ -10416,9 +10694,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fa50fc.c",
-      "sha256": "c24d87483b05515be4bef0331d0e28febcd3a0f5ab46d682a711bcc500c08fb4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b33f3f237997eee3aba93772cc3f645b13462c9243db0c142b9c260c91ad77a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环递减 param_2 读取元素，调用 QSharedPointer<Notify>::~QSharedPointer 与 operator_delete(this,8)。"
     },
     {
       "address": "0x41fa5120",
@@ -10426,9 +10705,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fa5120.c",
-      "sha256": "ac9870d3c9d580587afc9c39c2cef2e27d527bc80ea9c3e8e4d30ebbc62bc691",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b4d2e2e289ae28e9e72a607d13bfe70020de17ba6c8f9bdfc2d277e429e7618",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "根据 QListData 的 begin/end 计算元素区间调用 FUN_41fa50fc，随后 QListData::dispose。"
     },
     {
       "address": "0x41fa5142",
@@ -10437,9 +10717,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QList<QSharedPointer<spappframework::Notify>>,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41fa5142.c",
-      "sha256": "0c0af53cc700605f3b1d403ca622e16efccc9dbeac2135770a28e85f3f9b59bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e710c2e6c524a2c365d570450e63e5b14c05c071fd83a28d422957d890cc734",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "RefCount::deref 数据块为 0 时调用 FUN_41fa5120，最后 operator_delete(puVar2,4)。"
     },
     {
       "address": "0x41fa5164",
@@ -10448,9 +10729,10 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<spappframework::Notify>::clear",
       "relative_path": "functions/0x41fa5164.c",
-      "sha256": "502c13feb4e46e6012871fc1e78067007f8ed58ad0840b4b42541d84e78b5430",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56b9c128bdc0dbaff90224a554820e59008ee27b6626667514b9816f89811872",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "将 in_r0 两字置零后调用 ~QSharedPointer(&local_10)。"
     },
     {
       "address": "0x41fa5180",
@@ -10499,9 +10781,10 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::data",
       "relative_path": "functions/0x41fa51f0.c",
-      "sha256": "6322e1cede31e7919dc2072decd8fcda31983e40eb786e4d82e93de0d84e4a23",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f99e3ff1879efc6f7b7a53ea31c19f1808b9e6802cabe2fde72b10e9814e326f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 *this 与 *(int*)(*this+4)，均非空时返回 *(this+4)。"
     },
     {
       "address": "0x41fa51fe",
@@ -10510,9 +10793,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::Notify::start",
       "relative_path": "functions/0x41fa51fe.c",
-      "sha256": "ba89f536f323a194bab58614f15ac414238304f7db81094958bf749f6a2b8a36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "952b5076b383e888377f30f4bcc44b0d607522214a19f10aad205993200b388c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QWeakPointer<QObject> data/isNull，调用 QWidget::show，param_1>0 时调用 QTimer::start(this+0x14)。"
     },
     {
       "address": "0x41fa522e",
@@ -10561,9 +10845,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QSharedPointer<spappframework::Notify>>::detach_helper_grow",
       "relative_path": "functions/0x41fa5328.c",
-      "sha256": "b2a27e8b8b88ccd1ac2bdda3dbc7252a67605d3fd7316cc2f6e0c05c90e9f070",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "31adf6725a3d206e81836f1d7368fddb33471125e9c0ce4186de9ed841b904ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QListData::detach_grow、两次 node_copy、RefCount::deref 为 0 时调用 FUN_41fa5120。"
     },
     {
       "address": "0x41fa53ea",
@@ -10582,9 +10867,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QSharedPointer<spappframework::Notify>>::detach_helper",
       "relative_path": "functions/0x41fa5452.c",
-      "sha256": "1ce2f65cc24c23406ecfc2cf48f4ffaf2d9f6cf4585dfa6cd2af0aa0d067e2a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c978501783ae35dadbbb88096458788587c6b964f5cadefa044005918feadc5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QListData::detach(param_1)、node_copy 复制区间、RefCount::deref 为 0 时调用 FUN_41fa5120。"
     },
     {
       "address": "0x41fa54ae",
@@ -10633,9 +10919,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::NotifyManager::customEvent",
       "relative_path": "functions/0x41fa57f4.c",
-      "sha256": "5f8d3f00e6f0edde6d9590074296480606732f81769607011a6c4ff6d5b65eb8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2d15a84d02ae49d8bb21647d13d8df7565a2abfb5c1f5d90092b2f5b5d9f835",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "比较事件类型与 NotifyType，SysEvent::getPriData 取 QSharedPointer<NotifyEventInfo>，调用 NotifyManagerPrivate::notifyProcess，FUN_41fa4fe0 释放控制块。"
     },
     {
       "address": "0x41fa583c",
@@ -10664,13 +10951,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::AnimationPrivate,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41fa5898.c",
-      "sha256": "fcadd1c185c1aae3ba1b12c8f043e6d6dbcda2f0dbc035927c1cfa5433695bc8",
-      "unconfirmed": true,
+      "sha256": "1bfa799c12f01dec3c549427009d0094b5bb5877b598e0b49d1d17fc8329cf89",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41fa58a0）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa58a0，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41fa58a2；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa58a0，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41fa58a2；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "*(param_1+0xc) 判空后调用 *(*(obj)+0x10)()。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41fa58a0. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41fa58a4",
@@ -10679,13 +10973,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<AnimationAction,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41fa58a4.c",
-      "sha256": "35c68f3fd3cfb122e48f04ab1d52a32c0a1ed27448637e0de81b1153c18177d1",
-      "unconfirmed": true,
+      "sha256": "c30068e542d5ba09b321b00bd08fcaaf516d994d184297875bae3421de73cd96",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41fa58ac）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa58ac，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41fa58ae；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa58ac，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41fa58ae；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "*(param_1+0xc) 判空后调用 *(*(obj)+0x10)()。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41fa58ac. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41fa58b0",
@@ -10693,9 +10994,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fa58b0.c",
-      "sha256": "85eb89b1689902729be37d8c5dfa8f1be7d05a0cec91b150d54169815c0a1bcb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "199c2e52bebe2aa9a173e2fac6bca4ec470aea08eecf97625346ca71e6964a55",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "operator_new(0x10)、写 ExternalRefCountWithCustomDeleter<AnimationAction>::deleter、计数 1/1、QtSharedPointer::ExternalRefCountData::setQObjectShared。"
     },
     {
       "address": "0x41fa58e8",
@@ -10724,13 +11026,20 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::AnimationPrivate::start",
       "relative_path": "functions/0x41fa594c.c",
-      "sha256": "f7097991cc39bc77cc97ac5ab4fc5306a70f732a802d85e3b700a433ad7d496f",
-      "unconfirmed": true,
+      "sha256": "70f45fa138522280221b181dac0ffaff25914ac2b27662bb8d7c9a826dddec94",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41fa596a）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa596a，尾部为 ldr r0, [r4, #0x20]；mov r1, r5；pop.w {r4, r5, r6, lr}；ldr r3, [r0]；ldr r3, [r3, #0x3c]；bx r3；经对象虚表槽 +0x3c间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa596a，尾部为 ldr r0, [r4, #0x20]；mov r1, r5；pop.w {r4, r5, r6, lr}；ldr r3, [r0]；ldr r3, [r3, #0x3c]；bx r3；经对象虚表槽 +0x3c间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "对 *(this+0x20) 虚调 +0x44 判零，随后虚调 +0x3c 传入 param_1。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41fa596a. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41fa596e",
@@ -10739,9 +11048,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::Animation::start",
       "relative_path": "functions/0x41fa596e.c",
-      "sha256": "5d7a69789462f476e7a95b75b1fb61959867659d3d7ae1ac946e412aae921ddb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "90a0c1350ed53d4355dc0671860f26fce03570d477aa3cdb1c84c6dedb3a955b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 AnimationPrivate::start(*(this+8), param_1)。"
     },
     {
       "address": "0x41fa5974",
@@ -10750,13 +11060,20 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::AnimationPrivate::stop",
       "relative_path": "functions/0x41fa5974.c",
-      "sha256": "1d95cca37d0974f494098a39e69e0efd42a47ae64605512ff90beec6c7beb143",
-      "unconfirmed": true,
+      "sha256": "7cff9845da300d3293aa1a4a8620508c92b429ea1d5ef3249ff1381f6567202a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41fa597c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x20]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa597c，尾部为 ldr r0, [r0, #0x20]；cbz r0, #0x41fa597e；ldr r3, [r0]；ldr r3, [r3, #0x40]；bx r3；经对象虚表槽 +0x40间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa597c，尾部为 ldr r0, [r0, #0x20]；cbz r0, #0x41fa597e；ldr r3, [r0]；ldr r3, [r3, #0x40]；bx r3；经对象虚表槽 +0x40间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "判空 *(this+0x20) 后虚调 +0x40。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41fa597c. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41fa5980",
@@ -10777,13 +11094,20 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::AnimationPrivate::isRunning",
       "relative_path": "functions/0x41fa5986.c",
-      "sha256": "42ad43f66c8ed3a858926e83ed0e178d70fbdbcdce30f7837db0ded137133195",
-      "unconfirmed": true,
+      "sha256": "9400774bf48c9fa9a0fac07fb24f2d0e06ce3ac1f7f86f2bbcb53fa488d05193",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41fa598e）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x20]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa598e，尾部为 ldr r0, [r0, #0x20]；cbz r0, #0x41fa5990；ldr r3, [r0]；ldr r3, [r3, #0x44]；bx r3；经对象虚表槽 +0x44间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41fa598e，尾部为 ldr r0, [r0, #0x20]；cbz r0, #0x41fa5990；ldr r3, [r0]；ldr r3, [r3, #0x44]；bx r3；经对象虚表槽 +0x44间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "*(this+0x20) 判空后尾调 *(vtable+0x44)。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41fa598e. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41fa5992",
@@ -10811,9 +11135,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fa59e2.c",
-      "sha256": "1842c30d0b140d3ea87a2fc6fb07aecaad70ca460e8e46b64cf83bda0114beba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7915616ed97e6328d265f8891148e70eeda69fea59f53a9e0b78433218b29687",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "deref(param_1+1) 为 0 时调用 *(param_1[2])(param_1)，deref(param_1) 为 0 时 operator_delete。"
     },
     {
       "address": "0x41fa5a08",
@@ -10832,9 +11157,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::Animation::set",
       "relative_path": "functions/0x41fa5acc.c",
-      "sha256": "b304ff69640ba2ae41b1e23ca3480cc2ae199bcc2d531917f4f94439e038aaad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e200cc810ae53e72e0e51495a9ab2ac80d6db93aa2ab2152c7c976d6c84d8975",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AnimationPrivate::isRunning(this+8) 判 0，RefCount::ref 复制 QString，调用 AnimationPrivate::setAnimationInfo。"
     },
     {
       "address": "0x41fa5b12",
@@ -10843,9 +11169,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::Animation::start",
       "relative_path": "functions/0x41fa5b12.c",
-      "sha256": "7761d253c119030ea03985dbd108bb248e598b89f3452d47c8fa3db332a9724e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f05eab59d494d88872b2e5c5b7c6656a94f27cbc9b832e156bcb2becf49add54",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "isRunning 判零，调用 AnimationPrivate::setAnimationInfo 与 AnimationPrivate::start(this_00,param_5)。"
     },
     {
       "address": "0x41fa5b5e",
@@ -10854,9 +11181,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::AnimationPrivate::animFinished",
       "relative_path": "functions/0x41fa5b5e.c",
-      "sha256": "2dc4f8a3ab84fd7f3a47e929437ac8766b824436133fd2cd9a999147ac170876",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37f0ef9826b1548cdbf647f41aba78f141ab7a51e991288a8eb236a888ede636",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 +0x18/+0x1c 父 Animation 引用；清零 +0x20/+0x24 并 FUN_41fa59e2 释放；RefCount::ref(+0x28) 后调用 Animation::finished。"
     },
     {
       "address": "0x41fa5ba4",
@@ -10905,9 +11233,10 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::assign<QObject>",
       "relative_path": "functions/0x41fa5c30.c",
-      "sha256": "282f95d2b49c28ec26f194e4f3bcd8d30260fa424cd081b554ba38ff392e01b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "20c3052c5f7d9a9eefaf290c71935db259961be1332a6136ecc4b65afa84bfd3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QtSharedPointer::ExternalRefCountData::getAndRef(param_1)、QBasicAtomicOps<4>::ref/deref、operator_delete 旧控制块、写 this[0]/this[4]。"
     },
     {
       "address": "0x41fa5c78",
@@ -10926,9 +11255,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QPoint,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41fa5d08.c",
-      "sha256": "4335dbebb082a8b8476aa958c50c9a1950ea96d5dc908e159335a94352a1ff76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "133a54b3736e858427756fd31430f31b63fd5b6827efa0a78ebe720c5f45e6ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(param_1+0xc) 非空时 operator_delete(*(void**)(param_1+0xc),8)。"
     },
     {
       "address": "0x41fa5d14",
@@ -10997,9 +11327,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::NonAnimationAction::start",
       "relative_path": "functions/0x41fa5da2.c",
-      "sha256": "ffafb33166c96723d30e09402a0143561b8a951c497d84cd647e6506879013ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "499c4dab596355b9bb54419ceb95cd7d7b55b3a5893a6879102567787ad32dea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判空 this+0x18/this+0x1c 后调用 QWidget::show/hide，最后调用 AnimationAction::finished(this)。"
     },
     {
       "address": "0x41fa5dc0",
@@ -11058,9 +11389,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::MoveAnimationAction::defaultStartEndValue",
       "relative_path": "functions/0x41fa5eb2.c",
-      "sha256": "aceec81726c4cfe23ceda5a1a5fff7563cb8cc3b2b375bf44834ad2bd55ff564",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9b917042626990b371409e23678c767c93255ac9ffd51a00eb0a10a949070af6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 this+0x24/+0x28/+0x2c/+0x30 矩形边界按 param_2 计算两对坐标，为空时 operator_new(8) 创建 QPoint 并赋给 QSharedPointer。"
     },
     {
       "address": "0x41fa5f68",
@@ -11069,9 +11401,10 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<QPoint>::clear",
       "relative_path": "functions/0x41fa5f68.c",
-      "sha256": "a35bdb511b63a06d136efcaabc6c4b8ecaaf5e1a34c0929f5c39c679f58c8f75",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f562bbc3a3fbeb0eefe1f5be344a978eb9506c30995ef162544dee2138a03bb8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "保存 in_r0[0]/[1] 后置零，调用 ~QSharedPointer(&local_10)。"
     },
     {
       "address": "0x41fa5f84",
@@ -11110,9 +11443,10 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::internalSet",
       "relative_path": "functions/0x41fa6028.c",
-      "sha256": "d9f2e0ced71a76317b20c4e378e655d9f3fc8bf139d20f40cab43f280e6bda81",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc76ae4809190e0c7343c52969bab1cb875b3b1720609de36efb0a794630efd9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExclusiveAccess/hasExclusiveAccess 自旋后递增控制块计数，deref 旧块为 0 时 operator_delete，写 this/this+4。"
     },
     {
       "address": "0x41fa6064",
@@ -11131,9 +11465,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::MoveAnimationAction::stop",
       "relative_path": "functions/0x41fa6148.c",
-      "sha256": "46a49cef0881ddd4ff3d5fe5ae89c78bc68deb2799a55e49ec9ffafabc8d0f15",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac3c2a1c6d64e4e769fc2f8468a16c37fe21957a6cad402b2678cb52539311dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QWeakPointer<QObject> data/isNull，QAbstractAnimation::state 比较 2，QAbstractAnimation::stop/setCurrentTime，QAnimationGroup::clear，AnimationAction::finished。"
     },
     {
       "address": "0x41fa6194",
@@ -11162,9 +11497,10 @@
       "mode": "Thumb",
       "qualified_name": "spappframework::MoveAnimationAction::start",
       "relative_path": "functions/0x41fa633c.c",
-      "sha256": "21e48600c6f8e9c86484b4647ae48cab18747facc1bbd7c268b5299710f9d384",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5717b1e3300fba867d1c555a5642978fdf720920d12304876489177f18f43508",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 +8/+0x10/+0x18 弱指针，QVariantAnimation::setStartValue/setEndValue/setDuration，调用 QAbstractAnimation::start(+8 数据,0)。"
     },
     {
       "address": "0x41fa6434",
@@ -11241,9 +11577,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fa65a8.c",
-      "sha256": "b18b92f943427ee87a9bc1f66ae012039b1b46a3daa80c8273defc438a52a4eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "36cebf36e5ec19b767bcd9dea18faa505a3ef63c2122e4f22322a86b89a9c6c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "由 ActivityManagerImpl::qt_metacall(0x41fa6640) 在 InvokeMetaMethod 且索引<2 时调用；param_3==0 调 ActivityManagerImpl::animationFinished，param_3==1 调 runDefaultTimeout，含 RefCount::ref。"
     },
     {
       "address": "0x41fa65fc",
@@ -11451,9 +11788,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fa6930.c",
-      "sha256": "17dcc723795f108ef8f357c412d20128252ccf3f67840b8809d33af1f53e908f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "59998e743194acd2bf0ba0b1040b5a05b5b4ea539f90dd2520582f2d49fb5728",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "由 Animation::qt_metacall(0x41fa69f0) 调用；调 Animation::finished/Animation::animationErr，地址比较 Animation::finished 与 animationErr。"
     },
     {
       "address": "0x41fa69c4",

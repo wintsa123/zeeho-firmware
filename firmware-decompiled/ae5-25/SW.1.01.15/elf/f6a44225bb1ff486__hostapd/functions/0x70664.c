@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 != 0x2b。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00072b68、FUN_00072e54、FUN_000337a0、FUN_00072d14，使用字符串 "TLS context not initialized - cannot use TLS-…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00070664
 // 地址：0x70664
 // 组件：hostapd

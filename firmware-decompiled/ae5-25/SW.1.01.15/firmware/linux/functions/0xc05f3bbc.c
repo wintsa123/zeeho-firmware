@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：释放 gov_attr_set 属性节点并递减引用计数，计数归零时 kobject_put 释放所属对象。
 // 名称：gov_attr_set_put
 // 地址：0xc05f3bbc
 // 组件：Linux

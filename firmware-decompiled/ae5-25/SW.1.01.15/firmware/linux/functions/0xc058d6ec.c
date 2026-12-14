@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、_regmap_update_bits 的调用。
+// 功能：处理带 window_len/page 的寄存器分页：计算页面索引并写 page 寄存器，转换访问地址。
 // 名称：_regmap_select_page
 // 地址：0xc058d6ec
 // 组件：Linux

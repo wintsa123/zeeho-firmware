@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::scanLine、QImage::constScanLine 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 QImage::scanLine、QImage::constScanLine，操作全局量 DAT_41bf9ec8、DAT_41bf9eac，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41af5870
 // 地址：0x41af5870
 // 组件：libQt5Gui.so.5.3.2

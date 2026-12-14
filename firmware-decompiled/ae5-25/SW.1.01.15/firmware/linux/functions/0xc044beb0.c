@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __clocksource_select 的调用。
+// 功能：尝试解绑指定 clocksource：检查其是否正在使用或有引用，禁止解绑当前时钟源，必要时重新选择替代者并返回错误码。
 // 名称：clocksource_unbind
 // 地址：0xc044beb0
 // 组件：Linux

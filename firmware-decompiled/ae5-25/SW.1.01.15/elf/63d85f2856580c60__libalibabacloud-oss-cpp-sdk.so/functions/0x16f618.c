@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_001896ca。
+// 功能：实现 SetBucketLogging：设置、写入或发送数据；调用 AlibabaCloud::OSS::OssClient::SetBucketLogging、FUN_0017cf3a、FUN_001896ca，返回处理结果。
 // 名称：SetBucketLogging
 // 地址：0x16f618
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toString、setReverseChannel 的调用。
+// 功能：SetupDrivingPage::setupSetFunc：处理倒车影像设置：setupReverseChannel 调 setReverseChannel、setupCameraFormat 调 setCameraFormat（值经 toString），其他 key 返回 -1。
 // 名称：setupSetFunc
 // 地址：0x73f28
 // 组件：libsetupviews.so.1.0.0

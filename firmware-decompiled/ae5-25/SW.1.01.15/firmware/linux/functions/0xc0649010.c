@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、kfree_skb 的调用。
+// 功能：向所有网络命名空间的 genetlink 组播组广播消息：遍历 net_namespace_list，按命名空间的组偏移计算目标组，skb_clone 副本后调用 netlink_broadcast 发送，警告非法返回值。
 // 名称：genlmsg_multicast_allns
 // 地址：0xc0649010
 // 组件：Linux

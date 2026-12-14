@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、AutoPrint::point 的调用。
+// 功能：BtPhoneTransferProgram::taked：记录通话音频源被其他模块占用的日志，并清除共享状态偏移 0x3c 的 bit2。
 // 名称：taked
 // 地址：0x2e4e8
 // 组件：libbluetoothmodule.so

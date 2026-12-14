@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、printk 的调用。
+// 功能：实现 halrf_spur_compensation_2G_8733b：处理相关业务逻辑；调用 memcpy、printk、odm_set_rf_reg、odm_get_rf_reg、odm_set_bb_reg，使用字符串 "%s%sRTW: [RF] [RF]spur compensation 2G! "，并访问全局量 DAT_0012a078，根据条件分支处理。
 // 名称：halrf_spur_compensation_2G_8733b
 // 地址：0x100d68
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：向事件循环订阅文件描述符 IO 事件
 // 名称：aws_event_loop_subscribe_to_io_events
 // 地址：0x45914c
 // 组件：libaws-cpp-sdk-core.so

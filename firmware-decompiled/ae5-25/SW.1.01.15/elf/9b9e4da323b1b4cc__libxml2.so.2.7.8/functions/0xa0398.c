@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 getColumnNumber：查询、读取或获取所需数据；调用 __xmlGenericError、__xmlGenericErrorContext、xmlSAX2GetColumnNumber，使用字符串 "Use of deprecated SAXv1 function %s "，并访问全局量 DAT_000d7c14，根据条件分支处理。
 // 名称：getColumnNumber
 // 地址：0xa0398
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、warn_slowpath_null 的调用。
+// 功能：在两个 bio（含链式 bio）之间搬运数据：按各自 bvec 的页、偏移和长度计算可复制片段，使用 mmiocpy 逐段复制并推进迭代器，遇到链尾停止。
 // 名称：bio_copy_data
 // 地址：0xc05171d4
 // 组件：Linux

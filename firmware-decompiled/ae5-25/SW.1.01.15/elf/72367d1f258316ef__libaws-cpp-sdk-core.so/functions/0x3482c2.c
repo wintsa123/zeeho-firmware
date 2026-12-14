@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_M_get_insert_unique_pos 的调用。
+// 功能：_Rb_tree<string, DocumentView>::_M_emplace_unique(pair)：求唯一插入点，重复键则 drop 新节点，否则用 pair 构造节点并插入重平衡。
 // 名称：_M_emplace_unique<std::pair<std::__cxx11::string,Aws::Utils::DocumentView>>
 // 地址：0x3482c2
 // 组件：libaws-cpp-sdk-core.so

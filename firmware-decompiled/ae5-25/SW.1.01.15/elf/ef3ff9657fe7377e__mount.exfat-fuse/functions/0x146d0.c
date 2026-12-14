@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tzset、time 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 tzset、time、gmtime、mktime，操作全局量 DAT_000271b8。
 // 名称：FUN_000146d0
 // 地址：0x146d0
 // 组件：mount.exfat-fuse

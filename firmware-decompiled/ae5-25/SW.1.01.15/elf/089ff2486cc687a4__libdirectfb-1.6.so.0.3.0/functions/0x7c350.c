@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_once 的调用。
+// 功能：实现 dfb_convert_to_a4：转换、编码或序列化数据；调用 direct_messages_once，使用字符串 "dfb_convert_to_a4"，并访问全局量 DAT_000c0b4b，根据条件分支处理。
 // 名称：dfb_convert_to_a4
 // 地址：0x7c350
 // 组件：libdirectfb-1.6.so.0.3.0

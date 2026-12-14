@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0005d092、FUN_00054846。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0005d092、FUN_00054846、FUN_0005de82，使用字符串 "Send pending Provision Discovery Request to %…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00056c74
 // 地址：0x56c74
 // 组件：wpa_supplicant

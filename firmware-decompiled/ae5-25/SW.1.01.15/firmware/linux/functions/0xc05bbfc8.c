@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hub_quiesce、hub_pm_barrier_for_all_ports 的调用。
+// 功能：hub 预复位：等待端口 PM 完成并调用 hub_quiesce 停止活动。
 // 名称：hub_pre_reset
 // 地址：0xc05bbfc8
 // 组件：Linux

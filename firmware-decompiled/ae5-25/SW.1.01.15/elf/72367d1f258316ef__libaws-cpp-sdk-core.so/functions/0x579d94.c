@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_priority_queue_backpointer_index_valid 的调用。
+// 功能：深度校验全部反向索引：节点为空返回 0，遍历 backpointers 每个索引调用单点校验，全部合法返回 1
 // 名称：aws_priority_queue_backpointers_valid_deep
 // 地址：0x579d94
 // 组件：libaws-cpp-sdk-core.so

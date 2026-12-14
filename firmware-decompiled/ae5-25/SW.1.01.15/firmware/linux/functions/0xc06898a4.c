@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __icmp_send、kfree_skb 的调用。
+// 功能：IPComp协议接收核心：校验IPComp包长度并交xfrm处理，失败时发送ICMP并释放skb。
 // 名称：xfrm4_ipcomp_rcv.part.0
 // 地址：0xc06898a4
 // 组件：Linux

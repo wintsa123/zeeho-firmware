@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObjectPrivate::QObjectPrivate、QDBusConnection::QDBusConnection 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObjectPrivate::QObjectPrivate、QDBusConnection::QDBusConnection、FUN_00022ea8、QDBusError::QDBusError、FUN_0002ef74，使用字符串 "Invalid interface class: %1"，并访问全局量 DAT_000579d4，根据条件分支处理。
 // 名称：FUN_0002dac4
 // 地址：0x2dac4
 // 组件：libQt5DBus.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的添加路径（yaffs_summary_add），调用 __aeabi_uidivmod、yaffs_pack_tags2_tags_only、yaffs_summary_write。
+// 功能：登记 chunk 到块 summary：把刚写入 chunk 的标签打包为 12 字节条目写入对应块槽位，若该块 summary 条目已满则调用 yaffs_summary_write 写出 summary、清零缓冲并 skip 该块，返回 1。
 // 名称：yaffs_summary_add
 // 地址：0xc04fa154
 // 组件：Linux

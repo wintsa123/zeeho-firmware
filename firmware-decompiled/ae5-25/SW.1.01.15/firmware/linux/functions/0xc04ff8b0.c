@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：拒绝请求密钥并链接：在 keyring 上预留链接位置，加锁把 key 标记为实例化失败（设置负错误码/REVOKED 标志），提交 __key_link 并唤醒等待该 key 的进程，返回错误。
 // 名称：key_reject_and_link
 // 地址：0xc04ff8b0
 // 组件：Linux

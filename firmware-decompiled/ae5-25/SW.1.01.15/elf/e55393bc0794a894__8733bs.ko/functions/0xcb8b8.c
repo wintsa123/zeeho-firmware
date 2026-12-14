@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、phydm_set_bb_dbg_port 的调用。
+// 功能：实现 phydm_get_csi_table_jgr3：查询、读取或获取所需数据；调用 odm_set_bb_reg、phydm_set_bb_dbg_port、printk、phydm_get_bb_dbg_port_val、phydm_release_bb_dbg_port，使用字符串 "%s%sRTW: table_idx:0x%x = read dbg_port error…"，并访问全局量 LAB_000cb916，根据条件分支处理。
 // 名称：phydm_get_csi_table_jgr3
 // 地址：0xcb8b8
 // 组件：8733bs.ko

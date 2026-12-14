@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_2 偏移 4 处的操作。
+// 功能：实现 _Rb_tree_insert_and_rebalance：设置、写入或发送数据；调用 std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_41cae802、LAB_41cae7ae，根据条件分支处理，包含循环遍历。
 // 名称：_Rb_tree_insert_and_rebalance
 // 地址：0x41cae788
 // 组件：libstdc++.so.6.0.28

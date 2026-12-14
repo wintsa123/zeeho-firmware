@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 seekpos：处理相关业务逻辑；调用 std::streambuf::seekpos，读写参数对象字段，返回处理结果。
 // 名称：seekpos
 // 地址：0x28a620
 // 组件：libECSDK.so

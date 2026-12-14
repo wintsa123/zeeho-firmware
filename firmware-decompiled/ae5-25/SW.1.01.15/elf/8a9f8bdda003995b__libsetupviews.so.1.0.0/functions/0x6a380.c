@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BaseBar::refreshComBar、QMessageLogger::debug 的调用。
+// 功能：SetupViewImpl::refreshBar：标题栏存在时调用 BaseBar::refreshComBar 重绘公共标题栏并打印日志。
 // 名称：refreshBar
 // 地址：0x6a380
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：platformtheme::changeOptionIndex：当选项动画完成计数 this+0x2cc 大于 1 时，将当前索引 this+700 更新为目标索引 this+0x2c0，清 this+0x2c8 动画中标志并打印日志。
 // 名称：changeOptionIndex
 // 地址：0xd4550
 // 组件：libdashclustoractivity.so

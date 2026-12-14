@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、strtok_r 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 builtin_strncpy、FUN_00019d2c、FUN_00019d30、FUN_00050924、strtok_r，使用字符串 "00000001"，并访问全局量 DAT_00061814，根据条件分支处理。
 // 名称：FUN_00050ddc
 // 地址：0x50ddc
 // 组件：libcurl.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：布局天气文本：若父对象 +0x94 的文本项存在则 addItem 并 setPos(789,544)。
 // 名称：NewWeatherTxt
 // 地址：0x16d204
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：实现 xmlDebugDumpAttr：输出日志或调试信息；调用 FUN_0005672c、FUN_000570ba，根据条件分支处理。
 // 名称：xmlDebugDumpAttr
 // 地址：0x579c0
 // 组件：libxml2.so.2.7.8

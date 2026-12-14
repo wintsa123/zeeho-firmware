@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_unregister_error_info、aws_common_library_clean_up 的调用。
+// 功能：AWS 压缩库清理：注销错误/日志主题并清理公共库；入参 无显式参数，主要调用 aws_unregister_error_info、aws_common_library_clean_up，返回无返回值。
 // 名称：aws_compression_library_clean_up
 // 地址：0x544904
 // 组件：libaws-cpp-sdk-core.so

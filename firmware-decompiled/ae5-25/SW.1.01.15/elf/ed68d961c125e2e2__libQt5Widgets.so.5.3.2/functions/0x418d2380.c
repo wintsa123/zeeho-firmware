@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractSpinBox::focusInEvent、QLineEdit::cursorPosition 的调用。
+// 功能：实现 focusInEvent：处理相关业务逻辑；调用 QDateTimeEdit::focusInEvent、QAbstractSpinBox::focusInEvent、QLineEdit::cursorPosition、FUN_418d00c4、setDisplayFormat，操作全局量 LAB_418d23f4，按多分支选择处理路径，读写参数对象字段。
 // 名称：focusInEvent
 // 地址：0x418d2380
 // 组件：libQt5Widgets.so.5.3.2

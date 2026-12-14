@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、getpid 的调用。
+// 功能：实现 BTRfcommMgr_bondCallBack：中止执行流程或报告断言失败；调用 spbt::SPBlueToothImpl::BTRfcommMgr_bondCallBack、AutoCheckApiTime::AutoCheckApiTime、getpid、push_back、vector，使用字符串 "BTRfcommMgr_bondCallBack"，并访问全局量 DAT_0004558e，根据条件分支处理。
 // 名称：BTRfcommMgr_bondCallBack
 // 地址：0x38734
 // 组件：libspbluetooth.so

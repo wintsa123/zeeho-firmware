@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_conn_request、HintPreloadData 的调用。
+// 功能：处理 IPv4 SYN 连接请求：调用 tcp_conn_request，由通用逻辑完成请求校验、SYN-ACK 或 SYN cookie 决策与建链准备。
 // 名称：tcp_v4_conn_request
 // 地址：0xc066c560
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的启用路径（clk_enable），调用 clk_core_enable_lock。
+// 功能：clk 启用接口：clk 句柄为空直接返回，否则解引用得到 core 并调用 clk_core_enable_lock 递增 enable 计数并按需打开父时钟链和硬件。
 // 名称：clk_enable
 // 地址：0xc054de04
 // 组件：Linux

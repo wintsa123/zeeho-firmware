@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASIdentifierChoice_new、ASN1_NULL_new 的调用。
+// 功能：实现 X509v3_asid_add_inherit：设置、写入或发送数据；调用 ASIdentifierChoice_new、ASN1_NULL_new，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：X509v3_asid_add_inherit
 // 地址：0x16915c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 createNode、copy 的调用。
+// 功能：深拷贝 QMap<QString,QStringList> 节点及其左右子树。
 // 名称：copy
 // 地址：0x42098a98
 // 组件：libinfomodule.so

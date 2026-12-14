@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_at、direct_messages_warn 的调用。
+// 功能：实现 _dfb_layer_region_surface_listener：处理相关业务逻辑；调用 dfb_layer_at、direct_messages_warn、dfb_layer_region_lock、FUN_00052dd0、FUN_00052ec4，使用字符串 "_dfb_layer_region_surface_listener"，根据条件分支处理，读写参数对象字段。
 // 名称：_dfb_layer_region_surface_listener
 // 地址：0x54008
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：计算 kTLS 分片长度：按 0x3fff 块上限拆分 msghdr 剩余数据长度并更新计数；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0053bc98
 // 地址：0x53bc98
 // 组件：libaws-cpp-sdk-core.so

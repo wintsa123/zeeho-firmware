@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用标准分配器构造 V4 认证签名器，转发凭据提供器、服务名、区域、载荷签名策略、bool 标志和签名算法给构造函数。
 // 名称：allocate_shared<Aws::Client::AWSAuthV4Signer,std::allocator<Aws::Client::AWSAuthV4Signer>,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>const&,char_const*,std::__cxx11::string_const&,Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy&,bool&,Aws::Auth::AWSSigningAlgorithm>
 // 地址：0x3bab00
 // 组件：libaws-cpp-sdk-core.so

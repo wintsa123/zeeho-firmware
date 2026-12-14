@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_DebugStatus2Name 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00026a10、FUN_00021ac0、FUN_000280f8、gcoOS_DebugStatus2Name，操作全局量 DAT_00055534，根据条件分支处理，返回处理结果。
 // 名称：FUN_00021b78
 // 地址：0x21b78
 // 组件：libGAL.so

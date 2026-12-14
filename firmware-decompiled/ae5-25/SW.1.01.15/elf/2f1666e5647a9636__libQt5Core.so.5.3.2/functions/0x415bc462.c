@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 codecForUtfText、QByteArray::left 的调用。
+// 功能：实现 codecForHtml：处理相关业务逻辑；调用 QTextCodec::codecForHtml、codecForUtfText、QByteArray::left、QByteArray::toLower、FUN_414d7bbc，使用字符串 "meta"，并访问全局量 LAB_415bc50a，根据条件分支处理。
 // 名称：codecForHtml
 // 地址：0x415bc462
 // 组件：libQt5Core.so.5.3.2

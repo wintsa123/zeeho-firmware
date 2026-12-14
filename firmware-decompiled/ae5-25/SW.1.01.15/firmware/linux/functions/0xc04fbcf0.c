@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：msgctl 加锁路径：对 msg_ids 加写锁后按 id 获取队列并核对权限/序列号，执行 IPC_RMID 删除队列（唤醒收发等待者、freeque）或 IPC_SET 更新权限字段，必要时从用户态拷贝 msqid64_ds。
 // 名称：msgctl_down
 // 地址：0xc04fbcf0
 // 组件：Linux

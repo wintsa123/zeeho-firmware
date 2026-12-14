@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、direct_calloc 的调用。
+// 功能：实现 fusion_skirmish_init：初始化、分配或创建对象并建立所需关联；调用 strlen、direct_calloc、strcpy、direct_recursive_mutex_init、pthread_cond_init，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：fusion_skirmish_init
 // 地址：0x14890
 // 组件：libfusion-1.6.so.0.3.0

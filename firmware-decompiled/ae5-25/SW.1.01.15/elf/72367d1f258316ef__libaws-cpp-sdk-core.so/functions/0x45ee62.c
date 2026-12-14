@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：断言解析器虚表 destroy 回调存在并调用销毁
 // 名称：FUN_0045ee62
 // 地址：0x45ee62
 // 组件：libaws-cpp-sdk-core.so

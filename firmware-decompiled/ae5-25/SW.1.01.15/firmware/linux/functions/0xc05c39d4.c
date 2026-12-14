@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的注册路径（usb_register_device_driver），调用 usb_disabled、driver_register。
+// 功能：向 USB 总线注册 usb_device_driver：填写 owner、probe、disconnect 回调与 driver 成员后调用 driver_register 并打印成败信息。
 // 名称：usb_register_device_driver
 // 地址：0xc05c39d4
 // 组件：Linux

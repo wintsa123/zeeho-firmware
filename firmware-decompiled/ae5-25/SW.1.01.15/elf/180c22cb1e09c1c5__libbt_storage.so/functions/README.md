@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 38 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 38 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x108c0 → 0x108ec → 0x10960 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10964 → 0x10990 → 0x10ab4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -43,14 +43,14 @@
 | [0x108ec](0x108ec.c) | `FUN_000108ec` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10920](0x10920.c) | `_FINI_0` | ELF 退出清理，0x2207c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10884 调用 \_\_cxa\_finalize，再调用 0x108c0 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10960](0x10960.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10964](0x10964.c) | `BT_NVM_crc32` | 功能未能确认。 | 待确认 | — |
-| [0x10990](0x10990.c) | `BT_NVM_FS_Init` | 功能未能确认；可见对 logsystem\_get\_level、BT\_GL\_SemaphoreCreate 的调用。 | 待确认 | — |
-| [0x10ab4](0x10ab4.c) | `BT_NVM_FS_Deinit` | 功能未能确认；可见对 BT\_GL\_SemaphoreDelete 的调用。 | 待确认 | — |
-| [0x10ad0](0x10ad0.c) | `BT_NVM_FS_Write` | 功能未能确认；可见对 BT\_GL\_SemaphoreTake、logsystem\_get\_level 的调用。 | 待确认 | — |
-| [0x10c00](0x10c00.c) | `BT_NVM_FS_Read` | 功能未能确认；可见对 BT\_GL\_SemaphoreTake、logsystem\_get\_level 的调用。 | 待确认 | — |
-| [0x10d0c](0x10d0c.c) | `partition_init` | 功能未能确认；可见对 logsystem\_get\_level、BT\_NVM\_FS\_Init 的调用。 | 待确认 | — |
-| [0x10e40](0x10e40.c) | `partition_deinit` | 功能未能确认；可见对 logsystem\_get\_level 的调用。 | 待确认 | — |
-| [0x10ea0](0x10ea0.c) | `partition_read` | 功能未能确认；可见对 BT\_NVM\_FS\_Read、BT\_NVM\_crc32 的调用。 | 待确认 | — |
-| [0x1101c](0x1101c.c) | `partition_write` | 功能未能确认；可见对 BT\_NVM\_FS\_Write、BT\_NVM\_crc32 的调用。 | 待确认 | — |
-| [0x11140](0x11140.c) | `FUN_00011140` | 功能未能确认；可见调用方 BT\_NVM\_FS\_Init。 | 待确认 | — |
+| [0x10964](0x10964.c) | `BT_NVM_crc32` | 实现 BT\_NVM\_crc32：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x10990](0x10990.c) | `BT_NVM_FS_Init` | 实现 BT\_NVM\_FS\_Init：初始化、分配或创建对象并建立所需关联；调用 logsystem\_get\_level、printf、FUN\_00011140、BT\_GL\_SemaphoreCreate、puts，使用字符串 "\[Bt\_Stack\]\[BT\_NVMFS\]%s "，并访问全局量 DAT\_00022080，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10ab4](0x10ab4.c) | `BT_NVM_FS_Deinit` | 实现 BT\_NVM\_FS\_Deinit：清理、释放相关资源或注销对象；调用 BT\_GL\_SemaphoreDelete，操作全局量 DAT\_00022080，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10ad0](0x10ad0.c) | `BT_NVM_FS_Write` | 实现 BT\_NVM\_FS\_Write：设置、写入或发送数据；调用 BT\_GL\_SemaphoreTake、logsystem\_get\_level、printf、open64、puts，使用字符串 "\[Bt\_Stack\]\[BT\_NVMFS\]parameter Err! dSize:%d,p…"，并访问全局量 DAT\_00022080，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10c00](0x10c00.c) | `BT_NVM_FS_Read` | 实现 BT\_NVM\_FS\_Read：查询、读取或获取所需数据；调用 BT\_GL\_SemaphoreTake、logsystem\_get\_level、puts、FUN\_00011140、open64，使用字符串 "\[Bt\_Stack\]\[BT\_NVMFS\]dSize = 0 or pBuffer null"，并访问全局量 DAT\_00022080，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10d0c](0x10d0c.c) | `partition_init` | 实现 partition\_init：初始化、分配或创建对象并建立所需关联；调用 logsystem\_get\_level、printf、BT\_NVM\_FS\_Init、BT\_NVM\_FS\_Write，使用字符串 "\[Bt\_Stack\]\[BT\_STORAGE\]%s:mode is %d "，并访问全局量 DAT\_00022094，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10e40](0x10e40.c) | `partition_deinit` | 实现 partition\_deinit：清理、释放相关资源或注销对象；调用 logsystem\_get\_level、printf，使用字符串 "\[Bt\_Stack\]\[BT\_STORAGE\]%s succeed "，并访问全局量 DAT\_00022094，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10ea0](0x10ea0.c) | `partition_read` | 实现 partition\_read：查询、读取或获取所需数据；调用 BT\_NVM\_FS\_Read、BT\_NVM\_crc32、logsystem\_get\_level、printf，使用字符串 "\[Bt\_Stack\]\[BT\_STORAGE\]%s type:%d crc check fa…"，并访问全局量 DAT\_00022084，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1101c](0x1101c.c) | `partition_write` | 实现 partition\_write：设置、写入或发送数据；调用 BT\_NVM\_FS\_Write、BT\_NVM\_crc32、logsystem\_get\_level、printf，使用字符串 "\[Bt\_Stack\]\[BT\_STORAGE\]%s type:%d crc value fa…"，并访问全局量 DAT\_00022084，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11140](0x11140.c) | `FUN_00011140` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_0001083c。 | 已确认（静态）、重点复核 | — |
 | [0x1114c](0x1114c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

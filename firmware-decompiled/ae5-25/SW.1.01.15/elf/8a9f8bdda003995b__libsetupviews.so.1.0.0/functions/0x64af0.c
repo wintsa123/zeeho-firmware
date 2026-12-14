@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00064ab8。
+// 功能：SetupItem::getSubItems：返回子项列表共享指针并递增引用计数。
 // 名称：getSubItems
 // 地址：0x64af0
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、proc_dointvec_minmax 的调用。
+// 功能：percpu_pagelist_fraction 的 sysctl 处理器：写入后遍历节点与 zone，调用 pageset_set_high_and_batch 调整每 CPU 页列表高水位与批量。
 // 名称：percpu_pagelist_fraction_sysctl_handler
 // 地址：0xc046850c
 // 组件：Linux

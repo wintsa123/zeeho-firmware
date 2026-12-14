@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_contiguous_reserve_area 的调用。
+// 功能：按启动参数确定 CMA 的大小和地址并预留，未指定时使用默认大小 0x400000；若已经预留过则直接返回。
 // 名称：dma_contiguous_reserve
 // 地址：0xc07ebde2
 // 组件：Linux

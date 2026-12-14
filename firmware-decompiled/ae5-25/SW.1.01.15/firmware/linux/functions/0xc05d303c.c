@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的注销路径（usb_gadget_unregister_driver），调用 mutex_lock、usb_gadget_remove_driver、check_pending_gadget_drivers。
+// 功能：注销 Gadget 驱动：校验参数，持全局锁在 UDC 链表中查找绑定了该驱动的 UDC，调用 usb_gadget_remove_driver 解绑并检查等待驱动。
 // 名称：usb_gadget_unregister_driver
 // 地址：0xc05d303c
 // 组件：Linux

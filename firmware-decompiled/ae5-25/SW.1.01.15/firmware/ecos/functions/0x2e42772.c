@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 10。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e3c0e8、FUN_ram_02e6869e、FUN_ram_02e3802a、FUN_ram_02e3bd9a、FUN_ram_02e422dc，使用字符串 "[%s:%d] Panel adjustment "，并访问全局量 LAB_ram_02e4282c，根据条件分支处理。
 // 名称：FUN_ram_02e42772
 // 地址：0x2e42772
 // 组件：eCos

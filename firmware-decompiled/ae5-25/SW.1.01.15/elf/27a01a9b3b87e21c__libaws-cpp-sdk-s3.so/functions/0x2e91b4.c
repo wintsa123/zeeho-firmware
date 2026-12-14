@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 emplace<std::__cxx11::string_const&,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIden…：处理相关业务逻辑；调用 Aws::Utils::Cache<std::__cxx11::string, Aws::S3::S3ExpressIdentity>::Value>、Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>:…
 // 名称：emplace<std::__cxx11::string_const&,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>
 // 地址：0x2e91b4
 // 组件：libaws-cpp-sdk-s3.so

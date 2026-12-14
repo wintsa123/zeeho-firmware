@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_find_by_subject、X509_STORE_CTX_new 的调用。
+// 功能：实现 OCSP_basic_verify：检查条件或比较数据并返回判断结果；调用 X509_find_by_subject、X509_STORE_CTX_new、ERR_put_error、X509_get0_pubkey、ASN1_item_verify，使用字符串 "crypto/ocsp/ocsp_vfy.c"，并访问全局量 LAB_00124578，根据条件分支处理。
 // 名称：OCSP_basic_verify
 // 地址：0x1244c0
 // 组件：libcrypto.so.1.1

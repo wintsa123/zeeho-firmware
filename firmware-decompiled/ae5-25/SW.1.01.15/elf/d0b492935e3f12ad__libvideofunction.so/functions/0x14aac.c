@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、PE_ES_DeInit 的调用。
+// 功能：实现 deInit：清理、释放相关资源或注销对象；调用 video::VideoDecoder::deInit、LogPrint、PE_ES_DeInit、hwmem_deinit，使用字符串 "<1>[video][%s %s %s %d] INF:"，根据条件分支处理，返回处理结果。
 // 名称：deInit
 // 地址：0x14aac
 // 组件：libvideofunction.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __insert_resource 的调用。
+// 功能：向资源树插入新资源的封装函数，调用 __insert_resource。
 // 名称：insert_resource
 // 地址：0xc0421bac
 // 组件：Linux

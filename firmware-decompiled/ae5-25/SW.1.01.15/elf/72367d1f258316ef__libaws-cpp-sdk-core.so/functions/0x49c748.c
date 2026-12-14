@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_free。
+// 功能：初始化 connection 的 RSA、哈希、keyshare 与密钥材料等子结构，失败时清理
 // 名称：FUN_0049c748
 // 地址：0x49c748
 // 组件：libaws-cpp-sdk-core.so

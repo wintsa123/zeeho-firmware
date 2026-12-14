@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、i2a_ASN1_OBJECT 的调用。
+// 功能：实现 X509_POLICY_NODE_print：输出日志或调试信息；调用 BIO_printf、i2a_ASN1_OBJECT、BIO_puts、FUN_001ec7d0，使用字符串 "%*sPolicy:"，根据条件分支处理。
 // 名称：X509_POLICY_NODE_print
 // 地址：0x1ed338
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、GetCtrlState 的调用。
+// 功能：MenuPicInfo::GetNextState：按菜单项键名确定候选状态区间与特殊候选值，调用 GetCtrlState 验证后结合方向(0/1)循环步进查找，并按状态号检查 MCUCOMModule 的 sysState 与 ConfigWord 位掩码，跳过空文案项。
 // 名称：GetNextState
 // 地址：0x170578
 // 组件：libdashclustoractivity.so

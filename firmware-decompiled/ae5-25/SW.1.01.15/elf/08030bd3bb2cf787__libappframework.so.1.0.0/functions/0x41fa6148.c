@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isNull、data 的调用。
+// 功能：停止移动动画：弱指针动画对象有效且 QAbstractAnimation::state()==2（运行中）时调用 stop、setCurrentTime、清空动画组并触发 AnimationAction::finished。
 // 名称：stop
 // 地址：0x41fa6148
 // 组件：libappframework.so.1.0.0

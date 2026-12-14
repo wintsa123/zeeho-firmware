@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __parse_nl_addr、tcp_metrics_flush_all_constprop_0 的调用。
+// 功能：处理 tcp_metrics DEL 命令：解析地址键，存在则删除匹配条目并释放，无地址参数时调用 flush_all 清空全部。
 // 名称：tcp_metrics_nl_cmd_del
 // 地址：0xc066f260
 // 组件：Linux

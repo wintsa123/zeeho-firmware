@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：编码 FUSE 文件句柄：以 type 0x81 输出本 inode 的 nodeid、generation 及 attr_version；传入父目录且空间足够时以 type 0x82 追加父目录的三元组，空间不足返回 0xff。
 // 名称：fuse_encode_fh
 // 地址：0xc04e6d78
 // 组件：Linux

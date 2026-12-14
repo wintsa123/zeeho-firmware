@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Reuse_or_alloc_node::operator 的调用。
+// 功能：std::_Rb_tree<string,string>::_M_copy：使用 _Reuse_or_alloc_node 递归复制整棵字符串映射树，复用已有节点或重新分配。
 // 名称：_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Reuse_or_alloc_node>
 // 地址：0x37cb6
 // 组件：libvehiclesignalmodule.so

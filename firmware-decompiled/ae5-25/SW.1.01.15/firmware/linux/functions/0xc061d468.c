@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_ratelimit、printk 的调用。
+// 功能：对本地生成的 LRO 报文经转发路径时输出限速告警日志。
 // 名称：__skb_warn_lro_forwarding
 // 地址：0xc061d468
 // 组件：Linux

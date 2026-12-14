@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：实现 qrcodegen_calcSegmentBufferSize：中止执行流程或报告断言失败；调用 FUN_0016ec0c、__assert_fail，使用字符串 "0 <= temp && temp <= INT16_MAX"，根据条件分支处理，返回处理结果。
 // 名称：qrcodegen_calcSegmentBufferSize
 // 地址：0x16ebac
 // 组件：libECSDK.so

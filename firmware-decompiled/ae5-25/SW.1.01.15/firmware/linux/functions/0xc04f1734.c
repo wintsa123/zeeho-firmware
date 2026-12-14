@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的查找路径（yaffs_find_chunk_in_file），调用 yaffs_find_tnode_0、yaffs_get_group_base、yaffs_find_chunk_in_group。
+// 功能：在文件 tnode 树中定位 chunkId 对应的 NAND chunk：找到 tnode 后取其组基址，再调用 yaffs_find_chunk_in_group 用对象号/序列号校验组内实际 chunk，未找到返回 -1。
 // 名称：yaffs_find_chunk_in_file
 // 地址：0xc04f1734
 // 组件：Linux

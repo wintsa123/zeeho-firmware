@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::lock、indexOfKey 的调用。
+// 功能：实现 free_heap：清理、释放相关资源或注销对象；调用 android::HeapCache::free_heap、Mutex::lock、indexOfKey、__android_log_print、android::VectorImpl::editItemLocation，使用字符串 "IMemory"，根据条件分支处理，读写参数对象字段。
 // 名称：free_heap
 // 地址：0x315e4
 // 组件：libbinder.so

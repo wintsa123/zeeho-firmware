@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen64、__isoc99_fscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00038f14、fopen64、__isoc99_fscanf、fclose，使用字符串 "/sys/module/loop/parameters/max_part"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0003a700
 // 地址：0x3a700
 // 组件：libmount.so.1.1.0

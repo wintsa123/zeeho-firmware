@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、DataMemoryBarrier 的调用。
+// 功能：清空 ABuffer 队列并释放所有共享对象引用。
 // 名称：clear
 // 地址：0x41a00
 // 组件：libECSDKFramework.so

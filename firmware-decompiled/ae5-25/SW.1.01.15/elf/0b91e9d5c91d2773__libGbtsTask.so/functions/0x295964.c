@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、get_btsnoop_dump_persist 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrPmemAlloc、memset、get_btsnoop_dump_persist、btsnoop_close、btsnoop_capture，操作全局量 LAB_00295a96、LAB_00295a6a，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00295964
 // 地址：0x295964
 // 组件：libGbtsTask.so

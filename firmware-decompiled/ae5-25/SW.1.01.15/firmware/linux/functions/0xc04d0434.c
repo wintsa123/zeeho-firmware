@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：configfs dentry 释放回调：清理 dentry 关联 dirent，递减引用并在必要时 put_fragment，同时释放 dirent 名称与缓存。
 // 名称：configfs_d_iput
 // 地址：0xc04d0434
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetUint16、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtHfSendUpdatedHfIndValue：设置、写入或发送数据；调用 CsrCmnListSearchOffsetUint16、CsrPmemAlloc、memset、memcpy、CsrIntToBase10，使用字符串 "AT+BIEV="，并访问全局量 LAB_0017e71c，根据条件分支处理。
 // 名称：CsrBtHfSendUpdatedHfIndValue
 // 地址：0x17e5a8
 // 组件：libGbtsTask.so

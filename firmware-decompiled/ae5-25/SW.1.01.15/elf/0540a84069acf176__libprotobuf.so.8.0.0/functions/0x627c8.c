@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AddError、ValidateMethodOptions 的调用。
+// 功能：实现 ValidateServiceOptions：检查条件或比较数据并返回判断结果；调用 google::protobuf::DescriptorBuilder::ValidateServiceOptions、FUN_0005ef18、std::__cxx11::string::_M_construct<char_const*>、AddError、operator_delete，使用字符串 "Files with optimize_for = LITE_RUNTIME cannot…"，根据条件分支处理，包…
 // 名称：ValidateServiceOptions
 // 地址：0x627c8
 // 组件：libprotobuf.so.8.0.0

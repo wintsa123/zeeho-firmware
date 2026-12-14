@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getcontext 的调用。
+// 功能：实现 ASYNC_is_capable：检查条件或比较数据并返回判断结果；调用 getcontext，返回处理结果。
 // 名称：ASYNC_is_capable
 // 地址：0x76da8
 // 组件：libcrypto.so.1.1

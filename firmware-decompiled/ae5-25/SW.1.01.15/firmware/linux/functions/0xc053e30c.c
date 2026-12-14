@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoull 的调用。
+// 功能：解析字符串为 32 位无符号整数：用 _kstrtoull 解析后检查高位溢出，超限返回 -ERANGE。
 // 名称：kstrtouint
 // 地址：0xc053e30c
 // 组件：Linux

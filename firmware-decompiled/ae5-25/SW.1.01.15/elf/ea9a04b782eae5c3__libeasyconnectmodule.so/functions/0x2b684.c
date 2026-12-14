@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、vector 的调用。
+// 功能：ECCallBack::OnOTAUpdateCheckResult：输出可下载/已下载软件数量日志，拷贝两个 ECOTAUpdateSoftware 向量并转发给 EasyConnectModuleImpl::OnOTAUpdateCheckResultHandler。
 // 名称：OnOTAUpdateCheckResult
 // 地址：0x2b684
 // 组件：libeasyconnectmodule.so

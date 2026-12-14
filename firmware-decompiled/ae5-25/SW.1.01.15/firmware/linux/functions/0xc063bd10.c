@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_printf 的调用。
+// 功能：输出 /proc/net/ptype 的协议类型条目：位置 1 打印表头，普通条目按网络字节序打印协议号（ETH_P_ALL 0x300 显示特殊值）、设备名和 handler 函数符号。
 // 名称：ptype_seq_show
 // 地址：0xc063bd10
 // 组件：Linux

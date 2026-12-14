@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 5。
+// 功能：把 Link Key 类型映射为 GAP 安全等级：类型 5 映射为 3、类型 8 映射为 4、类型 0 映射为 3、其它类型映射为 2。
 // 名称：gap_security_level_for_link_key_type
 // 地址：0x579b0
 // 组件：libbt-ipc.so

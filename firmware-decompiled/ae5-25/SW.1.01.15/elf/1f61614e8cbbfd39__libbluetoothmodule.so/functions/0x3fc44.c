@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：把指定媒体项加入正在播放列表：底层调用固定传入范围参数 3。
 // 名称：BTAudioIMPL_doAddMediaToNowPlayingList
 // 地址：0x3fc44
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_pool_destroy 的调用。
+// 功能：销毁 HCD 的全部 DMA 缓冲池并将指针清零。
 // 名称：hcd_buffer_destroy
 // 地址：0xc05c5fe0
 // 组件：Linux

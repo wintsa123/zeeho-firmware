@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：更新 overlay dentry 的 upper dentry：加告警检查后把 ovl_entry 的首指针替换为传入的底层 dentry。
 // 名称：ovl_dentry_update
 // 地址：0xc04e9a94
 // 组件：Linux

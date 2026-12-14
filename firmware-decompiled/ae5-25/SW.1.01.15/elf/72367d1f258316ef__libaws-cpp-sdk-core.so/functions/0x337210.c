@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：析构并释放 DefaultMonitoring::DefaultContext 对象
 // 名称：Delete<Aws::Monitoring::DefaultContext>
 // 地址：0x337210
 // 组件：libaws-cpp-sdk-core.so

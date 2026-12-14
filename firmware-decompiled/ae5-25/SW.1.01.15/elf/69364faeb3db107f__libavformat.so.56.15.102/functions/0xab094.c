@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_seek、SBORROW4、avio_read、FUN_000aaf40、av_log，使用字符串 "Invalid block header. "，并访问全局量 DAT_000cd5f4，按多分支选择处理路径。
 // 名称：FUN_000ab094
 // 地址：0xab094
 // 组件：libavformat.so.56.15.102

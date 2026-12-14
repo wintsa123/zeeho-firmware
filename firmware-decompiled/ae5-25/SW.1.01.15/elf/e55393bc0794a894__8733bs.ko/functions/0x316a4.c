@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、_issue_probereq_p2p 的调用。
+// 功能：实现 issue_probereq_p2p_ex：处理相关业务逻辑；调用 _rtw_get_current_time、_issue_probereq_p2p、ATOMIC_READ、rtw_msleep_os、rtw_get_oper_ch，使用字符串 "%s%sRTW: %s(%s), ch:%u%s, %d/%d in %u ms "，根据条件分支处理，包含循环遍历。
 // 名称：issue_probereq_p2p_ex
 // 地址：0x316a4
 // 组件：8733bs.ko

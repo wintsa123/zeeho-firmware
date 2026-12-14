@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kfree 的调用。
+// 功能：一致性 DMA 缓冲释放入口：同样从全局分配链表按 CPU 地址摘除并释放
 // 名称：arm_coherent_dma_free
 // 地址：0xc0412660
 // 组件：Linux

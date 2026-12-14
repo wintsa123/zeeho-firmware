@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、Logging::GetLogSystem 的调用。
+// 功能：EventHeaderValue::GetEventHeaderValueAsByte：检查事件头联合体的类型标签并取出 Byte 分量，类型不符时返回默认值/错误状态。
 // 名称：GetEventHeaderValueAsByte
 // 地址：0x366fb4
 // 组件：libaws-cpp-sdk-core.so

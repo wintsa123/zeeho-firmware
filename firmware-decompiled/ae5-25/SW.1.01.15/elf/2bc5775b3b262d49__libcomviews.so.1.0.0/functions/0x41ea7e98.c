@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod 的调用。
+// 功能：微 QR 掩膜生成函数：按 (row*col)%3 与 row*col 奇偶组合翻转未保留单元。
 // 名称：FUN_41ea7e98
 // 地址：0x41ea7e98
 // 组件：libcomviews.so.1.0.0

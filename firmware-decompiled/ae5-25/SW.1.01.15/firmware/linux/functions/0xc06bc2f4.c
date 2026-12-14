@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：保存IPv6原始路由与接口信息供netfilter后续恢复使用。
 // 名称：nf_ip6_saveroute
 // 地址：0xc06bc2f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TouchECEvent::classname_abi_cxx11_、string 的调用。
+// 功能：实现 externalEvent：处理相关业务逻辑；调用 OALInputSource::externalEvent、TouchECEvent::classname_abi_cxx11_、std::__cxx11::string::~string、SystemKeyECEvent::classname_abi_cxx11_、BtnKeyECEvent::classname_abi_cxx11_，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：externalEvent
 // 地址：0x5c006
 // 组件：libECSink.so

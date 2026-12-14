@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、proto_register 的调用。
+// 功能：初始化 AF_INET6 协议族：注册 IPv6 协议和套接字、按顺序初始化 ICMPv6、NDISC、IGMPv6、路由、地址配置、扩展头、分片、UDP/TCP、offload 和 sysctl，失败时逐级回滚。
 // 名称：inet6_init
 // 地址：0xc07f1dd8
 // 组件：Linux

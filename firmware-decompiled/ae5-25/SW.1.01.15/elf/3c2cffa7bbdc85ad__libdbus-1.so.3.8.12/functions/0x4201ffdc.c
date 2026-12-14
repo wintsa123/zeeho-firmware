@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 dbus_message_iter_append_basic。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4202d6b4、FUN_4202cacc、FUN_4201f4e8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_4201ffdc
 // 地址：0x4201ffdc
 // 组件：libdbus-1.so.3.8.12

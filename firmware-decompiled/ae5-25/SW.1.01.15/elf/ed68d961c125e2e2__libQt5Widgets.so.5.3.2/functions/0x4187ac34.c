@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 columnStretch：处理相关业务逻辑；调用 QGridLayout::columnStretch，返回处理结果。
 // 名称：columnStretch
 // 地址：0x4187ac34
 // 组件：libQt5Widgets.so.5.3.2

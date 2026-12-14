@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：保存发起该响应的请求共享指针到响应成员 this+4
 // 名称：SetOriginatingRequest
 // 地址：0x32bcc8
 // 组件：libaws-cpp-sdk-core.so

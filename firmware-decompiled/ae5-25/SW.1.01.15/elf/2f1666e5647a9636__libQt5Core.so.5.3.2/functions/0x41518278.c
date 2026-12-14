@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：实现 nsecsElapsed：处理相关业务逻辑；调用 QElapsedTimer::nsecsElapsed、FUN_41518184、CARRY4，返回处理结果。
 // 名称：nsecsElapsed
 // 地址：0x41518278
 // 组件：libQt5Core.so.5.3.2

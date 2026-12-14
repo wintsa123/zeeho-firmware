@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验 HTTP 原因短语：逐字节检查所有字符均在允许字符表内，全部合法返回 1
 // 名称：aws_strutil_is_http_reason_phrase
 // 地址：0x450cf4
 // 组件：libaws-cpp-sdk-core.so

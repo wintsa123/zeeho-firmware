@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_ref_count_init 的调用。
+// 功能：分配主机缓存清理回调包装对象并初始化引用计数
 // 名称：FUN_0045cd4a
 // 地址：0x45cd4a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x80 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、Packet，使用字符串 "EAP: Ignored truncated expanded EAP-Packet (p…"，并访问全局量 LAB_0006dc16，根据条件分支处理。
 // 名称：FUN_0006dbf4
 // 地址：0x6dbf4
 // 组件：hostapd

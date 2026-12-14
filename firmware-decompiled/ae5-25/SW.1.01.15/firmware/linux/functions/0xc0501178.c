@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy_from_user 的调用。
+// 功能：从用户态拷贝密钥类型名字符串到内核定长缓冲区，并用 strncpy_from_user 的返回长度校验：长度为 0 或超过上限时返回 -EINVAL，成功返回 0。
 // 名称：key_get_type_from_user.constprop.0
 // 地址：0xc0501178
 // 组件：Linux

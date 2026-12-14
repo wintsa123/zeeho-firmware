@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fields_length、mutex_lock 的调用。
+// 功能：实现 cfcp_wait_ack_clean_frame：清理、释放相关资源或注销对象；调用 get_fields_length、mutex_lock、printk、strncmp、kfree，使用字符串 "cfcp_wait_ack_clean_frame"，根据条件分支处理，包含循环遍历。
 // 名称：cfcp_wait_ack_clean_frame
 // 地址：0x11808
 // 组件：rcar-taurus-cfcp.ko

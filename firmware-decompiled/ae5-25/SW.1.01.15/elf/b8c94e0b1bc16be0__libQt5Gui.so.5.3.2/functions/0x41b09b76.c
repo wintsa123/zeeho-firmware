@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThreadStorageData::get、QThreadStorageData::set 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_41b0940c、QThreadStorageData::get、QThreadStorageData::set，操作全局量 DAT_41bfab98，根据条件分支处理。
 // 名称：FUN_41b09b76
 // 地址：0x41b09b76
 // 组件：libQt5Gui.so.5.3.2

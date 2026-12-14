@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 phydm_fw_trace_handler_8051：输出日志或调试信息；调用 printk，使用字符串 "%s%sRTW: [PHYDM] [FW DBG Msg] %s"，并访问全局量 LAB_000cd726，根据条件分支处理。
 // 名称：phydm_fw_trace_handler_8051
 // 地址：0xcd6d8
 // 组件：8733bs.ko

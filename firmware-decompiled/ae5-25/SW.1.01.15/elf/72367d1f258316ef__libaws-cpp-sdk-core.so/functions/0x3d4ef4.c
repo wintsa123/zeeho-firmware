@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate_node 的调用。
+// 功能：为 deque<function<void()>*> 分配并构造连续的节点块数组（元素缓冲区），异常时释放已分配块。
 // 名称：_M_create_nodes
 // 地址：0x3d4ef4
 // 组件：libaws-cpp-sdk-core.so

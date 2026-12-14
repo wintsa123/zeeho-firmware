@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：FCW 前碰撞预警等级灯：按配置字位允许时按参数映射内部状态 this+0xd4（1→3、2→2、其他0），再调用 checkWarnView 刷新警告视图。
 // 名称：slots_lamp_fcw_warn_state
 // 地址：0x753cc
 // 组件：libcfeasyconnect.so

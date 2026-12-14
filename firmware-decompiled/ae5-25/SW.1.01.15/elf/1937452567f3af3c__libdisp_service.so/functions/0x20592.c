@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_GetDispWin 的调用。
+// 功能：实现 GetDispWin：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetDispWin、MID_DISP_GetDispWin，读写参数对象字段，返回处理结果。
 // 名称：GetDispWin
 // 地址：0x20592
 // 组件：libdisp_service.so

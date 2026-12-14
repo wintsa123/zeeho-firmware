@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scatterwalk_map_and_copy 的调用。
+// 功能：echainiv 模板的解密：校验密文长度不小于 IV，初始化请求状态并把 IV 写入链式位置，随后转交底层 skcipher 解密。
 // 名称：echainiv_decrypt
 // 地址：0xc050850c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_init_io、CARRY4 的调用。
+// 功能：把块层请求转换为 SCSI READ/WRITE 命令：校验块号与传输长度，设置 CDB 操作码与 LBA/长度字段，处理 FUA、WRITE SAME、DISCARD 及分段传输，并分配所需页与保护信息缓冲。
 // 名称：sd_init_command
 // 地址：0xc05a0b34
 // 组件：Linux

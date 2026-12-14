@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::reallocData、SUB41 的调用。
+// 功能：QString 追加单个 QChar：必要时重新分配数据区，更新长度并写入新字符与终止符 0。
 // 名称：operator+=
 // 地址：0x2f51c
 // 组件：libdashclustormodule.so

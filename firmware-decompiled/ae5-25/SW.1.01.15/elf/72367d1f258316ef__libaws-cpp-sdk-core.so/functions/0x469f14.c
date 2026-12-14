@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mem_release 的调用。
+// 功能：TLS 处理程序关闭入口：延迟写方向关闭或调度读方向关闭
 // 名称：FUN_00469f14
 // 地址：0x469f14
 // 组件：libaws-cpp-sdk-core.so

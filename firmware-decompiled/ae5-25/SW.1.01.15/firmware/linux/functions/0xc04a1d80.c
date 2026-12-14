@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_hash_and_lookup、iput 的调用。
+// 功能：大小写不敏感（ci）dcache 查找：先 d_hash_and_lookup 查原名，未命中则 d_alloc_parallel 分配并交给 d_splice_alias，若遇到已存在 alias 则 dput 释放新 dentry 并返回已有 alias。
 // 名称：d_add_ci
 // 地址：0xc04a1d80
 // 组件：Linux

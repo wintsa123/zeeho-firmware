@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、fusion_hash_remove 的调用。
+// 功能：实现 fusion_object_destroy：清理、释放相关资源或注销对象；调用 fusion_skirmish_prevail、fusion_hash_remove、fusion_skirmish_dismiss、fusion_shfree、fusion_vector_destroy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：fusion_object_destroy
 // 地址：0x15054
 // 组件：libfusion-1.6.so.0.3.0

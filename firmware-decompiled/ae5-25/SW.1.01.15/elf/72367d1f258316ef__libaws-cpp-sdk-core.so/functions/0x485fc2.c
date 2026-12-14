@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：按预期字符串长度检查剩余可读字节，memcmp 匹配成功才推进读游标
 // 名称：FUN_00485fc2
 // 地址：0x485fc2
 // 组件：libaws-cpp-sdk-core.so

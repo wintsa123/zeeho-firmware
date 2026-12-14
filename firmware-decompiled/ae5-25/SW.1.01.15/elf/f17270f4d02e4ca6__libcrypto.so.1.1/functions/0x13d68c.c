@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、RSA_size 的调用。
+// 功能：实现 RSA_sign：转换、编码或序列化数据；调用 ERR_put_error、RSA_size、RSA_private_encrypt、FUN_0013d5e8、CRYPTO_clear_free，使用字符串 "crypto/rsa/rsa_sign.c"，并访问全局量 LAB_0013d6ce，根据条件分支处理。
 // 名称：RSA_sign
 // 地址：0x13d68c
 // 组件：libcrypto.so.1.1

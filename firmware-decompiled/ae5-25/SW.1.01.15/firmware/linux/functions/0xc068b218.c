@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_policy_unlink、__local_bh_enable_ip 的调用。
+// 功能：删除指定策略：关 BH 下调用 __xfrm_policy_unlink 摘链，再 xfrm_policy_kill 释放。
 // 名称：xfrm_policy_delete
 // 地址：0xc068b218
 // 组件：Linux

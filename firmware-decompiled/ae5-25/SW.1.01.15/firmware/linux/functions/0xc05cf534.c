@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：ep0 控制请求完成回调：根据完成的请求指针判断属于 composite_dev 的哪条内部请求并清除对应忙标志位，未知请求打印警告。
 // 名称：composite_setup_complete
 // 地址：0xc05cf534
 // 组件：Linux

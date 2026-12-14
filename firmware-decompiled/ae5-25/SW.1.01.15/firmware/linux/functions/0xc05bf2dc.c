@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__wake_up 的调用。
+// 功能：复位 USB 主机控制器：置位标志、将控制器寄存器状态位置位并唤醒等待队列。
 // 名称：Reset_usb_host_ctrler
 // 地址：0xc05bf2dc
 // 组件：Linux

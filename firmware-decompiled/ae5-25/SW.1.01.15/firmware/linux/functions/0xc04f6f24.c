@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_erase 的调用。
+// 功能：MTD 擦除回调：按块大小与擦除块偏移组装 mtd_erase_info 结构（addr、len、erase 超时、retries），调用 mtd_erase，返回是否擦除成功。
 // 名称：yaffs_mtd_erase
 // 地址：0xc04f6f24
 // 组件：Linux

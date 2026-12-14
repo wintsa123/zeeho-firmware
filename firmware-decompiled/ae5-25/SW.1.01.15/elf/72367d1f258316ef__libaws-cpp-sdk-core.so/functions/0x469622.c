@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_async_pkey_op_apply、aws_logger_get 的调用。
+// 功能：密钥操作完成回调：将结果应用到 s2n 并继续驱动握手
 // 名称：FUN_00469622
 // 地址：0x469622
 // 组件：libaws-cpp-sdk-core.so

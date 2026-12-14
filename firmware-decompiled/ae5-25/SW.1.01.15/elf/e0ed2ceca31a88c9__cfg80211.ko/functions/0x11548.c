@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_netdev_notifier_call：处理相关业务逻辑；调用 software_udf、warn_slowpath_null、cfg80211_update_iface_num、mutex_lock、cfg80211_ibss_wext_join，使用字符串 "net/wireless/core.c"，并访问全局量 LAB_00011596，按多分支选择处理路径。
 // 名称：cfg80211_netdev_notifier_call
 // 地址：0x11548
 // 组件：cfg80211.ko

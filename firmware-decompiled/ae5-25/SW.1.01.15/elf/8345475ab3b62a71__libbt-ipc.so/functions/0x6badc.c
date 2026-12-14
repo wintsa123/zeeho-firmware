@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_request_can_send_now_event 的调用。
+// 功能：通过 RFCOMM DLC 发送用户数据：按通道号找到会话/信道，尝试装载并发送数据，更新发送信用后触发 L2CAP 发送。
 // 名称：FUN_0006badc
 // 地址：0x6badc
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_next_iomem_res 的调用。
+// 功能：遍历 iomem 资源树：按描述符筛选区间与标志，对每个匹配资源调用回调函数。
 // 名称：walk_iomem_res_desc
 // 地址：0xc0422090
 // 组件：Linux

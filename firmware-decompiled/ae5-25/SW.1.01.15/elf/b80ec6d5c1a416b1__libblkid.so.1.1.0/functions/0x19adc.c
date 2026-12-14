@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid 的调用。
+// 功能：实现 blkid_probe_reset_buffers：清理、释放相关资源或注销对象；调用 getpid、fprintf、FUN_00019368、free、read，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_0004f5b4，根据条件分支处理。
 // 名称：blkid_probe_reset_buffers
 // 地址：0x19adc
 // 组件：libblkid.so.1.1.0

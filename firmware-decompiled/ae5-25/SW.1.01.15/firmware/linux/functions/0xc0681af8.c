@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ping_get_first 的调用。
+// 功能：在ping哈希表中取当前socket之后的下一个匹配项，未找到则回退到首个匹配（ping_get_first）。
 // 名称：ping_get_next
 // 地址：0xc0681af8
 // 组件：Linux

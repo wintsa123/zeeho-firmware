@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__alloc_skb 的调用。
+// 功能：sock_diag 销毁广播工作项回调：按 socket 地址族与协议确定 netlink 组播组，分配 skb 并持锁调用处理器生成销毁通知，用 netlink_broadcast 广播后销毁 socket 与工作项。
 // 名称：sock_diag_broadcast_destroy_work
 // 地址：0xc0639288
 // 组件：Linux

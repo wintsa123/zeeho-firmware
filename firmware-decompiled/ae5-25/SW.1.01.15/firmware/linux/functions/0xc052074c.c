@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_mq_freeze_queue_wait），调用 init_wait_entry、prepare_to_wait_event、finish_wait。
+// 功能：冻结队列后等待所有在途请求排空：在队列的 mq_freeze_wq 等待队列上以 TASK_UNINTERRUPTIBLE 睡眠直到完成计数归零。
 // 名称：blk_mq_freeze_queue_wait
 // 地址：0xc052074c
 // 组件：Linux

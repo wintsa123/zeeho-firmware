@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 length、std::__cxx11::string::string 的调用。
+// 功能：实现 std::operator+(const char*, const std::string&)：按左串长度与右串构造结果 string，预留容量并 append 右串后返回。
 // 名称：operator+
 // 地址：0x33d7d0
 // 组件：libaws-cpp-sdk-core.so

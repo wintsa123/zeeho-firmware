@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：按值注入命令行参数：拷贝传入 vector 到堆并交给指针版 SetInjectableArgvs。
 // 名称：SetInjectableArgvs
 // 地址：0xa49fc
 // 组件：libtesting-resources.so

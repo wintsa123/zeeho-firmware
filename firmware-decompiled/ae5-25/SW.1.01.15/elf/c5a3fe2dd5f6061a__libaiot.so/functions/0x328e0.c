@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、_core_log_append_date 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000327a0、strlen、_core_log_append_date、core_uint642str、memmove，操作全局量 DAT_000536f9、DAT_000536f8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000328e0
 // 地址：0x328e0
 // 组件：libaiot.so

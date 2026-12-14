@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWaitCondition::wakeAll、QEvent::QEvent 的调用。
+// 功能：实现 reportResultsReady：处理相关业务逻辑；调用 QFutureInterfaceBase::reportResultsReady、QWaitCondition::wakeAll、FUN_414dd5ae、FUN_414d7bdc、QEvent::QEvent，操作全局量 DAT_41782b98、LAB_414ddbec，根据条件分支处理，读写参数对象字段。
 // 名称：reportResultsReady
 // 地址：0x414ddb18
 // 组件：libQt5Core.so.5.3.2

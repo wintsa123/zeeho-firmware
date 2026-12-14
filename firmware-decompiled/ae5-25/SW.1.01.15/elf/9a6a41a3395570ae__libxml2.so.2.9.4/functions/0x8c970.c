@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlHashLookup 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0008ab34、xmlStrEqual、xmlHashLookup、xmlHashSize、__xmlGenericError，使用字符串 "Unimplemented block at %s:%d "，并访问全局量 DAT_000d3054，根据条件分支处理。
 // 名称：FUN_0008c970
 // 地址：0x8c970
 // 组件：libxml2.so.2.9.4

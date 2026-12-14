@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_data、nla_len 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000204c8、FUN_000e3500、memset、nla_data、nla_len，使用字符串 "nl80211: Scan results for missing cfg80211 BS…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000e7018
 // 地址：0xe7018
 // 组件：wpa_supplicant

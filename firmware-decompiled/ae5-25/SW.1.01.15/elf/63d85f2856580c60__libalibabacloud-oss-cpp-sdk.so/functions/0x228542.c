@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_extract、_M_v 的调用。
+// 功能：实现 _M_emplace<std::thread::id_const&,std::thread>：处理相关业务逻辑；调用 _M_emplace<std::thread::id const&, std::thread>、_M_allocate_node<std::thread::id_const&,std::thread>、_M_extract、_M_v、__detail::_Select1st::operator，根据条件分支处理。
 // 名称：_M_emplace<std::thread::id_const&,std::thread>
 // 地址：0x228542
 // 组件：libalibabacloud-oss-cpp-sdk.so

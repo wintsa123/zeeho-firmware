@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、Network_getLocalAddrIpv4 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00017c9c、android::Mutex::lock、FUN_00023740、operator_new、FUN_000230b0，使用字符串 "DhcpController"，并访问全局量 LAB_00023f86，根据条件分支处理。
 // 名称：FUN_00023e00
 // 地址：0x23e00
 // 组件：networkmanager

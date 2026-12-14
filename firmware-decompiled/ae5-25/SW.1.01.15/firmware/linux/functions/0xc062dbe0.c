@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_flush、__local_bh_enable_ip 的调用。
+// 功能：在关 BH 保护下清空设备的单播地址列表 dev->uc。
 // 名称：dev_uc_flush
 // 地址：0xc062dbe0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 graphicsItem、isPixmap 的调用。
+// 功能：实现 pixmap：处理相关业务逻辑；调用 QGraphicsEffectSource::pixmap、graphicsItem、isPixmap、QGraphicsPixmapItem::offset、FUN_4187385a，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 DAT_419bc988，根据条件分支处理。
 // 名称：pixmap
 // 地址：0x4198f5e8
 // 组件：libQt5Widgets.so.5.3.2

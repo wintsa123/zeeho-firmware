@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alarm_cancel、hrtimer_cancel 的调用。
+// 功能：关闭 timerfd：若 ctx 已登记到时钟变更监听链表（+0x90 标志）则摘链清除；按 clockid 为 alarm 时钟与否分别 alarm_cancel 或 hrtimer_cancel 取消定时器；最后用 call_rcu_sched 延迟释放 ctx，返回 0
 // 名称：timerfd_release
 // 地址：0xc04bbe24
 // 组件：Linux

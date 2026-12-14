@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 buttonRole：处理相关业务逻辑；调用 QDialogButtonBox::buttonRole，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：buttonRole
 // 地址：0x418d3880
 // 组件：libQt5Widgets.so.5.3.2

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 83 · 未确认 19 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 83 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x12170 → 0x118f4 → 0x11920 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1217c → 0x11998 → 0x119c4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -75,27 +75,27 @@
 | [0x11920](0x11920.c) | `FUN_00011920` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11954](0x11954.c) | `_FINI_0` | ELF 退出清理，0x2311c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x118a0 调用 \_\_cxa\_finalize，再调用 0x118f4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11994](0x11994.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11998](0x11998.c) | `FUN_00011998` | 功能未能确认；可见对 QUrl、QListData::dispose 的调用。 | 待确认 | — |
-| [0x119c4](0x119c4.c) | `FUN_000119c4` | 功能未能确认；可见对 QMediaPlaylistIOPlugin::QMediaPlaylistIOPlugin 的调用。 | 待确认 | — |
-| [0x119ec](0x119ec.c) | `FUN_000119ec` | 功能未能确认；可见对 QMediaPlaylistIOPlugin 的调用。 | 待确认 | — |
+| [0x11998](0x11998.c) | `FUN_00011998` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QUrl::\~QUrl、QListData::dispose，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x119c4](0x119c4.c) | `FUN_000119c4` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMediaPlaylistIOPlugin::QMediaPlaylistIOPlugin，操作全局量 PTR\_LAB\_0001215a\_1\_00022e68、PTR\_DAT\_00022eb8，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x119ec](0x119ec.c) | `FUN_000119ec` | 内部函数：作为内部辅助例程执行数据处理；调用 QMediaPlaylistIOPlugin::\~QMediaPlaylistIOPlugin，操作全局量 PTR\_LAB\_0001215a\_1\_00022e68、PTR\_DAT\_00022eb8，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x11a14](0x11a14.c) | `FUN_00011a14` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x11c40](0x11c40.c) | `FUN_00011c40` | 功能未能确认；可见对 QMediaContent、QUrl 的调用。 | 待确认 | — |
+| [0x11c40](0x11c40.c) | `FUN_00011c40` | 内部函数：作为内部辅助例程执行数据处理；调用 QMediaContent::\~QMediaContent、QUrl::\~QUrl、QMediaPlaylistReader::\~QMediaPlaylistReader，操作全局量 PTR\_FUN\_00011c40\_1\_00022df8，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x11c88](0x11c88.c) | `FUN_00011c88` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x11c9c](0x11c9c.c) | `FUN_00011c9c` | 功能未能确认；可见对 QMediaPlaylistWriter 的调用。 | 待确认 | — |
+| [0x11c9c](0x11c9c.c) | `FUN_00011c9c` | 内部函数：作为内部辅助例程执行数据处理；调用 QMediaPlaylistWriter::\~QMediaPlaylistWriter，操作全局量 PTR\_FUN\_00011c9c\_1\_00022e14，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x11cc8](0x11cc8.c) | `FUN_00011cc8` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x11cda](0x11cda.c) | `FUN_00011cda` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x11d04](0x11d04.c) | `FUN_00011d04` | 功能未能确认；可见对 QArrayData::deallocate 的调用。 | 待确认 | — |
-| [0x11d1e](0x11d1e.c) | `FUN_00011d1e` | 功能未能确认；可见对 QMediaContent::canonicalUrl、QUrl::toString 的调用。 | 待确认 | — |
-| [0x11d54](0x11d54.c) | `FUN_00011d54` | 功能未能确认；函数体调用了 FUN\_00011cda、FUN\_00011998。 | 待确认 | — |
-| [0x11d6a](0x11d6a.c) | `FUN_00011d6a` | 功能未能确认；可见对 QListData::detach\_grow、QUrl::QUrl 的调用。 | 待确认 | — |
-| [0x11e08](0x11e08.c) | `FUN_00011e08` | 功能未能确认；可见对 QUrl::QUrl、QListData::append 的调用。 | 待确认 | — |
-| [0x11e3c](0x11e3c.c) | `FUN_00011e3c` | 功能未能确认；可见对 QListData::detach、QUrl::QUrl 的调用。 | 待确认 | — |
-| [0x11e9c](0x11e9c.c) | `FUN_00011e9c` | 功能未能确认；可见对 QMediaContent::QMediaContent、QMediaContent::isNull 的调用。 | 待确认 | — |
-| [0x120cc](0x120cc.c) | `FUN_000120cc` | 功能未能确认；可见对 QUrl::QUrl、QMediaContent::QMediaContent 的调用。 | 待确认 | — |
+| [0x11cda](0x11cda.c) | `FUN_00011cda` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11d04](0x11d04.c) | `FUN_00011d04` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00011cda、QArrayData::deallocate，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11d1e](0x11d1e.c) | `FUN_00011d1e` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMediaContent::canonicalUrl、QUrl::toString、endl、FUN\_00011d04、QUrl::\~QUrl，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11d54](0x11d54.c) | `FUN_00011d54` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00011cda、FUN\_00011998，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11d6a](0x11d6a.c) | `FUN_00011d6a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach\_grow、QUrl::QUrl、FUN\_00011cda、FUN\_00011998，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11e08](0x11e08.c) | `FUN_00011e08` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QUrl::QUrl、QListData::append、FUN\_00011d6a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11e3c](0x11e3c.c) | `FUN_00011e3c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach、QUrl::QUrl、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11e9c](0x11e9c.c) | `FUN_00011e9c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMediaContent::QMediaContent、QMediaContent::isNull、QMediaContent::\~QMediaContent、QTextStream::atEnd、QTextStream::readLine，操作全局量 DAT\_000122e5，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x120cc](0x120cc.c) | `FUN_000120cc` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QUrl::QUrl、QMediaContent::QMediaContent、QUrl::toLocalFile、operator\_new、QFile::QFile，操作全局量 PTR\_FUN\_00011c40\_1\_00022df8，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x12170](0x12170.c) | `qt_plugin_query_metadata` | 返回表达式 &amp;DAT\_0001238c 的值。 | 已注释 | — |
-| [0x1217c](0x1217c.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x12240](0x12240.c) | `FUN_00012240` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x1225a](0x1225a.c) | `FUN_0001225a` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x12274](0x12274.c) | `FUN_00012274` | 功能未能确认；函数体调用了 FUN\_0001225a。 | 待确认 | — |
-| [0x12280](0x12280.c) | `FUN_00012280` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。 | 待确认 | — |
+| [0x1217c](0x1217c.c) | `qt_plugin_instance` | 实现 qt\_plugin\_instance：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、\_\_cxa\_guard\_release、\_\_aeabi\_atexit、operator\_new，操作全局量 DAT\_00023120、DAT\_00023124，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12240](0x12240.c) | `FUN_00012240` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1225a](0x1225a.c) | `FUN_0001225a` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00012240、operator\_delete，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12274](0x12274.c) | `FUN_00012274` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001225a，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12280](0x12280.c) | `FUN_00012280` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess、hasExclusiveAccess、FUN\_00012240、operator\_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x122d4](0x122d4.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

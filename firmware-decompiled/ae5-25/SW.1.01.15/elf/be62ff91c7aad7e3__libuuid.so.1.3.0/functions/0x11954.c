@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __uuid_generate_random 的调用。
+// 功能：实现 uuid_generate_random：处理相关业务逻辑；调用 __uuid_generate_random。
 // 名称：uuid_generate_random
 // 地址：0x11954
 // 组件：libuuid.so.1.3.0

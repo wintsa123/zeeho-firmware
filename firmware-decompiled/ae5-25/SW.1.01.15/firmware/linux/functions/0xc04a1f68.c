@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、__dentry_path_part_0 的调用。
+// 功能：dentry_path：把 dentry 相对路径写入缓冲（不带 mount 前缀），内部用只读名快照并调用 __dentry_path；缓冲不足时返回错误指针。
 // 名称：dentry_path
 // 地址：0xc04a1f68
 // 组件：Linux

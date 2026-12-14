@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：清理未使用子树：先递归处理所有子时钟，再对 prepare_count 为 0 且未设置 CLK_IGNORE_UNUSED（flags 位 3）的时钟，若 clk_hw_ops->is_prepared 存在且返回已准备，则调用 ops+0xc（unprepare_unused）或退化调用 ops+4（unprepare）关闭该时钟，避免开机遗留未用时钟保持准备态。
 // 名称：clk_unprepare_unused_subtree
 // 地址：0xc054db00
 // 组件：Linux

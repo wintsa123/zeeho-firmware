@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 Aws::S3::S3Client::init、allocator、std::__cxx11::string::string、Aws::Client::AWSClient::SetServiceClientName、std::__cxx11::string::~string，使用字符串 "S3"，并访问全局量 DAT_003248cc，根据条件分支处理。
 // 名称：init
 // 地址：0x229790
 // 组件：libaws-cpp-sdk-s3.so

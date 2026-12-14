@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、config_group_init_type_name 的调用。
+// 功能：创建 configfs 的 Gadget 顶层目录：分配 gadget_info，初始化 gadget 主配置组及 functions、configs、strings、os_desc 等子组并挂入组链表，初始化互斥锁。
 // 名称：gadgets_make
 // 地址：0xc05d18e8
 // 组件：Linux

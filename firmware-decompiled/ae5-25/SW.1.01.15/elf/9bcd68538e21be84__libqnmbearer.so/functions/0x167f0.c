@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、qDBusReplyFill 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_000165a8、QVariant::QVariant、qDBusReplyFill、QVariant::userType、QVariant::constData，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000167f0
 // 地址：0x167f0
 // 组件：libqnmbearer.so

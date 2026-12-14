@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_format_opcode_name、scnprintf 的调用。
+// 功能：把 SCSI CDB 格式化为文本：先写操作码名称，再按 CDB 长度表（0x7f 变长取第 8 字节加 8，其余按 opcode>>5 查表）逐字节输出十六进制。
 // 名称：__scsi_format_command
 // 地址：0xc059f058
 // 组件：Linux

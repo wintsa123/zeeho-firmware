@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 38 · 未确认 6 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 38 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libsspstubimpl.so.5.3.8`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · updatePCRTicks、CarPlayAutoTrace、\~CarPlayAutoTrace。以下功能依据静态注释推断。
+共享库 · processFrame、start、stop。以下功能依据静态注释推断。
 
-- [0x110c8](functions/0x110c8.c) ScreenStreamPlayerStubImpl：更新 PCRTicks。
-- [0x110f0](functions/0x110f0.c) 构造 CarPlayAutoTrace 对象。
-- [0x11140](functions/0x11140.c) 析构 CarPlayAutoTrace 对象。
+- [0x11038](functions/0x11038.c) 实现 processFrame：解析输入并执行相应处理流程；调用 ScreenStreamPlayerStubImpl::processFrame、\_\_android\_log\_print，使用字符串 "ScreenStreamPlayerStubImpl"，根据条件分支处理，返回处理结果。
+- [0x111f8](functions/0x111f8.c) 实现 start：初始化、分配或创建对象并建立所需关联；调用 ScreenStreamPlayerStubImpl::start、FUN\_00011080、CarPlayAutoTrace::CarPlayAutoTrace、std::\_\_cxx11::string::\_M\_dispose、CarPlayAutoTrace::\~CarPlayAutoTrace，使用字符串 "./Platform/ScreenStreamPlayerStubImpl.cpp"，返回处理结果。
+- [0x1125c](functions/0x1125c.c) 实现 stop：清理、释放相关资源或注销对象；调用 ScreenStreamPlayerStubImpl::stop、FUN\_00011080、CarPlayAutoTrace::CarPlayAutoTrace、std::\_\_cxx11::string::\_M\_dispose、CarPlayAutoTrace::\~CarPlayAutoTrace，使用字符串 "./Platform/ScreenStreamPlayerStubImpl.cpp"，并访问全局量 DAT\_000115bd，返回处理结果。
 
 ## 调用线索
 
-[0x10e6c](functions/0x10e6c.c) → [0x10f70](functions/0x10f70.c) · [0x10ff4](functions/0x10ff4.c) → [0x10f94](functions/0x10f94.c) · [0x11170](functions/0x11170.c) → [0x11080](functions/0x11080.c) · [0x111f8](functions/0x111f8.c) → [0x11080](functions/0x11080.c) · [0x1125c](functions/0x1125c.c) → [0x11080](functions/0x11080.c)
+[0x111f8](functions/0x111f8.c) → [0x11080](functions/0x11080.c) · [0x1125c](functions/0x1125c.c) → [0x11080](functions/0x11080.c) · [0x10e6c](functions/0x10e6c.c) → [0x10f70](functions/0x10f70.c) · [0x10ff4](functions/0x10ff4.c) → [0x10f94](functions/0x10f94.c) · [0x11170](functions/0x11170.c) → [0x11080](functions/0x11080.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

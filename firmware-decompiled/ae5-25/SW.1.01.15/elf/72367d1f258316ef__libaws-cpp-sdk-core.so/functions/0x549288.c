@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_fatal_assert 的调用。
+// 功能：新建 DER 解码器：复制输入缓冲并解析全部 TLV 到列表；入参 param_1、param_2、param_3，主要调用 aws_mem_calloc、FUN_00547f7c、s_decoder_parse、FUN_0054819a，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_der_decoder_new
 // 地址：0x549288
 // 组件：libaws-cpp-sdk-core.so

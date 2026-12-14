@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audioPrint、AUDIF_Clean_Audio_Buf 的调用。
+// 功能：实现 unInit：清理、释放相关资源或注销对象；调用 SpSnd::unInit、audioPrint、AUDIF_Clean_Audio_Buf、AUDIF_Free_Bsbuf_Virt，使用字符串 "<1>[%s %s %s %d] INF:"，根据条件分支处理，读写参数对象字段。
 // 名称：unInit
 // 地址：0x26c84
 // 组件：libadriver.so.2.14.4

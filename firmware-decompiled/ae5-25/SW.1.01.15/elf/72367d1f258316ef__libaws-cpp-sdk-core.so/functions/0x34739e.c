@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、std::__cxx11::string::c_str 的调用。
+// 功能：DocumentView::GetArray(const string&) const：断言 m_json 非空，按键取子项并断言为 cJSON 数组，按数组长度构造 Array<DocumentView> 并逐项填视图。
 // 名称：GetArray
 // 地址：0x34739e
 // 组件：libaws-cpp-sdk-core.so

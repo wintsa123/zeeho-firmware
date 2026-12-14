@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_ep_alloc_request、kmem_cache_alloc 的调用。
+// 功能：为 OS 描述符响应准备 ep0 请求：分配 usb_request 和数据缓冲，挂接完成回调与所属 dev，失败时释放请求并返回 -ENOMEM。
 // 名称：composite_os_desc_req_prepare
 // 地址：0xc05d0990
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：计算IPv6 TCP ehash哈希：用本地/远端地址端口与随机密钥做jhash混合。
 // 名称：inet6_ehashfn
 // 地址：0xc06bfa04
 // 组件：Linux

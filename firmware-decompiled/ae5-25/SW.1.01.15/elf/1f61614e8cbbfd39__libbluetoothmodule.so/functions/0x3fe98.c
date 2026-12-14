@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：设置 AVRCP 绝对音量。
 // 名称：BTAudioIMPL_SetAbsoluteVolume
 // 地址：0x3fe98
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netif_schedule 的调用。
+// 功能：调度指定发送队列的 qdisc：检查队列是否已停止或已被调度，未调度时调用 __netif_schedule 将其挂入发送软中断。
 // 名称：netif_schedule_queue
 // 地址：0xc0627024
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。
+// 功能：QWeakPointer<QObject>::assign：安装新的 QObject 弱引用，递增控制块计数并释放旧控制块。
 // 名称：assign<QObject>
 // 地址：0x20f9e
 // 组件：libnipcmodule.so

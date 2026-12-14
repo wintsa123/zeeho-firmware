@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__underflow 的调用。
+// 功能：实现 getdelim：处理相关业务逻辑；调用 coprocessor_movefromRt、malloc、__underflow、memchr、realloc，操作全局量 LAB_41db8cc8、LAB_41db8e74，根据条件分支处理，包含循环遍历。
 // 名称：getdelim
 // 地址：0x41db8ca4
 // 组件：libc-2.30.so

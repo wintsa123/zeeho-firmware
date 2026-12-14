@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::indexOf、QString::mid 的调用。
+// 功能：实现 elidedText：处理相关业务逻辑；调用 QFontMetrics::elidedText、FUN_41ad6a76、QString::indexOf、QString::mid、size，操作全局量 LAB_41b135e4，根据条件分支处理，包含循环遍历。
 // 名称：elidedText
 // 地址：0x41b13550
 // 组件：libQt5Gui.so.5.3.2

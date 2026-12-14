@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Show_Bits、MPEG2_Flush_Buffer 的调用。
+// 功能：实现 MPEG2_Get_macroblock_address_increment：查询、读取或获取所需数据；调用 MPEG2_Show_Bits、puts、MPEG2_Flush_Buffer，使用字符串 "Invalid macroblock_address_increment code"，并访问全局量 DAT_000167d1，根据条件分支处理。
 // 名称：MPEG2_Get_macroblock_address_increment
 // 地址：0x13c84
 // 组件：libidirectfbimageprovider_mpeg2.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的添加路径（rtc_proc_add_device），调用 is_rtc_hctosys、proc_create_data。
+// 功能：为系统时钟设备创建 /proc/driver/rtc：仅当该 rtc_device 是 hctosys 使用的 rtc0 时，调用 proc_create_data 创建 driver/rtc 节点。
 // 名称：rtc_proc_add_device
 // 地址：0xc05eb13c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：低电关机场景下切换蓝牙服务：标志为 1 重新初始化，为 0 且未停服时置位并停止蓝牙。
 // 名称：downchargerShutdownBluetooth
 // 地址：0x39388
 // 组件：libbluetoothmodule.so

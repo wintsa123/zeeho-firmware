@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的创建路径（irq_create_direct_mapping），调用 __irq_alloc_descs、irq_domain_associate、irq_free_descs。
+// 功能：为直接映射 domain 分配 virq 并建立 hwirq→virq 的 radix 映射，失败时释放描述符
 // 名称：irq_create_direct_mapping
 // 地址：0xc0441c00
 // 组件：Linux

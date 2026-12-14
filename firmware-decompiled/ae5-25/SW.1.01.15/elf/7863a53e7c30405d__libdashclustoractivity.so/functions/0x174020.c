@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SetMessageBox ALL_OpenACCmode 中可见启动定时器。
+// 功能：一键打开全部 ACC 模式槽：备份 setItem2/setItem3 后把第一项置位，并将 PROread_FCWvaildSta 读到的 FCW 状态写到配置字节、次字节置 1，saveSetting 后写回两个 IPC 项并启动定时器。
 // 名称：ALL_OpenACCmode
 // 地址：0x174020
 // 组件：libdashclustoractivity.so

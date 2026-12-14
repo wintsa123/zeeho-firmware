@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：根据接口 alternate setting 取 NCM 端点选择：当前 alternatesetting 匹配时返回 0（默认设置），否则返回控制端点结构中的对应字段。
 // 名称：ncm_get_alt
 // 地址：0xc05da194
 // 组件：Linux

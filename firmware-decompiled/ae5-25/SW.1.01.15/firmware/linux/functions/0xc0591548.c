@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、loop_set_status 的调用。
+// 功能：从用户空间拷贝 64 位 loop_config 并调用 loop_set_status 生效。
 // 名称：loop_set_status64
 // 地址：0xc0591548
 // 组件：Linux

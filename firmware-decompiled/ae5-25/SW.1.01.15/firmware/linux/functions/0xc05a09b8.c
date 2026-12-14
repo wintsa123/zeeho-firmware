@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_disk_get、scsi_block_when_processing_errors 的调用。
+// 功能：sd 介质变更检测：取得磁盘与设备引用，在设备未忙时发送 TEST UNIT READY；结果表示介质不存在则更新磁盘状态，最后释放引用并返回需要重验证的标志。
 // 名称：sd_check_events
 // 地址：0xc05a09b8
 // 组件：Linux

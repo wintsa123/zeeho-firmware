@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_verify_retransmit_hint 的调用。
+// 功能：无条件把指定 skb 标记为丢失并校验重传提示与丢失计数。
 // 名称：tcp_skb_mark_lost_uncond_verify
 // 地址：0xc0662a50
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 DVD_Get_CurrentTitleElapsedTime：查询、读取或获取所需数据；调用 BpDiscPlayer::DVD_Get_CurrentTitleElapsedTime、android::Parcel::Parcel、__android_log_print、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "DiscPlayerServer"，根据条件…
 // 名称：DVD_Get_CurrentTitleElapsedTime
 // 地址：0x2f518
 // 组件：libdiscplayer_service.so

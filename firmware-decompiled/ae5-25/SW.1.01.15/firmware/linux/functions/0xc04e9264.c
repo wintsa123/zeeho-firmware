@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、printk 的调用。
+// 功能：overlayfs fill_super：分配并解析挂载选项（lowerdir 逗号分隔列表、upperdir、workdir、default_permissions），校验 upper/work 配对与层数限制，建立层栈和工作目录、初始化根 inode 与超级块参数。
 // 名称：ovl_fill_super
 // 地址：0xc04e9264
 // 组件：Linux

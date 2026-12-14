@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_get_cck_rssi、phydm_pw_2_percent 的调用。
+// 功能：实现 phydm_get_phy_sts_type0：查询、读取或获取所需数据；调用 phydm_get_cck_rssi、phydm_pw_2_percent、phydm_set_per_path_phy_info，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_get_phy_sts_type0
 // 地址：0xd1a40
 // 组件：8821cs.ko

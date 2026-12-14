@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示端口连接类型字符串（unknown 或按 connect_type 查表值）。
 // 名称：connect_type_show
 // 地址：0xc05cb3c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<WifiStaInfo>::detach：引用计数大于 1 时 detach 并用 node_copy 复制节点区间。
 // 名称：detach
 // 地址：0x155b72
 // 组件：libdashclustoractivity.so

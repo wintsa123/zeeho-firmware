@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 proc_set_phydm_cmd：设置、写入或发送数据；调用 memset、CARRY4、arm_copy_from_user、dbg_rtw_zmalloc、_rtw_memset，使用字符串 "proc_set_phydm_cmd"，并访问全局量 DAT_001c754c，根据条件分支处理。
 // 名称：proc_set_phydm_cmd
 // 地址：0x8b4b4
 // 组件：8821cs.ko

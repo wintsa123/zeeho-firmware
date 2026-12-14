@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_prot_inuse_get、seq_printf 的调用。
+// 功能：输出/proc/net/sockstat6：打印TCP6、UDP6、UDPLITE6、RAW6的inuse数量与FRAG6内存统计。
 // 名称：sockstat6_seq_show
 // 地址：0xc06bc54c
 // 组件：Linux

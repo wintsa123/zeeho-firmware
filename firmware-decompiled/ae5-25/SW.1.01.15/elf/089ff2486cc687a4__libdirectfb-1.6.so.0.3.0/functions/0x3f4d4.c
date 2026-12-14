@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::CorePaletteDispatch__Dispatch 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DirectFB::CorePaletteDispatch__Dispatch。
 // 名称：FUN_0003f4d4
 // 地址：0x3f4d4
 // 组件：libdirectfb-1.6.so.0.3.0

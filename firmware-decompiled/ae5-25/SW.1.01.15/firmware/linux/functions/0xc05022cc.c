@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 keyring_search_aux 的调用。
+// 功能：在调用进程自身的 keyring 中搜索：依次对线程 keyring、进程 keyring、会话 keyring 或用户 keyring 调用 keyring_search_aux，合并未命中错误码（优先 EAGAIN/ENOKEY 等）返回命中的 key 引用。
 // 名称：search_my_process_keyrings
 // 地址：0xc05022cc
 // 组件：Linux

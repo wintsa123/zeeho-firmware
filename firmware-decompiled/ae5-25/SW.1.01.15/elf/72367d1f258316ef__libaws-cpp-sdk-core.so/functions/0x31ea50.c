@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、shared_ptr 的调用。
+// 功能：确保全局 HttpClientFactory 存在（默认 DefaultHttpClientFactory），然后调用其 InitStaticState
 // 名称：InitHttp
 // 地址：0x31ea50
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 returnNumberOfScoConnection、returnReserveScoIndexToThisAddress 的调用。
+// 功能：实现 CsrBtCmDmSyncConnectIndHandler：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、CsrPmemFree、CsrBtCmDmProvider、dm_sync_connect_rsp、__stack_chk_fail，操作全局量 LAB_001a2ae4，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmSyncConnectIndHandler
 // 地址：0x1a2a34
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node 的调用。
+// 功能：分配节点内存并在其中构造给定的 pair<int_const,std::string> 节点
 // 名称：_M_create_node<std::pair<int_const,std::__cxx11::string>const&>
 // 地址：0x33a31c
 // 组件：libaws-cpp-sdk-core.so

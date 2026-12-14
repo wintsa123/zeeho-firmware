@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_release 的调用。
+// 功能：释放 S3 平台信息加载器的引用计数，空指针安全返回。
 // 名称：aws_s3_platform_info_loader_release
 // 地址：0x406924
 // 组件：libaws-cpp-sdk-core.so

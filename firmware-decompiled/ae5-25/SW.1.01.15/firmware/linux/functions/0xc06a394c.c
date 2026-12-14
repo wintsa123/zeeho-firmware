@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip6_dst_alloc、__alloc_percpu_gfp 的调用。
+// 功能：分配 IPv6 目的项并初始化每 CPU 的 rt6_info 指标块，失败时销毁已分配对象并返回空。
 // 名称：ip6_dst_alloc
 // 地址：0xc06a394c
 // 组件：Linux

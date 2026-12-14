@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、system 的调用。
+// 功能：实现 DICbkHander：处理相关业务逻辑；调用 spdiscplayer::DiscPlayer::DICbkHander、__android_log_print、system、DataDiscMount、DataDiscUmount，使用字符串 "DiscPlayerServer"，并访问全局量 LAB_00037f98，按多分支选择处理路径。
 // 名称：DICbkHander
 // 地址：0x37f38
 // 组件：libdiscplayer_service.so

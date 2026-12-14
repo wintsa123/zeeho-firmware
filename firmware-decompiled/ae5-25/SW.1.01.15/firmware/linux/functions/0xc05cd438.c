@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的停止路径（usb_stor_stop_transport），调用 usb_unlink_urb、usb_sg_cancel。
+// 功能：中止当前 usb-storage 传输：关中断清标志，若控制/bulk URB 在飞则 usb_unlink_urb，若 SG 在飞则 usb_sg_cancel。
 // 名称：usb_stor_stop_transport
 // 地址：0xc05cd438
 // 组件：Linux

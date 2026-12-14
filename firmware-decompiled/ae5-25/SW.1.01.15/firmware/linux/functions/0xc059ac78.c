@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_run_host_queues 的调用。
+// 功能：解除 host 请求阻塞：清标志并运行 host 上所有队列。
 // 名称：scsi_unblock_requests
 // 地址：0xc059ac78
 // 组件：Linux

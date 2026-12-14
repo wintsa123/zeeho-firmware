@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 horizontalSpacing、verticalSpacing 的调用。
+// 功能：实现 expandingDirections：处理相关业务逻辑；调用 QGridLayout::expandingDirections、horizontalSpacing、verticalSpacing、FUN_4187b1a6，操作全局量 LAB_4187b858，根据条件分支处理，包含循环遍历。
 // 名称：expandingDirections
 // 地址：0x4187b87e
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tcp_oow_rate_limited 的调用。
+// 功能：乱序报文限速判断入口：在 socket 上检查并更新限速状态，决定是否限流。
 // 名称：tcp_oow_rate_limited
 // 地址：0xc0664610
 // 组件：Linux

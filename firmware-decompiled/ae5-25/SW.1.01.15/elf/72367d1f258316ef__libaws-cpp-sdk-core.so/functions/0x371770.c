@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CachedSsoToken::CachedSsoToken、Config::GetCachedConfigProfile 的调用。
+// 功能：SSOBearerTokenProvider 的 LoadAccessTokenFile 实现：读取 SSO 访问令牌缓存文件，解析 accessToken、expiresAt 及关联配置，供 SSO 凭据/令牌提供器使用。
 // 名称：LoadAccessTokenFile
 // 地址：0x371770
 // 组件：libaws-cpp-sdk-core.so

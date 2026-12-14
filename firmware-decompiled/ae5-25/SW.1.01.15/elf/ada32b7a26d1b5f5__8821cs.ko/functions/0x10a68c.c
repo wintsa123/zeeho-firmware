@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 ex_halbtc8821c1ant_coex_dm_reset：清理、释放相关资源或注销对象；调用 printk、FUN_001040ea，使用字符串 "[BTCoex], *****************Coex DM Reset*****…"，根据条件分支处理，包含循环遍历。
 // 名称：ex_halbtc8821c1ant_coex_dm_reset
 // 地址：0x10a68c
 // 组件：8821cs.ko

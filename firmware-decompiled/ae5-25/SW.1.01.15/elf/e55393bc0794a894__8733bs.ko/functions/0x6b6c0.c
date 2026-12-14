@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sdio_alloc_irq 的调用。
+// 功能：实现 sd_intf_start：初始化、分配或创建对象并建立所需关联；调用 printk、sdio_alloc_irq、rtw_hal_enable_interrupt，使用字符串 "%s%sRTW: ERROR %s: padapter is NULL! "，根据条件分支处理，读写参数对象字段。
 // 名称：sd_intf_start
 // 地址：0x6b6c0
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_2 != 0。
+// 功能：从 cJSON 容器中摘除指定节点：修正前后节点的 next/prev 指针及容器头尾指针，清空被摘节点的链接
 // 名称：cJSON_DetachItemViaPointer
 // 地址：0x575fc0
 // 组件：libaws-cpp-sdk-core.so

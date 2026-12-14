@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __raw_v6_lookup_constprop_0、skb_copy_bits 的调用。
+// 功能：本机投递 RAWv6 报文：查找匹配 socket 并复制报文交给 rawv6_rcv，未命中时丢弃。
 // 名称：raw6_local_deliver
 // 地址：0xc06afbe0
 // 组件：Linux

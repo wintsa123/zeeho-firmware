@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EVP_MD_CTX_new 的调用。
+// 功能：实现 PKCS7_dataFinal：处理相关业务逻辑；调用 ERR_put_error、EVP_MD_CTX_new、OBJ_obj2nid、ASN1_OCTET_STRING_free、ASN1_OCTET_STRING_new，使用字符串 "crypto/pkcs7/pk7_doit.c"，并访问全局量 LAB_0012d5e2，按多分支选择处理路径。
 // 名称：PKCS7_dataFinal
 // 地址：0x12d528
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0xef。
+// 功能：实现 lzo1x_1_12_compress：转换、编码或序列化数据；调用 memset、FUN_0001b698，操作全局量 LAB_0001b9a8、LAB_0001ba76，根据条件分支处理，包含循环遍历。
 // 名称：lzo1x_1_12_compress
 // 地址：0x1b910
 // 组件：liblzo2.so

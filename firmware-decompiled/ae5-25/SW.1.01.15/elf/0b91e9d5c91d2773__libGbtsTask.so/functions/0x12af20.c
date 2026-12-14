@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __stack_chk_fail、__android_log_print，使用字符串 "hf err connection:%d"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：FUN_0012af20
 // 地址：0x12af20
 // 组件：libGbtsTask.so

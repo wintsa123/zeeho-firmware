@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_is_negative、BIO_indent 的调用。
+// 功能：实现 ASN1_bn_print：输出日志或调试信息；调用 BN_is_negative、BIO_indent、BN_is_zero、BIO_printf、BN_num_bits，使用字符串 "%s 0 "，根据条件分支处理，返回处理结果。
 // 名称：ASN1_bn_print
 // 地址：0x71a70
 // 组件：libcrypto.so.1.1

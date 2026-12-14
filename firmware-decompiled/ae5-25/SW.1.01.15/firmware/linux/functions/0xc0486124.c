@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：检查 [start,end) 内是否存在保留内存：遍历 memblock.reserved 的 region，若与区间相交返回 true，否则 false；用于风险区域判断。
 // 名称：memblock_reserved_memory_within
 // 地址：0xc0486124
 // 组件：Linux

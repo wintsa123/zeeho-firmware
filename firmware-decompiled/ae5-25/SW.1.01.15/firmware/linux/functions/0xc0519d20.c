@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的停止路径（blk_stop_queue），调用 cancel_delayed_work。
+// 功能：停止请求队列：取消队列延迟工作，置位 QUEUE_FLAG_STOPPED，阻止后续派发直到驱动调用启动接口。
 // 名称：blk_stop_queue
 // 地址：0xc0519d20
 // 组件：Linux

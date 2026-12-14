@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __deque_buf_size、deallocate 的调用。
+// 功能：实现 _M_deallocate_node：处理相关业务逻辑；调用 __deque_buf_size、deallocate。
 // 名称：_M_deallocate_node
 // 地址：0x233a10
 // 组件：libalibabacloud-oss-cpp-sdk.so

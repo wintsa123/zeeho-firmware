@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CFmoto_Ride::Get_CFmoto_Ride、QMessageLogger::debug 的调用。
+// 功能：BaseWidget::button_click_re：返回键处理；CFmoto_Ride 对象可见时调用 Get_CFmoto_Ride(对象,0)；否则在详情对话框故障页先隐藏详情/故障点击弹窗；焦点标志 this[0x25a]==0 时按 vtable+0xd8 结果执行 slots_button_clicked_back，否则经 vtable+0x504 收起并清 this[0x25a]。
 // 名称：button_click_re
 // 地址：0x10ce98
 // 组件：libdashclustoractivity.so

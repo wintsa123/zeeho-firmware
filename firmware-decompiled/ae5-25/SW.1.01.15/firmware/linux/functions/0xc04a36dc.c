@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_lru_list_del、dispose_list 的调用。
+// 功能：使超级块的 inode 失效（卸载/只读重挂时）：遍历 sb->s_inodes，把 i_count 为 0 的 inode 收集到 dispose 链表批量 evict；遇到仍有引用的 inode 则保留并最终返回非零表示 busy。
 // 名称：invalidate_inodes
 // 地址：0xc04a36dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_chk_wl_func、printk 的调用。
+// 功能：实现 rtw_process_wfd_ie：解析输入并执行相应处理流程；调用 hal_chk_wl_func、printk、rtw_get_wfd_attr_content，使用字符串 "%s%sRTW: [%s] Found WFD IE "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_process_wfd_ie
 // 地址：0x3ee62
 // 组件：8821cs.ko

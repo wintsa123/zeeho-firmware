@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 DSO_ctrl：处理相关业务逻辑；调用 ERR_put_error，使用字符串 "crypto/dso/dso_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：DSO_ctrl
 // 地址：0xb1080
 // 组件：libcrypto.so.1.1

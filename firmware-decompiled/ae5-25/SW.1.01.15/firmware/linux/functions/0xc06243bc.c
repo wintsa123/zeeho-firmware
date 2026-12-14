@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：注册设备接收处理函数：检查 rtnl 锁，若 rx_handler 已被占用则返回 -EBUSY，否则把 rx_handler 与 rx_handler_data 写入 net_device 并返回 0。
 // 名称：netdev_rx_handler_register
 // 地址：0xc06243bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：通过密钥对 vtable 的 sign_message 对消息摘要签名；入参 param_1、param_2、param_3，并更新 p1+0x4c 指针对应字段，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_ecc_key_pair_sign_message
 // 地址：0x5453e8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b9a560、FUN_41ad8038。
+// 功能：实现 toPolygon：处理相关业务逻辑；调用 QPolygonF::toPolygon、FUN_41b9a560、FUN_41ad8038、FUN_41b9a58c，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：toPolygon
 // 地址：0x41b99e28
 // 组件：libQt5Gui.so.5.3.2

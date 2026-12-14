@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：功率百分比相对值显示：0xff 归零，否则以100为基准限幅到 [-100,100]，按正负选择 UI 槽 +0x1a8/+0x1ac。
 // 名称：slots_power_100
 // 地址：0x6ec4c
 // 组件：libcfeasyconnect.so

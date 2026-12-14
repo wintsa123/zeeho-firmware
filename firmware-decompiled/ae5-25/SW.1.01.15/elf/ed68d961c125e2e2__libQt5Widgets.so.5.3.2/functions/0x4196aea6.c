@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsSceneWheelEvent::screenPos、QGraphicsSceneWheelEvent::scenePos 的调用。
+// 功能：实现 wheelEvent：处理相关业务逻辑；调用 QGraphicsScene::wheelEvent、QGraphicsSceneWheelEvent::screenPos、QGraphicsSceneWheelEvent::scenePos、QGraphicsSceneEvent::widget、FUN_419670b0，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：wheelEvent
 // 地址：0x4196aea6
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Features 的调用。
+// 功能：实现 all：处理相关业务逻辑；调用 Json::Features::all、Features，返回处理结果。
 // 名称：all
 // 地址：0x1723dc
 // 组件：libECSDK.so

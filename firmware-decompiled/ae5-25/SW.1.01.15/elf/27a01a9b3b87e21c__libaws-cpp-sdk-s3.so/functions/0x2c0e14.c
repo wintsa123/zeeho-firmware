@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetResponseCode、GetRemoteHostIpAddress_abi_cxx11_ 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 Aws::Client::TEMPNAMEPLACEHOLDERVALUE、GetResponseCode、GetRemoteHostIpAddress_abi_cxx11_、GetRequestId_abi_cxx11_、GetExceptionName_abi_cxx11_，使用字符串 "HTTP response code:"，包含循环遍历，返回处理结果。
 // 名称：operator<<
 // 地址：0x2c0e14
 // 组件：libaws-cpp-sdk-s3.so

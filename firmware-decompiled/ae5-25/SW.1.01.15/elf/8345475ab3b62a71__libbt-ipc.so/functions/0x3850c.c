@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、process_data 的调用。
+// 功能：启动 BLE 广播：先清空广播名称/厂商数据全局区并用 process_data 解析传入数据，名称非空时发送 AT+LENAME=<名称>，随后将原始数据 hex 化发送 AT+ADVSTR=<hex>。
 // 名称：BleStartAdv
 // 地址：0x3850c
 // 组件：libbt-ipc.so

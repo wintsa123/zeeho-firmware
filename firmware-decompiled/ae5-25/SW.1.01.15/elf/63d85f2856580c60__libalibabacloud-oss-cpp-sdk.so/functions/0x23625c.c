@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
+// 功能：实现 _M_allocate_and_copy<__gnu_cxx::__normal_iterator<std::__cxx11::sub_match<__gnu_cxx::__normal_ite…：初始化、分配或创建对象并建立所需关联；调用 __gnu_cxx::__normal_iterator<char const*, std::__cxx11::string > > > > > >、__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::str…
 // 名称：_M_allocate_and_copy<__gnu_cxx::__normal_iterator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>const*,std::vector<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>,std::allocator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>>>>
 // 地址：0x23625c
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkMap、CsrMblkUnmap 的调用。
+// 功能：实现 SIGH_SignalMtuExceeded：执行同步、等待或加解锁操作；调用 CsrMblkMap、CsrMblkUnmap、FUN_00274ae8、__stack_chk_fail，根据条件分支处理。
 // 名称：SIGH_SignalMtuExceeded
 // 地址：0x274dfc
 // 组件：libGbtsTask.so

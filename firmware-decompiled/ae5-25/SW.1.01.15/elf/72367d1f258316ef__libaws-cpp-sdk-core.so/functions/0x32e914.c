@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、std::__cxx11::stringstream::stringstream 的调用。
+// 功能：先通过 IMDSv2 获取令牌，再请求安全凭据接口并解析返回的角色临时凭据
 // 名称：GetDefaultCredentialsSecurely[abi:cxx11]
 // 地址：0x32e914
 // 组件：libaws-cpp-sdk-core.so

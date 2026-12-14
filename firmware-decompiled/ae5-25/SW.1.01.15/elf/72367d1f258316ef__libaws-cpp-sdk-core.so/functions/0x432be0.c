@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h1_encoder_message_init_from_response、aws_logger_get 的调用。
+// 功能：发送 H1 响应：按流是否为 HEAD/无体状态调用 aws_h1_encoder_message_init_from_response 校验并构造响应，加锁检查流状态和是否已创建响应，保存编码消息并置响应标志后调度跨线程写任务；重复响应/状态非法时对应错误 0x820 等消息
 // 名称：aws_h1_stream_send_response
 // 地址：0x432be0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：_Rb_tree<int,string>::lower_bound：树为空返回 end，否则调用 _M_lower_bound 并包装为迭代器。
 // 名称：lower_bound
 // 地址：0x3495d0
 // 组件：libaws-cpp-sdk-core.so

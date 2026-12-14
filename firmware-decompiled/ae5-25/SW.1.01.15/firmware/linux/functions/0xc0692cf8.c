@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 verify_newpolicy_info、validate_tmpl_part_0 的调用。
+// 功能：把用户态策略编译进内核：verify_newpolicy_info、校验模板、分配 xfrm_policy 并复制模板。
 // 名称：xfrm_compile_policy
 // 地址：0xc0692cf8
 // 组件：Linux

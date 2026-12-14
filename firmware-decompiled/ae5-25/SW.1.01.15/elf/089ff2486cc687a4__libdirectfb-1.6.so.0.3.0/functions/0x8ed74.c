@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_messages_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct_calloc、direct_messages_error、direct_messages_once、dfb_palette_equal、dfb_pixelformat_name，使用字符串 "DirectFB/Genefx: Couldn\'t allocate state str…"，并访问全局量 LAB_0008f062，按多分支选择处理路径。
 // 名称：FUN_0008ed74
 // 地址：0x8ed74
 // 组件：libdirectfb-1.6.so.0.3.0

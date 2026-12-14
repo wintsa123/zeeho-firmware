@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_length_error、_M_reallocate_map 的调用。
+// 功能：实现 _M_new_elements_at_back：初始化、分配或创建对象并建立所需关联；调用 __throw_length_error、_M_reallocate_map、operator_new，使用字符串 "deque::_M_new_elements_at_back"，根据条件分支处理，包含循环遍历。
 // 名称：_M_new_elements_at_back
 // 地址：0x178b44
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_shash_update、crypto_shash_final 的调用。
+// 功能：DRBG hash 计算：按需初始化内层 shash 上下文，遍历请求的数据段链表逐段 crypto_shash_update，最后 crypto_shash_final 输出摘要。
 // 名称：drbg_kcapi_hash
 // 地址：0xc0510f78
 // 组件：Linux

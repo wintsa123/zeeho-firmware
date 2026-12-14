@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable_wrt_inode_uidgid 的调用。
+// 功能：粘滞位（S_ISVTX）检查：当父目录带粘滞位且不是目录删除场景时，仅允许父目录属主或目标正牌属主删除；否则检查 CAP_FOWNER 能力。
 // 名称：__check_sticky
 // 地址：0xc04997d4
 // 组件：Linux

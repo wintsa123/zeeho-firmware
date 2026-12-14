@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wb_domain_init、software_udf 的调用。
+// 功能：初始化回写域并注册 CPU 热插拔回调：调用 wb_domain_init 建立全局 writeback 域（失败触发异常），再登记 mm/writeback:online 与 mm/writeback:dead 两个状态用于管理每 CPU 回写。
 // 名称：page_writeback_init
 // 地址：0xc07e5414
 // 组件：Linux

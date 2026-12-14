@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 equal 的调用。
+// 功能：实现 do_get：查询、读取或获取所需数据；调用 _M_extract_int<long>、equal、operator，操作全局量 LAB_002784f6、LAB_0027852a，根据条件分支处理，包含循环遍历。
 // 名称：do_get
 // 地址：0x27849c
 // 组件：libECSDK.so

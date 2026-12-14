@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、_PrintString_constprop_0 的调用。
+// 功能：带层级缩进的调试打印包装：处理以 --/++ 开头的格式串临时增减缩进级别。
 // 名称：_Print
 // 地址：0xc0575b78
 // 组件：Linux

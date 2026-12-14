@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、CARRY4 的调用。
+// 功能：IPv4 转发收尾：如报文带源路由选项则补齐转发选项，随后调用 dst_output 发送。
 // 名称：ip_forward_finish
 // 地址：0xc0654124
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_create、vfs_mkdir 的调用。
+// 功能：在底层创建实际对象：dentry 已有 inode 返回 -ESTALE；普通新建按模式分派 vfs_create/mkdir/symlink/mknod，硬链接模式调 vfs_link；成功后若无 inode 则告警返回 -ENOENT。
 // 名称：ovl_create_real
 // 地址：0xc04ea8a4
 // 组件：Linux

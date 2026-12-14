@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hpack_get_coder、aws_huffman_encoder_init 的调用。
+// 功能：初始化 HPACK 编码器：清零 0x50 字节结构，保存日志对象与分配器，初始化 Huffman 编码器和 HPACK 上下文，动态表大小记录字段初始化为 -1
 // 名称：aws_hpack_encoder_init
 // 地址：0x444a16
 // 组件：libaws-cpp-sdk-core.so

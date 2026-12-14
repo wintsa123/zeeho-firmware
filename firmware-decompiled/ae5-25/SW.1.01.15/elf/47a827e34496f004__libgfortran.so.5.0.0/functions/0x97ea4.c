@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 *param_1 与掩码 0x4000 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00023b80、get_unit、FUN_00097dbc、FUN_00097790、FUN_0009793c，使用字符串 "get_unit(): Bad internal unit KIND"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00097ea4
 // 地址：0x97ea4
 // 组件：libgfortran.so.5.0.0

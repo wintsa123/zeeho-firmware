@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存的操作。
+// 功能：实现 CsrBtHidhGetReportReqHandler：查询、读取或获取所需数据；调用 CsrPmemAlloc、__stack_chk_fail、FUN_00148e78，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHidhGetReportReqHandler
 // 地址：0x1491a8
 // 组件：libGbtsTask.so

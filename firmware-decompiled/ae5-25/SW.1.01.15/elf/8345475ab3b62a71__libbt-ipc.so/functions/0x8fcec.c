@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 8。
+// 功能：对复数 FFT 数组执行位反转置换：小阶查表交换，大阶用位逆序算法交换。
 // 名称：WebRtcSpl_ComplexBitReverse
 // 地址：0x8fcec
 // 组件：libbt-ipc.so

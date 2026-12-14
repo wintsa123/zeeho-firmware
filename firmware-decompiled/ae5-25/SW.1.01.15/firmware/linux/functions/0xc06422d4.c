@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_2 偏移 0x4c 处的操作。
+// 功能：bfifo 字节限长入队：若新包长度加当前 backlog 字节超过 limit，则把 skb 挂到 to_free 释放链、递增丢弃计数并返回 NET_XMIT_DROP(1)；否则追加到队列尾部，更新 qlen 和 backlog 字节并返回 0。
 // 名称：bfifo_enqueue
 // 地址：0xc06422d4
 // 组件：Linux

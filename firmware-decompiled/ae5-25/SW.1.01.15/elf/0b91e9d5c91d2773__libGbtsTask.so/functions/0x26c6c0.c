@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 piVar2 偏移 1 处的操作。
+// 功能：实现 sm_aes_pairing_freed：处理相关业务逻辑；调用 __stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：sm_aes_pairing_freed
 // 地址：0x26c6c0
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_mem_ctrl、sk_new_null 的调用。
+// 功能：实现 OBJ_NAME_new_index：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_mem_ctrl、sk_new_null、sk_num、CRYPTO_malloc、ERR_put_error，使用字符串 "o_names.c"，并访问全局量 DAT_00372c54，根据条件分支处理。
 // 名称：OBJ_NAME_new_index
 // 地址：0x1f3b8c
 // 组件：libECSDK.so

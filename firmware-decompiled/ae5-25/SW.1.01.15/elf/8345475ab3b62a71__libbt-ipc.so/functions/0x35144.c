@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、hfp_sink_get_aud_state 的调用。
+// 功能：查询 SCO 音频是否已开启并输出布尔值。
 // 名称：BTSrv_isScoAudioOn
 // 地址：0x35144
 // 组件：libbt-ipc.so

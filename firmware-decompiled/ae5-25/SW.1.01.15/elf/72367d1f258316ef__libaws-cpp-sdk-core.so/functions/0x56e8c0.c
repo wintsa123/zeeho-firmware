@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_string_new_from_string 的调用。
+// 功能：按需克隆 aws_string：断言分配器非空并校验字符串有效；若字符串存储首字段为空（静态/共享字符串）直接返回原指针复用，否则用 aws_string_new_from_string 在给定分配器上创建副本返回。
 // 名称：aws_string_clone_or_reuse
 // 地址：0x56e8c0
 // 组件：libaws-cpp-sdk-core.so

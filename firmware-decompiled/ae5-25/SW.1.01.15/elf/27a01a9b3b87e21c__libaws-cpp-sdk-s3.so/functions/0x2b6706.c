@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 GetEventPayloadWithOwnership：查询、读取或获取所需数据；调用 Aws::Utils::Event::Message::GetEventPayloadWithOwnership、std::move<std::vector<unsigned_char,std::allocator<unsigned_char>>&>，返回处理结果。
 // 名称：GetEventPayloadWithOwnership
 // 地址：0x2b6706
 // 组件：libaws-cpp-sdk-s3.so

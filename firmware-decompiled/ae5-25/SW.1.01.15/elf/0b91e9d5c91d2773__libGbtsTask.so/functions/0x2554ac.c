@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkGetLength、CsrPmemAlloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrMblkGetLength、CsrPmemAlloc、CsrMblkReadHead、Send_SDC_Search_Cfm、Send_SDC_Attribute_Cfm，使用字符串 "test modify by caizhiyong,reset is_waiting_fo…"，并访问全局量 DAT_0047f2ec，根据条件分支处理。
 // 名称：FUN_002554ac
 // 地址：0x2554ac
 // 组件：libGbtsTask.so

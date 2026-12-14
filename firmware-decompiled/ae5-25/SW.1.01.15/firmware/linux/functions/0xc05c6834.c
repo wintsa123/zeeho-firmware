@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、mutex_unlock 的调用。
+// 功能：加锁显示设备是否支持自动挂起：读取驱动标志的 supports_autosuspend 位，无驱动时默认 1。
 // 名称：supports_autosuspend_show
 // 地址：0xc05c6834
 // 组件：Linux

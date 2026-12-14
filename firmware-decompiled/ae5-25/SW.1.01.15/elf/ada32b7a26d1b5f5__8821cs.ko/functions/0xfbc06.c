@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_4byte、odm_set_bb_reg 的调用。
+// 功能：实现 _iqk_fill_iqk_report_8821c：处理相关业务逻辑；调用 odm_write_4byte、odm_set_bb_reg、odm_read_4byte、printk，使用字符串 "%s%sRTW: [RF] [IQK] 0x1be8 = %x "，根据条件分支处理，读写参数对象字段。
 // 名称：_iqk_fill_iqk_report_8821c
 // 地址：0xfbc06
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 200 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000337a0、GTK_INIT、memset、FUN_00029890，使用字符串 "WPA: group state machine entering state GTK_I…"，读写参数对象字段。
 // 名称：FUN_000299e8
 // 地址：0x299e8
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00036e18。
+// 功能：实现 curl_msprintf：处理相关业务逻辑；调用 FUN_00036e18，操作全局量 LAB_00036dc0_1。
 // 名称：curl_msprintf
 // 地址：0x37ffc
 // 组件：libcurl.so

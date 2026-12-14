@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：返回端点规则集的参数表；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_ruleset_get_parameters
 // 地址：0x54fa98
 // 组件：libaws-cpp-sdk-core.so

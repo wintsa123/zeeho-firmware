@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kmem_cache_free 的调用。
+// 功能：为 VFAT 添加目录项：生成合法 8.3 短名（重名时加数字后缀）、构造 LFN 项，fat_add_entries 写入并更新时间，返回目录项信息。
 // 名称：vfat_add_entry
 // 地址：0xc04dc370
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_cget 的调用。
+// 功能：读取 unordered_set<string> 的 hash<string> 仿函数（通过 EBO 基类 const 取值）。
 // 名称：_M_h1
 // 地址：0xce14e
 // 组件：libtesting-resources.so

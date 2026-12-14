@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_GetTLS、gcoHAL_QuerySeparated2D 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gcoOS_GetTLS、gcoHAL_QuerySeparated2D、FUN_0001f6e0、FUN_0002700c、FUN_00029c94，使用字符串 "HAL_CreateShBuffer"，并访问全局量 DAT_00055554，根据条件分支处理。
 // 名称：FUN_00033b4c
 // 地址：0x33b4c
 // 组件：libGAL.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：将 anchor 标记为 poisoned，并遍历其全部 URB 逐个执行 usb_poison_urb 同步取消，释放临时引用。
 // 名称：usb_poison_anchored_urbs
 // 地址：0xc05c1900
 // 组件：Linux

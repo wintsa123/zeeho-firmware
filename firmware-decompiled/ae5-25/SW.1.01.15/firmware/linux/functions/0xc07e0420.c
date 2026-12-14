@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：注册指令异常处理钩子(hook_ifault_code)：若编号>0x1f 触发 software_udf 断言；否则把处理函数、信号/错误码参数与名字写入指令异常钩子表(&DAT_c08052b4 + 编号*0x10)的四个字段。
 // 名称：hook_ifault_code
 // 地址：0xc07e0420
 // 组件：Linux

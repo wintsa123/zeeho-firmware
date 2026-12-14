@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rtc_read_time、rtc_tm_to_ktime 的调用。
+// 功能：把闹钟定时器加入 timerqueue：读取当前时间并转换为 ktime，比较是否已过期，将节点插入队列并调用 __rtc_set_alarm 写入最早闹钟，失败时从队列移除并调度 irqwork。
 // 名称：rtc_timer_enqueue
 // 地址：0xc05e9df4
 // 组件：Linux

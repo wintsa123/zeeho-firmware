@@ -1,4 +1,4 @@
-// 功能：功能未能确认；帧缓冲的设置路径（fb_set_user_cmap），调用 __memzero、fb_alloc_cmap_gfp、arm_copy_from_user。
+// 功能：从用户空间设置帧缓冲调色板：先检查 len 乘法是否溢出（len*2 溢出或 len 高位非零返回 -E2BIG）；用 fb_alloc_cmap_gfp 分配临时 cmap（长度 len，按 transp 指针是否存在决定是否分配透明通道）；依次用 arm_copy_from_user 拷入 red/green/blue（及可选 transp）数组，拷贝失败清零剩余缓冲返回 -EFAULT；成功后 lock_fb_info 加锁并调用 fb_set_cmap 应用，解锁；最后 fb_dealloc_cmap 释放临时表并返回结果。
 // 名称：fb_set_user_cmap
 // 地址：0xc054b7fc
 // 组件：Linux

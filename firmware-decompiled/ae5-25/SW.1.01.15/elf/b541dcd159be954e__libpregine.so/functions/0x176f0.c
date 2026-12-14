@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffe8 写入 param_1 偏移 4 处的操作。
+// 功能：实现 IPC_MwCallBk_ExeSyncCallback_Handler：执行同步、等待或加解锁操作；调用 printf、type，使用字符串 "%s:%d eCos -> Linux IPC callbk type(%d) is no…"，根据条件分支处理，读写参数对象字段。
 // 名称：IPC_MwCallBk_ExeSyncCallback_Handler
 // 地址：0x176f0
 // 组件：libpregine.so

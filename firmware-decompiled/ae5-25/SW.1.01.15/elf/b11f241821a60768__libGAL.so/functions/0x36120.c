@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_trylock、usleep 的调用。
+// 功能：实现 gcoOS_AcquireMutex：查询、读取或获取所需数据；调用 pthread_mutex_lock、pthread_mutex_trylock、usleep，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：gcoOS_AcquireMutex
 // 地址：0x36120
 // 组件：libGAL.so

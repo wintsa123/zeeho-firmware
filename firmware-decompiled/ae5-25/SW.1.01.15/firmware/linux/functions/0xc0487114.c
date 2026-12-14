@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vmalloc_to_page、software_udf 的调用。
+// 功能：处理 swap 计数的续块编码：当 swap_map[offset] 为 SWAP_MAP_MAX 标记时，检查下一槽 offset+1 的续计数标记并构造新的计数（追加块），用于引用数超过 SWAP_MAP_MAX 的 swap entry。
 // 名称：swap_count_continued
 // 地址：0xc0487114
 // 组件：Linux

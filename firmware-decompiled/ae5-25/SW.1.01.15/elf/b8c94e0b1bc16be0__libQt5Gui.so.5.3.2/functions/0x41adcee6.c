@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::applicationName、QArrayData::deallocate 的调用。
+// 功能：实现 formatWindowTitle：转换、编码或序列化数据；调用 QPlatformWindow::formatWindowTitle、FUN_41ad6a76、QCoreApplication::applicationName、FUN_41ad6ab4、QArrayData::deallocate，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：formatWindowTitle
 // 地址：0x41adcee6
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放平台设备：释放 platform_data、资源数组、driver_override/id_entry 等动态成员，并释放 platform_device 本体。
 // 名称：platform_device_release
 // 地址：0xc0586584
 // 组件：Linux

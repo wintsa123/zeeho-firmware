@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：动作名匹配函数（SetConfigFile）：取动作对象的动作名字符串，与 FUN_00016c10 构造的 "SetConfigFile" 比较并返回是否相等。
 // 名称：FUN_00013bb4
 // 地址：0x13bb4
 // 组件：ec_manager_service

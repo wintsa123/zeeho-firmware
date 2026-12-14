@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 OCSP_sendreq_nbio：处理相关业务逻辑；操作全局量 LAB_000df4dc，返回处理结果。
 // 名称：OCSP_sendreq_nbio
 // 地址：0x1f380c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syslog、socketpair 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 syslog、free、socketpair、__errno_location、strerror，使用字符串 "dnssd_clientstub deliver_request: !hdr"，并访问全局量 LAB_00011bb2，根据条件分支处理。
 // 名称：FUN_00011b14
 // 地址：0x11b14
 // 组件：libdns_sd.so.1

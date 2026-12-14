@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41dc1cf4、FUN_41dbcfcc。
+// 功能：实现 __isoc99_swscanf：处理相关业务逻辑；调用 FUN_41dc1cf4、FUN_41dbcfcc、FUN_41dbbc00、FUN_41dac058，操作全局量 DAT_41e5fe00。
 // 名称：__isoc99_swscanf
 // 地址：0x41dd8088
 // 组件：libc-2.30.so

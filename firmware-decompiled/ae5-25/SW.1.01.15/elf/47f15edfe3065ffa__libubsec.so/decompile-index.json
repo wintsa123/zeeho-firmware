@@ -9,7 +9,7 @@
     "external": 48,
     "entries": 108,
     "functions": 60,
-    "unconfirmed": 12,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -489,9 +489,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11168.c",
-      "sha256": "e22b4dcf67ddbecc64abcd0b98db9ffc661cd97a203d68d52d3fae65bf6825a1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4542bb907ca12e4e6a98601527e0edac63f605d44a88597dd8c009eb01b07c6f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_Jv_RegisterClasses；操作全局量 DAT_0001b400；根据条件分支处理"
     },
     {
       "address": "0x111b0",
@@ -499,9 +500,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x111b0.c",
-      "sha256": "7d59eed811f8a1b6a881588d08bec8dc2d3887077c606bbfaa1b3ebee240af74",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5f24c37784898533741e7c7612457f28157ecf8bf375d47663613c8e6f719e8a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 CRYPTO_free、ERR_unload_strings；操作全局量 DAT_0001b760、DAT_0001b600；根据条件分支处理"
     },
     {
       "address": "0x11238",
@@ -509,9 +511,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11238.c",
-      "sha256": "9d7ac16fa89e00c75877bc6b826a0a2b665cae3f1892ecd742428cc462a58331",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d66fd98d45b437ecf50924c367fc8a2baa9b931539a39e45a3fefedbe4f1f97",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、CRYPTO_free、BUF_strdup；使用字符串 \"e_ubsec.c\"；并访问全局量 DAT_0001b764"
     },
     {
       "address": "0x114a0",
@@ -519,9 +522,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x114a0.c",
-      "sha256": "26b7f79b9c3cba75335051a0fec64ba9e83427b691c82d39f8b100dd0854fa31",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "997dcb4ac760c94bc2b21301279d190107ad6fac22b96f1bbaaea88ea96dd670",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_num_bits、ERR_get_next_error_library、ERR_put_error、DH_OpenSSL；使用字符串 \"/dev/ubskey\"；并访问全局量 DAT_0001b774"
     },
     {
       "address": "0x11634",
@@ -529,9 +533,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11634.c",
-      "sha256": "3d96709f325a386aff35066b31cfce954b94b54861dd2d0adb2dc0bcc5953186",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba8e17c1ebd036e1819609cc77d2741ba3c6d4f7114c755db5f534f9b82d7389",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_new、BN_num_bits、bn_expand2、BN_rand_range、ERR_get_next_error_library；使用字符串 \"/dev/ubskey\"；并访问全局量 LAB_000118b4"
     },
     {
       "address": "0x11bbc",
@@ -539,9 +544,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11bbc.c",
-      "sha256": "d1082e19b387c45ffe0e550c41e8b4cc66c29b1641a55ec1798ab315e0124410",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d779e3e4e1c4cad891b1eb885d3002e60e87eebd8fc4cb5479bae6a266927b1f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、BN_num_bits、bn_expand2、BN_mod_exp；使用字符串 \"e_ubsec.c\"；并访问全局量 DAT_0001b768"
     },
     {
       "address": "0x11e8c",
@@ -549,9 +555,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11e8c.c",
-      "sha256": "e1ea6fa0d3c1b421c5fff7080d35e4613951c21b28e9982280914ba9f859d7ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cdb2779ca25b9504409f6218e727ca6b33ec2f6890f16cc756202d73bb36c5d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DSO_load、ERR_get_next_error_library、ERR_put_error、DSO_bind_func、DSO_free；使用字符串 \"ubsec\"；并访问全局量 DAT_0001b768"
     },
     {
       "address": "0x1228c",
@@ -559,9 +566,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1228c.c",
-      "sha256": "17e452589df4da40af57f585869c3d697cbd89eb8ce4c02e7ea8678a99dc68c8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8d40b47370f674a273be69c19f3d35678ff676fb6248648f9707359de2fc5e07",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_init、BN_new、BN_free、bn_expand2、ERR_get_next_error_library；使用字符串 \"e_ubsec.c\"；并访问全局量 LAB_00012528"
     },
     {
       "address": "0x12658",
@@ -569,9 +577,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x12658.c",
-      "sha256": "98f1c538b49396c0c01cd9b75a285bf70c2ee7c9db6703de1e1daeb584d99fb2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2373b7450a9d4c983339019dcdd85cccebb481f7ea7fe9cce71f4a35faee6c70",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_num_bits、RSA_PKCS1_SSLeay、ERR_get_next_error_library、ERR_put_error、bn_expand2；使用字符串 \"e_ubsec.c\"；并访问全局量 DAT_0001b604"
     },
     {
       "address": "0x12974",
@@ -579,9 +588,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x12974.c",
-      "sha256": "ddabf5756eaf72f71d294b2db1ddb4450e2fc2c96ad8420a7cd5dafd1cfed2dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53772fd2ee86f063b754063d12e3ce7a8520a4c53854f0ba30a9b3dddedc8e82",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、BN_num_bits、bn_expand2、RSA_PKCS1_SSLeay；使用字符串 \"e_ubsec.c\"；并访问全局量 DAT_0001b764"
     },
     {
       "address": "0x12d40",
@@ -589,9 +599,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x12d40.c",
-      "sha256": "2192e44cf7bb973ae59b2f2e8300c8e10d4f109c75816cb0f8e381496cd9a67d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e7918f4f7dda292e1828171821677dbbd1781ac75682f78f7d7aa0bf4d9e76e0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x20000；返回处理结果"
     },
     {
       "address": "0x12d50",
@@ -599,9 +610,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x12d50.c",
-      "sha256": "af4646a5aab8b88693ac3e8b0babf8d09c2df4eac5c14d38b15615c6eaad80ae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2e4b51b9e50f837af0651eb21f2142b3661fea85e38ebdf9443f653f99991ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ENGINE_get_static_state、CRYPTO_set_mem_functions、CRYPTO_set_locking_callback、CRYPTO_set_add_lock_callback、CRYPTO_set_dynlock_create_callback；使用字符串 \"ubsec\"；并访问全局量 DAT_0001b6d0"
     },
     {
       "address": "0x12fd0",

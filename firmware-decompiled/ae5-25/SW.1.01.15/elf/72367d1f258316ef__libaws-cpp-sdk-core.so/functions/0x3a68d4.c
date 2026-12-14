@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pair 的调用。
+// 功能：用名称和事件头值构造 pair，并 emplace 到事件消息的头映射中。
 // 名称：InsertEventHeader
 // 地址：0x3a68d4
 // 组件：libaws-cpp-sdk-core.so

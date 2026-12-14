@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、seq_printf 的调用。
+// 功能：comm_show：/proc/pid/comm 显示；get_pid_task 获取目标任务后用 seq_printf("%s\n", task+0x30c) 打印 comm 名称，随后原子递减并释放 task 引用。
 // 名称：comm_show
 // 地址：0xc04c435c
 // 组件：Linux

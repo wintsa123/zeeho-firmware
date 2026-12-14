@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：刷新换挡提醒等设置：读取系统属性，必要时把提醒值写入 this+0x140，最后初始化可选信息视图。
 // 名称：refreshSetting
 // 地址：0x6e380
 // 组件：libcfeasyconnect.so

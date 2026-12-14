@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockref_get、warn_slowpath_null 的调用。
+// 功能：删除 configfs 目录 dentry：摘除 dirent、调用 simple_rmdir、dput，并处理引用计数与 dirent 释放。
 // 名称：configfs_remove_dir
 // 地址：0xc04d0678
 // 组件：Linux

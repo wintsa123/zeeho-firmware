@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_reply、mk_reply 的调用。
+// 功能：taskstats 用户命令分发：按 netlink 消息字段选择 TASKSTATS_CMD_GET（查询指定 pid/进程统计）或监听器增删/CPU 掩码查询，组织回复并 send_reply。
 // 名称：taskstats_user_cmd
 // 地址：0xc045de80
 // 组件：Linux

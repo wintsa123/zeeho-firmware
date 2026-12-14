@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc 的调用。
+// 功能：分配 net_generic 结构：按全局 pernet 操作数计算大小并用 __kmalloc 分配，写入当前长度字段，返回指针。
 // 名称：net_alloc_generic
 // 地址：0xc0621fa4
 // 组件：Linux

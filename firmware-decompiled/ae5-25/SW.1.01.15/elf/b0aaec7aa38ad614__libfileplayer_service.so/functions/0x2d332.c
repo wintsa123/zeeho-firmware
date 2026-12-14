@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 FILE_OpenPSIMonitor：初始化、分配或创建对象并建立所需关联；调用 spfileplayer::FilePlayer::FILE_OpenPSIMonitor，操作全局量 LAB_000234d4，返回处理结果。
 // 名称：FILE_OpenPSIMonitor
 // 地址：0x2d332
 // 组件：libfileplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_can_ext_csd、mmc_switch 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 mmc_can_ext_csd、mmc_switch、mmc_set_bus_width、mmc_bus_test、mmc_get_ext_csd，操作全局量 DAT_0001a6dc、DAT_0001a6e4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000133d8
 // 地址：0x133d8
 // 组件：mmc_core.ko

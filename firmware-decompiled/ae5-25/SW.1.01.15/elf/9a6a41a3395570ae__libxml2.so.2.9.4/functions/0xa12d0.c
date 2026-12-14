@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNewParserCtxt、xmlNewIOInputStream 的调用。
+// 功能：实现 xmlSchemaValidateStream：检查条件或比较数据并返回判断结果；调用 xmlNewParserCtxt、xmlNewIOInputStream、inputPush、xmlSchemaSAXPlug、FUN_000a0948，操作全局量 LAB_0008a504_1、LAB_000a1374，根据条件分支处理，读写参数对象字段。
 // 名称：xmlSchemaValidateStream
 // 地址：0xa12d0
 // 组件：libxml2.so.2.9.4

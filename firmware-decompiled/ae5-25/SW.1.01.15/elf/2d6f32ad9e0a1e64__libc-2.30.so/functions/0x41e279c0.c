@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rpc_thread_svc_max_pollfd、coprocessor_movefromRt 的调用。
+// 功能：实现 svc_run：解析输入并执行相应处理流程；调用 __rpc_thread_svc_max_pollfd、coprocessor_movefromRt、__rpc_thread_svc_pollfd、free、realloc，使用字符串 "svc_run: - out of memory"，并访问全局量 LAB_41e27a2c，根据条件分支处理。
 // 名称：svc_run
 // 地址：0x41e279c0
 // 组件：libc-2.30.so

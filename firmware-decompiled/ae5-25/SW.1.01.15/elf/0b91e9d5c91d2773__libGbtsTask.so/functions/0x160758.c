@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 ObexUtilGetBodyRequest：查询、读取或获取所需数据；调用 CsrPmemFree、FUN_0015bf68、FUN_0015a2bc、FUN_0015c830、FUN_0015ed1c，操作全局量 LAB_00160802、LAB_0016079a，根据条件分支处理，读写参数对象字段。
 // 名称：ObexUtilGetBodyRequest
 // 地址：0x160758
 // 组件：libGbtsTask.so

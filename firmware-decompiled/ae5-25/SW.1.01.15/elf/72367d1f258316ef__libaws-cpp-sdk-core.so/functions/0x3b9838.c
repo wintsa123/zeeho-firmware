@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用标准分配器构造 EC2 实例元数据凭据提供器共享对象，返回 shared_ptr。
 // 名称：allocate_shared<Aws::Auth::InstanceProfileCredentialsProvider,std::allocator<Aws::Auth::InstanceProfileCredentialsProvider>>
 // 地址：0x3b9838
 // 组件：libaws-cpp-sdk-core.so

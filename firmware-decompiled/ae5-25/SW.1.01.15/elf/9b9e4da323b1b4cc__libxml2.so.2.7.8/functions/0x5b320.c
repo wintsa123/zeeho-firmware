@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 200 处的操作。
+// 功能：实现 xmlXPathContextSetCache：设置、写入或发送数据；调用 FUN_00059a38、FUN_00059b1a，使用字符串 "creating object cache "，并访问全局量 LAB_0005b352，根据条件分支处理。
 // 名称：xmlXPathContextSetCache
 // 地址：0x5b320
 // 组件：libxml2.so.2.7.8

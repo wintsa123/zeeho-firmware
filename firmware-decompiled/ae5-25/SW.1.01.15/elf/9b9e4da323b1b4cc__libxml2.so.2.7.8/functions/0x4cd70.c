@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFreeDocElementContent、xmlDictOwns 的调用。
+// 功能：实现 xmlFreeDocElementContent：清理、释放相关资源或注销对象；调用 FUN_0004bec4、xmlDictOwns，使用字符串 "Internal: ELEMENT content corrupted invalid t…"，并访问全局量 LAB_0004cddc，根据条件分支处理。
 // 名称：xmlFreeDocElementContent
 // 地址：0x4cd70
 // 组件：libxml2.so.2.7.8

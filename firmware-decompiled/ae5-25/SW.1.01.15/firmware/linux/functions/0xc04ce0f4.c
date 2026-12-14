@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_read、__kmalloc 的调用。
+// 功能：kernfs 文件 read 实现：若节点带 seq_file 标志(0x40)则直接调用 seq_read；否则取 open_file，限制读取长度 4KB，使用预分配缓冲或临时 kmalloc；锁 of->mutex 和 of->mutex 工作锁、取 active 引用后更新 of->seq_file 字段，调用 kernfs_ops->read(of,buf,len)；把结果拷贝到用户缓冲并更新 ppos；释放引用与缓冲，返回读到的字节数或 -ENOMEM(-12)、-EFAULT(-14)、-ENODEV(-19)、-EINVAL(-22)。
 // 名称：kernfs_fop_read
 // 地址：0xc04ce0f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DescriptorPool::FindExtensionByNumber、SUB41 的调用。
+// 功能：实现 Find：查询、读取或获取所需数据；调用 google::protobuf::internal::DescriptorPoolExtensionFinder::Find、DescriptorPool::FindExtensionByNumber、LogMessage::LogMessage、GetPrototype、LogMessage::~LogMessage，使用字符串 "google/protobuf/extension_set_heavy.cc"，并访问全局量 LAB_000821a0_1，根据…
 // 名称：Find
 // 地址：0x820d8
 // 组件：libprotobuf.so.8.0.0

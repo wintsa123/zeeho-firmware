@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count、_Rb_tree 的调用。
+// 功能：析构包含 shared_ptr 成员的对象：依次释放 +0x54 的 shared_ptr 控制块、+0x38 的 std::_Rb_tree<string,pair<string,string>>、两处 std::string 及 +4 的 shared_ptr 控制块，并返回对象地址。
 // 名称：FUN_00034d5e
 // 地址：0x34d5e
 // 组件：libvehiclesignalmodule.so

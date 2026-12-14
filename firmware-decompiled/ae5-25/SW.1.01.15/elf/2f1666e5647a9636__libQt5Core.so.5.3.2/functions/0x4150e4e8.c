@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toIntegral_helper 的调用。
+// 功能：实现 toUShort：处理相关业务逻辑；调用 QStringRef::toUShort、FUN_414fc2bc、QString::toIntegral_helper，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：toUShort
 // 地址：0x4150e4e8
 // 组件：libQt5Core.so.5.3.2

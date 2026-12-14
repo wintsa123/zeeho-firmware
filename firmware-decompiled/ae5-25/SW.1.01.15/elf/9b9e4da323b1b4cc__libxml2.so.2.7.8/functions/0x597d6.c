@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDocGetRootElement 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlDocGetRootElement，操作全局量 LAB_000598d4、LAB_00059862，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_000597d6
 // 地址：0x597d6
 // 组件：libxml2.so.2.7.8

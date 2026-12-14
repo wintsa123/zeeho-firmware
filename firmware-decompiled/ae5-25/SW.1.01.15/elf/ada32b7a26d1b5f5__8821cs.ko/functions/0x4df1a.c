@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、del_timer 的调用。
+// 功能：实现 _rtw_free_sta_priv：清理、释放相关资源或注销对象；调用 rtw_end_of_queue_search、del_timer、__local_bh_enable_ip、rtw_mfree_sta_priv_lock、rtw_macaddr_acl_deinit，使用字符串 "_rtw_free_sta_priv"，根据条件分支处理，包含循环遍历。
 // 名称：_rtw_free_sta_priv
 // 地址：0x4df1a
 // 组件：8821cs.ko

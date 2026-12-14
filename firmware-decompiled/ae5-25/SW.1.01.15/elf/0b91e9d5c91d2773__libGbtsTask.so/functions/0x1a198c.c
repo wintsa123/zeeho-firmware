@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、returnReserveBnepIdIndex 的调用。
+// 功能：实现 CsrBtCmDmAuthoriseIndHandler：处理相关业务逻辑；调用 CsrCmnListSearch、dm_sm_authorise_rsp、CsrPmemFree、CsrBtCmRfcFindRfcConnElementFromServerState、CsrBtBdAddrEq，操作全局量 LAB_001a1a16、LAB_001a19b8，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtCmDmAuthoriseIndHandler
 // 地址：0x1a198c
 // 组件：libGbtsTask.so

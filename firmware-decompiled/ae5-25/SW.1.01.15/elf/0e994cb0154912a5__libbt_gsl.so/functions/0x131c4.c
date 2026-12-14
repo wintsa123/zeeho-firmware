@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、sem_wait 的调用。
+// 功能：实现 GL_SemaphoreTake：处理相关业务逻辑；调用 clock_gettime、sem_wait、sem_trywait、sem_timedwait、__errno_location，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：GL_SemaphoreTake
 // 地址：0x131c4
 // 组件：libbt_gsl.so

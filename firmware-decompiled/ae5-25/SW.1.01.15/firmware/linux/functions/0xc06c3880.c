@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、CARRY4 的调用。
+// 功能：处理 SOL_PACKET 套接字选项分派：按 optname 执行 PACKET_ADD_MEMBERSHIP/PACKET_DROP_MEMBERSHIP 多播成员维护、PACKET_RX_RING/PACKET_TX_RING 调 packet_set_ring、PACKET_VERSION 设置 tpacket 版本、PACKET_FANOUT 与 eBPF 程序挂载（__fanout_link、bpf_prog_create_from_user），并处理 RESERVE、QDISC_BYPASS 等，未知选项返回-ENOPROTOOPT。
 // 名称：packet_setsockopt
 // 地址：0xc06c3880
 // 组件：Linux

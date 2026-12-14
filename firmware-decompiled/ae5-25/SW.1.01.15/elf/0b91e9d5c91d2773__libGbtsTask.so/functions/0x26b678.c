@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 random_number、CsrBtMemCpyUnpack 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 random_number、CsrBtMemCpyUnpack、CsrMemDup、sm_aes_generate_hash、__stack_chk_fail，操作全局量 DAT_0047f3a0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0026b678
 // 地址：0x26b678
 // 组件：libGbtsTask.so

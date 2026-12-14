@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Features 的调用。
+// 功能：Json::Features::strictMode，构造严格模式 JSON 特性集合。
 // 名称：strictMode
 // 地址：0x6b22c
 // 组件：libECSDKFramework.so

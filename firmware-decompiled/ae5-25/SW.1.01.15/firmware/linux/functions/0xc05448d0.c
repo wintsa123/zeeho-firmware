@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、LZCOUNT 的调用。
+// 功能：从用户空间复制以 NUL 结尾的字符串到内核缓冲区：按字对齐用 __get_user_4/__get_user_1 探测并查找零字节，最多 count 字节，返回复制长度或 -EFAULT/-ENAMETOOLONG。
 // 名称：strncpy_from_user
 // 地址：0xc05448d0
 // 组件：Linux

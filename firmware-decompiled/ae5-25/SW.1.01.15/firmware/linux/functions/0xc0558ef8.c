@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wake_up_process、__ldsem_wake_readers 的调用。
+// 功能：ldsem 唤醒：若写等待队列非空则唤醒写者，否则有读等待则调用 __ldsem_wake_readers
 // 名称：__ldsem_wake
 // 地址：0xc0558ef8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send_sigurg、sock_wake_async 的调用。
+// 功能：向 socket 所属进程发送 SIGURG 并在需要时触发异步通知。
 // 名称：sk_send_sigurg
 // 地址：0xc06193f0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_bad_inode、fuse_do_readpage 的调用。
+// 功能：FUSE readpage 包装：坏 inode 直接返回错误，否则调用 fuse_do_readpage 读取该页并失效 atime，最后解锁页面。
 // 名称：fuse_readpage
 // 地址：0xc04e3f40
 // 组件：Linux

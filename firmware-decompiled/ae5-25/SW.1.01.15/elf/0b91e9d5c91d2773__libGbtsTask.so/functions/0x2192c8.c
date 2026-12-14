@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：实现 DM_HCI_CHANGE_LOCAL_NAME_REQ_TSizeof：处理相关业务逻辑；调用 block，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：DM_HCI_CHANGE_LOCAL_NAME_REQ_TSizeof
 // 地址：0x2192c8
 // 组件：libGbtsTask.so

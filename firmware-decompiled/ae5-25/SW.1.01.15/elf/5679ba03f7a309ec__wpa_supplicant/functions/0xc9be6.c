@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar3 & 0xff 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8，使用字符串 "Not enough room for building extended capabil…"，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_000c9be6
 // 地址：0xc9be6
 // 组件：wpa_supplicant

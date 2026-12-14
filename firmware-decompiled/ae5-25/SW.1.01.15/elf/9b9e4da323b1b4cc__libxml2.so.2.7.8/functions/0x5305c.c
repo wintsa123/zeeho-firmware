@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNextChar、htmlParseCharRef 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00050ea4、FUN_00051480、xmlNextChar、htmlParseCharRef、htmlParseEntityRef，使用字符串 "buffer allocation failed "，并访问全局量 LAB_000531a6，根据条件分支处理。
 // 名称：FUN_0005305c
 // 地址：0x5305c
 // 组件：libxml2.so.2.7.8

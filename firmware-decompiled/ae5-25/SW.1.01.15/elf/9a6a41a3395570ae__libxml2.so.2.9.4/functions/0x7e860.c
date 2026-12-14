@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 xmlCatalogAddLocal：设置、写入或发送数据；调用 FUN_0007cc40、__xmlGenericError、__xmlGenericErrorContext、FUN_0007be20，使用字符串 "Adding document catalog %s "，并访问全局量 DAT_000f72e4，根据条件分支处理。
 // 名称：xmlCatalogAddLocal
 // 地址：0x7e860
 // 组件：libxml2.so.2.9.4

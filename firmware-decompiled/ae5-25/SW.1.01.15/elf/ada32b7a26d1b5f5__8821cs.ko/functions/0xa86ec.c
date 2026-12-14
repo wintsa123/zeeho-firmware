@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 rtw_acs_info_dump：输出日志或调试信息；调用 printk、seq_printf、ACS，使用字符串 "========== ACS (VER-%d) ========== "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_acs_info_dump
 // 地址：0xa86ec
 // 组件：8821cs.ko

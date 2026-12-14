@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::detach_helper、QHashData::free_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QHashData::detach_helper、FUN_414d5546、QHashData::free_helper，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4155b08c
 // 地址：0x4155b08c
 // 组件：libQt5Core.so.5.3.2

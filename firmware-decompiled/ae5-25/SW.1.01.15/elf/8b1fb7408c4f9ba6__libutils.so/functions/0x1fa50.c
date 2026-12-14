@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：实现 alloc：初始化、分配或创建对象并建立所需关联；调用 android::SharedBuffer::alloc、malloc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：alloc
 // 地址：0x1fa50
 // 组件：libutils.so

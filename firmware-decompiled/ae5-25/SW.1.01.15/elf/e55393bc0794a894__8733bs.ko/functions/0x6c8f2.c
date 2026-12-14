@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdio_claim_host、sdio_memcpy_fromio 的调用。
+// 功能：实现 rtw_sdio_raw_read：查询、读取或获取所需数据；调用 FUN_0006c35c、sdio_claim_host、sdio_memcpy_fromio、sdio_readsb、sdio_readb，使用字符串 "../sdk/wifi/drivers/rtl8733bs/os_dep/linux/sd…"，并访问全局量 LAB_0006c9e0，根据条件分支处理。
 // 名称：rtw_sdio_raw_read
 // 地址：0x6c8f2
 // 组件：8733bs.ko

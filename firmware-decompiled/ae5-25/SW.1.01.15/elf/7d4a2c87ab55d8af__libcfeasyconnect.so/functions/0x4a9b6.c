@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：释放 QList<指针> 类型：逆序对区间内每个非空指针 operator_delete，然后 QListData::dispose。
 // 名称：FUN_0004a9b6
 // 地址：0x4a9b6
 // 组件：libcfeasyconnect.so

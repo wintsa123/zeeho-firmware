@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_driver_kref_put、module_put 的调用。
+// 功能：tty 延迟释放工作函数：从 work 定位 tty，调用 ops->cleanup、递减 driver 引用并 module_put，摘除 tty 链表节点，释放 pid 与 tty 结构
 // 名称：release_one_tty
 // 地址：0xc0552678
 // 组件：Linux

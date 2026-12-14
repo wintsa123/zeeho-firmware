@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syscall、pthread_mutex_init 的调用。
+// 功能：实现 gcoOS_ReplaceDebugFile：输出日志或调试信息；调用 block、syscall、pthread_mutex_init、pthread_mutex_lock、pthread_mutex_unlock，使用字符串 "ERROR: Not enough dump file buffers. Buffer n…"，并访问全局量 DAT_00055654，根据条件分支处理。
 // 名称：gcoOS_ReplaceDebugFile
 // 地址：0x35230
 // 组件：libGAL.so

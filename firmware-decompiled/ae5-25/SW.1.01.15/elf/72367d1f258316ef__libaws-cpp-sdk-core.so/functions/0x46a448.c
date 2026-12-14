@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：创建 TLS 处理程序：分配共享状态、初始化 s2n 连接并绑定选项
 // 名称：FUN_0046a448
 // 地址：0x46a448
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、SUB84 的调用。
+// 功能：实现 metric：处理相关业务逻辑；调用 QImage::metric、VectorSignedToFloat、FUN_41ad8038、FUN_41af4d94、QMessageLogger::warning，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB_41af0afe，按多分支选择处理路径。
 // 名称：metric
 // 地址：0x41af0ac0
 // 组件：libQt5Gui.so.5.3.2

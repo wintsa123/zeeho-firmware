@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_New_Face、FT_New_Memory_Face 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001d884、FT_New_Face、FT_New_Memory_Face、QBasicFontDatabase::addTTFile、QMessageLogger::debug，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 DAT_000228d1，根据条件分支处理。
 // 名称：FUN_0001c9c4
 // 地址：0x1c9c4
 // 组件：libqlinuxfb.so

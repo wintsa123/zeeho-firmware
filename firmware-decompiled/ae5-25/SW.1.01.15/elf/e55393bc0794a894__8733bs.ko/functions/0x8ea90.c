@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、CARRY4 的调用。
+// 功能：实现 rtw_bt_efuse_mask_file：处理相关业务逻辑；调用 _rtw_memset、CARRY4、arm_copy_from_user、strncmp、strsep，使用字符串 "data,"，并访问全局量 LAB_0008ecc6，根据条件分支处理。
 // 名称：rtw_bt_efuse_mask_file
 // 地址：0x8ea90
 // 组件：8733bs.ko

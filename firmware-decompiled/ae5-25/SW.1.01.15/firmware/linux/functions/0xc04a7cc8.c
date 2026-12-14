@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_get、follow_down_one 的调用。
+// 功能：判断当前进程的根目录是否被 chroot：分别取 fs->root 与 fs->pwd 路径并沿挂载链 follow_down_one 到实际挂载根，比较两者的 vfsmount/dentry 是否不同，不同即已 chroot
 // 名称：current_chrooted
 // 地址：0xc04a7cc8
 // 组件：Linux

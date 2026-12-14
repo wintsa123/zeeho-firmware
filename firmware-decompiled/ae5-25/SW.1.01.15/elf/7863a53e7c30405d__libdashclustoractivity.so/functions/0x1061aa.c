@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件接口 slots_lamp_motor_over_temperature_warn 通过 LAB_000a421c 间接转交，实际处理方法待核。
+// 功能：BaseWidget::slots_lamp_motor_over_temperature_warn：转向灯电机过温告警状态槽；将 this、状态 param_1 与告警类别码 0xf 转交共享处理入口 LAB_000a421c。
 // 名称：slots_lamp_motor_over_temperature_warn
 // 地址：0x1061aa
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_zspage_mapping_part_0、insert_zspage 的调用。
+// 功能：修正 zspage 的 fullness 分组：按 inuse 对象数确定所属组，若与页记录的组不同则摘下后 insert_zspage 到新组并更新组号
 // 名称：fix_fullness_group
 // 地址：0xc048df58
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_create_on_node、wake_up_process 的调用。
+// 功能：创建并启动 kswapd 内核线程，注册 per-node 的 kswapd 任务并唤醒。
 // 名称：kswapd_run
 // 地址：0xc046e0cc
 // 组件：Linux

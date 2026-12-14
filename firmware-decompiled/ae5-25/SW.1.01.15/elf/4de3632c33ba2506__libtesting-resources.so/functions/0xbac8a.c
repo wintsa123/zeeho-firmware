@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：通过虚析构槽删除当前 Test 对象自身。
 // 名称：DeleteSelf_
 // 地址：0xbac8a
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__android_log_print 的调用。
+// 功能：实现 SOBJ_OpenSource：初始化、分配或创建对象并建立所需关联；调用 strlen、__android_log_print、strcpy、GL_SemaphoreTake、GL_SemaphoreGive，使用字符串 "StreamObject"，根据条件分支处理，包含循环遍历。
 // 名称：SOBJ_OpenSource
 // 地址：0x1c994
 // 组件：libpregine.so

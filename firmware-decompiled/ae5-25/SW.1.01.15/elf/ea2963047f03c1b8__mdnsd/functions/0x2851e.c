@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、FUN_00027434、FUN_0002850c、FUN_00027b68、FUN_00011e5e，使用字符串 "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrs…"，并访问全局量 LAB_00028664，按多分支选择处理路径。
 // 名称：FUN_0002851e
 // 地址：0x2851e
 // 组件：mdnsd

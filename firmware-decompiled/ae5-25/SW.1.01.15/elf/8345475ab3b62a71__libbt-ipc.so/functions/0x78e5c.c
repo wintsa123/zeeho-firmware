@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_can_send_command_packet_now、little_endian_store_16 的调用。
+// 功能：CSR8x11 DSP 管理器状态机：检查 HCI 可发送状态，按阶段发送 BCCMD 命令以装载/启动/停止 DSP 补丁并推进状态。
 // 名称：csr8x11_dsp_manager_run
 // 地址：0x78e5c
 // 组件：libbt-ipc.so

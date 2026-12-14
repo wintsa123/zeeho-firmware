@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：AWSEndpoint 的 SetURL 实现：设置 AWSEndpoint 的完整服务 URL，并更新 URI 与端点属性。
 // 名称：SetURL
 // 地址：0x383684
 // 组件：libaws-cpp-sdk-core.so

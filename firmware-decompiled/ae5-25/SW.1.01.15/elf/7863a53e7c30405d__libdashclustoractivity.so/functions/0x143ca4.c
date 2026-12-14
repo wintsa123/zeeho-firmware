@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UpdataTimeStr 的调用。
+// 功能：时间编辑下操作：按选中字段增量（分钟上限 60、小时上限 23）并更新显示。
 // 名称：DownOperator
 // 地址：0x143ca4
 // 组件：libdashclustoractivity.so

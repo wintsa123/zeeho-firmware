@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_url_split、ffurl_open 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000968b4、av_url_split、FUN_0009c038、ffurl_open、FUN_00096898，操作全局量 DAT_000c7624、DAT_000b54f0，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00096ff8
 // 地址：0x96ff8
 // 组件：libavformat.so.56.15.102

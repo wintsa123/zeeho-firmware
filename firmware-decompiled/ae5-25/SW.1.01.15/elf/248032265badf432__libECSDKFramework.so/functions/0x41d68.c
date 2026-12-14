@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_hint_unique_pos、std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：为 ECAudioType 到 std::atomic<bool> 的映射带提示插入唯一节点。
 // 名称：FUN_00041d68
 // 地址：0x41d68
 // 组件：libECSDKFramework.so

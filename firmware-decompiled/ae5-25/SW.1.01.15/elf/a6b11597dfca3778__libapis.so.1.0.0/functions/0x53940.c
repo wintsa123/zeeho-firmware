@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiControl::getWifiState、QMessageLogger::debug 的调用。
+// 功能：处理接口 detach：读取并记录接口当前状态，调用 enableWifiState(ifname,-1) 关闭，保存 ifname 与旧状态供 attach 恢复。
 // 名称：detach
 // 地址：0x53940
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 fputs_unlocked：处理相关业务逻辑；调用 strlen、FUN_41dbf290，根据条件分支处理，返回处理结果。
 // 名称：fputs_unlocked
 // 地址：0x41dbf7c8
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_equal 的调用。
+// 功能：比较两个线程标识是否相等：调用 pthread_equal 并把非 0 结果转换为布尔值。
 // 名称：aws_thread_thread_id_equal
 // 地址：0x56d6f2
 // 组件：libaws-cpp-sdk-core.so

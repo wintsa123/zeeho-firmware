@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_dfs 的调用。
+// 功能：实现 _M_handle_subexpr_begin：解析输入并执行相应处理流程；调用 _M_dfs。
 // 名称：_M_handle_subexpr_begin
 // 地址：0x2363d6
 // 组件：libalibabacloud-oss-cpp-sdk.so

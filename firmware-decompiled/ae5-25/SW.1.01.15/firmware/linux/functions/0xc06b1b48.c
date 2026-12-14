@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_mc_del_src、sock_kfree_s 的调用。
+// 功能：套接字离开源特定IPv6组播时拆除过滤：调用ip6_mc_del_src删除源表，再用sock_kfree_s归还临时分配的源数组。
 // 名称：ip6_mc_leave_src
 // 地址：0xc06b1b48
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_alloc、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_frame_alloc、memcpy、avcodec_is_open、avcodec_find_decoder、av_dict_set，使用字符串 "threads"，并访问全局量 LAB_0009cc0e，根据条件分支处理。
 // 名称：FUN_0009cbd0
 // 地址：0x9cbd0
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：删除区间内的 QSharedPointer<OperatorWidget> 节点：逐个调用共享指针析构并以 8 字节大小释放。
 // 名称：FUN_00115a6e
 // 地址：0x115a6e
 // 组件：libdashclustoractivity.so

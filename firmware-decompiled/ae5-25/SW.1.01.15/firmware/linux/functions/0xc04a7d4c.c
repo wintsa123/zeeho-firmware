@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断挂载点是否允许执行 suid 程序：若挂载带 MNT_NOSUID 返回 false，否则返回该 mount 是否属于当前挂载命名空间
 // 名称：mnt_may_suid
 // 地址：0xc04a7d4c
 // 组件：Linux

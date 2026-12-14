@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_get、path_put 的调用。
+// 功能：chroot 后刷新所有进程的文件系统引用：遍历全局进程列表(DAT_c0803ee0 起始的双链表)，对每个任务的 fs_struct 检查其 root/pwd 路径是否指向旧根(param_1)，若匹配则改为新根(param_2)并递增新路径引用计数；遍历结束后对累计的增量做 path_put 平衡引用。
 // 名称：chroot_fs_refs
 // 地址：0xc04ae7e4
 // 组件：Linux

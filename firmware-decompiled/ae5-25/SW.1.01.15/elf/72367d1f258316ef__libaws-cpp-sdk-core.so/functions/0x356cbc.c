@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：Aws::MakeShared 为 Aws::Utils::Crypto::AES_CTR_Cipher_OpenSSL 分配对象存储并转发构造参数（Aws::Utils::CryptoBuffer_const&, Aws::Utils::CryptoBuffer_const&）构造实例，返回 shared_ptr<Aws::Utils::Crypto::AES_CTR_Cipher_OpenSSL>。
 // 名称：MakeShared<Aws::Utils::Crypto::AES_CTR_Cipher_OpenSSL,Aws::Utils::CryptoBuffer_const&,Aws::Utils::CryptoBuffer_const&>
 // 地址：0x356cbc
 // 组件：libaws-cpp-sdk-core.so

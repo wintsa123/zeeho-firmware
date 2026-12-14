@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：模块初始化入口：记录日志后调用 dashclustor_init 并返回 0。
 // 名称：initial
 // 地址：0x2ef68
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、__inet6_lookup_established 的调用。
+// 功能：TCPv6早期解复用：从skb提取TCP头，__pskb_pull_tail后按四元组__inet6_lookup_established查找已建立套接字并绑定sk与dst。
 // 名称：tcp_v6_early_demux
 // 地址：0xc06b6494
 // 组件：Linux

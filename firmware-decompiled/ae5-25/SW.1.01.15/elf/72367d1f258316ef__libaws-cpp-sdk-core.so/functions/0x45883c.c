@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：按 CPU 亲和性组线程数创建事件循环组
 // 名称：aws_event_loop_group_new_pinned_to_cpu_group
 // 地址：0x45883c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：向配置添加会话票据加解密密钥并分配名称/材料
 // 名称：s2n_config_add_ticket_crypto_key
 // 地址：0x499d30
 // 组件：libaws-cpp-sdk-core.so

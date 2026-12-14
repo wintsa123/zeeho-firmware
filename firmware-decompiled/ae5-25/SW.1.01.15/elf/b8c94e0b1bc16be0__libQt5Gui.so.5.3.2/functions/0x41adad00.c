@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 possibleKeys：处理相关业务逻辑；调用 QPlatformIntegration::possibleKeys，返回处理结果。
 // 名称：possibleKeys
 // 地址：0x41adad00
 // 组件：libQt5Gui.so.5.3.2

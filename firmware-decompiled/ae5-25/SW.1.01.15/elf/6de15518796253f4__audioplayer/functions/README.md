@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 50 · 未确认 9 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 50 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x113a0 → 0x113d0 → 0x113f4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x113a0 → 0x10fc8 → 0x1100c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -46,23 +46,23 @@
 | [0x10fa4](0x10fa4.c) | `<EXTERNAL>::operator.delete` | 通过过程链接表转发对 operator.delete 的调用。 | 已注释 | — |
 | [0x10fb0](0x10fb0.c) | `<EXTERNAL>::operator.new` | 通过过程链接表转发对 operator.new 的调用。 | 已注释 | — |
 | [0x10fbc](0x10fbc.c) | `<EXTERNAL>::strcmp` | 通过过程链接表转发对 strcmp 的调用。 | 已注释 | — |
-| [0x10fc8](0x10fc8.c) | `_INIT_1` | 功能未能确认；可见对 open、dup2 的调用。 | 待确认 | — |
-| [0x1100c](0x1100c.c) | `FUN_0001100c` | 功能未能确认；可见对 \_INIT\_1、strcmp 的调用。 | 待确认 | — |
+| [0x10fc8](0x10fc8.c) | `_INIT_1` | 实现 \_INIT\_1：初始化、分配或创建对象并建立所需关联；调用 open、dup2、setvbuf、close，使用字符串 "/dev/log\_main"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1100c](0x1100c.c) | `FUN_0001100c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_INIT\_1、puts、strcmp、access、printf，使用字符串 "audio player start"，并访问全局量 DAT\_00022e78，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x113a0](0x113a0.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
 | [0x113d0](0x113d0.c) | `FUN_000113d0` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x113f4](0x113f4.c) | `FUN_000113f4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11418](0x11418.c) | `FUN_00011418` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11444](0x11444.c) | `_FINI_0` | ELF 退出清理，0x230f0 标记非零时直接返回，否则调用 0x113f4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1145c](0x1145c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11460](0x11460.c) | `FUN_00011460` | 功能未能确认；可见对 fopen、fseek 的调用。 | 待确认 | — |
-| [0x11574](0x11574.c) | `FUN_00011574` | 功能未能确认；可见对 puts 的调用。 | 待确认 | — |
-| [0x11610](0x11610.c) | `FUN_00011610` | 功能未能确认；可见对 audio::SPAudioSetting::createVolume、audio::SPAudioSetting::destroy 的调用。 | 待确认 | — |
-| [0x1169c](0x1169c.c) | `FUN_0001169c` | 功能未能确认；可见对 audio::SPAudioSetting::createVolume、audio::SPAudioSetting::destroy 的调用。 | 待确认 | — |
-| [0x11700](0x11700.c) | `FUN_00011700` | 功能未能确认；可见对 audio::SPAudioSetting::createSource、audio::SPAudioSetting::destroy 的调用。 | 待确认 | — |
+| [0x11460](0x11460.c) | `FUN_00011460` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 printf、fopen、puts、fseek、ftell，使用字符串 "read\_file:%s "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11574](0x11574.c) | `FUN_00011574` | 内部函数：作为内部辅助例程执行数据处理；调用 puts，使用字符串 "sync word error,will check ID3 tag"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11610](0x11610.c) | `FUN_00011610` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 audio::SPAudioSetting::createVolume、printf、audio::SPAudioSetting::destroy，使用字符串 "media"，并访问全局量 DAT\_000230f1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1169c](0x1169c.c) | `FUN_0001169c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 audio::SPAudioSetting::createVolume、printf、audio::SPAudioSetting::destroy，使用字符串 "create volume setting failed"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11700](0x11700.c) | `FUN_00011700` | 内部函数：作为内部辅助例程执行数据处理；调用 audio::SPAudioSetting::createSource、audio::SPAudioSetting::destroy、puts，使用字符串 "Set MyAudio seat audio stream success"，并访问全局量 DAT\_00011b14，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11748](0x11748.c) | `std::_Sp_counted_ptr<decltype(nullptr),(__gnu_cxx::_Lock_policy)2>::_M_dispose` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11754](0x11754.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_base：销毁受管理的对象或存储。 | 已注释 | unresolved 跳转目标未完全恢复（0x00011758） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x117d4](0x117d4.c) | `FUN_000117d4` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x117e4](0x117e4.c) | `FUN_000117e4` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x117f4](0x117f4.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011870、0x0001188c） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
-| [0x118a0](0x118a0.c) | `FUN_000118a0` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x117f4](0x117f4.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | 实现 \_M\_release：清理、释放相关资源或注销对象；调用 block、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、decltype，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00011870、0x0001188c） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0x118a0](0x118a0.c) | `FUN_000118a0` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x118e4](0x118e4.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

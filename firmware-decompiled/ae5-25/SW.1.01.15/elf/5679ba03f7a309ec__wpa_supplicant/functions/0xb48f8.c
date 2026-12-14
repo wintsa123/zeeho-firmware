@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atoi、strstr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 atoi、FUN_00020a34、strstr、FUN_0001f814、FUN_000748fa，使用字符串 "Reject P2P_FIND since interface is disabled"，并访问全局量 LAB_000b491c，根据条件分支处理。
 // 名称：FUN_000b48f8
 // 地址：0xb48f8
 // 组件：wpa_supplicant

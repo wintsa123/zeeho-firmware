@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::deleteLater、QMessageLogger::debug 的调用。
+// 功能：SetupTimeCorrection::reutrnBtnClicked：关闭延时校正界面并打印退出日志。
 // 名称：reutrnBtnClicked
 // 地址：0x9b024
 // 组件：libsetupviews.so.1.0.0

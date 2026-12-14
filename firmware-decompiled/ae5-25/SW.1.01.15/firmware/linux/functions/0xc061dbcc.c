@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_checksum、CARRY4 的调用。
+// 功能：接收校验和场景下截断 skb：若截断影响已校验部分，调用 __skb_checksum 重新计算校验和并更新 skb->csum。
 // 名称：pskb_trim_rcsum_slow
 // 地址：0xc061dbcc
 // 组件：Linux

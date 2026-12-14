@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_default_pbackfail 的调用。
+// 功能：实现 _IO_str_pbackfail：处理相关业务逻辑；调用 _IO_default_pbackfail，根据条件分支处理，返回处理结果。
 // 名称：_IO_str_pbackfail
 // 地址：0x41dc2a0c
 // 组件：libc-2.30.so

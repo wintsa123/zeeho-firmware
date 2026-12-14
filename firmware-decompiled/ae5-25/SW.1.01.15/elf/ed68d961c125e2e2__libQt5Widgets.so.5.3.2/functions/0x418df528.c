@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_418df1da、FUN_418dea3e。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 QLabel::clear、FUN_418df1da、FUN_418dea3e，返回处理结果。
 // 名称：clear
 // 地址：0x418df528
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_slot_new 的调用。
+// 功能：在通道槽位右侧安装客户端 TLS 处理器并启动协商
 // 名称：aws_channel_setup_client_tls
 // 地址：0x46eeba
 // 组件：libaws-cpp-sdk-core.so

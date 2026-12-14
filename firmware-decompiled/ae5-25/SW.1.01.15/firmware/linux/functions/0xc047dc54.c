@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vma_compute_subtree_gap 的调用。
+// 功能：VMA gap 向上传播：当节点 subtree_gap 改变时沿 vm_rb 父链逐级重算，直到某级值不再变化，保持 mm_rb 树的最大间隙正确。
 // 名称：vma_gap_update
 // 地址：0xc047dc54
 // 组件：Linux

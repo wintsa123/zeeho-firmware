@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setlocale、textdomain 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 setlocale、textdomain、bindtextdomain、bind_textdomain_codeset、FUN_000093ac，使用字符串 "glib20"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00009870
 // 地址：0x9870
 // 组件：gresource

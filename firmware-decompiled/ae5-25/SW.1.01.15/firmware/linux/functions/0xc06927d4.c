@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、kmemdup 的调用。
+// 功能：SA dump 回调：解析请求过滤参数、复制并启动 xfrm_state_walk 遍历。
 // 名称：xfrm_dump_sa
 // 地址：0xc06927d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_empty_filp 的调用。
+// 功能：分配并初始化 file 结构：get_empty_filp 后填充 path、dentry/inode、f_op，按 f_op 支持情况设置 FMODE_CAN_READ/WRITE，返回 file 或错误
 // 名称：alloc_file
 // 地址：0xc0493ba4
 // 组件：Linux

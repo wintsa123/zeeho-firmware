@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 111 · 未确认 98 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 111 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/drivers/ehci-hcd.ko`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-内核模块 · ehci\_port\_handed\_over、show\_usb\_role、ehci\_relinquish\_port。以下功能依据静态注释推断。
+内核模块 · ehci\_handshake、ehci\_reset、ehci\_disable\_ASE。以下功能依据静态注释推断。
 
-- [0x101cc](functions/0x101cc.c) 调用 DataSynchronizationBarrier 执行数据同步屏障。
-- [0x10440](functions/0x10440.c) 当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。
-- [0x104a4](functions/0x104a4.c) 将调用转交给 FUN\_00010444。
+- [0x10024](functions/0x10024.c) 实现 ehci\_handshake：处理相关业务逻辑；调用 DataSynchronizationBarrier，根据条件分支处理，包含循环遍历，读写参数对象字段。
+- [0x1007c](functions/0x1007c.c) 实现 ehci\_reset：清理、释放相关资源或注销对象；调用 DataSynchronizationBarrier，操作全局量 LAB\_000100f6、LAB\_000100fe，根据条件分支处理，包含循环遍历。
+- [0x10150](functions/0x10150.c) 实现 ehci\_disable\_ASE：清理、释放相关资源或注销对象；调用 DataSynchronizationBarrier，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 

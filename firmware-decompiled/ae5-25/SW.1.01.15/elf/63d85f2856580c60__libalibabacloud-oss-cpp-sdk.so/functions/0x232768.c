@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、max_size 的调用。
+// 功能：实现 _M_default_append：设置、写入或发送数据；调用 size、max_size、_M_check_len、_M_allocate、_S_use_relocate，使用字符串 "vector::_M_default_append"，根据条件分支处理，读写参数对象字段。
 // 名称：_M_default_append
 // 地址：0x232768
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_erase 的调用。
+// 功能：按块号擦除 MTD 块：以块大小*块号作为擦除起始地址组装 erase_info，调用 mtd_erase 擦除该块，返回是否成功。
 // 名称：nandmtd_erase_block
 // 地址：0xc04f7224
 // 组件：Linux

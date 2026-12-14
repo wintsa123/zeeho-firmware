@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的插入路径（blk_mq_insert_requests.constprop.0），调用 blk_mq_hctx_mark_pending、blk_mq_run_hw_queue、software_udf。
+// 功能：批量插入请求到 hctx 的 ctx 派发队列：将请求逐个挂入，标记 ctx_map 的 pending 位，并按需运行硬件队列；非法上下文触发 software_udf。
 // 名称：blk_mq_insert_requests.constprop.0
 // 地址：0xc05222dc
 // 组件：Linux

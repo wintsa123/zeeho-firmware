@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::data、std::__cxx11::string::size 的调用。
+// 功能：实现 _M_add_character_class：设置、写入或发送数据；调用 std::__cxx11::string::data、std::__cxx11::string::size、__cxx11::regex_traits<char>::lookup_classname<char_const*>、_RegexMask::_RegexMask、__throw_regex_error，使用字符串 "Invalid character class."，根据条件分支处理。
 // 名称：_M_add_character_class
 // 地址：0x23ad5c
 // 组件：libalibabacloud-oss-cpp-sdk.so

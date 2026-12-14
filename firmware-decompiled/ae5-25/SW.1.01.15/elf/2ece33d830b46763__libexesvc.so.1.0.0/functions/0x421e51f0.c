@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出 QString：先写双引号，再写字符串内容，再写双引号，最后补自动空格。
 // 名称：operator<<
 // 地址：0x421e51f0
 // 组件：libexesvc.so.1.0.0

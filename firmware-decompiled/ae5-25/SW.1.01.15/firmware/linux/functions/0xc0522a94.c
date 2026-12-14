@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __bt_get、HintPreloadData 的调用。
+// 功能：获取 mq 标签的等待重试逻辑：调用 __bt_get 尝试分配，失败时登记等待、触发 hw 队列运行并 io_schedule_timeout 休眠后重新尝试。
 // 名称：bt_get.constprop.0
 // 地址：0xc0522a94
 // 组件：Linux

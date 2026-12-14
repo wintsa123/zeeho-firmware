@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、rpm_suspend 的调用。
+// 功能：安排延迟 runtime 挂起：解析延迟毫秒，检查挂起许可，设置 autosuspend 定时器。
 // 名称：pm_schedule_suspend
 // 地址：0xc058a728
 // 组件：Linux

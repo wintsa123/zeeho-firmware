@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectWidget::ecGetQRCodeUrl：打印接收到的 URL 日志，把入参 std::string 写进 this+0x24 的 QString 成员并回显 ----mUrl。
 // 名称：ecGetQRCodeUrl
 // 地址：0x177d80
 // 组件：libdashclustoractivity.so

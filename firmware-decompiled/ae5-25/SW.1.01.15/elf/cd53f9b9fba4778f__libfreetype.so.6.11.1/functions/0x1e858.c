@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Render_Glyph_Internal、FT_Glyph_Transform 的调用。
+// 功能：实现 FT_Glyph_To_Bitmap：处理相关业务逻辑；调用 memset、FUN_0001e640、FT_Render_Glyph_Internal、FT_Glyph_Transform、FUN_0001e550，操作全局量 LAB_0001e966、LAB_0001e91e，根据条件分支处理，读写参数对象字段。
 // 名称：FT_Glyph_To_Bitmap
 // 地址：0x1e858
 // 组件：libfreetype.so.6.11.1

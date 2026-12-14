@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 __android_log_bswrite：输出日志或调试信息；调用 strlen，操作全局量 DAT_421b410c。
 // 名称：__android_log_bswrite
 // 地址：0x421a1860
 // 组件：liblog.so

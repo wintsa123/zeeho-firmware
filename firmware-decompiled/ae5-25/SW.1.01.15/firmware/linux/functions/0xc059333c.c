@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ExclusiveAccess 的调用。
+// 功能：输出 zram 写失败次数统计。
 // 名称：failed_writes_show
 // 地址：0xc059333c
 // 组件：Linux

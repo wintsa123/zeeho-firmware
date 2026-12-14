@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00032fb8、FUN_0002be7c、FUN_0002d298、FUN_00032d88、FUN_000204c8，使用字符串 "Failed to parse own netAccessKey"，并访问全局量 LAB_000344b0，根据条件分支处理。
 // 名称：FUN_00034458
 // 地址：0x34458
 // 组件：wpa_supplicant

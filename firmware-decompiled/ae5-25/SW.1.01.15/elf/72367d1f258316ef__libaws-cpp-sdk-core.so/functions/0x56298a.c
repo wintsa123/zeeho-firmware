@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc 的调用。
+// 功能：创建 UTF-8 解码器实例：以零初始化分配 0x18 字节，保存分配器，若传入初始状态则复制其两个状态字段。
 // 名称：aws_utf8_decoder_new
 // 地址：0x56298a
 // 组件：libaws-cpp-sdk-core.so

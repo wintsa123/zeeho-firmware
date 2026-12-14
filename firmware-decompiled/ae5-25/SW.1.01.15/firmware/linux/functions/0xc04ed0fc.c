@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：debugfs u32 属性写回调：把 32 位值写入 i_private 指向的存储位置。
 // 名称：debugfs_u32_set
 // 地址：0xc04ed0fc
 // 组件：Linux

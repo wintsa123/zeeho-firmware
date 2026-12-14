@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_input_device_id、direct_calloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb_input_device_id、direct_calloc、direct_messages_warn、IDirectFBInputDevice_Construct，使用字符串 "GetInputDevice_Callback"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00034d18
 // 地址：0x34d18
 // 组件：libdirectfb-1.6.so.0.3.0

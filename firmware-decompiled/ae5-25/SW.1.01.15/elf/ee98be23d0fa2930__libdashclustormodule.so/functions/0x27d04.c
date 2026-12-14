@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00027cf6。
+// 功能：返回 vector<unsigned char> 中第 param_2 个元素的地址。
 // 名称：atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // 地址：0x27d04
 // 组件：libdashclustormodule.so

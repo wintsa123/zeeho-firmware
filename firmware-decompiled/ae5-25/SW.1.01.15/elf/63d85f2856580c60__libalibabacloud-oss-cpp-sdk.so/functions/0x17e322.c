@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __type___ 的调用。
+// 功能：实现 __invoke<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_b…：解析输入并执行相应处理流程；调用 __type___。
 // 名称：__invoke<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>
 // 地址：0x17e322
 // 组件：libalibabacloud-oss-cpp-sdk.so

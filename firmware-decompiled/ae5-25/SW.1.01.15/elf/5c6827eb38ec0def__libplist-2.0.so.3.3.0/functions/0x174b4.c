@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type 的调用。
+// 功能：实现 plist_array_next_item：处理相关业务逻辑；调用 plist_get_node_type、FUN_00018340，根据条件分支处理，读写参数对象字段。
 // 名称：plist_array_next_item
 // 地址：0x174b4
 // 组件：libplist-2.0.so.3.3.0

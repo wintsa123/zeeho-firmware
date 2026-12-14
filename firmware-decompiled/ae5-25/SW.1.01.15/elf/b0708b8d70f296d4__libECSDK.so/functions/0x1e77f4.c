@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_find、sk_value 的调用。
+// 功能：实现 X509_OBJECT_retrieve_match：检查条件或比较数据并返回判断结果；调用 sk_find、sk_value、sk_num、X509_subject_name_cmp、X509_CRL_cmp，操作全局量 LAB_001e7838，根据条件分支处理，包含循环遍历。
 // 名称：X509_OBJECT_retrieve_match
 // 地址：0x1e77f4
 // 组件：libECSDK.so

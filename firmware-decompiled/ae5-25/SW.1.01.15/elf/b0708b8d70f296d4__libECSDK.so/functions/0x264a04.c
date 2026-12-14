@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__gnu_cxx::__snprintf_lite 的调用。
+// 功能：实现 __throw_out_of_range_fmt：构造异常对象并抛出异常；调用 std::__throw_out_of_range_fmt、strlen、__gnu_cxx::__snprintf_lite、__cxa_allocate_exception、gettext，返回处理结果。
 // 名称：__throw_out_of_range_fmt
 // 地址：0x264a04
 // 组件：libECSDK.so

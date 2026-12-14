@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、OBJ_obj2nid 的调用。
+// 功能：实现 CMS_EncryptedData_set1_key：设置、写入或发送数据；调用 ERR_put_error、OBJ_obj2nid、ASN1_item_new、OBJ_nid2obj、FUN_0009b994，使用字符串 "crypto/cms/cms_enc.c"，并访问全局量 DAT_001c7228，根据条件分支处理。
 // 名称：CMS_EncryptedData_set1_key
 // 地址：0x9b9f4
 // 组件：libcrypto.so.1.1

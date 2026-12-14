@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、memcpy 的调用。
+// 功能：QList<SpMaskBackground*> 写时复制扩容：detach 数据块并用 memcpy 搬移指针段，旧块引用归零时释放。
 // 名称：detach_helper_grow
 // 地址：0x8d384
 // 组件：libsetupviews.so.1.0.0

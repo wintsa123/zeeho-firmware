@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettext、g_printerr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gettext、g_printerr、g_str_has_suffix、slash、strstr，使用字符串 "Empty path given. "，并访问全局量 DAT_0000c7f8，根据条件分支处理。
 // 名称：FUN_000099b8
 // 地址：0x99b8
 // 组件：gsettings

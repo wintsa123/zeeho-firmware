@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的申请路径（fuse_request_free），调用 kmem_cache_free。
+// 功能：释放 fuse_req：若参数与页数组不在对象内嵌区则分别 kfree，随后把请求对象归还 fuse_req 缓存。
 // 名称：fuse_request_free
 // 地址：0xc04df770
 // 组件：Linux

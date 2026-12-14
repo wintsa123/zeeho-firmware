@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_ehash_insert、inet_csk_destroy_sock 的调用。
+// 功能：在不进入监听表的情况下把套接字插入 ehash，若失败调用 inet_csk_destroy_sock 回收，成功则更新协议 inuse 计数。
 // 名称：inet_ehash_nolisten
 // 地址：0xc0659da8
 // 组件：Linux

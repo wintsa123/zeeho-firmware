@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectoryEntry::DirectoryEntry、std::__cxx11::stringstream::stringstream 的调用。
+// 功能：根据 dirent 拼接完整路径，用 stat 读取元数据并按文件类型标志区分目录、符号链接与普通文件，填充目录项及文件大小；失败时输出错误日志。
 // 名称：ParseFileInfo
 // 地址：0x3ac160
 // 组件：libaws-cpp-sdk-core.so

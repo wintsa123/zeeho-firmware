@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::arg、QDir::entryList 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_000168b8、QString::arg、FUN_000155ae、QDir::entryList、FUN_000169e6，使用字符串 "clip_%1.%2"，并访问全局量 DAT_00017892，根据条件分支处理。
 // 名称：FUN_000161fc
 // 地址：0x161fc
 // 组件：libqtmedia_audioengine.so

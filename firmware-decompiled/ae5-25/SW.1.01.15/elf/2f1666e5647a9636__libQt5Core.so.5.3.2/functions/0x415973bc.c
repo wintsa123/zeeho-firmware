@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex::lock、QMapDataBase::createNode 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMutex::lock、FUN_41597334、FUN_4159500e、operator_new、FUN_415964ec，操作全局量 DAT_4178d808、LAB_41597416，根据条件分支处理，包含循环遍历。
 // 名称：FUN_415973bc
 // 地址：0x415973bc
 // 组件：libQt5Core.so.5.3.2

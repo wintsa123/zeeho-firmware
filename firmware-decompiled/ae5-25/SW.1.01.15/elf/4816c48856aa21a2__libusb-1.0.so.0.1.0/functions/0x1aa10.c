@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar2 偏移 0x14 处的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、pthread_mutex_unlock、FUN_0001707c、FUN_0001a978、FUN_00013230，使用字符串 "op_handle_events"，并访问全局量 LAB_0001ab22，根据条件分支处理。
 // 名称：FUN_0001aa10
 // 地址：0x1aa10
 // 组件：libusb-1.0.so.0.1.0

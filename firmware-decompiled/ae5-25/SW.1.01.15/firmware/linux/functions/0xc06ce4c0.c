@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：可被杀信号打断的写信号量慢路径(rwsem_down_write_failed_killable)：先撤销失败尝试并把 waiter 入队，尝试调整计数/唤醒读者争取写锁；循环以 TASK_KILLABLE(0x82)、enableIRQinterrupts、schedule() 等待写锁；若在等待中被致命信号打断则摘除 waiter 并返回错误，获得写锁后返回 sem 指针。
 // 名称：rwsem_down_write_failed_killable
 // 地址：0xc06ce4c0
 // 组件：Linux

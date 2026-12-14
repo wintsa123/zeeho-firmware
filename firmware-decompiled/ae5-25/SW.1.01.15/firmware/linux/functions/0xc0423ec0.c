@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：解除 ptrace 关联：清空被追踪任务 ptrace 指针、断开 ptraced 链表、释放 cred，处理 jobctl pending/trapping 并唤醒任务。
 // 名称：__ptrace_unlink
 // 地址：0xc0423ec0
 // 组件：Linux

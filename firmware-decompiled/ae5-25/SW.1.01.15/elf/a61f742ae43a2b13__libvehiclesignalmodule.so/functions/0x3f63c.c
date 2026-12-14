@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、erase 的调用。
+// 功能：将分片移入 pending 集合：加锁后从 queued 集合移除，再写入 pending 映射。
 // 名称：AddPendingPart
 // 地址：0x3f63c
 // 组件：libvehiclesignalmodule.so

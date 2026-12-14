@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：runtime resume 入口：若带 RPM_ASYNC 标志则递增 usage_count，随后关中断调用 rpm_resume 执行恢复。
 // 名称：__pm_runtime_resume
 // 地址：0xc058ad68
 // 组件：Linux

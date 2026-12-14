@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _State_impl 的调用。
+// 功能：将封装日志同步调用元组的 _Invoker（绑定 LogSynchronizationData*、shared_ptr<ofstream>、string 和 bool）包装为 std::thread::_State_impl 并在堆上分配，返回 unique_ptr<_State> 供日志线程启动。
 // 名称：_S_make_state<std::thread::_Invoker<std::tuple<void(*)(Aws::Utils::Logging::DefaultLogSystem::LogSynchronizationData*,std::shared_ptr<std::ostream>,std::__cxx11::string_const&,bool),Aws::Utils::Logging::DefaultLogSystem::LogSynchronizationData*,std::shared_ptr<std::ofstream>,std::__cxx11::string,bool>>>
 // 地址：0x3c09e4
 // 组件：libaws-cpp-sdk-core.so

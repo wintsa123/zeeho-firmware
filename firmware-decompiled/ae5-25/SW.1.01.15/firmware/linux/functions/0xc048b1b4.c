@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_block_constprop_0、slabs_destroy 的调用。
+// 功能：排空一个 per-CPU slab 数组：free_block 释放数组内所有对象并收集待销毁 slab，随后 slabs_destroy 处理并清零计数
 // 名称：do_drain
 // 地址：0xc048b1b4
 // 组件：Linux

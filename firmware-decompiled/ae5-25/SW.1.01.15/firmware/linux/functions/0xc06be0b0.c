@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipip6_tunnel_lookup_constprop_0、ipv6_chk_prefix 的调用。
+// 功能：接收SIT(IPv6-in-IPv6)报文：按地址查隧道、校验IPv6前缀，剥离外层后netif_rx送入IPv6协议栈。
 // 名称：ipip6_rcv
 // 地址：0xc06be0b0
 // 组件：Linux

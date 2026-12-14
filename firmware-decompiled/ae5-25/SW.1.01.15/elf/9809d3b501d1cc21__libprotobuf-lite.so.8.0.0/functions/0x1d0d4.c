@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 GetRepeatedDouble：查询、读取或获取所需数据；调用 google::protobuf::internal::ExtensionSet::GetRepeatedDouble、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage，使用字符串 "google/protobuf/extension_set.cc"，并访问全局量 LAB_0001d130，根据条件分支处理。
 // 名称：GetRepeatedDouble
 // 地址：0x1d0d4
 // 组件：libprotobuf-lite.so.8.0.0

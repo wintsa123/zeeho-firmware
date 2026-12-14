@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_IsBtControlLps、rtw_is_wmmps_mode 的调用。
+// 功能：实现 LPS_Leave：处理相关业务逻辑；调用 rtw_btcoex_IsBtControlLps、rtw_is_wmmps_mode、sprintf、rtw_set_ps_mode、rtw_fw_ps_state，使用字符串 "WMMPS_BUSY"，根据条件分支处理，读写参数对象字段。
 // 名称：LPS_Leave
 // 地址：0x435a8
 // 组件：8733bs.ko

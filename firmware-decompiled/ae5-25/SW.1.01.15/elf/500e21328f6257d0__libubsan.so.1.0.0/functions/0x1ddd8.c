@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001fa78、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_00018690，使用字符串 "ReportFile::Write() can\'t output requested b…"，并访问全局量 DAT_00055384，根据条件分支处理。
 // 名称：FUN_0001ddd8
 // 地址：0x1ddd8
 // 组件：libubsan.so.1.0.0

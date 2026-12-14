@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_disable_timestamp 的调用。
+// 功能：关闭 socket 时间戳：清除指定时间戳标志位，若所有时间戳均不再使用则关闭全局 static key。
 // 名称：sock_disable_timestamp
 // 地址：0xc0618600
 // 组件：Linux

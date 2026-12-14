@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：蓝牙线程异常终止时通过 mBTSrv_ServiceCBK 通知服务层 BT_ERROR(0x105) 与 RESET_FINISHED(0x112) 两个事件。
 // 名称：AT_INDICATE_THREAD_DEAD
 // 地址：0x3cb90
 // 组件：libbt-ipc.so

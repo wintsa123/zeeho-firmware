@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：弹出 aws_array_list 的最后一个元素并长度减一，对已移除槽位清零。
 // 名称：FUN_0040c27c
 // 地址：0x40c27c
 // 组件：libaws-cpp-sdk-core.so

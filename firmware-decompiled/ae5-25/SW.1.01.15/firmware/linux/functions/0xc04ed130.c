@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：debugfs unsigned long 属性读回调：读取存储值并零扩展为 64 位写入结果缓冲。
 // 名称：debugfs_ulong_get
 // 地址：0xc04ed130
 // 组件：Linux

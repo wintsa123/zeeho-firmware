@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：静态初始化优先队列容器数组列表：绑定调用方 raw_array 与 item_count*item_size 容量，长度清零，溢出触发断言
 // 名称：FUN_00578bb8
 // 地址：0x578bb8
 // 组件：libaws-cpp-sdk-core.so

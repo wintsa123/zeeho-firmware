@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：向 QDebug 流输出带双引号的 QString 并补分隔空格。
 // 名称：operator<<
 // 地址：0x3699c
 // 组件：libbluetoothmodule.so

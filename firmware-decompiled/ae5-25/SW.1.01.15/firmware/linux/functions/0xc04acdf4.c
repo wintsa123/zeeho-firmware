@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rw_verify_area、splice_direct_to_actor 的调用。
+// 功能：do_splice_direct 的封装：构造 splice_desc（偏移=param_5、长度=param_6、SPLICE_F_MORE），检查目标 inode 可写(O_WRONLY 类标志，否则 -EBADF)及是否追加模式/不可写(-EINVAL)，rw_verify_area 验证写区间后调用 splice_direct_to_actor，成功后仅更新输入偏移参数。
 // 名称：do_splice_direct
 // 地址：0xc04acdf4
 // 组件：Linux

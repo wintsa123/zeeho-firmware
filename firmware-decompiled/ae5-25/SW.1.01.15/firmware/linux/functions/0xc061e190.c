@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_maybe_pull_tail、skb_partial_csum_set 的调用。
+// 功能：为已定位的 IPv4/IPv6 上层设置部分校验和：TCP 拉取 20~60 字节传输头并设置 16 字节校验和字段，UDP 拉取 8 字节并设置 6 字节校验和字段，返回数据起始偏移或 -EPROTO(-71)。
 // 名称：skb_checksum_setup_ip
 // 地址：0xc061e190
 // 组件：Linux

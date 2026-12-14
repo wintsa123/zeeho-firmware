@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_reset_probe、blkid_probe_reset_buffers 的调用。
+// 功能：实现 blkid_probe_set_device：设置、写入或发送数据；调用 blkid_reset_probe、blkid_probe_reset_buffers、close、blkid_free_probe、posix_fadvise64，使用字符串 "%d: %s: %8s:"，并访问全局量 LAB_0001b14e，根据条件分支处理。
 // 名称：blkid_probe_set_device
 // 地址：0x1af5c
 // 组件：libblkid.so.1.1.0

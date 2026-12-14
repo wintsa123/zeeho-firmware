@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断字节是否为 ASCII 字母（大小写），是返回1否则0。
 // 名称：aws_isalpha
 // 地址：0x55f786
 // 组件：libaws-cpp-sdk-core.so

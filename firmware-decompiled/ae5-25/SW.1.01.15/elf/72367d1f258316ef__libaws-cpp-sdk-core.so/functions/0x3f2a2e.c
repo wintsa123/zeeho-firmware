@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、_M_ptr 的调用。
+// 功能：释放 unique_ptr<aws_signable, function<void(aws_signable*)>> 的所有权：取出内部指针并把存储置空，不调用删除器。
 // 名称：release
 // 地址：0x3f2a2e
 // 组件：libaws-cpp-sdk-core.so

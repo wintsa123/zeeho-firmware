@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_IsFeatureAvailable、gcoHAL_Get2DEngine 的调用。
+// 功能：实现 gcoSURF_Blit：处理相关业务逻辑；调用 block、gcoHAL_IsFeatureAvailable、FUN_0002f150、FUN_00028d54、FUN_00033918，操作全局量 DAT_00055534、LAB_00021e1c，根据条件分支处理，包含循环遍历。
 // 名称：gcoSURF_Blit
 // 地址：0x21d98
 // 组件：libGAL.so

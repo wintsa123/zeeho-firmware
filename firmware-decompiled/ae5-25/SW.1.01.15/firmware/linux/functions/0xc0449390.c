@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ntp_clear、ntp_get_next_leap 的调用。
+// 功能：刷新 timekeeper 派生数据：处理 NTP 清除标志、下一个闰秒、raw/monotonic 累加值，调用 update_vsyscall、通知链和 update_fast_timekeeper 并同步影子副本。
 // 名称：timekeeping_update
 // 地址：0xc0449390
 // 组件：Linux

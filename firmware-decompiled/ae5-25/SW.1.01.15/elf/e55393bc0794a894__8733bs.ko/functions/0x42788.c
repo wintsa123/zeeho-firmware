@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_ips_pwr_down 的调用。
+// 功能：实现 _ips_enter：处理相关业务逻辑；调用 printk、rtw_ips_pwr_down，使用字符串 "%s%sRTW: ==>ips_enter cnts:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：_ips_enter
 // 地址：0x42788
 // 组件：8733bs.ko

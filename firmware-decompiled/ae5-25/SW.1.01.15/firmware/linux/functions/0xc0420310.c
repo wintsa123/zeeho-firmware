@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 complete、do_exit 的调用。
+// 功能：内核线程退出辅助：调用 complete 唤醒等待者后执行 do_exit 结束线程。
 // 名称：complete_and_exit
 // 地址：0xc0420310
 // 组件：Linux

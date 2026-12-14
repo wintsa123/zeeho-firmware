@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_get_flags、ERR_put_error 的调用。
+// 功能：实现 BN_mod_exp_mont_word：处理相关业务逻辑；调用 BN_get_flags、ERR_put_error、BN_is_odd、FUN_001714bc、BN_num_bits，使用字符串 "crypto/bn/bn_exp.c"，并访问全局量 LAB_0008d66c，根据条件分支处理。
 // 名称：BN_mod_exp_mont_word
 // 地址：0x8d50c
 // 组件：libcrypto.so.1.1

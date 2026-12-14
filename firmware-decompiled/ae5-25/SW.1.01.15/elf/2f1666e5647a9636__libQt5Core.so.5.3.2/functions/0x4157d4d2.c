@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：实现 defaultRoleNames：初始化全局对象并登记析构回调；调用 QAbstractItemModelPrivate::defaultRoleNames、DataMemoryBarrier、__cxa_guard_acquire、FUN_41580048、__cxa_guard_release，使用字符串 "display"，并访问全局量 DAT_4178d7a4，根据条件分支处理。
 // 名称：defaultRoleNames
 // 地址：0x4157d4d2
 // 组件：libQt5Core.so.5.3.2

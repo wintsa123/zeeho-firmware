@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 iVar1 偏移 0x28 处的操作。
+// 功能：实现 afc_file_truncate：处理相关业务逻辑；调用 pthread_mutex_lock、FUN_0001a3dc、pthread_mutex_unlock、FUN_0001a4c8，根据条件分支处理，读写参数对象字段。
 // 名称：afc_file_truncate
 // 地址：0x1b200
 // 组件：libimobiledevice-1.0.so.6.0.1

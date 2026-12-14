@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTest::Passed、FormatBool_abi_cxx11_ 的调用。
+// 功能：发送 "event=TestProgramEnd&passed=..." 行并关闭流式连接。
 // 名称：OnTestProgramEnd
 // 地址：0xbc410
 // 组件：libtesting-resources.so

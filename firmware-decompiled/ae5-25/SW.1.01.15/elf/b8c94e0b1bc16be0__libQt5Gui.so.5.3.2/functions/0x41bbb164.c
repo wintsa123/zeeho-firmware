@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41bbb118。
+// 功能：实现 row：处理相关业务逻辑；调用 QStandardItem::row、FUN_41bbb118，返回处理结果。
 // 名称：row
 // 地址：0x41bbb164
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::style、QWidget::setFocusPolicy 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QWidget::style、QWidget::setFocusPolicy、QSizePolicy::setControlType、QWidget::setSizePolicy、QWidget::setAttribute，读写参数对象字段。
 // 名称：FUN_418bedcc
 // 地址：0x418bedcc
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 of_css、mutex_lock 的调用。
+// 功能：读 cgroup.freezer 状态：遍历 css 子树判断是否存在正在冻结/已冻结任务，据此输出 FROZEN、FREEZING 或 THAWED 字符串并换行。
 // 名称：freezer_read
 // 地址：0xc045b700
 // 组件：Linux

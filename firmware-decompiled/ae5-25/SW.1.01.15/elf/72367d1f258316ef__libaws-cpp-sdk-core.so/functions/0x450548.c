@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：返回 HTTP 流所属连接指针
 // 名称：aws_http_stream_get_connection
 // 地址：0x450548
 // 组件：libaws-cpp-sdk-core.so

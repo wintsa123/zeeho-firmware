@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RemoteCall::callFuncId、audioPrint 的调用。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 ClientTrack::stop、pthread_mutex_lock、RemoteCall::callFuncId、audioPrint、pthread_mutex_unlock，使用字符串 "<3>[%s %s %s %d] ERR:"，根据条件分支处理，读写参数对象字段。
 // 名称：stop
 // 地址：0x27c7c
 // 组件：libasclient.so.2.14.4

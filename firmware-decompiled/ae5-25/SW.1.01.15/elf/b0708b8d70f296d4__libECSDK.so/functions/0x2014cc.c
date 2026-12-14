@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、BN_CTX_new 的调用。
+// 功能：实现 ec_GF2m_simple_is_on_curve：检查条件或比较数据并返回判断结果；调用 EC_POINT_is_at_infinity、BN_CTX_new、BN_CTX_start、BN_CTX_get、BN_CTX_end，操作全局量 LAB_00201570、LAB_00201562，根据条件分支处理，读写参数对象字段。
 // 名称：ec_GF2m_simple_is_on_curve
 // 地址：0x2014cc
 // 组件：libECSDK.so

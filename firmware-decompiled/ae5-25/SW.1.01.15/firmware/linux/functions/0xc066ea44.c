@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tcp_ca_find_autoload、ns_capable 的调用。
+// 功能：套接字级设置拥塞控制算法：检查权限后按名查找/加载 ca，替换时先清理旧算法并清零私有区，再初始化新算法并更新 ops。
 // 名称：tcp_set_congestion_control
 // 地址：0xc066ea44
 // 组件：Linux

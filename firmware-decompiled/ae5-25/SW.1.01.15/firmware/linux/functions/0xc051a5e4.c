@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的初始化路径（blk_pm_runtime_init），调用 pm_runtime_set_autosuspend_delay、__pm_runtime_use_autosuspend。
+// 功能：初始化块队列的运行时电源管理：绑定设备、把 rpm_status 设为 ACTIVE，并配置自动挂起延迟与启用标志。
 // 名称：blk_pm_runtime_init
 // 地址：0xc051a5e4
 // 组件：Linux

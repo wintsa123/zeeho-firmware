@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000337a0、FUN_000338a0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、FUN_000338a0、FUN_00023998，使用字符串 "DPP: Retry Authentication Response after time…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00069eb4
 // 地址：0x69eb4
 // 组件：hostapd

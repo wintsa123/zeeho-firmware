@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_first_postorder、rb_next_postorder 的调用。
+// 功能：清空整个 dmem 池：遍历红黑树全部条目调用 dmem_put 释放，最后释放池结构并把全局槽位置空
 // 名称：dmem_invalidate_pool
 // 地址：0xc048fee8
 // 组件：Linux

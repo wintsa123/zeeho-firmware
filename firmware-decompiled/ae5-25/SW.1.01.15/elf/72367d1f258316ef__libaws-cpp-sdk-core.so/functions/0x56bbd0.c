@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getrlimit64、aws_fatal_assert 的调用。
+// 功能：获取进程可用的文件描述符软限制：清零 rlimit 结构并调用 getrlimit64(RLIMIT_NOFILE)，失败触发致命断言，返回 rlim_cur 低 32 位值。
 // 名称：aws_get_soft_limit_io_handles
 // 地址：0x56bbd0
 // 组件：libaws-cpp-sdk-core.so

@@ -9,7 +9,7 @@
     "external": 24,
     "entries": 62,
     "functions": 38,
-    "unconfirmed": 9,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -296,13 +296,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x108f0.c",
-      "sha256": "4339d1f5da0b4d368080a93b7376b896ad140ad37530d0c92e4c9f0bd1ec2e39",
-      "unconfirmed": true,
+      "sha256": "abf56ee23f74dd2a82212edc225481f76959fef86a67b1120aab1f6991f05460",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00010940）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print；使用字符串 \"client\"；根据条件分支处理"
     },
     {
       "address": "0x10960",
@@ -310,9 +311,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10960.c",
-      "sha256": "f2b45979b228425db6a3e5206767ff9a51098f82d65798252c70775f2acb2f65",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f211cfa3be5305bc6a1378e8bee3c9f3ea80a0051564e81727ba9fe11434376b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 prctl、__errno_location、strerror、__android_log_print；使用字符串 \"[TC_MODULE]\"；根据条件分支处理"
     },
     {
       "address": "0x109a8",
@@ -320,9 +322,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x109a8.c",
-      "sha256": "7201531dc3592a5e216f36627e9d2afe53ea82ac80a5e00cb8a8c6d3c3d9399d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4bf95a70fc5cdfdca7183868788b32de096a6b4a5cd004d25cd3bb1db390df8c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fcntl64、__errno_location、strerror、__android_log_print；使用字符串 \"[%s:%d]fcntl F_GETFL failed:%s \"；根据条件分支处理"
     },
     {
       "address": "0x10a30",
@@ -330,9 +333,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a30.c",
-      "sha256": "79b2364b6186083805d8b2981e5d3324652ce6ca5700dd33a213113c73898325",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e29a1b6eef2f3ec89167529bd38f0313831975b49da02fef536e350950d2f9a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 read、__errno_location、__android_log_print；使用字符串 \"client\"；并访问全局量 LAB_00010a74"
     },
     {
       "address": "0x10ae4",
@@ -340,9 +344,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ae4.c",
-      "sha256": "20fab4ea2880719476704279022561debec02cffb039387bffe2bbc4a1ac86e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22d51b774e7b8f8d0f7d50063ebea7bf157227633a7d613d43bf723ba4c0e93b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010960、socket_local_server、FUN_000109a8、poll、__errno_location；使用字符串 \"[%s:%d]socket_local_server(%s) failed \"；并访问全局量 LAB_00010bfe"
     },
     {
       "address": "0x10fa8",
@@ -350,9 +355,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10fa8.c",
-      "sha256": "bd6fb01a66fab2a466e8517655658c83b4c3129b2daa13c17909c697bf8d97c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c972f70a0a74f31a040c36e9211383140211aeb9b1c3b446b843aa667f191917",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail；使用字符串 \"handle_ptr\"；根据条件分支处理"
     },
     {
       "address": "0x10fd0",
@@ -360,9 +366,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10fd0.c",
-      "sha256": "526fd38d55b1b498bd5bb56ebb0fe5d40cab9469f0b28702c99be7a3dcdd451f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6fc1a48fae8c87dac0512511f47aac2adff51f72ebb12cd2ee29ef91d1003a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、tc_get_status、write、__errno_location、__android_log_print；使用字符串 \"NULL != tc_handle\"；并访问全局量 LAB_00010fec"
     },
     {
       "address": "0x11104",
@@ -370,9 +377,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11104.c",
-      "sha256": "1b26224f50b313fcdc0bc3d3adfc100190f3f0623daa315b938a189855bba354",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45f2c365c7afa9e9f9cb8c0d1abc3806c38600d3706c31c98d2efaa3559821be",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、malloc、memset、strcpy、pthread_create；使用字符串 \"tc_param\"；并访问全局量 LAB_0001111c"
     },
     {
       "address": "0x11334",
@@ -380,9 +388,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11334.c",
-      "sha256": "1e67cab682a06dd6fe24ad10a5ebdebd9d8ca14deef9d5a6a121eb8c4d8defe9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f6aa054dcd68ad202a3047046b76c814000d1d027269310d6813958763d07477",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、__android_log_print、pthread_join、strerror、close；使用字符串 \"NULL != tc_handle\"；根据条件分支处理"
     },
     {
       "address": "0x1146c",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHeaderView::sortIndicatorOrder、sortByColumn 的调用。
+// 功能：实现 sortByColumn：复制、移动或整理数据；调用 QTreeView::sortByColumn、QHeaderView::sortIndicatorOrder，读写参数对象字段，返回处理结果。
 // 名称：sortByColumn
 // 地址：0x4193ce3c
 // 组件：libQt5Widgets.so.5.3.2

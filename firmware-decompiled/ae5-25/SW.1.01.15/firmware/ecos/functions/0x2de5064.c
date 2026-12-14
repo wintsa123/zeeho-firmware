@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 != 0。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02d10ba6、FUN_ram_02e6c14e、FUN_ram_02d1b476、FUN_ram_02e6869e、FUN_ram_02d1b5be，使用字符串 "[%s], malloc fail "，并访问全局量 LAB_ram_02de50ae，根据条件分支处理。
 // 名称：FUN_ram_02de5064
 // 地址：0x2de5064
 // 组件：eCos

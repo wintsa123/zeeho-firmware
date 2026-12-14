@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap、unique_ptr 的调用。
+// 功能：实现 _M_do_set：设置、写入或发送数据；调用 std::__future_base::_State_baseV2::_M_do_set、operator、swap、unique_ptr，读写参数对象字段，返回处理结果。
 // 名称：_M_do_set
 // 地址：0x2b164c
 // 组件：libaws-cpp-sdk-s3.so

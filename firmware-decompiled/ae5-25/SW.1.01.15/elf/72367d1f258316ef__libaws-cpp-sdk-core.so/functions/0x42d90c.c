@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：获取 H1 连接统计对象：断言调用方位于连接通道线程，返回连接内嵌在 offset 0x138 的统计结构指针
 // 名称：aws_h1_connection_get_statistics
 // 地址：0x42d90c
 // 组件：libaws-cpp-sdk-core.so

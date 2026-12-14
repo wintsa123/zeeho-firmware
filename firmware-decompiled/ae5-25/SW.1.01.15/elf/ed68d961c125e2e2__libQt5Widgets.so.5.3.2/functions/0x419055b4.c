@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::setParent、QLayout::removeWidget 的调用。
+// 功能：实现 replaceScrollBar：处理相关业务逻辑；调用 QAbstractScrollAreaPrivate::replaceScrollBar、QWidget::setParent、QLayout::removeWidget、QBoxLayout::insertWidget、QWidget::isVisibleTo，使用字符串 "1_q_hslide(int)"，根据条件分支处理，读写参数对象字段。
 // 名称：replaceScrollBar
 // 地址：0x419055b4
 // 组件：libQt5Widgets.so.5.3.2

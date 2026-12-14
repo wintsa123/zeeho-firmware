@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BUF_MEM_new、BUF_MEM_free 的调用。
+// 功能：实现 TXT_DB_read：查询、读取或获取所需数据；调用 BUF_MEM_new、BUF_MEM_free、BUF_MEM_grow、CRYPTO_malloc、OPENSSL_sk_new_null，使用字符串 "crypto/txt_db/txt_db.c"，并访问全局量 LAB_00154dc4，根据条件分支处理。
 // 名称：TXT_DB_read
 // 地址：0x154bb4
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、memcpy 的调用。
+// 功能：实现 cms_EncryptedContent_init：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_malloc、memcpy、OBJ_nid2obj，使用字符串 "cms_enc.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cms_EncryptedContent_init
 // 地址：0x21aba4
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DM_SendMessage 的调用。
+// 功能：实现 DM_SendMessageAMphandle：输出日志或调试信息；调用 block、DM_SendMessage，根据条件分支处理，读写参数对象字段。
 // 名称：DM_SendMessageAMphandle
 // 地址：0x2601bc
 // 组件：libGbtsTask.so

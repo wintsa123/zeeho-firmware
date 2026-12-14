@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CDDA_IF_Finalize、DI_IF_DisableServoFillBuffer 的调用。
+// 功能：实现 CDDA_Finalize：清理、释放相关资源或注销对象；调用 spdiscplayer::DiscPlayer::CDDA_Finalize、CDDA_IF_Finalize、DI_IF_DisableServoFillBuffer、FUN_00037918，根据条件分支处理，返回处理结果。
 // 名称：CDDA_Finalize
 // 地址：0x379ec
 // 组件：libdiscplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_map_allocator、deallocate 的调用。
+// 功能：_Deque_base 的 _M_deallocate_map：取得 map 分配器并 deallocate 用于存放节点指针的指针数组。
 // 名称：_M_deallocate_map
 // 地址：0x344a0c
 // 组件：libaws-cpp-sdk-core.so

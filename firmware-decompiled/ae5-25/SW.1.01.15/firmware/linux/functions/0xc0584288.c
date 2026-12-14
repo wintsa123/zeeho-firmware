@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、kstrdup 的调用。
+// 功能：取得设备节点名：依次尝试 device_type/class 的 devnode 回调，否则用设备名并把 '!' 替换为 '/'。
 // 名称：device_get_devnode
 // 地址：0xc0584288
 // 组件：Linux

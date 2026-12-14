@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_trusted、X509_get0_trust_objects 的调用。
+// 功能：实现 X509_aux_print：输出日志或调试信息；调用 X509_trusted、X509_get0_trust_objects、X509_get0_reject_objects、BIO_printf、OPENSSL_sk_num，使用字符串 "%*sNo Trusted Uses. "，根据条件分支处理，包含循环遍历。
 // 名称：X509_aux_print
 // 地址：0x15a034
 // 组件：libcrypto.so.1.1

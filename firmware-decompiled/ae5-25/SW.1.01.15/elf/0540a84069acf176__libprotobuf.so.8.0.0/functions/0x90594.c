@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_unique_pos、std::_Rb_tree_decrement 的调用。
+// 功能：实现 _M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<google::protobuf::FieldDescri…：处理相关业务逻辑；调用 std::tuple<> >、std::tuple<google::protobuf::FieldDescriptor_const*const&>,std::tuple<>>、operator_new、_M_get_insert_unique_pos、operator_delete，操…
 // 名称：_M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<google::protobuf::FieldDescriptor_const*const&>,std::tuple<>>
 // 地址：0x90594
 // 组件：libprotobuf.so.8.0.0

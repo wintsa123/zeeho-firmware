@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_thread_join_all_managed、aws_unregister_error_info 的调用。
+// 功能：清理 aws-c-common 库：仅在已初始化时执行，等待所有受管线程结束，注销错误和日志主题信息、清理 JSON 模块并关闭 libnuma 句柄。
 // 名称：aws_common_library_clean_up
 // 地址：0x560018
 // 组件：libaws-cpp-sdk-core.so

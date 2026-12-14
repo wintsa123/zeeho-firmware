@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::OssResumableBaseRequest::ObjectSize、AlibabaCloud::OSS::OssResumableBaseRequest::PartSize 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::OssResumableBaseRequest::ObjectSize、AlibabaCloud::OSS::OssResumableBaseRequest::PartSize、FUN_00213d20、FUN_00223462、std::__cxx11::string::string，操作全局量 PTR_FUN_00213d88_1_00274d58，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00220368
 // 地址：0x220368
 // 组件：libalibabacloud-oss-cpp-sdk.so

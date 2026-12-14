@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、_rtw_memset 的调用。
+// 功能：实现 rtw_set_key：设置、写入或发送数据；调用 dbg_rtw_zmalloc、_rtw_memset、printk、algorithm、keyid，使用字符串 "rtw_set_key"，按多分支选择处理路径，读写参数对象字段。
 // 名称：rtw_set_key
 // 地址：0x28c5c
 // 组件：8821cs.ko

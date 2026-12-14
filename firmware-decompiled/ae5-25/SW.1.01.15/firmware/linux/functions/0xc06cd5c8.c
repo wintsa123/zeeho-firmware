@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bit_waitqueue、prepare_to_wait 的调用。
+// 功能：慢路径等待 atomic_t 变为0：用 bit_waitqueue(地址,0) 取等待队列，在栈上构造 wait_bit_key(地址、超时-1)，循环 prepare_to_wait 加入队列并检查 *atomic==0，为0则返回0；否则调用 action(param_2) 等待，action 返回非0则返回该值，最后 finish_wait。
 // 名称：out_of_line_wait_on_atomic_t
 // 地址：0xc06cd5c8
 // 组件：Linux

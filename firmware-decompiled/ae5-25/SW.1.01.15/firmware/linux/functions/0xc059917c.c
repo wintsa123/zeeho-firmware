@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、scsi_execute_req_flags 的调用。
+// 功能：发送 TEST UNIT READY 命令检查设备就绪，处理 UNIT ATTENTION 重试并返回 sense 信息。
 // 名称：scsi_test_unit_ready
 // 地址：0xc059917c
 // 组件：Linux

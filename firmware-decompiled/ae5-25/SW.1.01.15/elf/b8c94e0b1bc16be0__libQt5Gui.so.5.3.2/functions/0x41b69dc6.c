@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、VectorFloatToSignedFixed 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat、VectorFloatToSignedFixed、FUN_41b6984e、ceilf、__aeabi_idivmod，操作全局量 DAT_41bf9c98、DAT_41bf9ec8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b69dc6
 // 地址：0x41b69dc6
 // 组件：libQt5Gui.so.5.3.2

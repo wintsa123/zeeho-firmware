@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_get_request_method、Optional 的调用。
+// 功能：读取请求方法：调用 aws_http_message_get_request_method，将结果包装为 Optional<aws_byte_cursor> 返回。
 // 名称：GetMethod
 // 地址：0x3f9f5c
 // 组件：libaws-cpp-sdk-core.so

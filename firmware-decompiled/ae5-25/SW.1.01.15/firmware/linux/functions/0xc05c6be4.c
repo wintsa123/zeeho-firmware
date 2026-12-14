@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jiffies_to_msecs、sprintf 的调用。
+// 功能：显示设备处于活动状态的累计时长（毫秒），由 runtime PM 状态和 active_duration 计数换算。
 // 名称：active_duration_show
 // 地址：0xc05c6be4
 // 组件：Linux

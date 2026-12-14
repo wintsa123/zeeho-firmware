@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：向 GATT 回调注册 UUID 服务结构，未设置回调时仅记录日志。
 // 名称：le_peripheral_set_uuid
 // 地址：0x4c348
 // 组件：libbt-ipc.so

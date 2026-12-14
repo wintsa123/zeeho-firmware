@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_ENCODE_CTX_new、ERR_put_error 的调用。
+// 功能：实现 PEM_read_bio_ex：查询、读取或获取所需数据；调用 EVP_ENCODE_CTX_new、ERR_put_error、EVP_ENCODE_CTX_free、CRYPTO_free、BIO_s_mem，使用字符串 "crypto/pem/pem_lib.c"，并访问全局量 LAB_00126ffe，根据条件分支处理。
 // 名称：PEM_read_bio_ex
 // 地址：0x126d88
 // 组件：libcrypto.so.1.1

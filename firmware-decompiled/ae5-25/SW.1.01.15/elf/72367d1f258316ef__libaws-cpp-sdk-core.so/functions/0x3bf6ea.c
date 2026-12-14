@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：释放 tinyxml2 XMLNode* 数组：按需清除元素（数组成员无需逐个析构），再调用 Free 释放数组内存。
 // 名称：DeleteArray<Aws::External::tinyxml2::XMLNode*>
 // 地址：0x3bf6ea
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的获取路径（clk_mux_get_parent），调用 clk_hw_get_num_parents。
+// 功能：读取 mux 当前父时钟索引：从寄存器 shift/width 位域提取编码，按 table 反查或按 INDEX_BIT/INDEX_ONE_BASED 解码，越界返回错误
 // 名称：clk_mux_get_parent
 // 地址：0xc0550190
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：初始化网络命名空间的 PF_KEY 状态：清空该 netns 的 pfkey 列表头并创建 /proc/net/pfkey 文件。
 // 名称：pfkey_net_init
 // 地址：0xc07f32c8
 // 组件：Linux

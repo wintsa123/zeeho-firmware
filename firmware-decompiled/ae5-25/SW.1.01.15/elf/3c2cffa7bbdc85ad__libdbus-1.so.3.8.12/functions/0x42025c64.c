@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_get_path_decomposed、dbus_message_is_method_call 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dbus_message_get_path_decomposed、FUN_42019184、FUN_42025878、FUN_4202e95c、FUN_4202c560，使用字符串 "org.freedesktop.DBus.Introspectable"，并访问全局量 LAB_42025d36，根据条件分支处理。
 // 名称：FUN_42025c64
 // 地址：0x42025c64
 // 组件：libdbus-1.so.3.8.12

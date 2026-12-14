@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::streambuf::pptr、std::streambuf::gptr 的调用。
+// 功能：overflow：必要时 GrowBuffer，然后写入单个字符并推进 put 指针，返回该字符。
 // 名称：overflow
 // 地址：0x392734
 // 组件：libaws-cpp-sdk-core.so

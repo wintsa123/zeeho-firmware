@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：启动 BLE 扫描：参数为 0 时取默认值 100/50，发送 AT+SCAN=2,<interval>,<window> 并返回失败标志。
 // 名称：BleStartScan
 // 地址：0x37cbc
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CopyObjectRequest::CopyObjectRequest、CopyObjectRequest::setCopySource 的调用。
+// 功能：实现 ModifyObjectMeta：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::ModifyObjectMeta、CopyObjectRequest::CopyObjectRequest、CopyObjectRequest::setCopySource、CopyObjectRequest::setMetadataDirective、FUN_0017cf3a，读写参数对象字段，返回处理结果。
 // 名称：ModifyObjectMeta
 // 地址：0x1726da
 // 组件：libalibabacloud-oss-cpp-sdk.so

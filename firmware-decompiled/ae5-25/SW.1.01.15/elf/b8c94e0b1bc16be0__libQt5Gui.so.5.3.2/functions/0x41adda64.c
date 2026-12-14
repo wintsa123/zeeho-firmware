@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 windowProperties：处理相关业务逻辑；调用 QPlatformNativeInterface::windowProperties，返回处理结果。
 // 名称：windowProperties
 // 地址：0x41adda64
 // 组件：libQt5Gui.so.5.3.2

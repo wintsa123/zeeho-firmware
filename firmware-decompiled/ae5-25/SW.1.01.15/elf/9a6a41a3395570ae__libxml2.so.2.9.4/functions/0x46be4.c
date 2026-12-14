@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCreateURLParserCtxt 的调用。
+// 功能：实现 xmlReadFile：查询、读取或获取所需数据；调用 FUN_00037488、xmlCreateURLParserCtxt、FUN_000442a4，操作全局量 DAT_000f6ec8，根据条件分支处理，返回处理结果。
 // 名称：xmlReadFile
 // 地址：0x46be4
 // 组件：libxml2.so.2.9.4

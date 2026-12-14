@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、std::__cxx11::string::size 的调用。
+// 功能：Aws::Utils::IsValidDnsLabel：拒绝空串和长度 >=64 的标签，要求首尾字符均为字母数字，中间字符只能是字母数字或连字符。
 // 名称：IsValidDnsLabel
 // 地址：0x33e6da
 // 组件：libaws-cpp-sdk-core.so

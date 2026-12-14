@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：ECSDKHelper::transferAudioType，把音频类型枚举映射为对外值。
 // 名称：transferAudioType
 // 地址：0x62ff8
 // 组件：libECSDKFramework.so

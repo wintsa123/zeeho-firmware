@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 dfb_surface_pool_bridge_initialize。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT_000c0d98、DAT_000c0d9c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0005c134
 // 地址：0x5c134
 // 组件：libdirectfb-1.6.so.0.3.0

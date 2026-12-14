@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromUtf8_helper 的调用。
+// 功能：实现 translate：转换、编码或序列化数据；调用 QCoreApplication::translate、FUN_414d7bdc、strlen、QString::fromUtf8_helper、QString::indexOf，使用字符串 "%1"，并访问全局量 LAB_4159a240，根据条件分支处理。
 // 名称：translate
 // 地址：0x4159a188
 // 组件：libQt5Core.so.5.3.2

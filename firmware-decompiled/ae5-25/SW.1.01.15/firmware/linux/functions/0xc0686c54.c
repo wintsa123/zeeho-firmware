@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_select_ident 的调用。
+// 功能：XFRM隧道模式输出：构造外层IPv4头、设置TTL/TOS/协议与id并处理分片，返回封装后skb。
 // 名称：xfrm4_mode_tunnel_output
 // 地址：0xc0686c54
 // 组件：Linux

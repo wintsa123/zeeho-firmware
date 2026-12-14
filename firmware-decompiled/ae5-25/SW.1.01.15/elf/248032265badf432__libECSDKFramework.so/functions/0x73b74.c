@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memberName、std::__cxx11::string::_M_create 的调用。
+// 功能：ValueIteratorBase::name[abi:cxx11]：调用 memberName(&end) 取得键区间，并按该区间构造返回 std::string；无键时返回空串。
 // 名称：name[abi:cxx11]
 // 地址：0x73b74
 // 组件：libECSDKFramework.so

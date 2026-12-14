@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、usb_string 的调用。
+// 功能：读取 USB 字符串描述符并复制为独立 kmalloc 字符串缓存（最大 0x17e 字节），失败返回 NULL。
 // 名称：usb_cache_string
 // 地址：0xc05c2950
 // 组件：Linux

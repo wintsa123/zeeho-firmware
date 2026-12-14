@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 Enable1stVideo：初始化、分配或创建对象并建立所需关联；调用 BpFilePlayer::Enable1stVideo、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "FilePlayerServer"，根据条件分支处理，读写参数对象字段。
 // 名称：Enable1stVideo
 // 地址：0x2789c
 // 组件：libfileplayer_service.so

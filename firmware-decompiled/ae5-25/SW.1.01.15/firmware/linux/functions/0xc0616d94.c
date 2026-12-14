@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、sock_sendmsg 的调用。
+// 功能：socket 文件写迭代：将 iov_iter 填入 msghdr，按 O_NONBLOCK 设置 MSG_DONTWAIT，SOCK_SEQPACKET 时补 MSG_EOR，调用 sendmsg 并回写迭代状态。
 // 名称：sock_write_iter
 // 地址：0xc0616d94
 // 组件：Linux

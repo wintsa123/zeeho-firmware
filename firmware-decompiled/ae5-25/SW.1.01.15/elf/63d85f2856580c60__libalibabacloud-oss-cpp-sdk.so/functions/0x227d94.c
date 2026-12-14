@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 4。
+// 功能：实现 __cmpexch_failure_order2：处理相关业务逻辑；调用 std::__cmpexch_failure_order2，根据条件分支处理，返回处理结果。
 // 名称：__cmpexch_failure_order2
 // 地址：0x227d94
 // 组件：libalibabacloud-oss-cpp-sdk.so

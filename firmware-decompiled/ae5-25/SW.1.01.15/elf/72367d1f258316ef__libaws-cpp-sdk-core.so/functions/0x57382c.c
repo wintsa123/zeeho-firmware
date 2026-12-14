@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsNumber 的调用。
+// 功能：读取 cJSON 数值：仅当节点类型为数字时返回双精度数值字段，否则返回 0
 // 名称：cJSON_GetNumberValue
 // 地址：0x57382c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 aacEncoder_GetParam：查询、读取或获取所需数据；调用 FUN_0002de8c，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：aacEncoder_GetParam
 // 地址：0x2ffd8
 // 组件：libfdk-aac.so.2.0.1

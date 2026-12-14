@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：创建 offered-psk 对象：用 FUN_004f789c 分配 0x18 字节并用 FUN_004f3dc8 初始化其字节块，成功时清零临时栈后返回对象地址，失败返回 0。
 // 名称：s2n_offered_psk_new
 // 地址：0x4c2a94
 // 组件：libaws-cpp-sdk-core.so

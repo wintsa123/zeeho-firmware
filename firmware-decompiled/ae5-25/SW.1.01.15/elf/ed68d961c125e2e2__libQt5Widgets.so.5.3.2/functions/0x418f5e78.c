@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextStream::readLine、QString::simplified 的调用。
+// 功能：实现 operator>>：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、QTextStream::readLine、QString::simplified、FUN_4186e0ca、QString::replace，返回处理结果。
 // 名称：operator>>
 // 地址：0x418f5e78
 // 组件：libQt5Widgets.so.5.3.2

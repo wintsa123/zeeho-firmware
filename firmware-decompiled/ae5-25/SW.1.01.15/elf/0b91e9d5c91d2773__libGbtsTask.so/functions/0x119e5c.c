@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar3 + 0x34 处的函数指针间接调用。
+// 功能：实现 filtersQosUpdate：设置、写入或发送数据；调用 __stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：filtersQosUpdate
 // 地址：0x119e5c
 // 组件：libGbtsTask.so

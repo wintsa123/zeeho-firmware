@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_recv_datagram、skb_copy_datagram_iter 的调用。
+// 功能：从 PF_KEY 套接字读取响应：校验 flags 后 skb_recv_datagram 取队列包，用户缓冲不足时截断并置 MSG_TRUNC，skb_copy_datagram_iter 拷贝数据并记录时间戳/快照；若 dump 仍在进行且发送内存达到阈值则调用 pfkey_do_dump 继续产出，最后 skb_free_datagram。
 // 名称：pfkey_recvmsg
 // 地址：0xc06c4f68
 // 组件：Linux

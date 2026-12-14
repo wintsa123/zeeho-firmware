@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_access 的调用。
+// 功能：按 _Setter<void,void>* 类型访问 _Any_data：返回存储区内该类型对象的指针（小对象优化）。
 // 名称：_M_access<std::__future_base::_State_baseV2::_Setter<void,void>*>
 // 地址：0x3fce68
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::reallocData 的调用。
+// 功能：QByteArray::detach：分离共享数据；共享计数小于 2 且第 4 字为 0x10 时直接返回，否则按共享计数是否为 0（置标志 2）及偏移 0xb 字节符号位（置标志 1）计算重分配标志，调用 QByteArray::reallocData 以 size+1 重新分配。
 // 名称：detach
 // 地址：0x10fc48
 // 组件：libdashclustoractivity.so

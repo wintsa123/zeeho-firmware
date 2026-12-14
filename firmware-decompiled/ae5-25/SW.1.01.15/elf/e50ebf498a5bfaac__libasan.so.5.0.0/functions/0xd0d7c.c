@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dl_iterate_phdr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dl_iterate_phdr、FUN_000e2d94、FUN_000e6f10、FUN_000ed68c，使用字符串 "libclang_rt.asan"，并访问全局量 DAT_0015aeab，根据条件分支处理。
 // 名称：FUN_000d0d7c
 // 地址：0xd0d7c
 // 组件：libasan.so.5.0.0

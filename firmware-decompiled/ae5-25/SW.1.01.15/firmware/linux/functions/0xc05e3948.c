@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 显示 serio 端口 modalias 属性，按 type/proto/id/extra 生成 serio:ty..pr..id..ex.. 字符串。
 // 名称：modalias_show
 // 地址：0xc05e3948
 // 组件：Linux

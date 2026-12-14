@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::toUInt、QByteArray::QByteArray 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator_new、QByteArray::toUInt、QByteArray::QByteArray、FUN_414e5194、QByteArray::truncate，操作全局量 LAB_415cd8e0、LAB_415cd96a，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_415cd7d6
 // 地址：0x415cd7d6
 // 组件：libQt5Core.so.5.3.2

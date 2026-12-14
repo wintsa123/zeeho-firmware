@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error、getenv 的调用。
+// 功能：实现 _gfortran_getenv：处理相关业务逻辑；调用 _gfortran_runtime_error、string、memset、FUN_00022ab8、getenv，使用字符串 "Both arguments to getenv are mandatory."，根据条件分支处理。
 // 名称：_gfortran_getenv
 // 地址：0xa3d30
 // 组件：libgfortran.so.5.0.0

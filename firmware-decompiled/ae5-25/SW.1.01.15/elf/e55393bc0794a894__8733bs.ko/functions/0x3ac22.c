@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_get_ch_setting_union、rtw_is_chbw_grouped 的调用。
+// 功能：实现 rtw_join_done_chk_ch：处理相关业务逻辑；调用 rtw_mi_get_ch_setting_union、rtw_is_chbw_grouped、rtw_adjust_chbw、rtw_chset_sync_chbw、printk，使用字符串 "%s%sRTW: %s(%s) %u,%u,%u => %u,%u,%u "，并访问全局量 LAB_0003acd4，根据条件分支处理。
 // 名称：rtw_join_done_chk_ch
 // 地址：0x3ac22
 // 组件：8733bs.ko

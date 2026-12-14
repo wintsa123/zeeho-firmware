@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList、QMessageLogger::debug 的调用。
+// 功能：get_btphone_discover，按 BtServiceEvent 分发蓝牙发现/配对/连接事件：维护发现设备列表、转发已配对与 ACL 连接事件，并发送 m_signal_btDiscover 上报。
 // 名称：get_btphone_discover
 // 地址：0x33d64
 // 组件：libdashclustormodule.so

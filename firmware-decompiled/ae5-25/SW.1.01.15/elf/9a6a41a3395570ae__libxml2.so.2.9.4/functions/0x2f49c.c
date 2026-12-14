@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[0x1b] == 1。
+// 功能：实现 inithtmlDefaultSAXHandler：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xb84c5、0xb8c31、0xb6921。
 // 名称：inithtmlDefaultSAXHandler
 // 地址：0x2f49c
 // 组件：libxml2.so.2.9.4

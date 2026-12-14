@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePush 的调用。
+// 功能：实现 CsrHciSaveMessage：输出日志或调试信息；调用 CsrMessageQueuePush，读写参数对象字段。
 // 名称：CsrHciSaveMessage
 // 地址：0x2961fc
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion::isEmpty、QRegion::QRegion 的调用。
+// 功能：实现 leaveEvent：处理相关业务逻辑；调用 QMenu::leaveEvent、QRegion::isEmpty、QRegion::QRegion、QRegion::~QRegion、FUN_4186e0fe，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：leaveEvent
 // 地址：0x418eb0b2
 // 组件：libQt5Widgets.so.5.3.2

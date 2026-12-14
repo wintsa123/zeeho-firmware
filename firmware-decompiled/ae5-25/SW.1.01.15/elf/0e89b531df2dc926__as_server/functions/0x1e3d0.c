@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、FUN_0003a7c0、strcmp、FUN_00032218、pthread_mutex_unlock，使用字符串 "S+BtPhone"，并访问全局量 DAT_0003e11c，根据条件分支处理。
 // 名称：FUN_0001e3d0
 // 地址：0x1e3d0
 // 组件：as_server

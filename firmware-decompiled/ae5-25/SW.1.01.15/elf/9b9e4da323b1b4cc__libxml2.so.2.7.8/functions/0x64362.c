@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 xmlXPtrLocationSetRemove：清理、释放相关资源或注销对象；根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlXPtrLocationSetRemove
 // 地址：0x64362
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strcmp、strlen、__ctype_toupper_loc、OBJ_txt2nid、ERR_GOST_error，使用字符串 "paramset"，并访问全局量 LAB_0001eea8，按多分支选择处理路径。
 // 名称：FUN_0001ee1c
 // 地址：0x1ee1c
 // 组件：libgost.so

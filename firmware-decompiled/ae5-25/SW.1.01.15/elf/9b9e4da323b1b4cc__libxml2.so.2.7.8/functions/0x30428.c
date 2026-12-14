@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 xmlParserPrintFileContext：输出日志或调试信息；调用 __xmlGenericError、__xmlGenericErrorContext、FUN_0002ff38。
 // 名称：xmlParserPrintFileContext
 // 地址：0x30428
 // 组件：libxml2.so.2.7.8

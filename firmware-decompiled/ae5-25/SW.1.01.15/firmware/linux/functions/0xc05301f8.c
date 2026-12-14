@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 1。
+// 功能：判断当前进程是否有权挂载该 kobject namespace
 // 名称：kobj_ns_current_may_mount
 // 地址：0xc05301f8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：FAT 通用 ioctl：实现 GET_ATTRIBUTES/SET_ATTRIBUTES 等，读写目录项属性、更新时间、通知 fsnotify 并调用 fat_setattr 修改模式/时间。
 // 名称：fat_generic_ioctl
 // 地址：0xc04d94bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_state_set_source_mask 的调用。
+// 功能：实现 SetSourceMask：设置、写入或发送数据；调用 DirectFB::IGraphicsState_Real::SetSourceMask、dfb_state_set_source_mask，读写参数对象字段，返回处理结果。
 // 名称：SetSourceMask
 // 地址：0x3b36c
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 _Destroy_aux<true>::__destroy（平凡析构）处理 [first,last) 区间内的 char* 指针。
 // 名称：_Destroy<char**>
 // 地址：0xc8f32
 // 组件：libtesting-resources.so

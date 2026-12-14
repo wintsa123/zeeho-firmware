@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_logic_error、std::wstring::wstring 的调用。
+// 功能：实现 __money_put<wchar_t>：设置、写入或发送数据；调用 block、std::char_traits<wchar_t> > std::__facet_shims::__money_put<wchar_t>、std::__facet_shims::__money_put<wchar_t>、__throw_logic_error、std::wstring::wstring，使用字符串 "uninitialized __any_string"，根据条件分支处理，包含循环遍历。
 // 名称：__money_put<wchar_t>
 // 地址：0x263abc
 // 组件：libECSDK.so

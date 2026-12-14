@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、curl_maprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00020dc4、FUN_000495e0、FUN_00020e30、FUN_00023ba0、FUN_0001e740，使用字符串 "%s cannot be done over CONNECT"，并访问全局量 DAT_00075880，按多分支选择处理路径。
 // 名称：FUN_00019f8c
 // 地址：0x19f8c
 // 组件：libcurl.so

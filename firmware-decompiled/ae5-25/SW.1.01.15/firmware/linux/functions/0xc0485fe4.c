@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：判断 [base,size) 是否完全包含在 memblock.memory 的某个 region 内：memblock_search 找包含 base 的区域并检查其 end 是否覆盖 base+size。
 // 名称：memblock_is_region_memory
 // 地址：0xc0485fe4
 // 组件：Linux

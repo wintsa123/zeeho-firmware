@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、localtime 的调用。
+// 功能：实现 rtk_btsnoop_net_write：设置、写入或发送数据；调用 memset、time、localtime、gettimeofday、memcpy，使用字符串 "_ ( \x03"，并访问全局量 DAT_000361f4，按多分支选择处理路径。
 // 名称：rtk_btsnoop_net_write
 // 地址：0x21180
 // 组件：libbt-vendor.so

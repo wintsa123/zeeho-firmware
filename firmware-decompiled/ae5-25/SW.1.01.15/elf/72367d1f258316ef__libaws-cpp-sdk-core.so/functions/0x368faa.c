@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateObject 的调用。
+// 功能：JsonValue::WithObject：向 JSON 对象以指定键写入对象值，复制或移动传入 JsonValue 的子节点。（参数：char const*, Aws::Utils::Json::JsonValue&&）
 // 名称：WithObject
 // 地址：0x368faa
 // 组件：libaws-cpp-sdk-core.so

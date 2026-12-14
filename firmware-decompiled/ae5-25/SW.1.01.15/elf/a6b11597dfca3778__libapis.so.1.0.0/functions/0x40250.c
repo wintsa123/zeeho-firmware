@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PlatformControlPrivate::Stop_Animation_Logo()：调用内部对象虚函数（vtable+0xb4）停止开机动画 Logo，失败时打印 "Stop_Animation_Logo fialed. ret:" 日志。
 // 名称：Stop_Animation_Logo
 // 地址：0x40250
 // 组件：libapis.so.1.0.0

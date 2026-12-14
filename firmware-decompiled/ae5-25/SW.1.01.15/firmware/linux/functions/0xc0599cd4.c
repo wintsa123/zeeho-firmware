@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的初始化路径（scsi_init_io），调用 warn_slowpath_null、scsi_init_sgtable、scsi_release_buffers。
+// 功能：完成请求 IO 初始化：检查段数、建立主 sg 表，必要时创建保护信息 sg 表，失败则释放资源。
 // 名称：scsi_init_io
 // 地址：0xc0599cd4
 // 组件：Linux

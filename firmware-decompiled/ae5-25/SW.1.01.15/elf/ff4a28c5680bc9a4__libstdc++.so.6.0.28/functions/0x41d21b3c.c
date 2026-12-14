@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_new_elements_at_front、__throw_logic_error 的调用。
+// 功能：实现 _M_range_insert_aux<std::filesystem::__cxx11::path::iterator>：设置、写入或发送数据；调用 _M_new_elements_at_front、__throw_logic_error、__cxx11::string::_M_create、memcpy、filesystem::__cxx11::path::_List::_List，使用字符串 "basic_string::_M_construct null not valid"，并访问全局量 LA…
 // 名称：_M_range_insert_aux<std::filesystem::__cxx11::path::iterator>
 // 地址：0x41d21b3c
 // 组件：libstdc++.so.6.0.28

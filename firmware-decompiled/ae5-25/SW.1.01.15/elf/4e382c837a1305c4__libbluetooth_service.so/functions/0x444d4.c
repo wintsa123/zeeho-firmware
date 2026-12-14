@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost 的调用。
+// 功能：实现 btSrv_getConnectionState：中止执行流程或报告断言失败；调用 spbt::ProfileConnectManager::btSrv_getConnectionState、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、FUN_000442fc、BlueToothSemWaitAndPost::~BlueToothSemWaitAndPost、__android_log_print，使用字符串 "BluetoothCallBackEv…
 // 名称：btSrv_getConnectionState
 // 地址：0x444d4
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fxstat 的调用。
+// 功能：实现 FS_Fstat：处理相关业务逻辑；调用 __fxstat、printf，使用字符串 "[FS ERR]FS_Fstat ERR"，根据条件分支处理，读写参数对象字段。
 // 名称：FS_Fstat
 // 地址：0x2798c
 // 组件：libadriver.so.2.14.4

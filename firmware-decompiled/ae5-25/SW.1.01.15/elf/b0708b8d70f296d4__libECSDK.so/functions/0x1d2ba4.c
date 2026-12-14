@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_cleanup、CRYPTO_free 的调用。
+// 功能：实现 EVP_CIPHER_CTX_free：清理、释放相关资源或注销对象；调用 EVP_CIPHER_CTX_cleanup、CRYPTO_free，根据条件分支处理。
 // 名称：EVP_CIPHER_CTX_free
 // 地址：0x1d2ba4
 // 组件：libECSDK.so

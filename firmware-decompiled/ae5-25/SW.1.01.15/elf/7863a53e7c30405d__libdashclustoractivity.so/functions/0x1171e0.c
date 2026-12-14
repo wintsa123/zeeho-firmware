@@ -1,4 +1,4 @@
-// 功能：功能未能确认；菜单 slot_keyEn 中可见启动定时器，间接调用目标待核。
+// 功能：Menu::slot_keyEn：记录带标志位的调试日志；操作标志开启时重启定时器，并以空 QSharedPointer 参数调用内部控件虚函数（偏移 0xd4）。
 // 名称：slot_keyEn
 // 地址：0x1171e0
 // 组件：libdashclustoractivity.so

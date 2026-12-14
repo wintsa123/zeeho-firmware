@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<BtPhoneHistoryRecord*> 私有节点析构：逆序取出节点中的记录对象指针，非空时按 0x144 字节 operator_delete，最后释放 QList 数据块。
 // 名称：FUN_001238c8
 // 地址：0x1238c8
 // 组件：libdashclustoractivity.so

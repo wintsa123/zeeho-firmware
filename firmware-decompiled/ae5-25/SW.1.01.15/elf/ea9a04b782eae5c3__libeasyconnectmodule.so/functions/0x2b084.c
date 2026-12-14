@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::reset。
+// 功能：释放 QSharedPointer 共享控制块：弱引用归零时调用自定义删除器，强引用归零时 operator_delete 控制块。
 // 名称：FUN_0002b084
 // 地址：0x2b084
 // 组件：libeasyconnectmodule.so

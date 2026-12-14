@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：LockSet::Init：设标题 DAT_0018db2a、this+0x90=5；总是添加 type 2 列表项 DAT_0019f41c，若 ConfigWord 字节 0x18 bit3 置位则再添加 DAT_0019f429；列表存 this+0x8c，InitListView，连接 Menu::signal_clearSelect→slot_ClearSelect；IpcModule 存在时注册 _tStrInfo_SetIt4 元类型并连接 m_signal_setItem4→slot_setItem4_updata。
 // 名称：Init
 // 地址：0x13dfb4
 // 组件：libdashclustoractivity.so

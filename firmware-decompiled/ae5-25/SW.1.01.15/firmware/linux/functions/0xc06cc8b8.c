@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_proc_entry 的调用。
+// 功能：延迟退出 IPv6 路由 net 命名空间：删除 /proc/net/ipv6_route 和 /proc/net/rt6_stats 两个 proc 条目。
 // 名称：ip6_route_net_exit_late
 // 地址：0xc06cc8b8
 // 组件：Linux

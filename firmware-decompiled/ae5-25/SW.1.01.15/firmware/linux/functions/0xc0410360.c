@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 v7_pabort、disableIRQinterrupts 的调用。
+// 功能：SVC 模式数据预取中止入口：保存现场、切换栈并调用 v7_pabort 处理
 // 名称：__pabt_svc
 // 地址：0xc0410360
 // 组件：Linux

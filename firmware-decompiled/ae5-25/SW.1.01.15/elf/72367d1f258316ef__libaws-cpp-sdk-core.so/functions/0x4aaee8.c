@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：检查 ECC 偏好曲线列表非空、无重复且每项为合法曲线 ID
 // 名称：FUN_004aaee8
 // 地址：0x4aaee8
 // 组件：libaws-cpp-sdk-core.so

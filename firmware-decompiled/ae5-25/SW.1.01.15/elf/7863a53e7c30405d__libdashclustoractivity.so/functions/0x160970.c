@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：手机 App OTA 启动槽：记录日志并输出 m_otaState 字段状态，处理升级开始事件。
 // 名称：slot_startPhoneAppOta
 // 地址：0x160970
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_update_iface_status、sitesurvey_set_offch_state 的调用。
+// 功能：实现 sitesurvey_cmd_hdl：处理相关业务逻辑；调用 rtw_mi_update_iface_status、sitesurvey_set_offch_state、_rtw_memcpy、_rtw_memset、rtw_mlme_band_check，使用字符串 "%s%sRTW: %s(%s) out_num:%u not enough "，并访问全局量 LAB_0003984e，按多分支选择处理路径。
 // 名称：sitesurvey_cmd_hdl
 // 地址：0x39678
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 _DAT_f0802f2c 与掩码 2 按位与的结果是否为零。
+// 功能：查询 SARADC 模拟域模式：f0802f08 bit26 清零返回 8；否则按 f0802f2c bit1 返回 8 或 12。
 // 名称：psu_peripheral_analog_saradc_mode
 // 地址：0xc041b4e8
 // 组件：Linux

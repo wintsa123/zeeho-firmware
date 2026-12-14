@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、CalculateBucketIndex 的调用。
+// 功能：ExactTestMemorySystem 释放入口：加锁后按指针定位桶，沿跟踪链表找到该块并摘除回收到空闲链，再调用基类释放。
 // 名称：FreeMemory
 // 地址：0x9e0e8
 // 组件：libtesting-resources.so

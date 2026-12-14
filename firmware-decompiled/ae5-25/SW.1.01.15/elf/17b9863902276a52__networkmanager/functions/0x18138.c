@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、network::NMServiceNotify::NMServiceNotify 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::RefBase、network::NMServiceNotify::NMServiceNotify、std::__cxx11::string::string、FUN_00017c78，读写参数对象字段，返回处理结果。
 // 名称：FUN_00018138
 // 地址：0x18138
 // 组件：networkmanager

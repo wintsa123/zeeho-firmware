@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 [base,size) 是否与 memblock_type 中某个 region 重叠：遍历 regions 比较起止区间（base < region_end && region_base < base+size），命中返回 1 否则 0。
 // 名称：memblock_overlaps_region
 // 地址：0xc04852dc
 // 组件：Linux

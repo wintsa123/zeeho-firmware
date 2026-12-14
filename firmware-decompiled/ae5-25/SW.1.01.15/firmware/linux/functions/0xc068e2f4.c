@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_find_acq_byseq、__local_bh_enable_ip 的调用。
+// 功能：加锁包装 __xfrm_find_acq_byseq，查找后关 BH 返回 SA。
 // 名称：xfrm_find_acq_byseq
 // 地址：0xc068e2f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：单调计时器：读取计时器自启动以来的经过时间；把结果写入输出参数 *param_3；返回计算结果或状态码。
 // 名称：FUN_004fecb4
 // 地址：0x4fecb4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageCancel、hfp_sink_get_state 的调用。
+// 功能：PBAP 下载接口：校验连接并创建电话本解码线程，按需先做 SDP 搜索。
 // 名称：btAPI_PBAPC_Download
 // 地址：0x4f8ec
 // 组件：libbt-ipc.so

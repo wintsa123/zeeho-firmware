@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_h1_connection_lock_synced_data 的调用。
+// 功能：连接跨线程工作任务：成功进入后清除调度标志，把新建流链表整体拼接到待发送流链表，解锁后若此前队列非空则调用 aws_h1_connection_try_write_outgoing_stream 继续发送
 // 名称：FUN_0042a768
 // 地址：0x42a768
 // 组件：libaws-cpp-sdk-core.so

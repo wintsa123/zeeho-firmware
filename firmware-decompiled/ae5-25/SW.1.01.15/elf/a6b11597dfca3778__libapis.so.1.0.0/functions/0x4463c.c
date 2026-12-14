@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audio::SPAudioSetting::createVolume、QMessageLogger::debug 的调用。
+// 功能：步进调整辅助音量（alter）：按增减方向在 0..this[8] 范围内计算新档位，通过 Volume 虚表 +0x7c 写回百分比并输出日志。
 // 名称：changeAlterVolume
 // 地址：0x4463c
 // 组件：libapis.so.1.0.0

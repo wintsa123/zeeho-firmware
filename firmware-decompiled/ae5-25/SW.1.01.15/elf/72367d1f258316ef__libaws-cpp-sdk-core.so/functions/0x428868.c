@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_raise_error_private 的调用。
+// 功能：设置 AWS 错误码并返回 -1 的辅助函数。
 // 名称：FUN_00428868
 // 地址：0x428868
 // 组件：libaws-cpp-sdk-core.so

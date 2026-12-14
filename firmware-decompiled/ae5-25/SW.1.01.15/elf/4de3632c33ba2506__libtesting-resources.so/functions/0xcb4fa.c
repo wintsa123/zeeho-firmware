@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 deallocate 的调用。
+// 功能：通过节点分配器释放 list<pair<char,const char*>> 的一个结点存储。
 // 名称：_M_put_node
 // 地址：0xcb4fa
 // 组件：libtesting-resources.so

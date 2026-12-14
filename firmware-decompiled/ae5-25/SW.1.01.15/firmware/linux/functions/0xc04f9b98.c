@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的清除路径（yaffs_clear_chunk_bit），调用 software_udf、yaffs_verify_chunk_bit_id。
+// 功能：清除指定 chunk 的占用位：校验参数后在块位图字节中清除 bit（chunkIndex&7），用于 chunk 回收/重建时的位图维护。
 // 名称：yaffs_clear_chunk_bit
 // 地址：0xc04f9b98
 // 组件：Linux

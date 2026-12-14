@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar1 + 0x3c 处的函数指针间接调用。
+// 功能：处理 CDROMPAUSE/CDROMRESUME ioctl：发送暂停/恢复命令并返回结果。
 // 名称：mmc_ioctl_cdrom_pause_resume
 // 地址：0xc05b59a8
 // 组件：Linux

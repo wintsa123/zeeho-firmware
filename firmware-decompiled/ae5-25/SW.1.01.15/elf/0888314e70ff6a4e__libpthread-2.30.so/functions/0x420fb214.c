@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 pthread_cond_clockwait：执行同步、等待或加解锁操作；调用 FUN_420fac5c、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_420f8af8，使用字符串 "The futex facility returned an unexpected err…"，并访问全局量 LAB_420fb278，根据条件分支处理。
 // 名称：pthread_cond_clockwait
 // 地址：0x420fb214
 // 组件：libpthread-2.30.so

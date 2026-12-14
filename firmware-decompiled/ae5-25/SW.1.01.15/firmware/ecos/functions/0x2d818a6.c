@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d10b6c、FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02d10b6c、FUN_ram_02e6869e、FUN_ram_02d82f4e、track、FUN_ram_02d84f4e，使用字符串 " PE status "，并访问全局量 LAB_ram_02d81d32，根据条件分支处理。
 // 名称：FUN_ram_02d818a6
 // 地址：0x2d818a6
 // 组件：eCos

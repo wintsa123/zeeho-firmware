@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002821e。
+// 功能：QSharedPointer<DashClustorModule> 的 deref 入口：控制块非空时转交 FUN_0002821e 处理引用计数与释放。
 // 名称：deref
 // 地址：0x2898e
 // 组件：libdashclustormodule.so

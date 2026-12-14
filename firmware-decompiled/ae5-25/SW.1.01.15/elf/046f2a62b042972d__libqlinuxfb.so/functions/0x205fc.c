@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockFace、unlockFace 的调用。
+// 功能：实现 doKerning：处理相关业务逻辑；调用 QFontEngineFT::doKerning、lockFace、unlockFace、__aeabi_uidiv、QFontEngine::loadKerningPairs，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：doKerning
 // 地址：0x205fc
 // 组件：libqlinuxfb.so

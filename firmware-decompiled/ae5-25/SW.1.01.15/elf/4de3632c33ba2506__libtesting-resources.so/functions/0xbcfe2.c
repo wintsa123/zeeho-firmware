@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 end、posix::StrDup 的调用。
+// 功能：在参数向量倒数第一个元素位置插入由 StrDup 复制的参数字符串。
 // 名称：AddArgument
 // 地址：0xbcfe2
 // 组件：libtesting-resources.so

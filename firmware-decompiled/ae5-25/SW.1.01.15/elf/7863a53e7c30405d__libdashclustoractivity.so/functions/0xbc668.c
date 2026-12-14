@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList、QString::QString 的调用。
+// 功能：InstanceElecConsume::FileInit 初始化油量历史：读取 currPKW.txt，若不足 400 点则与 prePKW.txt 合并并按 400 截断，否则取最后 400 点；追加截断到 1000 点并绘制最后像素，重写 prePKW.txt，随后以写模式打开 currPKW.txt 供持续记录。
 // 名称：FileInit
 // 地址：0xbc668
 // 组件：libdashclustoractivity.so

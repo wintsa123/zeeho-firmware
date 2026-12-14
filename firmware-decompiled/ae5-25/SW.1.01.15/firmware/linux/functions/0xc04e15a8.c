@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断当前进程是否被允许访问 FUSE 挂载：比较当前凭据的多个 uid 字段与连接 user_id、多个 gid 字段与 group_id，全部一致时返回 true。
 // 名称：fuse_allow_current_process.part.0
 // 地址：0xc04e15a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、__errno_location 的调用。
+// 功能：实现 rwflow_erase_block：清理、释放相关资源或注销对象；调用 ioctl、__errno_location、__android_log_print，使用字符串 "RWFLOW"，根据条件分支处理，返回处理结果。
 // 名称：rwflow_erase_block
 // 地址：0x148f8
 // 组件：libspvendordata.so

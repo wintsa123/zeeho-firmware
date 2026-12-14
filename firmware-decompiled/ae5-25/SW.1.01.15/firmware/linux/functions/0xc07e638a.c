@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___alloc_bootmem_nopanic_constprop_0、printk 的调用。
+// 功能：启动内存分配的强制版本：调用无 panic 分配入口，返回空时打印 Out of memory 并 panic。
 // 名称：__alloc_bootmem
 // 地址：0xc07e638a
 // 组件：Linux

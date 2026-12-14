@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusContext::message、QDBusMessage::QDBusMessage 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QDBusContext::message、QDBusMessage::QDBusMessage、QDBusMessage::path、FUN_00016e78、FUN_00012fc4。
 // 名称：FUN_00012e4e
 // 地址：0x12e4e
 // 组件：libqnmbearer.so

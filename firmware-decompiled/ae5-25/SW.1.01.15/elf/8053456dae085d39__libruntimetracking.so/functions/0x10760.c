@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、__android_log_print 的调用。
+// 功能：实现 rttrack_dump_header：输出日志或调试信息；调用 open64、__android_log_print、ioctl、close、Error，使用字符串 "/dev/sp_rt_track"，根据条件分支处理，返回处理结果。
 // 名称：rttrack_dump_header
 // 地址：0x10760
 // 组件：libruntimetracking.so

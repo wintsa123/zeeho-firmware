@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_IsBtControlLps、sprintf 的调用。
+// 功能：实现 LPS_Leave：处理相关业务逻辑；调用 rtw_btcoex_IsBtControlLps、sprintf、rtw_set_ps_mode，使用字符串 "WIFI-%s"，根据条件分支处理，读写参数对象字段。
 // 名称：LPS_Leave
 // 地址：0x441b6
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、ida_pre_get 的调用。
+// 功能：简化的 IDA 分配接口，获取 [start, end) 内最小可用 ID，失败返回负值
 // 名称：ida_simple_get
 // 地址：0xc052f654
 // 组件：Linux

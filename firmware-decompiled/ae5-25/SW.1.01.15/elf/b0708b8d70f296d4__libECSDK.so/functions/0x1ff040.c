@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_EX_DATA_get_data 的调用。
+// 功能：实现 EC_GROUP_have_precompute_mult：处理相关业务逻辑；调用 EC_EX_DATA_get_data，操作全局量 LAB_001ff1d0_1、DAT_001ff779，根据条件分支处理，读写参数对象字段。
 // 名称：EC_GROUP_have_precompute_mult
 // 地址：0x1ff040
 // 组件：libECSDK.so

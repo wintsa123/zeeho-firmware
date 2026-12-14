@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_get_channel_layout_nb_channels 的调用。
+// 功能：实现 swr_init：中止执行流程或报告断言失败；调用 FUN_00012b22、av_log、av_get_channel_layout_nb_channels、av_get_default_channel_layout、av_get_planar_sample_fmt，使用字符串 "Requested input sample format %d is invalid "，并访问全局量 DAT_0002deb0，根据条件分支处理。
 // 名称：swr_init
 // 地址：0x12c28
 // 组件：libswresample.so.1.1.100

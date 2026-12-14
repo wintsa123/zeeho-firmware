@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、reverse_bd_addr 的调用。
+// 功能：蓝牙状态指示总入口：按指示编号把底层状态变化转换为配对的 AT 输出，并分发给服务层、GATT、RFCOMM、电话、音频等回调。
 // 名称：AT_INDICATE_STAT
 // 地址：0x3cc50
 // 组件：libbt-ipc.so

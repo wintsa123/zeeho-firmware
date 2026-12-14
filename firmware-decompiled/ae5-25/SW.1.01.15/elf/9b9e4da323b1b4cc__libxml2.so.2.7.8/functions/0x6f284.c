@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlOutputBufferFlush 的调用。
+// 功能：实现 xmlC14NExecute：解析输入并执行相应处理流程；调用 FUN_0006df28、FUN_0006e6fc、xmlOutputBufferFlush、FUN_0006e244、FUN_0006e13c，使用字符串 "executing c14n"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlC14NExecute
 // 地址：0x6f284
 // 组件：libxml2.so.2.7.8

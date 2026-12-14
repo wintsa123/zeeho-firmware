@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_gfxcard_lock、dfb_gfxcard_unlock 的调用。
+// 功能：实现 dfb_gfxcard_wait_serial：执行同步、等待或加解锁操作；调用 dfb_gfxcard_lock、dfb_gfxcard_unlock，操作全局量 LAB_0004e356，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_gfxcard_wait_serial
 // 地址：0x4e2e4
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 MPEG2_Fill_Buffer：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x674、0x684、0x800。
 // 名称：MPEG2_Fill_Buffer
 // 地址：0x11ce4
 // 组件：libidirectfbimageprovider_mpeg2.so

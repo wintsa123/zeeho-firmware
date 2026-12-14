@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、current_umask 的调用。
+// 功能：FUSE 实现 mkdir：依据挂载是否启用 default_permissions 决定是否用 current_umask 处理 mode，构造 MKDIR 请求（mode 与 umask）并通过 create_new_entry 建立目录项。
 // 名称：fuse_mkdir
 // 地址：0xc04e2454
 // 组件：Linux

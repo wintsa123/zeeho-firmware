@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFreeCatalog 的调用。
+// 功能：实现 xmlLoadACatalog：查询、读取或获取所需数据；调用 FUN_0006a35c、FUN_0006a542、FUN_0006aca4、FUN_0006ade8、xmlFreeCatalog，操作全局量 DAT_000d6508、LAB_0006c2a2，根据条件分支处理，包含循环遍历。
 // 名称：xmlLoadACatalog
 // 地址：0x6c23c
 // 组件：libxml2.so.2.7.8

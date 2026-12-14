@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_1 与掩码 0x7fffffff 按位与的结果是否为零。
+// 功能：实现 __gnu_fractdaqi：处理相关业务逻辑；根据条件分支处理，使用常量 0x7fffffff，返回处理结果。
 // 名称：__gnu_fractdaqi
 // 地址：0x420d4b9c
 // 组件：libgcc_s.so.1

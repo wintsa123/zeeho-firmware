@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 v7_flush_dcache_all、coprocessor_moveto 的调用。
+// 功能：刷新内核全部 cache 并失效 I-cache：先 v7_flush_dcache_all，再写 ICIALLU
 // 名称：v7_flush_kern_cache_all
 // 地址：0xc04148d0
 // 组件：Linux

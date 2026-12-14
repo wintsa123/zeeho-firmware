@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的刷新路径（scsi_flush_work），调用 dev_printk、dump_stack、flush_workqueue。
+// 功能：刷新 host 的 SCSI 工作队列；队列不存在时打印错误。
 // 名称：scsi_flush_work
 // 地址：0xc05964c4
 // 组件：Linux

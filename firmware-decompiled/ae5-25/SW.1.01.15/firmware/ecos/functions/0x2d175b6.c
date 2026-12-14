@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d16bb0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d16bb0、FUN_ram_02d6b0fc，使用字符串 "dGotoTime = %d "，并访问全局量 DAT_ram_02e762a0，根据条件分支处理。
 // 名称：FUN_ram_02d175b6
 // 地址：0x2d175b6
 // 组件：eCos

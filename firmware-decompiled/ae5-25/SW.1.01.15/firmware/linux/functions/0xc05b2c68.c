@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：使用 ONFI 参数初始化 nand_data_interface：填充时序模式与 SDR timing 字段。
 // 名称：onfi_init_data_interface
 // 地址：0xc05b2c68
 // 组件：Linux

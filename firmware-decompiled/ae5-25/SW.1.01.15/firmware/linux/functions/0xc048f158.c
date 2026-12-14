@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zs_compact 的调用。
+// 功能：zsmalloc shrinker 扫描：调用 zs_compact 压缩池并返回释放页数，若为 0 返回 -1 让上层继续扫描
 // 名称：zs_shrinker_scan
 // 地址：0xc048f158
 // 组件：Linux

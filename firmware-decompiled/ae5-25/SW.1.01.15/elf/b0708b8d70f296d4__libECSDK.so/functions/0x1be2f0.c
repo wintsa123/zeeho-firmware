@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CRYPTO_set_locked_mem_ex_functions：设置、写入或发送数据；操作全局量 DAT_00362804、DAT_00362814，根据条件分支处理，返回处理结果。
 // 名称：CRYPTO_set_locked_mem_ex_functions
 // 地址：0x1be2f0
 // 组件：libECSDK.so

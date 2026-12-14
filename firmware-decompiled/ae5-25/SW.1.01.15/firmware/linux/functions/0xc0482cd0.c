@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、seq_puts 的调用。
+// 功能：vmalloc seq_file 的 show：对含 VM_VM_AREA 标志的项打印 "0x%pK-0x%pK %7ld" 地址/大小，按 vm_struct 字段追加 type、pages、phys 以及 ioremap/vmalloc/vmap/user/vpages 等标志字符串，最后换行。
 // 名称：s_show
 // 地址：0xc0482cd0
 // 组件：Linux

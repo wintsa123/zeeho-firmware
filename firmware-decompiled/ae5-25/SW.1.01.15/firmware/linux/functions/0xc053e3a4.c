@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoull 的调用。
+// 功能：解析字符串为 16 位无符号整数：调用 _kstrtoull 后检查结果是否超过 0xffff，超限返回 -ERANGE。
 // 名称：kstrtou16
 // 地址：0xc053e3a4
 // 组件：Linux

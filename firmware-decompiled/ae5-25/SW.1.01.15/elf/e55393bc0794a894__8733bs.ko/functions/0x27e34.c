@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、mod_timer 的调用。
+// 功能：实现 rtw_join_abort_timeout：执行同步、等待或加解锁操作；调用 _rtw_get_current_time、mod_timer、_rtw_get_passing_time_ms、rtw_cfg80211_is_connect_requested、ATOMIC_READ，使用字符串 "%s%sRTW: %s(%s) linking... "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_join_abort_timeout
 // 地址：0x27e34
 // 组件：8733bs.ko

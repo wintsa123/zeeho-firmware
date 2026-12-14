@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData 的调用。
+// 功能：通过 tags 的 rqs 数组把 mq tag 号转换为对应的 request 指针，供完成路径定位请求。
 // 名称：blk_mq_tag_to_rq
 // 地址：0xc05211ac
 // 组件：Linux

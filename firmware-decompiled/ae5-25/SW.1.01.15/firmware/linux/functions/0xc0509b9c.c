@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_alg_tested、kfree 的调用。
+// 功能：算法测试内核线程入口：调用 crypto_alg_tested 上报测试结果，释放参数内存并结束模块引用后退出线程。
 // 名称：cryptomgr_test
 // 地址：0xc0509b9c
 // 组件：Linux

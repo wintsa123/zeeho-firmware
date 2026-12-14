@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：取 unique_ptr<字符串> 的指针成员：__get_helper<0u> 返回 tuple 首项对应 basic_string* 的地址，供 get/操作访问。
 // 名称：__get_helper<0u,std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>*,std::default_delete<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>>>
 // 地址：0x3ebe84
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：ECSDKToolKitImpl::release，停止工具包事件线程并清空全局监听器。
 // 名称：release
 // 地址：0x65c08
 // 组件：libECSDKFramework.so

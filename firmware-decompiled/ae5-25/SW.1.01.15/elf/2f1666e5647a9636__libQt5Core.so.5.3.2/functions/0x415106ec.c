@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove、QChar::toCaseFolded 的调用。
+// 功能：实现 replace：处理相关业务逻辑；调用 QString::replace、remove、QChar::toCaseFolded、replace_helper，操作全局量 LAB_41510742、LAB_415107c4，根据条件分支处理，包含循环遍历。
 // 名称：replace
 // 地址：0x415106ec
 // 组件：libQt5Core.so.5.3.2

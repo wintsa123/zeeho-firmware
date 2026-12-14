@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、std::__cxx11::string::c_str 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getenv、FUN_0022a4ae、std::__cxx11::string::c_str、FUN_0022a6bc、std::__cxx11::string::~string，使用字符串 "OSS_SDK_LOG_LEVEL"，并访问全局量 DAT_00280a18，根据条件分支处理。
 // 名称：FUN_00225d9c
 // 地址：0x225d9c
 // 组件：libalibabacloud-oss-cpp-sdk.so

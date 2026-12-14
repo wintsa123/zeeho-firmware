@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_to_user 的调用。
+// 功能：向用户态复制 new_stat 结构：检查字段宽度与越界（返回 -EOVERFLOW），填充 32 位 stat 并 arm_copy_to_user
 // 名称：cp_new_stat
 // 地址：0xc0495778
 // 组件：Linux

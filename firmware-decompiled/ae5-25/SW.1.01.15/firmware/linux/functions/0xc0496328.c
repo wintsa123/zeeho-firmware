@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、kstrdup 的调用。
+// 功能：替换 bprm->interp 解释器路径名：释放旧的动态字符串后 kstrdup 新名，失败返回 -ENOMEM
 // 名称：bprm_change_interp
 // 地址：0xc0496328
 // 组件：Linux

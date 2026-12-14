@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、CompletedPart 的调用。
+// 功能：把连续数组中的 Aws::S3::Model::CompletedPart（步长 0x94）逐项拷贝到目标缓冲区，并析构源元素，用于元素搬迁。
 // 名称：FUN_00034378
 // 地址：0x34378
 // 组件：libvehiclesignalmodule.so

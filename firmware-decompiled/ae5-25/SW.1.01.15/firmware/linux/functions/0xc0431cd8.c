@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kthread_park 的调用。
+// 功能：更新 smpboot 线程的 cpumask：加锁遍历各 CPU，若新掩码不再包含该 CPU 则 park 线程，否则 unpark，返回错误码。
 // 名称：smpboot_update_cpumask_percpu_thread
 // 地址：0xc0431cd8
 // 组件：Linux

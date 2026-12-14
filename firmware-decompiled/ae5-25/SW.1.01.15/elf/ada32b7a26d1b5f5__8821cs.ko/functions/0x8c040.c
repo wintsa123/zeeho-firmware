@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、CARRY4 的调用。
+// 功能：实现 rtw_mp_write_rf：设置、写入或发送数据；调用 _rtw_memset、CARRY4、arm_copy_from_user、sscanf、write_rfreg，使用字符串 "%d,%x,%x"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_mp_write_rf
 // 地址：0x8c040
 // 组件：8821cs.ko

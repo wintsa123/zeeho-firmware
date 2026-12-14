@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0005a7dc。
+// 功能：实现 process_p2p_presence_req：解析输入并执行相应处理流程；调用 FUN_0005a7dc，读写参数对象字段。
 // 名称：process_p2p_presence_req
 // 地址：0x5c642
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：Qt 元类型析构辅助（QList<QPoint>）：在原地址调用 QList<QPoint>::~QList。
 // 名称：Destruct
 // 地址：0xa62fa
 // 组件：libsetupviews.so.1.0.0

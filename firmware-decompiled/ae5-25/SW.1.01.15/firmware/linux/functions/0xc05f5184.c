@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、sp_crypto_alloc_dev 的调用。
+// 功能：初始化加密上下文：初始化等待队列，调用 sp_crypto_alloc_dev 申请硬件设备句柄并记录设备类型与完成标志。
 // 名称：crypto_ctx_init
 // 地址：0xc05f5184
 // 组件：Linux

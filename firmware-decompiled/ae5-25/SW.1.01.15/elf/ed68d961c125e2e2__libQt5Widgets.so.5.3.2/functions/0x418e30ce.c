@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFocusEvent::reason、deselect 的调用。
+// 功能：实现 focusOutEvent：处理相关业务逻辑；调用 QLineEdit::focusOutEvent、FUN_418e09d8、QFocusEvent::reason、deselect、FUN_418e0e08，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：focusOutEvent
 // 地址：0x418e30ce
 // 组件：libQt5Widgets.so.5.3.2

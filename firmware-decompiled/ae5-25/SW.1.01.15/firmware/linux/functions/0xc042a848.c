@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pwq_adjust_max_active 的调用。
+// 功能：把 pwq 链接到 workqueue：更新 pwq 的 wq 指针、链表节点，并调用 pwq_adjust_max_active 按队列属性设置其可并发数。
 // 名称：link_pwq
 // 地址：0xc042a848
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_undo_cwnd_reduction、disableIRQinterrupts 的调用。
+// 功能：在丢包恢复后尝试撤销拥塞窗口缩减：若所有丢失数据已重传成功则调用 tcp_undo_cwnd_reduction 并清除恢复标志。
 // 名称：tcp_try_undo_loss.part.0
 // 地址：0xc0660cf4
 // 组件：Linux

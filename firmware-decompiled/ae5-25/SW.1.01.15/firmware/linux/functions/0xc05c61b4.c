@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断接口关联描述符相关 sysfs 属性是否可见：仅当接口属于 IAD 时返回属性权限位。
 // 名称：intf_assoc_attrs_are_visible
 // 地址：0xc05c61b4
 // 组件：Linux

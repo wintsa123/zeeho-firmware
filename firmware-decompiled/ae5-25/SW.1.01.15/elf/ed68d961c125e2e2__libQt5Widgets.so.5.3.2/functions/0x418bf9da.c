@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4186e0fe、FUN_418c0422。
+// 功能：实现 checkedId：处理相关业务逻辑；调用 QButtonGroup::checkedId、FUN_4186e0fe、FUN_418c0422，返回处理结果。
 // 名称：checkedId
 // 地址：0x418bf9da
 // 组件：libQt5Widgets.so.5.3.2

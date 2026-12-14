@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 pushAllowFds：设置、写入或发送数据；调用 android::Parcel::pushAllowFds，根据条件分支处理，返回处理结果。
 // 名称：pushAllowFds
 // 地址：0x2a596
 // 组件：libbinder.so

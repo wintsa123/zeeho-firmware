@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 83 · 未确认 11 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 83 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libservice_common.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · CallbackManager、\~sp、find。以下功能依据静态注释推断。
+共享库。以下功能依据静态注释推断。
 
-- [0x11bc8](functions/0x11bc8.c) 构造 CallbackManager 对象。
-- [0x11bf6](functions/0x11bf6.c) 析构 sp 对象。
-- [0x11c54](functions/0x11c54.c) \_Rb\_tree：查找指定内容。
+- [0x11b8c](functions/0x11b8c.c) 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x11c10](functions/0x11c10.c) 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 sp、operator\_delete，包含循环遍历，读写参数对象字段。
+- [0x11c36](functions/0x11c36.c) 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 operator\_delete，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 

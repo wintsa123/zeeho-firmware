@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、nis_local_principal 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 calloc、nis_local_principal、strdup、key_secretkey_is_set、svcudp_bufcreate，使用字符串 "inet"，并访问全局量 LAB_00019db8，根据条件分支处理。
 // 名称：FUN_00019c58
 // 地址：0x19c58
 // 组件：libnsl-2.30.so

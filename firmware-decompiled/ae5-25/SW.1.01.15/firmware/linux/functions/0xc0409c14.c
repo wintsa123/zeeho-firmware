@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 run_init_process、printk 的调用。
+// 功能：尝试执行 init 进程：调用 run_init_process，失败时打印返回码
 // 名称：try_to_run_init_process
 // 地址：0xc0409c14
 // 组件：Linux

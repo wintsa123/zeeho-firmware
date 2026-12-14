@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::indexOf、__android_log_assert 的调用。
+// 功能：实现 destroy：清理、释放相关资源或注销对象；调用 spchannel::SPChannelManagerImpl::destroy、android::SortedVectorImpl::indexOf、__android_log_assert、valueFor、android::SortedVectorImpl::remove，使用字符串 "SPChannel"，并访问全局量 DAT_00012633，根据条件分支处理。
 // 名称：destroy
 // 地址：0x1219c
 // 组件：libspchannel.so.2.20.4

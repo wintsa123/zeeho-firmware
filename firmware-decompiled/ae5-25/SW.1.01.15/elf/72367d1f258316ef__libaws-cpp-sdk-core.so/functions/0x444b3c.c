@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_reserve 的调用。
+// 功能：确保 HPACK 输出缓冲至少有指定字节的剩余空间：空间不足时计算目标容量并与当前容量取较大值，调用 aws_byte_buf_reserve 扩容
 // 名称：FUN_00444b3c
 // 地址：0x444b3c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tg_set_cfs_bandwidth 的调用。
+// 功能：写入 CPU cgroup CFS quota：将 s64 用户值转换为配额后调用 tg_set_cfs_bandwidth 更新任务组带宽，返回错误码。
 // 名称：cpu_cfs_quota_write_s64
 // 地址：0xc0433dd4
 // 组件：Linux

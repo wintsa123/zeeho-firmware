@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_advance、aws_byte_buf_append_dynamic 的调用。
+// 功能：chunked 解码器中处理 CRLF 结尾的行：对跨缓冲数据判断是否构成完整行，未构成时追加到内部动态字节缓冲，构成则去掉 CRLF 回调行解析函数；动态缓冲追加失败记录错误码 0x805 并返回 -1
 // 名称：FUN_0042dac0
 // 地址：0x42dac0
 // 组件：libaws-cpp-sdk-core.so

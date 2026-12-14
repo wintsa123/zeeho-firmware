@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_data 的调用。
+// 功能：实现 nlmsg_attrdata：处理相关业务逻辑；调用 nlmsg_data，读写参数对象字段，返回处理结果。
 // 名称：nlmsg_attrdata
 // 地址：0x1b7c0
 // 组件：libnl-3.so.200.26.0

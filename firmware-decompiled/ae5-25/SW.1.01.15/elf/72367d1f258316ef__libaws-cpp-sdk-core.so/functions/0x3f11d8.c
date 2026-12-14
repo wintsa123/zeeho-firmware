@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：就地重定位单个 token_pair：目标位置 move 构造后析构源对象，返回目标指针。
 // 名称：__relocate_object_a<aws_cognito_identity_provider_token_pair,aws_cognito_identity_provider_token_pair,Aws::Crt::StlAllocator<aws_cognito_identity_provider_token_pair>>
 // 地址：0x3f11d8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 resetTimerShutDown 的调用。
+// 功能：PasswordUL::slot_shortClick(KeyOpt)：密码输入页按键分发；按 KeyOpt 1/2/3/4 分别调用当前状态对象虚表中偏移 +0x30/+0x34/+0x3c/+0x38 的处理函数（上/下/返回/确认）；若状态对象的 +0xc 状态不等于 5，则调用 resetTimerShutDown 重置关机计时。
 // 名称：slot_shortClick
 // 地址：0xdc29c
 // 组件：libdashclustoractivity.so

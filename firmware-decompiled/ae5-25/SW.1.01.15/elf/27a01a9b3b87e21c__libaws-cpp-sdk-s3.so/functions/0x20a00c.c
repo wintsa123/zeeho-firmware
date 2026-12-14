@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString 的调用。
+// 功能：实现 GetProtocolForName：查询、读取或获取所需数据；调用 Aws::S3::Model::ProtocolMapper::GetProtocolForName、std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::StoreOverflow，操作全局量 DAT_0034e880、…
 // 名称：GetProtocolForName
 // 地址：0x20a00c
 // 组件：libaws-cpp-sdk-s3.so

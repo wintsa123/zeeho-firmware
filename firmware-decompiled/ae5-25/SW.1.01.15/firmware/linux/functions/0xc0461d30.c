@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_next_chunk、HintPreloadData 的调用。
+// 功能：批量把页缓存页映射进 VMA：用 radix_tree_next_chunk 遍历区间，校验页锁/uptodate，对符合者调用 alloc_set_pte 建立映射，并释放页锁与引用。
 // 名称：filemap_map_pages
 // 地址：0xc0461d30
 // 组件：Linux

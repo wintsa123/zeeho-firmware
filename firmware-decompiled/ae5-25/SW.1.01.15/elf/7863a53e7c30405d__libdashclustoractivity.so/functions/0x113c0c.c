@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QFontMetrics::QFontMetrics 的调用。
+// 功能：GetElidedText：按字体度量计算文本宽度，若超过最大宽度则生成右侧省略的 QElidedText，空文本直接返回空串。
 // 名称：GetElidedText
 // 地址：0x113c0c
 // 组件：libdashclustoractivity.so

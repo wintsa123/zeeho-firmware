@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/diskstats 与 /proc/partitions 表项，输出磁盘 I/O 统计和分区表信息。
 // 名称：proc_genhd_init
 // 地址：0xc07e94ba
 // 组件：Linux

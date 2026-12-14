@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的分配路径（devm_regmap_field_alloc），调用 devm_kmalloc。
+// 功能：设备托管的 regmap_field 分配：devm_kmalloc 分配并填充字段描述，随设备释放。
 // 名称：devm_regmap_field_alloc
 // 地址：0xc058c804
 // 组件：Linux

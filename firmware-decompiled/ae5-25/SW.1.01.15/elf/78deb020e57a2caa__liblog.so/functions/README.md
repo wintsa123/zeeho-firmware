@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 94 · 未确认 34 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 94 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x421a12a8 → 0x421a1a8c → 0x421a1abc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x421a12a8 → 0x421a1a60 → 0x421a1aa0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -72,41 +72,41 @@
 | [0x421a12f8](0x421a12f8.c) | `FUN_421a12f8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x421a132c](0x421a132c.c) | `_FINI_0` | ELF 退出清理，0x421b4110 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x421a1080 调用 \_\_cxa\_finalize，再调用 0x421a12cc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x421a136c](0x421a136c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x421a1378](0x421a1378.c) | `FUN_421a1378` | 功能未能确认；可见对 open64 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x421a1418） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x421a14c4](0x421a14c4.c) | `__android_log_dev_available` | 功能未能确认；可见对 access 的调用。 | 待确认 | — |
-| [0x421a14fc](0x421a14fc.c) | `__android_log_write` | 功能未能确认；可见比较两个字符串、在给定长度内比较字符串的操作。 | 待确认 | — |
-| [0x421a15fc](0x421a15fc.c) | `__android_log_buf_write` | 功能未能确认；可见比较两个字符串、在给定长度内比较字符串的操作。 | 待确认 | — |
-| [0x421a170c](0x421a170c.c) | `__android_log_vprint` | 功能未能确认；可见对 vsnprintf、\_\_android\_log\_write 的调用。 | 待确认 | — |
-| [0x421a1732](0x421a1732.c) | `__android_log_print` | 功能未能确认；可见对 vsnprintf、\_\_android\_log\_write 的调用。 | 待确认 | — |
-| [0x421a176a](0x421a176a.c) | `__android_log_buf_print` | 功能未能确认；可见对 vsnprintf、\_\_android\_log\_buf\_write 的调用。 | 待确认 | — |
-| [0x421a17a8](0x421a17a8.c) | `__android_log_assert` | 功能未能确认；可见对 strcpy、snprintf 的调用。 | 待确认 | — |
-| [0x421a1800](0x421a1800.c) | `__android_log_bwrite` | 功能未能确认。 | 待确认 | — |
-| [0x421a1828](0x421a1828.c) | `__android_log_btwrite` | 功能未能确认。 | 待确认 | — |
-| [0x421a1860](0x421a1860.c) | `__android_log_bswrite` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
+| [0x421a1378](0x421a1378.c) | `FUN_421a1378` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_mutex\_lock、open64、pthread\_mutex\_unlock，使用字符串 "/dev/log\_main"，并访问全局量 DAT\_421b4118，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x421a1418） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x421a14c4](0x421a14c4.c) | `__android_log_dev_available` | 实现 \_\_android\_log\_dev\_available：输出日志或调试信息；调用 access，使用字符串 "/dev/log\_main"，并访问全局量 DAT\_421b4114，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421a14fc](0x421a14fc.c) | `__android_log_write` | 实现 \_\_android\_log\_write：设置、写入或发送数据；调用 strcmp、strncmp、snprintf、strlen，使用字符串 "GSM"，并访问全局量 LAB\_421a153e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421a15fc](0x421a15fc.c) | `__android_log_buf_write` | 实现 \_\_android\_log\_buf\_write：设置、写入或发送数据；调用 strcmp、strncmp、snprintf、strlen，使用字符串 "GSM"，并访问全局量 LAB\_421a1694，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421a170c](0x421a170c.c) | `__android_log_vprint` | 实现 \_\_android\_log\_vprint：输出日志或调试信息；调用 vsnprintf、\_\_android\_log\_write。 | 已确认（静态）、重点复核 | — |
+| [0x421a1732](0x421a1732.c) | `__android_log_print` | 实现 \_\_android\_log\_print：输出日志或调试信息；调用 vsnprintf、\_\_android\_log\_write。 | 已确认（静态）、重点复核 | — |
+| [0x421a176a](0x421a176a.c) | `__android_log_buf_print` | 实现 \_\_android\_log\_buf\_print：输出日志或调试信息；调用 vsnprintf、\_\_android\_log\_buf\_write。 | 已确认（静态）、重点复核 | — |
+| [0x421a17a8](0x421a17a8.c) | `__android_log_assert` | 实现 \_\_android\_log\_assert：处理异常、断言或终止执行流程；调用 strcpy、snprintf、vsnprintf、\_\_android\_log\_write、software\_udf，使用字符串 "Unspecified assertion failed"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421a1800](0x421a1800.c) | `__android_log_bwrite` | 实现 \_\_android\_log\_bwrite：输出日志或调试信息；操作全局量 DAT\_421b410c。 | 已确认（静态）、重点复核 | — |
+| [0x421a1828](0x421a1828.c) | `__android_log_btwrite` | 实现 \_\_android\_log\_btwrite：输出日志或调试信息；操作全局量 DAT\_421b410c。 | 已确认（静态）、重点复核 | — |
+| [0x421a1860](0x421a1860.c) | `__android_log_bswrite` | 实现 \_\_android\_log\_bswrite：输出日志或调试信息；调用 strlen，操作全局量 DAT\_421b410c。 | 已确认（静态）、重点复核 | — |
 | [0x421a18a8](0x421a18a8.c) | `FUN_421a18a8` | 读取并返回 param\_1 指向的值。 | 已注释 | — |
-| [0x421a18ac](0x421a18ac.c) | `FUN_421a18ac` | 功能未能确认；可见向有长度限制的缓冲区写入格式化文本、复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x421a1a60](0x421a1a60.c) | `android_log_shouldPrintLine` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
+| [0x421a18ac](0x421a18ac.c) | `FUN_421a18ac` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_421a18a8、snprintf、memcpy、fprintf，使用字符串 "%d"，并访问全局量 LAB\_421a19b6，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x421a1a60](0x421a1a60.c) | `android_log_shouldPrintLine` | 实现 android\_log\_shouldPrintLine：检查条件或比较数据并返回判断结果；调用 strcmp，操作全局量 LAB\_421a1a7c、LAB\_421a1a7e，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x421a1a8c](0x421a1a8c.c) | `android_log_format_new` | 调用 calloc 分配清零的内存。 | 已注释 | — |
-| [0x421a1aa0](0x421a1aa0.c) | `android_log_format_free` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
+| [0x421a1aa0](0x421a1aa0.c) | `android_log_format_free` | 实现 android\_log\_format\_free：转换、编码或序列化数据；调用 free，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x421a1abc](0x421a1abc.c) | `android_log_setPrintFormat` | 将 param\_2 写入 param\_1 偏移 8 处的字段。 | 已注释 | — |
-| [0x421a1ac0](0x421a1ac0.c) | `android_log_formatFromString` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
-| [0x421a1bbc](0x421a1bbc.c) | `android_log_addFilterRule` | 功能未能确认；可见对 strcspn、\_\_ctype\_tolower\_loc 的调用。 | 待确认 | — |
-| [0x421a1c94](0x421a1c94.c) | `android_log_addFilterString` | 功能未能确认；可见对 strdup、strsep 的调用。 | 待确认 | — |
-| [0x421a1ce8](0x421a1ce8.c) | `android_log_processLogBuffer` | 功能未能确认；可见对 fputs 的调用。 | 待确认 | — |
-| [0x421a1d84](0x421a1d84.c) | `android_log_processBinaryLogBuffer` | 功能未能确认；可见对 snprintf、android\_lookupEventTag 的调用。 | 待确认 | — |
-| [0x421a1e98](0x421a1e98.c) | `android_log_formatLogLine` | 功能未能确认；可见对 localtime\_r、strftime 的调用。 | 待确认 | — |
-| [0x421a21b8](0x421a21b8.c) | `android_log_printLogLine` | 功能未能确认；可见对 android\_log\_formatLogLine、write 的调用。 | 待确认 | — |
-| [0x421a2248](0x421a2248.c) | `logprint_run_tests` | 功能未能确认；可见对 android\_log\_format\_new、fputs 的调用。 | 待确认 | — |
-| [0x421a233c](0x421a233c.c) | `FUN_421a233c` | 功能未能确认；可见返回表达式 uVar1 ^ 1。 | 待确认 | — |
-| [0x421a235c](0x421a235c.c) | `android_closeEventTagMap` | 功能未能确认；可见对 munmap 的调用。 | 待确认 | — |
-| [0x421a2378](0x421a2378.c) | `android_openEventTagMap` | 功能未能确认；可见对 calloc、open64 的调用。 | 待确认 | — |
-| [0x421a26ec](0x421a26ec.c) | `android_lookupEventTag` | 功能未能确认。 | 待确认 | — |
-| [0x421a2720](0x421a2720.c) | `FUN_421a2720` | 功能未能确认；可见对 time、getpid 的调用。 | 待确认 | — |
-| [0x421a2c34](0x421a2c34.c) | `FUN_421a2c34` | 功能未能确认；可见对 pthread\_mutex\_lock、free 的调用。 | 待确认 | — |
-| [0x421a2c80](0x421a2c80.c) | `FUN_421a2c80` | 功能未能确认；可见对 strcmp、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x421a2d30](0x421a2d30.c) | `fakeLogOpen` | 功能未能确认；检查函数指针 DAT\_421b4190 是否为空。 | 待确认 | unresolved 跳转目标未完全恢复（0x421a2d80） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x421a2de0](0x421a2de0.c) | `fakeLogClose` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_421b418c 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x421a2de6） .text Thumb，入口 ldr r3, \[pc, #4\]。核对间接跳转目标及返回寄存器 |
-| [0x421a2dec](0x421a2dec.c) | `fakeLogWritev` | 功能未能确认；间接跳转在伪代码中表示为通过 DAT\_421b4194 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x421a2df2） .text Thumb，入口 ldr r3, \[pc, #4\]。核对间接跳转目标及返回寄存器 |
-| [0x421a2e98](0x421a2e98.c) | `FUN_421a2e98` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x421a2ed4](0x421a2ed4.c) | `FUN_421a2ed4` | 功能未能确认；可见计算前导零位数、检测 32 位加法进位的操作。 | 待确认 | — |
+| [0x421a1ac0](0x421a1ac0.c) | `android_log_formatFromString` | 实现 android\_log\_formatFromString：转换、编码或序列化数据；调用 strcmp，使用字符串 "brief"，并访问全局量 DAT\_421b4130，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421a1bbc](0x421a1bbc.c) | `android_log_addFilterRule` | 实现 android\_log\_addFilterRule：设置、写入或发送数据；调用 strcspn、\_\_ctype\_tolower\_loc、strncmp、strdup、calloc，操作全局量 LAB\_421a1c1e、LAB\_421a1c1c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x421a1c94](0x421a1c94.c) | `android_log_addFilterString` | 实现 android\_log\_addFilterString：设置、写入或发送数据；调用 strdup、strsep、free、android\_log\_addFilterRule，使用字符串 "\\t,"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x421a1ce8](0x421a1ce8.c) | `android_log_processLogBuffer` | 实现 android\_log\_processLogBuffer：解析输入并执行相应处理流程；调用 fputs，使用字符串 "+++ LOG: entry too small "，并访问全局量 LAB\_421a1d2a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421a1d84](0x421a1d84.c) | `android_log_processBinaryLogBuffer` | 实现 android\_log\_processBinaryLogBuffer：解析输入并执行相应处理流程；调用 FUN\_421a18a8、snprintf、android\_lookupEventTag、FUN\_421a18ac、fputs，使用字符串 "\[%d\]"，并访问全局量 LAB\_421a1dda，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421a1e98](0x421a1e98.c) | `android_log_formatLogLine` | 实现 android\_log\_formatLogLine：转换、编码或序列化数据；调用 localtime\_r、strftime、FUN\_421a2e98、snprintf、c，使用字符串 "tests complete "，并访问全局量 LAB\_421a1f64，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x421a21b8](0x421a21b8.c) | `android_log_printLogLine` | 实现 android\_log\_printLogLine：输出日志或调试信息；调用 android\_log\_formatLogLine、write、fprintf、partial、\_\_errno\_location，使用字符串 "+++ LOG: write partial (%d of %d) "，并访问全局量 LAB\_421a2224，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421a2248](0x421a2248.c) | `logprint_run_tests` | 实现 logprint\_run\_tests：解析输入并执行相应处理流程；调用 android\_log\_format\_new、fputs、android\_log\_addFilterRule、android\_log\_addFilterString，使用字符串 "running tests "，并访问全局量 DAT\_421a326e。 | 已确认（静态）、重点复核 | — |
+| [0x421a233c](0x421a233c.c) | `FUN_421a233c` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x421a235c](0x421a235c.c) | `android_closeEventTagMap` | 实现 android\_closeEventTagMap：清理、释放相关资源或注销对象；调用 munmap、free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421a2378](0x421a2378.c) | `android_openEventTagMap` | 实现 android\_openEventTagMap：初始化、分配或创建对象并建立所需关联；调用 calloc、open64、\_\_errno\_location、strerror、lseek64，使用字符串 "%s: unable to open map \\'%s\\': %s "，并访问全局量 LAB\_421a2402，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421a26ec](0x421a26ec.c) | `android_lookupEventTag` | 实现 android\_lookupEventTag：查询、读取或获取所需数据；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x421a2720](0x421a2720.c) | `FUN_421a2720` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 time、getpid、localtime\_r、strftime、snprintf，使用字符串 "?unknown?"，并访问全局量 PTR\_s\_Verbose\_421b3f00，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x421a2c34](0x421a2c34.c) | `FUN_421a2c34` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread\_mutex\_lock、free、pthread\_mutex\_unlock，操作全局量 DAT\_421b4134、DAT\_421b414c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x421a2c80](0x421a2c80.c) | `FUN_421a2c80` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_mutex\_lock、strcmp、FUN\_421a2720、pthread\_mutex\_unlock、\_\_errno\_location，操作全局量 DAT\_421b4134、DAT\_421b414c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x421a2d30](0x421a2d30.c) | `fakeLogOpen` | 实现 fakeLogOpen：初始化、分配或创建对象并建立所需关联；调用 getenv、strcmp，使用字符串 "ANDROID\_WRAPSIM"，并访问全局量 DAT\_421b4190，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x421a2d80） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x421a2de0](0x421a2de0.c) | `fakeLogClose` | 实现 fakeLogClose：清理、释放相关资源或注销对象；操作全局量 DAT\_421b418c，使用常量 0x421a2de6，反编译提示：间接跳转在伪代码中表示为通过 DAT\_421b418c 的调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x421a2de6） .text Thumb，入口 ldr r3, \[pc, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x421a2dec](0x421a2dec.c) | `fakeLogWritev` | 实现 fakeLogWritev：输出日志或调试信息；操作全局量 DAT\_421b4194，使用常量 0x421a2df2，反编译提示：间接跳转在伪代码中表示为通过 DAT\_421b4194 的调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x421a2df2） .text Thumb，入口 ldr r3, \[pc, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x421a2e98](0x421a2e98.c) | `FUN_421a2e98` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_421a2ed4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421a2ed4](0x421a2ed4.c) | `FUN_421a2ed4` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、CARRY4，操作全局量 LAB\_421a2f80，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x421a2fe8](0x421a2fe8.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

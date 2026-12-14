@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcmp、av_log、av_strlcpy、snprintf、av_dict_set，使用字符串 "und"，并访问全局量 LAB_0004f74c，根据条件分支处理。
 // 名称：FUN_0004f6d8
 // 地址：0x4f6d8
 // 组件：libavformat.so.56.15.102

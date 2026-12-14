@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、big_endian_store_16 的调用。
+// 功能：创建 RFCOMM 服务记录：校验通道与服务器号，生成带唯一句柄、RFCOMM 通道属性及通道号字符串的记录并注册。
 // 名称：sdp_create_rfcomm_service
 // 地址：0x6273c
 // 组件：libbt-ipc.so

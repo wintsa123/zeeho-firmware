@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MD5Init、MD5Update 的调用。
+// 功能：实现 FACTORY_BE_MD5：处理相关业务逻辑；调用 MD5Init、MD5Update、MD5Final，使用字符串 "hello_broadcom"，读写参数对象字段。
 // 名称：FACTORY_BE_MD5
 // 地址：0x17dd4
 // 组件：libGbtsDriver.so

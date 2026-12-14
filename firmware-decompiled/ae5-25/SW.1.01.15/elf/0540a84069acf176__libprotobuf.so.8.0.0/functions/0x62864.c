@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AddError 的调用。
+// 功能：实现 BuildExtensionRange：处理相关业务逻辑；调用 google::protobuf::DescriptorBuilder::BuildExtensionRange、std::__cxx11::string::_M_construct<char_const*>、AddError、operator_delete，使用字符串 "Extension numbers must be positive integers."，根据条件分支处理，读写参数对象字段。
 // 名称：BuildExtensionRange
 // 地址：0x62864
 // 组件：libprotobuf.so.8.0.0

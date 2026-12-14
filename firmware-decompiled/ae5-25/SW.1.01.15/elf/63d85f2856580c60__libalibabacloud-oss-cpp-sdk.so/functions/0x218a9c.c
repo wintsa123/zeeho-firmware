@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<std::thread*>：清理、释放相关资源或注销对象；调用 std::_Destroy<std::thread*>、_Destroy_aux<false>::__destroy<std::thread*>，返回处理结果。
 // 名称：_Destroy<std::thread*>
 // 地址：0x218a9c
 // 组件：libalibabacloud-oss-cpp-sdk.so

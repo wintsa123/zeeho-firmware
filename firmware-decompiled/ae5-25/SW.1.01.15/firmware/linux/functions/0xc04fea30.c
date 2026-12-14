@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、up_read 的调用。
+// 功能：进程退出时清理共享内存：在锁保护下遍历进程的 shm_clist，递减各段 nattch 并移除文件条目，对满足条件的删除段调用 shm_destroy。
 // 名称：exit_shm
 // 地址：0xc04fea30
 // 组件：Linux

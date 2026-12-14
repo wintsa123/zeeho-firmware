@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_get 的调用。
+// 功能：klist 子设备迭代器的 get 回调：增加父设备 kobject 的引用计数。
 // 名称：klist_children_get
 // 地址：0xc058302c
 // 组件：Linux

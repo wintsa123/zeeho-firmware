@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、CARRY4 的调用。
+// 功能：从内核内存缓冲区拷贝到另一内核缓冲区：校验 64 位偏移非负且小于缓冲区长度，取 min(count, buffer_size-offset) 后用 mmiocpy 拷贝并累加 *param_3，返回拷贝长度；偏移非法返回 -EINVAL。
 // 名称：memory_read_from_buffer
 // 地址：0xc04aa5f8
 // 组件：Linux

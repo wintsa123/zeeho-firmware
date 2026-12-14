@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsNumber、__aeabi_d2lz 的调用。
+// 功能：DocumentView::IsFloatingPointType() const：要求节点为数字，再依据数值/字符串形式判断其是否带小数部分（浮点类型）。
 // 名称：IsFloatingPointType
 // 地址：0x3472c6
 // 组件：libaws-cpp-sdk-core.so

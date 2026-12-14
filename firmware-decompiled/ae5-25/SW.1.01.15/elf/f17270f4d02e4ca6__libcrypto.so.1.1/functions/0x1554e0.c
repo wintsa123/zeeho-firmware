@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
+// 功能：实现 UI_new_method：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_zalloc、ERR_put_error、CRYPTO_THREAD_lock_new、CRYPTO_free、UI_get_default_method，使用字符串 "crypto/ui/ui_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：UI_new_method
 // 地址：0x1554e0
 // 组件：libcrypto.so.1.1

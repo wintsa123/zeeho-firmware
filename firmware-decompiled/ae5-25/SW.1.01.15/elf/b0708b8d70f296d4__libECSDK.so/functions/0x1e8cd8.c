@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_free、BUF_strdup 的调用。
+// 功能：实现 X509_VERIFY_PARAM_set1_name：检查条件或比较数据并返回判断结果；调用 CRYPTO_free、BUF_strdup，根据条件分支处理，返回处理结果。
 // 名称：X509_VERIFY_PARAM_set1_name
 // 地址：0x1e8cd8
 // 组件：libECSDK.so

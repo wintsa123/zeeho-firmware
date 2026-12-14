@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、strcmp 的调用。
+// 功能：实现 mnt_fstype_is_pseudofs：中止执行流程或报告断言失败；调用 __assert_fail、strcmp，使用字符串 "type"，并访问全局量 PTR_s_anon_inodefs_00058700，根据条件分支处理。
 // 名称：mnt_fstype_is_pseudofs
 // 地址：0x24cf0
 // 组件：libmount.so.1.1.0

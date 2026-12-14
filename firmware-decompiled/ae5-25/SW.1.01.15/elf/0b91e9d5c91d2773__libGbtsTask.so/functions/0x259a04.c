@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 tbdaddr_copy_from_public_bd_addr：复制、移动或整理数据；调用 __stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：tbdaddr_copy_from_public_bd_addr
 // 地址：0x259a04
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_signal_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _dl_signal_error、FUN_4100e4d8，使用字符串 "shared object not open"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4100f0c4
 // 地址：0x4100f0c4
 // 组件：ld-2.30.so

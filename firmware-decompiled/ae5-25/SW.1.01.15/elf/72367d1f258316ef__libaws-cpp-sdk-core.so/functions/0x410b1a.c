@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：增加凭证对象引用计数。
 // 名称：aws_credentials_acquire
 // 地址：0x410b1a
 // 组件：libaws-cpp-sdk-core.so

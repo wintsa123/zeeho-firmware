@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addError 的调用。
+// 功能：实现 decodeUnicodeEscapeSequence：解析输入并执行相应处理流程；调用 Json::OurReader::decodeUnicodeEscapeSequence、FUN_001722a0、addError、operator_delete，使用字符串 "Bad unicode escape sequence in string: four d…"，并访问全局量 LAB_00176418，根据条件分支处理。
 // 名称：decodeUnicodeEscapeSequence
 // 地址：0x176398
 // 组件：libECSDK.so

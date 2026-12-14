@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 default_wake_function 的调用。
+// 功能：自动移除的唤醒回调：default_wake_function 成功唤醒后把当前等待节点从等待队列中删除（list_del_init）。
 // 名称：autoremove_wake_function
 // 地址：0xc043a2f8
 // 组件：Linux

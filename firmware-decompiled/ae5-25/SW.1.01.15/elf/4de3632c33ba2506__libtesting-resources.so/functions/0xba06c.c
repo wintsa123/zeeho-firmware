@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::GetString_abi_cxx11_、string 的调用。
+// 功能：将 Message 对象内容通过 GetString 输出到 std::ostream。
 // 名称：operator<<
 // 地址：0xba06c
 // 组件：libtesting-resources.so

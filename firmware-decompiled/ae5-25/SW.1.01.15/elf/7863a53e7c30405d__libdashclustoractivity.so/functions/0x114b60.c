@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、Menu::SecondInitWidget 的调用。
+// 功能：MainMenu::UpdateWidget：获取 Menu 单例并调用其 SecondInitWidget 重新初始化控件。
 // 名称：UpdateWidget
 // 地址：0x114b60
 // 组件：libdashclustoractivity.so

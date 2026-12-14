@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 columnsAboutToBeInserted、QAbstractItemModelPrivate::columnsAboutToBeInserted 的调用。
+// 功能：实现 beginInsertColumns：设置、写入或发送数据；调用 QAbstractItemModel::beginInsertColumns、FUN_41580dfc、columnsAboutToBeInserted、QAbstractItemModelPrivate::columnsAboutToBeInserted，读写参数对象字段，返回处理结果。
 // 名称：beginInsertColumns
 // 地址：0x4157e5e4
 // 组件：libQt5Core.so.5.3.2

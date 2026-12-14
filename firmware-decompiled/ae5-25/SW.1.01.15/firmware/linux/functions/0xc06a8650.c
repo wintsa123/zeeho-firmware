@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 icmp6_dst_gc、__fib6_clean_all 的调用。
+// 功能：运行 FIB6 垃圾回收：执行 ICMP 目的项 GC 与全表清理，并按需重排 GC 定时器。
 // 名称：fib6_run_gc
 // 地址：0xc06a8650
 // 组件：Linux

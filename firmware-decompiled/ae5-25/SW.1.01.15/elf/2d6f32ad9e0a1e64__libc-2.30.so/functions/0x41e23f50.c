@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dcgettext 的调用。
+// 功能：实现 clnt_sperrno：处理相关业务逻辑；调用 dcgettext，使用字符串 "RPC: Success"，并访问全局量 UNK_41e418d0，根据条件分支处理。
 // 名称：clnt_sperrno
 // 地址：0x41e23f50
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractConcatenable::appendLatin1To 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QAbstractConcatenable::appendLatin1To、FUN_00021b96，读写参数对象字段。
 // 名称：FUN_000223ca
 // 地址：0x223ca
 // 组件：libQt5Xml.so.5.3.2

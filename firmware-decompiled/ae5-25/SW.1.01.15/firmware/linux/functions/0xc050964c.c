@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + -0x80 处的函数指针间接调用。
+// 功能：调用 akcipher 实例的自定义释放回调（相对 -0x80）释放实例结构。
 // 名称：crypto_akcipher_free_instance
 // 地址：0xc050964c
 // 组件：Linux

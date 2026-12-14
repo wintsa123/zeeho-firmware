@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockref_get、simple_rmdir 的调用。
+// 功能：在已持父目录锁的前提下删除 debugfs dentry：目录调用 simple_rmdir，普通文件调用 simple_unlink，随后 d_delete、dput 释放引用。
 // 名称：__debugfs_remove
 // 地址：0xc04ecdd0
 // 组件：Linux

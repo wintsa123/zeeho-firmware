@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 unique_ptr<CryptoBuffer, Aws::ArrayDeleter> 的 tuple 中取出索引 1 的 Aws::ArrayDeleter 删除器引用。
 // 名称：_M_deleter
 // 地址：0x33e3d2
 // 组件：libaws-cpp-sdk-core.so

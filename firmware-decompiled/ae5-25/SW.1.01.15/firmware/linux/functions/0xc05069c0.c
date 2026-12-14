@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、seq_list_start 的调用。
+// 功能：/proc/crypto 的 seq_file start 回调：读锁下在全局算法链表上定位给定位置的条目并返回迭代游标。
 // 名称：c_start
 // 地址：0xc05069c0
 // 组件：Linux

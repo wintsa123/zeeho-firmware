@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：GOEP 客户端事件处理器：按 CID 查找连接上下文，处理底层连接建立/配置/断开与数据事件，完成连接参数保存、状态迁移并上报 GEOP_CHAN_CLOSED_IND 或调用上层回调。
 // 名称：FUN_0006e784
 // 地址：0x6e784
 // 组件：libbt-ipc.so

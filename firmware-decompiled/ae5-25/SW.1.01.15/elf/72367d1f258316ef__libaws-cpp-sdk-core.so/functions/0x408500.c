@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_retry_strategy_release、aws_condition_variable_clean_up 的调用。
+// 功能：销毁 IMDS 客户端对象：释放重试策略、清理条件变量/互斥量/缓冲区，并释放 HTTP 客户端连接。
 // 名称：FUN_00408500
 // 地址：0x408500
 // 组件：libaws-cpp-sdk-core.so

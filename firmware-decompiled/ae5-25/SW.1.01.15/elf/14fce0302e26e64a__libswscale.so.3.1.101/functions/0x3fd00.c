@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 swscale_configuration：处理相关业务逻辑；使用字符串 "--prefix=/home/l.wang/prebuilt_1118/prebuilts…"，返回处理结果。
 // 名称：swscale_configuration
 // 地址：0x3fd00
 // 组件：libswscale.so.3.1.101

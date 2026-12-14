@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset 的调用。
+// 功能：实现 indicate_wx_scan_complete_event：解析输入并执行相应处理流程；调用 _rtw_memset。
 // 名称：indicate_wx_scan_complete_event
 // 地址：0x77540
 // 组件：8821cs.ko

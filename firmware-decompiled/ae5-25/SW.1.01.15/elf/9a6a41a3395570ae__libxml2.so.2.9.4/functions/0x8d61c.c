@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlValidateQName、xmlSchemaGetBuiltInType 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlValidateQName、xmlSchemaGetBuiltInType、FUN_0008d374、strchr、xmlSearchNs，使用字符串 "The value \'%s\' of simple type \'xs:QName\' …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0008d61c
 // 地址：0x8d61c
 // 组件：libxml2.so.2.9.4

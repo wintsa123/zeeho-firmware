@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：兼容旧式接口返回当前内核时间：把 timekeeper 的墙上秒与按 shift 换算的纳秒偏移组合成 timespec，不做 sequence 重试。
 // 名称：__current_kernel_time
 // 地址：0xc044afb8
 // 组件：Linux

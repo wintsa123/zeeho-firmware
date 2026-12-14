@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、module_put 的调用。
+// 功能：删除端口待处理事件：关中断遍历全局 serio 事件链表，摘除属于该端口的节点并 module_put、kfree。
 // 名称：serio_remove_pending_events
 // 地址：0xc05e357c
 // 组件：Linux

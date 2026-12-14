@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcasecmp、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、strcasecmp、strcmp、atoi、FUN_000394f4，使用字符串 "EAPOL: External configuration operation for %…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00039fd4
 // 地址：0x39fd4
 // 组件：hostapd

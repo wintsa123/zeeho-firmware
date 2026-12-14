@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、allocator 的调用。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 Aws::Utils::Outcome<Aws::S3::Model::PutObjectResult,Aws::S3::S3Error>、get、allocator、FUN_0029a164、operator_new，读写参数对象字段。
 // 名称：FUN_002a9ab6
 // 地址：0x2a9ab6
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_node_allocator、allocate 的调用。
+// 功能：为 void*→Aws::Utils::ComponentRegistry::ComponentDescriptor 分配一个未构造的哈希节点（_Hash_node<pair<void* const, Aws::Utils::ComponentRegistry::ComponentDescriptor>, false>）内存：调用节点分配器的 allocate(1) 并返回节点指针。
 // 名称：_M_allocate_node<std::piecewise_construct_t_const&,std::tuple<void*const&>,std::tuple<>>
 // 地址：0x3c87e8
 // 组件：libaws-cpp-sdk-core.so

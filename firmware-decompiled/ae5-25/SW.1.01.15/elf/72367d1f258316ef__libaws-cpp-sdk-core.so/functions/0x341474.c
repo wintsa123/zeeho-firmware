@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_since_epoch、count 的调用。
+// 功能：std::chrono::_V2::system_clock::to_time_t：对 time_point 取 time_since_epoch 的秒计数并转换为 time_t 返回。
 // 名称：to_time_t
 // 地址：0x341474
 // 组件：libaws-cpp-sdk-core.so

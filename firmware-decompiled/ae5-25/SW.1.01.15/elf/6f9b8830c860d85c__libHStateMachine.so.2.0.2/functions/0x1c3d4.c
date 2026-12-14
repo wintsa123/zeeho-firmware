@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、Autolock::Autolock 的调用。
+// 功能：实现 post：设置、写入或发送数据；调用 HierarchicalStateMachine::Looper::post、AutoTrace::AutoTrace、Autolock::Autolock、Message::Message、GetNowUs，使用字符串 "Looper"，根据条件分支处理，包含循环遍历。
 // 名称：post
 // 地址：0x1c3d4
 // 组件：libHStateMachine.so.2.0.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、mutex_lock 的调用。
+// 功能：实现 nl80211_set_interface：设置、写入或发送数据；调用 __memzero、mutex_lock、memcpy、mutex_unlock、FUN_0001e374，操作全局量 LAB_000216b0、LAB_000216d0，根据条件分支处理，读写参数对象字段。
 // 名称：nl80211_set_interface
 // 地址：0x21618
 // 组件：cfg80211.ko

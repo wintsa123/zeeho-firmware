@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qSmartMinSize 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418f6090、FUN_418f5566、FUN_418f609a、qSmartMinSize、FUN_418f4248，操作全局量 LAB_418f5d26、LAB_418f5d6c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_418f5cdc
 // 地址：0x418f5cdc
 // 组件：libQt5Widgets.so.5.3.2

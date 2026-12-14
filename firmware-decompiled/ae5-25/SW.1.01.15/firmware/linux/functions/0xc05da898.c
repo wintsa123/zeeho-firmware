@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kmem_cache_alloc 的调用。
+// 功能：分配 gserial 线路：遍历 4 个 line 槽位加锁查空位，分配端口结构、初始化 tty_port 与关闭/排空等待队列、tasklet 及空闲请求链表，注册 tty 设备后返回线路号；无空位返回 -EBUSY。
 // 名称：gserial_alloc_line
 // 地址：0xc05da898
 // 组件：Linux

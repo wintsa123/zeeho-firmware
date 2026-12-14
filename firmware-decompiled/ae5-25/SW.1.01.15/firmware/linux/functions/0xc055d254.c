@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 conv_8bit_to_uni、k_unicode_part_0 的调用。
+// 功能：自键处理：把 8 位键值经 conv_8bit_to_uni 转成 Unicode 后交给 k_unicode_part_0 输出。
 // 名称：k_self
 // 地址：0xc055d254
 // 组件：Linux

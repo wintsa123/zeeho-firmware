@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAbcspCancelTconfTimer、CsrAbcspCancelTshyTimer 的调用。
+// 功能：实现 CsrAbcspBcspLeInit：初始化、分配或创建对象并建立所需关联；调用 CsrAbcspCancelTconfTimer、CsrAbcspCancelTshyTimer、CsrAbcspStartTshyTimer、FUN_00030990，操作全局量 DAT_0003d090。
 // 名称：CsrAbcspBcspLeInit
 // 地址：0x30d94
 // 组件：libGbtsDriver.so

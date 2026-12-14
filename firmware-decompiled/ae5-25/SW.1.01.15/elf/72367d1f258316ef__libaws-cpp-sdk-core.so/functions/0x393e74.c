@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XmlNode::XmlNode、External::tinyxml2::XMLNode::FirstChildElement 的调用。
+// 功能：无文档时返回空 XmlNode，否则取 FirstChildElement 并包装为根元素 XmlNode。
 // 名称：GetRootElement
 // 地址：0x393e74
 // 组件：libaws-cpp-sdk-core.so

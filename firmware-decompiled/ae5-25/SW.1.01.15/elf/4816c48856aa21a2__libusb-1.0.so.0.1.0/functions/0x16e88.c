@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_handle_events_timeout_completed 的调用。
+// 功能：实现 libusb_handle_events_completed：解析输入并执行相应处理流程；调用 libusb_handle_events_timeout_completed。
 // 名称：libusb_handle_events_completed
 // 地址：0x16e88
 // 组件：libusb-1.0.so.0.1.0

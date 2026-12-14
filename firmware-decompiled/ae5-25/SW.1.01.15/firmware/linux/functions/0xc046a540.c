@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wb_start_writeback 的调用。
+// 功能：laptop_mode 定时器回调：设置 writeback 工作状态后遍历 bdi 列表，对脏页调用 wb_start_writeback。
 // 名称：laptop_mode_timer_fn
 // 地址：0xc046a540
 // 组件：Linux

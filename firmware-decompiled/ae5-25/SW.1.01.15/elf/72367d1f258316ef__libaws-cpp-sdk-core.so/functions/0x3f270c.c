@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：basic_string 拷贝时处理分配器：按 allocator_traits 的 select_on_container_copy_construction 策略复制 StlAllocator<char>。
 // 名称：__alloc_on_copy<Aws::Crt::StlAllocator<char>>
 // 地址：0x3f270c
 // 组件：libaws-cpp-sdk-core.so

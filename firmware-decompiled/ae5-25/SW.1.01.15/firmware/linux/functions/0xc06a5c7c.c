@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、nla_find 的调用。
+// 功能：添加多路径 IPv6 路由：遍历 RTA_MULTIPATH 逐项创建路由并插入 FIB，任一步失败时回滚已添加的路由。
 // 名称：ip6_route_multipath_add
 // 地址：0xc06a5c7c
 // 组件：Linux

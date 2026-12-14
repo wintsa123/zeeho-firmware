@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_wait_for_cmd 的调用。
+// 功能：实现 mmc_send_if_cond：设置、写入或发送数据；调用 memset、mmc_wait_for_cmd，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mmc_send_if_cond
 // 地址：0x16dd8
 // 组件：mmc_core.ko

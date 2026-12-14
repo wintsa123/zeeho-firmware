@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_000753c0 的操作。
+// 功能：实现 SSL_COMP_set0_compression_methods：设置、写入或发送数据；操作全局量 DAT_000753c0，返回处理结果。
 // 名称：SSL_COMP_set0_compression_methods
 // 地址：0x31354
 // 组件：libssl.so.1.1

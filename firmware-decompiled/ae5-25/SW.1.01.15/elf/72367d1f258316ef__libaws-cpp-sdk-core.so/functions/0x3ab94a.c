@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FindOrCreateAttribute、XMLAttribute::SetAttribute 的调用。
+// 功能：查找或创建指定名称的 XML 属性，再把其值设置/覆盖为传入字符串。
 // 名称：SetAttribute
 // 地址：0x3ab94a
 // 组件：libaws-cpp-sdk-core.so

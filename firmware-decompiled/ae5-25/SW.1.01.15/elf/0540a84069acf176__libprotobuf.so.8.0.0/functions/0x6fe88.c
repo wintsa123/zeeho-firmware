@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::VarintSize32Fallback、internal::WireFormat::ComputeUnknownFieldsSize 的调用。
+// 功能：实现 ByteSize：检查条件或比较数据并返回判断结果；调用 google::protobuf::DescriptorProto_ExtensionRange::ByteSize、io::CodedOutputStream::VarintSize32Fallback、internal::WireFormat::ComputeUnknownFieldsSize，操作全局量 LAB_0006fec4，根据条件分支处理，读写参数对象字段。
 // 名称：ByteSize
 // 地址：0x6fe88
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：mux 下的 SMBus 传输：先调用 mux 的 select 回调选择通道，成功后在父适配器上执行其内部 smbus_xfer，最后调用 deselect 释放通道。
 // 名称：__i2c_mux_smbus_xfer
 // 地址：0xc05edc44
 // 组件：Linux

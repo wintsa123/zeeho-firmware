@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x5dc 写入 param_1 偏移 0x150 处的操作。
+// 功能：设置以太网 net_device 默认参数：MTU 1500、hard_header_len 14、addr_len 6，设置 header_ops 与 type ARPHRD_ETHER、tx_queue_len 1000、flags 广播/组播、priv_flags 0x800，广播地址全 0xff。
 // 名称：ether_setup
 // 地址：0xc063d1f4
 // 组件：Linux

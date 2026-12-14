@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：计算 HPACK 前缀掩码：断言前缀位数不超过 8，返回低 n 位为 1 的字节掩码
 // 名称：FUN_00444af8
 // 地址：0x444af8
 // 组件：libaws-cpp-sdk-core.so

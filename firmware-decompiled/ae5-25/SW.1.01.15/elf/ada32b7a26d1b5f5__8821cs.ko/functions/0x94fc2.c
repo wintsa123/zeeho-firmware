@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、rtw_rfctl_decide_init_chplan 的调用。
+// 功能：实现 hal_com_config_channel_plan：处理相关业务逻辑；调用 strncmp、rtw_rfctl_decide_init_chplan，根据条件分支处理，读写参数对象字段。
 // 名称：hal_com_config_channel_plan
 // 地址：0x94fc2
 // 组件：8821cs.ko

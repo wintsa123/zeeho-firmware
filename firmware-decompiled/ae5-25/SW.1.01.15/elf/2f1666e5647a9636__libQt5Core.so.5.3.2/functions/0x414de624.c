@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar3 偏移 0x48 处的操作。
+// 功能：实现 disconnectOutputInterface：清理、释放相关资源或注销对象；调用 QFutureWatcherBase::disconnectOutputInterface、FUN_414de738、FUN_414de7b8、FUN_414ddf98，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：disconnectOutputInterface
 // 地址：0x414de624
 // 组件：libQt5Core.so.5.3.2

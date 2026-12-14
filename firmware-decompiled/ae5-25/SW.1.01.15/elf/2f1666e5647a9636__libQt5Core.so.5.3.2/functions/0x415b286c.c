@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaType::convert 的调用。
+// 功能：实现 toLine：处理相关业务逻辑；调用 QVariant::toLine、FUN_415b19e4、QMetaType::convert、FUN_415b1d30，操作全局量 LAB_415b2884，根据条件分支处理，返回处理结果。
 // 名称：toLine
 // 地址：0x415b286c
 // 组件：libQt5Core.so.5.3.2

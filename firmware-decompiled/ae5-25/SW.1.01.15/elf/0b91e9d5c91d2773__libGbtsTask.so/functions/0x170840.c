@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrBtAvrcpCtResetTransactionTimer 的调用。
+// 功能：实现 CsrBtAvrcpCtRequestAbortContinuationCmdSend：处理异常、断言或终止执行流程；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrBtAvrcpCtResetTransactionTimer、CsrPmemAlloc，操作全局量 DAT_002fd634、LAB_0017087e，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpCtRequestAbortContinuationCmdSend
 // 地址：0x170840
 // 组件：libGbtsTask.so

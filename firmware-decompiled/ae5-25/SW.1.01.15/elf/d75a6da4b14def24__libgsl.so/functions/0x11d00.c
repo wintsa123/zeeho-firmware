@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sem_getvalue、sem_post 的调用。
+// 功能：实现 GL_SemaphoreGive：处理相关业务逻辑；调用 pthread_mutex_lock、sem_getvalue、sem_post、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：GL_SemaphoreGive
 // 地址：0x11d00
 // 组件：libgsl.so

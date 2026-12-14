@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::ref 的调用。
+// 功能：QList<QString>::detach_helper_grow：写时复制扩容，迁移元素并增加 QString 数据引用计数。
 // 名称：detach_helper_grow
 // 地址：0x18a8c
 // 组件：libnipcmodule.so

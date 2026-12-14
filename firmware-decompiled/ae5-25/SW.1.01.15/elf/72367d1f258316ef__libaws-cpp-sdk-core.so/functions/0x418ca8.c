@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_signable_destroy、aws_input_stream_destroy 的调用。
+// 功能：释放 STS 请求上下文内部资源：关闭连接（vtable 回调）、销毁 signable 与输入流、清理两个字节缓冲与 HTTP 消息、销毁三个字符串（其中密钥安全销毁）。
 // 名称：FUN_00418ca8
 // 地址：0x418ca8
 // 组件：libaws-cpp-sdk-core.so

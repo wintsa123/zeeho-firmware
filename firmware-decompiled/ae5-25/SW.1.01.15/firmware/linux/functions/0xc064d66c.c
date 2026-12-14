@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、vmalloc 的调用。
+// 功能：为 xtables 表项偏移数组分配内存：优先 __kmalloc(size*4)，失败时在 size 未溢出且小于 0x3fffffff 时退回 vmalloc，返回指针或 NULL。
 // 名称：xt_alloc_entry_offsets
 // 地址：0xc064d66c
 // 组件：Linux

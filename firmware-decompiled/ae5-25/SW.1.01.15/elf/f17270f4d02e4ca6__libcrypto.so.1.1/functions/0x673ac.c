@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_set 的调用。
+// 功能：实现 ASN1_INTEGER_set_uint64：设置、写入或发送数据；调用 ASN1_STRING_set，包含循环遍历。
 // 名称：ASN1_INTEGER_set_uint64
 // 地址：0x673ac
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、mutex_unlock 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 del_timer、FUN_000100e0、FUN_000103a8、mutex_unlock、printk，使用字符串 "SPSDC [VERBOSE] request done > error:%d, cmd:…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00010c9c
 // 地址：0x10c9c
 // 组件：spsdc.ko

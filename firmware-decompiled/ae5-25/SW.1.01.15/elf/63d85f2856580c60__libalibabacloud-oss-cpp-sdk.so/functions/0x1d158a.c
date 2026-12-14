@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xd 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001cf740、FUN_001d2aac、FUN_001d38b8、FUN_001d3914、FUN_001d39d4，操作全局量 PTR_LAB_001d2e6e_1_00271fd4，读写参数对象字段，返回处理结果。
 // 名称：FUN_001d158a
 // 地址：0x1d158a
 // 组件：libalibabacloud-oss-cpp-sdk.so

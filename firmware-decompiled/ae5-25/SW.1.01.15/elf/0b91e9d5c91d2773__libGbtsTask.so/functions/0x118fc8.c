@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xe0 处的操作。
+// 功能：实现 filtersSetup：处理相关业务逻辑；调用 block，读写参数对象字段。
 // 名称：filtersSetup
 // 地址：0x118fc8
 // 组件：libGbtsTask.so

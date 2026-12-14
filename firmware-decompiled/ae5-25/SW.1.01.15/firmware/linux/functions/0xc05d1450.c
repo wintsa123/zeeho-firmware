@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtou8 的调用。
+// 功能：configfs 写设备描述符 bMaxPacketSize0：解析 u8 并写入 gadget 设备描述符偏移 0x280 字段。
 // 名称：gadget_dev_desc_bMaxPacketSize0_store
 // 地址：0xc05d1450
 // 组件：Linux

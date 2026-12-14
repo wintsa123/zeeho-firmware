@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、ovl_path_open 的调用。
+// 功能：检测目录项 d_type 支持情况：打开真实路径并以 ovl_check_d_type 回调执行 iterate_dir，同时检查 whiteout 标记，返回目录是否提供有效 d_type 的布尔结果。
 // 名称：ovl_check_d_type_supported
 // 地址：0xc04ec000
 // 组件：Linux

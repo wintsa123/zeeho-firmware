@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getDataLength、MQRspec_getECCLength 的调用。
+// 功能：QR 编码核心：把 QRinput 位流加 RS 纠错后按 zigzag 填入帧，自动选择掩膜，返回含 version/width/data 的 QRcode，并含微 QR 分支。
 // 名称：QRcode_encodeInput
 // 地址：0x41ea83ce
 // 组件：libcomviews.so.1.0.0

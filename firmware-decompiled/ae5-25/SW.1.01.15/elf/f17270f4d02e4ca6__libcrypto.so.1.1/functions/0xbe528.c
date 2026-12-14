@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorAdd、VectorSub 的调用。
+// 功能：实现 thunk_FUN_000bcde8：处理相关业务逻辑；调用 undefined1、FUN_000bccb0、VectorAdd、VectorSub、VectorTableLookup，读写参数对象字段。
 // 名称：thunk_FUN_000bcde8
 // 地址：0xbe528
 // 组件：libcrypto.so.1.1

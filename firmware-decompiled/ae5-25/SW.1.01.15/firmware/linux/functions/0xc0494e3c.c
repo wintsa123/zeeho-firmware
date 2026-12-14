@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：调用文件系统 mount 回调并校验返回的根 dentry 与超级块：标记 SB_BORN，检查 s_maxbytes 非负，释放 s_umount 锁后返回 dentry
 // 名称：mount_fs
 // 地址：0xc0494e3c
 // 组件：Linux

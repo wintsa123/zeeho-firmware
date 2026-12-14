@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xe0ffffff 写入 uVar3 偏移 0x18 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e389f0、FUN_ram_02e38a4a，使用字符串 "[Disp][%s:%d] pRegion / pCurRegion is NULL "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02e394f4
 // 地址：0x2e394f4
 // 组件：eCos

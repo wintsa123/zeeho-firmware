@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_IsFeatureAvailable、SBORROW4 的调用。
+// 功能：实现 gco2D_MultiSourceBlit：处理相关业务逻辑；调用 gcoHAL_IsFeatureAvailable、SBORROW4、FUN_0002b858、gcoOS_DebugStatus2Name，操作全局量 DAT_00055520、LAB_0001e0d4，根据条件分支处理，包含循环遍历。
 // 名称：gco2D_MultiSourceBlit
 // 地址：0x1e0a4
 // 组件：libGAL.so

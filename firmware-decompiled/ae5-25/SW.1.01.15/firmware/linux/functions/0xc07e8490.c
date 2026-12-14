@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/cpuinfo 表项，输出各 CPU 的架构与特性信息。
 // 名称：proc_cpuinfo_init
 // 地址：0xc07e8490
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sectionMaxSize、QLocale::toUInt 的调用。
+// 功能：实现 potentialValue：处理相关业务逻辑；调用 QDateTimeParser::potentialValue、sectionMaxSize、QLocale::toUInt、QLocale::~QLocale、sectionNode，操作全局量 LAB_414f6ed8、LAB_414f6ee0，根据条件分支处理，包含循环遍历。
 // 名称：potentialValue
 // 地址：0x414f6e44
 // 组件：libQt5Core.so.5.3.2

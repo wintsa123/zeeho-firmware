@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的申请路径（devm_request_resource），调用 devres_alloc_node、__request_resource、devres_add。
+// 功能：带设备资源管理器的资源请求：分配 devres 并在冲突时打印 "resource collision"，返回 -EBUSY 或 0。
 // 名称：devm_request_resource
 // 地址：0xc0421c14
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::tr 的调用。
+// 功能：SetupStreamVolume::getItemStr：用 QObject::tr 翻译本对象 this+0x18 处的文本作为菜单显示名。
 // 名称：getItemStr
 // 地址：0x709d0
 // 组件：libsetupviews.so.1.0.0

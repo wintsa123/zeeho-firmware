@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：把蓝牙扫描模式设为不可被发现/不可连接（模式 0）。
 // 名称：BTIMPL_SetScanModeNone
 // 地址：0x3a784
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFrame::QFrame、QTimer::QTimer 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QFrame::QFrame、QTimer::QTimer、QWidget::setAttribute、operator_new、QBoxLayout::QBoxLayout，使用字符串 "2doScroll(int)"，并访问全局量 PTR_LAB_419937f0_1_41a312fc，根据条件分支处理。
 // 名称：FUN_418c9bd0
 // 地址：0x418c9bd0
 // 组件：libQt5Widgets.so.5.3.2

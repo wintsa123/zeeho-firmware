@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put 的调用。
+// 功能：清理分区解析结果：若 parser 与解析上下文有效，先调用解析器的 cleanup 回调释放分区，再 module_put 释放解析器模块引用。
 // 名称：mtd_part_parser_cleanup
 // 地址：0xc05aa8b0
 // 组件：Linux

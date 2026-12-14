@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b8fa2。
+// 功能：在 vector<string> 区间内逐元素比较查找目标字符串的核心循环。
 // 名称：FUN_000b8e46
 // 地址：0xb8e46
 // 组件：libtesting-resources.so

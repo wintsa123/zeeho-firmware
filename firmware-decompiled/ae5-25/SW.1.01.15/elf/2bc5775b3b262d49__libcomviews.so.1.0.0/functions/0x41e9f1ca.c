@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：TopDialog 取消按钮槽：以按钮标志 2 发出点击事件。
 // 名称：cancelClickedSlot
 // 地址：0x41e9f1ca
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCharEncInFunc、xmlParserInputBufferPush 的调用。
+// 功能：实现 htmlParseChunk：解析输入并执行相应处理流程；调用 FUN_00050c10、xmlCharEncInFunc、xmlParserInputBufferPush、FUN_000509aa、FUN_00050e52，使用字符串 "htmlParseChunk: context error "，并访问全局量 LAB_00054806，按多分支选择处理路径。
 // 名称：htmlParseChunk
 // 地址：0x5452e
 // 组件：libxml2.so.2.7.8

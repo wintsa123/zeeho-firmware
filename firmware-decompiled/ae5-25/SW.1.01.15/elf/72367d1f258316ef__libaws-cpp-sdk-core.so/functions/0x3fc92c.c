@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_pointer、_M_clone 的调用。
+// 功能：_Base_manager<_Setter<void,void>>::_M_manager：按操作码查询 type_info、克隆或销毁 _Any_data 中的 setter。
 // 名称：_M_manager
 // 地址：0x3fc92c
 // 组件：libaws-cpp-sdk-core.so

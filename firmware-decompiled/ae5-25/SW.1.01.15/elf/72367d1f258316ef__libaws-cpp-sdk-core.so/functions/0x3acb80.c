@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 char_const、allocator 的调用。
+// 功能：将核心 HTTP 指标名映射为 Smithy 指标名称与单位：在静态表中查找 dns/connect/ssl 时长及下载/上传速率等，未命中返回 unknown_metric。
 // 名称：ConvertCoreMetricToSmithy
 // 地址：0x3acb80
 // 组件：libaws-cpp-sdk-core.so

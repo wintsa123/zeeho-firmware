@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaFreeValue、xmlSchemaFreeParserCtxt 的调用。
+// 功能：实现 xmlSchemaFreeValidCtxt：清理、释放相关资源或注销对象；调用 xmlSchemaFreeValue、xmlSchemaFreeParserCtxt、FUN_000760b4、FUN_00076c48、FUN_00076ef4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlSchemaFreeValidCtxt
 // 地址：0x82bf8
 // 组件：libxml2.so.2.7.8

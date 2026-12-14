@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0005a5d0、FUN_00020f7a、FUN_0007568c、FUN_0005a5f0、FUN_000204c8，使用字符串 "P2P: WPS IE Device Password ID: %d"，并访问全局量 LAB_0005b4a4，根据条件分支处理。
 // 名称：FUN_0005b2f4
 // 地址：0x5b2f4
 // 组件：wpa_supplicant

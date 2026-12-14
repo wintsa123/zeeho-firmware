@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、av_frame_clone 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 SBORROW4、av_frame_clone、av_frame_make_writable、av_frame_free，操作全局量 LAB_00040df2，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00040d5c
 // 地址：0x40d5c
 // 组件：libavfilter.so.5.2.103

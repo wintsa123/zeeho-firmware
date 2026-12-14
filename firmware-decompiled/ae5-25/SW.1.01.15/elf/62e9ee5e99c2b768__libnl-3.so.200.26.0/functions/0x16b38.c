@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_addr_fill_sockaddr、getnameinfo 的调用。
+// 功能：实现 nl_addr_resolve：解析输入并执行相应处理流程；调用 nl_addr_fill_sockaddr、getnameinfo、nl_syserr2nlerr，根据条件分支处理。
 // 名称：nl_addr_resolve
 // 地址：0x16b38
 // 组件：libnl-3.so.200.26.0

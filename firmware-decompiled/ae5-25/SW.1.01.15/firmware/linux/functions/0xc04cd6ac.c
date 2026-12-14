@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kernfs_put_active 的调用。
+// 功能：kernfs_remove_self：在节点已有活动引用时尝试自行删除。先 put_active 释放自身保护；若节点未处于移除态，则置 KERNFS_REMOVING 标志并调用 __kernfs_remove_part_0 删除子树，再设置 REMOVED 标志并返回 1；若已在移除中，则等待移除流程完成（prepare_to_wait/schedule），检查 rb 状态后返回 0，最后重新增加 active_ref 保持调用者保护。
 // 名称：kernfs_remove_self
 // 地址：0xc04cd6ac
 // 组件：Linux

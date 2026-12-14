@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_clone_lock、ExclusiveAccess 的调用。
+// 功能：从监听套接字复制出子套接字：调用 sk_clone_lock 复制状态与队列，清零连接相关字段并设置父子关系。
 // 名称：inet_csk_clone_lock
 // 地址：0xc065b098
 // 组件：Linux

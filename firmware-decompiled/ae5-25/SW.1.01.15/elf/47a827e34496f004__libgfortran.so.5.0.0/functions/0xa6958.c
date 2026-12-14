@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、VectorAdd 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorShiftRight、FUN_000a615c、FUN_000a5ee8、FUN_000a63f0、FUN_000a6300，使用字符串 "ranges offset out of range"，并访问全局量 LAB_000a698c，按多分支选择处理路径。
 // 名称：FUN_000a6958
 // 地址：0xa6958
 // 组件：libgfortran.so.5.0.0

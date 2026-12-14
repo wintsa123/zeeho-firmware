@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：把本地 KEM 公钥写入握手输出并校验长度
 // 名称：FUN_004b3748
 // 地址：0x4b3748
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6ac52。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6ac52，使用字符串 "IPC_UT_SetUnitTestFlowOnOff_Handler"，并访问全局量 DAT_ram_02e7a0f4，读写参数对象字段。
 // 名称：FUN_ram_02d1db56
 // 地址：0x2d1db56
 // 组件：eCos

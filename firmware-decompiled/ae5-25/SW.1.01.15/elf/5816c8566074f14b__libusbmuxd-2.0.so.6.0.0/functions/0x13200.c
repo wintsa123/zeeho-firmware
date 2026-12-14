@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once、fflush 的调用。
+// 功能：实现 usbmuxd_events_subscribe：处理相关业务逻辑；调用 pthread_once、pthread_mutex_lock、malloc、pthread_mutex_unlock、fprintf，使用字符串 "[libusbmuxd] ERROR: %s: malloc failed "，并访问全局量 DAT_000271d0，根据条件分支处理。
 // 名称：usbmuxd_events_subscribe
 // 地址：0x13200
 // 组件：libusbmuxd-2.0.so.6.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nonseekable_open、tty_alloc_file 的调用。
+// 功能：打开 /dev/ptmx：nonseekable_open，分配 tty_file，devpts_acquire 获取挂载实例，devpts_new_index 分配编号，tty_init_dev 创建 master pty，设置 PTY 标志并关联从端
 // 名称：ptmx_open
 // 地址：0xc0559340
 // 组件：Linux

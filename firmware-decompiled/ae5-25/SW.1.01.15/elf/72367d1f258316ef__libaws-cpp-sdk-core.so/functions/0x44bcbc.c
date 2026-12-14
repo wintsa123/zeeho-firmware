@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_ref_count_init 的调用。
+// 功能：创建转发身份协商器：校验分配器和关联结构，分配 0x20 字节对象，初始化引用计数、绑定虚表 FUN_0044bb3c 并获取代理策略引用
 // 名称：FUN_0044bcbc
 // 地址：0x44bcbc
 // 组件：libaws-cpp-sdk-core.so

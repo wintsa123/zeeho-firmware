@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CRYPTO_malloc 的调用。
+// 功能：实现 NETSCAPE_SPKI_b64_decode：解析输入并执行相应处理流程；调用 strlen、CRYPTO_malloc、ERR_put_error、EVP_DecodeBlock、CRYPTO_free，使用字符串 "crypto/x509/x509spki.c"，根据条件分支处理，返回处理结果。
 // 名称：NETSCAPE_SPKI_b64_decode
 // 地址：0x161114
 // 组件：libcrypto.so.1.1

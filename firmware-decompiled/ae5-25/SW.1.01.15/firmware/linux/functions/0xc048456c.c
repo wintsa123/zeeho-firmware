@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、coprocessor_moveto 的调用。
+// 功能：清除 PTE 并刷新 TLB：ptep_get_and_clear 取得旧值并清空 PTE，随后 flush_tlb_page 确保其他核看到，返回旧 PTE 供调用者判断页状态。
 // 名称：ptep_clear_flush
 // 地址：0xc048456c
 // 组件：Linux

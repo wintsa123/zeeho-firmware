@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen64、__errno_location 的调用。
+// 功能：实现 BIO_new_file：初始化、分配或创建对象并建立所需关联；调用 fopen64、__errno_location、ERR_put_error、ERR_add_error_data、fopen，使用字符串 "bss_file.c"，并访问全局量 DAT_002df484，根据条件分支处理。
 // 名称：BIO_new_file
 // 地址：0x1ce97c
 // 组件：libECSDK.so

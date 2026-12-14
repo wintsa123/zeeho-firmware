@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyle::combinedLayoutSpacing 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418787f0、QStyle::combinedLayoutSpacing，操作全局量 LAB_4187889c、LAB_41878890，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41878814
 // 地址：0x41878814
 // 组件：libQt5Widgets.so.5.3.2

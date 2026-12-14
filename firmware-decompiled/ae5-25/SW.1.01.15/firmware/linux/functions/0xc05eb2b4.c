@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul 的调用。
+// 功能：sysfs max_user_freq 写回调：用 _kstrtoul 解析无符号整数并写入 rtc->max_user_freq 字段。
 // 名称：max_user_freq_store
 // 地址：0xc05eb2b4
 // 组件：Linux

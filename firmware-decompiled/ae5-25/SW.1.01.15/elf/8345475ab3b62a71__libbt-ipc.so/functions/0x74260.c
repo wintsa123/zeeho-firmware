@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：在指定句柄范围内按 16 位 UUID 发现特征：记录范围、UUID 前缀和过滤标志，置状态 7 并驱动请求。
 // 名称：gatt_client_discover_characteristics_for_handle_range_by_uuid16
 // 地址：0x74260
 // 组件：libbt-ipc.so

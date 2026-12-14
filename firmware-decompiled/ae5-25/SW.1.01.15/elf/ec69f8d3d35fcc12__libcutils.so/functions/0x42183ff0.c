@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strdup 的调用。
+// 功能：实现 str_parms_add_str：设置、写入或发送数据；调用 __errno_location、strdup、hashmapPut、free，操作全局量 LAB_4218401c，根据条件分支处理，返回处理结果。
 // 名称：str_parms_add_str
 // 地址：0x42183ff0
 // 组件：libcutils.so

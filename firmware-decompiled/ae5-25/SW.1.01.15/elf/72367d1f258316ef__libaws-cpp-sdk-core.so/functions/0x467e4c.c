@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：把节点插入到指定节点之前
 // 名称：FUN_00467e4c
 // 地址：0x467e4c
 // 组件：libaws-cpp-sdk-core.so

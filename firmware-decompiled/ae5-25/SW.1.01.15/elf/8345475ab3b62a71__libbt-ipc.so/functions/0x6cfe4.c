@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_request_can_send_now_event 的调用。
+// 功能：为指定 RFCOMM 信道增加对端信用（credit），并触发发送机会以便回送信用帧。
 // 名称：rfcomm_grant_credits
 // 地址：0x6cfe4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x88 处的函数指针间接调用。
+// 功能：实现 averageCharWidth：处理相关业务逻辑；调用 QFontEngineMulti::averageCharWidth、FUN_41b0f908，返回处理结果，反编译提示：通过 *piVar1 + 0x88 处的函数指针间接调用。
 // 名称：averageCharWidth
 // 地址：0x41b0d350
 // 组件：libQt5Gui.so.5.3.2

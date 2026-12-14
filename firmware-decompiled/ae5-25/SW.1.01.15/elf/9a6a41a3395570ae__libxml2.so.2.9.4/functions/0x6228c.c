@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitParser、xmlBufFromBuffer 的调用。
+// 功能：实现 htmlNodeDump：输出日志或调试信息；调用 xmlInitParser、xmlBufFromBuffer、__xmlSimpleError、xmlBufUse、htmlNodeDumpFormatOutput，使用字符串 "allocating HTML output buffer"，根据条件分支处理，读写参数对象字段。
 // 名称：htmlNodeDump
 // 地址：0x6228c
 // 组件：libxml2.so.2.9.4

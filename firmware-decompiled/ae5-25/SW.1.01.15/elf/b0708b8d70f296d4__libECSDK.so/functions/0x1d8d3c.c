@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_OCTET_STRING_free、X509_CERT_AUX_new 的调用。
+// 功能：实现 X509_keyid_set1：设置、写入或发送数据；调用 ASN1_OCTET_STRING_free、X509_CERT_AUX_new、ASN1_OCTET_STRING_new、ASN1_STRING_set，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：X509_keyid_set1
 // 地址：0x1d8d3c
 // 组件：libECSDK.so

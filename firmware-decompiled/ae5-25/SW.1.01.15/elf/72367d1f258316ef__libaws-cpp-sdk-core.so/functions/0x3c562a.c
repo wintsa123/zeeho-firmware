@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_M_erase 的调用。
+// 功能：递归销毁 string→Aws::Client::AWSError<CoreErrors> 红黑树的所有节点：递归左右子树后调用 _M_drop_node 释放节点与字符串/错误值。
 // 名称：_M_erase
 // 地址：0x3c562a
 // 组件：libaws-cpp-sdk-core.so

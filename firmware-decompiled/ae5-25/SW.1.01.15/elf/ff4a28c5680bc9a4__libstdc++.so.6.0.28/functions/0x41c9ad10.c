@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 error_category 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::error_category::~error_category，操作全局量 PTR_FUN_41c9ad10_1_41d63104，返回处理结果。
 // 名称：FUN_41c9ad10
 // 地址：0x41c9ad10
 // 组件：libstdc++.so.6.0.28

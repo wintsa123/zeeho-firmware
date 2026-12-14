@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、BN_num_bits 的调用。
+// 功能：实现 ec_GFp_simple_point2oct：处理相关业务逻辑；调用 EC_POINT_is_at_infinity、BN_num_bits、ERR_put_error、BN_CTX_new、BN_CTX_start，使用字符串 "ecp_oct.c"，并访问全局量 LAB_002045fc，根据条件分支处理。
 // 名称：ec_GFp_simple_point2oct
 // 地址：0x2045d8
 // 组件：libECSDK.so

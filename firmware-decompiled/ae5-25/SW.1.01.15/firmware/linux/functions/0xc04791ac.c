@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_extend_vma、handle_mm_fault 的调用。
+// 功能：修复 GUP 路径的缺页：在 mmap_sem 下查找 VMA 并检查访问权限，调用 handle_mm_fault 处理缺页；需要释放锁时返回 VM_FAULT_RETRY 并更新 unlocked 标志。
 // 名称：fixup_user_fault
 // 地址：0xc04791ac
 // 组件：Linux

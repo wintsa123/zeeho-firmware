@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、Utils::DateTime::Now 的调用。
+// 功能：RetryTokenBucket 的 Acquire 实现：在重试令牌桶锁保护下尝试获得一个令牌；令牌不足时按测量速率/补充策略返回失败或调整发送率。
 // 名称：Acquire
 // 地址：0x37a950
 // 组件：libaws-cpp-sdk-core.so

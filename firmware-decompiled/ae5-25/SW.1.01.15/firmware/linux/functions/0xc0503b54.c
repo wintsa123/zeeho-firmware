@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cap_capable、warn_slowpath_null 的调用。
+// 功能：cap_capset 回调：校验并更新凭据能力集：检查新 inheritable 是旧 permitted 与新的 permitted 的子集，permitted 是旧 permitted 与 bounding 的子集，effective 是新的 permitted 的子集，并检查 CAP_SETPCAP 允许新增位，更新三个能力向量到 cred。
 // 名称：cap_capset
 // 地址：0xc0503b54
 // 组件：Linux

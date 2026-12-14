@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的读取路径（fuse_conn_waiting_read），调用 fuse_ctl_file_conn_get、fuse_conn_put、simple_read_from_buffer。
+// 功能：读取连接的等待请求数：首次读时由控制文件取得连接并把 fc+0xb8 计数写入文件私有数据，之后格式化为十进制字符串通过 simple_read_from_buffer 返回。
 // 名称：fuse_conn_waiting_read
 // 地址：0xc04e8178
 // 组件：Linux

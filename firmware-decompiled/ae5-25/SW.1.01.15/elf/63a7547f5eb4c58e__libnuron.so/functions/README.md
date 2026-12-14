@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 51 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 51 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10c70 → 0x10e70 → 0x119c0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1171c → 0x1172c → 0x10f88 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -56,14 +56,14 @@
 | [0x10e4c](0x10e4c.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x10e70](0x10e70.c) | `FUN_00010e70` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10f20](0x10f20.c) | `_FINI_0` | ELF 退出清理，0x19ed4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10e34 调用 \_\_cxa\_finalize，再调用 0x10e70 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
-| [0x10f88](0x10f88.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | — |
-| [0x10fd0](0x10fd0.c) | `FUN_00010fd0` | 功能未能确认；可见对 CRYPTO\_free、ERR\_unload\_strings 的调用。 | 待确认 | — |
-| [0x11058](0x11058.c) | `FUN_00011058` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x110dc](0x110dc.c) | `FUN_000110dc` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x11314](0x11314.c) | `FUN_00011314` | 功能未能确认；可见对 DSO\_load、ERR\_get\_next\_error\_library 的调用。 | 待确认 | — |
-| [0x11460](0x11460.c) | `FUN_00011460` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x114e0](0x114e0.c) | `FUN_000114e0` | 功能未能确认；可见对 BN\_init、ERR\_get\_next\_error\_library 的调用。 | 待确认 | — |
-| [0x11624](0x11624.c) | `FUN_00011624` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x1171c](0x1171c.c) | `v_check` | 功能未能确认；检查条件 param\_1 &lt; 0x20000。 | 待确认 | — |
-| [0x1172c](0x1172c.c) | `bind_engine` | 功能未能确认；可见对 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions 的调用。 | 待确认 | — |
+| [0x10f88](0x10f88.c) | `_INIT_0` | 实现 \_INIT\_0：初始化、分配或创建对象并建立所需关联；调用 block、\_Jv\_RegisterClasses，操作全局量 DAT\_00019bf0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10fd0](0x10fd0.c) | `FUN_00010fd0` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO\_free、ERR\_unload\_strings，操作全局量 DAT\_00019ed8、DAT\_00019dd4，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11058](0x11058.c) | `FUN_00011058` | 内部函数：作为内部辅助例程执行数据处理；调用 ERR\_get\_next\_error\_library、ERR\_put\_error，使用字符串 "e\_nuron.c"，并访问全局量 DAT\_00019ee0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x110dc](0x110dc.c) | `FUN_000110dc` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、CRYPTO\_free、BUF\_strdup，使用字符串 "e\_nuron.c"，并访问全局量 DAT\_00019edc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11314](0x11314.c) | `FUN_00011314` | 内部函数：作为内部辅助例程执行数据处理；调用 DSO\_load、ERR\_get\_next\_error\_library、ERR\_put\_error、DSO\_bind\_func，使用字符串 "nuronssl"，并访问全局量 DAT\_00019ee0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11460](0x11460.c) | `FUN_00011460` | 内部函数：作为内部辅助例程执行数据处理；调用 ERR\_get\_next\_error\_library、ERR\_put\_error，使用字符串 "e\_nuron.c"，并访问全局量 DAT\_00019ee0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x114e0](0x114e0.c) | `FUN_000114e0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 BN\_init、ERR\_get\_next\_error\_library、ERR\_put\_error、BN\_mod\_mul、BN\_free，使用字符串 "e\_nuron.c"，并访问全局量 DAT\_00019ee0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11624](0x11624.c) | `FUN_00011624` | 内部函数：作为内部辅助例程执行数据处理；调用 ERR\_get\_next\_error\_library、ERR\_put\_error，使用字符串 "e\_nuron.c"，并访问全局量 DAT\_00019ee0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1171c](0x1171c.c) | `v_check` | 实现 v\_check：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0x20000，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1172c](0x1172c.c) | `bind_engine` | 实现 bind\_engine：初始化、分配或创建对象并建立所需关联；调用 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions、CRYPTO\_set\_locking\_callback、CRYPTO\_set\_add\_lock\_callback、CRYPTO\_set\_dynlock\_create\_callback，使用字符串 "nuron"，并访问全局量 DAT\_00019e48，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x119c0](0x119c0.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

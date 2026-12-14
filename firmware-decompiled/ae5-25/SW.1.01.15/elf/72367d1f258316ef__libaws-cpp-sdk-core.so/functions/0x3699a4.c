@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsBool 的调用。
+// 功能：判断 JsonView 指向节点是否为 JSON 布尔值。
 // 名称：IsBool
 // 地址：0x3699a4
 // 组件：libaws-cpp-sdk-core.so

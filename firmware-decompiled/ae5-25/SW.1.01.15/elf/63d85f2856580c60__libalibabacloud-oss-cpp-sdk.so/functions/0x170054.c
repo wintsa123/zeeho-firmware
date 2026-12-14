@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetBucketCorsRequest::GetBucketCorsRequest、GetBucketCorsRequest 的调用。
+// 功能：实现 GetBucketCors：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetBucketCors、FUN_0017cf3a、GetBucketCorsRequest::GetBucketCorsRequest、FUN_0018b1fc、GetBucketCorsRequest::~GetBucketCorsRequest，返回处理结果。
 // 名称：GetBucketCors
 // 地址：0x170054
 // 组件：libalibabacloud-oss-cpp-sdk.so

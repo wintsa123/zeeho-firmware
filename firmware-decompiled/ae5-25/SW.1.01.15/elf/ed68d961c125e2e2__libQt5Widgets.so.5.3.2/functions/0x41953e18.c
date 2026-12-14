@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 inputMethodEvent：处理相关业务逻辑；调用 QGraphicsItem::inputMethodEvent，返回处理结果。
 // 名称：inputMethodEvent
 // 地址：0x41953e18
 // 组件：libQt5Widgets.so.5.3.2

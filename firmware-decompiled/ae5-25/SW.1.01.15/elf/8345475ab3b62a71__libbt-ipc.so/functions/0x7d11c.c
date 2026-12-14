@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 adjustToFitBitpool、allocAdjustedBits 的调用。
+// 功能：执行单声道 SBC 子带位分配：先按 bitpool 调整位需求，再逐子带调用 allocAdjustedBits，最后把剩余位用 allocExcessBits 分配。
 // 名称：oneChannelBitAllocation
 // 地址：0x7d11c
 // 组件：libbt-ipc.so

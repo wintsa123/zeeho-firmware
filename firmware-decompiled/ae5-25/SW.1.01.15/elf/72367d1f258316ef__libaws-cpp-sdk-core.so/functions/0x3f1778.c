@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回流式 SigV4 负载的常量串（STREAMING-AWS4-HMAC-SHA256-PAYLOAD），用于流式签名请求头。
 // 名称：StreamingAws4HmacSha256PayloadStr
 // 地址：0x3f1778
 // 组件：libaws-cpp-sdk-core.so

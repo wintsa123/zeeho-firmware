@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SameDomainName、LogMsgWithLevel 的调用。
+// 功能：实现 mDNS_AddSearchDomain：查询、读取或获取所需数据；调用 SameDomainName、LogMsgWithLevel、mDNSPlatformMemAllocate、mDNSPlatformMemZero、DomainNameLengthLimit，使用字符串 "mDNS_AddSearchDomain already in list %##s"，根据条件分支处理，包含循环遍历。
 // 名称：mDNS_AddSearchDomain
 // 地址：0x151220
 // 组件：libECSDK.so

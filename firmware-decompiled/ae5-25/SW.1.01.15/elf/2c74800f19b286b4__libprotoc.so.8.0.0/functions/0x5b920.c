@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExtensionGenerator::ExtensionGenerator、ExtensionGenerator::GenerateRegistrationCode 的调用。
+// 功能：实现 GenerateExtensionRegistrationCode：处理相关业务逻辑；调用 google::protobuf::compiler::java::MessageGenerator::GenerateExtensionRegistrationCode、ExtensionGenerator::ExtensionGenerator、ExtensionGenerator::GenerateRegistrationCode、ExtensionGenerator::~ExtensionGenerato…
 // 名称：GenerateExtensionRegistrationCode
 // 地址：0x5b920
 // 组件：libprotoc.so.8.0.0

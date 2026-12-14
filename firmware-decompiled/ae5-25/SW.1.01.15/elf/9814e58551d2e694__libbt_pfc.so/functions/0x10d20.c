@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT_GL_Malloc、logsystem_get_level 的调用。
+// 功能：实现 mtd_data_read_and_compare：检查条件或比较数据并返回判断结果；调用 BT_GL_Malloc、logsystem_get_level、printf、memset、lseek64，使用字符串 "[Bt_Stack][BT_PFC]%s [%s %d] Error: malloc f…"，并访问全局量 DAT_000230d0，根据条件分支处理。
 // 名称：mtd_data_read_and_compare
 // 地址：0x10d20
 // 组件：libbt_pfc.so

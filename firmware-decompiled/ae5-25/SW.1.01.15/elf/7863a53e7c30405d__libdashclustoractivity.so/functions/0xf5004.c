@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::viewShowPairingReqDialog(QString)：显示蓝牙配对请求对话框；打带时间戳日志后，若 this+0x1b8 的 GeneralDialog 指针为空则 new GeneralDialog(this) 并保存，然后调用 showBluetoothPairingDialog(该对话框,param_2) 展示配对请求。
 // 名称：viewShowPairingReqDialog
 // 地址：0xf5004
 // 组件：libdashclustoractivity.so

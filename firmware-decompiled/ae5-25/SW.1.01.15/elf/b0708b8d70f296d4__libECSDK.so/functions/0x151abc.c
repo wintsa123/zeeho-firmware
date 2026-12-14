@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SameDomainName 的调用。
+// 功能：实现 CompressedDomainNameLength：检查条件或比较数据并返回判断结果；调用 SameDomainName，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CompressedDomainNameLength
 // 地址：0x151abc
 // 组件：libECSDK.so

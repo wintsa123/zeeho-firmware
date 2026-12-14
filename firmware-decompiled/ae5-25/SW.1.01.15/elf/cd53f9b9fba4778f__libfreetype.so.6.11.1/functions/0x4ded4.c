@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_free、ft_mem_alloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0004d324、FUN_0004cff4、FUN_0004d83c、FUN_0004db98、ft_mem_free，操作全局量 LAB_0004e114、LAB_0004df5a，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0004ded4
 // 地址：0x4ded4
 // 组件：libfreetype.so.6.11.1

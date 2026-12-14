@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：处理 RTM_NEWNEIGH 请求：解析 ndmsg 与属性，查找目标设备与邻居；存在则调用 neigh_update 更新状态/lladdr，不存在则在允许时创建邻居，失败返回错误码。
 // 名称：neigh_add
 // 地址：0xc0632084
 // 组件：Linux

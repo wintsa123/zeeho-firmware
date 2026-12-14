@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_printf 的调用。
+// 功能：request_key_auth 类型的 describe 回调：若 payload 存在则输出前缀、key 描述，以及已实例化时的 pid 与 callout info 长度信息到 seq_file。
 // 名称：request_key_auth_describe
 // 地址：0xc0503194
 // 组件：Linux

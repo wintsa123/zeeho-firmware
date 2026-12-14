@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、AutoPrint::point 的调用。
+// 功能：BtPhoneTransferProgram::untaked：仅用 AutoPrint 记录 bluetoothmodule.cpp/untaked 并在行号 0x6e 打点。
 // 名称：untaked
 // 地址：0x2e08c
 // 组件：libbluetoothmodule.so

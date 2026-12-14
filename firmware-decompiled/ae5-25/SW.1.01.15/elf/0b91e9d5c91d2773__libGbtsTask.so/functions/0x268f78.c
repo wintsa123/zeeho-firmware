@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、sm_acl_from_pairing 的调用。
+// 功能：实现 sm_start_encryption：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、sm_acl_from_pairing、dm_acl_find_by_tbdaddr_acl_type、memcpy_unpack128，根据条件分支处理，读写参数对象字段。
 // 名称：sm_start_encryption
 // 地址：0x268f78
 // 组件：libGbtsTask.so

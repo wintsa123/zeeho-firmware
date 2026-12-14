@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_find2、av_free 的调用。
+// 功能：实现 av_opt_set_bin：设置、写入或发送数据；调用 av_opt_find2、av_free、av_malloc、memcpy，根据条件分支处理，读写参数对象字段。
 // 名称：av_opt_set_bin
 // 地址：0x25e94
 // 组件：libavutil.so.54.15.100

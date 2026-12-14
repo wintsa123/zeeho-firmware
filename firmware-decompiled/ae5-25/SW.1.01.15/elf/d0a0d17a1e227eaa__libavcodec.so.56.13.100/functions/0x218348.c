@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log、overflow、FUN_00217850、SBORROW4、FUN_002179d8，使用字符串 "Stack overflow (corrupted binary tree)! "，并访问全局量 LAB_0021837e，按多分支选择处理路径。
 // 名称：FUN_00218348
 // 地址：0x218348
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_message_new_request 的调用。
+// 功能：构造并发送 IMDS HTTP 请求：创建请求消息、添加若干头字段、设置方法与路径，并异步发起连接/请求。
 // 名称：FUN_00408c00
 // 地址：0x408c00
 // 组件：libaws-cpp-sdk-core.so

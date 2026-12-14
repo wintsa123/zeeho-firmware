@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：noqueue qdisc 的入队函数：直接丢弃传入 skb 链表（把它作为待释放链表返回）并返回 NET_XMIT_CN。
 // 名称：noop_enqueue
 // 地址：0xc063d420
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、kmem_cache_alloc 的调用。
+// 功能：为未绑定 unix 套接字自动绑定抽象地址：生成 '%05x' 名称，检查冲突后注册到哈希表。
 // 名称：unix_autobind
 // 地址：0xc0696844
 // 组件：Linux

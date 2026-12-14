@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shutdown 的调用。
+// 功能：实现 gcoOS_Shutdown：清理、释放相关资源或注销对象；调用 shutdown，返回处理结果。
 // 名称：gcoOS_Shutdown
 // 地址：0x35ec0
 // 组件：libGAL.so

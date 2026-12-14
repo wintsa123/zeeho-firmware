@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unwind_table_del 的调用。
+// 功能：模块卸载时清理架构资源：遍历模块的 unwind 表槽位并逐个删除
 // 名称：module_arch_cleanup
 // 地址：0xc0410fc8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 SBORROW4、FUN_0001235a、FUN_000126dc，使用字符串 "failed to write correct VBR checksum"，并访问全局量 DAT_00027234，根据条件分支处理。
 // 名称：FUN_000143c8
 // 地址：0x143c8
 // 组件：mount.exfat-fuse

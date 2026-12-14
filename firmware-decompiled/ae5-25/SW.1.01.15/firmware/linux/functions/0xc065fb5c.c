@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、tcp_fragment 的调用。
+// 功能：从重传队列头部开始将超过丢包阈值的 skb 标记为 LOST，必要时调用 tcp_fragment 拆分跨越丢失边界的 skb。
 // 名称：tcp_mark_head_lost
 // 地址：0xc065fb5c
 // 组件：Linux

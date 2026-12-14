@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_ref_down、dfb_wm_close_stack 的调用。
+// 功能：实现 dfb_windowstack_destroy：清理、释放相关资源或注销对象；调用 fusion_ref_down、dfb_wm_close_stack、fusion_reactor_detach_global、CoreWindowStack_Deinit_Dispatch、fusion_shfree，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_windowstack_destroy
 // 地址：0x5ea54
 // 组件：libdirectfb-1.6.so.0.3.0

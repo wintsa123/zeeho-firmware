@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkMap、read_uints 的调用。
+// 功能：实现 SIGH_SignalReceive：查询、读取或获取所需数据；调用 CsrMblkMap、read_uints、CsrMblkUnmap、FUN_00274ae8、__stack_chk_fail，操作全局量 LAB_00274dc8、PTR_LAB_00274cb0_1_00465ac0，根据条件分支处理，包含循环遍历。
 // 名称：SIGH_SignalReceive
 // 地址：0x274cec
 // 组件：libGbtsTask.so

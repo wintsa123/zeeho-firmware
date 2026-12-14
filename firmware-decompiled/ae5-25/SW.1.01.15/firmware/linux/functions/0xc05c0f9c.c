@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：读取 HCD 帧号：当 HCD 状态允许时调用驱动 get_frame_number 回调返回当前微帧/帧号，否则返回错误码 0xffffff94。
 // 名称：usb_hcd_get_frame_number
 // 地址：0xc05c0f9c
 // 组件：Linux

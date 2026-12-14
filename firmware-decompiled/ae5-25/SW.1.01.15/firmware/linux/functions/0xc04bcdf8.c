@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：销毁 AIO 上下文：原子地把 ctx->dead（+0x1c）由 0 置 1，已置位则返回 -EINVAL；从 mm->ioctx_table（mm+0x180，索引 ctx+200 的槽位）清除该 ctx（不一致时 warn_slowpath_null("fs/aio.c",0x347)）；唤醒 ctx+0x94 等待队列、aio_nr_sub 扣减全局请求数、若 ctx+0x54 非 0 则 vm_munmap 解除环映射、记录退出码到 ctx+0x78，percpu_ref_kill_and_confirm 触发清理，返回 0
 // 名称：kill_ioctx
 // 地址：0xc04bcdf8
 // 组件：Linux

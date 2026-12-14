@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：自定义按键功能分发：按功能码处理静音、返回、音量加减与自定义设置，其他功能发出设置与按键信号。
 // 名称：CustomKeyFunctionSet
 // 地址：0x76878
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsSuccess 的调用。
+// 功能：标准重试策略的请求结果记账：仅当 Outcome::IsSuccess 为真时调用 RetryQuotaContainer 的配额归还接口，无附加参数重载归还 1 个配额，带附加参数重载把该参数转发给对应接口。（参数：Aws::Utils::Outcome<std::shared_ptr<Aws::Http::HttpResponse>, Aws::Client::AWSError<Aws::Client::CoreErrors> > const&, Aws::Client::AWSError<Aws::Client::CoreErrors> const&）
 // 名称：RequestBookkeeping
 // 地址：0x380a0a
 // 组件：libaws-cpp-sdk-core.so

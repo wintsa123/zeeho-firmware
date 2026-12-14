@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_by_index_rcu、printk 的调用。
+// 功能：处理接收数据到达事件：统计报文数量，进入快速确认模式，更新 ECN 状态并按条件增长接收窗口。
 // 名称：tcp_event_data_recv
 // 地址：0xc0661ff8
 // 组件：Linux

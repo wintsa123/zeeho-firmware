@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串、复制字符串并分配存储空间的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread_mutex_lock、strcmp、FUN_0003a7c0、pthread_mutex_unlock、free，使用字符串 "<2>[%s %s %s %d] WRN:"，并访问全局量 DAT_0003e11c，根据条件分支处理。
 // 名称：FUN_0001af30
 // 地址：0x1af30
 // 组件：as_server

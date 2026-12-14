@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap_info_get、swap_entry_free 的调用。
+// 功能：释放 swap entry 并清理对应 cache：swap_info_get 后 swap_entry_free 递减计数，必要时查找 swap cache 页；若页无剩余 swap 引用且非 writeback 则 delete_from_swap_cache、置脏并释放 page 引用。
 // 名称：free_swap_and_cache
 // 地址：0xc0488348
 // 组件：Linux

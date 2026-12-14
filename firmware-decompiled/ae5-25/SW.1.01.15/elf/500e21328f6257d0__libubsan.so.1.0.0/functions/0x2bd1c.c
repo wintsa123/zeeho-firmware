@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_backtrace_vector_grow 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __asan_backtrace_vector_grow，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002bd1c
 // 地址：0x2bd1c
 // 组件：libubsan.so.1.0.0

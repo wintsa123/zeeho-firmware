@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、x_StrNCmp 的调用。
+// 功能：实现 x_GetEncodingCodePage：查询、读取或获取所需数据；调用 ECSDK_MARKUP::x_GetEncodingCodePage、strlen、x_StrNCmp、x_Hash、strtol，使用字符串 "UTF-32"，根据条件分支处理，包含循环遍历。
 // 名称：x_GetEncodingCodePage
 // 地址：0x1890cc
 // 组件：libECSDK.so

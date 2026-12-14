@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_strlcpy、nla_data 的调用。
+// 功能：实现 rtnl_link_info_parse：解析输入并执行相应处理流程；调用 nla_strlcpy、nla_data、nla_len、memset、nla_memcpy，操作全局量 LAB_0002d5fa、LAB_0002d76c，根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_link_info_parse
 // 地址：0x2d3ac
 // 组件：libnl-route-3.so.200.26.0

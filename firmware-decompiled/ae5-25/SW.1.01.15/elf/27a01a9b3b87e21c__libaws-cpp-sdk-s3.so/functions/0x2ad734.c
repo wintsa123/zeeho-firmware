@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 weak_ptr、std::__future_base::_State_baseV2::_M_set_delayed_result 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_002adbee、FUN_002adc1a、std::move<std::weak_ptr<std::__future_base::_State_baseV2>&>、weak_ptr、std::__future_base::_State_baseV2::_M_set_delayed_result，读写参数对象字段。
 // 名称：FUN_002ad734
 // 地址：0x2ad734
 // 组件：libaws-cpp-sdk-s3.so

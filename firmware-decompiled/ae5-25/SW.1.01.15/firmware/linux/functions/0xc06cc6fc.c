@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、unregister_net_sysctl_table 的调用。
+// 功能：退出 IPv4 sysctl net 命名空间：先 kfree net+0x2ac 的 per-net 表数组，再取 net+0x128 sysctl 头的表参数，unregister_net_sysctl_table 注销并 kfree。
 // 名称：ipv4_sysctl_exit_net
 // 地址：0xc06cc6fc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001fa14。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001fa14、t，使用字符串 "Not associated to a WMM AP, WMM AC is Disable…"，并访问全局量 DAT_000f3bd4，根据条件分支处理。
 // 名称：FUN_00024cec
 // 地址：0x24cec
 // 组件：wpa_supplicant

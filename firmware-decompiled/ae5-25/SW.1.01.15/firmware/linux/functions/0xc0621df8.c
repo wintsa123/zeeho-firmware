@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：检查指定 bstats/rate_est 的估计器是否存在：先校验 rtnl 锁已持有（否则 printk+dump_stack 告警），再在全局估计器树中查找，存在返回 true。
 // 名称：gen_estimator_active
 // 地址：0xc0621df8
 // 组件：Linux

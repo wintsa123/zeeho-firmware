@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：可中断获取互斥锁快路径(mutex_lock_interruptible)：原子递减锁计数，结果非负(1→0)则直接返回0；若结果为负(竞争/已锁)则进入 __mutex_lock_interruptible_slowpath 慢路径睡眠等待并返回其结果(0或 -EINTR)。
 // 名称：mutex_lock_interruptible
 // 地址：0xc06cd940
 // 组件：Linux

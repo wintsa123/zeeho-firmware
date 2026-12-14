@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_filesystem、kthread_create_on_node 的调用。
+// 功能：初始化 devtmpfs 虚拟文件系统：注册 devtmpfs 并启动 kdevtmpfs 内核线程挂载 tmpfs，随后等待其完成初始化，失败时打印错误并注销文件系统。
 // 名称：devtmpfs_init
 // 地址：0xc07ebcba
 // 组件：Linux

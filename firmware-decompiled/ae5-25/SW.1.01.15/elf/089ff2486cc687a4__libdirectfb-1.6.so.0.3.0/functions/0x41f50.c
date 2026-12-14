@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_PushIdentity、Core_PopIdentity 的调用。
+// 功能：实现 CoreSurfaceClientDispatch__Dispatch：解析输入并执行相应处理流程；调用 DirectFB::CoreSurfaceClientDispatch__Dispatch、Core_PushIdentity、Core_PopIdentity、ISurfaceClient_Real::FrameAck，操作全局量 PTR_FrameAck_000bdbcc，根据条件分支处理，返回处理结果。
 // 名称：CoreSurfaceClientDispatch__Dispatch
 // 地址：0x41f50
 // 组件：libdirectfb-1.6.so.0.3.0

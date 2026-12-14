@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_trace_cmd、IPC_RegFunc 的调用。
+// 功能：实现 IPC_TestInit：初始化、分配或创建对象并建立所需关联；调用 ipc_trace_cmd、IPC_RegFunc、fprintf、d、FUN_00010d0c，使用字符串 "ipc_test_init [%d, %d] "，并访问全局量 DAT_000228cc，根据条件分支处理。
 // 名称：IPC_TestInit
 // 地址：0x111ec
 // 组件：libdrv_ipc.so

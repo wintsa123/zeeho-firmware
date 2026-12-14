@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：校验绑定端口与 socket 域并报告非法端口
 // 名称：FUN_0046c6ae
 // 地址：0x46c6ae
 // 组件：libaws-cpp-sdk-core.so

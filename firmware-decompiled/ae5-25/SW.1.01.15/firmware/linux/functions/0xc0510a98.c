@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_init_table、scatterwalk_ffwd 的调用。
+// 功能：ESN 加密入口：保存原始 assoclen/cryptlen，用 sg_init_table 与 scatterwalk_ffwd 构造偏移后的 scatterlist，调用 crypto_authenc_esn_copy 复制 ESN 序列号区域并调用底层 skcipher 加密，完成后生成认证标签。
 // 名称：crypto_authenc_esn_encrypt
 // 地址：0xc0510a98
 // 组件：Linux

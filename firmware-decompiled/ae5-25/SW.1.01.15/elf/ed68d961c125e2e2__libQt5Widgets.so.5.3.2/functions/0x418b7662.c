@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::allocate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4186dff2、QArrayData::allocate、FUN_41873a58、FUN_418b7524、FUN_418b75c8，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_418b7662
 // 地址：0x418b7662
 // 组件：libQt5Widgets.so.5.3.2

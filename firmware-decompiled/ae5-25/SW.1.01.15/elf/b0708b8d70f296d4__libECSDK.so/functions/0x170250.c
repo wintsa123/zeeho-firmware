@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog 的调用。
+// 功能：实现 ecQueue_unlock：执行同步、等待或加解锁操作；调用 pthread_mutex_unlock、ecLog，使用字符串 "ERROR"，根据条件分支处理，读写参数对象字段。
 // 名称：ecQueue_unlock
 // 地址：0x170250
 // 组件：libECSDK.so

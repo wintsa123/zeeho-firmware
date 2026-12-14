@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：输出 /proc/net/softnet_stat 的单行记录：以 11 个 %08x 字段打印该 CPU 的处理包数、丢弃数、time_squeeze 等统计，其余未显示字段填 0。
 // 名称：softnet_seq_show
 // 地址：0xc063bc3c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netdev_master_upper_dev_get、__nlmsg_put 的调用。
+// 功能：默认的桥端口信息填充回调：构造 RTM_NEWLINK 消息头，写入 ifinfomsg、IFLA_IFNAME、IFLA_MASTER、IFLA_AF_SPEC，并在嵌套属性中输出 bridge port 标志、VLAN tunnel 等桥端口参数。
 // 名称：ndo_dflt_bridge_getlink
 // 地址：0xc0633d84
 // 组件：Linux

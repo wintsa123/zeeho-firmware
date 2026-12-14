@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：只读/只写访问违规报告：打印调用信息后触发 udf 异常终止
 // 名称：__readwrite_bug
 // 地址：0xc0411b7a
 // 组件：Linux

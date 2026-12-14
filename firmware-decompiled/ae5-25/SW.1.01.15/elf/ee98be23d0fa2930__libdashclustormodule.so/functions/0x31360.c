@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、BlueToothModule::btGetLocalAddress 的调用。
+// 功能：读取本机蓝牙地址，格式化为 xx:xx:xx:xx:xx:xx 存入 this+0x4cc，并发出 m_signal_local_addr 信号。
 // 名称：btGetLocalAddr
 // 地址：0x31360
 // 组件：libdashclustormodule.so

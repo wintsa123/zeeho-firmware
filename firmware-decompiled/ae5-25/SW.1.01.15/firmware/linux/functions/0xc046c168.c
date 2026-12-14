@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 activate_page、disableIRQinterrupts 的调用。
+// 功能：页访问标记：根据 PG_referenced/PG_active 状态设置引用位、激活页并调用 workingset_activation。
 // 名称：mark_page_accessed
 // 地址：0xc046c168
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_samples_get_buffer_size、av_mallocz 的调用。
+// 功能：实现 av_audio_fifo_alloc：初始化、分配或创建对象并建立所需关联；调用 av_samples_get_buffer_size、av_mallocz、FUN_0003e3d0、av_sample_fmt_is_planar、av_fifo_alloc，操作全局量 LAB_0001978a，根据条件分支处理，包含循环遍历。
 // 名称：av_audio_fifo_alloc
 // 地址：0x196fc
 // 组件：libavutil.so.54.15.100

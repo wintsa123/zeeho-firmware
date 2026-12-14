@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 open、__errno_location、strerror、FUN_000337a0、read，使用字符串 "/dev/urandom"，并访问全局量 DAT_000d03d4，根据条件分支处理。
 // 名称：FUN_00078188
 // 地址：0x78188
 // 组件：hostapd

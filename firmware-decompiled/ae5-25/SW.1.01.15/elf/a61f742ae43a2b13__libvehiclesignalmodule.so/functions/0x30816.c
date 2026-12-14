@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 0x14 处的操作。
+// 功能：Aws::S3::S3Request::GetRequestSpecificHeaders 返回空的请求头映射表（构造空 std::map 树头）。
 // 名称：GetRequestSpecificHeaders[abi:cxx11]
 // 地址：0x30816
 // 组件：libvehiclesignalmodule.so

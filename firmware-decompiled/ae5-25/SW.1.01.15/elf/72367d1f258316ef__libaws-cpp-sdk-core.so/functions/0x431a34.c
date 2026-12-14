@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验编码器 chunk 链表结构：head.next 非空、head.prev 为空、tail.prev 非空、tail.next 为空时返回 1
 // 名称：FUN_00431a34
 // 地址：0x431a34
 // 组件：libaws-cpp-sdk-core.so

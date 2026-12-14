@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_free、dfb_input_device_at 的调用。
+// 功能：实现 dfb_windowstack_detach_devices：清理、释放相关资源或注销对象；调用 pthread_mutex_lock、direct_free、pthread_mutex_unlock、dfb_input_device_at、dfb_input_detach，操作全局量 DAT_000c0f04、DAT_000c0f1c，根据条件分支处理，包含循环遍历。
 // 名称：dfb_windowstack_detach_devices
 // 地址：0x5e9b4
 // 组件：libdirectfb-1.6.so.0.3.0

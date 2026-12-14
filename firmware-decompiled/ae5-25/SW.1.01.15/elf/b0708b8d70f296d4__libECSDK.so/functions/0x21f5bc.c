@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_POINT_point2oct、CRYPTO_malloc 的调用。
+// 功能：实现 EC_POINT_point2hex：处理相关业务逻辑；调用 EC_POINT_point2oct、CRYPTO_malloc、CRYPTO_free，使用字符串 "ec_print.c"，根据条件分支处理，包含循环遍历。
 // 名称：EC_POINT_point2hex
 // 地址：0x21f5bc
 // 组件：libECSDK.so

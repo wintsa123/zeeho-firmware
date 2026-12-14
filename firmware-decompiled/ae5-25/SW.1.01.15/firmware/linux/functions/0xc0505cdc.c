@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_find_alg、crypto_init_spawn 的调用。
+// 功能：crypto_grab_spawn：按名称与前端类型 crypto_find_alg 查找算法，找到后调用 crypto_init_spawn 把 spawn 绑定到模板 instance（mask 取 instance 的 +0x10），最后 crypto_mod_put 释放查找引用。
 // 名称：crypto_grab_spawn
 // 地址：0xc0505cdc
 // 组件：Linux

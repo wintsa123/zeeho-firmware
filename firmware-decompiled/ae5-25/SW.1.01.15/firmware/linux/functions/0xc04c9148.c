@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：/proc/devices 序列的 next 回调：递增 64 位位置计数，若新位置小于 0x1fe 则返回位置指针，否则返回 NULL。
 // 名称：devinfo_next
 // 地址：0xc04c9148
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_bd_addr_and_type、memcmp 的调用。
+// 功能：获取远端设备的 RSSI：优先返回连接记录中已缓存的 RSSI，否则在 16 个查询结果缓存条目中按地址匹配并返回 RSSI 字节。
 // 名称：lib_gap_get_remote_rssi
 // 地址：0x57aac
 // 组件：libbt-ipc.so

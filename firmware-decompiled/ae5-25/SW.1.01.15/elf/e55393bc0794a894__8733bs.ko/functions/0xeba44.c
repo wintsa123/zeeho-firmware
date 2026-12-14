@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 odm_convert_to_db：转换、编码或序列化数据；使用字符串 " phydm_auto_dbg_engine_init"，并访问全局量 LAB_000ebaa4，根据条件分支处理，包含循环遍历。
 // 名称：odm_convert_to_db
 // 地址：0xeba44
 // 组件：8733bs.ko

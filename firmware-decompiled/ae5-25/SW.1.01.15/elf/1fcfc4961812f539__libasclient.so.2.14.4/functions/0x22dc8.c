@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RemoteCall::rcalloc、asGetChannelNumber 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 ClientRecordRt::init、pthread_mutex_lock、RemoteCall::rcalloc、asGetChannelNumber、asGetBitDepth，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 LAB_00022eea，根据条件分支处理。
 // 名称：init
 // 地址：0x22dc8
 // 组件：libasclient.so.2.14.4

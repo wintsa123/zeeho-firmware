@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__memzero 的调用。
+// 功能：从用户空间拷贝 input_event 结构：arm_copy_from_user，失败时清零缓冲并返回错误。
 // 名称：input_event_from_user
 // 地址：0xc05e6cf8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：校验 loop backing file 合法：沿 loop 链检查无自引用/循环，且底层为普通文件或块设备。
 // 名称：loop_validate_file
 // 地址：0xc0590a04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：_Rb_tree<string, DocumentView>::_M_construct_node(pair&&)：在节点值区就地构造 pair<const string, DocumentView>。
 // 名称：_M_construct_node<std::pair<std::__cxx11::string,Aws::Utils::DocumentView>>
 // 地址：0x348954
 // 组件：libaws-cpp-sdk-core.so

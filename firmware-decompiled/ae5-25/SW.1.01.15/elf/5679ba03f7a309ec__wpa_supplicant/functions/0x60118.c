@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00054846、FUN_00061884、memcmp、FUN_00061002、FUN_00020e90，使用字符串 "No Listen/Operating frequency known for the p…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00060118
 // 地址：0x60118
 // 组件：wpa_supplicant

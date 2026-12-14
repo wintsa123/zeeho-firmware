@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 59 · 未确认 7 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 59 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spapp/lib/liblut8res.so.1.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · entry、\~QString、operator&lt;&lt;。以下功能依据静态注释推断。
+共享库 · entry、deref、allocate。以下功能依据静态注释推断。
 
 - [0x41031338](functions/0x41031338.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x4103142a](functions/0x4103142a.c) 析构 QString 对象。
-- [0x41031444](functions/0x41031444.c) 向调试文本流写入参数，并按自动空格标志决定是否追加分隔空格。
+- [0x41031400](functions/0x41031400.c) Qt 共享数据引用计数递减：计数为 0 直接返回 false，为 -1(永久共享)直接返回 true；否则自旋等待独占访问后减 1，返回递减后计数是否非零。
+- [0x410314ac](functions/0x410314ac.c) QTypedArrayData&lt;unsigned int&gt;::allocate：以元素大小 4、对齐 4 和给定元素个数/分配选项调用 0x410312c0 的数组数据分配函数，为 QVector&lt;uint&gt; 分配头与连续存储。
 
 ## 调用线索
 

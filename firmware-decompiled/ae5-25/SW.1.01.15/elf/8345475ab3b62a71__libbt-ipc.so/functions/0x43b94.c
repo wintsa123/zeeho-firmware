@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：创建 cJSON 布尔类型节点，按参数非零与否设置 true/false 类型。
 // 名称：cJSON_CreateBool
 // 地址：0x43b94
 // 组件：libbt-ipc.so

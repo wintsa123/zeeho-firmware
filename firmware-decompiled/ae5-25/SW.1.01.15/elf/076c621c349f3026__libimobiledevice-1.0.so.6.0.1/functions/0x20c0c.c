@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、strlen 的调用。
+// 功能：实现 debugserver_client_set_argv：设置、写入或发送数据；调用 calloc、strlen、asprintf、free、malloc，使用字符串 ",%d,%d,"，根据条件分支处理，包含循环遍历。
 // 名称：debugserver_client_set_argv
 // 地址：0x20c0c
 // 组件：libimobiledevice-1.0.so.6.0.1

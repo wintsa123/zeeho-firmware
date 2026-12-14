@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：allocator_traits<StlAllocator<provider*>>::destroy：对单个 provider 指针元素调用 destroy（指针析构为空操作）。
 // 名称：_S_destroy<Aws::Crt::StlAllocator<aws_credentials_provider*>,aws_credentials_provider*>
 // 地址：0x3f038c
 // 组件：libaws-cpp-sdk-core.so

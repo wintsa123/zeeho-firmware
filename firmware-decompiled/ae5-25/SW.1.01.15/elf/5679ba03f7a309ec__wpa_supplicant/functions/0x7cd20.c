@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 3 写入 param_2 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000c5700、FUN_00020f7a、FUN_0007cd04、FUN_00020f40，使用字符串 "EAP-TNC: Sending out %lu bytes (%lu more to s…"，并访问全局量 LAB_00125e80，根据条件分支处理。
 // 名称：FUN_0007cd20
 // 地址：0x7cd20
 // 组件：wpa_supplicant

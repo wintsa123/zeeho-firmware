@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrIsSpace 的调用。
+// 功能：实现 CsrBtHfFindCievValue：查询、读取或获取所需数据；调用 CsrIsSpace、FUN_00174474、__stack_chk_fail，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtHfFindCievValue
 // 地址：0x1745b0
 // 组件：libGbtsTask.so

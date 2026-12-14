@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_rssi_lv_dec 的调用。
+// 功能：实现 phydm_ra_mask_watchdog：处理相关业务逻辑；调用 printk、phydm_rssi_lv_dec、phydm_get_bb_mod_ra_mask、phydm_ra_h2c，使用字符串 "%s%sRTW: [PHYDM] %s ======> "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_ra_mask_watchdog
 // 地址：0xd7a68
 // 组件：8733bs.ko

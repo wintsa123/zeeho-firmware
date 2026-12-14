@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vendor_deinit 的调用。
+// 功能：实现 driver_CsrUartDrvDeinitialise：处理相关业务逻辑；调用 vendor_deinit，操作全局量 DAT_001385f4。
 // 名称：driver_CsrUartDrvDeinitialise
 // 地址：0x286a8
 // 组件：libGbtsDriver.so

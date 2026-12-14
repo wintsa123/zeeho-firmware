@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_is_packet_buffer_reserved、bw_debug 的调用。
+// 功能：判断当前是否可发送 HCI 命令：检查包缓冲保留、传输层就绪并在队列空闲时安排延迟唤醒消息。
 // 名称：hci_can_send_command_packet_now
 // 地址：0x56694
 // 组件：libbt-ipc.so

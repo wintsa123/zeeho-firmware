@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod、strlen 的调用。
+// 功能：Json::valueToString(unsigned long long)：把 64 位无符号整数按十进制转为 std::string，循环除以 10 取余生成数字后构造字符串。
 // 名称：valueToString[abi:cxx11]
 // 地址：0x78e00
 // 组件：libECSDKFramework.so

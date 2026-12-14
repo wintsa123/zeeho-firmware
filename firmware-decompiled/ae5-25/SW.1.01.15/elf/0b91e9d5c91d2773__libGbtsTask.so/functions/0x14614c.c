@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtFread 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrPmemAlloc、CsrBtFread、CsrBtFclose、CsrSchedMessagePut、get_time_s，使用字符串 "%s %ld B/s len:%d"，并访问全局量 DAT_0047f254，根据条件分支处理。
 // 名称：FUN_0014614c
 // 地址：0x14614c
 // 组件：libGbtsTask.so

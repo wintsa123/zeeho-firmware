@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、Animation::finished 的调用。
+// 功能：动画结束收尾：清空并释放当前动画动作共享指针，复制保存的错误信息字符串，调用 Animation::finished 发出完成通知。
 // 名称：animFinished
 // 地址：0x41fa5b5e
 // 组件：libappframework.so.1.0.0

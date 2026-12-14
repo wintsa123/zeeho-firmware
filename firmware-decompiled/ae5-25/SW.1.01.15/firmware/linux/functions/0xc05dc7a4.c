@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__dev_kfree_skb_any 的调用。
+// 功能：USB 以太网发送入口：检查连接状态与发送队列，将 skb 挂入待发队列并封装为 USB 请求批量提交，统计发送计数并在必要时唤醒发送队列。
 // 名称：eth_start_xmit
 // 地址：0xc05dc7a4
 // 组件：Linux

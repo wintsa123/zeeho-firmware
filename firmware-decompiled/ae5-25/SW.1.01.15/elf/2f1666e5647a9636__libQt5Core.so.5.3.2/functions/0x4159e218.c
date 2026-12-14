@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 methodOffset 的调用。
+// 功能：实现 indexOfSignal：执行同步、等待或加解锁操作；调用 QMetaObject::indexOfSignal、FUN_4159f1dc、FUN_4159cfe0、FUN_4159ce14、methodOffset，根据条件分支处理，返回处理结果。
 // 名称：indexOfSignal
 // 地址：0x4159e218
 // 组件：libQt5Core.so.5.3.2

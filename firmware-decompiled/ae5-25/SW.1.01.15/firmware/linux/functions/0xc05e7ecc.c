@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、arm_copy_from_user 的调用。
+// 功能：处理 EVIOCSKEYCODE 兼容接口：从用户读取扫描码与键值并填入 input_keymap_entry，调用 input_set_keycode 更新设备键映射。
 // 名称：evdev_handle_set_keycode
 // 地址：0xc05e7ecc
 // 组件：Linux

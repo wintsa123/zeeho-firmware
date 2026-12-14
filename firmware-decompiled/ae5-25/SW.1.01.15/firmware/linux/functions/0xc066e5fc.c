@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、capable 的调用。
+// 功能：按名称查找拥塞控制算法并支持自动加载：遍历注册表 strcmp，未找到且具备权限时 request_module("tcp_%s") 后重试。
 // 名称：__tcp_ca_find_autoload
 // 地址：0xc066e5fc
 // 组件：Linux

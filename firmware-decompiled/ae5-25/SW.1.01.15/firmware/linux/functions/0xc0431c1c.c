@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_should_stop、kfree 的调用。
+// 功能：smpboot 每 CPU 线程主循环：运行线程自有函数，检查停止与暂停请求并处理 park，退出时释放线程数据。
 // 名称：smpboot_thread_fn
 // 地址：0xc0431c1c
 // 组件：Linux

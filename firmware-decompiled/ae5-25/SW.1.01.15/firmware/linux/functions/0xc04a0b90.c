@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：释放 dentry 本体：释放外置名字（kfree/call_rcu_sched）、归还 dentry slab（kmem_cache_free），若带 DCACHE_NORCU 则直接 free 而不走 RCU 延迟。
 // 名称：dentry_free
 // 地址：0xc04a0b90
 // 组件：Linux

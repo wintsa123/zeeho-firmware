@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_reg_spt_op_class_ch 的调用。
+// 功能：实现 proc_get_reg_spt_op_class_ch：查询、读取或获取所需数据；调用 dump_reg_spt_op_class_ch，操作全局量 DAT_001c9d54，读写参数对象字段。
 // 名称：proc_get_reg_spt_op_class_ch
 // 地址：0x87c7e
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::rehash 的调用。
+// 功能：QHashData::willGrow()：比较元素数与桶数，达到扩容阈值时调用 QHashData::rehash() 并返回是否触发扩容。
 // 名称：willGrow
 // 地址：0x40b12
 // 组件：libapis.so.1.0.0

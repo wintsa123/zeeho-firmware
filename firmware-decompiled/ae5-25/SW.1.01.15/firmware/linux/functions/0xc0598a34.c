@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 (param_2 & 0xffffff) >> 0x10 分派处理分支。
+// 功能：把 SCSI host byte 错误码映射为对应的 Linux errno。
 // 名称：__scsi_error_from_host_byte
 // 地址：0xc0598a34
 // 组件：Linux

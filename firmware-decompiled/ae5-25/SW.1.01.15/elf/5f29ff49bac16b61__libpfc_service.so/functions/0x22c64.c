@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen64、__android_log_print 的调用。
+// 功能：实现 sp_config_parse_offset：解析输入并执行相应处理流程；调用 memset、fopen64、__android_log_print、fgets、strstr，使用字符串 "/proc/cmdline"，根据条件分支处理，返回处理结果。
 // 名称：sp_config_parse_offset
 // 地址：0x22c64
 // 组件：libpfc_service.so

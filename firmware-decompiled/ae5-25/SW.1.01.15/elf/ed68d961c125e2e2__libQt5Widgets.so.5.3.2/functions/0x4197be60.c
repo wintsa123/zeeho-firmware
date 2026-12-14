@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsSceneDragDropEvent::QGraphicsSceneDragDropEvent、QGraphicsViewPrivate::populateSceneDragDropEvent 的调用。
+// 功能：实现 dragEnterEvent：处理相关业务逻辑；调用 QGraphicsView::dragEnterEvent、FUN_4186e0fe、QGraphicsSceneDragDropEvent::QGraphicsSceneDragDropEvent、QGraphicsViewPrivate::populateSceneDragDropEvent、QGraphicsViewPrivate::storeDragDropEvent，根据条件分支处理，返回处理结果。
 // 名称：dragEnterEvent
 // 地址：0x4197be60
 // 组件：libQt5Widgets.so.5.3.2

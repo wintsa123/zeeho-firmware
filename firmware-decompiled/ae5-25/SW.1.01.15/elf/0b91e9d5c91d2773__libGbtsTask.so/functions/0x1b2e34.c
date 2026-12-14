@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 1 处的操作。
+// 功能：实现 CsrBtCmReturnConnIdLocalRemoteServersStruct：处理相关业务逻辑；调用 __stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmReturnConnIdLocalRemoteServersStruct
 // 地址：0x1b2e34
 // 组件：libGbtsTask.so

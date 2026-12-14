@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、_rtw_time_after 的调用。
+// 功能：实现 rtw_xmit：处理相关业务逻辑；调用 _rtw_get_current_time、_rtw_time_after、rtw_linked_check、rtw_alloc_xmitframe、_rtw_get_passing_time_ms，使用字符串 "%s%sRTW: DBG_TX_DROP_FRAME %s no more pxmitfr…"，并访问全局量 DAT_001c62d8，根据条件分支处理。
 // 名称：rtw_xmit
 // 地址：0x58d9c
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_rx_avg_phy_rate、phydm_get_rx_stream_num 的调用。
+// 功能：实现 phydm_get_phy_statistic：查询、读取或获取所需数据；调用 phydm_rx_avg_phy_rate、phydm_get_rx_stream_num、phydm_rx_utility、printk、phydm_rx_rate_distribution，使用字符串 "%s%sRTW: [PHYDM] Avg_rx_rate = %d, rx_utility…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_get_phy_statistic
 // 地址：0xc8882
 // 组件：8733bs.ko

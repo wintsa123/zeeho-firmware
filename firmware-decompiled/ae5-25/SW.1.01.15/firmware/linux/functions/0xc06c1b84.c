@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、dev_get_by_index_rcu 的调用。
+// 功能：绑定AF_PACKET套接字到设备与协议：lock_sock后按名称/索引查dev，校验协议与fanout，注销旧钩子、更新绑定并重新注册。
 // 名称：packet_do_bind
 // 地址：0xc06c1b84
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_csk_reqsk_queue_drop_and_put、HintPreloadData 的调用。
+// 功能：请求套接字定时器回调：对未完成三次握手的 SYN 请求按重试次数重发 SYN-ACK，超过次数或队列拥塞时丢弃并释放请求。
 // 名称：reqsk_timer_handler
 // 地址：0xc065b8c8
 // 组件：Linux

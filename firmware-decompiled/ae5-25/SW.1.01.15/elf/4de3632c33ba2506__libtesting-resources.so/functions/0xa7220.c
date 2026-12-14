@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、std::__cxx11::string::size 的调用。
+// 功能：按当前过滤对象判断名称是否匹配：拼接字符串范围后调用通配符匹配。
 // 名称：FUN_000a7220
 // 地址：0xa7220
 // 组件：libtesting-resources.so

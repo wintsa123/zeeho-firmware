@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_posix_clock、up_read 的调用。
+// 功能：posix_clock 字符设备的 ioctl 入口：取得时钟对象，检查 ioctl 回调存在后调用驱动处理，未实现返回 -ENOTTY。
 // 名称：posix_clock_ioctl
 // 地址：0xc044d32c
 // 组件：Linux

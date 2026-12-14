@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放尚未安装的 filp：递减 f_count，归零时更新全局文件数计数并通过 call_rcu_sched 延迟回收 file 缓冲
 // 名称：put_filp
 // 地址：0xc0493c44
 // 组件：Linux

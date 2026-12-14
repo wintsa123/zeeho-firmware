@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 Print：输出日志或调试信息；调用 google::protobuf::TextFormat::Printer::TextGenerator::Print、memcpy，操作全局量 LAB_0008e9d2、LAB_0008e9f2，根据条件分支处理，包含循环遍历。
 // 名称：Print
 // 地址：0x8e974
 // 组件：libprotobuf.so.8.0.0

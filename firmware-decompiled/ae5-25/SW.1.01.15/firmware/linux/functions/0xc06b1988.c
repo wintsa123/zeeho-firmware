@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prandom_u32、__aeabi_uidivmod 的调用。
+// 功能：计算随机延迟并启动MLD接口状态变化定时器：prandom_u32按范围取模后叠加到jiffies，mod_timer挂入idev的mc_ifc_timer。
 // 名称：mld_ifc_start_timer
 // 地址：0xc06b1988
 // 组件：Linux

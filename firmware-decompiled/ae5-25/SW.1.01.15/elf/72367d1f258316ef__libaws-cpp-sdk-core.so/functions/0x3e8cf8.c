@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ApiAllocator、ByteCursorFromString 的调用。
+// 功能：向当前 JSON 对象写入字符串键值对（键 const char*，值 CrtString）：用 ApiAllocator 创建 JSON 字符串值，再经 WithNewKeyValue 插入。
 // 名称：WithString
 // 地址：0x3e8cf8
 // 组件：libaws-cpp-sdk-core.so

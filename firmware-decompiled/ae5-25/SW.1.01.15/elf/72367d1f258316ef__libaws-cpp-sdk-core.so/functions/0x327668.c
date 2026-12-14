@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、size 的调用。
+// 功能：ShutdownAndWait 的等待谓词：判断当前可用资源数是否已达到传入的目标数量
 // 名称：operator()
 // 地址：0x327668
 // 组件：libaws-cpp-sdk-core.so

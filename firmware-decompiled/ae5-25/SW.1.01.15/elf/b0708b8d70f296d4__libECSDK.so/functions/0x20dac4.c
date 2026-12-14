@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_TIME_check、ASN1_GENERALIZEDTIME_new 的调用。
+// 功能：实现 ASN1_TIME_to_generalizedtime：处理相关业务逻辑；调用 ASN1_TIME_check、ASN1_GENERALIZEDTIME_new、ASN1_STRING_set、BUF_strlcpy、BUF_strlcat，使用字符串 "20"，并访问全局量 LAB_0020dafa，根据条件分支处理。
 // 名称：ASN1_TIME_to_generalizedtime
 // 地址：0x20dac4
 // 组件：libECSDK.so

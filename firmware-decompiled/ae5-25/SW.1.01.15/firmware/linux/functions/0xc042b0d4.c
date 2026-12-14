@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 autoremove_wake_function 的调用。
+// 功能：工作队列并发刷新等待回调：执行 autoremove_wake_function 完成默认唤醒，并返回唤醒结果供 flush 等待逻辑判断是否继续等待。
 // 名称：cwt_wakefn
 // 地址：0xc042b0d4
 // 组件：Linux

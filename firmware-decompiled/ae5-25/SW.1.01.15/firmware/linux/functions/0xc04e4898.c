@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的发送路径（fuse_send_writepage），调用 fuse_writepage_finish_constprop_0、fuse_writepage_free_constprop_0、fuse_put_request。
+// 功能：发送后台写页请求：请求写长度为 0 或区间不相交则直接完成并释放请求，否则设置区间长度与 inode 计数后调用后台发送。
 // 名称：fuse_send_writepage
 // 地址：0xc04e4898
 // 组件：Linux

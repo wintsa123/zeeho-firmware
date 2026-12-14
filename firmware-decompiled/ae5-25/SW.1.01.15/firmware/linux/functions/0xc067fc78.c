@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：fib_trie最长前缀匹配查找：遍历tnode比较目的地址bits，记录最佳匹配fib_info与prefixlen/type，返回路由结果（含未找到）。
 // 名称：fib_table_lookup
 // 地址：0xc067fc78
 // 组件：Linux

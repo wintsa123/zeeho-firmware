@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send_sig、CARRY4 的调用。
+// 功能：通用写前的合法性检查：处理 O_APPEND 位置调整、更新文件 mtime/ctime、校验写长度与 RLIMIT_FSIZE（超限发送 SIGXFSZ），并把 count 截断到上限。
 // 名称：generic_write_checks
 // 地址：0xc0461418
 // 组件：Linux

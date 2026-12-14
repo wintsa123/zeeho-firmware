@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_settings_schema_source_list_schemas、g_settings_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_settings_schema_source_list_schemas、g_settings_new、FUN_00009f34、g_object_unref、g_strfreev，操作全局量 DAT_000157f4、DAT_000157f0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00009fd0
 // 地址：0x9fd0
 // 组件：gsettings

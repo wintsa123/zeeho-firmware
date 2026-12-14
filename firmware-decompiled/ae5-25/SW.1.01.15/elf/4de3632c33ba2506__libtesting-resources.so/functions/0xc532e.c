@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_hash_code、_M_bucket_index 的调用。
+// 功能：_Hashtable<string,...>::count：按哈希定位桶并逐节点比对，统计等于该字符串的元素个数。
 // 名称：count
 // 地址：0xc532e
 // 组件：libtesting-resources.so

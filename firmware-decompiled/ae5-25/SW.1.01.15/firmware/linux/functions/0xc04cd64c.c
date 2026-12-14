@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__kernfs_remove_part_0 的调用。
+// 功能：删除 kernfs 节点及其子树：加全局 kernfs_mutex，节点非空且是根或已挂入父目录红黑树时调用 __kernfs_remove_part_0 执行实际摘除；解锁返回。
 // 名称：kernfs_remove
 // 地址：0xc04cd64c
 // 组件：Linux

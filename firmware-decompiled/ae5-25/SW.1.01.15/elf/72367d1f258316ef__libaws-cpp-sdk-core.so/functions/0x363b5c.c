@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、HashingUtils::HashString 的调用。
+// 功能：在事件头类型名映射表中按名称查找并返回 EventHeaderType。
 // 名称：GetEventHeaderTypeForName
 // 地址：0x363b5c
 // 组件：libaws-cpp-sdk-core.so

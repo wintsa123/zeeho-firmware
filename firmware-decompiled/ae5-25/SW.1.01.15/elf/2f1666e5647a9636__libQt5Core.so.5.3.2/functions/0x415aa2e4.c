@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、QMetaObjectPrivate::signal 的调用。
+// 功能：实现 senderSignalIndex：执行同步、等待或加解锁操作；调用 QObject::senderSignalIndex、__aeabi_uidivmod、FUN_414de02c、QMetaObjectPrivate::signal、QMetaMethod::methodIndex，操作全局量 DAT_4178dafc、LAB_415aa32e，根据条件分支处理，包含循环遍历。
 // 名称：senderSignalIndex
 // 地址：0x415aa2e4
 // 组件：libQt5Core.so.5.3.2

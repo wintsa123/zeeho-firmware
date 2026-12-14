@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 registerTransitions、initializeAnimations 的调用。
+// 功能：实现 enterStates：处理相关业务逻辑；调用 QStateMachinePrivate::enterStates、FUN_415c5f82、FUN_415c5f8c、FUN_415c80c6、registerTransitions，操作全局量 LAB_415c4442、LAB_415c4678，根据条件分支处理，包含循环遍历。
 // 名称：enterStates
 // 地址：0x415c43da
 // 组件：libQt5Core.so.5.3.2

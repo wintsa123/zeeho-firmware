@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ps_getpid、ps_pdread 的调用。
+// 功能：实现 td_thr_tlsbase：处理相关业务逻辑；调用 ps_getpid、FUN_0001129c、FUN_00012d4c、FUN_00013178、FUN_000130e4，使用字符串 "ld-linux-armhf.so.3"，并访问全局量 LAB_00012dac，根据条件分支处理。
 // 名称：td_thr_tlsbase
 // 地址：0x12d84
 // 组件：libthread_db-1.0.so

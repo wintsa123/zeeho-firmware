@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_append、memcpy 的调用。
+// 功能：实现 ModuleLevelDescriptorName<google::protobuf::EnumDescriptor>：处理相关业务逻辑；调用 google::protobuf::compiler::python::Generator::ModuleLevelDescriptorName<google::protobuf::EnumDescriptor>、std::__cxx11::string::_M_construct<char_const*>、std::__cxx11::string::_M_co…
 // 名称：ModuleLevelDescriptorName<google::protobuf::EnumDescriptor>
 // 地址：0x6f0f4
 // 组件：libprotoc.so.8.0.0

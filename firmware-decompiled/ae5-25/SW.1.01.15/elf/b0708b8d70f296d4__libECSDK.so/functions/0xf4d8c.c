@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Value::Value、ECContext::getCarUUID_abi_cxx11_ 的调用。
+// 功能：实现 getWifiDirectLocalServiceInfo：查询、读取或获取所需数据；调用 CarbitECSDK::ECSDKImp::getWifiDirectLocalServiceInfo、Json::Value::Value、ECContext::getCarUUID_abi_cxx11_、Json::Value::~Value、ECContext::getCarDescription，使用字符串 "huid"，并访问全局量 DAT_00000010，根据条件分支处理。
 // 名称：getWifiDirectLocalServiceInfo
 // 地址：0xf4d8c
 // 组件：libECSDK.so

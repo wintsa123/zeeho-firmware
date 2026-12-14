@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmDmStoreCacheParams、CsrPmemFree 的调用。
+// 功能：实现 CsrBtCmDmHciInquiryResultWithRssiHandler：处理相关业务逻辑；调用 CsrBtCmDmStoreCacheParams、FUN_0019b974、CsrPmemFree、__stack_chk_fail，操作全局量 LAB_0019c2ce，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtCmDmHciInquiryResultWithRssiHandler
 // 地址：0x19c244
 // 组件：libGbtsTask.so

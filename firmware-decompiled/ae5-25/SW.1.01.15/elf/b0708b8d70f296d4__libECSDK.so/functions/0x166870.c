@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、mDNS_Lock_ 的调用。
+// 功能：实现 mDNS_RegisterInterface：初始化、分配或创建对象并建立所需关联；调用 LogMsgWithLevel、mDNS_Lock_、mDNS_Unlock_、FUN_0015cf04、s，使用字符串 "mDNS_RegisterInterface: Error! Tried to regis…"，并访问全局量 LAB_00166af4，根据条件分支处理。
 // 名称：mDNS_RegisterInterface
 // 地址：0x166870
 // 组件：libECSDK.so

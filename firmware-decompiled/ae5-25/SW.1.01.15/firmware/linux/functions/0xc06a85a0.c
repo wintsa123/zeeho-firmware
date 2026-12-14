@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、fib6_del 的调用。
+// 功能：FIB6 遍历清理单节点：对匹配路由调用回调删除或修改，必要时删除节点并修复树。
 // 名称：fib6_clean_node
 // 地址：0xc06a85a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pset_prop_get、strnlen 的调用。
+// 功能：读取 property set 的单字符串属性：区分字符串与字符串数组，检查 strnlen 长度后返回字符串指针。
 // 名称：__fwnode_property_read_string
 // 地址：0xc0588120
 // 组件：Linux

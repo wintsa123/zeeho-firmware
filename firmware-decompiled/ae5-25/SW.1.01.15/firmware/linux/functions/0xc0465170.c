@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、InstructionSynchronizationBarrier 的调用。
+// 功能：从任意地址安全读取内核数据：临时把 addr_limit 设为 KERNEL_DS，用 arm_copy_from_user 复制，恢复 addr_limit 后返回 0 或 -EFAULT。
 // 名称：probe_kernel_read
 // 地址：0xc0465170
 // 组件：Linux

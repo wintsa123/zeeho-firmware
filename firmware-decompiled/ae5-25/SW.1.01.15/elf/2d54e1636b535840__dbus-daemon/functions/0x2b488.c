@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 thunk_FUN_00031dec：处理相关业务逻辑；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：thunk_FUN_00031dec
 // 地址：0x2b488
 // 组件：dbus-daemon

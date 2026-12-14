@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、__tls_get_addr、FUN_00012364，使用字符串 "idx < 2 * DEFAULT_BUFFER_SIZE"，并访问全局量 DAT_000230a0，根据条件分支处理。
 // 名称：FUN_00010f20
 // 地址：0x10f20
 // 组件：libmemusage.so

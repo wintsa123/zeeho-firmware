@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gethostname、rawmemchr 的调用。
+// 功能：实现 nis_local_host：处理相关业务逻辑；调用 gethostname、rawmemchr、nis_local_directory、strlen、strncpy，操作全局量 DAT_0002d634、DAT_0002da34，根据条件分支处理，返回处理结果。
 // 名称：nis_local_host
 // 地址：0x14938
 // 组件：libnsl-2.30.so

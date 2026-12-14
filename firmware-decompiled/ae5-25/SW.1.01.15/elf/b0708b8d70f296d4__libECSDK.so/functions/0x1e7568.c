@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_new_null、CRYPTO_lock 的调用。
+// 功能：实现 X509_STORE_get1_certs：设置、写入或发送数据；调用 sk_new_null、CRYPTO_lock、FUN_001e7120、sk_value、CRYPTO_add_lock，使用字符串 "x509_lu.c"，并访问全局量 LAB_001e75ae，根据条件分支处理。
 // 名称：X509_STORE_get1_certs
 // 地址：0x1e7568
 // 组件：libECSDK.so

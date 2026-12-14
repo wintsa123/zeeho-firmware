@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、CRYPTO_zalloc 的调用。
+// 功能：实现 CONF_module_add：设置、写入或发送数据；调用 OPENSSL_sk_new_null、CRYPTO_zalloc、ERR_put_error、CRYPTO_strdup、CRYPTO_free，使用字符串 "crypto/conf/conf_mod.c"，并访问全局量 DAT_001dc974，根据条件分支处理。
 // 名称：CONF_module_add
 // 地址：0xa2be0
 // 组件：libcrypto.so.1.1

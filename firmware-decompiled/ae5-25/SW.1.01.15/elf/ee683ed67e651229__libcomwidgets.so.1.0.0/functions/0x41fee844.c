@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：QtPrivate::QMetaTypeFunctionHelper<QList<int>,true>::Create：operator_new(4) 分配 QList<int>，空源写 shared_null，否则调用 QList<int>::QList 构造。
 // 名称：Create
 // 地址：0x41fee844
 // 组件：libcomwidgets.so.1.0.0

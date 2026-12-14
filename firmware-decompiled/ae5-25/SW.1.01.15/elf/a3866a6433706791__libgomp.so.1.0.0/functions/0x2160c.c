@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 GOMP_task：处理相关业务逻辑；调用 coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_000258e4，操作全局量 DAT_000423bc、DAT_000423c0，根据条件分支处理，包含循环遍历。
 // 名称：GOMP_task
 // 地址：0x2160c
 // 组件：libgomp.so.1.0.0

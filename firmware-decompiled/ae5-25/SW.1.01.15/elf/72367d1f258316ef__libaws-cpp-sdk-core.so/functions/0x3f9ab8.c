@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：带内存屏障的引用计数原子加：独占访问循环中读取旧值并累加 delta，返回旧值。
 // 名称：FUN_003f9ab8
 // 地址：0x3f9ab8
 // 组件：libaws-cpp-sdk-core.so

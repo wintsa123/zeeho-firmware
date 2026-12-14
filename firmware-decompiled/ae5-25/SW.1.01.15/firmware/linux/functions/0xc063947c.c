@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 _DAT_c084c30c 是否为空。
+// 功能：sock_diag 消息分发：解析 nlmsg 长度与类型（GET/DUMP/DESTROY），按协议号查处理器并在互斥锁下调用 dump 或 destroy 回调，处理器缺失时先尝试 request_module 加载。
 // 名称：sock_diag_rcv_msg
 // 地址：0xc063947c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_ubufs、is_skb_forwardable 的调用。
+// 功能：跨设备转发 skb 的预处理：若 skb 含非线性共享数据先 skb_copy_ubufs 转换，调用 is_skb_forwardable 校验长度，失败递增 rx_dropped 并 kfree_skb 返回 1；成功清除 skb 关联信息与 dst，eth_type_trans 设置协议类型，并按 CHECKSUM_PARTIAL/UNNECESSARY 调整校验和与状态。
 // 名称：__dev_forward_skb
 // 地址：0xc0626ac4
 // 组件：Linux

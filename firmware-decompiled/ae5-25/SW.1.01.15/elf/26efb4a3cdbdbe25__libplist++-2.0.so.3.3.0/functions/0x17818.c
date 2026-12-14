@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、SUB41 的调用。
+// 功能：实现 _M_insert_node：设置、写入或发送数据；调用 memcmp、std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_0001782a、LAB_00017862，根据条件分支处理，读写参数对象字段。
 // 名称：_M_insert_node
 // 地址：0x17818
 // 组件：libplist++-2.0.so.3.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLatin1_helper 的调用。
+// 功能：实现 toAce：处理相关业务逻辑；调用 QUrl::toAce、FUN_41569074、QString::toLatin1_helper、FUN_414d7bdc，返回处理结果。
 // 名称：toAce
 // 地址：0x415645c4
 // 组件：libQt5Core.so.5.3.2

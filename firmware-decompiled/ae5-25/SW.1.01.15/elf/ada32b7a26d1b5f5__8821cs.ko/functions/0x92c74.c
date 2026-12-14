@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、rtw_btcoex_PowerOffSetting 的调用。
+// 功能：实现 rtw_hal_power_off：处理相关业务逻辑；调用 _rtw_memset、rtw_btcoex_PowerOffSetting，读写参数对象字段。
 // 名称：rtw_hal_power_off
 // 地址：0x92c74
 // 组件：8821cs.ko

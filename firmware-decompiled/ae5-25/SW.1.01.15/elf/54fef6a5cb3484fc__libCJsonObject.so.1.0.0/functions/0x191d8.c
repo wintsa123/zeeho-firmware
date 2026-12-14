@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、memcmp 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<std::__cxx11::string,neb::CJsonObject*>>：处理相关业务逻辑；调用 _M_emplace_unique<std::pair<std::__cxx11::string, neb::CJsonObject*> >、operator_new、std::_Rb_tree_decrement、memcmp、std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_000192f4、LAB_…
 // 名称：_M_emplace_unique<std::pair<std::__cxx11::string,neb::CJsonObject*>>
 // 地址：0x191d8
 // 组件：libCJsonObject.so.1.0.0

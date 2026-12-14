@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：发送流级 WINDOW_UPDATE 帧：确认通道线程和增量非负，按流 ID 创建帧并加入连接出站队列，失败时记录错误名并返回 -1
 // 名称：FUN_00440bec
 // 地址：0x440bec
 // 组件：libaws-cpp-sdk-core.so

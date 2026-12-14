@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、_rtw_read32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 warn_slowpath_null、_rtw_read32、printk、_rtw_write32，使用字符串 "../sdk/wifi/drivers/rtl8821cs/hal/hal_intf.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00091edc
 // 地址：0x91edc
 // 组件：8821cs.ko

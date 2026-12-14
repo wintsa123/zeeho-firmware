@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_to_user、preserve_vfp_context 的调用。
+// 功能：在用户栈构造信号帧：把 pt_regs 伪装的 sigcontext、sigset 和 VFP 上下文写回用户空间，并记录返回地址
 // 名称：setup_sigframe
 // 地址：0xc040f508
 // 组件：Linux

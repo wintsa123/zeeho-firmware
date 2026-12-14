@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_object_a<std::thread,std::thread,std::allocator<std::thread>>：处理相关业务逻辑；调用 std::__relocate_object_a<std::thread, std::thread, std::allocator<std::thread> >、std::__relocate_object_a<std::thread,std::thread,std::allocator<std::thread>>、move<std::…
 // 名称：__relocate_object_a<std::thread,std::thread,std::allocator<std::thread>>
 // 地址：0x219fd0
 // 组件：libalibabacloud-oss-cpp-sdk.so

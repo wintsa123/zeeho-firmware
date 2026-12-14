@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、aws_string_new_from_array 的调用。
+// 功能：创建 AWS 凭证对象：校验 access key 与 secret key 非空，分配 0x20 结构、初始化引用计数，复制密钥串与可选 session token、过期时间。
 // 名称：aws_credentials_new
 // 地址：0x410944
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sentry::sentry、__throw_bad_cast 的调用。
+// 功能：实现 _M_extract<bool>：查询、读取或获取所需数据；调用 std::wistream::_M_extract<bool>、sentry::sentry、__throw_bad_cast、wios::clear，根据条件分支处理，返回处理结果。
 // 名称：_M_extract<bool>
 // 地址：0x41cefc70
 // 组件：libstdc++.so.6.0.28

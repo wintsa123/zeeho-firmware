@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 GetObjectLockConfiguration：执行同步、等待或加解锁操作；调用 Aws::S3::S3Client::GetObjectLockConfiguration、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICounter、Aws::Utils::Logging::GetLogSystem，使用字符串 "Unexpected nu…
 // 名称：GetObjectLockConfiguration
 // 地址：0x259918
 // 组件：libaws-cpp-sdk-s3.so

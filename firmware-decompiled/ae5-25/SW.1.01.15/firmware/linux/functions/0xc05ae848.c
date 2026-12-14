@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的读取路径（nand_read_subpage），调用 __udivsi3、mtd_ooblayout_find_eccregion、mtd_ooblayout_get_eccbytes。
+// 功能：硬件 ECC 子页读：读取请求列范围内的主区数据，取得对应 ECC 区段并校正，必要时检查擦除页。
 // 名称：nand_read_subpage
 // 地址：0xc05ae848
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：按 CRC-16/CCITT-FALSE 多项式 0x1021 计算缓冲的16位校验值（初值0xffff）。
 // 名称：crc16_ccitt_false
 // 地址：0x540b4
 // 组件：libbt-ipc.so

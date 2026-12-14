@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_obtain_object_idr 的调用。
+// 功能：ipc_lock：在 RCU 读路径调用 ipc_obtain_object_idr 获取对象，检查删除标记并返回 -ENOENT 或对象指针。
 // 名称：ipc_lock
 // 地址：0xc04fb4e4
 // 组件：Linux

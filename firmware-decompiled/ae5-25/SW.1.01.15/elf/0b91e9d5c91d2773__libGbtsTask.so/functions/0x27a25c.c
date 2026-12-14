@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_conn_find、att_pkt_create 的调用。
+// 功能：实现 att_exchange_mtu_rsp：处理相关业务逻辑；调用 att_conn_find、att_pkt_create、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "att_exchange_mtu_rsp"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：att_exchange_mtu_rsp
 // 地址：0x27a25c
 // 组件：libGbtsTask.so

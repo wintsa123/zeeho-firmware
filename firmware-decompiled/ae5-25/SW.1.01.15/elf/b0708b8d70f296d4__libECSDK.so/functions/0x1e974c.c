@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509v3_get_ext_by_NID、sk_delete 的调用。
+// 功能：实现 X509V3_add1_i2d：设置、写入或发送数据；调用 X509v3_get_ext_by_NID、sk_delete、X509V3_EXT_i2d、sk_value、X509_EXTENSION_free，使用字符串 "v3_lib.c"，并访问全局量 LAB_001e97a6，根据条件分支处理。
 // 名称：X509V3_add1_i2d
 // 地址：0x1e974c
 // 组件：libECSDK.so

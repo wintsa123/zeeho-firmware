@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__local_bh_enable_ip 的调用。
+// 功能：IPv4 输出链路层收尾：必要时重建 skb 头空间，查找或创建邻居项，对未解析邻居触发 neigh_event_send，解析后经 dev_queue_xmit 发出。
 // 名称：ip_finish_output2
 // 地址：0xc0655200
 // 组件：Linux

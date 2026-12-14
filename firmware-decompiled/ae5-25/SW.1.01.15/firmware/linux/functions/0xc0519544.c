@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 elv_rqhash_reposition、elv_rqhash_del_constprop_0 的调用。
+// 功能：合并两个队列请求时维护调度器状态：调用调度器的 merge_requests 回调，更新 last_merge 并重定位哈希；被合并请求若做过哈希还要摘除哈希项并递减排序计数。
 // 名称：elv_merge_requests
 // 地址：0xc0519544
 // 组件：Linux

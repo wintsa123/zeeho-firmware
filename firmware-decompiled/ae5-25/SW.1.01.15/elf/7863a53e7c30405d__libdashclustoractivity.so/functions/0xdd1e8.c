@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PasswordUL::WriteErrorTimes(int)：将密码错误次数以十进制字符串写入系统属性 persist.settings.pswd.errortimes 并打印调试日志。
 // 名称：WriteErrorTimes
 // 地址：0xdd1e8
 // 组件：libdashclustoractivity.so

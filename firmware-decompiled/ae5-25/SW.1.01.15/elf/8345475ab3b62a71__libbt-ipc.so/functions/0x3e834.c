@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：LE 服务发现指示：把参数整理为 GATT 服务事件结构，经 mBTGattCbk 以事件类型 4 上报 EVENT_GATT_SERVICE_IND。
 // 名称：AT_INDICATE_LE_SERVICE
 // 地址：0x3e834
 // 组件：libbt-ipc.so

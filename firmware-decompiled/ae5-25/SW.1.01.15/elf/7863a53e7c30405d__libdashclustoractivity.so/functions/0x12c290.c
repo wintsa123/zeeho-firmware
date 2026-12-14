@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv、ConfigWord::GetInstance 的调用。
+// 功能：RideDataInfo::Init：设定绘制中心 this+0x7c=*(this+0xc0)+0x313、this+0x80=0x14c；遍历信息类型列表，为每种类型选定量程值（0→10000、1→按 ConfigWord 单位/语言配置取 50/60/25、2/3/4→30、5→1500）追加到 this+0x74；以 -90° 起按等分角度（0x168/数量，反编译未显示除数参数）用 sincos 生成基准点（半径 115×0.7? 直接为 cos/sin*115）追加到 this+0x78，再按 ×45/150 qRound 加中心偏移生成绘制点追加到 this+0x84；最后日志打印两组点列表。
 // 名称：Init
 // 地址：0x12c290
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：原子递减 acct_struct 的引用计数，计数归零时通过 call_rcu_sched 安排对象延迟释放。
 // 名称：acct_put
 // 地址：0xc0455cd0
 // 组件：Linux

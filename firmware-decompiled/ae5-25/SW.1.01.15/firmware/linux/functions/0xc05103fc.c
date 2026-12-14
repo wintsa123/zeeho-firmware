@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scatterwalk_map_and_copy、__crypto_memneq 的调用。
+// 功能：ESN 解密收尾：通过 scatterwalk_map_and_copy 取回 ESN 认证标签并用 __crypto_memneq 与计算摘要比较，不符返回 -EBADMSG；一致则用 sg_init_table/scatterwalk_ffwd 重组源与目标后调用底层 skcipher 解密。
 // 名称：crypto_authenc_esn_decrypt_tail
 // 地址：0xc05103fc
 // 组件：Linux

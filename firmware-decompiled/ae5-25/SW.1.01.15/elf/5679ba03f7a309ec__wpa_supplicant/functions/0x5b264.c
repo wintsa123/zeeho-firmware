@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0005a5d0、FUN_0005a5de。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0005a5d0、FUN_0005a5de、FUN_0005a642、FUN_000204c8、Capability，使用字符串 "P2P: * Feature Capability (%d)"，根据条件分支处理。
 // 名称：FUN_0005b264
 // 地址：0x5b264
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 class_dev_iter_init、class_dev_iter_next 的调用。
+// 功能：打印所有块设备及分区信息：遍历 block 类设备与分区，按 dev_t、磁盘名、容量与驱动名格式化输出到内核日志。
 // 名称：printk_all_partitions
 // 地址：0xc07e94fa
 // 组件：Linux

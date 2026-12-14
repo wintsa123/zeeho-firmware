@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_array_get_item 的调用。
+// 功能：实现 plist_array_remove_item：清理、释放相关资源或注销对象；调用 plist_get_node_type、plist_array_get_item、plist_free，根据条件分支处理。
 // 名称：plist_array_remove_item
 // 地址：0x14ef4
 // 组件：libplist.so

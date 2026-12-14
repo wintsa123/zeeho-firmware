@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 功能：计算 CLOCK_MONOTONIC 的 timespec64：循环校验 timekeeper 序列计数，读取时钟源周期差并叠加墙上/单调偏移，归一化到 1e9 纳秒。
 // 名称：ktime_get_ts64
 // 地址：0xc0448b68
 // 组件：Linux

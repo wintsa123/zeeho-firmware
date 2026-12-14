@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_taskset_first、mutex_lock 的调用。
+// 功能：cpuset 迁移前检查：记录源 css，逐任务校验 task_can_attach、cap_task_setscheduler 等许可并递增迁移计数，失败则回滚已处理项。
 // 名称：cpuset_can_attach
 // 地址：0xc045c188
 // 组件：Linux

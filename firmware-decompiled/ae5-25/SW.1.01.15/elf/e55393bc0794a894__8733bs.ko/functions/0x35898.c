@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_issue_action_SM_PS 的调用。
+// 功能：实现 issue_action_SM_PS：处理相关业务逻辑；调用 printk、_issue_action_SM_PS，使用字符串 "%s%sRTW: %s to %02x:%02x:%02x:%02x:%02x:%02x "，根据条件分支处理。
 // 名称：issue_action_SM_PS
 // 地址：0x35898
 // 组件：8733bs.ko

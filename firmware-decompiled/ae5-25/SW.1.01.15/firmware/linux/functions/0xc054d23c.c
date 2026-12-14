@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：由 clk 句柄取得对应的硬件时钟 hw：句柄为空返回 NULL，否则返回 clk->core->hw（core+8）。
 // 名称：__clk_get_hw
 // 地址：0xc054d23c
 // 组件：Linux

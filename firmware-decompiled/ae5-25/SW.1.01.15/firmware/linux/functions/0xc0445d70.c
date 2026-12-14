@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回高精度 POSIX 时钟的分辨率（hrtimer_resolution）
 // 名称：posix_get_hrtimer_res
 // 地址：0xc0445d70
 // 组件：Linux

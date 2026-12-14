@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_init 的调用。
+// 功能：实现 xmlNewMutex：执行同步、等待或加解锁操作；调用 malloc、pthread_mutex_init，操作全局量 DAT_000d66c0，根据条件分支处理，返回处理结果。
 // 名称：xmlNewMutex
 // 地址：0x6db5e
 // 组件：libxml2.so.2.7.8

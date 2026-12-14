@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<_BTAddr> 的扩容写时复制：重新分配数据块并把旧元素分两段搬移，返回插入位置。
 // 名称：detach_helper_grow
 // 地址：0x371a8
 // 组件：libbluetoothmodule.so

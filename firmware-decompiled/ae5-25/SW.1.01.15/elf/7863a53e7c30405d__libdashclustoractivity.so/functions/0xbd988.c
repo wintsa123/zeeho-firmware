@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::setRenderHint、QPen::QPen 的调用。
+// 功能：DrawRechargeBar::paint：开启抗锯齿，先画灰色(#676767)背景横线(40,205)-(295,205)，再用绿色(#2CFFBA)按对象 +0x10 的 double 电量百分比换算长度（百分比*2.55+40.5）绘制进度横线。
 // 名称：paint
 // 地址：0xbd988
 // 组件：libdashclustoractivity.so

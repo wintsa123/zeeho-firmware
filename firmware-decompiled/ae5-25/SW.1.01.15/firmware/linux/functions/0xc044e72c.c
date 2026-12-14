@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、warn_slowpath_fmt 的调用。
+// 功能：编程下一次时钟事件：校验到期时间、记录到期值、跳过 shutdown，按需把相对时间换算为周期计数，处理最小延迟与最大延迟并调用底层 set_next_event，支持广播重试。
 // 名称：clockevents_program_event
 // 地址：0xc044e72c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断字节是否为 ASCII 数字（0-9），是返回1否则0。
 // 名称：aws_isdigit
 // 地址：0x55f7c0
 // 组件：libaws-cpp-sdk-core.so

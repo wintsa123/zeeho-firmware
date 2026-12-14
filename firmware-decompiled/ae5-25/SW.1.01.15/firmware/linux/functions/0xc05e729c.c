@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_event 的调用。
+// 功能：释放未使用的 MT 槽位：对 tracking id 仍有效但本帧未使用的槽位上报 ABS_MT_TRACKING_ID=-1 并标记未使用。
 // 名称：__input_mt_drop_unused
 // 地址：0xc05e729c
 // 组件：Linux

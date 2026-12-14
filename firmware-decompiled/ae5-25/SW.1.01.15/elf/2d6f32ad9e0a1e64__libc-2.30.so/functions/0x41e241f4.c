@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clnt_spcreateerror 的调用。
+// 功能：实现 clnt_pcreateerror：处理相关业务逻辑；调用 clnt_spcreateerror、FUN_41db7a70，使用字符串 "%s"。
 // 名称：clnt_pcreateerror
 // 地址：0x41e241f4
 // 组件：libc-2.30.so

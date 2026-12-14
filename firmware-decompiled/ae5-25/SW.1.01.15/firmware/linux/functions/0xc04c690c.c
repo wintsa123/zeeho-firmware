@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_task_by_pid_ns、HintPreloadData 的调用。
+// 功能：查找 /proc/<pid>：解析目录名的十进制数字（检查首位非 0 及溢出阈值 0x19999997），调用 find_task_by_pid_ns 在当前 pid 命名空间找 task，增加 task 引用后调用 proc_pid_instantiate，最后释放 task 引用；非法名或未找到返回 -ENOENT。
 // 名称：proc_pid_lookup
 // 地址：0xc04c690c
 // 组件：Linux

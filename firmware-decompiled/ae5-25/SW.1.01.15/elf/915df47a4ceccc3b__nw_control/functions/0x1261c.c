@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_create 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 strlen、std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars、std::__throw_logic_error、android::String8::String8，使用字符串 "basic_string::_M_construct null not valid"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001261c
 // 地址：0x1261c
 // 组件：nw_control

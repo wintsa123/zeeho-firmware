@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_streq 的调用。
+// 功能：写 host_reset 调试属性：解析 adapter/firmware 调用 host 的 host_reset 回调。
 // 名称：store_host_reset
 // 地址：0xc059d584
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 功能：实现 proc_set_macaddr_acl：设置、写入或发送数据；调用 memset、warn_slowpath_null、CARRY4、arm_copy_from_user、strsep，使用字符串 "../sdk/wifi/drivers/rtl8733bs/os_dep/linux/rt…"，并访问全局量 DAT_001220f4，根据条件分支处理。
 // 名称：proc_set_macaddr_acl
 // 地址：0x85df8
 // 组件：8733bs.ko

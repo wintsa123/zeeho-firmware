@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_p2p_set_role 的调用。
+// 功能：实现 rtw_cfg80211_indicate_connect：初始化、分配或创建对象并建立所需关联；调用 printk、s、_rtw_p2p_set_role、warn_slowpath_null、_rtw_memcmp，使用字符串 "%s%sRTW: %s(%s) "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_cfg80211_indicate_connect
 // 地址：0x7fa6c
 // 组件：8733bs.ko

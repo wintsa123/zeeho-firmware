@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_page_frag、__build_skb 的调用。
+// 功能：为 NAPI 收包分配 skb：在软中断上下文中优先从 NAPI 页片段缓存分配，失败回退 __alloc_skb，设置 skb 的 pfmemalloc 标志；返回 skb 或 NULL。
 // 名称：__napi_alloc_skb
 // 地址：0xc061fbe8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alarm_try_to_cancel 的调用。
+// 功能：循环尝试取消 alarmtimer，直到目标 hrtimer 已不再转发或取消成功，避免与到期回调竞争。
 // 名称：alarm_cancel
 // 地址：0xc044df40
 // 组件：Linux

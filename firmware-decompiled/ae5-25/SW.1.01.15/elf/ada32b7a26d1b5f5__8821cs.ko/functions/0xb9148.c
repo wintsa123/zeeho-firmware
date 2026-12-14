@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zvmalloc、dbg_rtw_vmfree 的调用。
+// 功能：实现 rtw_halmac_dump_fifo：输出日志或调试信息；调用 dbg_rtw_zvmalloc、dbg_rtw_vmfree，使用字符串 "rtw_halmac_dump_fifo"，按多分支选择处理路径，读写参数对象字段。
 // 名称：rtw_halmac_dump_fifo
 // 地址：0xb9148
 // 组件：8821cs.ko

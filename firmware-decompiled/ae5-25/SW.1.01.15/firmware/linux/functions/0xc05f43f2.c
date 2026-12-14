@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、printk 的调用。
+// 功能：调试命令 hwcfg 设置：解析三个整数，按值初始化或终止 sp_aes/sp_hash 加密引擎并打印状态。
 // 名称：hwcfg_set
 // 地址：0xc05f43f2
 // 组件：Linux

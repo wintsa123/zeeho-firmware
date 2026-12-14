@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,238 · 未确认 655 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 1,238 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
 原件路径 `filesystems/rootfs/lib/libgcc_s.so.1`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · pthread\_getspecific、pthread\_setspecific。以下功能依据静态注释推断。
+共享库 · thunk\_FUN\_420d9474。以下功能依据静态注释推断。
 
-- [0x420cf488](functions/0x420cf488.c) 功能未能确认；可见对 abort 的调用。
-- [0x420d9a90](functions/0x420d9a90.c) 将调用转发给外部函数 pthread\_getspecific。
-- [0x420d9a94](functions/0x420d9a94.c) 将调用转发给外部函数 pthread\_setspecific。
+- [0x420cf488](functions/0x420cf488.c) 实现 \_Unwind\_GetDataRelBase：中止执行流程或报告断言失败；调用 abort。
+- [0x420d9490](functions/0x420d9490.c) 实现 thunk\_FUN\_420d9474：处理相关业务逻辑；调用 \_Unwind\_VRS\_Get，返回处理结果。
+- [0x420cf48e](functions/0x420cf48e.c) 实现 \_Unwind\_GetTextRelBase：中止执行流程或报告断言失败；调用 abort。
 
 ## 调用线索
 

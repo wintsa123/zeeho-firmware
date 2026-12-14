@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_find_slowpath、SBORROW4 的调用。
+// 功能：在 ipc_ids 的 idr 中按位置查找下一个 IPC 对象：从给定索引起逐项 idr_find_slowpath，返回找到的对象并把下一索引写回。
 // 名称：sysvipc_find_ipc
 // 地址：0xc04fb040
 // 组件：Linux

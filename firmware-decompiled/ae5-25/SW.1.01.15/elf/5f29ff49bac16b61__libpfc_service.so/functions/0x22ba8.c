@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、strncpy 的调用。
+// 功能：实现 IPC_REQ_IOP_STANDBY_Handler：处理相关业务逻辑；调用 __android_log_print、strncpy、dlopen、dlerror、fputs，使用字符串 "IOP_ipc_handler"，根据条件分支处理，返回处理结果。
 // 名称：IPC_REQ_IOP_STANDBY_Handler
 // 地址：0x22ba8
 // 组件：libpfc_service.so

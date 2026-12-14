@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：校验目标 aws_byte_buf 后，从中读取其容量指定长度的字节到该缓冲并推进读游标
 // 名称：FUN_00482e40
 // 地址：0x482e40
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sem_init、msg_init 的调用。
+// 功能：初始化 System V IPC 子系统：依次调用 sem_init、msg_init、shm_init 建立信号量、消息队列与共享内存接口。
 // 名称：ipc_init
 // 地址：0xc07e8c38
 // 组件：Linux

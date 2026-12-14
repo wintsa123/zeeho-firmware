@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exitEqSig、QMessageLogger::debug 的调用。
+// 功能：SetupEqView::returnBtnClicked：发出 exitEqSig 退出信号，打印日志后调用 deleteLater 销毁 EQ 视图。
 // 名称：returnBtnClicked
 // 地址：0x7a284
 // 组件：libsetupviews.so.1.0.0

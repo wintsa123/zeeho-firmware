@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip6_rt_update_pmtu_part_0 的调用。
+// 功能：在已有 IPv6 路由目的项上直接更新 PMTU 的封装。
 // 名称：ip6_rt_update_pmtu
 // 地址：0xc06a6118
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket_make_sockaddr_un、connect 的调用。
+// 功能：实现 socket_local_client_connect：初始化、分配或创建对象并建立所需关联；调用 socket_make_sockaddr_un、connect，根据条件分支处理，返回处理结果。
 // 名称：socket_local_client_connect
 // 地址：0x42183968
 // 组件：libcutils.so

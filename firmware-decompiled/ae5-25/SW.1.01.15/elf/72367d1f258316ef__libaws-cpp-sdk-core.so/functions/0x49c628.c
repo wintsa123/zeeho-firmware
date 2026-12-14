@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：遍历并释放连接缓存的所有密钥份额及其 KEM/ECC 资源
 // 名称：FUN_0049c628
 // 地址：0x49c628
 // 组件：libaws-cpp-sdk-core.so

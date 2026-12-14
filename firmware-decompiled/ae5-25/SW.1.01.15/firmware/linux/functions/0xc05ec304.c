@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的发送路径（i2c_master_send），调用 i2c_transfer。
+// 功能：向 I2C 从机发送数据：把缓冲区与长度封装为单条写消息后调用 i2c_transfer，返回消息数或负错误码。
 // 名称：i2c_master_send
 // 地址：0xc05ec304
 // 组件：Linux

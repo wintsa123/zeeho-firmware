@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、std::__cxx11::string::string 的调用。
+// 功能：AssertionResult::AppendMessage：把新 Message 的文本追加到已有失败消息后，若无消息则用新文本构造字符串。
 // 名称：AppendMessage
 // 地址：0x9e46e
 // 组件：libtesting-resources.so

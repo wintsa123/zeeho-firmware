@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x42 写入 param_1 偏移 8 处的操作。
+// 功能：实现 configure_txpower_track_8821c：处理相关业务逻辑；读写参数对象字段。
 // 名称：configure_txpower_track_8821c
 // 地址：0xfb4be
 // 组件：8821cs.ko

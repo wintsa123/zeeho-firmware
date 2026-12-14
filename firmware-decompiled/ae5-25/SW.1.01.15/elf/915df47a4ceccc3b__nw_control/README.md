@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 70 · 未确认 15 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 70 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/nw_control`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x12420](functions/0x12420.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x12450](functions/0x12450.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x12474](functions/0x12474.c) 直接返回，伪代码中未见其他操作。
+- [0x11238](functions/0x11238.c) 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memset、sigaction、\_\_errno\_location、strerror、fprintf，使用字符串 "Unable to configure SIGHUP handler: %s "，并访问全局量 DAT\_00025174，按多分支选择处理路径。
+- [0x1261c](functions/0x1261c.c) 内部函数：中止执行流程或报告断言失败；调用 strlen、std::\_\_cxx11::string::\_M\_create、std::\_\_cxx11::string::\_S\_copy\_chars、std::\_\_throw\_logic\_error、android::String8::String8，使用字符串 "basic\_string::\_M\_construct null not valid"，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 
-[0x11004](functions/0x11004.c) → [0x12450](functions/0x12450.c) · [0x11238](functions/0x11238.c) → [0x12670](functions/0x12670.c) · [0x11238](functions/0x11238.c) → [0x12b68](functions/0x12b68.c) · [0x11238](functions/0x11238.c) → [0x12b9c](functions/0x12b9c.c) · [0x11238](functions/0x11238.c) → [0x1261c](functions/0x1261c.c)
+[0x11238](functions/0x11238.c) → [0x12670](functions/0x12670.c) · [0x11238](functions/0x11238.c) → [0x12b68](functions/0x12b68.c) · [0x11238](functions/0x11238.c) → [0x12b9c](functions/0x12b9c.c) · [0x11238](functions/0x11238.c) → [0x1261c](functions/0x1261c.c) · [0x11238](functions/0x11238.c) → [0x12c6c](functions/0x12c6c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

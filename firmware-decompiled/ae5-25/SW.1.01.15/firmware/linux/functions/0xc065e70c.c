@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、tcp_rate_check_app_limited 的调用。
+// 功能：TCP sendmsg 主实现：加锁后解析用户数据与 cmsg，按 MSS 分段分配/填充 skb，处理 zerocopy、内存等待、快速打开与时间戳，最后推送发送队列。
 // 名称：tcp_sendmsg
 // 地址：0xc065e70c
 // 组件：Linux

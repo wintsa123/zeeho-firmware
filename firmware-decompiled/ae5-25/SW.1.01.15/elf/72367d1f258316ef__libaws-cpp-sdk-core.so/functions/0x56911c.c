@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_find 的调用。
+// 功能：在链式哈希表中查找键：调用底层 aws_hash_table_find，命中时从哈希槽条目取节点并输出其保存的值，未命中输出 0，返回底层查找状态。
 // 名称：aws_linked_hash_table_find
 // 地址：0x56911c
 // 组件：libaws-cpp-sdk-core.so

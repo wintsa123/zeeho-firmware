@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、get_task_mm 的调用。
+// 功能：填充 xacct 扩展统计：转换任务累计 CPU 时间、虚拟内存与高水位 RSS，并读取 mm 信息后写入 taskstats 扩展字段。
 // 名称：xacct_add_tsk
 // 地址：0xc045e5e8
 // 组件：Linux

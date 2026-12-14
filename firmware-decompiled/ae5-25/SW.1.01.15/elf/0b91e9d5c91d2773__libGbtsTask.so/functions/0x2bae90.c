@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ap_has_spp、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ap_has_spp、strlen、read、memcmp、ap_is_log_enable，使用字符串 "==========="，并访问全局量 DAT_00486248，根据条件分支处理。
 // 名称：FUN_002bae90
 // 地址：0x2bae90
 // 组件：libGbtsTask.so

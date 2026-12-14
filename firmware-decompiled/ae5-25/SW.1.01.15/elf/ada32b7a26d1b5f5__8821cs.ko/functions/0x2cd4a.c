@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、_rtw_get_passing_time_ms 的调用。
+// 功能：实现 rtw_force_stop_cac：清理、释放相关资源或注销对象；调用 _rtw_get_current_time、_rtw_get_passing_time_ms、_rtw_time_after、ATOMIC_READ、rtw_msleep_os，使用字符串 "%s%sRTW: %s waiting for cac stop timeout! "，并访问全局量 LAB_0002cdb8，根据条件分支处理。
 // 名称：rtw_force_stop_cac
 // 地址：0x2cd4a
 // 组件：8821cs.ko

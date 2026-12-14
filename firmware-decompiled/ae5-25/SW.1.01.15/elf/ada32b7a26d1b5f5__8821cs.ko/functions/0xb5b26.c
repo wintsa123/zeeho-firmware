@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_issue_addbareq_cmd、rtw_xmitframe_enqueue 的调用。
+// 功能：实现 rtl8821cs_hal_xmit：处理相关业务逻辑；调用 rtw_issue_addbareq_cmd、rtw_xmitframe_enqueue、__local_bh_enable_ip、_rtw_up_sema、rtw_free_xmitframe，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtl8821cs_hal_xmit
 // 地址：0xb5b26
 // 组件：8821cs.ko

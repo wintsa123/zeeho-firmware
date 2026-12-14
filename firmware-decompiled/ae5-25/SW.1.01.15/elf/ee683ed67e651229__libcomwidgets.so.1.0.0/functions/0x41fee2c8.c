@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SpSetupSlider::saveDataSig、QMetaObject::activate 的调用。
+// 功能：SpSetupSlider 的 moc 静态元调用分发器：action 0 按索引触发 valueChangeSig、saveDataSig 或 btnPressed（组装 bool/int 参数），action 10 映射三信号索引。
 // 名称：FUN_41fee2c8
 // 地址：0x41fee2c8
 // 组件：libcomwidgets.so.1.0.0

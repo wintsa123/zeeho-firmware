@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、config_item_get 的调用。
+// 功能：读取 configfs 符号链接目标：父目录读锁下用 config_item_get 获取目标项，按名称拼接路径并 copy_to_user 给用户缓冲。
 // 名称：configfs_get_link
 // 地址：0xc04d12ec
 // 组件：Linux

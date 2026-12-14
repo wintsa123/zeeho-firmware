@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：把蓝牙 profile 枚举值转换为调试字符串：0→HFPHF、1→PBAPC、2→A2DPSNK、3→SPP、4→HID、6→PROFILES_MAX、-1→PROFILES_MIN，其余→UNKNOWN_PROFILE_TYPE。
 // 名称：FUN_00036724
 // 地址：0x36724
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：logger 关闭：把当前 reader 从所属 log 的读者链表摘除并释放 reader 结构。
 // 名称：logger_release
 // 地址：0xc060dd44
 // 组件：Linux

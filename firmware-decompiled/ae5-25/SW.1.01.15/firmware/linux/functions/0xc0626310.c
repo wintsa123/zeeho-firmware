@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kvfree、kfree 的调用。
+// 功能：释放 net_device：注销关联 NAPI、释放 per-cpu 统计与地址列表/别名、释放其他资源后递减引用计数，通过 put_device 或 kfree 完成最终回收。
 // 名称：free_netdev
 // 地址：0xc0626310
 // 组件：Linux

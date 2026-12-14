@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003add0、FUN_000337a0、FUN_000752ae、message，使用字符串 "RADIUS: Could not add Message-Authenticator"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003ae48
 // 地址：0x3ae48
 // 组件：hostapd

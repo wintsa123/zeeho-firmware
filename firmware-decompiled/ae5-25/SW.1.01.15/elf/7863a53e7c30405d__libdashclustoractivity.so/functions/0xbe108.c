@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QArrayData::allocate 的调用。
+// 功能：QVector<QSharedPointer<QGraphicsPixmapItem>>::reallocData：写时复制扩容/收缩，按新尺寸分配或复用数据块，复制源元素（共享时复制构造）、初始化新增元素、释放旧块。
 // 名称：reallocData
 // 地址：0xbe108
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_use_file_start、__srcu_read_unlock 的调用。
+// 功能：debugfs 全代理 poll 回调：在 SRCU 读保护下判断节点有效性，转发底层 fops->poll，节点已删除时返回 POLLERR。
 // 名称：full_proxy_poll
 // 地址：0xc04ed190
 // 组件：Linux

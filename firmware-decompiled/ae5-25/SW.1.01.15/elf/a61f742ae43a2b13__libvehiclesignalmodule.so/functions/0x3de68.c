@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_create 的调用。
+// 功能：从 NUL 结尾的 C 字符串构造 std::string 对象，短串使用对象内缓冲区，超过 15 字节时动态分配。
 // 名称：FUN_0003de68
 // 地址：0x3de68
 // 组件：libvehiclesignalmodule.so

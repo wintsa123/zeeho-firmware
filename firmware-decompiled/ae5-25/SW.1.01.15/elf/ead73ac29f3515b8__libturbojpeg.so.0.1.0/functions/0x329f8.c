@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorMultiply、VectorShiftLeft 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorMultiply、VectorShiftLeft、VectorAdd、VectorSub、VectorShiftRight，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000329f8
 // 地址：0x329f8
 // 组件：libturbojpeg.so.0.1.0

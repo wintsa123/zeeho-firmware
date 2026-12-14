@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_Stack_sync 的调用。
+// 功能：platformtheme::property_Stack_add(int,int)：记录节日索引与时间；id 为 0 直接返回；在 5 个槽中查找相同 id 则更新其时间，遇到空槽则写入新条目，满 5 个仍未找到也继续只同步；最后调用 property_Stack_sync 持久化。
 // 名称：property_Stack_add
 // 地址：0xd5668
 // 组件：libdashclustoractivity.so

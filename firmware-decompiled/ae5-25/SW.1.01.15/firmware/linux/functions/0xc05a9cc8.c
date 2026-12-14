@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：注销 MTD 分区解析器：从全局链表删除解析器并 module_put 释放模块引用。
 // 名称：deregister_mtd_parser
 // 地址：0xc05a9cc8
 // 组件：Linux

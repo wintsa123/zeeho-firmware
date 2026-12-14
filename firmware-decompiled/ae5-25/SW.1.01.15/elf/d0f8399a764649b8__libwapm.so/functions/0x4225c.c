@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CriticalSectionScoped::CriticalSectionScoped、CriticalSectionScoped 的调用。
+// 功能：实现 SetTraceCallbackImpl：输出日志或调试信息；调用 webrtc::TraceImpl::SetTraceCallbackImpl、CriticalSectionScoped::CriticalSectionScoped、CriticalSectionScoped::~CriticalSectionScoped，读写参数对象字段，返回处理结果。
 // 名称：SetTraceCallbackImpl
 // 地址：0x4225c
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_NAME_get_index_by_NID、OPENSSL_sk_num 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_NAME_get_index_by_NID、OPENSSL_sk_num、OPENSSL_sk_value、FUN_00170be8、X509_NAME_get_entry，使用字符串 "crypto/x509v3/v3_utl.c"，并访问全局量 DAT_0016fd4d，根据条件分支处理。
 // 名称：FUN_00170cc4
 // 地址：0x170cc4
 // 组件：libcrypto.so.1.1

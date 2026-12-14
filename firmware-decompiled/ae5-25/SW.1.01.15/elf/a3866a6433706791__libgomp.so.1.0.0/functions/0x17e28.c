@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、__ctype_b_loc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getenv、__ctype_b_loc、strncasecmp、FUN_00019fb0，使用字符串 "true"，并访问全局量 DAT_00030048，根据条件分支处理。
 // 名称：FUN_00017e28
 // 地址：0x17e28
 // 组件：libgomp.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_STORE_CTX_get_error 的调用。
+// 功能：处理证书时间校验错误：调用 X509_STORE_CTX_get_error 读取错误码，若为 9（证书尚未生效）或 10（证书已过期）返回 1，否则调用 FUN_005366e8 交由上层错误处理。
 // 名称：FUN_004ef5fc
 // 地址：0x4ef5fc
 // 组件：libaws-cpp-sdk-core.so

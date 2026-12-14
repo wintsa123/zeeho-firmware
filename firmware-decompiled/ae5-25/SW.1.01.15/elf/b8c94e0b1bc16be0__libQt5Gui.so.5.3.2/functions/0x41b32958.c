@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl::QUrl、QTextDocument::resource 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QUrl::QUrl、QTextDocument::resource、QUrl::~QUrl、QObject::thread、QThread::currentThread，操作全局量 LAB_41b32974、LAB_41b32a10，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b32958
 // 地址：0x41b32958
 // 组件：libQt5Gui.so.5.3.2

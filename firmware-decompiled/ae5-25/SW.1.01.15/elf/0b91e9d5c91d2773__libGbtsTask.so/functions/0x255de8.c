@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fsm_16bit_run、CsrPmemFree 的调用。
+// 功能：实现 SDC_Search_Attribute_Request：查询、读取或获取所需数据；调用 fsm_16bit_run、CsrPmemFree、Send_SDC_SearchAttribute_Cfm、__stack_chk_fail，操作全局量 DAT_0047f2ec、DAT_0047f333，根据条件分支处理，读写参数对象字段。
 // 名称：SDC_Search_Attribute_Request
 // 地址：0x255de8
 // 组件：libGbtsTask.so

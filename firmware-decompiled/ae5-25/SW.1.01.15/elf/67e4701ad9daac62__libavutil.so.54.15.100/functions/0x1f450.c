@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、exp 的调用。
+// 功能：实现 av_expr_eval：处理相关业务逻辑；调用 block、FUN_0001dc70、exp、NAN、ABS，操作全局量 LAB_0001f906、LAB_0001f5f8，按多分支选择处理路径，包含循环遍历。
 // 名称：av_expr_eval
 // 地址：0x1f450
 // 组件：libavutil.so.54.15.100

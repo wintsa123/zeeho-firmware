@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：实现 ex_halbtc8821c1ant_tx_rate_change_notify：处理相关业务逻辑；调用 snprintf、printk，使用字符串 "[BTCoex], tx_rate_change_notify Tx_Rate = %d,…"，根据条件分支处理，读写参数对象字段。
 // 名称：ex_halbtc8821c1ant_tx_rate_change_notify
 // 地址：0x10a2de
 // 组件：8821cs.ko

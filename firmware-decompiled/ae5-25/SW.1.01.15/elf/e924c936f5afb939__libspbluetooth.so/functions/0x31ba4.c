@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTSrv_stopDroppedAutoConnection：清理、释放相关资源或注销对象；调用 spbt::SPBlueToothImpl::BTSrv_stopDroppedAutoConnection、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTSrv_stopDroppedAutoConnection"，根据条件分支处理，读写参数对象字段。
 // 名称：BTSrv_stopDroppedAutoConnection
 // 地址：0x31ba4
 // 组件：libspbluetooth.so

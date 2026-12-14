@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_receive_plist_with_timeout、plist_free 的调用。
+// 功能：实现 webinspector_receive_with_timeout：查询、读取或获取所需数据；调用 property_list_service_receive_plist_with_timeout、plist_free、plist_dict_get_item、plist_get_data_val、malloc，使用字符串 "WIRFinalMessageKey"，根据条件分支处理，包含循环遍历。
 // 名称：webinspector_receive_with_timeout
 // 地址：0x20dc8
 // 组件：libimobiledevice-1.0.so.6.0.0

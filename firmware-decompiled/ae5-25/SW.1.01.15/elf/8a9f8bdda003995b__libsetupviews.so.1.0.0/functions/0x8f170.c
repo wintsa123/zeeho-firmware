@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。
+// 功能：SetupSpekTest::controlBtnClicked：记录被点击按钮文本并更新提示，同时把文本与六个 SpLockButton 的 buttonID 逐一比较，用于声道静音/控制分派。
 // 名称：controlBtnClicked
 // 地址：0x8f170
 // 组件：libsetupviews.so.1.0.0

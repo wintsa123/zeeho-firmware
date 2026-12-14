@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnsignedSaturate、UnsignedDoesSaturate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000286a0、UnsignedSaturate、UnsignedDoesSaturate、FUN_000286d0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000220f8
 // 地址：0x220f8
 // 组件：libopus.so.0.5.3

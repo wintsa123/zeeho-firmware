@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 != 0。
+// 功能：初始化 cJSON 内存钩子：参数为空时恢复 malloc/free/realloc，否则采用传入函数，默认组合下启用 realloc
 // 名称：cJSON_InitHooks
 // 地址：0x573964
 // 组件：libaws-cpp-sdk-core.so

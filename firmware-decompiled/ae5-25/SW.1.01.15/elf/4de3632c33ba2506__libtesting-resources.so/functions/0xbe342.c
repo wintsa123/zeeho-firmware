@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_since_epoch、time_point 的调用。
+// 功能：将秒级 system_clock time_point 强制转换为纳秒级 time_point。
 // 名称：time_point_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1ll>>>
 // 地址：0xbe342
 // 组件：libtesting-resources.so

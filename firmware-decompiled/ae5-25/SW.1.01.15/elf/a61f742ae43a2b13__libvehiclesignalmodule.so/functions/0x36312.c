@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、push_back 的调用。
+// 功能：ExclusiveOwnershipResourceManager<unsigned char*>::Release：把用完的缓冲区归还池并唤醒一个等待者。
 // 名称：Release
 // 地址：0x36312
 // 组件：libvehiclesignalmodule.so

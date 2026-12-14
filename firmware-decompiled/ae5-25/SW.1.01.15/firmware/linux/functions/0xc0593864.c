@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlcpy、strlen 的调用。
+// 功能：写压缩算法名：校验算法可用且设备尚未初始化后写入 zram->comp_algorithm，否则返回 -EBUSY。
 // 名称：comp_algorithm_store
 // 地址：0xc0593864
 // 组件：Linux

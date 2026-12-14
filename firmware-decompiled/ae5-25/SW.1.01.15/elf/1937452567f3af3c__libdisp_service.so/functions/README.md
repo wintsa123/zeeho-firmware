@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 369 · 未确认 169 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 369 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x1b4c8 → 0x1b4e4 → 0x1b4e8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1b4f6 → 0x1b58c → 0x1b632 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -147,8 +147,8 @@
 | [0x1b36c](0x1b36c.c) | `dispctrl::BnDispControl::~BnDispControl` | 通过过程链接表转发对 dispctrl::BnDispControl::\~BnDispControl 的调用。 | 已注释 | — |
 | [0x1b378](0x1b378.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
 | [0x1b384](0x1b384.c) | `<EXTERNAL>::MID_DISP_Set_Video_FCA` | 通过过程链接表转发对 MID\_DISP\_Set\_Video\_FCA 的调用。 | 已注释 | — |
-| [0x1b390](0x1b390.c) | `entry` | 功能未能确认；可见对 android::String16::String16、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x1b3d0](0x1b3d0.c) | `_INIT_2` | 功能未能确认；可见将 0 写入 DAT\_00035270 的操作。 | 待确认 | — |
+| [0x1b390](0x1b390.c) | `entry` | 实现 entry：初始化全局对象并登记析构回调；调用 android::String16::String16、\_\_aeabi\_atexit，使用字符串 "com.sunplus.IDispControl"，并访问全局量 DAT\_00035264。 | 已确认（静态）、重点复核 | — |
+| [0x1b3d0](0x1b3d0.c) | `_INIT_2` | 实现 \_INIT\_2：初始化、分配或创建对象并建立所需关联；操作全局量 DAT\_00035270、LAB\_0001af24。 | 已确认（静态）、重点复核 | — |
 | [0x1b400](0x1b400.c) | `FUN_0001b400` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1b424](0x1b424.c) | `FUN_0001b424` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1b450](0x1b450.c) | `FUN_0001b450` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -159,89 +159,89 @@
 | [0x1b4e8](0x1b4e8.c) | `android::BnInterface<dispctrl::IDispControl>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x1b4ec](0x1b4ec.c) | `android::BnInterface<dispctrl::IDispControl>::getInterfaceDescriptor` | 将调用转交给 dispctrl::IDispControl::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x1b4f0](0x1b4f0.c) | `android::BnInterface<dispctrl::IDispControl>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
-| [0x1b4f6](0x1b4f6.c) | `BpDispControl::SetOSDWindowScaling` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1b58c](0x1b58c.c) | `BpDispControl::SetColortemp` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1b632](0x1b632.c) | `BpDispControl::SetSharpness` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1b6a0](0x1b6a0.c) | `BpDispControl::PQ_Disable` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1b704](0x1b704.c) | `BpDispControl::SetSupFrontPanelLayerOFF` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1b768](0x1b768.c) | `BpDispControl::SetSupFrontPanelLayerON` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1b7cc](0x1b7cc.c) | `BpDispControl::Set_OverscanMode` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1b83a](0x1b83a.c) | `BpDispControl::Set_System_NP_Format` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1b8a8](0x1b8a8.c) | `BpDispControl::Set_CVBS_Channel_Switch` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1b916](0x1b916.c) | `BpDispControl::Set_ClosedCaptionEnable` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1b984](0x1b984.c) | `BpDispControl::Set_DispOutputRatio` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1ba0a](0x1ba0a.c) | `BpDispControl::Set_DisplayMode` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1ba86](0x1ba86.c) | `BpDispControl::Set_DisplayModeBgc` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1bb14](0x1bb14.c) | `BpDispControl::Set_HomeUIEnable` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1bb82](0x1bb82.c) | `BpDispControl::Set_Vpp_BlackScreen_AfterClose` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1bbf0](0x1bbf0.c) | `BpDispControl::Black_Panel` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1bc5e](0x1bc5e.c) | `BpDispControl::Gamma_Change` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1bccc](0x1bccc.c) | `BpDispControl::Scene_Select` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1bd3a](0x1bd3a.c) | `BpDispControl::SetDispSpanMode` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1bdb6](0x1bdb6.c) | `BpDispControl::SetVideoSrcToDispWithRatio` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1be3c](0x1be3c.c) | `BpDispControl::SetVideoSrcToDisp` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1beb8](0x1beb8.c) | `BpDispControl::SetDispDisableDirectly` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1bf26](0x1bf26.c) | `BpDispControl::SetDispEnableEx` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1bfa2](0x1bfa2.c) | `BpDispControl::SetForceDispMode` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c010](0x1c010.c) | `BpDispControl::SetMaskSel` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c08c](0x1c08c.c) | `BpDispControl::SetSrcPlaneEnable` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c0fa](0x1c0fa.c) | `BpDispControl::SetBgColor` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c180](0x1c180.c) | `BpDispControl::SetBrightness` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c1fc](0x1c1fc.c) | `BpDispControl::SetContrast` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c278](0x1c278.c) | `BpDispControl::SetHue` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c2f4](0x1c2f4.c) | `BpDispControl::SetDispFrmRate` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c370](0x1c370.c) | `BpDispControl::UpdateScaling` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c3ec](0x1c3ec.c) | `BpDispControl::DisableOsdScaling` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c45a](0x1c45a.c) | `BpDispControl::EnableOsdScaling` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c4f4](0x1c4f4.c) | `BpDispControl::SetDispAspect` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c57a](0x1c57a.c) | `BpDispControl::SetSpreadSpectrum` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c60e](0x1c60e.c) | `BpDispControl::Set_Osd_Crop` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c6be](0x1c6be.c) | `BpDispControl::SDBG_CMD_WRITE` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c72e](0x1c72e.c) | `BpDispControl::PQ_Tool_WRITE` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c7ae](0x1c7ae.c) | `BpDispControl::Panel_Tool_WRITE` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c83a](0x1c83a.c) | `BpDispControl::Set_TVD_Hue` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c8ae](0x1c8ae.c) | `BpDispControl::Set_TVD_Saturation` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c922](0x1c922.c) | `BpDispControl::Set_TVD_Brightness` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c996](0x1c996.c) | `BpDispControl::Set_TVD_Contrast` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1ca0a](0x1ca0a.c) | `BpDispControl::Set_Video_FCA` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1ca86](0x1ca86.c) | `BpDispControl::Set_Osd_Luma` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1cb0e](0x1cb0e.c) | `BpDispControl::Set_Video_Luma` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1cb96](0x1cb96.c) | `BpDispControl::SetSaturation` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1cc14](0x1cc14.c) | `BpDispControl::SetDmixPlane` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1cc92](0x1cc92.c) | `BpDispControl::SetSrcWin_and_SetDispWin` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1cd24](0x1cd24.c) | `BpDispControl::SetExtScanInfo` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1cdac](0x1cdac.c) | `BpDispControl::SetSrcWin` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1ce2c](0x1ce2c.c) | `BpDispControl::SetDispWin` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1cec4](0x1cec4.c) | `BpDispControl::Get_Osd_Crop` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1cfc8](0x1cfc8.c) | `BpDispControl::SDBG_CMD_READ` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1d042](0x1d042.c) | `BpDispControl::PQ_Tool_READ` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1d0c2](0x1d0c2.c) | `BpDispControl::Panel_Tool_READ` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1d158](0x1d158.c) | `BpDispControl::Get_Osd_Luma` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1d218](0x1d218.c) | `BpDispControl::Get_Video_FCA` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1d2c0](0x1d2c0.c) | `BpDispControl::Get_Video_Luma` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1d380](0x1d380.c) | `BpDispControl::GetBrightness` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1d428](0x1d428.c) | `BpDispControl::GetContrast` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1d4d0](0x1d4d0.c) | `BpDispControl::GetSaturation` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1d578](0x1d578.c) | `BpDispControl::GetHue` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1d620](0x1d620.c) | `BpDispControl::GetDispSpanMode` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1d6cc](0x1d6cc.c) | `BpDispControl::GetVideoSrcToDisp` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1d778](0x1d778.c) | `BpDispControl::GetDTGFormat` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1d82c](0x1d82c.c) | `BpDispControl::GetATGFormat` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1d8c8](0x1d8c8.c) | `BpDispControl::GetActivePlane` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1d970](0x1d970.c) | `BpDispControl::GetDispEnableEx` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1da18](0x1da18.c) | `BpDispControl::GetSrcPlaneEnable` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1dab4](0x1dab4.c) | `BpDispControl::GetDispFrmRate` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1db60](0x1db60.c) | `BpDispControl::GetDmixPlane` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1dc14](0x1dc14.c) | `BpDispControl::GetDispWin` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1dcc8](0x1dcc8.c) | `BpDispControl::GetExtScanInfo` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1dd44](0x1dd44.c) | `BpDispControl::GetSrcMemInfoEx` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1de18](0x1de18.c) | `BpDispControl::GetCodecSize` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1ded8](0x1ded8.c) | `BpDispControl::GetSrcWin` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1df84](0x1df84.c) | `BpDispControl::GetDispAspect` | 功能未能确认；可见对 android::Parcel::Parcel、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1e094](0x1e094.c) | `BpDispControl::Get_ClosedCaptionEnable` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1e104](0x1e104.c) | `BpDispControl::Get_DispOutputRatio` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1e18c](0x1e18c.c) | `BpDispControl::Get_DisplayMode` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1e208](0x1e208.c) | `BpDispControl::Get_DisplayModeBgc` | 功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x1b4f6](0x1b4f6.c) | `BpDispControl::SetOSDWindowScaling` | 实现 SetOSDWindowScaling：设置、写入或发送数据；调用 BpDispControl::SetOSDWindowScaling、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b58c](0x1b58c.c) | `BpDispControl::SetColortemp` | 实现 SetColortemp：设置、写入或发送数据；调用 BpDispControl::SetColortemp、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b632](0x1b632.c) | `BpDispControl::SetSharpness` | 实现 SetSharpness：设置、写入或发送数据；调用 BpDispControl::SetSharpness、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b6a0](0x1b6a0.c) | `BpDispControl::PQ_Disable` | 实现 PQ\_Disable：清理、释放相关资源或注销对象；调用 BpDispControl::PQ\_Disable、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b704](0x1b704.c) | `BpDispControl::SetSupFrontPanelLayerOFF` | 实现 SetSupFrontPanelLayerOFF：设置、写入或发送数据；调用 BpDispControl::SetSupFrontPanelLayerOFF、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b768](0x1b768.c) | `BpDispControl::SetSupFrontPanelLayerON` | 实现 SetSupFrontPanelLayerON：设置、写入或发送数据；调用 BpDispControl::SetSupFrontPanelLayerON、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b7cc](0x1b7cc.c) | `BpDispControl::Set_OverscanMode` | 实现 Set\_OverscanMode：设置、写入或发送数据；调用 BpDispControl::Set\_OverscanMode、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b83a](0x1b83a.c) | `BpDispControl::Set_System_NP_Format` | 实现 Set\_System\_NP\_Format：转换、编码或序列化数据；调用 BpDispControl::Set\_System\_NP\_Format、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b8a8](0x1b8a8.c) | `BpDispControl::Set_CVBS_Channel_Switch` | 实现 Set\_CVBS\_Channel\_Switch：设置、写入或发送数据；调用 BpDispControl::Set\_CVBS\_Channel\_Switch、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b916](0x1b916.c) | `BpDispControl::Set_ClosedCaptionEnable` | 实现 Set\_ClosedCaptionEnable：初始化、分配或创建对象并建立所需关联；调用 BpDispControl::Set\_ClosedCaptionEnable、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b984](0x1b984.c) | `BpDispControl::Set_DispOutputRatio` | 实现 Set\_DispOutputRatio：设置、写入或发送数据；调用 BpDispControl::Set\_DispOutputRatio、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ba0a](0x1ba0a.c) | `BpDispControl::Set_DisplayMode` | 实现 Set\_DisplayMode：设置、写入或发送数据；调用 BpDispControl::Set\_DisplayMode、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ba86](0x1ba86.c) | `BpDispControl::Set_DisplayModeBgc` | 实现 Set\_DisplayModeBgc：设置、写入或发送数据；调用 BpDispControl::Set\_DisplayModeBgc、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bb14](0x1bb14.c) | `BpDispControl::Set_HomeUIEnable` | 实现 Set\_HomeUIEnable：初始化、分配或创建对象并建立所需关联；调用 BpDispControl::Set\_HomeUIEnable、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bb82](0x1bb82.c) | `BpDispControl::Set_Vpp_BlackScreen_AfterClose` | 实现 Set\_Vpp\_BlackScreen\_AfterClose：清理、释放相关资源或注销对象；调用 BpDispControl::Set\_Vpp\_BlackScreen\_AfterClose、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bbf0](0x1bbf0.c) | `BpDispControl::Black_Panel` | 实现 Black\_Panel：处理相关业务逻辑；调用 BpDispControl::Black\_Panel、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bc5e](0x1bc5e.c) | `BpDispControl::Gamma_Change` | 实现 Gamma\_Change：处理相关业务逻辑；调用 BpDispControl::Gamma\_Change、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bccc](0x1bccc.c) | `BpDispControl::Scene_Select` | 实现 Scene\_Select：查询、读取或获取所需数据；调用 BpDispControl::Scene\_Select、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bd3a](0x1bd3a.c) | `BpDispControl::SetDispSpanMode` | 实现 SetDispSpanMode：设置、写入或发送数据；调用 BpDispControl::SetDispSpanMode、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bdb6](0x1bdb6.c) | `BpDispControl::SetVideoSrcToDispWithRatio` | 实现 SetVideoSrcToDispWithRatio：设置、写入或发送数据；调用 BpDispControl::SetVideoSrcToDispWithRatio、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1be3c](0x1be3c.c) | `BpDispControl::SetVideoSrcToDisp` | 实现 SetVideoSrcToDisp：设置、写入或发送数据；调用 BpDispControl::SetVideoSrcToDisp、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1beb8](0x1beb8.c) | `BpDispControl::SetDispDisableDirectly` | 实现 SetDispDisableDirectly：清理、释放相关资源或注销对象；调用 BpDispControl::SetDispDisableDirectly、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bf26](0x1bf26.c) | `BpDispControl::SetDispEnableEx` | 实现 SetDispEnableEx：初始化、分配或创建对象并建立所需关联；调用 BpDispControl::SetDispEnableEx、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bfa2](0x1bfa2.c) | `BpDispControl::SetForceDispMode` | 实现 SetForceDispMode：设置、写入或发送数据；调用 BpDispControl::SetForceDispMode、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c010](0x1c010.c) | `BpDispControl::SetMaskSel` | 实现 SetMaskSel：设置、写入或发送数据；调用 BpDispControl::SetMaskSel、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c08c](0x1c08c.c) | `BpDispControl::SetSrcPlaneEnable` | 实现 SetSrcPlaneEnable：初始化、分配或创建对象并建立所需关联；调用 BpDispControl::SetSrcPlaneEnable、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c0fa](0x1c0fa.c) | `BpDispControl::SetBgColor` | 实现 SetBgColor：设置、写入或发送数据；调用 BpDispControl::SetBgColor、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c180](0x1c180.c) | `BpDispControl::SetBrightness` | 实现 SetBrightness：设置、写入或发送数据；调用 BpDispControl::SetBrightness、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c1fc](0x1c1fc.c) | `BpDispControl::SetContrast` | 实现 SetContrast：设置、写入或发送数据；调用 BpDispControl::SetContrast、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c278](0x1c278.c) | `BpDispControl::SetHue` | 实现 SetHue：设置、写入或发送数据；调用 BpDispControl::SetHue、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c2f4](0x1c2f4.c) | `BpDispControl::SetDispFrmRate` | 实现 SetDispFrmRate：设置、写入或发送数据；调用 BpDispControl::SetDispFrmRate、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c370](0x1c370.c) | `BpDispControl::UpdateScaling` | 实现 UpdateScaling：设置、写入或发送数据；调用 BpDispControl::UpdateScaling、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c3ec](0x1c3ec.c) | `BpDispControl::DisableOsdScaling` | 实现 DisableOsdScaling：清理、释放相关资源或注销对象；调用 BpDispControl::DisableOsdScaling、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c45a](0x1c45a.c) | `BpDispControl::EnableOsdScaling` | 实现 EnableOsdScaling：初始化、分配或创建对象并建立所需关联；调用 BpDispControl::EnableOsdScaling、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c4f4](0x1c4f4.c) | `BpDispControl::SetDispAspect` | 实现 SetDispAspect：设置、写入或发送数据；调用 BpDispControl::SetDispAspect、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c57a](0x1c57a.c) | `BpDispControl::SetSpreadSpectrum` | 实现 SetSpreadSpectrum：设置、写入或发送数据；调用 BpDispControl::SetSpreadSpectrum、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c60e](0x1c60e.c) | `BpDispControl::Set_Osd_Crop` | 实现 Set\_Osd\_Crop：设置、写入或发送数据；调用 BpDispControl::Set\_Osd\_Crop、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c6be](0x1c6be.c) | `BpDispControl::SDBG_CMD_WRITE` | 实现 SDBG\_CMD\_WRITE：设置、写入或发送数据；调用 BpDispControl::SDBG\_CMD\_WRITE、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c72e](0x1c72e.c) | `BpDispControl::PQ_Tool_WRITE` | 实现 PQ\_Tool\_WRITE：设置、写入或发送数据；调用 BpDispControl::PQ\_Tool\_WRITE、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c7ae](0x1c7ae.c) | `BpDispControl::Panel_Tool_WRITE` | 实现 Panel\_Tool\_WRITE：设置、写入或发送数据；调用 BpDispControl::Panel\_Tool\_WRITE、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c83a](0x1c83a.c) | `BpDispControl::Set_TVD_Hue` | 实现 Set\_TVD\_Hue：设置、写入或发送数据；调用 BpDispControl::Set\_TVD\_Hue、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c8ae](0x1c8ae.c) | `BpDispControl::Set_TVD_Saturation` | 实现 Set\_TVD\_Saturation：设置、写入或发送数据；调用 BpDispControl::Set\_TVD\_Saturation、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c922](0x1c922.c) | `BpDispControl::Set_TVD_Brightness` | 实现 Set\_TVD\_Brightness：设置、写入或发送数据；调用 BpDispControl::Set\_TVD\_Brightness、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c996](0x1c996.c) | `BpDispControl::Set_TVD_Contrast` | 实现 Set\_TVD\_Contrast：设置、写入或发送数据；调用 BpDispControl::Set\_TVD\_Contrast、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ca0a](0x1ca0a.c) | `BpDispControl::Set_Video_FCA` | 实现 Set\_Video\_FCA：设置、写入或发送数据；调用 BpDispControl::Set\_Video\_FCA、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ca86](0x1ca86.c) | `BpDispControl::Set_Osd_Luma` | 实现 Set\_Osd\_Luma：设置、写入或发送数据；调用 BpDispControl::Set\_Osd\_Luma、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1cb0e](0x1cb0e.c) | `BpDispControl::Set_Video_Luma` | 实现 Set\_Video\_Luma：设置、写入或发送数据；调用 BpDispControl::Set\_Video\_Luma、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1cb96](0x1cb96.c) | `BpDispControl::SetSaturation` | 实现 SetSaturation：设置、写入或发送数据；调用 BpDispControl::SetSaturation、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1cc14](0x1cc14.c) | `BpDispControl::SetDmixPlane` | 实现 SetDmixPlane：设置、写入或发送数据；调用 BpDispControl::SetDmixPlane、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1cc92](0x1cc92.c) | `BpDispControl::SetSrcWin_and_SetDispWin` | 实现 SetSrcWin\_and\_SetDispWin：设置、写入或发送数据；调用 BpDispControl::SetSrcWin\_and\_SetDispWin、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1cd24](0x1cd24.c) | `BpDispControl::SetExtScanInfo` | 实现 SetExtScanInfo：解析输入并执行相应处理流程；调用 BpDispControl::SetExtScanInfo、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1cdac](0x1cdac.c) | `BpDispControl::SetSrcWin` | 实现 SetSrcWin：设置、写入或发送数据；调用 BpDispControl::SetSrcWin、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ce2c](0x1ce2c.c) | `BpDispControl::SetDispWin` | 实现 SetDispWin：设置、写入或发送数据；调用 BpDispControl::SetDispWin、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "IDispControl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1cec4](0x1cec4.c) | `BpDispControl::Get_Osd_Crop` | 实现 Get\_Osd\_Crop：查询、读取或获取所需数据；调用 BpDispControl::Get\_Osd\_Crop、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1cfc8](0x1cfc8.c) | `BpDispControl::SDBG_CMD_READ` | 实现 SDBG\_CMD\_READ：查询、读取或获取所需数据；调用 BpDispControl::SDBG\_CMD\_READ、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d042](0x1d042.c) | `BpDispControl::PQ_Tool_READ` | 实现 PQ\_Tool\_READ：查询、读取或获取所需数据；调用 BpDispControl::PQ\_Tool\_READ、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d0c2](0x1d0c2.c) | `BpDispControl::Panel_Tool_READ` | 实现 Panel\_Tool\_READ：查询、读取或获取所需数据；调用 BpDispControl::Panel\_Tool\_READ、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d158](0x1d158.c) | `BpDispControl::Get_Osd_Luma` | 实现 Get\_Osd\_Luma：查询、读取或获取所需数据；调用 BpDispControl::Get\_Osd\_Luma、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d218](0x1d218.c) | `BpDispControl::Get_Video_FCA` | 实现 Get\_Video\_FCA：查询、读取或获取所需数据；调用 BpDispControl::Get\_Video\_FCA、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d2c0](0x1d2c0.c) | `BpDispControl::Get_Video_Luma` | 实现 Get\_Video\_Luma：查询、读取或获取所需数据；调用 BpDispControl::Get\_Video\_Luma、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d380](0x1d380.c) | `BpDispControl::GetBrightness` | 实现 GetBrightness：查询、读取或获取所需数据；调用 BpDispControl::GetBrightness、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d428](0x1d428.c) | `BpDispControl::GetContrast` | 实现 GetContrast：查询、读取或获取所需数据；调用 BpDispControl::GetContrast、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d4d0](0x1d4d0.c) | `BpDispControl::GetSaturation` | 实现 GetSaturation：查询、读取或获取所需数据；调用 BpDispControl::GetSaturation、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d578](0x1d578.c) | `BpDispControl::GetHue` | 实现 GetHue：查询、读取或获取所需数据；调用 BpDispControl::GetHue、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d620](0x1d620.c) | `BpDispControl::GetDispSpanMode` | 实现 GetDispSpanMode：查询、读取或获取所需数据；调用 BpDispControl::GetDispSpanMode、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d6cc](0x1d6cc.c) | `BpDispControl::GetVideoSrcToDisp` | 实现 GetVideoSrcToDisp：查询、读取或获取所需数据；调用 BpDispControl::GetVideoSrcToDisp、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d778](0x1d778.c) | `BpDispControl::GetDTGFormat` | 实现 GetDTGFormat：转换、编码或序列化数据；调用 BpDispControl::GetDTGFormat、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d82c](0x1d82c.c) | `BpDispControl::GetATGFormat` | 实现 GetATGFormat：转换、编码或序列化数据；调用 BpDispControl::GetATGFormat、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d8c8](0x1d8c8.c) | `BpDispControl::GetActivePlane` | 实现 GetActivePlane：查询、读取或获取所需数据；调用 BpDispControl::GetActivePlane、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d970](0x1d970.c) | `BpDispControl::GetDispEnableEx` | 实现 GetDispEnableEx：初始化、分配或创建对象并建立所需关联；调用 BpDispControl::GetDispEnableEx、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1da18](0x1da18.c) | `BpDispControl::GetSrcPlaneEnable` | 实现 GetSrcPlaneEnable：初始化、分配或创建对象并建立所需关联；调用 BpDispControl::GetSrcPlaneEnable、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1dab4](0x1dab4.c) | `BpDispControl::GetDispFrmRate` | 实现 GetDispFrmRate：查询、读取或获取所需数据；调用 BpDispControl::GetDispFrmRate、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1db60](0x1db60.c) | `BpDispControl::GetDmixPlane` | 实现 GetDmixPlane：查询、读取或获取所需数据；调用 BpDispControl::GetDmixPlane、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1dc14](0x1dc14.c) | `BpDispControl::GetDispWin` | 实现 GetDispWin：查询、读取或获取所需数据；调用 BpDispControl::GetDispWin、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1dcc8](0x1dcc8.c) | `BpDispControl::GetExtScanInfo` | 实现 GetExtScanInfo：解析输入并执行相应处理流程；调用 BpDispControl::GetExtScanInfo、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1dd44](0x1dd44.c) | `BpDispControl::GetSrcMemInfoEx` | 实现 GetSrcMemInfoEx：查询、读取或获取所需数据；调用 BpDispControl::GetSrcMemInfoEx、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1de18](0x1de18.c) | `BpDispControl::GetCodecSize` | 实现 GetCodecSize：检查条件或比较数据并返回判断结果；调用 BpDispControl::GetCodecSize、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ded8](0x1ded8.c) | `BpDispControl::GetSrcWin` | 实现 GetSrcWin：查询、读取或获取所需数据；调用 BpDispControl::GetSrcWin、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1df84](0x1df84.c) | `BpDispControl::GetDispAspect` | 实现 GetDispAspect：查询、读取或获取所需数据；调用 BpDispControl::GetDispAspect、android::Parcel::Parcel、\_\_android\_log\_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e094](0x1e094.c) | `BpDispControl::Get_ClosedCaptionEnable` | 实现 Get\_ClosedCaptionEnable：初始化、分配或创建对象并建立所需关联；调用 BpDispControl::Get\_ClosedCaptionEnable、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::read，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e104](0x1e104.c) | `BpDispControl::Get_DispOutputRatio` | 实现 Get\_DispOutputRatio：查询、读取或获取所需数据；调用 BpDispControl::Get\_DispOutputRatio、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e18c](0x1e18c.c) | `BpDispControl::Get_DisplayMode` | 实现 Get\_DisplayMode：查询、读取或获取所需数据；调用 BpDispControl::Get\_DisplayMode、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e208](0x1e208.c) | `BpDispControl::Get_DisplayModeBgc` | 实现 Get\_DisplayModeBgc：查询、读取或获取所需数据；调用 BpDispControl::Get\_DisplayModeBgc、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e2a0](0x1e2a0.c) | `dispctrl::BnDispControl::onTransact` | BnDispControl：处理 Transact 事件。 | 已注释 | — |
 | [0x1fc34](0x1fc34.c) | `dispctrl::BnDispControl::onTransact` | BnDispControl：处理 Transact 事件。 | 已注释 | — |
 | [0x1fc3c](0x1fc3c.c) | `android::BnInterface<dispctrl::IDispControl>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
@@ -265,7 +265,7 @@
 | [0x1fedc](0x1fedc.c) | `BpDispControl::BpDispControl` | 构造 BpDispControl 对象。 | 已注释 | — |
 | [0x1fefc](0x1fefc.c) | `android::BpInterface<dispctrl::IDispControl>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
 | [0x1ff50](0x1ff50.c) | `android::sp<android::IInterface>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x1ff6c](0x1ff6c.c) | `dispctrl::IDispControl::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x1ff6c](0x1ff6c.c) | `dispctrl::IDispControl::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 dispctrl::IDispControl::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x200a0](0x200a0.c) | `BpDispControl::~BpDispControl` | 析构 BpDispControl 对象。 | 已注释 | — |
 | [0x200a8](0x200a8.c) | `BpDispControl::~BpDispControl` | 析构 BpDispControl 对象。 | 已注释 | — |
 | [0x200ae](0x200ae.c) | `BpDispControl::~BpDispControl` | 析构 BpDispControl 对象。 | 已注释 | — |
@@ -273,89 +273,89 @@
 | [0x200d2](0x200d2.c) | `BpDispControl::~BpDispControl` | 析构 BpDispControl 对象。 | 已注释 | — |
 | [0x200d8](0x200d8.c) | `BpDispControl::~BpDispControl` | 析构 BpDispControl 对象。 | 已注释 | — |
 | [0x200e8](0x200e8.c) | `BpDispControl::~BpDispControl` | 析构 BpDispControl 对象。 | 已注释 | — |
-| [0x200f0](0x200f0.c) | `dispctrl::DispControl::SetDispWin` | 功能未能确认；可见对 MID\_DISP\_SetDispWin 的调用。 | 待确认 | — |
-| [0x20128](0x20128.c) | `dispctrl::DispControl::SetDispAspect` | 功能未能确认；可见对 MID\_DISP\_SetDispAspect 的调用。 | 待确认 | — |
-| [0x2013e](0x2013e.c) | `dispctrl::DispControl::SetSrcWin` | 功能未能确认；可见对 MID\_DISP\_SetSrcWin 的调用。 | 待确认 | — |
-| [0x20168](0x20168.c) | `dispctrl::DispControl::SetExtScanInfo` | 功能未能确认；可见对 MID\_DISP\_SetExtScanInfo 的调用。 | 待确认 | — |
-| [0x2017e](0x2017e.c) | `dispctrl::DispControl::SetSrcWin_and_SetDispWin` | 功能未能确认；可见对 MID\_DISP\_SetSrcWin\_and\_SetDispWin 的调用。 | 待确认 | — |
-| [0x201ca](0x201ca.c) | `dispctrl::DispControl::SetDmixPlane` | 功能未能确认；可见对 MID\_DISP\_SetDmixPlane 的调用。 | 待确认 | — |
-| [0x201f4](0x201f4.c) | `dispctrl::DispControl::EnableOsdScaling` | 功能未能确认；可见对 MID\_DISP\_EnableOsdScaling 的调用。 | 待确认 | — |
-| [0x2021e](0x2021e.c) | `dispctrl::DispControl::DisableOsdScaling` | 功能未能确认；可见对 MID\_DISP\_DisableOsdScaling 的调用。 | 待确认 | — |
-| [0x20230](0x20230.c) | `dispctrl::DispControl::UpdateScaling` | 功能未能确认；可见对 MID\_DISP\_UpdateScaling 的调用。 | 待确认 | — |
-| [0x20244](0x20244.c) | `dispctrl::DispControl::SetDispFrmRate` | 功能未能确认；可见对 MID\_DISP\_SetDispFrmRate 的调用。 | 待确认 | — |
-| [0x20258](0x20258.c) | `dispctrl::DispControl::SetHue` | 功能未能确认；可见对 MID\_DISP\_SetHue 的调用。 | 待确认 | — |
-| [0x2026c](0x2026c.c) | `dispctrl::DispControl::GetHue` | 功能未能确认；可见对 MID\_DISP\_GetHue 的调用。 | 待确认 | — |
-| [0x20280](0x20280.c) | `dispctrl::DispControl::SetSaturation` | 功能未能确认；可见对 MID\_DISP\_SetSaturation、SUB84 的调用。 | 待确认 | — |
-| [0x20292](0x20292.c) | `dispctrl::DispControl::GetSaturation` | 功能未能确认；可见对 MID\_DISP\_GetSaturation 的调用。 | 待确认 | — |
-| [0x202a6](0x202a6.c) | `dispctrl::DispControl::SetContrast` | 功能未能确认；可见对 MID\_DISP\_SetContrast 的调用。 | 待确认 | — |
-| [0x202ba](0x202ba.c) | `dispctrl::DispControl::GetContrast` | 功能未能确认；可见对 MID\_DISP\_GetContrast 的调用。 | 待确认 | — |
-| [0x202ce](0x202ce.c) | `dispctrl::DispControl::SetBrightness` | 功能未能确认；可见对 MID\_DISP\_SetBrightness 的调用。 | 待确认 | — |
-| [0x202e2](0x202e2.c) | `dispctrl::DispControl::GetBrightness` | 功能未能确认；可见对 MID\_DISP\_GetBrightness 的调用。 | 待确认 | — |
-| [0x202f6](0x202f6.c) | `dispctrl::DispControl::SetBgColor` | 功能未能确认；可见对 MID\_DISP\_SetBgColor 的调用。 | 待确认 | — |
-| [0x2030c](0x2030c.c) | `dispctrl::DispControl::SetSrcPlaneEnable` | 功能未能确认；可见对 MID\_DISP\_SetSrcPlaneEnable 的调用。 | 待确认 | — |
-| [0x2031e](0x2031e.c) | `dispctrl::DispControl::SetMaskSel` | 功能未能确认；可见对 MID\_DISP\_SetMaskSel 的调用。 | 待确认 | — |
-| [0x20332](0x20332.c) | `dispctrl::DispControl::SetForceDispMode` | 功能未能确认；可见对 MID\_DISP\_SetForceDispMode 的调用。 | 待确认 | — |
-| [0x20344](0x20344.c) | `dispctrl::DispControl::SetDispEnableEx` | 功能未能确认；可见对 MID\_DISP\_SetDispEnableEx 的调用。 | 待确认 | — |
-| [0x20358](0x20358.c) | `dispctrl::DispControl::SetDispDisableDirectly` | 功能未能确认；可见对 MID\_DISP\_SetDispDisableDirectly 的调用。 | 待确认 | — |
-| [0x2036a](0x2036a.c) | `dispctrl::DispControl::SetVideoSrcToDisp` | 功能未能确认；可见对 MID\_DISP\_SetVideoSrcToDisp 的调用。 | 待确认 | — |
-| [0x2037e](0x2037e.c) | `dispctrl::DispControl::SetVideoSrcToDispWithRatio` | 功能未能确认；可见对 MID\_DISP\_SetVideoSrcToDispWithRatio 的调用。 | 待确认 | — |
-| [0x20394](0x20394.c) | `dispctrl::DispControl::SetDispSpanMode` | 功能未能确认；可见对 MID\_DISP\_SetDispSpanMode 的调用。 | 待确认 | — |
-| [0x203a8](0x203a8.c) | `dispctrl::DispControl::Set_Video_Luma` | 功能未能确认；可见对 MID\_DISP\_Set\_Video\_Luma 的调用。 | 待确认 | — |
-| [0x203be](0x203be.c) | `dispctrl::DispControl::Set_Osd_Luma` | 功能未能确认；可见对 MID\_DISP\_Set\_Osd\_Luma 的调用。 | 待确认 | — |
-| [0x203d4](0x203d4.c) | `dispctrl::DispControl::Set_Video_FCA` | 功能未能确认；可见对 MID\_DISP\_Set\_Video\_FCA 的调用。 | 待确认 | — |
-| [0x20408](0x20408.c) | `dispctrl::DispControl::Black_Panel` | 功能未能确认；可见对 MID\_DISP\_Black\_Panel 的调用。 | 待确认 | — |
-| [0x2041a](0x2041a.c) | `dispctrl::DispControl::Set_Vpp_BlackScreen_AfterClose` | 功能未能确认；可见对 MID\_DISP\_Set\_VppBlackScreenAfterClose 的调用。 | 待确认 | — |
-| [0x2042c](0x2042c.c) | `dispctrl::DispControl::Set_HomeUIEnable` | 功能未能确认；可见对 MID\_DISP\_Set\_HomeUIEnable 的调用。 | 待确认 | — |
-| [0x2043e](0x2043e.c) | `dispctrl::DispControl::Set_DisplayModeBgc` | 功能未能确认；可见对 MID\_DISP\_Set\_DisplayModeBgc 的调用。 | 待确认 | — |
-| [0x20456](0x20456.c) | `dispctrl::DispControl::Set_DisplayMode` | 功能未能确认；可见对 MID\_DISP\_Set\_DisplayMode 的调用。 | 待确认 | — |
-| [0x2046a](0x2046a.c) | `dispctrl::DispControl::Get_DisplayModeBgc` | 功能未能确认；可见对 MID\_DISP\_Get\_DisplayModeBgc 的调用。 | 待确认 | — |
-| [0x20482](0x20482.c) | `dispctrl::DispControl::Get_DisplayMode` | 功能未能确认；可见对 MID\_DISP\_Get\_DisplayMode 的调用。 | 待确认 | — |
-| [0x20496](0x20496.c) | `dispctrl::DispControl::Set_DispOutputRatio` | 功能未能确认；可见对 MID\_DISP\_Set\_DispOutputRatio 的调用。 | 待确认 | — |
-| [0x204ac](0x204ac.c) | `dispctrl::DispControl::Get_DispOutputRatio` | 功能未能确认；可见对 MID\_DISP\_Get\_DispOutputRatio 的调用。 | 待确认 | — |
-| [0x204c2](0x204c2.c) | `dispctrl::DispControl::Set_ClosedCaptionEnable` | 功能未能确认；可见对 MID\_DISP\_Set\_ClosedCaptionEnable 的调用。 | 待确认 | — |
-| [0x204d4](0x204d4.c) | `dispctrl::DispControl::Get_ClosedCaptionEnable` | 功能未能确认；可见对 MID\_DISP\_Get\_ClosedCaptionEnable 的调用。 | 待确认 | — |
-| [0x204e6](0x204e6.c) | `dispctrl::DispControl::Scene_Select` | 功能未能确认；可见对 MID\_DISP\_Scene\_Select 的调用。 | 待确认 | — |
-| [0x204f8](0x204f8.c) | `dispctrl::DispControl::Gamma_Change` | 功能未能确认；可见对 MID\_DISP\_Gamma\_Change 的调用。 | 待确认 | — |
-| [0x2050a](0x2050a.c) | `dispctrl::DispControl::GetDispAspect` | 功能未能确认；可见对 MID\_DISP\_GetDispAspect 的调用。 | 待确认 | — |
-| [0x20520](0x20520.c) | `dispctrl::DispControl::GetSrcWin` | 功能未能确认；可见对 MID\_DISP\_GetSrcWin 的调用。 | 待确认 | — |
-| [0x20550](0x20550.c) | `dispctrl::DispControl::GetCodecSize` | 功能未能确认；可见对 MID\_DISP\_GetCodecSize 的调用。 | 待确认 | — |
-| [0x20566](0x20566.c) | `dispctrl::DispControl::GetSrcMemInfoEx` | 功能未能确认；可见对 MID\_DISP\_GetSrcMemInfoEx 的调用。 | 待确认 | — |
-| [0x2057e](0x2057e.c) | `dispctrl::DispControl::GetExtScanInfo` | 功能未能确认；可见对 MID\_DISP\_GetExtScanInfo 的调用。 | 待确认 | — |
-| [0x20592](0x20592.c) | `dispctrl::DispControl::GetDispWin` | 功能未能确认；可见对 MID\_DISP\_GetDispWin 的调用。 | 待确认 | — |
-| [0x205c4](0x205c4.c) | `dispctrl::DispControl::GetDmixPlane` | 功能未能确认；可见对 MID\_DISP\_GetDmixPlane 的调用。 | 待确认 | — |
-| [0x205f4](0x205f4.c) | `dispctrl::DispControl::GetDispFrmRate` | 功能未能确认；可见对 MID\_DISP\_GetDispFrmRate 的调用。 | 待确认 | — |
-| [0x20608](0x20608.c) | `dispctrl::DispControl::GetSrcPlaneEnable` | 功能未能确认；可见对 MID\_DISP\_GetSrcPlaneEnable 的调用。 | 待确认 | — |
-| [0x2061a](0x2061a.c) | `dispctrl::DispControl::GetDispEnableEx` | 功能未能确认；可见对 MID\_DISP\_GetDispEnableEx 的调用。 | 待确认 | — |
-| [0x2062e](0x2062e.c) | `dispctrl::DispControl::GetActivePlane` | 功能未能确认；可见对 MID\_DISP\_GetActivePlane 的调用。 | 待确认 | — |
-| [0x20656](0x20656.c) | `dispctrl::DispControl::GetATGFormat` | 功能未能确认；可见对 MID\_DISP\_GetATGFormat 的调用。 | 待确认 | — |
-| [0x20668](0x20668.c) | `dispctrl::DispControl::GetDTGFormat` | 功能未能确认；可见对 MID\_DISP\_GetDTGFormat 的调用。 | 待确认 | — |
-| [0x2067c](0x2067c.c) | `dispctrl::DispControl::GetVideoSrcToDisp` | 功能未能确认；可见对 MID\_DISP\_GetVideoSrcToDisp 的调用。 | 待确认 | — |
-| [0x20690](0x20690.c) | `dispctrl::DispControl::GetDispSpanMode` | 功能未能确认；可见对 MID\_DISP\_GetDispSpanMode 的调用。 | 待确认 | — |
-| [0x206a4](0x206a4.c) | `dispctrl::DispControl::Get_Video_Luma` | 功能未能确认；可见对 MID\_DISP\_Get\_Video\_Luma 的调用。 | 待确认 | — |
-| [0x206ba](0x206ba.c) | `dispctrl::DispControl::Get_Osd_Luma` | 功能未能确认；可见对 MID\_DISP\_Get\_Osd\_Luma 的调用。 | 待确认 | — |
-| [0x206d0](0x206d0.c) | `dispctrl::DispControl::Get_Video_FCA` | 功能未能确认；可见对 MID\_DISP\_Get\_Video\_FCA 的调用。 | 待确认 | — |
-| [0x20716](0x20716.c) | `dispctrl::DispControl::SetSupFrontPanelLayerON` | 功能未能确认；可见对 MID\_DISP\_SetSupFrontPanelLayerON 的调用。 | 待确认 | — |
-| [0x20726](0x20726.c) | `dispctrl::DispControl::SetSupFrontPanelLayerOFF` | 功能未能确认；可见对 MID\_DISP\_SetSupFrontPanelLayerOFF 的调用。 | 待确认 | — |
-| [0x20736](0x20736.c) | `dispctrl::DispControl::PQ_Disable` | 功能未能确认；可见对 MID\_DISP\_PQ\_Disable 的调用。 | 待确认 | — |
-| [0x20746](0x20746.c) | `dispctrl::DispControl::Set_CVBS_Channel_Switch` | 功能未能确认；可见对 MID\_DISP\_Set\_CVBS\_DAC\_Switch 的调用。 | 待确认 | — |
-| [0x20758](0x20758.c) | `dispctrl::DispControl::Set_System_NP_Format` | 功能未能确认；可见对 MID\_DISP\_Set\_System\_NP\_Format 的调用。 | 待确认 | — |
-| [0x2076a](0x2076a.c) | `dispctrl::DispControl::Set_OverscanMode` | 功能未能确认；可见对 MID\_DISP\_SetOverscanMode 的调用。 | 待确认 | — |
-| [0x2077c](0x2077c.c) | `dispctrl::DispControl::Panel_Tool_READ` | 功能未能确认；可见对 MID\_DISP\_Panel\_Tool\_READ 的调用。 | 待确认 | — |
-| [0x20792](0x20792.c) | `dispctrl::DispControl::Panel_Tool_WRITE` | 功能未能确认；可见对 MID\_DISP\_Panel\_Tool\_WRITE 的调用。 | 待确认 | — |
-| [0x207a8](0x207a8.c) | `dispctrl::DispControl::PQ_Tool_READ` | 功能未能确认；可见对 MID\_DISP\_PQ\_Tool\_READ 的调用。 | 待确认 | — |
-| [0x207bc](0x207bc.c) | `dispctrl::DispControl::PQ_Tool_WRITE` | 功能未能确认；可见对 MID\_DISP\_PQ\_Tool\_WRITE 的调用。 | 待确认 | — |
-| [0x207d0](0x207d0.c) | `dispctrl::DispControl::SDBG_CMD_READ` | 功能未能确认；可见对 MID\_DISP\_SDBG\_CMD\_READ 的调用。 | 待确认 | — |
-| [0x207e2](0x207e2.c) | `dispctrl::DispControl::SDBG_CMD_WRITE` | 功能未能确认；可见对 MID\_DISP\_SDBG\_CMD\_WRITE 的调用。 | 待确认 | — |
-| [0x207f4](0x207f4.c) | `dispctrl::DispControl::Set_TVD_Contrast` | 功能未能确认；可见对 MID\_TVD\_SetContrast 的调用。 | 待确认 | — |
-| [0x20806](0x20806.c) | `dispctrl::DispControl::Set_TVD_Brightness` | 功能未能确认；可见对 MID\_TVD\_SetBrightness 的调用。 | 待确认 | — |
-| [0x20818](0x20818.c) | `dispctrl::DispControl::Set_TVD_Saturation` | 功能未能确认；可见对 MID\_TVD\_SetSaturation 的调用。 | 待确认 | — |
-| [0x2082a](0x2082a.c) | `dispctrl::DispControl::Set_TVD_Hue` | 功能未能确认；可见对 MID\_TVD\_SetHue 的调用。 | 待确认 | — |
-| [0x2083c](0x2083c.c) | `dispctrl::DispControl::SetSharpness` | 功能未能确认；可见对 MID\_DISP\_SetSharpness 的调用。 | 待确认 | — |
-| [0x2084e](0x2084e.c) | `dispctrl::DispControl::Set_Osd_Crop` | 功能未能确认；可见对 MID\_DISP\_Set\_Osd\_Crop 的调用。 | 待确认 | — |
-| [0x20876](0x20876.c) | `dispctrl::DispControl::Get_Osd_Crop` | 功能未能确认；可见对 MID\_DISP\_Get\_Osd\_Crop 的调用。 | 待确认 | — |
-| [0x2089e](0x2089e.c) | `dispctrl::DispControl::SetSpreadSpectrum` | 功能未能确认；可见对 MID\_DISP\_SetSpreadSpectrum 的调用。 | 待确认 | — |
-| [0x208b4](0x208b4.c) | `dispctrl::DispControl::SetColortemp` | 功能未能确认；可见对 MID\_DISP\_SetColortemp 的调用。 | 待确认 | — |
-| [0x208dc](0x208dc.c) | `dispctrl::DispControl::SetOSDWindowScaling` | 功能未能确认；可见对 MID\_DISP\_Set\_OSD\_Window\_Scaling 的调用。 | 待确认 | — |
+| [0x200f0](0x200f0.c) | `dispctrl::DispControl::SetDispWin` | 实现 SetDispWin：设置、写入或发送数据；调用 dispctrl::DispControl::SetDispWin、MID\_DISP\_SetDispWin，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20128](0x20128.c) | `dispctrl::DispControl::SetDispAspect` | 实现 SetDispAspect：设置、写入或发送数据；调用 dispctrl::DispControl::SetDispAspect、MID\_DISP\_SetDispAspect，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2013e](0x2013e.c) | `dispctrl::DispControl::SetSrcWin` | 实现 SetSrcWin：设置、写入或发送数据；调用 dispctrl::DispControl::SetSrcWin、MID\_DISP\_SetSrcWin，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20168](0x20168.c) | `dispctrl::DispControl::SetExtScanInfo` | 实现 SetExtScanInfo：解析输入并执行相应处理流程；调用 dispctrl::DispControl::SetExtScanInfo、MID\_DISP\_SetExtScanInfo，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2017e](0x2017e.c) | `dispctrl::DispControl::SetSrcWin_and_SetDispWin` | 实现 SetSrcWin\_and\_SetDispWin：设置、写入或发送数据；调用 dispctrl::DispControl::SetSrcWin\_and\_SetDispWin、MID\_DISP\_SetSrcWin\_and\_SetDispWin，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x201ca](0x201ca.c) | `dispctrl::DispControl::SetDmixPlane` | 实现 SetDmixPlane：设置、写入或发送数据；调用 dispctrl::DispControl::SetDmixPlane、MID\_DISP\_SetDmixPlane，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x201f4](0x201f4.c) | `dispctrl::DispControl::EnableOsdScaling` | 实现 EnableOsdScaling：初始化、分配或创建对象并建立所需关联；调用 dispctrl::DispControl::EnableOsdScaling、MID\_DISP\_EnableOsdScaling，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2021e](0x2021e.c) | `dispctrl::DispControl::DisableOsdScaling` | 实现 DisableOsdScaling：清理、释放相关资源或注销对象；调用 dispctrl::DispControl::DisableOsdScaling、MID\_DISP\_DisableOsdScaling，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20230](0x20230.c) | `dispctrl::DispControl::UpdateScaling` | 实现 UpdateScaling：设置、写入或发送数据；调用 dispctrl::DispControl::UpdateScaling、MID\_DISP\_UpdateScaling，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20244](0x20244.c) | `dispctrl::DispControl::SetDispFrmRate` | 实现 SetDispFrmRate：设置、写入或发送数据；调用 dispctrl::DispControl::SetDispFrmRate、MID\_DISP\_SetDispFrmRate，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20258](0x20258.c) | `dispctrl::DispControl::SetHue` | 实现 SetHue：设置、写入或发送数据；调用 dispctrl::DispControl::SetHue、MID\_DISP\_SetHue，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2026c](0x2026c.c) | `dispctrl::DispControl::GetHue` | 实现 GetHue：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetHue、MID\_DISP\_GetHue，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20280](0x20280.c) | `dispctrl::DispControl::SetSaturation` | 实现 SetSaturation：设置、写入或发送数据；调用 dispctrl::DispControl::SetSaturation、MID\_DISP\_SetSaturation，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20292](0x20292.c) | `dispctrl::DispControl::GetSaturation` | 实现 GetSaturation：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetSaturation、MID\_DISP\_GetSaturation，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x202a6](0x202a6.c) | `dispctrl::DispControl::SetContrast` | 实现 SetContrast：设置、写入或发送数据；调用 dispctrl::DispControl::SetContrast、MID\_DISP\_SetContrast，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x202ba](0x202ba.c) | `dispctrl::DispControl::GetContrast` | 实现 GetContrast：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetContrast、MID\_DISP\_GetContrast，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x202ce](0x202ce.c) | `dispctrl::DispControl::SetBrightness` | 实现 SetBrightness：设置、写入或发送数据；调用 dispctrl::DispControl::SetBrightness、MID\_DISP\_SetBrightness，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x202e2](0x202e2.c) | `dispctrl::DispControl::GetBrightness` | 实现 GetBrightness：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetBrightness、MID\_DISP\_GetBrightness，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x202f6](0x202f6.c) | `dispctrl::DispControl::SetBgColor` | 实现 SetBgColor：设置、写入或发送数据；调用 dispctrl::DispControl::SetBgColor、MID\_DISP\_SetBgColor，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2030c](0x2030c.c) | `dispctrl::DispControl::SetSrcPlaneEnable` | 实现 SetSrcPlaneEnable：初始化、分配或创建对象并建立所需关联；调用 dispctrl::DispControl::SetSrcPlaneEnable、MID\_DISP\_SetSrcPlaneEnable，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2031e](0x2031e.c) | `dispctrl::DispControl::SetMaskSel` | 实现 SetMaskSel：设置、写入或发送数据；调用 dispctrl::DispControl::SetMaskSel、MID\_DISP\_SetMaskSel，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20332](0x20332.c) | `dispctrl::DispControl::SetForceDispMode` | 实现 SetForceDispMode：设置、写入或发送数据；调用 dispctrl::DispControl::SetForceDispMode、MID\_DISP\_SetForceDispMode，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20344](0x20344.c) | `dispctrl::DispControl::SetDispEnableEx` | 实现 SetDispEnableEx：初始化、分配或创建对象并建立所需关联；调用 dispctrl::DispControl::SetDispEnableEx、MID\_DISP\_SetDispEnableEx，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20358](0x20358.c) | `dispctrl::DispControl::SetDispDisableDirectly` | 实现 SetDispDisableDirectly：清理、释放相关资源或注销对象；调用 dispctrl::DispControl::SetDispDisableDirectly、MID\_DISP\_SetDispDisableDirectly，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2036a](0x2036a.c) | `dispctrl::DispControl::SetVideoSrcToDisp` | 实现 SetVideoSrcToDisp：设置、写入或发送数据；调用 dispctrl::DispControl::SetVideoSrcToDisp、MID\_DISP\_SetVideoSrcToDisp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2037e](0x2037e.c) | `dispctrl::DispControl::SetVideoSrcToDispWithRatio` | 实现 SetVideoSrcToDispWithRatio：设置、写入或发送数据；调用 dispctrl::DispControl::SetVideoSrcToDispWithRatio、MID\_DISP\_SetVideoSrcToDispWithRatio，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20394](0x20394.c) | `dispctrl::DispControl::SetDispSpanMode` | 实现 SetDispSpanMode：设置、写入或发送数据；调用 dispctrl::DispControl::SetDispSpanMode、MID\_DISP\_SetDispSpanMode，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x203a8](0x203a8.c) | `dispctrl::DispControl::Set_Video_Luma` | 实现 Set\_Video\_Luma：设置、写入或发送数据；调用 dispctrl::DispControl::Set\_Video\_Luma、MID\_DISP\_Set\_Video\_Luma，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x203be](0x203be.c) | `dispctrl::DispControl::Set_Osd_Luma` | 实现 Set\_Osd\_Luma：设置、写入或发送数据；调用 dispctrl::DispControl::Set\_Osd\_Luma、MID\_DISP\_Set\_Osd\_Luma，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x203d4](0x203d4.c) | `dispctrl::DispControl::Set_Video_FCA` | 实现 Set\_Video\_FCA：设置、写入或发送数据；调用 dispctrl::DispControl::Set\_Video\_FCA、MID\_DISP\_Set\_Video\_FCA，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20408](0x20408.c) | `dispctrl::DispControl::Black_Panel` | 实现 Black\_Panel：处理相关业务逻辑；调用 dispctrl::DispControl::Black\_Panel、MID\_DISP\_Black\_Panel，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2041a](0x2041a.c) | `dispctrl::DispControl::Set_Vpp_BlackScreen_AfterClose` | 实现 Set\_Vpp\_BlackScreen\_AfterClose：清理、释放相关资源或注销对象；调用 dispctrl::DispControl::Set\_Vpp\_BlackScreen\_AfterClose、MID\_DISP\_Set\_VppBlackScreenAfterClose，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2042c](0x2042c.c) | `dispctrl::DispControl::Set_HomeUIEnable` | 实现 Set\_HomeUIEnable：初始化、分配或创建对象并建立所需关联；调用 dispctrl::DispControl::Set\_HomeUIEnable、MID\_DISP\_Set\_HomeUIEnable，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2043e](0x2043e.c) | `dispctrl::DispControl::Set_DisplayModeBgc` | 实现 Set\_DisplayModeBgc：设置、写入或发送数据；调用 dispctrl::DispControl::Set\_DisplayModeBgc、MID\_DISP\_Set\_DisplayModeBgc，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20456](0x20456.c) | `dispctrl::DispControl::Set_DisplayMode` | 实现 Set\_DisplayMode：设置、写入或发送数据；调用 dispctrl::DispControl::Set\_DisplayMode、MID\_DISP\_Set\_DisplayMode，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2046a](0x2046a.c) | `dispctrl::DispControl::Get_DisplayModeBgc` | 实现 Get\_DisplayModeBgc：查询、读取或获取所需数据；调用 dispctrl::DispControl::Get\_DisplayModeBgc、MID\_DISP\_Get\_DisplayModeBgc，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20482](0x20482.c) | `dispctrl::DispControl::Get_DisplayMode` | 实现 Get\_DisplayMode：查询、读取或获取所需数据；调用 dispctrl::DispControl::Get\_DisplayMode、MID\_DISP\_Get\_DisplayMode，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20496](0x20496.c) | `dispctrl::DispControl::Set_DispOutputRatio` | 实现 Set\_DispOutputRatio：设置、写入或发送数据；调用 dispctrl::DispControl::Set\_DispOutputRatio、MID\_DISP\_Set\_DispOutputRatio，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x204ac](0x204ac.c) | `dispctrl::DispControl::Get_DispOutputRatio` | 实现 Get\_DispOutputRatio：查询、读取或获取所需数据；调用 dispctrl::DispControl::Get\_DispOutputRatio、MID\_DISP\_Get\_DispOutputRatio，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x204c2](0x204c2.c) | `dispctrl::DispControl::Set_ClosedCaptionEnable` | 实现 Set\_ClosedCaptionEnable：初始化、分配或创建对象并建立所需关联；调用 dispctrl::DispControl::Set\_ClosedCaptionEnable、MID\_DISP\_Set\_ClosedCaptionEnable，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x204d4](0x204d4.c) | `dispctrl::DispControl::Get_ClosedCaptionEnable` | 实现 Get\_ClosedCaptionEnable：初始化、分配或创建对象并建立所需关联；调用 dispctrl::DispControl::Get\_ClosedCaptionEnable、MID\_DISP\_Get\_ClosedCaptionEnable，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x204e6](0x204e6.c) | `dispctrl::DispControl::Scene_Select` | 实现 Scene\_Select：查询、读取或获取所需数据；调用 dispctrl::DispControl::Scene\_Select、MID\_DISP\_Scene\_Select，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x204f8](0x204f8.c) | `dispctrl::DispControl::Gamma_Change` | 实现 Gamma\_Change：处理相关业务逻辑；调用 dispctrl::DispControl::Gamma\_Change、MID\_DISP\_Gamma\_Change，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2050a](0x2050a.c) | `dispctrl::DispControl::GetDispAspect` | 实现 GetDispAspect：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetDispAspect、MID\_DISP\_GetDispAspect，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20520](0x20520.c) | `dispctrl::DispControl::GetSrcWin` | 实现 GetSrcWin：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetSrcWin、MID\_DISP\_GetSrcWin，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20550](0x20550.c) | `dispctrl::DispControl::GetCodecSize` | 实现 GetCodecSize：检查条件或比较数据并返回判断结果；调用 dispctrl::DispControl::GetCodecSize、MID\_DISP\_GetCodecSize，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20566](0x20566.c) | `dispctrl::DispControl::GetSrcMemInfoEx` | 实现 GetSrcMemInfoEx：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetSrcMemInfoEx、MID\_DISP\_GetSrcMemInfoEx，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2057e](0x2057e.c) | `dispctrl::DispControl::GetExtScanInfo` | 实现 GetExtScanInfo：解析输入并执行相应处理流程；调用 dispctrl::DispControl::GetExtScanInfo、MID\_DISP\_GetExtScanInfo，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20592](0x20592.c) | `dispctrl::DispControl::GetDispWin` | 实现 GetDispWin：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetDispWin、MID\_DISP\_GetDispWin，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x205c4](0x205c4.c) | `dispctrl::DispControl::GetDmixPlane` | 实现 GetDmixPlane：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetDmixPlane、MID\_DISP\_GetDmixPlane，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x205f4](0x205f4.c) | `dispctrl::DispControl::GetDispFrmRate` | 实现 GetDispFrmRate：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetDispFrmRate、MID\_DISP\_GetDispFrmRate，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20608](0x20608.c) | `dispctrl::DispControl::GetSrcPlaneEnable` | 实现 GetSrcPlaneEnable：初始化、分配或创建对象并建立所需关联；调用 dispctrl::DispControl::GetSrcPlaneEnable、MID\_DISP\_GetSrcPlaneEnable，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2061a](0x2061a.c) | `dispctrl::DispControl::GetDispEnableEx` | 实现 GetDispEnableEx：初始化、分配或创建对象并建立所需关联；调用 dispctrl::DispControl::GetDispEnableEx、MID\_DISP\_GetDispEnableEx，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2062e](0x2062e.c) | `dispctrl::DispControl::GetActivePlane` | 实现 GetActivePlane：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetActivePlane、MID\_DISP\_GetActivePlane，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20656](0x20656.c) | `dispctrl::DispControl::GetATGFormat` | 实现 GetATGFormat：转换、编码或序列化数据；调用 dispctrl::DispControl::GetATGFormat、MID\_DISP\_GetATGFormat，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20668](0x20668.c) | `dispctrl::DispControl::GetDTGFormat` | 实现 GetDTGFormat：转换、编码或序列化数据；调用 dispctrl::DispControl::GetDTGFormat、MID\_DISP\_GetDTGFormat，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2067c](0x2067c.c) | `dispctrl::DispControl::GetVideoSrcToDisp` | 实现 GetVideoSrcToDisp：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetVideoSrcToDisp、MID\_DISP\_GetVideoSrcToDisp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20690](0x20690.c) | `dispctrl::DispControl::GetDispSpanMode` | 实现 GetDispSpanMode：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetDispSpanMode、MID\_DISP\_GetDispSpanMode，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x206a4](0x206a4.c) | `dispctrl::DispControl::Get_Video_Luma` | 实现 Get\_Video\_Luma：查询、读取或获取所需数据；调用 dispctrl::DispControl::Get\_Video\_Luma、MID\_DISP\_Get\_Video\_Luma，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x206ba](0x206ba.c) | `dispctrl::DispControl::Get_Osd_Luma` | 实现 Get\_Osd\_Luma：查询、读取或获取所需数据；调用 dispctrl::DispControl::Get\_Osd\_Luma、MID\_DISP\_Get\_Osd\_Luma，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x206d0](0x206d0.c) | `dispctrl::DispControl::Get_Video_FCA` | 实现 Get\_Video\_FCA：查询、读取或获取所需数据；调用 dispctrl::DispControl::Get\_Video\_FCA、MID\_DISP\_Get\_Video\_FCA，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20716](0x20716.c) | `dispctrl::DispControl::SetSupFrontPanelLayerON` | 实现 SetSupFrontPanelLayerON：设置、写入或发送数据；调用 dispctrl::DispControl::SetSupFrontPanelLayerON、MID\_DISP\_SetSupFrontPanelLayerON，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20726](0x20726.c) | `dispctrl::DispControl::SetSupFrontPanelLayerOFF` | 实现 SetSupFrontPanelLayerOFF：设置、写入或发送数据；调用 dispctrl::DispControl::SetSupFrontPanelLayerOFF、MID\_DISP\_SetSupFrontPanelLayerOFF，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20736](0x20736.c) | `dispctrl::DispControl::PQ_Disable` | 实现 PQ\_Disable：清理、释放相关资源或注销对象；调用 dispctrl::DispControl::PQ\_Disable、MID\_DISP\_PQ\_Disable，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20746](0x20746.c) | `dispctrl::DispControl::Set_CVBS_Channel_Switch` | 实现 Set\_CVBS\_Channel\_Switch：设置、写入或发送数据；调用 dispctrl::DispControl::Set\_CVBS\_Channel\_Switch、MID\_DISP\_Set\_CVBS\_DAC\_Switch，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20758](0x20758.c) | `dispctrl::DispControl::Set_System_NP_Format` | 实现 Set\_System\_NP\_Format：转换、编码或序列化数据；调用 dispctrl::DispControl::Set\_System\_NP\_Format、MID\_DISP\_Set\_System\_NP\_Format，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2076a](0x2076a.c) | `dispctrl::DispControl::Set_OverscanMode` | 实现 Set\_OverscanMode：设置、写入或发送数据；调用 dispctrl::DispControl::Set\_OverscanMode、MID\_DISP\_SetOverscanMode，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2077c](0x2077c.c) | `dispctrl::DispControl::Panel_Tool_READ` | 实现 Panel\_Tool\_READ：查询、读取或获取所需数据；调用 dispctrl::DispControl::Panel\_Tool\_READ、MID\_DISP\_Panel\_Tool\_READ，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20792](0x20792.c) | `dispctrl::DispControl::Panel_Tool_WRITE` | 实现 Panel\_Tool\_WRITE：设置、写入或发送数据；调用 dispctrl::DispControl::Panel\_Tool\_WRITE、MID\_DISP\_Panel\_Tool\_WRITE，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x207a8](0x207a8.c) | `dispctrl::DispControl::PQ_Tool_READ` | 实现 PQ\_Tool\_READ：查询、读取或获取所需数据；调用 dispctrl::DispControl::PQ\_Tool\_READ、MID\_DISP\_PQ\_Tool\_READ，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x207bc](0x207bc.c) | `dispctrl::DispControl::PQ_Tool_WRITE` | 实现 PQ\_Tool\_WRITE：设置、写入或发送数据；调用 dispctrl::DispControl::PQ\_Tool\_WRITE、MID\_DISP\_PQ\_Tool\_WRITE，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x207d0](0x207d0.c) | `dispctrl::DispControl::SDBG_CMD_READ` | 实现 SDBG\_CMD\_READ：查询、读取或获取所需数据；调用 dispctrl::DispControl::SDBG\_CMD\_READ、MID\_DISP\_SDBG\_CMD\_READ，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x207e2](0x207e2.c) | `dispctrl::DispControl::SDBG_CMD_WRITE` | 实现 SDBG\_CMD\_WRITE：设置、写入或发送数据；调用 dispctrl::DispControl::SDBG\_CMD\_WRITE、MID\_DISP\_SDBG\_CMD\_WRITE，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x207f4](0x207f4.c) | `dispctrl::DispControl::Set_TVD_Contrast` | 实现 Set\_TVD\_Contrast：设置、写入或发送数据；调用 dispctrl::DispControl::Set\_TVD\_Contrast、MID\_TVD\_SetContrast，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20806](0x20806.c) | `dispctrl::DispControl::Set_TVD_Brightness` | 实现 Set\_TVD\_Brightness：设置、写入或发送数据；调用 dispctrl::DispControl::Set\_TVD\_Brightness、MID\_TVD\_SetBrightness，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20818](0x20818.c) | `dispctrl::DispControl::Set_TVD_Saturation` | 实现 Set\_TVD\_Saturation：设置、写入或发送数据；调用 dispctrl::DispControl::Set\_TVD\_Saturation、MID\_TVD\_SetSaturation，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2082a](0x2082a.c) | `dispctrl::DispControl::Set_TVD_Hue` | 实现 Set\_TVD\_Hue：设置、写入或发送数据；调用 dispctrl::DispControl::Set\_TVD\_Hue、MID\_TVD\_SetHue，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2083c](0x2083c.c) | `dispctrl::DispControl::SetSharpness` | 实现 SetSharpness：设置、写入或发送数据；调用 dispctrl::DispControl::SetSharpness、MID\_DISP\_SetSharpness，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2084e](0x2084e.c) | `dispctrl::DispControl::Set_Osd_Crop` | 实现 Set\_Osd\_Crop：设置、写入或发送数据；调用 dispctrl::DispControl::Set\_Osd\_Crop、MID\_DISP\_Set\_Osd\_Crop，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20876](0x20876.c) | `dispctrl::DispControl::Get_Osd_Crop` | 实现 Get\_Osd\_Crop：查询、读取或获取所需数据；调用 dispctrl::DispControl::Get\_Osd\_Crop、MID\_DISP\_Get\_Osd\_Crop，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2089e](0x2089e.c) | `dispctrl::DispControl::SetSpreadSpectrum` | 实现 SetSpreadSpectrum：设置、写入或发送数据；调用 dispctrl::DispControl::SetSpreadSpectrum、MID\_DISP\_SetSpreadSpectrum，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x208b4](0x208b4.c) | `dispctrl::DispControl::SetColortemp` | 实现 SetColortemp：设置、写入或发送数据；调用 dispctrl::DispControl::SetColortemp、MID\_DISP\_SetColortemp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x208dc](0x208dc.c) | `dispctrl::DispControl::SetOSDWindowScaling` | 实现 SetOSDWindowScaling：设置、写入或发送数据；调用 dispctrl::DispControl::SetOSDWindowScaling、MID\_DISP\_Set\_OSD\_Window\_Scaling，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x208fc](0x208fc.c) | `android::sp<dispctrl::DispControl>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x20916](0x20916.c) | `android::BnInterface<dispctrl::IDispControl>::BnInterface` | 构造 BnInterface 对象。 | 已注释 | — |
 | [0x20950](0x20950.c) | `android::BnInterface<dispctrl::IDispControl>::BnInterface` | 构造 BnInterface 对象。 | 已注释 | — |

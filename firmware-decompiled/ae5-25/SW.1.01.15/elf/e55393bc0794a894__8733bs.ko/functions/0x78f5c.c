@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_free_recvframe、rtw_os_recv_indicate_pkt 的调用。
+// 功能：实现 rtw_recv_indicatepkt：查询、读取或获取所需数据；调用 rtw_free_recvframe、rtw_os_recv_indicate_pkt，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_recv_indicatepkt
 // 地址：0x78f5c
 // 组件：8733bs.ko

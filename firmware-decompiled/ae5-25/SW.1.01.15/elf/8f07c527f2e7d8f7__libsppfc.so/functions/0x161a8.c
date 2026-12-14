@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 Runtime_Cfg_Read_String：查询、读取或获取所需数据；调用 spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_String、__android_log_print，使用字符串 "[%s:%d] value is NULL! "，根据条件分支处理，读写参数对象字段。
 // 名称：Runtime_Cfg_Read_String
 // 地址：0x161a8
 // 组件：libsppfc.so

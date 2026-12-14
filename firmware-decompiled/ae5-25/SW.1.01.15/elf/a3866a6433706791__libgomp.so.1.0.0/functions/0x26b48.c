@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、coprocessor_movefromRt 的调用。
+// 功能：实现 omp_display_affinity_：处理相关业务逻辑；调用 pthread_self、coprocessor_movefromRt、FUN_0002e7c8、FUN_0002e564、FUN_00019d80，操作全局量 DAT_00042234、LAB_00026c56，根据条件分支处理，读写参数对象字段。
 // 名称：omp_display_affinity_
 // 地址：0x26b48
 // 组件：libgomp.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kern_mount_data 的调用。
+// 功能：pid_ns_prepare_proc：为 pid namespace 准备 proc 挂载；kern_mount_data 以内核方式挂载 procfs 并传入 pid_ns，成功则把 vfsmount 保存到 pidns+0x2c。
 // 名称：pid_ns_prepare_proc
 // 地址：0xc04c3fa8
 // 组件：Linux

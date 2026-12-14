@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：读取 Gadget 当前 USB 帧号：调用 gadget->ops 的 get_frame_number（偏移 0 回调）并返回。
 // 名称：usb_gadget_frame_number
 // 地址：0xc05d26f8
 // 组件：Linux

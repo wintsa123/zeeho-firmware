@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 cfg80211_rtw_set_default_mgmt_key：设置、写入或发送数据；调用 printk、s，使用字符串 "%s%sRTW: %s(%s) key_index=%d "，根据条件分支处理。
 // 名称：cfg80211_rtw_set_default_mgmt_key
 // 地址：0x7ad58
 // 组件：8821cs.ko

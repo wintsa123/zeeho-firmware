@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextBlock::isValid 的调用。
+// 功能：实现 textLength：检查条件或比较数据并返回判断结果；调用 QTextLine::textLength、QTextBlock::isValid、FUN_41b22946，根据条件分支处理，返回处理结果。
 // 名称：textLength
 // 地址：0x41b1f23a
 // 组件：libQt5Gui.so.5.3.2

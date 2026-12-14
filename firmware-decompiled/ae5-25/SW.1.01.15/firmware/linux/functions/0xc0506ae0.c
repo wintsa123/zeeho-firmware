@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_drop_spawn、kfree 的调用。
+// 功能：释放 geniv AEAD 实例：丢弃内嵌的 spawn 并 kfree 实例结构。
 // 名称：aead_geniv_free
 // 地址：0xc0506ae0
 // 组件：Linux

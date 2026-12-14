@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 4。
+// 功能：BaseWidget::speedTurnWheel：按车速分段换算转向相关显示值：<4 返回0，<351 时加 10% 向上取整，<1401 加 40，<2931 加 60，否则取上限 2990。
 // 名称：speedTurnWheel
 // 地址：0x17c88c
 // 组件：libdashclustoractivity.so

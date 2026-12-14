@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 createNode、copy 的调用。
+// 功能：QMapNode<QString,QList<BtPhoneHistoryRecord>>::copy：经 QMapData::createNode 复制键 QString 与值 QList（构造时递增共享引用），保留红黑位并递归复制左右子树、回填父指针。
 // 名称：copy
 // 地址：0x122d8a
 // 组件：libdashclustoractivity.so

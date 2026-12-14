@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined4 *)(param_1 + 4) 分派处理分支。
+// 功能：实现 xmlLastElementChild：处理相关业务逻辑；按多分支选择处理路径，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：xmlLastElementChild
 // 地址：0x49bdc
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_console_locked、warn_slowpath_null 的调用。
+// 功能：调整虚拟控制台尺寸：检查 console 锁，重新分配屏幕缓冲，更新行列与属性，清选区、重绘并通知 tty resize 和 VT_EVENT_RESIZE。
 // 名称：vc_do_resize
 // 地址：0xc0560820
 // 组件：Linux

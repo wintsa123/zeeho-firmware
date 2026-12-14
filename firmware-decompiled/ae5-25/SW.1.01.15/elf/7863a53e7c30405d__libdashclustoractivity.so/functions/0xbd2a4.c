@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug 的调用。
+// 功能：MCUCOMModule::GetInstance：返回模块单例 m_Instance；实例未创建时以 QMessageLogger::debug 输出 "[mcucom] GetInstance: MCUCOMmodule not running, please try later!" 仍返回当前值。
 // 名称：GetInstance
 // 地址：0xbd2a4
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 streambuf::xsgetn、memcpy 的调用。
+// 功能：实现 xsgetn：处理相关业务逻辑；调用 std::filebuf::xsgetn、streambuf::xsgetn、memcpy、__errno_location、__throw_ios_failure，使用字符串 "basic_filebuf::xsgetn error reading the file"，并访问全局量 LAB_41ce47c0，根据条件分支处理。
 // 名称：xsgetn
 // 地址：0x41ce4780
 // 组件：libstdc++.so.6.0.28

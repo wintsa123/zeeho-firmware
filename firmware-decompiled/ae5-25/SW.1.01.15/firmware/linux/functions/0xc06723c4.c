@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、csum_partial 的调用。
+// 功能：设置 UDP 校验和：参数非零时直接清零校验和字段；否则按 skb 的 csum 状态选择硬件部分和、csum_partial 软件补算或标记 CHECKSUM_PARTIAL，最终写入零/0xffff 修正后的校验和。
 // 名称：udp_set_csum
 // 地址：0xc06723c4
 // 组件：Linux

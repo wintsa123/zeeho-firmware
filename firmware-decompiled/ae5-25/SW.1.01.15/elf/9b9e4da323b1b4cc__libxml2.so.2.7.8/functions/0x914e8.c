@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaSAXUnplug、xmlSchemaFreeValidCtxt 的调用。
+// 功能：实现 xmlTextReaderSchemaValidateCtxt：检查条件或比较数据并返回判断结果；调用 block、xmlSchemaSAXUnplug、xmlSchemaFreeValidCtxt、xmlSchemaFree、xmlSchemaSAXPlug，操作全局量 LAB_0008f09e_1、LAB_0008f00c_1，根据条件分支处理，读写参数对象字段。
 // 名称：xmlTextReaderSchemaValidateCtxt
 // 地址：0x914e8
 // 组件：libxml2.so.2.7.8

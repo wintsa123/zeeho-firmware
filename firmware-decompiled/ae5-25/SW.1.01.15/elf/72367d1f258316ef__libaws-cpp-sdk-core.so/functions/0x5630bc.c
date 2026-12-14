@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：注销一组错误码描述符：断言列表与数量合法并校验槽位索引，核对全局槽表当前指向后清除对应槽项。
 // 名称：aws_unregister_error_info
 // 地址：0x5630bc
 // 组件：libaws-cpp-sdk-core.so

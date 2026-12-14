@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pid_nr_ns、seq_printf 的调用。
+// 功能：向 /proc/locks 输出单个文件锁的状态行：由 fl_nspid(+0x30)（或 fl_pid +0x28）取 pid 并过滤不在当前 pid 命名空间的锁；由 fl_file(+0x3c) 取 inode 号；先打印“编号:pid”，再按 fl_flags(+0x20) 位输出 ACCESS/POSIX/OFDLCK/FLOCK 等类型与 ADVISORY/*NOINODE* 等属性、按 fl_type(+0x24)（0=F_RDLCK,1=F_WRLCK,2=F_UNLCK）输出 READ/WRITE/RW/NONE/UNLCK 与阻塞/租约状态，最后输出区间 fl_start(+0x40)–fl_end(+0x48)（到 0x7fffffffffffffff 显示 EOF）
 // 名称：lock_get_status
 // 地址：0xc04bea34
 // 组件：Linux

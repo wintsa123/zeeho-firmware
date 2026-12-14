@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncasecmp 的调用。
+// 功能：校验服务器名是否匹配证书 DNS 名称，支持单级通配符前缀
 // 名称：FUN_0049cada
 // 地址：0x49cada
 // 组件：libaws-cpp-sdk-core.so

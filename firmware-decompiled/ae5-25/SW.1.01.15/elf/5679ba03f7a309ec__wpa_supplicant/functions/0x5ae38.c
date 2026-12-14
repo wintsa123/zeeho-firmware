@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_5 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0005a5d0、FUN_0005a5de、FUN_0005a61c、FUN_000204c8，使用字符串 "P2P: * Notice of Absence"，根据条件分支处理。
 // 名称：FUN_0005ae38
 // 地址：0x5ae38
 // 组件：wpa_supplicant

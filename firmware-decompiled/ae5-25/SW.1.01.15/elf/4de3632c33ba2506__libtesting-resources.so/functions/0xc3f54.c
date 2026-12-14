@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_getspecific、pthread_setspecific 的调用。
+// 功能：获取线程局部 vector<TraceInfo> 的值：pthread_getspecific 未命中时通过 ValueHolderFactory 创建并 pthread_setspecific 绑定。
 // 名称：GetOrCreateValue
 // 地址：0xc3f54
 // 组件：libtesting-resources.so

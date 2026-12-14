@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__aeabi_uidiv 的调用。
+// 功能：实现 mmc_io_rw_extended：处理相关业务逻辑；调用 memset、warn_slowpath_null、__aeabi_uidiv、sg_alloc_table、sg_next，使用字符串 "drivers/mmc/core/sdio_ops.c"，并访问全局量 LAB_0001837e，根据条件分支处理。
 // 名称：mmc_io_rw_extended
 // 地址：0x18200
 // 组件：mmc_core.ko

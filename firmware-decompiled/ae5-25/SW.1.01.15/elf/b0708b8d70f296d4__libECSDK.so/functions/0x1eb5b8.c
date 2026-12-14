@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、X509_NAME_print_ex 的调用。
+// 功能：实现 GENERAL_NAME_print：输出日志或调试信息；调用 BIO_printf、X509_NAME_print_ex、BIO_puts、i2a_ASN1_OBJECT、ASN1_STRING_print，使用字符串 "othername:<unsupported>"，按多分支选择处理路径，包含循环遍历。
 // 名称：GENERAL_NAME_print
 // 地址：0x1eb5b8
 // 组件：libECSDK.so

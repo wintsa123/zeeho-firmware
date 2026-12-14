@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::CodedInputStream::ReadTagFallback、google::protobuf::internal::WireFormat::SkipField 的调用。
+// 功能：实现 MergePartialFromCodedStream：复制、移动或整理数据；调用 google::protobuf::compiler::CodeGeneratorResponse_File::MergePartialFromCodedStream、google::protobuf::io::CodedInputStream::ReadTagFallback、google::protobuf::internal::WireFormat::SkipField、operator_new、google::p…
 // 名称：MergePartialFromCodedStream
 // 地址：0x3dc44
 // 组件：libprotoc.so.8.0.0

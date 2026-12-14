@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、rtnl_trylock 的调用。
+// 功能：写入设备别名 ifalias：检查 CAP_NET_ADMIN、去掉末尾换行，在 rtnl 锁保护下调用 dev_set_alias 设置别名并返回写入长度，失败返回错误码。
 // 名称：ifalias_store
 // 地址：0xc063b468
 // 组件：Linux

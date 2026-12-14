@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_state_lookup、HintPreloadData 的调用。
+// 功能：为 SA 分配 SPI：校验状态与指定范围，通过 __xfrm_state_lookup 避免冲突并写入 x->spi。
 // 名称：xfrm_alloc_spi
 // 地址：0xc068ea5c
 // 组件：Linux

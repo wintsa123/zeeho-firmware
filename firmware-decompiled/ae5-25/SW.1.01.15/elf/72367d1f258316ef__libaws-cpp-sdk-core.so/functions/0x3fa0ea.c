@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_set_response_status 的调用。
+// 功能：设置响应状态码：调用 aws_http_message_set_response_status，返回错误码。
 // 名称：SetResponseCode
 // 地址：0x3fa0ea
 // 组件：libaws-cpp-sdk-core.so

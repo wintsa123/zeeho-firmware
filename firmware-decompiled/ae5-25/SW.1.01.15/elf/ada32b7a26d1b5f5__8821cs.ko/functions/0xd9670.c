@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_get_tx_stream_num 的调用。
+// 功能：实现 phydm_get_rate_id：查询、读取或获取所需数据；调用 printk、phydm_get_tx_stream_num，使用字符串 "%s%sRTW: [PHYDM] [Warning] %s: invalid STA "，并访问全局量 LAB_000d9712，根据条件分支处理。
 // 名称：phydm_get_rate_id
 // 地址：0xd9670
 // 组件：8821cs.ko

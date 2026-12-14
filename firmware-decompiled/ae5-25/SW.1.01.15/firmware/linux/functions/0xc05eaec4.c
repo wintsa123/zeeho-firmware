@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的生成输出路径（rtc_proc_show），调用 rtc_read_time、seq_printf、rtc_read_alarm。
+// 功能：输出 /proc/driver/rtc 内容：尝试读取时间和闹钟，按格式打印 rtc_time/rtc_date、alrm_time/alrm_date（字段越界输出 **）、alarm_IRQ 与 alrm_pending、update/periodic IRQ 启用状态、周期中断频率与 max user IRQ 频率，并输出 24hr 及驱动自定义 proc 回调信息。
 // 名称：rtc_proc_show
 // 地址：0xc05eaec4
 // 组件：Linux

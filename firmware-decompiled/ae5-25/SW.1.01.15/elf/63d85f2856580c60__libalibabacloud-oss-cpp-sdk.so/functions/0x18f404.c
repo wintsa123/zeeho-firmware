@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::OssResumableBaseRequest::ObjectSize、AlibabaCloud::OSS::OssResumableBaseRequest::PartSize 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::OssResumableBaseRequest::ObjectSize、AlibabaCloud::OSS::OssResumableBaseRequest::PartSize、AlibabaCloud::OSS::UploadObjectRequest::FilePath_abi_cxx11_、AlibabaCloud::OSS::UploadObjectRequest::FilePathW_abi_cxx11_、FUN_0…
 // 名称：FUN_0018f404
 // 地址：0x18f404
 // 组件：libalibabacloud-oss-cpp-sdk.so

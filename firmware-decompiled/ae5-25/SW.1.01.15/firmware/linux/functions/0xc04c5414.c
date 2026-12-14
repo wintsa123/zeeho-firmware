@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、CARRY4 的调用。
+// 功能：comm_write：写 /proc/pid/comm；从用户拷贝至多 15 字节到临时缓冲，get_pid_task 取任务后仅当与当前线程同线程组（signal 相同）才调用 __set_task_comm 修改任务名，否则返回 -EINVAL，返回写入字节数。
 // 名称：comm_write
 // 地址：0xc04c5414
 // 组件：Linux

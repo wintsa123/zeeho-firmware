@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、DataSaveControl::readResumeData 的调用。
+// 功能：ActivityManagerImpl::activityResumeRead：按 activityGroup/activityName 从恢复数据读取，若 QVariant 非空则转成 QString 写回参数。
 // 名称：activityResumeRead
 // 地址：0x41f9dcd8
 // 组件：libappframework.so.1.0.0

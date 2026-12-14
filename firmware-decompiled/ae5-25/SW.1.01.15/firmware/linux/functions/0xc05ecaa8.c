@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的添加路径（i2c_do_add_adapter.part.0），调用 dev_warn。
+// 功能：旧式 I2C 驱动兼容钩子：向适配器设备打印两条警告说明 attach_adapter 已废弃，并直接调用驱动注册的 attach_adapter 回调。
 // 名称：i2c_do_add_adapter.part.0
 // 地址：0xc05ecaa8
 // 组件：Linux

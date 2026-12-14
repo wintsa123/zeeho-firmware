@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、printk 的调用。
+// 功能：sysfs 写入模块参数：持锁取参数并调用 set 回调写入值，失败时 add_taint 标记内核并打印错误，解锁返回处理字符数。
 // 名称：param_attr_store
 // 地址：0xc042f1a4
 // 组件：Linux

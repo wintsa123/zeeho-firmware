@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 proc_get_tx_stat：查询、读取或获取所需数据；调用 memset、printk、seq_printf、rtw_end_of_queue_search、_rtw_memcmp，使用字符串 "%s%sRTW: Not support. "，根据条件分支处理，包含循环遍历。
 // 名称：proc_get_tx_stat
 // 地址：0x19dd8
 // 组件：8821cs.ko

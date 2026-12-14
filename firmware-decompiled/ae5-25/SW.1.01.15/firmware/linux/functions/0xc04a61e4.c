@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __lookup_mnt、legitimize_mnt 的调用。
+// 功能：受保护地查找挂载点：循环读取 mount_lock 序号，调用 __lookup_mnt 查找，命中则换算为 vfsmount 指针并经 legitimize_mnt 取得引用，冲突重试直至得到稳定结果
 // 名称：lookup_mnt
 // 地址：0xc04a61e4
 // 组件：Linux

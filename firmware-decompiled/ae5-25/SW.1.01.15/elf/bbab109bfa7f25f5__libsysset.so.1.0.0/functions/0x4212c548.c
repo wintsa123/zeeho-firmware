@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHash、QString::QString 的调用。
+// 功能：DataDefault::getGroupDefaultData：针对 “MainVolume” 音频组清空输出 QHash，并写入 S+FilePlayer_APP、S+DiscPlayer_APP、S+BtMusic_APP、S+BtRingtone_APP、S+BtPhone_APP、S+AuxIn_APP、S+Mic_APP、S+GPS_APP、S+CarPlayMedia_APP、S+CarPlayAlert_APP、S+CarPlayTelephony_APP、S+CarPlaySpeech_APP、S+CarPlayDefault_APP、S+IPod_APP、S+CarLife_APP、S+WebLink_APP、S+IosMirror_APP 等 17 个键，值均为同一类空 QVariant；其它组不处理。
 // 名称：getGroupDefaultData
 // 地址：0x4212c548
 // 组件：libsysset.so.1.0.0

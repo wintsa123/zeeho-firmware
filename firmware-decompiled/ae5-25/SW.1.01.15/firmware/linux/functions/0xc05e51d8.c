@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scnprintf 的调用。
+// 功能：sysfs phys 属性读取：通过 scnprintf 返回输入设备物理连接路径。
 // 名称：input_dev_show_phys
 // 地址：0xc05e51d8
 // 组件：Linux

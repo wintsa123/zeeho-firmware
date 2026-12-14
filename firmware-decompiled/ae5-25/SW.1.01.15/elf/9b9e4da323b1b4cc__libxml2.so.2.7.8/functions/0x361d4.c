@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNextChar、xmlSkipBlankChars 的调用。
+// 功能：实现 xmlParseNotationType：解析输入并执行相应处理流程；调用 FUN_0003446a、xmlNextChar、xmlSkipBlankChars、xmlParseName、FUN_00033ec8，使用字符串 "Name expected in NOTATION declaration "，并访问全局量 LAB_0003624a，根据条件分支处理。
 // 名称：xmlParseNotationType
 // 地址：0x361d4
 // 组件：libxml2.so.2.7.8

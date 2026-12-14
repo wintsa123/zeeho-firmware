@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、coprocessor_movefromRt 的调用。
+// 功能：实现 __nss_configure_lookup：查询、读取或获取所需数据；调用 strcmp、FUN_41e1d664、coprocessor_movefromRt、hasExclusiveAccess、ExclusiveAccess，使用字符串 "aliases"，并访问全局量 LAB_41e1ddce，根据条件分支处理。
 // 名称：__nss_configure_lookup
 // 地址：0x41e1dda8
 // 组件：libc-2.30.so

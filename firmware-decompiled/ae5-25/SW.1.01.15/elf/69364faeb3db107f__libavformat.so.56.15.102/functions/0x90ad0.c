@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strchr、av_log、memcpy、strcmp、av_url_split，使用字符串 "Error parsing method string "，并访问全局量 LAB_00090baa，根据条件分支处理。
 // 名称：FUN_00090ad0
 // 地址：0x90ad0
 // 组件：libavformat.so.56.15.102

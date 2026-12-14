@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：tuple 索引 0 const 访问器（Document*）：经 _M_head 返回 unique_ptr 中保存的 const Document* 地址。
 // 名称：__get_helper<0u,Aws::Utils::Document*,Aws::ArrayDeleter<Aws::Utils::Document>>
 // 地址：0x348c2c
 // 组件：libaws-cpp-sdk-core.so

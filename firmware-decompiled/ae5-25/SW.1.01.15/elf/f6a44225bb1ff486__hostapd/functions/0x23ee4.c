@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制字符串并分配存储空间、计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000337a0、FUN_00072678、memset、FUN_00074078、FUN_00072e0c，使用字符串 "Cannot enable CRL reload functionality - it d…"，并访问全局量 LAB_00023e3c_1，根据条件分支处理。
 // 名称：FUN_00023ee4
 // 地址：0x23ee4
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_index_search_timestamp、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_index_search_timestamp、av_log、avio_seek、avio_skip、avio_rl32，使用字符串 "could not find index entry for frame %lld "，并访问全局量 LAB_0005463c，根据条件分支处理。
 // 名称：FUN_000544fc
 // 地址：0x544fc
 // 组件：libavformat.so.56.15.102

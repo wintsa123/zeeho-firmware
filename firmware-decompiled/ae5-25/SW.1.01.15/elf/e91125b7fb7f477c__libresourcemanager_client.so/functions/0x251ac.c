@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。
+// 功能：实现 asInterface：处理相关业务逻辑；调用 resourcemanager::ITransportChannelSToC::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new，根据条件分支处理，返回处理结果。
 // 名称：asInterface
 // 地址：0x251ac
 // 组件：libresourcemanager_client.so

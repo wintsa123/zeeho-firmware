@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_get_alert。
+// 功能：执行网络序写入前的读取检查并返回结果
 // 名称：FUN_00484ba0
 // 地址：0x484ba0
 // 组件：libaws-cpp-sdk-core.so

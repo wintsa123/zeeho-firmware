@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、scatterwalk_map_and_copy 的调用。
+// 功能：echainiv 模板的加密：处理 IV 生成与前一块密文链接，调用底层 skcipher 加密并把认证信息写回输出尾部。
 // 名称：echainiv_encrypt
 // 地址：0xc050857c
 // 组件：Linux

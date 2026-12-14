@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_1byte、odm_set_bb_reg 的调用。
+// 功能：实现 _dpk_lut_sram_clear_8733b：清理、释放相关资源或注销对象；调用 odm_write_1byte、odm_set_bb_reg，包含循环遍历。
 // 名称：_dpk_lut_sram_clear_8733b
 // 地址：0x109a78
 // 组件：8733bs.ko

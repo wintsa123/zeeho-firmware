@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XOSAL::RemoteCall::allocParameter、Parameter::writeInt 的调用。
+// 功能：实现 getLastFrame：查询、读取或获取所需数据；调用 playback::ClientPlayer::getLastFrame、XOSAL::RemoteCall::allocParameter、Parameter::writeInt、XOSAL::RemoteCall::trigger、XOSAL::RemoteCall::freeParameter，根据条件分支处理，返回处理结果。
 // 名称：getLastFrame
 // 地址：0x14cfc
 // 组件：libplayback.so

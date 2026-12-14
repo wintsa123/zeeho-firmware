@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：析构类型参数化测试套件注册表红黑树结点内的 pair 值。
 // 名称：_M_destroy_node
 // 地址：0xcde54
 // 组件：libtesting-resources.so

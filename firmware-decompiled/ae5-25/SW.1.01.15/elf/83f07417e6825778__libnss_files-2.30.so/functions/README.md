@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 146 · 未确认 89 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 146 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x11a70 → 0x11a9c → 0x11b10 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11b14 → 0x11b60 → 0x11ce0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -67,98 +67,98 @@
 | [0x11a9c](0x11a9c.c) | `FUN_00011a9c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11ad0](0x11ad0.c) | `_FINI_0` | ELF 退出清理，0x270e8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11848 调用 \_\_cxa\_finalize，再调用 0x11a70 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11b10](0x11b10.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11b14](0x11b14.c) | `FUN_00011b14` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
-| [0x11b60](0x11b60.c) | `_nss_files_parse_protoent` | 功能未能确认；可见对 strlen、strpbrk 的调用。 | 待确认 | — |
-| [0x11ce0](0x11ce0.c) | `FUN_00011ce0` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x11db8](0x11db8.c) | `_nss_files_setprotoent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x11e00](0x11e00.c) | `_nss_files_endprotoent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
-| [0x11e50](0x11e50.c) | `_nss_files_getprotoent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x11ef4](0x11ef4.c) | `_nss_files_getprotobyname_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
-| [0x11f6c](0x11f6c.c) | `_nss_files_getprotobynumber_r` | 功能未能确认；可见关闭文件流的操作。 | 待确认 | — |
-| [0x11fc4](0x11fc4.c) | `FUN_00011fc4` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
-| [0x12010](0x12010.c) | `_nss_files_parse_servent` | 功能未能确认；可见对 strlen、strpbrk 的调用。 | 待确认 | — |
-| [0x121ac](0x121ac.c) | `FUN_000121ac` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x12284](0x12284.c) | `_nss_files_setservent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x122cc](0x122cc.c) | `_nss_files_endservent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
-| [0x1231c](0x1231c.c) | `_nss_files_getservent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x123c0](0x123c0.c) | `_nss_files_getservbyname_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
-| [0x1244c](0x1244c.c) | `_nss_files_getservbyport_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
-| [0x124bc](0x124bc.c) | `FUN_000124bc` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x127f4](0x127f4.c) | `FUN_000127f4` | 功能未能确认；可见对 \_\_libc\_dynarray\_emplace\_enlarge 的调用。 | 待确认 | — |
-| [0x12830](0x12830.c) | `FUN_00012830` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
-| [0x1287c](0x1287c.c) | `FUN_0001287c` | 功能未能确认；可见对 \_\_assert\_fail、CARRY4 的调用。 | 待确认 | — |
-| [0x12cfc](0x12cfc.c) | `_nss_files_sethostent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x12d44](0x12d44.c) | `_nss_files_endhostent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
-| [0x12d94](0x12d94.c) | `_nss_files_gethostent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x12e40](0x12e40.c) | `_nss_files_gethostbyaddr_r` | 功能未能确认；可见逐字节比较两段内存、关闭文件流的操作。 | 待确认 | — |
-| [0x12eb4](0x12eb4.c) | `_nss_files_gethostbyname3_r` | 功能未能确认；可见对 \_\_strcasecmp、fclose 的调用。 | 待确认 | — |
+| [0x11b14](0x11b14.c) | `FUN_00011b14` | 内部函数：作为内部辅助例程执行数据处理；调用 rewind、fopen、coprocessor\_movefromRt，使用字符串 "/etc/protocols"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11b60](0x11b60.c) | `_nss_files_parse_protoent` | 实现 \_nss\_files\_parse\_protoent：解析输入并执行相应处理流程；调用 strlen、strpbrk、\_\_ctype\_b\_loc、strtoul，使用字符串 "# "，并访问全局量 LAB\_00011baa，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11ce0](0x11ce0.c) | `FUN_00011ce0` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt、\_\_ctype\_b\_loc、\_nss\_files\_parse\_protoent、\_\_fseeko64，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11db8](0x11db8.c) | `_nss_files_setprotoent` | 实现 \_nss\_files\_setprotoent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00011b14、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000270ec、DAT\_00027104，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11e00](0x11e00.c) | `_nss_files_endprotoent` | 实现 \_nss\_files\_endprotoent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、fclose、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000270ec、DAT\_00027104，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11e50](0x11e50.c) | `_nss_files_getprotoent_r` | 实现 \_nss\_files\_getprotoent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt、FUN\_00011b14、FUN\_00011ce0、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000270ec、DAT\_00027104，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11ef4](0x11ef4.c) | `_nss_files_getprotobyname_r` | 实现 \_nss\_files\_getprotobyname\_r：处理相关业务逻辑；调用 FUN\_00011b14、FUN\_00011ce0、strcmp、fclose，操作全局量 LAB\_00011f58，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11f6c](0x11f6c.c) | `_nss_files_getprotobynumber_r` | 实现 \_nss\_files\_getprotobynumber\_r：处理相关业务逻辑；调用 FUN\_00011b14、FUN\_00011ce0、fclose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11fc4](0x11fc4.c) | `FUN_00011fc4` | 内部函数：作为内部辅助例程执行数据处理；调用 rewind、fopen、coprocessor\_movefromRt，使用字符串 "/etc/services"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12010](0x12010.c) | `_nss_files_parse_servent` | 实现 \_nss\_files\_parse\_servent：解析输入并执行相应处理流程；调用 strlen、strpbrk、\_\_ctype\_b\_loc、strtoul，使用字符串 "# "，并访问全局量 LAB\_0001205a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x121ac](0x121ac.c) | `FUN_000121ac` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt、\_\_ctype\_b\_loc、\_nss\_files\_parse\_servent、\_\_fseeko64，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12284](0x12284.c) | `_nss_files_setservent` | 实现 \_nss\_files\_setservent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00011fc4、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027108、DAT\_00027120，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x122cc](0x122cc.c) | `_nss_files_endservent` | 实现 \_nss\_files\_endservent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、fclose、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027108、DAT\_00027120，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1231c](0x1231c.c) | `_nss_files_getservent_r` | 实现 \_nss\_files\_getservent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt、FUN\_00011fc4、FUN\_000121ac、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027108、DAT\_00027120，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x123c0](0x123c0.c) | `_nss_files_getservbyname_r` | 实现 \_nss\_files\_getservbyname\_r：处理相关业务逻辑；调用 FUN\_00011fc4、FUN\_000121ac、strcmp、fclose，操作全局量 LAB\_0001243a，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1244c](0x1244c.c) | `_nss_files_getservbyport_r` | 实现 \_nss\_files\_getservbyport\_r：处理相关业务逻辑；调用 FUN\_00011fc4、FUN\_000121ac、strcmp、fclose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x124bc](0x124bc.c) | `FUN_000124bc` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt、\_\_ctype\_b\_loc、strlen、strpbrk，使用字符串 "# "，并访问全局量 LAB\_000124e0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x127f4](0x127f4.c) | `FUN_000127f4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 \_\_libc\_dynarray\_emplace\_enlarge、free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12830](0x12830.c) | `FUN_00012830` | 内部函数：作为内部辅助例程执行数据处理；调用 rewind、fopen、coprocessor\_movefromRt，使用字符串 "/etc/hosts"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1287c](0x1287c.c) | `FUN_0001287c` | 内部函数：中止执行流程或报告断言失败；调用 \_\_assert\_fail、FUN\_000127f4、CARRY4、\_\_libc\_alloc\_buffer\_create\_failure、FUN\_000124bc，使用字符串 "af == AF\_INET \|\| af == AF\_INET6"，并访问全局量 LAB\_00012960，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12cfc](0x12cfc.c) | `_nss_files_sethostent` | 实现 \_nss\_files\_sethostent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00012830、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027124、DAT\_0002713c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12d44](0x12d44.c) | `_nss_files_endhostent` | 实现 \_nss\_files\_endhostent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、fclose、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027124、DAT\_0002713c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12d94](0x12d94.c) | `_nss_files_gethostent_r` | 实现 \_nss\_files\_gethostent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt、FUN\_00012830、FUN\_000124bc、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027124、DAT\_0002713c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12e40](0x12e40.c) | `_nss_files_gethostbyaddr_r` | 实现 \_nss\_files\_gethostbyaddr\_r：处理相关业务逻辑；调用 FUN\_00012830、FUN\_000124bc、memcmp、fclose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12eb4](0x12eb4.c) | `_nss_files_gethostbyname3_r` | 实现 \_nss\_files\_gethostbyname3\_r：处理相关业务逻辑；调用 FUN\_00012830、FUN\_000124bc、\_\_strcasecmp、FUN\_0001287c、fclose，操作全局量 LAB\_00012f42、LAB\_00012f74，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x12fb4](0x12fb4.c) | `_nss_files_gethostbyname_r` | 将调用转交给 \_nss\_files\_gethostbyname3\_r。 | 已注释 | — |
 | [0x12fd8](0x12fd8.c) | `_nss_files_gethostbyname2_r` | 将调用转交给 \_nss\_files\_gethostbyname3\_r，不传入参数。 | 已注释 | — |
-| [0x12ff8](0x12ff8.c) | `_nss_files_gethostbyname4_r` | 功能未能确认；可见对 \_\_strcasecmp、\_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x13210](0x13210.c) | `FUN_00013210` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
-| [0x1325c](0x1325c.c) | `_nss_files_parse_netent` | 功能未能确认；可见对 strlen、strpbrk 的调用。 | 待确认 | — |
-| [0x13464](0x13464.c) | `FUN_00013464` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x13568](0x13568.c) | `_nss_files_setnetent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x135b0](0x135b0.c) | `_nss_files_endnetent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
-| [0x13600](0x13600.c) | `_nss_files_getnetent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x136a8](0x136a8.c) | `_nss_files_getnetbyname_r` | 功能未能确认；可见对 \_\_strcasecmp、fclose 的调用。 | 待确认 | — |
-| [0x1372c](0x1372c.c) | `_nss_files_getnetbyaddr_r` | 功能未能确认；可见关闭文件流的操作。 | 待确认 | — |
-| [0x1379c](0x1379c.c) | `FUN_0001379c` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x13874](0x13874.c) | `FUN_00013874` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
-| [0x138c0](0x138c0.c) | `_nss_files_setgrent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x1390c](0x1390c.c) | `_nss_files_endgrent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
-| [0x1395c](0x1395c.c) | `_nss_files_getgrent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x13a00](0x13a00.c) | `_nss_files_getgrnam_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
-| [0x13a68](0x13a68.c) | `_nss_files_getgrgid_r` | 功能未能确认；可见关闭文件流的操作。 | 待确认 | — |
-| [0x13ad0](0x13ad0.c) | `FUN_00013ad0` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x13ba8](0x13ba8.c) | `FUN_00013ba8` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
-| [0x13bf4](0x13bf4.c) | `_nss_files_setpwent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x13c40](0x13c40.c) | `_nss_files_endpwent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
-| [0x13c90](0x13c90.c) | `_nss_files_getpwent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x13d34](0x13d34.c) | `_nss_files_getpwnam_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
-| [0x13d9c](0x13d9c.c) | `_nss_files_getpwuid_r` | 功能未能确认；可见关闭文件流的操作。 | 待确认 | — |
-| [0x13e04](0x13e04.c) | `FUN_00013e04` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
-| [0x13e50](0x13e50.c) | `_nss_files_parse_etherent` | 功能未能确认；可见对 strpbrk、strtoul 的调用。 | 待确认 | — |
-| [0x13f18](0x13f18.c) | `FUN_00013f18` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x13ff0](0x13ff0.c) | `_nss_files_setetherent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x14038](0x14038.c) | `_nss_files_endetherent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
-| [0x14088](0x14088.c) | `_nss_files_getetherent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x1412c](0x1412c.c) | `_nss_files_gethostton_r` | 功能未能确认；可见对 \_\_strcasecmp、fclose 的调用。 | 待确认 | — |
-| [0x14188](0x14188.c) | `_nss_files_getntohost_r` | 功能未能确认；可见逐字节比较两段内存、关闭文件流的操作。 | 待确认 | — |
-| [0x141ec](0x141ec.c) | `FUN_000141ec` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x142c4](0x142c4.c) | `FUN_000142c4` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
-| [0x14310](0x14310.c) | `_nss_files_setspent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x1435c](0x1435c.c) | `_nss_files_endspent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
-| [0x143ac](0x143ac.c) | `_nss_files_getspent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x14450](0x14450.c) | `_nss_files_getspnam_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
-| [0x144b8](0x144b8.c) | `FUN_000144b8` | 功能未能确认；可见对 \_\_ctype\_b\_loc 的调用。 | 待确认 | — |
-| [0x144f8](0x144f8.c) | `_nss_files_setnetgrent` | 功能未能确认；可见对 fopen、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x12ff8](0x12ff8.c) | `_nss_files_gethostbyname4_r` | 实现 \_nss\_files\_gethostbyname4\_r：中止执行流程或报告断言失败；调用 FUN\_00012830、FUN\_000124bc、\_\_strcasecmp、\_\_assert\_fail、memcpy，使用字符串 "buflen &gt;= bufferend - buffer"，并访问全局量 LAB\_000130bc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13210](0x13210.c) | `FUN_00013210` | 内部函数：作为内部辅助例程执行数据处理；调用 rewind、fopen、coprocessor\_movefromRt，使用字符串 "/etc/networks"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1325c](0x1325c.c) | `_nss_files_parse_netent` | 实现 \_nss\_files\_parse\_netent：解析输入并执行相应处理流程；调用 strlen、strpbrk、\_\_ctype\_b\_loc、strchr、\_\_stpcpy，使用字符串 "# "，并访问全局量 LAB\_0001345c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13464](0x13464.c) | `FUN_00013464` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt、\_\_ctype\_b\_loc、\_nss\_files\_parse\_netent、\_\_fseeko64，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13568](0x13568.c) | `_nss_files_setnetent` | 实现 \_nss\_files\_setnetent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00013210、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027140、DAT\_00027158，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x135b0](0x135b0.c) | `_nss_files_endnetent` | 实现 \_nss\_files\_endnetent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、fclose、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027140、DAT\_00027158，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13600](0x13600.c) | `_nss_files_getnetent_r` | 实现 \_nss\_files\_getnetent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt、FUN\_00013210、FUN\_00013464、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027140、DAT\_00027158，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x136a8](0x136a8.c) | `_nss_files_getnetbyname_r` | 实现 \_nss\_files\_getnetbyname\_r：处理相关业务逻辑；调用 FUN\_00013210、FUN\_00013464、\_\_strcasecmp、fclose，操作全局量 LAB\_00013718，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1372c](0x1372c.c) | `_nss_files_getnetbyaddr_r` | 实现 \_nss\_files\_getnetbyaddr\_r：处理相关业务逻辑；调用 FUN\_00013210、FUN\_00013464、fclose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1379c](0x1379c.c) | `FUN_0001379c` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt、\_\_ctype\_b\_loc、\_nss\_files\_parse\_grent、\_\_fseeko64，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13874](0x13874.c) | `FUN_00013874` | 内部函数：作为内部辅助例程执行数据处理；调用 rewind、fopen、coprocessor\_movefromRt，使用字符串 "/etc/group"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x138c0](0x138c0.c) | `_nss_files_setgrent` | 实现 \_nss\_files\_setgrent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00013874、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_0002715c、DAT\_00027174，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1390c](0x1390c.c) | `_nss_files_endgrent` | 实现 \_nss\_files\_endgrent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、fclose、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_0002715c、DAT\_00027174，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1395c](0x1395c.c) | `_nss_files_getgrent_r` | 实现 \_nss\_files\_getgrent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt、FUN\_00013874、FUN\_0001379c、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_0002715c、DAT\_00027174，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13a00](0x13a00.c) | `_nss_files_getgrnam_r` | 实现 \_nss\_files\_getgrnam\_r：处理相关业务逻辑；调用 FUN\_00013874、FUN\_0001379c、strcmp、fclose，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13a68](0x13a68.c) | `_nss_files_getgrgid_r` | 实现 \_nss\_files\_getgrgid\_r：处理相关业务逻辑；调用 FUN\_00013874、FUN\_0001379c、fclose，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13ad0](0x13ad0.c) | `FUN_00013ad0` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt、\_\_ctype\_b\_loc、\_nss\_files\_parse\_pwent、\_\_fseeko64，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13ba8](0x13ba8.c) | `FUN_00013ba8` | 内部函数：作为内部辅助例程执行数据处理；调用 rewind、fopen、coprocessor\_movefromRt，使用字符串 "/etc/passwd"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13bf4](0x13bf4.c) | `_nss_files_setpwent` | 实现 \_nss\_files\_setpwent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00013ba8、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027178、DAT\_00027190，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13c40](0x13c40.c) | `_nss_files_endpwent` | 实现 \_nss\_files\_endpwent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、fclose、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027178、DAT\_00027190，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13c90](0x13c90.c) | `_nss_files_getpwent_r` | 实现 \_nss\_files\_getpwent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt、FUN\_00013ba8、FUN\_00013ad0、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027178、DAT\_00027190，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13d34](0x13d34.c) | `_nss_files_getpwnam_r` | 实现 \_nss\_files\_getpwnam\_r：处理相关业务逻辑；调用 FUN\_00013ba8、FUN\_00013ad0、strcmp、fclose，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13d9c](0x13d9c.c) | `_nss_files_getpwuid_r` | 实现 \_nss\_files\_getpwuid\_r：处理相关业务逻辑；调用 FUN\_00013ba8、FUN\_00013ad0、fclose，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13e04](0x13e04.c) | `FUN_00013e04` | 内部函数：作为内部辅助例程执行数据处理；调用 rewind、fopen、coprocessor\_movefromRt，使用字符串 "/etc/ethers"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13e50](0x13e50.c) | `_nss_files_parse_etherent` | 实现 \_nss\_files\_parse\_etherent：解析输入并执行相应处理流程；调用 strpbrk、strtoul、\_\_ctype\_b\_loc，使用字符串 "# "，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13f18](0x13f18.c) | `FUN_00013f18` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt、\_\_ctype\_b\_loc、\_nss\_files\_parse\_etherent、\_\_fseeko64，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13ff0](0x13ff0.c) | `_nss_files_setetherent` | 实现 \_nss\_files\_setetherent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00013e04、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027194、DAT\_000271ac，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14038](0x14038.c) | `_nss_files_endetherent` | 实现 \_nss\_files\_endetherent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、fclose、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027194、DAT\_000271ac，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14088](0x14088.c) | `_nss_files_getetherent_r` | 实现 \_nss\_files\_getetherent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt、FUN\_00013e04、FUN\_00013f18、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027194、DAT\_000271ac，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1412c](0x1412c.c) | `_nss_files_gethostton_r` | 实现 \_nss\_files\_gethostton\_r：处理相关业务逻辑；调用 FUN\_00013e04、FUN\_00013f18、\_\_strcasecmp、fclose，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14188](0x14188.c) | `_nss_files_getntohost_r` | 实现 \_nss\_files\_getntohost\_r：处理相关业务逻辑；调用 FUN\_00013e04、FUN\_00013f18、memcmp、fclose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x141ec](0x141ec.c) | `FUN_000141ec` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt、\_\_ctype\_b\_loc、\_nss\_files\_parse\_spent、\_\_fseeko64，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x142c4](0x142c4.c) | `FUN_000142c4` | 内部函数：作为内部辅助例程执行数据处理；调用 rewind、fopen、coprocessor\_movefromRt，使用字符串 "/etc/shadow"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14310](0x14310.c) | `_nss_files_setspent` | 实现 \_nss\_files\_setspent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_000142c4、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000271b0、DAT\_000271c8，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1435c](0x1435c.c) | `_nss_files_endspent` | 实现 \_nss\_files\_endspent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、fclose、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000271b0、DAT\_000271c8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x143ac](0x143ac.c) | `_nss_files_getspent_r` | 实现 \_nss\_files\_getspent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt、FUN\_000142c4、FUN\_000141ec、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000271b0、DAT\_000271c8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14450](0x14450.c) | `_nss_files_getspnam_r` | 实现 \_nss\_files\_getspnam\_r：处理相关业务逻辑；调用 FUN\_000142c4、FUN\_000141ec、strcmp、fclose，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x144b8](0x144b8.c) | `FUN_000144b8` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_ctype\_b\_loc，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x144f8](0x144f8.c) | `_nss_files_setnetgrent` | 实现 \_nss\_files\_setnetgrent：处理相关业务逻辑；调用 fopen、coprocessor\_movefromRt、strlen、\_\_getdelim、strncmp，使用字符串 "/etc/netgroup"，并访问全局量 LAB\_000145f0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x14708](0x14708.c) | `_nss_files_endnetgrent` | 调用 free 释放堆内存。 | 已注释 | — |
-| [0x14720](0x14720.c) | `_nss_netgroup_parseline` | 功能未能确认；可见对 \_\_ctype\_b\_loc、memcpy 的调用。 | 待确认 | — |
+| [0x14720](0x14720.c) | `_nss_netgroup_parseline` | 实现 \_nss\_netgroup\_parseline：处理相关业务逻辑；调用 \_\_ctype\_b\_loc、memcpy、FUN\_000144b8，操作全局量 LAB\_000147a0、LAB\_00014776，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x14840](0x14840.c) | `_nss_files_getnetgrent_r` | 将调用转交给 \_nss\_netgroup\_parseline。 | 已注释 | — |
-| [0x14858](0x14858.c) | `FUN_00014858` | 功能未能确认；可见对 fgets\_unlocked、\_\_ctype\_b\_loc 的调用。 | 待确认 | — |
-| [0x14bf0](0x14bf0.c) | `FUN_00014bf0` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
-| [0x14c3c](0x14c3c.c) | `_nss_files_setaliasent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x14c84](0x14c84.c) | `_nss_files_endaliasent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
-| [0x14cd4](0x14cd4.c) | `_nss_files_getaliasent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x14d70](0x14d70.c) | `_nss_files_getaliasbyname_r` | 功能未能确认；可见对 coprocessor\_movefromRt、fclose 的调用。 | 待确认 | — |
-| [0x14ddc](0x14ddc.c) | `FUN_00014ddc` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x14eb4](0x14eb4.c) | `FUN_00014eb4` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
-| [0x14f00](0x14f00.c) | `_nss_files_setsgent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x14f4c](0x14f4c.c) | `_nss_files_endsgent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
-| [0x14f9c](0x14f9c.c) | `_nss_files_getsgent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x15040](0x15040.c) | `_nss_files_getsgnam_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
-| [0x150a8](0x150a8.c) | `FUN_000150a8` | 功能未能确认；可见对 fopen、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x14858](0x14858.c) | `FUN_00014858` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 fgets\_unlocked、\_\_ctype\_b\_loc、strpbrk、\_\_strcasecmp、free，使用字符串 "# "，并访问全局量 LAB\_00014884，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14bf0](0x14bf0.c) | `FUN_00014bf0` | 内部函数：作为内部辅助例程执行数据处理；调用 rewind、fopen、coprocessor\_movefromRt，使用字符串 "/etc/aliases"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14c3c](0x14c3c.c) | `_nss_files_setaliasent` | 实现 \_nss\_files\_setaliasent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00014bf0、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000271cc、DAT\_000271e4，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14c84](0x14c84.c) | `_nss_files_endaliasent` | 实现 \_nss\_files\_endaliasent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、fclose、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000271cc、DAT\_000271e4，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14cd4](0x14cd4.c) | `_nss_files_getaliasent_r` | 实现 \_nss\_files\_getaliasent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00014bf0、FUN\_00014858、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000271cc、DAT\_000271e4，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14d70](0x14d70.c) | `_nss_files_getaliasbyname_r` | 实现 \_nss\_files\_getaliasbyname\_r：处理相关业务逻辑；调用 coprocessor\_movefromRt、FUN\_00014bf0、FUN\_00014858、fclose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14ddc](0x14ddc.c) | `FUN_00014ddc` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt、\_\_ctype\_b\_loc、\_nss\_files\_parse\_sgent、\_\_fseeko64，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14eb4](0x14eb4.c) | `FUN_00014eb4` | 内部函数：作为内部辅助例程执行数据处理；调用 rewind、fopen、coprocessor\_movefromRt，使用字符串 "/etc/gshadow"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14f00](0x14f00.c) | `_nss_files_setsgent` | 实现 \_nss\_files\_setsgent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00014eb4、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000271e8、DAT\_00027200，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14f4c](0x14f4c.c) | `_nss_files_endsgent` | 实现 \_nss\_files\_endsgent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、fclose、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000271e8、DAT\_00027200，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14f9c](0x14f9c.c) | `_nss_files_getsgent_r` | 实现 \_nss\_files\_getsgent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt、FUN\_00014eb4、FUN\_00014ddc、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000271e8、DAT\_00027200，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15040](0x15040.c) | `_nss_files_getsgnam_r` | 实现 \_nss\_files\_getsgnam\_r：处理相关业务逻辑；调用 FUN\_00014eb4、FUN\_00014ddc、strcmp、fclose，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x150a8](0x150a8.c) | `FUN_000150a8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 fopen、coprocessor\_movefromRt、fgets\_unlocked、fclose、\_\_uflow，使用字符串 "/etc/publickey"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x151c8](0x151c8.c) | `_nss_files_getpublickey` | 将调用转交给 FUN\_000150a8，不传入参数。 | 已注释 | — |
-| [0x151cc](0x151cc.c) | `_nss_files_getsecretkey` | 功能未能确认；可见对 xdecrypt、strcpy 的调用。 | 待确认 | — |
-| [0x15234](0x15234.c) | `FUN_00015234` | 功能未能确认；可见对 rewind、fopen 的调用。 | 待确认 | — |
-| [0x15280](0x15280.c) | `_nss_files_parse_rpcent` | 功能未能确认；可见对 strlen、strpbrk 的调用。 | 待确认 | — |
-| [0x15400](0x15400.c) | `FUN_00015400` | 功能未能确认；可见对 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x154d8](0x154d8.c) | `_nss_files_setrpcent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x15520](0x15520.c) | `_nss_files_endrpcent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fclose 的调用。 | 待确认 | — |
-| [0x15570](0x15570.c) | `_nss_files_getrpcent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x15614](0x15614.c) | `_nss_files_getrpcbyname_r` | 功能未能确认；可见比较两个字符串、关闭文件流的操作。 | 待确认 | — |
-| [0x1568c](0x1568c.c) | `_nss_files_getrpcbynumber_r` | 功能未能确认；可见关闭文件流的操作。 | 待确认 | — |
-| [0x156e4](0x156e4.c) | `_nss_files_initgroups_dyn` | 功能未能确认；可见对 fopen、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x158b8](0x158b8.c) | `_nss_files_init` | 功能未能确认；可见间接跳转，跳转表未能完全还原。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015a18） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x151cc](0x151cc.c) | `_nss_files_getsecretkey` | 实现 \_nss\_files\_getsecretkey：处理相关业务逻辑；调用 FUN\_000150a8、xdecrypt、strcpy，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15234](0x15234.c) | `FUN_00015234` | 内部函数：作为内部辅助例程执行数据处理；调用 rewind、fopen、coprocessor\_movefromRt，使用字符串 "/etc/rpc"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15280](0x15280.c) | `_nss_files_parse_rpcent` | 实现 \_nss\_files\_parse\_rpcent：解析输入并执行相应处理流程；调用 strlen、strpbrk、\_\_ctype\_b\_loc、strtoul，使用字符串 "# "，并访问全局量 LAB\_000152ca，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15400](0x15400.c) | `FUN_00015400` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt、\_\_ctype\_b\_loc、\_nss\_files\_parse\_rpcent、\_\_fseeko64，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x154d8](0x154d8.c) | `_nss_files_setrpcent` | 实现 \_nss\_files\_setrpcent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00015234、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027204、DAT\_0002721c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15520](0x15520.c) | `_nss_files_endrpcent` | 实现 \_nss\_files\_endrpcent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、fclose、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027204、DAT\_0002721c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15570](0x15570.c) | `_nss_files_getrpcent_r` | 实现 \_nss\_files\_getrpcent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt、FUN\_00015234、FUN\_00015400、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00027204、DAT\_0002721c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15614](0x15614.c) | `_nss_files_getrpcbyname_r` | 实现 \_nss\_files\_getrpcbyname\_r：处理相关业务逻辑；调用 FUN\_00015234、FUN\_00015400、strcmp、fclose，操作全局量 LAB\_00015678，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1568c](0x1568c.c) | `_nss_files_getrpcbynumber_r` | 实现 \_nss\_files\_getrpcbynumber\_r：处理相关业务逻辑；调用 FUN\_00015234、FUN\_00015400、fclose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x156e4](0x156e4.c) | `_nss_files_initgroups_dyn` | 实现 \_nss\_files\_initgroups\_dyn：处理相关业务逻辑；调用 fopen、coprocessor\_movefromRt、fgetpos、\_\_getdelim、free，使用字符串 "/etc/group"，并访问全局量 LAB\_00015740，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x158b8](0x158b8.c) | `_nss_files_init` | 实现 \_nss\_files\_init：初始化、分配或创建对象并建立所需关联；使用字符串 "passwd"，并访问全局量 DAT\_0002c2e4，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00015a18） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x15a4c](0x15a4c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

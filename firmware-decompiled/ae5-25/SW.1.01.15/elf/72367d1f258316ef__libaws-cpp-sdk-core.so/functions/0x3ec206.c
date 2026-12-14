@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：allocator_traits<StlAllocator<Rb_node<JsonEntry>>>::destroy：调用分配器的 destroy 析构单个红黑树节点内存储的 pair。
 // 名称：_S_destroy<Aws::Crt::StlAllocator<std::_Rb_tree_node<std::pair<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>const,Aws::Crt::JsonView>>>,std::pair<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>const,Aws::Crt::JsonView>>
 // 地址：0x3ec206
 // 组件：libaws-cpp-sdk-core.so

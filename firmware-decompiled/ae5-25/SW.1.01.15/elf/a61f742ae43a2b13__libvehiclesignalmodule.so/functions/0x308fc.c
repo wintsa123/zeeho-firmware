@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：向 QDebug 输出流写入布尔值对应的 "true"/"false" 文本并追加分隔空格。
 // 名称：operator<<
 // 地址：0x308fc
 // 组件：libvehiclesignalmodule.so

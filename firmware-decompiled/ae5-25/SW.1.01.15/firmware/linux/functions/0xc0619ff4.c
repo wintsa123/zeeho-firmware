@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、xfrm_policy_delete 的调用。
+// 功能：通用 socket 关闭：调用协议 release 与 sk_destroy 回调，标记 SOCK_DEAD、解除 dst 和 xfrm 策略，然后递减引用计数可能释放。
 // 名称：sk_common_release
 // 地址：0xc0619ff4
 // 组件：Linux

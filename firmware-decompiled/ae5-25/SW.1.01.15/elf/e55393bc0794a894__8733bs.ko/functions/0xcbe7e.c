@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、snprintf 的调用。
+// 功能：实现 phydm_per_tone_evm：处理相关业务逻辑；调用 sscanf、snprintf、printk、nround、odm_set_bb_reg，使用字符串 "%d"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_per_tone_evm
 // 地址：0xcbe7e
 // 组件：8733bs.ko

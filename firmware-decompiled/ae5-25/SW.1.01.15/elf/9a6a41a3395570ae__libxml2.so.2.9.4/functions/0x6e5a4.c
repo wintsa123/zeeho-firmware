@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDictReference 的调用。
+// 功能：实现 xmlXPathNewParserContext：初始化、分配或创建对象并建立所需关联；调用 FUN_000672d0、FUN_000673d8、xmlDictReference，使用字符串 "creating parser context "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathNewParserContext
 // 地址：0x6e5a4
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、ASN1_get_object 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR_put_error、FUN_00071d10、ASN1_get_object、FUN_00071e9c、BUF_MEM_grow_clean，使用字符串 "crypto/asn1/tasn_dec.c"，并访问全局量 LAB_0007215e，按多分支选择处理路径。
 // 名称：FUN_0007201c
 // 地址：0x7201c
 // 组件：libcrypto.so.1.1

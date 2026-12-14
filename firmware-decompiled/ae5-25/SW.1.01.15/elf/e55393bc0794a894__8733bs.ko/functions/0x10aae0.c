@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_get_bb_reg 的调用。
+// 功能：实现 _dpk_result_summary_8733b：处理相关业务逻辑；调用 printk、odm_get_bb_reg，使用字符串 "%s%sRTW: [RF] [DPK] S%d txagc = 0x%x, pwsf of…"，并访问全局量 LAB_0010ab1e，根据条件分支处理。
 // 名称：_dpk_result_summary_8733b
 // 地址：0x10aae0
 // 组件：8733bs.ko

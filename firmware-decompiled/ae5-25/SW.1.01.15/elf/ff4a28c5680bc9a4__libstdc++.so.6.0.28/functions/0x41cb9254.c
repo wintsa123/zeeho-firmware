@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_detach_single、_Safe_sequence_base::_M_attach_single 的调用。
+// 功能：实现 _M_attach_single：处理相关业务逻辑；调用 __gnu_debug::_Safe_iterator_base::_M_attach_single、_M_detach_single、_Safe_sequence_base::_M_attach_single，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_M_attach_single
 // 地址：0x41cb9254
 // 组件：libstdc++.so.6.0.28

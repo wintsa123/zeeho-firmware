@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_inode、get_next_ino 的调用。
+// 功能：为 sysctl 表项创建 inode：new_inode、get_next_ino 取号并将 inode 挂入 ctl_table 对应的 inode 链表（保存 table/头和父节点指针，更新计数），填当前时间；目录表项复制 mode 并设目录 i_op（DAT_c06d6400）/f_op（DAT_c06d6480），特定 root 表项调用 make_empty_dir_inode；普通表项按权限位生成 mode 并设 i_op（DAT_c06d6300）/f_op（DAT_c06d6380）；若 root 提供 permissions 回调则调用它填充 uid/gid，返回 inode；header 不可用时 iput 并返回 -ENOENT。
 // 名称：proc_sys_make_inode
 // 地址：0xc04ca5e8
 // 组件：Linux

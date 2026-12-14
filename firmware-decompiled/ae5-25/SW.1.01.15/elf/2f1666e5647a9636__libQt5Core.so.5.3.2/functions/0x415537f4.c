@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFileInfo::QFileInfo 的调用。
+// 功能：实现 fileInfo：处理相关业务逻辑；调用 QDirIterator::fileInfo、QFileInfo::QFileInfo，返回处理结果。
 // 名称：fileInfo
 // 地址：0x415537f4
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCreateIntSubset 的调用。
+// 功能：实现 htmlNewDocNoDtD：初始化、分配或创建对象并建立所需关联；调用 FUN_00050ea4、memset、xmlCreateIntSubset，使用字符串 "HTML document creation failed "，根据条件分支处理，返回处理结果。
 // 名称：htmlNewDocNoDtD
 // 地址：0x52dc4
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigaction、perror 的调用。
+// 功能：实现 signal_proc_init：执行同步、等待或加解锁操作；调用 memset、sigaction、perror、signal，使用字符串 "SIGSEGV"，并访问全局量 LAB_00016d40_1，根据条件分支处理。
 // 名称：signal_proc_init
 // 地址：0x16e18
 // 组件：libxosal.so

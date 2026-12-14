@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<Aws::S3::Model::ObjectVersion*>：清理、释放相关资源或注销对象；调用 std::_Destroy<Aws::S3::Model::ObjectVersion*>、_Destroy_aux<false>::__destroy<Aws::S3::Model::ObjectVersion*>，返回处理结果。
 // 名称：_Destroy<Aws::S3::Model::ObjectVersion*>
 // 地址：0x2e7d5e
 // 组件：libaws-cpp-sdk-s3.so

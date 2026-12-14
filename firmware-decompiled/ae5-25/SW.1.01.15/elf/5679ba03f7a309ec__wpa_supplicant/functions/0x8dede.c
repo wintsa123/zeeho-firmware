@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制字符串并分配存储空间的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 free、strdup、FUN_000204c8、FUN_000257a0、FUN_000256e6，使用字符串 "HS 2.0: Schedule WNM-Notification to %02x:%02…"，并访问全局量 LAB_0008df1c，根据条件分支处理。
 // 名称：FUN_0008dede
 // 地址：0x8dede
 // 组件：wpa_supplicant

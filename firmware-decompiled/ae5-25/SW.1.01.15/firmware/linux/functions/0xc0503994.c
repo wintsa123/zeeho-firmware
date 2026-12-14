@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_first、rb_next 的调用。
+// 功能：用于 /proc/key-users 的 seq start 函数：从 key_user_tree 的 rb_first 开始，调用 rb_next 找到 uid 不小于 *pos 的首个 key_user 节点返回。
 // 名称：proc_key_users_start
 // 地址：0xc0503994
 // 组件：Linux

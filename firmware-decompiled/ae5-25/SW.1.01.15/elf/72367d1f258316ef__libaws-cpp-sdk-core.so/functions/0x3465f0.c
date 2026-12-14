@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateObject、cJSON_AS4CPP_CreateBool 的调用。
+// 功能：Document::WithBool(char const*, bool)：保证根对象存在，用 cJSON_CreateBool 创建布尔节点后以插入辅助写入指定键。
 // 名称：WithBool
 // 地址：0x3465f0
 // 组件：libaws-cpp-sdk-core.so

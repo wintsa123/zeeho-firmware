@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、init_wait_entry 的调用。
+// 功能：调频过渡开始：将 policy 标记为 transition 中并发送 PRECHANGE 通知，必要时等待并发切换结束。
 // 名称：cpufreq_freq_transition_begin
 // 地址：0xc05f16d8
 // 组件：Linux

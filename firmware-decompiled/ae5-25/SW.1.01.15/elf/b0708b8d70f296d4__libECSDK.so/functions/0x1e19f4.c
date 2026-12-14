@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PBKDF2PARAM_new、ASN1_STRING_type_new 的调用。
+// 功能：实现 PKCS5_pbkdf2_set：设置、写入或发送数据；调用 PBKDF2PARAM_new、ASN1_STRING_type_new、CRYPTO_malloc、RAND_bytes、memcpy，使用字符串 "p5_pbev2.c"，并访问全局量 LAB_001e1ac2，根据条件分支处理。
 // 名称：PKCS5_pbkdf2_set
 // 地址：0x1e19f4
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：分配并构造指定可重试错误重试策略，将错误名 vector 和最大重试次数转发给构造函数。
 // 名称：MakeShared<Aws::Client::SpecifiedRetryableErrorsRetryStrategy,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>&,int>
 // 地址：0x3af764
 // 组件：libaws-cpp-sdk-core.so

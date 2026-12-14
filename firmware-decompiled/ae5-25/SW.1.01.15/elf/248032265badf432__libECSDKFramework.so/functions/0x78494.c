@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Value::CZString::CZString、Json::Value::Value 的调用。
+// 功能：std::_Rb_tree<...>::_M_emplace_hint_unique(pair<CZString const,Value>&)：带插入提示的成员插入，复用 std::pair 实参构造键值节点并在必要时重新平衡。
 // 名称：_M_emplace_hint_unique<std::pair<Json::Value::CZString_const,Json::Value>&>
 // 地址：0x78494
 // 组件：libECSDKFramework.so

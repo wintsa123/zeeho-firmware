@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 allocate_shared<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>,std:…：初始化、分配或创建对象并建立所需关联；调用 Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>>,int_const&>。
 // 名称：allocate_shared<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>,std::allocator<Aws::Utils::ConcurrentCache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>>,int_const&>
 // 地址：0x2d6938
 // 组件：libaws-cpp-sdk-s3.so

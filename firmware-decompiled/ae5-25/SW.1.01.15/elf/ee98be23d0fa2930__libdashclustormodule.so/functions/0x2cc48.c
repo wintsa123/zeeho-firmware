@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：ATE 任意蓝牙设备测试请求：状态置 2 并取本机名称与 MCU 公共设置；mcucom 可用则解析出 6 字节地址并调用 api_btphone_setconnect 把状态置 3，否则让 960 设备断开并进入 ATE 模式；参数不为 1 时直接写入状态字。
 // 名称：ate_reqTestBtDeviceAny
 // 地址：0x2cc48
 // 组件：libdashclustormodule.so

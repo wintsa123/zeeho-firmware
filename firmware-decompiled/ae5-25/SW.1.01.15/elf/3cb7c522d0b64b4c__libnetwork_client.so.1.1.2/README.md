@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 153 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 153 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libnetwork_client.so.1.1.2`、`filesystems/spsdk/lib/libnetwork_client.so.1.1.3`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · \~sp、setNetworkMsgListener。以下功能依据静态注释推断。
+共享库 · servicename、protocol、self。以下功能依据静态注释推断。
 
-- [0x142b4](functions/0x142b4.c) 析构 sp 对象。
-- [0x14470](functions/0x14470.c) NetworkManager：设置 NetworkMsgListener。
-- [0x144f8](functions/0x144f8.c) NetworkManager：设置 NetworkMsgListener。
+- [0x142a8](functions/0x142a8.c) 实现 servicename：处理相关业务逻辑；调用 network::NetworkServiceInfo::servicename，使用字符串 "network.accessory.manager"，返回处理结果。
+- [0x142ce](functions/0x142ce.c) 实现 protocol：处理相关业务逻辑；调用 network::NetworkServiceInfo::protocol、android::RefBase::incStrong，根据条件分支处理，返回处理结果。
+- [0x14ee0](functions/0x14ee0.c) 实现 self：处理相关业务逻辑；调用 network::NetworkManagerItf::self、operator\_new、NetworkManager::NetworkManager、android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 
-[0x14470](functions/0x14470.c) → [0x14330](functions/0x14330.c) · [0x14470](functions/0x14470.c) → [0x14414](functions/0x14414.c) · [0x13eec](functions/0x13eec.c) → [0x141e0](functions/0x141e0.c) · [0x14264](functions/0x14264.c) → [0x14204](functions/0x14204.c) · [0x1474c](functions/0x1474c.c) → [0x142ea](functions/0x142ea.c)
+[0x13eec](functions/0x13eec.c) → [0x141e0](functions/0x141e0.c) · [0x14264](functions/0x14264.c) → [0x14204](functions/0x14204.c) · [0x14470](functions/0x14470.c) → [0x14330](functions/0x14330.c) · [0x14470](functions/0x14470.c) → [0x14414](functions/0x14414.c) · [0x1474c](functions/0x1474c.c) → [0x142ea](functions/0x142ea.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

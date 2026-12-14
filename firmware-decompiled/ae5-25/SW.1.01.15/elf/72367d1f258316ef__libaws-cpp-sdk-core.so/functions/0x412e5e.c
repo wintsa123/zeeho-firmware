@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire_many、aws_credentials_provider_init_base 的调用。
+// 功能：创建凭证链提供者：分配提供者与成员列表、初始化基类与数组列表，逐个 acquire 并保存成员提供者，任一步失败则销毁返回空。
 // 名称：aws_credentials_provider_new_chain
 // 地址：0x412e5e
 // 组件：libaws-cpp-sdk-core.so

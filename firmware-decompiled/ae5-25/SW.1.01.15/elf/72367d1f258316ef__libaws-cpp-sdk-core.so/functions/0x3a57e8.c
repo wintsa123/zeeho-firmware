@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回默认重试策略的名称字符串 default。
 // 名称：GetStrategyName
 // 地址：0x3a57e8
 // 组件：libaws-cpp-sdk-core.so

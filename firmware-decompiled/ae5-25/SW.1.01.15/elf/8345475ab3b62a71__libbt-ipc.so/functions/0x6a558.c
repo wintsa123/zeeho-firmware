@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_hfp_connection_context_for_rfcomm_cid、hfp_private_handle_event 的调用。
+// 功能：HFP HF 的 RFCOMM 事件处理入口：数据事件交给 AT 解析器，连接建立事件驱动 SLC 状态机，其他 RFCOMM 事件交给 HFP 私有事件处理并轮询所有连接。
 // 名称：hfp_hf_packet_handler
 // 地址：0x6a558
 // 组件：libbt-ipc.so

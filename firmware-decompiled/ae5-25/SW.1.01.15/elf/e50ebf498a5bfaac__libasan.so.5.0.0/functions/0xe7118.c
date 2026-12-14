@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_000335a4，操作全局量 DAT_00189ae4、DAT_00189ae0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000e7118
 // 地址：0xe7118
 // 组件：libasan.so.5.0.0

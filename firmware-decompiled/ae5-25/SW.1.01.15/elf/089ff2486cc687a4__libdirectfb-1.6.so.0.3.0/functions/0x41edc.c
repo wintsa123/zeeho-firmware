@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::ISurfaceClient_Real::FrameAck、DirectFB::ISurfaceClient_Requestor::FrameAck 的调用。
+// 功能：实现 CoreSurfaceClient_FrameAck：处理相关业务逻辑；调用 DirectFB::ISurfaceClient_Real::FrameAck、DirectFB::ISurfaceClient_Requestor::FrameAck，操作全局量 PTR_FrameAck_000bdbcc、PTR_FrameAck_000bdbb4，根据条件分支处理，读写参数对象字段。
 // 名称：CoreSurfaceClient_FrameAck
 // 地址：0x41edc
 // 组件：libdirectfb-1.6.so.0.3.0

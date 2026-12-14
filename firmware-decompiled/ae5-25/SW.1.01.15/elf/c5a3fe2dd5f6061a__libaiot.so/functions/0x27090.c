@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mbedtls_ssl_conf_authmode：处理相关业务逻辑；读写参数对象字段。
 // 名称：mbedtls_ssl_conf_authmode
 // 地址：0x27090
 // 组件：libaiot.so

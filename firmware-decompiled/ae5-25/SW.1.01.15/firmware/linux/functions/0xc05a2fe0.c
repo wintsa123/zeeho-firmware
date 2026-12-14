@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sd_major、sd_revalidate_disk 的调用。
+// 功能：异步完成 sd 探测：初始化块设备运行时 PM，调用 device_add_disk 注册磁盘并打印 Attached SCSI disk 与 removable 标记，失败时回滚并释放自动 PM 引用。
 // 名称：sd_probe_async
 // 地址：0xc05a2fe0
 // 组件：Linux

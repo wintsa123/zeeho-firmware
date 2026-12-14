@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpiod_set_array_value_complex 的调用。
+// 功能：批量设置 GPIO 数组的原始（raw）电平，不应用 active-low 极性：count 为 0 直接返回，否则调用 gpiod_set_array_value_complex 并传入 raw=1、cansleep=0。
 // 名称：gpiod_set_raw_array_value
 // 地址：0xc0548218
 // 组件：Linux

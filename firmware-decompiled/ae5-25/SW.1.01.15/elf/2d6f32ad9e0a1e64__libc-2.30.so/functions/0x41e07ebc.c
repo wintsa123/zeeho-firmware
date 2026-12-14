@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rindex、memrchr 的调用。
+// 功能：实现 dirname：处理相关业务逻辑；调用 rindex、memrchr，操作全局量 LAB_41e07ef0、LAB_41e07f10，根据条件分支处理，包含循环遍历。
 // 名称：dirname
 // 地址：0x41e07ebc
 // 组件：libc-2.30.so

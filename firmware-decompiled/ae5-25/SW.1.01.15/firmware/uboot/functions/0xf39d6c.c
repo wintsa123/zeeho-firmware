@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f3963c、FUN_00f19c9c、FUN_00f377a0、FUN_00f19ce4、FUN_00f37924，使用字符串 "Size of read exceeds partition or device limi…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00f39d6c
 // 地址：0xf39d6c
 // 组件：U-Boot

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x34 处的函数指针间接调用。
+// 功能：实现 doKerning：处理相关业务逻辑；调用 QFontEngineMulti::doKerning、FUN_41b0f8b8、FUN_41b0f908，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：doKerning
 // 地址：0x41b0d20e
 // 组件：libQt5Gui.so.5.3.2

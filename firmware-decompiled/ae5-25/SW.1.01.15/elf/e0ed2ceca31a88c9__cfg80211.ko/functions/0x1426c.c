@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：实现 reg_initiator_name：处理相关业务逻辑；调用 warn_slowpath_null，使用字符串 "net/wireless/reg.c"，并访问全局量 PTR_DAT_0002d928，根据条件分支处理。
 // 名称：reg_initiator_name
 // 地址：0x1426c
 // 组件：cfg80211.ko

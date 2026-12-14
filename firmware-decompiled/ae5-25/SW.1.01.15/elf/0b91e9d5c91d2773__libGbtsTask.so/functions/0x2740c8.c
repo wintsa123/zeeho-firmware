@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_uints、CIDME_GetCidcbWithHandle 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 read_uints、CIDME_GetCidcbWithHandle、timer_cancel、CIDME_GetCidcbRemoteWithHandle、CID_ConnectCfm，操作全局量 LAB_0027411a、LAB_0027412e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_002740c8
 // 地址：0x2740c8
 // 组件：libGbtsTask.so

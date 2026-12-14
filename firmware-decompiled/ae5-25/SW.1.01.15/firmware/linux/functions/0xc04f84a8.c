@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xe18 处的操作。
+// 功能：清除最旧脏序列缓存：YAFFS2 下若指定对象为空或其序列号等于缓存值，则把 dev+0xe18 与 dev+0xe1c 清 0。
 // 名称：yaffs2_clear_oldest_dirty_seq
 // 地址：0xc04f84a8
 // 组件：Linux

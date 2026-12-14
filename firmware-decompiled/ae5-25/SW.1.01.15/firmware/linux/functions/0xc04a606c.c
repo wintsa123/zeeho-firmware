@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：file 版写许可内部释放：经 file->f_path.mnt 取 mount，把其写者计数减一
 // 名称：__mnt_drop_write_file
 // 地址：0xc04a606c
 // 组件：Linux

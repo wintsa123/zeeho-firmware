@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 PrintServiceClass：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::PrintServiceClass、google::protobuf::io::Printer::Print、$class_name$、google::protobuf::io::Printer::Indent、std::__cxx11::string::_M_construct<char_const*>，使用字符串 "class $class_na…
 // 名称：PrintServiceClass
 // 地址：0x69b30
 // 组件：libprotoc.so.8.0.0

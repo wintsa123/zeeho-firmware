@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strrchr、dup_binstr 的调用。
+// 功能：实现 wpa_config_parse_string：解析输入并执行相应处理流程；调用 strrchr、dup_binstr、malloc、printf_decode、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：wpa_config_parse_string
 // 地址：0x1a0c4
 // 组件：libwpa_cli.so

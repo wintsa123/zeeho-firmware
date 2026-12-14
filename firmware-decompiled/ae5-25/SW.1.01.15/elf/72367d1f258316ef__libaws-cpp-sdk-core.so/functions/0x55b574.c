@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_byte_buf_write_float_be32。
+// 功能：按字节序规范化32位数：小端平台仅保留低8位（与0xff），大端平台原样返回。
 // 名称：FUN_0055b574
 // 地址：0x55b574
 // 组件：libaws-cpp-sdk-core.so

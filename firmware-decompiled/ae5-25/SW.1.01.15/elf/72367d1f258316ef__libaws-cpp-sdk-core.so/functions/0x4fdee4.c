@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：套接字封装：启用 TCP_CORK 聚合小包发送；先检查 param_1 是否为空；主要调用 setsockopt；返回计算结果或状态码。
 // 名称：FUN_004fdee4
 // 地址：0x4fdee4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QReadWriteLock::lockForRead 的调用。
+// 功能：实现 searchPaths：查询、读取或获取所需数据；调用 QDir::searchPaths、FUN_415b78b8、QReadWriteLock::lockForRead、FUN_41552b6e、FUN_414e5ca0，根据条件分支处理，返回处理结果。
 // 名称：searchPaths
 // 地址：0x41551e62
 // 组件：libQt5Core.so.5.3.2

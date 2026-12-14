@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：DashTheme01::slot_startPhoneAppOta：收到 OTA 启动通知，当参数为 1 时打印 ota start；若父控件的页面状态字段 +0x198 不等于 5，则构造含 "ota_v2" 的 QStringList 作为 QVariant 参数，经虚表偏移 200 的接口以参数 5 调用并跳转 OTA 页面，否则打印 ota condition failed。
 // 名称：slot_startPhoneAppOta
 // 地址：0xbfcdc
 // 组件：libdashclustoractivity.so

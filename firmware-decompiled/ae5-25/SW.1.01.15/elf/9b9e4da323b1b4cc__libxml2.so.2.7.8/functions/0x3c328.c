@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSkipBlankChars、xmlParserHandlePEReference 的调用。
+// 功能：实现 xmlParseSDDecl：解析输入并执行相应处理流程；调用 xmlSkipBlankChars、xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput、FUN_0003282c，操作全局量 LAB_0003c3be、LAB_0003c558，根据条件分支处理，读写参数对象字段。
 // 名称：xmlParseSDDecl
 // 地址：0x3c328
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAction::activate、QMenuBar::triggered 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QAction::activate、FUN_41873a42、FUN_4186e0fe、FUN_418ec818、FUN_418ec838，操作全局量 LAB_418e8a08，根据条件分支处理，包含循环遍历。
 // 名称：FUN_418e8964
 // 地址：0x418e8964
 // 组件：libQt5Widgets.so.5.3.2

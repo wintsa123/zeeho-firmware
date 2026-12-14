@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、VectorSignedToFloat 的调用。
+// 功能：实现 omp_get_wtime：查询、读取或获取所需数据；调用 clock_gettime、VectorSignedToFloat，根据条件分支处理，返回处理结果。
 // 名称：omp_get_wtime
 // 地址：0x266f8
 // 组件：libgomp.so.1.0.0

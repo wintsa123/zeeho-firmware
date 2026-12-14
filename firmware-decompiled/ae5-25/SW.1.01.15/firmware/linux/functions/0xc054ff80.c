@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注销路径（clk_hw_unregister_gate），调用 clk_hw_unregister。
+// 功能：注销 gate clk_hw：调用 clk_hw_unregister 后 kfree
 // 名称：clk_hw_unregister_gate
 // 地址：0xc054ff80
 // 组件：Linux

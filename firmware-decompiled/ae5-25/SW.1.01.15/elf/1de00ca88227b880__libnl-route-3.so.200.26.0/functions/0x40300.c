@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_dump、rtnl_link_get_name 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nl_dump、FUN_0002d80c、rtnl_link_get_name、nl_dump_line，使用字符串 "link"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00040300
 // 地址：0x40300
 // 组件：libnl-route-3.so.200.26.0

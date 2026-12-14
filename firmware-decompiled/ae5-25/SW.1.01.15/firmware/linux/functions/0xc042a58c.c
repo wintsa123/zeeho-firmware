@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：增加 pwq 引用计数：校验引用计数未超过上限后原子递增，非法状态经 warn_slowpath_null 报出。
 // 名称：get_pwq
 // 地址：0xc042a58c
 // 组件：Linux

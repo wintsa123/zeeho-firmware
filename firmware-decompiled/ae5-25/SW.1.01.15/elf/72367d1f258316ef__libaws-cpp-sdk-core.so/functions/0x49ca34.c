@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_free。
+// 功能：清理连接托管的读写 I/O 缓冲，调用 0x49c846 与 0x49c93c
 // 名称：FUN_0049ca34
 // 地址：0x49ca34
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、cfg80211_del_sta_sinfo 的调用。
+// 功能：实现 rtw_cfg80211_indicate_sta_disassoc：处理相关业务逻辑；调用 printk、s、cfg80211_del_sta_sinfo，使用字符串 "%s%sRTW: %s(%s) "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_cfg80211_indicate_sta_disassoc
 // 地址：0x82944
 // 组件：8821cs.ko

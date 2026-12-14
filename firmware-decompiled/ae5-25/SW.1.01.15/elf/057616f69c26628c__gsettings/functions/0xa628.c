@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_settings_schema_key_get_value_type、g_variant_parse 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_settings_schema_key_get_value_type、g_variant_parse、g_variant_type_equal、g_clear_error、g_variant_new_string，使用字符串 "')) { g_clear_error(&local_1c); local…"，并访问全局量 DAT_000157fc，根据条件分支处理。
 // 名称：FUN_0000a628
 // 地址：0xa628
 // 组件：gsettings

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate 的调用。
+// 功能：实现 displayName：处理相关业务逻辑；调用 QStandardPaths::displayName、QCoreApplication::translate，使用字符串 "Desktop"，按多分支选择处理路径，返回处理结果。
 // 名称：displayName
 // 地址：0x415636e4
 // 组件：libQt5Core.so.5.3.2

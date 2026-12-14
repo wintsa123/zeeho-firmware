@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、software_udf 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00340694、av_log、software_udf、FUN_0023dd00、memmove，使用字符串 "Packet type: %s "，并访问全局量 DAT_0043e490，根据条件分支处理。
 // 名称：FUN_0010929c
 // 地址：0x10929c
 // 组件：libavcodec.so.56.13.100

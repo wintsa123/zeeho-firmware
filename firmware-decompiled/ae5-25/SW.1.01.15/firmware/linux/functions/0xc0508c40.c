@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_init_shash_ops_async 的调用。
+// 功能：初始化 ahash tfm：若底层是 shash 模板则设置 shash 适配回调，否则安装异步操作表并初始化内部 tfm。
 // 名称：crypto_ahash_init_tfm
 // 地址：0xc0508c40
 // 组件：Linux

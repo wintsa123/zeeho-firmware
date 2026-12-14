@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Rb_tree、_Vector_base 的调用。
+// 功能：实现 getDenyConnection：中止执行流程或报告断言失败；调用 spbt::BtDenyListEventHadnlder::getDenyConnection、_Rb_tree、std::allocator<unsigned_char>>::_M_range_insert<unsigned_char*>、_Vector_base、vector，使用字符串 "BtDenyListEventHadnlder"，并访问全局量 LAB_00042c06，根据条件分支处理。
 // 名称：getDenyConnection
 // 地址：0x42b64
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::disconnectImpl 的调用。
+// 功能：蓝牙电话页信号断开：断开本页与 Api_BtPhone/MCUCOMModule 的信号连接。
 // 名称：DisConnectSignal
 // 地址：0x15066c
 // 组件：libdashclustoractivity.so

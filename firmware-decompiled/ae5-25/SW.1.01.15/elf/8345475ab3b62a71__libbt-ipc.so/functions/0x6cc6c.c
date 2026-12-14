@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_can_send_packet_now、l2cap_reserve_packet_buffer 的调用。
+// 功能：发送 RFCOMM 端口配置命令帧（PN）：设置波特率相关参数、数据位/校验/流控/停止位等字段并带 FCS 发送。
 // 名称：rfcomm_send_port_configuration
 // 地址：0x6cc6c
 // 组件：libbt-ipc.so

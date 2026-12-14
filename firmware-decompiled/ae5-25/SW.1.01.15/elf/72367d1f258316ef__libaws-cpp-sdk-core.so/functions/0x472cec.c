@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_unlock、aws_logger_get 的调用。
+// 功能：释放 PKCS#11 互斥锁，失败时记录错误并返回失败
 // 名称：FUN_00472cec
 // 地址：0x472cec
 // 组件：libaws-cpp-sdk-core.so

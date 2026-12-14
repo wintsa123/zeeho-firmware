@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：Ui_SetupViewForm::retranslateUi：设置窗口标题为 "Form"、返回按钮显示文本为 "Return"、标签文本为 "System"。
 // 名称：retranslateUi
 // 地址：0x69d50
 // 组件：libsetupviews.so.1.0.0

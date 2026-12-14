@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_first、rb_next 的调用。
+// 功能：释放分片队列rbtree上的所有skb片段：rb_first/rb_next遍历并rb_erase摘除，对每个skb调用kfree_skb。
 // 名称：inet_frag_rbtree_purge
 // 地址：0xc0681200
 // 组件：Linux

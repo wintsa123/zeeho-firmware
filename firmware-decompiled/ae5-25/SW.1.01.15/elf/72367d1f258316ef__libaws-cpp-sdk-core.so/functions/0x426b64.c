@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mutex_lock 的调用。
+// 功能：释放连接管理器外部引用：加锁递减计数，归零时置状态 2、通知后台工作、调度最终销毁任务并释放引用计数，计数已为零时仅记录告警日志。
 // 名称：aws_http_connection_manager_release
 // 地址：0x426b64
 // 组件：libaws-cpp-sdk-core.so

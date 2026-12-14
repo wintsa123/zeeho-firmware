@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 _DAT_00f97940 的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00f19ce4、FUN_00f15b38、FUN_00f57fa0、FUN_00f16174、FUN_00f17ecc，使用字符串 "scanning usb for storage devices..."，并访问全局量 DAT_00f97610，根据条件分支处理。
 // 名称：FUN_00f183e8
 // 地址：0xf183e8
 // 组件：U-Boot

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::getEventType、std::__cxx11::string::_M_create 的调用。
+// 功能：车况事件分派器：按事件 type 0–18 提取并校验对应载荷，转发到 SDK 单例虚接口并记录结果。
 // 名称：callECSDKEvent
 // 地址：0x58d84
 // 组件：libECSDKFramework.so

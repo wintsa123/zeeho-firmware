@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_log 的调用。
+// 功能：实现 avcodec_get_chroma_sub_sample：中止执行流程或报告断言失败；调用 av_pix_fmt_desc_get、av_log、abort，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 DAT_0044fe18，根据条件分支处理。
 // 名称：avcodec_get_chroma_sub_sample
 // 地址：0x2167dc
 // 组件：libavcodec.so.56.13.100

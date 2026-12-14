@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断当前任务是否应跳过指定节点的空闲页统计：检查 task->mems_allowed 中该 node 位是否置位，未置位返回跳过。
 // 名称：skip_free_areas_node.part.0
 // 地址：0xc0465e40
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 file_update_time、disableIRQinterrupts 的调用。
+// 功能：FUSE 的 page_mkwrite 回调：更新文件时间，锁住页并等待旧写回结束，确认页缓存可用后返回已锁状态以便可写映射。
 // 名称：fuse_page_mkwrite
 // 地址：0xc04e3db8
 // 组件：Linux

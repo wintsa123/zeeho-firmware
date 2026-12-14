@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、con_release_unimap 的调用。
+// 功能：清空控制台 unimap：分配空的 unimapdesc，释放旧映射表并重置映射计数。
 // 名称：con_do_clear_unimap
 // 地址：0xc055e74c
 // 组件：Linux

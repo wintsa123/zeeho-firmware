@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get 的调用。
+// 功能：UnitTestImpl::GetTestPartResultReporterForCurrentThread：返回当前线程绑定的结果报告器。
 // 名称：GetTestPartResultReporterForCurrentThread
 // 地址：0xa7d14
 // 组件：libtesting-resources.so

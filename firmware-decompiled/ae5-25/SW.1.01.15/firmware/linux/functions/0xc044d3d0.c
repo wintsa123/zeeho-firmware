@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：posix_clock 字符设备的 release 入口：调用驱动 release 回调并递减 kref，引用归零时执行 device release 并清除 file->private_data。
 // 名称：posix_clock_release
 // 地址：0xc044d3d0
 // 组件：Linux

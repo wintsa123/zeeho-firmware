@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_request_can_send_now_event 的调用。
+// 功能：拒绝指定信道的 RFCOMM 连接请求：设置拒绝标志并触发发送机会以发送 DMN。
 // 名称：rfcomm_decline_connection
 // 地址：0x6cfb4
 // 组件：libbt-ipc.so

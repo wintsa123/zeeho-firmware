@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x2c 处的操作。
+// 功能：实现 flnl_request_set_fwmark：设置、写入或发送数据；读写参数对象字段。
 // 名称：flnl_request_set_fwmark
 // 地址：0x27030
 // 组件：libnl-route-3.so.200.26.0

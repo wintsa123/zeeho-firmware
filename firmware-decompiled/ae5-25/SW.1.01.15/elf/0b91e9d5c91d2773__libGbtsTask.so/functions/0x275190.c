@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_UnmapFixedCidInd、CID_StandardDestroy 的调用。
+// 功能：实现 CID_FsmFixedDisconnectAcl：清理、释放相关资源或注销对象；调用 L2CA_UnmapFixedCidInd、CID_StandardDestroy、__stack_chk_fail，根据条件分支处理。
 // 名称：CID_FsmFixedDisconnectAcl
 // 地址：0x275190
 // 组件：libGbtsTask.so

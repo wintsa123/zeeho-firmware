@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、s_aws_imds_get_converted_resource 的调用。
+// 功能：异步获取 IAM 安全凭据：分配上下文后以凭据 JSON 解析器查询指定角色路径。
 // 名称：aws_imds_client_get_credentials
 // 地址：0x40bb94
 // 组件：libaws-cpp-sdk-core.so

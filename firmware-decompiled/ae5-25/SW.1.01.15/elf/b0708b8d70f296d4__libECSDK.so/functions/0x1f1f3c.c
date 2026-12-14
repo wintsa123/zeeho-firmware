@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CONF_module_set_usr_data：设置、写入或发送数据；读写参数对象字段。
 // 名称：CONF_module_set_usr_data
 // 地址：0x1f1f3c
 // 组件：libECSDK.so

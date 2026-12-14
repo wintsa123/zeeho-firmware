@@ -9,7 +9,7 @@
     "external": 13,
     "entries": 35,
     "functions": 22,
-    "unconfirmed": 2,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -150,9 +150,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10790.c",
-      "sha256": "daab57f9033601f601f9e0186eb5373e382db05063f2822605cf852cbdb809a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af406b72bd1cecae3feb82f77f5b1dde4373be70e45803fe9d475e338522fb40",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 signal_proc_init、LogPrint、operator_new、PlayerService::PlayerService、MetaDataService::MetaDataService；使用字符串 \"<2>[xxxxxxxxxx][%s %s %s %d] WRN:\"；根据条件分支处理"
     },
     {
       "address": "0x10898",
@@ -216,9 +217,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10958.c",
-      "sha256": "c3d454286d6cc220e182bb3bb472d2544c891c3e5f56c9147daf1dc9851a28b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2375131424a23f3e065b98eee1f12f630b24f879255e219bd526a3d46ff00b62",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x1099c",

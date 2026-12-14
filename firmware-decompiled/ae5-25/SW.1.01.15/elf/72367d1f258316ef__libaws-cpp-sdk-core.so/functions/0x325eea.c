@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：执行红黑树节点插入/就地构造（键类型 std::string_const），维护平衡与父子链接
 // 名称：_M_insert_equal_lower_node
 // 地址：0x325eea
 // 组件：libaws-cpp-sdk-core.so

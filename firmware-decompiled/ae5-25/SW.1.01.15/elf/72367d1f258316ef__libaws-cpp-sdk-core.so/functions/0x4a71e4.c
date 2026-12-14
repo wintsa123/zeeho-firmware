@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_free。
+// 功能：清理连接内多个哈希、stuffer 与密钥材料子结构
 // 名称：FUN_004a71e4
 // 地址：0x4a71e4
 // 组件：libaws-cpp-sdk-core.so

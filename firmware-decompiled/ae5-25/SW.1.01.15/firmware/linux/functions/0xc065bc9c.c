@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_init_xmit_timers、jiffies_to_usecs 的调用。
+// 功能：初始化新建 TCP 套接字：设置初始状态、接收/发送窗口、拥塞控制算法和定时器，初始化 TCP cork 与队列队列。
 // 名称：tcp_init_sock
 // 地址：0xc065bc9c
 // 组件：Linux

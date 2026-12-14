@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_write、avio_flush 的调用。
+// 功能：实现 avio_close_dyn_buf：清理、释放相关资源或注销对象；调用 avio_write、avio_flush、av_free，操作全局量 DAT_000afb78，根据条件分支处理，读写参数对象字段。
 // 名称：avio_close_dyn_buf
 // 地址：0x2f698
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_read_debugfs 的调用。
+// 功能：debugfs range 文件读出回调：取出范围保存的起止寄存器并转调寄存器转储函数。
 // 名称：regmap_range_read_file
 // 地址：0xc05901bc
 // 组件：Linux

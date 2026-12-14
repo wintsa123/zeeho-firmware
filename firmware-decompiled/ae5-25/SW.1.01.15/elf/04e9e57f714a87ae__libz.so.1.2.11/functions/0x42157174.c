@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crc32、adler32 的调用。
+// 功能：实现 inflate：处理相关业务逻辑；调用 crc32、adler32、memcpy、FUN_421592e0、FUN_421566ac，使用字符串 "invalid window size"，并访问全局量 LAB_4215721e，按多分支选择处理路径。
 // 名称：inflate
 // 地址：0x42157174
 // 组件：libz.so.1.2.11

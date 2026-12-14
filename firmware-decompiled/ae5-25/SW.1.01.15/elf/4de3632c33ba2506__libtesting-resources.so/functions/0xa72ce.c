@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unordered_set、vector 的调用。
+// 功能：析构过滤器对象：销毁负向 unordered_set 与正向 vector。
 // 名称：FUN_000a72ce
 // 地址：0xa72ce
 // 组件：libtesting-resources.so

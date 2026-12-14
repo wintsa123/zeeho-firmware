@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_remove 的调用。
+// 功能：释放匿名块设备号：ida_remove 归还 minor 号并更新最小空闲号记录
 // 名称：free_anon_bdev
 // 地址：0xc0493efc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb、HintPreloadData 的调用。
+// 功能：释放传入 skb 并递减 netlink socket 引用计数，归零时 sk_free；用于发送路径取消 skb 挂接。
 // 名称：netlink_detachskb
 // 地址：0xc06485d8
 // 组件：Linux

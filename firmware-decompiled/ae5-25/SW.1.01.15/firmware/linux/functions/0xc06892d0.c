@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_input 的调用。
+// 功能：IPv4 XFRM协议接收入口：直接调用xfrm_input处理skb。
 // 名称：xfrm4_rcv
 // 地址：0xc06892d0
 // 组件：Linux

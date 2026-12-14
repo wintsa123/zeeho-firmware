@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_i2d 的调用。
+// 功能：实现 i2d_re_X509_tbs：处理相关业务逻辑；调用 ASN1_item_i2d，读写参数对象字段。
 // 名称：i2d_re_X509_tbs
 // 地址：0x1d8c5c
 // 组件：libECSDK.so

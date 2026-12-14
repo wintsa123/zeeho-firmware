@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、coprocessor_movefromRt、sprintf、__res_context_query，使用字符串 "%s.%s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00014150
 // 地址：0x14150
 // 组件：libresolv-2.30.so

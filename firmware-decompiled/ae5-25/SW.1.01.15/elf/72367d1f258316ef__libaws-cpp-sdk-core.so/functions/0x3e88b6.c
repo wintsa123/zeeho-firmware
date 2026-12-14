@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_date_time_to_utc_time_str 的调用。
+// 功能：按指定日期格式把 DateTime 转为 UTC/GMT 字符串：调用 aws_date_time_to_utc_time_str 写入字节缓冲并返回成功布尔值。
 // 名称：ToGmtString
 // 地址：0x3e88b6
 // 组件：libaws-cpp-sdk-core.so

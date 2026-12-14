@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getTmpPath、writeFile 的调用。
+// 功能：实现 downloadOTAResultFileByNetwork：处理相关业务逻辑；调用 CarbitECSDK::OTAManager::downloadOTAResultFileByNetwork、FUN_00135ad8、getTmpPath、writeFile、NetworkOTA::downloadOTAFile，操作全局量 LAB_00139a62，根据条件分支处理，读写参数对象字段。
 // 名称：downloadOTAResultFileByNetwork
 // 地址：0x139990
 // 组件：libECSDK.so

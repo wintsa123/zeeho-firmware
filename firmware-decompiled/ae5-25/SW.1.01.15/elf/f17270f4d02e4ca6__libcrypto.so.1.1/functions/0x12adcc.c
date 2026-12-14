@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、PKCS12_verify_mac 的调用。
+// 功能：实现 PKCS12_parse：解析输入并执行相应处理流程；调用 ERR_put_error、PKCS12_verify_mac、OPENSSL_sk_new_null、PKCS12_unpack_authsafes、OPENSSL_sk_num，使用字符串 "crypto/pkcs12/p12_kiss.c"，并访问全局量 LAB_0012af16，根据条件分支处理。
 // 名称：PKCS12_parse
 // 地址：0x12adcc
 // 组件：libcrypto.so.1.1

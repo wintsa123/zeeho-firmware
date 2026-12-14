@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_read_lock、CRYPTO_THREAD_unlock 的调用。
+// 功能：实现 BN_MONT_CTX_set_locked：设置、写入或发送数据；调用 CRYPTO_THREAD_read_lock、CRYPTO_THREAD_unlock、BN_MONT_CTX_new、BN_MONT_CTX_set、CRYPTO_THREAD_write_lock，根据条件分支处理，返回处理结果。
 // 名称：BN_MONT_CTX_set_locked
 // 地址：0x91bf8
 // 组件：libcrypto.so.1.1

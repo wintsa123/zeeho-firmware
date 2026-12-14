@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scaleDown10ToUp 的调用。
+// 功能：swap::speedTurnTo6AR9()：speedTurn 的 6AR9 化油器车型变体，分段阈值增加 0x7d1 一档（该档加 0xaa），其余换算与限幅逻辑相同。
 // 名称：speedTurnTo6AR9
 // 地址：0x3eff4
 // 组件：libapis.so.1.0.0

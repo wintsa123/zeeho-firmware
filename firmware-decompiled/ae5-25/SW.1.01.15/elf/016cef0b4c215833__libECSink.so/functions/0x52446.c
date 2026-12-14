@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECIntegration::config、ECProbeTimer::startup 的调用。
+// 功能：实现 enter：处理相关业务逻辑；调用 ECProbeState::enter、ECIntegration::config、ECProbeTimer::startup、shared_ptr，读写参数对象字段，返回处理结果。
 // 名称：enter
 // 地址：0x52446
 // 组件：libECSink.so

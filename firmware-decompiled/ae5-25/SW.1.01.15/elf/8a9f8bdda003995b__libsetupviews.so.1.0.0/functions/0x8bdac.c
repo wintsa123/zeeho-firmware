@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UsbControl::getInstance、UsbControl::setUsbTestMode 的调用。
+// 功能：SetupUsbTest::TEST_SE0：设置 USB 测试模式为 3（SE0）并打印日志。
 // 名称：TEST_SE0
 // 地址：0x8bdac
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning、png_set_interlace_handling 的调用。
+// 功能：实现 png_read_image：查询、读取或获取所需数据；调用 png_warning、png_set_interlace_handling、png_start_read_image、png_read_row，使用字符串 "Interlace handling should be turned on when u…"，根据条件分支处理，包含循环遍历。
 // 名称：png_read_image
 // 地址：0x1b496
 // 组件：libpng16.so.16.2.0

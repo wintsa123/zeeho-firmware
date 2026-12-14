@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16、bw_debug 的调用。
+// 功能：校验 RTL 配置 TLV：核对总长度字段与参数长度，逐项打印 TAG/OFFSET/SIZE 并检查结束偏移一致性。
 // 名称：FUN_0007a38c
 // 地址：0x7a38c
 // 组件：libbt-ipc.so

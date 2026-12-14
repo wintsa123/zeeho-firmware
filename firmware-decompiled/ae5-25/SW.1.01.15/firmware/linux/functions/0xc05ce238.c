@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_set_xfer_buf、strlen 的调用。
+// 功能：为 SCSI INQUIRY 响应填充厂商/型号/版本字段（空格补齐）并写回命令传输缓冲区。
 // 名称：fill_inquiry_response.part.0
 // 地址：0xc05ce238
 // 组件：Linux

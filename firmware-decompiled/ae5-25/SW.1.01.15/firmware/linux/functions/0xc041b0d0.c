@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：DUMMY MASTER 域省电控制：参数 0/1 写 f0800010=0x2000000/0x2000200，其他参数打印寄存器返回 1。
 // 名称：psu_system_dummy_master
 // 地址：0xc041b0d0
 // 组件：Linux

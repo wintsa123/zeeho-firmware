@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 btSrv_getBtModuleName：中止执行流程或报告断言失败；调用 spbt::RG440_BlueTooth::btSrv_getBtModuleName、__android_log_print、abort，使用字符串 "RG440_BlueTooth"，根据条件分支处理，返回处理结果。
 // 名称：btSrv_getBtModuleName
 // 地址：0x21740
 // 组件：libmodule_bluetooth_service.so

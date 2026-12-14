@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、warn_slowpath_null 的调用。
+// 功能：i_size 扩展后处理尾部页：若页被映射且需写回则 page_mkclean、标脏并解锁。
 // 名称：pagecache_isize_extended
 // 地址：0xc046c9f8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_s_file、BIO_new 的调用。
+// 功能：实现 SSL_use_PrivateKey_file：处理相关业务逻辑；调用 BIO_s_file、BIO_new、ERR_put_error、BIO_free、BIO_ctrl，使用字符串 "ssl/ssl_rsa.c"，并访问全局量 LAB_00038a2e，根据条件分支处理。
 // 名称：SSL_use_PrivateKey_file
 // 地址：0x389ec
 // 组件：libssl.so.1.1

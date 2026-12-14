@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_packet、av_grow_packet 的调用。
+// 功能：实现 av_append_packet：设置、写入或发送数据；调用 av_get_packet、FUN_0009d104、av_grow_packet、avio_read、av_shrink_packet，操作全局量 LAB_0009d288，根据条件分支处理，包含循环遍历。
 // 名称：av_append_packet
 // 地址：0x9d2ec
 // 组件：libavformat.so.56.15.102

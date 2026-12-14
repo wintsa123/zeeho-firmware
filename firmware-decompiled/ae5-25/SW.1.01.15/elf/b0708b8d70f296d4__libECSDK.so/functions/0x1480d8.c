@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNSPlatformMemZero、sigaction 的调用。
+// 功能：实现 mDNSPosixIgnoreSignalInEventLoop：执行同步、等待或加解锁操作；调用 mDNSPlatformMemZero、sigaction、sigdelset，操作全局量 DAT_0036d4ac，返回处理结果。
 // 名称：mDNSPosixIgnoreSignalInEventLoop
 // 地址：0x1480d8
 // 组件：libECSDK.so

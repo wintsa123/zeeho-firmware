@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCharFormat::QTextCharFormat、QColor::QColor 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QTextCharFormat::QTextCharFormat、QColor::QColor、QBrush::QBrush、QBrush::operator_cast_to_QVariant、QColor::operator_cast_to_QVariant，操作全局量 LAB_000151fa，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_000151c4
 // 地址：0x151c4
 // 组件：libibusplatforminputcontextplugin.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::invalidate、QPixmap::QPixmap 的调用。
+// 功能：实现 operator>>：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、QColor::invalidate、QPixmap::QPixmap、QBrush::QBrush、QBrush::~QBrush，操作全局量 LAB_41b5f6e0、LAB_41b5f7e6，根据条件分支处理，包含循环遍历。
 // 名称：operator>>
 // 地址：0x41b5f67e
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmem_cache_free_bulk 的调用。
+// 功能：批量分配 slab 对象：循环调用 kmem_cache_alloc，失败时回滚释放已分配项。
 // 名称：__kmem_cache_alloc_bulk
 // 地址：0xc0476afc
 // 组件：Linux

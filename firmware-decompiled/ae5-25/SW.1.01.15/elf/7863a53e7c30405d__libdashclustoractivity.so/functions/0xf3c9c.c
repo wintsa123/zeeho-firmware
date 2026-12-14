@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：BaseTheme::GetSYSPRO_NAME_AUTOLIGHT(QString)：读取系统属性 persist.sys.autolight 的 QString 包装；属性读取失败时若传入的默认 QString 非空则先写回该属性并返回该默认串，否则返回属性值字符串。
 // 名称：GetSYSPRO_NAME_AUTOLIGHT
 // 地址：0xf3c9c
 // 组件：libdashclustoractivity.so

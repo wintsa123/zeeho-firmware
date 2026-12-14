@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。
+// 功能：实现 InitLogSilencerCountOnce：检查条件或比较数据并返回判断结果；调用 google::protobuf::internal::InitLogSilencerCountOnce、GoogleOnceInitImpl、FunctionClosure0::~FunctionClosure0，操作全局量 PTR__FunctionClosure0_000becbc，根据条件分支处理，返回处理结果。
 // 名称：InitLogSilencerCountOnce
 // 地址：0x550d4
 // 组件：libprotobuf.so.8.0.0

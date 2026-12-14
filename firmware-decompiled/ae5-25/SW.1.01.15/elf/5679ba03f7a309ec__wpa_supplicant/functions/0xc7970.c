@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000204c8、FUN_000c76d8、FUN_00020f40、FUN_00020e90、buffer，使用字符串 "Off-channel: Send action frame: freq=%d dst=%…"，并访问全局量 LAB_000c7a50，根据条件分支处理。
 // 名称：FUN_000c7970
 // 地址：0xc7970
 // 组件：wpa_supplicant

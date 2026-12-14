@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libMessageCancel、linked_list_remove 的调用。
+// 功能：释放 RFCOMM 信道/会话：取消定时器、遍历链表解除关联并上报通道关闭，最后释放会话结构。
 // 名称：FUN_0006ae3c
 // 地址：0x6ae3c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_stack_limits、CARRY4 的调用。
+// 功能：把分区 bdev 队列的限制栈叠到磁盘队列：调用 bdev_stack_limits 合并并打印拓扑告警，使磁盘正确继承下层限制。
 // 名称：disk_stack_limits
 // 地址：0xc051e068
 // 组件：Linux

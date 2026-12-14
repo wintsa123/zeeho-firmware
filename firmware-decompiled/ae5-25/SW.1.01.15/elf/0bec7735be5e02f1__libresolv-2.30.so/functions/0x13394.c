@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、__p_option 的调用。
+// 功能：实现 __fp_resstat：处理相关业务逻辑；调用 fwrite、__p_option、fprintf、putc，使用字符串 ";; res options:"，根据条件分支处理，包含循环遍历。
 // 名称：__fp_resstat
 // 地址：0x13394
 // 组件：libresolv-2.30.so

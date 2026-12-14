@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、__errno_location 的调用。
+// 功能：创建 PTY 主设备并把 /dev/bw_serial 符号链接指向其从端，作为 host control 串口通道。
 // 名称：host_control_uart_open_prepare
 // 地址：0x317bc
 // 组件：libbt-ipc.so

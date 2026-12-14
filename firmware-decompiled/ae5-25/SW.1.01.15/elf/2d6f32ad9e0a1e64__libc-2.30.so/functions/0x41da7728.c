@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41da7cac。
+// 功能：实现 __isoc99_scanf：处理相关业务逻辑；调用 FUN_41da7cac。
 // 名称：__isoc99_scanf
 // 地址：0x41da7728
 // 组件：libc-2.30.so

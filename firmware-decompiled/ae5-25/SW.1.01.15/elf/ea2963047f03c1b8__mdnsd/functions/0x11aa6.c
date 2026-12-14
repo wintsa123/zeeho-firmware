@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、strcmp 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、FUN_00013534、FUN_00011a68、FUN_00030f4a、strcmp，使用字符串 "m != NULL"，并访问全局量 LAB_00011aca，根据条件分支处理。
 // 名称：FUN_00011aa6
 // 地址：0x11aa6
 // 组件：mdnsd

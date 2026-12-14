@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TextElement、QArrayData::deallocate 的调用。
+// 功能：QVector<TextElement> 共享数据析构：逐元素调用 TextElement 析构函数后释放数组数据。
 // 名称：FUN_001118da
 // 地址：0x1118da
 // 组件：libdashclustoractivity.so

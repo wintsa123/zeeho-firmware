@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、_rtw_mfree 的调用。
+// 功能：实现 report_wmm_edca_update：设置、写入或发送数据；调用 _rtw_zmalloc、_rtw_mfree、_rtw_init_listhead、ATOMIC_INC_RETURN、rtw_enqueue_cmd，根据条件分支处理，读写参数对象字段。
 // 名称：report_wmm_edca_update
 // 地址：0x36c24
 // 组件：8733bs.ko

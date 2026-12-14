@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addrconf_notify 的调用。
+// 功能：接口 disable_ipv6 配置变化时模拟设备 down/up 事件，调用 addrconf_notify 关闭或启用该接口的 IPv6 配置。
 // 名称：dev_disable_change
 // 地址：0xc06a2c80
 // 组件：Linux

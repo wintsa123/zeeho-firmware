@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：按 id 释放当前 bank 内的全部分配：逐节点递减引用计数，计数归零时解除 DMA 映射并释放记录
 // 名称：dlFreeAll_cma
 // 地址：0xc04158b8
 // 组件：Linux

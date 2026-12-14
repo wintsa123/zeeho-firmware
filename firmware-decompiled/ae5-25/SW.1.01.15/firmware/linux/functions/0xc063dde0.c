@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、qdisc_alloc 的调用。
+// 功能：创建默认 qdisc：try_module_get 增加 ops 模块引用后调用 qdisc_alloc 分配 qdisc，设置 given handle 并调用 ops->init 回调初始化；失败时销毁 qdisc 或 module_put，返回 qdisc 指针或 NULL。
 // 名称：qdisc_create_dflt
 // 地址：0xc063dde0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_selector_match 的调用。
+// 功能：检查候选 SA 是否匹配查找条件：比较 family、选择器、SPI 等并决定是否采用。
 // 名称：xfrm_state_look_at.constprop.0
 // 地址：0xc068fba8
 // 组件：Linux

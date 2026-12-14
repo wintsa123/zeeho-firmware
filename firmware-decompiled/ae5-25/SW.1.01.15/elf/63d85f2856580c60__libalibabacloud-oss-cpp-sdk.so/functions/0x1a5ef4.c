@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::stringstream::str 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::stringstream::stringstream、std::__cxx11::stringstream::str、std::__cxx11::stringstream::~stringstream，使用字符串 "/OssEncryptionClient"，返回处理结果。
 // 名称：FUN_001a5ef4
 // 地址：0x1a5ef4
 // 组件：libalibabacloud-oss-cpp-sdk.so

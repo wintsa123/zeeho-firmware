@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：按消息容量在池中申请内存并初始化消息头
 // 名称：s_message_pool_mem_acquire
 // 地址：0x461ce0
 // 组件：libaws-cpp-sdk-core.so

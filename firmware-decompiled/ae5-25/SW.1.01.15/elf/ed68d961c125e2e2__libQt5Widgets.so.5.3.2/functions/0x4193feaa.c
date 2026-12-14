@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::minimumSize、QWidget::maximumSize 的调用。
+// 功能：实现 widthHintForIndex：处理相关业务逻辑；调用 QTreeViewPrivate::widthHintForIndex、FUN_419251cc、FUN_4186e0fe、FUN_41874712、QWidget::minimumSize，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：widthHintForIndex
 // 地址：0x4193feaa
 // 组件：libQt5Widgets.so.5.3.2

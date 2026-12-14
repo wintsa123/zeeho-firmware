@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：处理流式发送错误：-EPIPE 时记录错误并通过 send_sig 向当前进程发送 SIGPIPE，其他非 EAGAIN 错误写入 sk_err 并通知错误报告，返回原 err。
 // 名称：sk_stream_error
 // 地址：0xc0620f10
 // 组件：Linux

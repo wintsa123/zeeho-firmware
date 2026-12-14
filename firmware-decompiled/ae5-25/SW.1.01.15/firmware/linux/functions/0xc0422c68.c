@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_proc_doulongvec_minmax 的调用。
+// 功能：proc_doulongvec_minmax 包装：以比例 1/1 调用 __do_proc_doulongvec_minmax 处理无符号长向量读写。
 // 名称：proc_doulongvec_minmax
 // 地址：0xc0422c68
 // 组件：Linux

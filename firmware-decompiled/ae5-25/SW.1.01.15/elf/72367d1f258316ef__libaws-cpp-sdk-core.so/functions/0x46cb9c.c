@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mem_calloc 的调用。
+// 功能：从标准重试策略获取重试令牌，维护分区桶容量与并发限制
 // 名称：FUN_0046cb9c
 // 地址：0x46cb9c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_clear_realloc、ERR_put_error 的调用。
+// 功能：实现 ASN1_BIT_STRING_set_bit：设置、写入或发送数据；调用 CRYPTO_clear_realloc、ERR_put_error、memset，使用字符串 "crypto/asn1/a_bitstr.c"，根据条件分支处理，包含循环遍历。
 // 名称：ASN1_BIT_STRING_set_bit
 // 地址：0x662a4
 // 组件：libcrypto.so.1.1

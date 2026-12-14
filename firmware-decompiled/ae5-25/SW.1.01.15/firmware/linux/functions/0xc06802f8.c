@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、tnode_new 的调用。
+// 功能：向fib_trie插入alias：查找最匹配节点，按需新建/扩展tnode（tnode_new、resize），把fib_alias挂入fa_head并在必要时replace旧节点，使用RCU发布。
 // 名称：fib_insert_alias
 // 地址：0xc06802f8
 // 组件：Linux

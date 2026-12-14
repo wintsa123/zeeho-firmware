@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、aws_credentials_provider_init_base 的调用。
+// 功能：创建环境凭证提供者：分配 provider、初始化基类并保存选项字段。
 // 名称：aws_credentials_provider_new_environment
 // 地址：0x416d96
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_uuid_init、aws_byte_buf_from_array 的调用。
+// 功能：生成 UUID 字符串作为 STS Web Identity 的默认角色会话名：aws_uuid_init 生成 UUID，aws_uuid_to_str 转 0x25 字节字符串后复制到输出字节缓冲，任一步失败记录日志并返回最近错误码。
 // 名称：FUN_0041bb90
 // 地址：0x41bb90
 // 组件：libaws-cpp-sdk-core.so

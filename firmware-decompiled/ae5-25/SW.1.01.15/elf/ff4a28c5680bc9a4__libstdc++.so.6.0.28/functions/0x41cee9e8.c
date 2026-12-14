@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sentry::sentry、wios::clear 的调用。
+// 功能：实现 get：查询、读取或获取所需数据；调用 std::wistream::get、sentry::sentry、wios::clear，操作全局量 LAB_41ceeb3c、LAB_41ceeaa0，根据条件分支处理，包含循环遍历。
 // 名称：get
 // 地址：0x41cee9e8
 // 组件：libstdc++.so.6.0.28

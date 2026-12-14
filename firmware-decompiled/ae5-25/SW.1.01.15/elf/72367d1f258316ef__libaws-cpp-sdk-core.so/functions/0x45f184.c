@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_thread_join_all_managed、aws_tls_clean_up_static_state 的调用。
+// 功能：清理 aws-c-io 库：等待托管线程结束、注销全局状态并清理 TLS 静态状态
 // 名称：aws_io_library_clean_up
 // 地址：0x45f184
 // 组件：libaws-cpp-sdk-core.so

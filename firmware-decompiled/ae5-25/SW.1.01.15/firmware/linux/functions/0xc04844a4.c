@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sync_icache_dcache、DataSynchronizationBarrier 的调用。
+// 功能：在 PTE 上设置 accessed/dirty 等访问标志：比较新旧 PTE 判断是否变化，若变化则调用底层 set_pte 实现写回并做数据/缓存同步，返回是否发生修改。
 // 名称：ptep_set_access_flags
 // 地址：0xc04844a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_rfk_power_save_8733b 的调用。
+// 功能：实现 halrf_rfk_power_save：设置、写入或发送数据；调用 halrf_rfk_power_save_8733b，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_rfk_power_save
 // 地址：0xefcac
 // 组件：8733bs.ko

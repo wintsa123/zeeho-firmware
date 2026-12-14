@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 rtw_halmac_fill_hal_spec：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xcdc、0x128、0x1ac，返回处理结果。
 // 名称：rtw_halmac_fill_hal_spec
 // 地址：0xb9b8e
 // 组件：8821cs.ko

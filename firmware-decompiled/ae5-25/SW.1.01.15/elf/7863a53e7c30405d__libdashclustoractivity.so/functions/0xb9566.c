@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b9550。
+// 功能：DashClustorActivity::getProperty：读取对象偏移 0xc 和 0x10 两个字段写入返回结构，第二个字段非空时调用 FUN_000b9550 做拷贝/引用计数递增，属按值返回共享成员的 getter。
 // 名称：getProperty
 // 地址：0xb9566
 // 组件：libdashclustoractivity.so

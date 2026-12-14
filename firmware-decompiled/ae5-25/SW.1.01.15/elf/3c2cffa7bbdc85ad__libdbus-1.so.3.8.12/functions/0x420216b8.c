@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 dbus_message_iter_append_basic。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_42021628、FUN_4202c04c、locked，使用字符串 "dbus append iterator can\'t be used: message …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_420216b8
 // 地址：0x420216b8
 // 组件：libdbus-1.so.3.8.12

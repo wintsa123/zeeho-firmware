@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_partition_get_start、blkid_partition_get_size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 blkid_partition_get_start、blkid_partition_get_size、CARRY4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00020400
 // 地址：0x20400
 // 组件：libblkid.so.1.1.0

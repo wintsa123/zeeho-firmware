@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、wake_up_process 的调用。
+// 功能：DIO bio 同步完成回调：把 bio 压入 dio 的 bio 完成链表（dio+0x3c），在关中断下递减未完成 bio 计数，计数变为 1 且 dio+0x40 登记了等待进程时唤醒该进程
 // 名称：dio_bio_end_io
 // 地址：0xc04b41e0
 // 组件：Linux

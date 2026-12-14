@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 start_dl_timer、__dl_clear_params 的调用。
+// 功能：任务从 DL 类切出：调用 __dl_clear_params 清空 DL 参数，并按需启动/停止 dl 定时器与更新 DL 带宽统计。
 // 名称：switched_from_dl
 // 地址：0xc04394d4
 // 组件：Linux

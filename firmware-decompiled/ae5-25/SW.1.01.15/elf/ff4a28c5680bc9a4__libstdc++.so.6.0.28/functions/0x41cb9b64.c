@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 what：处理相关业务逻辑；调用 std::bad_function_call::what，使用字符串 "bad_function_call"，返回处理结果。
 // 名称：what
 // 地址：0x41cb9b64
 // 组件：libstdc++.so.6.0.28

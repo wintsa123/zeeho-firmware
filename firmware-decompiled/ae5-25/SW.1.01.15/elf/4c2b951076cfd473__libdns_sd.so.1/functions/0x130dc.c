@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getsockname、__errno_location 的调用。
+// 功能：实现 DNSServiceSleepKeepalive：执行同步、等待或加解锁操作；调用 getsockname、__errno_location、syslog、getpeername、inet_ntop，使用字符串 "DNSServiceSleepKeepalive: getsockname %d "，并访问全局量 LAB_0001311a，根据条件分支处理。
 // 名称：DNSServiceSleepKeepalive
 // 地址：0x130dc
 // 组件：libdns_sd.so.1

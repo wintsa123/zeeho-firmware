@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、memcmp 的调用。
+// 功能：同步 pty 两端窗口大小：持 winsize_mutex 比较大小，变化时向两端前台进程组发送 SIGWINCH 并更新两端 winsize
 // 名称：pty_resize
 // 地址：0xc05592b4
 // 组件：Linux

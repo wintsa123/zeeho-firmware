@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、__errno_location 的调用。
+// 功能：死亡测试子进程重新执行入口：关闭传入描述符、切换到原工作目录并 execv 当前测试程序，失败时写入错误日志并退出。
 // 名称：FUN_000a1dec
 // 地址：0xa1dec
 // 组件：libtesting-resources.so

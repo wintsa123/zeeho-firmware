@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_core_get_parent_by_index、clk_core_round_rate_nolock 的调用。
+// 功能：为 mux 时钟选择父时钟并决定速率：按 flags 处理 CLK_SET_RATE_PARENT/NO_REPARENT 等，遍历各父时钟调用 clk_core_round_rate_nolock，比较并记录最接近目标速率的速率与父时钟
 // 名称：clk_mux_determine_rate_flags
 // 地址：0xc054e870
 // 组件：Linux

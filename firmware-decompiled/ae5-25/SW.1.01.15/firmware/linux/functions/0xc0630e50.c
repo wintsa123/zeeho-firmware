@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __neigh_event_send、__local_bh_enable_ip 的调用。
+// 功能：邻居输出路径：若邻居未解析则先调用 __neigh_event_send 排队并触发解析，随后补全 L2 头并通过 dev_queue_xmit 发送 skb，失败时释放。
 // 名称：neigh_resolve_output
 // 地址：0xc0630e50
 // 组件：Linux

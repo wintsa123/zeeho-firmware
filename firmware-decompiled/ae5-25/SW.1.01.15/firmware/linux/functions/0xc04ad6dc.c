@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：splice_pipe_desc(SPD) 的页释放回调：按索引取 spd->pages[page] 对应的页结构，递减页引用计数(原子操作 page->_refcount，偏移+0x10)，计数归零时调用 __put_page 真正释放。
 // 名称：spd_release_page
 // 地址：0xc04ad6dc
 // 组件：Linux

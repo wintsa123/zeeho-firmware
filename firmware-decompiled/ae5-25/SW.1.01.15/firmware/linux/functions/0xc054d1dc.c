@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__clk_get_hw 的调用。
+// 功能：批量注册 clk_lookup 表数组：一次性加锁 DAT_c081d5c8，按每项 24 字节遍历 count 个表项；每项先用 __clk_get_hw(entry->clk at +0x10) 取得硬件时钟写入 hw（+0x14），再头插到全局 clkdev 链表；全部插入后解锁。
 // 名称：clkdev_add_table
 // 地址：0xc054d1dc
 // 组件：Linux

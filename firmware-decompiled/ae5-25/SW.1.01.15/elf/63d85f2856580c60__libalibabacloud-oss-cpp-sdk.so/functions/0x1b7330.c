@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001bc4d0、FUN_001b7ff0、FUN_001bca78、FUN_001bf6d8、FUN_001b6adc，使用字符串 "Missing \',\' or \']\' in array declaration"，并访问全局量 LAB_001b74ac，根据条件分支处理。
 // 名称：FUN_001b7330
 // 地址：0x1b7330
 // 组件：libalibabacloud-oss-cpp-sdk.so

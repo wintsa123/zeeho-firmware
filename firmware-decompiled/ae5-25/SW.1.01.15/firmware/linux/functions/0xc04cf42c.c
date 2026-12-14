@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_inode、get_next_ino 的调用。
+// 功能：创建 configfs inode：new_inode 分配后设置 i_op/i_fop、get_next_ino 分配 inode 号，并从父 dirent 的属性快照复制模式、归属和时间戳（无快照时取当前时间）。
 // 名称：configfs_new_inode
 // 地址：0xc04cf42c
 // 组件：Linux

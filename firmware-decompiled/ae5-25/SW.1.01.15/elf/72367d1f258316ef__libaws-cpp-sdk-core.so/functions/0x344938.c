@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_hint_unique_pos、_Rb_tree_iterator 的调用。
+// 功能：_Rb_tree 的 _M_insert_unique（_Alloc_node 版）：按 BST 键比较下降到插入点，若键唯一则构造新节点并插入、重平衡。
 // 名称：_M_insert_unique_<std::pair<std::__cxx11::string_const,Aws::FileSystem::DirectoryEntry>&,std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,Aws::FileSystem::DirectoryEntry>,std::_Select1st<std::pair<std::__cxx11::string_const,Aws::FileSystem::DirectoryEntry>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::FileSystem::DirectoryEntry>>>::_Alloc_node>
 // 地址：0x344938
 // 组件：libaws-cpp-sdk-core.so

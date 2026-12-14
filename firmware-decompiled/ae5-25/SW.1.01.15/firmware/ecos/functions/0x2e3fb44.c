@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *param_1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d74114、FUN_ram_02d7412c、FUN_ram_02d74144、FUN_ram_02d7415c、FUN_ram_02d74174，使用字符串 "[Disp][%s:%d] Unknown CPS type : %d "，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_ram_02e3fb44
 // 地址：0x2e3fb44
 // 组件：eCos

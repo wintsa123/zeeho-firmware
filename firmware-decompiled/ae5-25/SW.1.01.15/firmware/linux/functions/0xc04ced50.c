@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_do_create_link_sd 的调用。
+// 功能：为 kobject 创建指向 target 的 sysfs 符号链接，包装调用 sysfs_do_create_link_sd 并开启重名告警。
 // 名称：sysfs_create_link
 // 地址：0xc04ced50
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：实现 ehci_clear_tt_buffer_complete：清理、释放相关资源或注销对象；调用 disableIRQinterrupts、FUN_00013710，根据条件分支处理，读写参数对象字段。
 // 名称：ehci_clear_tt_buffer_complete
 // 地址：0x13798
 // 组件：ehci-hcd.ko

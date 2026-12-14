@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::size、std::__cxx11::string::rbegin 的调用。
+// 功能：StringEndsWith：比较输入字符串尾部与给定后缀，长度不足或尾部不匹配时返回 false，用于端点属性/分区规则名称后缀判断。
 // 名称：StringEndsWith
 // 地址：0x383ae0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 eventfd_read、RtbQueueIsEmpty 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 eventfd_read、RtbQueueIsEmpty、RtbDequeueHead、memcpy、bw_debug，使用字符串 "userial_coex_recv_data_handler"，并访问全局量 DAT_00046f8c，按多分支选择处理路径。
 // 名称：FUN_000194c0
 // 地址：0x194c0
 // 组件：librtkvnd.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Lock_、LogMsgWithLevel 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 mDNS_Lock_、LogMsgWithLevel、startLLQHandshake、mDNS_Unlock_，使用字符串 "LLQNATCallback"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00159bf8
 // 地址：0x159bf8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：初始化ping socket：设置flags/protocol，并递减/处理ping组权限引用（groups_free），返回初始化状态。
 // 名称：ping_init_sock
 // 地址：0xc0681e40
 // 组件：Linux

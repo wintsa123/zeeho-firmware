@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：实现 error：输出日志或调试信息；调用 MSPCBK_NavQueue::error、QMessageLogger::debug、QDebug::~QDebug、QVariant::QVariant、QFunnyPlayerSessionPrivate::navQueueCallBack，使用字符串 "qfunnyplayersession.cpp"，返回处理结果。
 // 名称：error
 // 地址：0x1ce58
 // 组件：libfunnyutil.so.1.0.0

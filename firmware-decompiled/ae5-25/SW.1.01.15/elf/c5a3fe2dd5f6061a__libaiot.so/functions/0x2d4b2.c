@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：实现 mbedtls_x509_crt_check_extended_key_usage：检查条件或比较数据并返回判断结果；调用 memcmp，操作全局量 DAT_0003fe60，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_x509_crt_check_extended_key_usage
 // 地址：0x2d4b2
 // 组件：libaiot.so

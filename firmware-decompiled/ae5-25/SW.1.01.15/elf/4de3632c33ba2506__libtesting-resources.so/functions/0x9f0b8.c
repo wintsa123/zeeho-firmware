@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、Print 的调用。
+// 功能：PrintToString<unsigned long long>：通过 stringstream 与 UniversalTersePrinter 把无符号长整型转为字符串。
 // 名称：PrintToString<unsigned_long_long>
 // 地址：0x9f0b8
 // 组件：libtesting-resources.so

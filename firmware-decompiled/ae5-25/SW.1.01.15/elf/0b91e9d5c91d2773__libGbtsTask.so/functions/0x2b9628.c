@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 socket、ap_is_log_enable、get_log_level、__errno_location、strerror，使用字符串 "Failed to open socket \'%s\': %s "，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：FUN_002b9628
 // 地址：0x2b9628
 // 组件：libGbtsTask.so

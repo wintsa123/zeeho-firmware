@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、CoreLayer_GetPrimaryContext 的调用。
+// 功能：实现 IDirectFBDisplayLayer_Construct：处理相关业务逻辑；调用 direct_calloc、CoreLayer_GetPrimaryContext、CoreLayerContext_GetPrimaryRegion、dfb_layer_screen、dfb_layer_context_windowstack，操作全局量 LAB_000661a0_1、LAB_00066f48_1，根据条件分支处理，读写参数对象字段。
 // 名称：IDirectFBDisplayLayer_Construct
 // 地址：0x67168
 // 组件：libdirectfb-1.6.so.0.3.0

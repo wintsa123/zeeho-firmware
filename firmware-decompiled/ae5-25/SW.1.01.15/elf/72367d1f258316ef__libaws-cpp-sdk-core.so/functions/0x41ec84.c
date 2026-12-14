@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：获取 signable 的负载流：断言 signable、vtable 与 get_payload_stream 槽非空后调用 vtable 第三个函数。
 // 名称：aws_signable_get_payload_stream
 // 地址：0x41ec84
 // 组件：libaws-cpp-sdk-core.so

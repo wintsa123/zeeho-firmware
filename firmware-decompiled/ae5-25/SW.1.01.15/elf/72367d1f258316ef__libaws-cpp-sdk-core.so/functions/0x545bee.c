@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_from_array 的调用。
+// 功能：完成 HMAC 计算：输出认证标签并清理临时缓冲区；入参 param_1、param_2、param_3，主要调用 FUN_00545b50、aws_byte_buf_from_array，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_hmac_finalize
 // 地址：0x545bee
 // 组件：libaws-cpp-sdk-core.so

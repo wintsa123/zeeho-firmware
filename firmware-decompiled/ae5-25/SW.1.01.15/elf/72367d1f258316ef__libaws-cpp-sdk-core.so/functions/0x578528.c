@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、aws_log_subject_name 的调用。
+// 功能：格式化并分配日志行：计算消息长度、主题长度与固定开销，申请结构加缓冲，调用 aws_format_standard_log_line 生成内容，失败释放内存
 // 名称：FUN_00578528
 // 地址：0x578528
 // 组件：libaws-cpp-sdk-core.so

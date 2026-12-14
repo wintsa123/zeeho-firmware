@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、remove_proc_entry 的调用。
+// 功能：实现 rtw_adapter_proc_replace：处理相关业务逻辑；调用 warn_slowpath_null、remove_proc_entry、rtw_odm_proc_deinit、rtw_adapter_proc_init，使用字符串 "../sdk/wifi/drivers/rtl8733bs/os_dep/linux/rt…"，并访问全局量 DAT_001c9d70，根据条件分支处理。
 // 名称：rtw_adapter_proc_replace
 // 地址：0x896cc
 // 组件：8733bs.ko

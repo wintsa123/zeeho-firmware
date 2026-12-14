@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_dup、X509_CERT_AUX_new 的调用。
+// 功能：实现 X509_add1_trust_object：设置、写入或发送数据；调用 OBJ_dup、X509_CERT_AUX_new、OPENSSL_sk_new_null、OPENSSL_sk_push、ASN1_OBJECT_free，操作全局量 LAB_00163b64，根据条件分支处理，返回处理结果。
 // 名称：X509_add1_trust_object
 // 地址：0x163b3c
 // 组件：libcrypto.so.1.1

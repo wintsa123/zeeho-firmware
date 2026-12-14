@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_del_protocol 的调用。
+// 功能：注销IPv6扩展头模块：调用inet6_del_protocol注销逐跳选项协议处理器。
 // 名称：ipv6_exthdrs_exit
 // 地址：0xc06b8190
 // 组件：Linux

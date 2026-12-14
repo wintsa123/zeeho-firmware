@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001aa0c。
+// 功能：实现 blkid_probe_lookup_value：查询、读取或获取所需数据；调用 FUN_0001aa0c，根据条件分支处理，读写参数对象字段。
 // 名称：blkid_probe_lookup_value
 // 地址：0x1aaa8
 // 组件：libblkid.so.1.1.0

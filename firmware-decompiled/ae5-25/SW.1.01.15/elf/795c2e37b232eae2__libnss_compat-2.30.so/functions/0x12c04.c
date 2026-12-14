@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_000251fc 是否为空。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __internal_setnetgrent、__internal_getnetgrent_r、__internal_endnetgrent、FUN_0001279c、FUN_00013b34，操作全局量 DAT_000251fc、DAT_0002512c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00012c04
 // 地址：0x12c04
 // 组件：libnss_compat-2.30.so

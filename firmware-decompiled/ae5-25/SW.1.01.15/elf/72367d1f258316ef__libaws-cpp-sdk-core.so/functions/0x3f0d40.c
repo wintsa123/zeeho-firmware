@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、allocate 的调用。
+// 功能：为 CredentialsProvider 的 counted-deleter 控制块分配存储：申请 1 个控制块并返回 __allocated_ptr 守卫。
 // 名称：__allocate_guarded<std::allocator<std::_Sp_counted_deleter<Aws::Crt::Auth::CredentialsProvider*,Aws::Crt::MakeShared<Aws::Crt::Auth::CredentialsProvider,aws_credentials_provider*&,aws_allocator*&>(aws_allocator*,aws_credentials_provider*&,aws_allocator*&)::{lambda(Aws::Crt::Auth::CredentialsProvider*)#1},std::allocator<void>,(__gnu_cxx::_Lock_policy)2>>>
 // 地址：0x3f0d40
 // 组件：libaws-cpp-sdk-core.so

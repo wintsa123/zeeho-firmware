@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_completion、mmc_interrupt_hpi 的调用。
+// 功能：实现 mmc_wait_for_req_done：执行同步、等待或加解锁操作；调用 wait_for_completion、mmc_interrupt_hpi、printk、mmc_retune_release、FUN_00010404，使用字符串 "mmc_wait_for_req_done"，并访问全局量 LAB_00010864，根据条件分支处理。
 // 名称：mmc_wait_for_req_done
 // 地址：0x107e8
 // 组件：mmc_core.ko

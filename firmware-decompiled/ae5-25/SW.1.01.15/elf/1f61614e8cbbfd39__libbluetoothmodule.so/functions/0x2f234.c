@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：获取本机蓝牙地址：要求输出 QByteArray 长度至少 6 字节，否则打印错误；成功则把底层 BTIMPL_GetLocalAddr 结果拷入，失败则填 0。
 // 名称：btGetLocalAddress
 // 地址：0x2f234
 // 组件：libbluetoothmodule.so

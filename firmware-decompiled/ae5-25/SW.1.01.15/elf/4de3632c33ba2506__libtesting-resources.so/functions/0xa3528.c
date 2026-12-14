@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、SplitString 的调用。
+// 功能：解析 --gtest_internal_run_death_test 标志并构造 InternalRunDeathTestFlag。
 // 名称：ParseInternalRunDeathTestFlag
 // 地址：0xa3528
 // 组件：libtesting-resources.so

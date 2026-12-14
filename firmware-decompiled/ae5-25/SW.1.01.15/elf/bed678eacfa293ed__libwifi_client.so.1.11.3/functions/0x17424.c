@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WMSItemCommon::WMSItemCommon、sp 的调用。
+// 功能：实现 staDisconnect：中止执行流程或报告断言失败；调用 network::WifiManager::staDisconnect、FUN_00015b90、operator_new、WMSItemCommon::WMSItemCommon、sp，使用字符串 "WifiManager"，根据条件分支处理，读写参数对象字段。
 // 名称：staDisconnect
 // 地址：0x17424
 // 组件：libwifi_client.so.1.11.3

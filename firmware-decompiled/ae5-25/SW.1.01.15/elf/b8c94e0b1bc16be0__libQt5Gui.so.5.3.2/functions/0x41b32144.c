@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat::hasProperty、QTextFormat::intProperty 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41b34850、FUN_41b34222、QTextFormat::hasProperty、QTextFormat::intProperty、QTextFormat::clearProperty，使用字符串 "Courier New,courier"，并访问全局量 LAB_41b317fe，按多分支选择处理路径。
 // 名称：FUN_41b32144
 // 地址：0x41b32144
 // 组件：libQt5Gui.so.5.3.2

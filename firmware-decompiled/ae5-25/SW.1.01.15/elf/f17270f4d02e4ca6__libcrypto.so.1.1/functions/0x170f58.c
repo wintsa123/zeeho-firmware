@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 strchr、__isoc99_sscanf、CONF_parse_list、memcpy、memset，使用字符串 "%d.%d.%d.%d"，并访问全局量 LAB_00171024，根据条件分支处理。
 // 名称：FUN_00170f58
 // 地址：0x170f58
 // 组件：libcrypto.so.1.1

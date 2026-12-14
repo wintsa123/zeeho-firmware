@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：实现 CRYPTO_gcm128_aad：处理相关业务逻辑；调用 CARRY4、FUN_0022d1ac、FUN_0022d314，操作全局量 LAB_0022dbce，根据条件分支处理，包含循环遍历。
 // 名称：CRYPTO_gcm128_aad
 // 地址：0x22db6c
 // 组件：libECSDK.so

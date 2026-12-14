@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、operator_delete__ 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00048f84、static_cast<T>、FUN_00072600、FUN_00072144、FUN_00087e1c，使用字符串 "a % b == static_cast<T>(0)"，并访问全局量 PTR_FUN_000af780，根据条件分支处理。
 // 名称：FUN_0005ef00
 // 地址：0x5ef00
 // 组件：gocsdk

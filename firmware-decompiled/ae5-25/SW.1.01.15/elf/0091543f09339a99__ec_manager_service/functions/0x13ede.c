@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000130bc、FUN_00013da8。
+// 功能：AccWakeFailedNotice 动作执行器：调用 FUN_000130bc(param_4+0xc) 向状态机发送 what=10 的唤醒失败消息，并返回空结果句柄。
 // 名称：FUN_00013ede
 // 地址：0x13ede
 // 组件：ec_manager_service

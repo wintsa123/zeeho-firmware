@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 esp4_get_mtu、skb_cow_data 的调用。
+// 功能：ESP输出主流程：构造ESP头/填充/尾并计算ICV长度，skb_cow_data、分配tmp、构建sg，调用crypto_aead加密认证后输出或异步完成。
 // 名称：esp_output
 // 地址：0xc0686108
 // 组件：Linux

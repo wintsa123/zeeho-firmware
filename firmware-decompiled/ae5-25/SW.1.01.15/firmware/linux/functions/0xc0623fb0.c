@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：获取设备 lower 邻接列表第一项的 private 私有数据指针（RCU 读侧，不增加引用），没有 lower 邻接时返回 NULL。
 // 名称：netdev_lower_get_first_private_rcu
 // 地址：0xc0623fb0
 // 组件：Linux

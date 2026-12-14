@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：实现 userial_to_tcio_baud：处理相关业务逻辑；调用 bw_debug，使用字符串 "userial vendor open: unsupported baud idx %i"，根据条件分支处理，读写参数对象字段。
 // 名称：userial_to_tcio_baud
 // 地址：0x19b14
 // 组件：librtkvnd.so

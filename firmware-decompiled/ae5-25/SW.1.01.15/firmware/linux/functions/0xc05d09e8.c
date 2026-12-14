@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、usb_ep_dequeue 的调用。
+// 功能：清理复合设备资源：遍历释放字符串/属性链表，取消并释放 ep0 请求及数据缓冲、OS 描述符请求，重置相关状态。
 // 名称：composite_dev_cleanup
 // 地址：0xc05d09e8
 // 组件：Linux

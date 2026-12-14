@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_last_error 的调用。
+// 功能：向 aws_array_list 追加/插入元素：校验状态并在必要时扩容，更新长度；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054c604
 // 地址：0x54c604
 // 组件：libaws-cpp-sdk-core.so

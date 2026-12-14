@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get 的调用。
+// 功能：记录释放页面路径的起点：把当前 ktime_get 时间戳保存到 task->delays->freepages_start（+0x28）。
 // 名称：__delayacct_freepages_start
 // 地址：0xc045da80
 // 组件：Linux

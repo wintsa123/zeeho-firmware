@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 validate_beacon_len、get_my_bssid 的调用。
+// 功能：实现 OnBeacon：处理相关业务逻辑；调用 validate_beacon_len、get_my_bssid、_rtw_memcmp、rtw_check_bcn_info、printk，使用字符串 "%s%sRTW: %s(%s) ap has changed, disconnect no…"，根据条件分支处理，读写参数对象字段。
 // 名称：OnBeacon
 // 地址：0x37670
 // 组件：8821cs.ko

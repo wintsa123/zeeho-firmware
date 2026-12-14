@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：中断返回路径上的抢占调度入口(preempt_schedule_irq)：反编译仅保留不可达块提示并直接调用 software_udf(2,...) 触发陷阱，原中断上下文调度循环已被优化掉，主要用于在 IRQ 退出时调度被抢占的任务。
 // 名称：preempt_schedule_irq
 // 地址：0xc06cd1e8
 // 组件：Linux

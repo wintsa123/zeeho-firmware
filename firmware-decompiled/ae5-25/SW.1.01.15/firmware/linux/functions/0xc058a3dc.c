@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：runtime suspend 主流程：检查挂起许可、处理 autosuspend 定时器、等待并发 resume、准备并调用 suspend 回调、更新状态并唤醒等待者。
 // 名称：rpm_suspend
 // 地址：0xc058a3dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：调整 stuffer 容量：扩容时重分配，缩容时用 0x77 覆盖尾部并夹紧读、高水位与写游标
 // 名称：FUN_0048223a
 // 地址：0x48223a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、inet_getpeer 的调用。
+// 功能：IPv4 输出错误处理（dst->ops->error）：根据 skb 携带的 ICMP 错误类型/代码（如 0x65/0x71 等）解析内嵌原始包信息，查询/更新 peer 与路由 PMTU，必要时调用 __icmp_send 转发 ICMP 错误，最后释放 skb 并返回 0。
 // 名称：ip_error
 // 地址：0xc0650334
 // 组件：Linux

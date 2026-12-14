@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xd 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00024fc8、FUN_000246a8、FUN_000226a0、operator_new、FUN_0001ab9c，使用字符串 "SmHandler"，并访问全局量 PTR_FUN_000236bc_1_0003fd6c，读写参数对象字段。
 // 名称：FUN_00024130
 // 地址：0x24130
 // 组件：resourcemanager

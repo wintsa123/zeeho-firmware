@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_sdio_get_tx_addr、printk 的调用。
+// 功能：实现 sdio_write_port：设置、写入或发送数据；调用 rtw_halmac_sdio_get_tx_addr、printk、__aeabi_uidiv、sd_write、rtw_sctx_done_err，使用字符串 "%s%sRTW: ERROR %s, addr error=%d "，根据条件分支处理，读写参数对象字段。
 // 名称：sdio_write_port
 // 地址：0xb4926
 // 组件：8821cs.ko

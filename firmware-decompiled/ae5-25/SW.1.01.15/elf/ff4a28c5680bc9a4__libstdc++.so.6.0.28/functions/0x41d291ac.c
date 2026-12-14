@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_rwlock_wrlock、__throw_system_error 的调用。
+// 功能：实现 release：清理、释放相关资源或注销对象；调用 block、std::pmr::synchronized_pool_resource::release、pthread_rwlock_wrlock、__throw_system_error、pthread_key_delete，操作全局量 DAT_41d28b11，根据条件分支处理，包含循环遍历。
 // 名称：release
 // 地址：0x41d291ac
 // 组件：libstdc++.so.6.0.28

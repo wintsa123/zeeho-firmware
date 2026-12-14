@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset、div_s64_rem 的调用。
+// 功能：xt time 匹配器：读取当前时间（ktime_get_with_offset 并按配置的时区偏移与周日/每日起止时间换算），判断当前时刻是否落在配置的 [min,max] 日期/时间窗口内，结合 invert 返回匹配结果。
 // 名称：time_mt
 // 地址：0xc064f904
 // 组件：Linux

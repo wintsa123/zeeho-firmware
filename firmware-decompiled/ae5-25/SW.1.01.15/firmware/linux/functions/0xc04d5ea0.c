@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、fat_get_mapped_cluster 的调用。
+// 功能：文件块号映射为磁盘块号：按簇大小拆分文件块并 fat_get_mapped_cluster 得到物理簇，设置 buffer_head 映射。
 // 名称：fat_bmap
 // 地址：0xc04d5ea0
 // 组件：Linux

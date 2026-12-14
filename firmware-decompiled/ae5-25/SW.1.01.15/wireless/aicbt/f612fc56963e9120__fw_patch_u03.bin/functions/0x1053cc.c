@@ -1,4 +1,4 @@
-// 功能：功能未能确认。在临界区检查运行对象及模式，清空相关状态并恢复共享信道配置。
+// 功能：实现 entry_001053cc：处理相关业务逻辑；调用 isCurrentModePrivileged、isIRQinterruptsEnabled、disableIRQinterrupts、func_0x0008037c、func_0x000822d4，操作全局量 DAT_0010e5b0、DAT_0016a530，根据条件分支处理，包含循环遍历。
 // 名称：entry_001053cc
 // 地址：0x1053cc
 // 组件：fw_patch_u03.bin

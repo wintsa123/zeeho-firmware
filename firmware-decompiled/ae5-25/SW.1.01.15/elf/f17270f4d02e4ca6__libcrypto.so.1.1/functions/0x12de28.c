@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ERR_put_error 的调用。
+// 功能：实现 PKCS7_ctrl：处理相关业务逻辑；调用 OBJ_obj2nid、ERR_put_error、ASN1_OCTET_STRING_free，使用字符串 "crypto/pkcs7/pk7_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS7_ctrl
 // 地址：0x12de28
 // 组件：libcrypto.so.1.1

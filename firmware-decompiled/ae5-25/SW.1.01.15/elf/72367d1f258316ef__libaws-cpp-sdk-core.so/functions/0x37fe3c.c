@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::istream::seekg、std::istream::tellg 的调用。
+// 功能：RequestCompression 的 uncompress 实现：按指定压缩算法解压输入字节缓冲，校验结果并输出解压后的数据。
 // 名称：uncompress
 // 地址：0x37fe3c
 // 组件：libaws-cpp-sdk-core.so

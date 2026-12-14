@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_owning_cursor_create、aws_logger_get 的调用。
+// 功能：深拷贝端点参数值到目标对象；入参 param_1、param_2、param_3，主要调用 aws_endpoints_owning_cursor_create、aws_logger_get、FUN_00553bb4，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_deep_copy_parameter_value
 // 地址：0x554286
 // 组件：libaws-cpp-sdk-core.so

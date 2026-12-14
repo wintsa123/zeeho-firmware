@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：读取光盘 TOC 头：分配缓冲并构造 READ TOC/PMA/ATIP 命令，调用 sr_do_ioctl 并解析返回的曲目头信息，失败时返回负错误码。
 // 名称：sr_read_tochdr
 // 地址：0xc05a4328
 // 组件：Linux

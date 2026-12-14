@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00457fb0。
+// 功能：按索引获取事件循环组中的事件循环
 // 名称：aws_event_loop_group_get_loop_at
 // 地址：0x458986
 // 组件：libaws-cpp-sdk-core.so

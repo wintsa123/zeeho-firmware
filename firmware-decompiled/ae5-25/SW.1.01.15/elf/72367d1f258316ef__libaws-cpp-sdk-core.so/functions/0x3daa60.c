@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_v、_Select1st::operator 的调用。
+// 功能：静态比较函数：在 std::thread::id→std::thread 中按 std::thread::id 的哈希缓存状态调用相等谓词比较节点键。
 // 名称：_S_equals
 // 地址：0x3daa60
 // 组件：libaws-cpp-sdk-core.so

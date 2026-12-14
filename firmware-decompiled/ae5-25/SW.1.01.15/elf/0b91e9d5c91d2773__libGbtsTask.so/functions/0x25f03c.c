@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_set_link_policy、CH_DataTxPending 的调用。
+// 功能：实现 dm_acl_policy_manager_reset：清理、释放相关资源或注销对象；调用 block、dm_acl_set_link_policy、CH_DataTxPending、dm_sync_num_connections_acl、FUN_0025e87c，使用字符串 "%s"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：dm_acl_policy_manager_reset
 // 地址：0x25f03c
 // 组件：libGbtsTask.so

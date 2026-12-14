@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：platformtheme::slots_slot_setItem6_updata(_tStrInfo_SetIt6)：处理设置项更新；取入参高字节调用 slots_Wallpaper_update(this, 高字节, false) 刷新壁纸，低字节用于开关节日功能：低字节==1 且属性 persist.sys.festivalfuns 非 "no" 时写 "no"，低字节==2 且非 "yes" 时写 "yes"，写后调用 updateSence；其它值直接返回。
 // 名称：slots_slot_setItem6_updata
 // 地址：0xdb11c
 // 组件：libdashclustoractivity.so

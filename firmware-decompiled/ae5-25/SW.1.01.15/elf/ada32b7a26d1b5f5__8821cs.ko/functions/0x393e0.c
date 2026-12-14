@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_cfg80211_is_p2p_scan、rtw_hal_get_odm_var 的调用。
+// 功能：实现 sitesurvey_set_igi：设置、写入或发送数据；调用 rtw_cfg80211_is_p2p_scan、rtw_hal_get_odm_var、rtw_hal_set_odm_var、warn_slowpath_null、odm_write_dig，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_mlme_e…"，按多分支选择处理路径，读写参数对象字段。
 // 名称：sitesurvey_set_igi
 // 地址：0x393e0
 // 组件：8821cs.ko

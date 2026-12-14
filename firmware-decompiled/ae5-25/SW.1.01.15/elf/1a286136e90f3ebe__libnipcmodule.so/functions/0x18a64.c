@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QString 的调用。
+// 功能：QSharedPointer<spappframework::ModuleProperty> 删除器：析构 QString 与两个 QSharedPointer<QStringList> 成员后释放 0x18 字节对象。
 // 名称：deleter
 // 地址：0x18a64
 // 组件：libnipcmodule.so

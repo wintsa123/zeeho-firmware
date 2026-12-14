@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_retry_strategy_release 的调用。
+// 功能：销毁标准重试策略主体：释放底层策略、哈希表和锁
 // 名称：FUN_0046c9b4
 // 地址：0x46c9b4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Model::CopyObjectRequest::CopyObjectRequest、shared_ptr 的调用。
+// 功能：实现 CopyObjectCallable：复制、移动或整理数据；调用 Aws::S3::S3Client::CopyObjectCallable、Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>、Model::CopyObjectRequest::CopyObjectRequest、FUN_0028b930、FUN_0022ce2c，使用字符串 "S3Client"，返回处理结果。
 // 名称：CopyObjectCallable
 // 地址：0x22cea2
 // 组件：libaws-cpp-sdk-s3.so

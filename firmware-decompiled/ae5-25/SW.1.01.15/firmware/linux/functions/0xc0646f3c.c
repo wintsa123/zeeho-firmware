@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_recv_datagram、skb_copy_datagram_iter 的调用。
+// 功能：netlink recvmsg 接收路径：skb_recv_datagram 取队列报文，拷贝到用户 iovec，填充 NLMSG_PKTINFO 与组播组控制消息，处理截断/MSG_PEEK 标志，dump 会话下继续调用 netlink_dump。
 // 名称：netlink_recvmsg
 // 地址：0xc0646f3c
 // 组件：Linux

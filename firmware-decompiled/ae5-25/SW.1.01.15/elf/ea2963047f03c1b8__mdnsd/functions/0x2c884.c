@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0xf4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00033476、FUN_0003cd9c、s、FUN_00030ea2、FUN_00028b10，使用字符串 "startLLQHandshake: waiting for NAT status for…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_0002c884
 // 地址：0x2c884
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、begin 的调用。
+// 功能：遍历路径段并逐段执行 RFC3986 路径编码，输出编码路径字符串
 // 名称：GetURLEncodedPathRFC3986[abi:cxx11]
 // 地址：0x323b5e
 // 组件：libaws-cpp-sdk-core.so

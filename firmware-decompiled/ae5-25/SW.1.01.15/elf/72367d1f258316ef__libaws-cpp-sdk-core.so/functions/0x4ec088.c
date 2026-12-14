@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_STORE_new、__tls_get_addr 的调用。
+// 功能：X.509 证书验证器：从 CA 文件加载信任锚到验证器；先检查 param_1 是否为空；把结果写入输出参数 *param_1；主要调用 X509_STORE_new、X509_STORE_load_locations；失败返回 -1。
 // 名称：FUN_004ec088
 // 地址：0x4ec088
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x78 处的操作。
+// 功能：从超级块 inode hash 表移除 inode：持 s_inode_hash_lock 调用 hlist_del_init 摘除 i_hash。
 // 名称：__remove_inode_hash
 // 地址：0xc04a21a4
 // 组件：Linux

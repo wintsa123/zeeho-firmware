@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_disable_endpoint、usb_enable_endpoint 的调用。
+// 功能：重新初始化 USB 端点 0：禁用并重新启用 ep0 端点。
 // 名称：usb_ep0_reinit
 // 地址：0xc05b9a48
 // 组件：Linux

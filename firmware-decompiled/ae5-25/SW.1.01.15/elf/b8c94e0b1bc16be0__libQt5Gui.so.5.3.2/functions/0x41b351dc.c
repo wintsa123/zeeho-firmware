@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、QTextDocument::docHandle 的调用。
+// 功能：实现 formatIndex：转换、编码或序列化数据；调用 QAbstractTextDocumentLayout::formatIndex、QMetaObject::cast、QTextDocument::docHandle、FUN_41b1da8e，返回处理结果。
 // 名称：formatIndex
 // 地址：0x41b351dc
 // 组件：libQt5Gui.so.5.3.2

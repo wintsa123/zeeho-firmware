@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::locale、locale 的调用。
+// 功能：实现 ws<wchar_t,std::char_traits<wchar_t>>：处理相关业务逻辑；调用 std::ws<wchar_t, std::char_traits<wchar_t> >、std::ws<wchar_t,std::char_traits<wchar_t>>、locale::locale、use_facet<std::ctype<wchar_t>>、locale::~locale，操作全局量 LAB_41cef558、LAB_41cef598，根据条件分支处理，包含循环遍历。
 // 名称：ws<wchar_t,std::char_traits<wchar_t>>
 // 地址：0x41cef50c
 // 组件：libstdc++.so.6.0.28

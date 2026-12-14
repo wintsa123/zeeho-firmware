@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugf_ 的调用。
+// 功能：实现 skipDomainName：处理相关业务逻辑；调用 debugf_、name，使用字符串 "skipDomainName: Illegal ptr not within packet…"，并访问全局量 LAB_00153894，根据条件分支处理。
 // 名称：skipDomainName
 // 地址：0x153884
 // 组件：libECSDK.so

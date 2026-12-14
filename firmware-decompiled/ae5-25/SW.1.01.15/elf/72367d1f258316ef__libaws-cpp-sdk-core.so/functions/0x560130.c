@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_condition_variable_wait_for 的调用。
+// 功能：带谓词和超时的条件变量等待：在谓词未满足且尚未出错时调用限时等待，返回等待结果或0表示谓词已满足。
 // 名称：aws_condition_variable_wait_for_pred
 // 地址：0x560130
 // 组件：libaws-cpp-sdk-core.so

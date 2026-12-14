@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfcomm_request_can_send_now_event 的调用。
+// 功能：为串口实例请求 RFCOMM 立即发送机会。
 // 名称：lib_serial_port_send_request
 // 地址：0x6df50
 // 组件：libbt-ipc.so

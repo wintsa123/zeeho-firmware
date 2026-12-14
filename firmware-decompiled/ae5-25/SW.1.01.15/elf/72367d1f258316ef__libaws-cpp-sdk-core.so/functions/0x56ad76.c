@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_device_random_buffer_append。
+// 功能：返回两个 32 位无符号数的较小值：若第二参数不大于第一参数则取第二参数。
 // 名称：FUN_0056ad76
 // 地址：0x56ad76
 // 组件：libaws-cpp-sdk-core.so

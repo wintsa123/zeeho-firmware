@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、OPENSSL_sk_free 的调用。
+// 功能：实现 OPENSSL_sk_new_reserve：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_zalloc、OPENSSL_sk_free、ERR_put_error、CRYPTO_realloc，使用字符串 "crypto/stack/stack.c"，并访问全局量 LAB_0014e990，根据条件分支处理。
 // 名称：OPENSSL_sk_new_reserve
 // 地址：0x14e918
 // 组件：libcrypto.so.1.1

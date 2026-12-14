@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error、memcmp 的调用。
+// 功能：实现 _gfortran_maxloc1_4_s1：处理相关业务逻辑；调用 _gfortran_runtime_error、FUN_000229a8、FUN_000223fc、memcmp，使用字符串 "Dim argument incorrect in MAXLOC intrinsic: i…"，并访问全局量 LAB_00077034，根据条件分支处理。
 // 名称：_gfortran_maxloc1_4_s1
 // 地址：0x76f08
 // 组件：libgfortran.so.5.0.0

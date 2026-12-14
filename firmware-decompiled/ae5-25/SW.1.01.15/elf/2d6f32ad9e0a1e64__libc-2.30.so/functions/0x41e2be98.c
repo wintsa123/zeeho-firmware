@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_find_dso_for_object 的调用。
+// 功能：实现 _dl_addr：处理相关业务逻辑；调用 _dl_find_dso_for_object，操作全局量 DAT_41e654c8、LAB_41e2c00c，根据条件分支处理，包含循环遍历。
 // 名称：_dl_addr
 // 地址：0x41e2be98
 // 组件：libc-2.30.so

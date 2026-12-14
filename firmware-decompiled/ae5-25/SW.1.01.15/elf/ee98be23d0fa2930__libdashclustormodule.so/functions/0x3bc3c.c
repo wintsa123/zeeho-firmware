@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。
+// 功能：销毁 QMap<QString,AdapterPressure> 的数据：若非空则递归销毁子树并 freeTree，最后 QMapDataBase::freeData 释放 map 数据头。
 // 名称：destroy
 // 地址：0x3bc3c
 // 组件：libdashclustormodule.so

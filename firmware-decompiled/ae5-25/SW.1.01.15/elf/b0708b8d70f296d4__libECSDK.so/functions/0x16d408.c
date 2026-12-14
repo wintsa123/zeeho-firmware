@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、__aeabi_idivmod 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、FUN_0016d654、FUN_0016d5b0、__aeabi_idivmod、__aeabi_idiv，使用字符串 "0 <= (int)ecl && (int)ecl < 4 && qrcodegen_VE…"，并访问全局量 UNK_002c7848，根据条件分支处理。
 // 名称：FUN_0016d408
 // 地址：0x16d408
 // 组件：libECSDK.so

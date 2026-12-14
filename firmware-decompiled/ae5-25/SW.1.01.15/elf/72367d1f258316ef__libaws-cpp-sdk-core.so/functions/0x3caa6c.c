@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：带分配器的未初始化拷贝：把源区间（元素 std::pair<std::string,std::shared_ptr<Aws::Utils::Crypto::Hash>>，可能是 move_iterator）逐元素用 std::pair<std::string,std::shared_ptr<Aws::Utils::Crypto::Hash>> 构造到目标 std::pair<std::string,std::shared_ptr<Aws::Utils::Crypto::Hash>>* 指向的存储，返回尾指针。
 // 名称：__uninitialized_copy_a<std::move_iterator<std::pair<std::__cxx11::string,std::shared_ptr<Aws::Utils::Crypto::Hash>>*>,std::pair<std::__cxx11::string,std::shared_ptr<Aws::Utils::Crypto::Hash>>*,std::pair<std::__cxx11::string,std::shared_ptr<Aws::Utils::Crypto::Hash>>>
 // 地址：0x3caa6c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::write 的调用。
+// 功能：实现 write：设置、写入或发送数据；调用 accessory::SerializationContentUtilBinder::write、android::Parcel::write，读写参数对象字段，返回处理结果。
 // 名称：write
 // 地址：0x2424e
 // 组件：libservice_framework_1_0.so.0.0.0

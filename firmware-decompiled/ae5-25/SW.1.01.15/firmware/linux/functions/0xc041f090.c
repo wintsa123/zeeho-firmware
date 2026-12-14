@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_c0837ff1 的操作。
+// 功能：构建内核 taint 状态字符串：无 taint 返回 "Not tainted"，有则按位拼接 "Tainted: " 与标志字符表。
 // 名称：print_tainted
 // 地址：0xc041f090
 // 组件：Linux

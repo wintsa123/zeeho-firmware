@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：接受指定 CID 的 L2CAP 连接请求：清连接标志、置状态 0x11 并驱动状态机发送配置。
 // 名称：l2cap_accept_connection
 // 地址：0x610f4
 // 组件：libbt-ipc.so

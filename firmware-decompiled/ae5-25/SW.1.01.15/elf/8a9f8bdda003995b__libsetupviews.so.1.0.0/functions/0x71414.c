@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getVolumeByStreamType 的调用。
+// 功能：SetupAudioPage::setupGetFunc：key 为媒体、电话、铃声、语音或其他音量时调用 getVolumeByStreamType 读取当前音量，固定返回 1。
 // 名称：setupGetFunc
 // 地址：0x71414
 // 组件：libsetupviews.so.1.0.0

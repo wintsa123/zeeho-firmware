@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_get_by_index、printk 的调用。
+// 功能：处理桥端口的 RTM_SETLINK 请求：校验请求消息类型，解析 IFLA_AF_SPEC/IFLA_BRIDGE_FLAGS，查找设备及 bridge master，调用 ndo_bridge_setlink 或 rtnl_link_ops->br_setlink 应用桥端口属性，成功后发送通知。
 // 名称：rtnl_bridge_setlink
 // 地址：0xc06341d4
 // 组件：Linux

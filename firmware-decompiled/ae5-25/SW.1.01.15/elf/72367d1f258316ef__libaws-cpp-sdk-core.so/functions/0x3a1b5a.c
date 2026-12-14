@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：克隆 SubmitToThread 捕获对象：分配内存后经 3a1b2e 复制并返回新指针。
 // 名称：FUN_003a1b5a
 // 地址：0x3a1b5a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_5 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41bbf090、thunk_FUN_41bbef0a、FUN_41bbec7c、FUN_41bbef0a，根据条件分支处理。
 // 名称：FUN_41bbf1c2
 // 地址：0x41bbf1c2
 // 组件：libQt5Gui.so.5.3.2

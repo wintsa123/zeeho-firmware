@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 dbus_connection_set_max_message_unix_fds。
+// 功能：内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x1ffffff、0x2000000。
 // 名称：FUN_4202a4bc
 // 地址：0x4202a4bc
 // 组件：libdbus-1.so.3.8.12

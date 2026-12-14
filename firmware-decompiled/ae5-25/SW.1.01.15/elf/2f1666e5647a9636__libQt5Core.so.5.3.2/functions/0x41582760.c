@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning 的调用。
+// 功能：实现 select：查询、读取或获取所需数据；调用 QItemSelection::select、FUN_4157fc0e、FUN_4157fc50、FUN_4158552c、FUN_4158553a，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，读写参数对象字段。
 // 名称：select
 // 地址：0x41582760
 // 组件：libQt5Core.so.5.3.2

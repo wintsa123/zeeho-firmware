@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_gfxcard_start_drawing 的调用。
+// 功能：实现 dfb_gfxcard_draw_mono_glyphs：处理相关业务逻辑；调用 pthread_mutex_lock、dfb_gfxcard_start_drawing、FUN_00048ab8、FUN_000490d0、pthread_mutex_unlock，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dfb_gfxcard_draw_mono_glyphs
 // 地址：0x4c378
 // 组件：libdirectfb-1.6.so.0.3.0

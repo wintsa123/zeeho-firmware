@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_000da7ac。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000da7ac、FUN_000dc9c2、FUN_000dc892、interface，使用字符串 "nl80211: Remove interface ifindex=%d"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000e22cc
 // 地址：0xe22cc
 // 组件：wpa_supplicant

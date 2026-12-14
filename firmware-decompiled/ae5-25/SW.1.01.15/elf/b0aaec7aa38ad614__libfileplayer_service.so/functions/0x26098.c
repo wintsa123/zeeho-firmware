@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 FILE_CloseMetaDataFile：清理、释放相关资源或注销对象；调用 BpFilePlayer::FILE_CloseMetaDataFile、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "FilePlayerServer"，根据条件分支处理，读写参…
 // 名称：FILE_CloseMetaDataFile
 // 地址：0x26098
 // 组件：libfileplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：proc_reg_write：proc 文件 write 包装；原子获取 pde 引用，调用 proc_fops+0xc 的写回调，无回调返回 -EIO，并调用 unuse_pde 释放 pde 引用。
 // 名称：proc_reg_write
 // 地址：0xc04c3898
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_string、aws_hash_table_put 的调用。
+// 功能：复制 ALPN 映射条目：为目标表键新建 aws_string 副本并调用 aws_hash_table_put 写入版本值，替换旧项时销毁旧键，失败记录日志并返回错误码 4。
 // 名称：FUN_00423bf8
 // 地址：0x423bf8
 // 组件：libaws-cpp-sdk-core.so

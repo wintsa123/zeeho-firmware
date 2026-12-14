@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_hcd_unlink_urb 的调用。
+// 功能：异步取消 urb：检查 urb、设备和端点指针有效性后调用 usb_hcd_unlink_urb(urb, -ECONNRESET) 并返回结果。
 // 名称：usb_unlink_urb
 // 地址：0xc05c15c4
 // 组件：Linux

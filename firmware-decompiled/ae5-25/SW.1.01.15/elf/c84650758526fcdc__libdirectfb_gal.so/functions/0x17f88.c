@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType、gcoHAL_QueryChipIdentity、gcoOS_GetBaseAddress、memset，使用字符串 "Failed to get the configuration file. "，并访问全局量 LAB_00018074，根据条件分支处理。
 // 名称：FUN_00017f88
 // 地址：0x17f88
 // 组件：libdirectfb_gal.so

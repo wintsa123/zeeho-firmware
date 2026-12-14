@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 putgrent：处理相关业务逻辑；调用 FUN_41e1e8b0、FUN_41e1e8cc、coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess，使用字符串 "%s:%s::"，并访问全局量 LAB_41de2a3e，根据条件分支处理。
 // 名称：putgrent
 // 地址：0x41de29d4
 // 组件：libc-2.30.so

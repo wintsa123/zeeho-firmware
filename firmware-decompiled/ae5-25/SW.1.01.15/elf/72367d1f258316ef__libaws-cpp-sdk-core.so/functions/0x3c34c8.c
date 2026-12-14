@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：计算两个指向 shared_ptr<AWSCredentialsProvider> 的向量迭代器之间的元素距离。
 // 名称：operator-
 // 地址：0x3c34c8
 // 组件：libaws-cpp-sdk-core.so

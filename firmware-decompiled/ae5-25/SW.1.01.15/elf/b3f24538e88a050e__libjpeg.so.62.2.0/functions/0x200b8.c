@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jdiv_round_up 的调用。
+// 功能：实现 jinit_c_master_control：处理相关业务逻辑；调用 jdiv_round_up、FUN_0001f770，使用字符串 "libjpeg-turbo version 1.5.0 (build 20211202)"，并访问全局量 LAB_0001fc7c_1，根据条件分支处理。
 // 名称：jinit_c_master_control
 // 地址：0x200b8
 // 组件：libjpeg.so.62.2.0

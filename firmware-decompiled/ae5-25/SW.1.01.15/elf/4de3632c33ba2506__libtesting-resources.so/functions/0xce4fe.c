@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：循环遍历 [first,last) 内每个 vector<double> 对象，调用 _Destroy<vector<double>> 析构。
 // 名称：__destroy<std::vector<double,std::allocator<double>>*>
 // 地址：0xce4fe
 // 组件：libtesting-resources.so

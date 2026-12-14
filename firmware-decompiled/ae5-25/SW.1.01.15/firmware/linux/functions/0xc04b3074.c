@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 block_write_end、unlock_page 的调用。
+// 功能：块设备 write_end：调用 block_write_end 提交写入，随后 unlock_page 并递减页引用计数，引用归零时 __put_page
 // 名称：blkdev_write_end
 // 地址：0xc04b3074
 // 组件：Linux

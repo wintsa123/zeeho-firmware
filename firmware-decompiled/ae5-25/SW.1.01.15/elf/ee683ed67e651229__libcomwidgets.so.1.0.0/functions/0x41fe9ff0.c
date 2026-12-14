@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QPixmap::QPixmap 的调用。
+// 功能：SpMultipleButton::normalImage6() const：取偏移 0x28 的 QList<QPixmap> 第 6 个元素并拷贝构造返回常态图片。
 // 名称：normalImage6
 // 地址：0x41fe9ff0
 // 组件：libcomwidgets.so.1.0.0

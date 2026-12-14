@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_release、aws_mem_release 的调用。
+// 功能：销毁 HTTP 请求 signable：释放 HTTP 消息引用、清理头数组列表并释放 signable 结构。
 // 名称：FUN_0041f6a2
 // 地址：0x41f6a2
 // 组件：libaws-cpp-sdk-core.so

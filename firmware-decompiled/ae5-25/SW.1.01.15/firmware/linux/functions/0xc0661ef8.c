@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_next、rb_erase 的调用。
+// 功能：从接收队列 rbtree 中删除一个 skb 并更新内存记账，必要时释放该 skb。
 // 名称：tcp_collapse_one.constprop.0
 // 地址：0xc0661ef8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、L2CA_PutMessage 的调用。
+// 功能：实现 L2CA_RegisterCfm：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、__stack_chk_fail、L2CA_PutMessage，根据条件分支处理，读写参数对象字段。
 // 名称：L2CA_RegisterCfm
 // 地址：0x27526c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btPhoneMgr_isHistoryDownloading：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueToothImpl::btPhoneMgr_isHistoryDownloading、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，使用字符串 "IBlueTooth"，根据条件分…
 // 名称：btPhoneMgr_isHistoryDownloading
 // 地址：0x3b318
 // 组件：libspbluetooth.so

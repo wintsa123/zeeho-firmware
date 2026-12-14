@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_add_ref_copy、_M_release 的调用。
+// 功能：给 shared_ptr 的控制块指针赋值：对新旧控制块做增持/释放，并把目标指针替换成 param_2。
 // 名称：FUN_00035c30
 // 地址：0x35c30
 // 组件：libvehiclesignalmodule.so

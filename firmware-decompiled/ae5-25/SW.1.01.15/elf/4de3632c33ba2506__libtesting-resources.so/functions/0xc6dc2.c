@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按成员函数指针（虚函数经 vtable 调整）直接调用 testing::Test 的无参成员函数。
 // 名称：HandleSehExceptionsInMethodIfSupported<testing::Test,void>
 // 地址：0xc6dc2
 // 组件：libtesting-resources.so

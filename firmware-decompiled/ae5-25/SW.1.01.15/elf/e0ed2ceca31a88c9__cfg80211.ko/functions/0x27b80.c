@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kmem_cache_alloc 的调用。
+// 功能：实现 cfg80211_michael_mic_failure：处理相关业务逻辑；调用 software_udf、kmem_cache_alloc、__kmalloc、sprintf、indication，使用字符串 "uni"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_michael_mic_failure
 // 地址：0x27b80
 // 组件：cfg80211.ko

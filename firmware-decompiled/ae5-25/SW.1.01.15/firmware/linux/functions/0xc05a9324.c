@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、mtd_write_oob 的调用。
+// 功能：拼接设备 OOB 写：按子设备边界拆分 OOB 写请求，调整偏移后调用 mtd_write_oob。
 // 名称：concat_write_oob
 // 地址：0xc05a9324
 // 组件：Linux

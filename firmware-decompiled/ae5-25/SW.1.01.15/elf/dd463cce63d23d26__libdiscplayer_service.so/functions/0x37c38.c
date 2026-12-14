@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 PrepareDI：处理相关业务逻辑；调用 spdiscplayer::DiscPlayer::PrepareDI、__android_log_print，使用字符串 "DiscPlayerServer"，并访问全局量 DAT_0003a99c，根据条件分支处理。
 // 名称：PrepareDI
 // 地址：0x37c38
 // 组件：libdiscplayer_service.so

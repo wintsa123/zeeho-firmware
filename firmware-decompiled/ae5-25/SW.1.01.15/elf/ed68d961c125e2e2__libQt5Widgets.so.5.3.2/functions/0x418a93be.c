@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCss::Parser::Parser、QObject::QObject 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator_new、FUN_418ba68e、FUN_418ba79c、QCss::Parser::Parser、QObject::QObject，操作全局量 DAT_41a279ac、PTR_LAB_418a8d36_1_41a28e58，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418a93be
 // 地址：0x418a93be
 // 组件：libQt5Widgets.so.5.3.2

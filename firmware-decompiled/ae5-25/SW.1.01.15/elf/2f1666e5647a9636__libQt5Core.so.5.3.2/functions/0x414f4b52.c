@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime::currentDateTime、QDateTime::time 的调用。
+// 功能：实现 currentTime：处理相关业务逻辑；调用 QTime::currentTime、QDateTime::currentDateTime、QDateTime::time、QDateTime::~QDateTime，返回处理结果。
 // 名称：currentTime
 // 地址：0x414f4b52
 // 组件：libQt5Core.so.5.3.2

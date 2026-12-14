@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、kmalloc_slab 的调用。
+// 功能：计算 slab 的阶数与每 slab 对象数：按对象大小、最大对象数、最大页数与碎片率限制逐阶试探，选定后写回 cache 的 oo/size 字段
 // 名称：calculate_slab_order
 // 地址：0xc048a6f8
 // 组件：Linux

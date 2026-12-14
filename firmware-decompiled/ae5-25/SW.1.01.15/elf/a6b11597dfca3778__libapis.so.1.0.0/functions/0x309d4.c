@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_create 的调用。
+// 功能：用 C 字符串构造 std::__cxx11::string：长度超过 15 时调用 _M_create 堆分配，_S_copy_chars 复制并写结尾 NUL；空指针抛 logic_error。
 // 名称：FUN_000309d4
 // 地址：0x309d4
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode、QList 的调用。
+// 功能：复位某个 SSID 的 STA 状态：清零 this+0x5c 字段，若 QMap<string,QList<WifiStaInfo>>（this+0x54）中存在该键则将其列表替换为 shared_null 并析构旧 QList。
 // 名称：staReset
 // 地址：0x51300
 // 组件：libapis.so.1.0.0

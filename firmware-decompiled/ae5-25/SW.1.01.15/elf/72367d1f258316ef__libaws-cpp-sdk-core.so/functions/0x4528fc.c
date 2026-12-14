@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_message_pool_clean_up 的调用。
+// 功能：事件循环线程退出时清理本地消息池对象并释放其内存
 // 名称：FUN_004528fc
 // 地址：0x4528fc
 // 组件：libaws-cpp-sdk-core.so

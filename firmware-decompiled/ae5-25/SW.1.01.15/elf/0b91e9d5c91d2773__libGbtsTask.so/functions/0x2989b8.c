@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListElementGetFirst、CsrAmFindEndPointBySinkType 的调用。
+// 功能：实现 CsrAmFindAndRemoveSinkFromSinkList：清理、释放相关资源或注销对象；调用 CsrCmnListElementGetFirst、CsrAmFindEndPointBySinkType、CsrCmnListElementRemove，根据条件分支处理，读写参数对象字段。
 // 名称：CsrAmFindAndRemoveSinkFromSinkList
 // 地址：0x2989b8
 // 组件：libGbtsTask.so

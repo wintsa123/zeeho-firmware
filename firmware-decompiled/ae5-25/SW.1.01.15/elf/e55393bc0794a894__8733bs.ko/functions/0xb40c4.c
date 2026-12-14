@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_write32 的调用。
+// 功能：实现 rtl8733bs_clear_interrupt：清理、释放相关资源或注销对象；调用 _rtw_write32，根据条件分支处理。
 // 名称：rtl8733bs_clear_interrupt
 // 地址：0xb40c4
 // 组件：8733bs.ko

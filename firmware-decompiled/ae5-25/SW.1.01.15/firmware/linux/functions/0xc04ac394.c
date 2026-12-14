@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_get_count、propagation_next_part_0 的调用。
+// 功能：判断挂载点是否繁忙（供 umount 检查）：若 mnt 是根挂载则仅比较引用计数与减去自身后的阈值；若 mnt 有子挂载(0x2c 链表非空)或引用计数超阈值则返回 true；否则遍历该挂载点的 peer/传播挂载，用 __lookup_mnt 查找对应位置上的挂载，若存在且其挂载计数/子挂载满足条件返回 true，全部检查完返回 false。
 // 名称：propagate_mount_busy
 // 地址：0xc04ac394
 // 组件：Linux

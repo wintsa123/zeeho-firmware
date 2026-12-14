@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_addr_to_str、bw_debug 的调用。
+// 功能：按 MAC 地址在已配对设备或 inquiry 发现列表（16 项、跨度 0x30）中查找远程设备并填充输出结构。
 // 名称：BTSrv_getRemoteDevice
 // 地址：0x34a60
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg 的调用。
+// 功能：实现 _halrf_psd_iqk_init_8814c：初始化、分配或创建对象并建立所需关联；调用 odm_set_bb_reg。
 // 名称：_halrf_psd_iqk_init_8814c
 // 地址：0xf703a
 // 组件：8821cs.ko

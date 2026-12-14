@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、strlen 的调用。
+// 功能：实现 xmlAutomataNewTransition2：初始化、分配或创建对象并建立所需关联；调用 FUN_0006ff7c、xmlStrdup、strlen、memcpy、FUN_00072a56，操作全局量 LAB_000741c2，根据条件分支处理，读写参数对象字段。
 // 名称：xmlAutomataNewTransition2
 // 地址：0x74134
 // 组件：libxml2.so.2.7.8

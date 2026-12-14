@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str 的调用。
+// 功能：初始化 HTTP 伪首部与常用头名称的全局游标常量及哈希表，包括 :method、:scheme、:authority、:path、:status、cookie、content-length 等，分别支持大小写敏感与不敏感查找
 // 名称：FUN_00446f44
 // 地址：0x446f44
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_close_req、CsrBtCmDmLocalQueueHandler 的调用。
+// 功能：实现 CsrBtCmSmAclCloseReqHandler：清理、释放相关资源或注销对象；调用 dm_acl_close_req、CsrBtCmDmLocalQueueHandler、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSmAclCloseReqHandler
 // 地址：0x1a13d8
 // 组件：libGbtsTask.so

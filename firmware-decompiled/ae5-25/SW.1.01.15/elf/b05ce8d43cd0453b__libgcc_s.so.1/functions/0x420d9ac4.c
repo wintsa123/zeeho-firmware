@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort、memcpy 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 malloc、abort、memset、memcpy，操作全局量 LAB_420d9b1a，根据条件分支处理，返回处理结果。
 // 名称：FUN_420d9ac4
 // 地址：0x420d9ac4
 // 组件：libgcc_s.so.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：获取蓝牙音频源（音乐路径）：若未持有，则调用 *(this+0x10) 虚表 +0x10 申请，成功则 enableBtAudio(true) 并置持有标记；失败或已持有则打日志。
 // 名称：btAudioTakeSource
 // 地址：0x2d49c
 // 组件：libbluetoothmodule.so

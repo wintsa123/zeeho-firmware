@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose、audio::SPAudioSetting::createVolume 的调用。
+// 功能：获取系统支持的音频流类型列表：先清空入参 vector<string>，再通过 Volume 虚表 +0x9c 填充，并处理创建失败与调用失败日志。
 // 名称：getStreamTypeList
 // 地址：0x42570
 // 组件：libapis.so.1.0.0

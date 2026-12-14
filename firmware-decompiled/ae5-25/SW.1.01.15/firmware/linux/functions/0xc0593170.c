@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ExclusiveAccess 的调用。
+// 功能：输出 zram 原始数据总量统计。
 // 名称：orig_data_size_show
 // 地址：0xc0593170
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_sha512_ret、mbedtls_sha512_starts_ret 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 mbedtls_sha512_ret、mbedtls_sha512_starts_ret、mbedtls_sha512_update_ret、mbedtls_platform_zeroize，操作全局量 LAB_00022cf2，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00022c8c
 // 地址：0x22c8c
 // 组件：libaiot.so

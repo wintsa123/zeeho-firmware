@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_temp_info、read_km_mile_info 的调用。
+// 功能：主题1数据更新：写入温度单位、里程单位及日期时间/胎压刷新标志，按需刷新日期时间，并根据蓝牙或 MCU 轮胎来源刷新胎压。
 // 名称：slots_theme1_data
 // 地址：0x75de2
 // 组件：libcfeasyconnect.so

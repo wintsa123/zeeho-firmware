@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList、QString 的调用。
+// 功能：_DependModuleInfo 的 QSharedPointer 自定义删除器：析构其 +4 处的 QList<QString> 与 +0 处 QString，再释放 8 字节对象。
 // 名称：deleter
 // 地址：0x421e56ea
 // 组件：libexesvc.so.1.0.0

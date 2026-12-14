@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::Mutex::Lock、__aeabi_uidivmod 的调用。
+// 功能：实现 FindFileContainingSymbol：查询、读取或获取所需数据；调用 google::protobuf::DescriptorPool::FindFileContainingSymbol、internal::Mutex::Lock、__aeabi_uidivmod、FUN_0005ee34、TryFindSymbolInFallbackDatabase，操作全局量 DAT_000c1360、DAT_000c1364，按多分支选择处理路径，包含循环遍历。
 // 名称：FindFileContainingSymbol
 // 地址：0x6aee8
 // 组件：libprotobuf.so.8.0.0

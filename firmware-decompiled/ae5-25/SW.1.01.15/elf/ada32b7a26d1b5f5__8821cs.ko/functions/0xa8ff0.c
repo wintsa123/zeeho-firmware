@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 halbtcoutsrc_GetBtCoexSupportedFeature。
+// 功能：内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000a8ff0
 // 地址：0xa8ff0
 // 组件：8821cs.ko

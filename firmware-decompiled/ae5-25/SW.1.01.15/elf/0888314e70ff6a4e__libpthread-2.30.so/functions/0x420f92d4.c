@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 pthread_mutexattr_setkind_np：处理相关业务逻辑；根据条件分支处理，使用常量 0x200，返回处理结果。
 // 名称：pthread_mutexattr_setkind_np
 // 地址：0x420f92d4
 // 组件：libpthread-2.30.so

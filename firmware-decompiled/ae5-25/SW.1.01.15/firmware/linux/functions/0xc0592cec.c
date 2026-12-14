@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_streq、crypto_has_alg 的调用。
+// 功能：判断指定压缩算法是否可用：先匹配内置算法名列表，再查 crypto_has_alg。
 // 名称：zcomp_available_algorithm
 // 地址：0xc0592cec
 // 组件：Linux

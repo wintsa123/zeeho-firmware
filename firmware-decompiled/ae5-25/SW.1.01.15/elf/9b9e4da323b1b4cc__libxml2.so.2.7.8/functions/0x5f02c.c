@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathCastNodeToNumber、NAN 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlXPathCastNodeToNumber、NAN、xmlXPathFreeObject、FUN_00059b1a、valuePush，使用字符串 "comparing nodesets "，并访问全局量 LAB_0005f1ba，按多分支选择处理路径。
 // 名称：FUN_0005f02c
 // 地址：0x5f02c
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
+// 功能：实现 X509_STORE_new：设置、写入或发送数据；调用 CRYPTO_zalloc、ERR_put_error、OPENSSL_sk_new、OPENSSL_sk_new_null、X509_VERIFY_PARAM_new，使用字符串 "crypto/x509/x509_lu.c"，并访问全局量 LAB_0015b4a0_1，根据条件分支处理。
 // 名称：X509_STORE_new
 // 地址：0x15b6f8
 // 组件：libcrypto.so.1.1

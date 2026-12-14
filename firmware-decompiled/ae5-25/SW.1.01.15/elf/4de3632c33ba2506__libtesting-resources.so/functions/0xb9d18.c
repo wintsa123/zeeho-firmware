@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isxdigit 的调用。
+// 功能：调用 isxdigit 判断字符是否为十六进制数字（char16_t 版）。
 // 名称：IsXDigit
 // 地址：0xb9d18
 // 组件：libtesting-resources.so

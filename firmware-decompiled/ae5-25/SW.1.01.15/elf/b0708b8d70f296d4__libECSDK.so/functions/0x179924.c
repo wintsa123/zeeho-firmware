@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_l2d、VectorSignedToFloat 的调用。
+// 功能：实现 asDouble：处理相关业务逻辑；调用 Json::Value::asDouble、__aeabi_l2d、VectorSignedToFloat、std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str，使用字符串 "Value is not convertible to double."，按多分支选择处理路径，返回处理结果。
 // 名称：asDouble
 // 地址：0x179924
 // 组件：libECSDK.so

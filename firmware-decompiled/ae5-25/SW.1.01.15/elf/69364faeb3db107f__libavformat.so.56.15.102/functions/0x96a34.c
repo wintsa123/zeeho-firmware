@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_hmac_init、av_hmac_update 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 av_hmac_init、av_hmac_update、CARRY4、av_hmac_final、memcmp，使用字符串 "HMAC mismatch "，并访问全局量 LAB_00096a9a，根据条件分支处理。
 // 名称：FUN_00096a34
 // 地址：0x96a34
 // 组件：libavformat.so.56.15.102

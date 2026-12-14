@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 acquire_my_map_info_list、find_map_info 的调用。
+// 功能：实现 get_backtrace_symbols：查询、读取或获取所需数据；调用 acquire_my_map_info_list、find_map_info、strdup、dladdr、demangle_symbol_name，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：get_backtrace_symbols
 // 地址：0x117c0
 // 组件：libcorkscrew.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __type___ 的调用。
+// 功能：把 ThreadTask 的成员函数指针与 ThreadTask* 对象整理后转发到 __invoke_impl，完成线程任务调用。
 // 名称：__invoke<void(Aws::Utils::Threading::ThreadTask::*&)(),Aws::Utils::Threading::ThreadTask*&>
 // 地址：0x3e75c2
 // 组件：libaws-cpp-sdk-core.so

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 116 · 未确认 28 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 116 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/atrace`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-用户态程序 · entry、\~Vector。以下功能依据静态注释推断。
+用户态程序 · entry、do\_move\_forward、do\_move\_backward。以下功能依据静态注释推断。
 
 - [0x12d98](functions/0x12d98.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x12ea8](functions/0x12ea8.c) 析构 Vector 对象。
-- [0x12ed0](functions/0x12ed0.c) 析构 Vector 对象。
+- [0x12ee2](functions/0x12ee2.c) 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_00011fd0，返回处理结果。
+- [0x12eec](functions/0x12eec.c) 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_00011fd0，返回处理结果。
 
 ## 调用线索
 

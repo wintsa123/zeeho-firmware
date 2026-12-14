@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setattr_prepare、setattr_copy 的调用。
+// 功能：sysctl inode 的 setattr：检查属性掩码低 3 位，若设置了不支持的属性（非 chmod/chown/truncate 类）直接返回 -1；否则 setattr_prepare 校验、setattr_copy 复制到 inode、__mark_inode_dirty(inode,7) 标记脏；返回 setattr_prepare 结果。
 // 名称：proc_sys_setattr
 // 地址：0xc04ca71c
 // 组件：Linux

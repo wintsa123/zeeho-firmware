@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs2_checkpt_rd、yaffs2_do_endian_validity_marker_part_0 的调用。
+// 功能：读取并校验 checkpoint 结束有效性标记：读 16 字节并按需端序转换，核验魔数 0x10、0x5941ff53、常量 8 及传入序号是否匹配，返回是否吻合。
 // 名称：yaffs2_rd_checkpt_validity_marker
 // 地址：0xc04f8294
 // 组件：Linux

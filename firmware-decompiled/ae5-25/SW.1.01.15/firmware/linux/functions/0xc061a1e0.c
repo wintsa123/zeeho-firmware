@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_prot_alloc_constprop_0、mmiocpy 的调用。
+// 功能：克隆监听 socket 为已连接子 socket：分配 prot 内存，复制 sock 前段字段与协议私有区，初始化锁/队列/引用计数，复制过滤器和 xfrm 策略返回。
 // 名称：sk_clone_lock
 // 地址：0xc061a1e0
 // 组件：Linux

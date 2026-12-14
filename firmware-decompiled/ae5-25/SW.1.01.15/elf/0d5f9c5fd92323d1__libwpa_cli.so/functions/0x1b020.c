@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调整已分配内存的大小的操作。
+// 功能：实现 eloop_register_sock：初始化、分配或创建对象并建立所需关联；调用 realloc，操作全局量 PTR_DAT_000225c4、DAT_00034378，根据条件分支处理。
 // 名称：eloop_register_sock
 // 地址：0x1b020
 // 组件：libwpa_cli.so

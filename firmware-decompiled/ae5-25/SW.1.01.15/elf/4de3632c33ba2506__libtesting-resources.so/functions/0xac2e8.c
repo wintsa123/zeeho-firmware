@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000ac27c。
+// 功能：调用通用计数格式化函数并以 "test"/"tests" 为名词生成测试数量文本。
 // 名称：FUN_000ac2e8
 // 地址：0xac2e8
 // 组件：libtesting-resources.so

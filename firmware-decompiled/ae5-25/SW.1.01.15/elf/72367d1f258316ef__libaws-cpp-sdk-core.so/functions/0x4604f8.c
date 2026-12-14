@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_thread_join、aws_thread_decrement_unjoined_count 的调用。
+// 功能：join 事件循环线程并递减未 join 计数
 // 名称：FUN_004604f8
 // 地址：0x4604f8
 // 组件：libaws-cpp-sdk-core.so

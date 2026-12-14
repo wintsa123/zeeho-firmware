@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00011e0c。
+// 功能：实现 threadThrottleExit：处理相关业务逻辑；调用 QtConcurrent::ThreadEngineBase::threadThrottleExit、FUN_00011e0c，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：threadThrottleExit
 // 地址：0x11c90
 // 组件：libQt5Concurrent.so.5.3.2

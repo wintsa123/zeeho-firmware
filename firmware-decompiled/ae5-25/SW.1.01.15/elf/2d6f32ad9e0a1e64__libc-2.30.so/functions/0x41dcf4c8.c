@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strerror_r、__assert_fail 的调用。
+// 功能：实现 __xpg_strerror_r：中止执行流程或报告断言失败；调用 strerror_r、__assert_fail、strlen、mempcpy，使用字符串 "errnum < 0 || errnum >= _sys_nerr_internal ||…"，根据条件分支处理，返回处理结果。
 // 名称：__xpg_strerror_r
 // 地址：0x41dcf4c8
 // 组件：libc-2.30.so

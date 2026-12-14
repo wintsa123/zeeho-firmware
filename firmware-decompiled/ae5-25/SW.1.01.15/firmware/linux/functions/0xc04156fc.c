@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：统计当前 bank 内已分配内存总量：加锁遍历分配链表，累加落在当前 bank 的分配大小
 // 名称：total_used_in_cur_bank
 // 地址：0xc04156fc
 // 组件：Linux

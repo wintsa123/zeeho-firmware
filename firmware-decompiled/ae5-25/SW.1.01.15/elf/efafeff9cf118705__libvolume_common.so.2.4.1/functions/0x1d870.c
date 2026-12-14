@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、android::Mutex::lock 的调用。
+// 功能：实现 binderDied：处理相关业务逻辑；调用 volume::VolumeManagerNotifierDeathRecipient::binderDied、__android_log_print、android::Mutex::lock、FUN_0001d374、sp，使用字符串 "IVolumeManager"，根据条件分支处理，包含循环遍历。
 // 名称：binderDied
 // 地址：0x1d870
 // 组件：libvolume_common.so.2.4.1

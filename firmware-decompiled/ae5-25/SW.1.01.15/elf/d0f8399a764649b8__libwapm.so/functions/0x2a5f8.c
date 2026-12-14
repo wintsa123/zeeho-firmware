@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x40008 写入 param_1 偏移 0x224 处的操作。
+// 功能：实现 WebRtcVad_set_mode_core：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x224、0x40008、0x228，返回处理结果。
 // 名称：WebRtcVad_set_mode_core
 // 地址：0x2a5f8
 // 组件：libwapm.so

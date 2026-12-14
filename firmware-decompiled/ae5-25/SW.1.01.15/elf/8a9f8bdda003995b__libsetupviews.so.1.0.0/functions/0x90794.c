@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：Ui_RearFilterForm::retranslateUi：设置后置滤波器界面标题、Return 及 topDec/topAdd、Center Filter、Type/High Pass/typeDec/typeAdd、Method/Linkwitz/methodDec/methodAdd、Slope/0/slopeDec/slopeAdd、Phase/phaseDec/phaseAdd、Level、dB/oct、Frequency、Hz 标签与 10 个 SpIconButton 按钮 ID。
 // 名称：retranslateUi
 // 地址：0x90794
 // 组件：libsetupviews.so.1.0.0

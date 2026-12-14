@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTest::GetInstance、UnitTest::impl 的调用。
+// 功能：获取 UnitTest 单例并返回其内部 UnitTestImpl 指针。
 // 名称：GetUnitTestImpl
 // 地址：0xbbf42
 // 组件：libtesting-resources.so

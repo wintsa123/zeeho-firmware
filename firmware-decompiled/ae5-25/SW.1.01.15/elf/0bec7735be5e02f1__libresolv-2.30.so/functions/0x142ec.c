@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __resolv_context_get_override、coprocessor_movefromRt 的调用。
+// 功能：实现 __res_nquerydomain：处理相关业务逻辑；调用 __resolv_context_get_override、coprocessor_movefromRt、FUN_00014150、__resolv_context_put，根据条件分支处理，读写参数对象字段。
 // 名称：__res_nquerydomain
 // 地址：0x142ec
 // 组件：libresolv-2.30.so

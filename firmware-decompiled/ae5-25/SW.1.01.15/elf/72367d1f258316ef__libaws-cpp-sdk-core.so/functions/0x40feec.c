@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string、aws_byte_buf_append_dynamic 的调用。
+// 功能：构造 SigV4 Authorization 值前缀：算法名、Credential=AKID/credential_scope、SignedHeaders 和 Signature= 字段。
 // 名称：FUN_0040feec
 // 地址：0x40feec
 // 组件：libaws-cpp-sdk-core.so

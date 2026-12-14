@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vmalloc_to_page 的调用。
+// 功能：把 vmalloc 地址转换为 PFN：调用 vmalloc_to_page 取页后返回 page_to_pfn；失败由 vmalloc_to_page 的告警路径处理。
 // 名称：vmalloc_to_pfn
 // 地址：0xc04828fc
 // 组件：Linux

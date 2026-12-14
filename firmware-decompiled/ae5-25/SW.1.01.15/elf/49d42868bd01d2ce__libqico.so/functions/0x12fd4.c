@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::append、QImage::QImage 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::append、FUN_00012f5c、operator_new、QImage::QImage，根据条件分支处理。
 // 名称：FUN_00012fd4
 // 地址：0x12fd4
 // 组件：libqico.so

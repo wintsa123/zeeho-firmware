@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_h2_frame_type_to_str 的调用。
+// 功能：编码 HEADERS 或 CONTINUATION 帧：根据帧状态设置 END_STREAM、END_HEADERS、PADDED 和 PRIORITY 标志，写出帧头、填充长度、优先级/承诺流 ID 与头块片段；空间不足时置重试标志，完成后更新帧编码状态
 // 名称：FUN_0043ee80
 // 地址：0x43ee80
 // 组件：libaws-cpp-sdk-core.so

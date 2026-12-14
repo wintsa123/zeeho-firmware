@@ -1,4 +1,4 @@
-// 功能：功能未能确认；GPIO 引脚的设置路径（gpio_set_out），调用 gpio_check_first。
+// 功能：设置 GPIO 输出电平：pin<=0x6f 时依次检查 first 标志、regs[0xc0+(pin>>4)] 的 master 位、regs[0xc8+(pin>>4)] 的 OE 位，全部有效后向 regs[0xd0+(pin>>4)] 写入 (param_2!=0 ? 0x10001 : 0x10000) << (pin&15) 并返回 0；任一检查失败 printk 并返回 -EINVAL。
 // 名称：gpio_set_out
 // 地址：0xc0548d3c
 // 组件：Linux

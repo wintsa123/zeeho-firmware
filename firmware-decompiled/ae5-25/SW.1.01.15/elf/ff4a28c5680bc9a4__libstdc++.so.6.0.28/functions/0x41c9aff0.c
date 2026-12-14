@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_run_deferred：解析输入并执行相应处理流程；调用 std::__future_base::_Async_state_common::_M_run_deferred，返回处理结果。
 // 名称：_M_run_deferred
 // 地址：0x41c9aff0
 // 组件：libstdc++.so.6.0.28

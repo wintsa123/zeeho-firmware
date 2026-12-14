@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的获取路径（platform_get_irq_byname），调用 platform_get_resource_byname。
+// 功能：按名称获取平台设备 IRQ 资源并返回其起始 IRQ 号，找不到返回 -ENXIO。
 // 名称：platform_get_irq_byname
 // 地址：0xc0586560
 // 组件：Linux

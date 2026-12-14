@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_002bc190、FUN_002bc208。
+// 功能：实现 cJSON_AddItemReferenceToObject：设置、写入或发送数据；调用 FUN_002bc190、__stack_chk_fail、FUN_002bc208，操作全局量 DAT_004784f0，根据条件分支处理，包含循环遍历。
 // 名称：cJSON_AddItemReferenceToObject
 // 地址：0x2bdbd8
 // 组件：libGbtsTask.so

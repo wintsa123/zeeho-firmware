@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mutex_lock 的调用。
+// 功能：读取连接管理器指标：断言 manager 与 out_metrics 非空，加锁把三个计数字段（活跃连接、待处理连接、等待连接）写入输出数组后解锁。
 // 名称：aws_http_connection_manager_fetch_metrics
 // 地址：0x427bb8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc_track_caller、__memzero 的调用。
+// 功能：设备托管内存分配：申请 data 大小加 devres 头部，初始化节点并挂入设备资源链表，返回可用指针。
 // 名称：devm_kmalloc
 // 地址：0xc0587504
 // 组件：Linux

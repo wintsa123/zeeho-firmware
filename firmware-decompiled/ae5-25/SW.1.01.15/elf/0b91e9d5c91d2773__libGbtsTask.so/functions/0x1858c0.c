@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_copy_to_bd_addr、CsrBtBdAddrEqZero 的调用。
+// 功能：实现 CsrBtScDmSmKeysIndHandler：处理相关业务逻辑；调用 tbdaddr_copy_to_bd_addr、CsrBtBdAddrEqZero、CsrBtBdAddrEq、CsrBtScMapToDmKeyType、ap_is_log_enable，使用字符串 "GocBtScDmSmKeysIndHandler linkKeyType:%x"，并访问全局量 LAB_00185958，根据条件分支处理。
 // 名称：CsrBtScDmSmKeysIndHandler
 // 地址：0x1858c0
 // 组件：libGbtsTask.so

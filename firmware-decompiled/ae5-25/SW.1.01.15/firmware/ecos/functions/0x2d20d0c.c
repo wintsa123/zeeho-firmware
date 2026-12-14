@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d1adfc、FUN_ram_02d740a0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1adfc、FUN_ram_02d740a0、FUN_ram_02d20132、FUN_ram_02e6869e、FUN_ram_02d29aba，使用字符串 "[drv_vin][%s:%d] ERROR Change to REV-channel …"，并访问全局量 LAB_ram_02d20daa，根据条件分支处理。
 // 名称：FUN_ram_02d20d0c
 // 地址：0x2d20d0c
 // 组件：eCos

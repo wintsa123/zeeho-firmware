@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hash_table_clean_up 的调用。
+// 功能：销毁端点求值作用域：清理哈希表并释放作用域变量列表；入参 param_1，返回无返回值。
 // 名称：FUN_0054d16c
 // 地址：0x54d16c
 // 组件：libaws-cpp-sdk-core.so

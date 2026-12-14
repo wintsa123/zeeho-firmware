@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、prctl 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、prctl、MFiLogDbg、listForeach、poll，使用字符串 "arg"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00014068
 // 地址：0x14068
 // 组件：libdevice_detector_1_0.so.0.0.0

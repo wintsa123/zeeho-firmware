@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 do_move_forward：复制、移动或整理数据；操作全局量 LAB_00015f9c。
 // 名称：do_move_forward
 // 地址：0x161f6
 // 组件：libspwifi_manager.so.1.12.4

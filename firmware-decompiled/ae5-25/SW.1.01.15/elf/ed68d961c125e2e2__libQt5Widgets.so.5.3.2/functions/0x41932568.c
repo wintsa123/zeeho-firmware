@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、QListView::visualIndex 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41934f44、SBORROW4、QListView::visualIndex，操作全局量 LAB_419325ac、LAB_419325c8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41932568
 // 地址：0x41932568
 // 组件：libQt5Widgets.so.5.3.2

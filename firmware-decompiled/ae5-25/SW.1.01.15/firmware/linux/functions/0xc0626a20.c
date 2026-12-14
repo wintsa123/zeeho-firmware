@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：关闭网络时间戳：递减时间戳使用计数，计数归零时禁用静态键并排队工作队列回收时间戳状态。
 // 名称：net_disable_timestamp
 // 地址：0xc0626a20
 // 组件：Linux

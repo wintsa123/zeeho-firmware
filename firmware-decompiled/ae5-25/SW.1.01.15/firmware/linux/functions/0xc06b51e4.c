@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __csum_ipv6_magic、csum_partial 的调用。
+// 功能：为TCPv6报文计算并写入TCP校验和：用IPv6伪首部调用__csum_ipv6_magic结合csum_partial结果填充首部check字段。
 // 名称：tcp_v6_send_check
 // 地址：0xc06b51e4
 // 组件：Linux

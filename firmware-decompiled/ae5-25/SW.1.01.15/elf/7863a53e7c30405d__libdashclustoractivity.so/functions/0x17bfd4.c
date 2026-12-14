@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 3。
+// 功能：字符分类辅助：按字节判断 QR 模式类别：数字返回0、字母数字(查 null_ARRAY_001a913b) 返回1、其它返回2；当 param_2==3 且为双字节 Kanji 范围时返回3。
 // 名称：FUN_0017bfd4
 // 地址：0x17bfd4
 // 组件：libdashclustoractivity.so

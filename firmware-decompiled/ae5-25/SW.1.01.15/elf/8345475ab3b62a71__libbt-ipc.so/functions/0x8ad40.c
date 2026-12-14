@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_InitBinaryDelayEstimatorFarend 的调用。
+// 功能：初始化延迟估计远端状态：清零谱历史、二元历史计数与状态。
 // 名称：WebRtc_InitDelayEstimatorFarend
 // 地址：0x8ad40
 // 组件：libbt-ipc.so

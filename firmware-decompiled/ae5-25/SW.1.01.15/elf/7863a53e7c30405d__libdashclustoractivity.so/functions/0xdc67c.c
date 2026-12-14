@@ -1,4 +1,4 @@
-// 功能：功能未能确认；PasswordUL InitTimer 中可见启动定时器。
+// 功能：PasswordUL::InitTimer：初始化密码输入页定时器；创建两个 QTimer 子对象分别存到 this+0x208、this+0x20c，连接其 timeout 到 slot_restartTimeout 与 slot_downCountTimeout，最后启动第一个定时器。
 // 名称：InitTimer
 // 地址：0xdc67c
 // 组件：libdashclustoractivity.so

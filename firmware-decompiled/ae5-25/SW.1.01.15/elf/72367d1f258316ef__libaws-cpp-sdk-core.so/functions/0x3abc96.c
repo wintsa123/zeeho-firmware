@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以 std::move 交出标准 HTTP 响应流所有权，返回其 ResponseStream 对象。
 // 名称：SwapResponseStreamOwnership
 // 地址：0x3abc96
 // 组件：libaws-cpp-sdk-core.so

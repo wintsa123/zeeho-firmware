@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、AEvent::AEvent 的调用。
+// 功能：ECSDKFrameworkImpl::bindTransportWifiDevice，构造 WiFi 绑定事件并投递。
 // 名称：bindTransportWifiDevice
 // 地址：0x5f90c
 // 组件：libECSDKFramework.so

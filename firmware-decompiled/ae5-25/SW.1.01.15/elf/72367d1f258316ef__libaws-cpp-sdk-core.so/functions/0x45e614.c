@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_string_new_from_string 的调用。
+// 功能：处理异步 DNS 解析结果，更新缓存并通知等待请求
 // 名称：FUN_0045e614
 // 地址：0x45e614
 // 组件：libaws-cpp-sdk-core.so

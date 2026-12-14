@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 start_with、ap_send_vcard_begin 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 start_with、memset、ap_send_vcard_begin、CsrBtFflush、CsrBtFclose，使用字符串 "END:VCARD"，并访问全局量 LAB_0013b51a，根据条件分支处理。
 // 名称：FUN_0013b4b8
 // 地址：0x13b4b8
 // 组件：libGbtsTask.so

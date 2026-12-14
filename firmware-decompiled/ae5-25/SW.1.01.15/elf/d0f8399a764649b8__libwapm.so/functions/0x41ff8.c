@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、__assert_fail 的调用。
+// 功能：实现 AddModuleAndId：中止执行流程或报告断言失败；调用 webrtc::TraceImpl::AddModuleAndId、sprintf、__assert_fail，使用字符串 "VOICE:%11ld;"，并访问全局量 LAB_000420a2，按多分支选择处理路径。
 // 名称：AddModuleAndId
 // 地址：0x41ff8
 // 组件：libwapm.so

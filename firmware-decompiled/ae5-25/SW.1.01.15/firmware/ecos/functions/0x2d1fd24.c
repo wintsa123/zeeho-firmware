@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d73eb4。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02d73eb4，使用字符串 "audio/auddrv_audiocontrol_ecos.inc"，并访问全局量 PTR_FUN_ram_02d1f722_ram_02e7beb8。
 // 名称：FUN_ram_02d1fd24
 // 地址：0x2d1fd24
 // 组件：eCos

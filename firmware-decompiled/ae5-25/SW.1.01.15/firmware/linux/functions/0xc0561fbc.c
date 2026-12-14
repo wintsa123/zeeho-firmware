@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、console_lock 的调用。
+// 功能：设置控制台调色板：从用户拷贝 16 色 RGB 表并写入全局/各 VC 的 palette，console_lock 下调用 set_palette 同步硬件。
 // 名称：con_set_cmap
 // 地址：0xc0561fbc
 // 组件：Linux

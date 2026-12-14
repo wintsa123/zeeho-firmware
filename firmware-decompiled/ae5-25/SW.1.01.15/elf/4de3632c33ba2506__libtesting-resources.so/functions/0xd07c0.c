@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector 的调用。
+// 功能：调用 vector<double> 的析构函数销毁单个对象。
 // 名称：_Destroy<std::vector<double,std::allocator<double>>>
 // 地址：0xd07c0
 // 组件：libtesting-resources.so

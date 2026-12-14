@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmDmProvider、CsrBtCmServiceManagerL2caConnectAcceptProvider 的调用。
+// 功能：实现 CsrBtCmProfileProvider：处理相关业务逻辑；调用 CsrBtCmDmProvider、CsrBtCmServiceManagerL2caConnectAcceptProvider、CsrBtCmServiceManagerL2caCancelConnectAcceptProvider、CsrBtCmServiceManagerCancelAcceptConnectProvider、ap_is_log_enable，使用字符串 "%s"，并访问全局量 PTR_CsrBtCmInquir…
 // 名称：CsrBtCmProfileProvider
 // 地址：0x1b0b74
 // 组件：libGbtsTask.so

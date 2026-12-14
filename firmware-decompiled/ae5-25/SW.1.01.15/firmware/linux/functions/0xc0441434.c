@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的释放路径（devm_free_irq），调用 devres_destroy、free_irq、warn_slowpath_null。
+// 功能：释放设备管理申请的 IRQ：通过 devres_destroy 找到资源，未找到告警，随后调用 free_irq
 // 名称：devm_free_irq
 // 地址：0xc0441434
 // 组件：Linux

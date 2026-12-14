@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、usb_ep_set_halt 的调用。
+// 功能：NCM 控制 OUT 完成回调：校验请求状态和传输长度，解析主机下发的 NTB INPUT SIZE，合法范围 0x800~0x1000 内则保存到私有结构，否则 halt 端点。
 // 名称：ncm_ep0out_complete
 // 地址：0xc05dc200
 // 组件：Linux

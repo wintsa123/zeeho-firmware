@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sem_post 的调用。
+// 功能：实现 up：处理相关业务逻辑；调用 Semaphore::up、sem_post，返回处理结果。
 // 名称：up
 // 地址：0x1c77a
 // 组件：libHStateMachine.so.2.0.3

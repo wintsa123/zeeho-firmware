@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的退出路径（blk_mq_exit_hctx.constprop.0），调用 __blk_mq_tag_idle、__cpuhp_state_remove_instance、blk_free_flush_queue。
+// 功能：销毁单个 mq 硬件队列上下文：注销 CPU hotplug 实例、释放 CPU 调度状态与 flush_queue，清空 ctx_map 并释放 hctx 内部分配结构。
 // 名称：blk_mq_exit_hctx.constprop.0
 // 地址：0xc05214c0
 // 组件：Linux

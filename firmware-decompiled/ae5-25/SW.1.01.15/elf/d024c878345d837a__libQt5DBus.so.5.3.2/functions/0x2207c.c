@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_get_local_machine_id、QByteArray::QByteArray 的调用。
+// 功能：实现 localMachineId：处理相关业务逻辑；调用 QDBusConnection::localMachineId、dbus_get_local_machine_id、QByteArray::QByteArray、dbus_free，返回处理结果。
 // 名称：localMachineId
 // 地址：0x2207c
 // 组件：libQt5DBus.so.5.3.2

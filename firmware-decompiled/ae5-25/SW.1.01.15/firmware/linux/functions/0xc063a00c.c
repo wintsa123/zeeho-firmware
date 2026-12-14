@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc 的调用。
+// 功能：分配 reuseport 套接字组结构：按 (max_socks+4)*4 字节申请内存，初始化容量字段并把 BPF 程序指针置 0。
 // 名称：__reuseport_alloc
 // 地址：0xc063a00c
 // 组件：Linux

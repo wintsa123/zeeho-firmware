@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_is_zero、BN_is_one 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000b17d4、FUN_000b17bc、FUN_000b1394、BN_is_zero、BN_is_one，使用字符串 "EAP-pwd: received scalar is invalid"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00071014
 // 地址：0x71014
 // 组件：wpa_supplicant

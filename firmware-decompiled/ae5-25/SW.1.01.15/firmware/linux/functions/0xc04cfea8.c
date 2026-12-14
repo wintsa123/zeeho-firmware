@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_item_put 的调用。
+// 功能：从父 fragment 哈希链表摘除 config_item 并调用 config_item_put 释放引用。
 // 名称：unlink_obj
 // 地址：0xc04cfea8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：注销已注册的 HID 描述符。
 // 名称：BTIMPL_UnregHidDescriptor
 // 地址：0x3cd5c
 // 组件：libbluetoothmodule.so

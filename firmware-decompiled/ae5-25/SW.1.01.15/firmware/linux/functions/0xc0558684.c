@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的关闭路径（tty_port_shutdown），调用 mutex_lock、mutex_unlock。
+// 功能：关闭 tty_port：持 port->mutex，若已初始化且未挂断，清标志、拉低 DTR/RTS、调用 ops->shutdown 回调，唤醒 delta_msr_wait
 // 名称：tty_port_shutdown
 // 地址：0xc0558684
 // 组件：Linux

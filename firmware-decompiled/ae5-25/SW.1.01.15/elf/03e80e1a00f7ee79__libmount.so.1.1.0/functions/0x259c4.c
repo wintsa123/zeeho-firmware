@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_get_mtab_path、getpid 的调用。
+// 功能：实现 mnt_has_regular_mtab：检查条件或比较数据并返回判断结果；调用 mnt_get_mtab_path、getpid、fprintf、FUN_00024400、__lxstat64，使用字符串 "%d: %s: %8s:"，并访问全局量 LAB_000259ea，根据条件分支处理。
 // 名称：mnt_has_regular_mtab
 // 地址：0x259c4
 // 组件：libmount.so.1.1.0

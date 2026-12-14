@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：按地址启动自动回连的接口占位实现，仅打印日志并返回 0。
 // 名称：BTSrv_startAutoConnectionAddr
 // 地址：0x34810
 // 组件：libbt-ipc.so

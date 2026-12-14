@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 GetServiceRequestName：查询、读取或获取所需数据；调用 Aws::S3::Model::GetBucketOwnershipControlsRequest::GetServiceRequestName，使用字符串 "GetBucketOwnershipControls"，返回处理结果。
 // 名称：GetServiceRequestName
 // 地址：0x2b3e9c
 // 组件：libaws-cpp-sdk-s3.so

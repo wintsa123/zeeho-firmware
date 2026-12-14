@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、std::mutex::unlock 的调用。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 RecordWorkItem::stop、std::mutex::lock、std::mutex::unlock，返回处理结果。
 // 名称：stop
 // 地址：0x5cb34
 // 组件：libECSink.so

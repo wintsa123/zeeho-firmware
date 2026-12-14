@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、input_handle_event 的调用。
+// 功能：上报输入事件入口：关中断下调用 input_handle_event 分发事件并处理状态统计。
 // 名称：input_event
 // 地址：0xc05e5fe8
 // 组件：Linux

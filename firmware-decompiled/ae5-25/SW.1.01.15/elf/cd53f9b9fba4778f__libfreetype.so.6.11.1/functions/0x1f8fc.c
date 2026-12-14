@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Outline_Get_Orientation 的调用。
+// 功能：实现 FT_Outline_GetInsideBorder：查询、读取或获取所需数据；调用 FT_Outline_Get_Orientation，返回处理结果。
 // 名称：FT_Outline_GetInsideBorder
 // 地址：0x1f8fc
 // 组件：libfreetype.so.6.11.1

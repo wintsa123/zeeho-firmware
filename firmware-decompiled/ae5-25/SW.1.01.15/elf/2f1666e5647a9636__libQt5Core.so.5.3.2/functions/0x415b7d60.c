@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSystemSemaphore::acquire、QMetaObject::tr 的调用。
+// 功能：实现 lock：执行同步、等待或加解锁操作；调用 QSharedMemory::lock、QSystemSemaphore::acquire、FUN_414dabe4、FUN_414f8bc8、QMetaObject::tr，使用字符串 "QSharedMemory::lock"，根据条件分支处理，读写参数对象字段。
 // 名称：lock
 // 地址：0x415b7d60
 // 组件：libQt5Core.so.5.3.2

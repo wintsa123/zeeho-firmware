@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vtime_account_system 的调用。
+// 功能：客户机退出：结算 guest 期间的虚拟时间并把当前任务 flags 的 PF_VCPU(0x10) 位清除，更新 vtime 序号锁。
 // 名称：vtime_guest_exit
 // 地址：0xc0436220
 // 组件：Linux

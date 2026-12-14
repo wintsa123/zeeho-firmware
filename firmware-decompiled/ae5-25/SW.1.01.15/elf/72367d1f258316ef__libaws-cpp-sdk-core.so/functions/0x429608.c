@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：取节点的前驱：校验节点及其 prev->next 回链后返回 node->prev，用作向后遍历
 // 名称：FUN_00429608
 // 地址：0x429608
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getsockname、inet_ntop 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getsockname、inet_ntop、FUN_4202d7dc、FUN_4202d504、FUN_42016038，使用字符串 "tcp:family=ipv4,host=%s,port=%u"，并访问全局量 LAB_4203042e，根据条件分支处理。
 // 名称：FUN_420303b8
 // 地址：0x420303b8
 // 组件：libdbus-1.so.3.8.12

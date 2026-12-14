@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___、_M_get_pointer 的调用。
+// 功能：管理 std::function<void(aws_signable*)> 的函数指针目标：按操作码返回 typeinfo、拷贝函数指针、析构并处理 destroy 标志。
 // 名称：_M_manager
 // 地址：0x3f2928
 // 组件：libaws-cpp-sdk-core.so

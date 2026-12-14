@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_md5_alloc 的调用。
+// 功能：实现 av_hmac_alloc：初始化、分配或创建对象并建立所需关联；调用 av_mallocz、av_md5_alloc、av_free、av_sha512_alloc、av_sha_alloc，操作全局量 LAB_0001869e_1、LAB_00018698_1，按多分支选择处理路径，返回处理结果。
 // 名称：av_hmac_alloc
 // 地址：0x217e8
 // 组件：libavutil.so.54.15.100

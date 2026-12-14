@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004a3554、FUN_004fbab4。
+// 功能：计算连接当前剩余盲化延迟
 // 名称：s2n_connection_get_delay
 // 地址：0x4a3748
 // 组件：libaws-cpp-sdk-core.so

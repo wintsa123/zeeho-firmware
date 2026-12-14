@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：实现 CRYPTO_gcm128_decrypt_ctr32：处理相关业务逻辑；调用 CARRY4，操作全局量 LAB_0011d11c、LAB_0011d15c，根据条件分支处理，包含循环遍历。
 // 名称：CRYPTO_gcm128_decrypt_ctr32
 // 地址：0x11ce8c
 // 组件：libcrypto.so.1.1

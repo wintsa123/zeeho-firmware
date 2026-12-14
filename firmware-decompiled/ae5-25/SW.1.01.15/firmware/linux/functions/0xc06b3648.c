@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_mc_find_dev_rcu_constprop_0、__local_bh_enable_ip 的调用。
+// 功能：处理IPV6_MSFILTER组播源过滤选项：解析用户group_source_req，校验组与设备，按过滤模式调用ip6_mc_add_src/ip6_mc_del_src并维护套接字源列表。
 // 名称：ip6_mc_source
 // 地址：0xc06b3648
 // 组件：Linux

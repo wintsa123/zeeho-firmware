@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 spbt::ProfileConnectManager::isNoneProfileConnected。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT_0006ba88，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_000442a4
 // 地址：0x442a4
 // 组件：libbluetooth_service.so

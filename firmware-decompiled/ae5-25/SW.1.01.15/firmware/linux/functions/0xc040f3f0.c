@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、set_current_blocked 的调用。
+// 功能：恢复信号帧：从用户栈复制 sigmask 与 0x54 字节 sigcontext 到 pt_regs，修正 CPSR 执行状态并恢复 VFP 上下文
 // 名称：restore_sigframe
 // 地址：0xc040f3f0
 // 组件：Linux

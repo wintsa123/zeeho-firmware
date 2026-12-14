@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、regmap_readable 的调用。
+// 功能：按寄存器步长遍历整个寄存器空间，逐行输出 readable/writeable/volatile/precious 四个权限字母。
 // 名称：regmap_access_show
 // 地址：0xc058fcfc
 // 组件：Linux

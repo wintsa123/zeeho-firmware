@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString 的调用。
+// 功能：实现 GetSelectObjectContentEventTypeForName：查询、读取或获取所需数据；调用 Aws::S3::Model::SelectObjectContentEventMapper::GetSelectObjectContentEventTypeForName、std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString，操作全局量 DAT_0034e8c4、DAT_0034e8c8，根据条件分支处理，返回处理结果。
 // 名称：GetSelectObjectContentEventTypeForName
 // 地址：0x21e5a4
 // 组件：libaws-cpp-sdk-s3.so

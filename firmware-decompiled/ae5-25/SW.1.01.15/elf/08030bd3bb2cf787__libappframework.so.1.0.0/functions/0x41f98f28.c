@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：QSharedPointer<ModuleProperty>::internalSet：尝试将弱引用提升为强引用后替换内部指针与外部引用数据，引用归零时清空数据并释放旧外部数据。
 // 名称：internalSet
 // 地址：0x41f98f28
 // 组件：libappframework.so.1.0.0

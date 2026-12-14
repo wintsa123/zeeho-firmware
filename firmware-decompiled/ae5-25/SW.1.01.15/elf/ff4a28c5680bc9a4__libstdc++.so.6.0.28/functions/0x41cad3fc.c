@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 freeze 的调用。
+// 功能：实现 str：处理相关业务逻辑；调用 std::strstreambuf::str、freeze，返回处理结果。
 // 名称：str
 // 地址：0x41cad3fc
 // 组件：libstdc++.so.6.0.28

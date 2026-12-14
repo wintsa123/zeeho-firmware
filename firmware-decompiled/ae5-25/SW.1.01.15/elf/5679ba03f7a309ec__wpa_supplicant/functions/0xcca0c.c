@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000cac80、FUN_000257a0、FUN_000d3ec2、FUN_000252ba、memcmp，使用字符串 "Another BSS in this ESS has been seen; try it…"，并访问全局量 LAB_000cae44_1，根据条件分支处理。
 // 名称：FUN_000cca0c
 // 地址：0xcca0c
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_update_bits_base 的调用。
+// 功能：按 field id 进行字段位更新，越界返回 -EINVAL。
 // 名称：regmap_fields_update_bits_base
 // 地址：0xc058e0c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、__write_nocancel 的调用。
+// 功能：实现 monstartup：处理相关业务逻辑；调用 calloc、__write_nocancel、VectorUnsignedToFloat、VectorSignedToFloat、profil，使用字符串 "monstartup: out of memory "，并访问全局量 DAT_41e617c0，根据条件分支处理。
 // 名称：monstartup
 // 地址：0x41e09e50
 // 组件：libc-2.30.so

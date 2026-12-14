@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_GetIdentity、fusion_object_create 的调用。
+// 功能：实现 dfb_core_create_graphics_state：初始化、分配或创建对象并建立所需关联；调用 Core_GetIdentity、fusion_object_create，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_core_create_graphics_state
 // 地址：0x46714
 // 组件：libdirectfb-1.6.so.0.3.0

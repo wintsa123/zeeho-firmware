@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_warning、FUN_420573d0、FUN_420571f0、FUN_420572f0、FUN_42056784，使用字符串 "gamma table being rebuilt"，并访问全局量 LAB_42057596，根据条件分支处理。
 // 名称：FUN_420574a8
 // 地址：0x420574a8
 // 组件：libpng16.so.16.37.0

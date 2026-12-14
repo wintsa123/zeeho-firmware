@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_init_functor 的调用。
+// 功能：初始化 std::function<string_view(aws_string const*)> 的函数指针目标：将传入函数指针 move 到 _Any_data。
 // 名称：_M_init_functor
 // 地址：0x3f3e96
 // 组件：libaws-cpp-sdk-core.so

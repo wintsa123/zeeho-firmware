@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write_killable、find_vma 的调用。
+// 功能：mprotect/pkey_mprotect 系统调用实现：校验 addr/len/prot 与 pkey 合法性，遍历 VMA 逐个 mprotect_fixup 修改保护，累计并返回错误码。
 // 名称：do_mprotect_pkey
 // 地址：0xc0480a10
 // 组件：Linux

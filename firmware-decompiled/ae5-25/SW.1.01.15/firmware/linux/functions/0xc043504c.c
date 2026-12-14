@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、LZCOUNT 的调用。
+// 功能：打印任务调试信息：通过 printk 输出任务名、pid、状态与优先级，调用 show_stack 打印内核栈，并显示 workqueue worker 信息。
 // 名称：sched_show_task
 // 地址：0xc043504c
 // 组件：Linux

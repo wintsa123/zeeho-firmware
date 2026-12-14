@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、BlueToothModule::IsBtServiceEable 的调用。
+// 功能：断开蓝牙设备 profile：检查服务启用，把 6 字节设备地址写入栈缓冲；profile 类型 0 调用 btDisConnectProfileHfp，2 调用 btDisConnectProfileA2dp。
 // 名称：disconnectdevice
 // 地址：0x35068
 // 组件：libbluetoothmodule.so

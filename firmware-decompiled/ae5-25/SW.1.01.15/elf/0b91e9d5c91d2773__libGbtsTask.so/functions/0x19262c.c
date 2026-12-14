@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedTimerCancel、__android_log_print 的调用。
+// 功能：实现 CsrBtSdUtilReadRemoteNameStop：清理、释放相关资源或注销对象；调用 CsrSchedTimerCancel、ap_is_log_enable、get_log_level、__android_log_print、CsrBtGattDisconnectReq_struct，使用字符串 "BtSdUtilReadRemoteNameStop processState=%d"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtSdUtilReadRemoteNameStop
 // 地址：0x19262c
 // 组件：libGbtsTask.so

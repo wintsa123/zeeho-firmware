@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 _DAT_c08497a0 是否为空。
+// 功能：删除设备：通知总线、移除 sysfs/devtmpfs/class 链接、解绑驱动并处理电源管理，最后发送 remove uevent 并释放 kobject。
 // 名称：device_del
 // 地址：0xc05833a0
 // 组件：Linux

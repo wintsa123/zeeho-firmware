@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、FT_DivFix 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN_0004e8a0、FUN_0004e848、FUN_0004db40、memcpy，操作全局量 LAB_0004eae8、LAB_0004eaac，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0004e8cc
 // 地址：0x4e8cc
 // 组件：libfreetype.so.6.11.1

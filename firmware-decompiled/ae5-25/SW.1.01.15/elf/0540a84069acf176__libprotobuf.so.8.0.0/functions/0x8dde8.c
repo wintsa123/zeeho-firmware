@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TextFormat::PrintToString 的调用。
+// 功能：实现 DebugString[abi:cxx11]：输出日志或调试信息；调用 google::protobuf::Message::DebugString_abi_cxx11_、TextFormat::PrintToString，读写参数对象字段，返回处理结果。
 // 名称：DebugString[abi:cxx11]
 // 地址：0x8dde8
 // 组件：libprotobuf.so.8.0.0

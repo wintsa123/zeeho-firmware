@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Blueware_Active_Thread、get_fifo_instance 的调用。
+// 功能：清除 HID 键盘发送忙状态并触发排队的报文发送，同时处理消费键/字符映射。
 // 名称：hid_kbd_clr_busy
 // 地址：0x52778
 // 组件：libbt-ipc.so

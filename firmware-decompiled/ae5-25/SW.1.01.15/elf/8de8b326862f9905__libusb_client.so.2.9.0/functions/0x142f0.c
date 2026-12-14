@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 requestHiCarNcmSwitch 的调用。
+// 功能：实现 requestHiCarNcmSwitch：处理相关业务逻辑；调用 usb::UsbManager::requestHiCarNcmSwitch，返回处理结果。
 // 名称：requestHiCarNcmSwitch
 // 地址：0x142f0
 // 组件：libusb_client.so.2.9.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::free_helper、QArrayData::deallocate 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4186e0b6、QHashData::free_helper、FUN_4192007a、QArrayData::deallocate、QObjectPrivate::~QObjectPrivate，操作全局量 PTR_FUN_419200c0_1_41a2cc80，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_419200c0
 // 地址：0x419200c0
 // 组件：libQt5Widgets.so.5.3.2

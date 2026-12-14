@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vprintk_emit、irq_work_queue 的调用。
+// 功能：延迟打印：用 vprintk_emit 把格式化消息写入打印缓冲并记录延迟标志，通过 irq_work_queue 在安全上下文刷新。
 // 名称：printk_deferred
 // 地址：0xc04611c0
 // 组件：Linux

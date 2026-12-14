@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wrpdu_struct、num_octets_for_struct 的调用。
+// 功能：实现 hcicmd_array_serialise_no_header：处理相关业务逻辑；调用 __stack_chk_fail、wrpdu_struct、num_octets_for_struct、memset，操作全局量 LAB_002545fe、LAB_002545a6，根据条件分支处理，包含循环遍历。
 // 名称：hcicmd_array_serialise_no_header
 // 地址：0x25457c
 // 组件：libGbtsTask.so

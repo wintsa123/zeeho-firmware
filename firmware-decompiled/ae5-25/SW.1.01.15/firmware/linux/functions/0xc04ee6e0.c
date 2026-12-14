@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_gross_lock、yaffs_get_symlink_alias 的调用。
+// 功能：读取符号链接目标：持全局锁用 yaffs_get_symlink_alias 取得别名副本，解锁后 readlink_copy 拷贝到用户缓冲并 kfree 副本，失败返回 -ENOMEM。
 // 名称：yaffs_readlink
 // 地址：0xc04ee6e0
 // 组件：Linux

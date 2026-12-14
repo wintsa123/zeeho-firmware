@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mgmt_xmitframe_enqueue、_rtw_up_sema 的调用。
+// 功能：实现 rtl8821cs_hal_mgmt_xmit_enqueue：设置、写入或发送数据；调用 rtw_mgmt_xmitframe_enqueue、_rtw_up_sema、rtw_free_xmitbuf、rtw_free_xmitframe，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtl8821cs_hal_mgmt_xmit_enqueue
 // 地址：0xb5aa2
 // 组件：8821cs.ko

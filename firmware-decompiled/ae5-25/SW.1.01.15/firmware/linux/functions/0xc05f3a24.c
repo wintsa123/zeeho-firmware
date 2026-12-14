@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、irq_work_queue 的调用。
+// 功能：调度器利用率更新回调：比较上次采样时间与负载，判断是否需要触发 irq_work 让 dbs 重新采样。
 // 名称：dbs_update_util_handler
 // 地址：0xc05f3a24
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 screenshotr_client_free：清理、释放相关资源或注销对象；调用 FUN_00018b1c、FUN_00018940、free，根据条件分支处理。
 // 名称：screenshotr_client_free
 // 地址：0x1d804
 // 组件：libimobiledevice-1.0.so.6.0.0

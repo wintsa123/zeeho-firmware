@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MaybeNewExtension 的调用。
+// 功能：实现 SetInt32：设置、写入或发送数据；调用 google::protobuf::internal::ExtensionSet::SetInt32、MaybeNewExtension，根据条件分支处理，返回处理结果。
 // 名称：SetInt32
 // 地址：0x1ec50
 // 组件：libprotobuf-lite.so.8.0.0

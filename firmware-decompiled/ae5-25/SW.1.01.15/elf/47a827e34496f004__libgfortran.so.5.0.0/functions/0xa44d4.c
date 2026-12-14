@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 signal 的调用。
+// 功能：实现 _gfortran_signal_sub：执行同步、等待或加解锁操作；调用 signal，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_signal_sub
 // 地址：0xa44d4
 // 组件：libgfortran.so.5.0.0

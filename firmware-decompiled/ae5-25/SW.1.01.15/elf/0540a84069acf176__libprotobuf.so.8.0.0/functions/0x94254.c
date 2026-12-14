@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 BackUp：处理相关业务逻辑；调用 google::protobuf::io::GzipInputStream::BackUp，读写参数对象字段，返回处理结果。
 // 名称：BackUp
 // 地址：0x94254
 // 组件：libprotobuf.so.8.0.0

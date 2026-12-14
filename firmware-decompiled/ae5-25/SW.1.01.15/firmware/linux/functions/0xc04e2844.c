@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ilookup5、down_write 的调用。
+// 功能：处理 INVAL_ENTRY 通知：按父 inode 与名字查找目录，定位并失效对应 dentry，必要时 shrink dcache；若目录变空则清 nlink，未找到返回 -ENOENT，非目录返回 -ENOTDIR。
 // 名称：fuse_reverse_inval_entry
 // 地址：0xc04e2844
 // 组件：Linux

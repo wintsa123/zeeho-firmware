@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：向“线程ID→std::thread 对象”哈希表就地构造并插入条目，接收 const thread::id& 与 thread 对象，返回节点迭代器及是否新增的布尔结果。
 // 名称：emplace<std::thread::id_const&,std::thread>
 // 地址：0x3c0d5a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、curl_global_cleanup 的调用。
+// 功能：若全局标志已置位则调用 curl_global_cleanup 并清除初始化标志
 // 名称：CleanupGlobalState
 // 地址：0x3299f4
 // 组件：libaws-cpp-sdk-core.so

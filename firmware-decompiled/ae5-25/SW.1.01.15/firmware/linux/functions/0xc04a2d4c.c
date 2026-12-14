@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 should_remove_suid、cap_inode_need_killpriv 的调用。
+// 功能：dentry_needs_remove_privs 的内部判定：对 inode 调用 should_remove_suid 得到需要清除的 suid/sgid 位，再调用 cap_inode_need_killpriv 检查文件 capability，返回 ATTR_KILL_* 标志。
 // 名称：dentry_needs_remove_privs.part.0
 // 地址：0xc04a2d4c
 // 组件：Linux

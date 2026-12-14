@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_get_x_offset_microns、VectorSignedToFloat 的调用。
+// 功能：实现 png_get_x_offset_inches：查询、读取或获取所需数据；调用 png_get_x_offset_microns、VectorSignedToFloat，返回处理结果。
 // 名称：png_get_x_offset_inches
 // 地址：0x420582b8
 // 组件：libpng16.so.16.37.0

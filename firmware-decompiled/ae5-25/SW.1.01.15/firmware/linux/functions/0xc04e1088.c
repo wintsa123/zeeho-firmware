@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 misc_deregister、kmem_cache_destroy 的调用。
+// 功能：FUSE 设备子系统退出清理：注销 misc 设备并销毁 fuse_req 缓存。
 // 名称：fuse_dev_cleanup
 // 地址：0xc04e1088
 // 组件：Linux

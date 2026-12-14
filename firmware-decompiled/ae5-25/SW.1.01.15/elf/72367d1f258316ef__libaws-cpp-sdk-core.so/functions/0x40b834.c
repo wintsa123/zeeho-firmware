@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str 的调用。
+// 功能：异步获取实例 MAC 地址元数据。
 // 名称：aws_imds_client_get_mac_address
 // 地址：0x40b834
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_dict_get_item、plist_get_node_type 的调用。
+// 功能：实现 thunk_FUN_0002329c：处理相关业务逻辑；调用 plist_dict_get_item、plist_get_node_type、plist_get_data_val、malloc、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：thunk_FUN_0002329c
 // 地址：0x232a4
 // 组件：libimobiledevice-1.0.so.6.0.1

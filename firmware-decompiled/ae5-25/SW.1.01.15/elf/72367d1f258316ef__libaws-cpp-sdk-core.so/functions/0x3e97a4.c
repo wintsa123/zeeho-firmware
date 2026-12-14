@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str、aws_json_value_get_from_object 的调用。
+// 功能：按键（const char*）从 JsonView 子对象读取 bool 值；键不存在或类型不符时返回 false，否则经 AsBool 转换。
 // 名称：GetBool
 // 地址：0x3e97a4
 // 组件：libaws-cpp-sdk-core.so

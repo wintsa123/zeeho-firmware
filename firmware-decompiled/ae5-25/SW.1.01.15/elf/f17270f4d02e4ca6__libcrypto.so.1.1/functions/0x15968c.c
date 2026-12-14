@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、X509_CRL_get_version 的调用。
+// 功能：实现 X509_CRL_print_ex：输出日志或调试信息；调用 BIO_printf、List、X509_CRL_get_version、ld、unknown，使用字符串 "Certificate Revocation List (CRL): "，根据条件分支处理，包含循环遍历。
 // 名称：X509_CRL_print_ex
 // 地址：0x15968c
 // 组件：libcrypto.so.1.1

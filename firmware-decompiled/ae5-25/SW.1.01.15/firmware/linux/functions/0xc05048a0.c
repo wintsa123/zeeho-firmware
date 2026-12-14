@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：devcgroup_css_alloc 回调：用 kmem_cache_alloc 分配 cgroup 子系统状态结构，初始化异常链表头（+0x68/+0x6c）为自环并把 behavior 置 0，失败返回错误指针。
 // 名称：devcgroup_css_alloc
 // 地址：0xc05048a0
 // 组件：Linux

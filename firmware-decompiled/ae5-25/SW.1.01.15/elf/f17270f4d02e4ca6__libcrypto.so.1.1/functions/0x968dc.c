@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_is_odd、BN_CTX_start 的调用。
+// 功能：实现 BN_X931_derive_prime_ex：处理相关业务逻辑；调用 BN_is_odd、BN_CTX_start、BN_CTX_get、FUN_00096870、BN_mul，操作全局量 LAB_0009693c，根据条件分支处理，包含循环遍历。
 // 名称：BN_X931_derive_prime_ex
 // 地址：0x968dc
 // 组件：libcrypto.so.1.1

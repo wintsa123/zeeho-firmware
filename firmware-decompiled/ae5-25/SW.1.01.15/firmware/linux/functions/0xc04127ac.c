@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_from_contiguous_constprop_0 的调用。
+// 功能：CMA 分配器回调：用分配参数结构中的设备/长度/标志调用 __alloc_from_contiguous
 // 名称：cma_allocator_alloc
 // 地址：0xc04127ac
 // 组件：Linux

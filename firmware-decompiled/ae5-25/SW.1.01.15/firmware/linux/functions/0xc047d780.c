@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 can_do_mlock_part_0、lru_add_drain_all 的调用。
+// 功能：mlock/mlock2 核心：校验起始地址对齐与范围、can_do_mlock 与 RLIMIT_MEMLOCK 额度，取 mmap_sem 后 apply_vma_lock_flags 设置锁定，再 __mm_populate 预取页面，失败回滚。
 // 名称：do_mlock
 // 地址：0xc047d780
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _extract_crng_constprop_0、_crng_backtrack_protect_constprop_0 的调用。
+// 功能：CRNG 重新播种：从随机池提取熵，初始化/更新 ChaCha20 密钥并做回溯保护，置就绪状态并唤醒等待者。
 // 名称：crng_reseed.constprop.0
 // 地址：0xc0568a1c
 // 组件：Linux

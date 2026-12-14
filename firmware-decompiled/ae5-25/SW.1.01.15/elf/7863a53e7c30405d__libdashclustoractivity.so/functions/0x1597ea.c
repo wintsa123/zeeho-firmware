@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiStaInfo 的调用。
+// 功能：QList<WifiStaInfo> 释放元素辅助：逆序析构 WifiStaInfo 并 operator_delete(…,0x20)。
 // 名称：FUN_001597ea
 // 地址：0x1597ea
 // 组件：libdashclustoractivity.so

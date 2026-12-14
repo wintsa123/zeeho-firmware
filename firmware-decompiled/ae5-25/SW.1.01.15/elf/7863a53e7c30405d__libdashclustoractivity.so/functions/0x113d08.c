@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、__aeabi_ldivmod 的调用。
+// 功能：把毫秒时长格式化为两位数字的时:分:秒文本并累加到输出 QString：每轮按 3600/60/1 秒除数取两位数字并追加分隔冒号。
 // 名称：transFormMusicTime
 // 地址：0x113d08
 // 组件：libdashclustoractivity.so

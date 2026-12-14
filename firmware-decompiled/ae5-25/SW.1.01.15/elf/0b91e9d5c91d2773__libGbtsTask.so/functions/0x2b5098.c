@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1[1] + 0xc 处的函数指针间接调用。
+// 功能：实现 CsrMblkCopyToMemory：复制、移动或整理数据；调用 __stack_chk_fail，操作全局量 LAB_002b5104，根据条件分支处理，包含循环遍历。
 // 名称：CsrMblkCopyToMemory
 // 地址：0x2b5098
 // 组件：libGbtsTask.so

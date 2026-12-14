@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_ratelimit、printk 的调用。
+// 功能：检查 TCP 内存分配失败是否因系统 OOM 或 socket 内存限制导致，并打印告警。
 // 名称：tcp_check_oom
 // 地址：0xc065efc0
 // 组件：Linux

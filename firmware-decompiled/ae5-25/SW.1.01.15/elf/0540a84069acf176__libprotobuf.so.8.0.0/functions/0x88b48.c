@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 GetRepeatedField<float>：查询、读取或获取所需数据；调用 google::protobuf::Reflection::GetRepeatedField<float>，读写参数对象字段。
 // 名称：GetRepeatedField<float>
 // 地址：0x88b48
 // 组件：libprotobuf.so.8.0.0

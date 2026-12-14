@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::thread::_M_start_thread 的调用。
+// 功能：启动回调事件分发线程并记录运行标志。
 // 名称：start
 // 地址：0x53de8
 // 组件：libECSDKFramework.so

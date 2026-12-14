@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_POINT_set_to_infinity、BN_CTX_secure_new 的调用。
+// 功能：实现 EC_POINTs_mul：处理相关业务逻辑；调用 EC_POINT_set_to_infinity、BN_CTX_secure_new、ERR_put_error、FUN_000cac68、BN_CTX_free，使用字符串 "crypto/ec/ec_lib.c"，并访问全局量 LAB_000ca4e8，根据条件分支处理。
 // 名称：EC_POINTs_mul
 // 地址：0xca424
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、vmalloc 的调用。
+// 功能：LZO-RLE 初始化：分配 0x4000 字节工作区（kmem_cache 失败则 vmalloc）保存于上下文 +0x40，无法分配返回 -ENOMEM。
 // 名称：lzorle_init
 // 地址：0xc0510c10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、ovl_cache_entry_new 的调用。
+// 功能：overlayfs readdir 合并回调：按名称在红黑树中查找同一目录项，重复时根据层优先级合并类型/可见性信息，新条目则分配缓存项并插入链表与红黑树，处理内存失败返回 ENOMEM。
 // 名称：ovl_fill_merge
 // 地址：0xc04ebaa4
 // 组件：Linux

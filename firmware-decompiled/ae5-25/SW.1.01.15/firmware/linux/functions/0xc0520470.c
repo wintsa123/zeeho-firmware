@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_start_plug、__blkdev_issue_discard 的调用。
+// 功能：块设备 discard 上层封装：blk_start_plug 后调用 __blkdev_issue_discard 生成 bio 链，submit_bio_wait 等待完成并 bio_put，最后 blk_finish_plug 合并请求。
 // 名称：blkdev_issue_discard
 // 地址：0xc0520470
 // 组件：Linux

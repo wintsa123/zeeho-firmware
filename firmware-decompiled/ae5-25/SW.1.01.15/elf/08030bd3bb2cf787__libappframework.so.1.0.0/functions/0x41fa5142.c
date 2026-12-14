@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::deref 的调用。
+// 功能：QSharedPointer<QList<QSharedPointer<Notify>>> 自定义删除器：递减 QList 数据引用计数，归零时释放元素与数据块，随后释放 QList 包装对象。
 // 名称：deleter
 // 地址：0x41fa5142
 // 组件：libappframework.so.1.0.0

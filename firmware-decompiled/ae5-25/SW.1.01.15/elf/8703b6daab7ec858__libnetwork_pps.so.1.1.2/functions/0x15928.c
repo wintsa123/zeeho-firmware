@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::add 的调用。
+// 功能：实现 registWifiApEventListener：处理相关业务逻辑；调用 network_pps::NetEventSubscriberImpl::registWifiApEventListener、FUN_000157c4、android::SortedVectorImpl::add、FUN_00014750，使用字符串 "NetEventSubscriber"，读写参数对象字段，返回处理结果。
 // 名称：registWifiApEventListener
 // 地址：0x15928
 // 组件：libnetwork_pps.so.1.1.2

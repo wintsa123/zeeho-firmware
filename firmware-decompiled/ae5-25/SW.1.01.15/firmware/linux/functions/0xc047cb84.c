@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmem_mapping、pagecache_get_page 的调用。
+// 功能：mincore 文件页查询：在 address_space 的 page cache 中用 find_get_page 查 index 页，存在且 PageUptodate 时返回 1，否则 0，并释放页引用。
 // 名称：mincore_page
 // 地址：0xc047cb84
 // 组件：Linux

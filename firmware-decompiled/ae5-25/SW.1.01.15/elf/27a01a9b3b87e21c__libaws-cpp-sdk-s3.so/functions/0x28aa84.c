@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map、GeneratePresignedUrl 的调用。
+// 功能：实现 GeneratePresignedUrl：处理相关业务逻辑；调用 Aws::S3::S3Client::GeneratePresignedUrl、map，返回处理结果。
 // 名称：GeneratePresignedUrl
 // 地址：0x28aa84
 // 组件：libaws-cpp-sdk-s3.so

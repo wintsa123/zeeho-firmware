@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、Aws::Utils::Logging::GetLogSystem 的调用。
+// 功能：解析 ISO8601 扩展格式日期时间（YYYY-MM-DDTHH:MM:SS，可带小数秒与 Z/±hh:mm 时区）：逐位累加年月日时分秒并校验 '-'、'T'、':' 分隔符，失败时置错误标志。
 // 名称：FUN_0033f984
 // 地址：0x33f984
 // 组件：libaws-cpp-sdk-core.so

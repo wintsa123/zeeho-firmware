@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 this + 0xeb4 处的函数指针间接调用。
+// 功能：若 TransferManager 已注册错误回调（this+0xeb0 的调用器非空），则以 this+0xea8 为回调对象，传入 TransferManager 指针、TransferHandle 共享指针与 AWSError 调用它。
 // 名称：TriggerErrorCallback
 // 地址：0x34592
 // 组件：libvehiclesignalmodule.so

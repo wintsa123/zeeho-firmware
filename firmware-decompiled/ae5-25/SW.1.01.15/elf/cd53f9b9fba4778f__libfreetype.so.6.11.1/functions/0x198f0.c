@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 FT_Set_Debug_Hook：输出日志或调试信息；根据条件分支处理，读写参数对象字段。
 // 名称：FT_Set_Debug_Hook
 // 地址：0x198f0
 // 组件：libfreetype.so.6.11.1

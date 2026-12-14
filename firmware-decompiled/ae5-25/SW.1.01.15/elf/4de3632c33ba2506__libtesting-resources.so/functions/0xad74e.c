@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 push_back 的调用。
+// 功能：将测试事件监听器追加到事件转发器的监听器列表中。
 // 名称：Append
 // 地址：0xad74e
 // 组件：libtesting-resources.so

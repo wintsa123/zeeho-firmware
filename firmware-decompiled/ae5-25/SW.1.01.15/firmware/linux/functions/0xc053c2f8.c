@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_fmt 的调用。
+// 功能：把 percpu_ref 置为死亡状态并触发确认回调：修改状态位并切换计数模式，重复调用时 warn_slowpath_fmt 打印 'called more than once'。
 // 名称：percpu_ref_kill_and_confirm
 // 地址：0xc053c2f8
 // 组件：Linux

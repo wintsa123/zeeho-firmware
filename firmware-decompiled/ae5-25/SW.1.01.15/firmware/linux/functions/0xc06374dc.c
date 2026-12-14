@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_ensure_writable 的调用。
+// 功能：BPF 辅助函数 bpf_skb_pull_data：len 为 0 时按 skb 线性区长度处理，调用 skb_ensure_writable 保证指定字节可写/连续，更新 skb->data 指针并返回结果。
 // 名称：bpf_skb_pull_data
 // 地址：0xc06374dc
 // 组件：Linux

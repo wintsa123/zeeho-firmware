@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_console_locked、warn_slowpath_null 的调用。
+// 功能：反显屏幕区域：在指定行/列范围内翻转字符属性位，调用 do_update_region 刷新并通知 console notifier。
 // 名称：invert_screen
 // 地址：0xc0561440
 // 组件：Linux

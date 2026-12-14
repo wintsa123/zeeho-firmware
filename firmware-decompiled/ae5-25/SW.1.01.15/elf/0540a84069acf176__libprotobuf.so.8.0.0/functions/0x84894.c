@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExtensionSet::SetInt32 的调用。
+// 功能：实现 SetInt32：设置、写入或发送数据；调用 google::protobuf::internal::GeneratedMessageReflection::SetInt32、FUN_00083f14、FUN_00084040、ExtensionSet::SetInt32，使用字符串 "SetInt32"，根据条件分支处理，读写参数对象字段。
 // 名称：SetInt32
 // 地址：0x84894
 // 组件：libprotobuf.so.8.0.0

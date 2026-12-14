@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d2b720、FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d2b720、FUN_ram_02e6869e、FUN_ram_02ddc66c、FUN_ram_02d2b83c、FUN_ram_02d2b84c，使用字符串 "TVD channel error "，根据条件分支处理。
 // 名称：FUN_ram_02d2a6e2
 // 地址：0x2d2a6e2
 // 组件：eCos

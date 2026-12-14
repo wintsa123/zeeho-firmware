@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：输入子系统默认 getkeycode 实现：按 keycode 类型定位设备 keycode 表，读取并回填 input_keymap_entry，表为空时返回 -EINVAL。
 // 名称：input_default_getkeycode
 // 地址：0xc05e4a8c
 // 组件：Linux

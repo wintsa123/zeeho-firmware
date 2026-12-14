@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsNumber、__assert_fail 的调用。
+// 功能：DocumentView::AsDouble() const：断言当前节点 cJSON_IsNumber，返回节点的 valuedouble 字段。
 // 名称：AsDouble
 // 地址：0x347244
 // 组件：libaws-cpp-sdk-core.so

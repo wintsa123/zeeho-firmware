@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ToLocalTimeString_abi_cxx11_、__assert_fail 的调用。
+// 功能：DateTime::ToLocalTimeString(DateFormat)：按 DateFormat 枚举（0/1/2）分派到对应的本地时间格式化实现，非法枚举触发断言。
 // 名称：ToLocalTimeString[abi:cxx11]
 // 地址：0x340740
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：实现 rtnl_tc_calc_bufsize：处理相关业务逻辑；调用 VectorSignedToFloat，返回处理结果。
 // 名称：rtnl_tc_calc_bufsize
 // 地址：0x4bb98
 // 组件：libnl-route-3.so.200.26.0

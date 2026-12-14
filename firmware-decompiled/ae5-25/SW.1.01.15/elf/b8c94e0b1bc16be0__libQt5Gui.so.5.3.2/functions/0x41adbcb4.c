@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate 的调用。
+// 功能：实现 defaultStandardButtonText：处理相关业务逻辑；调用 QPlatformTheme::defaultStandardButtonText、QCoreApplication::translate，使用字符串 "Retry"，并访问全局量 LAB_41adbce6，根据条件分支处理。
 // 名称：defaultStandardButtonText
 // 地址：0x41adbcb4
 // 组件：libQt5Gui.so.5.3.2

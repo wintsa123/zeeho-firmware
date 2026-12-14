@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：按可读长度（写游标减读游标）分配新 aws_byte_buf，复制 stuffer 当前未读内容
 // 名称：FUN_00484318
 // 地址：0x484318
 // 组件：libaws-cpp-sdk-core.so

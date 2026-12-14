@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_edcca_thre_calc、phydm_edcca_thre_calc_jgr3 的调用。
+// 功能：实现 phydm_set_edcca_threshold_api：设置、写入或发送数据；调用 phydm_edcca_thre_calc、phydm_edcca_thre_calc_jgr3、printk，使用字符串 "%s%sRTW: [PHYDM] API :IGI = 0x%x, th_l2h = %d…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_set_edcca_threshold_api
 // 地址：0xdb3c6
 // 组件：8821cs.ko

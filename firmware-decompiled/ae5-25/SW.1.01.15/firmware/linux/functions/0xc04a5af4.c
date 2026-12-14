@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_mountpoint、namespace_unlock 的调用。
+// 功能：unlock_mount：结束挂载查找：调用 put_mountpoint 释放挂载点，namespace_unlock 释放 namespace 锁，并 up_write 释放目录 i_rwsem 写锁。
 // 名称：unlock_mount
 // 地址：0xc04a5af4
 // 组件：Linux

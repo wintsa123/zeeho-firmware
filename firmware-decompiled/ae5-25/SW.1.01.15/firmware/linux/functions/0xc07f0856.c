@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlcpy、printk 的调用。
+// 功能：处理 vendor_class_identifier 启动参数：把参数用 strlcpy 复制到全局 DHCP 厂商类别缓冲区（253 字节），超长时打印提示并返回 1。
 // 名称：vendor_class_identifier_setup
 // 地址：0xc07f0856
 // 组件：Linux

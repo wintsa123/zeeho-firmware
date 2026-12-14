@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusAbstractInterface 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QDBusAbstractInterface::~QDBusAbstractInterface，操作全局量 PTR_LAB_00016250_1_00028ea8，返回处理结果。
 // 名称：FUN_00014fdc
 // 地址：0x14fdc
 // 组件：libibusplatforminputcontextplugin.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：从接收队列移除并销毁指定数据报：MSG_PEEK 标记时先把 skb 从队列摘链表并递减 qlen，然后 kfree_skb 并递减内存记账、唤醒等待者。
 // 名称：skb_kill_datagram
 // 地址：0xc0620474
 // 组件：Linux

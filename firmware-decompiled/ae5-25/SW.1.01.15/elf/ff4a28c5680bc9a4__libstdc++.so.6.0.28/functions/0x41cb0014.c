@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 __gslice_to_index：处理相关业务逻辑；调用 std::__gslice_to_index、operator_new、memcpy、operator_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__gslice_to_index
 // 地址：0x41cb0014
 // 组件：libstdc++.so.6.0.28

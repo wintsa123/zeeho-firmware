@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、NAN 的调用。
+// 功能：实现 expm1f32：处理相关业务逻辑；调用 ABS、NAN、coprocessor_movefromRt、VectorSignedToFloat，操作全局量 LAB_41f36bee、LAB_41f36bb0，根据条件分支处理，返回处理结果。
 // 名称：expm1f32
 // 地址：0x41f36b7c
 // 组件：libm-2.30.so

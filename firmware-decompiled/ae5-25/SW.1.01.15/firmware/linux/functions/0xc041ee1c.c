@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unshare_fd 的调用。
+// 功能：解除当前进程与共享 files_struct 的关联：unshare_fd 成功后替换 current->files 并返回旧表，否则置空。
 // 名称：unshare_files
 // 地址：0xc041ee1c
 // 组件：Linux

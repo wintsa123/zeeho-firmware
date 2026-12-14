@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::resize 的调用。
+// 功能：实现 Next：处理相关业务逻辑；调用 google::protobuf::io::StringOutputStream::Next、std::__cxx11::string::resize，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Next
 // 地址：0x5ca04
 // 组件：libprotobuf.so.8.0.0

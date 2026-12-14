@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a25cc、FUN_0039c2c0。
+// 功能：调用器：取捕获上下文（3a25cc/3a2e70+3a2e88）并调用 39c2c0，生成空 JSON 结果。
 // 名称：FUN_003a0d8c
 // 地址：0x3a0d8c
 // 组件：libaws-cpp-sdk-core.so

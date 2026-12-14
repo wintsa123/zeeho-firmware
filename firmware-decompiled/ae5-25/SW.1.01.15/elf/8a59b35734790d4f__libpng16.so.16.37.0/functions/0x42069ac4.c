@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_save_uint_16、png_warning 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_save_uint_16、FUN_42068a74、png_warning，使用字符串 "Invalid time specified for tIME chunk"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_42069ac4
 // 地址：0x42069ac4
 // 组件：libpng16.so.16.37.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、task_clear_jobctl_pending 的调用。
+// 功能：任务参与组停止：清除 STOP 请求并递减 signal->group_stop_count，归零时设置 GROUP_STOP 状态并返回是否成为组停止通知者。
 // 名称：task_participate_group_stop
 // 地址：0xc04252bc
 // 组件：Linux

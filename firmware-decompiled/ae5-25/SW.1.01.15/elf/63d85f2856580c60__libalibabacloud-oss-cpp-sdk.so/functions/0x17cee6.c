@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 AlibabaCloud::OSS::OssClient::OssClient。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0017e89c、std::forward<std::__cxx11::string_const&>、std::shared_ptr<AlibabaCloud::OSS::CredentialsProvider>const&>、std::forward<AlibabaCloud::OSS::ClientConfiguration_const&>、FUN_0017e8f8，返回处理结果。
 // 名称：FUN_0017cee6
 // 地址：0x17cee6
 // 组件：libalibabacloud-oss-cpp-sdk.so

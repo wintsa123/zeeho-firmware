@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 btSrvTest_micLoopback：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrvTest_micLoopback、__android_log_print，使用字符串 "BlueToothImpl"，返回处理结果。
 // 名称：btSrvTest_micLoopback
 // 地址：0x3881c
 // 组件：libbluetooth_service.so

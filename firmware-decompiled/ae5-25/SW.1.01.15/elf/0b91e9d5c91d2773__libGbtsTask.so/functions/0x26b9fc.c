@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_copy_from_bd_addr、sm_privacy_set_random_address 的调用。
+// 功能：实现 sm_handle_set_random_address_req：解析输入并执行相应处理流程；调用 tbdaddr_copy_from_bd_addr、sm_privacy_set_random_address、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：sm_handle_set_random_address_req
 // 地址：0x26b9fc
 // 组件：libGbtsTask.so

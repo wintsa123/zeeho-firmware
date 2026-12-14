@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TransferHandle::TransferHandle、TransferHandle::SetContentType 的调用。
+// 功能：TransferManager::CreateUploadFileHandle：创建上传用 TransferHandle，设置内容类型/元数据/上下文，并通过 seekg 测量流长度写入句柄，失败时构造 NoSuchUpload 错误并回调。
 // 名称：CreateUploadFileHandle
 // 地址：0x39408
 // 组件：libvehiclesignalmodule.so

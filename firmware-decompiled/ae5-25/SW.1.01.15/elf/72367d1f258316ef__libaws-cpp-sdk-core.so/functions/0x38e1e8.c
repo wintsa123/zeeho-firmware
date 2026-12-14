@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 AES-CBC 分组大小 16 字节。
 // 名称：GetBlockSizeBytes
 // 地址：0x38e1e8
 // 组件：libaws-cpp-sdk-core.so

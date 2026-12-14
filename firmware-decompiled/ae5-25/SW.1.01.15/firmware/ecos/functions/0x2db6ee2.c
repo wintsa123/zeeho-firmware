@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar2 偏移 0xac 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02db240e、FUN_ram_02d1adfc、FUN_ram_02db21dc、FUN_ram_02e6869e、FUN_ram_02e17102，使用字符串 "[PE_FILE_SetSubTOSD_FontColor], SubNum = %d "，并访问全局量 LAB_ram_02db6f5e，根据条件分支处理。
 // 名称：FUN_ram_02db6ee2
 // 地址：0x2db6ee2
 // 组件：eCos

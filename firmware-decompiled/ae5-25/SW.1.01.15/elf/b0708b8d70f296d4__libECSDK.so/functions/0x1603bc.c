@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DNSTypeName、debugf_ 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 DNSTypeName、debugf_、s、SameDomainLabel、IncrementLabelSuffix，使用字符串 "mDNS_HostNameCallback: %##s (%s) %s (%ld)"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001603bc
 // 地址：0x1603bc
 // 组件：libECSDK.so

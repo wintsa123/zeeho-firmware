@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stroker_Rewind 的调用。
+// 功能：实现 FT_Stroker_Set：设置、写入或发送数据；调用 FT_Stroker_Rewind，根据条件分支处理，读写参数对象字段。
 // 名称：FT_Stroker_Set
 // 地址：0x1f988
 // 组件：libfreetype.so.6.11.1

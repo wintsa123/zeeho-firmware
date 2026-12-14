@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：调用公私钥加密回调加密数据
 // 名称：FUN_0047b414
 // 地址：0x47b414
 // 组件：libaws-cpp-sdk-core.so

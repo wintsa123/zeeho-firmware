@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 stpcpy、strcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 memset、stpcpy、strcpy、bw_debug、__xstat，使用字符串 "BT config file: %s"，并访问全局量 LAB_000243a8，根据条件分支处理。
 // 名称：FUN_00024280
 // 地址：0x24280
 // 组件：librtkvnd.so

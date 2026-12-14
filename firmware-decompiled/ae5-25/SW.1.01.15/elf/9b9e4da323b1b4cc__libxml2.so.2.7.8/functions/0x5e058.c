@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathCastNodeSetToBoolean、NAN 的调用。
+// 功能：实现 xmlXPathCastToBoolean：处理相关业务逻辑；调用 xmlXPathCastNodeSetToBoolean、NAN、xmlXPathCastStringToBoolean、__xmlGenericError、__xmlGenericErrorContext，使用字符串 "Unimplemented block at %s:%d "，按多分支选择处理路径，读写参数对象字段。
 // 名称：xmlXPathCastToBoolean
 // 地址：0x5e058
 // 组件：libxml2.so.2.7.8

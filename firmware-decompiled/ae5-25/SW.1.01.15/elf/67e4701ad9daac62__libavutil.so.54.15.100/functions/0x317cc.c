@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_sha_update 的调用。
+// 功能：实现 av_sha_final：处理相关业务逻辑；调用 av_sha_update，操作全局量 DAT_00043b90，根据条件分支处理，包含循环遍历。
 // 名称：av_sha_final
 // 地址：0x317cc
 // 组件：libavutil.so.54.15.100

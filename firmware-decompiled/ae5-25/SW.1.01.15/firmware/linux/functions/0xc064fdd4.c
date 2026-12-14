@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：IPv4 dst metrics 写时复制的占位回调：直接触发 warn_slowpath_null('net/ipv4/route.c',0x99) 告警并返回 NULL。
 // 名称：ipv4_cow_metrics
 // 地址：0xc064fdd4
 // 组件：Linux

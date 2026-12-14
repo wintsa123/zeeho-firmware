@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、BUF_strdup 的调用。
+// 功能：实现 a2i_IPADDRESS_NC：处理相关业务逻辑；调用 strchr、BUF_strdup、a2i_ipadd、CRYPTO_free、ASN1_OCTET_STRING_new，根据条件分支处理，返回处理结果。
 // 名称：a2i_IPADDRESS_NC
 // 地址：0x1eafe0
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：socket 文件 mmap 回调：转发到 sock->ops->mmap，把 file 与对应 socket 交给协议实现。
 // 名称：sock_mmap
 // 地址：0xc0616340
 // 组件：Linux

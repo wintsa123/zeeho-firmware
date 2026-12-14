@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hash_table_lookup、hash_table_insert 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 hash_table_lookup、malloc、hash_table_insert、ptr_array_add、node_iterator_create，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000128f0
 // 地址：0x128f0
 // 组件：libplist.so

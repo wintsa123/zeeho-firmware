@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::type、QVariant::toUrl 的调用。
+// 功能：实现 urls：处理相关业务逻辑；调用 QMimeData::urls、FUN_414dabe4、FUN_414f8bc8、FUN_415a8e30、FUN_414d7bdc，使用字符串 "text/uri-list"，根据条件分支处理，包含循环遍历。
 // 名称：urls
 // 地址：0x415a9592
 // 组件：libQt5Core.so.5.3.2

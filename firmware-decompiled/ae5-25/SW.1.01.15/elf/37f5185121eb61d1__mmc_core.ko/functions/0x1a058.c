@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_create_dir、debugfs_create_file 的调用。
+// 功能：实现 mmc_add_host_debugfs：设置、写入或发送数据；调用 debugfs_create_dir、debugfs_create_file、debugfs_remove_recursive、dev_err，使用字符串 "clock"，并访问全局量 DAT_0001acf0，根据条件分支处理。
 // 名称：mmc_add_host_debugfs
 // 地址：0x1a058
 // 组件：mmc_core.ko

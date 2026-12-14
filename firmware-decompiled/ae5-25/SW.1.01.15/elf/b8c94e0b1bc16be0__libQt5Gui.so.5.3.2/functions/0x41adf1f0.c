@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWindow::minimumSize、QWindow::maximumSize 的调用。
+// 功能：实现 applyWindowGeometrySpecification：处理相关业务逻辑；调用 QGuiApplicationPrivate::applyWindowGeometrySpecification、QWindow::minimumSize、QWindow::maximumSize、QWindow::screen、QScreen::virtualGeometry，操作全局量 DAT_41bfa884，返回处理结果。
 // 名称：applyWindowGeometrySpecification
 // 地址：0x41adf1f0
 // 组件：libQt5Gui.so.5.3.2

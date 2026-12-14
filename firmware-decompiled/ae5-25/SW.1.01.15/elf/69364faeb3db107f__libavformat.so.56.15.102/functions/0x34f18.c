@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、av_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、memcpy、av_malloc、av_aes_crypt、ffurl_write，操作全局量 LAB_00034fa8、LAB_00034f68，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00034f18
 // 地址：0x34f18
 // 组件：libavformat.so.56.15.102

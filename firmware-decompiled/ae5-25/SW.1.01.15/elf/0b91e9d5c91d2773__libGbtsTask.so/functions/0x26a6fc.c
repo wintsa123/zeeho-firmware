@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy_unpack128、sm_l2cap_datawrite_req 的调用。
+// 功能：实现 sm_l2cap_pairing_confirm：处理相关业务逻辑；调用 memcpy_unpack128、sm_l2cap_datawrite_req、__stack_chk_fail，根据条件分支处理。
 // 名称：sm_l2cap_pairing_confirm
 // 地址：0x26a6fc
 // 组件：libGbtsTask.so

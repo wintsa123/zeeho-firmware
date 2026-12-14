@@ -1,4 +1,4 @@
-// 功能：功能未能确认；PkwhDataInfo ModesubOperator 中可见请求重绘，间接调用目标待核。
+// 功能：PkwhDataInfo::ModesubOperator：把当前模式 this+0x1ac 减一（小于 0 时回绕为 2），以空 QSharedPointer 调用虚函数 +0x100 应用并刷新界面。
 // 名称：ModesubOperator
 // 地址：0x130a02
 // 组件：libdashclustoractivity.so

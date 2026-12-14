@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtoll 的调用。
+// 功能：解析字符串为有符号 long（32 位）：调用 kstrtoll 后用 LONG_MAX/LONG_MIN 检查范围并返回错误码。
 // 名称：_kstrtol
 // 地址：0xc053e5a8
 // 组件：Linux

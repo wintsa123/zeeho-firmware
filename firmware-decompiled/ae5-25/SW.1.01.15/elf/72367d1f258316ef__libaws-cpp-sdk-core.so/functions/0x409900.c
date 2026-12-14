@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release、aws_logger_get 的调用。
+// 功能：处理等待 IMDS token 的请求队列：取出请求、必要时因 token 获取失败回退到 v1 或标记错误，并重新申请重试令牌发送资源请求。
 // 名称：FUN_00409900
 // 地址：0x409900
 // 组件：libaws-cpp-sdk-core.so

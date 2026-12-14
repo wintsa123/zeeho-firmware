@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的设置路径（fuse_set_nowrite.part.0），调用 software_udf。
+// 功能：异常陷阱占位入口：直接通过 software_udf 触发未定义指令异常，用于不可达或内部错误路径。
 // 名称：fuse_set_nowrite.part.0
 // 地址：0xc04e12b4
 // 组件：Linux

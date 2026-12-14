@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::find_first_not_of、Utils::Logging::GetLogSystem 的调用。
+// 功能：解析节声明：跳过前导空白，识别 profile/default/sso-session 等节头并提取节名，未知节或 profile 后缺少空格时记录日志并设置状态。
 // 名称：ParseSectionDeclaration
 // 地址：0x3a8a3c
 // 组件：libaws-cpp-sdk-core.so

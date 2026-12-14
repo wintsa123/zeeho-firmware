@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _AnyMatcher、_M_insert_matcher 的调用。
+// 功能：实现 _M_insert_any_matcher_posix<false,false>：设置、写入或发送数据；调用 std::__cxx11::regex_traits<char> >::_M_insert_any_matcher_posix<false, false>、std::__cxx11::regex_traits<char>>::_M_insert_any_matcher_posix<false,false>、_AnyMatcher、std::__cxx11::regex_traits<char>,…
 // 名称：_M_insert_any_matcher_posix<false,false>
 // 地址：0x236f8e
 // 组件：libalibabacloud-oss-cpp-sdk.so

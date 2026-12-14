@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、access 的调用。
+// 功能：实现 bt_pfc_getBtMac：查询、读取或获取所需数据；调用 logsystem_get_level、printf、FUN_00010b78、access、puts，使用字符串 "[Bt_Stack][BT_PFC]%s in. "，并访问全局量 DAT_000230d0，根据条件分支处理。
 // 名称：bt_pfc_getBtMac
 // 地址：0x10f14
 // 组件：libbt_pfc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm6_ipcomp_rcv_part_0 的调用。
+// 功能：IPv6 AH接收：按SPI调用xfrm6_rcv_spi，失败转错误处理。
 // 名称：xfrm6_ah_rcv
 // 地址：0xc06bbe7c
 // 组件：Linux

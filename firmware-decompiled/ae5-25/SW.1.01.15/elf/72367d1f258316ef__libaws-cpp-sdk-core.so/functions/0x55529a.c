@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_byte_buf_append_byte_dynamic 的调用。
+// 功能：AWS sappendtemplateprefix 到缓冲区；入参 param_1、param_2、param_3、param_4、param_5，主要调用 FUN_00555184、FUN_00555230、aws_logger_get、FUN_00554320，返回状态码（0 成功、-1 失败等）（日志/常量 "Failed to append to resolved template buffer."）。
 // 名称：s_append_template_prefix_to_buffer
 // 地址：0x55529a
 // 组件：libaws-cpp-sdk-core.so

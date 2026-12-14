@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、mod_delayed_work_on 的调用。
+// 功能：把 dst 标记为待回收：必要时把 input/output 替换为丢弃回调，将 obsolete 置 2 并挂入全局 dst_gc 链表，链表达到阈值时安排 GC 工作。
 // 名称：__dst_free
 // 地址：0xc062e3e4
 // 组件：Linux

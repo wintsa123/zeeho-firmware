@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 mnt_cache_device_has_tag：检查条件或比较数据并返回判断结果；调用 FUN_0001950c、strcmp，根据条件分支处理。
 // 名称：mnt_cache_device_has_tag
 // 地址：0x19da8
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：ContentCryptoSchemeMapper::GetNameForContentCryptoScheme：按枚举 0/1/2 返回 'AES/CBC/PKCS5Padding'、'AES/CTR/NoPadding'、'AES/GCM/NoPadding'，越界值触发断言。
 // 名称：GetNameForContentCryptoScheme[abi:cxx11]
 // 地址：0x34ffc4
 // 组件：libaws-cpp-sdk-core.so

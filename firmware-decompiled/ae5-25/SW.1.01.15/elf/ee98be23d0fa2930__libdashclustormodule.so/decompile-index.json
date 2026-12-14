@@ -9,7 +9,7 @@
     "external": 254,
     "entries": 1580,
     "functions": 1326,
-    "unconfirmed": 217,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -6796,9 +6796,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27818.c",
-      "sha256": "69d8ab74dd99ff816d6294d279ca962c3e0dfcf007898a8f52997c4173ce847e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3374eeed83c87cf738d6602eb2ba9b912d969adf8ed589afbb17daf8fa61e3a7",
+      "status": "written",
+      "analysis_evidence": "processEntry 调用 std::ios_base::Init::Init(&DAT_00068f94)，随后 __aeabi_atexit(&DAT_00068f94, std::ios_base::Init::~Init, &DAT_00068f54)。"
     },
     {
       "address": "0x27850",
@@ -6920,9 +6920,9 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::convert",
       "relative_path": "functions/0x27a78.c",
-      "sha256": "641b7f1ccde90f0afa61cb4ddeb58e726b3992480f33d750bb5f57a7c184aa8b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2bbee8c7c74ad64668acbfb53f073a4f1145eec1336978eb40062e9360e1c464",
+      "status": "written",
+      "analysis_evidence": "param_3 依次写 *(void**)0=param_2、+4=0、+8=2(QMetaType::Int 类型号)、+0xc=0、+0x10=7；+0x14~+0x34 写入 sizeImpl/atImpl/moveToBeginImpl/moveToEndImpl/IteratorOwner<...int const*>::advance/getImpl/destroy/equal/assign；返回 1。"
     },
     {
       "address": "0x27af0",
@@ -6931,9 +6931,9 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::convert",
       "relative_path": "functions/0x27af0.c",
-      "sha256": "ab3121e4fbcefbed3d0e58f237c671d2de965ecc8dd85a74afd4a156b582cd7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "88c4379038f0b18119f415fc35725fbd6ed3ac730dc3dfa6e0fb95c0358a9e03",
+      "status": "written",
+      "analysis_evidence": "与 0x27a78 同构，但 +8 写 0x25(QMetaType::UChar)，+0x14~+0x34 全部指向 vector<unsigned_char> 的 sizeImpl/atImpl/moveToBegin/moveToEnd/IteratorOwner<...unsigned char const*>::advance/getImpl/destroy/equal/assign，返回 1。"
     },
     {
       "address": "0x27b68",
@@ -6962,9 +6962,9 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<int,std::allocator<int>>>",
       "relative_path": "functions/0x27b82.c",
-      "sha256": "7bccfb64e9825cd77a2852d5139c8dee5ad74242997f648e47c5e7485603d981",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43f95bdfc6a9cf8708be184d1f8733070d0541762dd2b2c7be956717aacad992",
+      "status": "written",
+      "analysis_evidence": "uVar1=*(undefined4*)*param_1（vector 首元素）；*(this+8)=param_3；*(int*)this=param_2；*(this+4)=uVar1；无其他分支。"
     },
     {
       "address": "0x27b90",
@@ -6993,9 +6993,9 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>",
       "relative_path": "functions/0x27ba8.c",
-      "sha256": "61186cdbd3f2455a77d9d9ef38bf0d7d9d57c1fd62801caa3da2f077e359a155",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1fee0e539276c3e55b690e00b7f65514d9531e5052f11219e7647fa96b596459",
+      "status": "written",
+      "analysis_evidence": "与 0x27b82 相同实现：uVar1=*(undefined4*)*param_1，写 *(this+8)=param_3、*(int*)this=param_2、*(this+4)=uVar1。"
     },
     {
       "address": "0x27bb6",
@@ -7014,9 +7014,9 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::destroy",
       "relative_path": "functions/0x27bc0.c",
-      "sha256": "144df6b93cbd15d516cc655ca1d303a1b7bd85571560a750ddb42b4ce333e496",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f36e08a32d69d6a59ee520c88273c24df11d38fa2898af5b49263dfa44eb1c9",
+      "status": "written",
+      "analysis_evidence": "若 *param_1 为 NULL 直接返回，否则 operator_delete(*param_1,4)。"
     },
     {
       "address": "0x27bcc",
@@ -7025,9 +7025,9 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy",
       "relative_path": "functions/0x27bcc.c",
-      "sha256": "48c4ca808c1e8e7091f45d80e2ef1b002951a19ec0c31974ed4cbff2235cc49b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "883e6509381dd75064e84cadc8420111c56c8f417af6611cc2767b7dcd26d21b",
+      "status": "written",
+      "analysis_evidence": "若 *param_1 为 NULL 直接返回，否则 operator_delete(*param_1,4)。"
     },
     {
       "address": "0x27bd8",
@@ -7080,8 +7080,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00027c30）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c28 ldr r0,[r0,#0xc]；0x27c2a cbz r0,0x27c32；0x27c2c ldr r3,[r0]；0x27c2e ldr r3,[r3,#0x10]；0x27c30 bx r3；0x27c32 bx lr。0x27c30 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c28 ldr r0,[r0,#0xc]；0x27c2a cbz r0,0x27c32；0x27c2c ldr r3,[r0]；0x27c2e ldr r3,[r3,#0x10]；0x27c30 bx r3；0x27c32 bx lr。0x27c30 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c28 ldr r0,[r0,#0xc]；0x27c2a cbz r0,0x27c32；0x27c2c ldr r3,[r0]；0x27c2e ldr r3,[r3,#0x10]；0x27c30 bx r3；0x27c32 bx lr。0x27c30 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00027c30. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x27c34",
@@ -7094,8 +7102,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00027c3c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c34 ldr r0,[r0,#0xc]；0x27c36 cbz r0,0x27c3e；0x27c38 ldr r3,[r0]；0x27c3a ldr r3,[r3,#0x10]；0x27c3c bx r3；0x27c3e bx lr。0x27c3c 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c34 ldr r0,[r0,#0xc]；0x27c36 cbz r0,0x27c3e；0x27c38 ldr r3,[r0]；0x27c3a ldr r3,[r3,#0x10]；0x27c3c bx r3；0x27c3e bx lr。0x27c3c 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c34 ldr r0,[r0,#0xc]；0x27c36 cbz r0,0x27c3e；0x27c38 ldr r3,[r0]；0x27c3a ldr r3,[r3,#0x10]；0x27c3c bx r3；0x27c3e bx lr。0x27c3c 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00027c3c. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x27c40",
@@ -7108,8 +7124,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00027c48）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c40 ldr r0,[r0,#0xc]；0x27c42 cbz r0,0x27c4a；0x27c44 ldr r3,[r0]；0x27c46 ldr r3,[r3,#0x10]；0x27c48 bx r3；0x27c4a bx lr。0x27c48 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c40 ldr r0,[r0,#0xc]；0x27c42 cbz r0,0x27c4a；0x27c44 ldr r3,[r0]；0x27c46 ldr r3,[r3,#0x10]；0x27c48 bx r3；0x27c4a bx lr。0x27c48 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c40 ldr r0,[r0,#0xc]；0x27c42 cbz r0,0x27c4a；0x27c44 ldr r3,[r0]；0x27c46 ldr r3,[r3,#0x10]；0x27c48 bx r3；0x27c4a bx lr。0x27c48 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00027c48. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x27c4c",
@@ -7122,8 +7146,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00027c54）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c4c ldr r0,[r0,#0xc]；0x27c4e cbz r0,0x27c56；0x27c50 ldr r3,[r0]；0x27c52 ldr r3,[r3,#0x10]；0x27c54 bx r3；0x27c56 bx lr。0x27c54 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c4c ldr r0,[r0,#0xc]；0x27c4e cbz r0,0x27c56；0x27c50 ldr r3,[r0]；0x27c52 ldr r3,[r3,#0x10]；0x27c54 bx r3；0x27c56 bx lr。0x27c54 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c4c ldr r0,[r0,#0xc]；0x27c4e cbz r0,0x27c56；0x27c50 ldr r3,[r0]；0x27c52 ldr r3,[r3,#0x10]；0x27c54 bx r3；0x27c56 bx lr。0x27c54 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00027c54. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x27c58",
@@ -7136,8 +7168,16 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x00027c8a）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c5c cmp r4,#1；0x27c62 beq 0x27c74；0x27c74 ldrd r3,r1,[r1,#8]；0x27c78 asrs r4,r1,#1；0x27c7a add.w r0,r2,r1,asr #1；0x27c7e lsls r1,r1,#0x1f；0x27c82 ldrmi r2,[r2,r4]；0x27c88 ldrmi r3,[r2,r3]；0x27c8a bx r3。0x27c8a 是经 Qt 槽对象保存的成员函数指针与对象指针的间接尾跳，目标由连接时注册的槽函数决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c5c cmp r4,#1；0x27c62 beq 0x27c74；0x27c74 ldrd r3,r1,[r1,#8]；0x27c78 asrs r4,r1,#1；0x27c7a add.w r0,r2,r1,asr #1；0x27c7e lsls r1,r1,#0x1f；0x27c82 ldrmi r2,[r2,r4]；0x27c88 ldrmi r3,[r2,r3]；0x27c8a bx r3。0x27c8a 是经 Qt 槽对象保存的成员函数指针与对象指针的间接尾跳，目标由连接时注册的槽函数决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x27c5c cmp r4,#1；0x27c62 beq 0x27c74；0x27c74 ldrd r3,r1,[r1,#8]；0x27c78 asrs r4,r1,#1；0x27c7a add.w r0,r2,r1,asr #1；0x27c7e lsls r1,r1,#0x1f；0x27c82 ldrmi r2,[r2,r4]；0x27c88 ldrmi r3,[r2,r3]；0x27c8a bx r3。0x27c8a 是经 Qt 槽对象保存的成员函数指针与对象指针的间接尾跳，目标由连接时注册的槽函数决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00027c8a. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x27cb6",
@@ -7175,9 +7215,9 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>",
       "relative_path": "functions/0x27ce2.c",
-      "sha256": "47b5a972e4a5d3e2c11e8f57e5036d7b6c5b6be5eb3093c29929d762e18d7ce2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8d8e9789acf25803dd57154ca583210a5534b760d42e42c9b523f0edbcc6f3aa",
+      "status": "written",
+      "analysis_evidence": "local_c=*(void**)this；iStack_8=param_2；调用 FUN_00027cd2(&local_c)（该函数执行 *p += param_2*4，即按 4 字节步进），返回 local_c。"
     },
     {
       "address": "0x27cf6",
@@ -7205,9 +7245,9 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>",
       "relative_path": "functions/0x27d04.c",
-      "sha256": "334350aa7c2efb9e5483d6bec48f28a2092735b49c6d3c7305885ddb52fbb1c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf0ead0372363607fc0de79ac2dcfb0c72ac3afaf59fd3aede0c5cfa059f9fdb",
+      "status": "written",
+      "analysis_evidence": "local_c=*(void**)this；iStack_8=param_2；调用 FUN_00027cf6(&local_c)（该函数执行 *p += param_2，即按 1 字节步进），返回 local_c。"
     },
     {
       "address": "0x27d18",
@@ -7266,9 +7306,9 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromUtf8",
       "relative_path": "functions/0x27dce.c",
-      "sha256": "493cfa9c1ebd28b7717d0cadf998e9d84ccbffd0d76d1476073ddc9c003c7379",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1aab19db879d6e817e35ede7aa90cb283284bbae85c8a137ca47fa07b76890df",
+      "status": "written",
+      "analysis_evidence": "if (param_1!=0 && param_2==-1) strlen(param_1)；随后调用 ::QString::fromUtf8_helper((char*)this,(int)param_1)，返回 this。"
     },
     {
       "address": "0x27dee",
@@ -7287,9 +7327,9 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromStdString",
       "relative_path": "functions/0x27e10.c",
-      "sha256": "ba1273f4287dbc863980e8a595dec96857d93dc0d571d97103d1ca4073b2d11a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b63a56e78567c02bafe07dc100b2591ee5de8377289fe3525969782cd5a441ef",
+      "status": "written",
+      "analysis_evidence": "fromUtf8(this, *(char**)param_1, *(int*)(param_1+4))，其中 param_1+4 为 std::string 长度字段，返回 this。"
     },
     {
       "address": "0x27e20",
@@ -7318,9 +7358,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x27e40.c",
-      "sha256": "10c29074cfee5694e98217c089072a94de8d0db6da30c3628f7920cc1dee880a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "816cc16e25471694d14936044a380a37f5166bfa8bfb92e5b17e569f8ef48f55",
+      "status": "written",
+      "analysis_evidence": "param_1 为真选 \"true\"、为假选 \"false\"；QTextStream::operator<<(*(QTextStream**)this, pcVar1)；随后 maybeSpace(this)。"
     },
     {
       "address": "0x27e68",
@@ -7329,9 +7369,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x27e68.c",
-      "sha256": "b7dcd1952d8b389e63e7795709d628f4a1aa6ce4341830c4b6e41fcd7ff84807",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eeb2137a2fedd95378c6868f24fe9ccb31ae3e48edb5a63ae2fe1f5b37cf54fe",
+      "status": "written",
+      "analysis_evidence": "QTextStream::operator<<(*(QTextStream**)this, param_1) 后调用 maybeSpace(this)。"
     },
     {
       "address": "0x27e7c",
@@ -7340,9 +7380,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x27e7c.c",
-      "sha256": "dcb6cff4600480eec68d691b4585a98267d7654733a0827e82c3ec2786d40cd4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8ddf76a1d82c9ec9346d3e6376d5486da91f49ba3bfb36969ec6e81ab1537545",
+      "status": "written",
+      "analysis_evidence": "QTextStream::operator<<(*(QTextStream**)this, param_1) 后调用 maybeSpace(this)。"
     },
     {
       "address": "0x27e90",
@@ -7351,9 +7391,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x27e90.c",
-      "sha256": "eae61ec65506952191a7d45e7837338a3ec39bdcf8c5665001a38ab78a799129",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc8e5ca46a76a7eb2c96d5cb753e0ad69057868504adefdb454eb1e4c0ce64ab",
+      "status": "written",
+      "analysis_evidence": "QTextStream::operator<<(*(QTextStream**)this, param_1) 后调用 maybeSpace(this)。"
     },
     {
       "address": "0x27ea4",
@@ -7362,9 +7402,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x27ea4.c",
-      "sha256": "fb7e20d81d9eab6c71ad1b6fe73b7fc301da6a47e1db73b175ca6ef6aca8f513",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b8f9ccd62456a7c22e3098fc704b985e1018741c02ec336078a1675dca95824",
+      "status": "written",
+      "analysis_evidence": "依次 QTextStream::operator<< 输出字符 '\"'、param_1、字符 '\"'，最后 maybeSpace(this)。"
     },
     {
       "address": "0x27ec8",
@@ -7373,9 +7413,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x27ec8.c",
-      "sha256": "ff400bd817da2f6f3ac672f5e562ff3cc6efc7af95023da36e87a7dcb5f6e784",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5db74f4a9c22954eb1c84f2435ec19f9e512f3b1f5d55d853041a2cf4a0190ae",
+      "status": "written",
+      "analysis_evidence": "依次 QTextStream::operator<< 输出字符 '\"'、param_1、字符 '\"'，最后 maybeSpace(this)。"
     },
     {
       "address": "0x27eec",
@@ -7404,9 +7444,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustor_data",
       "relative_path": "functions/0x27efa.c",
-      "sha256": "67a86f258823f13bafa7fd0d06e20ad43f79290e508536135c7f57114b99e51c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0bed82482b2bf20a1ce97c2f8ac148f553245c8a94bfde5f0e744b311aa4024e",
+      "status": "written",
+      "analysis_evidence": "依次调用 dashclutorModule_dialog()、::DashClustorModule::dashclustor_get_dataFromMCU()、::DashClustorModule::dashclustor_set_dataToMCU()，无其他分支。"
     },
     {
       "address": "0x27f12",
@@ -7565,9 +7605,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x28078.c",
-      "sha256": "a83a8404b0f9c4e4b52d26a1b082a161719390d97564d85deed4d14e779435c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e73777775c6b37420963af29a813fd779c8cf584c40443d39db29d643149dbf4",
+      "status": "written",
+      "analysis_evidence": "QString::fromUtf8((QString*)&pcStack_14, param_1, -1) 构造临时 QString；QTextStream::operator<<(this_00,(QString*)&pcStack_14)；QString::~QString 析构；maybeSpace(this)。"
     },
     {
       "address": "0x280ac",
@@ -7616,9 +7656,9 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x281dc.c",
-      "sha256": "bbf05c1ebd1be0833de80c6224c8caa524c18c441e16fa4a80caacd9dfc95450",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b92d0249915912a181aa249bcefe884da7130b182e33095dc0e06dc58044d5bd",
+      "status": "written",
+      "analysis_evidence": "puVar2=*(param_1+0xc)；QtPrivate::RefCount::deref((RefCount*)*puVar2)==0 时以 *(pDVar3+8)/*(pDVar3+0xc) 计算元素区间逆序 QString::~QString，再 QListData::dispose(pDVar3)；最后 operator_delete(puVar2,4)。"
     },
     {
       "address": "0x2821e",
@@ -7626,9 +7666,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2821e.c",
-      "sha256": "9a6c74287ed53d92e296e198d4a664cbe565dee2d06ef0ad359c1b0a30bf45c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e758b1293e5b981aac9a1cda432f9685d32905f053ca9183830b623819efdc3",
+      "status": "written",
+      "analysis_evidence": "QBasicAtomicOps<4>::deref(param_1+1) 为假时调用 (*(code*)param_1[2])(param_1)；再 QBasicAtomicOps<4>::deref(param_1) 为假时 operator_delete(param_1)。"
     },
     {
       "address": "0x28244",
@@ -7637,9 +7677,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustor_init_ipcmodule",
       "relative_path": "functions/0x28244.c",
-      "sha256": "ef8a57987342d1cce4b26862ae5442e19b5d9c28ae586853c8b0f4c4e70dcd08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f68567e510b4ad91b1b7130dfb5acb4137af5bef9fe8d419dcaf720fb22f329",
+      "status": "written",
+      "analysis_evidence": "IpcModule::getInstance() 结果写入 *(this+0x4e4)，并 new 0x10 字节引用控制块写 +0x4e8（deleter 为 ExternalRefCountWithCustomDeleter<IpcModule,NormalDeleter>::deleter），旧控制块经 FUN_0002821e 释放；+0x4e4 非空时 QObject::connect(..., \"2m_signal_triggermatch(uint8_t)\", this, \"1dashclustorModule_triBleAddrMatch(uint8_t)\", 0)。"
     },
     {
       "address": "0x282c0",
@@ -7678,9 +7718,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::moduleStateChanged",
       "relative_path": "functions/0x28440.c",
-      "sha256": "6dd006f2219c5643e3e356be6457e1da908b7ed2bb9648766e423f265ea88ea4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ac12227a8137d3ae4ffc2440c8ba92a1dc8196c696f3ae5b97440d2740169cb",
+      "status": "written",
+      "analysis_evidence": "QString::compare_helper(str, len, \"easyconnect\", 0xffffffff, 1)==0 且 param_3==2 时调用 dashclutorModule_eConnect_init(this)，其余情况直接返回。"
     },
     {
       "address": "0x28478",
@@ -7709,9 +7749,9 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x28498.c",
-      "sha256": "1d4ec91289d2ddde5bc50ef10a6db031f1d8be34e0995cff5e6a5e22f08e9ade",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3c86a0ed3d796655ceea7dfd1093975ebc38f843de4c107797a01094543f17b",
+      "status": "written",
+      "analysis_evidence": "this=*(param_1+0xc)，非空时依次调用 QSharedPointer<QStringList>::~QSharedPointer(this+0xc)、(this+4)，QString::~QString(this)，最后 operator_delete(this,0x18)。"
     },
     {
       "address": "0x284c0",
@@ -7809,9 +7849,9 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<std::vector<int,std::allocator<int>>>::qt_metatype_id",
       "relative_path": "functions/0x286f8.c",
-      "sha256": "adef269f03fb08e6b06dad06901d354d61758bfcae24855391b368c8d8069bfd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "121c4a8f4fad6b69f220e82fb4843b4b8fc19f4c0c4205e53ab1adf4365fc461",
+      "status": "written",
+      "analysis_evidence": "缓存 qt_metatype_id()::metatype_id 为 0 时：QMetaType::typeName(2) 取 int 类型名，QByteArray::reserve(strlen+0xf) 后 append(0x42147 处前缀/类型名/后缀)，qRegisterNormalizedMetaType<std::vector<int>> 结果写回静态缓存，之后 DataMemoryBarrier(0x1f)、QByteArray::~QByteArray。"
     },
     {
       "address": "0x287a4",
@@ -7849,9 +7889,9 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<std::vector<unsigned_char,std::allocator<unsigned_char>>>::qt_metatype_id",
       "relative_path": "functions/0x288c8.c",
-      "sha256": "d58de65033dd5932d3031e8b84637c4ccb3abd210e6d0e71f44fb1ca8aaecfff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2cd42dab49ddc819e2e43bd9105c0bab0f156ceb7b3adb7569650b1db1318306",
+      "status": "written",
+      "analysis_evidence": "缓存为 0 时：QMetaType::typeName(0x25) 取 uchar 类型名，QByteArray::reserve(strlen+0xf) 后 append(0x42147 处前缀/类型名/后缀)，qRegisterNormalizedMetaType<std::vector<unsigned_char>> 结果写回静态缓存，随后 DataMemoryBarrier(0x1f)、QByteArray::~QByteArray。"
     },
     {
       "address": "0x28974",
@@ -7870,9 +7910,9 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<DashClustorModule>::deref",
       "relative_path": "functions/0x2898e.c",
-      "sha256": "9d7db187c79325654f075bd6c248ff96cf893193b61f0f69908e89ba241e2782",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04122821462276da14e19dd4fde89a122a1df7faadeca3ee61fac2aeb50e5378",
+      "status": "written",
+      "analysis_evidence": "if (param_1!=0) FUN_0002821e(param_1)；无其他操作。"
     },
     {
       "address": "0x28998",
@@ -7963,9 +8003,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustor_init_device",
       "relative_path": "functions/0x28d5c.c",
-      "sha256": "977d4cf4381c601c0590a4f09c04630c668bf6d0778c78c04e5381803f5f85f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a345e7d4e77d679e7049f937e98a7a84249690c78c7818607293e9a74e171036",
+      "status": "written",
+      "analysis_evidence": "QDebug 日志 line 0x77；Api_BtPhone::getInstance() 存入 this+0x4cc（+0x4d0 为共享控制块，deleter 为 ExternalRefCountWithCustomDeleter<Api_BtPhone,...>），Api_BtDevice::getInstance() 存入 this+0x4d4/+0x4d8；connect 2m_signal_btConnectStatus→dashclutorModule_btphoneConnect、m_signal_btSignalLevel→btphoneSignal、btBatteryLevel→btphoneBattery、btAudioPlayStatus→btAudioPlayStatus、btMusicInfo→btMusicInfo、btAudioPlayTimeData→btAudioPlayTime、btphone_callcomming→btCallComing、btphone_outgoing→btOutGoing、callprogressNum→btCallProcess、callidle→btCallIdle、local_addr→recLocalBtAddr、getbt960_version/address/name→recBtDeviceVersion960/Addr960/Name960、bt960Device1/2ConnState→recBtDevice1/2ConStatus、bt960Device1/2Battery→recBtDevice1/2Battery；WifiControl::getInstance() 存 +0x4b4，connect 2sigWifiApStaStateChanged→getWifiStatus、2staConnComplete→staConnComplete 并 initWifiChangeListener()；BleControl::getInstance() 存 +0x4b8，connect 2signalFrontWheelInfo/2signalRearWheelInfo/2signalFrontWheelLoss/2signalRearWheelLoss/2signalFrontIsLearn/2signalRearIsLearn/2signalFrontWheelLeakage/2signalRearWheelLeakage→对应槽后 bleInit()。"
     },
     {
       "address": "0x29320",
@@ -7998,9 +8038,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_btCallComing",
       "relative_path": "functions/0x294f0.c",
-      "sha256": "599dc39e90800f654928dccee228ed1481f170c6d42813301a644e9414b75050",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44f045f00d1fe5ba64f732b86c143806c3a8a4fed57262a5248f966f297d8929",
+      "status": "written",
+      "analysis_evidence": "打印 \"dashclutorModule_btCallComing\" line 0x121 及 param_4/param_5；对 *param_4、*param_5 的 RefCount 调 QtPrivate::RefCount::ref 后 m_signal_mbtCallComing(param_1, param_2, param_3, &local_40, &local_3c)，末尾析构两个临时 QString。"
     },
     {
       "address": "0x29664",
@@ -8009,9 +8049,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_btOutGoing",
       "relative_path": "functions/0x29664.c",
-      "sha256": "b4df6e9eab46cdc00f9360500125bd60102e797f40879d80c9259d3fa5d221ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fcadb3bf0568bbf833d8a8a5c032c56d6e9ba241b3bee977248e2367a5fbd55e",
+      "status": "written",
+      "analysis_evidence": "打印 \"dashclutorModule_btOutGoing\" 及 BtAddr/QString 参数；QtPrivate::RefCount::ref 后调用 m_signal_mbtOutGoing(param_1, param_2, param_3, &local_40, &local_3c)，析构临时 QString。"
     },
     {
       "address": "0x298cc",
@@ -8020,9 +8060,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_btCallProcess",
       "relative_path": "functions/0x298cc.c",
-      "sha256": "0c00cffe75a9d6199f04f649f6bd5aa1b64cb9b3faeed4b250f761aeb1416e71",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b764f7a2a75437824c01701cc87f6eb769597e8fccd9b75895e25b464c843b04",
+      "status": "written",
+      "analysis_evidence": "打印 \"dashclutorModule_btCallProcess\" line 0x13a 与 \"mbtCallProgress\"；QString::operator=((QString*)(param_1+0x4c0), in_stack_00000000)；随后 m_signal_mbtCallProgress(param_1)。"
     },
     {
       "address": "0x299b8",
@@ -8043,9 +8083,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_acceptCall",
       "relative_path": "functions/0x29a94.c",
-      "sha256": "c9193b547cb9581df41ec241325f31a182f5dccd30ec43137568f66d28887938",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ea8877aaebd147fd2ebfacb34c45ab74a463d7412f09f223924bb1c1d758d132",
+      "status": "written",
+      "analysis_evidence": "打印 \"dashclutorModule_acceptCall\" line 0x152 及地址参数；若 *(this+0x4cc)!=0 则调用 Api_BtPhone::api_btphone_AcceptCall(*(this+0x4cc))。"
     },
     {
       "address": "0x29bc4",
@@ -8054,9 +8094,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_rejectCall",
       "relative_path": "functions/0x29bc4.c",
-      "sha256": "92313c60cdeb0aecc790ab06bd01e3c1ad79db850686c9cbddabb159d3dd0a57",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "41f75d6efdc92351d744709a1a36a92399744a06dd9f90b24c608eef4efa7097",
+      "status": "written",
+      "analysis_evidence": "打印 \"dashclutorModule_rejectCall\" line 0x161 及地址参数；若 *(this+0x4cc)!=0 则调用 Api_BtPhone::api_btphone_RejectCall(*(this+0x4cc))。"
     },
     {
       "address": "0x29cf4",
@@ -8065,9 +8105,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_dial",
       "relative_path": "functions/0x29cf4.c",
-      "sha256": "7648f9ff76b85cb7a4684e47535241543c3cd60313833a8bdf6c46edc4a50c19",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "50d369da311b21c3abe53645e5145ca36a0bea934ee2ae2ed950287ca6c811e6",
+      "status": "written",
+      "analysis_evidence": "打印 \"dashclutorModule_dial\" line 0x170、地址与 *param_2；若 *(this+0x4cc)!=0 则调用 Api_BtPhone::api_btphone_dial(*(this+0x4cc), param_1)。"
     },
     {
       "address": "0x29e30",
@@ -8076,9 +8116,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_btPhoneIsCallProgressing",
       "relative_path": "functions/0x29e30.c",
-      "sha256": "1810ca374e1041e81ec5b2cba27bae0f33f52b3fa44e4b692d0956293f9f0734",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1fe5d4bbc8a95bb9ee7e1faad7c04f4bfbd8c407b436dfd68a2f403d2672880d",
+      "status": "written",
+      "analysis_evidence": "uVar1=0；*(this+0x4cc)!=0 时 uVar1=Api_BtPhone::api_btPhoneIsCallProgressing(*(this+0x4cc))；打印 \"result:\" 与 uVar1 line 0x187；返回 uVar1 & 1。"
     },
     {
       "address": "0x29f18",
@@ -8087,9 +8127,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_btPhoneGetIncomingCallNum",
       "relative_path": "functions/0x29f18.c",
-      "sha256": "a2f34e16edab9f99150b3e1c87b5175d62fcd20769c27c790fa5384f9089a361",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6a6d15c43ed2a3000440437f3a9e4a888f6872a1859cf9a1688e9e387c77a75",
+      "status": "written",
+      "analysis_evidence": "if (*(char**)(this+0x4cc)!=0) Api_BtPhone::api_btPhoneGetIncomingCallNum(*(this+0x4cc))；日志 \"pszCallNum:\" line 0x19a 并打印 param_1 指向的字符串。"
     },
     {
       "address": "0x2a054",
@@ -8098,9 +8138,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_btPhoneGetOutgoingCallNum",
       "relative_path": "functions/0x2a054.c",
-      "sha256": "2d67734424bb72ca717974f7cd02128b4e835165f7efa7b646b569371dfa0c19",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1f1ae3cf83f96d8704770677331915782c1233e2c2f4fa52ce495994f379a83",
+      "status": "written",
+      "analysis_evidence": "if (*(char**)(this+0x4cc)!=0) Api_BtPhone::api_btPhoneGetOutgoingCallNum(*(this+0x4cc))；日志 \"pszCallNum:\" line 0x1ab 并打印 param_1 指向的字符串。"
     },
     {
       "address": "0x2a190",
@@ -8109,9 +8149,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_btPhoneGetCalltime",
       "relative_path": "functions/0x2a190.c",
-      "sha256": "eb36e6f6d6aa5c7166ad6a8a4dea27f19628da09e7b7b28aa5e1abf17af84dad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "00df46a3b5db062b52883b4ea8d6d5854d4bb798627e35e0f63e2f1e52b1a7b9",
+      "status": "written",
+      "analysis_evidence": "*(undefined4**)in_r0=&QArrayData::shared_null；*(in_r1+0x4cc)!=0 时调用 Api_BtPhone::api_getCalltime() 后把结果 QString 与返回值交换并析构临时；日志 \"str_calltime:\" line 0x1bd 输出 in_r0 指向的 QString。"
     },
     {
       "address": "0x2a2a0",
@@ -8120,9 +8160,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_btAudioPlayStatus",
       "relative_path": "functions/0x2a2a0.c",
-      "sha256": "871a38573c7dbc269d16bfa7e7e2c0361fa26dc31acfa0c72e5b3ea2995407f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26b8fd7c73b871cf51a753ca262d9b94c3c2d4fca5c32569653a3f51f6547ca7",
+      "status": "written",
+      "analysis_evidence": "日志打印 \"dashclutorModule_btAudioPlayStatus\" line 0x1ca 与 \"audioplaystatus\" 及 param_1；this[0x13]=(DashClustorModule)param_1；调用 m_signal_mbtAudioPlayStatus((uchar)this)。"
     },
     {
       "address": "0x2a388",
@@ -8131,9 +8171,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_btMusicInfo",
       "relative_path": "functions/0x2a388.c",
-      "sha256": "16b981be4ad9722d19e054655204173ac1be08047682d439e100cde495f94952",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d51af225e51ec88543e9aea932a6c28cc2b95f8871efcc451d6b29725b1ec307",
+      "status": "written",
+      "analysis_evidence": "逐项打印 \"abTitle\"/\"abArtist\"/\"abAlbum\"/\"abGenre\"(param_1+0xc/+0x10c/+0x20c/+0x30c 字符数组)、dCurrentTrack(*(param_1))、dTotalTracks(*(param_1+4))、dPlayingTime(*(param_1+8))；memcpy(this+0x1c,param_1,0x40c)；m_signal_mbtMusicInfo(this,param_1)；Api_BtPhone::get_btPhone_LocalConnectStatus 非空时打印 piVar2+3 地址、+0x12 与 *piVar2/piVar2[1]/piVar2[2]。"
     },
     {
       "address": "0x2abc0",
@@ -8142,9 +8182,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_btAudioPlayTime",
       "relative_path": "functions/0x2abc0.c",
-      "sha256": "78a360c6a7ba144442b73278aa52019663fe829035d3fa0bb8db3c3297f1f2af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91490e86e6064ca39aa1172ebece9e8c64bbad7ba0c83c0157574760f57f5256",
+      "status": "written",
+      "analysis_evidence": "打印 \"BtPlaybackTime dCurrentTime / dTotalTime:\" 两条 uint 值 line 0x1fc；写 *(this+0x14)=*(param_1)、*(this+0x18)=*(param_1+4)、*(this+0x428)=*(param_1)、*(this+0x42c)=*(param_1+4)；调用 m_signal_mbtAudioPlayTime(this,param_1)。"
     },
     {
       "address": "0x2acc0",
@@ -8153,9 +8193,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_btAudioPlayControl",
       "relative_path": "functions/0x2acc0.c",
-      "sha256": "6944d2c925379e9e59e4c83fe8ba43a3f85a15489d469ffdaf5052ad4481541b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f3db726dd4ac75e2256ce8b1612b0193e25f5cae945e05029307c66291451875",
+      "status": "written",
+      "analysis_evidence": "get_btPhone_LocalConnectStatus 取 piVar1；把 piVar1[3] 与 *(undefined2*)(piVar1+4) 拷到 local_44/local_40；日志 \"BtConnectDeviceInfo :\" 打印地址与状态；if ((param_2 < 4) && (0 < piVar1[1])) Api_BtPhone::api_btphone_AudioPlayControl(*(this+0x4cc), &local_44, param_2)，else 分支 line 0x222 打印 \"fail:\"。"
     },
     {
       "address": "0x2b190",
@@ -8188,9 +8228,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_getBtDeviceAddr",
       "relative_path": "functions/0x2b38c.c",
-      "sha256": "3a2f1ba1a5faa01135a79c8f2760b2eb01aa560eeaaa9ee576794b680f030515",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f69763b3dd9b03f25e779b69e72ac856763ccdb90a94c719ed779ada483a74b2",
+      "status": "written",
+      "analysis_evidence": "*(int*)(this+0x4cc)!=0 时打印 \"dashclustorModule_getBtDeviceAddr\" line 0x264 与 \"getLocalBTAddr\"，调用 Api_BtPhone::btGetLocalAddr(*(this+0x4cc))。"
     },
     {
       "address": "0x2b470",
@@ -8199,9 +8239,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_getBtDeviceVersion",
       "relative_path": "functions/0x2b470.c",
-      "sha256": "ffe9b5c3686297998d811f0ab8275112ea8426c3a82e64b8fd8028d4881d2b85",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9412ae04fb9114ed8132b5df4f7ce6c105793bfd53e534fe44b8d66c109ae999",
+      "status": "written",
+      "analysis_evidence": "*(in_r1+0x4cc)!=0 时调用 Api_BtPhone::api_btphone_getVersion(*(in_r1+0x4cc), (int)local_54) 填 8 字节缓冲；QString::fromUtf8(in_r0, local_54, -1)；日志 \"dashclustorModule_getBtDeviceVersion\" line 0x28d 打印结果与缓冲。"
     },
     {
       "address": "0x2b5a8",
@@ -8210,9 +8250,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::ate_reqBtDeviceVersion",
       "relative_path": "functions/0x2b5a8.c",
-      "sha256": "76b639da76c9b6a4209a44cb6a7edc96f0d7c0de81e2817a4b64a75f751b2005",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8125fcb2fc8ca43f4460b68b9ea5b129268f16e76a4fde3aed2664c123770b5c",
+      "status": "written",
+      "analysis_evidence": "dashclustorModule_getBtDeviceVersion()；把返回的 QString 引用复制到局部并 QtPrivate::RefCount::ref；m_signal_ateTestBtVersion(this,(QString*)&local_14)；析构局部 QString。"
     },
     {
       "address": "0x2b5e8",
@@ -8221,9 +8261,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_getBtDeviceInfo960",
       "relative_path": "functions/0x2b5e8.c",
-      "sha256": "6d10a38c2cdc68f8324bf95c88ffa47f104fcdd2e724a8a0b0551676327a27da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a23ba73969793705a0584bac3e187e447669a74faf927393ff8a0a77d978c854",
+      "status": "written",
+      "analysis_evidence": "*(this+0x4d4)!=0 时依次调用 Api_BtDevice::get_device_bt960name、get_device_bt960version、get_device_bt960address（参数均为 *(this+0x4d4)）；日志 line 0x299。"
     },
     {
       "address": "0x2b6d0",
@@ -8232,9 +8272,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_recLocalBtAddr",
       "relative_path": "functions/0x2b6d0.c",
-      "sha256": "6074600f34d32d4fbc4ce3b435f3d506a2551d2c3e2404ec6385ca9df9b116af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4838665306c8bf4daa9b837571d238a0ea8347a85ffffc0319dd5d0361fe88e8",
+      "status": "written",
+      "analysis_evidence": "*(this+0x4cc)!=0 时：_M_create_storage(&local_48,6) 分配 6 字节；循环 i=0..5 取 *(param_2 数据 + (5-i)) 写 vector[i]；QString::number 逐个打印 6 个字节；最后 std::vector 拷贝后 m_signal_sendBtAddr(this,&vector)，析构两个 vector。"
     },
     {
       "address": "0x2ba48",
@@ -8243,9 +8283,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_recBtDeviceVersion960",
       "relative_path": "functions/0x2ba48.c",
-      "sha256": "2716494e39a46df2b693c382bd89a15eff64a424fe294e14f9dbc768f133682e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c3f17ad04cd015e3a2e354a485ccb6bbbd1671c7ebb4373bda3a27a5d382e3c",
+      "status": "written",
+      "analysis_evidence": "QString::fromStdString(&local_50, param_2)；日志 line 0x2c4；std::__cxx11::string::_M_assign((string*)(this+0x438))；QString::operator=((QString*)(this+0x480), &local_50)；RefCount::ref 后 m_signal_ateTestBtVersion960(this,(QString*)&local_3c)。"
     },
     {
       "address": "0x2bb68",
@@ -8254,9 +8294,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_recBtDeviceAddr960",
       "relative_path": "functions/0x2bb68.c",
-      "sha256": "fd5acb4c162d35f2663383e85b50e82b3f82692e92caa04fcfddac6b7e329fa5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77e159a4702570a1d7b409317785185ba4e188abaf7c1eb83c8028d8c0ca772b",
+      "status": "written",
+      "analysis_evidence": "QString::fromStdString；_M_assign((string*)(this+0x450))；QString::operator=((QString*)(this+0x484), aQStack_54)；*(this+0x4cc)!=0 时循环 iVar6=0..0xc 步长 2，QString::mid+QString::toInt 写入 6 字节数组并逆序拷贝到 aQStack_44；当 *(int*)(this+0x4f4)==2 时置 3 并 Api_BtPhone::api_btphone_setconnect(*(this+0x4cc), '\\x01', aQStack_44)。"
     },
     {
       "address": "0x2bcec",
@@ -8265,9 +8305,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_recBtDeviceName960",
       "relative_path": "functions/0x2bcec.c",
-      "sha256": "c20dd085fb778e2c02de383b610b7a895960979053be17ddb7bcb140a18ed433",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f605298a5a9d55abeb6c1e600e19be9c6f8c54b18dd236cef3916350425dd0e",
+      "status": "written",
+      "analysis_evidence": "QString::fromStdString；日志 \"dashclutorModule_recBtDeviceName960\" line 0x2ff；std::__cxx11::string::_M_assign((string*)(this+0x468))；QString::operator=((QString*)(this+0x488), aQStack_48)。"
     },
     {
       "address": "0x2bde8",
@@ -8276,9 +8316,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_recBtDevice1ConStatus",
       "relative_path": "functions/0x2bde8.c",
-      "sha256": "d6e97fbf696a32d5cafeaae9b792e4ca9d993058969fc132fdf91e8dc270217e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9703268681d696c19bf6c05f8919d504fe6bf16c02ad8065c70327c5b12a3c95",
+      "status": "written",
+      "analysis_evidence": "日志 line 0x30b 打印 param_1；this[0x430]=SUB41(param_1,0)；m_signal_mbtDevice1ConStatus(this,param_1)。"
     },
     {
       "address": "0x2bec4",
@@ -8287,9 +8327,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_recBtDevice2ConStatus",
       "relative_path": "functions/0x2bec4.c",
-      "sha256": "047027dca3e1b102e7377e675b364508ad7568fad0358cdbad0545da58722ecd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc41f9ceafd6dceae313e2f0cef796fe7daafc17126a76d9f402b7da04ecae92",
+      "status": "written",
+      "analysis_evidence": "日志 line 0x319 打印 param_1；this[0x433]=SUB41(param_1,0)；m_signal_mbtDevice2ConStatus(this,param_1)。"
     },
     {
       "address": "0x2bfa0",
@@ -8298,9 +8338,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_recBtDevice1Battery",
       "relative_path": "functions/0x2bfa0.c",
-      "sha256": "2a2280bf6227d65297c10766b7fd9833f0d29f49c6f8ce0be2966be63c998701",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "308d62221095eca34ec967e80230261447a53d09e68ec122884461aae0a6df4c",
+      "status": "written",
+      "analysis_evidence": "日志 line 0x327 打印 param_1；this[0x432]=SUB41(param_1,0)；m_signal_mbtDevice1Battery(this,param_1)。"
     },
     {
       "address": "0x2c07c",
@@ -8309,9 +8349,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_recBtDevice2Battery",
       "relative_path": "functions/0x2c07c.c",
-      "sha256": "834afdc6fa04fe0fedf4c7a83c77141e71e91785ef685de360ba6041b7d51d8b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba98437a5db68a51e94a6c84a56030def07deaec40148000d288275c38e88082",
+      "status": "written",
+      "analysis_evidence": "日志 line 0x335 打印 param_1；this[0x434]=SUB41(param_1,0)；m_signal_mbtDevice2Battery(this,param_1)。"
     },
     {
       "address": "0x2c158",
@@ -8320,9 +8360,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_setBtDeviceOTA960",
       "relative_path": "functions/0x2c158.c",
-      "sha256": "972b51be5deab81cd33c872c931d42715633b94807b7959bcad154de92f640fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d700f9657a14cca815772e3f57b36afaec2d521164ffe4b8a1483bfe7d8d414d",
+      "status": "written",
+      "analysis_evidence": "*(this+0x4d4) 非空时：param_1=='\\x01' 调 Api_BtDevice::openOta(*(this+0x4d4))，否则调 Api_BtDevice::closeOta(*(this+0x4d4))；日志 line 0x344。"
     },
     {
       "address": "0x2c23c",
@@ -8331,9 +8371,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustor_getMCUComModule_init",
       "relative_path": "functions/0x2c23c.c",
-      "sha256": "43333db7928483c31a52c4e97ddb935684b589ea686d043b19062b3683012f7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3fa3a3797bba77646ed0501f56c192ba312bdd6b47fb68db8c9dc8b9f22194fb",
+      "status": "written",
+      "analysis_evidence": "spappframework::ModuleManager::self() 后虚表 +0x30 按名 \"mcucom\" 取模块（QQString 构造 \"mcucom\"），结果写 this+0x4ec/+0x4f0（旧值析构）；有效性判断虚表 +0x40，无效时 line 0x393 打印 \"mcucom_module not fine!\"；有效时 line 0x35f 打印 \"Connect\"，qRegisterNormalizedMetaType<std::vector<int>> 与 <std::vector<unsigned_char>>，并 connect 2mcucom_signal_Requ_BTVersion/Requ_TestBTDevice/Requ_BTVersion960/Set_Color/Requ_TestLED/Requ_QRCode/CFRide 及 m_signal_ateTestBtVersion/ateTestBtDeviceResult/ateTestBtVersion960/sendQRCodeUrl/sendWifiStatus/sendBtAddr/sendBLEAddr/bleTireFront_forMcu/bleTireRear_forMcu/bleTireFrontLost/bleTireRearLost/bleTireFrontIsLearn/bleTireRearIsLearn/tireFrontWheelLeakage/tireRearWheelLeakage；末尾 *(this+0x4f4)=0、*(this+0x4bc)=0。"
     },
     {
       "address": "0x2c9cc",
@@ -8342,9 +8382,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustor_init",
       "relative_path": "functions/0x2c9cc.c",
-      "sha256": "27116dc067ad5a26bc03c854017f00587cfe8382a2800fbdfd4806f94173fe9f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fdb027a96463d3b6df8a66dd2123b52ea6548d5605498f410ae64ba0160065c2",
+      "status": "written",
+      "analysis_evidence": "line 0x47 日志后 dashclustor_init_ipcmodule(this)、dashclustor_getMCUComModule_init(this)；*(this+0x4e4)!=0 时 IpcModule::get_ipc_cfgwordfun()，按返回值字节与 0x30 比较，不等于 0x30 则 dashclustor_init_device(this)；ModuleManager::self() 取 \"info\" 模块并 __dynamic_cast 到 InfoModulePlugin，取 InfoModulePlugin::getInfoModule() 调 InfoModule::isModuleReady(\"easyconnect\")；未就绪(0)时 QObject::connect \"2moduleStateChanged(QString, ModuleManager::ModuleState)\"→\"1moduleStateChanged(QString, ModuleManager::ModuleState)\"，就绪时 dashclutorModule_eConnect_init(this)。"
     },
     {
       "address": "0x2cc48",
@@ -8353,9 +8393,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::ate_reqTestBtDeviceAny",
       "relative_path": "functions/0x2cc48.c",
-      "sha256": "5fbdda83c56b98f0cf0e9533ab4c5b6635e6ec8d6f954a966f26cba299fea45b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61d8e301e99d93ccdcc019d81c2000d15634b58e4d8ea23e6371b49894b26fb6",
+      "status": "written",
+      "analysis_evidence": "*(this+0x4f4)=2；*(this+0x4cc)!=0 时 Api_BtPhone::api_btphone_getlocalName；MCUCOMModule::m_Instance==0 时打印 \"[mcucom] GetInstance: MCUCOMmodule not running, please try later!\"；*(this+0x4bc)=MCUCOMModule::m_Instance；MCUCOMModule::mcucom_get_commonSet_Info() 有效时从 local_3e 拷 6 字节并循环打印 \"i/addr/size\"，*(this+0x4f4)==2 时置 3 并 api_btphone_setconnect(*(this+0x4cc), '\\x01', aQStack_4c)；无效时若 *(this+0x4d4)!=0 调 set_device_bt960DisConnectAll、set_device_bt960toAteMode(1)、get_device_bt960name、get_device_bt960address；param_1!=1 分支 *(this+0x4f4)=param_1。"
     },
     {
       "address": "0x2ced4",
@@ -8364,9 +8404,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::ate_reqBtDeviceVersion960",
       "relative_path": "functions/0x2ced4.c",
-      "sha256": "1576c7fabd8ba5652b430ce7dc919a35ce15f39bb365d14597ffc406a0047547",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d86164e1b73c6153f886a062eb40dd8ad4acb0563759d9e168abff601b69185",
+      "status": "written",
+      "analysis_evidence": "把 param_1 当 this 使用：*(Api_BtDevice**)(param_1+0x4d4)!=0 时调用 Api_BtDevice::get_device_bt960version；日志 line 0x3f3。"
     },
     {
       "address": "0x2cfac",
@@ -8375,9 +8415,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::test",
       "relative_path": "functions/0x2cfac.c",
-      "sha256": "0fb6177d7211e11ac3f5a250ae0851084a1c61ca799f5177cba1bbf7e9818a5b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64567269da3a3fb8eda90dc99fe2544fcc6bb211c7c86ceaee5e061cb4aa9cf4",
+      "status": "written",
+      "analysis_evidence": "ate_reqBtDeviceVersion(this,1)、ate_reqTestBtDeviceAny(this,1)、ate_reqBtDeviceVersion960((int)this) 后调用 QTimer::stop()。"
     },
     {
       "address": "0x2cfe0",
@@ -8386,9 +8426,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::ate_reqTestLED",
       "relative_path": "functions/0x2cfe0.c",
-      "sha256": "bcf8e441dc531f8b6172d5b606f1f93ab9782017bd6b39ec5a8b03215b0bd296",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd6cd85d98c71690d2935aa62e3d8abe6ddfbc1e42c3cf91269b25826ee54354",
+      "status": "written",
+      "analysis_evidence": "QString::QString(aQStack_40, \"TestLED\")；打印 \"ate_reqTestLED\" line 0x400 与该字符串；QString::~QString；本函数无其他外部调用。"
     },
     {
       "address": "0x2d0cc",
@@ -8397,9 +8437,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::ate_reqTestColor",
       "relative_path": "functions/0x2d0cc.c",
-      "sha256": "8a8f9efb88b0d8edadf10e557ad0d89908fdacd7587838677f1b11be313528a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c73e2662ea0b13bcda25a559fee831244c6305bcf5da7c52593dd6a52929692c",
+      "status": "written",
+      "analysis_evidence": "打印 \"ate: color\" 与 param_1/param_2 line 0x40c；调用 m_signal_ateTestColor(this, param_1, param_2)。"
     },
     {
       "address": "0x2d1bc",
@@ -8408,9 +8448,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::ate_reqTestColorDemo",
       "relative_path": "functions/0x2d1bc.c",
-      "sha256": "cc65620277e19c7c124a7e527d7bdc2c2780bf1184029b3f1a7e03234e0ada88",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "043f970d22538b1a1bf2e64060a3e465c4ea60973482d1128a861150ad7184d5",
+      "status": "written",
+      "analysis_evidence": "uVar2=param_1；if(uVar2==0) iVar3=0xff; else if(1) iVar3=0xff00; else if(2) iVar3=0xff00ff; else iVar3=0；调用 m_signal_ateTestColor(this, true, iVar3)；日志 line 0x413。"
     },
     {
       "address": "0x2d2bc",
@@ -8419,9 +8459,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::ate_resTestBtDeviceAny",
       "relative_path": "functions/0x2d2bc.c",
-      "sha256": "50fbcd49b0ef6d19288a1f5945e5745d06689a40c4376955e0c983f05c66e6d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a0f4bbc19cb2e4c0fbf648b790a9d58e46bc6a3917b4de98079dd904e780bc15",
+      "status": "written",
+      "analysis_evidence": "*(this+0x4f4)==3 分支：置 0，m_signal_ateTestBtDeviceResult(this, param_1==2)；*(this+0x4cc)!=0 时取 get_btPhone_LocalConnectStatus 并打印地址/字段；sleep(1)；api_btphone_setconnect(*(this+0x4cc), '\\0', ...)；sleep(1)；Api_BtDevice::set_device_bt960toAteMode(*(this+0x4d4), '\\0')；Api_BtPhone::api_btphone_RemoveBond(*(_BTAddr**)(this+0x4cc))；末尾 line 0x451 打印 \"finish!\"。"
     },
     {
       "address": "0x2d708",
@@ -8430,9 +8470,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_btphoneConnect",
       "relative_path": "functions/0x2d708.c",
-      "sha256": "f2256e7270d678870800993ebefda361cd018effbbacf57aa2e2b956b75c4c4f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5da81fba41ec93b194333511a262770e847bd35b0e2f3f979e99b98a4cefb222",
+      "status": "written",
+      "analysis_evidence": "日志 line 0xf5 打印 \"connect: status\" 与 param_1；this[0x10]=(DashClustorModule)param_1；ate_resTestBtDeviceAny(this,param_1)；m_signal_mbtConnect((uchar)this)。"
     },
     {
       "address": "0x2d7f4",
@@ -8441,9 +8481,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_reqQRCodeUrl",
       "relative_path": "functions/0x2d7f4.c",
-      "sha256": "68ad132fab233e74328957b5ff27063deec0bdb922d93521a78f5f12258b3a2a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d0e5932165cc0f2c0037f179ea4a1932ef295f0871aab3c1555f56d807c06fd0",
+      "status": "written",
+      "analysis_evidence": "日志 \"req QRCodeUrl info:\" line 0x495 后调用 m_signal_getQRCodeUrl(this)。"
     },
     {
       "address": "0x2d8d0",
@@ -8452,9 +8492,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::timer_getQRCodeUrl",
       "relative_path": "functions/0x2d8d0.c",
-      "sha256": "3cc72eccd85c74638c56606272eccf65298a535e16bae8dc42c7a30b0307b72f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bcf7acd90dca63e1a44bd779443038f1c9d23bd4b3c48f303297579e3d2740ae",
+      "status": "written",
+      "analysis_evidence": "以 in_r0 为 this 调用 dashclutorModule_reqQRCodeUrl(in_r0)，无其他逻辑。"
     },
     {
       "address": "0x2d8d4",
@@ -8463,9 +8503,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_getWifiStatus",
       "relative_path": "functions/0x2d8d4.c",
-      "sha256": "e3e35bfa0309d972086790fb4aad019db9641107d0c0391d8d5706184d4b5df5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cb62c41ad22d022365aa489d7e8fde9a0cc77c7f32c85297c743d47b4af2031",
+      "status": "written",
+      "analysis_evidence": "映射后打印 \"WifiStatus: \" 与 param_1/param_2/iVar2 line 0x4b3；随后调用 m_signal_sendWifiStatus((uchar)this)。"
     },
     {
       "address": "0x2d9e4",
@@ -8474,9 +8514,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::staConnComplete",
       "relative_path": "functions/0x2d9e4.c",
-      "sha256": "fa927cdf1962921fc839ea0b7740be165840c0c0c0522e92b7d26776c5c984dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c6452e9c831f74501e66e26efd5a6e3ab889389b60dbf9426a9aa47b5d6b084f",
+      "status": "written",
+      "analysis_evidence": "if (param_3) 分支内打印 \"staConnComplete\" line 0x4be 与 \"Sta WifiStatus: \" 和常量 2，随后调用 m_signal_sendWifiStatus((uchar)this)。"
     },
     {
       "address": "0x2dacc",
@@ -8485,9 +8525,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_getBleTireFront",
       "relative_path": "functions/0x2dacc.c",
-      "sha256": "f5a4bf8d706b039be0d6c84d507e832d20507285f589c86ee0ca926965809a94",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa58e4977eb4a6ce9784cd1c98524068106e12d6bfbf922c37a166bbac0c178d",
+      "status": "written",
+      "analysis_evidence": "写 *(this+0x498)=2、*(this+0x48c)=param_1、*(this+0x490)=param_2、*(this+0x494)=param_3；调用 m_signal_bleTireFront_forMcu(this,param_1,param_2,param_3)；再使用缓存值调用 m_signal_bleTireFront(this,*(this+0x48c),*(this+0x490),*(this+0x494))；日志 line 0x4ce。"
     },
     {
       "address": "0x2dc00",
@@ -8496,9 +8536,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_getBleTireRear",
       "relative_path": "functions/0x2dc00.c",
-      "sha256": "c2765efaf540f11370dd12f703caa699550a2c7c1fde3103bf827c09161d65c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc6f6d1a5481b20cd6a1880dff0e3b8d041a1acb180bc199c9e543c7adafa851",
+      "status": "written",
+      "analysis_evidence": "写 *(this+0x4a8)=2、*(this+0x49c)=param_1、*(this+0x4a0)=param_2、*(this+0x4a4)=param_3；m_signal_bleTireRear_forMcu(this,param_1,param_2,param_3)；m_signal_bleTireRear(this,*(this+0x49c),*(this+0x4a0),*(this+0x4a4))；日志 line 0x4e1。"
     },
     {
       "address": "0x2dd34",
@@ -8507,9 +8547,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_getBleTireFrontLost",
       "relative_path": "functions/0x2dd34.c",
-      "sha256": "9ab3136e19746854c069bed8fa50742c1e3ac7c1349b3783de3eef102c307057",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a45861cb42d66adc944d12ef17c753fa896fdf76dc6e72ce596ed4386648ea8f",
+      "status": "written",
+      "analysis_evidence": "*(this+0x498)=1；m_signal_bleTireFrontLost(SUB41(this,0))；日志 \"BleStatus: \" 打印 *(this+0x498) line 0x4f6。"
     },
     {
       "address": "0x2de1c",
@@ -8518,9 +8558,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclutorModule_getBleTireRearLost",
       "relative_path": "functions/0x2de1c.c",
-      "sha256": "f9be69d6ec3f52bef00e88ea154caf0fc14e48934b8cb28e61c3fe2c7ffeb8b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6d535393880b6691da9c0269cba3b94262953bb6a09ee3ebd97c3aa907f8807",
+      "status": "written",
+      "analysis_evidence": "*(this+0x4a8)=1；m_signal_bleTireRearLost(SUB41(this,0))；日志 \"BleStatus: \" 打印 *(this+0x4a8) line 0x504。"
     },
     {
       "address": "0x2df04",
@@ -8529,9 +8569,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_setBleAddrTireAddr",
       "relative_path": "functions/0x2df04.c",
-      "sha256": "fd43e68185346b1abfdded63bb70105af63612705b84c3074cf1659b15eb3031",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b2ec3f5653b737302dce40f52f470467b6bbf22998f46d381bf57b49435f878f",
+      "status": "written",
+      "analysis_evidence": "日志 \"BleAddr: \" 打印两段参数 hex line 0x50f；*(undefined4*)(this+0x4ac)=*(undefined4*)param_1；*(undefined4*)(this+0x4b0)=*(undefined4*)param_2；m_signal_sendBLEAddr(this,(uchar*)(this+0x4ac))。"
     },
     {
       "address": "0x2e078",
@@ -8540,9 +8580,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_tireFrontIsLearn",
       "relative_path": "functions/0x2e078.c",
-      "sha256": "b031c6758a24e96d75905b5555f65274b2b3c6731d555acbfee87edb1d8e4c5d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a2b380a2e942de05f77a0fd9738a9872f449045bac6d8801562ea259fd2b2d3",
+      "status": "written",
+      "analysis_evidence": "日志 \"tireFrontIsLearn: \" 打印 param_1 line 0x517；调用 m_signal_bleTireFrontIsLearn(SUB41(this,0))。"
     },
     {
       "address": "0x2e15c",
@@ -8551,9 +8591,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_tireRearIsLearn",
       "relative_path": "functions/0x2e15c.c",
-      "sha256": "9f93f744fc968eadbd37439024c6e98960c81ed9fc648a3a4c0ca047c68f6c59",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2e44f5285c1d2fe2d5157ae54f49ec5dce618821061823acb0954732b0463fbb",
+      "status": "written",
+      "analysis_evidence": "日志 line 0x51b（文字仍为 \"tireFrontIsLearn: \"）打印 param_1；调用 m_signal_bleTireRearIsLearn(SUB41(this,0))。"
     },
     {
       "address": "0x2e240",
@@ -8562,9 +8602,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_tireFrontWheelLeakage",
       "relative_path": "functions/0x2e240.c",
-      "sha256": "fb92ab209cc51d28cdbd07e9dd8fbbbb4092cb3eac2668ac3ab36e94333f3762",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2649c6cbd34b5e29a3f42fef796e330ed9df65bd5a4732923b0b67c234641cf0",
+      "status": "written",
+      "analysis_evidence": "日志 \"dashclustorModule_tireFrontWheelLeakage,pressure\" 打印 param_1 line 0x520；调用 m_signal_tireFrontWheelLeakage(this, param_1)。"
     },
     {
       "address": "0x2e324",
@@ -8573,9 +8613,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_tireRearWheelLeakage",
       "relative_path": "functions/0x2e324.c",
-      "sha256": "cfbe696723c37803297e56d35b922d71707e1a67467423ec7dbbf41f8fb92c58",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4234a05b090a560d0ac8b0fc1c2e2fe3eea3ec227e3e3083325c67194c3cd44c",
+      "status": "written",
+      "analysis_evidence": "日志 \"dashclustorModule_tireRearWheelLeakage,pressure\" 打印 param_1 line 0x524；调用 m_signal_tireRearWheelLeakage(this, param_1)。"
     },
     {
       "address": "0x2e408",
@@ -8584,9 +8624,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_triBleAddrMatch",
       "relative_path": "functions/0x2e408.c",
-      "sha256": "9ca09808375f372267ea75e62199b0cdf0fbc5e10815a56f7c9cddb080daf5ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3c1afb1ecae2e5bee28e38aa99174487c8b3bd23e9d1f8187f7ee2357a966207",
+      "status": "written",
+      "analysis_evidence": "uVar2=param_1；日志 \"trigger match: \" 打印 uVar2、param_1>>4、uVar2&0xf line 0x52f；uVar2!=0 时 if (param_1>>4==1) 且 *(this+0x4b8)!=0 调 BleControl::adapterFrontWheelDevice(*(this+0x4b8))；else if ((uVar2&0xf)==1 && *(this+0x4b8)!=0) 调 BleControl::adapterRearWheelDevice(*(this+0x4b8))。"
     },
     {
       "address": "0x2e520",
@@ -8595,9 +8635,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::dashclustorModule_canBleAddrMatch",
       "relative_path": "functions/0x2e520.c",
-      "sha256": "ba918843c238986abbc0c4c5aa3ea1605e334754d05bd1db9e7fbb60779b0f63",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e422ea19de40dee072c700f39c3d946159a51e09534f793433297ca7334ffc8b",
+      "status": "written",
+      "analysis_evidence": "日志 \"can match: \" 打印 param_2[1]-*param_2 line 0x550；若 param_2[1]-*param_2==8，则将前 4 字节拷入 local_38、后 4 字节拷入 local_34，随后 *(this+0x4b8)!=0 时调用 BleControl::setAddr(*(this+0x4b8),(char*)local_38,local_34)。"
     },
     {
       "address": "0x2e638",
@@ -8606,9 +8646,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::get_dashclutorModule_btphoneInfo",
       "relative_path": "functions/0x2e638.c",
-      "sha256": "3b7d553a043a1dda71ff1f1ea1b324ab38114386a7664532fb07abb9b462e848",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99b367511fcd5e206869a225a419d51eb06e4c693d947711ff7c35e3248724db",
+      "status": "written",
+      "analysis_evidence": "日志读取 in_r1+0x10/0x11/0x12/0x13/0x14/0x18/0x24（行号 0x56e/0x56f/0x570）；最后 memcpy(in_r0, in_r1+0x10, 0x420)。"
     },
     {
       "address": "0x2e888",
@@ -8617,9 +8657,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::get_dashclutorModule_btdeviceInfo",
       "relative_path": "functions/0x2e888.c",
-      "sha256": "d98b8802936da26d9ac7e288560f2e78471c029500dbc8232ec7955a8185d7d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3aa9a38785fcf03db9d0f7804ce0e8d5962992097fc9cae391f7905f516202d6",
+      "status": "written",
+      "analysis_evidence": "日志读取 in_r1+0x430/0x431/0x432/0x433/0x434 及 QString +0x488/+0x480/+0x484（行号 0x57c/0x57e/0x57f）；*in_r0=*(undefined4*)(in_r1+0x430)，*(in_r0+1)=*(undefined1*)(in_r1+0x434)；std::string 构造 in_r0+2/+8/+0xe 分别来自 in_r1+0x438/+0x450/+0x468；in_r0[0x14/0x15/0x16] 取 *(in_r1+0x480/0x484/0x488) 并 QtPrivate::RefCount::ref。"
     },
     {
       "address": "0x2eb48",
@@ -8628,9 +8668,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::get_dashclutorModule_bletpmsFrInfo",
       "relative_path": "functions/0x2eb48.c",
-      "sha256": "b4298e4303de8a62c378762097f5c13ad37a5233be4f0aa0ae588fcca4bd627a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52b743c29a1f6346a26caa09c9011053266bcba1d2eceb7da0604d3b00efe97a",
+      "status": "written",
+      "analysis_evidence": "日志 \"BLE FRtpms info:\" 打印 in_r1+0x48c/+0x490/+0x494/+0x498 line 0x58b；依次写出 *in_r0=*(in_r1+0x48c)、in_r0[1]=+0x490、in_r0[2]=+0x494、in_r0[3]=+0x498。"
     },
     {
       "address": "0x2ec50",
@@ -8639,9 +8679,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::get_dashclutorModule_bletpmsRrInfo",
       "relative_path": "functions/0x2ec50.c",
-      "sha256": "c0545408d38e55cb8e5091637845820afe5a907b15ad5bf13b0a50041abf9268",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6197ca0f7e6e9721ada7a146b55ae8683c35e0cdb84b37b4739191cf8c73f17",
+      "status": "written",
+      "analysis_evidence": "日志 \"BLE RRtpms info:\" 打印 in_r1+0x49c/+0x4a0/+0x4a4/+0x4a8 line 0x597；依次写出 in_r0[0..3] 对应这四个字段。"
     },
     {
       "address": "0x2ed58",
@@ -8660,9 +8700,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::initial",
       "relative_path": "functions/0x2ef68.c",
-      "sha256": "4a2ec8ea9cd4e97eccd61216c3c3abaea8471e3cdfb664e4b9dca2eb4d6f09e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c3cfefe5f2d7c2c261ac2fc8aa1e76bb4b72b8777269fc17a9fc4c2cc752b4c",
+      "status": "written",
+      "analysis_evidence": "日志 \"initial\" line 0x5e4 后调用 DashClustorModule::dashclustor_init(this)，随后 return 0。"
     },
     {
       "address": "0x2f040",
@@ -8671,9 +8711,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorPlugin::startup",
       "relative_path": "functions/0x2f040.c",
-      "sha256": "0b02deea3a0cb595cab103eac1c8df52d05d607d03e09fd85374bde77baf201a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ca7d4ea0056eff3420e6b42e5fd93a0297a9b5c3df20dac43e271dc6e8f8d5d",
+      "status": "written",
+      "analysis_evidence": "this_00=*(DashClustorModule**)(this+0x10)；为空 return 0xffffffff；否则打印 \"initial\" line 0x5e4（内联自 initial）并调用 DashClustorModule::dashclustor_init(this_00)，return 0。"
     },
     {
       "address": "0x2f050",
@@ -8682,9 +8722,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorModule::final",
       "relative_path": "functions/0x2f050.c",
-      "sha256": "22f57f79d0a9f68217c19b18cfb2432952315c36f581bdef1e7cc044cc40bcfb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b2d4418428c1ecce6c5cc4a7b34b286826ca5be4c5531e9a12acb190e39d9b1",
+      "status": "written",
+      "analysis_evidence": "日志 \"final\" line 0x5f3 后 return 0，无其他调用。"
     },
     {
       "address": "0x2f118",
@@ -8693,9 +8733,9 @@
       "mode": "Thumb",
       "qualified_name": "DashClustorPlugin::final",
       "relative_path": "functions/0x2f118.c",
-      "sha256": "b5c7011ae7f478ff8b0f89ab5b6967ca01fbc0f930c6aa7ccdd90ad1f6604b08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca0e08f272bf3a2936a1ce5838f339febf141272dcf45885ad29219b4c2a252e",
+      "status": "written",
+      "analysis_evidence": "if (*(int*)(this+0x10)!=0) DashClustorModule::final()；return 0。"
     },
     {
       "address": "0x2f126",
@@ -8972,9 +9012,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2f2be.c",
-      "sha256": "747dfbb6d3eea4e39bb42655c2d87343c0c06af7f4b5cbc7292fe011e53383b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "46f5c8abe2848b43b8a1d8ad5c9130d24735274aa026c556b6cf3e47c4617edb",
+      "status": "written",
+      "analysis_evidence": "puVar1=operator_new(0x28)；依次赋值 puVar1[0..9]=param_2[0..9]（共 10 个 dword=40 字节）；*param_1=puVar1。"
     },
     {
       "address": "0x2f2e2",
@@ -8982,9 +9022,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2f2e2.c",
-      "sha256": "d404fab9dd464a2d3e807aa29be8a7aca9f3390aa8c947392dc481d10d25d69a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e2a4c3e0becbe6f5f683aa0aba444ee1484717d98cdcbdf9b7a47b1298eeefc",
+      "status": "written",
+      "analysis_evidence": "puVar1=operator_new(0x28)；依次赋值 puVar1[0..9]=param_2[0..9]；*param_1=puVar1。"
     },
     {
       "address": "0x2f306",
@@ -9024,8 +9064,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002f350）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2f348 ldr r0,[r0,#0xc]；0x2f34a cbz r0,0x2f352；0x2f34c ldr r3,[r0]；0x2f34e ldr r3,[r3,#0x10]；0x2f350 bx r3；0x2f352 bx lr。0x2f350 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2f348 ldr r0,[r0,#0xc]；0x2f34a cbz r0,0x2f352；0x2f34c ldr r3,[r0]；0x2f34e ldr r3,[r3,#0x10]；0x2f350 bx r3；0x2f352 bx lr。0x2f350 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2f348 ldr r0,[r0,#0xc]；0x2f34a cbz r0,0x2f352；0x2f34c ldr r3,[r0]；0x2f34e ldr r3,[r3,#0x10]；0x2f350 bx r3；0x2f352 bx lr。0x2f350 是经对象虚表槽 +0x10 的删除器间接尾跳，目标由被管理对象实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002f350. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2f354",
@@ -9038,8 +9086,16 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x0002f386）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2f358 cmp r4,#1；0x2f35e beq 0x2f370；0x2f370 ldrd r3,r1,[r1,#8]；0x2f374 asrs r4,r1,#1；0x2f376 add.w r0,r2,r1,asr #1；0x2f37a lsls r1,r1,#0x1f；0x2f37e ldrmi r2,[r2,r4]；0x2f384 ldrmi r3,[r2,r3]；0x2f386 bx r3。0x2f386 是经 Qt 槽对象保存的成员函数指针与对象指针的间接尾跳，目标由连接时注册的槽函数决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2f358 cmp r4,#1；0x2f35e beq 0x2f370；0x2f370 ldrd r3,r1,[r1,#8]；0x2f374 asrs r4,r1,#1；0x2f376 add.w r0,r2,r1,asr #1；0x2f37a lsls r1,r1,#0x1f；0x2f37e ldrmi r2,[r2,r4]；0x2f384 ldrmi r3,[r2,r3]；0x2f386 bx r3。0x2f386 是经 Qt 槽对象保存的成员函数指针与对象指针的间接尾跳，目标由连接时注册的槽函数决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2f358 cmp r4,#1；0x2f35e beq 0x2f370；0x2f370 ldrd r3,r1,[r1,#8]；0x2f374 asrs r4,r1,#1；0x2f376 add.w r0,r2,r1,asr #1；0x2f37a lsls r1,r1,#0x1f；0x2f37e ldrmi r2,[r2,r4]；0x2f384 ldrmi r3,[r2,r3]；0x2f386 bx r3。0x2f386 是经 Qt 槽对象保存的成员函数指针与对象指针的间接尾跳，目标由连接时注册的槽函数决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002f386. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2f3b2",
@@ -9047,9 +9103,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2f3b2.c",
-      "sha256": "6ebecf270abcfa4ed9f025f212704be1f27106d528937760ee30cf28fbc768df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dfdfcf166439f0cf127dd949213718cd0b78edadc5ac43450029b7bd3bb66c8d",
+      "status": "written",
+      "analysis_evidence": "iVar1=*(param_1+8)，pDVar2=param_1+*(param_1+0xc)*4+0x10；循环逆序检查 *(void**)pDVar2 非空时 operator_delete(*(void**)pDVar2,0x12c(300))；最后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x2f3e6",
@@ -9057,9 +9113,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2f3e6.c",
-      "sha256": "471ea8139c17930da98dc1b6bb4c975effa229ea80d36548f4d7a50445c5c502",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "669fdf0e7fd81e424ab3ccbd4bf1533caf564f95d400210ee06130b5cc031f55",
+      "status": "written",
+      "analysis_evidence": "与 0x2f3b2 同构，元素非空时 operator_delete(*(void**)pDVar2,4)；最后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x2f418",
@@ -9067,9 +9123,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2f418.c",
-      "sha256": "19e3010c772ca336461f9dd4d8def722202bfa659fb3d6536dc4f7ee0cfbf7cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee5b43a31c1c2eed611879f512cc908f1371f66b62e872e6723c83ae847d5a45",
+      "status": "written",
+      "analysis_evidence": "与 0x2f3b2 同构，元素非空时 operator_delete(*(void**)pDVar2,0x28)；最后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x2f44a",
@@ -9077,9 +9133,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2f44a.c",
-      "sha256": "a73d2479a0597876e2b10712222cdc5e921af4f2cc4394a536e988fb9d77b404",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a328277e39e08a7fe8d4db27e16fe126ab464e5cbf7eeb627221d78d26368cf",
+      "status": "written",
+      "analysis_evidence": "与 0x2f3b2 同构，元素非空时 operator_delete(*(void**)pDVar2,0x28)；最后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x2f47c",
@@ -9087,9 +9143,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2f47c.c",
-      "sha256": "80c54f2bd6152932fddef3f5daaa0747f4a82054261206e260b0fb3bca3f5a16",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "730704a158f25352702eb40ad4b50a6956c1f013c5fde74ea654eb35b6f2a3d3",
+      "status": "written",
+      "analysis_evidence": "与 0x2f3b2 同构，元素非空时 operator_delete(*(void**)pDVar2,8)；最后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x2f4ae",
@@ -9097,9 +9153,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2f4ae.c",
-      "sha256": "505f085d38412be541836158d7913fab094b901f9345222a065988763a165f3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "51aee81e39e2ae95ab2727f629f36d0a4cb85ef903bd205c560f7f25d6f28b75",
+      "status": "written",
+      "analysis_evidence": "与 0x2f3b2 同构，元素非空时 operator_delete(*(void**)pDVar2,0x144)；最后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x2f4e2",
@@ -9118,9 +9174,9 @@
       "mode": "Thumb",
       "qualified_name": "QString::operator+=",
       "relative_path": "functions/0x2f51c.c",
-      "sha256": "35522f60fb9420827aebb46cea97c4bf1d9bc3e2c2ba17eda18e5e99938ffac6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1d9d33054737b302e1c8d2607451e0db107953708e4852012bbcc3c3d00c9744",
+      "status": "written",
+      "analysis_evidence": "puVar2=*(uint**)this；若 *puVar2>1 或 (puVar2[2]&0x7fffffff) < puVar2[1]+2 则调用 ::QString::reallocData(this, puVar2[1]+2)；写 *(iVar4+4)=len+1，*(undefined2*)(iVar4+len*2+dataOffset)=param_2，下一字写 0；返回 this。"
     },
     {
       "address": "0x2f55a",
@@ -9139,9 +9195,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_bt_SetState",
       "relative_path": "functions/0x2f56a.c",
-      "sha256": "c8fe768810b852ac61f0713f23209b7bfa6b3a75299ef9c25afb65075dc7d858",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4fe828aff781fac0ef62c364f288ee6f1c40afe584c19e7fa1531a261d55f10c",
+      "status": "written",
+      "analysis_evidence": "实现为 (*(code*)&LAB_00026a54)(*(undefined4*)(param_1+0x4d0))，其中 param_1 实际为 Api_BtPhone 实例。"
     },
     {
       "address": "0x2f572",
@@ -9150,9 +9206,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_bt_GetStateOn",
       "relative_path": "functions/0x2f572.c",
-      "sha256": "ac3d232450d8ed86dc44b58e21fac2ba1bfa8e309f511e744fabe34a7a472692",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e07e2de0892b811d0cd428ca4081e91e8fbd22c66ebd1f0d42201d4f799dff20",
+      "status": "written",
+      "analysis_evidence": "实现为 (*(code*)&LAB_00026a54)(*(undefined4*)(this+0x4d0), *param_1)。"
     },
     {
       "address": "0x2f57c",
@@ -9171,9 +9227,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btphone_RemoveBond",
       "relative_path": "functions/0x2f588.c",
-      "sha256": "0f14bb3679240d58fd4e5f019364589f73f29f6b3d0939fecaea8055c87dd95f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d7548d358151f383a307b725f7434b36b050b501236b0d4f4736a75e06987aa",
+      "status": "written",
+      "analysis_evidence": "if (*(int*)(param_1+0x4d0)==0 || BlueToothModule::IsBtServiceEable()==0) return 1；否则 return BlueToothModule::btRemoveBond(*(_BTAddr**)(param_1+0x4d0))。"
     },
     {
       "address": "0x2f5ae",
@@ -9202,9 +9258,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btphone_control_a2dp_connect",
       "relative_path": "functions/0x2f5ee.c",
-      "sha256": "a3a04d7f5482b2a8be9ef5d96691dae38615274ee50e1f32b19f783d61a44535",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04860938f4304a57303e98fdd9c5258aaeea1ecb53171c205252c7a742099d80",
+      "status": "written",
+      "analysis_evidence": "if (param_1) 调用 BlueToothModule::btClearIMDenyConnection()；else 调用 BlueToothModule::btSetDisconnectAndDenyA2dp()。"
     },
     {
       "address": "0x2f5fc",
@@ -9213,9 +9269,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btphone_confirm_btPair",
       "relative_path": "functions/0x2f5fc.c",
-      "sha256": "90ebb48d3c156c03307eaa8569aa592440f41076f22204999d3a1fe1f83432e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c029a9d320de32c6d8430b313ff72bf85386cbc89901fdbcdf626d1b8b7b57ec",
+      "status": "written",
+      "analysis_evidence": "实现为 (*(code*)&LAB_000267a4)(*(undefined4*)(param_1+0x4d0), param_2)，其中 param_1 实际为 Api_BtPhone 实例。"
     },
     {
       "address": "0x2f604",
@@ -9313,9 +9369,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2f73c.c",
-      "sha256": "09b766ea29c605f5947bc87eb7391305ddf1259a083b7e26b3bdcf0acc9818e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3745c3f13ad07f3d91b69a12795126433841bcd20cadbaca535dbfe9e32f0e9",
+      "status": "written",
+      "analysis_evidence": "puVar1=(undefined4*)(param_3-4)；循环 for (; param_1!=param_2; param_1=param_1+1) { puVar1++; this=(RefCount*)*puVar1; *param_1=this; QtPrivate::RefCount::ref(this); }。"
     },
     {
       "address": "0x2f758",
@@ -9359,9 +9415,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2fa28.c",
-      "sha256": "5d8f173bb17b1cbfb5febcc0d93300065199afb7f66adbed5cd3e1c54f74d957",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4eb862915884fe371c07a88f156ac7e39bdb2e3a5b7c07a995ae8e8510692839",
+      "status": "written",
+      "analysis_evidence": "QString::fromUtf8((QString*)param_1,(char*)param_2,-1)；QString::append((QString*)param_1)；return param_1。"
     },
     {
       "address": "0x2fa4e",
@@ -9379,9 +9435,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2fa72.c",
-      "sha256": "503fec5acd71a85d6e470aa77137dd8737f0c98dfe4cde9951c243f01ad99973",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d016b655d105c68c39021de2f6ca47a6ae8bea5bc08e3d1d5817a1c5eb66a0ce",
+      "status": "written",
+      "analysis_evidence": "从 *(param_1+8) 到 *(param_1+0xc) 逆序 this-=4 调用 QString::~QString((QString*)this)；最后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x2faa0",
@@ -9390,9 +9446,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::transFormTime",
       "relative_path": "functions/0x2faa0.c",
-      "sha256": "d99136e95910c68f1fbbf6f816c37ece68df3859d0fb9cfddfd7643ac7a9c2af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d715739f325c150a2fa4aa1bebbf8c0c7019fe85019dafec541ade44bf01d5b",
+      "status": "written",
+      "analysis_evidence": "输出先置为 QArrayData::shared_null；循环 iVar5=3 次、除数 iVar4 初值 0xe10(3600) 每轮 __aeabi_idiv(...,0x3c)；每轮用 __aeabi_ldivmod 取商 iVar1，QString::operator+= 追加 '0'+iVar1/10 与 '0'+iVar1%10 两位字符并 operator= 回写；当 iVar4>0x3b 时追加 ':'；每次用 iVar4*iVar1 从余数中扣除。"
     },
     {
       "address": "0x2fba4",
@@ -9401,9 +9457,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::playingTimeUpdate",
       "relative_path": "functions/0x2fba4.c",
-      "sha256": "f76a425ed21fd65e0616101baf9bdcd66737980153e91f95ebd2e6299de53908",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6dc7985577a9e2511ac5a1e289a624f59c6f9d7f72778821daa79f10f21bb11a",
+      "status": "written",
+      "analysis_evidence": "__aeabi_ldivmod 对两个 64 位参数除以 1000 得秒；两次调用 transFormTime(...) 生成两个 QString；QString::fromUtf8((QString*)local_24, \"/\", -1) 经 QString::append 与 QString::append 拼接；RefCount::ref 后 m_signal_playingTime(pAVar1,(QString*)local_24)；逐个析构临时 QString。"
     },
     {
       "address": "0x2fca8",
@@ -9531,9 +9587,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2fdd8.c",
-      "sha256": "98a91f3fd279e2587ec907c161fd975b22f6a55c31f50aa98c180bd357d1eac8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc937c0a921b27d5cd86737622fda3d20862751cfa29b06f755a196e1f08e0d4",
+      "status": "written",
+      "analysis_evidence": "QBasicAtomicOps<4>::deref(param_1+1) 为假时调用 (*(code*)param_1[2])(param_1)；QBasicAtomicOps<4>::deref(param_1) 为假时 operator_delete(param_1)。"
     },
     {
       "address": "0x2fdfe",
@@ -9572,9 +9628,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper_grow",
       "relative_path": "functions/0x2fee0.c",
-      "sha256": "c69e91d3aa58caa04ed60bcbb12b1abe645d8d2d6885c2ce1c5f23148ee95f00",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de7fbda476d2949fe9d212bda102d8575173c660c34ca47018ab8d2857c43848",
+      "status": "written",
+      "analysis_evidence": "iVar3=*(this)+0x10+*(*(this)+8)*4（旧元素起点）；QListData::detach_grow(this,&local_1c)（local_1c=param_1 插入位置、iStack_18=param_2 数量）；两次调用 FUN_0002f73c 搬移前后段 QString 指针并递增引用；QtPrivate::RefCount::deref(this_00)==0 时调用 FUN_0002fa72(this_00) 释放旧块；返回 *(this)+0x10+(local_1c+*(*(this)+8))*4。"
     },
     {
       "address": "0x2ff58",
@@ -9642,9 +9698,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x301dc.c",
-      "sha256": "e6c895b9b46cc83a31a6d0ab68dde5fef95d45457be719fc80f05448391477e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "751c582d53f80b2873b74a28a94dd2ad04df9e601e6e0deb9dd2f9d7dbe9b03c",
+      "status": "written",
+      "analysis_evidence": "调用 __dynamic_cast(*in_r1,&spappframework::Module::typeinfo,&InfoModulePlugin::typeinfo,0)；转换成功后用 QBasicAtomicOps<4>::ref 递增 QObject 引用计数并写入结果第二字，失败置空；旧引用经 FUN_0002fdd8 释放。"
     },
     {
       "address": "0x30284",
@@ -9652,9 +9708,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x30284.c",
-      "sha256": "b3d1066214513742ecd8f07e600e64b718850f7ed2794654be14e7ff1e3fd23d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "277c85cac8978abbff2efe9f31d4333737da3637fe4317c384e37ea6298fe7af",
+      "status": "written",
+      "analysis_evidence": "调用 __dynamic_cast(*in_r1,&spappframework::Module::typeinfo,&BlueToothModulePlugin::typeinfo,0)；成功后用 QBasicAtomicOps<4>::ref 递增 QObject 引用计数，失败置空；旧引用经 FUN_0002fdd8 释放。"
     },
     {
       "address": "0x3032c",
@@ -9683,9 +9739,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<_BtBondedDevice>::detach_helper_grow",
       "relative_path": "functions/0x303d8.c",
-      "sha256": "99a5c00ccc73d566008b8f784682e4fe8fe15e2f5b407f0e2cadddce109d52b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5d14c6fba2dfad14ef99ba685575d82e2051a8d4505b311eca19e639ddf0861",
+      "status": "written",
+      "analysis_evidence": "调用 QListData::detach_grow，随后两次 node_copy 搬移原区间至新存储，QtPrivate::RefCount::deref 计数归零时调用 FUN_0002f47c 释放旧数组。"
     },
     {
       "address": "0x304aa",
@@ -9744,9 +9800,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<BtPhoneHistoryRecord>::detach_helper_grow",
       "relative_path": "functions/0x30628.c",
-      "sha256": "83bd0e92442173f27364833dbc5f5e09bb11d79aa0684b15852bd0a698e5f697",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d9769001cae2a433ba88dd944993d064d3f83f22bc12c2ad6df4109efca01d72",
+      "status": "written",
+      "analysis_evidence": "调用 QListData::detach_grow，随后两次 node_copy 搬移原区间，QtPrivate::RefCount::deref 归零时调用 FUN_0002f4ae 释放旧数组。"
     },
     {
       "address": "0x306fc",
@@ -9775,9 +9831,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<BtPhonebookRecord>::detach_helper_grow",
       "relative_path": "functions/0x307b2.c",
-      "sha256": "ec26624ec2af1bed3f7b3c8dd1ba542df5ea21185382b93977050e75c031c57a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8c39047c9dbc552c0a8431033a8e72a1ff26ac337df16dd84df9e25ca4709e1f",
+      "status": "written",
+      "analysis_evidence": "调用 QListData::detach_grow，随后两次 node_copy 搬移原区间，QtPrivate::RefCount::deref 归零时调用 FUN_0002f3b2 释放旧数组。"
     },
     {
       "address": "0x30886",
@@ -9796,9 +9852,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<_BtBondedDeviceInfo>::node_copy",
       "relative_path": "functions/0x308e2.c",
-      "sha256": "9b53b20124710b8ac5d16ff504f9f86009b67242430dd709051ecd66844d7bda",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21f121c8eab6907d1cbea83fc17599057492ee6584e2a97aa3fe9aac757e8a27",
+      "status": "written",
+      "analysis_evidence": "循环 operator_new(0x28) 后按 puVar5[0..9] 逐字段复制并写回 *param_1；签名标注为 QList<_BtBondedDeviceInfo>::node_copy。"
     },
     {
       "address": "0x30940",
@@ -9807,9 +9863,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<_BtBondedDeviceInfo>::detach_helper_grow",
       "relative_path": "functions/0x30940.c",
-      "sha256": "e33723e39035ccb6e91084d7219032562e983fd5ab0d155d6f32cc0a17038256",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b4f301ca0b1b12779e2750d5950217405eb22aac5f8ca9943496d00f1c44b54",
+      "status": "written",
+      "analysis_evidence": "调用 QListData::detach_grow，两次 node_copy 搬移原区间，QtPrivate::RefCount::deref 归零时调用 FUN_0002f418 释放旧数组。"
     },
     {
       "address": "0x30a12",
@@ -9818,9 +9874,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<_BtBondedDeviceInfo>::prepend",
       "relative_path": "functions/0x30a12.c",
-      "sha256": "7f1fda9f3bc2efbab06750a5c851a43860bfbcbeb5470d6d45de930c8aa55bf2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0836fc8671ae29571845cdc66515852cbdb0c0e6a3ea0214d9c77f4dfcbd0592",
+      "status": "written",
+      "analysis_evidence": "若 **(uint**)this < 2 直接调用 QListData::prepend，否则调用 detach_helper_grow(this,0,1)；随后 FUN_0002f2be(target,param_1) 写入新元素。"
     },
     {
       "address": "0x30a6c",
@@ -9839,9 +9895,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<BtFoundDeviceInfo>::node_copy",
       "relative_path": "functions/0x30ac8.c",
-      "sha256": "70a241a0249fc2c1a536708b36a0d3f698538e65f9292757606a19b4a000b25b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e5b1ccb58f5e706a6bdd38fffabb76fc6e849abc66cce4118f90ace9026c02dd",
+      "status": "written",
+      "analysis_evidence": "循环 operator_new(0x28) 后按 puVar5[0..9] 逐字段复制到新节点并写回 *param_1；签名标注为 QList<BtFoundDeviceInfo>::node_copy。"
     },
     {
       "address": "0x30b26",
@@ -9850,9 +9906,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<BtFoundDeviceInfo>::detach_helper_grow",
       "relative_path": "functions/0x30b26.c",
-      "sha256": "30329d0bf989a0a06c8f73a7c856852ee06c024009631d4b3d1fc1bc2710fa36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f973a60c7d825e0bd77d4087e672557589785ae8a8ccada4d0acadd2637bfcc2",
+      "status": "written",
+      "analysis_evidence": "调用 QListData::detach_grow，两次 node_copy 搬移原区间，QtPrivate::RefCount::deref 归零时调用 FUN_0002f44a 释放旧数组。"
     },
     {
       "address": "0x30bf8",
@@ -9881,9 +9937,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<BtDeviceState>::detach_helper_grow",
       "relative_path": "functions/0x30c9c.c",
-      "sha256": "1df3def04bc077cf906b330a3868a2862061b6f39fd6d3b2584a3060e3609687",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6df0e610f5c85f0bd262506a78efc66fc110145a753f8ab53427ed7bfff441f2",
+      "status": "written",
+      "analysis_evidence": "调用 QListData::detach_grow，两次 node_copy 搬移原区间，QtPrivate::RefCount::deref 归零时调用 FUN_0002f3e6 释放旧数组。"
     },
     {
       "address": "0x30d6e",
@@ -9902,9 +9958,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<BtPhonebookRecord>::detach_helper",
       "relative_path": "functions/0x30dd2.c",
-      "sha256": "e6860a21d7a09073ec79e282820387c295c1668381806f759fe2243ae7555012",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87d5ab02865b7ec3323ef9557b7c669db9a17443523f638b1fdaa3eb34c44f1d",
+      "status": "written",
+      "analysis_evidence": "调用 QListData::detach，再以 node_copy 复制旧数组 [old+0x10+*8*4] 区间，QtPrivate::RefCount::deref 归零时调用 FUN_0002f3b2 释放旧数据。"
     },
     {
       "address": "0x30e2e",
@@ -9913,9 +9969,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<BtPhonebookRecord>::detach",
       "relative_path": "functions/0x30e2e.c",
-      "sha256": "d2a6a2a51c7fdc4b847f7c9076bcbca1410bba40c272765ffe7b67fb4b0fa78c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb514f5664bed0d23f69882cd0469ac698466ebd65748cd08226e69ec5dde747",
+      "status": "written",
+      "analysis_evidence": "先判断 **(uint**)this < 2 则直接返回；否则调用 QListData::detach + node_copy 全区间复制，deref 归零时调用 FUN_0002f3b2。"
     },
     {
       "address": "0x30e3e",
@@ -9964,9 +10020,9 @@
       "mode": "Thumb",
       "qualified_name": "QAlgorithmsPrivate::qSortHelper<QList<BtPhonebookRecord>::iterator,BtPhonebookRecord,bool(*)(BtPhonebookRecord,BtPhonebookRecord)>",
       "relative_path": "functions/0x30ec2.c",
-      "sha256": "d5b8b5ec72ee32f6a0f4d73594033f479bd714e420685b5db6b9958a32f6b733",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2194eeb78b61eb20f3c1fa1a2902e01c9cefc15647da1f67286315368b606ddd",
+      "status": "written",
+      "analysis_evidence": "函数体包含三数取中、memcpy 300 字节到栈缓冲的比较转接、std::swap<BtPhonebookRecord> 及递归 qSortHelper 调用，比较函数经 param_4 间接调用。"
     },
     {
       "address": "0x31090",
@@ -9984,9 +10040,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::sortPhoneBookData",
       "relative_path": "functions/0x310b0.c",
-      "sha256": "e682b44a618ed7594f28883348cfd5e79901e7f229705d35bcc0f746465f78d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f896d94d6744e004261e5f1e19ff579fd8890309bd8db4109ca568a3d54f8e9b",
+      "status": "written",
+      "analysis_evidence": "获取 begin/end 迭代器后调用 qSort<QList<BtPhonebookRecord>::iterator,bool(*)(BtPhonebookRecord,BtPhonebookRecord)>(...,comparePhoneBookData,...)。"
     },
     {
       "address": "0x310e8",
@@ -9995,9 +10051,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<_BtBondedDevice>::detach_helper",
       "relative_path": "functions/0x310e8.c",
-      "sha256": "aeb77189dc60701ccbe084a6acf2caf99e5415b6f3847aa58935650d35a6e48a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "68dd41057d67a686477281b34e8e00384dfef463ad079918c6036db0aca3c71c",
+      "status": "written",
+      "analysis_evidence": "调用 QListData::detach + node_copy 复制旧数组区间，QtPrivate::RefCount::deref 归零时调用 FUN_0002f47c 释放旧数据。"
     },
     {
       "address": "0x31144",
@@ -10016,9 +10072,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<BtFoundDeviceInfo>::detach_helper",
       "relative_path": "functions/0x31166.c",
-      "sha256": "41b5d6cd737ef70ae851e0569ee89f7537c081c0c4e1d71b5748db75493ee9d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e1198d54c7cbc8da1dd463a88e3f03841d7be2de75737069f26ba4ad2d63c88",
+      "status": "written",
+      "analysis_evidence": "调用 QListData::detach + node_copy 复制旧数组区间，QtPrivate::RefCount::deref 归零时调用 FUN_0002f44a 释放旧数据。"
     },
     {
       "address": "0x311c2",
@@ -10037,9 +10093,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<BtDeviceState>::detach_helper",
       "relative_path": "functions/0x311e4.c",
-      "sha256": "2851736e36c8a6f4ae29e7c431038e1757122a44c30966385d091c4e9d6bbf0b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8ca8b3ef93e2092926ebeca912ec3efa675c57cc418fb69248a7470c33e4a82d",
+      "status": "written",
+      "analysis_evidence": "调用 QListData::detach + node_copy 复制旧数组区间，QtPrivate::RefCount::deref 归零时调用 FUN_0002f3e6 释放旧数据。"
     },
     {
       "address": "0x31240",
@@ -10048,9 +10104,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<BtPhoneHistoryRecord>::detach_helper",
       "relative_path": "functions/0x31240.c",
-      "sha256": "80e722721d183043cd62b6b7632a856f8ea656867a957ba69c6d629dbdeddeb2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cfd0d566e5b9924fbdc1edac0dddb6e599bc1af5bee8601745c4269b3920bb7d",
+      "status": "written",
+      "analysis_evidence": "调用 QListData::detach + node_copy 复制旧数组区间，QtPrivate::RefCount::deref 归零时调用 FUN_0002f4ae 释放旧数据。"
     },
     {
       "address": "0x3129c",
@@ -10069,9 +10125,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::sortHistoryBook",
       "relative_path": "functions/0x312be.c",
-      "sha256": "c60830499fb0bb0bcac2bf6736a950b6a60fa57c6ae15c4227d17723ac0e2914",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cdf925cb24ea6b78018948054de5f9d16794be4493ff8ef22cd180f83a3d909b",
+      "status": "written",
+      "analysis_evidence": "遍历 *(this+0x4c0) 的 QList<BtPhoneHistoryRecord>，用 QString::fromUtf8 把新记录与 operator[] 取出的已有记录转成 QString，QString::compare(...,1) 为 0 即返回；全部不等时调用 append(...,&local_c)。"
     },
     {
       "address": "0x3134a",
@@ -10090,9 +10146,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::btGetLocalAddr",
       "relative_path": "functions/0x31360.c",
-      "sha256": "d179a0fb7301743c75b1e99b7ee55c02c6ba6a298e691273142135a490ecbcb8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c80a7500b6e12d01ca95c7d2e1843d94495cf814353080b66f61f2cfa9068d8",
+      "status": "written",
+      "analysis_evidence": "调用 BlueToothModule::btGetLocalAddress(*(this+0x4d0)) 写入 6 字节 QByteArray，逐字节 %02x 打印调试日志，QString::sprintf(this+0x4cc,\"%02x:%02x:%02x:%02x:%02x:%02x\",...)，再以 RefCount::ref 拷贝 QByteArray 调用 m_signal_local_addr。"
     },
     {
       "address": "0x31658",
@@ -10101,9 +10157,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btphone_getlocalName",
       "relative_path": "functions/0x31658.c",
-      "sha256": "f821bd1ded106c488d89fbc9958203de8287603f6d51c0e2cb04129e960db2fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7c5dfb5f680a801ee375403e80bd0b6780a5a1cdb7375e7c75f85458053b3d2d",
+      "status": "written",
+      "analysis_evidence": "要求 *(this+0x4d0)!=0、模块+0x40 字节为 0、BlueToothModule::IsBtServiceEable() 为真；调用 btGetLocalName 到 local_48 缓冲区，成功后 QString::fromUtf8 转换，QString::startsWith(QString(\"ZEEHO\"),1) 命中才 QTimer::stop、写入 this+0x3c 并 m_signal_local_bt_name；失败时字符串置 \"error\"。"
     },
     {
       "address": "0x31848",
@@ -10112,9 +10168,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btphone_getSignalLevel",
       "relative_path": "functions/0x31848.c",
-      "sha256": "89de63d79867310b4aa12c43d50af018a5a5af3808b64092058f100546b6d680",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "366f49df1dad75c0e757a8a7424b149df17e98dcc1f1d4a632a159d80cb50418",
+      "status": "written",
+      "analysis_evidence": "入口直接调用 m_signal_btSignalLevel，随后 QMessageLogger::debug 输出 \"api_btphone_getSignalLevel\"、行号 0x1e8，并以 QString::number(param_1) 拼接 \"str_signallevel:\"。"
     },
     {
       "address": "0x3195c",
@@ -10123,9 +10179,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btphone_getBatteryLevel",
       "relative_path": "functions/0x3195c.c",
-      "sha256": "0b88a6675889c6515d76c5908750387ac63fc3525fc0625ff016b2f2b5a49843",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7147578f6c94da5556233a953b2761940b4b1e8e3801ea60682e7f9bf5d7d39c",
+      "status": "written",
+      "analysis_evidence": "调试日志输出 \"api_btphone_getBatteryLevel\" 与 \"str_batterylevel:\"；函数末尾 *(int *)(this+0x4a8)=param_1 后调用 m_signal_btBatteryLevel。"
     },
     {
       "address": "0x31a7c",
@@ -10134,9 +10190,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btphone_getVersion",
       "relative_path": "functions/0x31a7c.c",
-      "sha256": "22779becb72c66b3eea8c710eb2104e6ede68c303274895e2920511cd4a4bbd0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "20a8437a15974a194c8e918fb7dbc095df7ce0b44c105d24ba8bffda8e7b9a59",
+      "status": "written",
+      "analysis_evidence": "条件 *(param_1+0x4d0)!=0 且 BlueToothModule::IsBtServiceEable()!=0 时调用 BlueToothModule::btGetVersion(*(param_1+0x4d0),param_2)；随后 QString::fromUtf8(...,param_2,-1) 并输出 QDebug，函数名注释为 QString Api_BtPhone::api_btphone_getVersion(unsigned char*, int)。"
     },
     {
       "address": "0x31b88",
@@ -10145,9 +10201,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::app_btphone_setscan",
       "relative_path": "functions/0x31b88.c",
-      "sha256": "0625aaaea1a833c2df331a4a436ea5dc358f887d1fd3dc299284c03b8631206a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7eab1585254fbbccd50105434d0196b0c8d3600ab5fe8f73116e7f066a15284",
+      "status": "written",
+      "analysis_evidence": "打印 \"Api_BtPhone::app_btphone_setscan\" 后，在模块非空且 IsBtServiceEable() 为真时调用 BleControl::getInstance()->stopScan()、usleep(100000)、BlueToothModule::btStartDiscovery()。"
     },
     {
       "address": "0x31cdc",
@@ -10156,9 +10212,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::app_btPhone_stopscan",
       "relative_path": "functions/0x31cdc.c",
-      "sha256": "1bc121df2834b11c780651eeef04dcb14174e21972a95e8a1d237ca631951c3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ef9b7cc10cbe50f8067c52049ea471c2fc3d5766b3a5600c93b952be41e7988",
+      "status": "written",
+      "analysis_evidence": "在 *(this+0x4d0)!=0 时调用 BlueToothModule::btCancelDiscovery()，再调用 BleControl::getInstance()->startScan()，并打印 \"Api_BtPhone::api_btPhone_stopscan\" 调试日志。"
     },
     {
       "address": "0x31d5c",
@@ -10167,9 +10223,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btPhone_getpairedlist",
       "relative_path": "functions/0x31d5c.c",
-      "sha256": "4c78733425fb26b3aa29d0bb08e036a2750c22030056d80a1e6ada471e2acbdb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ce1d1f2f3541efc1d0cba05e0c5e1b2b6d855218b8d573c3896d5487c6cd686",
+      "status": "written",
+      "analysis_evidence": "遍历 *piVar1（btGetBondedDevicelist 返回的列表），每条按 0x28 字节复制 10 个 dword 到 local_50，state==2 时 prepend 否则 append 到由 in_r0 指向的结果列表；日志经 QString::fromLocal8Bit_helper(&uStack_4c+2) 与 QByteArray::toHex 输出；*piVar1==0 时写 in_r1+0x501=0、+0x5c=0、+0x60=9 并调用 m_signal_btConnectStatus。"
     },
     {
       "address": "0x31eec",
@@ -10178,9 +10234,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btphone_setconnect",
       "relative_path": "functions/0x31eec.c",
-      "sha256": "1112f98ce1c22a7442af9069b606e5f1c15caace3ad5c781e02c766cae5df1a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d339b37e692982ae844b7363095ad55eb2ef03713143d08e98331be27a6af45",
+      "status": "written",
+      "analysis_evidence": "模块存在且 IsBtServiceEable() 时：param_1==1 且 this[0x501]==0 时调用 btGetRemoteDeviceState，返回 0 走 BlueToothModule::btCreateBond（日志 \"CreateBond\"），否则依次 btConnectProfileHfp、btConnectProfileA2dp；this[0x501]!=0 时用 isSignalAddr(this,this+0x504,this+0x508,param_2) 判重，不同则拷贝 6 字节地址到 this+0x4f4、btDisConnectAll()、置 this[0x502]=1（日志 \"WaitConnect:btDisConnectAll\"）；param_1!=1 走 btDisConnectAll（日志 \"btDisConnectAll\"）；行号 0x2bf/0x2c8/0x2d0/0x2d4/0x2d7/0x2dc/0x2f8。"
     },
     {
       "address": "0x32434",
@@ -10189,9 +10245,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btPhoneGetIncomingCallNum",
       "relative_path": "functions/0x32434.c",
-      "sha256": "ae4ac6f19133a0f886e323f568c9bb432304bddbd991a7ce4f2f01b11fe2e95a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "898207dd2b4f06c3cce195652f2862e26b577ecf84421dd791f22ee2045c9a81",
+      "status": "written",
+      "analysis_evidence": "模块非空时以 BlueToothModule::btPhoneGetIncomingCallPhone() 取得号码缓冲，调用 btPhoneGetIncomingCallNum(*(param_1+0x4d0), buffer)，iVar2!=0 时 QDebug 输出 \"btPhoneGetIncomingCallNum call fail.\"（行号 0x3be）。"
     },
     {
       "address": "0x32524",
@@ -10200,9 +10256,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btPhoneGetOutgoingCallNum",
       "relative_path": "functions/0x32524.c",
-      "sha256": "c3717e7770ca763f60750113aec9f8cee09c6953285a22624db6b92d8029d4a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c16b99f6b5001d58008981193e65e4c8183056069c2831abeb84e73caf3f6a4a",
+      "status": "written",
+      "analysis_evidence": "模块非空时以 BlueToothModule::btPhoneGetOutgoingCallPhone() 取得号码缓冲，调用 btPhoneGetOutgoingCallNum(*(param_1+0x4d0), buffer)，iVar2!=0 时输出 \"btPhoneGetOutgoingCallNum call fail.\"（行号 0x3d5）。"
     },
     {
       "address": "0x32614",
@@ -10211,9 +10267,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_getCalltime",
       "relative_path": "functions/0x32614.c",
-      "sha256": "67b71c2744856040dd76e19d4b3dc6f87de486e36da0ee05b9c8203e2f58c406",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "03920c70d5afc7100b7651542bf4b031a522241fb8b6dbfd0c70ad2fe9562fd4",
+      "status": "written",
+      "analysis_evidence": "取 *(*(in_r1+0x4d0)+0x48) 事件指针，判断 *(event+0xa0)==0x104，读 *(event+0xa4) 秒数，经 __aeabi_uidivmod 0xe10/0x3c 拆时、分并用 QTime::toString(\"hh:mm:ss\") 输出；否则打印 \"callEvent is not Progress...........\" 并构造 \"00:00:00\"。"
     },
     {
       "address": "0x327cc",
@@ -10222,9 +10278,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btphone_dial",
       "relative_path": "functions/0x327cc.c",
-      "sha256": "afaaab7758ed414e51fdbf8d31c43f53b9db6a25b0a9c9b0b11d328431dabb9c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7c883c6c25e9edd364cbbf83bbf42378426bd79428df3eb4d7b249b50f6aa2a",
+      "status": "written",
+      "analysis_evidence": "调用 btPhoneDial(*(param_1+0x4d0),param_2)，返回值==0 时输出 \"btPhoneDial ok....\"，否则输出 \"btPhoneDial failed....\"（行号 0x3f5/0x3f7）。"
     },
     {
       "address": "0x32884",
@@ -10233,9 +10289,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btphone_AcceptCall",
       "relative_path": "functions/0x32884.c",
-      "sha256": "282a3bc2c2b5508d1c29fb2831aef8f0e5e7db3f439902a34034d42a1c52b35b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dcdf073fed1f15b44dc18e62934a4b6dabb02fd0bcd954b7fdf403f65120daad",
+      "status": "written",
+      "analysis_evidence": "调用 btPhoneAcceptCall(*(param_1+0x4d0))，返回 0 输出 \"btPhoneAcceptCall ok....\"，否则 \"btPhoneAcceptCall failed....\"（行号 0x402/0x404）。"
     },
     {
       "address": "0x32940",
@@ -10244,9 +10300,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btphone_RejectCall",
       "relative_path": "functions/0x32940.c",
-      "sha256": "db406897c2c791299af13cd0d3a9839f28edd97a772a47740529c9123ada508a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d7cc5a414567acdc513e7b2715f03cb9a4a4b6a3abb694292135c7d9c972ce72",
+      "status": "written",
+      "analysis_evidence": "调用 btPhoneRejectCall(*(param_1+0x4d0))，返回 0 输出 \"btPhoneRejectCall ok....\"，否则 \"btPhoneRejectCall failed....\"（行号 0x40d/0x40f）。"
     },
     {
       "address": "0x329fc",
@@ -10255,9 +10311,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::app_btphone_bookdown",
       "relative_path": "functions/0x329fc.c",
-      "sha256": "f44faf6139bdd4ade3f59269833f78d11d1aac60031aecbe0c899d0ac7d7c915",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "86c0168ae93abfe4042acaff00b870b9cf5176a310d7df2347f091ec00d0a67e",
+      "status": "written",
+      "analysis_evidence": "打印 \"app_btphone_bookdown.......\" 与 param_1[0x44]；当 param_1[0x44]!=0 || param_1[0x48]==0 时，拷贝构造 QList<BtPhonebookRecord>(this+0x4c8) 并调用 m_signal_btphone_append_book。"
     },
     {
       "address": "0x32ac4",
@@ -10266,9 +10322,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::get_btphone_stateComing",
       "relative_path": "functions/0x32ac4.c",
-      "sha256": "b4346402b151280c8e353d7b43e2bb11a7f22671dbbfab3986a84b8ad969d4f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "781f443ba8195164e9b2601a7b94d2943e059018721e08140a983fe89ecc595b",
+      "status": "written",
+      "analysis_evidence": "函数体只有 QMessageLogger::debug 与 QDebug::operator<< 依次打印 \"get_btphone_stateComing\"、行号 0x42a、param_2（BtServiceEvent 值）与 endl，无分支或状态写入。"
     },
     {
       "address": "0x32b58",
@@ -10277,9 +10333,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::connectedSuc",
       "relative_path": "functions/0x32b58.c",
-      "sha256": "d84896dca0d78ad93c716e4f52309a999d443e81a09e63f4bd10e26a0c169a7a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2379743e0daf6305e03e8f061777e638baaf9177c7da090e5644edb2897ef86",
+      "status": "written",
+      "analysis_evidence": "条件 this[0x501]==0 时，调试输出 \"connectedSuc\" 与 \"QByteArray addr\"+toHex；写 *(this+0x5c)=2、this[0x501]=1，RefCount::ref 后调用 m_signal_btphone_both_connect(this,&addr)、m_signal_btConnectStatus、m_signal_btBatteryLevel。"
     },
     {
       "address": "0x32c38",
@@ -10288,9 +10344,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btphone_getPairedList",
       "relative_path": "functions/0x32c38.c",
-      "sha256": "db7c40c3d6a13e773943218bf1808b85a9c5030c36089367c2a91c5fb3f8f19f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6369484e784131a2bfb93e23c70f6a11e0e811f92b5b680a7f069dc96c88372d",
+      "status": "written",
+      "analysis_evidence": "模块非空且 IsBtServiceEable() 后调用 BlueToothModule::btGetBondedDevicelist；param_1==0 分支 QList<_BtBondedDevice>::append(this+0x4bc,...) 并按 *(*(device+4)+0x24)==2 拷贝 6 字节到 this+0x504、构造 QByteArray 调 connectedSuc，结尾 m_signal_btPairedlist(...,0)；else 分支 append 到 local_50 并 m_signal_btPairedlist(...,1)；日志串含 \"btGetBondedDevicelist get null.\"、\"btGetBondedDevicelist deviceinfo is null.\"、\"num:state:name\"。"
     },
     {
       "address": "0x33150",
@@ -10309,9 +10365,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::moduleStateChanged",
       "relative_path": "functions/0x337d0.c",
-      "sha256": "6fac0e4de8427fe93811a9262e1c3ea36d490b9e4f8fdebc43beffbcbd6d0fc4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b89b4f6c8ee2d093d0198d7aa5521f62f6fad8391d544983c916595a3e320f40",
+      "status": "written",
+      "analysis_evidence": "QString::compare_helper(moduleName,\"bluetooth\",0xffffffff,1) 结果为 0 且 param_3==2 时调用 api_btphone_init(this)。"
     },
     {
       "address": "0x33808",
@@ -10340,9 +10396,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::comparePhoneBookData",
       "relative_path": "functions/0x33bd8.c",
-      "sha256": "9ef1aaf1d5a8dedbd9bc5500db10fde2b2e6921c4835dd6e752ca0e99a06b231",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "642a7ba4094d75f45ff5d7533028acd1e7f7f656853dcd926ebab47e9a413095",
+      "status": "written",
+      "analysis_evidence": "QString::fromUtf8 读取两个记录字符串，调用 getInstance/getPy 得到 QList<QString> aQStack_48/aQStack_44，循环 QList<QString>::operator[] 取值并用 FUN_0002f2b4 取字符串内容/长度比较，首处不同即返回比较结果；相同到末尾时以 iVar5<iVar8 返回长度顺序。"
     },
     {
       "address": "0x33d64",
@@ -10351,9 +10407,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::get_btphone_discover",
       "relative_path": "functions/0x33d64.c",
-      "sha256": "9546eef61c7ac98536ba1029b54fa57cebc480ad753a56922feeaedfa2d3036f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3775a792da4767caf4724e12db13b11703fdebc8008abee59ff0777bfb0c9b12",
+      "status": "written",
+      "analysis_evidence": "switch(param_3)：case 3 清空 this+0x4b4/0x4b8/0x4bc 三个 QList 并打印 ntBtDiscoveryStart；case 4 遍历 this+0x4b8 记录 state 后以 m_signal_btDiscover(this,0x11,1,1) 上报 tBtDiscoveryFinished；case 5 取 btGetBondedDevicelist 并拷贝 param_2 6 字节地址后调 api_btphone_setconnect(this,1,addr) 与 api_btphone_getPairedList(this,1)；case 6 调 api_btphone_getPairedList(this,1)；case 8 读 *(module+0x88) 设备信息与 btGetRemoteDeviceState，append 到 this+0x4c 名称列表/this+0x4b8/this+0x4b4，写 this+0x4ae 地址，m_signal_btDiscover(this,0x10,1,1)；case 0xc 置 this[0x74]=1、存地址到 this+0x80、getPairedList(1)、m_signal_btDiscover(this,0x15,1,1)；case 0xd 置 this[0x74]=0、getPairedList(1)、btSetScanModeDiscoverable()、m_signal_btDiscover(this,0x16,1,1)。"
     },
     {
       "address": "0x34bec",
@@ -10362,9 +10418,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::disConnectedSuc",
       "relative_path": "functions/0x34bec.c",
-      "sha256": "7afa79ad0a39096efc25c14b1dd46610c68c3f571807bd3e570dbbf2d5b7cfd6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5fa88ff8ca0de303b783a43cad1db979803eb3a8b00b55c0e68753c26fe26970",
+      "status": "written",
+      "analysis_evidence": "条件 (this[0x501]!=0)&&(this[0x47]==0)&&(this[0x46]==0) 时写 this[0x501]=0、*(this+0x5c)=0、*(this+0x60)=9，RefCount::ref 后调用 m_signal_btphone_both_disconnect(this,&addr) 与 m_signal_btConnectStatus。"
     },
     {
       "address": "0x34ccc",
@@ -10373,9 +10429,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::get_btphone_stateConnect",
       "relative_path": "functions/0x34ccc.c",
-      "sha256": "22c2e10bbb4528fb411240e91d4dbac5bf68efdea692d59f0e2e227bd6dcf330",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f877ce7cce83e3227d12963d8e1f208a04e2198356858846d9cc4b0c7100ef8a",
+      "status": "written",
+      "analysis_evidence": "先把 param_2 的 6 字节地址写入 this+0x504，读 btGetPbapConnectionState/btGetHfpConnectionState/btGetA2dpConnectionState 记日志。profile 0：state 2→this[0x46]=1、connectedSuc、this[0x48]=1、btConnectProfilePbap、m_signal_hfp_connected；state 0→this[0x46]=0、m_signal_hfp_disconnected、disConnectedSuc。profile 2：state 2→this[0x47]=1、m_signal_a2dp_connected/m_signal_btAudioUiOn，按 btAudioGetAudioStatus 结果(1/2)发 m_signal_btMusicPlay/m_signal_btMusicPause，btAudioGetAvrcpMusicInfo、connectedSuc；state 0→this[0x47]=0、m_signal_a2dp_disconnected、disConnectedSuc。profile 1：state 2→m_signal_btphone_telphone_connect、this+0x54/0x58 清零、this[0x48]=1、this[0x500]=1、btPhonebookLoadHistoryLogData(module,this+0x504,4)；state 0→清 this+0x44、this[0x48]=0、清空 this+0x4c8 电话簿与 this+0x4c0 历史列表并发送空列表信号与 m_signal_btphone_telphone_disconnect。"
     },
     {
       "address": "0x3564c",
@@ -10384,9 +10440,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::btServiceEventComing",
       "relative_path": "functions/0x3564c.c",
-      "sha256": "76e5318781127e619977ed0ae9f5d75dfc41c014e37d757e3e9dc5e166aee021",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "395f1a48cf2bc9e88cf323f86053002902378902f7c300d05105ddbc10f420fc",
+      "status": "written",
+      "analysis_evidence": "param_3==0xd 时：this[0x501]!=0 则 RefCount::ref(param_2) 后调 disConnectedSuc(this,&addr)；this[0x502]!=0 则置 0 并调用 api_btphone_setconnect(this,1,this+0x4f4)。"
     },
     {
       "address": "0x3570c",
@@ -10405,9 +10461,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::printPhoneHistory",
       "relative_path": "functions/0x35818.c",
-      "sha256": "5982251313aca0de7183906038907f956849af6eec50f8383ce02ebb83385032",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3d7e4c02a18cabb8f84647ec36abd316791493c285799ba1b08ebd7285597cc4",
+      "status": "written",
+      "analysis_evidence": "循环 QList<BtPhoneHistoryRecord>::operator[](this+0x4c0,i)，QString::fromUtf8 读取偏移 0xa4 和 300(0x12c) 的字符串，输出 *(int*)(rec+0x124)，均通过 QMessageLogger::debug 打印。"
     },
     {
       "address": "0x35ae4",
@@ -10416,9 +10472,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::printPhoneBook",
       "relative_path": "functions/0x35ae4.c",
-      "sha256": "be9a47c3b76ddb7fa0c514e1585ca814f0328fe6e87b1e3725c518be1ad6776b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8a76d8c1d0ce43eb8863a62c50d127f484e5887a6e5d97dad2855ce987a663bd",
+      "status": "written",
+      "analysis_evidence": "循环 QList<BtPhonebookRecord>::operator[](this+0x4c8,i)，QString::fromUtf8(...,(char*)(rec+0x80)) 与 (char*)(rec+0x100) 经 QDebug 输出。"
     },
     {
       "address": "0x35ce0",
@@ -10427,9 +10483,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::get_btphone_bookdown",
       "relative_path": "functions/0x35ce0.c",
-      "sha256": "5d73ebf98f429c45111fd181893be29553c961a292cc67a8a12f66a3b41185e4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3ee1683a3a298cf1078e6316d9cd065e494b02977ef21f89d9014bc0bef9243",
+      "status": "written",
+      "analysis_evidence": "status/recordOffset/recordNum 来自 param_2/3/4；param_4>0 时以 *(*(*(this+0x4d0)+0x74)+4)+param_3*300+i*300 为源逐条 append；param_2==1 时若列表空且 this+0x54<5 则 this+0x54++ 并 btPhonebookLoadPhoneBookData(module,this+0x504,2)，否则 this[0x44]=1；列表非空且 this[0x503]==0 时惰性 operator_new(8) 构造 SortAThread 存 sortAThread 并 QThread::start(sortAThread,7)。"
     },
     {
       "address": "0x35f04",
@@ -10438,9 +10494,9 @@
       "mode": "Thumb",
       "qualified_name": "SortAThread::run",
       "relative_path": "functions/0x35f04.c",
-      "sha256": "723ceda7a25fd13938682c83ef23ae740efc8e1b0311654a83bd357a3ec1ccf8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b7fb015b1e04914d46bd9fb92ef4d108102d765e6a3b2c0c0c8b17ebc75d4a8",
+      "status": "written",
+      "analysis_evidence": "多次 Api_BtPhone::getInstance 取单例，QList<BtPhonebookRecord>::begin/end + qSort(...,comparePhoneBookData)，置 instance[0x44]=1，拷贝构造 this+0x4c8 列表后调用 m_signal_btphone_append_book；日志打印首尾记录 +0x80 姓名。"
     },
     {
       "address": "0x360a8",
@@ -10469,9 +10525,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::app_btphone_historydown",
       "relative_path": "functions/0x36544.c",
-      "sha256": "5e63d8e3ab5623f7900eb13e2ee23e56f7c11cd4aa6b1bcaf29b8463a0a27a0f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e47a2a982abd79dcdb28255ce3cffbe753d7482cba9bc388bc4cfc357138d3d1",
+      "status": "written",
+      "analysis_evidence": "调试输出 param_1[0x45] 与 *(param_1+0x4c0) 列表长度（+0xc 减 +0x8），条件 (param_1[0x45]!=0)||(param_1[0x48]==0) 成立时调用 sendBookHistoryData(this)。"
     },
     {
       "address": "0x3660c",
@@ -10490,9 +10546,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::get_btphone_stateCall",
       "relative_path": "functions/0x36804.c",
-      "sha256": "2b669a9580447cbd65187165a20f84f278f6f79e8a9ce5436169e0ab1f37f44f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d23157b26f21064cf7ca0482d103b9182974c76f0824f3ee6c36e683fc4abf84",
+      "status": "written",
+      "analysis_evidence": "param_3==0x102（来电且 this+0x60==9）：btPhoneGetIncomingCallNum 到 this+0x504 缓冲，存号码 this+0x88、getNameByNum 存联系人 this+0x84、this+0x60=3、Api_BtDevice::callIncoming、QDateTime 存 this+0x8c、this+0x68=1、m_signal_btphone_callcomming；状态非 9 时 btPhoneRejectCall。0x103（去电）：btPhoneGetOutgoingCallNum、checkAudio、this+0x60=4、Api_BtDevice::callCalling、this+0x68=2、m_signal_btphone_outgoing。0x104：checkAudio、必要时 btPhoneGetProgressingCallNum 补号码/姓名、this+0x60=5、m_signal_callprogress/m_signal_callprogressNum、Api_BtDevice::callTalking。0x101（挂断）：this[0x45]!=0 且状态!=9 时 addBookHistoryItem、清空 this+0x88/0x84、this+0x68=0、Api_BtDevice::callHandUp、this+0x60=9、m_signal_callidle、DAT_00068fb0=0。"
     },
     {
       "address": "0x3711c",
@@ -10501,9 +10557,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::get_btphone_historydown",
       "relative_path": "functions/0x3711c.c",
-      "sha256": "f3e34438e9e8513bb166461aad8cfb23866530705f9121925af5e1c4067d1fc9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d64576f4bbfcf562ce1a1c4d10da589e166fa580bd83af7994f9a1eac38402e1",
+      "status": "written",
+      "analysis_evidence": "param_4>0 时源指针初值 *(*(*(this+0x4d0)+0x6c)+4)+(param_3-1)*0x144；this[0x500]!=0 时循环 param_4 次 memcpy 0x138 字节并调用 sortHistoryBook(this,rec[0],rec[1],rec[2])；param_2==1 时：this[0x500]==0 分支先 insert 待插入记录到 this+0x4c0 首部、sendBookHistoryData，若 this[0x503]!=0 则清标志与 this+0x4c8 并 btPhonebookLoadPhoneBookData(module,this+0x504,2)；else 分支 this[0x500]=0 后列表为空且 this+0x54<5 时 this+0x58++ 并 btPhonebookLoadHistoryLogData(module,this+0x504,4)，否则 btPhonebookLoadPhoneBookData(module,this+0x504,2)、this[0x45]=1、sendBookHistoryData；末尾 printPhoneHistory。"
     },
     {
       "address": "0x37358",
@@ -10512,9 +10568,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::get_btphone_PairReqInfoTouch",
       "relative_path": "functions/0x37358.c",
-      "sha256": "92365bbe645b47f3900651704a8fa0ed08bca264313ec4caef54a4871c0abb83",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6af8331e3a877fb726dcc543c44405e37978e67e4529c9c80e15e71af64d9e0",
+      "status": "written",
+      "analysis_evidence": "条件 *(this+0x4d0)!=0 且 BlueToothModule::IsBtServiceEable()!=0 时调用 m_signal_btphone_touch_BtPairingReq（反编译器显示的实参为 SUB41(this,0)），前后均以 QMessageLogger::debug 输出 \"get_btphone_PairReqInfoTouch\" 与 param_1。"
     },
     {
       "address": "0x37594",
@@ -10533,9 +10589,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::get_btphone_MusicInfo",
       "relative_path": "functions/0x3767c.c",
-      "sha256": "580e039fec45796ccf352c774e47c5166c657cddc1b464a72848e4b58ecaaafa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b39be65edffb93a84f657b45a39e622650216f3d659b8b3953a86caec508fe2",
+      "status": "written",
+      "analysis_evidence": "从 *(*(this+0x4d0)+0x7c) 取 BtMusicInfo，标题串在 +0xc；为空/\"Not Provided\"/\"unknow\" 时 this+100=8、this[0x4ac]=0、m_signal_btMusicStop、m_signal_btAudioPlayStatus；否则 this[0x4ac]=1，state!=7 且 this[0x4ad]!=0 时置 7 并发 m_signal_btMusicPlay/m_signal_btAudioPlayStatus；比较 this+0x9c(标题) vs info+0xc、this+0x19c(艺术家) vs info+0x10c、this+0x98 vs info+8，变化时拷贝 *(module+0x80) 两字到 this+0x49c/0x4a0，发 m_signal_btAudioUiPlay(this,0x20)/m_signal_btMusicInfo/m_signal_btGetMusicInfo，并按 this+0x4e0 与 info+8 差异调用 playingTimeUpdate(this,this+0x4e4)；最后 memcpy(this+0x90,info,0x40c)。"
     },
     {
       "address": "0x37960",
@@ -10544,9 +10600,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::get_btphone_AudioPlayTimeData",
       "relative_path": "functions/0x37960.c",
-      "sha256": "194f799bca48f9a8adb17f6f9593d5827ce207614950c499fa82ac65a446265e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a5ec9c951f5028807042844831076f91618269fecbdc0c90952775ee4dd8dd0",
+      "status": "written",
+      "analysis_evidence": "pBVar4=*(*(this+0x4d0)+0x80)，拷贝两字到 this+0x49c/0x4a0，调 m_signal_btAudioPlayTimeData(this,pBVar4)；按 *(pBVar4+4) 更新 this+0x4e0；当前时长 *(pBVar4) 非 0 时钳制 <=总时长，按秒比较差异写 this+0x4e4，-1 归零；最后调 playingTimeUpdate(this,this+0x4e4) 并打印 BtPlaybackTime 日志。"
     },
     {
       "address": "0x37c18",
@@ -10555,9 +10611,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::api_btphone_AudioPlayControl",
       "relative_path": "functions/0x37c18.c",
-      "sha256": "6895c9d3dff67f9bf0c9e758ed73d7a5052da118c00acddf6c0a6341f9da34ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc54181a1b05943f807fd835e941ebdb8908970b0c3919d49b50d5e2960bb84b",
+      "status": "written",
+      "analysis_evidence": "条件 *(this+0x4d0)!=0 && IsBtServiceEable()!=0，param_3<4 时调用 btAudioPlayControl(*(this+0x4d0),param_1,param_3)，否则 QDebug 输出 \"fail:\" 加地址 hex 与命令号（行号 0x64f/0x65a）。"
     },
     {
       "address": "0x37e64",
@@ -10566,9 +10622,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::BtAudioStatusSlot",
       "relative_path": "functions/0x37e64.c",
-      "sha256": "95e68865795087e5bcfa11832e7658bde1b0862168a8aa135f61a214c6ca3cd5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7015bb750d008adbbb9d03424c94a60ebac64c7dc6e718db08c2d37440d29806",
+      "status": "written",
+      "analysis_evidence": "日志 \"BtAudioStatus:\"+param_2；模块可用时调 btGetLocalAddress。param_2>4 且非 0xff 输出 \"music unkonw status\"；case 1：Api_BtDevice::musicPlay(this+0x4d8)、this[0x4ad]=1，若 btGetA2dpConnectionState==0 则 this+100=8，this[0x4ac]!=0 且 state!=7 时置 7 并发 m_signal_btMusicPlay/m_signal_btAudioPlayStatus；case 2：musicPause、this+100=6、this[0x4ad]=0、m_signal_btMusicPause/m_signal_btAudioPlayStatus；default：musicPause、this+100=8、this[0x4ad]=0、m_signal_btMusicStop/m_signal_btAudioPlayStatus。"
     },
     {
       "address": "0x38118",
@@ -10577,9 +10633,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::btGetMusicInfo",
       "relative_path": "functions/0x38118.c",
-      "sha256": "b8160572edb25758721cf6bf0c5ce1b6d7ffd75a2fbe69a0f92c881ccfc8a1f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6bdd9d332e0f2189ec40c7ea39b173cf2d1afd60029012c6b8b91a07c4790f1d",
+      "status": "written",
+      "analysis_evidence": "pBVar2=*(*(this+0x4d0)+0x7c)；读取 +0x8 总时长、+0 当前曲目、+0x4 总曲目、+0xc 标题、+0x10c 艺术家、+0x20c 专辑、+0x30c 流派并 QString::fromUtf8 打印；调用 m_signal_btGetMusicInfo(this,pBVar2)；条件 ((this+0x4e0)!=info+8 && info+8>1)||(this+0x4e0==0) 时 playingTimeUpdate(this,*(this+0x4e4)) 并写 this+0x4e0=*(info+8)（行号 0x6ad–0x6c1）。"
     },
     {
       "address": "0x38648",
@@ -10588,9 +10644,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::btGetMusicPlayingtime",
       "relative_path": "functions/0x38648.c",
-      "sha256": "69f3d37b5c2bbca87a5d99aba9d0d34d16903fa39578cac974b9dac6feedc1db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8f43019ecbba5d74832475c7824b136ab66e8ca443569fce02f57acb3e465ca",
+      "status": "written",
+      "analysis_evidence": "puVar4=*(*(this+0x4d0)+0x80)，按 puVar4[1] 更新 *(this+0x4e0)，按 *puVar4 更新 *(this+0x4e4)（秒变化才写、-1 归零），调用 playingTimeUpdate(this,this+0x4e4)，日志行号 0x6ca/0x6cd/0x6e0。"
     },
     {
       "address": "0x38808",
@@ -10599,9 +10655,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::playNextSig",
       "relative_path": "functions/0x38808.c",
-      "sha256": "b3d0c930e40dbfdf8aaa63ecab93989e8b0343328a5d958bd3c44f43628dd158",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4cc3374de1ec4880a0b35b7c8937966c47ae9b502fbbf4e298bab16e4f04eeb0",
+      "status": "written",
+      "analysis_evidence": "将 param_2/param_3 组成 6 字节 _BTAddr 局部变量 local_30，QDebug 输出 \"UI Send audio Contorl cmd:Next\"，随后调用 btAudioPlayControl(*(param_1+0x4d0),&local_30,2)。"
     },
     {
       "address": "0x38894",
@@ -10610,9 +10666,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::playPrevSig",
       "relative_path": "functions/0x38894.c",
-      "sha256": "8ee62a79c62c0ea4dc6d556358bf87d9e48890f19f893225bc5386a4b6df1dd4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0dcc1481a0422502848ec9dabc6fa261a1791c9f2d5c2bc8e71257e391ab69e0",
+      "status": "written",
+      "analysis_evidence": "组装 local_30 地址后输出 \"UI Send audio Contorl cmd:Prev\"，调用 btAudioPlayControl(*(param_1+0x4d0),&local_30,3)。"
     },
     {
       "address": "0x38920",
@@ -10621,9 +10677,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::playStartSig",
       "relative_path": "functions/0x38920.c",
-      "sha256": "89871c0924b921a93ad708d5b83118c668ffb3a781ccddb6a8b84bbc27133292",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c847140899b59304af58172c3e0b09c1ff466ff4b99155fe6081416f55ba8967",
+      "status": "written",
+      "analysis_evidence": "组装 local_30 地址后输出 \"UI Send audio Contorl cmd:Play\"，调用 btAudioPlayControl(*(param_1+0x4d0),&local_30,0)。"
     },
     {
       "address": "0x389ac",
@@ -10632,9 +10688,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::playPauseSig",
       "relative_path": "functions/0x389ac.c",
-      "sha256": "a272f0e30d580fc0e5bed31fbbbbb718cfc68997b6bf66ebf825d27c190d0cef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d57b1da0f751137ac2644ae122fd46bc2dbf6d87a77b5c069245db835a973de8",
+      "status": "written",
+      "analysis_evidence": "组装 local_30 地址后输出 \"UI Send audio Contorl cmd:Pause\"，调用 btAudioPlayControl(*(param_1+0x4d0),&local_30,1)。"
     },
     {
       "address": "0x38a38",
@@ -10673,9 +10729,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::minusCurrentVolume",
       "relative_path": "functions/0x38bee.c",
-      "sha256": "d6ebd266ea1ee43187bf09f203dde940bbdad65beab406ebe72c2b12cb7526e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91f11c0a75e7d215a4acfad959b28e3cc4d7898aeaf83da5c77182293d471f78",
+      "status": "written",
+      "analysis_evidence": "iVar1=getCurrentVolume(this)；iVar1!=-1 时调用 setSystemVolume(this,iVar1-1)；返回 iVar1。"
     },
     {
       "address": "0x38c08",
@@ -10704,9 +10760,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::minusTypeChannelVolume",
       "relative_path": "functions/0x38d18.c",
-      "sha256": "e080f00ed450e6f1c5adaa8144db0fd801ddffd0e0e15656caef669244c2f083",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e581ea851c8b79a2ae75e00ee4285e52cf7f71319778e7500ceea9e27683a8e0",
+      "status": "written",
+      "analysis_evidence": "strcmp(param_1,\"media\")==0 || strcmp(param_1,\"phone\")==0 时 iVar1=getChannelVolume(this,param_1)，!=-1 则 setSystemVolume(this,iVar1-1)；否则 iVar1=-1 并返回。"
     },
     {
       "address": "0x38d60",
@@ -10735,9 +10791,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::bt936CallBackCallingProcess",
       "relative_path": "functions/0x38ee0.c",
-      "sha256": "60dd98429cc5a0c93a97f5e4ce1359fcb78e224819a77491600a76c69e376eed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b09987ddf44abe3194ac5061ec965de56f43c4710800552e0160ee226c066ed4",
+      "status": "written",
+      "analysis_evidence": "分支 param_1==1 → api_btphone_AcceptCall(this)，param_1==0 → api_btphone_RejectCall(this)，else QDebug 输出 \"unknown call status:\"+param_1。"
     },
     {
       "address": "0x38f74",
@@ -10746,9 +10802,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtPhone::bt936CallBackMusicProcess",
       "relative_path": "functions/0x38f74.c",
-      "sha256": "db87ab7457cc8d47c3b2b9eb052e2fbed9cab0d66610371c71c9e3d8aa49a7ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "31be38ebeda7de4331260b9692af89c99d9ac19681f36ef7576da416123f09f2",
+      "status": "written",
+      "analysis_evidence": "分支 param_1==0→playPauseSig(this,*(this+0x504),*(this+0x508))，1→playStartSig，2→playPrevSig，3→playNextSig；else 输出 \"unknown play status:\"+param_1。"
     },
     {
       "address": "0x39034",
@@ -10806,9 +10862,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x39090.c",
-      "sha256": "66405021e0bb3899573ee4be4a12bc0d19c35fe80698424b53d79e39f9440cec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9f1537beddea3c313ba768e71d8825d19ec1072965796faa1bbc77bac18015ee",
+      "status": "written",
+      "analysis_evidence": "*param_1=param_1+2，std::__cxx11::string::_S_copy_chars((char*)(param_1+2),\"\",\"\")，param_1[1]=0，*(undefined1*)*param_1=0，返回 param_1。"
     },
     {
       "address": "0x390b4",
@@ -10955,9 +11011,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x392a0.c",
-      "sha256": "8be9b0e58d56f7a851a2ac596177ce4c6ac75492398579937f3dcc03785b9160",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "479d56f55e97d659b9f9f7725923aff06c3b4ad4465d7c4017c1005dcfa95f79",
+      "status": "written",
+      "analysis_evidence": "QBasicAtomicOps<4>::deref<int>(param_1+1)==0 时调用 (*(code*)param_1[2])(param_1)；再 deref(param_1)==0 时 operator_delete(param_1)。"
     },
     {
       "address": "0x392c6",
@@ -10995,9 +11051,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x39330.c",
-      "sha256": "4a0d9fc70ac0b0b7dbf57ab7f7f4c38a17c2f93c3036bffb07b04f18b207c8e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b14bab9950a6ee43af88c289b303597c6e6970fbc79b72c3098128f1dbea4bd",
+      "status": "written",
+      "analysis_evidence": "调用 __dynamic_cast(*in_r1,&spappframework::Module::typeinfo,&BT936Plugin::typeinfo,0)，成功后 QBasicAtomicOps<4>::ref 递增引用计数，旧引用经 FUN_000392a0 释放。"
     },
     {
       "address": "0x393d8",
@@ -11046,9 +11102,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::api_device_bt960init",
       "relative_path": "functions/0x394c8.c",
-      "sha256": "2d987d9cd5b42b92a8814d8e04c6daade945d0f56c10a20854a104ca92da2259",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8997f3afa6b3eed21b39579527b66fc328f1e83c35c6c8ef8b2d577c4121e4d",
+      "status": "written",
+      "analysis_evidence": "字符串\"bt936\"、qSharedPointerDynamicCast<BT936Plugin,...>、QObject::connect 依次绑定 2bt936CallBackScan/ConnMode/ConnectionStatus/Name/Version/Addr/PairList/OTAMode/ATEMode/BatteryStatus/PrimaryDevice/CallingStatus/MusicStatus，随后调用 BT936Module::getPairedList/getAddr/getVersion/getName 与 ScanDevice"
     },
     {
       "address": "0x39974",
@@ -11057,9 +11113,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::moduleStateChanged",
       "relative_path": "functions/0x39974.c",
-      "sha256": "e5a914a641c6d8ce5f6b87a94e2ac7eb9e2bc8e0eccb2535aa5c0e4d9f139b7e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df51b78e39f1c22b3cb8c7855d69a450f07ec72deb2b0233a6c92be6bbbcf333",
+      "status": "written",
+      "analysis_evidence": "QString::compare_helper(...,\"bt936\",...,1) 返回0且 param_3==2 时调用 api_device_bt960init(this)"
     },
     {
       "address": "0x399ac",
@@ -11088,9 +11144,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::rec_device_bt960BatteryStatus",
       "relative_path": "functions/0x39d34.c",
-      "sha256": "2eb5d3b2c440f36263ce2366b9d8dd588f1a33c49ca07f6c26e8548fee335be9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "00caabef40a1a2cd9caf3d667f4afaf0b83bc16b9fd765b8c192537f8a02ee14",
+      "status": "written",
+      "analysis_evidence": "param_1<0xb 时 VectorSignedFixedToFloat 换算电量；strcmp(__s1,*(this+0x94))==0 写 this+0x8c 发 Device1Battery，否则 strcmp(__s1,*(this+0xac))==0 写 this+0x90 发 Device2Battery"
     },
     {
       "address": "0x39ea4",
@@ -11099,9 +11155,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::rec_device_bt960PrimaryDevice",
       "relative_path": "functions/0x39ea4.c",
-      "sha256": "c485144b04dc97a492fd9b14c9771045fb1c53556f4596ffc401b33ee0410b66",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2aa2dd47c69286872d87182ae106b86f37ee79ea3e41e80df1206bd9dbcdaaa3",
+      "status": "written",
+      "analysis_evidence": "param_3==1 时 std::string 拷贝后 m_signal_bt960OPrimaryDevice；this+0xc4==1 分支分别 _M_assign 到 this+0x94/0xac、写 this+0x8c/0x90=0xff，调用 m_signal_bt960Device1ConnState/m_signal_bt960Device2ConnState(1) 与 m_signal_bt960Device1Battery(0xff)"
     },
     {
       "address": "0x39fcc",
@@ -11190,9 +11246,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::get_device_bt960name",
       "relative_path": "functions/0x3a714.c",
-      "sha256": "456b11baae2a1a9801e334210955e357d7a5521dab45b6a1a30ca9cb5f716239",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c6e81edc50b69447ebc3280d850d613c10e273c25404fb09cf7c5032482203fe",
+      "status": "written",
+      "analysis_evidence": "this+200(即0xc8)!=0 条件调用 BT936Module::getName()，日志字符串\"get name:\"、文件 api_btdevice.cpp:0x156"
     },
     {
       "address": "0x3a7f4",
@@ -11201,9 +11257,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::get_device_bt960address",
       "relative_path": "functions/0x3a7f4.c",
-      "sha256": "9454770928fb56da7761f3464ae82ea8b9a4a84ef58b5b2d233ee9b961040cc8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e077847a822d47736e7f76183f4827d16bf357e83661513af7d332234b434f5c",
+      "status": "written",
+      "analysis_evidence": "this+200!=0 条件调用 BT936Module::getAddr()，日志字符串\"get address:\"、行号0x165"
     },
     {
       "address": "0x3a8d4",
@@ -11212,9 +11268,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::get_device_bt960version",
       "relative_path": "functions/0x3a8d4.c",
-      "sha256": "64ab5378802574bf3b427544f3c89413433bb3d9e9e4cedae62df77d594eef35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3b4e63b53d5d837e47fae75db53b67fd2e062d4a92da929876cf84eaf360a320",
+      "status": "written",
+      "analysis_evidence": "this+200!=0 条件调用 BT936Module::getVersion()，日志字符串\"get version:\"、行号0x16f"
     },
     {
       "address": "0x3a9b4",
@@ -11223,9 +11279,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::rec_device_bt960connectionstatus",
       "relative_path": "functions/0x3a9b4.c",
-      "sha256": "5ea3cda169398ee8f7e22150ed8614e056ec463a644f1b57c76afaa0ee2e61cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "144c452ececcb10b7719cf602cde5c501ace8aa8d1d3af214ab436a515b15fa7",
+      "status": "written",
+      "analysis_evidence": "打印 status/addr 日志；strcmp 对比 this+0x94/this+0xac；param_1==3 时写 this+0x84/0x88=3 否则 std::string operator= 清空并置0，调用 m_signal_bt960Device1ConnState/Device2ConnState 与 m_signal_bt960Connectstatus"
     },
     {
       "address": "0x3ab4c",
@@ -11234,9 +11290,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::rec_device_bt960scandevice",
       "relative_path": "functions/0x3ab4c.c",
-      "sha256": "c92946e4c060cebb1628317dc868a2b4f83f6fe861480a878bc9de088895dca5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d579c96922d39808ac773b772c25b7c080ef39d0a8db1a7524b15c90098f7cf",
+      "status": "written",
+      "analysis_evidence": "in_stack_00000114==1 时 vector::_M_realloc_insert 或 memcpy 0x120 字节入 this+0x10..0x14；循环中读取 +0/+8/+0x15/+4 字段打印；末尾调用 m_signal_bt960Discover"
     },
     {
       "address": "0x3af4c",
@@ -11245,9 +11301,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::rec_device_bt960name",
       "relative_path": "functions/0x3af4c.c",
-      "sha256": "b95b910e4ab06ffa5ee1a43ca5cb4c92e2b8dd94ff0079a35bdb416be9597add",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e60d8cecf46843a9e14b8881dc567933ff6d74b5f21804a35ef42f6c2a0e84c",
+      "status": "written",
+      "analysis_evidence": "std::string::_M_assign(this+0x20,param_2)；随后 m_signal_getbt960_name(this,string副本)；日志\"rece name:\"与递增计数 DAT_000695b4"
     },
     {
       "address": "0x3b060",
@@ -11256,9 +11312,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::rec_device_bt960vesion",
       "relative_path": "functions/0x3b060.c",
-      "sha256": "99fe38beb2bb9e60fd445e470425a0e9ca6b3b098c799e16685a5faedf9de8bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e1973f24fe64d7e28aecd768a8ee01e40e53ac387cbdeb418019b132c3bc2b90",
+      "status": "written",
+      "analysis_evidence": "std::string::_M_assign(this+0x50,param_2)；m_signal_getbt960_version；日志\"rece vesion:\"与计数 DAT_000695b8"
     },
     {
       "address": "0x3b174",
@@ -11267,9 +11323,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::rec_device_bt960address",
       "relative_path": "functions/0x3b174.c",
-      "sha256": "987ba99e3006da3f6229784718a9643f4a18cf1a9d6a6f39cc7a5c1656da16ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "746db984d7e424806f7a2189ff5e02cdb0c3043135658d317ba17503ad55ec81",
+      "status": "written",
+      "analysis_evidence": "std::string::_M_assign(this+0x38,param_2)；m_signal_getbt960_address；日志字符串\"rece vesion:\"（复用模板）"
     },
     {
       "address": "0x3b278",
@@ -11278,9 +11334,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::rec_device_bt960pairlist",
       "relative_path": "functions/0x3b278.c",
-      "sha256": "1a6aaa0fc995a3906c14457d582e783da4cb0a6779cdbcd9525b797b391d31dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01707d72d3b44a7d2c46e365c768e6fc70e02969ba78e25934311ac82e7e5f42",
+      "status": "written",
+      "analysis_evidence": "param_2 起止指针相等分支写 this+0x84/0x88=0、this+0x8c/0x90=0xff；循环步长由 (size>>3)*-0x75075075 得 0x118；strcmp 比较每个元素 +4 与 this+0x94/0xac、读 +0x114；末尾 vector 拷贝后 m_signal_getbt960_pairlist"
     },
     {
       "address": "0x3b454",
@@ -11289,9 +11345,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::rec_device_bt960connmode",
       "relative_path": "functions/0x3b454.c",
-      "sha256": "c2d815abefcaf9caa50749252594b4d81dc118fee21408648d88aea74733f86d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3ec22dfa28d7f58d6b957b3fee59bf521cf00c314178d04b572c546f517bec7",
+      "status": "written",
+      "analysis_evidence": "函数体打印 param_1 后直接调用 m_signal_bt960Connectmode(this,param_1)，行号0x230"
     },
     {
       "address": "0x3b4c0",
@@ -11300,9 +11356,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::rec_device_bt960OtaMode",
       "relative_path": "functions/0x3b4c0.c",
-      "sha256": "a98b9107f4d48d706d8eaec9893cabbc27c79ab7592005618e1d1e57edf13c56",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "120b501c88474c9b96fabb9cf3ad6e42927b807cbb60f0016e478b2120d28762",
+      "status": "written",
+      "analysis_evidence": "直接调用 m_signal_bt960OTAMode(this,param_1)，行号0x238"
     },
     {
       "address": "0x3b52c",
@@ -11311,9 +11367,9 @@
       "mode": "Thumb",
       "qualified_name": "Api_BtDevice::rec_device_bt960AteMode",
       "relative_path": "functions/0x3b52c.c",
-      "sha256": "9dc4c51f4eba3209d476d9c33823e4e1a9458bef2a463ef687e80b1f98441662",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "068d9fa2ef2e7f93ccef45f0bc8b4c081253bbb5d6db4051f3311a8880ff73c9",
+      "status": "written",
+      "analysis_evidence": "直接调用 m_signal_bt960AteMode(this,param_1)，行号0x240"
     },
     {
       "address": "0x3b598",
@@ -11371,9 +11427,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3b74c.c",
-      "sha256": "ff3e1b8bbace91d9b0fceebe56f1a74c0efe2bd8f7c668d887a13bd4a5be1580",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f388e2b9fa6f73bdb2a4fdd9afe326c802e2314f95ddfb1d3a072ee4b0bc262f",
+      "status": "written",
+      "analysis_evidence": "createNode(param_1,0x18,...,4)；do{ExclusiveAccess; hasExclusiveAccess}while(!b) 后 *piVar5=*piVar5+1；*(iVar2+0x10)=*param_3、+0x14=param_3[1]；返回节点地址"
     },
     {
       "address": "0x3b792",
@@ -11386,8 +11442,16 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x0003b7c4）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3b796 cmp r4,#1；0x3b79c beq 0x3b7ae；0x3b7ae ldrd r3,r1,[r1,#8]；0x3b7b2 asrs r4,r1,#1；0x3b7b4 add.w r0,r2,r1,asr #1；0x3b7b8 lsls r1,r1,#0x1f；0x3b7bc ldrmi r2,[r2,r4]；0x3b7c2 ldrmi r3,[r2,r3]；0x3b7c4 bx r3。0x3b7c4 是经 Qt 槽对象保存的成员函数指针与对象指针的间接尾跳，目标由连接时注册的槽函数决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3b796 cmp r4,#1；0x3b79c beq 0x3b7ae；0x3b7ae ldrd r3,r1,[r1,#8]；0x3b7b2 asrs r4,r1,#1；0x3b7b4 add.w r0,r2,r1,asr #1；0x3b7b8 lsls r1,r1,#0x1f；0x3b7bc ldrmi r2,[r2,r4]；0x3b7c2 ldrmi r3,[r2,r3]；0x3b7c4 bx r3。0x3b7c4 是经 Qt 槽对象保存的成员函数指针与对象指针的间接尾跳，目标由连接时注册的槽函数决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3b796 cmp r4,#1；0x3b79c beq 0x3b7ae；0x3b7ae ldrd r3,r1,[r1,#8]；0x3b7b2 asrs r4,r1,#1；0x3b7b4 add.w r0,r2,r1,asr #1；0x3b7b8 lsls r1,r1,#0x1f；0x3b7bc ldrmi r2,[r2,r4]；0x3b7c2 ldrmi r3,[r2,r3]；0x3b7c4 bx r3。0x3b7c4 是经 Qt 槽对象保存的成员函数指针与对象指针的间接尾跳，目标由连接时注册的槽函数决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0003b7c4. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x3b7f0",
@@ -11400,8 +11464,16 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x0003b826）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3b7f4 cmp r4,#1；0x3b7fa beq 0x3b80c；0x3b80c ldrd r4,r1,[r1,#8]；0x3b810 ldr r3,[r3,#4]；0x3b812 asrs r5,r1,#1；0x3b814 add.w r0,r2,r1,asr #1；0x3b818 lsls r1,r1,#0x1f；0x3b81e ldrmi r2,[r2,r5]；0x3b820 ldrmi r4,[r2,r4]；0x3b822 mov r3,r4；0x3b824 pop {r4,r5}；0x3b826 bx r3。0x3b826 是经槽对象成员函数指针及虚表 +4 取出的目标间接尾跳，目标取决于运行时对象类型与注册槽函数。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3b7f4 cmp r4,#1；0x3b7fa beq 0x3b80c；0x3b80c ldrd r4,r1,[r1,#8]；0x3b810 ldr r3,[r3,#4]；0x3b812 asrs r5,r1,#1；0x3b814 add.w r0,r2,r1,asr #1；0x3b818 lsls r1,r1,#0x1f；0x3b81e ldrmi r2,[r2,r5]；0x3b820 ldrmi r4,[r2,r4]；0x3b822 mov r3,r4；0x3b824 pop {r4,r5}；0x3b826 bx r3。0x3b826 是经槽对象成员函数指针及虚表 +4 取出的目标间接尾跳，目标取决于运行时对象类型与注册槽函数。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3b7f4 cmp r4,#1；0x3b7fa beq 0x3b80c；0x3b80c ldrd r4,r1,[r1,#8]；0x3b810 ldr r3,[r3,#4]；0x3b812 asrs r5,r1,#1；0x3b814 add.w r0,r2,r1,asr #1；0x3b818 lsls r1,r1,#0x1f；0x3b81e ldrmi r2,[r2,r5]；0x3b820 ldrmi r4,[r2,r4]；0x3b822 mov r3,r4；0x3b824 pop {r4,r5}；0x3b826 bx r3。0x3b826 是经槽对象成员函数指针及虚表 +4 取出的目标间接尾跳，目标取决于运行时对象类型与注册槽函数。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0003b826. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x3b852",
@@ -11414,8 +11486,16 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x0003b888）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3b856 cmp r4,#1；0x3b85c beq 0x3b86e；0x3b86e ldrd r4,r1,[r1,#8]；0x3b872 ldr r3,[r3,#4]；0x3b874 asrs r5,r1,#1；0x3b876 add.w r0,r2,r1,asr #1；0x3b87a lsls r1,r1,#0x1f；0x3b882 ldrmi r4,[r2,r4]；0x3b884 mov r3,r4；0x3b886 pop {r4,r5}；0x3b888 bx r3。0x3b888 是经槽对象成员函数指针及虚表 +4 取出的目标间接尾跳，目标取决于运行时对象类型与注册槽函数。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3b856 cmp r4,#1；0x3b85c beq 0x3b86e；0x3b86e ldrd r4,r1,[r1,#8]；0x3b872 ldr r3,[r3,#4]；0x3b874 asrs r5,r1,#1；0x3b876 add.w r0,r2,r1,asr #1；0x3b87a lsls r1,r1,#0x1f；0x3b882 ldrmi r4,[r2,r4]；0x3b884 mov r3,r4；0x3b886 pop {r4,r5}；0x3b888 bx r3。0x3b888 是经槽对象成员函数指针及虚表 +4 取出的目标间接尾跳，目标取决于运行时对象类型与注册槽函数。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x3b856 cmp r4,#1；0x3b85c beq 0x3b86e；0x3b86e ldrd r4,r1,[r1,#8]；0x3b872 ldr r3,[r3,#4]；0x3b874 asrs r5,r1,#1；0x3b876 add.w r0,r2,r1,asr #1；0x3b87a lsls r1,r1,#0x1f；0x3b882 ldrmi r4,[r2,r4]；0x3b884 mov r3,r4；0x3b886 pop {r4,r5}；0x3b888 bx r3。0x3b888 是经槽对象成员函数指针及虚表 +4 取出的目标间接尾跳，目标取决于运行时对象类型与注册槽函数。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0003b888. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x3b8bc",
@@ -11423,9 +11503,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3b8bc.c",
-      "sha256": "f01e0fbcc7d0052033ce5d9d9ffa36aa9070cccaa1529d316347c868be8cd5f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b205aab557cc5ce12af474b452d1788dfd54be0733dd4b2db92349c7f63b4cfa",
+      "status": "written",
+      "analysis_evidence": "从 param_1 头取 begin=+8、end=+0xc，pDVar2 从尾部前移并 operator_delete(*(pDVar2),8)，最后 QListData::dispose(param_1)"
     },
     {
       "address": "0x3b8ee",
@@ -11434,9 +11514,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x3b8ee.c",
-      "sha256": "1a3e56fce327b836b94727866686e7c0fe6ae99c858af88bd106ecf3d5218bf8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9de7cdad5dc2674d896234dd44c4b6e503b28acd381cc5365edb9f3d74d10353",
+      "status": "written",
+      "analysis_evidence": "QTextStream::operator<<(*(this),param_1) 后调用 maybeSpace(this)"
     },
     {
       "address": "0x3b904",
@@ -11463,9 +11543,9 @@
       "mode": "Thumb",
       "qualified_name": "BleControl::test1",
       "relative_path": "functions/0x3b954.c",
-      "sha256": "b9e432cb934c8af8a8e4e431b1bf077fc97f6dcc45b132cc5b8b65d8ca27ff01",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d194d40bb1f1b1f034cf8bfc585ff29756c013858392a19a1b9a7e27c4942d84",
+      "status": "written",
+      "analysis_evidence": "调用 signalFrontWheelInfo(this,tFPressure,0x10,0x17)；tFPressure+=10；if(399<tFPressure) tFPressure=100"
     },
     {
       "address": "0x3b988",
@@ -11474,9 +11554,9 @@
       "mode": "Thumb",
       "qualified_name": "BleControl::test2",
       "relative_path": "functions/0x3b988.c",
-      "sha256": "9ce8f68a5c3e8f973b81bf4b0bf32536329945d7d9bbef01839dc7c61a8eda9d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7a483feb96dc0c781f30aa0bf228c6ebc1bcef5bc9a173fd57ea7600d431b76",
+      "status": "written",
+      "analysis_evidence": "调用 signalRearWheelInfo(this,rFPressure,0x10,0x1c)；rFPressure+=10；if(399<rFPressure) rFPressure=100"
     },
     {
       "address": "0x3b9bc",
@@ -11485,9 +11565,9 @@
       "mode": "Thumb",
       "qualified_name": "BleControl::bleInit",
       "relative_path": "functions/0x3b9bc.c",
-      "sha256": "86e1a903bc4c45395667061091f0d3bd8d22806d556cfb24cc70eae38c058525",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e897a6d5e07d0bcfdf62c73e3e8402b065e48f0d0326b3dd594c7f9e0e4888d",
+      "status": "written",
+      "analysis_evidence": "两次 signalFrontWheelInfo/signalRearWheelInfo 传字段；this[0x29]!=0 调 signalFrontWheelLoss，this[0x3d]!=0 调 signalRearWheelLoss"
     },
     {
       "address": "0x3ba00",
@@ -11526,9 +11606,9 @@
       "mode": "Thumb",
       "qualified_name": "__gnu_cxx::__to_xstring<std::__cxx11::string,char>",
       "relative_path": "functions/0x3ba8c.c",
-      "sha256": "20582f18ad66d23bca557a0496af31d931ea04297fa7f16c100a79ee8ab74938",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0df57bff5541d876645c16fa0bf6810bebf5477d3182020f222344a4b91b0afd",
+      "status": "written",
+      "analysis_evidence": "调用 (*param_1)(acStack_a0+iVar1+0x80,param_2,param_3,0)（vsnprintf 语义）；if(0xf<local_1c) std::string::_M_create；_S_copy_chars 拷贝并写结尾 '\\0'"
     },
     {
       "address": "0x3baf6",
@@ -11587,9 +11667,9 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QString,AdapterPressure>::destroy",
       "relative_path": "functions/0x3bc3c.c",
-      "sha256": "73f94211059e6e29acec45d21f11a2cd7131a94c0b09ad5d906676f27e6613be",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f406ebd0981ecc6a5db1b6ab059717efbf720e17378be84ca35fe0504f8dadc4",
+      "status": "written",
+      "analysis_evidence": "*(this+0xc)!=0 时调用 QMapNode<QString,AdapterPressure>::destroySubTree 与 QMapDataBase::freeTree(this,*(this+0xc))；末尾 QMapDataBase::freeData(this)"
     },
     {
       "address": "0x3bc5c",
@@ -11628,9 +11708,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<LeakageInfo>::detach_helper_grow",
       "relative_path": "functions/0x3bcea.c",
-      "sha256": "a708821836ecf6ce171e3abe1bcd9e9c61d1b10552e1d0474b7a21ee681ae170",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ed1faa1cadb1693c62ae9a8513fcc8d522d708d98d1b18844dfa4de8254cea1",
+      "status": "written",
+      "analysis_evidence": "QListData::detach_grow(this,&local_1c)；两次 node_copy 调用；QtPrivate::RefCount::deref 返回0时调用 FUN_0003b8bc；返回新插入位置地址"
     },
     {
       "address": "0x3bdbc",
@@ -11649,9 +11729,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<LeakageInfo>::detach_helper",
       "relative_path": "functions/0x3be26.c",
-      "sha256": "6b064a673832d67171ff524434e26b3a5caddaf01a3415cb37d8eff788749edf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b4d21d482bca7eef353c0014255abbc3a443738dfd6745a19f65c508b41ee18",
+      "status": "written",
+      "analysis_evidence": "QListData::detach(param_1)；node_copy 搬运 begin..end；QtPrivate::RefCount::deref(this) 返回0则 FUN_0003b8bc(this)"
     },
     {
       "address": "0x3be82",
@@ -11660,9 +11740,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<LeakageInfo>::detach",
       "relative_path": "functions/0x3be82.c",
-      "sha256": "8fc5b012d00dee37c45ed082d6f757f6d63fe3e711fe7d9610e5fb2c55b1b949",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c60b1edb11696c9e6d1c6546cb83e735a2231950819562935f1db67286e9b99a",
+      "status": "written",
+      "analysis_evidence": "if(**(uint**)this<2) return；QListData::detach + node_copy；deref==0 调 FUN_0003b8bc"
     },
     {
       "address": "0x3be92",
@@ -11671,9 +11751,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<LeakageInfo>::replace",
       "relative_path": "functions/0x3be92.c",
-      "sha256": "060095ff566a3cc73b86979daf6d69b1d7de98ee575dc774b3dfa7e8ada44164",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e2c2254e1adb12f1825c3b7d934312d535314e9f639d793158ccf663309b3c00",
+      "status": "written",
+      "analysis_evidence": "先调用 detach(this)；写入 *(puVar2)=*(param_2)、puVar2[1]=*(param_2+4)，槽位偏移 (param_1+*(this+8))*4+0x10"
     },
     {
       "address": "0x3beb4",
@@ -11702,9 +11782,9 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,AdapterPressure>::copy",
       "relative_path": "functions/0x3bf06.c",
-      "sha256": "3236e4b22e2ba796d3dbcc55b33f220de47b615f737bbc5324f69c093027c8cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a4a5db9fe0981e67a56dbade3cc6e406359e6c7b501668139bd736d5e456dc36",
+      "status": "written",
+      "analysis_evidence": "FUN_0003b74c 创建节点；uVar3=*puVar1&0xfffffffe|(*(this)&1) 写入；对 *(this+4)/*(this+8) 递归调用 copy 并设置 puVar1[1]/[2] 与父指针 `*puVar2 = uVar3&3 | puVar1`"
     },
     {
       "address": "0x3bf6e",
@@ -11713,9 +11793,9 @@
       "mode": "Thumb",
       "qualified_name": "QMap<QString,AdapterPressure>::detach",
       "relative_path": "functions/0x3bf6e.c",
-      "sha256": "ad30a2414602f2dd39702a513bc8377dfe94d76a75a159db9a60c31161c321d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "affec8a518b12bcecd400fd98627c360f75c676859fdf618550d848d39c793aa",
+      "status": "written",
+      "analysis_evidence": "if(**(uint**)this<2) return；QMapDataBase::createData()；QMapNode<QString,AdapterPressure>::copy；RefCount::deref 为0调 destroy；QMapDataBase::recalcMostLeftNode"
     },
     {
       "address": "0x3bfb8",
@@ -11834,9 +11914,9 @@
       "mode": "Thumb",
       "qualified_name": "BleControl::analysisData",
       "relative_path": "functions/0x3cc88.c",
-      "sha256": "f8097b58464a4afc552897fc4039bd05fa1d43c8ba94d0509c6a4c7be7ac09cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e8c5db9e7fa6c88de198572451142a4db8ea9add43b04d0dd2f70ab0a988dc9",
+      "status": "written",
+      "analysis_evidence": "isDevice(this+0x10/param_1) 与 isDevice(this+0x14/param_1)；VectorSignedToFloat(byte[0x16])*3.14 得 iVar1；(byte[0x18]/100+1.22)*10 得 iVar9；uVar5=byte[0xd] 循环8次取最低位写入告警数组；property_set(\"persist.sys.front_data\"/\"persist.sys.rear_data\")、startKeepLoseFront/Rear、this[0x60]/[0x61] 首次启动 QTimer"
     },
     {
       "address": "0x3cfa8",
@@ -11855,9 +11935,9 @@
       "mode": "Thumb",
       "qualified_name": "BleControl::adapterFrontWheelDevice",
       "relative_path": "functions/0x3d0ec.c",
-      "sha256": "7dbe642db6189c240d4141e58635fee242f4345d5084b9b9aa0a373dc622f4a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cca804d6268d3c27baeed1b2f457780a37455c98044485186b67879b480faeae",
+      "status": "written",
+      "analysis_evidence": "this[0x75]!=0 分支调 startService(this)（this[0x74]==0 时）、this[0x71]=1；operator_new(0x18) QTimer 并 QObject::connect 到 slotAdapterTimeout；QMap<QString,AdapterPressure>::clear；QTimer::start(*(this+0x44))；否则打印\"no ble\""
     },
     {
       "address": "0x3d258",
@@ -11866,9 +11946,9 @@
       "mode": "Thumb",
       "qualified_name": "BleControl::adapterRearWheelDevice",
       "relative_path": "functions/0x3d258.c",
-      "sha256": "711a5acbf249f8ae8538833ca4054aeecdf1dacee63b2f92546c9b41f979f523",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aaca1360844484c93108369eb6e647d2959e56c5c2d7d884091bf24ff459d076",
+      "status": "written",
+      "analysis_evidence": "结构同 adapterFrontWheelDevice，区别为 this[0x72]=1 与日志\"adapterRearWheelDevice\"；同样调用 startService、QTimer 构造/连接、QMap<QString,AdapterPressure>::clear 与 QTimer::start"
     },
     {
       "address": "0x3d3c4",
@@ -11887,9 +11967,9 @@
       "mode": "Thumb",
       "qualified_name": "BleControl::adapterDevice",
       "relative_path": "functions/0x3d44c.c",
-      "sha256": "2ad49d1dfa3d9e4b07fa2f567ad82abe30bbdf06aa3278a50e8b881ca16a9709",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "68dd245ff24cb010513dcb9b509cef3aeefd341e2c89d7c98bad5f6b038006a1",
+      "status": "written",
+      "analysis_evidence": "if(param_1>>4==1) 调 adapterFrontWheelDevice(this)；else if((param_1&0xf)==1) 调 adapterRearWheelDevice(this)；日志\"trigger match: \""
     },
     {
       "address": "0x3d4f0",
@@ -11948,9 +12028,9 @@
       "mode": "Thumb",
       "qualified_name": "BleControl::adapterDeviceId",
       "relative_path": "functions/0x3de1c.c",
-      "sha256": "303bc30b85c92a9bdb43bb66c41f26015a7b20ef984515ffa3ba60ac7fadc640",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "568c8b65e562349fd4672ad18231109394c7f392d9b76621a5875b08806ad70a",
+      "status": "written",
+      "analysis_evidence": "QString::fromAscii_helper(\"%1\",2) + QString::arg(...,2,0x10,0x30) 四位拼接；QMapData<QString,AdapterPressure>::findNode/operator[]；*puVar5=uVar7、puVar5[1]=1；计数1<times 时 memcpy param_1+0x12 到 this+0x10 或 this+0x14，调用 setBleDeviceId、QTimer::stop"
     },
     {
       "address": "0x3e0f0",
@@ -11959,9 +12039,9 @@
       "mode": "Thumb",
       "qualified_name": "TTBTGattCbk::BTGattCBK",
       "relative_path": "functions/0x3e0f0.c",
-      "sha256": "0426c81944749e06ced4b0cf873d487214f8ae9616b8d87cd42100c22497a129",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "216046c0f76c0d6350215b58b47127ba909b4948f36600cb14a3c287e78bbe57",
+      "status": "written",
+      "analysis_evidence": "if(param_3==7){...QTimer::stop; BleControl::startScan(control);}；if(param_3==8){QTimer::stop; puVar3=(uchar*)(param_4+0x2c); checkDevice(puVar3) 非0 时调用 adapterDeviceId(control,puVar3) 与 analysisData(control,puVar3)}；日志\"EVENT_GATT_DISCOVERY_FINISHED\""
     },
     {
       "address": "0x3e1c4",
@@ -12378,9 +12458,9 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::assign<QObject>",
       "relative_path": "functions/0x3f4c2.c",
-      "sha256": "1be20bf35f87a6ba8bce769eafcf9f333f5713b643641dee1f71085333d8bfb8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8ed42624505e49323356e08e3521eca8a44ab3c031b7fb823fe987aec43447e",
+      "status": "written",
+      "analysis_evidence": "param_1==0 时 piVar2=0，否则 ExternalRefCountData::getAndRef(param_1)；piVar2!=*(this) 时 QBasicAtomicOps<4>::ref/deref，旧块归零则 operator_delete；写 *(this)=piVar2、*(this+4)=param_1；末尾 ~QWeakPointer"
     },
     {
       "address": "0x3f50c",
@@ -12388,9 +12468,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3f50c.c",
-      "sha256": "cb1aff245afd5fc0f1885f712d857f6d73238a05ea66a19affcf275f2f9665af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d5bd98edbce2475712c09cb8c3dada9a8cd016492a9f8694402efe2a5db6f9a",
+      "status": "written",
+      "analysis_evidence": "DAT_00069658 位测试 + __cxa_guard_acquire/release；DAT_00069660/64 作为 QPointer 存储；operator_new(0x18)+DashClustorPlugin::DashClustorPlugin；QWeakPointer<QObject>::assign；__aeabi_atexit(&DAT_00069660,QPointer<QObject>::~QPointer,...)；返回值取 DAT_00069664"
     },
     {
       "address": "0x3f5b0",

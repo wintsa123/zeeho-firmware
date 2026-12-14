@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0005a5d0、FUN_0005a5de。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0005a5d0、FUN_0005a5de、FUN_0005a642、FUN_000204c8，使用字符串 "P2P: * Operating Channel: Regulatory Class %u…"。
 // 名称：FUN_0005aa00
 // 地址：0x5aa00
 // 组件：wpa_supplicant

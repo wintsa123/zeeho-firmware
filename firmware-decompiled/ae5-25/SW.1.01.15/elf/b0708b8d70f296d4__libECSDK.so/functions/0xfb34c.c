@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、std::condition_variable::notify_one 的调用。
+// 功能：实现 resume：处理相关业务逻辑；调用 CarbitECSDK::DataService::resume、DataMemoryBarrier、std::condition_variable::notify_one、notifySendNext，根据条件分支处理，返回处理结果。
 // 名称：resume
 // 地址：0xfb34c
 // 组件：libECSDK.so

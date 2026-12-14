@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：关闭蓝牙服务：发送 AT+BTEN 关机命令并返回结果符号位。
 // 名称：BTSrv_disable
 // 地址：0x34718
 // 组件：libbt-ipc.so

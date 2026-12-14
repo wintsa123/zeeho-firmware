@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr 的调用。
+// 功能：实现 __once_proxy：处理相关业务逻辑；调用 __tls_get_addr，操作全局量 PTR_41d68b64。
 // 名称：__once_proxy
 // 地址：0x41cba7ac
 // 组件：libstdc++.so.6.0.28

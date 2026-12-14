@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debug_info_real 的调用。
+// 功能：实现 afc_file_write：设置、写入或发送数据；调用 FUN_0001aee0、debug_info_real、FUN_0001af10、FUN_0001b044、FUN_0001b3ec，使用字符串 "afc_file_write"，根据条件分支处理，读写参数对象字段。
 // 名称：afc_file_write
 // 地址：0x1bb6c
 // 组件：libimobiledevice.so

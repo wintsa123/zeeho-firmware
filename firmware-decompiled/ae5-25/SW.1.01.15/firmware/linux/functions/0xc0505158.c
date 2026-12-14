@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_alg_lookup、__request_module 的调用。
+// 功能：crypto_larval_lookup 核心实现：先 crypto_alg_lookup，未命中则请求模块（crypto-<name> 和 crypto-<name>-all），再查一次；仍缺失则分配 larval 并插入链表，最后等待完成。
 // 名称：crypto_larval_lookup.part.0
 // 地址：0xc0505158
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_write_lock、CRYPTO_THREAD_unlock 的调用。
+// 功能：实现 SSL_CTX_set_generate_session_id：设置、写入或发送数据；调用 CRYPTO_THREAD_write_lock、CRYPTO_THREAD_unlock，返回处理结果。
 // 名称：SSL_CTX_set_generate_session_id
 // 地址：0x330e0
 // 组件：libssl.so.1.1

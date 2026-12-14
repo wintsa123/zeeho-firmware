@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：mq 超时扫描工作：遍历队列 busy tags 检查超时请求；若存在未到期的最近 deadline 则重设定时器，否则对空闲 hctx 调用 __blk_mq_tag_idle，最后释放队列引用。
 // 名称：blk_mq_timeout_work
 // 地址：0xc0520bb8
 // 组件：Linux

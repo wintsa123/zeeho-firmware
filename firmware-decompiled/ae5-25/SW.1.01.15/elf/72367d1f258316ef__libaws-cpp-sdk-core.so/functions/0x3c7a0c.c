@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回被 reference_wrapper 包装的 const vector<EndpointParameter> 的地址，供构造引用包装。
 // 名称：_S_fun
 // 地址：0x3c7a0c
 // 组件：libaws-cpp-sdk-core.so

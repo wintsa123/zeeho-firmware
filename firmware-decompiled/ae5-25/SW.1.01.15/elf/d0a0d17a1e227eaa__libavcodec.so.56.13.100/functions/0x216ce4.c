@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get 的调用。
+// 功能：实现 av_picture_crop：处理相关业务逻辑；调用 av_pix_fmt_desc_get、FUN_003e7f94，操作全局量 LAB_00216dc4、LAB_00216d82，根据条件分支处理，读写参数对象字段。
 // 名称：av_picture_crop
 // 地址：0x216ce4
 // 组件：libavcodec.so.56.13.100

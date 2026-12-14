@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::find、std::__cxx11::string::length 的调用。
+// 功能：截取 authority 结束到 ? 之前的路径部分并设置 URI 路径
 // 名称：ExtractAndSetPath
 // 地址：0x3248e0
 // 组件：libaws-cpp-sdk-core.so

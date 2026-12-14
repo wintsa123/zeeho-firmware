@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new、OPENSSL_sk_push 的调用。
+// 功能：实现 X509_CRL_add0_revoked：设置、写入或发送数据；调用 OPENSSL_sk_new、OPENSSL_sk_push、ERR_put_error，使用字符串 "crypto/x509/x_crl.c"，并访问全局量 LAB_00162048_1，根据条件分支处理。
 // 名称：X509_CRL_add0_revoked
 // 地址：0x1625f8
 // 组件：libcrypto.so.1.1

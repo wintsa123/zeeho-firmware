@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、sprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 strlen、sprintf、FUN_00011f70、__isoc99_sscanf、__errno_location，使用字符串 "%d:%d "，根据条件分支处理，返回处理结果。
 // 名称：FUN_000127c0
 // 地址：0x127c0
 // 组件：nandwrite

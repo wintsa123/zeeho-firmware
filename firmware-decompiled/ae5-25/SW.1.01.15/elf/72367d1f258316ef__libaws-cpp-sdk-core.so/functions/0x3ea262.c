@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_atexit 的调用。
+// 功能：静态初始化例程：若初始化标志为 (1,0xffff) 则用 __aeabi_atexit 注册 JsonObject::s_errorMessage 与 s_okMessage 两个 unique_ptr<string> 的析构。
 // 名称：FUN_003ea262
 // 地址：0x3ea262
 // 组件：libaws-cpp-sdk-core.so

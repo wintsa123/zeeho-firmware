@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_first、__udivsi3 的调用。
+// 功能：丢弃 rbtree 缓存中指定寄存器范围的项：清位并更新块状态。
 // 名称：regcache_rbtree_drop
 // 地址：0xc058f0bc
 // 组件：Linux

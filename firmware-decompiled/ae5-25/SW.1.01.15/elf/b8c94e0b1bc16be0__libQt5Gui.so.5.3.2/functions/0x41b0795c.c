@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_get_io_ptr、QIODevice::write 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 png_get_io_ptr、QIODevice::write、png_error，使用字符串 "Write Error"，根据条件分支处理。
 // 名称：FUN_41b0795c
 // 地址：0x41b0795c
 // 组件：libQt5Gui.so.5.3.2

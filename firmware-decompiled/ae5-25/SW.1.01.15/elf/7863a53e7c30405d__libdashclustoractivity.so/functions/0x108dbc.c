@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_lamp_fcw_warn_state：FCW 前碰撞预警状态槽；配置字 byte[0x12] 的 bit6 使能时把 param_1=1/2 映射为 3/2，其他值或未使能置 0，写入 this+0xd4 后调用 checkWarnView。
 // 名称：slots_lamp_fcw_warn_state
 // 地址：0x108dbc
 // 组件：libdashclustoractivity.so

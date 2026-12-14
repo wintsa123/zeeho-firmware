@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor 的调用。
+// 功能：实现 NET_TCP_Client：处理相关业务逻辑；调用 BpPlatformControl::NET_TCP_Client、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
 // 名称：NET_TCP_Client
 // 地址：0x1d6c2
 // 组件：libpfc_service.so

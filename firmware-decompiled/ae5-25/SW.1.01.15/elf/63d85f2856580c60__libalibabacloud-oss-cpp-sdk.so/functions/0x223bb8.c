@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00223d4e、FUN_00223d64。
+// 功能：实现 __destroy<AlibabaCloud::OSS::Outcome<AlibabaCloud::OSS::OssError,AlibabaCloud::OSS::PutObjectResu…：清理、释放相关资源或注销对象；调用 FUN_00223d4e、FUN_00223d64，根据条件分支处理，包含循环遍历。
 // 名称：__destroy<AlibabaCloud::OSS::Outcome<AlibabaCloud::OSS::OssError,AlibabaCloud::OSS::PutObjectResult>*>
 // 地址：0x223bb8
 // 组件：libalibabacloud-oss-cpp-sdk.so

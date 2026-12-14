@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 css_next_child 的调用。
+// 功能：判断 css 是否存在在线子节点：遍历 css->children 链表，用 css_next_child 找到任一 flags 含 CSS_ONLINE 的子 css 即返回真。
 // 名称：css_has_online_children
 // 地址：0xc0458c58
 // 组件：Linux

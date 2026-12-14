@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、memcmp 的调用。
+// 功能：恢复 A2DP 音频：校验挂起标志与编解码状态/远端地址后，将解码状态置10并恢复输出。
 // 名称：a2dp_sink_audio_resume
 // 地址：0x45ea8
 // 组件：libbt-ipc.so

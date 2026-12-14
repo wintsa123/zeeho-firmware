@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_byte_buf_append_dynamic 的调用。
+// 功能：X.509 提供者 HTTP 响应体回调：响应长度未超过 0x800 时动态追加到响应缓冲，超限则通过连接协调器终止请求并报错误码 4，追加失败同样终止并返回 -1。
 // 名称：FUN_0041cbe0
 // 地址：0x41cbe0
 // 组件：libaws-cpp-sdk-core.so

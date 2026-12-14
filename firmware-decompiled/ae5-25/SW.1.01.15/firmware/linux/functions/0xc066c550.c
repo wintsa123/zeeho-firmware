@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_v4_mtu_reduced_part_0 的调用。
+// 功能：PMTU 缩减回调入口：仅对 TCP 状态继续，转调 tcp_v4_mtu_reduced.part.0 完成 MTU 更新与重传触发。
 // 名称：tcp_v4_mtu_reduced
 // 地址：0xc066c550
 // 组件：Linux

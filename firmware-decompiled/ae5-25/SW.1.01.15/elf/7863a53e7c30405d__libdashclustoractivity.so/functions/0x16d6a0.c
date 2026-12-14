@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：布局车速数字：若父对象 +0xb4 的文本项存在则 addItem，构造 Alibaba PuHuiTi 字体、按 "0" 字宽计算垂直居中 y 偏移并 setPos，再设字体与文字颜色索引 3。
 // 名称：NewSpeedValueTxt
 // 地址：0x16d6a0
 // 组件：libdashclustoractivity.so

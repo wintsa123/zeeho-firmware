@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_release、kfree 的调用。
+// 功能：释放 per-net ICMPv6 控制套接字：取 net+0x440 的 per-cpu 数组，首元素存在则 sock_release 其套接字，然后 kfree 释放数组。
 // 名称：icmpv6_sk_exit
 // 地址：0xc06cc924
 // 组件：Linux

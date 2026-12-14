@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::DateTime::Now 的调用。
+// 功能：以当前时间加签名器自身的时钟偏差，计算并返回签名时间戳。
 // 名称：GetSigningTimestamp
 // 地址：0x3a5e8e
 // 组件：libaws-cpp-sdk-core.so

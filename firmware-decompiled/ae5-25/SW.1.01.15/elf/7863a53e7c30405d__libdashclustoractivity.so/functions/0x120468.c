@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThread::QThread、Api_BtPhone::getInstance 的调用。
+// 功能：Music::Init：创建 0x24 字节 MusicThread 子对象（vtable PTR_metaObject_0212b71c）并挂到 this+0xb0、回指 this；连接 Api_BtPhone 的音乐信息与播放时间信号到线程槽、线程 signal_update 到本对象 slot_update；启动线程并 InitState；蓝牙电话状态 >1 时把 this+0x98 置 2 并复制 +0x504/+0x508 地址数据。
 // 名称：Init
 // 地址：0x120468
 // 组件：libdashclustoractivity.so

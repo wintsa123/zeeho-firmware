@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、idr_remove 的调用。
+// 功能：注销队列的 bsg 设备：加锁从 idr 删除 minor、移除 sysfs 链接、device_unregister 并 put_device。
 // 名称：bsg_unregister_queue
 // 地址：0xc05292bc
 // 组件：Linux

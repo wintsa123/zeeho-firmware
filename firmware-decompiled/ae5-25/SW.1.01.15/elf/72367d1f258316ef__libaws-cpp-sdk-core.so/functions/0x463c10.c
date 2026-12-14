@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_event_loop_unsubscribe_from_io_events、getsockopt 的调用。
+// 功能：取消 socket 的 IO 事件监听并读取、记录 socket 错误
 // 名称：FUN_00463c10
 // 地址：0x463c10
 // 组件：libaws-cpp-sdk-core.so

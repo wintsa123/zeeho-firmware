@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdrom_get_disc_info、cdrom_get_track_info_constprop_0 的调用。
+// 功能：计算最后写入地址：读取光盘信息与轨道信息，按轨道起始与长度推导最后写入的 LBA。
 // 名称：cdrom_get_last_written
 // 地址：0xc05b72a0
 // 组件：Linux

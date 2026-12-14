@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::detach、slot_BtConnectChange 的调用。
+// 功能：Music::slot_btphone_telphone_connect：蓝牙电话连接槽，从 QByteArray 复制出 _BTAddr（4 字节地址 + 2 字节字段），以状态 2 调用 slot_BtConnectChange。
 // 名称：slot_btphone_telphone_connect
 // 地址：0x11fe98
 // 组件：libdashclustoractivity.so

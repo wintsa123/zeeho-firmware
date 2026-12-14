@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_get_afinfo、xfrm_state_put_afinfo 的调用。
+// 功能：向本地套接字报告 xfrm 输出错误：按 SA 地址族取 afinfo 调用 local_error 回调后释放 afinfo。
 // 名称：xfrm_local_error
 // 地址：0xc0690d38
 // 组件：Linux

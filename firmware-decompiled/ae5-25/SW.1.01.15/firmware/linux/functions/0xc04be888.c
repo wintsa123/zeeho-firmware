@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、locks_copy_conflock 的调用。
+// 功能：复制完整文件锁：若目标 new->fl_ops（+0x5c）非空则报告一次 warn_slowpath_null("fs/locks.c",0x17c)；调用 locks_copy_conflock 复制冲突字段；再复制 fl_file(+0x3c) 与 fl_ops(+0x5c)，若源 fl_ops 首成员 fl_copy_lock 回调非空则以 (new, src) 调用
 // 名称：locks_copy_lock
 // 地址：0xc04be888
 // 组件：Linux

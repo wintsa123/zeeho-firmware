@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_buf 的调用。
+// 功能：从文件内容初始化 PEM 对象数组，逐块解析证书/私钥
 // 名称：aws_pem_objects_init_from_file_contents
 // 地址：0x470a34
 // 组件：libaws-cpp-sdk-core.so

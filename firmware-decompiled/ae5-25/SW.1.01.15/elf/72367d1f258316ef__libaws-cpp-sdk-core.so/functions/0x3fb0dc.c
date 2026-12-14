@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 ClientBootstrap 关闭完成回调：把 std::function 移动到成员保存。
 // 名称：SetShutdownCompleteCallback
 // 地址：0x3fb0dc
 // 组件：libaws-cpp-sdk-core.so

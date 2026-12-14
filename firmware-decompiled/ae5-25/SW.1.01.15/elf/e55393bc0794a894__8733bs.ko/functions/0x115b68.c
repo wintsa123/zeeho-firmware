@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：实现 rtw_btc_ex_rf_status_notify：处理相关业务逻辑；调用 snprintf、s、printk、FUN_0010f9a8，使用字符串 "[BTCoex], %s(): RF is turned ON!! "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_btc_ex_rf_status_notify
 // 地址：0x115b68
 // 组件：8733bs.ko

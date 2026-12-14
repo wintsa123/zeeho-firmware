@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy 的调用。
+// 功能：实现 gcoOS_StrCopySafe：复制、移动或整理数据；调用 strncpy。
 // 名称：gcoOS_StrCopySafe
 // 地址：0x36208
 // 组件：libGAL.so

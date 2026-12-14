@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl 的调用。
+// 功能：实现 rpc_resume_srv：处理相关业务逻辑；调用 FUN_00010d0c、ioctl，根据条件分支处理。
 // 名称：rpc_resume_srv
 // 地址：0x110ec
 // 组件：libdrv_ipc.so

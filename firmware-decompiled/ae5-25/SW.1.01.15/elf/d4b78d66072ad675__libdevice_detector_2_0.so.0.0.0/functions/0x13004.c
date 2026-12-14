@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 p_Var1 偏移 4 处的操作。
+// 功能：实现 _M_copy<std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::…：查询、读取或获取所需数据；调用 FUN_00012876，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_M_copy<std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_Alloc_node>
 // 地址：0x13004
 // 组件：libdevice_detector_2_0.so.0.0.0

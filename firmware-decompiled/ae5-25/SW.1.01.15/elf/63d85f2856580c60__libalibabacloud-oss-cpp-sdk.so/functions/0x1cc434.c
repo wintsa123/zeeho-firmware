@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001cd28a、FUN_001cd2ec。
+// 功能：实现 __uninit_default<std::_Deque_iterator<AlibabaCloud::OSS::Json::OurReader::ErrorInfo,AlibabaCloud:…：清理、释放相关资源或注销对象；调用 FUN_001cd28a、FUN_001cd2ec、FUN_001cd304、FUN_001cd31a、FUN_001cd2ac，包含循环遍历。
 // 名称：__uninit_default<std::_Deque_iterator<AlibabaCloud::OSS::Json::OurReader::ErrorInfo,AlibabaCloud::OSS::Json::OurReader::ErrorInfo&,AlibabaCloud::OSS::Json::OurReader::ErrorInfo*>>
 // 地址：0x1cc434
 // 组件：libalibabacloud-oss-cpp-sdk.so

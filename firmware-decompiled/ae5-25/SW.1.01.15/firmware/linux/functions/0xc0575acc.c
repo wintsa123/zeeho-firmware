@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、snprintf 的调用。
+// 功能：带缩进和行号前缀的可变参数格式化输出，自动补换行，走 debugfs 或 printk。
 // 名称：_PrintString.constprop.0
 // 地址：0xc0575acc
 // 组件：Linux

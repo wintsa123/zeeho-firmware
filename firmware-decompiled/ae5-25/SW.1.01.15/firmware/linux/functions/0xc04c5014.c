@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、get_pid_task 的调用。
+// 功能：proc_pid_cmdline_read：读 /proc/pid/cmdline；从 mm->arg_start/arg_end 及 arg_end 后环境/辅助区取命令行与参数区，按 4KB 分块 access_remote_vm 读取并用 strnlen 找结束符，把各段用 NUL 分隔拷贝到用户缓冲，更新 file 位置。
 // 名称：proc_pid_cmdline_read
 // 地址：0xc04c5014
 // 组件：Linux

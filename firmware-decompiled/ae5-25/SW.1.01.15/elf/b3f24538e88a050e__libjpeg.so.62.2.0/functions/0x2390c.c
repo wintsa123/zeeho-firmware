@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jinit_master_decompress 的调用。
+// 功能：实现 jpeg_start_decompress：初始化、分配或创建对象并建立所需关联；调用 jinit_master_decompress，操作全局量 LAB_0002384c、LAB_00023984，根据条件分支处理，包含循环遍历。
 // 名称：jpeg_start_decompress
 // 地址：0x2390c
 // 组件：libjpeg.so.62.2.0

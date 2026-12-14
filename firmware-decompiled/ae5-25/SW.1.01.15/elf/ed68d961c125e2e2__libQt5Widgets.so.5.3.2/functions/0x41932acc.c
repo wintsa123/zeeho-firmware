@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetPrivate::clipRect、QRect::intersects 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418b4b20、FUN_41931958、FUN_41924586、FUN_419353d4、FUN_4192fd84，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41932acc
 // 地址：0x41932acc
 // 组件：libQt5Widgets.so.5.3.2

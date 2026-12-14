@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 getAirplayInfo：查询、读取或获取所需数据；调用 block、CarbitECSDK::ECContext::getAirplayInfo、pthread_mutex_lock、std::__throw_system_error、std::__cxx11::string::_M_assign，根据条件分支处理，返回处理结果。
 // 名称：getAirplayInfo
 // 地址：0x11ae4c
 // 组件：libECSDK.so

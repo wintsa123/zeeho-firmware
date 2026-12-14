@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 str_parms_create、strdup 的调用。
+// 功能：实现 str_parms_create_str：初始化、分配或创建对象并建立所需关联；调用 str_parms_create、strdup、str_parms_destroy、strtok_r、strchr，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：str_parms_create_str
 // 地址：0x42183f2c
 // 组件：libcutils.so

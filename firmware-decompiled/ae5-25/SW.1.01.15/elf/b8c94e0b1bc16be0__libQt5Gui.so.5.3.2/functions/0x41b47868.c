@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toString、QString::toInt 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::toString、QString::toInt、FUN_41ae827e、QString::endsWith、strlen，操作全局量 LAB_41b478b2、LAB_41b47898，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b47868
 // 地址：0x41b47868
 // 组件：libQt5Gui.so.5.3.2

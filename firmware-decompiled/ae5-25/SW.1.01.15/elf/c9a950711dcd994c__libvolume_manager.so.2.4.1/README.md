@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 112 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
+正文 112 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
 
 原件路径 `filesystems/spsdk/lib/libvolume_manager.so.2.4.1`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · startup、shutdown。以下功能依据静态注释推断。
+共享库 · startup、getVersion、freeVolume。以下功能依据静态注释推断。
 
-- [0x13018](functions/0x13018.c) 将调用转交给 startup。
-- [0x1302a](functions/0x1302a.c) 通过表中偏移 4 处的函数指针转发调用。
-- [0x13032](functions/0x13032.c) 将调用转交给 shutdown。
+- [0x13010](functions/0x13010.c) 实现 startup：处理相关业务逻辑；调用 sp\_volume::SPVolumeManagerImpl::startup，返回处理结果。
+- [0x13078](functions/0x13078.c) 实现 getVersion：查询、读取或获取所需数据；调用 sp\_volume::SPVolumeManagerImpl::getVersion、android::String8::\~String8，使用字符串 "2.4"，返回处理结果。
+- [0x130c8](functions/0x130c8.c) 实现 freeVolume：中止执行流程或报告断言失败；调用 sp\_volume::SPVolumeManagerImpl::freeVolume、\_\_assert\_fail、SPVolumeImpl::\~SPVolumeImpl、operator\_delete，使用字符串 "volume"，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

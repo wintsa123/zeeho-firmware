@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：在已分配节点内存上构造 pair<std::string_const,std::string> 值对象
 // 名称：_M_construct_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>const&>
 // 地址：0x337d50
 // 组件：libaws-cpp-sdk-core.so

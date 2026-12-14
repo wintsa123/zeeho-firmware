@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、HierarchicalStateMachine::StateMachine::sendMessage 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00017c9c、FUN_0001c424、__android_log_print、operator_new、FUN_0001aa60，使用字符串 "WifiManagerImpl"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001ccc8
 // 地址：0x1ccc8
 // 组件：networkmanager

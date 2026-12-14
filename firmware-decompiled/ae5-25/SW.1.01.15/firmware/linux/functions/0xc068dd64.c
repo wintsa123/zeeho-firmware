@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、synchronize_sched 的调用。
+// 功能：SA 延迟回收任务：从待销毁链表取出状态，取消定时器/tasklet，释放算法/模式模块及对象内存。
 // 名称：xfrm_state_gc_task
 // 地址：0xc068dd64
 // 组件：Linux

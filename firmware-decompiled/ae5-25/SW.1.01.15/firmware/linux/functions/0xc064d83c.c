@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注销并释放 xt 表：持协议族锁从表链表摘除并写毒值，取回其私有 entries 表指针，解锁后 kfree 表结构并返回旧表指针供调用者释放。
 // 名称：xt_unregister_table
 // 地址：0xc064d83c
 // 组件：Linux

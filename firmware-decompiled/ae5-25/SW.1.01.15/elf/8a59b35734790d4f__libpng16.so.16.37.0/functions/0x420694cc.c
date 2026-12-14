@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning、png_save_uint_16 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_warning、FUN_42068928、png_save_uint_16、png_write_chunk_data、png_write_chunk_end，使用字符串 "Invalid number of histogram entries specified"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_420694cc
 // 地址：0x420694cc
 // 组件：libpng16.so.16.37.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rl32、avio_rl16 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_rl32、avio_rl16、avio_r8、avformat_new_stream、avpriv_set_pts_info，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00035d34
 // 地址：0x35d34
 // 组件：libavformat.so.56.15.102

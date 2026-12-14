@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、tcp_gro_complete 的调用。
+// 功能：IPv4 TCP GRO 完成回调：按 IP 版本/网络头校验并计算传输层校验和，调用 tcp_gro_complete 设置 GSO 类型。
 // 名称：tcp4_gro_complete
 // 地址：0xc067055c
 // 组件：Linux

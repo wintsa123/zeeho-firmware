@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRect::contains、SUB41 的调用。
+// 功能：实现 indexAt：处理相关业务逻辑；调用 QListView::indexAt、FUN_4193505c、FUN_419351e8、FUN_418cd85a、QRect::contains，操作全局量 LAB_41931070，根据条件分支处理，读写参数对象字段。
 // 名称：indexAt
 // 地址：0x41930fe8
 // 组件：libQt5Widgets.so.5.3.2

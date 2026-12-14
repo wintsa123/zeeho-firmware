@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 rtw_desc_rate_to_bitrate：处理相关业务逻辑；调用 s、printk，使用字符串 "%s%sRTW: %s(%s) fwstate:0x%08x - WIFI_STATION…"，并访问全局量 DAT_0011be4c，按多分支选择处理路径。
 // 名称：rtw_desc_rate_to_bitrate
 // 地址：0x41f5a
 // 组件：8733bs.ko

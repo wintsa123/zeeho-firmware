@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardBottomBar::NewDayTxt：输出调试日志，并清理主题对象中 +0xec 的日期文本共享对象（置零后按需释放控制块）。
 // 名称：NewDayTxt
 // 地址：0x4d910
 // 组件：libcfeasyconnect.so

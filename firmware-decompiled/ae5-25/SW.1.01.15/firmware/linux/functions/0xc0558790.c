@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的获取路径（tty_port_tty_get），调用 warn_slowpath_null。
+// 功能：获取 tty_port 关联的 tty 并增加其 kref 引用，返回 tty 或 NULL
 // 名称：tty_port_tty_get
 // 地址：0xc0558790
 // 组件：Linux

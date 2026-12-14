@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：Qt 迭代器持有者销毁辅助（QList<QPoint> const_iterator）：释放迭代器所有者对象。
 // 名称：destroy
 // 地址：0xa5e70
 // 组件：libsetupviews.so.1.0.0

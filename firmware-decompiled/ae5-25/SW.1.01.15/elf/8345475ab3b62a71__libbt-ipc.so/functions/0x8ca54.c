@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：执行定点复数 FFT：对 2^order 个复数点做位反转、旋转因子蝶形和可选归一化。
 // 名称：WebRtcSpl_ComplexFFT
 // 地址：0x8ca54
 // 组件：libbt-ipc.so

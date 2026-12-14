@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_mutex、__gnu_cxx::__throw_concurrence_lock_error 的调用。
+// 功能：实现 _M_detach_singular：构造异常对象并抛出异常；调用 __gnu_debug::_Safe_sequence_base::_M_detach_singular、_M_get_mutex、pthread_mutex_lock、__gnu_cxx::__throw_concurrence_lock_error、_Safe_iterator_base::_M_singular，操作全局量 LAB_41cb92c4、PTR____concurrence_unlock_error_41d632f0，…
 // 名称：_M_detach_singular
 // 地址：0x41cb928c
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、skb_ensure_writable 的调用。
+// 功能：从 skb 中弹出 VLAN 标签（硬件加速或软件标签），调整协议字段与 MAC 头，并把 VLAN TCI 返回给调用者。
 // 名称：__skb_vlan_pop
 // 地址：0xc061dfc0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_rf_reg、printk 的调用。
+// 功能：实现 phydm_set_kfree_to_rf_8814a：设置、写入或发送数据；调用 odm_set_rf_reg、printk、phy_ConfigKFree8814A，使用字符串 "%s%sRTW: [RF] phy_ConfigKFree8814A(): RF_0x55…"，按多分支选择处理路径，读写参数对象字段。
 // 名称：phydm_set_kfree_to_rf_8814a
 // 地址：0xf5bbc
 // 组件：8733bs.ko

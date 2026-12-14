@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qNormalizeRadii、QPainterPath::QPainterPath 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418b7eac、qNormalizeRadii、FUN_418b4b0e、FUN_41876aaa、QPainterPath::QPainterPath，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_418aafc0
 // 地址：0x418aafc0
 // 组件：libQt5Widgets.so.5.3.2

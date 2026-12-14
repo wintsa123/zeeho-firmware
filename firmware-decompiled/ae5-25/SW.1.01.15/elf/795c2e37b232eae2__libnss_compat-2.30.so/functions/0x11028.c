@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、__pthread_mutex_unlock 的调用。
+// 功能：实现 _nss_compat_setgrent：处理相关业务逻辑；调用 __pthread_mutex_lock、FUN_00010da8、FUN_00010e2c、__pthread_mutex_unlock，操作全局量 DAT_000251ac、DAT_00025194，根据条件分支处理。
 // 名称：_nss_compat_setgrent
 // 地址：0x11028
 // 组件：libnss_compat-2.30.so

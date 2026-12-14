@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gethostname、geteuid 的调用。
+// 功能：实现 authunix_create_default：中止执行流程或报告断言失败；调用 gethostname、geteuid、coprocessor_movefromRt、getegid、getgroups，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：authunix_create_default
 // 地址：0x41e23d3c
 // 组件：libc-2.30.so

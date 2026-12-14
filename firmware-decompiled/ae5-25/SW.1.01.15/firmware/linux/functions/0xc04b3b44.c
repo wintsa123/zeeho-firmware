@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bdget、ihold 的调用。
+// 功能：取得 inode 对应的块设备 bdev：若 inode->i_bdev 已存在则 ihold 后返回；否则按 inode->i_rdev 调用 bdget 创建/查找 bdev，在确认未竞争挂上后 ihold 并写入 inode->i_bdev 与 i_mapping
 // 名称：bd_acquire
 // 地址：0xc04b3b44
 // 组件：Linux

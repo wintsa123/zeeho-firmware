@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::setFocusPolicy、QSizePolicy::setControlType 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QWidget::setFocusPolicy、QSizePolicy::setControlType、QWidget::setSizePolicy、QWidgetPrivate::setLayoutItemMargins、operator_new，读写参数对象字段。
 // 名称：FUN_418cc444
 // 地址：0x418cc444
 // 组件：libQt5Widgets.so.5.3.2

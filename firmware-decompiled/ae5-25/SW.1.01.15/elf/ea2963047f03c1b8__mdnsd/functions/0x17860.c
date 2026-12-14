@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00034170、FUN_0003cd9c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00034170、FUN_0003cd9c、FUN_00017754、FUN_00015fb8，使用字符串 "PurgeorReconfirmCacheRecord: Purging Resource…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_00017860
 // 地址：0x17860
 // 组件：mdnsd

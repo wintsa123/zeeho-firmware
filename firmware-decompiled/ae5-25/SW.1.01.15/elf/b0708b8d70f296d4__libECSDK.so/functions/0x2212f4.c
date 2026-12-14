@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_new 的调用。
+// 功能：实现 DSA_generate_key：处理相关业务逻辑；调用 BN_CTX_new、BN_new、BN_rand_range、BN_init、BN_mod_exp，操作全局量 LAB_00221330，根据条件分支处理，包含循环遍历。
 // 名称：DSA_generate_key
 // 地址：0x2212f4
 // 组件：libECSDK.so

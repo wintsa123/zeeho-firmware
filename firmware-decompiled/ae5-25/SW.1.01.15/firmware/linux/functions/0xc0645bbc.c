@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put、printk 的调用。
+// 功能：注销 netlink 监听 tap：在全局链表中查找并摘除对应节点，module_put 释放模块引用，最后 synchronize_net 等待 RCU 宽限期；未找到时打印告警并返回 -ENOENT。
 // 名称：netlink_remove_tap
 // 地址：0xc0645bbc
 // 组件：Linux

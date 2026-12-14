@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__local_bh_enable_ip 的调用。
+// 功能：把 SA 加入待销毁链表并调度 xfrm_state_gc_task 延迟回收。
 // 名称：__xfrm_state_destroy
 // 地址：0xc068de58
 // 组件：Linux

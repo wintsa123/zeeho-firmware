@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、disableIRQinterrupts 的调用。
+// 功能：Android 配置状态 sysfs 显示：读取 gadget 指针，没有配置时输出 DISCONNECTED；否则关中断按配置驱动状态与标志输出 CONFIGURED、CONNECTED 或 DISCONNECTED 并换行。
 // 名称：state_show
 // 地址：0xc05df0a4
 // 组件：Linux

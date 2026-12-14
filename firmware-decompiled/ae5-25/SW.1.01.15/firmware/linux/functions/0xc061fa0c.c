@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：从 skb 头部移除 len 字节数据：若 len 不超过 skb->len 则 data 后移、len 减少并返回新 data，否则触发 software_udf 异常路径。
 // 名称：skb_pull
 // 地址：0xc061fa0c
 // 组件：Linux

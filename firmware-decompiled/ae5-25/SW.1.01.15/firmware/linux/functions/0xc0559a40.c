@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、out_of_memory 的调用。
+// 功能：SysRq-f 内存 OOM 回调：持 oom_lock 调用 out_of_memory 触发一次 OOM killer，未选中进程时打印提示
 // 名称：moom_callback
 // 地址：0xc0559a40
 // 组件：Linux

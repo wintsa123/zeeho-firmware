@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::arg 的调用。
+// 功能：Parklines 按钮按下槽：把按钮名称 "0"~"3" 解析为线条索引写入 this+0x34，未匹配时保持原值，并清除状态字节 bit0。
 // 名称：btnPressed
 // 地址：0x87624
 // 组件：libsetupviews.so.1.0.0

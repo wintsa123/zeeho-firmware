@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：DrivingAssistanceSet::Init：设标题 DAT_0019ec98、this+0x90=5；构造 3 个 type 2 列表项 DAT_0019f075、DAT_0019f09e、DAT_0019f082 存 this+0x8c，InitListView 并初始隐藏第 2 行；IpcModule 存在时注册 _tStrInfo_SetIt3/SetIt4 元类型并连接 m_signal_setItem3/4 到对应更新槽。
 // 名称：Init
 // 地址：0x13d0d0
 // 组件：libdashclustoractivity.so

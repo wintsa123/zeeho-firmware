@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、elv_rb_find 的调用。
+// 功能：deadline 合并检查：用 elv_bio_merge_ok 判断 bio 是否可与请求合并，并通过 elv_rb_find 在排序树中查找可合并请求，返回合并类型。
 // 名称：deadline_merge
 // 地址：0xc052b818
 // 组件：Linux

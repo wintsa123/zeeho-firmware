@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：创建 zsmalloc 池：校验 class 配置、分配池与缓存、建立 shrinker/size class 映射、创建 migration_wait 与 handle inode，失败回滚销毁
 // 名称：zs_create_pool
 // 地址：0xc048dba0
 // 组件：Linux

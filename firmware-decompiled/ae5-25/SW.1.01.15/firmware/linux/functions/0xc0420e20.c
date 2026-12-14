@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：线程组退出：若未设置 group_exit_code 则记录退出码并 zap_other_threads 终止其他线程，随后调用 do_exit。
 // 名称：do_group_exit
 // 地址：0xc0420e20
 // 组件：Linux

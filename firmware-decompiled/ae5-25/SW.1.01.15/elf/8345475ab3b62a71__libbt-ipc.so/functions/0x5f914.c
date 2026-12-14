@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16、gap_get_connection_type 的调用。
+// 功能：处理 L2CAP 信令与连接请求/响应类消息：分发连接、配置、断开和 LE 信用信令，查/建信道、发送命令并上报事件。
 // 名称：FUN_0005f914
 // 地址：0x5f914
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __radix_tree_create、software_udf 的调用。
+// 功能：向页缓存 radix tree 插入页：调用 __radix_tree_create 建节点，处理已有 shadow entry（释放并统计 shadow 计数），失败返回 -EEXIST/错误。
 // 名称：page_cache_tree_insert
 // 地址：0xc0461510
 // 组件：Linux

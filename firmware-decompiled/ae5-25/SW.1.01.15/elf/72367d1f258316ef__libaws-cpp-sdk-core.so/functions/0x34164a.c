@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::chrono::operator>(time_point, time_point)：比较两时间点的内部时长，返回左值是否更大。
 // 名称：operator>
 // 地址：0x34164a
 // 组件：libaws-cpp-sdk-core.so

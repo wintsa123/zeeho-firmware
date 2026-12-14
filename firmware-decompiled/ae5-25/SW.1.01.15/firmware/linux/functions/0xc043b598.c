@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：返回 rt_mutex 等待队列中最高优先级的 waiter 任务指针，队列为空时返回 NULL。
 // 名称：rt_mutex_next_owner
 // 地址：0xc043b598
 // 组件：Linux

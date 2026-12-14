@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_unregister_icmp_sender、unregister_pernet_subsys 的调用。
+// 功能：ICMPv6 子系统退出：注销 ICMP 发送器、pernet 子系统和协议处理程序。
 // 名称：icmpv6_cleanup
 // 地址：0xc06b0cc4
 // 组件：Linux

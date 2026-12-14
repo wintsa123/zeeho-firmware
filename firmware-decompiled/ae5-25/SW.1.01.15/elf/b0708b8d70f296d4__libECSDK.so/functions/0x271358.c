@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::wstring::wstring 的调用。
+// 功能：实现 do_truename：处理相关业务逻辑；调用 std::wstring::wstring，返回处理结果。
 // 名称：do_truename
 // 地址：0x271358
 // 组件：libECSDK.so

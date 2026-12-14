@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_000e0fd4、common_flags，使用字符串 "(total_mmaped >> 20) < common_flags()->mmap_l…"，并访问全局量 DAT_00189a04，根据条件分支处理。
 // 名称：FUN_000de394
 // 地址：0xde394
 // 组件：libasan.so.5.0.0

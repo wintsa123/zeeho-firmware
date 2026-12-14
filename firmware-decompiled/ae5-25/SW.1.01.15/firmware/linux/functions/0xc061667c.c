@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 0x15。
+// 功能：返回 socket inode 的扩展属性名列表：给出固定的 "security.sockprotoname" 21 字节名称，缓冲不足返回 -ERANGE。
 // 名称：sockfs_listxattr
 // 地址：0xc061667c
 // 组件：Linux

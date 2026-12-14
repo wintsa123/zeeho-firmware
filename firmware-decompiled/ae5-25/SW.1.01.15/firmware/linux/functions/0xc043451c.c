@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 finish_task_switch、__task_pid_nr_ns 的调用。
+// 功能：调度切换后的收尾：调用 finish_task_switch 完成 prev 任务清理；若当前任务设置了 set_child_tid，则用 __task_pid_nr_ns 取 pid 并通过 __put_user_4 写回该用户地址。
 // 名称：schedule_tail
 // 地址：0xc043451c
 // 组件：Linux

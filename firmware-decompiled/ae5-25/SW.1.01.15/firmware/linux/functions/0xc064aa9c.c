@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nf_sockopt_find_constprop_0、module_put 的调用。
+// 功能：调用 netfilter 扩展 setsockopt：查找 ops 后调用其 set 回调（偏移 0x14）设置选项，最后 module_put。
 // 名称：nf_setsockopt
 // 地址：0xc064aa9c
 // 组件：Linux

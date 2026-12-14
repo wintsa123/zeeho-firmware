@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_mgtxmitframe、update_mgntframe_attrib 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、alloc_mgtxmitframe、update_mgntframe_attrib、_rtw_memset、_rtw_memcpy，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0005b7ac
 // 地址：0x5b7ac
 // 组件：8821cs.ko

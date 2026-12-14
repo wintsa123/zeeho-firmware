@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0000e6cc、coprocessor_movefromRt、FUN_0000e6a4、FUN_0000a2b6、FUN_0000a172，操作全局量 DAT_0003d80c、DAT_0003da5c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0000e70c
 // 地址：0xe70c
 // 组件：rtwpriv

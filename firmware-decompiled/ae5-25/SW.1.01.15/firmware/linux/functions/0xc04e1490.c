@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、fuse_simple_request 的调用。
+// 功能：FUSE 实现 unlink：构造 FUSE_UNLINK 请求删除目录项，成功后 drop_nlink 目标 inode、失效 dentry 并更新父目录 ctime。
 // 名称：fuse_unlink
 // 地址：0xc04e1490
 // 组件：Linux

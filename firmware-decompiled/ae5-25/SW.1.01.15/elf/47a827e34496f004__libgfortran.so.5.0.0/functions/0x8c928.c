@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0x28 处的操作。
+// 功能：实现 _gfortran_fgetc：处理相关业务逻辑；调用 FUN_0009792c、FUN_0009ca9c、memset、FUN_00097cbc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_gfortran_fgetc
 // 地址：0x8c928
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、EndpointParameter::EndpointParameter 的调用。
+// 功能：ClientContextParameters 的 SetStringParameter 实现：创建字符串型 EndpointParameter 并写入参数表。
 // 名称：SetStringParameter
 // 地址：0x38463a
 // 组件：libaws-cpp-sdk-core.so

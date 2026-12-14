@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ReaderWriterLock::UnlockReader、ReaderWriterLock::LockWriter 的调用。
+// 功能：将 ReaderLockGuard 持有的读锁升级为独占写锁：释放读计数、获取写锁并更新守卫状态。
 // 名称：UpgradeToWriterLock
 // 地址：0x3a37e2
 // 组件：libaws-cpp-sdk-core.so

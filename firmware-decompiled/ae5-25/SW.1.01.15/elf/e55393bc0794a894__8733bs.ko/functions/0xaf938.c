@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、warn_slowpath_null 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 printk、s、port、warn_slowpath_null、FUN_000af8bc，使用字符串 "%s%sRTW: ERROR %s(%s) Unknow hw port(%d) "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000af938
 // 地址：0xaf938
 // 组件：8733bs.ko

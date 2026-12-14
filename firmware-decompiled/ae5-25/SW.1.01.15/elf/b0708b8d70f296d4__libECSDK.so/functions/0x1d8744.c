@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_ex_d2i、BUF_MEM_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ASN1_item_ex_d2i、BUF_MEM_free、sk_pop_free、CRYPTO_free、CRYPTO_malloc，使用字符串 "x_name.c"，并访问全局量 LAB_001d87f6，根据条件分支处理。
 // 名称：FUN_001d8744
 // 地址：0x1d8744
 // 组件：libECSDK.so

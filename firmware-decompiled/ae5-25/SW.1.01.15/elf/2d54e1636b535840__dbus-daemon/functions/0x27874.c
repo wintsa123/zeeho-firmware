@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000265cc、FUN_0002f4dc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000265cc、FUN_0002f4dc、_dbus_message_iter_check，使用字符串 "dbus_message_iter_get_array_len"，并访问全局量 DAT_00059358，根据条件分支处理。
 // 名称：FUN_00027874
 // 地址：0x27874
 // 组件：dbus-daemon

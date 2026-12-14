@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlErrMemory、memcpy 的调用。
+// 功能：实现 xmlStrndup：处理相关业务逻辑；调用 xmlErrMemory、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlStrndup
 // 地址：0x6f518
 // 组件：libxml2.so.2.7.8

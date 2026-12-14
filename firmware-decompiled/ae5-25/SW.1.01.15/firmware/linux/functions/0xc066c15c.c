@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、jiffies_to_clock_t 的调用。
+// 功能：格式化 /proc/net/tcp 输出：首项打印表头，之后区分 TIME_WAIT 与普通套接字，输出本地/远端地址端口、状态、收发队列、定时器、uid、inode 与指针。
 // 名称：tcp4_seq_show
 // 地址：0xc066c15c
 // 组件：Linux

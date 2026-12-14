@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAec_Free、WebRtcNs_Free 的调用。
+// 功能：释放 WebRTC 语音增强链并清空全局实例与状态。
 // 名称：lib_webrtc_finish
 // 地址：0x91d24
 // 组件：libbt-ipc.so

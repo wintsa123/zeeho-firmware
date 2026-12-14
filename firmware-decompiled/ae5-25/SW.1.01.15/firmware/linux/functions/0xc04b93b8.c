@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、fsnotify_add_mark_locked 的调用。
+// 功能：带锁添加 fsnotify mark 的入口：获取 group->mark_mutex 后调用 fsnotify_add_mark_locked，解锁并返回结果
 // 名称：fsnotify_add_mark
 // 地址：0xc04b93b8
 // 组件：Linux

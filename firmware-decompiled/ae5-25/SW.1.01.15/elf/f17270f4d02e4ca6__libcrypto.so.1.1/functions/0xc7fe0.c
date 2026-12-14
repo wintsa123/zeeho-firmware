@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_KEY_get0_group、EC_GROUP_order_bits 的调用。
+// 功能：实现 ECDSA_size：检查条件或比较数据并返回判断结果；调用 EC_KEY_get0_group、EC_GROUP_order_bits、i2d_ASN1_INTEGER、ASN1_object_size，根据条件分支处理，返回处理结果。
 // 名称：ECDSA_size
 // 地址：0xc7fe0
 // 组件：libcrypto.so.1.1

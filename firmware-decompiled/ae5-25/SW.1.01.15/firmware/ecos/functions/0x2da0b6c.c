@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 _DAT_ram_9c000acc 与掩码 1 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1bb1a、FUN_ram_02da0904、FUN_ram_02e6869e、FUN_ram_02dc9ddc、FUN_ram_02dc9ecc，使用字符串 "ignore pic_end! "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02da0b6c
 // 地址：0x2da0b6c
 // 组件：eCos

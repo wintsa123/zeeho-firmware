@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00033476、s、FUN_00032286、FUN_0003cd9c、FUN_000337bc，使用字符串 "PutResourceRecordTTLWithLimit ERROR! Attempt …"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_00033c5c
 // 地址：0x33c5c
 // 组件：mdnsd

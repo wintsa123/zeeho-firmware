@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rwflow_find_first_good_block、rwflow_find_next_writable_page 的调用。
+// 功能：实现 vendor_data_write_partition：设置、写入或发送数据；调用 rwflow_find_first_good_block、rwflow_find_next_writable_page、__android_log_print、rwflow_erase_block、lseek64，使用字符串 "VENDORDATA"，并访问全局量 LAB_000127b0，根据条件分支处理。
 // 名称：vendor_data_write_partition
 // 地址：0x126d4
 // 组件：libspvendordata.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：在指定net命名空间注册/proc/net/ping条目：调用proc_create_data并关联ping seq操作。
 // 名称：ping_proc_register
 // 地址：0xc06824a8
 // 组件：Linux

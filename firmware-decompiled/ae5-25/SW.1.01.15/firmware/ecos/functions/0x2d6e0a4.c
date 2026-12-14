@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 local_48 & 0xffff 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、s、FUN_ram_02d10b6c、FUN_ram_02d1ab72、FUN_ram_02d6d518，使用字符串 "%s(%d):%s(): error! "，并访问全局量 LAB_ram_02d6e4a4，按多分支选择处理路径。
 // 名称：FUN_ram_02d6e0a4
 // 地址：0x2d6e0a4
 // 组件：eCos

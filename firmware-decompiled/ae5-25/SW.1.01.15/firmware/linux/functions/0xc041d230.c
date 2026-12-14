@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：按任务所属用户调整内核栈统计：对 mm->rss_stat 对应索引和全局计数各增减 param_2*8 字节。
 // 名称：account_kernel_stack
 // 地址：0xc041d230
 // 组件：Linux

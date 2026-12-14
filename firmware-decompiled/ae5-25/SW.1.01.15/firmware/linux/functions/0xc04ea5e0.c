@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_inode、ovl_fill_inode 的调用。
+// 功能：创建 overlay inode：调用 new_inode 分配 inode 后由 ovl_fill_inode 按传入模式初始化操作表与默认字段。
 // 名称：ovl_new_inode
 // 地址：0xc04ea5e0
 // 组件：Linux

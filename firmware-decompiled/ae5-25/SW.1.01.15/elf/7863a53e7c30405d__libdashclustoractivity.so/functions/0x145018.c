@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：自定义按键设置页初始化：构建长按/短按等按键项列表并初始化视图，注册 IPC setItem4 更新槽与菜单信号。
 // 名称：Init
 // 地址：0x145018
 // 组件：libdashclustoractivity.so

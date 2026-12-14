@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 packet_do_bind 的调用。
+// 功能：处理 sockaddr_ll 绑定：地址长度小于20字节或地址族不是 AF_PACKET(0x11)时返回-EINVAL；若 sll_protocol 为0则沿用套接字协议号(sk->num)，否则使用请求给出的协议，调用 packet_do_bind 绑定指定 sll_ifindex。
 // 名称：packet_bind
 // 地址：0xc06c1d7c
 // 组件：Linux

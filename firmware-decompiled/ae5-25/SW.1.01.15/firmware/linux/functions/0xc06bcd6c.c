@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验SIT隧道netlink属性：检查encaplimit与地址参数合法性后返回错误码。
 // 名称：ipip6_validate
 // 地址：0xc06bcd6c
 // 组件：Linux

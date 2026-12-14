@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：就地重定位单个 JsonView：在目标位置 move 构造元素，再调用旧元素析构，返回目标指针，用于 vector 搬移。
 // 名称：__relocate_object_a<Aws::Crt::JsonView,Aws::Crt::JsonView,Aws::Crt::StlAllocator<Aws::Crt::JsonView>>
 // 地址：0x3ec3ae
 // 组件：libaws-cpp-sdk-core.so

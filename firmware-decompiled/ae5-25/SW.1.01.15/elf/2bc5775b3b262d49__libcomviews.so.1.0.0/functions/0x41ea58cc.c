@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：构建 Toast 提示界面：遮罩容器内嵌圆角半透明面板与标题/内容两个居中、自动换行标签。
 // 名称：setupUi
 // 地址：0x41ea58cc
 // 组件：libcomviews.so.1.0.0

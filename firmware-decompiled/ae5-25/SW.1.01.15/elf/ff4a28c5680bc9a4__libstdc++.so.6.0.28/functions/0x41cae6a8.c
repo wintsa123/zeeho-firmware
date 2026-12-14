@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 pcount：处理相关业务逻辑；调用 std::strstream::pcount，操作全局量 LAB_41c98930，返回处理结果。
 // 名称：pcount
 // 地址：0x41cae6a8
 // 组件：libstdc++.so.6.0.28

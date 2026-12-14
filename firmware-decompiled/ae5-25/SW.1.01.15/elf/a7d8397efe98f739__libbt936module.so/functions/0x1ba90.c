@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理通话中状态并发送对应 AT 命令。
 // 名称：Talking
 // 地址：0x1ba90
 // 组件：libbt936module.so

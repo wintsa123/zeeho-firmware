@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_getenv、geteuid 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 curl_getenv、geteuid、getpwuid_r、curl_maprintf、FUN_0003bd9c，使用字符串 "%s%s.netrc"，并访问全局量 DAT_0005d418，根据条件分支处理。
 // 名称：FUN_0003c128
 // 地址：0x3c128
 // 组件：libcurl.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSplitQName3、xmlStrndup 的调用。
+// 功能：实现 xmlSetProp：设置、写入或发送数据；调用 xmlSplitQName3、xmlStrndup、xmlSearchNs、xmlSetNsProp，操作全局量 LAB_00044dd4，根据条件分支处理，读写参数对象字段。
 // 名称：xmlSetProp
 // 地址：0x44d84
 // 组件：libxml2.so.2.7.8

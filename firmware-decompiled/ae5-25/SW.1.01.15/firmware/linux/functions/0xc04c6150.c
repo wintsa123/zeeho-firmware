@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_hash_and_lookup、d_alloc_parallel 的调用。
+// 功能：readdir 中填充目录项缓存：构造 qstr 后用 d_hash_and_lookup 查找，未命中则 d_alloc_parallel 分配并行 dentry 并调用实例化回调 param_5，再通过 dentry 的 inode 号与 mode 调用 dir_emit（dir_context.actor）输出名字；dir_emit 返回 0 时返回 true。
 // 名称：proc_fill_cache
 // 地址：0xc04c6150
 // 组件：Linux

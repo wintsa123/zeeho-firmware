@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::IsBtServiceEable、BlueToothModule::btRemoveBond 的调用。
+// 功能：解绑蓝牙设备 api_btphone_RemoveBond：服务对象存在且蓝牙服务使能时调用 BlueToothModule::btRemoveBond，否则返回 1。
 // 名称：api_btphone_RemoveBond
 // 地址：0x2f588
 // 组件：libdashclustormodule.so

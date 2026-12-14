@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaInitTypes、xmlSchemaFree 的调用。
+// 功能：实现 xmlSchemaParse：解析输入并执行相应处理流程；调用 xmlSchemaInitTypes、FUN_0008ca08、FUN_0008bc10、FUN_00098a08、FUN_00091450，使用字符串 "Failed to locate the main schema resource"，并访问全局量 LAB_0009f418，根据条件分支处理。
 // 名称：xmlSchemaParse
 // 地址：0x9f338
 // 组件：libxml2.so.2.9.4

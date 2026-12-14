@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_kernel_time64、timespec_trunc 的调用。
+// 功能：读取当前内核时间并按当前文件系统的时间粒度截断，返回可写入 inode 的时间
 // 名称：current_fs_time
 // 地址：0xc0443794
 // 组件：Linux

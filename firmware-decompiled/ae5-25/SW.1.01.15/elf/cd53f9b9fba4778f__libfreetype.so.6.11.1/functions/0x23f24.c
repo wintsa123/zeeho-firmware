@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stream_EnterFrame、FT_Stream_GetULong 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FT_Stream_EnterFrame、FT_Stream_GetULong、ft_mem_realloc、FT_Stream_GetUShort、FUN_00022efc，操作全局量 LAB_00024168，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00023f24
 // 地址：0x23f24
 // 组件：libfreetype.so.6.11.1

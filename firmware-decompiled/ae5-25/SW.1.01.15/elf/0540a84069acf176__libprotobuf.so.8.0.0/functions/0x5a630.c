@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::CodedOutputStream、SerializePartialToCodedStream 的调用。
+// 功能：实现 SerializePartialToZeroCopyStream：转换、编码或序列化数据；调用 google::protobuf::MessageLite::SerializePartialToZeroCopyStream、io::CodedOutputStream::CodedOutputStream、SerializePartialToCodedStream、io::CodedOutputStream::~CodedOutputStream，返回处理结果。
 // 名称：SerializePartialToZeroCopyStream
 // 地址：0x5a630
 // 组件：libprotobuf.so.8.0.0

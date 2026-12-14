@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_enable_timestamp 的调用。
+// 功能：启用 socket 时间戳位：在 sk_tsflags 对应字中置位，若此前未启用且协议需要则调用 net_enable_timestamp。
 // 名称：sock_enable_timestamp
 // 地址：0xc061a40c
 // 组件：Linux

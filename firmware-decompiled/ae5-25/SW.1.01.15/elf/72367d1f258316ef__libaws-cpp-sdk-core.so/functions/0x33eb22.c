@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined1 *)(param_2 + param_1) 分派处理分支。
+// 功能：解析三字母星期缩写：不区分大小写匹配 SUN/MON/TUE/WED/THU/FRI/SAT，返回 0..6；长度不足 3 或无法匹配返回 -1。
 // 名称：FUN_0033eb22
 // 地址：0x33eb22
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：遍历路径段 vector 并用 / 拼接，返回未编码的路径字符串
 // 名称：GetPath[abi:cxx11]
 // 地址：0x32399c
 // 组件：libaws-cpp-sdk-core.so

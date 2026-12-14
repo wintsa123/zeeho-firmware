@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_find_by_name、yaffs_unlink_worker 的调用。
+// 功能：按名称解链入口：yaffs_find_by_name 查到对象且带删除标志时调用 yaffs_unlink_worker 删除/解链，否则返回 0。
 // 名称：yaffs_unlinker
 // 地址：0xc04f4adc
 // 组件：Linux

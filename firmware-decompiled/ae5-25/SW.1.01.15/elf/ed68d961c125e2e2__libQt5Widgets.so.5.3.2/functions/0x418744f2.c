@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTouchEvent::TouchPoint::TouchPoint 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41873a42、QTouchEvent::TouchPoint::TouchPoint，读写参数对象字段，返回处理结果。
 // 名称：FUN_418744f2
 // 地址：0x418744f2
 // 组件：libQt5Widgets.so.5.3.2

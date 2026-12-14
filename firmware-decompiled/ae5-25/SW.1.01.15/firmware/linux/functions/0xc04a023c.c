@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、list_lru_isolate_move 的调用。
+// 功能：LRU 收缩辅助：把仍在 LRU 的 dentry 移动到 shrink 列表（list_lru_isolate_move），并检查 d_flags 的 DCACHE_SHRINK_LIST 状态，遇到异常 warn。
 // 名称：d_lru_shrink_move
 // 地址：0xc04a023c
 // 组件：Linux

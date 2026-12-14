@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：为迁移锁定页上的 buffer_head：逐个 __lock_buffer 加锁，失败时释放已锁缓冲区并重试，返回是否全部锁定
 // 名称：buffer_migrate_lock_buffers.part.0
 // 地址：0xc048be28
 // 组件：Linux

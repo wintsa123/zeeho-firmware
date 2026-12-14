@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：握手失败时尝试从会话缓存删除当前会话条目
 // 名称：FUN_004aef9c
 // 地址：0x4aef9c
 // 组件：libaws-cpp-sdk-core.so

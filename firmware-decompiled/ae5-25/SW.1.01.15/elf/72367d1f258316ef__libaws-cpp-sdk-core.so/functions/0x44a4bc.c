@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：克隆代理配置：分配 0x24 字节结构，复制连接类型、主机缓冲和端口，复制 TLS 选项并获取代理策略引用，失败时销毁半成品
 // 名称：aws_http_proxy_config_new_clone
 // 地址：0x44a4bc
 // 组件：libaws-cpp-sdk-core.so

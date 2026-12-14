@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、disableIRQinterrupts 的调用。
+// 功能：使密钥失效：写锁下置 KEY_FLAG_INVALIDATED 标志并清掉过期时间，调用 key_schedule_gc_links 安排链接回收。
 // 名称：key_invalidate
 // 地址：0xc04ffb7c
 // 组件：Linux

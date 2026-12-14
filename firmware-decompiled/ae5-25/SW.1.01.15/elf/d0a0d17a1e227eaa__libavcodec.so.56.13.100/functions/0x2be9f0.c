@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpicture_get_size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_002be5f0、avpicture_get_size、FUN_002b8838，操作全局量 LAB_002bea56、LAB_002bea92，根据条件分支处理，包含循环遍历。
 // 名称：FUN_002be9f0
 // 地址：0x2be9f0
 // 组件：libavcodec.so.56.13.100

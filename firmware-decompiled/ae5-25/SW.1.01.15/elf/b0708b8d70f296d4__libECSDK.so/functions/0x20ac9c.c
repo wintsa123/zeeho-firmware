@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DH_new、BN_dup 的调用。
+// 功能：实现 DHparams_dup：处理相关业务逻辑；调用 DH_new、BN_dup、BN_free、DH_free、CRYPTO_free，操作全局量 LAB_0020ad3c，根据条件分支处理，返回处理结果。
 // 名称：DHparams_dup
 // 地址：0x20ac9c
 // 组件：libECSDK.so

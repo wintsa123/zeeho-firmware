@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModuleImpl::OnLicenseAuthSuccessHandler：记录入口日志，用 QMetaObject::tr 构造翻译文案追加到 QString 后析构（仅做提示文本构造，未改动成员状态或发出信号）。
 // 名称：OnLicenseAuthSuccessHandler
 // 地址：0x2e69c
 // 组件：libeasyconnectmodule.so

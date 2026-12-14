@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_route_output_flow、sk_setup_caps 的调用。
+// 功能：在路由缓存失效后为连接套接字重建输出路由：按当前地址与端口构造 flowi4，经 ip_route_output_flow 找新路由并更新 sk 的路由与 caps。
 // 名称：inet_csk_rebuild_route
 // 地址：0xc065b5d8
 // 组件：Linux

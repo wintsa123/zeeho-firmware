@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DescriptorPool::generated_pool、operator_new__ 的调用。
+// 功能：实现 GetPrototypeNoLock：构造异常对象并抛出异常；调用 google::protobuf::DynamicMessageFactory::GetPrototypeNoLock、DescriptorPool::generated_pool、operator_new、__cxa_throw_bad_array_new_length、operator_new__，使用字符串 "google/protobuf/dynamic_message.cc"，并访问全局量 LAB_00081d48，根据条件分…
 // 名称：GetPrototypeNoLock
 // 地址：0x81b88
 // 组件：libprotobuf.so.8.0.0

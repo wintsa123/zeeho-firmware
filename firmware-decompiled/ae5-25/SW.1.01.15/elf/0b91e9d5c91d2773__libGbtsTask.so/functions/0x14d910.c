@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ap_get_module、CsrBtScSetSecOutLevel 的调用。
+// 功能：实现 CsrBtHiddSecurityOutHandler：处理相关业务逻辑；调用 ap_get_module、CsrBtScSetSecOutLevel、__stack_chk_fail、CsrPmemAlloc、CsrBtHiddMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHiddSecurityOutHandler
 // 地址：0x14d910
 // 组件：libGbtsTask.so

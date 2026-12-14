@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_new_node、kernfs_add_one 的调用。
+// 功能：创建 kernfs 文件节点：kernfs_new_node(parent,name, mode&0xfff | S_IFREG(0x8000), KERNFS_FILE) 分配；设置 kn->priv、uid/gid、namespace 和 attr 指针；若 ops->seq_show 非空置标志 0x40，若 ops->mmap 非空置标志 0x80；调用 kernfs_add_one 插入父目录；成功返回节点，分配失败 -ENOMEM，挂接失败释放并返回错误。
 // 名称：__kernfs_create_file
 // 地址：0xc04ce33c
 // 组件：Linux

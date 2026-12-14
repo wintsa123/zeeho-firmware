@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 nl80211_register_unexpected_frame：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0x1cc、0xffffffea、0xfffffff0，返回处理结果。
 // 名称：nl80211_register_unexpected_frame
 // 地址：0x180bc
 // 组件：cfg80211.ko

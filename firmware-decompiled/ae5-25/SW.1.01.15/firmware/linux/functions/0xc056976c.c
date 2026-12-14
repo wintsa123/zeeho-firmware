@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、_find_first_zero_bit_le 的调用。
+// 功能：注册 misc 设备：加锁分配/校验次设备号，创建设备节点并加入 misc_list，失败时释放次设备号。
 // 名称：misc_register
 // 地址：0xc056976c
 // 组件：Linux

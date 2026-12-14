@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_mac_reg、printk 的调用。
+// 功能：实现 phydm_mac_edcca_state：处理相关业务逻辑；调用 odm_set_mac_reg、printk，使用字符串 "%s%sRTW: [PHYDM] EDCCA enable state = %d "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_mac_edcca_state
 // 地址：0xdabf0
 // 组件：8821cs.ko

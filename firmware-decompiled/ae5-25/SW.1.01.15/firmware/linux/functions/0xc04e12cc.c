@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、fuse_simple_request 的调用。
+// 功能：FUSE 实现 rmdir：构造 FUSE_RMDIR 请求（父 inode 与名字）发送，成功后 clear_nlink 子 inode、失效目录 dentry 并更新父目录 ctime。
 // 名称：fuse_rmdir
 // 地址：0xc04e12cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：将指定字节数从 stuffer 复制到调用方缓冲，拷贝后用 memset 将源字节清零
 // 名称：FUN_00483458
 // 地址：0x483458
 // 组件：libaws-cpp-sdk-core.so

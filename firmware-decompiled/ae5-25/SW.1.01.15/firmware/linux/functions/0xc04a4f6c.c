@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 mountpoint 哈希表中查找 dentry 对应的 mountpoint：按 dentry 指针与 key 做 hash，遍历桶比较 m_dentry，命中返回 mountpoint 指针；用于挂载/卸载时查找挂载点。
 // 名称：lookup_mountpoint
 // 地址：0xc04a4f6c
 // 组件：Linux

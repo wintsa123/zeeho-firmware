@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注销路径（clk_notifier_unregister），调用 clk_prepare_lock、srcu_notifier_chain_unregister、cleanup_srcu_struct。
+// 功能：注销时钟 notifier：clk 或 notifier 为空返回 -EINVAL(-22)；持 prepare 锁按 clk 查找全局 notifier 节点，未找到返回 -ENOENT(-2)；找到后 srcu_notifier_chain_unregister 注销，递减 core+0x64 计数，计数归零时 cleanup_srcu_struct、摘除节点并 kfree。
 // 名称：clk_notifier_unregister
 // 地址：0xc054e17c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_assertion_message_expr、g_variant_builder_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0000d2a8、g_assertion_message_expr、key_state_check、g_variant_builder_init、g_variant_builder_add_value，使用字符串 "GLib-GIO"，并访问全局量 DAT_00011724，根据条件分支处理。
 // 名称：FUN_0000d2f8
 // 地址：0xd2f8
 // 组件：glib-compile-schemas

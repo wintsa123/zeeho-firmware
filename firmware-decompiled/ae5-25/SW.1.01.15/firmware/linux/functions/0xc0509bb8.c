@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：导出 HMAC 状态：保存 tfm flags 位到请求状态，并调用底层 shash export 回调导出上下文。
 // 名称：hmac_export
 // 地址：0xc0509bb8
 // 组件：Linux

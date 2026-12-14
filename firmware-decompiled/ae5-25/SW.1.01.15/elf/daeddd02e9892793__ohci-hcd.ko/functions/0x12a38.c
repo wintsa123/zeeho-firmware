@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、DataSynchronizationBarrier 的调用。
+// 功能：实现 io_watchdog_func：处理相关业务逻辑；调用 disableIRQinterrupts、DataSynchronizationBarrier、dev_err、usb_hc_died、FUN_00012988，使用字符串 "HcDoneHead not written back; disabled "，并访问全局量 LAB_00012a5c，根据条件分支处理。
 // 名称：io_watchdog_func
 // 地址：0x12a38
 // 组件：ohci-hcd.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 css 控制文件对当前 cgroup 是否可见：结合父级 subtree_control 掩码、controllers 位和 v1/v2 根节点规则返回 0 或 1。
 // 名称：css_visible
 // 地址：0xc045619c
 // 组件：Linux

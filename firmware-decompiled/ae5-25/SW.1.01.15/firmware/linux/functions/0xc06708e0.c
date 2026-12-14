@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tcp_v4_send_check、tcp_gso_segment 的调用。
+// 功能：IPv4 TCP GSO 分段入口：校验 IP 头并设置 gso_type，计算伪首部校验和，然后调用 tcp_gso_segment 完成分段。
 // 名称：tcp4_gso_segment
 // 地址：0xc06708e0
 // 组件：Linux

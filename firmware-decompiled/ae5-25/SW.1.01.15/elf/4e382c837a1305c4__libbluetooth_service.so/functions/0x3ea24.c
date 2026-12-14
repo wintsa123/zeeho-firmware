@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 BTCall_clone：复制、移动或整理数据；调用 memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：BTCall_clone
 // 地址：0x3ea24
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 socket、__errno_location、perror、setsockopt、bind，使用字符串 "intfAddr != NULL"，并访问全局量 LAB_0001203e，根据条件分支处理。
 // 名称：FUN_00012020
 // 地址：0x12020
 // 组件：mdnsd

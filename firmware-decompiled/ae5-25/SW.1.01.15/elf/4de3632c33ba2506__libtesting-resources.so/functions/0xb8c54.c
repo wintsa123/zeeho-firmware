@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b8e0c、FUN_000b8e22。
+// 功能：将单字符值包装为 std::string 视图供后续查找。
 // 名称：FUN_000b8c54
 // 地址：0xb8c54
 // 组件：libtesting-resources.so

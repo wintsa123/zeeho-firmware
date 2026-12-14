@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::PushLimit 的调用。
+// 功能：实现 ReadPackedPrimitiveNoInline<int,(google::protobuf::internal::WireFormatLite::FieldType)5>：查询、读取或获取所需数据；调用 io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::PushLimit、io::CodedInputStream::BytesUntilLimit、io::CodedInputStream::PopLimit、Rese…
 // 名称：ReadPackedPrimitiveNoInline<int,(google::protobuf::internal::WireFormatLite::FieldType)5>
 // 地址：0x7eb94
 // 组件：libprotobuf.so.8.0.0

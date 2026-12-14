@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_stats、seq_printf 的调用。
+// 功能：按 /proc/net/dev 格式打印单个网络设备的收发统计行：调用 dev_get_stats 取统计结构，并以 16 列格式输出收包字节/包数/错误/丢弃/压缩/组播及发包对应计数字段（含部分字段求和）。
 // 名称：dev_seq_printf_stats
 // 地址：0xc063bd80
 // 组件：Linux

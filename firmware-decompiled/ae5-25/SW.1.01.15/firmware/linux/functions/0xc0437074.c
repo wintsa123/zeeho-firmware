@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear_buddies、update_rq_clock 的调用。
+// 功能：CFS 任务主动让出：清除 buddy 标记，若任务不在队列则更新 rq 时钟与当前实体 vruntime 并置 skip 标志，再沿任务组链把各级 cfs_rq 的 last 指向当前实体，使其重新入队后排到后面。
 // 名称：yield_task_fair
 // 地址：0xc0437074
 // 组件：Linux

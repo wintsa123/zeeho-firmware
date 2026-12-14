@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的发送路径（fuse_send_write），调用 fuse_lock_owner_id、fuse_request_send、fuse_async_req_send。
+// 功能：构造并发送 FUSE_WRITE：设置 opcode 0x10、文件句柄、偏移、写入长度与写标志，关联用户页/缓冲，必要时附加锁拥有者并选择同步或后台发送。
 // 名称：fuse_send_write
 // 地址：0xc04e50f0
 // 组件：Linux

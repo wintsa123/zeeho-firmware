@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 hal_btcoex_IQKNotify：处理相关业务逻辑；对传入参数执行基本运算并返回结果。
 // 名称：hal_btcoex_IQKNotify
 // 地址：0xabd2c
 // 组件：8821cs.ko

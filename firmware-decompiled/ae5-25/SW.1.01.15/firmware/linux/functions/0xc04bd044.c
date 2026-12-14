@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_aio_ring_file、HintPreloadData 的调用。
+// 功能：释放 AIO 环：先 put_aio_ring_file 释放环 backing 文件；遍历环页数组（ctx+0x58 指针、ctx+0x5c 元素数），逐个清空槽位并递减页引用（复合页取 +0x14 尾页指针，原子递减 +0x10 refcount，归零 __put_page）；若页数组不在 ctx 内嵌区（ctx+0xa4）则 kfree 并清指针
 // 名称：aio_free_ring
 // 地址：0xc04bd044
 // 组件：Linux

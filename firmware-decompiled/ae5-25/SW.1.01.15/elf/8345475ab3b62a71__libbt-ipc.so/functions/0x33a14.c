@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、bw_debug 的调用。
+// 功能：SCO 语音收发主线程：初始化 WebRTC/重采样/CVSD 与 HFP 音频轨、上行录音器，循环把 12 槽环形缓冲中的 320 字节 PCM 块送入音频轨和录音器，并启停 UART PCM 线程。
 // 名称：FUN_00033a14
 // 地址：0x33a14
 // 组件：libbt-ipc.so

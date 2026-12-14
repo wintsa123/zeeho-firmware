@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、module_put 的调用。
+// 功能：持 module_mutex 遍历模块的依赖链表，对关联模块执行 module_put，摘链并释放依赖记录。
 // 名称：module_unload_free
 // 地址：0xc04527dc
 // 组件：Linux

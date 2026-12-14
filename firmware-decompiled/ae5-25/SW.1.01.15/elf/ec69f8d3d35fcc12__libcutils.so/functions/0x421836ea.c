@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android_memory_barrier、android_atomic_cas 的调用。
+// 功能：实现 android_atomic_release_cas：清理、释放相关资源或注销对象；调用 android_memory_barrier、android_atomic_cas。
 // 名称：android_atomic_release_cas
 // 地址：0x421836ea
 // 组件：libcutils.so

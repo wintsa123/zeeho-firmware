@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__wake_up 的调用。
+// 功能：IAP/EAN 复合设备 ioctl：校验命令厂商号 0x69 与子命令范围，仅处理 0x6900；当复合设备接收计数为零时，把当前索引对应表项 DAT_c084a8dc+idx*8 置 -1 标记断开，打印 iap_ean_ioctl 并 __wake_up(0xc084a810) 唤醒等待队列，返回 0；其他命令返回 -EINVAL/-ENOTTY。
 // 名称：iap_ean_ioctl
 // 地址：0xc05e0070
 // 组件：Linux

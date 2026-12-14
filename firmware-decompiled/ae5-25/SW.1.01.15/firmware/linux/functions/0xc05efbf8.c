@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、cancel_delayed_work 的调用。
+// 功能：启动看门狗：关中断后取消旧的延迟工作，重新计算 keepalive 并调度 delayed work，同时标记启动状态。
 // 名称：watchdog_start
 // 地址：0xc05efbf8
 // 组件：Linux

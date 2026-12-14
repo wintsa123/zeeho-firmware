@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_S_do_it 的调用。
+// 功能：比较两个 list 的节点分配器是否相等，不等时调用 _S_do_it 处理分配器不等价。
 // 名称：_M_check_equal_allocators
 // 地址：0xcb5f4
 // 组件：libtesting-resources.so

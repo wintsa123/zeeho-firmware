@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xf38 处的操作。
+// 功能：实现 SSL_set_max_early_data：设置、写入或发送数据；读写参数对象字段，使用常量 0xf38，返回处理结果。
 // 名称：SSL_set_max_early_data
 // 地址：0x37ac8
 // 组件：libssl.so.1.1

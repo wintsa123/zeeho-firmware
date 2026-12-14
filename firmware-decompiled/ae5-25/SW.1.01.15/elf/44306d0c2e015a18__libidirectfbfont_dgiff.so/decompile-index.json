@@ -9,7 +9,7 @@
     "external": 31,
     "entries": 66,
     "functions": 35,
-    "unconfirmed": 4,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -270,9 +270,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b38.c",
-      "sha256": "6aa4e13a870951ac2e2484a5751437f9117748951ffca2c8258c6334591de7c0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e8968ee876bdff8fa827818e7735f1c16482a4b2ee2ee4ee1be894fc817a9d4f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010a44、PTR_s_HxDpG_00022090"
     },
     {
       "address": "0x10b44",
@@ -280,9 +281,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b44.c",
-      "sha256": "a4dae92cf4b5b54742467d43c20a3b8714d67ef0d988699d87ce87a61b0ff34d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8c7d37861aaeb9569cf287f4602362d26429afc97fa75e8b38bf772de9e650d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010acc、PTR_s_HxDpG_00022090"
     },
     {
       "address": "0x10b50",
@@ -337,9 +339,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c94.c",
-      "sha256": "a3739ce16bd64b15e8f859add8a539a738418ba022b4f37778b3ae0d752923eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c45c20fdf97f308479ef389fe32ee4dfc56763d075784e3c9ebd89ed9d4ad8ee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open、__errno_location、errno2result、direct_messages_perror、__fxstat；使用字符串 \"Font/DGIFF: Failure during open() of \\'%s\\'! \"；并访问全局量 LAB_00010d26"
     },
     {
       "address": "0x1112c",
@@ -347,9 +350,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1112c.c",
-      "sha256": "057317ccdeb51587d434d0df24f8d11c30978ef7585640d390b4c64568cecdee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bfaec9dc277146ec3e7fb82d027adfc81f1d2008c8b41a826b73387586dfd7b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open、__errno_location、errno2result、direct_messages_perror、read；使用字符串 \"Font/DGIFF: Failure during open() of \\'%s\\'! \"；根据条件分支处理"
     },
     {
       "address": "0x11234",

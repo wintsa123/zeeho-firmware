@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 const、char_const 的调用。
+// 功能：向字符串索引的 AWSError<CoreErrors> 红黑树映射新增长度22的字符数组键，构造节点后判定唯一插入位置并返回结果。
 // 名称：_M_emplace_unique<char_const(&)[22],Aws::Client::AWSError<Aws::Client::CoreErrors>>
 // 地址：0x3bcc7a
 // 组件：libaws-cpp-sdk-core.so

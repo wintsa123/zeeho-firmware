@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、close 的调用。
+// 功能：实现 ldo_reset：清理、释放相关资源或注销对象；调用 driver_get_log_level、fprintf、FUN_00018148、close、FUN_000182dc，使用字符串 "[GOC-E] /* ldo_reset *…"，并访问全局量 DAT_00131210，根据条件分支处理。
 // 名称：ldo_reset
 // 地址：0x18954
 // 组件：libGbtsDriver.so

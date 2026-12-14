@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 72 · 未确认 28 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 72 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/bin/djpeg`
 
@@ -17,8 +17,8 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x112b4](functions/0x112b4.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x112e4](functions/0x112e4.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x11308](functions/0x11308.c) 直接返回，伪代码中未见其他操作。
+- [0x11374](functions/0x11374.c) 内部函数：作为内部辅助例程执行数据处理；调用 \_\_ctype\_b\_loc、\_\_ctype\_tolower\_loc，根据条件分支处理，包含循环遍历，读写参数对象字段。
+- [0x113f0](functions/0x113f0.c) 内部函数：作为内部辅助例程执行数据处理；返回处理结果。
 
 ## 调用线索
 

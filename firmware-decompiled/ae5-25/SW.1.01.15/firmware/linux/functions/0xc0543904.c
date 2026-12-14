@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：异常路径占位：调用 software_udf(1, 0xc0543904) 触发未定义指令，用于不可达的 DMA 取消映射分支。
 // 名称：unmap_single.part.0
 // 地址：0xc0543904
 // 组件：Linux

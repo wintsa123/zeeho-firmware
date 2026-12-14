@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_eval_flags 的调用。
+// 功能：实现 av_parse_cpu_flags：解析输入并执行相应处理流程；调用 av_opt_eval_flags，操作全局量 PTR_s_cpuflags_00059df8、DAT_00057930，根据条件分支处理，返回处理结果。
 // 名称：av_parse_cpu_flags
 // 地址：0x1ca1c
 // 组件：libavutil.so.54.15.100

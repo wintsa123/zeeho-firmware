@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opendir、readdir64 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、FUN_00022c58、opendir、readdir64、strcmp，使用字符串 "SystemConfiguration.plist"，并访问全局量 DAT_000374ac，根据条件分支处理。
 // 名称：FUN_00022ccc
 // 地址：0x22ccc
 // 组件：libimobiledevice-1.0.so.6.0.0

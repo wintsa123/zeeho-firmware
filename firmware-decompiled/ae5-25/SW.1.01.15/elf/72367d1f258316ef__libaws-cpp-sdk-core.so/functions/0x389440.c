@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StrPair::Reset、ErrorIDToName 的调用。
+// 功能：格式化 Error=%s ErrorID=%d (0x%x) Line number=%d 错误文本保存到错误缓冲区，并记录错误 ID 与行号。
 // 名称：SetError
 // 地址：0x389440
 // 组件：libaws-cpp-sdk-core.so

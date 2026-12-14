@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_user_key、key_get_instantiation_authkey 的调用。
+// 功能：KEYCTL_SET_TIMEOUT 实现：查找密钥（并处理 request_key_auth 授权路径），调用 key_set_timeout 设置相对过期秒数，随后释放 key 和授权引用。
 // 名称：keyctl_set_timeout
 // 地址：0xc0501c40
 // 组件：Linux

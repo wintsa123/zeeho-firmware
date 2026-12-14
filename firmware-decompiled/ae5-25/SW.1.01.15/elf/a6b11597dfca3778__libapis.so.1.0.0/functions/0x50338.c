@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fromUtf8 的调用。
+// 功能：由 std::string 构造 QString：以字符串 data 指针和 size 作为 UTF-8 字节调用 fromUtf8。
 // 名称：fromStdString
 // 地址：0x50338
 // 组件：libapis.so.1.0.0

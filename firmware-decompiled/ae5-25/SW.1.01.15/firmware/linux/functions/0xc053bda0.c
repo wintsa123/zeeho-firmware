@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、kfifo_copy_to_user 的调用。
+// 功能：从 kfifo 读取数据到用户缓冲区：调用 kfifo_copy_to_user 并推进 out 索引，用户访问失败返回 -EFAULT。
 // 名称：__kfifo_to_user
 // 地址：0xc053bda0
 // 组件：Linux

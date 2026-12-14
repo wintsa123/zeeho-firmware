@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_guts_ll_init、printk 的调用。
+// 功能：YAFFS 完整初始化：底层初始化后计算 chunk 位移、块/chunk 保留数等几何参数，分配临时缓冲池与缓存数组，初始化 tnode/对象池，创建初始目录，执行 checkpoint 恢复或 yaffs1_scan/yaffs2_scan_backwards 扫描并校验空闲块，失败回滚释放。
 // 名称：yaffs_guts_initialise
 // 地址：0xc04f5098
 // 组件：Linux

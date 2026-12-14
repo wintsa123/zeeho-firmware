@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：实现 is_aa_or_cp_uuid：检查条件或比较数据并返回判断结果；调用 memcmp、__stack_chk_fail，使用字符串 "ER_PASSKEY_REQUEST_NEG_RSP_TDes"，并访问全局量 LAB_001b64dc，根据条件分支处理。
 // 名称：is_aa_or_cp_uuid
 // 地址：0x1b6428
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logf、VectorSignedToFloat 的调用。
+// 功能：估计噪声功率谱：对每频点计算对数比并按语音存在概率平滑更新噪声估计，输出到 param_3。
 // 名称：WebRtcNs_NoiseEstimation
 // 地址：0x87ba4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：拒接来电：持有 Api_BtPhone 实例时调用 api_btphone_RejectCall。
 // 名称：dashclutorModule_rejectCall
 // 地址：0x29bc4
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __csum_ipv6_magic、CARRY4 的调用。
+// 功能：TCPv6 GRO接收：校验TCP校验和与时间戳，按四元组调用tcp_gro_receive合并同流skb。
 // 名称：tcp6_gro_receive
 // 地址：0xc06bf664
 // 组件：Linux

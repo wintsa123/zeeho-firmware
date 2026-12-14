@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：构造哈希节点值 pair<const string_view,vector<string_view>>：以 const pair<string_view,vector> 参数在存储上拷贝构造。
 // 名称：_S_construct<std::pair<Aws::Crt::basic_string_view<char,std::char_traits<char>>const,std::vector<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>>,std::pair<Aws::Crt::basic_string_view<char,std::char_traits<char>>,std::vector<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>>>
 // 地址：0x3f56c0
 // 组件：libaws-cpp-sdk-core.so

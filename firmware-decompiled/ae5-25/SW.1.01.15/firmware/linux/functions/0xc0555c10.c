@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、__memzero 的调用。
+// 功能：清空 n_tty 输入缓冲：持 termios_rwsem 写锁，清零 read_head/tail、read_flags 与回显缓冲状态，kick worker 并处理 packet 模式 flush
 // 名称：n_tty_flush_buffer
 // 地址：0xc0555c10
 // 组件：Linux

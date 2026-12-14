@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018c914。
+// 功能：实现 ListObjects：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::ListObjects、FUN_0017cf3a、FUN_0018c914，返回处理结果。
 // 名称：ListObjects
 // 地址：0x1703f6
 // 组件：libalibabacloud-oss-cpp-sdk.so

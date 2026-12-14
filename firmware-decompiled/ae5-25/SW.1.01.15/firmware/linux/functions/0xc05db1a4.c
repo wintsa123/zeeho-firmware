@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、mmiocpy 的调用。
+// 功能：向 gserial 环形发送缓冲写入数据：按环容量计算可写长度，分段 mmiocpy 拷贝并推进写指针。
 // 名称：gs_buf_put
 // 地址：0xc05db1a4
 // 组件：Linux

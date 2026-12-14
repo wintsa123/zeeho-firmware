@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc、unordered_map 的调用。
+// 功能：用 Aws 分配器分配并构造组件注册表的 unordered_map 对象，返回新对象指针。
 // 名称：New<std::unordered_map<void*,Aws::Utils::ComponentRegistry::ComponentDescriptor,std::hash<void*>,std::equal_to<void*>,std::allocator<std::pair<void*const,Aws::Utils::ComponentRegistry::ComponentDescriptor>>>>
 // 地址：0x3b49ca
 // 组件：libaws-cpp-sdk-core.so

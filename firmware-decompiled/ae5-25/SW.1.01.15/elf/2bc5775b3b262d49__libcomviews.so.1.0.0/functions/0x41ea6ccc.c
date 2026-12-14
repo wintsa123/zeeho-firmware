@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStandardItemModel::indexFromItem、QAbstractItemView::currentIndex 的调用。
+// 功能：列表项值变化：非当前项时切换选中并刷新；解除静音、同步模型当前索引、发出 valueChangeSig 并重置定时器。
 // 名称：itemValueChanged
 // 地址：0x41ea6ccc
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err 的调用。
+// 功能：通用 I2C 总线恢复流程：取 bus_recovery_info，若实现 prepare_recovery 则先调用；将 SCL 置高并在循环中翻转 SCL 产生最多 9 个时钟脉冲，每轮检查 SCL 是否被拉低，若卡死则 dev_err 并退出；最后若实现 unprepare_recovery 则调用。
 // 名称：i2c_generic_recovery
 // 地址：0xc05eb610
 // 组件：Linux

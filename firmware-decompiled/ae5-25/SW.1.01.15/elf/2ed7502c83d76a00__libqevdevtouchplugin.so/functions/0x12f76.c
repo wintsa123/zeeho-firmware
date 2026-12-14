@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::QObject、QString::fromLatin1_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::QObject、QString::fromLatin1_helper、QObject::setObjectName、FUN_0001401c、qgetenv，使用字符串 "Evdev Touch Handler"，并访问全局量 PTR_LAB_00014c1c_1_00025e4c，根据条件分支处理。
 // 名称：FUN_00012f76
 // 地址：0x12f76
 // 组件：libqevdevtouchplugin.so

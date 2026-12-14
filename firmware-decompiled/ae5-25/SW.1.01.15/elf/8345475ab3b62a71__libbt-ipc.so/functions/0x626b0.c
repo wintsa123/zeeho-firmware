@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、big_endian_store_16 的调用。
+// 功能：创建自定义 SDP 服务记录：分配唯一记录句柄、填充服务记录描述头、复制原始属性数据并注册到服务链表。
 // 名称：sdp_create_service
 // 地址：0x626b0
 // 组件：libbt-ipc.so

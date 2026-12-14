@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_memory_set、printk 的调用。
+// 功能：实现 phydm_la_get_tx_pkt_buf：查询、读取或获取所需数据；调用 odm_memory_set、printk、odm_write_1byte、odm_read_4byte、buf_start，使用字符串 "GetTxPktBuf "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_la_get_tx_pkt_buf
 // 地址：0xe0adc
 // 组件：8733bs.ko

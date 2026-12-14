@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_map_allocator、allocate 的调用。
+// 功能：_Deque_base 的 _M_allocate_map：按节点指针个数调用节点指针分配器 allocate，返回指针数组首地址。
 // 名称：_M_allocate_map
 // 地址：0x34561e
 // 组件：libaws-cpp-sdk-core.so

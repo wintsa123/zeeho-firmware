@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_init、mbedtls_mpi_sub_int 的调用。
+// 功能：实现 mbedtls_rsa_validate_crt：检查条件或比较数据并返回判断结果；调用 mbedtls_mpi_init、mbedtls_mpi_sub_int、mbedtls_mpi_sub_mpi、mbedtls_mpi_mod_mpi、mbedtls_mpi_cmp_int，操作全局量 LAB_0002335c、LAB_0002336e，根据条件分支处理。
 // 名称：mbedtls_rsa_validate_crt
 // 地址：0x23334
 // 组件：libaiot.so

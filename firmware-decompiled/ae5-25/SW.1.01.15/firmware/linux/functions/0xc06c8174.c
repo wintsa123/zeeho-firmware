@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netdev_err、warn_slowpath_null 的调用。
+// 功能：发送无线扩展事件(netlink)：校验事件号在 0x8b00-0x8bff/0x8c00-0x8c09 范围并按事件表取数据长度与是否固定长度，非法事件用 netdev_err 打印 Invalid/Unknown Wireless Event；分配 skb 后用 __nlmsg_put 建 nlmsghdr、nla_put 填设备名与事件数据，长度不符时打印 too big/too small 告警，最后入队到 per-net 事件链表并 queue_work_on 调度发送。
 // 名称：wireless_send_event
 // 地址：0xc06c8174
 // 组件：Linux

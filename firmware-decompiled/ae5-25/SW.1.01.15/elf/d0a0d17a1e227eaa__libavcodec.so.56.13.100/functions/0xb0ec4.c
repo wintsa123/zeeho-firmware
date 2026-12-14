@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 avcodec_descriptor_get：查询、读取或获取所需数据；操作全局量 DAT_005aebb8、DAT_005aeba0，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：avcodec_descriptor_get
 // 地址：0xb0ec4
 // 组件：libavcodec.so.56.13.100

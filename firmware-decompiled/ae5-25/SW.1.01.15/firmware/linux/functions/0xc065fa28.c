@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies、jiffies_to_usecs 的调用。
+// 功能：RTT 估计器：根据 ACK 携带的时间戳或测量样本更新 srtt/rttvar，进而设置 RTO。
 // 名称：tcp_rtt_estimator
 // 地址：0xc065fa28
 // 组件：Linux

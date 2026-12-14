@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、mDNSCoreRestartAddressQueries 的调用。
+// 功能：实现 RetrySearchDomainQuestions：查询、读取或获取所需数据；调用 LogMsgWithLevel、mDNSCoreRestartAddressQueries，使用字符串 "RetrySearchDomainQuestions: Calling mDNSCoreR…"，并访问全局量 LAB_001491f4_1，根据条件分支处理。
 // 名称：RetrySearchDomainQuestions
 // 地址：0x151710
 // 组件：libECSDK.so

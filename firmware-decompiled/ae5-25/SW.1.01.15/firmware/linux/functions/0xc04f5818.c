@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：擦除 checkpoint 块：遍历块状态为 checkpoint(0x70) 的块，调用擦除回调并标记为已擦除(0x90)或失败置 empty(0x30)，更新块/chunk 计数并重置已发现 checkpoint 块数。
 // 名称：yaffs_checkpt_erase
 // 地址：0xc04f5818
 // 组件：Linux

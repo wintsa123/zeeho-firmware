@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_get_type_from_user_constprop_0、strndup_user 的调用。
+// 功能：KEYCTL_KEYRING_SEARCH 实现：从用户态获取类型名与描述，查找 keyring 并校验搜索权限，key_type_lookup 后用 keyring_search 查找密钥；若指定 dest keyring 则检查权限并 key_link 链接，返回 key 序列号。
 // 名称：keyctl_keyring_search
 // 地址：0xc05017d0
 // 组件：Linux

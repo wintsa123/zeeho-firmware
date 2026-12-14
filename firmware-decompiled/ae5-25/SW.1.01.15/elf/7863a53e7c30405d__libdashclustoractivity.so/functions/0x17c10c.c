@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRspec_lengthIndicator、QRinput_estimateBitsModeAn 的调用。
+// 功能：动态分段（字母数字起）：扫描字母数字串，其中数字子串尝试拆成数字模式更省位时切分，遇非字母数字且估算更省时转 8bit 模式，最后 QRinput_append 追加段。
 // 名称：FUN_0017c10c
 // 地址：0x17c10c
 // 组件：libdashclustoractivity.so

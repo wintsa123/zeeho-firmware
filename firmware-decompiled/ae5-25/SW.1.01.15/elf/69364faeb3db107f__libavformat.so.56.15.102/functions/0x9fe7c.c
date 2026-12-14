@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 av_find_program_from_stream：查询、读取或获取所需数据；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x450、0x454。
 // 名称：av_find_program_from_stream
 // 地址：0x9fe7c
 // 组件：libavformat.so.56.15.102

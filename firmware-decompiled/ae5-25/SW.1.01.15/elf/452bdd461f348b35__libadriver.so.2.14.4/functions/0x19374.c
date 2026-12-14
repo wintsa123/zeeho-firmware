@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AUDIF_Get_Bsbuf_Used、audioPrint 的调用。
+// 功能：实现 read：查询、读取或获取所需数据；调用 SpAdcWithAec::read、AUDIF_Get_Bsbuf_Used、audioPrint、AudioSleep、exit，使用字符串 "<2>[%s %s %s %d] WRN:"，根据条件分支处理，包含循环遍历。
 // 名称：read
 // 地址：0x19374
 // 组件：libadriver.so.2.14.4

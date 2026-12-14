@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_pages、kfree 的调用。
+// 功能：释放 scatterlist 表，处理单表内联或分页分配两种情形
 // 名称：sg_free_table
 // 地址：0xc0537e58
 // 组件：Linux

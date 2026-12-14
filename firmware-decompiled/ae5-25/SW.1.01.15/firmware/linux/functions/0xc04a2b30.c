@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_kernel_time64、warn_slowpath_fmt 的调用。
+// 功能：取当前时间：current_kernel_time64 后按 inode 所属超级块的时间粒度 timespec_trunc 截断；若 inode 未初始化 sb 则 WARN 并打印提示。
 // 名称：current_time
 // 地址：0xc04a2b30
 // 组件：Linux

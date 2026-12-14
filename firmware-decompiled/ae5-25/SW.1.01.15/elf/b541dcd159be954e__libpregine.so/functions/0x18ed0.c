@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、IPC_FunctionCall 的调用。
+// 功能：实现 PE_FILE_MP3_GetLyricInfo：查询、读取或获取所需数据；调用 memset、malloc、__android_log_print、IPC_FunctionCall、memcpy，使用字符串 "FilePlayerIPC"，根据条件分支处理，返回处理结果。
 // 名称：PE_FILE_MP3_GetLyricInfo
 // 地址：0x18ed0
 // 组件：libpregine.so

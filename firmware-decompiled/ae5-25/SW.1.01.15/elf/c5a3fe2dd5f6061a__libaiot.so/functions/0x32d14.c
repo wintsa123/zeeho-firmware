@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、core_hex2str 的调用。
+// 功能：实现 core_log_hexdump：输出日志或调试信息；调用 memset、FUN_00032734、strlen、core_hex2str，使用字符串 "\r "，根据条件分支处理，包含循环遍历。
 // 名称：core_log_hexdump
 // 地址：0x32d14
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModel::headerData、QMetaObject::tr 的调用。
+// 功能：实现 headerData：处理相关业务逻辑；调用 QDirModel::headerData、QAbstractItemModel::headerData、QMetaObject::tr、QVariant::QVariant、FUN_4186e0ca，使用字符串 "Name"，按多分支选择处理路径，读写参数对象字段。
 // 名称：headerData
 // 地址：0x41947d76
 // 组件：libQt5Widgets.so.5.3.2

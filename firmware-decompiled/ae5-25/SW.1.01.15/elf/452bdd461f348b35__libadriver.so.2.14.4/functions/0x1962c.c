@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PerformanceChecker::PerformanceChecker、audioPrint 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 SpAdcWithRt::init、PerformanceChecker::PerformanceChecker、audioPrint、PerformanceChecker::~PerformanceChecker、asGetChannelNumber，使用字符串 "spaudif_8388/SpAdcwithRt.cpp"，并访问全局量 LAB_0001986e，根据条件分支处理。
 // 名称：init
 // 地址：0x1962c
 // 组件：libadriver.so.2.14.4

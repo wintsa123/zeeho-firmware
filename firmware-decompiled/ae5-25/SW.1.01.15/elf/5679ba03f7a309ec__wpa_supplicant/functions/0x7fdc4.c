@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0007edba、memcmp、FUN_0007f132、FUN_000204c8、FUN_0007ede6，使用字符串 "KaY: Could not update mi"，并访问全局量 LAB_0007fe12，根据条件分支处理。
 // 名称：FUN_0007fdc4
 // 地址：0x7fdc4
 // 组件：wpa_supplicant

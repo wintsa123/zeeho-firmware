@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的复制路径（fuse_copy_finish），调用 flush_dcache_page、set_page_dirty_lock、__put_page。
+// 功能：结束当前 fuse 拷贝页：写方向时刷新并标脏页、释放页引用；读方向时记录页内已拷贝长度；最后清空当前页指针与计数。
 // 名称：fuse_copy_finish
 // 地址：0xc04deab8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 _DAT_c08480c0 的操作。
+// 功能：注册一种 kobject namespace 类型并返回其索引
 // 名称：kobj_ns_type_register
 // 地址：0xc0530194
 // 组件：Linux

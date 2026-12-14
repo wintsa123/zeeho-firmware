@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：BaseBar 连接 CarPlay 模块信号：取 carplay 模块对象，把其按钮点击信号连到本控件槽，必要时立即转发一次。
 // 名称：signalSlotsConnect
 // 地址：0x41e94e94
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_warn、strdup 的调用。
+// 功能：实现 fusion_shstrdup：处理相关业务逻辑；调用 direct_messages_warn、strdup，使用字符串 "fusion_shstrdup"，根据条件分支处理，读写参数对象字段。
 // 名称：fusion_shstrdup
 // 地址：0x169b8
 // 组件：libfusion-1.6.so.0.3.0

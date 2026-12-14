@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：蓝牙配对请求槽：在状态可用时读取配对请求信息，开启/关闭配对界面并维护 this[0x25a] 标志。
 // 名称：slots_bluetooth_pairing_request
 // 地址：0x74830
 // 组件：libcfeasyconnect.so

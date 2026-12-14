@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：锁定并解析最终挂载点：沿挂载链反复对当前 mount 加写锁，遇 MNT_LOCKED 类错误返回 -ENOENT；持 namespace_sem 用 lookup_mnt 沿已挂载点下探，未命中时调用 get_mountpoint 分配挂载点，失败时解锁返回错误码
 // 名称：lock_mount
 // 地址：0xc04a6218
 // 组件：Linux

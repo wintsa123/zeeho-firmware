@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isspace、std::__throw_out_of_range_fmt 的调用。
+// 功能：实现 trimString：处理相关业务逻辑；调用 CarbitECSDK::DeviceManager::trimString、isspace、std::__throw_out_of_range_fmt、__pos、size，使用字符串 "%s: __pos (which is %zu) > this->size() (whic…"，并访问全局量 LAB_00118168，根据条件分支处理。
 // 名称：trimString
 // 地址：0x1180e4
 // 组件：libECSDK.so

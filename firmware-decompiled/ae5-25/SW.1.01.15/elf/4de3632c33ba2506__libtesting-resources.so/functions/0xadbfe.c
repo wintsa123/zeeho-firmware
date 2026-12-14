@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：将测试套件结束事件转发给所有已注册监听器。
 // 名称：OnTestCaseEnd
 // 地址：0xadbfe
 // 组件：libtesting-resources.so

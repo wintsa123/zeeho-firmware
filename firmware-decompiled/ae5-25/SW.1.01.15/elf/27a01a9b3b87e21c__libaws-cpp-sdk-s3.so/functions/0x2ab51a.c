@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Task_state_base 的调用。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 Aws::Utils::Outcome<Aws::S3::Model::PutObjectResult,Aws::S3::S3Error>、FUN_002ab398、_Task_state_base，操作全局量 PTR_FUN_002ab51a_1_00340c14，读写参数对象字段。
 // 名称：FUN_002ab51a
 // 地址：0x2ab51a
 // 组件：libaws-cpp-sdk-s3.so

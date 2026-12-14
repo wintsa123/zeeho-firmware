@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、HintPreloadData 的调用。
+// 功能：增加 kobject 引用计数并处理计数为 0 的异常告警
 // 名称：kobject_get
 // 地址：0xc052fa20
 // 组件：Linux

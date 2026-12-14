@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined2 *)(param_1 + 8) 分派处理分支。
+// 功能：实现 windowFrameEvent：处理相关业务逻辑；调用 QGraphicsWidget::windowFrameEvent、FUN_4197f80a、FUN_4197fc16、FUN_4197fb68、FUN_4197fa34，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：windowFrameEvent
 // 地址：0x4197d864
 // 组件：libQt5Widgets.so.5.3.2

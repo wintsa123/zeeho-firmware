@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：实现 is_snd_acl_disconnect_by_addr：清理、释放相关资源或注销对象；调用 memcmp、__stack_chk_fail，操作全局量 LAB_000163e6，根据条件分支处理，包含循环遍历。
 // 名称：is_snd_acl_disconnect_by_addr
 // 地址：0x16390
 // 组件：libbt-ipc.so

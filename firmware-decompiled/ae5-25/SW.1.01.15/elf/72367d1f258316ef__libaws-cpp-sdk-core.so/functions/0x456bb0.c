@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_channel_destroy 的调用。
+// 功能：服务端通道建立失败时销毁通道、清理 socket 和连接参数
 // 名称：FUN_00456bb0
 // 地址：0x456bb0
 // 组件：libaws-cpp-sdk-core.so

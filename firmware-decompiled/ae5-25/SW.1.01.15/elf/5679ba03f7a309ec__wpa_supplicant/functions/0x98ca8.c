@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 0x24。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、payload、FUN_000c3126、FUN_00097df8，使用字符串 "handle_beacon - too short payload (len=%lu)"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00098ca8
 // 地址：0x98ca8
 // 组件：wpa_supplicant

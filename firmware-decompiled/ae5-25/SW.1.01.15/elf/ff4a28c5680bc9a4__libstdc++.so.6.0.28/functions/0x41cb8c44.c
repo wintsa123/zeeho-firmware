@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isspace、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 isspace、FUN_41cb86b0、__assert_fail、print_string、FUN_41cb8954，使用字符串 "*start >= \'1\' && *start <= \'9\'"，并访问全局量 LAB_41cb8c70，根据条件分支处理。
 // 名称：FUN_41cb8c44
 // 地址：0x41cb8c44
 // 组件：libstdc++.so.6.0.28

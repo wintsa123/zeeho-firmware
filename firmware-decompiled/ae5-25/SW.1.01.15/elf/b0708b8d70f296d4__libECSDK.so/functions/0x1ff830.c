@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、LZCOUNT 的调用。
+// 功能：实现 ec_wNAF_mul：处理相关业务逻辑；调用 ERR_put_error、LZCOUNT、EC_POINT_set_to_infinity、FUN_001ff3e0、BN_CTX_new，使用字符串 "ec_mult.c"，并访问全局量 LAB_001ffa20，根据条件分支处理。
 // 名称：ec_wNAF_mul
 // 地址：0x1ff830
 // 组件：libECSDK.so

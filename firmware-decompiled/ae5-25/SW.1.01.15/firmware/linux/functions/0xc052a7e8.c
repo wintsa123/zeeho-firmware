@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册 blkcg 策略：在策略数组中分配 plid、初始化 per-cpu 计数器，并向 cgroup 添加 dfl/legacy 控制文件，失败回滚。
 // 名称：blkcg_policy_register
 // 地址：0xc052a7e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、OPENSSL_gmtime 的调用。
+// 功能：实现 ASN1_TIME_to_tm：处理相关业务逻辑；调用 time、OPENSSL_gmtime、FUN_0006ace8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ASN1_TIME_to_tm
 // 地址：0x6b3e0
 // 组件：libcrypto.so.1.1

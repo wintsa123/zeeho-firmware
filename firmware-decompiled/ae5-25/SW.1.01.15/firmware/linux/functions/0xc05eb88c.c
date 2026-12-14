@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的检查路径（i2c_check_mux_parents），调用 device_for_each_child。
+// 功能：递归检查 I2C mux 父链地址冲突：通过 device_for_each_child 沿适配器的父设备向上遍历，若父链上已有相同地址的 client 则返回 -EBUSY。
 // 名称：i2c_check_mux_parents
 // 地址：0xc05eb88c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OpensslCtxRAIIGuard::OpensslCtxRAIIGuard、OpensslCtxRAIIGuard::getResource 的调用。
+// 功能：OpenSSL MD5 Calculate 重载（char* 输入）：用 EVP_md5 对给定字符串计算摘要并返回字节数组。
 // 名称：Calculate
 // 地址：0x38c7ee
 // 组件：libaws-cpp-sdk-core.so

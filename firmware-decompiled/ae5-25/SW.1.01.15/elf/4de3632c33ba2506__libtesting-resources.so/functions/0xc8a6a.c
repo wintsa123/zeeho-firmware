@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：MatcherBase<string const&>::IsShared：vtable_ 非空且负载引用计数非 0 时返回 true。
 // 名称：IsShared
 // 地址：0xc8a6a
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：按索引获取 aws_array_list 元素指针：校验列表与输出指针，越界时设置错误码 10，否则写入 data+index*item_size。
 // 名称：FUN_004028f0
 // 地址：0x4028f0
 // 组件：libaws-cpp-sdk-core.so

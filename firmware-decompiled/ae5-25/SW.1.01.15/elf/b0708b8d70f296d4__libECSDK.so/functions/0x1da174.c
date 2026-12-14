@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、i2c_ASN1_INTEGER 的调用。
+// 功能：实现 asn1_ex_i2c：处理相关业务逻辑；调用 i2c_ASN1_INTEGER、i2c_ASN1_BIT_STRING、memcpy，操作全局量 LAB_001da1a2、LAB_001da1a8，按多分支选择处理路径，读写参数对象字段。
 // 名称：asn1_ex_i2c
 // 地址：0x1da174
 // 组件：libECSDK.so

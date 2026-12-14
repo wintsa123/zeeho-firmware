@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bn_expand2 的调用。
+// 功能：实现 BN_set_bit：设置、写入或发送数据；调用 memset、bn_expand2，操作全局量 LAB_001c18c0、LAB_001c189e，根据条件分支处理，返回处理结果。
 // 名称：BN_set_bit
 // 地址：0x1c187c
 // 组件：libECSDK.so

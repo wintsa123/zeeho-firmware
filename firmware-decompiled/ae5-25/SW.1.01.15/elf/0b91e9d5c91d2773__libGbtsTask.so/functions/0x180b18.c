@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePush、CsrBtBdAddrZero 的调用。
+// 功能：实现 CsrBtSppIdleStateSppActivateReqHandler：处理相关业务逻辑；调用 CsrMessageQueuePush、__stack_chk_fail、CsrBtBdAddrZero、CsrPmemAlloc、CsrBtSppMessagePut，操作全局量 LAB_00180c24，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSppIdleStateSppActivateReqHandler
 // 地址：0x180b18
 // 组件：libGbtsTask.so

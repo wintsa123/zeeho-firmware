@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valuePop、xmlXPathCastToNumber 的调用。
+// 功能：实现 xmlXPathModValues：处理相关业务逻辑；调用 valuePop、xmlXPathCastToNumber、FUN_0005c024、xmlXPathNumberFunction、fmod，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathModValues
 // 地址：0x5f638
 // 组件：libxml2.so.2.7.8

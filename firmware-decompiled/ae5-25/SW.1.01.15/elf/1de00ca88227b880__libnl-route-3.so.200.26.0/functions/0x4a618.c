@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __trans_list_clear、__nl_read_num_str_file 的调用。
+// 功能：实现 rtnl_route_read_protocol_names：查询、读取或获取所需数据；调用 __trans_list_clear、__nl_read_num_str_file，操作全局量 DAT_000729a0、UNK_0004a5cd。
 // 名称：rtnl_route_read_protocol_names
 // 地址：0x4a618
 // 组件：libnl-route-3.so.200.26.0

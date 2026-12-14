@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avcodec_close、av_freep 的调用。
+// 功能：实现 avcodec_free_context：清理、释放相关资源或注销对象；调用 avcodec_close、av_freep，根据条件分支处理。
 // 名称：avcodec_free_context
 // 地址：0x2aa8b8
 // 组件：libavcodec.so.56.13.100

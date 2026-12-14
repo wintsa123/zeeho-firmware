@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CryptoBuffer 的调用。
+// 功能：SymmetricCryptoBufSrc::FinalizeCipher：在未结束且尚未最终化时调用 cipher 的 Finalize 收取最后一块明文，更新缓冲并置结束标志，防止重复处理。
 // 名称：FinalizeCipher
 // 地址：0x350d34
 // 组件：libaws-cpp-sdk-core.so

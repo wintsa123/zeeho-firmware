@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：sg 字符设备 ioctl 分发：处理 SG_IO、SG_SCSI_IOCTL、SG_GET_VERSION_NUM、SG_SET_TIMEOUT、SG_GET/SET_RESERVED_SIZE、SG_GET_REQUEST_TABLE、SG_GET/SET_PACK_ID 等命令，校验用户缓冲并在需要时调用 scsi_ioctl、sg_scsi_ioctl、sg_new_write/sg_new_read，管理等待队列与自动 PM。
 // 名称：sg_ioctl
 // 地址：0xc05a6ea4
 // 组件：Linux

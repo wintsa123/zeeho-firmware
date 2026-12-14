@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__class_register 的调用。
+// 功能：创建并注册 class：分配 class 对象、填名称/属主/class_release 回调后调用 __class_register，失败释放对象。
 // 名称：__class_create
 // 地址：0xc05860c0
 // 组件：Linux

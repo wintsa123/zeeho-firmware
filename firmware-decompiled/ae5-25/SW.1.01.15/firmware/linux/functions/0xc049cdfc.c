@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CARRY4 的调用。
+// 功能：把符号链接目标文本拷给用户缓冲：用 strlen 得到链接长度，按 bufsiz 截断，通过 arm_copy_to_user 复制并返回拷贝长度；用户地址错误返回 -EFAULT。
 // 名称：readlink_copy
 // 地址：0xc049cdfc
 // 组件：Linux

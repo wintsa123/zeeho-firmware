@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、EC_curve_nist2nid 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strcmp、EC_curve_nist2nid、OBJ_sn2nid、OBJ_ln2nid、ERR_put_error，使用字符串 "ec_paramgen_curve"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000cbbe8
 // 地址：0xcbbe8
 // 组件：libcrypto.so.1.1

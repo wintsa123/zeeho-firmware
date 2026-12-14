@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_key_create、pthread_setspecific 的调用。
+// 功能：实现 thread_store_set：设置、写入或发送数据；调用 pthread_mutex_lock、pthread_key_create、pthread_mutex_unlock、pthread_setspecific，根据条件分支处理，读写参数对象字段。
 // 名称：thread_store_set
 // 地址：0x42183832
 // 组件：libcutils.so

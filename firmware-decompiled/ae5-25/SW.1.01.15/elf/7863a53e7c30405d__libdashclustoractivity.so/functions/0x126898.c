@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLocal8Bit_helper、QString 的调用。
+// 功能：CurrentDataInfo::SetRideInfo：将栈上传入的骑行记录各字段写入 RideInfo_t（+4..+0x18），把两段字符参数经 fromLocal8Bit 转 QString 存入 +0x20/+0x24，并用两个时间戳（QDateTime::fromTime_t）拼接 "M/d hh:mm-hh:mm" 时间范围写入 +0x28。
 // 名称：SetRideInfo
 // 地址：0x126898
 // 组件：libdashclustoractivity.so

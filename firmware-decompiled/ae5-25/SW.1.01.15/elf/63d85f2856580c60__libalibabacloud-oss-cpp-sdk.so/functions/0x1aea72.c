@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 GetObjectByUrl：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssEncryptionClient::GetObjectByUrl、allocator、std::__cxx11::string::string、OssError::OssError、FUN_0019600e，使用字符串 "EncryptionClientError"，返回处理结果。
 // 名称：GetObjectByUrl
 // 地址：0x1aea72
 // 组件：libalibabacloud-oss-cpp-sdk.so

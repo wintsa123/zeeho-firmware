@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 thread::id::id 的调用。
+// 功能：输出线程标识：若为默认构造的非执行线程 id 则打印 'thread::id of a non-executing thread'，否则调用 ostream 的数值输出。
 // 名称：operator<<
 // 地址：0x3b5364
 // 组件：libaws-cpp-sdk-core.so

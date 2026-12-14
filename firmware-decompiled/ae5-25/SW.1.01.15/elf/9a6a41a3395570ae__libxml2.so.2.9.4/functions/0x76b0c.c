@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDocCopyNode、xmlAddChild 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlDocCopyNode、xmlAddChild、xmlNewTextLen、xmlAddNextSibling、FUN_00076244，操作全局量 LAB_00076d6e、LAB_00076c08，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_00076b0c
 // 地址：0x76b0c
 // 组件：libxml2.so.2.9.4

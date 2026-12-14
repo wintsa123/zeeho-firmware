@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kernfs_next_descendant_post 的调用。
+// 功能：激活 kernfs 子树：持 mutex 按迭代后序访问所有后代，跳过已置 KERNFS_ACTIVATED(0x10) 的节点；对未激活节点检查目录子节点链和 active_ref 异常并 warn_slowpath_null，随后把 active_ref 加上 0x7fffffff 并设置 0x10 标志，使其可被查找和引用。
 // 名称：kernfs_activate
 // 地址：0xc04cd370
 // 组件：Linux

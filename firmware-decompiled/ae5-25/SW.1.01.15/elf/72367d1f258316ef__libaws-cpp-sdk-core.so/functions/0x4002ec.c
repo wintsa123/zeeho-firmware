@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 PKCS#11 令牌标签：保存 token label 字符串。
 // 名称：SetTokenLabel
 // 地址：0x4002ec
 // 组件：libaws-cpp-sdk-core.so

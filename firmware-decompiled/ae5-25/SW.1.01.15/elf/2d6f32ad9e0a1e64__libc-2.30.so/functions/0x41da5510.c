@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 __printf_fp：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_41da3d78。
 // 名称：__printf_fp
 // 地址：0x41da5510
 // 组件：libc-2.30.so

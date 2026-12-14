@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 6。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000e5c14、FUN_000e5c1c、FUN_000e47e0、FUN_000e47f4、FUN_000e6ef0，使用字符串 "Tracer caught signal %d: addr=0x%zx pc=0x%zx …"，并访问全局量 DAT_00589ef8，根据条件分支处理。
 // 名称：FUN_000ea068
 // 地址：0xea068
 // 组件：libasan.so.5.0.0

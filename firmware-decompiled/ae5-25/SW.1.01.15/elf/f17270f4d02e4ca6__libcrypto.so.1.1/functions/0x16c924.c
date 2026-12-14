@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、OPENSSL_sk_value 的调用。
+// 功能：实现 X509V3_get_d2i：查询、读取或获取所需数据；调用 OPENSSL_sk_num、OPENSSL_sk_value、X509_EXTENSION_get_object、OBJ_obj2nid、X509_EXTENSION_get_critical，操作全局量 LAB_0016c96a、LAB_0016c9b8，根据条件分支处理，包含循环遍历。
 // 名称：X509V3_get_d2i
 // 地址：0x16c924
 // 组件：libcrypto.so.1.1

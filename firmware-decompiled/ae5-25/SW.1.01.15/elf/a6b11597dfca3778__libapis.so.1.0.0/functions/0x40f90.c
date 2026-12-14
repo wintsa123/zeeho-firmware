@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDebug::maybeSpace、count 的调用。
+// 功能：operator<<(QDebug, QList<int> const&)：以 "(a, b, ...)" 格式输出整数列表，先写左括号，元素间写 ", "，写右括号后补空格；期间保存并恢复 QTextStream 的嵌套相关字段。
 // 名称：operator<<
 // 地址：0x40f90
 // 组件：libapis.so.1.0.0

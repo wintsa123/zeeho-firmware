@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_neightbl_alloc、nlmsg_data 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 rtnl_neightbl_alloc、nlmsg_data、nlmsg_parse、nla_strlcpy、nla_get_u32，操作全局量 DAT_00071e6c、LAB_00041cec，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00041a38
 // 地址：0x41a38
 // 组件：libnl-route-3.so.200.26.0

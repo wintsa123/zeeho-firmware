@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar3 + 0x10 处的函数指针间接调用。
+// 功能：获取类操作集的叶子 qdisc：调用 class_ops->get 取得类句柄，再调用 leaf 回调取得叶子 qdisc，最后调用 put 释放类引用并返回结果。
 // 名称：qdisc_leaf
 // 地址：0xc063e6a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_sys_poll 的调用。
+// 功能：重启系统调用时恢复 poll：重新读取剩余 pollfd 数量与超时，调用 do_sys_poll 完成未结束的 poll 等待（ERESTART_RESTARTBLOCK 处理）。
 // 名称：do_restart_poll
 // 地址：0xc049f7b0
 // 组件：Linux

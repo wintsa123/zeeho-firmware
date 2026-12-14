@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtol、audioPrint 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strtol、audioPrint，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 LAB_000132f0，根据条件分支处理。
 // 名称：FUN_00013290
 // 地址：0x13290
 // 组件：as_pctool_server

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、dev_set_name 的调用。
+// 功能：注册 root 设备：分配 root_device、设置名称与释放回调、初始化/添加设备，并按需创建 module 链接。
 // 名称：__root_device_register
 // 地址：0xc0584100
 // 组件：Linux

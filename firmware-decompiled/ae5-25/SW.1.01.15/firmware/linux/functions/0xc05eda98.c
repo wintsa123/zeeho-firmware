@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2cdev_detach_adapter_part_0 的调用。
+// 功能：I2C 适配器移除回调：判断设备总线类型为 i2c_bus_type 后调用内部 detach 实现注销对应 i2c-dev 节点。
 // 名称：i2cdev_detach_adapter
 // 地址：0xc05eda98
 // 组件：Linux

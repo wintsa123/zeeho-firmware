@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 16000 写入 param_1 偏移 4 处的操作。
+// 功能：解析 mSBC 固定帧头：设置 16kHz 单声道、8 子带/15 blocks 等字段，并写入帧序号和 bitpool。
 // 名称：OI_SBC_ReadHeader_mSBC
 // 地址：0x7d4b0
 // 组件：libbt-ipc.so

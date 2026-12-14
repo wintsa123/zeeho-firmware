@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：按地址族解码xfrm会话：查afinfo数组并按family调用对应decode_session回调，不支持family返回-EAFNOSUPPORT。
 // 名称：__xfrm_decode_session
 // 地址：0xc0689f30
 // 组件：Linux

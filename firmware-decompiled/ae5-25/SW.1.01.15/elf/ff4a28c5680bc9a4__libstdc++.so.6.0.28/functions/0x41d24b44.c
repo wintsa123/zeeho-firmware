@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _List::_List、_M_split_cmpts 的调用。
+// 功能：实现 _M_concat：处理相关业务逻辑；调用 std::filesystem::__cxx11::path::_M_concat、std::__cxx11::string::_M_construct<char_const*>、_List::_List、_M_split_cmpts、memcpy，使用字符串 "%s: __pos (which is %zu) > __size (which is %…"，并访问全局量 LAB_41d24f6a，根据条件分支处理。
 // 名称：_M_concat
 // 地址：0x41d24b44
 // 组件：libstdc++.so.6.0.28

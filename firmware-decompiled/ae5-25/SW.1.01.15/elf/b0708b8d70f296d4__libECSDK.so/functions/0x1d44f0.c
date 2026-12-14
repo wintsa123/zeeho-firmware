@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS8_pkey_get0、EVP_PKEY_new 的调用。
+// 功能：实现 EVP_PKCS82PKEY：处理相关业务逻辑；调用 PKCS8_pkey_get0、EVP_PKEY_new、ERR_put_error、OBJ_obj2nid、EVP_PKEY_set_type，使用字符串 "evp_pkey.c"，并访问全局量 DAT_002df960，根据条件分支处理。
 // 名称：EVP_PKCS82PKEY
 // 地址：0x1d44f0
 // 组件：libECSDK.so

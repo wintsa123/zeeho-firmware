@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exit_aio、exit_mmap 的调用。
+// 功能：异步 mm 销毁工作函数：按偏移还原 mm 指针，执行 exit_aio/exit_mmap、清理 exe_file 与引用后 __mmdrop。
 // 名称：mmput_async_fn
 // 地址：0xc041d760
 // 组件：Linux

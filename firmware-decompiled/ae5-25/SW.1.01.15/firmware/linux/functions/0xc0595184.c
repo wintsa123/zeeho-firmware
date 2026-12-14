@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 host 设备链表按 channel/target/lun 三元组查找 scsi_device，调用方持锁。
 // 名称：__scsi_device_lookup
 // 地址：0xc0595184
 // 组件：Linux

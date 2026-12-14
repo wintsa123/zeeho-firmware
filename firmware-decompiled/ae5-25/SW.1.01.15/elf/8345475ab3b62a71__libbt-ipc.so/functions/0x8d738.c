@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：执行 44.1 kHz 到 32 kHz 的分数倍重采样：对每 11 点输入块生成 8 点输出。
 // 名称：WebRtcSpl_Resample44khzTo32khz
 // 地址：0x8d738
 // 组件：libbt-ipc.so

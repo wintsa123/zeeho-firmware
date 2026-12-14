@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用内存屏障的操作。
+// 功能：实现 _M_get_mutex：执行同步、等待或加解锁操作；调用 __gnu_cxx::__pool_alloc_base::_M_get_mutex、DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release，操作全局量 DAT_41d6928c、DAT_41d692dc，根据条件分支处理，返回处理结果。
 // 名称：_M_get_mutex
 // 地址：0x41ca61a8
 // 组件：libstdc++.so.6.0.28

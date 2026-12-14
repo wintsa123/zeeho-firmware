@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 dump：输出日志或调试信息；调用 device::Device::dump、__android_log_print，使用字符串 "Device"，包含循环遍历，返回处理结果。
 // 名称：dump
 // 地址：0x20574
 // 组件：libdevice_common.so.2.0.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 != 0。
+// 功能：实现 lockdownd_data_classes_free：清理、释放相关资源或注销对象；调用 free，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：lockdownd_data_classes_free
 // 地址：0x1a194
 // 组件：libimobiledevice-1.0.so.6.0.0

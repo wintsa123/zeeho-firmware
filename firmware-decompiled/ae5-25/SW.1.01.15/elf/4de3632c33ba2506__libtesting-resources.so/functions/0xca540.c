@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __detail::_Prime_rehash_policy::_M_reset 的调用。
+// 功能：_Hashtable::_M_reset：重置 rehash 策略，桶数置 1、元素数清 0，并把 bucket 指针指回内嵌单桶。
 // 名称：_M_reset
 // 地址：0xca540
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::wstring::data、std::__cxx11::wstring::size 的调用。
+// 功能：PrintWideStringTo(wstring const&,ostream*)：按宽字符串内容转义打印字符串。
 // 名称：PrintWideStringTo
 // 地址：0xa574c
 // 组件：libtesting-resources.so

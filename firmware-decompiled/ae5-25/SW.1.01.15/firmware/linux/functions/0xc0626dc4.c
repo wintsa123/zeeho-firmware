@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、dev_get_valid_name_part_0 的调用。
+// 功能：完成 NAPI 轮询：检查 NAPI_STATE_SCHED 位，将实例从当前 CPU 的 poll_list 链表摘除、关中断清除调度标志并返回该 napi；函数尾部混入了相邻设备名校验函数的残余基本块。
 // 名称：__napi_complete
 // 地址：0xc0626dc4
 // 组件：Linux

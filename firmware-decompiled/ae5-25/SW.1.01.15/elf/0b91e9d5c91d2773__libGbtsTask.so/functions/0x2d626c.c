@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmLeAdvertiseReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrBtCmLeAdvertiseReq_struct、CsrBtCmPutMessageDownstream、attlib_connect_req、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_002d626c
 // 地址：0x2d626c
 // 组件：libGbtsTask.so

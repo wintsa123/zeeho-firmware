@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、hexdump 的调用。
+// 功能：注销 SDP RFCOMM UUID：转十六进制字符串后发送 AT+REGUUID=<uuid>,0 并返回失败标志。
 // 名称：BTSrv_unregSdpRfcommUuid
 // 地址：0x35a30
 // 组件：libbt-ipc.so

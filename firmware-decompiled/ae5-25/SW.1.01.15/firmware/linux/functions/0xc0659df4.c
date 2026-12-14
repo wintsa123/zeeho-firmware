@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_ehash_nolisten、warn_slowpath_null 的调用。
+// 功能：把处于监听状态的套接字加入 listening_hash：获得桶锁，按 reuseport 要求分组并加入哈希链，更新协议在用计数。
 // 名称：__inet_hash
 // 地址：0xc0659df4
 // 组件：Linux

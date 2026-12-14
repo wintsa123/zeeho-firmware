@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 extendObjectLifetime：处理相关业务逻辑；调用 android::RefBase::extendObjectLifetime，操作全局量 LAB_0001ae5c，返回处理结果。
 // 名称：extendObjectLifetime
 // 地址：0x1c024
 // 组件：libutils.so

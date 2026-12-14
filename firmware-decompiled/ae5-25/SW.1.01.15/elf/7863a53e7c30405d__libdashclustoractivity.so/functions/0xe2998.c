@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<QString>::detach()：QList<QString> 的隐式共享分离；引用计数>1 时调用 QListData::detach 新分配数据，FUN_000e0bd8 拷贝元素并 ref，旧数据 deref 归零时逐个析构 QString 后 QListData::dispose。
 // 名称：detach
 // 地址：0xe2998
 // 组件：libdashclustoractivity.so

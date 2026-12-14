@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsString 的调用。
+// 功能：DocumentView::IsString() const：用 cJSON_IsString 判断当前节点是否为字符串类型。
 // 名称：IsString
 // 地址：0x346daa
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、TS_STATUS_INFO_print_bio 的调用。
+// 功能：实现 TS_RESP_print_bio：输出日志或调试信息；调用 BIO_printf、TS_STATUS_INFO_print_bio、TS_TST_INFO_print_bio，使用字符串 "Status info: "，根据条件分支处理，返回处理结果。
 // 名称：TS_RESP_print_bio
 // 地址：0x1528ac
 // 组件：libcrypto.so.1.1

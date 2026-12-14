@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_signable_get_property、aws_byte_buf_append_dynamic 的调用。
+// 功能：把 HTTP 方法属性写入签名状态缓冲（如 "GET"）并追加换行。
 // 名称：FUN_0040d420
 // 地址：0x40d420
 // 组件：libaws-cpp-sdk-core.so

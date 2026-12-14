@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：按 64 位序列索引查找 packet_type：遍历 16 个协议桶的 ptype 链表，定位第 idx 个节点（低 32 位桶内序号、高位计桶）并返回 packet_type 指针，越界返回 NULL。
 // 名称：ptype_get_idx
 // 地址：0xc063bb7c
 // 组件：Linux

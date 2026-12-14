@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wios::clear、sentry::sentry 的调用。
+// 功能：实现 seekg：处理相关业务逻辑；调用 std::wistream::seekg、wios::clear、sentry::sentry，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：seekg
 // 地址：0x41cef430
 // 组件：libstdc++.so.6.0.28

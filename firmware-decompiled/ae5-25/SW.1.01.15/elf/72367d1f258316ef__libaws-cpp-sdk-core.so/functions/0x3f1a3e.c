@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_date_time_as_millis、DateTime::DateTime 的调用。
+// 功能：读取签名时间：调用 aws_date_time_as_millis 把配置中的 aws_date_time 转为毫秒，并构造 Aws::Crt::DateTime 返回。
 // 名称：GetSigningTimepoint
 // 地址：0x3f1a3e
 // 组件：libaws-cpp-sdk-core.so

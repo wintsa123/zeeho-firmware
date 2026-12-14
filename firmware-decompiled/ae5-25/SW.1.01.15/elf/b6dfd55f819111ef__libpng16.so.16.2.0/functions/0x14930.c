@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_malloc_warn、png_warning 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00027150、png_malloc_warn、png_warning、png_zalloc，使用字符串 "Potential overflow in png_zalloc()"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00014930
 // 地址：0x14930
 // 组件：libpng16.so.16.2.0

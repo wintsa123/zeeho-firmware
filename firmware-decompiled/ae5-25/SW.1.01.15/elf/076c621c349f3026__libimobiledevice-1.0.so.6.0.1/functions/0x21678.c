@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 preboard_receive_with_timeout、plist_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 preboard_receive_with_timeout、plist_free、free、FUN_00022d00，操作全局量 LAB_000216ae，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00021678
 // 地址：0x21678
 // 组件：libimobiledevice-1.0.so.6.0.1

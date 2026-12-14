@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、dcgettext 的调用。
+// 功能：实现 svcudp_bufcreate：处理相关业务逻辑；调用 socket、dcgettext、perror、bindresvport、getsockname，使用字符串 "svcudp_create: socket creation problem"，并访问全局量 PTR_FUN_41e26468_1_41e61140，根据条件分支处理。
 // 名称：svcudp_bufcreate
 // 地址：0x41e26868
 // 组件：libc-2.30.so

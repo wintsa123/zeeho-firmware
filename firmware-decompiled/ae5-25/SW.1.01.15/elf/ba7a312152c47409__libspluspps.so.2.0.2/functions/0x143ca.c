@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 splus_pps::SubscriptionItem::SubscriptionItem 的调用。
+// 功能：实现 __uninit_copy<splus_pps::SubscriptionItem_const*,splus_pps::SubscriptionItem*>：清理、释放相关资源或注销对象；调用 splus_pps::SubscriptionItem::SubscriptionItem，包含循环遍历，读写参数对象字段。
 // 名称：__uninit_copy<splus_pps::SubscriptionItem_const*,splus_pps::SubscriptionItem*>
 // 地址：0x143ca
 // 组件：libspluspps.so.2.0.2

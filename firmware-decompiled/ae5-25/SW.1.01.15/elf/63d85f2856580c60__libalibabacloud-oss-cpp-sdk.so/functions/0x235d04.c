@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_at_begin、_M_dfs 的调用。
+// 功能：实现 _M_handle_line_begin_assertion：解析输入并执行相应处理流程；调用 _M_at_begin、_M_dfs，根据条件分支处理。
 // 名称：_M_handle_line_begin_assertion
 // 地址：0x235d04
 // 组件：libalibabacloud-oss-cpp-sdk.so

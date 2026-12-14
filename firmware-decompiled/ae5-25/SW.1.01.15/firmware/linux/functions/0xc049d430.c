@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、send_sigio 的调用。
+// 功能：向 fasync 链表中注册的进程投递 SIGIO/FASYNC 通知：遍历 f_async_queue，对类型为 FASYNC_MAGIC 的项检查 owner 与信号（SIGIO 需 O_ASYNC），调用 send_sigio；遇非预期节点 printk 告警。
 // 名称：kill_fasync
 // 地址：0xc049d430
 // 组件：Linux

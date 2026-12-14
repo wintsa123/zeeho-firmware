@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __icmp_send、xfrm_local_error 的调用。
+// 功能：提取xfrm4输出信息：从内层IP头提取tos/ttl/分片信息，必要时发送ICMP错误并xfrm_local_error。
 // 名称：xfrm4_extract_output
 // 地址：0xc0689520
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_goc_dir、sprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 memset、driver_get_goc_dir、sprintf、driver_get_log_level、fprintf，使用字符串 "%s/rtl%x%xt_config"，并访问全局量 LAB_000343c2，根据条件分支处理。
 // 名称：FUN_00033b14
 // 地址：0x33b14
 // 组件：libGbtsDriver.so

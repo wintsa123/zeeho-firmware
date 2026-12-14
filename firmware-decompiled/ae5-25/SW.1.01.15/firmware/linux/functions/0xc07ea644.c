@@ -1,4 +1,4 @@
-// 功能：功能未能确认；控制台的初始化路径（console_init），调用 n_tty_init。
+// 功能：初始化终端线路规程：调用 n_tty_init 注册 N_TTY 线路规程，并遍历 tty_initcall 列表执行其余终端初始化回调。
 // 名称：console_init
 // 地址：0xc07ea644
 // 组件：Linux

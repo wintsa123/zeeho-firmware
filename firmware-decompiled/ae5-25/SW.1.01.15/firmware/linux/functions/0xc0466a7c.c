@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_hot_cold_page 的调用。
+// 功能：批量释放页链表：遍历传入的 lru 链表，对每个 page（list_head 偏移 -0x28 转换）调用 free_hot_cold_page。
 // 名称：free_hot_cold_page_list
 // 地址：0xc0466a7c
 // 组件：Linux

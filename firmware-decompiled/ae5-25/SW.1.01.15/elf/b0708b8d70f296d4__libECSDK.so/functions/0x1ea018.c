@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_new 的调用。
+// 功能：实现 s2i_ASN1_INTEGER：处理相关业务逻辑；调用 ERR_put_error、BN_new、BN_hex2bn、BN_dec2bn、BN_free，使用字符串 "v3_utl.c"，并访问全局量 LAB_001ea08c，根据条件分支处理。
 // 名称：s2i_ASN1_INTEGER
 // 地址：0x1ea018
 // 组件：libECSDK.so

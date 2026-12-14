@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlResult::lastQuery 的调用。
+// 功能：实现 lastQuery：查询、读取或获取所需数据；调用 QSqlQuery::lastQuery、QSqlResult::lastQuery，返回处理结果。
 // 名称：lastQuery
 // 地址：0x1e366
 // 组件：libQt5Sql.so.5.3.2

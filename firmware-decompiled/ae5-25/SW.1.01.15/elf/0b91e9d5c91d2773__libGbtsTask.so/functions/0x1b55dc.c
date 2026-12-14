@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001b5198。
+// 功能：实现 CsrBtCmSdcUuid128RfcSearchReqHandler：查询、读取或获取所需数据；调用 FUN_001b5198、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSdcUuid128RfcSearchReqHandler
 // 地址：0x1b55dc
 // 组件：libGbtsTask.so

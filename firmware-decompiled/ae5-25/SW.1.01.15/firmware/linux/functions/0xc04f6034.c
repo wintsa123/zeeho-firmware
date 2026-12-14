@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、__memzero 的调用。
+// 功能：解包 YAFFS1 标签：若 12 字节全为 0xff 则视为空标签并清零结构；否则提取 chunkId、对象号、序列号、chunkId 高位与有效标志写入 yaffs_tags 结构。
 // 名称：yaffs_unpack_tags1
 // 地址：0xc04f6034
 // 组件：Linux

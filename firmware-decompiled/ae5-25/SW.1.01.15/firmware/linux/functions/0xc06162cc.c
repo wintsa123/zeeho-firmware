@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset 的调用。
+// 功能：socket 文件读迭代：将 iov_iter 拷贝进 msghdr，按 O_NONBLOCK 设置 MSG_DONTWAIT，在文件位置为 0 时调用 recvmsg 并回写迭代状态。
 // 名称：sock_read_iter
 // 地址：0xc06162cc
 // 组件：Linux

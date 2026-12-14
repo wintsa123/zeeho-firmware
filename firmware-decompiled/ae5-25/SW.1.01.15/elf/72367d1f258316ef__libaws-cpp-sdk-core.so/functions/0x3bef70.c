@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator、_S_check_init_len 的调用。
+// 功能：用迭代器范围 [first,last) 初始化保存 const vector<EndpointParameter> 引用的 vector：按长度检查、分配并逐个构造 reference_wrapper。
 // 名称：_M_range_initialize<std::reference_wrapper<std::vector<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>const>const*>
 // 地址：0x3bef70
 // 组件：libaws-cpp-sdk-core.so

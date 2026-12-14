@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、strlen 的调用。
+// 功能：实现 CDDA_ResetRootDirectory：清理、释放相关资源或注销对象；调用 BpDiscPlayer::CDDA_ResetRootDirectory、android::Parcel::Parcel、strlen、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "[%s:%d] Invalid input RootPath to be NULL "，并访问全局…
 // 名称：CDDA_ResetRootDirectory
 // 地址：0x326c4
 // 组件：libdiscplayer_service.so

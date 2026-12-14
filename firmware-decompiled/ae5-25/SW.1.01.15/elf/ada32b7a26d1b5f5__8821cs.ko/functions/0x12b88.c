@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_status_by_ifbmp、rtw_mi_get_ch_setting_union_by_ifbmp 的调用。
+// 功能：实现 rtw_dfs_rd_en_decision：处理相关业务逻辑；调用 rtw_mi_status_by_ifbmp、rtw_mi_get_ch_setting_union_by_ifbmp、rtw_chset_is_dfs_chbw、printk、s，使用字符串 "%s%sRTW: %s(%s) needed:%d, mlme_act:%u, excl_…"，并访问全局量 LAB_00012bc6，按多分支选择处理路径。
 // 名称：rtw_dfs_rd_en_decision
 // 地址：0x12b88
 // 组件：8821cs.ko

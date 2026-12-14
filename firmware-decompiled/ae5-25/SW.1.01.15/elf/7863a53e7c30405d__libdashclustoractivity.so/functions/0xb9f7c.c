@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：销毁 QList<QString>::const_iterator 迭代器持有者：指针非空时按 4 字节对象释放。
 // 名称：destroy
 // 地址：0xb9f7c
 // 组件：libdashclustoractivity.so

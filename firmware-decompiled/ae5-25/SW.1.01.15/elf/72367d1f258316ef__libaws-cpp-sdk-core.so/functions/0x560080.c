@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、aws_fatal_assert 的调用。
+// 功能：断言公共库已初始化：若全局初始化标志未置位，先向 stderr 输出必须先调用 aws_common_library_init 的提示，再触发致命断言。
 // 名称：aws_common_fatal_assert_library_initialized
 // 地址：0x560080
 // 组件：libaws-cpp-sdk-core.so

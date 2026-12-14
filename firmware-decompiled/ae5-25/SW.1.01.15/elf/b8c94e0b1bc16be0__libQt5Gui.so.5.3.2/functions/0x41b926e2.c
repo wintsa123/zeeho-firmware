@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toSubpathPolygons、QListData::detach 的调用。
+// 功能：实现 toFillPolygon：处理相关业务逻辑；调用 QPainterPath::toFillPolygon、toSubpathPolygons、QListData::detach、FUN_41b90536、FUN_41ad6ab4，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：toFillPolygon
 // 地址：0x41b926e2
 // 组件：libQt5Gui.so.5.3.2

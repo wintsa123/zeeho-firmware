@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __niter_wrap<__gnu_cxx::__normal_iterator<void**,std::vector<void*,std::allocator<void*>>>,void**>：处理相关业务逻辑；调用 std::vector<void*, std::allocator<void*> > >, void**>、__gnu_cxx::__normal_iterator<void**,std::vector<void*,std::allocator<void*>>>,void**>、__n…
 // 名称：__niter_wrap<__gnu_cxx::__normal_iterator<void**,std::vector<void*,std::allocator<void*>>>,void**>
 // 地址：0x1d7bb2
 // 组件：libalibabacloud-oss-cpp-sdk.so

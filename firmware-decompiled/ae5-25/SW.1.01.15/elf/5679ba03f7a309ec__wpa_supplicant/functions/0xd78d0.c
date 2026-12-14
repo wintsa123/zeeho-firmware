@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000204c8、FUN_000d58ac、FUN_000d58fc、memset、FUN_000cbd4c，使用字符串 "PNO: In assoc process"，并访问全局量 LAB_000d78de，根据条件分支处理。
 // 名称：FUN_000d78d0
 // 地址：0xd78d0
 // 组件：wpa_supplicant

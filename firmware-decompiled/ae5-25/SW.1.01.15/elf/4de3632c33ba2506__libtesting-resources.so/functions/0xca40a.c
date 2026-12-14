@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_eq、_M_extract 的调用。
+// 功能：通过 _Equal_helper::_S_equals 比较给定字符串、哈希码与哈希节点键是否相等。
 // 名称：_M_equals
 // 地址：0xca40a
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug 的调用。
+// 功能：MCUCOMModule::GetInstance：返回全局单例指针；若尚未创建则打印 "MCUCOMmodule not running, please try later!" 调试日志。
 // 名称：GetInstance
 // 地址：0x4aa8c
 // 组件：libcfeasyconnect.so

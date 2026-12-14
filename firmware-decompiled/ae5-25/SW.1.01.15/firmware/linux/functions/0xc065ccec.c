@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_set_state、tcp_send_fin 的调用。
+// 功能：关闭 TCP 连接的一个方向：将状态切换到 FIN_WAIT 或更新关闭标志，并在需要时发送 FIN。
 // 名称：tcp_shutdown
 // 地址：0xc065ccec
 // 组件：Linux

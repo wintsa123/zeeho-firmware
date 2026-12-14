@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_find_pool：查询、读取或获取所需数据；调用 std::pmr::unsynchronized_pool_resource::_M_find_pool，使用字符串 "\b"，根据条件分支处理，包含循环遍历。
 // 名称：_M_find_pool
 // 地址：0x41d29940
 // 组件：libstdc++.so.6.0.28

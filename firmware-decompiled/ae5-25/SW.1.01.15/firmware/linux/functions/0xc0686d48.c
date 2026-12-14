@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、pskb_expand_head 的调用。
+// 功能：XFRM隧道模式输入：校验外层头并剥离，必要时pskb_expand_head/memmove恢复内层IP头。
 // 名称：xfrm4_mode_tunnel_input
 // 地址：0xc0686d48
 // 组件：Linux

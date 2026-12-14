@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_bulk_transfer_sglist_part_0 的调用。
+// 功能：对 scsi_cmnd 执行批量数据传输：使用其 scatterlist 与总长度发起 SG 传输，并计算 residual。
 // 名称：usb_stor_bulk_srb
 // 地址：0xc05ccf08
 // 组件：Linux

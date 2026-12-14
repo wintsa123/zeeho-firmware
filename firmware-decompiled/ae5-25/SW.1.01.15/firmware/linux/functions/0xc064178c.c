@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、nla_strlcpy 的调用。
+// 功能：创建单个 tcf 动作实例：从属性参数解析 TCA_KIND 名称（或使用传入的 kind 字符串），用 tc_lookup_action_n 查找动作 ops，调用 ops->init 回调（+0x34）创建动作并输出指针；找不到模块时解锁 RTNL 请求 act_%s 模块后重试，非独占创建成功后 module_put。
 // 名称：tcf_action_init_1
 // 地址：0xc064178c
 // 组件：Linux

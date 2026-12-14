@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、DNSTypeName 的调用。
+// 功能：实现 PenalizeDNSServer：处理相关业务逻辑；调用 LogMsgWithLevel、mDNS_busy、mDNS_reentrancy、DNSTypeName、s，使用字符串 "PenalizeDNSServer: Lock not held! mDNS_busy (…"，并访问全局量 LAB_00149c7a，根据条件分支处理。
 // 名称：PenalizeDNSServer
 // 地址：0x149b94
 // 组件：libECSDK.so

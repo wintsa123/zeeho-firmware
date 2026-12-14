@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtoint、strchr 的调用。
+// 功能：解析 reboot= 启动参数：用 kstrtoint 解析首段数值与逗号后的选项，按关键字设置重启方式与相关全局标志。
 // 名称：reboot_setup
 // 地址：0xc07e2fb0
 // 组件：Linux

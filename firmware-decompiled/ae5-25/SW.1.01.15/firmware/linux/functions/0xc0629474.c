@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_open、rtmsg_ifinfo 的调用。
+// 功能：打开网络设备的对外入口：若已经 UP 直接成功返回，否则调用 __dev_open，成功后发送 rtnetlink 通知并触发 NETDEV_UP 通知链。
 // 名称：dev_open
 // 地址：0xc0629474
 // 组件：Linux

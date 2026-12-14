@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、fusion_skirmish_dismiss 的调用。
+// 功能：实现 PreWriteBuffer：设置、写入或发送数据；调用 DirectFB::ISurface_Real::PreWriteBuffer、fusion_skirmish_prevail、fusion_skirmish_dismiss、dfb_surface_buffer_find_allocation、dfb_surface_allocation_update，使用字符串 "Core/SurfBuffer: Buffer allocation failed! "，并访问全局量 LAB_00041bee，…
 // 名称：PreWriteBuffer
 // 地址：0x41b84
 // 组件：libdirectfb-1.6.so.0.3.0

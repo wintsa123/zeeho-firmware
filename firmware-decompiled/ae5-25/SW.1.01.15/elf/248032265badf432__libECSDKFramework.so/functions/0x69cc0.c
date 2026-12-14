@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：ECVariant::Content<ECQRInfo>::clone 克隆函数，深拷贝二维码信息对象。
 // 名称：clone
 // 地址：0x69cc0
 // 组件：libECSDKFramework.so

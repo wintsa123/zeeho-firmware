@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pageblock_pfn_to_page、isolate_migratepages_block 的调用。
+// 功能：按 PFN 范围隔离可迁移页：从 start 到 end 的 pageblock 循环调用 isolate_migratepages_block。
 // 名称：isolate_migratepages_range
 // 地址：0xc0477ab8
 // 组件：Linux

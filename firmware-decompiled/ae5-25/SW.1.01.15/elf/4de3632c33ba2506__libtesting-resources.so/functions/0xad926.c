@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：将 TestSuite 开始事件转发给所有已注册监听器。
 // 名称：OnTestSuiteStart
 // 地址：0xad926
 // 组件：libtesting-resources.so

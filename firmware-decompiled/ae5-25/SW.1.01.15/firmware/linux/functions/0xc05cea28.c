@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的分配路径（usb_otg_descriptor_alloc），调用 __kmalloc。
+// 功能：为设备分配 OTG 描述符空间：无 OTG 能力分配 3 字节，有 OTG 能力且大小 >=0x200 分配 5 字节，否则 3 字节。
 // 名称：usb_otg_descriptor_alloc
 // 地址：0xc05cea28
 // 组件：Linux

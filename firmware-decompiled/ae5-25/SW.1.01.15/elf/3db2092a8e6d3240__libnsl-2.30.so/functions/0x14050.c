@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、xdr_free 的调用。
+// 功能：实现 yp_first：处理相关业务逻辑；调用 FUN_00013ba4、malloc、memcpy、free、xdr_free，操作全局量 DAT_0001a480、LAB_00014126，根据条件分支处理，读写参数对象字段。
 // 名称：yp_first
 // 地址：0x14050
 // 组件：libnsl-2.30.so

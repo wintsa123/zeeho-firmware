@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmget、audioPrint 的调用。
+// 功能：实现 shrShare：处理相关业务逻辑；调用 shmget、audioPrint、shmat，使用字符串 "<3>[%s %s %s %d] ERR:"，根据条件分支处理，返回处理结果。
 // 名称：shrShare
 // 地址：0x2f108
 // 组件：libasclient.so.2.14.4

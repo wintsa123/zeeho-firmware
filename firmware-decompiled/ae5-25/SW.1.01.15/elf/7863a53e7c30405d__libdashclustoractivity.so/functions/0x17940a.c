@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：BitStream_new：malloc 8 字节创建空 BitStream 结构并把 length 与 data 指针清零。
 // 名称：BitStream_new
 // 地址：0x17940a
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 loopCount 的调用。
+// 功能：实现 totalDuration：处理相关业务逻辑；调用 QAbstractAnimation::totalDuration、loopCount，根据条件分支处理，返回处理结果。
 // 名称：totalDuration
 // 地址：0x414d4460
 // 组件：libQt5Core.so.5.3.2

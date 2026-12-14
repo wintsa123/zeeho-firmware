@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memcmp、FUN_000337a0、FUN_00060844，使用字符串 "DPP: New scanned QR Code has matching public …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000611ec
 // 地址：0x611ec
 // 组件：hostapd

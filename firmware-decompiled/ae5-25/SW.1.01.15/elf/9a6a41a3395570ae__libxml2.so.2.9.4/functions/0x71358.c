@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlRaiseError、valuePop 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __xmlRaiseError、FUN_00067b88、FUN_000672d0、FUN_00071228、valuePop，使用字符串 "xpath.c"，并访问全局量 DAT_000f72a8，根据条件分支处理。
 // 名称：FUN_00071358
 // 地址：0x71358
 // 组件：libxml2.so.2.9.4

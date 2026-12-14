@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IVolumeManager::getInterfaceDescriptor 的调用。
+// 功能：实现 shutdown：清理、释放相关资源或注销对象；调用 volume::BpVolumeManager::shutdown、android::Parcel::Parcel、IVolumeManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readExceptionCode，返回处理结果。
 // 名称：shutdown
 // 地址：0x1c71c
 // 组件：libvolume_common.so.2.4.1

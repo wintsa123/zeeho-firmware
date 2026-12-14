@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：随机数生成：校验随机数设备节点类型与访问状态；先检查 param_1 是否为空；主要调用 FUN_0057a6cc；返回计算结果或状态码。
 // 名称：FUN_004fa0fc
 // 地址：0x4fa0fc
 // 组件：libaws-cpp-sdk-core.so

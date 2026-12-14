@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_to_user 的调用。
+// 功能：向用户 fiemap 数组写入一个 extent 描述：填充 fe_logical/physical/length/flags 等字段，检查用户数组是否已满（fm_extent_count），计数递增，满时返回 1 通知调用者停止。
 // 名称：fiemap_fill_next_extent
 // 地址：0xc049d61c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、DataMemoryBarrier 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 coprocessor_movefromRt、FUN_0008c73c、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 LAB_0009e426、LAB_0009e44c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0009e398
 // 地址：0x9e398
 // 组件：busybox

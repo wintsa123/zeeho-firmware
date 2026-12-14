@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_debug_print_msg 的调用。
+// 功能：实现 mbedtls_ssl_check_pending：检查条件或比较数据并返回判断结果；调用 mbedtls_debug_print_msg，使用字符串 "ssl_check_pending: record held back for proce…"，并访问全局量 LAB_0002731e，根据条件分支处理。
 // 名称：mbedtls_ssl_check_pending
 // 地址：0x27302
 // 组件：libaiot.so

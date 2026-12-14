@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lzorle1x_1_compress 的调用。
+// 功能：LZO-RLE 压缩：用上下文 +0x40 的工作区调用 lzorle1x_1_compress 压缩数据，成功回写输出长度并返回 0，失败返回 -EINVAL。
 // 名称：lzorle_compress
 // 地址：0xc0510c70
 // 组件：Linux

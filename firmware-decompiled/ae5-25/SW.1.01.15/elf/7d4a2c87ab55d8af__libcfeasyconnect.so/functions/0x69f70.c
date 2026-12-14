@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 app_keyEnLong10s 中可见停止定时器。
+// 功能：BaseWidget::app_keyEnLong10s：Enter 键长按 10 秒处理——打印带时间戳的调试日志（含 "keylong10s: 12"），停止定时器并调用 MCUCOMModule::mcucom_set_trip1_clean 清除小里程 1。
 // 名称：app_keyEnLong10s
 // 地址：0x69f70
 // 组件：libcfeasyconnect.so

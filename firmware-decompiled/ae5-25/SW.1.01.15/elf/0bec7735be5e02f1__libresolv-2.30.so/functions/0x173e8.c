@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__ctype_b_loc 的调用。
+// 功能：实现 ns_parse_ttl：解析输入并执行相应处理流程；调用 coprocessor_movefromRt、__ctype_b_loc、__ctype_toupper_loc，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：ns_parse_ttl
 // 地址：0x173e8
 // 组件：libresolv-2.30.so

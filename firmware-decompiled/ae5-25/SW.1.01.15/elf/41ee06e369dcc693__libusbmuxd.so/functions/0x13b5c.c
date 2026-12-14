@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 accept 的调用。
+// 功能：实现 socket_accept：处理相关业务逻辑；调用 accept。
 // 名称：socket_accept
 // 地址：0x13b5c
 // 组件：libusbmuxd.so

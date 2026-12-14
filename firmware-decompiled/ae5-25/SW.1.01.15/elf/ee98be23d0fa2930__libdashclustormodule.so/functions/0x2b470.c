@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::api_btphone_getVersion、QString::fromUtf8 的调用。
+// 功能：读取蓝牙设备版本字符串，转成 QString 返回并记录日志。
 // 名称：dashclustorModule_getBtDeviceVersion
 // 地址：0x2b470
 // 组件：libdashclustormodule.so

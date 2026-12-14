@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp4_portaddr_hash、udp_lib_rehash 的调用。
+// 功能：IPv4 UDP 重哈希包装：用远端地址与端口计算 udp4_portaddr_hash，再调用 udp_lib_rehash 更新套接字的地址哈希归属。
 // 名称：udp_v4_rehash
 // 地址：0xc0672e60
 // 组件：Linux

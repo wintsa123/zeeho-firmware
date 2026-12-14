@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 realloc、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000204c8、free、FUN_000200aa、realloc、__isoc99_sscanf，使用字符串 "Clear sched scan plans"，并访问全局量 DAT_000f0ce6，根据条件分支处理。
 // 名称：FUN_000d7d24
 // 地址：0xd7d24
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAction::isVisible、QAction::isSeparator 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418ec80c、FUN_418ec7fc、QAction::isVisible、QAction::isSeparator，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_418e802c
 // 地址：0x418e802c
 // 组件：libQt5Widgets.so.5.3.2

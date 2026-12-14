@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、memcmp 的调用。
+// 功能：删除 proxy neighbour 条目：在哈希链中查找匹配项，摘链后递减表计数并释放该 pneigh 结构，若仍被引用则延后处理。
 // 名称：pneigh_delete
 // 地址：0xc0632480
 // 组件：Linux

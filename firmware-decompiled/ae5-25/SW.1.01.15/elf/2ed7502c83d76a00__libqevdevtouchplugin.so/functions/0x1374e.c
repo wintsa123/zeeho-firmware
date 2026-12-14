@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、QTransform::type 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat、QTransform::type、QTransform::map、FUN_000141d0、FUN_00014350，操作全局量 LAB_00013856，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001374e
 // 地址：0x1374e
 // 组件：libqevdevtouchplugin.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_ENUMERATED_to_BN、BN_bn2dec 的调用。
+// 功能：实现 i2s_ASN1_ENUMERATED：处理相关业务逻辑；调用 ASN1_ENUMERATED_to_BN、BN_bn2dec、ERR_put_error、BN_free，使用字符串 "v3_utl.c"，根据条件分支处理，返回处理结果。
 // 名称：i2s_ASN1_ENUMERATED
 // 地址：0x1e9f90
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：Defaults::SetInRegionClientConfiguration 为客户端应用 in-region 模式默认配置：写入固定配置值 0x44c，并使用 "standard" 重试策略。
 // 名称：SetInRegionClientConfiguration
 // 地址：0x3831a0
 // 组件：libaws-cpp-sdk-core.so

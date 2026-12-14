@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a_1<AlibabaCloud::OSS::LifeCycleTransition*,AlibabaCloud::OSS::LifeCycleTransition*,st…：处理相关业务逻辑；调用 std::allocator<AlibabaCloud::OSS::LifeCycleTransition> >、std::allocator<AlibabaCloud::OSS::LifeCycleTransition>>、__addressof<AlibabaCloud::OSS:…
 // 名称：__relocate_a_1<AlibabaCloud::OSS::LifeCycleTransition*,AlibabaCloud::OSS::LifeCycleTransition*,std::allocator<AlibabaCloud::OSS::LifeCycleTransition>>
 // 地址：0x1ecbb6
 // 组件：libalibabacloud-oss-cpp-sdk.so

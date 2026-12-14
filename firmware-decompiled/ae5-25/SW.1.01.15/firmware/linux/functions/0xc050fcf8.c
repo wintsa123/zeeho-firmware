@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crc_t10dif_generic 的调用。
+// 功能：T10 DIF CRC finup：以上下文 +0x40 处的 16 位值为初值调用 crc_t10dif_generic 计算输入数据的校验和并写入输出。
 // 名称：chksum_finup
 // 地址：0xc050fcf8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、task_set_jobctl_pending 的调用。
+// 功能：处理组停止信号：为当前线程组设置 group_stop 请求并标记线程、参与组停止计数，通知父进程后调度等待信号恢复。
 // 名称：do_signal_stop
 // 地址：0xc0425e64
 // 组件：Linux

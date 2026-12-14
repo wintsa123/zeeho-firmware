@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::clear、QDataStream::status 的调用。
+// 功能：实现 deserialize：解析输入并执行相应处理流程；调用 QMetaObjectBuilder::deserialize、QByteArray::clear、FUN_415155e0、FUN_415a7e12、FUN_415a7e28，操作全局量 LAB_415a7974、LAB_415a7b6e，根据条件分支处理，包含循环遍历。
 // 名称：deserialize
 // 地址：0x415a78b8
 // 组件：libQt5Core.so.5.3.2

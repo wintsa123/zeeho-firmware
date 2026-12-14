@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_has_listeners、__alloc_skb 的调用。
+// 功能：发送 connector netlink 消息：可指定单播端口或广播组，按 msg->id 查回调组并封装 skb。
 // 名称：cn_netlink_send_mult
 // 地址：0xc058213c
 // 组件：Linux

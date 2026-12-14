@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScMapToDmKeyType、tbdaddr_copy_to_bd_addr 的调用。
+// 功能：实现 CsrBtScDmSmLinkKeyIndIdleS：处理相关业务逻辑；调用 CsrBtScMapToDmKeyType、tbdaddr_copy_to_bd_addr、memset、ap_is_log_enable、get_log_level，使用字符串 "GocBtScDmSmLinkKeyIndIdleS"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtScDmSmLinkKeyIndIdleS
 // 地址：0x1857e4
 // 组件：libGbtsTask.so

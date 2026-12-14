@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete__、StringTypeHandlerBase::Delete 的调用。
+// 功能：实现 Free：清理、释放相关资源或注销对象；调用 google::protobuf::internal::ExtensionSet::Extension::Free、operator_delete、operator_delete__、StringTypeHandlerBase::Delete，操作全局量 LAB_00054384、LAB_00057e6c，按多分支选择处理路径，包含循环遍历。
 // 名称：Free
 // 地址：0x57d98
 // 组件：libprotobuf.so.8.0.0

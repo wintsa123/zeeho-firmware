@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 genl_unregister_family：清理、释放相关资源或注销对象；读写参数对象字段，返回处理结果。
 // 名称：genl_unregister_family
 // 地址：0x12adc
 // 组件：libnl-genl-3.so.200.26.0

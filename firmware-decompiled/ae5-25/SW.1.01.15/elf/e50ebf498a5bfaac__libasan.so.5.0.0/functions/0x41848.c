@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000e6f10、FUN_000d0e14。
+// 功能：实现 swapcontext：处理相关业务逻辑；调用 FUN_000e6f10、FUN_000d0e14、FUN_000416dc，使用字符串 "WARNING: ASan doesn\'t fully support makecont…"，并访问全局量 DAT_0015af08，根据条件分支处理。
 // 名称：swapcontext
 // 地址：0x41848
 // 组件：libasan.so.5.0.0

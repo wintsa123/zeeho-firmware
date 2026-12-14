@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_internal_strlen、sprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __asan_internal_strlen、sprintf、__asan_internal_strncmp、FUN_0002e944、FUN_0002ebc4，使用字符串 "{default arg#"，并访问全局量 LAB_0002ef5e，按多分支选择处理路径。
 // 名称：FUN_0002ed58
 // 地址：0x2ed58
 // 组件：libubsan.so.1.0.0

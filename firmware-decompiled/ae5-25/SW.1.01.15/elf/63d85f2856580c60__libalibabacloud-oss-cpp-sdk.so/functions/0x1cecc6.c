@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存、在给定长度内比较字符串的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_001cf0bc、memcpy、strncmp、FUN_001cec3a，操作全局量 DAT_00271f54、DAT_00271f58，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001cecc6
 // 地址：0x1cecc6
 // 组件：libalibabacloud-oss-cpp-sdk.so

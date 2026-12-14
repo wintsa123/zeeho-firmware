@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414d5462、FUN_414e5194。
+// 功能：实现 nulTerminated：处理相关业务逻辑；调用 QByteArray::nulTerminated、FUN_414d5462、FUN_414e5194、FUN_414d7bbc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：nulTerminated
 // 地址：0x414e373e
 // 组件：libQt5Core.so.5.3.2

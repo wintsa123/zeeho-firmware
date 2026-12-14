@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Http::HttpResponse::HasClientError、Aws::Utils::Logging::GetLogSystem 的调用。
+// 功能：把失败的 HTTP 响应转换为 AWSError<CoreErrors>：存在客户端错误或状态码 -1 时报错误码 99，否则用已安装 marshaller 解析响应体
 // 名称：FUN_0032d96c
 // 地址：0x32d96c
 // 组件：libaws-cpp-sdk-core.so

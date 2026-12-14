@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcasecmp 的调用。
+// 功能：把 s2n 错误码转换为英文错误描述字符串
 // 名称：s2n_strerror
 // 地址：0x47ee5c
 // 组件：libaws-cpp-sdk-core.so

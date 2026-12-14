@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、__local_bh_enable_ip 的调用。
+// 功能：实现 __cfg80211_sched_scan_results：解析输入并执行相应处理流程；调用 rtnl_lock、FUN_00015e7c、__local_bh_enable_ip、nl80211_send_sched_scan_results、rtnl_unlock，根据条件分支处理，读写参数对象字段。
 // 名称：__cfg80211_sched_scan_results
 // 地址：0x16e9c
 // 组件：cfg80211.ko

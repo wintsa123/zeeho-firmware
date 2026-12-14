@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、tick_oneshot_mode_active 的调用。
+// 功能：sysfs 展示可用时钟源：遍历 clocksource 列表，输出名称、rating、当前标记和 one-shot 能力，受 mutex 与序列状态保护。
 // 名称：sysfs_show_available_clocksources
 // 地址：0xc044bf18
 // 组件：Linux

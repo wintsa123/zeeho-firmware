@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParseStartTag、namePush 的调用。
+// 功能：实现 xmlParseElement：解析输入并执行相应处理流程；调用 FUN_00036aa4、FUN_00035904、FUN_00036a30、FUN_000402dc、xmlParseStartTag，使用字符串 "Excessive depth in document: %d use XML_PARSE…"，并访问全局量 LAB_00043b40，根据条件分支处理。
 // 名称：xmlParseElement
 // 地址：0x43ae0
 // 组件：libxml2.so.2.9.4

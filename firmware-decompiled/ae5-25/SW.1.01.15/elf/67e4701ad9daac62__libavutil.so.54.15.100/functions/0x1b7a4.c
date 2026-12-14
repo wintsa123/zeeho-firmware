@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用内存屏障的操作。
+// 功能：实现 av_buffer_is_writable：检查条件或比较数据并返回判断结果；调用 DataMemoryBarrier，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：av_buffer_is_writable
 // 地址：0x1b7a4
 // 组件：libavutil.so.54.15.100

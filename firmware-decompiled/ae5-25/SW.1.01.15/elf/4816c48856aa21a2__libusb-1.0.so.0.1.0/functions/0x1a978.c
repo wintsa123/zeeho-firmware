@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_unref_device 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 pthread_mutex_lock、FUN_00012d88、FUN_00012fd8、libusb_unref_device、FUN_00013230，使用字符串 "linux_device_disconnected"，并访问全局量 DAT_00030224，根据条件分支处理。
 // 名称：FUN_0001a978
 // 地址：0x1a978
 // 组件：libusb-1.0.so.0.1.0

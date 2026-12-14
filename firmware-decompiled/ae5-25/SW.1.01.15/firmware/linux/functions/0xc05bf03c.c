@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：在 bottom-half 中处理 urb 完成队列：取出待归还 urb 并调用 __usb_hcd_giveback_urb。
 // 名称：usb_giveback_urb_bh
 // 地址：0xc05bf03c
 // 组件：Linux

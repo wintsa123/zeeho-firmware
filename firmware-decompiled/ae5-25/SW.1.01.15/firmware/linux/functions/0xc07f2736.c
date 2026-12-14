@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、register_pernet_subsys 的调用。
+// 功能：初始化 IPv6 FIB 核心：创建 fib6_nodes slab 缓存、注册 pernet 子系统和路由 rtnetlink 消息处理器，失败时清理。
 // 名称：fib6_init
 // 地址：0xc07f2736
 // 组件：Linux

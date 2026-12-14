@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、up_read 的调用。
+// 功能：generic netlink 组播解绑通知：读锁下遍历各家族的 mcast_groups，找到包含该 group 的家族并调用其 mcast_unbind 回调，传入 socket 与相对组号。
 // 名称：genl_unbind
 // 地址：0xc0648b80
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的释放路径（blk_free_devt），调用 blk_free_devt_part_0。
+// 功能：释放块设备 dev_t 的对外封装，转调 blk_free_devt_part_0。
 // 名称：blk_free_devt
 // 地址：0xc0525210
 // 组件：Linux

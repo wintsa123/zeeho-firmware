@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_to_user、CARRY4 的调用。
+// 功能：向用户空间控制消息缓冲区追加一个 cmsg：检查 msg_controllen 剩余空间，用 arm_copy_to_user 写入 cmsghdr 与数据并推进 msg_control；空间不足时按最小长度截断并置 MSG_CTRUNC。
 // 名称：put_cmsg
 // 地址：0xc06213ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按协议累加 inuse 计数：根据 sk_prot->inuse_idx 在全局表中加上增量。
 // 名称：sock_prot_inuse_add
 // 地址：0xc0617f74
 // 组件：Linux

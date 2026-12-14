@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DSO_load、ERR_get_next_error_library 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 DSO_load、ERR_get_next_error_library、ERR_put_error、DSO_bind_func、RSA_get_ex_new_index，使用字符串 "CSUNSAPI"，并访问全局量 DAT_0001b3d0，根据条件分支处理。
 // 名称：FUN_00011870
 // 地址：0x11870
 // 组件：lib4758cca.so

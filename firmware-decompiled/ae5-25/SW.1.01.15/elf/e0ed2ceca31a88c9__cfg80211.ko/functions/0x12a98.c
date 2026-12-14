@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ieee80211_hdrlen 的调用。
+// 功能：实现 ieee80211_get_hdrlen_from_skb：查询、读取或获取所需数据；调用 ieee80211_hdrlen，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ieee80211_get_hdrlen_from_skb
 // 地址：0x12a98
 // 组件：cfg80211.ko

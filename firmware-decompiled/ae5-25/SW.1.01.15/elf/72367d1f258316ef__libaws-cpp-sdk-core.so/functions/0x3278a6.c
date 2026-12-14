@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、load 的调用。
+// 功能：加锁等待资源池出现可用资源，若已关闭返回失败，否则移出并返回一个资源
 // 名称：TryAcquire
 // 地址：0x3278a6
 // 组件：libaws-cpp-sdk-core.so

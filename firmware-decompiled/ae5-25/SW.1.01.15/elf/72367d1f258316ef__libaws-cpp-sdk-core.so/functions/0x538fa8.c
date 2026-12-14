@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：写 TLS 密钥日志 CLIENT_RANDOM 行：格式化客户端随机数与主密钥并输出到 keylog 缓冲/回调；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00538fa8
 // 地址：0x538fa8
 // 组件：libaws-cpp-sdk-core.so

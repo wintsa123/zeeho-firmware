@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_policy_flush、unicast_flush_resp 的调用。
+// 功能：处理 SADB_X_SPDFLUSH：调用 xfrm_policy_flush 清空策略表并向请求者发 unicast_flush_resp 单播响应；两者成功后构造 km_policy_notify 广播策略删除事件，若 flush 仅返回-ENOENT(-3)则按成功处理返回。
 // 名称：pfkey_spdflush
 // 地址：0xc06c7160
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdSearchValidateImmResult、CsrBtSdSearchValidateNormalResult 的调用。
+// 功能：实现 CsrBtSdSearchValidateResult：检查条件或比较数据并返回判断结果；调用 CsrBtSdSearchValidateImmResult、CsrBtSdSearchValidateNormalResult、CsrBtSdSearchInquiryStop、CsrBtCmDmHciQosSetupReq_struct、CsrBtCmPutMessageDownstream，使用字符串 "BtSdUtilReadRemoteNameStart"，并访问全局量 DAT_002fd634，根…
 // 名称：CsrBtSdSearchValidateResult
 // 地址：0x191da0
 // 组件：libGbtsTask.so

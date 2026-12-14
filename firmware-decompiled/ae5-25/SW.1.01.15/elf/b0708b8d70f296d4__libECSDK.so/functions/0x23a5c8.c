@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear 的调用。
+// 功能：实现 exceptions：处理相关业务逻辑；调用 std::wios::exceptions、clear，读写参数对象字段，返回处理结果。
 // 名称：exceptions
 // 地址：0x23a5c8
 // 组件：libECSDK.so

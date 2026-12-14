@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、realloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 DataMemoryBarrier、malloc、FUN_41013380、realloc、FUN_410131d0，使用字符串 "result.to_free != NULL"，并访问全局量 LAB_4100ce8c，根据条件分支处理。
 // 名称：FUN_4100ce58
 // 地址：0x4100ce58
 // 组件：ld-2.30.so

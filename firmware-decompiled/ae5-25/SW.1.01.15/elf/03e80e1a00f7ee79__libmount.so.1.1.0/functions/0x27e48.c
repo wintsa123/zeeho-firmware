@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_reset_context、mnt_unref_table 的调用。
+// 功能：实现 mnt_free_context：清理、释放相关资源或注销对象；调用 mnt_reset_context、free、mnt_unref_table、mnt_unref_cache、mnt_unref_fs，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_free_context
 // 地址：0x27e48
 // 组件：libmount.so.1.1.0

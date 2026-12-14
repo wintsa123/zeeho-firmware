@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的释放路径（blk_mq_release），调用 free_percpu。
+// 功能：释放 mq 队列内部的动态分配：释放 ctx_map、硬件队列上下文数组与各 hctx，以及每个软件 ctx 的分配和 percpu 数据。
 // 名称：blk_mq_release
 // 地址：0xc0522718
 // 组件：Linux

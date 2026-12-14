@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：内存字符设备 devnode 回调：从 miscdevice 取 nodename 或 name 设置 devnode 名称。
 // 名称：mem_devnode
 // 地址：0xc0567f64
 // 组件：Linux

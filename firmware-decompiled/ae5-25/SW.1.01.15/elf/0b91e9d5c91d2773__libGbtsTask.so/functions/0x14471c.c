@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、spp_fifo_state_lock 的调用。
+// 功能：实现 spp_send_data：设置、写入或发送数据；调用 ap_is_log_enable、get_log_level、__android_log_print、spp_fifo_state_lock、get_spp_fifo_size，使用字符串 "%s %d error not connected"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：spp_send_data
 // 地址：0x14471c
 // 组件：libGbtsTask.so

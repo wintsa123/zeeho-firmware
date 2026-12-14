@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btPhonebookClean、QMessageLogger::debug 的调用。
+// 功能：加载电话簿数据：先清空电话簿，把非 1/2 的来源归一为 0，再调用底层 BTPhonebookIMPL_loadPhonebookData。
 // 名称：btPhonebookLoadPhoneBookData
 // 地址：0x2b88a
 // 组件：libbluetoothmodule.so

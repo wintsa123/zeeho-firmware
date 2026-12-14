@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCml2caRegisterReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtScAcceptBondReqHandler：处理相关业务逻辑；调用 CsrBtCml2caRegisterReq_struct、CsrBtCmPutMessageDownstream、CsrBtCml2caConnectAcceptReq_struct、CsrSchedTimerCancel、CsrSchedTimerSet，操作全局量 LAB_00189534、LAB_001894fc，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScAcceptBondReqHandler
 // 地址：0x1894c8
 // 组件：libGbtsTask.so

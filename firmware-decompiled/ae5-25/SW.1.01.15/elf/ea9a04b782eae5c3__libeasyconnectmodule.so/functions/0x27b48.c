@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_alloc、memmove 的调用。
+// 功能：把 [param_1,param_2) 的 ECIconInfo 元素深拷贝到未初始化内存 param_3：复制前两字段，并为每个元素的字节向量（+8/+0xc/+0x10）重新 operator_new 分配并 memmove 内容；分配异常时回滚析构已构造元素。
 // 名称：__uninit_copy<__gnu_cxx::__normal_iterator<ECSDKFrameWork::ECIconInfo_const*,std::vector<ECSDKFrameWork::ECIconInfo,std::allocator<ECSDKFrameWork::ECIconInfo>>>,ECSDKFrameWork::ECIconInfo*>
 // 地址：0x27b48
 // 组件：libeasyconnectmodule.so

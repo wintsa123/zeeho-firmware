@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CRYPTO_malloc 的调用。
+// 功能：实现 CRYPTO_strdup：处理相关业务逻辑；调用 strlen、CRYPTO_malloc、strcpy，根据条件分支处理，返回处理结果。
 // 名称：CRYPTO_strdup
 // 地址：0x1be630
 // 组件：libECSDK.so

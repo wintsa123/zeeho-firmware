@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：把 10 个元素的 char const* 静态数组按区间构造为 vector<string> 并返回。
 // 名称：ArrayAsVector<10u>
 // 地址：0xc1e40
 // 组件：libtesting-resources.so

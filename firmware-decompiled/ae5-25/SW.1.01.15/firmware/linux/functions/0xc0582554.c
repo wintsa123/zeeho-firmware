@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 component master：从全局链表摘除并清空各组件的 master 反向指针、释放匹配项。
 // 名称：free_master
 // 地址：0xc0582554
 // 组件：Linux

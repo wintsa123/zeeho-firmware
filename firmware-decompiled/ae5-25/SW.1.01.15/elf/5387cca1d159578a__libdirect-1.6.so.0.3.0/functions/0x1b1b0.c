@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 socket、__errno_location、errno2result、fcntl、bind，使用字符串 "Direct/Stream: Could not join multicast group…"，并访问全局量 LAB_0001b214，根据条件分支处理。
 // 名称：FUN_0001b1b0
 // 地址：0x1b1b0
 // 组件：libdirect-1.6.so.0.3.0

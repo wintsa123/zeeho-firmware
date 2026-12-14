@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：进入下级文件夹的接口占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BTAudioMgr_SendCmd_doFolderDown
 // 地址：0x379b4
 // 组件：libbt-ipc.so

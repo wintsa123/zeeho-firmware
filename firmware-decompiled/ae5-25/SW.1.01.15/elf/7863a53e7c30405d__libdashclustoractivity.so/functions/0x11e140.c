@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 transFormMusicTime、QtPrivate::RefCount::ref 的调用。
+// 功能：MusicThread::playingMusicTimeUpdate：把当前时间与总时长两个毫秒值除以 1000 转秒后经 transFormMusicTime 格式化为时间串，以 "/" 拼接为“当前时间/总时长”返回。
 // 名称：playingMusicTimeUpdate
 // 地址：0x11e140
 // 组件：libdashclustoractivity.so

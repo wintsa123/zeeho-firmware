@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：anon_vma 区间树旋转后的 augment 回调：旋转后更新新旧节点的 rb_subtree_last，使 anon_vma 树保持最大区间上界。
 // 名称：__anon_vma_interval_tree_augment_rotate
 // 地址：0xc0478664
 // 组件：Linux

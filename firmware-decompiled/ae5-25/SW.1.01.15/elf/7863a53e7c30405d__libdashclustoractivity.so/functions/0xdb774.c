@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内存区间复制辅助：当目标与源不同且长度 param_2-param_1 大于 0 时调用 memcpy(param_1, param_3, 长度) 复制数据。
 // 名称：FUN_000db774
 // 地址：0xdb774
 // 组件：libdashclustoractivity.so

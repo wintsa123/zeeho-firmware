@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用内存屏障的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000dc3e8、FUN_000e2a6c、FUN_000e44b8、FUN_000ed6e4、IsPowerOfTwo，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_00132240，根据条件分支处理。
 // 名称：FUN_0002f384
 // 地址：0x2f384
 // 组件：libasan.so.5.0.0

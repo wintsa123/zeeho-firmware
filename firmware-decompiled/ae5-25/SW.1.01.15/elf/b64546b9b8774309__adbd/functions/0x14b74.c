@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socketpair、fcntl 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 socketpair、FUN_000145a4、fcntl、FUN_00014898、FUN_000149dc，使用字符串 "fdevent_subproc_setup"，并访问全局量 DAT_000e2294，根据条件分支处理。
 // 名称：FUN_00014b74
 // 地址：0x14b74
 // 组件：adbd

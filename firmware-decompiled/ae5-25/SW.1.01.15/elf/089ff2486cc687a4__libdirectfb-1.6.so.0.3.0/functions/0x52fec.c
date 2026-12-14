@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_at、fusion_shcalloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb_layer_at、fusion_shcalloc、direct_messages_warn、fusion_vector_add、FUN_00052f10，使用字符串 "realize_region"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00052fec
 // 地址：0x52fec
 // 组件：libdirectfb-1.6.so.0.3.0

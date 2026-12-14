@@ -9,7 +9,7 @@
     "external": 154,
     "entries": 574,
     "functions": 420,
-    "unconfirmed": 115,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1588,9 +1588,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ccd8.c",
-      "sha256": "5e8256610dfde90d28c30e6a2dea74e78f9afcf5824a5d0ef1f41ebc142016f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27761ca9a1a5a0e7b56a78472126bea7a3d5f6450d1549fd301bdeaaa7e34d4d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16、__aeabi_atexit；使用字符串 \"com.sunplus.IPlfCtrlCallback\"；并访问全局量 DAT_00038350"
     },
     {
       "address": "0x1cd18",
@@ -1598,9 +1599,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1cd18.c",
-      "sha256": "3c50433314a6604035d2bde1cd549b160dbbda1a5ad90e31ad6a0ac6c5e1cb11",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ed3d7bc3fad93acf9d8a2a57a9e66a2bcdcbe69eed01dfc45743bf171003ce0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16、__aeabi_atexit；使用字符串 \"com.sunplus.IPlatformControl\"；并访问全局量 DAT_00038350"
     },
     {
       "address": "0x1cd58",
@@ -1608,9 +1610,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1cd58.c",
-      "sha256": "96e05aae39a2395579ecb6921a1c1973f4e36a0c8c2bdf716bb92e30ba2c8e15",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f3b43512022ff3614646d4497f630909dd6cd4913998b2118bae459f375276b0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __aeabi_atexit；操作全局量 DAT_00038360、DAT_00038350"
     },
     {
       "address": "0x1cd9c",
@@ -1726,9 +1729,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlfCtrlCallback::DataCallback",
       "relative_path": "functions/0x1cf00.c",
-      "sha256": "114656255c649ff2ae769419c76a0f0035672ca69a104aa3e23376f22e265ea8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37bd02fb6e4fc77eb7410ab5327a1135072f61005a1aacce466414d1bc340af6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlfCtrlCallback::DataCallback、android::Parcel::Parcel、spplfctrl::IPlfCtrlCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1cf64",
@@ -1967,9 +1971,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::IPlfCtrlCallback::asInterface",
       "relative_path": "functions/0x1d33c.c",
-      "sha256": "2e46d106bb1aa562799f3c4f027314da8334cd283410ca48532408b48669ceb2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd9fd88d73907c2af5f1853156bdadcf2628337e36b9efd31696cf63180b28c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::IPlfCtrlCallback::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1d46c",
@@ -2118,9 +2123,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::Stop_Animation_Logo",
       "relative_path": "functions/0x1d5e2.c",
-      "sha256": "f5a0598df452ae547b5cabfe6865d9d6a2e7305adad956451c50c37f2b9d95a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7fc8c670b0881c0a66f2499c3a093519bcd7bdea218ae496cba14c5232aa964",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::Stop_Animation_Logo、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1d646",
@@ -2129,9 +2135,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::Get_Sar_Data",
       "relative_path": "functions/0x1d646.c",
-      "sha256": "3512b6da6a3022c0f1ccf3d6a47496a660ceb4a1e65dae6575f62ebc5d562d75",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1fac4425c22290b78fa8541a8aa1c79aead5db83b23c0961a346af67912026f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::Get_Sar_Data、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1d6c2",
@@ -2140,9 +2147,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::NET_TCP_Client",
       "relative_path": "functions/0x1d6c2.c",
-      "sha256": "9318ccd541dbd01399457828c0a13258e028083c0c64fa8b9105c849b6d4f27c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4202cf3cde832f565ba7394a47eedbac12e8ed07c163732feaa3e6bce77b8afe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::NET_TCP_Client、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1d726",
@@ -2151,9 +2159,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::NET_UDP_100M",
       "relative_path": "functions/0x1d726.c",
-      "sha256": "0b6422be9cc4a8df72a9738a3dbc6d10414cb1affc379db59bec18323d8c7f3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53977818e174d6ef2c8ed56d3b6e315f0605692da26423df0c32daeabafae600",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::NET_UDP_100M、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1d78a",
@@ -2162,9 +2171,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::NET_UDP_50M",
       "relative_path": "functions/0x1d78a.c",
-      "sha256": "aad928b0024e4ade455317382bb98c2abfb9e0376b153559cd276153e5fed3e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5424ebb4f0223c06d4d3c21705f322b19b5783fac13669be97c12d1673097196",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::NET_UDP_50M、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1d7ee",
@@ -2173,9 +2183,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::NET_Stop_iperf",
       "relative_path": "functions/0x1d7ee.c",
-      "sha256": "c0b3193ad269c865035696f1d30804ab45ab376d9bb2a3a07612efdd52237c65",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6730384345448a77b1a2d21d12aa22956707fccb464c1716d000e65ecb48f89a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::NET_Stop_iperf、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1d852",
@@ -2184,9 +2195,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::NET_UDP_Server",
       "relative_path": "functions/0x1d852.c",
-      "sha256": "b5705d5afc6b64ae22fb93a36c6ac8c65f27aecbe2762fbc0885ba318e1c3119",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d941ad8659bc5825f9d8bb2ee5867ac000ed9a30383456bfd562cae134894ca2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::NET_UDP_Server、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1d8b6",
@@ -2195,9 +2207,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::NET_TCP_Server",
       "relative_path": "functions/0x1d8b6.c",
-      "sha256": "017d43959b25ebf3fe8dfe8813cde5d0963d4603f85ecd53d1e2bcfee969450a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33b05f82d0c0f44ebfb1bc477b3ad39ede30d0f7e25d81e33fe82f77f5795676",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::NET_TCP_Server、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1d91a",
@@ -2206,9 +2219,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::TCON_SET_PWM_Duty",
       "relative_path": "functions/0x1d91a.c",
-      "sha256": "bef60949a02132dd3c35ca93f59f2fd8bd74f2025aaf95e85483be646f012779",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d066adb5cda225a7ea644f3942054e70d0fb856fb7a5dc65d5c682f713a3816",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::TCON_SET_PWM_Duty、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1d9a0",
@@ -2217,9 +2231,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::TCON_SET_BackLight_OnOff_Ex",
       "relative_path": "functions/0x1d9a0.c",
-      "sha256": "ad76e78dbe451eab389fad017d6daf0c9c9b65ed0f9923e586f7008ea1f39b9c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "792cb19753c511c473e4e4b52adeb61155df788d6eb98fab119030d2abcd8c35",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::TCON_SET_BackLight_OnOff_Ex、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1da0e",
@@ -2228,9 +2243,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::vendor_data_finalize",
       "relative_path": "functions/0x1da0e.c",
-      "sha256": "24cd19002d28f6ff076147da5db33bc1f3e4e445e8f0c2e6272c46b2953f6826",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44d3d426b3b914d58fbeeaf7c3afdb4fa59c5aea38e4f8e06789fb196f568857",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::vendor_data_finalize、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1da72",
@@ -2239,9 +2255,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::vendor_data_write_int",
       "relative_path": "functions/0x1da72.c",
-      "sha256": "1b88be2e7c365fb09fc1092a34c64234caa2c0e61c833d1bfb111a6bd9032b4a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a0b1471857f3f0954a926ffa29e318cef9ca601068c9d7dd0465d29b20c06f38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::vendor_data_write_int、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1daf8",
@@ -2250,9 +2267,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::vendor_data_write_bool",
       "relative_path": "functions/0x1daf8.c",
-      "sha256": "8d3b3ed70bda3a5e06af2abece44038b595699c1c38161ef5067d74946265579",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a71051c30a134f58c96cd7b29b83f9b134ef64e821f8f39d1c9fce1c0e166897",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::vendor_data_write_bool、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1db74",
@@ -2261,9 +2279,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::vendor_data_read_int",
       "relative_path": "functions/0x1db74.c",
-      "sha256": "c44e2d73942aeb6bec05efff86c8d61e6670172dda8a75e07ea122633ba95b50",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7d263baf9a79085ed326db4a56419e5425bc16739cc5ea2bb852e3089f17871c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::vendor_data_read_int、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1dbfa",
@@ -2272,9 +2291,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::vendor_data_read_bool",
       "relative_path": "functions/0x1dbfa.c",
-      "sha256": "6f33db13b9c82e95dcf1e183aeab6cff597c00673524c7b288bfc2929054c754",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1249ab7fbe27f4781c7eb5eee0db294bdbcd28b6839908cbdc9cedad5aa995d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::vendor_data_read_bool、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1dc7c",
@@ -2283,9 +2303,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_vre_disable",
       "relative_path": "functions/0x1dc7c.c",
-      "sha256": "36cebe404113e719bcd0520325f90b4045ff4e21bf161b73334ec32309ab42f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "146148db301e9b77fd133bcaf7deff84046f71401d5bd3235b1e184ce4cb9f42",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_vre_disable、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1dce0",
@@ -2294,9 +2315,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_vre_enable",
       "relative_path": "functions/0x1dce0.c",
-      "sha256": "aa677a060189acc25919410393d664cb12325a41479cf5e21c0bacf3b937c966",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "188f5dc4f3011ebf77ca98ee6327d0934d5c16d45a786b162f8ad1177fe72040",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_vre_enable、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1dd44",
@@ -2305,9 +2327,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_audio_select_source",
       "relative_path": "functions/0x1dd44.c",
-      "sha256": "f982b8cc185af4eae8f5c5734488d220c200dccc95ee189c6ae48c01c61e303d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5be9dc58f2c0b02edf194094b19aa461c3b22fdc8c3dc06d23e2ea6fdbd44bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_audio_select_source、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1ddc0",
@@ -2316,9 +2339,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_get_gpio_level",
       "relative_path": "functions/0x1ddc0.c",
-      "sha256": "ec931396dba6b9950f4d162eb4f689d24367603d72ac01fd4ddcae005feafbdf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8ee3849f27c794bc8c2b8638fe92f0e38df00b1e0278436c12f574ca44eba5b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_get_gpio_level、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1de3c",
@@ -2327,9 +2351,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_gpio_mode",
       "relative_path": "functions/0x1de3c.c",
-      "sha256": "0e1d4408e54b18fad29fff3b587273a47a6d982a1458de3969e973f94308e881",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "097a06e0e1d21b4190e2cf9928d2a173545c9d5d779ec9aa0cdb81eda3dc3f26",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_gpio_mode、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1dec2",
@@ -2338,9 +2363,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_sw_reset",
       "relative_path": "functions/0x1dec2.c",
-      "sha256": "7e485000ee1578ccca1532d7ebc44622732be0330b0dc9207c08ccd0459d184c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "149fc745cf6c94873238ffd41ae50438f176ae9247d31322ea420a4466c70d94",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_sw_reset、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1df26",
@@ -2349,9 +2375,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_check_ecos_timeout",
       "relative_path": "functions/0x1df26.c",
-      "sha256": "0976c810cb4d5239aba2097f4bb7f4dedff3cf15f3fd354b7065a8b984acc572",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47516cb9143ace74583c14881410735438d4bc7039be6e692532f7be41949537",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_check_ecos_timeout、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1df90",
@@ -2360,9 +2387,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_get_branch_string_len",
       "relative_path": "functions/0x1df90.c",
-      "sha256": "be88708d6ce3c63bf98a0da6cb20f8ffc921f532a1f6eb030862deb8be0be43a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8314af967a32389da86e43cd433a7cb003179a4dee2cea14fa4e4ebb3f3de9c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_get_branch_string_len、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1dff4",
@@ -2371,9 +2399,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_get_cust_version_string_len",
       "relative_path": "functions/0x1dff4.c",
-      "sha256": "d4053134800118624f6d8ebb10d697642c7f975437c18adc4349118f852acd6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f8c8084adc2b12dcd165c97f323bab392afc176e20aae0255279c6226d1ad02",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_get_cust_version_string_len、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1e058",
@@ -2382,9 +2411,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_get_version_string_len",
       "relative_path": "functions/0x1e058.c",
-      "sha256": "d8c703b441bf044074bd414651b66e4f2d822acbbf5c557e18b79327fc930f34",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aefb315d353eeaaf6e9f8d4d728a3d156db99120c9e95ee2bcfae15c1b894d11",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_get_version_string_len、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x1e0bc",
@@ -2393,9 +2423,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::nvm_Remove_Section",
       "relative_path": "functions/0x1e0bc.c",
-      "sha256": "ef599be19abc308d086d6c3e20d7b28f2e7a6cddc3ea7ab14b1bddc181ce34d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ed6833516648bc7873c0930b9e1fb696a076e0bf95b07c51bd5b59d245f7362b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::nvm_Remove_Section、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1e130",
@@ -2404,9 +2435,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::nvm_Init_Section_DMem",
       "relative_path": "functions/0x1e130.c",
-      "sha256": "10ce2b21ba291679459bbe65600f2ebc94628847760a4dc2fed6e75f20aa0fea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18a3d60ead8851dab66a42a1d44879ab7f0642ce258d068236a6addce6f222a8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::nvm_Init_Section_DMem、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1e1a4",
@@ -2415,9 +2447,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::nvm_Init_Section_Params",
       "relative_path": "functions/0x1e1a4.c",
-      "sha256": "72641d04d9cdf6ee4b026a5df783c08cb5383cb575fbb35b957e4272834769e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05e715151eb982ba1c54d30c30acf53d18c4d61af7463d28c90218c5127ca27d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::nvm_Init_Section_Params、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1e226",
@@ -2426,9 +2459,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::nvm_Initialize",
       "relative_path": "functions/0x1e226.c",
-      "sha256": "8cc6143540b221b7dff082bcf52d7aa7c81c241d6cb0ed21825c9900c188b55b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e4c40d8c64f99a828bcf8a7e834377e6bc0aed162df8e231fcdf51a8154c032",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::nvm_Initialize、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1e290",
@@ -2467,9 +2501,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::runtime_cfg_read_int",
       "relative_path": "functions/0x1e40a.c",
-      "sha256": "0330fc189f41e163f262361ce92a7fc86856f51e53fafadec3548da7186bf5a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e89657a34b5728ed5f629b03128d30eac2629b8e0fb3bfed18affb0076ca99ff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::runtime_cfg_read_int、android::Parcel::Parcel、strlen、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1e49a",
@@ -2478,9 +2513,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::runtime_cfg_read_bool",
       "relative_path": "functions/0x1e49a.c",
-      "sha256": "102ff0c650eb2bed531a88938f5b94d0cf43cec81dbf7a79cc01c238e9e1752f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a098ca1be2318340885acc388d77c9a2fd1ae367fe52acb85eab8a2c1c7bfb56",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::runtime_cfg_read_bool、android::Parcel::Parcel、strlen、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1e530",
@@ -2489,9 +2525,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::vendor_data_write_string",
       "relative_path": "functions/0x1e530.c",
-      "sha256": "d73754fca8158ba80bf82ae99a8a54e5386c7747c1974532f0a0090d0a0b4c76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cd1ed6c76105f6b74dd77fb0828f6b3d6476ba2767c8f41512ef27064b1d1fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::vendor_data_write_string、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1e5b8",
@@ -2500,9 +2537,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_verify_update_checksum",
       "relative_path": "functions/0x1e5b8.c",
-      "sha256": "a610d63e8fdb73d0695ad04e454570c2f60679d447d447366a711ef4d26c2f28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f4a1b50448fa7d00b29c169e52c0118a23ddc4545339c776679428a10ac63ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_verify_update_checksum、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；返回处理结果"
     },
     {
       "address": "0x1e636",
@@ -2511,9 +2549,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::nvm_Write_Section",
       "relative_path": "functions/0x1e636.c",
-      "sha256": "5d6d3dc90226861ece18f933093a07bd6a00912ea28b9edad10bf6671817f88e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6628611ebbf5cb0d54f7dfc17f2c30248cf40ad03b32ed36c32b977889ee998",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::nvm_Write_Section、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1e6d0",
@@ -2522,9 +2561,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::runtime_cfg_read_string",
       "relative_path": "functions/0x1e6d0.c",
-      "sha256": "b147ebc5973c1d0daa77067e32a212a76b2eee486797d7763e9bb29300976477",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8fd359028d6e2622e949e0eef652f406764b3eee5e304d103a2185f61d67cbb5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::runtime_cfg_read_string、android::Parcel::Parcel、strlen、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1e76c",
@@ -2533,9 +2573,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::vendor_data_read_string",
       "relative_path": "functions/0x1e76c.c",
-      "sha256": "8b182428ece57241757cc3c7c7341cfd543e59db2bdd5ba73961513de7562359",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "40eca05b98fcb3cdb26b632eb0da13e5a32b325c8cda998a735822ed2d65a1ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::vendor_data_read_string、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1e7f6",
@@ -2544,9 +2585,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_get_bt_mac",
       "relative_path": "functions/0x1e7f6.c",
-      "sha256": "f6c8f0d388f79acf4dd8573bfa7816fb25d71ec3289a9087cfbf4a825211d42e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21b9471e6496422cc5a54db8e93284b8eef8aa16019a02a2eba9611248a39677",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_get_bt_mac、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1e86c",
@@ -2555,9 +2597,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_get_unique_key",
       "relative_path": "functions/0x1e86c.c",
-      "sha256": "ea84a66ec07f169c3c49efaf1c780f5f74b79bb5c9ee47ffac5d10b152df32ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "404eae1dc8dc8fde48c751321d53318bba0b1c67166aca619df0cc1954d984e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_get_unique_key、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1e8de",
@@ -2566,9 +2609,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_get_update_sdk_version",
       "relative_path": "functions/0x1e8de.c",
-      "sha256": "f370c9b6e9e38a4cc3ca4137cb887febd7c675825adcd225445fa9c5daee2637",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6edea6b8865656af900c45077f02bf3c1ed03b80d7307adb48ea2416d0ed0b89",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_get_update_sdk_version、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；返回处理结果"
     },
     {
       "address": "0x1e968",
@@ -2577,9 +2621,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_get_update_cust_version",
       "relative_path": "functions/0x1e968.c",
-      "sha256": "0513f1459cc65f10741881f6645f6da211df3387d17f7aaaf8538a23e8da877e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b8fd60f65220f93f2e2e99bc68c8ea66860183fdd4afb69a296897ac15dc6fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_get_update_cust_version、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；返回处理结果"
     },
     {
       "address": "0x1e9f2",
@@ -2588,9 +2633,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::nvm_Get_Sect_Size",
       "relative_path": "functions/0x1e9f2.c",
-      "sha256": "0cc96c13f5832fa2db3db283b45254cbcdc54098c1fd11eb09100418e17bf58c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b89ce1b245b2de75e002b572146f63024d212a4e4e9385dd5ae6db218779863",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::nvm_Get_Sect_Size、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1ea76",
@@ -2599,9 +2645,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::nvm_Read_Section",
       "relative_path": "functions/0x1ea76.c",
-      "sha256": "698b0c9e81abcdd007cd13ad858dbcbcc6f1c33e7cc3c7174a10ff8dd8e7b1e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5230a4d010523d33e5c9cecd3c5cd48d95314fe5ed7bad6c084c4573b19a5c81",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::nvm_Read_Section、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1eb10",
@@ -2610,9 +2657,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::TCON_GET_PWM_Duty",
       "relative_path": "functions/0x1eb10.c",
-      "sha256": "c81e662b32bec996594855a023f9ef5f5d30cefa8f0ae19315f18688507dcc73",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c13d1353c55b585a270f6eb16561e6d79adbbf1b08717e019f34b3dcb5722962",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::TCON_GET_PWM_Duty、android::Parcel::Parcel、__android_log_print、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"[%s:%d] Warning!! Invalid input parameter to …\"；并访问全局量 DAT_000233d8"
     },
     {
       "address": "0x1ebc8",
@@ -2621,9 +2669,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_audio_set_mic",
       "relative_path": "functions/0x1ebc8.c",
-      "sha256": "bba417283d81d58c52742c2a81c3225375c2c86b00d75bb9e86cf0d76bc912cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37434ca99b6edcf6626761f6cf056aba33745925449fa3585713d60676fd58c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_audio_set_mic、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeFloat；返回处理结果"
     },
     {
       "address": "0x1ec44",
@@ -2632,9 +2681,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_get_sdk_branch",
       "relative_path": "functions/0x1ec44.c",
-      "sha256": "e00a88e39c23621f3a357e66b759238b06cf0bcd22a370da6d5796ddd770f476",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a34117f702f3ca79b625a2dab9f3072e8a47dd3d2c45b6354408c7583b27c1bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_get_sdk_branch、android::Parcel::Parcel、malloc、memset、spplfctrl::IPlatformControl::getInterfaceDescriptor；使用字符串 \"[%s:%d] Error occurs while getting version nu…\"；并访问全局量 LAB_0001ec60"
     },
     {
       "address": "0x1ed20",
@@ -2643,9 +2693,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_get_cust_version",
       "relative_path": "functions/0x1ed20.c",
-      "sha256": "8db635cca202bf8fd002e40c0a1aca2fc223b48bdf9bcfc3115475a2ba414e8c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87304443a95d886c58bdb9ec8c4f5cab2f2a75f42d8523ca772e10ada1e4b241",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_get_cust_version、android::Parcel::Parcel、malloc、memset、spplfctrl::IPlatformControl::getInterfaceDescriptor；使用字符串 \"[%s:%d] Error occurs while getting version nu…\"；并访问全局量 LAB_0001ed3c"
     },
     {
       "address": "0x1edfc",
@@ -2654,9 +2705,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::pfc_get_sdk_version",
       "relative_path": "functions/0x1edfc.c",
-      "sha256": "2f3033f975e6d0052cc00251e64542d091ca81b958396d99e268f3595c92abfa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae595948e0c86962541c1dc77a4e4a83e64ccd2b34b39dd6a7a773fdfcc42142",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::pfc_get_sdk_version、android::Parcel::Parcel、malloc、memset、spplfctrl::IPlatformControl::getInterfaceDescriptor；使用字符串 \"[%s:%d] Error occurs while getting version nu…\"；并访问全局量 LAB_0001ee18"
     },
     {
       "address": "0x1eed8",
@@ -2945,9 +2997,10 @@
       "mode": "Thumb",
       "qualified_name": "BpPlatformControl::establishCallback",
       "relative_path": "functions/0x1f2ea.c",
-      "sha256": "f36cd014a106635d9e0549d9e9a5fecde205c7eb3e5b4a8884e2ac542d915738",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "849c62a9f7c342dc4bdc2b1fc2d026d27bcfaa3bc43d28ab4565925be561a8e3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpPlatformControl::establishCallback、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1f380",
@@ -2956,9 +3009,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::IPlatformControl::asInterface",
       "relative_path": "functions/0x1f380.c",
-      "sha256": "94600e13db9f19b418b7fb0e2e9d8e3b5391d04eeb41c7f5d707aa0ddd0ba11a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18b9fe2fa5888c5586714584ae66f1e2f1e017a4f76077ad4a513f756239d780",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::IPlatformControl::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1f448",
@@ -3017,9 +3071,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_get_sdk_version",
       "relative_path": "functions/0x200c4.c",
-      "sha256": "343edc9ef60220bf1201597a2f2579f833bd6d0bd9574bf3bc8bb19ae099b5fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec840536921ac4cef6ea7996509c216584ec46f4d2ca60f09ad21e8bdb193270",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_get_sdk_version；使用字符串 \"22.0.1.0.0.0.1.0\"；返回处理结果"
     },
     {
       "address": "0x200d0",
@@ -3038,9 +3093,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_get_sdk_branch",
       "relative_path": "functions/0x200d4.c",
-      "sha256": "15db904067ba4c3d441fcbacf7fcd7ff41e6b8ec00e02b3454b2478a015579b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b2402e341c632fdb5aa01e7915643976c9d3252a78ca80b53681eee1cd29293",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_get_sdk_branch；使用字符串 \"8368-U_MajorRelease_3.0\"；返回处理结果"
     },
     {
       "address": "0x200e0",
@@ -3059,9 +3115,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_audio_set_mic",
       "relative_path": "functions/0x200e8.c",
-      "sha256": "73a421fc66e8dab0a1d8ca41e8899be360a7f0f0435edce309c14981bfd30e7f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83e8a17e6fa062ff91aaa2b1a2c15c06a85385c8736ef510a03fb9a9be6c2198",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_audio_set_mic、__android_log_print；使用字符串 \"PlatformControlImpl\"；返回处理结果"
     },
     {
       "address": "0x20118",
@@ -3070,9 +3127,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_audio_select_source",
       "relative_path": "functions/0x20118.c",
-      "sha256": "bbe80d27038d369f0b49f42503020f1c6860503fd0f4e62c8dcfd2b18c550593",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf21a5d727133e95fbb6bb6967f3e1269775ceb6327bea33f5dc042c8ea802e9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_audio_select_source、__android_log_print；使用字符串 \"PlatformControlImpl\"；返回处理结果"
     },
     {
       "address": "0x20148",
@@ -3081,9 +3139,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::NET_TCP_Server",
       "relative_path": "functions/0x20148.c",
-      "sha256": "2d36dbb05829f0edfbbcef89404c40307d2098dd52c53c236fd5611de45d8d69",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a7842e8682aa19ddd720fd94440e36942da40657014b234c7c156894733f7a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::NET_TCP_Server、system、__android_log_print；使用字符串 \"echo n > /sys/devices/platform/sp-udc.1/full_…\"；返回处理结果"
     },
     {
       "address": "0x20184",
@@ -3092,9 +3151,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::NET_UDP_Server",
       "relative_path": "functions/0x20184.c",
-      "sha256": "88a6dea0928ee00034930ad96fae780eca143c673b59b8194070211a256cf7a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c43f4a6897fe79a7abed205b6c5eeff69ad3cf40cf504789df782f4f4e215f54",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::NET_UDP_Server、system、__android_log_print；使用字符串 \"echo n > /sys/devices/platform/sp-udc.1/full_…\"；返回处理结果"
     },
     {
       "address": "0x201c0",
@@ -3103,9 +3163,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::NET_Stop_iperf",
       "relative_path": "functions/0x201c0.c",
-      "sha256": "19cd7f24b59a563071eb198afc33e99ffd9757bb09f686245bc75f978c2a927d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2fd499aa97f18374da27f215728a0370e946906facddb1b1b326fe84f37515f4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::NET_Stop_iperf、system、__android_log_print；使用字符串 \"echo o > /sys/devices/platform/sp-udc.1/full_…\"；返回处理结果"
     },
     {
       "address": "0x201fc",
@@ -3114,9 +3175,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::BackGroundTransparencyThread::threadLoop",
       "relative_path": "functions/0x201fc.c",
-      "sha256": "9e0531c14f0ae6afd02f4326bd3e8c795adbb6f6b988bd172ce30f407e4fdb5b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91209f75e9f9e4a7358cdb2de329aa165fd15dc8936ad5190cfa75b091c1ef98",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::BackGroundTransparencyThread::threadLoop、getpid、pthread_mutex_lock、__android_log_print、fcntl64；使用字符串 \"PlatformControlImpl\"；并访问全局量 LAB_00020232"
     },
     {
       "address": "0x204fc",
@@ -3125,9 +3187,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::BackGroundFlipThread::threadLoop",
       "relative_path": "functions/0x204fc.c",
-      "sha256": "c511bee109828e4b30b3b442a6d220bbfc356c7c3d613038e6acdf412f5c7f4d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "076e4eda4b1e80c8c75e3fac599686a6f861d0e32efe06d6a57270e53ca1bad6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::BackGroundFlipThread::threadLoop、getpid、pthread_mutex_lock、__android_log_print、fcntl64；使用字符串 \"PlatformControlImpl\"；并访问全局量 LAB_00020532"
     },
     {
       "address": "0x20800",
@@ -3156,9 +3219,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_check_ecos_timeout",
       "relative_path": "functions/0x20aec.c",
-      "sha256": "05a619a4ffb68dd19e79123d0b30dc6995470dc355363c7fc554f8950a133903",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d59a224729569f0dd0d41d6300a5f4a2661d86adb656b0c888371532f97645bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_check_ecos_timeout、IPC_FunctionCall；返回处理结果"
     },
     {
       "address": "0x20b0c",
@@ -3167,9 +3231,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_vre_enable",
       "relative_path": "functions/0x20b0c.c",
-      "sha256": "ad78ea24f7b319d459eb74d6bf154906da60b437e072616175b27b0e9e7b2fba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d04f8de9d6dbf5925643cd7e4f63da2c09a4ab45d39fa4e4ad70fda8060b001",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_vre_enable、IPC_FunctionCall、__android_log_print；使用字符串 \"PlatformControlImpl\"；根据条件分支处理"
     },
     {
       "address": "0x20b60",
@@ -3178,9 +3243,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_vre_disable",
       "relative_path": "functions/0x20b60.c",
-      "sha256": "f59d965258ce1b76eac32390095070ae0c69671933f3ee6e26cc3594d3e8b05b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a295826ae84274fc1e916930f345ed3c21bfd5eeca4a0c002f70e53d171f1de",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_vre_disable、IPC_FunctionCall、__android_log_print；使用字符串 \"PlatformControlImpl\"；根据条件分支处理"
     },
     {
       "address": "0x20bb4",
@@ -3229,9 +3295,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::nvm_Init_Section_Params",
       "relative_path": "functions/0x20c6c.c",
-      "sha256": "a18610e1cf3bb98ea3a830e22ed60d9d3a9f01f7be161b086483d88c8fc09d81",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f49776e163e66fe691700d2c9cf34171f25fd22e74a9c9b59e06c4cf421cbdf7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::nvm_Init_Section_Params；操作全局量 LAB_0001c598；返回处理结果"
     },
     {
       "address": "0x20c74",
@@ -3240,9 +3307,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::nvm_Init_Section_DMem",
       "relative_path": "functions/0x20c74.c",
-      "sha256": "a9b8e9d48b798124cdbc243c1947cfe89c021050e1b322698704b62f1c7bce77",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e018bf68f23d748676ef05d8f9a166eae7457fc52c970e7ee2dbacce35f62ff8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::nvm_Init_Section_DMem；操作全局量 LAB_0001c8f0；返回处理结果"
     },
     {
       "address": "0x20c7a",
@@ -3251,9 +3319,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::nvm_Write_Section",
       "relative_path": "functions/0x20c7a.c",
-      "sha256": "970b50699d1ee00f3d9c99ce54934d9b48d777cded6c8731e49e2c71f8639cac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae88282743694ce96d56965615250b6df63943731f5778a0c43a26aaffaa3a7f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::nvm_Write_Section；操作全局量 LAB_0001cb68；返回处理结果"
     },
     {
       "address": "0x20c86",
@@ -3262,9 +3331,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::nvm_Read_Section",
       "relative_path": "functions/0x20c86.c",
-      "sha256": "761e9977acf8a46b8d167399bf9ee9d91594627cf035e9fdbeb0889310d39044",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c9231801d419f60d099065c0ccfef2ef2150444b7ef9d64e489480766e49a81",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::nvm_Read_Section；操作全局量 LAB_0001c57c；返回处理结果"
     },
     {
       "address": "0x20c92",
@@ -3273,9 +3343,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::nvm_Get_Sect_Size",
       "relative_path": "functions/0x20c92.c",
-      "sha256": "6eeaac6a9ecfab967d991a55031846c114134c69d0b24719e0d61e958870b7c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18c2b91b97a2eab63a739a6999fce0bf529220b32eb2a4a554a1b1f1afea993e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::nvm_Get_Sect_Size；操作全局量 LAB_0001caa0；返回处理结果"
     },
     {
       "address": "0x20c9a",
@@ -3284,9 +3355,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::nvm_Remove_Section",
       "relative_path": "functions/0x20c9a.c",
-      "sha256": "018290d158a2b694cf34e5acc5c5a40f207d7b711deeb2c8a7bf4c71602afdef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec6dd4fc647e2a08ff6a81b420d3da613f12b82aa89c2f0c1f8fe5a71ae9f4ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::nvm_Remove_Section；操作全局量 LAB_0001c524；返回处理结果"
     },
     {
       "address": "0x20ca0",
@@ -3305,9 +3377,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_get_cust_version_string_len",
       "relative_path": "functions/0x20cac.c",
-      "sha256": "afcb906f4af77d845c272534742c475aefb5b6738d6d6056753cae7d15dbbcb7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26359f01942305d3aa2fe9f20763a8f17275034390a3fd32c05b447ecf9332ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_get_cust_version_string_len、getenv、strlen；使用字符串 \"SP_CONFIG_MODEL_CUSTOMER_VERSION\"；根据条件分支处理"
     },
     {
       "address": "0x20cc8",
@@ -3316,9 +3389,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_get_update_cust_version",
       "relative_path": "functions/0x20cc8.c",
-      "sha256": "085225f8cd5e2a45b3c183ac931586ef88e466ff17c3c3001889f24630efd103",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c86a868623b726c6e06c30ae365770f9232341c7f172a44967129f14902f14a9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_get_update_cust_version、fopen64、fseek、fread、fclose；使用字符串 \"rb\"；根据条件分支处理"
     },
     {
       "address": "0x20d0c",
@@ -3327,9 +3401,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_get_update_sdk_version",
       "relative_path": "functions/0x20d0c.c",
-      "sha256": "4cba4e1b4fcfef4949b7ce1a94869668db3067d0b18ae56cf7138a01f9160bd0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6dcb8ef5ecc14d383d3a331cf4af01aba42f901dac6d2c195177288b1ed06d76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_get_update_sdk_version、fopen64、fseek、fread、fclose；使用字符串 \"rb\"；根据条件分支处理"
     },
     {
       "address": "0x20d50",
@@ -3338,9 +3413,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_verify_update_checksum",
       "relative_path": "functions/0x20d50.c",
-      "sha256": "ec273fd4f45c89cb153e8144ebe98a9ecb986a21436d3861924bf31968d9ba6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3eae03af90eb00464acbcaacd66124bebcc6d68b7236b0419e9e67afe6db25a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_verify_update_checksum、open64、__android_log_print、lseek64、read；使用字符串 \"PlatformControlImpl\"；并访问全局量 LAB_00020da6"
     },
     {
       "address": "0x210fc",
@@ -3349,9 +3425,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_gpio_mode",
       "relative_path": "functions/0x210fc.c",
-      "sha256": "4dd0095494207a2c80810118006e361028fbc2a2651f50fb5cca59fdcd6b54c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4574ffea9c9fb333bacfffaa444c1636ecac6cd3ee5b55cad45de55ae61078d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_gpio_mode、open64、ioctl、__android_log_print、close；使用字符串 \"/dev/sp_gpio\"；并访问全局量 LAB_00021130"
     },
     {
       "address": "0x2131c",
@@ -3360,9 +3437,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_get_gpio_level",
       "relative_path": "functions/0x2131c.c",
-      "sha256": "58deca876296b1fe1df183ab034caa14925c1c8507142ee1073e3c6ff646c2ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43952b4d7b8b4d440c15f11584239ed4ac25b90121417d17b8d31d070aac8087",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_get_gpio_level、open64、__android_log_print、ioctl、__errno_location；使用字符串 \"/dev/sp_gpio\"；并访问全局量 LAB_00021394"
     },
     {
       "address": "0x21434",
@@ -3371,9 +3449,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_get_unique_key",
       "relative_path": "functions/0x21434.c",
-      "sha256": "f8f54104b12b327a11ccb25ae8ac250933d47548b67d5f4b8ff888fb6972079f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53f1fcb0cc9a261398ef910af31ecde4c3eafa4ffa89eb68b7ecca3edf705860",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_get_unique_key、getUniqueKey、__android_log_print；使用字符串 \"PlatformControlImpl\"；根据条件分支处理"
     },
     {
       "address": "0x2146c",
@@ -3382,9 +3461,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::vendor_data_read_bool",
       "relative_path": "functions/0x2146c.c",
-      "sha256": "c041030bc76fc3aa104131ef731c54fe03ba8d3b5cfaacee903afa7bf1f53f3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a0a09cc0cafd17042d6319b22abad10ce7c0b5601dd7b91709bd4723262e7af8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::vendor_data_read_bool；操作全局量 LAB_0001c8b0；返回处理结果"
     },
     {
       "address": "0x21474",
@@ -3393,9 +3473,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::vendor_data_read_int",
       "relative_path": "functions/0x21474.c",
-      "sha256": "4f9212d2de4f700d0a5e8133c23ebec8da3c0d9dd1c75753df74f47839353c72",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e07681ddab0f76da839bb0f99ec18f31a0b053fbad0f266f83690290ecce831e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::vendor_data_read_int；操作全局量 LAB_0001cbd0；返回处理结果"
     },
     {
       "address": "0x2147e",
@@ -3404,9 +3485,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::vendor_data_read_string",
       "relative_path": "functions/0x2147e.c",
-      "sha256": "a5d4f25c3d8c938537814ce86d63be9b507dbd068bf5344e48e3371b2b5d8bbd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b18247b78fd9af74a49d4c7e5a8a557935aa08af4920ac5b4205a7ece9b4d10d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::vendor_data_read_string；操作全局量 LAB_0001c9f0；返回处理结果"
     },
     {
       "address": "0x21488",
@@ -3415,9 +3497,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::vendor_data_write_bool",
       "relative_path": "functions/0x21488.c",
-      "sha256": "d4922a6fcbe27978d0e28939c36c7ac87fb7b9fd345f38c68be2e32803f3a1a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf23246595b0dc1b5d61c97e97a7ad10ee746922f14e3ac4da0385140d8ddb4a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::vendor_data_write_bool；操作全局量 LAB_0001ca24；返回处理结果"
     },
     {
       "address": "0x21490",
@@ -3426,9 +3509,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::vendor_data_write_int",
       "relative_path": "functions/0x21490.c",
-      "sha256": "c14c087419b762ee03d8a8c00240d8727a0f9dbee61ce24d333c14f6d71fa28a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a76071b62488287db07bf10c371d96e6138c5a8025d49f7d2a52ad986738594f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::vendor_data_write_int；操作全局量 LAB_0001cb04；返回处理结果"
     },
     {
       "address": "0x2149a",
@@ -3437,9 +3521,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::vendor_data_write_string",
       "relative_path": "functions/0x2149a.c",
-      "sha256": "628d81d38593ba8b62d4ba69bd3f9582f7e132a93cd6f6d76fc1e18db74483b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac3586d0f25ffd1c55ad72b5b5543a1e1fb09a08adde792a066d7fc7a06793b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::vendor_data_write_string；操作全局量 LAB_0001c6a8；返回处理结果"
     },
     {
       "address": "0x214a4",
@@ -3458,9 +3543,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::TCON_SET_BackLight_OnOff_Ex",
       "relative_path": "functions/0x214a8.c",
-      "sha256": "65c1d0571f2b28f73f0e988d59edf284d6881ee96e9a08e076891cd603b25225",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "70616050f7c917e697b485c8fb5ec404368c548815bceef5fee713b58ed65c10",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::TCON_SET_BackLight_OnOff_Ex；操作全局量 LAB_0001cc38；返回处理结果"
     },
     {
       "address": "0x214ae",
@@ -3469,9 +3555,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::TCON_GET_PWM_Duty",
       "relative_path": "functions/0x214ae.c",
-      "sha256": "56669ea30e7fc399317a333ff43607e011488b250dcd5009758f70b7738af1a1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a15ef884be35686e18072d0a872a16fe7b33fca39d5179ebfd5732c76a2cf1b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::TCON_GET_PWM_Duty；操作全局量 LAB_0001c798；返回处理结果"
     },
     {
       "address": "0x214b8",
@@ -3480,9 +3567,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::TCON_SET_PWM_Duty",
       "relative_path": "functions/0x214b8.c",
-      "sha256": "aef31fe1c656f292a67e7ee692bf3bba14188fd8dcb1298d7a1f7bdaf419bdf9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3da1fbae4e64410a4f72a68ba8e4b4d355e3a26768d6a2cc1dc3b8616cae57b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::TCON_SET_PWM_Duty；操作全局量 LAB_0001c948；返回处理结果"
     },
     {
       "address": "0x214c2",
@@ -3501,9 +3589,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::runtime_cfg_read_bool",
       "relative_path": "functions/0x214c6.c",
-      "sha256": "d213f0e0aa2e194c64a9fda6aef94662e8fd0a314678885bf1535511c4d07767",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "883cab827d25cff85816e35132955d6ae6c85362e64658b125605fe45f7b8603",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::runtime_cfg_read_bool；操作全局量 LAB_0001cbe0；返回处理结果"
     },
     {
       "address": "0x214ce",
@@ -3512,9 +3601,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::runtime_cfg_read_int",
       "relative_path": "functions/0x214ce.c",
-      "sha256": "db9b28bf381b3e5b7a183302c2bdec3671547b0a035ea9209622e1b6755e3d80",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd6740da11f535cf6433ee5875f20555296c456d84bd152cedf0a3ee57a8d046",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::runtime_cfg_read_int；操作全局量 LAB_0001cc54；返回处理结果"
     },
     {
       "address": "0x214d6",
@@ -3523,9 +3613,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::runtime_cfg_read_string",
       "relative_path": "functions/0x214d6.c",
-      "sha256": "ac94fa15d0a052ceb71d42a1daf1768b1ba56fac505573270bdd759277c5bbfa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f705263573aaa15c48642be4a0ad6009358c79b56f4670b8669a870959c849d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::runtime_cfg_read_string；操作全局量 LAB_0001c7e8；返回处理结果"
     },
     {
       "address": "0x214e0",
@@ -3534,9 +3625,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::pfc_get_bt_mac",
       "relative_path": "functions/0x214e0.c",
-      "sha256": "f21893583c954ec4a2fd9855636c060e8883c08af1efe0ab2978ce56afd13fe1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c86f150bbe973573a518f7557f759a32f0826ee71f535a718043206c189ecbb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::pfc_get_bt_mac、getBTMAC、getenv、strlen、md5；使用字符串 \"SP_CONFIG_MODEL_GEMINI_BUILD_TIME\"；根据条件分支处理"
     },
     {
       "address": "0x2156c",
@@ -3544,9 +3636,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2156c.c",
-      "sha256": "d720d29698bf8d0791199ae958e512709d5399b5ee06583c1b6310c3fff5444f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e1b271a9b53cd647a6170dbdd8ae9c2b1834d92c36f1f2aa502725c9a936a373",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 popen、builtin_strncpy、fread、ferror、strcat；使用字符串 \"netstat -n | grep -E \\':5000|:7000\\' | grep E…\"；根据条件分支处理"
     },
     {
       "address": "0x21640",
@@ -3555,9 +3648,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::NET_TCP_Client",
       "relative_path": "functions/0x21640.c",
-      "sha256": "7b3276c48353891caf738504bda94fbbfda39861ed9faf202df65afa5af262d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2393939cd94d31c422c462516c92df8bedd73fdb124dbf5c710a3c1e27bbae1e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::NET_TCP_Client、FUN_0002156c、sprintf、__android_log_print、system；使用字符串 \"iperf -V -c %s -t10 -i1 -w128k -p5001> /var/i…\"；根据条件分支处理"
     },
     {
       "address": "0x216d0",
@@ -3566,9 +3660,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::NET_UDP_100M",
       "relative_path": "functions/0x216d0.c",
-      "sha256": "d431a487f62850ded9acc5c3aab1ff61f50ecb3bf3fa673ecc5574f77701cd38",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d6846b5ca611a89100ab9fd4eaa8b9687c9e54f7e48edb24f6823fa5686985b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::NET_UDP_100M、FUN_0002156c、sprintf、__android_log_print、system；使用字符串 \"iperf -V -c %s -t10 -i1 -w128k -p5001 -u -b10…\"；根据条件分支处理"
     },
     {
       "address": "0x21760",
@@ -3577,9 +3672,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::NET_UDP_50M",
       "relative_path": "functions/0x21760.c",
-      "sha256": "1aa9e586c75f07233c4dba7a12b8f5578009bd6ce87273a3005f491ed4c9d5ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f4aee4f48ced127b5f005a1f2ba8fac26c447e2a20a1d6ef9b5f9fee623b8af",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::NET_UDP_50M、FUN_0002156c、sprintf、__android_log_print、system；使用字符串 \"iperf -V -c %s -t10 -i1 -w128k -p5001 -u -b50…\"；根据条件分支处理"
     },
     {
       "address": "0x217f0",
@@ -3807,9 +3903,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x21c8c.c",
-      "sha256": "d992c0f2a6c1526593feb4f64fcf385b7b3f2ea682b9c6d8f27b2a14b6c290da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cba06fd193ed4deaa702b5a9773298469f491939311a257706cd7a2e767d3c5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strncpy、IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x21cca",
@@ -4008,9 +4105,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::bg_parsing_cmd",
       "relative_path": "functions/0x21f5c.c",
-      "sha256": "6e8d528a1781d5980df51814b8947d56eee3ebcc532be486199150699e9e70d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "70ffe00a6f97bddf459b82392d96c30354da09009eed123606b7000c38348980",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::bg_parsing_cmd、popen、fgets、__android_log_print、atoi；使用字符串 \"[%s %d] open failed !\"；根据条件分支处理"
     },
     {
       "address": "0x22000",
@@ -4029,9 +4127,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlatformControl::establishCallback",
       "relative_path": "functions/0x22074.c",
-      "sha256": "328b51193b39c80f06fa593609ad69de80e847e96949c9f72c280be065b6d614",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ed29a046f4daaa05555b980f54ab8a42bb9864f4fcda6a075e5cba1afe23f5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlatformControl::establishCallback、android::RefBase::incStrong、CallbackManager::addClient、sp、__android_log_print；使用字符串 \"PlatformControlImpl\"；根据条件分支处理"
     },
     {
       "address": "0x220e0",
@@ -4040,9 +4139,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,android::sp<android::IInterface>>,std::_Select1st<std::pair<int_const,android::sp<android::IInterface>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<android::IInterface>>>>::_M_erase",
       "relative_path": "functions/0x220e0.c",
-      "sha256": "03c841cb952691b304a93487d5d9b49225e1983bc564d21eb3d42ebac2356b98",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9f76df93541703ed0d57f850e6be60753d30d7d0d01617fb362b72a337473c23",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x22106",
@@ -4051,9 +4151,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_erase",
       "relative_path": "functions/0x22106.c",
-      "sha256": "c2042102b10933b051dfaeb5a40fb0e7d9ca8f2da3569f80faee4860c51ed965",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b68dac405a4689e3faffe78d682fcb1f2dc0cd967f5d34495eff8270dcc3eaf0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x22124",
@@ -4062,9 +4163,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::pair<int,android::sp<android::IInterface>>,std::pair<int,android::sp<android::IInterface>>,std::_Identity<std::pair<int,android::sp<android::IInterface>>>,std::less<std::pair<int,android::sp<android::IInterface>>>,std::allocator<std::pair<int,android::sp<android::IInterface>>>>::_M_erase",
       "relative_path": "functions/0x22124.c",
-      "sha256": "4f538f444420ff6dca3c0115d4fa847e3403639a9a362c985e82893cc3270b08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "faa38798dce0859346ae030a677b2ed1450aab4d5103c438a58046c70a9f0db2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2214c",
@@ -4073,9 +4175,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::ResetCallbackThread::threadLoop",
       "relative_path": "functions/0x2214c.c",
-      "sha256": "56d311381353ea8fbf4c2ee8bfcf40b0715ed8873dbe056ee23dd16987a9b28b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a60ee8bda86c64f4cb1d2906b1d2234514daf789d1a7aa7c069a88d1c4ae6c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::ResetCallbackThread::threadLoop、_M_erase、PlatformControl::findCallbackHandlers、std::_Rb_tree_increment、android::RefBase::incStrong；使用字符串 \"[%s:%d] FATAL! PFC handle does not exist!! \"；并访问全局量 LAB_000222c0"
     },
     {
       "address": "0x2231c",
@@ -4084,9 +4187,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<spplfctrl::PFCCallbackType_e,std::pair<spplfctrl::PFCCallbackType_e_const,int>,std::_Select1st<std::pair<spplfctrl::PFCCallbackType_e_const,int>>,std::less<spplfctrl::PFCCallbackType_e>,std::allocator<std::pair<spplfctrl::PFCCallbackType_e_const,int>>>::_M_erase",
       "relative_path": "functions/0x2231c.c",
-      "sha256": "ebb83d1746eef89fb51fcd65956afb67d2d1c61a12d4d69137adba91b4b7af12",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01ca74ea2520a2efc1b838b3044e9edefe1f6461230c1f3222bc3f9d0d089815",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x22568",
@@ -4115,9 +4219,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_erase",
       "relative_path": "functions/0x22578.c",
-      "sha256": "1e6d26fe27f3521e58ba9faecb16c545293ce285425771be72ad6760fe74b3ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "46a73cd3d104dffec35674ce79036c55aac338ef86053775702f825adf3c3c42",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x22596",
@@ -4126,9 +4231,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::_M_erase",
       "relative_path": "functions/0x22596.c",
-      "sha256": "17848f455dc551f3b42e57cbc3c0898dc6eb1205d31acd9ae7c7bad293f31404",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ccb355dace261f5eb7401f886676387ac78052c72ee9e24d1e1a904b723d00e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x226c0",
@@ -4215,9 +4321,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x228e4.c",
-      "sha256": "49325f9bddc98be5fed69ceadc2d43cfdc49f8dc0af17ba7c9c3d64cae7f7940",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7aeeb6d8ea67e079c9f3ede8d390e3aaa75e26644b94f5a5bbfe51929ba76644",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 GL_TimerDelete、munmap、__android_log_print、close；使用字符串 \"SAR_adc\"；并访问全局量 DAT_00038410"
     },
     {
       "address": "0x22938",
@@ -4225,9 +4332,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x22938.c",
-      "sha256": "92abb609a3f5f8e7c60b696dbde28ec08f7c70d2a9f89142c81006e45e110894",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9ca583da68b3d09a6a147937743078ccdf56cca8f4101be3fa2879114d2ab4a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、fopen64、free、fread、strstr；使用字符串 \"/proc/sp_touch\"；并访问全局量 LAB_00022970"
     },
     {
       "address": "0x22ba8",
@@ -4235,9 +4343,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x22ba8.c",
-      "sha256": "5fb62ae2e8c198bc68bb18fd93d29dd24b2e2dbe4567af176579834f92687c19",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c6084942aa1f854611140af82c596b939c84722f6d0f69d9ac88140c2ad0fbd8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、strncpy、dlopen、dlerror、fputs；使用字符串 \"IOP_ipc_handler\"；根据条件分支处理"
     },
     {
       "address": "0x22c64",
@@ -4245,9 +4354,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x22c64.c",
-      "sha256": "85607fa28a762278440010900228dabfe8c9b38c203b4747df0c2dab2f9a2af1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ec50c36238b7b6752cc292f924aa1320ed5595dd4618e5480ea9f43c8725d26",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、fopen64、__android_log_print、fgets、strstr；使用字符串 \"/proc/cmdline\"；根据条件分支处理"
     },
     {
       "address": "0x22d60",
@@ -4255,9 +4365,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x22d60.c",
-      "sha256": "7aed1dcbf926504313a5e3d0eaaed5e6fcb497175277b1d7baf1fbf4162443c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cfb69c1c65a80bffcbc17a45e4edb16f68d4c17932eeeeed75afbfddb3bbe93c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_config_parse_offset、__android_log_print、sysconf、__aeabi_uidivmod、open64；使用字符串 \"RTCFG\"；并访问全局量 LAB_00022db4"
     },
     {
       "address": "0x22e74",
@@ -4265,9 +4376,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x22e74.c",
-      "sha256": "61c6776c3a035b1d241dbe88e47b050f1fd50d67610238ac3f0f6a7272921514",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3460dfac977919485dc6792f27e1bb3788caedcf52025cf3f7935430e69252ac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、sp_config_init、strcat、strstr、strchr；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x22f38",
@@ -4275,9 +4387,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x22f38.c",
-      "sha256": "a493d3e7ffe2b1e03c8f812d94593f93264dfa0ad1f3651ab8972d3ccb7e1b56",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "19a24d9e984f87ce964f76f49c6cc9046c3d63cc53ea5278097a2e17e0cbec1a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、sp_config_init、strcat、strstr、strchr；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x22fd0",
@@ -4285,9 +4398,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x22fd0.c",
-      "sha256": "d0389217f64d0cf9bfa7c7fc208ed27eda65be4dfdae0896ae184644fec22418",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "562b28e953dfeff408a4550549b681eb22a98af517c9ab2aeae29e0c01132d7a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、sp_config_init、strcat、strstr、strchr；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x2304c",
@@ -4295,9 +4409,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2304c.c",
-      "sha256": "3e2d4b253b694779bc1f906398b5396c685750c0507ab935e7b43a2116c3a2cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b2e10d4b3a1e8814454cd3ad74b2feefe09e04e1123d6d76128bb66f8feeae05",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 munmap、__android_log_print、close；使用字符串 \"RTCFG\"；根据条件分支处理"
     },
     {
       "address": "0x23098",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、android::Mutex::lock 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00017c9c、__android_log_print、android::Mutex::lock、FUN_000198a8、android::Mutex::Autolock::~Autolock，使用字符串 "NetworkManagerImpl"，并访问全局量 LAB_000199ba，根据条件分支处理。
 // 名称：FUN_000198dc
 // 地址：0x198dc
 // 组件：networkmanager

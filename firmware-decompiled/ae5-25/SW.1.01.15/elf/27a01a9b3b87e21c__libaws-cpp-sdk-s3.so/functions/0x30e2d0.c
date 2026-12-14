@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：实现 __get_helper<2u,std::chrono::duration<long_long,std::ratio<60ll,1ll>>>：查询、读取或获取所需数据；调用 std::chrono::duration<long long, std::ratio<60ll, 1ll> >>、std::__get_helper<2u,std::chrono::duration<long_long,std::ratio<60ll,1ll>>>、_M_head。
 // 名称：__get_helper<2u,std::chrono::duration<long_long,std::ratio<60ll,1ll>>>
 // 地址：0x30e2d0
 // 组件：libaws-cpp-sdk-s3.so

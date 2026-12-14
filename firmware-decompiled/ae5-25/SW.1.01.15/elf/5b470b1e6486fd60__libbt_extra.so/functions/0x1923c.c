@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl_createVolume、abort 的调用。
+// 功能：实现 impl_setMasterVolume：中止执行流程或报告断言失败；调用 ISettingVolumeAdaptee::impl_setMasterVolume、impl_createVolume、printf、abort、impl_destroy，使用字符串 "[%s][%s][line is %d] CHECK_API is not success…"，根据条件分支处理，返回处理结果。
 // 名称：impl_setMasterVolume
 // 地址：0x1923c
 // 组件：libbt_extra.so

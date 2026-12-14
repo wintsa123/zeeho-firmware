@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、remove_proc_entry 的调用。
+// 功能：在网络命名空间的 /proc/net 下创建 rt_cache 路由缓存文件，失败时删除已注册 proc 项并返回 -ENOMEM。
 // 名称：ip_rt_do_proc_init
 // 地址：0xc07eef8a
 // 组件：Linux

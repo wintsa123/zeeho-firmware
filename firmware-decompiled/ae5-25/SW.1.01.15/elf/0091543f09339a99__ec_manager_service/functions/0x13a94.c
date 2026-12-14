@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：释放临时 IPC 参数对象：若 *param_1 非空则 operator_delete 并返回 param_1。
 // 名称：FUN_00013a94
 // 地址：0x13a94
 // 组件：ec_manager_service

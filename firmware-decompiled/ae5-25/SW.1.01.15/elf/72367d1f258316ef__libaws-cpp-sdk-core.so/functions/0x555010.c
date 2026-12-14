@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init、aws_byte_buf_append_json_string 的调用。
+// 功能：从 JSON 字符串值构造 aws_string；入参 param_1、param_2，主要调用 aws_byte_buf_init、aws_byte_buf_append_json_string、aws_string_new_from_buf、aws_byte_buf_clean_up，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_string_new_from_json
 // 地址：0x555010
 // 组件：libaws-cpp-sdk-core.so

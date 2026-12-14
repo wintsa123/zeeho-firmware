@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs、fwrite 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fputs、fwrite、FUN_0008a730、fprintf、fputc，使用字符串 "MISSING particle term "，并访问全局量 DAT_000d2ff8，按多分支选择处理路径。
 // 名称：FUN_0008a7a0
 // 地址：0x8a7a0
 // 组件：libxml2.so.2.9.4

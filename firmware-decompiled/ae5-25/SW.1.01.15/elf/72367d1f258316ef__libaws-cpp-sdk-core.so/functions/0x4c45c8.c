@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：预共享密钥（PSK）管理：向连接追加一个外部 PSK 并扩展列表容量；先检查 param_1、param_2 是否为空；主要调用 FUN_004c4440、FUN_004fbab4、FUN_004f29f4、FUN_004c122e；通过循环遍历或分批处理数据；失败返回 -1。
 // 名称：s2n_connection_append_psk
 // 地址：0x4c45c8
 // 组件：libaws-cpp-sdk-core.so

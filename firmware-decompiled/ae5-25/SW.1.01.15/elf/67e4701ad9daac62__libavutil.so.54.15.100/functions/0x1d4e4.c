@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_dict_get、av_mallocz 的调用。
+// 功能：实现 av_dict_set：设置、写入或发送数据；调用 av_dict_get、av_mallocz、av_realloc、av_free、av_strdup，操作全局量 LAB_0001d50c、LAB_0001d5c6，根据条件分支处理，读写参数对象字段。
 // 名称：av_dict_set
 // 地址：0x1d4e4
 // 组件：libavutil.so.54.15.100

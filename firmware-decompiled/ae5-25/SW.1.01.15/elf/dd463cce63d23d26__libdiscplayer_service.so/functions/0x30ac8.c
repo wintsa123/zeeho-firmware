@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 VCD_Set_RandMode：设置、写入或发送数据；调用 BpDiscPlayer::VCD_Set_RandMode、android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "DiscPlayerServer"，根据条件分支处理，读写参数对象字段。
 // 名称：VCD_Set_RandMode
 // 地址：0x30ac8
 // 组件：libdiscplayer_service.so

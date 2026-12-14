@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：Wi-Fi 设备页标题箭头样式：设置箭头图标（arrow_right_sel/nor）、字体颜色 #A19E9E 并调用 SetFirstBaseStyle。
 // 名称：SetTitleArrowStyle
 // 地址：0x15497c
 // 组件：libdashclustoractivity.so

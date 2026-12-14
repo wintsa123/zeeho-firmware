@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_autopm_get_device、del_gendisk 的调用。
+// 功能：移除光盘设备：自动 PM 取引用，清除独占访问标志并持锁调用 del_gendisk，随后释放引用。
 // 名称：sr_remove
 // 地址：0xc05a3634
 // 组件：Linux

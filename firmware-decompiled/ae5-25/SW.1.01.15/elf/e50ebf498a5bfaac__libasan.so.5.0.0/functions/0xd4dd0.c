@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight 的调用。
+// 功能：实现 __asan_region_is_poisoned：检查条件或比较数据并返回判断结果；调用 VectorShiftRight、FUN_000ed6e4、FUN_000e2f48、AddrIsInMem，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_0015e9f4，根据条件分支处理。
 // 名称：__asan_region_is_poisoned
 // 地址：0xd4dd0
 // 组件：libasan.so.5.0.0

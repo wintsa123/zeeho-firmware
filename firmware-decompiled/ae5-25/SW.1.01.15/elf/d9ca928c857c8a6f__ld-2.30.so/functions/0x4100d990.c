@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_signal_error、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、_dl_signal_error、FUN_41013380、coprocessor_movefromRt、free，使用字符串 "cannot extend global scope"，并访问全局量 LAB_4100daec，根据条件分支处理。
 // 名称：FUN_4100d990
 // 地址：0x4100d990
 // 组件：ld-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lruvec_lru_size、HintPreloadData 的调用。
+// 功能：判断重新读入的页面是否发生 workingset refault：解析 shadow 条目中的归档时间，与当前节点 workingset 时间戳比较，命中时统计 refault 事件并返回 1/0。
 // 名称：workingset_refault
 // 地址：0xc0478f44
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 fusion_call_get_owner：查询、读取或获取所需数据；读写参数对象字段，返回处理结果。
 // 名称：fusion_call_get_owner
 // 地址：0x13d04
 // 组件：libfusion-1.6.so.0.3.0

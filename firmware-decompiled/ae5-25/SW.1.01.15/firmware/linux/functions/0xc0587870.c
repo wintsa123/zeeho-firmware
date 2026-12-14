@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的释放路径（devm_free_pages），调用 devres_release、warn_slowpath_null。
+// 功能：释放 devm_get_free_pages 分配的页面：按页释放回调调用 devres_release 查找并释放资源，失败告警。
 // 名称：devm_free_pages
 // 地址：0xc0587870
 // 组件：Linux

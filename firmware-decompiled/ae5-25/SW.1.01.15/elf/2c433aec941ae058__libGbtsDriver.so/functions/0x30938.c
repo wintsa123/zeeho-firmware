@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAbcspBcspLeDeinit、CsrAbcspTxMsgQueueClean 的调用。
+// 功能：实现 CsrAbcspDeinit：清理、释放相关资源或注销对象；调用 CsrAbcspBcspLeDeinit、CsrAbcspTxMsgQueueClean、CsrAbcspTxMsgDeinit、driver_CsrPmemFree。
 // 名称：CsrAbcspDeinit
 // 地址：0x30938
 // 组件：libGbtsDriver.so

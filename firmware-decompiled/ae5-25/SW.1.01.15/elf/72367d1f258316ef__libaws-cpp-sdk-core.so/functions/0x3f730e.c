@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Sp_counted_base 的调用。
+// 功能：销毁 _Sp_counted_ptr_inplace<HttpClientStream> 控制块：调用 FUN_003f70ac 析构内嵌 allocator，再调用 _Sp_counted_base 析构。
 // 名称：FUN_003f730e
 // 地址：0x3f730e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardBottomBar::InitConfigList：输出调试日志并向 this+0x24 回调列表追加底栏各控件创建回调，按 ConfigWord 配置位有条件追加胎压灯回调。
 // 名称：InitConfigList
 // 地址：0x4d044
 // 组件：libcfeasyconnect.so

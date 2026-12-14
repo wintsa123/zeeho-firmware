@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reuseport_detach_sock、warn_slowpath_null 的调用。
+// 功能：从 UDP 哈希表摘下套接字：先解除 reuseport 组关联，再摘除端口哈希与地址哈希节点，递减桶计数、协议 in-use 计数，并清零哈希/端口标志。
 // 名称：udp_lib_unhash
 // 地址：0xc0672cd0
 // 组件：Linux

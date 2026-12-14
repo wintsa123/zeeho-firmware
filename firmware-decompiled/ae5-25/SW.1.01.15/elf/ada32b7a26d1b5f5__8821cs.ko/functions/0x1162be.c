@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00114e2c。
+// 功能：实现 GetPhyRxPktCRC32Error：输出日志或调试信息；调用 FUN_00114e2c，返回处理结果。
 // 名称：GetPhyRxPktCRC32Error
 // 地址：0x1162be
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、warn_slowpath_null 的调用。
+// 功能：校验 skb 的 checksum offload 元数据与协议头：逐层解析 VLAN/MPLS/IP/IPv6 扩展示头，判断传输层偏移是否在线性数据内，决定由软件补算校验和并设置检查结果标志，异常路径调用 warn_slowpath_null。
 // 名称：__skb_csum_offload_chk
 // 地址：0xc0625208
 // 组件：Linux

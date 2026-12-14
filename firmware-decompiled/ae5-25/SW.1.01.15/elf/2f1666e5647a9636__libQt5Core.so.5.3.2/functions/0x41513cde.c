@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined4 *)this 分派处理分支。
+// 功能：实现 toPreviousBoundary：处理相关业务逻辑；调用 QTextBoundaryFinder::toPreviousBoundary，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：toPreviousBoundary
 // 地址：0x41513cde
 // 组件：libQt5Core.so.5.3.2

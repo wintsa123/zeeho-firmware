@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_415cf0aa、operator_delete、FUN_41513160、FUN_414dac86、FUN_415d0cfa，操作全局量 PTR_FUN_415cf0be_1_4178645c、DAT_4178817c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_415cf0be
 // 地址：0x415cf0be
 // 组件：libQt5Core.so.5.3.2

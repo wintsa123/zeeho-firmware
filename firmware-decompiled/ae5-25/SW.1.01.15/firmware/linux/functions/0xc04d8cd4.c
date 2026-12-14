@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、CARRY4 的调用。
+// 功能：统计 FAT 空闲簇：加锁遍历全部 FAT 项计数，预读块并调度，更新 FSINFO 后解锁返回空闲数。
 // 名称：fat_count_free_clusters
 // 地址：0xc04d8cd4
 // 组件：Linux

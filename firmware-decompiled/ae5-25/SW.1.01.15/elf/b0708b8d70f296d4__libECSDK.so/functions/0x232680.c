@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_nnmod 的调用。
+// 功能：实现 ec_GFp_simple_set_Jprojective_coordinates_GFp：设置、写入或发送数据；调用 BN_CTX_new、BN_nnmod、BN_CTX_free，操作全局量 LAB_002326d4、LAB_002326c2，根据条件分支处理，读写参数对象字段。
 // 名称：ec_GFp_simple_set_Jprojective_coordinates_GFp
 // 地址：0x232680
 // 组件：libECSDK.so

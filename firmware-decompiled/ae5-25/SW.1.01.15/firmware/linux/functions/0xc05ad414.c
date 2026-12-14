@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 0x268 处的函数指针间接调用。
+// 功能：带 syndrome 的读 OOB 实现：按 ECC 大小和 ooblayout 读取页内数据与校验字节，将其拼装到用户 OOB 缓冲。
 // 名称：nand_read_oob_syndrome
 // 地址：0xc05ad414
 // 组件：Linux

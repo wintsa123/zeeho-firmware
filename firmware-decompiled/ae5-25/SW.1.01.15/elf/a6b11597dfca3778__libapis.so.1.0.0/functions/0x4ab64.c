@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ifstream::ifstream、is_open 的调用。
+// 功能：上传日志文件：打开日志文件，循环读取文件块并累计偏移（每块后 nanosleep 100ms 重试），读到文件尾后关闭并调用 logctrl::removeLog 清理。
 // 名称：uploadFile
 // 地址：0x4ab64
 // 组件：libapis.so.1.0.0

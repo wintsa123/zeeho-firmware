@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 subscribedToNotifications：处理相关业务逻辑；调用 QSqlDriver::subscribedToNotifications，返回处理结果。
 // 名称：subscribedToNotifications
 // 地址：0x228a8
 // 组件：libQt5Sql.so.5.3.2

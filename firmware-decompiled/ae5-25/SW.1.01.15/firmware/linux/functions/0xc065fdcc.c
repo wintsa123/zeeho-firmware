@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：丢弃 TCP 接收 skb 并更新接收队列统计、内存计数及相关处理。
 // 名称：tcp_drop
 // 地址：0xc065fdcc
 // 组件：Linux

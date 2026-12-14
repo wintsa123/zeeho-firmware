@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create 的调用。
+// 功能：创建 cred_jar 的 slab 缓存，用于分配进程凭证结构。
 // 名称：cred_init
 // 地址：0xc07e2f86
 // 组件：Linux

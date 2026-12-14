@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 97 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 97 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
 原件路径 `filesystems/spsdk/lib/libvolume_client.so.2.4.1`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · startup、shutdown。以下功能依据静态注释推断。
+共享库 · binderDied、startup。以下功能依据静态注释推断。
 
+- [0x12a60](functions/0x12a60.c) 实现 binderDied：处理相关业务逻辑；调用 volume::VolumeManagerDeathNotifier::binderDied、\_\_android\_log\_print、exit，使用字符串 "VolumeManager"，返回处理结果。
+- [0x12c58](functions/0x12c58.c) 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_mutex\_lock、android::defaultServiceManager、android::String16::String16、android::RefBase::incStrong、android::RefBase::decStrong，使用字符串 "VolumeManager"，并访问全局量 DAT\_000240f4，根据条件分支处理。
 - [0x12910](functions/0x12910.c) 通过表中偏移 0x10 处的函数指针转发调用。
-- [0x12920](functions/0x12920.c) 将调用转交给 startup，不传入参数。
-- [0x12934](functions/0x12934.c) 通过表中偏移 0x14 处的函数指针转发调用。
 
 ## 调用线索
 

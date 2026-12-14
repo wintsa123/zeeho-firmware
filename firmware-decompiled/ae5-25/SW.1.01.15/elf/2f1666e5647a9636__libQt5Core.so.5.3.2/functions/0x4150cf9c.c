@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 toUcs4_helper：处理相关业务逻辑；调用 QString::toUcs4_helper，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：toUcs4_helper
 // 地址：0x4150cf9c
 // 组件：libQt5Core.so.5.3.2

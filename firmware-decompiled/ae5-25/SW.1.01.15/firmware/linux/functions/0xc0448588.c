@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：无锁/NMI 安全的单调时钟读取：用 seqcount 读取 timekeeper 快照，失败重试
 // 名称：ktime_get_mono_fast_ns
 // 地址：0xc0448588
 // 组件：Linux

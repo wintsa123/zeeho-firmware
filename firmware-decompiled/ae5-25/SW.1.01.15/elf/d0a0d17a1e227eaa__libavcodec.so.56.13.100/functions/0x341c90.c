@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_alloc、av_log 的调用。
+// 功能：实现 avcodec_decode_audio3：解析输入并执行相应处理流程；调用 av_frame_alloc、av_log、get_buffer、withavcodec_decode_audio3、avcodec_decode_audio4，使用字符串 "Custom get_buffer() for use withavcodec_decod…"，根据条件分支处理，包含循环遍历。
 // 名称：avcodec_decode_audio3
 // 地址：0x341c90
 // 组件：libavcodec.so.56.13.100

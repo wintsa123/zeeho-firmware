@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 iVar1 偏移 0x28 处的操作。
+// 功能：设置物理内存映射定时器的下次到期时间：写比较值寄存器，并置 ENABLE、清 IMASK 位。
 // 名称：arch_timer_set_next_event_phys_mem
 // 地址：0xc06049d0
 // 组件：Linux

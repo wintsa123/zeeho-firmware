@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：QRinput_estimateBitsModeECI：把 4 字节大端 ECI 值转成整数，按 <0x80、<0x4000、否则返回 12/20/28 比特头的估算长度。
 // 名称：QRinput_estimateBitsModeECI
 // 地址：0x17ab64
 // 组件：libdashclustoractivity.so

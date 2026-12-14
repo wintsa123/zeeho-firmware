@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__usb_unanchor_urb 的调用。
+// 功能：检查 URB 是否挂在 anchor 上，关中断后调用 __usb_unanchor_urb 将其摘除。
 // 名称：usb_unanchor_urb
 // 地址：0xc05c1998
 // 组件：Linux

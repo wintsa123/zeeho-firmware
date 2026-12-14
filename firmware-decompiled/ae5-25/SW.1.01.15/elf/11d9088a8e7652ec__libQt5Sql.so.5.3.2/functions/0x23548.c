@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000234e2。
+// 功能：实现 bindValueType：初始化、分配或创建对象并建立所需关联；调用 QSqlResult::bindValueType、FUN_000234e2，读写参数对象字段，返回处理结果。
 // 名称：bindValueType
 // 地址：0x23548
 // 组件：libQt5Sql.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 iVar1 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001cc76a、FUN_001cc7a6、FUN_001cc7be，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_001cb44c
 // 地址：0x1cb44c
 // 组件：libalibabacloud-oss-cpp-sdk.so

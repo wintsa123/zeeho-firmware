@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_iter_get_arg_type、dbus_message_iter_get_element_type 的调用。
+// 功能：实现 currentType：处理相关业务逻辑；调用 QDBusArgument::currentType、dbus_message_iter_get_arg_type、dbus_message_iter_get_element_type，按多分支选择处理路径，返回处理结果。
 // 名称：currentType
 // 地址：0x38256
 // 组件：libQt5DBus.so.5.3.2

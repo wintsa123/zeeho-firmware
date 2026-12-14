@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、dget_parent_part_0 的调用。
+// 功能：更新 dentry 名字的大小写（on-disk 大小写转换）：持父目录 d_lock 与 dentry d_lock，把新名字长度校验后 memcpy 到原名字缓冲并更新 d_name 的 hash，用于文件系统大小写改名。
 // 名称：dentry_update_name_case
 // 地址：0xc04a11d0
 // 组件：Linux

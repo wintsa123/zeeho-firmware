@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：allocator_traits<allocator<string>>::select_on_container_copy_construction：在输出地址构造默认分配器并返回其指针。
 // 名称：select_on_container_copy_construction
 // 地址：0xc932a
 // 组件：libtesting-resources.so

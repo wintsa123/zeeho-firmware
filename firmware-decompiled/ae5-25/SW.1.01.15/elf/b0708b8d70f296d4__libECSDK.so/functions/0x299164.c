@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_catalogs、__gnu_cxx::__throw_concurrence_lock_error 的调用。
+// 功能：实现 do_close：构造异常对象并抛出异常；调用 get_catalogs、pthread_mutex_lock、__gnu_cxx::__throw_concurrence_lock_error、pthread_mutex_unlock、__cxa_allocate_exception，操作全局量 LAB_00238656、PTR____concurrence_unlock_error_00325eec，根据条件分支处理，包含循环遍历。
 // 名称：do_close
 // 地址：0x299164
 // 组件：libECSDK.so

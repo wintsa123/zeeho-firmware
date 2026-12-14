@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Threading::ReaderLockGuard::ReaderLockGuard、AWSProfileConfigLoader::GetProfiles_abi_cxx11_ 的调用。
+// 功能：ConfigAndCredentialsCacheManager 的 GetConfigProfile 实现：从缓存中复制返回指定名称的配置 profile；不存在时返回空 profile。
 // 名称：GetConfigProfile
 // 地址：0x381da6
 // 组件：libaws-cpp-sdk-core.so

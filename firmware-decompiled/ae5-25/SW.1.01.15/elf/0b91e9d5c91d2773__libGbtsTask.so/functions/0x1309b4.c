@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。
+// 功能：实现 CsrBtCmAppEventHandler：处理相关业务逻辑；调用 CsrGeneralExceptionWithInfo、__stack_chk_fail，使用字符串 "goc_BT_GAP_CM"，并访问全局量 PTR_LAB_001308d4_1_004651b4，根据条件分支处理。
 // 名称：CsrBtCmAppEventHandler
 // 地址：0x1309b4
 // 组件：libGbtsTask.so

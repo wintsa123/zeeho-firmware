@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级页上键回调：仅打印调试日志，不做处理。
 // 名称：UpOperator
 // 地址：0x160204
 // 组件：libdashclustoractivity.so

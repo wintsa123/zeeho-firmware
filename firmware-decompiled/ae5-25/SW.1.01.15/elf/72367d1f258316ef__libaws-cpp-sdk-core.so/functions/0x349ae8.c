@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：GetTheLights::EnterRoom(std::function<void()>)：原子自增房间计数，结果 <1 触发断言；当计数首次变为 1 时执行传入回调（相当于点亮首盏灯）。
 // 名称：EnterRoom
 // 地址：0x349ae8
 // 组件：libaws-cpp-sdk-core.so

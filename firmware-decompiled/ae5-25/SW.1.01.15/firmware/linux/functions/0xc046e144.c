@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_stop 的调用。
+// 功能：停止 kswapd 线程：若线程存在则清除全局指针并调用 kthread_stop。
 // 名称：kswapd_stop
 // 地址：0xc046e144
 // 组件：Linux

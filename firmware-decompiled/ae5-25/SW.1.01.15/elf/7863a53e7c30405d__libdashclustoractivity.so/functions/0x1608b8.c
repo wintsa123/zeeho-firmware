@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级页刷新：连接 OTA 信号并设置操作控件指针后刷新显示。
 // 名称：ReInit
 // 地址：0x1608b8
 // 组件：libdashclustoractivity.so

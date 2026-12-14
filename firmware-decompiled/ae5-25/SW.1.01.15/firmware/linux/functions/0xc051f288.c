@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __blk_recalc_rq_segments 的调用。
+// 功能：按队列 cluster 配置重新计算请求段数并写回 nr_phys_segments，保持请求分段信息与当前 limits 一致。
 // 名称：blk_recalc_rq_segments
 // 地址：0xc051f288
 // 组件：Linux

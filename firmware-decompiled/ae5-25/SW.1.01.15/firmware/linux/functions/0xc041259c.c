@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kfree 的调用。
+// 功能：DMA 缓冲释放核心：按 CPU 地址在全局链表中查找分配记录，摘链并调用分配器的 free 回调释放，最后释放管理结构
 // 名称：__arm_dma_free.constprop.0
 // 地址：0xc041259c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __free_pages、mempool_free 的调用。
+// 功能：释放 sd 命令私有数据：若命令使用分页缓冲则归还页面，并把 mempool 分配的保护/差异缓冲还给 mempool。
 // 名称：sd_uninit_command
 // 地址：0xc05a0414
 // 组件：Linux

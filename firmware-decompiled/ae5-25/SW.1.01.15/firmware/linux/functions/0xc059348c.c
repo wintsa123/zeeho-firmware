@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ExclusiveAccess 的调用。
+// 功能：输出 zram 读取次数统计。
 // 名称：num_reads_show
 // 地址：0xc059348c
 // 组件：Linux

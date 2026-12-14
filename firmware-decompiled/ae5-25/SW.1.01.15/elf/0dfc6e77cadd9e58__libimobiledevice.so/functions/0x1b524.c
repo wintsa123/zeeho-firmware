@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 service_client_factory_start_service 的调用。
+// 功能：实现 afc_client_start_service：初始化、分配或创建对象并建立所需关联；调用 service_client_factory_start_service，使用字符串 "com.apple.afc"，返回处理结果。
 // 名称：afc_client_start_service
 // 地址：0x1b524
 // 组件：libimobiledevice.so

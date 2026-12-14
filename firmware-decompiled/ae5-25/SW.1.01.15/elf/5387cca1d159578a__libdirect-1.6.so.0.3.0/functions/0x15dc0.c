@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 __D_deinit_all：清理、释放相关资源或注销对象；操作全局量 PTR___D_interface_dbg_deinit_00034ebc、PTR___D_conf_deinit_00034ee4，包含循环遍历。
 // 名称：__D_deinit_all
 // 地址：0x15dc0
 // 组件：libdirect-1.6.so.0.3.0

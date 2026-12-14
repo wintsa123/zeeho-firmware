@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：输入子系统默认 setkeycode 实现：在 keycode 表范围内替换扫描码对应键值，并同步更新 keybitmap 位图。
 // 名称：input_default_setkeycode
 // 地址：0xc05e4afc
 // 组件：Linux

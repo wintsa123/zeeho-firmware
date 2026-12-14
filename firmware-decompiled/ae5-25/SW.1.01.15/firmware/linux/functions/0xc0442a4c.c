@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wait_rcu_gp 的调用。
+// 功能：等待 RCU-bh flavor 的挂起回调全部执行完毕
 // 名称：rcu_barrier_bh
 // 地址：0xc0442a4c
 // 组件：Linux

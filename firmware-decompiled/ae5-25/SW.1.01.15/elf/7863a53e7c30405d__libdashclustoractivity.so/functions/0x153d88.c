@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QByteArray::data 的调用。
+// 功能：蓝牙电话双断开槽：打印断开地址并转换为 QString，刷新配对列表、移除失败项、更新设备列表并刷新界面。
 // 名称：slot_btphone_both_disconnect
 // 地址：0x153d88
 // 组件：libdashclustoractivity.so

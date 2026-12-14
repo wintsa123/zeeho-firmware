@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable 的调用。
+// 功能：cap_ptrace_access_check 回调：判断调用者是否能访问/trace 目标任务，若两者同属一个用户命名空间且目标凭据能力不超过调用者允许范围则放行，否则要求 ns_capable(CAP_SYS_PTRACE)。
 // 名称：cap_ptrace_access_check
 // 地址：0xc0503a90
 // 组件：Linux

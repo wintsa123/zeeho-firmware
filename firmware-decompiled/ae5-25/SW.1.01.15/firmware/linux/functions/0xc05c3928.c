@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_set_status、pm_runtime_enable 的调用。
+// 功能：把接口直接绑定到指定 USB 驱动：设置 driver 指针与状态，启用运行时 PM 并调用 device_bind_driver，失败回滚。
 // 名称：usb_driver_claim_interface
 // 地址：0xc05c3928
 // 组件：Linux

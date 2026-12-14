@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0xd8 处的函数指针间接调用。
+// 功能：连接页模式减操作：转发给内部子控件虚表偏移 0xd8 的方法。
 // 名称：ModesubOperator
 // 地址：0x14e630
 // 组件：libdashclustoractivity.so

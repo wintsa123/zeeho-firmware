@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、vector 的调用。
+// 功能：AES-KeyWrap EncryptBuffer：用 EVP_aes_*_wrap 对输入 key 数据执行 EVP_EncryptUpdate 并暂存密文。
 // 名称：EncryptBuffer
 // 地址：0x38ebb8
 // 组件：libaws-cpp-sdk-core.so

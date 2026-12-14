@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid、QMessageLogger::debug 的调用。
+// 功能：设备列表项被点击：取出该项的 64 位 AA 设备 ID，调用 changeAADeviceConnectState 切换连接状态并关闭选择框。
 // 名称：itemClied
 // 地址：0x41ea2f28
 // 组件：libcomviews.so.1.0.0

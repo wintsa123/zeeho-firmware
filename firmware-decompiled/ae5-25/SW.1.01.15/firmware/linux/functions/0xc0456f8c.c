@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_remove、__local_bh_enable_ip 的调用。
+// 功能：从 cgroup IDR 中删除指定 ID 的条目，期间禁用本地软中断并在完成后恢复。
 // 名称：cgroup_idr_remove
 // 地址：0xc0456f8c
 // 组件：Linux

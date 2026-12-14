@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 notify_and_destroy_constprop_0、dev_deactivate 的调用。
+// 功能：挂接（graft）qdisc：若指定父类则通过 class_ops->get/graft/put 替换该类的叶子 qdisc 并通知旧 qdisc 销毁；否则替换设备根 qdisc 或全部发送队列 qdisc（运行中设备先 deactivate 再 activate），逐队列 dev_graft_qdisc、销毁旧 qdisc、通知并更新根 qdisc 指针，返回 0 或错误码。
 // 名称：qdisc_graft
 // 地址：0xc063f580
 // 组件：Linux

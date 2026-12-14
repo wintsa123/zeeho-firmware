@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetTextControl::textCursor、QTextCursor::charFormat 的调用。
+// 功能：实现 textColor：处理相关业务逻辑；调用 QTextEdit::textColor、QWidgetTextControl::textCursor、QTextCursor::charFormat、QTextFormat::brushProperty、QBrush::~QBrush，读写参数对象字段，返回处理结果。
 // 名称：textColor
 // 地址：0x418fcb68
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、isInt64 的调用。
+// 功能：Json::Value::asInt64：转换并校验为 64 位有符号整数，无符号越界报 "LargestUInt out of Int64 range"，double 用 __aeabi_d2lz 转换。
 // 名称：asInt64
 // 地址：0x74978
 // 组件：libECSDKFramework.so

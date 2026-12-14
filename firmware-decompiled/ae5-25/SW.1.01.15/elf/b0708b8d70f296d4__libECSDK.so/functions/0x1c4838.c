@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_BLINDING_create_param 的调用。
+// 功能：实现 BN_BLINDING_update：设置、写入或发送数据；调用 ERR_put_error、BN_BLINDING_create_param、BN_mod_mul、bn_mul_mont_fixed_top，使用字符串 "bn_blind.c"，并访问全局量 LAB_001c48a0，根据条件分支处理。
 // 名称：BN_BLINDING_update
 // 地址：0x1c4838
 // 组件：libECSDK.so

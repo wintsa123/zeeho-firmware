@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：打包摄像头电量显示参数：把 int 与 bool 合并为 64 位值返回（bool 置于高字节）。
 // 名称：viewShowCameraBatt
 // 地址：0x808d0
 // 组件：libcfeasyconnect.so

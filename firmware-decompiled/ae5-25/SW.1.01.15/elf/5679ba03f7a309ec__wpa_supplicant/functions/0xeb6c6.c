@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sendto、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sendto、__errno_location、strerror、send、FUN_000204c8，使用字符串 "l2_packet_send - sendto: %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000eb6c6
 // 地址：0xeb6c6
 // 组件：wpa_supplicant

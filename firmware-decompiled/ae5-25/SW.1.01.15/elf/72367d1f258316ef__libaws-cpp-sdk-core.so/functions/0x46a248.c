@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取 TLS 处理器协商得到的 ALPN 协议字符串
 // 名称：aws_tls_handler_protocol
 // 地址：0x46a248
 // 组件：libaws-cpp-sdk-core.so

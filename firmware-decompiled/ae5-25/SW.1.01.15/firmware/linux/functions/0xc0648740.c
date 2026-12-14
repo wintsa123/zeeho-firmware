@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：genetlink dumpit 回调的加锁包装：持全局 genl_mutex 调用 cb->dumpit 生成批量数据，完成后解锁并返回结果。
 // 名称：genl_lock_dumpit
 // 地址：0xc0648740
 // 组件：Linux

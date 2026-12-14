@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_break_active_protection、mutex_lock 的调用。
+// 功能：限制并执行 cgroup 目录重命名：同一父下非根 cgroup 才能在 cgroup_mutex 保护下调用 kernfs_rename_ns，否则返回错误。
 // 名称：cgroup_rename
 // 地址：0xc0456e30
 // 组件：Linux

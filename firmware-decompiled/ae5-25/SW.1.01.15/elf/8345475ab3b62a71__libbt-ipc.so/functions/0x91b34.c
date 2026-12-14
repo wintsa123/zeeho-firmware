@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAec_Process、WebRtcNs_Process 的调用。
+// 功能：执行 WebRTC 语音增强处理链：加锁后依次运行 AEC、NS 和 AGC，并更新 AGC 状态。
 // 名称：lib_webrtc_process
 // 地址：0x91b34
 // 组件：libbt-ipc.so

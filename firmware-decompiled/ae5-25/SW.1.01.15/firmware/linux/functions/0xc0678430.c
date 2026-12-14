@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：处理 RTM_DELADDR：解析接口索引、本地地址、标签等 netlink 属性，按索引查找设备与 in_dev，遍历 ifa_list 匹配地址/标签/前缀，必要时离开组播组，调用 __inet_del_ifa 删除并返回 0 或 -EADDRNOTAVAIL。
 // 名称：inet_rtm_deladdr
 // 地址：0xc0678430
 // 组件：Linux

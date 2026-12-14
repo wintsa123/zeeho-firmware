@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的注册路径（devm_clk_register），调用 devres_alloc_node、clk_register、devres_add。
+// 功能：设备管理版 clk 注册：devres_alloc_node 保存注册结果，clk_register 成功后 devres_add 交给设备自动释放，失败释放 devres
 // 名称：devm_clk_register
 // 地址：0xc054f13c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpu_architecture、coprocessor_movefromRt 的调用。
+// 功能：修正用户态对齐陷阱模式：ARMv8 且 CPU 启用对齐检查时强制设置 fixup 位并打印警告
 // 名称：safe_usermode
 // 地址：0xc041414c
 // 组件：Linux

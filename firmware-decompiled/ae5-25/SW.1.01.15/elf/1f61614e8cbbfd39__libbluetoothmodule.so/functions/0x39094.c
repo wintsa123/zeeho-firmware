@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：蓝牙服务初始化：清除实例标志、复位配置并启动底层服务。
 // 名称：serviceInit
 // 地址：0x39094
 // 组件：libbluetoothmodule.so

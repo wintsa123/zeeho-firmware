@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 PrimitiveTypeName：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::PrimitiveTypeName、google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::~LogMessage，使用字符串 "::google::protobuf::int32"，按多分支选择处理路径，返回处理结果。
 // 名称：PrimitiveTypeName
 // 地址：0x47510
 // 组件：libprotoc.so.8.0.0

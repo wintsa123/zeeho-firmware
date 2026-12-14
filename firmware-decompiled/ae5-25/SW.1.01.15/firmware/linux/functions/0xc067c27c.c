@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：实现组播源过滤设置(IP_ADD_SOURCE_MEMBERSHIP/IP_DROP_SOURCE_MEMBERSHIP等)：校验参数与设备后，在mc_list中定位组，按gsfmode/sfmode调用ip_mc_add_src或ip_mc_del_src调整源清单。
 // 名称：ip_mc_source
 // 地址：0xc067c27c
 // 组件：Linux

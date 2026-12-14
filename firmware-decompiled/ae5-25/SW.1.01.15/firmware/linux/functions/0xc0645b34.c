@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：计算 netlink socket 的哈希桶索引：使用 jhash 风格的移位异或混合函数，把协议号、pid 与端口 ID 混合为 32 位哈希值。
 // 名称：netlink_hash
 // 地址：0xc0645b34
 // 组件：Linux

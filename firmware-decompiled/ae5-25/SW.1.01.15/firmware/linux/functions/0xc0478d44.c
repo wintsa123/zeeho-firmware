@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：单个 list_lru_one 的遍历实现：加锁后逐个取 item 调 walker(item,arg)，按返回值决定隔离/移回并累计处理数，最后释放锁返回。
 // 名称：__list_lru_walk_one.constprop.0
 // 地址：0xc0478d44
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的打开路径（input_open_device），调用 mutex_lock_interruptible、synchronize_sched、mutex_unlock。
+// 功能：打开输入设备：锁保护检查打开计数，首次打开时调用 dev->open，记录打开者并等待 RCU 同步。
 // 名称：input_open_device
 // 地址：0xc05e4ddc
 // 组件：Linux

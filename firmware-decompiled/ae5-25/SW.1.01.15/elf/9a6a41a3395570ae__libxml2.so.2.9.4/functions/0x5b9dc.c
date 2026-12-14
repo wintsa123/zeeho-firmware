@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlParseCharEncoding 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlStrdup、xmlParseCharEncoding、xmlFindCharEncodingHandler、FUN_0005ae40、xmlSwitchToEncoding，使用字符串 "htmlCheckEncoding: unknown encoding %s "，并访问全局量 LAB_0005ba4a，根据条件分支处理。
 // 名称：FUN_0005b9dc
 // 地址：0x5b9dc
 // 组件：libxml2.so.2.9.4

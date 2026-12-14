@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sg_page_iter_next_part_0 的调用。
+// 功能：为 miter 迭代器取下一个可用页：跳过空段并设置页指针与偏移
 // 名称：sg_miter_get_next_page
 // 地址：0xc0538068
 // 组件：Linux

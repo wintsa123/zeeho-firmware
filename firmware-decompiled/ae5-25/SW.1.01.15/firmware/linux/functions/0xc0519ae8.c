@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的设置路径（blk_rq_set_block_pc），调用 __memzero。
+// 功能：把请求标记为 BLOCK_PC 透传命令类型，并清零请求中的命令缓冲区，供 SG_IO 等底层命令重新填写 CDB。
 // 名称：blk_rq_set_block_pc
 // 地址：0xc0519ae8
 // 组件：Linux

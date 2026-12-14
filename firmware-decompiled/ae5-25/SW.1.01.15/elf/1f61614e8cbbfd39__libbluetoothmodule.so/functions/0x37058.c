@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、QMetaType::typeName 的调用。
+// 功能：惰性注册 std::vector<unsigned char> 的 Qt 元类型：拼接类型名并注册，结果缓存在静态变量。
 // 名称：qt_metatype_id
 // 地址：0x37058
 // 组件：libbluetoothmodule.so

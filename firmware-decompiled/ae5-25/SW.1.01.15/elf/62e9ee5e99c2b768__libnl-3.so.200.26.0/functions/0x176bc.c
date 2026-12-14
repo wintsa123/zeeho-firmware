@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_total_size、nlmsg_tail 的调用。
+// 功能：实现 nla_reserve：处理相关业务逻辑；调用 nla_total_size、nlmsg_tail、nla_attr_size、nla_padlen、memset，使用字符串 "DBG<2>%20s:%-4u %s: msg %p: attr <%p> %d: Res…"，根据条件分支处理，读写参数对象字段。
 // 名称：nla_reserve
 // 地址：0x176bc
 // 组件：libnl-3.so.200.26.0

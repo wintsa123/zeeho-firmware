@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：实现 _rtw_mi_traffic_statistics：处理相关业务逻辑；调用 CARRY4，读写参数对象字段，返回处理结果。
 // 名称：_rtw_mi_traffic_statistics
 // 地址：0x3bfee
 // 组件：8733bs.ko

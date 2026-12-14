@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 directfb_dummy：处理相关业务逻辑；操作全局量 LAB_0001066c、UNK_000108fc。
 // 名称：directfb_dummy
 // 地址：0x10690
 // 组件：libdirectfb_dummy.so

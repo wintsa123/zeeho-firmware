@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toUtf8_helper、QFontEngine::convertToPostscriptFontFamilyName 的调用。
+// 功能：实现 properties：处理相关业务逻辑；调用 QFontEngineFT::properties、FUN_0001da64、QString::toUtf8_helper、QFontEngine::convertToPostscriptFontFamilyName、FUN_0001ace0，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：properties
 // 地址：0x1e3c6
 // 组件：libqlinuxfb.so

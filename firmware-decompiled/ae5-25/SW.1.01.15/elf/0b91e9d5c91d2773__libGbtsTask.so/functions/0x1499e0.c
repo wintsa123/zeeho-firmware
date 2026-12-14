@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 activeCmHandler：处理相关业务逻辑；调用 getDeviceIdFromBdAddr、CsrBtCml2caDisconnectReq_struct、CsrBtCmPutMessageDownstream、getDeviceIdFromState、CsrBtHidhCsrBtCml2caConnectAcceptReqSend，使用字符串 "D:/PROJECT/CFMOTO_RG450_J_P/Q23015_8368U_RG45…"，并访问全局量 LAB_00148cb0，按多分支选择处…
 // 名称：activeCmHandler
 // 地址：0x1499e0
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qmi8658_read_reg、printk 的调用。
+// 功能：实现 qmi8658_enable_sensors：初始化、分配或创建对象并建立所需关联；调用 qmi8658_read_reg、printk、qmi8658_write_reg，使用字符串 "qmi8658%s L%d qmi8658_enable_sensors type=%d …"，并访问全局量 LAB_00010472，根据条件分支处理。
 // 名称：qmi8658_enable_sensors
 // 地址：0x103d4
 // 组件：qmi8658.ko

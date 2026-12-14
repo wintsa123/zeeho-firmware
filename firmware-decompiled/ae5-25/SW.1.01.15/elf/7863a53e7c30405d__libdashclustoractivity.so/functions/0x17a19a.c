@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：QRcode_free：释放 QRcode 结构：先 free 数据区指针（偏移 +8 的 data），再 free 结构体，空指针直接返回。
 // 名称：QRcode_free
 // 地址：0x17a19a
 // 组件：libdashclustoractivity.so

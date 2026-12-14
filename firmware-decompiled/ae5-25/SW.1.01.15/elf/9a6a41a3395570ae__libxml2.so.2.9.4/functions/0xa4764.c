@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlValidateNMToken、xmlStrdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000a2390、FUN_000a2088、FUN_000a20cc、FUN_000a1cc4、xmlValidateNMToken，使用字符串 "Unimplemented block at %s:%d "，并访问全局量 DAT_000f7c68，按多分支选择处理路径。
 // 名称：FUN_000a4764
 // 地址：0xa4764
 // 组件：libxml2.so.2.9.4

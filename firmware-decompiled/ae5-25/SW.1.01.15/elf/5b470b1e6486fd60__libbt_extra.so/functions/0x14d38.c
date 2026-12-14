@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort、audio_track_pcm_cfg 的调用。
+// 功能：实现 bt_audio_track_create：中止执行流程或报告断言失败；调用 printf、abort、audio_track_pcm_cfg、audio_track_pcm_enable、audio_track_hfp_pcm_create，使用字符串 "[%s][%s][line is %d] CHECK_ASSERT is not succ…"，根据条件分支处理，返回处理结果。
 // 名称：bt_audio_track_create
 // 地址：0x14d38
 // 组件：libbt_extra.so

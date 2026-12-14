@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __usb_detect_quirks 的调用。
+// 功能：计算设备 quirks：先按静态 quirks 表匹配，若 HCD 也置位相关标志则再合并另一张表的结果并写入 dev->quirks。
 // 名称：usb_detect_quirks
 // 地址：0xc05ca87c
 // 组件：Linux

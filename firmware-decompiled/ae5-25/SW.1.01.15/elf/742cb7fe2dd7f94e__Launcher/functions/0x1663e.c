@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::isShared、QArrayData::detachFlags 的调用。
+// 功能：QByteArray 写时复制：数据被共享或偏移异常时重新分配并复制原内容。
 // 名称：detach
 // 地址：0x1663e
 // 组件：Launcher

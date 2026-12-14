@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：/proc/scsi/sg/version 显示：输出 sg 驱动版本号 3.5.36 与日期 20140603。
 // 名称：sg_proc_seq_show_version
 // 地址：0xc05a5860
 // 组件：Linux

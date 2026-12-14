@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MaybeNewExtension 的调用。
+// 功能：实现 AddMessage：输出日志或调试信息；调用 google::protobuf::internal::ExtensionSet::AddMessage、MaybeNewExtension、operator_new、google::protobuf::RepeatedPtrField<google::protobuf::MessageLite>::TypeHandler>，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：AddMessage
 // 地址：0x5849c
 // 组件：libprotobuf.so.8.0.0

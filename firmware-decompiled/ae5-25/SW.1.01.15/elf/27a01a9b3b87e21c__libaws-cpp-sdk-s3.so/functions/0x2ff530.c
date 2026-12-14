@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a_1<Aws::S3::Model::ObjectIdentifier*,Aws::S3::Model::ObjectIdentifier*,std::allocator…：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::ObjectIdentifier> >、std::allocator<Aws::S3::Model::ObjectIdentifier>>、__addressof<Aws::S3::Model::ObjectIdentifi…
 // 名称：__relocate_a_1<Aws::S3::Model::ObjectIdentifier*,Aws::S3::Model::ObjectIdentifier*,std::allocator<Aws::S3::Model::ObjectIdentifier>>
 // 地址：0x2ff530
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ClassName_abi_cxx11_、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateParseFromMethods：解析输入并执行相应处理流程；调用 google::protobuf::compiler::java::MessageGenerator::GenerateParseFromMethods、ClassName_abi_cxx11_、google::protobuf::io::Printer::Print、parseFrom、parseDelimitedFrom，使用字符串 "public static $classname$ parseFrom( com.…
 // 名称：GenerateParseFromMethods
 // 地址：0x5b5b0
 // 组件：libprotoc.so.8.0.0

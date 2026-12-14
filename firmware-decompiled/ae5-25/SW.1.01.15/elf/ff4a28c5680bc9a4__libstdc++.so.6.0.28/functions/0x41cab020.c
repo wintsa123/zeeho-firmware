@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用内存屏障的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release，操作全局量 DAT_41d69c44、DAT_41d6ab00，根据条件分支处理，返回处理结果。
 // 名称：FUN_41cab020
 // 地址：0x41cab020
 // 组件：libstdc++.so.6.0.28

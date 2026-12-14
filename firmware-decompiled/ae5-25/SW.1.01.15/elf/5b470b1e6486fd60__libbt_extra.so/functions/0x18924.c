@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT_GL_Malloc、BT_GL_Free 的调用。
+// 功能：实现 pcmoutbuf_init：初始化、分配或创建对象并建立所需关联；调用 FUN_00018124、BT_GL_Malloc、BT_GL_Free、FUN_00018164，操作全局量 DAT_0002c328、DAT_0002c32c，根据条件分支处理。
 // 名称：pcmoutbuf_init
 // 地址：0x18924
 // 组件：libbt_extra.so

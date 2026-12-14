@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QEvent::QEvent、QCoreApplication::sendEvent 的调用。
+// 功能：实现 moveToThread_helper：复制、移动或整理数据；调用 QObjectPrivate::moveToThread_helper、QEvent::QEvent、QCoreApplication::sendEvent、FUN_415ae42c、FUN_415ae436，包含循环遍历，返回处理结果。
 // 名称：moveToThread_helper
 // 地址：0x415ad4dc
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、allocate 的调用。
+// 功能：申请一个 JSON map 节点：向 StlAllocator<_Rb_tree_node<pair<const string,JsonView>>> 请求 1 个节点的未初始化内存。
 // 名称：_M_get_node
 // 地址：0x3ebc6e
 // 组件：libaws-cpp-sdk-core.so

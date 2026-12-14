@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 const unsigned char* 区间复制构造到未初始化存储，返回目标区末尾迭代器。
 // 名称：uninitialized_copy<unsigned_char_const*,unsigned_char*>
 // 地址：0x36824e
 // 组件：libaws-cpp-sdk-core.so

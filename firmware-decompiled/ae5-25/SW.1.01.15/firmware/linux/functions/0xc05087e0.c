@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hash_walk_next 的调用。
+// 功能：把新的 sg 条目接入 hash walk：根据条目地址与长度设置当前映射地址、页内偏移和剩余长度。
 // 名称：hash_walk_new_entry
 // 地址：0xc05087e0
 // 组件：Linux

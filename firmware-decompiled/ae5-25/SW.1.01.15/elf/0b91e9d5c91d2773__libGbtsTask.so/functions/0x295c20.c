@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrHciUnregisterHandle、CsrHciSendUnregisterVendorSpecificEventHandlerCfm 的调用。
+// 功能：实现 CsrHciUnregisterVendorSpecificEventHandlerReqHandler：清理、释放相关资源或注销对象；调用 CsrHciUnregisterHandle、CsrHciSendUnregisterVendorSpecificEventHandlerCfm，读写参数对象字段。
 // 名称：CsrHciUnregisterVendorSpecificEventHandlerReqHandler
 // 地址：0x295c20
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：从握手输入读取对端 KEM 公钥并保存到连接
 // 名称：FUN_004b3a88
 // 地址：0x4b3a88
 // 组件：libaws-cpp-sdk-core.so

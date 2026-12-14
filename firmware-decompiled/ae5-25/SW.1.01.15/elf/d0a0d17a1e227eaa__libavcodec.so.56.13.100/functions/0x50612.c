@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、LZCOUNT 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003445c、FUN_00050d34、FUN_003e7d00、VectorSignedToFloat、LZCOUNT，使用字符串 "priv_tak_parse_streaminfo"，并访问全局量 LAB_000508fa，根据条件分支处理。
 // 名称：FUN_00050612
 // 地址：0x50612
 // 组件：libavcodec.so.56.13.100

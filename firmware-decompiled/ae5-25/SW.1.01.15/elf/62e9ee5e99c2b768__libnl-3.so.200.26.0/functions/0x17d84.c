@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_data、nla_len 的调用。
+// 功能：实现 nla_parse_nested：解析输入并执行相应处理流程；调用 nla_data、nla_len、nla_parse。
 // 名称：nla_parse_nested
 // 地址：0x17d84
 // 组件：libnl-3.so.200.26.0

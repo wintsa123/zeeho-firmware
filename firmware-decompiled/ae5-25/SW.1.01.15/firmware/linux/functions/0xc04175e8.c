@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_killable、init_wait_entry 的调用。
+// 功能：从 RPC FIFO 取一条消息：无锁时等待锁或超时，读取环形队列并递增读索引
 // 名称：rpc_fifo_get
 // 地址：0xc04175e8
 // 组件：Linux

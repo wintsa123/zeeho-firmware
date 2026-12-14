@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configListItem、QListData::dispose 的调用。
+// 功能：QList<configListItem*> 私有节点析构：逆序取出节点指针，非空时调用 configListItem 析构并按 0x2c 字节释放，最后释放 QList 数据块。
 // 名称：FUN_00119e92
 // 地址：0x119e92
 // 组件：libdashclustoractivity.so

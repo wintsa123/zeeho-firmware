@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、std::__throw_logic_error 的调用。
+// 功能：Json::Reader::getStructuredErrors，导出结构化错误列表。
 // 名称：getStructuredErrors
 // 地址：0x6dff8
 // 组件：libECSDKFramework.so

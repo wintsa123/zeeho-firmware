@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_sys_clock_get_ticks、aws_byte_cursor_from_buf 的调用。
+// 功能：解析 STS Web Identity 响应并生成凭证：响应缓冲非空时读取系统时钟计算过期时间（当前+900 秒）、XML 解析填充凭证字段，要求 AccessKeyId/SecretAccessKey 存在后创建 aws_credentials；失败将上下文错误码置 0x1810。
 // 名称：FUN_0041acfc
 // 地址：0x41acfc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x68 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02de0d7e、FUN_ram_02e6c046、FUN_ram_02d114ec、FUN_ram_02d10ba6、FUN_ram_02de15ea，使用字符串 "genie_id3 asf song2: "，并访问全局量 DAT_ram_02ea6880，根据条件分支处理。
 // 名称：FUN_ram_02de2a8e
 // 地址：0x2de2a8e
 // 组件：eCos

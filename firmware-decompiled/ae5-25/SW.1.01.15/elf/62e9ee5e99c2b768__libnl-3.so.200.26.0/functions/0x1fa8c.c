@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、strlen 的调用。
+// 功能：实现 __str2flags：处理相关业务逻辑；调用 strchr、strlen、strncasecmp，操作全局量 LAB_0001faba、LAB_0001faf4，根据条件分支处理，包含循环遍历。
 // 名称：__str2flags
 // 地址：0x1fa8c
 // 组件：libnl-3.so.200.26.0

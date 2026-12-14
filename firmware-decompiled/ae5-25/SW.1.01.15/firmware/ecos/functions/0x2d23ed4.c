@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xff 写入 param_1 偏移 2 处的操作。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_ram_02d10b6c、FUN_ram_02e61d54、FUN_ram_02ddc4a2、FUN_ram_02e6ac52、FUN_ram_02e6a5da，使用字符串 "usb_port0_level"，并访问全局量 LAB_ram_02d23fc4，根据条件分支处理。
 // 名称：FUN_ram_02d23ed4
 // 地址：0x2d23ed4
 // 组件：eCos

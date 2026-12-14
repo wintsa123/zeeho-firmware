@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、iswalnum 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、iswalnum，操作全局量 LAB_41df2944、LAB_41df281e，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_41df25c4
 // 地址：0x41df25c4
 // 组件：libc-2.30.so

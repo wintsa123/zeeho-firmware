@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sm_io_capability_request_neg_rsp 的调用。
+// 功能：实现 CsrBtCmSmIoCapabilityRequestNegResHandler：处理相关业务逻辑；调用 dm_sm_io_capability_request_neg_rsp、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtCmSmIoCapabilityRequestNegResHandler
 // 地址：0x1a3020
 // 组件：libGbtsTask.so

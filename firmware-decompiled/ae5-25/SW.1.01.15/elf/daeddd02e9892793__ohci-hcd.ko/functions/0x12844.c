@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、dma_pool_free 的调用。
+// 功能：实现 ohci_endpoint_disable：清理、释放相关资源或注销对象；调用 disableIRQinterrupts、FUN_00012344、FUN_0001037c、dma_pool_free、dev_err，使用字符串 "(has tds)"，并访问全局量 LAB_00012868，根据条件分支处理。
 // 名称：ohci_endpoint_disable
 // 地址：0x12844
 // 组件：ohci-hcd.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uninitialized_copy<std::move_iterator<AlibabaCloud::OSS::InventoryOptionalField*>,AlibabaCloud::O…：复制、移动或整理数据；使用常量 0x001ea452。
 // 名称：uninitialized_copy<std::move_iterator<AlibabaCloud::OSS::InventoryOptionalField*>,AlibabaCloud::OSS::InventoryOptionalField*>
 // 地址：0x1ea43c
 // 组件：libalibabacloud-oss-cpp-sdk.so

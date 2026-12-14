@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 list_lru_walk_node、shrink_dentry_list 的调用。
+// 功能：按超级块回收 dentry：遍历 sb->s_dentry_lru（list_lru_walk_node）并 shrink_dentry_list，循环到无可回收项，过程中 cond_resched。
 // 名称：shrink_dcache_sb
 // 地址：0xc04a0e10
 // 组件：Linux

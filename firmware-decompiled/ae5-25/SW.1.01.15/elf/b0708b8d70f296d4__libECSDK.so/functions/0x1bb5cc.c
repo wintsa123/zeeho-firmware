@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_d2i 的调用。
+// 功能：实现 d2i_PKCS7_ENCRYPT：转换、编码或序列化数据；调用 ASN1_item_d2i，返回处理结果。
 // 名称：d2i_PKCS7_ENCRYPT
 // 地址：0x1bb5cc
 // 组件：libECSDK.so

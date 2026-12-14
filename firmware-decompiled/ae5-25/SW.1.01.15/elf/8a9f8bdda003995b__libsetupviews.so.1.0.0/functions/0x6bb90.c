@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::tr、SpHorStrButton::setDisplayString 的调用。
+// 功能：SetupView::refreshViewAll：用翻译文本刷新返回按钮与标题标签，再调用 refreshModel 重新加载列表并发出 changeLayoutSig。
 // 名称：refreshViewAll
 // 地址：0x6bb90
 // 组件：libsetupviews.so.1.0.0

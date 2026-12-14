@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::setParent 的调用。
+// 功能：实现 takeCentralWidget：处理相关业务逻辑；调用 QMainWindow::takeCentralWidget、FUN_418e52e2、QWidget::setParent、FUN_418e52e6，返回处理结果。
 // 名称：takeCentralWidget
 // 地址：0x418e3c42
 // 组件：libQt5Widgets.so.5.3.2

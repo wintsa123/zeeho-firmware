@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars 的调用。
+// 功能：gnu_cxx::__to_xstring 模板实例：用变长参数与回调（vsnprintf 类）格式化到栈缓冲，再构造 std::string 返回（长度>15 堆分配）。
 // 名称：__to_xstring<std::__cxx11::string,char>
 // 地址：0x338aa
 // 组件：libapis.so.1.0.0

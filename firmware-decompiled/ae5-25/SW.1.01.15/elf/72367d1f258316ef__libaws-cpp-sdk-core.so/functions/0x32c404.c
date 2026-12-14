@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：用发起请求的共享指针构造 StandardHttpResponse 并返回其共享指针
 // 名称：MakeShared<Aws::Http::Standard::StandardHttpResponse,std::shared_ptr<Aws::Http::HttpRequest>const&>
 // 地址：0x32c404
 // 组件：libaws-cpp-sdk-core.so

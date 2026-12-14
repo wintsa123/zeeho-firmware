@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Utils::StringUtils::ToLower_abi_cxx11_ 的调用。
+// 功能：AWSAuthV4Signer 的 ShouldSignHeader 实现：按签名器白名单/排除规则判断指定 HTTP 头是否参与规范化签名。
 // 名称：ShouldSignHeader
 // 地址：0x376160
 // 组件：libaws-cpp-sdk-core.so

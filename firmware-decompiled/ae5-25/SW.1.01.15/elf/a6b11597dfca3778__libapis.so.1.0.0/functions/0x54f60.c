@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、QString::QString 的调用。
+// 功能：解析 wpa_supplicant 扫描结果文件 /var/run/wpa_supplicant/<ifname>_scan_result，把每个 AP 的 bssid/ssid/频率/信号强度/加密能力组装为 WifiStaInfo 并追加或按更强的信号更新 this+0x54 映射中的列表，最后调用 staUpateNetworks 通知 UI。
 // 名称：scanStationNetwork
 // 地址：0x54f60
 // 组件：libapis.so.1.0.0

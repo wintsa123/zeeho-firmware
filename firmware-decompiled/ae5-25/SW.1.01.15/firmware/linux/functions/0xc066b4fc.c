@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 listening_get_next、established_get_first 的调用。
+// 功能：按序号取 /proc/net/tcp 条目：先遍历 listening 哈希，未命中再在 established 哈希中依次调用 established_get_next，返回第 idx 个匹配套接字。
 // 名称：tcp_get_idx
 // 地址：0xc066b4fc
 // 组件：Linux

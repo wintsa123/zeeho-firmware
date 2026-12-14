@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、std::__cxx11::string::append 的调用。
+// 功能：实现 subscribe：中止执行流程或报告断言失败；调用 splus_pps::SubscriberImpl::subscribe、__assert_fail、pthread_mutex_lock、std::__cxx11::string::append、sprintf，使用字符串 "notifier!=NULL"，根据条件分支处理，读写参数对象字段。
 // 名称：subscribe
 // 地址：0x14614
 // 组件：libspluspps.so.2.0.2

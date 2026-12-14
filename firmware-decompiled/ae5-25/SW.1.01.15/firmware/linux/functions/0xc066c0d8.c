@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PDE_DATA、seq_open_net 的调用。
+// 功能：打开 /proc/net/tcp 序列文件：为 seq_file 绑定 TCP 的 seq_afinfo 与网络命名空间上下文。
 // 名称：tcp_seq_open
 // 地址：0xc066c0d8
 // 组件：Linux

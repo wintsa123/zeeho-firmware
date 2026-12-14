@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：统计任务 64 个信号的处理方式：遍历 task->sighand 的 sigaction 数组（每项 0x14 字节），处理器为 SIG_IGN(1) 时把对应信号位写入 param_2 位图，处理器非 SIG_IGN 且非 SIG_DFL(0) 时写入 param_3 位图，供 /proc/pid/status 输出 SigIgn/SigCgt。
 // 名称：collect_sigign_sigcatch
 // 地址：0xc04c7488
 // 组件：Linux

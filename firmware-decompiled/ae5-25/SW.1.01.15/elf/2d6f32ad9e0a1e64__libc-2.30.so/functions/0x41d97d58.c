@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigemptyset、sigaddset 的调用。
+// 功能：实现 sighold：处理相关业务逻辑；调用 sigemptyset、sigaddset、sigprocmask，根据条件分支处理，返回处理结果。
 // 名称：sighold
 // 地址：0x41d97d58
 // 组件：libc-2.30.so

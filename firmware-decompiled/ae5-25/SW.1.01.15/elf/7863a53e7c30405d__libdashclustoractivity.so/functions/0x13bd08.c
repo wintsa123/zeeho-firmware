@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem3 的调用。
+// 功能：RideSet::ReInit：IpcModule 存在时读取 setItem3 与 setItem4 当前报文，分别调用 slot_setItem3_updata、slot_setItem4_updata 刷新列表（setItem4 调用时带入 setItem3 的高字节）。
 // 名称：ReInit
 // 地址：0x13bd08
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、QMetaType::typeName 的调用。
+// 功能：QMetaTypeId<QList<int>>::qt_metatype_id：首次调用时用 QMetaType::typeName(2) 的类型名拼装 QList<int> 名称注册元类型（大小 4、标志 0x107）并登记转换器，返回并缓存 id。
 // 名称：qt_metatype_id
 // 地址：0x41fee9b4
 // 组件：libcomwidgets.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count 的调用。
+// 功能：计算两个纳秒 duration 的差：分别取 count 相减后构造 duration 返回。
 // 名称：operator-
 // 地址：0xc55de
 // 组件：libtesting-resources.so

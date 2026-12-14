@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、ConfigWord::isUnableFestival 的调用。
+// 功能：platformtheme::slots_InteractionEggs(int)：交互彩蛋索引接收槽；功能被禁用时打印 return 并返回；首次由 DAT_02135d15 标志从属性 persist.sys.interactionindex 读取值存入 this+0x5bc 并清标志；参数为 1 或 2 时把 1<<param 置入 this+0x5bc 位掩码、打印日志并将 QString::number 结果写回 persist.sys.interactionindex；最后 slot_checkEggsTimeout。
 // 名称：slots_InteractionEggs
 // 地址：0xd92e0
 // 组件：libdashclustoractivity.so

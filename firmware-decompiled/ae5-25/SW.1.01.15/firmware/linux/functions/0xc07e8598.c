@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/version 表项，输出内核版本与编译信息。
 // 名称：proc_version_init
 // 地址：0xc07e8598
 // 组件：Linux

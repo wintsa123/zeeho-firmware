@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDocGetRootElement 的调用。
+// 功能：实现 xmlSchemaValidateDoc：检查条件或比较数据并返回判断结果；调用 xmlDocGetRootElement、FUN_00088f10、FUN_0007bdf8，使用字符串 "The document has no document element"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlSchemaValidateDoc
 // 地址：0x891b8
 // 组件：libxml2.so.2.7.8

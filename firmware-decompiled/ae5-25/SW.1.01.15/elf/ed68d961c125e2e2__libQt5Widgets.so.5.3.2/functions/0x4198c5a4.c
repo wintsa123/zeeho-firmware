@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant 的调用。
+// 功能：实现 scrollMetric：处理相关业务逻辑；调用 QScrollerProperties::scrollMetric、QVariant::QVariant、FUN_4198c92c、FUN_4198c9ac，操作全局量 LAB_4198c65a、LAB_4198c65e，按多分支选择处理路径，读写参数对象字段。
 // 名称：scrollMetric
 // 地址：0x4198c5a4
 // 组件：libQt5Widgets.so.5.3.2

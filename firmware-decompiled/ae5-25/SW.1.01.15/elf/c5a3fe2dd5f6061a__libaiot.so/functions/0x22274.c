@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_rsa_public、mbedtls_rsa_private 的调用。
+// 功能：实现 mbedtls_rsa_rsaes_pkcs1_v15_decrypt：处理相关业务逻辑；调用 mbedtls_rsa_public、mbedtls_rsa_private、memcpy、mbedtls_platform_zeroize，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mbedtls_rsa_rsaes_pkcs1_v15_decrypt
 // 地址：0x22274
 // 组件：libaiot.so

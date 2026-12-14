@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpeername、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、getpeername、__errno_location、FUN_00046d4c、FUN_00020dc4，使用字符串 "getpeername() failed with errno %d: %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001bc5c
 // 地址：0x1bc5c
 // 组件：libcurl.so

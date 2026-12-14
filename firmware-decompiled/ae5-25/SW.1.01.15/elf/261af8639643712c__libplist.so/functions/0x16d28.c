@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 node_list_insert 的调用。
+// 功能：实现 node_insert：设置、写入或发送数据；调用 node_list_insert，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：node_insert
 // 地址：0x16d28
 // 组件：libplist.so

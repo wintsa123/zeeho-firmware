@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up 的调用。
+// 功能：断开数据报对端等待关系并唤醒写等待队列。
 // 名称：unix_dgram_peer_wake_disconnect_wakeup
 // 地址：0xc0694fb8
 // 组件：Linux

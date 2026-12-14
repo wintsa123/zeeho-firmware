@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_THREAD_run_once、ERR_put_error，使用字符串 "crypto/store/store_init.c"，并访问全局量 DAT_001de334，根据条件分支处理。
 // 名称：FUN_0014ff1c
 // 地址：0x14ff1c
 // 组件：libcrypto.so.1.1

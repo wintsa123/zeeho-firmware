@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::button_long_click_en：En 键长按动作；打日志后置 this[0x1ba]=1，若 *(this+0x48) 的 0x126 或 0x124 字节为 0 则调用 this+0x44 对象 vtable+0xf0；否则若该对象 0x120 字段==3 则再打日志并调用 BaseDialog::showDetails(*(this+0x48))。
 // 名称：button_long_click_en
 // 地址：0xfe7ec
 // 组件：libdashclustoractivity.so

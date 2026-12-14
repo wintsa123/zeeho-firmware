@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、HintPreloadData 的调用。
+// 功能：尝试获取活动超级块引用并持写锁：递增 s_count、down_write s_umount，若 SB_ACTIVE 且未 dying 返回持有对象，否则释放并销毁
 // 名称：grab_super
 // 地址：0xc049420c
 // 组件：Linux

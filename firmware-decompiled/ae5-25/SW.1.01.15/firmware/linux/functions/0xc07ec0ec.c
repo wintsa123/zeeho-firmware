@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的初始化路径（scsi_init_sysctl），调用 register_sysctl_table。
+// 功能：向内核 sysctl 注册 SCSI sysctl 表并保存句柄，注册失败返回 -ENOMEM。
 // 名称：scsi_init_sysctl
 // 地址：0xc07ec0ec
 // 组件：Linux

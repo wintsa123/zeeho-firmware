@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、AT_INDICATE 的调用。
+// 功能：AT_INDICATE_STAT 的 LE GATT 断连分支：构造 0xf 类事件结构并经 mBTGattCbk 上报 GATT 断连后再调用 AT_INDICATE 输出。
 // 名称：FUN_0003da28
 // 地址：0x3da28
 // 组件：libbt-ipc.so

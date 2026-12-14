@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsInvalid、cJSON_IsNumber 的调用。
+// 功能：判断 JSON 值是否为数字：无效节点返回 false，否则用 cJSON_IsNumber 判断并返回布尔结果。
 // 名称：aws_json_value_is_number
 // 地址：0x56879a
 // 组件：libaws-cpp-sdk-core.so

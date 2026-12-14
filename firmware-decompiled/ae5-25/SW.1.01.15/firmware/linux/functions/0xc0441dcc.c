@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_get_irq_data、warn_slowpath_fmt 的调用。
+// 功能：解除 virq 与 hwirq 的关联：删除 radix 映射、同步中断、重置 irq_data 并清空 chip，无效 virq 时告警
 // 名称：irq_domain_disassociate
 // 地址：0xc0441dcc
 // 组件：Linux

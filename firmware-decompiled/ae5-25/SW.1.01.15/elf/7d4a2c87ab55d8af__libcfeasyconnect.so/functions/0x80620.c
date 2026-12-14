@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、memcpy 的调用。
+// 功能：QList<int> 扩容分离辅助：QListData::detach_grow 扩容并 memcpy 搬移前后两段元素，返回新元素地址。
 // 名称：detach_helper_grow
 // 地址：0x80620
 // 组件：libcfeasyconnect.so

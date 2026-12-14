@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::future_category、error_code::error_code 的调用。
+// 功能：由 std::future_errc 构造 error_code：取 future_category() 与枚举值构造 std::error_code。
 // 名称：make_error_code
 // 地址：0x3fb2d4
 // 组件：libaws-cpp-sdk-core.so

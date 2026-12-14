@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrMblkDestroy 的调用。
+// 功能：实现 CsrBtCmL2caDataWriteReqHandler：设置、写入或发送数据；调用 CsrCmnListSearch、CsrMblkDestroy、FUN_001ab770、snprintf、CsrGeneralExceptionWithInfo，使用字符串 "Tx REQ flow control connectind:0x%x violated …"，并访问全局量 DAT_003157dc，根据条件分支处理。
 // 名称：CsrBtCmL2caDataWriteReqHandler
 // 地址：0x1abaf0
 // 组件：libGbtsTask.so

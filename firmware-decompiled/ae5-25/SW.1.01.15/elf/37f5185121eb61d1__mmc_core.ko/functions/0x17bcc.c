@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__mmc_claim_host 的调用。
+// 功能：实现 mmc_sdio_resume：处理相关业务逻辑；调用 software_udf、__mmc_claim_host、mmc_power_up、__pm_runtime_disable、__pm_runtime_set_status，操作全局量 LAB_00017c80、LAB_00017bf8，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_sdio_resume
 // 地址：0x17bcc
 // 组件：mmc_core.ko

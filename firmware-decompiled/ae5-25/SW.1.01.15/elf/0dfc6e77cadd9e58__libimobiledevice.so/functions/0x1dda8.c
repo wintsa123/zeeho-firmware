@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debug_info_real、property_list_service_receive_plist_with_timeout 的调用。
+// 功能：实现 webinspector_receive_with_timeout：查询、读取或获取所需数据；调用 debug_info_real、property_list_service_receive_plist_with_timeout、plist_free、plist_dict_get_item、plist_get_data_val，使用字符串 "webinspector_receive_with_timeout"，并访问全局量 LAB_0001ddfa，根据条件分支处理。
 // 名称：webinspector_receive_with_timeout
 // 地址：0x1dda8
 // 组件：libimobiledevice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__nss_next2 的调用。
+// 功能：实现 ether_ntohost：处理相关业务逻辑；调用 FUN_41e1eb40、coprocessor_movefromRt、__nss_next2、strcpy，使用字符串 "getntohost_r"，并访问全局量 DAT_41e639fc，根据条件分支处理。
 // 名称：ether_ntohost
 // 地址：0x41e15874
 // 组件：libc-2.30.so

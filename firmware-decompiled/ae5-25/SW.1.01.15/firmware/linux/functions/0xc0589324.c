@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memchr、mutex_lock 的调用。
+// 功能：写入 runtime PM control：解析 auto 调用 pm_runtime_allow，其他值调用 pm_runtime_forbid 禁止自动挂起。
 // 名称：control_store
 // 地址：0xc0589324
 // 组件：Linux

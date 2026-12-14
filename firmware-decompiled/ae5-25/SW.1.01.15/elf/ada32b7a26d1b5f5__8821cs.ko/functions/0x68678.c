@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 match_mstat_sniff_rules、printk 的调用。
+// 功能：实现 dbg_rtw_napi_gro_receive：查询、读取或获取所需数据；调用 match_mstat_sniff_rules、printk、napi_gro_receive、rtw_mstat_update，使用字符串 "%s%sRTW: DBG_MEM_ALLOC %s:%d %s, truesize=%u "，根据条件分支处理，读写参数对象字段。
 // 名称：dbg_rtw_napi_gro_receive
 // 地址：0x68678
 // 组件：8821cs.ko

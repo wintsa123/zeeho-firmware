@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_000536a4 的操作。
+// 功能：实现 mbedtls_platform_set_calloc_free：清理、释放相关资源或注销对象；操作全局量 DAT_000536a4、DAT_000536a8，返回处理结果。
 // 名称：mbedtls_platform_set_calloc_free
 // 地址：0x236c0
 // 组件：libaiot.so

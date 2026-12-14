@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CodeGeneratorRequest::CodeGeneratorRequest、google::protobuf::Message::ParseFromFileDescriptor 的调用。
+// 功能：实现 PluginMain：处理相关业务逻辑；调用 google::protobuf::compiler::PluginMain、CodeGeneratorRequest::CodeGeneratorRequest、google::protobuf::Message::ParseFromFileDescriptor、google::protobuf::DescriptorPool::DescriptorPool、google::protobuf::DescriptorPool::BuildFile，使用字符串…
 // 名称：PluginMain
 // 地址：0x3d0d8
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_push_exthdr 的调用。
+// 功能：在分片报文中压入需保留的IPv6扩展选项：调用ipv6_push_exthdr写入目的、逐跳与路由头。
 // 名称：ipv6_push_frag_opts
 // 地址：0xc06b824c
 // 组件：Linux

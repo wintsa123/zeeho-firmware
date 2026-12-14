@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtGattStdCfmSend 的调用。
+// 功能：实现 CsrBtGattUnregisterCfmHandler：清理、释放相关资源或注销对象；调用 CsrCmnListSearch、CsrBtGattStdCfmSend、CsrStateEventExceptionWithInfo、CsrCmnListElementRemove、CsrBtGattQueueRestoreHandler，使用字符串 "CSR_BT_GATT_UNREGISTER_REQ no appElement"，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattUnregisterCfmHandler
 // 地址：0x2e1fc4
 // 组件：libGbtsTask.so

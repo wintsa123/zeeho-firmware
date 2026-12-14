@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate_buckets、_M_begin 的调用。
+// 功能：重建 unordered_set<string> 的桶数组：先分配新桶并清零，再遍历现有结点按新桶数重新计算桶索引并重建链表头。
 // 名称：_M_rehash_aux
 // 地址：0xd5182
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、std::string::copy 的调用。
+// 功能：实现 __moneypunct_fill_cache<char,false>：处理相关业务逻辑；调用 block、std::__facet_shims::__moneypunct_fill_cache<char, false>、std::__facet_shims::__moneypunct_fill_cache<char,false>、operator_new__、std::string::copy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__moneypunct_fill_cache<char,false>
 // 地址：0x41cbe488
 // 组件：libstdc++.so.6.0.28

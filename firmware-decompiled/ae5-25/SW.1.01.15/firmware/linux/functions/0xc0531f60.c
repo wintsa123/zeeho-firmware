@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、printk_deferred 的调用。
+// 功能：限速打印接口：按时间间隔与突发计数决定是否输出日志
 // 名称：___ratelimit
 // 地址：0xc0531f60
 // 组件：Linux

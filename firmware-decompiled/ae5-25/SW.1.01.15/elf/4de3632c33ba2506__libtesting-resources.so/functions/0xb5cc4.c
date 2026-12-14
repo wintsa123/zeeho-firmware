@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：遍历所有测试套件和测试，按过滤器匹配结果输出待运行测试列表。
 // 名称：ListTestsMatchingFilter
 // 地址：0xb5cc4
 // 组件：libtesting-resources.so

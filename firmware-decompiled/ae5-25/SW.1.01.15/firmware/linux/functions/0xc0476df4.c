@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched、pfn_valid 的调用。
+// 功能：重置 zone 的隔离适应状态：按 pageblock 扫描有效页 PFN，设置跳过的 pageblock 标志。
 // 名称：__reset_isolation_suitable
 // 地址：0xc0476df4
 // 组件：Linux

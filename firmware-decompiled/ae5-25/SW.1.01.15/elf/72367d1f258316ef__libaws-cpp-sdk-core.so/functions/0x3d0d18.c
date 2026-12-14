@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：比较两个 map<string,string> 的 const_iterator 区间是否逐元素相等（std::__equal<false>::equal 调用元素 operator==）。
 // 名称：equal<std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
 // 地址：0x3d0d18
 // 组件：libaws-cpp-sdk-core.so

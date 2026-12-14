@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、strcmp 的调用。
+// 功能：实现 phydm_fw_debug_trace：输出日志或调试信息；调用 memset、sscanf、strcmp、snprintf、phydm_fw_trace_en_h2c，使用字符串 "%d"，并访问全局量 LAB_000cb22a，根据条件分支处理。
 // 名称：phydm_fw_debug_trace
 // 地址：0xcb154
 // 组件：8733bs.ko

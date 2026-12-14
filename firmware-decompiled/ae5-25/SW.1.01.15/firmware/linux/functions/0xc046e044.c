@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zone_balanced、__wake_up 的调用。
+// 功能：判断是否需要唤醒 kswapd：比较 zone 空闲页与水位，必要时调用 __wake_up 唤醒。
 // 名称：wakeup_kswapd
 // 地址：0xc046e044
 // 组件：Linux

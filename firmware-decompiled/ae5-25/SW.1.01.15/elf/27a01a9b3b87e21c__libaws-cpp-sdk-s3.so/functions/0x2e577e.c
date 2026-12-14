@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_move_if_noexcept_a<Aws::S3::Model::RoutingRule*,Aws::S3::Model::RoutingRule*,std:…：复制、移动或整理数据；调用 std::allocator<Aws::S3::Model::RoutingRule> >、std::allocator<Aws::S3::Model::RoutingRule>>、std::move_iterator<Aws::S3::Model::RoutingRule*>>。
 // 名称：__uninitialized_move_if_noexcept_a<Aws::S3::Model::RoutingRule*,Aws::S3::Model::RoutingRule*,std::allocator<Aws::S3::Model::RoutingRule>>
 // 地址：0x2e577e
 // 组件：libaws-cpp-sdk-s3.so

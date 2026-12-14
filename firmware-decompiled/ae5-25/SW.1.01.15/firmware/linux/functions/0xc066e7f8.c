@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、capable 的调用。
+// 功能：sysctl 设置默认拥塞控制：按名称查找或自动加载模块，替换默认算法指针并更新模块引用，名称不变时直接成功返回。
 // 名称：tcp_set_default_congestion_control
 // 地址：0xc066e7f8
 // 组件：Linux

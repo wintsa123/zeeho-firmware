@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_partial、CARRY4 的调用。
+// 功能：BPF 重定向核心：校验并处理 skb 的校验和/共享状态，按 flags 判断 ingress（dev_forward_skb/netif_rx）或 egress（dev_queue_xmit），检查设备可转发性并清理包；失败释放 skb 并返回错误码。
 // 名称：__bpf_redirect
 // 地址：0xc0637858
 // 组件：Linux

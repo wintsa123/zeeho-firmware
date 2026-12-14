@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、查找字符串中的字符的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 block、FUN_000252ba、FUN_000204c8、driver、ctrl_interface，使用字符串 "Override interface parameter: driver (\'%s\' …"，并访问全局量 LAB_000cd624，根据条件分支处理。
 // 名称：FUN_000cd460
 // 地址：0xcd460
 // 组件：wpa_supplicant

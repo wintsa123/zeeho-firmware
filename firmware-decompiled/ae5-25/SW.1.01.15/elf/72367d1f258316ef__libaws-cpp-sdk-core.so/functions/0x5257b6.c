@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_error_get_type、__tls_get_addr 的调用。
+// 功能：s2n 内部辅助逻辑：入参 param_1、param_2，主要调用 s2n_error_get_type、FUN_005224f8、FUN_004fbab4，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_error_get_alert
 // 地址：0x5257b6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、FUN_001cc9b8、memset、FUN_002c2348，使用字符串 "Could not find ref with POC %d "，并访问全局量 LAB_001ccb26，根据条件分支处理。
 // 名称：FUN_001ccacc
 // 地址：0x1ccacc
 // 组件：libavcodec.so.56.13.100

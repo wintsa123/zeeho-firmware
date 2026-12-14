@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 I_BDEV、blk_get_backing_dev_info 的调用。
+// 功能：页被清理时的统计回退：按页所在 memcg/wb 扣除脏页计数并更新 bdi 统计。
 // 名称：account_page_cleaned
 // 地址：0xc046a73c
 // 组件：Linux

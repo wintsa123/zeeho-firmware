@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、ODM_delay_us 的调用。
+// 功能：实现 _dpk_timing_sync_report_8733b：执行同步、等待或加解锁操作；调用 odm_get_bb_reg、ODM_delay_us、printk、odm_write_1byte，使用字符串 "%s%sRTW: [RF] [DPK] timing sync over 20ms!! "，并访问全局量 LAB_00109556，根据条件分支处理。
 // 名称：_dpk_timing_sync_report_8733b
 // 地址：0x1094b6
 // 组件：8733bs.ko

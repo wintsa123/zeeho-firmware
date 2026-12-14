@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_proc_doulongvec_minmax 的调用。
+// 功能：毫秒 jiffies 版 ulong 向量处理：按 100/1000 比例调用 __do_proc_doulongvec_minmax。
 // 名称：proc_doulongvec_ms_jiffies_minmax
 // 地址：0xc0422c8c
 // 组件：Linux

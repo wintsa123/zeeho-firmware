@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 service_utils::Uevent::findParam、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 service_utils::Uevent::findParam、__android_log_print、strcmp、android::String8::String8、android::String8::append，使用字符串 "VolumeDetector"，并访问全局量 LAB_00025b54，按多分支选择处理路径。
 // 名称：FUN_00025a3c
 // 地址：0x25a3c
 // 组件：device_server

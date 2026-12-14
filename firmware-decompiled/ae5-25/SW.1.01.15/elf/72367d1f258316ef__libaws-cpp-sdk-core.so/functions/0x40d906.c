@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_append_encoding_uri_param、aws_byte_cursor_from_buf 的调用。
+// 功能：对一个查询参数键值进行 URI 编码、追加 "key=value" 到缓冲并写入签名结果的 query property 列表。
 // 名称：FUN_0040d906
 // 地址：0x40d906
 // 组件：libaws-cpp-sdk-core.so

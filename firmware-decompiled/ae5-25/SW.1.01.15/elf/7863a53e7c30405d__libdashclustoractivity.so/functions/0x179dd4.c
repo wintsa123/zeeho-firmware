@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getWidth 的调用。
+// 功能：MMask_mask：尝试 4 种 Micro QR 掩码，写格式信息后统计最右列与最下行暗模块数并组合评分，返回评分最高的矩阵。
 // 名称：MMask_mask
 // 地址：0x179dd4
 // 组件：libdashclustoractivity.so

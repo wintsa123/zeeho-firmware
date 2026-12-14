@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：处理 BLE 地址匹配触发字节：高半字节为 1 时触发前轮设备适配，低半字节为 1 时触发后轮设备适配。
 // 名称：dashclustorModule_triBleAddrMatch
 // 地址：0x2e408
 // 组件：libdashclustormodule.so

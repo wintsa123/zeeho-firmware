@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kobject_get_path 的调用。
+// 功能：构造并广播 kobject uevent：填充 ACTION/DEVPATH/SUBSYSTEM 环境变量并发送 netlink 消息
 // 名称：kobject_uevent_env
 // 地址：0xc0530378
 // 组件：Linux

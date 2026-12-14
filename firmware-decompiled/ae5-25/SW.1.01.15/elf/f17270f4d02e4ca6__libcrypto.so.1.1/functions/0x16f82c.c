@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、strlen 的调用。
+// 功能：实现 SXNET_add_id_INTEGER：设置、写入或发送数据；调用 ERR_put_error、strlen、SXNET_new、ASN1_INTEGER_set、SXNET_get_id_INTEGER，使用字符串 "crypto/x509v3/v3_sxnet.c"，并访问全局量 LAB_0016f908，根据条件分支处理。
 // 名称：SXNET_add_id_INTEGER
 // 地址：0x16f82c
 // 组件：libcrypto.so.1.1

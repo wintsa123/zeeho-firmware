@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilRfcConCancel、CsrBtUtilBllFreeLinkedList 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrBtUtilRfcConCancel、CsrBtUtilBllFreeLinkedList、CsrPmemAlloc、__stack_chk_fail，操作全局量 LAB_0015b1ac，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0015b140
 // 地址：0x15b140
 // 组件：libGbtsTask.so

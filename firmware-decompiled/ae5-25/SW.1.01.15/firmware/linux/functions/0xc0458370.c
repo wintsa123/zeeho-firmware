@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：遍历 cgroup_taskset 的下一个任务：在当前 css_set 的任务链表中顺序取项，链表为空时切换到下一个 css_set；返回任务并输出其源/目标 cgroup 指针。
 // 名称：cgroup_taskset_next
 // 地址：0xc0458370
 // 组件：Linux

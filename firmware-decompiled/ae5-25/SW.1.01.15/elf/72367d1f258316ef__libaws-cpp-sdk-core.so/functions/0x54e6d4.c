@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：新建端点规则引擎，持有规则集与分区配置引用；入参 param_1、param_2、param_3，主要调用 aws_mem_calloc、aws_endpoints_ruleset_acquire、aws_partitions_config_acquire、aws_ref_count_init，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_rule_engine_new
 // 地址：0x54e6d4
 // 组件：libaws-cpp-sdk-core.so

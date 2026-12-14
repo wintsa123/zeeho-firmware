@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：vector<pair<char const*,string>>::_M_check_len：检查增长请求是否超过 max_size，否则以 max(size,1) 计算新容量并抛长度异常。
 // 名称：_M_check_len
 // 地址：0x9fd36
 // 组件：libtesting-resources.so

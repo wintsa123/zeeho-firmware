@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：xt policy match 的 checkentry：校验配置中至少选择了一种匹配条件（mode/tunnel/strict 等），检查 tunnel 模式下与 mode 互斥及最外层标记合法性，非法 printk 并返回 -EINVAL。
 // 名称：policy_mt_check
 // 地址：0xc064f564
 // 组件：Linux

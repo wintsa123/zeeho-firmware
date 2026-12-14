@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 blkid_probe_get_sectors：查询、读取或获取所需数据；读写参数对象字段，返回处理结果。
 // 名称：blkid_probe_get_sectors
 // 地址：0x1a92c
 // 组件：libblkid.so.1.1.0

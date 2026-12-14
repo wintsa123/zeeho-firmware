@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、rdpdu_struct 的调用。
+// 功能：实现 hcievt_array_deserialise：处理相关业务逻辑；调用 CsrPmemAlloc、memset、rdpdu_struct、num_octets_for_struct、hcievt_array_deserialise_got_count，根据条件分支处理，读写参数对象字段。
 // 名称：hcievt_array_deserialise
 // 地址：0x25408c
 // 组件：libGbtsTask.so

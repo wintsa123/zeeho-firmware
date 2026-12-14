@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_sign_ctx 的调用。
+// 功能：实现 X509_sign_ctx：转换、编码或序列化数据；调用 ASN1_item_sign_ctx，返回处理结果。
 // 名称：X509_sign_ctx
 // 地址：0x16145c
 // 组件：libcrypto.so.1.1

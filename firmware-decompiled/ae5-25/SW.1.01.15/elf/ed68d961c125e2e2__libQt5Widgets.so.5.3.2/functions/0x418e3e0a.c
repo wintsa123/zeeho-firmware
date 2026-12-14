@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41913442、FUN_4191344c。
+// 功能：实现 toolBarBreak：处理相关业务逻辑；调用 QMainWindow::toolBarBreak、FUN_41913442、FUN_4191344c、FUN_4191342a、FUN_41913434，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：toolBarBreak
 // 地址：0x418e3e0a
 // 组件：libQt5Widgets.so.5.3.2

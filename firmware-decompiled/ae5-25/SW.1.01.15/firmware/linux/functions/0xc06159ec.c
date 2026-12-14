@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、usb_interface_id 的调用。
+// 功能：绑定 NCM function：校验高速/全速配置，分配三个接口 ID，自动配置 IN/OUT/NOTIFY 端点，分配通知 request 及缓冲，设置网卡操作/tasklet/定时器并分配描述符，失败时回滚。
 // 名称：ncm_bind
 // 地址：0xc06159ec
 // 组件：Linux

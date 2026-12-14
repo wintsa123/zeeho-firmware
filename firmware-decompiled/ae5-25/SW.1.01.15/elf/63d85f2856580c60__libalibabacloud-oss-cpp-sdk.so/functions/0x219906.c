@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：实现 __get_helper<0u,std::thread::_State*,std::default_delete<std::thread::_State>>：查询、读取或获取所需数据；调用 std::default_delete<std::thread::_State> >、std::default_delete<std::thread::_State>>、_M_head。
 // 名称：__get_helper<0u,std::thread::_State*,std::default_delete<std::thread::_State>>
 // 地址：0x219906
 // 组件：libalibabacloud-oss-cpp-sdk.so

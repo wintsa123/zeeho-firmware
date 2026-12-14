@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_generate_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _gfortran_generate_error，操作全局量 DAT_000c49c4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00093930
 // 地址：0x93930
 // 组件：libgfortran.so.5.0.0

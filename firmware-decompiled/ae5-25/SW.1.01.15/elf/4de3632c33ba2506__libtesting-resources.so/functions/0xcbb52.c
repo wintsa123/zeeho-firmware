@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator、_S_check_init_len 的调用。
+// 功能：根据输入 C 字符串区间的长度一次性分配 vector<string> 的缓冲，再用 __uninitialized_copy_a 把每个 const char* 构造为 string。
 // 名称：_M_range_initialize<char_const*const*>
 // 地址：0xcbb52
 // 组件：libtesting-resources.so

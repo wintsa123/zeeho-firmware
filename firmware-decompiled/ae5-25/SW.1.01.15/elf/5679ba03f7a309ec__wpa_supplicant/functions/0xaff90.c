@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_get_error、ERR_error_string 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR_get_error、ERR_error_string、FUN_000204c8、free、strdup，使用字符串 "%s: Clearing pending SSL error: %s"，并访问全局量 LAB_000b0074，根据条件分支处理。
 // 名称：FUN_000aff90
 // 地址：0xaff90
 // 组件：wpa_supplicant

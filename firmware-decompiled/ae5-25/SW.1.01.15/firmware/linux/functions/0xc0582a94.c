@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：调整 component 匹配数组容量：按 0x14 字节/项重新分配并复制旧内容。
 // 名称：component_match_realloc.constprop.0
 // 地址：0xc0582a94
 // 组件：Linux

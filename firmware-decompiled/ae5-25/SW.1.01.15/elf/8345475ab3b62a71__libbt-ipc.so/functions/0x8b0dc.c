@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_available_read 的调用。
+// 功能：查询环形缓冲当前可写元素数。
 // 名称：WebRtc_available_write
 // 地址：0x8b0dc
 // 组件：libbt-ipc.so

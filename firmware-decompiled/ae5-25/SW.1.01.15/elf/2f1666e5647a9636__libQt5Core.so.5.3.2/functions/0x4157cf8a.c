@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 bVar1 ^ 1。
+// 功能：实现 columnCount：检查条件或比较数据并返回判断结果；调用 QAbstractListModel::columnCount、FUN_4157fc0e，返回处理结果。
 // 名称：columnCount
 // 地址：0x4157cf8a
 // 组件：libQt5Core.so.5.3.2

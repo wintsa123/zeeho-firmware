@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OCSP_resp_find、OCSP_resp_get0 的调用。
+// 功能：实现 OCSP_resp_find_status：查询、读取或获取所需数据；调用 OCSP_resp_find、OCSP_resp_get0、OCSP_single_get0_status，根据条件分支处理。
 // 名称：OCSP_resp_find_status
 // 地址：0x1229b4
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：收集参与一次 FAT 修改的 buffer_head 到数组（去重），供写回使用。
 // 名称：fat_collect_bhs
 // 地址：0xc04d8368
 // 组件：Linux

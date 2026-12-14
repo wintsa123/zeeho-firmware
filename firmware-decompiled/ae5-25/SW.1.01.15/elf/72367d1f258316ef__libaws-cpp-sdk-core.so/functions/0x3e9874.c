@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetDouble 的调用。
+// 功能：按键（const char*）从 JsonView 子对象读取 int 值；键不存在或类型不符时返回 0，否则经 AsInteger 转换。
 // 名称：GetInteger
 // 地址：0x3e9874
 // 组件：libaws-cpp-sdk-core.so

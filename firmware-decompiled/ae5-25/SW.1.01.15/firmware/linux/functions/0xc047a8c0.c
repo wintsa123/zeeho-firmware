@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__pte_alloc_kernel 的调用。
+// 功能：对内核虚拟区间 [addr,addr+size) 逐页应用回调：遍历 pgd/pud/pmd，必要时 __pte_alloc_kernel 分配页表，再对每个 PTE 调用 fn(pte,addr,remaining,data)，遇错误返回。
 // 名称：apply_to_page_range
 // 地址：0xc047a8c0
 // 组件：Linux

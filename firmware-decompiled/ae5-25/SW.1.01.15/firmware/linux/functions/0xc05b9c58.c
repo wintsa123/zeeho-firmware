@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0xffffffb4。
+// 功能：判断 hub 端口是否需要 warm reset：依据端口特性与设备连接状态返回标志。
 // 名称：hub_port_warm_reset_required
 // 地址：0xc05b9c58
 // 组件：Linux

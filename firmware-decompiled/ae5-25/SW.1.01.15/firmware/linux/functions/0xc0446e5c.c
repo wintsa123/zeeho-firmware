@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：clock_nanosleep 被信号打断后的重启处理：恢复剩余时间并重新进入睡眠，异常时告警
 // 名称：clock_nanosleep_restart
 // 地址：0xc0446e5c
 // 组件：Linux

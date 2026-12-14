@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CRYPTO_THREADID_cpy：处理相关业务逻辑；对传入参数执行基本运算并返回结果。
 // 名称：CRYPTO_THREADID_cpy
 // 地址：0x1bdd58
 // 组件：libECSDK.so

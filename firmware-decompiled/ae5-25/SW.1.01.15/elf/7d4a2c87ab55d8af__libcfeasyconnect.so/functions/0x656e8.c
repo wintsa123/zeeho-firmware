@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、QString::fromLocal8Bit 的调用。
+// 功能：BaseWidget::arrayToQString：把指定长度的 char 字节数组拷贝为 QByteArray，取其数据指针在首个 NUL 或长度处截断，再经 QString::fromLocal8Bit 转为 QString；数组为空或长度<1 时返回空串。
 // 名称：arrayToQString
 // 地址：0x656e8
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：AVDTP 输出接口的占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BTAudioMgr_AvdtpOutput
 // 地址：0x37b68
 // 组件：libbt-ipc.so

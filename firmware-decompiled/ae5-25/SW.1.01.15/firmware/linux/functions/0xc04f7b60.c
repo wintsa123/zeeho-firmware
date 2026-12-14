@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的初始化路径（yaffs_init_raw_tnodes_and_objs），调用 software_udf、kmem_cache_alloc。
+// 功能：初始化 raw tnode/对象池：申请 dev+0x15c 描述结构，置各链表头与计数初值，并初始化空闲链为自环。
 // 名称：yaffs_init_raw_tnodes_and_objs
 // 地址：0xc04f7b60
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、scsi_cmd_get_serial 的调用。
+// 功能：SCSI 命令入队：无当前命令时保存 scsi_cmnd 并唤醒控制线程；设备挂起或离线时返回相应状态，特殊 USB 命令直接置结果并完成。
 // 名称：queuecommand
 // 地址：0xc05cc8c4
 // 组件：Linux

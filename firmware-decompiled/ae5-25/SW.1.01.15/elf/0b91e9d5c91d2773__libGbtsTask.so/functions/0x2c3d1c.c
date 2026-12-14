@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattUtilCreatePrimaryServiceWith16BitUuid、CsrBtGattUtilCreateCharacDefinitionWith16BitUuid 的调用。
+// 功能：实现 CsrBtHogdAppCreateDb：初始化、分配或创建对象并建立所需关联；调用 CsrBtGattUtilCreatePrimaryServiceWith16BitUuid、CsrBtGattUtilCreateCharacDefinitionWith16BitUuid、CsrBtGattUtilCreateClientCharacConfiguration、CsrBtGattUtilCreateDbEntryFromUuid16、__stack_chk_fail，操作全局量 DAT_004349…
 // 名称：CsrBtHogdAppCreateDb
 // 地址：0x2c3d1c
 // 组件：libGbtsTask.so

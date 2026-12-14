@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFactoryLoader::keyMap、QMapNodeBase::nextNode 的调用。
+// 功能：实现 keys：处理相关业务逻辑；调用 QStyleFactory::keys、FUN_41898c68、QFactoryLoader::keyMap、FUN_41898f30、QMapNodeBase::nextNode，使用字符串 "Windows"，并访问全局量 DAT_41a3a5e4，根据条件分支处理。
 // 名称：keys
 // 地址：0x41898d94
 // 组件：libQt5Widgets.so.5.3.2

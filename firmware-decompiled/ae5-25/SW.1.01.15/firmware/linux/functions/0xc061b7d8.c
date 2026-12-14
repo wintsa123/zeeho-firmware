@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 skb 的引用：引用未归零时递减计数并记录追踪点，归零后释放头状态与数据区并回收 skb 结构体。
 // 名称：consume_skb
 // 地址：0xc061b7d8
 // 组件：Linux

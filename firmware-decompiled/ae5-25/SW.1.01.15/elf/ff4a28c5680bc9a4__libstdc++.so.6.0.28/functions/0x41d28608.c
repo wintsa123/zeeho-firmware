@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod、VectorUnsignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __aeabi_idivmod、VectorUnsignedToFloat、std::__throw_bad_alloc，操作全局量 LAB_41d2865c、LAB_41d28a7c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41d28608
 // 地址：0x41d28608
 // 组件：libstdc++.so.6.0.28

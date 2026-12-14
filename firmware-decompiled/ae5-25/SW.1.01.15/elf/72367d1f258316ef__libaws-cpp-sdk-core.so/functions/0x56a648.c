@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_raise_error_private 的调用。
+// 功能：错误上报包装：记录传入错误码并统一返回 -1。
 // 名称：FUN_0056a648
 // 地址：0x56a648
 // 组件：libaws-cpp-sdk-core.so

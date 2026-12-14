@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_get_srtp_profiles、OPENSSL_sk_num 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_get_srtp_profiles、FUN_00023f2c、FUN_00023e74、OPENSSL_sk_num、OPENSSL_sk_value，使用字符串 "ssl/statem/extensions_clnt.c"，并访问全局量 LAB_0003d3f4，根据条件分支处理。
 // 名称：FUN_0003d3c0
 // 地址：0x3d3c0
 // 组件：libssl.so.1.1

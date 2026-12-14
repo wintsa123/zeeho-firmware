@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_out_of_sync、queue_work_on 的调用。
+// 功能：读取 CPU 当前频率的内部实现：调用驱动 get 回调，若与 policy->cur 不一致则标记失步并调度工作队列更新。
 // 名称：__cpufreq_get
 // 地址：0xc05f183c
 // 组件：Linux

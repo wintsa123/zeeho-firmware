@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tasklet_init 的调用。
+// 功能：初始化 TCP 延迟处理 tasklet，注册回调函数。
 // 名称：tcp_tasklet_init
 // 地址：0xc07ef4ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CMS_sign 的调用。
+// 功能：实现 CMS_sign_receipt：转换、编码或序列化数据；调用 ERR_put_error、CMS_sign、OBJ_nid2obj、CMS_set1_eContentType、CMS_add1_signer，使用字符串 "crypto/cms/cms_smime.c"，并访问全局量 LAB_000a0a9e，根据条件分支处理。
 // 名称：CMS_sign_receipt
 // 地址：0xa0a48
 // 组件：libcrypto.so.1.1

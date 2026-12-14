@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_iformat_next、av_match_name 的调用。
+// 功能：实现 av_find_input_format：转换、编码或序列化数据；调用 av_iformat_next、av_match_name，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：av_find_input_format
 // 地址：0x3e4f4
 // 组件：libavformat.so.56.15.102

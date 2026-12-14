@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::IsBtServiceEable、BlueToothModule::btGetVersion 的调用。
+// 功能：api_btphone_getVersion，模块存在且蓝牙服务启用时查询蓝牙版本到输出缓冲区并打印该版本字符串。
 // 名称：api_btphone_getVersion
 // 地址：0x31a7c
 // 组件：libdashclustormodule.so

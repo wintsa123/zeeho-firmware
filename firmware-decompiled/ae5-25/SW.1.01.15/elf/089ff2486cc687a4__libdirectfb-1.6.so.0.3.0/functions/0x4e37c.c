@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 card + 0x78 处的函数指针间接调用。
+// 功能：实现 dfb_gfxcard_flush_texture_cache：复制、移动或整理数据；根据条件分支处理，读写参数对象字段，使用常量 0x0004e39a，反编译提示：通过 card + 0x78 处的函数指针间接调用。
 // 名称：dfb_gfxcard_flush_texture_cache
 // 地址：0x4e37c
 // 组件：libdirectfb-1.6.so.0.3.0

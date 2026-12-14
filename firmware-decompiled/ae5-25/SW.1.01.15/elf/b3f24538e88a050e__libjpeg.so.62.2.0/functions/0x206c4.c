@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_set_quality、jpeg_alloc_huff_table 的调用。
+// 功能：实现 jpeg_set_defaults：设置、写入或发送数据；调用 jpeg_set_quality、jpeg_alloc_huff_table、memset、memcpy、SUB168，操作全局量 DAT_00044e3c、DAT_00044f08，按多分支选择处理路径，读写参数对象字段。
 // 名称：jpeg_set_defaults
 // 地址：0x206c4
 // 组件：libjpeg.so.62.2.0

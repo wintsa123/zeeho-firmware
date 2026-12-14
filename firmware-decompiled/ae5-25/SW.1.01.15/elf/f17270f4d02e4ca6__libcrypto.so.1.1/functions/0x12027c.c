@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_strnlen、CRYPTO_malloc 的调用。
+// 功能：实现 CRYPTO_strndup：处理相关业务逻辑；调用 OPENSSL_strnlen、CRYPTO_malloc、memcpy，根据条件分支处理，返回处理结果。
 // 名称：CRYPTO_strndup
 // 地址：0x12027c
 // 组件：libcrypto.so.1.1

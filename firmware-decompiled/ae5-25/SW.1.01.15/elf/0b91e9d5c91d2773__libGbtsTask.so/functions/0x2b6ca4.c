@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 CsrMemCpyDes：处理相关业务逻辑；调用 memcpy、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrMemCpyDes
 // 地址：0x2b6ca4
 // 组件：libGbtsTask.so

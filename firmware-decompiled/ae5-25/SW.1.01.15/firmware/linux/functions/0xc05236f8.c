@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、arm_copy_from_user 的调用。
+// 功能：处理 BLKPG 分区 ioctl：检查 CAP_SYS_ADMIN，复制 blkpg_ioctl_arg，按 ADD/DEL/RESIZE 分支操作分区表并同步、失效缓存。
 // 名称：blkpg_ioctl
 // 地址：0xc05236f8
 // 组件：Linux

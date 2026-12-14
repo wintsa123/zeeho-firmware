@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_index_search_timestamp、SBORROW4 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_index_search_timestamp、SBORROW4、av_log、abort、FUN_0009ec1c，使用字符串 "Assertion %s failed at %s:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0009f080
 // 地址：0x9f080
 // 组件：libavformat.so.56.15.102

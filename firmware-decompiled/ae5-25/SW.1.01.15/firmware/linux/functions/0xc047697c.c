@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__kmem_cache_alias 的调用。
+// 功能：创建 kmem_cache：先查可合并别名，否则分配名称与缓存结构调用 __kmem_cache_create，失败 panic 提示。
 // 名称：kmem_cache_create
 // 地址：0xc047697c
 // 组件：Linux

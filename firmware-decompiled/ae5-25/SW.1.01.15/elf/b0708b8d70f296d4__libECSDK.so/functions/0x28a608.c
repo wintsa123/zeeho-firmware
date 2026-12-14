@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 seekoff：处理相关业务逻辑；调用 std::streambuf::seekoff，读写参数对象字段，返回处理结果。
 // 名称：seekoff
 // 地址：0x28a608
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_log 的调用。
+// 功能：实现 avfilter_get_audio_buffer_ref_from_arrays_channels：中止执行流程或报告断言失败；调用 av_mallocz、av_log、abort、av_get_channel_layout_nb_channels、av_sample_fmt_is_planar，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 LAB_000348a0，根据条件分支处理。
 // 名称：avfilter_get_audio_buffer_ref_from_arrays_channels
 // 地址：0x3474c
 // 组件：libavfilter.so.5.2.103

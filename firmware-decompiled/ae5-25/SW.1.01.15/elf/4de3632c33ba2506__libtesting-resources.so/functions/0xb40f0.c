@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::listeners 的调用。
+// 功能：返回测试事件监听器集合（委托给 UnitTestImpl::listeners）。
 // 名称：listeners
 // 地址：0xb40f0
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 esp_input_restore_header、esp_input_done 的调用。
+// 功能：ESN模式ESP输入完成回调：恢复头部后调用esp_input_done继续处理。
 // 名称：esp_input_done_esn
 // 地址：0xc06860ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 thunk_FUN_000185ac：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_00018690、FUN_0001b27c，使用字符串 "UndefinedBehaviorSanitizer"，并访问全局量 DAT_00057d04，根据条件分支处理。
 // 名称：thunk_FUN_000185ac
 // 地址：0x1863c
 // 组件：libubsan.so.1.0.0

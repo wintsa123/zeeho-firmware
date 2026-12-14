@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x381 写入 iVar3 偏移 4 处的操作。
+// 功能：实现 sm_af_kill_request：处理相关业务逻辑；调用 FUN_00264f5c、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：sm_af_kill_request
 // 地址：0x265b10
 // 组件：libGbtsTask.so

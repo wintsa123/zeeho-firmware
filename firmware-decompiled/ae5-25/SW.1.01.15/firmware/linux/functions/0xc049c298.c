@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_flags、filename_parentat 的调用。
+// 功能：unlink/unlinkat(2) 实现：getname_flags 取路径，filename_parentat 定位父目录，加目录锁后 __lookup_hash 取 dentry；按 AT_REMOVEDIR 走 vfs_rmdir 或走 vfs_unlink/__break_lease，随后 dput/iput、释放锁与 name。
 // 名称：do_unlinkat
 // 地址：0xc049c298
 // 组件：Linux

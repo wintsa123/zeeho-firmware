@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opus_packet_pad 的调用。
+// 功能：实现 opus_multistream_packet_pad：处理相关业务逻辑；调用 FUN_0003044c、opus_packet_pad，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：opus_multistream_packet_pad
 // 地址：0x36360
 // 组件：libopus.so.0.5.3

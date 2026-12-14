@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在移动构造不抛异常或不可拷贝时把区间元素搬到未初始化存储
 // 名称：__uninitialized_move_if_noexcept_a<std::__cxx11::string*,std::__cxx11::string*,std::allocator<std::__cxx11::string>>
 // 地址：0x3261f2
 // 组件：libaws-cpp-sdk-core.so

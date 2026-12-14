@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_lookup 的调用。
+// 功能：根据 PF_KEY 消息查找对应的 xfrm_state：从扩展中取 SPI、地址族与目的地址(AF_INET取偏移0xc、AF_INET6取偏移0x10)，按 satype 表映射协议号，调用 xfrm_state_lookup(net, 0, daddr, spi, proto, family)；缺少 SPI 扩展、satype 越界或地址族不支持时返回NULL。
 // 名称：pfkey_xfrm_state_lookup.constprop.0
 // 地址：0xc06c7eac
 // 组件：Linux

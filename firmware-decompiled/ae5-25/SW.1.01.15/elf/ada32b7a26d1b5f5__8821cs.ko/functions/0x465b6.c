@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 trx_num_to_rf_type 的调用。
+// 功能：实现 rtw_restrict_trx_path_bmp_by_trx_num_lmt：处理相关业务逻辑；调用 FUN_00044b9c、trx_num_to_rf_type，操作全局量 LAB_000466b2，根据条件分支处理，包含循环遍历。
 // 名称：rtw_restrict_trx_path_bmp_by_trx_num_lmt
 // 地址：0x465b6
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：为 Aws::Utils::Crypto::CRC32C 创建 shared_ptr 并构造默认 Castagnoli CRC32C 校验器对象。
 // 名称：allocate_shared<Aws::Utils::Crypto::CRC32C,std::allocator<Aws::Utils::Crypto::CRC32C>>
 // 地址：0x3c1bcc
 // 组件：libaws-cpp-sdk-core.so

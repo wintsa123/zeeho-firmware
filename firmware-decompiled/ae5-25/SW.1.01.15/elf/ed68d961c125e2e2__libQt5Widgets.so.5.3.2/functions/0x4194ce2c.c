@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4194f64c、FUN_4194c498。
+// 功能：实现 itemAt：处理相关业务逻辑；调用 QTableWidget::itemAt、FUN_4194f64c、FUN_4194c498，读写参数对象字段，返回处理结果。
 // 名称：itemAt
 // 地址：0x4194ce2c
 // 组件：libQt5Widgets.so.5.3.2

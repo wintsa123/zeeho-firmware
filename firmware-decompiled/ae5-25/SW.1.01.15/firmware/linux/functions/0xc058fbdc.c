@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_write_file_bool、dev_warn 的调用。
+// 功能：写 cache_bypass 调试开关：加锁解析布尔值，切换时打印强制 bypass 告警并标记内核 taint。
 // 名称：regmap_cache_bypass_write_file
 // 地址：0xc058fbdc
 // 组件：Linux

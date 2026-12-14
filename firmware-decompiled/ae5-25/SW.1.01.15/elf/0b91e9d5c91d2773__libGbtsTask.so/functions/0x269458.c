@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy_unpack128、sm_acl_from_pairing 的调用。
+// 功能：实现 sm_process_pairing_information：解析输入并执行相应处理流程；调用 memcpy_unpack128、sm_acl_from_pairing、sm_pairing_failed、memset、__stack_chk_fail，操作全局量 LAB_0026954e、LAB_0026950e，根据条件分支处理，读写参数对象字段。
 // 名称：sm_process_pairing_information
 // 地址：0x269458
 // 组件：libGbtsTask.so

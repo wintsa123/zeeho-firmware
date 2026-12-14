@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN_00034170、FUN_0003cd9c、DNSServiceResolve、FUN_000313a0，使用字符串 "%3d: DNSServiceResolve(%##s) %s %s"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_00036ef8
 // 地址：0x36ef8
 // 组件：mdnsd

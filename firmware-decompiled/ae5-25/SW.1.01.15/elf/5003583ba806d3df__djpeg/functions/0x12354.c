@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、fclose 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fopen、fprintf、FUN_00012228、fclose、jpeg_add_quant_table，使用字符串 "Can\'t open table file %s "，并访问全局量 DAT_000260b0，根据条件分支处理。
 // 名称：FUN_00012354
 // 地址：0x12354
 // 组件：djpeg

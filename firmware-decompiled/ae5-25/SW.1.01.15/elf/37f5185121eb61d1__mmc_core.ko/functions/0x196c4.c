@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mmc_io_rw_direct 的调用。
+// 功能：实现 sdio_claim_irq：处理相关业务逻辑；调用 software_udf、mmc_io_rw_direct、warn_slowpath_null、kthread_create_on_node、wake_up_process，使用字符串 "drivers/mmc/core/sdio_irq.c"，根据条件分支处理，读写参数对象字段。
 // 名称：sdio_claim_irq
 // 地址：0x196c4
 // 组件：mmc_core.ko

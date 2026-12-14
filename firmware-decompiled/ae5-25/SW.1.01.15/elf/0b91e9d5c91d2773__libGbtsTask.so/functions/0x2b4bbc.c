@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 0x40 按位与的结果是否为零。
+// 功能：实现 CsrUtf8StrTruncate：处理相关业务逻辑；调用 __stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrUtf8StrTruncate
 // 地址：0x2b4bbc
 // 组件：libGbtsTask.so

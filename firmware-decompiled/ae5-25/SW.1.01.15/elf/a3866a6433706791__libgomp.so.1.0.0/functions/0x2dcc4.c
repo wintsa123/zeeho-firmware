@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 acc_update_self_async：设置、写入或发送数据；调用 block、FUN_0002cf8c、coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess，使用字符串 "[%p,%d] is not mapped"，并访问全局量 LAB_0002d120，根据条件分支处理。
 // 名称：acc_update_self_async
 // 地址：0x2dcc4
 // 组件：libgomp.so.1.0.0

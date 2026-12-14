@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevice::isOpen、QMessageLogger::warning 的调用。
+// 功能：实现 seek：处理相关业务逻辑；调用 QFileDevice::seek、QIODevice::isOpen、QMessageLogger::warning、FUN_415568ca、QIODevice::seek，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，读写参数对象字段。
 // 名称：seek
 // 地址：0x4155639a
 // 组件：libQt5Core.so.5.3.2

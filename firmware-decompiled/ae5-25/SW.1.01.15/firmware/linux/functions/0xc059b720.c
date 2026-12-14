@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 1。
+// 功能：清洗 INQUIRY 返回字符串：把不可打印字符和 NUL 之后的字节替换为空格。
 // 名称：scsi_sanitize_inquiry_string
 // 地址：0xc059b720
 // 组件：Linux

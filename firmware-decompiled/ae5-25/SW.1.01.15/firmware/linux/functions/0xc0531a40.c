@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __radix_tree_preload 的调用。
+// 功能：radix 树批量操作前的条件预加载入口
 // 名称：radix_tree_maybe_preload
 // 地址：0xc0531a40
 // 组件：Linux

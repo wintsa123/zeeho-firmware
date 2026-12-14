@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wpa_ctrl_request、memcmp 的调用。
+// 功能：实现 wpa_ctrl_detach：清理、释放相关资源或注销对象；调用 block、wpa_ctrl_request、memcmp，使用字符串 "DETACH"，并访问全局量 DAT_0002191a，根据条件分支处理。
 // 名称：wpa_ctrl_detach
 // 地址：0x18fa8
 // 组件：libwpa_cli.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：重置 48 kHz 到 8 kHz 重采样器的 0x28 个状态单元。
 // 名称：WebRtcSpl_ResetResample48khzTo8khz
 // 地址：0x8bdec
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_set_error、dbus_malloc0 的调用。
+// 功能：实现 dbus_parse_address：解析输入并执行相应处理流程；调用 FUN_4202d504、dbus_set_error、dbus_malloc0、FUN_4202d4dc、dbus_free，使用字符串 "org.freedesktop.DBus.Error.BadAddress"，并访问全局量 LAB_4201637e，根据条件分支处理。
 // 名称：dbus_parse_address
 // 地址：0x4201612c
 // 组件：libdbus-1.so.3.8.12

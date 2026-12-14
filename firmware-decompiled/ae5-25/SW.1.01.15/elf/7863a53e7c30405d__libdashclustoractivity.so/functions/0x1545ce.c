@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、__aeabi_idivmod 的调用。
+// 功能：Wi-Fi 设备页下操作：按列表行数取模循环下移选中行并调用 QTableView::selectRow。
 // 名称：DownOperator
 // 地址：0x1545ce
 // 组件：libdashclustoractivity.so

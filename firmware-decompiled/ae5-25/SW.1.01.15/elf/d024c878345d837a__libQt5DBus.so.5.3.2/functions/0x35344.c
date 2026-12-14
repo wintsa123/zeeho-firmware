@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::replace、QString::toLatin1_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00022ea8、FUN_0002421c、QString::replace、FUN_0002a962、FUN_00022f08，操作全局量 DAT_00044a74、DAT_00043946，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00035344
 // 地址：0x35344
 // 组件：libQt5DBus.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlHashLookup 的调用。
+// 功能：实现 xmlXPathNsLookup：查询、读取或获取所需数据；调用 xmlStrEqual、xmlHashLookup，使用字符串 "http://www.w3.org/XML/1998/namespace"，并访问全局量 DAT_000a97db，根据条件分支处理。
 // 名称：xmlXPathNsLookup
 // 地址：0x5ca5c
 // 组件：libxml2.so.2.7.8

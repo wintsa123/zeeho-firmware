@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：分配 pipe_inode_info：从专用 slab 缓存取对象，初始化互斥锁与等待队列，分配默认 16 个缓冲区的数组，并按当前用户/特权状态和 pipe 页配额进行限制，失败时释放已分配资源返回 NULL。
 // 名称：alloc_pipe_info
 // 地址：0xc0497d50
 // 组件：Linux

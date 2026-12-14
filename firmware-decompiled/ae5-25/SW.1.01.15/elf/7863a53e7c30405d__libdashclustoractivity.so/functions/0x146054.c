@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem2 的调用。
+// 功能：处理自定义按键功能：读取 IPC 按键配置与蓝牙电话状态，按 eTCS/BSD/FCW/RCW 等功能码执行或反馈，播放按键提示音并回写 ipc setItem2/3/4。
 // 名称：CustomKeyFunctionSet
 // 地址：0x146054
 // 组件：libdashclustoractivity.so

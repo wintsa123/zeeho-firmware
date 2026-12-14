@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_mergeable 的调用。
+// 功能：查找可合并的 slab 缓存并复用：find_mergeable 成功后递增别名引用计数、取最大对象尺寸用于统计
 // 名称：__kmem_cache_alias
 // 地址：0xc048aff8
 // 组件：Linux

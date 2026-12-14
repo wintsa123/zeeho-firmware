@@ -9,7 +9,7 @@
     "external": 8,
     "entries": 36,
     "functions": 28,
-    "unconfirmed": 7,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -181,9 +181,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x106a8.c",
-      "sha256": "3e867b882bfc99c28f33af7ce8af948f36e7c806fecb9f724e472a89502be00f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f1ad6e29b454435555e25a5f6ccaf5b68de67a23dd48540518b479fe9618507",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall、__android_log_print；使用字符串 \"PFC_DOV\"；根据条件分支处理"
     },
     {
       "address": "0x10708",
@@ -218,9 +219,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1077c.c",
-      "sha256": "a137aa5d1a9dea012c7959cb7191ac9c1b2963488063335eb686520c8344965a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "909a4e18b01ebef357d051cf31dd89fa54f07c32141ee5e419abb64729e7a05b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段；使用常量 0x28955b88、0x173848aa、0x1000"
     },
     {
       "address": "0x10e18",
@@ -228,9 +230,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e18.c",
-      "sha256": "edeb8cc8fa6f421ef571cb29905693fbdbfce5458714094b66be9055544c1036",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "58a50bea1632097011c9465a81c91da60227f16d2275b1475400ad0bd54fc62f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段；使用常量 0x67452301、0xefcdab89、0x98badcfe"
     },
     {
       "address": "0x10e44",
@@ -238,9 +241,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e44.c",
-      "sha256": "1e30f18746efaab80e64974d2f17814f69d42421b8f4c4c64b10680214c619f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "282ae16e5d0fe797c7d9a334636b5d2047063151e5b607c1fcec34c70b348482",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 CARRY4、memmove、FUN_0001077c；操作全局量 LAB_00010e82；根据条件分支处理"
     },
     {
       "address": "0x10ed6",
@@ -248,9 +252,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ed6.c",
-      "sha256": "6c528cc8eb8c681be0a0a32d3f8691ed96d73797a6d0a2b2ee828967bb72954d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a8de18bb832c8046806611d7fb5a08daa4a08a6837519581e41bd0cc103d703",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、FUN_0001077c、memmove；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x10f3e",
@@ -258,9 +263,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10f3e.c",
-      "sha256": "f2c6a1194af14f124cd0f53477da2fd904ccf2a8226e5cfaf2863262251fb863",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c6849cae7093ec3f5aee0498fd2ee97dce9f28029961893c9d6716c22bf564fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MD5Init、MD5Update、MD5Final"
     },
     {
       "address": "0x10f66",
@@ -268,9 +274,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10f66.c",
-      "sha256": "4362dd15f7227e8dcc01a5c4fa66c70e862b284bb30fb6196e28b32b82c5a9dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6afc5bd5b2cbcfaa280de7a7f252d184759b1903a08c933927e2b2fc40e757d9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MD5Init、MD5Update、MD5Final"
     },
     {
       "address": "0x10f90",

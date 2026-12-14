@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr 的调用。
+// 功能：提取 SsoSession 红黑树节点中的 const string 键地址供查找比较。
 // 名称：_S_key
 // 地址：0x3c6f00
 // 组件：libaws-cpp-sdk-core.so

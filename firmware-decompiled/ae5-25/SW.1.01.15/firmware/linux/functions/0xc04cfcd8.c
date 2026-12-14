@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_detach_rollback 的调用。
+// 功能：回滚 configfs 分离状态：清除 dirent 的 DETACHING 标志位 0x100，并递归处理子目录 dirent。
 // 名称：configfs_detach_rollback
 // 地址：0xc04cfcd8
 // 组件：Linux

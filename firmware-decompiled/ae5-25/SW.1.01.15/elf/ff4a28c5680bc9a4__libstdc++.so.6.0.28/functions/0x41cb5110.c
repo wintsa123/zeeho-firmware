@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __newlocale、__throw_runtime_error 的调用。
+// 功能：实现 _S_create_c_locale：初始化、分配或创建对象并建立所需关联；调用 std::locale::facet::_S_create_c_locale、__newlocale、__throw_runtime_error，使用字符串 "locale::facet::_S_create_c_locale name not va…"，根据条件分支处理，读写参数对象字段。
 // 名称：_S_create_c_locale
 // 地址：0x41cb5110
 // 组件：libstdc++.so.6.0.28

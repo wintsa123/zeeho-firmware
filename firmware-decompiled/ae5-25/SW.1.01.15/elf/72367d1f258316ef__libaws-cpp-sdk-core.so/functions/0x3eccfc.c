@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：计算 vector<unsigned char> 的最大长度：取分配器 max_size 与元素数上限的较小值，用于容量检查。
 // 名称：_S_max_size
 // 地址：0x3eccfc
 // 组件：libaws-cpp-sdk-core.so

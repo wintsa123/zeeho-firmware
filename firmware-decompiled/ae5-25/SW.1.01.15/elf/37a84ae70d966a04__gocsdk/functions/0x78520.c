@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_widen_init、std::ostream::put 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_000818f0、FUN_00078c84、FUN_00078b50、FUN_00078c28，使用字符串 "/home/yangyonghai/code/0_gocsdk/wapm/jni/webr…"，并访问全局量 PTR_LAB_000af9d8，根据条件分支处理。
 // 名称：FUN_00078520
 // 地址：0x78520
 // 组件：gocsdk

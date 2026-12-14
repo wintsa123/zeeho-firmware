@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFileInfo::isDir 的调用。
+// 功能：实现 rowCount：检查条件或比较数据并返回判断结果；调用 QDirModel::rowCount、FUN_418cd85a、FUN_41948604、QFileInfo::isDir，操作全局量 LAB_41946eb8，根据条件分支处理，读写参数对象字段。
 // 名称：rowCount
 // 地址：0x41946e6c
 // 组件：libQt5Widgets.so.5.3.2

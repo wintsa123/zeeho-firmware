@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：在 HID 设备的 input 映射中查找按键码对应的字段：遍历 report 与字段的 usage 表，用 match_keycode 比较，命中返回字段并可回传索引。
 // 名称：hidinput_find_key
 // 地址：0xc06070ec
 // 组件：Linux

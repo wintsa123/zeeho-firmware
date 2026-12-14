@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、qsort 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0019c060、FUN_001afde8、FUN_001a5118、FUN_001a3ae0、fwrite，使用字符串 "# Netscape HTTP Cookie File # https://curl.ha…"，并访问全局量 LAB_001a52b6，根据条件分支处理。
 // 名称：FUN_001a521c
 // 地址：0x1a521c
 // 组件：libECSDK.so

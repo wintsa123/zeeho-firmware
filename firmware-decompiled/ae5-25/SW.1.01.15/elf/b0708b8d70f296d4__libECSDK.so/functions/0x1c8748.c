@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_add_lock、EC_GROUP_free 的调用。
+// 功能：实现 EC_KEY_free：清理、释放相关资源或注销对象；调用 CRYPTO_add_lock、EC_GROUP_free、EC_POINT_free、BN_clear_free、EC_EX_DATA_free_all_data，使用字符串 "ec_key.c"，根据条件分支处理。
 // 名称：EC_KEY_free
 // 地址：0x1c8748
 // 组件：libECSDK.so

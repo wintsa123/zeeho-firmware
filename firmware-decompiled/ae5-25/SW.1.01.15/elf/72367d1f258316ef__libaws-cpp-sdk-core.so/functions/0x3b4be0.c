@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、__aeabi_ldivmod 的调用。
+// 功能：把毫秒计数除以 1000 截断转换为整秒时长（duration_cast 底层实现）。
 // 名称：__cast<long_long,std::ratio<1ll,1000ll>>
 // 地址：0x3b4be0
 // 组件：libaws-cpp-sdk-core.so

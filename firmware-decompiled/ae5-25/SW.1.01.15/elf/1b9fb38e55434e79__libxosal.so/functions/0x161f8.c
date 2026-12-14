@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sem_wait 的调用。
+// 功能：实现 wait：执行同步、等待或加解锁操作；调用 XOSAL::Semaphore::wait、sem_wait，返回处理结果。
 // 名称：wait
 // 地址：0x161f8
 // 组件：libxosal.so

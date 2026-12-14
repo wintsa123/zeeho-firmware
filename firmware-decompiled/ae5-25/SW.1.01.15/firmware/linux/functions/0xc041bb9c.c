@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：CVBS ADC 模拟域上下电：参数 4 配置 f080a818=(x&~0xe)|1 并清 f080a840 bit5；参数 8 置 f080a818 低 4 位为 0xf 且置 f080a840 bit5；其他打印返回 1。
 // 名称：psu_videoin_analog_cvbs_adc
 // 地址：0xc041bb9c
 // 组件：Linux

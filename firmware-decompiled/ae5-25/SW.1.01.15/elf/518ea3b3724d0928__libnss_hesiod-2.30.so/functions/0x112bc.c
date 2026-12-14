@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strchr、strlen、FUN_000113dc、coprocessor_movefromRt、malloc，使用字符串 "rhs-extension"，并访问全局量 LAB_000113c0，根据条件分支处理。
 // 名称：FUN_000112bc
 // 地址：0x112bc
 // 组件：libnss_hesiod-2.30.so

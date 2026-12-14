@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach_helper 的调用。
+// 功能：BoardTopBar::CallNewList：遍历顶栏回调列表，按需分离写时复制数据，逐个调用回调适配器中的成员函数（带虚函数偏移时经虚表派发）。
 // 名称：CallNewList
 // 地址：0x4bb9c
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_strcmp0、g_assertion_message_expr 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g_strcmp0、g_assertion_message_expr、FUN_0000a11c、g_path_get_basename、g_strdup_printf，使用字符串 "GLib-GIO"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0000a320
 // 地址：0xa320
 // 组件：gdbus

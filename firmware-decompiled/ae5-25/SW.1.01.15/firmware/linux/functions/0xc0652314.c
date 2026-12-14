@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_getpeer、__icmp_send 的调用。
+// 功能：在转发路径上发送 ICMP 重定向：找出对应 inet_peer 并按其限速状态决定是否调用 __icmp_send，发送后释放 peer 引用。
 // 名称：ip_rt_send_redirect
 // 地址：0xc0652314
 // 组件：Linux

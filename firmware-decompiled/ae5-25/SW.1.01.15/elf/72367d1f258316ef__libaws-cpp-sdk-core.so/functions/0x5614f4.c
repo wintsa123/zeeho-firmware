@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_date_time_init_from_str_cursor 的调用。
+// 功能：从字节缓冲区解析日期时间：长度小于101时转换为游标并调用游标解析接口，否则返回错误码5。
 // 名称：aws_date_time_init_from_str
 // 地址：0x5614f4
 // 组件：libaws-cpp-sdk-core.so

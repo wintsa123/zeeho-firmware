@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_argv_expect、aws_byte_cursor_eq 的调用。
+// 功能：端点标准库函数 stringEquals：比较两个字符串参数，支持忽略大小写选项；入参 param_1、param_2、param_3、param_4，返回处理结果。
 // 名称：FUN_005526cc
 // 地址：0x5526cc
 // 组件：libaws-cpp-sdk-core.so

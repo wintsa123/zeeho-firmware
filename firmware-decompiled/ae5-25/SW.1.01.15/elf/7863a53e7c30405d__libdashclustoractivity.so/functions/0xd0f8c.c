@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台主题 AnimationOPTIONINFO_Init 中可见建立信号连接。
+// 功能：platformtheme::AnimationOPTIONINFO_Init：把 this+0x1fc–0x234、0x23c–0x274、0x27c–0x2b4 的 8 个 ClipQGraphicsTextItem 共享指针各组成 QList，分别存入 this+0x2d0/0x2d4/0x2d8；再对三组列表逐项设置 "pos" 属性动画（300ms，QEasingCurve 线性）用于选项进出场，并把 this+0x508..0x51c 的 finished 连到 slot_optionAnimation_finish、this+0x540..0x554 连到 slot_optionAnimation_hide。
 // 名称：AnimationOPTIONINFO_Init
 // 地址：0xd0f8c
 // 组件：libdashclustoractivity.so

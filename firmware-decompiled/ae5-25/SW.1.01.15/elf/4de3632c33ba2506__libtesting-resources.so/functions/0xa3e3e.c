@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::begin、std::__cxx11::string::end 的调用。
+// 功能：规范化路径：删除字符串中重复的 '/'，保留每段之间的单分隔符。
 // 名称：Normalize
 // 地址：0xa3e3e
 // 组件：libtesting-resources.so

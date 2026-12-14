@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、mutex_lock 的调用。
+// 功能：实现 cfg80211_conn_work：处理相关业务逻辑；调用 rtnl_lock、mutex_lock、FUN_00029254、__cfg80211_connect_result、mutex_unlock，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：cfg80211_conn_work
 // 地址：0x29c2c
 // 组件：cfg80211.ko

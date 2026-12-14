@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::thread::detach、thread 的调用。
+// 功能：在分离线程中启动 Socket 客户端连接流程：std::thread 执行 initClient(this) 并 detach。
 // 名称：clientConnect
 // 地址：0x492dc
 // 组件：libapis.so.1.0.0

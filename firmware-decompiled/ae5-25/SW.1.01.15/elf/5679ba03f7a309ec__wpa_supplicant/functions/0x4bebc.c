@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000204c8、FUN_0004a074、FUN_0004b7e8、FUN_000cd460、FUN_0004b370，使用字符串 "P2P: No pending group interface"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004bebc
 // 地址：0x4bebc
 // 组件：wpa_supplicant

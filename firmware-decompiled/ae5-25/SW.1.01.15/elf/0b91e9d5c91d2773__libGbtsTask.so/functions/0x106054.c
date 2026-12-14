@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 bslDisconnectHandler：清理、释放相关资源或注销对象；调用 CsrPmemAlloc、CsrSchedMessagePut、__stack_chk_fail、ap_is_log_enable、get_log_level，使用字符串 "%s id=0x%X"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：bslDisconnectHandler
 // 地址：0x106054
 // 组件：libGbtsTask.so

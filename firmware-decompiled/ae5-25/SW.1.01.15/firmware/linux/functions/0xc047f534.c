@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：检查扩展地址空间 pages 页是否超限：比较 mm->total_vm+pages 与 RLIMIT_AS，以及数据/栈映射的 RLIMIT_DATA，超限时按需告警并返回 false，否则 true。
 // 名称：may_expand_vm
 // 地址：0xc047f534
 // 组件：Linux

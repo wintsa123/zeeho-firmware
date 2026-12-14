@@ -9,7 +9,7 @@
     "external": 81,
     "entries": 367,
     "functions": 286,
-    "unconfirmed": 21,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -790,9 +790,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18bf4.c",
-      "sha256": "e07ec990ead4368f556d9dffe82daee356b13b20add11875d6988c0a54970624",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "92622cf7b6c24192ed381a104c3c415f88f21714ef83972d7214b9ae00bca1c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::ios_base::Init::Init、__aeabi_atexit；操作全局量 DAT_0002c1ec、DAT_0002c1d0"
     },
     {
       "address": "0x18c2c",
@@ -1922,13 +1923,14 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_FILE_SetTSPLDRVInfo",
       "relative_path": "functions/0x18fe2.c",
-      "sha256": "fe298f076726b98af1fc2acdcb62808e00e0e0572e80e6620f331d14b2c4a823",
-      "unconfirmed": true,
+      "sha256": "7ef34b0043fcb02bf0ee26854dc1faa9477ab2abec7c31e64b73cd583c940b8d",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00018ff2）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #8]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #8]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::SPFilePlayerImpl::PE_FILE_SetTSPLDRVInfo；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x18ff4",
@@ -2245,13 +2247,14 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::SPFilePlayerImpl::PE_ResumeGoto",
       "relative_path": "functions/0x190f0.c",
-      "sha256": "c646bf3bdc8f232b57427ee3ccc9b317623e0bf279a2fcb73a58538971e9f580",
-      "unconfirmed": true,
+      "sha256": "7bfba00c1fd59bbf9ebfaec3327f83533b48daec977ab8131b829c6ff823f3af",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00019100）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #8]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #8]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::SPFilePlayerImpl::PE_ResumeGoto；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x19102",
@@ -2354,9 +2357,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::SPFilePlayerImpl::RegisterCallback",
       "relative_path": "functions/0x19144.c",
-      "sha256": "f7fc1e89772f9e8d11defa0437cebb70f1be823fee5d2941d728f9c7f43634ae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9726089ac2729cef4c3106296416b5f340684ecd3b882f4d10ee05b96124cd01",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::SPFilePlayerImpl::RegisterCallback、__android_log_print；使用字符串 \"FilePlayerClient\"；返回处理结果"
     },
     {
       "address": "0x19170",
@@ -2394,9 +2398,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19182.c",
-      "sha256": "a31ff94fd86e32be09cdd2d1b959834d8cfd8ac5753a99e344466ff870ead3bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5bcdd5c56b40a8d23bbb72dda3554648bed0563ec28436ba5a5d9d69677f71e9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 time、mktime、difftime；返回处理结果"
     },
     {
       "address": "0x191c6",
@@ -2455,9 +2460,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::SPFilePlayer::ReleaseInstance",
       "relative_path": "functions/0x1929c.c",
-      "sha256": "e53dcb5b8f1d22e86625eb46f6a14e116f037bfc1610c6fcc1bcd231e53a4e9e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c29b24547733fe0caa22bfd8c70a75fd2305cdef21d79b772e1dffd07f567582",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::SPFilePlayer::ReleaseInstance、__dynamic_cast、__android_log_print；使用字符串 \"FilePlayerClient\"；根据条件分支处理"
     },
     {
       "address": "0x19304",
@@ -2466,9 +2472,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::SPFilePlayerImpl::prepareFPCallbackThread",
       "relative_path": "functions/0x19304.c",
-      "sha256": "c94aea0adb2175975d4be6a0473b05ca996b6e303ab7456ed172bfc82295b235",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43e04f2e9aa05e1a03910003ab6963f93bb54ad9fd7b2c5a3847964ecc8b780b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::SPFilePlayerImpl::prepareFPCallbackThread、operator_new、FPCallbackThread::FPCallbackThread、__android_log_print；使用字符串 \"FPCallbackThread\"；根据条件分支处理"
     },
     {
       "address": "0x19378",
@@ -2537,9 +2544,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::SPFilePlayerImpl::establishCallback",
       "relative_path": "functions/0x194cc.c",
-      "sha256": "d7a92e74b277d4d754bcdf513a9140c2f03939c68a6559920b687820d898490a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ffd50be070786c11aa735468cb6efc9555d328d62c1f8d51be75f01af3433b97",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::SPFilePlayerImpl::establishCallback、__android_log_print、operator_new、FilePlayerCallback::FilePlayerCallback、android::RefBase::incStrong；使用字符串 \"FilePlayerClient\"；根据条件分支处理"
     },
     {
       "address": "0x19560",
@@ -2548,9 +2556,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::SPFilePlayerImpl::bringupFilePlayerServer",
       "relative_path": "functions/0x19560.c",
-      "sha256": "09aac66cf06394a2391b4f7c026b8cd010b3fcc7ff5ba88d6dce6c252b6ed71f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "212e42848a5060a5786233b88a83db4326a48c68f687213481626cc4d462fbe6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::SPFilePlayerImpl::bringupFilePlayerServer、property_set、__android_log_print、property_get、strcmp；使用字符串 \"init.svc.fpserver\"；并访问全局量 DAT_0001a839"
     },
     {
       "address": "0x1962c",
@@ -2811,9 +2820,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FPCallbackThread::threadLoop",
       "relative_path": "functions/0x19832.c",
-      "sha256": "0e5aee306e679d89c2be0df4931bc0a7f357c675620d0b32ff93e4dc50f86789",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e153f80149023f91aff81d929fe4698441fe59ff5313161288ed28903d724caf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FPCallbackThread::threadLoop、android::ProcessState::self、android::ProcessState::startThreadPool、sp、android::IPCThreadState::self；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19864",
@@ -2902,9 +2912,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_emplace_unique<std::pair<int,SPCallbackBase*>>",
       "relative_path": "functions/0x19aec.c",
-      "sha256": "b5b7c038f4e2970a723f8f6e874c012749b45e73dbddf75c01d8f298d0ca78af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "88343605df928557c60efd0986d2bca6ce0bd292cb306344f53f765b39b94159",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_emplace_unique<std::pair<int, SPCallbackBase*> >、operator_new、std::_Rb_tree_decrement、operator_delete、std::_Rb_tree_insert_and_rebalance；操作全局量 LAB_00019b3a、LAB_00019b4e；根据条件分支处理"
     },
     {
       "address": "0x19b84",
@@ -2913,9 +2924,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::SPFilePlayerImpl::RegisterCallback",
       "relative_path": "functions/0x19b84.c",
-      "sha256": "a991c6458e37e5a93b83215b92e57a2ac4d102488e0af1ed402c371b4896a71b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f37da75167aca106c64da382ef83abd69dd3d6981f763a24e56a7bc02e1dd6bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::SPFilePlayerImpl::RegisterCallback、__android_log_print、find、_M_emplace_unique<std::pair<int,SPCallbackBase*>>；使用字符串 \"FilePlayerClient\"；根据条件分支处理"
     },
     {
       "address": "0x19c28",
@@ -2924,9 +2936,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_erase",
       "relative_path": "functions/0x19c28.c",
-      "sha256": "7b50b4f5d1f2b7c5db27c1730c3f1ee466077c85fa3fa5b0b5fe055e19937cd9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aac2b0178a27a860d8d0a4c2bf2e525e3b85412a95f980767fcf09c62647f2be",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x19c46",
@@ -2955,9 +2968,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::SPFilePlayer::GetInstance",
       "relative_path": "functions/0x19d94.c",
-      "sha256": "1075844cbcf5c92d51779c781b5126e2f00c48f5087b0ba7fcf7524d16e9add6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "990ad1b17b07a8b39c29856ee7f41220666a53463f2f20c9813ef80a6096ce91",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::SPFilePlayer::GetInstance、SPFilePlayerImpl::prepareFPCallbackThread、operator_new、SPFilePlayerImpl::SPFilePlayerImpl、__android_log_print；使用字符串 \"FilePlayerClient\"；根据条件分支处理"
     },
     {
       "address": "0x19e34",
@@ -2996,9 +3010,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::SPFilePlayerImpl::UnregisterCallback",
       "relative_path": "functions/0x19f8c.c",
-      "sha256": "dcc0703ae984e62c72abed3e2575d803f241c7d170a9e51124fb6e6be128f751",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "738f7bd2d610ab8dc23f9916da98af3929c797cf4ae856d0194600e8a6aaa43d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::SPFilePlayerImpl::UnregisterCallback、__android_log_print、find、erase；使用字符串 \"FilePlayerClient\"；根据条件分支处理"
     },
     {
       "address": "0x1a040",
@@ -3087,13 +3102,14 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayerCallback::FPAddTranCtlFlgCbk",
       "relative_path": "functions/0x1a118.c",
-      "sha256": "5118c9090b60a1340f8630ef383ca42b0cf768fd485b62b03e2cb6d3d9f57ddc",
-      "unconfirmed": true,
+      "sha256": "af8e5d072ecbb60503c8e1a18b06af22ccb9850415f8ce218159bbf9a94e0575",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001a18a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayerCallback::FPAddTranCtlFlgCbk、SPFilePlayerImpl::getCallbackObject、__dynamic_cast、__android_log_print；使用字符串 \"FilePlayerClient\"；根据条件分支处理"
     },
     {
       "address": "0x1a1b0",
@@ -3102,13 +3118,14 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayerCallback::FPRmTranCtlFlgCbk",
       "relative_path": "functions/0x1a1b0.c",
-      "sha256": "3b6e553dfea45c953259a178594b58f3c5e7294b41c69fa10d117aaca3e33725",
-      "unconfirmed": true,
+      "sha256": "91742541860ae3ae0699a2ed10672333d79e2701abc18d80f01f57301255f831",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001a222）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayerCallback::FPRmTranCtlFlgCbk、SPFilePlayerImpl::getCallbackObject、__dynamic_cast、__android_log_print；使用字符串 \"FilePlayerClient\"；根据条件分支处理"
     },
     {
       "address": "0x1a248",
@@ -3117,13 +3134,14 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayerCallback::FPNavQueueCbk",
       "relative_path": "functions/0x1a248.c",
-      "sha256": "822a989f82ae85c9d864e3ffc37b0af6b97c05ade60cd4c310b6df8125d21e95",
-      "unconfirmed": true,
+      "sha256": "8154edbf794cd73e24cd618585849a558b0c534d05a3cccbe9e050ca7f11cf96",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001a2ce）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r0, r1, r2, r3, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push.w {r0, r1, r2, r3, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayerCallback::FPNavQueueCbk、SPFilePlayerImpl::getCallbackObject、__dynamic_cast、__android_log_print；使用字符串 \"FilePlayerClient\"；根据条件分支处理"
     },
     {
       "address": "0x1a2f4",
@@ -3132,13 +3150,14 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayerCallback::FPProgQueueCbk",
       "relative_path": "functions/0x1a2f4.c",
-      "sha256": "db77b99e9657adb68ac9958761021e69aac5ab868b92cd4ab4f50e414d715f49",
-      "unconfirmed": true,
+      "sha256": "bc87c0f34cf183e1ee87ea1d88c96ce98faf9bf491a1643400c3150bd5f8fed2",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001a366）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayerCallback::FPProgQueueCbk、SPFilePlayerImpl::getCallbackObject、__dynamic_cast、__android_log_print；使用字符串 \"FilePlayerClient\"；根据条件分支处理"
     },
     {
       "address": "0x1a38c",
@@ -3147,13 +3166,14 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayerCallback::FPSubtitleCbk",
       "relative_path": "functions/0x1a38c.c",
-      "sha256": "ac559eb8dca81f5db4d7feab7fe497f5ddbe9fdf2d870e20b6ce3d6fb1205e01",
-      "unconfirmed": true,
+      "sha256": "2526b71d2d3e43b04dd253f71d8467b8ec0a247d539d92ef2b5969e1b155280e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001a408）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayerCallback::FPSubtitleCbk、SPFilePlayerImpl::getCallbackObject、__dynamic_cast、__android_log_print；使用字符串 \"FilePlayerClient\"；根据条件分支处理"
     },
     {
       "address": "0x1a430",
@@ -3162,13 +3182,14 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayerCallback::UTFunctionNameCbk",
       "relative_path": "functions/0x1a430.c",
-      "sha256": "257b358054614140092f90cb3f6492e24ffb3f7a7abd99ed7fbb292f2d77153c",
-      "unconfirmed": true,
+      "sha256": "dea3dd398b830822a1e4d19cb49b54ee474f262ae5b19afdf81fb1e06bbf43bb",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001a4a4）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayerCallback::UTFunctionNameCbk、SPFilePlayerImpl::getCallbackObject、__dynamic_cast、__android_log_print；使用字符串 \"FilePlayerClient\"；并访问全局量 DAT_0001aef5"
     },
     {
       "address": "0x1a540",

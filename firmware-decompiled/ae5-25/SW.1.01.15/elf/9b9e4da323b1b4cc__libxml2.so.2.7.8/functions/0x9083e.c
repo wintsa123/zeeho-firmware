@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferCreateSize、__xmlGenericError 的调用。
+// 功能：实现 xmlTextReaderConstValue：处理相关业务逻辑；调用 xmlBufferCreateSize、__xmlGenericError、__xmlGenericErrorContext、xmlNodeBufGetContent，使用字符串 "xmlTextReaderSetup : malloc failed "，按多分支选择处理路径，读写参数对象字段。
 // 名称：xmlTextReaderConstValue
 // 地址：0x9083e
 // 组件：libxml2.so.2.7.8

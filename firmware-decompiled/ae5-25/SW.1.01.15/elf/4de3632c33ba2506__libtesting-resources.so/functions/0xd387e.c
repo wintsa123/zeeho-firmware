@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对单个 TraceInfo 对象执行重定位：目标位置移动构造，再析构源对象。
 // 名称：__relocate_object_a<testing::internal::TraceInfo,testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>
 // 地址：0xd387e
 // 组件：libtesting-resources.so

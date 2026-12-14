@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、copy 的调用。
+// 功能：QMap<QString,QList<BtPhoneHistoryRecord>>::detach_helper：无条件新建数据块并拷贝整棵红黑树，旧数据引用归零时销毁子树并释放数据块，最后重置最左节点。
 // 名称：detach_helper
 // 地址：0x122df2
 // 组件：libdashclustoractivity.so

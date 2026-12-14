@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：注册IP隧道封装类型：校验type/sport/dport组合后在encap数组登记ops，冲突返回-EBUSY。
 // 名称：ip_tunnel_encap_add_ops
 // 地址：0xc0683934
 // 组件：Linux

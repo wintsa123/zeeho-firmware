@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ap_get_module、CsrBtScSetSecInLevel 的调用。
+// 功能：实现 CsrBtAvrcpSecurityInReqHandler：处理相关业务逻辑；调用 ap_get_module、CsrBtScSetSecInLevel、__stack_chk_fail、CsrPmemAlloc、CsrBtAvrcpMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpSecurityInReqHandler
 // 地址：0x16b384
 // 组件：libGbtsTask.so

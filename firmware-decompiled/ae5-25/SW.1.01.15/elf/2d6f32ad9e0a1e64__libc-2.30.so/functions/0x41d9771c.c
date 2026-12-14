@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、sigtimedwait 的调用。
+// 功能：实现 sigwait：处理相关业务逻辑；调用 coprocessor_movefromRt、sigtimedwait，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：sigwait
 // 地址：0x41d9771c
 // 组件：libc-2.30.so

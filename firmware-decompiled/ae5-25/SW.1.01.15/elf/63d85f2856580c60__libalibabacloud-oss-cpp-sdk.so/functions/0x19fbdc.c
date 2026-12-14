@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__shared_ptr::operator_cast_to_bool 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::string、AlibabaCloud::OSS::ClientConfiguration::ClientConfiguration、std::__shared_ptr::operator_cast_to_bool、shared_ptr、FUN_001a0b1c，操作全局量 DAT_00273158，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0019fbdc
 // 地址：0x19fbdc
 // 组件：libalibabacloud-oss-cpp-sdk.so

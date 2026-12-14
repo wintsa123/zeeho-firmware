@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 790 · 未确认 148 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 45 · 已解释 0 · 剩余疑点 45
+正文 790 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 45 · 已解释 0 · 剩余疑点 45
 
 原件路径 `filesystems/spsdk/lib/libusb_common.so.2.9.0`
 
@@ -16,9 +16,9 @@
 
 USB 服务。以下功能依据静态注释推断。
 
-- [0x28920](functions/0x28920.c) IUsbManager：读取 InterfaceDescriptor。
-- [0x2898c](functions/0x2898c.c) BnUsbManager：检查 AoaModeSupport。
-- [0x28a2e](functions/0x28a2e.c) BnUsbManager：设置 AutoAppleRoleSwitch。
+- [0x2893c](functions/0x2893c.c) 实现 startup：处理相关业务逻辑；调用 usb::BnUsbManager::startup，返回处理结果。
+- [0x2894e](functions/0x2894e.c) 实现 shutdown：清理、释放相关资源或注销对象；调用 usb::BnUsbManager::shutdown，返回处理结果。
+- [0x28960](functions/0x28960.c) 实现 configUsbEnumerateScheme：处理相关业务逻辑；调用 usb::BnUsbManager::configUsbEnumerateScheme，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

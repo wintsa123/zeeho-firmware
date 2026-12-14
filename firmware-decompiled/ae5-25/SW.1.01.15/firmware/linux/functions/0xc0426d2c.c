@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__set_current_blocked 的调用。
+// 功能：信号帧建立完成后的收尾：根据单步执行或信号处理结果恢复阻塞信号集，必要时触发 ptrace_notify，异常时用 force_sigsegv 终止任务。
 // 名称：signal_setup_done
 // 地址：0xc0426d2c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、send 的调用。
+// 功能：实现 wpa_ctrl_request：处理相关业务逻辑；调用 __errno_location、send、os_get_reltime、os_sleep、select，使用字符串 "IFNAME="，根据条件分支处理，包含循环遍历。
 // 名称：wpa_ctrl_request
 // 地址：0x18dcc
 // 组件：libwpa_cli.so

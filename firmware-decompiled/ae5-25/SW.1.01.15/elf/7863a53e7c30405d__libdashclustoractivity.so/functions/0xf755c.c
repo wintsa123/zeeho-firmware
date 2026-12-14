@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：QtMetaTypePrivate::IteratorOwner<...vector<int> 迭代器>::destroy(void**)：迭代器所有者销毁；*param_1 非空时按元素大小 4 调用 operator_delete。
 // 名称：destroy
 // 地址：0xf755c
 // 组件：libdashclustoractivity.so

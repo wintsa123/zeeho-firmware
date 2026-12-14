@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、matherr 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、matherr、fwrite、__assert_fail、rintl，使用字符串 "acos"，并访问全局量 LAB_41f19aee，按多分支选择处理路径。
 // 名称：FUN_41f185e0
 // 地址：0x41f185e0
 // 组件：libm-2.30.so

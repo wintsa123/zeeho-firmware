@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EntranceInfo_t 的调用。
+// 功能：QList<EntranceInfo_t> 元素销毁辅助：对 [param_1,param_2) 区间内存储的每个 EntranceInfo_t* 指针从后向前判空，非空则调用 EntranceInfo_t::~EntranceInfo_t 后 operator_delete(this,0x10)。
 // 名称：FUN_4212dfb2
 // 地址：0x4212dfb2
 // 组件：libsysset.so.1.0.0

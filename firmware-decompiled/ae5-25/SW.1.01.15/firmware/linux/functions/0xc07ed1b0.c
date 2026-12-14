@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_create_and_add、software_udf 的调用。
+// 功能：初始化 cpufreq 核心 sysfs 对象：创建 cpufreq kobject 并检查创建结果，失败时触发内核错误。
 // 名称：cpufreq_core_init
 // 地址：0xc07ed1b0
 // 组件：Linux

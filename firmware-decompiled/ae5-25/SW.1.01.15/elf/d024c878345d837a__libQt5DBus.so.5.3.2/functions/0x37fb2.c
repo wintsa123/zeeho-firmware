@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QAbstractConcatenable::appendLatin1To 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::QString、QAbstractConcatenable::appendLatin1To，读写参数对象字段，返回处理结果。
 // 名称：FUN_00037fb2
 // 地址：0x37fb2
 // 组件：libQt5DBus.so.5.3.2

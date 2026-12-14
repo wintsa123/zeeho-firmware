@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_fetch_local_object、aws_channel_put_local_object 的调用。
+// 功能：在通道本地对象中登记 TLS 处理程序退出清理钩子
 // 名称：FUN_0046a3d0
 // 地址：0x46a3d0
 // 组件：libaws-cpp-sdk-core.so

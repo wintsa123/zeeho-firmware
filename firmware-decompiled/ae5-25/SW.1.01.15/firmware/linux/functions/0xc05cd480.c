@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_control_msg、_dev_info 的调用。
+// 功能：通过 GET_MAX_LUN 控制请求读取 Bulk-Only 设备的 LUN 数量，读取失败返回 0，超过 15 时打印告警并返回 0。
 // 名称：usb_stor_Bulk_max_lun
 // 地址：0xc05cd480
 // 组件：Linux

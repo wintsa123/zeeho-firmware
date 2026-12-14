@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_task_init、GetSlot 的调用。
+// 功能：调度延迟任务：分配 TaskWrapper，保存用户 std::function 并按 delay 转换时间，调用 aws_channel_task_init 与 GetSlot/aws_channel_schedule_task_future 安排到通道事件循环。
 // 名称：ScheduleTask
 // 地址：0x401a40
 // 组件：libaws-cpp-sdk-core.so

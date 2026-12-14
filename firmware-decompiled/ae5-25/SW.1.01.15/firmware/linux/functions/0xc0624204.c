@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：按标志查找设备（写路径）：检查 rtnl 锁（否则打印 net/core/dev.c:0x3cb 并 dump_stack），遍历设备链表比较 (dev->flags & mask) 是否符合给定标志，返回匹配 dev。
 // 名称：__dev_get_by_flags
 // 地址：0xc0624204
 // 组件：Linux

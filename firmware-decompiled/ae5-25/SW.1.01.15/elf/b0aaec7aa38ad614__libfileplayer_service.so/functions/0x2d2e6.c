@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 FILE_ReachTSPLEOF：处理相关业务逻辑；调用 spfileplayer::FilePlayer::FILE_ReachTSPLEOF，操作全局量 LAB_00022e00，返回处理结果。
 // 名称：FILE_ReachTSPLEOF
 // 地址：0x2d2e6
 // 组件：libfileplayer_service.so

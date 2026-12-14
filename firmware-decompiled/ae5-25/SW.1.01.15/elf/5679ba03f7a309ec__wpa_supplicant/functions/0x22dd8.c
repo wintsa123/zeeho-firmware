@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_00020a34。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_00020a34，使用字符串 "QM: Wait time over for sending DSCP request -…"，读写参数对象字段。
 // 名称：FUN_00022dd8
 // 地址：0x22dd8
 // 组件：wpa_supplicant

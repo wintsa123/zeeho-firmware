@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：worker_pool 应急超时处理：关中断检查池是否有待处理工作且运行 worker 不足，按需唤醒 worker 或管理者并重新设定定时器。
 // 名称：pool_mayday_timeout
 // 地址：0xc042b1a4
 // 组件：Linux

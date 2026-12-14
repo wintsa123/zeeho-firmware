@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debug_info_real、debug_plist_real 的调用。
+// 功能：实现 webinspector_send：设置、写入或发送数据；调用 debug_info_real、debug_plist_real、plist_to_bin、plist_new_dict、plist_new_data，使用字符串 "webinspector_send"，根据条件分支处理，包含循环遍历。
 // 名称：webinspector_send
 // 地址：0x1dc7c
 // 组件：libimobiledevice.so

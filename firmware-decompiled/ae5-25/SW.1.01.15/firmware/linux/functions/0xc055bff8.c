@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 screen_glyph、inverse_translate 的调用。
+// 功能：读取屏幕指定位置的 glyph 并经 inverse_translate 转换为选择缓冲区使用的 Unicode/8 位编码。
 // 名称：sel_pos
 // 地址：0xc055bff8
 // 组件：Linux

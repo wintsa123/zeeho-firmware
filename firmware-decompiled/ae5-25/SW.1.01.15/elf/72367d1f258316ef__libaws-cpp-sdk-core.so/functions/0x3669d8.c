@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、Message::GetEventHeaders_abi_cxx11_ 的调用。
+// 功能：对事件消息执行编码、签名并输出带签名的事件流字节。
 // 名称：EncodeAndSign
 // 地址：0x3669d8
 // 组件：libaws-cpp-sdk-core.so

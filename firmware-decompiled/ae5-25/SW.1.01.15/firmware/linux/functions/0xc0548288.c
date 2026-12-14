@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：向全局 GPIO lookup 表链表添加表项：mutex_lock(&DAT_c081d2a4) 加锁后把新表 param_1 插入链表头部（DAT_c081d2b0 哨兵），更新原首项的前向指针与新项的双向指针，然后解锁。
 // 名称：gpiod_add_lookup_table
 // 地址：0xc0548288
 // 组件：Linux

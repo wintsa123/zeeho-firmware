@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTest::skipped_test_count、UnitTest::total_test_suite_count 的调用。
+// 功能：Pretty 打印器输出被跳过测试的列表及对应套件名。
 // 名称：PrintSkippedTests
 // 地址：0xad094
 // 组件：libtesting-resources.so

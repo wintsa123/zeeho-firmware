@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、halrf_dis_cca_8733b 的调用。
+// 功能：实现 halrf_rf_k_connect_trigger：初始化、分配或创建对象并建立所需关联；调用 odm_get_bb_reg、halrf_dis_cca_8733b、halrf_txgapk_trigger、halrf_segment_iqk_trigger、halrf_tssi_trigger，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_rf_k_connect_trigger
 // 地址：0xf1038
 // 组件：8733bs.ko

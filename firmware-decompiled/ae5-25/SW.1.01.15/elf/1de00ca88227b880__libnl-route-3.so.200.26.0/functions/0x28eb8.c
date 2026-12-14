@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_cache_mngt_require_safe、nl_dump_line 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nl_cache_mngt_require_safe、nl_dump_line、nl_addr2str、nl_dump、nl_af2str，使用字符串 "route/link"，并访问全局量 DAT_00050c60，根据条件分支处理。
 // 名称：FUN_00028eb8
 // 地址：0x28eb8
 // 组件：libnl-route-3.so.200.26.0

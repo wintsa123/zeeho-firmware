@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、arm_copy_from_user 的调用。
+// 功能：处理持久预留 preempt：检查 CAP_SYS_ADMIN，从用户复制 0x18 字节 pr_preempt 参数，校验后调用块设备驱动的 pr_preempt 回调。
 // 名称：blkdev_pr_preempt
 // 地址：0xc0523598
 // 组件：Linux

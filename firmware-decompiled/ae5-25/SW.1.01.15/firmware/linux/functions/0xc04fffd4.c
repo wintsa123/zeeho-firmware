@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_type_lookup、__memzero 的调用。
+// 功能：创建或更新密钥：查找 key_type 并校验权限，若已有同名 key 则调用其 update 回调；否则在目标 keyring 上 __key_link_begin 预留位置，key_alloc 分配新 key 并 __key_instantiate_and_link 实例化链接，失败回滚并返回错误。
 // 名称：key_create_or_update
 // 地址：0xc04fffd4
 // 组件：Linux

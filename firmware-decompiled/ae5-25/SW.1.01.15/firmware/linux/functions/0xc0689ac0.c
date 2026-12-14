@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_1 偏移 4 处的操作。
+// 功能：初始化xfrm策略遍历游标：设置walk类型、初始化walker链表头并清零计数。
 // 名称：xfrm_policy_walk_init
 // 地址：0xc0689ac0
 // 组件：Linux

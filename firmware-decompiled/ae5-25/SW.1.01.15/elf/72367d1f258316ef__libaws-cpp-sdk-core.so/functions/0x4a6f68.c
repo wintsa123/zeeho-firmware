@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：擦除加密参数中的密钥、IV、序列号等敏感内容
 // 名称：FUN_004a6f68
 // 地址：0x4a6f68
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、init_cfs_bandwidth 的调用。
+// 功能：分配 fair 任务组：为每个 CPU 分配 cfs_rq 与调度实体，调用 init_cfs_bandwidth 初始化带宽，初始化负载与限流链表，失败时 kfree 回滚。
 // 名称：alloc_fair_sched_group
 // 地址：0xc0438454
 // 组件：Linux

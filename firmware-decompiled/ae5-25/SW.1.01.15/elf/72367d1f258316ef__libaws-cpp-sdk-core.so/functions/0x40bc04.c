@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_byte_cursor_from_c_str 的调用。
+// 功能：异步获取 IAM 实例配置文件信息（/iam/info）：分配上下文并调用 FUN_0040a489 解析。
 // 名称：aws_imds_client_get_iam_profile
 // 地址：0x40bc04
 // 组件：libaws-cpp-sdk-core.so

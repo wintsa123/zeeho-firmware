@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_unregister_group、kfree 的调用。
+// 功能：注销默认组包装：调用 configfs_unregister_group 后 kfree 释放包装对象。
 // 名称：configfs_unregister_default_group
 // 地址：0xc04d0840
 // 组件：Linux

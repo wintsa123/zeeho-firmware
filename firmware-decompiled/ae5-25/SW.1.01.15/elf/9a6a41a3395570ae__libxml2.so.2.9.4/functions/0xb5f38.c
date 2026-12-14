@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlInitializeDict、__xmlRandom 的调用。
+// 功能：实现 xmlDictCreate：初始化、分配或创建对象并建立所需关联；调用 __xmlInitializeDict、memset、__xmlRandom，操作全局量 DAT_000f7c74，根据条件分支处理，返回处理结果。
 // 名称：xmlDictCreate
 // 地址：0xb5f38
 // 组件：libxml2.so.2.9.4

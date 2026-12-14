@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：编码 HPACK 字符串：按压缩策略选择 Huffman 或原样编码，写出带 H 位的长度前缀，预留输出空间并调用 Huffman 编码器或直接复制原字符串
 // 名称：aws_hpack_encode_string
 // 地址：0x444cfc
 // 组件：libaws-cpp-sdk-core.so

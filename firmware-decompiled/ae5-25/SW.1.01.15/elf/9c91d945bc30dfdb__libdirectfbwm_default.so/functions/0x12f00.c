@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_bug、dfb_window_post_event 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000127f8、direct_messages_bug、dfb_window_post_event、FUN_00012008，使用字符串 "transform_point_in_window"，并访问全局量 LAB_00013030，根据条件分支处理。
 // 名称：FUN_00012f00
 // 地址：0x12f00
 // 组件：libdirectfbwm_default.so

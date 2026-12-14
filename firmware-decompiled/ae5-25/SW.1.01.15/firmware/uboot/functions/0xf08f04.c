@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f19ce4、FUN_00f08dc8。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00f19ce4、FUN_00f08dc8、FUN_00f08db8、FUN_00f3515c、FUN_00f351d8，使用字符串 "undefined instruction "，根据条件分支处理。
 // 名称：FUN_00f08f04
 // 地址：0xf08f04
 // 组件：U-Boot

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dlclose 的调用。
+// 功能：关闭共享库句柄并清空描述符
 // 名称：aws_shared_library_clean_up
 // 地址：0x474a68
 // 组件：libaws-cpp-sdk-core.so

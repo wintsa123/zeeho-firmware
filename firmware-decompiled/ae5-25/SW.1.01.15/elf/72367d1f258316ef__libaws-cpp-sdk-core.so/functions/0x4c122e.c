@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：预共享密钥（PSK）管理：计算已提供 PSK 列表的编码长度；先检查 param_1、param_2 是否为空；把结果写入输出参数 *param_2；主要调用 FUN_004f29f4、FUN_004fbab4、FUN_004c11bc、FUN_004fc688；通过循环遍历或分批处理数据；失败返回 -1。
 // 名称：FUN_004c122e
 // 地址：0x4c122e
 // 组件：libaws-cpp-sdk-core.so

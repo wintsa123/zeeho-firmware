@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomText::QDomText 的调用。
+// 功能：实现 toText：处理相关业务逻辑；调用 QDomNode::toText、FUN_00021c66、QDomText::QDomText，根据条件分支处理，返回处理结果。
 // 名称：toText
 // 地址：0x1d730
 // 组件：libQt5Xml.so.5.3.2

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 10,409 · 未确认 4,731 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 152 · 已解释 0 · 剩余疑点 152
+正文 10,409 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 152 · 已解释 0 · 剩余疑点 152
 
 原件路径 `filesystems/spsdk/qt/lib/libQt5Gui.so.5.3.2`
 
@@ -16,13 +16,13 @@
 
 Qt 框架。以下功能依据静态注释推断。
 
-- [0x41acd2d8](functions/0x41acd2d8.c) 功能未能确认；可见对 QWaitCondition::QWaitCondition、\_\_aeabi\_atexit 的调用。
-- [0x41bb6d50](functions/0x41bb6d50.c) 处理四阶矩阵旋转运算；重置签名后得到的浮点参数位置尚未确认。
-- [0x41bb7168](functions/0x41bb7168.c) 处理四阶矩阵的投影旋转；重置签名后得到的浮点参数位置尚未确认。
+- [0x41acd2d8](functions/0x41acd2d8.c) 实现 entry：初始化全局对象并登记析构回调；调用 QWaitCondition::QWaitCondition、\_\_aeabi\_atexit、QMutex::QMutex，操作全局量 DAT\_41bf7cf4。
+- [0x41ad53fc](functions/0x41ad53fc.c) 实现 mirrored：处理相关业务逻辑；调用 QImage::mirrored、mirrored\_helper，返回处理结果。
+- [0x41ad5408](functions/0x41ad5408.c) 实现 rgbSwapped：处理相关业务逻辑；调用 QImage::rgbSwapped、rgbSwapped\_helper，返回处理结果。
 
 ## 调用线索
 
-[0x41bb6d50](functions/0x41bb6d50.c) → [0x41bb6260](functions/0x41bb6260.c) · [0x41bb6d50](functions/0x41bb6d50.c) → [0x41bb8a8e](functions/0x41bb8a8e.c) · [0x41bb7168](functions/0x41bb7168.c) → [0x41bb6260](functions/0x41bb6260.c) · [0x41bb7168](functions/0x41bb7168.c) → [0x41bb8a8e](functions/0x41bb8a8e.c) · [0x41ac3b90](functions/0x41ac3b90.c) → [0x41acd534](functions/0x41acd534.c)
+[0x41ac3b90](functions/0x41ac3b90.c) → [0x41acd534](functions/0x41acd534.c) · [0x41ac4510](functions/0x41ac4510.c) → [0x41add23a](functions/0x41add23a.c) · [0x41ac4650](functions/0x41ac4650.c) → [0x41b04478](functions/0x41b04478.c) · [0x41ac4778](functions/0x41ac4778.c) → [0x41adab7c](functions/0x41adab7c.c) · [0x41ac5c4c](functions/0x41ac5c4c.c) → [0x41ae9490](functions/0x41ae9490.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

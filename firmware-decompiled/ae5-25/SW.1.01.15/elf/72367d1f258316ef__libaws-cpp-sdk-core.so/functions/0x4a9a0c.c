@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：返回连接当前的 early data 状态枚举值
 // 名称：s2n_connection_get_early_data_status
 // 地址：0x4a9a0c
 // 组件：libaws-cpp-sdk-core.so

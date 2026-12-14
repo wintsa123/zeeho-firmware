@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：StringUtils::LTrim(const char*)：用 find_if 找到首个非空白字符，erase 其前导空白后返回修剪后的字符串。
 // 名称：LTrim[abi:cxx11]
 // 地址：0x34c694
 // 组件：libaws-cpp-sdk-core.so

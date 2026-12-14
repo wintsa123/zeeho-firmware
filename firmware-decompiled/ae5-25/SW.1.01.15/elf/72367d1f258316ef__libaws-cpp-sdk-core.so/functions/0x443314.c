@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：处理解码 DATA 片段：调用流上保存的入站消息体回调，回调失败时记录错误并发送 RST_STREAM
 // 名称：aws_h2_stream_on_decoder_data_i
 // 地址：0x443314
 // 组件：libaws-cpp-sdk-core.so

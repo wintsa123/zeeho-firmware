@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hasTransitions、QTimeZonePrivate::invalidOffsetData 的调用。
+// 功能：实现 offsetData：处理相关业务逻辑；调用 QTimeZone::offsetData、hasTransitions、QTimeZonePrivate::invalidOffsetData、FUN_415154d4、FUN_41515514，根据条件分支处理，返回处理结果。
 // 名称：offsetData
 // 地址：0x41514ba0
 // 组件：libQt5Core.so.5.3.2

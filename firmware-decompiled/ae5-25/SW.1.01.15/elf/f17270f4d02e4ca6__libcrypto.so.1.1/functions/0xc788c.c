@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、ECPKPARAMETERS_free 的调用。
+// 功能：实现 d2i_ECPKParameters：处理相关业务逻辑；调用 FUN_000c6ae8、ERR_put_error、ECPKPARAMETERS_free、EC_GROUP_new_from_ecpkparameters、EC_GROUP_clear_free，使用字符串 "crypto/ec/ec_asn1.c"，根据条件分支处理，读写参数对象字段。
 // 名称：d2i_ECPKParameters
 // 地址：0xc788c
 // 组件：libcrypto.so.1.1

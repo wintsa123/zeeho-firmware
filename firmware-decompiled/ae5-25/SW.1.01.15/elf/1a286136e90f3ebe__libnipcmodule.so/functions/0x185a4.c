@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00018594。
+// 功能：QSequentialIterableImpl::atImpl<std::vector<int>>：按索引取出 vector 元素地址。
 // 名称：atImpl<std::vector<int,std::allocator<int>>>
 // 地址：0x185a4
 // 组件：libnipcmodule.so

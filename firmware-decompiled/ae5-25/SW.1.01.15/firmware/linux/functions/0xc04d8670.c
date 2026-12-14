@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __brelse、__fat_fs_error 的调用。
+// 功能：读取指定簇的 FAT 表项：校验访问范围（entry < max_cluster+2），调用 fat_ent_bread 取块并读取下一簇，出错报告 "invalid access to FAT (entry 0x%08x)"。
 // 名称：fat_ent_read
 // 地址：0xc04d8670
 // 组件：Linux

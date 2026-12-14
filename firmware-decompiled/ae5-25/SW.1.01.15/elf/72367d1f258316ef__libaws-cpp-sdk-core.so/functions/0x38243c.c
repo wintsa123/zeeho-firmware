@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、ConfigAndCredentialsCacheManager::GetCredentials 的调用。
+// 功能：Config 的 GetCachedCredentials 实现：从全局凭据缓存读取指定 profile 的 AWS 凭据。
 // 名称：GetCachedCredentials
 // 地址：0x38243c
 // 组件：libaws-cpp-sdk-core.so

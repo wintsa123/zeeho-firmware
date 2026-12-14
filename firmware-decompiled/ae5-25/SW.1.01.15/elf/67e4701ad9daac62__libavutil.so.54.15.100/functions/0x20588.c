@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 1。
+// 功能：实现 avpriv_scalarproduct_float_c：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：avpriv_scalarproduct_float_c
 // 地址：0x20588
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kfree 的调用。
+// 功能：提交异步执行：分配 async_entry 并初始化 func/data/cookie，关中断加入全局与域链表并 queue_work_on 调度，分配失败时同步直调。
 // 名称：__async_schedule
 // 地址：0xc0431690
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 2。
+// 功能：实现 Hal_MappingOutPipe：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x2edb、0xb4c、0xb5c，返回处理结果。
 // 名称：Hal_MappingOutPipe
 // 地址：0x955ce
 // 组件：8821cs.ko

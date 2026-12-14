@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_register_divider），调用 _register_divider。
+// 功能：传统 divider 注册接口：调用 _register_divider 并把结果 clk 句柄返回，错误码透传
 // 名称：clk_register_divider
 // 地址：0xc054f534
 // 组件：Linux

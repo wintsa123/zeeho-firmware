@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_alloc、skb_get_data 的调用。
+// 功能：实现 hci_h5_receive_msg：查询、读取或获取所需数据；调用 skb_alloc、skb_get_data、FUN_00019830、FUN_0001a4b4、FUN_00019070，使用字符串 "--------> H5_W4_DATA ACK "，并访问全局量 LAB_0001a898，按多分支选择处理路径。
 // 名称：hci_h5_receive_msg
 // 地址：0x1a860
 // 组件：libbt-vendor.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 4 处的函数指针间接调用。
+// 功能：窥视 qdisc 队首报文而不真正出队：若 qdisc->gso_skb（+0x48）已缓存则直接返回；否则调用 qdisc ops->dequeue 取出一个 skb 并存入该缓存，同时把其长度加回 backlog 字节并递增 qlen，以抵消出队时扣减的统计。
 // 名称：qdisc_peek_dequeued
 // 地址：0xc0642400
 // 组件：Linux

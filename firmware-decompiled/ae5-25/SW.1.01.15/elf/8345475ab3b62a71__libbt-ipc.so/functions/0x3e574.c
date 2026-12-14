@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_bd_addr、snprintf 的调用。
+// 功能：经典蓝牙扫描结果指示：格式化 +SCAN 输出含编号、RSSI、地址、名称、COD 的条目，写入 inquiry_found_devices 环形缓存并回调服务层 EVENT_SRV_DEVICE_FOUND。
 // 名称：AT_INDICATE_INQUIRY_RESULT
 // 地址：0x3e574
 // 组件：libbt-ipc.so

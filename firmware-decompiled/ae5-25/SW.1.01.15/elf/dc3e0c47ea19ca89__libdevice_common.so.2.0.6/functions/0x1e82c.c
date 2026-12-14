@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、android::Mutex::lock 的调用。
+// 功能：实现 binderDied：处理相关业务逻辑；调用 device::DeviceManagerNotifierDeathRecipient::binderDied、__android_log_print、android::Mutex::lock、FUN_0001e330、sp，使用字符串 "IDeviceManager"，根据条件分支处理，包含循环遍历。
 // 名称：binderDied
 // 地址：0x1e82c
 // 组件：libdevice_common.so.2.0.6

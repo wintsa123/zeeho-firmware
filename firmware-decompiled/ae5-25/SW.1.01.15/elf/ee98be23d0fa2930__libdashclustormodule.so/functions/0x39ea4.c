@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理 BT936 主设备回调：param_3==1 时发出 m_signal_bt960OPrimaryDevice；当 this+0xc4==1 时按主/副设备把地址存入 this+0x94 或 this+0xac，置连接状态与电量0xff并发出 Device1/2ConnState、Device1Battery 信号。
 // 名称：rec_device_bt960PrimaryDevice
 // 地址：0x39ea4
 // 组件：libdashclustormodule.so

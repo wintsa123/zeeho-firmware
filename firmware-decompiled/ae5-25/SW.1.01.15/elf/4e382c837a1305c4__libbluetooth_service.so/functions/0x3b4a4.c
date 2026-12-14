@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、AutoConnectDroppedDevice::getInstance 的调用。
+// 功能：实现 btSrv_stopDroppedAutoConnection：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv_stopDroppedAutoConnection、__android_log_print、AutoConnectDroppedDevice::getInstance、AutoConnectDroppedDevice::stopAutoConnectDroppedDevice，使用字符串 "BlueToothImpl"，返回处理结果。
 // 名称：btSrv_stopDroppedAutoConnection
 // 地址：0x3b4a4
 // 组件：libbluetooth_service.so

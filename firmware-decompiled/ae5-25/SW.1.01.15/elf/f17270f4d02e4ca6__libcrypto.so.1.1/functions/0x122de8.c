@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OCSP_REQUEST_get_ext_by_NID、OCSP_BASICRESP_get_ext_by_NID 的调用。
+// 功能：实现 OCSP_check_nonce：检查条件或比较数据并返回判断结果；调用 OCSP_REQUEST_get_ext_by_NID、OCSP_BASICRESP_get_ext_by_NID、OCSP_REQUEST_get_ext、OCSP_BASICRESP_get_ext、X509_EXTENSION_get_data，根据条件分支处理，返回处理结果。
 // 名称：OCSP_check_nonce
 // 地址：0x122de8
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_bmap、__fat_fs_error 的调用。
+// 功能：FAT get_block：计算文件块到簇的映射，必要时 fat_add_cluster 分配新簇，扩展目录/文件大小，越界报错。
 // 名称：fat_get_block
 // 地址：0xc04db3d4
 // 组件：Linux

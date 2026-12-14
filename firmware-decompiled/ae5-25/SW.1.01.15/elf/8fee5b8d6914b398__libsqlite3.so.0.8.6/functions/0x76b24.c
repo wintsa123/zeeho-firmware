@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、NAN 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0007628c、VectorSignedToFloat、NAN、CARRY4、FUN_000768f8，操作全局量 LAB_00076b44、LAB_00076ffc，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_00076b24
 // 地址：0x76b24
 // 组件：libsqlite3.so.0.8.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CIDME_GetCidcb、L2CA_BadMessage 的调用。
+// 功能：实现 MCB_UnmapFixedCidReq：处理相关业务逻辑；调用 CIDME_GetCidcb、L2CA_BadMessage、L2CA_UnmapFixedCidInd、CID_DisconnectCleanup、CH_StandardClose，根据条件分支处理，读写参数对象字段。
 // 名称：MCB_UnmapFixedCidReq
 // 地址：0x26f958
 // 组件：libGbtsTask.so

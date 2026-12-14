@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、EVP_MD_CTX_reset 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_CTX_new、EVP_MD_CTX_reset、EVP_MD_CTX_set_flags、EVP_md5、EVP_DigestInit_ex，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_00229e70
 // 地址：0x229e70
 // 组件：libalibabacloud-oss-cpp-sdk.so

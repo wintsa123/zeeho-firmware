@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、module_put 的调用。
+// 功能：释放 serio 端口对象：kfree 端口内存并 module_put 释放模块引用。
 // 名称：serio_release_port
 // 地址：0xc05e37f0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkcipher_walk_virt、crypto_xor 的调用。
+// 功能：CBC 加密：用 blkcipher walk 逐段遍历数据，每块先与前一密文块（首块为 IV）异或再调用底层 cipher 加密，并把本块密文保存为下一块链值。
 // 名称：crypto_cbc_encrypt
 // 地址：0xc050bd40
 // 组件：Linux

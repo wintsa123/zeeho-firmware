@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 Swap：复制、移动或整理数据；调用 google::protobuf::internal::GeneratedMessageReflection::Swap、LogMessage::LogMessage、GetReflection、object、LogMessage::~LogMessage，使用字符串 "google/protobuf/generated_message_reflection.…"，并访问全局量 LAB_00087790，按多分支选择处理路径。
 // 名称：Swap
 // 地址：0x872f0
 // 组件：libprotobuf.so.8.0.0

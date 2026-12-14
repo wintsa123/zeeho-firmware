@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__clocksource_select 的调用。
+// 功能：在 clocksource_mutex 保护下修改指定 clocksource 的 rating，并立即调用 __clocksource_select 重新评估当前时钟源。
 // 名称：clocksource_change_rating
 // 地址：0xc044be38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0。
+// 功能：以指定初始缓冲大小打印 JSON：校验长度非负，申请 param_2 字节并挂载打印钩子，打印失败释放缓冲，成功返回字符串
 // 名称：cJSON_PrintBuffered
 // 地址：0x574d88
 // 组件：libaws-cpp-sdk-core.so

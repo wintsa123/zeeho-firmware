@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：向 wb 提交 writeback_work：先对 work->done(work+0x20) 原子加一增加完成计数；若 wb 工作链表有效则把 work 的 list 节点(work+0x18) 插入 wb->work_list(wb+0x84)，并 mod_delayed_work_on(1,_DAT_c0842468,&wb->dwork,0) 立即唤醒 wb 线程；否则调用 finish_writeback_work 直接完成；末尾恢复软中断。
 // 名称：wb_queue_work
 // 地址：0xc04aaf5c
 // 组件：Linux

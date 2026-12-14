@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alarm_start、schedule 的调用。
+// 功能：alarmtimer nanosleep 循环：启动 alarm 后调度任务睡眠，被唤醒时取消剩余 timer，并根据是否被信号中断返回剩余时间状态。
 // 名称：alarmtimer_do_nsleep
 // 地址：0xc044e048
 // 组件：Linux

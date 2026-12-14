@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的更新路径（fuse_update_ctime.part.0），调用 current_time、__mark_inode_dirty。
+// 功能：刷新 inode 的 ctime 为当前时间并标记 inode 脏（I_DIRTY_SYNC），用于目录项变更后的时间同步。
 // 名称：fuse_update_ctime.part.0
 // 地址：0xc04e133c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：InstanceElecConsume::CaculateElectConsume：把瞬时电耗原始值按 1/10 换算后减去 30000 偏移，结果钳位到 [-90,30] 并打印调试日志返回。
 // 名称：CaculateElectConsume
 // 地址：0x182824
 // 组件：libdashclustoractivity.so

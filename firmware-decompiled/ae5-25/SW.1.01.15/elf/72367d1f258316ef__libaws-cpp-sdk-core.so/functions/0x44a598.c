@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_tls_connection_options_clean_up 的调用。
+// 功能：销毁代理配置：释放主机字节缓冲，清理并释放 TLS 选项，释放代理策略引用并归还配置结构内存
 // 名称：aws_http_proxy_config_destroy
 // 地址：0x44a598
 // 组件：libaws-cpp-sdk-core.so

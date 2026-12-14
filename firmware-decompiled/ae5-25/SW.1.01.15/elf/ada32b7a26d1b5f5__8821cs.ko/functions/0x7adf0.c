@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 cfg80211_rtw_set_wiphy_params：设置、写入或发送数据；调用 printk，使用字符串 "%s%sRTW: %s "，根据条件分支处理，返回处理结果。
 // 名称：cfg80211_rtw_set_wiphy_params
 // 地址：0x7adf0
 // 组件：8821cs.ko

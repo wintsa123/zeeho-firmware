@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0xa8 处的函数指针间接调用。
+// 功能：查询块是否保留封装：若实现 _block_isreserved 回调则调用并返回结果，否则返回 0。
 // 名称：mtd_block_isreserved
 // 地址：0xc05a7e08
 // 组件：Linux

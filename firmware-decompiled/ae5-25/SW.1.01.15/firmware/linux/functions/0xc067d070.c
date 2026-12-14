@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：按网络命名空间与表号取fib_table：在fib_table_hash中按hash(tb_id)遍历匹配返回，不存在返回NULL。
 // 名称：fib_get_table
 // 地址：0xc067d070
 // 组件：Linux

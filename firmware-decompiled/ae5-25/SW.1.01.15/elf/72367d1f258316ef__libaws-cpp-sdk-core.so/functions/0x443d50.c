@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_raise_error_private 的调用。
+// 功能：错误抛出辅助：调用 aws_raise_error_private 设置传入错误码并返回 -1
 // 名称：FUN_00443d50
 // 地址：0x443d50
 // 组件：libaws-cpp-sdk-core.so

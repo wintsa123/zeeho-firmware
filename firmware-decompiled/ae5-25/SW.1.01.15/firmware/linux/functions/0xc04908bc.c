@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_want_write、down_write 的调用。
+// 功能：修改文件权限的通用实现：mnt_want_write 后构造 iattr 的 ia_mode=S_IFMT|mode，inode 写锁下 notify_change 提交并处理租约/ACL，最后释放写引用
 // 名称：chmod_common
 // 地址：0xc04908bc
 // 组件：Linux

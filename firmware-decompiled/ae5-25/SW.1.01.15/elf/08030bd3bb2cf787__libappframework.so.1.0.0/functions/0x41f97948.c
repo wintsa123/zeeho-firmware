@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_atexit 的调用。
+// 功能：静态初始化：将全局单例 gModuleManager（QSharedPointer<ModuleManagerImpl>）置空，并通过 __aeabi_atexit 注册其退出析构。
 // 名称：_INIT_2
 // 地址：0x41f97948
 // 组件：libappframework.so.1.0.0

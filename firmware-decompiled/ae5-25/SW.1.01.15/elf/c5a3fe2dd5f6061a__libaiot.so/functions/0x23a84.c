@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：实现 mbedtls_debug_print_mpi：输出日志或调试信息；调用 snprintf、FUN_000236d8，使用字符串 "value of \'%s\' (%d bits) is: "，并访问全局量 DAT_00053738，根据条件分支处理。
 // 名称：mbedtls_debug_print_mpi
 // 地址：0x23a84
 // 组件：libaiot.so

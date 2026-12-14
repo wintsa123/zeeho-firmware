@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_crypto_free_dev 的调用。
+// 功能：释放加密上下文：若已分配硬件设备则调用 sp_crypto_free_dev 释放，并清空设备句柄与类型字段。
 // 名称：crypto_ctx_exit
 // 地址：0xc05f51ca
 // 组件：Linux

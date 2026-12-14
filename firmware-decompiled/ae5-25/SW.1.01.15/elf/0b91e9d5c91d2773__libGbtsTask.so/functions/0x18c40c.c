@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdUtilDLAddFromAddrOnly、CsrBtSdUtilUpdateTrustedDeviceList 的调用。
+// 功能：实现 CsrBtSdUpdateDeviceReqAllState：设置、写入或发送数据；调用 CsrBtSdUtilDLAddFromAddrOnly、CsrBtSdUtilUpdateTrustedDeviceList、CsrCmnListSearch、CsrPmemAlloc、CsrSchedMessagePut，操作全局量 LAB_0018c5d4、LAB_0018c64e，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtSdUpdateDeviceReqAllState
 // 地址：0x18c40c
 // 组件：libGbtsTask.so

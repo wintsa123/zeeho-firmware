@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e687fe、FUN_ram_02e68ab4。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02e687fe、FUN_ram_02e68ab4、FUN_ram_02e68aaa、FUN_ram_02e68ad0、FUN_ram_02e68ac0，使用字符串 "Calibration idle thread"，读写参数对象字段。
 // 名称：FUN_ram_02e6e13e
 // 地址：0x2e6e13e
 // 组件：eCos

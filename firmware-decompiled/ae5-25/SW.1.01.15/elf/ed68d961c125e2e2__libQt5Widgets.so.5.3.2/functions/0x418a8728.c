@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_418a8644、FUN_4186e0fe。
+// 功能：实现 baseStyle：处理相关业务逻辑；调用 QProxyStyle::baseStyle、FUN_418a8644、FUN_4186e0fe，返回处理结果。
 // 名称：baseStyle
 // 地址：0x418a8728
 // 组件：libQt5Widgets.so.5.3.2

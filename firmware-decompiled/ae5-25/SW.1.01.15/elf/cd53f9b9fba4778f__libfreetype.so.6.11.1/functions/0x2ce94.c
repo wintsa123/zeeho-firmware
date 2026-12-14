@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB_0002ceba、LAB_0002ceee，根据条件分支处理，读写参数对象字段，使用常量 0x7ffffffe、0x1fffffff、0x7fffffff。
 // 名称：FUN_0002ce94
 // 地址：0x2ce94
 // 组件：libfreetype.so.6.11.1

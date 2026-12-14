@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GenerateGetEnumDescriptorSpecializations、EnumGenerator::GenerateGetEnumDescriptorSpecializations 的调用。
+// 功能：实现 GenerateGetEnumDescriptorSpecializations：查询、读取或获取所需数据；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateGetEnumDescriptorSpecializations、EnumGenerator::GenerateGetEnumDescriptorSpecializations，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：GenerateGetEnumDescriptorSpecializations
 // 地址：0x49b28
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg 的调用。
+// 功能：实现 _halrf_run_tssi_slope_8733b：解析输入并执行相应处理流程；调用 odm_set_bb_reg。
 // 名称：_halrf_run_tssi_slope_8733b
 // 地址：0x106f70
 // 组件：8733bs.ko

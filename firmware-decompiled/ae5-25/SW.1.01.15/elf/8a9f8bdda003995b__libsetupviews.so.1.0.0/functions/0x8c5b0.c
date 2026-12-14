@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupUsbTest::highToFull：按端口索引 0/1 向 ehci-platform.1/2 的 usb_speed_switch 写 0，切到 Full Speed。
 // 名称：highToFull
 // 地址：0x8c5b0
 // 组件：libsetupviews.so.1.0.0

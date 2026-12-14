@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_get_flags、CRYPTO_zalloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN_get_flags、CRYPTO_zalloc、CRYPTO_secure_zalloc、memcpy、OPENSSL_cleanse，使用字符串 "crypto/bn/bn_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00090b70
 // 地址：0x90b70
 // 组件：libcrypto.so.1.1

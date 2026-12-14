@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：实现串口 BREAK 控制：从 tty 取 gs_port 及 port_usb，在关中断状态下调用 gadget 驱动的 break_ctl 回调转发参数并返回结果。
 // 名称：gs_break_ctl
 // 地址：0xc0615084
 // 组件：Linux

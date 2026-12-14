@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HierarchicalStateMachine::atomic::add 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 HierarchicalStateMachine::atomic::add，根据条件分支处理。
 // 名称：FUN_00018ada
 // 地址：0x18ada
 // 组件：libHStateMachine.so.2.0.3

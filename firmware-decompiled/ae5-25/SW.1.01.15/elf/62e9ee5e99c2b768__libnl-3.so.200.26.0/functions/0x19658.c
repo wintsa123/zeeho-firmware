@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、nl_object_dump 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __errno_location、fprintf、nl_object_dump、nl_cache_include、nl_cache_include_v2，使用字符串 "DBG<2>%20s:%-4u %s: Including object %p into …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00019658
 // 地址：0x19658
 // 组件：libnl-3.so.200.26.0

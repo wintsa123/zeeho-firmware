@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_h1_connection_try_process_read_messages 的调用。
+// 功能：向 H1 连接投递收到的原始报文：校验长度不超过连接剩余读窗口，扣减窗口并把消息节点挂入读缓冲队列、累加待处理字节，然后触发 aws_h1_connection_try_process_read_messages
 // 名称：FUN_0042ced4
 // 地址：0x42ced4
 // 组件：libaws-cpp-sdk-core.so

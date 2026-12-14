@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、Api_BtPhone::getBtPhoneState 的调用。
+// 功能：DashTheme01::keyDoubleClickDown：与 keyDoubleClickUp 对称，写入 this+0x7a4 并在蓝牙电话状态为 7/8 时调用 Api_BtPhone::playNextSig 触发下一曲。
 // 名称：keyDoubleClickDown
 // 地址：0xbd4aa
 // 组件：libdashclustoractivity.so

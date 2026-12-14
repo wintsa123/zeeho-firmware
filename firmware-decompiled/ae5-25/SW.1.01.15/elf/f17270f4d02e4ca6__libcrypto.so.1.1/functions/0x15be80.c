@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_OBJECT_new、X509_get_issuer_name 的调用。
+// 功能：实现 X509_STORE_CTX_get1_issuer：设置、写入或发送数据；调用 X509_OBJECT_new、X509_get_issuer_name、X509_STORE_CTX_get_by_subject、X509_OBJECT_free、FUN_0015de10，操作全局量 LAB_0015bf60，根据条件分支处理，包含循环遍历。
 // 名称：X509_STORE_CTX_get1_issuer
 // 地址：0x15be80
 // 组件：libcrypto.so.1.1

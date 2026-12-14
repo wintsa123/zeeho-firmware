@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用给定种子重置 Random 生成器的状态。
 // 名称：Reseed
 // 地址：0xba40c
 // 组件：libtesting-resources.so

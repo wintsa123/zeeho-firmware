@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockref_get、configfs_detach_prep 的调用。
+// 功能：分离前准备：递归遍历目录树，检查活动项与依赖计数，给 dirent 标记 DETACHING（0x100），有占用则失败返回。
 // 名称：configfs_detach_prep
 // 地址：0xc04d00b4
 // 组件：Linux

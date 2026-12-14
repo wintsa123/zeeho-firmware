@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_notify 的调用。
+// 功能：Gadget 状态变化工作项：若已绑定设备则调用 sysfs_notify 唤醒等待 state 属性的用户空间轮询。
 // 名称：usb_gadget_state_work
 // 地址：0xc05d2cdc
 // 组件：Linux

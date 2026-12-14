@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_headers_count 的调用。
+// 功能：清空 HTTP 头集合：遍历所有头条目，释放每个条目保存名称和值的动态存储，随后重置头数组
 // 名称：aws_http_headers_clear
 // 地址：0x44e068
 // 组件：libaws-cpp-sdk-core.so

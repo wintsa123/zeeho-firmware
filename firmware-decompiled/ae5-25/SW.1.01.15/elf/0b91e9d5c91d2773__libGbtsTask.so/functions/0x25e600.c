@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0025dd60、FUN_0025da88。
+// 功能：实现 dm_sm_reset_keys：清理、释放相关资源或注销对象；调用 FUN_0025dd60、FUN_0025da88、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_reset_keys
 // 地址：0x25e600
 // 组件：libGbtsTask.so

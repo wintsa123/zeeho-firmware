@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、_rtw_memcpy 的调用。
+// 功能：实现 rtw_set_p2p_ps_offload_cmd：设置、写入或发送数据；调用 _rtw_memset、_rtw_memcpy、rtw_get_stainfo、printk、rtw_halmac_p2pps，使用字符串 "%s%sRTW: ERROR %s , psta was NULL "，并访问全局量 LAB_0009706e，根据条件分支处理。
 // 名称：rtw_set_p2p_ps_offload_cmd
 // 地址：0x96fec
 // 组件：8821cs.ko

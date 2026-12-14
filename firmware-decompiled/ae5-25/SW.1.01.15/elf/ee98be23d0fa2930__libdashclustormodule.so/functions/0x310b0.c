@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：Api_BtPhone::sortPhoneBookData，对传入的 QList<BtPhonebookRecord> 以 comparePhoneBookData 为比较器调用 qSort 排序。
 // 名称：sortPhoneBookData
 // 地址：0x310b0
 // 组件：libdashclustormodule.so

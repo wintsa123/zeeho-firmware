@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::lock、android::RefBase::weakref_type::incWeak 的调用。
+// 功能：实现 unlinkToDeath：处理相关业务逻辑；调用 android::BpBinder::unlinkToDeath、Mutex::lock、android::RefBase::weakref_type::incWeak、android::RefBase::weakref_type::decWeak、android::VectorImpl::removeItemsAt，操作全局量 LAB_00029998，根据条件分支处理，包含循环遍历。
 // 名称：unlinkToDeath
 // 地址：0x298da
 // 组件：libbinder.so

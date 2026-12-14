@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDir::tempPath、QDir::homePath 的调用。
+// 功能：实现 writableLocation：处理相关业务逻辑；调用 QStandardPaths::writableLocation、QDir::tempPath、QDir::homePath、qgetenv、FUN_4151b626，使用字符串 "/.qttest/share"，并访问全局量 LAB_4157af0c，按多分支选择处理路径。
 // 名称：writableLocation
 // 地址：0x4157ad6c
 // 组件：libQt5Core.so.5.3.2

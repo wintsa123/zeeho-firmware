@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：testing::Message 对 100 字节字符串字面量的输出重载，把字面量写入内部 stringstream。
 // 名称：operator<<
 // 地址：0xc651a
 // 组件：libtesting-resources.so

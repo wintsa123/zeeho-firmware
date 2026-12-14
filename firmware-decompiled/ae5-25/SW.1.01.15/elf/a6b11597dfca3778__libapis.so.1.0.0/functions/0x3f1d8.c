@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLocal8Bit_helper 的调用。
+// 功能：QString::toLocal8Bit() 右值版本：调用 QString::toLocal8Bit_helper 把字符串转换为本地 8 位编码字节串。
 // 名称：toLocal8Bit
 // 地址：0x3f1d8
 // 组件：libapis.so.1.0.0

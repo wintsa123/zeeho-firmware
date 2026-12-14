@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：QSharedPointer 控制块释放的另一实例：弱引用归零调用 deleter，强引用归零释放控制块。
 // 名称：FUN_00049fb0
 // 地址：0x49fb0
 // 组件：libcfeasyconnect.so

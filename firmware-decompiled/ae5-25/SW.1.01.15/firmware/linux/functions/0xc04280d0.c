@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、task_cputime_adjusted 的调用。
+// 功能：采集进程或子进程资源用量：清零 rusage 后按 who 取当前任务或子任务，累计用户/系统 cputime、最大 RSS、缺页和上下文切换数并输出。
 // 名称：k_getrusage
 // 地址：0xc04280d0
 // 组件：Linux

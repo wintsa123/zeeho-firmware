@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、warn_slowpath_null 的调用。
+// 功能：随机读取后的熵记账：按读取字节数扣减输入池熵计数（每字节 8 位，带上限保护），低于阈值时唤醒 random_read 等待者并发送 SIGIO。
 // 名称：account.part.0
 // 地址：0xc0568700
 // 组件：Linux

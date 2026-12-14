@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_sha256_new 的调用。
+// 功能：计算请求负载哈希：若未提供预计算哈希则创建 SHA256、读取 signable 负载流分块哈希并以十六进制写入 payload_hash_buffer，否则直接复制已有哈希串。
 // 名称：FUN_0040e920
 // 地址：0x40e920
 // 组件：libaws-cpp-sdk-core.so

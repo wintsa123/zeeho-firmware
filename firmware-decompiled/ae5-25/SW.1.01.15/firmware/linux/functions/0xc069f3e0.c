@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec、rtnl_trylock 的调用。
+// 功能：处理 proxy_ndp sysctl 写入：更新接口的代理 NDP 开关并在值变化时发送 IPv6 netconf 通知。
 // 名称：addrconf_sysctl_proxy_ndp
 // 地址：0xc069f3e0
 // 组件：Linux

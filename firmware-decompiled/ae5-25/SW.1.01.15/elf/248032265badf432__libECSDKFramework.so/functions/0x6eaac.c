@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 decodeUnicodeEscapeSequence、std::__cxx11::string::_M_create 的调用。
+// 功能：解析一个 Unicode 码点：先读取 \uXXXX，若为高代理项 0xD800–0xDBFF 则要求紧随第二个 \uXXXX 并按代理对公式合成补充平面码点，否则报错。
 // 名称：decodeUnicodeCodePoint
 // 地址：0x6eaac
 // 组件：libECSDKFramework.so

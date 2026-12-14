@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageCancel、MessageSendLater 的调用。
+// 功能：暂停/恢复 PBAP 下载：取消定时器、保存暂停标志并在恢复时重发0x42消息。
 // 名称：btAPI_PBAPC_Pause
 // 地址：0x4f28c
 // 组件：libbt-ipc.so

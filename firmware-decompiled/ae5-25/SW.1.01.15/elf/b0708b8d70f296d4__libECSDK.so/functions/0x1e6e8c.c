@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ATTRIBUTE_create_by_OBJ、X509at_add1_attr 的调用。
+// 功能：实现 X509at_add1_attr_by_OBJ：设置、写入或发送数据；调用 X509_ATTRIBUTE_create_by_OBJ、X509at_add1_attr、X509_ATTRIBUTE_free，根据条件分支处理。
 // 名称：X509at_add1_attr_by_OBJ
 // 地址：0x1e6e8c
 // 组件：libECSDK.so

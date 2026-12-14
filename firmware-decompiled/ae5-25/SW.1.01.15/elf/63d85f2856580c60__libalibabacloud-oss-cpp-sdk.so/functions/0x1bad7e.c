@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001be95c、FUN_001bdb38、FUN_001b8552、FUN_001bd2ec、operator_new，使用字符串 "collectComments"，读写参数对象字段，返回处理结果。
 // 名称：FUN_001bad7e
 // 地址：0x1bad7e
 // 组件：libalibabacloud-oss-cpp-sdk.so

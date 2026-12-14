@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、QMessageLogger::debug 的调用。
+// 功能：Music::PlayStartSig：Api_BtPhone 单例存在时打印蓝牙地址并调用 playStartSig 下发播放控制。
 // 名称：PlayStartSig
 // 地址：0x11f42c
 // 组件：libdashclustoractivity.so

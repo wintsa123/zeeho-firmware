@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：全局 iostream 初始化桩：在 (1,0xffff) 条件下构造 DAT_00688430 的 ios_base::Init 并注册 atexit 析构。
 // 名称：FUN_0034e4f4
 // 地址：0x34e4f4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wait_rcu_gp、kmem_cache_destroy 的调用。
+// 功能：注销 I/O 调度器类型：从全局链表摘除类型节点，等待 RCU 宽限期让在途读者退出，然后销毁其 io_cq slab 缓存并清空指针。
 // 名称：elv_unregister
 // 地址：0xc05192e4
 // 组件：Linux

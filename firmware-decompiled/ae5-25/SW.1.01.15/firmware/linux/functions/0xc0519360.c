@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 elv_rqhash_del_constprop_0、CARRY4 的调用。
+// 功能：把请求加入队列的派发链表尾部：若是 last_merge 则清空，从哈希移除并递减排序计数，设置请求所属队列、插入双向链表尾部并更新队列 last_sector 边界。
 // 名称：elv_dispatch_add_tail
 // 地址：0xc0519360
 // 组件：Linux

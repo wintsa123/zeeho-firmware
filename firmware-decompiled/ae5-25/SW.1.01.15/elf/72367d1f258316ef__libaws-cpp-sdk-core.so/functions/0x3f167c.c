@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_Impl::_M_del 的调用。
+// 功能：从 Credentials 的 counted-deleter 控制块取出删除器 lambda：_M_del 经 _Sp_ebo_helper<0,lambda>::_S_get 返回删除器对象。
 // 名称：_M_del
 // 地址：0x3f167c
 // 组件：libaws-cpp-sdk-core.so

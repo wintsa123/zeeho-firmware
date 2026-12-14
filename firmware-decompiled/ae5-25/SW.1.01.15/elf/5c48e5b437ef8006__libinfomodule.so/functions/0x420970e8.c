@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 InfoModulePlugin 拷贝 InfoModule 的共享指针并增加引用计数。
 // 名称：getInfoModule
 // 地址：0x420970e8
 // 组件：libinfomodule.so

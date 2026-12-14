@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、fsnotify_detach_mark 的调用。
+// 功能：销毁 fsnotify mark：在 group->mark_mutex 下调用 fsnotify_detach_mark 摘除 mark，解锁后调用 __fsnotify_free_mark，若返回非 0 则走 fsnotify_free_mark.part.0 的延迟释放流程
 // 名称：fsnotify_destroy_mark
 // 地址：0xc04b9114
 // 组件：Linux

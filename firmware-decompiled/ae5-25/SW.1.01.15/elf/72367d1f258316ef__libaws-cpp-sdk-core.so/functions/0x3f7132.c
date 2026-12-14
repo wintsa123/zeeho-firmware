@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003f721c。
+// 功能：拷贝 StlAllocator<HttpClientStream>（经 FUN_003f721c 取内部 allocator）：返回新分配器对象。
 // 名称：FUN_003f7132
 // 地址：0x3f7132
 // 组件：libaws-cpp-sdk-core.so

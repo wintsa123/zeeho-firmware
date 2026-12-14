@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、fl_release 的调用。
+// 功能：释放套接字flowlabel链表：关闭BH后逐个fl_release并用call_rcu_sched回收链表节点。
 // 名称：fl6_free_socklist
 // 地址：0xc06b9df0
 // 组件：Linux

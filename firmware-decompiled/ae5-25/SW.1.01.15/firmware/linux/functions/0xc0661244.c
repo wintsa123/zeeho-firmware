@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_ratelimit、printk 的调用。
+// 功能：解析 TCP 首部选项：支持 MSS、窗口缩放、SACK、时间戳、Fast Open 等，把结果填入 tcp_options_received 并返回选项长度。
 // 名称：tcp_parse_options
 // 地址：0xc0661244
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __cxa_bad_typeid：构造异常对象并抛出异常；调用 __cxa_allocate_exception、__cxa_throw，操作全局量 PTR__bad_typeid_00328b1c。
 // 名称：__cxa_bad_typeid
 // 地址：0x2368fc
 // 组件：libECSDK.so

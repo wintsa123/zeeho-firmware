@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap 的调用。
+// 功能：实现 assign：设置、写入或发送数据；调用 std::wstring::assign、swap，返回处理结果。
 // 名称：assign
 // 地址：0x29bc6c
 // 组件：libECSDK.so

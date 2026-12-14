@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：vfs_ioctl：根据 file->f_op 选择 unlocked_ioctl 或 compat_ioctl 回调执行具体 ioctl，无对应回调返回 -ENOTTY。
 // 名称：vfs_ioctl
 // 地址：0xc049da50
 // 组件：Linux

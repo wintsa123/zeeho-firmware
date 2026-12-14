@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 igmp6_mcf_get_next、__local_bh_enable_ip 的调用。
+// 功能：igmp6_mcf 序列的 start 回调：初始化游标并定位到首个组播过滤条目。
 // 名称：igmp6_mcf_seq_start
 // 地址：0xc06b0f2c
 // 组件：Linux

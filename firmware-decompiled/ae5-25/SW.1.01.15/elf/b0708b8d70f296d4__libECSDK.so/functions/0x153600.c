@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 putDomainNameAsLabels 的调用。
+// 功能：实现 putDeleteRRSetWithLimit：清理、释放相关资源或注销对象；调用 putDomainNameAsLabels，根据条件分支处理，读写参数对象字段。
 // 名称：putDeleteRRSetWithLimit
 // 地址：0x153600
 // 组件：libECSDK.so

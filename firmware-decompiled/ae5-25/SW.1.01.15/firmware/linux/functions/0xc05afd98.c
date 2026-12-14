@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 panic_nand_wait_constprop_0、__memzero 的调用。
+// 功能：panic 路径写 NAND：清零 OOB 后直接调用写操作路径，并在失败时触发 panic。
 // 名称：panic_nand_write
 // 地址：0xc05afd98
 // 组件：Linux

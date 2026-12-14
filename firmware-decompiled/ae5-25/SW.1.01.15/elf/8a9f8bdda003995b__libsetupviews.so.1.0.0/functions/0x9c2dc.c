@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SpLockButton::isDown、setDpsState 的调用。
+// 功能：SetupBongiovi::clickDspBtn：读取 DPS 按钮按下状态，更新界面状态（用户触发）并执行 DPS 开关设置。
 // 名称：clickDspBtn
 // 地址：0x9c2dc
 // 组件：libsetupviews.so.1.0.0

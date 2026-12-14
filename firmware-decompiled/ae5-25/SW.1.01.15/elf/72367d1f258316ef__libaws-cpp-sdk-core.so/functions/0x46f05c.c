@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 1。
+// 功能：返回 TLS 签名算法枚举对应的名称字符串
 // 名称：aws_tls_signature_algorithm_str
 // 地址：0x46f05c
 // 组件：libaws-cpp-sdk-core.so

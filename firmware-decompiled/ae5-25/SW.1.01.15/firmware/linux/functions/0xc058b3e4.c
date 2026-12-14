@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_disable、pm_runtime_reinit 的调用。
+// 功能：移除设备前的 runtime PM 清理：禁用 runtime PM 并重新初始化其状态。
 // 名称：pm_runtime_remove
 // 地址：0xc058b3e4
 // 组件：Linux

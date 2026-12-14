@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createNode、SUB41 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_000312c2、QMapDataBase::createNode、FUN_00022ea8、FUN_00030b88、FUN_00022eda，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00031316
 // 地址：0x31316
 // 组件：libQt5DBus.so.5.3.2

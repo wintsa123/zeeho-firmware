@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、nf_register_queue_handler 的调用。
+// 功能：为网络命名空间创建 nfnetlink_queue 的 proc 条目并注册 netfilter 队列处理函数。
 // 名称：nfnl_queue_net_init
 // 地址：0xc07eeb48
 // 组件：Linux

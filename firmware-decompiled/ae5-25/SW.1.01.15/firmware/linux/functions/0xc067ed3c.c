@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：设备关闭时同步FIB：把输出设备为该dev的fib_nh标记dead，处理local/组播等特殊路由，返回受影响的外部条目计数。
 // 名称：fib_sync_down_dev
 // 地址：0xc067ed3c
 // 组件：Linux

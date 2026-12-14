@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Music::DoubleDownClick：双击下键处理目前仅输出调试日志，未执行其它操作。
 // 名称：DoubleDownClick
 // 地址：0x1210cc
 // 组件：libdashclustoractivity.so

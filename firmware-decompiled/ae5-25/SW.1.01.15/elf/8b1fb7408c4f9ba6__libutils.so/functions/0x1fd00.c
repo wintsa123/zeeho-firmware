@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrinter::LogPrinter、print 的调用。
+// 功能：实现 log：输出日志或调试信息；调用 android::CallStack::log、LogPrinter::LogPrinter、print、Printer::~Printer，操作全局量 PTR_printLine_00032a60，返回处理结果。
 // 名称：log
 // 地址：0x1fd00
 // 组件：libutils.so

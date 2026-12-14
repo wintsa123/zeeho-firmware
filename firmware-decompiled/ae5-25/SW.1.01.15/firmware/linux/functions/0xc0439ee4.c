@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_1 偏移 4 处的操作。
+// 功能：初始化等待队列头：初始化自旋锁并让 wait_queue_head 的链表头指向自身。
 // 名称：__init_waitqueue_head
 // 地址：0xc0439ee4
 // 组件：Linux

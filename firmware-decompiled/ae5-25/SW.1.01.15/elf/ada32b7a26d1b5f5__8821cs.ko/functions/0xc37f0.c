@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_h2c_pkt_hdr_88xx、send_h2c_pkt_88xx 的调用。
+// 功能：实现 erase_flash_88xx：清理、释放相关资源或注销对象；调用 memset、set_h2c_pkt_hdr_88xx、send_h2c_pkt_88xx，使用字符串 "[ERR]send h2c!! "，根据条件分支处理，包含循环遍历。
 // 名称：erase_flash_88xx
 // 地址：0xc37f0
 // 组件：8821cs.ko

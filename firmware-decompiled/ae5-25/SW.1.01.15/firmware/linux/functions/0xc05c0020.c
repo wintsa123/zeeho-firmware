@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、hcd_buffer_alloc 的调用。
+// 功能：为控制传输分配一致性 DMA 缓冲：调用 hcd_buffer_alloc 并把传输数据拷贝到 bounce 缓冲。
 // 名称：hcd_alloc_coherent
 // 地址：0xc05c0020
 // 组件：Linux

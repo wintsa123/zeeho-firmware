@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::append、FUN_418ecc10、operator_new、FUN_41873a42，根据条件分支处理。
 // 名称：FUN_418ecc88
 // 地址：0x418ecc88
 // 组件：libQt5Widgets.so.5.3.2

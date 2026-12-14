@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyleOptionTab::QStyleOptionTab、QTabBar::shape 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QStyleOptionTab::QStyleOptionTab、QTabBar::shape、QWidget::style、QStyleOption::init、QTabBar::documentMode，操作全局量 LAB_418fa882、LAB_418fa87a，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_418fa7fa
 // 地址：0x418fa7fa
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::realloc、detach_helper 的调用。
+// 功能：快速获取 QHash 中全部键并返回为 QStringList：新建空列表后遍历哈希节点逐个追加键字符串。
 // 名称：keys
 // 地址：0x41f3c
 // 组件：libapis.so.1.0.0

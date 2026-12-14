@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：ECManagerNotifier 回调 A：用 FUN_00016d98 构造参数对象，通过外层 +0x1ac 的回调接口虚表 +8 方法转发 param_2，随后清理临时对象。
 // 名称：FUN_00013aa4
 // 地址：0x13aa4
 // 组件：ec_manager_service

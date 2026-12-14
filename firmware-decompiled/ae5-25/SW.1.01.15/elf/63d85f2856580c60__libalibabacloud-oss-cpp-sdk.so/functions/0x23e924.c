@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_match_token、_M_try_char 的调用。
+// 功能：实现 _M_expression_term<true,true>：处理相关业务逻辑；调用 std::__cxx11::regex_traits<char> >::_M_expression_term<true, true>、std::__cxx11::regex_traits<char>>::_M_expression_term<true,true>、_M_match_token、_M_try_char、__throw_regex_error，使用字符串 "Unexpected character in br…
 // 名称：_M_expression_term<true,true>
 // 地址：0x23e924
 // 组件：libalibabacloud-oss-cpp-sdk.so

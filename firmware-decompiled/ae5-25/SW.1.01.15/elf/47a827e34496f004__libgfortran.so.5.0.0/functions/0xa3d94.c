@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error、getenv 的调用。
+// 功能：实现 _gfortran_get_environment_variable_i4：查询、读取或获取所需数据；调用 _gfortran_runtime_error、memset、FUN_00022ab8、FUN_00022ae4、getenv，使用字符串 "Name is required for get_environment_variable…"，并访问全局量 LAB_000a3e26，根据条件分支处理。
 // 名称：_gfortran_get_environment_variable_i4
 // 地址：0xa3d94
 // 组件：libgfortran.so.5.0.0

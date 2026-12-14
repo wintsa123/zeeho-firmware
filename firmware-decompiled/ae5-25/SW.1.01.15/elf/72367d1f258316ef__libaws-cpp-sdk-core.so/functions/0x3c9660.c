@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_buffer_size 的调用。
+// 功能：计算两个 deque<function<void()>*> 迭代器之间的距离：按节点缓冲区大小折算，加上各自节点内指针偏移，返回元素个数差。
 // 名称：operator-
 // 地址：0x3c9660
 // 组件：libaws-cpp-sdk-core.so

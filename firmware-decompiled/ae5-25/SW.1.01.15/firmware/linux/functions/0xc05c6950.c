@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、mutex_lock_interruptible 的调用。
+// 功能：解析配置号并加设备锁调用 usb_set_configuration 切换配置。
 // 名称：bConfigurationValue_store
 // 地址：0xc05c6950
 // 组件：Linux

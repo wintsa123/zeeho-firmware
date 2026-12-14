@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、printk 的调用。
+// 功能：遍历 YAFFS 设备全部数据块，逐块调用 yaffs_verify_blk 核对块状态，并检查块结构中的状态字节与空闲/已分配计数是否一致，调试模式下用 printk 报告异常。
 // 名称：yaffs_verify_blocks
 // 地址：0xc04fa404
 // 组件：Linux

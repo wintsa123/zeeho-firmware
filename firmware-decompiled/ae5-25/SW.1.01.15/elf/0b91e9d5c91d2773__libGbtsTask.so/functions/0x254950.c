@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hcievt_ulp_id_pdufmt、hcievt_id_pdufmt 的调用。
+// 功能：实现 CsrBtConvertHciEvent：转换、编码或序列化数据；调用 hcievt_ulp_id_pdufmt、hcievt_id_pdufmt、hcievt_rdpdu_struct、CsrPmemAlloc、memset，使用字符串 "%s info.out_struct is null"，并访问全局量 LAB_002549ae，根据条件分支处理。
 // 名称：CsrBtConvertHciEvent
 // 地址：0x254950
 // 组件：libGbtsTask.so

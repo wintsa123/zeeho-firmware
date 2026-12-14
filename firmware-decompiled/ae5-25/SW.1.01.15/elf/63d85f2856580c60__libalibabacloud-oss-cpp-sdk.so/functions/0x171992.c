@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PutObjectRequest::PutObjectRequest、shared_ptr 的调用。
+// 功能：实现 PutObjectAsync：设置、写入或发送数据；调用 AlibabaCloud::OSS::OssClient::PutObjectAsync、PutObjectRequest::PutObjectRequest、FUN_0017d95e、shared_ptr、FUN_0017cf3a，返回处理结果。
 // 名称：PutObjectAsync
 // 地址：0x171992
 // 组件：libalibabacloud-oss-cpp-sdk.so

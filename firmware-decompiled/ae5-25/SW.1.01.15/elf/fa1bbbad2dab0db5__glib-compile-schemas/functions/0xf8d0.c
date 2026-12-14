@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_hash_table_foreach 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0000f794、FUN_0000a608、FUN_0000a7dc、FUN_0000a754、g_hash_table_foreach，使用字符串 ".path"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0000f8d0
 // 地址：0xf8d0
 // 组件：glib-compile-schemas

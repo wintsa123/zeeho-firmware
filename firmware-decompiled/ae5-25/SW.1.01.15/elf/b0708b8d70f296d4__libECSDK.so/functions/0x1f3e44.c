@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lh_doall_arg 的调用。
+// 功能：实现 OBJ_NAME_do_all：处理相关业务逻辑；调用 lh_doall_arg，操作全局量 DAT_00372c58、LAB_001f3a8c_1。
 // 名称：OBJ_NAME_do_all
 // 地址：0x1f3e44
 // 组件：libECSDK.so

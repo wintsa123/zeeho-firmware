@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_port_feature、__aeabi_idivmod 的调用。
+// 功能：USB hub 指示灯更新：根据端口状态计算 LED 闪烁模式并通过 set_port_feature 发送指示器控制请求。
 // 名称：led_work
 // 地址：0xc05b9a90
 // 组件：Linux

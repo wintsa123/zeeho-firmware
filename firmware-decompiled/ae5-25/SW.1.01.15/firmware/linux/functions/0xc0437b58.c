@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach_task_cfs_rq、attach_task_cfs_rq 的调用。
+// 功能：任务切换任务组时迁移 CFS 状态：param_2==0 时仅把新 cfs_rq 的 min_vruntime/时间基准复制到 se，param_2==1 时先 detach_task_cfs_rq 再 attach_task_cfs_rq 完成重绑。
 // 名称：task_change_group_fair
 // 地址：0xc0437b58
 // 组件：Linux

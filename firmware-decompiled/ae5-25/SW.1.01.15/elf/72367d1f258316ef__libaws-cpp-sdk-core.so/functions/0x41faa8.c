@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_error_debug_str 的调用。
+// 功能：凭据获取完成回调：无凭据时记录错误并置错误码 0x1802；若配置为 SigV4a 且凭据非匿名则从凭据派生 ECC 密钥对，否则保存并 acquire 凭据，随后进入签名流程；派生失败置错误码 0x1802。
 // 名称：FUN_0041faa8
 // 地址：0x41faa8
 // 组件：libaws-cpp-sdk-core.so

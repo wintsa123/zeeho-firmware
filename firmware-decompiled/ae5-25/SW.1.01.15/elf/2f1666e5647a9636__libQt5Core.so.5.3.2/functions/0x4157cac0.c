@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 supportedDragActions：处理相关业务逻辑；调用 QAbstractItemModel::supportedDragActions，根据条件分支处理，返回处理结果。
 // 名称：supportedDragActions
 // 地址：0x4157cac0
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getECCLength、__errno_location 的调用。
+// 功能：同时设置版本与纠错级别，按普通 QR 或微 QR 分别校验参数。
 // 名称：QRinput_setVersionAndErrorCorrectionLevel
 // 地址：0x41ea8c5c
 // 组件：libcomviews.so.1.0.0

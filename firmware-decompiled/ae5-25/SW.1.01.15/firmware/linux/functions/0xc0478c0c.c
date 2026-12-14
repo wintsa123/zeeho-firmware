@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __anon_vma_interval_tree_subtree_search 的调用。
+// 功能：在 anon_vma 区间树中查找下一个与给定区间重叠的 anon_vma_chain 节点，沿右子树/父链推进。
 // 名称：anon_vma_interval_tree_iter_next
 // 地址：0xc0478c0c
 // 组件：Linux

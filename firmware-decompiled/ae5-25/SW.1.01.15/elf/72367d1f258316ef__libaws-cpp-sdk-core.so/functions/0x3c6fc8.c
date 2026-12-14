@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Config::SsoSessionPropertyAccessFunctions_const、_lambda 的调用。
+// 功能：在长度2的 SsoSessionPropertyAccessFunctions 常量数组中用 lambda 谓词查找给定名称的属性访问函数项。
 // 名称：__find_if<Aws::Config::SsoSessionPropertyAccessFunctions_const*,__gnu_cxx::__ops::_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::SsoSessionPropertyAccessFunctions,2u>(Aws::Config::SsoSessionPropertyAccessFunctions_const(&)[2u],std::__cxx11::string_const&)::{lambda(Aws::Config::SsoSessionPropertyAccessFunctions_const&)#1}>>
 // 地址：0x3c6fc8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetServiceTarget、SameDomainName 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 GetServiceTarget、SameDomainName、mDNSv4AddrIsRFC1918、GetRRDisplayString_rdb、LogMsgWithLevel，使用字符串 "UpdateOneSRVRecord: Resource Record %s Target…"，并访问全局量 LAB_0014c6bc，按多分支选择处理路径。
 // 名称：FUN_0014c684
 // 地址：0x14c684
 // 组件：libECSDK.so

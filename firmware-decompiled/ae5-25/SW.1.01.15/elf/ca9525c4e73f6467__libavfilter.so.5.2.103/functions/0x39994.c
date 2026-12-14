@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、strcmp 的调用。
+// 功能：实现 avfilter_init_filter：初始化、分配或创建对象并建立所需关联；调用 av_log、strcmp、av_strdup、strchr、strlen，使用字符串 "This filter does not take any options, but op…"，并访问全局量 LAB_000397fc，根据条件分支处理。
 // 名称：avfilter_init_filter
 // 地址：0x39994
 // 组件：libavfilter.so.5.2.103

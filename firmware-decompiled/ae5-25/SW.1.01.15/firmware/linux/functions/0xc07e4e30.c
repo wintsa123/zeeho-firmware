@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 first_online_pgdat、next_zone 的调用。
+// 功能：为每个在线内存节点的 zone 分配每 CPU pageset 并设置高/低水位与批量阈值，同时为每个 online CPU 分配并清零 vmstat 计数区。
 // 名称：setup_per_cpu_pageset
 // 地址：0xc07e4e30
 // 组件：Linux

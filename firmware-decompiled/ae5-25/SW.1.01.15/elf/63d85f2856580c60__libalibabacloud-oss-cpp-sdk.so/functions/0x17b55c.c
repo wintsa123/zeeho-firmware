@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::future_category、error_code::error_code 的调用。
+// 功能：实现 make_error_code：输出日志或调试信息；调用 std::make_error_code、std::future_category、error_code::error_code，返回处理结果。
 // 名称：make_error_code
 // 地址：0x17b55c
 // 组件：libalibabacloud-oss-cpp-sdk.so

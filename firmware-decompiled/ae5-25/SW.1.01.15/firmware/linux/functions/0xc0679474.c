@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、inet_netconf_fill_devconf_constprop_0 的调用。
+// 功能：发送 IPv4 devconf 变更 netlink 通知：分配 skb 并调用 inet_netconf_fill_devconf 填充指定属性，成功后通过 RTNLGRP_IPV4_NETCONF 多播，失败设置回调错误并释放。
 // 名称：inet_netconf_notify_devconf
 // 地址：0xc0679474
 // 组件：Linux

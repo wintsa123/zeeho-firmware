@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fsnotify_detach_group_marks、fsnotify_mark_destroy_list 的调用。
+// 功能：销毁 fsnotify notification group：置关闭标志，摘除并销毁 group 的所有 marks，清空通知队列，释放溢出事件，最后 fsnotify_put_group 减少引用
 // 名称：fsnotify_destroy_group
 // 地址：0xc04b8dcc
 // 组件：Linux

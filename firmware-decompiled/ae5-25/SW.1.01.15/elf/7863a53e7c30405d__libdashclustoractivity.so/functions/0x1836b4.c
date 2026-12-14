@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RideSet::slot_setItem4_updata、FirstBaseWidget::SetSelectRow 的调用。
+// 功能：RideSet 元调用分派：调用类型0 时按索引分派：0 调 slot_setItem3_updata（5参数）、1 调 slot_setItem4_updata（5参数+uint3）、2 调 FirstBaseWidget::SetSelectRow(this,0)。
 // 名称：FUN_001836b4
 // 地址：0x1836b4
 // 组件：libdashclustoractivity.so

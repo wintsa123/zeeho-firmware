@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：按 HCD 的 DMA 能力选择是否调用 usb_hcd_unmap_urb_for_dma。
 // 名称：unmap_urb_for_dma
 // 地址：0xc05bef68
 // 组件：Linux

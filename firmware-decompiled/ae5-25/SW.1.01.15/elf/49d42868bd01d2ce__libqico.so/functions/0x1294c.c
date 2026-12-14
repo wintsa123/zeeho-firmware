@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevice::ungetChar 的调用。
+// 功能：实现 thunk_FUN_00011fb2：处理相关业务逻辑；调用 FUN_00011e20、FUN_00011ebc、QIODevice::ungetChar，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：thunk_FUN_00011fb2
 // 地址：0x1294c
 // 组件：libqico.so

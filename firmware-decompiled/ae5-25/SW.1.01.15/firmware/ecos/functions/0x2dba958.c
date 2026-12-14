@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined1 *)(iVar2 + 0x2d28b) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB_ram_02dbaa3a，按多分支选择处理路径，读写参数对象字段，使用常量 0xffffffff、0xffffffe8、0x2d27c。
 // 名称：FUN_ram_02dba958
 // 地址：0x2dba958
 // 组件：eCos

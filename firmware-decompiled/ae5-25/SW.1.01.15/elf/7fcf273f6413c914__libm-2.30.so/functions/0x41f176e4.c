@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、feraiseexcept 的调用。
+// 功能：实现 asinf32x：处理相关业务逻辑；调用 ABS、feraiseexcept、FUN_41f185e0、__asin_finite，根据条件分支处理，返回处理结果。
 // 名称：asinf32x
 // 地址：0x41f176e4
 // 组件：libm-2.30.so

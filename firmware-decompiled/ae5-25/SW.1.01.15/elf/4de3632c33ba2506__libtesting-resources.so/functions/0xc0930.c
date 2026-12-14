@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：duration_cast<milliseconds,nanoseconds>：把纳秒计数经 __duration_cast_impl 的 ratio<1,1000000> 转为毫秒。
 // 名称：duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000ll>>,long_long,std::ratio<1ll,1000000000ll>>
 // 地址：0xc0930
 // 组件：libtesting-resources.so

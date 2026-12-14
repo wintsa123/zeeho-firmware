@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x20000 写入 iVar2 偏移 0xc 处的操作。
+// 功能：实现 x_ReleasePos：清理、释放相关资源或注销对象；调用 ECSDK_MARKUP::CMarkup::x_ReleasePos，读写参数对象字段，返回处理结果。
 // 名称：x_ReleasePos
 // 地址：0x18c2d0
 // 组件：libECSDK.so

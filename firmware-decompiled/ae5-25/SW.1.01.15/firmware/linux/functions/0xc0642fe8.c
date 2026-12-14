@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、htb_safe_rb_erase_part_0 的调用。
+// 功能：从 HTB 活跃优先级红黑树摘除类：按类 level 与 prio_activity 位图逐层清除 inner 父链的 rb 节点、叶子类在行内的 rb 节点，并更新 rb_first 与位图，避免调度器继续选中该节点。
 // 名称：htb_deactivate_prios
 // 地址：0xc0642fe8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在容器拷贝时传播或保留 allocator，返回按标准规则得到的分配器副本
 // 名称：__alloc_on_copy<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,long_long>>>>
 // 地址：0x321986
 // 组件：libaws-cpp-sdk-core.so

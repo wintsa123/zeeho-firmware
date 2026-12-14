@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出 long 的运算符重载：转发给 QTextStream::operator<<，然后调用 maybeSpace 补空格。
 // 名称：operator<<
 // 地址：0x3b8ee
 // 组件：libdashclustormodule.so

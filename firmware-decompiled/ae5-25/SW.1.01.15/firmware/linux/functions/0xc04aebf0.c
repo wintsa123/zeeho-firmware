@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget_raw、vfs_statfs 的调用。
+// 功能：fstatfs 系统调用实现：__fdget_raw(fd) 取 struct file，取不到返回 -EBADF；用文件内嵌 path(file+8) 调 vfs_statfs，若拿到独占引用则 fput 释放，返回结果。
 // 名称：fd_statfs
 // 地址：0xc04aebf0
 // 组件：Linux

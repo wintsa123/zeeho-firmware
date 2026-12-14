@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysconf、getgrgid_r 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 sysconf、FUN_41577cf0、FUN_41577d34、getgrgid_r、__errno_location，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41577bec
 // 地址：0x41577bec
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、copy 的调用。
+// 功能：QMap<QString,QSharedPointer<Module>>::detach：共享引用数 >1 时新建数据并深拷贝模块映射树后替换。
 // 名称：detach
 // 地址：0x41f99680
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NAN、__assert_fail 的调用。
+// 功能：处理浮点近/远频谱的延迟估计：平滑谱均值、生成二元掩码并估计有效延迟。
 // 名称：WebRtc_DelayEstimatorProcessFloat
 // 地址：0x8af80
 // 组件：libbt-ipc.so

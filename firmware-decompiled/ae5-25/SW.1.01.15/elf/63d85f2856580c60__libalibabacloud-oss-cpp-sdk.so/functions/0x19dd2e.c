@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OssRequest::specialHeaders_abi_cxx11_、allocator 的调用。
+// 功能：实现 specialHeaders[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssObjectRequest::specialHeaders_abi_cxx11_、OssRequest::specialHeaders_abi_cxx11_、allocator、std::__cxx11::string::string、FUN_0022c9b8，使用字符串 "x-oss-request-payer"，根据条件分支处理，读写参数对象字段。
 // 名称：specialHeaders[abi:cxx11]
 // 地址：0x19dd2e
 // 组件：libalibabacloud-oss-cpp-sdk.so

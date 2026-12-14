@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__dump_page 的调用。
+// 功能：报告坏页：按限速打印 page->flags/映射/引用计数等诊断，调用 __dump_page、print_modules、dump_stack 并 taint 内核。
 // 名称：bad_page
 // 地址：0xc04657b4
 // 组件：Linux

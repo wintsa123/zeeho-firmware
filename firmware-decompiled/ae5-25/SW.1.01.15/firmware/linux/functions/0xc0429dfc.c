@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、prepare_to_wait 的调用。
+// 功能：限时等待 usermodehelper 读锁：循环检查禁用深度，用 schedule_timeout 等待并重试 down_read，超时返回错误，成功返回 0。
 // 名称：usermodehelper_read_lock_wait
 // 地址：0xc0429dfc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、CARRY4 的调用。
+// 功能：实现 gzread：处理相关业务逻辑；调用 FUN_00017ae4、memcpy、CARRY4、FUN_00017824、FUN_000179c4，使用字符串 "requested length does not fit in int"，并访问全局量 LAB_00017bac，根据条件分支处理。
 // 名称：gzread
 // 地址：0x17b3e
 // 组件：libz.so.1.2.8

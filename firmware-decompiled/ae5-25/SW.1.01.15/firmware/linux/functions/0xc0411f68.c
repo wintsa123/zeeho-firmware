@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __free_pages 的调用。
+// 功能：简单 DMA 内存释放：按分配长度逐页调用 __free_pages
 // 名称：simple_allocator_free
 // 地址：0xc0411f68
 // 组件：Linux

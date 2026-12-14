@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrHciAclDataReq_struct、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtHcishimAclDataReq：处理相关业务逻辑；调用 CsrHciAclDataReq_struct、CsrPmemAlloc、CsrSchedMessagePut、__stack_chk_fail，操作全局量 LAB_000dfd6c，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHcishimAclDataReq
 // 地址：0x25511c
 // 组件：libGbtsTask.so

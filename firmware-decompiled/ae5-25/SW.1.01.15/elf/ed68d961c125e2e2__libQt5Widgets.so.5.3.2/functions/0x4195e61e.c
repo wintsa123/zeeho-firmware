@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、setParentItemHelper 的调用。
+// 功能：实现 children_clear：清理、释放相关资源或注销对象；调用 QGraphicsItemPrivate::children_clear、software_udf、FUN_4195ff1a、setParentItemHelper、QGraphicsItem::setParentItem，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：children_clear
 // 地址：0x4195e61e
 // 组件：libQt5Widgets.so.5.3.2

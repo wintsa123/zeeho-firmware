@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewTurnLeftLight：若左转向灯图形项存在，再打印一次调试日志并将其加入场景。
 // 名称：NewTurnLeftLight
 // 地址：0x4dccc
 // 组件：libcfeasyconnect.so

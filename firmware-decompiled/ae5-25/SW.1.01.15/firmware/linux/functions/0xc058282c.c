@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、take_down_master_part_0 的调用。
+// 功能：删除 component：从全局 component 链表摘除并释放，若属于某个 master 则先拆除该 master 并清空匹配槽。
 // 名称：component_del
 // 地址：0xc058282c
 // 组件：Linux

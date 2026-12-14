@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 80 · 未确认 42 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 80 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IWater/libiwater_default.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · IWater\_default\_dtor、IWater\_default\_ctor、TEST\_Render\_Point。以下功能依据静态注释推断。
 
-- [0x111c0](functions/0x111c0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x111e4](functions/0x111e4.c) 直接返回，伪代码中未见其他操作。
-- [0x11210](functions/0x11210.c) 直接返回，伪代码中未见其他操作。
+- [0x111a0](functions/0x111a0.c) 实现 IWater\_default\_dtor：处理相关业务逻辑；操作全局量 LAB\_0001105c、PTR\_s\_HxDpG\_0002b138。
+- [0x111b0](functions/0x111b0.c) 实现 IWater\_default\_ctor：处理相关业务逻辑；操作全局量 LAB\_0001113c、PTR\_s\_HxDpG\_0002b138。
+- [0x11438](functions/0x11438.c) 实现 TEST\_Render\_Point：检查条件或比较数据并返回判断结果；调用 TEST\_Transform\_Rectangles、direct\_debug\_at\_always、s、dfb\_gfxcard\_fillrectangles，使用字符串 "%s( %p \[%u\] ) "，并访问全局量 LAB\_0001160c，根据条件分支处理。
 
 ## 调用线索
 

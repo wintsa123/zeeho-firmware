@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CID_FsmRun 的调用。
+// 功能：实现 CID_ConfigTimeout：执行同步、等待或加解锁操作；调用 block、CID_FsmRun，读写参数对象字段。
 // 名称：CID_ConfigTimeout
 // 地址：0x2721c4
 // 组件：libGbtsTask.so

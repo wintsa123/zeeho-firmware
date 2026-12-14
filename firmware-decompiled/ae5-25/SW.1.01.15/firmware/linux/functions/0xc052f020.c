@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_destroy、kfree 的调用。
+// 功能：销毁 IDA：释放 idr 层与扩展位图
 // 名称：ida_destroy
 // 地址：0xc052f020
 // 组件：Linux

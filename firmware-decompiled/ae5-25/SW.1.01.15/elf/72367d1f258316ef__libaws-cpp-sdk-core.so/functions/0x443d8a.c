@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hpack_get_coder、aws_huffman_decoder_init 的调用。
+// 功能：初始化 HPACK 解码器：清零 0xa0 字节结构，初始化 Huffman 解码器并允许增长，初始化 HPACK 上下文和 0x200 字节输出缓冲，设置动态表最大尺寸
 // 名称：aws_hpack_decoder_init
 // 地址：0x443d8a
 // 组件：libaws-cpp-sdk-core.so

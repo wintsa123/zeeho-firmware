@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：导出 runtime PM control 状态：控制标志为允许自动挂起时输出 on，否则输出 auto。
 // 名称：control_show
 // 地址：0xc05891bc
 // 组件：Linux

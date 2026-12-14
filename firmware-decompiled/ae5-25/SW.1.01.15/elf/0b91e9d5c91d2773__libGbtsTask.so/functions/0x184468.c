@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、CsrBtScDmSaveMessage 的调用。
+// 功能：实现 CsrBtScSmIoCapabilityResponseIndLocalBondingS：处理相关业务逻辑；调用 CsrBtBdAddrEq、CsrBtScDmSaveMessage、CsrBtScSmIoCapabilityResponseIndBondingS、__stack_chk_fail，操作全局量 LAB_0018449a、LAB_001844de，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScSmIoCapabilityResponseIndLocalBondingS
 // 地址：0x184468
 // 组件：libGbtsTask.so

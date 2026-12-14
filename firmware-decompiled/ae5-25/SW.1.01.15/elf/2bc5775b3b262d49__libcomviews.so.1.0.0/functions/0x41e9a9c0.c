@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_ComVolumeForm 界面搭建：创建音量对话框的遮罩、标题、图标、18 段音量条及布局。
 // 名称：setupUi
 // 地址：0x41e9a9c0
 // 组件：libcomviews.so.1.0.0

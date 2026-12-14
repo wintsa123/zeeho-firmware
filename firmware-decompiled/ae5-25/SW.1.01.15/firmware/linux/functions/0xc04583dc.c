@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_taskset_next 的调用。
+// 功能：初始化 cgroup_taskset 的首个任务：把迭代游标设为链表首元素并调用 cgroup_taskset_next 取出第一个任务。
 // 名称：cgroup_taskset_first
 // 地址：0xc04583dc
 // 组件：Linux

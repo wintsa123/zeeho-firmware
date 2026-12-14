@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、memmove 的调用。
+// 功能：XFRM传输模式输出：调整IP头位置和长度（memmove），为传输模式封装腾出空间。
 // 名称：xfrm4_transport_output
 // 地址：0xc0686bfc
 // 组件：Linux

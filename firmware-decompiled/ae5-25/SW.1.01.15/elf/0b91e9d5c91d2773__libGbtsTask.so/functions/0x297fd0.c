@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAmFindStreamByAppConnId、CsrAmAudioPathAddSinkCfmSend 的调用。
+// 功能：实现 CsrAmAudioPathAddSinkReqHandler：设置、写入或发送数据；调用 CsrAmFindStreamByAppConnId、CsrAmAudioPathAddSinkCfmSend、CsrAmFreeOperationMessage、CsrAmIsSinkInUse、CsrAmChangeState，使用字符串 "/media/soldier/work/LOCAL_CODE/GBTS/GBTS_Prof…"，根据条件分支处理，包含循环遍历。
 // 名称：CsrAmAudioPathAddSinkReqHandler
 // 地址：0x297fd0
 // 组件：libGbtsTask.so

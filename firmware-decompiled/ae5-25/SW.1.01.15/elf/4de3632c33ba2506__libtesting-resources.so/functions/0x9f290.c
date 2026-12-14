@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：UniversalPrinter<unsigned int>::Print：调用 PrintTo<unsigned int> 输出无符号整型。
 // 名称：Print
 // 地址：0x9f290
 // 组件：libtesting-resources.so

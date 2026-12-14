@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_server_bootstrap_release、aws_hash_table_clean_up 的调用。
+// 功能：销毁 HTTP 服务器对象：释放 server bootstrap、调用配置的关停回调、清理连接哈希表与互斥量并释放内存。
 // 名称：FUN_00422f9c
 // 地址：0x422f9c
 // 组件：libaws-cpp-sdk-core.so

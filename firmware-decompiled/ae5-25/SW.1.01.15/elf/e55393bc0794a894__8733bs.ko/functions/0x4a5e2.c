@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、_rtw_get_current_time 的调用。
+// 功能：实现 count_rx_stats：检查条件或比较数据并返回判断结果；调用 CARRY4、_rtw_get_current_time、traffic_check_for_leave_lps，操作全局量 LAB_0004a728，根据条件分支处理，读写参数对象字段。
 // 名称：count_rx_stats
 // 地址：0x4a5e2
 // 组件：8733bs.ko

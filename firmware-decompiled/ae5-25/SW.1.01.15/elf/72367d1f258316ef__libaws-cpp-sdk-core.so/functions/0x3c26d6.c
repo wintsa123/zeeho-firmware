@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：销毁并 Free 一个 NoopHistogram 对象。
 // 名称：Delete<smithy::components::tracing::NoopHistogram>
 // 地址：0x3c26d6
 // 组件：libaws-cpp-sdk-core.so

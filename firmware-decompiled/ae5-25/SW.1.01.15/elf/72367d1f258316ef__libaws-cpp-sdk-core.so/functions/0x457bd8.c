@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_last_error 的调用。
+// 功能：把元素追加到数组列表末尾，必要时扩容
 // 名称：FUN_00457bd8
 // 地址：0x457bd8
 // 组件：libaws-cpp-sdk-core.so

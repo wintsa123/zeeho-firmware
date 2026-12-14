@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_md、EVP_MD_type 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_CTX_md、EVP_MD_type、MD5_Init、SHA1_Init、SHA384_Init，操作全局量 LAB_0002acca、LAB_00029f44_1，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0002a35c
 // 地址：0x2a35c
 // 组件：libssl.so.1.1

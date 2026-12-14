@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_alloc 的调用。
+// 功能：分配 IPv4 路由 dst 结构：根据参数决定 uncached/缓存/黑洞标志与 rtable 标志，调用 dst_alloc(&DAT_c082fbe0,dev,...) 分配，初始化 rt 的输入/输出设备、metrics 指针、refcnt 与 flags 等字段并返回指针。
 // 名称：rt_dst_alloc
 // 地址：0xc0650118
 // 组件：Linux

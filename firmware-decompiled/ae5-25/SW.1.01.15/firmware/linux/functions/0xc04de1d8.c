@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、msdos_find 的调用。
+// 功能：MSDOS 删除文件：加锁 msdos_find 查找目录项，fat_remove_entries 删除，clear_nlink、更新时间并 detach inode。
 // 名称：msdos_unlink
 // 地址：0xc04de1d8
 // 组件：Linux

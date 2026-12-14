@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_frag_kill、__local_bh_enable_ip 的调用。
+// 功能：分片重组超时回调：终止对应分片队列，若已收到首片则向源地址发送 ICMP 超时并释放队列。
 // 名称：ip_expire
 // 地址：0xc0653ea0
 // 组件：Linux

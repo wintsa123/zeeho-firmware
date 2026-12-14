@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：_Rb_tree<string, DocumentView>::_M_get_insert_unique_pos：下行比较字符串键，返回唯一键插入位置或已存在节点。
 // 名称：_M_get_insert_unique_pos
 // 地址：0x348588
 // 组件：libaws-cpp-sdk-core.so

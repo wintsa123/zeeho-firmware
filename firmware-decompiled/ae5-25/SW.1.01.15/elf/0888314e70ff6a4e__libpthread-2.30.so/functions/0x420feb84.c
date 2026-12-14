@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 funlockfile：处理相关业务逻辑；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_420ffc30，根据条件分支处理，包含循环遍历。
 // 名称：funlockfile
 // 地址：0x420feb84
 // 组件：libpthread-2.30.so

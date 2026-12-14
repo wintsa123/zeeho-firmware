@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mincore_unmapped_range 的调用。
+// 功能：mincore 未映射范围分派：若 VMA 为文件映射，按 pgoff 逐页调用 mincore_page 查询 page cache 驻留；否则调用 __mincore_unmapped_range 把 vec 清零。
 // 名称：mincore_unmapped_range
 // 地址：0xc047cc74
 // 组件：Linux

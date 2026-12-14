@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、VectorSignedFixedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat、VectorSignedFixedToFloat、FUN_0003fd04、NAN、FUN_0004020c，使用字符串 "IBUFFSIZE (or factor) is too small"，并访问全局量 LAB_000406a8，根据条件分支处理。
 // 名称：FUN_000405d0
 // 地址：0x405d0
 // 组件：gocsdk

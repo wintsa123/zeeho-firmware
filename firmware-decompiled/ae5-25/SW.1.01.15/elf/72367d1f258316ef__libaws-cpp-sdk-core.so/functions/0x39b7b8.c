@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Endpoint::AWSEndpoint::GetURI、Endpoint::AWSEndpoint::GetAttributes 的调用。
+// 功能：AWSJsonClient::MakeRequest 另一入口重载：在端点/认证方案选择基础上处理带请求工厂或服务参数的调用。
 // 名称：MakeRequest
 // 地址：0x39b7b8
 // 组件：libaws-cpp-sdk-core.so

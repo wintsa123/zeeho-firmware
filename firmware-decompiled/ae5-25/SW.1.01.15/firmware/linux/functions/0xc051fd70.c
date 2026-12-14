@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 elv_latter_request、attempt_merge 的调用。
+// 功能：尝试与调度器队列中紧随其后的请求尾合并：取得 latter 请求并调用 attempt_merge，成功则更新队列计数。
 // 名称：attempt_back_merge
 // 地址：0xc051fd70
 // 组件：Linux

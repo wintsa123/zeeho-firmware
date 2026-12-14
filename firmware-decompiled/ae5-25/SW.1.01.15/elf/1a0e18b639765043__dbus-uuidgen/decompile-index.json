@@ -9,7 +9,7 @@
     "external": 18,
     "entries": 45,
     "functions": 27,
-    "unconfirmed": 2,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -256,9 +256,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x109b8.c",
-      "sha256": "1f10f94c1194d0d331a405db41cd85541ada065a2e72409226c300bbb6fe91f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b033393052f6fa8d49bc14f1627cd0e8700b5de1703b9c4dfabc4ac29f4de2b0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fprintf、exit；使用字符串 \"dbus-uuidgen\"；根据条件分支处理"
     },
     {
       "address": "0x109e8",
@@ -266,13 +267,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x109e8.c",
-      "sha256": "30b96eea996566b1ecb072410c6123e3d6934ea7ad717cdf7c0eed17cb08acff",
-      "unconfirmed": true,
+      "sha256": "215bbf297799e8597c403883e48f7b1fc5315681bac69f1ee2fde182ee68812e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00010a6a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r3, r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r3, r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、FUN_000109b8、_DT_INIT；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x10a7c",

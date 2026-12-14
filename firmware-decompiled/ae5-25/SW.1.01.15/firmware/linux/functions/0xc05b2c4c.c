@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 6。
+// 功能：将 ONFI 异步时序模式编号映射为 SDR 时序参数数组指针。
 // 名称：onfi_async_timing_mode_to_sdr_timings
 // 地址：0xc05b2c4c
 // 组件：Linux

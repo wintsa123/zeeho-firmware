@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、atoi 的调用。
+// 功能：实现 decode：解析输入并执行相应处理流程；调用 service_utils::Uevent::decode、strdup、FUN_00013aba、atoi、strcmp，使用字符串 "ACTION="，并访问全局量 LAB_00013d86，根据条件分支处理。
 // 名称：decode
 // 地址：0x13d7c
 // 组件：libuevent_observer.so.2.0.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、printk 的调用。
+// 功能：实现 rtw_issue_addbareq_cmd：处理相关业务逻辑；调用 rtw_get_stainfo、printk、state、rtw_addbareq_cmd、psta，使用字符串 "%s%sRTW: %s, psta==NUL "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_issue_addbareq_cmd
 // 地址：0x2a89c
 // 组件：8733bs.ko

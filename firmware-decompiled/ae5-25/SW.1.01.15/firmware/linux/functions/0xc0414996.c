@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：使 DMA 缓冲区间 D-cache 失效：处理首尾非对齐 cache line 并按行循环执行 DCIMVAC
 // 名称：v7_dma_inv_range
 // 地址：0xc0414996
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00031148、FUN_0003cd9c、FUN_00013902、FUN_0003115a、FUN_00030fde，使用字符串 "PenaltyTimeForServer: PenaltyTime negative %d…"，并访问全局量 DAT_0006414c，根据条件分支处理。
 // 名称：FUN_00015680
 // 地址：0x15680
 // 组件：mdnsd

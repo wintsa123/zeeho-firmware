@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 const char* 范围适配为 basic_string::_M_construct 调用，从 C 字符指针区间构造字符串。
 // 名称：_M_construct_aux<char_const*>
 // 地址：0x3c2e36
 // 组件：libaws-cpp-sdk-core.so

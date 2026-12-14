@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy、nla_put 的调用。
+// 功能：构造 shash 类型（"shash"）的 netlink 报告，填入 blocksize 与 digestsize 后 nla_put 上报。
 // 名称：crypto_shash_report
 // 地址：0xc0509254
 // 组件：Linux

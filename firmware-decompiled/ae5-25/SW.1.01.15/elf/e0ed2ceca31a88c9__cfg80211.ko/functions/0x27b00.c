@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_tx_mlme_mgmt：处理相关业务逻辑；调用 warn_slowpath_null、FUN_00027970、FUN_000279f8，使用字符串 "net/wireless/mlme.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_tx_mlme_mgmt
 // 地址：0x27b00
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、rtnl_is_locked 的调用。
+// 功能：HTB 类统计导出：从类私有数据读取令牌与 ctokens 并钳位到 s32 范围，累计子 qdisc 的 qlen/backlog，再通过 gnet_stats_copy_basic/rate_est/queue/app 把速率表与队列统计写入 netlink dump 缓冲。
 // 名称：htb_dump_class_stats
 // 地址：0xc0642c24
 // 组件：Linux

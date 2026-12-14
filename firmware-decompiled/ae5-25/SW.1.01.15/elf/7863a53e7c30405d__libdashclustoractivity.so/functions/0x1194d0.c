@@ -1,4 +1,4 @@
-// 功能：功能未能确认；菜单 slot_BtphoneOutgoing 中可见停止定时器，间接调用目标待核。
+// 功能：Menu::slot_BtphoneOutgoing：去电信号槽；与来电处理一致，但将 DialogConnect 来电状态字段置为 2（去电），并设置地址、号码字符串和显示弹窗。
 // 名称：slot_BtphoneOutgoing
 // 地址：0x1194d0
 // 组件：libdashclustoractivity.so

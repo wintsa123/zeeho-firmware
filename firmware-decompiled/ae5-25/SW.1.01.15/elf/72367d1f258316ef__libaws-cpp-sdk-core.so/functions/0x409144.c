@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str、aws_logger_get 的调用。
+// 功能：发起 IMDS token 获取：创建 token 请求上下文、设置请求路径并申请重试令牌。
 // 名称：FUN_00409144
 // 地址：0x409144
 // 组件：libaws-cpp-sdk-core.so

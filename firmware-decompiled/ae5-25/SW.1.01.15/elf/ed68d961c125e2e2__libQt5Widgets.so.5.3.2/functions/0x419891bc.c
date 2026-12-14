@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::QObject、QScrollerProperties::QScrollerProperties 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::QObject、QScrollerProperties::QScrollerProperties、operator_new、QAbstractAnimation::QAbstractAnimation、QObject::connect，使用字符串 "2destroyed(QObject*)"，并访问全局量 PTR_LAB_419973b4_1_41a33b88，读写参数对象字段。
 // 名称：FUN_419891bc
 // 地址：0x419891bc
 // 组件：libQt5Widgets.so.5.3.2

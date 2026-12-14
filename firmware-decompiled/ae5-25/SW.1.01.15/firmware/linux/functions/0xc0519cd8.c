@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_queue_bypass_end），调用 warn_slowpath_null。
+// 功能：结束一次队列 bypass：递减 bypass 深度，深度归零时清除 bypass 标志并唤醒等待队列的线程。
 // 名称：blk_queue_bypass_end
 // 地址：0xc0519cd8
 // 组件：Linux

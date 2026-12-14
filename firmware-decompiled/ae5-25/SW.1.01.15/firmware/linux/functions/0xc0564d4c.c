@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的刷新路径（uart_flush_buffer），调用 warn_slowpath_null、__wake_up、tty_port_tty_wakeup。
+// 功能：清空串口发送缓冲：原子清零 xmit 头尾计数、唤醒写等待者并调用驱动 flush_buffer。
 // 名称：uart_flush_buffer
 // 地址：0xc0564d4c
 // 组件：Linux

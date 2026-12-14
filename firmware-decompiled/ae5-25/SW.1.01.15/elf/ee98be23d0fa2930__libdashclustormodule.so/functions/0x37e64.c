@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BtAudioStatusSlot，响应蓝牙音频状态变化：播放/暂停/停止时更新 this+100 与 this[0x4ad] 标志，调用 Api_BtDevice 的 musicPlay/musicPause 并发出 btMusicPlay/btMusicPause/btMusicStop 与 btAudioPlayStatus 信号。
 // 名称：BtAudioStatusSlot
 // 地址：0x37e64
 // 组件：libdashclustormodule.so

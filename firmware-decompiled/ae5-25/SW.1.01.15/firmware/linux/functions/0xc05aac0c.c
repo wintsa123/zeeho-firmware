@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：MTD 字符设备 ioctl 分发：处理 MEMGETINFO/MEMERASE/MEMWRITE/MEMLOCK/MEMUNLOCK/MEMISLOCKED/区域信息/OOB 读写/坏块查询与设置/OTP 选择与读写、分区增删等命令，校验并拷贝用户参数，必要时调用 mtdchar_readoob/writeoob、mtd_write_oob、OTP 访问与分区管理函数并等待擦除完成。
 // 名称：mtdchar_ioctl
 // 地址：0xc05aac0c
 // 组件：Linux

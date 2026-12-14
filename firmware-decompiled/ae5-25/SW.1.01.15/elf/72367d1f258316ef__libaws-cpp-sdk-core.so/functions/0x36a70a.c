@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_M_get_insert_unique_pos 的调用。
+// 功能：在 JsonView 红黑树中就地构造键值节点并按唯一键规则插入，返回插入结果。
 // 名称：_M_emplace_unique<std::pair<std::__cxx11::string,Aws::Utils::Json::JsonView>>
 // 地址：0x36a70a
 // 组件：libaws-cpp-sdk-core.so

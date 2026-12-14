@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：ACC 开关状态槽：按配置字启用情况维护 this[0x1d8]，刷新指示灯、巡航速度及 ACC 视图。
 // 名称：slots_lamp_acc_switch_status
 // 地址：0x76024
 // 组件：libcfeasyconnect.so

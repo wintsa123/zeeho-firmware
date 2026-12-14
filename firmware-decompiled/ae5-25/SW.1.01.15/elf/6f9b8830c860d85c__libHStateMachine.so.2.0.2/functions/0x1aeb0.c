@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogRec::LogRec、std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 add：设置、写入或发送数据；调用 HierarchicalStateMachine::SmHandler::LogRecords::add、LogRec::LogRec、_M_realloc_insert<HierarchicalStateMachine::LogRec_const&>、std::__cxx11::string::_M_assign、LogRec::~LogRec，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：add
 // 地址：0x1aeb0
 // 组件：libHStateMachine.so.2.0.2

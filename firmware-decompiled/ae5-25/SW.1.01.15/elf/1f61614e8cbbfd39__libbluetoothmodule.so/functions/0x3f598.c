@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询 AVRCP 当前曲目元信息。
 // 名称：BTAudioIMPL_getAvrcpMusicInfo
 // 地址：0x3f598
 // 组件：libbluetoothmodule.so

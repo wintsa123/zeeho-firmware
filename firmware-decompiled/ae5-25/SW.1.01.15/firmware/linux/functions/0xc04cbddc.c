@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_anon_super 的调用。
+// 功能：设置 kernfs 匿名超级块：调用 set_anon_super 注册匿名 super_block，成功后把 kernfs_super_info 指针保存到 sb->s_fs_info(+600)。
 // 名称：kernfs_set_super
 // 地址：0xc04cbddc
 // 组件：Linux

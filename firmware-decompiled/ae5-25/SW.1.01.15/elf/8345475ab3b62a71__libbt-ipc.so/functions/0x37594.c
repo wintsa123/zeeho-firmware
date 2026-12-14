@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：查询设备音频是否被占用：输出全局标志 DAT_000fc5dc 的值。
 // 名称：BTAudioMgr_isDeviceAudioOccupied
 // 地址：0x37594
 // 组件：libbt-ipc.so

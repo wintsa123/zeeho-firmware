@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mobilesync_receive、plist_array_get_item 的调用。
+// 功能：实现 mobilesync_receive_changes：查询、读取或获取所需数据；调用 mobilesync_receive、plist_array_get_item、plist_get_string_val、strcmp、free，使用字符串 "SDMessageCancelSession"，并访问全局量 LAB_0001de54，根据条件分支处理。
 // 名称：mobilesync_receive_changes
 // 地址：0x1de20
 // 组件：libimobiledevice-1.0.so.6.0.0

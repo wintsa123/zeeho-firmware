@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QByteArray::data 的调用。
+// 功能：过滤进度消息：读取 QByteArray 中的 6 字节号码，非首通时查询进行中通话号码并与两路号码槽比对，命中时返回 1 并复位状态为 0x100，否则返回 0 并置状态 0x104/0x100。
 // 名称：filterProgressMessage
 // 地址：0x35878
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：该指示扩展缺失时，若连接处于 early data 预期状态则调用 0x4a7a88 记录错误
 // 名称：FUN_0048a9b4
 // 地址：0x48a9b4
 // 组件：libaws-cpp-sdk-core.so

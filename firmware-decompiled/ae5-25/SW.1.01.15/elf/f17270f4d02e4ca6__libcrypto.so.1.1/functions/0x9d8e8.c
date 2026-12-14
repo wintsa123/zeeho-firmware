@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ERR_put_error 的调用。
+// 功能：实现 CMS_get0_eContentType：查询、读取或获取所需数据；调用 OBJ_obj2nid、ERR_put_error，使用字符串 "crypto/cms/cms_lib.c"，并访问全局量 LAB_0009d91e，按多分支选择处理路径。
 // 名称：CMS_get0_eContentType
 // 地址：0x9d8e8
 // 组件：libcrypto.so.1.1

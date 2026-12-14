@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRspec_lengthIndicator、QRinput_estimateBitsModeAn 的调用。
+// 功能：把字母数字段切分：在数字/字母混合处比较切换代价，若末尾出现需 8 位编码字符则转交 FUN_41eaa25c，否则追加字母数字块并返回长度。
 // 名称：FUN_41eaa328
 // 地址：0x41eaa328
 // 组件：libcomviews.so.1.0.0

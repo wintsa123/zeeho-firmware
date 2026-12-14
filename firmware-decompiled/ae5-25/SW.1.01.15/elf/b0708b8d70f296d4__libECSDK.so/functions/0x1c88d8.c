@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_add_lock 的调用。
+// 功能：实现 EC_KEY_up_ref：处理相关业务逻辑；调用 CRYPTO_add_lock，使用字符串 "ec_key.c"，返回处理结果。
 // 名称：EC_KEY_up_ref
 // 地址：0x1c88d8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stream_Seek、inflateReset 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FT_Stream_Seek、inflateReset、FUN_0004c548、memcpy，操作全局量 LAB_0004c614，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004c5f4
 // 地址：0x4c5f4
 // 组件：libfreetype.so.6.11.1

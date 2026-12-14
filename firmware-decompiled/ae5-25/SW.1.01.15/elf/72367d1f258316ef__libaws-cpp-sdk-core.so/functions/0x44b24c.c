@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：查询代理协商器的重试指示：协商器及其策略 vtable +0x10 回调存在时调用并返回结果，否则返回 0
 // 名称：aws_http_proxy_negotiator_get_retry_directive
 // 地址：0x44b24c
 // 组件：libaws-cpp-sdk-core.so

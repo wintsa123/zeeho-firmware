@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：QSharedPointer<OperatorWidget>::clear：把对象指针与计数指针取出并将原字段清零，再析构临时共享指针完成引用释放。
 // 名称：clear
 // 地址：0x1144c8
 // 组件：libdashclustoractivity.so

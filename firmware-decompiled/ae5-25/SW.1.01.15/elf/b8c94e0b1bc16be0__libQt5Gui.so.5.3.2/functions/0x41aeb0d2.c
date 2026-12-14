@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QKeyMapper 的调用。
+// 功能：实现 instance：初始化全局对象并登记析构回调；调用 QKeyMapper::instance、DataMemoryBarrier、__cxa_guard_acquire、QKeyMapper、__cxa_guard_release，操作全局量 DAT_41bfa980、DAT_41bfa98c，根据条件分支处理，返回处理结果。
 // 名称：instance
 // 地址：0x41aeb0d2
 // 组件：libQt5Gui.so.5.3.2

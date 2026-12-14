@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_rectangle_intersect、CoreSurface_PreWriteBuffer 的调用。
+// 功能：实现 dfb_surface_buffer_write：设置、写入或发送数据；调用 dfb_rectangle_intersect、CoreSurface_PreWriteBuffer、dfb_surface_pool_write、dfb_surface_pool_lock、direct_messages_derror，使用字符串 "Core/SurfBuffer: Locking allocation failed! […"，并访问全局量 LAB_00059eda，根据条件分支处理。
 // 名称：dfb_surface_buffer_write
 // 地址：0x59e54
 // 组件：libdirectfb-1.6.so.0.3.0

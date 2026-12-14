@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：清除 CP 拒绝连接：以全 0xff 地址调用 BTIMPL_ClearDenyConnection，并清零 this[0x3d]。
 // 名称：btClearCPDenyConnection
 // 地址：0x303f8
 // 组件：libbluetoothmodule.so

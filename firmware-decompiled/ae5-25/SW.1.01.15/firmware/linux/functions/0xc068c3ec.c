@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：策略队列处理工作：取出排队 skb 重新 xfrm_lookup，发送成功则输出，失败/超时清理队列。
 // 名称：xfrm_policy_queue_process
 // 地址：0xc068c3ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper 的调用。
+// 功能：实现 countryToString：处理相关业务逻辑；调用 QLocale::countryToString、FUN_414dabe4、QString::fromLatin1_helper，使用字符串 "\tDefault"，并访问全局量 DAT_415e493a，根据条件分支处理。
 // 名称：countryToString
 // 地址：0x414fd5c4
 // 组件：libQt5Core.so.5.3.2

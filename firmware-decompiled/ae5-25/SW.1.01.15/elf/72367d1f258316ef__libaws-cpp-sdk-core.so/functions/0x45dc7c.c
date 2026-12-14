@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：复制缓存中的地址并递增该主机条目的使用计数
 // 名称：FUN_0045dc7c
 // 地址：0x45dc7c
 // 组件：libaws-cpp-sdk-core.so

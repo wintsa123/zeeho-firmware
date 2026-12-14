@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GenerateClassDefinition、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateClassDefinition：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateClassDefinition、google::protobuf::io::Printer::Print、std::__cxx11::string::_M_construct<char_const*>、std::tuple<std::__cxx11::string&&>,std::tuple<>>、memcmp，使用…
 // 名称：GenerateClassDefinition
 // 地址：0x4caec
 // 组件：libprotoc.so.8.0.0

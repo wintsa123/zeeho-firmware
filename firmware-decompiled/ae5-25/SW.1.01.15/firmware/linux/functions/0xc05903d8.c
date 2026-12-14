@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：为 regmap 创建 debugfs 目录及 name/range/registers/access/cache_only/cache_dirty/cache_bypass 节点；debugfs 未就绪时挂入待建链表。
 // 名称：regmap_debugfs_init
 // 地址：0xc05903d8
 // 组件：Linux

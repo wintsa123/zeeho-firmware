@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_regd_is_wiphy_self_managed、rtnl_lock 的调用。
+// 功能：实现 rtw_regd_change_complete_sync：执行同步、等待或加解锁操作；调用 rtw_regd_is_wiphy_self_managed、rtnl_lock、rtnl_unlock、rtw_update_wiphy_regd、warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8733bs/os_dep/linux/wi…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_regd_change_complete_sync
 // 地址：0x8307e
 // 组件：8733bs.ko

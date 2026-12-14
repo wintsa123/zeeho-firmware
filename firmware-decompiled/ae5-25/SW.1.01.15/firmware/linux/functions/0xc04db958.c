@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、fat_iget 的调用。
+// 功能：构建 FAT inode：加锁先 fat_iget 查缓存，未命中则 new_inode/iunique、fat_fill_inode、fat_attach 并插入哈希。
 // 名称：fat_build_inode
 // 地址：0xc04db958
 // 组件：Linux

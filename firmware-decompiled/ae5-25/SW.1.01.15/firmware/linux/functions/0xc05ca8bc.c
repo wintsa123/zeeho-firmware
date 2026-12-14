@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __usb_detect_quirks 的调用。
+// 功能：为接口检测 quirks 并合并到所属设备。
 // 名称：usb_detect_interface_quirks
 // 地址：0xc05ca8bc
 // 组件：Linux

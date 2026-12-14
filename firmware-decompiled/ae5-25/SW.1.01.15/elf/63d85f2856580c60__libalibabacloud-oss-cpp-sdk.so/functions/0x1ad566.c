@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OssResumableBaseRequest::ObjectSize、OssResumableBaseRequest::PartSize 的调用。
+// 功能：实现 ResumableUploadObject：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssEncryptionClient::ResumableUploadObject、OssResumableBaseRequest::ObjectSize、OssResumableBaseRequest::PartSize、FUN_001ac93e、PutObject，使用字符串 "ValidateError"，根据条件分支处理，返回处理结果。
 // 名称：ResumableUploadObject
 // 地址：0x1ad566
 // 组件：libalibabacloud-oss-cpp-sdk.so

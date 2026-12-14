@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtCmL2caDataAbortReqHandler：处理异常、断言或终止执行流程；调用 CsrCmnListSearch、CsrPmemAlloc、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "%s"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtCmL2caDataAbortReqHandler
 // 地址：0x1abe40
 // 组件：libGbtsTask.so

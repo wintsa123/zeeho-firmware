@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __raw_v6_lookup_constprop_0、icmpv6_err_convert 的调用。
+// 功能：把 ICMPv6 错误投递给匹配的 RAWv6 socket：更新其 PMTU/重定向状态并把错误报文排入错误队列。
 // 名称：raw6_icmp_error
 // 地址：0xc06af858
 // 组件：Linux

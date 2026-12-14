@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的创建路径（__kthread_create_worker），调用 kmem_cache_alloc、__memzero、__kthread_create_on_node。
+// 功能：创建 kthread_worker：分配并清零 worker 结构，格式化线程名，在指定 CPU 上创建工作线程并唤醒。
 // 名称：__kthread_create_worker
 // 地址：0xc042ffc8
 // 组件：Linux

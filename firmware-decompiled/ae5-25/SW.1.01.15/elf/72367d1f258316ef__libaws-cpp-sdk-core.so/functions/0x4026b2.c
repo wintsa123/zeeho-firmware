@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：清理 aws_array_list：校验列表合法后释放 data 内存并 memset 结构为 0。
 // 名称：FUN_004026b2
 // 地址：0x4026b2
 // 组件：libaws-cpp-sdk-core.so

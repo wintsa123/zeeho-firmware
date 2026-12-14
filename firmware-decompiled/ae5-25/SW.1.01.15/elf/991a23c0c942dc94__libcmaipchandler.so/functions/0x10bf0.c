@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 IPC_REQ_CMA_Handler：处理相关业务逻辑；返回处理结果。
 // 名称：IPC_REQ_CMA_Handler
 // 地址：0x10bf0
 // 组件：libcmaipchandler.so

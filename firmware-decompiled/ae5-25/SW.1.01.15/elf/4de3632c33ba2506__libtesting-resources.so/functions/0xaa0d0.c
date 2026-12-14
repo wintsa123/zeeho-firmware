@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 String::WideCStringEquals、EqFailure 的调用。
+// 功能：CmpHelperSTREQ（宽字符串版本）：比较两个宽字符串，不相等时用 EqFailure 生成消息。
 // 名称：CmpHelperSTREQ
 // 地址：0xaa0d0
 // 组件：libtesting-resources.so

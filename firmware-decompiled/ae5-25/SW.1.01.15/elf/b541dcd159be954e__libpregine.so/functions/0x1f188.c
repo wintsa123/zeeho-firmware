@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、__android_log_print 的调用。
+// 功能：实现 FS_Open：初始化、分配或创建对象并建立所需关联；调用 block、open64、__android_log_print，使用字符串 "Filesystem"，按多分支选择处理路径，包含循环遍历。
 // 名称：FS_Open
 // 地址：0x1f188
 // 组件：libpregine.so

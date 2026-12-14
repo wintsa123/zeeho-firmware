@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：从指定节点初始化 klist 迭代器：保存列表头、当前节点清空；若给定节点非空则对其 kref 做“非零才递增”的原子引用获取，成功才把该节点设为当前节点。
 // 名称：klist_iter_init_node
 // 地址：0xc06c8f04
 // 组件：Linux

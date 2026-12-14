@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _ITM_RU1、new__ 的调用。
+// 功能：实现 _txnal_cow_string_C1_for_exceptions：处理相关业务逻辑；调用 _ITM_RU1、new__、_ITM_memcpyRtWn，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_txnal_cow_string_C1_for_exceptions
 // 地址：0x289edc
 // 组件：libECSDK.so

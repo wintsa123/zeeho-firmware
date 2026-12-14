@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、up_write 的调用。
+// 功能：sget_userns 通用超级块获取/创建：按文件系统类型查询现有超级块或用 set 回调测试匹配，新建时分配 super_block 并初始化锁、list_lru、writers 与命名空间，插入全局链表
 // 名称：sget_userns
 // 地址：0xc049442c
 // 组件：Linux

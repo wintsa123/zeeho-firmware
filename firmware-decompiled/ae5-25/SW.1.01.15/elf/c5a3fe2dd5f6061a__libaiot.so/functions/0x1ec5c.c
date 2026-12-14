@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *pbVar1 & 0x7f 分派处理分支。
+// 功能：实现 mbedtls_asn1_get_len：查询、读取或获取所需数据；按多分支选择处理路径，读写参数对象字段，使用常量 0xffffffa0、0xffffff9c，返回处理结果。
 // 名称：mbedtls_asn1_get_len
 // 地址：0x1ec5c
 // 组件：libaiot.so

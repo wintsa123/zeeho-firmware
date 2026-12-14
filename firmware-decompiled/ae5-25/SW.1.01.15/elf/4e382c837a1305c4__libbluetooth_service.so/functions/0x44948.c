@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、_Rb_tree 的调用。
+// 功能：实现 debugRfcommList：输出日志或调试信息；调用 spbt::ProfileConnectManager::debugRfcommList、__android_log_print、_Rb_tree、vector、pstBtAddr，使用字符串 "ProfileConnectManager"，根据条件分支处理，包含循环遍历。
 // 名称：debugRfcommList
 // 地址：0x44948
 // 组件：libbluetooth_service.so

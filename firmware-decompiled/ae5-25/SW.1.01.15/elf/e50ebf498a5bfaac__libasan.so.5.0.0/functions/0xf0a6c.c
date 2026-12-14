@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 __lsan_disable：清理、释放相关资源或注销对象；调用 coprocessor_movefromRt。
 // 名称：__lsan_disable
 // 地址：0xf0a6c
 // 组件：libasan.so.5.0.0

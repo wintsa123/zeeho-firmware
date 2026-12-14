@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、zcomp_available_show 的调用。
+// 功能：输出当前压缩算法及可用算法列表。
 // 名称：comp_algorithm_show
 // 地址：0xc05938e8
 // 组件：Linux

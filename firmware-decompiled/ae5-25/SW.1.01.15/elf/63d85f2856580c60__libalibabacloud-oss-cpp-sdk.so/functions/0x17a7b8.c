@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::_Sp_counted_base::_M_add_ref_copy。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0016f0a0、FUN_0017a796、FUN_0017a766，根据条件分支处理。
 // 名称：FUN_0017a7b8
 // 地址：0x17a7b8
 // 组件：libalibabacloud-oss-cpp-sdk.so

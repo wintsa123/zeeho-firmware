@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_event 的调用。
+// 功能：触摸屏坐标上报：按 inverted-x/y 反转坐标、按 swapped-x-y 交换两轴，再以 EV_ABS 事件上报普通坐标（ABS_X/ABS_Y）或多点触控坐标（ABS_MT_POSITION_X/ABS_MT_POSITION_Y）。
 // 名称：touchscreen_report_pos
 // 地址：0xc05e9388
 // 组件：Linux

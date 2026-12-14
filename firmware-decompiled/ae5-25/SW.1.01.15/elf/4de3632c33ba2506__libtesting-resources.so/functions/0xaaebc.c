@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：TestResult::test_property_count：返回测试属性项数量。
 // 名称：test_property_count
 // 地址：0xaaebc
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaType::typeName 的调用。
+// 功能：实现 typeName：处理相关业务逻辑；调用 QVariant::typeName、QMetaType::typeName，返回处理结果。
 // 名称：typeName
 // 地址：0x415b2414
 // 组件：libQt5Core.so.5.3.2

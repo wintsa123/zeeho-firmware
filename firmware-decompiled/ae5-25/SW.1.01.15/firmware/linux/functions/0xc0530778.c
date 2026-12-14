@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__netlink_kernel_create 的调用。
+// 功能：为网络命名空间创建 uevent 广播用的 netlink 内核套接字
 // 名称：uevent_net_init
 // 地址：0xc0530778
 // 组件：Linux

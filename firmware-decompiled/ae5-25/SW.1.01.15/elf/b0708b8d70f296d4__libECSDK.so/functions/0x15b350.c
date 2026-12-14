@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_snprintf、LogMsgWithLevel 的调用。
+// 功能：实现 mDNS_UpdateAllowSleep：设置、写入或发送数据；调用 mDNS_snprintf、LogMsgWithLevel、mDNSCoreHaveAdvertisedMulticastServices、GetFirstActiveInterface、FUN_0015a5a0，使用字符串 "sleep proxy for %d records"，并访问全局量 LAB_0015b38e，根据条件分支处理。
 // 名称：mDNS_UpdateAllowSleep
 // 地址：0x15b350
 // 组件：libECSDK.so

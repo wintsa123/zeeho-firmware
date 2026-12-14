@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_mq_run_hw_queue），调用 kblockd_schedule_work_on、__blk_mq_run_hw_queue。
+// 功能：调度 hw 队列运行：若 hctx 未阻塞且有待派发请求，则把 run_work 交给指定 CPU 的 kblockd，或在当前上下文直接调用 __blk_mq_run_hw_queue。
 // 名称：blk_mq_run_hw_queue
 // 地址：0xc05218c4
 // 组件：Linux

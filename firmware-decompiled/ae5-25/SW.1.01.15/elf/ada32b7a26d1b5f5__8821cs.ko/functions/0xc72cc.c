@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cnv_to_sdio_bus_offset_88xx 的调用。
+// 功能：实现 sdio_reg_rn_88xx：处理相关业务逻辑；调用 cnv_to_sdio_bus_offset_88xx，使用字符串 "[ERR]offset 0x%x "，根据条件分支处理，读写参数对象字段。
 // 名称：sdio_reg_rn_88xx
 // 地址：0xc72cc
 // 组件：8821cs.ko

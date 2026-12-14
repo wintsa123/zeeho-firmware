@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_mc_add、dev_mc_del 的调用。
+// 功能：packet socket加入或离开组播：按类型调用dev_mc_add/del、dev_set_promiscuity/allmulti或dev_uc_add/del。
 // 名称：packet_dev_mc
 // 地址：0xc06c194c
 // 组件：Linux

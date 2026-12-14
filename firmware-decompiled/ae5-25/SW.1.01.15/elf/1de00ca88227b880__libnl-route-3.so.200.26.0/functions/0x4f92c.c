@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_pktloc_alloc、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 rtnl_pktloc_alloc、__errno_location、fprintf、rtnl_pktloc_add、FUN_0004eef0，使用字符串 "DBG<1>%20s:%-4u %s: Allocating a packet locat…"，并访问全局量 LAB_0004f9be，按多分支选择处理路径。
 // 名称：FUN_0004f92c
 // 地址：0x4f92c
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RightOperator、QSharedPointer 的调用。
+// 功能：MotoSet::ModesubOperator：若 param_1[100] 非 0，则把 this+0x60 置为 -1（模式减方向标志），以空 QSharedPointer 调用 RightOperator 触发一次模式切换，再恢复 this+0x60=0。
 // 名称：ModesubOperator
 // 地址：0x139b48
 // 组件：libdashclustoractivity.so

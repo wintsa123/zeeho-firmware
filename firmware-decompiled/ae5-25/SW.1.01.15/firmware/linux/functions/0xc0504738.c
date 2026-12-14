@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：devcgroup_offline 回调：在全局 devcgroup 互斥锁下把 cgroup 的 behavior 字段（+0x70）清 0，标记为离线。
 // 名称：devcgroup_offline
 // 地址：0xc0504738
 // 组件：Linux

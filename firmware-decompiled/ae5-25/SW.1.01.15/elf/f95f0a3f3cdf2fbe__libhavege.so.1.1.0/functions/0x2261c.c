@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、havege_nddestroy 的调用。
+// 功能：实现 havege_ndcreate：处理相关业务逻辑；调用 calloc、havege_nddestroy、FUN_00012750，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：havege_ndcreate
 // 地址：0x2261c
 // 组件：libhavege.so.1.1.0

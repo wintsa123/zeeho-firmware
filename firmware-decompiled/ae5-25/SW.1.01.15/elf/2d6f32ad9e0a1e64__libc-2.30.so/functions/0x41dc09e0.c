@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __open_nocancel、open 的调用。
+// 功能：实现 _IO_file_open：初始化、分配或创建对象并建立所需关联；调用 __open_nocancel、open、FUN_41dbf290、coprocessor_movefromRt、__close_nocancel，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_IO_file_open
 // 地址：0x41dc09e0
 // 组件：libc-2.30.so

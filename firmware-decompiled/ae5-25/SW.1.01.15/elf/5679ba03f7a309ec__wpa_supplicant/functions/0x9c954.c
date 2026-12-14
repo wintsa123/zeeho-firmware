@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 1 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000204c8、FUN_000c4c52、FUN_0009c8d0、FUN_000c4a28，使用字符串 "ACS was disabled on your build, rebuild hosta…"，并访问全局量 LAB_0009c9ba，根据条件分支处理。
 // 名称：FUN_0009c954
 // 地址：0x9c954
 // 组件：wpa_supplicant

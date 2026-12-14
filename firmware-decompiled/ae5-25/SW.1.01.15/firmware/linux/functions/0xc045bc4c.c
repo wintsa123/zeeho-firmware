@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_taskset_first、HintPreloadData 的调用。
+// 功能：任务迁入目标 pids cgroup 的 can_attach 检查：沿目标 css 父链尝试增加每个任务的 pids 计数，任一失败则回滚已加计数。
 // 名称：pids_can_attach
 // 地址：0xc045bc4c
 // 组件：Linux

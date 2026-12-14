@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册IPv4隧道协议handler：mutex保护下把handler加入xfrm4_tunnel链并返回结果。
 // 名称：xfrm4_tunnel_register
 // 地址：0xc0686a14
 // 组件：Linux

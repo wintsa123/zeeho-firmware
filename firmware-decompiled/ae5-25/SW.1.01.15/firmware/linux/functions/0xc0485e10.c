@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、CARRY4 的调用。
+// 功能：释放 memblock.reserved 中的保留项：调用 memblock_remove_range 从 reserved 删除 [base,size)，把内存归还给可用池。
 // 名称：memblock_free
 // 地址：0xc0485e10
 // 组件：Linux

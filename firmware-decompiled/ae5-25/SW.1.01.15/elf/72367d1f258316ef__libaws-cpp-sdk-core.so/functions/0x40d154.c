@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_validate_aws_signing_config_aws、aws_mem_calloc 的调用。
+// 功能：创建 AWS 签名状态：校验签名配置、分配 0x1b0 字节、拷贝配置、持有凭据提供者/凭据、初始化多组缓冲与签名结果，并格式化过期时间字符串。
 // 名称：aws_signing_state_new
 // 地址：0x40d154
 // 组件：libaws-cpp-sdk-core.so

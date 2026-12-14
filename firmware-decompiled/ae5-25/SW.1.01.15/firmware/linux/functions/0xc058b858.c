@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：按 clk 指针移除设备 PM clock 节点。
 // 名称：pm_clk_remove_clk
 // 地址：0xc058b858
 // 组件：Linux

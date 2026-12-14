@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 WebRtcSpl_ResetResample16khzTo48khz：清理、释放相关资源或注销对象；读写参数对象字段。
 // 名称：WebRtcSpl_ResetResample16khzTo48khz
 // 地址：0x28d54
 // 组件：libwapm.so

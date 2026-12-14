@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 of_css、__memzero 的调用。
+// 功能：导出 cpuacct.stat：累加各 CPU 的 user/system cputime 并用 nsec_to_clock_t 换算后通过 seq_printf 输出两行。
 // 名称：cpuacct_stats_show
 // 地址：0xc043a668
 // 组件：Linux

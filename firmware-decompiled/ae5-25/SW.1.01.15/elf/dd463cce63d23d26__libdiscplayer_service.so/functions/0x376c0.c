@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 DVDVR_Set_VideoAspectRatio：设置、写入或发送数据；调用 spdiscplayer::DiscPlayer::DVDVR_Set_VideoAspectRatio，操作全局量 LAB_00028a50，返回处理结果。
 // 名称：DVDVR_Set_VideoAspectRatio
 // 地址：0x376c0
 // 组件：libdiscplayer_service.so

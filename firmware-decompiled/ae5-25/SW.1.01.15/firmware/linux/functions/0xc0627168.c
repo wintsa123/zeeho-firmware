@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netif_receive_skb_internal、warn_slowpath_null 的调用。
+// 功能：完成单个 GRO 聚合流：遍历 napi->gro_hash 对应桶中的待聚合 skb，匹配并标记当前 skb 已完成，从链表摘除并清理计数后调用 netif_receive_skb_internal 上送协议栈。
 // 名称：napi_gro_complete
 // 地址：0xc0627168
 // 组件：Linux

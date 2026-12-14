@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrPmemAlloc、memset，操作全局量 DAT_002fd634，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0015af50
 // 地址：0x15af50
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb、__sk_mem_reclaim 的调用。
+// 功能：销毁 inet 套接字：清空 sk_receive_queue 与 sk_error_queue 中的 skb 并调整计数，回收套接字内存统计，检查端口/状态/队列异常并告警，释放 IP 选项和路由 dst 引用。
 // 名称：inet_sock_destruct
 // 地址：0xc0679e3c
 // 组件：Linux

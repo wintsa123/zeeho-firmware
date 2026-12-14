@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arch_mod_section_prepend 的调用。
+// 功能：按节头计算节加载偏移：叠加架构前缀，按 sh_addralign 向上对齐，再加节虚拟地址写回结果。
 // 名称：get_offset
 // 地址：0xc045356c
 // 组件：Linux

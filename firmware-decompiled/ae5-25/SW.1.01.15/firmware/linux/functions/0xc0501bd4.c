@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_creds、install_thread_keyring_to_cred 的调用。
+// 功能：KEYCTL_SET_REQKEY_KEYRING 实现：prepare_creds 复制凭据，按请求类型为 cred 安装线程/进程 keyring 或设置 jit_keyring 默认请求类型，失败 abort_creds，成功 commit_creds 提交。
 // 名称：keyctl_set_reqkey_keyring
 // 地址：0xc0501bd4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 xmlTextReaderSetParserProp：设置、写入或发送数据；操作全局量 LAB_00090972，按多分支选择处理路径，读写参数对象字段，使用常量 0xffffffff、0x114。
 // 名称：xmlTextReaderSetParserProp
 // 地址：0x9094e
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtObexGetMaxPacketLength、CsrBtObexGetConnectionId 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrBtObexGetMaxPacketLength、FUN_0015bedc、CsrBtObexGetConnectionId、FUN_0015d08c、FUN_0015af50，操作全局量 LAB_0015df10、LAB_0015e048，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0015de7c
 // 地址：0x15de7c
 // 组件：libGbtsTask.so

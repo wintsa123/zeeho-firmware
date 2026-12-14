@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：命令完成时减少 SCSI 设备与 host 的忙计数，并在需要时唤醒错误处理线程。
 // 名称：scsi_device_unbusy
 // 地址：0xc059a5c4
 // 组件：Linux

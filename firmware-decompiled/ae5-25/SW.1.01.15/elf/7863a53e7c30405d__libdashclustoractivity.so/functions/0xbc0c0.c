@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：Widget::dialogPos：打印带时间戳的 [DashTheme01] dialogPos 调试日志，并返回固定矩形 QRect(0,0,1023,599)。
 // 名称：dialogPos
 // 地址：0xbc0c0
 // 组件：libdashclustoractivity.so

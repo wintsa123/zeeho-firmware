@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItemPrivate::ensureSequentialSiblingIndex 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QGraphicsItemPrivate::ensureSequentialSiblingIndex、FUN_4195fee0、FUN_41970a3c，读写参数对象字段。
 // 名称：FUN_419675dc
 // 地址：0x419675dc
 // 组件：libQt5Widgets.so.5.3.2

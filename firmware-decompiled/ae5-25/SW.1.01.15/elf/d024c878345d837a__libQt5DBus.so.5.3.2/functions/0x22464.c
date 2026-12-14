@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disconnect 的调用。
+// 功能：实现 disconnect：清理、释放相关资源或注销对象；调用 QDBusConnection::disconnect、FUN_00022f08、FUN_00022f88，返回处理结果。
 // 名称：disconnect
 // 地址：0x22464
 // 组件：libQt5DBus.so.5.3.2

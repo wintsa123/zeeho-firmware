@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::layout、QGridLayout::QGridLayout 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QWidget::layout、operator_new、QGridLayout::QGridLayout、QLabel::pixmap、QPixmap::isNull，操作全局量 LAB_41919286、PTR__QSpacerItem_41a28584，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41919248
 // 地址：0x41919248
 // 组件：libQt5Widgets.so.5.3.2

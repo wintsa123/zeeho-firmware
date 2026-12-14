@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BuiltInParameters::OverrideEndpoint 的调用。
+// 功能：用给定端点字符串覆盖内置参数中的 Endpoint 配置（非启用配置版本）。
 // 名称：OverrideEndpoint
 // 地址：0x3aa9c4
 // 组件：libaws-cpp-sdk-core.so

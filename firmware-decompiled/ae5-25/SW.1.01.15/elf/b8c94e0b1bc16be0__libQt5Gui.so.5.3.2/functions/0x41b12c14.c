@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontPrivate::engineForScript 的调用。
+// 功能：实现 lineWidth：处理相关业务逻辑；调用 QFontMetrics::lineWidth、QFontPrivate::engineForScript，返回处理结果。
 // 名称：lineWidth
 // 地址：0x41b12c14
 // 组件：libQt5Gui.so.5.3.2

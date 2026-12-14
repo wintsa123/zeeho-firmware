@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_damping、get_rpm 的调用。
+// 功能：BaseWidget::refresh_rpm：以 this+0x1bc 的非负转速值经 get_damping/get_rpm 计算当前转速并缓存到 DAT_000d0764，依据挡位/阈值/车辆信息标志决定 +0xc8 状态（0 或 2）并调用仪表虚表 +0x27c 或直接经 +0x18c 显示转速。
 // 名称：refresh_rpm
 // 地址：0x641c0
 // 组件：libcfeasyconnect.so

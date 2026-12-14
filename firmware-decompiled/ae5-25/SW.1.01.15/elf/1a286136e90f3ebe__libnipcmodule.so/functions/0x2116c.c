@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、Api_VeData::api_logic_time 的调用。
+// 功能：大型分派函数：按操作码 param_2（0–0x1A）调用 Api_VeData 各处理函数，覆盖时间/温度/电压/转速/车速/油量/冷却液/配置字/setItem/车辆数据与数据模式的读写搬运。
 // 名称：FUN_0002116c
 // 地址：0x2116c
 // 组件：libnipcmodule.so

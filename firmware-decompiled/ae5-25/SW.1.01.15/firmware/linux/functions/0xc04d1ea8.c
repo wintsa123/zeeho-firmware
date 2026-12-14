@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_pre_get、mutex_lock 的调用。
+// 功能：为新的 pty 分配 devpts 索引：ida_pre_get 预分配后加锁 ida_get_new_above（从 0 起），失败重试，错误回滚并解锁。
 // 名称：devpts_new_index
 // 地址：0xc04d1ea8
 // 组件：Linux

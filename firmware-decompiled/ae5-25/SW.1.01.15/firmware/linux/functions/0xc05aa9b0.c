@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、memdup_user 的调用。
+// 功能：MTD 字符设备 OOB 写：从用户态拷贝 oob 数据到内核缓冲，调用 mtd_write_oob，回写实际长度并释放缓冲。
 // 名称：mtdchar_writeoob
 // 地址：0xc05aa9b0
 // 组件：Linux

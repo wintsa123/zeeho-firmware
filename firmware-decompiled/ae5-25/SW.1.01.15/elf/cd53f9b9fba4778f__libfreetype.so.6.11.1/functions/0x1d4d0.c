@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、FT_Done_Face 的调用。
+// 功能：实现 FT_Done_Library：处理相关业务逻辑；调用 strcmp、FT_Done_Face、FT_Remove_Module、ft_mem_free，使用字符串 "type42"，并访问全局量 LAB_0001d588，根据条件分支处理。
 // 名称：FT_Done_Library
 // 地址：0x1d4d0
 // 组件：libfreetype.so.6.11.1

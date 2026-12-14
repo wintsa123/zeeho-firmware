@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iounmap 的调用。
+// 功能：释放 memremap 映射：若虚拟地址落在 ioremap 区域则调用 iounmap，RAM 直接映射区域无需释放。
 // 名称：memunmap
 // 地址：0xc0460890
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台主题 AnimationBIND_Init 中可见建立信号连接。
+// 功能：platformtheme::AnimationBIND_Init：为绑定彩蛋（this+0x3d8、0x3e0、0x400、0x3f0 控件）设置 opacity、pos 从 (-296,210) 到 (232,320) 等平移、rotation -180° 的入场动画以及淡出，连接 this+0x4f8 的 finished 到 hidePrivateEggs()。
 // 名称：AnimationBIND_Init
 // 地址：0xcf800
 // 组件：libdashclustoractivity.so

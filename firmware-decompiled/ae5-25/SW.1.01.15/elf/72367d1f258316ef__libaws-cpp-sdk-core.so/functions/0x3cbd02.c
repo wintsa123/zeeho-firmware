@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pointer_to、_M_node_allocator 的调用。
+// 功能：释放 std::string→std::string 的桶数组：若桶数大于 1（非内嵌单桶）则用节点分配器 rebind 版本 deallocate(n) 归还，否则不动作。
 // 名称：_M_deallocate_buckets
 // 地址：0x3cbd02
 // 组件：libaws-cpp-sdk-core.so

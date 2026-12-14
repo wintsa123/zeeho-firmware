@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QRinput_getByteStream。
+// 功能：累计 QRinput 所有数据段位流的总比特数：逐段调用 FUN_0017ad84，任一失败返回 -1。
 // 名称：FUN_0017b218
 // 地址：0x17b218
 // 组件：libdashclustoractivity.so

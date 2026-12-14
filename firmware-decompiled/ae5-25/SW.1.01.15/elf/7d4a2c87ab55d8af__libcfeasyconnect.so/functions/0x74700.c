@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 slots_lock_timeout 中可见停止定时器，间接调用目标待核。
+// 功能：锁屏超时槽：条件停止已有定时器，刷新界面并调用 MCU 车辆信息2接口，将取到的值低8位传给 UI 槽 +0x198。
 // 名称：slots_lock_timeout
 // 地址：0x74700
 // 组件：libcfeasyconnect.so

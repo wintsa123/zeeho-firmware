@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、ptrace_may_access 的调用。
+// 功能：查找 map_files 目录项：get_pid_task 获取目标 task，ptrace_may_access(9) 检查权限，dname_to_vma_addr 解析目录名中的起止地址，get_task_mm 后 down_read mmap_sem，find_vma 校验 vm_start/vm_end 精确匹配且 vm_file 非空，再调用 proc_map_files_instantiate；结束后 up_read、mmput、释放 task 引用。
 // 名称：proc_map_files_lookup
 // 地址：0xc04c5ddc
 // 组件：Linux

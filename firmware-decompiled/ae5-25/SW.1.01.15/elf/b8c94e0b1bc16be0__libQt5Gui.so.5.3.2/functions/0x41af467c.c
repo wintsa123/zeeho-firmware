@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、size 的调用。
+// 功能：实现 scaled：处理相关业务逻辑；调用 QImage::scaled、QMessageLogger::warning、size、QSize::scaled、QImage，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。
 // 名称：scaled
 // 地址：0x41af467c
 // 组件：libQt5Gui.so.5.3.2

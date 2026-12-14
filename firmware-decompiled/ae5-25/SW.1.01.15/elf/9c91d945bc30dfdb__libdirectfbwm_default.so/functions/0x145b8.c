@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_bug、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 direct_messages_bug、SBORROW4、dfb_surface_create_simple、direct_messages_error、fusion_ref_up，使用字符串 "dfb_region_from_rotated"，并访问全局量 LAB_000147e6，根据条件分支处理。
 // 名称：FUN_000145b8
 // 地址：0x145b8
 // 组件：libdirectfbwm_default.so

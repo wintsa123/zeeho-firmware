@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach_helper 的调用。
+// 功能：执行 BoardTopBar 回调列表：遍历 +0x24 各回调节点并按其函数指针与 adjustor 调用。
 // 名称：CallNewList
 // 地址：0x16ad58
 // 组件：libdashclustoractivity.so

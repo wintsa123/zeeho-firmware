@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 windowStateChanged、QWindowPrivate::updateVisibility 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QWindow::event、windowStateChanged、QWindowPrivate::updateVisibility、QAccessible::updateAccessibility、QObject::event，操作全局量 LAB_41ae62a8、LAB_41ae62e0，按多分支选择处理路径，读写参数对象字段。
 // 名称：event
 // 地址：0x41ae621c
 // 组件：libQt5Gui.so.5.3.2

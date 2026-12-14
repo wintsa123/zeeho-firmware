@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的加锁路径（tty_lock），调用 warn_slowpath_fmt、warn_slowpath_null、mutex_lock。
+// 功能：获取 tty 锁：校验 tty magic 0x5401，增加 tty kref 引用计数，然后获取 tty->legacy_mutex
 // 名称：tty_lock
 // 地址：0xc0558ce4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_preload、idr_alloc 的调用。
+// 功能：在关闭本地 BH 的 idr 预加载上下文中为 cgroup 分配 ID：idr_preload 预分配节点后调用 idr_alloc，随后恢复 BH。
 // 名称：cgroup_idr_alloc.constprop.0
 // 地址：0xc0457f94
 // 组件：Linux

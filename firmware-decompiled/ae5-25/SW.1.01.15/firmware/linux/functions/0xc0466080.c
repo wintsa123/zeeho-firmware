@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __free_pages_ok 的调用。
+// 功能：释放复合页：从 page 读取 compound_order，调用 __free_pages_ok 释放整块高阶页。
 // 名称：free_compound_page
 // 地址：0xc0466080
 // 组件：Linux

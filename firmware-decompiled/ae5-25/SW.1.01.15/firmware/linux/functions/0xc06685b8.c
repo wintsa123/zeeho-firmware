@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、sk_reset_timer 的调用。
+// 功能：构造并发送纯 ACK 报文：分配 skb、填 TCP 头与时间戳选项、设置确认序号和校验和后发送。
 // 名称：__tcp_send_ack.part.0
 // 地址：0xc06685b8
 // 组件：Linux

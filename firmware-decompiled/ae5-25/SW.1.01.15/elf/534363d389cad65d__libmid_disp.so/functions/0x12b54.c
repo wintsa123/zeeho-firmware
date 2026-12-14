@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、IPC_FunctionCall 的调用。
+// 功能：实现 MID_DISP_DirectFlipBufferEx：处理相关业务逻辑；调用 memcpy、IPC_FunctionCall、__android_log_print，使用字符串 "DispMiddleware"，根据条件分支处理。
 // 名称：MID_DISP_DirectFlipBufferEx
 // 地址：0x12b54
 // 组件：libmid_disp.so

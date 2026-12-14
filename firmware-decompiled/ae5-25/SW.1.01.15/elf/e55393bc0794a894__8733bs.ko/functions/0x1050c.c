@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_rtnl_lock_needed、rtw_rfctl_is_disable_sw_channel_plan 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 rtw_rtnl_lock_needed、rtw_rfctl_is_disable_sw_channel_plan、_rtw_zmalloc、_rtw_memcpy、_rtw_mfree，使用字符串 "_rtw_set_chplan_cmd"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001050c
 // 地址：0x1050c
 // 组件：8733bs.ko

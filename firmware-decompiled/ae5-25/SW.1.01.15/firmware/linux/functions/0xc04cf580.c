@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __d_drop、simple_unlink 的调用。
+// 功能：擦除 configfs dirent 关联的 dentry：清空 dentry 私有数据并 __d_drop，按条目类型调用 simple_unlink 减少父目录链接数。
 // 名称：configfs_drop_dentry
 // 地址：0xc04cf580
 // 组件：Linux

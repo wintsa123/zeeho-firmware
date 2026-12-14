@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：内核重启通知回调：在 SYS_DOWN/SYS_RESTART 事件且看门狗启用、stop_on_reboot 已设置时调用驱动 stop，失败返回 NOTIFY_BAD。
 // 名称：watchdog_reboot_notifier
 // 地址：0xc05ef69c
 // 组件：Linux

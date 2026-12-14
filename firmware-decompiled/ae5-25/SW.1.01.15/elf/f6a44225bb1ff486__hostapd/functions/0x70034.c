@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_is_zero、BN_is_one 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0006fdc8、FUN_000754b2、FUN_000754ca、BN_is_zero、BN_is_one，使用字符串 "dragonfly: Unable to get randomness for own s…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00070034
 // 地址：0x70034
 // 组件：hostapd

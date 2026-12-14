@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、strlen 的调用。
+// 功能：写 host 状态属性：解析状态名称并校验合法迁移后调用 scsi_host_set_state。
 // 名称：store_shost_state
 // 地址：0xc059d5cc
 // 组件：Linux

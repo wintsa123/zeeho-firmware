@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_strdup、g_string_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_strdup、g_string_new、FUN_0000af98、g_string_append、g_string_assign，使用字符串 "(none)"，并访问全局量 LAB_0000b9ac，根据条件分支处理。
 // 名称：FUN_0000b7c8
 // 地址：0xb7c8
 // 组件：gst-inspect-1.0

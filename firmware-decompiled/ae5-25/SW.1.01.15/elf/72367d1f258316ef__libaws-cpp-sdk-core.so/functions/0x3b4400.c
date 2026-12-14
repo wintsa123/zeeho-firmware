@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：字符串映射的 pair emplace 模板：转发 string/string 键值对，在红黑树中构造节点并返回插入结果。
 // 名称：emplace<std::pair<std::__cxx11::string,std::__cxx11::string>>
 // 地址：0x3b4400
 // 组件：libaws-cpp-sdk-core.so

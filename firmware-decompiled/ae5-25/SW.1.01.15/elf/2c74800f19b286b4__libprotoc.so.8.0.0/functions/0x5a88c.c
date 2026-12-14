@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ClassName_abi_cxx11_、memcpy 的调用。
+// 功能：实现 ToJavaName：处理相关业务逻辑；调用 google::protobuf::compiler::java::ToJavaName、ClassName_abi_cxx11_、memcpy、FileJavaPackage_abi_cxx11_、operator_delete，使用字符串 "%s: __pos (which is %zu) > this->size() (whic…"，并访问全局量 LAB_0005a984，根据条件分支处理。
 // 名称：ToJavaName
 // 地址：0x5a88c
 // 组件：libprotoc.so.8.0.0

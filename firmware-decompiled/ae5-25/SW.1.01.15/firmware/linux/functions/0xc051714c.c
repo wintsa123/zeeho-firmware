@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __free_pages 的调用。
+// 功能：释放 bio 各 bvec 所分配的页：遍历 bi_vcnt 个段，对每段页指针调用 __free_pages 释放单页。
 // 名称：bio_free_pages
 // 地址：0xc051714c
 // 组件：Linux

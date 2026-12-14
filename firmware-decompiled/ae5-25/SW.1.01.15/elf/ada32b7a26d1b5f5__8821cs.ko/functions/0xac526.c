@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EXhalbtcoutsrc_switchband_notify、printk 的调用。
+// 功能：实现 hal_btcoex_switchband_notify：处理相关业务逻辑；调用 EXhalbtcoutsrc_switchband_notify、printk，使用字符串 "%s%sRTW: [BTCOEX] unkown switch band type "，根据条件分支处理。
 // 名称：hal_btcoex_switchband_notify
 // 地址：0xac526
 // 组件：8821cs.ko

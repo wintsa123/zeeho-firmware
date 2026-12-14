@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qRound 的调用。
+// 功能：QPointF::toPoint：将两个浮点坐标分别 qRound 后转换为整型 QPoint。
 // 名称：toPoint
 // 地址：0x67d02
 // 组件：libsetupviews.so.1.0.0

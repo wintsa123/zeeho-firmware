@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：Qt 共享指针引用计数释放函数：递减扩展计数并在归零时调用自定义删除器，再递减基计数并释放控制块。
 // 名称：FUN_001143bc
 // 地址：0x1143bc
 // 组件：libdashclustoractivity.so

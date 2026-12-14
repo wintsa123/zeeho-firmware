@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
+// 功能：实现 _M_allocate_and_copy<std::move_iterator<unsigned_char*>>：初始化、分配或创建对象并建立所需关联；调用 _M_allocate_and_copy<std::move_iterator<unsigned char*> >、_M_allocate、_M_get_Tp_allocator、std::move_iterator<unsigned_char*>,unsigned_char*,unsigned_char>。
 // 名称：_M_allocate_and_copy<std::move_iterator<unsigned_char*>>
 // 地址：0x2db59a
 // 组件：libaws-cpp-sdk-s3.so

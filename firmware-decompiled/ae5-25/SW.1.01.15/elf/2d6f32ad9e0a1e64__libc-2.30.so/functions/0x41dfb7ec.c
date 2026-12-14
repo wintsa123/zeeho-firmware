@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wordfree、calloc 的调用。
+// 功能：实现 wordexp：中止执行流程或报告断言失败；调用 wordfree、calloc、free、getenv、FUN_41df97c4，使用字符串 "IFS"，并访问全局量 LAB_41dfb89c，按多分支选择处理路径。
 // 名称：wordexp
 // 地址：0x41dfb7ec
 // 组件：libc-2.30.so

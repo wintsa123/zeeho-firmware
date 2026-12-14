@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 _Destroy_aux<true>::__destroy 处理 EditType 区间（平凡析构）。
 // 名称：_Destroy<testing::internal::edit_distance::EditType*>
 // 地址：0xca976
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、std::__detail::_Prime_rehash_policy::_M_need_rehash 的调用。
+// 功能：实现 AddEnumValueByNumber：设置、写入或发送数据；调用 google::protobuf::FileDescriptorTables::AddEnumValueByNumber、operator_new、__aeabi_uidivmod、FUN_0005edac、operator_delete，操作全局量 LAB_0005fbba，根据条件分支处理，包含循环遍历。
 // 名称：AddEnumValueByNumber
 // 地址：0x5fad8
 // 组件：libprotobuf.so.8.0.0

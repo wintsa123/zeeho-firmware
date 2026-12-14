@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vtime_account_system 的调用。
+// 功能：系统态 vtime 记账入口：检查 vtime_snap 是否有未结算增量，若有则在序号锁临界区内调用 __vtime_account_system 记入系统时间。
 // 名称：vtime_account_system
 // 地址：0xc0436358
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTSrv_removeBond：清理、释放相关资源或注销对象；调用 spbt::SPBlueToothImpl::BTSrv_removeBond、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTSrv_removeBond"，并访问全局量 LAB_00032b26，根据条件分支处理。
 // 名称：BTSrv_removeBond
 // 地址：0x32aec
 // 组件：libspbluetooth.so

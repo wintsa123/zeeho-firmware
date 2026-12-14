@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、GENERAL_NAME_new 的调用。
+// 功能：实现 a2i_GENERAL_NAME：处理相关业务逻辑；调用 ERR_put_error、GENERAL_NAME_new、strchr、OTHERNAME_new、ASN1_TYPE_free，使用字符串 "v3_alt.c"，并访问全局量 LAB_001eb730，按多分支选择处理路径。
 // 名称：a2i_GENERAL_NAME
 // 地址：0x1eb6f0
 // 组件：libECSDK.so

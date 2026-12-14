@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_tls_connection_options_clean_up 的调用。
+// 功能：清理 X.509 提供者私有连接配置：释放三个字节缓冲和 TLS 连接选项，并调用 TLS 上下文 vtable 的释放函数。
 // 名称：FUN_0041d2f0
 // 地址：0x41d2f0
 // 组件：libaws-cpp-sdk-core.so

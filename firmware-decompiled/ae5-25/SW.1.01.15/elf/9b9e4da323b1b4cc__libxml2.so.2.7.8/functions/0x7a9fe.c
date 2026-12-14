@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_4 == 1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00076718、FUN_0007a9cc、FUN_00076a54，使用字符串 "Internal error: xmlSchemaPValAttr, the given …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007a9fe
 // 地址：0x7a9fe
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 param_4 == 2。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00015ff0、FUN_0001672c、FUN_000175de，使用字符串 "gamma value does not match libpng estimate"，并访问全局量 DAT_00027e42，根据条件分支处理。
 // 名称：FUN_00016742
 // 地址：0x16742
 // 组件：libpng16.so.16.2.0

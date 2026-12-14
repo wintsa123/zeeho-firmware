@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ApiAllocator、aws_json_value_new_boolean 的调用。
+// 功能：用 ApiAllocator 将 bool 值封装为 JSON 数值节点（WithBool 重载，键为 const char*），再调用 WithNewKeyValue 写入当前对象。
 // 名称：WithBool
 // 地址：0x3e8da0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::IScreen_Real::TestOutputConfig、DirectFB::IScreen_Requestor::TestOutputConfig 的调用。
+// 功能：实现 CoreScreen_TestOutputConfig：检查条件或比较数据并返回判断结果；调用 DirectFB::IScreen_Real::TestOutputConfig、DirectFB::IScreen_Requestor::TestOutputConfig，操作全局量 PTR_SetPowerMode_000bdab4、PTR_SetPowerMode_000bda74，根据条件分支处理，读写参数对象字段。
 // 名称：CoreScreen_TestOutputConfig
 // 地址：0x40034
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unshare_files、kmem_cache_alloc 的调用。
+// 功能：execveat 主实现（common）：解析路径/fd 与 flags，打开可执行文件，分配 mm 与参数页并复制 argv/envp，准备凭据、binprm 与解释器，搜索二进制格式执行，失败清理资源
 // 名称：do_execveat_common
 // 地址：0xc0496dc4
 // 组件：Linux

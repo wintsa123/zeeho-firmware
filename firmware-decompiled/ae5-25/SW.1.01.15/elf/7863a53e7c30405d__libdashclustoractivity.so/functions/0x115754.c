@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：Menu::slot_keyReleaseDown：操作标志开启时把下方向键抬起事件转发给 this+0x20 对象的虚表槽函数（偏移 0xfc）。
 // 名称：slot_keyReleaseDown
 // 地址：0x115754
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把持有的 rwsem 写锁降级为读锁：保留读者计数、释放写者所有权，若队列中有等待者则调用 rwsem_downgrade_wake 唤醒兼容读者。
 // 名称：downgrade_write
 // 地址：0xc043ab98
 // 组件：Linux

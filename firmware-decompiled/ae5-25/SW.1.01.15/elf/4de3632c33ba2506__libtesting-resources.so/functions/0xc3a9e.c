@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：duration_cast<nanoseconds,seconds>：把秒级 duration 按 ratio<1000000000,1> 乘 1e9 转成纳秒 duration。
 // 名称：duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,long_long,std::ratio<1ll,1ll>>
 // 地址：0xc3a9e
 // 组件：libtesting-resources.so

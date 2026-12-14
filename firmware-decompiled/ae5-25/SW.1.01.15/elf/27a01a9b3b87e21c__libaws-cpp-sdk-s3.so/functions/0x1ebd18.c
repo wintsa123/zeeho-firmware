@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、allocator 的调用。
+// 功能：实现 GetResponseChecksumAlgorithmNames[abi:cxx11]：查询、读取或获取所需数据；调用 Aws::S3::Model::GetObjectRequest::GetResponseChecksumAlgorithmNames_abi_cxx11_、vector、allocator、std::__cxx11::string::string、push_back，使用字符串 "CRC32"，返回处理结果。
 // 名称：GetResponseChecksumAlgorithmNames[abi:cxx11]
 // 地址：0x1ebd18
 // 组件：libaws-cpp-sdk-s3.so

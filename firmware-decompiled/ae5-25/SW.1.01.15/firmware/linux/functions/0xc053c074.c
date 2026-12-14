@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、setup_sgl 的调用。
+// 功能：为 DMA 从 kfifo 读出做准备：按队列数据量调用 setup_sgl 构造 scatterlist，返回可供 DMA 读取的字节数。
 // 名称：__kfifo_dma_out_prepare_r
 // 地址：0xc053c074
 // 组件：Linux

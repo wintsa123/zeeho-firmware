@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl::QUrl 的调用。
+// 功能：实现 baseUrl：处理相关业务逻辑；调用 QTextDocument::baseUrl、QUrl::QUrl，返回处理结果。
 // 名称：baseUrl
 // 地址：0x41b281d4
 // 组件：libQt5Gui.so.5.3.2

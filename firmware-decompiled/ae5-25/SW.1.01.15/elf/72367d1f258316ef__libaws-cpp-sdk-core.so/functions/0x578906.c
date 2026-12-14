@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_priority_queue_init_dynamic。
+// 功能：优先队列模块内存零值检查：按 8 字节块和尾部字节检查指定长度区域是否全零
 // 名称：FUN_00578906
 // 地址：0x578906
 // 组件：libaws-cpp-sdk-core.so

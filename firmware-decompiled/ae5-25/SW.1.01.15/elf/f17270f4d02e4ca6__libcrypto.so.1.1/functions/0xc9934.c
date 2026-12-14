@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EC_POINT_copy：复制、移动或整理数据；调用 ERR_put_error，使用字符串 "crypto/ec/ec_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：EC_POINT_copy
 // 地址：0xc9934
 // 组件：libcrypto.so.1.1

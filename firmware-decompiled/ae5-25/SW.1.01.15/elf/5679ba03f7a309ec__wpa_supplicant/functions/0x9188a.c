@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000c4fd0、FUN_00024f92。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000c4fd0、FUN_00024f92、FUN_000204c8，使用字符串 "Can\'t start DFS CAC, DFS functionality is no…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0009188a
 // 地址：0x9188a
 // 组件：wpa_supplicant

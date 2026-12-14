@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 External::tinyxml2::XMLNode::Value、allocator 的调用。
+// 功能：返回当前 XmlNode 对应 tinyxml2 节点的 Value（元素名或文本内容）字符串。
 // 名称：GetName[abi:cxx11]
 // 地址：0x3937d8
 // 组件：libaws-cpp-sdk-core.so

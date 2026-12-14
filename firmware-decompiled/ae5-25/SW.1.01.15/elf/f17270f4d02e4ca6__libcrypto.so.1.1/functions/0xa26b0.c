@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_add_oid_module、ASN1_add_stable_module 的调用。
+// 功能：实现 OPENSSL_load_builtin_modules：查询、读取或获取所需数据；调用 ASN1_add_oid_module、ASN1_add_stable_module、ENGINE_add_conf_module、EVP_add_alg_module、CONF_module_add，使用字符串 "ssl_conf"，并访问全局量 LAB_000a2fd0_1。
 // 名称：OPENSSL_load_builtin_modules
 // 地址：0xa26b0
 // 组件：libcrypto.so.1.1

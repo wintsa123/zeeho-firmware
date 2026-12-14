@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_thread_terminate、direct_fifo_wakeup 的调用。
+// 功能：实现 direct_processor_destroy：清理、释放相关资源或注销对象；调用 direct_thread_terminate、direct_fifo_wakeup、direct_thread_join、direct_thread_destroy、direct_fifo_pull，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：direct_processor_destroy
 // 地址：0x1a3e8
 // 组件：libdirect-1.6.so.0.3.0

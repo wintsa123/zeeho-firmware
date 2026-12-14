@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、__cxa_guard_acquire、operator_new、FUN_0001934c、__cxa_guard_release，操作全局量 DAT_0002f24c、DAT_0002f258，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001740c
 // 地址：0x1740c
 // 组件：libservice_framework_2_0.so.1.0.4

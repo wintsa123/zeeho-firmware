@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNSPlatformMemSame 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_0016747c、mDNSPlatformMemSame，操作全局量 LAB_00167ad6，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00167a98
 // 地址：0x167a98
 // 组件：libECSDK.so

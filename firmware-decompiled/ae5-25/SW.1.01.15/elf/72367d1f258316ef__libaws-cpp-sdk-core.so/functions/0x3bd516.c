@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr、get_deleter 的调用。
+// 功能：让 unique_ptr<string,Aws::ArrayDeleter<string>> 接管新的字符串数组指针：保存旧指针、交换所有权，并由 ArrayDeleter 释放旧数组。
 // 名称：reset
 // 地址：0x3bd516
 // 组件：libaws-cpp-sdk-core.so

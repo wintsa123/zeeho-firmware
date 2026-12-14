@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：ICustomDataReceiverImpl::initialize，保存自定义数据接收器实例。
 // 名称：initialize
 // 地址：0x6ac84
 // 组件：libECSDKFramework.so

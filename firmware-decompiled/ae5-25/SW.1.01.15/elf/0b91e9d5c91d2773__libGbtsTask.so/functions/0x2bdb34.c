@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_3 偏移 0x20 处的操作。
+// 功能：实现 cJSON_AddItemToObjectCS：设置、写入或发送数据；调用 __stack_chk_fail，操作全局量 DAT_004784f0，根据条件分支处理，包含循环遍历。
 // 名称：cJSON_AddItemToObjectCS
 // 地址：0x2bdb34
 // 组件：libGbtsTask.so

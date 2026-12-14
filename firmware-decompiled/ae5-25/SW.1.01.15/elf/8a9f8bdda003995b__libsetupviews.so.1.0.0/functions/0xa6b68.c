@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetupNcmTest::reutrnBtnClicked、SetupNcmTest::clickedSpeedOff 的调用。
+// 功能：SetupNcmTest 信号分发器：case0 returnBtnClicked、case1 clickedSpeedOff、case2 clickedNcmOn、case3 clickedClient(QString)、case4 clickedServer(QString)。
 // 名称：FUN_000a6b68
 // 地址：0xa6b68
 // 组件：libsetupviews.so.1.0.0

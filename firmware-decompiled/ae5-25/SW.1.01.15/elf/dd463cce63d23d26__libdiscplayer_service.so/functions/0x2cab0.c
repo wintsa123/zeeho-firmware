@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 VCD_DiscEject：处理相关业务逻辑；调用 BpDiscPlayer::VCD_DiscEject、android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，使用字符串 "DiscPlayerServer"，根据条件分支处理，返回处理结果。
 // 名称：VCD_DiscEject
 // 地址：0x2cab0
 // 组件：libdiscplayer_service.so

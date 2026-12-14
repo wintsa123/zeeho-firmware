@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、pthread_mutex_init 的调用。
+// 功能：实现 hashmapCreate：初始化、分配或创建对象并建立所需关联；调用 malloc、calloc、free、pthread_mutex_init，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：hashmapCreate
 // 地址：0x42183ad8
 // 组件：libcutils.so

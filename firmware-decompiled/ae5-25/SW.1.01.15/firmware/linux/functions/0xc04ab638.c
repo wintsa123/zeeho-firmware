@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_expired_inodes、wb_io_lists_populated_part_0 的调用。
+// 功能：整理 wb 的写回队列：先把 wb->b_more_io(+0x1c) 链表拼接到 wb->b_io(+0x14) 尾部；再以 param_3=0 从 b_dirty(+0xc) 调用 move_expired_inodes 摘出到期 inode，以 param_3=1 从 b_more_io? (+0x24) 再摘取同步 inode；若共移动了 inode 且 WB_has_dirty_io 位未置位则调用 wb_io_lists_populated_part_0 标记。
 // 名称：queue_io
 // 地址：0xc04ab638
 // 组件：Linux

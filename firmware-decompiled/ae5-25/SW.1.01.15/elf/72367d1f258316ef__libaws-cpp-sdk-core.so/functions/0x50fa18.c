@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：哈希抽象层：完成底层 MD5/SHA 摘要并输出结果；主要调用 MD5_Final、SHA1_Final、SHA224_Final、SHA256_Final；失败返回 -1。
 // 名称：FUN_0050fa18
 // 地址：0x50fa18
 // 组件：libaws-cpp-sdk-core.so

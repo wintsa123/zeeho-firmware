@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vmalloc_node_range 的调用。
+// 功能：分配可执行 vmalloc 内存：调用 __vmalloc_node_range 并以 PAGE_KERNEL_EXEC 作为保护并带 EXEC 标志，返回地址或 NULL，供内核代码/模块使用。
 // 名称：vmalloc_exec
 // 地址：0xc04840f4
 // 组件：Linux

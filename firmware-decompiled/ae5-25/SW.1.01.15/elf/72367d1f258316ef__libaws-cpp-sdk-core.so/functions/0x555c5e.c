@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回分区配置支持的标准版本号；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_partitions_get_supported_version
 // 地址：0x555c5e
 // 组件：libaws-cpp-sdk-core.so

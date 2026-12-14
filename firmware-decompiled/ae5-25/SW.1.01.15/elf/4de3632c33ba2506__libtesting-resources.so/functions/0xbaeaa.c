@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、std::__cxx11::string::c_str 的调用。
+// 功能：返回 TestInfo 的值参数 C 字符串（未设置为空）。
 // 名称：value_param
 // 地址：0xbaeaa
 // 组件：libtesting-resources.so

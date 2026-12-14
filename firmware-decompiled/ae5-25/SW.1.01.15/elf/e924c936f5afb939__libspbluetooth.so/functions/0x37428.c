@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTPhoneMgr_pbap_test_disconnect：清理、释放相关资源或注销对象；调用 spbt::SPBlueToothImpl::BTPhoneMgr_pbap_test_disconnect、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTPhoneMgr_pbap_test_disconnect"，根据条件分支处理，读写参数对象字段。
 // 名称：BTPhoneMgr_pbap_test_disconnect
 // 地址：0x37428
 // 组件：libspbluetooth.so

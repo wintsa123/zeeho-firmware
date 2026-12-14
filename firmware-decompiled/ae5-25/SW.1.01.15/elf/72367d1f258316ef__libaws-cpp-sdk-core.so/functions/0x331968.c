@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：在初始化条件成立时构造全局 ios_base::Init 对象 DAT_00688298，并注册全局 shared_ptr<EC2MetadataClient> DAT_0068829c 的退出析构
 // 名称：FUN_00331968
 // 地址：0x331968
 // 组件：libaws-cpp-sdk-core.so

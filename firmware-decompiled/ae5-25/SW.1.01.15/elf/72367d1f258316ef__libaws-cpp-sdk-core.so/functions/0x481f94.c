@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：校验参数后按指定容量分配 stuffer 缓冲，初始化 blob 并在成功后标记为可增长
 // 名称：FUN_00481f94
 // 地址：0x481f94
 // 组件：libaws-cpp-sdk-core.so

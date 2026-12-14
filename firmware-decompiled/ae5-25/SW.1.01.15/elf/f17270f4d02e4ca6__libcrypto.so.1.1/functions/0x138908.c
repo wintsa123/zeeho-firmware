@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 RSA_generate_multi_prime_key：处理相关业务逻辑；调用 ERR_put_error、FUN_00139918、BN_CTX_new、BN_CTX_start、BN_CTX_get，使用字符串 "crypto/rsa/rsa_gen.c"，并访问全局量 LAB_00138ac6，根据条件分支处理。
 // 名称：RSA_generate_multi_prime_key
 // 地址：0x138908
 // 组件：libcrypto.so.1.1

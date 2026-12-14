@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __monstartup 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 block、__monstartup、__cxa_atexit，操作全局量 DAT_0002208c、DAT_000110c0，根据条件分支处理。
 // 名称：FUN_00010b70
 // 地址：0x10b70
 // 组件：dfbinspector

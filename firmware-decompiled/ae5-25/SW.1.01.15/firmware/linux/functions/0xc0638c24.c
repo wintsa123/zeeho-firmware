@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、__memzero 的调用。
+// 功能：从 skb 关联的隧道 metadata 读取隧道键：校验 dst 与 metadata 存在及标志，按请求长度 8/22/28 字节拷贝或拆分外层 IP、端口、VNI 等字段，失败时清零输出缓冲。
 // 名称：bpf_skb_get_tunnel_key
 // 地址：0xc0638c24
 // 组件：Linux

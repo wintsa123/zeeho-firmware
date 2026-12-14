@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_inner_extract_output 的调用。
+// 功能：为IPv6输出准备xfrm模板：调用xfrm_inner_extract_output提取内层头并计算封装参数。
 // 名称：xfrm6_prepare_output
 // 地址：0xc06bbaa4
 // 组件：Linux

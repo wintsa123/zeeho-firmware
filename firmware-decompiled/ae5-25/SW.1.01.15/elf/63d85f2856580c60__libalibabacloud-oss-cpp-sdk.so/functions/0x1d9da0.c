@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Url::Url 的调用。
+// 功能：实现 url：处理相关业务逻辑；调用 AlibabaCloud::OSS::HttpRequest::url、Url::Url，返回处理结果。
 // 名称：url
 // 地址：0x1d9da0
 // 组件：libalibabacloud-oss-cpp-sdk.so

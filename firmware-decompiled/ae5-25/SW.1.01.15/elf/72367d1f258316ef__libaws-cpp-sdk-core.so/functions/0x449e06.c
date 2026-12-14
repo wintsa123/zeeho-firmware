@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_tls_ctx_options_init_default_client、aws_get_environment_value 的调用。
+// 功能：为 HTTPS 代理准备 TLS 连接选项：若代理配置无 TLS 选项则创建默认客户端上下文，按环境变量可能关闭对等验证，初始化连接选项并设置目标服务器名；已有 TLS 选项时直接复用
 // 名称：FUN_00449e06
 // 地址：0x449e06
 // 组件：libaws-cpp-sdk-core.so

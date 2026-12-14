@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理手机控制后视镜信号槽：打印调试日志并把布尔参数写入 OTAModule 偏移 0x3c 的状态字节。
 // 名称：slot_ecPhoneControlMirrorSigal
 // 地址：0x17a80
 // 组件：libotamodule.so

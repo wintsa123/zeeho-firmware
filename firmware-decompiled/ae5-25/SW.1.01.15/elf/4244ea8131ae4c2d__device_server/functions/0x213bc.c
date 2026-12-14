@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、__android_log_print 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、usb::UsbDetector::getUsbSerialNumber、memset、FUN_00020d34、__android_log_print，使用字符串 "detector"，并访问全局量 LAB_00021408，根据条件分支处理。
 // 名称：FUN_000213bc
 // 地址：0x213bc
 // 组件：device_server

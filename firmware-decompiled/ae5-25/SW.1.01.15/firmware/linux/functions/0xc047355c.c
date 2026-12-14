@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：shmem 写开始：校验 seals 与文件大小，调用 shmem_getpage_gfp 锁定并返回页。
 // 名称：shmem_write_begin
 // 地址：0xc047355c
 // 组件：Linux

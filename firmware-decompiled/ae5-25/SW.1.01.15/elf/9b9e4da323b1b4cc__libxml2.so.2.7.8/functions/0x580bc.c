@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSaveFile、__xmlGenericError 的调用。
+// 功能：实现 xmlShellWrite：设置、写入或发送数据；调用 xmlSaveFile、__xmlGenericError、__xmlGenericErrorContext、htmlSaveFile、fopen64，使用字符串 "Failed to write to %s "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlShellWrite
 // 地址：0x580bc
 // 组件：libxml2.so.2.7.8

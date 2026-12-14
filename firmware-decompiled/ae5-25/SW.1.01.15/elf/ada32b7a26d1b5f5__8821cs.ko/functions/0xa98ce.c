@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memmove、RTW_BUF_DUMP_SEL 的调用。
+// 功能：实现 halbtcoutsrc_CoexH2cProcess：解析输入并执行相应处理流程；调用 _rtw_memmove、RTW_BUF_DUMP_SEL，使用字符串 "[COL], H2C cmd:"，根据条件分支处理，读写参数对象字段。
 // 名称：halbtcoutsrc_CoexH2cProcess
 // 地址：0xa98ce
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libMessageCancel、hci_extended_sco_link_supported 的调用。
+// 功能：设置 HFP 链路音频参数状态：取消链路定时器，按 eSCO 支持情况与连接标志选择序号 1/4/5/7 的链路配置。
 // 名称：hfp_init_link_settings
 // 地址：0x68800
 // 组件：libbt-ipc.so

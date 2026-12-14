@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __next_zones_zonelist、zone_reclaimable_pages 的调用。
+// 功能：判断分配 zonelist 中是否有 zone 值得做内存压缩：把空闲页与可回收页相加，逐 zone 调用 compaction_suitable 按 order/alloc_flags 评估，任一 zone 成功即返回 true。
 // 名称：compaction_zonelist_suitable
 // 地址：0xc0478170
 // 组件：Linux

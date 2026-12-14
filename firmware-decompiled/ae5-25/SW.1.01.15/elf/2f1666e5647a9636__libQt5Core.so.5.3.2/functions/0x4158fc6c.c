@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QJsonArray::QJsonArray、QJsonArray::toVariantList 的调用。
+// 功能：实现 toVariant：处理相关业务逻辑；调用 QJsonDocument::toVariant、QJsonArray::QJsonArray、QJsonArray::toVariantList、QVariant::QVariant、FUN_4156f1da，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：toVariant
 // 地址：0x4158fc6c
 // 组件：libQt5Core.so.5.3.2

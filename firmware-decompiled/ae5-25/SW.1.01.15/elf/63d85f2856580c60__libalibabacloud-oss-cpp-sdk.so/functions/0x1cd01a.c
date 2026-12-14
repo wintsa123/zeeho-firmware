@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::__uninitialized_default_1::__uninit_default。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、FUN_001c3fd8。
 // 名称：FUN_001cd01a
 // 地址：0x1cd01a
 // 组件：libalibabacloud-oss-cpp-sdk.so

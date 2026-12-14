@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 focusItem、QGraphicsItem::isWidget 的调用。
+// 功能：实现 focusNextPrevChild：处理相关业务逻辑；调用 QGraphicsScene::focusNextPrevChild、focusItem、QGraphicsItem::isWidget、setFocusItem、QGraphicsItem::flags，操作全局量 LAB_4196b072、LAB_4196b0d0，根据条件分支处理，包含循环遍历。
 // 名称：focusNextPrevChild
 // 地址：0x4196b03e
 // 组件：libQt5Widgets.so.5.3.2

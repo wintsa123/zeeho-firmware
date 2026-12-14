@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：发送客户端 key_share 扩展：HRR 时校验曲线/组已变化，预留长度后依次写出 PQ 与默认 ECC 共享，并回填向量长度；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0051b58c
 // 地址：0x51b58c
 // 组件：libaws-cpp-sdk-core.so

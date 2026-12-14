@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_ep_free_request、usb_ep_alloc_request 的调用。
+// 功能：预分配端点 usb_request：检查端点空闲请求链表并按所需数量分配/摘取请求，数量不足或分配失败时回收已分配项并返回 -ENOMEM，成功返回 0。
 // 名称：prealloc
 // 地址：0xc05da5cc
 // 组件：Linux

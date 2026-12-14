@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：处理前轮胎压信息：缓存三项参数并把状态字置 2，然后分别发 MCU 侧与对外的胎压信号。
 // 名称：dashclutorModule_getBleTireFront
 // 地址：0x2dacc
 // 组件：libdashclustormodule.so

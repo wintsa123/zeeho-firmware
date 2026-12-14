@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 displayedSections、QDateTimeParser::sectionType 的调用。
+// 功能：实现 stepBy：处理相关业务逻辑；调用 QDateTimeEdit::stepBy、FUN_418c1466、displayedSections、QDateTimeParser::sectionType、FUN_418cfbac，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：stepBy
 // 地址：0x418d0f74
 // 组件：libQt5Widgets.so.5.3.2

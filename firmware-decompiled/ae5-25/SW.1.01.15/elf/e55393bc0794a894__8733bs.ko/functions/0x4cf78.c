@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 recv_frame_monitor、rtw_alloc_recvframe 的调用。
+// 功能：实现 recv_func：查询、读取或获取所需数据；调用 recv_frame_monitor、rtw_alloc_recvframe、recv_func_posthandle、printk、s，使用字符串 "%s%sRTW: %s(%s) dequeue %d from uc_swdec_pend…"，根据条件分支处理，包含循环遍历。
 // 名称：recv_func
 // 地址：0x4cf78
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ATTRIBUTE_new、OBJ_nid2obj 的调用。
+// 功能：实现 X509_ATTRIBUTE_create：初始化、分配或创建对象并建立所需关联；调用 X509_ATTRIBUTE_new、OBJ_nid2obj、ASN1_TYPE_new、OPENSSL_sk_push、X509_ATTRIBUTE_free，根据条件分支处理，返回处理结果。
 // 名称：X509_ATTRIBUTE_create
 // 地址：0x161ff8
 // 组件：libcrypto.so.1.1

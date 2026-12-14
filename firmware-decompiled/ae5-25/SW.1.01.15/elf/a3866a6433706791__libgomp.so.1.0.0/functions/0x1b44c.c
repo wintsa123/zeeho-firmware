@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 GOMP_loop_ordered_start：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、FUN_0002407c、FUN_000253f4、FUN_00023f58、ExclusiveAccess，操作全局量 LAB_0001b4c8、LAB_0001b4cc，按多分支选择处理路径，包含循环遍历。
 // 名称：GOMP_loop_ordered_start
 // 地址：0x1b44c
 // 组件：libgomp.so.1.0.0

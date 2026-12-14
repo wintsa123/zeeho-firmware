@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的创建路径（irq_create_of_mapping），调用 irq_create_fwspec_mapping。
+// 功能：解析设备树 of_phandle_args 后调用 fwspec 映射接口创建 Linux IRQ 号
 // 名称：irq_create_of_mapping
 // 地址：0xc04424d4
 // 组件：Linux

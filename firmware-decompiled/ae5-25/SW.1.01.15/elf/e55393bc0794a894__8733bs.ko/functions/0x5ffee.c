@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_read32、printk 的调用。
+// 功能：实现 sreset_get_wifi_status：查询、读取或获取所需数据；调用 _rtw_read32、printk、txdmastatu、error_status、wifi_status，使用字符串 "%s%sRTW: txdmastatu(%x) "，并访问全局量 LAB_0006003c，根据条件分支处理。
 // 名称：sreset_get_wifi_status
 // 地址：0x5ffee
 // 组件：8733bs.ko

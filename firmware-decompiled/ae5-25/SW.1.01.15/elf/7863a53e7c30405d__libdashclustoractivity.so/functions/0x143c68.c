@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UpdataTimeStr 的调用。
+// 功能：时间编辑上操作：按当前选中字段（时/分/上下午）减量并更新显示字符串，24 小时制下处理跨 12 小时。
 // 名称：UpOperator
 // 地址：0x143c68
 // 组件：libdashclustoractivity.so

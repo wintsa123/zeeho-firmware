@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance 的调用。
+// 功能：DialogConnect::UpLongOperator：长按上键时取 Menu 单例并调用 FUN_00135a68(menu+0x88) 停止菜单定时器。
 // 名称：UpLongOperator
 // 地址：0x136076
 // 组件：libdashclustoractivity.so

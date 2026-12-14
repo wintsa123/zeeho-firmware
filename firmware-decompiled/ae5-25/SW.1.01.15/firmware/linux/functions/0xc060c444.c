@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_create_dir、debugfs_create_file 的调用。
+// 功能：为 HID 设备创建 debugfs 目录，并生成 rdesc 与 events 两个调试文件。
 // 名称：hid_debug_register
 // 地址：0xc060c444
 // 组件：Linux

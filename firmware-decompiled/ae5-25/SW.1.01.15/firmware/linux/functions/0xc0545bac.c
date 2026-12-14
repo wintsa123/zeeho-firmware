@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：查找 gpio_chip：关闭本地中断后遍历全局链表 DAT_c081d250，对每个 chip 调用 match 回调(chip, data)，非 0 时返回该 chip，遍历结束返回 NULL。
 // 名称：gpiochip_find
 // 地址：0xc0545bac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTableView::selectRow、QAbstractItemView::clearSelection 的调用。
+// 功能：FirstBaseWidget::SetDisableState：禁用态处理，重新选中当前行后清除 QTableView 选中状态。
 // 名称：SetDisableState
 // 地址：0x119b84
 // 组件：libdashclustoractivity.so

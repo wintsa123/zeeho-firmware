@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d7e35e、FUN_ram_02e484da。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d7e35e、FUN_ram_02e484da、FUN_ram_02e6869e、FUN_ram_02e48576、FUN_ram_02da3130，使用字符串 "ALERT!! BS start address error !!! line:%d "，并访问全局量 DAT_ram_02e9bf14，根据条件分支处理。
 // 名称：FUN_ram_02d8431c
 // 地址：0x2d8431c
 // 组件：eCos

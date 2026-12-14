@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 325 · 未确认 181 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 11 · 已解释 0 · 剩余疑点 11
+正文 325 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 11 · 已解释 0 · 剩余疑点 11
 
 原件路径 `filesystems/spsdk/lib/libservice_framework_2_0.so.1.0.4`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · Discoverer、serialization。以下功能依据静态注释推断。
+共享库 · self、bindTo。以下功能依据静态注释推断。
 
-- [0x16468](functions/0x16468.c) 构造 Discoverer 对象。
-- [0x16690](functions/0x16690.c) 通过表中偏移 0xc 处的函数指针转发调用。
-- [0x166d2](functions/0x166d2.c) 通过表中偏移 0xc 处的函数指针转发调用。
+- [0x164ac](functions/0x164ac.c) 实现 self：处理相关业务逻辑；调用 service\_framework::Discoverer::self、DataMemoryBarrier、\_\_cxa\_guard\_acquire、Discoverer、\_\_cxa\_guard\_release，操作全局量 DAT\_0002f220、DAT\_0002f224，根据条件分支处理，返回处理结果。
+- [0x16520](functions/0x16520.c) 实现 bindTo：初始化、分配或创建对象并建立所需关联；调用 service\_framework::Discoverer::bindTo、FUN\_0001631c、FUN\_000170f4、std::\_\_cxx11::string::string、FUN\_000172e0，使用字符串 "\[ServiceFramework\]"，根据条件分支处理，读写参数对象字段。
+- [0x165dc](functions/0x165dc.c) 实现 bindTo：初始化、分配或创建对象并建立所需关联；调用 service\_framework::Discoverer::bindTo、FUN\_0001631c、FUN\_000170f4、std::\_\_cxx11::string::string、FUN\_000172e0，使用字符串 "\[ServiceFramework\]"，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 
-[0x16468](functions/0x16468.c) → [0x1631c](functions/0x1631c.c) · [0x16468](functions/0x16468.c) → [0x163f4](functions/0x163f4.c) · [0x15d50](functions/0x15d50.c) → [0x16254](functions/0x16254.c) · [0x15d70](functions/0x15d70.c) → [0x16b4c](functions/0x16b4c.c) · [0x15e90](functions/0x15e90.c) → [0x16c24](functions/0x16c24.c)
+[0x16520](functions/0x16520.c) → [0x1631c](functions/0x1631c.c) · [0x16520](functions/0x16520.c) → [0x170f4](functions/0x170f4.c) · [0x16520](functions/0x16520.c) → [0x172e0](functions/0x172e0.c) · [0x16520](functions/0x16520.c) → [0x164e4](functions/0x164e4.c) · [0x16520](functions/0x16520.c) → [0x163f4](functions/0x163f4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __blkdev_reread_part、blkdev_reread_part 的调用。
+// 功能：请求重读 loop 磁盘分区表，并根据 lo_flags 选择带锁/不带锁接口，失败打印设备信息。
 // 名称：loop_reread_partitions
 // 地址：0xc0590fc0
 // 组件：Linux

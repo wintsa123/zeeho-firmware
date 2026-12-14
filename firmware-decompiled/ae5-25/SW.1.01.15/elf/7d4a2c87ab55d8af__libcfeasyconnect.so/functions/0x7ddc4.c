@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString 的调用。
+// 功能：初始化 QVector<TextElement> 数组元素：清零索引字段并设置默认文本、宽度/高度和颜色。
 // 名称：FUN_0007ddc4
 // 地址：0x7ddc4
 // 组件：libcfeasyconnect.so

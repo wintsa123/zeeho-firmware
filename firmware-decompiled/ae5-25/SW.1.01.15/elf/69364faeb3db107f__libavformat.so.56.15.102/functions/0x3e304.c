@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 av_register_input_format：初始化、分配或创建对象并建立所需关联；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 DAT_000e71f8、LAB_0003e32e，根据条件分支处理，包含循环遍历。
 // 名称：av_register_input_format
 // 地址：0x3e304
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_md5_init、av_murmur3_init 的调用。
+// 功能：实现 av_hash_init：初始化、分配或创建对象并建立所需关联；调用 av_md5_init、av_murmur3_init、av_ripemd_init、av_sha_init、av_sha512_init，按多分支选择处理路径。
 // 名称：av_hash_init
 // 地址：0x21584
 // 组件：libavutil.so.54.15.100

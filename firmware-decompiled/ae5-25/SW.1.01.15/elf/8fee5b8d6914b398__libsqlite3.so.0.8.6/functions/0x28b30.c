@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_vfs_register 的调用。
+// 功能：实现 sqlite3_os_init：初始化、分配或创建对象并建立所需关联；调用 sqlite3_vfs_register，操作全局量 DAT_00099e38、DAT_00099e90，返回处理结果。
 // 名称：sqlite3_os_init
 // 地址：0x28b30
 // 组件：libsqlite3.so.0.8.6

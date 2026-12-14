@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ecc_key_pair_new_ecdsa_p256_key_from_aws_credentials、aws_credentials_get_access_key_id 的调用。
+// 功能：从普通 AWS 凭证派生 ECC 凭证：用 aws_ecc_key_pair_new_ecdsa_p256_key_from_aws_credentials 建 P256 密钥对，取 access key/token/过期时间后调用 aws_credentials_new_ecc 并释放临时密钥。
 // 名称：aws_credentials_new_ecc_from_aws_credentials
 // 地址：0x410ed4
 // 组件：libaws-cpp-sdk-core.so

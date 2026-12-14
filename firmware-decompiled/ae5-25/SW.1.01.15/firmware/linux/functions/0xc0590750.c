@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_smbus_read_word_data 的调用。
+// 功能：读取 16 位寄存器后交换高低字节再返回，处理设备端字节序。
 // 名称：regmap_smbus_word_read_swapped
 // 地址：0xc0590750
 // 组件：Linux

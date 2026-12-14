@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、std::__cxx11::string::string 的调用。
+// 功能：线程安全地返回 TransferHandle 的 ContentType（拷贝构造 +0xf8 处的 std::string）。
 // 名称：GetContentType[abi:cxx11]
 // 地址：0x346ea
 // 组件：libvehiclesignalmodule.so

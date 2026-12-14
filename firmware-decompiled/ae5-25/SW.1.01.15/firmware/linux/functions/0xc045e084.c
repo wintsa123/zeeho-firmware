@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：任务退出时推送 taskstats：获取退出任务统计并构造 reply/mk_reply，遍历 taskstats 监听器列表用 netlink_unicast 发送，最后释放 skb 与缓存对象。
 // 名称：taskstats_exit
 // 地址：0xc045e084
 // 组件：Linux

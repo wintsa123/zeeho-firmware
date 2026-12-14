@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_global_config、access 的调用。
+// 功能：初始化电话本数据库目录：扫描/创建 PB- 前缀目录，清理无效旧文件并恢复有效路径。
 // 名称：phonebook_db_init
 // 地址：0x53004
 // 组件：libbt-ipc.so

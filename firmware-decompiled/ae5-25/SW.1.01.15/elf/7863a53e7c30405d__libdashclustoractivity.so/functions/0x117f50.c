@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetInstance、QString::QString 的调用。
+// 功能：Menu::JumpConnect：参数为 0 时切换到 ProblemFeedback 页；否则切换到 Connection 页并调用 NewSkipConnectionView(2)，同时把 0x8c 起的 2 字节状态置为 0 或 0x101。
 // 名称：JumpConnect
 // 地址：0x117f50
 // 组件：libdashclustoractivity.so

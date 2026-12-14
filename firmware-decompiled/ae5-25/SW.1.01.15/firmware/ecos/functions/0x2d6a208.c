@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 local_54 分派处理分支。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 FUN_ram_02e6869e、FUN_ram_02d10b6c、FUN_ram_02d1ab72、FUN_ram_02d69e64、FUN_ram_02db3ac6，使用字符串 "Enter VCD MainRoutine "，并访问全局量 LAB_ram_02d6a336，按多分支选择处理路径。
 // 名称：FUN_ram_02d6a208
 // 地址：0x2d6a208
 // 组件：eCos

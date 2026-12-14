@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserInputShrink、xmlNextChar 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlParserInputShrink、FUN_0005b4b8、FUN_0005c250、xmlNextChar、xmlCopyChar，使用字符串 "buffer allocation failed "，并访问全局量 LAB_0005cea4，根据条件分支处理。
 // 名称：FUN_0005cbcc
 // 地址：0x5cbcc
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_atexit 的调用。
+// 功能：静态初始化：将全局单例 ImplicitRuleManagerImpl::gImplicitRuleManagerImpl 置空并注册 QSharedPointer 退出析构。
 // 名称：_INIT_5
 // 地址：0x41f97a14
 // 组件：libappframework.so.1.0.0

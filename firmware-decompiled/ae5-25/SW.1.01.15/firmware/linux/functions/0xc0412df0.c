@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、DataSynchronizationBarrier 的调用。
+// 功能：范围缓存维护：VMA 带 VM_EXEC 标志时写 CP15 维护寄存器并执行 DSB
 // 名称：flush_cache_range
 // 地址：0xc0412df0
 // 组件：Linux

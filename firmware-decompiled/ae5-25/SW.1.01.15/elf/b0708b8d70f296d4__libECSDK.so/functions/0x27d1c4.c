@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_sync 的调用。
+// 功能：实现 setbuf：处理相关业务逻辑；调用 std::__cxx11::stringbuf::setbuf、_M_sync，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：setbuf
 // 地址：0x27d1c4
 // 组件：libECSDK.so

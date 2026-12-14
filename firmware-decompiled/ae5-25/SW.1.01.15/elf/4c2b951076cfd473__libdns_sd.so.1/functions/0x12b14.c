@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syslog、strlen 的调用。
+// 功能：实现 DNSServiceRegisterRecord：初始化、分配或创建对象并建立所需关联；调用 syslog、strlen、FUN_00011568、put_uint32、put_string，使用字符串 "dnssd_clientstub DNSServiceRegisterRecord cal…"，根据条件分支处理，包含循环遍历。
 // 名称：DNSServiceRegisterRecord
 // 地址：0x12b14
 // 组件：libdns_sd.so.1

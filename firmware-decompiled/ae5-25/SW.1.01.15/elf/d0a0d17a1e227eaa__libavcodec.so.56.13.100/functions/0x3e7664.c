@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、avpriv_request_sample 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、avpriv_request_sample、inflateReset、av_realloc_f、FUN_003e7d00，使用字符串 "Flags=%X ver=%i.%i comp=%i fmt=%i blk=%ix%i "，并访问全局量 LAB_003e798a，根据条件分支处理。
 // 名称：FUN_003e7664
 // 地址：0x3e7664
 // 组件：libavcodec.so.56.13.100

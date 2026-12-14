@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、lzo1x_decompress_safe 的调用。
+// 功能：解压 LZO 缓存块：分配临时缓冲并用 lzo1x_decompress_safe 解压数据。
 // 名称：regcache_lzo_decompress_cache_block.constprop.0
 // 地址：0xc058f7ec
 // 组件：Linux

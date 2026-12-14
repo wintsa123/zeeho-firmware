@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 MaybeNewExtension：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::internal::ExtensionSet::MaybeNewExtension、std::pair<int,google::protobuf::internal::ExtensionSet::Extension>>，读写参数对象字段，返回处理结果。
 // 名称：MaybeNewExtension
 // 地址：0x1ec04
 // 组件：libprotobuf-lite.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock 的调用。
+// 功能：关闭组件注册表：加锁、停止新增注册并清空/释放已登记组件容器。
 // 名称：ShutdownComponentRegistry
 // 地址：0x38c2e0
 // 组件：libaws-cpp-sdk-core.so

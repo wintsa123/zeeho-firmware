@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41561984、FUN_414d5462。
+// 功能：实现 absoluteFilePath：处理相关业务逻辑；调用 QResource::absoluteFilePath、FUN_41561984、FUN_414d5462，返回处理结果。
 // 名称：absoluteFilePath
 // 地址：0x41561b70
 // 组件：libQt5Core.so.5.3.2

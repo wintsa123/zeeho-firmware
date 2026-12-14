@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_power_off 的调用。
+// 功能：实现 rtw_halmac_deinit_hal：清理、释放相关资源或注销对象；调用 rtw_hal_power_off，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_halmac_deinit_hal
 // 地址：0xb8584
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kern_mount_data、alloc_vm_area 的调用。
+// 功能：初始化 zs 子系统：通过 kern_mount_data 挂载内置文件系统，并用 alloc_vm_area 申请 8KB 虚拟映射区；失败时释放虚拟区并卸载文件系统，成功设置就绪标记并返回 0。
 // 名称：zs_init
 // 地址：0xc07e6f4c
 // 组件：Linux

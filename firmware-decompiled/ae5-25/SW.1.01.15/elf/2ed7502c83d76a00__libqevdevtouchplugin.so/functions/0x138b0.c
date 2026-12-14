@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::freeNode、QHashData::rehash 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001448c、FUN_000143dc、FUN_000143ce、FUN_00012c28、FUN_000141be，操作全局量 LAB_0001394c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000138b0
 // 地址：0x138b0
 // 组件：libqevdevtouchplugin.so

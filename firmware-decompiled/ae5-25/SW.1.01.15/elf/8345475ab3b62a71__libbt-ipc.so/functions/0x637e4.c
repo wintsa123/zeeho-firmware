@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_addr_to_str、bw_debug 的调用。
+// 功能：清理指定对端地址的 SDP 客户端查询队列：取消并释放该地址所有排队查询，输出队列/会话状态。
 // 名称：lib_sdp_client_clean_queue
 // 地址：0x637e4
 // 组件：libbt-ipc.so

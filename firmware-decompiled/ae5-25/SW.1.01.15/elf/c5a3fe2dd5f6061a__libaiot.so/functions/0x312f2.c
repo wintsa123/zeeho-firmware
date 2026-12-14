@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_cmp_int 的调用。
+// 功能：实现 mbedtls_mpi_is_prime：检查条件或比较数据并返回判断结果；调用 mbedtls_mpi_cmp_int、FUN_000307c4、FUN_00030dda，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mbedtls_mpi_is_prime
 // 地址：0x312f2
 // 组件：libaiot.so

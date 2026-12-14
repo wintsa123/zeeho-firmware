@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、hrtimer_init 的调用。
+// 功能：执行 futex 等待：初始化可选高精度超时 sleeper，循环获取 key、校验 futex 值并加入等待队列睡眠，处理信号、超时、重试和终止状态。
 // 名称：futex_wait
 // 地址：0xc045083c
 // 组件：Linux

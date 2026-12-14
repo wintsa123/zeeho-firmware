@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up_sync_key、sock_wake_async 的调用。
+// 功能：unix 套接字可写通知：唤醒写等待队列并发送 SIGIO 异步通知。
 // 名称：unix_write_space
 // 地址：0xc0697450
 // 组件：Linux

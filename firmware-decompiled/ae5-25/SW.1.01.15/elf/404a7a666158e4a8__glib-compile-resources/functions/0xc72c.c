@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_file_get_contents、g_printerr 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_file_get_contents、g_printerr、g_clear_error、g_hash_table_new_full、g_markup_parse_context_new，使用字符串 "%s: %s. "，并访问全局量 DAT_0000e9a0，根据条件分支处理。
 // 名称：FUN_0000c72c
 // 地址：0xc72c
 // 组件：glib-compile-resources

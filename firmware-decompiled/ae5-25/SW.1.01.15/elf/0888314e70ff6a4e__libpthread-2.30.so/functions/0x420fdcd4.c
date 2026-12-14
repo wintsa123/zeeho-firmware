@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 close：清理、释放相关资源或注销对象；调用 coprocessor_movefromRt、FUN_420ffc30、FUN_420fd9d0、FUN_420fda40，根据条件分支处理，返回处理结果。
 // 名称：close
 // 地址：0x420fdcd4
 // 组件：libpthread-2.30.so

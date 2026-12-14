@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_5 == 0。
+// 功能：实现 _gfortran_string_scan：解析输入并执行相应处理流程；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：_gfortran_string_scan
 // 地址：0xa0618
 // 组件：libgfortran.so.5.0.0

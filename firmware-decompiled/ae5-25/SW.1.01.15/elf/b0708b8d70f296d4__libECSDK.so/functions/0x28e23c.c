@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_out_of_range_fmt 的调用。
+// 功能：实现 substr：处理相关业务逻辑；调用 std::__cxx11::wstring::substr、__throw_out_of_range_fmt、__pos、size、_M_construct<wchar_t_const*>，使用字符串 "%s: __pos (which is %zu) > this->size() (whic…"，根据条件分支处理，读写参数对象字段。
 // 名称：substr
 // 地址：0x28e23c
 // 组件：libECSDK.so

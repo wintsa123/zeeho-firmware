@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_network_protocol、software_udf 的调用。
+// 功能：按 MAC 层协议执行 GSO 分段：检查 skb 长度/头空间，解析网络层协议并查找对应 offload 分段回调，调用分段函数链将 skb 拆分为分片链表，参数不合法返回 -EINVAL 或 -EFAULT。
 // 名称：skb_mac_gso_segment
 // 地址：0xc0628490
 // 组件：Linux

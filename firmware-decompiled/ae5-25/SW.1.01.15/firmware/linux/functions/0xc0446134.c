@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pid_task、send_sigqueue 的调用。
+// 功能：向 POSIX timer 所属进程投递到期信号：按 pid 查找 task 并发送 sigqueue
 // 名称：posix_timer_event
 // 地址：0xc0446134
 // 组件：Linux

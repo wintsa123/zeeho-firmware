@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_context_lock、dfb_layer_region_deactivate 的调用。
+// 功能：实现 dfb_layer_context_deactivate：处理相关业务逻辑；调用 dfb_layer_context_lock、dfb_layer_region_deactivate、dfb_wm_set_active、dfb_layer_context_unlock，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dfb_layer_context_deactivate
 // 地址：0x515e4
 // 组件：libdirectfb-1.6.so.0.3.0

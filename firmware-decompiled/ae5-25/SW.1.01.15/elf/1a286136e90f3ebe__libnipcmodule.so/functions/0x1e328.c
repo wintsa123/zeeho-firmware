@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：get_ipc_cfgwordfun：把 Api_VeData 中配置字字段与固定头打包成 _sTypeInfo_CfgWord 返回，并打印配置字各字段。
 // 名称：get_ipc_cfgwordfun
 // 地址：0x1e328
 // 组件：libnipcmodule.so

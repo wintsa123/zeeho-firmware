@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_format_standard_log_line。
+// 功能：安全累加并截断长度：计算 param_1+param_2，若超过 param_3 则返回 param_3
 // 名称：FUN_005781de
 // 地址：0x5781de
 // 组件：libaws-cpp-sdk-core.so

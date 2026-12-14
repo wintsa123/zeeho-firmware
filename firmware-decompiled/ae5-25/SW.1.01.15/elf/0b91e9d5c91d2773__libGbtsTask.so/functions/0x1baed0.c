@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBslSendSdsRegisterReq 的调用。
+// 功能：实现 SdsRoleRegister：初始化、分配或创建对象并建立所需关联；调用 CsrBtBslSendSdsRegisterReq、__stack_chk_fail，操作全局量 LAB_001baf44、LAB_001baf18，根据条件分支处理，读写参数对象字段。
 // 名称：SdsRoleRegister
 // 地址：0x1baed0
 // 组件：libGbtsTask.so

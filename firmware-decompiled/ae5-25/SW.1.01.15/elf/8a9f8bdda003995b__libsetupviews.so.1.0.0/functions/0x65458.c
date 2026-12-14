@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QList<QString>::value：按下标返回 QString 并增引用，越界返回空 QString。
 // 名称：value
 // 地址：0x65458
 // 组件：libsetupviews.so.1.0.0

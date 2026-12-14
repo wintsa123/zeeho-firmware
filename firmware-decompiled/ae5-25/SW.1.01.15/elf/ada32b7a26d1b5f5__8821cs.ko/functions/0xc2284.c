@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 switch_efuse_bank_88xx、cnv_efuse_state_88xx 的调用。
+// 功能：实现 pg_efuse_by_map_88xx：处理相关业务逻辑；调用 event、idle、FUN_000c1a3a、FUN_000c1104、FUN_000c1e18，使用字符串 "[TRACE]%s ===> "，并访问全局量 LAB_000c2640，按多分支选择处理路径。
 // 名称：pg_efuse_by_map_88xx
 // 地址：0xc2284
 // 组件：8821cs.ko

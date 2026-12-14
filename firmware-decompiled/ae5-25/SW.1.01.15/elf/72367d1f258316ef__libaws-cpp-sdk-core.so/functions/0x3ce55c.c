@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：确保 DynArray<Aws::External::tinyxml2::MemPoolT<60>::Block*,10> 至少能容纳请求数量的元素：容量不足时用 NewArray 分配两倍容量数组，把当前元素拷贝过去，并释放旧的堆指针（非内嵌缓冲时）。
 // 名称：EnsureCapacity
 // 地址：0x3ce55c
 // 组件：libaws-cpp-sdk-core.so

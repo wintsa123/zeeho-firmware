@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SetMessageBox LinkageSet 中可见取本地化文本，间接调用目标待核。
+// 功能：SetMessageBox::LinkageSet 联动入口：按车型配置字节 +0xb 区分版本，取 setItem4 状态后对座椅坐垫/边缘感应等键弹出对应关闭确认框，再根据 ConfigWord+0x12 与 setItem2/setItem3/TC/FCW 状态弹出 ACC 开启或关闭提示框。
 // 名称：LinkageSet
 // 地址：0x17464c
 // 组件：libdashclustoractivity.so

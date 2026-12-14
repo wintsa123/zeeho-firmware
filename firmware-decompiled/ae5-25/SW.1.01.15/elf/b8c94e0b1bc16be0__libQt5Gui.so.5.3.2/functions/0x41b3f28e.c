@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCursorPrivate::movePosition、QTextBlock::isVisible 的调用。
+// 功能：实现 movePosition：复制、移动或整理数据；调用 QTextCursor::movePosition、FUN_41b3fa9a、QTextCursorPrivate::movePosition、FUN_41b3f9e2、QTextBlock::isVisible，操作全局量 LAB_41b3f3fe，根据条件分支处理，包含循环遍历。
 // 名称：movePosition
 // 地址：0x41b3f28e
 // 组件：libQt5Gui.so.5.3.2

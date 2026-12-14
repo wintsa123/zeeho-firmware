@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1c 处的操作。
+// 功能：设置噪声抑制策略等级并写入对应平滑/增益常量。
 // 名称：WebRtcNs_set_policy_core
 // 地址：0x877f0
 // 组件：libbt-ipc.so

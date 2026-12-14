@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的添加路径（scsi_proc_host_add），调用 proc_create_data。
+// 功能：在驱动的 /proc/scsi 目录下创建以主机号命名的 proc 文件，注册主机 proc 操作，创建失败打印错误。
 // 名称：scsi_proc_host_add
 // 地址：0xc059ee78
 // 组件：Linux

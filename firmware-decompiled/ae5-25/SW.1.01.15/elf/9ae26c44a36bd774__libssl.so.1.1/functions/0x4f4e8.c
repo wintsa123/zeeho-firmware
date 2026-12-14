@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_cleanse 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_0004eca0、FUN_0002b418、FUN_000364f0、OPENSSL_cleanse，使用字符串 "master secret"，并访问全局量 LAB_0004f546，根据条件分支处理。
 // 名称：FUN_0004f4e8
 // 地址：0x4f4e8
 // 组件：libssl.so.1.1

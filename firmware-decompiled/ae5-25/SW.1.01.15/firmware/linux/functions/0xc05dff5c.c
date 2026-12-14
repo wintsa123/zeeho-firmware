@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up、printk 的调用。
+// 功能：EAN OUT 请求完成回调：-EINPROGRESS 直接返回；-ECONNRESET/-ESHUTDOWN 时清 _DAT_c084a80c 标志并唤醒设备等待队列表示连接断开；status 为 0 时把请求节点挂入完成链表 +0x138；其他错误打印错误码。
 // 名称：ean_rx_complete
 // 地址：0xc05dff5c
 // 组件：Linux

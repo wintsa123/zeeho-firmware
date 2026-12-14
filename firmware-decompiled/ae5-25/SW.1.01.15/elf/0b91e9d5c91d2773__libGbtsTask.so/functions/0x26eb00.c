@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FLOW_DataRead、L2CA_DataReadInd 的调用。
+// 功能：实现 CID_DataReadInd：查询、读取或获取所需数据；调用 FLOW_DataRead、L2CA_DataReadInd、__stack_chk_fail，操作全局量 LAB_0026eb42、LAB_0026eb54，根据条件分支处理，读写参数对象字段。
 // 名称：CID_DataReadInd
 // 地址：0x26eb00
 // 组件：libGbtsTask.so

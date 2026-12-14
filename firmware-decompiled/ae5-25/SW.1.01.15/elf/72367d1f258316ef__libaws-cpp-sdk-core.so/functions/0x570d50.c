@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_byte_buf_clean_up 的调用。
+// 功能：解析 URI 文本：把缓冲区游标交给四阶段解析函数表依次处理，任一阶段未完成则清理内部 byte_buf、清零 URI 并返回 -1
 // 名称：FUN_00570d50
 // 地址：0x570d50
 // 组件：libaws-cpp-sdk-core.so

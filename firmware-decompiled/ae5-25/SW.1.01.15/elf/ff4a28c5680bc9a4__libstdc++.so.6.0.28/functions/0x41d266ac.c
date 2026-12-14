@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_filename 的调用。
+// 功能：实现 replace_filename：处理相关业务逻辑；调用 std::filesystem::__cxx11::path::replace_filename、remove_filename，返回处理结果。
 // 名称：replace_filename
 // 地址：0x41d266ac
 // 组件：libstdc++.so.6.0.28

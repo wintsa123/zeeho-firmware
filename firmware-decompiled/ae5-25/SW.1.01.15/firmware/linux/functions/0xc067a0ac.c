@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_mc_drop_socket 的调用。
+// 功能：释放 inet 套接字：丢弃该套接字加入的组播成员关系，清空 socket->sk 指针，并按协议 close 回调关闭底层套接字。
 // 名称：inet_release
 // 地址：0xc067a0ac
 // 组件：Linux

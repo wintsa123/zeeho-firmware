@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv 的调用。
+// 功能：std::__deque_buf_size：若元素大小小于 512 则返回 512/元素大小（DirectoryEntry 为 0x40 时得 8），否则返回 1。
 // 名称：__deque_buf_size
 // 地址：0x343442
 // 组件：libaws-cpp-sdk-core.so

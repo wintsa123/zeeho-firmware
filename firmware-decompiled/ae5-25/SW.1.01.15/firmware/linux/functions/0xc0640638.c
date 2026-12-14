@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、tcf_action_dump_old 的调用。
+// 功能：导出 tcf_exts 动作属性到 netlink skb：police 类型写入对应属性并调用旧式 tcf_action_dump_old，普通类型写入动作属性并通过 tcf_action_dump 输出动作列表，成功后回填属性长度，失败裁剪 skb 返回 -1。
 // 名称：tcf_exts_dump
 // 地址：0xc0640638
 // 组件：Linux

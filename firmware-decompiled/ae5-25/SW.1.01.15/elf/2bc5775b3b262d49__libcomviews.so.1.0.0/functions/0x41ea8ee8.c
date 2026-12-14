@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_check、memcpy 的调用。
+// 功能：创建 QRinput 数据块：校验模式/数据后分配结构并复制内容，失败置 errno 0x16。
 // 名称：FUN_41ea8ee8
 // 地址：0x41ea8ee8
 // 组件：libcomviews.so.1.0.0

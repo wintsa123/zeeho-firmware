@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb 的调用。
+// 功能：释放 skb 链表：沿每个 skb 的 next 指针遍历并逐个调用 kfree_skb，直至链表结束。
 // 名称：kfree_skb_list
 // 地址：0xc061b7a8
 // 组件：Linux

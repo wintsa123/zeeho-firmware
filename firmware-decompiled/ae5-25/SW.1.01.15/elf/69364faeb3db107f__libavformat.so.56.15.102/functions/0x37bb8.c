@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、avformat_new_stream 的调用。
+// 功能：实现 avpriv_dv_init_demux：初始化、分配或创建对象并建立所需关联；调用 av_mallocz、avformat_new_stream、av_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：avpriv_dv_init_demux
 // 地址：0x37bb8
 // 组件：libavformat.so.56.15.102

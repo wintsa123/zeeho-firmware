@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 k_getrusage、arm_copy_to_user 的调用。
+// 功能：实现 getrusage 系统调用：调用 k_getrusage 收集指定 who 的用量，再用 arm_copy_to_user 复制到用户结构，失败返回 -EFAULT。
 // 名称：getrusage
 // 地址：0xc042973c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的添加路径（usb_add_config），调用 usb_ep_maxpacket_reset、usb_add_config_only、usb_ep_autoconfig_reset。
+// 功能：向复合设备添加配置：重置端点最大包长，调用 usb_add_config_only 挂载配置并执行配置绑定回调，回调失败时遍历配置函数链表执行 unbind 回滚。
 // 名称：usb_add_config
 // 地址：0xc05cf45c
 // 组件：Linux

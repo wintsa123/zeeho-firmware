@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_iv_length、OpenSSLDie 的调用。
+// 功能：实现 EVP_CIPHER_get_asn1_iv：查询、读取或获取所需数据；调用 EVP_CIPHER_CTX_iv_length、OpenSSLDie、ASN1_TYPE_get_octetstring、memcpy，使用字符串 "evp_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：EVP_CIPHER_get_asn1_iv
 // 地址：0x1d4234
 // 组件：libECSDK.so

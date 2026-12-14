@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、printk 的调用。
+// 功能：初始化 Android ashmem 共享内存驱动：创建 area 与 range 两个 slab 缓存，注册杂项设备和内存回收 shrinker，失败时释放缓存。
 // 名称：ashmem_init
 // 地址：0xc07ed8b4
 // 组件：Linux

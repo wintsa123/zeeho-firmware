@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFreeNodeList、xmlStringLenGetNodeList 的调用。
+// 功能：实现 xmlNodeSetContentLen：设置、写入或发送数据；调用 xmlFreeNodeList、xmlStringLenGetNodeList、xmlDictOwns、xmlStrndup，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：xmlNodeSetContentLen
 // 地址：0x4429c
 // 组件：libxml2.so.2.7.8

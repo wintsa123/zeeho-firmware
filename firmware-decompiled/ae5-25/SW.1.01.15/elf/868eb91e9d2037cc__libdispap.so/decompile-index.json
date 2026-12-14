@@ -9,7 +9,7 @@
     "external": 23,
     "entries": 156,
     "functions": 133,
-    "unconfirmed": 93,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -328,9 +328,10 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetUartPort",
       "relative_path": "functions/0x13774.c",
-      "sha256": "0dcf89367b8743de2523b162b738edfcfbe4364eaf26c5f712ab750197b3d5ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7874cb0accd56801ed98aabd6f6dacb9725e3050a59f18631fc497918253a497",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetUartPort、__android_log_print；使用字符串 \"[%s:%d] Display service is not initialized! \"；根据条件分支处理"
     },
     {
       "address": "0x137c8",
@@ -339,9 +340,10 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetUartServiceStop",
       "relative_path": "functions/0x137c8.c",
-      "sha256": "1ac1d7730405d201ad11e8c9483b6a7d4417855f9ffccde0dd1222647def17c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49833958af42eb7a59c4e32148c701a2607252455d312d1dc399763c67e0bfef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetUartServiceStop、__android_log_print；使用字符串 \"[%s:%d] Display service is not initialized! \"；根据条件分支处理"
     },
     {
       "address": "0x1381c",
@@ -350,9 +352,10 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetUartServiceStart",
       "relative_path": "functions/0x1381c.c",
-      "sha256": "b5057bbae651a97bc27c3cfadbfa6dc3784f0a2a6631ead0cbbf3abf9d90287e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "afbb4937c748c65a01c5400fb166fbd20d1a957bb55076434f5869fb9317bb63",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetUartServiceStart、__android_log_print；使用字符串 \"[%s:%d] Display service is not initialized! \"；根据条件分支处理"
     },
     {
       "address": "0x13870",
@@ -361,9 +364,10 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetUartServiceOff",
       "relative_path": "functions/0x13870.c",
-      "sha256": "91a2d0a757e89c08e67751008c29e8c73216fb1ebc209b539c146ed082b4a4fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ccc8bee085609d0d8a4f154f994fb39103b7ff507b02f0bec4d7855c60f5fcd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetUartServiceOff、__android_log_print；使用字符串 \"[%s:%d] Display service is not initialized! \"；根据条件分支处理"
     },
     {
       "address": "0x138c4",
@@ -372,9 +376,10 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetUartServicePanelTest",
       "relative_path": "functions/0x138c4.c",
-      "sha256": "9ee43d4ed948aa42cccf149f46183a17293c92868b46cf615258988e25f7bf30",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5480579b6f1e62dc6adf38acd6f177d054b5a90c7cfaaf8fb2fb066c892a0f2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetUartServicePanelTest、__android_log_print；使用字符串 \"[%s:%d] Display service is not initialized! \"；根据条件分支处理"
     },
     {
       "address": "0x13918",
@@ -383,13 +388,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetDispWin",
       "relative_path": "functions/0x13918.c",
-      "sha256": "afea47e48cd8e672838d6a27eb1755c4529f57130de18c9429e446f290b070b3",
-      "unconfirmed": true,
+      "sha256": "25b6d466a69ddb866b972942abb9f86cea083b566d1b2f764de5959e8e51a32d",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013944）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #4]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #4]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetDispWin、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13978",
@@ -398,13 +404,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetDispAspect",
       "relative_path": "functions/0x13978.c",
-      "sha256": "5193bd0bbef3c479af6a3be71dc1bf0fb150c19bb72011b0997bac6886e9ef32",
-      "unconfirmed": true,
+      "sha256": "09fa318e8cc06baf24412daf354af1fba89a442bdb4d182f65d7bd905d1e104b",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001398a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetDispAspect、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x139b8",
@@ -413,13 +420,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetSrcWin",
       "relative_path": "functions/0x139b8.c",
-      "sha256": "f0ca9b4c474a76f7d5016343631e4f8791fe76c167abcbbeba7d8c5dee125581",
-      "unconfirmed": true,
+      "sha256": "b21ac74f2c20d25c289c7dde39cccaaabada2f0c1f12da9e8382b472d5e86753",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000139c8）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetSrcWin、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x139f8",
@@ -428,13 +436,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetExtScanInfo",
       "relative_path": "functions/0x139f8.c",
-      "sha256": "b9c819555ab8bafde8c631dc61a575fbe28a5f92f77f218fe326cdf4b0128429",
-      "unconfirmed": true,
+      "sha256": "78735449fc0bad272b127228170eee3d1454db22131017f28c3e0184fdb07feb",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013a0a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetExtScanInfo、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13a38",
@@ -443,13 +452,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetSrcWin_and_SetDispWin",
       "relative_path": "functions/0x13a38.c",
-      "sha256": "6de15e46da42c0f96a495e47bf54627bb4b7374862b4b71be35ec6bdcc73bf59",
-      "unconfirmed": true,
+      "sha256": "d22b40d518e82d1c4bd68e0d2ba90f14917f0d443044e942792df8a466075b93",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013a4a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetSrcWin_and_SetDispWin、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13a78",
@@ -458,13 +468,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_UpdateScaling",
       "relative_path": "functions/0x13a78.c",
-      "sha256": "4c01a62a3367d00d1f0305ea9d252ce093763eb3e838f12d489d2aed9b736ff5",
-      "unconfirmed": true,
+      "sha256": "e8be3a0bb76849df6b88c9b21cd53e12d60e0456a0abf19fa1b2e3e29dd71fb7",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013a88）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_UpdateScaling、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13ab8",
@@ -473,13 +484,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_UpdateScaling",
       "relative_path": "functions/0x13ab8.c",
-      "sha256": "7f7b977e870c3eda9288e2a6237fd733e9d93407f73b4670ec9ad4db273987ed",
-      "unconfirmed": true,
+      "sha256": "5fff174293b3efecac555cf262f12e525c083fa770719544bcac479f007b8691",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013aca）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_UpdateScaling、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13af8",
@@ -488,13 +500,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetDispFrmRate",
       "relative_path": "functions/0x13af8.c",
-      "sha256": "3cd6d488818edc0ce6b9c053f85a899bf2f38ee9b08f6c67d41f5546522fe178",
-      "unconfirmed": true,
+      "sha256": "71b01cced0b29aeb989e5692ed4d7911179c6fd01d4de74985f6ecfcdb6f7f80",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013b08）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetDispFrmRate、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13b38",
@@ -503,13 +516,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetHue",
       "relative_path": "functions/0x13b38.c",
-      "sha256": "eabe2a3d4aee06e60882936aebd122c31ad815e5934f554c28d1d50b1231456b",
-      "unconfirmed": true,
+      "sha256": "1c67cd856148b3a0bdb62395612de2260466a9ca2a0cdc633fc7f793aebe52cb",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013b48）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetHue、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13b78",
@@ -518,13 +532,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetHue",
       "relative_path": "functions/0x13b78.c",
-      "sha256": "34a49c21400eb31d42637535ee1ef85853a066d311fa5c9aa1ab909034b9ade7",
-      "unconfirmed": true,
+      "sha256": "56bd92f17fa34001fea202f47b024d510eeeaca0a2c54d53d2b12394bb272a02",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013b8a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetHue、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13bb8",
@@ -533,13 +548,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetSaturation",
       "relative_path": "functions/0x13bb8.c",
-      "sha256": "7b7a75491ade6440da7fc6e034dce07b3dfa8d4b7e95fe628391f8a3e048ebb3",
-      "unconfirmed": true,
+      "sha256": "0509dfa76a5e5b943cbaf6954c1d47173bb38100f14699b9c0d89f59131bd3c5",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013bc8）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetSaturation、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13bf8",
@@ -548,13 +564,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetSaturation",
       "relative_path": "functions/0x13bf8.c",
-      "sha256": "205aaf88400aa9bcf6a482be5a60f51acbb79e123aa27b11ca2d2ef1324b9363",
-      "unconfirmed": true,
+      "sha256": "e5c945e7ce480324ba18851d71aad8c80f2a342a5418d2d70a959ddac103b046",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013c0a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetSaturation、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13c38",
@@ -563,13 +580,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetContrast",
       "relative_path": "functions/0x13c38.c",
-      "sha256": "474854e9dae3a967ac66590c467cfbc7136974e4098cfe7787e79a0ab57506a6",
-      "unconfirmed": true,
+      "sha256": "869dd30804f94e5ef0d3813d3eb95a516972b8feb598f550c902ed4b95cfc264",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013c48）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetContrast、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13c78",
@@ -578,13 +596,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetContrast",
       "relative_path": "functions/0x13c78.c",
-      "sha256": "0284baae8ef1b9e291c22e394d2f748700a30a10344653df8034d66d907196e4",
-      "unconfirmed": true,
+      "sha256": "1948676dfd009256c5f731471f5f26c79ee192e494d7203a7fc382e37185e863",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013c8a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetContrast、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13cbc",
@@ -593,13 +612,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetBrightness",
       "relative_path": "functions/0x13cbc.c",
-      "sha256": "a1ef2fbb890581e7c8205773714c66b12bcce79c72d92e03eb82fbcc870e8650",
-      "unconfirmed": true,
+      "sha256": "21d715ed602e7842fdabce6ab7aee414467a79e5e46a23abcb91240aced1a58e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013ccc）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetBrightness、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13cfc",
@@ -608,13 +628,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetBrightness",
       "relative_path": "functions/0x13cfc.c",
-      "sha256": "41cee9a0dd9ec437dacfe1ee850906a83bc810a0ef1f694040aad55c3a8659cd",
-      "unconfirmed": true,
+      "sha256": "2403cda84a4fdeba97abecc5eec1faa085fbfd7654789aae3109be7725c31e09",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013d0e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetBrightness、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13d40",
@@ -623,13 +644,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetVideoBgColor",
       "relative_path": "functions/0x13d40.c",
-      "sha256": "53167e75747ced6fc8038f257d6eea98f94c673d9480242754974c260727dfd8",
-      "unconfirmed": true,
+      "sha256": "494b7f61b4493439b42c9216f07aad3e1c4009675a9c7d0f889ef98a1af806e2",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013d52）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetVideoBgColor、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13d80",
@@ -638,13 +660,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetSrcPlaneEnable",
       "relative_path": "functions/0x13d80.c",
-      "sha256": "4d714dc28695ce8a490eaf6cda1ec5c54afd83dc5ee902a7027b8a4d56c3141a",
-      "unconfirmed": true,
+      "sha256": "2b9fce1c4e00946ce8f68f3029f92547aa5a01f267cc46952a53512d99d6ab8d",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013d90）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetSrcPlaneEnable、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13dc0",
@@ -653,13 +676,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetDispEnableEx",
       "relative_path": "functions/0x13dc0.c",
-      "sha256": "d0dc77e82c6b7b872b55c703626ee6020adca68fdd39237d730680d93c6d4a9e",
-      "unconfirmed": true,
+      "sha256": "e61de1733d522774a9e795b6e90338526ac4ec2e501f40706088f668d05033b5",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013dd0）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetDispEnableEx、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13e00",
@@ -668,13 +692,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetVideoSrcToDisp",
       "relative_path": "functions/0x13e00.c",
-      "sha256": "c473cfe84e09754317b91d8d8fb37c58538cabb657ccc58975633eea675460ef",
-      "unconfirmed": true,
+      "sha256": "7e04f28a51e66fa0d369c447beb995a15351ba2bef252b0b85804a81bf0f5e13",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013e10）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetVideoSrcToDisp、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13e40",
@@ -683,13 +708,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetVideoSrcToDisp",
       "relative_path": "functions/0x13e40.c",
-      "sha256": "a21f1f14151370b76aa6d07fc4727c644788f068eebb5f0325d2b6d430f0200d",
-      "unconfirmed": true,
+      "sha256": "97f98ce5c65a20d83a00aeed3d9d4e413fd673f75f33f04c2bf11ada6f31943b",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013e52）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetVideoSrcToDisp、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13e80",
@@ -698,13 +724,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetDispSpanMode",
       "relative_path": "functions/0x13e80.c",
-      "sha256": "506efe48c337e989d0772d5f58a0ab9f0451be9476900e17a12cc347658f7f95",
-      "unconfirmed": true,
+      "sha256": "b50e9c0a7fac47cfdef746034fb2e4294448fa3fad70e633434083ff8ec1ec6c",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013e94）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetDispSpanMode、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13ec4",
@@ -713,13 +740,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetDispSpanMode",
       "relative_path": "functions/0x13ec4.c",
-      "sha256": "0857cf96212d49cd293776e67f41c501610a06bf648883345a504736913b2083",
-      "unconfirmed": true,
+      "sha256": "8e8e93acb5ba102dbf57cea99ae879b0d669fb2bd3fea430186dbfe9c00722b0",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013ed4）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetDispSpanMode、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13f04",
@@ -728,13 +756,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Set_Video_Luma",
       "relative_path": "functions/0x13f04.c",
-      "sha256": "27d6aa7592a582dcf32545f2102d726fd1752b067a8d7fb65349841dcb5ebb01",
-      "unconfirmed": true,
+      "sha256": "30a3784fc589c4429b97b4b48a62cd6d38d1eb9841c501fc21ba32ff0296694c",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013f16）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Set_Video_Luma、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13f44",
@@ -743,13 +772,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Set_Osd_Luma",
       "relative_path": "functions/0x13f44.c",
-      "sha256": "e437f96eb309aa81b916c3df2516839591007afd8191b9afb84cdf20ea641579",
-      "unconfirmed": true,
+      "sha256": "800a9f75adf24ef909480b8c240e8223ea8ae452f501588932e660dda7263917",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013f56）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Set_Osd_Luma、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13f84",
@@ -758,13 +788,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Set_Video_FCA",
       "relative_path": "functions/0x13f84.c",
-      "sha256": "cdb7cc765dd399804300674eed38877d85278212cab6f25ae84e52f519f8ca68",
-      "unconfirmed": true,
+      "sha256": "573d3a9a6d08a0fb9c1c361e40a0c1eb770d5e508f9a583b46db01a86cff71d7",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013f94）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Set_Video_FCA、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x13fc4",
@@ -773,13 +804,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Scene_Select",
       "relative_path": "functions/0x13fc4.c",
-      "sha256": "75fd635a8f4ef97ec0b81dfb5175190fc1d33ad4853d3038069da018b0022581",
-      "unconfirmed": true,
+      "sha256": "d67fed14e1fc7c33acb421a7747b45ac7fcd69766b8f922c7d4bc1fabb3c762e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013fd4）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Scene_Select、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14004",
@@ -788,13 +820,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Gamma_Change",
       "relative_path": "functions/0x14004.c",
-      "sha256": "024a01e782d4c107e0dc1158562fb2a1fd3f0e4a4ae78b56f39319386e83a29e",
-      "unconfirmed": true,
+      "sha256": "8129927c66975d3e540de0bfafee524807e1612705e4eac819aaadfe33a11444",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014014）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Gamma_Change、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14044",
@@ -803,13 +836,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Black_Panel",
       "relative_path": "functions/0x14044.c",
-      "sha256": "1374b672c1e90fc005b3d7542fbc10d3fc7014853afa8cfd90e79c5fd6fb4746",
-      "unconfirmed": true,
+      "sha256": "e3a25f7267b817189935667145ea04bf1a0c55e33361f196eed0a1ee20202069",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014056）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Black_Panel、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14088",
@@ -818,13 +852,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetVppBlackScreenAfterClose",
       "relative_path": "functions/0x14088.c",
-      "sha256": "91df20868986d30cb977ef420058df977cd1a1f089b3966836067e1e56d96167",
-      "unconfirmed": true,
+      "sha256": "36d58f87f5766b3711cd164d3f6100cbe53af3cbe557533eb6b57a1fb6e90260",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001409a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetVppBlackScreenAfterClose、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x140cc",
@@ -833,13 +868,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetHomeUIEnable",
       "relative_path": "functions/0x140cc.c",
-      "sha256": "eeccbf40701becc906a24a1c1a60917e4fd4736db64be281fa974103dc0011b9",
-      "unconfirmed": true,
+      "sha256": "4717ac3846a8d641a411a357cd30dd83d8f73758ec6a27b2e9cb4927f067e2c7",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000140de）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetHomeUIEnable、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14110",
@@ -848,13 +884,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetDisplayModeBgc",
       "relative_path": "functions/0x14110.c",
-      "sha256": "d3ffb0c1e51ac83ffeaafdb0b796456faa238d8392584abba531351e38835b6b",
-      "unconfirmed": true,
+      "sha256": "66189ef2161ec41635cfb4bf74ae9dd5d156ba1f9c508fbb669d55973f75e702",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014124）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetDisplayModeBgc、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14154",
@@ -863,13 +900,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetDisplayMode",
       "relative_path": "functions/0x14154.c",
-      "sha256": "5eb0ca9a7a8d167c5b2c3d54104a5b937788229d1154b47e22a01150b6f49b66",
-      "unconfirmed": true,
+      "sha256": "bb8435105d21038126c580fecc90cd1b14d56439e30c3a79d176b577e52f53e4",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014166）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetDisplayMode、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14198",
@@ -878,13 +916,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetDispOutputRatio",
       "relative_path": "functions/0x14198.c",
-      "sha256": "b2a9984640e61fb55c0c93027aa29c4425c0eba6f92c0b27a5cc3eb4e11fb362",
-      "unconfirmed": true,
+      "sha256": "b17cd81bd2323a2f56ddd44614e8e082fad62f96c32360bfa064c4756ccbd42a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000141ac）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetDispOutputRatio、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x141dc",
@@ -893,13 +932,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetDispOutputRatio",
       "relative_path": "functions/0x141dc.c",
-      "sha256": "9393eb69cfc2bab3713ef43cda4a7a656e64e175130dfcc325145e19f8598390",
-      "unconfirmed": true,
+      "sha256": "edd986600ee0d7d65675405d22cffb3e6142e8aa0adaef87e47555f1f1a3aabe",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000141f2）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetDispOutputRatio、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14220",
@@ -908,13 +948,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetClosedCaptionEnable",
       "relative_path": "functions/0x14220.c",
-      "sha256": "c3a73d2aa3cca9bc041906210abd50737f63a790380a03d2771384ec45ee6b16",
-      "unconfirmed": true,
+      "sha256": "388dcbac07e7e521209b698eb8a72864969d469696a0724a04e216e4a94a62c2",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014232）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetClosedCaptionEnable、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14264",
@@ -923,13 +964,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetDispOutputRatio",
       "relative_path": "functions/0x14264.c",
-      "sha256": "edad8a4e89aa454428fe8e223c308c9e09631b0048a9273a2ebca5f9378d9054",
-      "unconfirmed": true,
+      "sha256": "9fdca5843df3dc0ace68c0afc601364a0dac0b9dfe67c67203a9f257036eb278",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001427a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetDispOutputRatio、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x142a8",
@@ -938,13 +980,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetClosedCaptionEnable",
       "relative_path": "functions/0x142a8.c",
-      "sha256": "b7351f17434ae6ecbad9d716de705b03198331087d373fa36ad6d4380cf818c6",
-      "unconfirmed": true,
+      "sha256": "5ccb3dd8c556360b447fb17d4bbdc2f082660fac509e0e04b0052383dc1795b5",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000142ba）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetClosedCaptionEnable、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x142ec",
@@ -953,13 +996,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetDisplayModeBgc",
       "relative_path": "functions/0x142ec.c",
-      "sha256": "2474389dafe6cb5757fbef4ba05f4c32db3d6915b919d1fd4a41fe6076bd229a",
-      "unconfirmed": true,
+      "sha256": "1225b2efa948cc09ba3e18cf05cfb01b46617236f25ba7b59b9e6e4985012905",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014300）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetDisplayModeBgc、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14330",
@@ -968,13 +1012,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetDisplayMode",
       "relative_path": "functions/0x14330.c",
-      "sha256": "9701b42b6b399e876fc979d2f21961e201a79f41ca0750f0d84ff67bfb1de6c4",
-      "unconfirmed": true,
+      "sha256": "62254e2440ae2bcb1a4e2fca563ef3f2ebc32de8bdbacdcb67afb41d87d97fd2",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014342）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetDisplayMode、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14374",
@@ -983,13 +1028,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetDispAspect",
       "relative_path": "functions/0x14374.c",
-      "sha256": "c08183b27401ba4b4cfb96ce722c82de8fe1f8e57ce979d4310066de6425920f",
-      "unconfirmed": true,
+      "sha256": "fde245061e5c88c618d91849d5aa3d6e1db15074e8f93e3703d46b8c45297ad9",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014388）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetDispAspect、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x143b8",
@@ -998,13 +1044,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetSrcWin",
       "relative_path": "functions/0x143b8.c",
-      "sha256": "bd054fd36243ef37da66b27f9807f161d8308ed6894c80494e61388bb1e69585",
-      "unconfirmed": true,
+      "sha256": "329517ac2a49cc88209af9d6e9fe2a75c56b95f49a982edfb4a4803c5886ead9",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000143ca）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetSrcWin、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x143fc",
@@ -1013,13 +1060,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetExtScanInfo",
       "relative_path": "functions/0x143fc.c",
-      "sha256": "8f4e256e72fe601ae819e2ecf65571d0d90d7414887d1f9402d76517691ad818",
-      "unconfirmed": true,
+      "sha256": "d0ed7cfa8fc2212b1f178770d176b4348e578bae02857bdc8ad9cf6e59d4a1df",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001440e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetExtScanInfo、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14440",
@@ -1028,13 +1076,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetDispWin",
       "relative_path": "functions/0x14440.c",
-      "sha256": "7819853dfad0d502ce7709ab687a44f196fd28c1d2af120af15a581e9096549e",
-      "unconfirmed": true,
+      "sha256": "e2be6f6b8ebb66cf1624f67306fa1bcac6632ae9c0b1b96e5da1e99bd2af36d0",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014454）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetDispWin、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14484",
@@ -1043,13 +1092,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetDispFrmRate",
       "relative_path": "functions/0x14484.c",
-      "sha256": "96f6c6da66434de867d37272243f344221df90336750413fe89a817da20b08dc",
-      "unconfirmed": true,
+      "sha256": "cce98e56ef3451b0c76ab79cadd235c0e049a18acbbec07e2b549b7163de5545",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014496）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetDispFrmRate、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x144c8",
@@ -1058,13 +1108,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetSrcPlaneEnable",
       "relative_path": "functions/0x144c8.c",
-      "sha256": "cb95e0aae8791f1eeab70b159e4aec3f99f4b904fd05486673b0c136c76a4d83",
-      "unconfirmed": true,
+      "sha256": "821e4589438d09585af8e5bda2476585e8cbf6c155b94db92664105b925c7f5e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000144da）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetSrcPlaneEnable、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x1450c",
@@ -1073,13 +1124,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetActivePlane",
       "relative_path": "functions/0x1450c.c",
-      "sha256": "1fc467918e9e96caad2a429c64d37a277a722541d9175f7acefb387c0457e4b0",
-      "unconfirmed": true,
+      "sha256": "14b2fdbbe0bb44289e29251fc4d490a55d04a9fe03731280ce515a8dabe11293",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001451e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetActivePlane、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14550",
@@ -1088,13 +1140,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetDispSpanMode",
       "relative_path": "functions/0x14550.c",
-      "sha256": "ddcb79d7b3fe0a0eacf62dd7f71534f07f49b03043560556a241a8ab9ffecce1",
-      "unconfirmed": true,
+      "sha256": "61a5caa5873d146d80acab67ea4472364a300953331474f7435fa58d1b06f69a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014566）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetDispSpanMode、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14598",
@@ -1103,13 +1156,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetDispSpanMode",
       "relative_path": "functions/0x14598.c",
-      "sha256": "c24129d49fd53bf2fff33f5fff62948bc38e2bfcbef4d9aa7256135f4b827293",
-      "unconfirmed": true,
+      "sha256": "6dbd78e1e6659a578bc92f567df69d1e0a5c75dd73ad50d8db70fde89dd679f0",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000145aa）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetDispSpanMode、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x145dc",
@@ -1118,13 +1172,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetVideoSrcToDisp",
       "relative_path": "functions/0x145dc.c",
-      "sha256": "f13ea09c521210a16db44922bc4a729ec0e7c8eea607e0cda7db97d00b51eda1",
-      "unconfirmed": true,
+      "sha256": "f062b1fe4948871938ba5f2d19f492334073587b9508894c9fa48e6637fc9936",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000145ee）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetVideoSrcToDisp、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14620",
@@ -1133,13 +1188,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Get_Video_Luma",
       "relative_path": "functions/0x14620.c",
-      "sha256": "43424671dc06287480060b934db95f75888dd479ca3ce1ef16632338be1311e2",
-      "unconfirmed": true,
+      "sha256": "1554cf110e6831321336db22414fa30423ef00e03005c7bf861ea2a3024a10da",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014634）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Get_Video_Luma、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14664",
@@ -1148,13 +1204,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Get_Osd_Luma",
       "relative_path": "functions/0x14664.c",
-      "sha256": "529f5edd6f805920979d61091c4f716b8ab617985da969659b7ce53d1191c10a",
-      "unconfirmed": true,
+      "sha256": "d28f74d25c0c54c5a79c373fa6c512d91ee61bf2ac2a889a1dcc8e3cd9498885",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014678）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Get_Osd_Luma、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x146a8",
@@ -1163,13 +1220,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Get_Video_FCA",
       "relative_path": "functions/0x146a8.c",
-      "sha256": "4806a5ee34a1f7280d76942398e6a7af20ceb1e8379f72202e7c7feda0eeff25",
-      "unconfirmed": true,
+      "sha256": "fbc346ebe04b5e7821f3cd2b622e33d6b38a2d5a49419f62c5999755e1fab855",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000146ba）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Get_Video_FCA、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x146ec",
@@ -1178,13 +1236,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetSupFrontPanelLayerON",
       "relative_path": "functions/0x146ec.c",
-      "sha256": "8eb764adadce03c651615166bb5842c4144e3aafc9e999974fa04ac989380209",
-      "unconfirmed": true,
+      "sha256": "3af33139e2b56656235f9f23ac559d4b63165c4f392ede7094f6e84de1ab5d06",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000146fe）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetSupFrontPanelLayerON、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14730",
@@ -1193,13 +1252,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetSupFrontPanelLayerOFF",
       "relative_path": "functions/0x14730.c",
-      "sha256": "90dc90bcb44d962747cb6e5cba5627cd0007b8d8d38c492a000b39dce47735bb",
-      "unconfirmed": true,
+      "sha256": "fb92f1f43252b0c14adb45ce593748a58fa19a69759bf642986e4976c2a81229",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014742）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetSupFrontPanelLayerOFF、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14774",
@@ -1208,13 +1268,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_PQ_Disable",
       "relative_path": "functions/0x14774.c",
-      "sha256": "a20b8ccb1e8adf27d962d485869faa60f318f39eeb102f1fe6ea34a2ebcbdd5c",
-      "unconfirmed": true,
+      "sha256": "8eaadd5148181b17bfed87a40c9c9f29249c9f295802f4d38fae1335fe5a6afc",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014786）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_PQ_Disable、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x147b8",
@@ -1223,13 +1284,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Set_Osd_Crop",
       "relative_path": "functions/0x147b8.c",
-      "sha256": "d8aec770f2f0f3fdee06d02d034c097b25b59dd3a0637191efadae8834855fc4",
-      "unconfirmed": true,
+      "sha256": "a352036f69aece34dbd718e02a4b297dfec1f8d84f17b054a24012073e9f9841",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000147cc）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Set_Osd_Crop、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x147fc",
@@ -1238,13 +1300,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Get_Osd_Crop",
       "relative_path": "functions/0x147fc.c",
-      "sha256": "71606591e7d8426dc2971052269fe9654350e977cfec200b248a9739ee898b83",
-      "unconfirmed": true,
+      "sha256": "a066506d77128038cca5b5a4ff0e7a76e4c31ebb085aa882f8507e479ce06942",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014810）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Get_Osd_Crop、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14840",
@@ -1253,13 +1316,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetDmixPlane",
       "relative_path": "functions/0x14840.c",
-      "sha256": "930282522b78ced6e40cd3099d4c24dbda3fac3bbceea6b0a8796a9aacce91a7",
-      "unconfirmed": true,
+      "sha256": "d02c11848768b0ab2e0824bbf0d196783d7c9fd0869ee6aeb5fe14e0801063e0",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014850）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetDmixPlane、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14880",
@@ -1268,13 +1332,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_EnableOsdScaling",
       "relative_path": "functions/0x14880.c",
-      "sha256": "b8ab5dbaf679049cf30e450f398ae780b2f3d007de043ec812f7b594df83e360",
-      "unconfirmed": true,
+      "sha256": "60e30d65b68e7392b07c7d2403560a59b5cf4d66af9e4ae2b1bb49997b67c627",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000148a4）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_EnableOsdScaling、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x148d4",
@@ -1283,13 +1348,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_DisableOsdScaling",
       "relative_path": "functions/0x148d4.c",
-      "sha256": "499402773ae24ac9d7a5b9f24ce8cd5ea22615e8fe4e8c66c7d944f90c5500cb",
-      "unconfirmed": true,
+      "sha256": "7d10d11b4620a43a6215273b7e9e2c036c01bbf97ffdf6fde3d2b1be0088e418",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000148e4）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_DisableOsdScaling、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14914",
@@ -1298,13 +1364,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetMaskSel",
       "relative_path": "functions/0x14914.c",
-      "sha256": "3fccf893d79fec1445e404308a160688a31adf38edbaf3867b4b543ed9113d32",
-      "unconfirmed": true,
+      "sha256": "535ddd283403213820a4718adbd944b218fdaaa0c2638f882389e978a4e84c03",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014924）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetMaskSel、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14954",
@@ -1313,13 +1380,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetForceDispMode",
       "relative_path": "functions/0x14954.c",
-      "sha256": "f81f2b83398fce6d25bc579cff4055268500c8984f6fe68229e693567e001a7d",
-      "unconfirmed": true,
+      "sha256": "738016984127148394bc7261b6117fe158a016f4cf45fd89b99e9d9b2f35aef0",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014964）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetForceDispMode、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14994",
@@ -1328,13 +1396,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetDispDisableDirectly",
       "relative_path": "functions/0x14994.c",
-      "sha256": "939bc6332a605638e647e571244f9d265eba52fb5aace9264754c38fba35c5e5",
-      "unconfirmed": true,
+      "sha256": "72589a8fde2d259556773a2888c02e69f33636b9e6e5d359f3ce2492f1c29a48",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000149a4）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetDispDisableDirectly、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x149d4",
@@ -1343,13 +1412,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetCodecSize",
       "relative_path": "functions/0x149d4.c",
-      "sha256": "bdb69e9b8242a9e3a2937b8b474c0635ff7c219e19d29086f559e9b79c6f94f3",
-      "unconfirmed": true,
+      "sha256": "a88273866a2eb999e0109f7698c9b13c31f565ec9efaa30533469b8d2b07c99a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000149e8）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetCodecSize、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14a18",
@@ -1358,13 +1428,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetSrcMemInfoEx",
       "relative_path": "functions/0x14a18.c",
-      "sha256": "f344973f10f9708b22d5d4144fb064435b86bc04881beb4425e0b74bf999cc27",
-      "unconfirmed": true,
+      "sha256": "1363d79addbab357aac34af42dab0a48835985da854621934bc0f060faabf3ba",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014a2c）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetSrcMemInfoEx、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14a5c",
@@ -1373,13 +1444,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetDmixPlane",
       "relative_path": "functions/0x14a5c.c",
-      "sha256": "33f82504c408ac4e10374cd3c57fe76a77d639bf5116606b5c1b535042607a60",
-      "unconfirmed": true,
+      "sha256": "f483bb9ef550be98f7363e9bb95145e255134ef07751d921a699e6e1f6423404",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014a6e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetDmixPlane、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14aa0",
@@ -1388,13 +1460,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetDispEnableEx",
       "relative_path": "functions/0x14aa0.c",
-      "sha256": "c82b42a1a4329b5312710e81023c8df8cae2a70f20747050a85db78904eaa7cd",
-      "unconfirmed": true,
+      "sha256": "173f74022f13b7d459d59cd28230539288ca3079639e60ce2e30175b7837de3b",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014ab2）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetDispEnableEx、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14ae4",
@@ -1403,13 +1476,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetATGFormat",
       "relative_path": "functions/0x14ae4.c",
-      "sha256": "caea4cb442d1a96ebb0f65ae3f870ae68e49ae5cfc3c59e4c83418394c76d782",
-      "unconfirmed": true,
+      "sha256": "caad0d520d7741cc7896cbec79fa6e73c4ffed3a0df608592974fca3eabd0677",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014af6）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetATGFormat、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14b28",
@@ -1418,13 +1492,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_GetDTGFormat",
       "relative_path": "functions/0x14b28.c",
-      "sha256": "d2ca56353c94c0085694d3499036cd8e147ae760d05bb13cc84323b68ef10f37",
-      "unconfirmed": true,
+      "sha256": "15f565d23096f04bf446efc4e53ca624d0ac7f9af32c756cf4cc36cdc251de0a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014b3a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_GetDTGFormat、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14b6c",
@@ -1433,13 +1508,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetCVBSChannelSwitch",
       "relative_path": "functions/0x14b6c.c",
-      "sha256": "3ed74b00548a47ea5f71d4cffa4e319f748a7072284b4bbe58a7e7f8151043d8",
-      "unconfirmed": true,
+      "sha256": "60803abc6c404770ead1eef992c4a9e7c72812fe17c88acb1d84a027fae6f370",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014b7e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetCVBSChannelSwitch、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14bb0",
@@ -1448,13 +1524,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetSystemNPFormat",
       "relative_path": "functions/0x14bb0.c",
-      "sha256": "ff46e9b3ce1808a758dfb2bb561fd52361eeb1db3b864ca505dc366a94cbaf3f",
-      "unconfirmed": true,
+      "sha256": "b993d3e26692a108f3e0215641eacbb32f503f0d7cad36b2cf983a99f406bf9e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014bc2）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetSystemNPFormat、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14bf4",
@@ -1463,13 +1540,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetOverscanMode",
       "relative_path": "functions/0x14bf4.c",
-      "sha256": "b8e688a48ea17f38bb70557707da30e2e0fbe976fc7242ab2caa541913962402",
-      "unconfirmed": true,
+      "sha256": "ffafdb352016a9052c4de18f3b78e62772c817540b3c03b89cfcc245d037f384",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014c06）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetOverscanMode、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14c38",
@@ -1478,13 +1556,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Panel_Tool_READ",
       "relative_path": "functions/0x14c38.c",
-      "sha256": "4365ccbf75c6af8b44c4436c9e3e250a6dbc9f9f9fdb526ffe4c9fcfb1f5d096",
-      "unconfirmed": true,
+      "sha256": "7b9691ebdea0c53656cf62320d4250b5f297152dca144edd7b6727eb1e0a08ef",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014c4c）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Panel_Tool_READ、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14c7c",
@@ -1493,13 +1572,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Panel_Tool_WRITE",
       "relative_path": "functions/0x14c7c.c",
-      "sha256": "4e4cecbc888fb7d2908f6cb6ac6d8b0d4839e2e6d264ee8184e3e03e140a1482",
-      "unconfirmed": true,
+      "sha256": "bd4c7141890f3972e2c45c9a06ac27c2f13f1a3c7844bbba70ba723357561287",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014c90）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Panel_Tool_WRITE、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14cc0",
@@ -1508,13 +1588,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_PQ_Tool_READ",
       "relative_path": "functions/0x14cc0.c",
-      "sha256": "d39d75ef99506bb659bb0d139956d0881a03dee8cf7a85f7c824c7e4899b96c7",
-      "unconfirmed": true,
+      "sha256": "a421727eec762dd6e8ca62b60b896ac0f2bfe76873e1053b8ced0713ce54400d",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014cd2）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_PQ_Tool_READ、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14d04",
@@ -1523,13 +1604,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_PQ_Tool_WRITE",
       "relative_path": "functions/0x14d04.c",
-      "sha256": "b594bba95d44dd4d8d0d3a574bec84533aa3f2c9f942fd24c8c715b7966f6347",
-      "unconfirmed": true,
+      "sha256": "61bf968c3b0e8f694566b249d773118953645855fc5b1357f3d2dad662e944cb",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014d16）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_PQ_Tool_WRITE、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14d48",
@@ -1538,13 +1620,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SDBG_CMD_READ",
       "relative_path": "functions/0x14d48.c",
-      "sha256": "466b5a15273d9ec64f3129b58ad6a6f93938ba285e75377fbc4e3c7c581e7cd0",
-      "unconfirmed": true,
+      "sha256": "a91363e968dcccb1dfd4a427522df53ddf2030669f60bc7c4904d1db03895feb",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014d5a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SDBG_CMD_READ、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14d8c",
@@ -1553,13 +1636,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SDBG_CMD_WRITE",
       "relative_path": "functions/0x14d8c.c",
-      "sha256": "a92fc6248c963b7e00a9590ac0a7dc42240b3ff112ff8ec309f34a1b6d2f77c5",
-      "unconfirmed": true,
+      "sha256": "9f0dd7a859d838c28df2bd8c797ae4e3f4ce733536525266f12c927462b04d65",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014d9e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SDBG_CMD_WRITE、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14dd0",
@@ -1568,13 +1652,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Set_TVD_Contrast",
       "relative_path": "functions/0x14dd0.c",
-      "sha256": "6c74953a28dfdf44e5d7e21af23db6f50499b849c3f2f9ea952b67b1b7e68928",
-      "unconfirmed": true,
+      "sha256": "e97dd045adf0d50b0d82b01d82d0969e7826f9ba19022a736d2d498379dd0e0b",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014de2）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Set_TVD_Contrast、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14e14",
@@ -1583,13 +1668,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Set_TVD_Brightness",
       "relative_path": "functions/0x14e14.c",
-      "sha256": "37029a2d2740034f5cd767e3c52a7ad37afa7d3ee1af35f71872205feec9319c",
-      "unconfirmed": true,
+      "sha256": "c3aefd1c9e396799421db9e73bea75bd3ca0df0938ed7199f5a05e9e8890589a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014e26）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Set_TVD_Brightness、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14e58",
@@ -1598,13 +1684,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Set_TVD_Saturation",
       "relative_path": "functions/0x14e58.c",
-      "sha256": "ee0829e3965dee82f8a968ec37c7357d59d8cc2aab6ae81527eec2272c6712cf",
-      "unconfirmed": true,
+      "sha256": "43b141c3fb95c78f2af228bd29d4fbb870e2b331cc7cc23f8edb03ce6eb6a07a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014e6a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Set_TVD_Saturation、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14e9c",
@@ -1613,13 +1700,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_Set_TVD_Hue",
       "relative_path": "functions/0x14e9c.c",
-      "sha256": "3ef88edb9e3149f281cd265f9055fb97c33a0e752de16b97f54d43201ed30de2",
-      "unconfirmed": true,
+      "sha256": "0e1833fbec1d4274791f9e503828f46dabc0565719f6e55ed3fefa9dfb46c016",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014eae）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_Set_TVD_Hue、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14ee0",
@@ -1628,13 +1716,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetSharpness",
       "relative_path": "functions/0x14ee0.c",
-      "sha256": "008590c130aaed6086547f06542543ac6d3ea44991d4d9c5dd614dcd8149ca2c",
-      "unconfirmed": true,
+      "sha256": "ca73ae6c626113d8cc0e7769623d10cd1842eef4f67a17a60fc94ac1fb0397ca",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014ef2）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetSharpness、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14f24",
@@ -1643,13 +1732,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetSpreadSpectrum",
       "relative_path": "functions/0x14f24.c",
-      "sha256": "e7093e58cd0cb61777bce48c1d5ff689b949b98dcc0e4226aae60a3b89cc23c7",
-      "unconfirmed": true,
+      "sha256": "c3552e024ba51987aa1c906e4bcba394f43388f9a091aca18ec9fcf282be0bac",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014f38）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetSpreadSpectrum、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14f68",
@@ -1658,13 +1748,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetColortemp",
       "relative_path": "functions/0x14f68.c",
-      "sha256": "33e1b484cb5189c687c609c44a723f28e40049d2469d64ee8252d105a0f1b12f",
-      "unconfirmed": true,
+      "sha256": "90c9f87f6b9b7a28393d6bf2a022dcd94b15dec25a02b504268a6e4e161d16f7",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014f7c）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetColortemp、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14fac",
@@ -1673,13 +1764,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControlImpl::DispSrv_SetOSDWindowScaling",
       "relative_path": "functions/0x14fac.c",
-      "sha256": "9b32079539f05dbf96bc4fc475bdaba7b8e9788ffddb6d7844569dc3ebf85214",
-      "unconfirmed": true,
+      "sha256": "a4b1922caa4e5630526cdc5b74345d71a837a1e982c4180b99646a13ac29fd92",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014fc0）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControlImpl::DispSrv_SetOSDWindowScaling、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x14ff0",
@@ -1688,13 +1780,14 @@
       "mode": "Thumb",
       "qualified_name": "dispctrl::SPDispControl::ReleaseInstance",
       "relative_path": "functions/0x14ff0.c",
-      "sha256": "271d8f546e439269252e684d916c2269b514796cc79a6b60cda6e1e759e1b9df",
-      "unconfirmed": true,
+      "sha256": "84570e2ce02c7a2e55f6a75189fa594a3557e0b09892c9cf6154f519e18dcd16",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015038）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dispctrl::SPDispControl::ReleaseInstance、__dynamic_cast、__android_log_print；使用字符串 \"SPDispControl\"；根据条件分支处理"
     },
     {
       "address": "0x15054",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sws_getConstVec、av_free 的调用。
+// 功能：实现 sws_convVec：处理相关业务逻辑；调用 sws_getConstVec、av_free、software_udf，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：sws_convVec
 // 地址：0x4082c
 // 组件：libswscale.so.3.1.101

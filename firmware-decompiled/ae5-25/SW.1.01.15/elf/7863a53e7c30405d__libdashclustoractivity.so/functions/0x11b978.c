@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid、qt_metatype_id 的调用。
+// 功能：ListModel::data：索引有效且行号未超出 QList<configListItem> 范围时，取出对应 configListItem* 按 QMetaTypeId<configListItem> 元类型构造 QVariant 返回；否则写无效 QVariant（类型字段 0x80000000）。
 // 名称：data
 // 地址：0x11b978
 // 组件：libdashclustoractivity.so

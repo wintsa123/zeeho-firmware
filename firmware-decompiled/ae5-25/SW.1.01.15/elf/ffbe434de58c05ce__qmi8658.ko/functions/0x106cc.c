@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、i2c_smbus_write_byte_data 的调用。
+// 功能：实现 qmi8658_write_reg：设置、写入或发送数据；调用 mutex_lock、i2c_smbus_write_byte_data、mutex_unlock，返回处理结果。
 // 名称：qmi8658_write_reg
 // 地址：0x106cc
 // 组件：qmi8658.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node 的调用。
+// 功能：为 Profile map 分配节点，并用 piecewise_construct 以 tuple<string&&> 移动键、空 tuple 默认构造 Profile 值。
 // 名称：_M_create_node<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string&&>,std::tuple<>>
 // 地址：0x3c7404
 // 组件：libaws-cpp-sdk-core.so

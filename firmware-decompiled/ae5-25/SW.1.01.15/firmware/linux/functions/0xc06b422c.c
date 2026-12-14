@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、__ipv6_addr_type 的调用。
+// 功能：处理MLDv1组报告：解析组地址并在idev的mc_list定位对应组，删除其延迟定时器以抑制本端重复报告。
 // 名称：igmp6_event_report
 // 地址：0xc06b422c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toUInt、QPixmap::QPixmap 的调用。
+// 功能：ChargeWidget::itemChange：当 GraphicsItemChange 类型为 2 且 QVariant::toUInt()==0 时，从当前 pixmap 取 colorTable 重设 this+0xec 的调色板（mode 3 时写 +0x100=3），输出调试日志，最后调用 QGraphicsItem::itemChange 基类实现。
 // 名称：itemChange
 // 地址：0x17e430
 // 组件：libdashclustoractivity.so

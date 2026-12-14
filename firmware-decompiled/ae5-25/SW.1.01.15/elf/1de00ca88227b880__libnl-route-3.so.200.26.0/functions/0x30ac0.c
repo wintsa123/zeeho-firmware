@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_link_is_bridge、__assert_fail 的调用。
+// 功能：实现 rtnl_link_bridge_pvid：中止执行流程或报告断言失败；调用 rtnl_link_is_bridge、fprintf、__assert_fail，使用字符串 "APPLICATION BUG: %s:%d:%s: %s "，根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_link_bridge_pvid
 // 地址：0x30ac0
 // 组件：libnl-route-3.so.200.26.0

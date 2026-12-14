@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：进程入口：构造 iostream 静态对象并向 __aeabi_atexit 注册其析构，随后取 OTAControl 单例保存到全局 g_ota。
 // 名称：entry
 // 地址：0x30638
 // 组件：libapis.so.1.0.0

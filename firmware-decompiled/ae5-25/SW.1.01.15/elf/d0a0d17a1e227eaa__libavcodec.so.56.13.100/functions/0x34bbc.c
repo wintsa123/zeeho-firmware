@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 thunk_FUN_0027df94、FUN_0027dfec、FUN_003435e0、FUN_000412e0、FUN_00041368，使用字符串 "Unsupported codec %d "，并访问全局量 LAB_00034c96，按多分支选择处理路径。
 // 名称：FUN_00034bbc
 // 地址：0x34bbc
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、shmem_recalc_inode 的调用。
+// 功能：shmem 内存取消记账：释放时递减 sb_info 已用页数并同步 inode 页数。
 // 名称：shmem_uncharge
 // 地址：0xc0473784
 // 组件：Linux

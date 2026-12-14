@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_hint_unique_pos、_Rb_tree_iterator 的调用。
+// 功能：在 set<string>（_Identity 节点）中通过 _Alloc_node 唯一插入一个 const string 副本：查找插入位置，重复则不插入，返回现有或新元素迭代器。
 // 名称：_M_insert_unique_<std::__cxx11::string_const&,std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_Alloc_node>
 // 地址：0x3c4ada
 // 组件：libaws-cpp-sdk-core.so

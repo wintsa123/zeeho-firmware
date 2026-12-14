@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：hashtable 的 emplace 入口：把构造 pair 的参数转给 _Hashtable::_M_emplace，返回节点迭代器与布尔插入结果。
 // 名称：emplace<std::pair<Aws::Crt::basic_string_view<char,std::char_traits<char>>,std::vector<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>>>
 // 地址：0x3f40e8
 // 组件：libaws-cpp-sdk-core.so

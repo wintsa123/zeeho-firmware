@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::focusNextPrevChild 的调用。
+// 功能：实现 focusNextPrevChild：处理相关业务逻辑；调用 QGraphicsView::focusNextPrevChild、QWidget::focusNextPrevChild，返回处理结果。
 // 名称：focusNextPrevChild
 // 地址：0x4197c0dc
 // 组件：libQt5Widgets.so.5.3.2

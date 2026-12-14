@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：校验握手消息长度小于 256 且消息类型在合法枚举范围内
 // 名称：FUN_004abfd8
 // 地址：0x4abfd8
 // 组件：libaws-cpp-sdk-core.so

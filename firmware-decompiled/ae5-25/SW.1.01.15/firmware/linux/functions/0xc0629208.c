@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtmsg_ifinfo、call_netdevice_notifiers_info 的调用。
+// 功能：设备 flags 变更后统一通知：对比新旧 flags，需要时发送 rtnetlink 接口消息，并按 UP/DOWN 或 CHANGE 事件调用 NETDEV 通知链。
 // 名称：__dev_notify_flags
 // 地址：0xc0629208
 // 组件：Linux

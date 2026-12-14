@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 ENGINE_set_RSA：设置、写入或发送数据；读写参数对象字段，返回处理结果。
 // 名称：ENGINE_set_RSA
 // 地址：0xff7a0
 // 组件：libcrypto.so.1.1

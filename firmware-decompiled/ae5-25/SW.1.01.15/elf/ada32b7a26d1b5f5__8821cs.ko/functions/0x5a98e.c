@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 p2p_protocol_wk_cmd、printk 的调用。
+// 功能：实现 pre_tx_scan_timer_process：解析输入并执行相应处理流程；调用 p2p_protocol_wk_cmd、printk、__local_bh_enable_ip，使用字符串 "%s%sRTW: [%s] p2p_state is %d, ignore!! "，根据条件分支处理，读写参数对象字段。
 // 名称：pre_tx_scan_timer_process
 // 地址：0x5a98e
 // 组件：8821cs.ko

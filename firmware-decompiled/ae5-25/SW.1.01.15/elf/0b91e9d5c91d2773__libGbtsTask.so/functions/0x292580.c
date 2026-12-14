@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrStrDup、strrchr 的调用。
+// 功能：实现 CsrDirFindFirst：查询、读取或获取所需数据；调用 CsrStrDup、strrchr、CsrPmemAlloc、strlen、strncpy，操作全局量 LAB_00292624、LAB_00292660，根据条件分支处理。
 // 名称：CsrDirFindFirst
 // 地址：0x292580
 // 组件：libGbtsTask.so

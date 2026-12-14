@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIconLoader::instance、QIconLoader::themeSearchPaths 的调用。
+// 功能：实现 themeSearchPaths：查询、读取或获取所需数据；调用 QIcon::themeSearchPaths、QIconLoader::instance、QIconLoader::themeSearchPaths，返回处理结果。
 // 名称：themeSearchPaths
 // 地址：0x41b0031a
 // 组件：libQt5Gui.so.5.3.2

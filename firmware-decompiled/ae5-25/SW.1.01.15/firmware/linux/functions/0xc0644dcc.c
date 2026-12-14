@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、__kmalloc 的调用。
+// 功能：u32 节点创建/修改/删除入口：解析 nlattr，按句柄区分 hnode 与 knode，复制旧选择器并分配新节点，调用 u32_set_parms 填充参数与动作，必要时分配 hash 桶并重挂 knode，最后更新硬件卸载并用 call_rcu_sched 发布。
 // 名称：u32_change
 // 地址：0xc0644dcc
 // 组件：Linux

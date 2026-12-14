@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_trylock、speed_show_part_0 的调用。
+// 功能：sysfs 读取双工模式 duplex：rtnl 锁保护且 netif_running 时调用 __ethtool_get_link_ksettings，按 duplex 值输出 half/full/unknown，否则返回 -EINVAL。
 // 名称：duplex_show
 // 地址：0xc063b4c4
 // 组件：Linux

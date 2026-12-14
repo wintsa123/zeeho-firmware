@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、register_net_sysctl 的调用。
+// 功能：初始化网络命名空间的 IPv4 xfrm 配置：拷贝配置模板并清零相关计数，再注册 net/ipv4 下的 xfrm sysctl 表。
 // 名称：xfrm4_net_init
 // 地址：0xc07f1844
 // 组件：Linux

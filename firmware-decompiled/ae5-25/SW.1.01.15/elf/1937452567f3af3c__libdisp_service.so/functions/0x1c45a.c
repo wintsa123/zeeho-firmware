@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。
+// 功能：实现 EnableOsdScaling：初始化、分配或创建对象并建立所需关联；调用 BpDispControl::EnableOsdScaling、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
 // 名称：EnableOsdScaling
 // 地址：0x1c45a
 // 组件：libdisp_service.so

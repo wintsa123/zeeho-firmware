@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_power_cycle 的调用。
+// 功能：实现 mmc_sd_reset：清理、释放相关资源或注销对象；调用 mmc_power_cycle、FUN_00016564，读写参数对象字段。
 // 名称：mmc_sd_reset
 // 地址：0x16a7c
 // 组件：mmc_core.ko

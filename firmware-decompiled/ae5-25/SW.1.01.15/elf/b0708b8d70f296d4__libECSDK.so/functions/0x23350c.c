@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_POINT_dbl、EC_POINT_is_at_infinity 的调用。
+// 功能：实现 ec_GFp_simple_add：设置、写入或发送数据；调用 EC_POINT_dbl、EC_POINT_is_at_infinity、EC_POINT_copy、BN_CTX_new、BN_CTX_start，操作全局量 LAB_002336a8、LAB_002337f8，根据条件分支处理，读写参数对象字段。
 // 名称：ec_GFp_simple_add
 // 地址：0x23350c
 // 组件：libECSDK.so

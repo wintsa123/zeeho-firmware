@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、strchr 的调用。
+// 功能：读取网络接口名：rtnl_lock 下检查设备名，空名或含 % 格式占位符时用 (unnamed net_device) 代替，strlcpy 到输出缓冲，rtnl_unlock 后返回字符串长度。
 // 名称：gether_get_ifname
 // 地址：0xc05de1b4
 // 组件：Linux

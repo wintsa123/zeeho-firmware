@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::streambuf::pptr、allocator 的调用。
+// 功能：返回从缓冲起始到当前 put 指针的字符串拷贝（str() 的 std::string 版本）。
 // 名称：str[abi:cxx11]
 // 地址：0x3928e8
 // 组件：libaws-cpp-sdk-core.so

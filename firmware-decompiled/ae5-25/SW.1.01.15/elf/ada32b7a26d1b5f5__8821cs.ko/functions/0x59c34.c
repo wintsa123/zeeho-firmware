@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_list_insert_tail、__local_bh_enable_ip 的调用。
+// 功能：实现 enqueue_pending_xmitbuf：设置、写入或发送数据；调用 rtw_list_insert_tail、__local_bh_enable_ip、_rtw_up_sema，读写参数对象字段。
 // 名称：enqueue_pending_xmitbuf
 // 地址：0x59c34
 // 组件：8821cs.ko

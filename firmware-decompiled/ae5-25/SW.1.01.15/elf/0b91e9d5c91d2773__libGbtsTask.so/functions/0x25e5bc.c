@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0025db38。
+// 功能：实现 dm_sm_unregister_device_record：清理、释放相关资源或注销对象；调用 FUN_0025db38、__stack_chk_fail，根据条件分支处理，包含循环遍历。
 // 名称：dm_sm_unregister_device_record
 // 地址：0x25e5bc
 // 组件：libGbtsTask.so

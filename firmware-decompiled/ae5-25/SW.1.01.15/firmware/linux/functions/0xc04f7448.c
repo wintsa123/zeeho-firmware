@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_do_endian_s32、strncmp 的调用。
+// 功能：在 nval 属性区查找指定名称的条目：读取条目长度字段做端序转换后与名称做 strncmp，未命中则按条目长度前进到下一项，找到返回条目偏移并输出长度，未找到返回 -ENOENT(0xffffffc3)。
 // 名称：nval_find
 // 地址：0xc04f7448
 // 组件：Linux

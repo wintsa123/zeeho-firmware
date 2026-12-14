@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_5 分派处理分支。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00020a34、FUN_0009d848、FUN_0009d640、FUN_0009d74c、FUN_0009d792，使用字符串 "DFS-RADAR-DETECTED freq=%d ht_enabled=%d chan…"，并访问全局量 LAB_0009e196，按多分支选择处理路径。
 // 名称：FUN_0009e0f0
 // 地址：0x9e0f0
 // 组件：wpa_supplicant

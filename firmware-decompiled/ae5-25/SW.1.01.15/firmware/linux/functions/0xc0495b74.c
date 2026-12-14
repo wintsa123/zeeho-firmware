@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：记录 exec 参数字符串总大小：把新旧 arg_pages 差值累加到当前进程 signal_struct 的 arg 统计，并更新 mm 记录
 // 名称：acct_arg_size
 // 地址：0xc0495b74
 // 组件：Linux

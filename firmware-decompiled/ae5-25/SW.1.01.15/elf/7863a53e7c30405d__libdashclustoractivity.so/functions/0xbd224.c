@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::arg 的调用。
+// 功能：QString::arg(int,int,int,QChar) 的薄跳板：直接调用 ::QString::arg 后原样返回输出参数。
 // 名称：arg
 // 地址：0xbd224
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_zeroed_page、free_pages 的调用。
+// 功能：初始化 simple_transaction：写入长度须小于 0xffc 否则返回 -EFBIG(-0x1b)；get_zeroed_page 分配一页（前 4 字节存长度），若 file->private_data 已存在则释放新页并返回 -EBUSY(-0x10)；保存页指针后从用户拷贝 param_3 字节到 page+4，拷贝失败补零并返回 -EFAULT(-0xe)，成功返回数据区指针。
 // 名称：simple_transaction_get
 // 地址：0xc04aaaac
 // 组件：Linux

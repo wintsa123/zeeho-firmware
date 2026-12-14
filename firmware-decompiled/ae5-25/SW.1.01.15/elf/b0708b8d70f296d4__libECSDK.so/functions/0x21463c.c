@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BASIC_CONSTRAINTS_new、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BASIC_CONSTRAINTS_new、ERR_put_error、sk_num、sk_value、X509V3_get_value_bool，使用字符串 "v3_bcons.c"，并访问全局量 LAB_0021468e，根据条件分支处理。
 // 名称：FUN_0021463c
 // 地址：0x21463c
 // 组件：libECSDK.so

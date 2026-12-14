@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_ldisc_ref、tty_ldisc_deref 的调用。
+// 功能：唤醒 tty 写者：若线路规程提供 write_wakeup 回调则调用，随后唤醒 tty->write_wait 队列
 // 名称：tty_wakeup
 // 地址：0xc05515a8
 // 组件：Linux

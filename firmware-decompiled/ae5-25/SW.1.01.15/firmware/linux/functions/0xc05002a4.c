@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_user_4 的调用。
+// 功能：keyring 读取迭代器：对 assoc_array 中每个 key 用 __put_user 把 key_serial_t 序列号写入用户提供的数组。
 // 名称：keyring_read_iterator
 // 地址：0xc05002a4
 // 组件：Linux

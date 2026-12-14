@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、skb_get_data 的调用。
+// 功能：实现 hci_h5_int_read_data：查询、读取或获取所需数据；调用 FUN_0001c3a0、bw_debug、skb_get_data、skb_get_data_length、memcpy，使用字符串 "hci_h5_int_read_data need_size = %d"，并访问全局量 DAT_00048e28，根据条件分支处理。
 // 名称：hci_h5_int_read_data
 // 地址：0x1c9ac
 // 组件：librtkvnd.so

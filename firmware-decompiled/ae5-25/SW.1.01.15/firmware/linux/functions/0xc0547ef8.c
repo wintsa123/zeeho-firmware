@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpiod_get_array 的调用。
+// 功能：调用 gpiod_get_array 获取可选 GPIO 描述符数组，-ENOENT 时转为 NULL。
 // 名称：gpiod_get_array_optional
 // 地址：0xc0547ef8
 // 组件：Linux

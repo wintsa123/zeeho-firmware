@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fput、kfree 的调用。
+// 功能：释放 shm 文件数据：对 shm_file_data->file 调用 fput，再 kfree 释放 shm_file_data。
 // 名称：shm_release
 // 地址：0xc04fe2a8
 // 组件：Linux

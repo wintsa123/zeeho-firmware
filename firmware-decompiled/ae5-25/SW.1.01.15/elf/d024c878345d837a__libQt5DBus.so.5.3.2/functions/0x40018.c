@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusMessage::arguments、QVariant::QVariant 的调用。
+// 功能：实现 argumentAt：处理相关业务逻辑；调用 QDBusPendingReplyData::argumentAt、FUN_0003f488、QDBusMessage::arguments、QVariant::QVariant、FUN_00022eda，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：argumentAt
 // 地址：0x40018
 // 组件：libQt5DBus.so.5.3.2

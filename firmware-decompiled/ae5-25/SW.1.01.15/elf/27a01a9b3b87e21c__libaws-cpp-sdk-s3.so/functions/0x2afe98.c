@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：实现 GetServiceSpecificParameters：查询、读取或获取所需数据；调用 Aws::Http::HttpRequest::GetServiceSpecificParameters、shared_ptr，返回处理结果。
 // 名称：GetServiceSpecificParameters
 // 地址：0x2afe98
 // 组件：libaws-cpp-sdk-s3.so

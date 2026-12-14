@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCursor::QCursor 的调用。
+// 功能：实现 cursor：处理相关业务逻辑；调用 QWindow::cursor、QCursor::QCursor，返回处理结果。
 // 名称：cursor
 // 地址：0x41ae530c
 // 组件：libQt5Gui.so.5.3.2

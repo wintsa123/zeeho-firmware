@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、__ctype_b_loc 的调用。
+// 功能：实现 _INIT_1：初始化、分配或创建对象并建立所需关联；调用 block、getenv、__ctype_b_loc、strncasecmp、FUN_00019fb0，使用字符串 "OMP_SCHEDULE"，并访问全局量 LAB_00018490，按多分支选择处理路径。
 // 名称：_INIT_1
 // 地址：0x18428
 // 组件：libgomp.so.1.0.0

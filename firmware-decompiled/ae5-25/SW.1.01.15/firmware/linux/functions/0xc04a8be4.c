@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：调用 inode 的 listxattr 处理函数：取 inode->i_op->listxattr，若为空或超级块未挂载（S_? 标志未置）则返回 0，否则间接调用并返回其结果
 // 名称：vfs_listxattr
 // 地址：0xc04a8be4
 // 组件：Linux

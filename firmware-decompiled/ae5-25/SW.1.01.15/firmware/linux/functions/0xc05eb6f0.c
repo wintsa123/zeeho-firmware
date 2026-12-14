@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的探测路径（i2c_device_probe），调用 dev_pm_set_wake_irq、dev_warn、dev_pm_domain_attach。
+// 功能：I2C 设备探测回调：要求驱动实现 probe 与 id_table，配置唤醒 IRQ 与电源域并按名称匹配 id_table，调用 driver->probe(client, id)；失败时解除电源域与唤醒 IRQ 并清理。
 // 名称：i2c_device_probe
 // 地址：0xc05eb6f0
 // 组件：Linux

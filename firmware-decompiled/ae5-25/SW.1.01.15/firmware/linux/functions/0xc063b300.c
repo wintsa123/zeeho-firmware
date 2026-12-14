@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var 的调用。
+// 功能：为网络设备生成 uevent 环境变量：添加 INTERFACE=<设备名>，成功后再添加 IFINDEX=<设备索引>。
 // 名称：netdev_uevent
 // 地址：0xc063b300
 // 组件：Linux

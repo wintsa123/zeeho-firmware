@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、AACGetNextFrame 的调用。
+// 功能：实现 AACGetLatmPacket：查询、读取或获取所需数据；调用 CsrPmemFree、AACGetNextFrame、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "no more frames left - returning 0 length! "，并访问全局量 DAT_0047b230，根据条件分支处理。
 // 名称：AACGetLatmPacket
 // 地址：0x115264
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_shash_digest、warn_slowpath_null 的调用。
+// 功能：shash 实现 ahash 的 digest：处理输入 sg 可能非对齐或分散的情况，逐段 copy/update 后完成散列。
 // 名称：shash_ahash_digest
 // 地址：0xc050946c
 // 组件：Linux

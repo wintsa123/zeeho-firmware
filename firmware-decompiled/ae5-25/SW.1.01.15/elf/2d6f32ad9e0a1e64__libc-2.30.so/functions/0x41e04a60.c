@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fgets_unlocked、strchr 的调用。
+// 功能：实现 getmntent_r：处理相关业务逻辑；调用 fgets_unlocked、strchr、strspn、strsep、FUN_41e04974，使用字符串 "\t"，并访问全局量 LAB_41e04ab8，根据条件分支处理。
 // 名称：getmntent_r
 // 地址：0x41e04a60
 // 组件：libc-2.30.so

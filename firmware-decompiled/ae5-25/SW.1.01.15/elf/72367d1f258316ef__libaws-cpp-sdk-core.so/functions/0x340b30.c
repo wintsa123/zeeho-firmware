@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetTimeStruct 的调用。
+// 功能：DateTime::GetYear：调用 GetTimeStruct 获取 tm，返回 tm_year + 1900 表示的公元年份。
 // 名称：GetYear
 // 地址：0x340b30
 // 组件：libaws-cpp-sdk-core.so

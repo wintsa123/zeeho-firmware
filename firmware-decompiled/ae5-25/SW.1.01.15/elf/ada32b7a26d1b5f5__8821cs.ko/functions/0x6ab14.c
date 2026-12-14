@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：实现 rtw_os_recv_select_queue：查询、读取或获取所需数据；操作全局量 DAT_0011c1b0，根据条件分支处理，读写参数对象字段，使用常量 0x800。
 // 名称：rtw_os_recv_select_queue
 // 地址：0x6ab14
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::GetTestCase 的调用。
+// 功能：按索引返回测试套件（兼容 TestCase 命名的委托接口）。
 // 名称：GetTestCase
 // 地址：0xb4088
 // 组件：libtesting-resources.so

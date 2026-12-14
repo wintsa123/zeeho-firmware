@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、asprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getenv、asprintf、umask、FUN_0002a264、free，使用字符串 "TMPDIR"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002a270
 // 地址：0x2a270
 // 组件：libblkid.so.1.1.0

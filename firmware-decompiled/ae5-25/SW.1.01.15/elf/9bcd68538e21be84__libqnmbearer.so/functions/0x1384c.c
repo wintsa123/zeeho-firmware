@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00012fc4、operator_delete、QObject::~QObject，操作全局量 PTR_LAB_000170b0_1_00029d20，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001384c
 // 地址：0x1384c
 // 组件：libqnmbearer.so

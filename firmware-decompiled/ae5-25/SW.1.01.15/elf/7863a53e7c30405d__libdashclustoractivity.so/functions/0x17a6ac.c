@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、QRinput_new2 的调用。
+// 功能：QRcode_encodeData 辅助：创建 QRinput（空数据自动选版本或 MQR），以模式 2（8位字节）追加原始数据，调用 QRcode_encodeInput 并释放输入。
 // 名称：FUN_0017a6ac
 // 地址：0x17a6ac
 // 组件：libdashclustoractivity.so

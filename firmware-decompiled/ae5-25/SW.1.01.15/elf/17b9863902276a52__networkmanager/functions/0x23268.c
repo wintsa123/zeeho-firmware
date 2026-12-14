@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::SortedVectorImpl、pthread_mutex_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::SortedVectorImpl::SortedVectorImpl、pthread_mutex_init、FUN_00017c9c、android::VectorImpl::clear、FUN_00017d80，使用字符串 "DhcpController"，并访问全局量 PTR_FUN_00022f38_1_0003ede8，读写参数对象字段。
 // 名称：FUN_00023268
 // 地址：0x23268
 // 组件：networkmanager

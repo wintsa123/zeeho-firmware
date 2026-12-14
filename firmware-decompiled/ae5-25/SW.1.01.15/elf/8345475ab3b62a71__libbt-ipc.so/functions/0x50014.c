@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：解析 vCard 参数中的 ENCODING 字段，识别8BIT 与 QUOTED-PRINTABLE 并返回编码类型。
 // 名称：FUN_00050014
 // 地址：0x50014
 // 组件：libbt-ipc.so

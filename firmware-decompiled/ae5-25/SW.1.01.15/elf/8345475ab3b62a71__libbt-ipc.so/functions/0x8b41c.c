@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：初始化二元延迟估计器：清零历史数组，把延迟值和状态置为初始哨兵值。
 // 名称：WebRtc_InitBinaryDelayEstimator
 // 地址：0x8b41c
 // 组件：libbt-ipc.so

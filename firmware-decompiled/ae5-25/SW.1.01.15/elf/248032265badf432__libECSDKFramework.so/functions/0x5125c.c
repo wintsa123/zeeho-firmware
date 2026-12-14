@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 entry 的调用。
+// 功能：校验 ECVariant 动态类型后提取 std::string 载荷，类型不符抛出转换异常。
 // 名称：ecVarCast<std::__cxx11::string>
 // 地址：0x5125c
 // 组件：libECSDKFramework.so

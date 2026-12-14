@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateSerializeWithCachedSizes：转换、编码或序列化数据；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateSerializeWithCachedSizes、google::protobuf::io::Printer::Print、$classname$::SerializeWithCachedSizes、google::protobuf::io::Printer::Indent、GenerateS…
 // 名称：GenerateSerializeWithCachedSizes
 // 地址：0x4c530
 // 组件：libprotoc.so.8.0.0

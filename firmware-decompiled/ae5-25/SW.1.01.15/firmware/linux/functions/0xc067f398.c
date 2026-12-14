@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_trie_get_next 的调用。
+// 功能：/proc/net/fib_trie遍历推进：根据当前节点找下一个trie节点，失败则结束并置位置。
 // 名称：fib_trie_seq_next
 // 地址：0xc067f398
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、syscall 的调用。
+// 功能：实现 gcoOS_BinaryTrace：输出日志或调试信息；调用 getpid、syscall、strlen、memcpy、FUN_00035904，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：gcoOS_BinaryTrace
 // 地址：0x35908
 // 组件：libGAL.so

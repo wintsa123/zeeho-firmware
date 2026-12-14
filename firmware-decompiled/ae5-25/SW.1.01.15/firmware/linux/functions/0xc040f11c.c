@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：CPU 架构未知时的异常路径：通过 software_udf 触发未定义指令陷入
 // 名称：cpu_architecture.part.0
 // 地址：0xc040f11c
 // 组件：Linux

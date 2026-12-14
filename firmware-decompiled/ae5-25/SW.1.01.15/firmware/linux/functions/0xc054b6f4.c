@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_to_user 的调用。
+// 功能：把内核调色板拷贝给用户：比较源 cmap 与用户提供的红绿蓝/透明索引窗口，裁剪出交集，若不相交返回 -EINVAL；对红、绿、蓝三通道按交集偏移分别 arm_copy_to_user，任一失败返回 -EFAULT；若源与用户均提供 transp 数组则再复制透明通道，成功返回 0。
 // 名称：fb_cmap_to_user
 // 地址：0xc054b6f4
 // 组件：Linux

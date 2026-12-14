@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 S3ExpressIdentity::getAccessKeyId_abi_cxx11_、S3ExpressIdentity::getSecretKeyId_abi_cxx11_ 的调用。
+// 功能：实现 GetCredentials：查询、读取或获取所需数据；调用 Aws::S3::S3ExpressSigner::GetCredentials、S3ExpressIdentity::getAccessKeyId_abi_cxx11_、S3ExpressIdentity::getSecretKeyId_abi_cxx11_、Auth::AWSCredentials::AWSCredentials、S3ExpressIdentity::~S3ExpressIdentity，返回处理结果。
 // 名称：GetCredentials
 // 地址：0x1ca9cc
 // 组件：libaws-cpp-sdk-s3.so

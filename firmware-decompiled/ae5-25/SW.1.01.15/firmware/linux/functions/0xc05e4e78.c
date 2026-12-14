@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的释放路径（__input_release_device），调用 synchronize_sched。
+// 功能：释放输入设备打开引用：递减打开计数并清理 grab 关联，必要时调用 dev->close 回调。
 // 名称：__input_release_device
 // 地址：0xc05e4e78
 // 组件：Linux

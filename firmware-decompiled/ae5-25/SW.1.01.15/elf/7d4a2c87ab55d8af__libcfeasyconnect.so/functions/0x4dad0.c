@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardBottomBar::NewWeatherImg：若天气图标项存在，将其加入场景并定位到 (789,544)。
 // 名称：NewWeatherImg
 // 地址：0x4dad0
 // 组件：libcfeasyconnect.so

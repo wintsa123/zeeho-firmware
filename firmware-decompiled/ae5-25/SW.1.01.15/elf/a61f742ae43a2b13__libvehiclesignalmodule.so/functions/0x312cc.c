@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap、_Function_base 的调用。
+// 功能：用 const 左值 std::function 设置 AmazonWebServiceRequest 的数据接收回调（成员偏移 +0x2c）：先克隆形参、再交换到成员并析构临时对象。
 // 名称：SetDataReceivedEventHandler
 // 地址：0x312cc
 // 组件：libvehiclesignalmodule.so

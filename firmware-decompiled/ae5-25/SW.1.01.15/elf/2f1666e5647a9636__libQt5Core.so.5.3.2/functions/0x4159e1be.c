@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 methodOffset 的调用。
+// 功能：实现 indexOfMethod：处理相关业务逻辑；调用 QMetaObject::indexOfMethod、FUN_4159f1dc、FUN_4159cfe0、FUN_4159cdca、methodOffset，根据条件分支处理，返回处理结果。
 // 名称：indexOfMethod
 // 地址：0x4159e1be
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_unix_gc、__memzero 的调用。
+// 功能：unix 数据报发送：解析地址与 SCM，查找对端，处理非阻塞/断开/缓冲满，入队或返回错误。
 // 名称：unix_dgram_sendmsg
 // 地址：0xc0696ad4
 // 组件：Linux

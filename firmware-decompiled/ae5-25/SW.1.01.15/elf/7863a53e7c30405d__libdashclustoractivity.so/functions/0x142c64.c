@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：时间设置模式加操作：操作码置 1 后调用虚函数并恢复为 0。
 // 名称：ModeaddOperator
 // 地址：0x142c64
 // 组件：libdashclustoractivity.so

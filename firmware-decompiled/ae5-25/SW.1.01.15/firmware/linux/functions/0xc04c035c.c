@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_setlease、lease_alloc 的调用。
+// 功能：处理 F_SETLEASE 设置文件租约：cmd==F_UNLCK(2) 时直接 vfs_setlease(file,2,0,&fl) 返回；否则 lease_alloc(file,cmd) 分配租约，返回错误（高于 -4095 判定）则原样返回；接着 fasync_alloc 分配异步通知结构，失败则 locks_free_lock 并返回 -ENOMEM(0xfffffff4)；成功设置 fasync+4=param_1（fd），调用 vfs_setlease(file,cmd,&lease_ptr,&fasync_ptr)，之后对未被内核接管的 lease 调 locks_free_lock、对残留 fasync 调 fasync_free；返回 vfs_setlease 结果
 // 名称：fcntl_setlease
 // 地址：0xc04c035c
 // 组件：Linux

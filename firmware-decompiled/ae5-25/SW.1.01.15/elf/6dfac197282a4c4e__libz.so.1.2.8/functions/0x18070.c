@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、CARRY4 的调用。
+// 功能：实现 gzwrite：处理相关业务逻辑；调用 FUN_0001736c、FUN_00017e94、FUN_00017ff8、memcpy、CARRY4，使用字符串 "requested length does not fit in int"，根据条件分支处理，包含循环遍历。
 // 名称：gzwrite
 // 地址：0x18070
 // 组件：libz.so.1.2.8

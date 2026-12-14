@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 le_central_get_state、bd_addr_to_str 的调用。
+// 功能：获取 BLE GATT 连接状态：把 le_central 状态映射为 0/1/2 写入输出参数并记录地址日志。
 // 名称：BleGattMgr_getConnectionState
 // 地址：0x37fd0
 // 组件：libbt-ipc.so

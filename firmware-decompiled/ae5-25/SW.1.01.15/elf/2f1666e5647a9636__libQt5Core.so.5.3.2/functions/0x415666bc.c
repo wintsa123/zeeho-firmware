@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl 的调用。
+// 功能：实现 fromStringList：处理相关业务逻辑；调用 block、QUrl::fromStringList、FUN_415676aa、FUN_414e5ca0、QUrl，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：fromStringList
 // 地址：0x415666bc
 // 组件：libQt5Core.so.5.3.2

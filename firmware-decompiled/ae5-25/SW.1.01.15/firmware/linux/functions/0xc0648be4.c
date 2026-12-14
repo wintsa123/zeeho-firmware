@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、up_read 的调用。
+// 功能：generic netlink 组播绑定检查：读锁下遍历各家族 mcast_groups 查找对应组，在 init_net 或允许 netns 的家族上调用其 mcast_bind 回调并返回结果，默认返回 -ENOENT。
 // 名称：genl_bind
 // 地址：0xc0648be4
 // 组件：Linux

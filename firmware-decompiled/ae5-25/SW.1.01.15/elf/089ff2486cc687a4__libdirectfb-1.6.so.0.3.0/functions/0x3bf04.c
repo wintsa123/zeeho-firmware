@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_gfxcard_batchstretchblit、gStretchBlit 的调用。
+// 功能：实现 StretchBlit：处理相关业务逻辑；调用 DirectFB::IGraphicsState_Real::StretchBlit、dfb_gfxcard_batchstretchblit、FUN_0003b6f8、gStretchBlit、direct_messages_once，使用字符串 "StretchBlit"，并访问全局量 DAT_000bf545，根据条件分支处理。
 // 名称：StretchBlit
 // 地址：0x3bf04
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_erase、call_rcu_sched 的调用。
+// 功能：销毁速率估计器：在全局红黑树中按 bstats/rate_est 找到节点并 rb_erase 摘除，通过 call_rcu_sched 延迟释放该节点。
 // 名称：gen_kill_estimator
 // 地址：0xc0621d3c
 // 组件：Linux

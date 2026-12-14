@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、get 的调用。
+// 功能：Array<CryptoBuffer>::GetItem(unsigned int)：断言 index < m_size 后按每元素 12 字节步长返回 CryptoBuffer 引用。
 // 名称：GetItem
 // 地址：0x33e038
 // 组件：libaws-cpp-sdk-core.so

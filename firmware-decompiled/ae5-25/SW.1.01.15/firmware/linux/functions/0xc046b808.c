@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：将页加入 LRU 缓存：处理 PG_unevictable 与 LRU 状态，通过 pagevec_lru_move_fn 入队。
 // 名称：__lru_cache_add
 // 地址：0xc046b808
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DMA的分配路径（dma_alloc_from_contiguous），调用 cma_alloc。
+// 功能：从 CMA 连续内存区域分配指定大小和阶数的物理连续页面，返回虚拟地址。
 // 名称：dma_alloc_from_contiguous
 // 地址：0xc05890dc
 // 组件：Linux

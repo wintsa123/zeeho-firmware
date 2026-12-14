@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsNumber、__aeabi_d2lz 的调用。
+// 功能：DocumentView::IsIntegerType() const：先要求节点为 cJSON 数字，再把数值与字符串形式做整数转换一致性校验，判断是否为整数类型。
 // 名称：IsIntegerType
 // 地址：0x346fd0
 // 组件：libaws-cpp-sdk-core.so

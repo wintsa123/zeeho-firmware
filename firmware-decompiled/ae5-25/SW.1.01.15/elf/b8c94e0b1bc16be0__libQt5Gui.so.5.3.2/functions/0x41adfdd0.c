@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QScreen::devicePixelRatio 的调用。
+// 功能：实现 devicePixelRatio：处理相关业务逻辑；调用 QGuiApplication::devicePixelRatio、FUN_41ae3b36、FUN_41ae367a、QScreen::devicePixelRatio、FUN_41add18c，操作全局量 DAT_41bfa89c，根据条件分支处理，包含循环遍历。
 // 名称：devicePixelRatio
 // 地址：0x41adfdd0
 // 组件：libQt5Gui.so.5.3.2

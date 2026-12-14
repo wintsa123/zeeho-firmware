@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetObjectByUrlRequest::GetObjectByUrlRequest、GetObjectByUrlRequest 的调用。
+// 功能：实现 GetObjectByUrl：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetObjectByUrl、FUN_0017cf3a、GetObjectByUrlRequest::GetObjectByUrlRequest、FUN_0018e874、GetObjectByUrlRequest::~GetObjectByUrlRequest，返回处理结果。
 // 名称：GetObjectByUrl
 // 地址：0x170ff2
 // 组件：libalibabacloud-oss-cpp-sdk.so

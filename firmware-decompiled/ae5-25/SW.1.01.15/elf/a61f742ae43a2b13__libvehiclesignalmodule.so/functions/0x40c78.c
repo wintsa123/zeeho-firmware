@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logctrl::createDialog、ExclusiveAccess 的调用。
+// 功能：分发日志控件相关消息：无消息类型时按子类型弹出日志对话框、带原因对话框或更新上传进度；类型 10 时在回调匹配 uploadProgerss 且上下文为空的情况下把 *param_4 清零。
 // 名称：FUN_00040c78
 // 地址：0x40c78
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nfnetlink_unicast、__nlmsg_put 的调用。
+// 功能：发送 nfulnl 实例累积的日志 skb：若 qlen>1 则先用 __nlmsg_put 追加 NLMSG_DONE(3) 结束消息，再 nfnetlink_unicast 发给用户态；skb 状态异常时打印 bad nlskb size 告警并 kfree_skb，最后清空 skb 指针与 qlen。
 // 名称：__nfulnl_send
 // 地址：0xc064c4ec
 // 组件：Linux

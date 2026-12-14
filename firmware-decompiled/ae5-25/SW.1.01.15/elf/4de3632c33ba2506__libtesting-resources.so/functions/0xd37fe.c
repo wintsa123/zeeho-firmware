@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对可平凡拷贝的 int 区间调用 std::copy 搬入未初始化目标并返回尾指针（源为 move_iterator<int*>）。
 // 名称：__uninit_copy<std::move_iterator<int*>,int*>
 // 地址：0xd37fe
 // 组件：libtesting-resources.so

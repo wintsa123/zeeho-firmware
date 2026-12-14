@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 SerializePayload[abi:cxx11]：转换、编码或序列化数据；调用 Aws::S3::Model::PutBucketRequestPaymentRequest::SerializePayload_abi_cxx11_、allocator、std::__cxx11::string::string、Aws::Utils::Xml::XmlDocument::CreateWithRootNode、std::__cxx11::string::~string，使用字符串 "RequestPay…
 // 名称：SerializePayload[abi:cxx11]
 // 地址：0x20fa60
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xd8fc 处的操作。
+// 功能：启用或禁用 AEC 延迟校正并设置对应滤波器通道数。
 // 名称：WebRtcAec_enable_delay_correction
 // 地址：0x84ef4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_get_string），调用 usb_control_msg。
+// 功能：发送 GET_DESCRIPTOR(STRING) 控制请求读取字符串描述符，校验返回描述符类型为 3，最多重试 3 次。
 // 名称：usb_get_string
 // 地址：0xc05c1c5c
 // 组件：Linux

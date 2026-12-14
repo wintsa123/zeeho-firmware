@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：中止 FUSE 连接：清 connected/blocked 状态并置已中止，终止 fiq 的待处理与中断队列、背景队列中的请求，遍历等待队列完成清理并唤醒等待者。
 // 名称：fuse_abort_conn.part.0
 // 地址：0xc04df9a0
 // 组件：Linux

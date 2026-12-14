@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：proc 输入设备文件轮询：调用 proc 轮询回调并比较事件序号，变化时返回 POLLIN 重新输出。
 // 名称：input_proc_devices_poll
 // 地址：0xc05e4c60
 // 组件：Linux

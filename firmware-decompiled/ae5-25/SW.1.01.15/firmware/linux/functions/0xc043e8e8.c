@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的标记路径（irq_mark_irq），调用 mutex_lock、bitmap_set、mutex_unlock。
+// 功能：标记 IRQ 位图：mutex_lock 后直接用 bitmap_set 置位指定 IRQ 号并解锁。
 // 名称：irq_mark_irq
 // 地址：0xc043e8e8
 // 组件：Linux

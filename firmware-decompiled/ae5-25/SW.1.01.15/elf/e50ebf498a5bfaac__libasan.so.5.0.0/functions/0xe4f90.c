@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e4f68、FUN_000e4d00、FUN_000ed6e4，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_00189ac0，根据条件分支处理。
 // 名称：FUN_000e4f90
 // 地址：0xe4f90
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：重建 netlink 协议表的监听组位图：遍历该协议下所有已订阅 socket，把各自 groups 位图按字或合并进 table->listeners，供广播发送时快速判断某组是否有订阅者。
 // 名称：netlink_update_listeners
 // 地址：0xc06458cc
 // 组件：Linux

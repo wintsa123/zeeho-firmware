@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的禁用路径（usb_disable_device），调用 remove_intf_ep_devs、device_del、put_device。
+// 功能：禁用设备：移除配置下接口的 sysfs 设备、关闭 LPM，按 skip_ep0 范围冲刷并禁用全部端点，并释放 HCD 带宽。
 // 名称：usb_disable_device
 // 地址：0xc05c2a9c
 // 组件：Linux

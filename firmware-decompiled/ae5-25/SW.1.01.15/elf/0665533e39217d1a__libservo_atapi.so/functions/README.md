@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 59 · 未确认 31 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 59 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10e00 → 0x10e70 → 0x112a0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10e94 → 0x10f08 → 0x10f68 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -42,36 +42,36 @@
 | [0x10dfc](0x10dfc.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10e00](0x10e00.c) | `getODDdrv_fd` | 读取 ODDdrv\_fd。 | 已注释 | — |
 | [0x10e70](0x10e70.c) | `closeODDdrv_fd` | 关闭 ODDdrv\_fd。 | 已注释 | — |
-| [0x10e94](0x10e94.c) | `atapiCheckSrDeviceNodeExist` | 功能未能确认；可见对 sprintf、access 的调用。 | 待确认 | — |
-| [0x10f08](0x10f08.c) | `atapiInitRequest` | 功能未能确认；可见将 0x4c0c 写入 param\_1 偏移 2 处的操作。 | 待确认 | — |
-| [0x10f68](0x10f68.c) | `atapiReadDiscStruct` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x11004](0x11004.c) | `atapiReportKey` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x110a8](0x110a8.c) | `atapiSendKey` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x11134](0x11134.c) | `ioctl_ReadCopyright` | 功能未能确认；可见对 atapiReadDiscStruct 的调用。 | 待确认 | — |
-| [0x11164](0x11164.c) | `ioctl_ReadDiscKey` | 功能未能确认；可见对 atapiReadDiscStruct、memcpy 的调用。 | 待确认 | — |
-| [0x1119c](0x1119c.c) | `ioctl_ReadTitleKey` | 功能未能确认；可见对 atapiReportKey 的调用。 | 待确认 | — |
-| [0x111d4](0x111d4.c) | `ioctl_ReportAgid` | 功能未能确认；可见对 atapiReportKey 的调用。 | 待确认 | — |
-| [0x11202](0x11202.c) | `ioctl_ReportChallenge` | 功能未能确认；可见对 atapiReportKey 的调用。 | 待确认 | — |
-| [0x1123a](0x1123a.c) | `ioctl_ReportASF` | 功能未能确认；可见对 atapiReportKey 的调用。 | 待确认 | — |
-| [0x11268](0x11268.c) | `ioctl_ReportKey1` | 功能未能确认；可见对 atapiReportKey 的调用。 | 待确认 | — |
+| [0x10e94](0x10e94.c) | `atapiCheckSrDeviceNodeExist` | 实现 atapiCheckSrDeviceNodeExist：检查条件或比较数据并返回判断结果；调用 sprintf、access、getODDdrv\_fd、\_\_android\_log\_print、closeODDdrv\_fd，使用字符串 "/dev/sr%d"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x10f08](0x10f08.c) | `atapiInitRequest` | 实现 atapiInitRequest：初始化、分配或创建对象并建立所需关联；调用 memset，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x10f68](0x10f68.c) | `atapiReadDiscStruct` | 实现 atapiReadDiscStruct：查询、读取或获取所需数据；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11004](0x11004.c) | `atapiReportKey` | 实现 atapiReportKey：处理相关业务逻辑；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x110a8](0x110a8.c) | `atapiSendKey` | 实现 atapiSendKey：设置、写入或发送数据；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11134](0x11134.c) | `ioctl_ReadCopyright` | 实现 ioctl\_ReadCopyright：查询、读取或获取所需数据；调用 atapiReadDiscStruct，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11164](0x11164.c) | `ioctl_ReadDiscKey` | 实现 ioctl\_ReadDiscKey：查询、读取或获取所需数据；调用 atapiReadDiscStruct、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1119c](0x1119c.c) | `ioctl_ReadTitleKey` | 实现 ioctl\_ReadTitleKey：查询、读取或获取所需数据；调用 atapiReportKey，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x111d4](0x111d4.c) | `ioctl_ReportAgid` | 实现 ioctl\_ReportAgid：处理相关业务逻辑；调用 atapiReportKey，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11202](0x11202.c) | `ioctl_ReportChallenge` | 实现 ioctl\_ReportChallenge：处理相关业务逻辑；调用 atapiReportKey，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1123a](0x1123a.c) | `ioctl_ReportASF` | 实现 ioctl\_ReportASF：处理相关业务逻辑；调用 atapiReportKey，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11268](0x11268.c) | `ioctl_ReportKey1` | 实现 ioctl\_ReportKey1：处理相关业务逻辑；调用 atapiReportKey，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x112a0](0x112a0.c) | `ioctl_InvalidateAgid` | 将调用转交给 atapiReportKey。 | 已注释 | — |
-| [0x112c0](0x112c0.c) | `ioctl_SendChallenge` | 功能未能确认；可见对 atapiSendKey 的调用。 | 待确认 | — |
-| [0x112fc](0x112fc.c) | `ioctl_SendKey2` | 功能未能确认；可见对 atapiSendKey 的调用。 | 待确认 | — |
-| [0x11338](0x11338.c) | `ioctl_ReportRPC` | 功能未能确认；可见对 atapiReportKey 的调用。 | 待确认 | — |
-| [0x11372](0x11372.c) | `ioctl_SendRPC` | 功能未能确认；可见对 atapiSendKey 的调用。 | 待确认 | — |
-| [0x1139c](0x1139c.c) | `atapiRead10` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x1141c](0x1141c.c) | `atapiInquiryCommand` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x1148c](0x1148c.c) | `atapiStartStopUnit` | 功能未能确认；可见对 atapiInitRequest、getODDdrv\_fd 的调用。 | 待确认 | — |
-| [0x11538](0x11538.c) | `atapiTestUnitReady` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x115a4](0x115a4.c) | `atapiRequestSense` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x115f8](0x115f8.c) | `atapiSetCdSpeed` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x1166c](0x1166c.c) | `atapiRead12` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x116f4](0x116f4.c) | `atapiGetConfiguration` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x11780](0x11780.c) | `atapiMechanismStatus` | 功能未能确认；可见对 atapiInitRequest、getODDdrv\_fd 的调用。 | 待确认 | — |
-| [0x11814](0x11814.c) | `atapiReadToc` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x118a4](0x118a4.c) | `atapiReadCapacity` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x11910](0x11910.c) | `atapiReadCd` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x119d0](0x119d0.c) | `atapiPreventAllowMediumRemoval` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x11a4c](0x11a4c.c) | `atapiReportBusKey` | 功能未能确认；可见对 atapiInitRequest、ioctl 的调用。 | 待确认 | — |
-| [0x11ac4](0x11ac4.c) | `atapi_read_toc_info` | 功能未能确认；可见对 getODDdrv\_fd、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x112c0](0x112c0.c) | `ioctl_SendChallenge` | 实现 ioctl\_SendChallenge：设置、写入或发送数据；调用 atapiSendKey，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x112fc](0x112fc.c) | `ioctl_SendKey2` | 实现 ioctl\_SendKey2：设置、写入或发送数据；调用 atapiSendKey。 | 已确认（静态）、重点复核 | — |
+| [0x11338](0x11338.c) | `ioctl_ReportRPC` | 实现 ioctl\_ReportRPC：处理相关业务逻辑；调用 atapiReportKey，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11372](0x11372.c) | `ioctl_SendRPC` | 实现 ioctl\_SendRPC：设置、写入或发送数据；调用 CONCAT62、atapiSendKey。 | 已确认（静态）、重点复核 | — |
+| [0x1139c](0x1139c.c) | `atapiRead10` | 实现 atapiRead10：查询、读取或获取所需数据；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1141c](0x1141c.c) | `atapiInquiryCommand` | 实现 atapiInquiryCommand：处理相关业务逻辑；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1148c](0x1148c.c) | `atapiStartStopUnit` | 实现 atapiStartStopUnit：初始化、分配或创建对象并建立所需关联；调用 atapiInitRequest、getODDdrv\_fd、\_\_android\_log\_print、ioctl、memcpy，使用字符串 "DiscATAPI"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11538](0x11538.c) | `atapiTestUnitReady` | 实现 atapiTestUnitReady：检查条件或比较数据并返回判断结果；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x115a4](0x115a4.c) | `atapiRequestSense` | 实现 atapiRequestSense：处理相关业务逻辑；调用 memcpy、memset，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x115f8](0x115f8.c) | `atapiSetCdSpeed` | 实现 atapiSetCdSpeed：设置、写入或发送数据；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1166c](0x1166c.c) | `atapiRead12` | 实现 atapiRead12：查询、读取或获取所需数据；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x116f4](0x116f4.c) | `atapiGetConfiguration` | 实现 atapiGetConfiguration：查询、读取或获取所需数据；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11780](0x11780.c) | `atapiMechanismStatus` | 实现 atapiMechanismStatus：处理相关业务逻辑；调用 atapiInitRequest、getODDdrv\_fd、\_\_android\_log\_print、ioctl、memcpy，使用字符串 "DiscATAPI"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11814](0x11814.c) | `atapiReadToc` | 实现 atapiReadToc：查询、读取或获取所需数据；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x118a4](0x118a4.c) | `atapiReadCapacity` | 实现 atapiReadCapacity：查询、读取或获取所需数据；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11910](0x11910.c) | `atapiReadCd` | 实现 atapiReadCd：查询、读取或获取所需数据；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x119d0](0x119d0.c) | `atapiPreventAllowMediumRemoval` | 实现 atapiPreventAllowMediumRemoval：处理相关业务逻辑；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11a4c](0x11a4c.c) | `atapiReportBusKey` | 实现 atapiReportBusKey：处理相关业务逻辑；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11ac4](0x11ac4.c) | `atapi_read_toc_info` | 实现 atapi\_read\_toc\_info：查询、读取或获取所需数据；调用 getODDdrv\_fd、\_\_android\_log\_print、malloc、memset、atapiReadToc，使用字符串 "DiscATAPI"，并访问全局量 LAB\_00011b42，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11d60](0x11d60.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

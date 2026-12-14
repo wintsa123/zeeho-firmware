@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 task_curr、task_clear_jobctl_pending 的调用。
+// 功能：完成信号投递：选择目标线程、唤醒进程或线程，必要时向整个线程组广播，并处理 stop 与 kill 特殊信号及 jobctl 状态。
 // 名称：complete_signal
 // 地址：0xc04257e0
 // 组件：Linux

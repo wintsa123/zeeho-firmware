@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CapturedStream 的调用。
+// 功能：取走捕获的文本并销毁捕获流对象。
 // 名称：FUN_000a47f8
 // 地址：0xa47f8
 // 组件：libtesting-resources.so

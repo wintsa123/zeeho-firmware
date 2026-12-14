@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EC_PRIVATEKEY_new 的调用。
+// 功能：实现 i2d_ECPrivateKey：处理相关业务逻辑；调用 ERR_put_error、EC_PRIVATEKEY_new、BN_num_bits、EC_GROUP_get_degree、EC_PRIVATEKEY_free，使用字符串 "ec_asn1.c"，并访问全局量 LAB_001c8242，根据条件分支处理。
 // 名称：i2d_ECPrivateKey
 // 地址：0x1c810c
 // 组件：libECSDK.so

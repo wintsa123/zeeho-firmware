@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_node_allocator、allocate 的调用。
+// 功能：为 string→string 哈希表分配一个节点（0x38字节）：获取节点分配器并构造 pair<const string,string>，返回节点指针。
 // 名称：_M_allocate_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>const&>
 // 地址：0x3c78ba
 // 组件：libaws-cpp-sdk-core.so

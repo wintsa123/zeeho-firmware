@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的添加路径（scsi_proc_hostdir_add），调用 mutex_lock、proc_mkdir、mutex_unlock。
+// 功能：为 Scsi_Host 所属驱动维护 /proc/scsi 目录：引用计数从 0 变 1 时调用 proc_mkdir 创建以主机模板名命名的目录。
 // 名称：scsi_proc_hostdir_add
 // 地址：0xc059edcc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414de02c、FUN_414d5462。
+// 功能：实现 progressText：处理相关业务逻辑；调用 QFutureInterfaceBase::progressText、FUN_414de02c、FUN_414d5462、FUN_414dd1d8，返回处理结果。
 // 名称：progressText
 // 地址：0x414dd69e
 // 组件：libQt5Core.so.5.3.2

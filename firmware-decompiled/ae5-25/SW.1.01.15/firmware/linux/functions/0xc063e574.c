@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gnet_stats_copy_basic、gnet_stats_copy_queue 的调用。
+// 功能：导出 mq 类的统计信息：对类对应的叶子 qdisc 调用 gnet_stats_copy_basic 与 gnet_stats_copy_queue，任一失败返回 -1，否则返回 0。
 // 名称：mq_dump_class_stats
 // 地址：0xc063e574
 // 组件：Linux

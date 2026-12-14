@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getc、ungetc 的调用。
+// 功能：实现 underflow：处理相关业务逻辑；调用 getc、ungetc，返回处理结果。
 // 名称：underflow
 // 地址：0x41ce3510
 // 组件：libstdc++.so.6.0.28

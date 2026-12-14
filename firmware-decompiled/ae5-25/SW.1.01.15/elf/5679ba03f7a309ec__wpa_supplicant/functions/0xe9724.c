@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000e22cc、FUN_000256e0、close，使用字符串 "nl80211: Remove monitor interface: refcount=%…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000e9724
 // 地址：0xe9724
 // 组件：wpa_supplicant

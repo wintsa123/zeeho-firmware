@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：从当前任务解绑 io_context：取得 task->io_context 指针并清空该字段，递减 active_ref 后在归零时执行 icq 退出清理。
 // 名称：exit_io_context
 // 地址：0xc051e2b8
 // 组件：Linux

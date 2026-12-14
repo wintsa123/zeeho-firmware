@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netlink_lookup_constprop_0、HintPreloadData 的调用。
+// 功能：按协议号与 pid/portid 查找 netlink socket 并增加引用计数：调用 __netlink_lookup 后对命中 socket 的 sk_refcnt 原子加一。
 // 名称：netlink_lookup.constprop.0
 // 地址：0xc06471e4
 // 组件：Linux

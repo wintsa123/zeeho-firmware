@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIcon、QStyleOption 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QIcon::~QIcon、FUN_4186e0ca、QStyleOption::~QStyleOption，读写参数对象字段，返回处理结果。
 // 名称：FUN_418a7e88
 // 地址：0x418a7e88
 // 组件：libQt5Widgets.so.5.3.2

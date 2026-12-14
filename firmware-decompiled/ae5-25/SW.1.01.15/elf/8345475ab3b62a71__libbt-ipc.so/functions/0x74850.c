@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle 的调用。
+// 功能：主动发起 ATT MTU 交换：绑定目标 LE 连接、记录请求 MTU，置状态 0 驱动请求状态机，返回 0x50 表示已提交。
 // 名称：lib_gatt_client_exchange_mtu
 // 地址：0x74850
 // 组件：libbt-ipc.so

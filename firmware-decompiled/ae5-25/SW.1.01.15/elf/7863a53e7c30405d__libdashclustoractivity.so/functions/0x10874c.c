@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 ateScreenColor 中可见请求重绘。
+// 功能：BaseWidget::ateScreenColor：ATE 屏幕颜色设置；记录颜色值到 this+0x25c、置 this[0x260]=1 后调用 QWidget::update 重绘。
 // 名称：ateScreenColor
 // 地址：0x10874c
 // 组件：libdashclustoractivity.so

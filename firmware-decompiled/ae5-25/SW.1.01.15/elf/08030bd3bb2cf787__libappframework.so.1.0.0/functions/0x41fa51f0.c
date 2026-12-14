@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取 QWeakPointer<QObject> 当前对象指针：控制块非空且对象指针非空时返回对象，否则返回空。
 // 名称：data
 // 地址：0x41fa51f0
 // 组件：libappframework.so.1.0.0

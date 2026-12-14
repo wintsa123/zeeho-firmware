@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、fopen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000204c8、FUN_00062e44、snprintf、fopen、FUN_00020a34，使用字符串 "HS 2.0: Ready to fetch next icon"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00062e5c
 // 地址：0x62e5c
 // 组件：wpa_supplicant

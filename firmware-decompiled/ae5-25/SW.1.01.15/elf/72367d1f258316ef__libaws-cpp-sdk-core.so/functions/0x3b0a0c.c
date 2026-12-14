@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把传入字符串赋值保存为错误消息字段（偏移 0x1c）。
 // 名称：SetMessage
 // 地址：0x3b0a0c
 // 组件：libaws-cpp-sdk-core.so

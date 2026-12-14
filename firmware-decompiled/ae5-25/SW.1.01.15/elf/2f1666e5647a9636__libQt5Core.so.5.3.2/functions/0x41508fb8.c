@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capturedTexts 的调用。
+// 功能：实现 cap：处理相关业务逻辑；调用 QRegExp::cap、capturedTexts、FUN_414d5462、FUN_414dac86，操作全局量 LAB_41508fe0，根据条件分支处理，返回处理结果。
 // 名称：cap
 // 地址：0x41508fb8
 // 组件：libQt5Core.so.5.3.2

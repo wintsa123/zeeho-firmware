@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrcasecmp 的调用。
+// 功能：实现 htmlIsBooleanAttr：检查条件或比较数据并返回判断结果；调用 xmlStrcasecmp，使用字符串 "checked"，并访问全局量 PTR_s_compact_000f5d4c，根据条件分支处理。
 // 名称：htmlIsBooleanAttr
 // 地址：0x61c04
 // 组件：libxml2.so.2.9.4

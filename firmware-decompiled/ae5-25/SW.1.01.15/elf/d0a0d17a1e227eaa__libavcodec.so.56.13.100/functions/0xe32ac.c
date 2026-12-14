@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、software_udf 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_malloc、software_udf、FUN_000e2f3c、av_free、av_log，使用字符串 "Run overrun "，并访问全局量 LAB_000e337e，根据条件分支处理。
 // 名称：FUN_000e32ac
 // 地址：0xe32ac
 // 组件：libavcodec.so.56.13.100

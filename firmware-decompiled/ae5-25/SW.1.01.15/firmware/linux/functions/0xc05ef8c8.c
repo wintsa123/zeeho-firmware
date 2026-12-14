@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：看门狗注册入口：在看门狗全局锁保护下调用 __watchdog_register_device 并返回结果。
 // 名称：watchdog_register_device
 // 地址：0xc05ef8c8
 // 组件：Linux

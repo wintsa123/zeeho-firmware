@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::HttpRequest::HasAwsAuthorization、__assert_fail 的调用。
+// 功能：断言请求带 AWS Authorization 头，rfind("Signature") 并校验其后长度，异常时写告警日志，返回从该位置起的子串。
 // 名称：GetAuthorizationHeader[abi:cxx11]
 // 地址：0x39a6f0
 // 组件：libaws-cpp-sdk-core.so

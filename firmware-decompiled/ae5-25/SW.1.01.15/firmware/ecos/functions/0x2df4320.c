@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 local_e4 & 0xf 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_ram_02d10b6c、FUN_ram_02df00d8、FUN_ram_02df2fc8、FUN_ram_02df3152，使用字符串 "last chunk_size %x "，并访问全局量 LAB_ram_02df5d14，按多分支选择处理路径。
 // 名称：FUN_ram_02df4320
 // 地址：0x2df4320
 // 组件：eCos

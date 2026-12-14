@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、copy 的调用。
+// 功能：QMap<string,QList<WifiApP2pInfo>> 写时复制分离：引用计数大于 1 时新建数据、深拷贝根节点、扣减旧引用并在归零时销毁旧数据。
 // 名称：detach
 // 地址：0x5154e
 // 组件：libapis.so.1.0.0

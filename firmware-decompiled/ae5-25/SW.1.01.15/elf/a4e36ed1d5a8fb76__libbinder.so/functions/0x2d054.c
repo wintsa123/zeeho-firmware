@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_getspecific 的调用。
+// 功能：实现 selfOrNull：处理相关业务逻辑；调用 android::IPCThreadState::selfOrNull、pthread_getspecific，操作全局量 DAT_0004886c、DAT_00048868，根据条件分支处理，返回处理结果。
 // 名称：selfOrNull
 // 地址：0x2d054
 // 组件：libbinder.so

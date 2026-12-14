@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、strstr 的调用。
+// 功能：实现 __bt_stack_log_print：输出日志或调试信息；调用 malloc、memset、vsnprintf、strstr、__android_log_print，使用字符串 "vsnprintf return fail,ret:%d"，并访问全局量 DAT_00021044，根据条件分支处理。
 // 名称：__bt_stack_log_print
 // 地址：0x10670
 // 组件：libbt_log.so

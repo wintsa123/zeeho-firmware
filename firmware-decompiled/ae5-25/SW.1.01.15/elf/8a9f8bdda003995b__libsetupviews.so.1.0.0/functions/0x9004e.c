@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0。
+// 功能：QList<QString>::indexOf：从指定位置开始逐项用 QString operator== 比较，返回首个匹配索引或 -1。
 // 名称：indexOf
 // 地址：0x9004e
 // 组件：libsetupviews.so.1.0.0

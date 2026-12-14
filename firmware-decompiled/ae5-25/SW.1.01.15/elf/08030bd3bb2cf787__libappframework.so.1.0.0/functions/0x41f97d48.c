@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSemaphore::release、Thread::join 的调用。
+// 功能：关闭工作队列：置停止标志，多次 release 信号量唤醒所有工作线程，逐个 join 后逆序析构并释放线程数组。
 // 名称：shutdown
 // 地址：0x41f97d48
 // 组件：libappframework.so.1.0.0

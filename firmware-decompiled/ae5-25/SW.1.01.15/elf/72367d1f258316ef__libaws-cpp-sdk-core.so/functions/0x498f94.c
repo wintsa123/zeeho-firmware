@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：按扩展类型保存配置扩展数据并校验合法性
 // 名称：s2n_config_set_extension_data
 // 地址：0x498f94
 // 组件：libaws-cpp-sdk-core.so

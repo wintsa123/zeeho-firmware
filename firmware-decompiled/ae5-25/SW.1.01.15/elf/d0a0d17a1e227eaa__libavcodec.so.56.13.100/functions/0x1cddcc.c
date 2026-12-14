@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、LZCOUNT 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log、LZCOUNT、FUN_001cdaa0，使用字符串 "Skipped PREFIX SEI %d "，并访问全局量 LAB_001ce0e6，根据条件分支处理。
 // 名称：FUN_001cddcc
 // 地址：0x1cddcc
 // 组件：libavcodec.so.56.13.100

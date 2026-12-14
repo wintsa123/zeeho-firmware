@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PerformanceChecker::PerformanceChecker、audioPrint 的调用。
+// 功能：实现 AUDTrkMgr_CmdProcess：解析输入并执行相应处理流程；调用 PerformanceChecker::PerformanceChecker、memset、audioPrint、IPC_FunctionCall、exit，使用字符串 "spaudif_8388/auddrv_linux.cpp"，并访问全局量 LAB_0002a13a，按多分支选择处理路径。
 // 名称：AUDTrkMgr_CmdProcess
 // 地址：0x29eac
 // 组件：libadriver.so.2.14.4

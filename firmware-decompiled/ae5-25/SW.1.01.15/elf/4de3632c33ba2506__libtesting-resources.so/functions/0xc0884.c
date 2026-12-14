@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：统计 vector<TestSuite*> 中满足给定谓词的 TestSuite 数量。
 // 名称：CountIf<std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>,bool(*)(testing::TestSuite_const*)>
 // 地址：0xc0884
 // 组件：libtesting-resources.so

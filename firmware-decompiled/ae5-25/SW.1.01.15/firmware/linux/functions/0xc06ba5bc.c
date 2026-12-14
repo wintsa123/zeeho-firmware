@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_i_uid、ipv6_rcv_saddr_equal 的调用。
+// 功能：检查IPv6 TCP绑定端口冲突：遍历同端口已绑定sock，比较地址、uid、reuse选项与v6only状态。
 // 名称：inet6_csk_bind_conflict
 // 地址：0xc06ba5bc
 // 组件：Linux

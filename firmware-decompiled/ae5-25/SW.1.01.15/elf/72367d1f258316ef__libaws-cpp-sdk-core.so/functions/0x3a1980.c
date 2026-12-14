@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a2ab6。
+// 功能：EndpointParameter 可变线性查找循环：遍历 vector，用谓词 3a2ab6 返回首个匹配元素指针或空。
 // 名称：FUN_003a1980
 // 地址：0x3a1980
 // 组件：libaws-cpp-sdk-core.so

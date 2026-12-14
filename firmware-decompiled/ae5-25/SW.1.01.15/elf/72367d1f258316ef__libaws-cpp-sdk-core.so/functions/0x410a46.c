@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc 的调用。
+// 功能：创建匿名凭证对象：分配 0x20 字节、引用计数置 1、类型字段设 2 并写入过期值 0xff。
 // 名称：aws_credentials_new_anonymous
 // 地址：0x410a46
 // 组件：libaws-cpp-sdk-core.so

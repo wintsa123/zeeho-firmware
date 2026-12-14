@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_unregister_alg 的调用。
+// 功能：倒序注销 AEAD 算法数组：每项按 0x140 字节步进，实际算法位于元素偏移 0x40 处。
 // 名称：crypto_unregister_aeads
 // 地址：0xc0506e70
 // 组件：Linux

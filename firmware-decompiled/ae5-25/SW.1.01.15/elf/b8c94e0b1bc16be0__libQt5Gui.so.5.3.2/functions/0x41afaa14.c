@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 iVar3 偏移 0x24 处的操作。
+// 功能：实现 supportsOption：处理相关业务逻辑；调用 QImageWriter::supportsOption、FUN_41afa4f0、FUN_41af952c，使用字符串 "Unsupported image format"，根据条件分支处理，读写参数对象字段。
 // 名称：supportsOption
 // 地址：0x41afaa14
 // 组件：libQt5Gui.so.5.3.2

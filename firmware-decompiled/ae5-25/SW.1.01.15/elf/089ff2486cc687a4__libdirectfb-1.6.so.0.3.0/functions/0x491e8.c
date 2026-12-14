@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_bug、__aeabi_uidivmod 的调用。
+// 功能：实现 dfb_gfxcard_state_check：检查条件或比较数据并返回判断结果；调用 direct_messages_bug、__aeabi_uidivmod，使用字符串 "dfb_gfxcard_state_check"，并访问全局量 LAB_000492e6，根据条件分支处理。
 // 名称：dfb_gfxcard_state_check
 // 地址：0x491e8
 // 组件：libdirectfb-1.6.so.0.3.0

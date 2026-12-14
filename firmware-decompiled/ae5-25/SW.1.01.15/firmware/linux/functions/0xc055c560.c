@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、poke_blanked_console 的调用。
+// 功能：执行控制台选择区粘贴：获取 tty ldisc，加等待队列并持 selection 锁，循环把选择缓冲区数据经 tty_ldisc_receive_buf 注入 tty，处理缓冲区翻转与信号中断。
 // 名称：paste_selection
 // 地址：0xc055c560
 // 组件：Linux

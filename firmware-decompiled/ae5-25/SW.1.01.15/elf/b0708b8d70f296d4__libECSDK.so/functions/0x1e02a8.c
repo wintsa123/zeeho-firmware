@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num 的调用。
+// 功能：实现 EVP_PKEY_asn1_get_count：检查条件或比较数据并返回判断结果；调用 sk_num，操作全局量 DAT_00372c1c，根据条件分支处理，返回处理结果。
 // 名称：EVP_PKEY_asn1_get_count
 // 地址：0x1e02a8
 // 组件：libECSDK.so

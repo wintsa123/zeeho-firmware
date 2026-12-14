@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放加密算法引用：原子递减 cra_refcnt，若归零且设置了 cra_destroy 回调则调用之，最后 module_put 释放模块引用。
 // 名称：crypto_mod_put
 // 地址：0xc0504f24
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、ip6_mc_clear_src 的调用。
+// 功能：清空接口的 MLD 延迟删除记录链表：逐项清空源列表、递减 inet6_dev 引用并释放记录，同时清理临时源列表。
 // 名称：mld_clear_delrec
 // 地址：0xc06b168c
 // 组件：Linux

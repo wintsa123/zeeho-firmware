@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、builtin_strncpy 的调用。
+// 功能：上报燃油状态事件（type 5），携带油量、整型状态与布尔标志。
 // 名称：uploadFuelStatus
 // 地址：0x574a4
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fsync、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001235a、FUN_000126dc、fsync、__errno_location、strerror，使用字符串 "failed to write super block"，根据条件分支处理。
 // 名称：FUN_00012ac4
 // 地址：0x12ac4
 // 组件：mount.exfat-fuse

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00032b90。
+// 功能：实现 mnt_get_mtab_path：查询、读取或获取所需数据；调用 FUN_00032b90，使用字符串 "LIBMOUNT_MTAB"，根据条件分支处理，返回处理结果。
 // 名称：mnt_get_mtab_path
 // 地址：0x259a8
 // 组件：libmount.so.1.1.0

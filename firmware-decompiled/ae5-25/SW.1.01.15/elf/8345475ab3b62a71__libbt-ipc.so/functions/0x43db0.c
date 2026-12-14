@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_CreateArray、cJSON_CreateString 的调用。
+// 功能：创建 cJSON 字符串数组：把字符串指针数组逐项复制为字符串节点并链接。
 // 名称：cJSON_CreateStringArray
 // 地址：0x43db0
 // 组件：libbt-ipc.so

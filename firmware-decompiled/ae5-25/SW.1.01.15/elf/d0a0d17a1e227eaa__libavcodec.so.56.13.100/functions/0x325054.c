@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_packet_get_side_data、av_bprint_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 av_packet_get_side_data、av_bprint_init、av_rescale_q、CARRY4、av_bprintf，使用字符串 "{\\an1}{\\pos(%d,%d)}"，并访问全局量 LAB_00325192，根据条件分支处理。
 // 名称：FUN_00325054
 // 地址：0x325054
 // 组件：libavcodec.so.56.13.100

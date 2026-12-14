@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_channel_layout_nb_channels、av_frame_get_channels 的调用。
+// 功能：实现 av_buffersrc_add_frame_flags：设置、写入或发送数据；调用 av_get_channel_layout_nb_channels、av_frame_get_channels、av_log、av_frame_alloc、av_frame_ref，使用字符串 "Layout indicates a different number of channe…"，根据条件分支处理，读写参数对象字段。
 // 名称：av_buffersrc_add_frame_flags
 // 地址：0x3c8b8
 // 组件：libavfilter.so.5.2.103

@@ -9,7 +9,7 @@
     "external": 39,
     "entries": 80,
     "functions": 41,
-    "unconfirmed": 33,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -21,9 +21,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10024.c",
-      "sha256": "f4af1f98bce8431d013796a1cb619f9ab0a2d6fddcebfa514e6708f46954d7ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52c5eb02716295267fb1a9fa591813be94b77188a61534eac1b4665e2c2a6e5f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 mutex_lock、i2c_smbus_read_byte_data、mutex_unlock、i2c_smbus_read_i2c_block_data；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1007c",
@@ -31,9 +32,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1007c.c",
-      "sha256": "d8d64563e2b3921980ade314bc9a956cb12db669e7cd5a320aeecf7d66d5fd78",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5910d69977499b511d1a61d601b85e06d1e3f4300e598c3b5d452524699dbfb0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 qmi8658_read_reg；读写参数对象字段"
     },
     {
       "address": "0x100bc",
@@ -41,9 +43,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x100bc.c",
-      "sha256": "23af7f4709f84721a99d0ce308d38331eeab0de57902e9ddba11c3a4bb051257",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95fdfc227a4f085474ec2759361b86545795821e044055bb6edc27459e974796",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001007c、__aeabi_idiv；操作全局量 DAT_00013684、DAT_00013688；读写参数对象字段"
     },
     {
       "address": "0x10160",
@@ -51,9 +54,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10160.c",
-      "sha256": "eba0f3d1f46c63bf51ab3948ba1756cb6674263e2888944aceb031412a8f7fa8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1cc54c870b2fbb0b030f449e1edd887bdf83aeca20e85974bf4f0b09e5c0ee35",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 qmi8658_read_reg、__aeabi_idiv；操作全局量 DAT_00013684、DAT_00013688；读写参数对象字段"
     },
     {
       "address": "0x10228",
@@ -79,9 +83,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10288.c",
-      "sha256": "ac631c48adbb9c51cc7a656e30b2b74f366eaa3f6f13aa1ca1a1c4f4029dfacb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cfe752eb17d046db0884bae90c775c8ebc7e82d5086b4316ebbaed2a3ac387b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 msleep、FUN_0001007c、printk、__memzero、snprintf；使用字符串 \"get_acceleration_data failed \"；按多分支选择处理路径"
     },
     {
       "address": "0x103d4",
@@ -89,9 +94,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x103d4.c",
-      "sha256": "40e992ddc378c982d00bbffe9b177ec7d402da6733823e6fb8303e8d49082354",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4fb3035162360ae48bf94086dbc8e3831e2141627236a35f3b1e0b56f455c587",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 qmi8658_read_reg、printk、qmi8658_write_reg；使用字符串 \"qmi8658%s L%d qmi8658_enable_sensors type=%d …\"；并访问全局量 LAB_00010472"
     },
     {
       "address": "0x10510",
@@ -99,9 +105,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10510.c",
-      "sha256": "476bde0967c1858015f7e564c062cc06ec7997234da07e51e84e4f9fe2522d73",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bb0706af734f9cc130702dd990f2fa6bebaa06ee3e31d4c5311e3bbb76aa337",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00013688、DAT_00013684；根据条件分支处理；使用常量 0x200、0x10101ff、0x201"
     },
     {
       "address": "0x105fc",
@@ -109,9 +116,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x105fc.c",
-      "sha256": "fecba95f74ba046305f3d18dcb63203e4ddf840062d3474a82d5d6e80f157177",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "89cd6dff7c3105a7e4b02a107e05f51ddde2d09202e415646f8f23fecb19e9c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk；使用字符串 \"qmi8658%s \"；读写参数对象字段"
     },
     {
       "address": "0x1061a",
@@ -119,9 +127,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x1061a.c",
-      "sha256": "1ac1da0a483a48532440aa94af62d3951209cb29d216761524a98edac0c8cdee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9addf2a63c21ab9a879ab4ed16f0baa0b878561641df9f3b488d22b4c6c92519",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、CARRY4；使用字符串 \"qmi8658%s L%d %s: cmd %x \"；根据条件分支处理"
     },
     {
       "address": "0x106cc",
@@ -129,9 +138,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x106cc.c",
-      "sha256": "c4e9acaeddfe64abc40a0500208f32b30968dbefade3c395b1f05b6155cd2ea1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "692fff0178011541e38b32e09e1d63d3b0195bbcf31d8219ff5443aaa8f154b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 mutex_lock、i2c_smbus_write_byte_data、mutex_unlock；返回处理结果"
     },
     {
       "address": "0x10702",
@@ -139,9 +149,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10702.c",
-      "sha256": "3e88301b75525016bb7d4634a9344ad8f16f39ee94d021a1a4c21c2d4227b8e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e2c6cfb7b986cd3780d8d6f7441f20bfa0853075983dc1781b12d902b7cd81e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、qmi8658_read_reg、qmi8658_write_reg；使用字符串 \"qmi8658%s \"；根据条件分支处理"
     },
     {
       "address": "0x107bc",
@@ -149,9 +160,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x107bc.c",
-      "sha256": "0546a0435d1f7d3657c1782fa68085a0ace9d42040cd9436c919576fc9756f1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7ac86c439bd7bbdd994e87574e6185c43291c76ed44b25d198f20fb416c9bc5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、sscanf、qmi8658_write_reg；使用字符串 \"qmi8658%s L%d store_setreg buf=%s count=%d \"；并访问全局量 DAT_0001368a"
     },
     {
       "address": "0x10854",
@@ -159,9 +171,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10854.c",
-      "sha256": "243ca37a155e191da7099423af76c7789ac454e0bdf34ca7b941487f6b990ff5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8bfffd57c9846b84dad7d2c7e2d47617c9a3943815cb28f8a48c5644dae21bec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、qmi8658_read_reg、sprintf；使用字符串 \"qmi8658%s \"；并访问全局量 DAT_0001368a"
     },
     {
       "address": "0x1089c",
@@ -169,9 +182,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x1089c.c",
-      "sha256": "ad9087d24282b6b04283ce96770907b3736a398390295753c034348f6e171a49",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d55fd1c66d26d8f1f3b31f7a14b4e09441bde577699006851dd85f8707c388a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、sprintf；使用字符串 \"qmi8658%s \""
     },
     {
       "address": "0x108d0",
@@ -179,9 +193,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x108d0.c",
-      "sha256": "bb4b5b839b3864f9a99bbf80c4b5651be80a883884047d1f2e4f8a15567f3c6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "380e45f5c7740dfc9388a36cbd698b9884df609090ad2214d5c909edaa9d4341",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、sprintf；使用字符串 \"qmi8658%s \""
     },
     {
       "address": "0x10904",
@@ -198,9 +213,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10938.c",
-      "sha256": "043294ea2487141ec1396417ddbdb873214c06fd8c9b3c4572ec9771e781e033",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ae071cadb04ae35306c14ed368e9788ac3cea6cf692e7bb7e7aabeebba2b349",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、cancel_delayed_work_sync、__msecs_to_jiffies、queue_delayed_work_on；使用字符串 \"qmi8658%s \"；根据条件分支处理"
     },
     {
       "address": "0x109c0",
@@ -208,9 +224,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x109c0.c",
-      "sha256": "4dadc1055cf00dd242a7eb256ae87695b38956b90f352cb63b8ccb90be22d49a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "357690188b76b7f83d4c8e2392c48253cfa57e271efa61daf9676fa2a77bb3a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、sscanf、FUN_00010938；使用字符串 \"qmi8658%s \"；根据条件分支处理"
     },
     {
       "address": "0x10a34",
@@ -218,9 +235,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10a34.c",
-      "sha256": "1a20bae4e842946ceeb6a7e693013902970abf3885147aa77bae015c13740d65",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a0f93a07420e5b69d9c07fc91d3af7e69fb975bdd8ee2463b56f34a177b0fb0d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010938；返回处理结果"
     },
     {
       "address": "0x10a40",
@@ -228,9 +246,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10a40.c",
-      "sha256": "0c341f6cdeedd2f2769315645ed3c15e11d9206087e18e67cf417857015e8817",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4396d24c6ca5929eb3ff967fd4a729b37acdd67f09de348f2c9ccbd710df951d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010938；返回处理结果"
     },
     {
       "address": "0x10a4c",
@@ -247,9 +266,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10af8.c",
-      "sha256": "fd22ad570b41a781ff2bf0cb6694f5602fa3de67638d4066834d9216965caa5f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91b77a84bac54a387f9f5d09120ce334b665cb69b86cbd0d9d8eeba6a24c6568",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 snprintf、printk；使用字符串 \"%d,%d,%d\"；读写参数对象字段"
     },
     {
       "address": "0x10b64",
@@ -257,9 +277,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10b64.c",
-      "sha256": "191dc0fbcc75d105a49ddbf5198782285ded370655e124b798fe80295453e281",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a90464819702a3a17bb68ce1dcfdb2ef3cd63a3738f9a889424647ebbb3a40e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、nonseekable_open；使用字符串 \"qmi8658%s \"；根据条件分支处理"
     },
     {
       "address": "0x10bbc",
@@ -267,9 +288,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10bbc.c",
-      "sha256": "10b83b7ff071e5d3c98384cdf4cb5dd1d5e1672d0e80b3f76342f976d6b49411",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2b06bcb471374be62027554209515bbe1a55c33858b359e7312506078e5865d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、input_unregister_device、input_free_device；使用字符串 \"qmi8658%s L%d %s called \"；根据条件分支处理"
     },
     {
       "address": "0x10c00",
@@ -277,9 +299,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10c00.c",
-      "sha256": "68e38fcc18756b6add28422e54e94b4549ef16b6bfeb7c53a24d82aa61488ba6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b207a60b1cddfea859de6d27460ec07a136ac8e4e772b99ec3ebc43e5a7a92a7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、qmi8658_read_accel_xyz、input_event、d、__msecs_to_jiffies；使用字符串 \"qmi8658%s \"；并访问全局量 LAB_00010c40"
     },
     {
       "address": "0x10d0c",
@@ -287,9 +310,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10d0c.c",
-      "sha256": "dd3dfadfce3a858dd4b636a4c420cbaf47dcf67dc90bb065b09b33da148eeada",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5956a9653ad0c2f16c23a391a8c9dcbc820995596f35e3b2ad6d0d04815472a8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、qmi8658_read_gyro_xyz、input_event、d、__msecs_to_jiffies；使用字符串 \"qmi8658%s \"；并访问全局量 LAB_00010d4c"
     },
     {
       "address": "0x10e18",
@@ -297,9 +321,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10e18.c",
-      "sha256": "4855394a906404f85d1e9efea621350092dc59d0108ea52d99c88b555227eba1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4875bf8695287efba8367e34e26561399ccedd82879e25ce5bc9d2a4d4a2141",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、sensors_classdev_unregister、sysfs_remove_group、FUN_00010bbc、kfree；使用字符串 \"qmi8658%s \"；并访问全局量 DAT_00013394"
     },
     {
       "address": "0x10e6c",
@@ -307,9 +332,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10e6c.c",
-      "sha256": "3ca41417471af44be6049c8d1f4883a1009e5f62cf14eed6245a17cf0f8334af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "afe39e301ef6e5657b2c549839c24d3847fd45074accd5998b8b76d12dc96238",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 qmi8658_write_reg、qmi8658_read_reg；操作全局量 LAB_00010ee8；根据条件分支处理"
     },
     {
       "address": "0x10f1e",
@@ -317,9 +343,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10f1e.c",
-      "sha256": "88ab71620c93e1b45e51ceb5013ced86902090bcd5705bf618a81b2e38cf57d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "630b062efac9b14b7fa72d68f662e810d759b3e0d2c582b746b940006e3718dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 qmi8658_write_reg、qmi8658_read_reg；操作全局量 LAB_00010f68；根据条件分支处理"
     },
     {
       "address": "0x10f9e",
@@ -327,9 +354,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x10f9e.c",
-      "sha256": "b84771d090616cdea460d0e4bc6b2eb57e62c0d6e4cb98fa299e6f73cd1a467f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f60b363c4ceb0ef2d1a282274a960ffc2f2d45fba077ddc07c076883c93c2d2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、cancel_delayed_work_sync、__msecs_to_jiffies、queue_delayed_work_on、qmi8658_enable_sensors；使用字符串 \"qmi8658%s L%d %s: type:%d--enable :%d \"；根据条件分支处理"
     },
     {
       "address": "0x11074",
@@ -337,9 +365,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x11074.c",
-      "sha256": "a9331f1f7bc50448b34447a8e3aba7d183b69325906546fa3d9d2fa076debb32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b9e2ccefff20b3774266e2cfce2ee25c4f84732acf1c962fc23fb8de4438156",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、sscanf、FUN_00010f9e；使用字符串 \"qmi8658%s \"；根据条件分支处理"
     },
     {
       "address": "0x110dc",
@@ -365,9 +394,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x110f0.c",
-      "sha256": "5641f2c5bb27a4eb34c6248423d44c6b6d20a0f9fc9130497e50e08d1b9fc524",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a80407f1fb4e28bea165e6b7ee821b441f49bd752d6dcc58c9143dfd1726439a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、sscanf、qmi8658_set_layout；使用字符串 \"qmi8658%s \"；根据条件分支处理"
     },
     {
       "address": "0x11154",
@@ -375,9 +405,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x11154.c",
-      "sha256": "a4831295ddfa436fa04b473a818061d390ac3cdf93326b7b603abdca4c85eb7a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "370556e1a2e79080fbdd88d76fdf65100aa258ce6a3aa97d5b1380dce0cb72c0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk；使用字符串 \"qmi8658%s L%d qmi8610 acc init OK. \"；读写参数对象字段"
     },
     {
       "address": "0x111ac",
@@ -394,9 +425,10 @@
       "block": ".text.unlikely",
       "mode": "Thumb",
       "relative_path": "functions/0x11218.c",
-      "sha256": "ce5ef61c85b69ed2bffc6cab608e3e9287841848f2b703284ddb352f62bd59c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "810bce5abfe0b43003fc32600559d98ea006d386f99ea03daff30eea05177a4e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、kmem_cache_alloc、qmi8658_set_layout、__mutex_init、FUN_00010702；使用字符串 \"qmi8658%s L%d %s: start \"；并访问全局量 DAT_0001337c"
     },
     {
       "address": "0x116d4",
@@ -413,9 +445,10 @@
       "block": ".exit.text",
       "mode": "Thumb",
       "relative_path": "functions/0x11750.c",
-      "sha256": "6f67c01bf1796b68892d2121318db2e1656c11c6aa4824cc4cde530d869a400c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "58dafb675b7c877d119311c47c49a813e609ad2a2608ed198adf0c045fbd9df6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printk、i2c_del_driver；使用字符串 \"qmi8658%s L%d %s A+G driver exit \"；并访问全局量 DAT_000133d0"
     }
   ]
 }

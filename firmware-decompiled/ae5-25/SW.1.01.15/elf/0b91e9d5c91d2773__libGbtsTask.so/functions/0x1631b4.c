@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport 的调用。
+// 功能：实现 CsrBtAvCmL2caConnectCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport、CsrBtCml2caDisconnectReq_struct、CsrBtCmPutMessageDownstream、CsrBtAvClearStream，操作全局量 LAB_001634ae、LAB_00163268，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvCmL2caConnectCfmHandler
 // 地址：0x1631b4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_DecryptInit_ex、EVP_DecryptUpdate 的调用。
+// 功能：s2n 复合密码 AESSHA 解密；入参 param_1、param_2、param_3、param_4，主要调用 EVP_DecryptInit_ex、EVP_DecryptUpdate，返回处理结果。
 // 名称：FUN_00541930
 // 地址：0x541930
 // 组件：libaws-cpp-sdk-core.so

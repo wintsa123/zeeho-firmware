@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、scnprintf 的调用。
+// 功能：显示全局 unbound 工作队列 CPU 掩码：持锁取 unbound_cpumask，用 scnprintf 以 %*pb 格式输出位图字符串。
 // 名称：wq_unbound_cpumask_show
 // 地址：0xc042b5c8
 // 组件：Linux

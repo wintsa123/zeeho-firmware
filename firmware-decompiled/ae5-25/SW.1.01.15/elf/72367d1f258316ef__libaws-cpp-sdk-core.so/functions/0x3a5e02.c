@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：签名器 SignRequest 的带凭据字符串与 bool 参数重载，向 HttpRequest 虚表签名方法转发。
 // 名称：SignRequest
 // 地址：0x3a5e02
 // 组件：libaws-cpp-sdk-core.so

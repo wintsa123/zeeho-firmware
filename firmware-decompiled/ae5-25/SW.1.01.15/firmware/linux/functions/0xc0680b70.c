@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_suffix、resize 的调用。
+// 功能：清空FIB表：遍历trie叶子，按设备/条件删除alias，回收节点并通过notifier通知，每个fib_info在引用归零后释放。
 // 名称：fib_table_flush
 // 地址：0xc0680b70
 // 组件：Linux

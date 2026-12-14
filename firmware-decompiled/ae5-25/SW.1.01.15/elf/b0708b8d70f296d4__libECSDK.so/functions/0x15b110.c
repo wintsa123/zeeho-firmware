@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel 的调用。
+// 功能：实现 mDNS_PurgeCacheResourceRecord：清理、释放相关资源或注销对象；调用 LogMsgWithLevel、mDNS_busy、mDNS_reentrancy、FUN_0015ad5c，使用字符串 "mDNS_PurgeCacheResourceRecord: Lock not held!…"，根据条件分支处理，读写参数对象字段。
 // 名称：mDNS_PurgeCacheResourceRecord
 // 地址：0x15b110
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateEqualsAndHashCode：处理相关业务逻辑；调用 google::protobuf::compiler::java::MessageGenerator::GenerateEqualsAndHashCode、google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent、ClassName_abi_cxx11_、nif，使用字符串 "if (obj == this) { return true;…
 // 名称：GenerateEqualsAndHashCode
 // 地址：0x5b6a0
 // 组件：libprotoc.so.8.0.0

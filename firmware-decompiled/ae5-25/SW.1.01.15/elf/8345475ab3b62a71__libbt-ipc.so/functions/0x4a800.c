@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、reverse_bd_addr 的调用。
+// 功能：处理 HFP 事件回调：按来电/通话状态/音频连接/CLCC/电量/信号/厂商信息等事件更新状态并上报 AT 事件。
 // 名称：hfp_sink_evt_callback
 // 地址：0x4a800
 // 组件：libbt-ipc.so

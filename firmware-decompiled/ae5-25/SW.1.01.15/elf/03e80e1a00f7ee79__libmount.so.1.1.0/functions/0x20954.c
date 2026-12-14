@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、getpid 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 block、__assert_fail、getpid、fprintf、mnt_table_get_nents，使用字符串 "tb"，并访问全局量 DAT_00058808，按多分支选择处理路径。
 // 名称：FUN_00020954
 // 地址：0x20954
 // 组件：libmount.so.1.1.0

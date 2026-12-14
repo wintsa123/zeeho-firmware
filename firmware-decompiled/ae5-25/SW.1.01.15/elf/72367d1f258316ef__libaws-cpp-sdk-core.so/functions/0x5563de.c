@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：从 JSON 字符串解析分区配置并新建对象；入参 param_1、param_2、param_3，主要调用 aws_byte_cursor_is_valid、aws_mem_calloc、aws_hash_table_init、FUN_00556244，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_partitions_config_new_from_string
 // 地址：0x5563de
 // 组件：libaws-cpp-sdk-core.so

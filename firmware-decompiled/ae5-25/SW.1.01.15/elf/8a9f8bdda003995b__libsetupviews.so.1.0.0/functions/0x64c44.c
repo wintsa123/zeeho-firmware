@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::deref 的调用。
+// 功能：QSharedPointer<QList<QSharedPointer<SetupItem>>> 删除器：递减列表共享数据计数，归零则销毁列表并释放包装节点。
 // 名称：deleter
 // 地址：0x64c44
 // 组件：libsetupviews.so.1.0.0

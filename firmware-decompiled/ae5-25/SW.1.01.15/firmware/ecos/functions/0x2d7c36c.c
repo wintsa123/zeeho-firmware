@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0x34 处的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02d73ade、FUN_ram_02d10b6c、FUN_ram_02d1acd0、FUN_ram_02d1adb8、FUN_ram_02d1adfc，使用字符串 "[CDDA_RIP]Rip state object create failed. "，并访问全局量 LAB_ram_02d7c774，根据条件分支处理。
 // 名称：FUN_ram_02d7c36c
 // 地址：0x2d7c36c
 // 组件：eCos

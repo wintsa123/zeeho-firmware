@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathInit、xmlXPathNewParserContext 的调用。
+// 功能：实现 xmlXPtrEval：处理相关业务逻辑；调用 xmlXPathInit、xmlXPathNewParserContext、FUN_00063bbe、xmlXPathRoot、FUN_00063d40，使用字符串 "allocating evaluation context"，并访问全局量 LAB_00064c4c，根据条件分支处理。
 // 名称：xmlXPtrEval
 // 地址：0x64c00
 // 组件：libxml2.so.2.7.8

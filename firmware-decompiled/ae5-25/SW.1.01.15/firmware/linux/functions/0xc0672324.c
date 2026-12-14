@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、skb_checksum 的调用。
+// 功能：为 IPv4 UDP skb 计算软件校验和：无分片链表时累加伪首部与已有部分和；存在 frag_list 时逐片累加并调用 skb_checksum 补算，再置 UDP 头校验和字段并把零结果修正为 0xffff。
 // 名称：udp4_hwcsum
 // 地址：0xc0672324
 // 组件：Linux

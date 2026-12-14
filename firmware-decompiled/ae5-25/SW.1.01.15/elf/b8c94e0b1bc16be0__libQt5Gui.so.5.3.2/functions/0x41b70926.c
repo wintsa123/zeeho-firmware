@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、QBrush::gradient 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 software_udf、QBrush::gradient、QGradient::coordinateMode、QBrush::QBrush、FUN_41aee078，操作全局量 LAB_41b70a32，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b70926
 // 地址：0x41b70926
 // 组件：libQt5Gui.so.5.3.2

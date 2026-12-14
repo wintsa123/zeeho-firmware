@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kfree_skb 的调用。
+// 功能：使邻居项失效并回收其待发数据包：把邻居状态置为失效/丢弃，更新统计计数，逐个释放未发送的 skb 队列并递减队列长度。
 // 名称：neigh_invalidate
 // 地址：0xc062ed88
 // 组件：Linux

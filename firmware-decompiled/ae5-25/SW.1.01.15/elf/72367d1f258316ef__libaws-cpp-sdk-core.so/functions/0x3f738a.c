@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003f7436、FUN_003f7004。
+// 功能：控制块释放内存：通过 __allocated_ptr 以保存的 allocator 归还控制块内存并销毁控制块。
 // 名称：FUN_003f738a
 // 地址：0x3f738a
 // 组件：libaws-cpp-sdk-core.so

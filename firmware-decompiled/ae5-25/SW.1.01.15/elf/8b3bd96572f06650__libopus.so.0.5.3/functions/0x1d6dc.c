@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、FUN_000369b0、SBORROW4、FUN_00019fdc、FUN_00019cf8，操作全局量 DAT_0003ab14、LAB_0001da86，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001d6dc
 // 地址：0x1d6dc
 // 组件：libopus.so.0.5.3

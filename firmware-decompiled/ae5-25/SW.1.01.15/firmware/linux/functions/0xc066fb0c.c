@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_destroy_tfm、kfree 的调用。
+// 功能：释放 Fast Open 加密上下文：销毁上下文持有的 crypto_tfm，随后 kfree 上下文结构。
 // 名称：tcp_fastopen_ctx_free
 // 地址：0xc066fb0c
 // 组件：Linux

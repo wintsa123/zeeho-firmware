@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 4 写入 param_1 偏移 0x34 处的操作。
+// 功能：Parklines 按钮释放槽：将当前线条索引置为 4 并置位状态字节 bit0。
 // 名称：btnReleased
 // 地址：0x870f0
 // 组件：libsetupviews.so.1.0.0

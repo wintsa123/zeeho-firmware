@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：隧道一次性身份连接转换回调：首次调用置已使用标记并走成功回调，再次调用以错误 0x817 拒绝，防止代理认证信息被重复利用
 // 名称：s_one_time_identity_connect_transform
 // 地址：0x44b77a
 // 组件：libaws-cpp-sdk-core.so

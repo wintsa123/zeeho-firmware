@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。
+// 功能：解析主机与服务名并通过 getaddrinfo/socket/connect 建立到流式结果接收端的 TCP 连接。
 // 名称：MakeConnection
 // 地址：0xb3954
 // 组件：libtesting-resources.so

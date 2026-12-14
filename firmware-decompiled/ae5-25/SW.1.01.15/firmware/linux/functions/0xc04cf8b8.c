@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、get_zeroed_page 的调用。
+// 功能：读取 configfs 属性文件：mutex 保护，首次调用 attribute->show 把文本生成到页缓冲并缓存长度，超过一页时告警返回 -EIO，再用 simple_read_from_buffer 拷贝给用户。
 // 名称：configfs_read_file
 // 地址：0xc04cf8b8
 // 组件：Linux

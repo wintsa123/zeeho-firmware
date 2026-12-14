@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LambdaFunctionConfiguration 的调用。
+// 功能：实现 _Destroy<Aws::S3::Model::LambdaFunctionConfiguration>：清理、释放相关资源或注销对象；调用 std::_Destroy<Aws::S3::Model::LambdaFunctionConfiguration>、Aws::S3::Model::LambdaFunctionConfiguration::~LambdaFunctionConfiguration。
 // 名称：_Destroy<Aws::S3::Model::LambdaFunctionConfiguration>
 // 地址：0x2f809e
 // 组件：libaws-cpp-sdk-s3.so

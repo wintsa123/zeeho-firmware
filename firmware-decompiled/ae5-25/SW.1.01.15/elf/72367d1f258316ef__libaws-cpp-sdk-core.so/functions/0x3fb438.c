@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、_M_load_and_test 的调用。
+// 功能：等待 future 状态就绪：对状态原子标志执行等待循环（DataMemoryBarrier/条件变量），直到结果可用。
 // 名称：wait
 // 地址：0x3fb438
 // 组件：libaws-cpp-sdk-core.so

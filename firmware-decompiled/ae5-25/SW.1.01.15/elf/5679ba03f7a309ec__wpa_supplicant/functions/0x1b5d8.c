@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、FUN_0001fcb4、FUN_000204c8、memcmp、strdup，使用字符串 "Line %d: invalid %s value with newline"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001b5d8
 // 地址：0x1b5d8
 // 组件：wpa_supplicant

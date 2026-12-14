@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_write8、rtl8821c_sethwreg 的调用。
+// 功能：实现 sethwreg：处理相关业务逻辑；调用 _rtw_write8、rtl8821c_sethwreg，根据条件分支处理，返回处理结果。
 // 名称：sethwreg
 // 地址：0xb62ce
 // 组件：8821cs.ko

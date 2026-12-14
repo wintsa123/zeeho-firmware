@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<QString>::detach_helper(int)：调用 QListData::detach 复制列表数据，用 FUN_00040a20 迁移全部 QString 元素并递增引用计数，旧数据引用归零时用 FUN_00040aa2 释放。
 // 名称：detach_helper
 // 地址：0x41ef8
 // 组件：libapis.so.1.0.0

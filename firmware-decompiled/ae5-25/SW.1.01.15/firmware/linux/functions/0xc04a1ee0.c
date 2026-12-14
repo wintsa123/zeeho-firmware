@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepend_path 的调用。
+// 功能：d_absolute_path：以全局根为基准调用 prepend_path 得到绝对路径，成功返回字符串指针，失败返回错误指针。
 // 名称：d_absolute_path
 // 地址：0xc04a1ee0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_chrdev_region、printk 的调用。
+// 功能：注册名为 iap 的字符设备：分配设备号、初始化并添加 cdev，创建 iapkthread-ncm 内核线程，初始化读/主等待队列和全局链表，供 Apple IAP 协议收发包使用。
 // 名称：iap_probe
 // 地址：0xc05e1db8
 // 组件：Linux

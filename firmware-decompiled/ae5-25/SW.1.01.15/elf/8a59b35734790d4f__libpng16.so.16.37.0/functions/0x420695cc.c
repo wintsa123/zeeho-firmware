@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_42069528、png_error、FUN_42065d3c、strlen、FUN_420687e4，使用字符串 "zTXt: invalid compression type"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_420695cc
 // 地址：0x420695cc
 // 组件：libpng16.so.16.37.0

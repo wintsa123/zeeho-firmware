@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：读取 gadget 序列号字符串：取字符串指针为空时用空串，sprintf 输出并带换行。
 // 名称：gadget_strings_serialnumber_show
 // 地址：0xc05d1560
 // 组件：Linux

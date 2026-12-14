@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_mutex_unlock 的调用。
+// 功能：取出待处理通道任务，按通道关闭状态立即回调或重新安排执行
 // 名称：FUN_00453436
 // 地址：0x453436
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_ComDialogForm 界面搭建：创建对话框遮罩、消息面板、消息标签与确认/取消图标按钮及其布局。
 // 名称：setupUi
 // 地址：0x41ea07ec
 // 组件：libcomviews.so.1.0.0

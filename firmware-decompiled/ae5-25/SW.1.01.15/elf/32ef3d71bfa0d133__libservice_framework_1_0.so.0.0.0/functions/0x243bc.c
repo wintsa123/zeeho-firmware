@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp、android::defaultServiceManager 的调用。
+// 功能：实现 publish：中止执行流程或报告断言失败；调用 accessory::ServiceAnnouncerUtilBinder::publish、servicename、protocol、sp、android::defaultServiceManager，使用字符串 "(serviceInfo!=NULL)"，根据条件分支处理，读写参数对象字段。
 // 名称：publish
 // 地址：0x243bc
 // 组件：libservice_framework_1_0.so.0.0.0

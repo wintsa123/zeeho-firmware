@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kill_fasync 的调用。
+// 功能：租约被破坏时的异步通知回调：调用 kill_fasync(&fl->fl_fasync（+0x50）, 信号 0x1d(SIGIO), 0x20003) 通知租约持有者进程有破坏者，返回 0
 // 名称：lease_break_callback
 // 地址：0xc04bea20
 // 组件：Linux

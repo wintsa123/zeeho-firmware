@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_ok、fwrite 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 nla_ok、fwrite、fprintf、nla_len、nla_is_nested，使用字符串 "[LEFTOVER] %d octets "，并访问全局量 DAT_00021c3c，根据条件分支处理。
 // 名称：FUN_0001b24c
 // 地址：0x1b24c
 // 组件：libnl-3.so.200.26.0

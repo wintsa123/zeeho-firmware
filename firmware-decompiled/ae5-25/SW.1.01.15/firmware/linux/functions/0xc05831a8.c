@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_iter_init、klist_next 的调用。
+// 功能：遍历设备的全部子设备：迭代 children klist 并对每个子设备调用回调，回调非零时提前停止。
 // 名称：device_for_each_child
 // 地址：0xc05831a8
 // 组件：Linux

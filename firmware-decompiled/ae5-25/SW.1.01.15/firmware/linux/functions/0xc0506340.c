@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_probing_notify、warn_slowpath_null 的调用。
+// 功能：对 larval 算法发出 probing notifier（事件 1）促使驱动模块加载，若测试未同步完成则等待 completion，被信号打断时警告并终止该 larval。
 // 名称：crypto_wait_for_test
 // 地址：0xc0506340
 // 组件：Linux

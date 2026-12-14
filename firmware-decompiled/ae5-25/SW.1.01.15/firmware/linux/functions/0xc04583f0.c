@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kernfs_notify 的调用。
+// 功能：通知 cgroup 文件发生变化：关中断后若文件已绑定 kernfs 节点则调用 kernfs_notify，供 poll 等待者感知。
 // 名称：cgroup_file_notify
 // 地址：0xc04583f0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：由 USB 设备对象取得对应 hub 结构：检查设备类型/驱动数据后返回 usb_hub 指针。
 // 名称：usb_hub_to_struct_hub
 // 地址：0xc05ba1d4
 // 组件：Linux

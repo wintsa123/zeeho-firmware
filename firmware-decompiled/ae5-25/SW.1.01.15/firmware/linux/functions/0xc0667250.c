@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pskb_expand_head、__pskb_trim_head 的调用。
+// 功能：裁剪 TCP 发送 skb 的头部数据：保留 skb 或重分配缓冲，调整 seq/长度并返还内存记账。
 // 名称：tcp_trim_head
 // 地址：0xc0667250
 // 组件：Linux

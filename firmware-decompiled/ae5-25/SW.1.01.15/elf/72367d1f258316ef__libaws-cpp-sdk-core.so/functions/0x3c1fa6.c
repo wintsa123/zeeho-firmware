@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取回 unique_ptr<smithy::components::tracing::TracerProvider,Aws::Deleter<...>> 内保存的删除器对象，供自定义释放路径使用。
 // 名称：_M_deleter
 // 地址：0x3c1fa6
 // 组件：libaws-cpp-sdk-core.so

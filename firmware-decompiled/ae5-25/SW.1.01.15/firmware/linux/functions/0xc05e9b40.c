@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的读取路径（rtc_read_alarm），调用 mutex_lock_interruptible、__memzero、rtc_ktime_to_tm。
+// 功能：RTC 读闹钟接口：持 ops 互斥锁检查驱动支持闹钟后，将缓存的下一闹钟定时器到期时间通过 rtc_ktime_to_tm 转成 rtc_time，连同启用标志返回给调用者。
 // 名称：rtc_read_alarm
 // 地址：0xc05e9b40
 // 组件：Linux

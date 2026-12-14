@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、generic_file_read_iter 的调用。
+// 功能：块设备读：比较文件偏移与 bdev inode 大小，已到末尾返回 0，读取会越过末尾时把 iov 长度截到剩余大小，再交给 generic_file_read_iter 读 pagecache
 // 名称：blkdev_read_iter
 // 地址：0xc04b37bc
 // 组件：Linux

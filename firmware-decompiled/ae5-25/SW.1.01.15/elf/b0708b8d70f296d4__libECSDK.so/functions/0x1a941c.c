@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memmove 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、memmove、memchr、FUN_0019a704、FUN_001a9238，使用字符串 "Write callback asked for PAUSE when not suppo…"，并访问全局量 LAB_001a9576，根据条件分支处理。
 // 名称：FUN_001a941c
 // 地址：0x1a941c
 // 组件：libECSDK.so

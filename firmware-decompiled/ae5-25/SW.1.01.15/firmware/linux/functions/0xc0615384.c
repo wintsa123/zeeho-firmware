@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、usb_string_id 的调用。
+// 功能：绑定 Android Accessory gadget function：首次分配字符串 ID，填充 function 结构的名称、接口与操作回调（open/read/write/...），调用 usb_add_function 加入配置。
 // 名称：accessory_function_bind_config
 // 地址：0xc0615384
 // 组件：Linux

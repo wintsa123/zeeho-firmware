@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_to_user 的调用。
+// 功能：把内核 statfs 转成 32 位原生 statfs 结构并拷给用户：先检查 blocks/bfree/bavail/files/ffree 等 64 位计数及其高字能否放入 32 位、fsid 哨兵值是否合法，超范围返回 -EOVERFLOW(0xffffffb5)；校验用户缓冲可写后 arm_copy_to_user 拷贝 0x40 字节，拷贝出错返回 -EFAULT。
 // 名称：do_statfs_native
 // 地址：0xc04ae9c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_path_type、ovl_dentry_version_get 的调用。
+// 功能：重置目录读取状态：当缓存存在且 dentry 版本号变化时释放缓存并清空合并标志；再核对路径类型与标志，对不一致状态告警或清除标志。
 // 名称：ovl_dir_reset
 // 地址：0xc04ebc84
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__ip_select_ident 的调用。
+// 功能：根据 cork 上已排队的片段组装完整 skb：设置 IP 头、选项、标识和校验和，经 icmp_out_count 处理 ICMP 计数，并释放 cork 剩余结构。
 // 名称：__ip_make_skb
 // 地址：0xc06570d0
 // 组件：Linux

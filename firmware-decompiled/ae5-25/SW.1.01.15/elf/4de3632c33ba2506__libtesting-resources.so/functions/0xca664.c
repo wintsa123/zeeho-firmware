@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：逐字段复制 _Vector_impl_data 的三个指针（start、finish、end_of_storage）。
 // 名称：_M_copy_data
 // 地址：0xca664
 // 组件：libtesting-resources.so

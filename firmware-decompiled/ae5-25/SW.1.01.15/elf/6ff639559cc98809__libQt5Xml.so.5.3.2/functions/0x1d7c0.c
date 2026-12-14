@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomAttr::QDomAttr 的调用。
+// 功能：实现 toAttr：处理相关业务逻辑；调用 QDomNode::toAttr、FUN_00021bf0、QDomAttr::QDomAttr，根据条件分支处理，返回处理结果。
 // 名称：toAttr
 // 地址：0x1d7c0
 // 组件：libQt5Xml.so.5.3.2

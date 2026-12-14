@@ -9,7 +9,7 @@
     "external": 65,
     "entries": 155,
     "functions": 90,
-    "unconfirmed": 21,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -697,9 +697,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x953c.c",
-      "sha256": "5915de098c8f44e5203da9610c59735ba2a749c6fe4606ccca66f3defb6b8264",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b91cb11664c71126bb5ae104de6fbefc783e0242c29e4b015704eca665ba0aa8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x9590",
@@ -707,9 +708,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x9590.c",
-      "sha256": "4cdc79a991bf77435f499fe18249718435fecbdf009ef27d6a485769700488dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4014163632c9238907c0e71e472df9c9066498b7a3c9cc95072fc149e4b3408b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_markup_vprintf_escaped、strlen、write、__errno_location、g_free；操作全局量 DAT_00015238；根据条件分支处理"
     },
     {
       "address": "0x961c",
@@ -717,9 +719,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x961c.c",
-      "sha256": "e9205d89ec3148fe681033b60ebd5b818cd03ba3ff4d13a92babfb70fb2e5f1a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77c1f3194e04fec19124f5da285645a83afb5f7b47ead07957efe3884382d8d4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getpid、kill、abort"
     },
     {
       "address": "0x963c",
@@ -727,9 +730,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x963c.c",
-      "sha256": "0600a6028f2e29476f9a5c7d928c022bd41870aa35af88a04fee94861b1eb62b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5042965a04e487f4eba305e565de3c7b9ad4b85f98e5ba73c60ab236a2693090",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_return_if_fail_warning、FUN_0000953c、FUN_00009590、g_print、FUN_0000961c；使用字符串 \"testcase_close\"；并访问全局量 DAT_0001527c"
     },
     {
       "address": "0x981c",
@@ -737,9 +741,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x981c.c",
-      "sha256": "8a48342853b726f6973e87e3c7dcdc3c5f4d135cb21b86e77b67bab4fc038aae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14f3e1a229cacc454c39cef5c5dccb5339e1c24b3fb7aa1b3ea337f8b347eaa3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_strsplit、FUN_0000953c、FUN_00009590、g_strfreev、g_strdup；使用字符串 \"%s<error>%s</error> \"；并访问全局量 DAT_0000c44c"
     },
     {
       "address": "0x9ca8",
@@ -747,9 +752,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x9ca8.c",
-      "sha256": "934d937815f4a09c4a022bf8f8be0609f2e7cadfb910ce91034d33e34adee2df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ffeb1e12a72388d4985227938976491e479c0d5c4853fa256eddc341c4da1668",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_io_channel_read_chars、g_test_log_buffer_push、g_test_log_buffer_pop、FUN_0000981c、g_test_log_msg_free；操作全局量 DAT_0001525c；根据条件分支处理"
     },
     {
       "address": "0x9e60",
@@ -757,9 +763,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x9e60.c",
-      "sha256": "7d560eb100738e2d7750f8f5224b2811bc8705cde259324bdf8b0fe07a80b25f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b010a7e354d48c51d98d46ca8c247902944a968597c2a5a2faf97d2b06b2b828",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_spawn_close_pid；操作全局量 DAT_00015258、DAT_00015254；根据条件分支处理"
     },
     {
       "address": "0x9ee0",
@@ -767,9 +774,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x9ee0.c",
-      "sha256": "711113eb186798696f653ce4ffaa7293b2afb58172929f22448b6e5ebc80154e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "24d6b3d2fe73b1b29e449cd0dfe6f16b1f83b6cc78d4504f84a4156796b31013",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_slist_prepend；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x9f24",
@@ -777,9 +785,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x9f24.c",
-      "sha256": "e3264399d788114b50c8650d5018b6977aac7959f63d1120ff047522216c2cf5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ecd3be37330e0fab4e6d0f6a8a266900cdcc23dc6730b9fbd0fae1f9a2ca7a09",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fcntl、__errno_location；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x9f80",
@@ -787,9 +796,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x9f80.c",
-      "sha256": "614e9e990b5402e1f1ab2d83a2a62bb2d810bbca77971709a230fab00a32bced",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "121222c0cce9fe7cd2b666bfc3a95339d8d1ef07084e303357d129237bb46b98",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_unix_open_pipe、g_log、g_clear_error、g_malloc、g_strdup_printf；使用字符串 \"Failed to open pipe for test binary: %s: %s\"；并访问全局量 DAT_0001522c"
     },
     {
       "address": "0xa96c",
@@ -797,9 +807,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xa96c.c",
-      "sha256": "f651809c3710a7024e8b229614b5b53ffd79750c1ad9641deb2193713601664c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ff293142a059dcd5ef9ed1379723440184cdbd4ad62fdaaef26710ed8563966",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_timer_new、g_print、FUN_0000953c、FUN_00009590、g_timer_start；使用字符串 \"TEST: %s...\"；并访问全局量 DAT_00015280"
     },
     {
       "address": "0xabf8",
@@ -807,9 +818,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xabf8.c",
-      "sha256": "89923f3e5080d478702895207d8f56c442f6ef9b19a96f607aae48e6ff420d58",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ce8b7ad5752cdf458eb89fad18278831f0811293b2ce54c29c787f326ea1d6c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_print、fatal；使用字符串 \"Usage: \"；根据条件分支处理"
     },
     {
       "address": "0xad04",
@@ -817,9 +829,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xad04.c",
-      "sha256": "884f8427e670a08a2f273c9cc90a2a881037ed13ffec70aba012eb5892212011",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3eee0f44c7da86467e7a93fab22c207d6a988d874861f951d5691bf0f10db42",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcmp、g_log_set_always_fatal、FUN_0000abf8、exit、strncmp；使用字符串 \"--g-fatal-warnings\"；并访问全局量 LAB_0000b864"
     },
     {
       "address": "0xb9d4",
@@ -827,9 +840,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xb9d4.c",
-      "sha256": "21dd735c5c427046006a5864ce80a79ef9cbb81cfb4302694ab343dcad7dcf70",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6b39d36b0f224ee1bddb7bc6c563b0d9411714aec5a7ea4b17c9355fc62ba78",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_set_prgname、FUN_0000ad04、FUN_0000abf8、open64、__errno_location；使用字符串 \"Failed to open log file \\'%s\\': %s\"；并访问全局量 DAT_00015250"
     },
     {
       "address": "0xbbf4",
@@ -837,9 +851,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xbbf4.c",
-      "sha256": "22324462bf95a967f862ce37adafc8d4ce66c9da4843de91eb1317d77c2ab584",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a3d9ac2c4f0dda3b9545e298d962d8ed59ff02cb7472fc224d01328ae9b6e2b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0000c244、g_assertion_message_cmpnum；使用字符串 \"gtester.c\"；并访问全局量 DAT_0000c388"
     },
     {
       "address": "0xbcc0",
@@ -847,9 +862,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xbcc0.c",
-      "sha256": "d84fb13aa2c7c47186aac209ea4d24f99214e6eaa7ef74cbffa4ef1bff3de186",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63c98d818aa3aca1ac7fb8e171059ee5089440e3fa59dfcc0fd9ed744ef41d6f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0000c244、g_assertion_message_cmpnum、g_test_message、g_test_bug_base、g_test_bug；使用字符串 \"gtester.c\"；并访问全局量 DAT_0000c388"
     },
     {
       "address": "0xbdbc",
@@ -857,9 +873,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xbdbc.c",
-      "sha256": "a465d0828db9bc3a0cd58a2ff7bcf2ac7da8ae26679f8079f46edfcbbc93f9d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3d9298546452f8f9d66074d9cc60d8e870e9cd01a56992efb31bceca6e75ae95",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0000c244、g_assertion_message_cmpnum；使用字符串 \"gtester.c\"；并访问全局量 DAT_0000c388"
     },
     {
       "address": "0xbe7c",
@@ -867,9 +884,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xbe7c.c",
-      "sha256": "c29a526d983a7416d5160da7d541bfb8b5a316e65e89c6e40b8b3ec4084366d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "48beb8b8b89aebf68a8b7cce747058e9b76ffa362641e84d26db5b7af30e8dcc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_test_init、g_test_add_vtable、g_test_run；使用字符串 \"/gtester/fixture-test\"；返回处理结果"
     },
     {
       "address": "0xc244",
@@ -877,9 +895,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xc244.c",
-      "sha256": "b6f82a54fac3297f6b43c9228608ff9b4fd7fa7400dccc705a7aaa3820b92749",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c13143a33e8f11a320976f0882d15f96e0119f00b39014a41a27d98b354ec85b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4；操作全局量 LAB_0000c024、LAB_0000c0a4；根据条件分支处理"
     },
     {
       "address": "0xc2b8",
@@ -887,9 +906,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xc2b8.c",
-      "sha256": "a52393031464e60ced92a71d7b6b7f88ef4c12f47cfe88f044f0424cfce8291e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c08a65ae8819b4dd896cb119216c26a512b077f1b05ec9f86ba739e94b9a695",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x200000、0xffe00000、0x3e1；返回处理结果"
     },
     {
       "address": "0xc314",
@@ -897,9 +917,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xc314.c",
-      "sha256": "e6da8d4e2450af1a66d10be51d0227cff0bf32a10b264a192d188174ba15d7a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b4ed3e9063b81166a333892deec45d0394ada5c93a43fd6a04478738f7e797f0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_init；包含循环遍历"
     },
     {
       "address": "0xc37c",

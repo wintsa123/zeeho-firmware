@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QElapsedTimer::start、waitForStarted 的调用。
+// 功能：实现 waitForBytesWritten：执行同步、等待或加解锁操作；调用 QProcess::waitForBytesWritten、QElapsedTimer::start、waitForStarted、QElapsedTimer::elapsed、FUN_41578cd4，根据条件分支处理，返回处理结果。
 // 名称：waitForBytesWritten
 // 地址：0x4155aba0
 // 组件：libQt5Core.so.5.3.2

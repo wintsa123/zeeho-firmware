@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_gro_receive、CARRY4 的调用。
+// 功能：IPv4 TCP GRO 接收入口：按需完成 GRO 校验和，记录网络头偏移与 flush_id，调用 tcp_gro_receive 做流聚合。
 // 名称：tcp4_gro_receive
 // 地址：0xc0670ba0
 // 组件：Linux

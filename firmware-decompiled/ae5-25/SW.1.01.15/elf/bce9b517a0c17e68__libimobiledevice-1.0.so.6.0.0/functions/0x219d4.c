@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[1] == 0。
+// 功能：实现 companion_proxy_stop_listening_for_devices：清理、释放相关资源或注销对象；调用 FUN_00022bbc、FUN_00022bb8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：companion_proxy_stop_listening_for_devices
 // 地址：0x219d4
 // 组件：libimobiledevice-1.0.so.6.0.0

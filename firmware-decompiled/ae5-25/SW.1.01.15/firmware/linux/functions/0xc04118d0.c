@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DAT_c0804ff4 执行掩码为 0x80000000 的按位或操作。
+// 功能：从 CPU 上安装 Hyp stub：若全局 stub 向量已设置，则置最高位标记次 CPU 已接管
 // 名称：__hyp_stub_install_secondary
 // 地址：0xc04118d0
 // 组件：Linux

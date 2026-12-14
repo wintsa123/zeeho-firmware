@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__chk_fail 的调用。
+// 功能：实现 __fgetws_unlocked_chk：处理相关业务逻辑；调用 FUN_41dba8ec、coprocessor_movefromRt、__chk_fail，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__fgetws_unlocked_chk
 // 地址：0x41e120b4
 // 组件：libc-2.30.so

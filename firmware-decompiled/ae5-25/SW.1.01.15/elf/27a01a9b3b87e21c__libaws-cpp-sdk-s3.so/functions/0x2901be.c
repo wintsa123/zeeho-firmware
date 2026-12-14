@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001ca026。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001ca026、std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>，根据条件分支处理，包含循环遍历。
 // 名称：FUN_002901be
 // 地址：0x2901be
 // 组件：libaws-cpp-sdk-s3.so

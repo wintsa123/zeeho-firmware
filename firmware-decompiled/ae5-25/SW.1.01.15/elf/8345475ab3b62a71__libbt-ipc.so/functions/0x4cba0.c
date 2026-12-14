@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 BLE Central 当前设备类型（已连接时按 DAT_001281b8 标志返回1或2）。
 // 名称：le_central_get_dev_type
 // 地址：0x4cba0
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QVariant::toBool 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 DataMemoryBarrier、__cxa_guard_acquire、QVariant::toBool、__cxa_guard_release、QVariant::~QVariant，操作全局量 DAT_41a3a5c8、DAT_41a3a5d0，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41894d36
 // 地址：0x41894d36
 // 组件：libQt5Widgets.so.5.3.2

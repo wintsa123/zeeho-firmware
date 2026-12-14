@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：停止以太网 gadget：标记 netdev 队列停止并打印统计，通知 gadget 驱动 disconnect，禁用 IN/OUT 端点（按端口状态重新配置并恢复）后返回 0。
 // 名称：eth_stop
 // 地址：0xc06151c0
 // 组件：Linux

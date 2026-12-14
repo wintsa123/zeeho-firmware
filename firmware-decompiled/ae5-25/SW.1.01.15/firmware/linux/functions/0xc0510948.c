@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scatterwalk_map_and_copy 的调用。
+// 功能：ESN 认证标签生成收尾：根据 assoclen 与偏移量用 scatterwalk_map_and_copy 把 ahash 摘要写入输出 scatterlist 的 ESN 标签位置。
 // 名称：crypto_authenc_esn_genicv_tail.constprop.0
 // 地址：0xc0510948
 // 组件：Linux

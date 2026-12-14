@@ -1,4 +1,4 @@
-// 功能：功能未能确认；菜单 SetOperatorFlag 中可见启动定时器。
+// 功能：Menu::SetOperatorFlag：设置按键操作使能标志，使能时置位操作状态并启动 this+0x88 的 QTimer。
 // 名称：SetOperatorFlag
 // 地址：0x1156f8
 // 组件：libdashclustoractivity.so

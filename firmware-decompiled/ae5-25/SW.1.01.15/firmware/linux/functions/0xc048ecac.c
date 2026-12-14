@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isolate_zspage、__udivsi3 的调用。
+// 功能：zsmalloc 池压缩：逐 size class 找目标空闲 zspage，从较满的源 zspage 搬移对象（mmiocpy），obj_malloc/obj_free 更新槽位与组，回收空 zspage 并返回释放页数
 // 名称：zs_compact
 // 地址：0xc048ecac
 // 组件：Linux

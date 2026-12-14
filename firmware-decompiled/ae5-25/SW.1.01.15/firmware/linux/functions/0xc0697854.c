@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scan_children、kfree_skb 的调用。
+// 功能：执行 unix 套接字垃圾回收：标记不可达的 inflight socket、释放超时未取走的 skb 并唤醒等待者。
 // 名称：unix_gc
 // 地址：0xc0697854
 // 组件：Linux

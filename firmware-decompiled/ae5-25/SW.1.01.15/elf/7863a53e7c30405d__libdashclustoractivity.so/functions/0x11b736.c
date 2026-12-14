@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::translate 的调用。
+// 功能：QPainter::translate：float 坐标平移重载的内部转发，实际进入以 QPointF 为参数的 QPainter::translate 实现。
 // 名称：translate
 // 地址：0x11b736
 // 组件：libdashclustoractivity.so

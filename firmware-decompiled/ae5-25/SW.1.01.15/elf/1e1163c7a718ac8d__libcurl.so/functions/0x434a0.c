@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00020dc4、FUN_0004334c、FUN_00042fe0、FUN_0004341c、FUN_0003e694，使用字符串 "SMB upload needs to know the size up front"，并访问全局量 LAB_000435ba，按多分支选择处理路径。
 // 名称：FUN_000434a0
 // 地址：0x434a0
 // 组件：libcurl.so

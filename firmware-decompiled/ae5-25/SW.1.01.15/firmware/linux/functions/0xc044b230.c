@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：根据 NTP 频率与偏移参数重新计算每秒 tick 长度等因子，将结果写入 timekeeper/NTP 的频率与 tick 修正字段。
 // 名称：ntp_update_frequency
 // 地址：0xc044b230
 // 组件：Linux

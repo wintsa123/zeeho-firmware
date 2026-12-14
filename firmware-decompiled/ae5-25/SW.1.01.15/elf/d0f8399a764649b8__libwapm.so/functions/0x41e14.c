@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nanosleep、CriticalSectionScoped::CriticalSectionScoped 的调用。
+// 功能：实现 StopThread：清理、释放相关资源或注销对象；调用 webrtc::TraceImpl::StopThread、nanosleep、CriticalSectionScoped::CriticalSectionScoped、CriticalSectionScoped::~CriticalSectionScoped，返回处理结果。
 // 名称：StopThread
 // 地址：0x41e14
 // 组件：libwapm.so

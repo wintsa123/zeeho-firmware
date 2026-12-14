@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：互斥锁快速解锁(mutex_unlock)：原子将锁计数加1(清除拥有者标记)，若结果>=1(无等待者)直接返回；否则调用 __mutex_unlock_slowpath 唤醒等待队列中的任务。
 // 名称：mutex_unlock
 // 地址：0xc06cdcd8
 // 组件：Linux

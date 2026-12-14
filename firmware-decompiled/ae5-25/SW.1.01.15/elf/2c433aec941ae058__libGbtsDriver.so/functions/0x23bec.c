@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncpy 的调用。
+// 功能：实现 splitcmd：处理相关业务逻辑；调用 strlen、malloc、strncpy、strchr、realloc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：splitcmd
 // 地址：0x23bec
 // 组件：libGbtsDriver.so

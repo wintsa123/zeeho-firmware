@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 0xc 处的函数指针间接调用。
+// 功能：TX 队列 sysfs 属性写入通用入口：属性对象存在 store 回调时以 netdev_queue 为参数调用，否则返回 -EIO。
 // 名称：netdev_queue_attr_store
 // 地址：0xc063acd4
 // 组件：Linux

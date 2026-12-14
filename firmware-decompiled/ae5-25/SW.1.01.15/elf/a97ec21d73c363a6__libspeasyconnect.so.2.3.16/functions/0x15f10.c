@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::compare 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<std::__cxx11::string,void*(*)()>>：处理相关业务逻辑；调用 operator_new、std::__cxx11::string::string、std::__cxx11::string::compare、std::_Rb_tree_decrement、std::__cxx11::string::_M_dispose，操作全局量 LAB_00015f74、LAB_00015f94，根据条件分支处理，包含循环遍历。
 // 名称：_M_emplace_unique<std::pair<std::__cxx11::string,void*(*)()>>
 // 地址：0x15f10
 // 组件：libspeasyconnect.so.2.3.16

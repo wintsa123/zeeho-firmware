@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_resolve_path、strdup 的调用。
+// 功能：实现 mnt_pretty_path：处理相关业务逻辑；调用 mnt_resolve_path、strdup、strncmp、FUN_00039438、FUN_000392c0，使用字符串 "none"，根据条件分支处理，返回处理结果。
 // 名称：mnt_pretty_path
 // 地址：0x1a010
 // 组件：libmount.so.1.1.0

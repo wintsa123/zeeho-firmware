@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::S3::S3ExpressIdentityProvider::GetMutexForBucketName、lock_guard 的调用。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 Aws::S3::S3ExpressIdentityProvider::GetMutexForBucketName、lock_guard、shared_ptr、Aws::S3::DefaultAsyncS3ExpressIdentityProvider::threadSafeKeyHas，返回处理结果。
 // 名称：FUN_001c9e8a
 // 地址：0x1c9e8a
 // 组件：libaws-cpp-sdk-s3.so

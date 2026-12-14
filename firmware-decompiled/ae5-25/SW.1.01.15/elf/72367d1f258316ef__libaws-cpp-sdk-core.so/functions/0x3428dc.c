@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Function_base::_Function_base 的调用。
+// 功能：调用该 std::function 内部保存的目标对象并复制到指定 Any_data（复制/移动构造管理路径）。
 // 名称：FUN_003428dc
 // 地址：0x3428dc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_permission、down_write 的调用。
+// 功能：创建硬链接：may_linkat 检查源 inode 类型/可链接性，检查父目录写权限，调用 dir->i_op->link（带 flags），并做 __break_lease、ihold、fsnotify_link 与 d_instantiate。
 // 名称：vfs_link
 // 地址：0xc0499b7c
 // 组件：Linux

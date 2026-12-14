@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0039ed1e。
+// 功能：EndpointParameter 拷贝构造辅助：经函数对象/委托复制 EndpointParameter 到临时缓冲区。
 // 名称：FUN_0039fce0
 // 地址：0x39fce0
 // 组件：libaws-cpp-sdk-core.so

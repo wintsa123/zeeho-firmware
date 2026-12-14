@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::connectImpl、Connection 的调用。
+// 功能：CustomFunction::slot_dialogConnect：从父对象链取出 BaseDialog 实例，若存在则把其 MessageCenter 信号连接到本对象的 MessageCenterListen 槽（参数 DIALOG_INFO、QString）。
 // 名称：slot_dialogConnect
 // 地址：0xb9f88
 // 组件：libdashclustoractivity.so

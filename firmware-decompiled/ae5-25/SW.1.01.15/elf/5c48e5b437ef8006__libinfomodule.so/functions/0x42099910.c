@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QVariant::QVariant 的调用。
+// 功能：根据活动名设置系统状态，并对蓝牙/手机互联类活动触发通话状态检查。
 // 名称：entryChange
 // 地址：0x42099910
 // 组件：libinfomodule.so

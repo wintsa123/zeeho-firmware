@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算前导零位数的操作。
+// 功能：实现 __aeabi_uidiv：处理相关业务逻辑；调用 block、LZCOUNT，操作全局量 UNK_420cf9c0，根据条件分支处理。
 // 名称：__aeabi_uidiv
 // 地址：0x420cf988
 // 组件：libgcc_s.so.1

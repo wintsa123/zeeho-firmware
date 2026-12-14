@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec_minmax、neigh_proc_update 的调用。
+// 功能：零下界到 INT_MAX 的邻居 sysctl 整型参数读写：调用 PROC_INT_MIN_MAX 处理，写成功后经过 neigh_proc_update。
 // 名称：neigh_proc_dointvec_zero_intmax
 // 地址：0xc06316c4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、del_timer 的调用。
+// 功能：实现 cfg80211_rtw_cancel_remain_on_channel：处理相关业务逻辑；调用 printk、s、del_timer、rtw_cancel_roch_cmd，使用字符串 "%s%sRTW: %s(%s)%s cookie:0x%llx "，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_rtw_cancel_remain_on_channel
 // 地址：0x7c0b0
 // 组件：8821cs.ko

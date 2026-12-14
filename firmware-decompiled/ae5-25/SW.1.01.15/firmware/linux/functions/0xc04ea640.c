@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_path_real、ovl_override_creds 的调用。
+// 功能：读取目录属性：在覆盖凭证下对真实路径 vfs_getattr，成功后改写 st_dev 为 overlay 设备号、st_ino 为 overlay inode 编号并清理字段，对只读下层目录设置相应标记。
 // 名称：ovl_dir_getattr
 // 地址：0xc04ea640
 // 组件：Linux

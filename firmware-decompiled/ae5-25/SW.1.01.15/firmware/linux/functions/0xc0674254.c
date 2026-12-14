@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udp4_lib_lookup、ipv4_sk_update_pmtu 的调用。
+// 功能：处理 IPv4 UDP 错误：从原始 ICMP 载荷解析内层 UDP 头并查找对应套接字，按 ICMP 类型更新 PMTU/重定向或经 ip_icmp_error 投递错误，最后调用套接字错误回调唤醒等待者。
 // 名称：__udp4_lib_err
 // 地址：0xc0674254
 // 组件：Linux

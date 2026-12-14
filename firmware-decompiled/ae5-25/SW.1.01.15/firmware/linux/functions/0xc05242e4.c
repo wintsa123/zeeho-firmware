@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_device 的调用。
+// 功能：结束分区迭代：释放当前持有的分区设备引用（put_device）。
 // 名称：disk_part_iter_exit
 // 地址：0xc05242e4
 // 组件：Linux

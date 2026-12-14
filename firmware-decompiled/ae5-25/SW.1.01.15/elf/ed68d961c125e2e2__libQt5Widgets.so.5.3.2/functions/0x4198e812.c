@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 modifierMask：处理相关业务逻辑；调用 QMouseEventTransition::modifierMask，返回处理结果。
 // 名称：modifierMask
 // 地址：0x4198e812
 // 组件：libQt5Widgets.so.5.3.2

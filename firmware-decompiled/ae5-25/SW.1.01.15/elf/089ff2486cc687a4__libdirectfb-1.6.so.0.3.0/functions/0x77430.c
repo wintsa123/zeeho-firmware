@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_rectangle_intersect、dfb_state_init 的调用。
+// 功能：实现 dfb_gfx_stretch_stereo：处理相关业务逻辑；调用 dfb_rectangle_intersect、pthread_mutex_lock、dfb_state_init、dfb_gfxcard_batchstretchblit、dfb_gfxcard_stop_drawing，操作全局量 DAT_000c1290、DAT_000c12a8，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_gfx_stretch_stereo
 // 地址：0x77430
 // 组件：libdirectfb-1.6.so.0.3.0

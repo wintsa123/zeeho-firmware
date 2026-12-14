@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy_from_user、lock_sock_nested 的调用。
+// 功能：实现 TCP setsockopt：处理拥塞控制算法、NODELAY、keepalive、拥塞窗口、快速打开、重传/窗口参数等，必要时加锁或检查 CAP_NET_ADMIN。
 // 名称：tcp_setsockopt
 // 地址：0xc065d3e0
 // 组件：Linux

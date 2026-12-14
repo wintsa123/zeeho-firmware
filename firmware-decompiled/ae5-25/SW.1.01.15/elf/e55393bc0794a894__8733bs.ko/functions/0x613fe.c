@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_write_bt_physical_efuse、printk 的调用。
+// 功能：实现 rtw_efuse_bt_access：处理相关业务逻辑；调用 rtw_halmac_write_bt_physical_efuse、printk、_rtw_zmalloc、rtw_halmac_read_bt_physical_efuse_map、_rtw_mfree，使用字符串 "%s%sRTW: ERROR %s: rtw_halmac_write_bt_physic…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_efuse_bt_access
 // 地址：0x613fe
 // 组件：8733bs.ko

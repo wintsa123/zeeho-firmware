@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_backtrace、aws_fatal_assert 的调用。
+// 功能：把当前调用栈写入日志：采集最多 128 帧，若为空则断言日志级别大于 0 并在当前日志器接受该级别时记录 Unable to capture backtrace；否则生成符号数组，逐帧在级别允许时调用日志器输出每条符号，最后释放符号内存。
 // 名称：aws_backtrace_log
 // 地址：0x56c73c
 // 组件：libaws-cpp-sdk-core.so

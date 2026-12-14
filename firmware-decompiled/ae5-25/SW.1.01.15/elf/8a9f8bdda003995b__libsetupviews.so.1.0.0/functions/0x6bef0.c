@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupView::RefreshSelectItem：按 key 从模型找到对应的设置条目并写入新的 QVariant 数据，列出更新成功返回 1，模型为空或找不到条目返回 0。
 // 名称：RefreshSelectItem
 // 地址：0x6bef0
 // 组件：libsetupviews.so.1.0.0

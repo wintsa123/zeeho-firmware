@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 thread_group_cputime、ExclusiveAccess 的调用。
+// 功能：管理线程组 CPU 统计定时器：必要时启动 cputimer、采样并更新线程组累计 CPU 时间
 // 名称：thread_group_cputimer
 // 地址：0xc04475e0
 // 组件：Linux

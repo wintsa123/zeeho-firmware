@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：usb-storage 断开：置停止标志唤醒控制线程、取消延迟扫描、释放 autopm 引用、移除 SCSI host 并释放全部资源。
 // 名称：usb_stor_disconnect
 // 地址：0xc05ce144
 // 组件：Linux

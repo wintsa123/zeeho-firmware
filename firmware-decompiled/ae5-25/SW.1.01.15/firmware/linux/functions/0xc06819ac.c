@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、rb_insert_color 的调用。
+// 功能：将收到的IP分片按偏移插入队列rbtree：检测重叠/重复（返回-1/-2），新片段rb_insert_color插入并更新队列长度。
 // 名称：inet_frag_queue_insert
 // 地址：0xc06819ac
 // 组件：Linux

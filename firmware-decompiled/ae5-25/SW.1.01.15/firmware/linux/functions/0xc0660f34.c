@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_dsack_set_part_0 的调用。
+// 功能：扩展 D-SACK 范围：已有 D-SACK 时把新重复段合并进范围，否则调用 tcp_dsack_set。
 // 名称：tcp_dsack_extend
 // 地址：0xc0660f34
 // 组件：Linux

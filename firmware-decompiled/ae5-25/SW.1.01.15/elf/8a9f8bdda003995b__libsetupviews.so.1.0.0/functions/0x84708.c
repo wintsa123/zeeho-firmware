@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupDisplayView::exeDisplaySetting：按参数类型（0亮度/1对比度/2色调/3饱和度）并根据 driver 字段选择面板或 CVBS 通道，调用 DisplayControl 对应 setPanel*/setCvbs* 接口写入值（值×2），保存设置项与 vendor 数据；未知类型打印警告。
 // 名称：exeDisplaySetting
 // 地址：0x84708
 // 组件：libsetupviews.so.1.0.0

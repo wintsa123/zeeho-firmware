@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：轻量级信号量(ldsem)写获取：原子给计数减 0xffff(写锁位)，若低16位等于1(独占成功)返回true；否则关中断把写 waiter 挂入队列，循环检查当前计数：可获取时调整计数并最后一次尝试 CAS 成功则唤醒读者(__ldsem_wake_readers)，否则按指定状态调用 schedule_timeout 睡眠超时；获得写锁返回true，被打断/超时则摘除 waiter 并返回false。
 // 名称：ldsem_down_write
 // 地址：0xc06cecec
 // 组件：Linux

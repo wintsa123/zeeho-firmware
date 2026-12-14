@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_get_tx_power_index_ex、rtw_hal_set_tx_power_index 的调用。
+// 功能：实现 phy_set_tx_power_index_by_rate_section：设置、写入或发送数据；调用 phy_get_tx_power_index_ex、rtw_hal_set_tx_power_index、printk、warn_slowpath_null，使用字符串 "%s%sRTW: Invalid RateSection %d in %s"，根据条件分支处理，包含循环遍历。
 // 名称：phy_set_tx_power_index_by_rate_section
 // 地址：0x9e556
 // 组件：8733bs.ko

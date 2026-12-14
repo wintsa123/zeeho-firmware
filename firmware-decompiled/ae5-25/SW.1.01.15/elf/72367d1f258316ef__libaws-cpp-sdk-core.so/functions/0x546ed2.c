@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：AWS 加密抽象层平台初始化：检测并加载 libcrypto/awslc 符号，填充 EVP/HMAC vtable；入参 param_1，主要调用 FUN_00546c94，返回无返回值。
 // 名称：aws_cal_platform_init
 // 地址：0x546ed2
 // 组件：libaws-cpp-sdk-core.so

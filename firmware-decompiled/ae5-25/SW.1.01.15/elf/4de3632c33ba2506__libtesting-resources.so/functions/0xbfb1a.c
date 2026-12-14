@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：testing::Message 对另一 Message 的输出重载，将后者的文本写入内部 stringstream。
 // 名称：operator<<
 // 地址：0xbfb1a
 // 组件：libtesting-resources.so

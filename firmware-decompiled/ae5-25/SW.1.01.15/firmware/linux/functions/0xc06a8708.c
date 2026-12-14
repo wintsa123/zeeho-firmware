@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、lock_sock_nested 的调用。
+// 功能：实现 IPv6 getsockopt 主逻辑：按选项读取多播、流量标签、路径 MTU、错误队列与接收控制信息等状态并拷贝到用户态。
 // 名称：do_ipv6_getsockopt.constprop.0
 // 地址：0xc06a8708
 // 组件：Linux

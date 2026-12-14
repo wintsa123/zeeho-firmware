@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_00055690 的操作。
+// 功能：实现 gcoOS_SetDebugLevelZone：输出日志或调试信息；操作全局量 DAT_00055690、DAT_00055694。
 // 名称：gcoOS_SetDebugLevelZone
 // 地址：0x351bc
 // 组件：libGAL.so

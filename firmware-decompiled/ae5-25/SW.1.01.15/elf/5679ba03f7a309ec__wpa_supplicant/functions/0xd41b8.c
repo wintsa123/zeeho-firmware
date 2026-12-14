@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000208cc、FUN_0001c9da、malloc、FUN_0001faa0、free，使用字符串 "EAP method updated anonymous_identity"，并访问全局量 LAB_0010a304_1，根据条件分支处理。
 // 名称：FUN_000d41b8
 // 地址：0xd41b8
 // 组件：wpa_supplicant

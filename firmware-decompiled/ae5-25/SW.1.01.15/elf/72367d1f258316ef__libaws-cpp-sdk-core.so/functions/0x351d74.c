@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::__uninitialized_copy_a：把 Array<uchar>* const* 区间转交 uninitialized_copy，在未初始化存储中复制指针元素并返回目标尾指针。
 // 名称：__uninitialized_copy_a<Aws::Utils::Array<unsigned_char>*const*,Aws::Utils::Array<unsigned_char>**,Aws::Utils::Array<unsigned_char>*>
 // 地址：0x351d74
 // 组件：libaws-cpp-sdk-core.so

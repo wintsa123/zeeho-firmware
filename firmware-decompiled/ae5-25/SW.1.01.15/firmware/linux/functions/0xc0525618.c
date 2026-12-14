@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable 的调用。
+// 功能：校验 SCSI 命令权限：具备 CAP_SYS_RAWIO 时放行；否则按命令 opcode 查白名单表，只允许安全命令，其余返回 -EPERM。
 // 名称：blk_verify_command
 // 地址：0xc0525618
 // 组件：Linux

@@ -9,7 +9,7 @@
     "external": 13,
     "entries": 76,
     "functions": 63,
-    "unconfirmed": 34,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -251,9 +251,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11450.c",
-      "sha256": "c02571cbe38f79261072f275269451d458e3477b67633fbbdb285e2f0f54d729",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d35c1dc4d633000c34f79f9e69cd2d4ce512b8610722041f5e0dd72daff2f19e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00011454；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x11484",
@@ -270,9 +271,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x114f0.c",
-      "sha256": "5003eb017f868c59393029ad99be5a979c4395490e378ba6a1ca98cf85717434",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e0a073912fa76c70aab935cc95e35c676be06bfb1bba0406c2d4f05dec99970",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcmp、puts；使用字符串 \"We can\\'t match any character set\"；并访问全局量 DAT_000391d4"
     },
     {
       "address": "0x11618",
@@ -298,9 +300,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11620.c",
-      "sha256": "2f8015aa910624c747cfa3680273ad58555b839e146f84c7222a79adaea7eb79",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e33b09301d0b0bef7225c392fe3fa5692a7223f71dde232c5c82e75f09e1e4d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cs_malloc；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x116d8",
@@ -308,9 +311,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x116d8.c",
-      "sha256": "e61a4c5db5e989dfd61b50b322591def17cf178ee12ab3b1bd8d52239453ceab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b50d4014e88bcdffdafb27ca99a3d50d9cb614671da33a43685399504c641195",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cs_malloc；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x11780",
@@ -318,9 +322,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11780.c",
-      "sha256": "067bef3e5eecee2b97c12bf8efac2b46d10bdeb177eec8f47874cbab62d63c0f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "40b0a038bf0af312da625c25f404c8e4fa0869775b0c43ea1238d8df5d3a9834",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00039208；根据条件分支处理；使用常量 0x3f7d70a4、0x3c23d70a"
     },
     {
       "address": "0x1183c",
@@ -328,9 +333,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1183c.c",
-      "sha256": "6eece825e26942be97d3c2a508b61e110c3d3568e5003bfd13e70558ee34ab53",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55287a4a3bec6a5fbdb56a91b1fcc01ff3182cf926a50b776796526654a1d40d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorSignedToFloat；操作全局量 DAT_00039224、DAT_0003921c；根据条件分支处理"
     },
     {
       "address": "0x118a4",
@@ -338,9 +344,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x118a4.c",
-      "sha256": "4c33963a332374ade89d57130c8af2c33cb61bc42397548a83ca0b57fedcd0cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "719d0caf59c19ae8950b54e4d3bda22a68d3c314e723c9b83d9bd02f5c0440ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001183c；操作全局量 DAT_00039224、DAT_0003921c；根据条件分支处理"
     },
     {
       "address": "0x11afc",
@@ -357,9 +364,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11b08.c",
-      "sha256": "856dd9480070af429d8efe8a2ca62d85b22191c66b8348e5ffda9098e6199e8f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4da36ce31bdcb3534411999f1f2fa7e73b07f4583285a6f3f157783b104f955d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorSignedToFloat；操作全局量 DAT_0003923c、DAT_00039234；根据条件分支处理"
     },
     {
       "address": "0x11b70",
@@ -367,9 +375,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11b70.c",
-      "sha256": "8910a93c3dd831d4f6764361f72420cfb714f545f07a3ec55dac27521f792cab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6463860d42d93ab3595736d5f5afb4dad2178978db84eaa543de9f52541350b1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011b08；操作全局量 DAT_0003923c、DAT_00039234；根据条件分支处理"
     },
     {
       "address": "0x11dc8",
@@ -377,9 +386,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11dc8.c",
-      "sha256": "fcb3059414e541ea4a8adbe86be10a890c212ca6f11d74db867809ba75687b38",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2098ffed2d109fb9e7fc044cbb184d2bedcd446848dcf2822b2eb727f1f7b54",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorSignedToFloat；操作全局量 DAT_00039254、DAT_0003924c；根据条件分支处理"
     },
     {
       "address": "0x11e30",
@@ -387,9 +397,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11e30.c",
-      "sha256": "b2e3a6bb1210d80afb3358db055b80a99f0f117bd5bd16fc54b6e6aa111999dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1d07e0ac94971bbe1ce9d2d40f17fded0897169ccc4cd86c990c075b3e37c342",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011dc8；操作全局量 DAT_00039254、DAT_0003924c；根据条件分支处理"
     },
     {
       "address": "0x12088",
@@ -397,9 +408,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12088.c",
-      "sha256": "85607639a399d03b070be1b230a68ba546e4a35027113c3e02d91b0423023a7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f0c1852bb7f8138bf747e99dbe98c4f29f12605d1fbf7f93e88acd71e3aefed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorSignedToFloat；操作全局量 DAT_0003926c、DAT_00039264；根据条件分支处理"
     },
     {
       "address": "0x120f0",
@@ -407,9 +419,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x120f0.c",
-      "sha256": "7a766a1e62cec62efa8530433f5eab461c93f326c815b8985ef21cb647c03a06",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8527d5c9e206ad2521f1529bf15675a0bcdee2adaf566d3800c8c5549222abf4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012088；操作全局量 DAT_0003926c、DAT_00039264；根据条件分支处理"
     },
     {
       "address": "0x12344",
@@ -417,9 +430,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12344.c",
-      "sha256": "a91e01cfe42e8903524209fda0e9f8141d898ac5a8d061e664a1c509f0388f13",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db26e427e6a9dec055f972f848656bca6c8d1331f67286e7292c602ee120a36c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorSignedToFloat；操作全局量 DAT_00039284、DAT_0003927c；根据条件分支处理"
     },
     {
       "address": "0x123b0",
@@ -427,9 +441,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x123b0.c",
-      "sha256": "6a2dcf33eb44a19fee13a6aadcadb4958f42c01486d676204c77b836be6dc9db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "302756b9726f924ef264075470eb1507ba46e1dda942d8a47a60952eedb02356",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012344；操作全局量 DAT_00039284、DAT_0003927c；根据条件分支处理"
     },
     {
       "address": "0x126bc",
@@ -437,9 +452,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x126bc.c",
-      "sha256": "c81c4c6ac4c0efa09c68d7002ba11e389c15581b9b9c7f86b599cd2433ff991f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "69eed91a26bf551eadbf6f43b39181aca43ebe88680ca7005301102b1c620e45",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x12798",
@@ -447,9 +463,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12798.c",
-      "sha256": "56b151ae218baa21d8a962c7739d433e5b64724df397bed4d08e898c577e639e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0208abe502dcc31766c98e9568190a3bde56c1156b5ed285707f8f068c473ca2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorUnsignedToFloat；操作全局量 DAT_000392b8、DAT_000392ac；根据条件分支处理"
     },
     {
       "address": "0x129ac",
@@ -457,9 +474,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x129ac.c",
-      "sha256": "5e1ed2fb81a9bd04960e6de907b227f2129ba569c90844e114eb97c8610656c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d66d9f2097a38ced4279a9c5f41ef02b4e9206696f9877243a2410e40f046a27",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorUnsignedToFloat；操作全局量 DAT_000392dc、DAT_000392d0；根据条件分支处理"
     },
     {
       "address": "0x12bc0",
@@ -467,9 +485,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12bc0.c",
-      "sha256": "5aa3ae6c0cc3e0eefca68cdf70c557c39d9996309ad0ca866d83e342e96aeed4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "16b475d81bd4d1baf31798315690debb40a8839c2c06db505545cc6029bfdefd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorUnsignedToFloat；操作全局量 DAT_00039300、DAT_000392f4；根据条件分支处理"
     },
     {
       "address": "0x12de4",
@@ -477,9 +496,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12de4.c",
-      "sha256": "fa29dd7817dc3b6a50f00dfe2b837d4182c951c876644680a869c5a2901953c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34edebcb429fef4acdb008f67978c011a7d6e9da4487194f12e830b117b3b65f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorUnsignedToFloat；操作全局量 DAT_00039324、DAT_00039318；根据条件分支处理"
     },
     {
       "address": "0x12ff8",
@@ -487,9 +507,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12ff8.c",
-      "sha256": "bac764e1ae8dbddfbcad59bff505bf59a4c1058d53768bdceba3dc1319f10dfa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e42a3a9286ee3aa08f412b359dca9342aadaeb7d093aab9e97b67fbef562fc87",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorUnsignedToFloat；操作全局量 DAT_00039348、DAT_0003933c；根据条件分支处理"
     },
     {
       "address": "0x1320c",
@@ -497,9 +518,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1320c.c",
-      "sha256": "234c167f0f7bbc0d2f6007abcb58fd95586c04b1ef28cbf38a832d7f922f109b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c7e5dc8cf7a043389a5ba03b135035bea64146078f92709fb0ec97a7f45d9f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorUnsignedToFloat；操作全局量 DAT_0003936c、DAT_00039360；根据条件分支处理"
     },
     {
       "address": "0x13420",
@@ -507,9 +529,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13420.c",
-      "sha256": "32c77fb920ce01548ce861072a592ff47c3f55bde9c8af34e72821546e77af27",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a55f26be4f6a2b051c5b605c92c095a43db102f470142a73ba9b3435ef1fd063",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorUnsignedToFloat；操作全局量 DAT_00039390、DAT_00039384；根据条件分支处理"
     },
     {
       "address": "0x13644",
@@ -517,9 +540,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13644.c",
-      "sha256": "94e25608f181dc216f19c8856d3ca6c2fdde90f9e49e635cffa696a7da64c08f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26322b7f6323c390ba049c11049eaf0978cc572dc771e389bb0005e9c21abef9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorSignedToFloat；操作全局量 DAT_000393a8、DAT_000393a0；根据条件分支处理"
     },
     {
       "address": "0x136ac",
@@ -527,9 +551,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x136ac.c",
-      "sha256": "412df5fffe1fdce3daee2cc4da55c2fe6e731da33f22668a1af260709a65e211",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e4473987093db27807ee09a06a79b24ef9a5e8ff1ddb087f0d140facef856894",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013644；操作全局量 DAT_000393a8、DAT_000393a0；根据条件分支处理"
     },
     {
       "address": "0x13938",
@@ -537,9 +562,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13938.c",
-      "sha256": "fe275c537c6381cdaa64dc2ed08282867fdc32e6d7416281e4a2c1bc60d1099f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "711b4e2389b8304710181346844de6260391c745aa5c2e01b298331cd2de4371",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorUnsignedToFloat；操作全局量 DAT_000393cc、DAT_000393c0；根据条件分支处理"
     },
     {
       "address": "0x13b4c",
@@ -547,9 +573,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13b4c.c",
-      "sha256": "202c7d3f00db21a831550c1e4a5648a3148c87cfc3a3f3c94994a68e078e0994",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b52e0a38c9753b9afac681604ad38f5c6c712e6225f32a7dc61d9966f26c824",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_000393dc；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x13b84",
@@ -557,9 +584,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13b84.c",
-      "sha256": "d3e887ac8c4afb0215670502c8a9e8007fe5402bd7b6a794ba08786ec86a76a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "afa75bc7644e1da6aa372fc5baf20845a8b1bc3f191617d4089c3a59c49de7f7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013b4c；操作全局量 DAT_000393dc、DAT_000393d8；根据条件分支处理"
     },
     {
       "address": "0x13d10",
@@ -567,9 +595,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13d10.c",
-      "sha256": "389516a633735f6c0706d139be628afcbbaf98c24cb7ef73a2ea1c1790b36508",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "35ba6c75395584c4cd2f8886b0c473072d4b1d83279d7f84013d92c6f889cc53",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorUnsignedToFloat；操作全局量 DAT_00039404、DAT_000393f8；根据条件分支处理"
     },
     {
       "address": "0x13f24",
@@ -577,9 +606,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13f24.c",
-      "sha256": "b0d3cfc1b642a8b866977568e6aa9bd29aa3a18bdc241b1393a4ea433544784b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01b87adc263548f20a24dd42fb2d64aa74ed26dd6dfc3a0916fa9ed589d89225",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorUnsignedToFloat；操作全局量 DAT_00039428、DAT_0003941c；根据条件分支处理"
     },
     {
       "address": "0x14294",
@@ -587,9 +617,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14294.c",
-      "sha256": "91cbc6472b62141c189805f9e249e537a5d66fdf3395ed005275a2b2454e2004",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b0aa34b52a552b905b1398bafa5c339685e802da24ce5867ec828fd5e82f910",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorUnsignedToFloat；操作全局量 DAT_00039464、DAT_00039458；根据条件分支处理"
     },
     {
       "address": "0x144a8",
@@ -597,9 +628,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x144a8.c",
-      "sha256": "755723d4a4fae33bf8e012cb704fc141b8cf97ebd37653a57b83c22cdb58498c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bde5700bbe7947695dd61cad1d1ea76f90dbb7f1bfc5db49ff2f7c96e9f71bfe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorUnsignedToFloat；操作全局量 DAT_00039488、DAT_0003947c；根据条件分支处理"
     },
     {
       "address": "0x146d0",
@@ -607,9 +639,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x146d0.c",
-      "sha256": "a3ae76ad44f7fe7ae710fa65a262d5c30d9263bdc78f57271382aa9d0c3b7366",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9dcac8449a4820f347c931115b235d61d6a55406ded8853cdf74f502dbfdd572",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorUnsignedToFloat；操作全局量 DAT_000394ac、DAT_000394a0；根据条件分支处理"
     },
     {
       "address": "0x148f8",
@@ -617,9 +650,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x148f8.c",
-      "sha256": "c4f5fb9fd4eea2b2f6d036f256aa7792f01c40e5b208c54b7940cd3d43ac8d4a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "980034ada81e00ac43dd58747c7ee49cf410edcc2356dc77f64efc8b07750fbf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、findPossibleEncodings、strcasecmp、strlen、malloc；使用字符串 \"[E][CODECGUSS]%s %d input param is NULL \"；按多分支选择处理路径"
     },
     {
       "address": "0x14c9c",

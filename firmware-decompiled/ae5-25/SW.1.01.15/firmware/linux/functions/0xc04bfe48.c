@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_lock_inode、init_wait_entry 的调用。
+// 功能：按锁类型带等待获取 inode 锁：fl_flags&3 为 FL_POSIX 时循环调用 posix_lock_inode(inode, fl, 0)，返回等待码 1 时以 fl_wait（+0x34）可中断等待并检查信号，被信号打断则摘除阻塞链返回、否则重试；为 FL_FLOCK 时循环调用 flock_lock_inode 并同样等待；其他类型触发 software_udf BUG 陷阱
 // 名称：locks_lock_inode_wait
 // 地址：0xc04bfe48
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __destroy<std::pair<std::__cxx11::string,std::__cxx11::string>*>：清理、释放相关资源或注销对象；调用 __destroy<std::pair<std::__cxx11::string, std::__cxx11::string >*>、__addressof<std::pair<std::__cxx11::string,std::__cxx11::string>>、_Destroy<std::pair<std::__cxx11::strin…
 // 名称：__destroy<std::pair<std::__cxx11::string,std::__cxx11::string>*>
 // 地址：0x2443f0
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、xfrm_policy_walk_init 的调用。
+// 功能：发起 SADB_X_SPDDUMP 策略 dump：在 dump_lock 下若当前没有活动 dump，则保存请求首字节与序号，设置策略遍历回调(+0x1d8)与清理回调(+0x1dc)，用 xfrm_policy_walk_init 初始化遍历，解锁后调用 pfkey_do_dump 产出首批消息；已有 dump 时返回-EBUSY。
 // 名称：pfkey_spddump
 // 地址：0xc06c5040
 // 组件：Linux

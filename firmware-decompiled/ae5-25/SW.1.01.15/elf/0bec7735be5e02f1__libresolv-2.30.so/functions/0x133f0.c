@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_format_ttl、sprintf 的调用。
+// 功能：实现 __p_time：处理相关业务逻辑；调用 ns_format_ttl、sprintf，使用字符串 "%u"，并访问全局量 DAT_0002c1c0，根据条件分支处理。
 // 名称：__p_time
 // 地址：0x133f0
 // 组件：libresolv-2.30.so

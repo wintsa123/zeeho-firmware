@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：CPU idle 主循环：进入 nohz idle 状态，执行 arch_cpu_idle 前后钩子，调用 default_idle_call/cpu_idle_poll 等 idle 例程，再经 schedule_preempt_disabled 让出 CPU，循环直到有任务可运行。
 // 名称：cpu_startup_entry
 // 地址：0xc043a5b0
 // 组件：Linux

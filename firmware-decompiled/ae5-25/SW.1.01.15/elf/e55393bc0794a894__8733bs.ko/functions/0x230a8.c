@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_sitesurvey_cmd、__local_bh_enable_ip 的调用。
+// 功能：实现 rtw_set_802_11_bssid_list_scan：解析输入并执行相应处理流程；调用 rtw_sitesurvey_cmd、__local_bh_enable_ip，返回处理结果。
 // 名称：rtw_set_802_11_bssid_list_scan
 // 地址：0x230a8
 // 组件：8733bs.ko

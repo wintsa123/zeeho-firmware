@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_alloc_simple、nlmsg_append 的调用。
+// 功能：实现 rtnl_tc_msg_build：处理相关业务逻辑；调用 nlmsg_alloc_simple、nlmsg_append、nla_put、rtnl_tc_get_ops、rtnl_tc_data，使用字符串 "cgroup"，并访问全局量 LAB_0004c108，根据条件分支处理。
 // 名称：rtnl_tc_msg_build
 // 地址：0x4c014
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_h2_stream_encode_data_frame。
+// 功能：返回待写队列队首项的结束写标志（写项偏移 0x14）
 // 名称：FUN_00441f28
 // 地址：0x441f28
 // 组件：libaws-cpp-sdk-core.so

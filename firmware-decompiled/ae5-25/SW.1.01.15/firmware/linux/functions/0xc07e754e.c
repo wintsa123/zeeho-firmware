@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_end_of_DRAM、printk 的调用。
+// 功能：声明 CMA 连续内存区：确定 DRAM 末尾与对齐地址，用 memblock_alloc_range 尝试分配，处理与保留区冲突后调用 memblock_reserve 锁定并用 cma_init_reserved_mem 注册，失败释放已分配内存。
 // 名称：__declare_contiguous
 // 地址：0xc07e754e
 // 组件：Linux

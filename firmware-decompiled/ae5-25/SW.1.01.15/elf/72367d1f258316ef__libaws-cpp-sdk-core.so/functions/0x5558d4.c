@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_split_on_char、aws_logger_get 的调用。
+// 功能：按路径游标穿过 JSON 对象/数组取值；入参 param_1、param_2、param_3、param_4、param_5，主要调用 FUN_0055442a、aws_byte_cursor_split_on_char、FUN_005546c4、FUN_0055478c，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_path_through_json
 // 地址：0x5558d4
 // 组件：libaws-cpp-sdk-core.so

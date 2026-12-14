@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的等待路径（uart_wait_modem_status），调用 add_wait_queue、remove_wait_queue、__wake_up。
+// 功能：等待 modem 状态变化：把任务加入端口等待队列，等待 delta 状态或超时后移除等待并返回新状态。
 // 名称：uart_wait_modem_status
 // 地址：0xc05658e4
 // 组件：Linux

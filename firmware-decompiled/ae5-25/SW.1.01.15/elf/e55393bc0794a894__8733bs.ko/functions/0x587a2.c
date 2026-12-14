@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_tim_map_is_set 的调用。
+// 功能：实现 mgmt_xmitframe_enqueue_for_sleeping_sta：设置、写入或发送数据；调用 printk、state、rtw_tim_map_is_set、rtw_list_insert_tail、rtw_tim_map_set，使用字符串 "%s%sRTW: %s, psta==NUL don\'t need enqueue, p…"，根据条件分支处理，读写参数对象字段。
 // 名称：mgmt_xmitframe_enqueue_for_sleeping_sta
 // 地址：0x587a2
 // 组件：8733bs.ko

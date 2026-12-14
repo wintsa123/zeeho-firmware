@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004a7d80、FUN_005380f0。
+// 功能：s2n 接收 early data；入参 param_1、param_2、param_3、param_4、param_5，主要调用 FUN_004a7d80、FUN_005380f0、FUN_004a7e4c、FUN_004fbab4，返回处理结果。
 // 名称：s2n_recv_early_data
 // 地址：0x538480
 // 组件：libaws-cpp-sdk-core.so

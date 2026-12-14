@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_shash_digest、mmiocpy 的调用。
+// 功能：HMAC 密钥设置：对超长密钥先做 shash 摘要，生成 ipad（0x36）与 opad（0x5c）块，重置内外层 shash 状态。
 // 名称：hmac_setkey
 // 地址：0xc0509c44
 // 组件：Linux

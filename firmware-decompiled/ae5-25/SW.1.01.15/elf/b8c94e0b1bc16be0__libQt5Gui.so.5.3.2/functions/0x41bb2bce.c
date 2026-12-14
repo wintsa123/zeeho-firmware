@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 this 偏移 0x48 处的操作。
+// 功能：实现 invalidate：处理相关业务逻辑；调用 QGridLayoutEngine::invalidate，读写参数对象字段，返回处理结果。
 // 名称：invalidate
 // 地址：0x41bb2bce
 // 组件：libQt5Gui.so.5.3.2

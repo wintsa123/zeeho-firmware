@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_GetDTGFormat 的调用。
+// 功能：实现 GetDTGFormat：转换、编码或序列化数据；调用 dispctrl::DispControl::GetDTGFormat、MID_DISP_GetDTGFormat，返回处理结果。
 // 名称：GetDTGFormat
 // 地址：0x20668
 // 组件：libdisp_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufUse、xmlBufAvail 的调用。
+// 功能：实现 xmlCharEncFirstLineInput：处理相关业务逻辑；调用 xmlBufUse、xmlBufAvail、xmlBufGrow、xmlBufEnd、xmlBufContent，使用字符串 "0x%02X 0x%02X 0x%02X 0x%02X"，并访问全局量 LAB_00032228，根据条件分支处理。
 // 名称：xmlCharEncFirstLineInput
 // 地址：0x32140
 // 组件：libxml2.so.2.9.4

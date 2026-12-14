@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_buffer_allocz 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_log、av_buffer_allocz、av_buffer_unref、av_get_picture_type_char、FUN_003e7f94，使用字符串 "ignoring last missing slice "，并访问全局量 LAB_000da3ac，根据条件分支处理。
 // 名称：FUN_000da308
 // 地址：0xda308
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTPhoneMgr_pbap_test_connect：初始化、分配或创建对象并建立所需关联；调用 spbt::SPBlueToothImpl::BTPhoneMgr_pbap_test_connect、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTPhoneMgr_pbap_test_connect"，根据条件分支处理，读写参数对象字段。
 // 名称：BTPhoneMgr_pbap_test_connect
 // 地址：0x373b8
 // 组件：libspbluetooth.so

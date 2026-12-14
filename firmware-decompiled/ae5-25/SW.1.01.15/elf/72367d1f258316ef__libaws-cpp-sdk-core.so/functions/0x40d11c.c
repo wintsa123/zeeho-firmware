@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_append_dynamic 的调用。
+// 功能：把签名状态对应的签名字符串追加到 byte_buf。
 // 名称：FUN_0040d11c
 // 地址：0x40d11c
 // 组件：libaws-cpp-sdk-core.so

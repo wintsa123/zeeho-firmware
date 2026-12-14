@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：FUN_000e0b12(Data*)：QList<QPointF> 底层数据释放辅助；从末元素向前遍历并 operator_delete 非空元素（元素大小 8，即 QPointF），随后 QListData::dispose 释放数据块。
 // 名称：FUN_000e0b12
 // 地址：0xe0b12
 // 组件：libdashclustoractivity.so

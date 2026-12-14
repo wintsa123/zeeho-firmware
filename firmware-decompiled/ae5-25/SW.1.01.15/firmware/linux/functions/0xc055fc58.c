@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_console_locked、warn_slowpath_null 的调用。
+// 功能：执行屏幕消隐：检查锁，保存屏幕、隐藏光标、调用驱动的 blank 回调并启动消隐定时器，发送 VT_EVENT_BLANK 事件。
 // 名称：do_blank_screen
 // 地址：0xc055fc58
 // 组件：Linux

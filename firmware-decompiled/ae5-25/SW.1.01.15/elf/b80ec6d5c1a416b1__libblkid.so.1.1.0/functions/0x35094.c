@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、getpid 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00034b9c、__errno_location、getpid、fprintf、FUN_0003419c，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_0004f8a8，根据条件分支处理。
 // 名称：FUN_00035094
 // 地址：0x35094
 // 组件：libblkid.so.1.1.0

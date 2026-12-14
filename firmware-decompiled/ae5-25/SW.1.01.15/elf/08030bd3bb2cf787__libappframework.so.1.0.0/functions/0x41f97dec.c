@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：Qt 原子计数减一：在独占访问下递减并返回剩余值是否非零。
 // 名称：deref<int>
 // 地址：0x41f97dec
 // 组件：libappframework.so.1.0.0

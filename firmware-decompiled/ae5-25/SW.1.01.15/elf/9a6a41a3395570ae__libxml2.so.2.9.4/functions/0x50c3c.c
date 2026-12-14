@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fflush、__xmlIOErr 的调用。
+// 功能：实现 xmlFileClose：清理、释放相关资源或注销对象；调用 fflush、__xmlIOErr、fclose，使用字符串 "fflush()"，根据条件分支处理，返回处理结果。
 // 名称：xmlFileClose
 // 地址：0x50c3c
 // 组件：libxml2.so.2.9.4

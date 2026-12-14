@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_attribute_list、free_handle_list 的调用。
+// 功能：实现 SDS_add_continuation：设置、写入或发送数据；调用 free_attribute_list、free_handle_list、FUN_00257890、FUN_00257820、sdp_uint16_w，根据条件分支处理，读写参数对象字段。
 // 名称：SDS_add_continuation
 // 地址：0x258e24
 // 组件：libGbtsTask.so

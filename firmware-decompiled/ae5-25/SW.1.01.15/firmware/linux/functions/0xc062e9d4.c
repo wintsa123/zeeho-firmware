@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：处理设备 down 对 dst 的影响：调用协议 ops->ifdown 回调，若 dst 绑定该设备则把输入输出改为丢弃，或在带 force 参数时改挂到 loopback 设备并调整设备引用。
 // 名称：dst_ifdown
 // 地址：0xc062e9d4
 // 组件：Linux

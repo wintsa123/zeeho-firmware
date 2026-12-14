@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00013230、FUN_00017fac。
+// 功能：实现 libusb_free_streams：清理、释放相关资源或注销对象；调用 block、FUN_00013230、FUN_00017fac，使用字符串 "libusb_free_streams"，根据条件分支处理，读写参数对象字段。
 // 名称：libusb_free_streams
 // 地址：0x13e74
 // 组件：libusb-1.0.so.0.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；TimeSet ReInit 中可见启动定时器。
+// 功能：时间设置页刷新：读取 IPC setItem1 与 MCU 在线时间开关，刷新界面/时间显示并启动定时器。
 // 名称：ReInit
 // 地址：0x14308c
 // 组件：libdashclustoractivity.so

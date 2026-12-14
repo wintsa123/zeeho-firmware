@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTSrv_connect：初始化、分配或创建对象并建立所需关联；调用 spbt::SPBlueToothImpl::BTSrv_connect、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTSrv_connect"，根据条件分支处理，返回处理结果。
 // 名称：BTSrv_connect
 // 地址：0x32e78
 // 组件：libspbluetooth.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_group_int、_M_pad 的调用。
+// 功能：实现 _M_insert_int<long>：设置、写入或发送数据；调用 std::ostreambuf_iterator<char, std::char_traits<char> > >::_M_insert_int<long>、std::ostreambuf_iterator<char,std::char_traits<char>>>::_M_insert_int<long>、operator、__int_to_char<char,unsigned_long>、_M_group_int，操作全局量 LAB…
 // 名称：_M_insert_int<long>
 // 地址：0x241400
 // 组件：libECSDK.so

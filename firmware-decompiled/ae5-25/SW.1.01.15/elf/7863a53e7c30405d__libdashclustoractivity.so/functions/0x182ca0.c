@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slot_MCUCOM_SIGNAL_TRIP1_AVERAGE_POWER_CONSUM、QString::number 的调用。
+// 功能：InstanceElecConsume::slot_MCUCOM_SIGNAL_TRIP1_AVERAGE_POWER_CONSUM：接收单程平均电耗值：首次写入持久属性标记有效后，把参数转为字符串写入系统属性 persist.sys.pre_elect_consume 并打日志。
 // 名称：slot_MCUCOM_SIGNAL_TRIP1_AVERAGE_POWER_CONSUM
 // 地址：0x182ca0
 // 组件：libdashclustoractivity.so

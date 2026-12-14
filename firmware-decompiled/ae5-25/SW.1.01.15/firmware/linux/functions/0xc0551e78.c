@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_lock、__tty_fasync 的调用。
+// 功能：带 tty 锁的 fasync 入口：加 tty_lock，若文件属于 hung_up_tty_fops 返回 -ENOTTY，否则调用 __tty_fasync
 // 名称：tty_fasync
 // 地址：0xc0551e78
 // 组件：Linux

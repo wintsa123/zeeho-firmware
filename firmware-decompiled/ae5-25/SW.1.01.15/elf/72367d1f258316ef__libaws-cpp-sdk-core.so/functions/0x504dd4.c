@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：确定性随机位生成器（DRBG）：从 DRBG 生成指定数量的随机位；先检查 param_1、param_2 是否为空；把结果写入输出参数 *param_1；主要调用 FUN_004f3c00、FUN_00504b44、FUN_004fbab4、FUN_00504b9e；通过循环遍历或分批处理数据；失败返回 -1。
 // 名称：FUN_00504dd4
 // 地址：0x504dd4
 // 组件：libaws-cpp-sdk-core.so

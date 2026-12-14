@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_seconds、xfrm_policy_delete 的调用。
+// 功能：策略定时器处理：检查过期时间，通知 KM 策略过期，必要时删除策略并重新设定时器。
 // 名称：xfrm_policy_timer
 // 地址：0xc068b254
 // 组件：Linux

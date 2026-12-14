@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、seq_puts 的调用。
+// 功能：在 /proc/net/ipv6_route 中输出一条 FIB6 路由的文本记录。
 // 名称：ipv6_route_seq_show
 // 地址：0xc06a723c
 // 组件：Linux

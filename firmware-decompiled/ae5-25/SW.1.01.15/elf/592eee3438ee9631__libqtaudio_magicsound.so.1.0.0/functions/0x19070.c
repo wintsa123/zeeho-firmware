@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAudioFormat::channelCount、QAudioFormat::sampleSize 的调用。
+// 功能：实现 processedUSecs：处理相关业务逻辑；调用 QMagicsoundAudioOutput::processedUSecs、QAudioFormat::channelCount、QAudioFormat::sampleSize、__aeabi_ldivmod、QAudioFormat::sampleRate，根据条件分支处理，返回处理结果。
 // 名称：processedUSecs
 // 地址：0x19070
 // 组件：libqtaudio_magicsound.so.1.0.0

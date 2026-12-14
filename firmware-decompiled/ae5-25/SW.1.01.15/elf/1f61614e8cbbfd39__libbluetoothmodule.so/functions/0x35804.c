@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、AutoPrint::point 的调用。
+// 功能：更新通话号码与状态：号码非空时若 findCallNumberList 未找到则调用 upDateCallNumber 添加号码，随后调用 upDateCallstatus 更新状态。
 // 名称：upDateCallNumberAndStatus
 // 地址：0x35804
 // 组件：libbluetoothmodule.so

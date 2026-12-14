@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、mutex_lock 的调用。
+// 功能：实现 reg_regdb_apply：处理相关业务逻辑；调用 rtnl_lock、mutex_lock、set_regdom、kfree、mutex_unlock，操作全局量 DAT_000353a0、DAT_000353ac，根据条件分支处理，包含循环遍历。
 // 名称：reg_regdb_apply
 // 地址：0x15b4c
 // 组件：cfg80211.ko

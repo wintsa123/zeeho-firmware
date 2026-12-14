@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：注册蓝牙音频回调：把回调指针保存到全局 mBTAudioCbk 并记录地址日志。
 // 名称：BTAudioMgr_regAudioCallback
 // 地址：0x3742c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的设置路径（uart_set_options），调用 __memzero、tty_termios_encode_baud_rate。
+// 功能：根据解析后的控制台选项设置 uart_port 的 termios（波特率、数据位、校验、流控），并在驱动支持时应用。
 // 名称：uart_set_options
 // 地址：0xc0564288
 // 组件：Linux

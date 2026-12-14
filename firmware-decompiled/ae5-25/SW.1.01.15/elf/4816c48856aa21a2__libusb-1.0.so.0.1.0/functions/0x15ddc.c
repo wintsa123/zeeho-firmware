@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_destroy 的调用。
+// 功能：实现 libusb_free_transfer：清理、释放相关资源或注销对象；调用 FUN_00013230、free、pthread_mutex_destroy，使用字符串 "libusb_free_transfer"，根据条件分支处理，读写参数对象字段。
 // 名称：libusb_free_transfer
 // 地址：0x15ddc
 // 组件：libusb-1.0.so.0.1.0

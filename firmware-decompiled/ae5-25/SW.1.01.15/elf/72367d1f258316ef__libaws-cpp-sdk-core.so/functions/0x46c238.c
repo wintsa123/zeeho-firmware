@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_channel_task_init 的调用。
+// 功能：收到读窗口增量后调度后续读取任务
 // 名称：FUN_0046c238
 // 地址：0x46c238
 // 组件：libaws-cpp-sdk-core.so

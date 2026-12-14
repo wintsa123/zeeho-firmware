@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、UnitTest 的调用。
+// 功能：通过一次性初始化和内存屏障返回 UnitTest 全局单例实例。
 // 名称：GetInstance
 // 地址：0xb3d46
 // 组件：libtesting-resources.so

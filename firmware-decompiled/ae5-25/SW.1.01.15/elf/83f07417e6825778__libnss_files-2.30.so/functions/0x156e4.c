@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、coprocessor_movefromRt 的调用。
+// 功能：实现 _nss_files_initgroups_dyn：处理相关业务逻辑；调用 fopen、coprocessor_movefromRt、fgetpos、__getdelim、free，使用字符串 "/etc/group"，并访问全局量 LAB_00015740，根据条件分支处理。
 // 名称：_nss_files_initgroups_dyn
 // 地址：0x156e4
 // 组件：libnss_files-2.30.so

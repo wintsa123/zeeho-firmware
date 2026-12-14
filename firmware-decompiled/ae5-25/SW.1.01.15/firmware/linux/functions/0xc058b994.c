@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pm_clk_resume、pm_generic_runtime_resume 的调用。
+// 功能：runtime resume 回调：先恢复 PM clock，再调用通用 runtime_resume。
 // 名称：pm_clk_runtime_resume
 // 地址：0xc058b994
 // 组件：Linux

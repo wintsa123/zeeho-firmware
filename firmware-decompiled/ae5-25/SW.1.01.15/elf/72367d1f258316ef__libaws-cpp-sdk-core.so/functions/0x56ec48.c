@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_byte_cursor_trim_pred 的调用。
+// 功能：读取虚拟化产品名称：从环境对象偏移0x20的缓冲区构造 byte_cursor，调用同一裁剪谓词去除首尾字符后输出游标并返回。
 // 名称：aws_system_environment_get_virtualization_product_name
 // 地址：0x56ec48
 // 组件：libaws-cpp-sdk-core.so

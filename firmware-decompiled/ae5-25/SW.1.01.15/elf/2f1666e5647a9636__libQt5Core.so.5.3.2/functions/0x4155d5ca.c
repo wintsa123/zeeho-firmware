@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextStream::setFieldAlignment 的调用。
+// 功能：实现 right：处理相关业务逻辑；调用 QTextStream::setFieldAlignment，返回处理结果。
 // 名称：right
 // 地址：0x4155d5ca
 // 组件：libQt5Core.so.5.3.2

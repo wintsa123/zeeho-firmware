@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fields_length、get_field_length 的调用。
+// 功能：实现 cfcp_parse_package：解析输入并执行相应处理流程；调用 get_fields_length、get_field_length、__memzero、printk、dequeue_recv_fifo，使用字符串 "cfcp_parse_package"，并访问全局量 LAB_00012836，根据条件分支处理。
 // 名称：cfcp_parse_package
 // 地址：0x125d8
 // 组件：rcar-taurus-cfcp.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000199b0。
+// 功能：实现 sqlite3_db_readonly：处理相关业务逻辑；调用 FUN_000199b0，根据条件分支处理，返回处理结果。
 // 名称：sqlite3_db_readonly
 // 地址：0x19a54
 // 组件：libsqlite3.so.0.8.6

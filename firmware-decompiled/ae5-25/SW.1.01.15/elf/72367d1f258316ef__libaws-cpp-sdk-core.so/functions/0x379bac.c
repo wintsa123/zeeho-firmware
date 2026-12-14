@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetXmlPayload 的调用。
+// 功能：XmlErrorMarshaller 的 GetXmlPayloadFromError 实现：解析错误响应中的 XML 错误节点并提取 code/message/request id 等字段。
 // 名称：GetXmlPayloadFromError
 // 地址：0x379bac
 // 组件：libaws-cpp-sdk-core.so

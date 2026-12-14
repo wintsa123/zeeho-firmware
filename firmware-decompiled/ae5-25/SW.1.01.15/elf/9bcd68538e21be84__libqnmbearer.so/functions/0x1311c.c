@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::QObject、QDBusConnection::systemBus 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::QObject、operator_new、FUN_00015fca、FUN_00015fe0、QDBusConnection::systemBus，使用字符串 "org.freedesktop.NetworkManager"，并访问全局量 PTR_LAB_0001709a_1_00029ce8，根据条件分支处理。
 // 名称：FUN_0001311c
 // 地址：0x1311c
 // 组件：libqnmbearer.so

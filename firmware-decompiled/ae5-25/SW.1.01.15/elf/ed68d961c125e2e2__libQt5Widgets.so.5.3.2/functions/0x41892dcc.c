@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWindow::setKeyboardGrabEnabled、SUB41 的调用。
+// 功能：实现 releaseKeyboard：清理、释放相关资源或注销对象；调用 QWidget::releaseKeyboard、FUN_41892d18、QWindow::setKeyboardGrabEnabled，操作全局量 DAT_41a3a5a8，根据条件分支处理，返回处理结果。
 // 名称：releaseKeyboard
 // 地址：0x41892dcc
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector 的调用。
+// 功能：返回进程命令行参数向量。
 // 名称：GetArgvs[abi:cxx11]
 // 地址：0xa6b30
 // 组件：libtesting-resources.so

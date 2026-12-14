@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_down_sema、rtw_ps_deny_get 的调用。
+// 功能：实现 p2p_ps_wk_hdl：处理相关业务逻辑；调用 _rtw_down_sema、rtw_ps_deny_get、_rtw_up_sema、rtw_mi_check_fwstate、printk，使用字符串 "%s%sRTW: %s(): Enter CTW, change SmartPS "，根据条件分支处理，读写参数对象字段。
 // 名称：p2p_ps_wk_hdl
 // 地址：0x5d73a
 // 组件：8821cs.ko

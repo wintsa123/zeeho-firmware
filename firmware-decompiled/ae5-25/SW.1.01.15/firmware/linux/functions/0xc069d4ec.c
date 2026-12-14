@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、ip6_route_add 的调用。
+// 功能：添加 IPv6 组播路由 ff00::/8：构造路由配置并调用 ip6_route_add。
 // 名称：addrconf_add_mroute
 // 地址：0xc069d4ec
 // 组件：Linux

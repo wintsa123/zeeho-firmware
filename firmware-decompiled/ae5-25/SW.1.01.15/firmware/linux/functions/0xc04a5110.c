@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：获取挂载命名空间（或相关引用计数字段）的引用：若 task/nsproxy 中的指针非空，则在 lockref 语义的原子重试下将计数加一并返回该对象指针；字段为空返回 NULL。
 // 名称：mntns_get
 // 地址：0xc04a5110
 // 组件：Linux

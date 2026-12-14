@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f1de08、FUN_00f1dee4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_00f1de08、FUN_00f1dee4、FUN_00f1e588、FUN_00f19ce4，使用字符串 "logo number large then logo list!! "，根据条件分支处理。
 // 名称：FUN_00f2f218
 // 地址：0xf2f218
 // 组件：U-Boot

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的更新路径（yaffs_update_oh），调用 builtin_strncpy、yaffs_check_gc、yaffs_check_obj_details_loaded。
+// 功能：构造并写入对象头：读旧对象头保留名称，填充对象类型、父对象号、属性、别名/设备号与扩展属性（按需 nval_set/nval_del），经端序转换和校验后调用 yaffs_write_new_chunk 写新 chunk 并删除旧对象头 chunk，返回新 chunk 号。
 // 名称：yaffs_update_oh
 // 地址：0xc04f3468
 // 组件：Linux

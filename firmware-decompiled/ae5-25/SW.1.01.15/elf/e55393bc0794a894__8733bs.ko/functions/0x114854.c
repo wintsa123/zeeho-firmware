@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：实现 rtw_btc_ex_media_status_notify：处理相关业务逻辑；调用 snprintf、s、printk、FUN_0010ed2c、FUN_00110130，使用字符串 "[BTCoex], %s(): BSSID = %02x %02X %02X %02x %…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_btc_ex_media_status_notify
 // 地址：0x114854
 // 组件：8733bs.ko

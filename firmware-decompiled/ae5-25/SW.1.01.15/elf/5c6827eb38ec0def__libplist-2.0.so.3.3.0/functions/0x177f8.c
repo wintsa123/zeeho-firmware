@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_get_key_val 的调用。
+// 功能：实现 plist_dict_next_item：处理相关业务逻辑；调用 plist_get_node_type、plist_get_key_val、FUN_00018340，根据条件分支处理，读写参数对象字段。
 // 名称：plist_dict_next_item
 // 地址：0x177f8
 // 组件：libplist-2.0.so.3.3.0

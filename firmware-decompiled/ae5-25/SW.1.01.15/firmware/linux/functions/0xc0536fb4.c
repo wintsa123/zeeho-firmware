@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、kstrdup_const 的调用。
+// 功能：若格式串无需格式化则返回常量字符串，否则 kvasprintf 分配格式化结果
 // 名称：kvasprintf_const
 // 地址：0xc0536fb4
 // 组件：Linux

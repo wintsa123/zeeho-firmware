@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dequeue_rt_stack、__enqueue_rt_entity 的调用。
+// 功能：把 RT 实体出队：dequeue_rt_stack 摘除实体后，根据队列状态调用 enqueue_top_rt_rq 重新登记顶层计数。
 // 名称：dequeue_rt_entity
 // 地址：0xc0438e0c
 // 组件：Linux

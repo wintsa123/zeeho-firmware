@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、kfree_skb 的调用。
+// 功能：处理 BOOTP/DHCP 服务器应答：校验 UDP 校验和及以太/IP/UDP/BOOTP 头，匹配事务 ID 与 magic cookie，解析子网掩码、网关、DNS、主机名、域名、厂商类别、MTU、广播地址、客户端 ID 和 DHCP 消息类型等选项并保存，置应答标志。
 // 名称：ic_bootp_recv
 // 地址：0xc07f0430
 // 组件：Linux

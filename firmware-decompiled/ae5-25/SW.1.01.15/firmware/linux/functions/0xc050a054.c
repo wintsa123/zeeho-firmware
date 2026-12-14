@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、crypto_destroy_tfm 的调用。
+// 功能：归还默认 null skcipher 引用：加锁递减计数，计数归零时销毁 tfm 并清空全局指针。
 // 名称：crypto_put_default_null_skcipher
 // 地址：0xc050a054
 // 组件：Linux

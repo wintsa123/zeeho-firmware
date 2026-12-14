@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EscapeJavadoc、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 WriteEnumDocComment：设置、写入或发送数据；调用 google::protobuf::compiler::java::WriteEnumDocComment、EscapeJavadoc、google::protobuf::io::Printer::Print、operator_delete、google::protobuf::EnumDescriptor::GetSourceLocation，使用字符串 "/** * Protobuf enum {@code $fullname$} "…
 // 名称：WriteEnumDocComment
 // 地址：0x68588
 // 组件：libprotoc.so.8.0.0

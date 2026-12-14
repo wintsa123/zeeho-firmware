@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_stream_get_incoming_response_status、aws_logger_get 的调用。
+// 功能：处理 CONNECT 响应头：无错误时读取响应状态码并保存，非 200 时记录错误日志并设置错误 0x817；随后调用代理策略协商器 vtable+8 传入状态码
 // 名称：FUN_00448de6
 // 地址：0x448de6
 // 组件：libaws-cpp-sdk-core.so

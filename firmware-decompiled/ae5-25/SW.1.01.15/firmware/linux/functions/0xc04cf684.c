@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、down_read 的调用。
+// 功能：打开 configfs 属性文件的内部实现：分配 configfs_buffer，读锁下校验 item/attribute，取模块引用，按读写标志检查 show/store 回调是否齐全，初始化 mutex 并挂到 file->private_data。
 // 名称：__configfs_open_file
 // 地址：0xc04cf684
 // 组件：Linux

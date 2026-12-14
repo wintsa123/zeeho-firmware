@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：初始化某 swap 设备的 frontswap：把传入的位图指针存入 swap_info->frontswap_map（为 NULL 时告警返回），随后遍历 frontswap_ops 列表逐个调用其 init(type) 回调。
 // 名称：__frontswap_init
 // 地址：0xc0489a00
 // 组件：Linux

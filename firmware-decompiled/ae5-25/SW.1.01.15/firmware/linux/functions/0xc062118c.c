@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、fget_raw 的调用。
+// 功能：解析发送消息的辅助数据：遍历 msg_control 中 cmsghdr，对 SCM_RIGHTS 分配 scm_fp_list 并用 fget_raw 取得文件描述符对应文件，对 SCM_CREDENTIALS 校验 pid 与命名空间权限并填充 scm；出错时 __scm_destroy 清理并返回错误码。
 // 名称：__scm_send
 // 地址：0xc062118c
 // 组件：Linux

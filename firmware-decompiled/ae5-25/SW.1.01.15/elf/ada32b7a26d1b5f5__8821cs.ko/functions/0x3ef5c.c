@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp、_rtw_memcpy 的调用。
+// 功能：实现 WMM_param_handler：处理相关业务逻辑；调用 _rtw_memcmp、_rtw_memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：WMM_param_handler
 // 地址：0x3ef5c
 // 组件：8821cs.ko

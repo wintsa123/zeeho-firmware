@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取全局 fault_around_bytes：把当前按页取整的预读字节数写入输出缓冲区并返回 0（单值 sysctl 项）。
 // 名称：fault_around_bytes_get
 // 地址：0xc0479bbc
 // 组件：Linux

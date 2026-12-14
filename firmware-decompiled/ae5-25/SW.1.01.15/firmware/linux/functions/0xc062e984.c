@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、dst_init 的调用。
+// 功能：分配 dst 条目：若 dst_ops 提供自定义分配回调且当前用量低于阈值则优先使用，否则从 ops->kmem_cachep 取 slab 分配，随后调用 dst_init 初始化；失败返回 NULL。
 // 名称：dst_alloc
 // 地址：0xc062e984
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 splus_pps::Subscriber::self 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 network_pps::NetEventSubscriberImpl::start、FUN_000157c4、splus_pps::Subscriber::self、FUN_00014750，使用字符串 "NetEventSubscriber"，返回处理结果。
 // 名称：start
 // 地址：0x158e8
 // 组件：libnetwork_pps.so.1.1.2

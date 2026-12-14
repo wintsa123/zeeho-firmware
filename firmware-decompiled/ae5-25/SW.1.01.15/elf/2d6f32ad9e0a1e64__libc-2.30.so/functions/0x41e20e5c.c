@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__nss_next2 的调用。
+// 功能：实现 getsecretkey：处理相关业务逻辑；调用 FUN_41e1ecd4、coprocessor_movefromRt、__nss_next2，使用字符串 "getsecretkey"，并访问全局量 DAT_41e640e8，根据条件分支处理。
 // 名称：getsecretkey
 // 地址：0x41e20e5c
 // 组件：libc-2.30.so

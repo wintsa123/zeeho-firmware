@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_is_connected、dm_sm_acl_timeout_security 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dm_acl_is_connected、dm_sm_acl_timeout_security、dm_acl_idle_timeout_change、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0026620c
 // 地址：0x26620c
 // 组件：libGbtsTask.so

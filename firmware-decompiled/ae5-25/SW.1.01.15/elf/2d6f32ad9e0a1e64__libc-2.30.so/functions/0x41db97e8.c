@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、_IO_free_backup_area、abort、_IO_free_wbackup_area、FUN_41dbf290，根据条件分支处理，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：FUN_41db97e8
 // 地址：0x41db97e8
 // 组件：libc-2.30.so

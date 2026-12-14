@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::free_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_000146c0、QHashData::free_helper、FUN_000147b4，操作全局量 PTR_FUN_0001506e_1_00028c9c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001506e
 // 地址：0x1506e
 // 组件：libibusplatforminputcontextplugin.so

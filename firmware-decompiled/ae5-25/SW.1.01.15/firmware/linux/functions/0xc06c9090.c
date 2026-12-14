@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_put、schedule 的调用。
+// 功能：从 klist 中移除节点并同步等待完成：在栈上注册 klist_remove 等待项挂入全局等待链表，调用 klist_put(node,1) 标记删除并递减引用，然后循环 schedule() 直到被 klist_dec_and_del 唤醒(标志置1)，最后清除等待标志返回。
 // 名称：klist_remove
 // 地址：0xc06c9090
 // 组件：Linux

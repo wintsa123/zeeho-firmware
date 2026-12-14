@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：ActiveLable::keyReleaseEvent(QKeyEvent*)：活动标签按键释放；打印日志 ActiveLable ::keyReleaseEvent 后，把事件转发给 *(int*)(*(int*)(this+4)+8) 所指对象的虚函数 vtable+0x60（keyReleaseEvent）。
 // 名称：keyReleaseEvent
 // 地址：0xe7254
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBccmdBccmdCommandBuild 的调用。
+// 功能：实现 CsrBccmdGetChipVerHandler：查询、读取或获取所需数据；调用 CsrBccmdBccmdCommandBuild、FUN_002967e8，读写参数对象字段。
 // 名称：CsrBccmdGetChipVerHandler
 // 地址：0x296ad0
 // 组件：libGbtsTask.so

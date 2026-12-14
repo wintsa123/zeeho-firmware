@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：连接参数准备回调任务：在事件循环线程安装 socket/TLS 处理器并执行连接回调
 // 名称：s_aws_connection_args_setup_callback_task_fn
 // 地址：0x4552d4
 // 组件：libaws-cpp-sdk-core.so

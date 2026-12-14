@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、BIO_fd_non_fatal_error 的调用。
+// 功能：实现 BIO_fd_should_retry：检查条件或比较数据并返回判断结果；调用 __errno_location、BIO_fd_non_fatal_error，根据条件分支处理，返回处理结果。
 // 名称：BIO_fd_should_retry
 // 地址：0x7fd48
 // 组件：libcrypto.so.1.1

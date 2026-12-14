@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_fs_is_swaparea、mnt_fs_get_source 的调用。
+// 功能：实现 mnt_context_prepare_mount：中止执行流程或报告断言失败；调用 mnt_fs_is_swaparea、mnt_fs_get_source、mnt_fs_get_target、__assert_fail、mnt_context_switch_target_ns，使用字符串 "cxt->helper_exec_status == 1"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_context_prepare_mount
 // 地址：0x2c1ac
 // 组件：libmount.so.1.1.0

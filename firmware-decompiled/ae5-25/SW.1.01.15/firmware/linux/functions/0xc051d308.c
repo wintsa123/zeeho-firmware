@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的注销路径（blk_unregister_queue），调用 warn_slowpath_null、blk_mq_unregister_dev、elv_unregister_queue。
+// 功能：注销队列：从块设备移除 MQ 设备注册，注销调度器，移除 queue sysfs 目录并释放设备引用，结束队列对外可见状态。
 // 名称：blk_unregister_queue
 // 地址：0xc051d308
 // 组件：Linux

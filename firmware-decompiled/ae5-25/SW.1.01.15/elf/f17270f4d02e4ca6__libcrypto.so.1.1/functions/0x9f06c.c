@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OBJ_obj2nid、ERR_put_error、OPENSSL_sk_num、OPENSSL_sk_value、FUN_0009da74，使用字符串 "crypto/cms/cms_sd.c"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0009f06c
 // 地址：0x9f06c
 // 组件：libcrypto.so.1.1

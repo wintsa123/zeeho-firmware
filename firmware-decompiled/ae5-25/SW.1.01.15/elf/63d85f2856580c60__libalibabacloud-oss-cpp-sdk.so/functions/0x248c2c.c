@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninit_copy<char_const*,char*>：清理、释放相关资源或注销对象；调用 std::__uninitialized_copy<true>::__uninit_copy<char const*, char*>、std::__uninitialized_copy<true>::__uninit_copy<char_const*,char*>、copy<char_const*,char*>。
 // 名称：__uninit_copy<char_const*,char*>
 // 地址：0x248c2c
 // 组件：libalibabacloud-oss-cpp-sdk.so

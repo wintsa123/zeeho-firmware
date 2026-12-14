@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromLocal8Bit_helper 的调用。
+// 功能：QString::fromLocal8Bit(char const*,int)：由本地 8 位编码字符串构造 QString；param_1 非空且 param_2 为 -1 时先用 strlen 求长度，再调用 QString::fromLocal8Bit_helper 并返回 this。
 // 名称：fromLocal8Bit
 // 地址：0xf76c8
 // 组件：libdashclustoractivity.so

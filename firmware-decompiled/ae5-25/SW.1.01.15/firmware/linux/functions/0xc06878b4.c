@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_find、__inet_diag_dump 的调用。
+// 功能：处理64位diag dump请求：查找属性后调__inet_diag_dump。
 // 名称：inet_diag_dump
 // 地址：0xc06878b4
 // 组件：Linux

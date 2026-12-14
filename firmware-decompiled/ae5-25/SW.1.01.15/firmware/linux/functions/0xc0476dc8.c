@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置页的 movable 标志：保存页的 movable_ops 指针并置 PG_movable。
 // 名称：__SetPageMovable
 // 地址：0xc0476dc8
 // 组件：Linux

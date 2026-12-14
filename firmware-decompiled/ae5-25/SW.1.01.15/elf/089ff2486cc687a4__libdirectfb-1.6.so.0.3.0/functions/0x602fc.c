@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 dfb_wm_update_stack：设置、写入或发送数据；操作全局量 DAT_000c0f20，读写参数对象字段。
 // 名称：dfb_wm_update_stack
 // 地址：0x602fc
 // 组件：libdirectfb-1.6.so.0.3.0

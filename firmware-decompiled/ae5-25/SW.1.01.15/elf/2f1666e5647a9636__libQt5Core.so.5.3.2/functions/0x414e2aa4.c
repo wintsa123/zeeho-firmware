@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、operator_new__ 的调用。
+// 功能：实现 qstrdup：处理相关业务逻辑；调用 strlen、operator_new__、strcpy，根据条件分支处理，返回处理结果。
 // 名称：qstrdup
 // 地址：0x414e2aa4
 // 组件：libQt5Core.so.5.3.2

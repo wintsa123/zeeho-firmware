@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_aes_init、mbedtls_aes_setkey_enc 的调用。
+// 功能：实现 mbedtls_aes_setkey_dec：处理相关业务逻辑；调用 mbedtls_aes_init、mbedtls_aes_setkey_enc、mbedtls_aes_free，操作全局量 DAT_000539a0、DAT_000537a0，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_aes_setkey_dec
 // 地址：0x2e76c
 // 组件：libaiot.so

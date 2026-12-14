@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 load_msg、ipc_obtain_object_check 的调用。
+// 功能：msgsnd 实现：load_msg 装载消息并检查长度，按 msqid 获取队列并核对权限；队列满时按 IPC_NOWAIT/超时进入等待，成功后把消息挂入 q_messages 并更新 q_qnum/q_cbytes，唤醒等待接收者。
 // 名称：do_msgsnd
 // 地址：0xc04fbfe0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 UnescapeCEscapeString：处理相关业务逻辑；调用 google::protobuf::UnescapeCEscapeString，操作全局量 LAB_000524a0，返回处理结果。
 // 名称：UnescapeCEscapeString
 // 地址：0x5d404
 // 组件：libprotobuf.so.8.0.0

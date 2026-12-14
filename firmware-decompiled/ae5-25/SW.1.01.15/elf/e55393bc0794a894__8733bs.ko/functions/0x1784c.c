@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 bb_reg_dump_ex：输出日志或调试信息；调用 printk、seq_printf、_rtw_read32，使用字符串 "%s%sRTW: ======= BB REG ======= "，根据条件分支处理，包含循环遍历。
 // 名称：bb_reg_dump_ex
 // 地址：0x1784c
 // 组件：8733bs.ko

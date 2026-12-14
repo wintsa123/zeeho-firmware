@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar1 与掩码 0x20 按位与的结果是否为零。
+// 功能：实现 rtw_ap_parse_sta_capability：解析输入并执行相应处理流程；根据条件分支处理，读写参数对象字段，使用常量 0xc7c、0xbdc、0xffffff7f。
 // 名称：rtw_ap_parse_sta_capability
 // 地址：0x545b4
 // 组件：8821cs.ko

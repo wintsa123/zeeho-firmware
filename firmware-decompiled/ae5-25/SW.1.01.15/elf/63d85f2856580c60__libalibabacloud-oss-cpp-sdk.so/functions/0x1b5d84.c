@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __equal_aux<unsigned_char_const*,unsigned_char_const*>：检查条件或比较数据并返回判断结果；调用 std::__equal_aux<unsigned char const*, unsigned char const*>、std::__equal_aux<unsigned_char_const*,unsigned_char_const*>、__equal<true>::equal<unsigned_char>。
 // 名称：__equal_aux<unsigned_char_const*,unsigned_char_const*>
 // 地址：0x1b5d84
 // 组件：libalibabacloud-oss-cpp-sdk.so

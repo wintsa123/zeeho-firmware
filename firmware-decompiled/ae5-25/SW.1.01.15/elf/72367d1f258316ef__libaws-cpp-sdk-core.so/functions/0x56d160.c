@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、pthread_once 的调用。
+// 功能：一次性执行线程安全初始化：若 TLS 上下文槽为空则用栈上临时对象占位，把待执行函数和参数写入 TLS，调用 pthread_once 触发桥接回调，结束后若 TLS 仍指向栈对象则清空。
 // 名称：aws_thread_call_once
 // 地址：0x56d160
 // 组件：libaws-cpp-sdk-core.so

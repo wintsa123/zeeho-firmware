@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_gcm128_aad、CRYPTO_gcm128_decrypt 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_gcm128_aad、CRYPTO_gcm128_decrypt、CRYPTO_gcm128_decrypt_ctr32、CRYPTO_gcm128_encrypt、CRYPTO_gcm128_encrypt_ctr32，操作全局量 LAB_00223144，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_002230bc
 // 地址：0x2230bc
 // 组件：libECSDK.so

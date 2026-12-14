@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_000d7a68 是否为空。
+// 功能：实现 xmlThrDefOutputBufferCreateFilenameDefault：初始化、分配或创建对象并建立所需关联；调用 xmlMutexLock、xmlMutexUnlock，操作全局量 DAT_000d7a30、DAT_000d7a68，根据条件分支处理，返回处理结果。
 // 名称：xmlThrDefOutputBufferCreateFilenameDefault
 // 地址：0x6d530
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<int>::first：若数据块被共享则先 detach 并 memcpy 搬移元素，返回列表首元素地址。
 // 名称：first
 // 地址：0x91a0c
 // 组件：libsetupviews.so.1.0.0

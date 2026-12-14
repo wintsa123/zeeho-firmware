@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMediaContent::QMediaContent、QMediaContent::isNull 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMediaContent::QMediaContent、QMediaContent::isNull、QMediaContent::~QMediaContent、QTextStream::atEnd、QTextStream::readLine，操作全局量 DAT_000122e5，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00011e9c
 // 地址：0x11e9c
 // 组件：libqtmultimedia_m3u.so

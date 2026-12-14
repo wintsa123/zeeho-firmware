@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QLoggingCategory::setFilterRules。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41575a04、FUN_414d7bdc，读写参数对象字段，返回处理结果。
 // 名称：FUN_41575a1a
 // 地址：0x41575a1a
 // 组件：libQt5Core.so.5.3.2

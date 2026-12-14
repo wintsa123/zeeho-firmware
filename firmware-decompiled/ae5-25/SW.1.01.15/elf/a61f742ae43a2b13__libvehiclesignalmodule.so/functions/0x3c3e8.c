@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count、_Function_base 的调用。
+// 功能：析构 ListObjectsV2 异步操作状态对象：依次释放回调上下文 shared_count、std::function 回调和 ListObjectsV2Request 请求对象。
 // 名称：FUN_0003c3e8
 // 地址：0x3c3e8
 // 组件：libvehiclesignalmodule.so

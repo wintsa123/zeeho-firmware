@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug 的调用。
+// 功能：EasyConnectModuleImpl::sendbtadress：仅输出 sendbtadress 调试日志的占位实现，未执行实际发送操作。
 // 名称：sendbtadress
 // 地址：0x2ad0c
 // 组件：libeasyconnectmodule.so

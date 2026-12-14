@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 iVar1 偏移 4 处的操作。
+// 功能：实现 _Rb_tree_rotate_right：处理相关业务逻辑；调用 std::_Rb_tree_rotate_right，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_Rb_tree_rotate_right
 // 地址：0x41cae758
 // 组件：libstdc++.so.6.0.28

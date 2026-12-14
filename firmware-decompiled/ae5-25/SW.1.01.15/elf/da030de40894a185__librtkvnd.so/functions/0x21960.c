@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udpsocket_send、memcpy 的调用。
+// 功能：实现 rtk_notify_info_to_wifi：处理相关业务逻辑；调用 FUN_0001f620、udpsocket_send、memcpy、btcoex_chr_send、bw_debug，使用字符串 "bt info, length is 0x%x, polling_enable is 0x…"，并访问全局量 LAB_000219e8，根据条件分支处理。
 // 名称：rtk_notify_info_to_wifi
 // 地址：0x21960
 // 组件：librtkvnd.so

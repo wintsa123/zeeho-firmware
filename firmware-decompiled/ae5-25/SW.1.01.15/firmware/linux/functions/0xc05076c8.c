@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xc0507f09 写入 param_1 偏移 8 处的操作。
+// 功能：初始化 blkcipher 的加解密操作表：校验 ivsize 不超过 512，设置 geniv 标志对应的包装入口与底层 encrypt 回调。
 // 名称：crypto_init_blkcipher_ops
 // 地址：0xc05076c8
 // 组件：Linux

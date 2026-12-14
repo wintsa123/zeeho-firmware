@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btSrv_setDiscoverableTimeout：执行同步、等待或加解锁操作；调用 spbt::BpBlueToothImpl::btSrv_setDiscoverableTimeout、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
 // 名称：btSrv_setDiscoverableTimeout
 // 地址：0x398a0
 // 组件：libspbluetooth.so

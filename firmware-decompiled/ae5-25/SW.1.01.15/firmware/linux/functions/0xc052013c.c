@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、blk_rq_timed_out 的调用。
+// 功能：块层超时扫描工作函数：关中断遍历请求队列的 timeout_list，将到期请求摘链并置 COMPLETE 位后调用 blk_rq_timed_out，最后按最早到期时间重排定时器。
 // 名称：blk_timeout_work
 // 地址：0xc052013c
 // 组件：Linux

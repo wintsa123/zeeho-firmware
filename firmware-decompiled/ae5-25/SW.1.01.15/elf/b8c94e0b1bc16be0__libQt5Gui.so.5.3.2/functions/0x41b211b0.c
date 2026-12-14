@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextEngine::formatIndex 的调用。
+// 功能：实现 formatIndex：转换、编码或序列化数据；调用 QTextInlineObject::formatIndex、FUN_41b1dfc0、QTextEngine::formatIndex，返回处理结果。
 // 名称：formatIndex
 // 地址：0x41b211b0
 // 组件：libQt5Gui.so.5.3.2

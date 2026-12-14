@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、InstructionSynchronizationBarrier 的调用。
+// 功能：内核态 setsockopt：临时把地址限制切到内核空间，SOL_SOCKET 层选项直接调用 sock_setsockopt，其他 level 调用 ops->setsockopt，最后恢复地址限制。
 // 名称：kernel_setsockopt
 // 地址：0xc0616bc0
 // 组件：Linux

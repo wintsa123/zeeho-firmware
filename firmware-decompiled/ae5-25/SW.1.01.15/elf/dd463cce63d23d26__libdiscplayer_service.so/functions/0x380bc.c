@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 0x9c 处的操作。
+// 功能：实现 CleanUpDiStructure：清理、释放相关资源或注销对象；调用 spdiscplayer::DiscPlayer::CleanUpDiStructure、memset，读写参数对象字段，返回处理结果。
 // 名称：CleanUpDiStructure
 // 地址：0x380bc
 // 组件：libdiscplayer_service.so

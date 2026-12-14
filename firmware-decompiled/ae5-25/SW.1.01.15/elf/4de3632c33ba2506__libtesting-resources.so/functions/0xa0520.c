@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get 的调用。
+// 功能：AssertionResult::operator!：返回成功标志取反的新断言结果，并复制原失败消息。
 // 名称：operator!
 // 地址：0xa0520
 // 组件：libtesting-resources.so

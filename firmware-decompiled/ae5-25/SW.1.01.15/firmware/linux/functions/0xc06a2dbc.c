@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、software_udf 的调用。
+// 功能：处理 RTM_SETLINK 的 AF_INET6 属性：解析并应用接口 IPv6 参数（如地址生成模式、RA 参数），必要时重启 RS 并通知接口信息。
 // 名称：inet6_set_link_af
 // 地址：0xc06a2dbc
 // 组件：Linux

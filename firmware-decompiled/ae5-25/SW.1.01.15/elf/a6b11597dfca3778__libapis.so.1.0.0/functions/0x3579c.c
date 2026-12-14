@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aiot_mqtt_process、QMessageLogger::debug 的调用。
+// 功能：OTAControl::demo_mqtt_process_thread()：MQTT 处理线程，运行标志（g_ota+0x26）非零时循环调用 aiot_mqtt_process 并打印返回值，每次 QThread::sleep(1)。
 // 名称：demo_mqtt_process_thread
 // 地址：0x3579c
 // 组件：libapis.so.1.0.0

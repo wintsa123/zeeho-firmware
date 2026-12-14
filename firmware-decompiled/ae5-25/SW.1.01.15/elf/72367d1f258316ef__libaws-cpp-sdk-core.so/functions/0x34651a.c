@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_GetObjectItemCaseSensitive、cJSON_AS4CPP_AddItemToObject 的调用。
+// 功能：文档成员插入辅助：在 cJSON 对象中大小写敏感地查找键；不存在时 AddItemToObject 追加，已存在时 ReplaceItemInObjectCaseSensitive 替换为新节点。
 // 名称：FUN_0034651a
 // 地址：0x34651a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、reverse_iterator 的调用。
+// 功能：以 vector<Environment*> 的 begin() 迭代器构造 reverse_iterator，实现 rend()。
 // 名称：rend
 // 地址：0xc3290
 // 组件：libtesting-resources.so

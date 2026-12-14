@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、std::_Rb_tree_decrement 的调用。
+// 功能：Json::Value::size：数组返回红黑树最后节点索引+1（空为 0），对象返回树节点计数，其他类型返回 0。
 // 名称：size
 // 地址：0x743dc
 // 组件：libECSDKFramework.so

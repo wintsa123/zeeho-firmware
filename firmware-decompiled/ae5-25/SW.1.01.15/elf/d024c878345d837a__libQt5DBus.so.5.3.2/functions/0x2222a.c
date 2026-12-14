@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QDBusError::QDBusError 的调用。
+// 功能：实现 send：设置、写入或发送数据；调用 QDBusConnection::send、QString::fromLatin1_helper、QDBusError::QDBusError、FUN_00022f08、FUN_00022f22，使用字符串 "Not connected to D-BUS server"，根据条件分支处理，读写参数对象字段。
 // 名称：send
 // 地址：0x2222a
 // 组件：libQt5DBus.so.5.3.2

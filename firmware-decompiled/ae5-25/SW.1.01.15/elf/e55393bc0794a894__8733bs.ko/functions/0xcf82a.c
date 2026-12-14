@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_rate_to_num_ss、phydm_reset_phy_info 的调用。
+// 功能：实现 odm_phy_status_query：查询、读取或获取所需数据；调用 phydm_rate_to_num_ss、phydm_reset_phy_info、phydm_rx_physts_1st_type、phydm_process_rssi_for_dm、phydm_rx_physts_jgr3，使用字符串 "%s%sRTW: [PHYDM] SKIP parsing, rssi = 0 "，根据条件分支处理，包含循环遍历。
 // 名称：odm_phy_status_query
 // 地址：0xcf82a
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_override_creds、down_write_killable 的调用。
+// 功能：检查新读入目录项中的 whiteout：在父目录写锁与覆盖凭证下遍历条目链表，对每个名字 lookup_one_len 并调用 ovl_is_whiteout，将结果记入条目，随后释放 dentry 与锁。
 // 名称：ovl_check_whiteouts
 // 地址：0xc04eb900
 // 组件：Linux

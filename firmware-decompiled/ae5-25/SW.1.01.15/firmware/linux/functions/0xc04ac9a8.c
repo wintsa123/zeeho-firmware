@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send_sig 的调用。
+// 功能：将 splice_pipe_desc 中的页数组批量送入 pipe：先检查 pipe 是否有空闲 buffer，若 pipe->readers(param_1+0x20)==0 则向当前进程发 SIGPIPE(0xd) 并返回 -EPIPE(-0x20)；否则循环从 desc 的 pages/partial 数组拷贝 page、offset、len、offset? private 与 ops 到 pipe_buffer 环(索引 (head & (max-1))*0x18)，更新 head、nr 与已写字节数，直到 desc->nr_pages 用完或 pipe 满；一个都没写入返回 -EAGAIN(-0xb)；对未消费的描述符调用 spd_release(param_2[6]) 回调释放，返回累计写入字节数。
 // 名称：splice_to_pipe
 // 地址：0xc04ac9a8
 // 组件：Linux

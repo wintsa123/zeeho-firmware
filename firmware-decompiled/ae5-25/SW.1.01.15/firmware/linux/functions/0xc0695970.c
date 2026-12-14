@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_stream_read_generic 的调用。
+// 功能：unix 流 splice 读取：转换 splice 标志后复用 generic 读取逻辑。
 // 名称：unix_stream_splice_read
 // 地址：0xc0695970
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_fscanf 的调用。
+// 功能：实现 gcoOS_FscanfI：处理相关业务逻辑；调用 __isoc99_fscanf，根据条件分支处理，返回处理结果。
 // 名称：gcoOS_FscanfI
 // 地址：0x35d38
 // 组件：libGAL.so

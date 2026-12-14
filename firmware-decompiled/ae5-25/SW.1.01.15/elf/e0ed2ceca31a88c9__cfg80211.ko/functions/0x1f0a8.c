@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reg_get_dfs_region、cfg80211_chandef_dfs_required 的调用。
+// 功能：实现 nl80211_start_radar_detection：初始化、分配或创建对象并建立所需关联；调用 reg_get_dfs_region、FUN_0001e034、cfg80211_chandef_dfs_required、cfg80211_chandef_dfs_usable、cfg80211_chandef_dfs_cac_time，使用字符串 "net/wireless/nl80211.c"，并访问全局量 LAB_0001f174，根据条件分支处理。
 // 名称：nl80211_start_radar_detection
 // 地址：0x1f0a8
 // 组件：cfg80211.ko

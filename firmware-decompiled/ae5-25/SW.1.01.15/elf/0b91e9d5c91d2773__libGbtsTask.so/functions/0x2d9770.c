@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x44 处的操作。
+// 功能：实现 CsrBtGattConnFsmPrivatePeripheralAttConnectedDirected：处理相关业务逻辑；调用 FUN_002d62e4、FUN_002d5d20、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattConnFsmPrivatePeripheralAttConnectedDirected
 // 地址：0x2d9770
 // 组件：libGbtsTask.so

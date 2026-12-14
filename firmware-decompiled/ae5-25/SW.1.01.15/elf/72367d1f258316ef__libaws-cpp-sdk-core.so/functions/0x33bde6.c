@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：tuple 索引 0 访问器（MonitoringFactory 非 const）：经 _M_head 返回 MonitoringFactory* 成员的地址。
 // 名称：__get_helper<0u,Aws::Monitoring::MonitoringFactory*,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>
 // 地址：0x33bde6
 // 组件：libaws-cpp-sdk-core.so

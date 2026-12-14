@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：注册IPv6 L4协议处理器：独占写inet6_protos[protocol]，冲突返回-EBUSY。
 // 名称：inet6_add_protocol
 // 地址：0xc06bef50
 // 组件：Linux

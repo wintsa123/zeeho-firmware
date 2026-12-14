@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rotateLeft、rotateRight 的调用。
+// 功能：实现 rebalance：处理相关业务逻辑；调用 QMapDataBase::rebalance、rotateLeft、rotateRight，操作全局量 LAB_41504caa、LAB_41504cc2，根据条件分支处理，包含循环遍历。
 // 名称：rebalance
 // 地址：0x41504c2e
 // 组件：libQt5Core.so.5.3.2

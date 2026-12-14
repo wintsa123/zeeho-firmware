@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_gross_lock 的调用。
+// 功能：删除目录项入口：持全局锁调用 yaffs_unlinker 解链对象，成功后对被删 inode drop_nlink、__mark_inode_dirty，递增父目录版本号并更新时间戳，失败返回 -ENOTEMPTY。
 // 名称：yaffs_unlink
 // 地址：0xc04eeab8
 // 组件：Linux

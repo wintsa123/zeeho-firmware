@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod 的调用。
+// 功能：计算分配块所属哈希桶索引：将指针右移 2 位后按桶数做无符号除法取余。
 // 名称：CalculateBucketIndex
 // 地址：0x9dfec
 // 组件：libtesting-resources.so

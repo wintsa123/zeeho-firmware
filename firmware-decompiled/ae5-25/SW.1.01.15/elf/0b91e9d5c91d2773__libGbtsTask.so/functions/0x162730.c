@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrStrNICmp、CsrIsSpace 的调用。
+// 功能：实现 CsrBtBuildXmlTree：处理相关业务逻辑；调用 FUN_00162288、CsrStrNICmp、CsrIsSpace、FUN_001622d4、CsrBtFreeXmlTree，操作全局量 LAB_00162780、LAB_00162786，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtBuildXmlTree
 // 地址：0x162730
 // 组件：libGbtsTask.so

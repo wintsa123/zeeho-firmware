@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup 的调用。
+// 功能：克隆 posix_acl：acl 为空返回 NULL；kmemdup(acl, (a_count+2)*8, flags) 整块复制头部与条目；成功把副本引用计数重置为 1；返回副本地址或 NULL
 // 名称：posix_acl_clone
 // 地址：0xc04c1e3c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000319e4。
+// 功能：实现 argumentToString：处理相关业务逻辑；调用 QDBusUtil::argumentToString、FUN_000319e4，返回处理结果。
 // 名称：argumentToString
 // 地址：0x32060
 // 组件：libQt5DBus.so.5.3.2

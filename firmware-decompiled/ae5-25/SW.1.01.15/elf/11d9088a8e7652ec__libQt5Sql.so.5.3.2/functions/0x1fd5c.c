@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001f770、FUN_0001f704。
+// 功能：实现 contains：处理相关业务逻辑；调用 QSqlDatabase::contains、FUN_0001f770、FUN_0001f704、FUN_00020b8c、FUN_0001f722，返回处理结果。
 // 名称：contains
 // 地址：0x1fd5c
 // 组件：libQt5Sql.so.5.3.2

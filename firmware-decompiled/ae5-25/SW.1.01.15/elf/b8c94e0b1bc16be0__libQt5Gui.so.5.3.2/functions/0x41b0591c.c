@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QRegExp::QRegExp 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::fromLatin1_helper、QRegExp::QRegExp、FUN_41ad6ade、QIODevice::readLine、SBORROW4，使用字符串 "^#define[ \t]+[a-zA-Z0-9._]+[ \t]+"，并访问全局量 LAB_41b059bc，根据条件分支处理。
 // 名称：FUN_41b0591c
 // 地址：0x41b0591c
 // 组件：libQt5Gui.so.5.3.2

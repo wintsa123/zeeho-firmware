@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、find 的调用。
+// 功能：实现 UnregisterCallback：清理、释放相关资源或注销对象；调用 spfileplayer::SPFilePlayerImpl::UnregisterCallback、__android_log_print、find、erase，使用字符串 "FilePlayerClient"，根据条件分支处理，读写参数对象字段。
 // 名称：UnregisterCallback
 // 地址：0x19f8c
 // 组件：libspfileplayer.so

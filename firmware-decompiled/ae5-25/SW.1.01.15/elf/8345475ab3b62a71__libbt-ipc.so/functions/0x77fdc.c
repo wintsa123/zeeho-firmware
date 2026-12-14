@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorAdd 的调用。
+// 功能：从 HID 解析器当前位置读取一个报告字段：推进描述符项、累计位偏移并返回字段位宽、报告 ID 和值，支持长字段/多字节数据。
 // 名称：btstack_hid_parser_get_field
 // 地址：0x77fdc
 // 组件：libbt-ipc.so

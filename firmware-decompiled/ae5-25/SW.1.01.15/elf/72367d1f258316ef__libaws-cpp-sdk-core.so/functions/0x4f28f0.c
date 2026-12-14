@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：动态数组：向动态数组尾部追加元素；先检查 param_2 是否为空；主要调用 FUN_004f206c、FUN_004fbab4、FUN_004f2cc8；返回计算结果或状态码。
 // 名称：FUN_004f28f0
 // 地址：0x4f28f0
 // 组件：libaws-cpp-sdk-core.so

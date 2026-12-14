@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 xmlURIUnescapeString：处理相关业务逻辑；调用 strlen、FUN_00052fc4，使用字符串 "unescaping URI value "，并访问全局量 LAB_00053a90，根据条件分支处理。
 // 名称：xmlURIUnescapeString
 // 地址：0x53a70
 // 组件：libxml2.so.2.9.4

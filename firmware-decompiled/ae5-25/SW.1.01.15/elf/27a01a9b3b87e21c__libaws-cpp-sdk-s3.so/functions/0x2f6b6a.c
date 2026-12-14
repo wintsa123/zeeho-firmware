@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pointer_to、_M_node_allocator 的调用。
+// 功能：实现 _M_deallocate_node_ptr：处理相关业务逻辑；调用 pointer_to、_M_node_allocator、deallocate。
 // 名称：_M_deallocate_node_ptr
 // 地址：0x2f6b6a
 // 组件：libaws-cpp-sdk-s3.so

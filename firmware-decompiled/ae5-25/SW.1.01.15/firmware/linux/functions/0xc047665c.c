@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vmalloc_to_page 的调用。
+// 功能：把 per-cpu 指针转换回物理地址：按是否落在静态区/动态区选择直接换算或 vmalloc_to_page。
 // 名称：per_cpu_ptr_to_phys
 // 地址：0xc047665c
 // 组件：Linux

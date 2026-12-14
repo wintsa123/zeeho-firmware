@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3 的调用。
+// 功能：shrinker 统计 zsmalloc 池可回收页数：遍历各 size class，按 (全满页数-空闲对象数) 与每 zspage 对象数估算可回收页数并累加
 // 名称：zs_shrinker_count
 // 地址：0xc048d8b0
 // 组件：Linux

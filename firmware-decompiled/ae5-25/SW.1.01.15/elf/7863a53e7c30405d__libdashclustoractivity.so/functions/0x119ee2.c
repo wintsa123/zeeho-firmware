@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QListData::dispose 的调用。
+// 功能：QList<QSharedPointer<OperatorWidget>> 私有节点析构：逆序析构每个共享指针并以 8 字节大小释放，最后释放 QList 数据块。
 // 名称：FUN_00119ee2
 // 地址：0x119ee2
 // 组件：libdashclustoractivity.so

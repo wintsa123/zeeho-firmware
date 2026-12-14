@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：Json::Value::getMemberNames[abi:cxx11]：返回对象所有成员名构成的 vector<string>；null 返回空 vector，非对象抛 LogicError；按树节点数 reserve 后遍历红黑树拷贝键名。
 // 名称：getMemberNames[abi:cxx11]
 // 地址：0x7640c
 // 组件：libECSDKFramework.so

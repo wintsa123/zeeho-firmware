@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：级联中断的默认处理函数，被当作普通 action 触发时发出 WARN 并返回 IRQ_NONE
 // 名称：bad_chained_irq
 // 地址：0xc0440804
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 uVar18 偏移 0x2d36c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d9b756、FUN_ram_02d9b772、FUN_ram_02d9b73c、FUN_ram_02d848c4、FUN_ram_02d7e44e，使用字符串 "[VC1] ERROR, SCS fall into impossible case, %…"，并访问全局量 LAB_ram_02da835c，根据条件分支处理。
 // 名称：FUN_ram_02da81c0
 // 地址：0x2da81c0
 // 组件：eCos

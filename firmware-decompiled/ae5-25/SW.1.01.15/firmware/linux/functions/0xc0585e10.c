@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、printk 的调用。
+// 功能：注册驱动：校验总线私有数据与 probe 回调组合，检查重名后在总线上添加驱动、创建属性组并发出 KOBJ_ADD uevent。
 // 名称：driver_register
 // 地址：0xc0585e10
 // 组件：Linux

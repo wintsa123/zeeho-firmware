@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：ECCallBack::BluetoothCallRequest：记录日志，拷贝 name/number 两个字符串并连同 int 类型参数转发给 EasyConnectModuleImpl::BluetoothCallRequestHandler。
 // 名称：BluetoothCallRequest
 // 地址：0x2e5c0
 // 组件：libeasyconnectmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_bits、skb_clone 的调用。
+// 功能：供 AF_PACKET 抓包路径使用的分片重组入口：解析 IP 头，直接返回完整报文或将克隆报文送入 ip_defrag 重组后返回可读 skb。
 // 名称：ip_check_defrag
 // 地址：0xc0654010
 // 组件：Linux

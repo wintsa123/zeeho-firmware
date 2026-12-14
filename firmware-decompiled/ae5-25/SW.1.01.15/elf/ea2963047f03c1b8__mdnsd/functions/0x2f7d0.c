@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00033476、FUN_0003cd9c、s、FUN_00030ea2、FUN_0001584c，使用字符串 "startLLQHandshake: waiting for NAT status for…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_0002f7d0
 // 地址：0x2f7d0
 // 组件：mdnsd

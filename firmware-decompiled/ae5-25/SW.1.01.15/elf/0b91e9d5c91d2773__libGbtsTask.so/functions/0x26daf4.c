@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CID_AclReady、dm_acl_is_ble 的调用。
+// 功能：实现 CH_ConnectInd：初始化、分配或创建对象并建立所需关联；调用 CID_AclReady、dm_acl_is_ble、dm_amp_reserve_credit、CH_DataSendQueued、__stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CH_ConnectInd
 // 地址：0x26daf4
 // 组件：libGbtsTask.so

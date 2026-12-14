@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_init_ssl、CRYPTO_zalloc 的调用。
+// 功能：实现 SSL_SESSION_new：初始化、分配或创建对象并建立所需关联；调用 OPENSSL_init_ssl、CRYPTO_zalloc、ERR_put_error、DataMemoryBarrier、time，使用字符串 "ssl/ssl_sess.c"，根据条件分支处理，读写参数对象字段。
 // 名称：SSL_SESSION_new
 // 地址：0x39764
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_create、AddError 的调用。
+// 功能：实现 ParsePackage：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParsePackage、std::__cxx11::string::_M_create、AddError、operator_delete、Consume，使用字符串 "package"，并访问全局量 LAB_0009d5a4，根据条件分支处理。
 // 名称：ParsePackage
 // 地址：0x9d408
 // 组件：libprotobuf.so.8.0.0

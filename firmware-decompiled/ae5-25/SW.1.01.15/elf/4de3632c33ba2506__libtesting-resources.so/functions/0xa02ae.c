@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：vector 搬移单个 pair 元素：用移动构造在新位置创建对象并析构旧对象。
 // 名称：__relocate_object_a<std::pair<char_const*,std::__cxx11::string>,std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>
 // 地址：0xa02ae
 // 组件：libtesting-resources.so

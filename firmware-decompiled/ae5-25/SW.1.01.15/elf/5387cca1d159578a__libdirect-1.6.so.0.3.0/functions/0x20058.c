@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysconf 的调用。
+// 功能：实现 direct_page_align：处理相关业务逻辑；调用 sysconf，返回处理结果。
 // 名称：direct_page_align
 // 地址：0x20058
 // 组件：libdirect-1.6.so.0.3.0

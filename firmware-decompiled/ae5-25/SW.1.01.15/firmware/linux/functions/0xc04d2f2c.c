@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 squashfs_export_iget 的调用。
+// 功能：处理 NFS 文件句柄的父节点请求：从 fh 取父 inode 信息，调用 squashfs_export_iget 返回父 dentry。
 // 名称：squashfs_fh_to_parent
 // 地址：0xc04d2f2c
 // 组件：Linux

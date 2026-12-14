@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、rx_submit 的调用。
+// 功能：USB Ethernet 接收请求补充：关中断遍历空闲请求链表，逐个摘除节点并调用 rx_submit 重新投递到 OUT 端点；某个请求提交失败时立即停止循环并调用 defer_kevent 把恢复工作延迟到工作队列。
 // 名称：rx_fill
 // 地址：0xc05e09a8
 // 组件：Linux

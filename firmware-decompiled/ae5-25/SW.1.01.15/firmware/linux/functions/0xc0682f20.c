@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：汇总IP隧道设备统计：把per-cpu计数器与netdev统计累加到rtnl_link_stats64结构。
 // 名称：ip_tunnel_get_stats64
 // 地址：0xc0682f20
 // 组件：Linux

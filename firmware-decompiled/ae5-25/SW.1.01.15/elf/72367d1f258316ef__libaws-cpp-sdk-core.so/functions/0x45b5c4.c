@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：用调用方提供的原始数组初始化静态数组列表
 // 名称：FUN_0045b5c4
 // 地址：0x45b5c4
 // 组件：libaws-cpp-sdk-core.so

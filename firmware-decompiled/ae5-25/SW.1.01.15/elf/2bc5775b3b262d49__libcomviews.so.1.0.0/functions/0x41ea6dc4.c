@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getCurrentIndexRoleValue、QVariant::toInt 的调用。
+// 功能：按键分发：处理上/下/左/右等键，改变当前索引并刷新对应项。
 // 名称：keyDispatch
 // 地址：0x41ea6dc4
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::deref 的调用。
+// 功能：QSharedPointer 自定义删除器（QStringList）：减少 QStringList 共享计数，归零时销毁列表，并释放外部计数块。
 // 名称：deleter
 // 地址：0x2bf3c
 // 组件：libbluetoothmodule.so

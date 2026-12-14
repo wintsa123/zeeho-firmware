@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtc_read_time、rtc_tm_to_time64 的调用。
+// 功能：sysfs wakealarm 写回调：解析绝对秒数、+相对秒数或 +=相对秒数形式的时间，读取当前时间与已有闹钟进行换算，目标时间不晚于当前时间时将闹钟设为当前时间+300 秒并禁用，最后通过 rtc_set_alarm 设置或取消（写 0）闹钟。
 // 名称：wakealarm_store
 // 地址：0xc05eb344
 // 组件：Linux

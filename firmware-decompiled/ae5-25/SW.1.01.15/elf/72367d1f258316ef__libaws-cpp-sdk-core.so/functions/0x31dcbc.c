@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::condition_variable::notify_all 的调用。
+// 功能：置位 HttpClient 原子停止标志并 notify_all，暂停后续请求处理
 // 名称：DisableRequestProcessing
 // 地址：0x31dcbc
 // 组件：libaws-cpp-sdk-core.so

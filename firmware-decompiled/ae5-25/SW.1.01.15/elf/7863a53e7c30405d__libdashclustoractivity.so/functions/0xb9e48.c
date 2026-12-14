@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 this 偏移 8 处的操作。
+// 功能：QSequentialIterableImpl::getImpl 对 std::vector<unsigned char> 的特化：把关联迭代器数据（容器指针与索引/标志）写入 VariantData。
 // 名称：getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // 地址：0xb9e48
 // 组件：libdashclustoractivity.so

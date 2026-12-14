@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00015030、FUN_00010bd4。
+// 功能：实现 ehci_handle_start_intr_unlinks：解析输入并执行相应处理流程；调用 FUN_00015030、FUN_00010bd4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ehci_handle_start_intr_unlinks
 // 地址：0x15200
 // 组件：ehci-hcd.ko

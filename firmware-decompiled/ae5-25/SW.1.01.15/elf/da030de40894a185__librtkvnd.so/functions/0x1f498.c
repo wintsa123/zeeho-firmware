@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 DAT_00048edc 的操作。
+// 功能：实现 h5_snoop_open：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_00048edc、DAT_00048ee0，使用常量 0xffffffff。
 // 名称：h5_snoop_open
 // 地址：0x1f498
 // 组件：librtkvnd.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __module_address、get_ksymbol 的调用。
+// 功能：在模块 kallsyms 中按地址查找符号名，将模块基址写回指针并把符号名复制到 128 字节缓冲区。
 // 名称：module_address_lookup
 // 地址：0xc0454df8
 // 组件：Linux

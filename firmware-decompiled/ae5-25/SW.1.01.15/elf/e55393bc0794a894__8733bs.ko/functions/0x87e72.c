@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_set_odm_var 的调用。
+// 功能：实现 proc_get_rx_info_msg：查询、读取或获取所需数据；调用 rtw_hal_set_odm_var，读写参数对象字段。
 // 名称：proc_get_rx_info_msg
 // 地址：0x87e72
 // 组件：8733bs.ko

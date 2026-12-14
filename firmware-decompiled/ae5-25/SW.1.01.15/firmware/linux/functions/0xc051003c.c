@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_get_attr_type、ahash_attr_alg 的调用。
+// 功能：创建 authenc 模板实例：解析属性类型与认证/加密算法名，从缓存分配实例，初始化 ahash spawn 与 skcipher spawn，以 authenc(%s,%s) 命名并注册 AEAD 实例。
 // 名称：crypto_authenc_create
 // 地址：0xc051003c
 // 组件：Linux

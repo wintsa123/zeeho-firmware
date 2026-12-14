@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_database、UPRINT 的调用。
+// 功能：查询或设置本地 PIN 码：读取时输出 database+0x62 的字符串，设置时校验可打印字符串、清空后最多复制 4 字节并发送延迟通知。
 // 名称：cmdLocalPinSetting
 // 地址：0x3aab0
 // 组件：libbt-ipc.so

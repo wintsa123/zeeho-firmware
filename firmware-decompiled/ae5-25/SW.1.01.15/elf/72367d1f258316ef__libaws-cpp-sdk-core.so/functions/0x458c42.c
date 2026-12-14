@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_high_res_clock_get_ticks 的调用。
+// 功能：根据最近一次 tick 耗时与时钟频率计算事件循环负载因子
 // 名称：aws_event_loop_get_load_factor
 // 地址：0x458c42
 // 组件：libaws-cpp-sdk-core.so

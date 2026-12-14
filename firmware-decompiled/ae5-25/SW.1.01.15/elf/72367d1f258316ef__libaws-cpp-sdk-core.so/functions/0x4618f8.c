@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取数组列表当前元素个数
 // 名称：FUN_004618f8
 // 地址：0x4618f8
 // 组件：libaws-cpp-sdk-core.so

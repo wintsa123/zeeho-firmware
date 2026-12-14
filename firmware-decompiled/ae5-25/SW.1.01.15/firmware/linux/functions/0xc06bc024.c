@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、ip6_route_output_flags 的调用。
+// 功能：netfilter修改包后重查IPv6路由：复制IPv6首部构造flowi6，ip6_route_output_flags取新dst，必要时pskb_expand_head并替换skb dst。
 // 名称：ip6_route_me_harder
 // 地址：0xc06bc024
 // 组件：Linux

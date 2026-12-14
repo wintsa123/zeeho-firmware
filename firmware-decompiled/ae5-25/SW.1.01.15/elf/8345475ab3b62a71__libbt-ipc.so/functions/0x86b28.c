@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：AGC 饱和控制：统计超过阈值的段数并衰减饱和计数器，超限时置饱和标志。
 // 名称：WebRtcAgc_SaturationCtrl
 // 地址：0x86b28
 // 组件：libbt-ipc.so

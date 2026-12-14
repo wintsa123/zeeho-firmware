@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 odm_get_right_chnl_place_for_iqk：查询、读取或获取所需数据；操作全局量 UNK_0016f96c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：odm_get_right_chnl_place_for_iqk
 // 地址：0xef724
 // 组件：8821cs.ko

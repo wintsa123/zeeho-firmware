@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 Play：处理相关业务逻辑；调用 spfileplayer::FilePlayer::Play，操作全局量 LAB_00023784，返回处理结果。
 // 名称：Play
 // 地址：0x2d07e
 // 组件：libfileplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_thread_is_callers_thread 的调用。
+// 功能：把 H2 帧加入待发送链表：断言帧含 stream/source 且处于通道线程；普通帧直接用 FUN_004334f0 尾插，带优先级标志的帧从头扫描链表，跳过正在编码的当前帧，插入到首个非优先节点之前
 // 名称：aws_h2_connection_enqueue_outgoing_frame
 // 地址：0x434f00
 // 组件：libaws-cpp-sdk-core.so

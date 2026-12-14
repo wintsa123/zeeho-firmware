@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、usb_stor_bulk_transfer_buf 的调用。
+// 功能：Option 设备存储模式初始化：构造 SCSI INQUIRY 类 CBW 命令，经批量端点收发并判定当前模式。
 // 名称：option_ms_init
 // 地址：0xc05ce6fc
 // 组件：Linux

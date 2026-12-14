@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_00485c30 的操作。
+// 功能：实现 CsrArgSearchInit：查询、读取或获取所需数据；调用 block，操作全局量 DAT_00485c30、DAT_00485c34。
 // 名称：CsrArgSearchInit
 // 地址：0x2b7c2c
 // 组件：libGbtsTask.so

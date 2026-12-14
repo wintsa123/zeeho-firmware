@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 ReleaseSource：清理、释放相关资源或注销对象；调用 DirectFB::IGraphicsState_Requestor::ReleaseSource、fusion_call_execute3、direct_messages_derror、CoreGraphicsState_Call，使用字符串 "%s: CoreGraphicsState_Call( CoreGraphicsState…"，根据条件分支处理，返回处理结果。
 // 名称：ReleaseSource
 // 地址：0x39230
 // 组件：libdirectfb-1.6.so.0.3.0

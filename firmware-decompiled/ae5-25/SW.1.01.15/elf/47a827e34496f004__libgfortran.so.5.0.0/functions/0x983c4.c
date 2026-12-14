@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、FUN_0002298c、snprintf、umask、mkostemp64，使用字符串 "%s%sgfortrantmpXXXXXX"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000983c4
 // 地址：0x983c4
 // 组件：libgfortran.so.5.0.0

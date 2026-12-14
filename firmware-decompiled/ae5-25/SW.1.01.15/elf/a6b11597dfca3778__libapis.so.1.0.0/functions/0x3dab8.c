@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、sprintf 的调用。
+// 功能：CfcpControl::hex_array_printf()：把标签名、字段名与 param_4 字节数组格式化为 "name field: xx xx ..." 十六进制串并通过 QDebug 输出；所需缓冲超过 0x60000 时报错。
 // 名称：hex_array_printf
 // 地址：0x3dab8
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 WebRtcSpl_Resample32khzTo24khz：处理相关业务逻辑；包含循环遍历，读写参数对象字段，使用常量 0x2d1、0xefe、0x297c。
 // 名称：WebRtcSpl_Resample32khzTo24khz
 // 地址：0x29af4
 // 组件：libwapm.so

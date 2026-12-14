@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 vector<testing::TestInfo*> 的 [first,last) 元素以 move_if_noexcept 语义搬到未初始化目标区间，返回搬完后的尾指针。
 // 名称：__uninitialized_move_if_noexcept_a<testing::TestInfo**,testing::TestInfo**,std::allocator<testing::TestInfo*>>
 // 地址：0xcc05c
 // 组件：libtesting-resources.so

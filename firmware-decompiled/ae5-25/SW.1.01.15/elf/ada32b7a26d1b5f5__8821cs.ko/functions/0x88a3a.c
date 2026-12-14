@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、printk 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memset、sscanf、printk、strcasecmp、address，使用字符串 "%s %x %x"，并访问全局量 DAT_0012008c，根据条件分支处理。
 // 名称：FUN_00088a3a
 // 地址：0x88a3a
 // 组件：8821cs.ko

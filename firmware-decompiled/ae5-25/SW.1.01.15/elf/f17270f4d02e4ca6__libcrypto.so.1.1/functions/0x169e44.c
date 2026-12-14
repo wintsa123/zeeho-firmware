@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、ASN1_OCTET_STRING_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_malloc、ASN1_OCTET_STRING_new、X509_EXTENSION_create_by_NID、ASN1_OCTET_STRING_free、ASN1_item_i2d，使用字符串 "crypto/x509v3/v3_conf.c"，并访问全局量 LAB_00169e96，根据条件分支处理。
 // 名称：FUN_00169e44
 // 地址：0x169e44
 // 组件：libcrypto.so.1.1

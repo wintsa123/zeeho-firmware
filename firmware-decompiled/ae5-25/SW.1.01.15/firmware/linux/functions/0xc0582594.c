@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、devres_release_group 的调用。
+// 功能：解绑单个 component：校验绑定标志后调用 component ops 的 unbind，清除状态并释放 devres 组。
 // 名称：component_unbind
 // 地址：0xc0582594
 // 组件：Linux

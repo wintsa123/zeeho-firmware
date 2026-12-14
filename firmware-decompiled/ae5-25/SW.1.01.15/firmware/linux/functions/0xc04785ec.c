@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：VMA 区间树旋转后的 augment 回调：旋转后重新计算旧根与新根节点的子树最大上界 rb_subtree_last，维持区间树聚合信息。
 // 名称：vma_interval_tree_augment_rotate
 // 地址：0xc04785ec
 // 组件：Linux

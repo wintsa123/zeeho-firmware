@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Write_abi_cxx11_、SUB41 的调用。
+// 功能：可读格式 JSON 输出重载：调用 Write(this, bool) 并以 formatted=true 选择 aws_byte_buf_append_json_string_formatted，返回带缩进的字符串。
 // 名称：WriteReadable[abi:cxx11]
 // 地址：0x3ea222
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WorkQueue::queueWork 的调用。
+// 功能：触发隐式规则执行：构造 ImplicitRuleWorkItem 保存 ImplicitSource 与全局 ImplicitRuleManagerImpl 共享引用，封装为 QSharedPointer<WorkItem> 交给 this+4 的 WorkQueue 异步执行，返回 0。
 // 名称：trigger
 // 地址：0x41fa3028
 // 组件：libappframework.so.1.0.0

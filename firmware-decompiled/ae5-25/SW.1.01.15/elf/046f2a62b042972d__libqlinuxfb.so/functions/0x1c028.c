@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPlatformWindow::window、QWindow::screen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QPlatformWindow::window、QWindow::screen、QScreen::handle，根据条件分支处理，返回处理结果。
 // 名称：FUN_0001c028
 // 地址：0x1c028
 // 组件：libqlinuxfb.so

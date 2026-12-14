@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：将配置对象绑定到连接，校验参数并应用配置默认设置
 // 名称：s2n_connection_set_config
 // 地址：0x49ceb4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：就地重定位单个 string_view：在目标处 move 构造指针/长度对并析构源对象，返回目标。
 // 名称：__relocate_object_a<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>
 // 地址：0x3f5ace
 // 组件：libaws-cpp-sdk-core.so

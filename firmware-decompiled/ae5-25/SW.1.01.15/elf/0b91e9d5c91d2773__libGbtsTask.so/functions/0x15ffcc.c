@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrSchedTimerCancel 的调用。
+// 功能：实现 ObexUtilCliDisconnect：清理、释放相关资源或注销对象；调用 ap_is_log_enable、get_log_level、__android_log_print、FUN_0015d08c、CsrSchedTimerCancel，使用字符串 "%s exceptiont"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：ObexUtilCliDisconnect
 // 地址：0x15ffcc
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CarbitECSDK::ABuffer::ABuffer 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、CarbitECSDK::ABuffer::ABuffer，操作全局量 PTR___Sp_counted_ptr_inplace_00321edc，读写参数对象字段，返回处理结果。
 // 名称：FUN_00109c34
 // 地址：0x109c34
 // 组件：libECSDK.so

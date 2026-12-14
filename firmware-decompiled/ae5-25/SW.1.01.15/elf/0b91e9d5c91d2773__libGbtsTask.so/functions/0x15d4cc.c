@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0015d32c、CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport、CsrBtCmDisconnectReq_struct、CsrBtCmPutMessageDownstream，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0015d4cc
 // 地址：0x15d4cc
 // 组件：libGbtsTask.so

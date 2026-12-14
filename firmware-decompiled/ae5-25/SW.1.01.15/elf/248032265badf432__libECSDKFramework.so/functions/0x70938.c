@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 readToken、_M_destroy_data_aux 的调用。
+// 功能：OurReader::recoverFromError：循环 readToken 跳过错误后的输入直至指定 token 或流结束，并借助 FUN_0007084c 与 _M_destroy_data_aux 把错误队列收缩回原长度，返回失败。
 // 名称：recoverFromError
 // 地址：0x70938
 // 组件：libECSDKFramework.so

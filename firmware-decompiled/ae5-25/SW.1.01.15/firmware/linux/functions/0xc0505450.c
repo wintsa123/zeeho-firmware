@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、crypto_exit_ops 的调用。
+// 功能：由算法直接创建 TFM：按前端类型分配 TFM 内存，设置 crt_alg，调用前端 create 回调初始化 op，处理 -EAGAIN 时置算法 DEAD 标志，清理失败后返回错误。
 // 名称：crypto_create_tfm
 // 地址：0xc0505450
 // 组件：Linux

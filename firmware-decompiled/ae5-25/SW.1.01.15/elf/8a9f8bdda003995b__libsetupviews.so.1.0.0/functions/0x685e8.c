@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。
+// 功能：SetupListView::setupItemChanged：条目数据变化时打印其 flags 与 isEnable，读取 data(0x104) 后调用 specailItemDataChanged 同步对应的滑块/开关控件。
 // 名称：setupItemChanged
 // 地址：0x685e8
 // 组件：libsetupviews.so.1.0.0

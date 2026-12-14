@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、dm_sm_trust 的调用。
+// 功能：实现 dm_sm_handle_read_device_req：解析输入并执行相应处理流程；调用 CsrPmemAlloc、memset、FUN_0025dcec、dm_sm_trust、FUN_0025dba4，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_handle_read_device_req
 // 地址：0x25e2c8
 // 组件：libGbtsTask.so

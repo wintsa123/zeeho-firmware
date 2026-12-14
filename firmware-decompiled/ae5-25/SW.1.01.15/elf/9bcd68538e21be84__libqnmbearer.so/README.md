@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 229 · 未确认 98 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 229 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/qt/plugins/bearer/libqnmbearer.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · reserve。以下功能依据静态注释推断。
+共享库。以下功能依据静态注释推断。
 
-- [0x17bc8](functions/0x17bc8.c) QByteArray：预留存储容量。
-- [0x12c30](functions/0x12c30.c) 直接返回，伪代码中未见其他操作。
-- [0x12c5c](functions/0x12c5c.c) 直接返回，伪代码中未见其他操作。
+- [0x12cd4](functions/0x12cd4.c) 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::QObject、QDBusContext::QDBusContext，操作全局量 PTR\_LAB\_00016de0\_1\_00029b6c，读写参数对象字段，返回处理结果。
+- [0x12cfc](functions/0x12cfc.c) 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDBusContext::\~QDBusContext、QObject::\~QObject，操作全局量 PTR\_LAB\_00016de0\_1\_00029b6c，读写参数对象字段，返回处理结果。
+- [0x12d36](functions/0x12d36.c) 内部函数：作为内部辅助例程执行数据处理；调用 QDBusContext::message、QDBusMessage::QDBusMessage、QDBusMessage::path、FUN\_00016df4、FUN\_00012fc4，根据条件分支处理。
 
 ## 调用线索
 
-[0x12784](functions/0x12784.c) → [0x12c0c](functions/0x12c0c.c) · [0x12c90](functions/0x12c90.c) → [0x12c30](functions/0x12c30.c) · [0x12d24](functions/0x12d24.c) → [0x12cfc](functions/0x12cfc.c) · [0x12d36](functions/0x12d36.c) → [0x16df4](functions/0x16df4.c) · [0x12d36](functions/0x12d36.c) → [0x12fc4](functions/0x12fc4.c)
+[0x12d36](functions/0x12d36.c) → [0x16df4](functions/0x16df4.c) · [0x12d36](functions/0x12d36.c) → [0x12fc4](functions/0x12fc4.c) · [0x12784](functions/0x12784.c) → [0x12c0c](functions/0x12c0c.c) · [0x12c90](functions/0x12c90.c) → [0x12c30](functions/0x12c30.c) · [0x12d24](functions/0x12d24.c) → [0x12cfc](functions/0x12cfc.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

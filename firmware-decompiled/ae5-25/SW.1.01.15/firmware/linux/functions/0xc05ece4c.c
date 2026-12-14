@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的注册路径（i2c_register_adapter），调用 warn_slowpath_null、mutex_lock、idr_remove。
+// 功能：注册 I2C 适配器主体：初始化互斥锁与客户端链表、设置名称与 id、device_register 注册设备并创建 class 兼容链接，随后探测旧式驱动并通知客户端。
 // 名称：i2c_register_adapter
 // 地址：0xc05ece4c
 // 组件：Linux

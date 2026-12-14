@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 fopen、__errno_location、strerror、fprintf、fgets，使用字符串 "/etc/fw_env.config"，并访问全局量 LAB_00011b88，根据条件分支处理。
 // 名称：FUN_000119f4
 // 地址：0x119f4
 // 组件：fw_printenv

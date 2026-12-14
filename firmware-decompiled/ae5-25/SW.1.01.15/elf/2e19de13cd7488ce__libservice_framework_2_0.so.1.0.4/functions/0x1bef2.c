@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::readInt32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::Parcel::readInt32，读写参数对象字段。
 // 名称：FUN_0001bef2
 // 地址：0x1bef2
 // 组件：libservice_framework_2_0.so.1.0.4

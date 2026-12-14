@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、__get_user_1 的调用。
+// 功能：处理 TIOCLINUX ioctl：按子命令分发 selection 设置、加载 LUT、粘贴选择区、屏幕消隐、kmsg 重定向和鼠标/键盘模式查询等控制台操作。
 // 名称：tioclinux
 // 地址：0xc0561c30
 // 组件：Linux

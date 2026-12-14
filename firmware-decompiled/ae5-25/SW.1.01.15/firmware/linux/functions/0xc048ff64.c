@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dmem_invalidate_pool、HintPreloadData 的调用。
+// 功能：frontswap 区失效回调：调用 dmem_invalidate_pool 清空对应池并递增统计
 // 名称：gcma_frontswap_invalidate_area
 // 地址：0xc048ff64
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、std::mutex::lock 的调用。
+// 功能：实现 lock：执行同步、等待或加解锁操作；调用 std::__throw_system_error、std::mutex::lock，根据条件分支处理，返回处理结果。
 // 名称：lock
 // 地址：0x1d72fa
 // 组件：libalibabacloud-oss-cpp-sdk.so

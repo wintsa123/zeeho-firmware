@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ImplicitRuleTriggerImpl::ImplicitRuleTriggerImpl、QSharedPointer 的调用。
+// 功能：隐式规则触发器单例获取：全局 gImplicitRuleTrigger 为空时构造 4 字节的 ImplicitRuleTriggerImpl 并用 QSharedPointer 包装存入全局，返回共享指针拷贝。
 // 名称：self
 // 地址：0x41fa47c8
 // 组件：libappframework.so.1.0.0

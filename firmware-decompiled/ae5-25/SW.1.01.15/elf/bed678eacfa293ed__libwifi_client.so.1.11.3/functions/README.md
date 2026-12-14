@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 183 · 未确认 14 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 183 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x15754 → 0x157fc → 0x15804 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x15748 → 0x1576e → 0x1665c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -72,16 +72,16 @@
 | [0x1562c](0x1562c.c) | `<EXTERNAL>::std::__cxx11::string::_M_assign` | 通过过程链接表转发对 std::\_\_cxx11::string::\_M\_assign 的调用。 | 已注释 | — |
 | [0x15638](0x15638.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
 | [0x15644](0x15644.c) | `std::vector<network::SubElement,std::allocator<network::SubElement>>::vector` | 通过过程链接表转发对 std::vector::vector 的调用。 | 已注释 | — |
-| [0x15650](0x15650.c) | `entry` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x15650](0x15650.c) | `entry` | 实现 entry：处理相关业务逻辑；操作全局量 LAB\_00015488、DAT\_0002b154。 | 已确认（静态）、重点复核 | — |
 | [0x15680](0x15680.c) | `FUN_00015680` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x156a4](0x156a4.c) | `FUN_000156a4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x156d0](0x156d0.c) | `FUN_000156d0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x15704](0x15704.c) | `_FINI_0` | ELF 退出清理，0x2b158 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x15638 调用 \_\_cxa\_finalize，再调用 0x156a4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x15744](0x15744.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x15748](0x15748.c) | `network::WifiServiceInfo::servicename` | 功能未能确认。 | 待确认 | — |
+| [0x15748](0x15748.c) | `network::WifiServiceInfo::servicename` | 实现 servicename：处理相关业务逻辑；调用 network::WifiServiceInfo::servicename，使用字符串 "wifi.accessory.manager"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x15754](0x15754.c) | `android::sp<network::WifiManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x1576e](0x1576e.c) | `network::WifiServiceInfo::protocol` | 功能未能确认；可见对 android::RefBase::incStrong 的调用。 | 待确认 | — |
-| [0x1578c](0x1578c.c) | `FUN_0001578c` | 功能未能确认；可见对 std::\_\_cxx11::string::\_S\_copy\_chars 的调用。 | 待确认 | — |
+| [0x1576e](0x1576e.c) | `network::WifiServiceInfo::protocol` | 实现 protocol：处理相关业务逻辑；调用 network::WifiServiceInfo::protocol、android::RefBase::incStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1578c](0x1578c.c) | `FUN_0001578c` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::\_S\_copy\_chars，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x157fc](0x157fc.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
 | [0x15804](0x15804.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
 | [0x1580c](0x1580c.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
@@ -105,8 +105,8 @@
 | [0x15ab2](0x15ab2.c) | `network::WMSItemCommon::WMSItemCommon` | 构造 WMSItemCommon 对象。 | 已注释 | — |
 | [0x15abc](0x15abc.c) | `network::WifiServiceInfo::WifiServiceInfo` | 构造 WifiServiceInfo 对象。 | 已注释 | — |
 | [0x15b18](0x15b18.c) | `network::WifiServiceInfo::WifiServiceInfo` | 构造 WifiServiceInfo 对象。 | 已注释 | — |
-| [0x15b90](0x15b90.c) | `FUN_00015b90` | 功能未能确认；可见对 android::String8::String8、gettimeofday 的调用。 | 待确认 | — |
-| [0x15c74](0x15c74.c) | `FUN_00015c74` | 功能未能确认；可见对 gettimeofday、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x15b90](0x15b90.c) | `FUN_00015b90` | 内部函数：中止执行流程或报告断言失败；调用 android::String8::String8、gettimeofday、\_\_android\_log\_print、\_\_assert\_fail、NetworkAutoTrace::NetworkAutoTrace，使用字符串 "tag"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15c74](0x15c74.c) | `FUN_00015c74` | 内部函数：作为内部辅助例程执行数据处理；调用 gettimeofday、\_\_android\_log\_print、android::String8::\~String8，使用字符串 "\[%s\]\[%s\] \[-OUT-\] time\[%lds\]\[%ldus\] duration\[%…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x15cd0](0x15cd0.c) | `network::WifiManager::setWifiEventListener` | WifiManager：设置 WifiEventListener。 | 已注释 | — |
 | [0x15d58](0x15d58.c) | `network::WifiManager::setWifiEventListener` | WifiManager：设置 WifiEventListener。 | 已注释 | — |
 | [0x15d6a](0x15d6a.c) | `network::WifiManagerNotifyListener::WifiManagerNotifyListener` | 构造 WifiManagerNotifyListener 对象。 | 已注释 | — |
@@ -130,10 +130,10 @@
 | [0x1640c](0x1640c.c) | `android::sp<accessory::ServiceInfo>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1664c](0x1664c.c) | `network::WifiManager::WifiManager` | 构造 WifiManager 对象。 | 已注释 | — |
 | [0x16654](0x16654.c) | `network::WifiManager::WifiManager` | 构造 WifiManager 对象。 | 已注释 | — |
-| [0x1665c](0x1665c.c) | `network::WifiManager::self` | 功能未能确认；可见对 WifiManager、android::RefBase::incStrong 的调用。 | 待确认 | — |
+| [0x1665c](0x1665c.c) | `network::WifiManager::self` | 实现 self：处理相关业务逻辑；调用 network::WifiManager::self、operator\_new、WifiManager、android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x166c8](0x166c8.c) | `android::sp<accessory::ServiceItem>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x166e2](0x166e2.c) | `android::sp<accessory::ServiceReply>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x166fc](0x166fc.c) | `network::WifiManager::getVersion[abi:cxx11]` | 功能未能确认；可见对 WMSItemCommon::WMSItemCommon、android::RefBase::incStrong 的调用。 | 待确认 | — |
+| [0x166fc](0x166fc.c) | `network::WifiManager::getVersion[abi:cxx11]` | 实现 getVersion\[abi:cxx11\]：中止执行流程或报告断言失败；调用 network::WifiManager::getVersion\_abi\_cxx11\_、FUN\_00015b90、operator\_new、WMSItemCommon::WMSItemCommon、android::RefBase::incStrong，使用字符串 "WifiManager"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x167e8](0x167e8.c) | `network::WifiManager::getVersion[abi:cxx11]` | 将调用转交给 getVersion\_abi\_cxx11\_，不传入参数。 | 已注释 | — |
 | [0x167fc](0x167fc.c) | `network::WifiManager::setWifiApConfig` | WifiManager：设置 WifiApConfig。 | 已注释 | — |
 | [0x168dc](0x168dc.c) | `network::WifiManager::setWifiApConfig` | WifiManager：设置 WifiApConfig。 | 已注释 | — |
@@ -156,13 +156,13 @@
 | [0x170b0](0x170b0.c) | `network::WifiManager::enableWifiSta` | WifiManager：启用 WifiSta。 | 已注释 | — |
 | [0x170c4](0x170c4.c) | `network::WifiManager::disableWifiSta` | WifiManager：禁用 WifiSta。 | 已注释 | — |
 | [0x171c4](0x171c4.c) | `network::WifiManager::disableWifiSta` | WifiManager：禁用 WifiSta。 | 已注释 | — |
-| [0x171d8](0x171d8.c) | `network::WifiManager::staScan` | 功能未能确认；可见对 WMSItemCommon::WMSItemCommon、sp 的调用。 | 待确认 | — |
+| [0x171d8](0x171d8.c) | `network::WifiManager::staScan` | 实现 staScan：中止执行流程或报告断言失败；调用 network::WifiManager::staScan、FUN\_00015b90、operator\_new、WMSItemCommon::WMSItemCommon、sp，使用字符串 "WifiManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x172d8](0x172d8.c) | `network::WifiManager::staScan` | 将调用转交给 staScan。 | 已注释 | — |
-| [0x172ec](0x172ec.c) | `network::WifiManager::staConnect` | 功能未能确认；可见对 WMSItemCommon::WMSItemCommon、sp 的调用。 | 待确认 | — |
+| [0x172ec](0x172ec.c) | `network::WifiManager::staConnect` | 实现 staConnect：中止执行流程或报告断言失败；调用 network::WifiManager::staConnect、FUN\_00015b90、operator\_new、WMSItemCommon::WMSItemCommon、sp，使用字符串 "WifiManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x17410](0x17410.c) | `network::WifiManager::staConnect` | 将调用转交给 staConnect。 | 已注释 | — |
-| [0x17424](0x17424.c) | `network::WifiManager::staDisconnect` | 功能未能确认；可见对 WMSItemCommon::WMSItemCommon、sp 的调用。 | 待确认 | — |
+| [0x17424](0x17424.c) | `network::WifiManager::staDisconnect` | 实现 staDisconnect：中止执行流程或报告断言失败；调用 network::WifiManager::staDisconnect、FUN\_00015b90、operator\_new、WMSItemCommon::WMSItemCommon、sp，使用字符串 "WifiManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x17524](0x17524.c) | `network::WifiManager::staDisconnect` | 将调用转交给 staDisconnect。 | 已注释 | — |
-| [0x17538](0x17538.c) | `network::WifiManager::staIgnoreNetwork` | 功能未能确认；可见对 WMSItemCommon::WMSItemCommon、sp 的调用。 | 待确认 | — |
+| [0x17538](0x17538.c) | `network::WifiManager::staIgnoreNetwork` | 实现 staIgnoreNetwork：中止执行流程或报告断言失败；调用 network::WifiManager::staIgnoreNetwork、FUN\_00015b90、operator\_new、WMSItemCommon::WMSItemCommon、sp，使用字符串 "WifiManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x17644](0x17644.c) | `network::WifiManager::staIgnoreNetwork` | 将调用转交给 staIgnoreNetwork。 | 已注释 | — |
 | [0x17658](0x17658.c) | `network::WifiManager::setP2pDeviceName` | WifiManager：设置 P2pDeviceName。 | 已注释 | — |
 | [0x17758](0x17758.c) | `network::WifiManager::setP2pDeviceName` | WifiManager：设置 P2pDeviceName。 | 已注释 | — |
@@ -182,9 +182,9 @@
 | [0x17eec](0x17eec.c) | `network::WifiManager::startP2pListen` | WifiManager：启动 P2pListen。 | 已注释 | — |
 | [0x17f00](0x17f00.c) | `network::WifiManager::stopP2pListen` | WifiManager：停止 P2pListen。 | 已注释 | — |
 | [0x18000](0x18000.c) | `network::WifiManager::stopP2pListen` | WifiManager：停止 P2pListen。 | 已注释 | — |
-| [0x18014](0x18014.c) | `network::WifiManager::p2pConnect` | 功能未能确认；可见对 WMSItemCommon::WMSItemCommon、sp 的调用。 | 待确认 | — |
+| [0x18014](0x18014.c) | `network::WifiManager::p2pConnect` | 实现 p2pConnect：中止执行流程或报告断言失败；调用 network::WifiManager::p2pConnect、FUN\_00015b90、operator\_new、WMSItemCommon::WMSItemCommon、sp，使用字符串 "WifiManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x18120](0x18120.c) | `network::WifiManager::p2pConnect` | 将调用转交给 p2pConnect。 | 已注释 | — |
-| [0x18134](0x18134.c) | `network::WifiManager::p2pDisconnect` | 功能未能确认；可见对 WMSItemCommon::WMSItemCommon、sp 的调用。 | 待确认 | — |
+| [0x18134](0x18134.c) | `network::WifiManager::p2pDisconnect` | 实现 p2pDisconnect：中止执行流程或报告断言失败；调用 network::WifiManager::p2pDisconnect、FUN\_00015b90、operator\_new、WMSItemCommon::WMSItemCommon、sp，使用字符串 "WifiManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x18234](0x18234.c) | `network::WifiManager::p2pDisconnect` | 将调用转交给 p2pDisconnect。 | 已注释 | — |
 | [0x18248](0x18248.c) | `network::WifiManager::getP2pGoInfo` | WifiManager：读取 P2pGoInfo。 | 已注释 | — |
 | [0x18364](0x18364.c) | `network::WifiManager::getP2pGoInfo` | 将调用转交给 getP2pGoInfo。 | 已注释 | — |

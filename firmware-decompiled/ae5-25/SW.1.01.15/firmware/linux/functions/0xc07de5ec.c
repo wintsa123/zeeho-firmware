@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_option 的调用。
+// 功能：解析启动参数 loglevel：用 get_option 从参数中读取十进制日志级别，解析失败返回 -EINVAL(-22)；成功写入控制台日志级别 DAT_c080a5e8 并返回0。
 // 名称：loglevel
 // 地址：0xc07de5ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dbg_rtw_malloc 的调用。
+// 功能：实现 hal_ReadEFuse_BT_logic_map：查询、读取或获取所需数据；调用 printk、offset、bytes、dbg_rtw_malloc、_rtw_memset，使用字符串 "%s%sRTW: %s: Invalid offset(%#x) with read by…"，并访问全局量 LAB_00062f96，根据条件分支处理。
 // 名称：hal_ReadEFuse_BT_logic_map
 // 地址：0x62cb8
 // 组件：8821cs.ko

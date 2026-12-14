@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：ZeehoSet::DownOperator：取当前行；配置位允许且该行 RideDataInfo、控件指针有效且 +0x1a==1 时调用控件虚函数 +0xcc(param_1) 并结束；否则选中行下移一位（末行回绕到 0），跳过隐藏行后 SetSelectRow 并 ShowChildView(原行)。
 // 名称：DownOperator
 // 地址：0x125f18
 // 组件：libdashclustoractivity.so

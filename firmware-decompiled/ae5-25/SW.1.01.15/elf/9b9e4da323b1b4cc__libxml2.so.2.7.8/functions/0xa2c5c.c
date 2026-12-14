@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlSimpleError、__xmlGenericError 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __xmlSimpleError、__xmlGenericError、__xmlGenericErrorContext、FUN_000a28d0，使用字符串 "string is not in UTF-8 "，并访问全局量 LAB_000a2c78，根据条件分支处理。
 // 名称：FUN_000a2c5c
 // 地址：0xa2c5c
 // 组件：libxml2.so.2.7.8

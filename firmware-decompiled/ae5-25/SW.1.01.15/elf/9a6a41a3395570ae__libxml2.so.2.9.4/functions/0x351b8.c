@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlParserDebugEntities、__xmlGenericError 的调用。
+// 功能：实现 xmlNewInputFromFile：初始化、分配或创建对象并建立所需关联；调用 __xmlParserDebugEntities、__xmlGenericError、__xmlGenericErrorContext、xmlParserInputBufferCreateFilename、__xmlLoaderErr，使用字符串 "new input from file: %s "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlNewInputFromFile
 // 地址：0x351b8
 // 组件：libxml2.so.2.9.4

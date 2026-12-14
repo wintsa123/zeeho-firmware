@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、const 的调用。
+// 功能：分配并构造 ECS 凭据客户端，将空字符串字面量（长度 1）及两个字符串参数转发给构造函数。
 // 名称：MakeShared<Aws::Internal::ECSCredentialsClient,char_const(&)[1],char_const*,char_const*>
 // 地址：0x3af63e
 // 组件：libaws-cpp-sdk-core.so

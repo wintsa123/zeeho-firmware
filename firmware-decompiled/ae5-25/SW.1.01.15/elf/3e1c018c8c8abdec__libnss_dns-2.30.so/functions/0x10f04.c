@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ns_name_unpack、coprocessor_movefromRt 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __ns_name_unpack、coprocessor_movefromRt、__ns_name_ntop、strlen、__ns_get16，操作全局量 LAB_00010f6e、LAB_000115c4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00010f04
 // 地址：0x10f04
 // 组件：libnss_dns-2.30.so

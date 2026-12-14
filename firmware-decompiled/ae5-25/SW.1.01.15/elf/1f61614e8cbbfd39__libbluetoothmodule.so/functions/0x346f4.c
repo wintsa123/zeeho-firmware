@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、BlueToothModule::btGetBondedDevicelist 的调用。
+// 功能：断开除 RFCOMM 外的所有已连接 profile：遍历绑定设备列表，对 HFP/A2DP/PBAP 连接状态为 2 的设备调用对应断开接口，最后在 HID 连接时也断开 HID。
 // 名称：aaDisconnectAllProfileExceptRfcomm
 // 地址：0x346f4
 // 组件：libbluetoothmodule.so

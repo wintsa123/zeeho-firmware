@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_new_request、aws_http_message_set_request_method 的调用。
+// 功能：为隧道代理构造 HTTP CONNECT 请求：创建请求消息、设置方法 CONNECT，拼接目标主机与代理端口作为请求路径，设置请求路径并添加两个代理请求头，失败时记录错误并销毁消息返回空
 // 名称：FUN_00448aba
 // 地址：0x448aba
 // 组件：libaws-cpp-sdk-core.so

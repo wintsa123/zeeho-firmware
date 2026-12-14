@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、sincosf 的调用。
+// 功能：实现 aec_rdft_init：初始化、分配或创建对象并建立所需关联；调用 VectorSignedToFloat、sincosf、FUN_0002e5d0，操作全局量 LAB_0002deac_1、LAB_0002e19c_1，包含循环遍历，读写参数对象字段。
 // 名称：aec_rdft_init
 // 地址：0x2e908
 // 组件：libwapm.so

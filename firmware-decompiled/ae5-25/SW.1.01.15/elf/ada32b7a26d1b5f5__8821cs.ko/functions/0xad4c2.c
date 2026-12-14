@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PHY_SetTxPowerIndex、printk 的调用。
+// 功能：实现 mpt_SetTxPower：设置、写入或发送数据；调用 PHY_SetTxPowerIndex、printk，使用字符串 "%s%sRTW: <===mpt_SetTxPower: Illegal channel!…"，并访问全局量 LAB_000ad510，按多分支选择处理路径。
 // 名称：mpt_SetTxPower
 // 地址：0xad4c2
 // 组件：8821cs.ko

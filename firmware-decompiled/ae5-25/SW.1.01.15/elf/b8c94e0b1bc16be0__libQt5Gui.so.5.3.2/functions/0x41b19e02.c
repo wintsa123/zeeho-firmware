@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextEngine::offsetInLigature 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b18242、FUN_41b19dd8、FUN_41b1d8d4、QTextEngine::offsetInLigature，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41b19e02
 // 地址：0x41b19e02
 // 组件：libQt5Gui.so.5.3.2

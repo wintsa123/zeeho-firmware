@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex::lock、QFont::QFont 的调用。
+// 功能：实现 font：处理相关业务逻辑；调用 QGuiApplication::font、QMutex::lock、FUN_41adecfc、QFont::QFont、FUN_41adec94，操作全局量 DAT_41bfa880，返回处理结果。
 // 名称：font
 // 地址：0x41adf240
 // 组件：libQt5Gui.so.5.3.2

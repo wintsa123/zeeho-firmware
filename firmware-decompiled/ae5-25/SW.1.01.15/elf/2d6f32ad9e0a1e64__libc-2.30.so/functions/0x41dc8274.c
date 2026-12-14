@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sbrk 的调用。
+// 功能：实现 __default_morecore：处理相关业务逻辑；调用 sbrk，根据条件分支处理，返回处理结果。
 // 名称：__default_morecore
 // 地址：0x41dc8274
 // 组件：libc-2.30.so

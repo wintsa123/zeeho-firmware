@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的检查路径（i2c_check_addr_busy），调用 i2c_check_mux_parents、device_for_each_child。
+// 功能：检查 I2C 地址是否被占用：先递归检查 mux 父链，再遍历当前适配器的子设备检查地址冲突，返回占用结果。
 // 名称：i2c_check_addr_busy
 // 地址：0xc05eb8e4
 // 组件：Linux

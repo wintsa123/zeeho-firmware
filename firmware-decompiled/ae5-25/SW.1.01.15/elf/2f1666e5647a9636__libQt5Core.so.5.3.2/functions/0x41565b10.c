@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl、setScheme 的调用。
+// 功能：实现 fromLocalFile：处理相关业务逻辑；调用 QUrl::fromLocalFile、QUrl、setScheme、FUN_414d7bdc、QDir::fromNativeSeparators，操作全局量 DAT_4167fb98、DAT_4167ea6c，根据条件分支处理，返回处理结果。
 // 名称：fromLocalFile
 // 地址：0x41565b10
 // 组件：libQt5Core.so.5.3.2

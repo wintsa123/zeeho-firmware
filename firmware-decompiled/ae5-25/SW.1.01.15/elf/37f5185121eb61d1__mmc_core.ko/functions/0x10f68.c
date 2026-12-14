@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mmc_read_bkops_status 的调用。
+// 功能：实现 mmc_start_bkops：初始化、分配或创建对象并建立所需关联；调用 software_udf、mmc_read_bkops_status、printk、__mmc_claim_host、mmc_retune_hold，操作全局量 LAB_00010fde，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_start_bkops
 // 地址：0x10f68
 // 组件：mmc_core.ko

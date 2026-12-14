@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：实现 CRYPTO_ctr128_encrypt_ctr32：转换、编码或序列化数据；调用 CARRY4，操作全局量 LAB_0022c0ae，根据条件分支处理，包含循环遍历。
 // 名称：CRYPTO_ctr128_encrypt_ctr32
 // 地址：0x22bdac
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::system_clock::to_time_t、Time::LocalTime 的调用。
+// 功能：DateTime::ConvertTimestampToLocalTimeStruct：将内部时间点经 system_clock::to_time_t 转为 time_t，再用 Time::LocalTime 得到本地 tm。
 // 名称：ConvertTimestampToLocalTimeStruct
 // 地址：0x3412a6
 // 组件：libaws-cpp-sdk-core.so

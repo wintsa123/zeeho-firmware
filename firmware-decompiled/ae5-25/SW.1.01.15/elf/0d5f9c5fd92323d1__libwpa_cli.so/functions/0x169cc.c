@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wpa_printf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00015f00、FUN_000168f0、wpa_printf、FUN_00016768，使用字符串 "Wpa_cli reconnect to wpa_supplicant fail"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000169cc
 // 地址：0x169cc
 // 组件：libwpa_cli.so

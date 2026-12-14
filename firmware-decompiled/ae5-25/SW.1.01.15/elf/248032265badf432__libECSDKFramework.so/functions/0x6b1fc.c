@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Features 的调用。
+// 功能：Json::Features::all，构造默认 JSON 解析特性集合并返回其内容。
 // 名称：all
 // 地址：0x6b1fc
 // 组件：libECSDKFramework.so

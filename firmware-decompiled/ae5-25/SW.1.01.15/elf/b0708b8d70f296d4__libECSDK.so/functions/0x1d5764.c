@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 EVP_PKEY_CTX_get_data：查询、读取或获取所需数据；返回处理结果。
 // 名称：EVP_PKEY_CTX_get_data
 // 地址：0x1d5764
 // 组件：libECSDK.so

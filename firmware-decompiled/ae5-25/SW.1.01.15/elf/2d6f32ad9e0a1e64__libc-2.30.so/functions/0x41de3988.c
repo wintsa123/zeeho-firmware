@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fgetpos、ExclusiveAccess 的调用。
+// 功能：实现 fgetpwent：处理相关业务逻辑；调用 fgetpos、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_41dc3328，操作全局量 DAT_41e631d0、LAB_41de39b8，根据条件分支处理，包含循环遍历。
 // 名称：fgetpwent
 // 地址：0x41de3988
 // 组件：libc-2.30.so

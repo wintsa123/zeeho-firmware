@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、__ip4_datagram_connect 的调用。
+// 功能：IPv4 数据报连接锁包装：lock_sock 后调用 __ip4_datagram_connect 完成路由与地址绑定，再 release_sock。
 // 名称：ip4_datagram_connect
 // 地址：0xc0670f94
 // 组件：Linux

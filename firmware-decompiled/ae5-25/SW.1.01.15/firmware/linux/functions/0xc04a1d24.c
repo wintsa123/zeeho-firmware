@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __d_lookup 的调用。
+// 功能：d_lookup：读取父目录的 DCACHE_OP_HASH/DCACHE_OP_COMPARE 能力后，按名字定位 d_hash 链并调用 __d_lookup（要求父目录存在）。
 // 名称：d_lookup
 // 地址：0xc04a1d24
 // 组件：Linux

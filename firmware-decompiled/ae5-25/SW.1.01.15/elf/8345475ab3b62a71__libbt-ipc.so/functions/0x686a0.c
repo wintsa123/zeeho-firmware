@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_hfp_connection_context_for_bd_addr、btMalloc 的调用。
+// 功能：建立 HFP 服务级连接：按地址查找或创建 0x260 字节连接上下文、加入连接链表，并调用 SDP 查询 RFCOMM 服务记录。
 // 名称：hfp_establish_service_level_connection
 // 地址：0x686a0
 // 组件：libbt-ipc.so

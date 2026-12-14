@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的读取路径（usb_device_read），调用 mutex_lock、idr_get_next、usb_device_dump。
+// 功能：读取 usbfs devices 列表：锁全局 idr，逐个调用 usb_device_dump 输出文本到用户缓冲区并按偏移跳过。
 // 名称：usb_device_read
 // 地址：0xc05cb0dc
 // 组件：Linux

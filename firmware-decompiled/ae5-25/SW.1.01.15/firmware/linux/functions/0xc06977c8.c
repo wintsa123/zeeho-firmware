@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、HintPreloadData 的调用。
+// 功能：把被传递 socket 从 inflight GC 链表摘除并递减计数。
 // 名称：unix_notinflight
 // 地址：0xc06977c8
 // 组件：Linux

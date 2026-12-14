@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv 的调用。
+// 功能：实现 qmi8658_read_accel_xyz：查询、读取或获取所需数据；调用 FUN_0001007c、__aeabi_idiv，操作全局量 DAT_00013684、DAT_00013688，读写参数对象字段，返回处理结果。
 // 名称：qmi8658_read_accel_xyz
 // 地址：0x100bc
 // 组件：qmi8658.ko

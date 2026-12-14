@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 displayName：处理相关业务逻辑；调用 QTimeZonePrivate::displayName，读写参数对象字段，返回处理结果。
 // 名称：displayName
 // 地址：0x41516064
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DAT_000241c4 执行掩码为 0xffffff7f 的按位与操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00011970、printf、FUN_00011c08，使用字符串 "%s :Received event 0x%x during download patch…"，并访问全局量 DAT_00024190，根据条件分支处理。
 // 名称：FUN_00011cf0
 // 地址：0x11cf0
 // 组件：chipcheck

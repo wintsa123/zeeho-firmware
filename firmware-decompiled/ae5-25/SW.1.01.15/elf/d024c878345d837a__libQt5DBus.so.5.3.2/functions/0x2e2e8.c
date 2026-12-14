@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 callWithArgumentList 的调用。
+// 功能：实现 internalConstCall：处理相关业务逻辑；调用 QDBusAbstractInterface::internalConstCall、callWithArgumentList，返回处理结果。
 // 名称：internalConstCall
 // 地址：0x2e2e8
 // 组件：libQt5DBus.so.5.3.2

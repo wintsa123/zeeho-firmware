@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：UPHY0 模拟存储域上下电：参数 4 清 f0804ac4 bit0 并设置 f0804af8 的 0x80 位、清 bit3；参数 8 清 f0804ac4 bit0 并置 f0804af8 的 0x88；其他打印返回 1。
 // 名称：psu_storage_analog_uphy0
 // 地址：0xc041b9c4
 // 组件：Linux

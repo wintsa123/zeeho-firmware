@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sscanf 的调用。
+// 功能：实现 qmi8658_delay_store：设置、写入或发送数据；调用 printk、sscanf、FUN_00010938，使用字符串 "qmi8658%s "，根据条件分支处理。
 // 名称：qmi8658_delay_store
 // 地址：0x109c0
 // 组件：qmi8658.ko

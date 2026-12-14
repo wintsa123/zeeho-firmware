@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b1dfc0。
+// 功能：实现 textDirection：处理相关业务逻辑；调用 QTextInlineObject::textDirection、FUN_41b1dfc0，返回处理结果。
 // 名称：textDirection
 // 地址：0x41b211f6
 // 组件：libQt5Gui.so.5.3.2

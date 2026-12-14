@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418d7bcc、FUN_418dc2e8、FUN_418d8548、FUN_418dc764、operator_new，根据条件分支处理。
 // 名称：FUN_418db79c
 // 地址：0x418db79c
 // 组件：libQt5Widgets.so.5.3.2

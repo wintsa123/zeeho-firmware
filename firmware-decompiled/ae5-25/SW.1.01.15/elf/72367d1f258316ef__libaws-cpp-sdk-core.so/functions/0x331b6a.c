@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error 的调用。
+// 功能：调用 pthread_mutex_lock 锁定递归互斥量
 // 名称：lock
 // 地址：0x331b6a
 // 组件：libaws-cpp-sdk-core.so

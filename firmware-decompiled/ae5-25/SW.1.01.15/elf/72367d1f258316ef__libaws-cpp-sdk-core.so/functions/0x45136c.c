@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hpack_get_header_size、aws_hash_table_remove 的调用。
+// 功能：从 HPACK 动态表尾部逐出条目直到体积不超上限，同时移除正反向哈希索引并释放头字段
 // 名称：FUN_0045136c
 // 地址：0x45136c
 // 组件：libaws-cpp-sdk-core.so

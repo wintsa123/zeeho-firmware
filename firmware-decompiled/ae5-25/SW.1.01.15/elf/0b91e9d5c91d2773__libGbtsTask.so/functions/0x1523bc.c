@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtPacResetRemoteAppHeaderPar、CsrBtPbGetFolderId 的调用。
+// 功能：实现 CsrBtPacPullvCardListReqHandler：处理相关业务逻辑；调用 CsrBtPacResetRemoteAppHeaderPar、CsrBtPbGetFolderId、FUN_00151c28、CsrPmemFree、CsrBtPacPullvCardListCfmSend，使用字符串 "x-bt/vcard-listing"，并访问全局量 DAT_00151df5，根据条件分支处理。
 // 名称：CsrBtPacPullvCardListReqHandler
 // 地址：0x1523bc
 // 组件：libGbtsTask.so

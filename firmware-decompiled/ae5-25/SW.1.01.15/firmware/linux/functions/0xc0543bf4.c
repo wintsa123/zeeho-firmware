@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__get_free_pages 的调用。
+// 功能：使用指定物理起始地址和槽数延迟初始化 SWIOTLB：对齐地址、用 __get_free_pages 申请并清零占用位图，设置全局参数后调用 swiotlb_print_info，失败时释放页返回 -ENOMEM。
 // 名称：swiotlb_late_init_with_tbl
 // 地址：0xc0543bf4
 // 组件：Linux

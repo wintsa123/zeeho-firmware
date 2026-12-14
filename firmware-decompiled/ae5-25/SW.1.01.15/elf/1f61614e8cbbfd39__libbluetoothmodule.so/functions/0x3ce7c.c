@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：通过 HID 通道发送数据（设备地址、数据指针与长度由寄存器传入）。
 // 名称：BTIMPL_SendHidData
 // 地址：0x3ce7c
 // 组件：libbluetoothmodule.so

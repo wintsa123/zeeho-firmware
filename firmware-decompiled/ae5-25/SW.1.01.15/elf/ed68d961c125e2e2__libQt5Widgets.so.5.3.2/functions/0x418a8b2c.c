@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x80 处的函数指针间接调用。
+// 功能：实现 standardIcon：处理相关业务逻辑；调用 QProxyStyle::standardIcon、FUN_418a8644、FUN_4186e0fe，读写参数对象字段，返回处理结果，反编译提示：通过 *piVar1 + 0x80 处的函数指针间接调用。
 // 名称：standardIcon
 // 地址：0x418a8b2c
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙设备搜索 ScanResult 中可见请求重绘，间接调用目标待核。
+// 功能：刷新扫描结果：重新拉取设备列表存入 +0xb4 并去重，拉取已配对列表后按 6 字节地址逐条比对，把已配对设备从扫描列表移除，最后 UpdateDeviceList 并刷新选中与按键提示。
 // 名称：ScanResult
 // 地址：0x168c50
 // 组件：libdashclustoractivity.so

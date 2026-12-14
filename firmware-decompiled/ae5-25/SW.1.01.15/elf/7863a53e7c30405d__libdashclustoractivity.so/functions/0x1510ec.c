@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、DeviceListItemData::DeviceListItemData 的调用。
+// 功能：添加蓝牙设备项（带名称与地址参数的重载）：构造 DeviceListItemData 并追加到模型。
 // 名称：AddDevice
 // 地址：0x1510ec
 // 组件：libdashclustoractivity.so

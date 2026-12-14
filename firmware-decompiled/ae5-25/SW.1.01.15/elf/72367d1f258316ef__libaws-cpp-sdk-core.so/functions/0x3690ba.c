@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 JsonView::JsonView 的调用。
+// 功能：构造并返回指向当前 JsonValue 的 JsonView 视图对象。
 // 名称：View
 // 地址：0x3690ba
 // 组件：libaws-cpp-sdk-core.so

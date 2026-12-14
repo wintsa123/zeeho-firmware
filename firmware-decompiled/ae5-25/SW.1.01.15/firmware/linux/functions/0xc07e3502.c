@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __control_devkmsg、__memzero 的调用。
+// 功能：应用 /dev/kmsg 写入控制模式：调用 __control_devkmsg 更新 devkmsg 限流状态，并同步刷新 on/off 辅助字符串，失败返回 1。
 // 名称：control_devkmsg
 // 地址：0xc07e3502
 // 组件：Linux

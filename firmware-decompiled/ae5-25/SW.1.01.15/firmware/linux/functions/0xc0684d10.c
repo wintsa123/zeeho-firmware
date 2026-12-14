@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 napi_disable、netif_napi_del 的调用。
+// 功能：释放隧道netdev：禁用napi、释放skb、per-cpu统计与dst_cache，最后free_netdev。
 // 名称：ip_tunnel_dev_free
 // 地址：0xc0684d10
 // 组件：Linux

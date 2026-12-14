@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 WebRtcAecm_InitEchoPathCore：初始化、分配或创建对象并建立所需关联；调用 memcpy，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcAecm_InitEchoPathCore
 // 地址：0x2f7d4
 // 组件：libwapm.so

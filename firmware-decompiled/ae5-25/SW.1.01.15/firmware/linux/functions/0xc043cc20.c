@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、msg_print_text 的调用。
+// 功能：从 kmsg dump 游标读取一批日志：关中断遍历记录，用 msg_print_text 输出到缓冲，更新游标并返回读取长度。
 // 名称：kmsg_dump_get_buffer
 // 地址：0xc043cc20
 // 组件：Linux

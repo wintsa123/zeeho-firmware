@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getutent_r 的调用。
+// 功能：实现 getutxent：处理相关业务逻辑；调用 malloc、getutent_r，操作全局量 DAT_41e62360，根据条件分支处理，返回处理结果。
 // 名称：getutxent
 // 地址：0x41e2bd34
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_copy_data：复制、移动或整理数据；调用 _Vector_impl_data::_M_copy_data，读写参数对象字段。
 // 名称：_M_copy_data
 // 地址：0x1a948e
 // 组件：libalibabacloud-oss-cpp-sdk.so

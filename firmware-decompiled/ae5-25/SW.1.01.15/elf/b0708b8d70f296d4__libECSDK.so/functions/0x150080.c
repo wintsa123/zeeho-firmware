@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNSv4AddrIsRFC1918、mDNSPlatformUDPClose 的调用。
+// 功能：实现 CheckNATMappings：检查条件或比较数据并返回判断结果；调用 block、mDNSv4AddrIsRFC1918、mDNSPlatformUDPClose、debugf_、mDNSPlatformUDPSocket，使用字符串 "CheckNATMappings destroying SSDPSocket %p"，并访问全局量 LAB_001500be，根据条件分支处理。
 // 名称：CheckNATMappings
 // 地址：0x150080
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::mcucom_tx_power_on_passwd、QMessageLogger::debug 的调用。
+// 功能：PasswordUL::slot_test：测试/调试槽：调用 MCUCOMModule::mcucom_tx_power_on_passwd 发送上电密码字段，并用 qDebug 打印密码校验结果位的各项状态与十六进制字节值。
 // 名称：slot_test
 // 地址：0x17ddbc
 // 组件：libdashclustoractivity.so

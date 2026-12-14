@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string、HttpClient 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001d64d0、operator_delete、FUN_001a087e、std::__cxx11::string::~string、AlibabaCloud::OSS::HttpClient::~HttpClient，操作全局量 PTR_FUN_001d530c_1_00272284，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001d530c
 // 地址：0x1d530c
 // 组件：libalibabacloud-oss-cpp-sdk.so

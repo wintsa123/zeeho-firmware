@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OpenSSLCipher::CheckKeyAndIVLength、EVP_aes_256_ecb 的调用。
+// 功能：AES-KeyWrap InitCipher：选择 EVP_aes_*_wrap 算法，安装 KEK 密钥并关闭填充。
 // 名称：InitCipher
 // 地址：0x38f620
 // 组件：libaws-cpp-sdk-core.so

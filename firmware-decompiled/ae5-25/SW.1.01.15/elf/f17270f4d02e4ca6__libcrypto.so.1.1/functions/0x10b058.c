@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0010aa90。
+// 功能：实现 EVP_DecodeFinal：解析输入并执行相应处理流程；调用 FUN_0010aa90，根据条件分支处理，返回处理结果。
 // 名称：EVP_DecodeFinal
 // 地址：0x10b058
 // 组件：libcrypto.so.1.1

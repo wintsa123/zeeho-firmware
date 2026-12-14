@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_alloc、key_instantiate_and_link 的调用。
+// 功能：分配并实例化 keyring：调用 key_alloc 创建 keyring 类型 key，初始化 payload 后 key_instantiate_and_link 链入目标，失败时 key_put 释放。
 // 名称：keyring_alloc
 // 地址：0xc0500638
 // 组件：Linux

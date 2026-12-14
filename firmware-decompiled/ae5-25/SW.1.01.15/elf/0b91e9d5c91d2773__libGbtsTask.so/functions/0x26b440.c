@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、sm_acl_from_pairing 的调用。
+// 功能：实现 sm_send_keys_to_host：设置、写入或发送数据；调用 CsrPmemAlloc、memset、sm_acl_from_pairing、tbdaddr_copy、sm_is_buf_zero，操作全局量 LAB_0026b4d8、LAB_0026b48e，按多分支选择处理路径，包含循环遍历。
 // 名称：sm_send_keys_to_host
 // 地址：0x26b440
 // 组件：libGbtsTask.so

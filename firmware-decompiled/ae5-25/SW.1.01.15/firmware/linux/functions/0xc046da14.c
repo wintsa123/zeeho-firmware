@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up 的调用。
+// 功能：判断直接回收是否被允许：基于节点可回收页与水位唤醒 kswapd。
 // 名称：allow_direct_reclaim.part.0
 // 地址：0xc046da14
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的获取路径（blk_mq_get_tag），调用 warn_slowpath_null、bt_get_constprop_0。
+// 功能：获取 mq 标签的外层接口：调用 bt_get 申请标签，失败时打印 block/blk-mq-tag.c 警告信息。
 // 名称：blk_mq_get_tag
 // 地址：0xc0522c78
 // 组件：Linux

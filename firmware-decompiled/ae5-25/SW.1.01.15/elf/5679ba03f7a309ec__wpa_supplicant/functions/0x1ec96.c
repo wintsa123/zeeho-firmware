@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001eba0、FUN_000d5e4a、memcmp、FUN_0001eb52、FUN_000d5e3c，使用字符串 "bss: %s: cannot compare IEs"，并访问全局量 LAB_0001ed16，根据条件分支处理。
 // 名称：FUN_0001ec96
 // 地址：0x1ec96
 // 组件：wpa_supplicant

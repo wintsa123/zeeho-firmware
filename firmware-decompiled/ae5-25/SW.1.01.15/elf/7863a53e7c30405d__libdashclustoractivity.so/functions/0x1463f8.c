@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime::currentDateTime、QString::QString 的调用。
+// 功能：消息中心监听：把当前时间 hh:mm 与消息内容组装为 DIALOG_INFO 与 QString，插入消息队列并发出 sig_MessageCenterUpdate，超长时打印错误日志。
 // 名称：MessageCenterListen
 // 地址：0x1463f8
 // 组件：libdashclustoractivity.so

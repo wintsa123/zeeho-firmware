@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AnimationPrivate::start 的调用。
+// 功能：Animation::start 转发：取 this+8 的 AnimationPrivate，将参数传给 AnimationPrivate::start。
 // 名称：start
 // 地址：0x41fa596e
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioProcessingImpl::crit、CriticalSectionScoped::CriticalSectionScoped 的调用。
+// 功能：实现 Enable：初始化、分配或创建对象并建立所需关联；调用 webrtc::EchoControlMobileImpl::Enable、AudioProcessingImpl::crit、CriticalSectionScoped::CriticalSectionScoped、ProcessingComponent::EnableComponent、CriticalSectionScoped::~CriticalSectionScoped，操作全局量 LAB_000394ec，根据条件分支处理，返回处理结果。
 // 名称：Enable
 // 地址：0x394ca
 // 组件：libwapm.so

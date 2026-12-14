@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xd8 处的操作。
+// 功能：清理流式解码器：调用 aws_event_stream_streaming_decoder_clean_up 释放临时 header 字符串/缓冲，并重置状态。
 // 名称：aws_event_stream_streaming_decoder_clean_up
 // 地址：0x405ca4
 // 组件：libaws-cpp-sdk-core.so

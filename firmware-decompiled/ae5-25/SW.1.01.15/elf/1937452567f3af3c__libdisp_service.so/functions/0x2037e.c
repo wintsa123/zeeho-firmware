@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_SetVideoSrcToDispWithRatio 的调用。
+// 功能：实现 SetVideoSrcToDispWithRatio：设置、写入或发送数据；调用 dispctrl::DispControl::SetVideoSrcToDispWithRatio、MID_DISP_SetVideoSrcToDispWithRatio，返回处理结果。
 // 名称：SetVideoSrcToDispWithRatio
 // 地址：0x2037e
 // 组件：libdisp_service.so

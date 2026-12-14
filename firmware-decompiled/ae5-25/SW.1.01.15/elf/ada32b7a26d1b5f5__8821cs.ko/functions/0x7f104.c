@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_mstat_update 的调用。
+// 功能：实现 rtw_cfg80211_monitor_if_xmit_entry：处理相关业务逻辑；调用 printk、s、rtw_mstat_update、_rtw_get_current_time、_rtw_time_after，使用字符串 "%s%sRTW: %s(%s) "，并访问全局量 LAB_0007f15c，根据条件分支处理。
 // 名称：rtw_cfg80211_monitor_if_xmit_entry
 // 地址：0x7f104
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_mqtt_setopt 的调用。
+// 功能：实现 aiot_ntp_deinit：清理、释放相关资源或注销对象；调用 core_mqtt_setopt、FUN_0001bc06，操作全局量 LAB_0001bbfc_1、LAB_0001bf2e，根据条件分支处理，包含循环遍历。
 // 名称：aiot_ntp_deinit
 // 地址：0x1bee8
 // 组件：libaiot.so

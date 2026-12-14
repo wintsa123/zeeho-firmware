@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、disableIRQinterrupts 的调用。
+// 功能：吊销密钥：写锁下置 KEY_FLAG_REVOKED 标志、记录吊销时间，调用 type->revoke 回调（如 keyring_revoke），最后调度 GC。
 // 名称：key_revoke
 // 地址：0xc04ff6cc
 // 组件：Linux

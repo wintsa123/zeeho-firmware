@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_delete、FUN_00073ce4、FUN_0005253c，操作全局量 PTR_LAB_000af4c0、PTR_LAB_000af52c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004dd88
 // 地址：0x4dd88
 // 组件：gocsdk

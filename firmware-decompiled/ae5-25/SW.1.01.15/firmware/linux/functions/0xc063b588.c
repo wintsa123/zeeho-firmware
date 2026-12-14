@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_init_and_add、sysfs_create_group 的调用。
+// 功能：更新 RX 队列 kobject 集合：对 [old,new) 新增队列用 kobject_init_and_add 创建 rx-%u 节点、创建 sysfs 组并发 uevent，失败时 kobject_put 回滚；new≤old 时移除多余队列的 sysfs 组并 kobject_put。
 // 名称：net_rx_queue_update_kobjects.part.0
 // 地址：0xc063b588
 // 组件：Linux

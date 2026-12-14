@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、seq_puts 的调用。
+// 功能：binder state 的 seq_file 展示：先列出死亡节点，再输出全部 proc 的完整状态（含引用）。
 // 名称：binder_state_show
 // 地址：0xc06110b0
 // 组件：Linux

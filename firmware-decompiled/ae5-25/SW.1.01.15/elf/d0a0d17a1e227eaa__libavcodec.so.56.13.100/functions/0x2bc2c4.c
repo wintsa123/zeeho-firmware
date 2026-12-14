@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memchr、av_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memchr、FUN_002bc1e0、av_free、av_dict_set、inflateInit_，使用字符串 "1.2.11"，并访问全局量 LAB_002bc3c4，根据条件分支处理。
 // 名称：FUN_002bc2c4
 // 地址：0x2bc2c4
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_get_physical_efuse_size、printk 的调用。
+// 功能：实现 rtw_efuse_access：处理相关业务逻辑；调用 rtw_halmac_get_physical_efuse_size、printk、rtw_halmac_write_physical_efuse、_rtw_zmalloc、rtw_halmac_read_physical_efuse，使用字符串 "%s%sRTW: physical_efuse_size err size %d "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_efuse_access
 // 地址：0x61344
 // 组件：8733bs.ko

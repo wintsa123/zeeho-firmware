@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_expr_free、av_freep 的调用。
+// 功能：实现 av_expr_free：清理、释放相关资源或注销对象；调用 av_freep，根据条件分支处理，读写参数对象字段。
 // 名称：av_expr_free
 // 地址：0x1e5f4
 // 组件：libavutil.so.54.15.100

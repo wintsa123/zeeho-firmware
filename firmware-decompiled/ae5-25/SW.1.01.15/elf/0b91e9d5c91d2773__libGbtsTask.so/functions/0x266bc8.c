@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、CsrPmemAlloc 的调用。
+// 功能：实现 dm_sm_handle_write_apt_req：解析输入并执行相应处理流程；调用 dm_acl_find_by_tbdaddr_acl_type、CsrPmemAlloc、tbdaddr_copy、send_to_hci_with_handle、dm_sm_write_authenticated_payload_timeout_cc，操作全局量 LAB_00266c62，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_handle_write_apt_req
 // 地址：0x266bc8
 // 组件：libGbtsTask.so

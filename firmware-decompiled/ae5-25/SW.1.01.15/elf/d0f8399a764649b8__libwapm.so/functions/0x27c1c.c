@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 WebRtcSpl_DownsampleFast：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xffffffff、0x800、0x8000000。
 // 名称：WebRtcSpl_DownsampleFast
 // 地址：0x27c1c
 // 组件：libwapm.so

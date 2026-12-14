@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：cleancache 文件系统初始化回调：校验池号范围 (<16)，用 dmem_init_pool 建立对应池并递增计数，失败返回 -1
 // 名称：gcma_cleancache_init_fs
 // 地址：0xc048f618
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0x23d。
+// 功能：实现 utf8lwrcodepoint：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x391、0x3a3、0x410，返回处理结果。
 // 名称：utf8lwrcodepoint
 // 地址：0x142eac
 // 组件：libECSDK.so

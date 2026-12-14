@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sock_recv_timestamp、__sock_recv_wifi_status 的调用。
+// 功能：处理接收时间戳与丢包计数：根据时间戳配置更新 sk 的接收时间戳/丢包统计，再上报时间戳和 WiFi 状态控制消息。
 // 名称：__sock_recv_ts_and_drops
 // 地址：0xc0616e64
 // 组件：Linux

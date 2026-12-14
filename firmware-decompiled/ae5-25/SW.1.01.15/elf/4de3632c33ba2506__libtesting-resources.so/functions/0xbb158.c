@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 this + 0x38 处的函数指针间接调用。
+// 功能：若套件定义了 SetUpTestSuite 钩子则调用它。
 // 名称：RunSetUpTestSuite
 // 地址：0xbb158
 // 组件：libtesting-resources.so

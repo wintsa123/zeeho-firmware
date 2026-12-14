@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_log_level_to_string、snprintf 的调用。
+// 功能：格式化标准日志行：按 [级别] [UTC时间] [线程ID] [主题] - 消息 顺序写入缓冲，各段用 snprintf 并截断保护，输出换行并记录最终长度
 // 名称：aws_format_standard_log_line
 // 地址：0x57820c
 // 组件：libaws-cpp-sdk-core.so

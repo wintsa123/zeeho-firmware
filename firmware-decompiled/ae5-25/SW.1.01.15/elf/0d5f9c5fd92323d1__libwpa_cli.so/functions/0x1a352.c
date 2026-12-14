@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 int_array_len、qsort 的调用。
+// 功能：实现 int_array_sort_unique：复制、移动或整理数据；调用 int_array_len、qsort，操作全局量 LAB_00019a94_1，根据条件分支处理，包含循环遍历。
 // 名称：int_array_sort_unique
 // 地址：0x1a352
 // 组件：libwpa_cli.so

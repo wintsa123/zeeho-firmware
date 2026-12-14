@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的移除路径（uart_remove_one_port），调用 software_udf、mutex_lock、dev_alert。
+// 功能：移除串口端口：检查归属后注销 tty 设备与控制台，挂断 tty、清状态并释放端口数据结构。
 // 名称：uart_remove_one_port
 // 地址：0xc056618c
 // 组件：Linux

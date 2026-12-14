@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 signalRearWheelInfo 的调用。
+// 功能：BleControl 后轮测试方法：以固定参数 0x10/0x1c 发送 signalRearWheelInfo，并全局 rFPressure 每次加10、超过399回绕到100。
 // 名称：test2
 // 地址：0x3b988
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTest::test_to_run_count、std::__cxx11::string::c_str 的调用。
+// 功能：Brief 打印器处理测试迭代结束：输出简短的通过/失败测试总数和结果标记。
 // 名称：OnTestIterationEnd
 // 地址：0xad4e0
 // 组件：libtesting-resources.so

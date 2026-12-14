@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __system_properties_init、property_get 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、__system_properties_init、property_get、__errno_location、strtoull，使用字符串 "debug.atrace.tags.enableflags"，并访问全局量 DAT_421862a3，根据条件分支处理。
 // 名称：FUN_421848d8
 // 地址：0x421848d8
 // 组件：libcutils.so

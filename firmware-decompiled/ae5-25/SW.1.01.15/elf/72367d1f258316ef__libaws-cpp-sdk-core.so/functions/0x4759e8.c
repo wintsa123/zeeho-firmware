@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GENERAL_NAMES_free 的调用。
+// 功能：GENERAL_NAMES_free 包装，释放通用名称列表
 // 名称：FUN_004759e8
 // 地址：0x4759e8
 // 组件：libaws-cpp-sdk-core.so

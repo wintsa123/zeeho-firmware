@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_read8、_rtw_write8 的调用。
+// 功能：实现 rtw_hal_check_rxfifo_full：检查条件或比较数据并返回判断结果；调用 _rtw_read8、_rtw_write8、_rtw_read16，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hal_check_rxfifo_full
 // 地址：0x9895a
 // 组件：8821cs.ko

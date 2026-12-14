@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：解除 GPIO 线的 IRQ 锁定：offset<chip->ngpio 时定位对应 gpio_desc，关中断后清除 desc->flags 的 IRQ 使用标志位 0x200。
 // 名称：gpiochip_unlock_as_irq
 // 地址：0xc0546f14
 // 组件：Linux

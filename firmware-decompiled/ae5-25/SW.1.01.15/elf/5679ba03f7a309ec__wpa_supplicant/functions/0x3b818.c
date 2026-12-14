@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、atoi 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strstr、atoi、strncmp、FUN_00038dd4，使用字符串 "tcp_port="，并访问全局量 LAB_0003b87c，根据条件分支处理。
 // 名称：FUN_0003b818
 // 地址：0x3b818
 // 组件：wpa_supplicant

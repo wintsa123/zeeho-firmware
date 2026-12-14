@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、mnt_context_is_nomtab 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、mnt_context_is_nomtab、getpid、fprintf、FUN_000264f4，使用字符串 "cxt"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：FUN_00029840
 // 地址：0x29840
 // 组件：libmount.so.1.1.0

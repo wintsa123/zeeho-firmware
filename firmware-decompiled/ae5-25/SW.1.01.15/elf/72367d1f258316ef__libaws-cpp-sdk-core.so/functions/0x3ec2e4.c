@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、_M_data 的调用。
+// 功能：比较两个 StlAllocator basic_string 键：先按 min 长度用 char_traits::compare 比较，再以长度差决定返回负/零/正。
 // 名称：compare
 // 地址：0x3ec2e4
 // 组件：libaws-cpp-sdk-core.so

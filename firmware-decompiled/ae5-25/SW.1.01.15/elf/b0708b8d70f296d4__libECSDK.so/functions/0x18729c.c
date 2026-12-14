@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Rb_tree_decrement、DataMemoryBarrier 的调用。
+// 功能：实现 _M_insert_unique<std::shared_ptr<CarbitECSDK::ECTimer>const&>：设置、写入或发送数据；调用 block、_M_insert_unique<std::shared_ptr<CarbitECSDK::ECTimer> const&>、_Rb_tree_decrement、operator_new、DataMemoryBarrier，操作全局量 LAB_001872da、LAB_001872e2，根据条件分支处理，包含循环遍历。
 // 名称：_M_insert_unique<std::shared_ptr<CarbitECSDK::ECTimer>const&>
 // 地址：0x18729c
 // 组件：libECSDK.so

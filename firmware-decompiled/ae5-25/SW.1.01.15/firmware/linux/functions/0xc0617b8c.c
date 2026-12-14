@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sockfd_lookup_light、fput 的调用。
+// 功能：系统调用 sendmmsg：查 socket 后循环发送最多 1024 条消息，逐条更新用户 mmsghdr 的长度字段，非最后一条加 MSG_DONTWAIT，累计成功条数并 cond_resched。
 // 名称：__sys_sendmmsg
 // 地址：0xc0617b8c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、SameDomainName 的调用。
+// 功能：实现 ResourceRecordAnswersQuestion：处理相关业务逻辑；调用 LogMsgWithLevel、SameDomainName，使用字符串 "ResourceRecordAnswersQuestion: ERROR!! called…"，根据条件分支处理，读写参数对象字段。
 // 名称：ResourceRecordAnswersQuestion
 // 地址：0x152a5c
 // 组件：libECSDK.so

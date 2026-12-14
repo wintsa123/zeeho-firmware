@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__local_bh_enable_ip 的调用。
+// 功能：设备下线或注销时刷新路由缓存：递增 IPv4 路由生成号，使所有引用该设备的路由在下次查找时失效。
 // 名称：rt_flush_dev
 // 地址：0xc0652520
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pid_vnr、__do_proc_dointvec 的调用。
+// 功能：读写 /proc/sys/kernel/cad_pid（ctrl-alt-del 触发的 pid）：读时 pid_vnr，写时 find_get_pid 并原子替换全局 pid 引用。
 // 名称：proc_do_cad_pid
 // 地址：0xc0422fc0
 // 组件：Linux

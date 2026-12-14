@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_pkcs11_tls_op_handler_new、aws_string_new_from_cursor 的调用。
+// 功能：使用 PKCS#11 证书和密钥初始化客户端双向 TLS 选项
 // 名称：aws_tls_ctx_options_init_client_mtls_with_pkcs11
 // 地址：0x46e5c8
 // 组件：libaws-cpp-sdk-core.so

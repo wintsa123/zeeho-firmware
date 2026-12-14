@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 1 - uVar4。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00f57eac、FUN_00f57074、FUN_00f57ed8、FUN_00f1a4a8、FUN_00f56bdc，使用字符串 "## Error inserting "%s" variable, errno=%d "，并访问全局量 DAT_00f72704，根据条件分支处理。
 // 名称：FUN_00f19024
 // 地址：0xf19024
 // 组件：U-Boot

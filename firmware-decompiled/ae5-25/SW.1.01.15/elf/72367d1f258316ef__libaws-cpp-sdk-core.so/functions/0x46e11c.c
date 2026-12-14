@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_release 的调用。
+// 功能：递减输入流对象引用计数并在归零时销毁
 // 名称：aws_input_stream_release
 // 地址：0x46e11c
 // 组件：libaws-cpp-sdk-core.so

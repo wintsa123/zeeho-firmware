@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取得当前 proc inode 所属目录项父节点的 data：从 inode 扩展区（inode-0x1c）取 pde，再取 pde->parent（+0x28），返回父 pde 的 data（+0x3c）。
 // 名称：proc_get_parent_data
 // 地址：0xc04c6b6c
 // 组件：Linux

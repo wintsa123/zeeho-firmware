@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNewDocProp、xmlSearchNs 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlNewDocProp、FUN_0004c80c、xmlSearchNs、xmlNewNs、xmlStrEqual，操作全局量 LAB_0004c912，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004c898
 // 地址：0x4c898
 // 组件：libxml2.so.2.9.4

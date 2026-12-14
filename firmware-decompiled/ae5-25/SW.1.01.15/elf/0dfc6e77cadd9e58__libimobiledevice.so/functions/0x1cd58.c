@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_new_array 的调用。
+// 功能：实现 device_link_service_send_process_message：解析输入并执行相应处理流程；调用 plist_get_node_type、plist_new_array、plist_new_string、plist_array_append_item、plist_copy，使用字符串 "DLMessageProcessMessage"，根据条件分支处理，读写参数对象字段。
 // 名称：device_link_service_send_process_message
 // 地址：0x1cd58
 // 组件：libimobiledevice.so

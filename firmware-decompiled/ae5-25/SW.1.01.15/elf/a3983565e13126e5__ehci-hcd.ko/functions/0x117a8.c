@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtouint、printk 的调用。
+// 功能：实现 store_usb_ctrl_reset：清理、释放相关资源或注销对象；调用 kstrtouint、printk、down、__wake_up、d，使用字符串 "store_usb_ctrl_reset: usb controller invalid "，根据条件分支处理，包含循环遍历。
 // 名称：store_usb_ctrl_reset
 // 地址：0x117a8
 // 组件：ehci-hcd.ko

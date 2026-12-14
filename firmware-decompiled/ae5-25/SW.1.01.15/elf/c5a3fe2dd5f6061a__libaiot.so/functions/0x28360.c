@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_debug_print_msg、mbedtls_ssl_flush_output 的调用。
+// 功能：实现 mbedtls_ssl_flight_transmit：处理相关业务逻辑；调用 mbedtls_debug_print_msg、FUN_00026634、mbedtls_ssl_flush_output、FUN_000265c2、FUN_0002753c，使用字符串 "external/mbedtls/library/ssl_tls.c"，并访问全局量 LAB_0002841e，根据条件分支处理。
 // 名称：mbedtls_ssl_flight_transmit
 // 地址：0x28360
 // 组件：libaiot.so

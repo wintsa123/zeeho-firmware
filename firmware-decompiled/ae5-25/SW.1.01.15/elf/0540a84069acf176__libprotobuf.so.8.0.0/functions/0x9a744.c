@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Consume、std::__cxx11::string::compare 的调用。
+// 功能：实现 ParseImport：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseImport、Consume、std::__cxx11::string::compare、LocationRecorder::LocationRecorder、Reserve，使用字符串 "import"，并访问全局量 LAB_0009a814，根据条件分支处理。
 // 名称：ParseImport
 // 地址：0x9a744
 // 组件：libprotobuf.so.8.0.0

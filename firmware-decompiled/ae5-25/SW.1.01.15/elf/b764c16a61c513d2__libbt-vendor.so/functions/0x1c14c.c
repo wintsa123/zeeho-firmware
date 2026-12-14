@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_connection_by_handle、update_profile_connection 的调用。
+// 功能：实现 rtk_delete_le_profile：清理、释放相关资源或注销对象；调用 FUN_0001b100、pthread_mutex_lock、find_connection_by_handle、update_profile_connection、pthread_mutex_unlock，使用字符串 "rtk_delete_le_profile, handle is %x, profile_…"，根据条件分支处理。
 // 名称：rtk_delete_le_profile
 // 地址：0x1c14c
 // 组件：libbt-vendor.so

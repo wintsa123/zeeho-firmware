@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_vm_area_caller、map_vm_area 的调用。
+// 功能：把一组 page 映射到连续内核虚拟地址：__get_vm_area_node 分配区域，map_vm_area 建立 PTE，map_vm_area 失败则 __vunmap；返回虚拟地址或 NULL。
 // 名称：vmap
 // 地址：0xc0483abc
 // 组件：Linux

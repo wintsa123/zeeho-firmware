@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 dump_ies：输出日志或调试信息；调用 printk、seq_printf、dump_ht_cap_ie、dump_ht_op_ie、dump_vht_cap_ie，使用字符串 "%s%sRTW: %s ID:%u, LEN:%u "，根据条件分支处理，包含循环遍历。
 // 名称：dump_ies
 // 地址：0x25b80
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_generate_eui64、addrconf_add_linklocal 的调用。
+// 功能：按接口的地址生成模式自动生成地址：分别调用 EUI-64 或 RFC4941 稳定地址生成逻辑，随后添加链路本地地址并启动 DAD。
 // 名称：addrconf_addr_gen.constprop.0
 // 地址：0xc069fae8
 // 组件：Linux

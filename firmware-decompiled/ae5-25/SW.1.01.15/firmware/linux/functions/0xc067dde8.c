@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_add_ifaddr、HintPreloadData 的调用。
+// 功能：处理NETDEV地址增删事件（NETDEV_UP/DOWN）：增地址调fib_add_ifaddr，删地址调fib_del_ifaddr/fib_disable_ip并刷新路由缓存。
 // 名称：fib_inetaddr_event
 // 地址：0xc067dde8
 // 组件：Linux

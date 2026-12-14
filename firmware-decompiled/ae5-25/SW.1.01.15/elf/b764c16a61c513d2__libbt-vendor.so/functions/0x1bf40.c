@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_settime 的调用。
+// 功能：实现 rtk_check_del_timer：检查条件或比较数据并返回判断结果；调用 FUN_0001b100、timer_settime，使用字符串 "stop a2dp packet"，根据条件分支处理，返回处理结果。
 // 名称：rtk_check_del_timer
 // 地址：0x1bf40
 // 组件：libbt-vendor.so

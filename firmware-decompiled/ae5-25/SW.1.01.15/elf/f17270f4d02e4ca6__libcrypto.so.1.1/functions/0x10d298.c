@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_new、EVP_PKEY_get_default_digest_nid 的调用。
+// 功能：实现 EVP_DigestVerifyInit：检查条件或比较数据并返回判断结果；调用 EVP_PKEY_CTX_new、EVP_PKEY_get_default_digest_nid、OBJ_nid2sn、EVP_get_digestbyname、ERR_put_error，使用字符串 "crypto/evp/m_sigver.c"，并访问全局量 LAB_0010d2b6，根据条件分支处理。
 // 名称：EVP_DigestVerifyInit
 // 地址：0x10d298
 // 组件：libcrypto.so.1.1

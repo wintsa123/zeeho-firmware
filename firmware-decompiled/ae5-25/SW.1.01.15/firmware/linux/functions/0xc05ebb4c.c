@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpio_to_desc、gpiod_get_raw_value 的调用。
+// 功能：读取 I2C SDA GPIO 的原始电平值：将 GPIO 编号转换为描述符并调用 gpiod_get_raw_value。
 // 名称：get_sda_gpio_value
 // 地址：0xc05ebb4c
 // 组件：Linux

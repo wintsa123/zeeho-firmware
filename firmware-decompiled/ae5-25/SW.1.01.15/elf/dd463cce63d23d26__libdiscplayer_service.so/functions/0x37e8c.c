@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 system 的调用。
+// 功能：实现 DataDiscUmount：处理相关业务逻辑；调用 spdiscplayer::DiscPlayer::DataDiscUmount、system，使用字符串 "killall udf-fuse"，返回处理结果。
 // 名称：DataDiscUmount
 // 地址：0x37e8c
 // 组件：libdiscplayer_service.so

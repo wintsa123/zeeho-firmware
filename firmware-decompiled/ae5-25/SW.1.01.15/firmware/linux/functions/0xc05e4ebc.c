@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的释放路径（input_release_device），调用 mutex_lock、__input_release_device、mutex_unlock。
+// 功能：释放输入设备：持 input_mutex 调用 __input_release_device 完成解绑与关闭通知。
 // 名称：input_release_device
 // 地址：0xc05e4ebc
 // 组件：Linux

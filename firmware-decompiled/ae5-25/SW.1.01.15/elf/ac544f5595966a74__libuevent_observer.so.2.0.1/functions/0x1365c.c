@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、sp 的调用。
+// 功能：实现 notify：处理相关业务逻辑；调用 service_utils::UeventObserver::notify、pthread_mutex_lock、__android_log_print、sp、android::Mutex::Autolock::~Autolock，使用字符串 "UeventObserver"，包含循环遍历，返回处理结果。
 // 名称：notify
 // 地址：0x1365c
 // 组件：libuevent_observer.so.2.0.1

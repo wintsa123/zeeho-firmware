@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 desktop、QFontMetrics::QFontMetrics 的调用。
+// 功能：实现 fontMetrics：处理相关业务逻辑；调用 QApplication::fontMetrics、desktop、QFontMetrics::QFontMetrics，返回处理结果。
 // 名称：fontMetrics
 // 地址：0x4186f120
 // 组件：libQt5Widgets.so.5.3.2

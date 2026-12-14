@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mutex_lock 的调用。
+// 功能：将任务加入通道任务链表，通道已关闭时标记取消并唤醒等待者
 // 名称：FUN_00453614
 // 地址：0x453614
 // 组件：libaws-cpp-sdk-core.so

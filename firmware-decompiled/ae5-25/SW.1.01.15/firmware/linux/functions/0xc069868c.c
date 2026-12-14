@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：在设备上增加任播地址：要求 RTNL，查找已有项并创建/更新 anycast 地址对象及路由。
 // 名称：__ipv6_dev_ac_inc
 // 地址：0xc069868c
 // 组件：Linux

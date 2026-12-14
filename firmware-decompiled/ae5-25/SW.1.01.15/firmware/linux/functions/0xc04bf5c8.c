@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locks_get_lock_context_part_0、locks_alloc_lock 的调用。
+// 功能：在 inode 上执行 BSD flock 锁请求：取 inode->i_flc_ctx（+0xc0），需要时通过 locks_get_lock_context.part.0 创建；F_UNLCK(2) 时遍历 flock 锁链表查找同 file 的锁并摘除唤醒；加锁时按是否 FL_SLEEP 决定用 locks_alloc_lock 分配新锁节点，遍历 inode 的锁链表检查与同 file/owner 的锁合并或与其他锁冲突（不同 file 时按 fl_type 判定），冲突时若可等待则 __locks_insert_block 挂入阻塞链并返回等待码，否则返回 -EAGAIN；成功则安装锁（locks_insert_lock_ctx）并唤醒阻塞者；结束时 locks_dispose_list/locks_free_lock 释放临时锁并返回 0 或错误码
 // 名称：flock_lock_inode
 // 地址：0xc04bf5c8
 // 组件：Linux

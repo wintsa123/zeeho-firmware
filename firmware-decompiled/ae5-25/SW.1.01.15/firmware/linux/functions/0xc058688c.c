@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的注销路径（platform_unregister_drivers），调用 driver_unregister。
+// 功能：批量注销平台驱动数组：从末尾向前逐个调用 driver_unregister 注销每个 platform_driver 的 driver 成员。
 // 名称：platform_unregister_drivers
 // 地址：0xc058688c
 // 组件：Linux

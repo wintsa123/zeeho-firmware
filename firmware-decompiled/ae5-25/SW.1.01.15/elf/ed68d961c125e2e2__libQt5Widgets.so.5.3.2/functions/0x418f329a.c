@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLineEdit::displayText 的调用。
+// 功能：实现 cleanText：清理、释放相关资源或注销对象；调用 QDoubleSpinBox::cleanText、QLineEdit::displayText、FUN_418c138c、FUN_4186e0ca，返回处理结果。
 // 名称：cleanText
 // 地址：0x418f329a
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS12_init、PKCS12_pack_authsafes 的调用。
+// 功能：实现 PKCS12_add_safes：设置、写入或发送数据；调用 PKCS12_init、PKCS12_pack_authsafes、PKCS12_free，根据条件分支处理，返回处理结果。
 // 名称：PKCS12_add_safes
 // 地址：0x12a318
 // 组件：libcrypto.so.1.1

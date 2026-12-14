@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecQueue_flush_complete、pthread_mutex_destroy 的调用。
+// 功能：实现 ecQueue_destroy_complete：清理、释放相关资源或注销对象；调用 ecQueue_flush_complete、pthread_mutex_destroy、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ecQueue_destroy_complete
 // 地址：0x1702fc
 // 组件：libECSDK.so

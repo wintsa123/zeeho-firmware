@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、free_percpu 的调用。
+// 功能：释放 percpu_ref 已分配的每 CPU 计数区：调用 free_percpu 归还计数内存并做状态检查，异常时 warn_slowpath_null 告警。
 // 名称：percpu_ref_exit
 // 地址：0xc053c104
 // 组件：Linux

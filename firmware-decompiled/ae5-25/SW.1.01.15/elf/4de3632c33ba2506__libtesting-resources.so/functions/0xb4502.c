@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::GTestMutexLock::GTestMutexLock、internal::UnitTestImpl::current_test_info 的调用。
+// 功能：返回当前正在运行的 TestInfo（加锁后委托 UnitTestImpl）。
 // 名称：current_test_info
 // 地址：0xb4502
 // 组件：libtesting-resources.so

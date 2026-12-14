@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、BN_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 BN_num_bits、BN_new、EC_POINT_get_affine_coordinates_GFp、FUN_00075462、BN_clear_free，操作全局量 LAB_000758d6，根据条件分支处理，返回处理结果。
 // 名称：FUN_000758a8
 // 地址：0x758a8
 // 组件：hostapd

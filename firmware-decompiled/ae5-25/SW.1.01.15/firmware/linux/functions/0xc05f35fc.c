@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_cpu_idle_time 的调用。
+// 功能：刷新调速器的 CPU 负载统计：遍历 policy 的 CPU，用 get_cpu_idle_time 读取空闲时间，并在启用 ignore_nice_load 时记录 nice 时间。
 // 名称：gov_update_cpu_data
 // 地址：0xc05f35fc
 // 组件：Linux

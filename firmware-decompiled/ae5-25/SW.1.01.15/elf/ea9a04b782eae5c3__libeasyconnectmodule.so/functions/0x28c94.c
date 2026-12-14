@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug 的调用。
+// 功能：ECIntegration::queryVRTips：调用 *(this+0xc) 虚表 +0x50 的接口查询 VR 提示信息，并输出成功/失败日志。
 // 名称：queryVRTips
 // 地址：0x28c94
 // 组件：libeasyconnectmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的获取路径（nand_get_device），调用 add_wait_queue、remove_wait_queue。
+// 功能：获取 NAND 芯片访问权：把控制器切换到请求模式，在等待队列上等待直到芯片空闲且无待处理操作，最后设置芯片状态。
 // 名称：nand_get_device
 // 地址：0xc05ad7b0
 // 组件：Linux

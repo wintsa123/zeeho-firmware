@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h1_decoder_get_header_block、aws_logger_get 的调用。
+// 功能：完成入站响应头块：根据解码器头块类型标记主流头块完成或信息性响应完成，遇到 101 尝试切换协议，然后调用流的 incoming_header_block_done 回调，失败返回 -1
 // 名称：FUN_0042bed0
 // 地址：0x42bed0
 // 组件：libaws-cpp-sdk-core.so

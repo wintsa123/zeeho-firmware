@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x3d0 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00020a34、FUN_000eb760、FUN_000204c8、processing、FUN_000252ba，使用字符串 "RSN: starting pre-authentication with %02x:%0…"，并访问全局量 LAB_00043a94，根据条件分支处理。
 // 名称：FUN_00043a00
 // 地址：0x43a00
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、task_set_jobctl_pending 的调用。
+// 功能：通知被追踪任务进入 trap：校验任务处于 ptrace 停止状态，设置 JOBCTL_TRAP 位并按需唤醒任务。
 // 名称：ptrace_trap_notify
 // 地址：0xc042556c
 // 组件：Linux

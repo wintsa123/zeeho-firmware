@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、socket_seq_show 的调用。
+// 功能：/proc/net/sockstat输出当前socket统计：TCP inuse/orphan/tw/alloc、UDP/UDPLITE/RAW/FRAG等计数与内存。
 // 名称：sockstat_seq_show
 // 地址：0xc0685390
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrcasecmp、snprintf 的调用。
+// 功能：实现 htmlSetMetaEncoding：设置、写入或发送数据；调用 xmlStrcasecmp、snprintf、xmlUnlinkNode、xmlFreeNode、xmlStrcasestr，使用字符串 "html"，并访问全局量 DAT_000c724c，根据条件分支处理。
 // 名称：htmlSetMetaEncoding
 // 地址：0x6199c
 // 组件：libxml2.so.2.9.4

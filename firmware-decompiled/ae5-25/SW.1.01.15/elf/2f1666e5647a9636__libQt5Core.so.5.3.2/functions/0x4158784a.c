@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegExp::caseSensitivity 的调用。
+// 功能：实现 filterCaseSensitivity：处理相关业务逻辑；调用 QSortFilterProxyModel::filterCaseSensitivity、QRegExp::caseSensitivity，返回处理结果。
 // 名称：filterCaseSensitivity
 // 地址：0x4158784a
 // 组件：libQt5Core.so.5.3.2

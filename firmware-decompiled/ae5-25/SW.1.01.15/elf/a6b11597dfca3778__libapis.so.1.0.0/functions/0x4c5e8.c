@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理 App 解绑状态：当状态值为 2（已解绑）时删除用户壁纸目录 /media/flash/userdata/wallpaper。
 // 名称：slots_AppBondingStatus
 // 地址：0x4c5e8
 // 组件：libapis.so.1.0.0

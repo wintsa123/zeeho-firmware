@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ENGINE_get_first、ENGINE_register_pkey_asn1_meths 的调用。
+// 功能：实现 ENGINE_register_all_pkey_asn1_meths：初始化、分配或创建对象并建立所需关联；调用 ENGINE_get_first、ENGINE_register_pkey_asn1_meths、ENGINE_get_next，根据条件分支处理，包含循环遍历。
 // 名称：ENGINE_register_all_pkey_asn1_meths
 // 地址：0x1ce040
 // 组件：libECSDK.so

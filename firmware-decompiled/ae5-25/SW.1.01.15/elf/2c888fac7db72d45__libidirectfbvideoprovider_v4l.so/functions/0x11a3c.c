@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 munmap、close 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00011540、munmap、close、direct_messages_bug，使用字符串 "v4l_deinit"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00011a3c
 // 地址：0x11a3c
 // 组件：libidirectfbvideoprovider_v4l.so

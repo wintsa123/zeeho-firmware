@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、dev_get_flags 的调用。
+// 功能：构造单个接口的 rtnetlink 信息消息：写入 ifi_index、ifname、flags 与 IFLA_INET6 属性，供 RTM_GETLINK 及通知使用。
 // 名称：inet6_fill_ifinfo
 // 地址：0xc069e440
 // 组件：Linux

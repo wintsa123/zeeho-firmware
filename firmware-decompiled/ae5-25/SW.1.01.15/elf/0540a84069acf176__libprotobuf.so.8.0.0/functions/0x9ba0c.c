@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConsumeEndOfDeclaration、TryConsumeEndOfDeclaration 的调用。
+// 功能：实现 ParseOptions：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseOptions、ConsumeEndOfDeclaration、TryConsumeEndOfDeclaration、LocationRecorder::LocationRecorder、ParseOption，使用字符串 "Reached end of input in method options (missi…"，并访问全局量 LAB_0009ba44，根据…
 // 名称：ParseOptions
 // 地址：0x9ba0c
 // 组件：libprotobuf.so.8.0.0

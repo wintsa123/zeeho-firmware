@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_put 的调用。
+// 功能：klist 子设备迭代器的 put 回调：减少父设备 kobject 的引用计数。
 // 名称：klist_children_put
 // 地址：0xc058313c
 // 组件：Linux

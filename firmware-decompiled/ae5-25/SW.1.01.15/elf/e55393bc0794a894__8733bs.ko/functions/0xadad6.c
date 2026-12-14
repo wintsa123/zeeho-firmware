@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RTW_BUF_DUMP_SEL、rtw_halmac_send_h2c 的调用。
+// 功能：实现 rtl8733b_set_FwPwrModeInIPS_cmd：设置、写入或发送数据；调用 RTW_BUF_DUMP_SEL、rtw_halmac_send_h2c，使用字符串 "H2C-FwPwrModeInIPS Parm:"，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8733b_set_FwPwrModeInIPS_cmd
 // 地址：0xadad6
 // 组件：8733bs.ko

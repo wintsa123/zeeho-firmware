@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kfree 的调用。
+// 功能：实现 sdio_alloc_func：初始化、分配或创建对象并建立所需关联；调用 kmem_cache_alloc、kfree、device_initialize，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sdio_alloc_func
 // 地址：0x1875c
 // 组件：mmc_core.ko

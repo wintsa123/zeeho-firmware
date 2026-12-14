@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_logger_get 的调用。
+// 功能：给 PKCS#11 互斥锁加锁，失败时记录 LockMutex 错误并返回失败
 // 名称：FUN_00472c74
 // 地址：0x472c74
 // 组件：libaws-cpp-sdk-core.so

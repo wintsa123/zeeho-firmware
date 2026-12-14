@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigemptyset、sigaction 的调用。
+// 功能：实现 spp_socket_start：初始化、分配或创建对象并建立所需关联；调用 sigemptyset、sigaction、memset、CsrBtBdAddrZero、pthread_create，操作全局量 DAT_0048625c，根据条件分支处理，包含循环遍历。
 // 名称：spp_socket_start
 // 地址：0x2bbf28
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtGattValidateBtConnIdByMtu 的调用。
+// 功能：实现 CsrBtGattAttExecuteWriteCfmHandler：解析输入并执行相应处理流程；调用 CsrCmnListSearch、CsrBtGattValidateBtConnIdByMtu、CsrBtGattWriteCfmSend、CsrBtGattQueueRestoreHandler、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattAttExecuteWriteCfmHandler
 // 地址：0x2d35bc
 // 组件：libGbtsTask.so

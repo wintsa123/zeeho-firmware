@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4202c6b8、FUN_4202dd18。
+// 功能：实现 dbus_address_entry_get_value：查询、读取或获取所需数据；调用 FUN_4202c6b8、FUN_4202dd18，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dbus_address_entry_get_value
 // 地址：0x420160e8
 // 组件：libdbus-1.so.3.8.12

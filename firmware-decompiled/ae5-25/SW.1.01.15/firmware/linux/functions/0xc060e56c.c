@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：延迟提交 binder work：在全局锁下为 proc 置 pending 位，若未入队则挂到全局链表并调度工作队列。
 // 名称：binder_defer_work
 // 地址：0xc060e56c
 // 组件：Linux

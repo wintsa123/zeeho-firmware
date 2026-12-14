@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、rtw_hal_write_bbreg 的调用。
+// 功能：实现 rtw_dump_mac_rx_counters：输出日志或调试信息；调用 warn_slowpath_null、rtw_hal_write_bbreg、rtw_hal_read_bbreg、_rtw_read32、_rtw_write32，使用字符串 "../sdk/wifi/drivers/rtl8733bs/hal/hal_com.c"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_dump_mac_rx_counters
 // 地址：0x97068
 // 组件：8733bs.ko

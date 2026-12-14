@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、timer_settime 的调用。
+// 功能：实现 RTK_btservice_thread_stop：清理、释放相关资源或注销对象；调用 pthread_mutex_lock、bw_debug、timer_settime、pthread_mutex_unlock、RTK_btservice_send_close_signal，使用字符串 "OsStartTimer fail timer id error"，并访问全局量 DAT_00049314，根据条件分支处理。
 // 名称：RTK_btservice_thread_stop
 // 地址：0x23bc0
 // 组件：librtkvnd.so

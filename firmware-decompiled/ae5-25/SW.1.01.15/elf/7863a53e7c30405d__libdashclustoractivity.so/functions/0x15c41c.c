@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：扫描网络超时槽：记录日志并调用 FUN_0015a218 构造空字符串参数后调用 WifiControl::staScan 重新扫描。
 // 名称：slots_scanNetTimeout
 // 地址：0x15c41c
 // 组件：libdashclustoractivity.so

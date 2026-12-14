@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：devres 匹配函数：比较资源范围的 start、end 与 flags 是否符合待查找区域。
 // 名称：devm_region_match
 // 地址：0xc04219dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、rtw_rfctl_is_tx_blocked_by_ch_waiting 的调用。
+// 功能：实现 issue_probereq_ex：处理相关业务逻辑；调用 _rtw_get_current_time、rtw_rfctl_is_tx_blocked_by_ch_waiting、_issue_probereq、ATOMIC_READ、rtw_get_oper_ch，使用字符串 "%s%sRTW: %s(%s), ch:%u%s, %d/%d in %u ms "，并访问全局量 LAB_0003275a，根据条件分支处理。
 // 名称：issue_probereq_ex
 // 地址：0x32720
 // 组件：8733bs.ko

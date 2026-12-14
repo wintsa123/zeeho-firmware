@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractButton::setText 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41918c9a、QAbstractButton::setText、FUN_4186e0ca。
 // 名称：FUN_4191ac32
 // 地址：0x4191ac32
 // 组件：libQt5Widgets.so.5.3.2

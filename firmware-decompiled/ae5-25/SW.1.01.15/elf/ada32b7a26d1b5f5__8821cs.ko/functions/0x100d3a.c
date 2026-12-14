@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _iqk_txk_setting_8821c、_iqk_one_shot_8821c 的调用。
+// 功能：实现 _iqk_start_imr_test_8821c：初始化、分配或创建对象并建立所需关联；调用 _iqk_txk_setting_8821c、_iqk_one_shot_8821c、_iqk_tximr_selfcheck_8821c、printk、_iqk_rxk1setting_8821c，使用字符串 "%s%sRTW: [RF] [IQK]toneindex = %x, TXIMR = %d…"，根据条件分支处理，包含循环遍历。
 // 名称：_iqk_start_imr_test_8821c
 // 地址：0x100d3a
 // 组件：8821cs.ko

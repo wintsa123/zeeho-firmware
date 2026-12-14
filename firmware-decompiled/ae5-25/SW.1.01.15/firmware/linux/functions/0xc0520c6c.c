@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的释放路径（blk_mq_free_rq_map），调用 __free_pages、blk_mq_free_tags。
+// 功能：释放 mq 请求映射表：对每个已分配请求调用 tag_set 的 exit_request 回调，释放请求页（__free_pages），清空 rqs 数组并 blk_mq_free_tags。
 // 名称：blk_mq_free_rq_map
 // 地址：0xc0520c6c
 // 组件：Linux

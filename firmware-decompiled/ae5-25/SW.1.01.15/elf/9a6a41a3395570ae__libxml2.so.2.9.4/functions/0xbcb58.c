@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 isStandalone：检查条件或比较数据并返回判断结果；调用 __xmlGenericError、__xmlGenericErrorContext、xmlSAX2IsStandalone，使用字符串 "Use of deprecated SAXv1 function %s "，并访问全局量 DAT_000f7cb0，根据条件分支处理。
 // 名称：isStandalone
 // 地址：0xbcb58
 // 组件：libxml2.so.2.9.4

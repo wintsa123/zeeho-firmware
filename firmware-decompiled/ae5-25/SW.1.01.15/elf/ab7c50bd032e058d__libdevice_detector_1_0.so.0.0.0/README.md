@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 183 · 未确认 66 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 183 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libdevice_detector_1_0.so.0.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · \~SortedVector。以下功能依据静态注释推断。
+共享库 · do\_construct、do\_copy、do\_splat。以下功能依据静态注释推断。
 
-- [0x138d0](functions/0x138d0.c) 析构 SortedVector 对象。
-- [0x138f8](functions/0x138f8.c) 析构 SortedVector 对象。
-- [0x1390c](functions/0x1390c.c) 析构 SortedVector 对象。
+- [0x13834](functions/0x13834.c) 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段。
+- [0x13844](functions/0x13844.c) 实现 do\_copy：复制、移动或整理数据；调用 android::String8::String8，包含循环遍历，读写参数对象字段，返回处理结果。
+- [0x13860](functions/0x13860.c) 实现 do\_splat：处理相关业务逻辑；调用 android::String8::String8，包含循环遍历，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

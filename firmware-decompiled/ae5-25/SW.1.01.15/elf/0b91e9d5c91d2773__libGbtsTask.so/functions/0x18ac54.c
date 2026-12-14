@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScStartPairingWatchdog、CsrBtScAclPresent 的调用。
+// 功能：实现 CsrBtScStartUi：初始化、分配或创建对象并建立所需关联；调用 CsrBtScStartPairingWatchdog、CsrBtScAclPresent、CsrBtScFriendlyNameValid、ap_get_module、CsrBtScLookupPairedType，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScStartUi
 // 地址：0x18ac54
 // 组件：libGbtsTask.so

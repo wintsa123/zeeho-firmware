@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：按标志批量清除 group 的 marks：在 mark_mutex 下把所有标志与 param_2 相交的 mark 摘到临时链表，解锁后逐个加引用、fsnotify_detach_mark 摘除、__fsnotify_free_mark 挂销毁并 fsnotify_put_mark
 // 名称：fsnotify_clear_marks_by_group_flags
 // 地址：0xc04b9420
 // 组件：Linux

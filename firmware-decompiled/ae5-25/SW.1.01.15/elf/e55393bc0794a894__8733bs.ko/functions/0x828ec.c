@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_dev_get_feature_set_matrix、printk 的调用。
+// 功能：实现 rtw_cfgvendor_get_feature_set_matrix：查询、读取或获取所需数据；调用 rtw_dev_get_feature_set_matrix、printk、s、__cfg80211_alloc_reply_skb、nla_put，使用字符串 "%s%sRTW: ERROR %s(%s) Could not get feature l…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_cfgvendor_get_feature_set_matrix
 // 地址：0x828ec
 // 组件：8733bs.ko

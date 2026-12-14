@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectoryEntry::DirectoryEntry、DirectoryEntry::operator_cast_to_bool 的调用。
+// 功能：为 DeepCopyDirectory 的 std::function<bool(const DirectoryTree*, const DirectoryEntry&)> 构造包装：初始化 _Function_base，保存回调指针与管理函数表。
 // 名称：TraverseDepthFirst
 // 地址：0x34263c
 // 组件：libaws-cpp-sdk-core.so

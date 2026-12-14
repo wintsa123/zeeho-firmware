@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGridLayoutItem::firstRow、QGridLayoutItem::lastRow 的调用。
+// 功能：实现 ensureEffectiveFirstAndLastRows：处理相关业务逻辑；调用 QGridLayoutEngine::ensureEffectiveFirstAndLastRows、FUN_41bb5142、FUN_41bb514c、QGridLayoutItem::firstRow、QGridLayoutItem::lastRow，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ensureEffectiveFirstAndLastRows
 // 地址：0x41bb2cce
 // 组件：libQt5Gui.so.5.3.2

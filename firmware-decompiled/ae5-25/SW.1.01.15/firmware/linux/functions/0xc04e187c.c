@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的获取属性路径（fuse_do_getattr），调用 __memzero、fuse_simple_request、fuse_invalid_attr。
+// 功能：向守护进程发送 FUSE_GETATTR 请求读取 inode 属性并回填 inode/dentry 缓存，校验返回属性合法性、计算 attr_timeout 并刷新 ACL 缓存；出错时标记 bad inode。
 // 名称：fuse_do_getattr
 // 地址：0xc04e187c
 // 组件：Linux

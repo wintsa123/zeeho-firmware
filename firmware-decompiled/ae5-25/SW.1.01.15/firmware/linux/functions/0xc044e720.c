@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x4c 处的函数指针间接调用。
+// 功能：调用时钟事件设备保存的 tick_resume 回调；回调为空时直接返回 0。
 // 名称：clockevents_tick_resume
 // 地址：0xc044e720
 // 组件：Linux

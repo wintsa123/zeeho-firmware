@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserHandlePEReference、xmlParserInputGrow 的调用。
+// 功能：实现 xmlParseAttributeListDecl：解析输入并执行相应处理流程；调用 xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput、FUN_00036bac、xmlSkipBlankChars，使用字符串 "Space required after \'<!ATTLIST\' "，并访问全局量 LAB_0003ed78，根据条件分支处理。
 // 名称：xmlParseAttributeListDecl
 // 地址：0x3ec30
 // 组件：libxml2.so.2.9.4

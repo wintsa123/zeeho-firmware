@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000309e8、FUN_00030de4。
+// 功能：实现 CsrAbcspBcspLeMsgPut：设置、写入或发送数据；调用 FUN_000309e8、FUN_00030de4，返回处理结果。
 // 名称：CsrAbcspBcspLeMsgPut
 // 地址：0x3131c
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_key_create、GTestLog::GTestLog 的调用。
+// 功能：调用 pthread_key_create 为 ThreadLocal<vector<TraceInfo>> 创建线程局部键并注册 DeleteThreadLocalValue 析构，失败时输出 GTestLog 错误。
 // 名称：CreateKey
 // 地址：0xc8078
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回 map<string,SsoSession> 红黑树节点中 pair<const string,SsoSession> 键值对的地址（偏移0x10）。
 // 名称：_M_valptr
 // 地址：0x3bdd32
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Environment::GetEnv_abi_cxx11_、AWSCredentials::AWSCredentials 的调用。
+// 功能：从环境变量 AWS_ACCESS_KEY_ID、AWS_SECRET_ACCESS_KEY 与可选的 AWS_SESSION_TOKEN 读取值，装配并返回 AWSCredentials；缺失必需变量时返回空凭据并记录日志。
 // 名称：GetAWSCredentials
 // 地址：0x36b424
 // 组件：libaws-cpp-sdk-core.so

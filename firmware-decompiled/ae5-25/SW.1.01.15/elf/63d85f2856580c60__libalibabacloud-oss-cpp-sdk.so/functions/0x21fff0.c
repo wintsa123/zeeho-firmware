@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00220190。
+// 功能：实现 __uninit_copy<std::move_iterator<AlibabaCloud::OSS::PartRecord*>,AlibabaCloud::OSS::PartRecord*>：清理、释放相关资源或注销对象；调用 FUN_00220190。
 // 名称：__uninit_copy<std::move_iterator<AlibabaCloud::OSS::PartRecord*>,AlibabaCloud::OSS::PartRecord*>
 // 地址：0x21fff0
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、fput 的调用。
+// 功能：通过 fd 取得 timerfd 的 file：__fdget 取文件，校验 f_op 为 timerfd_fops（&DAT_c06d3a78），成功则输出 file 指针与 fdget 标志位并返回 0；fd 不存在返回 -EBADF，类型不符时按需 fput 并返回 -EINVAL
 // 名称：timerfd_fget
 // 地址：0xc04bbbcc
 // 组件：Linux

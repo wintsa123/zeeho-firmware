@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：注销 IPv4 分片卸载处理函数：从 inet_offloads 中移除匹配项并执行 synchronize_net。
 // 名称：inet_del_offload
 // 地址：0xc0652e7c
 // 组件：Linux

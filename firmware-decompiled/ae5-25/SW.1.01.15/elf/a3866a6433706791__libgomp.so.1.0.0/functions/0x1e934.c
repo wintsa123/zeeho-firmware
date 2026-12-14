@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 omp_get_active_level：查询、读取或获取所需数据；调用 coprocessor_movefromRt，返回处理结果。
 // 名称：omp_get_active_level
 // 地址：0x1e934
 // 组件：libgomp.so.1.0.0

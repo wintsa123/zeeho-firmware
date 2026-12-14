@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：qt_plugin_instance：用静态 QPointer 与守卫惰性创建 IpcModulePlugin 实例并在进程退出时注册析构，返回存活实例指针。
 // 名称：qt_plugin_instance
 // 地址：0x20ff4
 // 组件：libnipcmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc 的调用。
+// 功能：实现 hwaddr_masked_aton：处理相关业务逻辑；调用 FUN_00019b54、__ctype_b_loc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：hwaddr_masked_aton
 // 地址：0x19b98
 // 组件：libwpa_cli.so

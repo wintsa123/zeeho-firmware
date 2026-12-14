@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、__tls_get_addr 的调用。
+// 功能：Diffie-Hellman 密钥交换：从 DH 参数对象导出大端字节形式的 p、g、Ys；先检查 param_3 是否为空；把结果写入输出参数 *param_3；主要调用 BN_num_bits、BN_bn2bin；返回计算结果或状态码。
 // 名称：FUN_005037b0
 // 地址：0x5037b0
 // 组件：libaws-cpp-sdk-core.so

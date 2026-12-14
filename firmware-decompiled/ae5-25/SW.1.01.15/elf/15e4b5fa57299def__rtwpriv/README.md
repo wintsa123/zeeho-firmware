@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 615 · 未确认 570 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 1 · 剩余疑点 3
+正文 615 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 1 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/bin/rtwpriv`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-用户态程序 · entry。以下功能依据静态注释推断。
+用户态程序 · entry、thunk\_FUN\_00015410、thunk\_FUN\_00015e68。以下功能依据静态注释推断。
 
-- [0x8904](functions/0x8904.c) 功能未能确认；函数体调用了 FUN\_0000d7ac。
-- [0xe54c](functions/0xe54c.c) 保存线程退出值，依次弹出清理回调并处理线程状态，最后将原映射地址和长度交给 0x20180。
-- [0x20180](functions/0x20180.c) 用当前 r0 和 r1 请求解除映射，随后以零状态退出线程。
+- [0x8904](functions/0x8904.c) 实现 entry：处理相关业务逻辑；调用 FUN\_0000d7ac，操作全局量 DAT\_00039eb8、DAT\_00039e9c。
+- [0xd778](functions/0xd778.c) 实现 thunk\_FUN\_00015410：处理相关业务逻辑；调用 FUN\_00014540、FUN\_000139cc、FUN\_0000e878、FUN\_0001f320、FUN\_0001f448，使用字符串 "&lt;jemalloc&gt;: Error allocating TSD for quaranti…"，并访问全局量 PTR\_00039ff4，根据条件分支处理。
+- [0xd77c](functions/0xd77c.c) 实现 thunk\_FUN\_00015e68：处理相关业务逻辑；调用 FUN\_00013b7c，根据条件分支处理。
 
 ## 调用线索
 
-[0x8904](functions/0x8904.c) → [0xd7ac](functions/0xd7ac.c) · [0xe54c](functions/0xe54c.c) → [0xe658](functions/0xe658.c) · [0xe54c](functions/0xe54c.c) → [0xe70c](functions/0xe70c.c) · [0xe54c](functions/0xe54c.c) → [0x13660](functions/0x13660.c) · [0xe54c](functions/0xe54c.c) → [0xd35c](functions/0xd35c.c)
+[0x8904](functions/0x8904.c) → [0xd7ac](functions/0xd7ac.c) · [0xd778](functions/0xd778.c) → [0x14540](functions/0x14540.c) · [0xd778](functions/0xd778.c) → [0x139cc](functions/0x139cc.c) · [0xd778](functions/0xd778.c) → [0xe878](functions/0xe878.c) · [0xd778](functions/0xd778.c) → [0x1f320](functions/0x1f320.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_next_zero_bit_le、_find_next_bit_le 的调用。
+// 功能：在 percpu chunk 位图中找下一个未分配区域：先 find_next_zero_bit 再 find_next_bit 找边界。
 // 名称：pcpu_next_unpop
 // 地址：0xc0475918
 // 组件：Linux

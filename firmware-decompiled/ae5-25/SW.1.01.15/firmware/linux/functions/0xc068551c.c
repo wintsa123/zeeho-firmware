@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、seq_puts 的调用。
+// 功能：/proc/net/snmp输出Ip段统计：打印Forwarding、DefaultTTL及InReceives等IP计数器。
 // 名称：snmp_seq_show_ipstats.constprop.0
 // 地址：0xc068551c
 // 组件：Linux

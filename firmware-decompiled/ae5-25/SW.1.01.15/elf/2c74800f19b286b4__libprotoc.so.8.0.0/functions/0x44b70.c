@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RepeatedEnumFieldGenerator::RepeatedEnumFieldGenerator、StringFieldGenerator::StringFieldGenerator 的调用。
+// 功能：实现 MakeGenerator：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::FieldGeneratorMap::MakeGenerator、operator_new、RepeatedStringFieldGenerator::RepeatedStringFieldGenerator、RepeatedMessageFieldGenerator::RepeatedMessageFieldGenerator、RepeatedEnumFieldGenerator::R…
 // 名称：MakeGenerator
 // 地址：0x44b70
 // 组件：libprotoc.so.8.0.0

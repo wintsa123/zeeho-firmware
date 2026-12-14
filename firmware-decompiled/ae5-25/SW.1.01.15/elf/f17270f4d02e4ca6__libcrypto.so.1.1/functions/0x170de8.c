@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_REQ_get_extensions、X509V3_get_d2i 的调用。
+// 功能：实现 X509_REQ_get1_email：查询、读取或获取所需数据；调用 X509_REQ_get_extensions、X509V3_get_d2i、X509_REQ_get_subject_name、FUN_00170cc4、OPENSSL_sk_pop_free，返回处理结果。
 // 名称：X509_REQ_get1_email
 // 地址：0x170de8
 // 组件：libcrypto.so.1.1

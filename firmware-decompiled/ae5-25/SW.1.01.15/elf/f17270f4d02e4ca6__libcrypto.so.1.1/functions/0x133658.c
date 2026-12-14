@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once、CRYPTO_THREAD_write_lock 的调用。
+// 功能：实现 RAND_get_rand_method：查询、读取或获取所需数据；调用 CRYPTO_THREAD_run_once、CRYPTO_THREAD_write_lock、ENGINE_get_default_RAND、ENGINE_get_RAND、ENGINE_finish，操作全局量 DAT_001de1e0、LAB_0013310c_1，根据条件分支处理，返回处理结果。
 // 名称：RAND_get_rand_method
 // 地址：0x133658
 // 组件：libcrypto.so.1.1

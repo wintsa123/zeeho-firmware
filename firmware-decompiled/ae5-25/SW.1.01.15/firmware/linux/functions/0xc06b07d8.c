@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 icmp6_send、kfree_skb 的调用。
+// 功能：发送 ICMPv6 参数问题报文并释放触发它的 skb。
 // 名称：icmpv6_param_prob
 // 地址：0xc06b07d8
 // 组件：Linux

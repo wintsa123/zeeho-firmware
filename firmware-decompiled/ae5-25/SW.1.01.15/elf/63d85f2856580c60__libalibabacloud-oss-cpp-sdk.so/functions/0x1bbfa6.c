@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 std::__cxx11::ostringstream::ostringstream、__assert_fail、str、c_str、AlibabaCloud::OSS::Json::throwRuntimeError，使用字符串 "false && oss.str().c_str()"。
 // 名称：FUN_001bbfa6
 // 地址：0x1bbfa6
 // 组件：libalibabacloud-oss-cpp-sdk.so

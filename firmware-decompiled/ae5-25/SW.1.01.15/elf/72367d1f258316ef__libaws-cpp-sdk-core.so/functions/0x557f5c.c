@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_byte_cursor_advance 的调用。
+// 功能：创建端点正则表达式对象：要求模式长度在1至60之间且以 ^ 和 $ 包裹，去掉定界符后解析模式并初始化节点列表，失败时报错返回。
 // 名称：aws_endpoints_regex_new
 // 地址：0x557f5c
 // 组件：libaws-cpp-sdk-core.so

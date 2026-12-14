@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_set_csa_cmd 的调用。
+// 功能：实现 csa_timer_hdl：处理相关业务逻辑；调用 printk、rtw_set_csa_cmd、rtw_mi_update_iface_status、__local_bh_enable_ip、s，使用字符串 "%s%sRTW: channel switch done "，根据条件分支处理，读写参数对象字段。
 // 名称：csa_timer_hdl
 // 地址：0x2bbc8
 // 组件：8821cs.ko

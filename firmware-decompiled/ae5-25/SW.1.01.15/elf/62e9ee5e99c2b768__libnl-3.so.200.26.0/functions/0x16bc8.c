@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、strchr 的调用。
+// 功能：实现 nl_addr_parse：解析输入并执行相应处理流程；调用 strdup、strchr、strcasecmp、nl_addr_alloc、free，使用字符串 "none"，并访问全局量 LAB_00016d36，按多分支选择处理路径。
 // 名称：nl_addr_parse
 // 地址：0x16bc8
 // 组件：libnl-3.so.200.26.0

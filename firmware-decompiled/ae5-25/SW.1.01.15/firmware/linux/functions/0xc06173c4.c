@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_msghdr_from_user、move_addr_to_user 的调用。
+// 功能：系统调用 recvmsg 的核心：复制用户 msghdr 及名称/控制缓冲，选择带或不带安全检查的 recvmsg，完成后把来源地址和 msg_flags 回写用户并释放临时控制缓冲。
 // 名称：___sys_recvmsg
 // 地址：0xc06173c4
 // 组件：Linux

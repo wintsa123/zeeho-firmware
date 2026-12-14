@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的刷新路径（yaffs_flush_super），调用 yaffs_flush_file、yaffs_update_dirty_dirs、yaffs_flush_whole_cache。
+// 功能：刷写整个 YAFFS 超级块：遍历 superblock 的脏 inode 链表逐个 yaffs_flush_file，随后 yaffs_update_dirty_dirs、yaffs_flush_whole_cache，按参数决定是否保存 checkpoint。
 // 名称：yaffs_flush_super
 // 地址：0xc04ee418
 // 组件：Linux

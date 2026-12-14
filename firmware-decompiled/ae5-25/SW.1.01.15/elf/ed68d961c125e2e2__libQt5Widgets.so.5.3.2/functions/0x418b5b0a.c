@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::willGrow、QHashData::allocateNode 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418b5992、FUN_418b5a64、QHashData::willGrow、QHashData::allocateNode、FUN_4186dff2，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_418b5b0a
 // 地址：0x418b5b0a
 // 组件：libQt5Widgets.so.5.3.2

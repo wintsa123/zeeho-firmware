@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、memcpy 的调用。
+// 功能：实现 eventDataCallback：处理相关业务逻辑；调用 memset、driver_get_log_level、fprintf、memcpy、strlen，使用字符串 "[GOC-E] %s unkown type:0x%x%s"，并访问全局量 DAT_00143b88，根据条件分支处理。
 // 名称：eventDataCallback
 // 地址：0x2a038
 // 组件：libGbtsDriver.so

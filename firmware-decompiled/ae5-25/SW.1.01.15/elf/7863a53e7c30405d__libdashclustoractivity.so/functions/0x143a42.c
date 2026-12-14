@@ -1,4 +1,4 @@
-// 功能：功能未能确认；TimeSetting RightOperator 中可见请求重绘。
+// 功能：时间编辑右操作：在时/分/制式字段间循环切换选中字段（按 24 小时制调整），并刷新界面。
 // 名称：RightOperator
 // 地址：0x143a42
 // 组件：libdashclustoractivity.so

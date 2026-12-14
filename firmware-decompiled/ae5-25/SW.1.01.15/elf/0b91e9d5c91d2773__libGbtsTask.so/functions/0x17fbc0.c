@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmFreeUpstreamMessageContents、CsrPmemFree 的调用。
+// 功能：实现 releaseMessage：清理、释放相关资源或注销对象；调用 block、CsrBtCmFreeUpstreamMessageContents、CsrPmemFree、__stack_chk_fail，按多分支选择处理路径，读写参数对象字段。
 // 名称：releaseMessage
 // 地址：0x17fbc0
 // 组件：libGbtsTask.so

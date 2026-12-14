@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：处理新入站请求：记录方法和 URI 日志，按两者长度计算所需空间并为连接内联存储缓冲分配 ByteBuf，依次写入 method 与 path 游标并更新流字段，分配失败返回 -1
 // 名称：FUN_0042b99c
 // 地址：0x42b99c
 // 组件：libaws-cpp-sdk-core.so

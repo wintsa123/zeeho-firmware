@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：向 accessory 批量 OUT 端点写入数据：仅允许已打开设备，按 16KB 分块取空闲 request、copy_from_user 到 request 缓冲、usb_ep_queue 提交，并等待完成/管理队列。
 // 名称：acc_write
 // 地址：0xc0615694
 // 组件：Linux

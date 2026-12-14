@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、QResource::isCompressed 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 SBORROW4、QResource::isCompressed、QResource::data、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41561de6
 // 地址：0x41561de6
 // 组件：libQt5Core.so.5.3.2

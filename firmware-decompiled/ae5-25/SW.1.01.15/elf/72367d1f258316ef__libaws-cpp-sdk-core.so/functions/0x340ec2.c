@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：DateTime::operator-(const DateTime&)：相减两个内部 time_point 后 duration_cast 为毫秒，返回时间差。
 // 名称：operator-
 // 地址：0x340ec2
 // 组件：libaws-cpp-sdk-core.so

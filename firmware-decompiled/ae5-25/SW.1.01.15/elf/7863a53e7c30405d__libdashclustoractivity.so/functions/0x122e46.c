@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、copy 的调用。
+// 功能：QMap<QString,QList<BtPhoneHistoryRecord>>::detach：共享计数大于 1 时新建数据块并深拷贝整棵树，旧数据引用归零时销毁，重置最左节点缓存。
 // 名称：detach
 // 地址：0x122e46
 // 组件：libdashclustoractivity.so

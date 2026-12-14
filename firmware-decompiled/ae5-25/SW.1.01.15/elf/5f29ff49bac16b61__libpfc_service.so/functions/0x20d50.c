@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、__android_log_print 的调用。
+// 功能：实现 pfc_verify_update_checksum：设置、写入或发送数据；调用 spplfctrl::PlatformControl::pfc_verify_update_checksum、open64、__android_log_print、lseek64、read，使用字符串 "PlatformControlImpl"，并访问全局量 LAB_00020da6，根据条件分支处理。
 // 名称：pfc_verify_update_checksum
 // 地址：0x20d50
 // 组件：libpfc_service.so

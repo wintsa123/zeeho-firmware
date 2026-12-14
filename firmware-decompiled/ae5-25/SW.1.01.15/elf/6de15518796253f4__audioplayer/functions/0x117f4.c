@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 _M_release：清理、释放相关资源或注销对象；调用 block、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、decltype，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_M_release
 // 地址：0x117f4
 // 组件：audioplayer

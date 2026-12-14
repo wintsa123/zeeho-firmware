@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_gfxcard_flush 的调用。
+// 功能：实现 Flush：复制、移动或整理数据；调用 DirectFB::IGraphicsState_Real::Flush、dfb_gfxcard_flush、FUN_0003b6b0，操作全局量 DAT_000c0bf8，根据条件分支处理，读写参数对象字段。
 // 名称：Flush
 // 地址：0x3c27c
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：销毁一个空 cgroup：确认 populated 为 0 且无在线子 css 后，置 CSS_DYING、kill 各 css、移除 kernfs 节点、向父 cgroup 传播 release 并 kill percpu_ref 完成延迟销毁。
 // 名称：cgroup_destroy_locked
 // 地址：0xc045a504
 // 组件：Linux

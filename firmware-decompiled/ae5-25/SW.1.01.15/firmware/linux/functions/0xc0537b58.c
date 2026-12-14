@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__bitmap_parselist 的调用。
+// 功能：从用户空间解析位图列表字符串
 // 名称：bitmap_parselist_user
 // 地址：0xc0537b58
 // 组件：Linux

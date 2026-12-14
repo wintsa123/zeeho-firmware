@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 extractFont、borderValue 的调用。
+// 功能：实现 extractOutline：查询、读取或获取所需数据；调用 QCss::ValueExtractor::extractOutline、extractFont、borderValue、lengthValues、Declaration::brushValues，操作全局量 LAB_41b4c87a、LAB_41b4c8c4，按多分支选择处理路径，包含循环遍历。
 // 名称：extractOutline
 // 地址：0x41b4c826
 // 组件：libQt5Gui.so.5.3.2

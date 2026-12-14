@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、md5_block_host_order 的调用。
+// 功能：实现 MD5_Update：设置、写入或发送数据；调用 CARRY4、md5_block_host_order、md5_block_data_order，操作全局量 LAB_0015749e、LAB_0015759e，根据条件分支处理，包含循环遍历。
 // 名称：MD5_Update
 // 地址：0x157398
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock、pthread_mutex_unlock 的调用。
+// 功能：实现 BTSrv_getScanMode：解析输入并执行相应处理流程；调用 pthread_mutex_lock、pthread_mutex_unlock、__stack_chk_fail，操作全局量 DAT_00048fc4、DAT_00048fdc，根据条件分支处理，读写参数对象字段。
 // 名称：BTSrv_getScanMode
 // 地址：0x1a05c
 // 组件：libbt-ipc.so

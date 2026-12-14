@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtdev_has_mt_event、LZCOUNT 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 mtdev_has_mt_event、LZCOUNT、mtdev_match、FUN_000111f8、mtdev_get_abs_fuzz，操作全局量 LAB_00011388、LAB_000113ac，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00011330
 // 地址：0x11330
 // 组件：libmtdev.so

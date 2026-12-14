@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_set_prgname、open64 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_set_prgname、FUN_0000ad04、FUN_0000abf8、open64、__errno_location，使用字符串 "Failed to open log file \'%s\': %s"，并访问全局量 DAT_00015250，根据条件分支处理。
 // 名称：FUN_0000b9d4
 // 地址：0xb9d4
 // 组件：gtester

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_rfk_power_save 的调用。
+// 功能：实现 halrf_reload_iqk：处理相关业务逻辑；调用 halrf_rfk_power_save。
 // 名称：halrf_reload_iqk
 // 地址：0xefcbe
 // 组件：8733bs.ko

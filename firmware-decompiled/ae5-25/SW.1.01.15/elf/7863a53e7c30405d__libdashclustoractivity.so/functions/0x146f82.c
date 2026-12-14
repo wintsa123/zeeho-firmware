@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::arg 的调用。
+// 功能：节日彩蛋栈移除：按栈索引清零索引项与时间项，并调用 property_Stack_sync 同步属性。
 // 名称：property_Stack_removeStackCntindex
 // 地址：0x146f82
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x110 处的操作。
+// 功能：清除 inode 的字符设备缓存：把 inode->i_devices 从 cdev 列表摘除，清 i_cdev 并重置 list，供 inode 复用
 // 名称：cd_forget
 // 地址：0xc0495468
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 FAT inode 哈希表摘除 inode：清空 i_pos 并链式删除，目录 inode 同时从目录哈希摘除。
 // 名称：fat_detach
 // 地址：0xc04da290
 // 组件：Linux

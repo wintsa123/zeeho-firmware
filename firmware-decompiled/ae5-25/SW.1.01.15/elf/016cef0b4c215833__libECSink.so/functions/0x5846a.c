@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Autolock::Autolock、push_back 的调用。
+// 功能：实现 queueWork：处理相关业务逻辑；调用 OALWorkQueue::queueWork、Autolock::Autolock、push_back、Autolock::~Autolock、Semaphore::up，返回处理结果。
 // 名称：queueWork
 // 地址：0x5846a
 // 组件：libECSink.so

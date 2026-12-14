@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_000ca794。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000204c8、FUN_000ca794、FUN_000d7d24、FUN_000c9178、FUN_000d5684，使用字符串 "Failed to set country code \'%s\'"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000cba78
 // 地址：0xcba78
 // 组件：wpa_supplicant

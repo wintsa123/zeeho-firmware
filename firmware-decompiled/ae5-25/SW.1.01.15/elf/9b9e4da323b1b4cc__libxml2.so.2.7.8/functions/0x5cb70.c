@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、valuePush 的调用。
+// 功能：实现 xmlXPathLastFunction：处理相关业务逻辑；调用 VectorSignedToFloat、FUN_0005cb40、valuePush、xmlXPathErr，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathLastFunction
 // 地址：0x5cb70
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：BaseWidget::refreshSetting：读取 persist.settings.shift_reminder 与按钮状态系统属性，已设置且按钮为 yes 时将值解析为整数写入 this+0x140 并置 this[0x144]=1，最后初始化可选信息界面。
 // 名称：refreshSetting
 // 地址：0x101d70
 // 组件：libdashclustoractivity.so

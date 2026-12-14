@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[0x4a] != 0。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0004f114、FUN_000204c8、FUN_000cb1e8、FUN_000caca2、FUN_000c9adc，使用字符串 "Remove remaining child interface %s from pare…"，并访问全局量 LAB_000d21cc_1，根据条件分支处理。
 // 名称：FUN_000cb248
 // 地址：0xcb248
 // 组件：wpa_supplicant

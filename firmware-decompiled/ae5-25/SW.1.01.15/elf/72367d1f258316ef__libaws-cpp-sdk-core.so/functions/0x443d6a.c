@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_hpack_decode_string。
+// 功能：返回两个 32 位无符号数中的较小值
 // 名称：FUN_00443d6a
 // 地址：0x443d6a
 // 组件：libaws-cpp-sdk-core.so

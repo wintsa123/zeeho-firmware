@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::FileSystem::CreateDirectoryIfNotExists、__shared_ptr 的调用。
+// 功能：下载目录入口：创建本地目标目录、创建下载传输句柄并登记任务，构造携带桶名/前缀的 DownloadDirectoryContext 后发起 ListObjectsV2Async 列举对象。
 // 名称：DownloadToDirectory
 // 地址：0x3c5b0
 // 组件：libvehiclesignalmodule.so

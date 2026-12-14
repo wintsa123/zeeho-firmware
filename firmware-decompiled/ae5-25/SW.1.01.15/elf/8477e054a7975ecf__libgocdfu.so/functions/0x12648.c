@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_000235d0 是否为空。
+// 功能：实现 UpgradeSMHandleMsg：解析输入并执行相应处理流程；调用 open、__log_print、FUN_00012e1c、malloc、memset，使用字符串 "can\'t open file:%s "，并访问全局量 DAT_000235d4，按多分支选择处理路径。
 // 名称：UpgradeSMHandleMsg
 // 地址：0x12648
 // 组件：libgocdfu.so

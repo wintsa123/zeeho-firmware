@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断、执行数据同步屏障的操作。
+// 功能：底层 clock gate 开关实现：按 bit_idx/flags 构造掩码，持 register lock 或直接读改写寄存器，处理 CLK_GATE_SET_TO_DISABLE/INVERT 等标志完成使能或关闭
 // 名称：clk_gate_endisable
 // 地址：0xc054fde8
 // 组件：Linux

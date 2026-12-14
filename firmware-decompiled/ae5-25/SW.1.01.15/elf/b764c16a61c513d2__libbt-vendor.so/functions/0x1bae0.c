@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtk_vendor_cmd_to_fw 的调用。
+// 功能：实现 rtk_set_bt_on：设置、写入或发送数据；调用 FUN_0001b100、pthread_mutex_lock、pthread_mutex_unlock、rtk_vendor_cmd_to_fw，使用字符串 "bt stack is init"，根据条件分支处理。
 // 名称：rtk_set_bt_on
 // 地址：0x1bae0
 // 组件：libbt-vendor.so

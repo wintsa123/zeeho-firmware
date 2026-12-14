@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_policy_unlink、__local_bh_enable_ip 的调用。
+// 功能：按类型/方向刷新策略：摘除所有匹配策略并释放，统计删除数量。
 // 名称：xfrm_policy_flush
 // 地址：0xc068b054
 // 组件：Linux

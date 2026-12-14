@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、set_bits_ll 的调用。
+// 功能：按指定算法从通用池分配 size 字节：逐 chunk 调用 algo 查找空闲区间、用 set_bits_ll 置占用位并扣减 avail，返回虚拟地址，无满足条件空间返回 0。
 // 名称：gen_pool_alloc_algo
 // 地址：0xc054031c
 // 组件：Linux

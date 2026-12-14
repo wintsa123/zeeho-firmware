@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__adjust_heap<double*,int,double,__gnu_cxx::__ops::_Iter_less_iter>，操作全局量 LAB_0003e02a、LAB_0003e06e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003dfcc
 // 地址：0x3dfcc
 // 组件：libwapm.so

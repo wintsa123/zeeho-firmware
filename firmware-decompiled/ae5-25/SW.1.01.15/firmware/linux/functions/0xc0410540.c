@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：用户态数据中止入口：退出用户上下文跟踪、设置域访问寄存器后调用 v7_early_abort，最后 ret_from_exception
 // 名称：__dabt_usr
 // 地址：0xc0410540
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 GetChecksumAlgorithmName[abi:cxx11]：查询、读取或获取所需数据；调用 Aws::S3::Model::PutBucketRequestPaymentRequest::GetChecksumAlgorithmName_abi_cxx11_、allocator、std::__cxx11::string::string、ChecksumAlgorithmMapper::GetNameForChecksumAlgorithm_abi_cxx11_，使用字符串 "md5"，根据条…
 // 名称：GetChecksumAlgorithmName[abi:cxx11]
 // 地址：0x20ff68
 // 组件：libaws-cpp-sdk-s3.so

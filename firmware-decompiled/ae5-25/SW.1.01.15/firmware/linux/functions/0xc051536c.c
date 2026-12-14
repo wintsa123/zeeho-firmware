@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod、mmioset 的调用。
+// 功能：处理 TLS 记录认证加解密：发送方向按块大小补齐填充并追加头部与密文的 HMAC；接收方向先 decrypted，验证 TLS 填充和尾部标签，校验失败返回 -EBADMSG，成功则回写去除标签后的有效长度。
 // 名称：tls_auth_n_crypt
 // 地址：0xc051536c
 // 组件：Linux

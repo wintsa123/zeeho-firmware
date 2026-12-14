@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shash_ahash_finup 的调用。
+// 功能：shash 异步适配 finup：设置内部 shash tfm 并调用 shash_ahash_finup 完成计算。
 // 名称：shash_async_finup
 // 地址：0xc0509454
 // 组件：Linux

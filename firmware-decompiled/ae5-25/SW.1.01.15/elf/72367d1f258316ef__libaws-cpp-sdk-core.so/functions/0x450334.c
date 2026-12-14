@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_message_is_response 的调用。
+// 功能：在流上发送响应消息：断言参数为响应消息，然后调用连接虚表的发送响应函数
 // 名称：aws_http_stream_send_response
 // 地址：0x450334
 // 组件：libaws-cpp-sdk-core.so

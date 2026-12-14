@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCloseEvent::QCloseEvent、QCoreApplication::sendEvent 的调用。
+// 功能：实现 close：清理、释放相关资源或注销对象；调用 QGraphicsWidget::close、QCloseEvent::QCloseEvent、QCoreApplication::sendEvent、QGraphicsItem::isVisible、QGraphicsItem::setVisible，根据条件分支处理，返回处理结果。
 // 名称：close
 // 地址：0x4197f220
 // 组件：libQt5Widgets.so.5.3.2

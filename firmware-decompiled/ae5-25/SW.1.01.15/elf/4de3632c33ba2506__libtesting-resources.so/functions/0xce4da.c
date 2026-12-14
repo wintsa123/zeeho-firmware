@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：转发到 __uninitialized_fill_n<false>::__uninit_fill_n，用给定 vector<double> 值在未初始化区间构造 n 个元素。
 // 名称：uninitialized_fill_n<std::vector<double,std::allocator<double>>*,unsigned_int,std::vector<double,std::allocator<double>>>
 // 地址：0xce4da
 // 组件：libtesting-resources.so

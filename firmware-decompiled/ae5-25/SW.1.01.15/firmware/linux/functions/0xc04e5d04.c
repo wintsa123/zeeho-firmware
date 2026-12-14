@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的写入路径（fuse_direct_write_iter），调用 is_bad_inode、down_write、generic_write_checks。
+// 功能：FUSE 直接写迭代入口：检查坏 inode，持 inode 写锁做 generic_write_checks，调用 fuse_direct_io 写方向传输，成功后按新结束位置更新 inode 大小并递增属性版本，最后失效属性。
 // 名称：fuse_direct_write_iter
 // 地址：0xc04e5d04
 // 组件：Linux

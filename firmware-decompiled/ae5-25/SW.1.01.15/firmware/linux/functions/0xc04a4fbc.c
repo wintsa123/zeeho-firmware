@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 iVar2 偏移 4 处的操作。
+// 功能：__attach_mnt：把 mount 挂到 mountpoint 的链表中：设置 mnt_mountpoint、mnt_parent，将 mnt_child 链入父 mount 的 mnt_mounts，把 mnt_instance 链入 sb 的 s_mounts 并更新计数。
 // 名称：__attach_mnt
 // 地址：0xc04a4fbc
 // 组件：Linux

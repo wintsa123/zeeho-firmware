@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_task_cred_part_0、HintPreloadData 的调用。
+// 功能：放弃未提交的凭据：校验 usage 后递减引用并调用 __put_cred 回收，用于 prepare_creds 后的失败路径。
 // 名称：abort_creds
 // 地址：0xc0430d2c
 // 组件：Linux

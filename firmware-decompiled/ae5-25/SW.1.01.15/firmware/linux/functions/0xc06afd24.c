@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_update_pmtu、ip6_redirect 的调用。
+// 功能：处理 ICMPv6 错误并转交 ping socket：更新 PMTU 与重定向信息。
 // 名称：icmpv6_err
 // 地址：0xc06afd24
 // 组件：Linux

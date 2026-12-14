@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DelegateCredentialsProviderCallbackArgs、aws_mem_release 的调用。
+// 功能：释放 DelegateCredentialsProviderCallbackArgs：调用其析构清理委托凭据回调参数，再用 aws_mem_release 归还分配。
 // 名称：Delete<Aws::Crt::Auth::DelegateCredentialsProviderCallbackArgs>
 // 地址：0x3ee9e4
 // 组件：libaws-cpp-sdk-core.so

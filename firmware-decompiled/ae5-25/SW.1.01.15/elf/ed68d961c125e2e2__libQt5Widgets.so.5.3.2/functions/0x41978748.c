@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyleOption、operator_delete__ 的调用。
+// 功能：实现 freeStyleOptionsArray：清理、释放相关资源或注销对象；调用 QGraphicsViewPrivate::freeStyleOptionsArray、FUN_4197cd54、QStyleOption::~QStyleOption、operator_delete__，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：freeStyleOptionsArray
 // 地址：0x41978748
 // 组件：libQt5Widgets.so.5.3.2

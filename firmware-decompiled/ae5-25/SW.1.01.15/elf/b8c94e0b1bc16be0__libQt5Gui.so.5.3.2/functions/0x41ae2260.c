@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 processMouseEvent、QGuiApplication::topLevelAt 的调用。
+// 功能：实现 processMouseEvent：解析输入并执行相应处理流程；调用 QGuiApplicationPrivate::processMouseEvent、FUN_41ae3560、FUN_41ae3b82、FUN_41ae3624、FUN_41ada09c，操作全局量 PTR_FUN_41ada09c_1_41bf0b7c、LAB_41ae2428，根据条件分支处理，包含循环遍历。
 // 名称：processMouseEvent
 // 地址：0x41ae2260
 // 组件：libQt5Gui.so.5.3.2

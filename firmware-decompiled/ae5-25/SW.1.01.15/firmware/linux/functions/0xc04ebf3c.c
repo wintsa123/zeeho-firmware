@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_dir_read_merged 的调用。
+// 功能：检查 overlay 目录是否为空：读取并合并目录项到缓存，若存在除 . 与 .. 之外的可见条目则返回 -ENOTEMPTY，否则返回合并读取结果。
 // 名称：ovl_check_empty_dir
 // 地址：0xc04ebf3c
 // 组件：Linux

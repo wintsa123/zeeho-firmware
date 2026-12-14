@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000c5846、FUN_000208a8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000c5846、FUN_000208a8、key，使用字符串 "Session Key Generating Function"，并访问全局量 DAT_00157976，根据条件分支处理。
 // 名称：FUN_0006d2e8
 // 地址：0x6d2e8
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs、xmlHashScan 的调用。
+// 功能：实现 xmlDebugDumpEntities：输出日志或调试信息；调用 FUN_0005672c、FUN_00056830、fputs、xmlHashScan，使用字符串 "No entities in internal subset "，并访问全局量 DAT_000569cd，根据条件分支处理。
 // 名称：xmlDebugDumpEntities
 // 地址：0x579e0
 // 组件：libxml2.so.2.7.8

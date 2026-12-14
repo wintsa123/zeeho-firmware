@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT936Module::BT936Module、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。
+// 功能：插件首次取用时创建 BT936Module 实例并纳入共享指针、调用其初始化。
 // 名称：initial
 // 地址：0x1716c
 // 组件：libbt936module.so

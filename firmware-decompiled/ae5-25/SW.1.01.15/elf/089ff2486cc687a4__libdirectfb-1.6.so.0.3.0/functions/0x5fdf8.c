@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_ref_up、dfb_layer_context_lock 的调用。
+// 功能：实现 dfb_wm_close_all_stacks：清理、释放相关资源或注销对象；调用 fusion_ref_up、dfb_layer_context_lock、dfb_wm_close_stack、dfb_layer_context_unlock、fusion_ref_down，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dfb_wm_close_all_stacks
 // 地址：0x5fdf8
 // 组件：libdirectfb-1.6.so.0.3.0

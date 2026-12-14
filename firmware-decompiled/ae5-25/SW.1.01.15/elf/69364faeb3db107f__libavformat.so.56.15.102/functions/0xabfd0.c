@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rl32、avformat_new_stream 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_rl32、avformat_new_stream、FUN_0007c720、av_mallocz、avpriv_request_sample，使用字符串 "DEC_56"，并访问全局量 LAB_000ac31e，根据条件分支处理。
 // 名称：FUN_000abfd0
 // 地址：0xabfd0
 // 组件：libavformat.so.56.15.102

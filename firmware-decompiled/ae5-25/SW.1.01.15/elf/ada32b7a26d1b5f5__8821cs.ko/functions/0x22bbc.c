@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 stop_ap_mode、__local_bh_enable_ip 的调用。
+// 功能：实现 rtw_set_802_11_infrastructure_mode：设置、写入或发送数据；调用 stop_ap_mode、__local_bh_enable_ip、rtw_disassoc_cmd、rtw_free_assoc_resources_cmd、rtw_indicate_disconnect，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_ioctl_…"，按多分支选择处理路径，读写参数对象字段。
 // 名称：rtw_set_802_11_infrastructure_mode
 // 地址：0x22bbc
 // 组件：8821cs.ko

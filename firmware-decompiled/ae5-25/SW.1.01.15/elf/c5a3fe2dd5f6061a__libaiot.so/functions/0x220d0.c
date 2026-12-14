@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_md_info_from_type、mbedtls_md_get_size 的调用。
+// 功能：实现 mbedtls_rsa_rsaes_oaep_decrypt：处理相关业务逻辑；调用 mbedtls_md_info_from_type、mbedtls_md_get_size、mbedtls_rsa_public、mbedtls_rsa_private、mbedtls_md_init，操作全局量 LAB_00022160，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_rsa_rsaes_oaep_decrypt
 // 地址：0x220d0
 // 组件：libaiot.so

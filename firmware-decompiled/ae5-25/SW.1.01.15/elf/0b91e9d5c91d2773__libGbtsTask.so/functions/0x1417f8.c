@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access、get_file_handle 的调用。
+// 功能：实现 printf_file：处理相关业务逻辑；调用 access、pthread_mutex_lock、get_file_handle、pthread_mutex_unlock、strlen，使用字符串 "%s\r "，并访问全局量 DAT_0047f048，根据条件分支处理。
 // 名称：printf_file
 // 地址：0x1417f8
 // 组件：libGbtsTask.so

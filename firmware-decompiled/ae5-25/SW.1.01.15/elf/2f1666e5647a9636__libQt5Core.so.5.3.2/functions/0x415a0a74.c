@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaType、ctor 的调用。
+// 功能：实现 typeInfo：处理相关业务逻辑；调用 QMetaType::typeInfo、FUN_4159f700、FUN_4159fa20、FUN_4159f6ae、FUN_4159f6cc，操作全局量 DAT_415a3a1d、LAB_415a3852_1，按多分支选择处理路径，读写参数对象字段。
 // 名称：typeInfo
 // 地址：0x415a0a74
 // 组件：libQt5Core.so.5.3.2

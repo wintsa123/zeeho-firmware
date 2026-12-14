@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPalette::QPalette 的调用。
+// 功能：实现 palette：处理相关业务逻辑；调用 QGuiApplication::palette、FUN_41adeca8、QPalette::QPalette，返回处理结果。
 // 名称：palette
 // 地址：0x41adf17a
 // 组件：libQt5Gui.so.5.3.2

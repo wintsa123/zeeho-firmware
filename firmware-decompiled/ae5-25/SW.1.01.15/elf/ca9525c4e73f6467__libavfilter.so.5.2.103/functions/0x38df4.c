@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、av_strlcatf 的调用。
+// 功能：实现 avfilter_process_command：解析输入并执行相应处理流程；调用 strcmp、memset、av_strlcatf、av_log、FUN_00038480，使用字符串 "ping"，并访问全局量 DAT_0008348c，根据条件分支处理。
 // 名称：avfilter_process_command
 // 地址：0x38df4
 // 组件：libavfilter.so.5.2.103

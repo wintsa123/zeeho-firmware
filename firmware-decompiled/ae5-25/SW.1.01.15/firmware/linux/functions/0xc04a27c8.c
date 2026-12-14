@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bit_waitqueue、prepare_to_wait 的调用。
+// 功能：等待正在释放的 inode：在 i_state 位等待队列上 prepare_to_wait/schedule，直到 I_FREEING/I_WILL_FREE 清除后 finish_wait。
 // 名称：__wait_on_freeing_inode
 // 地址：0xc04a27c8
 // 组件：Linux

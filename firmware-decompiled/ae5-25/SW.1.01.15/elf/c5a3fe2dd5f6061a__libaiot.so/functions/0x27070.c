@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mbedtls_ssl_conf_transport：处理相关业务逻辑；读写参数对象字段。
 // 名称：mbedtls_ssl_conf_transport
 // 地址：0x27070
 // 组件：libaiot.so

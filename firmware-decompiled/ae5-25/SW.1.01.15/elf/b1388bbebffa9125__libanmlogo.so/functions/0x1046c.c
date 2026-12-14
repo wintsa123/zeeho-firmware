@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、IPC_FunctionCall 的调用。
+// 功能：实现 anm_logo_stop_pe：清理、释放相关资源或注销对象；调用 __android_log_print、IPC_FunctionCall，使用字符串 "PFC_ANMLOGO"，返回处理结果。
 // 名称：anm_logo_stop_pe
 // 地址：0x1046c
 // 组件：libanmlogo.so

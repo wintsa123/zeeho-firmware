@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_windowstack_lock、direct_messages_bug 的调用。
+// 功能：实现 dfb_windowstack_resize：处理相关业务逻辑；调用 dfb_windowstack_lock、direct_messages_bug、dfb_wm_resize_stack、dfb_windowstack_unlock，使用字符串 "dfb_windowstack_resize"，并访问全局量 LAB_00033a54，根据条件分支处理。
 // 名称：dfb_windowstack_resize
 // 地址：0x5ead8
 // 组件：libdirectfb-1.6.so.0.3.0

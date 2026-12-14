@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、__kmalloc 的调用。
+// 功能：将 skb 与钩子状态加入 netfilter 排队：取协议族 afinfo 分配 nf_queue_entry（含 0x38 字节头与协议状态），拷贝状态、获取设备/socket 引用并拍摄 hook 上下文，调用 queue_handler->enqueue 交给用户态裁决；入队成功返回 0，失败时释放引用并 drop 或按 NF_REPEAT 位恢复钩子指针返回 1，最终 kfree_skb。
 // 名称：nf_queue
 // 地址：0xc064a6f8
 // 组件：Linux

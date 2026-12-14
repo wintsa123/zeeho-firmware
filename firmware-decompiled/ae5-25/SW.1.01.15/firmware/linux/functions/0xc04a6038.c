@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sb_start_write、__mnt_want_write_file 的调用。
+// 功能：file 版挂载写许可：从 file->f_path.mnt 取超级块执行 SB_FREEZE_WRITE 冻结保护，再调用 __mnt_want_write_file 增加写者计数，失败时回退 __sb_end_write
 // 名称：mnt_want_write_file
 // 地址：0xc04a6038
 // 组件：Linux

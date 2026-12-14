@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_headers_count 的调用。
+// 功能：批量添加头数组：逐条调用 aws_http_headers_add_header，任一条失败时回滚并删除已新增的条目，返回 -1；全部成功返回 0
 // 名称：aws_http_headers_add_array
 // 地址：0x44e380
 // 组件：libaws-cpp-sdk-core.so

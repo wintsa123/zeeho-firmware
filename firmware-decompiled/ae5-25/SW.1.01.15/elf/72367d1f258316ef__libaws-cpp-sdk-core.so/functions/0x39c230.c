@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetResult、AmazonWebServiceResult 的调用。
+// 功能：JSON 响应解析与结果构建：检查 HTTP Outcome 后用响应流解析 JsonValue，填充 AmazonWebServiceResult 并返回。
 // 名称：FUN_0039c230
 // 地址：0x39c230
 // 组件：libaws-cpp-sdk-core.so

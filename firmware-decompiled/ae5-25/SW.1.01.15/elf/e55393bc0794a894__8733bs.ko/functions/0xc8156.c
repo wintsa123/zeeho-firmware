@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv 的调用。
+// 功能：实现 phydm_rx_avg_phy_rate：处理相关业务逻辑；调用 __aeabi_uidiv，使用字符串 "phydm_fw_dm_ctrl_en"，并访问全局量 LAB_000c81a2，根据条件分支处理。
 // 名称：phydm_rx_avg_phy_rate
 // 地址：0xc8156
 // 组件：8733bs.ko

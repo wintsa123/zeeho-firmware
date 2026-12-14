@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 do_put：设置、写入或发送数据；调用 _M_insert_int<unsigned_long>。
 // 名称：do_put
 // 地址：0x2758f0
 // 组件：libECSDK.so

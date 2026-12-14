@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 *param_1 与掩码 0x80 按位与的结果是否为零。
+// 功能：实现 xmlGetUTF8Char：查询、读取或获取所需数据；操作全局量 LAB_00081bde、LAB_00081be8，根据条件分支处理，读写参数对象字段，使用常量 0xffffffff。
 // 名称：xmlGetUTF8Char
 // 地址：0x81b90
 // 组件：libxml2.so.2.9.4

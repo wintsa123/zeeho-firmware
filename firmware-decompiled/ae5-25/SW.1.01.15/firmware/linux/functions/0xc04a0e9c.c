@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockref_put_or_lock、lockref_put_return 的调用。
+// 功能：dput 的慢路径：递减 dentry 引用计数；计数归零则尝试 __dentry_kill，计数为 1 且仍在使用且未 unhashed 时把 dentry 放入 LRU，处理 lockref 重试与 cond_resched。
 // 名称：dput.part.0
 // 地址：0xc04a0e9c
 // 组件：Linux

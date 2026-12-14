@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：读取当前单调时间并同步更新 NTP/时钟偏移缓存：在 sequence 循环内检查 leap 状态，必要时回退墙上时间一秒，并输出更新时读取的偏移值。
 // 名称：ktime_get_update_offsets_now
 // 地址：0xc044b00c
 // 组件：Linux

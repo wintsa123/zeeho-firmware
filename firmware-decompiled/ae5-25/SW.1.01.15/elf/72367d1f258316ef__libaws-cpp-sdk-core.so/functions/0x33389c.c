@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：非空时析构并释放 XmlErrorMarshaller 对象
 // 名称：Delete<Aws::Client::XmlErrorMarshaller>
 // 地址：0x33389c
 // 组件：libaws-cpp-sdk-core.so

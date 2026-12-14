@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00088180、FUN_000204c8、FUN_0008812c、FUN_00020a34、FUN_00025bcc，使用字符串 "%s: Last interface to sync - starting all int…"，并访问全局量 LAB_000884e6，根据条件分支处理。
 // 名称：FUN_000884d8
 // 地址：0x884d8
 // 组件：wpa_supplicant

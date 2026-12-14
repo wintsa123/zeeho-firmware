@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down、console_unlock 的调用。
+// 功能：查找并返回控制台对应的 tty 设备：down 锁后遍历 console_drivers 调用 device 回调，找到即返回，最后 console_unlock。
 // 名称：console_device
 // 地址：0xc043de10
 // 组件：Linux

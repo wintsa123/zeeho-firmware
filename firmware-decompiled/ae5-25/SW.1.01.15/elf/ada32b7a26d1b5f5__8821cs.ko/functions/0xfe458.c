@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_rf_reg、odm_set_rf_reg 的调用。
+// 功能：实现 _txgapk_get_rf_tx_index_8821c：查询、读取或获取所需数据；调用 odm_get_rf_reg、odm_set_rf_reg、ODM_delay_us、printk，使用字符串 "%s%sRTW: [RF] [TXGAPK](2) txgain_index =0x%x,…"，根据条件分支处理，读写参数对象字段。
 // 名称：_txgapk_get_rf_tx_index_8821c
 // 地址：0xfe458
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_sysctl_table、retire_sysctl_set 的调用。
+// 功能：注销用户命名空间 sysctl：调用 unregister_sysctl_table 卸下表，retire_sysctl_set 延迟回收并 kfree 内存。
 // 名称：retire_userns_sysctls
 // 地址：0xc0432100
 // 组件：Linux

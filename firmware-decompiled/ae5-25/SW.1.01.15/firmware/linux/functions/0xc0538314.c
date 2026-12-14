@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sg_alloc_table、kfree 的调用。
+// 功能：为散列表分配存储空间并初始化 scatterlist 表项：调用 __sg_alloc_table 按条目数申请连续内存或分页链，失败时遍历释放已分配页并清零表头指针。
 // 名称：sg_alloc_table
 // 地址：0xc0538314
 // 组件：Linux

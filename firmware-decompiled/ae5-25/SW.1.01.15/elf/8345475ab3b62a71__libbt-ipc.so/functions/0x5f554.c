@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_add、hci_connection_for_bd_addr_and_type 的调用。
+// 功能：创建 ERTM 模式 L2CAP 信道：分配并初始化信道、加入链表、按连接状态决定安全配对请求或 ACL 建连状态。
 // 名称：l2cap_create_ertm_channel
 // 地址：0x5f554
 // 组件：libbt-ipc.so

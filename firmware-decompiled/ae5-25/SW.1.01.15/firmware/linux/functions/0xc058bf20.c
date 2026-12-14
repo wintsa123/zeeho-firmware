@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_destroy、warn_slowpath_null 的调用。
+// 功能：释放设备通过 dmam_declare_coherent_memory 声明的内存：devres_destroy 查找并触发释放回调。
 // 名称：dmam_release_declared_memory
 // 地址：0xc058bf20
 // 组件：Linux

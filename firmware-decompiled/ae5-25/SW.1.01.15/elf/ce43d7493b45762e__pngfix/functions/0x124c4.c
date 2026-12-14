@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、inflate 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、FUN_00011e40、FUN_00012494、inflate、strcmp，使用字符串 "state >= 0"，并访问全局量 LAB_000124f4，按多分支选择处理路径。
 // 名称：FUN_000124c4
 // 地址：0x124c4
 // 组件：pngfix

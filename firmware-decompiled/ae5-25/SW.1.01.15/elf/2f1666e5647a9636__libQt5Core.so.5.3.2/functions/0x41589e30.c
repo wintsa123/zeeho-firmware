@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSortFilterProxyModel::setFilterRegExp。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4158b222、FUN_41589cee、FUN_4158b3b6、FUN_4158c0be、FUN_4150a23c，操作全局量 LAB_41589ec4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41589e30
 // 地址：0x41589e30
 // 组件：libQt5Core.so.5.3.2

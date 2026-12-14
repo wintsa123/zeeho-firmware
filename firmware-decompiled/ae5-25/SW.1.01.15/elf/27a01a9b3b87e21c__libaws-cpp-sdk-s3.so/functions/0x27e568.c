@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Model::PutObjectRequest::PutObjectRequest、shared_ptr 的调用。
+// 功能：实现 PutObjectCallable：设置、写入或发送数据；调用 Aws::S3::S3Client::PutObjectCallable、Aws::Utils::Outcome<Aws::S3::Model::PutObjectResult,Aws::S3::S3Error>、Model::PutObjectRequest::PutObjectRequest、FUN_0028f618、FUN_0027e4f2，使用字符串 "S3Client"，返回处理结果。
 // 名称：PutObjectCallable
 // 地址：0x27e568
 // 组件：libaws-cpp-sdk-s3.so

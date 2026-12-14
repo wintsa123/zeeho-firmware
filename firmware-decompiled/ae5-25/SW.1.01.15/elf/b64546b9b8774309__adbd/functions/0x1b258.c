@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strerror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __errno_location、strerror、FUN_0001b190。
 // 名称：FUN_0001b258
 // 地址：0x1b258
 // 组件：adbd

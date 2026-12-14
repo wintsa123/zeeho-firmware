@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、CARRY4 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、FUN_000127f4、CARRY4、__libc_alloc_buffer_create_failure、FUN_000124bc，使用字符串 "af == AF_INET || af == AF_INET6"，并访问全局量 LAB_00012960，根据条件分支处理。
 // 名称：FUN_0001287c
 // 地址：0x1287c
 // 组件：libnss_files-2.30.so

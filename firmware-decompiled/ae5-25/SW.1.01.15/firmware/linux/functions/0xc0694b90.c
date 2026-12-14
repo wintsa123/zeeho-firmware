@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_notinflight 的调用。
+// 功能：从 unix skb 的 SCM 控制信息中分离已传递文件描述符，并取消 inflight 计数。
 // 名称：unix_detach_fds
 // 地址：0xc0694b90
 // 组件：Linux

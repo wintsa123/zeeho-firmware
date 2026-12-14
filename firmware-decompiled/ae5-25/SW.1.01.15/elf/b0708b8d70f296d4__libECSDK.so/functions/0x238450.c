@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __strtof_l 的调用。
+// 功能：实现 __convert_to_v<float>：转换、编码或序列化数据；调用 std::__convert_to_v<float>、__strtof_l，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__convert_to_v<float>
 // 地址：0x238450
 // 组件：libECSDK.so

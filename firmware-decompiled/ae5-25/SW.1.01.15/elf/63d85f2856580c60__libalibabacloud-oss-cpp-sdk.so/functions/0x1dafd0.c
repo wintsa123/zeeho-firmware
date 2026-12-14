@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 transform<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<c…：转换、编码或序列化数据；包含循环遍历，返回处理结果。
 // 名称：transform<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>,int(*)(int)>
 // 地址：0x1dafd0
 // 组件：libalibabacloud-oss-cpp-sdk.so

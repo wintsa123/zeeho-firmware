@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_error_str 的调用。
+// 功能：IMDS 连接获取回调：失败保存错误并收尾，成功则按是否 token 请求选择发送资源/token 请求。
 // 名称：FUN_00409554
 // 地址：0x409554
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_date_time_to_utc_time_str 的调用。
+// 功能：构建规范请求总入口：生成日期字符串、计算负载哈希、构造凭证作用域，再按签名算法类型 0–6 分派到对应规范串构造逻辑。
 // 名称：aws_signing_build_canonical_request
 // 地址：0x40f5d4
 // 组件：libaws-cpp-sdk-core.so

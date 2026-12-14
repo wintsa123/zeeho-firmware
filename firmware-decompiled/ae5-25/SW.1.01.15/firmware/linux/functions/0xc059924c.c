@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：减少（禁止）SCSI 磁盘事件的启用计数，防止事件处理期间重复通知。
 // 名称：sdev_disable_disk_events
 // 地址：0xc059924c
 // 组件：Linux

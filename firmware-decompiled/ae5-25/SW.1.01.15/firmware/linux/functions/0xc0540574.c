@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bitmap_find_next_zero_area_off、_find_next_bit_le 的调用。
+// 功能：通用池最佳适配算法：遍历 chunk 位图用 bitmap_find_next_zero_area_off 找候选空闲区并用 _find_next_bit_le 检查后续位，选择浪费最小的区间返回。
 // 名称：gen_pool_best_fit
 // 地址：0xc0540574
 // 组件：Linux

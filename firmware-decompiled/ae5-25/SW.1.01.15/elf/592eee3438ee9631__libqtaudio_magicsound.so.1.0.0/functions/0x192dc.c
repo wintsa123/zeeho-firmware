@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setError、QIODevice::read 的调用。
+// 功能：实现 deviceReady：处理相关业务逻辑；调用 QMagicsoundAudioOutput::deviceReady、setError、QIODevice::read、write、close，操作全局量 LAB_000193fa、LAB_00019380，根据条件分支处理，包含循环遍历。
 // 名称：deviceReady
 // 地址：0x192dc
 // 组件：libqtaudio_magicsound.so.1.0.0

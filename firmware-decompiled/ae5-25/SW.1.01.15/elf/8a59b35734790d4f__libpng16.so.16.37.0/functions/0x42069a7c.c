@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning、png_save_uint_32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_warning、png_save_uint_32、FUN_42068a74，使用字符串 "Unrecognized unit type for pHYs chunk"，根据条件分支处理。
 // 名称：FUN_42069a7c
 // 地址：0x42069a7c
 // 组件：libpng16.so.16.37.0

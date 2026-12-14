@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_get_sco_voice_setting、hci_send_cmd 的调用。
+// 功能：发起 HFP SCO 同步连接：保存当前上下文并发送 Setup Synchronous Connection HCI 命令，按链路类型选择语音设置和参数表。
 // 名称：hfp_setup_synchronous_connection
 // 地址：0x6879c
 // 组件：libbt-ipc.so

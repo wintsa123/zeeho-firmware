@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4[7] != 0。
+// 功能：galcore 逻辑地址转物理地址：匹配进程/显存区间与 MMU 页表，支持连续内存、分散页表和用户映射，转换失败返回 -EFAULT。
 // 名称：_ConvertLogical2Physical
 // 地址：0xc056c3b4
 // 组件：Linux

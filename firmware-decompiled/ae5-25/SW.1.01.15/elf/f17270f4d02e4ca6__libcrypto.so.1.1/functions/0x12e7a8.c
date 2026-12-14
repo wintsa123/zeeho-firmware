@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SMIME_read_ASN1 的调用。
+// 功能：实现 SMIME_read_PKCS7：查询、读取或获取所需数据；调用 SMIME_read_ASN1，返回处理结果。
 // 名称：SMIME_read_PKCS7
 // 地址：0x12e7a8
 // 组件：libcrypto.so.1.1

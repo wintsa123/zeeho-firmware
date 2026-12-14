@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pskb_expand_head、skb_copy_bits 的调用。
+// 功能：保证 skb 头部线性区至少有 len 字节：不足时从分片搬移数据，必要时扩容或克隆，返回新的 data 指针。
 // 名称：__pskb_pull_tail
 // 地址：0xc061dc78
 // 组件：Linux

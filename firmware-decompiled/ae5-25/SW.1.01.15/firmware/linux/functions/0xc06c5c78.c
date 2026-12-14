@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_policy_byid、km_policy_notify 的调用。
+// 功能：处理 SADB_X_SPDGET 及删除类请求：按策略 id 调用 xfrm_policy_byid(区分是否删除)；删除类型时 km_policy_notify 通知并回收，否则用 pfkey_xfrm_policy2msg_prep/pfkey_xfrm_policy2msg 构造响应并 pfkey_broadcast 回源；最后递减策略引用，必要时 xfrm_policy_destroy，未找到返回-ENOENT。
 // 名称：pfkey_spdget
 // 地址：0xc06c5c78
 // 组件：Linux

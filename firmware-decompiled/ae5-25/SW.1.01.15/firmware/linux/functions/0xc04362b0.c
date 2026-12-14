@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 account_user_time、account_idle_time 的调用。
+// 功能：时钟 tick 的用户/内核记账：根据当前任务是否 idle、是否处于中断上下文，分别调用 account_user_time、account_system_time、account_idle_time，并处理 tick 丢失补偿。
 // 名称：account_process_tick
 // 地址：0xc04362b0
 // 组件：Linux

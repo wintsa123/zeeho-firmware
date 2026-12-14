@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_sctx_init 的调用。
+// 功能：实现 rtw_get_sta_tx_stat：查询、读取或获取所需数据；调用 printk、rtw_sctx_init、_rtw_memcpy、rtw_reqtxrpt_cmd、rtw_sctx_wait，使用字符串 "%s%sRTW: Not support. "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_get_sta_tx_stat
 // 地址：0x956ea
 // 组件：8821cs.ko

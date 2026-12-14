@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 8 写入 param_1 偏移 0x5cfc 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000142b8、FUN_00034170、FUN_0003cd9c、FUN_00011c1e，使用字符串 "SendARP: No interface with InterfaceID %p fou…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000142ca
 // 地址：0x142ca
 // 组件：mdnsd

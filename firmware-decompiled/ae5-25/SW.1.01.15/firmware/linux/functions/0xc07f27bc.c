@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_ctl_sock_create、net_ratelimit 的调用。
+// 功能：为网络命名空间初始化 NDISC 邻居发现控制 socket：创建 ICMPv6 控制 socket、保存到 netns 并设置 socket 标志，失败时按速率限制打印错误。
 // 名称：ndisc_net_init
 // 地址：0xc07f27bc
 // 组件：Linux

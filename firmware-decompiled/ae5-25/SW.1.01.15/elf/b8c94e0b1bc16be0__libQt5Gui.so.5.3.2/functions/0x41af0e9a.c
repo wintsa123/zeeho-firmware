@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 byteCount：检查条件或比较数据并返回判断结果；调用 QImage::byteCount，根据条件分支处理，返回处理结果。
 // 名称：byteCount
 // 地址：0x41af0e9a
 // 组件：libQt5Gui.so.5.3.2

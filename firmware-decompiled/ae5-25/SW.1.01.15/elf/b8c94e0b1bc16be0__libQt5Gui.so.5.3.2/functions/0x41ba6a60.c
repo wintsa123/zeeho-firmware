@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::isActive、QPainter::paintEngine 的调用。
+// 功能：实现 processCommands：解析输入并执行相应处理流程；调用 QPaintBuffer::processCommands、QPainter::isActive、QPainter::paintEngine、QTransform::QTransform、QPainterReplayer::processCommands，操作全局量 PTR_LAB_41baa0e4_1_41bf2e2c、PTR_LAB_41baa126_1_41bf2e40，根据条件分支处理，包含循环遍历。
 // 名称：processCommands
 // 地址：0x41ba6a60
 // 组件：libQt5Gui.so.5.3.2

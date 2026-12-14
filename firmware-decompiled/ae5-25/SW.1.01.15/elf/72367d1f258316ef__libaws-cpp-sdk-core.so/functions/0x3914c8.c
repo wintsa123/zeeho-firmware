@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fpos 的调用。
+// 功能：seekoff：禁止随机定位，原样返回当前流位置（不移动 get/put 指针）。
 // 名称：seekoff
 // 地址：0x3914c8
 // 组件：libaws-cpp-sdk-core.so

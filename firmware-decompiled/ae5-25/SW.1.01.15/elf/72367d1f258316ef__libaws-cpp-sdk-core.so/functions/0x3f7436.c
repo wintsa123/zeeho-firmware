@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：取控制块保存的 StlAllocator<HttpClientStream>：从 _Sp_ebo_helper<1,...> 返回 allocator。
 // 名称：FUN_003f7436
 // 地址：0x3f7436
 // 组件：libaws-cpp-sdk-core.so

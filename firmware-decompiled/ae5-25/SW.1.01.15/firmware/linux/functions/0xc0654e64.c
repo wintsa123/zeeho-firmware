@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_options_compile、__icmp_send 的调用。
+// 功能：IP 选项编译入口：调用 __ip_options_compile 解析选项，若校验失败则向源地址发送 ICMP 参数错误。
 // 名称：ip_options_compile
 // 地址：0xc0654e64
 // 组件：Linux

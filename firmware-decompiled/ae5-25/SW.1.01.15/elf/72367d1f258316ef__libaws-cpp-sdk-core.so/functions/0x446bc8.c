@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_init、aws_fatal_assert 的调用。
+// 功能：用名称游标数组初始化哈希表：根据忽略大小写标志选择哈希与比较函数，创建表并为区间内每个名称分配索引记录后插入
 // 名称：FUN_00446bc8
 // 地址：0x446bc8
 // 组件：libaws-cpp-sdk-core.so

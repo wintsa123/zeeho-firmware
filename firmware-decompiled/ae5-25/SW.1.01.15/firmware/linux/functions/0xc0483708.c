@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vmap_page_range_noflush、DataSynchronizationBarrier 的调用。
+// 功能：建立 vmalloc 区域的 PTE 映射：遍历传入 page 数组，调用 vmap_page_range_noflush/map_page_range_noflush 逐页映射给定 prot，处理错误时返回错误码。
 // 名称：map_vm_area
 // 地址：0xc0483708
 // 组件：Linux

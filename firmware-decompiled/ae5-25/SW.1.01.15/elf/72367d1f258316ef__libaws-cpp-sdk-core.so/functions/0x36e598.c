@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RefreshIfExpired、Utils::Threading::ReaderLockGuard::ReaderLockGuard 的调用。
+// 功能：在共享锁下检查 HTTP 容器凭据缓存并按需触发刷新，返回缓存的 AWSCredentials（AccessKeyId、SecretAccessKey、Token、Expiration）。
 // 名称：GetAWSCredentials
 // 地址：0x36e598
 // 组件：libaws-cpp-sdk-core.so

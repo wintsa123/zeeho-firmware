@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_current_clock_time、aws_crt_statistics_handler_process_statistics 的调用。
+// 功能：周期统计任务：汇总通道统计、调用处理器报告并调度下次统计
 // 名称：FUN_00454600
 // 地址：0x454600
 // 组件：libaws-cpp-sdk-core.so

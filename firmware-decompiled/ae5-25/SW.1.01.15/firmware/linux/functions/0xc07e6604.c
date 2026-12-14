@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_find_in_range_node、memblock_reserve 的调用。
+// 功能：在指定物理地址区间与节点内分配 memblock 内存：调用 memblock_find_in_range_node 查找并保留成功区间，返回物理地址，冲突则返回 0。
 // 名称：memblock_alloc_range_nid
 // 地址：0xc07e6604
 // 组件：Linux

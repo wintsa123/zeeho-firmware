@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::sceneBoundingRect、ensureVisible 的调用。
+// 功能：实现 ensureVisible：处理相关业务逻辑；调用 QGraphicsView::ensureVisible、QGraphicsItem::sceneBoundingRect，返回处理结果。
 // 名称：ensureVisible
 // 地址：0x41977a74
 // 组件：libQt5Widgets.so.5.3.2

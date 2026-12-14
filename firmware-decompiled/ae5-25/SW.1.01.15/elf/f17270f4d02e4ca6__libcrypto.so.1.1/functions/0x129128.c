@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00128cf8、CRYPTO_malloc、ERR_put_error、EVP_CIPHER_CTX_new、EVP_PKEY_id，使用字符串 "crypto/pem/pvkfmt.c"，并访问全局量 LAB_0012925e，根据条件分支处理。
 // 名称：FUN_00129128
 // 地址：0x129128
 // 组件：libcrypto.so.1.1

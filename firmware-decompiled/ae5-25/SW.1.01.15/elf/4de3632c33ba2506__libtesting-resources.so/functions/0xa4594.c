@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：格式化与编译器无关的文件位置文本：空文件名写 "unknown file"，行号非负时追加行号。
 // 名称：FormatCompilerIndependentFileLocation[abi:cxx11]
 // 地址：0xa4594
 // 组件：libtesting-resources.so

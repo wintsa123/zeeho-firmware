@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar1 + 0x38 处的函数指针间接调用。
+// 功能：实现 getUnscaledGlyph：查询、读取或获取所需数据；调用 QFontEngine::getUnscaledGlyph，读写参数对象字段，返回处理结果，反编译提示：通过 iVar1 + 0x38 处的函数指针间接调用。
 // 名称：getUnscaledGlyph
 // 地址：0x41b0c8f0
 // 组件：libQt5Gui.so.5.3.2

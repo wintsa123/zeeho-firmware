@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：套接字加入 IPv6 任播组：校验权限/地址、查找路由并分配引用记录，加入设备 anycast 列表。
 // 名称：ipv6_sock_ac_join
 // 地址：0xc06987e4
 // 组件：Linux

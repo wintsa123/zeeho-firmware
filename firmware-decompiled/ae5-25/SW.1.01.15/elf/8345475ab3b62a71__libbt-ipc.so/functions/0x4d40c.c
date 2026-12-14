@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、lib_gap_le_connect_cancel 的调用。
+// 功能：取消正在进行的 BLE 连接：状态为2时调用 lib_gap_le_connect_cancel 并回到空闲状态。
 // 名称：le_central_connect_terminate
 // 地址：0x4d40c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002b7e8、FUN_00027e10、FUN_00027c84、DataMemoryBarrier、ExclusiveAccess，使用字符串 "Trying to map into device [%p..%p) object whe…"，并访问全局量 LAB_0002855c，根据条件分支处理。
 // 名称：FUN_00028510
 // 地址：0x28510
 // 组件：libgomp.so.1.0.0

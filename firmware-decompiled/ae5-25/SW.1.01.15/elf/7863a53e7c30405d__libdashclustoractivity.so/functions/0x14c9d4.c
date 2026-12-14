@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：读取 IHU ID 属性：property_get("persist.sys.ihuid") 读取，失败时返回空串。
 // 名称：GetPERSIST_SYS_PROP_IHUID_MENU
 // 地址：0x14c9d4
 // 组件：libdashclustoractivity.so

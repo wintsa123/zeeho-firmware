@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回参数向量的首元素（char** argv 起始指针）。
 // 名称：Argv
 // 地址：0xbd03a
 // 组件：libtesting-resources.so

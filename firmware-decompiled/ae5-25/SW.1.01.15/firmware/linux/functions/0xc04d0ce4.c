@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_create_dir、configfs_attach_item_part_0 的调用。
+// 功能：附加 config_group：创建组目录、附加所属 item 的属性文件，并递归创建默认子组；失败回滚已建部分。
 // 名称：configfs_attach_group
 // 地址：0xc04d0ce4
 // 组件：Linux

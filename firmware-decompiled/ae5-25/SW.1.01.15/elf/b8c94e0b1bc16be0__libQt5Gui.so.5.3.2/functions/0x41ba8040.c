@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::save、QPainter::restore 的调用。
+// 功能：实现 process：解析输入并执行相应处理流程；调用 QPainterReplayer::process、QPainter::save、QPainter::restore、FUN_41b25742、QPainter::setBrush，操作全局量 LAB_41ba8116、LAB_41ba80f0，按多分支选择处理路径，包含循环遍历。
 // 名称：process
 // 地址：0x41ba8040
 // 组件：libQt5Gui.so.5.3.2

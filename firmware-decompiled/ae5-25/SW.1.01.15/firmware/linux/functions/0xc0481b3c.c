@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：解除页映射时递减 mapcount：处理 compound/普通页，计数下溢时诊断；归零时按 PageAnon/PageSwapBacked 分派更新 NR_ANON_MAPPED 或 NR_FILE_MAPPED 统计并处理 THP 计数。
 // 名称：page_remove_rmap
 // 地址：0xc0481b3c
 // 组件：Linux

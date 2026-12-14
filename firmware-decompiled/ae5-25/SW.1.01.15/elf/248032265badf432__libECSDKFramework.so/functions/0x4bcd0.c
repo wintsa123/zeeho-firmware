@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：复制 20 字节自定义协议数据，并通过内部回调对象接口回复。
 // 名称：replyCustomData
 // 地址：0x4bcd0
 // 组件：libECSDKFramework.so

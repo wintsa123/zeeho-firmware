@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 char_const、allocator 的调用。
+// 功能：把 HttpClientMetricsType 枚举转换为对应的固定 CSM 指标名字符串
 // 名称：GetHttpClientMetricNameByType[abi:cxx11]
 // 地址：0x338384
 // 组件：libaws-cpp-sdk-core.so

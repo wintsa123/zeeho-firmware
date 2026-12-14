@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 c_str、ByteCursorFromCString 的调用。
+// 功能：设置 SigV4 签名区域：取 region 字符串 c_str 构造 ByteCursor，写入 AwsSigningConfig 的 region 字段。
 // 名称：SetRegion
 // 地址：0x3f199e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_replay_check_esn 的调用。
+// 功能：ESN 重放复查：收到错误后重新调用 xfrm_replay_check_esn 并处理返回码。
 // 名称：xfrm_replay_recheck_esn
 // 地址：0xc0690ffc
 // 组件：Linux

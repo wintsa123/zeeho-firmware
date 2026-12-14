@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。
+// 功能：实现 Set_TVD_Brightness：设置、写入或发送数据；调用 BpDispControl::Set_TVD_Brightness、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。
 // 名称：Set_TVD_Brightness
 // 地址：0x1c922
 // 组件：libdisp_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrDirMake 的调用。
+// 功能：实现 CsrBtMkDir：处理相关业务逻辑；调用 CsrDirMake、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtMkDir
 // 地址：0x13db88
 // 组件：libGbtsTask.so

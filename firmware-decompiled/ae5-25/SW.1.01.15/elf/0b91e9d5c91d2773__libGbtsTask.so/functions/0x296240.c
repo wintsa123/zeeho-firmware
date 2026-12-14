@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrHciFreeDownstreamMessageContents 的调用。
+// 功能：实现 CsrHciDiscardSavedMessages：处理相关业务逻辑；调用 CsrMessageQueuePop、CsrHciFreeDownstreamMessageContents、CsrPmemFree，包含循环遍历，读写参数对象字段。
 // 名称：CsrHciDiscardSavedMessages
 // 地址：0x296240
 // 组件：libGbtsTask.so

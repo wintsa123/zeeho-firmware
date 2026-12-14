@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、odm_cmn_info_init 的调用。
+// 功能：实现 phydm_init_hw_info_by_rfe_type_8821c：初始化、分配或创建对象并建立所需关联；调用 odm_set_bb_reg、odm_cmn_info_init、printk、type、set，使用字符串 "%s%sRTW: [PHYDM] %s: RFE type (%d), rf set (%…"，并访问全局量 LAB_000f845a，根据条件分支处理。
 // 名称：phydm_init_hw_info_by_rfe_type_8821c
 // 地址：0xf8430
 // 组件：8821cs.ko

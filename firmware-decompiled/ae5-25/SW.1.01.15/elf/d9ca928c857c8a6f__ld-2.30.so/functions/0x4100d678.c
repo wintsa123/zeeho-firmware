@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 __tls_get_addr：查询、读取或获取所需数据；调用 coprocessor_movefromRt、FUN_4100d4dc、malloc、CARRY4、FUN_41013978，使用字符串 "result.to_free != NULL"，并访问全局量 LAB_4100cf46，根据条件分支处理。
 // 名称：__tls_get_addr
 // 地址：0x4100d678
 // 组件：ld-2.30.so

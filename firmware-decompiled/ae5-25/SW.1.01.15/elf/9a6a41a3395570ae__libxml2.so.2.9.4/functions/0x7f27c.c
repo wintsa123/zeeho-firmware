@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlMutexLock、xmlMutexUnlock 的调用。
+// 功能：实现 xmlThrDefParserDebugEntities：输出日志或调试信息；调用 xmlMutexLock、xmlMutexUnlock，操作全局量 DAT_000f7ac8、DAT_000f7ad8，返回处理结果。
 // 名称：xmlThrDefParserDebugEntities
 // 地址：0x7f27c
 // 组件：libxml2.so.2.9.4

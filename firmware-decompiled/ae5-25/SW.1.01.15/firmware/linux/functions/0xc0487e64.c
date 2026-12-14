@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_swapcount、delete_from_swap_cache 的调用。
+// 功能：尝试释放页的 swap cache：要求 PageSwapCache、非 writeback 且 page_swapcount==0，满足则 delete_from_swap_cache、SetPageDirty 并返回 1，否则 0。
 // 名称：try_to_free_swap
 // 地址：0xc0487e64
 // 组件：Linux

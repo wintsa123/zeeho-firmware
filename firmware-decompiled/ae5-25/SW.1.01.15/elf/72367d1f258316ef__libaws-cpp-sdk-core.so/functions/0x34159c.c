@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_since_epoch、time_point 的调用。
+// 功能：把以 double 秒为单位的 time_point 通过 duration_cast 转成纳秒精度，并构造纳秒级 time_point 返回。
 // 名称：time_point_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1ll>>>
 // 地址：0x34159c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc 的调用。
+// 功能：实现 mnt_get_library_version：查询、读取或获取所需数据；调用 block、__ctype_b_loc，使用字符串 "2.36.0"，根据条件分支处理，包含循环遍历。
 // 名称：mnt_get_library_version
 // 地址：0x264c4
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_messages_warn 的调用。
+// 功能：实现 dfb_agp_join：处理相关业务逻辑；调用 direct_calloc、direct_messages_warn、direct_try_open、__errno_location、errno2result，使用字符串 "dfb_agp_join"，并访问全局量 DAT_0002a32c，根据条件分支处理。
 // 名称：dfb_agp_join
 // 地址：0x12dfc
 // 组件：libdirectfb_fbdev.so

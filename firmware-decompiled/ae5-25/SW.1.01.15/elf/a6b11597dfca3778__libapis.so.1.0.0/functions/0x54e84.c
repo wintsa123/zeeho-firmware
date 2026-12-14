@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、WifiControl::getWifiState 的调用。
+// 功能：忽略某个 STA 网络：仅状态为 4 时调用 STA 后端虚表 +0x1c 并传入 ifname 与网络标识，否则返回 -1。
 // 名称：staIgnoreNetwork
 // 地址：0x54e84
 // 组件：libapis.so.1.0.0

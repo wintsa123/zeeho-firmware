@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_new_null、ERR_put_error 的调用。
+// 功能：实现 ASN1_template_new：初始化、分配或创建对象并建立所需关联；调用 sk_new_null、ERR_put_error、CRYPTO_malloc、memset、asn1_do_lock，使用字符串 "tasn_new.c"，并访问全局量 LAB_001d9a38，按多分支选择处理路径。
 // 名称：ASN1_template_new
 // 地址：0x1d991c
 // 组件：libECSDK.so

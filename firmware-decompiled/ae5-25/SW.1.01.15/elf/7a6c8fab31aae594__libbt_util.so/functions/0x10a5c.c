@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uint2devclass：处理相关业务逻辑；读写参数对象字段。
 // 名称：uint2devclass
 // 地址：0x10a5c
 // 组件：libbt_util.so

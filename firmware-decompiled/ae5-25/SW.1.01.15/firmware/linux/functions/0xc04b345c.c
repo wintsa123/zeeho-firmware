@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __devcgroup_inode_permission、get_gendisk 的调用。
+// 功能：打开块设备：检查 devcgroup 权限后 get_gendisk 定位磁盘并阻塞事件，mutex 下已打开时递增 openers/holders 直接返回，首次打开则调用磁盘 open 回调、必要时 invalidate/rescan_partitions、set_init_blocksize 设置块大小并挂接 holder，失败时回滚并释放磁盘/模块引用
 // 名称：__blkdev_get
 // 地址：0xc04b345c
 // 组件：Linux

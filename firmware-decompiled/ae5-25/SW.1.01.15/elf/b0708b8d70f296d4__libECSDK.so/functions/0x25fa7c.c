@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_11 == 0。
+// 功能：实现 __money_get<char>：查询、读取或获取所需数据；调用 std::char_traits<char> > std::__facet_shims::__money_get<char>、std::__facet_shims::__money_get<char>、FUN_0025d904、operator_delete，根据条件分支处理，读写参数对象字段。
 // 名称：__money_get<char>
 // 地址：0x25fa7c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 android::RefBase::RefBase、__assert_fail、get、volume::VolumeManagerNotifierDeathRecipient::VolumeManagerNotifierDeathRecipient、android::RefBase::incStrong，使用字符串 "manager.get()"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001d1e4
 // 地址：0x1d1e4
 // 组件：libvolume_common.so.2.4.1

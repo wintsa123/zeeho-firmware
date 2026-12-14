@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：把用户 sockaddr 复制到内核：限制长度 128，copy_from_user 失败时清零剩余部分并返回 -EFAULT。
 // 名称：move_addr_to_kernel
 // 地址：0xc06170e8
 // 组件：Linux

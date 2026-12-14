@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isspace、VectorUnsignedToFloat 的调用。
+// 功能：实现 qstrtod：处理相关业务逻辑；调用 isspace、VectorUnsignedToFloat、FUN_41502778、FUN_41502784、FUN_41502866，操作全局量 LAB_41503564、LAB_415035b0，根据条件分支处理，包含循环遍历。
 // 名称：qstrtod
 // 地址：0x415034b2
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AssertionFailure、AssertionResult::AssertionResult 的调用。
+// 功能：CmpHelperOpFailure<unsigned long long,unsigned long long>：构造二元比较失败消息，含 Expected、actual 与实际值。
 // 名称：CmpHelperOpFailure<unsigned_long_long,unsigned_long_long>
 // 地址：0x9e9f4
 // 组件：libtesting-resources.so
